@@ -5744,6 +5744,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 *Reviewed 2026-12-26 in [#1562](https://github.com/DenisSergeevitch/whales2human/pull/1562). No discovery changed. The [T-801 clock correction](theories/failed/gap-activity.md#corrected-activity-comparison) excludes 11 March comparisons, realigns April sensors and retains the negative result.*
 
+2026-12-26 · [#3335](https://github.com/DenisSergeevitch/whales2human/pull/3335) · No discovery changed. [How many moving lag paths fit both conversations?](theories/current/path-count.md) bounds paths on fixed time matches, leaving the number of callers unresolved. No change to progress.
+
 2026-12-26 · @ivan-magda with OpenAI Codex · [#3152](https://github.com/DenisSergeevitch/whales2human/pull/3152) · No discovery changed. [T-3152](experiments/forced-approaches/README.md) limits the single-return comparison in T-1242 on reused dates. It establishes no identified listener response and changes no progress check.
 
 2026-12-26 · @ivan-magda · [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) · No discovery changed. The [three directional leads](experiments/buzz-hunt-control/README.md) were selected on two previously scored dates. They lack verified arrivals and leave the overall T-2061 failure and listener stage unchanged.
