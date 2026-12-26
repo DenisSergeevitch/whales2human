@@ -62,6 +62,9 @@ all 1,049 starts. The recordings had **259** short switches. All 999
 fixed-span draws had more (261–283, median 272). The earlier bound of
 197 is a minimum with a free end. It says nothing about which counts
 are typical. The shortage here is relative to uniform shifts only.
+An [exploratory scan across all cutoffs](../current/switch-distribution.md)
+also found a shortage below 2.5 s on one tag per date, but over whole
+runs switches within about 0.53 s were more common than in the shifts.
 
 ## Which dates matter?
 
