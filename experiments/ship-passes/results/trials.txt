@@ -1,0 +1,16 @@
+seed 101, 100 sets a row
+nothing                                        clicks yes 0.02 no 0.96 undecided 0.02 | missing -0.009 sd 0.057 mirror -0.007 low end above 0 0.05 passages 924
+noise hides 30% of clicks on both sides alike  clicks yes 0.05 no 0.02 undecided 0.93 | missing +0.221 sd 0.046 mirror +0.249 low end above 0 1.00 passages 908
+ships where whales are few                     clicks yes 0.04 no 0.12 undecided 0.84 | missing +0.154 sd 0.050 mirror +0.172 low end above 0 0.75 passages 854
+12% of clicks gone after                       clicks yes 0.46 no 0.37 undecided 0.17 | missing +0.111 sd 0.060 mirror -0.026 low end above 0 0.60 passages 923
+23% of clicks gone after                       clicks yes 0.98 no 0.00 undecided 0.02 | missing +0.217 sd 0.046 mirror -0.060 low end above 0 0.99 passages 917
+32% of clicks gone after                       clicks yes 1.00 no 0.00 undecided 0.00 | missing +0.312 sd 0.047 mirror -0.097 low end above 0 1.00 passages 918
+all silent after 23% of passages               clicks yes 0.84 no 0.00 undecided 0.16 | missing +0.222 sd 0.055 mirror -0.004 low end above 0 0.96 passages 906
+seed 102, 100 sets a row
+nothing                                        clicks yes 0.00 no 0.98 undecided 0.02 | missing -0.025 sd 0.056 mirror +0.001 low end above 0 0.01 passages 922
+noise hides 30% of clicks on both sides alike  clicks yes 0.04 no 0.00 undecided 0.96 | missing +0.227 sd 0.044 mirror +0.245 low end above 0 1.00 passages 909
+ships where whales are few                     clicks yes 0.06 no 0.14 undecided 0.80 | missing +0.150 sd 0.059 mirror +0.164 low end above 0 0.73 passages 855
+12% of clicks gone after                       clicks yes 0.40 no 0.41 undecided 0.19 | missing +0.105 sd 0.056 mirror -0.026 low end above 0 0.52 passages 924
+23% of clicks gone after                       clicks yes 0.93 no 0.01 undecided 0.06 | missing +0.220 sd 0.052 mirror -0.066 low end above 0 0.97 passages 919
+32% of clicks gone after                       clicks yes 1.00 no 0.00 undecided 0.00 | missing +0.310 sd 0.042 mirror -0.088 low end above 0 1.00 passages 920
+all silent after 23% of passages               clicks yes 0.76 no 0.02 undecided 0.22 | missing +0.215 sd 0.056 mirror -0.011 low end above 0 0.93 passages 907
