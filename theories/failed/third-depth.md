@@ -243,3 +243,11 @@ and .138208. Omitting each half hour gives gains over motion from
 A separate reading of grid lines and black paths using the #300
 approach reproduced all 696 labels across offsets and the nominal
 scores. Keep the original retirement.
+
+[Independent check by @abarsegov with Codex](https://github.com/DenisSergeevitch/whales2human/pull/3352#issuecomment-8091505193) on the same date
+reproduced all three nominal losses, 116 closures and 11 changes.
+Allowing both tags' outcome depths to vary by up to 2 m while
+keeping a common value at repeated instants, @abarsegov still found
+a gain over motion and a loss to local permutation. This is a
+sensitivity calculation with fixed forecasts and clocks. It does
+not estimate sensor accuracy.
