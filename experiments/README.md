@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3426 · Surface-ray difference from the two BLE recorders](ble-ship-parallax/README.md) · [Plan](ble-ship-parallax/plan.md). The median components gave 278.36 m at 79.08°. Median error to the delay vector fitted on other dates was 97.23 m against a 75 m limit. The catalogue error was 208.70 m.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
@@ -41,6 +44,12 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 [T-3189 · Faster ongoing turns](../theories/current/ongoing-turn-innovation.md#replay-and-limits) · [Frozen plan](recheck-ongoing-turn-innovation/plan.md). Rebuild 42 marked openings from pinned S19A and S06 v2. Expect zero earlier matches.
 
 [T02 · Ordered coda prefix coverage](../theories/current/paired-ordered-prefix.md#recordings-and-replay) · [Frozen plan](recheck-paired-ordered-prefix/plan.md). With pinned S19A, expect seven issued cues, four jointly credited next marks and zero cue disagreements in both timing settings.
+
+[T-3205 · Peak buzz rate and next-pursuit effort](../theories/failed/next-pursuit-effort.md#replay-and-limit) · [Frozen plan](recheck-next-pursuit-effort/plan.md). On pinned S101B Data Sheet 1 expect 843 scores and mean squared errors of 0.134867 and 0.138622. The second replay verifies each opportunity and forecast independently.
+
+[T-3207 · Adjacent gaps across paired coda views](../theories/current/interior-gap-covariance.md#replay-and-evidence-limits) · [Frozen plan](recheck-interior-gap-covariance/plan.md). Two replays reconstruct 243 links and compare the negative difference covariance against within-section rotations.
+
+[T-3208 · Stereo spectral tilt across marked clicks](../theories/current/stereo-tilt-locality.md#coverage-and-replay) · [Frozen plan](recheck-s07-interchannel-spectral-tilt-locality/plan.md). Replay and independently recount 836 matched next-click targets from 219 pinned S07 WAVs and S19A annotations.
 
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
@@ -42894,6 +42903,19 @@ test case by track class, dive and one-based decision click on the
 sorted cleaned list, then target, copy, history and updated log gap.
 The primary adds weighted gain. No manual decisions. Keep cases local.
 
+## Fresh and preceding echo-range rates
+
+[T-624 follow-up #3206](../theories/current/prey-range-update.md) · [Plan and SHA-256 pins](recheck-azores-native-prey-range-recent-versus-stale-slope/plan.md)
+
+Keep the three original `sw17_196a_*.mat` files from [Dryad v1](https://doi.org/10.5061/dryad.tqjq2bvwg) together in `INPUT_DIR` outside the repository. Run from the repository root with Python 3.11.9, NumPy 1.26.4 and SciPy 1.16.2.
+
+```sh
+python -I -X utf8 experiments/recheck-azores-native-prey-range-recent-versus-stale-slope/score.py INPUT_DIR
+python -I -X utf8 experiments/recheck-azores-native-prey-range-recent-versus-stale-slope/check.py INPUT_DIR
+```
+
+Expect 25 eligible histories, 23 issues, 8 scored fourth returns from one dive and mean errors 0.585, 0.504 and 1.578 m for the newest, preceding and zero slope. Both report `unresolved coverage`. The second program reconstructs the joins and predictions without importing the first. Append `--cases PRIVATE_JSON` to either command to reproduce the full issue and miss list locally. No manual steps.
+
 ## Prey-return closing speed and buzz onset
 
 [T-624 follow-up #2451](../theories/current/prey-closure-buzz.md) · [Frozen plan and SHA-256 pins](prey-closure-buzz/plan.md) · [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-foraging-clicks-and-potential-prey-traces).
@@ -48377,6 +48399,8 @@ Expect 8,359 linked rows and 8,233 comparable predecessor positions on 126 dates
 ## Do associated units grow alike
 
 [Annual co-photography follow-up](annual-photo-dyads/README.md) with replay and independent recount. It tests individual co-photography recurrence after conditioning on monthly sighting margins and encounter roster sizes.
+
+[Direct pair history versus third-party profiles](recheck-annual-third-party-rosters/README.md) compares the same two candidates on disagreement cases drawn from those year links. The registered weighted result was 54.61% versus 45.39%, with the direction unresolved. [Replay and independent check](recheck-annual-third-party-rosters/README.md#replay-and-independent-check).
 
 T-1645 · [Page](../theories/current/unit-drift.md) · [association by pair and year](unit-drift/association.csv) · outputs: [association](unit-drift/association.txt), [dates by unit](unit-drift/coverage.txt), [one unit's rhythm after a decade](unit-drift/power.txt), [convergence](unit-drift/convergence_power.txt). As first published, with every date counted: [rhythm](unit-drift/power-dates.txt), [convergence](unit-drift/convergence_power-dates.txt). Feasibility only.
 
