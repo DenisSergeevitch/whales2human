@@ -42,3 +42,16 @@ python3 -I experiments/lag-triangles/check.py R.csv D.csv
 ~~~
 
 The first command needs only the checked-in pair list and flags one triangle per table. The other two include synthetic checks and reconstruct the assignments. Add `--trace` to the second or `--details` to the third for zero-based indices within each row. A separate Codex agent walked the left marks recursively and checked graph components. The primary implementation enumerates sorted lag windows and merges classes. The two use the published clock gate, also refitted separately on the relevant tag pairs to within 2 × 10⁻¹³ s at the tested times. The multisets of all 102 optimal partitions across cases and gates agreed, including multiplicity. This verifies the calculation on reused annotations. Only independently resolved arrivals could tell which of these alignments to trust.
+
+### Two post hoc checks
+
+The [construction for any simple cycle](sharp.md) attains the bound when only counts are given. Run `python3 -I experiments/lag-triangles/columns.py` for all 84,062 integer examples of lengths 3–6 with row caps 5, 4, 3 and 2 respectively. Actual timestamps can still make an assignment impossible.
+
+To verify the two implementations case by case, keep traces private and run the following from the root. This compares the edge-specific deficits too. There are 33 table, group and gate combinations with 102 assignments and 96 distinct signatures.
+
+~~~sh
+p=experiments/lag-triangles
+python3 -I "$p/audit.py" R.csv D.csv --trace > audit.trace
+python3 -I "$p/check.py" R.csv D.csv --details > check.trace
+python3 -I "$p/compare.py" audit.trace check.trace
+~~~
