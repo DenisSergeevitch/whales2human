@@ -31,6 +31,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-25 · @SeiOkami · [#3064](https://github.com/DenisSergeevitch/whales2human/pull/3064) · No discovery changed. [T-3064](theories/current/s03-whole-profile-null.md) finds the earlier Galápagos rank statistic −0.4088 between an additive whole-profile null (−0.5382) and a proportional whole-profile null (−0.0004), outside both tails under the frozen comparison. Reused codas with unidentified callers. The progress bar is unchanged.
 
+2026-12-25 · @SeiOkami · [#3122](https://github.com/DenisSergeevitch/whales2human/pull/3122). No discovery changed. The [Gulf coda-gap audit](theories/failed/gulf-gap-clock.md) found 0 of 190 original bouts with both endpoint bins after the cue. Timed paths supplied in review recover later slopes for all 190, and adding the first gap still worsens primary prediction error.
+
 *Reviewed 2026-12-25 in [#2802](https://github.com/DenisSergeevitch/whales2human/pull/2802). Added [Before sunrise sperm whales go quiet at some recorders of the Gulf](discoveries/before-sunrise.md) to the discovery table. Seen in one archive, it held in frozen tests at S3 and S9, on mornings already in a table that hinted at it. At S6, the only place new in every way, a first vote passed, and a stricter one after the review of @sergey-nechaev failed: a step from night to day, no hole. One Atlantic recorder of eleven, BC, falls as well. It says when whales are heard, nothing about a listener, so no stage gains a check. The progress bar is unchanged.*
 2026-12-26 · @mussolene with OpenAI Codex · [#3111](https://github.com/DenisSergeevitch/whales2human/pull/3111) · No discovery changed. [Negative control](theories/failed/multi-timing.md) scores a processing method without verified listeners.
 
@@ -2612,6 +2614,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#2329](https://github.com/DenisSergeevitch/whales2human/pull/2329). No discovery changed. [T-2329](theories/failed/id-weaksingle.md) Both original panels missed 30% recall. Changing the calibration pool cost an extra outsider on each shared calendar.*
 
 *Reviewed 2026-12-24 in [#2510](https://github.com/DenisSergeevitch/whales2human/pull/2510). No discovery changed. [T-2510](theories/failed/id-contextpairs.md) The advantage depends on one label and a known two-name roster.*
+
+2026-12-25 · @alitsvin · [#3124](https://github.com/DenisSergeevitch/whales2human/pull/3124) · No discovery changed. [Two additional dual credits](experiments/id-bandnull-credits.md) affect the late 5R1 panel of [T-2510](theories/failed/id-contextpairs.md). The linked tags cannot establish the emitter. [April alignment](experiments/id-bandcopy-creditpaths.md) shows that no dual-credit event enters the switch comparison.
 
 *Reviewed 2026-12-24 in [#2742](https://github.com/DenisSergeevitch/whales2human/pull/2742). No discovery changed and the progress bar is unchanged. [The setting of an episode is mostly the stage of the dive](theories/current/setting-dive.md) answers a question left open in T-1560. It is a planned measurement on spent tags and rests on one contrast of stages, so it stays a theory. A second plan for tempo within a kind passed its rule, but two types of coda had shared one name, so nothing is claimed for tempo.*
 
@@ -5414,6 +5418,8 @@ Reviewed 2026-12-25 in [#2944](https://github.com/DenisSergeevitch/whales2human/
 2026-12-25 · @SeiOkami · [#3118](https://github.com/DenisSergeevitch/whales2human/pull/3118) · No discovery changed. [T-3118 · A shared echo filter](theories/current/shared-echo-path.md) ranked 200/200 fixed-path pairs versus 198/200 for relaxed local correlation, dropping to 50/200 versus 197/200 after synthetic path drift. A separate recount agreed. Every donor comes from one reused deployment.
 
 2026-12-25 · @SeiOkami · [#3119](https://github.com/DenisSergeevitch/whales2human/pull/3119) · No discovery changed and the progress bar is unchanged. [T-2936 same-anchor delay controls](theories/failed/hawaii-delay-bracket.md) reduce field-balanced absolute error against the midpoint by 81.679 µs and raise it against the nearer endpoint by 24.539 µs on 75 reused brackets. The planned advantage fails. These are catalogue reconstructions on previously studied recordings.
+
+2026-12-25 · @SeiOkami · [#3121](https://github.com/DenisSergeevitch/whales2human/pull/3121) · No discovery changed. [Search effort before and after a completed feeding buzz](theories/failed/s299r-flanking-effort.md) found that adding the preceding buzz label increased held-day error for the caller’s following search effort (0.255209 to 0.256798, 304 matched pairs on 12 reused dates). The anticipation contrast left the timing of effort changes unresolved.
 
 2026-12-24 · [#2690](https://github.com/DenisSergeevitch/whales2human/pull/2690) · **No discovery changed.** Three rows of the [current theories index](theories/current/README.md) had extra columns that GitHub does not show. Separators and escapes were repaired; no wording changed.
 
