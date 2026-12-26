@@ -4787,6 +4787,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-2193 · One substituted pulse and the donor label](id-crossedmark.md)
 
+[T-2285 · The quieter row deficit persisted with level measured outside the search](id-heldlevel.md)
+
 [T-2228 · Joint spectral assignment improved complete sets but often linked missing peaks](id-pulseassign.md)
 
 [T-2260 · The gap at the seven-pick boundary beat both neighboring gaps](id-gapplacebo.md)
