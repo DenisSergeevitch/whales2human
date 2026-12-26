@@ -20,3 +20,13 @@ dropping any date. Report the shortfall out of 102 as well as the
 conditional counts. With no supported pairs this is inconclusive.
 A moving source or changed direction can break the test. A persistent
 train can include echoes. This is a timing diagnostic only.
+
+## Diagnostic after observing 76 fixed and 52 searched passes
+
+Cross-tabulate both decisions. Count failures of the search due to
+its twofold peak requirement by replaying the other conditions.
+Verify fixed-lag counts by direct distance matrices. On each side
+adjacent retained times are over 120 ms apart, so a ±15 ms window
+cannot admit more than one candidate for an original timestamp.
+Do not change any threshold. This diagnostic explains a discrepancy
+and does not replace the original endpoint.
