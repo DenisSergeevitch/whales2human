@@ -34194,6 +34194,30 @@ case count, date losses checked and maximum difference. Expect
 
 ## Catch-up forecast
 
+### Pause forecast before the last click is known
+
+[T-949 audit](../theories/failed/pause-prefix.md) · [Plan](pause-prefix/plan.md) · [Expected output](pause-prefix/output.txt)
+
+Use the #949 inputs and environment below, including all 30 May sheets
+([file IDs](audio-caller-check-files.tsv), .xls only). Python 3.13,
+xlrd 2.0.2. The checker also needs NumPy and SciPy.
+
+```sh
+"$P" -I experiments/pause-prefix/run.py "$D"
+"$P" -m pip install numpy==2.5.5 scipy==1.18.1
+"$P" -I experiments/pause-prefix/check.py "$D"
+```
+
+Expect +0.010024 nats per start for the original transfer. With both
+replacements expect +0.016210 on May 20 and −0.006181 on May 23.
+Add `--cases` to the first command for every score, including losses.
+The checker prints training omission, column count, last column, day,
+starts and mean log probability. Compare columns 4, 8 and 12 with
+the baseline, full and shifted scores in the `both` and `shift` rows.
+
+### Original forecast and setup
+
+
 [T-949](../theories/current/catch-up-forecast.md) · [Plan](catch-up-forecast-plan.md) · [Counts before scoring and scored output](catch-up-forecast-checks.md) · [#949](https://github.com/DenisSergeevitch/whales2human/pull/949).
 
 The analysis imports T-929's `catch_up.py` (open PR [#929](https://github.com/DenisSergeevitch/whales2human/pull/929)), which imports T-465's `own_cycle.py` (open PR [#465](https://github.com/DenisSergeevitch/whales2human/pull/465)) and T-738's `own_cycle_2018.py` (open PR [#738](https://github.com/DenisSergeevitch/whales2human/pull/738)). Each is fetched by commit, checked by SHA-256 and imported unchanged. Put the S04 worksheets from [Other recordings](#other-recordings) and the overlapping views sw140b 19, 21 and 26 ([sensor-shape.sha256](sensor-shape.sha256)) under `$D/S04`. No audio is needed. T-738's code checks them against [inputs.sha256](inputs.sha256) and [sensor-shape.sha256](sensor-shape.sha256). T-929's code checks the S19A and S01 files against `catch-up.sha256`, which has the same two entries as [catch-up-forecast.sha256](catch-up-forecast.sha256). From the repository root, with `D` set to an absolute path, run
