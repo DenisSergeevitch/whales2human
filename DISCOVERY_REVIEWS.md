@@ -2915,6 +2915,10 @@ Reviewed 2026-12-26 in [#3249](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-23 in [#2323](https://github.com/DenisSergeevitch/whales2human/pull/2323). No discovery changed. [T-2323](theories/current/id-hydroweak.md) June is sensitive to requiring all four shifts. This is a measurement check on paired recordings without verified sources.*
 
+*Reviewed 2026-12-26 in [#3446](https://github.com/DenisSergeevitch/whales2human/pull/3446). Clean replay of #2284. No discovery changed. [T-2284](theories/current/id-rolecoverage.md) Recorded level and role were closely associated. Only nine isolated pairs on channel one had levels within 3 dB. Neither flag verifies caller identity.*
+
+*Reviewed 2026-12-26 in [#3446](https://github.com/DenisSergeevitch/whales2human/pull/3446). Clean replay of #2288. No discovery changed. [T-2288](theories/current/id-roleloss.md) One deployment with dependent channels. Longer lists increase accidental matches. Coverage does not establish identity. The [near-coincidence check](experiments/id-roleloss.md) leaves the direction unchanged.*
+
 *Reviewed 2026-12-22 in [#1411](https://github.com/DenisSergeevitch/whales2human/pull/1411). No discovery changed. [T-1411](theories/current/id-block.md) Logistic gain over timing was positive on three of four dates. A descriptive 95% interval includes zero.*
 
 *Reviewed 2026-12-22 in [#1072](https://github.com/DenisSergeevitch/whales2human/pull/1072). No discovery changed. [T-1072](theories/current/head-hold.md) found no matched posture comparison and cannot establish a timing effect.*
