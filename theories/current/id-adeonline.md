@@ -1,5 +1,8 @@
 # Two recent tracks across ADEON sites
 
+
+**Sensitivity to [#3162](https://github.com/DenisSergeevitch/whales2human/pull/3162)** · [#3168](https://github.com/DenisSergeevitch/whales2human/pull/3168) · [Recount](../../experiments/id-bandcopy-adeondays.md). Balanced accuracy rose from 84.49% to 91.30% over 15 retained dates. False assignments rose from 141/9,482 to 166/8,200 when both candidates were absent. The mast screen leaves three additional BLE dates, below the required four. Original tracking and pooled calibration remain in the cache. The original analysis follows.
+
 T-1570 · [#1570](https://github.com/DenisSergeevitch/whales2human/pull/1570) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
 
 [Additional BLE dates](../../experiments/id-adeonline-ble.md) · 79.00% to 86.13% on four qualifying days out of twelve.

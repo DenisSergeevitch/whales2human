@@ -1,0 +1,9 @@
+study,role,objects,date,primary,file,time
+2225,bef,68,12,0,0,0
+2225,aft,68,12,0,0,0
+2227,aft,107,16,0,0,0
+2227,bef,100,18,1,0,0
+2214,screen_first,6,5,,1,0
+2214,screen_second,6,0,,0,0
+2214,transfer_first,14,13,,2,0
+2214,transfer_second,14,0,,0,0
