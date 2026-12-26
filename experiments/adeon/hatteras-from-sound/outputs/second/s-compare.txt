@@ -1,0 +1,14 @@
+the page's table in our score program:
+  HAT                                         +0.619 (+0.289 to +0.934) 71 pairs, 13 days, 11 above 0, worth 6.4; signs p 0.0056; widened x1.82 (+0.017 to +1.194)
+AMAR381: turned by 85.4 degrees, mirror -1
+AMAR509: turned by 131.9 degrees, mirror -1
+whales of scored pairs: 97 whales, found 91 (94%), within 3 degrees 88 (91% of all); drift over the common windows: same sign 32 of 32 clear in both, r 0.920 (91 whales), rank r 0.904
+   AMAR381: 88 whales, found 82 (93%), within 3 degrees 81 (92% of all); drift over the common windows: same sign 27 of 27 clear in both, r 0.889 (82 whales), rank r 0.899
+   AMAR509: 9 whales, found 9 (100%), within 3 degrees 7 (78% of all); drift over the common windows: same sign 5 of 5 clear in both, r 0.997 (9 whales), rank r 0.917
+all their whales: 410 whales, found 380 (93%), within 3 degrees 371 (90% of all); drift over the common windows: same sign 115 of 115 clear in both, r 0.901 (375 whales), rank r 0.852
+chance, 8 other recordings each: found 11%, within 3 degrees 6%
+their pairs 71 , also pairs of ours 57
+ours, the common pairs                        +0.726 (+0.475 to +0.879) 52 pairs, 13 days, 11 above 0, worth 6.2; signs p 0.0100; widened x1.79 (+0.278 to +1.000)
+theirs, the common pairs                      +0.647 (+0.253 to +0.979) 57 pairs, 13 days, 11 above 0, worth 6.4; signs p 0.0122; widened x1.83 (-0.074 to +1.255)
+ours, pairs they do not have                  +0.043 (-0.613 to +0.604) 28 pairs, 6 days, 2 above 0, worth 4.4; signs p 0.8750
+our whales 421 without a partner in their table 68

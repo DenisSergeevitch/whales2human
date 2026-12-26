@@ -1,0 +1,8 @@
+BLE streams 16 intersecting 6 devices 2
+AMAR384 streams 3 sensors 4 shared ID C000681
+AMAR705 streams 3 sensors 4 shared ID A004774
+512 kHz preceding FLAC headers 166
+AMAR384 overlaps 0/17 min gaps before/after (s) 1.002/360.000
+AMAR384 overlaps 0/228 min gaps before/after (s) 1.002/360.000
+AMAR705 overlaps 0/17 min gaps before/after (s) 332.002/30.000
+AMAR705 overlaps 0/228 min gaps before/after (s) 332.002/30.000
