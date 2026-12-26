@@ -166,6 +166,33 @@ def pace(a, b, tol=16, v=15):
     return any(ratio(a[j] - a[i], b[j] - b[i], tol, (1400 + v) / (1400 - v)) for i, j in ((0, 1), (1, 2), (0, 2)))
 
 
+# Post hoc stress test. Hold the first train fixed and give the other path any neighbours.
+RELAX = ((6, 16, 15), (180, 16, 15), (180, 64, 30))
+
+
+def alternatives(rays, a, b, rule):
+    degrees, tol, v = rule
+    anchor = b[1]
+    times = sorted(rays)
+    ends = []
+    for side in (-1, 1):
+        gap = abs(a[1 + side] - a[1])
+        # Every compatible arrival lies within this radius of a constant-delay copy.
+        width = math.ceil((gap + 2 * tol) * (1400 + v) / (1400 - v) - gap + 2 * tol)
+        mid = anchor + side * gap
+        nearby = times[bisect_left(times, mid - width) : bisect_left(times, mid + width + 1)]
+        ends.append(
+            [
+                t
+                for t in nearby
+                if t not in a
+                and side * (t - anchor) > 0
+                and abs(score.angle(rays[t].b, rays[anchor].b)) <= degrees * 10
+            ]
+        )
+    return any(not pace(a, (i, anchor, j), tol, v) for i, j in itertools.product(*ends))
+
+
 def match(rows, percent, both=False):
     """One-use centre marks, within file pair. Rank by relative gap error then time."""
     buckets = defaultdict(lambda: ([], []))
