@@ -4236,6 +4236,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1481 · Magnetic storms](magnetic/README.md)
 
+[T-3373 · Adding a path to two frozen fits](third-extension/README.md) · [Result](../theories/current/third-extension.md). Recheck every optimum, the 96 omission patterns in the second full list, gap perturbations and planted-pair recovery.
+
 [T-2368 · Click rhythm and magnetic direction](acoustic-compass/README.md)
 
 [T-1449 · Can the launch findings be rebuilt from their descriptions?](from-words/README.md)
