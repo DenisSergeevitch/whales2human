@@ -94,3 +94,30 @@ python3 -IB experiments/id_daygate.py ../research-id-many/experiments ../inputs
 python3 -IB experiments/id_daygate_verify.py ../research-id-many/experiments ../inputs ../inputs/daygate-blocks.csv
 git diff --exit-code -- experiments/id-daygate-calibration.csv experiments/id-daygate-summary.csv
 ```
+
+## Verification and sensitivity
+
+The [scalar verifier](id_daygate_verify.py) reconstructed the training
+folds and both trajectories for all 2,292 blocks. It shares the Weight
+learner and feature extractors. A [separate BFGS fit](id_daygate_bfgs.py)
+using the same training arrays reproduced both cutoffs within 0.000001.
+Only three of seven SAV training dates supplied the 133 absent rows.
+The cutoff is an empirical order statistic on overlapping observations.
+It gives no guarantee of a 2% error rate at a different site.
+
+The two companion checks were planned on separate branches and integrated
+after the primary result. Treat them as exploratory on the same recordings.
+With the [evaluation exclusions](id-dayomit.md), the original combined
+gain of six perfect blocks became a loss of six. In the [one-step
+comparison](id-daycontrol.md), the rule accepted 2/192 unseeded repeat
+marks, compared with 3/137 in feedback. The populations differ. These
+rates cannot isolate the effect of prior assignments.
+
+After the primary replay run these commands with the same environment.
+
+```sh
+python3 -IB experiments/id_daygate_bfgs.py ../research-id-many/experiments ../inputs
+python3 -IB experiments/id_dayomit.py ../inputs
+python3 -IB experiments/id_daycontrol.py ../research-id-many/experiments ../inputs
+git diff --exit-code -- experiments
+```
