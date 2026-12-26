@@ -4341,6 +4341,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1303 · Do these calculations replay? A random sample of 40 sections](replay-sample/README.md)
 
+[T-3361 · Can varying the echo time preserve the gap?](../theories/current/free-echo.md) · [Replay](free-echo/README.md). Let both tags take different rays and admit copies. A pressure constraint survives in one conversation.
+
 [T-1339 · Call length and depth](pressure-tempo/README.md)
 
 [T-2793 · Four recording days with two names, published programs run again with one](one-day-two-names/README.md)
