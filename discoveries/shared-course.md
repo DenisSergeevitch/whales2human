@@ -11,7 +11,7 @@ Owner @abarsegov, with a Claude Code agent. [#1254](https://github.com/DenisSerg
 
 A seafloor lander with four hydrophones hears where each click comes from. The direction changes as the whale swims, which gives its sideways speed. Two whales
 on the same side of the lander, swimming the same way, drift the same way round. Two whales on opposite sides drift opposite ways round. A turning lander would
-move all whales the same way round, so it cannot copy this pattern. A tilting one could, but it would have to tilt by about 2 degrees a minute ([corrected in #2725](accepted-again.md#two-sentences-we-correct)).
+move all whales the same way round, so it cannot copy this pattern, and [distances, which no turning can change, show the common way too](../theories/current/whole-velocity.md#could-the-recorder-turn). A tilting one could, but it would have to tilt by about 2 degrees a minute ([corrected in #2725](accepted-again.md#two-sentences-we-correct)).
 
 > **Checked from the sound in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** New tracks by separate code give +0.29 (0.17 to 0.43, or 0.10 to 0.49 when widened for a few heavy days) on a scale where 1 is always the same way, the published ones +0.33, and +0.21 on the same 26 days. It stayed undecided there whether this is more than whales of other days share at the same hour. [Whales of other years](way-of-the-place.md) say that it is more than a habit that is the same every year. Days 3 to 15 apart stay undecided. [Accepted findings, checked again](accepted-again.md).
 
@@ -67,7 +67,8 @@ This is one encounter, and the rule that joins the pieces of a track was written
 ## What could explain it without whales attending to each other
 
 - **A current.** It would carry all whales alike, and the landers carried no current meter. We compared with an [ocean model](group-keeps-course.md#could-the-water-carry-them): currents alone give a shared velocity of about +0.02 here, against +0.173 for the whales.
-  That rules a current out under the plan of that test. A stricter version leaves it unlikely, not impossible, in this season. In 2017-2018 it is far too weak. We first argued from depth: the effect was stronger below 300 m (+0.236) than above (-0.038).
+  [The speeds of the whales](swim-or-drift.md) rule out that a current alone does it, in a later planned test without a model.
+  The model rules a current out under the plan of its own test. A stricter version leaves it unlikely, not impossible, in this season. In 2017-2018 it is far too weak. We first argued from depth: the effect was stronger below 300 m (+0.236) than above (-0.038).
   The later season does not show that difference, so we withdraw that argument. The effect also faded within hours, while a current of this region should last for days. That test passed only barely: the interval at 24 to 48 hours (-0.051 to 0.163) stops just below the main value.
   In the Bahamas the whales moved at 1 m/s. A 1964 survey reports near-bottom peaks of about 0.26 m/s ([source](../SOURCES.md#sautec-tongue-of-the-ocean-currents)).
   **A current that turns with the day** would escape the argument from fading, as @yesetsissenov pointed out, and would also give the negative value at 4 to 12 hours. The model has the turning currents that wind makes, but no tides. A tide would have to carry whales at 0.6 m/s, hundreds of metres down.
