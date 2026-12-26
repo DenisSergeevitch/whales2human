@@ -51,3 +51,19 @@ python -I experiments/stroke_repair.py S160W PAGES.npz --details
 from the repository root. Reconstruct selections from adjacent rows,
 verify neighbour ordering and explicitly rotate flags within each
 direction. Keep inputs and page arrays outside the tree.
+
+## Post hoc check of the four influential minutes
+
+Inserting any one of 14441, 14563, 14681 or 14682 turned the gain
+negative. All are 255b cues. The [#2964 audit](buzz-marks/README.md)
+found listed runs overlapping 116 of 117 lost minutes there. Check
+whether runs actually start in each of these four minutes. Use
+S429C clall.txt with the [same rules](buzz-marks/lists.py) for 255b:
+sort by seconds, first row at ties, ≥10 consecutive gaps strictly
+below 0.1 s, join retained runs ≤1 s apart and require median depth
+≥100 m over the joined span ignoring NaNs. Add the recorded
+[origin](buzz-marks/recordings.csv) 1568272302.4 Unix seconds to
+local time. Count starts in each half-open minute and repeat with
+origin −2 s and +2 s. Report a miss at any offset. This extra check
+cannot change annotations, the primary score or coverage. It uses
+the same deployment. No inference of arrival at the other whale.
