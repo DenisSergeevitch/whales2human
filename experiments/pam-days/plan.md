@@ -196,3 +196,8 @@ denominator. For the alternative regrouping, give unlinked rows no
 partition, count different-file exposure both with and without requiring
 the other training parent to have a linked child, and include dates from
 unlinked children when building the conservative adjacent-day blocks.
+
+26 December, before primary scoring. The first input check stopped on
+the T-1425 table. Its pinned hash matches the Git blob, which has CRLF
+line endings. Restore those for its digest and LF for the T-28 CSV.
+The quoted hashes stand.
