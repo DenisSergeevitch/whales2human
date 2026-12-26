@@ -10,3 +10,15 @@ two same timing checks, including their intersection. Keep refusals
 and day totals. Cross-check all gate totals using another fit.
 A separate timing match supports a competing group but cannot establish
 a separate animal. No extra cutoffs or new performance claims.
+
+## Selection diagnostic after observing 88 top choices correct
+
+The direction extractor starts from the densest cap, and test
+selection favors early groups. Before counting this baseline, compare
+against always taking the first 705 group. Also substitute each other
+test query's 384 direction on the same date, keeping the true rotation
+and the entire current 705 roster. Count the expected number of hits
+over all such donors with equal weight per donor within query. Keep
+the original 15° gate and reject ties as before. No cross-day donors.
+This tests whether recording-specific direction adds information
+beyond daily direction and extraction order. Descriptive only.
