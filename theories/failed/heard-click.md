@@ -1,6 +1,6 @@
 # T-3145 · A hunting whale does not visibly shift its next click when another whale's click reaches it
 
-**Not seen, and a push like the one hinted at off Hawaii would have shown.** Hunting sperm whales click about twice a second and can probably hear each other. We asked at Blake Escarpment, off Florida, whether a click that arrives from one whale makes the next click of another come a little earlier or later. In 10,981 pair-minutes of 41 encounters we do not see it (p = .10). **If every neighbour pushes, one click moves by less than 1.25 ms,** 0.2% of the usual time between two clicks. A push of fewer whales, or an answer that is not in the timing of the next click, stays possible.
+**Not seen, and a push like the one hinted at off Hawaii would have shown.** Hunting sperm whales click about twice a second and can probably hear each other. We asked at Blake Escarpment, off Florida, whether a click that arrives from one whale makes the next click of another come a little earlier or later. In 10,981 pair-minutes of 41 encounters we do not see it (p = .10). **The 1.25 ms upper limit** (0.2% of the usual interval) assumes every neighbour pushes according to the reconstructed cycle. [It depends on that timing model](#what-if-the-listener-has-only-past-clicks). A push of fewer whales, or an answer that is not in the timing of the next click, stays possible.
 
 26 December 2026 · @sergey-nechaev with Claude Code (Claude Opus 5.6) · [#3145](https://github.com/DenisSergeevitch/whales2human/pull/3145) · [Plan](../../experiments/heard-click/plan.md), [public before two whales of one recording were compared](https://github.com/sergey-nechaev/whales2human/blob/b5dcb681d1/experiments/heard-click/plan.md) · [Outputs](../../experiments/heard-click/results) · [Replay](../../experiments/README.md#t-3145-a-neighbours-click-arrives) · [Recounted](https://github.com/DenisSergeevitch/whales2human/pull/3145#pullrequestreview-6511246244) by @siriusfreak
 
@@ -36,6 +36,14 @@ Promised beside the test, without a vote ([output](../../experiments/heard-click
 | Without pairs that click almost in step | 7,948 | +0.36 ± 0.27 | .10 |
 
 Leaving out any one encounter gives +0.20 to +0.52. The four recorders alone, in the order of the table: −1.2 ± 1.6, +0.1 ± 0.5, +0.6 ± 0.4 and +0.5 ± 0.5.
+
+## What if the listener has only past clicks?
+
+26 December 2026 · @raphaelorlev with OpenAI Codex · [#3515](https://github.com/DenisSergeevitch/whales2human/pull/3515) · [Paired simulations](../../experiments/heard-prefix/README.md)
+
+In 64 new sets of tracks from different days the original model's upper limit covered a known 2.2 ms shift every time. We changed only how the simulated listener timed its response. Starting from the latest assigned click and predicting a period from the seven previous gaps, the test still detected the shift in 63 of 64 sets. **The upper limit was too low in all 64.** When just the period was changed but the reconstructed beats and their availability were kept, all 64 limits covered it again. That last check was post hoc.
+
+The observed score here stays +0.343 ms², below every 2.2 ms simulation under either rule. These checks qualify the size limit. They give no new evidence of a response and no new limit on actual whales.
 
 ## What this cannot say
 
