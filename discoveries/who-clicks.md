@@ -44,6 +44,8 @@ In brackets: 95% of draws with whole nights drawn again. p: how often chance alo
 
 [Output](../experiments/who-clicks/result.txt) · [the same scores by a second program](../experiments/who-clicks/recount.txt) · [plan, with every change before the score](../experiments/who-clicks/plan.md) · [tables and replay](../experiments/who-clicks/README.md)
 
+[Fixed pairs on WhaleSonic](../experiments/id-bandcopy-next.md) · #3094. When the only two clear references were chosen before examining the following minute, the 0.100 ms spacing rule recovered 94 of 114 bearing matches and accepted 53 of 116 bearings at least 3° from both. [Checking for shared samples](../experiments/id-bandcopy-paired.md) left 12 of 29 outside bearings accepted in the restricted comparison. [Other evenings at the same site](../experiments/id-bandcopy-next-evenings.md) supplied substitute queries. The same pairs accepted 27.8% of them, weighting each pair by its original outside count. A different evening rules out the same encounter minute, but a whale could return. Neither rate measures errors in naming individuals or tells us how many whales moved.
+
 ## How we tried to break it
 
 | Is it really... | Question 1 | Question 2 |
@@ -95,6 +97,8 @@ In brackets: 95% of draws with whole nights drawn again. p: how often chance alo
 | Equally fast, within 10% | Of the smaller pace: 88 of 96, 168 of 205 | Of the other whale's: 91 of 100, 179 of 216 |
 
 ## Codas off Hawaii
+
+[End agreement audit](../experiments/id-bandcopy-centre.md) · [#3094](https://github.com/DenisSergeevitch/whales2human/pull/3094) · @alitsvin. Allowing both end estimates to lie within 0.1 ms of a common centre gives 47 of 53, again tied with the last readable direction. All 45 shared answers keep their direction. The comparison uses the query direction to choose the alternatives. [Choosing alternatives from earlier calls alone](../experiments/id-bandcopy-history.md) exposes a gap in the archived measurements. Only one of twelve calls outside both directions had all three measurements in the archive. [Recovery](../experiments/id-bandcopy-recover.md) brought this to eleven, all below the quality requirement for a choice.
 
 [T-1539](../experiments/hawaii-codas-card.md) lists codas on NOAA's towed array of 2017 with the direction they came from. Two whales call from two directions, and a coda follows from one of them. Is its spacing nearer to that of the whale in the same direction? The direction is given in ms: how much later a click reaches one end of the line than the other, 15 to 28 ms at most.
 
