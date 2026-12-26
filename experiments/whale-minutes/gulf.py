@@ -12,10 +12,10 @@ recorders of our own table that lie here. The 20 days with most whales at AE2202
 2024) every third day from June to September, because ship positions reach it on some summer days only. In 2022 that gave two usable ships, so there every day.
 
 gulf/                     ships-heard.csv.gz and ships-passed.csv.gz by his plan: his three sets, the first 16 ships of each recorder
-gulf/all, gulf/ours       every ship of his days and of the rings around them; every ship of our 20 days
+gulf/all, gulf/ours       every ship of his days and of the rings around them; every ship of our days
 gulf/recordings.csv       to which set a recording belongs, and which place its ship has in the order: set by set, in each the nearest first
-gulf/recorders.csv        places and depths from the archive. Arms from the clicks of whales, 160 recordings for each recorder (place.py arms). swapped: the level hydrophones stand the
-                          other way round than at the recorders further south. Whales cannot tell that, ships can"""
+gulf/recorders.csv        places and depths from the archive, north from gulf/north.txt. Arms from the clicks of whales, 160 recordings for each recorder (place.py arms).
+                          swapped: the level hydrophones stand the other way round than at the recorders further south. Whales cannot tell that, ships can"""
 
 import collections
 import csv
