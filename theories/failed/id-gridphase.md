@@ -1,6 +1,6 @@
 # A half-second shift changed recovery of 530 Remote and 152 S04 marks
 
-T-2268 · [#2268](https://github.com/DenisSergeevitch/whales2human/pull/2268) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
+T-2268 · [#2268](https://github.com/DenisSergeevitch/whales2human/pull/2268) · @alitsvin with Codex · corrected replay [#3455](https://github.com/DenisSergeevitch/whales2human/pull/3455) · [T02](../current/shared-rhythm.md)
 
 Do individual marks survive a half-second shift of the counting grid?
 
