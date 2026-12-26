@@ -1,0 +1,5 @@
+800 exhaustive comparisons passed
+2092 full M possible required skipA skipB 161 171 152 20 19
+2092 K M possible required skipA skipB 153 156 150 6 6
+2173 full M possible required skipA skipB 267 285 249 57 60
+2173 K M possible required skipA skipB 217 221 213 13 13
