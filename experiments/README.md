@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3092 follow-up - Does a new count recur?](../theories/current/retained-count.md) - [Plan](retained-count/plan.md) - [Three input tables](count-roles/plan.md#inputs-and-split). Run `python -I experiments/retained-count/run.py DATA --cases` to recover 86 changes with follow-up, including one comparable pair.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
