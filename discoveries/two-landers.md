@@ -2,7 +2,7 @@
 
 Nearly all we know about who hunts near whom at Blake Escarpment rests on distances from one lander at a time, read from the echo of each click off the sea floor. For two weeks in 2019 two landers stood side by side there and heard the same whales. **Seen from both, 235 whales are 0.98 times as far away as the echoes say (0.85 to 1.05), where 1 is right.** The planned test asked for an interval between 0.80 and 1.25.
 
-[NEW] · owner @abarsegov, with a Claude Code agent. [Plan](../experiments/two-landers/plan.md) public as [`ff83011f6`](https://github.com/abarsegov/whales2human/commit/ff83011f634d09db0fea5d5eca2191281a6bbc51) before the score. It is a test of our ruler. It says nothing about what whales do.
+T-3512 · owner @abarsegov, with a Claude Code agent ([#3512](https://github.com/DenisSergeevitch/whales2human/pull/3512)). [Plan](../experiments/two-landers/plan.md) public as [`ff83011f6`](https://github.com/abarsegov/whales2human/commit/ff83011f634d09db0fea5d5eca2191281a6bbc51) before the score. It is a test of our ruler. It says nothing about what whales do.
 
 ![Each dot is a whale. How differently the two landers see it, against what the distance of the echoes foretells. The dots lie along the line.](../experiments/two-landers/two-landers.png)
 
