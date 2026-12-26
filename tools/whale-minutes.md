@@ -40,6 +40,7 @@ This is a first screen and no proof that a row is a sperm whale. Where `kind` is
 | `recordings` | a recording that we listened to, most of them 5 or 9 minutes long, up to 19 | 58,609 |
 | `whales` | a whale in a recording | 15,832 |
 | `minutes` | such a whale in one minute | 77,699 |
+| `pairs`, [made in some seconds](#which-whales-clicked-in-the-same-minute) | two whales of one recording, in one minute in which both clicked | 48,633 |
 | `slow` | five or more clicks some 4 to 8 seconds apart, as males make them. We do not know how many are chance. In [an earlier test](../discoveries/slow-click-listeners.md#tried-to-break-it) 241 of 737 such rows were still there after every click had been moved by up to 2 s | 2,319 |
 
 Every folder has one file for each of the 32 deployments. The tables call a deployment `recorder`: `BLE2018-384` is the device 384, laid at Blake Escarpment in 2018. [recorders.csv](../experiments/whale-minutes/recorders.csv) says where each lay, as far as that is published. [days.csv](../experiments/whale-minutes/days.csv) says [what kind of animal](#are-they-all-sperm-whales) was probably heard on each day with a whale.
@@ -79,6 +80,10 @@ Times are UTC. A recording belongs to the hour and the day in which it begins. M
 | | `pulses` | time between the pulses inside a click, ms. It grows with the length of the whale. Empty if it is not clear, with fewer than 60 clicks, if the clicks are not nearly those that we had followed while we listened, and always at 8 kHz. 7,452 whales have it |
 | `minutes` | `minute` | counted from the beginning of the recording, the first is 0. The first and the last minute of a track are often not full, and the last one of a recording can be short. A half minute at the end is left out, so the clicks of the minutes can add up to less than those of the whale |
 | | `clicks`, `interval`, … | the same for this minute alone. A whale can be silent in it: then `clicks` is 0, and the bearing is worked out from the half minutes around it. An interval belongs to the minute in which it ends, and `interval` needs 5 steady ones |
+| `pairs` | `a`, `b` | the numbers of the two whales in this recording, the lower one first. Each two are there once for a minute |
+| | `side` | bearing of `b` less that of `a`, from -180 to 180, degrees |
+| | `angle` | the angle between their directions from the recorder, with bearing and height, degrees |
+| | `metres`, `deeper` | the straight distance between them, depth included, and the depth of `b` less that of `a`, m. Empty unless both have a depth and a range in this minute |
 | `slow` | `begin`, `end`, `clicks` | first and last slow click, s from the beginning of the recording, and how many |
 | | `gap`, `scatter` | usual time between them (of gaps from 3.5 to 9 s), s, and by which share a gap differs from those around it |
 | `days.csv` | `with_pulses`, `jasco_…`, `kind` | how many of the whales of the day have `pulses`. For the others see [below](#are-they-all-sperm-whales) |
@@ -86,6 +91,20 @@ Times are UTC. A recording belongs to the hour and the day in which it begins. M
 | | `corner`, `x_cm`, `y_cm`, `up_cm` | the hydrophone in which the three arms meet, and their lengths |
 | | `lean`, `toward` | how far the upright arm leans, degrees, and on which bearing the true upright lies. 0 also where we could not measure it |
 | `moved.csv` | `from`, `lean`, `toward` | the same for a recorder that leaned another way from this day on |
+
+### Which whales clicked in the same minute?
+
+**Two whales of one recording need not have been there at the same time.** The rows of `whales` make 17,503 pairs within a recording, and 4,314 of them were never followed at the same time. So ask `pairs`, which has only minutes in which both clicked. This table is not stored here. The [program](../experiments/whale-minutes/pairs.py) makes it from `minutes` in some seconds, with the standard library alone:
+
+```sh
+python3 experiments/whale-minutes/pairs.py      # expect 48633 rows, 13908 of them with a distance
+```
+
+```python
+together = table("pairs").groupby(["recorder", "recording", "a", "b"]).agg(minutes=("minute", "size"), angle=("angle", "median"), metres=("metres", "median"))
+```
+
+These are 12,848 pairs in 2,970 recordings, and 4,814 of them have a distance. Another 341 pairs were followed together and are not in it. 275 of them share only a half minute at the end of a track, which `minutes` leaves out, and in the shared minutes of the other 66 one of the two is silent. Nothing is left out because of the day, the recording or the angle. So take those that you trust, for both whales. No angle proves two animals, and in 739 pairs the middle one is under 6 degrees. The same minute is not the same second. And a distance is as rough as the depths and ranges of both ([below](#what-the-tables-cannot-say)).
 
 ## Are they all sperm whales?
 
@@ -205,6 +224,7 @@ A pattern that you find in the tables is a lead. It is no confirmation, whatever
 | What do slow clicks do? Only the three recorders at the Northeast Channel | [#1681](../theories/current/slow-groups.md), [#2038](../discoveries/slow-click-listeners.md), [#2122](../discoveries/slow-click-audience.md), [#2619](../theories/current/slow-click-answers.md), [#2748](../theories/current/slow-two-ways.md), [#2759](../theories/failed/slow-or-silent.md), open: [#2105](https://github.com/DenisSergeevitch/whales2human/pull/2105) |
 | Can one hydrophone, or the pulses, tell who clicks? | [#1435](../theories/current/adeon-click-attribution.md), [#1570](../theories/current/id-adeonline.md), [#1857](../experiments/adeon-spacing/README.md), [#1858](../theories/current/adeon-timescale-decay.md), [#2222](../theories/current/adeon-wideband-ipi.md), [#2686](../discoveries/who-clicks.md#a-first-look-in-another-ocean) |
 | Time of day, tide, current, instruments | [#1977](../theories/current/tide-depth.md), [#2135](../discoveries/whales-or-instruments.md), open: [#2273](https://github.com/DenisSergeevitch/whales2human/pull/2273) |
+| How do hunting buzzes end? | [#3287](../theories/current/buzz-ends-in-sound.md) |
 
 ## Make it again
 

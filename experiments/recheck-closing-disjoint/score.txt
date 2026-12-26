@@ -1,0 +1,86 @@
+S02 eligible 354, forecasts 285, hits 268, forecast dates 47
+S02 eligible rows on uncertain dates: 0
+S02 candidate pairs 249, distinct peers 91, max reuse of one peer 15
+
+== R: reproduction of #2656 ==
+All: matched 123/129 vs 105.17 on 28 dates; disjoint pairs 71, extra hits +6 to +10
+    1985-04-16: forecasts 2, pairs 5, max set 2, +0 to +0
+    1989-04-20: forecasts 1, pairs 2, max set 1, +0 to +0
+    1989-05-02: forecasts 2, pairs 5, max set 2, +0 to +1
+    1999-10-23: forecasts 7, pairs 13, max set 5, +0 to +0
+    2000-07-31: forecasts 5, pairs 9, max set 3, +0 to +0
+    2000-08-05: forecasts 29, pairs 63, max set 12, +0 to +0
+    2000-08-06: forecasts 10, pairs 20, max set 4, +0 to +0
+    2000-08-07: forecasts 1, pairs 1, max set 1, +0 to +0
+    2007-02-09: forecasts 1, pairs 1, max set 1, +1 to +1
+    2007-05-26: forecasts 3, pairs 3, max set 2, +0 to +0
+    2007-10-11: forecasts 4, pairs 8, max set 3, +1 to +2
+    2007-10-15: forecasts 1, pairs 1, max set 1, +0 to +0
+    2008-06-13: forecasts 6, pairs 6, max set 1, +0 to +0
+    2008-09-20: forecasts 1, pairs 2, max set 1, +1 to +1
+    2008-09-23: forecasts 3, pairs 5, max set 2, +1 to +2
+    2008-09-25: forecasts 2, pairs 2, max set 1, +0 to +1
+    2011-10-03: forecasts 1, pairs 1, max set 1, +0 to +0
+    2013-02-11: forecasts 16, pairs 37, max set 6, +1 to +1
+    2013-02-13: forecasts 1, pairs 3, max set 1, +0 to +0
+    2013-02-15: forecasts 19, pairs 44, max set 9, +1 to +1
+    2013-02-16: forecasts 2, pairs 2, max set 2, +1 to +1
+    2013-02-17: forecasts 4, pairs 6, max set 2, +0 to +0
+    2013-04-10: forecasts 1, pairs 1, max set 1, -1 to -1
+    2013-04-11: forecasts 1, pairs 1, max set 1, +0 to +0
+    2013-05-22: forecasts 2, pairs 2, max set 2, +0 to +0
+    2014-03-30: forecasts 2, pairs 4, max set 2, +0 to +0
+    2014-05-16: forecasts 1, pairs 1, max set 1, +0 to +0
+    2014-05-17: forecasts 1, pairs 1, max set 1, +0 to +0
+Without GAL 2013: matched 80/85 vs 71.17 on 21 dates; disjoint pairs 49, extra hits +4 to +8
+Without JPN_Og 2007-08: matched 115/118 vs 104.33 on 23 dates; disjoint pairs 63, extra hits +3 to +4
+Without both: matched 72/74 vs 70.33 on 16 dates; disjoint pairs 41, extra hits +1 to +2
+All, every eligible peer: matched 123/129 vs 106.26 on 28 dates; disjoint pairs 79, extra hits +6 to +13
+Without both, every eligible peer: matched 72/74 vs 69.96 on 16 dates; disjoint pairs 45, extra hits +2 to +3
+(one-date removal base): matched 123/129 vs 105.17 on 28 dates; disjoint pairs 71, extra hits +6 to +10
+Minimum after removing each matched date: +5 to +7
+
+== B1: recent-tempo rival (gap before trigger within 10 ms) ==
+B1 All: matched 62/64 vs 60.33 on 19 dates; disjoint pairs 41, extra hits +1 to +2
+    1985-04-16: forecasts 1, pairs 2, max set 1, +1 to +1
+    1989-04-20: forecasts 1, pairs 2, max set 1, +0 to +0
+    1989-05-02: forecasts 2, pairs 5, max set 2, +0 to +1
+    1999-10-23: forecasts 1, pairs 1, max set 1, +0 to +0
+    2000-07-31: forecasts 4, pairs 5, max set 3, +0 to +0
+    2000-08-05: forecasts 19, pairs 31, max set 8, +0 to +0
+    2000-08-06: forecasts 3, pairs 5, max set 3, +0 to +0
+    2000-08-07: forecasts 1, pairs 1, max set 1, +0 to +0
+    2007-10-15: forecasts 1, pairs 1, max set 1, +0 to +0
+    2008-06-13: forecasts 4, pairs 4, max set 1, +0 to +0
+    2011-10-03: forecasts 1, pairs 1, max set 1, +0 to +0
+    2013-02-11: forecasts 8, pairs 20, max set 4, +0 to +0
+    2013-02-13: forecasts 1, pairs 1, max set 1, +0 to +0
+    2013-02-15: forecasts 9, pairs 17, max set 6, +0 to +0
+    2013-02-16: forecasts 1, pairs 1, max set 1, +1 to +1
+    2013-02-17: forecasts 3, pairs 4, max set 2, +0 to +0
+    2013-05-22: forecasts 1, pairs 1, max set 1, -1 to -1
+    2014-03-30: forecasts 2, pairs 3, max set 2, +0 to +0
+    2014-05-17: forecasts 1, pairs 1, max set 1, +0 to +0
+B1 Without both (not a vote): matched 40/41 vs 39.33 on 13 dates; disjoint pairs 26, extra hits +0 to +1
+B1 comparisons within 1e-9 s of the 10 ms limit (any peer status): 14
+
+== B2: leave one location out ==
+B2 without loc BOW: matched 122/128 vs 104.17 on 27 dates; disjoint pairs 70, extra hits +6 to +10
+B2 without loc ESP: matched 78/84 vs 60.17 on 24 dates; disjoint pairs 51, extra hits +6 to +10
+B2 without loc GAL: matched 72/76 vs 63.83 on 15 dates; disjoint pairs 40, extra hits +4 to +7
+B2 without loc JPN_Ku: matched 114/120 vs 96.17 on 26 dates; disjoint pairs 68, extra hits +6 to +10
+B2 without loc JPN_Og: matched 115/118 vs 104.33 on 23 dates; disjoint pairs 63, extra hits +3 to +4
+B2 without loc MID: matched 122/127 vs 104.17 on 27 dates; disjoint pairs 69, extra hits +6 to +10
+B2 without loc MNP: matched 122/128 vs 105.17 on 27 dates; disjoint pairs 70, extra hits +5 to +9
+B2 without loc SOC: matched 116/122 vs 98.17 on 27 dates; disjoint pairs 66, extra hits +6 to +10
+
+== B3: S05 birth encounter ==
+S05 eligible 96, forecasts 84, hits 79; eligible rows sharing a time: 6 [1243, 2005, 2006, 2111, 4792, 4793]
+S05 withheld: eligible 90, forecasts 79, hits 74
+B3 S05 withheld, nearest three: matched 69/73 vs 38.83 on 1 dates; disjoint pairs 27, extra hits +4 to +12
+S05 without withholding (not a vote): matched 72/76 vs 42.17 on 1 dates; disjoint pairs 31, extra hits +7 to +12
+S05 withheld + B1 rival (not a vote): matched 35/36 vs 28.50 on 1 dates; disjoint pairs 23, extra hits +4 to +9
+S05 withheld, every eligible peer (not a vote): matched 69/73 vs 35.91 on 1 dates; disjoint pairs 39, extra hits +3 to +26
+
+== Verdict ==
+survives
