@@ -169,3 +169,30 @@ and recount the decisive joins from the original tables.
 python3 -I experiments/pam-days/audit.py "$PAM" "$RUNS" "$XLSX" "$OUT"
 python3 -I experiments/pam-days/check.py "$PAM" "$RUNS" "$XLSX" "$OUT"
 ```
+
+## 26 December · Source revision and implementation notes
+
+After the plan and schema check, **before the primary author ran the
+overlap score**, we saw 105,952 short rows and a BAL_4 prefix outside
+the eight current sources. An independent check had already reproduced
+the classifier splits, found 1,990 unlinked rows and reported 156 extra
+BAL_4 parents in an earlier 7,824-file release. Treat that explanation
+as retrospective. Check it directly. Compare both sides of the 30 April
+edit by exact filename, Dataset, Label and numeric SNR_999 versus PMR.
+Track the parent membership of every short clip through this edit. Both
+snapshots have the *same* short-clip Git blob as today's release.
+
+| Additional file in RUNS | Commit for files/4minDataset.csv | SHA-256 |
+| --- | --- | --- |
+| 4min-6f3a1e2f.csv | `6f3a1e2f5285f8593802790a1022f02a709879ef` | `1762a79091af15b583c868595b20923a9737e4a28a9c297ca06e19a1207c4ca7` |
+| 4min-8ef6e919.csv | `8ef6e919f982f28742274f3789afdd4495062685` | `4e74cef36467979470efc8668cac435945e021b370673fd45dfae70395bd909e` |
+
+Retain every short input before permutation. For scaling only, after
+taking the 85% prefix, use the [configured source list](https://github.com/laiagf/WeakDetector/blob/63e11b491d613bc3564c77f24f67f218d8e0288e/weakDetector/config.py)
+as in mm.py. It omits BAL_4. As a separate stress test first remove
+all unlinked short rows, then permute the remaining list with seed 1.
+Report exact-parent training exposure again. Preserve the primary
+denominator. For the alternative regrouping, give unlinked rows no
+partition, count different-file exposure both with and without requiring
+the other training parent to have a linked child, and include dates from
+unlinked children when building the conservative adjacent-day blocks.
