@@ -10,6 +10,13 @@ the clocks separately for each date, without using the joining
 indicator, beat that rule in hindsight. And on the last year's 17
 joined opportunities the proposed adjustment lost.
 
+**The same forecasts need no joining label.** On all 767 decisions
+with an outcome, the rule can instead halve the odds of another
+non-wearer start if the last start was credited to a non-wearer.
+Even a single threshold on time since that side started suffices
+by design. This [post-score check](../../experiments/mark-odds/recency.txt)
+limits what a successful forecast could tell us.
+
 This is a comparison of predictions for annotated starts. A high
 score against particular relative rates does not establish that
 a whale heard a call or yielded a turn. The dates were examined
@@ -70,8 +77,10 @@ the surrounding histories still matters.
 
 Compare the given p to q=p/(2−p), which cuts the odds of C in
 half. On a C mark multiply by 1/(2−p). On a W mark multiply by
-2/(2−p). These are likelihood ratios of the alternative over the
-boundary model. Start a separate product at one for each arm.
+2/(2−p). These are stepwise likelihood ratios of the alternative
+over the boundary model. Condition on each arrival time as it is
+revealed. Future times can depend on this mark and are not given
+in advance. Start a separate product at one for each arm.
 
 The original conditional null allows the actual chance of C to
 be **at least p** at every opportunity given the observed history
@@ -140,8 +149,8 @@ is also the combined gain against the unadjusted model.
 Against free date corrections the ratio is 0.091, below the
 follow-up target of 20. Dropping both influential dates gives
 −1.75 log units with the original clocks, +0.82 with them removed
-from training too. The last-side comparison can absorb part of
-the joining definition itself. Highly flexible fits can overfit.
+from training too. The last-side comparison includes the proposed
+rule exactly on this sample, as shown below. Flexible fits can overfit.
 Giving **both** models a free retrospective shift per date favors
 the joined rule by 10.57 log units. That descriptive comparison
 has no one-pass interpretation.
@@ -155,7 +164,9 @@ We predicted that training instead on all undisputed starts would
 cut the joined log gain by more than half. It fell from 18.22 to
 13.11, short of that prediction. Before adding .01 to the rates,
 the number of joined opportunities with zero W rate fell from 57
-to 30. The 2016 subset still lost.
+to 30. The 2016 subset still lost. Against the best per-date
+corrections the combined result changed sign under this training
+choice, to +1.165 log units (ratio 3.21, still below 20).
 
 The proposed alternative also tried learning a date correction as
 marks arrived, with a fixed five-point prior reset each date. Its
@@ -165,7 +176,40 @@ fell short of 20. The corresponding ratios without the join rule
 were below one, as required by construction.
 [Training and adaptation scores](../../experiments/mark-odds/transfer.txt)
 
+### Two equivalent rules found after scoring
+
+Let a be the age of the most recent C at the decision time s+1.
+Every retained opening requires a prior C from s−15 to s−.010.
+A C less than .010 seconds from s excludes the opening. If there
+are C starts from s+.010 through s+1 but all are apparent copies,
+the opening is excluded too. Thus on the retained set:
+
+- Joined implies a ≤ .990 seconds.
+- Plain implies a ≥ 1.010 seconds.
+
+Halving C odds when a < 1 reproduces the rule for every eligible
+opening, even if another W starts within the second. **No larger
+sample using this screen can separate these two rules.**
+
+A second equality is empirical. No successive W starts were at
+most one second apart within a recording here. The last side at
+the decision was C for all 249 joined marks and W for all 518
+plain marks. The 8 and 32 missing outcomes obey the same split.
+It also holds under the original T-1806 screen on 806 scored and
+40 unscored openings, which overlap these data. The date and
+last-side competitor can simply set its log-odds shift to −log 2
+for last C and zero for last W on every date. Its fitted score
+therefore cannot lose to the proposed rule here.
+[Calculation](../../experiments/mark-odds/recency.py) ·
+[Counts](../../experiments/mark-odds/recency.txt)
+
 ## What could settle this?
+
+To distinguish the last-side rule, seek cases with the same last
+side but different opening histories. To separate overlap from
+recency, change the design. For instance, at matched ages of C,
+vary whether W was still producing clicks when C began. Verify
+durations and coverage independently of the next mark.
 
 Test a fixed relative-rate model and a single recalibration rule
 on new dated sequences. Keep verified start times, identities,

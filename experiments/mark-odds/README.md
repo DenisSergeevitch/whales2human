@@ -92,8 +92,11 @@ after seeing W instead gives expectation 7/6.
 
 For each post-score competitor in [relative.md](relative.md), score
 the proposed alternative q on joined marks, p on plain ones. Compare
-its joint likelihood to the highest likelihood among the allowed
-competitors fitted using those same marks. For a fixed null parameter
+its product of sequential mark probabilities to the largest such
+product among competitors fitted using those same marks. At each
+step condition only on the past and the current arrival time.
+Conditioning instead on the entire vector of arrival times could
+change the law of earlier marks. For a fixed null parameter
 that gives the true conditional mark law, the ratio with the
 maximized denominator cannot exceed the ratio using that true law.
 This latter product has conditional mean one for a predictable
@@ -128,6 +131,17 @@ the realized marks telescopes to the prior average likelihood of the
 five paths. This second calculation checks the update on every date.
 [Adaptive outputs](transfer.txt) · [Fixed shifts](profile.txt)
 
+## Post-score check of what the indicator encodes
+
+[recency.py](recency.py) rebuilds both screens from the original
+reader. At each decision it looks back through all onsets in the
+recording using printed decimal times. It checks a logical gap in
+C ages around one second and counts mismatches for a rule that
+uses just the last credited side. The latter equality depends on
+the observed W spacing. Both results include openings without a
+scored next event. [Counts](recency.txt) ·
+[Derivation](../../theories/current/mark-odds.md#two-equivalent-rules-found-after-scoring)
+
 ## Inputs, credit and replay
 
 Set D to an external directory with **retagged.csv**, the unchanged
@@ -155,7 +169,7 @@ P=experiments/after-overlap/score.py
 for a in trees tests; do
     python3 -IB "$E/$a.py" | diff -u "$E/$a.txt" -
 done
-for a in score profile transfer; do
+for a in score profile transfer recency; do
     python3 -IB "$E/$a.py" "$D" "$P" | diff -u "$E/$a.txt" -
 done
 python3 -IB "$E/compare.py" "$D" "$P" "$A" | diff -u "$E/compare.txt" -
