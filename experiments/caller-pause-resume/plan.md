@@ -90,6 +90,12 @@ S1 pause floor 20 s instead of 10 s; S2 depth floor 200 m; S3 cue window (t − 
 
 A separate program written from this text, not from the first program, recomputes the qualifying counts, the cue counts and G on the later dates.
 
+## Dated notes, settled while coding, before scoring (2026-12-26)
+
+- In `clall.txt` the name `sw16_134a` is a Norway 2016 male (ListOfTagsUsed row 88). The Dominica tag of 13 May 2016 is listed as `sw16_134ad` (row 89). The S19A/S06 tag sw16_134a is joined to `sw16_134ad`. The depth check of the plan still applies to it.
+- sw16_133a has no `TagOnTime` in S19A, so the dual-credit check cannot test its codas. This is printed as a limit, not filled in.
+- The bootstrap and the rotation null use the coefficients frozen on development. The rotation keeps each tag's own-coda pattern and moves it as a whole, so it keeps bout structure.
+
 ## Closest work
 
 - Merged [T-2152 · coda then hunt](../../theories/failed/coda-then-hunt.md): own coda on the way down and the start of the first search clicks; used all 21 Dominica tags to make its rule (descents before the first click; this plan uses pauses after it).
