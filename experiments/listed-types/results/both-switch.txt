@@ -1,0 +1,21 @@
+switch, reading: file, kinds: listed
+2971 steps of 245 voices, 3164 pairs of steps, by date {'sw061': 2390, 'sw078': 122, 'sw085': 193, 'sw090': 127, 'sw091': 51, 'sw100': 103, 'sw106': 58, 'sw133': 61}
+joint change: correlation -0.043; dates equal +0.103 [+0.006, +0.212], 6/8 dates, pooled after rotation -0.007, p 0.9385
+the other voice changes +3.3 points more often when one does, rotated +4.2, p 0.6372
+same kind after a joint change: 0.176 of 323, rotated 0.147, p 0.1824
+  sw061 -0.09, sw078 +0.04, sw085 +0.20, sw090 +0.04, sw091 +0.01, sw100 -0.01, sw106 +0.38, sw133 +0.25
+names: {'named': 3737, 'not in the table': 89}
+switch, reading: numbers, kinds: listed
+2896 steps of 289 voices, 1897 pairs of steps, by date {'sw061': 1133, 'sw078': 122, 'sw085': 193, 'sw090': 127, 'sw091': 51, 'sw100': 93, 'sw106': 58, 'sw133': 61}
+joint change: correlation +0.050; dates equal +0.130 [+0.030, +0.244], 6/8 dates, pooled after rotation +0.000, p 0.0400
+the other voice changes +8.5 points more often when one does, rotated +4.9, p 0.1009
+same kind after a joint change: 0.165 of 139, rotated 0.178, p 0.6427
+  sw061 -0.00, sw078 +0.04, sw085 +0.24, sw090 +0.05, sw091 +0.01, sw100 -0.02, sw106 +0.44, sw133 +0.28
+names: {'named': 3737, 'not in the table': 89}
+switch, reading: talk, kinds: listed
+2866 steps of 302 voices, 1590 pairs of steps, by date {'sw061': 826, 'sw078': 122, 'sw085': 193, 'sw090': 127, 'sw091': 51, 'sw100': 93, 'sw106': 58, 'sw133': 61}
+joint change: correlation +0.077; dates equal +0.144 [+0.039, +0.267], 7/8 dates, pooled after rotation +0.001, p 0.0080
+the other voice changes +10.5 points more often when one does, rotated +6.3, p 0.0640
+same kind after a joint change: 0.169 of 130, rotated 0.170, p 0.5037
+  sw061 +0.02, sw078 +0.04, sw085 +0.25, sw090 +0.05, sw091 +0.01, sw100 -0.01, sw106 +0.48, sw133 +0.31
+names: {'named': 3737, 'not in the table': 89}
