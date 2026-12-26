@@ -58486,6 +58486,7 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 python3 -I experiments/head_tail.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --may-dir "$D/S04" --out experiments/head-tail/results.txt
 python3 -I experiments/head_tail_posthoc.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --may-dir "$D/S04" --out experiments/head-tail/posthoc.txt
 python3 -I experiments/head_tail_check.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --may-dir "$D/S04" --main experiments/head-tail/results.txt --posthoc experiments/head-tail/posthoc.txt --out experiments/head-tail/check.txt
+python3 -I experiments/head_tail_review.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/head-tail/review.txt
 ```
 
-Expect `tau ... = 0.5310`, `VERDICT (plan): INCONCLUSIVE` with `plants still meeting 'ruled out' ...: 200/200`, post hoc `observed non-wearer H = 2` against `about 35.4`, and `ALL MATCH`. Seeds are fixed. The main run takes a few minutes. No manual step. Dates used: all 14 S19A dates (sw133b left out, no `Focal`) and 20 and 23 May 2018; none is new.
+The last line was added after review (post hoc) and expects `plants still 'ruled out' 50/50` and `E -0.0197` without sw061b on 2015-03-02. Expect `tau ... = 0.5310`, `VERDICT (plan): INCONCLUSIVE` with `plants still meeting 'ruled out' ...: 200/200`, post hoc `observed non-wearer H = 2` against `about 35.4`, and `ALL MATCH`. Seeds are fixed. The main run takes a few minutes. No manual step. Dates used: all 14 S19A dates (sw133b left out, no `Focal`) and 20 and 23 May 2018; none is new.

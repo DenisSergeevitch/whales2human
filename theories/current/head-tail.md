@@ -1,7 +1,9 @@
 # T03 · Head or tail: is a short call from another whale a longer call that lost its last click?
 
 @aklto · Claude Code (Claude Opus 5.5) · [plan](../../experiments/head-tail/plan.md)
-committed in `07e5bfae5` before any shape was computed · part of
+committed in `07e5bfae5` before any shape was computed (a first run
+then stopped while loading, on a row with a missing gap; the dated
+note `c9250352c` came before any result was printed) · part of
 [where a call ends](endings.md) · Stage 1 *Hear*, check *settled*:
 **not passed**.
 
@@ -13,6 +15,10 @@ calls by other whales look like a 1+1+3 without its last click, where
 about **35** more were expected if lost last clicks made up a third of
 their excess. Most of their four-click calls are a regular type (`4R2`:
 141 classed I plus 75 unmatched, of 239), and 207 of the 239 are on one tag on one day.
+**After review:** without that tag-day, other whales have no excess of
+four-click calls at all (E −0.0197), so the question rests on one
+recording. Post hoc, at most about 11 calls (0.87% of their 1+1+3)
+can have lost a last click in a way the tighter rule sees.
 
 ## The question
 
@@ -86,10 +92,11 @@ L.
   The two H calls are labelled `1+31`.
 * May 2018: H 0 in both roles.
 
-So on these tags the extra short calls of other whales are not
-1+1+3 calls cut at the end. This was found after the score and on
-dates that have been used before, so it is a description, not a
-test.
+So few of the short calls of other whales have the shape of a 1+1+3
+cut at the end. This was found after the score, with thresholds chosen
+after the planned result, on dates that have been used before. It is a
+description, not a test, and it says nothing about the regular calls
+and the 94 unmatched ones.
 
 ## What this does not show
 
@@ -104,11 +111,45 @@ test.
 * **No two tags list the same four-click call** (0 of 312 within 2 ms
   on another tag of the day), so duplicate views do not drive the
   counts. No tables were joined, so no clock offset enters.
-* The independent recount ([check](../../experiments/head-tail/check.txt))
-  repeats every count and Δ above, but not the random draws (date
-  intervals and plants).
-* The rule under test is not fitted on these dates, but every S19A
-  date has been used by other studies; none is new.
+* The first recount ([check](../../experiments/head-tail/check.txt))
+  repeated the class counts and Δ of the primary, later-date, May and
+  post hoc rows. After review a second one ([review](../../experiments/head-tail/review.txt),
+  same separately written code) also recomputes E, E/3, the date
+  bound with its own resampler, its own 50 plants (50 of 50 still read
+  "ruled out", 1.9% classed H, so again **inconclusive**), the
+  size-matched check, the duplicate count and the tag-day share. Both
+  use the same candidate shapes and tolerance as the plan; they check
+  the arithmetic, not the choice of rule.
+* The tolerance and templates come from the 1+1+3 calls of the same
+  dates (the tolerance from the seven development dates, which are
+  scored too). They describe the spread of real 1+1+3 calls, not the
+  outcome, but nothing here is out of sample, and every S19A date has
+  been used by other studies.
+
+## After review (post hoc, 2026-12-26)
+
+A reviewer who did not see our reasoning raised these points; the
+numbers are in [review.txt](../../experiments/head-tail/review.txt).
+
+* **The premise is one recording.** sw061b on 2015-03-02 holds 207 of
+  the 271 four-click calls of other whales (207 of the 239 on dates
+  with a template). Without it, other whales have 32 four-click calls
+  per 782 1+1+3 and wearers 33 per 544: E −0.0197. The faint-tail
+  question here is really a question about that one tag-day, where
+  S19A's label 2 is known to pool many whales.
+* **The date interval of Δ is nearly empty.** H is 0 in both roles on
+  every date, so the bound comes from five tail matches on two dates.
+  The later-date clause of the verdict (0.0000 against 0.0079) rests
+  on 3 calls and could not fail.
+* **How many could have lost a last click?** With 2 head matches by
+  the post hoc rule, the one-sided 95% Poisson bound is 6.30; divided
+  by that rule's planted recall (0.580) this is about 10.9 calls, 0.87%
+  of 1,246. The plants delete clicks from labelled 1+1+3 calls without
+  adding timing noise, so the true recall is probably lower and this
+  bound too low.
+* **The "about 35" figure** is the plan's third of the excess times
+  the post hoc recall. It does not exclude a small share of lost last
+  clicks; the bound above is the number to use.
 
 ## Closest work
 
@@ -130,6 +171,7 @@ D=path/to/data
 python3 -I experiments/head_tail.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --may-dir "$D/S04" --out experiments/head-tail/results.txt
 python3 -I experiments/head_tail_posthoc.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --may-dir "$D/S04" --out experiments/head-tail/posthoc.txt
 python3 -I experiments/head_tail_check.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --may-dir "$D/S04" --main experiments/head-tail/results.txt --posthoc experiments/head-tail/posthoc.txt --out experiments/head-tail/check.txt
+python3 -I experiments/head_tail_review.py --s19a "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --out experiments/head-tail/review.txt
 ```
 
 The S19A file and the 27 May sheets are checked against
