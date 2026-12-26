@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3561 · Eight usable joint file pairs yield no eligible short run for confirmation](dual-confirm/README.md) · [Plan](dual-confirm/plan.md) · [Output](dual-confirm/result.txt). Eight of 95 joint pairs passed recording filters. No qualifying A run reached B. Planted five- and eight-click examples recovered in 7/8 and 6/8 pairs.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 **Inputs.** [`tools/originals.py`](../tools/originals.md) fetches the original files that a study pins, for example `python3 tools/originals.py get "$D" experiments/duet` ([#3093](https://github.com/DenisSergeevitch/whales2human/pull/3093)).

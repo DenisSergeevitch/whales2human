@@ -1,0 +1,4 @@
+20191111 joint / A quality / both 47 6 5
+20191112 joint / A quality / both 48 4 3
+A relaxed strings 0
+B scenes verified 128
