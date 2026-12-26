@@ -1,0 +1,16 @@
+screen,margin,mixed,joined0,joined1,surviving,both,both_all_margins
+baseline,0,9,57,43,100,3,2
+baseline,5,9,56,43,99,3,2
+baseline,305,8,40,23,63,2,2
+drop_opposite,0,9,56,42,98,3,2
+drop_opposite,5,9,55,42,97,3,2
+drop_opposite,305,8,39,23,62,2,2
+drop_any,0,9,56,42,98,3,2
+drop_any,5,9,55,42,97,3,2
+drop_any,305,8,39,23,62,2,2
+drop_tiny,0,9,56,42,98,3,2
+drop_tiny,5,9,55,42,97,3,2
+drop_tiny,305,8,39,22,61,2,2
+drop_both,0,9,55,41,96,3,2
+drop_both,5,9,54,41,95,3,2
+drop_both,305,8,38,22,60,2,2
