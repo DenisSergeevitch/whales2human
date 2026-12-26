@@ -82,6 +82,10 @@ Checks chosen after the score:
 
 This shows no attention of one whale to another, and it is no replication. [Commands and outputs](../experiments/forecast-equal-days/README.md).
 
+## The other half of the movement
+
+This page uses the speed across the line of sight only. Whether the neighbours foretell [the speed away from the recorder](../theories/current/whole-velocity.md) too, from the echoes, is not shown: a planned test on 26 December 2026 gives a slope of +0.73 (0.24 to 0.93) on 33 days, and widened for few days the interval reaches 0.
+
 ## Could the water carry them?
 
 A current moves all whales alike, and the recorders had no current meter. So we asked an ocean model how strong the currents get there: HYCOM, 1,607 moments from 1994 to 2015. It ends before our recordings, so it tells what is usual there, not what happened on the day.
