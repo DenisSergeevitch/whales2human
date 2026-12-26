@@ -1,0 +1,218 @@
+2022 recordings total no_sectors missing short kept 3654 364 0 0 3290
+2023 recordings total no_sectors missing short kept 3030 245 0 0 2785
+2024 recordings total no_sectors missing short kept 2695 493 0 0 2202
+year mode sectors with_train early exposed cuts false_starts false_solo
+2022 original 8688 660 327 4256 196 196 0
+2022 turn+ 8688 1021 457 5795 0 0 0
+2022 turn- 8688 2111 1181 14644 0 0 0
+2022 echo 8688 660 325 4238 0 0 0
+2023 original 8201 1897 1060 13339 721 721 0
+2023 turn+ 8201 2115 997 13622 0 0 0
+2023 turn- 8201 956 403 5013 0 0 0
+2023 echo 8201 1894 1060 13305 0 0 0
+2024 original 5942 1426 741 9297 478 478 0
+2024 turn+ 5942 1340 568 7345 0 0 0
+2024 turn- 5942 651 251 3104 0 0 0
+2024 echo 5942 1426 738 9260 0 0 0
+original/all strata dates 716 440
+original/all without minutes series solo 71925.533 199 45
+original/all with minutes series solo 84290.350 127 97
+original/all rates series solo without then with 0.208175 0.065484 0.194149 0.057996
+original/all weeks 118 value omit_low omit_high resample_low resample_high
+original/all series -0.014026 -0.041781 +0.013665 -0.133254 +0.100129
+original/all combined -0.021514 -0.049286 +0.006160 -0.149549 +0.102827
+original/all change -0.007488 -0.014436 +0.006000 -0.058831 +0.038390
+original/all lower -0.079510 -0.107414 -0.051968 -0.201329 +0.044446
+original/all upper +0.043970 +0.016347 +0.071793 -0.082405 +0.159931
+original/no2023 strata dates 494 304
+original/no2023 without minutes series solo 47706.367 131 31
+original/no2023 with minutes series solo 52493.150 95 37
+original/no2023 rates series solo without then with 0.192355 0.078659 0.246090 0.039411
+original/no2023 weeks 82 value omit_low omit_high resample_low resample_high
+original/no2023 series +0.053735 +0.013746 +0.076227 -0.084314 +0.199253
+original/no2023 combined +0.014487 -0.025631 +0.036850 -0.141049 +0.181464
+original/no2023 change -0.039248 -0.049419 -0.019810 -0.103738 +0.015971
+original/no2023 lower -0.024923 -0.065172 -0.002691 -0.181640 +0.137954
+original/no2023 upper +0.093146 +0.053287 +0.115768 -0.047516 +0.241531
+original/2022 strata dates 296 179
+original/2022 without minutes series solo 28349.900 81 13
+original/2022 with minutes series solo 31015.633 63 7
+original/2022 rates series solo without then with 0.239998 0.034858 0.286948 0.008335
+original/2022 weeks 46 value omit_low omit_high resample_low resample_high
+original/2022 series +0.046950 -0.021160 +0.085198 -0.165580 +0.273886
+original/2022 combined +0.020427 -0.047831 +0.058527 -0.198289 +0.256147
+original/2022 change -0.026523 -0.030373 -0.007638 -0.071597 +0.001737
+original/2022 lower +0.012092 -0.056213 +0.050145 -0.207910 +0.251200
+original/2022 upper +0.055285 -0.012778 +0.093580 -0.158676 +0.279064
+original/2023 strata dates 222 136
+original/2023 without minutes series solo 24219.167 68 14
+original/2023 with minutes series solo 31797.200 32 60
+original/2023 rates series solo without then with 0.243537 0.036033 0.078045 0.099538
+original/2023 weeks 36 value omit_low omit_high resample_low resample_high
+original/2023 series -0.165493 -0.179456 -0.076567 -0.390538 -0.031321
+original/2023 combined -0.101988 -0.122740 -0.012592 -0.335581 +0.044942
+original/2023 change +0.063505 +0.052819 +0.069513 +0.007079 +0.124222
+original/2023 lower -0.201526 -0.215756 -0.112868 -0.423462 -0.064537
+original/2023 upper -0.065955 -0.088694 +0.023708 -0.302518 +0.085275
+original/2024 strata dates 198 125
+original/2024 without minutes series solo 19356.467 50 18
+original/2024 with minutes series solo 21477.517 32 30
+original/2024 rates series solo without then with 0.124130 0.141382 0.187582 0.083912
+original/2024 weeks 36 value omit_low omit_high resample_low resample_high
+original/2024 series +0.063452 +0.014890 +0.080305 -0.073112 +0.232845
+original/2024 combined +0.005982 -0.043044 +0.049754 -0.234503 +0.239303
+original/2024 change -0.057470 -0.082471 -0.010120 -0.200041 +0.067206
+original/2024 lower -0.077929 -0.127632 -0.034834 -0.308740 +0.150348
+original/2024 upper +0.147364 +0.099478 +0.164893 -0.004215 +0.319810
+turn+/all strata dates 716 440
+turn+/all without minutes series solo 71925.533 24 65
+turn+/all with minutes series solo 84290.350 20 83
+turn+/all rates series solo without then with 0.014783 0.069525 0.022796 0.089902
+turn+/all weeks 118 value omit_low omit_high resample_low resample_high
+turn+/all series +0.008013 +0.001101 +0.010283 -0.007551 +0.029194
+turn+/all combined +0.028391 -0.001754 +0.041961 -0.043981 +0.116196
+turn+/all change +0.020378 -0.009786 +0.033929 -0.049473 +0.109371
+turn+/all lower -0.061511 -0.068582 -0.048146 -0.105171 -0.024279
+turn+/all upper +0.097916 +0.067929 +0.100389 +0.040542 +0.180202
+turn+/no2023 strata dates 494 304
+turn+/no2023 without minutes series solo 47706.367 17 35
+turn+/no2023 with minutes series solo 52493.150 15 44
+turn+/no2023 rates series solo without then with 0.015798 0.075974 0.028505 0.039370
+turn+/no2023 weeks 82 value omit_low omit_high resample_low resample_high
+turn+/no2023 series +0.012706 +0.002706 +0.016009 -0.007812 +0.039214
+turn+/no2023 combined -0.023898 -0.034018 -0.004410 -0.086980 +0.027989
+turn+/no2023 change -0.036604 -0.041616 -0.017157 -0.094861 +0.005861
+turn+/no2023 lower -0.063268 -0.073518 -0.043909 -0.126368 -0.011448
+turn+/no2023 upper +0.052076 +0.042206 +0.055509 +0.023764 +0.084824
+turn+/2022 strata dates 296 179
+turn+/2022 without minutes series solo 28349.900 8 10
+turn+/2022 with minutes series solo 31015.633 8 14
+turn+/2022 rates series solo without then with 0.017143 0.016274 0.022732 0.030790
+turn+/2022 weeks 46 value omit_low omit_high resample_low resample_high
+turn+/2022 series +0.005589 -0.000595 +0.011172 -0.015648 +0.029824
+turn+/2022 combined +0.020105 +0.007787 +0.025770 -0.018927 +0.067394
+turn+/2022 change +0.014516 +0.006271 +0.019552 -0.013495 +0.044249
+turn+/2022 lower -0.010684 -0.016960 -0.005193 -0.040115 +0.018994
+turn+/2022 upper +0.036379 +0.024152 +0.042135 +0.003126 +0.080807
+turn+/2023 strata dates 222 136
+turn+/2023 without minutes series solo 24219.167 7 30
+turn+/2023 with minutes series solo 31797.200 5 39
+turn+/2023 rates series solo without then with 0.012512 0.055108 0.010036 0.202856
+turn+/2023 weeks 36 value omit_low omit_high resample_low resample_high
+turn+/2023 series -0.002476 -0.009814 +0.002014 -0.017085 +0.012841
+turn+/2023 combined +0.145272 +0.048111 +0.153656 -0.021851 +0.425617
+turn+/2023 change +0.147748 +0.050605 +0.154347 -0.015316 +0.420781
+turn+/2023 lower -0.057584 -0.062958 -0.049451 -0.087859 -0.027233
+turn+/2023 upper +0.200380 +0.103628 +0.206372 +0.037552 +0.475400
+turn+/2024 strata dates 198 125
+turn+/2024 without minutes series solo 19356.467 9 25
+turn+/2024 with minutes series solo 21477.517 7 30
+turn+/2024 rates series solo without then with 0.013873 0.161465 0.036770 0.051657
+turn+/2024 weeks 36 value omit_low omit_high resample_low resample_high
+turn+/2024 series +0.022897 -0.001455 +0.025665 -0.012624 +0.080935
+turn+/2024 combined -0.086911 -0.112149 -0.039798 -0.232183 +0.027841
+turn+/2024 change -0.109808 -0.118722 -0.062880 -0.244775 -0.012116
+turn+/2024 lower -0.138567 -0.164222 -0.091871 -0.283980 -0.023003
+turn+/2024 upper +0.074554 +0.050618 +0.077386 +0.031977 +0.128083
+turn-/all strata dates 716 440
+turn-/all without minutes series solo 71925.533 34 32
+turn-/all with minutes series solo 84290.350 26 104
+turn-/all rates series solo without then with 0.034186 0.051689 0.022748 0.097704
+turn-/all weeks 118 value omit_low omit_high resample_low resample_high
+turn-/all series -0.011438 -0.014465 -0.007605 -0.028557 +0.005366
+turn-/all combined +0.034577 +0.027903 +0.048517 -0.018713 +0.089663
+turn-/all change +0.046014 +0.039367 +0.059981 -0.003796 +0.098346
+turn-/all lower -0.063127 -0.066272 -0.035548 -0.127875 -0.020560
+turn-/all upper +0.086266 +0.072601 +0.089928 +0.037579 +0.140888
+turn-/no2023 strata dates 494 304
+turn-/no2023 without minutes series solo 47706.367 22 13
+turn-/no2023 with minutes series solo 52493.150 13 87
+turn-/no2023 rates series solo without then with 0.035241 0.057540 0.015944 0.132226
+turn-/no2023 weeks 82 value omit_low omit_high resample_low resample_high
+turn-/no2023 series -0.019298 -0.023013 -0.014341 -0.039758 +0.003281
+turn-/no2023 combined +0.055388 +0.045787 +0.075654 -0.023409 +0.128813
+turn-/no2023 change +0.074685 +0.065148 +0.095015 -0.002169 +0.141739
+turn-/no2023 lower -0.076838 -0.080743 -0.036925 -0.176910 -0.018208
+turn-/no2023 upper +0.112928 +0.093218 +0.118321 +0.042272 +0.192799
+turn-/2022 strata dates 296 179
+turn-/2022 without minutes series solo 28349.900 13 5
+turn-/2022 with minutes series solo 31015.633 9 76
+turn-/2022 rates series solo without then with 0.036747 0.088910 0.019333 0.211959
+turn-/2022 weeks 46 value omit_low omit_high resample_low resample_high
+turn-/2022 series -0.017414 -0.023727 -0.008965 -0.049494 +0.015794
+turn-/2022 combined +0.105635 +0.089575 +0.140415 -0.020901 +0.227776
+turn-/2022 change +0.123049 +0.107086 +0.157927 +0.002306 +0.231070
+turn-/2022 lower -0.106324 -0.113137 -0.038549 -0.280849 -0.011029
+turn-/2022 upper +0.194546 +0.161452 +0.204185 +0.087303 +0.319880
+turn-/2023 strata dates 222 136
+turn-/2023 without minutes series solo 24219.167 12 19
+turn-/2023 with minutes series solo 31797.200 13 17
+turn-/2023 rates series solo without then with 0.031826 0.038611 0.037958 0.020537
+turn-/2023 weeks 36 value omit_low omit_high resample_low resample_high
+turn-/2023 series +0.006131 -0.003583 +0.018725 -0.020493 +0.037194
+turn-/2023 combined -0.011942 -0.021790 -0.001987 -0.052778 +0.027202
+turn-/2023 change -0.018074 -0.023510 -0.011451 -0.050113 +0.011835
+turn-/2023 lower -0.032479 -0.042479 -0.020172 -0.070859 +0.000232
+turn-/2023 upper +0.026669 +0.017107 +0.036910 -0.003876 +0.065226
+turn-/2024 strata dates 198 125
+turn-/2024 without minutes series solo 19356.467 9 8
+turn-/2024 with minutes series solo 21477.517 4 11
+turn-/2024 rates series solo without then with 0.033086 0.012618 0.011091 0.018047
+turn-/2024 weeks 36 value omit_low omit_high resample_low resample_high
+turn-/2024 series -0.021995 -0.029183 -0.011547 -0.047769 +0.000302
+turn-/2024 combined -0.016567 -0.024120 -0.006075 -0.050012 +0.014261
+turn-/2024 change +0.005429 -0.001948 +0.009398 -0.011341 +0.024449
+turn-/2024 lower -0.034613 -0.041903 -0.024267 -0.061987 -0.009996
+turn-/2024 upper -0.003948 -0.011400 +0.006645 -0.037730 +0.026832
+echo/all strata dates 716 440
+echo/all without minutes series solo 71925.533 199 45
+echo/all with minutes series solo 84290.350 127 97
+echo/all rates series solo without then with 0.208175 0.065484 0.194149 0.057996
+echo/all weeks 118 value omit_low omit_high resample_low resample_high
+echo/all series -0.014026 -0.041781 +0.013665 -0.133254 +0.100129
+echo/all combined -0.021514 -0.049286 +0.006160 -0.149549 +0.102827
+echo/all change -0.007488 -0.014436 +0.006000 -0.058831 +0.038390
+echo/all lower -0.079510 -0.107414 -0.051968 -0.201329 +0.044446
+echo/all upper +0.043970 +0.016347 +0.071793 -0.082405 +0.159931
+echo/no2023 strata dates 494 304
+echo/no2023 without minutes series solo 47706.367 131 31
+echo/no2023 with minutes series solo 52493.150 95 37
+echo/no2023 rates series solo without then with 0.192355 0.078659 0.246090 0.039411
+echo/no2023 weeks 82 value omit_low omit_high resample_low resample_high
+echo/no2023 series +0.053735 +0.013746 +0.076227 -0.084314 +0.199253
+echo/no2023 combined +0.014487 -0.025631 +0.036850 -0.141049 +0.181464
+echo/no2023 change -0.039248 -0.049419 -0.019810 -0.103738 +0.015971
+echo/no2023 lower -0.024923 -0.065172 -0.002691 -0.181640 +0.137954
+echo/no2023 upper +0.093146 +0.053287 +0.115768 -0.047516 +0.241531
+echo/2022 strata dates 296 179
+echo/2022 without minutes series solo 28349.900 81 13
+echo/2022 with minutes series solo 31015.633 63 7
+echo/2022 rates series solo without then with 0.239998 0.034858 0.286948 0.008335
+echo/2022 weeks 46 value omit_low omit_high resample_low resample_high
+echo/2022 series +0.046950 -0.021160 +0.085198 -0.165580 +0.273886
+echo/2022 combined +0.020427 -0.047831 +0.058527 -0.198289 +0.256147
+echo/2022 change -0.026523 -0.030373 -0.007638 -0.071597 +0.001737
+echo/2022 lower +0.012092 -0.056213 +0.050145 -0.207910 +0.251200
+echo/2022 upper +0.055285 -0.012778 +0.093580 -0.158676 +0.279064
+echo/2023 strata dates 222 136
+echo/2023 without minutes series solo 24219.167 68 14
+echo/2023 with minutes series solo 31797.200 32 60
+echo/2023 rates series solo without then with 0.243537 0.036033 0.078045 0.099538
+echo/2023 weeks 36 value omit_low omit_high resample_low resample_high
+echo/2023 series -0.165493 -0.179456 -0.076567 -0.390538 -0.031321
+echo/2023 combined -0.101988 -0.122740 -0.012592 -0.335581 +0.044942
+echo/2023 change +0.063505 +0.052819 +0.069513 +0.007079 +0.124222
+echo/2023 lower -0.201526 -0.215756 -0.112868 -0.423462 -0.064537
+echo/2023 upper -0.065955 -0.088694 +0.023708 -0.302518 +0.085275
+echo/2024 strata dates 198 125
+echo/2024 without minutes series solo 19356.467 50 18
+echo/2024 with minutes series solo 21477.517 32 30
+echo/2024 rates series solo without then with 0.124130 0.141382 0.187582 0.083912
+echo/2024 weeks 36 value omit_low omit_high resample_low resample_high
+echo/2024 series +0.063452 +0.014890 +0.080305 -0.073112 +0.232845
+echo/2024 combined +0.005982 -0.043044 +0.049754 -0.234503 +0.239303
+echo/2024 change -0.057470 -0.082471 -0.010120 -0.200041 +0.067206
+echo/2024 lower -0.077929 -0.127632 -0.034834 -0.308740 +0.150348
+echo/2024 upper +0.147364 +0.099478 +0.164893 -0.004215 +0.319810
+direction gate False
+upper endpoint prediction False
