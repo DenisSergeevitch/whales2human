@@ -1,0 +1,38 @@
+ok  ours, as planned: posted +0.37 -0.05 0.70 235 22 0.15 -0.32 0.91 | here 0.373 -0.052 0.698 235 22 0.1513 -0.324 0.905
+ok  ours, AMAR381: posted +0.36 -0.12 0.70 | here 0.356 -0.117 0.704
+ok  ours, AMAR509: posted +0.60 -0.22 0.99 15 | here 0.6 -0.22 0.987 15
+ok  ours, the page's 13 days: posted +0.44 -0.01 0.80 | here 0.436 -0.012 0.802
+ok  ours, the 9 other days: posted -0.12 -0.50 0.42 36 9 | here -0.122 -0.502 0.419 36 9
+ok  ours, 12 to 20 degrees apart: posted +0.41 -0.02 0.73 | here 0.407 -0.021 0.728
+ok  ours, without the two heaviest days: posted +0.30 -0.20 0.73 | here 0.302 -0.198 0.726
+ok  ours, every day the same: posted +0.12 -0.21 0.44 | here 0.122 -0.214 0.437
+ok  ours, from 20 degrees up: posted +0.35 -0.08 0.72 | here 0.354 -0.079 0.723
+ok  the page's table in our program: posted +0.62 71 13 0.006 0.02 1.19 | here 0.619 71 13 0.0056 0.017 1.194
+ok  pairs both have, our bearings: posted +0.62 0.39 0.89 60 13 0.008 0.19 1.13 | here 0.622 0.393 0.891 60 13 0.0078 0.192 1.127
+ok  pairs both have, the page's bearings: posted +0.57 0.19 0.93 67 | here 0.573 0.194 0.925 67
+ok  pairs only we have: posted +0.25 -0.24 0.66 175 | here 0.252 -0.244 0.656 175
+ok  whales of the page's scored pairs, found, within 3 degrees, drift: posted 97 97 3 94 97 30 30 0.90 | here 97 97 3 94 97 30 30 0.904
+ok  chance to lie within 3 degrees, %: posted 8 3 6 | here 8 3 6
+ok  the page's table from 20 degrees up: posted +0.55 0.12 0.97 45 | here 0.546 0.124 0.97 45
+ok  whales of other days, 95% below, as high: posted +0.12 0 2000 | here 0.122 0 2000
+ok  strangers put into the recording, 95% below, as high: posted +0.14 0 200 | here 0.137 0 200
+ok  90 degrees or more apart, plain product: posted -0.03 -0.55 0.56 19 | here -0.031 -0.55 0.559 19
+ok  rates of two whales differ: posted 79 235 | here 79 235
+ok  one whale surely less than half as fast: posted 10 | here 10
+ok  rests about the lines: posted +0.02 | here 0.021
+ok  rests about the lines, interval: posted -0.10 0.19 | here -0.1 0.186
+ok  slope of the noise on the whales: posted +0.65 0.05 1.30 | here 0.65 0.05 1.3
+ok  recordings with a direction of the noise: posted 31 | here 31
+ok  noise surely less than half as fast: posted 3 16 | here 3 16
+ok  one whale in two directions: posted 1 235 | here 1 235
+ok  stricter reading: posted +0.52 0.16 0.77 80 13 0.04 -0.13 0.97 | here 0.522 0.16 0.77 80 13 0.0386 -0.134 0.973
+ok  stricter, from 20 degrees up: posted +0.48 -0.05 0.85 | here 0.48 -0.049 0.854
+ok  stricter, whales of the page's scored pairs: posted 97 91 3 88 | here 97 91 3 88
+ok  stricter, pairs only it has: posted +0.04 -0.61 0.60 28 | here 0.043 -0.613 0.604 28
+ok  stricter, one whale in two directions: posted 0 80 | here 0 80
+ok  only the rule for steady clicks changed, ten steady intervals in a row: posted +0.57 0.35 0.82 119 0.007 | here 0.57 0.351 0.82 119 0.007
+ok  the same, widened: posted +0.19 1.00 | here 0.194 1
+ok  only the rule for steady clicks changed, equal gaps to the neighbours: posted +0.42 0.17 0.65 127 0.03 | here 0.424 0.169 0.648 127 0.0312
+ok  the same, widened: posted -0.01 0.81 | here -0.014 0.809
+tables made again and equal: 6 of 6
+ALL AGREE: 36 of 36 posted lines
