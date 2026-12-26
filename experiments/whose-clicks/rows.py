@@ -11,6 +11,7 @@ from where that whale was. Rows that look like codas are cut as well, by rule 2 
 
 import bisect
 import collections
+import contextlib
 import csv
 import datetime
 import gzip
@@ -22,6 +23,7 @@ import os
 import pathlib
 import re
 import sys
+import tempfile
 import zipfile
 
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMBA_NUM_THREADS"):
@@ -278,9 +280,11 @@ def one(job):
             v = np.stack(v) if v else np.zeros((0, 4, BEFORE + AFTER), "f4")
             top = np.abs(v).max((1, 2), keepdims=True, initial=1e-12)
             store |= {key: np.round(v / top * 32000).astype("i2"), f"{key}_db": (20 * np.log10(top[:, 0, 0])).astype("f4")}
-        part = target.with_suffix(".part.npz")
-        np.savez_compressed(part, **store, row=np.array(of, "i2"), time=np.array(when, "f8"), rows=np.array(table, "f8").reshape(-1, len(HEAD)))
-        part.replace(target)
+        with tempfile.TemporaryDirectory(dir=target.parent) as own:  # two runs beside each other cannot write into one file
+            part = pathlib.Path(own) / target.name
+            np.savez_compressed(part, **store, row=np.array(of, "i2"), time=np.array(when, "f8"), rows=np.array(table, "f8").reshape(-1, len(HEAD)))
+            with contextlib.suppress(FileExistsError):  # a result that is there stays
+                os.link(part, target)
         return ""
     except Exception as e:  # one broken download must not end the others
         return f"{recorder} {name} {e!r}"[:300]
