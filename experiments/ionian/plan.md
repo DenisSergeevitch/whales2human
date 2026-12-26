@@ -180,3 +180,19 @@ order. For Fig. 7 use the embedded JPEG at zero-based offset 1407348,
 299047 bytes. Table 1 comparison uses the first automatic reading in
 the article for each SW number, every eligible October 2006 display
 value once with no file-order or identity assumption.
+
+## Additional load records · 26 December 2026, before scoring
+
+The first parser stopped on an unexpected name before reading any
+2005 plots. Correction to the preview above, independently flagged
+by the coordinator. Only 37 of the 40 extensionless entries are
+directories. The other three are `Command Window` text logs under 3
+for August, September and October 2005. Checked headers and message
+formats (numbers masked for the format survey). Read as inert bytes
+only. Check lines starting exactly `Loading file: ` and `Loaded file: `
+in order. Match the entire loaded name to the plot stem basename
+by replacing its slash with an underscore. Give distinct starts and
+multisets by month, including any logged without plots, plotted but
+unlogged and the number of loads for each candidate. Keep an unmatched
+name unverified, even if a clock agrees. Warnings and loading do not
+guarantee output, silence, caller identity, or a time standard.
