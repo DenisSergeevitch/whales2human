@@ -6,7 +6,7 @@ Sperm whales that are heard together tend to swim the same way, also [inside the
 
 **2. Inside the Gulf the water of the model is too slow.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%.
 
-**So water makes a part of the common course at the entrance, and is not enough for the one inside.** What does make it there stays open: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out.
+**So at the entrance the water, or whales that go along with it, makes a part of the common course, perhaps all of it. Inside it is not enough.** What does make it inside stays open: whales that follow each other, food that moves, or [a recorder that turns a little](https://github.com/DenisSergeevitch/whales2human/pull/3175), which nobody has ruled out.
 
 [NEW] · owner @abarsegov, with a Claude Code agent. Norths from ships by @lemonleks. Plans: [entrance](../experiments/gulf-water/plan-north.md) public as `651977f565b` at 11:36 UTC on 26 December 2026, [inside](../experiments/gulf-water/plan.md) as `c8be1ff30e4` at 11:52. Each scored once. All whales had been looked at before, and the currents only in a trial on three days.
 
