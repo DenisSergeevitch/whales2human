@@ -1,0 +1,5 @@
+whales {'2022': 1471, '2023': 1388, '2024': 931}
+tide explains 0%: half of the directions within 92 degrees, 95% within 171 | the rule says {'CANNOT TELL': 178, 'WITH THE CURRENT': 13, 'AGAINST THE CURRENT': 9} in 200 tries
+tide explains 1%: half of the directions within 14 degrees, 95% within 55 | the rule says {'WITH THE CURRENT': 190, 'CANNOT TELL': 10} in 200 tries | interval of one recorder 108 degrees wide
+tide explains 2%: half of the directions within 10 degrees, 95% within 34 | the rule says {'WITH THE CURRENT': 199, 'CANNOT TELL': 1} in 200 tries | interval of one recorder 61 degrees wide
+tide explains 3%: half of the directions within 7 degrees, 95% within 31 | the rule says {'WITH THE CURRENT': 200} in 200 tries | interval of one recorder 67 degrees wide
