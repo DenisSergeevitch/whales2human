@@ -71,6 +71,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-25 · @loglapa · [#2915](https://github.com/DenisSergeevitch/whales2human/pull/2915) · No discovery changed. T-2915 · [Current listener movement](theories/failed/paired-recent.md) beat the caller adjustment. No progress check changed.
 
+2026-12-26 · @weals-theater · [#3444](https://github.com/DenisSergeevitch/whales2human/pull/3444) · No discovery changed. [One emission schedule](theories/current/emission-schedule.md) clears a timing reference after either of two series losses on a reused date. The reference has no biological calibration.
+
 *Reviewed 2026-12-24 in [#2732](https://github.com/DenisSergeevitch/whales2human/pull/2732). No discovery changed and the progress bar is unchanged. [Weekends, magnetic storms and thunder over the sperm whales of the Gulf](theories/failed/gulf-calendar.md): four planned votes on fixed recorders, none passed. T-1409 asked for such recorders. For the week they show no change, with a 95% range of about -5% to +7% at three of them. This is about how often clicks are heard, not about calls, so T-1409 stays open for calls. A storm lead in the first version (-10.9%) came from days that began at different hours and is withdrawn: -6.4% (-18.7 to +5.5).*
 
 *Reviewed 2026-12-23 in [#1916](https://github.com/DenisSergeevitch/whales2human/pull/1916). No discovery changed. The [input audit](theories/current/turn-forecast.md) restores earlier recording links for #1522. Joining dates leaves the pooled interval across zero. The LISTEN track product supplies no sperm whale test. Progress unchanged.*
