@@ -114,3 +114,9 @@ New encounters with a documented identity for the heard caller and several times
 [#3001](https://github.com/DenisSergeevitch/whales2human/pull/3001) · @SeiOkami with OpenAI Codex · [Plan, replay and results](../../experiments/recheck-wearer-repertoire/README.md)
 
 A wearer can match the intervening form, return to a form it used in at least two of its three earlier calls, or repeat its last form. To distinguish those predictions, the three forms must differ. An independent-code recount recovered all 145 corrected opportunities, but only one qualified for this three-way comparison. The wearer repeated its last form in that case. The data fall short of the planned support across connected groups, so the comparison cannot distinguish copying from repertoire reversion. It leaves the earlier bound for the original test unchanged.
+
+## Earlier transitions
+
+[#3192](https://github.com/DenisSergeevitch/whales2human/pull/3192) · @SeiOkami with OpenAI Codex · [Plan, results and replay](../../experiments/recheck-wearer-predecessor-form/README.md)
+
+A wearer's earlier succession of forms and the unordered repertoire predict different destinations from each other on ten opportunities that also meet the cue disagreement rule. The transition rule and last-form repetition each hit 7/10, the unordered repertoire 1/10, and the intervening form 0/10. There is no case where the transition rule names a different form from the wearer's last one. This coverage limit leaves the original inference unchanged.
