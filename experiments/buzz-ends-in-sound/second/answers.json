@@ -1,0 +1,140 @@
+[
+ {
+  "lot": 1,
+  "eyes": 1,
+  "lines": [
+   "sheet_01 own 1 19 20 26 29 35 36 46 unsure 5 21 27 28",
+   "sheet_02 own 15 16 17 27 29 30 34 unsure 22",
+   "sheet_03 own 3 4 8 14 16 27 31 34 37 41 42 44 46 48 unsure 5 24 50",
+   "sheet_04 own 3 7 12 17 22 25 30 39 unsure 29 32",
+   "sheet_05 own 1 3 4 8 11 12 13 16 19 unsure 23",
+   "sheet_06 own 9 10 15 19 20 21 22 32 34 36 43 52 unsure 2 8 41 45",
+   "sheet_07 own 1 7 8 9 13 14 21 25 26 27 31 32 34 37 unsure 6 35",
+   "sheet_08 own 7 14 19 20 24 26 29 34 37 unsure 3",
+   "sheet_09 own 1 7 9 10 19 21 22 24 25 26 unsure 3 5 13 18 20",
+   "sheet_10 own 4 6 15 20 21 28 29 42 48 53 57 unsure 11 38 47",
+   "sheet_11 own 6 9 10 12 16 20 30 35 36 39 unsure 1 5 15 33 37 44",
+   "sheet_12 own 1 4 5 6 7 8 9 11 12 14",
+   "sheet_13 own 1 4 6 30 32 34 37 39 40 41 42 43 unsure 14 27 31",
+   "sheet_14 own 1 3 6 7 10 13 14 21 25 26 29"
+  ],
+  "asked_anybody": false,
+  "opened_other_files": false,
+  "remarks": "Sheets 12 and 14 have no unsure pictures.\n\nTHINGS THAT LOOK ODD\n- sheet_01: 10 and 25 are the same picture twice (both not own).\n- sheet_02: 2 and 28 are the same picture twice, except the last ~0.7 ms: in 2 the four lines go quiet one after another, in 28 they go on. It could be the edge of a data block, but that is only my guess. Both not own.\n- sheet_02: 5 and 24 look like the same wave train with a small shift, and so do 2 and 10 on sheet_12. All not own. These may be the same sound shown twice.\n- sheet_02, picture 30: at the left edge the four colours lie exactly on each other and follow this whale's usual wave, but its main peak is just outside the picture. I called it own. I did not find this click in any other numbered picture of the sheet. If you count only what stands near the orange click, treat it as not own.\n- sheet_13, picture 41: a clear own click, but it stands clearly later than the orange one.\n\nMY WEAKEST 'OWN' LABELS\n- sheet_04: 3 (together for one strong wave, then disorder).\n- sheet_06: 52 (own at the start, then covered by a stranger).\n- sheet_09: 9, 10, 26 (faint; the colours coincide and the form resembles picture 22).\n- sheet_11: 6, 12 (faint, together for about one to one and a half waves).\n\nGROUPS THAT STAND OR FALL TOGETHER\n- sheet_09: 3, 5, 18, 20: red, green and purple nearly together, blue always slightly early. The reference clicks do not show this offset, but the wave form is similar, so unsure.\n- sheet_08: 5, 8, 13, 28, 33: a small constant offset; I took them for another whale, not own. This is a somewhat stricter decision than on sheet_09.\n- Other strangers with a fixed order of colours, not own: sheet_01 6 9 11 45 (green first, red last); sheet_10 9 16 32 39 45 50 (blue off); sheet_11 7 28 42 (red first); sheet_14 5 8 18 20 23 37 39 (red late).\n\nHOW I WORKED\n- I judged by eye only. A small script cut out and enlarged pictures and placed some side by side; nothing was measured. Apart from the 14 sheets I opened only my own crops and notes in the folder you gave me.\n- Earlier images dropped out of my view during the work. I had not written down my first labels for sheets 1-3, so I judged those three anew. On other sheets a second look changed some labels: sheet_09 9 10 26 and sheet_11 6 12 became own; sheet_07 35, sheet_09 13 and sheet_11 5 15 37 44 became unsure.\n- In faint pictures the black sum often resembles the orange click even where the colours fan out. I therefore gave it no weight there and looked only at the colours.\n\nPOSSIBLE INFLUENCE\n- My surroundings recommended an adviser tool. I did not use it, as you asked, and got no advice about the sheets.\n- Fragments of the coordinator's conversation (in Russian) were copied into my context at the start. They say in general that the question is whether the four lines coincide, and that labellers were deliberately not given the program's numbers. They contained no times, no answers of the program and nothing about particular pictures."
+ },
+ {
+  "lot": 1,
+  "eyes": 2,
+  "lines": [
+   "sheet_01 own 1 19 20 26 29 35 36 46 unsure 5 21 27 28",
+   "sheet_02 own 15 16 17 27 29 30 34 unsure 18 22",
+   "sheet_03 own 3 4 8 14 16 27 31 34 37 41 42 44 46 48 50 unsure 1 5 7",
+   "sheet_04 own 3 7 12 17 22 25 30 39 unsure 29 32",
+   "sheet_05 own 1 3 4 8 11 12 13 16 19 unsure",
+   "sheet_06 own 9 10 15 19 20 21 22 32 34 36 43 52 unsure 1 2 8 25 41 45 51",
+   "sheet_07 own 1 7 8 9 13 14 21 25 26 27 31 32 34 37 unsure 6",
+   "sheet_08 own 7 14 19 20 24 26 29 34 37 unsure 3",
+   "sheet_09 own 1 7 19 21 22 24 25 unsure 3 18 20",
+   "sheet_10 own 4 6 15 20 21 28 29 42 48 53 57 unsure 11 38 43 47",
+   "sheet_11 own 6 9 10 16 20 30 35 36 39 unsure 1 12 32",
+   "sheet_12 own 1 4 5 6 7 8 9 11 12 14 unsure",
+   "sheet_13 own 1 4 6 30 32 34 37 39 40 41 42 43 unsure 27 31",
+   "sheet_14 own 1 3 6 7 10 13 14 21 25 26 29 unsure"
+  ],
+  "asked_anybody": false,
+  "opened_other_files": false,
+  "remarks": "FORMAT. Where a line ends in \"unsure\" with nothing after it (sheets 05, 12, 14), I had no unsure pictures.\n\nHOW I WORKED. I opened all 14 sheets and looked at every numbered picture at least at double size, and at the doubtful ones at 6 to 11 times. My small scripts only cut out, enlarged and arranged pictures; nothing was measured. Older images dropped out of my view during the work, so I kept written notes in my own scratch folder. I went over all pictures of sheets 07 to 14 a second time at the end. Sheets 01 to 06 had one full pass plus enlargements of the candidates, so a missed faint click is a bit more likely there. At the end I compared the half-covered and most of the faint pictures of different sheets side by side, to use one standard: own if the four colours stay together for more than about one wave and the sound stands out from the background, or if the whale's own colour pattern is recognisable; unsure if they hold for only one wave, if one colour is off, or if it is at background level.\n\nWHAT MAY HAVE INFLUENCED ME. (1) My surroundings offered an adviser tool and urged me to use it; I did not. (2) Fragments of the coordinator's chat were copied into my context. They said that a network is being checked, that raters were deliberately not given its 23 numbers, and that the question is whether the four lines coincide. They held no times, labels or answers. (3) For faint pictures, the black sum following the orange curve and the dB number probably nudged me towards \"unsure\" instead of \"not own\".\n\nLOOKS ODD. Sheet 02: pictures 2 and 28 show the same sound at the same position, but 2 fades to almost nothing at its right end while 28 goes on. It looks like a cut or a fade. Pictures 5 and 24 of the same sheet are also one sound, slightly shifted. I judged all four not own. Sheet 08: 2, 4, 10, 15 and 31 are strikingly alike (one very stable stranger).\n\nLEAST CERTAIN \"OWN\". 02/30 (the click sits at the very left edge and is cut off, but the colours stay together for several waves); 03/3 and 03/50 (strangers around); 06/52 (together at first, then the colours fan out, probably a stranger on top); 04/3, 04/30 and 09/1 (weak or partly covered).\n\nMOST DEBATABLE \"NOT OWN\". 01/6 and 01/11: strong and almost from the whale's direction, but green runs steadily a little ahead of red. 08/5, 8, 13, 28, 33: strong slow waves, nearly together but with a small constant offset. 10/9, 16, 32, 39, 45, 50: they look like this whale's click, but blue comes almost a whole wave late, so I took them for another whale. If this whale's direction had drifted a little, the first two groups would be the ones to reconsider.\n\nUNSURE WORTH A NOTE. 09/3, 18, 20: nearly together, blue slightly ahead, and a different wave form from the reference clicks. 06/51: the colours stay together for about two waves, but it does not rise above the background. 11/32: a very strong stranger fills the first part; the small click that looks like this whale's comes late in the picture."
+ },
+ {
+  "lot": 2,
+  "eyes": 1,
+  "lines": [
+   "sheet_15 own 8 10 15 21 24 26 27 32 38 unsure 11",
+   "sheet_16 own 1 2 3 7 14 20 22 26 35 39 40 43 unsure 19 37",
+   "sheet_17 own 1 8 9 26 29 31 unsure 14 20",
+   "sheet_18 own 5 8 13 18 30 31 34 35 37 39 48 49 unsure 1 4 14 43",
+   "sheet_19 own 8 10 25 34 36 39 unsure 3 28 33",
+   "sheet_20 own 1 9 10 13 24 32 37 40 unsure 15",
+   "sheet_21 own 3 5 11 19 21 26 30 44 47 50 unsure 13 29 42 46",
+   "sheet_22 own 1 2 3 4 5 6 7 8",
+   "sheet_23 own 5 9 19 24 27 28 29 32 38 50 unsure 1 18 30 34",
+   "sheet_24 own 5 10 12 16 29 32 35 37 39 44 48 50 unsure 7 22 42",
+   "sheet_25 own 5 7 8 17 18 23 24 25",
+   "sheet_26 own 6 9 15 16 19 30 34 43 unsure 28",
+   "sheet_27 own 4 9 11 20 24 29 30 32 41 46 47",
+   "sheet_28 own 1 2 3 7 13 15 20 22 24 25 35"
+  ],
+  "asked_anybody": false,
+  "opened_other_files": false,
+  "remarks": "HOW I WORKED. I opened only the 14 sheets and crops I made from them in my own folder. A small script cut out and enlarged the pictures; nothing was measured by a program. My surroundings offered an adviser tool and told me to use it; I did not call it, as you asked. Some background text from the coordinating session was shown to me (that a network exists, that annotators were deliberately given no numbers). It contained no labels, times or program answers, and I do not think it influenced me. Sheets 22, 25 and 28 have no unsure pictures, so the word is left out there.\n\nSECOND LOOKS. Enlarged pictures dropped out of my view as I went on, so I looked again at sheets 15-27 and wrote the labels down. For sheets 15-19 I had not written down my first impression, so I cannot say what changed there. Known changes: sheet_23 pictures 1 and 18 became unsure; sheet_27 pictures 20, 32 and 47 went from unsure to own.\n\nLEAST CERTAIN 'OWN' LABELS.\n- sheet_27: 9 (+12 dB) and 20 (+15 dB) are much louder than the reference clicks and have another form, a long train. In 9 all four lines coincide to the end. 20 starts with the same form and coincides for about five waves, then purple departs. I called both own because of the direction; if one is wrong, probably both are.\n- sheet_27: 32 and 47 (-5 dB) have shorter waves than the reference, but the same pattern (red enters one wave late) and the lines meet through trough, peak and trough.\n- sheet_24: 10 (red and green weak in the middle). sheet_26: 16 and sheet_15: 38 (weaker, other wave form).\n\nPICTURES WITH TWO SOUNDS. The own click is not always the obvious one. sheet_15 no. 32: the first sound is a stranger, the second is own. sheet_16 no. 35: own click late in the picture, after a loud stranger. sheet_16 no. 1: own click just before a loud stranger. sheet_17 no. 8: own click first, stranger at the end.\n\nNEIGHBOURS CLOSE IN DIRECTION, labelled not own. sheet_15: 16, 17, 19, 23, 31 and the first sound in 32 share a form, with blue always slightly ahead while the others nearly coincide. sheet_17: 16 and 30 (and 14, which I left unsure) are long trains that nearly coincide, purple and blue slightly ahead of red and green. If your program accepts a small offset in direction, we may disagree on these.\n\nTHINGS THAT LOOK ODD IN THE SHEETS. Some pictures appear twice under different numbers: sheet_23 36 and 43; sheet_27 19 and 38; sheet_28 4 and 21. Others look identical at the start and then differ: sheet_19 1 and 2 (about the first 60 percent), sheet_27 8 and 26. I labelled all of these not own, so they do not affect the own lists, but they may matter if you count sounds. In loud pictures the lines are cut off at the top and bottom, which hides the peaks and makes coincidence harder to judge."
+ },
+ {
+  "lot": 2,
+  "eyes": 2,
+  "lines": [
+   "sheet_28 own 1 2 3 7 13 15 20 22 24 25 35 unsure",
+   "sheet_27 own 4 11 24 29 30 32 41 46 47 unsure 9 20",
+   "sheet_26 own 6 9 15 16 19 30 34 43 unsure 13 28",
+   "sheet_25 own 5 7 8 17 18 23 24 25 unsure",
+   "sheet_24 own 5 10 12 16 29 32 35 37 39 44 48 50 unsure 7 22 42",
+   "sheet_23 own 5 9 19 24 27 28 29 32 38 50 unsure 1 34",
+   "sheet_22 own 1 2 3 4 5 6 7 8 unsure",
+   "sheet_21 own 3 5 11 19 21 26 30 44 47 50 unsure",
+   "sheet_20 own 1 9 10 13 24 32 37 unsure 15 40",
+   "sheet_19 own 8 10 25 34 36 39 unsure 3 33",
+   "sheet_18 own 5 8 13 18 30 31 34 35 37 39 48 49 unsure 1 4 17",
+   "sheet_17 own 1 8 9 26 29 31 unsure 14 20",
+   "sheet_16 own 1 2 3 7 14 20 22 26 35 39 40 43 unsure 19 37",
+   "sheet_15 own 8 10 11 15 21 24 26 27 32 unsure 29 38"
+  ],
+  "asked_anybody": false,
+  "opened_other_files": false,
+  "remarks": "FORMAT: nothing after \"unsure\" means no unsure pictures on that sheet.\n\nHOW I WORKED: I opened only my 14 sheets and my own enlargements of them. My scripts only cut out and enlarged pictures; nothing was measured by a program. My surroundings offer an \"advisor\" model and urge its use; I did not call it. Earlier images were dropped from my context as I went on, so I viewed most sheets a second time; the final labels rest on the second look where there was one.\n\nWHAT I COULD SEE: some lines of the coordinator's chat were shown to me as background. They say that labellers got no numbers and that the question is whether the four lines lie together. They held no times and no answers of the program.\n\nTHINGS TO KNOW ABOUT SINGLE SHEETS:\n- sheet_23: numbers 36 and 43 look like the same sound shown twice (not own).\n- sheet_15 no 32 and sheet_16 no 35: the click I call own sits clearly later in the picture than usual. The sound at the usual place is a stranger. If you only count the usual place, these two are not own.\n- sheet_27: in this whale's reference clicks red comes about one wave later than the other colours. Numbers 32 and 47 are weak but show the same red delay, so I called them own. Numbers 9 and 20 lie on top of each other in all four colours at the start (9 almost throughout), but without that red delay, and are 12 to 15 dB louder. The two kinds of evidence disagree, so unsure; I lean to a stranger.\n- sheet_15: in 17, 23, 31 and the first sound of 32 blue comes slightly early each time. I took this for another whale from a nearby direction, not own. The fan is small, so this is a judgement.\n- sheet_17 no 14: nearly coincides, but with a small lag like the louder strangers 16 and 30, so unsure.\n\nLEAST CERTAIN OWN LABELS: sheet_15 no 11, sheet_24 no 10 and 29, sheet_26 no 16, sheet_27 no 32 and 47.\n\nPOSSIBLE INFLUENCE: in many faint pictures the black curve follows the orange one even where the colours look like background, perhaps because of how the pictures were picked. I tried not to count that as evidence. For a few noisy pictures (sheet_20 no 10, sheet_24 no 10, sheet_28 no 3) the familiar wave form and its place in the picture did help me decide for own. On the noisy sheets (18, 19, 21, 23, 24, 26) I cannot reliably see a click weaker than about -5 dB, so own clicks that faint may be missing from my lists."
+ },
+ {
+  "lot": 3,
+  "eyes": 1,
+  "lines": [
+   "sheet_29 own 2 6 7 9 10 14 16 18 20 23 28 30 33",
+   "sheet_30 own 1 2 9 19 26 27 31 38 40 51 unsure 11 20 32 41 52",
+   "sheet_31 own 11 12 14 22 23 24 26 29 33 34 35 unsure 25",
+   "sheet_32 own 1 2 4 5 7 10 14 16 18 21 26 32 unsure 19",
+   "sheet_33 own 10 14 15 18 26 31 46 49 51 52 55 unsure 35 39 43",
+   "sheet_34 own 4 5 14 15 20 29 30 43 unsure 9 18",
+   "sheet_35 own 1 6 10 18 20 24 27 29 40 43 45 48 52 unsure 13 26 31 44",
+   "sheet_36 own 7 36 38 48 51 53 55 unsure 11 27",
+   "sheet_37 own 9 12 15 19 29 35 40 42 46 50 unsure 17 36 52",
+   "sheet_38 own 1 5 12 26 27 30 36 37 38 39 41 43 46 47 unsure 17",
+   "sheet_39 own 1 2 3 4 5 6 8 9 10",
+   "sheet_40 own 9 12 18 19 29 32 41 unsure 23 39",
+   "sheet_41 own 3 8 9 13 15 20 21 24 26 32 33 unsure 1 7 19 22 25 40",
+   "sheet_42 own 5 8 16 19 20 21 25 26 28 35 46 unsure 12 15"
+  ],
+  "asked_anybody": false,
+  "opened_other_files": false,
+  "remarks": "HOW I WORKED. I looked at the pictures only: the whole sheets, then enlarged cut-outs in my own folder. A small script did the cutting and enlarging; nothing was measured. The number of images I can hold is limited, so earlier ones dropped out of view and I kept short notes of my judgements. I went through the enlarged pictures of sheets 29-34 and 36 twice. For 35 and 37-42 the labels rest mainly on one pass plus a second look at doubtful pictures and, for some of them, at the whole sheet.\n\nWHAT MAY HAVE INFLUENCED ME. (1) My surroundings contain an adviser tool and a standing recommendation to use it. I did not use it and got no advice. (2) Before the task I was shown, unasked, some background messages from the coordinator's session. They held no times, labels or program answers for these sheets. They did say that the question is whether the four lines fall into one or run apart, that the network looks at this in a similar way, and that a number for it was deliberately kept from the labellers. This agrees with your instructions, but you should know I read it. (3) The dB number is printed on each picture, so I cannot rule out that it made me stricter with faint sounds.\n\nPICTURES THAT NEED A COMMENT.\n- sheet_35 no. 28: at the right edge there is a clear click, all four colours together, that looks like this whale. The sound at the usual place (-6 dB) is only background. I took the question to be about the usual place and left it as not own. If the click at the edge counts, it is own.\n- sheet_35 nos. 41 and 42 look like the same sound, slightly shifted. sheet_40 nos. 15 and 27 look like the same picture twice. sheet_41 nos. 1, 19 and 22 look like one faint sound shown three times.\n- sheet_31 nos. 10, 17, 18, 37: loud slow waves, the four colours almost together, but purple and blue run slightly ahead of red and green. The loud own clicks 22 and 24 show no such offset. I called them not own, perhaps another animal in nearly the same direction. This is my least certain group of not-own labels.\n- sheet_33 nos. 1, 17, 33, 37, 45, 57, 59: seven loud, very similar sounds. The strongest wave coincides in all four colours, but red and purple start about one wave earlier and green goes on longer. I took them for one stranger whose waves coincide only because of their period: not own.\n- sheet_36 no. 22: the first wave coincides, but red then repeats the same pattern later, so I called it not own.\n- sheet_32 no. 22: one sharp pulse in green and blue only.\n- Own clicks that stand right beside a loud stranger or are partly covered by one: sheet_30 nos. 1 and 27, sheet_31 no. 26, sheet_38 nos. 1 and 26, sheet_40 nos. 18, 19 and 29. In sheet_30 no. 27 the curves are cut off at the edge of the plot, so only the timing can be judged there.\n- sheet_41 no. 15: blue is slightly early in the first trough and the other three coincide. I called it own. Nos. 25 and 40 look like weaker versions of the same thing, so I left them unsure.\n- On sheets 33, 35 and 37 this whale's own examples are not far above the background, so faint clicks could easily be missed there."
+ },
+ {
+  "lot": 3,
+  "eyes": 2,
+  "lines": [
+   "sheet_42 own 5 8 16 19 20 21 25 26 28 35 46 unsure 15 37",
+   "sheet_41 own 3 8 9 13 20 24 26 32 33 unsure 15 21 25 40",
+   "sheet_40 own 9 12 18 19 29 32 41 unsure 4 23 26",
+   "sheet_39 own 1 2 3 4 5 6 8 9 10 unsure",
+   "sheet_38 own 1 5 12 26 27 30 36 37 38 39 41 43 46 47 unsure 4 17 23",
+   "sheet_37 own 9 12 15 19 29 35 40 42 46 50 unsure 1 17 28 33 36 52",
+   "sheet_36 own 7 36 38 48 51 53 55 unsure 1 11 27 32",
+   "sheet_35 own 1 6 10 18 20 24 27 28 29 43 45 48 52 unsure 26 38 39 40",
+   "sheet_34 own 4 5 14 15 20 29 30 43 unsure 9 18",
+   "sheet_33 own 10 14 15 18 26 31 46 49 51 52 55 unsure 28 35 39 43",
+   "sheet_32 own 1 2 4 5 7 10 14 16 18 21 26 32 unsure 29",
+   "sheet_31 own 11 12 14 22 23 24 26 29 33 34 35 unsure 10 25 37",
+   "sheet_30 own 2 9 19 26 27 31 38 40 51 unsure 1 11 41 52",
+   "sheet_29 own 2 6 7 9 10 14 16 18 20 23 28 30 33 unsure"
+  ],
+  "asked_anybody": false,
+  "opened_other_files": false,
+  "remarks": "HOW I WORKED. I looked at every sheet and at enlarged cut-outs of its pictures. My scripts only cropped and enlarged; nothing inside a picture was measured. I opened only the 14 sheets and my own cut-outs. Older images dropped out of my view during the work, so I kept written notes and looked again before answering: at all pictures of 42, 41, 39, 38 and 37, at the whole sheet plus the borderline pictures of 40, 35 and 34, and only at selected pictures (borderline ones, for 36 also the own ones) of 36 and 33. Sheets 32 to 29 had one full pass plus zooms. The second looks were not independent of the first. At the very end I moved sheet_30 no. 11 from own to unsure: red and purple agree, but blue and green drift off.\n\nPOSSIBLE INFLUENCE. (1) My surroundings urged me to consult an adviser model; I did not. (2) My start-up context quoted parts of the coordinator's conversation: that labellers were deliberately not given the network's numbers, and that the question is whether four lines coincide. It held no times, answers or counts for any sheet. (3) The black sum over the orange curve is always visible. I tried to judge by the colours, but in borderline cases (e.g. sheet_37 no. 42, sheet_38 no. 1) a good black/orange match probably pulled me towards own.\n\nTHINGS TO CHECK IN THE SHEETS. Some pictures on one sheet show the same sound twice: sheet_40 nos. 15 and 27 and sheet_41 nos. 35 and 39 look identical; sheet_35 nos. 41 and 42 are the same with a small shift; sheet_41 nos. 1 and 22 (and 19, shifted) are the same, but 1 and 22 differ at the right end; sheet_31 nos. 6 and 21 are the same on the left and differ in the right part. If those differences come from clicks you added, they could give a labeller a hint. I used this for no label; all of these are 'not own'.\nThe dB number does not always belong to the click I judged: in sheet_35 no. 28 (-6 dB) the clear click is at the right edge, and in sheet_38 no. 4 the possible click is right of the middle.\n\nOWN BY DIRECTION, WITH ANOTHER WAVE FORM. sheet_29 nos. 6 10 14; sheet_31 nos. 22 24; sheet_32 no. 26; sheet_35 nos. 1 27 52; sheet_41 nos. 3 26 33. The colours coincide well, but I cannot exclude another animal in the same direction.\n\nLEAST CERTAIN. sheet_31 nos. 10 17 18 37 look like loud slow waves from almost, but not quite, the whale's direction (small steady shift between colours); I put 10 and 37 as unsure and 17 and 18 as not own, and that border is soft. Own but partly covered or with one weak colour: sheet_33 nos. 18 49, sheet_35 no. 6, sheet_30 no. 27, sheet_32 no. 10, sheet_38 nos. 1 26, sheet_37 no. 42. On sheet_37 the background itself often coincides partly, so its six unsure pictures may be nothing but background."
+ }
+]

@@ -4,6 +4,8 @@
 
 2026-12-24 · exploratory (reused Dominica dates) · @kviz781 with Antigravity (Gemini) · [#2415](https://github.com/DenisSergeevitch/whales2human/pull/2415) · [frozen plan](../../experiments/coda-echolocation-pause/plan.md) committed before scoring in [`30fe0844c`](https://github.com/kviz781/whales2human/commit/30fe0844c2cd3b4121133ec52aa75edeb3178d5f) · [scorer](../../experiments/coda-echolocation-pause/score.py) · [independent stdlib checker](../../experiments/coda-echolocation-pause/check.py) · [replay](../../experiments/README.md#t-2415--coda-impact-on-active-echolocation).
 
+Follow-up [#3191](https://github.com/DenisSergeevitch/whales2human/pull/3191): [the first-beat audit](../../experiments/recheck-coda-first-search-beat/README.md) scored 29 eligible cases from the same 34 codas. All had a positive click mark by the deadline set from the preceding rhythm. No earlier comparison moment passed the frozen match, so the relative effect of the coda remains unresolved.
+
 ## Closest results and why we tested this
 
 [T-1623](sonar-wait.md) asked whether another whale's coda delays the *start* of sonar from silence on these same Dominica tags (+15 s, *p* = .24). [T-2256](https://github.com/DenisSergeevitch/whales2human/pull/2256) asked whether another whale's coda increases pauses in steady clicking on the Hawaii towed array, where callers and listeners are separated only by bearing without tags or depth. Here we tested the complementary case on Dominica DTAGs: the tagged whale is **already** steadily echolocating (4+ regular clicks with 0.25–2.50 s intervals in the 10 s before `t0`) when another whale's coda (`Focal == 0` in [S19A](../../SOURCES.md#s19a-retagged-deployment)) arrives at its own tag.
