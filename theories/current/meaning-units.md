@@ -49,7 +49,7 @@ One thing changed at a time, everything else as frozen. All rows but the first a
 
 - **Taking the 0.5 out everywhere does not rescue the pass.** J's ratio becomes infinite, and J passes, on two fast calls of one excursion. The 0.5 decides J's failure as well as F's pass.
 - **The frozen program silently drops resamples with nothing to compare:** 205 of 2,000 in F, 117 in S, 15 in U and 7 in J.
-- **Shuffled labels.** The whole family rule is passed by F in 100% of shuffles, by S in 0.7%, by U in 0.4% and by J in none. Three families passed together in none of the 2,000. So the full verdict does not come up by chance, but F's vote in it is free. Shuffling treats calls as independent, which they are not.
+- **Shuffled labels.** The whole family rule is passed by F in 100% of shuffles, by S in 0.7%, by U in 0.4% and by J in none. Three families passed together in none of the 2,000, so shuffled labels did not produce the full verdict, but F's vote in it is free. Shuffling treats calls as independent, which they are not.
 
 ### The checks around it
 

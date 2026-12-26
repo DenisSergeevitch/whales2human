@@ -68,3 +68,14 @@ All tags were used by T-1947, so this is a re-check, not `held`. Families share 
 ```sh
 python3 -I experiments/meaning-unit-descent/score.py --s19a D/S19A/dswp-2014-2016-retagged-maor-2025.csv --s06 D/S06 --sha experiments/inputs.sha256 --out experiments/meaning-unit-descent/results/score.txt
 ```
+
+---
+
+## Dated note · 2026-12-26, after the score and an independent review
+
+Added below the plan. Nothing above this line was changed.
+
+1. **What was known.** The opening sentence ("before any program has set coda type against vertical movement on these tags") is wrong. T-1947's programs had done so on the same tags. [fast-opening.txt](../way-down/results/fast-opening.txt), merged on 24 December 2026 in [#1947](https://github.com/DenisSergeevitch/whales2human/pull/1947), prints the share going down of fast and of slower calls for ATWOOD, FORK, JOCASTA, PINCHY, SAM, SOPH, TBB and TWEAK. "What I have already seen" names only the pooled result, FORK, and a table by whale for 5R1 against 1+1+3. Only the scorer of this branch had not run before the plan. The cutoffs, the strata, the gate, "half of A's log odds ratio" and "three of four" were chosen with that split public.
+2. **The rule cannot tell "nothing to compare" from "pass".** Step 2 calls a stratum informative when it holds one fast and one slower call. With 0.5 in every cell, a stratum where all calls move alike then still gives an odds ratio other than 1 if the groups differ in size. F passes on two such strata and nothing else. Step 4 does not say what happens to a resample with nothing to compare. The program drops it. [posthoc_zero_cells.py](posthoc_zero_cells.py) shows what follows.
+3. **One whale.** N is left out for being one whale, but U, also one whale, is scored.
+4. **Missed related work:** [T-2054](../../theories/current/fast-call-deeper.md) and [#1974](../way-down-prefix-report.md), both merged, and the open [#937](https://github.com/DenisSergeevitch/whales2human/pull/937) and [#356](https://github.com/DenisSergeevitch/whales2human/pull/356).
