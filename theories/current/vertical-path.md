@@ -108,3 +108,21 @@ both sources and measure tag positions. Test whether a newly credited
 switch violates this bound at measured errors and whether adding depth
 rules out any reversal that timing alone permits. Until then a compatible
 delay cannot show that the second whale heard or responded to the first.
+
+## Could a surface reflection reverse the credits?
+
+The [April surface-path audit](../../experiments/recheck-reciprocal-surface-path/README.md) ([#3193](https://github.com/DenisSergeevitch/whales2human/pull/3193)) reconstructed 19 switches from S19A. Reversed credits failed the direct bound in 10 switches from the excerpt pair that carried the earlier direct failures. All 10 passed the necessary bound if an own-side arrival could be a surface reflection. Exact single-reflection fits required 154.4–191.2 m of horizontal separation. No such fit worked at 100 m or less, and the separation was unmeasured. None of the eight switches with pulse-spacing support for both credits excluded a reversal under the direct model. Blind direct-path picks and independent separation at the call times would distinguish these alternatives.
+
+## Can one geometry explain adjacent switches?
+
+[#3201](https://github.com/DenisSergeevitch/whales2human/pull/3201) · @alitsvin with Codex · exploratory check on 1 April 2015. The [surface reflection test](https://github.com/DenisSergeevitch/whales2human/pull/3193) found examples for separate switches. Adjacent switches share a call, which must keep the same path. We used one clock offset per connected run, testing the first marked click of each coda after the run ended. Three runs contain at least two switches, covering 18 of 19 switches.
+
+With [constant horizontal separation](../../experiments/id-bandcopy-jointpath.md), both role assignments fit the eight-event and three-event runs. In the ten-event run neither fits at 1 ms. The smallest worst timing errors are 1.230 ms for listed and 4.364 ms for reversed roles. Allowing [separation to change](../../experiments/id-bandnull-jointpath.md) admits both. The smallest required span of horizontal separation in the longest run is 1.04–1.06 m for listed and 40.37–40.39 m for reversed roles.
+
+These are model requirements. The separation was never measured. Both checks assume a constant clock offset within each run, point depths, a source at the credited tag, a direct path to the other tag and a flat surface. Neither test establishes identity or a response. Independent range measurements and calibrated clocks could distinguish these explanations.
+
+### Sensitivity to marking and clock error
+
+The [five separate click positions](../../experiments/id-bandnull-jointpath-ordinal.md) show that the small variation required under the listed roles depends on using first clicks. Each later position alone permits constant separation. The reversed roles require more than 40 m of variation at every position in the longest run.
+
+[Fitting all five clicks together](../../experiments/id-jointpath-all.md) with one separation and path choice per coda leaves both assignments feasible. The listed roles fit within a 1.50 m span and the reversed roles require at least 43.97 m. Separately, [widening first-click timing allowances](../../experiments/id-bandcopy-jointpath-drift.md) by up to 200 parts per million on each clock still requires at least 29.86 m for the reversed roles. This last calculation relaxes the timing constraints and does not estimate actual clock drift.

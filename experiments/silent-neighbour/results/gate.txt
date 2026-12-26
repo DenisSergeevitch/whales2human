@@ -1,0 +1,7 @@
+2351 recordings with a silence, 15578 silences, 2765 of them after a speed-up; 279 weeks; 999 moves
+any silence       moved silences:  1902.0 listeners, mean score +0.046, SD 0.0131
+after a speed-up  moved silences:   623.3 listeners, mean score +0.041, SD 0.0270
+within 1,000 m    moved silences:    49.5 listeners, mean score +0.133, SD 0.0773
+any silence       planted share that turns straight to it, found in % of tries:  0%: 0  1%: 5  2%: 15  3%: 30  4%: 50  6%: 95  10%: 100
+after a speed-up  planted share that turns straight to it, found in % of tries:  0%: 1  2%: 5  4%: 15  6%: 27  10%: 70  15%: 98  20%: 100
+within 1,000 m    planted share that turns straight to it, found in % of tries:  0%: 1  4%: 3  6%: 2  10%: 3  15%: 14  20%: 25  30%: 52

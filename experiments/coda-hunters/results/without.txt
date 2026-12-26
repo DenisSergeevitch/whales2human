@@ -1,0 +1,6 @@
+BLE2017-501  forwards   14, reversed   1, days   6  enters
+BLE2018-508  forwards   73, reversed   3, days   9  enters
+BLE2019-705  forwards    3, reversed   5, days   2
+BLE (tested): 15 encounters, more forwards in 12, more reversed in 3, sign test p = 0.035; without the largest 40 forwards
+enter the listener test: BLE2017-501 BLE2018-508 
+45 of 87 codas there have another within 30 s

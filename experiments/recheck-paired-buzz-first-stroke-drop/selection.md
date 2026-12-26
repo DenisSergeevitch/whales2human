@@ -1,0 +1,11 @@
+# Implementation decisions before scoring
+
+The minimum h alignment uses the actual left boundary, and the cue condition uses the latest ending row before the cutoff even when that row is invalid. Eligibility gates stop at the first failure, in the order A history, B history, A acoustic history, B acoustic history. A or B movement history includes the baseline boundary sample. For earlier diagnostic outcomes the movement checks apply on both tags while acoustic checks are omitted.
+
+Timing features and signed difference are in seconds and metres. Age is whole contiguous minutes back from h. A baseline sample with missing pressure interrupts the prefix for dive age. Prefix age truncation is flagged if the prior sample could not be read before the cap or a shallow sample. A minute used only for a future cue requires the row, an eligible baseline mask and a binary flag. Include the cue past its end only in the impossible-future diagnostic. Count an interval used as an outcome as available only with its three minute rows and ending boundary present and eligible.
+
+For B's two pre-cue flags, use the two latest rows with end no later than u−60 seconds, then require both and an exact 60-second step. The actual older cue rows on A must be one and two minutes before the chosen cue row.
+
+The signed contrasts count both unordered and neither as zero. Compare the earlier diagnostic on rows with valid reconstructed earlier outcomes. Future contrasts use rows with valid future cue flags. To count movable residuals, count the length of each run with at least two distinct residual values. The primary-clock and strict variants refit within each version. The conditional loss recalculates normalizers over the ordered classes on the same fitted probabilities. Secondary common-key results give equal weight to groups with retained keys.
+
+The pinned extraction uses the upstream correction's flag and dive-mask arrays directly. This applies the same changes to the reader's internal representation without re-encoding the archive. It changes no other row fields. The fit baseline mask is intersected with TS=false, so the report distinguishes every masked row from previously eligible baseline rows. Inspection of original inputs and source code was limited to schema, version and documented prior results until this note.

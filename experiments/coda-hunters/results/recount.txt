@@ -1,0 +1,4 @@
+BLE2017-501.parquet forward 14 reversed 1
+BLE2018-508.parquet forward 73 reversed 3
+BLE2019-705.parquet forward 25 reversed 12
+BLE2018-384.parquet forward 161 reversed 7

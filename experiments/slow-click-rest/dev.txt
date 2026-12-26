@@ -1,0 +1,31 @@
+dev tags read 28, with a case dive 28; deep dives used 591, with a slow click on the climb 90
+left out: {'not deep': 61, 'no heard climb': 50, 'no next deep dive': 22, 'gap before next deep dive': 0}
+  slow=1: dives 90, median rest 9.0 min, mean log 2.335
+  slow=0: dives 501, median rest 9.0 min, mean log 2.218
+rival coefficients (dev): {'log dive minutes': np.float64(-0.045), 'max depth / 100 m': np.float64(0.011), 'climb m/min, last 3 rows / 10': np.float64(-0.03), 'log(1 + buzzes)': np.float64(0.125), 'log(1 + min since last buzz)': np.float64(0.128)}
+whales with both kinds 20; mean marked-minus-unmarked residual +0.124 (log min); positive 10, negative 10
+  sw16_134a marked 3 unmarked 4 diff -0.038
+  sw16_134b marked 2 unmarked 31 diff -0.009
+  sw16_136a marked 5 unmarked 19 diff +0.068
+  sw17_179a marked 9 unmarked 14 diff +0.562
+  sw17_180a marked 1 unmarked 21 diff +0.056
+  sw17_182a marked 2 unmarked 21 diff -0.061
+  sw17_182b marked 6 unmarked 18 diff -0.097
+  sw17_186b marked 1 unmarked 11 diff -0.193
+  sw17_188a marked 9 unmarked 21 diff +0.118
+  sw17_191a marked 11 unmarked 8 diff +0.053
+  sw19_241a marked 10 unmarked 16 diff -0.050
+  sw19_241b marked 4 unmarked 19 diff -0.337
+  sw19_243a marked 2 unmarked 26 diff +0.040
+  sw19_244a marked 6 unmarked 22 diff +0.066
+  sw19_245a marked 1 unmarked 13 diff +0.187
+  sw19_250b marked 9 unmarked 13 diff -0.074
+  sw19_253c marked 2 unmarked 12 diff +1.346
+  sw19_254a marked 3 unmarked 25 diff -0.228
+  sw19_255b marked 2 unmarked 13 diff +1.361
+  sw19_259b marked 2 unmarked 24 diff -0.298
+sign flips p (longer) 0.1505, (shorter) 0.8495
+roll p (longer) 0.0614, (shorter) 0.9388
+no rival: mean diff +0.106
+six dev whales drawn: whale sign test passes in 3% (direction +1)
+six dev whales drawn: whale sign test passes in 2% (direction -1)

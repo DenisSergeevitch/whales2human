@@ -98,3 +98,28 @@ These studies are related comparisons and checks. Several use the same Dominica 
 | [#737](https://github.com/DenisSergeevitch/whales2human/pull/737) · [#865](https://github.com/DenisSergeevitch/whales2human/pull/865) · [#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632) | The joining work compared starts at the same point in a pause and checked later onsets. The behaviour tables describe the tag and dive state. | Distinguish calling pace, recorder timing and attachment from changes in a listener's behaviour. |
 | [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627) | Timing measures were tested on species whose calling patterns are known. | The time of the next marked coda alone cannot establish turn yielding. |
 | [#714](https://github.com/DenisSergeevitch/whales2human/pull/714) · [#297](https://github.com/DenisSergeevitch/whales2human/pull/297) | One-to-one renaming can fail across recorders. Start offsets can help find corresponding series. | Check the intersection with the actual behavioral comparisons. The new counts use different filters and leave the published counts intact. |
+
+## Checking the call boundaries
+
+[Result](../../theories/current/third-entry.md#could-the-same-clicks-count-as-another-start) · [Exploratory plan](boundary-plan.md) · [Code](boundaries.py) · [Output](boundaries.txt)
+
+Run from the repository root with Python 3.9 or later and assertions enabled.
+Use the S19A table and the checked-in T-1632 deployments above. For this
+check S01 means Sharma et al.'s [dialogue CSV](https://github.com/Project-CETI/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv)
+at 7228c8e. Put it under D as `S01/sperm-whale-dialogues.csv`.
+SHA-256 is `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`.
+The [source credits and terms](../../SOURCES.md#s01-dominica-dialogues)
+apply. Only derived summaries and row locators are included.
+
+```bash
+set -eo pipefail
+python3 -IB experiments/third-entry/boundaries.py "$D" | diff -u experiments/third-entry/boundaries.txt -
+```
+
+Expect no differences. The program verifies all three input files. It
+reconstructs the seven original blocks from S19A and uses S01 local
+number 1 as the wearer proxy. Date labels come from deployment names.
+It does not import the original scoring code. A separate calculation with
+integer clock ticks and a direct recount of lines 868 and 871 against 860
+gave the same changed score. The history variants recheck only the fixed
+sample. Extra S01 cues are outside this audit.

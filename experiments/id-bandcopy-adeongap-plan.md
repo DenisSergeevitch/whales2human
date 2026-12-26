@@ -1,0 +1,7 @@
+# Does removing disputed SAV dates change after-gap identification?
+
+The T-3162 inventory left T-1615, T-1622, T-1631, T-1638, T-1641 and T-1648 open. Check support across the common BLE overlap panels. Choose the [T-1641](id-longgap.md) single-receiver primary transfer task because longgap.npz contains actual candidate features, natural outsiders and paired artificial removals. Do not recover features from audio or impute later panels.
+
+Use the same [18 recorder-day keys and separate native-mast period mask](id-bandcopy-adeondays.md) as the T-1570 refit. Verify the T-1600 receiver pipeline and time coverage of original and interior pair manifests. Count unsupported geometry screens explicitly. Exclude flagged records before training and testing, with no replacement. Cached reference grouping and calibration stay fixed.
+
+Replay T-1641's .95 rule and existing 30% per-file diagnostic with the original fitting and reporting code. Match published transfer and screen multi-seed rows before screening. Refit on remaining SAV rows including singletons and masked trials. Compare represented hits and errors, natural outsider errors, artificial removal errors, full versus level, spectrum and the existing baselines, date support and changes on identical transfer slots. Preserve original confidence and quota rules, with separate results for actual and artificial trials. No new method or tuning. Stop on mismatch or empty test support. Other studies get a cache and compatibility inventory only.

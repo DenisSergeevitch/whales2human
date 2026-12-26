@@ -1,0 +1,237 @@
+== the lander at 900 m, version period of the positions (whales not in this folder)
+266 recordings with whales, 803 whales
+everyone in the recording: real                                    -0.379 (-0.485, -0.292) widened x1.70 (-0.558, -0.231) | 1172 on 18 days, worth 4.7, 16 below 0, largest ble20200503 34% 55 recordings
+everyone in the recording: turned                                  -0.018 (-0.078, +0.044) widened x1.70 (-0.119, +0.087) | 1172 on 18 days, worth 4.7, 7 below 0, largest ble20200503 34% 
+everyone in the recording: beyond                                  -0.361 (-0.441, -0.303) widened x1.70 (-0.497, -0.262) | 1172 on 18 days, worth 4.7, 16 below 0, largest ble20200503 34% 
+everyone in the recording: strangers                               -0.074 (-0.197, -0.026) widened x1.70 (-0.283, +0.008) | 1172 on 18 days, worth 4.7, 14 below 0, largest ble20200503 34% 
+everyone in the recording: less                                    -0.305 (-0.406, -0.168) widened x1.70 (-0.476, -0.072) | 1172 on 18 days, worth 4.7, 14 below 0, largest ble20200503 34% 
+others in the recording: real                                      -0.324 (-0.446, -0.197) widened x1.74 (-0.537, -0.102) | 1152 on 18 days, worth 4.1, 12 below 0, largest ble20200503 36% 48 recordings
+others in the recording: turned                                    +0.006 (-0.043, +0.062) widened x1.74 (-0.080, +0.104) | 1152 on 18 days, worth 4.1, 8 below 0, largest ble20200503 36% 
+others in the recording: beyond                                    -0.330 (-0.436, -0.235) widened x1.74 (-0.514, -0.164) | 1152 on 18 days, worth 4.1, 13 below 0, largest ble20200503 36% 
+others in the recording: strangers                                 -0.091 (-0.237, -0.042) widened x1.74 (-0.345, -0.006) | 1152 on 18 days, worth 4.1, 16 below 0, largest ble20200503 36% 
+others in the recording: less                                      -0.233 (-0.365, -0.060) widened x1.74 (-0.462, +0.068) | 1152 on 18 days, worth 4.1, 11 below 0, largest ble20200503 36% 
+other recordings only: real                                        -0.586 (-0.712, -0.388) widened x1.85 (-0.818, -0.219) | 1172 on 18 days, worth 3.9, 15 below 0, largest ble20200503 35% 55 recordings
+other recordings only: turned                                      -0.100 (-0.137, -0.083) widened x1.85 (-0.168, -0.069) | 1172 on 18 days, worth 3.9, 15 below 0, largest ble20200503 35% 
+other recordings only: beyond                                      -0.486 (-0.610, -0.267) widened x1.85 (-0.715, -0.080) | 1172 on 18 days, worth 3.9, 15 below 0, largest ble20200503 35% 
+other recordings only: strangers                                   +0.209 (+0.083, +0.241) widened x1.85 (-0.025, +0.269) | 1172 on 18 days, worth 3.9, 5 below 0, largest ble20200503 35% 
+other recordings only: less                                        -0.795 (-0.935, -0.507) widened x1.85 (-1.054, -0.262) | 1172 on 18 days, worth 3.9, 16 below 0, largest ble20200503 35% 
+random courses, everyone in the recording: mean -0.006 sd 0.185, as low as the real value: p = 0.0225 (2000 draws)
+random courses, others in the recording: mean +0.003 sd 0.178, as low as the real value: p = 0.0330 (2000 draws)
+random courses, other recordings only: mean -0.006 sd 0.221, as low as the real value: p = 0.0010 (2000 draws)
+dates as on the pages, everyone in the recording: real             -0.379 (-0.485, -0.292) widened x1.70 (-0.558, -0.231) | 1172 on 18 days, worth 4.7, 16 below 0, largest ble20200503 34% 55 recordings
+dates as on the pages, everyone in the recording: strangers        -0.074 (-0.197, -0.026) widened x1.70 (-0.283, +0.008) | 1172 on 18 days, worth 4.7, 14 below 0, largest ble20200503 34% 
+dates as on the pages, everyone in the recording: less             -0.305 (-0.406, -0.168) widened x1.70 (-0.476, -0.072) | 1172 on 18 days, worth 4.7, 14 below 0, largest ble20200503 34% 
+dates as on the pages, other recordings only: real                 -0.586 (-0.712, -0.388) widened x1.85 (-0.818, -0.219) | 1172 on 18 days, worth 3.9, 15 below 0, largest ble20200503 35% 55 recordings
+dates as on the pages, other recordings only: strangers            +0.209 (+0.083, +0.241) widened x1.85 (-0.025, +0.269) | 1172 on 18 days, worth 3.9, 5 below 0, largest ble20200503 35% 
+dates as on the pages, other recordings only: less                 -0.795 (-0.935, -0.507) widened x1.85 (-1.054, -0.262) | 1172 on 18 days, worth 3.9, 16 below 0, largest ble20200503 35% 
+without ble20200503, everyone in the recording: real               -0.353 (-0.521, -0.276) widened x1.60 (-0.623, -0.230) | 739 on 17 days, worth 4.4, 15 below 0, largest ble20200315 44% 47 recordings
+without ble20200503, everyone in the recording: beyond             -0.356 (-0.488, -0.284) widened x1.60 (-0.567, -0.240) | 739 on 17 days, worth 4.4, 15 below 0, largest ble20200315 44% 
+without ble20200503, everyone in the recording: less               -0.133 (-0.350, -0.023) widened x1.60 (-0.481, +0.043) | 739 on 17 days, worth 4.4, 12 below 0, largest ble20200315 44% 
+one vote a day, everyone in the recording: real                    -0.399 (-0.554, -0.225) | 18 days, 16 below 0
+one vote a day, everyone in the recording: beyond                  -0.418 (-0.588, -0.239) | 18 days, 16 below 0
+one vote a day, everyone in the recording: less                    -0.242 (-0.411, -0.059) | 18 days, 14 below 0
+without ble20200503, other recordings only: real                   -0.624 (-0.733, -0.318) widened x1.73 (-0.813, -0.093) | 739 on 17 days, worth 3.2, 14 below 0, largest ble20200315 53% 47 recordings
+without ble20200503, other recordings only: beyond                 -0.517 (-0.631, -0.196) widened x1.73 (-0.715, +0.040) | 739 on 17 days, worth 3.2, 14 below 0, largest ble20200315 53% 
+without ble20200503, other recordings only: less                   -0.733 (-0.837, -0.445) widened x1.73 (-0.913, -0.234) | 739 on 17 days, worth 3.2, 15 below 0, largest ble20200315 53% 
+one vote a day, other recordings only: real                        -0.507 (-0.666, -0.324) | 18 days, 15 below 0
+one vote a day, other recordings only: beyond                      -0.414 (-0.589, -0.226) | 18 days, 15 below 0
+one vote a day, other recordings only: less                        -0.602 (-0.782, -0.413) | 18 days, 16 below 0
+closer than 600 m, everyone in the recording: real                 -0.257 (-0.425, -0.097) widened x2.30 (-0.643, +0.111) | 421 on 12 days, worth 3.0, 8 below 0, largest ble20200315 47% 28 recordings
+closer than 600 m, everyone in the recording: beyond               -0.312 (-0.429, -0.193) widened x2.30 (-0.582, -0.040) | 421 on 12 days, worth 3.0, 8 below 0, largest ble20200315 47% 
+closer than 600 m, other recordings only: real                     -0.576 (-0.756, -0.314) widened x2.37 (-1.002, +0.046) | 421 on 12 days, worth 2.6, 11 below 0, largest ble20200315 52% 28 recordings
+closer than 600 m, other recordings only: beyond                   -0.462 (-0.617, -0.186) widened x2.37 (-0.828, +0.192) | 421 on 12 days, worth 2.6, 11 below 0, largest ble20200315 52% 
+600 to 1,500 m, everyone in the recording: real                    -0.403 (-0.547, -0.276) widened x1.71 (-0.650, -0.186) | 492 on 18 days, worth 4.7, 16 below 0, largest ble20200503 39% 46 recordings
+600 to 1,500 m, everyone in the recording: beyond                  -0.413 (-0.578, -0.306) widened x1.71 (-0.697, -0.229) | 492 on 18 days, worth 4.7, 16 below 0, largest ble20200503 39% 
+600 to 1,500 m, other recordings only: real                        -0.573 (-0.720, -0.234) widened x1.77 (-0.833, +0.028) | 492 on 18 days, worth 4.2, 15 below 0, largest ble20200503 38% 46 recordings
+600 to 1,500 m, other recordings only: beyond                      -0.519 (-0.679, -0.175) widened x1.77 (-0.803, +0.091) | 492 on 18 days, worth 4.2, 14 below 0, largest ble20200503 38% 
+beyond 1,500 m, everyone in the recording: real                    -0.525 (-0.696, -0.350) widened x2.05 (-0.875, -0.166) | 259 on 10 days, worth 6.3, 8 below 0, largest ble20200503 26% 25 recordings
+beyond 1,500 m, everyone in the recording: beyond                  -0.342 (-0.455, -0.202) widened x2.05 (-0.574, -0.056) | 259 on 10 days, worth 6.3, 8 below 0, largest ble20200503 26% 
+beyond 1,500 m, other recordings only: real                        -0.649 (-0.749, -0.480) widened x2.03 (-0.852, -0.305) | 259 on 10 days, worth 5.2, 9 below 0, largest ble20200503 31% 25 recordings
+beyond 1,500 m, other recordings only: beyond                      -0.465 (-0.566, -0.302) widened x2.03 (-0.670, -0.134) | 259 on 10 days, worth 5.2, 8 below 0, largest ble20200503 31% 
+15 degrees apart or more, everyone in the recording: real          -0.398 (-0.501, -0.275) widened x1.72 (-0.574, -0.186) | 775 on 16 days, worth 4.8, 15 below 0, largest ble20200503 37% 49 recordings
+15 degrees apart or more, everyone in the recording: beyond        -0.335 (-0.403, -0.248) widened x1.72 (-0.451, -0.186) | 775 on 16 days, worth 4.8, 15 below 0, largest ble20200503 37% 
+15 degrees apart or more, other recordings only: real              -0.625 (-0.721, -0.415) widened x1.74 (-0.792, -0.260) | 775 on 16 days, worth 4.3, 13 below 0, largest ble20200503 39% 49 recordings
+15 degrees apart or more, other recordings only: beyond            -0.537 (-0.657, -0.306) widened x1.74 (-0.745, -0.137) | 775 on 16 days, worth 4.3, 12 below 0, largest ble20200503 39% 
+without the five recordings heard before, everyone in the recording: real -0.386 (-0.497, -0.301) widened x1.74 (-0.580, -0.238) | 1110 on 17 days, worth 4.3, 15 below 0, largest ble20200503 35% 52 recordings
+without the five recordings heard before, everyone in the recording: beyond -0.369 (-0.458, -0.319) widened x1.74 (-0.524, -0.282) | 1110 on 17 days, worth 4.3, 15 below 0, largest ble20200503 35% 
+without the five recordings heard before, other recordings only: real -0.589 (-0.719, -0.368) widened x1.81 (-0.824, -0.190) | 1110 on 17 days, worth 3.6, 14 below 0, largest ble20200503 37% 52 recordings
+without the five recordings heard before, other recordings only: beyond -0.489 (-0.617, -0.241) widened x1.81 (-0.721, -0.042) | 1110 on 17 days, worth 3.6, 14 below 0, largest ble20200503 37% 
+depth, same minute                                                 +0.403 (+0.273, +0.631) widened x1.67 (+0.187, +0.783) | 3252 on 24 days, worth 6.7, 2 below 0, largest ble20200706 27% 
+depth, range removed                                               +0.209 (+0.048, +0.452) widened x1.67 (-0.060, +0.614) | 3252 on 24 days, worth 6.7, 6 below 0, largest ble20200706 27% 
+depth, matched                                                     +0.404 (+0.274, +0.633) widened x1.67 (+0.187, +0.785) | 3243 on 24 days, worth 6.6, 2 below 0, largest ble20200706 27% 
+depth, strangers                                                   +0.277 (+0.168, +0.449) widened x1.67 (+0.095, +0.564) | 3243 on 24 days, worth 6.6, 1 below 0, largest ble20200706 27% 
+depth, less                                                        +0.127 (-0.058, +0.338) widened x1.67 (-0.182, +0.478) | 3243 on 24 days, worth 6.6, 7 below 0, largest ble20200706 27% 
+dates as on the pages, depth, same minute                          +0.403 (+0.273, +0.632) widened x1.65 (+0.189, +0.781) | 3252 on 26 days, worth 6.7, 2 below 0, largest ble20200706 27% 
+dates as on the pages, depth, less                                 +0.125 (-0.049, +0.332) widened x1.67 (-0.166, +0.469) | 3243 on 26 days, worth 6.7, 8 below 0, largest ble20200706 27% 
+days: mean echo misfit and mean depth, 34 days weighted by minutes: r +0.72, +91 m a degree
+day misfit taken out, depth, same minute                           +0.360 (+0.201, +0.596) widened x1.67 (+0.095, +0.752) | 3252 on 24 days, worth 6.7, 4 below 0, largest ble20200706 27% 
+day misfit taken out, depth, range removed                         +0.320 (+0.170, +0.511) widened x1.67 (+0.070, +0.638) | 3252 on 24 days, worth 6.7, 4 below 0, largest ble20200706 27% 
+day misfit taken out, depth, matched                               +0.361 (+0.201, +0.598) widened x1.67 (+0.095, +0.755) | 3243 on 24 days, worth 6.6, 4 below 0, largest ble20200706 27% 
+day misfit taken out, depth, strangers                             +0.179 (+0.108, +0.304) widened x1.67 (+0.061, +0.387) | 3243 on 24 days, worth 6.6, 1 below 0, largest ble20200706 27% 
+day misfit taken out, depth, less                                  +0.182 (-0.062, +0.428) widened x1.67 (-0.224, +0.593) | 3243 on 24 days, worth 6.6, 10 below 0, largest ble20200706 27% 
+without ble20200615, depth, same minute                            +0.366 (+0.250, +0.597) widened x1.66 (+0.175, +0.748) | 2979 on 23 days, worth 5.9, 2 below 0, largest ble20200706 29% 
+without ble20200615, depth, less                                   +0.085 (-0.097, +0.285) widened x1.67 (-0.219, +0.418) | 2970 on 23 days, worth 5.8, 7 below 0, largest ble20200706 29% 
+without ble20200706, depth, same minute                            +0.470 (+0.300, +0.720) widened x1.64 (+0.192, +0.880) | 2381 on 23 days, worth 6.9, 2 below 0, largest ble20200503 27% 
+without ble20200706, depth, less                                   +0.125 (-0.097, +0.418) widened x1.65 (-0.242, +0.609) | 2372 on 23 days, worth 6.8, 7 below 0, largest ble20200503 27% 
+one vote a day, depth, same minute                                 +0.670 (+0.414, +0.999) | 24 days, 2 below 0
+one vote a day, depth, less                                        +0.332 (-0.003, +0.704) | 24 days, 7 below 0
+depth mean and spread {np.str_('ble'): array([393.5, 183.2])}
+
+== the lander at 900 m, version mis3 of the positions (whales not in this folder)
+265 recordings with whales, 787 whales
+everyone in the recording: real                                    -0.364 (-0.439, -0.287) widened x1.70 (-0.492, -0.232) | 1191 on 18 days, worth 4.6, 16 below 0, largest ble20200503 32% 54 recordings
+everyone in the recording: turned                                  -0.008 (-0.074, +0.062) widened x1.70 (-0.120, +0.111) | 1191 on 18 days, worth 4.6, 7 below 0, largest ble20200503 32% 
+everyone in the recording: beyond                                  -0.356 (-0.439, -0.272) widened x1.70 (-0.498, -0.214) | 1191 on 18 days, worth 4.6, 16 below 0, largest ble20200503 32% 
+everyone in the recording: strangers                               -0.101 (-0.260, -0.035) widened x1.70 (-0.372, +0.012) | 1191 on 18 days, worth 4.6, 14 below 0, largest ble20200503 32% 
+everyone in the recording: less                                    -0.263 (-0.369, -0.111) widened x1.70 (-0.444, -0.004) | 1191 on 18 days, worth 4.6, 13 below 0, largest ble20200503 32% 
+others in the recording: real                                      -0.313 (-0.413, -0.206) widened x1.82 (-0.495, -0.118) | 1171 on 17 days, worth 4.2, 14 below 0, largest ble20200503 34% 46 recordings
+others in the recording: turned                                    +0.012 (-0.048, +0.076) widened x1.82 (-0.098, +0.129) | 1171 on 17 days, worth 4.2, 9 below 0, largest ble20200503 34% 
+others in the recording: beyond                                    -0.325 (-0.423, -0.237) widened x1.82 (-0.504, -0.165) | 1171 on 17 days, worth 4.2, 13 below 0, largest ble20200503 34% 
+others in the recording: strangers                                 -0.124 (-0.310, -0.058) widened x1.82 (-0.463, -0.004) | 1171 on 17 days, worth 4.2, 14 below 0, largest ble20200503 34% 
+others in the recording: less                                      -0.189 (-0.325, -0.022) widened x1.82 (-0.437, +0.117) | 1171 on 17 days, worth 4.2, 10 below 0, largest ble20200503 34% 
+other recordings only: real                                        -0.561 (-0.706, -0.303) widened x1.84 (-0.827, -0.086) | 1191 on 18 days, worth 3.7, 15 below 0, largest ble20200315 38% 54 recordings
+other recordings only: turned                                      -0.093 (-0.120, -0.061) widened x1.84 (-0.143, -0.033) | 1191 on 18 days, worth 3.7, 14 below 0, largest ble20200315 38% 
+other recordings only: beyond                                      -0.467 (-0.608, -0.204) widened x1.84 (-0.726, +0.017) | 1191 on 18 days, worth 3.7, 14 below 0, largest ble20200315 38% 
+other recordings only: strangers                                   +0.186 (+0.023, +0.223) widened x1.84 (-0.114, +0.254) | 1191 on 18 days, worth 3.7, 7 below 0, largest ble20200315 38% 
+other recordings only: less                                        -0.747 (-0.908, -0.366) widened x1.84 (-1.043, -0.046) | 1191 on 18 days, worth 3.7, 14 below 0, largest ble20200315 38% 
+random courses, everyone in the recording: mean -0.008 sd 0.188, as low as the real value: p = 0.0275 (2000 draws)
+random courses, others in the recording: mean -0.001 sd 0.179, as low as the real value: p = 0.0445 (2000 draws)
+random courses, other recordings only: mean -0.007 sd 0.224, as low as the real value: p = 0.0025 (2000 draws)
+dates as on the pages, everyone in the recording: real             -0.364 (-0.439, -0.287) widened x1.70 (-0.492, -0.232) | 1191 on 18 days, worth 4.6, 16 below 0, largest ble20200503 32% 54 recordings
+dates as on the pages, everyone in the recording: strangers        -0.101 (-0.260, -0.035) widened x1.70 (-0.372, +0.012) | 1191 on 18 days, worth 4.6, 14 below 0, largest ble20200503 32% 
+dates as on the pages, everyone in the recording: less             -0.263 (-0.369, -0.111) widened x1.70 (-0.444, -0.004) | 1191 on 18 days, worth 4.6, 13 below 0, largest ble20200503 32% 
+dates as on the pages, other recordings only: real                 -0.561 (-0.706, -0.303) widened x1.84 (-0.827, -0.086) | 1191 on 18 days, worth 3.7, 15 below 0, largest ble20200315 38% 54 recordings
+dates as on the pages, other recordings only: strangers            +0.186 (+0.023, +0.223) widened x1.84 (-0.114, +0.254) | 1191 on 18 days, worth 3.7, 7 below 0, largest ble20200315 38% 
+dates as on the pages, other recordings only: less                 -0.747 (-0.908, -0.366) widened x1.84 (-1.043, -0.046) | 1191 on 18 days, worth 3.7, 14 below 0, largest ble20200315 38% 
+without ble20200503, everyone in the recording: real               -0.334 (-0.451, -0.269) widened x1.68 (-0.531, -0.225) | 739 on 17 days, worth 4.0, 15 below 0, largest ble20200315 46% 46 recordings
+without ble20200503, everyone in the recording: beyond             -0.355 (-0.486, -0.233) widened x1.68 (-0.575, -0.149) | 739 on 17 days, worth 4.0, 15 below 0, largest ble20200315 46% 
+without ble20200503, everyone in the recording: less               -0.058 (-0.220, +0.014) widened x1.68 (-0.330, +0.064) | 739 on 17 days, worth 4.0, 11 below 0, largest ble20200315 46% 
+one vote a day, everyone in the recording: real                    -0.411 (-0.570, -0.249) | 18 days, 16 below 0
+one vote a day, everyone in the recording: beyond                  -0.430 (-0.603, -0.259) | 18 days, 16 below 0
+one vote a day, everyone in the recording: less                    -0.249 (-0.427, -0.071) | 18 days, 13 below 0
+without ble20200315, other recordings only: real                   -0.427 (-0.502, -0.218) widened x1.64 (-0.551, -0.086) | 938 on 17 days, worth 3.0, 14 below 0, largest ble20200503 56% 50 recordings
+without ble20200315, other recordings only: beyond                 -0.340 (-0.428, -0.118) widened x1.64 (-0.485, +0.023) | 938 on 17 days, worth 3.0, 13 below 0, largest ble20200503 56% 
+without ble20200315, other recordings only: less                   -0.478 (-0.549, -0.307) widened x1.64 (-0.595, -0.199) | 938 on 17 days, worth 3.0, 14 below 0, largest ble20200503 56% 
+one vote a day, other recordings only: real                        -0.466 (-0.624, -0.297) | 18 days, 15 below 0
+one vote a day, other recordings only: beyond                      -0.403 (-0.587, -0.208) | 18 days, 14 below 0
+one vote a day, other recordings only: less                        -0.528 (-0.702, -0.350) | 18 days, 14 below 0
+closer than 600 m, everyone in the recording: real                 -0.249 (-0.383, -0.072) widened x2.07 (-0.527, +0.119) | 438 on 12 days, worth 2.9, 8 below 0, largest ble20200315 48% 29 recordings
+closer than 600 m, everyone in the recording: beyond               -0.309 (-0.387, -0.168) widened x2.07 (-0.471, -0.017) | 438 on 12 days, worth 2.9, 8 below 0, largest ble20200315 48% 
+closer than 600 m, other recordings only: real                     -0.550 (-0.736, -0.261) widened x2.18 (-0.955, +0.080) | 438 on 12 days, worth 2.5, 11 below 0, largest ble20200315 54% 29 recordings
+closer than 600 m, other recordings only: beyond                   -0.441 (-0.601, -0.157) widened x2.18 (-0.791, +0.178) | 438 on 12 days, worth 2.5, 11 below 0, largest ble20200315 54% 
+600 to 1,500 m, everyone in the recording: real                    -0.409 (-0.518, -0.294) widened x1.71 (-0.595, -0.212) | 504 on 18 days, worth 4.8, 16 below 0, largest ble20200503 36% 46 recordings
+600 to 1,500 m, everyone in the recording: beyond                  -0.425 (-0.577, -0.311) widened x1.71 (-0.685, -0.229) | 504 on 18 days, worth 4.8, 16 below 0, largest ble20200503 36% 
+600 to 1,500 m, other recordings only: real                        -0.554 (-0.726, -0.125) widened x1.76 (-0.856, +0.201) | 504 on 18 days, worth 4.0, 15 below 0, largest ble20200503 36% 46 recordings
+600 to 1,500 m, other recordings only: beyond                      -0.499 (-0.683, -0.068) widened x1.76 (-0.823, +0.259) | 504 on 18 days, worth 4.0, 14 below 0, largest ble20200503 36% 
+beyond 1,500 m, everyone in the recording: real                    -0.469 (-0.672, -0.230) widened x2.08 (-0.890, +0.028) | 249 on 10 days, worth 5.8, 8 below 0, largest ble20200503 26% 24 recordings
+beyond 1,500 m, everyone in the recording: beyond                  -0.296 (-0.450, -0.098) widened x2.08 (-0.617, +0.114) | 249 on 10 days, worth 5.8, 7 below 0, largest ble20200503 26% 
+beyond 1,500 m, other recordings only: real                        -0.610 (-0.712, -0.439) widened x2.09 (-0.822, -0.253) | 249 on 10 days, worth 5.1, 9 below 0, largest ble20200503 31% 24 recordings
+beyond 1,500 m, other recordings only: beyond                      -0.458 (-0.580, -0.297) widened x2.09 (-0.713, -0.123) | 249 on 10 days, worth 5.1, 8 below 0, largest ble20200503 31% 
+15 degrees apart or more, everyone in the recording: real          -0.378 (-0.485, -0.253) widened x1.80 (-0.571, -0.153) | 762 on 17 days, worth 4.5, 16 below 0, largest ble20200503 37% 48 recordings
+15 degrees apart or more, everyone in the recording: beyond        -0.318 (-0.413, -0.210) widened x1.80 (-0.489, -0.123) | 762 on 17 days, worth 4.5, 16 below 0, largest ble20200503 37% 
+15 degrees apart or more, other recordings only: real              -0.607 (-0.727, -0.379) widened x1.91 (-0.836, -0.171) | 762 on 17 days, worth 4.1, 14 below 0, largest ble20200503 38% 48 recordings
+15 degrees apart or more, other recordings only: beyond            -0.526 (-0.669, -0.279) widened x1.91 (-0.799, -0.054) | 762 on 17 days, worth 4.1, 13 below 0, largest ble20200503 38% 
+without the five recordings heard before, everyone in the recording: real -0.368 (-0.446, -0.294) widened x1.75 (-0.505, -0.239) | 1128 on 17 days, worth 4.2, 15 below 0, largest ble20200503 34% 50 recordings
+without the five recordings heard before, everyone in the recording: beyond -0.363 (-0.454, -0.283) widened x1.75 (-0.522, -0.223) | 1128 on 17 days, worth 4.2, 15 below 0, largest ble20200503 34% 
+without the five recordings heard before, other recordings only: real -0.568 (-0.718, -0.292) widened x1.87 (-0.848, -0.053) | 1128 on 17 days, worth 3.4, 14 below 0, largest ble20200315 40% 50 recordings
+without the five recordings heard before, other recordings only: beyond -0.474 (-0.619, -0.177) widened x1.87 (-0.744, +0.080) | 1128 on 17 days, worth 3.4, 13 below 0, largest ble20200315 40% 
+depth, same minute                                                 +0.397 (+0.254, +0.588) widened x1.68 (+0.156, +0.719) | 3323 on 24 days, worth 6.4, 3 below 0, largest ble20200706 27% 
+depth, range removed                                               +0.175 (-0.005, +0.417) widened x1.68 (-0.128, +0.583) | 3323 on 24 days, worth 6.4, 8 below 0, largest ble20200706 27% 
+depth, matched                                                     +0.396 (+0.251, +0.588) widened x1.70 (+0.150, +0.722) | 3282 on 24 days, worth 6.4, 3 below 0, largest ble20200706 27% 
+depth, strangers                                                   +0.313 (+0.191, +0.503) widened x1.70 (+0.106, +0.636) | 3282 on 24 days, worth 6.4, 1 below 0, largest ble20200706 27% 
+depth, less                                                        +0.083 (-0.114, +0.277) widened x1.70 (-0.253, +0.412) | 3282 on 24 days, worth 6.4, 12 below 0, largest ble20200706 27% 
+dates as on the pages, depth, same minute                          +0.397 (+0.262, +0.601) widened x1.59 (+0.182, +0.721) | 3323 on 26 days, worth 6.8, 3 below 0, largest ble20200706 27% 
+dates as on the pages, depth, less                                 +0.077 (-0.095, +0.263) widened x1.59 (-0.197, +0.373) | 3282 on 26 days, worth 6.8, 12 below 0, largest ble20200706 27% 
+days: mean echo misfit and mean depth, 37 days weighted by minutes: r +0.73, +97 m a degree
+day misfit taken out, depth, same minute                           +0.335 (+0.176, +0.576) widened x1.68 (+0.068, +0.740) | 3323 on 24 days, worth 6.4, 4 below 0, largest ble20200706 27% 
+day misfit taken out, depth, range removed                         +0.307 (+0.084, +0.557) widened x1.68 (-0.069, +0.729) | 3323 on 24 days, worth 6.4, 7 below 0, largest ble20200706 27% 
+day misfit taken out, depth, matched                               +0.334 (+0.170, +0.576) widened x1.70 (+0.056, +0.746) | 3282 on 24 days, worth 6.4, 4 below 0, largest ble20200706 27% 
+day misfit taken out, depth, strangers                             +0.216 (+0.142, +0.337) widened x1.70 (+0.091, +0.422) | 3282 on 24 days, worth 6.4, 1 below 0, largest ble20200706 27% 
+day misfit taken out, depth, less                                  +0.118 (-0.125, +0.375) widened x1.70 (-0.294, +0.555) | 3282 on 24 days, worth 6.4, 12 below 0, largest ble20200706 27% 
+without ble20200615, depth, same minute                            +0.352 (+0.226, +0.514) widened x1.68 (+0.141, +0.625) | 3049 on 23 days, worth 5.7, 3 below 0, largest ble20200706 30% 
+without ble20200615, depth, less                                   +0.030 (-0.167, +0.186) widened x1.67 (-0.300, +0.292) | 3008 on 23 days, worth 5.7, 12 below 0, largest ble20200706 30% 
+without ble20200706, depth, same minute                            +0.470 (+0.292, +0.641) widened x1.67 (+0.174, +0.755) | 2422 on 23 days, worth 6.5, 3 below 0, largest ble20200503 25% 
+without ble20200706, depth, less                                   +0.078 (-0.167, +0.329) widened x1.68 (-0.334, +0.499) | 2381 on 23 days, worth 6.6, 12 below 0, largest ble20200503 25% 
+one vote a day, depth, same minute                                 +0.570 (+0.319, +0.837) | 24 days, 3 below 0
+one vote a day, depth, less                                        +0.189 (-0.128, +0.532) | 24 days, 12 below 0
+depth mean and spread {np.str_('ble'): array([381.8, 175.4])}
+
+== the lander at 900 m, version bent of the positions (whales not in this folder)
+268 recordings with whales, 809 whales
+everyone in the recording: real                                    -0.402 (-0.504, -0.335) widened x1.72 (-0.578, -0.286) | 1149 on 18 days, worth 4.8, 17 below 0, largest ble20200503 32% 54 recordings
+everyone in the recording: turned                                  -0.016 (-0.087, +0.048) widened x1.72 (-0.138, +0.094) | 1149 on 18 days, worth 4.8, 7 below 0, largest ble20200503 32% 
+everyone in the recording: beyond                                  -0.387 (-0.475, -0.326) widened x1.72 (-0.538, -0.282) | 1149 on 18 days, worth 4.8, 17 below 0, largest ble20200503 32% 
+everyone in the recording: strangers                               -0.103 (-0.241, -0.046) widened x1.72 (-0.340, -0.005) | 1149 on 18 days, worth 4.8, 14 below 0, largest ble20200503 32% 
+everyone in the recording: less                                    -0.299 (-0.393, -0.181) widened x1.72 (-0.461, -0.097) | 1149 on 18 days, worth 4.8, 14 below 0, largest ble20200503 32% 
+others in the recording: real                                      -0.346 (-0.461, -0.245) widened x1.78 (-0.551, -0.166) | 1129 on 16 days, worth 4.2, 13 below 0, largest ble20200503 35% 47 recordings
+others in the recording: turned                                    +0.012 (-0.047, +0.067) widened x1.78 (-0.094, +0.111) | 1129 on 16 days, worth 4.2, 8 below 0, largest ble20200503 35% 
+others in the recording: beyond                                    -0.357 (-0.471, -0.278) widened x1.78 (-0.560, -0.215) | 1129 on 16 days, worth 4.2, 14 below 0, largest ble20200503 35% 
+others in the recording: strangers                                 -0.124 (-0.284, -0.067) widened x1.78 (-0.409, -0.022) | 1129 on 16 days, worth 4.2, 14 below 0, largest ble20200503 35% 
+others in the recording: less                                      -0.221 (-0.341, -0.078) widened x1.78 (-0.435, +0.033) | 1129 on 16 days, worth 4.2, 11 below 0, largest ble20200503 35% 
+other recordings only: real                                        -0.589 (-0.691, -0.373) widened x1.79 (-0.772, -0.203) | 1149 on 18 days, worth 3.9, 15 below 0, largest ble20200315 36% 54 recordings
+other recordings only: turned                                      -0.103 (-0.135, -0.076) widened x1.79 (-0.160, -0.055) | 1149 on 18 days, worth 3.9, 13 below 0, largest ble20200315 36% 
+other recordings only: beyond                                      -0.486 (-0.594, -0.265) widened x1.79 (-0.680, -0.090) | 1149 on 18 days, worth 3.9, 14 below 0, largest ble20200315 36% 
+other recordings only: strangers                                   +0.181 (+0.037, +0.218) widened x1.79 (-0.077, +0.247) | 1149 on 18 days, worth 3.9, 6 below 0, largest ble20200315 36% 
+other recordings only: less                                        -0.770 (-0.880, -0.447) widened x1.79 (-0.967, -0.191) | 1149 on 18 days, worth 3.9, 15 below 0, largest ble20200315 36% 
+random courses, everyone in the recording: mean -0.002 sd 0.187, as low as the real value: p = 0.0110 (2000 draws)
+random courses, others in the recording: mean +0.001 sd 0.179, as low as the real value: p = 0.0240 (2000 draws)
+random courses, other recordings only: mean -0.005 sd 0.224, as low as the real value: p = 0.0005 (2000 draws)
+dates as on the pages, everyone in the recording: real             -0.402 (-0.504, -0.335) widened x1.72 (-0.578, -0.286) | 1149 on 18 days, worth 4.8, 17 below 0, largest ble20200503 32% 54 recordings
+dates as on the pages, everyone in the recording: strangers        -0.103 (-0.241, -0.046) widened x1.72 (-0.340, -0.005) | 1149 on 18 days, worth 4.8, 14 below 0, largest ble20200503 32% 
+dates as on the pages, everyone in the recording: less             -0.299 (-0.393, -0.181) widened x1.72 (-0.461, -0.097) | 1149 on 18 days, worth 4.8, 14 below 0, largest ble20200503 32% 
+dates as on the pages, other recordings only: real                 -0.589 (-0.691, -0.373) widened x1.79 (-0.772, -0.203) | 1149 on 18 days, worth 3.9, 15 below 0, largest ble20200315 36% 54 recordings
+dates as on the pages, other recordings only: strangers            +0.181 (+0.037, +0.218) widened x1.79 (-0.077, +0.247) | 1149 on 18 days, worth 3.9, 6 below 0, largest ble20200315 36% 
+dates as on the pages, other recordings only: less                 -0.770 (-0.880, -0.447) widened x1.79 (-0.967, -0.191) | 1149 on 18 days, worth 3.9, 15 below 0, largest ble20200315 36% 
+without ble20200503, everyone in the recording: real               -0.390 (-0.540, -0.319) widened x1.60 (-0.630, -0.277) | 729 on 17 days, worth 4.3, 16 below 0, largest ble20200315 44% 46 recordings
+without ble20200503, everyone in the recording: beyond             -0.393 (-0.524, -0.307) widened x1.60 (-0.603, -0.256) | 729 on 17 days, worth 4.3, 16 below 0, largest ble20200315 44% 
+without ble20200503, everyone in the recording: less               -0.138 (-0.357, -0.036) widened x1.60 (-0.489, +0.026) | 729 on 17 days, worth 4.3, 14 below 0, largest ble20200315 44% 
+one vote a day, everyone in the recording: real                    -0.491 (-0.616, -0.374) | 18 days, 17 below 0
+one vote a day, everyone in the recording: beyond                  -0.494 (-0.632, -0.358) | 18 days, 17 below 0
+one vote a day, everyone in the recording: less                    -0.329 (-0.481, -0.182) | 18 days, 14 below 0
+without ble20200315, other recordings only: real                   -0.499 (-0.578, -0.289) widened x1.67 (-0.631, -0.149) | 905 on 17 days, worth 3.3, 14 below 0, largest ble20200503 53% 50 recordings
+without ble20200315, other recordings only: beyond                 -0.391 (-0.469, -0.180) widened x1.67 (-0.521, -0.040) | 905 on 17 days, worth 3.3, 13 below 0, largest ble20200503 53% 
+without ble20200315, other recordings only: less                   -0.584 (-0.668, -0.385) widened x1.67 (-0.724, -0.253) | 905 on 17 days, worth 3.3, 14 below 0, largest ble20200503 53% 
+one vote a day, other recordings only: real                        -0.455 (-0.635, -0.247) | 18 days, 15 below 0
+one vote a day, other recordings only: beyond                      -0.386 (-0.585, -0.168) | 18 days, 14 below 0
+one vote a day, other recordings only: less                        -0.514 (-0.713, -0.299) | 18 days, 15 below 0
+closer than 600 m, everyone in the recording: real                 -0.278 (-0.426, -0.143) widened x2.13 (-0.593, +0.009) | 396 on 12 days, worth 3.0, 8 below 0, largest ble20200315 47% 28 recordings
+closer than 600 m, everyone in the recording: beyond               -0.345 (-0.452, -0.260) widened x2.13 (-0.573, -0.164) | 396 on 12 days, worth 3.0, 9 below 0, largest ble20200315 47% 
+closer than 600 m, other recordings only: real                     -0.557 (-0.700, -0.328) widened x2.03 (-0.847, -0.091) | 396 on 12 days, worth 2.6, 10 below 0, largest ble20200315 52% 28 recordings
+closer than 600 m, other recordings only: beyond                   -0.438 (-0.571, -0.196) widened x2.03 (-0.708, +0.054) | 396 on 12 days, worth 2.6, 11 below 0, largest ble20200315 52% 
+600 to 1,500 m, everyone in the recording: real                    -0.424 (-0.534, -0.326) widened x1.70 (-0.612, -0.258) | 499 on 18 days, worth 4.9, 16 below 0, largest ble20200503 36% 46 recordings
+600 to 1,500 m, everyone in the recording: beyond                  -0.443 (-0.598, -0.330) widened x1.70 (-0.707, -0.251) | 499 on 18 days, worth 4.9, 16 below 0, largest ble20200503 36% 
+600 to 1,500 m, other recordings only: real                        -0.595 (-0.735, -0.211) widened x1.72 (-0.836, +0.066) | 499 on 18 days, worth 4.2, 15 below 0, largest ble20200503 35% 46 recordings
+600 to 1,500 m, other recordings only: beyond                      -0.542 (-0.696, -0.184) widened x1.72 (-0.807, +0.073) | 499 on 18 days, worth 4.2, 14 below 0, largest ble20200503 35% 
+beyond 1,500 m, everyone in the recording: real                    -0.556 (-0.717, -0.395) widened x1.99 (-0.875, -0.236) | 254 on 10 days, worth 6.3, 10 below 0, largest ble20200503 25% 26 recordings
+beyond 1,500 m, everyone in the recording: beyond                  -0.337 (-0.430, -0.218) widened x1.99 (-0.521, -0.101) | 254 on 10 days, worth 6.3, 10 below 0, largest ble20200503 25% 
+beyond 1,500 m, other recordings only: real                        -0.655 (-0.769, -0.485) widened x1.98 (-0.880, -0.318) | 254 on 10 days, worth 5.6, 9 below 0, largest ble20200503 30% 26 recordings
+beyond 1,500 m, other recordings only: beyond                      -0.456 (-0.579, -0.290) widened x1.98 (-0.698, -0.128) | 254 on 10 days, worth 5.6, 8 below 0, largest ble20200503 30% 
+15 degrees apart or more, everyone in the recording: real          -0.417 (-0.531, -0.306) widened x1.69 (-0.609, -0.230) | 755 on 16 days, worth 4.7, 15 below 0, largest ble20200503 37% 49 recordings
+15 degrees apart or more, everyone in the recording: beyond        -0.341 (-0.415, -0.255) widened x1.69 (-0.466, -0.197) | 755 on 16 days, worth 4.7, 15 below 0, largest ble20200503 37% 
+15 degrees apart or more, other recordings only: real              -0.639 (-0.731, -0.418) widened x1.75 (-0.801, -0.253) | 755 on 16 days, worth 4.3, 13 below 0, largest ble20200503 37% 49 recordings
+15 degrees apart or more, other recordings only: beyond            -0.544 (-0.660, -0.310) widened x1.75 (-0.747, -0.134) | 755 on 16 days, worth 4.3, 12 below 0, largest ble20200503 37% 
+without the five recordings heard before, everyone in the recording: real -0.408 (-0.517, -0.343) widened x1.70 (-0.594, -0.297) | 1086 on 17 days, worth 4.4, 16 below 0, largest ble20200503 34% 50 recordings
+without the five recordings heard before, everyone in the recording: beyond -0.395 (-0.492, -0.342) widened x1.70 (-0.561, -0.306) | 1086 on 17 days, worth 4.4, 16 below 0, largest ble20200503 34% 
+without the five recordings heard before, other recordings only: real -0.592 (-0.696, -0.352) widened x1.80 (-0.779, -0.160) | 1086 on 17 days, worth 3.7, 14 below 0, largest ble20200315 37% 50 recordings
+without the five recordings heard before, other recordings only: beyond -0.489 (-0.601, -0.241) widened x1.80 (-0.690, -0.043) | 1086 on 17 days, worth 3.7, 13 below 0, largest ble20200315 37% 
+depth, same minute                                                 +0.266 (+0.053, +0.511) widened x1.69 (-0.094, +0.681) | 2401 on 20 days, worth 6.2, 4 below 0, largest ble20200503 26% 
+depth, range removed                                               +0.247 (+0.009, +0.516) widened x1.69 (-0.157, +0.702) | 2401 on 20 days, worth 6.2, 7 below 0, largest ble20200503 26% 
+depth, matched                                                     +0.265 (+0.049, +0.519) widened x1.71 (-0.104, +0.699) | 2358 on 20 days, worth 6.2, 4 below 0, largest ble20200503 25% 
+depth, strangers                                                   +0.067 (+0.036, +0.120) widened x1.71 (+0.014, +0.158) | 2358 on 20 days, worth 6.2, 4 below 0, largest ble20200503 25% 
+depth, less                                                        +0.198 (-0.042, +0.468) widened x1.71 (-0.212, +0.660) | 2358 on 20 days, worth 6.2, 7 below 0, largest ble20200503 25% 
+dates as on the pages, depth, same minute                          +0.266 (+0.047, +0.500) widened x1.60 (-0.085, +0.641) | 2401 on 22 days, worth 6.2, 4 below 0, largest ble20200503 26% 
+dates as on the pages, depth, less                                 +0.198 (-0.052, +0.456) widened x1.61 (-0.205, +0.614) | 2358 on 22 days, worth 6.2, 9 below 0, largest ble20200503 25% 
+days: mean echo misfit and mean depth, 33 days weighted by minutes: r +0.62, +55 m a degree
+day misfit taken out, depth, same minute                           +0.267 (+0.002, +0.537) widened x1.69 (-0.180, +0.725) | 2401 on 20 days, worth 6.2, 7 below 0, largest ble20200503 26% 
+day misfit taken out, depth, range removed                         +0.281 (+0.022, +0.552) widened x1.69 (-0.158, +0.740) | 2401 on 20 days, worth 6.2, 5 below 0, largest ble20200503 26% 
+day misfit taken out, depth, matched                               +0.264 (-0.001, +0.544) widened x1.71 (-0.190, +0.743) | 2358 on 20 days, worth 6.2, 7 below 0, largest ble20200503 25% 
+day misfit taken out, depth, strangers                             +0.043 (+0.014, +0.083) widened x1.71 (-0.008, +0.111) | 2358 on 20 days, worth 6.2, 6 below 0, largest ble20200503 25% 
+day misfit taken out, depth, less                                  +0.221 (-0.067, +0.523) widened x1.71 (-0.272, +0.738) | 2358 on 20 days, worth 6.2, 7 below 0, largest ble20200503 25% 
+without ble20200503, depth, same minute                            +0.178 (+0.017, +0.493) widened x1.54 (-0.070, +0.664) | 1769 on 19 days, worth 5.9, 4 below 0, largest ble20200706 32% 
+without ble20200503, depth, less                                   +0.091 (-0.093, +0.412) widened x1.54 (-0.193, +0.586) | 1758 on 19 days, worth 5.8, 7 below 0, largest ble20200706 32% 
+without ble20200615, depth, same minute                            +0.226 (+0.023, +0.466) widened x1.59 (-0.096, +0.608) | 2189 on 19 days, worth 5.4, 4 below 0, largest ble20200503 29% 
+without ble20200615, depth, less                                   +0.157 (-0.085, +0.430) widened x1.57 (-0.223, +0.586) | 2146 on 19 days, worth 5.4, 7 below 0, largest ble20200503 28% 
+one vote a day, depth, same minute                                 +0.605 (+0.226, +1.099) | 20 days, 4 below 0
+one vote a day, depth, less                                        +0.512 (+0.117, +1.010) | 20 days, 7 below 0
+depth mean and spread {np.str_('ble'): array([503.2, 166.5])}
+

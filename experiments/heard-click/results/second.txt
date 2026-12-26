@@ -1,0 +1,8 @@
+rho {'BLE2017-501': [1.0, 0.0499, 0.0121, -0.0442, -0.0341, -0.0298, 0.0353], 'BLE2018-384': [1.0, 0.0598, -0.014, -0.0783, -0.076, -0.0395, -0.0343], 'BLE2018-508': [1.0, -0.0123, -0.0001, -0.0915, -0.0723, -0.0142, -0.0365], 'BLE2019-705': [1.0, 0.0686, -0.0082, -0.0601, -0.0593, -0.0307, -0.0099]}
+whale-minutes 15057 recordings 1148 encounters 41 the heaviest from 2018-09-09
+all: 10982 pair-minutes, raw -0.2368, estimate +0.3467, SD 0.2659, p 0.0979
+nearest: 6489 pair-minutes, raw -0.1509, estimate +0.2950, SD 0.3585, p 0.2003
+all, without the heaviest encounter: 7576 pair-minutes, raw -0.0641, estimate +0.5005, SD 0.3081, p 0.0553
+all, without like beats: 7949 pair-minutes, raw -0.3390, estimate +0.3550, SD 0.2732, p 0.0992
+all, on 501 and 508: 3834 pair-minutes, raw -0.6548, estimate -0.0115, SD 0.4807, p 0.4983
+all, on 384 and 705: 7148 pair-minutes, raw -0.0301, estimate +0.5213, SD 0.3200, p 0.0570

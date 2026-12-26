@@ -1,0 +1,40 @@
+                                          rows        steady    beginnings         pairs  steady pairs
+2022                                       428           217           293           134            59
+2023                                       343           206           229           136            80
+2024                                       308           161           217           110            49
+AE22023-705                                 37            17            30             3             1
+BLE2017-501                                  6             3             2             2             2
+BLE2018-384                                  2             0             1             0             0
+BLE2018-508                                  8             1             6             3             0
+BLE2019-705                                 15             9             9            11             7
+CHB2017-507                                  0             0             0             0             0
+CHB2018-493                                 10             1             6             0             0
+CHB2018-507                                  7             0             6             0             0
+CHB2019-706                                 10             7             7             0             0
+HAT2017-509                                  7             3             3             0             0
+HAT2018-381                                 37             9            32             6             2
+HAT2018-501                                 24            17            18             1             1
+HAT2019-378                                 32            15            22             0             0
+JAX2017-504                                  2             0             2             0             0
+JAX2018-494                                 27             4            21             0             0
+JAX2018-511                                 11             8             8             0             0
+JAX2020-495                                 37            18            27             3             3
+SAV2017-510                                  3             1             2             0             0
+SAV2018-505                                  3             1             3             0             0
+SAV2018-509                                  2             1             2             1             1
+SAV2019-679                                  4             3             2             0             0
+VAC2018-506                                 39             5            34             0             0
+VAC2018-510                                484            80           358            49            15
+VAC2019-510                                348            65           274            15             3
+WIL2017-511                                 36            17            20             0             0
+WIL2018-379                                 38             7            33             0             0
+WIL2018-504                                  4             1             2             0             0
+WIL2019-532                                  2             1             1             0             0
+WIL2020-371                                  5             4             4             0             0
+Northeast Channel, 3 recorders            1079           584           739           380           188
+the other 29                              1240           298           935            94            35
+
+Cases in the tables of T-2038, all three seasons: 1606, 4.2 for each pair counted here
+By that ratio the pairs of the other 29 recorders stand for about 397 cases, with steady rows only 148
+   AE22023-705: 3 pairs, about 13 cases
+   WIL2020-371: 0 pairs, about 0 cases

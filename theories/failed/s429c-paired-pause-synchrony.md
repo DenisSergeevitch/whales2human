@@ -26,3 +26,9 @@ Using `S429C` `clall.txt` (SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a0
 ## 3. Interpretation & Caveats
 
 No lag-1 forecasting effect of companion A's prior 30 s foraging pause on listener B's next 30 s pause was detected (`+0.309%`, 95% CI `[−0.304%, +0.971%]`, `p_date = 0.2578`, `p_shift = 0.1756`). Although the 8-date concurrent (`+1.000%`, `p_shift = 0.0020`) and strictly-future (`+0.954%`, `p_shift = 0.0020`) placebos exceed the causal lag-1 estimate, neither passes the date sign-flip test (`p_date = 0.1875` and `0.0703`), and **most of the apparent synchrony disappears when the sonar-exposed pair `sw19_241a/b` (`2,373` bins) is removed** (`k`: `−0.019%`, `k+1`: `+0.127%`, `k+2`: `+0.126%`, all `p_date >= 0.40`).
+
+## Why a gap on both tags can be misleading
+
+[T-3149](../../experiments/shared-gap-accounting/README.md) · [#3149](https://github.com/DenisSergeevitch/whales2human/pull/3149) · @ivan-magda · 26 December 2026
+
+Removing a train listed on both tags can lengthen two apparent pauses at once. In 129 of these 8,235 forecasts the removal increased both A's earlier gap fraction and B's next one. They accounted for 0.214 of the 0.309 percentage points of improvement. Refitting on 7,649 rows with unchanged pause measures gave −0.118%. The original negative verdict stands. The [recount](../../experiments/shared-gap-accounting/recount.txt) also checks whether the gap was already underway. In a [post hoc check](../../experiments/shared-gap-accounting/restore.md), restoring a single matched run shortened both gap measures in 58 of the 129 forecasts. Counting [only gaps starting in the next 30 seconds](../../experiments/shared-gap-accounting/README.md#what-if-we-count-only-gaps-that-start-in-the-next-30-seconds) gave +0.209% with the earlier cue versus +0.585% with the later one.

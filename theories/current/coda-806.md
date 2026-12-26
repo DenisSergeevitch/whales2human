@@ -80,3 +80,5 @@ These overlapping historical calls supply codes. Attribution, global label const
 **Next test.** Repeat on new dates from other units with independently checked attribution and types fixed in advance.
 
 [Within-type caller-code follow-up](../../experiments/paired-id-shape/README.md) ([#2455](https://github.com/DenisSergeevitch/whales2human/pull/2455)): within a shared excerpt on both dates, normalized rhythm matched supplied codes at 67.22% by unit. The date-swap tail and date-omission checks failed.
+
+[IDcall rank follow-up](../../experiments/recheck-idcall-caller-rank/README.md) ([#3209](https://github.com/DenisSergeevitch/whales2human/pull/3209)): all 211 calls linked across releases, but whole numeric keys were unavailable for all 16 prior date pairs. Post hoc file order scored 77.78% versus 67.22% for shape across those pairs. On six opposite non-tied assignments they tied at 50% after weighting units equally. Actual call times and independently assigned callers are needed.

@@ -1,0 +1,28 @@
+check.py
+Cutoff, wraparound, missing outcome, changed labels and 19-degree rival passed.
+base mean squared error 0.0199292766
+H1 mean squared error 0.0195897743
+H2 mean squared error 0.0201850367
+H3 mean squared error 0.0197285567
+Verified 5259 issued, 3139 scored, 254 scored days.
+Unchanged decisions after truncation and label replacement: 25
+
+completion.py
+Post-score, fixed fits. 5259 issues on 273 dates.
+Cue   max(0.95 L_base - L_cue)   upper gain
+H1    +0.0000703168              5.428704%
+H2    -0.0003257128              3.010139%
+H3    +0.0007568834              7.921452%
+
+overlap.py
+recorder files dates #2331/#2325 files dates #2634 files both
+2022 3654 244 1360 173 0 0
+2023 3030 194 1312 149 0 0
+2024 2695 181 897 120 0 0
+BLE2018-384 1542 182 695 75 1 0
+BLE2019-705 1784 184 751 75 18 14
+Candidate 12705 985 5015 592 19 14
+Crosses_midnight 26 26 11 11 1 1
+Within_day 12679 985 5004 592 18 13
+Issued 1223 273 1194 271 11 11
+Scored 1052 254 1044 254 11 11

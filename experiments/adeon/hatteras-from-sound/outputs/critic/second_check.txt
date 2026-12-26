@@ -1,0 +1,2 @@
+tracks pairs 12-20: 250 mean by pairs +0.257 by 1/se2 +0.282 error 0.064
+truth pairs 12-20: 239 mean by pairs +0.152 by 1/se2 +0.152 error 0.068

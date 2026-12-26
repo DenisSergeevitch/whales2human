@@ -1,0 +1,26 @@
+Counter({'input': 8719, 'outside': 4331, 'no clear ID': 2769, 'unit/type': 107, 'duplicate': 4}) retained 1508
+pairs with any shared cell 22
+day pairs 10 target days 6 days 10 units ['F', 'J', 'U']
+both pairs 7 target days 7 days 12 units ['F', 'J', 'U']
+type pairs 7 target days 7 days 7 units ['F', 'J', 'U']
+matched_cross pairs 4 target days 4 days 8 units ['F', 'U']
+matched_same pairs 4 target days 4 days 8 units ['F', 'U']
+day credit 4.0 / 10
+date flip upper tail 864 1024 0.84375
+omit 2005-01-23 through 2010-02-11 range 0.16666666666666666 0.5
+omit 5560 through 6058 range 0.14285714285714285 0.5
+both credit 2.0 / 7
+date flip upper tail 3840 4096 0.9375
+omit 2005-01-23 through 2010-03-04 range 0.16666666666666666 0.4
+omit 5560 through 6058 range 0.16666666666666666 0.4
+type credit 4.0 / 7
+omit 2005-01-23 through 2010-02-11 range 0.5 0.6666666666666666
+omit 5151 through 6058 range 0.4 0.6666666666666666
+matched_cross credit 1.0 / 4
+date flip upper tail 240 256 0.9375
+omit 2005-01-23 through 2010-02-11 range 0.0 0.3333333333333333
+omit 5560 through 6058 range 0.0 0.5
+matched_same credit 2.0 / 4
+date flip upper tail 176 256 0.6875
+omit 2005-01-23 through 2010-02-11 range 0.3333333333333333 0.6666666666666666
+omit 5560 through 6058 range 0.0 1.0

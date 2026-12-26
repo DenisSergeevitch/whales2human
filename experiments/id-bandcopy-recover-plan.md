@@ -1,0 +1,7 @@
+# Recover selectively missing pulse estimates with bounded reads
+
+Follow [the support audit](id-bandcopy-window.md) on the same 36 runs in twelve #3094 outside-direction triples. Before processing any missing run, reproduce the four archived measurements (1354–1356, 1365) from their three minutes. Require equality of every published field at original rounding, including nonfinite markers. Stop if validation fails. Sixteen other files lack same-file controls.
+
+Use the NOAA object names and MD5 manifest of 134c8a46e. Read only short ranges into memory. Require HTTP 206, exact Content-Range, matching ETag and stable generation, lengths and seek positions. Reject any full-object fallback. Enforce a cumulative 160,000,000 byte ceiling across all FLAC range reads, counting retries conservatively. Verify six channels, 500 kHz and duration. No audio or cuts saved. If the budget or validation fails report incomplete coverage. Metadata verification cannot replace independent full-object hashing.
+
+Use the original #2686 cut loop and functions without modifying sample rounding, per-channel delays, resampling, zero checks, three-click minimum or file boundaries. Retain the same archive history decisions, replacing only missing features. Report each hold reason and false choice on the outside panel under direct and common-centre agreement, separately by field. Every issued answer is wrong by the outside definition. No parameter tuning, caller claim or direction-blind interpretation. The query delay aligns channels.

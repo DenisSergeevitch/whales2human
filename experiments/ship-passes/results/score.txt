@@ -1,0 +1,18 @@
+PLANNED clicks, 45 to 105 min after: no. passages 757 (mirror 775), weeks 71. missing +0.008 (-0.144 to +0.140); mirror +0.027; difference, 5% point -0.194; smallest without one recording -0.043
+  left out {'MC-2015 forward': {'no clicks before': 165, 'not recorded': 58, 'too few comparison days': 4}, 'MC-2015 mirror': {'not recorded': 65, 'no clicks before': 143, 'too few comparison days': 3}, 'MC-2016 forward': {'no clicks before': 61, 'too few comparison days': 3, 'not recorded': 20}, 'MC-2016 mirror': {'not recorded': 20, 'no clicks before': 60, 'too few comparison days': 1}, 'N-2015 forward': {'not recorded': 240, 'no clicks before': 5}, 'N-2015 mirror': {'not recorded': 240, 'no clicks before': 12}, 'S-2015 forward': {'not recorded': 266, 'no clicks before': 23}, 'S-2015 mirror': {'not recorded': 266, 'no clicks before': 18}, 'W-2015 forward': {'not recorded': 518, 'no clicks before': 12}, 'W-2015 mirror': {'not recorded': 518, 'no clicks before': 12}, 'S-2016 forward': {'not recorded': 79, 'no clicks before': 13}, 'S-2016 mirror': {'not recorded': 79, 'too few comparison days': 1, 'no clicks before': 11}}
+  MC-2015: passages 123, missing +0.084, mirror +0.077
+  MC-2016: passages 35, missing -0.205, mirror -0.001
+  N-2015: passages 116, missing +0.017, mirror -0.115
+  S-2015: passages 135, missing -0.203, mirror +0.133
+  W-2015: passages 210, missing +0.071, mirror +0.046
+  S-2016: passages 138, missing -0.053, mirror -0.063
+Reported only; the word is what the same rule would print
+5-minute bins with clicks: no. passages 757 (mirror 775), weeks 71. missing -0.002 (-0.037 to +0.033); mirror -0.000; difference, 5% point -0.042; smallest without one recording -0.010
+  clicks 15 to 30 min after: no. passages 731 (mirror 735), weeks 70. missing +0.004 (-0.152 to +0.134); mirror -0.006; difference, 5% point -0.161; smallest without one recording -0.069
+  clicks 30 to 45 min after: no. passages 761 (mirror 777), weeks 72. missing +0.023 (-0.141 to +0.160); mirror +0.026; difference, 5% point -0.180; smallest without one recording -0.067
+  clicks 45 to 60 min after: no. passages 760 (mirror 776), weeks 71. missing +0.018 (-0.153 to +0.164); mirror -0.000; difference, 5% point -0.182; smallest without one recording -0.086
+  clicks 60 to 75 min after: no. passages 759 (mirror 777), weeks 72. missing +0.006 (-0.151 to +0.143); mirror +0.019; difference, 5% point -0.198; smallest without one recording -0.053
+  clicks 75 to 90 min after: no. passages 758 (mirror 778), weeks 71. missing +0.004 (-0.169 to +0.155); mirror +0.030; difference, 5% point -0.221; smallest without one recording -0.056
+  clicks 90 to 105 min after: no. passages 759 (mirror 777), weeks 72. missing -0.010 (-0.172 to +0.129); mirror +0.043; difference, 5% point -0.238; smallest without one recording -0.058
+  clicks 105 to 120 min after: no. passages 758 (mirror 780), weeks 72. missing +0.027 (-0.134 to +0.162); mirror +0.060; difference, 5% point -0.201; smallest without one recording -0.014
+no clicks in the hour before: do fewer whales begin?: undecided. passages 265 (mirror 243), weeks 76. missing +0.370 (+0.036 to +0.627); mirror +0.525; difference, 5% point -0.558; smallest without one recording +0.260

@@ -1,0 +1,8 @@
+test years: 1047 cases (those with 40 s of bins before the onset), 54 weeks
+1. planned: after vs the 20 s before the first slow click  E -0.099 [-0.196, +0.001]  1047 cases
+2. after vs the 20 s that end 20 s before the first slow click E -0.038 [-0.126, +0.043]  1047 cases
+   the 20 s before onset vs the 20 s before that           E +0.068 [-0.033, +0.170]  1047 cases
+3. inside the bout minus after its last slow click, joint week bootstrap, planned baseline
+   +20 s: inside -0.157 (453 cases), after +0.063 (170 cases), difference -0.220 [-0.692, +0.165]
+   +40 s: inside -0.157 (198 cases), after +0.007 (538 cases), difference -0.165 [-0.490, +0.171]
+   +60 s: inside -0.360 (73 cases), after +0.137 (751 cases), difference -0.497 [-0.761, -0.165]

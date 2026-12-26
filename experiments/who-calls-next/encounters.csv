@@ -1,0 +1,81 @@
+encounter,place,deployment,begin_utc,hours,calls,short_pairs,long_pairs,weight,like_short,like_long,like_minutes,same_short,same_long,step,why
+1,Cross Seamount,cross_a_02,2006-01-02 03:28,0.1,2,0,0,0.0,,,0.60,,,,no pair of next calls
+2,Kona,hawaii_k_17,2014-05-31 20:01,0.0,2,1,0,0.0,0.54,,,,,,only short pauses
+3,Kona,hawaii_k_17,2014-06-19 03:44,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+4,Kona,hawaii_k_28,2018-08-06 10:44,0.1,3,0,1,0.0,,0.75,0.78,,,,only long pauses
+5,Kona,hawaii_k_29,2018-12-26 09:12,0.4,2,0,0,0.0,,,,,,,no pair of next calls
+6,Kona,hawaii_k_29,2019-01-21 09:01,0.6,8,1,1,0.5,,1.21,0.93,,,,"counts, halves too unlike to read its own step"
+7,Kona,hawaii_k_29,2019-02-14 18:59,0.0,3,0,1,0.0,,-0.34,,,,,only long pauses
+8,Kona,hawaii_k_29,2019-02-21 23:00,1.2,12,1,3,0.75,,0.05,,,,,"counts, halves too unlike to read its own step"
+9,Kona,hawaii_k_29,2019-02-22 12:23,0.5,6,0,2,0.0,,0.38,,,,,only long pauses
+10,Kona,hawaii_k_29,2019-03-08 13:26,0.3,4,0,0,0.0,,,0.07,,,,no pair of next calls
+11,Kona,hawaii_k_29,2019-03-17 14:43,2.3,6,0,2,0.0,,0.70,,,,,only long pauses
+12,Kauai,kauai_a_02,2010-07-17 09:26,0.1,2,0,0,0.0,,,0.14,,,,no pair of next calls
+13,Kauai,kauai_a_05,2017-01-01 18:22,7.5,14,1,5,0.83,-0.21,0.29,-0.17,-0.88,0.03,0.91,counts
+14,Kauai,kauai_a_05,2017-01-16 20:09,5.1,3,0,0,0.0,,,,,,,no pair of next calls
+15,Kauai,kauai_a_05,2017-01-17 07:58,1.4,8,0,1,0.0,,0.32,0.32,,,,only long pauses
+16,Kauai,kauai_a_05,2017-02-01 00:04,0.7,2,0,0,0.0,,,,,,,no pair of next calls
+17,Kauai,kauai_a_05,2017-02-22 20:14,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+18,Kauai,kauai_a_05,2017-02-25 22:53,0.2,4,0,0,0.0,,,,,,,no pair of next calls
+19,Kauai,kauai_a_05,2017-03-10 10:36,0.3,6,0,0,0.0,,,-0.10,,,,no pair of next calls
+20,Kauai,kauai_a_05,2017-03-29 03:40,0.0,2,1,0,0.0,0.81,,,,,,only short pauses
+21,Pearl and Hermes A,phr_a_01,2010-01-16 09:00,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+22,Pearl and Hermes A,phr_a_01,2010-03-16 21:22,0.7,3,0,1,0.0,,0.47,,,,,only long pauses
+23,Pearl and Hermes A,phr_a_01,2010-05-15 01:22,0.7,17,0,3,0.0,,0.53,0.10,,,,only long pauses
+24,Pearl and Hermes A,phr_a_02,2010-08-10 14:45,0.0,6,3,1,0.75,0.24,0.55,,-0.07,0.53,0.60,counts
+25,Pearl and Hermes A,phr_a_04,2011-04-17 05:25,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+26,Pearl and Hermes A,phr_a_04,2011-04-18 03:46,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+27,Pearl and Hermes A,phr_a_04,2011-04-28 10:16,0.0,2,0,0,0.0,,,,,,,no pair of next calls
+28,Pearl and Hermes A,phr_a_04,2011-05-09 01:19,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+29,Pearl and Hermes A,phr_a_04,2011-05-17 06:30,0.2,5,0,1,0.0,,,0.29,,,,only long pauses
+30,Pearl and Hermes A,phr_a_04,2011-06-18 09:25,9.0,460,85,128,5.0,0.44,0.43,0.25,0.29,0.30,0.00,counts
+31,Pearl and Hermes A,phr_a_04,2011-06-19 02:36,0.4,42,7,10,4.12,0.58,0.45,0.51,0.56,0.33,-0.22,counts
+32,Pearl and Hermes A,phr_a_04,2011-07-05 22:07,3.4,35,3,11,2.36,0.39,0.74,0.09,0.20,0.90,0.70,counts
+33,Pearl and Hermes A,phr_a_04,2011-07-06 18:39,3.1,163,28,41,5.0,0.72,0.58,0.26,0.81,0.59,-0.22,counts
+34,Pearl and Hermes B,phr_b_08,2015-04-28 08:42,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+35,Pearl and Hermes B,phr_b_08,2015-06-05 13:40,0.4,7,1,1,0.5,0.04,0.40,0.82,-0.43,0.24,0.67,counts
+36,Pearl and Hermes B,phr_b_08,2015-06-14 09:40,0.1,5,0,0,0.0,,,0.32,,,,no pair of next calls
+37,Pearl and Hermes B,phr_b_08,2015-06-18 11:01,1.0,9,0,3,0.0,,0.45,0.33,,,,only long pauses
+38,Pearl and Hermes B,phr_b_09,2016-04-26 15:00,1.0,34,4,18,3.27,0.76,0.69,0.33,0.87,0.82,-0.05,counts
+39,Pearl and Hermes B,phr_b_09,2016-07-06 08:01,0.0,2,0,0,0.0,,,,,,,no pair of next calls
+40,Pearl and Hermes B,phr_b_12,2019-05-10 22:32,0.5,3,0,0,0.0,,,0.00,,,,no pair of next calls
+41,Pearl and Hermes B,phr_b_13,2019-09-05 05:02,1.3,9,0,0,0.0,,,2.23,,,,no pair of next calls
+42,Pearl and Hermes B,phr_b_13,2019-10-14 03:00,2.3,25,3,2,1.2,0.92,0.14,-0.06,1.16,-0.27,-1.43,counts
+43,Pearl and Hermes B,phr_b_13,2019-12-07 10:42,1.8,43,5,8,3.08,0.74,0.65,0.48,0.84,0.74,-0.10,counts
+44,Pearl and Hermes B,phr_b_13,2020-02-03 05:29,1.5,13,0,3,0.0,,0.81,-0.16,,,,only long pauses
+45,Pearl and Hermes B,phr_b_13,2020-03-05 00:25,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+46,Pearl and Hermes B,phr_b_13,2020-04-25 22:24,3.4,34,0,4,0.0,,-0.12,0.10,,,,only long pauses
+47,Pearl and Hermes B,phr_b_13,2020-05-10 04:25,1.7,20,0,6,0.0,,0.59,0.30,,,,only long pauses
+48,Pearl and Hermes B,phr_b_13,2020-05-14 22:02,0.9,24,1,10,0.91,0.88,0.52,0.30,1.09,0.48,-0.61,counts
+49,Pearl and Hermes B,phr_b_13,2020-05-15 12:38,1.0,32,2,5,1.43,0.60,0.59,0.38,0.58,0.62,0.04,counts
+50,Pearl and Hermes B,phr_b_13,2020-06-03 01:00,11.5,313,41,58,5.0,0.49,0.41,0.15,0.38,0.25,-0.13,counts
+51,Pearl and Hermes B,phr_b_13,2020-06-07 19:48,3.8,52,5,7,2.92,0.96,0.52,0.26,1.24,0.48,-0.76,counts
+52,Pearl and Hermes B,phr_b_13,2020-06-11 21:58,16.5,259,18,61,5.0,0.75,0.58,0.28,0.86,0.59,-0.27,counts
+53,Pearl and Hermes B,phr_b_13,2020-06-23 02:02,4.4,77,2,13,1.73,0.41,0.32,0.16,0.23,0.08,-0.15,counts
+54,Pearl and Hermes B,phr_b_13,2020-06-23 13:57,3.4,39,1,2,0.67,-0.11,0.24,0.31,-0.71,-0.07,0.64,counts
+55,Pearl and Hermes B,phr_b_15,2022-09-15 15:52,1.5,25,1,7,0.88,0.81,0.51,0.13,0.97,0.45,-0.51,counts
+56,Pearl and Hermes B,phr_b_15,2022-12-22 17:33,4.2,24,0,3,0.0,,0.68,0.58,,,,only long pauses
+57,Pearl and Hermes B,phr_b_15,2023-02-12 15:04,1.1,6,0,0,0.0,,,,,,,no pair of next calls
+58,Pearl and Hermes B,phr_b_15,2023-02-24 02:23,0.7,3,0,1,0.0,,0.42,,,,,only long pauses
+59,Pearl and Hermes B,phr_b_15,2023-03-06 09:24,5.4,143,10,18,5.0,0.55,0.58,0.29,0.49,0.60,0.12,counts
+60,Pearl and Hermes B,phr_b_15,2023-03-20 13:03,1.6,2,0,0,0.0,,,,,,,no pair of next calls
+61,Pearl and Hermes B,phr_b_15,2023-04-30 08:02,0.1,2,0,0,0.0,,,,,,,no pair of next calls
+62,Pearl and Hermes B,phr_b_15,2023-05-06 13:42,1.6,17,1,5,0.83,0.89,0.57,0.15,1.12,0.57,-0.55,counts
+63,Pearl and Hermes B,phr_b_15,2023-06-03 02:31,1.3,34,10,3,2.31,0.88,0.83,0.77,1.09,1.09,0.01,counts
+64,Pearl and Hermes B,phr_b_15,2023-06-13 12:36,0.1,3,0,1,0.0,,1.01,0.71,,,,only long pauses
+65,Pearl and Hermes B,phr_b_16,2023-09-01 21:51,1.1,6,0,0,0.0,,,,,,,no pair of next calls
+66,Pearl and Hermes B,phr_b_16,2023-11-21 02:17,0.1,2,0,0,0.0,,,-0.25,,,,no pair of next calls
+67,Pearl and Hermes B,phr_b_16,2024-02-28 20:49,2.5,24,0,1,0.0,,0.58,0.21,,,,only long pauses
+68,Pearl and Hermes B,phr_b_16,2024-03-09 20:18,2.5,85,7,14,4.67,0.68,0.64,0.33,0.72,0.71,-0.01,counts
+69,Pearl and Hermes B,phr_b_16,2024-03-15 06:37,10.5,169,22,22,5.0,0.91,0.35,0.24,1.15,0.14,-1.01,counts
+70,Pearl and Hermes B,phr_b_16,2024-03-20 23:13,0.4,2,0,0,0.0,,,,,,,no pair of next calls
+71,Pearl and Hermes B,phr_b_16,2024-04-17 21:51,1.4,12,1,2,0.67,0.99,1.02,-0.04,1.30,1.45,0.15,counts
+72,Pearl and Hermes B,phr_b_16,2024-05-26 08:47,1.4,10,0,3,0.0,,0.61,0.47,,,,only long pauses
+73,Pearl and Hermes B,phr_b_16,2024-06-26 21:04,2.1,106,13,30,5.0,0.43,0.52,0.16,0.27,0.48,0.21,counts
+74,Pearl and Hermes B,phr_b_16,2024-07-05 13:02,1.7,14,0,2,0.0,,0.61,0.08,,,,only long pauses
+75,Saipan,saipan_a_03,2012-09-09 02:21,0.1,3,0,0,0.0,,,0.11,,,,no pair of next calls
+76,Saipan,saipan_a_03,2012-11-26 01:40,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+77,Saipan,saipan_a_03,2013-01-26 19:07,0.0,3,1,0,0.0,0.40,,0.13,,,,only short pauses
+78,Saipan,saipan_a_03,2013-02-20 09:00,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+79,Saipan,saipan_a_05,2014-07-20 11:27,0.0,1,0,0,0.0,,,,,,,no pair of next calls
+80,Saipan,saipan_a_06,2016-04-12 03:58,0.0,2,0,0,0.0,,,0.09,,,,no pair of next calls

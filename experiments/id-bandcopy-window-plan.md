@@ -1,0 +1,7 @@
+# Can short reads complete the twelve outside-direction triples?
+
+Support audit only. Freeze the twelve outside rows from [the frozen query table](id-bandcopy-history-queries.csv). Use local files only. No audio fetches, fresh measurements, assignment scoring or substitution of third directions. The missingness and prior 1705 minute range audit are known.
+
+Recreate #2686 file and channel indices with its original runs function at 134c8a46e. Inventory all unique triple members, their subset without pulse features and all previously measured members for validation. For each file lacking a measured member add its first archived run by row index if available. Compare the number of six-channel cuts within listed file bounds with archived click counts where available. Require at least three, with actual nonzero signals still unverified. Distinguish files with no in-file validation. Verify manifest coverage and whether each missing run was originally requested.
+
+Report merged exact sample spans and one continuous enclosing range per run, bytes at decoded width and illustrative transfer using the already observed HICEAS minute compression and 512 KiB reads. Include indicative seek overhead and warn that object generation, seek tables and compressed frame locations are unknown. Discuss how alignment uses direction and what a future validation must reproduce. No release of audio or raw inputs.
