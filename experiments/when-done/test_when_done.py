@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audit
 import challenge
 import endpoint
+import filter_check
 import envelope
 import replay
 import stream
@@ -118,6 +119,30 @@ class EndpointTests(unittest.TestCase):
         # would give 6 instead of the attainable 2.
         n, d = envelope.ratio_bound(1, 1, [[(11, 5), (1, 1), (0, 0)]])
         self.assertEqual(n, 2 * d)
+
+    def test_ninth_click_is_an_age_only_control(self):
+        training = [(U // 10,) * 9, (U // 4,) * 8, (U // 5,) * 10]
+        z = endpoint.Integral(endpoint.Estimate(training))
+        sample = [("day", row, 0) for row in training]
+        at_nine = endpoint.evaluate(sample, z, 9, U)
+        self.assertEqual(at_nine["prefixes"], 6)
+        self.assertGreaterEqual(at_nine["count"] + 1e-9, at_nine["oracle"])
+
+    def test_w01_uses_eight_gaps(self):
+        g = (U // 20,) * 8
+        self.assertTrue(filter_check.w01_entry(g))
+        self.assertFalse(filter_check.w01_entry(g[:-1]))
+        self.assertFalse(filter_check.w01_entry((U // 100,) + g[1:]))
+        self.assertTrue(filter_check.w01_entry(g + (U,)))
+
+    def test_overlap_denominators(self):
+        d = json.loads((ROOT / "filters.json").read_text())
+        self.assertEqual(d["birth"]["rows"] - d["birth_without_shared"]["rows"], 6)
+        self.assertEqual(d["rapid_from_nine"]["rows"], 90)
+        self.assertLessEqual(d["rapid_from_nine"]["reduction"], 0)
+        self.assertEqual(d["Caribbean_3_10"]["rows"], 6086)
+        self.assertEqual(d["Caribbean_3_10_without_tiny"]["rows"], 6083)
+        self.assertEqual(d["Med_with_repeats"]["rows"] - d["Med"]["rows"], 30)
 
     def test_invalid_receipt(self):
         expected = json.loads((ROOT / "expected.json").read_text())
