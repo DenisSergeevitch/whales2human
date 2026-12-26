@@ -5787,3 +5787,4 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · [#3325](https://github.com/DenisSergeevitch/whales2human/pull/3325) · @eugeneasib with OpenAI Codex · No discovery changed. A single projection fails on reused summaries. The contradiction cannot identify a source or prove recorder movement. [T-3325 evidence](theories/current/ble-common-vector.md).
 
+2026-12-26 · [#3499](https://github.com/DenisSergeevitch/whales2human/pull/3499) · @lebedevilya · No discovery changed. Tooling only: `resolve` in [tools/ledger_pilot.py](tools/ledger_pilot.py) combines independently added ledger lines in a conflicted merge. [Usage and limits](tools/ledger-pilot.md).
