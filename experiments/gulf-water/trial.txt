@@ -1,0 +1,32 @@
+inside the Gulf: 472 pairs, likeness +0.295
+    no water                                                       +0.004 (-0.12 to +0.13), as high as the whales in 0.0%
+  whales swim 1.2 m/s
+    water of 0.1 m/s, from all sides                               +0.015 (-0.11 to +0.14), as high as the whales in 0.0%
+    water of 0.2 m/s, from all sides                               +0.048 (-0.08 to +0.16), as high as the whales in 0.0%
+    water of 0.3 m/s, from all sides                               +0.095 (-0.03 to +0.21), as high as the whales in 0.0%
+    water of 0.4 m/s, from all sides                               +0.149 (+0.02 to +0.27), as high as the whales in 0.4%
+    water of 0.5 m/s, from all sides                               +0.207 (+0.08 to +0.33), as high as the whales in 7.8%
+    water of 0.6 m/s, from all sides                               +0.265 (+0.14 to +0.38), as high as the whales in 33.6%
+    water of 0.8 m/s, from all sides                               +0.382 (+0.26 to +0.49), as high as the whales in 91.8%
+    water of 1.0 m/s, from all sides                               +0.487 (+0.37 to +0.59), as high as the whales in 100.0%
+    water of 1.3 m/s, from all sides                               +0.601 (+0.50 to +0.69), as high as the whales in 100.0%
+  whales swim 1.0 m/s
+    water of 0.1 m/s, from all sides                               +0.017 (-0.11 to +0.15), as high as the whales in 0.0%
+    water of 0.2 m/s, from all sides                               +0.056 (-0.07 to +0.17), as high as the whales in 0.0%
+    water of 0.3 m/s, from all sides                               +0.111 (-0.02 to +0.23), as high as the whales in 0.0%
+    water of 0.4 m/s, from all sides                               +0.174 (+0.05 to +0.30), as high as the whales in 3.0%
+    water of 0.5 m/s, from all sides                               +0.241 (+0.11 to +0.36), as high as the whales in 19.0%
+    water of 0.6 m/s, from all sides                               +0.309 (+0.19 to +0.43), as high as the whales in 60.6%
+    water of 0.8 m/s, from all sides                               +0.443 (+0.32 to +0.55), as high as the whales in 99.4%
+    water of 1.0 m/s, from all sides                               +0.555 (+0.44 to +0.65), as high as the whales in 100.0%
+    water of 1.3 m/s, from all sides                               +0.643 (+0.55 to +0.72), as high as the whales in 100.0%
+  whales swim 0.8 m/s
+    water of 0.1 m/s, from all sides                               +0.021 (-0.11 to +0.14), as high as the whales in 0.0%
+    water of 0.2 m/s, from all sides                               +0.070 (-0.06 to +0.19), as high as the whales in 0.0%
+    water of 0.3 m/s, from all sides                               +0.138 (+0.01 to +0.26), as high as the whales in 0.4%
+    water of 0.4 m/s, from all sides                               +0.216 (+0.09 to +0.34), as high as the whales in 10.0%
+    water of 0.5 m/s, from all sides                               +0.299 (+0.18 to +0.42), as high as the whales in 54.4%
+    water of 0.6 m/s, from all sides                               +0.384 (+0.26 to +0.49), as high as the whales in 91.8%
+    water of 0.8 m/s, from all sides                               +0.536 (+0.42 to +0.63), as high as the whales in 100.0%
+    water of 1.0 m/s, from all sides                               +0.622 (+0.52 to +0.71), as high as the whales in 100.0%
+    water of 1.3 m/s, from all sides                               +0.679 (+0.59 to +0.75), as high as the whales in 100.0%
