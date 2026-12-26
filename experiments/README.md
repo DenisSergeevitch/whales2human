@@ -43918,6 +43918,33 @@ summary future 5987 343 114 190 39 0.3885255 0.3907739 0.3927244 0.3933476
 
 Day and summary rows give eligible windows, gap windows, counts below, at or above, and incomplete, then Brier errors for B, shared, additive and interaction. Omission rows give minimum then maximum gains against the first three models. Case rows identify the date group, last B row key, class (0, 1 or 2 in count order) and four probability triples. Examples select the largest interaction loss against the additive model per date. Omit `--cases` to skip the 343 case rows. Keep logs outside Git. The report distinguishes historical versions from the main future target.
 
+## Does the ground tell who called
+
+[Page](../theories/failed/echo-tells-who.md) · [Plan, with its dated notes](echo-tells-who/plan.md) · Output of the test: [the four rules](echo-tells-who/test.txt), [the second program](echo-tells-who/test-recount.txt), [other lines, and each encounter left out](echo-tells-who/test-around.txt), [the second reader](echo-tells-who/test-second.txt), [the spacing from the cepstrum](echo-tells-who/test-cepstrum.txt), [the reasons](echo-tells-who/explain.txt), [one day at a time](echo-tells-who/test-days.txt), [what we asked after the count](echo-tells-who/after.txt) · Beside it: [the known sound](echo-tells-who/known.txt), [other places](echo-tells-who/other.txt), [what the test can see](echo-tells-who/power.txt) · Tables: [every call](echo-tells-who/test-read.csv) and [every pair](echo-tells-who/test-pairs.csv) of the test, [the 68 pairs behind the main rule with a reason each](echo-tells-who/every-pair-explained.csv), [302 recordings with size, MD5 and SHA-256](echo-tells-who/recordings.csv)
+
+**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy and SciPy, and Matplotlib and Pillow for the picture. They take about a minute, `power.py` two or three more.
+
+```sh
+D=$(mktemp -d); cd experiments/echo-tells-who
+python3 judge.py test-read.csv test-pairs.csv "$D/every-pair.csv" > "$D/test.txt"
+python3 recount.py test-read.csv test-pairs.csv > "$D/test-recount.txt"
+python3 around.py test-read.csv test-pairs.csv > "$D/test-around.txt"
+python3 judge.py test-second-read.csv test-second-pairs.csv > "$D/test-second.txt"
+python3 judge.py test-cepstrum-read.csv test-cepstrum-pairs.csv > "$D/test-cepstrum.txt"
+python3 explain.py test-read.csv test-pairs.csv test-second-read.csv "$D/every-pair-explained.csv" > "$D/explain.txt"
+python3 days.py test-read.csv test-pairs.csv > "$D/test-days.txt"
+python3 days.py known-read.csv known-pairs.csv > "$D/known-days.txt"
+python3 judge.py known-read.csv known-pairs.csv > "$D/known.txt"
+python3 judge.py other-read.csv other-pairs.csv > "$D/other.txt"
+python3 power.py known-read.csv known-pairs.csv 814 200 > "$D/power.txt"
+python3 figure.py pairs "$D/pairs.png"
+for f in "$D"/*; do cmp "$f" "$(basename "$f")" && echo "$(basename "$f") is the same"; done
+```
+
+Expect [test.txt](echo-tells-who/test.txt): rules 1, 3 and 4 held, rule 2 .47 (0.26 to 0.72; 0.27 to 0.71), not held. The picture can differ by the fonts of your machine.
+
+**From the sound:** [read.py](echo-tells-who/read.py) and, by other means, [second.py](echo-tells-who/second.py) make the tables. `read.py cut` takes the clicks of each call in small pieces out of [NOAA's public bucket](../SOURCES.md#spipan-pacific-islands-seabed-recordings), about two minutes for the test on a fast line, and `KEEP` is a folder of your own for them. The commands stand at the end of the plan and in the head of each program. [after.py](echo-tells-who/after.py), [settings.py](echo-tells-who/settings.py), [plant.py](echo-tells-who/plant.py) and the second picture need these clicks, too.
+
 ## Shared-click overlap
 
 [T-457](../theories/failed/shared-overlap.md) follows the
