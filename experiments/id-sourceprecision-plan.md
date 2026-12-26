@@ -1,5 +1,7 @@
 # Does numerical precision explain the apparent lack of safe radii?
 
+Post hoc. This diagnostic follows earlier results on the same material. Original order is self-reported. See the [review correction](id-sourceclock-plan.md).
+
 The sourcefrontier report in progress finds zero correct singletons
 without a wrong singleton on the original 128+ panel. Some displayed
 distances differ by less than a microsecond. Check whether a positive

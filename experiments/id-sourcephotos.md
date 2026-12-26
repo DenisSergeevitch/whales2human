@@ -1,6 +1,6 @@
 # The latest earlier photo day loses every singleton hit
 
-[Plan 84df9d4de](id-sourcephotos-plan.md) · [Sessions](id-sourcephotos-decisions.csv) · [Summary](id-sourcephotos-summary.csv) · [Permutations](id-sourcephotos-permutations.csv) · [Deletions](id-sourcephotos-censor.csv)
+[Plan](id-sourcephotos-plan.md) · [Sessions](id-sourcephotos-decisions.csv) · [Summary](id-sourcephotos-summary.csv) · [Permutations](id-sourcephotos-permutations.csv) · [Deletions](id-sourcephotos-censor.csv)
 
 The 128+ panel's four correct singleton cues rely on retaining all four returning labels in the daily photo rosters. Replacing the list with the most recent earlier photographed day retains **none** of those four. Despite a similar total gallery size, this yields two false singleton cues, one for an excluded return and one for a return missing an eligible earlier reference. This gate cannot be carried forward as a reliable predictor.
 

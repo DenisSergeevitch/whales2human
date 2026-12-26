@@ -1,6 +1,6 @@
 # Does first-coda timing beat a length-only draw?
 
-Local diagnostic after sourceunitcue 5526c0b6f. Freeze queries, raw
+Local diagnostic after [sourceunitcue](id-sourceunitcue.md). Freeze queries, raw
 historical timing rows, earlier galleries, 0.10 ms later lists, panels
 and outcomes. No test-day reference or substitution. Compare the unit
 from its nearest rhythm with a uniform draw among earlier valid codas

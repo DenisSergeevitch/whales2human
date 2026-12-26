@@ -31,9 +31,7 @@ for r in sessions:
     a = max(ends[:16]) if n >= 16 else None
     b = max(ends) if n >= 128 else None
     rows.append(dict(tag=tag, day=r['date'], label=r['label'], status=r['status'],
-                     valid=n, line16=lines[15] if n >= 16 else '',
-                     line128=lines[127] if n >= 128 else '',
-                     end16=a, end128=b, extra_s=b-a if b is not None else None,
+                     valid=n, extra_s=b-a if b is not None else None,
                      rec_changes=len(changes), max_rec_gap_s=max(gaps, default=None),
                      hit=int(r['size']=='1' and r['retained']=='1'),
                      wrong=int(r['wrong_singleton'])))

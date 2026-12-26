@@ -29,7 +29,7 @@ from itertools import combinations
 sys.path.insert(0,str(here))
 from shortlist import select
 source = Path(sys.argv[3])
-check(source,'812abd0a2bf14d2e94641f19c1f3fb23bf214dc0a355c224b0b3f960c8148821')
+check(source,'fe711e12eefca3b232ce5afd952b56a7653aeffa2a69d11f668e6fa33fd93a4b')
 check(distances,'3bb3931e3af8849d4e31767d6bd50b0d1089ae0e2456c74c2213318e5f2291e4')
 with source.open() as f:
     rows = [r for r in csv.DictReader(f) if r['method']=='original']
@@ -95,14 +95,19 @@ for q in queries:
     assert prefix<=anyorder
     old=next(r for r in rows if r['mode']=='photo' and r['tag']==tag)
     assert int(old['size'])==len(active) and int(old['hit'])==(n in active)
-    output.append(dict(tag=tag,date=d,valid=q['valid'],status=q['status'],line=i,
-                       coda=lines[i]['codaNUM2018'],TagOnTime=clock,TsTo=onset,
-                       timestamps=len(p),end=state(active,n),
+    assert onset>=0 and i in used
+    output.append(dict(valid=q['valid'],status=q['status'],clock=bool(clock),end=state(active,n),
                        prefix='|'.join(sorted(prefix)),anyorder='|'.join(sorted(anyorder))))
-write('sessions',output)
+summary=[]
 for cut in (128,16):
     for mode in ('prefix','anyorder'):
         for status in ('all','return','first','lost'):
             z=[set(r[mode].split('|')) for r in output if int(r['valid'])>=cut and
                (status=='all' or status==r['status'])]
-            print(cut,mode,status,len(z),sum(len(s)==1 for s in z),Counter(x for s in z for x in s))
+            subset = [r for r in output if int(r['valid'])>=cut and
+                      (status=='all' or status==r['status'])]
+            summary.append(dict(cut=cut,mode=mode,status=status,n=len(z),
+                clock_known=sum(r['clock'] for r in subset),
+                **{outcome+'_'+stat:sum((v=={outcome} if stat=='min' else outcome in v) for v in z)
+                   for outcome in ('hit','wrong','multi','empty') for stat in ('min','max')}))
+write('bounds',summary)

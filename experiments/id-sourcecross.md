@@ -1,6 +1,6 @@
 # Neither singleton survives removing earlier deployments of its own ID
 
-[Plan cb38e1b36](id-sourcecross-plan.md) · [Sessions](id-sourcecross-sessions.csv) · [Date omissions](id-sourcecross-summary.csv)
+[Plan](id-sourcecross-plan.md) · [Sessions](id-sourcecross-sessions.csv) · [Date omissions](id-sourcecross-summary.csv)
 
 On the 12 primary queries over nine dates, removing the same catalogue
 ID from rhythm donors changes correct / incorrect / withheld unit calls
@@ -17,7 +17,7 @@ comes with zero coverage.
 | sw133a |48 / 2595|184|J → A|
 
 Only sw133a tests retention with another member available. Its nearest
-donor changes from sw114b line 3446 to sw061b line 776. Removing any
+donor changes from sw114b to sw061b. Removing any
 48 of the 184 other J codas instead leaves the original winner.
 For sw085a the only U donor was sw078a. Losing that hit is structural.
 
@@ -52,7 +52,7 @@ Use Assayag et al. [S19A](../SOURCES.md#s19a-retagged-deployment)
 and Beguš et al. [S58B](../SOURCES.md#s58b-spectral-labels) from the
 Dominica Sperm Whale Project. Supply the two hashed tables specified
 in the plan from this checkout. The second command
-reruns scoring, recomputes donors from floating-point raw gaps and
+reruns scoring, recomputes donor deployments from floating-point raw gaps and
 checks tied masks by exhaustive toy enumeration. An initial unavailable
 control returned the wrong container and the first check attempted
 ICI41 before validation. Both execution errors were fixed.

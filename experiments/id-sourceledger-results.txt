@@ -17,3 +17,7 @@ catalogue missing Counter({'sw061b': 67, 'sw085a': 17, 'sw091a': 16, 'sw090b': 1
 catalogue disagreements Counter({(False, True): 27})
 days 14 same date clocks 23 multiple tag days 8
 repeat sessions 12 dates 10 events 576 later sessions 7 later events 400
+photo calendar vs DateTime {'kept': 1, 'reviewed_ID_NO_PICS': 1} named presence changes 0
+named deployments/dates 21 13
+repeated before catalogue filter 577
+name/focal pass without duration 1263

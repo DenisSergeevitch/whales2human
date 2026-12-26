@@ -47,13 +47,14 @@ for i,r in events.items():
     timings[tag].append((D(r['TsTo']),i,shape(r)))
 
 frozen=Path(sys.argv[3])
-check(frozen,'6c500f9ac9b5f71ee02562bea9a6620f39f92fa33675b69c7afecee902876b80')
+check(frozen,'76183c35fabe86550f35579a4804dc193ca8fd92d7c4757e2338e4b5fca3e1ff')
 with frozen.open() as f:
     control={(r['tag'],r['mode']):r for r in csv.DictReader(f) if r['batch']=='later'}
 ids={r['tag']:r['idn'] for r in panel}
 F=Fraction
 methods=['nearest','coda','session']
 prob={}
+lengths={}
 details=[]
 for t,n in ids.items():
     orig=control[t,'nearest']
@@ -63,7 +64,8 @@ for t,n in ids.items():
     assert all(hist[ids[k]]==units[k] for k in prior)
     post=set(filter(None,control[t,'full']['result'].split('|')))
     _,i,x=min(timings[t])
-    assert x and i==int(orig['first'])
+    assert x and events[i]['Tag']==t
+    lengths[t]=len(x)+1
     pool=[(sum((a-b)**2 for a,b in zip(x,y)),k) for k in prior
           for _,j,y in timings[k] if y and len(x)==len(y)]
     assert len(pool)==int(orig['same_length'])
@@ -92,7 +94,7 @@ def distribution(tags,method,shared=False):
     groups=defaultdict(list)
     for t in tags:
         r=control[t,'nearest']
-        key=(r['date'],r['clicks']) if shared else t
+        key=(r['date'],lengths[t]) if shared else t
         groups[key].append(t)
     state={(0,0,0):F(1)}
     for g in groups.values():

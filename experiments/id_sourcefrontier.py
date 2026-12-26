@@ -48,7 +48,7 @@ print('focal',info['focal'],'excluded',dict(info['excluded']),'ipi',dict(info['r
 panel = sorted([r for r in sessions if int(r['catalogue'])>0],key=lambda r:r['date'])
 assert len(panel)==20
 frozen = Path(sys.argv[3])
-check(frozen,'812abd0a2bf14d2e94641f19c1f3fb23bf214dc0a355c224b0b3f960c8148821')
+check(frozen,'fe711e12eefca3b232ce5afd952b56a7653aeffa2a69d11f668e6fa33fd93a4b')
 with frozen.open() as f:
     history = list(csv.DictReader(f))
 

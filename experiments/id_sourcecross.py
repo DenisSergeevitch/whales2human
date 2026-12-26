@@ -33,7 +33,7 @@ def write(name, rows):
 ledger = load(archive / 'id-sourceledger-sessions.csv',
               '0fc30b4a84691db3a32da20c1462c7affb83ef487e707706e47fffb4b18de094')
 old = load(archive / 'id-sourceunitcue-sessions.csv',
-           '6c500f9ac9b5f71ee02562bea9a6620f39f92fa33675b69c7afecee902876b80')
+           '76183c35fabe86550f35579a4804dc193ca8fd92d7c4757e2338e4b5fca3e1ff')
 replay = {(r['tag'], r['mode']): r for r in old if r['batch'] == 'later'}
 _, tracks, sources, _ = select(root)
 ids = {r['tag']: r['idn'] for r in ledger}
@@ -133,7 +133,7 @@ for t, day in sorted(dates.items(), key=lambda p: p[1]):
     for method, result in [('full', full), ('nearest', gate(nearest(pool)))]:
         check = replay[t, method]
         assert '|'.join(sorted(result)) == check['result']
-        assert first == int(check['first']) and len(pool) == int(check['same_length'])
+        assert len(pool) == int(check['same_length'])
         assert query is not None
     assert nearest(pool) == replay[t, 'nearest']['cue']
     tags = {s for _, s, i in pool}
@@ -159,12 +159,12 @@ for t, day in sorted(dates.items(), key=lambda p: p[1]):
         support = Counter(units[s] for _, s, i in cross)
         active = cross if mode == 'cross' else pool if mode == 'original' else []
         rows.append(dict(tag=t, date=day, valid=len(tracks[t]), newcomer=int(ids[t] not in refs),
-                         first=first, focal=calls[first]['Focal'], target=target,
+                         target=target,
                          sessions=len(tags), removed_sessions=removed, codas=len(pool),
                          removed_codas=k, cross_target=support[target], cross_units=len(support),
                          chance=support[target]/len(cross) if cross else 0,
                          mode=mode, masks=counts.total(),
-                         donor='|'.join(f'{s}/{i}' for d,s,i in active if d == active[0][0]),
+                         donor='|'.join(s for d,s,i in active if d == active[0][0]),
                          cue=nearest(active), full='|'.join(sorted(full)),
                          **{key: v/counts.total() for key,v in metrics.items()}))
 write('sessions', rows)

@@ -89,8 +89,7 @@ for r in sorted(panel,key=lambda r:r['date']):
     used,q=separate(t,start,i)
     assert i not in used
     unit=units[t]
-    z=dict(date=d,tag=t,valid=len(tracks[t]),first=i,clicks=events[i]['nClicks'],
-           first_focal=events[i]['Focal'],used='|'.join(map(str,used)),available=int(q is not None),
+    z=dict(date=d,tag=t,valid=len(tracks[t]),batch_codas=len(used),available=int(q is not None),
            unit=unit,unit_seen=int(unit in freq),known=int(n in refs),
            classes=len(freq),same_length=len(distances),units_at_length=len({u for v,u in distances}),
            target_at_length=int(any(u==unit for v,u in distances)))

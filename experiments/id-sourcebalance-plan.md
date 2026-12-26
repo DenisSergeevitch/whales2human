@@ -1,6 +1,6 @@
 # Does one coda dominate the fixed 16-pulse review?
 
-Post hoc after sourceverify beca70c56. #1057 distributed clicks over a 128-click pool with artificial lists. Here retain #1441's inclusive 0.10 ms radius, all reference medians, past-only dates and the same optional offline photo intersection. Freeze both original query panels (128+ and 16+), preserving every row including new labels and unavailable references. Do not select among controls.
+Post hoc after [sourceverify](id-sourceverify.md). #1057 distributed clicks over a 128-click pool with artificial lists. Here retain #1441's inclusive 0.10 ms radius, all reference medians, past-only dates and the same optional offline photo intersection. Freeze both original query panels (128+ and 16+), preserving every row including new labels and unavailable references. Do not select among controls.
 
 1. Original first 16, and median of per-coda medians over exactly those 16 samples. This isolates coda weights without changing observed samples.
 2. Primary control uses at most the first four valid IPIs from each coda in chronological order until 16, so no coda supplies more than one quarter. Require nonoverlapping coda intervals on the tag clock using TsTo through TsTo plus Duration. Greedily retain earlier codas, discarding subsequent intervals that start at or before the previous retained end. Do not revisit discarded codas. If 16 values are unavailable, record a support refusal.

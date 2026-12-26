@@ -1,6 +1,6 @@
 # A first-coda gate clears three false singleton cues but swaps one hit
 
-[Plan 7ca1324d1](id-sourceunitcue-plan.md) · [Sessions](id-sourceunitcue-sessions.csv) · [Date omissions and support](id-sourceunitcue-summary.csv)
+[Plan](id-sourceunitcue-plan.md) · [Sessions](id-sourceunitcue-sessions.csv) · [Date omissions and support](id-sourceunitcue-summary.csv)
 
 All 19 sessions supply a separate later batch, including all 12 with
 128+ IPIs. No query was removed. On 128+ the nearest rhythm assigns

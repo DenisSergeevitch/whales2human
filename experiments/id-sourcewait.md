@@ -1,6 +1,6 @@
 # The 128-measurement condition becomes observable much later
 
-[Plan](id-sourcewait-plan.md) · [Per-deployment endpoints](id-sourcewait-sessions.csv) · [Original acoustic rule](id-sourceverify.md)
+[Plan](id-sourcewait-plan.md) · [Per-deployment elapsed spans](id-sourcewait-sessions.csv) · [Original acoustic rule](id-sourceverify.md)
 
 Of 20 aligned deployments, 19 have 16 accepted interpulse intervals (IPIs). Only 12 eventually supply 128. On all 12, at least one recording identifier changes between the two endpoints. The elapsed spans include gaps without accepted annotations. They do not measure uninterrupted recording or computation time.
 
@@ -18,7 +18,7 @@ The four supported returns in the last row have additional elapsed times of 840.
 
 ## Replay
 
-Python 3.11. Use S19A and S58B as in [the fixed list](id-candidates.md). The selector orders codas by deployment and TsTo. End times use the running maximum of TsTo plus Duration within that tag. Line numbers include the header. Recording changes and the longest gap at a change are counted after IPI 16 until IPI 128 or the last available measurement.
+Python 3.11. Use S19A and S58B as in [the fixed list](id-candidates.md). The selector orders codas by deployment and TsTo. End times use the running maximum of TsTo plus Duration within that tag. Only the elapsed difference is exported. Recording changes and the longest gap at a change are counted after IPI 16 until IPI 128 or the last available measurement.
 
 ```sh
 python3 -IB experiments/id_sourcewait.py ../inputs

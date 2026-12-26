@@ -1,6 +1,6 @@
 # Prior photographic links fall short of a supplied social unit
 
-[Plan 7183050c7](id-sourceunit-plan.md) · [Sessions](id-sourceunit-sessions.csv) · [Status counts and date omissions](id-sourceunit-summary.csv)
+[Plan](id-sourceunit-plan.md) · [Sessions](id-sourceunit-sessions.csv) · [Status counts and date omissions](id-sourceunit-summary.csv)
 
 No independently timed query unit is available here. S19A Unit stays
 constant within deployment, S120 records field days and the retrospective

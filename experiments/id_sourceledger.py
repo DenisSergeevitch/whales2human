@@ -46,9 +46,13 @@ w = openpyxl.load_workbook(photo,read_only=True,data_only=True)
 it = w['Pix'].values
 header = next(it)
 calendar,alt = defaultdict(set),defaultdict(set)
+photo_mismatch = Counter()
 for row in it:
     r = dict(zip(header,row))
     if str(r['IDN']).isdigit() and int(r['IDN']) and r['Class']!='M':
+        if date(r['Year'],r['Month'],r['Day']) != r['DateTime'].date():
+            photo_mismatch['kept'] += 1
+            photo_mismatch['reviewed_ID_NO_PICS'] += int(int(r['IDN'])==5133 and r['Part']=='NO PICS')
         calendar[date(r['Year'],r['Month'],r['Day']).isoformat()].add(str(int(r['IDN'])))
         alt[r['DateTime'].date().isoformat()].add(str(int(r['IDN'])))
 print('photo range',min(calendar),max(calendar))
@@ -115,3 +119,11 @@ with (here/'id-sourceledger-repeats.csv').open('w',newline='') as f:
 print('repeat sessions',len(pairs),'dates',len({r['date'] for r in pairs}),'events',sum(r['catalogue'] for r in pairs),
       'later sessions',sum(bool(r['prior_dates']) for r in pairs),
       'later events',sum(r['catalogue'] for r in pairs if r['prior_dates']))
+print('photo calendar vs DateTime',dict(photo_mismatch),
+      'named presence changes',sum(r['pix_id']!=r['pix_time'] for r in results))
+print('named deployments/dates',sum(bool(r['named']) for r in results),
+      len({r['date'] for r in results if r['named']}))
+print('repeated before catalogue filter',sum(r['aligned'] for r in results if r['idn'] in repeat))
+print('name/focal pass without duration',sum(
+    named(tag[i]) and md[i]['focal']==sp[i]['focal']=='True'
+    and md[i]['whale']==sp[i]['whale']==tag[i]['Name'] for i in md if i in tag))

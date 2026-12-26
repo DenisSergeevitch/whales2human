@@ -37,7 +37,7 @@ for row in it:
 from decimal import Decimal
 
 source = Path(sys.argv[3])
-check(source,'812abd0a2bf14d2e94641f19c1f3fb23bf214dc0a355c224b0b3f960c8148821')
+check(source,'fe711e12eefca3b232ce5afd952b56a7653aeffa2a69d11f668e6fa33fd93a4b')
 check(distances,'3bb3931e3af8849d4e31767d6bd50b0d1089ae0e2456c74c2213318e5f2291e4')
 with source.open() as f:
     rows = [r for r in csv.DictReader(f) if r['method']=='original']

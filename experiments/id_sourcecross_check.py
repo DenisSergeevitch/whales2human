@@ -28,7 +28,8 @@ for r in rows:
     if r['mode'] not in ('cross', 'original'):
         continue
     t = r['tag']
-    x = vector(data[int(r['first'])])
+    first = min((i for i in data if data[i]['Tag']==t), key=lambda i: (float(data[i]['TsTo']), i))
+    x = vector(data[first])
     candidates = []
     for line, event in data.items():
         s = event['Tag']
@@ -39,7 +40,7 @@ for r in rows:
         y = vector(event)
         if x and y and len(x) == len(y):
             candidates.append((dist(x, y), f'{s}/{line}'))
-    assert (min(candidates)[1] if candidates else '') == r['donor']
+    assert (min(candidates)[1].split('/')[0] if candidates else '') == r['donor']
     if r['mode'] == 'cross':
         assert len(candidates) == int(r['codas'])-int(r['removed_codas'])
         assert sum(data[int(a.split('/')[1])]['Unit'] == r['target']

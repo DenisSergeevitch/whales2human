@@ -112,7 +112,7 @@ for r in panel:
                 assert len(orig)==int(prior['size']) and int(n in orig)==int(prior['retained'])
             results.append(dict(date=d,tag=t,label=n,mode=mode,method=method,status=prior['status'],
               valid=len(tracks[t]),supported=int(q is not None),codas=len(counts),max_clicks=max(counts.values(),default=0),
-              skipped=skipped,shift=q-initial if q is not None else '',lines='|'.join(map(str,counts)),gallery=len(p),size=len(suggestions),
+              skipped=skipped,shift=q-initial if q is not None else '',gallery=len(p),size=len(suggestions),
               hit=int(n in suggestions),false=len(suggestions-{n}),singleton=int(len(suggestions)==1 and n not in suggestions),
               changed=int(orig!=suggestions),empty_now=int(bool(orig) and not suggestions),
               added=len(suggestions-orig),lost=len(orig-suggestions)))

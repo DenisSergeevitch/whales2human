@@ -1844,8 +1844,6 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1193](https://github.com/DenisSergeevitch/whales2human/pull/1193). No discovery changed. [T-1193](theories/current/maternal-rhythm.md) Insufficient support for maternal convergence.*
 
-*Reviewed 2026-12-23 in [#2353](https://github.com/DenisSergeevitch/whales2human/pull/2353). No discovery changed. [T-2353](theories/current/id-sourceledger.md) Photographs support daily presence. They cannot certify the caller at a particular event. Spectral and tag labels reuse assignments.*
-
 *Reviewed 2026-12-22 in [#1468](https://github.com/DenisSergeevitch/whales2human/pull/1468). No discovery changed. [T-1468](theories/current/id-stream.md) Too few disagreements to test arbitration.*
 
 *Reviewed 2026-12-22 in [#1075](https://github.com/DenisSergeevitch/whales2human/pull/1075). No discovery changed. [T-1075](theories/current/calf-practice.md) could not distinguish development from ordinary repetition in one juvenile.*
@@ -3270,3 +3268,4 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-23 · [#1935](https://github.com/DenisSergeevitch/whales2human/pull/1935) · No discovery changed and the progress bar is unchanged. [Two ranges close to 1](theories/current/one-whale-ranges.md): by a stricter rule the ranges of [T-548](theories/current/join-cycle.md) and [T-465](theories/current/own-cycle.md) include 1. T-548's does so because of one day. Both are open questions and not in the discovery table.
 
+*Reviewed 2026-12-23 in [#2353](https://github.com/DenisSergeevitch/whales2human/pull/2353). No discovery changed. [T-2353](theories/current/id-sourceledger.md) [Corrected after review](experiments/id-sourceconflict.md). Two time offsets explain the apparent discrepancies. This audit of a known limitation cannot verify the emitter from an event match or daily photograph.*
