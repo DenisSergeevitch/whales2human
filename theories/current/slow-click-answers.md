@@ -96,6 +96,8 @@ We have not edited the README. The published counts stand, and an undecided test
 
 **Next test.** Two males with tags that record sound, or a second recorder of this kind with slow clicks. On [made-up whales](../../experiments/slow-answers/after_review.txt), 100 recordings with two callers settle a share of a third: found in 90% of studies even if a quarter of the close pairs are lost, and "not answered" in 95% if nobody answers. For this we took our 56 recordings and a copy of 44 of them, put in other weeks.
 
+**Two tags still need two sources.** On a [Norwegian pair](slow-reply-copies.md) studied on 26 December, eight successful ten-second forecasts came from four marks on one tag. Two could be copies of a later click on the other tag. Separate the sources of the apparent replies as well as the cues. These recordings are outside our Gulf of Maine comparison.
+
 ## Earlier work
 
 @abarsegov already asked whether two slow clickers in one recording keep one *pace*, on some of the same recordings. It was not confirmed: 27% of 35 new pairs against 23% by chance, p .29 ([a lead that fell](../../discoveries/slow-click-listeners.md#a-lead-that-fell)). We ask when the second one begins.
