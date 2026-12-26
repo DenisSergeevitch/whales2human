@@ -61,9 +61,9 @@ def losses(rows, tag):
                       *errors[keep].mean(axis=0).round(8))
 
 
-def challenge(primary, outcomes):
+def challenge(primary, outcomes, subset=False):
     # Expected squared error across assignments, with identity allowed.
-    for label in ("all", "covered", "aligned"):
+    for label in (("aligned",) if subset else ("all", "covered", "aligned")):
         cases = [r for r in primary if label == "all" or r.row_a in outcomes]
         blocks = np.array([r.t//6000 for r in cases])
         flag = np.array([r.x[-1] for r in cases])
@@ -77,18 +77,58 @@ def challenge(primary, outcomes):
         for name, mask in (("all", flag >= 0), ("mixed", mixed)):
             if mask.any():
                 print("challenge", label, name, mask.sum(), *scores[mask].mean(axis=0).round(8))
-        if label == "aligned":
+        if label == "aligned" and not subset:
             group = np.array([(r.t-primary[0].t)//18000 for r in cases])
             for g in np.unique(group):
                 print("keep outside", g, (group != g).sum(),
                       (-flag*delta)[group != g].mean())
+    if subset:
+        return
     for missing in (0, 1):
         change = [(.1*(outcomes.get(r.row_a, missing)-(.25+.5*r.projected))-.0025)*r.x[-1]
                   for r in primary]
         print("missing as", missing, np.mean(change))
 
 
-def run(root, file, details):
+def plot_reader(path):
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "buzz-marks"))
+    import plots
+
+    plots.pinned(path, "plots")
+    _, _, line, _ = plots.page((path, 313), black_only=True)
+    t, first, counts = np.unique(line[:, 0], return_index=True, return_counts=True)
+    z = line[first, 1]
+    for k in np.flatnonzero(counts > 1):
+        z[k] = np.median(line[first[k]:first[k]+counts[k], 1])
+    print("vertices and unique times", len(line), len(t))
+
+    def at(ticks, shift):
+        x = (int(ticks) % 864000)/10 + plots.LAG - shift
+        j = t.searchsorted(x)
+        if j < len(t) and t[j] == x:
+            return z[j]
+        if j == 0 or j == len(t) or t[j]-t[j-1] > 6.1:
+            return np.nan
+        return np.interp(x, t[j-1:j+1], z[j-1:j+1])
+    return at
+
+
+def validate(at, listed, cases, c):
+    check = np.abs([at(t, 0)-z for t, z in zip(c.time, c.depth)])
+    errors = []
+    for r in cases:
+        for_t = (r.t, r.t+1200)
+        pair = [abs(at(t, 0)-listed(t, 0)) for t in for_t]
+        if np.isfinite(pair).all():
+            errors.extend(pair)
+    print("minute and click checks", np.isfinite(check).sum(), np.nanmedian(check),
+          len(errors)//2, np.median(errors), max(errors, default=None))
+    if (np.isfinite(check).sum() < 200 or np.nanmedian(check) >= 1
+            or len(errors) < 200 or np.median(errors) >= 1):
+        raise ValueError("Plot alignment failed")
+
+
+def run(root, file, details, pdf):
     tracks = read(root, 1)
     b, c = tracks["255b"], tracks["255c"]
     primary = list(windows(tracks, "255d", False))
@@ -97,7 +137,22 @@ def run(root, file, details):
         raise ValueError("Original sample changed")
     swap = {r.row_a for r in primary if r.y != swapped[r.row_a]}
     print("swap", len(swap), Counter((int(r.x[-1]), r.y) for r in primary))
-    at = pressure(file)
+    listed = pressure(file)
+    known = audit(primary, swap, swapped, b, c, listed, details)
+    if pdf:
+        print("Appendix B")
+        trace = plot_reader(pdf)
+        validate(trace, listed, primary, c)
+        chart = audit(primary, swap, swapped, b, c, trace, details)
+        print("disagreements", sorted(k for k in chart if k in known and chart[k] != known[k]))
+        extra = {k: v for k, v in chart.items() if k not in known}
+        print("extra", len(extra), Counter((int(r.x[-1]), r.y, extra[r.row_a])
+                                          for r in primary if r.row_a in extra))
+        if extra:
+            challenge([r for r in primary if r.row_a in extra], extra, subset=True)
+
+
+def audit(primary, swap, swapped, b, c, at, details):
     changes, stable, outcomes = [], [], {}
     for shift in (-2, 0, 2):
         err = np.abs([at(t, shift)-z for t, z in zip(c.time, c.depth)])
@@ -138,6 +193,7 @@ def run(root, file, details):
     for block in sorted(set(blocks.values())):
         keep = {k for k, v in blocks.items() if v != block}
         print("omit", block, len(keep), len(keep & certain), len(keep-unchanged))
+    return outcomes
 
 
 if __name__ == "__main__":
@@ -145,5 +201,6 @@ if __name__ == "__main__":
     parser.add_argument("root", type=Path)
     parser.add_argument("file", type=Path)
     parser.add_argument("--rows", action="store_true")
+    parser.add_argument("--plots", type=Path, help="optional S300F Appendix B PDF")
     args = parser.parse_args()
-    run(args.root, args.file, args.rows)
+    run(args.root, args.file, args.rows, args.plots)

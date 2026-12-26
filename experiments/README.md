@@ -42437,6 +42437,19 @@ already closing and simultaneous closure minus 10 m. Loss lines
 give motion, cue and rotation. Challenge lines give motion, cue,
 always raising and local permutation. Keep individual outputs local.
 
+To repeat the [full comparison](../theories/failed/third-depth.md#checking-the-other-124-cases)
+use the separate [S300F Appendix B PDF](../SOURCES.md#s300f-norwegian-depth-plots).
+The same reader defaults to both colors for the original #2964 workflow.
+
+~~~sh
+python -m pip install PyMuPDF==2.3
+python -I experiments/third_clock.py "$D" "$D/clall.txt" --rows --plots "$D/PLOTS.pdf"
+~~~
+
+After Appendix B expect 415 minute checks, 108 common pairs,
+zero label disagreements, 124 extra cases and 9 to 11 changes
+across alignments. The last challenge lines score the extra cases.
+
 ## T-1787 Similar hunting depths
 
 [Open question](../theories/current/prey-profiles.md) · [Local plan](prey_overlap/PLAN.md) ·

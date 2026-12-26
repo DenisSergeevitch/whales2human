@@ -103,10 +103,11 @@ other whales.
 
 ## Comparing depths at the same instant
 
-**Five of 108 covered answers change.** The original clock swap caught
-all five. The remaining 124 cases leave our proposed upper bound of
-12 unresolved. A simple buzz warning improves on motion only among
-cases already closing in depth. Local permutation does better overall.
+**Simultaneous depths change 11 of 232 answers.** The original
+clock swap caught all 11 and flagged one extra. A simple buzz warning
+improves on motion only among cases already closing in depth.
+Local permutation does better overall. The [continuous trace](#checking-the-other-124-cases)
+fills the gaps in the first check below.
 
 @TeaOwl with Codex · [#3352](https://github.com/DenisSergeevitch/whales2human/pull/3352)
 · [Plan and later challenge](../../experiments/third-clock-plan.md)
@@ -188,7 +189,7 @@ Elsewhere it rises from .132675 to .134167 on 57 rows.
 Only 70 covered rows have both flag values in their local block.
 On these rows the aligned score is .114964 with the cue, .113667
 with local permutation and .111429 increasing every forecast.
-Even the sign of full-sample gain over motion is uncertain. Assigning
+From the click list alone even the sign of full-sample gain is uncertain. Assigning
 all missing labels zero or one gives −.014278 to +.017188. Overlapping
 windows on a single encounter cannot establish a response beyond
 shared prey or dive phase.
@@ -198,3 +199,47 @@ inputs alone, decimal-time brackets, every covered outcome at all
 three origins, rotations and local control scores. No new encounter
 was tested. Future tests need continuous synchronized depths
 independent of click coverage and measured arrivals.
+
+### Checking the other 124 cases
+
+After the first check we located a continuous 255c pressure trace
+in [Kvadsheim et al., S300F Appendix B](../../SOURCES.md#s300f-norwegian-depth-plots)
+via [#300](buzz-ffi.md). We [recorded the checks](https://github.com/TeaOwl/whales2human/commit/7539f92576d14568faad4c6ff23e71c4ef12361d)
+before scoring the plot. Page 313 has both black and magenta paths.
+The first spacing inspection included both. We retained the black
+trace alone, 10,145 vertices at 10,076 distinct times. Use the
+[#2964 reader](../../experiments/buzz-marks/plots.py) with its
+fixed .43 s depth lag and brackets up to 6.1 s.
+
+The median absolute difference was .071 m at 415 baseline boundaries.
+Across both endpoints of the 108 covered cases the median difference
+from the click list was .078 m, maximum 1.031 m. All 108 binary
+outcomes agreed. The graph covers both endpoints of every decision,
+including intervals without nearby detections. These are different
+summaries of the same deployment and may use identical sensor data.
+
+We find six further changes at A rows 43278, 43306, 43322, 43347,
+43455 and 43485. For the two cases nearest the threshold in
+this list, 43347 closes by 12.14 m and 43485 by 8.17 m. Only these
+two changes disappear at +2 s. The totals at −2, 0 and +2 s are
+11, 11 and 9, all among the original 12. Row 43335 changed under
+the clock swap but stays positive with simultaneous depths
+(16.72 m closure at nominal time). The proposed bound holds here
+under all three tested alignments. This gives no general guarantee
+for swapping clocks.
+
+| Simultaneous plot sample | Closures | Motion | Add cue | Local permutation |
+| --- | ---: | ---: | ---: | ---: |
+| Previously missing | 64/124 | .122984 | .123448 | .123315 |
+| Full | 116/232 | .116379 | .115571 | .115047 |
+| Both flags in local block | 93/176 | .125000 | .123935 | .123243 |
+
+Of 115 warnings 62 precede closure, against 54 of 117 zeros.
+The full update beats global rotation (.116447), but loses to
+local permutation. On the 112 already closing, motion and cue
+score .098214 and .091317. On the other 120 they score .133333
+and .138208. Omitting each half hour gives gains over motion from
+−.000173 to +.001832. One omission reverses the small gain.
+A separate reading of grid lines and black paths using the #300
+approach reproduced all 696 labels across offsets and the nominal
+scores. Keep the original retirement.
