@@ -610,6 +610,8 @@ per-call columns and the summary header for the aggregate rows.
 
 ## Watkins fourth-channel check
 
+[T-3461 · Different sources with identical arrival times](direct-worlds/README.md) · [Result](../theories/current/direct-worlds.md). Direct-path exclusions and exact geometric examples with the same receiver motion and emissions.
+
 [T-3138 · Fourth-channel timing on Watkins tapes](id-bandcopy-master.md) · [Open question](../theories/current/id-masterpeak.md)
 
 ## Blake Escarpment track coverage
