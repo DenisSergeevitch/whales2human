@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3321 · Predict the other tag’s pulse spacing](../theories/current/paired-profiles.md) · [Replay](paired-profiles/README.md). Compare one to three IPI profiles fitted on earlier series with a continuous correction.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -76,6 +74,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-2862 · Shared starts and incomplete coverage](../theories/current/shared-start-bounds.md#replay) · [Plan](recheck-shared-start-bounds/plan.md) · [Aggregate output](recheck-shared-start-bounds/output.json). Rebuild 106 dives with S429C and the pinned dive and wear tables. Expect −9.50% to +10.09% with dive-specific retention and −21.57% to +19.50% after widening five rows for follow-up coverage.
 
 [T-3100 · Calls behind both Dominica W01 scores](../theories/current/w01-coda-support.md#check-and-limits) · [Plan](recheck-w01-coda-support/plan.md). Replay pinned S01 and S19A dialogue CSVs with Python 3.11+. Expect 52/54 vs 32.67 and 49/51 vs 31.17 unrestricted, then zero matched release-only forecasts for either table.
+
+[T-3321 · Predict the other tag’s pulse spacing](../theories/current/paired-profiles.md) · [Replay](paired-profiles/README.md). Compare one to three IPI profiles fitted on earlier series with a continuous correction.
 
 [T-3103 · When a companion's recorded hunt is identifiable](../theories/failed/long-stay-cue-availability.md#replay) · Replay on pinned S429C clall.txt. Expect 16 vs 9.96 first-click hits and 6 vs 5.53 prefix-confirmed hits across 69 rows. The review replay checks all ten lost-hit lead times, the focal depth range, the original one-minute exclusion and both 95% encounter ranges.
 
