@@ -1,0 +1,93 @@
+mornings with all three places recorded 115 of 121 | with whales in the windows at W, N, S: [111, 106, 90]
+PLANNED, minutes with 3 clicks or more: not as foretold. W +0.058 (-0.077 to +0.217), p both sides 0.7766, before 0.7499, after 0.7307 | N and S -0.082 (-0.188 to +0.037) | W minus deep +0.140 (-0.065 to +0.342), one-sided p 0.9108
+Without a verdict (the word is what the same rule would print)
+  W: before 0.290 dawn 0.310 after 0.296, 115 mornings | both sides +0.058 (-0.078 to +0.219), before alone +0.068, after alone +0.049, p 0.7743
+  N: before 0.241 dawn 0.250 after 0.262, 115 mornings | both sides -0.004 (-0.139 to +0.137), before alone +0.040, after alone -0.045, p 0.4718
+  S: before 0.169 dawn 0.155 after 0.212, 115 mornings | both sides -0.184 (-0.319 to -0.044), before alone -0.081, after alone -0.267, p 0.0098
+  S again, 2016 to 2017: before 0.235 dawn 0.228 after 0.383, 139 mornings | both sides -0.263 (-0.371 to -0.148), before alone -0.031, after alone -0.405, p 0.0004
+  clicks 1: not as foretold. W +0.000 (-0.103 to +0.108), p both sides 0.5012, before 0.7157, after 0.2743 | N and S -0.046 (-0.133 to +0.046) | W minus deep +0.046 (-0.114 to +0.204), one-sided p 0.7143
+    W: before 0.416 dawn 0.432 after 0.449, 115 mornings | both sides +0.000 (-0.103 to +0.107), before alone +0.040, after alone -0.036, p 0.5042
+    N: before 0.370 dawn 0.383 after 0.389, 115 mornings | both sides +0.008 (-0.099 to +0.116), before alone +0.034, after alone -0.017, p 0.5625
+    S: before 0.289 dawn 0.283 after 0.346, 115 mornings | both sides -0.110 (-0.218 to -0.001), before alone -0.022, after alone -0.183, p 0.0327
+    S again: before 0.340 dawn 0.329 after 0.507, 139 mornings | both sides -0.222 (-0.305 to -0.133), before alone -0.031, after alone -0.350, p 0.0001
+  clicks 6: not as foretold. W +0.104 (-0.059 to +0.289), p both sides 0.8733, before 0.8012, after 0.8607 | N and S -0.069 (-0.209 to +0.089) | W minus deep +0.173 (-0.091 to +0.428), one-sided p 0.9029
+    W: before 0.208 dawn 0.229 after 0.206, 115 mornings | both sides +0.104 (-0.055 to +0.294), before alone +0.099, after alone +0.109, p 0.8693
+    N: before 0.169 dawn 0.179 after 0.191, 115 mornings | both sides -0.008 (-0.183 to +0.182), before alone +0.057, after alone -0.065, p 0.4621
+    S: before 0.111 dawn 0.107 after 0.141, 115 mornings | both sides -0.155 (-0.344 to +0.056), before alone -0.040, after alone -0.245, p 0.0828
+    S again: before 0.176 dawn 0.163 after 0.292, 139 mornings | both sides -0.302 (-0.429 to -0.168), before alone -0.072, after alone -0.441, p 0.0003
+  5 minutes, 1 click: not as foretold. W -0.041 (-0.108 to +0.021), p both sides 0.1204, before 0.5495, after 0.0300 | N and S -0.011 (-0.079 to +0.059) | W minus deep -0.030 (-0.132 to +0.070), one-sided p 0.2829
+    W: before 0.678 dawn 0.681 after 0.741, 115 mornings | both sides -0.041 (-0.108 to +0.023), before alone +0.004, after alone -0.082, p 0.1170
+    N: before 0.634 dawn 0.667 after 0.634, 115 mornings | both sides +0.051 (-0.034 to +0.132), before alone +0.051, after alone +0.051, p 0.8739
+    S: before 0.520 dawn 0.505 after 0.580, 115 mornings | both sides -0.082 (-0.178 to +0.018), before alone -0.029, after alone -0.129, p 0.0624
+    S again: before 0.565 dawn 0.555 after 0.729, 139 mornings | both sides -0.143 (-0.213 to -0.075), before alone -0.018, after alone -0.239, p 0.0004
+  5 minutes, 20 clicks: not as foretold. W +0.107 (-0.060 to +0.308), p both sides 0.8682, before 0.7909, after 0.8776 | N and S -0.096 (-0.229 to +0.040) | W minus deep +0.204 (-0.052 to +0.476), one-sided p 0.9378
+    W: before 0.313 dawn 0.342 after 0.306, 115 mornings | both sides +0.107 (-0.062 to +0.306), before alone +0.095, after alone +0.120, p 0.8728
+    N: before 0.249 dawn 0.249 after 0.287, 115 mornings | both sides -0.072 (-0.227 to +0.097), before alone +0.000, after alone -0.135, p 0.2021
+    S: before 0.160 dawn 0.154 after 0.195, 115 mornings | both sides -0.133 (-0.342 to +0.075), before alone -0.037, after alone -0.211, p 0.1166
+    S again: before 0.248 dawn 0.233 after 0.406, 139 mornings | both sides -0.288 (-0.417 to -0.148), before alone -0.060, after alone -0.426, p 0.0003
+  no ship within 45 min: cannot tell. W -0.019 (-0.279 to +0.305), p both sides 0.5372, before 0.4000, after 0.6702 | N and S -0.049 (-0.167 to +0.100) | W minus deep +0.030 (-0.308 to +0.395), one-sided p 0.5622
+    W: before 0.259 dawn 0.267 after 0.285, 48 mornings | both sides -0.019 (-0.282 to +0.313), before alone +0.031, after alone -0.065, p 0.5383
+    N: before 0.222 dawn 0.267 after 0.299, 48 mornings | both sides +0.023 (-0.166 to +0.221), before alone +0.200, after alone -0.109, p 0.5382
+    S: before 0.209 dawn 0.190 after 0.232, 48 mornings | both sides -0.137 (-0.395 to +0.113), before alone -0.090, after alone -0.179, p 0.1370
+    S again: before 0.229 dawn 0.225 after 0.360, 114 mornings | both sides -0.234 (-0.384 to -0.096), before alone -0.015, after alone -0.373, p 0.0062
+  no dolphins: not as foretold. W +0.035 (-0.138 to +0.221), p both sides 0.5621, before 0.5635, after 0.5231 | N and S -0.147 (-0.291 to +0.008) | W minus deep +0.182 (-0.082 to +0.447), one-sided p 0.9106
+    W: before 0.284 dawn 0.298 after 0.291, 79 mornings | both sides +0.035 (-0.146 to +0.222), before alone +0.047, after alone +0.023, p 0.5686
+    N: before 0.257 dawn 0.253 after 0.272, 79 mornings | both sides -0.045 (-0.244 to +0.140), before alone -0.015, after alone -0.072, p 0.3523
+    S: before 0.222 dawn 0.174 after 0.240, 79 mornings | both sides -0.248 (-0.407 to -0.048), before alone -0.217, after alone -0.276, p 0.1195
+  second program: not as foretold. W -0.028 (-0.101 to +0.035), p both sides 0.2107, before 0.1067, after 0.5061 | N and S -0.033 (-0.097 to +0.026) | W minus deep +0.006 (-0.074 to +0.081), one-sided p 0.5526
+    W: before 0.589 dawn 0.556 after 0.556, 115 mornings | both sides -0.028 (-0.102 to +0.036), before alone -0.055, after alone +0.001, p 0.2157
+    N: before 0.598 dawn 0.590 after 0.588, 115 mornings | both sides -0.005 (-0.090 to +0.075), before alone -0.013, after alone +0.003, p 0.4613
+    S: before 0.534 dawn 0.490 after 0.514, 115 mornings | both sides -0.065 (-0.170 to +0.045), before alone -0.083, after alone -0.047, p 0.1226
+  dolphins: cannot tell. W -0.303 (-0.588 to +0.006), p both sides 0.0432, before 0.0018, after 0.7984 | N and S +0.026 (-0.166 to +0.251) | W minus deep -0.330 (-0.718 to +0.042), one-sided p 0.0414
+    W: before 0.123 dawn 0.059 after 0.046, 115 mornings | both sides -0.303 (-0.586 to +0.006), before alone -0.521, after alone +0.276, p 0.0424
+    N: before 0.208 dawn 0.197 after 0.098, 115 mornings | both sides +0.290 (-0.052 to +0.783), before alone -0.052, after alone +1.016, p 0.9412
+    S: before 0.345 dawn 0.274 after 0.268, 115 mornings | both sides -0.105 (-0.299 to +0.120), before alone -0.205, after alone +0.024, p 0.1630
+  first half: cannot tell. W -0.112 (-0.237 to +0.002), p both sides 0.0417, before 0.0083, after 0.4991 | N and S +0.084 (-0.152 to +0.318) | W minus deep -0.196 (-0.489 to +0.090), one-sided p 0.0850
+  second half: not as foretold. W +0.240 (+0.030 to +0.443), p both sides 0.9720, before 0.9991, after 0.7595 | N and S -0.186 (-0.301 to -0.033) | W minus deep +0.425 (+0.191 to +0.644), one-sided p 0.9998
+  sunset: cannot tell. W -0.037 (-0.175 to +0.095), p both sides 0.2973, before 0.1459, after 0.5983 | N and S +0.002 (-0.132 to +0.142) | W minus deep -0.039 (-0.201 to +0.122), one-sided p 0.3173
+  sunset, turned round: not as foretold. W +0.039 (-0.105 to +0.194), p both sides 0.6947, before 0.9013, after 0.4459 | N and S -0.092 (-0.169 to -0.004) | W minus deep +0.131 (-0.009 to +0.277), one-sided p 0.9654
+  hours away from sunrise: W, deep, W minus deep, word
+     -11.5 -0.114 -0.034 -0.080 cannot tell
+     -11.0 -0.094 -0.107 +0.013 cannot tell
+     -10.5 +0.038 -0.108 +0.146 not as foretold
+     -10.0 +0.123 -0.058 +0.182 not as foretold
+      -9.5 +0.009 -0.033 +0.042 not as foretold
+      -9.0 -0.044 +0.047 -0.091 cannot tell
+      -8.5 -0.125 +0.071 -0.196 cannot tell
+      -8.0 -0.014 +0.008 -0.022 not as foretold
+      -7.5 +0.022 +0.000 +0.022 not as foretold
+      -7.0 +0.046 -0.038 +0.084 not as foretold
+      -6.5 -0.023 +0.029 -0.052 not as foretold
+      -6.0 +0.001 +0.010 -0.009 not as foretold
+      -5.5 -0.044 +0.038 -0.082 cannot tell
+      -5.0 +0.041 -0.054 +0.095 not as foretold
+      -4.5 -0.002 -0.059 +0.056 not as foretold
+      -4.0 +0.069 -0.053 +0.121 not as foretold
+      -3.5 +0.049 +0.045 +0.004 not as foretold
+      -3.0 +0.015 +0.066 -0.051 not as foretold
+      -2.5 -0.057 +0.063 -0.120 cannot tell
+      -2.0 -0.094 +0.043 -0.137 cannot tell
+      -1.5 -0.048 -0.028 -0.020 cannot tell
+      +1.5 -0.028 +0.113 -0.141 cannot tell
+      +2.0 -0.147 +0.097 -0.244 as foretold
+      +2.5 -0.088 +0.066 -0.154 cannot tell
+      +3.0 -0.026 -0.099 +0.073 not as foretold
+      +3.5 +0.059 -0.112 +0.172 not as foretold
+      +4.0 +0.064 -0.106 +0.170 not as foretold
+      +4.5 +0.031 +0.034 -0.003 not as foretold
+      +5.0 -0.000 +0.043 -0.043 not as foretold
+      +5.5 -0.013 +0.046 -0.059 not as foretold
+      +6.0 +0.001 +0.015 -0.014 not as foretold
+      +6.5 -0.014 +0.019 -0.033 not as foretold
+      +7.0 -0.053 +0.011 -0.064 cannot tell
+      +7.5 +0.046 -0.007 +0.053 not as foretold
+      +8.0 +0.015 -0.045 +0.060 not as foretold
+      +8.5 +0.079 -0.047 +0.126 not as foretold
+      +9.0 -0.063 -0.014 -0.048 cannot tell
+      +9.5 -0.038 +0.107 -0.145 cannot tell
+     +10.0 -0.019 +0.005 -0.024 cannot tell
+     +10.5 +0.109 +0.021 +0.088 not as foretold
+     +11.0 +0.063 +0.023 +0.041 not as foretold
+     +11.5 +0.079 +0.135 -0.056 not as foretold
+     +12.0 -0.054 +0.075 -0.129 cannot tell
+  as low as sunrise or lower: W 35 of 43, W minus deep 39 of 43
