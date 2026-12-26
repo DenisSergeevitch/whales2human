@@ -4208,6 +4208,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-2603 · Fives and sixes elsewhere](five-six-elsewhere/README.md)
 
+[T-3379 · Smooth receiver paths](smooth-source/README.md) checks stationary-source examples against pressure, timing, speed and acceleration and repeats the arithmetic in integer ticks.
+
 [T-2603 · Type-fixed five/six coverage across Mediterranean files](../theories/current/file-five-six-closing.md#replay)
 
 [T-1374 · Neighboring gaps in a call](inner-clock/README.md)
