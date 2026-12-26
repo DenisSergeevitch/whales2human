@@ -1,0 +1,312 @@
+POST HOC, 2026-12-26, after an independent review. Not planned. Written by posthoc_zero_cells.py.
+S19A dswp-2014-2016-retagged-maor-2025.csv: sha256 matches experiments/inputs.sha256
+S06 files: all used files match experiments/inputs.sha256
+wearer calls (Focal 1.0) 1423; kept below 10 m 887; left out: after tag-off 25; credited to two wearers 102; shallower than 10 m 409
+
+
+# PRIMARY
+odds ratios and lower bounds of the frozen rule, recomputed here, are those printed in score.txt: yes
+
+strata that hold both kinds of call: fast down/not, other down/not, odds ratio after adding 0.5; * = able to differ
+  A  10-60 m, < 60 s   fast   9/1   other   8/26  OR    19.75 *  excursions 4 and 6
+  A  60-250 m, < 60 s  fast  13/0   other   4/0   OR     3.00    excursions 4 and 2
+  A  60-250 m, 60-180 s fast  54/0   other  36/11  OR    34.34 *  excursions 6 and 6
+  A  60-250 m, > 180 s fast   6/0   other  10/87  OR   108.33 *  excursions 2 and 5
+  F  10-60 m, > 180 s  fast   0/1   other   0/16  OR    11.00    excursions 1 and 2
+  F  60-250 m, 60-180 s fast  32/0   other   4/0   OR     7.22    excursions 4 and 1
+  J  10-60 m, < 60 s   fast   1/0   other  10/0   OR     0.14    excursions 1 and 2
+  J  60-250 m, < 60 s  fast   6/0   other   2/0   OR     2.60    excursions 2 and 2
+  J  60-250 m, 60-180 s fast  30/0   other  23/0   OR     1.30    excursions 4 and 3
+  J  250+ m, > 180 s   fast   2/0   other   0/16  OR   165.00 *  excursions 1 and 2
+  S  10-60 m, < 60 s   fast   3/0   other   0/11  OR   161.00 *  excursions 1 and 1
+  S  60-250 m, 60-180 s fast  67/0   other   2/0   OR    27.00    excursions 6 and 1
+  S  60-250 m, > 180 s fast   5/0   other   0/1   OR    33.00 *  excursions 2 and 1
+  S  250+ m, > 180 s   fast   3/0   other   0/4   OR    63.00 *  excursions 1 and 1
+  U  10-60 m, < 60 s   fast   5/0   other   0/41  OR   913.00 *  excursions 2 and 6
+  U  60-250 m, 60-180 s fast  19/0   other  12/0   OR     1.56    excursions 5 and 4
+
+family  OR +0.5 (frozen)  OR nothing added  OR size-weighted   fast, other, excursions: counted by the gate | able to differ   undefined resamples of 2000
+  A            27.83           89.47           27.81         83, 182, 14 | 70, 178, 14    0
+  F             8.73       undefined            1.00           33, 20, 5 | 0, 0, 0        205
+  J             3.61        infinite            4.62           39, 51, 8 | 2, 16, 2       7
+  S            62.57        infinite           60.20           78, 18, 8 | 11, 16, 6      117
+  U            25.95        infinite           20.20          24, 53, 13 | 5, 41, 8       15
+
+shuffled labels: the fast/other labels dealt anew among the calls of each stratum, 2000 times, so that by construction there is no link.
+OR = frozen estimator; point = share of shuffles with log OR at least half of A's (1.663); rule = share that pass the whole family rule (also the 2.5% bound)
+exact p = one-sided, share of deals with at least as many such calls going down (calls taken as independent, which they are not)
+  A: observed OR 27.83; shuffled OR median 1.13, 2.5-97.5% 0.46 to 2.25, different values 215; point 0.0%; rule 0.0%; exact p 4.7e-13
+  F: observed OR 8.73; shuffled OR median 8.73, 2.5-97.5% 8.73 to 8.73, different values 1; point 100.0%; rule 100.0%; exact p 1
+  J: observed OR 3.61; shuffled OR median 0.97, 2.5-97.5% 0.97 to 2.13, different values 3; point 0.0%; rule 0.0%; exact p 0.0065
+  S: observed OR 62.57; shuffled OR median 1.49, 2.5-97.5% 0.46 to 4.89, different values 22; point 0.8%; rule 0.7%; exact p 1.3e-05
+  U: observed OR 25.95; shuffled OR median 0.82, 2.5-97.5% 0.82 to 5.17, different values 4; point 0.4%; rule 0.4%; exact p 7.3e-07
+  passes among F, J, S, U in one shuffle: 0: 0.0%, 1: 98.9%, 2: 1.1%, 3: 0.0%, 4: 0.0%
+
+the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
+  a. as frozen: passed 3, failed 1, abstained 0 -> HELD ACROSS FAMILIES (exploratory)  [F pass, J fail, S pass, U pass]
+  b. as frozen, but a family with no stratum able to differ abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
+  c. as frozen, but undefined resamples count as OR 1 instead of being dropped: passed 1, failed 3, abstained 0 -> FAILED  [F fail, J fail, S fail, U pass]
+  d. nothing added; undefined resamples dropped: passed 3, failed 0, abstained 1 -> HELD ACROSS FAMILIES (exploratory)  [F abstains, J pass, S pass, U pass]
+  e. nothing added; undefined resamples count as OR 1: passed 0, failed 3, abstained 1 -> FAILED  [F abstains, J fail, S fail, U fail]
+  f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
+  g. as frozen, but the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
+  h. size-weighted constant: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+
+
+# LABEL MAP 5R1
+odds ratios and lower bounds of the frozen rule, recomputed here, are those printed in score.txt: yes
+
+strata that hold both kinds of call: 5R1 down/not, other down/not, odds ratio after adding 0.5; * = able to differ
+  A  10-60 m, < 60 s   5R1   4/1   other  13/26  OR     5.89 *  excursions 3 and 8
+  A  60-250 m, < 60 s  5R1   6/0   other  11/0   OR     0.57    excursions 3 and 5
+  A  60-250 m, 60-180 s 5R1  41/0   other  49/11  OR    19.28 *  excursions 6 and 8
+  A  60-250 m, > 180 s 5R1   4/0   other  12/87  OR    63.00 *  excursions 1 and 5
+  F  60-250 m, 60-180 s 5R1  27/0   other   9/0   OR     2.89    excursions 4 and 2
+  J  60-250 m, < 60 s  5R1   4/0   other   4/0   OR     1.00    excursions 2 and 4
+  J  60-250 m, 60-180 s 5R1  27/0   other  26/0   OR     1.04    excursions 3 and 3
+  J  250+ m, 60-180 s  5R1   1/0   other   1/0   OR     1.00    excursions 1 and 1
+  J  250+ m, > 180 s   5R1   2/0   other   0/16  OR   165.00 *  excursions 1 and 2
+  S  10-60 m, < 60 s   5R1   1/0   other   2/11  OR    13.80 *  excursions 1 and 2
+  S  60-250 m, < 60 s  5R1   7/0   other   1/0   OR     5.00    excursions 3 and 1
+  S  60-250 m, 60-180 s 5R1  64/0   other   5/0   OR    11.73    excursions 6 and 3
+  S  60-250 m, > 180 s 5R1   5/0   other   0/1   OR    33.00 *  excursions 2 and 1
+  S  250+ m, > 180 s   5R1   2/0   other   1/4   OR    15.00 *  excursions 1 and 2
+
+family  OR +0.5 (frozen)  OR nothing added  OR size-weighted   5R1, other, excursions: counted by the gate | able to differ   undefined resamples of 2000
+  A            10.69           34.55           14.17         56, 209, 14 | 50, 198, 14    0
+  F             2.89       undefined            1.00            27, 9, 4 | 0, 0, 0        194
+  J             4.09        infinite            3.68           34, 47, 8 | 2, 16, 2       5
+  S            13.67        infinite           12.07           79, 25, 8 | 8, 19, 6       7
+  U        undefined       undefined       undefined             0, 0, 0 | 0, 0, 0        2000
+
+shuffled labels: the 5R1/other labels dealt anew among the calls of each stratum, 2000 times, so that by construction there is no link.
+OR = frozen estimator; point = share of shuffles with log OR at least half of A's (1.185); rule = share that pass the whole family rule (also the 2.5% bound)
+exact p = one-sided, share of deals with at least as many such calls going down (calls taken as independent, which they are not)
+  A: observed OR 10.69; shuffled OR median 1.02, 2.5-97.5% 0.42 to 2.44, different values 145; point 0.5%; rule 0.4%; exact p 2.4e-07
+  F: observed OR 2.89; shuffled OR median 2.89, 2.5-97.5% 2.89 to 2.89, different values 1; point 0.0%; rule 0.0% (abstains on the gate); exact p 1
+  J: observed OR 4.09; shuffled OR median 1.06, 2.5-97.5% 1.06 to 2.38, different values 3; point 0.6%; rule 0.0%; exact p 0.0065
+  S: observed OR 13.67; shuffled OR median 1.77, 2.5-97.5% 0.93 to 6.18, different values 9; point 16.5%; rule 13.8%; exact p 0.0051
+  U: no stratum with both kinds of call
+  passes among F, J, S, U in one shuffle: 0: 86.2%, 1: 13.8%, 2: 0.0%, 3: 0.0%, 4: 0.0%
+
+the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
+  a. as frozen: passed 1, failed 1, abstained 2 -> INCONCLUSIVE  [F abstains, J fail, S pass, U abstains]
+  b. as frozen, but a family with no stratum able to differ abstains: passed 1, failed 1, abstained 2 -> INCONCLUSIVE  [F abstains, J fail, S pass, U abstains]
+  c. as frozen, but undefined resamples count as OR 1 instead of being dropped: passed 1, failed 1, abstained 2 -> INCONCLUSIVE  [F abstains, J fail, S pass, U abstains]
+  d. nothing added; undefined resamples dropped: passed 2, failed 0, abstained 2 -> INCONCLUSIVE  [F abstains, J pass, S pass, U abstains]
+  e. nothing added; undefined resamples count as OR 1: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S fail, U abstains]
+  f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
+  g. as frozen, but the gate counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
+  h. size-weighted constant: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S fail, U abstains]
+
+
+# GOING DOWN > 0.3 m/s
+odds ratios and lower bounds of the frozen rule, recomputed here, are those printed in score.txt: yes
+
+strata that hold both kinds of call: fast down/not, other down/not, odds ratio after adding 0.5; * = able to differ
+  A  10-60 m, < 60 s   fast  10/0   other  18/16  OR    18.73 *  excursions 4 and 6
+  A  60-250 m, < 60 s  fast  13/0   other   4/0   OR     3.00    excursions 4 and 2
+  A  60-250 m, 60-180 s fast  54/0   other  47/0   OR     1.15    excursions 6 and 6
+  A  60-250 m, > 180 s fast   6/0   other  19/78  OR    52.33 *  excursions 2 and 5
+  F  10-60 m, > 180 s  fast   0/1   other   0/16  OR    11.00    excursions 1 and 2
+  F  60-250 m, 60-180 s fast  32/0   other   4/0   OR     7.22    excursions 4 and 1
+  J  10-60 m, < 60 s   fast   1/0   other  10/0   OR     0.14    excursions 1 and 2
+  J  60-250 m, < 60 s  fast   6/0   other   2/0   OR     2.60    excursions 2 and 2
+  J  60-250 m, 60-180 s fast  30/0   other  23/0   OR     1.30    excursions 4 and 3
+  J  250+ m, > 180 s   fast   2/0   other   0/16  OR   165.00 *  excursions 1 and 2
+  S  10-60 m, < 60 s   fast   3/0   other   0/11  OR   161.00 *  excursions 1 and 1
+  S  60-250 m, 60-180 s fast  67/0   other   2/0   OR    27.00    excursions 6 and 1
+  S  60-250 m, > 180 s fast   5/0   other   0/1   OR    33.00 *  excursions 2 and 1
+  S  250+ m, > 180 s   fast   3/0   other   0/4   OR    63.00 *  excursions 1 and 1
+  U  10-60 m, < 60 s   fast   5/0   other   0/41  OR   913.00 *  excursions 2 and 6
+  U  60-250 m, 60-180 s fast  19/0   other  12/0   OR     1.56    excursions 5 and 4
+
+family  OR +0.5 (frozen)  OR nothing added  OR size-weighted   fast, other, excursions: counted by the gate | able to differ   undefined resamples of 2000
+  A            14.38        infinite           16.71         83, 182, 14 | 16, 131, 12    0
+  F             8.73       undefined            1.00           33, 20, 5 | 0, 0, 0        205
+  J             3.61        infinite            4.62           39, 51, 8 | 2, 16, 2       7
+  S            62.57        infinite           60.20           78, 18, 8 | 11, 16, 6      117
+  U            25.95        infinite           20.20          24, 53, 13 | 5, 41, 8       15
+
+shuffled labels: the fast/other labels dealt anew among the calls of each stratum, 2000 times, so that by construction there is no link.
+OR = frozen estimator; point = share of shuffles with log OR at least half of A's (1.333); rule = share that pass the whole family rule (also the 2.5% bound)
+exact p = one-sided, share of deals with at least as many such calls going down (calls taken as independent, which they are not)
+  A: observed OR 14.38; shuffled OR median 1.17, 2.5-97.5% 0.49 to 2.63, different values 44; point 0.3%; rule 0.3%; exact p 6.6e-07
+  F: observed OR 8.73; shuffled OR median 8.73, 2.5-97.5% 8.73 to 8.73, different values 1; point 100.0%; rule 100.0%; exact p 1
+  J: observed OR 3.61; shuffled OR median 0.97, 2.5-97.5% 0.97 to 2.13, different values 3; point 0.0%; rule 0.0%; exact p 0.0065
+  S: observed OR 62.57; shuffled OR median 1.49, 2.5-97.5% 0.46 to 4.89, different values 22; point 9.6%; rule 8.5%; exact p 1.3e-05
+  U: observed OR 25.95; shuffled OR median 0.82, 2.5-97.5% 0.82 to 5.17, different values 4; point 8.2%; rule 5.9%; exact p 7.3e-07
+  passes among F, J, S, U in one shuffle: 0: 0.0%, 1: 86.0%, 2: 13.6%, 3: 0.4%, 4: 0.0%
+
+the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
+  a. as frozen: passed 3, failed 1, abstained 0 -> HELD ACROSS FAMILIES (exploratory)  [F pass, J fail, S pass, U pass]
+  b. as frozen, but a family with no stratum able to differ abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
+  c. as frozen, but undefined resamples count as OR 1 instead of being dropped: passed 1, failed 3, abstained 0 -> FAILED  [F fail, J fail, S fail, U pass]
+  d. nothing added; undefined resamples dropped: threshold not defined: A has no exception, so its ratio is infinite
+  e. nothing added; undefined resamples count as OR 1: threshold not defined: A has no exception, so its ratio is infinite
+  f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: threshold not defined: A has no exception, so its ratio is infinite
+  g. as frozen, but the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
+  h. size-weighted constant: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+
+
+# WITHOUT THE 10-60 m BAND
+odds ratios and lower bounds of the frozen rule, recomputed here, are those printed in score.txt: yes
+
+strata that hold both kinds of call: fast down/not, other down/not, odds ratio after adding 0.5; * = able to differ
+  A  60-250 m, < 60 s  fast  13/0   other   4/0   OR     3.00    excursions 4 and 2
+  A  60-250 m, 60-180 s fast  54/0   other  36/11  OR    34.34 *  excursions 6 and 6
+  A  60-250 m, > 180 s fast   6/0   other  10/87  OR   108.33 *  excursions 2 and 5
+  F  60-250 m, 60-180 s fast  32/0   other   4/0   OR     7.22    excursions 4 and 1
+  J  60-250 m, < 60 s  fast   6/0   other   2/0   OR     2.60    excursions 2 and 2
+  J  60-250 m, 60-180 s fast  30/0   other  23/0   OR     1.30    excursions 4 and 3
+  J  250+ m, > 180 s   fast   2/0   other   0/16  OR   165.00 *  excursions 1 and 2
+  S  60-250 m, 60-180 s fast  67/0   other   2/0   OR    27.00    excursions 6 and 1
+  S  60-250 m, > 180 s fast   5/0   other   0/1   OR    33.00 *  excursions 2 and 1
+  S  250+ m, > 180 s   fast   3/0   other   0/4   OR    63.00 *  excursions 1 and 1
+  U  60-250 m, 60-180 s fast  19/0   other  12/0   OR     1.56    excursions 5 and 4
+
+family  OR +0.5 (frozen)  OR nothing added  OR size-weighted   fast, other, excursions: counted by the gate | able to differ   undefined resamples of 2000
+  A            34.31        infinite           30.93         73, 148, 11 | 60, 144, 11    0
+  F             7.22       undefined            1.00            32, 4, 4 | 0, 0, 0        616
+  J             7.59        infinite            5.29           38, 41, 8 | 2, 16, 2       11
+  S            42.50        infinite           36.23            75, 7, 7 | 8, 5, 4        217
+  U             1.56       undefined            1.00           19, 12, 7 | 0, 0, 0        7
+
+shuffled labels: the fast/other labels dealt anew among the calls of each stratum, 2000 times, so that by construction there is no link.
+OR = frozen estimator; point = share of shuffles with log OR at least half of A's (1.768); rule = share that pass the whole family rule (also the 2.5% bound)
+exact p = one-sided, share of deals with at least as many such calls going down (calls taken as independent, which they are not)
+  A: observed OR 34.31; shuffled OR median 1.14, 2.5-97.5% 0.48 to 2.93, different values 39; point 0.0%; rule 0.0%; exact p 6.1e-10
+  F: observed OR 7.22; shuffled OR median 7.22, 2.5-97.5% 7.22 to 7.22, different values 1; point 100.0%; rule 0.0% (abstains on the gate); exact p 1
+  J: observed OR 7.59; shuffled OR median 1.48, 2.5-97.5% 1.48 to 3.91, different values 3; point 0.4%; rule 0.3%; exact p 0.0065
+  S: observed OR 42.50; shuffled OR median 1.18, 2.5-97.5% 0.51 to 8.29, different values 8; point 9.0%; rule 0.0% (abstains on the gate); exact p 0.0048
+  U: observed OR 1.56; shuffled OR median 1.56, 2.5-97.5% 1.56 to 1.56, different values 1; point 0.0%; rule 0.0%; exact p 1
+  passes among F, J, S, U in one shuffle: 0: 99.7%, 1: 0.3%, 2: 0.0%, 3: 0.0%, 4: 0.0%
+
+the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
+  a. as frozen: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S abstains, U fail]
+  b. as frozen, but a family with no stratum able to differ abstains: passed 0, failed 1, abstained 3 -> INCONCLUSIVE  [F abstains, J fail, S abstains, U abstains]
+  c. as frozen, but undefined resamples count as OR 1 instead of being dropped: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S abstains, U fail]
+  d. nothing added; undefined resamples dropped: threshold not defined: A has no exception, so its ratio is infinite
+  e. nothing added; undefined resamples count as OR 1: threshold not defined: A has no exception, so its ratio is infinite
+  f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: threshold not defined: A has no exception, so its ratio is infinite
+  g. as frozen, but the gate counts only strata able to differ: passed 0, failed 0, abstained 4 -> INCONCLUSIVE  [F abstains, J abstains, S abstains, U abstains]
+  h. size-weighted constant: passed 0, failed 2, abstained 2 -> FAILED  [F abstains, J fail, S abstains, U fail]
+
+
+# WITH sw114a IN J
+
+strata that hold both kinds of call: fast down/not, other down/not, odds ratio after adding 0.5; * = able to differ
+  A  10-60 m, < 60 s   fast   9/1   other   8/26  OR    19.75 *  excursions 4 and 6
+  A  60-250 m, < 60 s  fast  13/0   other   4/0   OR     3.00    excursions 4 and 2
+  A  60-250 m, 60-180 s fast  54/0   other  36/11  OR    34.34 *  excursions 6 and 6
+  A  60-250 m, > 180 s fast   6/0   other  10/87  OR   108.33 *  excursions 2 and 5
+  F  10-60 m, > 180 s  fast   0/1   other   0/16  OR    11.00    excursions 1 and 2
+  F  60-250 m, 60-180 s fast  32/0   other   4/0   OR     7.22    excursions 4 and 1
+  J  10-60 m, < 60 s   fast   1/0   other  10/0   OR     0.14    excursions 1 and 2
+  J  60-250 m, < 60 s  fast   6/0   other   2/0   OR     2.60    excursions 2 and 2
+  J  60-250 m, 60-180 s fast  30/0   other  23/0   OR     1.30    excursions 4 and 3
+  J  250+ m, > 180 s   fast   2/0   other   0/17  OR   175.00 *  excursions 1 and 3
+  S  10-60 m, < 60 s   fast   3/0   other   0/11  OR   161.00 *  excursions 1 and 1
+  S  60-250 m, 60-180 s fast  67/0   other   2/0   OR    27.00    excursions 6 and 1
+  S  60-250 m, > 180 s fast   5/0   other   0/1   OR    33.00 *  excursions 2 and 1
+  S  250+ m, > 180 s   fast   3/0   other   0/4   OR    63.00 *  excursions 1 and 1
+  U  10-60 m, < 60 s   fast   5/0   other   0/41  OR   913.00 *  excursions 2 and 6
+  U  60-250 m, 60-180 s fast  19/0   other  12/0   OR     1.56    excursions 5 and 4
+
+family  OR +0.5 (frozen)  OR nothing added  OR size-weighted   fast, other, excursions: counted by the gate | able to differ   undefined resamples of 2000
+  A            27.83           89.47           27.81         83, 182, 14 | 70, 178, 14    0
+  F             8.73       undefined            1.00           33, 20, 5 | 0, 0, 0        205
+  J             3.64        infinite            4.65           39, 52, 9 | 2, 17, 3       10
+  S            62.57        infinite           60.20           78, 18, 8 | 11, 16, 6      116
+  U            25.95        infinite           20.20          24, 53, 13 | 5, 41, 8       18
+
+shuffled labels: the fast/other labels dealt anew among the calls of each stratum, 2000 times, so that by construction there is no link.
+OR = frozen estimator; point = share of shuffles with log OR at least half of A's (1.663); rule = share that pass the whole family rule (also the 2.5% bound)
+exact p = one-sided, share of deals with at least as many such calls going down (calls taken as independent, which they are not)
+  A: observed OR 27.83; shuffled OR median 1.13, 2.5-97.5% 0.54 to 2.49, different values 224; point 0.0%; rule 0.0%; exact p 4.7e-13
+  F: observed OR 8.73; shuffled OR median 8.73, 2.5-97.5% 8.73 to 8.73, different values 1; point 100.0%; rule 100.0%; exact p 1
+  J: observed OR 3.64; shuffled OR median 0.99, 2.5-97.5% 0.99 to 2.16, different values 3; point 0.0%; rule 0.0%; exact p 0.0058
+  S: observed OR 62.57; shuffled OR median 1.49, 2.5-97.5% 0.46 to 4.89, different values 23; point 1.3%; rule 1.2%; exact p 1.3e-05
+  U: observed OR 25.95; shuffled OR median 0.82, 2.5-97.5% 0.82 to 5.17, different values 5; point 0.5%; rule 0.5%; exact p 7.3e-07
+  passes among F, J, S, U in one shuffle: 0: 0.0%, 1: 98.2%, 2: 1.8%, 3: 0.0%, 4: 0.0%
+
+the frozen rule with one thing changed at a time (post hoc; the frozen verdict stands in score.txt)
+  a. as frozen: passed 3, failed 1, abstained 0 -> HELD ACROSS FAMILIES (exploratory)  [F pass, J fail, S pass, U pass]
+  b. as frozen, but a family with no stratum able to differ abstains: passed 2, failed 1, abstained 1 -> INCONCLUSIVE  [F abstains, J fail, S pass, U pass]
+  c. as frozen, but undefined resamples count as OR 1 instead of being dropped: passed 1, failed 3, abstained 0 -> FAILED  [F fail, J fail, S fail, U pass]
+  d. nothing added; undefined resamples dropped: passed 3, failed 0, abstained 1 -> HELD ACROSS FAMILIES (exploratory)  [F abstains, J pass, S pass, U pass]
+  e. nothing added; undefined resamples count as OR 1: passed 0, failed 3, abstained 1 -> FAILED  [F abstains, J fail, S fail, U fail]
+  f. nothing added; the gate (10, 10, 5 excursions) counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
+  g. as frozen, but the gate counts only strata able to differ: passed 1, failed 0, abstained 3 -> INCONCLUSIVE  [F abstains, J abstains, S pass, U abstains]
+  h. size-weighted constant: passed 0, failed 4, abstained 0 -> FAILED  [F fail, J fail, S fail, U fail]
+
+
+# WHAT T-1947 HAD ALREADY PRINTED: its fast-opening.txt, share going down of fast and of slower calls by whale, beside the counts here
+(T-1947 also asked for the nose more than 45 degrees down and listed whales with at least 3 calls of each kind)
+  ATWOOD   T-1947: fast  98% of  58, slower   7% of 197 | here: fast  57/58, slower  57/200
+  FORK     T-1947: fast 100% of  33, slower   6% of 158 | here: fast  33/33, slower  12/157
+  JOCASTA  T-1947: fast 100% of  27, slower   0% of  30 | here: fast  27/27, slower    0/30
+  PINCHY   T-1947: fast  96% of  26, slower   0% of  61 | here: fast  25/26, slower    0/62
+  SAM      T-1947: fast 100% of  43, slower   0% of   5 | here: fast  43/43, slower     0/5
+  SOPH     T-1947: fast 100% of  14, slower 100% of  15 | here: fast  14/14, slower   15/16
+  TBB      T-1947: fast 100% of  43, slower  12% of  17 | here: fast  43/43, slower    2/18
+  TWEAK    T-1947: fast 100% of  10, slower  80% of   5 | here: fast  10/10, slower     4/5
+
+
+# ONE WHALE AT A TIME (primary): odds ratio after adding 0.5, nothing added, and whether any stratum is able to differ
+  A ATWOOD   OR   19.76  nothing added     55.01  able to differ: 50 fast, 164 slower calls
+  A FRUIT    OR    6.18  nothing added  infinite  able to differ: 4 fast, 2 slower calls
+  F PINCHY   OR   11.00  nothing added undefined  able to differ: none
+  F TWEAK    OR    1.89  nothing added undefined  able to differ: none
+  J JOCASTA  OR  165.00  nothing added  infinite  able to differ: 2 fast, 16 slower calls
+  J SOPH     OR    0.68  nothing added undefined  able to differ: none
+  S TBB      OR   32.87  nothing added  infinite  able to differ: 7 fast, 5 slower calls
+  U FORK     OR   25.95  nothing added  infinite  able to differ: 5 fast, 41 slower calls
+
+
+# HOW EQUAL ARE DEPTH AND TIME INSIDE THE STRATA ABLE TO DIFFER? (primary)
+  A  10-60 m, < 60 s   10 fast calls in 4 excursions, 18-56 m, 14-40 s | 34 slower calls in 6 excursions, 11-55 m, 0-55 s
+  A  60-250 m, 60-180 s 54 fast calls in 6 excursions, 84-220 m, 62-179 s | 47 slower calls in 6 excursions, 60-136 m, 61-179 s
+  A  60-250 m, > 180 s 6 fast calls in 2 excursions, 207-235 m, 184-198 s | 97 slower calls in 5 excursions, 61-244 m, 182-3018 s
+  J  250+ m, > 180 s   2 fast calls in 1 excursions, 276-283 m, 183-188 s | 16 slower calls in 2 excursions, 254-328 m, 2745-3475 s
+  S  10-60 m, < 60 s   3 fast calls in 1 excursions, 47-58 m, 29-38 s | 11 slower calls in 1 excursions, 10-15 m, 0-39 s
+  S  60-250 m, > 180 s 5 fast calls in 2 excursions, 196-212 m, 184-196 s | 1 slower calls in 1 excursions, 243-243 m, 2377-2377 s
+  S  250+ m, > 180 s   3 fast calls in 1 excursions, 259-268 m, 231-239 s | 4 slower calls in 1 excursions, 251-268 m, 2360-2372 s
+  U  10-60 m, < 60 s   5 fast calls in 2 excursions, 48-59 m, 33-44 s | 41 slower calls in 6 excursions, 11-21 m, 2-58 s
+whole excursions as the unit, in those strata: one-sided exact p, where every excursion is all fast or all slower and all down or all not
+  A: some excursions are mixed, not computed
+  F: no stratum able to differ
+  J: some excursions are mixed, not computed
+  S: p 0.083; excursions with fast and with slower calls by stratum: 1 and 1, 2 and 1, 1 and 1
+  U: p 0.036; excursions with fast and with slower calls by stratum: 2 and 6
+near matches: fast calls that have a slower call of the same family within the given depth and time since leaving 10 m; of these, how many have any match that moves otherwise
+  within 10 m and 30 s: A 53 of 83, 6 otherwise; F 13 of 36, 0 otherwise; J 24 of 41, 0 otherwise; S 10 of 86, 0 otherwise; U 16 of 33, 0 otherwise; F, J, S and U together 63 of 196, 0 otherwise
+  within 20 m and 60 s: A 60 of 83, 9 otherwise; F 20 of 36, 0 otherwise; J 28 of 41, 0 otherwise; S 19 of 86, 0 otherwise; U 20 of 33, 0 otherwise; F, J, S and U together 87 of 196, 0 otherwise
+
+
+# ABOVE AND BELOW 60 m (primary): calls going down / calls
+  A ATWOOD   10-60 m: fast    5/6, slower   21/68 | 60 m and deeper: fast  52/52, slower  36/132
+  A FRUIT    10-60 m: fast    0/0, slower     0/0 | 60 m and deeper: fast  15/15, slower    7/10
+  A SOURSOP  10-60 m: fast    4/4, slower     0/0 | 60 m and deeper: fast    6/6, slower     0/0
+  A all      10-60 m: fast   9/10, slower   21/68 | 60 m and deeper: fast  73/73, slower  50/149
+  F PINCHY   10-60 m: fast    0/1, slower    0/56 | 60 m and deeper: fast  25/25, slower     0/6
+  F TWEAK    10-60 m: fast    0/0, slower     0/1 | 60 m and deeper: fast  10/10, slower     4/4
+  F all      10-60 m: fast    0/1, slower    0/57 | 60 m and deeper: fast  35/35, slower    4/10
+  J JOCASTA  10-60 m: fast    0/0, slower     0/4 | 60 m and deeper: fast  27/27, slower    0/26
+  J SOPH     10-60 m: fast    1/1, slower     0/0 | 60 m and deeper: fast  13/13, slower   15/15
+  J all      10-60 m: fast    1/1, slower   10/14 | 60 m and deeper: fast  40/40, slower   25/61
+  S SAM      10-60 m: fast    3/3, slower     0/5 | 60 m and deeper: fast  40/40, slower     0/0
+  S TBB      10-60 m: fast    0/0, slower    0/11 | 60 m and deeper: fast  43/43, slower     2/7
+  S all      10-60 m: fast    3/3, slower    0/28 | 60 m and deeper: fast  83/83, slower     2/7
+  U FORK     10-60 m: fast    5/5, slower   0/145 | 60 m and deeper: fast  28/28, slower   12/12
+  U all      10-60 m: fast    5/5, slower   0/145 | 60 m and deeper: fast  28/28, slower   12/12
+
+
+# WITHOUT U (one whale, FORK, whose 33 of 33 the plan lists as already seen), primary
+  as frozen: F pass, J fail, S pass -> 2 pass of the 3 that the rule needs
+  and F, which cannot differ, abstains: F abstains, J fail, S pass -> 1 pass of the 3 that the rule needs
+
+
+# RECORD GAPS that tools/s06.py leaves in place: calls after the gap moved by the length of the gap, both ways
+  sw091a: 35 kept calls after the gap; calls that change movement or cross 10 m when moved by +11.23 s: 0, -11.23 s: 0
+  sw078c: 14 kept calls after the gap; calls that change movement or cross 10 m when moved by +9 s: 0, +17 s: 0, -9 s: 0, -17 s: 0
