@@ -1,0 +1,118 @@
+$ same_place.py DIR --plan
+9 whales, 2099 dives, 1959 with a position; 2725 pairs of dives within 1.0 km and at least 24 h apart, 1260 pairs of visits, 1151 dives
+companions of T-1566: 201 cases, 180 with both positions, apart [0.6 0.9 1.6] km
+  place makes 10% of the variance, landscape of 0.5 km: companions -0.005, visits -0.007 (sd 0.004), found in 50%
+  place makes 20% of the variance, landscape of 0.5 km: companions -0.012, visits -0.014 (sd 0.005), found in 90%
+  place makes 30% of the variance, landscape of 0.5 km: companions -0.015, visits -0.021 (sd 0.006), found in 95%
+  place makes 50% of the variance, landscape of 0.5 km: companions -0.026, visits -0.036 (sd 0.008), found in 100%
+  place makes 10% of the variance, landscape of 1 km: companions -0.008, visits -0.011 (sd 0.005), found in 71%
+  place makes 20% of the variance, landscape of 1 km: companions -0.017, visits -0.022 (sd 0.006), found in 99%
+  place makes 30% of the variance, landscape of 1 km: companions -0.024, visits -0.032 (sd 0.007), found in 100%
+  place makes 50% of the variance, landscape of 1 km: companions -0.043, visits -0.056 (sd 0.010), found in 100%
+  place makes 10% of the variance, landscape of 2 km: companions -0.006, visits -0.008 (sd 0.005), found in 49%
+  place makes 20% of the variance, landscape of 2 km: companions -0.014, visits -0.015 (sd 0.005), found in 95%
+  place makes 30% of the variance, landscape of 2 km: companions -0.021, visits -0.025 (sd 0.008), found in 100%
+  place makes 50% of the variance, landscape of 2 km: companions -0.038, visits -0.045 (sd 0.010), found in 100%
+  place makes 10% of the variance, landscape of 4 km: companions -0.003, visits -0.004 (sd 0.004), found in 25%
+  place makes 20% of the variance, landscape of 4 km: companions -0.009, visits -0.007 (sd 0.005), found in 53%
+  place makes 30% of the variance, landscape of 4 km: companions -0.011, visits -0.011 (sd 0.005), found in 82%
+  place makes 50% of the variance, landscape of 4 km: companions -0.020, visits -0.020 (sd 0.007), found in 100%
+  no place effect: passes in 5%
+
+$ same_place.py DIR
+9 whales, 2099 dives, 1959 with a position; 2725 pairs of dives within 1.0 km and at least 24 h apart, 1260 pairs of visits, 1151 dives
+score -0.0036 log units, chance -0.0002 (-0.0086 to +0.0080), one-sided p 0.2140
+
+$ checks.py DIR
+  as planned                                   -0.0036, chance -0.0000 (-0.0085 to +0.0081), p 0.1995, p further 0.8010; 2725 dive pairs, 1260 visit pairs
+  within 0.25 km                               -0.0202, chance -0.0006 (-0.0307 to +0.0295), p 0.0950, p further 0.9055; 162 dive pairs, 152 visit pairs
+  within 0.5 km                                +0.0006, chance +0.0001 (-0.0156 to +0.0153), p 0.5315, p further 0.4690; 677 dive pairs, 526 visit pairs
+  within 2 km                                  -0.0061, chance -0.0001 (-0.0055 to +0.0053), p 0.0160, p further 0.9845; 10525 dive pairs, 2296 visit pairs
+  within 4 km                                  -0.0035, chance -0.0000 (-0.0040 to +0.0038), p 0.0370, p further 0.9635; 39630 dive pairs, 3769 visit pairs
+  at least 6 h apart                           -0.0050, chance -0.0000 (-0.0081 to +0.0078), p 0.1115, p further 0.8890; 3016 dive pairs, 1398 visit pairs
+  at least 72 h apart                          -0.0022, chance -0.0000 (-0.0097 to +0.0088), p 0.3130, p further 0.6875; 2375 dive pairs, 1087 visit pairs
+  at least 168 h apart                         +0.0006, chance +0.0001 (-0.0104 to +0.0103), p 0.5240, p further 0.4765; 1852 dive pairs, 842 visit pairs
+  one whale, both visits                       -0.0236, chance -0.0005 (-0.0147 to +0.0142), p 0.0015, p further 0.9990; 805 dive pairs, 400 visit pairs
+  two whales                                   +0.0056, chance +0.0002 (-0.0103 to +0.0100), p 0.8475, p further 0.1530; 1920 dive pairs, 860 visit pairs
+  both visits within 5 km of T-1566            -0.0021, chance +0.0001 (-0.0096 to +0.0098), p 0.3365, p further 0.6640; 2158 dive pairs, 965 visit pairs
+    and one of them in the days of T-1566      -0.0028, chance +0.0007 (-0.0225 to +0.0246), p 0.3885, p further 0.6120; 482 dive pairs, 209 visit pairs
+  greatest depth                               -0.0043, chance -0.0000 (-0.0082 to +0.0082), p 0.1435, p further 0.8570; 2725 dive pairs, 1260 visit pairs
+  without 4400829                              -0.0036, chance -0.0003 (-0.0082 to +0.0076), p 0.2120, p further 0.7900; 2725 dive pairs, 1260 visit pairs
+  without 4400837                              -0.0034, chance -0.0003 (-0.0092 to +0.0076), p 0.2460, p further 0.7560; 2533 dive pairs, 1173 visit pairs
+  without 4405841                              -0.0047, chance -0.0003 (-0.0090 to +0.0084), p 0.1620, p further 0.8400; 2490 dive pairs, 1164 visit pairs
+  without 4405843                              -0.0037, chance -0.0002 (-0.0087 to +0.0078), p 0.2240, p further 0.7780; 2723 dive pairs, 1258 visit pairs
+  without 4405883                              -0.0068, chance -0.0000 (-0.0095 to +0.0094), p 0.0800, p further 0.9220; 1837 dive pairs, 902 visit pairs
+  without 4405910                              -0.0048, chance -0.0001 (-0.0092 to +0.0091), p 0.1720, p further 0.8300; 2269 dive pairs, 1040 visit pairs
+  without 4405963                              -0.0061, chance -0.0002 (-0.0077 to +0.0080), p 0.0760, p further 0.9260; 2438 dive pairs, 1092 visit pairs
+  without 4700837                              -0.0033, chance -0.0002 (-0.0116 to +0.0122), p 0.3140, p further 0.6880; 1365 dive pairs, 658 visit pairs
+  without 4810843                              -0.0040, chance -0.0005 (-0.0113 to +0.0112), p 0.2660, p further 0.7360; 1500 dive pairs, 673 visit pairs
+
+$ recount.py DIR
+{'4400829': 24, '4400837': 94, '4405841': 92, '4405843': 26, '4405883': 487, '4405910': 214, '4405963': 253, '4700837': 260, '4810843': 653}
+another day, within 1 km, all: +0.018, chance -0.031 to +0.034, p 0.155, 2726 pairs
+another day, within 1 km, one whale: +0.028, chance -0.061 to +0.073, p 0.265, 805 pairs
+another day, within 1 km, two whales: +0.014, chance -0.044 to +0.048, p 0.275, 1921 pairs
+another day, within 2 km, all: +0.017, chance -0.016 to +0.018, p 0.035, 10521 pairs
+another day, within 2 km, one whale: +0.045, chance -0.028 to +0.034, p 0.010, 3078 pairs
+another day, within 2 km, two whales: +0.008, chance -0.019 to +0.015, p 0.205, 7443 pairs
+same time, within 3 km, two whales: +0.352, 250 pairs
+
+$ one_whale.py DIR   (after the score)
+  4405883 alone, 1 km, 24 h: -0.0472, p 0.123, 26 visit pairs
+  4405910 alone, 1 km, 24 h: +0.0011, p 0.570, 10 visit pairs
+  4700837 alone, 1 km, 24 h: -0.0236, p 0.030, 123 visit pairs
+  4810843 alone, 1 km, 24 h: -0.0252, p 0.003, 235 visit pairs
+  all, one whale at both visits, 0.5 km, 24 h: -0.0209, p 0.067, 167 visit pairs
+  all, one whale at both visits, 0.5 km, 72 h: -0.0214, p 0.088, 111 visit pairs
+  all, one whale at both visits, 0.5 km, 168 h: -0.0406, p 0.141, 23 visit pairs
+  all, one whale at both visits, 1 km, 24 h: -0.0236, p 0.001, 400 visit pairs
+  all, one whale at both visits, 1 km, 72 h: -0.0278, p 0.001, 257 visit pairs
+  all, one whale at both visits, 1 km, 168 h: -0.0514, p 0.012, 54 visit pairs
+  all, one whale at both visits, 2 km, 24 h: -0.0173, p 0.001, 747 visit pairs
+  all, one whale at both visits, 2 km, 72 h: -0.0151, p 0.004, 468 visit pairs
+  all, one whale at both visits, 2 km, 168 h: -0.0148, p 0.098, 115 visit pairs
+  all, one whale at both visits, 4 km, 24 h: -0.0115, p 0.001, 1152 visit pairs
+  all, one whale at both visits, 4 km, 72 h: -0.0133, p 0.003, 709 visit pairs
+  all, one whale at both visits, 4 km, 168 h: -0.0264, p 0.006, 176 visit pairs
+
+$ error.py DIR   (after an audit)
+a known fix left out, gap 0 to 20 min: off by 0.13 km (median of 20, three quarters within 0.22)
+a known fix left out, gap 20 to 45 min: off by 0.16 km (median of 1200, three quarters within 0.25)
+a known fix left out, gap 45 to 75 min: off by 0.32 km (median of 1168, three quarters within 0.61)
+a known fix left out, gap 75 to 120 min: off by 0.68 km (median of 1278, three quarters within 1.12)
+landscape 0.25 km, error 0 km each way, 50% of the variance: companions -0.050, visits -0.011, as weak as seen in 10%, above -.022 in 96%
+landscape 0.25 km, error 0 km each way, 80% of the variance: companions -0.089, visits -0.019, as weak as seen in 1%, above -.022 in 68%
+landscape 0.25 km, error 0 km each way, 100% of the variance: companions -0.129, visits -0.025, as weak as seen in 0%, above -.022 in 36%
+landscape 0.25 km, error 0.3 km each way, 50% of the variance: companions -0.046, visits -0.009, as weak as seen in 22%, above -.022 in 98%
+landscape 0.25 km, error 0.3 km each way, 80% of the variance: companions -0.085, visits -0.015, as weak as seen in 4%, above -.022 in 88%
+landscape 0.25 km, error 0.3 km each way, 100% of the variance: companions -0.126, visits -0.021, as weak as seen in 0%, above -.022 in 59%
+landscape 0.25 km, error 0.6 km each way, 50% of the variance: companions -0.048, visits -0.004, as weak as seen in 48%, above -.022 in 100%
+landscape 0.25 km, error 0.6 km each way, 80% of the variance: companions -0.086, visits -0.007, as weak as seen in 22%, above -.022 in 98%
+landscape 0.25 km, error 0.6 km each way, 100% of the variance: companions -0.124, visits -0.010, as weak as seen in 14%, above -.022 in 97%
+landscape 0.5 km, error 0 km each way, 50% of the variance: companions -0.055, visits -0.036, as weak as seen in 0%, above -.022 in 3%
+landscape 0.5 km, error 0 km each way, 80% of the variance: companions -0.099, visits -0.062, as weak as seen in 0%, above -.022 in 0%
+landscape 0.5 km, error 0 km each way, 100% of the variance: companions -0.144, visits -0.084, as weak as seen in 0%, above -.022 in 0%
+landscape 0.5 km, error 0.3 km each way, 50% of the variance: companions -0.051, visits -0.028, as weak as seen in 0%, above -.022 in 22%
+landscape 0.5 km, error 0.3 km each way, 80% of the variance: companions -0.093, visits -0.048, as weak as seen in 0%, above -.022 in 0%
+landscape 0.5 km, error 0.3 km each way, 100% of the variance: companions -0.136, visits -0.064, as weak as seen in 0%, above -.022 in 0%
+landscape 0.5 km, error 0.6 km each way, 50% of the variance: companions -0.049, visits -0.015, as weak as seen in 2%, above -.022 in 90%
+landscape 0.5 km, error 0.6 km each way, 80% of the variance: companions -0.089, visits -0.025, as weak as seen in 0%, above -.022 in 34%
+landscape 0.5 km, error 0.6 km each way, 100% of the variance: companions -0.130, visits -0.034, as weak as seen in 0%, above -.022 in 8%
+landscape 1 km, error 0 km each way, 50% of the variance: companions -0.055, visits -0.058, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0 km each way, 80% of the variance: companions -0.101, visits -0.105, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0 km each way, 100% of the variance: companions -0.149, visits -0.150, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0.3 km each way, 50% of the variance: companions -0.052, visits -0.049, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0.3 km each way, 80% of the variance: companions -0.096, visits -0.087, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0.3 km each way, 100% of the variance: companions -0.142, visits -0.124, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0.6 km each way, 50% of the variance: companions -0.049, visits -0.031, as weak as seen in 0%, above -.022 in 11%
+landscape 1 km, error 0.6 km each way, 80% of the variance: companions -0.090, visits -0.055, as weak as seen in 0%, above -.022 in 0%
+landscape 1 km, error 0.6 km each way, 100% of the variance: companions -0.132, visits -0.077, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0 km each way, 50% of the variance: companions -0.045, visits -0.044, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0 km each way, 80% of the variance: companions -0.082, visits -0.085, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0 km each way, 100% of the variance: companions -0.122, visits -0.138, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0.3 km each way, 50% of the variance: companions -0.044, visits -0.041, as weak as seen in 0%, above -.022 in 1%
+landscape 2 km, error 0.3 km each way, 80% of the variance: companions -0.081, visits -0.078, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0.3 km each way, 100% of the variance: companions -0.119, visits -0.124, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0.6 km each way, 50% of the variance: companions -0.043, visits -0.033, as weak as seen in 0%, above -.022 in 6%
+landscape 2 km, error 0.6 km each way, 80% of the variance: companions -0.077, visits -0.062, as weak as seen in 0%, above -.022 in 0%
+landscape 2 km, error 0.6 km each way, 100% of the variance: companions -0.114, visits -0.094, as weak as seen in 0%, above -.022 in 0%
