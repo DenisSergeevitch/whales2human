@@ -4,6 +4,7 @@
     python3 north.py predict    the prediction, in the bearings of T-2986 (../whale-minutes), from whales and a model of the tide alone
     python3 north.py score 2022:NORTH:SENSE 2023:NORTH:SENSE 2024:NORTH:SENSE     the rule. NORTH: the bearing of T-2986 at which ships put true north.
                                 SENSE: 1 if these bearings grow clockwise, -1 if anticlockwise
+    --as-scored with any of them: the tide as in the plan, by mistake along the axes of the model's grid, 32 degrees off
 
 The fit is that of ../tide/carried.py, the model on time: drift of a whale against its bearing and the hour. It gives the turn of the array in which the
 whales' extra motion is the current. Whales that swim against the tide give the opposite one."""
@@ -21,7 +22,10 @@ sys.path.insert(0, str(HERE.parent / "tide"))
 import carried as T
 
 TRACKS = sorted((HERE.parent / "aeon").glob("*tracks.csv.gz"))
-MODELS = {"GoMOFS, 100 to 200 m": "tides.json", "NECOFS, middle water": "tides-necofs.json", "NECOFS, near the floor": "tides-necofs-bottom.json"}
+AS_SCORED = "--as-scored" in sys.argv                          # the tide with the axes of the grid, as in the plan. See axes.py
+MODELS = {"GoMOFS, 100 to 200 m": "tides.json" if AS_SCORED else "tides-true.json", "NECOFS, middle water": "tides-necofs.json", "NECOFS, near the floor": "tides-necofs-bottom.json"}
+if not AS_SCORED:
+    MODELS["GoMOFS, fields files, at the recorder itself"] = "tides-fields.json"
 REPS = 2000
 
 
@@ -102,7 +106,7 @@ def score(given):
     frame, unit_of = frames(), {v: k for k, v in T.SEASON.items()}
     for model, f in MODELS.items():
         tides, c = json.load(open(HERE.parent / "tide" / f)), []
-        print(model + ("" if model.startswith("GoMOFS") else ", no vote"))
+        print(model + ("" if model == "GoMOFS, 100 to 200 m" else ", no vote"))
         for g in given:
             season, true, way = g.split(":")
             unit = unit_of[season]
@@ -117,7 +121,7 @@ def score(given):
 
 if __name__ == "__main__":
     if sys.argv[1] == "score":
-        sys.exit(score(sys.argv[2:]))
+        sys.exit(score([g for g in sys.argv[2:] if not g.startswith("--")]))
     u, h, b, z = T.table(TRACKS)
     if sys.argv[1] == "power":
         tides = json.load(open(HERE.parent / "tide" / MODELS["GoMOFS, 100 to 200 m"]))

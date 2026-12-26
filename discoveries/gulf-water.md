@@ -1,8 +1,10 @@
-# Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water fell short in a planned test, but is not ruled out
+# Whales at the entrance to the Gulf of Maine go with the tide rather than against it. Further in, water is not ruled out as the cause of their common course
 
 Sperm whales that are heard together tend to swim the same way, also [inside the Gulf of Maine](gulf-course.md). The oldest objection is the water: a current carries all whales alike, and then their common course tells nothing about whales. We asked three times how much the water does there, each time with a plan that was public first.
 
-**1. At the entrance the tide shows in the whales, and in the right direction.** Their bearings swing with the tide, but the recorders have no compass. So nobody could tell whether whales go with the stream or against it. If they go with it, the whales and a model of the tide say where north must be. We published these three norths. Then @lemonleks, who had not opened them, sent the norths that passing ships give. They are **11, 17 and 17 degrees apart**. The mean cosine is +0.97, and three norths at random reach our limit of +0.80 in one case of forty.
+> **Corrected on 26 December 2026, before review.** For the first test we had taken the axes of the model's grid for east and north. They are 32 degrees off. The foretold norths had been 17, 17 and 11 degrees from the ships, and with true axes they are 15, 49 and 21. The rule is still met, narrowly. [What was wrong](#what-we-had-got-wrong).
+
+**1. At the entrance the tide shows in the whales, and roughly in the right direction.** Their bearings swing with the tide, but the recorders have no compass. So nobody could tell whether whales go with the stream or against it. If they go with it, the whales and a model of the tide say where north must be. We published these three norths. Then @lemonleks, who had not opened them, sent the norths that passing ships give. They are **15, 49 and 21 degrees apart**, all to the same side. The mean cosine is +0.85, and three norths at random reach our limit of +0.80 in one case of forty. So whales do not go against the tide, but model and whales do not agree closely.
 
 **2. Inside the Gulf the water of the model fell short, but not by a safe margin.** Two whales heard at the same time have a likeness of +0.30, where 0 is none. We took whales of different days, which are not alike, and let the same water carry both. They were as much alike as real pairs in **at most 1.4% of tries**, even with currents 1.5 times as strong as in the model. The limit was 5%, so the planned test held. It took whales that swim 1 m/s. [A second program](#checked-by-a-second-program) by Codex, which also counts the error of the real likeness, gives 3.4% at the main place and 7.3% without four days of it. **With the speeds that whales were measured to have elsewhere it gives 9.0% and 16.4%,** so the margin is gone. Then we [measured distance and speed inside the Gulf](#with-distances-measured-inside) for 572 whales and planned the test anew. **By that rule, too, water alone stays possible:** 0.9 to 3.1% of tries, but up to 8.9% without the same four days, and more if the whales are nearer than our simple formula says, which is likely.
 
@@ -10,26 +12,33 @@ Sperm whales that are heard together tend to swim the same way, also [inside the
 
 T-3410 · owner @abarsegov, with a Claude Code agent ([#3410](https://github.com/DenisSergeevitch/whales2human/pull/3410)). Norths from ships by @lemonleks. Plans: [entrance](../experiments/gulf-water/plan-north.md) public as `651977f565b` at 11:36 UTC on 26 December 2026, [inside](../experiments/gulf-water/plan.md) as `c8be1ff30e4` at 11:52. Each scored once. All whales had been looked at before, and the currents only in a trial on three days.
 
-![Left: for three recorders the bearing of north foretold from whales, with 95% intervals, and the one that ships gave later. Every one lies inside its interval. Right: the likeness that water alone would give two whales, against the speed at which whales swim. At the entrance the curve meets the real whales near 1 m/s. Inside, the curve for the mean water stays below them at every speed.](../experiments/gulf-water/gulf-water.png)
+![Left: for three recorders the bearing of north foretold from whales, with 95% intervals, and the one that ships gave. For 2022 and 2024 it lies inside the interval, for 2023 it lies 21 degrees outside. Right: the likeness that water alone would give two whales, against the speed at which whales swim. At the entrance the curve meets the real whales near 1 m/s. Inside, the curve for the mean water stays below them at every speed.](../experiments/gulf-water/gulf-water.png)
 
 ## The same question, asked twice
 
-@lemonleks had the same question at the same time. Their plan in [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356) is public since 11:04 UTC, half an hour before ours, and was scored first. Their norths for 2023 and 2024 stood in their public branch from 11:20 UTC, 16 minutes before our plan, and that for 2022 from 11:37. We had not seen that branch, and only our word stands for this. They asked us to score before we open their pull request, and we did. They used other tracks of the whales and another rule, and found the same: with the tide, 8 degrees off on average at the two recorders of their test. The ships are the same in both, so for north this is one measurement and not two. For the whales it is two programs on the same recordings.
+@lemonleks had the same question at the same time. Their plan in [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356) is public since 11:04 UTC, half an hour before ours, and was scored first. Their norths for 2023 and 2024 stood in their public branch from 11:20 UTC, 16 minutes before our plan, and that for 2022 from 11:37. We had not seen that branch, and only our word stands for this. They asked us to score before we open their pull request, and we did. They used other tracks of the whales and another rule, and found the same: with the tide. **They used our table of the tide, so our mistake with the axes is in their numbers too.** We [told them](https://github.com/DenisSergeevitch/whales2human/pull/3356) as soon as we saw it. The ships are the same in both, so for north this is one measurement and not two. For the whales it is two programs on the same recordings.
 
 ## 1. At the entrance
 
 | Recorder | Whales | North foretold, if the tide carries them | 95% | North by ships | Apart |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2022, AMAR511 | 2,203 | 249° | ± 36 | 232° | 17° |
-| 2023, AMAR700 | 2,123 | 310° | ± 28 | 327° | 17° |
-| 2024, AMAR370 | 1,436 | 243° | ± 50 | 233° | 11° |
+| 2022, AMAR511 | 2,203 | 217° | ± 36 | 232° | 15° |
+| 2023, AMAR700 | 2,123 | 278° | ± 28 | 327° | **49°** |
+| 2024, AMAR370 | 1,436 | 211° | ± 50 | 233° | 21° |
 
-*Bearing of the recorder at which true north lies. Apart was worked out before rounding.*
+*Bearing of the recorder at which true north lies. Apart was worked out before rounding. True axes, [output](../experiments/gulf-water/north-score.txt).*
 
-- **The recorders are mirrored,** as the ships show: their bearings grow anticlockwise. The whales had not told us so, they leaned a little to the other sense. For this case the plan names its own three numbers, those of the table.
-- **A second model of the tide** gives +0.92 in the middle water and +0.96 near the floor, no vote ([output](../experiments/gulf-water/north-score.txt)).
-- **With tracks from [the makers' frame](#with-distances-measured-inside)** of hydrophones, made later, the three are 17, 23 and 9 degrees apart, mean cosine +0.95.
+- **The recorders are mirrored,** as the ships show: their bearings grow anticlockwise. The whales had not told us so, they leaned a little to the other sense. For this case the plan names its own three numbers, 32 degrees further on than those of the table.
+- **The verdict hangs on which tide one takes,** and only the first vote was planned. The model of the plan, read 5 km from the recorders, gives +0.85. The same model read at the recorder itself gives +0.76, **below the limit**. Another model gives +0.92 in the middle water and +0.96 near the floor. All four lie far from "against", which would be below zero.
+- **All three norths are off to the same side,** by 28 degrees on average. Either the tide there runs a little more to the north than in the model of the plan, as the other model has it near the floor, or whales do not go quite along with it.
+- **With tracks from [the makers' frame](#with-distances-measured-inside)** of hydrophones, made later, the three are 15, 55 and 23 degrees apart, mean cosine +0.82 ([output](../experiments/gulf-water/built-north.txt)).
 - **With the tide need not mean carried.** Whales that swim along with the stream look the same. So would a tide that decides which whales are heard.
+
+### What we had got wrong
+
+The station file of the model gives currents along its grid, and beside them the angle by which the grid is turned, 32.0 degrees at this station. Our program of the [earlier work](gulf-course.md#what-a-tide-looks-like) never read that angle. There it did no harm, because each recorder had an unknown turn of its own. Here it did. We found it a few hours after the score, when the tide of our second table, which was turned as it should be, differed from the first by a turn of 35 degrees and nothing else ([check](../experiments/gulf-water/axes.txt)). Ships and rule were known by then, but the angle leaves nothing to choose.
+
+The forecast that was public before the ships, with the wrong axes, had said 249, 310 and 243 degrees, and scored +0.97 ([forecast](../experiments/gulf-water/north-predict-as-published.txt), [score](../experiments/gulf-water/north-score-as-scored.txt)). **So its fine agreement was luck.** Test 2 and all that follows use the second table.
 
 ## 2. Inside the Gulf
 

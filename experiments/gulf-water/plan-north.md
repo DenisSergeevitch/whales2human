@@ -8,7 +8,7 @@ Written 26 December 2026, 11:36 UTC. Owner @abarsegov, with a Claude Code agent.
 
 ## The prediction
 
-Fit as in [carried.py](../tide/carried.py), the model on time, all five tides ([program](north.py), [output](north-predict.txt)). Bearings are those of [T-2986](../../tools/whale-minutes.md) by @lemonleks. North is the bearing at which true north lies.
+Fit as in [carried.py](../tide/carried.py), the model on time, all five tides ([program](north.py), [output](north-predict-as-published.txt)). Bearings are those of [T-2986](../../tools/whale-minutes.md) by @lemonleks. North is the bearing at which true north lies.
 
 | Recorder | Whales | **North if the tide carries them** | 95% of draws of weeks | North if they go against it |
 | --- | ---: | ---: | ---: | ---: |
@@ -36,3 +36,7 @@ Ships give north and the sense for each recorder. For each we take the cosine of
 **Already seen:** all whales, both models, and the hour of the swing. Not seen by anybody, as far as we know: a ship at these three recorders.
 
 **What it cannot show.** Carried in *direction* is not carried in full. How strong the swing is, against the current, stays a rough estimate because distances are unknown. And it says nothing about slower currents, nor about other places.
+
+## Correction, 26 December 2026, after the score
+
+The tide behind these three norths had the axes of the model's grid, 32 degrees off true east and north. That was our mistake. With true axes the plan's program says -143, -82 and -149 for mirrored recorders, in place of -111, -50 and -117 ([forecast again](north-predict.txt), [as published](north-predict-as-published.txt), [axes](axes.txt)). Rule and limit stay.

@@ -86,7 +86,7 @@ At the entrance the likeness of two whales of one recording is small, +0.09 (0.0
 - **A recorder that rocks** in a current could turn all bearings a little in the pattern of a common course. We did not test this. For a whale 1 km away, even one at the surface, the recorder would have to lean by about 0.9 degrees more every minute to give the middle drift of 0.2 degrees a minute, and more for whales farther off.
 - One planned test held, the other could not decide. All of it comes from 43 days.
 - Later whales that may be the same whale cannot tell us how long the common course lasts.
-- North of the recorders was unknown here. So the swing with the tide did not show whether whales go with the current or against it. Ships have since told: [with it](gulf-water.md#1-at-the-entrance).
+- North of the recorders was unknown here. So the swing with the tide did not show whether whales go with the current or against it. Ships have since told: [rather with it](gulf-water.md#1-at-the-entrance). Our table of the first model has the axes of its grid, [32 degrees off true east and north](gulf-water.md#what-we-had-got-wrong). Nothing on this page depends on that.
 - The currents come from models of 2025, 5 km from the recorder in the first. The tide keeps its phase over years, but its form near the sea floor depends on the model.
 
 **Next.** A place inside the Gulf with a measured current, or recorders that also give the distance.

@@ -1,8 +1,8 @@
 GoMOFS, 100 to 200 m
-    2022: whales carried by the tide say -111, ships +232, apart -17
-    2023: whales carried by the tide say -50, ships +327, apart +17
-    2024: whales carried by the tide say -117, ships +233, apart -11
-    MEAN COSINE +0.97, limit 0.797: CARRIED BY THE TIDE
+    2022: whales carried by the tide say -143, ships +232, apart +15
+    2023: whales carried by the tide say -82, ships +327, apart +49
+    2024: whales carried by the tide say -149, ships +233, apart +21
+    MEAN COSINE +0.85, limit 0.797: CARRIED BY THE TIDE
 NECOFS, middle water, no vote
     2022: whales carried by the tide say -136, ships +232, apart +8
     2023: whales carried by the tide say -72, ships +327, apart +39
@@ -13,3 +13,8 @@ NECOFS, near the floor, no vote
     2023: whales carried by the tide say -50, ships +327, apart +17
     2024: whales carried by the tide say -110, ships +233, apart -17
     MEAN COSINE +0.96, limit 0.797: CARRIED BY THE TIDE
+GoMOFS, fields files, at the recorder itself, no vote
+    2022: whales carried by the tide say -152, ships +232, apart +24
+    2023: whales carried by the tide say -91, ships +327, apart +58
+    2024: whales carried by the tide say -160, ships +233, apart +33
+    MEAN COSINE +0.76, limit 0.797: NEITHER

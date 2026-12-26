@@ -20,7 +20,7 @@ for i, ((year, north, wide), (same, ship)) in enumerate(zip(said, ships)):
     m, w, s = int(north) % 360, int(wide), int(ship) % 360
     a.plot([m - w, m + w], [i, i], color=BLUE, lw=2, solid_capstyle="round", zorder=2)
     a.plot(m, i, "o", ms=9, color=BLUE, mec="white", mew=2, zorder=3, label="foretold from the whales, 95%" if i == 0 else None)
-    a.plot(s, i, "D", ms=8, color=ORANGE, mec="white", mew=1.5, zorder=4, label="heard from ships later" if i == 0 else None)
+    a.plot(s, i, "D", ms=8, color=ORANGE, mec="white", mew=1.5, zorder=4, label="heard from ships" if i == 0 else None)
 a.set(yticks=range(3), yticklabels=[x[0] for x in said], ylim=(2.6, -0.9), xlim=(0, 360), xticks=range(0, 361, 90), xlabel="bearing at which true north lies, degrees")
 a.set_title("At the entrance: whales told where north is", loc="left", fontsize=11, color=INK)
 a.legend(loc="upper left", frameon=False, fontsize=9)
