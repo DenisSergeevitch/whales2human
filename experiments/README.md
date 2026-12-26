@@ -65,6 +65,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3220 · Which tag first records reduced stroking after a feeding buzz?](../theories/failed/paired-buzz-first-stroke-drop.md#replay-and-evidence-limits) · [Frozen plan](recheck-paired-buzz-first-stroke-drop/plan.md). Replay 184 forecasts on two spent Norway pairs and the four-pair false-zero sensitivities from three pinned inputs.
 
+[T-3465 · How many same-caller checks settle a turn score?](caller-checks/README.md) · [Result](../theories/current/caller-checks.md). With two extra edits above the cheapest repair, 188 fixed questions fall to exactly 122 adaptive ones. One possible wrong answer raises the fixed cost to 549.
+
 [T-3221 · AMI next speaker](recheck-ami-address-switch-recency-floor-choice/README.md#coverage-and-replay) · [Plan](recheck-ami-address-switch-recency-floor-choice/plan.md). Two readers recover 42 addressed and seven recent first starters across 73 scored disagreements.
 
 [T-3226 · Paired coda endings and recipient braking](../theories/failed/paired-coda-role-braking.md#replay-and-verification) · [Frozen plan](recheck-paired-coda-role-braking/plan.md). Both replays rebuild 123 eligible calls and 14 local matches on three spent dates. Expect +0.078659 m between roles after the call versus +0.229146 m beforehand.

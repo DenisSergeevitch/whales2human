@@ -1,0 +1,12 @@
+pair sw119a sw119b 94 94 1
+pair sw078a sw078b 5 3 0
+pair sw078a sw078c 21 19 1
+pair sw078b sw078c 5 5 0
+pair sw090a sw090b 256 254 1
+pair sw091a sw091b 70 70 1
+pair sw133a sw133b 10 10 1
+extra direct all direct3 all3
+0 26 26 77 72
+1 35 35 105 105
+2 188 188 558 549
+3 188 188 558 549
