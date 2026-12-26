@@ -69,7 +69,7 @@ def shared(x, y):
     return counts.max(initial=0) >= max(4, min(len(x), len(y))/5)
 
 
-def sample(data, root, shift=0):
+def sample(data, root, shift=0, sensor_index=None):
     groups = defaultdict(list)
     for day, offset in OFF.items():
         tags = sorted(k for k in S06 if k.startswith(day))
@@ -84,6 +84,12 @@ def sample(data, root, shift=0):
             local = t*S-off
             h = [history(c, u) for c, u in zip(tracks, local)]
             ix = local//(S//10)+300
+            if sensor_index is not None:
+                ix = [sensor_index(tag, u // (S//100) + 3000)
+                      for tag, u in zip(tags, local)]
+                if None in ix:
+                    counts["clock"] += 2
+                    continue
             for a, b in ((0, 1), (1, 0)):
                 if any(v is None for v in h) or h[b][1] > 1.5:
                     counts["history"] += 1
