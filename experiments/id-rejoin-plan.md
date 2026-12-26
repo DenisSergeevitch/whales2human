@@ -1,0 +1,11 @@
+# Can four receivers reconnect a moving source across a two-second gap?
+
+26 December 2026 · @alitsvin with Codex · exploratory engineering test. [#3109](https://github.com/DenisSergeevitch/whales2human/pull/3109) by @mussolene simulates known direct arrivals. [#3110](https://github.com/DenisSergeevitch/whales2human/pull/3110) scores detection of complete sets. We have read its totals. We ask about switches between two already separated fragments. We use only generated direct times, without recordings, reflections or detection. This cannot identify an animal, test a recipient or estimate a field error rate.
+
+Follow the [pinned timing rules](https://github.com/mussolene/whales2human/blob/a9855bc26612a5e3b4903d0c90c15217a0a4f6bc/experiments/multi-scene/scene.py) for all 31 indices in runs 0–3. Only the final five-source scene per index counts. Use receiver zero times in seconds without padding. Supply correctly grouped fragments before 4 s and from 6 s, each with at least four events. No identity keys or generator order in ranking. Compare the three arrival differences relative to receiver zero at the last early event with their linear extrapolation from all early events (ordinary least squares with intercept), evaluated at each candidate's first late event. Minimize Euclidean error against its three differences. Refuse exact ties. Expect fewer wrong joins without fewer correct ones pooled and on run 3. Report by scene and run. Reused generator families do not supply independent dates.
+
+## Timing precision challenge
+
+Keep the clean fragment membership. Round every individual receiver arrival to its nearest grid tick (ties to even), then recompute all features. Use exact, 1/288000 s, 0.1 ms, 0.5 ms and 1 ms. No randomness. Count correct, wrong, refused and changes from clean for both independent rules, by run and overall. Predeclare failure of robustness if on the 1 ms grid linear prediction no longer beats the last event in correct count or increases errors relative to it, either pooled or on run 3. Report all settings regardless. Grid rounding is an imposed precision limit, not a model of measured detector errors.
+
+Separate plans cover joint assignment and a missing source. Next require independent physical source tracks and timing uncertainty on new receiver geometries.
