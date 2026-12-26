@@ -188,6 +188,15 @@ T-435, T-1055, T-1111; S04 tags are those of #3283. The observation that
 separates momentum from a wandering level is the sign of `e` and whether it
 adds held-out likelihood on S04.
 
+## Dated notes before scoring
+
+- 2026-12-26, settled while coding, before any score was printed: the S19A
+  table has only `ICI1 … ICI40`; rows with more than 41 clicks cannot give a
+  duration and are unusable (neither target nor history). As for every
+  unusable row (the plan's "wearer sequence" holds usable codas only), such a
+  row is removed from the sequence and so does not separate its neighbours.
+  The count of such rows is printed.
+
 ## Commands (to be added with the scorer)
 
 `python3 -I experiments/tempo-momentum/score.py D --out experiments/tempo-momentum/results.txt`
