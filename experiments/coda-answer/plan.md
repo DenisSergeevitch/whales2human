@@ -25,28 +25,28 @@ One whale makes a coda, a short pattern of clicks. Another whale, in another dir
 
 ## Data
 
-**Clicks** are the public tables of [T-2986](../../SOURCES.md) by @lemonleks, made from the sound of [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) with the detector of @abarsegov. They give the time, direction and loudness of each click. 10 of the 106 recordings asked are not in them, above all those of the evening of 16 April 2019. Their clicks come from [a second table](https://github.com/lemonleks/whales2human/releases/tag/coda-clicks) by @lemonleks. In the 195 recordings that stand in both, all 765,877 clicks of the second table have the same time, direction and loudness in the first. No sound is needed. [inputs.csv](inputs.csv) names every file with its SHA-256.
+**Clicks** are the public tables of [T-2986](../../SOURCES.md) by @lemonleks, made from the sound of [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) with the detector of @abarsegov. They give the time, direction and loudness of each click. 10 of the 95 recordings asked are not in them, above all those of the evening of 16 April 2019. Their clicks come from [a second table](https://github.com/lemonleks/whales2human/releases/tag/coda-clicks) by @lemonleks. In the 195 recordings that stand in both, all 765,877 clicks of the second table have the same time, direction and loudness in the first. No sound is needed. [inputs.csv](inputs.csv) names every file with its SHA-256.
 
 **Rows like a coda** are in [rows.csv](rows.csv): 5 to 14 clicks from one direction, found by the rule of our [#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090) or by that of [T-1524](../../theories/current/adeon-codas.md) by @yesetsissenov. Neither rule looks at clicks from other directions, except that #3090 allows at most 8 of them within 3 s that are like those of the row and lie within 6 degrees of it.
 
 | Recorder | Time | Rows asked | How the caller is known |
 | --- | --- | ---: | --- |
-| `BLE2017-501` | Nov 2017 to June 2018 | 14 | by the place only |
-| `BLE2018-508` | June to Oct 2018 | 73 | by the place only |
-| `BLE2018-384` | Nov 2018 to Oct 2019 | 142 | pulses |
+| `BLE2018-508` | June to Oct 2018 | 72 | by the place and the hour |
+| `BLE2018-384` | Nov 2018 to Oct 2019 | 140 | pulses |
 | `BLE2019-705` | Oct 2019 to Dec 2020 | 51 | pulses |
 
-- **Pulses:** @lemonleks's [list](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/blake-codas.csv) has 490 rows. We ask about those that show the pulses of a sperm whale, or stand beside such a row from the same direction with the same spacing. Not asked are 247 rows without clear pulses, 16 with no sperm whale followed within two hours, and 34 that `BLE2018-384` heard while `BLE2019-705` lay 90 m beside it.
-- **By the place only:** the first two recorders took 8,000 samples a second. That is too few to see pulses. The rule of #3090 finds 87 rows there forwards and 4 when it runs backwards in time. At the same place in later years 62% of such rows show pulses. So we reckon that 62 of 100 of these callers are sperm whales.
+- **Pulses:** @lemonleks's [list](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/blake-codas.csv) has 490 rows. We ask about those that show the pulses of a sperm whale, or stand beside such a row from the same direction with the same spacing. Not asked are 247 rows without clear pulses, 16 with no sperm whale followed within two hours, 34 that `BLE2018-384` heard while `BLE2019-705` lay 90 m beside it, and 2 of 16 May 2019, which T-2986 counts among the [days of other animals](../../tools/whale-minutes.md#are-they-all-sperm-whales).
+- **By the place and the hour:** the first two recorders took 8,000 samples a second. That is too few to see pulses. The rule of #3090 finds 87 rows there forwards and 4 when it runs backwards in time. We ask about a row only if JASCO's [hourly list](../../SOURCES.md#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata) marks sperm whales near it, by program or by hand: a marked line begins less than two hours before its first click or less than one hour after. This mark tells much. At the two later recorders 122 of 157 rows of the same rule with a mark show pulses, and 4 of 29 without. So we reckon that 70 of 100 of these callers are sperm whales.
+- **`BLE2017-501` drops out.** For its months the list has no program that finds sperm whales, and none of its 14 rows has a mark. Four of them lie in hours with pilot whales. One row of `BLE2018-508` has no mark either.
 
-**What has been seen before.** As far as we know, nobody has looked at listeners at the true moments of 190 of the 280 rows. The other 90 were looked at together with rows that are not asked here:
+**What has been seen before.** As far as we know, nobody has looked at listeners at the true moments of 173 of the 263 rows. The other 90 were looked at together with rows that are not asked here:
 
 - **#3090,** 76 of our rows among its 148: silences of 4 to 12 s +1.0 point (−10.8 to +12.7), pace −0.7% (−3.8 to +2.5), course −0.008 (−0.306 to +0.289).
 - **T-3099,** 22 of our rows among its 168 at this place: silences of 4 to 12 s 9 in 70 pairs, +1.3 points.
 
 No rule below was chosen for what these looks showed. For these rows the test is a repeat all the same, and column `seen` marks them.
 
-**A question to @yesetsissenov.** 51 of our rows, among them all 32 of 16 April 2019, lie in recordings that [T-1545](../adeon-coupling.md) keeps closed for click timing between whales. That test looks for a shift of about 2 ms between the clicks of two whales. Ours looks at silences of seconds, medians over 15 s, loudness and course, so it can tell nothing about that shift. Do you agree that we use them? If you object before the score, these rows leave the list and the gate is run again.
+**A question to @yesetsissenov.** 49 of our rows, among them all 32 of 16 April 2019, lie in recordings that [T-1545](../adeon-coupling.md) keeps closed for click timing between whales. That test looks for a shift of about 2 ms between the clicks of two whales. Ours looks at silences of seconds, medians over 15 s, loudness and course, so it can tell nothing about that shift. Do you agree that we use them? If you object before the score, these rows leave the list and the gate is run again.
 
 ## Rules
 
@@ -71,14 +71,14 @@ A moment is a row with its first click at *a*, its last click at *z* and the dir
 | --- | --- |
 | corrected *p* ≤ .05, and before the coda *p* ≤ .05 with the same sign and at least half the size | already under way before the coda |
 | corrected *p* ≤ .05, but without the largest encounter less than half is left | a change in the largest encounter only |
-| corrected *p* ≤ .05, but after callers with pulses less than half is left | a change only after callers known by the place |
+| corrected *p* ≤ .05, but after callers with pulses less than half is left | a change only after callers known by the place and the hour |
 | corrected *p* ≤ .05 | **a change.** If the interval includes 0: in these encounters, and it need not hold in others |
 | *p* > .05 before correction, and the interval lies within the limit | no change larger than the limit |
 | anything else | cannot tell |
 
 **Limits:** 10 more or fewer silences in 100 listeners. 6% of pace. 0.7 dB, about what 20 of 100 listeners make who change by 6 dB. For the course a quarter of the whales turning straight to the caller.
 
-**No vote:** silences of 4 to 12 s alone. Each question after callers known by the place alone, after first rows of a bout, and at moments never looked at before. Listeners from whose own direction, within 10 degrees, another row like a coda begins in the 30 s after *a*: all, and those that fell silent (a wish of @lemonleks). Each encounter.
+**No vote:** silences of 4 to 12 s alone. Each question after callers known by the place and the hour alone, after first rows of a bout, and at moments never looked at before. Listeners from whose own direction, within 10 degrees, another row like a coda begins in the 30 s after *a*: all, and those that fell silent (a wish of @lemonleks). Each encounter.
 
 ## What could this study detect?
 
@@ -86,40 +86,40 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 
 | Question | Cases | Encounters | Largest encounter | After callers with pulses | Usual value |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **silent** | 228 pairs of a coda and a listener | 20 | 21% | 165 | 16 of 100 fall silent |
-| **pace** | 50 bouts | 14 | 28% | 32 | −0.7% |
-| **head** | 209 pairs | 19 | 22% | 151 | 2.4 dB |
-| **course** | 98 whales in a recording | 16 | 23% | 71 | +0.017 |
+| **silent** | 222 pairs of a coda and a listener | 16 | 22% | 165 | 17 of 100 fall silent |
+| **pace** | 47 bouts | 13 | 28% | 32 | −0.7% |
+| **head** | 203 pairs | 15 | 22% | 151 | 2.4 dB |
+| **course** | 95 whales in a recording | 15 | 22% | 71 | +0.021 |
 
 **The smallest change that would interest us is one listener in ten.** We planted answers and ran the whole score 200 times for each line:
 
 - A planted silence begins within 3 s after *a* and lasts 4 to 30 s.
 - A planted turn of the head makes half of the listeners louder and half fainter for 30 s. Clicks that sink below the faintest one in the table are lost.
 - A planted turn of the course goes straight to the caller at the whale's own speed.
-- **After callers known by the place only, an answer is planted in 62 of 100 cases.** *p* is counted four times, the strictest case of the correction.
+- **After callers known by the place and the hour, an answer is planted in 70 of 100 cases.** *p* is counted four times, the strictest case of the correction.
 
 | Planted | A change is read | and its interval leaves out 0 | No change larger than the limit | A change, callers with pulses alone |
 | --- | ---: | ---: | ---: | ---: |
-| nothing, **silent** | 1% | 0% | 88% | 2% |
-| 5 of 100 listeners fall silent | 21% | 17% | 48% | 17% |
-| **10 of 100 fall silent** | 71% | 60% | 6% | 62% |
-| 15 of 100 | 97% | 92% | 0% | 95% |
-| nothing, **pace** | 2% | 2% | 79% | 2% |
-| all click 4% slower | 32% | 29% | 28% | 22% |
-| **6% slower** | 66% | 61% | 4% | 52% |
-| 8% slower | 92% | 87% | 0% | 86% |
-| nothing, **head** | 1% | 0% | 91% | 1% |
-| 10 of 100 change by 6 dB | 29% | 23% | 44% | 34% |
-| **10 of 100 by 10 dB** | 76% | 60% | 7% | 74% |
-| 20 of 100 by 6 dB | 86% | 75% | 2% | 84% |
-| nothing, **course** | 0% | 0% | 86% | 2% |
-| 10 of 100 whales turn straight to the caller | 19% | 16% | 47% | 14% |
-| 20 of 100 | 66% | 60% | 10% | 59% |
-| **25 of 100** | 82% | 75% | 0% | 81% |
+| nothing, **silent** | 2% | 2% | 86% | 2% |
+| 5 of 100 listeners fall silent | 20% | 16% | 44% | 16% |
+| **10 of 100 fall silent** | 70% | 57% | 8% | 62% |
+| 15 of 100 | 99% | 91% | 0% | 96% |
+| nothing, **pace** | 2% | 1% | 77% | 2% |
+| all click 4% slower | 48% | 40% | 17% | 34% |
+| **6% slower** | 86% | 74% | 3% | 70% |
+| 8% slower | 98% | 95% | 0% | 90% |
+| nothing, **head** | 0% | 0% | 88% | 1% |
+| 10 of 100 change by 6 dB | 38% | 26% | 36% | 36% |
+| **10 of 100 by 10 dB** | 86% | 64% | 6% | 83% |
+| 20 of 100 by 6 dB | 88% | 76% | 2% | 89% |
+| nothing, **course** | 0% | 0% | 88% | 2% |
+| 10 of 100 whales turn straight to the caller | 15% | 12% | 53% | 12% |
+| 20 of 100 | 60% | 55% | 8% | 50% |
+| **25 of 100** | 82% | 74% | 0% | 69% |
 
 - **If nothing happens,** one of the four corrected *p* is .05 or less at 4.6% of 999 moves.
 - **So an answer of one listener in ten is found in about seven of ten tries,** one in seven almost always, one in twenty mostly not. That is under the usual 80%. We go on all the same: @lemonleks has searched all recordings of the two later recorders with hunting sperm whales near, and a result inside the limits is an answer too.
-- **Why the callers known by the place count at all:** they bring more encounters, and the test finds a little more with them than without. A change must be there without them too.
+- **Why the callers known by the place and the hour count at all:** they bring more encounters, and the test finds a little more with them than without. A change must be there without them too.
 
 ## What no result can settle
 
@@ -132,14 +132,23 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 
 ## Order of work
 
-1. Plan, rows, program and gate are public in this pull request. [rehearsal.txt](rehearsal.txt) is the whole score with one move in place of the true moments. [Every listener](rehearsal-listeners.csv) and [every course](rehearsal-courses.csv) of that move are there too, so that a second program written from this text can be checked against them. Our own checks, at moved moments: the program of T-3099 finds the same listeners and silences in all of 1,536 rows. The pace is the same in all but 3 of 286, where two clicks lie exactly 3.0 degrees apart. The program of #3112 gives the same 1,433 scores of courses.
+1. Plan, rows, program and gate are public in this pull request. [rehearsal.txt](rehearsal.txt) is the whole score with one move in place of the true moments. [Every listener](rehearsal-listeners.csv) and [every course](rehearsal-courses.csv) of that move are there too, so that a second program written from this text can be checked against them. By chance this move looks like a change of pace (corrected *p* .016). It is a false alarm, and shows what one looks like.
+   - Our own checks, at moved moments: the program of T-3099 finds the same silences in all of 1,434 rows. The listeners differ in one row and the pace in another, where two clicks lie exactly 3.0 degrees apart. The program of #3112 gives the same 1,446 scores of courses.
+   - The whole score was run on made-up recordings as well. It finds planted silences, and nothing where nothing is planted.
 2. Everybody can object **until 27 December 2026, 00:00 UTC**. Changes before that are dated here.
 3. @lemonleks's team runs `answer.py score` once and publishes the output, whatever it says. Before that time the program refuses. It also writes every listener and every course, as in the rehearsal.
 4. The list is closed. Rows found later are kept for a repeat.
 
 ```sh
 python3 -m pip install numpy scipy duckdb
-python3 -I experiments/coda-answer/answer.py fetch ~/coda-answer      # 239 MB, from two releases of @lemonleks
+python3 -I experiments/coda-answer/answer.py fetch ~/coda-answer      # 222 MB, from two releases of @lemonleks
 python3 -I experiments/coda-answer/answer.py gate ~/coda-answer       # a minute, six processes
 python3 -I experiments/coda-answer/answer.py rehearse ~/coda-answer   # half a minute
 ```
+
+## Changes since the plan is public
+
+Both on 26 December 2026, 05:28 UTC, less than half an hour after the [first version](https://github.com/sergey-nechaev/whales2human/blob/2fcc9db3819ef054e4b171845a4638904ddfa883/experiments/coda-answer/plan.md). We found them ourselves. No true moment had been looked at.
+
+- **17 of 280 rows left the list.** Rows whose caller is known by the place now need a mark for sperm whales near them. Before, all 87 were asked and we reckoned with 62 of 100. Two rows on a day of other animals are out as well. The test did not become weaker.
+- **A fault in the program.** It would have stopped with an error at the reading "a change". No rule changed.

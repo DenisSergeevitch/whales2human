@@ -58457,7 +58457,7 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 [Page](../theories/current/coda-answer.md) · [plan](coda-answer/plan.md) · [rows](coda-answer/rows.csv) · [program](coda-answer/answer.py) · [inputs with SHA-256](coda-answer/inputs.csv) · [what it can find](coda-answer/gate.txt) · [rehearsal](coda-answer/rehearsal.txt)
 
-**Not scored yet.** Please do not run `score`: @lemonleks's team does that once, not before 27 December 2026, 00:00 UTC. The steps below look at nothing within 20 s of a true moment. Python 3.9 or later with numpy, scipy and duckdb. 239 MB of click tables are fetched into your folder.
+**Not scored yet.** Please do not run `score`: @lemonleks's team does that once, not before 27 December 2026, 00:00 UTC. The steps below look at nothing within 20 s of a true moment. Python 3.9 or later with numpy, scipy and duckdb. 222 MB of click tables are fetched into your folder.
 
 ```sh
 E=experiments/coda-answer; D=your-folder
@@ -58466,4 +58466,4 @@ python3 -I $E/answer.py gate $D          # a minute, six processes, gate.txt
 python3 -I $E/answer.py rehearse $D      # half a minute, rehearsal.txt and two lists of listeners and courses
 ```
 
-Expect `Moved moments only. 106 recordings, 280 rows, 26 encounters`. No manual step. `answer.py list` makes the rows again from the three lists and the second click table named in [inputs.csv](coda-answer/inputs.csv).
+Expect `Moved moments only. 95 recordings, 263 rows, 19 encounters`. No manual step. `answer.py list` makes the rows again from the three lists, the second click table and the hourly list named in [inputs.csv](coda-answer/inputs.csv).

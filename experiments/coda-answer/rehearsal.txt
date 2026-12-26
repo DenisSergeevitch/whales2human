@@ -1,66 +1,59 @@
-REHEARSAL: one of the moves in place of the true moments
+REHEARSAL: one of the moves in place of the true moments. Nothing here is about codas, and a change below is a false alarm
 
-silent (falls silent): 217 cases, 18 encounters: -0.0226 (95% -0.0737 to +0.0285) beside the usual +0.1654, p 0.359, corrected 1.000
+silent (falls silent): 225 cases, 14 encounters: -0.0147 (95% -0.0666 to +0.0373) beside the usual +0.1658, p 0.529, corrected 1.000
   READING: no change larger than the limit of 0.100
-  before the coda: 221 cases, 17 encounters: -0.0023 (95% -0.0577 to +0.0531) beside the usual +0.1652, p 0.949
-  without the largest encounter: 173 cases, 17 encounters: -0.0133 (95% -0.0724 to +0.0459) beside the usual +0.1693, p 0.627
-  after callers with pulses: 156 cases, 10 encounters: -0.0138 (95% -0.0793 to +0.0516) beside the usual +0.1677, p 0.628
-pace (changes its pace): 49 cases, 14 encounters: -0.0014 (95% -0.0401 to +0.0373) beside the usual -0.0072, p 0.937, corrected 1.000
-  READING: no change larger than the limit of 0.060
-  before the coda: 49 cases, 13 encounters: +0.0053 (95% -0.0344 to +0.0450) beside the usual -0.0146, p 0.748
-  without the largest encounter: 37 cases, 13 encounters: +0.0064 (95% -0.0400 to +0.0528) beside the usual -0.0085, p 0.721
-  after callers with pulses: 33 cases, 10 encounters: +0.0131 (95% -0.0381 to +0.0644) beside the usual -0.0090, p 0.486
-head (turns its head): 207 cases, 18 encounters: -0.0083 (95% -0.3469 to +0.3302) beside the usual +2.4289, p 0.952, corrected 1.000
+  before the coda: 208 cases, 14 encounters: -0.0044 (95% -0.0633 to +0.0545) beside the usual +0.1679, p 0.873
+  without the largest encounter: 173 cases, 13 encounters: -0.0164 (95% -0.0879 to +0.0551) beside the usual +0.1609, p 0.516
+  after callers with pulses: 174 cases, 12 encounters: +0.0104 (95% -0.0524 to +0.0731) beside the usual +0.1678, p 0.708
+pace (changes its pace): 52 cases, 11 encounters: +0.0428 (95% +0.0086 to +0.0770) beside the usual -0.0057, p 0.004, corrected 0.016
+  READING: A CHANGE: clicks more slowly
+  before the coda: 51 cases, 12 encounters: -0.0212 (95% -0.0565 to +0.0141) beside the usual -0.0148, p 0.191
+  without the largest encounter: 39 cases, 10 encounters: +0.0460 (95% +0.0032 to +0.0888) beside the usual -0.0066, p 0.020
+  after callers with pulses: 35 cases, 9 encounters: +0.0586 (95% +0.0139 to +0.1033) beside the usual -0.0078, p 0.002
+head (turns its head): 215 cases, 14 encounters: +0.0466 (95% -0.3253 to +0.4184) beside the usual +2.4065, p 0.784, corrected 1.000
   READING: no change larger than the limit of 0.700
-  before the coda: 205 cases, 16 encounters: -0.0181 (95% -0.3698 to +0.3336) beside the usual +2.4440, p 0.916
-  without the largest encounter: 164 cases, 17 encounters: +0.0954 (95% -0.2762 to +0.4669) beside the usual +2.3702, p 0.583
-  after callers with pulses: 149 cases, 10 encounters: +0.0198 (95% -0.3925 to +0.4320) beside the usual +2.3782, p 0.914
-course (turns towards the caller): 97 cases, 14 encounters: +0.0689 (95% -0.0593 to +0.1970) beside the usual +0.0186, p 0.258, corrected 1.000
-  READING: no change larger than the limit of 0.233
-  before the coda: 96 cases, 15 encounters: -0.1445 (95% -0.2758 to -0.0133) beside the usual +0.0111, p 0.018
-  without the largest encounter: 69 cases, 13 encounters: +0.0642 (95% -0.0783 to +0.2068) beside the usual +0.0337, p 0.330
-  after callers with pulses: 67 cases, 11 encounters: +0.0760 (95% -0.0735 to +0.2255) beside the usual +0.0272, p 0.256
+  before the coda: 189 cases, 14 encounters: -0.1517 (95% -0.5377 to +0.2343) beside the usual +2.4289, p 0.412
+  without the largest encounter: 166 cases, 13 encounters: +0.1284 (95% -0.3139 to +0.5706) beside the usual +2.5252, p 0.510
+  after callers with pulses: 164 cases, 12 encounters: +0.1194 (95% -0.4001 to +0.6389) beside the usual +2.3361, p 0.475
+course (turns towards the caller): 108 cases, 13 encounters: -0.0684 (95% -0.1965 to +0.0598) beside the usual +0.0035, p 0.240, corrected 0.721
+  READING: no change larger than the limit of 0.232
+  before the coda: 81 cases, 12 encounters: -0.0328 (95% -0.1860 to +0.1203) beside the usual +0.0136, p 0.605
+  without the largest encounter: 85 cases, 12 encounters: -0.0274 (95% -0.1774 to +0.1225) beside the usual +0.0059, p 0.690
+  after callers with pulses: 83 cases, 11 encounters: -0.0227 (95% -0.1781 to +0.1326) beside the usual +0.0023, p 0.737
 
 No vote
-  a pause of T-2256, not longer than 12 s: 217 cases, 18 encounters: -0.0141 (95% -0.0598 to +0.0317) beside the usual +0.1247, p 0.529
-  the listener makes a row like a coda within 30 s: 217 cases, 18 encounters: -0.0001 (95% -0.0015 to +0.0013) beside the usual +0.0001, p 0.349
-  the same, of those that fall silent: 31 cases, 12 encounters: +0.0000 (95% +0.0000 to +0.0000) beside the usual +0.0000, p 1.000
-  callers by the place, silent: 61 cases, 8 encounters: -0.0450 (95% -0.1502 to +0.0602) beside the usual +0.1598, p 0.311
-  callers by the place, pace: 16 cases, 4 encounters: -0.0314 (95% -0.1125 to +0.0498) beside the usual -0.0036, p 0.225
-  callers by the place, head: 58 cases, 8 encounters: -0.0805 (95% -2.1136 to +1.9527) beside the usual +2.5589, p 0.820
-  callers by the place, course: 30 cases, 3 encounters: +0.0529 (95% -1.0839 to +1.1898) beside the usual -0.0008, p 0.668
-  first coda of a bout, silent: 110 cases, 18 encounters: -0.0343 (95% -0.1113 to +0.0427) beside the usual +0.1707, p 0.312
-  first coda of a bout, head: 104 cases, 18 encounters: +0.1897 (95% -0.5958 to +0.9752) beside the usual +2.4925, p 0.394
-  first coda of a bout, course: 82 cases, 14 encounters: +0.0829 (95% -0.0623 to +0.2280) beside the usual +0.0213, p 0.221
-  moments never looked at before, silent: 147 cases, 18 encounters: -0.0456 (95% -0.1071 to +0.0158) beside the usual +0.1749, p 0.117
-  moments never looked at before, pace: 35 cases, 13 encounters: -0.0237 (95% -0.0641 to +0.0167) beside the usual -0.0083, p 0.199
-  moments never looked at before, head: 140 cases, 18 encounters: -0.0529 (95% -0.4950 to +0.3892) beside the usual +2.4836, p 0.805
-  moments never looked at before, course: 76 cases, 14 encounters: +0.0659 (95% -0.0845 to +0.2163) beside the usual +0.0127, p 0.336
+  a pause of T-2256, not longer than 12 s: 225 cases, 14 encounters: -0.0149 (95% -0.0623 to +0.0326) beside the usual +0.1215, p 0.495
+  the listener makes a row like a coda within 30 s: 225 cases, 14 encounters: -0.0001 (95% -0.0018 to +0.0016) beside the usual +0.0001, p 0.566
+  the same, of those that fall silent: 34 cases, 10 encounters: +0.0000 (95% +0.0000 to +0.0000) beside the usual +0.0000, p 1.000
+  callers by the place, silent: 51 cases, 2 encounters: -0.1000 (95% -0.8675 to +0.6674) beside the usual +0.1589, p 0.049
+  callers by the place, pace: 17 cases, 2 encounters: +0.0104 (95% -0.6089 to +0.6296) beside the usual -0.0016, p 0.699
+  callers by the place, head: 51 cases, 2 encounters: -0.1878 (95% -8.4321 to +8.0566) beside the usual +2.6329, p 0.602
+  callers by the place, course: 25 cases, 2 encounters: -0.2198 (95% -1.7793 to +1.3397) beside the usual +0.0075, p 0.072
+  first coda of a bout, silent: 116 cases, 14 encounters: -0.0349 (95% -0.1205 to +0.0508) beside the usual +0.1728, p 0.330
+  first coda of a bout, head: 111 cases, 14 encounters: -0.0233 (95% -0.5599 to +0.5133) beside the usual +2.4751, p 0.912
+  first coda of a bout, course: 93 cases, 12 encounters: -0.1129 (95% -0.2638 to +0.0380) beside the usual -0.0023, p 0.093
+  moments never looked at before, silent: 146 cases, 13 encounters: -0.0208 (95% -0.1091 to +0.0676) beside the usual +0.1714, p 0.460
+  moments never looked at before, pace: 36 cases, 10 encounters: +0.0244 (95% -0.0169 to +0.0657) beside the usual -0.0058, p 0.185
+  moments never looked at before, head: 140 cases, 13 encounters: -0.1124 (95% -0.5686 to +0.3438) beside the usual +2.4559, p 0.576
+  moments never looked at before, course: 81 cases, 12 encounters: -0.0190 (95% -0.2115 to +0.1735) beside the usual -0.0020, p 0.778
 
 Encounter by encounter: cases and what is seen less the usual
-  20171202 silent 1 -0.093, pace 1 -0.128, head 1 -0.696, course 0
-  20171207 silent 2 +0.322, pace 0, head 1 -1.938, course 0
-  20171211 silent 0, pace 0, head 0, course 0
-  20180120 silent 0, pace 0, head 0, course 0
-  20180331 silent 1 -0.152, pace 0, head 1 +1.586, course 1 -0.248
-  20180604 silent 1 -0.213, pace 0, head 1 +0.321, course 0
-  20180625 silent 7 -0.039, pace 1 +0.043, head 7 +1.009, course 0
+  20180625 silent 0, pace 0, head 0, course 0
   20180701 silent 0, pace 0, head 0, course 0
-  20180710 silent 2 +0.289, pace 0, head 1 +7.376, course 0
-  20180910 silent 44 -0.059, pace 12 -0.025, head 43 -0.404, course 28 +0.080
-  20181006 silent 3 -0.212, pace 2 -0.056, head 3 -0.340, course 1 -0.413
-  20181125 silent 4 +0.085, pace 2 +0.066, head 4 +1.207, course 1 +0.447
-  20181129 silent 35 +0.047, pace 3 -0.072, head 32 +0.261, course 9 +0.198
-  20181218 silent 8 -0.165, pace 5 +0.104, head 8 -0.475, course 8 -0.085
-  20190416 silent 28 -0.095, pace 7 +0.039, head 27 +0.169, course 8 +0.101
-  20190516 silent 0, pace 0, head 0, course 0
-  20190826 silent 17 -0.045, pace 4 +0.019, head 17 -0.047, course 8 -0.032
-  20191003 silent 30 +0.022, pace 6 -0.014, head 29 -0.106, course 8 +0.054
+  20180710 silent 0, pace 0, head 0, course 0
+  20180910 silent 46 -0.088, pace 13 +0.033, head 46 -0.061, course 23 -0.220
+  20181006 silent 5 -0.209, pace 4 -0.064, head 5 -1.358, course 2 -0.222
+  20181125 silent 3 +0.186, pace 0, head 2 +0.904, course 1 +0.681
+  20181129 silent 52 -0.009, pace 6 +0.017, head 49 -0.231, course 19 -0.161
+  20181218 silent 7 -0.033, pace 3 +0.088, head 7 -1.363, course 6 -0.080
+  20190416 silent 31 +0.059, pace 6 +0.076, head 28 +0.059, course 11 -0.018
+  20190826 silent 15 -0.043, pace 6 +0.099, head 15 +1.758, course 10 -0.149
+  20191003 silent 27 -0.035, pace 4 +0.061, head 26 +0.388, course 6 +0.074
   20191016 silent 0, pace 0, head 0, course 0
   20191023 silent 0, pace 0, head 0, course 0
-  20191028 silent 1 -0.109, pace 1 -0.020, head 1 -0.625, course 2 -0.008
-  20191031 silent 16 -0.037, pace 3 -0.083, head 16 +0.054, course 12 +0.298
-  20200414 silent 8 +0.001, pace 1 +0.150, head 7 -0.888, course 3 -0.192
-  20200609 silent 9 +0.073, pace 1 -0.143, head 8 -0.140, course 7 +0.088
-  20200626 silent 0, pace 0, head 0, course 0
-  20200706 silent 0, pace 0, head 0, course 1 -1.041
+  20191028 silent 1 -0.117, pace 1 -0.099, head 1 -1.143, course 2 +0.598
+  20191031 silent 17 +0.074, pace 5 +0.029, head 16 -0.328, course 10 -0.110
+  20200414 silent 4 -0.006, pace 0, head 3 +1.094, course 4 -0.183
+  20200609 silent 14 +0.069, pace 3 +0.044, head 14 +0.487, course 13 +0.156
+  20200626 silent 2 -0.105, pace 1 +0.214, head 2 -1.141, course 1 +0.820
+  20200706 silent 1 -0.166, pace 0, head 1 -0.940, course 0

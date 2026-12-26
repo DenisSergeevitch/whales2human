@@ -2,8 +2,8 @@
 """When another whale makes a coda, does a hunting sperm whale fall silent, change its pace, turn its head or turn towards the caller?
 Every rule is in plan.md.
 
-  answer.py list BLAKE-CODAS.csv CODAS.csv CALLERS.csv.gz BLAKE-CODAS-CLICKS.parquet
-                                             make rows.csv from the lists of T-3099 and T-3090
+  answer.py list BLAKE-CODAS.csv CODAS.csv CALLERS.csv.gz BLAKE-CODAS-CLICKS.parquet HourlyPresenceSpreadsheets.zip
+                                             make rows.csv from the lists of T-3099 and T-3090 and the hours in which JASCO marked sperm whales
   answer.py fetch FOLDER                     the click tables of @lemonleks, checked against inputs.csv; keeps the recordings with a coda
   answer.py gate FOLDER                      how many cases there are and what can be found: moved moments and planted answers only
   answer.py rehearse FOLDER                  the whole score with one of the moves in place of the true moments
@@ -11,13 +11,14 @@ Every rule is in plan.md.
 
 gate and rehearse compute nothing within 20 s of a true moment.
 """
-import argparse, collections, csv, datetime, gzip, hashlib, multiprocessing, os, pathlib, urllib.request
+import argparse, collections, csv, datetime, gzip, hashlib, io, multiprocessing, os, pathlib, re, urllib.request, zipfile
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"): os.environ.setdefault(k, "1")
 import numpy as np
 
 HERE = pathlib.Path(__file__).resolve().parent
 LATER = "blake-codas-clicks"                                # clicks of the recordings that are not in the tables of T-2986
-CLOSED, REAL = ("BLE2017-501", "BLE2018-508"), 0.62        # 8,000 samples a second: callers by the place only, and so many of them are sperm whales
+CLOSED, REAL = ("BLE2017-501", "BLE2018-508"), 0.70        # 8,000 samples a second: callers by the place and the hour only, and so many of them are sperm whales
+SHEET = {"BLE2017-501": "ADEON1_2017-11", "BLE2018-508": "ADEON2_2018-06", "BLE2018-384": "ADEON3_2018-11", "BLE2019-705": "ADEON4_2019-10"}    # of JASCO's hourly list
 TWIN = ("BLE2018-384", "20191028T143956Z")                 # from then on BLE2019-705 heard the same whales
 KHZ = 4.6                                                  # centre of a click, below
 NARROW, TWICE, APART, STEEP = 3.0, 6.0, 15.0, 70.0         # degrees: a train; no second start; listener from caller; no bearing beyond this height
@@ -44,8 +45,19 @@ def unit(bearing, height):
     return np.stack([np.cos(h) * np.cos(b), np.cos(h) * np.sin(b), np.sin(h)], -1)
 
 
-def make_list(blake, runs, scored, later):
-    """All rows like a coda of both lists. seen: who has looked at listeners at this true moment before. out: why a row is not asked."""
+def marked_hours(path):
+    """The beginnings of the hours in which JASCO marked a sperm whale, by program or by hand, for each recorder"""
+    out = {}
+    with zipfile.ZipFile(path) as z:
+        for recorder, season in SHEET.items():
+            s = csv.DictReader(io.TextIOWrapper(z.open(next(n for n in z.namelist() if n.endswith(f"{season}_BLE.csv"))), encoding="utf-8", errors="replace")); t = next(c for c in s.fieldnames if c.startswith("Time") and "UTC" in c)
+            some = [c for c in s.fieldnames if re.match(r"(Validated|Automated)SpermWhale", c)]; out[recorder] = [datetime.datetime.strptime(r[t], "%Y-%m-%d %H:%M") for r in s if any(r[c] == "1" for c in some)]
+    return out
+
+
+def make_list(blake, runs, scored, later, sheets):
+    """All rows like a coda of both lists. marked: did JASCO mark a sperm whale in the hour of the row or in the one before or after? seen: who has looked at listeners at this true moment before. out: why a row is not asked."""
+    hours = marked_hours(sheets); others = {(r["recorder"], r["day"]) for r in csv.DictReader(open(HERE.parent / "whale-minutes/days.csv")) if r["kind"] == "other"}
     runs = [r for r in csv.DictReader(open(runs)) if r["way"] == "forward"]; names = (*CLOSED, TWIN[0], "BLE2019-705"); out, seen = [], collections.defaultdict(list)
     seconds = {(n, r["recording"]): r["seconds"] for n in names for r in csv.DictReader(gzip.open(HERE.parent / f"whale-minutes/recordings/{n}.csv.gz", "rt"))}
     import duckdb
@@ -56,16 +68,19 @@ def make_list(blake, runs, scored, later):
     for r in csv.DictReader(gzip.open(scored, "rt")):      # T-3099 scored rows of its own rule. Its bearings are 90 degrees less than those of the tables
         seen[r["recorder"], r["recording"]].append(("T-3099", *span(r)[:2], unit(float(r["bearing"]) + 90, r["height"])))
     def add(r, times, caller, source, why):
-        k, (a, z, n), d = (r["recorder"], r["recording"]), times, unit(r["bearing"], r["height"]); why = why or ("" if k in seconds else "no clicks")
-        before = "+".join(sorted({w for w, x, y, e in seen[k] if x < z and y > a and d @ e > np.cos(np.radians(SAME))})); out.append((*k, seconds.get(k, ""), f"{a:.3f}", f"{z:.3f}", n, r["bearing"], r["height"], caller, source, before, why))
+        k, (a, z, n), d = (r["recorder"], r["recording"]), times, unit(r["bearing"], r["height"]); begins = datetime.datetime.strptime(k[1], "%Y%m%dT%H%M%SZ") + datetime.timedelta(seconds=a)
+        marked = any(-7200 < (t - begins).total_seconds() < 3600 for t in hours[k[0]]); why = why or ("day of other animals" if (k[0], k[1][:8]) in others else "no sperm whale marked" if caller == "the place" and not marked else "" if k in seconds else "no clicks")
+        before = "+".join(sorted({w for w, x, y, e in seen[k] if x < z and y > a and d @ e > np.cos(np.radians(SAME))})); out.append((*k, seconds.get(k, ""), f"{a:.3f}", f"{z:.3f}", n, r["bearing"], r["height"], caller, source, "yes" if marked else "no", before, why))
     for r in csv.DictReader(open(blake)):
         twin = r["recorder"] == TWIN[0] and r["recording"] >= TWIN[1]; add(r, span(r), r["shown_by"], r["source"], "not shown" if not r["shown_by"] else "no whale within 2 h" if float(r["hours"]) > 2 else "second recorder" if twin else "")
     for r in runs:
         if r["recorder"] in CLOSED: add(r, whole(r), "the place", "#3090", "")
     out.sort(key=lambda r: (r[0], r[1], float(r[3])))
     with open(HERE / "rows.csv", "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow("recorder recording seconds first last clicks bearing height caller source seen out".split()); w.writerows(out)
-    print(len(out), "rows. Asked:", dict(collections.Counter(r[0] for r in out if not r[-1])), "| not asked:", dict(collections.Counter(r[-1] for r in out if r[-1])), "| asked and seen before by:", dict(collections.Counter(r[-2] or "nobody" for r in out if not r[-1])))
+        w = csv.writer(f, lineterminator="\n"); w.writerow("recorder recording seconds first last clicks bearing height caller source marked seen out".split()); w.writerows(out)
+    asked, ours = [r for r in out if not r[-1]], [r for r in out if r[9] == "#3170"]
+    print(len(out), "rows. Asked:", dict(collections.Counter(r[0] for r in asked)), "| not asked:", dict(collections.Counter(r[-1] for r in out if r[-1])), "| asked and seen before by:", dict(collections.Counter(r[-2] or "nobody" for r in asked)))
+    for m, text in (("yes", "with"), ("no", "without")): print(f"Rows of the rule of #3090 at the two later recorders {text} a sperm whale marked by JASCO: {sum(r[10] == m and bool(r[8]) for r in ours)} of {sum(r[10] == m for r in ours)} show pulses")
 
 
 def read_list():
@@ -303,7 +318,7 @@ def gate(data, group, pool):
         n = v[..., 1].mean(0); print(f"{q:7s}{n.sum():6.1f} cases in {(n >= 0.5).sum()} encounters, 20 or more in {(n >= 20).sum()}; largest " + ", ".join(f"{first[i]} {n[i]:.0f}" for i in np.argsort(-n)[:4]) + f"; after callers with pulses {null[1][q][..., 1].mean(0).sum():.0f}; usual {v[..., 0].sum() / v[..., 1].sum():+.3f}, SD of the moves {judge(v[0], v[1:])['sd']:.4f}" + (f"; limit {limit[q]:.3f}" if q in limit else ""))
     alone = {q: [judge(null[0][q][k], np.delete(null[0][q], k, 0))["p"] for k in range(MOVES)] for q in QUESTIONS}; wrong = np.mean([min(holm({q: alone[q][k] for q in QUESTIONS}).values()) <= 0.05 for k in range(MOVES)])
     print(f"If nothing happens, one of the four corrected p is .05 or less at {wrong:.1%} of {MOVES} moves")
-    print(f"\nPlanted answers, {TRIES} tries each, p counted four times. Callers known by the place only are real in {REAL:.0%}\n{'':54s}on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone")
+    print(f"\nPlanted answers, {TRIES} tries each, p counted four times. Callers known by the place and the hour are real in {REAL:.0%}\n{'':54s}on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone")
 
     def tries(q, words, make):
         c, size, real = np.zeros((2, 3)), [], [make(rows, null[s][q]) for s, rows in enumerate(sets)]
@@ -349,6 +364,16 @@ def listing(data, moves, what):
         with open(HERE / f"{what}-{name}.csv", "w", newline="") as f: w = csv.writer(f, lineterminator="\n"); w.writerow(head.split()); w.writerows(rows)
 
 
+def reading(q, j, b, w, c, corrected, limit):
+    """The first line of the table in plan.md that applies. j: the score; b: before the coda; w: without the largest encounter; c: after callers with pulses"""
+    more = dict(silent=("falls silent more often", "falls silent less often"), pace=("clicks more slowly", "clicks faster"), head=("its loudness changes more", "its loudness changes less"), course=("turns towards the caller", "turns away from the caller"))
+    if corrected > 0.05: return f"no change larger than the limit of {limit:.3f}" if j["p"] > 0.05 and max(-j["low"], j["high"]) <= limit else "cannot tell"
+    if b["p"] <= 0.05 and half(b, j): return "already under way before the coda"
+    if not half(w, j): return "a change in the largest encounter only"
+    if not half(c, j): return "a change only after callers known by the place and the hour"
+    return f"A CHANGE: {more[q][int(j['x'] < 0)]}" + ("" if j["low"] * j["high"] > 0 else ", in these encounters; it need not hold in others")
+
+
 def score(data, group, pool, rehearsal=False):
     for r in data: r.sealed = rehearsal
     moves = draw(data, rehearsal); true, rest = [np.zeros(1) for _ in moves], moves
@@ -359,13 +384,10 @@ def score(data, group, pool, rehearsal=False):
     mask = lambda f: [np.array([f(r, i) for i in range(len(r.rows))], bool) for r in data]; pulses = lambda r, i: r.recorder not in CLOSED
     main = {q: both(q) for q in QUESTIONS}; result = {q: judge(*main[q]) for q in QUESTIONS}; before = {q: judge(*old(q)) for q in QUESTIONS}; limit = limits({q: main[q][1] for q in QUESTIONS}); corrected = holm({q: result[q]["p"] for q in QUESTIONS})
     show = lambda j: f"{j['n']:.0f} cases, {j['e']} encounters: {j['x']:+.4f} (95% {j['low']:+.4f} to {j['high']:+.4f}) beside the usual {j['usual']:+.4f}, p {j['p']:.3f}"
-    more = dict(silent=("falls silent more often", "falls silent less often"), pace=("clicks more slowly", "clicks faster"), head=("its loudness changes more", "its loudness changes less"), course=("turns towards the caller", "turns away from the caller"))
-    print("REHEARSAL: one of the moves in place of the true moments\n" if rehearsal else "The true moments\n")
+    print("REHEARSAL: one of the moves in place of the true moments. Nothing here is about codas, and a change below is a false alarm\n" if rehearsal else "The true moments\n")
     for q in QUESTIONS:
         j, b, w, c = result[q], before[q], judge(*main[q], without=int(np.argmax(main[q][0][:, 1]))), judge(*both(q, mask(pulses)))
-        if corrected[q] <= 0.05: read = "already under way before the coda" if b["p"] <= 0.05 and half(b, j) else "a change in the largest encounter only" if not half(w, j) else "a change only after callers known by the place" if not half(c, j) else "A CHANGE: " + more[q][j["x"] < 0] + ("" if j["low"] * j["high"] > 0 else ", in these encounters; it need not hold in others")
-        else: read = f"no change larger than the limit of {limit[q]:.3f}" if j["p"] > 0.05 and max(-j["low"], j["high"]) <= limit[q] else "cannot tell"
-        print(f"{q} ({QUESTIONS[q]}): {show(j)}, corrected {corrected[q]:.3f}\n  READING: {read}\n  before the coda: {show(b)}\n  without the largest encounter: {show(w)}\n  after callers with pulses: {show(c)}")
+        print(f"{q} ({QUESTIONS[q]}): {show(j)}, corrected {corrected[q]:.3f}\n  READING: {reading(q, j, b, w, c, corrected[q], limit[q])}\n  before the coda: {show(b)}\n  without the largest encounter: {show(w)}\n  after callers with pulses: {show(c)}")
     line = lambda name, q, rows=None: print(f"  {name}: {show(judge(*both(q, rows)))}" if both(q, rows)[0][:, 1].sum() >= 10 else f"  {name}: fewer than 10 cases")
     print("\nNo vote"); line("a pause of T-2256, not longer than 12 s", "pause"); line("the listener makes a row like a coda within 30 s", "reply"); line("the same, of those that fall silent", "reply of the silent")
     for name, f in {"callers by the place": lambda r, i: not pulses(r, i), "first coda of a bout": lambda r, i: r.bout[i], "moments never looked at before": lambda r, i: not r.rows[i]["seen"]}.items():
