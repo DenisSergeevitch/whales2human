@@ -19,7 +19,7 @@ Across **11 sperm whale cohorts spanning 3 oceans** — 7 Pacific clans (`S02`: 
 
 after controlling for click count (`nclicks`) and mean log-duration (`mean_ln_dur`)?
 
-Close repository context: [worn-words](../../theories/failed/worn-words.md) tested whether shared types are *shorter* in clans where they are more common; [weber-all-clans](../../theories/failed/weber-all-clans.md) and [weber-mediterranean](../../theories/failed/weber-mediterranean.md) tested fixed-ms vs. fixed-% within-group click scatter. None tested whether within-type tempo and rhythm-shape precision scale with type usage frequency across all three oceans under equal-sample rarefaction.
+Close repository context: [worn-words](../../theories/failed/worn-words.md) tested whether shared types are *shorter* in clans where they are more common; [weber-all-clans](../../theories/failed/weber-all-clans.md) and [weber-mediterranean](../../theories/current/weber-mediterranean.md) tested fixed-ms vs. fixed-% within-group click scatter. None tested whether within-type tempo and rhythm-shape precision scale with type usage frequency across all three oceans under equal-sample rarefaction.
 
 ## Pinned Inputs (never redistributed)
 
