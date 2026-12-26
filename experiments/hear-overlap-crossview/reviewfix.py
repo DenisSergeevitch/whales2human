@@ -13,6 +13,9 @@ R3 offsets: share of present rows whose best lag is within 0.1 s of zero, and th
 R5 discordant share among present rows with one-click splits left out.
 R4 distinct moments among confirmed held overlapping clusters: clusters of the
    two tags of a date are one moment if their date-clock spans intersect.
+Note, 26 December 2026, after the second review: R1 ignores the coda's own click, which
+wins if it is nearer, and R5 removes rows that disagree in any case. The reading "about
+two to one, the rest is chance" was withdrawn. See rejudge.py J1, J3 and J4.
 """
 import argparse, os, sys
 import numpy as np

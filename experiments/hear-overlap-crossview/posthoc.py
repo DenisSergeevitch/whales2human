@@ -9,6 +9,8 @@ P3 decoy: reference clicks moved a further +7.0 s; outcomes then measure
    chance matches of the matcher.
 P4 block bootstrap (600 s blocks, 2,000 draws, seed 2026) of the
    discordant share among present rows, overlapping minus isolated.
+Note, 26 December 2026: P4 puts 078c rows on two clocks (078a and 078b), so 2015-03-19 is
+cut into blocks twice. rejudge.py J1 uses one clock per date; quote that range.
 """
 import argparse, os, sys
 import numpy as np

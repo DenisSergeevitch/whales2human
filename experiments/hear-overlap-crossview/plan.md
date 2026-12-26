@@ -171,3 +171,22 @@ All S19A dates here were used by many earlier studies (see
 [Which recordings count](../README.md#which-recordings-count)); this is
 a new question on reused recordings, so the result is exploratory. The
 held dates were not used to choose either rule.
+
+## Dated notes (26 December 2026, after scoring and two reviews; nothing above was changed)
+
+- **Order of the verdict rules.** The plan lists "fails (difference ≤ 0 or
+  interval touching 0)" and "uninformative (fewer than 20 overlapping clusters
+  or 3 dates)" without saying which comes first. The result meets both. `run.py`
+  checks the size gate first, and that order was committed together with the
+  output, not before it.
+- **Several clicks within 3 ms.** The plan does not say which one is taken. The
+  program takes the nearest. The counts under the literal reading (any of them)
+  are in `out/rejudge.txt`, J8. The verdict is the same.
+- **Row count.** "934 of 3,933 rows start before an earlier row ends" is 932 by
+  recount over all rows, 927 over the 3,919 kept rows. No score uses it.
+- **Prior work missed.** Merged [T-658](../../theories/failed/row-splice.md)
+  asked whether one coda becomes two rows on another tag, on the same table and
+  tag pairs. Merged [T-1512](../../theories/current/covered-calls.md) asked
+  whether overlapping calls are missing on the other tag. The claim
+  `hear-who-cross-view` is merged as
+  [T-1940](../../theories/current/cross-view-callers.md).

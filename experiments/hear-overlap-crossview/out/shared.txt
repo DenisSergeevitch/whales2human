@@ -10,7 +10,13 @@ sw119a 479 0
 sw119b 469 1
 sw133a 266 3
 sw133b 910 6
-non-strict split rows: role status kind count
+non-strict split rows, matched click (corrected 2026-12-26): role status kind count
+dev near matched_click_unique 2
+dev overlapping matched_click_also_in_major_row 25
+dev overlapping matched_click_unique 16
+held overlapping matched_click_also_in_major_row 7
+held overlapping matched_click_unique 10
+first version, any click of the minority row (too wide): role status kind count
 dev near minor_click_unique 2
 dev overlapping minor_click_also_in_major_row 29
 dev overlapping minor_click_unique 12

@@ -1,0 +1,116 @@
+POST HOC after the second review, 26 December 2026. Rows are counted in both directions of each pair.
+
+J1 not the same / present: role reading | overlapping | isolated | difference [95% block range] blocks, blocks with overlapping rows
+held planned | 33/81 0.407 | 31/248 0.125 | 0.2824 [0.1777, 0.3726] 10 5
+held dup-fix | 29/81 0.358 | 30/248 0.121 | 0.2371 [0.1364, 0.3275] 10 5
+held rejudged | 28/81 0.346 | 31/248 0.125 | 0.2207 [0.1212, 0.3092] 10 5
+held left-out | 16/64 0.250 | 31/248 0.125 | 0.1250 [-0.0192, 0.2369] 10 5
+dev planned | 83/241 0.344 | 25/241 0.104 | 0.2407 [0.1504, 0.3472] 11 10
+dev dup-fix | 57/241 0.237 | 25/241 0.104 | 0.1328 [0.0561, 0.2117] 11 10
+dev rejudged | 61/241 0.253 | 25/241 0.104 | 0.1494 [0.0619, 0.2258] 11 10
+dev left-out | 42/200 0.210 | 25/241 0.104 | 0.1063 [0.0188, 0.1966] 11 10
+
+J2 by date: date reading | overlapping | isolated
+2014-04-29 planned | 8/24 0.333 | 16/148 0.108
+2014-04-29 dup-fix | 8/24 0.333 | 16/148 0.108
+2014-04-29 rejudged | 8/24 0.333 | 16/148 0.108
+2014-04-29 left-out | 3/19 0.158 | 16/148 0.108
+2015-03-19 planned | 10/21 0.476 | 11/28 0.393
+2015-03-19 dup-fix | 9/21 0.429 | 10/28 0.357
+2015-03-19 rejudged | 9/21 0.429 | 11/28 0.393
+2015-03-19 left-out | 5/16 0.312 | 11/28 0.393
+2015-03-31 planned | 83/241 0.344 | 25/241 0.104
+2015-03-31 dup-fix | 57/241 0.237 | 25/241 0.104
+2015-03-31 rejudged | 61/241 0.253 | 25/241 0.104
+2015-03-31 left-out | 42/200 0.210 | 25/241 0.104
+2015-04-01 planned | 15/36 0.417 | 2/52 0.038
+2015-04-01 dup-fix | 12/36 0.333 | 2/52 0.038
+2015-04-01 rejudged | 11/36 0.306 | 2/52 0.038
+2015-04-01 left-out | 8/29 0.276 | 2/52 0.038
+2016-05-12 planned | 0/0 none | 2/20 0.100
+2016-05-12 dup-fix | 0/0 none | 2/20 0.100
+2016-05-12 rejudged | 0/0 none | 2/20 0.100
+2016-05-12 left-out | 0/0 none | 2/20 0.100
+held with one date left out: date reading | overlapping | isolated | difference
+without 2014-04-29 planned | 25/57 0.439 | 15/100 0.150 | 0.2886
+without 2014-04-29 rejudged | 20/57 0.351 | 15/100 0.150 | 0.2009
+without 2014-04-29 left-out | 13/45 0.289 | 15/100 0.150 | 0.1389
+without 2015-03-19 planned | 23/60 0.383 | 20/220 0.091 | 0.2924
+without 2015-03-19 rejudged | 19/60 0.317 | 20/220 0.091 | 0.2258
+without 2015-03-19 left-out | 11/48 0.229 | 20/220 0.091 | 0.1383
+without 2015-04-01 planned | 18/45 0.400 | 29/196 0.148 | 0.2520
+without 2015-04-01 rejudged | 17/45 0.378 | 29/196 0.148 | 0.2298
+without 2015-04-01 left-out | 8/35 0.229 | 29/196 0.148 | 0.0806
+without 2016-05-12 planned | 33/81 0.407 | 29/228 0.127 | 0.2802
+without 2016-05-12 rejudged | 28/81 0.346 | 29/228 0.127 | 0.2185
+without 2016-05-12 left-out | 16/64 0.250 | 29/228 0.127 | 0.1228
+
+J3 one-click splits against the majority row alone: role status foreign_click result rows
+dev near not-double-listed missing 2
+dev overlapping double-listed extended 2
+dev overlapping double-listed missing 3
+dev overlapping double-listed same 20
+dev overlapping not-double-listed missing 14
+dev overlapping not-double-listed same 2
+held overlapping double-listed extended 1
+held overlapping double-listed missing 2
+held overlapping double-listed same 4
+held overlapping not-double-listed missing 9
+held overlapping not-double-listed same 1
+
+J4 role status present | expected by chance, own click ignored | own click competing | one-click splits, not double-listed
+dev overlapping 241 | 22.1 | 17.2 | 41 16
+dev isolated 241 | 0.1 | 0.1 | 0 0
+held overlapping 81 | 12.2 | 8.5 | 17 10
+held isolated 248 | 0.2 | 0.1 | 0 0
+
+J5 date status rows merged absent | covered rows, absent among them
+2014-04-29 overlapping 24 0 0 | 24 0
+2014-04-29 isolated 150 0 2 | 150 2
+2015-03-19 overlapping 138 0 117 | 55 34
+2015-03-19 isolated 148 0 120 | 49 21
+2015-03-31 overlapping 286 0 45 | 244 3
+2015-03-31 isolated 300 0 59 | 245 4
+2015-04-01 overlapping 84 0 48 | 36 0
+2015-04-01 isolated 101 0 49 | 52 0
+2016-05-12 overlapping 90 0 90 | 0 0
+2016-05-12 isolated 98 0 78 | 20 0
+
+J6 rejudged, by number of clicks: role clicks | overlapping | isolated
+held 3-5 | 24/73 0.329 | 27/228 0.118
+held 6+ | 4/8 0.500 | 4/20 0.200
+held mean clicks of present rows | 5.20 | 5.25
+dev 3-5 | 50/218 0.229 | 14/194 0.072
+dev 6+ | 11/23 0.478 | 11/47 0.234
+dev mean clicks of present rows | 5.54 | 5.69
+
+J7 held confirmed clusters, frozen rules: date type n tracker gap
+2014-04-29 single 132 126 132
+2014-04-29 sequential 4 0 0
+2014-04-29 overlapping 6 2 0
+2015-03-19 single 17 15 15
+2015-04-01 single 50 50 50
+2015-04-01 sequential 26 21 2
+2015-04-01 overlapping 7 0 0
+2016-05-12 single 18 18 18
+most overlapping clusters right under any of the 440 settings: dev 4 of 56
+most overlapping clusters right under any of the 440 settings: held 6 of 13
+
+J8 reading | not the same / present: held overlapping, held isolated, dev overlapping, dev isolated | confirmed held overlapping clusters, dates
+as run (nearest click) | 33/81 31/248 83/241 25/241 | 13 2
+any click within 3 ms | 42/81 32/248 112/241 25/241 | 13 2
+offsets rounded to 1 ms | 36/81 31/248 83/241 25/241 | 13 2
+offsets +0.5 ms | 34/81 31/248 84/241 25/241 | 14 2
+offsets -0.5 ms | 35/81 31/248 84/241 25/241 | 14 2
+
+J9 T-658's worked example: view S19A_line | owners line:clicks | planned rejudged
+sw090a 2213 | 2500:4;2501:1 | split missing one-click
+sw090a 2214 | 2500:1;2501:4 | split missing one-click
+sw090b 2500 | 2213:4;2214:1 | split missing one-click
+sw090b 2501 | 2213:1;2214:4 | split missing one-click
+
+J10 strict splits: role status rows | of them with every foreign click double-listed, least and most over ties
+dev overlapping 15 | 6 7
+dev isolated 0 | 0 0
+held overlapping 3 | 0 0
+held isolated 2 | 1 1

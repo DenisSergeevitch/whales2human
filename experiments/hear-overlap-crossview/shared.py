@@ -1,9 +1,13 @@
 """POST HOC: are one-click 'splits' clicks that the reference tag lists in two rows?
 
+Corrected 26 December 2026 after the second review. The first version asked whether ANY
+click of the minority row lies within 1 ms of a click of the majority row (29 of 41 dev and
+8 of 17 held rows). The question is about the MATCHED click (25 and 7). Both are printed.
+
 Usage: python3 -I experiments/hear-overlap-crossview/shared.py S19A.csv out/split_rows.tsv --out DIR
-For each split row (plan definition) whose minority reference rows own only one
-matched click each, ask whether that click lies within 1 ms of a click of the
-majority reference row (same click listed twice in the reference view).
+For each split row (plan definition) in which fewer than two reference rows own two or
+more matched clicks, ask whether every matched click outside the majority reference row
+lies within 1 ms of a click of that row (same click listed twice in the reference view).
 Also counts, per tag, clicks listed in two rows of the same tag (within 1 ms).
 Writes DIR/shared.txt.
 """
@@ -27,7 +31,7 @@ def main():
         dup = np.flatnonzero((np.diff(ct) <= 0.001) & (own[1:] != own[:-1]))
         P(t, len(ct), len(dup))
     lines = open(a.splits).read().strip().split("\n")[1:]
-    tally = {}
+    tally, matched, clicks = {}, {}, {}
     for ln in lines:
         role, date, view, ref, line, status, n, lag, owners, strict = ln.split("\t")
         if strict == "1":
@@ -42,7 +46,20 @@ def main():
                 dup += 1
         key = (role, status, "minor_click_also_in_major_row" if dup == len(minors) else "minor_click_unique")
         tally[key] = tally.get(key, 0) + 1
-    P("non-strict split rows: role status kind count")
+        if (view, ref) not in clicks:
+            bt, own = R.tag_clicks(rows, ref)
+            clicks[(view, ref)] = bt - R.offset(rows, view, ref)[0], own
+        bt, own = clicks[(view, ref)]
+        idx = [R.nearest(x + float(lag), bt) for x in rows[k]["clicks"]]
+        foreign = [i for i in idx if i is not None and own[i] != major]
+        mt = bt[own == major]
+        twice = all(np.abs(mt - bt[i]).min() <= 0.001 for i in foreign)
+        key = (role, status, "matched_click_also_in_major_row" if twice else "matched_click_unique")
+        matched[key] = matched.get(key, 0) + 1
+    P("non-strict split rows, matched click (corrected 2026-12-26): role status kind count")
+    for kk, v in sorted(matched.items()):
+        P(*kk, v)
+    P("first version, any click of the minority row (too wide): role status kind count")
     for kk, v in sorted(tally.items()):
         P(*kk, v)
     os.makedirs(a.out, exist_ok=True)
