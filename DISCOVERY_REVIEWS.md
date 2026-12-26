@@ -22,6 +22,8 @@
 
 2026-12-25 · @crimeacs · [#3049](https://github.com/DenisSergeevitch/whales2human/pull/3049) · No discovery changed and the progress bar is unchanged. [The diving call of Dominica on other islands](theories/current/dive-call-islands.md) is exploratory and has no depth outside Dominica. Corrected the same day: the call is not new, it is on tapes of 1990 and 1994.
 
+2026-12-26 · @loglapa · [#3336](https://github.com/DenisSergeevitch/whales2human/pull/3336) · No discovery changed. T-3336 · [One forecast per call](theories/failed/paired-once.md) lost to persistence under equal date weights. No progress check changed.
+
 
 
 *Reviewed 2026-12-23 in [#1919](https://github.com/DenisSergeevitch/whales2human/pull/1919) by @SeiOkami. No discovery changed and the progress bar is unchanged. [Crowding and planted coda recovery](theories/current/hawaii-crowding.md) is inconclusive under its plan: any-run mean -0.011, only 2/5 encounters negative, and leaving out 19 July flips the mean to +0.029; coda-run and exact-whole means are positive. Post-score diagnostics show quiet-made recovery at 99.7% and the July 19 crowded cells have small denominators. This is an exploratory detector audit using a minute-level direction proxy, not event-level masking or whale behavior.*
@@ -68,6 +70,10 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-24 in [#2731](https://github.com/DenisSergeevitch/whales2human/pull/2731). No discovery changed and the progress bar is unchanged. [A sperm whale does not keep its clicks off the echo of the surface](theories/failed/own-echo.md): a planned test on 115 tags, sharp and negative. It concerns one whale and its own echo, not a listener. Revised 2026-12-25: the test counts any later click near the echo, not only the next one as first written. The next click alone gives the same answer.*
 
 *Reviewed 2026-12-24 in [#2573](https://github.com/DenisSergeevitch/whales2human/pull/2573). No discovery changed and the progress bar is unchanged. [Do humpback whales answer each other?](theories/failed/hump-answer.md): a planned vote passed, the planned claim is withdrawn and the callers are unresolved, since loudness is a poor sign of the caller when whales are close.*
+
+
+
+2026-12-26 · [#3264](https://github.com/DenisSergeevitch/whales2human/pull/3264) · No discovery changed. [Forecasting a third number](theories/current/before-third.md) found no warning gain in S19A. Two matching four-start sequences disagree about a third number. Caller identity remains unresolved and no progress check changes.
 
 *Reviewed 2026-12-24 in [#2474](https://github.com/DenisSergeevitch/whales2human/pull/2474). No discovery changed and the progress bar is unchanged. [Resting humpbacks and the magnetic field](theories/failed/rest-compass.md): a planned test failed. No call between whales.*
 
@@ -135,6 +141,10 @@ Reviewed 2026-12-26 in [#3300](https://github.com/DenisSergeevitch/whales2human/
 2026-12-25 · @loglapa · [#2958](https://github.com/DenisSergeevitch/whales2human/pull/2958) · No discovery changed. T-2958 · [Loss of progress within listener tag](theories/failed/paired-within.md) lost to movement history. No progress check changed.
 
 2026-12-24 · @loglapa · [#2658](https://github.com/DenisSergeevitch/whales2human/pull/2658) · No discovery changed. T-2658 · [Stretched middle and brief slowdown](theories/failed/paired-minimum.md) raised error in both duration groups. No progress check changed.
+
+
+
+2026-12-26 · [#3290](https://github.com/DenisSergeevitch/whales2human/pull/3290) · No discovery changed. [The two quartets](theories/current/four-sources.md) remain ambiguous under the two-recorder pulse test. The conditional third group in the second bout depends on one series. No verified count or change in progress.
 
 2026-12-24 · @loglapa · [#2665](https://github.com/DenisSergeevitch/whales2human/pull/2665) · No discovery changed. T-2665 · [Gap position and delayed following](theories/failed/paired-delay.md) lost to unconditional delay and B alone. No progress check changed.
 
