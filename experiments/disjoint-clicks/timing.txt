@@ -1,0 +1,28 @@
+collision ms 1 quartet 2092 AABB ABAB ABBA
+   series, n, min-max relative to window minimum, ms 2092 4 0E-7 0.0440000
+   series, n, min-max relative to window minimum, ms 2093 5 0.5440000 0.6962000
+   series, n, min-max relative to window minimum, ms 2094 4 0.3440000 0.6658000
+   series, n, min-max relative to window minimum, ms 2095 4 0.6656000 0.7440000
+  separation ms -0.3522000 -0.1218000 -0.4000
+  controls, complete, positive counts 24 24 2 4 2
+collision ms 1 quartet 2173 AABB ABAB ABBA
+   series, n, min-max relative to window minimum, ms 2173 3 0E-7 0.2374000
+   series, n, min-max relative to window minimum, ms 2174 17 0.9540000 1.1707000
+   series, n, min-max relative to window minimum, ms 2175 5 0.2359000 0.3374000
+   series, n, min-max relative to window minimum, ms 2176 5 0.9374000 1.1625000
+  separation ms -0.9348000 0.6000 -0.9266000
+  controls, complete, positive counts 28 28 3 8 4
+collision ms 10 quartet 2092 AABB ABAB ABBA
+   series, n, min-max relative to window minimum, ms 2092 4 0E-7 0.0440000
+   series, n, min-max relative to window minimum, ms 2093 5 0.5440000 0.6962000
+   series, n, min-max relative to window minimum, ms 2094 4 0.3440000 0.6658000
+   series, n, min-max relative to window minimum, ms 2095 4 0.6656000 0.7440000
+  separation ms -0.3522000 -0.1218000 -0.4000
+  controls, complete, positive counts 24 24 2 4 2
+collision ms 10 quartet 2173 AABB ABAB ABBA
+   series, n, min-max relative to window minimum, ms 2173 3 0E-7 0.2374000
+   series, n, min-max relative to window minimum, ms 2174 17 0.9540000 1.1707000
+   series, n, min-max relative to window minimum, ms 2175 5 0.2359000 0.3374000
+   series, n, min-max relative to window minimum, ms 2176 5 0.9374000 1.1625000
+  separation ms -0.9348000 0.6000 -0.9266000
+  controls, complete, positive counts 28 28 3 8 4

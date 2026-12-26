@@ -1,0 +1,24 @@
+bout at 2092
+ordered triples with G>12 0 passing common tolerance 0
+  low middle high, min D, max(G-D), best (D,G), passing integer t
+free triples with G>12 0 passing common tolerance 0
+  low middle high, min D, max(G-D), best (D,G), passing integer t
+bout at 2173
+ordered triples with G>12 4 passing common tolerance 0
+  low middle high, min D, max(G-D), best (D,G), passing integer t
+  (2175, 2184, 2185) 378 -364 [(378, 14)] []
+  (2175, 2184, 2199) 19 -6 [(19, 13)] []
+  (2175, 2184, 2201) 19 -6 [(19, 13), (21, 15)] []
+  (2175, 2184, 2205) 19 -6 [(19, 13)] []
+free triples with G>12 10 passing common tolerance 4
+  low middle high, min D, max(G-D), best (D,G), passing integer t
+  (2171, 2170, 2199) 13 0 [(13, 13)] []
+  (2175, 2170, 2199) 17 -4 [(17, 13)] []
+  (2175, 2184, 2185) 378 -363 [(378, 15)] []
+  (2175, 2184, 2199) 19 -5 [(19, 14)] []
+  (2175, 2184, 2201) 19 -5 [(19, 14)] []
+  (2175, 2184, 2205) 19 -6 [(19, 13)] []
+  (2196, 2170, 2199) 4 9 [(4, 13)] [4, 5, 6, 7, 8, 9, 10, 11, 12]
+  (2200, 2170, 2199) 4 9 [(4, 13)] [4, 5, 6, 7, 8, 9, 10, 11, 12]
+  (2202, 2170, 2199) 2 11 [(2, 13)] [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  (2206, 2170, 2199) 2 11 [(2, 13)] [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
