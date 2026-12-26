@@ -1,0 +1,9 @@
+points: development 3015, later 677; later per date {'2015-04-01': 157, '2015-04-07': 30, '2015-04-10': 179, '2016-04-12': 218, '2016-05-12': 93}; later C1 176
+measurement check (development, |pitch|<30 deg throughout, n=1395): Spearman(A/M angle, published |dhead|) = 0.599; median angle 13.3, median |dhead| 4.3 deg
+  2015-04-01: gain -0.692, contrast -6.18
+  2015-04-10: gain -1.467, contrast -4.42
+  2016-04-12: gain -3.224, contrast -3.83
+  2016-05-12: gain +0.748, contrast +1.19
+later: gain -1.159 on 1/4 dates, contrast -3.312; placebo F1 gain (same dates) +5.141
+grid-roll null (499 draws): gain p 0.948, contrast p 0.960
+VERDICT (recount): NOT HELD

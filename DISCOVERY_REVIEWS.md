@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @aklto · PR pending · No discovery changed and the progress bar is unchanged. [caller-own-reorient](theories/failed/caller-own-reorient.md): the wearer's own coda did not improve a frozen forecast of its whole-body reorientation over the next 10 s on the later S19A dates (−1.16 deg², 1 of 4 dates, rotation p .90), so Stage 3 "held" is not passed. A failed prediction leaves the bar where it is.

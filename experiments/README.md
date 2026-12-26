@@ -58477,3 +58477,15 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## caller-own-reorient · Whole-body turn after the wearer's own coda
+
+[Result](../theories/failed/caller-own-reorient.md) · [Plan](caller-own-reorient/plan.md) · [Scorer](caller-own-reorient/score.py) · [Recount](caller-own-reorient/check.py)
+
+S19A retagged table (SHA-256 `17b37605…069856`) and S06 v2 prh files (checksums in the scorer), opened through `tools/s06.py`. Development output [dev.txt](caller-own-reorient/dev.txt), later-date output [held.txt](caller-own-reorient/held.txt), recount [check.txt](caller-own-reorient/check.txt). Expected: development C1 −0.636 deg² (4/7), later gain −1.159 deg² (1/4), rotation p .898, NOT HELD.
+
+```sh
+python3 -I experiments/caller-own-reorient/score.py --retag "$D/S01/retag.csv" --tags "$D/S06" --dev --out experiments/caller-own-reorient/dev.txt
+python3 -I experiments/caller-own-reorient/score.py --retag "$D/S01/retag.csv" --tags "$D/S06" --held --out experiments/caller-own-reorient/held.txt
+python3 -I experiments/caller-own-reorient/check.py --retag "$D/S01/retag.csv" --tags "$D/S06" --out experiments/caller-own-reorient/check.txt
+```
