@@ -101,3 +101,8 @@ and repeat with the graph shifted by three seconds either way.
 Uncovered turns stay unchanged and count separately. A plotted start
 is evidence of concurrent activity only. We cannot establish duration
 from the start or rule out an earlier ongoing train.
+
+After seeing several 259b starts 17 to 26 seconds before the extreme,
+also replace forecasts at every turn with any start in the full
+60-second window used in the control. Report this broader post hoc
+check alongside the original. Count remaining turns and A marks.
