@@ -9,3 +9,15 @@ By the age of the older one
 By encounter: 2017-07-16 12 of 21, 2017-07-22-78 10 of 13, 2017-07-31 10 of 18, 2017-09-18 12 of 19, 2017-09-19-293 2 of 3, 2017-10-28 27 of 42
 Every encounter the same: 64 of 100 (59 to 70)
 63 pairs of earlier calls. Each pair counted once: 61 of 100
+
+Counted before, with the same three calls, in rules 1 to 3 or in rule 4: the sound is right in 17, the younger call in 6 of 22
+Not counted before: the sound is right in 56, the younger call in 52 of 94
+   the sound with its ranges: right whale in 56 of 94 = 60 of 100 (54 to 66; 47 to 72), 6 encounters
+   without 2017-07-16: the sound is right in 44, the younger call in 46 of 75
+   without 2017-07-22-78: the sound is right in 47, the younger call in 41 of 82
+   without 2017-07-31: the sound is right in 49, the younger call in 43 of 80
+   without 2017-09-18: the sound is right in 50, the younger call in 45 of 82
+   without 2017-09-19-293: the sound is right in 54, the younger call in 52 of 91
+   without 2017-10-28: the sound is right in 36, the younger call in 33 of 60
+No call twice, taken in the order of time: the sound is right in 25, the younger call in 21 of 38
+The new call heard at the far end of the line, the earlier ones at the near end: right in 73. 14 wrong answers become right and 14 right ones wrong
