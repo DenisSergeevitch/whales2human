@@ -45,6 +45,9 @@ for _r in listen.recorders().values():
     if _r["latitude"]:
         PLACES.setdefault((_r["place"], _r["latitude"][:5]), (float(_r["latitude"]), float(_r["longitude"])))
 KM = 111.2  # a degree of latitude
+BOX = [
+    f(v[k] for v in PLACES.values()) + s for k in (0, 1) for f, s in ((min, -0.4), (max, 0.4))
+]  # south, north, west, east: a quick look before the distances
 NEAR, FAR_PLACES = 6, {"Blake Escarpment": 10, "Savannah Deep": 10, "Charleston Bump": 10, "Northeast Channel": 10, "Gulf of Maine, second site": 10}  # km
 SOUND, EVERY = 1500.0, 5.0  # m/s, s
 PAIRS = [(i, j) for i in range(4) for j in range(i + 1, 4)]
@@ -89,8 +92,8 @@ def days(work, wanted):
             for r in rows:
                 a, b = float(r[lat]), float(r[lon])
                 if (
-                    29 < a < 43.2
-                    and -81 < b < -65
+                    BOX[0] < a < BOX[1]
+                    and BOX[2] < b < BOX[3]
                     and any(abs(a - p) * KM < 25 and abs(b - q) * KM * math.cos(math.radians(p)) < 25 for p, q in PLACES.values())
                 ):
                     kept.append((r[mmsi], r[when], f"{a:.5f}", f"{b:.5f}", r[knots], r[length]))
@@ -129,21 +132,30 @@ def recordings(work, recorder, folders, day):
     return whole
 
 
-def passes(work):
-    span, every = {}, []
+def asked():
+    """For each recorder its folders in the archive, and a test: was it down on this day?"""
+    span = {}
     for x in gzip.open(listen.SOURCE / "inputs-recordings.txt.gz", "rt"):
         recorder, name = x.split()
         span.setdefault(recorder, []).append(name.split(".")[1][:8])
-    folders = {
-        r["recorder"]: [f for f in r["folder"].split("|") if not f.endswith("audio/audio/")] for r in csv.DictReader((listen.SOURCE / "inputs.csv").open())
+    down = lambda days: lambda day: min(days) <= day <= max(days)
+    return {
+        r["recorder"]: ([f for f in r["folder"].split("|") if not f.endswith("audio/audio/")], down(span[r["recorder"]]))
+        for r in csv.DictReader((listen.SOURCE / "inputs.csv").open())
+        if r["recorder"] in span
     }
+
+
+def passes(work, wanted=None):
+    every, wanted = [], wanted or asked()
     for path in sorted((work / "ais").glob("*.csv.gz")):
         day, ships = path.name[:8], collections.defaultdict(list)
         for r in csv.DictReader(gzip.open(path, "rt")):
             t = datetime.datetime.fromisoformat(r["time"]).replace(tzinfo=datetime.UTC).timestamp()
             ships[r["ship"]].append((t, float(r["lat"]), float(r["lon"]), float(r["knots"] or 0), float(r["length"] or 0)))
         for recorder, r in listen.recorders().items():
-            if not min(span[recorder]) <= day <= max(span[recorder]):
+            folders, down = wanted[recorder]
+            if not down(day):
                 continue
             (lat, lon), tracks = spot(recorder), {}
             for ship, rows in ships.items():
@@ -151,7 +163,7 @@ def passes(work):
                 v = np.column_stack([v[:, 0], (v[:, 2] - lon) * KM * math.cos(math.radians(lat)), (v[:, 1] - lat) * KM, v[:, 3:]])
                 if len(v) > 4 and np.hypot(v[:, 1], v[:, 2]).min() < 25:
                     tracks[ship] = v
-            for stamp, files in recordings(work, recorder, folders[recorder], day).items() if tracks else ():
+            for stamp, files in recordings(work, recorder, folders, day).items() if tracks else ():
                 q, near = seconds(stamp) + np.arange(0, 541, 20.0), []
                 for ship, v in tracks.items():
                     i = np.searchsorted(v[:, 0], q).clip(1, len(v) - 1)
@@ -227,11 +239,12 @@ def whence(x, rate, recorder):
     return out
 
 
-def hear(work, most):
+def hear(work, most, only=None):
     (work / "rows").mkdir(exist_ok=True)
     ships = collections.defaultdict(list)
     for p in json.loads((work / "passes.json").read_text()):
-        ships[p["recorder"], p["ship"], p["recording"][:8]].append(p)
+        if only in (None, p["recorder"]):
+            ships[p["recorder"], p["ship"], p["recording"][:8]].append(p)
     order = sorted(ships.values(), key=lambda v: (v[0]["recorder"], min(p["km"] for p in v)))
     count = collections.Counter()
     for some in order:
