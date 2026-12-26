@@ -56,6 +56,20 @@ At [equal volume](../../experiments/id-bandcopy-rejoinshared.md), each rule issu
 
 These are generated trajectories and imposed errors. We supplied the grouping of arrivals within each fragment. Neither agreement between methods nor transfer across simulated runs verifies real caller identities.
 
+## Can a reflection take over a missing track?
+
+Yes, in the [simulation requested by @mussolene](https://github.com/DenisSergeevitch/whales2human/pull/3398#issuecomment-8094318401). A moving bottom reflection of a surviving source took the departing source's place in 7 of 465 midpoint comparisons and 11 of 465 forward comparisons. We reused the same 2,325 early queries across three [late rosters](../../experiments/id-centre-rejoinecho.md) in runs 7–9. The 465 replacements come from 93 scenes. The decoy column is a subset of wrong joins.
+
+| Midpoint with mutual choice and cutoff | Departures linked to decoy | All wrong joins | Abstentions |
+|---|---:|---:|---:|
+| Four surviving tracks only | — | 150 | 645 |
+| Plus a moving bottom reflection | 7 | 164 | 638 |
+| Plus an independent entrant | 39 | 218 | 605 |
+
+[Forcing a complete assignment](../../experiments/id-masterpeak-rejoinecho.md) linked 118 departures to the reflection. Allowing unmatched endpoints at a cost reduced that to eight, with 500 abstentions. A [spacing check](../../experiments/id-bandnull-rejoinecho.md) rejected all 465 complete reflected fragments but only 277 after one missed event. It also cost three correct joins in the independent entrant control.
+
+None of 14,724 simulated receiver delays fell between 15 and 16 ms. A separate [15.5 ms delayed copy](../../experiments/id-bandcopy-rejoinecho.md) shifted every receiver equally. With independent timing errors it took three departing tracks under midpoint matching. Neither test establishes what produced the local arrival in [#3409](https://github.com/DenisSergeevitch/whales2human/pull/3409). We supplied complete, grouped paths without testing whether a detector could hear them.
+
 ## Replay
 
 Python 3.11.6 and NumPy 2.3.5, no downloads or audio. The [timing replay](../../experiments/id-centre-rejoin.md) accounts for all 12,459 distinct direct emissions. Scenes share a simulator and do not represent independent field dates.
@@ -74,7 +88,11 @@ python3 -IB experiments/id-centre-rejoinnoise.py
 python3 -IB experiments/id-bandcopy-rejoinshared.py
 python3 -IB experiments/id-masterpeak-rejoingeom.py
 python3 -IB experiments/id-bandnull-rejoinshift.py
+python3 -IB experiments/id-centre-rejoinecho.py
+python3 -IB experiments/id-masterpeak-rejoinecho.py
+python3 -IB experiments/id-bandcopy-rejoinecho.py
+python3 -IB experiments/id-bandnull-rejoinecho.py
 git diff --exit-code -- experiments
 ```
 
-Codex agents wrote the plans, scripts and reports. A separate local implementation regenerated coordinates, checked each arrival within a picosecond and reproduced the main counts with polynomial fits and a linear assignment solver. A separate reconstruction also checked the turnover counts using polynomial fits and dummy columns for unmatched queries. Replays differed in the last digits of printed cutoffs only. Tables now show nine significant digits for turnover cutoffs, with full precision used for decisions. Independent code also checked the new trajectories, shared-query errors, array compression and receiver steps. Next require observed source tracks and measured clock errors.
+Codex agents wrote the plans, scripts and reports. A separate local implementation regenerated coordinates, checked each arrival within a picosecond and reproduced the main counts with polynomial fits and a linear assignment solver. A separate reconstruction also checked the turnover counts using polynomial fits and dummy columns for unmatched queries. Replays differed in the last digits of printed cutoffs only. Tables now show nine significant digits for turnover cutoffs, with full precision used for decisions. Independent code also checked the new trajectories, shared-query errors, array compression and receiver steps. Independent code reproduced the moving-image and delayed-copy error counts, assignment totals and spacing screen. Next require observed source tracks and measured clock errors.
