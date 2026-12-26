@@ -55,6 +55,7 @@ GULF: 3243 calls read afterwards, 3083 of them had nine clicks and the opening o
          held against the row of our reader and not its own, right 752 of 1160 that count
       all in time, also the open ones: right 745 of 1252 = 0.595 (0.539 to 0.675) in 80 encounters; without the largest (307) 598 of 945; every encounter alike 0.665
       against counting, all in time: right 430 of 705, calls that had not slowed when they had as many clicks let expect 391.5, more by +0.055 (-0.008 to +0.112)
+   ASKED AT EVERY ARRIVAL, in 100 stretches of four minutes drawn by lot: 100 sure forecasts in time, 85 right, 13 wrong, 2 of rows that cannot be found again. Asked only around the rows that were read afterwards: 98, 84 right, 13 wrong, 1 of rows that cannot be found again. Not among them: 2
    MADE-UP CALLS HEARD LIVE: 1200, 1142 of them found and of 22 dB and more. In truth: what W01 says about the clicks that were laid into the sound
    OUR READER, NOTHING ADDED
       in truth               right   wrong    open    late  silent   <- live
@@ -147,6 +148,7 @@ PACIFIC: 1951 calls read afterwards, 1806 of them had nine clicks and the openin
          held against the row of our reader and not its own, right 666 of 990 that count
       all in time, also the open ones: right 679 of 1097 = 0.619 (0.495 to 0.739) in 52 encounters; without the largest (249) 595 of 848; every encounter alike 0.556
       against counting, all in time: right 460 of 677, calls that had not slowed when they had as many clicks let expect 350.8, more by +0.161 (+0.082 to +0.263)
+   ASKED AT EVERY ARRIVAL, in 100 stretches of four minutes drawn by lot: 154 sure forecasts in time, 126 right, 27 wrong, 1 of rows that cannot be found again. Asked only around the rows that were read afterwards: 151, 125 right, 26 wrong, 0 of rows that cannot be found again. Not among them: 3
    MADE-UP CALLS HEARD LIVE: 1200, 970 of them found and of 22 dB and more. In truth: what W01 says about the clicks that were laid into the sound
    OUR READER, NOTHING ADDED
       in truth               right   wrong    open    late  silent   <- live
