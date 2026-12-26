@@ -53672,6 +53672,25 @@ beats) Role 1 lead `47.9%`, `R^2 = 5.90%` (`n = 329`), tempo `r = +0.9286` vs
 null `med +0.8435` (`p = 0.002`); and `4` mutually two-tag-confirmed
 `mixed_SG` beats. No manual labeling needed.
 
+<a id="adeon-cross-label-detector-error-co-occurrence"></a>
+
+## ADEON cross-label worksheet mismatches
+
+[T-2039 report](../theories/failed/adeon-detector-error-cooccurrence.md) · [Frozen plan and dated correction](adeon-detector-error-cooccurrence-plan.md) · [Primary scorer](adeon_detector_error_cooccurrence.py) · [Independent checker](adeon_detector_error_cooccurrence_check.py) · [Aggregate output](adeon-detector-error-cooccurrence.json).
+
+Uses the four pinned SADEONP v2 hourly worksheets and #1857's frozen date groups, all previously examined. Keep them outside the checkout together in `$ADEON_META`; the directory must contain the four worksheet CSVs and the frozen `dates.csv`. The sources are CC BY 4.0. The program checks all five SHA-256 digests before reading labels, applies the #2008 development-date and duplicate-hour rules, and publishes aggregate counts only. Only the eligible development hours enter the frozen comparison. The full BLE sheets supply a separate aggregate mark and support check.
+
+```sh
+python -I experiments/adeon_detector_error_cooccurrence.py \
+  --inputs "$ADEON_META" --dates "$ADEON_META/dates.csv" \
+  --out-json experiments/adeon-detector-error-cooccurrence.json
+python -I experiments/adeon_detector_error_cooccurrence_check.py \
+  --inputs "$ADEON_META" --dates "$ADEON_META/dates.csv" \
+  --primary-json experiments/adeon-detector-error-cooccurrence.json
+```
+
+The retained set has 1,320 unique worksheet hours after removing 192 duplicate site-hour keys. No BLE deployment × UTC quarter × local day/night cell meets the frozen support threshold for both species. The checker reproduces all 16 cells’ mismatch and agreement margins, the 48 fin-whale mismatches and the full BLE worksheet counts. A validated zero records no mark, with review status unknown.
+
 ## T-2048 · Dominica type richness and catalogue effort
 
 [Result](../theories/failed/rareform-effort.md) · [frozen plan](rareform-effort-plan.md). Use the pinned S01 `DominicaCodas.csv` outside the checkout. Python 3.11+ standard library only; both programs verify the input SHA-256.

@@ -462,6 +462,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *2026-12-22 · @Nafarion · [#1830](https://github.com/DenisSergeevitch/whales2human/pull/1830). No discovery changed. [Period changes](theories/failed/period-change.md) failed to transfer a step-one gain to May. Date variation still allows a small gain.*
 
+2026-12-23 · revised 2026-12-24 · @SeiOkami · [#2039](https://github.com/DenisSergeevitch/whales2human/pull/2039) · No discovery changed. [T-2039](theories/failed/adeon-detector-error-cooccurrence.md) has 0 of 16 supported BLE cells. All 48 fin mismatches are automated positives with no validated mark. The marks do not establish which hours received manual review. The independent checker reproduced the cell margins and the full-sheet support limit.
+
 2026-12-23 · @weals-theater · [#1881](https://github.com/DenisSergeevitch/whales2human/pull/1881) · No discovery changed. [Earlier stereo delays changed energy by less than 0.30 dB in 128 recorded pulses](theories/failed/stale-delay.md). The prediction failed on reused data.
 
 *2026-12-23 · @SeiOkami with OpenAI Codex · [#2076](https://github.com/DenisSergeevitch/whales2human/pull/2076). No discovery changed. On reused S01 five-click EC1 codas, 45 pairwise label/acoustic similarities gave rho `−0.07041` versus a date-stratified reassignment null (`p=1.0000`). Only nine dates can change under the null. [Review sensitivities](theories/failed/unit-overlap.md#review-sensitivities) give rho −0.07027 (p = 1.0000) after excluding candidate two-tag copy rows, and +0.04211 (p = 0.7444) after excluding six reused dates. The sign is sensitive to the sample.*
