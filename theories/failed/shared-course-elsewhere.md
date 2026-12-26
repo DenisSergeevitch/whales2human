@@ -9,6 +9,8 @@ Owner @abarsegov, with a Claude Code agent. [#1782](https://github.com/DenisSerg
 
 **Rebuilt from the sound.** @YevgeniyMovsesov [ran the whole test again](https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6492334285) from all 130 recordings and the text of the plan, without our programs. It fails there too: **+0.15 (-0.04 to 0.42)**, 95 pairs on 22 station-days, and a [later check](https://github.com/DenisSergeevitch/whales2human/pull/1782#issuecomment-8025315572), with the vertical fitted from 912 files, gives +0.19 (0.00 to 0.41), above the average stranger (+0.07) but below the level of 95% of them (+0.25), so the second rule is missed too. The days left out are higher again, +0.35 (0.08 to 0.52). Their clicks fit 92% of our rows at VAC, but only 51% of 216 rows at AMAR501 and **19% of 113 rows at AMAR511 (JAX)**. That disagrees with the 98% above: the clicks there come from two nearly opposite directions, which does not fix the vertical, so nobody knows yet whose is right. JAX has 5% of the weight. With their +0.82 for JAX in place of ours, @DenisSergeevitch gets +0.11 (-0.08 to 0.41), so the verdict does not depend on it.
 
+**Scored again with the makers' shape of the array, still not confirmed** (@lemonleks, 25 December 2026, [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)): **+0.17 (-0.01 to 0.43)**, 112 pairs on 29 station-days, and 95% of strangers stay below +0.23. The vertical used on this page lies 50 degrees from ours and upside down at HAT, and 77 degrees from ours at JAX, so the doubt above was justified ([how we know](../../tools/whale-minutes.md#which-way-is-up-some-published-directions-were-wrong)). The [plan](../../experiments/whale-minutes/recount-plan.md) was public before the number ([output](../../experiments/whale-minutes/recount.txt)). The sound and the days left out are the same, only some other recordings and days now give pairs. So this is a correction and no new evidence.
+
 ![At BLE the score is +0.36 and +0.33 in two seasons. At four other sites it is +0.61 in the season seen before the plan, +0.06 in the planned test and +0.54 on the days that the plan left out.](../../experiments/adeon/far.png)
 
 ## How we asked
@@ -66,8 +68,8 @@ Chance gives a difference this large between two groups of days with p = .027, a
 
 ## What to keep
 
-The finding stays where it was: a shared course **at one site**, and even there it is [inconclusive when every day counts the same](../../discoveries/shared-course-leverage.md). Whoever uses it elsewhere has to test it there first. A common course is a shared situation in any case, and no evidence that one whale listens to another.
+This test left the finding where it was: a shared course **at one site**, and even there it is [inconclusive when every day counts the same](../../discoveries/shared-course-leverage.md). Whoever uses it elsewhere has to test it there first. A common course is a shared situation in any case, and no evidence that one whale listens to another.
 
-The first season of these sites, November 2017 to November 2018, is still unread. It can settle whether the test or the left-out days were unusual.
+**The next test held.** We repeated it on the season before, December 2017 to November 2018, under a [plan of its own](../../experiments/adeon/far-first-plan.md): [+0.56 (0.22 to 0.88)](../../discoveries/shared-course-hatteras.md) on 15 station-days, 13 of them at HAT. This failed test had only three days there and 24 at VAC. So the common course has been found at one site and in one season at a second. There 63 of 77 pairs come from two weeks, and a current is not ruled out. VAC stays unclear.
 
 [Commands and tables](../../experiments/README.md#shared-course-at-other-sites) · [Source](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) · [All failed theories](README.md)

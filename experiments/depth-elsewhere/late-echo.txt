@@ -1,0 +1,32 @@
+$ python3 late_echo.py score late-echo.csv elsewhere.csv
+echo sought late by; whales found; sav505, sav509, sav510, sav679, wil379, wil504, wil511, wil532; in recordings
+   0.0 s:   667; 17, 187, 10, 91, 102, 111, 28, 121; 326
+   4.0 s:     0; 0, 0, 0, 0, 0, 0, 0, 0; 0
+   5.5 s:     0; 0, 0, 0, 0, 0, 0, 0, 0; 0
+   7.0 s:     0; 0, 0, 0, 0, 0, 0, 0, 0; 0
+published whales found again at 0 s: 667 of 667
+   1 to 1 whales in the recording: 165 published, false ones for each run 0.0
+   2 to 2 whales in the recording: 160 published, false ones for each run 0.0
+   3 to 4 whales in the recording: 183 published, false ones for each run 0.0
+   5 to 99 whales in the recording: 159 published, false ones for each run 0.0
+published, plain                     +0.43 (+0.27 to +0.58), 344 pairs on 45 days
+published, less strangers            +0.37 (+0.18 to +0.54), 318 pairs on 43 days
+without the 0 recordings with a false whale +0.43 (+0.27 to +0.58), 344 pairs on 45 days | less strangers +0.37 (+0.18 to +0.54), 318 pairs on 43 days
+
+$ python3 late_echo.py score late-echo.csv escarpment.csv
+echo sought late by; whales found; ble384, ble705, ble508, ble501; in recordings
+   0.0 s:  3383; 1152, 1184, 750, 297; 1197
+   4.0 s:     0; 0, 0, 0, 0; 0
+   5.5 s:     1; 0, 0, 0, 1; 1
+   7.0 s:     0; 0, 0, 0, 0; 0
+published whales found again at 0 s: 3383 of 3383
+   1 to 1 whales in the recording: 474 published, false ones for each run 0.0
+   2 to 2 whales in the recording: 498 published, false ones for each run 0.0
+   3 to 4 whales in the recording: 896 published, false ones for each run 0.0
+   5 to 99 whales in the recording: 1515 published, false ones for each run 0.0
+published, plain                     +0.44 (+0.38 to +0.52), 4621 pairs on 88 days
+published, less strangers            +0.44 (+0.38 to +0.51), 4621 pairs on 88 days
+without the 0 recordings with a false whale +0.44 (+0.38 to +0.52), 4621 pairs on 88 days | less strangers +0.44 (+0.38 to +0.51), 4621 pairs on 88 days
+
+$ python3 late_echo.py control ... elsewhere.csv sav509=... wil504=...
+107 whales as they are. Echoes moved by 4.0 s: 19 found at 0.0 s, 92 found at 4.0 s, 0 found at 5.5 s, 0 found at 7.0 s

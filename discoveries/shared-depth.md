@@ -4,6 +4,12 @@ Sperm whales in a group keep [one course](shared-course.md) while they hunt. **A
 
 Owner @abarsegov, with a Claude Code agent. [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257), builds on the shared course. The plan came first, but its forecast [looked ahead](#the-forecast-does-not-settle-it), so read that part as exploratory. Four of the seven test deployments met the [entry rule](../experiments/adeon/heading-plan.md#outcome-2026-12-22). Nearly all data come from one of them.
 
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. Depths came out a few percent too shallow. With the right range the correlation in one minute is +0.364 (0.165 to 0.796) and not +0.357 (0.152 to 0.794). Whether it is a matter of range in 2019-2020 stays open. The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md). The verdict also stays without the [one echo in five that does not fit](../experiments/adeon/echo-check.md).
+
+> **Its planned test does not pass without the days of other animals, 25 December 2026.** On a few days the clicks were probably those of pilot whales. Without them the likeness in 2019-2020 stays +0.36 (0.15 to 0.88), but with the range taken out it falls from +0.17 (0.04 to 0.50) to +0.07 (-0.01 to 0.29), and the plan asked for this above 0 too. @lemonleks [found it](https://github.com/DenisSergeevitch/whales2human/pull/2986#issuecomment-8073860693). The other two seasons, and [two more sites](shared-depth-elsewhere.md), keep their likeness without such days. [All numbers](../experiments/which-animal/README.md#depth-in-one-minute-the-second-condition).
+
+> **Checked on 2026-12-25 with the shape and vertical of the recorders by another person, stands.** With those of @lemonleks ([#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)) the depths of two whales in one minute give +0.35 (0.12 to 0.71) in the planned season, before +0.36. A third of the pair-minutes is lost, mostly because whales come out further away and pass the limit of 3,500 m. On the pair-minutes that both verticals have it is weaker, +0.30 (0.06 to 0.67) where ours gives +0.46 (0.10 to 0.96). Widened for heavy days that interval touches 0 (0.00 to 0.87), where the published one was just clear. [Four tests on depth again](../experiments/upright/README.md).
+
 ![Depths of two whales correlate at 0.35 to 0.4 in the same minute and not at all after two hours. Whales in different recordings can be the same animal. Movement towards the neighbours' depth is weak and its intervals mostly include zero.](../experiments/adeon/depth.png)
 
 ## Result
@@ -44,6 +50,36 @@ Whales of a group are often about equally far from the lander. If depth goes wit
 **So the planned test does not show a shared depth beyond range.** Without its heaviest day nothing is left. The two other seasons do show one, and there range explains nothing. But one of them was used for exploring, and the other belongs to a pull request that is still open. We do not know why depth goes with range in 2019-2020 only. **These comparisons were made after all three scores**, so a shared depth beyond range still waits for a planned test.
 Tables: 2018-2019 [every whale and minute](../experiments/adeon/first-minutes.csv) and [every pair](../experiments/adeon/first-pairs.csv), 2019-2020 as above, 2017-2018 in [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522).
 
+**Is it autumn?** 2019-2020 has almost no days from September to December. With one vote a day the two older seasons are as alike without these months, so [the time of year is not shown to explain it](../theories/failed/depth-by-month.md). Days with five pair-minutes or more leave it undecided ([#2715](https://github.com/DenisSergeevitch/whales2human/pull/2715), exploratory).
+
+## Is it one echo for two whales?
+
+Not for whales at least 20 degrees apart. @NikitaZhidkov asked whether the echo of one whale was paired with the clicks of another, or one whale split into two tracks ([#2370](https://github.com/DenisSergeevitch/whales2human/pull/2370)). That can happen only to pairs close together in direction. By the program's own rule an echo can be lent over at most about 8 degrees in these tables. Pairs at least 20 degrees apart are alike as well, +0.19 (0.03 to 0.42) beyond whales of other days over 2017–2018 and 2019–2020, and +0.23 (0.10 to 0.41) with 2018–2019 added after review. Without the two heaviest days that is +0.06 (−0.04 to 0.16) and +0.17 (0.05 to 0.34). [Shared depth by angle](depth-by-angle.md).
+
+## Every day alike
+
+@cheack with Claude Code · 2026-12-24 · [#2713](https://github.com/DenisSergeevitch/whales2human/pull/2713) · [Plan](../experiments/depth-equal-days/plan.md), public before the score · Exploratory: all three seasons had been scored with other weights
+
+**Over three seasons a usual day does show a shared depth beyond range: +0.29 (0.13 to 0.44)** on 87 station-days, 65 of them above zero. Without the two heavy days, 10 September 2018 and 15 June 2020, it is +0.28 (0.12 to 0.44). So busy days do not make it. **But the planned season, 2019-2020, still shows nothing by itself.**
+
+| Real pairs less strangers at the same range, one vote a day | Days | Likeness (95%) |
+| --- | ---: | ---: |
+| 2017-2018 | 24 | +0.43 (0.24 to 0.64) |
+| 2018-2019, exploratory | 37 | +0.44 (0.21 to 0.68) |
+| 2019-2020, the planned test | 26 | −0.06 (−0.37 to 0.27) |
+| **All three** | 87 | **+0.29 (0.13 to 0.44)** |
+
+Depths are repaired for the [range fault](https://github.com/DenisSergeevitch/whales2human/pull/2272). As published they give +0.32 (0.16 to 0.48).
+
+What limits it, all chosen after the score:
+
+- **Without 2018-2019, where the likeness was first found, it is +0.18 (−0.03 to 0.38).** The two other seasons alone do not settle it.
+- **2019-2020 is lower than the two older seasons by 0.49 (0.14 to 0.83).** We do not know why. By itself it would miss a true 0.3 in 126 of 200 made-up seasons, so its miss alone proves little.
+- About half may belong to the day and not to the minute. On the 44 days with whales in other recordings at the same range, the likeness is +0.43 beyond whales of other days and +0.22 (0.04 to 0.42) beyond those of the same day. [#2370](https://github.com/DenisSergeevitch/whales2human/pull/2370) found the same for pairs far apart in direction.
+- Without the eight highest days +0.14 (0.01 to 0.27).
+
+Of the 87 days, 70 are from Blake Escarpment, with 5,322 of 5,416 pair-minutes. No new encounters. [Commands and outputs](../experiments/depth-equal-days/README.md).
+
 ## The forecast does not settle it
 
 Two readers found faults in our first version.
@@ -61,7 +97,7 @@ So we compare with neighbours borrowed from another recording of the same day. T
 | 2018-2019, range as a line | +0.04 | -0.02 | 0.23 |
 
 **This does not reach the usual bar.** The depth of whales in recordings up to 1.5 hours earlier does not explain the effect in 2019-2020 (+0.19, 0.10 to 0.33), but in @palsol's simulation that control leaves +0.03 to +0.06 by itself.
-**With the ranges of both whales in the forecast** the effect shrinks from +0.13 to +0.07 (0.00 to 0.20), and with their squares to +0.04 (-0.04 to 0.18). @yesetsissenov found the same.
+**With the ranges of both whales in the forecast** the effect shrinks from +0.13 to +0.07 (0.00 to 0.20), and with their squares to +0.04 (-0.04 to 0.18). @yesetsissenov found the same. Once [echoes that do not fit](../experiments/adeon/echo-check.md) are out, it is no longer detected: +0.03 (-0.04 to 0.11). That interval still allows the earlier value.
 By phase of the dive nothing is clear: sinking whales +0.12 (-0.02 to 0.27), level +0.09 (-0.04 to 0.23), rising +0.01 (-0.13 to 0.24). All of these checks were made after the main test.
 
 The simplest reading is one food layer. **This is not evidence that a whale listens.** **The recordings of 2017-2018 then failed to show the drift**: +0.04 (-0.03 to 0.26), p = 0.26 against the same day. The shared depth itself [held there](group-keeps-course.md).

@@ -1,0 +1,40 @@
+VERDICT: yes to a playback, kind open | moved True | pilot over noise False
+main +0.45 m/s, p 0.0021, 95% +0.16 to +0.71, n 8
+  oo21_184a before 0.67 during 1.54 (path 0.75 -> 1.57) excess +0.91 share of own ordinary windows at least this high 0.033 | noise +0.95
+  oo21_189a before 0.96 during 0.84 (path 0.97 -> 0.88) excess +0.06 share of own ordinary windows at least this high 0.348 | noise +0.30
+  oo21_199a before 0.52 during 0.77 (path 0.68 -> 0.91) excess +0.03 share of own ordinary windows at least this high 0.446 | noise none
+  oo21_202b before 0.52 during 1.48 (path 0.56 -> 1.50) excess +0.82 share of own ordinary windows at least this high 0.022 | noise none
+  oo22_228a before 1.66 during 3.09 (path 1.67 -> 3.11) excess +1.63 share of own ordinary windows at least this high 0.000 | noise +0.05
+  oo23_181a before 0.99 during 2.28 (path 0.99 -> 2.34) excess +1.17 share of own ordinary windows at least this high 0.019 | noise +0.47
+  oo23_181b before 1.95 during 0.39 (path 1.98 -> 0.71) excess -1.06 share of own ordinary windows at least this high 1.000 | noise none
+  oo23_188a before 0.26 during 0.63 (path 0.98 -> 0.66) excess +0.04 share of own ordinary windows at least this high 0.446 | noise -0.04
+whale-to-whale 95% (t, 7 df): -0.26 to +1.16
+  without oo21_184a +0.39 m/s, p 0.0107, 95% +0.08 to +0.66, n 7
+  without oo21_189a +0.51 m/s, p 0.0018, 95% +0.19 to +0.79, n 7
+  without oo21_199a +0.51 m/s, p 0.0013, 95% +0.21 to +0.78, n 7
+  without oo21_202b +0.40 m/s, p 0.0113, 95% +0.08 to +0.68, n 7
+  without oo22_228a +0.28 m/s, p 0.0583, 95% -0.03 to +0.56, n 7
+  without oo23_181a +0.35 m/s, p 0.0171, 95% +0.05 to +0.61, n 7
+  without oo23_181b +0.67 m/s, p 0.0000, 95% +0.38 to +0.94, n 7
+  without oo23_188a +0.51 m/s, p 0.0019, 95% +0.19 to +0.80, n 7
+strong_tracks +0.51 m/s, p 0.0021, 95% +0.19 to +0.80, n 6
+earlier +0.01 m/s, p 0.9634, 95% -0.28 to +0.27, n 8
+later +0.58 m/s, p 0.0002, 95% +0.30 to +0.84, n 8
+mirror +0.06 m/s, p 0.6427, 95% -0.22 to +0.32, n 8
+pilot minus noise +0.41 m/s, p 0.0802, 95% -0.05 to +0.88, n 5 {'oo21_184a': np.float64(-0.04), 'oo21_189a': np.float64(-0.24), 'oo22_228a': np.float64(1.57), 'oo23_181a': np.float64(0.7), 'oo23_188a': np.float64(0.08)} t 1.26
+whale-to-whale 95% (t, 4 df): -0.50 to +1.33
+5-minute blocks: made-good speed along the way, mean over whales, minus what is usual after the same 15 min before
+  PW block 1 (0-5 min): +0.20 m/s, p 0.1688, n 8, above zero in 5 [-0.27 -0.08  0.73  0.02  1.75  0.13 -1.04  0.32]
+  PW block 2 (5-10 min): +0.35 m/s, p 0.0270, n 8, above zero in 5 [ 0.72 -0.35  0.18  1.21  1.68  1.46 -1.5  -0.56]
+  PW block 3 (10-15 min): +0.75 m/s, p 0.0001, n 8, above zero in 6 [ 1.82  0.41 -0.69  1.09  1.6   1.96  0.08 -0.25]
+  PW block 4 (15-20 min): +0.54 m/s, p 0.0017, n 8, above zero in 5 [ 1.06  0.48 -0.05  0.69  1.81  1.45 -0.62 -0.5 ]
+  PW block 5 (20-25 min): +0.25 m/s, p 0.1232, n 8, above zero in 4 [-0.17  0.34 -0.34  0.09  1.39  1.52 -0.46 -0.33]
+  PW block 6 (25-30 min): +0.26 m/s, p 0.1216, n 8, above zero in 6 [ 0.88  0.35 -0.83  0.03  0.75  1.21 -0.65  0.34]
+  Noise block 1 (0-5 min): +0.39 m/s, p 0.0276, n 5, above zero in 4 [ 0.82  0.39  0.09  0.74 -0.07]
+  Noise block 2 (5-10 min): +0.38 m/s, p 0.0494, n 5, above zero in 4 [ 1.02  0.19  0.1   0.63 -0.06]
+  Noise block 3 (10-15 min): +0.15 m/s, p 0.4164, n 5, above zero in 4 [ 0.6   0.11 -0.01  0.03  0.03]
+  Noise block 4 (15-20 min): +0.23 m/s, p 0.2336, n 5, above zero in 4 [ 0.44  0.2   0.6  -0.12  0.04]
+  Noise block 5 (20-25 min): -0.16 m/s, p 0.4691, n 4, above zero in 1 [ 0.56 -0.33 -0.55 -0.3 ]
+  Noise block 6 (25-30 min): -0.22 m/s, p 0.3038, n 4, above zero in 0 [-0.25 -0.2  -0.   -0.43]
+published direction score: pilot mean -82.2, noise mean -25.5; coefficients [  42.2  -82.1 -112.8] se [34.5 35.5 39.5]
+pairs [  61.5  -37.9   11.9 -276.6   30. ] mean -42.2, exact swap p 0.812

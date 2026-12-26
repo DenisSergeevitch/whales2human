@@ -1,0 +1,6 @@
+2022+2024 another slow clicker 0.132, recordings 15 to 45 minutes away 0.143, 737 bouts
+2023 another slow clicker 0.151, recordings 15 to 45 minutes away 0.150, 332 bouts
+all: 63 recordings with two callers or more, on 51 days in 33 weeks, 4 with three
+every beginning at least 10 s into the recording: 56 recordings with two callers or more, on 47 days in 33 weeks, 4 with three
+by season: {'2022': 21, '2023': 18, '2024': 17} short recordings: 8
+callers for the comparison: 882

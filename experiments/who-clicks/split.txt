@@ -1,0 +1,36 @@
+14632 trains; 2463 pairs of one minute and group, no echoes, both voices clear; 1679 heard together on four hydrophones or more
+  one male twice, four or more hydrophones agree within 1.5 ms: 54 pairs; voices less than .1 ms apart in 51
+  perhaps, three agree within 1.5 ms: 84 pairs; voices less than .1 ms apart in 74
+  two places, at most two agree within 1.5 ms: 1541 pairs; voices less than .1 ms apart in 354
+of the 54 pairs: the hydrophone that does not agree, how deep it lies, how many pairs, its delay in ms: middle, least, most
+  A1 43 m: 7, 2.9, 2.5, 3.8
+  A3 46 m: 4, 3.8, 3.2, 6.1
+  A2 66 m: 11, 5.9, 4.4, 14.8
+  B2 78 m: 6, 5.5, 4.6, 8.8
+  B1 84 m: 3, 5.5, 2.7, 6.3
+  B3 101 m: 5, 6.0, 5.3, 14.1
+  more than one: 18
+  the next pulse of the same click? Within .3 ms of the spacing of the pulses: 0 of 36 delays of one hydrophone alone, 1 of all 74
+  0 to 3 degrees apart: 43 of 480 pairs, voices .1 ms or more apart in 3
+  3 to 5 degrees apart: 5 of 192 pairs, voices .1 ms or more apart in 0
+  5 to 181 degrees apart: 6 of 1791 pairs, voices .1 ms or more apart in 0
+trains that may be one of two of one male, three or more hydrophones agree: 512
+1. far ears
+  all: right in 851 of 922, 92.3%
+  one male twice, four or more hydrophones agree: right in 2 of 3, 66.7%
+  perhaps, three agree: right in 2 of 2, 100.0%
+  perhaps, only three hydrophones heard both and two agree: right in 21 of 21, 100.0%
+  the rest: right in 826 of 896, 92.2%
+  no train that may be one of two of one male: right in 746 of 804, 92.8%
+2. found again
+  all: right in 2078 of 2473, 84.0%
+  one male twice, four or more hydrophones agree: right in 0 of 0
+  perhaps, three agree: right in 2 of 4, 50.0%
+  perhaps, only three hydrophones heard both and two agree: right in 100 of 120, 83.3%
+  the rest: right in 1976 of 2349, 84.1%
+  no train that may be one of two of one male: right in 1739 of 2071, 84.0%
+5. falling silent together: may the two be one male, in the minutes that have both?
+  either order: 14 of 84 pairs close. Four hydrophones or more heard both in some minute in 61 pairs; three or more of them agree in 0
+    cannot be told, only three hydrophones heard both in some minute and two agree: 24 pairs, voices 0.22 ms or more apart there; without these pairs 9 of 60
+  in order: 8 of 70 pairs close. Four hydrophones or more heard both in some minute in 52 pairs; three or more of them agree in 0
+    cannot be told, only three hydrophones heard both in some minute and two agree: 19 pairs, voices 0.27 ms or more apart there; without these pairs 5 of 51
