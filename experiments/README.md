@@ -142,6 +142,8 @@ Expect `P1 max_dive_z | tags=77 dives=743 | adj_tag=+0.2496 (62/77) p_tag=0.0001
 
 [T-2856 · Mauritius sender-label comparison](recheck-mauritius-sender/README.md) compares both candidates' recent optical positions with rhythm on the same selected clicks. Direction recovered 174/275 labels and rhythm 187/275. The replay uses the pinned optical CSV.
 
+[T-2856 · Mauritius sender assignment under delay repair](recheck-mauritius-sender-repair/README.md) finds opposite nearest-head choices on 41/274 clicks. Conditioning on repair agreement with timing as fallback recovers 185/274 labels against 186/274 from timing.
+
 ## Watkins S63W 4-channel waveform validation and separator benchmark (`S63W`)
 
 [T-3021 report](../theories/failed/watkins-s63w-waveform-validation.md), [frozen plan](watkins-s63w-waveform-validation/plan.md), [scoring ledger](watkins-s63w-waveform-validation/result.txt), [blind recount ledger](watkins-s63w-waveform-validation/recount.txt), [post-review diagnostics](watkins-s63w-waveform-validation/postreview.txt)
