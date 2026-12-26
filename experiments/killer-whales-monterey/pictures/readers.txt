@@ -10,3 +10,6 @@ around the call: the eight encounters with most of it hold 76% of the clicking e
   seen by both            44% of what is expected. 18 encounters, whales in 9.0% of the minutes, 10.3% expected, ratio 0.87 (0.31 to 1.44), chance 0.34320, as low in 31.00% of 3273 moves, which spread 1.06 times as much as expected, laid whales found 40%, before 32%
   seen by one at least    69% of what is expected. 27 encounters, whales in 11.5% of the minutes, 10.8% expected, ratio 1.06 (0.64 to 1.49), chance 0.63835, as low in 69.45% of 3649 moves, which spread 1.02 times as much as expected, laid whales found 40%, before 36%
   seen by none            31% of what is expected. 5 encounters, whales in 27.2% of the minutes, 25.7% expected, ratio 1.06 (0.60 to 1.51), chance 0.68025, as low in 82.44% of 2118 moves, which spread 1.00 times as much as expected, laid whales found 47%, before 49%
+Sperm whales click in a minute of a pictured alarm in 4 encounters, of which both readers saw 0. They hold 57% of the clicking expected after the call
+All alarms of killer whales: 349 of 7866 minutes hold a sperm whale, 345 by the share of such minutes on the same days
+Those that count: 191 of 2866 minutes hold a sperm whale, 156 by the share of such minutes on the same days

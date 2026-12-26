@@ -9,7 +9,7 @@ BLUE, ORANGE = "#0072b2", "#d55e00"
 
 text = pathlib.Path(sys.argv[1]).read_text()
 part = text[text.index("The hour that begins so many hours after") : text.index("The first question in other ways")]
-rows = [(int(h), int(n), *map(float, v)) for h, n, *v in re.findall(r"^ +([+-]\d+): (\d+) encounters, .*?ratio (\S+) \((\S+) to ([^)]+)\)", part, re.M)]
+rows = [(int(h), int(n), *map(float, v)) for h, n, *v in re.findall(r"^ +([+-]\d+): (\d+) encounters, .*?ratio (\S+) \((\S+) to ([^)]+)\)", part, re.MULTILINE)]
 most = min(3.0, max(1.6, *(r[4] for r in rows)))
 x = lambda h: LEFT + (W - LEFT - RIGHT) * (h + 6.5) / 13
 y = lambda v: TOP + (H - TOP - FLOOR) * (1 - min(max(v, 0), most) / most)

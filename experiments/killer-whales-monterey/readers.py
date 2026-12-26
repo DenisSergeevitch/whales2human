@@ -16,7 +16,8 @@ def main(scan, key, first_reader, second_reader, out):
     z = tables.read(scan)
     m, first = s.Minutes(z), datetime.datetime.fromisoformat(z["first"])
     with open(key) as f:
-        minute = {r["row"]: int((datetime.datetime.fromisoformat(r["third"]) - first).total_seconds() // 60) + 1 for r in csv.DictReader(f) if r["kind"] == "encounter"}
+        shown = {r["row"]: [int((datetime.datetime.fromisoformat(r[k]) - first).total_seconds() // 60) for k in ("first window", "second", "third")] for r in csv.DictReader(f) if r["kind"] == "encounter"}
+    minute = {row: v[2] + 1 for row, v in shown.items()}
     said = dict.fromkeys(sorted(minute.values()), "")
     for name in (first_reader, second_reader):
         with open(name) as f:
@@ -37,6 +38,14 @@ def main(scan, key, first_reader, second_reader, out):
         print(f"{q}: the eight encounters with most of it hold {100 * most[:8].sum() / most.sum():.0f}% of the clicking expected")
         for words, k in (("all", both | one | no), ("seen by both", both), ("seen by one at least", both | one), ("seen by none", no)):
             print(f"  {words:22s}{100 * want[ok & k].sum() / most.sum():4.0f}% of what is expected. {s.line(s.compare(m, t[k], shift, long, sticks))}")
+    clicks = {v[2] + 1 for v in shown.values() if (z["whale"][v] == 1).any()}
+    sums = [sum(float(row[4] or 0) for k, row in zip(said, cells) if k in some) for some in (clicks, said)]
+    print(f"Sperm whales click in a minute of a pictured alarm in {len(clicks)} encounters, of which both readers saw {sum(said[k] == 'KK' for k in clicks)}. They hold {100 * sums[0] / sums[1]:.0f}% of the clicking expected after the call")
+    whale = z["whale"].reshape(-1, s.DAY)
+    share = (whale == 1).sum(1) / np.maximum((whale >= 0).sum(1), 1)
+    for words, x in (("All alarms of killer whales", z["orca_call"]), ("Those that count", m.orca)):
+        i = np.unique(x // s.TICK)
+        print(f"{words}: {(z['whale'][i] == 1).sum()} of {len(i)} minutes hold a sperm whale, {share[i // s.DAY].sum():.0f} by the share of such minutes on the same days")
     with open(out, "w", newline="") as f:
         lines = csv.writer(f, lineterminator="\n")
         lines.writerow(["certain_utc", "readers", "whale_minutes_3_hours_before", "heard_hour_after", "expected_hour_after", "heard_2_hours_around", "expected_2_hours_around"])
