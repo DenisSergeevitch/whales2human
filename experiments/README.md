@@ -95,6 +95,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3338 · Slow-click replies or copies](slow-reply-copies/README.md) · [Preserved plan](slow-reply-copies/plan.md) · [Result](../theories/current/slow-reply-copies.md). Replay the two Norwegian tag lists and prior depths. Expect 86 matched cues and four distinct targets. A separate recount tests all 365 single omissions.
 
+[T-3368 · Choosing a hunting depth by pace](../theories/current/pace-depth-choice.md#limits-and-replay) · [Plan](pace-depth-choice/plan.md). With Python 3.11+ run `python3 -I experiments/pace-depth-choice/score.py` and `python3 -I experiments/pace-depth-choice/check.py`. Expect 1,193 of 2,374 scored and mean absolute errors of 49.226 m for faster and 49.600 m pooled. Add `--cases` to the first command for all forecasts.
+
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-3264 · Forecasting a third number](../theories/current/before-third.md) · [Replays and timing matches](before-third/README.md). A shorter gap gave 10 first entries in 730 forecasts against 9 in 738. The rule lost on held-out dates overall.
@@ -666,6 +668,39 @@ python3 -I experiments/carried-delay/check.py DIR
 ```
 
 Expect 91,289 steady test stretches and 2,950 outside. Two gaps found 83.5% and 82.9% of quarter-period steps at a known position. See the replay for single-mark alarms and the limits when searching eight positions.
+
+## T-2927 · Sea state vs. regular search-click pace and train duration (S299R)
+
+[Results](../theories/failed/s299r-sea-state-click-pace.md) · [Plan](s299r-sea-state-click-pace/plan.md) · [Scorer](s299r-sea-state-click-pace/score.py) · [Independent stdlib check](s299r-sea-state-click-pace/check.py).
+Requires Python 3.11+ with NumPy (`score.py`) and pure Python stdlib (`check.py`), plus pinned external `s299r_supplement.csv` (`S299R`) in `$D` (seed `20261224`):
+
+```sh
+python3 -I experiments/s299r-sea-state-click-pace/score.py --self-test
+python3 -I experiments/s299r-sea-state-click-pace/score.py --data-dir "$D" --json-out "$D/t2927.json"
+python3 -I experiments/s299r-sea-state-click-pace/check.py --data-dir "$D" --score-json "$D/t2927.json"
+```
+
+Expect `VERDICT: NOT_SUPPORTED`, `2,241` strictly pre-exposure deduplicated trains (`12` day-clusters), `P1: ln(ICI_med) ~ SeaState` `rel=-1.653%` (`p_cl=0.0215`, `p_pm=0.6786`), `S1` Swell `-2.159%`, `S2` duration `-0.375%`, and `check.py PASSED` (`4` evaluations, max abs diff `1.066e-14 < 1e-9`).
+
+## T-2931 · Scaling of relative coda duration variability with click count across 3 oceans
+
+[Results](../theories/current/cross-ocean-coda-duration-cv.md) · [Plan](cross-ocean-coda-duration-cv/plan.md) · [Scorer](cross-ocean-coda-duration-cv/score.py) · [Independent stdlib check](cross-ocean-coda-duration-cv/check.py) · [Post-hoc permuted-gap shuffle](cross-ocean-coda-duration-cv/shuffle.py) · [Post-hoc variance ratio](cross-ocean-coda-duration-cv/variance_ratio.py).
+Requires Python 3.11+ with NumPy (`score.py`, `shuffle.py`, `variance_ratio.py`) and pure Python stdlib (`check.py`), plus pinned external `pacific_coda_data.csv` (`S02`), `med.csv` (`S782M`), `DominicaCodas.csv` (`S01`), and `S19A.csv` (`S19A`) in `$D` (seed `20261224`):
+
+```sh
+python3 -I experiments/cross-ocean-coda-duration-cv/score.py --self-test
+python3 -I experiments/cross-ocean-coda-duration-cv/score.py --data-dir "$D" --json-out "$D/t2931.json"
+python3 -I experiments/cross-ocean-coda-duration-cv/check.py --data-dir "$D" --score-json "$D/t2931.json"
+python3 -I experiments/cross-ocean-coda-duration-cv/shuffle.py --data-dir "$D"
+python3 -I experiments/cross-ocean-coda-duration-cv/variance_ratio.py --data-dir "$D"
+```
+
+Expect `VERDICT: COHERENT_TEMPO_SCALING`, `S02` `+0.2157` (`p(-0.5)=0.0001`, 80 d), `S01` `+0.9059` (`p(-0.5)=0.0039`, 9 d), `S782M` `clean` `+0.2502` (5 d), and `check.py PASSED` (`12` cohorts, max abs diff `1.221e-15 < 1e-9`).
+For `shuffle.py` (seed `20261225`, adapted from `@solucas1`), expect:
+- `S02: 80 dates, slope +0.2157, shuffled -0.0633, difference +0.279 (+0.183 to +0.369), 0 of 1000 shuffles reach the slope`
+- `S02: 286 of 300 shuffled tables pass the full gate`
+- `S01: 9 dates, slope +0.9059, shuffled +0.2152, difference +0.691 (+0.418 to +1.053), 0 of 1000 shuffles reach the slope`
+For `variance_ratio.py` (adapted from `@solucas1`), expect overall geometric (plain) means `S02 2.10 (2.57)`, `S01 1.48 (1.84)`, `S01 named excl 9999 1.59 (1.83)` (`1.19` without `1+1+3`), `S19A 2.02 (2.28)`, and neighbors geometric `S02 1.99`, `S01 1.32`, `S01 named 1.33` (`1.02` without `1+1+3`), `S19A 1.66`.
 
 ## Paired delay
 
@@ -5140,6 +5175,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1074 · Repeating after three seconds](silent-repeat.md)
 
+[T-1608 · Spectral pairing across bottom landers](id-crossvoice.md)
+
 [T-1193 · Change in resemblance to the mother](maternal-rhythm.md)
 
 [T-2341 · Removing a third name changes agreement decisions](id-markdistractor.md)
@@ -5212,6 +5249,10 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-1183 · Within-day rhythm dispersion](juvenile-support.md)
 
+
+[T-1584 · Expanding the recent track list](id-many.md)
+
+[T-1679 · Ranking raw peaks across California drifts](id-driftrank.md)
 [T-1472 · Starting two tracks from four ungrouped marks](id-bootstrap.md)
 
 [T-1076 · Rhythm in adult repeats](adult-practice.md)
@@ -28474,6 +28515,10 @@ the bound before reading inputs. No manual selection.
 [April surface-path audit](recheck-reciprocal-surface-path/README.md) tests whether the direct reversal exclusions survive a physical reflection rival. Its two programs replay the S19A and S06 v2 calculation and independently verify the switch counts and geometry.
 
 ## Expected returns and turning
+
+[T-642 recent-rate audit](return-rate/README.md) · [Plan](return-rate/plan.md)
+· [Result](../theories/current/expected-turn.md#does-the-current-mark-beat-the-recent-return-rate). Use the same ten files and retag.csv below.
+The independent check verifies all 906 slots and the mean shifted losses.
 
 [T-642 result and counterexamples](../theories/current/expected-turn.md) ·
 [Plan](expected-turn-plan.md) · [Decision log](expected-turn-checks.md) ·
