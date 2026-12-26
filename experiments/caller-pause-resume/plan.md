@@ -112,3 +112,13 @@ A separate program written from this text, not from the first program, recompute
 None of these asks whether the caller's **own** coda in a **deep pause** forecasts its **own** clicks starting again.
 
 What would separate the explanations: if the own-coda term adds held-out likelihood beyond the rival and the heard-coda term, and survives rotation of the coda times, the coda carries information about the caller's next clicking that its state did not. If the gain vanishes, the coda is only a marker of a pause the state already explains.
+
+## Dated notes after the score (2026-12-26)
+
+The plan above is unchanged. These notes were written after the second review.
+
+- **Clock of sw15_091a.** The rule above moves the wrong way. The depth record and the codas skip 11.23 s that the click list counts, so 11.23 s must come **off** the later click times and depth and codas stay as they are ([T-429](../../theories/failed/next-click.md#a-clock-that-is-11-seconds-off)). The plan's median depth difference cannot show this, because the depths listed with the clicks were read at the unshifted second. The score on the corrected clock is in [second_review_fixes.txt](second_review_fixes.txt), section 2.
+- **Folder name.** The local folder in the heading "Data" is the folder `$D` of the [replay notes](../README.md#own-coda-in-a-deep-pause-and-the-restart-of-search-clicks).
+- **Tags.** 22 Dominica tags have depth, clicks and S19A rows, not 21.
+- **What was seen before.** The cue-side count on the later dates was made at depth floors of 20, 50 and 100 m. The plan names only 100 m. So the first two conditions of the gate (20 forecast times after a coda, 3 dates) were in practice known to be met.
+- **"Falls silent" and "silent"** mean here that no regular click is listed. The lists of these tags leave out feeding buzzes and may miss clicks.
