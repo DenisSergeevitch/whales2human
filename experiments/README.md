@@ -11,6 +11,8 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
+[T-3222 · One forecast per preceding FORK start](../theories/current/cycle-gap.md) · [Four replays and source versions](cycle-gap/README.md). On two dates 174 cues give 153 decisions. Even a hindsight choice of common delay gains at most 25.3 ms on the first cues.
+
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -47,6 +49,15 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 [T-3207 · Adjacent gaps across paired coda views](../theories/current/interior-gap-covariance.md#replay-and-evidence-limits) · [Frozen plan](recheck-interior-gap-covariance/plan.md). Two replays reconstruct 243 links and compare the negative difference covariance against within-section rotations.
 
 [T-3208 · Stereo spectral tilt across marked clicks](../theories/current/stereo-tilt-locality.md#coverage-and-replay) · [Frozen plan](recheck-s07-interchannel-spectral-tilt-locality/plan.md). Replay and independently recount 836 matched next-click targets from 219 pinned S07 WAVs and S19A annotations.
+
+[T-3216 · Pair order after a third role enters](../theories/current/pair-order-restoration.md#replay) · [Frozen plan](recheck-s01-pair-order-restoration/plan.md). Recount 188 parent scores and 77 outside entries using pinned S01 and S19A CSVs. Expect 30 issued forecasts, two strict pair returns, and zero resolved clock disagreements.
+
+[T-3217 · Bracketed pulse spacing off Hawaii](recheck-hawaii-bracketed-cross-receiver-pulse-residual/README.md) · [Frozen plan](recheck-hawaii-bracketed-cross-receiver-pulse-residual/plan.md). Two matched comparisons on one of eight studied encounters. The independent replay recounts both pairs and all exclusions.
+
+
+[T-3220 · Which tag first records reduced stroking after a feeding buzz?](../theories/failed/paired-buzz-first-stroke-drop.md#replay-and-evidence-limits) · [Frozen plan](recheck-paired-buzz-first-stroke-drop/plan.md). Replay 184 forecasts on two spent Norway pairs and the four-pair false-zero sensitivities from three pinned inputs.
+
+[T-3221 · AMI next speaker](recheck-ami-address-switch-recency-floor-choice/README.md#coverage-and-replay) · [Plan](recheck-ami-address-switch-recency-floor-choice/plan.md). Two readers recover 42 addressed and seven recent first starters across 73 scored disagreements.
 
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
@@ -5200,6 +5211,10 @@ Keep detailed outputs outside the public tree.
 [Rebuild GAL-SST](galapagos-ocean/#reproduce-from-the-repository-root) from S02 and NOAA. The [three-day temperature prediction](../theories/failed/galapagos-sst.md) failed. For 103 dates across nine survey years, [download and check the linked context](galapagos-ocean/context/) including corrected photo-ID summaries, selected unit labels, ocean profiles, satellite colour and weather. The enrichment was made after scoring. No caller assignment is available.
 
 The [separate extensions](galapagos-ocean/extensions/) preserve those 103 dates, add 19 Galápagos and 134 other Pacific region-days and link Dominica dialogues to shipping labels, nearby calls and tag movement. See [coverage](galapagos-ocean/extensions/pacific/coverage.csv) and [deployment summaries](galapagos-ocean/extensions/dominica/deployments.csv). The [noise-only rebuild](galapagos-ocean/extensions/README.md#reproduce) works without downloading tag traces.
+
+## T-3219 · Galápagos coda lengths and shared photo-ID units
+
+[Coverage audit and replay](../theories/current/galapagos-photo-unit-transport.md) · [Frozen plan](recheck-galapagos-regular-photo-unit/plan.md). Two of 12 target dates met the age and distance limits. The same donor pair produced squared Hellinger errors of 0.06277 with shared labels and 0.10762 with disjoint labels. The plan required three targets and two donor dates in each arm. The [scorer](recheck-galapagos-regular-photo-unit/score.py) and [independent check](recheck-galapagos-regular-photo-unit/check.py) read checksum-pinned Git blobs offline.
 
 ## T-1890 · Could both opening pairs of a marked coda be surface reflections?
 
@@ -57392,6 +57407,17 @@ python3 -I experiments/recheck-dolphin-crossover/check.py FILE.xlsx
 
 Expect 8 complete rectangles, 3 reciprocal and 0 eligible. Of the three reciprocal rectangles, two pass only the female annotation gate and one passes none. Both scripts check the workbook hash. The second counts complete rectangles using row combinations and reciprocal rectangles by joining pairs with reversed caller roles. No duration is read when no rectangle qualifies.
 
+## Does the visible-response contrast survive unknown responder identity?
+
+[T-2555 follow-up](../theories/current/who-calls.md#does-the-visible-response-contrast-survive-unknown-responder-identity) · [plan](recheck-dolphin-individual-response/plan.md) · [#3215](https://github.com/DenisSergeevitch/whales2human/pull/3215). Use Python 3.11 or newer and the SHA-256-pinned [S2555K workbook](../SOURCES.md#s2555k-dolphin-alliance-playbacks) stored outside the repository. Substitute its path for `FILE.xlsx`.
+
+```sh
+python3 -I experiments/recheck-dolphin-individual-response/score.py FILE.xlsx
+python3 -I experiments/recheck-dolphin-individual-response/check.py FILE.xlsx
+```
+
+Expect 19/20 versus 15/20 published visible responses and 28 versus 35 opportunities across 12 equally weighted males. The exact individual bounds are `-59/180` to `53/90` against a same-opportunity proxy of `17/60`. The second program independently enumerates trial assignments and checks all aggregate output. To regenerate the private assignment and coverage list, add `--cases PRIVATE_FILE.json` to the first command and keep that file outside the repository.
+
 ## T-2707 Ashore together
 
 [Result](../theories/failed/ashore-together.md) · [plan](ashore-together/plan.md) · [program](ashore-together/strand.py), [score](ashore-together/output.txt), [made-up tables](ashore-together/plan-output.txt) · [checks](ashore-together/check.py), [output](ashore-together/check.txt) · [what could be missed](ashore-together/missed.py), [output](ashore-together/missed.txt) · [second reader](ashore-together/second-reader.py), [output](ashore-together/second-reader.txt) · [attacks](ashore-together/second-attack.py), [output](ashore-together/second-attack.txt) · [rows added after review](ashore-together/review-rows.py), [output](ashore-together/review-rows.txt). Python with NumPy. `second-reader.py` needs only the standard library.
@@ -57579,6 +57605,19 @@ python -I experiments/recheck-slow-click-mask/check.py
 ```
 
 Expect the original off-mask excess +0.272817, and on the same 15,704 focal intervals +0.262868 before and +0.384280 after screening the references. The independent recount verifies the shared paired difference −0.121412 and its week SE 0.071360.
+
+## T-2827 detection loss by slow-tick provenance
+
+[#3218](https://github.com/DenisSergeevitch/whales2human/pull/3218) · [Result](../theories/current/slow-click-beat.md#does-the-detection-loss-depend-on-which-slow-ticks-are-backed-by-marks) · [Plan](recheck-slow-click-recorder-loss/plan.md) · [Expected output](recheck-slow-click-recorder-loss/score.json)
+
+Run with Git and Python 3.11 from the repository root. The programs read the three pinned Git blobs and require no audio or installed Python packages.
+
+```sh
+python -I -W error experiments/recheck-slow-click-recorder-loss/score.py
+python -I -W error experiments/recheck-slow-click-recorder-loss/check.py
+```
+
+The check independently scans all 7,281 case-ticks and compares their labels, eligibility, counts and grouped scores with the replay. The paired difference is +0.076157184 on 172 cases in 39 weeks. For the complete local inclusion and exclusion list, pass an out-of-tree CSV path with the scorer's optional `--audit` argument.
 
 ## T-2620 Hunting depth and the tide, by pressure
 

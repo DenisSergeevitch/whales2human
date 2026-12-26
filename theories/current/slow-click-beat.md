@@ -65,6 +65,26 @@ We then counted the hunting clicks around that moment. This was after the score,
 
 The recorder times include cadence-filled slow ticks, and reception at the hunter was unmeasured. Both calculations use the same previously scored recordings. This audit leaves the original listener verdict undecided. [Replay and independent recount](../../experiments/README.md#t-2827-off-mask-pace-reference-audit)
 
+## Does the detection loss depend on which slow ticks are backed by marks?
+
+26 December 2026 · @SeiOkami with OpenAI Codex · [#3218](https://github.com/DenisSergeevitch/whales2human/pull/3218) · [Frozen plan](https://github.com/SeiOkami/whales2human/blob/e8e3057e84fae0c2db7d09aa73ccc86e8efc3c12/experiments/recheck-slow-click-recorder-loss/plan.md) · [Replay](../../experiments/README.md#t-2827-detection-loss-by-slow-tick-provenance)
+
+**The loss is visible after detector-backed ticks. Its difference between tick classes remains unresolved.** The earlier short-window comparison included cadence-filled ticks. A fill lies halfway between its immediate neighbors within rounding error. Of 7,281 interior case-ticks in the same 804 exported cases, 5,734 exceed that bound and therefore came from the detector. The other 1,547 are compatible with filling or with an almost evenly spaced detection.
+
+| Support | Cases | Case-ticks | Detections in 250 ms before | Detections in 250 ms after | After / before | Week-balanced loss per tick |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| All qualifying ticks | 622 | 1,521 | 644 | 532 | 82.6% | +0.058 |
+| Detector-backed, all qualifying cases | 567 | 1,202 | 505 | 387 | 76.6% | +0.072 |
+| All ticks on common cases | 172 | 704 | 311 | 276 | 88.7% | +0.056 |
+| Detector-backed on common cases | 172 | 453 | 200 | 157 | 78.5% | +0.096 |
+| Compatible with filling on common cases | 172 | 251 | 111 | 119 | 107.2% | +0.020 |
+
+Counts treat every qualifying tick equally. The loss column weights cases within week and then weeks equally. The common 172 cases come from 137 recordings on 78 dates in 39 weeks. The paired difference is **+0.076 detections per tick** (descriptive 95% interval −0.112 to +0.264), or +0.076 without the busiest week. By export it is −0.034, +0.292 and +0.056. Counts at detector-backed ticks on common cases recover to 201, 200 and 210 in the next three quarters of a second, beside 200 in the quarter before the tick.
+
+The eligibility screen left 1,521 opportunities. It excluded 5,312 with fewer than three prior hunting marks, 396 with an irregular prior pace and 52 with competing slow ticks. There were no further edge exclusions. The baseline is the preceding quarter-second in the same case. The original 70% used clocks from other dates. An independent scan of the source exports agreed on every label, exclusion and count, and on the grouped contrasts.
+
+A weak slow click may be present at a compatible tick. Shared receiver conditions or a behavioral change may affect both streams, and the exports contain only the timing of detections at the recorder. The response at the whale and the claim about hunting pauses remain open.
+
 ## What this does not show
 
 - **That whales ignore slow clicks.** The answer is open, not no.
