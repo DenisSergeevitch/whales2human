@@ -1,0 +1,151 @@
+# Can a rhythm-to-form test ever clear its sensitivity gate?
+
+26 December 2026 · @astandrik with OpenAI Codex · exploratory design audit
+on previously examined recordings. Local plan before this inventory
+and power calculation. No new outcomes held out or requested.
+
+## One question
+
+Before spending any fresh encounter on the
+[listener's vocal choice design](https://github.com/DenisSergeevitch/whales2human/issues/2411#issuecomment-8038424574),
+could even an observer with known direction, known baseline and no
+classification errors detect a modest rhythm effect on the fixed schedules
+available here? Does the answer change if missing response forms are
+selected or rechecked at random? A no-go under favorable assumptions
+would change the minimum design worth collecting. It cannot establish
+how often animals answer, or move the translation bar.
+
+The specific target in #2411 is the first five-click versus other
+coda of a preselected B in the next ten seconds, or verified no start.
+A's current normalized intervals are the extra cue, available by one
+second past the latest admissible arrival of A's last click. B must not
+have begun a response at issue. The controls use both histories, click
+count, duration, activity and the shared situation, and a matched past
+same-count A rhythm. All forecasts have the same probability of a start.
+A true no-start contributes exactly zero paired log-score difference.
+With verified identities, coverage and arrival, positive lower bounds
+against *both* controls and success without the largest group would
+still be required. An oracle power calculation is a necessary check
+for one specified benchmark, not a substitute for those conditions.
+
+[The 22-test challenge](../../theories/current/planted-answer.md)
+and [#1676](../rhythm-evidence-power.md) studied detection of planted
+responses and of changed start odds. We test information in *which*
+form occurred, conditional on the full rhythm and start schedule in
+a deliberately simpler channel. [T-1533](../../theories/failed/content-test.md)
+and [its loss study](../../theories/failed/content-loss.md) instead
+use next marked types under deletion. These are related to, and overlap,
+the material here. [T-2015](../../theories/failed/early-arrival.md) used
+S19A and May audio, and #3263 reused S19A for binary initiation. Our
+prior notes include a fixed-logit missing-form example, the limited
+paired-tag and audio coverage, and the prior scores. No biological sample
+in this analysis is a replication. The independent mathematical check
+ZCHOICE1 was requested on a synthetic c = .90 example before this plan.
+
+## What could this study detect?
+
+Choose a hard but concrete benchmark. Given the schedule, each
+eligible returning mark gives an independent bit. Under H0 a five-click
+return has probability 1/2. Under H1 the known, preassigned binary
+direction of the current normalized rhythm changes this by +.05 or
+−.05. The direction could be any fixed rule known to the oracle,
+including a mapping learnt elsewhere. A cue and any matched control
+must be set before the response. With a balanced base this shift equals
+making one in ten returns reliably follow the cue and leaving the
+remainder at chance. This scale is motivated by #2806. The perturbation
+here is different. Also check ±.025 and ±.10. No natural effect size
+is assumed. The very favorable test is told the direction for each
+opportunity and only has to beat one known null. It need not estimate
+parameters, remove the dominant group or clear two tests. The optimal
+randomized likelihood-ratio test at size .05 must attain .80 power
+before the specified design is plausible. Compute the exact first
+passing integer and tight power bounds at the available counts. If it
+fails, leave new encounters unspent. If it passes, this gate alone
+does not license scoring. Do not estimate a behavioral effect either way.
+
+The statement is conditional on this artificial experiment. Counts
+come from starts and timing, with no use of the focal outcome's
+click count for the allocation test. Baselines near 0 or 1, feedback
+in future activity, other effect scales and dependent patterns can
+differ. Give a falsifier to overgeneralization. In particular, using
+one extra bit per labelled response can be optimistic if calls within
+an encounter repeat the same information.
+
+## Timing inventory and deliberate relaxations
+
+Use the raw [S19A](../../SOURCES.md#s19a-retagged-deployment) and
+[S04](../../SOURCES.md#s04-may-recordings) files already used by the
+repository. Credit fieldwork to DSWP and the teams of Assayag, Gero,
+Paradise and Diamant, and Gubnitsky, Mevorach, Gero, Gruber and Diamant
+for the respective tables. Source terms stay with their stewards.
+Use only released, previously analyzed annotations. Verify the S19A CSV
+SHA-256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856.
+Read all 30 S04 first sheets named and hashed in
+[join-opening-match.sha256](../join-opening-match.sha256) including the
+27 in [inputs.sha256](../inputs.sha256). Report only aggregate counts.
+Do not pool S01 with S19A or claim distinct animals.
+
+Within each stream B is the tag's focal mark. A is any nonfocal
+mark. This assumes more source knowledge than we have. Score no
+actual response forms. Use source seconds for S19A (TsTo, Duration,
+nClicks, Focal), treating a finite positive duration as an end proxy.
+Date uses year from Date and ordinal day of Tag. Primary stream is
+one Tag per date, most raw rows then lexical first, excluding sw106a
+and sw133b as in #2937, separate REC clocks, all Bouts inside a REC.
+Also check the last-click end from summing positive finite ICI1 through
+ICI(nClicks−1), using 2 to 41 clicks, and splitting by Bout. In S04
+treat each of the 27 files as a separate stream. Dates are 20 May 2018
+for sw140 and 23 May for sw143. After the header, second column is the
+focal flag, populated numeric entries from column five onwards are
+click times, earliest start and latest end. Require binary roles for
+all rows on a primary sheet. Keep all finite B onsets within the group.
+For A require at least three timed clicks for a nonconstant normalized
+shape, at least two distinct click times on S04, nClicks ≥3 on S19A.
+The primary timing calculation ignores source, type and coverage screens,
+using recorded times as arrival proxies. It never infers silence.
+
+For each A end e use a response interval (e+1,e+11] seconds. Sort
+by right endpoint then source index. Take the first available opportunity
+and continue only when the next left endpoint is ≥ the previous right
+endpoint. Count all selected windows and those containing a B onset.
+Separately allow hindsight to skip every empty window before doing
+the same packing. This gives the exact maximum number of such
+non-overlapping intervals with a listed response, even if a genuine
+forecast could not know which windows to skip. A further relaxation
+counts every opportunity as informative. Confirm the packing numbers
+by a different algorithm. Repeat after dropping the largest date
+by the hindsight response count (earliest for ties), and treat
+31 March and 1 April 2015 as a single block when dropping groups.
+For the primary analysis combine the two older years plus 2016
+and May 2018 as an overgenerous training-free benchmark.
+
+Stress upper inventories by allowing every tag and all 30 sheets
+including duplicate and uncertain views, pooling possible answers
+within a tag on S19A, including any row with a usable start and end
+as a trigger even without three clicks, and permitting uncertain
+roles on either side. Also give a ceiling based simply on separate
+listed response times or trigger opportunities. Distinguish each
+schedule's own capacity from a bound on the physical whale. If a
+rule about timing or unidentified roles needs clarification, record
+it and preserve both readings.
+
+## Missingness and blind validation
+
+Independently stress the balanced benchmark in population laws with
+equal visibility c of the form in each rhythm direction, possibly
+different visibility for the two actual outcomes. Start with .90
+coverage. Compare a fixed nondifferential channel and an unknown
+selective channel under each hypothesis. Derive the point of
+nonidentification, expose or refute a false rhythm signal at equal
+visibility, and test what blind follow-up of initially missing
+forms could recover. Use stratified random rereading, known selection
+probabilities and an explicit distinction between an unknown class
+and an unknown start. Check zero and full audit, and 1/4 and 1/2
+audit fractions. If the error cannot be recovered or if response
+availability itself is unknown, refrain from extrapolating this
+experiment. All recovery examples are synthetic.
+
+Preserve early failures and alternatives, record numerator and
+denominator, verify by a second route and distinguish algebra,
+numerical enclosures and scientific assumptions. If a remaining
+obstacle admits a useful stronger check, date it before running it.
