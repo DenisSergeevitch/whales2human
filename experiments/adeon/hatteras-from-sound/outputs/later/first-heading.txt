@@ -1,0 +1,8 @@
+AMAR381 high 189 recordings per 30 deg from -180: [ 6 11 27 34 50 21  9 10  7  3  8  3] middle -57, together 0.52
+AMAR381 low 189 recordings per 30 deg from -180: [17 23  8  8  2  7  6  6 11 36 48 17] middle 143, together 0.47
+AMAR381 mid 189 recordings per 30 deg from -180: [ 7 20 35 23 26 18 18  8  9  6 10  9] middle -71, together 0.35
+AMAR381 top 189 recordings per 30 deg from -180: [ 6 14 18 13 50 28 12 12  8  9 11  8] middle -41, together 0.36
+AMAR509 high 62 recordings per 30 deg from -180: [ 6  1  0  1  1  2  1  2  8 13 22  5] middle 123, together 0.69
+AMAR509 low 62 recordings per 30 deg from -180: [ 2  4  3 10 17 13  3  2  3  2  2  1] middle -43, together 0.53
+AMAR509 mid 62 recordings per 30 deg from -180: [ 7  2  0  6  1  5  2  9  9  5 12  4] middle 103, together 0.31
+AMAR509 top 62 recordings per 30 deg from -180: [ 9  3  0  0  3  0  1  4  5 10 21  6] middle 133, together 0.63

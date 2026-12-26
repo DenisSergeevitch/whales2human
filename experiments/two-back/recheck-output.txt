@@ -1,0 +1,46 @@
+(g) T-284's forecast, unchanged, on May 2018. Gain in bits per target of two past classes over one (P2 over P1), and of one over none (P1 over P0)
+  May 2018: 202 wearer codas in 32 blocks from 17 worksheets; 26 codas in short fragments; 7 blocks can be reordered without changing adjacent pairs
+  classes (<=4, 5, 6, >=7): 32, 99, 27, 44
+  trained on T-284 original sample (858 codas); T-284's published leave-one-date-out: P2 over P1 -0.02271 on 582
+    all 17 worksheets, P2 over P1: equal dates +0.0146, pooled +0.0190 on 138; 2018-05-20 +0.0346 (n 84), 2018-05-23 -0.0053 (n 54)
+    all 17 worksheets, P1 over P0: equal dates +0.8361, pooled +1.0000 on 170; 2018-05-20 +1.6559 (n 102), 2018-05-23 +0.0162 (n 68)
+      P2 over P1 pooled, worksheet bootstrap +0.0190 [-0.1578, +0.2204]; T-284's pair-preserving shuffles: mean -0.0056, 2397 of 9999 at or above the equal-date gain
+    without sw140a clips 15 and 16, P2 over P1: equal dates +0.0213, pooled +0.0251 on 126; 2018-05-20 +0.0480 (n 72), 2018-05-23 -0.0053 (n 54)
+    without sw140a clips 15 and 16, P1 over P0: equal dates +0.8541, pooled +0.9521 on 154; 2018-05-20 +1.6920 (n 86), 2018-05-23 +0.0162 (n 68)
+      P2 over P1 pooled, worksheet bootstrap +0.0251 [-0.1655, +0.2478]; T-284's pair-preserving shuffles: mean +0.0006, 2482 of 9999 at or above the equal-date gain
+    repeats collapsed (T-284's own side check), P2 over P1: equal dates -0.0509, pooled -0.0625 on 23 targets in 10 blocks; 2018-05-20 -0.3192 (n 12), 2018-05-23 +0.2175 (n 11)
+  trained on T-284 release screen, 30 s margin (838 codas); T-284's published leave-one-date-out: P2 over P1 -0.01636 on 568
+    all 17 worksheets, P2 over P1: equal dates +0.0202, pooled +0.0191 on 138; 2018-05-20 +0.0149 (n 84), 2018-05-23 +0.0255 (n 54)
+    all 17 worksheets, P1 over P0: equal dates +0.8933, pooled +1.0742 on 170; 2018-05-20 +1.7978 (n 102), 2018-05-23 -0.0112 (n 68)
+      P2 over P1 pooled, worksheet bootstrap +0.0191 [-0.1494, +0.1970]; T-284's pair-preserving shuffles: mean -0.0157, 640 of 9999 at or above the equal-date gain
+    without sw140a clips 15 and 16, P2 over P1: equal dates +0.0231, pooled +0.0228 on 126; 2018-05-20 +0.0208 (n 72), 2018-05-23 +0.0255 (n 54)
+    without sw140a clips 15 and 16, P1 over P0: equal dates +0.9186, pooled +1.0273 on 154; 2018-05-20 +1.8484 (n 86), 2018-05-23 -0.0112 (n 68)
+      P2 over P1 pooled, worksheet bootstrap +0.0228 [-0.1602, +0.2189]; T-284's pair-preserving shuffles: mean -0.0132, 776 of 9999 at or above the equal-date gain
+    repeats collapsed (T-284's own side check), P2 over P1: equal dates -0.1382, pooled -0.1473 on 23 targets in 10 blocks; 2018-05-20 -0.3462 (n 12), 2018-05-23 +0.0698 (n 11)
+
+frozen comparison again: G -0.0167 on 192
+(h) disputed credits: G over every placement of three disputed rows in sw140a clip 15 and six in clip 16
+  wearer rows: clip 15 9, clip 16 13
+  any rows: 144144 placements, codas left 174 to 183, G -0.0323 to -0.0174, placements with G > 0: 0; sw140a alone -0.0288 to +0.1262
+  rows allowed by T-202: 6930 placements, codas left 174 to 183, G -0.0312 to -0.0175, placements with G > 0: 0; sw140a alone -0.0154 to +0.1262
+  without both clips: n 174, G -0.0303 [-0.0811, +0.0299]; sw140a then n 13
+(i) gain in bits per coda, worksheet or date bootstrap 95%. Base = repeat-last with time, record repertoire, class time slopes
+  coda two back added to base: S04 +0.0529 [+0.0256, +0.0830]; S19A later +0.0003 [-0.0182, +0.0265]
+  recent mix added to base: S04 +0.0373 [+0.0150, +0.0553]; S19A later +0.0076 [-0.0015, +0.0249]
+  coda two back added after the mix (frozen): S04 -0.0167 [-0.0669, +0.0419]; S19A later -0.0177 [-0.0487, +0.0130]
+  recent mix added after the coda two back: S04 -0.0324 [-0.0557, -0.0042]; S19A later -0.0105 [-0.0286, +0.0018]
+  coda two back alone minus mix alone: S04 +0.0157 [-0.0145, +0.0513]; S19A later -0.0073 [-0.0253, +0.0144]
+  both added to base: S04 +0.0205 [-0.0178, +0.0648]; S19A later -0.0102 [-0.0331, +0.0174]
+(j) influence on the frozen G
+  leave one worksheet out: -0.0295 (without sw143a_Coda_3) to +0.0050 (without sw140b_Coda_25); above 0 in 1 of 17; next highest -0.0012 (without sw140b_Coda_11)
+  leave one tag out: sw140a -0.0327, sw140b +0.0496, sw143a -0.0585
+  resampling the 3 tags: [-0.1057, +0.0663]
+  L2 penalty (frozen value 1): 0.1 -0.0230, 0.3 -0.0216, 1 -0.0167, 3 -0.0071, 10 +0.0065
+  largest losses: sw140b_Coda_11 row 18, 5,5 then 7, -1.74 bits; sw140b_Coda_25 row 45, 5,5 then 6, -1.60 bits; sw140b_Coda_11 row 34, 5,7 then 7, -1.18 bits; sw140b_Coda_13 row 8, 5,7 then 7, -1.11 bits
+  largest gains: sw140a_Coda_15 row 18, 8,9 then 8, +1.33 bits; sw140b_Coda_25 row 47, 5,6 then 5, +1.24 bits; sw143a_Coda_3 row 10, 6,5 then 6, +1.20 bits; sw140b_Coda_25 row 62, 6,7 then 6, +0.84 bits
+  total -3.21 bits; sw140a +2.06
+(k) after a switch (type of t-1 differs from t-2). Expected returns are the rival's own probabilities of the type two back
+  S04: 53 codas in 9 worksheets, returned 19, rival expects 9.7, difference per coda +0.1751 [+0.1198, +0.2124]; gain of the cue +0.0552 [-0.1156, +0.1961]; other 139 codas, gain -0.0441 [-0.1081, +0.0123]
+  S19A later: 31 codas in 6 dates, returned 7, rival expects 5.6, difference per coda +0.0459 [-0.0213, +0.1545]; gain of the cue -0.0545 [-0.1058, +0.0183]; other 191 codas, gain -0.0118 [-0.0491, +0.0189]
+(l) release screen on S19A: wearer codas removed {'sw106a': 25}; development rows 869; G -0.0158 [-0.0648, +0.0415]
+(m) credit screen over all 18 sw140a and sw140b launch worksheets: 0 rows flagged (157 wearer rows; views 19, 21 and 26 are not in the launch list)

@@ -1,0 +1,4 @@
+35 encounters, factor 0.731
+count one: 9 whales leave, forecast 2.88, 3.12 times (0.78 to 7.91); p: a 0.023, b 0.0031, c 0.0028
+count three: 6 leave 6 to 12 minutes after the call, at a moment by lot 1.77; p: a 0.0049, b 0.0025
+in the 140 minutes around 44 calls the first program finds 36 whales that leave, this one 36, both 36
