@@ -14,7 +14,7 @@ Take two whales of different days, which share no course, and let the recorder t
 | Hatteras 2019-2020 | 32 | +0.46 | 11% | 89% | the season cannot tell |
 | Virginia Canyons 2019-2020 | 68 | +0.64 | 0% | **0.2%** | a turn alone does not make it, as forecast |
 | Virginia Canyons 2018-2019 | 190 | +0.26 | 0.5% | 91% | a turn stays possible, no forecast made |
-| Hatteras 2017-2018, the season of T-1976's test | 71 | +0.62 | 0% | 3.3% | seen before the plan, no vote |
+| Hatteras 2017-2018, the season of T-1976's test | 71 | +0.62 | 0% | 3.3%, [corrected](#after-the-score) 4.4% | seen before the plan, no vote |
 
 - **What the ships allow:** we take the true direction of the ship out of the heard one and see how the rest drifts over three minutes. The root mean square is 1.0 degrees a minute in 45 stretches at Hatteras and 3.5 in 21 at Virginia Canyons. This is an upper limit. It holds all errors of place, clock and hearing too.
 - **Ships would show a turn.** Turns of 1.4 degrees a minute, added on purpose, come back as 1.34 at one recorder and 1.20 at another. The plan asked for 1.0.
@@ -27,7 +27,8 @@ We knew the result here, so none of this has a vote ([output](../../experiments/
 - **A better rule leaves out stretches with a jump of 3 degrees or more in half a minute.** It does not hide turns: 1.4 degrees a minute come back as 1.30 and 1.23 ([output](../../experiments/recorder-turns/after-planted.txt)). Our first idea, that the ship must be heard within 5 degrees of its place, does hide them (0.88 and 1.05), so we dropped it.
 - **Hatteras 2018-2019 stays open even so:** 19% of tries reach the score, or 27% with the ships of that recorder alone. The published directions of that season came from a wrong vertical. With those [corrected by @lemonleks](../../tools/whale-minutes.md#which-way-is-up-some-published-directions-were-wrong) there are 20 pairs with +0.58, and it is 6 and 10%.
 - **Virginia Canyons 2018-2019** comes down from 91% to 11%, and to 6% with the corrected directions. So its reading hangs on the rule.
-- **The season of T-1976's own test looks safe:** 1.9% with all ships of the place, and 1 of 2,000 tries with those of its recorder `HAT2018-381`. They leave 0.36 degrees a minute. Turns of 1.0 would reach the score in 18% of tries, turns of 1.4 in 62%.
+- **The season of T-1976's own test looks safe:** 1.9% with all ships of the place, and 0.1% with those of its recorder `HAT2018-381` alone. They leave 0.36 degrees a minute. Turns of 1.0 would reach the score in 21% of tries, turns of 1.4 in 56%.
+- **A slip in our plan, corrected for that season.** The season joins two recorders, and each counts its directions from another zero. Our plan took strangers "of the same place" within 20 degrees, so some came from the other recorder and from another direction. With strangers of the own recorder the plan's number is 4.4%, before 3.9% in 10,000 tries and 3.3% in the 2,000 of the table. No reading changes, and every other season has one recorder ([output](../../experiments/recorder-turns/after-recorder.txt)). @lemonleks [found the same slip](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097534921) in another study.
 - **No recorder turns for good.** At each of the six, two thirds of the passages of a whole season lie within 1.6 degrees of one direction. So it would have to swing to and fro within minutes and always come back. Two to seven passages at each recorder were off by more, mostly by 19 to 157 degrees, and left out by the plan. Most likely another ship was louder.
 
 ## What survives

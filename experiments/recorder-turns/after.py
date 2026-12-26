@@ -2,10 +2,12 @@
 
   python3 after.py look [--ships FOLDER] [--whales FOLDER] [--tries TIMES]      folders as in turns.py
   python3 after.py planted [--ships FOLDER] [--tries TIMES]                     would the new rule hide a recorder that really turns?
+  python3 after.py recorder [--ships FOLDER] [--whales FOLDER] [--tries TIMES]  strangers from the whale's own recorder only
 
 A recorder that turns moves the ship's direction smoothly. If the direction jumps, or lies far from the ship, the recorder heard something else."""
 import argparse
 import multiprocessing
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
@@ -65,16 +67,49 @@ def planted(args):
                 print(f"{name}: turns of {sd:.1f} degrees a minute (standard deviation, {args.tries} times): left over {np.median(got[:, 0]):.2f} by the plan's rule, " + ", ".join(say), flush=True)
 
 
+def same_recorder(real, recordings):
+    """Strangers as in turns.py, but from the recorder that heard the pair. Each recorder counts its bearings from another zero, so between two of them 20 degrees mean nothing."""
+    own = defaultdict(list)
+    for (recording, day), v in recordings.items():
+        own[recording.split(".")[0]] += [(day, w[:, 1].mean(), w) for w in v]
+    return [T.strangers([pair], own[pair[0].split(".")[0]])[0] for pair in real]
+
+
+def recorder(args):
+    """The seasons that join two recorders, with strangers by the plan and from the own recorder."""
+    kept = [r for name, passes in T.load(args.ships).items() if any(name in v for v in T.SITES.values()) for r in looked(name, passes)]
+    for table, site in T.SEASONS:
+        recordings = {k: v for k, v in T.read(args.whales / f"{table}.csv.gz").items() if k[1].startswith(site)}
+        real, all_whales = T.pairs(recordings), [(d, w[:, 1].mean(), w) for (_, d), v in recordings.items() for w in v]
+        heard = defaultdict(int)
+        for (recording, _), v in recordings.items():
+            heard[recording.split(".")[0]] += len(v)
+        print(f"{table} {site}: {len(real)} pairs, whales by recorder {dict(sorted(heard.items()))}")
+        if len(heard) == 1:
+            continue
+        both = {"by the plan": T.strangers(real, all_whales), "of the own recorder": same_recorder(real, recordings)}
+        seen, mine = T.score(real), [r for r in kept if r[0] in T.SITES[site]]
+        for what, near in both.items():
+            print(f"  strangers {what}: {sum(all(n) for n in near)} pairs have one for both whales, {sum(any(n) for n in near)} for at least one")
+        pools = {"no turn": [0.0], "ships by the plan": [r[4] for r in mine], "ships without jumps": [r[4] for r in mine if RULES["no jump"](r)],
+                 "ships without jumps, HAT2018-381 alone": [r[4] for r in mine if RULES["no jump"](r) and r[0] == "HAT2018-381"]}
+        rates = {k: (lambda r, v=v: r.choice(v), args.tries) for k, v in pools.items()}
+        rates.update({f"turns of {sd} degrees a minute": (lambda r, sd=sd: r.normal(0, sd), args.tries // 10) for sd in (0.5, 1.0, 1.4, 2.0)})
+        for what, (rate, times) in rates.items():
+            got = [(T.tries(real, near, rate, times, np.random.default_rng((3294, k))) >= seen).mean() for k, near in enumerate(both.values())]
+            print(f"  {what:40s} as high as the whales in {got[0]:.1%} of {times} with strangers by the plan, in {got[1]:.1%} with those of the own recorder", flush=True)
+
+
 def main():
     ask = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ask.add_argument("what", choices=("look", "planted"))
+    ask.add_argument("what", choices=("look", "planted", "recorder"))
     ask.add_argument("--ships", type=Path, default=T.HERE.parent / "whale-minutes")
     ask.add_argument("--whales", type=Path, default=T.HERE.parent / "adeon")
     ask.add_argument("--tries", type=int, default=0)
     args = ask.parse_args()
-    args.tries = args.tries or {"look": 2000, "planted": 40}[args.what]
-    if args.what == "planted":
-        planted(args)
+    args.tries = args.tries or {"look": 2000, "planted": 40, "recorder": 10000}[args.what]
+    if args.what != "look":
+        {"planted": planted, "recorder": recorder}[args.what](args)
         return
     rows = [r for name, passes in T.load(args.ships).items() for r in looked(name, passes)]
     big = sorted((r for r in rows if abs(r[4]) >= 3), key=lambda r: -abs(r[4]))
