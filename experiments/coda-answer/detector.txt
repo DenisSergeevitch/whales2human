@@ -1,0 +1,9 @@
+Moved moments only, 200 moves. Every row like a coda, asked or not, lowers the other clicks of its seconds
+                       usual             by 3 dB             by 6 dB            by 10 dB            all lost
+silent     +0.1634     (222)   -0.0006     (216)   +0.0035     (205)   +0.0162     (188)   +0.0552     (154)
+pace       -0.0064      (47)   -0.0002      (46)   -0.0015      (45)   -0.0035      (43)   -0.0102      (35)
+head       +2.4129     (204)   +0.0263     (198)   +0.1003     (189)   +0.1740     (173)   +0.0097     (139)
+The first column is the usual value, the others what is added to it. In brackets the cases left.
+
+Wrong directions: a caller heard from another side would pass for a listener that falls silent at its own coda.
+73984 regular intervals of the whales of the tables, 2422 beats missing after steady ones. A click from 15 degrees or more away comes when the beat is due 824 times, half a beat before 761 times, half a beat after 789 times

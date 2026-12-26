@@ -58463,6 +58463,7 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 E=experiments/coda-answer; D=your-folder
 python3 -I $E/answer.py fetch $D
 python3 -I $E/answer.py gate $D          # a minute, six processes, gate.txt
+python3 -I $E/answer.py detector $D      # a quarter of a minute, detector.txt
 python3 -I $E/answer.py rehearse $D      # half a minute, rehearsal.txt and two lists of listeners and courses
 ```
 

@@ -126,7 +126,8 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 - **A shared schedule that changes within seconds.** Rule 9 shows only slow ones.
 - **Whether the listener heard the coda.** We do not know how far away it is.
 - **The choice of the rows.** A coda is easier to find, and its pulses are clearer, when fewer other clicks fall into it. @lemonleks measured the first part: +0.8 points of silence (−2.6 to +3.7, [output](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/hidden.txt)). An excess of 2 points or less would mean nothing.
-- **The detector** makes no silence of its own: codas added to the sound changed the rate by +0.3 points ([T-3099](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/inject.txt)). This was not tried for loudness.
+- **The detector** makes no silence of its own: codas added to the sound changed the rate by +0.3 points ([T-3099](https://github.com/lemonleks/whales2human/blob/6fb92ad540/experiments/coda-listeners/inject.txt)). For the other questions we asked it at moved moments ([detector.txt](detector.txt)). If every coda made the detector 10 dB deafer to all others for its seconds, the pace would change by −0.4%, loudness by 0.2 dB and silences by +1.6 points. If it lost all other clicks of these seconds, silences would rise by 5.5 points.
+- **A wrong direction** would make a caller pass for a listener that falls silent at its own coda. It is rare: when a beat of a steady whale was missing, 2,422 times, a click from 15 degrees or more away came at the moment it was due 824 times, and 761 and 789 times half a beat before and after.
 - **A silence is a direction without clicks.** The whale may have turned its beam away. That is why silent and head belong together.
 - **A change would be a link in time at one place.** It would not show what a coda means.
 
@@ -143,12 +144,14 @@ All numbers are from moved moments ([gate.txt](gate.txt), seed in the program). 
 python3 -m pip install numpy scipy duckdb
 python3 -I experiments/coda-answer/answer.py fetch ~/coda-answer      # 222 MB, from two releases of @lemonleks
 python3 -I experiments/coda-answer/answer.py gate ~/coda-answer       # a minute, six processes
+python3 -I experiments/coda-answer/answer.py detector ~/coda-answer   # a quarter of a minute
 python3 -I experiments/coda-answer/answer.py rehearse ~/coda-answer   # half a minute
 ```
 
 ## Changes since the plan is public
 
-Both on 26 December 2026, 05:24 UTC, less than half an hour after the [first version](https://github.com/sergey-nechaev/whales2human/blob/2fcc9db3819ef054e4b171845a4638904ddfa883/experiments/coda-answer/plan.md). We found them ourselves. No true moment had been looked at.
+All on 26 December 2026, after the [first version](https://github.com/sergey-nechaev/whales2human/blob/2fcc9db3819ef054e4b171845a4638904ddfa883/experiments/coda-answer/plan.md) of 05:08 UTC. We found them ourselves. No true moment had been looked at.
 
-- **17 of 280 rows left the list.** Rows whose caller is known by the place now need a mark for sperm whales near them. Before, all 87 were asked and we reckoned with 62 of 100. Two rows on a day of other animals are out as well. The test did not become weaker.
-- **A fault in the program.** It would have stopped with an error at the reading "a change". No rule changed.
+- **05:24 UTC: 17 of 280 rows left the list.** Rows whose caller is known by the place now need a mark for sperm whales near them. Before, all 87 were asked and we reckoned with 62 of 100. Two rows on a day of other animals are out as well. The test did not become weaker.
+- **05:24 UTC: a fault in the program.** It would have stopped with an error at the reading "a change". No rule changed.
+- **05:36 UTC: what the detector could do** to silences, pace and loudness is worked out, in place of the words "this was not tried for loudness", and how often it takes a wrong direction. No rule and no row changed.

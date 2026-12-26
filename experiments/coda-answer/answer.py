@@ -6,10 +6,11 @@ Every rule is in plan.md.
                                              make rows.csv from the lists of T-3099 and T-3090 and the hours in which JASCO marked sperm whales
   answer.py fetch FOLDER                     the click tables of @lemonleks, checked against inputs.csv; keeps the recordings with a coda
   answer.py gate FOLDER                      how many cases there are and what can be found: moved moments and planted answers only
+  answer.py detector FOLDER                  what a detector would do that hears less while a coda lasts: moved moments only
   answer.py rehearse FOLDER                  the whole score with one of the moves in place of the true moments
   answer.py score FOLDER                     the planned score, once, not before 27 December 2026, 00:00 UTC
 
-gate and rehearse compute nothing within 20 s of a true moment.
+gate, detector and rehearse compute nothing within 20 s of a true moment.
 """
 import argparse, collections, csv, datetime, gzip, hashlib, io, multiprocessing, os, pathlib, re, urllib.request, zipfile
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"): os.environ.setdefault(k, "1")
@@ -32,8 +33,9 @@ REPLY, SAME = 30.0, 10.0                                   # a listener's own ro
 STEP, HALF, FEW, SPAN = 2.0, 10.0, 5, 60.0                 # course, as in T-3112: s of the grid; half a place; its clicks; s to the next place
 MOVED, HIGH, ALL, RHO = 0.5, 60.0, 60, 0.3                 # degrees between two places; greatest height; clicks of a whale; share of the course before
 MOVES, SEED, JOBS, TRIES = 999, 20261226, 6, 200
+HIDE = 0, 3, 6, 10, np.inf                                 # detector: dB by which a coda lowers the other clicks of its seconds; all are lost
 CRITICS = datetime.datetime(2026, 12, 27, tzinfo=datetime.timezone.utc)    # until then everybody can object to the plan, and nobody scores
-AWAY = 20.0                                                # gate and rehearse leave out moved rows within so many s of the true moment of any row
+AWAY = 20.0                                                # gate, detector and rehearse leave out moved rows within so many s of the true moment of any row
 QUESTIONS = dict(silent="falls silent", pace="changes its pace", head="turns its head", course="turns towards the caller")
 LIMIT = dict(silent=0.10, pace=0.06, head=0.7, course=0.25)    # what "no change" leaves open: share of listeners; pace; dB; share of whales that turn straight
 COLUMNS = {"silent": (1, 0), "pause": (2, 0), "pace": (3, 4), "pace before": (5, 6), "head": (7, 8), "reply": (9, 0), "reply of the silent": (10, 1)}
@@ -123,7 +125,7 @@ class Recording:
         self.recorder, self.name, self.rows, self.end = recorder, name, [r for r in rows if not r["out"]], float(rows[0]["seconds"]); col = lambda k, r: np.array([float(x[k]) for x in r])
         t, v, w = z[f"t/{name}"], unit(z[f"b/{name}"], z[f"h/{name}"]), z[f"w/{name}"]; self.clicks = t, v, z[f"l/{name}"]
         self.first, self.last, self.b = (col(k, self.rows) for k in ("first", "last", "bearing")); self.long, self.d = self.last - self.first, unit(self.b, col("height", self.rows))
-        self.steep = np.abs(col("height", self.rows)) >= STEEP; self.every = col("first", rows), unit(col("bearing", rows), col("height", rows))    # every row like a coda, asked or not
+        self.steep = np.abs(col("height", self.rows)) >= STEEP; self.every = col("first", rows), unit(col("bearing", rows), col("height", rows)); self.ends = col("last", rows)    # every row like a coda, asked or not
         self.bout = np.array([not ((self.every[0] < a) & (self.every[0] >= a - BOUT)).any() for a in self.first]); self.real = REAL if recorder in CLOSED else 1.0; self.sealed = True
         self.grid = np.arange(0, self.end + STEP, STEP); self.of = [(t[w == n], v[w == n]) for n in range(int(w.max()) + 1) if (w == n).sum() >= ALL]    # course: the whales of the table
         self.place = np.stack([self.places(*c) for c in self.of]) if self.of else np.zeros((0, len(self.grid), 3))
@@ -191,6 +193,12 @@ class Recording:
                 if kind == "head": l = l + hit * size * rng.choice([-1, 1])
                 stay = ~hit if kind == "silent" else l >= floor; t, v, l = t[stay], v[stay], l[stay]
         return t, v, l
+
+    def deafened(self, move, db):
+        """The clicks as a detector would give them that hears less while a coda lasts. Every row like a coda, asked or not, moves with the rest. In each whole second that it touches, all clicks 6 degrees or more from its direction are so many dB fainter. What sinks below the faintest click of the table is lost."""
+        t, v, l = self.clicks; hit = np.zeros(len(t), bool); second = np.floor(t)
+        for a, z, d in zip(self.every[0], self.ends, self.every[1]): b = (a + move) % self.end; hit |= (second >= np.floor(b)) & (second <= np.floor(b + z - a)) & (v @ d <= COS6)
+        stay = np.where(hit, l - db, l) >= l.min(); return t[stay], v[stay], np.where(hit, l - (db if np.isfinite(db) else 0), l)[stay]
 
     def look(self, move, early=False, clicks=None):
         """Every listener at every row: row, its beginning, direction, pace, silence, change of loudness, change of pace and the one before, own row like a coda.
@@ -261,6 +269,10 @@ def measure(job):
 
 def plant(job):
     r, moves, kind, share, size, seed = job; return np.stack([r.steady(m, clicks=r.planted(m, kind, share, size, np.random.default_rng((seed, k)))) for k, m in enumerate(moves)])
+
+
+def deafen(job):
+    r, moves = job; return np.stack([[r.steady(m, clicks=r.deafened(m, db)).sum(0) for m in moves] for db in HIDE])
 
 
 def table(got, group, question, rows=None):
@@ -364,6 +376,31 @@ def listing(data, moves, what):
         with open(HERE / f"{what}-{name}.csv", "w", newline="") as f: w = csv.writer(f, lineterminator="\n"); w.writerow(head.split()); w.writerows(rows)
 
 
+def aside(r):
+    """Does a missing beat of a whale come from another side? Whales of the table, 20 s or more from every row like a coda. The three intervals before are within 10% of the median m of the eleven around, the next is 1.75 m or longer. The beat is due in its middle, or m after the last click if it is 2.25 m or longer. Clicks within 4% of m of that moment, and of the moments half a beat before and after.
+    Regular intervals, beats missing, and how often a click from 15 degrees or more away came: when due, before, after."""
+    t, v, _ = r.clicks; n = np.zeros(5)
+    for q, u in r.of:
+        x = np.diff(q)
+        for i in range(5, len(x) - 5):
+            m = np.median(x[i - 5:i + 6])
+            if not PACE[0] <= m <= PACE[1] or np.abs(q[i] - r.every[0]).min() < AWAY: continue
+            n[0] += abs(x[i] / m - 1) <= REGULAR
+            if x[i] < 1.75 * m or (np.abs(x[i - 3:i] / m - 1) > 0.1).any(): continue
+            beat = x[i] / 2 if x[i] < 2.25 * m else m; n[1] += 1
+            for k, at in enumerate((q[i] + beat, q[i] + beat / 2, q[i] + beat * 1.5)): a, b = np.searchsorted(t, (at - 0.04 * m, at + 0.04 * m)); n[2 + k] += any(w @ u[i] <= np.cos(np.radians(APART)) for w in v[a:b])
+    return n
+
+
+def detector(data, pool):
+    """If each coda made the detector deaf to the others for its seconds, how far would the usual values shift?"""
+    got = sum(pool.map(deafen, [(r, m[:TRIES]) for r, m in zip(data, draw(data, True))], chunksize=1)); print(f"Moved moments only, {TRIES} moves. Every row like a coda, asked or not, lowers the other clicks of its seconds\n{'':8s}" + "".join(f"{'all lost' if db == np.inf else f'by {db} dB' if db else 'usual':>20s}" for db in HIDE))
+    for q in ("silent", "pace", "head"):
+        a, b = COLUMNS[q]; x = got[:, :, a].sum(1) / got[:, :, b].sum(1); print(f"{q:8s}" + "".join(f"{f'{v:+.4f}' if k == 0 else f'{v - x[0]:+.4f}':>10s}{f'({n:.0f})':>10s}" for k, (v, n) in enumerate(zip(x, got[:, :, b].mean(1)))))
+    print("The first column is the usual value, the others what is added to it. In brackets the cases left.")
+    beats, missing, due, before, after = sum(map(aside, data)); print(f"\nWrong directions: a caller heard from another side would pass for a listener that falls silent at its own coda.\n{beats:.0f} regular intervals of the whales of the tables, {missing:.0f} beats missing after steady ones. A click from {APART:.0f} degrees or more away comes when the beat is due {due:.0f} times, half a beat before {before:.0f} times, half a beat after {after:.0f} times")
+
+
 def reading(q, j, b, w, c, corrected, limit):
     """The first line of the table in plan.md that applies. j: the score; b: before the coda; w: without the largest encounter; c: after callers with pulses"""
     more = dict(silent=("falls silent more often", "falls silent less often"), pace=("clicks more slowly", "clicks faster"), head=("its loudness changes more", "its loudness changes less"), course=("turns towards the caller", "turns away from the caller"))
@@ -399,12 +436,12 @@ def score(data, group, pool, rehearsal=False):
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument("step", choices=("list", "fetch", "gate", "rehearse", "score")); p.add_argument("path", nargs="+", type=pathlib.Path); a = p.parse_args()
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument("step", choices=("list", "fetch", "gate", "detector", "rehearse", "score")); p.add_argument("path", nargs="+", type=pathlib.Path); a = p.parse_args()
     if a.step == "list": return make_list(*a.path)
     if a.step == "fetch": return fetch(a.path[0])
     if a.step == "score" and datetime.datetime.now(datetime.timezone.utc) < CRITICS: raise SystemExit(f"Not before {CRITICS:%d %B %Y, %H:%M} UTC: see plan.md")
     data = load(a.path[0]); group = encounters(data)
-    with multiprocessing.Pool(JOBS) as pool: gate(data, group, pool) if a.step == "gate" else score(data, group, pool, a.step == "rehearse")
+    with multiprocessing.Pool(JOBS) as pool: gate(data, group, pool) if a.step == "gate" else detector(data, pool) if a.step == "detector" else score(data, group, pool, a.step == "rehearse")
 
 
 if __name__ == "__main__": main()
