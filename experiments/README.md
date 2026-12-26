@@ -735,6 +735,8 @@ per-call columns and the summary header for the aggregate rows.
 
 ## Paired spacing prefix audit
 
+[T-3489 · Focal distance on two moving receivers](focal-radius/README.md) · [Result](../theories/current/focal-radius.md). Check a three-mark acceleration bound against direct and reflected paths on all 226 pairs, then omit calibration blocks.
+
 [T-2913 annotation deadline result](../theories/failed/paired-spacing-prefix.md) · [Frozen plan](recheck-paired-spacing-prefix/plan.md)
 
 Use the locally obtained [ledger-pinned S19A CSV](../SOURCES.md#s19a-retagged-deployment) as RETAG.csv. Both commands require Python 3 and its standard library. Run from the repository root.

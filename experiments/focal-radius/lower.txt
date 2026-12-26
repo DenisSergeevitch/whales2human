@@ -1,0 +1,33 @@
+pool (282, 283) matched 238 retained 226 series 42
+positive links 16 pairs 70 pressure 1149 1149
+key link, sizes, raw elapsed edges 2186 2473 5 5 [(0, 0)]
+direct
+self 1.687366085 indices (183,) a_line_ordinal (2199, 0)
+speed 1.676758198 indices (183, 183) a_line_ordinal (2199, 0) (2199, 0)
+chord 3.068932297 indices (138, 139, 140) a_line_ordinal (2185, 4) (2186, 0) (2187, 2)
+extra_b
+self 1.463116085 indices (183,) a_line_ordinal (2199, 0)
+speed 1.453255698 indices (183, 183) a_line_ordinal (2199, 0) (2199, 0)
+chord 2.844682297 indices (138, 139, 140) a_line_ordinal (2185, 4) (2186, 0) (2187, 2)
+wide
+self 0.192370414 indices (183,) a_line_ordinal (2199, 0)
+speed 0.181762512 indices (183, 183) a_line_ordinal (2199, 0) (2199, 0)
+chord 1.568953292 indices (138, 139, 140) a_line_ordinal (2185, 4) (2186, 0) (2187, 2)
+indirect_b
+self 1.687366085 indices (183,) a_line_ordinal (2199, 0)
+speed 1.676758198 indices (183, 183) a_line_ordinal (2199, 0) (2199, 0)
+chord 3.068932297 indices (138, 139, 140) a_line_ordinal (2185, 4) (2186, 0) (2187, 2)
+without_2186
+self 1.687366085 indices (183,) a_line_ordinal (2199, 0)
+speed 1.676758198 indices (183, 183) a_line_ordinal (2199, 0) (2199, 0)
+chord 1.556561844 indices (185, 186, 187) a_line_ordinal (2199, 2) (2199, 3) (2199, 4)
+chord times_s 2.8918083 1.1686334
+peak lower_upper_at_3m_margin_m 13.474720797 13.336395118 0.138325680
+this chord alone reaches 3m at accel_m_s2 2.040931251 or mu_ms 0.522977754
+single deletions unchanged outside [2185, 2186, 2187]
+drop 2185 1.687366085 (183,)
+drop 2186 1.687366085 (183,)
+drop 2187 1.687366085 (183,)
+intercept_shift_ms 755/16384 3025/65536
+shift endpoints 0.046081543 0.046157837
+radius endpoints 3.000040390 2.999926331

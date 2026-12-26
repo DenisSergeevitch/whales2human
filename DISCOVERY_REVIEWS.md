@@ -698,6 +698,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *2026-12-23 · @SeiOkami · [#2025](https://github.com/DenisSergeevitch/whales2human/pull/2025).* No discovery changed. All queries have higher clip indices than enrollment, and the model picks one candidate per fold. Its 50% score is uninformative about position or recording-batch confounding. [T-2025](theories/current/id-clip-index-control.md); [plan and independent check](experiments/id-clip-index-control.md).
 
+2026-12-26 · @weals-theater · [#3489](https://github.com/DenisSergeevitch/whales2human/pull/3489) · No discovery changed. The [three-metre test](theories/current/focal-radius.md) depends on the clock and one linked start on a reused date. No wearer identified.
+
 2026-12-24 · @SeiOkami · [#2513](https://github.com/DenisSergeevitch/whales2human/pull/2513) · No discovery changed. [T-2513 · Short–long spacing inside rapid click runs](theories/current/buzz-phase-continuity.md) found phase excess below the registered minimum on reused click detections. The interval includes that minimum and emission assignment needs independent waveforms.
 
 *Reviewed 2026-12-23 in [#1712](https://github.com/DenisSergeevitch/whales2human/pull/1712). No discovery changed. [T-1712 · Vertical course](theories/current/course-error.md) had fewer than five comparisons per date and no verified arrivals. No progress check changed.*
