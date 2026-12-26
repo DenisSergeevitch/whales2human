@@ -260,7 +260,9 @@ def score(model, rows, cluster_key, rng, shuffle=True):
         ge = 0
         for _ in range(NSHUF):
             xs = x.copy().astype(float)
-            for u in set(units):
+            # post hoc fix (2026-12-26, after the first score): sorted order, so
+            # the random stream does not depend on Python's string hashing.
+            for u in sorted(set(units)):
                 idx = np.where(units == u)[0]
                 xs[idx] = rng.permutation(xs[idx])
             if model.per_event(rows, xs).mean() >= d.mean():

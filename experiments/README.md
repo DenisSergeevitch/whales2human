@@ -1783,6 +1783,18 @@ and only B line 1482 reversing the sign when removed.
 
 [T-2908 · Can three acoustic cues correct the last caller without losing more stays?](voice-vote/README.md) · [Result](../theories/failed/voice-vote.md)
 
+## Overlap carry-over between changes of voice
+
+[Result](../theories/failed/overlap-carry.md) · [Plan](exchange-overlap-carry/plan.md). Python 3.10+ with numpy, scipy and xlrd. `$D` holds `S01/sperm-whale-dialogues.csv` and the 17 S04 worksheets named in the plan; `score.py` checks them against [inputs.sha256](inputs.sha256). Each script writes its own file.
+
+```sh
+python3 -I experiments/exchange-overlap-carry/score.py --data "$D" --out result.json
+python3 -I experiments/exchange-overlap-carry/check.py --data "$D" --result result.json --out check.json
+python3 -I experiments/exchange-overlap-carry/diag.py --data "$D" --out diag.json
+```
+
+Expect `verdict FAILED may gain -0.002100245628220276`, then `PASS FAILED` with a difference below 1e-8, and the post hoc gains over a constant (May: cue alone +0.0030, rival +0.0431). Compare the files with the committed ones in `exchange-overlap-carry/`.
+
 ## T-3008 · Two clocks for a return
 
 [Replay and six checks](restart-clock/README.md) · [Retired forecast](../theories/failed/restart-clock.md). S19A, S01 and S04. On the same May labels the four-second difference is +15.28 percentage points pooled and +0.60 within sheets.

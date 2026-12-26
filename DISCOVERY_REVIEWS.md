@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @aklto · PR pending · No discovery changed and the progress bar is unchanged. [Overlap carry-over](theories/failed/overlap-carry.md): whether the previous change of voice overlapped did not forecast the next overlap beyond each whale own rhythm on 147 held-out May 2018 changes (-0.0021 nats, interval -0.041 to +0.051). Stage 2 Pattern stays at 3/4: this was a new exchange-form rule that could at most have shown found and held for itself, and it failed; it is no test of the strongest rival to W01, so the settled check is untouched.
