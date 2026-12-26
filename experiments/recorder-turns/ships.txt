@@ -1,0 +1,36 @@
+recorder      north   passages  left out | usable stretches, passages, ships, days | left over, degrees a minute: root mean square, 68% within, largest
+BLE2017-501     8.7         5         0  |      3         3      2     2          | too few
+BLE2018-384  -132.5        14         0  |     19        10      7     4          | 15.95  0.68  69.45
+BLE2018-508    57.0         4         0  |      8         4      3     3          | too few
+BLE2019-705   111.6        11         0  |     13         6      6     6          | 0.25  0.21  0.63
+CHB2018-493   116.1        18         6  |     19         7      6     6          | 5.55  0.61  23.92
+CHB2018-507   -42.7        22         2  |      8         5      4     4          | 0.89  0.89  1.33
+CHB2019-706   119.9        19         8  |     21        13      9     9          | 0.56  0.54  1.12
+HAT2017-509  -178.5        28         2  |      5         5      4     4          | too few
+HAT2018-381     6.6        32         6  |     20        14     13     9          | 0.36  0.25  1.04
+HAT2018-501  -128.7        29         6  |     16         8      7     5          | 1.41  0.84  4.64
+HAT2019-378  -176.5        26         4  |      4         3      3     3          | too few
+JAX2017-504   134.1        20         3  |      6         6      4     3          | too few
+JAX2018-494  -148.8        30         0  |     48        19     16    12          | 1.04  0.59  5.33
+JAX2018-511   -56.2        39         4  |     25        16     11     9          | 4.70  0.40  23.43
+JAX2020-495    25.0        24         2  |     15         9      8     7          | 3.58  0.63  11.09
+SAV2018-509   -93.1        12         0  |     12         8      7     7          | 0.52  0.44  1.10
+VAC2018-510  -148.8        25         7  |     13         8      6     5          | 0.92  0.41  2.26
+VAC2019-510   137.7        11         6  |      8         5      5     4          | 5.54  5.23  12.25
+WIL2017-511  -105.4        12         5  |      1         1      1     1          | too few
+WIL2018-504    26.5        22         0  |      7         5      4     3          | too few
+WIL2019-532    63.2        24         2  |     12         8      7     6          | 1.28  0.82  3.70
+
+all stretches, by how much a ship misplaced by 100 m and 15 s would change the drift
+  all recorders    0 to 0.1   139 stretches: 68% within 0.55, root mean square 6.36, largest 69.45
+  all recorders  0.1 to 0.2   144 stretches: 68% within 0.57, root mean square 2.56, largest 23.43
+  all recorders  0.2 to 0.5   180 stretches: 68% within 0.73, root mean square 1.17, largest 8.11
+  all recorders  0.5 to 1     107 stretches: 68% within 1.03, root mean square 1.10, largest 3.25
+  all recorders    1 to 2      74 stretches: 68% within 1.11, root mean square 1.19, largest 2.89
+  all recorders    2 to inf    87 stretches: 68% within 1.40, root mean square 5.27, largest 46.06
+  HAT2018-381      0 to 0.1     6 stretches: 68% within 0.23, root mean square 0.21, largest 0.37
+  HAT2018-381    0.1 to 0.2    14 stretches: 68% within 0.40, root mean square 0.40, largest 1.04
+  HAT2018-381    0.2 to 0.5    20 stretches: 68% within 0.73, root mean square 0.76, largest 1.95
+  HAT2018-381    0.5 to 1      14 stretches: 68% within 0.79, root mean square 0.91, largest 1.91
+  HAT2018-381      1 to 2      17 stretches: 68% within 1.63, root mean square 1.48, largest 2.89
+  HAT2018-381      2 to inf    16 stretches: 68% within 0.85, root mean square 1.34, largest 4.05
