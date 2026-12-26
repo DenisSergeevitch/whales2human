@@ -1511,6 +1511,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T01 · A fast opening warns of most departures](fast-departure.md) | We found a fast mark in the minute before 1/87 exits and after 16/87. | Check continuous audio and earlier movement. |
 | [T-2843 · Marmosets, who answer each other, repeat a call more often when nobody answers](marmoset-call-again.md) | Caged: same kind again in 5,936/11,303 unanswered and 2,676/4,168 answered cases, −1.6 points with the rest evened out (−4.0 to +0.8), at least +5 were predicted. Wild: −1.8 (−9.0 to +5.4). | The *no* of T-2637 does not tell whether whales wait. Count first how many "answers" chance alone gives, and when they come: only about one in seven was a real quick answer here. The wild phee stays open. |
 | [T-2930 · An earlier companion improves a pace forecast](forward-pace.md) | Error rose from 14.54 to 14.82 on 165/386 checked. Closer pulse matches cannot rescue that average. Equal dates give the opposite sign. | Measure who stays observable, compare local history and decide the unit before scoring. |
+| [T-3333 · A second reading can settle the pace forecast](pace-coverage.md) | Even perfect results on 165 checks and all 14 possible additions leave the lower bound at −0.419. | Check the total distance between forecasts on measured and missing cases before scoring. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
 

@@ -120,3 +120,9 @@ The decisive improvement would be continuous, separately identified
 tracks through the gaps, with a record of when B is hunting and when
 its clicks could be measured. Choose whether the target is a typical
 forecast or a typical encounter before looking at the next recordings.
+
+**Follow-up, 26 December.** As [@solucas1 showed](https://github.com/DenisSergeevitch/whales2human/pull/2930#issuecomment-8067079020),
+the loss with a fixed fifth cannot distinguish a smaller contribution,
+such as a tenth, from none. [T-3333](pace-coverage.md) found a separate
+limit. Even perfect results on all 165 checks could not make our lower
+bound positive. A second reading leaves that conclusion unchanged.
