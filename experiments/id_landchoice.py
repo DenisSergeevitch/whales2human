@@ -38,6 +38,15 @@ for day in sorted({r['day'] for r in rows}):
         j = r['j']
         assert np.diff(np.sort(err)).min() > 1e-10
         c['correct'] += int(err.argmin() == j and err[j] <= 15)
+        c['first'] += int(j == 0)
+        donors = [q['x'] for q in test.values() if q['day'] == day and pair(q) != pair(r)]
+        assert donors
+        hits = 0
+        for direction in rot.apply(donors):
+            angles = np.degrees(np.arccos(np.clip(y @ direction, -1, 1)))
+            gap = np.partition(angles, 1)[1] - angles.min()
+            hits += int(gap > 1e-10 and angles.argmin() == j and angles[j] <= 15)
+        c['donor_expected'] += hits / len(donors)
         err[j] = np.inf
         k = err.argmin()
         if err[k] > 15:
@@ -56,7 +65,7 @@ for day in sorted({r['day'] for r in rows}):
         c['both'] += int(same and other)
         c['neither'] += int(not (same or other))
 
-fields = 'queries correct held issued same other both neither'.split()
+fields = 'queries correct held issued same other both neither first donor_expected'.split()
 with (here/'id-landchoice.csv').open('w', newline='') as f:
     out = csv.writer(f, lineterminator='\n')
     out.writerow(['day', *fields])

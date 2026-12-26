@@ -8,8 +8,17 @@ import sys
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-DIGEST = '7a3dbc588aaf0b9dd50f19dc0c28492237ccbbf1a70993ae8d0488f14b58b81e'
+DIGEST = '3b57aed565b2ca898597ac6dd919ffc93aa2cbbc6ce7eb1c9e8af55b40d3eb2c'
 
+
+
+def check_roster(data):
+    # Allow roundoff across BLAS implementations in the local intermediate.
+    rows = json.loads(data)
+    for r in rows:
+        for v in [r['x'], *r['ys']]:
+            v[:] = [round(x, 9) or 0. for x in v]
+    return sha256(json.dumps(rows, sort_keys=True).encode()).hexdigest()
 
 def unit(v):
     x = np.asarray(v, float)
@@ -101,7 +110,7 @@ def summary(scope, date, rows):
 
 
 def main(path):
-    if sha256(path.read_bytes()).hexdigest() != DIGEST:
+    if check_roster(path.read_bytes()) != DIGEST:
         raise ValueError('Check roster version')
     rows = score(json.loads(path.read_bytes()))
     results = [summary('pooled', 'all', rows)]

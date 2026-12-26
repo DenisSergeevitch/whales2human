@@ -86,3 +86,13 @@ python3 -IB experiments/id_landmatch.py "$f"
 python3 -IB experiments/id_landcheck.py "$f"
 git diff --exit-code -- experiments/'id-land*.csv'
 ```
+
+## Follow-up with separately formed lists
+
+[On 102 different file pairs](../../experiments/id-landcal.md), a 3D
+rotation recovered 88 timing links but the 15° rule accepted 72
+substitutes. Calibrating on other dates yielded 60 correct, eight
+wrong, 34 holds and nine substitutes. Removing November 2 raised
+the substitute rate above 10%. The same detections still determine
+both the timing labels and directions. These recordings overlap
+the earlier work and provide no independent animal labels.
