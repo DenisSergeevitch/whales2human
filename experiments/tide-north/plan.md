@@ -101,3 +101,17 @@ Heard and fitted on 26 December 2026 at 11:36 UTC, 15 minutes after [the commit 
 This fit holds the first dates too, as planned, with the two ships that had hinted at -152. On the 81 new dates alone nine other ships give -141 ± 1 (15 of 21 recordings). That check was not planned.
 
 All three together, which has no vote: mean -15 degrees (-38 to +10), by all conditions of the rule the same way as the current ([output](all-three.txt)).
+
+## Added after the score: the axes of the model
+
+*26 December 2026, 15:55 UTC.* The table of the tide that this plan names gives the current along the axes of the model's grid. We and its author took them for east and north. At this station the grid lies turned by 31.99 degrees, as `angle` in the model's own files says. @abarsegov found it and [told us](https://github.com/DenisSergeevitch/whales2human/pull/3356#issuecomment-8096803772) at 15:39 UTC. We turned the table and ran everything again. Rules, whales and ships are the same.
+
+| | As first scored | With true axes |
+| --- | ---: | ---: |
+| `2023` | +7 | +39 |
+| `2024` | -24 | +8 |
+| Mean | -8 (-34 to +18) | +24 (-3 to +50) |
+| Without the busiest weeks | -7 | +25 |
+| `2022`: north foretold | -168, 27 degrees off | -137, 5 degrees off |
+
+The answer by the rule is the same, and the forecast holds as before. All numbers further up are as first written. The [first outputs](first-outputs.txt) are kept.

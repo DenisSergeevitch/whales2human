@@ -13,7 +13,7 @@ import numpy as np
 import tide_north as T
 
 HERE = pathlib.Path(__file__).resolve().parent
-MODELS = {"model of the plan": "tides.json", "second model, middle water": "tides-necofs.json", "second model, near the floor": "tides-necofs-bottom.json"}
+MODELS = {"second model, middle water": "tides-necofs.json", "second model, near the floor": "tides-necofs-bottom.json"}  # these count east and north already
 REPS = 2000
 LEAN = 10  # degrees
 
@@ -132,8 +132,9 @@ def draw(models, found):
 
 
 if __name__ == "__main__":
-    load = lambda f: np.array([*(t := json.loads((HERE.parent / "tide" / f).read_text()))["u"]["M2"], *t["v"]["M2"]])
-    models, found = {k: load(f) for k, f in MODELS.items()}, {}
+    parts = lambda t: np.array([*t["u"]["M2"], *t["v"]["M2"]])
+    tide, found = T.model(), {}
+    models = {"model of the plan": parts(tide)} | {k: parts(json.loads((HERE.parent / "tide" / f).read_text())) for k, f in MODELS.items()}
     for name, m in models.items():
         to, hour, ratio, way, _ = path(m)
         print(f"{name}: strongest towards {to:.0f} degrees from north at hour {hour:.1f}, shortest over longest {ratio:.2f}, {way}")
@@ -148,7 +149,6 @@ if __name__ == "__main__":
                 f"    likeness with the {name} {r:.2f} (95% above {low:.2f}). A path at random is as alike in {(np.arccos(r) - r * np.sqrt(1 - r * r)) / np.pi:.1%}"
             )
         found[season] = w
-    tide = json.loads((HERE.parent / "tide" / "tides.json").read_text())
     for word in sys.argv[1:]:
         season, north, sense = word.split(":")
         rock(season, float(north), int(sense), tide)

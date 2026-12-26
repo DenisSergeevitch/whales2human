@@ -20,6 +20,7 @@ M2 = 12.4206012  # hours
 FEWEST, CUT, LEAST = 4, 3.0, 0.05  # minutes with a bearing; largest drift over its error, as in ../adeon/far.py; degrees of scatter
 SEASONS = ("2022", "2023", "2024")
 NEAR, HALF = 45, 90  # degrees
+GRID = 31.99  # degrees. The table of the tide counts along the axes of the model's grid. At this station they lie turned by so much, says "angle" in the model's own files
 
 
 def turn(a):
@@ -54,6 +55,13 @@ def whales(season):
         ) / np.timedelta64(1, "h")
         out.append((begin + t0 / 60, b.mean(), np.clip(slope / error, -CUT, CUT), error))
     return np.array(out).T
+
+
+def model():
+    """The main lunar tide of ../tide/tides.json, with the axes turned to true east and north. Until 26 December, 15:42 UTC, the axes of the grid passed for these (@abarsegov found it)"""
+    tide, a = json.loads((HERE.parent / "tide" / "tides.json").read_text()), np.radians(GRID)
+    u, v = (np.array(tide[k]["M2"]) for k in "uv")
+    return {"u": {"M2": u * np.cos(a) - v * np.sin(a)}, "v": {"M2": u * np.sin(a) + v * np.cos(a)}}
 
 
 def flow(tide, h):
@@ -108,7 +116,7 @@ def answer(recorders, drifts, norths, errors, reps, rng):
 
 
 def plant():
-    tide, rng = json.loads((HERE.parent / "tide" / "tides.json").read_text()), np.random.default_rng(3356)
+    tide, rng = model(), np.random.default_rng(3356)
     data = [whales(s) for s in SEASONS]
     recorders = [Recorder(tide, h, b) for h, b, *_ in data]
     along = np.linalg.svd(np.array([tide[k]["M2"] for k in "uv"]))[0][:, 0]  # the long axis of the tide, which is that of the channel
@@ -146,7 +154,7 @@ def plant():
 
 
 def score(given):
-    tide, words = json.loads((HERE.parent / "tide" / "tides.json").read_text()), sorted(w.split(":") for w in given)
+    tide, words = model(), sorted(w.split(":") for w in given)
     seasons, senses = [w[0] for w in words], [int(w[3]) for w in words]
     if len(set(seasons)) < len(seasons) or not set(seasons) <= set(SEASONS) or not set(senses) <= {1, -1}:
         sys.exit("each season once, and a sense of 1 or -1")
