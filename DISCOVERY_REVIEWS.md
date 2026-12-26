@@ -647,6 +647,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *2026-12-22 · @Nafarion · [#1707](https://github.com/DenisSergeevitch/whales2human/pull/1707). No discovery changed. [Return to earlier timing](theories/failed/phase-return.md) tested between-series offsets and tempo. No prediction cleared the local timing control.*
 
+2026-12-24 · @SeiOkami · [#2515](https://github.com/DenisSergeevitch/whales2human/pull/2515) · No discovery changed. The [Map Task gaze comparison](experiments/maptask-look-up/report.md) stopped before outcome scoring. A review recount found 1,094/1,100 eye-contact look-ups within 0.1 ms of a timed-unit boundary under the adjacent-mark rule. The released timing cannot support the forecast.
+
 *Reviewed 2026-12-22 in [#1616](https://github.com/DenisSergeevitch/whales2human/pull/1616). No discovery changed and the progress bar is unchanged. [Loudness in company](theories/current/louder.md) is not shown on four whales off Dominica and in one encounter off Hawaii. A rise of more than about 3 dB in the measured level is unlikely. Revised after review: nine calls credited to two whales are left out, and the claims are limited to the measured level.*
 
 2026-12-24 · @SeiOkami · [#2516](https://github.com/DenisSergeevitch/whales2human/pull/2516) · No discovery changed. [Bounded date reweighting](experiments/galapagos-date-weight.md) left a +1.84-point short-coda difference on the frozen 103-date historical subset at twofold weights. The year-block resampling range crossed zero. A [post-review check](experiments/galapagos-date-weight.md#post-review-historical-coverage) on all 123 #201 dates gave −0.05 points at twofold weights.
