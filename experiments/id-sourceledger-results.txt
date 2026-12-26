@@ -1,0 +1,23 @@
+tables and keys 3933 8719 1375 1375 6 0
+spectral tables disagreement 0 {'whale': 0, 'focal': 0, 'codatype': 0, 'handv': 0}
+photo range 2005-01-15 2016-05-19
+flags Counter({('0.0', False, False): 2353, ('1.0', True, True): 1423, ('', False, False): 157})
+spectral named/focal Counter({('True', True): 1267, ('True', False): 108})
+catalogue Counter({(True, True, True): 3747, (True, True, False): 27})
+md_join Counter({(True, True, True, True): 1259, (True, False, False, True): 59, (False, False, False, True): 47, (True, True, True, False): 4})
+REC 233 ambiguous 0
+named IDs 14 aliases [] []
+named 1376 14 {'5151': 3, '5759': 3, '5981': 2, '5979': 2, '5987': 2}
+aligned 1263 13 {'5151': 3, '5759': 3, '5981': 2, '5979': 2, '5987': 2}
+catalogue 1259 13 {'5151': 3, '5759': 3, '5981': 2, '5979': 2, '5987': 2}
+pix_id 21 14 {'5151': 3, '5759': 3, '5981': 2, '5979': 2, '5987': 2}
+spectral unjoined Counter({('2-NOISE', '5133', 'NALGENE'): 3, ('1-NOISE', '5133', 'NALGENE'): 1, ('2-NOISE', '5133', ''): 1, ('1-NOISE', '5151', ''): 1})
+spectral missing names Counter({'sw119a': 59, 'sw103a': 47})
+catalogue missing Counter({'sw061b': 67, 'sw085a': 17, 'sw091a': 16, 'sw090b': 15, 'sw106a': 9, 'sw090a': 8, 'sw106b': 7, 'sw078a': 4, 'sw078c': 4, 'sw133b': 4, 'sw100b': 3, 'sw078b': 2, 'sw134a': 2, 'sw100a': 1})
+catalogue disagreements Counter({(False, True): 27})
+days 14 same date clocks 23 multiple tag days 8
+repeat sessions 12 dates 10 events 576 later sessions 7 later events 400
+photo calendar vs DateTime {'kept': 1, 'reviewed_ID_NO_PICS': 1} named presence changes 0
+named deployments/dates 21 13
+repeated before catalogue filter 577
+name/focal pass without duration 1263

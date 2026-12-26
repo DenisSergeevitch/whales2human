@@ -1,0 +1,17 @@
+cut,mode,status,n,clock_known,hit_min,hit_max,wrong_min,wrong_max,multi_min,multi_max,empty_min,empty_max
+128,prefix,all,12,11,0,4,0,0,0,0,8,12
+128,prefix,return,4,3,0,4,0,0,0,0,0,4
+128,prefix,first,7,7,0,0,0,0,0,0,7,7
+128,prefix,lost,1,1,0,0,0,0,0,0,1,1
+128,anyorder,all,12,11,0,4,0,0,0,0,8,12
+128,anyorder,return,4,3,0,4,0,0,0,0,0,4
+128,anyorder,first,7,7,0,0,0,0,0,0,7,7
+128,anyorder,lost,1,1,0,0,0,0,0,0,1,1
+16,prefix,all,19,18,0,5,0,3,0,1,11,19
+16,prefix,return,6,5,0,5,0,1,0,1,0,6
+16,prefix,first,12,12,0,0,0,2,0,0,10,12
+16,prefix,lost,1,1,0,0,0,0,0,0,1,1
+16,anyorder,all,19,18,0,6,0,3,0,1,11,19
+16,anyorder,return,6,5,0,6,0,1,0,1,0,6
+16,anyorder,first,12,12,0,0,0,2,0,0,10,12
+16,anyorder,lost,1,1,0,0,0,0,0,0,1,1
