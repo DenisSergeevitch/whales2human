@@ -1,0 +1,9 @@
+whale: surface minutes with sound, marked, cases, minutes seen, expected
+  sw05_196a: 369, 24, 23, 230, 324.3
+  sw05_199a: 196, 5, 5, 35, 39.4
+  sw05_199b: 225, 8, 5, 135, 76.6
+  sw05_199c: 316, 0, 0, 0, 0.0
+  sw10_147a: 261, 11, 10, 109, 116.4
+  sw10_149a: 183, 3, 3, 24, 23.4
+cases 46, whales 5, seen 533, expected 580.0, score 47.0, chance 0.1324 (seed 7, 50,000), without any one whale at least -47.3, sign-flip 0.5625
+NOT HELD
