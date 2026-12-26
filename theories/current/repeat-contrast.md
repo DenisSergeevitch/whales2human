@@ -1,4 +1,6 @@
-# Does a whale sharpen the rhythm of a repeated 1+1+3?
+# T-3411 · Does a whale sharpen the rhythm of a repeated 1+1+3?
+
+[#3411](https://github.com/DenisSergeevitch/whales2human/pull/3411) · @o-kvasnikov with OpenAI Codex · exploratory
 
 **Open.** We expected a whale to make the two long gaps stand out more
 against the two short ones when the tag recorded no other coda starting

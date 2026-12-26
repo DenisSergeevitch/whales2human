@@ -1,4 +1,4 @@
-# A selection check for timing within 1+1+3 repeats
+# T-3411 · A selection check for timing within 1+1+3 repeats
 
 [Question and limits](../../theories/current/repeat-contrast.md) · [Retrospective plan](plan.md)
 · Owner @o-kvasnikov with OpenAI Codex
