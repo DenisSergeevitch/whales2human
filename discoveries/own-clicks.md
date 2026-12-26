@@ -50,7 +50,7 @@ So we read all the sound once more. Now it ends 21 thousandths of a second (ms) 
 
 **What fails is the hearing, as far as we can see.** 145 of the 151 wrong forecasts fall into Gulf calls that count. In 113 of them the gap is a hole like this one, or may be. In 30 it stands, and the call went on. The longer a row, the more chances to miss a click: in rows that end up with more than 25 clicks 146 of 253 are right, in shorter ones 621 of 665. But at the moment nobody knows how long a row will be. One more look into the gap, with the pace before it, helps a little: 732 of 837 right, 87 of 100 (85 to 91).
 
-**Some right ones are right by luck.** In 83 of 747 W01 spoke at a strange click after the end, which the program dropped later. And a live ear also hears calls that later turn out to be none. 10 more sure forecasts came from such rows. If all of them were wrong, 83 of 100 would stay right. How many more come from sound away from our calls is being read right now, in 200 stretches drawn by lot.
+**Some right ones are right by luck.** In 83 of 747 W01 spoke at a strange click after the end, which the program dropped later. And a live ear also hears calls that later turn out to be none. 10 more sure forecasts came from such rows. If all of them were wrong, 83 of 100 would stay right. Away from our calls hardly any more come: 5 beside 249 in 200 stretches of four minutes drawn by lot, in which we asked at every arrival. If there were as many everywhere and all of them were wrong, too, 81 of 100 would stay right in the Gulf.
 
 ## Why ask
 

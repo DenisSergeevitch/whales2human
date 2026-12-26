@@ -11546,6 +11546,51 @@ A continuation, within 25 ms of A forecast, B forecast and
 actual B, and target clashes. Expect 4116 training cases,
 819 May cases and 17 active. May future counts 17, 8, 5, 4, 2, 0.
 
+## Take the echoes out first, then listen
+
+[Page](../discoveries/distil-echoes.md) · [Details](distil-echoes/details.md) · [Plan, with its dated notes](distil-echoes/plan.md) · Output: [the test](distil-echoes/test_whales.txt), [the calls](distil-echoes/pacific_calls.txt), [without a call that is too faint](distil-echoes/faint.txt), [the second count](distil-echoes/recount.txt), [limits by days](distil-echoes/days.txt), [the scale of the distance](distil-echoes/scale.txt), [all hours read again with the call finder mended](distil-echoes/mended_whales.txt) with [its second count](distil-echoes/mended_recount.txt), [limits by days](distil-echoes/mended_days.txt) and [scale](distil-echoes/mended_scale.txt), [and with the grounds mended, too](distil-echoes/grounds_whales.txt) with [its second count](distil-echoes/grounds_recount.txt) and [limits by days](distil-echoes/grounds_days.txt), [near lines left out](distil-echoes/near_lines.txt), [the same on sound we knew](distil-echoes/known_whales.txt), [its calls](distil-echoes/gulf_calls.txt), [the sound without echoes](distil-echoes/before_after.txt) · Tables: [every pair of calls with its reason](distil-echoes/pacific_explained.csv), [of the Gulf](distil-echoes/gulf_explained.csv), [every whale read twice](distil-echoes/every_whale.csv), [every whale with a distance](distil-echoes/every_distance.csv), [every minute of every whale](distil-echoes/minutes.csv.gz), [the hours](distil-echoes/hours.csv), and from the mended reading [every whale read twice](distil-echoes/mended-every_whale.csv), [every whale with a distance](distil-echoes/mended-every_distance.csv), [every minute](distil-echoes/mended-minutes.csv.gz), [how wrong the noise had been](distil-echoes/mended-noise.csv), and with the grounds mended, too, [every whale read twice](distil-echoes/grounds-every_whale.csv), [every whale with a distance](distil-echoes/grounds-every_distance.csv), [every minute](distil-echoes/grounds-minutes.csv.gz)
+
+**The test needs no sound,** only the tables here, Python 3.10 or later, NumPy and SciPy, and matplotlib with Pillow for the pictures. It takes about three minutes.
+
+```sh
+cd experiments/distil-echoes
+python3 who.py pacific_calls.csv pacific_pairs.csv > pacific_calls.txt
+python3 faint.py pacific_calls.csv faint.csv mended-calls.csv > faint.txt
+python3 judge.py minutes.csv.gz whales.csv > test_whales.txt
+python3 recount.py pacific_calls.csv whales.csv minutes.csv.gz ../seabed-copy/moorings.csv > recount.txt
+python3 days.py pacific_pairs.csv gulf_pairs.csv minutes.csv.gz whales.csv > days.txt
+python3 scale.py minutes.csv.gz > scale.txt
+python3 draw_pairs.py pacific_pairs.csv pairs_pacific.png "Pacific, the test: all 38 pairs of calls that start less than half a second apart" pacific_explained.csv
+python3 draw_lengths.py whales.csv lengths_test.png "The test: every whale that could be read twice" every_whale.csv
+python3 draw_distance.py minutes.csv.gz distance_test.png "The test: how far is the whale?" every_distance.csv
+python3 figure.py water every_distance.csv depth_test.png
+python3 figure.py top example.csv pacific_pairs.csv whales.csv minutes.csv.gz grounds-whales.csv figure.png
+python3 figure.py draw_whale one_whale.csv one_whale.png
+# the same hours with the call finder mended
+python3 judge.py mended-minutes.csv.gz mended-whales.csv > mended_whales.txt
+python3 recount.py pacific_calls.csv mended-whales.csv mended-minutes.csv.gz ../seabed-copy/moorings.csv > mended_recount.txt
+python3 days.py pacific_pairs.csv gulf_pairs.csv mended-minutes.csv.gz mended-whales.csv > mended_days.txt
+python3 scale.py mended-minutes.csv.gz > mended_scale.txt
+python3 draw_lengths.py mended-whales.csv mended-lengths.png "The same hours with the call finder mended: every whale that could be read twice" mended-every_whale.csv
+python3 draw_distance.py mended-minutes.csv.gz mended-distance.png "The same hours with the call finder mended: how far is the whale?" mended-every_distance.csv
+python3 figure.py water mended-every_distance.csv mended-depth.png
+# and once more with the grounds of the sea floor page mended, too
+python3 judge.py grounds-minutes.csv.gz grounds-whales.csv > grounds_whales.txt
+python3 recount.py pacific_calls.csv grounds-whales.csv grounds-minutes.csv.gz ../seabed-copy/moorings.csv > grounds_recount.txt
+python3 days.py pacific_pairs.csv gulf_pairs.csv grounds-minutes.csv.gz grounds-whales.csv > grounds_days.txt
+python3 draw_lengths.py grounds-whales.csv grounds-lengths.png "The same hours with the call finder and the grounds mended: every whale that could be read twice" grounds-every_whale.csv
+python3 draw_distance.py grounds-minutes.csv.gz grounds-distance.png "The same hours with the call finder and the grounds mended: how far is the whale?" grounds-every_distance.csv
+python3 figure.py water grounds-every_distance.csv grounds-depth.png
+# all three readings without the shorter one of two near lines
+python3 near_lines.py > near_lines.txt
+```
+
+Expect [pacific_calls.txt](distil-echoes/pacific_calls.txt): 19 of 34 overlapping pairs are one call heard twice. And [test_whales.txt](distil-echoes/test_whales.txt): two readings of a whale agree for 59.7 of 100 whales with the echo left in, for 62.7 with it out, and for 60.1 with plain mud taken everywhere, the distance goes with the high tones at −.77, the depth at −.16. In [mended_whales.txt](distil-echoes/mended_whales.txt) it is 59.0, 60.9 and 59.5 of 100, −.77 and −.11, in [grounds_whales.txt](distil-echoes/grounds_whales.txt) 59.0, 60.1 and 59.5, −.77 and −.11.
+
+**Take the echoes out of a recording of your own:** `python3 clean.py IN.wav calls.csv OUT.wav`, with the start of each call in s and its gaps in ms. [clean.py](distil-echoes/clean.py) needs soundfile. [before_after.py](distil-echoes/before_after.py) did it for all known pairs of the Gulf and let the finder listen again, two minutes with the public recordings.
+
+**From the sound.** [lengths.py](distil-echoes/lengths.py) reads the hours of [hours.csv](distil-echoes/hours.csv) from [NOAA's public bucket](../SOURCES.md#srhgom-gulf-rockhopper-recordings), about 60 minutes on four cores, and needs numba and soundfile. [mended.py](distil-echoes/mended.py) does the same with the energy added up in 64 bits: `python3 mended.py HOURS 4 && python3 mended.py HOURS join`, with a folder HOURS of its own. [grounds.py](distil-echoes/grounds.py) does what mended.py does, with the grounds of the mended count of the sea floor page. It uses the programs of [the copy off the sea floor](#what-the-copy-of-a-click-tells-about-the-sea-floor). The Pacific calls come from the finder of a test that still runs. [list_calls.py](distil-echoes/list_calls.py) wrote its starts, gaps and loudness into the table here.
+
 ## Paired turns
 
 [Result](../theories/failed/turn-window.md) · [Plan and correction](turn-window-plan.md)
@@ -27995,6 +28040,45 @@ Expect [compare.txt](seabed-copy/compare.txt): rank correlation 0.51 and p = 0.0
 
 **From the sound** the programs run in this order, each with its own help at the top: [keep_clicks.py](seabed-copy/keep_clicks.py), [pairs.py](seabed-copy/pairs.py), [way.py](seabed-copy/way.py), [first_return.py](seabed-copy/first_return.py), then the controls [laid_in.py](seabed-copy/laid_in.py), [nothing_there.py](seabed-copy/nothing_there.py), [signs.py](seabed-copy/signs.py), [one_or_two.py](seabed-copy/one_or_two.py) and [second_program.py](seabed-copy/second_program.py). For the mended reading the lines of [mended_sum.py](seabed-copy/mended_sum.py) and [exact_cut.py](seabed-copy/exact_cut.py) go into the readers first, as their heads say. They read [NOAA's public bucket](../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality) and, for the Gulf, the levels that [the fast calls](#fast-calls-and-diving-in-the-gulf-of-mexico) keep (about 4 GB).
 
+## Are deep callers on the move in the Pacific?
+
+[Page](../theories/current/deep-callers.md) · [Details](deep-callers/details.md) · [Plan, with its dated notes](deep-callers/plan.md) · Output: [the first two counts](deep-callers/move.txt), [the third](deep-callers/depart.txt), the same by second programs ([first](deep-callers/recount_move.txt), [second](deep-callers/recount_second.txt), [third](deep-callers/recount_depart.txt)), [where every call went](deep-callers/every_call.txt), [what the page says beside the counts](deep-callers/aside.txt), [callers beside hunting whales](deep-callers/on_the_move.txt), [calls that hide between clicks](deep-callers/pause.txt) · Tables: [all 1,770 calls with a reason each](deep-callers/every-call.csv), [the 59 deep callers](deep-callers/every-deep-caller.csv), [the calls as they were read](deep-callers/whole.csv), [their ways](deep-callers/whole-ways.csv), [the blind look](deep-callers/whole-looks.csv), [whales that leave](deep-callers/departures.csv), [the recordings with size, MD5 and SHA-256](deep-callers/recordings.csv)
+
+**The counts need no sound,** only the tables here, Python 3.10 or later, NumPy and SciPy, and matplotlib with Pillow for the picture. They take a few seconds. `work.py` puts the programs of this folder and of [the Gulf test](#fast-calls-and-diving-in-the-gulf-of-mexico) together in a new folder.
+
+```sh
+cd experiments/deep-callers
+H=$(pwd); python3 work.py /tmp/deep; cd /tmp/deep
+python3 move.py                                                   # move.txt, the first two counts
+python3 depart.py after.csv $H/surface departures.csv             # depart.txt, the third count
+python3 every_call.py                                             # every_call.txt and two tables: where every call went
+python3 on_the_move.py                                            # on_the_move.txt, callers beside hunting whales
+python3 aside.py $H/../gulf-fast-start after.csv departures.csv   # aside.txt, what the page says beside the counts
+python3 since.py after.csv departures.csv since.csv               # since.txt, the third count among moments with the same time since a whale came up
+git -C $H show 14a50ccde8:./whole.csv > before.csv                # the table of calls before its times were put right
+python3 rests.py before.csv right.csv                             # rests.txt, reads the head of 212 recordings: where the recorders rested. 40 times change, and right.csv is whole.csv
+python3 figure.py $H/../gulf-fast-start figure.png
+```
+
+Expect [move.txt](deep-callers/move.txt): 4 of 9 votes on the move, p = .21, undecided, then 9 of 49 fast and 7 of 45 slower callers that go down, undecided. And [depart.txt](deep-callers/depart.txt): 7 whales leave where 3.2 were forecast, undecided.
+
+The table before its times were put right is [here](https://github.com/Tenischev/whales2human/blob/14a50ccde8/experiments/deep-callers/whole.csv) too. For that step alone the archive is asked.
+
+**The same counts with the call finder mended,** with the tables of that reading in [mended/](deep-callers/mended/):
+
+```sh
+cd $H; python3 work.py /tmp/deep-mended mended; cd /tmp/deep-mended
+python3 move.py; python3 depart.py after.csv $H/mended/surface departures.csv; python3 since.py after.csv departures.csv since.csv
+python3 every_call.py; python3 on_the_move.py; python3 aside.py $H/../gulf-fast-start after.csv departures.csv
+python3 compare.py $H/whole.csv whole.csv mended-calls.csv        # compare.txt, every call that falls out or comes in
+```
+
+Expect [move.txt](deep-callers/mended/move.txt): 4 of 9 votes again, p = .19, then 9 of 48 fast and 8 of 45 slower callers that go down. [depart.txt](deep-callers/mended/depart.txt): 9 whales leave where 2.9 were forecast, undecided. [compare.txt](deep-callers/mended/compare.txt): 11 calls fall out and 16 come in. The sound was read by `python3 mended.py PROGRAM ARGUMENTS`, with the same programs and arguments as in the first reading.
+
+**The second round,** American Samoa, with its own tables: `cd $H; python3 work.py /tmp/samoa samoa; cd /tmp/samoa; python3 samoa.py`. Expect [samoa.txt](deep-callers/samoa/samoa.txt): 112 pictures, all struck out by the eye, no vote. [The pictures](deep-callers/samoa/), [the words](deep-callers/samoa/whole-looks.csv), [the reasons](deep-callers/samoa/reasons.csv), [the plan](deep-callers/plan-samoa.md).
+
+**From the sound.** The commands for the reader, the blind look and the second programs are at the end of the [plan](deep-callers/plan.md), with their dated corrections. They read [NOAA's public bucket](../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality), need numba and soundfile, and take hours on four cores. One of them takes seconds: `python3 gulf_again.py picture.png` looks again at [one caller of the Gulf](deep-callers/gulf_again.txt) ([picture](deep-callers/gulf-again.png)).
+
 ## Another voice during the wearer's opening
 
 [T-631](../theories/failed/calling-listener.md) ·
@@ -43908,7 +43992,7 @@ Expect 194 near and 120 away on May 20 (18 and 16 files), then 29 near and 27 aw
 
 ## Where a rapid call ends
 
-[Page](../discoveries/own-clicks.md) · [Plan, with its dated notes](own-clicks/plan.md) · Output of the test, with calls read afterwards: [the count and the verdicts](own-clicks/count.txt), [a jump or a length](own-clicks/jump.txt), [how the readers misread](own-clicks/made-up.txt), [the second program](own-clicks/recount.txt), [the reasons](own-clicks/reasons.txt), [the blind look](own-clicks/look.txt) · **The forecast at its moment:** [the count](own-clicks/live.txt), asked in a review and planned before the sound was read that way · Asked after the count: [from more sides](own-clicks/around.txt), [is the last click an echo?](own-clicks/echoed.txt), [does a call stand twice?](own-clicks/twice.txt), [do the calls slow down or break off?](own-clicks/slowing.txt) and [the same off Dominica](own-clicks/slowing-dominica.txt), both asked in the review · Tables: every call with its gaps ([first half](own-clicks/calls-1.csv), [second half](own-clicks/calls-2.csv)), the same calls as the other readers have them ([first half](own-clicks/others-1.csv), [second half](own-clicks/others-2.csv)), made-up calls ([Gulf](own-clicks/made-gulf.csv), [Pacific](own-clicks/made-pacific.csv), without a jump: [Gulf](own-clicks/slow-gulf.csv), [Pacific](own-clicks/slow-pacific.csv)), [every call that W01 gets wrong or leaves open, with a reason](own-clicks/reasons.csv), [what the eye wrote down](own-clicks/looks.csv), [the same beside the readers](own-clicks/looked.csv), what each reader had at the moment of its forecast ([first half](own-clicks/live-1.csv), [second half](own-clicks/live-2.csv)), the same for made-up calls ([Gulf](own-clicks/made-live-gulf.csv), [Pacific](own-clicks/made-live-pacific.csv)), [why a forecast is not made at its moment](own-clicks/silent.csv), [603 recordings with size, MD5 and SHA-256](own-clicks/recordings.csv), [how long each of them is](own-clicks/lengths.csv), read from its head by [lengths.py](own-clicks/lengths.py) · [The practice](own-clicks/practice)
+[Page](../discoveries/own-clicks.md) · [Plan, with its dated notes](own-clicks/plan.md) · Output of the test, with calls read afterwards: [the count and the verdicts](own-clicks/count.txt), [a jump or a length](own-clicks/jump.txt), [how the readers misread](own-clicks/made-up.txt), [the second program](own-clicks/recount.txt), [the reasons](own-clicks/reasons.txt), [the blind look](own-clicks/look.txt) · **The forecast at its moment:** [the count](own-clicks/live.txt), asked in a review and planned before the sound was read that way · Asked after the count: [from more sides](own-clicks/around.txt), [is the last click an echo?](own-clicks/echoed.txt), [does a call stand twice?](own-clicks/twice.txt), [do the calls slow down or break off?](own-clicks/slowing.txt) and [the same off Dominica](own-clicks/slowing-dominica.txt), both asked in the review · Tables: every call with its gaps ([first half](own-clicks/calls-1.csv), [second half](own-clicks/calls-2.csv)), the same calls as the other readers have them ([first half](own-clicks/others-1.csv), [second half](own-clicks/others-2.csv)), made-up calls ([Gulf](own-clicks/made-gulf.csv), [Pacific](own-clicks/made-pacific.csv), without a jump: [Gulf](own-clicks/slow-gulf.csv), [Pacific](own-clicks/slow-pacific.csv)), [every call that W01 gets wrong or leaves open, with a reason](own-clicks/reasons.csv), [what the eye wrote down](own-clicks/looks.csv), [the same beside the readers](own-clicks/looked.csv), what each reader had at the moment of its forecast ([first half](own-clicks/live-1.csv), [second half](own-clicks/live-2.csv)), the same for made-up calls ([Gulf](own-clicks/made-live-gulf.csv), [Pacific](own-clicks/made-live-pacific.csv)), [why a forecast is not made at its moment](own-clicks/silent.csv), 200 stretches drawn by lot in which the program was asked at every arrival ([list](own-clicks/drawn.csv), [rows](own-clicks/everywhere.csv)), [603 recordings with size, MD5 and SHA-256](own-clicks/recordings.csv), [how long each of them is](own-clicks/lengths.csv), read from its head by [lengths.py](own-clicks/lengths.py) · [The practice](own-clicks/practice)
 
 **The counts need no sound,** only the tables here, Python 3.10 or later, NumPy, SciPy and Numba, and Matplotlib for the pictures. They take about two minutes. Long tables come in two halves. Those of the calls are cut between two encounters. [T-3316](../theories/current/hunting-rows.md) reads them from an older commit, where the cut lay nine rows later. Joined they are the same to the byte.
 
@@ -43925,7 +44009,7 @@ python3 echoed.py echoed.csv > "$D/echoed.txt"
 python3 slowing.py "$D/calls.csv" "$D/others.csv" > "$D/slowing.txt"
 python3 twice.py "$D/calls.csv" > "$D/twice.txt"
 python3 look.py count "$D/calls.csv" "$D/others.csv" . > "$D/look.txt"
-python3 live_count.py "$D/live.csv" "$D/calls.csv" "$D/others.csv" made-live-gulf.csv made-live-pacific.csv silent.csv > "$D/live.txt"
+python3 live_count.py "$D/live.csv" "$D/calls.csv" "$D/others.csv" made-live-gulf.csv made-live-pacific.csv silent.csv drawn.csv everywhere.csv > "$D/live.txt"
 python3 figure.py ways "$D/calls.csv" "$D/live.csv" "$D/ways.png"
 for f in made-up count jump recount reasons around echoed slowing twice look live; do cmp "$D/$f.txt" $f.txt && echo "$f.txt is the same"; done
 ```
@@ -55505,6 +55589,8 @@ Expect 22 sequences, +0.019 and `A SHIFT OF .2 EXCLUDED`. The first group of com
 
 [T-2101 · HARP sample clock](harp-clock/) · Eight recordings, two rates, no consistent advantage over elapsed time.
 
+[T-2872 · HARP waveform recurrence](harp-repeat/) · Four of six dates passed both controls and the best-cycle check.
+
 ### Cross-view callers
 
 [T-1940 page](../theories/current/cross-view-callers.md) · [plan](hear-who-cross-view-plan.md). Uses [S19A](../SOURCES.md#s19a-retagged-deployment) `retag.csv` (SHA-256 `17b37605…069856`, printed by the matcher). `$D` is a local copy of the source files listed in SOURCES.md. pandas and NumPy for the matcher, scorer and the first two post hoc scripts, standard library for the check and the R1 arrival script. Keep `OUT` outside the checkout.
@@ -60200,3 +60286,11 @@ python3 -I "$H/after.py" "$D/clall.txt" "$D/sperm-whale-dialogues.csv" "$D/pacif
 
 Each program takes under half a minute. Expect 38 of 83 hunting forecasts right beside 93% in the calls, difference −0.47 (−0.73 to −0.25), verdict *it belongs to calls*. Counted a second time by the same agent with plain loops and with the reading rules as T-3250's `recount.py` has them: the same 83 forecasts, 38 right.
 
+## T-2841 Fixed-ms vs fixed-% click-timing tolerance in 2023 Galapagos (`S03`)
+
+Pre-registered plan: [`experiments/weber-galapagos/plan.md`](weber-galapagos/plan.md) (frozen in `952292928`). Report: [`theories/failed/weber-galapagos.md`](../theories/failed/weber-galapagos.md).
+
+```sh
+python3 -I experiments/weber-galapagos/score.py --s03 "$D/S03/codasp.galapagos.20260423.csv" --out experiments/weber-galapagos/results.json
+python3 -I experiments/weber-galapagos/check.py --s03 "$D/S03/codasp.galapagos.20260423.csv"
+```
