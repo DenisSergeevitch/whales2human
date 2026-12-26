@@ -1,0 +1,39 @@
+old               tracks=8459 recordings=4335 slope=-2.3209%
+old even          tracks=7193 recordings=4092 slope=-2.5626%
+Old coastal dates 20171202 to 20201211
+Coastal track rows: 10068 first failures {'kind': 240, 'fit': 16, 'uneven': 609, 'steady': 810, 'interval': 0, 'minutes': 0} kept 8393
+  dates 20171202 to 20211231 UTC dates 555 deployments 27
+  N=1 {'solo': 2417}
+  N=2 {'disjoint': 268, 'shared': 1304, 'separate only': 42}
+  N=3+ {'disjoint': 108, 'shared': 4245, 'separate only': 9}
+Old even keys absent from new recordings=0, without a retained track there=869
+New eligible keys absent from old even=954, common=3223, unequal counts=1210
+new               tracks=8393 recordings=4177 slope=-2.5114%
+old even common   tracks=6160 recordings=3223 slope=-2.1505%
+new common        tracks=7121 recordings=3223 slope=-2.4844%
+disjoint vs solo        exposed/control=242/814 files=944 dates=362 weeks=121 cells=82 stations=6 -1.0762% [-5.2735,+3.3070]
+  supported by station, exposed/control BLE=95/222 HAT=47/163 JAX=10/29 SAV=8/19 VAC=38/330 WIL=44/51
+  omit station BLE=-1.4252 HAT=-0.7281 JAX=-1.4977 SAV=-1.3728 VAC=-0.2003 WIL=-1.1296
+  omit week range [-1.7120,-0.3903] largest 2019-W15 n=41 omitted=-0.4639
+  verdict: inconclusive
+separate vs solo        exposed/control=283/913 files=1064 dates=388 weeks=123 cells=93 stations=6 -1.7679% [-5.5344,+2.1487]
+shared vs solo          exposed/control=1281/2081 files=2729 dates=500 weeks=152 cells=215 stations=7 -3.6981% [-5.4932,-1.8689]
+shared vs disjoint      exposed/control=344/205 files=376 dates=178 weeks=84 cells=60 stations=6 +1.6262% [-3.9537,+7.5302]
+disjoint any N vs solo  exposed/control=341/827 files=1029 dates=366 weeks=122 cells=87 stations=6 -2.7220% [-6.4107,+1.1120]
+recording               exposed/control=180/74 files=65 dates=35 weeks=19 cells=65 stations=6 +3.0566% [-1.8871,+8.2493]
+recording+span          exposed/control=24/20 files=19 dates=19 weeks=12 cells=20 stations=4 +5.0204% [-2.7693,+13.4342]
+deployment              exposed/control=268/2020 files=2154 dates=461 weeks=137 cells=17 stations=7 -0.8876% [-4.6185,+2.9892]
+day                     exposed/control=68/72 files=127 dates=40 weeks=31 cells=56 stations=6 -1.6000% [-7.6316,+4.8256]
+common recordings       exposed/control=189/474 files=577 dates=244 weeks=97 cells=62 stations=6 -0.5758% [-5.0692,+4.1304]
+sperm days              exposed/control=124/561 files=623 dates=265 weeks=96 cells=41 stations=6 -2.4111% [-8.6266,+4.2272]
+fit >=90                exposed/control=228/707 files=830 dates=333 weeks=117 cells=80 stations=6 -1.9176% [-6.1383,+2.4929]
+steady >=120            exposed/control=94/280 files=331 dates=162 weeks=73 cells=54 stations=6 -4.3737% [-8.8387,+0.3100]
+no rejected tracks      exposed/control=192/681 files=785 dates=343 weeks=121 cells=75 stations=6 -0.7091% [-5.5699,+4.4020]
+Post hoc, common mix: 57 cells 114 weeks solo=757 disjoint=195 shared=339
+  disjoint vs solo -0.4887% [-6.0187,+5.3667]
+  shared vs solo +1.8182% [-4.2247,+8.2424]
+  shared vs disjoint +2.3183% [-4.2066,+9.2877]
+  largest cell (recorder, ceil minutes, duration s) ('BLE2018-384', 9, 240)
+    solo n=14 geometric mean=0.5652s
+    disjoint n=13 geometric mean=0.5807s
+    shared n=15 geometric mean=0.5585s
