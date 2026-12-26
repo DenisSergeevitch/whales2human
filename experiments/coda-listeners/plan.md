@@ -157,4 +157,4 @@ In [listeners.py](listeners.py) this is `encounters()` alone. The open part has 
 
 ## Scored on 26 December 2026, 00:08 UTC
 
-Once, after [the numbers of the gate](gate-test.txt) were public at 00:07. Pause: "no change of more than 8 points". Pace: "at most 4%" ([output](score-test.txt), [result](../../theories/failed/coda-listeners.md)). Nothing above was changed after that.
+Once, after [the numbers of the gate](gate-test.txt) were public at 00:07. The output was public at 00:09. Pause: "no change of more than 8 points". Pace: "at most 4%" ([output](score-test.txt), [result](../../theories/failed/coda-listeners.md)). Nothing above was changed after that.

@@ -46174,13 +46174,14 @@ Expect "READING: no change of more than 8 points" at the end. Without the 12 fil
 
 ## T-3099 Listeners on the sea floor
 
-[Plan](coda-listeners/plan.md) · [program](coda-listeners/listeners.py) · recorded [gate](coda-listeners/gate-test.txt), [score](coda-listeners/score-test.txt) and [additional numbers](coda-listeners/more.txt) · [second program](coda-listeners/second.py) and [its counts](coda-listeners/second-test.csv) · [result](../theories/failed/coda-listeners.md).
+[Plan](coda-listeners/plan.md) · [program](coda-listeners/listeners.py) · recorded [gate](coda-listeners/gate-test.txt), [score](coda-listeners/score-test.txt), [additional numbers](coda-listeners/more.txt) and [what a check asked for](coda-listeners/after.txt) · [second program](coda-listeners/second.py) and [its counts](coda-listeners/second-test.csv) · [result](../theories/failed/coda-listeners.md).
 
 **The score without the sound**, some seconds, with numpy, scipy and numba:
 
 ```sh
 cd experiments/coda-listeners
 python3 moves.py score | diff - score-test.txt && echo the same
+python3 after.py | diff - after.txt && echo the same
 ```
 
 The three tables `moves-*.csv.gz` hold what was counted at the real time and at each of the 999 moves, for each encounter: after a coda, before it, and after a chance coda.
@@ -46188,7 +46189,7 @@ The three tables `moves-*.csv.gz` hold what was counted at the real time and at 
 **From the sound**, 1.7 TB pass through and none is kept. The recordings outside Blake Escarpment first as for [who clicked when](#who-clicked-when), then:
 
 ```sh
-python3 hear.py list BLAKE.json && python3 hear.py run BLAKE.json BLAKE 8
+python3 hear.py list BLAKE.json && python3 hear.py run BLAKE.json BLAKE 8 20190501     # into an empty folder BLAKE
 python3 listeners.py find FOUND.pkl 8 BLAKE OTHERS       # seven hours with 8 processes, 4.4 GB
 python3 listeners.py gate FOUND.pkl
 python3 listeners.py score FOUND.pkl
