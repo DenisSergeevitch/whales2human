@@ -93,3 +93,9 @@ At `2022` we now let the whales speak first. If they go with the current there a
 Then we listen to ships on all other days from 1 June to 30 September 2022, 81 days, and fit north from these and the first 41 days together, by the same rules. **Held** if the recorder gets a north and it lies within 45 degrees of the number above for its turning sense. A direction taken at random would do so in one case of four. **Failed** if it gets a north elsewhere. Without a north the question stays open, and no further days are added.
 
 What we have seen: of the first days, seven recordings of a few ships. Five of them, of two ships, fit a north of -152 anticlockwise, but only with a clock that is wrong by eight minutes, so this is no north.
+
+### Outcome of the forecast
+
+Heard and fitted on 26 December 2026 at 11:36 UTC, 15 minutes after [the commit with the forecast](https://github.com/lemonleks/whales2human/blob/9816d0f5c4/experiments/tide-north/plan.md). **Held.** Of 34 recordings of ships 28 could be used. Eleven ships in 20 of them give `2022` a north of **-142 ± 1 degrees, anticlockwise** ([output](north-2022.txt)). The whales had said -168, which is 27 degrees away. The other way round 8 of 28 fit, and no north.
+
+All three together, which has no vote: mean -15 degrees (-38 to +10), by all conditions of the rule the same way as the current ([output](all-three.txt)).

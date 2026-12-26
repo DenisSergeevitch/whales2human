@@ -1,0 +1,4 @@
+gulf/ours, level hydrophones as in gulf/recorders.csv
+  2022         ships 6 recordings 8 left_out 20 north -93.7 north_error 165.1 clock -1293 clock_error 655 miss 4.2 near_ships 0 | north not given by the rule of ships.py
+gulf/ours, the other way round
+  2022         ships 11 recordings 20 left_out 8 north -141.9 north_error 0.8 clock 59 clock_error 12 miss 1.8 height_off 3.3 height_miss 3.3 mast_miss 3.3 near_ships 1 | north given by the rule of ships.py
