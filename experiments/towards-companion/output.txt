@@ -1,0 +1,54 @@
+$ company.py way gps.csv
+way: 762 moments with a companion within 5 km, 19 whales, 65 blocks of six hours, {'2 Apr 2007': 255, '20 Apr 2008': 86, '27 Mar 2007': 259, '28 Jun 2008': 28, '29 Apr 2008': 4, '7 Apr 2007': 130}
+  the cue removes -0.8% of the squared error on encounters not fitted to; by chance -0.2% (to +0.4%), p 0.9285 -> not shown
+  by encounter (gain, moments): {np.str_('2 Apr 2007'): (-0.029, 255), np.str_('20 Apr 2008'): (-0.0, 86), np.str_('27 Mar 2007'): (-0.0, 259), np.str_('28 Jun 2008'): (-0.001, 28), np.str_('29 Apr 2008'): (-0.0, 4), np.str_('7 Apr 2007'): (-0.001, 130)}  weights [0.71, -0.062, -0.097, -0.123, 0.016, -0.008]
+
+$ extra.py way gps.csv
+  as planned                                   -0.8% of the error, by chance -0.2%, p 0.931, weight -0.008, 762 moments in 6 encounters
+  without 2 Apr 2007                           +0.0% of the error, by chance -0.2%, p 0.223, weight +0.058, 507 moments in 5 encounters
+  without 20 Apr 2008                          -0.6% of the error, by chance -0.2%, p 0.843, weight -0.012, 676 moments in 5 encounters
+  without 27 Mar 2007                          -1.0% of the error, by chance -0.3%, p 0.893, weight -0.016, 503 moments in 5 encounters
+  without 28 Jun 2008                          -0.8% of the error, by chance -0.2%, p 0.926, weight -0.009, 734 moments in 5 encounters
+  without 29 Apr 2008                          -0.8% of the error, by chance -0.2%, p 0.921, weight -0.008, 758 moments in 5 encounters
+  without 7 Apr 2007                           -1.9% of the error, by chance -0.5%, p 0.936, weight -0.015, 632 moments in 5 encounters
+  fixes from 4 satellites                      -1.0% of the error, by chance -0.2%, p 0.978, weight +0.002, 897 moments in 6 encounters
+  fixes from 6 satellites                      -0.5% of the error, by chance -0.3%, p 0.697, weight -0.005, 513 moments in 6 encounters
+  the next 0.67 hours                          -0.8% of the error, by chance -0.1%, p 0.975, weight -0.004, 760 moments in 6 encounters
+  the next 2.0 hours                           -0.2% of the error, by chance -0.3%, p 0.436, weight -0.020, 792 moments in 6 encounters
+  the next 3.0 hours                           +0.2% of the error, by chance -0.4%, p 0.105, weight -0.041, 782 moments in 6 encounters
+  blocks of 3 hours                            -0.8% of the error, by chance -0.3%, p 0.902, weight -0.008, 762 moments in 6 encounters
+  blocks of 12 hours                           -0.8% of the error, by chance -0.3%, p 0.873, weight -0.008, 762 moments in 6 encounters
+  blocks of 24 hours                           -0.8% of the error, by chance -0.2%, p 0.928, weight -0.008, 762 moments in 6 encounters
+
+$ strangers.py gps.csv
+real gain -0.81%; strangers set beside each other, 120 seas: median -0.02%, 95% +2.25%; 79% of them reach the real one
+
+$ recount.py gps.csv   (both forecasts)
+course: 948 moments, gain -1.12%, weight +0.021; with the cue of another block -0.24%, p 0.938
+way: 762 moments, gain -0.81%, weight -0.008; with the cue of another block -0.33%, p 0.853
+
+$ review.py   (after an internal review)
+way real -0.008060734884611565 0.926
+way weight boot [-0.073 -0.011  0.049]
+  weight in 2 Apr 2007 255 -0.039
+  weight in 20 Apr 2008 86 0.363
+  weight in 27 Mar 2007 259 0.075
+  weight in 28 Jun 2008 28 0.043
+  weight in 29 Apr 2008 4
+  weight in 7 Apr 2007 130 0.025
+  add to REAL Y 0.05 gain -0.0101 p 0.947
+  add to REAL Y 0.1 gain -0.0075 p 0.843
+  add to REAL Y 0.15 gain -0.0002 p 0.313
+  add to REAL Y 0.2 gain 0.0115 p 0.017
+  add to REAL Y 0.3 gain 0.0469 p 0.003
+true gap median km 1.79, measured way median 2.68
+corr of measured and true way beyond base 0.88; slope true on measured 0.89
+  planted along measured cue (as planned) 0.1 found 0.43
+  planted along measured cue (as planned) 0.15 found 0.87
+  planted along measured cue (as planned) 0.2 found 0.99
+  planted along measured cue (as planned) 0.3 found 1.00
+  planted along true gap at T 0.1 found 0.30
+  planted along true gap at T 0.15 found 0.70
+  planted along true gap at T 0.2 found 0.90
+  planted along true gap at T 0.3 found 0.99
+own-residual sd per axis km/h 1.95
