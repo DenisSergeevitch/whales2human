@@ -49,3 +49,8 @@ Dives are not independent: one tag gives several. Every interval draws whole tag
 
 - Merged: [#2647](https://github.com/DenisSergeevitch/whales2human/pull/2647) itself (all 27 files, all dives); [#2669 posture audit](../posture-audit/README.md); [#904 frame QC](../../theories/current/frame-qc.md); [#1613 compass repair](../../discoveries/compass-repair.md); [#1632 moved-tag marks](../behaviour-labels/README.md#where-the-tag-moved-on-the-whale). Every dive I use was used by #2647.
 - Open PRs searched on 26 December 2026 in `open-prs.tsv` for posture, nose, frame, drift, slide, roll, heading: none re-checks T-2647. Nearest by words only: #3297 (clock offset drift of arrival times), #3195 (common angular drift at Blake Escarpment), #3129 (tag rotation and stereo delay), #3073 (companion turns on T-2868). None tests whether the S06 tag slid.
+
+## Note, 26 December 2026, while coding and before any run
+
+- **Rule 9, sign.** "The data `g` is rotated the opposite way" is wrong. If the whale axes in the tag frame turn by a rotation Q (`C` becomes `QC`), gravity in the tag frame becomes `Qg`, the same way. A real slide is planted as `C → QC` and `g → Qg` (for B2 every band-passed `A` sample → `QA`). A false slide moves `C` only. The intent of the rule, a nose that really moves as the file claims, is unchanged.
+- **Rule 4.** "Between any two blocks" is computed exactly, as the largest angle between the first columns of `C` over all pairs of blocks of the dive.
