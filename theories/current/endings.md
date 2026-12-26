@@ -185,3 +185,12 @@ off Dominica one long gap held such a click, 205 ms were 93 and 112, and
 one call went on for one more click.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
+
+## How much masking can the detector handle?
+
+[#3235](../../experiments/recheck-s07-nuisance-terminal/README.md) added a held
+terminal waveform to recorded stereo windows. Subtracting a fitted competing
+click raised recovery from 140/404 to 220/404 at similar unaltered-window
+alert counts (6/101 and 5/101). The offset control gave 261/404 both ways.
+The check on hidden real marks found no eligible nuisance fit in the accepted
+windows, leaving the question of naturally masked clicks open.
