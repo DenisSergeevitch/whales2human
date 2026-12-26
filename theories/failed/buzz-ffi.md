@@ -540,3 +540,77 @@ about an individual turn outside B's own feeding activity. A plotted
 start says nothing about buzz duration. Neither a missing circle nor
 a start outside the chosen window establishes inactivity. Prey,
 shared dive phase and unmeasured travel time remain alternatives.
+
+### Does the extreme fall inside a buzz?
+
+**Eight of 33 extremes fall inside a BUZZ interval on B.** These
+eight turns account for 90% of the aggregate saving from the latest A
+flag. This is an exploratory attribution of errors on the same four
+dates. It leaves the failed order comparison intact.
+
+[After scoring the plots](../../experiments/buzz-turn-recency-plan.md#event-times-after-the-plot-analysis)
+we read [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)
+from Burslem, Miller and Isojunno, with credit to the 3S field and
+annotation teams. All 2,912 BUZZ entries on the eight study tags have
+positive durations. Use GMTtime through GMTtime plus duration,
+excluding the endpoint. The check uses annotated intervals on the
+same recordings. An annotation does not establish who heard a sound
+or resolve every click within a train.
+
+#### Which 257 minutes?
+
+[@aklto's #3271](https://github.com/DenisSergeevitch/whales2human/pull/3271)
+reported 141 and 116 additions. [@Waland2's #3375](https://github.com/DenisSergeevitch/whales2human/pull/3375)
+motivated this independent forecast check. We reproduced 141/116
+by converting S300F overview pages 218 and 298 to SVG and applying
+the merged slow-click-hunt-over reader on printed hours. The same
+overview pages with the [#2964 reader](../../experiments/buzz-marks/README.md)
+gave 140/117, as did the original detailed repair. Only two added
+flags differ. Here is the nearest start relative to the S160W
+minute boundary in seconds. Positive falls inside this minute.
+
+| Tag and one-based row | PDF overview | SVG overview | Event time |
+| --- | ---: | ---: | ---: |
+| 244a 5379 | −0.039 | +0.080 | −0.559 |
+| 255b 14429 | +0.017 | −0.059 | +0.041 |
+
+Round event starts to milliseconds for the minute join. Adding starts
+only to finite zero flags on those two tags reproduces **every**
+detailed repair. This is agreement about bins under the archived
+clocks, not evidence of millisecond accuracy in the water. Replacing
+the detailed flags with SVG changes six B predictor vectors and eight
+five-minute A histories, including one latest flag. All 816 outcomes
+are unchanged. With SVG the later tilt still loses to equal weights
+(.234273 vs .233649) and reversal (.233302). The derivative stays
+positive at .000485. Event times restore the original scores exactly.
+
+#### Loss attribution by date
+
+Use the plotted first furthest vertex, as above. Substitute B-only loss
+at overlapping turns with weights and fits fixed. These future events
+are available only for scoring. Four of eight overlapping turns have
+A's latest flag set.
+
+| Group | Overlap / turns | Latest saving left | Fraction saving left |
+| --- | ---: | ---: | ---: |
+| 241 | 1/8 | −.003241 | −.004001 |
+| 244 | 3/9 | −.003316 | −.000822 |
+| 255 | 2/10 | .004509 | .003974 |
+| 259 | 2/6 | .002992 | .006910 |
+| Equal dates | 8/33 | .000236 | .001515 |
+
+Latest saving falls from .002278 to .000236. Omitting either 255 or
+259 from this last comparison makes it negative. Requiring coverage
+throughout ±3 s leaves four overlaps and .000736 latest saving.
+Allowing any intersection gives 14 and .000368. Shifting all extremes
+by each integer second from −30 through +30 gives 5.16 overlaps on
+average, 14 of 61 shifts at least eight and mean remaining latest
+saving .001670. The shifts share events and include zero.
+
+The earlier 15 s proximity check missed 259b row 16640. Its buzz
+started about 17 s before the extreme and continued for another
+42 s after it. Conversely 255b row 14505 nominally falls less than
+0.01 s before the end, too close for confidence. An independent
+minute join, score-equation fit and second PDF extraction reproduced
+the labels and losses. The difference between near starts and
+ongoing intervals limits what a minute flag can establish.

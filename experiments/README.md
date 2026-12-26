@@ -25085,6 +25085,25 @@ and .001977 and .002381 remaining at zero shift. Wide lines give
 shift, group, turns outside the wider window, how many had marked A
 and remaining savings. Expect 5, 1, .000425 and .001399.
 
+For the [duration check](../theories/failed/buzz-ffi.md#does-the-extreme-fall-inside-a-buzz)
+add [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals)
+experiment_clean.RData v1 and Poppler pdftocairo 26.01.0. Use the
+two whole-record pages with the merged slow-click-hunt-over reader.
+
+~~~sh
+for n in 218 298; do pdftocairo -svg -f "$n" -l "$n" "$D/plots.pdf" "$D/$n.svg"; done
+python -m experiments.buzz_turn_events "$D/Supplementary_data.Rdata" "$D/plots.pdf" "$D" "$D/experiment_clean.RData"
+~~~
+
+Expect detail, overview and event scores to match. SVG moves two
+flags (one-based rows 5379 and 14429). Compare score and derivative
+lines as above. Peak lines give B, row, latest A flag, signed extreme
+time and three overlap indicators. At, through and possible lines give
+group, turns, overlaps, overlaps with A marked, remaining latest and
+fraction savings. Shifts give mean count, count of shifts reaching
+the observed overlap count and mean remaining savings. All counts
+include the identity shift. No manual selection.
+
 For the [within-dive control](../theories/failed/buzz-ffi.md#does-timing-matter-within-a-dive)
 run the following after the same downloads.
 [Plan](https://github.com/lazarevtill/whales2human/commit/5a44bfa5b6bdd377f87ded16c516f1d08e8c6ecd).
