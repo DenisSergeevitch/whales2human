@@ -1,6 +1,6 @@
 # Cross-Ocean Small-Integer Rhythm-Ratio Quantization in Sperm Whale Codas
 
-- **Track:** `[NEW]` (W2-2) · **Owner:** @lebedevilya with Antigravity · **Date:** 2026-12-26
+- **Track:** `[#3544](https://github.com/DenisSergeevitch/whales2human/pull/3544)` (T-3544) · **Owner:** @lebedevilya with Antigravity · **Date:** 2026-12-26
 - **Pre-registered plan:** [`experiments/rhythm-ratio-quantization/plan.md`](../../experiments/rhythm-ratio-quantization/plan.md) (frozen in commit `73216c615` before any scoring code was written).
 - **Data & code:** [`score.py`](../../experiments/rhythm-ratio-quantization/score.py), [`check.py`](../../experiments/rhythm-ratio-quantization/check.py), [`results.json`](../../experiments/rhythm-ratio-quantization/results.json).
 - **Verdict:** **`ISOCHRONY_ONLY`** — Across `38,068` qualifying `nClicks >= 3` codas (`127,678` adjacent-click ratios) in 5 multi-ocean catalogues, **H1 (`all_5`, including 1:1 isochrony)** passes in **`4/5`** datasets (`S02, S782M, S01, S19A`), whereas the primary music-like integer quantization test **H2 (`noniso_4`, `{1/4, 1/3, 2/3, 3/4}` on `25,771` non-regular codas / `86,905` ratios)** passes in **`0/5`** datasets. Strong `1:1` isochrony drives virtually all small-integer ratio clustering; non-isochronous ratios show no cross-ocean small-integer quantization beyond flanking off-integer bands and within-`(date, nClicks)` marginal ICI distributions.
