@@ -3697,6 +3697,9 @@ unclear. No code, figures or data copied.
 
 ## S19 IDcall Watkins and Balearic codas
 
+**Before use:** 25 of the 1,749 Balearic rows repeat a coda that is already in the table, marked twice in one recording ([T-3340](experiments/mediterranean-repeats/README.md)). Leave out `codanum`
+135–148, 278, 279, 1029, 1030 and 1032–1038, only where `recloc` is `BAL`: calls of other seas carry the same numbers.
+
 **Taylor A. Hersh, Shane Gero, Luke Rendell and Hal Whitehead**, [Using identity calls to detect structure in acoustic datasets](https://doi.org/10.1111/2041-210X.13644), *Methods in Ecology and Evolution* (2021). The **Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution**, stewards the historical Caribbean recordings. The **Balearic Sperm Whale Project**, a collaboration between the University of St Andrews and Asociación Tursiops, collected the Balearic recordings. [Watkins archive paper](https://doi.org/10.1121/2.0000358) · [Balearic field studies](https://balearicspermwhales.wp.st-andrews.ac.uk/publications/) · [Hersh thesis, Appendix B](https://dalspaceb.library.dal.ca/server/api/core/bitstreams/e681ba10-3808-4577-a3bd-b9574f317d18/content#page=194)
 
 The [IDcall OSF deposit](https://osf.io/5fter/) supplies [`IDcallR_SpermWhaleCodas.csv` v2](https://osf.io/download/y5nrv/?version=2), SHA-256 `9386f61bfe74cee4165578c5e8eac72eacee59613f7d54581c1a7d4395e5e7c4`. PR #44 used `CAR` rows through 1995 for Watkins and `BAL` rows for the follow-up. Date, repertoire and coda keys determine archive blocks. Annotated click count and the first four inter-click intervals determine eligibility and errors. PR #72 used only `CAR` rows through 1995; annotated click count and inter-click intervals determine W04 eligibility, matching and outcomes. The paper carries CC BY-NC-ND. The OSF project metadata lists no separate dataset license. WHOI permits personal and academic downloading of its audio. Commercial use requires separate authorization. The project links to the original files and reports aggregate scores. [WHOI use and credit guidance](https://www.whoi.edu/press-room/news-release/historic-marine-mammal-sound-archive-now-available-online/)
@@ -5425,6 +5428,9 @@ and broad life stage. Credit the Dominica Sperm Whale Project for
 fieldwork. Only individual facts used.
 
 ## S28M Mediterranean dialects
+
+**Before use:** 33 codas stand twice in this table, marked twice in one recording ([T-3340](experiments/mediterranean-repeats/README.md)). Leave out the second ones, `codanum`
+135–148, 278, 279, 1029, 1030, 1032–1038, 2976, 3090–3092, 3095, 3096, 5917 and 6101. 14 of them lie on 31 July 2004.
 
 **Taylor A. Hersh, Paraskevi Alexiadou, José María Brotons, Margalida Cerdà, Enrico Pirotta, Alexandros Frantzis and Luke Rendell**. *Dialect variation in Mediterranean sperm whales shows evidence of cultural evolution in an isolated population*, *Proceedings of the Royal Society B* (2026), [doi:10.1098/rspb.2026.0165](https://doi.org/10.1098/rspb.2026.0165). Data and code: [OSF registration w39rm](https://osf.io/w39rm/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Field recordings were collected by the Balearic and Hellenic Trench research teams credited in the paper.
 
@@ -7957,6 +7963,9 @@ implemented the tests separately.
 Literature references only, under the original authors' and publishers' terms. No text, code or datasets from those papers are redistributed here.
 
 ## S782M Mediterranean dialects
+
+**Before use:** 33 codas stand twice in this table, marked twice in one recording ([T-3340](experiments/mediterranean-repeats/README.md)). Leave out the second ones, `codanum`
+135–148, 278, 279, 1029, 1030, 1032–1038, 2976, 3090–3092, 3095, 3096, 5917 and 6101. 14 of them lie on 31 July 2004.
 
 **T. Hersh, P. Alexiadou, J. M. Brotons, M. Cerdà, E. Pirotta, A. Frantzis and L. Rendell** (2026).
 [Data and code](https://doi.org/10.17605/OSF.IO/W39RM) for
