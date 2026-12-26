@@ -37,6 +37,18 @@ of matched 705 arrivals. Thus even the 384 query window depends on
 its partner. The true answer is always present. This cannot validate
 individual identities, rejection of missing sources or absolute range.
 
+## Post-result refit before 5 November
+
+After seeing the reversal, we [restricted](id-landgeo-preturn-plan.md)
+training and testing to earlier dates. The [refit](id-landgeo-preturn.csv)
+covered 145 queries across 44 recording pairs on five supported dates.
+With equal day weights, bearing recovered 87.42%, range 68.88% and
+joint 88.02% against 40.37% by chance. On those same five test dates
+the original mixed-period training gave 54.85%, 68.88% and 69.80%.
+Only rotation changed for these queries. The earlier refit recovered
+41/44 first queries per recording component jointly. Reusing these
+selected dates cannot establish that the turn caused the difference.
+
 ## Replay
 
 Credit @abarsegov for [the derived table](https://github.com/abarsegov/whales2human/blob/a7cc155c5ab97f859d3a953fcb4e50cdaed01c11/experiments/two-landers/table.csv.gz),
@@ -48,5 +60,5 @@ rotations matched all daily scores.
 
 ```sh
 python3 -IB experiments/id_landgeo.py ../inputs/landers3512/table.csv.gz
-git diff --exit-code -- experiments/id-landgeo-summary.csv
+git diff --exit-code -- experiments/id-landgeo-summary.csv experiments/id-landgeo-preturn.csv
 ```

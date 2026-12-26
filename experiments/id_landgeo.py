@@ -98,7 +98,6 @@ def summary(scope, subset, rows, key=None, fold=None):
 
 def report(rows):
     folds, queries = evaluate(rows)
-    assert (len(rows), len({r.track for r in rows}), len({r.pair for r in rows}), len(folds)) == (824,235,98,12)
     components(queries)
     yield summary('pooled', 'all', queries)
     for key in ('day', 'pair', 'component'):
@@ -109,9 +108,16 @@ def report(rows):
         yield summary('omit', day, [q for q in queries if q.day != day], 'day')
 
 
-if __name__ == '__main__':
-    results = list(report(list(read(Path(sys.argv[1])))))
-    with Path(__file__).with_name('id-landgeo-summary.csv').open('w', newline='') as f:
+def write(filename, rows):
+    results = list(report(rows))
+    with Path(__file__).with_name(filename).open('w', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=results[0], lineterminator='\n')
         writer.writeheader()
         writer.writerows(results)
+
+
+if __name__ == '__main__':
+    rows = list(read(Path(sys.argv[1])))
+    assert (len(rows), len({r.track for r in rows}), len({r.pair for r in rows}), len({r.day for r in rows})) == (824,235,98,12)
+    write('id-landgeo-summary.csv', rows)
+    write('id-landgeo-preturn.csv', [r for r in rows if r.day < '20191105'])
