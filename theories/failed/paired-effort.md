@@ -69,6 +69,13 @@ reported positive counts. The exact matches were 244a, 245a, 255b,
 259a and 259b. On 255c the first boundaries differ by 77.2 seconds
 and no grid points match. We did not shift or interpolate them.
 
+[An independent input check by @abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/3404#issuecomment-8094028849)
+reproduced the zero column and 5,036 positives in 5,318 exact matches.
+The [separate audit](https://github.com/abarsegov/whales2human/blob/99f3e9b4ad7db40968151b53d57d711926e2e99a/experiments/stroke-source.md)
+also reports zeros in four other minute frames of the same deposit.
+These views may overlap. The audit covers inputs only and does not
+establish how the zeros arose.
+
 On the two complete pairs (538 tests), train on one and predict the
 other. Without varying strokes the error rose from .103363 to .105672.
 Using S160W stroke histories on those same rows, it rose from .107472
