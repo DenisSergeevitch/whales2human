@@ -23,6 +23,8 @@ The depth is the middle depth of a whale after its way down, less what is usual 
 
 **One number carries over.** With the coefficient of Blake Escarpment, 0.44, a whale's depth named from another removes 19% of the squared error at the new places (4 to 32%).
 
+**Bent sound does not make it, checked on 25 December 2026.** If the water bends sound more in some hours, all whales of a recording look shallower together. The surface echoes show that the bend does change. With all that it can have made taken off, +0.43 (0.27 to 0.57) or +0.38 (0.19 to 0.54) is left ([bent sound](bent-sound.md)).
+
 ## Another whale tells more than the whale's own body
 
 Whales of one size could keep company and hunt at one depth for that reason. Size can be read from the clicks: the pulses inside a click stand further apart in a bigger whale. We asked this after the score, so it is exploratory. It needs pairs with both sizes known, and only Blake Escarpment, October 2018 to November 2020, has enough.

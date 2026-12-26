@@ -125,6 +125,8 @@ The [list for a blind check](../../experiments/near-start-bound/README.md#where-
 gives the decision for the original benchmark separately from new
 simulations after joining suspect series.
 
+**26 December 2026.** On those same pairs, a [missed-click echo with changing delay](../../experiments/recheck-onset-anchored-echo/README.md) fails to match the marked prefixes in 110/116 cases and 44/46 with the historical short-gap flag. Allowing one unlisted direct origin leaves 96 and 42 contradictions, respectively. [#3197](https://github.com/DenisSergeevitch/whales2human/pull/3197) fixes the two marked onsets to one emission and does not make an independent caller assignment. The short-gap flag remains insufficient on its own.
+
 Listen to the pairs within 0.15 s of 2014 to 2016, blind, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If yes, look for what differs from May 2018 and the remote recordings. If not, the excess is a matter of labels. Do not use the balance of *before* and *after* to decide whether whales answer.
 
 *Added 2026-12-24 in [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627):* [run on callers we know](../current/known-callers.md), the near starts are high in people laughing (2.47) and bushcrickets (8.85), 1.30 in people talking and 0.72 to 0.78 in marmosets. Made-up whales that answer quickly get a high number too if 4 to 8% of their codas are listed for two whales, so the blind hearing above matters more.
