@@ -201,3 +201,37 @@ unlinked children when building the conservative adjacent-day blocks.
 the T-1425 table. Its pinned hash matches the Git blob, which has CRLF
 line endings. Restore those for its digest and LF for the T-28 CSV.
 The quoted hashes stand.
+
+## 26 December · Follow-up after the primary count
+
+All 1,151 VAE test files had a training child in the reconstruction.
+All 348 CAL filenames (174 positive) carried the single date 2012-04-13.
+This overlaps T-1425's screened CINMS-C file by calendar, while that
+one file is only 1,312.5 s. The names do not establish a UTC clock. We
+also saw 2007 in MED despite the stated 2004–05. Keep both readings
+visible. The independent check identified the last five unmatched
+children with the one parent deleted in [June 2025](https://github.com/laiagf/WeakDetector/commit/ce4b74d3bcc22b310a5973c1f698411572169d23).
+Recount its before/after releases by exact name as for April. No change
+to the primary calculation.
+
+**New conditional check before reading the CAL day intervals.** Can
+the 174 positives fit if the stamp means UTC start day, every positive
+touches a recorded Pm interval and four-minute clips do not overlap
+at a recorder? Take all 13 high-frequency detection CSVs in NOAA's
+DCLDE 2015 directory. Their names, hashes and first rows are visible.
+For every row with third field Pm parse the fourth and fifth as ISO
+times. Pool development and evaluation by site in the first two fields.
+On each site allow any start between the earlier endpoint minus 240 s
+and the later endpoint, *including* mere touches, intersected with
+the stamped day from midnight through the next midnight inclusive.
+Place a start at the earliest allowed time, then the earliest at
+least 240 s later, and continue. This gives a generous upper bound
+regardless of alignment. Sum over sites. Repeat dropping reversed
+or longer-than-24-hour rows given the T-1425 date warnings. Also
+try the union of the day and its two neighbors, then all stamped-day
+sites allowing starts 120 s or 60 s apart. Report each ceiling against
+174. A shortfall contradicts the joint assumptions only. A sufficient
+ceiling provides no evidence for the dates, crops or identities.
+
+The additional SHA-256 pins are in [inputs.sha256](inputs.sha256).
+No hunt pace or listener outcomes will be scored.
