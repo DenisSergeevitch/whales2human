@@ -6,7 +6,7 @@
 
 **Boundary audit, 23 December 2026.** [#2347](https://github.com/DenisSergeevitch/whales2human/pull/2347) found 21 gaps in the 120 s partition whose endpoint depths are incompatible with a visit to the upper 20 m under a 4 m/s vertical speed envelope. See the [follow-up](../../experiments/dive-boundary-feasibility/README.md) for the comparison with a 480 s cutoff and the limits of both acoustic partitions.
 
-**Re-check off Dominica, 26 December 2026** (@aklto, PR pending). [Own click pace and the climb](click-pace-climb.md) used 23 of the Dominica tags with continuous depth. Once whales already climbing are left out, as here, click pace added +0.00001 nats (−0.00018 to +0.00015) to a movement forecast. No verdict on this page changes.
+**Re-check off Dominica, 26 December 2026** (@aklto, [#3468](https://github.com/DenisSergeevitch/whales2human/pull/3468)). [Own click pace and the climb](click-pace-climb.md) used 23 of the Dominica tags with continuous depth. Once whales already climbing are left out, as here, click pace added +0.00001 nats (−0.00018 to +0.00015) to a movement forecast. No verdict on this page changes.
 
 ## Question and Stage 3 scope
 
