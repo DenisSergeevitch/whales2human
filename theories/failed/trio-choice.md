@@ -138,3 +138,107 @@ alone. An independent calculation read the original row output, rebuilt
 depth-change groups from CSV lines and image columns, counted offsets by
 sorting one source's errors and explicitly rotated marks in each group.
 The counts agreed exactly and mean errors agreed within 1e-9 m.
+
+## Between two clicking companions
+
+**A whale between two others in depth ended up on the faster side
+of its own motion forecast 25 times and on the slower side 25 times.**
+Moving the forecast 10 m toward the faster list increased mean absolute
+error from 22.09 to 23.61 m. This fails the [planned rule](../../experiments/trio-pace-plan.md)
+on the one date with support. [#3367](https://github.com/DenisSergeevitch/whales2human/pull/3367) В· @TeaOwl with Codex В· exploratory.
+
+We reversed the roles in [#199](https://github.com/DenisSergeevitch/whales2human/pull/199).
+Ask which way **one** recipient B would move given two companions
+on opposite sides in depth. Use the same dates as above. At B's
+minute boundary, project its depth one minute ahead by adding half
+its last two minutes of travel. Compare with adding another 10 m
+toward the shorter median gap between clicks. Count consecutive
+[S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+detections 0.2 to 2 s apart, both in the minute ending 30 s before
+prediction. Require ten gaps per companion, at least a 1.1 ratio
+of medians and at least 20 m separation on each side.
+
+### Can we put the records together?
+
+Use Marques and Thomas [S344L](../../SOURCES.md#s344l-three-tag-distances)
+Figure 1 for Gulf depth at three-second intervals, independent of
+whether B has clicks listed at follow-up. Mark Johnson provided the
+measurements. The match to SWSS is [inferred](measured-companion.md).
+Use the **diagnostic** times and offsets from @weals-theater's
+[#996](gulf-tag-depth-clock.md). Its nominal clock failed. The check
+below reuses its data and cannot validate a second-accurate alignment.
+For Norway use the [S23](../../SOURCES.md#s23-norway-sonar-states)
+minute depths with [S95T](../../SOURCES.md#s95t-norway-deployment-clocks)
+relative starts above. This includes exposure periods.
+
+Compare each depth with the nearest detection within 1.5 s, taking
+the earlier on ties. Match rival lists on the same depth samples.
+
+| Date and suffixes a, b, c | Distinct times | Matches | Median absolute depth errors (m) |
+| --- | --- | --- | --- |
+| Gulf 2002 | 48448, 35509, 44602 | 7606, 5435, 6314 | 2.49, 5.05, 4.31 |
+| Norway 2005 | 7252, 22212, 28882 | 57, 198, 234 | 0.13, 0.17, 10.65 |
+
+Collapsed one repeated time on Gulf a and 24 on b. No conflicting
+depths. On 4,144 to 4,722 common Gulf samples per comparison the
+assigned lists scored 2.75вЂ“5.54 m vs 37.78вЂ“66.66 m for alternatives.
+Norway failed. Comparisons involving a had zero to 15 common samples
+against 20 required. This limits checking even though individual
+depth errors were small.
+
+### What remained to predict?
+
+| Screen in order | Gulf | Norway |
+| --- | ---: | ---: |
+| Boundaries across all three recipients | 2064 | 2306 |
+| Missing B history or current depth | 10 | 6 |
+| Missing follow-up | 4 | 3 |
+| Missing companion depth under 60 s old | 0 | 362 |
+| Any whale shallower than 50 m | 1056 | 1537 |
+| No qualifying pair on opposite sides | 808 | 294 |
+| Too few intervals | 60 | 104 |
+| Too similar a pace | 76 | 0 |
+| Scored | 50 | 0 |
+
+Of 104 Norwegian opportunities, list a alone fell short on 88,
+b alone on eight and both a and c on eight. No inference of silence.
+In the Gulf, a, b and c supplied 3, 24 and 23 recipient decisions
+across 32 runs of adjacent minutes. Faster was deeper 35 times,
+shallower 15 times. This passed the count requirements.
+
+| Gulf rule | Cases | Motion | Toward faster | Toward slower | Nearer depth |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Planned | 50 | 22.089 | 23.605 | 24.263 | 23.377 |
+| Both current and earlier available | 26 | 25.225 | 27.026 | 25.940 | 26.203 |
+| List times в€’15 s | 49 | 23.453 | 23.787 | 26.311 | 24.806 |
+| List times +15 s | 53 | 24.306 | 25.682 | 26.297 | 26.349 |
+| Post hoc minimum gap 0.4 s | 34 | 26.196 | 25.990 | 29.632 | 29.883 |
+
+Errors in metres. The minute-earlier contrast scored 27.582 on
+the 26 shared cases. The 10 m rule helped on 20 and hurt on 30
+of the original 50. At local second 49422 on b it pushed 10 m
+deeper when the outcome was 38.83 m shallower than projected.
+At 74982 on a the outcome was 13.55 m deeper and the same push
+helped. Removing one recipient increased error over motion by
+1.26вЂ“1.70 m, removing one occupied hour by 0.79вЂ“2.00 m.
+
+**Could a smaller push save the required metre?** After scoring,
+multiply each observed depth minus its motion forecast by +1 when
+faster is deeper and в€’1 otherwise. Absolute error after a constant
+push equals distance from that signed residual to the push size.
+Any median minimizes their sum. The middle values were в€’0.698
+and +0.105 m, so zero already minimizes error. Even fitting to
+the shifted outcomes could save at most 0.159 m at в€’15 s and
+nothing at +15 s. The stricter gap check flips the sign but saves
+only 0.206 m even at its optimum.
+
+A separate PDF reader, decimal interval scan and direct search
+over residual breakpoints reproduced the cases and scores. It
+caught one stale-depth handling error in the initial sensitivity
+runs, recorded in the plan. List density can reflect detection
+conditions, echoes or other whales. The 30 s buffer cannot verify
+arrival or who heard a click. Shared prey, dive phase and prior
+acceleration remain alternatives. These dependent minutes from
+one encounter cannot establish an absence of response. A fresh
+test needs synchronized audio with direct arrivals and continuous
+movement on all three tags.

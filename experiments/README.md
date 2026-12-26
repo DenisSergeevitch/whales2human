@@ -16368,6 +16368,32 @@ python3 -IB experiments/paired_turns.py "$D" "$D/paired-results"
 
 ## T-199 Trio choice
 
+### Between two clicking companions
+
+For the [direction test](trio-pace-plan.md) store
+[S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt,
+[S344L](../SOURCES.md#s344l-three-tag-distances) LATTE V2 as latte.pdf
+and [S23](../SOURCES.md#s23-norway-sonar-states) as norway.csv outside
+the checkout. The readers verify the hashes. From the repository root
+with Python 3.14.7 run
+
+~~~sh
+python -m pip install numpy==2.5.5 pypdf==7.4.2 pillow==13.0.0
+python -m experiments.trio_pace ../clall.txt ../latte.pdf ../norway.csv
+~~~
+
+Expect [50 Gulf decisions and zero Norwegian decisions](../theories/failed/trio-choice.md#between-two-clicking-companions).
+Clock rows show depth and list indices (a=0), common count and median
+errors for own and rival. Score columns give cases, runs, faster below,
+recipient count, then MAE for motion, faster, reversed, nearer and
+earlier (read earlier only on common rows). Oracle rows give best
+nonnegative push, MAE, then wins and losses of the fixed 10 m rule.
+Trial lines give deployment, list shift or strict gap check, recipient,
+second, faster, nearer and earlier signs (+1 deeper), then observed
+minus projected depth. Keep outputs local. No manual selection.
+
+### Original feeding mark comparison
+
 Use a Python environment with NumPy, Pillow and pypdf (tested with
 Python 3.14, NumPy 2.4.6, Pillow 13.0.0 and pypdf 6.19.0). Store the
 [S23 CSV](../SOURCES.md#s23-norway-sonar-states) and
