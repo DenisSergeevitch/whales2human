@@ -196,3 +196,36 @@ multisets by month, including any logged without plots, plotted but
 unlogged and the number of loads for each candidate. Keep an unmatched
 name unverified, even if a clock agrees. Warnings and loading do not
 guarantee output, silence, caller identity, or a time standard.
+
+## Layout correction · 26 December 2026, before totals
+
+The fixed crop from 2006 failed on the very first 2005 count glyph
+(Jan 24 00:15, folder 2). That panel says 463 and shows a time axis
+to 2,000,000 ms. Layout checks on months **outside** August–October
+2005, including Dec 1–2 examples, found both shifted panels and
+vertically stretched letters. Exposed examples are exploratory.
+The loader failed before reading the August and October values.
+
+* Same x intervals. Extend the count search to y [478,570). Find
+  contiguous pure red and pure blue bands at x = 1064, y [0,400).
+  Split their numeric fields into rows at all-blank scan lines.
+  Preserve visibly clipped fragments (less than 10 rows of ink) as
+  unresolved and exclude them from the numeric totals. Also mark
+  partial rows cut by a band edge. Do not fill in clipped digits.
+  Before hashing each cropped glyph, collapse consecutive identical
+  horizontal scan lines into one. With the same 2006 templates the
+  keys are now `2fc50dd36fa6 ccff7fe23480 b61998d1b356 909c3efc7400
+  4571ef200669 5b0852a3c25d 2b51afad1ef3 9bb6e1c2e259 6fdca478f958
+  58faf4bcd68c a8100ae6aa19`. Keep an unresolved view out of a
+  unique link. Read the variable-position LOW/HIGH and any additional
+  GOOD flag by cyan and green rectangle at x = 1064 within y [0,460),
+  without filtering on either.
+* Do not assume all early files cover five minutes. Check the full
+  click panel time-axis legend (RGB x [131,981), y [368,423)) for
+  identity to the 0–300,000 ms example 20061008_094500. Only those
+  matching take the nominal five-minute axis and 810 horizontal
+  intervals as calibrated for this audit. Report how many displayed
+  counts exceed the 271 pixel rows of the click-index panel or 811
+  possible time columns there and in the named nonshifted slots.
+  These compare pixel counts, not estimates of how many whale clicks
+  were actually present.
