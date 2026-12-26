@@ -112,6 +112,23 @@ dynamic part.
 
 ## Limits
 
+*Added post hoc after review (verdict unchanged):*
+
+- **Placebo condition.** Condition 5 (placebo below half the real gain) cannot
+  be met by any positive placebo when the real gain is negative, so it carries
+  no information here. The placebo gain has no null and its development value
+  was not reported; read it only as a lead.
+- **Null.** The rotation null keeps heard codas at their real times and
+  applies the ≥ 5 cue-point rule to each draw, so a draw may score a slightly
+  different set of dates than the observed run (097a can enter). Both make the
+  null differ a little from the observed design; neither can turn a negative
+  gain into a pass.
+- **Recount scope.** check.py recomputes points, gains, contrasts, placebo,
+  a null and the verdict, but not the sensitivities, and it shares the S06
+  repair code (`tools/s06.py`) with the scorer.
+- **Wording.** "Does not forecast" means no evidence of a gain on 677
+  overlapping points from 4 reused dates; a small effect is not excluded.
+
 - **Reused dates.** All later dates were scored before by other studies
   (T-1938 with the same cue and split, W02 later dates, F04, heard-call and
   this owner's #3255, #3270). They were not used to choose anything here,
@@ -137,6 +154,13 @@ dynamic part.
   heading by the frame-free angle and removes pitch abstention and tag-on minutes.
 - #3255 (open, @aklto): own coda → pitch variability (stroke intensity); not held.
 - #3270 (open, @aklto): deep own coda → change of vertical speed; not held.
-- #642 (open, @kh3000): a heard steady coda beat → the wearer's next rotation
-  (listener, not caller).
+- #1537 (open, @kh3000, track T-642): a heard steady coda beat → the wearer's
+  next rotation (listener, not caller). *Corrected post hoc after review:* the
+  plan cites it as "#642", which is its track ID, not its PR number.
+- #3189 (open, @SeiOkami): an outside (heard) coda mark → a faster ongoing
+  turn; listener side, published heading. #3214 (open, @SeiOkami): an outside
+  coda → a brief interruption of descent; listener, depth. #3229 (open,
+  @SeiOkami): coda-opening compression → return to the surface (diving
+  outcome). Here the coda is the wearer's own and the outcome a frame-free
+  angle. *Added post hoc after review.*
 - [pulse-turn-5s](pulse-turn-5s.md) (listener reorientation after pulses).
