@@ -40,6 +40,14 @@ are not independent trials.
 [Drift check](../../experiments/hear-who-copies/drift_check.py) ([output](../../experiments/hear-who-copies/drift-check-output.txt)) ·
 [Replay](../../experiments/README.md#click-copies)
 
+*Dated note, 26 December 2026.* Values that locate clicks of S429C, a table
+without a license, were withheld from this page and from the saved outputs:
+block times, depths, and distances from the codas. The earlier commits of this
+branch that held them were replaced, with the same order, messages and author
+dates. The plan and the frozen scorer are untouched, so `score.py` still prints
+its block rows when it is run, and only its saved outputs are cut. Counts, lags,
+verdict and conclusions are unchanged.
+
 ## Why this test
 
 Stage 1 needs a caller for each call. For search clicks the working rule is
