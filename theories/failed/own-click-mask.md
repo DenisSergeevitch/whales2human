@@ -4,7 +4,7 @@ Stage 5 · Cause · exploratory · 26 December 2026, [corrected the same day](#c
 
 **The idea.** We wanted something that hides part of a call from one listener by accident. When another whale's coda overlaps the tag wearer's own coda, some of its clicks land within 20 ms of one of the wearer's own clicks. We assumed that the wearer cannot hear a click that arrives together with its own much louder one. Whether that happens depends on millisecond timing, so it could act like a coin toss.
 
-**The S19A tag table has too few overlaps for it.** Of 673 overlaps on 14 dates 281 can be scored. The wearer's next coda has the other coda's type in 10.7% of them, where codas of other whales far away in time on the same tag would give 8.2%. That excess of 2.5 points (+0.9 to +6.1) is what hiding a call could act on. The smallest effect this sample could detect is 15.3 points. This is the planned power check, F, and it says "too weak".
+**The S19A tag table has too few overlaps for it.** Of 673 overlaps on 14 dates 281 can be scored. The wearer's next coda has the other coda's type in 10.7% of them, where codas of other whales far away in time on the same tag would give 8.2%. That is an excess of 2.5 points (+0.9 to +6.1). If collisions removed all copying, the fall would be about 6.2 points (2.1 to 14.9, [below](#how-much-room-is-there-for-an-effect)). The smallest fall this sample could detect is 15.3 points by the planned error and 10.8 to 12.0 by a later check. The planned power check, F, compares 2.5 with 15.3 and says "too weak". Only near the top of the range would the sample do.
 
 **By the planned rule Stage 5 `found` is not passed, and the progress bar does not move.** The rule needs four conditions, and two fail. F is not one of them.
 
@@ -68,7 +68,7 @@ Both variants fall well below 1 with nothing wrong in the labels. The real ratio
 
 The plan said a collision could take away at most the overall excess of 2.5 points. That was wrong, because 59% of the eligible overlaps are already collided. If a collision removed all copying, the whole excess would come from the clean 41%, and there it would be 6.2 points (14.9 at the upper end of the interval). Measured directly, the excess after clean overlaps is +1.6 points (−1.9 to +6.8), and after collided ones +3.1 (+0.3 to +7.5). All of these stay below 15.3, so F keeps its verdict.
 
-**A second look at the 15.3 points.** The spread of the effect over the random tables gives a smaller detectable effect, 10.8 to 12.0 points. That is still well above 2.5 and 6.2, but below the 14.9 at the upper end of the interval. So the sample could show a complete loss of copying only if the true excess lay near that upper end.
+**A second look at the 15.3 points.** The spread of the effect over the random tables gives a smaller detectable effect, 10.8 to 12.0 points. That is still well above 2.5 and 6.2, but below the 14.9 at the upper end of the interval. So the sample could show a complete loss of copying only if the true overall excess were about 4.4 to 4.9 points or more, with an estimate of 2.5 and an interval up to 6.1.
 
 **How many overlaps would do?** For 80% power to see a fall of 6.2 points, about 1,700 eligible overlaps by the planned error and about 900 to 1,100 by the spread of the random tables. That is three to six times the 281 we have. For a fall of 2.5 points it is about 10,400, and 1,800 to 87,000 over the interval of the excess.
 
