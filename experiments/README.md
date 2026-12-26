@@ -3399,6 +3399,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-3342 · Both recordings excluded](id-centre-pathboth.md) · [Common clock](id-bandcopy-pathpurge.md) · [Reciprocal choices](id-masterpeak-pathreverse.md) · [Artificial removal](id-bandnull-pathremove.md)
 
+[T-3342 · Earlier recordings](id-centre-pathearly.md) · [Time order](id-masterpeak-pathchron.md) · [Equal daily counts](id-bandcopy-pathtime.md) · [Crossing links](id-bandnull-pathguard.md)
+
 [T-1070 · Entry near the expected start](entry-deferral.md) · [Source and window sensitivity](deferral/README.md)
 
 [T-1152 · ADEON acceleration forecast](adeon-onsets/) · [#1152](https://github.com/DenisSergeevitch/whales2human/pull/1152) · [All test dates and losses of the second track](adeon-onsets/results/days.csv)

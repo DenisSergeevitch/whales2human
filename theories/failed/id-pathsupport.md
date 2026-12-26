@@ -67,6 +67,14 @@ The winning clock bin reused no candidate B recording on the 447 queries, but ot
 
 [Removing the listed partner](../../experiments/id-bandnull-pathremove.md) left alternatives for 183 of 447 queries. Prefix matching chose 31 substitutes. Requiring the last two clicks rejected all 31, compared with about 27 substitutions expected to survive random refusal at the same date-specific retention rates. It also lost 60 intact agreements. This artificial challenge measures sensitivity to a missing entry in a timing-selected catalogue. We still need independently labelled signals to measure errors in the field.
 
+## Can earlier recordings calibrate later searches?
+
+We [froze one offset per tag pair](../../experiments/id-centre-pathearly.md) using the first half of each tag's recordings, rounded down. Five of seven pairs supported calibration. Of 582 later queries, 330 had a clock and 225 had candidates. Both views of 223 unique catalogue links were in the later recordings on just three dates. Prefix alignment recovered 211 of them. Checking both final clicks retained 183.
+
+At [equal daily call counts](../../experiments/id-bandcopy-pathtime.md), confirmation agreed with the catalogue 183 times. Taking the smallest time residuals gave 165 agreements, 17 disagreements and one unlisted choice. Outside March 31 the comparison was 75 to 72, with the entire difference on April 1. The time baseline uses the daily batch to match volume. The catalogue itself selected links using click timing.
+
+[Within-tag order](../../experiments/id-masterpeak-pathchron.md) left 65 of 455 unique links straddling the cutoff across tags. [Deleting 14 training recordings](../../experiments/id-bandnull-pathguard.md) with known links to the other side preserved all 183 confirmations. This last diagnostic requires catalogue labels. Neither the per-tag split nor this deletion guarantees independent physical events, new dates or identified callers.
+
 ## Evidence and replay
 
 [Assayag, Gero, Paradise and Diamant (2026)](https://doi.org/10.1080/09524622.2026.2684665) used Dominica Sperm Whale Project recordings. The [S19A](../../SOURCES.md#s19a-retagged-deployment) data overlap S01. All five dates were previously studied. Of 461 links, six reused an endpoint within a tag pair, six had no surviving match and one was alone in its group. The remaining 448 links contained 2,065 matched clicks. No validation against independent locations, individual names, listeners or behavior was possible. A useful next test would compare the six stable separations with independently localized direct arrivals.
@@ -94,5 +102,9 @@ python3 -IB experiments/id-centre-pathboth.py "$D" experiments/id-centre-pathbli
 python3 -IB experiments/id-masterpeak-pathreverse.py "$D"
 python3 -IB experiments/id-bandcopy-pathpurge.py "$D"
 python3 -IB experiments/id-bandnull-pathremove.py "$D"
+python3 -IB experiments/id-masterpeak-pathchron.py "$D"
+python3 -IB experiments/id-centre-pathearly.py "$D" experiments/id-centre-pathblind.py experiments/id-centre-pathboth.py
+python3 -IB experiments/id-bandcopy-pathtime.py "$D"
+python3 -IB experiments/id-bandnull-pathguard.py "$D"
 git diff --exit-code -- experiments
 ```
