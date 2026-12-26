@@ -1,0 +1,13 @@
+readers say 'elsewhere': 19 detections; our finder has a start within 4 s of the listed time in 10, within 4 s of second 0 of the picture in 8
+  picture, day, our starts minus the listed time in seconds:
+  (23, '2016-10-16', [-0.02])
+  (48, '2015-09-27', [-3.67])
+  (68, '2026-10-10', [-0.99])
+  (123, '2015-10-23', [-3.77])
+  (220, '2025-09-03', [3.11])
+  (268, '2018-09-14', [-2.33])
+  (305, '2018-09-14', [-0.71])
+  (317, '2020-10-18', [-3.14])
+  (409, '2018-10-02', [-3.63, 2.73])
+  (454, '2022-09-23', [0.59])
+readers say 'here': 201 detections; our finder has a start within 4 s of the listed time in 181, within 4 s of second 0 of the picture in 181
