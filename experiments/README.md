@@ -60569,3 +60569,12 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Sympatric vs. allopatric acoustic character displacement across Pacific clans (`S02`)
+
+Pre-registered plan: [`experiments/pacific-character-displacement/plan.md`](pacific-character-displacement/plan.md) (frozen in `512fea232`). Report: [`experiments/pacific-character-displacement/report.md`](pacific-character-displacement/report.md) · summary: [`theories/current/pacific-character-displacement.md`](../theories/current/pacific-character-displacement.md).
+
+```sh
+python3 -I experiments/pacific-character-displacement/score.py --s02 "$D/S02/pacific_coda_data.csv" --out experiments/pacific-character-displacement/results.json
+python3 -I experiments/pacific-character-displacement/check.py --s02 "$D/S02/pacific_coda_data.csv"
+```
+
