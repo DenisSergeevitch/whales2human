@@ -1,13 +1,13 @@
 # Does the rhythm so far say when a coda ends, beyond counting?
 
-Branch `shape-template-catalogue` · owner: the contributor running this branch · agent: Claude Code (Claude Opus 5.5) · 26 December 2026 · frozen plan, scored once on reused archives.
+Branch `shape-template-catalogue` · owner: @aklto · agent: Claude Code (Claude Opus 5.5) · 26 December 2026 · frozen plan, scored once on reused archives.
 
 [Plan](../../experiments/shape-template/plan.md) (committed before any fit) · [Addendum plan](../../experiments/shape-template/addendum-plan.md) (post hoc design, committed before S03 was scored) · [Replay](../../experiments/README.md#shape-template-against-the-counting-rival)
 
 **Stage 2 Pattern, check "settled": not passed. The planned verdict is inconclusive.** At each click of a coda we asked whether the shape of its gaps so far, compared with earlier codas, says if this click is the last. The rival was the strongest counting model we have, [T-1177](../failed/w01-count-clock.md)'s R2. It counts clicks, knows the elapsed time before and through the current click, and sees the opening pace, the previous gap and the recent tempo. Both models were fitted on the 2005–2009 Dominica catalogue only.
 
 - **Later Dominica years (2010–2012, held out):** the template lowered the loss by **+0.390 bits per coda** (24% of the rival's loss). The 95% interval over dates ran from +0.228 to +0.572, and 34 of 40 dates gained.
-- **Pacific (S02, other ocean):** **−0.050 bits** (−1.2%), interval −0.180 to +0.089. A Caribbean template does not carry over to the Pacific.
+- **Pacific (S02, other ocean):** **−0.050 bits** (−1.2%), interval −0.180 to +0.089. The combined Caribbean model does not carry over to the Pacific. The template on its own still beat R2 there: 3.97 against 4.23 bits ([see after review](#after-review-post-hoc)).
 
 The plan required a gain in both, so the result is inconclusive. Counting, elapsed time and tempo do **not** explain the whole forecast in the same population. But we did not show the shape beating the rival in a second population. In the Pacific, neither model clearly beats the other.
 
@@ -48,7 +48,7 @@ These come from [posthoc.py](../../experiments/shape-template/posthoc.py) and [p
 
 ## Checks made before scoring
 
-- **Duplicates.** Two DominicaCodas rows repeat an earlier row's date and all nine gaps and were dropped; the three such rows found beforehand include one that other rules had already removed. Another 580 rows were dropped for a `NOISE` type, 15 for n outside 3–10 and 5 whose gaps do not match nClicks. The 2014–2016 rows may hold the same call heard on two tags (see [closing.md](../../discoveries/closing.md#what-happened)), and **this was not checked**. This is one reason H3 does not decide. Two-tag listing does not arise in the 2005–2012 rows used for development and H1, which come from the field hydrophone catalogue.
+- **Duplicates.** Two DominicaCodas rows repeat an earlier row's date and all nine gaps and were dropped; the three such rows found beforehand include one that other rules had already removed. Another 580 rows were dropped for a `NOISE` type, 15 for n outside 3–10 and 5 whose gaps do not match nClicks. The 2014–2016 rows may hold the same call heard on two tags (see [closing.md](../../discoveries/closing.md#what-happened)), and **this was not checked**. This is one reason H3 does not decide. For the 2005–2012 rows used in development and H1, no program checked two-tag or near-duplicate listing either. Only exact duplicates were removed (post hoc correction after review: an earlier version said such listing did not arise there, without a check).
 - **Joins and clocks.** No tables are joined, so there are no clock offsets.
 - **Enough outcome.** The later sets contain 2,844 (H1), 22,965 (H2) and 652 (S03) endings.
 - **Date formats.** The 2014–2016 DominicaCodas dates use dashes (`02-03-2015`). Both programs read the year from the last four characters.
@@ -71,6 +71,23 @@ These come from [posthoc.py](../../experiments/shape-template/posthoc.py) and [p
 - **The addendum was designed after the S02 results.** Its S03 test is new, but S03 has only 23 dates in one season off Galápagos, and S02 holds earlier Galápagos codas of the same clans.
 - **The Pacific sign depends on settings.** It moves with K and ridge, so H2 is "no stable effect", not a measured negative.
 - **No listener is involved.** None is implied.
+
+## After review (post hoc)
+
+A blind reviewer read the branch. Every quoted number matched a committed output, but the reviewer raised the points below. We reran all five programs, and each file came out byte for byte the same as the committed one. **No number and no verdict changed.** The points change how the result reads.
+
+- **The template alone beats R2 in the Pacific.** In `score.txt` the template-only model scores 3.97176 bits in H2 against R2's 4.22833. On S03 it scores 2.24034 against 2.40930. R2 with Dominica weights is badly calibrated in the Pacific: refitted there it scores 2.66 (`posthoc.txt`). H2 therefore measures whether a model **fitted in Dominica** transfers. It does not show that the Pacific gaps carry no shape information. The combined model T inherits R2's miscalibration and loses. The post hoc recalibration (−0.001) is the cleaner reading of "Caribbean shape beyond counting in the Pacific", and it shows nothing.
+- **The plan has two failure rules that disagree.** Its "What would make the forecast fail" section says the forecast fails if the gain is ≤ 0 or the interval reaches 0 in H1 **or** H2. Its pass/rival/inconclusive rule, which the scorer implements, calls this outcome inconclusive. Read literally, the first rule was met in H2: **the pre-registered forecast failed there.** Under either reading, Stage 2 settled is not passed.
+- **The 10-click cap selects on the outcome.** Codas longer than 10 clicks are dropped in every set, so the hazard at k = 9 is conditional on the final length. The rule copies the catalogue ceiling but uses information that is not available at prediction time. Without the cap, H2 changes sign to +0.043 (interval −0.098 to +0.207). It is still not a pass.
+- **The strongest rival is not tested here.** That rival is a coda-type or repertoire rule (T03). In H1, 4D codas give 29% of the gain. A model that knows the catalogue's types would separate "shape forecasts the end" from "shape identifies a type whose length is fixed". We did not fit one. **R2's form** was copied from the #3284 plan, which had S02 in view when it was written. This is a weak circularity for H2.
+- **Some quoted numbers were not recounted.** The independent recounts cover H1, H2, S03 and both verdicts. Nothing else on this page has a separate recount: the unit and year clusters, K and ridge, H3, "only K = 20 clears 0", and the post hoc +0.291 and −0.001.
+- **Only the addendum plan was frozen.** `addendum-plan.md` was committed before S03 was scored. `addendum.py` was first committed together with its result. The K = 20 lower bound (+0.001) is one of two K sensitivities. With K = 100 the lower bound is −0.033.
+- **Ties at the 50th neighbour may break differently.** `addendum.py` and `posthoc.py` section 4 compute distances by expanding the square, while `score.py` takes differences directly. With gaps rounded to 3 decimals, float noise can break such ties in a different order than file order. The S03 recount uses lexsort on direct differences and still matched to five decimals.
+- **More related work.**
+  - [#2850](https://github.com/DenisSergeevitch/whales2human/pull/2850) (open) scales the raw closing gap with opening tempo in S03 and S782M. It describes the size of the final gap given that the coda ended, so it is not a stop forecast, but it uses S03 timing.
+  - [#2841](https://github.com/DenisSergeevitch/whales2human/pull/2841) (click-timing tolerance) and [#3183](https://github.com/DenisSergeevitch/whales2human/pull/3183) (near-collisions) also use S03. S03 was therefore not untouched, only unused for an ending model.
+  - [#3219](https://github.com/DenisSergeevitch/whales2human/pull/3219) (open) forecasts Galápagos coda length from photo-ID unit labels. That cue is not a sound property and was not tested here.
+  - [#3088](https://github.com/DenisSergeevitch/whales2human/pull/3088) (open) reports schema violations in DominicaCodas. Our gap-pattern rule drops 5 such rows, and we did not check its other classes.
 
 ## Next test
 
