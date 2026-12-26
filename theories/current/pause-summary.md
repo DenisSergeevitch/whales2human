@@ -60,7 +60,7 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
 
 ## Nearby questions
 
-- **Does a hunting whale stop clicking after another whale's coda?** Not seen. Off Hawaii there were 70 pauses in 448 cases, 1.1 points fewer than by habit ([T-2256](../failed/coda-hush.md)), off Dominica none in 34 ([T-2415](../failed/coda-echolocation-pause.md)). A reaction of one listener in ten could be missed.
+- **Does a hunting whale stop clicking after another whale's coda?** Not seen. Off Hawaii there were 70 pauses in 448 cases, 1.1 points fewer than by habit ([T-2256](../failed/coda-hush.md)), off Dominica none in 34 ([T-2415](../failed/coda-echolocation-pause.md)). Off Hawaii, at a 10% chance of a pause per pairing of a coda with a track, the [repeated checks](../../experiments/track-persistence/README.md) passed in 68 of 200 trials with fresh draws and 28 with a single draw per track. These are upper limits for the full test. They give no share of whales.
 - **Is there a coda after which the listener is silent for a minute?** No kind of coda foretold it ([T-1661](../failed/closing-word.md)). The same test notices people's goodbyes on the telephone in only 33 to 60 of 100 samples ([T-2499](goodbye-control.md)).
 - **Who calls next?** When less than a second lies between two listed codas, the next one is credited to another whale in 145 of 148 cases. From about 2.5 to 10 s the length of the gap tells nothing more ([T-1268](shared-pause.md)).
 
