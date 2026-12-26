@@ -1,0 +1,4 @@
+2092_full witness M1+1 cells depth colors 161 162 4020 161 161
+2092_isolated witness M1+1 cells depth colors 157 158 3584 157 157
+2173_full witness M1+1 cells depth colors 267 268 25165 270 267
+2173_isolated witness M1+1 cells depth colors 252 253 22089 255 252

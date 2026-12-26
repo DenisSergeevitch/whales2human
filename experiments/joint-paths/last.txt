@@ -1,0 +1,2 @@
+B cases core cells core bound remainder total 98 16 1002 64 221 285
+B cases core cells core bound remainder total 99 16 1002 64 221 285

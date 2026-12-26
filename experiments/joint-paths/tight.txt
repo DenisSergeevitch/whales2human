@@ -1,0 +1,24 @@
+2092_full two 170 range -36.22740 12.47310 outside 2 1 0 0
+2092_full three 171 range -36.22740 45810.93980 outside 4 2 1 1
+2092_full W cells any M2_low high M3_low high 10 177 170 169 169 170 170
+2092_full W cells any M2_low high M3_low high 25 182 172 170 170 171 171
+2092_full W cells any M2_low high M3_low high 100 220 172 170 170 171 171
+2092_full W cells any M2_low high M3_low high 500 705 172 170 170 171 171
+2092_isolated two 163 range -4.20000 11.60290 outside 1 0 0 0
+2092_isolated three 165 range -4.20000 4031.13250 outside 2 2 2 2
+2092_isolated W cells any M2_low high M3_low high 10 163 163 163 163 163 163
+2092_isolated W cells any M2_low high M3_low high 25 164 163 163 163 163 163
+2092_isolated W cells any M2_low high M3_low high 100 200 163 163 163 163 163
+2092_isolated W cells any M2_low high M3_low high 500 645 163 163 163 163 163
+2173_full two 305 range -7.89260 13.32620 outside 2 0 0 0
+2173_full three 308 range -7.89260 31.15050 outside 4 1 0 0
+2173_full W cells any M2_low high M3_low high 10 333 305 303 303 305 305
+2173_full W cells any M2_low high M3_low high 25 353 308 305 305 307 307
+2173_full W cells any M2_low high M3_low high 100 761 309 305 305 308 308
+2173_full W cells any M2_low high M3_low high 500 2914 309 305 305 308 308
+2173_isolated two 284 range -7.89260 11.21300 outside 1 0 0 0
+2173_isolated three 286 range -7.89260 54904.00060 outside 4 3 2 2
+2173_isolated W cells any M2_low high M3_low high 10 289 283 283 283 283 283
+2173_isolated W cells any M2_low high M3_low high 25 307 285 284 284 285 285
+2173_isolated W cells any M2_low high M3_low high 100 657 286 284 284 285 285
+2173_isolated W cells any M2_low high M3_low high 500 2512 286 284 284 285 286
