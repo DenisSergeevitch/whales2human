@@ -5887,6 +5887,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · @ormeilu · [#3364](https://github.com/DenisSergeevitch/whales2human/pull/3364) · No discovery changed. The [T-509 replay](theories/current/pace-before-tilt.md#four-april-warnings-depend-on-posture) loses four April warnings under revised pitch. Both departures remain on one date and every within-sender shift ties. No listener check passes.
 
+
+2026-12-26 · @Waland2 · [#3338](https://github.com/DenisSergeevitch/whales2human/pull/3338) · No discovery changed. [T-3338 · Slow clicks on two tags](theories/current/slow-reply-copies.md) found four distinct targets on one reused Norwegian pair. The prediction failed its clock and direction checks. It cannot settle [T-2038](discoveries/slow-click-listeners.md) on different recordings or advance the listener stage.
 2026-12-26 · @ormeilu · [#3368](https://github.com/DenisSergeevitch/whales2human/pull/3368) · No discovery changed. [T-3368 · Choosing a hunting depth by pace](theories/current/pace-depth-choice.md) saved 0.375 m against a 1 m target and lost to choosing the deeper track on reused observations. Shared depth and the progress bar stand.
 
 

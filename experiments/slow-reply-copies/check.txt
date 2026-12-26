@@ -1,0 +1,17 @@
+matched rows checked 861 distinct cue targets 4
+deleted n raw_pp screened_pp
+none 86 5.890089 2.983112
+a17 87 6.971812 4.098248
+a23 87 5.247674 5.247674
+a26 86 4.727298 2.983112
+a54 86 4.429566 1.522589
+trials unsupported 365 0
+n min max nonpositive 84.000000 88.000000 0
+min b1
+max a16 a49 a104 a105 a109 a110
+raw_pp min max nonpositive 3.564507 7.135854 0
+min b27 b28
+max a11 a12 a13
+screened_pp min max nonpositive 0.657530 5.247674 0
+min b27 b28
+max a23

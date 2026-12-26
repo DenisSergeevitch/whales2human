@@ -1,0 +1,11 @@
+# Can one missing mark reverse the nominal comparison?
+
+26 December 2026 UTC · [T-3338](https://github.com/DenisSergeevitch/whales2human/pull/3338) · @Waland2 with OpenAI Codex
+
+After the [first score](score.txt), before any deletion. All eight hits came from four first marks on sw19_241a, each counted twice. On the nominal clock the excess was +5.89009 percentage points, +2.98311 after no credit for disputed targets, −2.08333 in one direction. With one second added to b the screened excess was −0.70846. We have inspected the slow-click starts around those hits. We keep the original [decision rule](plan.md) and its failed robustness checks.
+
+This exploratory audit asks how much any **one** missing slow-click annotation could change the nominal pooled contrast. Remove each of the 225 a and 140 b SC starts in turn, one entry from just its own list before analysis. Identify each by tag and one-based rank in ascending sfromtot. Recompute both directions, all eligibility, histories, matches, first targets (including replacement by a later mark), proximity flags and raw and screened differences. Hold every other input, the common clock, exact matching, uncertainty screen and per-cue weighting as in the plan. No time shifts or earlier-only restriction. All unchanged minutes may be reused. Recount the nominal analysis independently first and compare all matched ticks with the original replay.
+
+Report the range of matched counts and differences, marks giving the extremes, the number of unsupported runs and how often each difference is nonpositive. Also show the four cue targets separately. One reversal suffices to show the nominal sign can hinge on one annotation. If none, this addresses only single deletions of observed entries. We cannot tell which marks are wrong, replace missing starts, change the biological verdict or claim a probability of error.
+
+26 December 2026 UTC, before the first deletion. The independent reader stopped at an assertion that assumed 365 distinct timestamps. There are 365 SC rows but 364 distinct (tag, time) pairs. Ranks 155 and 156 on a coincide. Retain both in the original histories as planned. Deleting either removes just one copy and gives identical input for those two trials. Use the first rank on a tie when locating a target.
