@@ -272,5 +272,69 @@ def score():
     print(f"D. Jordan Basin, {len(W.h)} whales go along with {d[0]:.2f} ({d[1]:.2f} to {d[2]:.2f}) of the measured tide, both speeds: {'WITH THE TIDE' if d[1] > 0 else 'NOT SHOWN'}")
 
 
+def level(W):
+    """r without the mean speed away of each recorder: whales that are followed go away more than they come (leaving.py), which the plan had not foreseen"""
+    v, r = W.rho ** 2 * OWN ** 2 + W.rho * W.e ** 2, W.r.copy()
+    for k in np.unique(W.ear):
+        g = W.ear == k
+        r[g] -= W.rho[g] * (W.rho * W.r / v)[g].sum() / (W.rho ** 2 / v)[g].sum()
+    return r
+
+
+def after():
+    """no vote. First the four tests without the mean speed away, then the attacks that the plan names"""
+    def b(name, W, r=None):
+        s, lo, hi, wlo, whi, p, rest, q, eff = one_way(W, r=level(W) if r is None else r)
+        print(f"  {name}: {s:+.3f} ({lo:+.3f} to {hi:+.3f}), widened {wlo:+.3f} to {whi:+.3f}, p {p:.4f}, without the heaviest run {rest:+.3f}, p {q:.4f}, {len(W.i)} pairs")
+
+    W = Whales(ENTRANCE)
+    print("A without the mean speed away: {:.2f} ({:.2f} to {:.2f}) of the tide".format(*share(W, W.tide(), level(W))))
+    print("  by the second model of the tide: {:.2f} ({:.2f} to {:.2f})".format(*share(W, W.tide("tides-necofs.json", 0), level(W))))
+    print("  the speed across, as known: {:.2f} ({:.2f} to {:.2f})".format(*only_t(W, W.tide())))
+    h = W.h.copy()
+    for k in (-3.1, -1, 1, 3.1, 6.2):
+        W.h = h + k
+        print("  tide of {:+.1f} hours: {:.2f} ({:.2f} to {:.2f})".format(k, *share(W, W.tide(), level(W))))
+    W = Whales(INSIDE)
+    print("B, square of the common speed, m2/s2")
+    b("as planned", W, W.r)
+    b("without the mean speed away of each recorder", W)
+    for x in (20, 30):
+        b(f"the same, pairs {x} degrees apart or more", Whales(INSIDE, apart=x))
+    b("the same, only distances called sure", Whales(INSIDE, sure=True))
+    b("the same, 85 km inside", Whales(SECOND))
+    b("the same, Jordan Basin", Whales(JORDAN))
+    r, s, c = level(W), np.sin(W.b[W.i] - W.b[W.j]), np.cos(W.b[W.i] - W.b[W.j])
+    nr = W.rho ** 2 * OWN ** 2 + W.rho * W.e ** 2
+    for name, x in (("as planned", W.r), ("without the mean", r)):
+        k = (W.rho[W.i] * W.rho[W.j] * c, x[W.i] * x[W.j], nr[W.i] * nr[W.j])
+        put = np.eye(W.units)[W.unit]
+        num, den = (2 * k[0] * k[1] / k[2]) @ put, (k[0] ** 2 / k[2]) @ put
+        print(f"  only r r, {name}: {num.sum() / den.sum():+.3f}, p {luck(num):.4f}")
+    near, rng = strangers(W), np.random.default_rng(2)
+    k = np.stack([v[rng.integers(len(v), size=4000)] for v in near], 1).reshape(4000, -1, 2)
+    for name, x in (("as planned", W.r), ("without the mean", r)):
+        n, d = parts(W, x[k], W.t[k], W.rho[k], W.e[k], W.te[k])
+        a, m = real(W, r=x), n.sum(1) / d.sum(1)
+        print(f"  whales of other days in the place of both, {name}: {m.mean():+.3f}, 97.5% of draws below {np.percentile(m, 97.5):+.3f}, as high as the real pairs in {np.mean(m >= a[0].sum() / a[1].sum()):.1%}")
+    W = Whales(JORDAN)
+    W.r = level(W)
+    B, near, a = {k: Buoy(k) for k in OVER}, strangers(W), real(W, False)
+    top = int(abs(a[0][0]).argmax())
+    print(f"C without the mean speed away: common speed {speed(a[0].sum() / a[1].sum()):.2f} m/s; " + "; ".join(
+        f"water, {k}: as strong in {reach(a, m):.1%}, without the heaviest run {reach(a, m, top):.1%}" for k, m in ((k, carried(W, x, near)) for k, x in B.items())))
+    w = B["mean"].tide(W.h)
+    print("D without the mean speed away: {:.2f} ({:.2f} to {:.2f}) of the measured tide, from r alone {:.2f} ({:.2f} to {:.2f}), from t alone {:.2f} ({:.2f} to {:.2f})".format(
+        *share(W, w, W.r, W.t), *share(W, w, W.r), *only_t(W, w)))
+
+
+def only_t(W, w):
+    keep = W.rho
+    W.rho = np.full(len(W.r), 1e-6)
+    out = share(W, w, np.zeros(len(W.r)), W.t)
+    W.rho = keep
+    return out
+
+
 if __name__ == "__main__":
-    {"count": count, "power": power, "score": score}[sys.argv[1]]()
+    {"count": count, "power": power, "score": score, "after": after}[sys.argv[1]]()
