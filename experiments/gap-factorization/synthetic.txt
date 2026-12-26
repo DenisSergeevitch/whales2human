@@ -1,0 +1,4 @@
+Independent deviations 3.469446951953614e-17 Gaussian log difference 0.0
+Opposite shifts -0.06250000000000001 third-click error -0.0625000000000001
+Distinct and plug-in means [-3.99529654e-05 -3.23648034e-04]
+Monte Carlo standard errors [0.00029724 0.00016022]
