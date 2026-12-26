@@ -11,8 +11,6 @@
 
 [T-2934 · Hawaiian pulse spacing when rhythm favors the rival](recheck-hawaii-age-matched-pattern/README.md) · [Report](../theories/current/hawaii-age-matched-pattern.md). Expect 23/30 pulse choices versus 16/30 recency and insufficient field coverage.
 
-[T-3360 · Can the sea surface supply the second path?](../theories/current/surface-ceiling.md) · [Replay](surface-ceiling/README.md). Use depth at different emissions to bound the delay of a surface return on two moving tags.
-
 [T-2389 · Lone controls shared by simultaneous hunters](../discoveries/company-identity.md) · [Plan](recheck-company-identity/plan.md). Two offline count replays and a post hoc score replay from pinned S-AEON derived tables. Expect 365 of 407 matches after abstention and both acoustic intervals within the original limits.
 
 [T-2399 · Return versus projected beat](../theories/failed/return-clock-profile.md#replay) · [Frozen plan](recheck-return-clock-profile/plan.md). On 497 marked returns, alignment by the marked start gains over the projected beat after the return, but the gain is larger before the return on later dates. Replay needs the pinned S19A CSV and ten S06 v2 MATs.
@@ -4130,6 +4128,8 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-2611 · Do merged forecasts use the future: 41 programs rebuilt without it](forecast-peeks/README.md)
 
 [T-1331 · How many recording days would a listener test need?](listener-days/README.md)
+
+[T-3360 · Can the sea surface supply the second path?](../theories/current/surface-ceiling.md) · [Replay](surface-ceiling/README.md). Use depth at different emissions to bound the delay of a surface return on two moving tags.
 
 [T-2442 · Which printed verdicts depend on the random start?](random-start/README.md)
 
