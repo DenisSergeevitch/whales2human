@@ -1,0 +1,19 @@
+b 1891 ticks, opposite up/down [57, 135]
+{'missing': 36, 'same': 14, 'opposite': 1} excess 5.847 m, MC SE 0.107 m
+c 933 ticks, opposite up/down [135, 57]
+{'same': 24, 'missing': 12, 'opposite': 4} excess 7.442 m, MC SE 0.111 m
+case sign actual residual pre control (m)
+b47 1 -1.622 7.221 6.207 0.281
+c97 1 26.925 46.114 48.865 NA
+c114 1 -34.460 -13.561 38.470 23.557
+c115 1 -9.151 6.178 -28.241 7.032
+c116 1 59.449 54.011 3.612 -39.341
+overlapping pairs [('c114', 'c115')]
+same choice as deeper 5 of 5
+omit  advantage  beyond-pre  beyond-matched (m)
+none 39.986 12.421 15.580
+b47 46.371 15.019 18.461
+c97 26.925 16.901 15.580
+c114 56.762 41.541 33.146
+c115 46.893 -1.684 21.058
+c116 22.976 -9.674 -10.344

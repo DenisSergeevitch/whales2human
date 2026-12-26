@@ -1,0 +1,93 @@
+sw03_253a 35132 marks
+sw03_253b 55756 marks
+sw03_253c 30184 marks
+sw18_140a 73166 marks
+sw18_140b 64724 marks
+sw03_253a -> sw03_253b: A buzzes=103 eligible ticks=1932 cases=63 distinct ticks=61 B hunts=7
+  observed=+3.1504 shifts=+0.6241 all=+0.6467 hunts=+1.2701 side=+1.0704 phase=+0.2108 fails
+  singleton/no distant alternative: side=0/0 phase=0/2
+  B hunt:n:omit 1:12:+2.1315 2:6:+0.6879 3:15:+1.3327 4:6:-0.7187 5:7:+2.7525 6:7:+2.0137 7:10:-0.6267
+  negative/zero=35/0 worst case #52 B hunt 6 score=-76.6848 contrast=-70.5032
+  outside/hunts/depth/past/follow-up/kept 0 0 36 0 4 63
+  earlier n=63 overlaps=0 pre=+1.7374 post=+0.6397
+  split singleton/no distant alternative: 0/9
+  own starts=16 without=+2.0968 with=-2.3920 split=+0.9568 rotated=[-4.2761,+4.5926] >=obs=3276/9999
+  A-20s n=66 side=+2.1924
+  A+20s n=63 side=+3.6826
+sw03_253a -> sw03_253c: A buzzes=103 eligible ticks=976 cases=32 distinct ticks=31 B hunts=6
+  observed=+4.7145 shifts=+3.3331 all=+3.0656 hunts=-0.1164 side=-3.4943 phase=-4.8536 fails
+  singleton/no distant alternative: side=0/0 phase=0/0
+  B hunt:n:omit 1:5:-4.6164 2:4:-3.6986 3:5:-2.8778 4:6:-4.9137 5:8:-0.9234 6:4:-3.6881
+  negative/zero=17/0 worst case #23 B hunt 5 score=-64.9331 contrast=-57.9660
+  outside/hunts/depth/past/follow-up/kept 31 25 12 0 3 32
+  earlier n=25 overlaps=0 pre=+3.3486 post=-3.9670
+  split singleton/no distant alternative: 0/5
+  own starts=14 without=-1.5282 with=-4.2436 split=-2.7162 rotated=[-7.3067,+7.0449] >=obs=7505/9999
+  A-20s n=32 side=+6.6787
+  A+20s n=30 side=-8.6093
+sw03_253b -> sw03_253a: A buzzes=177 eligible ticks=1891 cases=51 distinct ticks=50 B hunts=7
+  observed=+5.3219 shifts=+5.8471 all=+5.8649 hunts=+6.7328 side=+6.9900 phase=+3.6792 retained
+  singleton/no distant alternative: side=0/0 phase=0/3
+  B hunt:n:omit 1:16:+12.1484 2:6:+6.2823 3:10:+6.0969 4:5:+8.1832 5:5:+4.4538 6:4:+6.8375 7:5:+6.0526
+  negative/zero=18/0 worst case #43 B hunt 6 score=-49.8144 contrast=-42.0272
+  outside/hunts/depth/past/follow-up/kept 85 8 27 1 5 51
+  earlier n=50 overlaps=0 pre=+4.1644 post=+6.6586
+  split singleton/no distant alternative: 0/10
+  own starts=25 without=+6.9353 with=-1.3940 split=+2.8523 rotated=[-4.6855,+4.6712] >=obs=1186/9999
+  A-20s n=54 side=+4.3651
+  A+20s n=53 side=+3.1741
+sw03_253b -> sw03_253c: A buzzes=177 eligible ticks=1006 cases=27 distinct ticks=27 B hunts=6
+  observed=-1.0349 shifts=-2.6591 all=-2.4163 hunts=-0.6908 side=+2.0104 phase=+2.4192 fails
+  singleton/no distant alternative: side=0/0 phase=0/0
+  B hunt:n:omit 1:5:-1.6703 2:5:+3.3060 3:1:+3.1623 4:4:+5.9702 5:8:-3.9301 6:4:+3.9373
+  negative/zero=14/0 worst case #18 B hunt 5 score=-46.8078 contrast=-43.2201
+  outside/hunts/depth/past/follow-up/kept 109 23 18 0 0 27
+  earlier n=23 overlaps=0 pre=-4.1603 post=+2.1259
+  split singleton/no distant alternative: 0/3
+  own starts=11 without=-6.7442 with=+16.6798 split=+2.7989 rotated=[-10.2175,+10.5562] >=obs=3028/9999
+  A-20s n=24 side=+3.6021
+  A+20s n=26 side=-0.7304
+sw03_253c -> sw03_253a: A buzzes=134 eligible ticks=933 cases=40 distinct ticks=40 B hunts=5
+  observed=+11.6246 shifts=+7.4415 all=+7.1203 hunts=+4.4324 side=+3.8593 phase=+2.3072 retained
+  singleton/no distant alternative: side=0/0 phase=0/4
+  B hunt:n:omit 2:3:+5.0090 3:6:+5.2159 4:9:+2.5046 5:13:+1.8320 6:9:+4.1196
+  negative/zero=15/0 worst case #9 B hunt 3 score=-52.9628 contrast=-56.6301
+  outside/hunts/depth/past/follow-up/kept 2 69 19 3 1 40
+  earlier n=40 overlaps=0 pre=+0.2360 post=+3.8499
+  split singleton/no distant alternative: 1/12
+  own starts=15 without=+0.3537 with=+1.6063 split=+0.8234 rotated=[-5.3597,+5.5122] >=obs=3885/9999
+  A-20s n=39 side=+8.9878
+  A+20s n=42 side=-0.7854
+sw03_253c -> sw03_253b: A buzzes=134 eligible ticks=976 cases=41 distinct ticks=41 B hunts=5
+  observed=+0.0522 shifts=-4.2961 all=-4.3592 hunts=-4.2542 side=-4.9948 phase=-4.7300 fails
+  singleton/no distant alternative: side=0/1 phase=0/4
+  B hunt:n:omit 2:5:-5.1047 3:8:-3.8831 4:6:-6.7002 5:12:-3.0369 6:10:-5.9569
+  negative/zero=24/0 worst case #30 B hunt 5 score=-52.2667 contrast=-59.4834
+  outside/hunts/depth/past/follow-up/kept 2 56 33 1 1 41
+  earlier n=36 overlaps=0 pre=+5.2519 post=-4.7234
+  split singleton/no distant alternative: 0/8
+  own starts=6 without=-1.2212 with=-10.6923 split=-2.6072 rotated=[-5.1687,+5.0087] >=obs=8433/9999
+  A-20s n=42 side=-4.7325
+  A+20s n=44 side=+0.9496
+sw18_140a -> sw18_140b: A buzzes=205 eligible ticks=1955 cases=93 distinct ticks=93 B hunts=8
+  observed=-0.2504 shifts=-1.7762 all=-1.7630 hunts=-2.2326 side=-2.2960 phase=-1.2236 fails
+  singleton/no distant alternative: side=0/0 phase=0/2
+  B hunt:n:omit 1:6:-2.1493 2:10:-2.2342 3:13:-3.4630 4:18:-1.7969 5:13:-2.5638 6:13:-3.4072 7:11:-1.4025 8:9:-1.4022
+  negative/zero=46/0 worst case #74 B hunt 7 score=-76.2502 contrast=-72.0050
+  outside/hunts/depth/past/follow-up/kept 43 34 29 3 3 93
+  earlier n=86 overlaps=0 pre=-2.8584 post=-2.3300
+  split singleton/no distant alternative: 0/5
+  own starts=48 without=-5.5196 with=+3.3900 split=-0.9211 rotated=[-4.6989,+4.5843] >=obs=6564/9999
+  A-20s n=94 side=-2.0980
+  A+20s n=94 side=-3.1862
+sw18_140b -> sw18_140a: A buzzes=176 eligible ticks=2025 cases=93 distinct ticks=93 B hunts=8
+  observed=+8.7880 shifts=+7.5836 all=+7.5476 hunts=+7.0336 side=+6.3809 phase=+4.8268 retained
+  singleton/no distant alternative: side=0/2 phase=0/7
+  B hunt:n:omit 2:3:+6.0484 3:5:+5.5691 4:12:+6.5857 5:17:+7.5281 6:18:+7.7908 7:7:+5.8671 8:16:+7.0847 9:15:+4.8664
+  negative/zero=37/0 worst case #46 B hunt 6 score=-65.3577 contrast=-70.1828
+  outside/hunts/depth/past/follow-up/kept 3 40 36 0 4 93
+  earlier n=90 overlaps=0 pre=+1.9268 post=+6.5076
+  split singleton/no distant alternative: 0/19
+  own starts=55 without=+1.2993 with=+6.5071 split=+4.3791 rotated=[-4.2275,+4.2212] >=obs=203/9999
+  A-20s n=97 side=+4.9944
+  A+20s n=94 side=+4.8426

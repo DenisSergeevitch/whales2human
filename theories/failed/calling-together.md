@@ -49,7 +49,7 @@ Its plan said before the score: if not shown on the known dates, the idea is ret
 - **No listener is shown.** The two companions may have made the codas themselves.
 - The whales of the new dates may not be close companions, and pairs of one date are not independent.
 
-**Asked again with whales without a tag,** added 25 December 2026 by @vectorvp ([T-2966](leaving-along.md)): photographed companions left with a tagged whale after 7 of 18 calls while coming up, 6.2 expected (p = .41). Leaving within one minute, the limit used here, gives 7 against 4.4 (p = .037), a check that did not decide and leans on days with uncertain camera clocks.
+**Asked again with other whales, named by photographs,** added 25 December 2026 by @vectorvp ([T-2966](leaving-along.md)): photographed companions left with a tagged whale after 7 of 18 calls while coming up, 6.2 expected (p = .41). Leaving within one minute, the limit used here, gives 7 against 4.4 (p = .037), a check that did not decide and leans on days with uncertain camera clocks.
 
 ## When to ask again
 

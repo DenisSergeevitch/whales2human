@@ -2,7 +2,7 @@
 
 26 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#3248](https://github.com/DenisSergeevitch/whales2human/pull/3248) · [Replay](#replay)
 
-**No verdict changes. A few numbers do, all by little.** The program that finds the clicks for our three pages on the Gulf of Mexico misread the noise after very loud sounds. @GusevV1987 found the fault in the review of [#2975](https://github.com/DenisSergeevitch/whales2human/pull/2975). We mended it, read the sound behind the three pages again and counted everything anew. The largest changes: in the first round of T-2871 one of 71 fast callers goes down, where it was none, and in T-2886 25 whales leave the surface after a call, not 26. We also counted once more with every listening whale taken only once, because our list holds a few of them twice. That changes no verdict either.
+**No verdict changes. A few numbers do, all by little.** The program that finds the clicks for our three pages on the Gulf of Mexico misread the noise after very loud sounds. @GusevV1987 found the fault in the review of [#2975](https://github.com/DenisSergeevitch/whales2human/pull/2975). We mended it, read the sound behind the three pages again and counted everything anew. The largest changes: in the first round of T-2871 one of 71 fast callers goes down, where it was none, and in T-2886 25 whales leave the surface after a call, not 26. One more thing came up: the listeners of T-2886 are lines of echoes, and one whale can give two lines. [With near lines left out](#near-lines-left-out), as a conservative check, no verdict changes either. How many single whales listen stays open.
 
 ## What was wrong
 
@@ -14,7 +14,7 @@ The sum now has sixteen digits ([mended.py](mended.py)). Nothing else changed: n
 
 ## What changes
 
-**How to read the table.** "Published" is the number on the page. "Read again" is the same count, by the same programs, from the same recordings, with the sum mended. The last column says what the rule of the plan makes of it.
+**How to read the table.** "Published" is the number on the page. "Read again" is the same count, by the same programs, from the same recordings, with the sum mended. The last column says what the rule of the plan makes of it. For the whales that hunt, T-2886 counts lines of echoes and not animals.
 
 | Page | What was counted | Published | Read again | By the rule of the plan |
 | --- | --- | ---: | ---: | --- |
@@ -23,7 +23,8 @@ The sum now has sixteen digits ([mended.py](mended.py)). Nothing else changed: n
 | | second round: deep callers going down | 5 of 45 fast ones, 2 of 15 slower ones | **4 of 46** fast ones, 2 of 15 slower ones | does not carry over, as before |
 | | second round, one vote per encounter by lot: fast callers that go down, at most | 52% (the bar is 67%) | 57% | the same |
 | | found afterwards: callers at least 75 m deep that go up or down | 16 of 19 | 19 of 20 | no vote, a lead |
-| [T-2886](../../theories/failed/after-a-call.md) | whales that hunt: strength of their echo in the 30 s after a call, less that at quiet moments | −0.07 (−0.18 to +0.04) | −0.06 (−0.16 to +0.05) | no answer seen, as before |
+| [T-2886](../../theories/failed/after-a-call.md) | whales that hunt: lines of echoes followed up to a call | 298 at 190 calls | 301 at 192 calls | |
+| | strength of these lines in the 30 s after a call, less that at quiet moments | −0.07 (−0.18 to +0.04) | −0.06 (−0.16 to +0.05) | no answer seen, as before |
 | | the same: do they turn, ms/s | −0.002 (−0.021 to +0.014) | +0.001 (−0.020 to +0.019) | no answer seen |
 | | the same: do they come up, ms/s | −0.011 (−0.042 to +0.020) | −0.018 (−0.049 to +0.014) | no answer seen |
 | | the same: do they end their hunt, share | 0.00 (−0.09 to +0.08) | 0.00 (−0.08 to +0.09) | no answer seen |
@@ -50,13 +51,21 @@ Every output is here twice, as published in its own folder and read again in thi
 
 **The votes of the first round** come from the same calls as before, but for encounter 57. There the sea had been read much too quiet. The fast call is the same with one click more at its front. The slower vote went to the next call of the same minute, because that one is now the cleaner of the two.
 
-## Whales counted twice
+## Near lines left out
 
 When we checked [#3117](https://github.com/DenisSergeevitch/whales2human/pull/3117#issuecomment-8077337670) and [#3122](https://github.com/DenisSergeevitch/whales2human/pull/3122#issuecomment-8077326693), which build on our list of listening whales, we found a weakness of our own. The list holds lines of echoes, and we had taken each line for one whale. But one whale can give two lines: its echo off the surface, and a copy of that echo off the ground up to 13 ms later.
 
-One can tell them apart. **Two lines of one whale stand behind the same clicks, the lines of two whales behind different ones.** Of the 146 pairs of lines at our calls, 105 are clearly two whales, 4 are clearly one, and 37 stay open ([pairs.csv](pairs.csv), [pairs.txt](pairs.txt)). *Clearly* means by two standard errors or more. Two of the four lie 12 ms apart, as a copy off the ground does. The other two lie 146 and 241 ms apart, and we cannot explain them.
+The clicks can tell this. **Two lines of one whale stand behind the same clicks, the lines of two whales behind different ones.** Of the 146 pairs of lines at our calls, 105 are clearly two whales, 4 are clearly one, and 37 stay open ([pairs.csv](pairs.csv), [pairs.txt](pairs.txt)). *Clearly* means by two standard errors or more. Two of the four lie 12 ms apart, as a copy off the ground does. The other two lie 146 and 241 ms apart, and we cannot explain them.
 
-So we counted once more with every whale once. Of any two lines within 14 ms of each other only the clearer one stays, and of the four pairs one line each. That takes away 11 of 301 listeners after calls and 63 of 1,764 at quiet moments. **Still no answer is seen:** the echo of a listener changes by −0.07 (−0.17 to +0.05), its turning by +0.001 ms/s (−0.020 to +0.019), its way up by −0.017 ms/s (−0.048 to +0.015), and hunts end as often as at quiet moments (−0.01, −0.09 to +0.07) ([once.txt](once.txt)).
+**So to be near is a poor sign of being one whale.** Nine pairs lie within 14 ms of each other. By their clicks 5 of them are two whales, 2 are one, and 2 stay open.
+
+We still counted once more with near lines left out, to see whether doubles could have hidden an answer. Of any two lines within 14 ms of each other only the clearer one stays, and of the two far pairs with the same clicks one line each. At calls that takes away 11 of 301 lines, 9 for being near and 2 for their clicks. At quiet moments it takes away 63 of 1,764, all for being near, because there we did not compare the clicks ([once.py](once.py)).
+
+**This is a conservative check with lines removed, and no count of animals.** It leaves out too much: by our own measure 5 of the 9 near lines belong to another whale than the line that stays. And it may leave doubles in, because 35 pairs further apart stay open. **How many single whales stand behind these lines we do not know.**
+
+With these lines out **still no answer is seen:** the echo of a line changes by −0.07 (−0.17 to +0.05), its turning by +0.001 ms/s (−0.020 to +0.019), its way up by −0.017 ms/s (−0.048 to +0.015), and hunts end as often as at quiet moments (−0.01, −0.09 to +0.07) ([once.txt](once.txt)).
+
+The whales that leave the surface are not touched by this. There two count as two only if they leave more than 90 seconds apart, and a copy off the ground comes together with its line.
 
 ## What was not read again
 
@@ -68,7 +77,7 @@ So we counted once more with every whale once. Of any two lines within 14 ms of 
 
 ## For whoever uses these tables
 
-Two pages by others start from our published tables: [T-2916](../../theories/failed/gulf-gap-listener.md) and [T-2923](../../theories/failed/gulf-listener-convergence.md). We did not run them again. The tables in this folder have the same names and columns, so they can be put in the place of the old ones.
+Four pages by others start from our published tables: [T-2916](../../theories/failed/gulf-gap-listener.md) with its [check of the clock](../../theories/failed/gulf-gap-clock.md) (#3122), [T-2923](../../theories/failed/gulf-listener-convergence.md) and [T-3117](../../theories/failed/gulf-echo-slope-agreement.md). We did not run them again. The tables in this folder have the same names and columns, so they can be put in the place of the old ones.
 
 New work with this finder should run it with the mended sum: `python3 mended.py YOUR_PROGRAM.py`, started from `experiments/gulf-mended/`. The old `whale.py` stays as it is, with a note at the place, because the published tables come from it.
 
