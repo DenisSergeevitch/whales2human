@@ -30226,6 +30226,20 @@ balanced accuracies and abstention rates for A, B1 and B3. It was
 written by the same agent and checks the scoring only, not the waveform
 measurements. No manual steps.
 
+## First-pulse departure and wearer return
+
+[Result](../theories/failed/first-pulse-departure.md) · [frozen plan](first-pulse-departure/plan.md).
+Use Python 3.11+ and the pinned [S19A](../SOURCES.md#s19a-retagged-deployment)
+CSV. The scorer checks the SHA-256. An optional local `--trace FILE` gives
+each prediction and loss, indexed by source lines.
+
+```sh
+python3 -I experiments/first-pulse-departure/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
+Expect 590 issues and 386 unique marked returns. Equal-date log-latency
+MAE rises from .588979 to .599225 on adding pulse departure to the comparison.
+
 ## Pulse intervals of other whales
 
 [audio-ipi.md](../theories/current/audio-ipi.md) (detail of the

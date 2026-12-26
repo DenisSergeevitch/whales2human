@@ -4378,6 +4378,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1574](https://github.com/DenisSergeevitch/whales2human/pull/1574). No discovery changed and the progress bar is unchanged. [What other whales, old tapes and detectors teach us](discoveries/other-whales.md) adds reproducible background measurements from Monterey Bay `calls.parquet` (−0.240 Hz/yr blue whale start-pitch slope across 11 autumns, OLS 95% t-CI [−0.262, −0.218]; blue 53 s and fin 41–45 s spacing peaks; committed daily table and 33 sample MBARI offsets) plus cited archive/literature cautions. It holds no evidence about a sperm whale listener.*
 
+*Reviewed 2026-12-22 in [#1733](https://github.com/DenisSergeevitch/whales2human/pull/1733) · @SeiOkami. No discovery changed. [First-pulse departure](theories/failed/first-pulse-departure.md) increased mean absolute log-latency error from .588979 to .599225. Five dates met the per-date case floor, one short of the plan.*
+
 *Reviewed 2026-12-22 in [#1559](https://github.com/DenisSergeevitch/whales2human/pull/1559). No discovery changed. The [T-775 clock correction](theories/failed/pace-transfer.md#march-clock-correction) excludes 719 forecasts and the update still loses on eight dates.*
 
 *Reviewed 2026-12-22 in [#1678](https://github.com/DenisSergeevitch/whales2human/pull/1678). No discovery changed. The [shared-view check](theories/current/role-recovery.md#multiple-views-of-the-same-start) shows that the advance gain depends on which tag is retained. The [independent replay](experiments/role-recovery-views-check.txt) confirmed unchanged scores after fixing within-tag order. Both T-1262 comparisons remain inconclusive on reused dates. No progress check changed.*
