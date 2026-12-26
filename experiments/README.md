@@ -1674,6 +1674,12 @@ OPENBLAS_NUM_THREADS=1 python3 -m experiments.gulf_slowing "$D"
 
 Expect 167, 114, 154 and 167 forecasts with 43, 29, 39 and 39 positive labels. Primary means .28640769, .32311080, .31694911, .32535082. No detection or manual scoring.
 
+## T-3397 · Extending a change in click spacing
+
+[Result](../theories/failed/next-gap-trend.md) · [Frozen plan](next-gap-trend/plan.md) · [Waveform replay and independent check](next-gap-trend/).
+Run `python3 -I experiments/next-gap-trend/replay.py` with NumPy on the daily sums.
+Across 1,260 and 3,633 forecasts, weekly mean error rose by 7.07 and 6.71 ms versus repeating the last interval.
+
 ## T02 · Two stereo click trains
 
 [Replay and results](../theories/current/stereo-spacing.md#replay) · [Plan](stereo-spacing/plan.md) · [Decisions](stereo-spacing/output.txt). Use the [S2094P](../SOURCES.md#s2094p-pamguard-stereo-examples) ZIP and NumPy. Expect 40 development and eight later returns, 60.898 → 61.879 ms later.
