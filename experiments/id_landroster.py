@@ -8,13 +8,13 @@ import runpy
 import sys
 
 
-def build(m):
+def build(m, *, late=False):
     counts = defaultdict(Counter)
     rows = []
     seen = set()
     for t, a, ax, b, by in sorted(m['windows']()):
         day = datetime.fromtimestamp(t, timezone.utc).date().isoformat()
-        if day >= '2019-11-05':
+        if (day >= '2019-11-05') != late:
             continue
         c = counts[day]
         c['minutes'] += 1
@@ -46,14 +46,18 @@ def build(m):
     return rows, counts
 
 
-if __name__ == '__main__':
-    driver = runpy.run_path(str(Path(__file__).with_name('id_bandnull_approach.py')))
-    rows, counts = build(driver)
-    (Path(sys.argv[1]) / 'roster.json').write_text(json.dumps(rows, allow_nan=False))
+def write_counts(counts, path):
     fields = ('minutes a a_unlinked a_ambiguous b b_unlinked b_ambiguous links '
               'eligible tests alternatives alt_unlinked alt_ambiguous').split()
-    with Path(__file__).with_name('id-landroster.csv').open('w', newline='') as f:
+    with path.open('w', newline='') as f:
         out = csv.writer(f, lineterminator='\n')
         out.writerow(['utc', *fields])
         for day, c in sorted(counts.items()) + [('all', sum(counts.values(), Counter()))]:
             out.writerow([day, *(c[k] for k in fields)])
+
+
+if __name__ == '__main__':
+    driver = runpy.run_path(str(Path(__file__).with_name('id_bandnull_approach.py')))
+    rows, counts = build(driver)
+    (Path(sys.argv[1]) / 'roster.json').write_text(json.dumps(rows, allow_nan=False))
+    write_counts(counts, Path(__file__).with_name('id-landroster.csv'))
