@@ -1,0 +1,11 @@
+baaf4e7f283851c47f5772c93de5631a5bbddd2b6c4cd749e4eb01ff6805632d  R4.x267.180.0012.zip (as downloaded 24 December 2026; the ZIP is packed anew for each download, so compare the next line)
+df0703b558ea9c68c70cd8ce35d6b381145b519450ac861477002f956a071ec0  its 218 XML members, hashed as described at S397G in SOURCES.md
+95c53d657e0a6f5bc9d723f91ccfedc1419fec9ad15b82c73c18bb826fc66702  R4.x261.000.0022.zip (as downloaded; also packed anew)
+5077009a35a2f10d28ea5b6b89d1344fa2ba03707583a8e0f7c0abccaa7f0323  Daily_activity_2015_N.csv
+caf05306009199719f931359a34bb4f55faa958b492a40ce9b1e2959d4260ac5  Daily_activity_2015_S.csv
+4deb4d883791d056f9ee037a94c9baeee4a8dd3dee2bec560956ab8b97dbcb19  Daily_activity_2015_W.csv
+78f251fd12adb971aa357458b36bdd11fd4f451d89b9d89017a6c6216df6672a  Daily_activity_2016_S.csv
+b82e3bb40ad7a6af215c81976dd1bd24661f335ea0d0c50e1c10982fa20e6fda  AISVesselTracks2015.zip, 2,847,156,636 bytes; only GulfOfMexico.gdb used
+# AISVesselTracks2016.zip: no SHA-256, the file was not read whole. 2,846,611,328 bytes, Last-Modified 14 April 2026, Content-MD5 given by the server D03p6ygnddG7PgvQaVRvxw== (not checked by us)
+58e179a289f2a0d3a4c71d61d220e3543aca05952f298886be4124c92d7c6c64  the 83 members of its GulfOfMexico.gdb that were read, 1,259,916,205 bytes unpacked: lines "name size crc32" sorted by name, from the directory of the ZIP
+# The two lists of closest approaches made from these files are in this folder: passes_2015.csv, passes_2016.csv
