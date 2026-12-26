@@ -25,7 +25,7 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3014 · Pursuit before reduced stroking](pursuit-before-stroke-drop.md) scored event order on four reused Norway deployments. Only one met the frozen cue-arm floor. A new test needs verified arrivals and time-resolved strokes and pursuits on fresh pairs.
 
-[T-2856 · Replaying the Mauritius directions](optical-times.md) recovers the measurement table and asks how another receiver could verify which arrival was picked.
+[T-2856 · Replaying the Mauritius directions](optical-times.md) recovers the measurement table and asks how another receiver could verify which arrival was picked. [A one-pair repair audit](../../experiments/recheck-mauritius-sender-repair/README.md) gives opposite nearest-head names on 41/274 selected clicks when alternative repairs both fit the array geometry.
 
 [T-1984 · Broken click matches](paired-dive.md) needs comparable movement histories and verified arrivals on new dives.
 

@@ -5391,3 +5391,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+2026-12-26 · @SeiOkami · [#3204](https://github.com/DenisSergeevitch/whales2human/pull/3204) · No discovery changed. [Mauritius delay repair audit](experiments/recheck-mauritius-sender-repair/README.md) gives opposite nearest-head names on 41/274 clicks under alternative feasible repairs. Timing recovers 186/274 release labels against 185/274 for the fallback. The one previously used encounter supplies no independent sender or listener evidence.
+
