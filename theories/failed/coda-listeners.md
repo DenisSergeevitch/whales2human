@@ -26,7 +26,7 @@ Both seas together, by their errors: 132 of 896 cases, **−0.8 points (−3.6 t
 | Every listener changes the time between its clicks by 4% | 94% | 81% |
 | by 2% | 40% | 28% |
 
-**This is about the average.** If some whales click faster and others slower, or if only a few react, it does not show. A listener whose clicks become irregular, or whose time between clicks changes by more than about 30%, is not in the measure of pace at all.
+**This is about the average.** If a few react, or if one whale clicks faster and another one beside it slower, it does not show. Opposite changes from one encounter to the next would have shown: @sergey-nechaev [worked out](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8080443997) after the score that the changes differ no more between encounters than at moved times (0.093 against 0.110, p = .82), and that +6% in some and −6% in the others would be found in 91% of trials ([program](../../experiments/coda-listeners/spread.py), [output](../../experiments/coda-listeners/spread.txt)). A listener whose clicks become irregular, or whose time between clicks changes by more than about 30%, is not in the measure of pace at all.
 
 ## What else we looked at
 
@@ -34,7 +34,8 @@ These have no vote.
 
 - **Silent or lost.** 42 of the 445 did not click again within 12 seconds, where 8.5% are usual: +0.9 points (−1.9 to +3.7). Together with the silent ones it is 103 of 445, +0.2 points (−3.6 to +4.0).
 - **Just before the coda** we see no clear change on average either: +0.4 points (−2.8 to +3.5), and +1.0% (−2.0 to +4.0%) in the time between clicks.
-- **Fewer whales are followed at codas** than at moved times: 445 against 534 on average, and never fewer than 451 in 999 moves. That is no reaction to the coda, because the 15 seconds before it decide who counts. We do not know the reason. Whales may hunt less in minutes in which they call.
+- **Fewer whales are followed at codas** than at moved times: 445 against 534 on average, and never fewer than 451 in 999 moves. That is no reaction to the coda, because the 15 seconds before it decide who counts. **Our finder makes most of it,** as @sergey-nechaev guessed: the clicks of other whales hide some codas. We added loud codas to the sound at moments without one. They were found in 67% of cases with no hunting whale before them, and in 12 points fewer with one or more (−20 to −4). A finder like this keeps 86 of 100 pairs, so about 460 of the 534 ([output](../../experiments/coda-listeners/hidden.txt), [program](../../experiments/coda-listeners/hidden.py)).
+- **Does the finder choose codas next to whales that fall silent anyway?** That could look like a reaction. In the same trial, in which nobody can react, whales next to a found coda fell silent 0.8 points more often than all (−2.6 to +3.7). So we see no sign of it, and it would have pushed towards more silence.
 - **One control does not work as planned.** After runs of clicks that look like a coda by chance 1 of 30 listeners fell silent, where 4 or 5 were expected (p = .009). Our program takes these only from recordings that also hold a coda, the plan says all. The second program takes all and finds 1 of 38. So the choice of cases may matter here in a way that we do not understand, and this control does not support the result.
 - **Parts of the data give similar estimates** ([output](../../experiments/coda-listeners/more.txt), [last row](../../experiments/coda-listeners/after.txt)):
 
