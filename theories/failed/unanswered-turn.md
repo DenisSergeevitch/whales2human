@@ -16,7 +16,7 @@ than after the 38 where one did, once its own movement, calling, the co-tagged w
 were taken into account (95% interval −2.7 to +10.1°). None of the four planned criteria passed.
 **Stage 4 (Listener), check "found", does not move.**
 
-**Correction, 26 December 2026 (PR pending): the verdict stays "not supported". With two known errors of the
+**Correction, 26 December 2026 ([#3467](https://github.com/DenisSergeevitch/whales2human/pull/3467)): the verdict stays "not supported". With two known errors of the
 inputs corrected, none of the four criteria is met, as before.** The time of day was one hour early for the 23
 moments of 078a, and the heading of 119b, with 11 moments, had a wrong sign. With both corrected the extra turn is
 +0.6° (95% interval −2.5 to +10.2°), and the one suggestive episode is gone. If only one of the two is corrected,
