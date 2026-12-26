@@ -1,6 +1,6 @@
-# T-NNNN · The heart of a humpback calf
+# T-3337 · The heart of a humpback calf
 
-[Page](../../theories/current/calf-heart.md) · [Plan](plan.md) · {PR}
+[Page](../../theories/current/calf-heart.md) · [Plan](plan.md) · [#3337](https://github.com/DenisSergeevitch/whales2human/pull/3337)
 
 **Repeat the vote in a minute** from the published envelopes of the still windows, 20 samples a second:
 

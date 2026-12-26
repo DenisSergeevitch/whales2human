@@ -1,8 +1,8 @@
-# T-NNNN · A beat in resting humpback calves, probably the heart
+# T-3337 · A beat in resting humpback calves, probably the heart
 
 **The body of a humpback calf that hangs still under water jolts at a steady beat, 21 to 35 times a minute. The rule was public before seven calves were opened, and all seven passed it.** The beat fits a heart and does not fit strokes of the tail or ripples. No electrode was on these calves, so it is probably the heart and not proven to be. If it is, these are the first heart rates of baleen whale calves in the sea that we know of.
 
-2026-12-26 · planned prediction held · 7 closed calves on 6 dates, 1 calf for tuning, 2 mothers · @boris-timofeenko · {PR} · follows [T-1773](sleeping-heart.md) and [T-2498](hump-heart.md) · [Plan](../../experiments/calf-heart/plan.md) in [c77536a](https://github.com/boris-timofeenko/whales2human/commit/c77536ad1), before any beat of these seven was looked at · [Programs and outputs](../../experiments/calf-heart/README.md)
+2026-12-26 · planned prediction held · 7 closed calves on 6 dates, 1 calf for tuning, 2 mothers · @boris-timofeenko · [#3337](https://github.com/DenisSergeevitch/whales2human/pull/3337) · follows [T-1773](sleeping-heart.md) and [T-2498](hump-heart.md) · [Plan](../../experiments/calf-heart/plan.md) in [c77536a](https://github.com/boris-timofeenko/whales2human/commit/c77536ad1), before any beat of these seven was looked at · [Programs and outputs](../../experiments/calf-heart/README.md)
 
 ![Likeness of the movement to itself after a pause of 0 to 7 seconds, ten tags](../../experiments/calf-heart/results/beats.png)
 
@@ -54,4 +54,4 @@ A young gray whale in a tank had 15 to 25 beats a minute between breaths and 34 
 
 ## Credit
 
-Tags: **Simone K. A. Videsen, Lars Bejder, Mark Johnson and Peter T. Madsen**, [SNNNNV](../../SOURCES.md#snnnnv-humpback-calves-of-exmouth-gulf). An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.
+Tags: **Simone K. A. Videsen, Lars Bejder, Mark Johnson and Peter T. Madsen**, [S3337V](../../SOURCES.md#s3337v-humpback-calves-of-exmouth-gulf). An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.
