@@ -153,6 +153,8 @@ python3 -I experiments/peak-spacing/report.py experiments/peak-spacing/slots.csv
 
 [T-2979 · Body pitch vs. regular click pace (`S299R`)](s299r-rc-pitch-vs-click-pace/plan.md) · [`score.py`](s299r-rc-pitch-vs-click-pace/score.py) · [`check.py`](s299r-rc-pitch-vs-click-pace/check.py) · [Report](../theories/failed/s299r-rc-pitch-vs-click-pace.md).
 
+[T-3350 · Can one stationary source generate both lag paths?](../theories/current/image-source.md) · [Replay](image-source/README.md). Check a constructive one-source model with direct and reflected arrivals, including its failure at 50 ms.
+
 [T-2981 · Buzz duration vs. post-buzz pause duration (`S299R`)](s299r-post-buzz-pause-vs-buzz-dur/plan.md) · [`score.py`](s299r-post-buzz-pause-vs-buzz-dur/score.py) · [`check.py`](s299r-post-buzz-pause-vs-buzz-dur/check.py) · [Report](../theories/failed/s299r-post-buzz-pause-vs-buzz-dur.md).
 
 [T-2983 · Cross-ocean coda interior vs. edge timing variability (`S02`, `S782M`, `S01`, `S19A`)](cross-ocean-coda-interior-vs-edge-var/plan.md) · [`score.py`](cross-ocean-coda-interior-vs-edge-var/score.py) · [`check.py`](cross-ocean-coda-interior-vs-edge-var/check.py) · [Report](../theories/failed/cross-ocean-coda-interior-vs-edge-var.md).

@@ -4637,6 +4637,8 @@ Reviewed 2026-12-25 in [#3054](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-25 · @weals-theater · [#3048](https://github.com/DenisSergeevitch/whales2human/pull/3048) · No discovery changed. [T-3048](theories/current/third-phase.md) finds no within-exchange comparison at similar click timing for six third entries. Two FORK dates have opposing contrasts across exchanges, with unresolved caller identity. This leaves the joint-start and pause findings and progress checks unchanged.
 
+2026-12-26 · [#3350](https://github.com/DenisSergeevitch/whales2human/pull/3350) · No discovery changed. [Can one stationary source generate both lag paths?](theories/current/image-source.md) finds a one-emitter explanation under free receiver geometry and selective ray omissions. It fails the planned 50 ms gap. No caller count. No change to progress.
+
 2026-12-26 · @weals-theater · [#3212](https://github.com/DenisSergeevitch/whales2human/pull/3212) · No discovery changed. [T-3212](theories/current/turn-clock.md) bounds how often a next-role forecast can still be improved at click three. The five early FORK starts reuse two dates with uncertain sources. No independent listener test or progress change.
 
 *Reviewed 2026-12-22 in [#1658](https://github.com/DenisSergeevitch/whales2human/pull/1658). No discovery changed. [T02 · A change on the third opening](theories/current/third-contour.md) stops before testing movement. The proposed three-opening score can be reproduced by adding three pairwise functions on all recorded opportunities in this design. New balanced observations could distinguish them.*
