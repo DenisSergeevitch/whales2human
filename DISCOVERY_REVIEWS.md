@@ -15,7 +15,7 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 2026-12-25 · @loglapa · [#2989](https://github.com/DenisSergeevitch/whales2human/pull/2989) · No discovery changed. T-2989 · [Rhythm added to slowdown](theories/current/paired-increment.md) failed the single-call deletion check. No progress check changed.
 
-2026-12-26 · @alitsvin · [#3398](https://github.com/DenisSergeevitch/whales2human/pull/3398) · No discovery changed. [T-3398 · Joining simulated tracks](theories/failed/id-rejoin.md) assumes correct fragments and known simulated sources. Timing precision limits the extrapolation.
+2026-12-26 · @alitsvin · [#3398](https://github.com/DenisSergeevitch/whales2human/pull/3398) · No discovery changed. [T-3398 · Joining simulated tracks](theories/failed/id-rejoin.md) assumes correct fragments and known simulated sources. Timing precision limits the extrapolation. Comparing at the midpoint helped at 1 ms but lost ground at 0.1 ms.
 
 *Reviewed 2026-12-25 in [#3017](https://github.com/DenisSergeevitch/whales2human/pull/3017) by @SeiOkami. No discovery changed. In the [T-2660 follow-up](experiments/recheck-buzz-before-final-ascent/README.md), 201/204 last listed buzz triggers were at or after a durable departure from local depth. The final-ascent interpretation was withdrawn after review. In the post-score audit, 161/204 dives had a later re-descent of at least 20 m. Brier loss rose from 0.034344431 to 0.034419631 on at-risk events, and the estimated direction varied with the depth rule. Reused dives, same animal. Progress unchanged.*
 

@@ -17,6 +17,21 @@ The [clean gain](../../experiments/id-centre-rejoin.md) held in all four runs. T
 
 [Joint assignment](../../experiments/id-masterpeak-rejoin.md) reduced clean endpoint errors from 13 to six but could not improve the perfect linear score. In a separate [missing continuation test](../../experiments/id-bandcopy-rejoin.md), early fragments searched the entire late series. Reciprocal choice already rejected all 465 removed partners because every remaining column preferred its own row. A threshold trained on run 0 lost 18 intact links without reducing false links further. This deletion cannot simulate a new source entering while another leaves.
 
+## When one source replaces another
+
+In the [turnover test](../../experiments/id-centre-rejointurn.md) each of 93 held scenes supplies five versions. In turn each of the five sources leaves and the same new source enters. These 465 versions are dependent. We fitted the 95th percentile of true matching costs separately for each timing grid on run 0, then searched from early to late fragments in runs 1–3. With exact times, mutual choice falsely linked 57 departing sources. Adding the cutoff removed all 57 errors and lost 72 correct links to surviving sources.
+
+At 1 ms the [midpoint comparison](../../experiments/id-bandnull-rejoinmid.md) fitted a line on each side and compared their predictions at 5 s. The baseline projected the early line over the full late fragment. Both required mutual choice and their own calibrated cutoff.
+
+| At 1 ms | Correct survivors / 1,860 | Wrong survivor links | Departures linked / 465 | All wrong links |
+|---|---:|---:|---:|---:|
+| Forward projection | 1,435 | 135 | 97 | 232 |
+| Midpoint | 1,507 | 118 | 75 | 193 |
+
+Midpoint errors fell in 38 scenes, stayed level in 37 and rose in 18. Run 3 alone improved from 104 errors to 92. At 0.1 ms the midpoint made five errors against two, and with exact timing it lost eight correct links. The advantage depends on timing precision.
+
+Two controls show why total errors alone can mislead. At 1 ms [equal-volume selection](../../experiments/id-bandcopy-rejoinquota.md) by smallest forward residual gave 342 errors versus 232 with mutual choice and a cutoff, yet fewer links to the entrant (84 versus 95). [Partial assignment](../../experiments/id-masterpeak-rejoinpartial.md) raised fully correct versions from 166 to 225 while increasing false links for departures from 97 to 134. Entrant and departure errors can overlap.
+
 ## Replay
 
 Python 3.11.6 and NumPy 2.3.5, no downloads or audio. The [timing replay](../../experiments/id-centre-rejoin.md) accounts for all 12,459 distinct direct emissions. Scenes share a simulator and do not represent independent field dates.
@@ -26,7 +41,11 @@ python3 -IB experiments/id-centre-rejoin.py
 python3 -IB experiments/id-masterpeak-rejoin.py
 python3 -IB experiments/id-bandcopy-rejoin.py
 python3 -IB experiments/id-bandnull-rejoin.py
+python3 -IB experiments/id-centre-rejointurn.py
+python3 -IB experiments/id-bandcopy-rejoinquota.py
+python3 -IB experiments/id-masterpeak-rejoinpartial.py
+python3 -IB experiments/id-bandnull-rejoinmid.py
 git diff --exit-code -- experiments
 ```
 
-Codex agents wrote the plans, scripts and reports. A separate local implementation regenerated coordinates, checked each arrival within a picosecond and reproduced the main counts with polynomial fits and a linear assignment solver. Next test an entrant replacing a departing source under timing uncertainty before considering field application.
+Codex agents wrote the plans, scripts and reports. A separate local implementation regenerated coordinates, checked each arrival within a picosecond and reproduced the main counts with polynomial fits and a linear assignment solver. A separate reconstruction also checked the turnover counts using polynomial fits and dummy columns for unmatched queries. Replays differed in the last digits of printed cutoffs only. Tables now show nine significant digits for turnover cutoffs, with full precision used for decisions. Next test asynchronous detector errors and independent geometry.

@@ -10,7 +10,7 @@ import numpy as np
 
 def load(directory):
     driver = directory/'id-centre-rejointurn.py'
-    if sha256(driver.read_bytes()).hexdigest()!='62522e9aa69cf7650aa4fd60dd873c19b717c45152b8b6a455eb1fd91f00b51e':
+    if sha256(driver.read_bytes()).hexdigest()!='3ba187d3b01f80d1bc2b1f9e5e03947bf69062612dbfae680cbdc61b8aa72431':
         raise ValueError('Expected #3398 id-centre-rejointurn.py')
     m = runpy.run_path(str(driver))
     return m,m['load'](directory/'id-centre-rejoin.py')
