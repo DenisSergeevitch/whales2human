@@ -63,8 +63,33 @@ def gain(results):
         return mean(map(mean, groups.values()))
 
 
-def run(path, pages, details):
+def check_starts(path, tag):
+    """Count onsets, excluding runs that only continue into the minute."""
+    import lists
+
+    lists.pinned(path)
+    clicks = {}
+    with path.open("rb") as stream:
+        next(stream)
+        for line in stream:
+            if b'"sw19_255b"' not in line:
+                continue
+            _, t, name, z = line.split()
+            if name == b'"sw19_255b"' and t != b"NA":
+                clicks.setdefault(float(t), np.nan if z == b"NA" else float(z))
+    starts = lists.runs(np.array(sorted(clicks.items())))[:, 0]
+    print("255b unique clicks and runs", len(clicks), len(starts))
+    selected = {r.row: t/10 for t, r in tag.items()}
+    for row in (14441, 14563, 14681, 14682):
+        delta = starts + 1568272302.4 - selected[row]
+        print("starts", row, *(int(((delta+s >= 0) & (delta+s < 60)).sum())
+                               for s in (-2, 0, 2)))
+
+
+def run(path, pages, details, clicks):
     tags = study.read(path)
+    if clicks:
+        check_starts(clicks, tags["255b"])
     restore, exclude = masks(path, pages, tags)
     pools = {}
     for name, fill, drop in [("published", set(), set()), ("filled", restore, set()),
@@ -105,5 +130,6 @@ if __name__ == "__main__":
     parser.add_argument("file", type=Path)
     parser.add_argument("pages", type=Path)
     parser.add_argument("--details", action="store_true")
+    parser.add_argument("--clicks", type=Path, help="optional S429C onset check")
     args = parser.parse_args()
-    run(args.file, args.pages, args.details)
+    run(args.file, args.pages, args.details, args.clicks)

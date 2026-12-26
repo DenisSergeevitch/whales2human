@@ -1,5 +1,92 @@
 ﻿# T-170 · Does another whale's buzz predict a return to tail strokes?
 
+**Still inconclusive after correcting the buzz marks.** The extra cue
+raised average error. Four newly marked minutes on 255b each suffice
+to reverse the small apparent improvement. Only one of four pairs
+meets the original coverage requirement.
+
+## Corrected stroke forecast
+
+@TeaOwl with Codex · [#3347](https://github.com/DenisSergeevitch/whales2human/pull/3347) · [Plan and later onset check](../../experiments/stroke-repair-plan.md)
+· [Replay](../../experiments/README.md#stroke-restart)
+
+[@sergey-nechaev's audit](../../experiments/buzz-marks/README.md)
+already reported the reversal in [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964).
+This exploratory correction asks which inputs explain it. We reuse
+the four [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags)
+experiments below with the [S164F pairing](../../SOURCES.md#s164f-double-deployments)
+and the ten [S300F plot pages](../../SOURCES.md#s300f-norwegian-depth-plots)
+identified in [#3334](https://github.com/DenisSergeevitch/whales2human/pull/3334).
+Restoring 140 flags on 244a and 117 on 255b leaves the same 53 forecasts
+of a detected B stroke in the minute after a zero. Eleven restored
+minutes enter the model. Six supply A's cue and seven enter earlier
+history, with two in both roles.
+
+| Inputs repaired in training and test | History Brier | With A | Rotated | Gain |
+| --- | ---: | ---: | ---: | ---: |
+| None | .253701 | .251708 | .252041 | +.001993 |
+| Cue and its frequency among peers | .253701 | .258578 | .254155 | −.004877 |
+| Earlier history for matching | .255311 | .254198 | .254675 | +.001114 |
+| Both | .255311 | .260513 | .256312 | −.005202 |
+
+Replacing the cue alone reverses the gain. In the full repair, starts
+contribute −.006910 and zeros +.001709 to the equal-experiment gain.
+Rates below count restarts per forecast by A's flag.
+
+| Experiment | Zero | Start | History | With A | Rotated |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 5/9 | 0/0 | .222578 | .214242 | .214242 |
+| 3 | 14/15 | 5/7 | .263200 | .265230 | .257361 |
+| 8 | 5/8 | 2/10 | .314667 | .352468 | .343534 |
+| 9 | 2/4 | 0/0 | .220800 | .210112 | .210112 |
+
+Only experiment 3 supplies at least 20 forecasts and both flags.
+Removing one experiment from the score without refitting gives
+−.009714, −.006259, +.005665 and −.010498 respectively. Experiment 8
+drives the loss. Restricting scoring to 46 first zero minutes gives
+.256913 vs .259860 with A and .255393 rotated. The seven longer pauses
+lack experiment 9.
+
+Excluding entire affected dives instead removes 487 baseline minutes.
+Of 8,774 paired rows, 2,156 fall outside baseline, 2,162 fail depth,
+61 lack usable history, 4,291 follow activity, 45 lack the paired
+minute and 18 fail donor checks. Of 41 eligible, all 17 in experiment 3
+have only 24 training cases elsewhere. That leaves 24 scored and no
+four-experiment estimate.
+
+### Can a single mark do this?
+
+We inserted each of the eleven relevant marks separately and refitted.
+These four reversed the gain. All four increased risk on 255c where
+the detector stayed at zero. Rows 15690 and 15691 are consecutive.
+Conversely both new 244a cues preceded restarts on 245a, including
+row 6026 where the repaired update raised .480 to .540.
+
+| 255b row | 255c row | Gain inserting only this mark | Repaired probability change | Listed starts at −2 / 0 / +2 s |
+| --- | --- | ---: | ---: | --- |
+| 14441 | 15450 | −.000285 | .640 → .712 | 1 / 1 / 1 |
+| 14563 | 15572 | −.000373 | .640 → .712 | 2 / 2 / 1 |
+| 14681 | 15690 | −.000324 | .640 → .712 | 2 / 2 / 2 |
+| 14682 | 15691 | −.000588 | .680 → .752 | 1 / 0 / 0 |
+
+After seeing the four rows we checked [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+on the same recording. The [run rule](../../experiments/buzz-marks/lists.py)
+found 362 runs among 130,500 unique times. Three minutes have starts
+at all three offsets. For 14682 the next start falls 1.49 s beyond
+the minute at the nominal origin. Withholding this ambiguous mark
+from the full repair gives −.002788. Withholding any one of the
+eleven gives −.006893 to −.002788. We kept all plot marks throughout
+the primary comparison.
+
+A separate local scan reproduced eligibility, neighbours, probabilities,
+explicit rotations and single-mark gains using the same plot alignment.
+A second scan of click gaps reproduced the onset counts. These checks
+add no encounters. The annotations cannot establish who was audible
+to B or rule out shared prey, dive phase or missed strokes. Seek new
+pairs with independently checked pauses before interpreting a response.
+
+## Original result before the plot audit
+
 **Inconclusive. Only 11 of 53 forecasts followed a marked buzz start
 and all 11 came from two experiments.** The average error fell slightly
 when using the buzz indicator. All of the saving came from forecasts
