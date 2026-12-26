@@ -1,0 +1,3 @@
+true distance 12-20, true bearings, pairs 12 to 20: -0.01 +- 0.04 (754 pairs of 800)
+true distance 12-20, finder, pairs 12 to 20: +0.00 +- 0.04 (736 pairs of 800)
+true distance 12-20, finder, pairs 20 to 30: -0.59 +- 0.11 (53 pairs of 800)
