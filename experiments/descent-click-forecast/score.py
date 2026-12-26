@@ -1,12 +1,13 @@
 """T-2862, PR 3380. Run from repo root. Only stdout aggregates are shareable."""
+
 import argparse
+import csv
+import hashlib
+import sys
 from bisect import bisect_left
 from collections import Counter
-import csv
 from dataclasses import dataclass
-import hashlib
 from pathlib import Path
-import sys
 
 import numpy as np
 from scipy.io import loadmat
@@ -52,8 +53,11 @@ def inputs(data):
     sys.path.insert(0, str(Path("tools").resolve()))
     from s06 import FAULTS
 
-    tags = {prefix + letter: (day, offset) for day, (prefix, offsets) in CLOCKS.items()
-            for letter, offset in zip("abc", offsets)}
+    tags = {
+        prefix + letter: (day, offset)
+        for day, (prefix, offsets) in CLOCKS.items()
+        for letter, offset in zip("abc", offsets)
+    }
     with (LABELS / "deployments.csv").open() as f:
         wear = {r["tag"]: (int(r["on_whale_s"]), int(r["off_whale_s"])) for r in csv.DictReader(f)}
     pins = {name: h for h, name in map(str.split, (LABELS / "inputs.sha256").read_text().splitlines())}
@@ -75,9 +79,9 @@ def inputs(data):
         on, off = wear[tag]
         stop = min(off, SKIPS.get(tag, off))
         p = m["p"].ravel()[::10][:stop].astype(float)
-        p[:max(on, 10)] = np.nan
+        p[: max(on, 10)] = np.nan
         for start, end in FAULTS.get(tag, []):
-            p[max(0, int(np.ceil(start - 2))):int(end + 2) + 1] = np.nan
+            p[max(0, int(np.ceil(start - 2))) : int(end + 2) + 1] = np.nan
         days[day][tag] = Track(p, sorted(marks[tag.encode()]), offset)
     return days
 
@@ -95,22 +99,22 @@ def crossings(p):
 
 
 def window(times, t):
-    return times[bisect_left(times, t - 130):bisect_left(times, t)]
+    return times[bisect_left(times, t - 130) : bisect_left(times, t)]
 
 
 def decide(b, t, others, shift):
     p = b.depth
-    if t < 130 or not np.isfinite(p[t-130:t+1]).all():
+    if t < 130 or not np.isfinite(p[t - 130 : t + 1]).all():
         return "short B history"
-    if p[t] <= p[t-30]:
+    if p[t] <= p[t - 30]:
         return "not descending"
     if window(b.marks, t):
         return "prior B mark"
     choices = []
     for tag, a in others.items():
         u = t + b.offset - a.offset - shift
-        if 130 <= u and u - 10 < len(a.depth) and np.isfinite(a.depth[u-130:u-9]).all():
-            choices.append((-a.depth[u-10], tag, u))
+        if 130 <= u and u - 10 < len(a.depth) and np.isfinite(a.depth[u - 130 : u - 9]).all():
+            choices.append((-a.depth[u - 10], tag, u))
     if not choices:
         return "no A"
     _, tag, u = min(choices)
@@ -119,12 +123,21 @@ def decide(b, t, others, shift):
     if 0 < k - j < 20:
         return "intermediate A"
     q = a.depth
-    return (tag, k - j >= 20, j - i >= 20, p[t], p[t] - p[t-30], p[t-10] - p[t-70],
-            q[u-10], q[u-10] - q[u-70], q[u-10] > 50)
+    return (
+        tag,
+        k - j >= 20,
+        j - i >= 20,
+        p[t],
+        p[t] - p[t - 30],
+        p[t - 10] - p[t - 70],
+        q[u - 10],
+        q[u - 10] - q[u - 70],
+        q[u - 10] > 50,
+    )
 
 
 def outcome(b, t, others, shift):
-    head = b.marks[bisect_left(b.marks, t):bisect_left(b.marks, t + 180)]
+    head = b.marks[bisect_left(b.marks, t) : bisect_left(b.marks, t + 180)]
     remove = set()
     for a in others.values():
         lag = a.offset + shift - b.offset
@@ -132,9 +145,11 @@ def outcome(b, t, others, shift):
         for i, first in enumerate(head[:-3]):
             lo, hi = (bisect_left(marks, first - lag + d) for d in (-15, 15))
             for j in range(lo, min(hi, len(marks) - 3)):
-                if all(abs((head[i+k+1] - head[i+k]) - (marks[j+k+1] - marks[j+k])) < .003
-                       for k in range(3)):
-                    remove.update(head[i:i+4])
+                if all(
+                    abs((head[i + k + 1] - head[i + k]) - (marks[j + k + 1] - marks[j + k])) < 0.003
+                    for k in range(3)
+                ):
+                    remove.update(head[i : i + 4])
                     break
 
     def hit(x):
@@ -161,11 +176,11 @@ def roster(days, shift):
             for t in crossings(b.depth):
                 counts["crossings"] += 1
                 forecast = decide(b, t, others, shift)
-                past = Track(b.depth[:t+1], window(b.marks, t) + [t], b.offset)
+                past = Track(b.depth[: t + 1], window(b.marks, t) + [t], b.offset)
                 truncated = {}
                 for name, a in others.items():
                     u = t + b.offset - a.offset - shift
-                    truncated[name] = Track(a.depth[:max(0, u-9)], window(a.marks, u), a.offset)
+                    truncated[name] = Track(a.depth[: max(0, u - 9)], window(a.marks, u), a.offset)
                 assert decide(past, t, truncated, shift) == forecast
                 if isinstance(forecast, str):
                     counts[forecast] += 1
@@ -178,8 +193,7 @@ def roster(days, shift):
 
 
 def fit(rows, label, model, groups):
-    x = np.array([r.features[3:] + (() if model == 0 else (r.features[model],))
-                  for r in rows], dtype=float)
+    x = np.array([r.features[3:] + (() if model == 0 else (r.features[model],)) for r in rows], dtype=float)
     y = np.array([r.labels[label] for r in rows], dtype=float)
     pred = np.empty(len(rows))
     slopes = []
@@ -189,8 +203,9 @@ def fit(rows, label, model, groups):
         sd = train.std(axis=0)
         z = (x - train.mean(axis=0)) / np.where(sd == 0, 1, sd)
         intercept = y[~test].mean()
-        beta = np.linalg.solve(z[~test].T @ z[~test] + 10 * np.eye(x.shape[1]),
-                               z[~test].T @ (y[~test] - intercept))
+        beta = np.linalg.solve(
+            z[~test].T @ z[~test] + 10 * np.eye(x.shape[1]), z[~test].T @ (y[~test] - intercept)
+        )
         pred[test] = np.clip(intercept + z[test] @ beta, 0, 1)
         slopes.append(beta[-1])
     return pred, slopes
@@ -198,8 +213,11 @@ def fit(rows, label, model, groups):
 
 def evaluate(rows, label, detail=False, private=None):
     groups = sorted({r.group for r in rows})
-    supported = all(len({r.features[1] for r in rows if r.group != g}) == 2 and
-                    len({r.labels[label] for r in rows if r.group != g}) == 2 for g in groups)
+    supported = all(
+        len({r.features[1] for r in rows if r.group != g}) == 2
+        and len({r.labels[label] for r in rows if r.group != g}) == 2
+        for g in groups
+    )
     base, (recent, slopes), old = [fit(rows, label, m, groups) for m in range(3)]
     y = np.array([r.labels[label] for r in rows], float)
     pred = np.column_stack((base[0], recent, old[0]))
@@ -216,8 +234,14 @@ def evaluate(rows, label, detail=False, private=None):
             print(g, *(f"{sum(a)}/{len(a)}" for a in arms), np.round(losses[-1], 6), round(slope, 6))
     mean = np.mean(losses, axis=0)
     if detail:
-        print("means", mean.round(8), "gain", round(mean[0] - mean[1], 8),
-              "supported", supported and len(groups) == 7)
+        print(
+            "means",
+            mean.round(8),
+            "gain",
+            round(mean[0] - mean[1], 8),
+            "supported",
+            supported and len(groups) == 7,
+        )
     return mean[0] - mean[1]
 
 
@@ -234,8 +258,12 @@ def main():
         if shift == 0:
             nominal = keys
         common = keys.keys() & nominal.keys()
-        print("lost, gained, changed A, changed cue", len(nominal) - len(common), len(keys) - len(common),
-              *(sum(keys[k][j] != nominal[k][j] for k in common) for j in [0, 1]))
+        print(
+            "lost, gained, changed A, changed cue",
+            len(nominal) - len(common),
+            len(keys) - len(common),
+            *(sum(keys[k][j] != nominal[k][j] for k in common) for j in [0, 1]),
+        )
         for cue in [True, False]:
             arm = [r for r in rows if r.features[1] == cue]
             print("active", cue, "n/raw/deleted", len(arm), *np.sum([r.labels for r in arm], axis=0))
