@@ -1,4 +1,4 @@
-# [NEW] · After a slow click at the surface, a male dives again sooner: not shown, on tags used before
+# T-3472 · After a slow click at the surface, a male dives again sooner: not shown, on tags used before
 
 **Not shown.** On six male sperm whales off Andenes, Norway (2005 and 2010), 46 surfacings began with a slow click. The next dive came after 533 minutes in all, against 580 expected from the same whales' other surfacings: chance .14, 3 of 5 whales sooner. The planned rule gives NOT HELD. The CALLER stage stays at level 1.
 
