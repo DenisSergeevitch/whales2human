@@ -1,6 +1,6 @@
 # Does an overlapping change of voice forecast the next one?
 
-[NEW] · @aklto with Claude Code (Opus 5.5, corrections Opus 5.6) · 26 December 2026 · planned test on reused recordings, a re-check of [T-569](reciprocal.md)
+T-3483 · @aklto with Claude Code (Opus 5.5, corrections Opus 5.6) · 26 December 2026 · planned test on reused recordings, a re-check of [T-569](reciprocal.md)
 · [Plan](../../experiments/exchange-overlap-carry/plan.md) (commit `500ec3f4f`, before the scorer and its first result)
 · [Program](../../experiments/exchange-overlap-carry/score.py) · [Result](../../experiments/exchange-overlap-carry/result.json)
 · [Recount](../../experiments/exchange-overlap-carry/check.py) · Post hoc: [timing split](../../experiments/exchange-overlap-carry/timing_split.py), [fragility](../../experiments/exchange-overlap-carry/fragility.py), [disputed credits](../../experiments/exchange-overlap-carry/disputed_credits.py), [entry classes](../../experiments/exchange-overlap-carry/diag.py)
