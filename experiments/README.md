@@ -48378,6 +48378,8 @@ Expect 8,359 linked rows and 8,233 comparable predecessor positions on 126 dates
 
 [Annual co-photography follow-up](annual-photo-dyads/README.md) with replay and independent recount. It tests individual co-photography recurrence after conditioning on monthly sighting margins and encounter roster sizes.
 
+[Direct pair history versus third-party profiles](recheck-annual-third-party-rosters/README.md) compares the same two candidates on disagreement cases drawn from those year links. The registered weighted result was 54.61% versus 45.39%, with the direction unresolved. [Replay and independent check](recheck-annual-third-party-rosters/README.md#replay-and-independent-check).
+
 T-1645 · [Page](../theories/current/unit-drift.md) · [association by pair and year](unit-drift/association.csv) · outputs: [association](unit-drift/association.txt), [dates by unit](unit-drift/coverage.txt), [one unit's rhythm after a decade](unit-drift/power.txt), [convergence](unit-drift/convergence_power.txt). As first published, with every date counted: [rhythm](unit-drift/power-dates.txt), [convergence](unit-drift/convergence_power-dates.txt). Feasibility only.
 
 Needs Python 3.11 or later with NumPy 2.3.5 and openpyxl. Put in `$D`, outside the repository: `rsos211737_si_002.xlsx` ([S28V](../SOURCES.md#s28v-caribbean-repertoires)), `DominicaCodas.csv` ([S01](../SOURCES.md#s01-dominica-dialogues)), the sighting records ([S1645B](../SOURCES.md#s1645b-dominica-sighting-records)) and the list of units `rsos180914_si_002.xlsx`. Each program checks the SHA-256 of its source tables. Run from the repository root.
