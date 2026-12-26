@@ -58454,3 +58454,28 @@ python3 gate.py $C/minutes.csv 600 ND     # 45 min on 4 cores, expected: gate.tx
 ```
 
 `score-first.txt`, `gate-first.txt` and `after-first.txt` keep the first round. Its programs are in commit `81605a2b5`.
+
+## T-2799 Comes back too
+
+[Result](../theories/current/comes-back-too.md) · [plan](comes-back-too/plan.md) · [input](comes-back-too/fetch.py) · [program](comes-back-too/comeback.py), [made-up seas](comes-back-too/worlds.txt), [first output](comes-back-too/score.txt), [output that repeats](comes-back-too/score_again.txt) · [second count](comes-back-too/check.py), [output](comes-back-too/check.txt) · [after the score](comes-back-too/after.py), [output](comes-back-too/after.txt) · [after the reviews](comes-back-too/after_review.py), [output](comes-back-too/after_review.txt) · [reviewer's program](comes-back-too/review_check.py), [output](comes-back-too/review_check.txt). Python 3 with NumPy. `fetch.py`, `check.py` and `review_check.py` need none.
+
+The input is [S2799H](../SOURCES.md#s2799h-named-sperm-whales-off-the-azores), 4.7 MB, kept outside the repository. `fetch.py` reads the whole dataset from GBIF without a login, writes one row per line and compares the SHA-256.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/comes-back-too
+F="$(mktemp -d)/gbif.jsonl"
+python3 -I $E/fetch.py "$F"
+python3 -I $E/comeback.py supply "$F"
+python3 -I $E/comeback.py score "$F"          # score_again.txt
+python3 -I $E/check.py "$F"
+python3 -I $E/after.py "$F"
+python3 -I $E/after_review.py "$F"
+python3 -I $E/review_check.py "$F" 1999 3000 code   # first part of review_check.txt
+python3 -I $E/review_check.py "$F" 1999 3000 plan   # second part
+python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200; visit, company, half, third 100; company-photo 60
+```
+
+Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
+
+**One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
