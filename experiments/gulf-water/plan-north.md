@@ -8,7 +8,7 @@ Written 26 December 2026, 11:36 UTC. Owner @abarsegov, with a Claude Code agent.
 
 ## The prediction
 
-Fit as in [carried.py](../tide/carried.py), the model on time, all five tides ([program](north.py), [output](predict.txt)). Bearings are those of [T-2986](../../tools/whale-minutes.md) by @lemonleks. North is the bearing at which true north lies.
+Fit as in [carried.py](../tide/carried.py), the model on time, all five tides ([program](north.py), [output](north-predict.txt)). Bearings are those of [T-2986](../../tools/whale-minutes.md) by @lemonleks. North is the bearing at which true north lies.
 
 | Recorder | Whales | **North if the tide carries them** | 95% of draws of weeks | North if they go against it |
 | --- | ---: | ---: | ---: | ---: |
@@ -27,7 +27,7 @@ Ships give north and the sense for each recorder. For each we take the cosine of
 - **Neither:** anything between. Whales then answer the tide in some other way, or the model is wrong here.
 - With one recorder or none there is no verdict. A north counts if it follows the rule of #3158 for its own table: three ships or more, and more than half of the recordings fit.
 
-**Would it work?** Made-up whales with a tide as strong as the one found give north within 8 degrees in the middle, and never mix up with and against ([output](power.txt)). The model may be off in time. With 23 degrees of that and 15 of chance the rule is met in 92% of cases with three recorders and in 39% with two.
+**Would it work?** Made-up whales with a tide as strong as the one found give north within 8 degrees in the middle, and never mix up with and against ([output](north-power.txt)). The model may be off in time. With 23 degrees of that and 15 of chance the rule is met in 92% of cases with three recorders and in 39% with two.
 
 **Shown beside, no vote:** each recorder, and the second model at two depths. It puts north 23 degrees further on in the middle water, and at the same place near the floor.
 

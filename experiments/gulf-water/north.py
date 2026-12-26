@@ -1,4 +1,4 @@
-"""If the tide carries the whales at the entrance of the Gulf of Maine, where must north be at each of the three recorders? See plan.md.
+"""If the tide carries the whales at the entrance of the Gulf of Maine, where must north be at each of the three recorders? See plan-north.md.
 
     python3 north.py power      made-up whales that the tide carries, or that swim against it: how well is north found
     python3 north.py predict    the prediction, in the bearings of T-2986 (../whale-minutes), from whales and a model of the tide alone

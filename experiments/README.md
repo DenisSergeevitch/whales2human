@@ -33876,6 +33876,23 @@ The first two commands are the planned tests of the course. Expect **+0.37 (0.24
 
 **From the audio**: as for [click pace in the Gulf](#click-pace-in-the-gulf-of-maine), with `aeon4/aeon_aeon4_amar679`, `aeon3/aeon_aeon3_amar509` and `aeon3-geb/aeon_aeon3-geb_amar501`, the last with `flat.py track`. **The currents**, some 2 GB read and not kept, with h5py: `python3 water.py read series.npz`, `python3 water.py fit series.npz tides.json`, `python3 depths.py series.npz`, `python3 second_model.py read necofs.npz` and `python3 second_model.py fit necofs.npz tides.json`. No step needs a manual decision.
 
+## Water in the Gulf of Maine
+
+[Page](../discoveries/gulf-water.md). Plans: [entrance](gulf-water/plan-north.md), [inside](gulf-water/plan.md). From tables, no sound, Python 3.11 with numpy:
+
+```sh
+cd experiments/gulf-water
+python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1
+python3 carry.py score currents.csv.gz
+python3 after.py currents.csv.gz
+python3 both.py currents.csv.gz
+python3 known.py currents.csv.gz
+python3 days.py currents.csv.gz
+python3 figure.py gulf-water.png
+```
+
+The first two are the planned scores. Expect `MEAN COSINE +0.97, limit 0.797: CARRIED BY THE TIDE` ([output](gulf-water/north-score.txt)), then `WATER ALONE DOES NOT MAKE IT` with 0.0, 0.1, 0.0 and 1.4% ([output](gulf-water/score.txt)), four minutes. The norths are those that @lemonleks [found with ships](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8092107728), and -1 stands for bearings that grow anticlockwise. The next four came after the scores and have no vote, one to nine minutes each. `figure.py` needs matplotlib. `north.py power` and `predict` ([output](gulf-water/north-power.txt), [output](gulf-water/north-predict.txt)) and `carry.py trial` ([output](gulf-water/trial.txt)) belong to the plans. `currents.py currents.csv.gz` reads the currents from the public copy of the model again, with h5py, 20 to 30 minutes ([output](gulf-water/currents.txt)).
+
 ## Course, depth and slow clicks, measured again from the sound
 
 [Course inside the Gulf of Maine](aeon/from-sound/README.md) · [Shared depth at two more places](depth-elsewhere/from-sound/README.md) · [Slow clicks and company](slow-audience/from-sound/README.md). Rebuilds of T-2233, T-2559 and T-2122 with other programs. From the repository root, **without the audio**, under a minute each with Python 3, numpy, pandas and scipy:

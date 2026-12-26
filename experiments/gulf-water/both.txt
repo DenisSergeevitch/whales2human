@@ -1,0 +1,83 @@
+real whales: entrance +0.071, 1050 pairs, inside +0.295, 472 pairs, jordan +0.290, 363 pairs, second +0.445, 80 pairs
+water of the model, mean of 100 to 200 m
+  whales swim 0.3 m/s
+    entrance distances  5.8 km (misfit 0.11), alike +0.481 (+0.35 to +0.57), as high as the whales in 100.0%
+    inside   distances  3.7 km (misfit 0.20), alike +0.175 (+0.04 to +0.30), as high as the whales in 3.3%
+    jordan   distances  3.7 km (misfit 0.20), alike +0.149 (-0.01 to +0.30), as high as the whales in 4.7%
+    second   distances  3.7 km (misfit 0.13), alike +0.311 (-0.09 to +0.64), as high as the whales in 24.3%
+  whales swim 0.4 m/s
+    entrance distances  7.3 km (misfit 0.11), alike +0.364 (+0.23 to +0.46), as high as the whales in 100.0%
+    inside   distances  4.7 km (misfit 0.09), alike +0.101 (-0.03 to +0.21), as high as the whales in 0.3%
+    jordan   distances  4.7 km (misfit 0.09), alike +0.084 (-0.08 to +0.22), as high as the whales in 0.0%
+    second   distances  4.7 km (misfit 0.14), alike +0.192 (-0.19 to +0.51), as high as the whales in 6.7%
+  whales swim 0.5 m/s
+    entrance distances  7.3 km (misfit 0.08), alike +0.294 (+0.16 to +0.39), as high as the whales in 100.0%
+    inside   distances  5.8 km (misfit 0.08), alike +0.064 (-0.07 to +0.18), as high as the whales in 0.0%
+    jordan   distances  5.8 km (misfit 0.08), alike +0.054 (-0.10 to +0.19), as high as the whales in 0.0%
+    second   distances  5.8 km (misfit 0.10), alike +0.124 (-0.25 to +0.45), as high as the whales in 3.0%
+  whales swim 0.6 m/s
+    entrance distances  9.1 km (misfit 0.10), alike +0.210 (+0.09 to +0.31), as high as the whales in 99.0%
+    inside   distances  7.3 km (misfit 0.15), alike +0.044 (-0.09 to +0.16), as high as the whales in 0.0%
+    jordan   distances  7.3 km (misfit 0.15), alike +0.038 (-0.11 to +0.17), as high as the whales in 0.0%
+    second   distances  7.3 km (misfit 0.13), alike +0.086 (-0.29 to +0.40), as high as the whales in 1.7%
+  whales swim 0.8 m/s
+    entrance distances 11.4 km (misfit 0.06), alike +0.126 (+0.02 to +0.22), as high as the whales in 85.7%
+    inside   distances  9.1 km (misfit 0.10), alike +0.024 (-0.12 to +0.14), as high as the whales in 0.0%
+    jordan   distances  9.1 km (misfit 0.10), alike +0.022 (-0.11 to +0.16), as high as the whales in 0.0%
+    second   distances  9.1 km (misfit 0.11), alike +0.047 (-0.30 to +0.39), as high as the whales in 0.7%
+  whales swim 1.0 m/s
+    entrance distances 14.2 km (misfit 0.04), alike +0.081 (-0.02 to +0.17), as high as the whales in 60.7%
+    inside   distances 11.4 km (misfit 0.11), alike +0.015 (-0.13 to +0.13), as high as the whales in 0.0%
+    jordan   distances 11.4 km (misfit 0.11), alike +0.014 (-0.11 to +0.15), as high as the whales in 0.0%
+    second   distances 11.4 km (misfit 0.11), alike +0.030 (-0.31 to +0.38), as high as the whales in 1.0%
+  whales swim 1.2 m/s
+    entrance distances 17.8 km (misfit 0.10), alike +0.056 (-0.05 to +0.14), as high as the whales in 40.7%
+    inside   distances 14.2 km (misfit 0.11), alike +0.010 (-0.13 to +0.13), as high as the whales in 0.0%
+    jordan   distances 14.2 km (misfit 0.11), alike +0.010 (-0.12 to +0.14), as high as the whales in 0.0%
+    second   distances 14.2 km (misfit 0.10), alike +0.022 (-0.32 to +0.36), as high as the whales in 1.0%
+  whales swim 1.5 m/s
+    entrance distances 22.2 km (misfit 0.13), alike +0.035 (-0.07 to +0.12), as high as the whales in 24.3%
+    inside   distances 17.8 km (misfit 0.12), alike +0.006 (-0.14 to +0.13), as high as the whales in 0.0%
+    jordan   distances 17.8 km (misfit 0.12), alike +0.007 (-0.12 to +0.14), as high as the whales in 0.0%
+    second   distances 17.8 km (misfit 0.10), alike +0.014 (-0.33 to +0.34), as high as the whales in 1.0%
+water of the model, strongest level below 50 m
+  whales swim 0.3 m/s
+    entrance distances  7.3 km (misfit 0.11), alike +0.452 (+0.30 to +0.56), as high as the whales in 100.0%
+    inside   distances  3.7 km (misfit 0.20), alike +0.242 (+0.11 to +0.36), as high as the whales in 22.7%
+    jordan   distances  3.7 km (misfit 0.20), alike +0.204 (+0.05 to +0.37), as high as the whales in 13.3%
+    second   distances  4.7 km (misfit 0.11), alike +0.409 (+0.00 to +0.71), as high as the whales in 45.0%
+  whales swim 0.4 m/s
+    entrance distances  7.3 km (misfit 0.02), alike +0.393 (+0.25 to +0.50), as high as the whales in 100.0%
+    inside   distances  4.7 km (misfit 0.15), alike +0.147 (+0.01 to +0.27), as high as the whales in 0.3%
+    jordan   distances  4.7 km (misfit 0.15), alike +0.116 (-0.04 to +0.26), as high as the whales in 0.7%
+    second   distances  4.7 km (misfit 0.13), alike +0.310 (-0.09 to +0.61), as high as the whales in 20.7%
+  whales swim 0.5 m/s
+    entrance distances  7.3 km (misfit 0.10), alike +0.332 (+0.19 to +0.44), as high as the whales in 100.0%
+    inside   distances  5.8 km (misfit 0.12), alike +0.095 (-0.04 to +0.21), as high as the whales in 0.0%
+    jordan   distances  5.8 km (misfit 0.12), alike +0.075 (-0.08 to +0.21), as high as the whales in 0.0%
+    second   distances  5.8 km (misfit 0.11), alike +0.204 (-0.16 to +0.53), as high as the whales in 7.0%
+  whales swim 0.6 m/s
+    entrance distances  9.1 km (misfit 0.08), alike +0.243 (+0.12 to +0.34), as high as the whales in 99.7%
+    inside   distances  7.3 km (misfit 0.18), alike +0.066 (-0.07 to +0.18), as high as the whales in 0.0%
+    jordan   distances  7.3 km (misfit 0.18), alike +0.053 (-0.10 to +0.20), as high as the whales in 0.0%
+    second   distances  7.3 km (misfit 0.12), alike +0.144 (-0.21 to +0.48), as high as the whales in 4.3%
+  whales swim 0.8 m/s
+    entrance distances 11.4 km (misfit 0.06), alike +0.142 (+0.02 to +0.23), as high as the whales in 90.3%
+    inside   distances  9.1 km (misfit 0.09), alike +0.036 (-0.10 to +0.15), as high as the whales in 0.0%
+    jordan   distances  9.1 km (misfit 0.09), alike +0.030 (-0.11 to +0.17), as high as the whales in 0.0%
+    second   distances  9.1 km (misfit 0.12), alike +0.080 (-0.28 to +0.43), as high as the whales in 2.3%
+  whales swim 1.0 m/s
+    entrance distances 14.2 km (misfit 0.03), alike +0.092 (-0.02 to +0.18), as high as the whales in 67.7%
+    inside   distances 11.4 km (misfit 0.09), alike +0.023 (-0.12 to +0.14), as high as the whales in 0.0%
+    jordan   distances 11.4 km (misfit 0.09), alike +0.020 (-0.11 to +0.16), as high as the whales in 0.0%
+    second   distances 11.4 km (misfit 0.12), alike +0.050 (-0.30 to +0.40), as high as the whales in 1.3%
+  whales swim 1.2 m/s
+    entrance distances 17.8 km (misfit 0.09), alike +0.063 (-0.04 to +0.15), as high as the whales in 45.3%
+    inside   distances 14.2 km (misfit 0.10), alike +0.016 (-0.13 to +0.13), as high as the whales in 0.0%
+    jordan   distances 14.2 km (misfit 0.10), alike +0.014 (-0.12 to +0.15), as high as the whales in 0.0%
+    second   distances 14.2 km (misfit 0.11), alike +0.035 (-0.32 to +0.37), as high as the whales in 1.3%
+  whales swim 1.5 m/s
+    entrance distances 22.2 km (misfit 0.12), alike +0.040 (-0.06 to +0.13), as high as the whales in 27.0%
+    inside   distances 17.8 km (misfit 0.10), alike +0.010 (-0.14 to +0.13), as high as the whales in 0.0%
+    jordan   distances 17.8 km (misfit 0.10), alike +0.009 (-0.12 to +0.15), as high as the whales in 0.0%
+    second   distances 17.8 km (misfit 0.09), alike +0.023 (-0.33 to +0.36), as high as the whales in 1.3%

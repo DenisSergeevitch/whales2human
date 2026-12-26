@@ -1,6 +1,6 @@
 """Currents of NOAA's Gulf of Maine model (GoMOFS) at five recorders, every three hours of every fourth day of 2025. Nothing here knows of whales.
 
-    python3 currents.py currents.csv.gz [DAYS]     reads a few hundred numbers of each file over the web, about 4 MB of 737. half an hour
+    python3 currents.py currents.csv.gz [DAYS]     reads a few hundred numbers of each file over the web, about 4 MB of 737. Takes 20 to 30 minutes
 
 Files gomofs.tHHz.DATE.fields.nNNN.nc of https://registry.opendata.aws/noaa-ofs. Ten of thirty levels, turned to east and north. Written for each moment and
 place: the mean of 100 to 200 m below the surface (to the floor where it is shallower), and the strongest level below 50 m."""

@@ -80,11 +80,11 @@ At the entrance the likeness of two whales of one recording is small, +0.09 (0.0
 
 ## Weak points
 
-- **Other currents are not excluded.** Wind, eddies and internal waves can move water for hours without keeping step with the tide. That whales of one day are alike in different recordings would fit them. No current was measured inside the Gulf. We have no station of the first model there, and only 20 summer days of the second.
+- **Other currents are too slow in a model, but were not measured.** Wind, eddies and internal waves can move water for hours without keeping step with the tide. By a [later planned test](gulf-water.md) the water of a model of the Gulf is not enough for this common course, though it stays possible 85 km inside. That whales of one day are alike in different recordings would fit them. No current was measured inside the Gulf. We have no station of the first model there, and only 20 summer days of the second.
 - **A recorder that rocks** in a current could turn all bearings a little in the pattern of a common course. We did not test this. For a whale 1 km away, even one at the surface, the recorder would have to lean by about 0.9 degrees more every minute to give the middle drift of 0.2 degrees a minute, and more for whales farther off.
 - One planned test held, the other could not decide. All of it comes from 43 days.
 - Later whales that may be the same whale cannot tell us how long the common course lasts.
-- North of the recorders is unknown. So the swing with the tide does not show whether whales go with the current or against it.
+- North of the recorders was unknown here. So the swing with the tide did not show whether whales go with the current or against it. Ships have since told: [with it](gulf-water.md#1-at-the-entrance).
 - The currents come from models of 2025, 5 km from the recorder in the first. The tide keeps its phase over years, but its form near the sea floor depends on the model.
 
 **Next.** A place inside the Gulf with a measured current, or recorders that also give the distance.
