@@ -1,0 +1,3 @@
+pairs 35 wins 22 28
+pairs 11 wins 8 10 11
+disjoint pace and no count-plus-pace matches
