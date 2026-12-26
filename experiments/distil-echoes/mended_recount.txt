@@ -1,0 +1,8 @@
+CALLS: 34 pairs overlap, 19 are one call heard twice; by recorder {'phr_b_16': 5, 'phr_b_15': 4, 'phr_b_13': 10}
+LENGTH: 571 whales read twice. Echo left in 337 agree, taken out 348; agree only without the echo 25, only with it 14
+   right less left in  +1.9 (-0.2 to +4.1)
+   right less sham     +2.7 (+0.5 to +4.8)
+   right less wrong    +0.6 (-1.7 to +2.9)
+DISTANCE: 836 whales, rank -0.77
+DEPTH: 716 whales, 462 m in the middle; depth against the tones beyond the distance -0.11
+   depths dealt out anew among the whales of a recorder: 0 of 1000 as low
