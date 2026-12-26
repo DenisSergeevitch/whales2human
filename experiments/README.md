@@ -58455,16 +58455,17 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 ## T-3198 What does a hunting whale do after a coda
 
-[Page](../theories/current/coda-answer.md) · [plan](coda-answer/plan.md) · [rows](coda-answer/rows.csv) · [program](coda-answer/answer.py) · [list](coda-answer/rows.py) by @lemonleks · [inputs with SHA-256](coda-answer/inputs.csv) · [what it can find](coda-answer/gate.txt) · [rehearsal](coda-answer/rehearsal.txt)
+[Page](../theories/current/coda-answer.md) · [plan](coda-answer/plan.md) · [rows](coda-answer/rows.csv) · [program](coda-answer/answer.py) · [list](coda-answer/rows.py) by @lemonleks · [inputs with SHA-256](coda-answer/inputs.csv) · [what it can find](coda-answer/gate.txt) and [more of it](coda-answer/more.txt) · [rehearsal](coda-answer/rehearsal.txt)
 
 **Not scored yet.** Please do not run `score`: @lemonleks's team does that once, not before 28 December 2026, 00:00 UTC. The steps below look at nothing within 20 s of a true moment. Python 3.9 or later with numpy, scipy and duckdb. 222 MB of click tables are fetched into your folder.
 
 ```sh
 E=experiments/coda-answer; D=your-folder
 python3 -I $E/answer.py fetch $D
-python3 -I $E/answer.py gate $D          # four minutes, six processes, gate.txt
+python3 -I $E/answer.py gate $D          # eleven minutes, six processes, gate.txt
 python3 -I $E/answer.py detector $D      # a quarter of a minute, detector.txt
-python3 -I $E/answer.py rehearse $D      # half a minute, rehearsal.txt and two lists of listeners and courses
+python3 -I $E/answer.py rehearse $D      # a minute, rehearsal.txt and two lists of listeners and courses
+python3 -I $E/more.py $D your-work-folder # half an hour, more.txt: other lists, late answers, more tries
 ```
 
 Expect `Moved moments only. 129 recordings, 445 rows, 27 encounters`. No manual step. `answer.py list` makes the rows with a slow end again and `rows.py` adds those found without asking for a rhythm. The lists that they need are named in [inputs.csv](coda-answer/inputs.csv), with [seconds.csv](coda-answer/seconds.csv).

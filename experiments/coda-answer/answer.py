@@ -13,7 +13,7 @@ Every rule is in plan.md.
 
 gate, detector and rehearse compute nothing within 20 s of a true moment.
 """
-import argparse, collections, csv, datetime, gzip, hashlib, io, multiprocessing, os, pathlib, re, urllib.request, zipfile
+import argparse, collections, copy, csv, datetime, gzip, hashlib, io, multiprocessing, os, pathlib, re, urllib.request, zipfile
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"): os.environ.setdefault(k, "1")
 import numpy as np
 
@@ -34,6 +34,7 @@ REPLY, SAME = 30.0, 10.0                                   # a listener's own ro
 STEP, HALF, FEW, SPAN = 2.0, 10.0, 5, 60.0                 # course, as in T-3112: s of the grid; half a place; its clicks; s to the next place
 MOVED, HIGH, ALL, RHO = 0.5, 60.0, 60, 0.3                 # degrees between two places; greatest height; clicks of a whale; share of the course before
 MOVES, SEED, JOBS, TRIES = 999, 20261226, 6, 200
+OTHERS = 10                                                # planted: the other moves see the answers too. Measured at so many of them for each recording and try
 LATE, SPREAD, LAST = 1.9, 0.7, 8.0                         # planted: an answer reaches the recorder so many s later than the coda in the middle case; SD of its logarithm; s at most
 EARLY, AGO = 3, (72.0, 132.0)                              # before the coda: as if it had ended 16, 32 and 48 s before it began; for the course so many s before. The last click still lies before the coda
 QUIET = 10.0                                               # such a look counts only if no row like a coda begins from so many s before it until the end of
@@ -43,7 +44,7 @@ CRITICS = datetime.datetime(2026, 12, 28, tzinfo=datetime.timezone.utc)    # unt
 AWAY = 20.0                                                # gate, detector and rehearse leave out moved rows within so many s of the true moment of any row
 QUESTIONS = dict(silent="falls silent", pace="changes its pace", head="turns its head", course="turns towards the caller")
 LIMIT = dict(silent=0.10, pace=0.06, head=0.7, course=0.25)    # "no change": the interval lies within: share of listeners; pace; dB; share of whales that turn straight
-SAYS = dict(silent="15 in 100 listeners", pace="10%", head="15 in 100 listeners by 10 dB", course="25 in 100 whales")    # and this is then said: a planted change that is measured as large as the limit
+SAYS = dict(silent="15 in 100 listeners", pace="10%", head="15 in 100 listeners by 10 dB", course="40 in 100 whales")    # and this is then said: a planted change that is measured as large as the limit
 STRAIGHT = 0.95                                            # score of a whale that turns straight to the caller, T-3112
 COLUMNS = {"silent": (1, 0), "pause": (2, 0), "pace": (3, 4), "pace before": (5, 6), "head": (7, 8), "reply": (9, 0), "reply of the silent": (10, 1)}
 
@@ -135,7 +136,7 @@ class Recording:
         self.steep = np.abs(col("height", self.rows)) >= STEEP; self.every = col("first", rows), unit(col("bearing", rows), col("height", rows)); self.ends = col("last", rows)    # every row like a coda, asked or not
         self.bout = np.array([not ((self.every[0] < a) & (self.every[0] >= a - BOUT)).any() for a in self.first]); self.real = REAL if recorder in CLOSED else 1.0; self.sealed = True
         self.grid = np.arange(0, self.end + STEP, STEP); self.of = [(t[w == n], v[w == n]) for n in range(int(w.max()) + 1) if (w == n).sum() >= ALL]    # course: the whales of the table
-        self.place = np.stack([self.places(*c) for c in self.of]) if self.of else np.zeros((0, len(self.grid), 3))
+        self.place, self.early = (np.stack([self.places(*c, back) for c in self.of]) if self.of else np.zeros((0, len(self.grid), 3)) for back in (False, True))
 
     def far(self, a):
         """While the true moments are sealed: is this moment far from all of them?"""
@@ -145,9 +146,9 @@ class Recording:
         """Rows without another one, asked or not, near the moment so many s before them, at which a coda of this length is thought to end."""
         d = self.every[0][None] - self.first[:, None]; lo, hi = -back - long - QUIET, np.full(len(self.first), SHOWS[question] - back); return ~((d >= lo[:, None]) & (d <= hi[:, None]) & (d != 0)).any(1)
 
-    def places(self, t, u):
-        """Where a whale is every 2 s: the mean of its clicks from 10 s before to 10 s after, of five or more."""
-        c = np.vstack([np.zeros(3), np.cumsum(u, 0)]); i, j = np.searchsorted(t, self.grid - HALF), np.searchsorted(t, self.grid + HALF, "right"); v = c[j] - c[i]; v[j - i < FEW] = np.nan
+    def places(self, t, u, back=False):
+        """Where a whale is every 2 s: the mean of its clicks from 10 s before to 10 s after, of five or more. back: of three or more from the 10 s before alone, for a count without a vote."""
+        c = np.vstack([np.zeros(3), np.cumsum(u, 0)]); i, j = np.searchsorted(t, self.grid - HALF), np.searchsorted(t, self.grid + HALF * (not back), "right"); v = c[j] - c[i]; v[j - i < (3 if back else FEW)] = np.nan
         with np.errstate(all="ignore"): return v / np.linalg.norm(v, axis=1, keepdims=True)
 
     def own(self, clicks, g, lo, hi):
@@ -194,18 +195,20 @@ class Recording:
         """Beginning of each row after the move, and does it count? early: as if the coda had ended so many times 16 s before it began."""
         at = (self.first + move) % self.end; a = at - early * (AFTER + LONG) - (early > 0) * self.long; return a, ~self.steep & self.far(a) & (a >= BEFORE) & (at + self.long + AFTER + LONG <= self.end)
 
-    def planted(self, move, kind, share, size, rng):
-        """The clicks as they would be if so many listeners fell silent for 4 to 30 s (silent), became louder or fainter by so many dB for 30 s (head) or clicked slower by so much for 30 s, after the first row of a bout (pace). The answer begins within 3 s after the row begins, and later by the way of the sound. A click fainter than every one in the table is lost."""
-        t, v, l = self.clicks; floor = l.min(); a, fits = self.starts(move, False)
+    def planted(self, move, kind, share, size, rng, same=False):
+        """The clicks as they would be if so many listeners fell silent for 4 to 30 s (silent), became louder or fainter by so many dB for 30 s (head) or clicked slower by so much for 30 s, after the first row of a bout (pace). The answer begins within 3 s after the row begins, and later by the way of the sound. A click fainter than every one in the table is lost.
+        same: so many whales of the table, and these answer each time, not so many listeners drawn anew at each row. Also from when to when each answer lasts."""
+        t, v, l = self.clicks; floor = l.min(); a, fits = self.starts(move, False); spans = []; whales = rng.random(len(self.of)) < share if same else None
         for i in sorted(np.flatnonzero(fits & (self.bout | (kind != "pace"))), key=lambda i: a[i]):
             if rng.random() >= self.real: continue
             for g, m in self.listeners((t, v, l), a[i], i):
-                if rng.random() >= share: continue
-                on = a[i] + 3 * rng.random() + min(LATE * np.exp(SPREAD * rng.normal()), LAST); off = on + (np.exp(rng.uniform(np.log(4), np.log(30))) if kind == "silent" else 30); same = v @ g > COS3; hit = same & (t >= on) & (t <= off)
-                if kind == "pace": t = t + same * size * np.clip(t - on, 0, off - on); k = np.argsort(t, kind="stable"); t, v, l = t[k], v[k], l[k]; continue
+                near = self.place[:, int(round(a[i] / STEP))] @ g > COS6 if same else np.zeros(1, bool)
+                if not (whales[near].any() if near.any() else rng.random() < share): continue
+                on = a[i] + 3 * rng.random() + min(LATE * np.exp(SPREAD * rng.normal()), LAST); off = on + (np.exp(rng.uniform(np.log(4), np.log(30))) if kind == "silent" else 30); its = v @ g > COS3; hit = its & (t >= on) & (t <= off); spans.append((on, off))
+                if kind == "pace": t = t + its * size * np.clip(t - on, 0, off - on); k = np.argsort(t, kind="stable"); t, v, l = t[k], v[k], l[k]; continue
                 if kind == "head": l = l + hit * size * rng.choice([-1, 1])
                 stay = ~hit if kind == "silent" else l >= floor; t, v, l = t[stay], v[stay], l[stay]
-        return t, v, l
+        return (t, v, l), np.array(spans).reshape(-1, 2)
 
     def deafened(self, move, db):
         """The clicks as a detector would give them that hears less while a coda lasts. Every row like a coda, asked or not, moves with the rest. In each whole second that it touches, all clicks 6 degrees or more from its direction are so many dB fainter. What sinks below the faintest click of the table is lost."""
@@ -213,10 +216,11 @@ class Recording:
         for a, z, d in zip(self.every[0], self.ends, self.every[1]): b = (a + move) % self.end; hit |= (second >= np.floor(b)) & (second <= np.floor(b + z - a)) & (v @ d <= COS6)
         stay = np.where(hit, l - db, l) >= l.min(); return t[stay], v[stay], np.where(hit, l - (db if np.isfinite(db) else 0), l)[stay]
 
-    def look(self, move, early=False, clicks=None):
+    def look(self, move, early=False, clicks=None, near=None):
         """Every listener at every row: row, its beginning, direction, pace, silence, change of loudness, change of pace and the one before, own row like a coda.
-        early: before the coda, see starts. Nothing after its beginning enters."""
+        early: before the coda, see starts. Nothing after its beginning enters. near: only rows whose clicks can lie in one of these spans."""
         clicks = clicks or self.clicks; start, fits = self.starts(move, early); fits = fits & self.quiet(self.long, early * (AFTER + LONG), "silent") if early else fits; loudly = self.quiet(self.long, early * (AFTER + LONG), "head") if early else np.ones(len(fits), bool)
+        if near is not None: fits = fits & ((start[:, None] - 2 * BEFORE - WAIT <= near[:, 1]) & ((start + self.long)[:, None] + AFTER + LONG + WAIT >= near[:, 0])).any(1)
         for i in np.flatnonzero(fits):
             a, z = start[i], start[i] + self.long[i]
             for g, m in self.listeners(clicks, a, i):
@@ -226,10 +230,10 @@ class Recording:
                     if a >= 2 * BEFORE + WAIT: old = p - self.tempo(clicks, g, a - 2 * BEFORE - WAIT)
                 yield i, a, g, m, self.silence(clicks, g, m, a, z), loud, now, old, self.replies(g, a)
 
-    def steady(self, move, early=False, clicks=None):
+    def steady(self, move, early=False, clicks=None, near=None):
         """Rows by COLUMNS. The listeners of one row are averaged for the pace."""
         out = np.zeros((len(self.rows), 11)); n = np.zeros((len(self.rows), 2))
-        for i, _, _, _, s, loud, now, old, own in self.look(move, early, clicks):
+        for i, _, _, _, s, loud, now, old, own in self.look(move, early, clicks, near):
             out[i, :3] += 1, s > 0, 0 < s <= LONG; out[i, 9:] += own, own and s > 0
             if np.isfinite(loud): out[i, 7:9] += abs(loud), 1
             for k, x in enumerate((now, old)):
@@ -238,24 +242,29 @@ class Recording:
 
     def courses(self, x, count=False):
         """x: moves by rows, the moments. Score of each whale of the table, nan where it cannot be told: moves by rows by whales.
-        count: instead, for each move, how many whales have a way before the moment, and how many of these have no place 60 s after it."""
+        count: instead, for each move, how many whales have a way before the moment, and how many of these have no place 60 s after it. Then how many have a score, how many of these would be nearer than 15 degrees to the caller
+        if their place at the moment came from the 10 s before it alone, and how many more would have a score then."""
         s, n = int(SPAN / STEP), len(self.grid); i = np.round(x / STEP).astype(int); inside = (i - s >= 0) & (i + s < n) & self.far(x - self.long); i = np.where(inside, i, 0)
-        if not self.of: return np.zeros((len(x), 2)) if count else np.zeros((*x.shape, 0))
+        if not self.of: return np.zeros((len(x), 5)) if count else np.zeros((*x.shape, 0))
         a, p, z = (self.place[:, np.clip(i + k, 0, n - 1)].transpose(1, 2, 0, 3) for k in (-s, 0, s)); d = np.broadcast_to(self.d[None, :, None], p.shape); flat = lambda v: v - (v * p).sum(-1, keepdims=True) * p
         a, z, c = flat(a), flat(z), flat(d); la, lz, lc = (np.linalg.norm(v, axis=-1) for v in (a, z, c)); apart = np.degrees(np.arctan2(p[..., 1], p[..., 0])) - self.b[None, :, None]; short = np.sin(np.radians(MOVED))
         with np.errstate(all="ignore"):
             told = inside[..., None] & ~self.steep[None, :, None] & (la >= short) & (np.abs((apart + 180) % 360 - 180) >= APART) & (p[..., 2] <= np.sin(np.radians(HIGH)))
-            if count: return np.stack([told.sum((1, 2)), (told & np.isnan(lz)).sum((1, 2))], 1)
+            if count:
+                e = self.early[:, i].transpose(1, 2, 0, 3); near, old = (np.abs((np.degrees(np.arctan2(q[..., 1], q[..., 0])) - self.b[None, :, None] + 180) % 360 - 180) < APART for q in (p, e))
+                rest = inside[..., None] & ~self.steep[None, :, None] & (la >= short) & (lz >= short) & (p[..., 2] <= np.sin(np.radians(HIGH))); known = rest & np.isfinite(e[..., 0])
+                return np.stack([k.sum((1, 2)) for k in (told, told & np.isnan(lz), rest & ~near, known & ~near & old, known & near & ~old)], 1)
             return np.where(told & (lz >= short), (z * c).sum(-1) / lz / lc + RHO * (a * c).sum(-1) / la / lc, np.nan)
 
-    def straight(self, k, x, d):
-        """The score of whale k if from moment x on it had swum at its own pace straight to d. Its clicks keep their scatter."""
-        t, u = self.of[k]; i, j = np.searchsorted(t, (x - SPAN - HALF, x + SPAN + HALF)); t, u = t[i:j] - x, u[i:j]; span = lambda m: np.abs(t - m) <= HALF
-        if min(span(m).sum() for m in (-SPAN, 0, SPAN)) < FEW: return np.nan
-        p = u[span(0)].mean(0); p /= np.linalg.norm(p); e = d - (d @ p) * p; e /= np.linalg.norm(e); y = np.stack([u @ e, u @ np.cross(p, e)], 1); after = t >= -HALF
-        v = np.polyfit(t[after], y[after], 1)[0]; y = y + (np.array([np.linalg.norm(v), 0]) - v) * np.clip(t, 0, None)[:, None]
-        a, p, z = (y[span(m)].mean(0) for m in (-SPAN, 0, SPAN)); a, z = a - p, z - p; la, lz = np.linalg.norm(a), np.linalg.norm(z)
-        return z[0] / lz + RHO * a[0] / la if min(la, lz) >= np.sin(np.radians(MOVED)) else np.nan
+    def turned(self, k, turns):
+        """The whale k as it would click if at each of these moments it had turned at its own pace straight to the caller, and kept on. Its clicks keep their scatter."""
+        t, u = self.of[k]; ok = np.isfinite(self.place[k, :, 0]); unit = lambda v: v / np.linalg.norm(v, axis=-1, keepdims=True); way = lambda s: unit(np.stack([np.interp(s, self.grid[ok], c[ok]) for c in self.place[k].T], -1)); new = u.copy(); here = way(np.array([turns[0][0]]))[0]
+        for (x, d), stop in zip(turns, [x for x, _ in turns[1:]] + [np.inf]):
+            i, j = np.searchsorted(t, (x - HALF, x + SPAN + HALF)); p = way(np.array([x]))[0]; e = unit(np.cross(p, [0, 0, 1])); y = np.stack([u[i:j] @ e, u[i:j] @ np.cross(p, e)], 1); pace = np.linalg.norm(np.polyfit(t[i:j] - x, y, 1)[0])
+            side = unit(np.cross(np.cross(here, d), here)); go = lambda s: np.cos(pace * (s - x))[:, None] * here + np.sin(pace * (s - x))[:, None] * side; i, j = np.searchsorted(t, (x, stop)); q, w = way(t[i:j]), go(t[i:j])
+            axis = np.cross(q, w); new[i:j] = u[i:j] * (q * w).sum(1)[:, None] + np.cross(axis, u[i:j]) + axis * (axis * u[i:j]).sum(1)[:, None] / (1 + (q * w).sum(1))[:, None]    # turned as the way turns
+            if np.isfinite(stop): here = go(np.array([stop]))[0]
+        return t, new
 
 
 def votes(score):
@@ -289,10 +298,27 @@ def measure(job):
 
 
 def plant(job):
-    """What steady counts with planted answers: at the coda, in the closest look before it, in all looks."""
-    r, moves, kind, share, size, seed = job; out = []
-    for k, m in enumerate(moves): c = r.planted(m, kind, share, size, np.random.default_rng((seed, k))); x = [r.steady(m, early, c) for early in range(1 if kind == "pace" else EARLY + 1)]; out.append((x[0], x[min(1, len(x) - 1)], sum(x[1:], 0 * x[0])))
-    return [(np.stack(x), None) for x in zip(*out)]
+    """What steady counts with planted answers: at the coda, in the closest look before it, in all looks. And what OTHERS other moves see more in these clicks, all rows together."""
+    r, moves, kind, share, size, same, seed = job; out, more = [], []; looks = range(1 if kind == "pace" else EARLY + 1); three = lambda x: (x[0], x[min(1, len(x) - 1)], sum(x[1:], 0 * x[0]))
+    for k, m in enumerate(moves[:TRIES]):
+        rng = np.random.default_rng((seed, k)); c, spans = r.planted(m, kind, share, size, rng, same); out.append(three([r.steady(m, early, c) for early in looks])); j = rng.integers(0, len(moves) - 1, OTHERS)
+        more.append(np.array([three([(r.steady(q, early, c, spans) - r.steady(q, early, None, spans)).sum(0) for early in looks]) for q in moves[j + (j >= k)]]) if len(spans) else None)
+    return [(np.stack(x), None) for x in zip(*out)], more
+
+
+def turn(job):
+    """What every move sees more of the course, in each try, if so many whales with a vote turn to the caller: at the coda, in the closest look before it, in all looks. Moves by looks by (sum, number)."""
+    r, moves, course, share, seed = job; out, plain = [], {}; at = (r.last + moves[:, None]) % r.end
+    def seen(clicks):
+        w = copy.copy(r); w.of, w.place = [clicks], r.places(*clicks)[None]; c = [np.where(r.quiet(0 * r.long, ago, "course")[None, :, None], w.courses((r.first + moves[:, None]) % r.end - ago), np.nan) for ago in AGO]
+        return np.stack([np.stack([np.nan_to_num(v), np.isfinite(v)], 1) for v in (votes(x)[:, 0] for x in (w.courses(at), c[0], np.concatenate(c, 1)))], 1)
+    for k in range(TRIES):
+        v = votes(course[k]); more = 0
+        for w in np.flatnonzero(np.isfinite(v) & (np.random.default_rng((seed, k)).random(len(v)) < share * r.real)):
+            if w not in plain: plain[w] = seen(r.of[w])
+            more = more + seen(r.turned(w, sorted((at[k, j], tuple(r.d[j])) for j in np.flatnonzero(np.isfinite(course[k][:, w]))))) - plain[w]
+        out.append(more if np.ndim(more) else None)
+    return out
 
 
 def deafen(job):
@@ -368,35 +394,46 @@ def gate(data, group, pool):
     print(f"\nPlanted answers, {TRIES} tries each, p counted four times. Callers known by the place and the hour are real in {REAL:.0%}. The sound needs {LATE} s more in the middle case\n{'':54s}on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone")
 
     def tries(q, make):
-        """make: what is seen in each try, at the coda with all callers and with those with pulses, and in the looks before the coda."""
-        c, size, real, nulls, wide = np.zeros((2, 3)), [], make(), (null[0][q], null[1][q], *past[q]), 0
+        """make: for each try what is seen at the coda with all callers and with those with pulses, and in the looks before the coda, and what the other moves see."""
+        c, size, see, wide = np.zeros((2, 3)), [], make(), 0
         for k in range(TRIES):
-            j, a, *b = (judge(x[k], np.delete(y, k, 0)) for x, y in zip(real, nulls)); size.append(j["x"])
+            j, a, *b = (judge(x, y) for x, y in zip(*see(k))); size.append(j["x"])
             for s, i in enumerate((j, a)): says = reading(q, i, b, a, 4 * i["p"], limit[q]); found = says.startswith("A CHANGE"); c[s] += found, found and i["low"] * i["high"] > 0, says.startswith("no change"); wide += s == 0 and says.startswith("no change") and max(-a["low"], a["high"]) > limit[q]
         return np.mean(size), c / TRIES, wide / max(c[0, 2], 1)
     wider = {}
     def say(q, words, make): size, c, wide = tries(q, make); wider.setdefault(q, wide); print(f"  {q:7s}{words:45s}{size:+10.3f} | " + " | ".join(f"{x:4.0%}" for x in (*c[0], c[1, 0])), flush=True)
-    nothing = lambda q: lambda: [x[:TRIES] for x in (null[0][q], null[1][q], *past[q])]
-    def clicks(kind, share, size=0, only=None):
-        x = pool.map(plant, [(r, m[:TRIES], kind, share if only in (None, e) else 0, size, 1000 + k) for k, (r, m, e) in enumerate(zip(data, moves, group))], chunksize=1); now = [v[0] for v in x]
-        return lambda: [*(table(now, group, kind, rows) for rows in sets), *looks(now, [v[1:] for v in x], group, kind)]
+    usual, pulses = (lambda q: (null[0][q], null[1][q], *past[q])), [r.recorder not in CLOSED for r in data]
+    def nothing(q): return lambda: lambda k: ([y[k] for y in usual(q)], [np.delete(y, k, 0) for y in usual(q)])
+    def clicks(kind, share, size=0, only=None, same=False):
+        def make():
+            x, more = zip(*pool.map(plant, [(r, m, kind, share if only in (None, e) else 0, size, same, 1000 + k) for k, (r, m, e) in enumerate(zip(data, moves, group))], chunksize=1)); now = [v[0] for v in x]
+            real = [*(table(now, group, kind, rows) for rows in sets), *looks(now, [v[1:] for v in x], group, kind)]; a, b = COLUMNS[kind], COLUMNS["pace before" if kind == "pace" else kind]; which = [(0, a), (0, a), (1 - (kind == "pace"), b), (2, b)]
+            def see(k):
+                y, rng = [np.delete(z, k, 0) for z in usual(kind)], np.random.default_rng((SEED, k))
+                for d, e, seen in zip((v[k] for v in more), group, pulses):
+                    if d is None: continue
+                    d = d[rng.integers(0, OTHERS, MOVES - 1)]
+                    for n, (z, (part, columns)) in enumerate(zip(y, which)): z[:, e] += d[:, part][:, columns] * (n != 1 or seen)
+                return [z[k] for z in real], y
+            return see
+        return make
     for share in (0, 0.05, 0.10, 0.12, 0.15): say("silent", f"{share:.0%} of listeners fall silent for 4 to 30 s", clicks("silent", share) if share else nothing("silent"))
+    for share in (0.10, 0.15): say("silent", f"{share:.0%} of whales do so, the same each time", clicks("silent", share, same=True))
     for share, size in ((0, 0), (0.10, 6), (0.20, 6), (0.10, 10), (0.15, 10)): say("head", f"{share:.0%} of listeners {size} dB louder or fainter", clicks("head", share, size) if share else nothing("head"))
+    say("head", "15% of whales 10 dB, the same each time", clicks("head", 0.15, 10, same=True))
     for size in (0, 0.04, 0.06, 0.08, 0.10): say("pace", f"all listeners {size:.0%} slower", clicks("pace", 1, size) if size else nothing("pace"))
-
     def straight(share):
-        def turned(rows):
-            rng, out = np.random.default_rng(SEED + 9), np.zeros((TRIES, len(first), 2))
-            for i, (r, m, (_, c), e) in enumerate(zip(data, moves, got, group)):
-                for k in range(TRIES):
-                    v = votes(c[k]); turn = np.flatnonzero(np.isfinite(v) & (rng.random(len(v)) < share * r.real))    # the same whales with and without the callers known by the place
-                    if rows is not None and not rows[i].any(): continue
-                    for w in turn:
-                        new = [r.straight(w, (r.last[j] + m[k]) % r.end, r.d[j]) for j in np.flatnonzero(np.isfinite(c[k][:, w]))]; v[w] = np.nanmean(new) if np.isfinite(new).any() else np.nan
-                    out[k, e] += np.nansum(v), np.isfinite(v).sum()
-            return out
-        return lambda: [*map(turned, sets), *(x[:TRIES] for x in past["course"])]
-    for share in (0, 0.10, 0.20, 0.25, 0.30): say("course", f"{share:.0%} of whales turn straight to the caller", straight(share))
+        def make():
+            more = pool.map(turn, [(r, m, c, share, 2000 + k) for k, (r, m, (_, c)) in enumerate(zip(data, moves, got))], chunksize=1)
+            def see(k):
+                y = [z.copy() for z in usual("course")]
+                for d, e, seen in zip((v[k] for v in more), group, pulses):
+                    if d is not None:
+                        for n, z in enumerate(y): z[:, e] += d[:, max(n - 1, 0)] * (n != 1 or seen)
+                return [z[k] for z in y], [np.delete(z, k, 0) for z in y]
+            return see
+        return make
+    for share in (0, 0.10, 0.20, 0.25, 0.30, 0.40): say("course", f"{share:.0%} of whales turn straight to the caller", straight(share) if share else nothing("course"))
     print("\nNothing planted and no change is read: the interval after callers with pulses alone goes beyond the limit all the same in: " + ", ".join(f"{q} {x:.0%}" for q, x in wider.items()))
     big = np.argsort(-null[0]["silent"][..., 1].mean(0))[:4]; print("\nIf six in ten listeners fall silent in one encounter and none in the others, a change is read in: " + ", ".join(f"{first[e]} {tries('silent', clicks('silent', 0.6, only=e))[1][0, 0]:.0%}" for e in big))
     print(f"\nIf both whales share a change of the size of the limit and nobody answers, it is read as an answer all the same in so many of {MOVES} moves")
@@ -471,6 +508,7 @@ def score(data, group, pool, rehearsal=False):
         j, b, c = result[q], earlier[q], judge(*both(q, mask(pulses)))
         print(f"{q} ({QUESTIONS[q]}): {show(j)}, corrected {corrected[q]:.3f}\n  READING: {reading(q, j, b, c, corrected[q], limit[q])}\n  before the coda, the closest look: {show(b[0])}\n{f'  before the coda, all looks together: {show(b[1])}' + chr(10) if len(b) > 1 else ''}  without {first[j['which']]}, the encounter that carries most of it: {j['least']:+.4f}\n  after callers with pulses: {show(c)}")
     lost = lambda m: sum(r.courses((r.last + x[:, None]) % r.end, True) for r, x in zip(data, m)); a, b = lost(true)[0], lost(rest).sum(0); print(f"\nWhales with a way up to the coda that have no place a minute after it, so that their course has no vote: {a[1]:.0f} of {a[0]:.0f}, {a[1] / max(a[0], 1):.0%}, usually {b[1] / max(b[0], 1):.0%}")
+    print(f"No vote. Could a whale leave the course by its own turn? With its place at the coda from the 10 s before alone, {a[3]:.0f} of {a[2]:.0f} would be too near the caller and {a[4]:.0f} more would count, usually {b[3] / max(b[2], 1):.2%} and {b[4] / max(b[2], 1):.2%}")
     line = lambda name, q, rows=None: print(f"  {name}: {show(judge(*both(q, rows)))}" if both(q, rows)[0][:, 1].sum() >= 10 else f"  {name}: fewer than 10 cases")
     print("\nNo vote"); line("a pause of T-2256, not longer than 12 s", "pause"); line("the listener makes a row like a coda within 30 s", "reply"); line("the same, of those that fall silent", "reply of the silent")
     new = lambda r, i: r.rows[i]["source"] == "T-3213"

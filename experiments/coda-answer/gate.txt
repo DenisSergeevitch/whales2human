@@ -9,29 +9,33 @@ If nothing happens, one of the four corrected p is .05 or less at 4.7% of 999 mo
 Planted answers, 200 tries each, p counted four times. Callers known by the place and the hour are real in 70%. The sound needs 1.9 s more in the middle case
                                                       on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone
   silent 0% of listeners fall silent for 4 to 30 s        +0.002 |   0% |   0% |  93% |   1%
-  silent 5% of listeners fall silent for 4 to 30 s        +0.041 |  26% |  23% |  49% |  28%
-  silent 10% of listeners fall silent for 4 to 30 s       +0.079 |  85% |  76% |   4% |  84%
-  silent 12% of listeners fall silent for 4 to 30 s       +0.093 |  92% |  88% |   2% |  90%
-  silent 15% of listeners fall silent for 4 to 30 s       +0.114 |  98% |  96% |   0% |  98%
+  silent 5% of listeners fall silent for 4 to 30 s        +0.037 |  22% |  18% |  60% |  15%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.071 |  72% |  64% |  10% |  68%
+  silent 12% of listeners fall silent for 4 to 30 s       +0.083 |  86% |  78% |   5% |  81%
+  silent 15% of listeners fall silent for 4 to 30 s       +0.102 |  96% |  93% |   2% |  92%
+  silent 10% of whales do so, the same each time          +0.056 |  56% |  45% |  28% |  44%
+  silent 15% of whales do so, the same each time          +0.083 |  82% |  75% |   6% |  76%
   head   0% of listeners 0 dB louder or fainter           -0.004 |   1% |   1% |  94% |   1%
-  head   10% of listeners 6 dB louder or fainter          +0.325 |  43% |  30% |  30% |  42%
-  head   20% of listeners 6 dB louder or fainter          +0.638 |  91% |  82% |   0% |  90%
-  head   10% of listeners 10 dB louder or fainter         +0.642 |  84% |  72% |   5% |  82%
-  head   15% of listeners 10 dB louder or fainter         +0.944 |  96% |  93% |   0% |  96%
+  head   10% of listeners 6 dB louder or fainter          +0.258 |  24% |  17% |  52% |  21%
+  head   20% of listeners 6 dB louder or fainter          +0.510 |  79% |  73% |   9% |  72%
+  head   10% of listeners 10 dB louder or fainter         +0.510 |  68% |  61% |  13% |  64%
+  head   15% of listeners 10 dB louder or fainter         +0.752 |  92% |  86% |   2% |  89%
+  head   15% of whales 10 dB, the same each time          +0.597 |  78% |  66% |   6% |  72%
   pace   all listeners 0% slower                          -0.002 |   0% |   0% |  90% |   1%
-  pace   all listeners 4% slower                          +0.022 |  22% |  20% |  56% |  18%
-  pace   all listeners 6% slower                          +0.033 |  46% |  42% |  31% |  39%
-  pace   all listeners 8% slower                          +0.045 |  76% |  68% |   8% |  64%
-  pace   all listeners 10% slower                         +0.055 |  86% |  82% |   2% |  82%
+  pace   all listeners 4% slower                          +0.021 |  16% |  15% |  64% |  10%
+  pace   all listeners 6% slower                          +0.031 |  34% |  32% |  35% |  22%
+  pace   all listeners 8% slower                          +0.042 |  61% |  56% |  13% |  50%
+  pace   all listeners 10% slower                         +0.052 |  81% |  76% |   2% |  69%
   course 0% of whales turn straight to the caller         -0.004 |   0% |   0% |  96% |   2%
-  course 10% of whales turn straight to the caller        +0.087 |  20% |  18% |  54% |  22%
-  course 20% of whales turn straight to the caller        +0.176 |  78% |  71% |   8% |  78%
-  course 25% of whales turn straight to the caller        +0.221 |  92% |  88% |   1% |  92%
-  course 30% of whales turn straight to the caller        +0.265 |  98% |  95% |   0% |  98%
+  course 10% of whales turn straight to the caller        +0.050 |   4% |   3% |  85% |   4%
+  course 20% of whales turn straight to the caller        +0.100 |  22% |  21% |  50% |  24%
+  course 25% of whales turn straight to the caller        +0.128 |  44% |  42% |  30% |  44%
+  course 30% of whales turn straight to the caller        +0.157 |  68% |  66% |  12% |  64%
+  course 40% of whales turn straight to the caller        +0.209 |  90% |  89% |   0% |  90%
 
 Nothing planted and no change is read: the interval after callers with pulses alone goes beyond the limit all the same in: silent 4%, head 2%, pace 18%, course 9%
 
-If six in ten listeners fall silent in one encounter and none in the others, a change is read in: 20181129 2%, 20191003 4%, 20180910 6%, 20190416 6%
+If six in ten listeners fall silent in one encounter and none in the others, a change is read in: 20181129 2%, 20191003 4%, 20180910 7%, 20190416 6%
 
 If both whales share a change of the size of the limit and nobody answers, it is read as an answer all the same in so many of 999 moves
   silent there for hours             0%

@@ -14,9 +14,9 @@ Off Hawaii three studies looked for an answer in silences ([T-2256](../failed/co
 - **Listeners** are found from the 15 s before the coda alone. They must click steadily and lie 15 degrees or more from the caller.
 - **Compared with** the same recordings with the codas moved in time, 999 times.
 - **The strongest rival** is a change of activity that both whales share. So everything is measured before the coda too. A shared change that goes on for hours would pass as an answer in 0% of tries, one that grows within the last half minute in 58%.
-- **It would see** an answer of one listener in ten in 85% of tries, of one in seven in 98%. If whales answer only the first coda of a bout, it is 19%.
+- **It would see** an answer of one listener in ten in 72% of tries, of one in seven in 96%. Who answers is drawn anew there for each listener at each coda. If the same whales answer each time, 10 of 100 whales are found in 56% ([a question of @GusevV1987](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8088526897)). If whales answer only the first coda of a bout, one listener in ten is found in 16%.
 
-**What would count against a reaction:** the interval stays within 10 silences in 100 listeners, 6% of pace, 0.7 dB or a quarter of the whales turning to the caller. Then an answer of 15 in 100 listeners is ruled out, if those who answer are like all the others, and so on for the other three. A miss outside these limits says nothing.
+**What would count against a reaction:** the interval stays within 10 silences in 100 listeners, 6% of pace, 0.7 dB or 0.24 of the course score. Then an answer of 15 in 100 listeners is ruled out, a pace slower by 10%, 15 in 100 listeners who change by 10 dB, or 40 in 100 whales who turn to the caller and keep on. All this if those who answer are like all the others. A miss outside these limits says nothing.
 
 A change would be a link in time at one place. It would not show what a coda means.
 

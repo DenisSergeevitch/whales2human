@@ -18,13 +18,14 @@ head (turns its head): 297 cases, 15 encounters: -0.0253 (95% -0.3129 to +0.2623
   without 20190826, the encounter that carries most of it: +0.0446
   after callers with pulses: 246 cases, 13 encounters: +0.0084 (95% -0.3438 to +0.3605) beside the usual +2.3638, p 0.954
 course (turns towards the caller): 104 cases, 15 encounters: -0.0076 (95% -0.1741 to +0.1588) beside the usual -0.0000, p 0.886, corrected 1.000
-  READING: no change larger than 25 in 100 whales, all rows together
+  READING: no change larger than 40 in 100 whales, all rows together
   before the coda, the closest look: 86 cases, 12 encounters: -0.0067 (95% -0.1435 to +0.1301) beside the usual -0.0217, p 0.916
   before the coda, all looks together: 132 cases, 18 encounters: -0.0517 (95% -0.1476 to +0.0442) beside the usual -0.0047, p 0.265
   without 20180910, the encounter that carries most of it: +0.0526
   after callers with pulses: 79 cases, 13 encounters: +0.0595 (95% -0.0999 to +0.2189) beside the usual -0.0024, p 0.308
 
 Whales with a way up to the coda that have no place a minute after it, so that their course has no vote: 67 of 323, 21%, usually 19%
+No vote. Could a whale leave the course by its own turn? With its place at the coda from the 10 s before alone, 2 of 244 would be too near the caller and 1 more would count, usually 0.17% and 0.13%
 
 No vote
   a pause of T-2256, not longer than 12 s: 317 cases, 16 encounters: -0.0401 (95% -0.0795 to -0.0006) beside the usual +0.1252, p 0.032
