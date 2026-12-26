@@ -1,0 +1,86 @@
+Figshare hits in the saved responses: 9
+
+1639938  10.1371/journal.pone.0145362  queries [2]  CC BY 4.0
+  item:  A Permanent Automated Real-Time Passive Acoustic Monitoring System for Bottlenose Dolphin Conservation in the Mediterranean Sea
+  study: A Permanent Automated Real-Time Passive Acoustic Monitoring System for Bottlenose Dolphin Conservation in the Mediterranean Sea
+  title only (as screen.py ran): None
+  title + description (the plan): None
+  title + resource_title:         None
+  record sha256: 7568e61dd104328b6d32b3422068d2125a2fac8f8ebc3226ee16949153bf42f6
+
+8239100  10.1371/journal.pone.0217977  queries [2]  CC BY 4.0
+  item:  Integrative bioacoustics discrimination of eight delphinid species in the western South Atlantic Ocean
+  study: Integrative bioacoustics discrimination of eight delphinid species in the western South Atlantic Ocean
+  title only (as screen.py ran): None
+  title + description (the plan): None
+  title + resource_title:         None
+  record sha256: c1dc49aa91be3193c8a4c8faa6f9415811abc64766b0ecb67ae9feed2d385ddb
+
+20507160  10.3389/fmars.2022.915168.s004  queries [1]  CC BY 4.0
+  item:  Table_1_Identification of individual bottlenose dolphins (Tursiops truncatus) emitters using a cheap wearable acoustic tag.docx
+  study: Identification of individual bottlenose dolphins (Tursiops truncatus) emitters using a cheap wearable acoustic tag
+  title only (as screen.py ran): None
+  title + description (the plan): ['captiv', 'dolphin', 'acoustic']
+  title + resource_title:         None
+  record sha256: 51b1e6415046dac8c67117db5eb6194fb77c63c409dc724a7f59c4b57eb09057
+  file (not downloaded): Table_1_Identification of individual bottlenose dolphins (Tursiops truncatus) emitters using a cheap wearable acoustic tag.docx  13871 bytes  md5 bd8404658d477a286db06df805421147
+
+30018262  10.6084/m9.figshare.30018262.v1  queries [6]  None
+  item:  Allied male dolphins use synchronous displays to strengthen social bonds in a cooperative context (Data, R Code and Supplementary Videos)
+  study: Allied male dolphins use synchronous displays to strengthen social bonds in a cooperative context (Data, R Code and Supplementary Videos)
+  title only (as screen.py ran): None
+  title + description (the plan): None
+  title + resource_title:         None
+  record sha256: 4f3b6a15ac554927870cbdec4ca89a272c1b0f0a0196b9cb5d1316cee77662f0
+
+30504748  10.1371/journal.pone.0336138.s001  queries [1]  CC BY 4.0
+  item:  Raw data of Fig 2.
+  study: Vocalization behaviors in captive bottlenose dolphins ( Tursiops truncatus ) and rough-toothed dolphins ( Steno bredanensis )
+  title only (as screen.py ran): None
+  title + description (the plan): ['captiv', 'odontocet', 'vocal']
+  title + resource_title:         ['captiv', 'dolphin', 'vocal']
+  record sha256: 1f642927e1c7ed8c1fcb0ae0f788b06d0f71cb800561506f29d17849fe934904
+  file (not downloaded): pone.0336138.s001.xlsx  76745893 bytes  md5 f3997c008ee606a85a6512ce3b4a9c24
+
+30504757  10.1371/journal.pone.0336138.s002  queries [1]  CC BY 4.0
+  item:  Raw data of Fig 3A–3C.
+  study: Vocalization behaviors in captive bottlenose dolphins ( Tursiops truncatus ) and rough-toothed dolphins ( Steno bredanensis )
+  title only (as screen.py ran): None
+  title + description (the plan): ['captiv', 'odontocet', 'vocal']
+  title + resource_title:         ['captiv', 'dolphin', 'vocal']
+  record sha256: a6a031ce3352c3e2053e746c9270a8184b92b8e49ec163a585a2382337259061
+  file (not downloaded): pone.0336138.s002.xlsx  39772665 bytes  md5 7a7f2bbd7c1124f4efd5829186044598
+
+30504763  10.1371/journal.pone.0336138.s003  queries [1]  CC BY 4.0
+  item:  Raw data of Fig 3D–3F.
+  study: Vocalization behaviors in captive bottlenose dolphins ( Tursiops truncatus ) and rough-toothed dolphins ( Steno bredanensis )
+  title only (as screen.py ran): None
+  title + description (the plan): ['captiv', 'odontocet', 'vocal']
+  title + resource_title:         ['captiv', 'dolphin', 'vocal']
+  record sha256: daa04786d3e4285aa519ea3ecc603f86593a0e6c83a7564a4934aab59252fc6a
+  file (not downloaded): pone.0336138.s003.xlsx  82146660 bytes  md5 04fbd67c885c59d031da297c745c9943
+
+30504769  10.1371/journal.pone.0336138.s004  queries [1]  CC BY 4.0
+  item:  Raw data of Figs 4–10.
+  study: Vocalization behaviors in captive bottlenose dolphins ( Tursiops truncatus ) and rough-toothed dolphins ( Steno bredanensis )
+  title only (as screen.py ran): None
+  title + description (the plan): ['captiv', 'odontocet', 'vocal']
+  title + resource_title:         ['captiv', 'dolphin', 'vocal']
+  record sha256: 5b4835448713b9cc2427f51ef7f190ed686dab06e7b1ea298d4a708be9f3d7b6
+  file (not downloaded): pone.0336138.s004.xlsx  11786 bytes  md5 a780011bce983fc9fc51b6a6b3a74d41
+
+30504805  10.1371/journal.pone.0336138.t001  queries [1]  CC BY 4.0
+  item:  Timing of the recorded feeding and training events.
+  study: Vocalization behaviors in captive bottlenose dolphins ( Tursiops truncatus ) and rough-toothed dolphins ( Steno bredanensis )
+  title only (as screen.py ran): None
+  title + description (the plan): None
+  title + resource_title:         ['captiv', 'dolphin', 'vocal']
+  record sha256: 64d5ca1ff0a11481509f7594c87a026c714f5aaade5ee58552c09b4c1982af54
+  file (not downloaded): Table 1.xls  9728 bytes  md5 3b31607a4b3537555ffb65d3ca5e8bbd
+
+Studies the plan's rule should have flagged on Figshare: 2
+  10.1371/journal.pone.0336138: 5 item(s), 4 by description, 198686732 bytes
+  10.3389/fmars.2022.915168: 1 item(s), 1 by description, 13871 bytes
+
+Flagged hits on Zenodo, Dryad and DataCite, all queries: 21
+  of these, flagged only by marineland, oceanarium or human care: 0

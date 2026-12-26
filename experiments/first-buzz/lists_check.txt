@@ -1,0 +1,53 @@
+1. Clicks at the same second since the start, all ordered pairs of the 48 lists
+   sw19_243a on sw19_241a: 90.7% of 135228 clicks, 7.0% after a small shift
+   sw19_241a on sw19_243a: 73.0% of 168025 clicks, 5.6% after a small shift
+   sw16_134a on sw19_250a: 2.2% of 44246 clicks, 2.1% after a small shift
+   sw19_259a on sw19_248b: 2.0% of 54580 clicks, 1.8% after a small shift
+   pm13_061b on sw19_250a: 1.8% of 22397 clicks, 1.8% after a small shift
+   depth listed for the shared clicks: median difference 446 m
+   depths of the list sw19_243a against the minute depths of the whale sw19_243a: median error 0.2 m
+   depths of the list sw19_243a against the minute depths of the whale sw19_241a: median error 162.0 m
+   depths of the list sw19_241a against the minute depths of the whale sw19_243a: median error 305.1 m
+   depths of the list sw19_241a against the minute depths of the whale sw19_241a: median error 0.0 m
+   listed buzzes on sw19_243a: 526, of them starting within 2 ms of a listed buzz on sw19_241a: 368
+   first buzzes of a hunt on sw19_243a: 28, of them a listed buzz on sw19_241a: 15, the first of a hunt there too: 2
+2. Minutes with a marked buzz start, and hunts by their first buzz
+   'earlier' and 'later': the first listed buzz lies more than 10 s before or after the first marked minute
+   sw05_196a dev  depth error  4.7 m | marked minutes 147, with a listed buzz 100% | #2964 95% | first buzz same 27, earlier 0, later 0, unmarked 1, unlisted 0
+   sw05_199c dev  depth error 12.5 m | marked minutes 150, with a listed buzz  43% | #2964 32% | first buzz same 5, earlier 0, later 1, unmarked 0, unlisted 0
+   sw09_153a dev  depth error  0.0 m | marked minutes  58, with a listed buzz 100% | #2964 100% | first buzz same 12, earlier 0, later 0, unmarked 0, unlisted 0
+   sw09_160a dev  depth error  0.0 m | marked minutes 211, with a listed buzz  98% | #2964 86% | first buzz same 10, earlier 2, later 1, unmarked 0, unlisted 0
+   sw10_150a dev  depth error  0.0 m | marked minutes 130, with a listed buzz  91% | #2964 89% | first buzz same 22, earlier 1, later 4, unmarked 0, unlisted 0
+   sw16_126a held depth error  0.1 m | marked minutes  66, with a listed buzz 100% | #2964 100% | first buzz same 12, earlier 10, later 0, unmarked 38, unlisted 0
+   sw16_130a held depth error  0.1 m | marked minutes  59, with a listed buzz  93% | #2964 98% | first buzz same 19, earlier 2, later 0, unmarked 0, unlisted 0
+   sw16_131a held depth error  0.2 m | marked minutes  39, with a listed buzz  97% | #2964 98% | first buzz same 10, earlier 5, later 0, unmarked 3, unlisted 0
+   sw16_134a held depth error  0.2 m | marked minutes  18, with a listed buzz 100% | #2964 100% | first buzz same 3, earlier 3, later 0, unmarked 2, unlisted 0
+   sw16_134b held depth error  0.1 m | marked minutes 117, with a listed buzz  99% | #2964 97% | first buzz same 31, earlier 0, later 1, unmarked 0, unlisted 0
+   sw16_135a held depth error  0.2 m | marked minutes 122, with a listed buzz  93% | #2964 90% | first buzz same 19, earlier 1, later 0, unmarked 1, unlisted 0
+   sw16_136a held depth error  0.1 m | marked minutes  65, with a listed buzz  98% | #2964 100% | first buzz same 17, earlier 4, later 1, unmarked 2, unlisted 0
+   sw17_180a held depth error  1.0 m | marked minutes 114, with a listed buzz 100% | #2964 97% | first buzz same 21, earlier 2, later 0, unmarked 3, unlisted 0
+   sw17_182a held depth error  1.9 m | marked minutes 117, with a listed buzz 100% | #2964 100% | first buzz same 23, earlier 0, later 0, unmarked 1, unlisted 0
+   sw17_184a held depth error  1.7 m | marked minutes 102, with a listed buzz 100% | #2964 100% | first buzz same 21, earlier 0, later 0, unmarked 1, unlisted 0
+   sw17_186a held depth error  0.4 m | marked minutes 133, with a listed buzz  53% | #2964 45% | first buzz same 12, earlier 0, later 7, unmarked 2, unlisted 1
+   sw17_186b held depth error  0.3 m | marked minutes 211, with a listed buzz 100% | #2964 95% | first buzz same 10, earlier 0, later 0, unmarked 0, unlisted 0
+   sw17_188a held depth error  0.3 m | marked minutes 206, with a listed buzz 100% | #2964 99% | first buzz same 29, earlier 2, later 0, unmarked 1, unlisted 0
+   sw17_191a held depth error  0.2 m | marked minutes 184, with a listed buzz 100% | #2964 100% | first buzz same 17, earlier 2, later 0, unmarked 2, unlisted 0
+   sw19_241a held depth error  0.0 m | marked minutes 369, with a listed buzz  99% | #2964 97% | first buzz same 23, earlier 0, later 0, unmarked 1, unlisted 0
+   sw19_241b held depth error  0.0 m | marked minutes 333, with a listed buzz  63% | #2964 55% | first buzz same 18, earlier 0, later 4, unmarked 0, unlisted 0
+   sw19_243a held depth error  0.2 m | marked minutes 325, with a listed buzz  39% | #2964 8% | first buzz same 3, earlier 20, later 5, unmarked 0, unlisted 0
+   sw19_245a held depth error  0.0 m | marked minutes 177, with a listed buzz  72% | #2964 64% | first buzz same 10, earlier 1, later 3, unmarked 0, unlisted 0
+   sw19_248b held depth error  0.0 m | marked minutes 468, with a listed buzz 100% | #2964 100% | first buzz same 26, earlier 0, later 0, unmarked 1, unlisted 0
+   sw19_250a held depth error  0.0 m | marked minutes 369, with a listed buzz  99% | #2964 100% | first buzz same 22, earlier 0, later 1, unmarked 0, unlisted 0
+   sw19_253b held depth error  0.0 m | marked minutes 237, with a listed buzz 100% | #2964 100% | first buzz same 9, earlier 1, later 0, unmarked 0, unlisted 0
+   sw19_253c held depth error  0.0 m | marked minutes 319, with a listed buzz 100% | #2964 99% | first buzz same 15, earlier 0, later 0, unmarked 0, unlisted 0
+   sw19_254a held depth error  0.0 m | marked minutes 464, with a listed buzz 100% | #2964 100% | first buzz same 26, earlier 1, later 0, unmarked 0, unlisted 0
+   sw19_255b held depth error  0.0 m | marked minutes 159, with a listed buzz 100% | #2964 100% | first buzz same 11, earlier 1, later 0, unmarked 5, unlisted 0
+   sw19_255c held depth error  0.0 m | marked minutes 212, with a listed buzz 100% | #2964 99% | first buzz same 7, earlier 0, later 0, unmarked 0, unlisted 0
+   sw19_259a held depth error  0.0 m | marked minutes 145, with a listed buzz 100% | #2964 none | first buzz same 4, earlier 0, later 0, unmarked 0, unlisted 0
+   sw19_259b held depth error  0.0 m | marked minutes 361, with a listed buzz  87% | #2964 80% | first buzz same 21, earlier 0, later 5, unmarked 0, unlisted 0
+   whole lists on which a person marked under 80% of the listed buzzes (#2964): sw16_126a (50%), sw16_130a (69%), sw16_131a (33%), sw16_134a (60%), sw16_136a (58%)
+   other lists together: first listed buzz later than the first marked minute in 8 of 491 hunts that have both, earlier in 37
+   short lists together: first listed buzz later than the first marked minute in 20 of 87 hunts that have both, earlier in 1
+   of the other lists, these 5 together: first listed buzz later than the first marked minute in 1 of 86 hunts that have both, earlier in 24
+   foreign lists together: first listed buzz later than the first marked minute in 5 of 28 hunts that have both, earlier in 20
+   no minute table for 16 lists: pm13_056a pm13_061a pm13_061b sw03_249c sw03_253a sw03_253b sw03_253c sw17_119c sw18_083a sw18_140a sw18_140b sw18_143a sw21_196a sw21_209a sw21_211a sw21_215a

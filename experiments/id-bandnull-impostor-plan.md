@@ -1,0 +1,7 @@
+# Does a different ending pass the same target detector?
+
+Freeze before scoring. Use the external [#3235 scorer](https://github.com/SeiOkami/whales2human/blob/b33a42156bdf05bd0047870badb58dbfbb1ac8fe/experiments/recheck-s07-nuisance-terminal/score.py) by SHA-256, with its published S07/S19A inputs, exclusions and held-block thresholds. Require 101 original backgrounds and 140/404 versus 220/404 recoveries before comparing additions. Never use substitute outcomes for calibration.
+
+For each original recipient and target choose from the same eligible final donor pool. Require the recipient REC, a slot different from the target, an ending strictly before the nuisance mark, and a third distinct PCM component. Minimize absolute nominal time difference from the original donor, then clip number. Keep the original target template, nuisance subtraction, −12 dB level, ±2 and ±4 ms shifts, search and thresholds. For both detectors count any alert and localization within 60 frames for each addition. On unchanged windows count any alert once per background and report chance proximity to the four planted positions separately.
+
+Report coverage, distinct donors and components, full and greedy disjoint triples in increasing recipient clip order, blocks, equal-block averages and deletion of each block (scores only). If a block has no support keep its coverage explicit. No optimal packing claim. Role, waveform match and recording context remain confounded. This is a synthetic specificity check on one reused encounter with no identified emitter. Export aggregates only.

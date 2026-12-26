@@ -1,0 +1,1759 @@
+id,planted,time_in_piece_s,eyes_1,eyes_2,truth
+A050,,7.72724,own,own,
+A050,,7.7559,own,own,
+A050,,7.7967,own,own,
+A050,,7.83753,own,own,
+A050,,7.85112,,,
+A050,,7.85943,,,
+A050,,7.86927,own,own,
+A050,,7.88305,,,
+A050,,7.89458,own,own,
+A050,,7.90306,,,
+A050,,7.9287,own,own,
+A050,,7.93637,unsure,,
+A050,,7.9435,,,
+A050,,7.95146,,,
+A050,,7.97749,own,own,
+A050,,8.00912,,,
+A050,,8.05696,,,
+A050,,8.06265,,,
+A050,,8.10581,own,own,
+A050,,8.11378,,,
+A050,,8.147,,,
+A050,,8.15392,,,
+A050,,8.16355,,,
+A050,,8.20237,,,
+A076,,7.62765,own,own,
+A076,,7.64685,,,
+A076,,7.65287,,,
+A076,,7.67506,,,
+A076,,7.68159,own,own,
+A076,,7.71314,own,own,
+A076,,7.7408,own,own,
+A076,,7.76337,unsure,unsure,
+A076,,7.77189,own,own,
+A076,,7.77723,,,
+A076,,7.78664,,,
+A076,,7.80007,,,
+A076,,7.80785,own,own,
+A076,,7.84385,own,own,
+A076,,7.85579,,,
+A076,,7.89031,own,own,
+A076,,7.94279,own,own,
+A076,,7.97503,,,
+A076,,7.98283,,,
+A076,,7.99261,,,
+A076,,8.00518,,,
+A076,,8.01627,own,own,
+A076,,8.0816,,,
+A076,,8.09268,,,
+A076,,8.10115,own,own,
+A076,,8.11943,,,
+A076,,8.14535,,,
+A076,,8.1547,,,
+A076,,8.16206,,,
+A076,,8.18691,,,
+A076,,8.21561,,,
+A076,,8.22682,own,own,
+A076,,8.25215,,,
+A076,,8.26339,,,
+A076,,8.27618,,,
+A076,,8.36201,,,
+A076,,8.3685,,,
+A076,,8.41874,,,
+A076,,8.43492,unsure,unsure,
+A076,,8.44715,,,
+A076,,8.45315,,,
+A076,,8.46193,,,
+A076,,8.48261,,,
+A083,,5.83024,own,own,
+A083,,5.83855,,unsure,
+A083,,5.84618,,,
+A083,,5.85736,own,own,
+A083,,5.87338,,unsure,
+A083,,5.88497,own,own,
+A083,,5.89321,,,
+A083,,5.90266,,,
+A083,,5.9087,,,
+A083,,5.91693,own,own,
+A083,,5.9277,unsure,unsure,
+A083,,5.94922,,,
+A083,,5.95858,,,
+A083,,5.9839,own,own,
+A083,,5.99052,,,
+A083,,6.0067,,,
+A083,,6.01226,unsure,unsure,
+A083,,6.02316,own,own,
+A083,,6.0313,,,
+A083,,6.03754,,,
+A083,,6.0435,,,
+A083,,6.04901,,,
+A083,,6.05584,,,
+A083,,6.06578,own,own,
+A083,,6.07218,unsure,unsure,
+A083,,6.09289,,,
+A083,,6.10536,own,own,
+A083,,6.12294,,,
+A083,,6.12883,,,
+A083,,6.13706,,,
+A083,,6.14784,,,
+A083,,6.15352,own,own,
+A083,,6.17363,,,
+A083,,6.18235,,,
+A083,,6.18804,,,
+A083,,6.19384,,,
+A083,,6.204,,unsure,
+A083,,6.21681,own,own,
+A083,,6.22621,,,
+A083,,6.2454,,,
+A083,,6.25251,,,
+A083,,6.30384,,,
+A083,,6.33584,,,
+A083,,6.35354,,,
+A083,,6.36565,,,
+A083,,6.37152,,,
+A083,,6.3893,,,
+A083,,6.40473,,,
+A083,,6.41157,,,
+A083,,6.44214,,,
+A083,,6.47348,,,
+A083,,6.48925,,,
+A099,,6.04479,own,own,
+A099,,6.08599,own,own,
+A099,,6.11467,own,own,
+A099,,6.15629,,,
+A099,,6.16394,own,own,
+A099,,6.19894,own,own,
+A099,,6.22828,,,
+A099,,6.23925,,,
+A099,,6.24983,,,
+A099,,6.26193,unsure,,
+A099,,6.27141,own,own,
+A099,,6.28644,,,
+A099,,6.31556,own,own,
+A099,,6.35669,own,own,
+A099,,6.40454,,,
+A099,,6.42347,,,
+A099,,6.43813,own,own,
+A099,,6.45476,,,
+A099,,6.46926,,,
+A099,,6.47537,,,
+A099,,6.48564,,,
+A099,,6.491,,,
+A099,,6.49808,,,
+A099,,6.50345,,,
+A099,,6.531,,,
+A099,,6.55753,,,
+A099,,6.58015,own,own,
+A099,,6.6878,,,
+A099,,6.69658,,,
+A099,,6.7041,,,
+A099,,6.71397,,,
+A099,,6.71941,unsure,unsure,
+A099,,6.72938,,,
+A099,,6.77458,own,own,
+A099,,6.86367,,,
+A099,,6.86871,,,
+A099,,6.87747,unsure,unsure,
+A099,,6.88505,,,
+A099,,6.89148,,,
+A099,,6.91209,,,
+A099,,6.94542,,,
+A099,,7.02741,,,
+A099,,7.0418,own,own,
+A099,,7.0505,,,
+A118,,7.11283,own,own,
+A118,,7.14149,own,own,
+A118,,7.17276,own,own,
+A118,,7.20751,own,own,
+A118,,7.24688,own,own,
+A118,,7.26962,,,
+A118,,7.27755,,,
+A118,,7.28674,,,
+A118,,7.29376,own,own,
+A118,,7.30247,,,
+A118,,7.30929,,,
+A118,,7.34882,,,
+A118,,7.35947,,,
+A118,,7.36935,own,own,
+A118,,7.38876,,,
+A118,,7.39477,,,
+A118,,7.40145,,,
+A118,,7.40721,,,
+A118,,7.41699,,,
+A118,,7.42751,,,
+A118,,7.4471,own,own,
+A118,,7.54032,,,
+A118,,7.54629,,,
+A118,,7.55306,,,
+A118,,7.56172,,,
+B002,,5.89039,own,own,
+B002,,5.90057,,,
+B002,,5.90622,,,
+B002,,5.91312,,,
+B002,,5.92276,own,own,
+B002,,5.92851,,,
+B002,,5.95059,,,
+B002,,5.95625,unsure,unsure,
+B002,,5.98108,own,own,
+B002,,5.98689,,,
+B002,,5.99422,,,
+B002,,6.01042,,,
+B002,,6.01592,unsure,,
+B002,,6.02299,unsure,unsure,
+B002,,6.02897,own,own,
+B002,,6.03758,,,
+B002,,6.04342,,,
+B002,,6.06376,,,
+B002,,6.07342,own,own,
+B002,,6.07972,,,
+B002,,6.11751,,,
+B002,,6.1242,own,own,
+B002,,6.13065,,,
+B002,,6.18641,own,own,
+B002,,6.2008,,,
+B002,,6.21909,own,unsure,
+B002,,6.22615,,,
+B002,,6.24432,,,
+B002,,6.25204,,,
+B002,,6.26651,own,own,
+B002,,6.27954,unsure,,
+B002,,6.31371,,,
+B002,,6.33586,,,
+B002,,6.34768,,,
+B002,,6.37336,own,own,
+B002,,6.38265,,,
+B002,,6.4309,,,
+B002,,6.44819,,,
+B002,,6.46607,,,
+B002,,6.47995,,,
+B002,,6.49843,unsure,unsure,
+B002,,6.51823,,,
+B002,,6.54,,,
+B002,,6.55158,,,
+B002,,6.557,,,
+B002,,6.56628,,,
+B002,,6.57472,,,
+B002,,6.58807,,,
+B002,,6.59679,,,
+B002,,6.61019,,,
+B002,,6.61778,,,
+B002,,6.64284,,,
+B056,,5.22903,,,
+B056,,5.23406,own,own,
+B056,,5.25489,own,own,
+B056,,5.27655,own,own,
+B056,,5.30314,own,own,
+B056,,5.33111,own,own,
+B056,,5.38142,,,
+B056,,5.38703,,,
+B056,,5.4462,own,own,
+B056,,5.4683,,,
+B056,,5.47369,,,
+B056,,5.47926,,,
+B056,,5.49103,,,
+B056,,5.49603,,,
+B056,,5.50244,,,
+B056,,5.50772,unsure,unsure,
+B056,,5.51539,,,
+B056,,5.52901,,,
+B056,,5.55159,own,own,
+B056,,5.57372,,,
+B056,,5.63472,,,
+B056,,5.64366,,,
+B056,,5.67782,,,
+B056,,5.73032,own,own,
+B056,,5.77747,,,
+B056,,5.78534,,,
+B056,,5.8743,,,
+B056,,5.9644,own,own,
+B056,,6.05109,,,
+B056,,6.05891,,,
+B056,,6.06517,,,
+B056,,6.07496,,,
+B056,,6.08362,,,
+B056,,6.14248,,,
+B056,,6.15007,,,
+B056,,6.1608,,,
+B056,,6.19405,,,
+B056,,6.19985,,,
+B139,,9.17418,own,own,
+B139,,9.1896,,,
+B139,,9.20352,own,own,
+B139,,9.22312,,,
+B139,,9.23345,own,own,
+B139,,9.26503,own,own,
+B139,,9.29973,own,own,
+B139,,9.31751,,,
+B139,,9.33698,own,own,
+B139,,9.37049,,,
+B139,,9.37897,,,
+B139,,9.38655,,,
+B139,,9.41609,own,own,
+B139,,9.42868,,,
+B139,,9.46164,own,own,
+B139,,9.47321,unsure,,
+B139,,9.5072,own,own,
+B139,,9.54248,,,
+B139,,9.55147,own,own,
+B139,,9.56535,,,
+B139,,9.57434,unsure,unsure,
+B139,,9.58857,,,
+B139,,9.59834,own,own,
+B139,,9.62493,,,
+B139,,9.6326,,,
+B139,,9.65024,,,
+B139,,9.65612,unsure,,
+B139,,9.67671,unsure,unsure,
+B139,,9.68708,,,
+B139,,9.6999,,,
+B139,,9.70561,,unsure,
+B139,,9.71076,,,
+B139,,9.72705,,,
+B139,,9.7409,own,own,
+B139,,9.75325,,,
+B139,,9.76489,,,
+B139,,9.77669,,,
+B139,,9.78997,,,
+B139,,9.80336,,,
+B139,,9.81008,,,
+B139,,9.82046,,,
+B139,,9.83361,,,
+B139,,9.8595,,,
+B139,,9.89573,,,
+B139,,9.90338,,,
+B139,,9.93257,,,
+B139,,9.94935,,,
+B139,,9.95908,,,
+B139,,9.99617,,,
+B139,,10.00231,,,
+B214,,9.93903,own,own,
+B214,,9.96155,,,
+B214,,9.96898,,,
+B214,,10.01581,own,own,
+B214,,10.03725,,,
+B214,,10.07461,own,own,
+B214,,10.14325,,,
+B214,,10.15021,own,own,
+B214,,10.15949,,,
+B214,,10.16476,,,
+B214,,10.17761,,,
+B214,,10.19,,,
+B214,,10.19895,,,
+B214,,10.21306,,,
+B214,,10.21876,own,own,
+B214,,10.22556,,,
+B214,,10.25476,,,
+B214,,10.28893,own,own,
+B214,,10.33118,,,
+B214,,10.36594,own,own,
+B214,,10.39814,,,
+B214,,10.40446,,,
+B214,,10.43064,,,
+B214,,10.43805,,,
+B214,,10.45549,own,own,
+B214,,10.46503,,,
+B214,,10.4738,,,
+B214,,10.48196,,,
+B214,,10.4889,unsure,unsure,
+B214,,10.49812,,,
+B214,,10.50503,,,
+B214,,10.51155,,,
+B214,,10.5223,,,
+B214,,10.53477,,,
+B214,,10.60427,,,
+B214,,10.67466,,,
+B214,,10.68321,,,
+B214,,10.69081,,,
+B214,,10.69866,unsure,unsure,
+B214,,10.70811,,,
+B214,,10.71485,,,
+B214,,10.72071,,,
+B214,,10.72895,,,
+B356,,5.87397,own,own,
+B356,,5.89843,own,own,
+B356,,5.92909,own,own,
+B356,,5.95405,,,
+B356,,5.96427,own,own,
+B356,,5.97811,,,
+B356,,5.98445,unsure,unsure,
+B356,,5.99083,unsure,unsure,
+B356,,5.99773,own,own,
+B356,,6.01977,,,
+B356,,6.03406,,,
+B356,,6.04563,,,
+B356,,6.0548,own,own,
+B356,,6.06553,,,
+B356,,6.07081,,,
+B356,,6.08393,,,
+B356,,6.09531,,,
+B356,,6.1021,own,own,
+B356,,6.11624,,,
+B356,,6.12578,,,
+B356,,6.13422,own,own,
+B356,,6.15214,,,
+B356,,6.16928,,,
+B356,,6.21981,,,
+B356,,6.22864,own,own,
+B356,,6.24407,,,
+B356,,6.24989,,,
+B356,,6.27888,,,
+B356,,6.28721,,,
+B356,,6.31429,,,
+B356,,6.32433,,,
+B356,,6.32966,,,
+B356,,6.3404,own,own,
+B356,,6.35503,,,
+B356,,6.36056,,,
+B356,,6.39588,,,
+B356,,6.41439,,,
+B356,,6.44448,,,
+B356,,6.4531,,,
+B356,,6.49743,,,
+B356,,6.50349,unsure,unsure,
+B356,,6.5242,,,
+B356,,6.53313,,,
+B356,,6.55196,,,
+B356,,6.58386,own,own,
+B356,,6.63333,,,
+B356,,6.64899,,,
+B356,,6.6613,,,
+B356,,6.67939,,,
+B356,,6.6931,,,
+B356,,6.7008,,,
+B356,,6.70841,,,
+B356,,6.7434,,,
+B356,,6.75033,,,
+B356,,6.76098,,unsure,
+B356,,6.78432,,,
+B356,,6.79796,,,
+B356,,6.81898,,,
+B356,,6.82608,,,
+B360,,5.75629,own,own,
+B360,,5.77781,own,own,
+B360,,5.78679,,,
+B360,,5.80485,,,
+B360,,5.81314,,,
+B360,,5.82641,,,
+B360,,5.83919,own,own,
+B360,,5.84583,,,
+B360,,5.85593,,,
+B360,,5.86816,,,
+B360,,5.87901,,,
+B360,,5.92145,own,own,
+B360,,5.94494,own,unsure,
+B360,,5.95795,,,
+B360,,5.97017,,,
+B360,,5.99357,own,own,
+B360,,6.01345,,,
+B360,,6.02026,,,
+B360,,6.03115,,,
+B360,,6.03974,,,
+B360,,6.04731,,,
+B360,,6.05683,,,
+B360,,6.06449,,,
+B360,,6.07756,,,
+B360,,6.08868,own,own,
+B360,,6.10756,,,
+B360,,6.11408,unsure,unsure,
+B360,,6.12086,,,
+B360,,6.18045,,,
+B360,,6.21241,own,own,
+B360,,6.24245,,,
+B360,,6.26834,,,
+B360,,6.31781,,,
+B360,,6.33357,,,
+B360,,6.34485,,,
+B360,,6.35337,,,
+B360,,6.36304,,,
+B360,,6.37429,,,
+B360,,6.38604,,,
+B360,,6.392,,,
+B360,,6.40071,,,
+B360,,6.41398,,,
+B360,,6.42707,,,
+B360,,6.44225,,,
+B360,,6.47529,,,
+B360,,6.48761,,,
+C033,,7.93157,own,own,
+C033,,7.94066,,,
+C033,,7.96184,,,
+C033,,7.96957,own,own,
+C033,,7.97654,,,
+C033,,8.00015,,,
+C033,,8.00664,,,
+C033,,8.01286,own,own,
+C033,,8.01872,,,
+C033,,8.02907,,,
+C033,,8.0368,,,
+C033,,8.05087,,,
+C033,,8.05722,own,own,
+C033,,8.06279,,unsure,
+C033,,8.07168,,,
+C033,,8.08861,,,
+C033,,8.0962,,,
+C033,,8.10902,,,
+C033,,8.11469,own,own,
+C033,,8.1228,,,
+C033,,8.1327,,,
+C033,,8.15012,,,
+C033,,8.15957,,,
+C033,,8.16803,,,
+C033,,8.17653,,,
+C033,,8.182,,,
+C033,,8.1892,own,own,
+C033,,8.21513,unsure,unsure,
+C033,,8.23342,unsure,unsure,
+C033,,8.24255,,,
+C033,,8.27533,,,
+C033,,8.3106,,,
+C033,,8.32153,,,
+C033,,8.327,,,
+C033,,8.33486,,,
+C033,,8.34241,own,own,
+C033,,8.35293,,,
+C033,,8.36084,,,
+C033,,8.3668,,,
+C033,,8.37366,,,
+C033,,8.39062,,,
+C033,,8.39715,,,
+C033,,8.40667,,,
+C033,,8.41345,,,
+C033,,8.41989,,,
+C033,,8.42578,,,
+C033,,8.43611,,,
+C033,,8.44118,,,
+C033,,8.44856,,,
+C033,,8.45443,,,
+C033,,8.49993,,,
+C033,,8.58879,,,
+C033,,8.59426,,,
+C033,,8.60467,,,
+C033,,8.61494,,unsure,
+C048,,6.44158,own,own,
+C048,,6.45894,,,
+C048,,6.47369,unsure,unsure,
+C048,,6.49474,,,
+C048,,6.52743,own,own,
+C048,,6.55958,unsure,unsure,
+C048,,6.57518,own,own,
+C048,,6.60738,unsure,unsure,
+C048,,6.63789,own,own,
+C048,,6.67726,own,own,
+C048,,6.70927,unsure,,
+C048,,6.72582,own,,
+C048,,6.73444,,,
+C048,,6.74533,own,own,
+C048,,6.76073,,,
+C048,,6.77736,unsure,,
+C048,,6.78797,own,own,
+C048,,6.81998,,,
+C048,,6.83485,own,,
+C048,,6.87223,own,,
+C048,,6.88024,,,
+C048,,6.92133,,,
+C048,,6.93774,,,
+C048,,6.97967,,,
+C048,,6.99697,,,
+C048,,7.02232,,,
+N033,,6.72016,own,own,
+N033,,6.75188,own,own,
+N033,,6.78242,own,own,
+N033,,6.84432,own,own,
+N033,,6.89992,own,own,
+N033,,6.96992,own,own,
+N033,,7.02645,,,
+N033,,7.0551,own,own,
+N033,,7.07623,,,
+N033,,7.13348,,,
+N033,,7.20584,own,own,
+A050,mean calls,7.66357,own,own,1
+A050,mean calls,7.69212,own,own,1
+A050,mean calls,7.72036,own,own,1
+A050,mean calls,7.74934,own,own,1
+A050,mean calls,7.76132,,,0
+A050,mean calls,7.77903,own,own,1
+A050,mean calls,7.79757,,,0
+A050,mean calls,7.81326,own,own,1
+A050,mean calls,7.85112,,,0
+A050,mean calls,7.86054,own,own,1
+A050,mean calls,7.86745,,,0
+A050,mean calls,7.88305,,,0
+A050,mean calls,7.88999,,,0
+A050,mean calls,7.92969,own,own,1
+A050,mean calls,7.93622,,,0
+A050,mean calls,7.94353,,,0
+A050,mean calls,7.95146,,,0
+A050,mean calls,8.00912,,,0
+A050,mean calls,8.0257,own,own,1
+A050,mean calls,8.05696,,,0
+A050,mean calls,8.06265,,,0
+A050,mean calls,8.104,,,0
+A050,mean calls,8.11395,,,0
+A050,mean calls,8.12878,own,own,1
+A050,mean calls,8.147,,,0
+A050,mean calls,8.15392,,,0
+A050,mean calls,8.16355,,,0
+A050,mean calls,8.20237,,,0
+A050,mean calls,8.26064,own,own,1
+A050,mean calls,8.44126,,,0
+A050,mean calls,8.44931,,,0
+A050,mean calls,8.45606,,,0
+A050,mean calls,8.46433,,,0
+A050,mean calls,8.47552,,,0
+A050,mean calls,8.48312,,,0
+A050,other buzzes,7.60267,own,own,0
+A050,other buzzes,7.64271,own,own,1
+A050,other buzzes,7.68019,own,own,1
+A050,other buzzes,7.72146,own,own,1
+A050,other buzzes,7.76068,own,own,1
+A050,other buzzes,7.80486,own,own,1
+A050,other buzzes,7.8462,own,own,1
+A050,other buzzes,7.85943,,,0
+A050,other buzzes,7.8654,,,0
+A050,other buzzes,7.88305,,,0
+A050,other buzzes,7.89485,own,own,1
+A050,other buzzes,7.93639,,,0
+A050,other buzzes,7.94541,own,own,1
+A050,other buzzes,8.00912,,,0
+A050,other buzzes,8.02044,own,own,1
+A050,other buzzes,8.05696,,,0
+A050,other buzzes,8.06265,,,0
+A050,other buzzes,8.11606,own,own,1
+A050,other buzzes,8.147,,,0
+A050,other buzzes,8.15392,,,0
+A050,other buzzes,8.16355,,,0
+A050,other buzzes,8.20237,,,0
+A050,other buzzes,8.27289,own,own,1
+A050,other buzzes,8.44126,,,0
+A050,other buzzes,8.44931,,,0
+A050,other buzzes,8.45606,,,0
+A050,other buzzes,8.47552,,,0
+A050,other buzzes,8.48312,,,0
+A050,other buzzes,8.49094,own,own,1
+A050,other buzzes,8.59792,,,0
+A050,other buzzes,8.60501,,,0
+A050,other buzzes,8.64167,,,0
+A050,other buzzes,8.6486,,,0
+A076,neighbours calls,7.65287,,unsure,0
+A076,neighbours calls,7.66492,,,0
+A076,neighbours calls,7.6739,,unsure,1
+A076,neighbours calls,7.69327,own,own,1
+A076,neighbours calls,7.71649,own,own,1
+A076,neighbours calls,7.73797,,,0
+A076,neighbours calls,7.74679,own,own,1
+A076,neighbours calls,7.75611,,,0
+A076,neighbours calls,7.76337,unsure,unsure,0
+A076,neighbours calls,7.77189,own,own,0
+A076,neighbours calls,7.77723,,,0
+A076,neighbours calls,7.78586,own,own,1
+A076,neighbours calls,7.79231,,,0
+A076,neighbours calls,7.80007,,,0
+A076,neighbours calls,7.80886,,,0
+A076,neighbours calls,7.83414,,,0
+A076,neighbours calls,7.84197,own,own,1
+A076,neighbours calls,7.84797,,,0
+A076,neighbours calls,7.85579,,,0
+A076,neighbours calls,7.8649,,,0
+A076,neighbours calls,7.87243,,,0
+A076,neighbours calls,7.8828,,,0
+A076,neighbours calls,7.8899,,,0
+A076,neighbours calls,7.92782,own,own,1
+A076,neighbours calls,7.94279,,,0
+A076,neighbours calls,7.94929,,,0
+A076,neighbours calls,7.97503,,,0
+A076,neighbours calls,7.98283,unsure,,0
+A076,neighbours calls,7.99261,,,0
+A076,neighbours calls,7.99761,,,0
+A076,neighbours calls,8.00518,,,0
+A076,neighbours calls,8.01323,,,0
+A076,neighbours calls,8.01891,,,0
+A076,neighbours calls,8.0405,,,0
+A076,neighbours calls,8.05961,,,0
+A076,neighbours calls,8.0816,,,0
+A076,neighbours calls,8.09268,,,0
+A076,neighbours calls,8.10415,,,0
+A076,neighbours calls,8.11256,,,0
+A076,neighbours calls,8.11943,,,0
+A076,neighbours calls,8.12996,,,0
+A076,neighbours calls,8.13829,,,0
+A076,neighbours calls,8.14534,,,0
+A076,neighbours calls,8.1547,,,0
+A076,neighbours calls,8.16206,,,0
+A076,neighbours calls,8.16808,,,0
+A076,neighbours calls,8.18691,,,0
+A076,neighbours calls,8.20384,,,0
+A076,turned buzzes,7.53342,own,own,0
+A076,turned buzzes,7.54157,,,0
+A076,turned buzzes,7.55635,own,own,0
+A076,turned buzzes,7.56771,,,0
+A076,turned buzzes,7.57974,own,own,0
+A076,turned buzzes,7.60234,,,0
+A076,turned buzzes,7.60751,own,own,1
+A076,turned buzzes,7.63239,,,1
+A076,turned buzzes,7.64685,,,0
+A076,turned buzzes,7.65287,,,0
+A076,turned buzzes,7.65843,own,own,1
+A076,turned buzzes,7.67506,,,0
+A076,turned buzzes,7.68833,own,own,1
+A076,turned buzzes,7.7178,own,own,1
+A076,turned buzzes,7.73797,,,0
+A076,turned buzzes,7.75237,own,own,1
+A076,turned buzzes,7.76337,,,0
+A076,turned buzzes,7.77189,own,own,0
+A076,turned buzzes,7.77723,,,0
+A076,turned buzzes,7.78664,unsure,,0
+A076,turned buzzes,7.7926,own,own,1
+A076,turned buzzes,7.80007,,,0
+A076,turned buzzes,7.80943,,,0
+A076,turned buzzes,7.82901,own,own,1
+A076,turned buzzes,7.85579,,,0
+A076,turned buzzes,7.88732,own,own,1
+A076,turned buzzes,7.93,own,own,1
+A076,turned buzzes,7.94279,,,0
+A076,turned buzzes,7.97503,,,0
+A076,turned buzzes,7.98328,unsure,unsure,0
+A076,turned buzzes,7.99261,,,0
+A076,turned buzzes,8.00518,,,0
+A076,turned buzzes,8.01323,,,0
+A076,turned buzzes,8.0816,,,0
+A076,turned buzzes,8.09268,,,0
+A076,turned buzzes,8.11138,own,own,1
+A076,turned buzzes,8.11943,,,0
+A076,turned buzzes,8.14864,,,0
+A076,turned buzzes,8.16206,,,0
+A076,turned buzzes,8.18691,,,0
+A076,turned buzzes,8.21561,,,0
+A076,turned buzzes,8.25215,,,0
+A076,turned buzzes,8.26339,,,0
+A076,turned buzzes,8.36201,,,0
+A083,drift buzzes,5.7818,own,own,1
+A083,drift buzzes,5.78748,unsure,,0
+A083,drift buzzes,5.79311,,,0
+A083,drift buzzes,5.80234,,,0
+A083,drift buzzes,5.81315,own,own,1
+A083,drift buzzes,5.82689,,,0
+A083,drift buzzes,5.83382,,,0
+A083,drift buzzes,5.84494,own,own,1
+A083,drift buzzes,5.87725,own,own,1
+A083,drift buzzes,5.89321,,,0
+A083,drift buzzes,5.90266,,,0
+A083,drift buzzes,5.9087,own,own,1
+A083,drift buzzes,5.9142,,,0
+A083,drift buzzes,5.9277,unsure,,0
+A083,drift buzzes,5.94277,own,own,1
+A083,drift buzzes,5.94922,,,0
+A083,drift buzzes,5.95858,,,0
+A083,drift buzzes,5.97847,own,own,1
+A083,drift buzzes,6.00643,own,own,1
+A083,drift buzzes,6.01226,unsure,,0
+A083,drift buzzes,6.02019,,,0
+A083,drift buzzes,6.02718,,,0
+A083,drift buzzes,6.03754,,,0
+A083,drift buzzes,6.0435,,,0
+A083,drift buzzes,6.049,,,0
+A083,drift buzzes,6.05584,,,0
+A083,drift buzzes,6.06687,,,0
+A083,drift buzzes,6.09289,,,0
+A083,drift buzzes,6.11755,own,own,1
+A083,drift buzzes,6.12294,,,0
+A083,drift buzzes,6.12883,,,0
+A083,drift buzzes,6.13706,,,0
+A083,drift buzzes,6.14784,,,0
+A083,drift buzzes,6.1577,,,0
+A083,drift buzzes,6.16725,own,own,1
+A083,drift buzzes,6.17363,,,0
+A083,drift buzzes,6.18235,,,0
+A083,drift buzzes,6.18804,,,0
+A083,drift buzzes,6.19384,,,0
+A083,drift buzzes,6.204,,,0
+A083,drift buzzes,6.21564,,,0
+A083,drift buzzes,6.22621,,,0
+A083,drift buzzes,6.2454,,,0
+A083,drift buzzes,6.30384,,,0
+A083,drift buzzes,6.33584,,,0
+A083,drift buzzes,6.35008,unsure,,1
+A083,drift buzzes,6.35557,,,0
+A083,drift buzzes,6.36565,,,0
+A083,drift buzzes,6.37152,,,0
+A083,drift buzzes,6.3893,,,0
+A083,drift buzzes,6.40473,,,0
+A083,drift buzzes,6.41157,,,0
+A083,drift buzzes,6.44214,,,0
+A083,other calls,5.85112,own,own,1
+A083,other calls,5.86491,,,0
+A083,other calls,5.87523,own,own,1
+A083,other calls,5.8844,,,0
+A083,other calls,5.89206,,,0
+A083,other calls,5.90332,,,0
+A083,other calls,5.91375,,,0
+A083,other calls,5.92081,unsure,unsure,0
+A083,other calls,5.92903,own,own,1
+A083,other calls,5.95418,,,0
+A083,other calls,5.96105,own,own,1
+A083,other calls,5.99783,own,own,1
+A083,other calls,6.0067,,,0
+A083,other calls,6.01226,unsure,unsure,0
+A083,other calls,6.02019,,,0
+A083,other calls,6.03754,,,0
+A083,other calls,6.04509,own,own,1
+A083,other calls,6.05298,,,0
+A083,other calls,6.06697,,,0
+A083,other calls,6.09289,,,0
+A083,other calls,6.10381,own,own,1
+A083,other calls,6.12294,,,0
+A083,other calls,6.12883,,,0
+A083,other calls,6.13706,,,0
+A083,other calls,6.14226,,,0
+A083,other calls,6.14784,,,0
+A083,other calls,6.16181,,,0
+A083,other calls,6.17363,,,0
+A083,other calls,6.17995,own,own,1
+A083,other calls,6.18804,,,0
+A083,other calls,6.19384,,,0
+A083,other calls,6.204,,,0
+A083,other calls,6.2154,,,0
+A083,other calls,6.22431,,,0
+A083,other calls,6.23901,,,0
+A083,other calls,6.2454,,,0
+A083,other calls,6.25229,,,0
+A083,other calls,6.26965,,,0
+A083,other calls,6.30384,,,0
+A083,other calls,6.31908,,,0
+A083,other calls,6.32686,,,0
+A083,other calls,6.33584,,,0
+A083,other calls,6.35354,,,0
+A083,other calls,6.3625,,,0
+A083,other calls,6.37152,,,0
+A083,other calls,6.3781,,,0
+A083,other calls,6.3893,,,0
+A083,other calls,6.40473,,,0
+A083,other calls,6.41157,,,0
+A083,other calls,6.44214,,,0
+A099,mean buzzes,6.0163,own,own,1
+A099,mean buzzes,6.02445,,,0
+A099,mean buzzes,6.0318,own,own,0
+A099,mean buzzes,6.03794,own,own,1
+A099,mean buzzes,6.04372,,,0
+A099,mean buzzes,6.05991,own,own,1
+A099,mean buzzes,6.06816,,,0
+A099,mean buzzes,6.08225,own,own,1
+A099,mean buzzes,6.09603,,,0
+A099,mean buzzes,6.1054,unsure,,0
+A099,mean buzzes,6.12311,own,own,1
+A099,mean buzzes,6.15921,own,own,1
+A099,mean buzzes,6.16458,,,0
+A099,mean buzzes,6.18814,own,own,1
+A099,mean buzzes,6.20196,,,0
+A099,mean buzzes,6.21258,,,0
+A099,mean buzzes,6.22828,,,0
+A099,mean buzzes,6.23925,,,0
+A099,mean buzzes,6.24531,,unsure,1
+A099,mean buzzes,6.25392,,,0
+A099,mean buzzes,6.26193,unsure,unsure,0
+A099,mean buzzes,6.26994,,,0
+A099,mean buzzes,6.27608,own,own,1
+A099,mean buzzes,6.28644,,,0
+A099,mean buzzes,6.29239,,,0
+A099,mean buzzes,6.33534,own,own,1
+A099,mean buzzes,6.34679,,,0
+A099,mean buzzes,6.36985,,,0
+A099,mean buzzes,6.40454,,,0
+A099,mean buzzes,6.42347,,,0
+A099,mean buzzes,6.445,own,own,1
+A099,mean buzzes,6.45476,,,0
+A099,mean buzzes,6.46926,,,0
+A099,mean buzzes,6.47537,,,0
+A099,mean buzzes,6.48564,,,0
+A099,mean buzzes,6.49125,,,0
+A099,mean buzzes,6.49708,,,0
+A099,mean buzzes,6.50345,,,0
+A099,mean buzzes,6.51147,,,0
+A099,mean buzzes,6.51692,,,0
+A099,mean buzzes,6.52868,,,0
+A099,mean buzzes,6.53822,,,0
+A099,mean buzzes,6.54805,,,0
+A099,mean buzzes,6.55753,,,0
+A099,mean buzzes,6.56416,,,0
+A099,mean buzzes,6.57606,,,0
+A099,mean buzzes,6.6024,,,0
+A099,mean buzzes,6.6101,,,0
+A099,turned calls,6.04705,own,own,1
+A099,turned calls,6.06754,own,own,1
+A099,turned calls,6.08977,own,own,1
+A099,turned calls,6.1054,,,0
+A099,turned calls,6.1133,own,own,1
+A099,turned calls,6.12126,,,0
+A099,turned calls,6.13641,own,own,1
+A099,turned calls,6.15629,,,0
+A099,turned calls,6.16594,own,own,1
+A099,turned calls,6.20373,own,own,1
+A099,turned calls,6.21258,,,0
+A099,turned calls,6.22195,,,0
+A099,turned calls,6.22828,,,0
+A099,turned calls,6.23925,,,0
+A099,turned calls,6.24982,,,0
+A099,turned calls,6.26193,unsure,unsure,0
+A099,turned calls,6.27409,,,0
+A099,turned calls,6.28644,,,0
+A099,turned calls,6.29239,,,0
+A099,turned calls,6.30489,,,0
+A099,turned calls,6.31013,own,own,1
+A099,turned calls,6.33986,,,0
+A099,turned calls,6.34679,,,0
+A099,turned calls,6.36332,,,0
+A099,turned calls,6.36985,,,0
+A099,turned calls,6.40454,,,0
+A099,turned calls,6.42347,,,0
+A099,turned calls,6.43873,,,0
+A099,turned calls,6.44377,,,0
+A099,turned calls,6.45476,,,0
+A099,turned calls,6.46926,,,0
+A099,turned calls,6.47537,,unsure,0
+A099,turned calls,6.48564,,,0
+A099,turned calls,6.49125,,,0
+A099,turned calls,6.49708,,,0
+A099,turned calls,6.50345,,,0
+A099,turned calls,6.51147,,,0
+A099,turned calls,6.51692,,,0
+A099,turned calls,6.52868,,,0
+A099,turned calls,6.53822,,,0
+A099,turned calls,6.54805,,,0
+A099,turned calls,6.55753,,,0
+A099,turned calls,6.56416,,,0
+A099,turned calls,6.57606,,,0
+A099,turned calls,6.58377,,,0
+A118,drift calls,6.9683,own,own,0
+A118,drift calls,6.98348,,,0
+A118,drift calls,6.99023,unsure,,1
+A118,drift calls,6.99679,,,0
+A118,drift calls,7.01041,own,own,1
+A118,drift calls,7.03065,own,own,1
+A118,drift calls,7.05332,own,own,1
+A118,drift calls,7.0748,own,own,1
+A118,drift calls,7.09706,own,own,1
+A118,drift calls,7.12129,own,own,1
+A118,drift calls,7.14605,own,own,1
+A118,drift calls,7.17576,own,own,1
+A118,drift calls,7.21385,own,own,1
+A118,drift calls,7.24691,,,0
+A118,drift calls,7.2525,,,0
+A118,drift calls,7.26728,own,own,1
+A118,drift calls,7.27734,,,0
+A118,drift calls,7.28311,,,0
+A118,drift calls,7.30247,,,0
+A118,drift calls,7.30929,,,0
+A118,drift calls,7.34882,,,0
+A118,drift calls,7.36225,own,own,1
+A118,drift calls,7.37152,,,0
+A118,drift calls,7.37704,,,0
+A118,drift calls,7.38866,,,0
+A118,drift calls,7.39483,,,0
+A118,drift calls,7.40156,,unsure,0
+A118,drift calls,7.40721,,,0
+A118,drift calls,7.41685,,,0
+A118,drift calls,7.4275,,,0
+A118,drift calls,7.54044,,,0
+A118,drift calls,7.55003,,,0
+A118,drift calls,7.56171,,,0
+A118,neighbours buzzes,7.14228,own,own,1
+A118,neighbours buzzes,7.177,own,own,1
+A118,neighbours buzzes,7.21,,,0
+A118,neighbours buzzes,7.21514,own,own,1
+A118,neighbours buzzes,7.25814,own,own,1
+A118,neighbours buzzes,7.26962,,,0
+A118,neighbours buzzes,7.27755,,,0
+A118,neighbours buzzes,7.28674,,,0
+A118,neighbours buzzes,7.30376,,,1
+A118,neighbours buzzes,7.30929,,,0
+A118,neighbours buzzes,7.34882,,,0
+A118,neighbours buzzes,7.35947,,,0
+A118,neighbours buzzes,7.37415,,,0
+A118,neighbours buzzes,7.37927,own,own,1
+A118,neighbours buzzes,7.38876,,unsure,0
+A118,neighbours buzzes,7.39477,,,0
+A118,neighbours buzzes,7.40145,,,0
+A118,neighbours buzzes,7.40721,,,0
+A118,neighbours buzzes,7.41699,,,0
+A118,neighbours buzzes,7.42751,,,0
+A118,neighbours buzzes,7.47983,own,own,1
+A118,neighbours buzzes,7.54032,,,0
+A118,neighbours buzzes,7.54629,,,0
+A118,neighbours buzzes,7.55306,,,0
+A118,neighbours buzzes,7.56172,,,0
+A118,neighbours buzzes,7.66733,own,own,1
+A118,neighbours buzzes,7.81424,,,0
+A118,neighbours buzzes,7.8222,,,0
+A118,neighbours buzzes,7.83557,,,0
+A118,neighbours buzzes,7.8478,,,0
+A118,neighbours buzzes,7.88594,,,0
+A118,neighbours buzzes,7.89135,,,0
+A118,neighbours buzzes,7.90092,,,0
+A118,neighbours buzzes,7.93026,,,0
+A118,neighbours buzzes,7.93777,unsure,unsure,0
+A118,neighbours buzzes,7.9455,,,0
+B002,mean calls,5.82542,own,own,1
+B002,mean calls,5.84877,own,own,1
+B002,mean calls,5.86197,,,0
+B002,mean calls,5.872,,,1
+B002,mean calls,5.87916,,,0
+B002,mean calls,5.88906,own,unsure,0
+B002,mean calls,5.90079,,,0
+B002,mean calls,5.90644,,,0
+B002,mean calls,5.91382,,,0
+B002,mean calls,5.92319,own,own,1
+B002,mean calls,5.93349,,,0
+B002,mean calls,5.93951,,,0
+B002,mean calls,5.94763,,,0
+B002,mean calls,5.95383,own,own,1
+B002,mean calls,5.97037,,,0
+B002,mean calls,5.97642,,,0
+B002,mean calls,5.98926,own,own,1
+B002,mean calls,5.99664,,,0
+B002,mean calls,6.00455,,,0
+B002,mean calls,6.01053,,,0
+B002,mean calls,6.01618,,,0
+B002,mean calls,6.02761,unsure,,0
+B002,mean calls,6.03411,own,own,1
+B002,mean calls,6.04356,own,own,0
+B002,mean calls,6.06643,unsure,unsure,0
+B002,mean calls,6.07215,,,0
+B002,mean calls,6.08467,,,0
+B002,mean calls,6.09061,own,own,1
+B002,mean calls,6.11793,,,0
+B002,mean calls,6.12544,,,0
+B002,mean calls,6.1326,,,0
+B002,mean calls,6.14523,unsure,,0
+B002,mean calls,6.16312,own,own,1
+B002,mean calls,6.18218,unsure,,0
+B002,mean calls,6.20117,,,0
+B002,mean calls,6.20759,unsure,,0
+B002,mean calls,6.2191,,,0
+B002,mean calls,6.24467,,,0
+B002,mean calls,6.27948,,,0
+B002,mean calls,6.30222,,,0
+B002,mean calls,6.31876,,,0
+B002,mean calls,6.33923,,,0
+B002,mean calls,6.34807,unsure,,0
+B002,mean calls,6.37183,,unsure,0
+B002,mean calls,6.3827,,,0
+B002,mean calls,6.4309,,,0
+B002,other buzzes,5.88443,own,own,1
+B002,other buzzes,5.89307,,,0
+B002,other buzzes,5.90079,,,0
+B002,other buzzes,5.90644,,,0
+B002,other buzzes,5.9167,own,own,1
+B002,other buzzes,5.94556,own,own,1
+B002,other buzzes,5.95623,,,0
+B002,other buzzes,5.97642,,,0
+B002,other buzzes,5.99449,,,0
+B002,other buzzes,6.01053,,,0
+B002,other buzzes,6.01735,own,own,1
+B002,other buzzes,6.02761,,,0
+B002,other buzzes,6.03754,,,0
+B002,other buzzes,6.04356,own,own,0
+B002,other buzzes,6.06255,,,0
+B002,other buzzes,6.0711,own,own,1
+B002,other buzzes,6.13509,own,own,1
+B002,other buzzes,6.20117,,,0
+B002,other buzzes,6.2191,,,0
+B002,other buzzes,6.24466,,,0
+B002,other buzzes,6.2731,,,0
+B002,other buzzes,6.27948,,,0
+B002,other buzzes,6.29789,own,own,1
+B002,other buzzes,6.37183,,,0
+B002,other buzzes,6.4313,,,0
+B002,other buzzes,6.44244,own,unsure,1
+B002,other buzzes,6.44858,,,0
+B002,other buzzes,6.46604,own,own,0
+B002,other buzzes,6.48019,,,0
+B002,other buzzes,6.51788,,,0
+B002,other buzzes,6.54191,,,0
+B002,other buzzes,6.5514,,,0
+B002,other buzzes,6.55789,,,0
+B002,other buzzes,6.56456,,,0
+B002,other buzzes,6.57479,,,0
+B002,other buzzes,6.58806,,,0
+B002,other buzzes,6.59736,,,0
+B002,other buzzes,6.60668,,,0
+B002,other buzzes,6.643,,,0
+B002,other buzzes,6.65406,own,unsure,1
+B002,other buzzes,6.6642,,,0
+B002,other buzzes,6.6947,,,0
+B002,other buzzes,6.72523,,,0
+B002,other buzzes,6.85794,,,0
+B002,other buzzes,6.86723,,,0
+B002,other buzzes,6.90313,,,0
+B002,other buzzes,6.90885,,,0
+B002,other buzzes,6.91823,,,0
+B002,other buzzes,6.92387,,,0
+B056,neighbours calls,5.25555,,,0
+B056,neighbours calls,5.26449,,,0
+B056,neighbours calls,5.2788,own,own,1
+B056,neighbours calls,5.30126,own,own,1
+B056,neighbours calls,5.30895,,,0
+B056,neighbours calls,5.3248,own,own,1
+B056,neighbours calls,5.3514,own,own,1
+B056,neighbours calls,5.38142,,,0
+B056,neighbours calls,5.38703,,,0
+B056,neighbours calls,5.43295,own,own,1
+B056,neighbours calls,5.45038,,,0
+B056,neighbours calls,5.45611,,,0
+B056,neighbours calls,5.4683,,,0
+B056,neighbours calls,5.47369,,,0
+B056,neighbours calls,5.47926,,,0
+B056,neighbours calls,5.49103,,,0
+B056,neighbours calls,5.49603,,,0
+B056,neighbours calls,5.50244,unsure,unsure,0
+B056,neighbours calls,5.50772,unsure,unsure,0
+B056,neighbours calls,5.51748,own,own,1
+B056,neighbours calls,5.52901,,,0
+B056,neighbours calls,5.54128,,,0
+B056,neighbours calls,5.56119,,,0
+B056,neighbours calls,5.57372,,,0
+B056,neighbours calls,5.63472,,,0
+B056,neighbours calls,5.64366,,,0
+B056,neighbours calls,5.65878,,,0
+B056,neighbours calls,5.66636,,,0
+B056,neighbours calls,5.67782,,,0
+B056,neighbours calls,5.74651,,,0
+B056,neighbours calls,5.75834,,,0
+B056,neighbours calls,5.77747,,,0
+B056,neighbours calls,5.78534,,,0
+B056,turned buzzes,5.17409,own,own,1
+B056,turned buzzes,5.18234,,,0
+B056,turned buzzes,5.19865,own,own,1
+B056,turned buzzes,5.22368,own,own,1
+B056,turned buzzes,5.22899,,,0
+B056,turned buzzes,5.25197,own,own,1
+B056,turned buzzes,5.27734,own,own,1
+B056,turned buzzes,5.30261,,,0
+B056,turned buzzes,5.30931,,,0
+B056,turned buzzes,5.32667,own,own,1
+B056,turned buzzes,5.3375,,,0
+B056,turned buzzes,5.3554,own,own,1
+B056,turned buzzes,5.38142,,,0
+B056,turned buzzes,5.38703,,,0
+B056,turned buzzes,5.40636,own,own,1
+B056,turned buzzes,5.4683,,,0
+B056,turned buzzes,5.47926,,,0
+B056,turned buzzes,5.49465,,,1
+B056,turned buzzes,5.50244,,unsure,0
+B056,turned buzzes,5.50772,unsure,unsure,0
+B056,turned buzzes,5.51539,,,0
+B056,turned buzzes,5.52901,,,0
+B056,turned buzzes,5.57781,own,own,1
+B056,turned buzzes,5.63472,,,0
+B056,turned buzzes,5.67782,,,0
+B056,turned buzzes,5.69214,own,own,1
+B056,turned buzzes,5.77747,,,0
+B056,turned buzzes,5.78534,,,0
+B056,turned buzzes,5.8743,,,0
+B056,turned buzzes,5.92106,own,own,1
+B056,turned buzzes,6.05109,,unsure,0
+B056,turned buzzes,6.05778,,,0
+B056,turned buzzes,6.06517,,,0
+B056,turned buzzes,6.07496,,,0
+B056,turned buzzes,6.14248,,,0
+B056,turned buzzes,6.1608,,,0
+B056,turned buzzes,6.19711,,,0
+B139,drift buzzes,9.3964,own,own,1
+B139,drift buzzes,9.46567,,,0
+B139,drift buzzes,9.47402,own,own,1
+B139,drift buzzes,9.50609,,,0
+B139,drift buzzes,9.51359,,,0
+B139,drift buzzes,9.53594,own,own,1
+B139,drift buzzes,9.54264,,,0
+B139,drift buzzes,9.55484,,,0
+B139,drift buzzes,9.56536,,,0
+B139,drift buzzes,9.57435,unsure,unsure,0
+B139,drift buzzes,9.58858,,,0
+B139,drift buzzes,9.60181,unsure,unsure,0
+B139,drift buzzes,9.62493,,,0
+B139,drift buzzes,9.65149,own,own,1
+B139,drift buzzes,9.67671,unsure,unsure,0
+B139,drift buzzes,9.68708,,,0
+B139,drift buzzes,9.6999,,,0
+B139,drift buzzes,9.71069,,,0
+B139,drift buzzes,9.75326,,,0
+B139,drift buzzes,9.76489,,,0
+B139,drift buzzes,9.77292,,,0
+B139,drift buzzes,9.77934,,,0
+B139,drift buzzes,9.79059,own,own,1
+B139,drift buzzes,9.80338,,,0
+B139,drift buzzes,9.8128,,,0
+B139,drift buzzes,9.82047,,,0
+B139,drift buzzes,9.89573,,,0
+B139,drift buzzes,9.98938,own,own,1
+B139,drift buzzes,10.00231,,,0
+B139,drift buzzes,10.11852,,,0
+B139,drift buzzes,10.21435,,,0
+B139,drift buzzes,10.22133,,,0
+B139,drift buzzes,10.25566,own,own,1
+B139,drift buzzes,10.26715,,,0
+B139,drift buzzes,10.27529,,,0
+B139,drift buzzes,10.28797,own,own,0
+B139,drift buzzes,10.3,,,0
+B139,drift buzzes,10.31111,,,0
+B139,drift buzzes,10.34947,unsure,unsure,0
+B139,drift buzzes,10.38475,,,0
+B139,drift buzzes,10.48808,,,0
+B139,drift buzzes,10.49478,,,0
+B139,drift buzzes,10.50566,,,0
+B139,drift buzzes,10.51502,,,0
+B139,drift buzzes,10.5601,,,0
+B139,drift buzzes,10.56653,,,0
+B139,other calls,9.08622,own,own,0
+B139,other calls,9.09219,,,0
+B139,other calls,9.11483,own,own,0
+B139,other calls,9.12301,,,0
+B139,other calls,9.14503,own,own,0
+B139,other calls,9.15434,,,0
+B139,other calls,9.16056,,,0
+B139,other calls,9.16833,own,unsure,1
+B139,other calls,9.19199,own,own,1
+B139,other calls,9.20689,,,0
+B139,other calls,9.21571,own,own,1
+B139,other calls,9.22314,,unsure,0
+B139,other calls,9.23893,own,own,1
+B139,other calls,9.26825,unsure,,0
+B139,other calls,9.28696,own,own,1
+B139,other calls,9.31168,own,own,1
+B139,other calls,9.31765,,,0
+B139,other calls,9.34059,own,own,1
+B139,other calls,9.37049,,own,0
+B139,other calls,9.3788,,,0
+B139,other calls,9.38647,,,0
+B139,other calls,9.41286,own,own,1
+B139,other calls,9.41883,,,0
+B139,other calls,9.42869,unsure,,0
+B139,other calls,9.47289,own,own,1
+B139,other calls,9.48415,,unsure,0
+B139,other calls,9.49015,,,0
+B139,other calls,9.51304,,,0
+B139,other calls,9.54251,,,0
+B139,other calls,9.55278,,,0
+B139,other calls,9.56536,,,0
+B139,other calls,9.57133,unsure,,0
+B139,other calls,9.57691,,,0
+B139,other calls,9.58858,,,0
+B139,other calls,9.608,own,own,1
+B139,other calls,9.62494,,,0
+B139,other calls,9.63584,,,0
+B139,other calls,9.65025,,,0
+B139,other calls,9.65614,,,0
+B139,other calls,9.67671,unsure,unsure,0
+B139,other calls,9.68708,,,0
+B139,other calls,9.6999,,,0
+B139,other calls,9.71077,,,0
+B139,other calls,9.75326,,,0
+B139,other calls,9.76489,,,0
+B139,other calls,9.77072,,,0
+B139,other calls,9.7774,,,0
+B139,other calls,9.79039,,,0
+B139,other calls,9.80338,,,0
+B139,other calls,9.81008,,,0
+B139,other calls,9.82047,,,0
+B139,other calls,9.83413,,,0
+B214,mean buzzes,9.92737,own,own,1
+B214,mean buzzes,9.96155,,,0
+B214,mean buzzes,9.96898,,,0
+B214,mean buzzes,10.02254,own,own,1
+B214,mean buzzes,10.11186,own,own,1
+B214,mean buzzes,10.14325,,,0
+B214,mean buzzes,10.15421,own,own,1
+B214,mean buzzes,10.15949,,,0
+B214,mean buzzes,10.16476,,,0
+B214,mean buzzes,10.17761,,,0
+B214,mean buzzes,10.19,,,0
+B214,mean buzzes,10.19895,,,0
+B214,mean buzzes,10.21306,,,0
+B214,mean buzzes,10.22929,,,0
+B214,mean buzzes,10.25476,,,0
+B214,mean buzzes,10.37007,own,own,1
+B214,mean buzzes,10.39814,,,0
+B214,mean buzzes,10.43064,,,0
+B214,mean buzzes,10.43805,,,0
+B214,mean buzzes,10.45079,,,0
+B214,mean buzzes,10.46168,,,0
+B214,mean buzzes,10.46901,,,0
+B214,mean buzzes,10.47434,unsure,,0
+B214,mean buzzes,10.48196,,,0
+B214,mean buzzes,10.4889,unsure,unsure,0
+B214,mean buzzes,10.50503,,,0
+B214,mean buzzes,10.51155,,,0
+B214,mean buzzes,10.53477,,,0
+B214,mean buzzes,10.60427,,,0
+B214,mean buzzes,10.61979,own,own,1
+B214,mean buzzes,10.68321,,,0
+B214,mean buzzes,10.69081,,,0
+B214,mean buzzes,10.69866,unsure,unsure,0
+B214,mean buzzes,10.70811,,,0
+B214,mean buzzes,10.71485,,,0
+B214,mean buzzes,10.72895,,,0
+B214,mean buzzes,10.7406,,,0
+B214,mean buzzes,10.76385,,,0
+B214,mean buzzes,10.77168,,,0
+B214,mean buzzes,10.80047,,,0
+B214,mean buzzes,10.80578,,,0
+B214,mean buzzes,10.81561,,,0
+B214,mean buzzes,10.8228,,,0
+B214,mean buzzes,10.89714,,,0
+B214,turned calls,9.74386,own,own,1
+B214,turned calls,9.7494,,,0
+B214,turned calls,9.7677,own,own,1
+B214,turned calls,9.78654,own,own,1
+B214,turned calls,9.81211,own,own,1
+B214,turned calls,9.81773,,,0
+B214,turned calls,9.83096,,,0
+B214,turned calls,9.8378,,,0
+B214,turned calls,9.843,,,0
+B214,turned calls,9.84932,,,0
+B214,turned calls,9.85605,own,own,1
+B214,turned calls,9.86155,,,0
+B214,turned calls,9.86689,,,0
+B214,turned calls,9.87274,,,0
+B214,turned calls,9.87926,own,own,1
+B214,turned calls,9.90582,own,own,1
+B214,turned calls,9.93657,own,own,1
+B214,turned calls,9.96155,,,0
+B214,turned calls,9.96898,,,0
+B214,turned calls,9.97427,,,0
+B214,turned calls,9.9839,own,own,1
+B214,turned calls,10.01115,,,0
+B214,turned calls,10.01745,,,0
+B214,turned calls,10.02272,,,0
+B214,turned calls,10.04496,own,own,1
+B214,turned calls,10.12914,own,own,1
+B214,turned calls,10.14325,,,0
+B214,turned calls,10.15949,,,0
+B214,turned calls,10.16476,,,0
+B214,turned calls,10.17761,,,0
+B214,turned calls,10.19005,,,0
+B214,turned calls,10.19895,,,0
+B214,turned calls,10.207,,,0
+B214,turned calls,10.21306,,,0
+B214,turned calls,10.22929,,,0
+B214,turned calls,10.25476,,,0
+B214,turned calls,10.33118,,,0
+B214,turned calls,10.3975,,,0
+B214,turned calls,10.40446,,,0
+B356,drift calls,5.82356,,,0
+B356,drift calls,5.83278,,,0
+B356,drift calls,5.84866,own,own,1
+B356,drift calls,5.85596,,,0
+B356,drift calls,5.86301,own,own,1
+B356,drift calls,5.86886,,,0
+B356,drift calls,5.87935,own,own,1
+B356,drift calls,5.89547,own,own,1
+B356,drift calls,5.91192,own,own,1
+B356,drift calls,5.92881,own,own,1
+B356,drift calls,5.93617,unsure,unsure,0
+B356,drift calls,5.94838,own,own,1
+B356,drift calls,5.95405,,,0
+B356,drift calls,5.97547,own,own,1
+B356,drift calls,5.98489,unsure,unsure,0
+B356,drift calls,5.99084,unsure,unsure,0
+B356,drift calls,6.00179,,,0
+B356,drift calls,6.00838,,,0
+B356,drift calls,6.01508,own,own,1
+B356,drift calls,6.03361,,,0
+B356,drift calls,6.04044,,,0
+B356,drift calls,6.04563,,,0
+B356,drift calls,6.05135,,,0
+B356,drift calls,6.06327,,,0
+B356,drift calls,6.06945,own,own,1
+B356,drift calls,6.08428,,,0
+B356,drift calls,6.0954,,,0
+B356,drift calls,6.10068,,,0
+B356,drift calls,6.1112,,,0
+B356,drift calls,6.11625,,,0
+B356,drift calls,6.12836,own,own,1
+B356,drift calls,6.15224,,,0
+B356,drift calls,6.15759,,,0
+B356,drift calls,6.16945,,,0
+B356,drift calls,6.17967,,,0
+B356,drift calls,6.18865,,,0
+B356,drift calls,6.20345,own,own,1
+B356,drift calls,6.21996,,,0
+B356,drift calls,6.23742,,,0
+B356,drift calls,6.24473,,,0
+B356,drift calls,6.2499,,,0
+B356,drift calls,6.27335,,,0
+B356,drift calls,6.27903,,,0
+B356,drift calls,6.28763,,,0
+B356,drift calls,6.3145,,,0
+B356,drift calls,6.32434,,,0
+B356,drift calls,6.32967,,,0
+B356,drift calls,6.34015,,,0
+B356,drift calls,6.36031,,,0
+B356,drift calls,6.39597,,,0
+B356,neighbours buzzes,5.80211,own,own,0
+B356,neighbours buzzes,5.82356,,,0
+B356,neighbours buzzes,5.83278,,,0
+B356,neighbours buzzes,5.85597,,,1
+B356,neighbours buzzes,5.86366,,,0
+B356,neighbours buzzes,5.86886,,,0
+B356,neighbours buzzes,5.88369,own,own,1
+B356,neighbours buzzes,5.89073,,,0
+B356,neighbours buzzes,5.90034,,,0
+B356,neighbours buzzes,5.91054,own,own,1
+B356,neighbours buzzes,5.93929,own,own,1
+B356,neighbours buzzes,5.95405,,,0
+B356,neighbours buzzes,5.96719,own,own,1
+B356,neighbours buzzes,5.978,,,0
+B356,neighbours buzzes,5.98489,unsure,unsure,0
+B356,neighbours buzzes,5.99084,unsure,unsure,0
+B356,neighbours buzzes,5.997,own,own,1
+B356,neighbours buzzes,6.00249,,,0
+B356,neighbours buzzes,6.01987,,,0
+B356,neighbours buzzes,6.02729,own,own,1
+B356,neighbours buzzes,6.03361,,,0
+B356,neighbours buzzes,6.04563,,,0
+B356,neighbours buzzes,6.06429,own,own,1
+B356,neighbours buzzes,6.07101,,,0
+B356,neighbours buzzes,6.08428,,,0
+B356,neighbours buzzes,6.09543,,,1
+B356,neighbours buzzes,6.10068,,,0
+B356,neighbours buzzes,6.1112,,,0
+B356,neighbours buzzes,6.12578,,,0
+B356,neighbours buzzes,6.13737,,,0
+B356,neighbours buzzes,6.15224,,,0
+B356,neighbours buzzes,6.16945,,,0
+B356,neighbours buzzes,6.17967,,,0
+B356,neighbours buzzes,6.1934,own,own,1
+B356,neighbours buzzes,6.19922,,,0
+B356,neighbours buzzes,6.20615,,,0
+B356,neighbours buzzes,6.21996,,unsure,0
+B356,neighbours buzzes,6.23395,,,0
+B356,neighbours buzzes,6.2499,,,0
+B356,neighbours buzzes,6.25699,own,own,1
+B356,neighbours buzzes,6.27903,,,0
+B356,neighbours buzzes,6.28698,,,0
+B356,neighbours buzzes,6.3145,,,0
+B356,neighbours buzzes,6.32927,,,0
+B356,neighbours buzzes,6.34189,unsure,unsure,0
+B356,neighbours buzzes,6.36034,,,0
+B356,neighbours buzzes,6.3908,own,own,1
+B356,neighbours buzzes,6.39597,,,0
+B356,neighbours buzzes,6.41439,,,0
+B356,neighbours buzzes,6.4284,,,0
+B356,neighbours buzzes,6.44464,,,0
+B356,neighbours buzzes,6.45322,,,0
+B356,neighbours buzzes,6.48444,,,0
+B356,neighbours buzzes,6.49776,,,0
+B356,neighbours buzzes,6.52722,,,0
+B356,neighbours buzzes,6.55196,,,0
+B356,neighbours buzzes,6.58719,,,0
+B356,neighbours buzzes,6.64899,,,0
+B356,neighbours buzzes,6.66102,,,0
+B360,mean calls,5.48228,own,own,0
+B360,mean calls,5.50009,,,0
+B360,mean calls,5.50659,,unsure,0
+B360,mean calls,5.5167,own,own,0
+B360,mean calls,5.54105,own,own,1
+B360,mean calls,5.54835,,,0
+B360,mean calls,5.5602,,,0
+B360,mean calls,5.56549,own,own,1
+B360,mean calls,5.58984,own,own,1
+B360,mean calls,5.61382,own,own,1
+B360,mean calls,5.62826,,,0
+B360,mean calls,5.63779,own,own,1
+B360,mean calls,5.66263,own,own,1
+B360,mean calls,5.67902,,,0
+B360,mean calls,5.69157,own,own,1
+B360,mean calls,5.71259,,,0
+B360,mean calls,5.72504,own,own,1
+B360,mean calls,5.73348,,,0
+B360,mean calls,5.7401,,,0
+B360,mean calls,5.76584,own,own,1
+B360,mean calls,5.78747,,,0
+B360,mean calls,5.80484,,,0
+B360,mean calls,5.81301,,,0
+B360,mean calls,5.82141,own,own,1
+B360,mean calls,5.83017,,,0
+B360,mean calls,5.83667,,,0
+B360,mean calls,5.84699,,,0
+B360,mean calls,5.85592,,,0
+B360,mean calls,5.86815,,unsure,0
+B360,mean calls,5.88467,,,0
+B360,mean calls,5.91497,own,own,1
+B360,mean calls,5.94493,own,own,0
+B360,mean calls,5.95273,,,0
+B360,mean calls,5.95795,,,0
+B360,mean calls,5.97016,,,0
+B360,mean calls,5.99378,,,0
+B360,mean calls,6.0136,,,0
+B360,mean calls,6.02025,,,0
+B360,mean calls,6.03114,,,0
+B360,mean calls,6.03973,,,0
+B360,mean calls,6.0473,,,0
+B360,mean calls,6.05682,,,0
+B360,mean calls,6.06449,,,0
+B360,mean calls,6.07755,,,0
+B360,mean calls,6.08938,,,0
+B360,mean calls,6.10756,,,0
+B360,mean calls,6.11408,unsure,unsure,0
+B360,mean calls,6.12085,,,0
+B360,mean calls,6.18045,,,0
+B360,other buzzes,5.42784,own,own,0
+B360,other buzzes,5.4585,own,own,0
+B360,other buzzes,5.48228,own,own,0
+B360,other buzzes,5.50009,,,0
+B360,other buzzes,5.50858,unsure,unsure,0
+B360,other buzzes,5.5167,own,own,0
+B360,other buzzes,5.5602,,,0
+B360,other buzzes,5.56718,own,own,1
+B360,other buzzes,5.6011,own,own,1
+B360,other buzzes,5.63572,own,own,1
+B360,other buzzes,5.68773,own,own,1
+B360,other buzzes,5.73697,own,own,1
+B360,other buzzes,5.79133,,,1
+B360,other buzzes,5.805,,,0
+B360,other buzzes,5.81665,,,0
+B360,other buzzes,5.82641,,,0
+B360,other buzzes,5.83529,unsure,,1
+B360,other buzzes,5.84506,,,0
+B360,other buzzes,5.86816,,,0
+B360,other buzzes,5.91767,own,own,1
+B360,other buzzes,5.94435,unsure,own,1
+B360,other buzzes,6.00095,,,0
+B360,other buzzes,6.01357,,,0
+B360,other buzzes,6.02024,,,0
+B360,other buzzes,6.04731,,,0
+B360,other buzzes,6.05682,,,0
+B360,other buzzes,6.06449,,,0
+B360,other buzzes,6.10756,,,0
+B360,other buzzes,6.11408,,unsure,0
+B360,other buzzes,6.16032,own,own,1
+B360,other buzzes,6.28206,own,own,1
+B360,other buzzes,6.30339,,,0
+B360,other buzzes,6.33356,,,0
+B360,other buzzes,6.34484,,,0
+B360,other buzzes,6.35354,,,0
+B360,other buzzes,6.3609,,,0
+B360,other buzzes,6.36608,,,0
+B360,other buzzes,6.37428,,,0
+B360,other buzzes,6.38676,,,0
+B360,other buzzes,6.39207,,,0
+B360,other buzzes,6.40072,,,0
+B360,other buzzes,6.41635,,,0
+B360,other buzzes,6.42706,,,0
+B360,other buzzes,6.51603,own,own,1
+B360,other buzzes,6.561,,,0
+B360,other buzzes,6.56989,,,0
+B360,other buzzes,6.59389,own,own,0
+B360,other buzzes,6.60226,,,0
+B360,other buzzes,6.60891,,,0
+B360,other buzzes,6.63876,,unsure,0
+B360,other buzzes,6.77392,,,0
+C033,neighbours calls,7.729,own,own,0
+C033,neighbours calls,7.73864,,unsure,0
+C033,neighbours calls,7.74417,,,0
+C033,neighbours calls,7.75276,own,own,0
+C033,neighbours calls,7.76191,,,0
+C033,neighbours calls,7.7679,,,0
+C033,neighbours calls,7.77543,unsure,unsure,1
+C033,neighbours calls,7.78226,,,0
+C033,neighbours calls,7.79631,own,own,1
+C033,neighbours calls,7.81773,own,own,1
+C033,neighbours calls,7.84448,,unsure,0
+C033,neighbours calls,7.8629,own,own,1
+C033,neighbours calls,7.86838,,,0
+C033,neighbours calls,7.87984,unsure,unsure,0
+C033,neighbours calls,7.8867,own,own,1
+C033,neighbours calls,7.89853,,,0
+C033,neighbours calls,7.91053,own,own,1
+C033,neighbours calls,7.93824,own,own,1
+C033,neighbours calls,7.96184,,,0
+C033,neighbours calls,7.97057,own,own,1
+C033,neighbours calls,8.00015,,,0
+C033,neighbours calls,8.00664,,,0
+C033,neighbours calls,8.01424,own,own,1
+C033,neighbours calls,8.0368,,,0
+C033,neighbours calls,8.05087,,,0
+C033,neighbours calls,8.05653,,,0
+C033,neighbours calls,8.06604,unsure,unsure,0
+C033,neighbours calls,8.07332,own,own,1
+C033,neighbours calls,8.08861,,,0
+C033,neighbours calls,8.0962,,,0
+C033,neighbours calls,8.11298,,,0
+C033,neighbours calls,8.12054,,unsure,0
+C033,neighbours calls,8.1327,,,0
+C033,neighbours calls,8.15252,own,own,1
+C033,neighbours calls,8.15957,,,0
+C033,neighbours calls,8.17094,,,0
+C033,neighbours calls,8.18698,,,0
+C033,neighbours calls,8.21513,unsure,unsure,0
+C033,neighbours calls,8.24255,,,0
+C033,neighbours calls,8.25648,,,0
+C033,neighbours calls,8.3106,,,0
+C033,neighbours calls,8.32153,,,0
+C033,neighbours calls,8.327,,,0
+C033,neighbours calls,8.3343,,,0
+C033,neighbours calls,8.33978,,,0
+C033,neighbours calls,8.36084,,,0
+C033,neighbours calls,8.3668,,,0
+C033,neighbours calls,8.39715,,,0
+C033,neighbours calls,8.40667,,,0
+C033,neighbours calls,8.41345,,,0
+C033,neighbours calls,8.41989,,,0
+C033,neighbours calls,8.42578,,,0
+C033,turned buzzes,7.82597,own,own,1
+C033,turned buzzes,7.8429,,,0
+C033,turned buzzes,7.85927,own,own,1
+C033,turned buzzes,7.89674,own,own,1
+C033,turned buzzes,7.93436,,,0
+C033,turned buzzes,7.94644,own,own,1
+C033,turned buzzes,7.96183,,,0
+C033,turned buzzes,7.97083,,,0
+C033,turned buzzes,7.99105,own,own,1
+C033,turned buzzes,8.00017,,,0
+C033,turned buzzes,8.01069,,,0
+C033,turned buzzes,8.02317,own,own,1
+C033,turned buzzes,8.0335,unsure,unsure,0
+C033,turned buzzes,8.05087,,,0
+C033,turned buzzes,8.05671,own,own,1
+C033,turned buzzes,8.06604,unsure,,0
+C033,turned buzzes,8.0916,unsure,,1
+C033,turned buzzes,8.13129,,,0
+C033,turned buzzes,8.15011,,,0
+C033,turned buzzes,8.15958,,,0
+C033,turned buzzes,8.16873,,,0
+C033,turned buzzes,8.18697,,,0
+C033,turned buzzes,8.21979,,,0
+C033,turned buzzes,8.23428,own,own,1
+C033,turned buzzes,8.24278,,,0
+C033,turned buzzes,8.27769,own,own,1
+C033,turned buzzes,8.31062,,,0
+C033,turned buzzes,8.32153,,,0
+C033,turned buzzes,8.327,,,0
+C033,turned buzzes,8.3343,,,0
+C033,turned buzzes,8.33978,,,0
+C033,turned buzzes,8.36096,,,0
+C033,turned buzzes,8.36677,,,0
+C033,turned buzzes,8.39714,,,0
+C033,turned buzzes,8.40667,,,0
+C033,turned buzzes,8.41987,,,0
+C033,turned buzzes,8.42581,,,0
+C033,turned buzzes,8.43201,,,0
+C033,turned buzzes,8.44118,,,0
+C033,turned buzzes,8.48183,,,0
+C033,turned buzzes,8.53222,own,own,1
+C033,turned buzzes,8.58879,,,0
+C033,turned buzzes,8.59426,,,0
+C033,turned buzzes,8.61495,,,0
+C033,turned buzzes,8.62705,,,0
+C033,turned buzzes,8.67766,,,0
+C033,turned buzzes,8.68936,unsure,unsure,0
+C033,turned buzzes,8.7137,,,0
+C033,turned buzzes,8.72001,,,0
+C033,turned buzzes,8.73044,,,0
+C033,turned buzzes,8.7593,,,0
+C033,turned buzzes,8.8084,,,0
+C048,drift buzzes,6.38985,own,own,1
+C048,drift buzzes,6.40993,unsure,,0
+C048,drift buzzes,6.42274,,,0
+C048,drift buzzes,6.43418,own,own,1
+C048,drift buzzes,6.44362,,,0
+C048,drift buzzes,6.45894,,,0
+C048,drift buzzes,6.47369,unsure,unsure,0
+C048,drift buzzes,6.48778,own,own,1
+C048,drift buzzes,6.52464,own,unsure,0
+C048,drift buzzes,6.54182,own,own,1
+C048,drift buzzes,6.55958,own,unsure,0
+C048,drift buzzes,6.57564,unsure,,0
+C048,drift buzzes,6.58273,,,0
+C048,drift buzzes,6.59719,own,own,1
+C048,drift buzzes,6.60738,unsure,unsure,0
+C048,drift buzzes,6.66552,own,own,1
+C048,drift buzzes,6.67595,,,0
+C048,drift buzzes,6.70927,,,0
+C048,drift buzzes,6.72607,own,own,1
+C048,drift buzzes,6.73444,,,0
+C048,drift buzzes,6.7429,,,0
+C048,drift buzzes,6.76073,,,0
+C048,drift buzzes,6.77736,,,0
+C048,drift buzzes,6.78602,,,0
+C048,drift buzzes,6.81998,,,0
+C048,drift buzzes,6.83485,unsure,,0
+C048,drift buzzes,6.87223,unsure,,0
+C048,drift buzzes,6.88024,,,0
+C048,drift buzzes,6.89871,own,own,1
+C048,drift buzzes,6.92133,,,0
+C048,drift buzzes,6.93774,,,0
+C048,drift buzzes,6.97967,,,0
+C048,drift buzzes,7.02232,,,0
+C048,drift buzzes,7.09725,,,0
+C048,drift buzzes,7.11415,own,own,1
+C048,drift buzzes,7.15451,,,0
+C048,drift buzzes,7.30769,,,0
+C048,drift buzzes,7.3258,,,0
+C048,drift buzzes,7.33169,,,0
+C048,drift buzzes,7.36509,,,0
+C048,drift buzzes,7.39019,,,0
+C048,other calls,6.32743,own,own,1
+C048,other calls,6.3401,,,0
+C048,other calls,6.3495,,,0
+C048,other calls,6.3595,own,own,1
+C048,other calls,6.3719,,,0
+C048,other calls,6.39013,own,own,1
+C048,other calls,6.4031,,,0
+C048,other calls,6.42022,,,0
+C048,other calls,6.43029,own,own,1
+C048,other calls,6.43829,,,0
+C048,other calls,6.44716,,,0
+C048,other calls,6.45895,,,0
+C048,other calls,6.47356,own,own,1
+C048,other calls,6.49464,,,0
+C048,other calls,6.51311,,,0
+C048,other calls,6.52464,own,unsure,0
+C048,other calls,6.53336,own,own,1
+C048,other calls,6.54479,,,0
+C048,other calls,6.55959,,,0
+C048,other calls,6.57242,,,0
+C048,other calls,6.59646,own,own,1
+C048,other calls,6.60746,,,0
+C048,other calls,6.63623,,,0
+C048,other calls,6.64931,,,0
+C048,other calls,6.65881,,,0
+C048,other calls,6.66999,,,0
+C048,other calls,6.67914,,,0
+C048,other calls,6.70464,own,own,1
+C048,other calls,6.71587,,,0
+C048,other calls,6.72607,,,0
+C048,other calls,6.73445,,,0
+C048,other calls,6.7429,,,0
+C048,other calls,6.76074,,,0
+C048,other calls,6.77736,,,0
+C048,other calls,6.78602,,,0
+C048,other calls,6.81159,,,0
+C048,other calls,6.81998,,,0
+C048,other calls,6.83486,,unsure,0
+C048,other calls,6.85424,unsure,own,1
+C048,other calls,6.87251,,,0
+N033,mean buzzes,6.73386,own,own,1
+N033,mean buzzes,6.78297,,,0
+N033,mean buzzes,6.78895,own,own,1
+N033,mean buzzes,6.8364,own,own,1
+N033,mean buzzes,6.93112,own,own,1
+N033,mean buzzes,6.98359,own,own,1
+N033,mean buzzes,7.02645,,,0
+N033,mean buzzes,7.0421,own,own,1
+N033,mean buzzes,7.12832,own,own,1
+N033,mean buzzes,7.25255,own,own,1
+N033,mean buzzes,7.42563,own,own,1
+N033,mean buzzes,7.64132,own,own,1
+N033,mean buzzes,7.81894,,,0
+N033,mean buzzes,7.8483,,,0
+N033,turned calls,6.69148,own,own,1
+N033,turned calls,6.72499,own,own,1
+N033,turned calls,6.74969,own,own,1
+N033,turned calls,6.77993,own,own,1
+N033,turned calls,6.81186,own,own,1
+N033,turned calls,6.84779,own,own,1
+N033,turned calls,6.89163,own,own,1
+N033,turned calls,6.95786,own,own,1
+N033,turned calls,7.02645,,,0
+N033,turned calls,7.07245,own,own,1
+N033,turned calls,7.13348,,,0

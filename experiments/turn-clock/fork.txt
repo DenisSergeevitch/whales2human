@@ -1,0 +1,50 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+S19A FORK 18 wearer-next 5
+1 predicted wearer, right, right alternative, all misses 10 2 2 14
+3 predicted wearer, right, right alternative, all misses 9 2 3 13
+5 predicted wearer, right, right alternative, all misses 6 2 3 13
+wearer first 5 with X3 5 first earlier than X2 X3 X3-100ms X3+100ms X-last 3 5 5 5 5
+another first 12 with X3 12 first earlier than X2 X3 X3-100ms X3+100ms X-last 2 2 2 2 4
+S19A other dates 119 wearer-next 65
+1 predicted wearer, right, right alternative, all misses 69 28 8 83
+3 predicted wearer, right, right alternative, all misses 73 37 16 66
+5 predicted wearer, right, right alternative, all misses 63 25 12 82
+wearer first 65 with X3 65 first earlier than X2 X3 X3-100ms X3+100ms X-last 12 17 15 18 25
+another first 48 with X3 48 first earlier than X2 X3 X3-100ms X3+100ms X-last 5 14 11 15 19
+cue target tag slot wearer-start X2 X3 start-minus-X3 since-last-wearer-click ms
+1352 1353 sw078a O +420.2000 +267.8207 +544.7681 -124.5681 +2632.1083
+  focal X target, name, shared, equal positive IPI 0.0 1.0 FORK [] []
+  target cleaned, X cleaned, whole pair kept -124.5681 -124.5681 1
+1355 1356 sw078a O +12.6000 +134.2368 +271.4925 -258.8925 +2833.2167
+  focal X target, name, shared, equal positive IPI 0.0 1.0 FORK [(3, 2)] [(3, 2)]
+  target cleaned, X cleaned, whole pair kept -258.8925 -388.5368 0
+1357 1358 sw078a R +253.7000 +297.2454 +571.8601 -318.1601 +2569.8500
+  focal X target, name, shared, equal positive IPI 0.0 1.0 FORK [] []
+  target cleaned, X cleaned, whole pair kept -318.1601 -318.1601 1
+1396 1397 sw078a O +423.0000 +422.9765 +801.7682 -378.7682 +3736.1417
+  focal X target, name, shared, equal positive IPI 0.0 1.0 FORK [(2, 1), (5, 3)] [(2, 1)]
+  target cleaned, X cleaned, whole pair kept +40.6569 -580.9089 0
+  shifted line, intervening/tied 1397 []
+1792 1793 sw085a R +254.8000 +418.9285 +822.1570 -567.3570 +3041.0500
+  focal X target, name, shared, equal positive IPI 0.0 1.0 FORK [] []
+  target cleaned, X cleaned, whole pair kept -567.3570 -567.3570 1
+S01 FORK 18 wearer-next 5
+1 predicted wearer, right, right alternative, all misses 10 2 2 14
+3 predicted wearer, right, right alternative, all misses 9 2 3 13
+5 predicted wearer, right, right alternative, all misses 6 2 3 13
+wearer first 5 with X3 5 first earlier than X2 X3 X3-100ms X3+100ms X-last 3 5 5 5 5
+another first 12 with X3 12 first earlier than X2 X3 X3-100ms X3+100ms X-last 2 2 2 2 4
+S01 other dates 124 wearer-next 69
+1 predicted wearer, right, right alternative, all misses 72 30 8 86
+3 predicted wearer, right, right alternative, all misses 75 38 16 70
+5 predicted wearer, right, right alternative, all misses 67 28 12 84
+wearer first 69 with X3 69 first earlier than X2 X3 X3-100ms X3+100ms X-last 12 20 18 21 27
+another first 49 with X3 48 first earlier than X2 X3 X3-100ms X3+100ms X-last 5 15 12 16 20
+cue target tag slot wearer-start X2 X3 start-minus-X3 since-last-wearer-click ms
+1368 1369 sw078a O +420.2000 +267.8207 +544.7681 -124.5681 +2632.1083
+1371 1372 sw078a O +12.6000 +134.2368 +271.4925 -258.8925 +2833.2167
+1373 1374 sw078a R +253.7000 +297.2454 +571.8601 -318.1601 +2569.8500
+1413 1414 sw078a O +423.0000 +422.9765 +801.7682 -378.7682 +3736.1417
+1822 1823 sw085a R +254.8000 +418.9285 +822.1570 -567.3570 +3041.0500
+common targets and same three lags 5 5

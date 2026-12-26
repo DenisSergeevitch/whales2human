@@ -1,0 +1,4 @@
+vote, all flashes        11916 before, 12198 after, +2.4% (chance -4.4 to +4.5), one-sided p 0.8426, 156 stretches
+upper quarter by level   3112 before, 2810 after, -9.7% (chance -10.5 to +11.6), one-sided p 0.0382, 78 stretches
+after two quiet minutes  3037 before, 2761 after, -9.1% (chance -9.8 to +11.0), one-sided p 0.0372, 111 stretches
+both of these            864 before, 809 after, -6.4% (chance -15.3 to +18.1), one-sided p 0.2312, 29 stretches

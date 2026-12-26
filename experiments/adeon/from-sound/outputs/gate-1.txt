@@ -1,0 +1,3 @@
+Gate 1, false whales. 345 recordings of BLE AMAR705, sound/ghost705.py
+whales with the echo at the right time 836; echo sought 4.3 s too late 0, 6.9 s too late 0 (limit 2% of the real ones)
+the real echoes moved by hand and sought there again: 4.3 s 792 (94.7%), 6.9 s 787 (94.1%) (limit 80%)

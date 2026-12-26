@@ -26,7 +26,7 @@ def win(r, c):
     return .5+.5*np.sign(r.growth-c.growth)
 
 
-def fixed(pairs, norms, shifts, details):
+def fixed(pairs, norms, shifts, details, sensor_index=None):
     rows = defaultdict(list)
     for (tag, t), (r, c) in pairs.items():
         d = tag[:3]
@@ -35,7 +35,10 @@ def fixed(pairs, norms, shifts, details):
         change = -shifts[d] if second else shifts[d]
         values = []
         for case in (r, c):
-            k = ((case.t+30)*100 - (ga.OFF[d] if second else 0) + change)//10
+            cs = (case.t+30)*100 - (ga.OFF[d] if second else 0) + change
+            k = cs//10 if sensor_index is None else sensor_index(tag, cs)
+            if k is None:
+                break
             v = norms[tag][k-199:k+101]
             if len(v) != 300 or not np.isfinite(v).all():
                 break

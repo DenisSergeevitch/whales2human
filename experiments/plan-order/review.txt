@@ -1,0 +1,15 @@
+own plan instead of a neighbour's, minutes before the page
+  buzz-blocks       127.5 -> 8.8
+  buzz-braking      127.3 -> 9.4
+  buzz-choice       112.8 -> 8.1
+  buzz-ffi          721.0 -> 10.5
+  buzz-grid          91.6 -> 10.7
+  buzz-mean         251.4 -> 12.1
+  buzz-origins       46.4 -> 10.7
+  stroke-transfer    28.4 -> 5.5
+  median of 281: 7.9, under 5 minutes 78
+
+Plan first in git, and not late by the page's or plan's own words
+  current   39/ 45 = 0.867  (0.738 to 0.937)
+  failed   240/258 = 0.930  (0.892 to 0.955)
+  difference -0.064  (-0.163 to +0.037, whole authors redrawn)  p 0.5655 (folders shuffled within author)

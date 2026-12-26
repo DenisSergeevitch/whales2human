@@ -105,3 +105,25 @@ the bias from reuse or establish that a whale stopped, that a listener
 heard the gap, or that it had advance warning. Test the rule on new
 continuous recordings with independently identified callers and blind
 marking of both endings.
+
+## Checked again · 25 and 26 December 2026
+
+@aklto [wrote the calculation again](../experiments/recheck-closing-disjoint/README.md)
+from the plan and from reading `closing.py`, and got the same counts, bounds,
+removals, date table, tie limit and decimal results. The minimum stays
+positive when whole locations are left out (lowest +3 to +4) and on the 2023
+birth encounter (+4 to +12 in 27 pairs).
+
+A harder peer must also match the gap just before the trigger within 10 ms.
+Only 64 of the 129 forecasts have one. They give **+1 to +2 in 41 pairs**
+(62/64 against 60.33). The same 64 forecasts give +3 to +4 in 46 pairs with
+the peers used above (57.33 expected), so most of the drop from +6 comes from
+the 65 forecasts that fall out. Those were mostly slower than their peers
+before the trigger already (102 of 109 pairs), so their advantage is untested
+against recent tempo. On the 64 the harder peers take 3.00 of 4.67 extra hits,
+all on two Galápagos dates of 2013. In 60 of the 64 every such peer ends within
+two clicks too, which leaves almost no room for a difference. Leaving out both
+field efforts gives 0 (planned, not a vote). Chosen after the score: one pair
+decides that +1, and a 5 ms limit or leaving out the Galápagos rows gives −1.
+This is too thin to decide and leans towards recent tempo, which is neither
+excluded nor shown to explain the result. The finding above is unchanged. Exploratory, same annotations.

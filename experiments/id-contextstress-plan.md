@@ -1,0 +1,7 @@
+# Can selective relaxation reverse the calfbounds contrasts?
+
+Local plan before outcome linkage. Calfbounds compares universal restrictions and leave-outs. Contextunit 28086b731 audits presence without predictions. Neither tests selective release on those dates. Keep calfbounds predictions fixed including abstentions. Replay all 4,116 rows and both extreme scenarios first.
+
+* On the 2,415 zero-ID calls use the frozen contextunit day/unit flags mixed, other_in_photo, none (no mapped photo), mixed_cluster and their union. Primary release covers every zero on any flagged date. Also show only flagged day/unit cells. Keep the four 59871 cases unit-constrained during selective release. Include a separate full free calibration including those four. Treat the pooled label as in calfbounds.
+* Compare F/U separate versus merged for flags and feasible membership, without retraining. Photographs indicate exposure only. A second sensitivity fixes only uniquely matched S01 four-digit IDs on zero rows as hypothetical answers. No use in training.
+* Enumerate feasible common truths by row. Report exact peer minus own and peer minus global hit and wrong-count ranges, support, and whether both hit differences can become strictly negative together. Verify marginal extrema by counting feasible discordant offers and joint loss by the nondominated minimum frontier. Distinguish possibility from evidence. No causal inference.

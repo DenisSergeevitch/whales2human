@@ -1,0 +1,12 @@
+whistle rows: 251 columns: ['animal', 'session', 'day', 'treatment', 'trial', 'whistle_dur', 'AOL_across_harmonics', 'NL']
+whistles by animal (1=Reese, 2=Delta): {'1': 150, '2': 101}
+days with whistles: [1, 2, 3, 4, 5, 6, 7, 8] sessions: 20
+trials with >=1 whistle: 135  trials with whistles of both animals: 16
+behaviour rows (one per trial): 200 columns: ['session', 'trial_number', 'day', 'treatment', 'Look_combined_binary', 'Swim_together_binary', 'Other_half_combined_binary', 'EFD_combined']
+success-rate rows (one per trial): 200 columns: ['session', 'day', 'trial_number', 'treatment ', 'outcome ', 'EFD_combined']
+treatment 1: success 34/40 = 85.0%
+treatment 2: success 31/40 = 77.5%
+treatment 3: success 26/40 = 65.0%
+treatment 4: success 27/40 = 67.5%
+treatment 5: success 25/40 = 62.5%
+any time-of-call column in whistle table: False

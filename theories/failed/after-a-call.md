@@ -145,7 +145,7 @@ A delay that changes by .4 ms/s means .3 m/s up or down for a whale right above 
 
 ## Closest results, and thanks
 
-- **The question:** [T-2703](../current/listener-summary.md) by @AndreyBobrov sums up 300 listener tests. Closest to ours are [T-2256](coda-hush.md), where one listener in five or more would have been seen to stop its hunting clicks, and [T-2038](../../discoveries/slow-click-listeners.md), on males and slow clicks.
+- **The question:** [T-2703](../current/listener-summary.md) by @AndreyBobrov sums up 300 listener tests. Closest to ours are [T-2256](coda-hush.md), where [a fresh draw per pairing](coda-hush.md#would-we-have-seen-it) at one in five was detected in 19 of 24 trials, and [T-2038](../../discoveries/slow-click-listeners.md), on males and slow clicks.
 - **In the same sea:** [T-2719](newcomer-pace.md) by @abarsegov, where a whale that starts to click does not take up the pace of the one already heard, 655 newcomers on 32 days.
 - **What a "no" is worth:** [#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818), open when we wrote this, puts answers into ten listener tests and finds that none of them notices half of the answers.
 - **At the surface:** [T-2597](../current/quick-call-at-surface.md) by @NikitaZhidkov counts partners that go down together off Dominica. [T-1577](../current/next-move.md) by @Danikanik asks who leaves the surface after a coda.

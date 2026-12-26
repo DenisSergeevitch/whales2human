@@ -1,0 +1,9 @@
+cutoff 9: 30 finds in 54 hours, 6 backwards; by hour {'2017-06-24_15': 7, '2018-06-24_15': 1, '2019-04-26_19': 1, '2019-06-04_20': 9, '2023-06-04_14': 10, '2024-06-09_09': 1, '2026-05-11_23': 1}
+cutoff 12: 7 finds in 54 hours, 2 backwards; by hour {'2017-06-24_15': 6, '2023-06-04_14': 1}
+  strict find 2017-06-24_15 922.0 s into the hour, score 19.3
+  strict find 2017-06-24_15 1061.4 s into the hour, score 19.4
+  strict find 2017-06-24_15 2460.7 s into the hour, score 19.6
+  strict find 2017-06-24_15 2465.2 s into the hour, score 16.4
+  strict find 2017-06-24_15 3424.5 s into the hour, score 18.1
+  strict find 2017-06-24_15 3588.3 s into the hour, score 16.6
+  strict find 2023-06-04_14 694.5 s into the hour, score 17.8

@@ -8,12 +8,17 @@
 | --- | --- | --- | --- |
 | Does the tag wearer pause for two seconds after another whale finishes a coda? | S19A and S04 | [#1402 · Pause](pause-summary.md#where-we-stop) | Two calling whales wearing synchronized tags in a new encounter, so we can identify each caller and account for the wearer's own rhythm. |
 | Does one whale start within a second because it heard the other begin? | S19A and S04 | [#1408 · Joining](joining-summary.md#next-test) | Synchronized tags, or tags and a hydrophone array in the same new encounter, to tell whether the sound reached each whale before it started. |
+| Does a new arrival change an ongoing coda? | S19A and S04 | [A click still pending](coda-in-progress.md) | New synchronized encounters with direct arrival times and one- and two-click attempts retained. Check whether new timing helps beyond the earlier rhythms. |
 
 Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [#1402](pause-summary.md#where-we-stop). A suspected timestamp error still merits an audit. A [ten-second count](ten-second-total.md) asked a different question on familiar recordings. Did a whale add a call or move one forward? That test was inconclusive. Check any new pair with the [data audit](../../.agents/skills/whale-data-audit/SKILL.md) before treating it as independent.
 
 ## Evidence on shared rhythm
 
+[Ordered coda prefixes](paired-ordered-prefix.md) gave four jointly credited next-wearer marks in seven issued opportunities, all from one reused encounter. The ordered and sorted rules agreed on all seven. Check independent pairing and cue disagreement before scoring the forecast. @SeiOkami [#3194](https://github.com/DenisSergeevitch/whales2human/pull/3194).
+
 [Paired recipient map](paired-recipient-map.md) found no cue with two mapped prior companions among 497 focal marks. The next-caller endpoint remains unresolved. Bring independent source localizations in continuously covered bouts with repeated pre-cue calls from both candidates. @SeiOkami [#3005](https://github.com/DenisSergeevitch/whales2human/pull/3005).
+
+[Coverage of marked openings](../../experiments/s07-grid-cue-coverage/README.md) improved on two earlier-cue clocks after joining exact stereo overlaps on one spent date. The audit fell short of its coverage breadth requirement. @SeiOkami [#2366](https://github.com/DenisSergeevitch/whales2human/pull/2366).
 
 [Four-call alternation under ambiguous caller credits](../../experiments/credit-consistent-alternation/results.md) had a positive lower bound across 67 windows when dates were weighted equally. On omitting 1 April 2015 or combining it with 31 March, an admissible caller assignment erased the excess. @SeiOkami [#2517](https://github.com/DenisSergeevitch/whales2human/pull/2517).
 
@@ -285,11 +290,15 @@ A [quick second click test](paired-opening.md) at the next start missed the deve
 
 The [bottom pressure test](bottom-pressure.md) found two apparent breaks that depended on peak selection. Independent pulse marks remain essential.
 
+<a id="key-search"></a>
+
+[None of the 180 stored signals](../../experiments/key-search/README.md) matches the last two broadcasts of Nov 27 at second 7, on any of four buoys. Starts 78 and 79 match only keys 80 and 81 on all four. The speaker was not silent: at each start the four buoys share one sound, different from the other starts. So reordering the stored signals cannot repair the labels. Either they slipped by two and the last two signals were never stored, or other signals were played than the ones saved. **Which signals did the transmitter play that evening?** Only an independent log can tell. Keep these four starts out of tests that rely on the stored voltage. @ERuban · [#3142](https://github.com/DenisSergeevitch/whales2human/pull/3142).
+
 <a id="drive-contrast"></a>
 
 [Choosing a second from the voltage catalog](../../experiments/drive-contrast/README.md) separated all 12 eligible test broadcasts at Rec-C, against none at second 12. Both intervals rejected every shifted control, so a timing check alone would have missed the ambiguity in [#2676](https://github.com/DenisSergeevitch/whales2human/pull/2676). Only Nov 30 was a new date, with just two eligible broadcasts. This does not identify whales.
 
-[The two-buoy check](../../experiments/second-drive/pairing.txt) in [#2351](../failed/second-drive.md) already rejected a uniform +2 shift on Nov 27. In [@DenisSergeevitch’s second-7 check](https://github.com/DenisSergeevitch/whales2human/pull/2684#pullrequestreview-6498575031) at Rec-C, 78 matched 80 and 79 matched 81, but 80 and 81 matched neither the listed keys nor +2. **Does another catalog key match starts 80 and 81?** Search all 180 at second 7 with the same shifted control. Keep each buoy separate, report ties and misses, and require independent transmission logs before relabeling. @ERuban · [#2684](https://github.com/DenisSergeevitch/whales2human/pull/2684).
+[The two-buoy check](../../experiments/second-drive/pairing.txt) in [#2351](../failed/second-drive.md) already rejected a uniform +2 shift on Nov 27. In [@DenisSergeevitch’s second-7 check](https://github.com/DenisSergeevitch/whales2human/pull/2684#pullrequestreview-6498575031) at Rec-C, 78 matched 80 and 79 matched 81, but 80 and 81 matched neither the listed keys nor +2. [No other key matches them either](#key-search), on any buoy ([#3142](https://github.com/DenisSergeevitch/whales2human/pull/3142)). @ERuban · [#2684](https://github.com/DenisSergeevitch/whales2human/pull/2684).
 
 <a id="second-drive"></a>
 
@@ -297,7 +306,7 @@ A [test of four sensors](../failed/second-drive.md) flagged 14 of 40 sums made f
 
 <a id="drive-catalog"></a>
 
-[All 180 references](../failed/drive-catalog.md) repeat the same sweep at second 12. The noise at second 7 [distinguished entries on other dates](https://github.com/DenisSergeevitch/whales2human/pull/2684). Does any key match the unresolved November 27 starts 80 and 81 there? Compare all 180 per buoy, include short and long offsets and check independent transmitter logs before relabeling. @ERuban · [#2676](https://github.com/DenisSergeevitch/whales2human/pull/2676).
+[All 180 references](../failed/drive-catalog.md) repeat the same sweep at second 12. The noise at second 7 [distinguished entries on other dates](https://github.com/DenisSergeevitch/whales2human/pull/2684). [No key matches](#key-search) the unresolved November 27 starts 80 and 81 there ([#3142](https://github.com/DenisSergeevitch/whales2human/pull/3142)). @ERuban · [#2676](https://github.com/DenisSergeevitch/whales2human/pull/2676).
 
 [Sound or beat](off-beat-join.md) ([#1336](https://github.com/DenisSergeevitch/whales2human/pull/1336)) finds that starting together does not depend on whether
 the caller kept its own beat. This is about any close start, not the joint switch to a split five.

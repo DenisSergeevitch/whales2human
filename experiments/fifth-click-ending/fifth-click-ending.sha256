@@ -1,0 +1,7 @@
+# External raw inputs for experiments/fifth-click-ending (stored outside git)
+# S28V: Vachon et al. (2022), Royal Society Open Science 9:211737, Figshare v1 (CC BY 4.0)
+0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8  rsos211737_si_002.xlsx
+# S782M: Hersh et al. (2026), Mediterranean sperm whale dialects, OSF W39RM (CC BY-SA 4.0)
+67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71  s782m_codas.csv
+# S03: Begus (2026), 2023 Galapagos sperm whale codas, OSF xbaur (no separate dataset license listed)
+7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d  codasp.galapagos.20260423.csv

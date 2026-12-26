@@ -1,0 +1,6 @@
+rules: same<=2.0 ms other>=6.0 ms own<=30.0 s other<=60.0 s agree<=0.15 ms
+pair 01-04-2015 sw091a-sw091b offset 2000.25 s links 60 readable 55
+pair 29-04-2014 sw119a-sw119b offset 1870.25 s links 75 readable 65
+pair 31-03-2015 sw090a-sw090b offset 1449.75 s links 176 readable 165
+links 311 readable 285
+no cases

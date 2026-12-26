@@ -1,0 +1,71 @@
+$ rest_together.py DIR --plan
+rests by whale {'4400829': 1, '4400837': 18, '4405841': 13, '4405843': 0, '4405883': 5, '4405910': 26, '4405922': 12, '4405963': 33, '4700837': 15, '4810843': 204}
+  4400837 and 4405841: 17 and 13 rests while within 5 km
+  4400837 and 4405963: 17 and 12 rests while within 5 km
+  4405841 and 4405963: 13 and 12 rests while within 5 km
+  0% of rests begun with the partner's: found in 2% of 300, mean count 10.2 against 10.2
+  25% of rests begun with the partner's: found in 84% of 300, mean count 24.1 against 10.0
+  50% of rests begun with the partner's: found in 100% of 300, mean count 37.1 against 9.8
+  75% of rests begun with the partner's: found in 100% of 300, mean count 49.1 against 9.6
+
+$ rest_together.py DIR
+     within  30 s: 12 of 84, chance 2.5 (95% to 6), p 0.0014
+main within 120 s: 24 of 84, chance 10.3 (95% to 18), p 0.0018
+     within 600 s: 56 of 84, chance 48.0 (95% to 56), p 0.0742
+
+$ checks.py DIR
+  only 4400837 and 4405841: 2 of 30, chance 3.6, p 0.8858
+  only 4400837 and 4405963: 12 of 29, chance 3.5, p 0.0086
+  only 4405841 and 4405963: 10 of 25, chance 3.1, p 0.0129
+  without the first 6 hours: 24 of 84, chance 10.3, p 0.0023
+  rests that overlap, 4400837 and 4405841: 14, second start minus first, s: [350, -140, 40, -240, -261, -910, -264, 121, -911, 759, -454, 474, 967, -762]
+  rests that overlap, 4400837 and 4405963: 11, second start minus first, s: [363, 19, -231, -229, -44, 59, 251, -781, 27, 31, -32]
+  rests that overlap, 4405841 and 4405963: 13, second start minus first, s: [13, -21, 9, 32, 866, -771, 323, 130, -1540, 481, -443, -9, 730]
+after the score: the constant clock error that fits best, up to 10 min
+  4400837 and 4405841: most hits 8 at +150 s; best of as many shifts around a wrong time: 6.5 on average, as many in 30%
+  4400837 and 4405963: most hits 12 at -70 s; best of as many shifts around a wrong time: 7.8 on average, as many in 2%
+  4405841 and 4405963: most hits 12 at -90 s; best of as many shifts around a wrong time: 5.8 on average, as many in 5%
+
+$ attacks.py DIR   (all after the score)
+series of rests, starts in hours UTC since 27 March 2007 00:00
+  4400837: 20.24 | 40.66 40.88 | 47.82 | 62.13 | 64.62 65.02 65.35 65.73 66.09 66.27 66.55 66.83 67.12 67.45 67.82 | 69.36 69.84
+  4405841: 37.84 | 47.60 47.91 | 64.99 65.36 65.66 66.02 66.48 66.86 67.33 67.95 68.33 | 69.62
+  4405963: 47.92 | 65.35 65.66 66.03 66.26 66.57 66.90 67.46 67.83 68.33 68.65 69.83
+starts of the series kept, rests and pauses within them reordered, 30 s: 12 against 8.6 (95% to 12), p 0.1331
+starts of the series kept, rests and pauses within them reordered, 60 s: 24 against 11.1 (95% to 16), p 0.0005
+starts of the series kept, rests and pauses within them reordered, 120 s: 24 against 16.4 (95% to 24), p 0.0577
+without the first rest of each series: 21 of 62, chance 9.0, p 0.0018
+chance moves of 3 to 20 min: 24 against 9.2, p 0.0016
+chance moves of 20 to 60 min: 24 against 9.6, p 0.0002
+chance moves of 60 to 120 min: 24 against 7.5, p 0.0001
+TOP 3 for 4: 24 of 86 in 3 pairs, chance 10.3, p 0.0014
+TOP 6 for 4: 20 of 66 in 3 pairs, chance 6.2, p 0.0006
+DEEP 40 for 60: 18 of 74 in 3 pairs, chance 8.0, p 0.0081
+DEEP 100 for 60: 24 of 88 in 4 pairs, chance 10.3, p 0.0014
+LEAST 360 for 480: 28 of 100 in 4 pairs, chance 12.1, p 0.0007
+LEAST 600 for 480: 18 of 72 in 3 pairs, chance 7.4, p 0.0097
+NEAR 2 for 5: 22 of 63 in 3 pairs, chance 7.1, p 0.0005
+NEAR 20 for 5: 24 of 100 in 5 pairs, chance 10.3, p 0.0016
+strangers: a series of a whale of another date is laid on a series of one of these, both beginning within 5 minutes
+  they pass .05 in 16% of 1000 made-up groups; 21% of rests within 2 min, companions 29%; as many or more in 20.7%
+  within 30 s: strangers 5%, companions 14%; as many or more in 7.2%
+the same score for dives below 200 m of the same pairs, same hours
+  86 of 469 (18%), chance 48.0, p 0.0002
+ends: of rests that begin within 2 min of each other, how far apart do they end?
+   start +40 s, end -98 s, under 935 and 797 s
+   start +19 s, end -123 s, under 935 and 793 s
+   start -44 s, end +210 s, under 594 and 848 s
+   start +59 s, end +128 s, under 687 and 756 s
+   start +27 s, end +232 s, under 792 and 997 s
+   start +31 s, end +370 s, under 539 and 878 s
+   start -32 s, end -15 s, under 689 and 706 s
+   start +13 s, end +170 s, under 1021 and 1178 s
+   start -21 s, end -25 s, under 797 and 793 s
+   start +9 s, end +86 s, under 828 and 905 s
+   start +32 s, end -541 s, under 1136 and 563 s
+   start -9 s, end +301 s, under 617 and 927 s
+
+$ recount.py DIR
+{'4400837': 18, '4405841': 13, '4405963': 14} rests to 30 March noon
+within 30 s: 14 of 90, chance 2.6, p 0.0005
+within 120 s: 28 of 90, chance 10.8, p 0.0005

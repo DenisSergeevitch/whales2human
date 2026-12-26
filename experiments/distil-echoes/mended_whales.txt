@@ -1,0 +1,61 @@
+836 whales, 6866 minutes, 220 recordings with whales; 571 whales read twice
+
+LENGTH, whales: 571, 152 days. The two readings agree for so many of 100 (by chance)
+   echo left in                      59.0 (12.8)   less echo left in: +0.0 (+0.0 to +0.0)
+   echo taken out, no ground         62.3 (13.4)   less echo left in: +3.3 (+0.2 to +6.4)
+   echo taken out, right ground      60.9 (13.5)   less echo left in: +1.9 (-0.2 to +4.1)
+   ground taken to be mud            59.5 (13.0)   less echo left in: +0.5 (-1.4 to +2.4)
+   ground taken to be sand           60.4 (13.4)   less echo left in: +1.4 (-1.2 to +4.0)
+   ground taken to be rock           60.2 (13.5)   less echo left in: +1.2 (-1.2 to +3.7)
+   a place 1.2 ms before the echo    58.8 (12.8)   less echo left in: -0.2 (-1.3 to +1.1)
+   a place .8 ms before the echo     57.6 (12.6)   less echo left in: -1.4 (-2.7 to +0.0)
+   a place .8 ms after the echo      56.9 (12.4)   less echo left in: -2.1 (-3.9 to -0.3)
+   a place 1.2 ms after the echo     57.8 (12.7)   less echo left in: -1.2 (-3.2 to +0.7)
+   the echo of another whale         58.3 ( nan)   less echo left in: -0.7 (-1.3 to -0.2)
+   RULE 1  right ground less echo left in:              +1.9 (-0.2 to +4.1)
+           right ground less the echo of another whale: +2.7 (+0.6 to +4.8)
+   RULE 2  right ground less wrong ground (sand, rock): +0.6 (-1.7 to +2.9)
+           right ground less plain mud everywhere:      +1.4 (+0.2 to +2.9)
+           right ground less no ground:                 -1.4 (-3.8 to +1.0)
+
+LENGTH, whales followed for 10 minutes or more: 177, 94 days. The two readings agree for so many of 100 (by chance)
+   echo left in                      62.1 (11.7)   less echo left in: +0.0 (+0.0 to +0.0)
+   echo taken out, no ground         65.0 (12.2)   less echo left in: +2.8 (-1.3 to +7.0)
+   echo taken out, right ground      65.0 (12.3)   less echo left in: +2.8 (-1.1 to +6.6)
+   ground taken to be mud            63.8 (12.1)   less echo left in: +1.7 (-1.9 to +5.2)
+   ground taken to be sand           62.7 (12.4)   less echo left in: +0.6 (-4.1 to +5.1)
+   ground taken to be rock           63.3 (12.5)   less echo left in: +1.1 (-3.4 to +5.5)
+   a place 1.2 ms before the echo    60.5 (11.7)   less echo left in: -1.7 (-3.8 to +0.0)
+   a place .8 ms before the echo     58.8 (11.3)   less echo left in: -3.4 (-6.7 to -0.6)
+   a place .8 ms after the echo      59.9 (11.4)   less echo left in: -2.3 (-7.3 to +2.2)
+   a place 1.2 ms after the echo     62.1 (11.5)   less echo left in: +0.0 (-3.1 to +3.1)
+   the echo of another whale         61.4 ( nan)   less echo left in: -0.7 (-1.7 to +0.1)
+   RULE 1  right ground less echo left in:              +2.8 (-1.1 to +6.6)
+           right ground less the echo of another whale: +3.6 (-0.2 to +7.3)
+   RULE 2  right ground less wrong ground (sand, rock): +2.0 (-2.5 to +6.2)
+           right ground less plain mud everywhere:      +1.1 (-2.1 to +5.3)
+           right ground less no ground:                 +0.0 (-4.0 to +3.8)
+
+MINUTES that agree with the other minutes of the whale, of 100
+   echo left in 51.3, echo taken out, right ground 55.0: +3.7 (+2.2 to +5.5); 2247 minutes, 113 days
+   echo left in 51.3, echo taken out, no ground 54.3: +3.0 (+1.4 to +4.8); 2248 minutes, 113 days
+   ground taken to be sand 53.4, echo taken out, right ground 55.3: +1.9 (+0.4 to +3.5); 2284 minutes, 113 days
+   ground taken to be rock 53.6, echo taken out, right ground 55.2: +1.6 (+0.1 to +3.2); 2286 minutes, 113 days
+   echo left in 49.7, a place 1.2 ms before the echo 49.4: -0.4 (-0.8 to +0.0); 2208 minutes, 113 days
+   echo left in 49.7, a place .8 ms before the echo 49.2: -0.5 (-1.0 to -0.0); 2212 minutes, 113 days
+   echo left in 49.6, a place .8 ms after the echo 49.3: -0.3 (-1.1 to +0.6); 2221 minutes, 113 days
+   echo left in 49.1, a place 1.2 ms after the echo 47.9: -1.2 (-2.0 to -0.4); 2224 minutes, 113 days
+
+DISTANCE by the echo against the tones that the water swallows
+   RULE 3  25 to 40 kHz less 10 to 16 kHz: rank -0.77 (-0.82 to -0.71), -2.74 dB a km; 836 whales, 166 days
+   16 to 25 less 10 to 16 kHz: rank -0.69 (-0.75 to -0.63), -1.28 dB a km; 836 whales, 166 days
+   10 to 16 less 6 to 10 kHz: rank -0.34 (-0.49 to -0.17), -0.56 dB a km; 836 whales, 166 days
+
+DEPTH from both echoes, 716 whales, 157 days: 352 to 553 m for half of the whales, 457 m in the middle
+   RULE 4  depth against the tones beyond the distance: rank -0.11 (-0.24 to -0.01); with the ground's copy of another whale +0.08, 0.000 of 200 shams are as low
+   0 to 200 m: 39 whales, +0.3 dB
+   200 to 300 m: 89 whales, -0.0 dB
+   300 to 400 m: 126 whales, +0.1 dB
+   400 to 500 m: 169 whales, +0.1 dB
+   500 to 600 m: 190 whales, +0.0 dB
+   600 to 1200 m: 101 whales, -0.5 dB

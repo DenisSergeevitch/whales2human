@@ -1,0 +1,9 @@
+primary: echoes 2, date-stratified expectation 1.90, P(>= 2 | within-date shuffle) = 0.580
+mirror heard: echoes 0, date-stratified expectation 1.17, P(>= 0 | within-date shuffle) = 1.000
+mirror unheard: echoes 0, date-stratified expectation 1.47, P(>= 0 | within-date shuffle) = 1.000
+echo share after an ornamented cue 2/46 = 0.043; one-sided 95% upper bound 0.131; share after other cues 0.034
+planted echo share q = 0.05: abstain gate (>= 5 echoes) reached in 0.380 of draws
+planted echo share q = 0.10: abstain gate (>= 5 echoes) reached in 0.834 of draws
+planted echo share q = 0.15: abstain gate (>= 5 echoes) reached in 0.975 of draws
+planted echo share q = 0.20: abstain gate (>= 5 echoes) reached in 0.996 of draws
+planted echo share q = 0.30: abstain gate (>= 5 echoes) reached in 1.000 of draws

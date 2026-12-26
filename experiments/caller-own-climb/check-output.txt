@@ -1,0 +1,38 @@
+sw061b dev points=621 cue+=198
+sw078a dev points=15 cue+=4
+sw078b dev points=36 cue+=7
+sw078c dev points=36 cue+=12
+sw085a dev points=93 cue+=32
+sw090a dev points=189 cue+=37
+sw090b dev points=177 cue+=21
+sw091a held points=124 cue+=34
+sw091b held points=143 cue+=48
+sw097a held points=52 cue+=13
+sw100a held points=51 cue+=20
+sw100b held points=73 cue+=26
+sw103a held points=202 cue+=45
+sw106a dev points=54 cue+=21
+sw106b dev points=36 cue+=9
+sw114a dev points=12 cue+=1
+sw114b dev points=80 cue+=22
+sw115b held points=47 cue+=7
+sw119a dev points=75 cue+=25
+sw119b dev points=82 cue+=25
+sw133a held points=84 cue+=29
+sw133b: no own codas, skipped
+sw134a held points=42 cue+=6
+dev points 1506 cue 414; held points 818 cue 228
+dev LODO C1 gain -0.000089 (2/7)
+dev LODO C2 gain -0.000067 (3/7)
+selection: C1 (default: neither positive)
+  2015-04-01: cue+=82 gain=-0.000004 K=+0.0103
+  2015-04-07: cue+=13 gain=+0.000097 K=+0.0066
+  2015-04-10: cue+=46 gain=-0.000009 K=-0.0051
+  2016-04-12: cue+=45 gain=+0.000088 K=-0.0274
+  2016-04-24: cue+=7 gain=+0.000389 K=-0.0360
+  2016-05-12: cue+=29 gain=-0.000032 K=+0.0144
+  2016-05-13: cue+=6 gain=-0.000201 K=+0.0811
+held G +0.000047 (3/7), K +0.0063, coef -0.01067
+rotation: null mean +0.000005, p=0.333; contrast p=0.598
+placebo gain -0.000223
+verdict NOT HELD
