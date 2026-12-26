@@ -2,6 +2,7 @@
 
     python3 near_water.py count                     whales, ranges and pairs, nothing about likeness
     python3 near_water.py score currents.csv.gz     the planned score, once
+    python3 near_water.py nearer currents.csv.gz    after the score: the same if every whale were nearer than late.py says
 
 As carry.py, but nothing is assumed about how fast a whale swims. A stranger brings its own drift and its own range. A whale of the pair whose range is
 unknown gets the range of a whale of the same place that drifts about as fast."""
@@ -102,7 +103,21 @@ class Measured:
         return n / len(made)
 
 
+def nearer(path):
+    W = model(path)
+    for by in (1, 1.25, 1.5, 2):
+        P = Measured()
+        P.pool[:, 4] /= by
+        P.rows = [(day, c, [(b, d, e, r and r / by, near, same / by) for b, d, e, r, near, same in side]) for day, c, side in P.rows]
+        top = int(np.bincount(P.unit, abs(P.real)).argmax())
+        for name, k in (("mean of 100 to 200 m", "mean"), ("strongest level below 50 m", "top")):
+            made = P.tries(W[k], 1, TRIES, 3)
+            print(f"distances divided by {by}, {name}: as much alike as the whales in {P.reach(made):.1%}, without the heaviest run {P.reach(made, leave=top):.1%}", flush=True)
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "nearer":
+        sys.exit(nearer(sys.argv[2]))
     P = Measured()
     known = np.array([sum(s[3] is not None for s in r[2]) for r in P.rows])
     print(f"inside the Gulf: {P.total} whales, {len(P.pool)} with a range; {len(P.rows)} pairs in {P.unit.max() + 1} runs of dates, both ranges known {(known == 2).sum()}, one {(known == 1).sum()}")
