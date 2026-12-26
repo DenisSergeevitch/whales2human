@@ -138,3 +138,45 @@ on the ZIP and PDFs. Produce a reusable per-view index, the clock
 alternatives and discrepancies. Recount keys with a separate parser,
 read back the decisive case(s) and check the most influential date
 before reporting. Preserve any failures and adjustments.
+
+## Reading the displays · 26 December 2026, before scoring
+
+The ZIP now matches the MD5 above and SHA-256
+`3469ca0e38517199446fce57c052d578c30f3cfa4c094be7d01df1bdadcfea7b`.
+Checked path formats and calibrated on the 2006 layout only. Include
+the two `_2.png` members at 20050919_090000 as one additional view
+under folder 3. Check for exact whole-image byte repeats per panel.
+Keep all matched path pairs in the inventory, even a repeated panel.
+Never count them as another start. Give the simple support-in-every-view
+count separately from interval agreement, and show how many agreements
+also require **both** folder numbers. One available view alone has no
+corroboration. Compare plot counts against the paper without assuming
+that the ZIP also contains the files in which nothing was detected.
+
+For the 1200 × 901 PNGs use zero-based pixels with upper limits
+excluded. Read the red channel. For the click number use x [1060,1128),
+y [478,503). For each IPI field use x [1064,1130), 13 rows beginning
+at y = 118 (red) or 208 (blue) plus 16k for k = 0,1,2,3. The fourth
+line can show a number before "IPI" (20061007_030000). These are
+displayed labels only. For count and energy subtract the pixel value
+from 255. For waveform use it directly. Separate at every all-zero
+column, trim empty rows and identify the resulting byte arrays by
+SHA-256 prefix. In order 0–9 and point, the first 12 hex digits are
+`d167a886b20b 355e9d067361 b61998d1b356 909c3efc7400 b3cc71d43061
+0965df7468fb 2b51afad1ef3 9bb6e1c2e259 6fdca478f958 58faf4bcd68c
+ca2fd00fa001`. Flag any other symbol or layout for inspection. Record
+LOW and HIGH separately from RGB crop [1060,1165) × [289,325) against
+20061008_090000 and 20061009_050000 respectively, without inferring a
+meaning or filtering on it.
+
+The displayed 2006 delays (e.g. 5.1042, 2.7812, 4.9062) are consistent
+with multiples of 1/96 ms. Take `e = 0.05005` ms for each, padding
+omitted decimal places with zeros to four. Check this assumption
+against the nearest 96 kHz sample (absolute residual ≤ 0.00005 ms).
+Also show the stricter result using half the last **visible** unit
+plus 0.05 ms for each. Compare all combinations of distinct printed
+entries. Count ordered low/high assignments regardless of display
+order. For Fig. 7 use the embedded JPEG at zero-based offset 1407348,
+299047 bytes. Table 1 comparison uses the first automatic reading in
+the article for each SW number, every eligible October 2006 display
+value once with no file-order or identity assumption.
