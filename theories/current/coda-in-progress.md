@@ -29,6 +29,8 @@ The main 95% Student interval across groups is **−5.02 to +3.99 ms**. The exac
 
 **The May difference deserves a check on new data.** All matches were on 20 May. Two long second intervals among short and long alternatives account for most of it. Removing those two leaves +8.26 ms. Taking the closest earlier opening interval among the original controls leaves nine sets and +4.64 ms. Selecting up to five controls anew from earlier rows gives +45.27 ms in ten sets. Closely similar long sequences already existed. In the two cases B's first click could be early enough to matter, but B's second came too late to choose between the proposed short and long beats. One case has a clipped third click. Neither has a second tag verifying the critical assignment. [May evidence and alternatives](../../experiments/coda-in-progress/evidence.md#why-may-looks-different)
 
+**The gap after that one** does not clearly change either: +0.7% on 78 tag cases (−2.9 to +5.3) and +1.2% on 291 of the 2023 birth recording (−0.6 to +3.0). The tag cases overlap with those above. Two stronger effects fell once codas in company were compared with codas in company, and calls with calls of the same minutes. [Follow-up by @ERuban](../../experiments/foreign-click/README.md) · [#3506](https://github.com/DenisSergeevitch/whales2human/pull/3506).
+
 ## Can we tell whether C listened to something new?
 
 Knowing that two trains overlap can help predict both from their shared situation. We instead asked whether knowing the **exact timing of the latest partner click** adds something.
