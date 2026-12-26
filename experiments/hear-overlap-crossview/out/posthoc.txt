@@ -1,0 +1,8 @@
+P1/P2/P3 by role, status: n | absent, absent-covered | split(plan), split(strict) | decoy present, decoy same, decoy split
+dev isolated 300 | 59 4 | 0 0 | 5 0 0
+dev near 42 | 12 2 | 2 0 | 0 0 0
+dev overlapping 286 | 45 3 | 56 15 | 2 0 0
+held isolated 497 | 249 23 | 2 2 | 5 0 1
+held near 123 | 54 6 | 0 0 | 2 0 2
+held overlapping 336 | 255 34 | 20 3 | 2 0 2
+P4 held discordant share overlapping minus isolated 0.2824 95% [0.1709, 0.3753] blocks 11

@@ -1,0 +1,18 @@
+tag clicks clicks_listed_in_two_rows(<=1ms)
+sw078a 1060 19
+sw078b 80 0
+sw078c 361 4
+sw090a 1840 26
+sw090b 1763 31
+sw091a 798 19
+sw091b 670 6
+sw119a 479 0
+sw119b 469 1
+sw133a 266 3
+sw133b 910 6
+non-strict split rows: role status kind count
+dev near minor_click_unique 2
+dev overlapping minor_click_also_in_major_row 29
+dev overlapping minor_click_unique 12
+held overlapping minor_click_also_in_major_row 8
+held overlapping minor_click_unique 9

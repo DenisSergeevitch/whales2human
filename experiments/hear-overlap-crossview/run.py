@@ -16,6 +16,7 @@ TOL = 0.003
 LAGS = np.round(np.arange(-300, 301) / 1000.0, 3)
 CLUSTER_GAP = 1.0
 ISO = 1.0
+DUPFIX = False  # POST HOC switch, set by --dup-fix
 
 
 def load(path):
@@ -98,6 +99,16 @@ def outcomes(rows, a, b, o):
     for k in A:
         n = rows[k]["n"]
         idx = [i for i in matched[k] if i is not None]
+        if DUPFIX and idx:
+            # POST HOC (after the pre-registered run): a matched click listed in two
+            # reference rows (copies within 1 ms) is credited to the majority row.
+            own = [int(bown[i]) for i in idx]
+            maj = max(set(own), key=own.count)
+            mt = bt[bown == maj]
+            mi = np.flatnonzero(bown == maj)
+            for j, i in enumerate(idx):
+                if bown[i] != maj and np.abs(mt - bt[i]).min() <= 0.001:
+                    idx[j] = int(mi[np.argmin(np.abs(mt - bt[i]))])
         m = len(set(idx))
         if m < 3 or m < n / 2:
             out[k] = "absent"
@@ -201,7 +212,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--dup-fix", action="store_true", help="POST HOC: credit clicks listed in two reference rows to the majority row")
     a = ap.parse_args()
+    global DUPFIX
+    DUPFIX = a.dup_fix
     os.makedirs(a.out, exist_ok=True)
     lines = []
     P = lambda *x: lines.append(" ".join(str(v) for v in x))
