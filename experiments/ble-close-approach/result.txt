@@ -1,0 +1,49 @@
+T-3420 full nav old_range 59 59 0
+primary missing weak_excluded kept first last azimuth_omitted 0 0 59 30 29 0
+model 3D within15 azimuth elevation first last constant
+R 15.689 24 36.154 8.795 13.587 16.396 15.640
+C 12.119 54 25.080 7.528 10.250 12.968 12.085
+S 4.994 57 5.729 3.950 4.076 5.690 11.025
+D 1.694 57 1.689 1.217 1.450 1.941 10.292
+revD 32.182 0 74.722 13.546 30.980 32.803 33.074
+D gains R C S revD constant +13.995 +10.425 +3.300 +30.488 +8.598 pass True
+strong missing weak_excluded kept first last azimuth_omitted 0 0 59 30 29 0
+model 3D within15 azimuth elevation first last constant
+R 15.689 24 36.154 8.795 13.587 16.396 15.640
+C 12.119 54 25.080 7.528 10.250 12.968 12.085
+S 4.994 57 5.729 3.950 4.076 5.690 11.025
+D 1.694 57 1.689 1.217 1.450 1.941 10.292
+revD 32.182 0 74.722 13.546 30.980 32.803 33.074
+D gains R C S revD constant +13.995 +10.425 +3.300 +30.488 +8.598 pass True
+height900 missing weak_excluded kept first last azimuth_omitted 0 0 59 30 29 0
+model 3D within15 azimuth elevation first last constant
+R 15.720 22 36.154 9.376 14.054 16.212 15.805
+C 12.291 54 25.080 8.146 10.802 12.781 12.365
+S 5.580 57 5.729 4.776 4.950 5.943 11.141
+D 2.341 57 1.689 2.037 2.238 2.442 10.181
+revD 31.653 0 74.722 13.567 30.881 32.247 32.682
+D gains R C S revD constant +13.379 +9.950 +3.239 +29.312 +7.840 pass True
+height862 missing weak_excluded kept first last azimuth_omitted 0 0 59 30 29 0
+model 3D within15 azimuth elevation first last constant
+R 15.671 24 36.154 8.682 13.501 16.470 15.610
+C 12.078 54 25.080 7.408 10.149 13.007 12.033
+S 4.889 57 5.729 3.779 3.908 5.648 11.079
+D 1.545 57 1.689 1.051 1.312 1.842 10.168
+revD 32.232 0 74.722 13.671 30.991 32.908 33.151
+D gains R C S revD constant +14.126 +10.533 +3.344 +30.687 +8.623 pass True
+clock0 missing weak_excluded kept first last azimuth_omitted 0 0 59 30 29 0
+model 3D within15 azimuth elevation first last constant
+R 16.839 19 40.059 8.877 14.630 17.552 16.778
+C 13.262 49 28.651 7.814 11.256 14.156 13.212
+S 6.017 57 8.504 4.451 4.778 6.860 10.745
+D 2.473 57 2.646 1.837 1.968 3.033 10.443
+revD 33.198 0 77.658 13.719 32.040 33.835 34.141
+D gains R C S revD constant +14.366 +10.789 +3.545 +30.726 +7.970 pass True
+clock17 missing weak_excluded kept first last azimuth_omitted 0 0 59 30 29 0
+model 3D within15 azimuth elevation first last constant
+R 14.038 48 30.700 8.486 12.174 14.724 14.038
+C 10.505 56 20.238 6.799 8.893 11.254 11.212
+S 3.709 57 2.205 3.043 3.131 4.114 10.907
+D 1.360 57 2.485 0.607 1.355 1.360 10.758
+revD 30.777 0 72.139 13.463 29.481 31.317 31.541
+D gains R C S revD constant +12.678 +9.145 +2.349 +29.417 +9.398 pass False

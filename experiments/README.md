@@ -3064,6 +3064,10 @@ done | python3 -IB experiments/northeast-dip/extra.py
 python3 -IB experiments/northeast-dip/run.py sw16_134aprh13.mat "$D/S06/sw16_134aprh13.mat"
 ```
 
+## T-3427 · Three-dimensional AR40 check close to AMAR705
+
+[Reproduction and credits](ble-close-approach/README.md) · [Plan](ble-close-approach/plan.md). Over 59 blocks the 3D median error was 1.69° for the anchored projection and 4.99° for the ship shift. The 3° margin held at 7 s but failed at 17 s.
+
 ## T-3063 · Can a second recorder confirm two active tracks in the same minute?
 
 [Replay and credits](two-track-minutes/README.md) · [Report](../theories/current/two-track-minutes.md) · [Same-recording checks and cases](two-track-minutes/followup/README.md)
