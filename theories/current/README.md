@@ -27,6 +27,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3018 · Early and late coda tilt](disjoint-coda-tilt.md) needs independently marked prefixes and continuous follow-up. The Pacific positive prediction failed, and the Mediterranean and Dominica matched comparisons remain open.
 
+[T-3160 · Which historical recordings could support a count comparison?](historical-count-clock.md) Eight dates could work with ideal order. Recover full recordings and independent assignments before scoring returns.
+
 [T-3014 · Pursuit before reduced stroking](pursuit-before-stroke-drop.md) scored event order on four reused Norway deployments. Only one met the frozen cue-arm floor. A new test needs verified arrivals and time-resolved strokes and pursuits on fresh pairs.
 
 [T-3113 · Refitting the opener forecast](opener-completion-refits.md) finds that uncertain labels can reverse the apparent annotation-level gain when they enter training. The behavioral test needs new continuously recorded paired encounters. [#3113](https://github.com/DenisSergeevitch/whales2human/pull/3113)
@@ -363,7 +365,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-3068 · Nearer or more recent dive?](dive-place.md) | Only 20 complete deep outcomes with a penultimate departure at least 500 m nearer than the latest. Zero tags reached ten. A pre-crossing GPS coverage audit; compare the two forecasts on more discordant starts. |
 | [T-1351 · Hunting together](hunt-together.md) | Whales tagged side by side hunt in the same minutes, +.39 against .00 by chance, though two of 14 pairs do not. Two far pairs do not, but those were exposed to sonar. Find moments when only one whale could have known that the other was leaving. |
 | [T-1376 · Pressure-defined adjacent-dive depth](s06-depth-carryover.md) | After pressure repair and release truncation on 12 reused dates, adjacent depth ranks were −0.021 vs −0.229 shuffled (p .021). Date omissions span both signs. The restandardized trend check gives −.318 vs −.462 from refitted rank shuffles (p .0326) only after the post hoc release cut. |
-| [T-1362 · Can the first click tell a companion to leave?](first-click-cue.md) | Of 38 joint starts, 14 second whales left before the first click of the pair (a third whale had clicked before in 3, 6 cannot be checked, 5 had no earlier click on any tag) and 24 could have heard one. Find when those 24 turned down, on tags with sound and pressure. |
+| [T-1362 · Can the first click tell a companion to leave?](first-click-cue.md) | Of 38 joint starts, 14 second whales left before the first click of the pair (a third whale had clicked before in 3, 6 cannot be checked, 5 had no earlier click on any tag) and the other 24 pairings give [22 distinct later starts against 14.93 shifted](first-click-cue.md#counting-each-possible-follower-once). Compare earlier movement with verified arrivals on new paired tags. |
 | [T-1311 · Historic matched-count reunion](watkins-reunion.md) | Independent chart and four-channel delay remeasurement from authorized WHOI 7200900F. The reported numbers remain exploratory. |
 | [T02 · Both roles' pauses](role-clocks.md) | The gain fell from .002462 on 521 starts to .000075 after refitting on 344 with earlier controls. Test on localized pairs with a decision before the next start. |
 | [T03 · W01 from both ends](w01-both-ends.md) | Blind annotators to time direction on new recordings and test which way the gain follows. |

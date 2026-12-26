@@ -812,6 +812,14 @@ Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.
 
 [Selection, counts and replay](id-bandnull-buoy.md) · [Plan](id-bandnull-buoy-plan.md)
 
+## Stereo coverage for tag 061b
+
+[Inventory and replay](id-bandnull-wearer.md) · [Clock control plan](id-bandnull-wearer-sensitivity.md) · [Timing sensitivity](id-bandcopy-wearermarks.md) · [Held-recording check](id-bandnull-tiltrole.md)
+
+## T-1570 after the ADEON recording audit
+
+[Results and replay](id-bandcopy-adeondays.md) · [Plan](id-bandcopy-adeondays-plan.md) · [T-1641 gap transfer](id-bandcopy-adeongap.md) · [T-1622 peak transfer](id-bandcopy-adeonpeaks.md)
+
 ## T-2641 · IPI mirror
 
 [Result and limits](../theories/current/ipi-mirror.md) · [Plan](ipi-mirror/plan.md) · [Replay and expected outputs](ipi-mirror/README.md). Standard-library scorer and independent checker reconstruct B1–A–B2 sequences from pinned S19A. The frozen result is underpowered: 30 development sequences on two dates and zero later sequences.
@@ -868,6 +876,10 @@ per-call columns and the summary header for the aggregate rows.
 ## T-2949 · Does an Ali-only reference separate his clicks from Daren’s on another recording?
 
 [Replay and credits](ali-one-reference/README.md) · [Report](../theories/failed/ali-one-reference.md)
+
+## T-2239 after the ADEON recording audit
+
+[Results and replay](id-bandnull-revision.md) · [Plan](id-bandnull-revision-plan.md)
 
 ## Paired rebound
 
@@ -986,6 +998,18 @@ python3 -I experiments/s429c-paired-pause-synchrony/check.py --data-dir "$D" --s
 ```
 
 Expect `VERDICT: NOT_SUPPORTED`, `8,235` bins (`8` dates, incl. `2,373` from sonar-exposed `sw19_241`), primary `pause_A(k)` `+0.309%` (`p_date=0.2578`, `p_shift=0.1756`), concurrent `k+1` `+1.000%` (`p_date=0.1875`), strictly-future `k+2` `+0.954%` (`p_date=0.0703`), post hoc excl. `sw19_241` (`5,862` bins, 7 dates): `-0.019%` / `+0.127%` / `+0.126%`, and `check.py PASSED` (`7` evaluations, max abs diff `2.154e-14 < 1e-9`).
+
+## T-3149 · Do shared deletions create paired pauses?
+
+[Plan](shared-gap-accounting/plan.md) · [Report and replay](shared-gap-accounting/README.md) · [Scores](shared-gap-accounting/output.txt) · [Recount](shared-gap-accounting/recount.txt). Use the same S429C input as T-2679 above with Python 3.12 and NumPy.
+
+```sh
+python3 -I experiments/shared-gap-accounting/score.py "$D/clall.txt"
+python3 -I experiments/shared-gap-accounting/check.py "$D/clall.txt"
+python3 -I experiments/shared-gap-accounting/starts.py "$D/clall.txt"
+```
+
+Expect 129 joint changes in 8,235 forecasts, +0.214068 of +0.308614 points and −0.118215% on the 7,649 unchanged rows. In the [post hoc check](shared-gap-accounting/restore.md), restoring one run shortens both gaps in 58 of 129 cases. Counting [only newly starting gaps](shared-gap-accounting/starts.txt) gives +0.208560% on all rows and −0.230658% on the same subset.
 
 ## T-2680 · Within-bout coda tempo drift and inter-coda gap coupling on single wearers (S19A)
 
@@ -36588,6 +36612,11 @@ python3 -I experiments/voice_dependence_review.py --dialogues "$D/S01/sperm-whal
 
 Expect the synthetic self-test to pass, then **47 exchanges on 7 dates**, the primary positive in **45/47** (2–10 s copies) and **46/47** (0.5–2 s copies), and pooled ratios of **1.98**, about **0.56–0.62** and **1.39** for starts under 0.5 s, 1–3 s and 3–4 s apart. `--power` adds the planted table (about a minute in all). The second command is the labelled post hoc shadow check (about a minute and a half); the third reprints the 60-world synthetic false-alarm table (about two minutes). The fourth was written after review: it finds **six pairs** of recordings that are two views of one exchange and rescores all 64 ways of keeping one view each (**41 exchanges**, primary positive in **38–39** and **39–40**, about two minutes); it also names the one date whose mean changes sign, `2014-04-24: not positive in 32 of 64 choices` (2–10 s copies) and `48 of 64` (0.5–2 s copies), one scored exchange. The fifth repeats the post hoc shadow comparison on those 41 exchanges for all 64 choices (about ten minutes): at reset rate 0.2 expect S01 outside the shadow's range at 2–3 s in **63 of 64** choices and at 3–4 s in **61 of 64**, and `fewest bins outside over the fifteen settings: 6 of 12`. See the [frozen plan](voice-dependence-plan.md).
 
+## T-3160 · Historical recordings with alternative click counts
+
+[Plan](count-clock-screen/plan.md) · [Inputs and replay](count-clock-screen/README.md) · [Report](../theories/current/historical-count-clock.md).
+Eleven recordings on eight dates could supply alternatives under ideal ordering. No verified sequence recovered.
+
 ## T-1242 · Gradual count convergence
 
 [Plan](count-convergence-plan.md) · [Report and replay](count-convergence-results.md#coverage-and-replay) ·
@@ -43979,6 +44008,8 @@ Expect `strict: minutes with >=2 simultaneous trains 0/23; of those beating shuf
 
 ## T-1280 · Repeat dose
 
+[Order audit, #3155](repeat-order/README.md) · [Plan](repeat-order/plan.md) · [Counts](repeat-order/output.txt). Run `python3 -I experiments/repeat-order/audit.py "$CSV"` with the same S19A file. Of 893 returns, B's previous call finished before both cues in 62.
+
 [T-1280](../theories/failed/repeat-dose.md) follows its [frozen plan](repeat-dose-plan.md). Input: Assayag et al.'s
 table ([S19A](../SOURCES.md#s19a-retagged-deployment)) at `$D/S14/`; the scorer checks its SHA-256. It uses the
 standard library and `exchange_core.py`. The recount needs NumPy (tested with Python 3.13.18, NumPy 2.5.3).
@@ -46596,6 +46627,14 @@ python3 -I experiments/coda-hush/score.py "$D"
 Expect "READING: no change of more than 8 points" at the end. Without the 12 files the program prints the score and its first three controls, then stops.
 
 **Where the tables come from.** 42 of the 46 were text here already. The four large ones hold 423 of the 451 cases. The score was first run on the files of #1171, pinned in [beat-pace.sha256](beat-pace.sha256) and stored only in that fork. The text here is not a copy of them: on 23 December 2026 we made the four again with [beat_clicks.py](beat_clicks.py) from 899 one-minute files of NOAA (167 GB pass through, 20 GB stay, see [Side by side](#side-by-side)), and they do **not** match those hashes. The number of clicks agrees with a reviewer's count of the pinned ones (472,537 with the 42 text tables), and so do the click times and directions of all 3,562 tracks that [beat-pace-trains.txt](beat-pace-trains.txt) lists for three of the four. The primary score is the same digit for digit. A second session of the same agent rebuilt them from a separate download and got the same clicks.
+
+**What "one in five" means, 26 December 2026.** [Paired trials](track-persistence/README.md) ([plan](track-persistence/plan.md)), after a [count of the tracks](recurring-tracks/README.md) ([plan](recurring-tracks/plan.md)) and a [replay of the 24 trials](pause-sensitivity/README.md) ([plan](pause-sensitivity/plan.md)) · [#3165](https://github.com/DenisSergeevitch/whales2human/pull/3165). The counts repeat in seconds, without packages, from the [table of all trials](track-persistence/per-trial.tsv):
+
+```sh
+python3 -I experiments/track-persistence/recount.py experiments/track-persistence/per-trial.tsv
+```
+
+Expect `none 3 157 92 68 28` first and `Checked 4,000 rows and the reported intervals.` last. The three pages give the full replay from the click tables.
 
 ## Side by side, the 4 ms limit
 
@@ -50166,6 +50205,19 @@ python3 -m venv "$D/env"; P="$D/env/bin/python"; E=experiments/two-tags-one-whal
 
 Under a minute each and 1.3 GB of memory. Expect −2.50 s on 248a/b and +5.17 s on 250a/b. `recount.py` shares no code and gives −2.51 and +5.17. `after.py` was chosen after the score and `review.py` in review: the error alone gives the Dominica medians in .033% and .002% of draws with a constant of up to 2.50 s. The wearers come from the field report, by hand. No other manual step.
 
+## First click followers
+
+[T-1362 audit](../theories/current/first-click-cue.md#counting-each-possible-follower-once) · [Plan](first-click-followers/plan.md) · [Output](first-click-followers/output.txt)
+
+Use Python 3.12 and NumPy 2.3.5. Download clall.txt via Related Files in the [Marques supplement](https://github.com/TiagoAMarques/SpermWhaleCueRates/blob/f35af43d1978877a95bf832dc5c2b2725512b377/SpermWhaleCueRatesSuppPub1.Rmd) to an external directory D. Both programs check the [S429C digest and release](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). Local use only.
+
+```sh
+python3 -I experiments/first-click-followers/score.py "$D/clall.txt"
+python3 -I experiments/first-click-followers/check.py "$D/clall.txt"
+```
+
+Expect 14 early and 24 possible pairs, 22 distinct possible second starts, 14.934 shifted and 74 of 999 shifts at least as high. The second program also reports 20 single and two double credits.
+
 ## First click cue
 
 [Result](../theories/current/first-click-cue.md) · [Plan](first-click-cue/plan.md) · [Expected output](first-click-cue/output.txt).
@@ -50482,6 +50534,17 @@ The scorer checks all three SHA-256 values. Python 3.12, numpy 2.2.6, rdata 0.11
 
 Each takes under a minute. Expect 46 hunts, +0.33, p .1944 and `not supported`. The recount gives +0.3305.
 
+## Comparing buzzes within hunts
+
+[T-2061 follow-up](buzz-hunt-control/README.md) · [Plan](buzz-hunt-control/plan.md) · [Output](buzz-hunt-control/output.txt) · [Independent recount](buzz-hunt-control/check.txt)
+
+Place [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` outside the repository in `$D`. Both scripts check the digest. Python 3.12 and NumPy 2.3.5. Expect 440 cases on two reused dates and +6.99, +3.86 and +6.38 m in the three selected directions after matching hunts and depth order.
+
+```sh
+python3 -I experiments/buzz-hunt-control/score.py "$D/clall.txt"
+python3 -I experiments/buzz-hunt-control/check.py "$D/clall.txt"
+```
+
 ## Towards a buzz
 
 [Result](../theories/failed/towards-buzz.md) · [Plan](towards-buzz/plan.md) · [Expected output](towards-buzz/output.txt).
@@ -50530,6 +50593,19 @@ Without buzzes listed near the surface, [expected output](towards-buzz/surface-o
 ```sh
 "$P" -I experiments/towards-buzz/surface.py "$D"
 ```
+
+## Which companion buzzed?
+
+[T-2061 · simultaneous alternative](../theories/failed/buzz-depth-decoy.md) · [Plan](buzz-depth-decoy/plan.md) · [Output](buzz-depth-decoy/output.txt) · [Independent recount](buzz-depth-decoy/check.txt).
+
+From the root with Python 3.12.14 and NumPy 2.3.5, set `D` to a directory outside the checkout containing `clall.txt` from Related Files in the [S429C supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). Both commands verify the digest. No other inputs or manual choices.
+
+```sh
+python3 -I experiments/buzz-depth-decoy/score.py "$D/clall.txt"
+python3 -I experiments/buzz-depth-decoy/check.py "$D/clall.txt"
+```
+
+Expect 51 and 40 cases, 5 with opposite directions, all pointing down toward the buzzer. Four positive residuals and two actual descents.
 
 ## Half of a marked minute
 
