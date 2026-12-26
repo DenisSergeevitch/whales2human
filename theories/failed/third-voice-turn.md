@@ -106,8 +106,8 @@ the start of its text and did not use its list.
 ## The clock hour
 
 The rival takes the time of day from the written tag-on time in S19A. For 078a, 090b, 091a and 091b that time
-is one hour early, as [T-2023](../current/dive-order.md) and [T-208](../current/own-tag-reply.md) had already
-documented. The shared codas show it here too: the written times of 090a/b and 078a/c miss the clock offset by
+is one hour early, as [T-2023](../current/dive-order.md) had already documented, and
+[T-208](../current/own-tag-reply.md) for the 078 and 090 pairs. The shared codas show it here too: the written times of 090a/b and 078a/c miss the clock offset by
 3,600 and 3,599 s. So on 2015-03-31 one instant got two hours, one per listener. 75 moments of 090b and the
 one of 078a are affected.
 
