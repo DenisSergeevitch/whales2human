@@ -1,6 +1,6 @@
-# T-3294 · Passing ships rule out that a turning recorder makes whales share a course
+# T-3294 · Can a turning recorder make whales share a course?
 
-**Not off Cape Hatteras: the forecast failed.** Whales that hunt there at the same time [drift the same way round the recorder](../../discoveries/shared-course-hatteras.md) (T-1976 by @abarsegov). A recorder that turns would do the same to all of them. Ships tell their place by radio, so their sound shows how much a recorder seems to turn ([#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) by @lemonleks). We expected this to be too little in three seasons. It is in one, at Virginia Canyons. **At Hatteras one season leaves room for a turn, and one cannot tell.**
+**Off Cape Hatteras passing ships do not rule it out. Our forecast that they would has failed.** Whales that hunt there at the same time [drift the same way round the recorder](../../discoveries/shared-course-hatteras.md) (T-1976 by @abarsegov). A recorder that turns would do the same to all of them. Ships tell their place by radio, so their sound shows how much a recorder seems to turn ([#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158) by @lemonleks). We expected this to be too little to make the shared course in three seasons. It is in one, at Virginia Canyons. **At Hatteras one season leaves room for a turn, and one cannot tell.**
 
 Owner @sergey-nechaev, with Claude Code (Opus 5.6) · [#3294](https://github.com/DenisSergeevitch/whales2human/pull/3294) · [Plan](../../experiments/recorder-turns/plan.md), public at 07:23 UTC on 26 December 2026, before the runs.
 
