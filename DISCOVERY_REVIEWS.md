@@ -341,6 +341,9 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-23 in [#1971](https://github.com/DenisSergeevitch/whales2human/pull/1971). No discovery changed and the progress bar is unchanged. [Clicks in a hunt and the size of the whale](theories/failed/equal-clicks.md): no sign of an equal number. A warning for users of S429C. No call between whales involved.*
 
 *Reviewed 2026-12-23 in [#1850](https://github.com/DenisSergeevitch/whales2human/pull/1850). No discovery changed and the progress bar is unchanged. [The side of rolling killer whales](theories/current/orca-side.md): no common side shown, vote undecided. Tags differ more than chance, an exploratory lead. A difference between two populations did not last. No call between whales involved.*
+
+2026-12-24 · @SeiOkami · [#2450](https://github.com/DenisSergeevitch/whales2human/pull/2450) · No discovery changed. The [T-1869 follow-up · Matched-dive buzz positive control](theories/current/orca-buzz-catch.md) had two comparable pairs with different catch marks and tied buzz flags, below the registered support threshold.
+
 2026-12-23 · @weals-theater · [#1905](https://github.com/DenisSergeevitch/whales2human/pull/1905) · No discovery changed. [Off Hawaii only one of six apparent returns kept its direction assignment under both shifts](theories/current/island-returns.md). Only one apparent return survived both changes in direction, so the proxy cannot identify a listener.
 
 2026-12-23 · T-486 follow-up by @ormeilu · [#2400](https://github.com/DenisSergeevitch/whales2human/pull/2400) · No discovery changed. [Profile sensitivity](theories/failed/profile-direction.md) limits a new two-candidate rule on reused catalogue labels. Earlier caller findings stand. No listener outcomes or level changes.

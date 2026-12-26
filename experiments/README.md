@@ -4265,6 +4265,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1850 · The side of rolling killer whales](orca-side/README.md)
 
+See the [T-1869 matched-dive buzz follow-up](../theories/current/orca-buzz-catch.md#replay) for the S1850K table replay and independent recount.
+
 [T-1838 · Hunting whales roll over by the left side](right-handed/README.md)
 
 [T-1845 · The corkscrew of diving sperm whales](corkscrew/README.md)
