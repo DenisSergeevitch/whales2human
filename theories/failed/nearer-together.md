@@ -1,8 +1,8 @@
-# [NEW] · Echoes do not yet tell whether whales in the Gulf of Maine come nearer and go away together
+# [T-3591] · Echoes do not yet tell whether whales in the Gulf of Maine come nearer and go away together
 
 Whales inside the Gulf of Maine [tend to swim the same way](../../discoveries/gulf-course.md). We know it from bearings only, and a recorder that turns a little could make it. The echoes of a click say how far off a whale is, whichever way the recorder looks. So we asked whether two whales also come nearer and go away together. **The planned test met its rule, and we still do not claim it. The control beside it failed: the same speeds do not show the tide at the entrance of the Gulf.** Afterwards we saw that the speeds are much worse than their own errors say.
 
-[NEW] · owner @abarsegov, with a Claude Code agent. [Plan](../../experiments/nearer-together/plan.md) public as [`40f5f1119`](https://github.com/abarsegov/whales2human/commit/40f5f11198c) before the score. All recordings had been used before for [bearings](../../discoveries/gulf-course.md) and [distances](https://github.com/lemonleks/whales2human/tree/data/whale-distances/experiments/whale-distances).
+T-3591 · owner @abarsegov, with a Claude Code agent ([#3591](https://github.com/DenisSergeevitch/whales2human/pull/3591)). [Plan](../../experiments/nearer-together/plan.md) public as [`40f5f1119`](https://github.com/abarsegov/whales2human/commit/40f5f11198c) before the score. All recordings had been used before for [bearings](../../discoveries/gulf-course.md) and [distances](https://github.com/lemonleks/whales2human/tree/data/whale-distances/experiments/whale-distances).
 
 ## What came out
 

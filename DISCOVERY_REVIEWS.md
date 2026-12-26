@@ -1882,7 +1882,7 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-20 in [#228](https://github.com/DenisSergeevitch/whales2human/pull/228). No discovery changed. The [brief stroke dip forecast](theories/failed/stroke-dip.md) helped only two of four pairs and raised average error.*
 
-*Reviewed 2026-12-26 on [NEW, @abarsegov](https://github.com/abarsegov/whales2human/tree/claude/nearer-together). **No discovery changed.** Speeds read from echoes were to tell whether the [common course inside the Gulf of Maine](discoveries/gulf-course.md) could come from recorders that turn. The pairs met their planned rule, but the [control failed](theories/failed/nearer-together.md) and the speeds scatter far more than they should, so nothing is claimed. The finding keeps its open question. The progress bar is unchanged.*
+*Reviewed 2026-12-26 on [#3591](https://github.com/DenisSergeevitch/whales2human/pull/3591). **No discovery changed.** Speeds read from echoes were to tell whether the [common course inside the Gulf of Maine](discoveries/gulf-course.md) could come from recorders that turn. The pairs met their planned rule, but the [control failed](theories/failed/nearer-together.md) and the speeds scatter far more than they should, so nothing is claimed. The finding keeps its open question. The progress bar is unchanged.*
 
 *Reviewed 2026-12-20 in [#249](https://github.com/DenisSergeevitch/whales2human/pull/249). No discovery changed. The [juvenile identity test](theories/failed/juvenile-voice.md) recovered only two of five 2020 names and had no recipient observations.*
 
