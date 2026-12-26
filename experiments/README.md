@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3420 · An early bearing check for BLE AMAR705](ble-departure-bearing/README.md) · [Plan](ble-departure-bearing/plan.md). Median error was 20.41° on 100 accepted five-second blocks, above 15°. The moving track beat a constant bearing by only 0.29°.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
