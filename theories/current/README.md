@@ -52,6 +52,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3222 · One forecast per preceding FORK start](cycle-gap.md) found a drop in pooled next turns. Delaying the forecast did not help. Independent trios in several exchanges per day could separate timing from competition.
 
+[T-3148 · A sixth click after another sixth](sixth-after-six.md) gave a small unstable gain after accounting for the returning prefix. Test localized exchanges with more cue variation.
+
 [T-3020 · Does the tag wearer start when the next click is overdue?](overdue-entry.md) had eight starts across 249 opportunities. Documented coverage and positively bracketed starts on separate tags would resolve the timing test.
 
 [T-3018 · Early and late coda tilt](disjoint-coda-tilt.md) needs independently marked prefixes and continuous follow-up. The Pacific positive prediction failed, and the Mediterranean and Dominica matched comparisons remain open.
