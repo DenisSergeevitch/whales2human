@@ -4413,6 +4413,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-1985 · A long call to begin with](long-hello/README.md)
 
+[T-3445 · Which turn predictions survive disagreement?](turn-consensus/README.md) · [Result](../theories/current/turn-consensus.md). Always choosing the earlier position beats the gap rule by 19–32 hits in 116 windows. Separate decisions permit ten three-label windows, a coherent history at most eight.
+
 [T-1993 · Lying on a side to look sideways](roll-to-look/README.md)
 
 [T-2731 · Clicks and the own echo of the surface](own-echo/README.md)
