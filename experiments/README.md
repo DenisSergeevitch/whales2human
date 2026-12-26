@@ -46357,7 +46357,7 @@ python3 merge_slices.py . part-* && python3 second.py score
 
 ## Killer whales and sperm whales off Monterey
 
-[Plan](killer-whales-monterey/plan.md), public before the test. **Nothing that counts is scored yet.** Python 3.13, numpy 2.5.5, scipy 1.18.1, torch 2.10.0, openvino 2026.5.1. [Checksums](killer-whales-monterey/inputs.sha256) of the click table and the detector.
+[Plan](killer-whales-monterey/plan.md), public before the test · [score](killer-whales-monterey/score.txt) of 26 December 2026 · [second program](killer-whales-monterey/second/score.txt) · [encounters](killer-whales-monterey/encounters.csv) · [readers of the pictures](killer-whales-monterey/pictures) · [result](../theories/failed/killer-whales-monterey.md). Python 3.13, numpy 2.5.5, scipy 1.18.1, torch 2.10.0, openvino 2026.5.1. [Checksums](killer-whales-monterey/inputs.sha256) of the click table and the detector.
 
 **Made-up worlds**, from the public table of sperm whale clicks ([S470O](../SOURCES.md#s470o-monterey-catalogue)):
 
@@ -46375,6 +46375,14 @@ python3 second/compare.py clicks_soldeg.csv           # both score programs on 2
 python3 tables.py development                         # seconds. Too few encounters for an answer (development.txt)
 ```
 
+**The score** from what was heard in each minute of 3,725 days, 40 seconds, without any sound:
+
+```sh
+python3 tables.py minutes | diff - score.txt && echo the same
+python3 figure.py score.txt result.svg
+python3 readers.py minutes pictures/key.csv pictures/astra.csv pictures/fable.csv encounters.csv | diff - pictures/readers.txt && echo the same   # what the readers of the pictures saw
+```
+
 **From the sound.** The detector for killer whales belongs to MBARI and Google and is not copied here. Fetch it next to the programs, and do not add it to a commit:
 
 ```sh
@@ -46382,6 +46390,7 @@ pip install onnx huggingface_hub
 git clone https://github.com/duane-edgington/perch2-pytorch-port port && git -C port checkout 761abac5d && python3 port/extract_weights.py
 git clone https://github.com/mbari-org/perch-hoplite-orcas-MBNMS mbari && git -C mbari checkout 7b4359070 && cp mbari/models/orca_v10.pt mbari/
 python3 second/scan.py port mbari/orca_v10.pt         # twelve stretches, 350 MB, a few minutes: all the same but two detector values by 0.01
+python3 second/scan.py port mbari/orca_v10.pt second/sample-test.jsonl.gz   # 24 stretches of the test, 700 MB: second/sound.txt
 ```
 
 **The check of question 2** on the development months, whose lines come from the same scan with `days-development.txt` ([hidden-trial.txt](killer-whales-monterey/hidden-trial.txt), ten minutes):
