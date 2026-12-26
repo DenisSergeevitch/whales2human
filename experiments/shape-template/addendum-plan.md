@@ -31,3 +31,7 @@ Same as the primary plan: annotators' boundaries and rhythm typing (T03); only 2
 python3 -I experiments/shape-template/addendum.py <data-dir> --out experiments/shape-template/addendum.txt
 python3 -I experiments/shape-template/addendum_check.py <data-dir> --out experiments/shape-template/addendum_check.txt
 ```
+
+## Dated note, 26 December 2026 (after the score and a second review; nothing above was changed)
+
+A pass would not have shown a forecast "beyond counting + elapsed + tempo", only beyond the additive R2. Post hoc, the same neighbour step on R2's own inputs does as well on S03 as the template (gain over R2 +0.191 against +0.161). See [posthoc_rival.txt](posthoc_rival.txt).

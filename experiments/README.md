@@ -58482,7 +58482,7 @@ Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT da
 
 [Result](../theories/current/shape-template.md) · [Plan](shape-template/plan.md) (committed before any fit) · [Addendum plan](shape-template/addendum-plan.md) (post hoc design, committed before S03 was scored).
 
-Inputs: `S01/DominicaCodas.csv`, `pacific_coda_data.csv` (or `S02/pacific_coda_data.csv`) and `S03/codasp.galapagos.20260423.csv`, checked against `inputs.sha256`. Each program writes its own output file.
+Inputs: `S01/DominicaCodas.csv`, `pacific_coda_data.csv` (or `S02/pacific_coda_data.csv`) and `S03/codasp.galapagos.20260423.csv`. `score.py`, `addendum.py` and `posthoc_rival.py` stop if a file's SHA-256 differs from `inputs.sha256`; the others do not check. Each program writes its own output file.
 
 ```sh
 python3 -I experiments/shape-template/score.py <data-dir> --out experiments/shape-template/score.txt
@@ -58490,6 +58490,12 @@ python3 -I experiments/shape-template/check.py <data-dir> --out experiments/shap
 python3 -I experiments/shape-template/posthoc.py <data-dir> --out experiments/shape-template/posthoc.txt
 python3 -I experiments/shape-template/addendum.py <data-dir> --out experiments/shape-template/addendum.txt
 python3 -I experiments/shape-template/addendum_check.py <data-dir> --out experiments/shape-template/addendum_check.txt
+python3 -I experiments/shape-template/posthoc_rival.py <data-dir> --out experiments/shape-template/posthoc_rival.txt
+python3 -I experiments/shape-template/posthoc_rival_check.py <data-dir> --out experiments/shape-template/posthoc_rival_check.txt
 ```
 
-`score.py` takes about 45 s and ends `VERDICT: INCONCLUSIVE`. `check.py` is the separate recount of H1 and H2. `posthoc.py` (post hoc, about 75 s) decides nothing. `addendum.py` takes about 3.5 min and ends `ADDENDUM VERDICT: INCONCLUSIVE`; `addendum_check.py` recounts it. Expected: H1 gain +0.38978 (95% +0.22817 to +0.57195), H2 −0.04978 (−0.18018 to +0.08892), S03 addendum +0.16088 (−0.01647 to +0.31422). No manual step. Rows used: DominicaCodas 2005–2009 (fit), 2010–2012 (H1, now spent for this question), 2014–2016 (secondary); all S02 dates; all S03 dates.
+`score.py` takes about 45 s and ends `VERDICT: INCONCLUSIVE`. `check.py` is the separate recount of H1 and H2. `posthoc.py` (post hoc, about 75 s) decides nothing. `addendum.py` takes about 3.5 min and ends `ADDENDUM VERDICT: INCONCLUSIVE`; `addendum_check.py` recounts it. Expected: H1 gain +0.38978 (95% +0.22817 to +0.57195), H2 −0.04978 (−0.18018 to +0.08892), S03 addendum +0.16088 (−0.01647 to +0.31422).
+
+`posthoc_rival.py` (post hoc, about 3 min) decides nothing. It runs the template's neighbour step on R2's own inputs, splits H1 by social unit, and rescores H3 with dates in one format. Expected: `R2 - F` +0.34418 and `F - T` +0.04560 in H1; `R2 - F` +0.19113 on S03; units absent from development 892 of 2888 codas, `R2 - T` +0.04592. It repeats the R2 and T losses of the other programs; S03 at K = 20 differs by 0.00001 because tied neighbours are broken differently. `posthoc_rival_check.py` recounts the K = 50 rows for H1, H2, S03 and the unit split without importing `score.py`.
+
+No manual step. Rows used: DominicaCodas 2005–2009 (fit), 2010–2012 (H1, now spent for this question), 2014–2016 (secondary); all S02 dates; all S03 dates.
