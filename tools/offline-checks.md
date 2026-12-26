@@ -4,18 +4,19 @@ T-1557 · [#1557](https://github.com/DenisSergeevitch/whales2human/pull/1557) ·
 
 ## Purpose and scope
 
-`tools/run_checks.py` runs a **partial curated list** of sixteen standard-library checks from the repository root. These sixteen checks themselves need no network access, external datasets, or third-party packages.
+`tools/run_checks.py` runs a **partial curated list** of seventeen standard-library checks from the repository root. These seventeen checks themselves need no network access, external datasets, or third-party packages.
 
 > **Security boundary:** `tools/run_checks.py` starts ordinary subprocesses with `python3 -I`. `-I` isolates Python's import path only—it does **not** block network access, protect files, or act as a sandbox. Run this tool **only on reviewed code**.
 
 ## Selection rule (partial list)
 
-The sixteen entries below cover the repository-level stdlib tooling checks under `tools/` plus the two launch-level offline tests under `experiments/` (`test_inputs.py`, `test_dive_equal_date.py`). It is **not** full coverage of all test scripts in the repository: `tools/test_s06.py` requires `numpy`, `tools/test_rerun.py` requires a container/sandbox runner, and experiment-specific tests under `experiments/` are excluded.
+The seventeen entries below cover the repository-level stdlib tooling checks under `tools/` plus the two launch-level offline tests under `experiments/` (`test_inputs.py`, `test_dive_equal_date.py`). It is **not** full coverage of all test scripts in the repository: `tools/test_s06.py` requires `numpy`, `tools/test_rerun.py` requires a container/sandbox runner, and experiment-specific tests under `experiments/` are excluded.
 
 - `tools/check_whale_guides.py`
 - `tools/check_skill_sources.py`
 - `tools/test_affected.py`
 - `tools/test_cards.py`
+- `tools/test_check_skill_sources.py`
 - `tools/test_corpus_hygiene.py`
 - `tools/test_cutoff_check.py`
 - `tools/test_known_faults.py`

@@ -13,9 +13,10 @@ def check(path, digest):
         raise ValueError(f"Different bytes: {path}")
 
 
-def verify(upstream):
+def verify(upstream, here=None):
+    skills_dir = HERE if here is None else Path(here)
     seen = set()
-    for line in (HERE / "k-dense.sha256").read_text().splitlines():
+    for line in (skills_dir / "k-dense.sha256").read_text().splitlines():
         digest, name = line.split()
         if name in seen or ".." in Path(name).parts or Path(name).is_absolute():
             raise ValueError(name)
@@ -23,13 +24,13 @@ def verify(upstream):
         if upstream:
             check(upstream / name, digest)
         if name == "LICENSE.md":
-            check(HERE / "K-Dense-LICENSE.md", digest)
+            check(skills_dir / "K-Dense-LICENSE.md", digest)
         elif name.endswith("/SKILL.md"):
-            local = HERE / Path(name).relative_to("skills")
+            local = skills_dir / Path(name).relative_to("skills")
             if PIN + "/" + name.removesuffix("/SKILL.md") not in local.read_text():
                 raise ValueError(f"Missing upstream link: {name}")
         else:
-            check(HERE / Path(name).relative_to("skills"), digest)
+            check(skills_dir / Path(name).relative_to("skills"), digest)
     if len(seen) != 8 or "LICENSE.md" not in seen:
         raise ValueError("Check upstream inventory")
     print(
@@ -38,7 +39,12 @@ def verify(upstream):
     )
 
 
-if __name__ == "__main__":
+def main(argv=None, here=None) -> int:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--upstream", type=Path)
-    verify(p.parse_args().upstream)
+    verify(p.parse_args(argv).upstream, here=here)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

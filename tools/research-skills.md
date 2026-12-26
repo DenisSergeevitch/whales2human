@@ -34,4 +34,5 @@ together. The checksum cannot determine the quality of an adaptation.
 
 ```sh
 python3 -I tools/check_skill_sources.py
+python3 -I tools/test_check_skill_sources.py
 ```
