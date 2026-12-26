@@ -1,10 +1,12 @@
 # T-2988 · A hunting sperm whale does not climb when a neighbour's depth track ends
 
-**A strong and prompt following is excluded.** In the two minutes after the depth track of a neighbour ended, a hunting whale climbed **+3.5 m (−1.0 to +7.3)** more than in other minutes of the same recording. If one listener in four had started for the surface, the figure would be 18 m. Stops dealt at random inside the recordings give as much in 18 of 100 deals.
+**A strong and prompt following is excluded among whales with measured follow-up depth.** In the two minutes after the depth track of a neighbour ended, a hunting whale climbed **+3.5 m (−1.0 to +7.3)** more than in other minutes of the same recording. If one listener in four had started for the surface, the figure would be 18 m. Stops dealt at random inside the recordings give as much in 18 of 100 deals.
 
 **It says little about a small effect, and nothing about whales that left in silence.** A stop here is the end of a depth track, mostly a broken track and not a silence. A listener counts only if it still has a depth two minutes later, and 30% of listeners have none after a stop, against 21% otherwise. The lead that a whale ends its hunt sooner once its companion stops ([T-1229](../current/companion-stop.md)) implies an effect of a few cases in a hundred and is not touched.
 
 @apodgaiko with Claude Code (Claude Fable 5.2) · 2026-12-25 · [#2988](https://github.com/DenisSergeevitch/whales2human/pull/2988) · [Plan](../../experiments/climb-after-stop/plan.md), committed with the program and a blind design run in [`0bdf06fb0`](https://github.com/apodgaiko/whales2human/commit/0bdf06fb0e8fa8c85a4bd5245b9465be2f1341eb) before the score · Planned test on recordings that were all scored before for other questions
+
+**Coverage audit, 2026-12-26.** The [missing-depth audit](../../experiments/climb-after-stop/followup.md) ([#3309](https://github.com/DenisSergeevitch/whales2human/pull/3309)) reproduced the estimate. In a hypothetical completion that adds 72 m above a constant-speed projection for each of 98 missing focal depths after a level or rising neighbour's track ends, the full-roster estimate is +19.4 m (7.69 to 26.79). The measured-track limit does not resolve how those whales moved.
 
 ## The idea
 

@@ -5396,3 +5396,5 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+
+2026-12-26 · @cheack with Codex · [#3309](https://github.com/DenisSergeevitch/whales2human/pull/3309) · **No discovery changed.** The [Missing-depth audit](experiments/climb-after-stop/followup.md) reproduced +3.50 m for tracks with measured follow-up. An added 72 m in the missing A cases raises the hypothetical full-roster estimate to +19.4 m, above the 18 m threshold. The gap leaves actual movement unresolved.
