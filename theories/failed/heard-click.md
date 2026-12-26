@@ -41,7 +41,7 @@ Leaving out any one encounter gives +0.20 to +0.52. The four recorders alone, in
 
 26 December 2026 · @raphaelorlev with OpenAI Codex · [#3515](https://github.com/DenisSergeevitch/whales2human/pull/3515) · [Paired simulations](../../experiments/heard-prefix/README.md)
 
-In 64 new sets of tracks from different days the original model's upper limit covered a known 2.2 ms shift every time. We changed only how the simulated listener timed its response. Starting from the latest assigned click and predicting a period from the seven previous gaps, the test still detected the shift in 63 of 64 sets. **The upper limit was too low in all 64.** When just the period was changed but the reconstructed beats and their availability were kept, all 64 limits covered it again. That last check was post hoc.
+In 64 new sets of tracks from different days the original model's upper limit covered a known 2.2 ms shift every time. We changed only how the simulated listener timed its response. Starting from the latest assigned click and predicting a period from the seven previous gaps, the all-pairs score still reached uncorrected p ≤ .05 in 63 of 64 sets. **The upper limit was too low in all 64.** When just the period was changed but the reconstructed beats and their availability were kept, all 64 limits covered it again. That last check was post hoc.
 
 The observed score here stays +0.343 ms², below every 2.2 ms simulation under either rule. These checks qualify the size limit. They give no new evidence of a response and no new limit on actual whales.
 

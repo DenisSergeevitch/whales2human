@@ -2,7 +2,7 @@
 
 T-3145 · [#3515](https://github.com/DenisSergeevitch/whales2human/pull/3515) · @raphaelorlev with OpenAI Codex · 26 December 2026 · [Public plan](https://github.com/raphaelorlev/whales2human/blob/f31cd8259f8be1ede6bc925e51094d55c7809879/experiments/heard-prefix/plan.md)
 
-**Yes.** With a 2.2 ms shift timed from past assigned clicks, the test picked it up in **63 of 64** simulations. Its 95% upper limit fell **below 2.2 ms in all 64**. With the original model of the response the same limit covered 2.2 ms every time. This qualifies how far we can apply the numerical limit. The real-pair finding remains unchanged.
+**Yes.** With a 2.2 ms shift timed from past assigned clicks, the all-pairs score reached uncorrected p ≤ .05 in **63 of 64** simulations. Its 95% upper limit fell **below 2.2 ms in all 64**. With the original model of the response the same limit covered 2.2 ms every time. This qualifies how far we can apply the numerical limit. The real-pair finding remains unchanged.
 
 ## What a simulated listener can know
 
