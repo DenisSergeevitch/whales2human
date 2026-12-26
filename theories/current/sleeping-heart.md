@@ -1,6 +1,6 @@
 # T-1773 · The heart of a sperm whale at rest and gliding, seen in its tag
 
-**Every sleeping whale we could look at carries a beat of 11 to 16 a minute, and it is consistent with a heart.** It is there in all 28 rests of seven tags that were kept apart, by a method built on an eighth tag. Each beat pushes the body by about a thousandth of g, in a shape that repeats. Two whales that sleep side by side at the same moment beat at different rates. The beat is not in the water pressure, not in the compass of the tag, and it does not run on at that rate when the whale is awake. A paper of 2026 calls the heart rate of diving sperm whales unknown. We found no earlier measurement. Once a tag has come off the whale the beat is not found (0 of 89 windows, in a band chosen afterwards, because [the planned one was blind](#the-same-tags-without-a-whale)). In silent glides up from 130 to 520 m a rhythm of 11 a minute at depth and 14 to 15 near the surface is found, which is weaker evidence. **This is indirect.** It is a push on the skin and no electrocardiogram, on eight whales, by one method on one kind of tag.
+**Every sleeping whale we could look at carries a beat of 11 to 16 a minute, and it is consistent with a heart.** It is there in all 28 rests of seven tags that were kept apart, by a method built on an eighth tag. Each beat pushes the body by about a thousandth of g, in a shape that repeats. Two whales that sleep side by side at the same moment beat at different rates. The beat is not in the water pressure, not in the compass of the tag, and it does not run on at that rate when the whale is awake. A paper of 2026 calls the heart rate of diving sperm whales unknown. Our original search missed [a Japanese field report](../../SOURCES.md#s-ecg-heart-rate-of-sperm-whales-off-japan). The team reports measuring heart rate in July 2026 during parts of deep dives and shallow rests with a tag carrying an electrocardiogram sensor. The abstract gives no rates. Once a tag has come off the whale the beat is not found (0 of 89 windows, in a band chosen afterwards, because [the planned one was blind](#the-same-tags-without-a-whale)). In silent glides up from 130 to 520 m a rhythm of 11 a minute at depth and 14 to 15 near the surface is found, which is weaker evidence. **This is indirect.** It is a push on the skin and no electrocardiogram, on eight whales (five in the long rests and four in glides, with FORK in both), by one method on one kind of tag.
 
 ![Push on the body in 40 s of a rest, and the rate of every rest by tag](../../experiments/sleeping-heart/results/heart.png)
 
@@ -141,7 +141,7 @@ So this test does not help to tell a heart from a tail. More jolts, or the origi
 
 1. Tags of other teams, on resting sperm whales, by the program as it stands: a beat between 8 and 20 a minute in 80% of rests of 500 s.
 2. The original sound and acceleration of these tags at full rate, held by the teams that made them. Heart sounds at the beats would be proof enough to start with.
-3. An electrode and an accelerometer on one whale.
+3. Compare an electrocardiogram and the movement of one whale during the same rest. The [Japanese tag](../../SOURCES.md#s-ecg-heart-rate-of-sperm-whales-off-japan) carried sensors for both. The abstract gives no such comparison.
 4. Faster near the surface: on new glides of 4 minutes or more the upper third should beat faster than the lower in four of five.
 
 ## Limits
@@ -151,7 +151,7 @@ So this test does not help to tell a heart from a tail. More jolts, or the origi
 - The rests were chosen by posture. Whether the whales sleep is not measured.
 - The rule of the peak and the test of shape were changed on the first tag, before the others were opened. The plan says so.
 - In glides a stroke or a swing of the body could make a rhythm too. Glides were chosen by a small sway, not by eye.
-- We searched for earlier measurements and found popular pages without a source. Old whaling or stranding records may hold one that we missed.
+- The [Japanese report](../../SOURCES.md#s-ecg-heart-rate-of-sperm-whales-off-japan) gives no rate or trace to compare with the beats here. Older measurements may also exist.
 
 ## Credit
 
