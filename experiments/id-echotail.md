@@ -88,17 +88,40 @@ compared echo features with pulse proxies. [#3118](https://github.com/DenisSerge
 tested a waveform filter on planted paths. Here no waveforms or
 independently labelled paths were available for the test.
 
+## Follow-up checks
+
+- [Other recordings](id-echonull.md) supplied a replacement interval
+  matched on deployment, click count and coarse opening rhythm for
+  nine near pairs. Eight continued against one expected on that support.
+- In the [Gulf catalogue](id-echofolds.md), 36 of 37 qualifying near
+  pairs continued. Only two of 512 later controls qualified and neither
+  continued. The corrected Pacific list gave 17/18, or 16/17 after
+  rejecting shared marks and requiring disjoint pairs.
+- [After seeing the fourth-click result](id-echocontinue.md), we checked
+  the remaining Pacific positions. All 15 near matches persisted to
+  the fifth. The sole qualifying control broke there. This is an
+  adaptive check on the same calls.
+
+These comparisons do not supply the missing Pacific conditional control.
+The independent [integer recount](id_echotail_verify.py) matched all
+162 pair decisions. One near pair shared a mark at recorded precision,
+but failed the prefix. None passing the prefix shared a mark within 1 ms.
+
 ## Replay
 
 Credit NOAA Fisheries, Pacific Islands Fisheries Science Center and
 NOAA NCEI for [SPIPAN200](../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality)
 ([DOI](https://doi.org/10.25921/69ge-bc95)). Credit @Tenischev for the
-derived calls. Python 3 standard library. The script verifies the input
+derived calls. Python 3.11 standard library. The script verifies the input
 digest. Keep the pair keys outside the repository. Blank rates mean
 zero qualifying cells. The control band includes one second and
 excludes three.
 
 ```sh
 python3 -IB experiments/id_echotail.py ../inputs/echotail-pairs.csv
-git diff --exit-code -- experiments/id-echotail-summary.csv
+python3 -IB experiments/id_echotail_verify.py ../inputs/echotail-pairs.csv
+python3 -IB experiments/id_echonull.py
+python3 -IB experiments/id_echofolds.py
+python3 -IB experiments/id_echocontinue.py | cmp - experiments/id-echocontinue.csv
+git diff --exit-code -- experiments
 ```

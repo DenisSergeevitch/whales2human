@@ -12,6 +12,10 @@ No deployment-day supplied both kinds of passing prefixes. A difference
 in the joint rate of matching all four cannot resolve continuation
 given the first three. The catalogue itself selected complete series.
 
+In the [Gulf transfer](../../experiments/id-echofolds.md), 36 of 37 nearby
+prefixes continued and neither of two qualifying controls continued.
+These catalogue results describe alignment among selected calls.
+
 A new recording sample needs later controls with comparable prefixes
 on the same days and positions marked independently of the fourth
 click. These annotations alone cannot identify echoes or individuals.
