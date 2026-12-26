@@ -1907,6 +1907,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-21 in [#591](https://github.com/DenisSergeevitch/whales2human/pull/591). No discovery changed. [T-591](theories/failed/noise-gaps.md) · The target is a workbook annotation. Noise, detection, caller and behavior remain confounded. No progress check changed.*
 
+*Reviewed 2026-12-22 in [#1161](https://github.com/DenisSergeevitch/whales2human/pull/1161). No discovery changed. The [exploratory G5a audit](theories/failed/intervening-gap.md) reuses previously studied recordings. Pooling reverses the comparison. An observed intervening role does not establish reception or a response.*
+
 *Reviewed 2026-12-21 in [#592](https://github.com/DenisSergeevitch/whales2human/pull/592). No discovery changed. [T-592](theories/failed/timing-links.md) · The roster was small and deliberately selected. Only one unfamiliar pair shared a social unit. No progress check changed.*
 
 *Reviewed 2026-12-21 in [#594](https://github.com/DenisSergeevitch/whales2human/pull/594). No discovery changed. [T-594](theories/failed/extra-peaks.md) · Unmatched peaks may be echoes, other pulses or unmarked sounds. The effect of adding ship noise was never scored. No progress check changed.*

@@ -26702,6 +26702,18 @@ python3.13 -I experiments/noise_gaps.py ../Results.xlsx ../sperm-whale-dialogues
 The [script](noise_gaps.py) checks the source digests and prints aggregate results.
 Adding the three interior click positions raised loss from 1.1946 to 1.2215 bits per opening. The full model lost on all four dates.
 
+## T-1161 Intervening opening
+
+[Report](../theories/failed/intervening-gap.md) · [Plan](intervening-gap-plan.md) · [Date summaries](intervening-gap.csv) · [Script](intervening-gap.py)
+
+From the root with Python 3.11+ and the standard library, run
+
+```sh
+python3 -I experiments/intervening-gap.py
+```
+
+Across 65 triplets, indicating the first intervening gap raised equal-date error from 18.36 to 18.92 ms. Copying the previous focal opening cost 14.42 ms. This checks date arithmetic from [Diamant et al. (2026), S82R](../SOURCES.md#s82r-recording-identifiers) and [Sharma et al. (2024), S01](../SOURCES.md#s01-dominica-dialogues). The original fits and auxiliary checks are described in the report. No external files are required for this summary check.
+
 ## T-592 Cross-year links from timing
 
 [Report](../theories/failed/timing-links.md) · [Plan](timing-links-plan.md)
