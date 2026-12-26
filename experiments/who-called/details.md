@@ -14,14 +14,16 @@ The plan said of rule 1: whoever passes it knows more than "it sounds like the l
 
 **The 123 calls are held against 74 pairs of earlier ones,** because a last call that is too young is passed over, and several new calls then meet the same two old ones. @crimeacs [saw this](https://github.com/DenisSergeevitch/whales2human/pull/3137#pullrequestreview-6510898577). 26 pairs serve more than one call, one of them five. If each pair counts once, the sound is right in 67 of 100 (62 to 74 with encounters drawn by lot, 57 to 76 with the pairs drawn by lot, [output](pairs.txt)). In the first count nearly every call has a pair of its own, 237 for 240.
 
-| The own whale's earlier call ended | First count | Rule 4 |
-| --- | --- | --- |
-| up to 30 s ago | 80 of 100 (74 to 86; 73 to 86), 196 calls | up to 60 s: 77 (70 to 88; 61 to 89), 39 calls |
-| 30 to 60 s ago | 73 (50 to 82; 54 to 89), 26 calls | |
-| 1 to 2 minutes ago | 56 (38 to 62; 29 to 81), 18 calls | 57 (36 to 68; 36 to 75), 23 calls |
-| 2 to 5 minutes ago | not asked | 69 (59 to 76; 57 to 80), 61 calls |
+**A third count, promised and forgotten.** The note on rule 4 in the plan also asks for pairs of earlier calls that are about equally old, one at most 1.5 times as old as the other. We made that count on 25 December, but until 26 December it stood only in the [output](clock.txt). The sound is right in 73 of 116, **63 of 100** (58 to 68; 52 to 73), 6 encounters. With every encounter the same it is 64 (59 to 70), and if each of the 63 pairs counts once, 61 ([output](same_age.txt), [every case](same-age.csv)). It is less than in the other two counts because most of these calls are old, 171 and 161 s in the middle.
 
-The voice does not fade evenly here, and with so few calls between 1 and 2 minutes we make nothing of the dip.
+| The own whale's earlier call ended | First count | Rule 4 | Both earlier calls about equally old (age of the older one) |
+| --- | --- | --- | --- |
+| up to 30 s ago | 80 of 100 (74 to 86; 73 to 86), 196 calls | up to 60 s: 77 (70 to 88; 61 to 89), 39 calls | up to 60 s: 21 of 25 |
+| 30 to 60 s ago | 73 (50 to 82; 54 to 89), 26 calls | | |
+| 1 to 2 minutes ago | 56 (38 to 62; 29 to 81), 18 calls | 57 (36 to 68; 36 to 75), 23 calls | 5 of 12 |
+| 2 to 5 minutes ago | not asked | 69 (59 to 76; 57 to 80), 61 calls | 47 of 79 |
+
+Up to a minute the sound is right in about 8 of 10 cases in all three counts, later in about 6 of 10. The voice does not fade evenly here, and with so few calls between 1 and 2 minutes we make nothing of the dip.
 
 ## Is the judge right?
 
@@ -71,6 +73,7 @@ The number says how often the right whale is named, of 100.
 | its rhythm? | 54 (52 to 58; 51 to 58) | 57 (52 to 63; 52 to 63) |
 | chance? The sounds of each encounter dealt out anew, 200 times | 50 (44 to 57) | |
 | the same two earlier calls again and again? Each pair counted once | 77 (74 to 83; pairs drawn by lot 72 to 82) | 67 (62 to 74; pairs drawn by lot 57 to 76) |
+| the age? Both earlier calls about equally old, 116 cases ([output](same_age.txt)) | | 63 (58 to 68; 52 to 73) |
 | one encounter? Without the largest, 28 October | 79 (74 to 84; 71 to 87) | 68 (60 to 78; 54 to 81) |
 | a few big encounters? Each one counts the same, big or small ([output](pairs.txt)) | 79 (68 to 90), 8 encounters. Those with 3 cases or more 81 (73 to 90), 6 encounters | 77 (66 to 89), 7 encounters. Those with 3 cases or more 73 (63 to 85), 6 encounters |
 | a neighbour? Only directions within .15 ms count as one whale | 77 (72 to 82; 69 to 85) | 67 (60 to 79; 53 to 82) |
