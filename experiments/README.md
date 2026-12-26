@@ -497,6 +497,10 @@ per-call columns and the summary header for the aggregate rows.
 
 [T-3139 · Close bearings on two recorders](id-bandnull-approach.md) · [Open question](../theories/current/id-bleclose.md)
 
+## Mauritius single-name replay
+
+[T-2856 · Single-name replay](id-bandnull-solo.md) · [Masked comparison](id-bandcopy-solo.md)
+
 ## Paired horizon
 
 [T-2668 result](../theories/failed/paired-horizon.md) · [Frozen plan](paired-horizon-plan.md) · [Regional archive replay](paired-horizon-archive.md)
