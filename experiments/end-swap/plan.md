@@ -234,4 +234,3 @@ adversarial onset ceiling even if all pass. If the observed test
 fails, call the design insensitive at each planted setting with
 less than 80% recovery. A failure even with high recovery challenges
 this timing template only. No conclusion of no hearing or no response.
-

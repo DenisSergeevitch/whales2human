@@ -5396,3 +5396,4 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-25 · [#2754](https://github.com/DenisSergeevitch/whales2human/pull/2754) · No discovery changed and the progress bar is unchanged. [Do singing fin whales time their notes to each other?](theories/failed/fin-duet.md): the planned test is undecided (the next note moves by up to 0.124 s, p .001, where 0.15 s was needed), and the cause of this small link is unknown. Another species, and nothing about sperm whales follows.
 
+2026-12-26 · [#3372](https://github.com/DenisSergeevitch/whales2human/pull/3372) · No discovery changed. [Does slowing follow the last click?](theories/current/end-swap.md) finds no timing lead on reused T-429 targets and an inversion for a wider planted change. No negative claim about hearing. No progress change.
