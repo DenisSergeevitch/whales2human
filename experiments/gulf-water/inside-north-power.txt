@@ -1,0 +1,13 @@
+230 whales in 24 weeks. Bearings of both tables: middle miss 0.2 degrees, 133 recordings with one whale in both, 100% within 10
+mean: M2 east 0.22, north 0.32 m/s
+    sense +1: 95% of draws of weeks within 43 degrees, 97% within 60, 0.2% beyond 120
+    sense -1: 95% of draws of weeks within 49 degrees, 97% within 60, 0.2% beyond 120
+top: M2 east 0.30, north 0.38 m/s
+    sense +1: 95% of draws of weeks within 39 degrees, 98% within 60, 0.1% beyond 120
+    sense -1: 95% of draws of weeks within 44 degrees, 98% within 60, 0.1% beyond 120
+tide makes 1% of the spread, model off by 0 degrees: WITH in 68%, NEITHER in 22%, AGAINST in 10%, middle miss 40
+tide makes 1% of the spread, model off by 30 degrees: WITH in 60%, NEITHER in 29%, AGAINST in 11%, middle miss 47
+tide makes 2% of the spread, model off by 0 degrees: WITH in 80%, NEITHER in 16%, AGAINST in 5%, middle miss 30
+tide makes 2% of the spread, model off by 30 degrees: WITH in 69%, NEITHER in 24%, AGAINST in 6%, middle miss 39
+tide makes 4% of the spread, model off by 0 degrees: WITH in 90%, NEITHER in 8%, AGAINST in 2%, middle miss 22
+tide makes 4% of the spread, model off by 30 degrees: WITH in 81%, NEITHER in 18%, AGAINST in 2%, middle miss 34
