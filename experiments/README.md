@@ -3988,6 +3988,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1339 · Call length and depth](pressure-tempo/README.md)
 
+[T-1339 · Coda duration on opposite dive legs](matched-dive-tempo/README.md)
+
 [T-2793 · Four recording days with two names, published programs run again with one](one-day-two-names/README.md)
 
 [T-2643 · One runner for the published commands on corrected data, tested on two audits](shared-rerun/README.md)

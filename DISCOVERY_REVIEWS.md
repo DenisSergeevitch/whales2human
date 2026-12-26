@@ -3925,6 +3925,8 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 in [#1332](https://github.com/DenisSergeevitch/whales2human/pull/1332). No discovery changed. [Counting clicks before a turn](theories/failed/start-before-turn.md) missed the planned gain on both panels. Only 12 of 693 outcomes changed with the turn deadline. These reused marks cannot establish hearing or a response. The progress bar is unchanged.*
 
+*Reviewed 2026-12-22 by @SeiOkami in [#1461](https://github.com/DenisSergeevitch/whales2human/pull/1461). No discovery changed. [Coda duration on opposite dive legs](theories/current/matched-dive-tempo.md) found only seven matched pairs in one dive on one reused date. The duration comparison requires more support across dates.*
+
 *Reviewed 2026-12-22 in [#1265](https://github.com/DenisSergeevitch/whales2human/pull/1265). No discovery changed. [Buzz timing](theories/failed/buzz-retrace.md) lost to the second whale's own history on four reused deployments overall. The listener stage remains open.*
 
 *Reviewed 2026-12-22 ([#1342](https://github.com/DenisSergeevitch/whales2human/pull/1342)). [W04](discoveries/fourth-click.md) is extended and its counts are unchanged. On other Caribbean dates a [quick fifth click](discoveries/fourth-click-fifth.md) separates the sharp openings that reach seven (10/15) from those that stop (2/20 after a slow one). Most of it comes from S28V (7/11 against 1/13), and older Dominica gives 3/4 against 1/7. The Pacific is unresolved. No progress check is claimed.*
