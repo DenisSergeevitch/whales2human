@@ -1,4 +1,4 @@
-# [NEW] · A whale's own tempo trend does not carry into its next coda
+# [NEW] · A whale's own tempo trend did not forecast its next coda on held-out tags
 
 @aklto with Claude Code (Claude Opus 5.5) · 26 December 2026 · Stage 2 PATTERN, next-call view · [Plan](../../experiments/tempo-momentum/plan.md) committed before scoring · **Failed**
 
@@ -65,16 +65,78 @@ From [sensitivity.txt](../../experiments/tempo-momentum/sensitivity.txt):
 
 ## What this rules out, and what not
 
-On these tags a whale's next same-count coda is best forecast by its last
-one. A smooth trend that continues from coda to coda, large enough to add
-likelihood on 109 held-out codas, is not there. The opposite pattern, partial
-reversal of a change (noise around a wandering level), was not found either:
-the fitted coefficient stayed near zero.
+Among the forecasts tested on these tags, a whale's last coda was the best
+guide to its next same-count coda. The momentum forecast fitted on the
+development dates did not add likelihood on the 109 held-out codas. This is
+a failed forecast, not proof that momentum is absent: the fitted coefficient
+was nearly zero and rested on one large date (see the review section below).
+
+*Corrected post hoc after review.* The first version said here: "The opposite
+pattern, partial reversal of a change (noise around a wandering level), was
+not found either: the fitted coefficient stayed near zero." That holds for the
+development fit only. Fitted inside S04 itself (descriptive, no held-out
+score), the coefficient is **−0.255**: on the May 2018 tags a change between
+two codas tends to be partly undone in the next. The plan named click-mark
+error as one cause of a negative sign, and S04 wearer clicks are often
+clipped, but which cause applies here was not tested.
 
 Not ruled out: momentum within one rhythm type (types not labelled on S04),
 momentum smaller than the click-mark error (S04 wearer clicks are often
 clipped, [caller audio audit](../current/caller-audio.md)), and momentum over
 longer runs than three codas.
+
+## Checks after review (post hoc, 26 December 2026)
+
+A separate reviewer agent reran all three scripts and got identical files. It
+reported no error that changes the verdict. It did raise the problems below.
+The new numbers come from [review_fix.py](../../experiments/tempo-momentum/review_fix.py) →
+[review_fix.txt](../../experiments/tempo-momentum/review_fix.txt). Earlier
+outputs are unchanged.
+
+- **Overlapping S04 clips.** The planned screen compared wearer codas across
+  tags only, at 2 ms. Some clips of one tag also look alike: for example
+  `sw140b_Coda_12` and `_14`, and `sw143a_Coda_3`, `_5` and `_6` have wearer codas
+  within 5 ms of each other. These may be one event in two clips, or chance
+  matches of regular codas. Widened screen: drop a coda that matches any other
+  clip of the same date (same or other tag).
+
+  | Tolerance | Targets | Clips | Gain (nats) | Clip bootstrap |
+  | --- | --- | --- | --- | --- |
+  | 2 ms | 109 | 16 | −0.0030 | −0.0070 to −0.0003 |
+  | 5 ms | 80 | 14 | −0.0042 | −0.0088 to −0.0007 |
+  | 10 ms | 51 | 10 | −0.0063 | −0.0133 to −0.0012 |
+  | 20 ms | 20 | 4 | −0.0079 | −0.0170 to −0.0005 |
+
+  The gain stays negative under every tolerance. The "0 disputed on S04" in
+  the data checks holds only for the planned 2 ms cross-tag rule.
+- **A near-zero coefficient driven by one date.** Development 2015-03-02 is
+  223 of 574 targets, all on tag sw061b. Without it, e = +0.078 and the S04
+  gain is −0.040 (−0.102 to +0.002). A larger momentum fitted elsewhere hurt
+  more on S04, not less.
+- **Detectability.** The planned score never estimated power. A planted check
+  (adding `e_true·Δ` to the outcome in development and S04 alike) gave
+  negative S04 gains up to `e_true = 0.30`. That is not a power estimate,
+  because S04 already has a negative in-set coefficient (−0.255) that the
+  planted term only partly cancels. Power against a null world was not
+  simulated. **Effects of any size are not excluded.**
+- **The base rival is poorly calibrated.** On S04 the full rival R (+0.639)
+  is itself worse than repeat-last R0 (+0.718). Its development σ (0.082) is
+  smaller than its S04 RMSE (0.113). So criterion 5 fails partly because R
+  already loses to R0. The cleaner check is momentum added to repeat-last
+  (above: S04 −0.0142), and it was chosen after the score.
+- **Click-mark error has two effects.** Error in p1 pushes `e` below zero. Error
+  in p2 only shrinks `e` toward zero. Both work against finding momentum. Neither
+  can make a false positive, but either could hide a real momentum.
+- **The 60 s gap.** The plan constant was written before the triple counts
+  were examined, but the counts with that gap were seen before the plan was
+  committed. The 10 s sensitivity is shown above.
+- **Reused data.** The S04 May 2018 tags are fresh only for this cue. They are
+  reused by many studies, among them #3283 by the same owner
+  ([which recordings count](../../experiments/README.md#which-recordings-count)).
+  The held-out test is not independent biological evidence.
+- **Not done.** A rhythm-type check on S19A (types are labelled there), a test
+  of a drift shared by all whales in a bout (another whale's recent change as
+  a cue), and a recount of the bootstrap, permutation, R1 and sensitivity rows.
 
 ## Data checks (stated before reading the result, counted by the scorer)
 
@@ -125,6 +187,7 @@ D holds `S19A/dswp-2014-2016-retagged-maor-2025.csv` and the S04 worksheets
 python3 -I experiments/tempo-momentum/score.py "$D" --out experiments/tempo-momentum/results.txt
 python3 -I experiments/tempo-momentum/sensitivity.py "$D" --out experiments/tempo-momentum/sensitivity.txt
 python3 -I experiments/tempo-momentum/recount.py "$D" --out experiments/tempo-momentum/recount.txt
+python3 -I experiments/tempo-momentum/review_fix.py "$D" --out experiments/tempo-momentum/review_fix.txt   # post hoc, after review
 ```
 
 The recount is written separately (pandas, its own parsing, screen, features

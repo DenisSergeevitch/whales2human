@@ -58490,4 +58490,4 @@ python3 -I experiments/tempo-momentum/sensitivity.py "$D" --out experiments/temp
 python3 -I experiments/tempo-momentum/recount.py "$D" --out experiments/tempo-momentum/recount.txt
 ```
 
-Expect 574 development, 157 later and 109 S04 targets, `e = +0.0090`, S04 gain `-0.00300` nats (clip bootstrap `[-0.00698, -0.00034]`), permutation p 0.734. The score takes about a minute. No manual step.
+Expect 574 development, 157 later and 109 S04 targets, `e = +0.0090`, S04 gain `-0.00300` nats (clip bootstrap `[-0.00698, -0.00034]`), permutation p 0.734. The score takes about a minute. No manual step. Post hoc after review: `python3 -I experiments/tempo-momentum/review_fix.py "$D" --out experiments/tempo-momentum/review_fix.txt` (widened S04 overlap screen, fit without 2015-03-02, planted check, in-set coefficients).
