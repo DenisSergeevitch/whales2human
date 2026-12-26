@@ -52,8 +52,8 @@ What was tested is: does a hunting whale react when a fast, even row of clicks c
 ## What to do before anybody asks this again
 
 1. **Prove the codas first, by their pulses.** @sergey-nechaev has done it with his own, stricter rule for codas, planned before ([#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170)): in encounters that nobody there had opened before, 15 of 24 rows at Blake Escarpment with a sperm whale near are clear, 9 of 29 at seven other places, and 4 of 71 with no sperm whale near. He lists 126 rows at Blake Escarpment that are probably a sperm whale's.
-2. Then count the pairs of a proven coda and a hunting whale, at moved times only. Close listeners come first, and there are few: he counts 69 pairs within 2 km at moved times on all these recorders, before anybody has proven the callers.
-3. Only if these are enough, a new plan for what the listeners do.
+2. **Count the pairs of a proven coda and a hunting whale at moved times only.** With all sources at Blake Escarpment there are 210 such rows now, 156 of them of use, and 150 pairs ([list](../../experiments/coda-listeners/blake-codas.csv), [how](../../experiments/coda-listeners/plan.md#once-more-with-codas-that-are-probably-real-26-december-2026-0325-utc)). @sergey-nechaev counts that some 220 are needed. The real times stay closed until then.
+3. Then a new plan for what the listeners do. Close ones, within 2 km, are too few for a test of their own.
 
 ## How it went
 
