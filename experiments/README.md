@@ -58477,3 +58477,16 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## Re-check of the drifting posture
+
+[Re-check of T-2647](recheck-drifting-posture/README.md) · @aklto · PR pending · [Plan](recheck-drifting-posture/plan.md) · Programs: [recheck.py](recheck-drifting-posture/recheck.py), [posthoc.py](recheck-drifting-posture/posthoc.py) (post hoc)
+
+`D/S06` holds the 27 `prh` files of [S06](../SOURCES.md#s06-depth-and-posture), checked against [nose-axis/inputs.sha256](nose-axis/inputs.sha256). The program does not use the code of `nose-axis`. It uses `tools/s06.py` with the depth-fault and end repairs only.
+
+```sh
+python3 -I experiments/recheck-drifting-posture/recheck.py --data "$D/S06" --out experiments/recheck-drifting-posture/results.txt --dives experiments/recheck-drifting-posture/dives.csv
+python3 -I experiments/recheck-drifting-posture/posthoc.py --data "$D/S06" --out experiments/recheck-drifting-posture/posthoc.txt
+```
+
+Expect the same ten drifting files as `nose-axis/corners.txt` and a side slope of −0.002 (−0.061 to +0.042) over 44 dives on 8 tags ("sat still" by my planted line 0.364 and by 0.34). Accelerometer beats give +0.091 (−0.116 to +0.701), undecided. The 133a sliding windows are in [results.txt](recheck-drifting-posture/results.txt). No manual step.
