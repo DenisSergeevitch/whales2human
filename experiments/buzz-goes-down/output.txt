@@ -1,0 +1,56 @@
+$ buzz_goes_down.py clall.txt --plan
+rests: {'sw03_253a': 6, 'sw03_253b': 13, 'sw03_253c': 5, 'sw18_140a': 8, 'sw18_140b': 7, 'sw21_215a': 7, 'sw21_215b': 6} ; buzz minutes: {'sw03_253a': 75, 'sw03_253b': 143, 'sw03_253c': 95, 'sw18_140a': 192, 'sw18_140b': 157, 'sw21_215a': 66, 'sw21_215b': 20}
+10 directed pairs, 477 minutes at the surface, 58 departures
+  odds x1 for each buzz minute: found in 3% of 120 worlds
+  odds x1.2 for each buzz minute: found in 53% of 120 worlds
+  odds x1.4 for each buzz minute: found in 87% of 120 worlds
+  odds x1.74 for each buzz minute: found in 100% of 120 worlds
+
+$ buzz_goes_down.py clall.txt
+rests: {'sw03_253a': 6, 'sw03_253b': 13, 'sw03_253c': 5, 'sw18_140a': 8, 'sw18_140b': 7, 'sw21_215a': 7, 'sw21_215b': 6} ; buzz minutes: {'sw03_253a': 75, 'sw03_253b': 143, 'sw03_253c': 95, 'sw18_140a': 192, 'sw18_140b': 157, 'sw21_215a': 66, 'sw21_215b': 20}
+10 directed pairs, 477 minutes at the surface, 58 departures
+odds of leaving x1.08 for each buzz minute (chance x0.71 to x1.38), p 0.3212; buzzes of the next five minutes x0.93
+  0 to 0 buzz minutes: left in 34 of 290 minutes (11.7%)
+  1 to 2 buzz minutes: left in 16 of 126 minutes (12.7%)
+  3 to 5 buzz minutes: left in 8 of 61 minutes (13.1%)
+-> not repeated
+
+$ checks.py clall.txt
+  as planned                           x1.08 (90% x0.81 to x1.45), p 0.318, unheard x0.93; 58 departures
+  only sw03_253                        x1.06 (90% x0.74 to x1.52), p 0.430, unheard x0.75; 34 departures
+  only sw18_140                        x2.12 (90% x0.74 to x6.07), p 0.208, unheard x0.98; 14 departures
+  only sw21_215                        x0.95 (90% x0.38 to x2.34), p 0.568, unheard x1.85; 10 departures
+  without sw03_253                     x1.18 (90% x0.68 to x2.06), p 0.318, unheard x1.08; 24 departures
+  without sw18_140                     x1.03 (90% x0.75 to x1.41), p 0.434, unheard x0.92; 44 departures
+  without sw21_215                     x1.13 (90% x0.81 to x1.57), p 0.299, unheard x0.84; 48 departures
+  buzzes of the last 2 minutes         x1.14 (90% x0.65 to x1.98), p 0.346, unheard x1.01; 58 departures
+  buzzes of the last 10 minutes        x1.04 (90% x0.82 to x1.32), p 0.367, unheard x0.98; 58 departures
+  without the companion's phase        x1.06 (90% x0.85 to x1.32), p 0.356, unheard x0.93; 58 departures
+  three to five buzz minutes or fewer  x1.25 (90% x0.49 to x3.19), p 0.333, unheard x0.50; 58 departures
+  up and down at 0.9 m/s               x1.11 (90% x0.80 to x1.52), p 0.312, unheard x0.97; 53 departures
+  up and down at 1.5 m/s               x0.80 (90% x0.59 to x1.08), p 0.873, unheard x0.98; 58 departures
+
+$ recount.py clall.txt
+58 leavings beside a companion's record: +0.10 buzzes more in the five minutes before leaving than at other moments of the rest; slid +0.01 (90% -0.38 to +0.40), p 0.347
+
+$ norway.py clall.txt Supplementary_data.Rdata   (after the score)
+  click times, sonar included    x1.11 (90% x0.82 to x1.50), p 0.275, unheard x1.19; left after 0, 1-2, 3-5 buzz minutes: 22 of 236, 10 of 122, 6 of 48
+  minute table, sonar left out   x1.55 (90% x1.21 to x1.99), p 0.011, unheard x1.20; left after 0, 1-2, 3-5 buzz minutes: 27 of 359, 10 of 98, 9 of 46
+
+$ power.py clall.txt   (after the score, corrects the power in the plan)
+  odds x1 for each buzz minute of every companion: found in 8%, fitted x1.00
+  odds x1.2 for each buzz minute of every companion: found in 24%, fitted x1.22
+  odds x1.4 for each buzz minute of every companion: found in 46%, fitted x1.40
+  odds x1.74 for each buzz minute of every companion: found in 74%, fitted x1.63
+  odds x2.5 for each buzz minute of every companion: found in 94%, fitted x2.06
+  odds x1 for each buzz minute of one companion: found in 8%, fitted x1.01
+  odds x1.2 for each buzz minute of one companion: found in 12%, fitted x1.14
+  odds x1.4 for each buzz minute of one companion: found in 28%, fitted x1.24
+  odds x1.74 for each buzz minute of one companion: found in 50%, fitted x1.39
+  odds x2.5 for each buzz minute of one companion: found in 70%, fitted x1.56
+
+$ power.py clall.txt .35
+  odds x1 for each buzz minute of every companion, 35% of them missed: found in 6%, fitted x1.02
+  odds x1.74 for each buzz minute of every companion, 35% of them missed: found in 52%, fitted x1.51
+  odds x1 for each buzz minute of one companion, 35% of them missed: found in 6%, fitted x1.04
+  odds x1.74 for each buzz minute of one companion, 35% of them missed: found in 31%, fitted x1.33
