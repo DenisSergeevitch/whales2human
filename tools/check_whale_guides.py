@@ -12,7 +12,7 @@ for name in ("whale-data-audit", "whale-acoustic-validation"):
 for folder in sorted(p for p in skills.iterdir() if p.is_dir()):
     name = folder.name
     text = (folder / "SKILL.md").read_text()
-    if not re.match(rf"---\nname: {re.escape(name)}\ndescription: *[^\s>|#]", text):
+    if not re.match(rf"---\nname: {re.escape(name)}\ndescription: +(?!\"\"|'')[^\s>|#]", text):
         raise ValueError(f"Check name and description of {name}")
     for path in sorted(folder.rglob("*.md")):
         for link in re.findall(r"\]\((?!https?:)([^)#]+)", path.read_text()):
