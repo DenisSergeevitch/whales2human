@@ -1163,6 +1163,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-20 in [#270](https://github.com/DenisSergeevitch/whales2human/pull/270). No discovery changed. The [target clock audit](theories/failed/target-clock.md) concerns which start remains available for a forecast.*
 
+2026-12-26 · @raphaelorlev with OpenAI Codex · [#3491](https://github.com/DenisSergeevitch/whales2human/pull/3491) · No discovery changed. The [T02 conversation audit](experiments/target-clock-bouts/README.md) reuses the same recordings, including a W03 pair. It leaves the W03 arrival order and failed May forecast unchanged. No listener check passed.
+
 *Reviewed 2026-12-20 in [PR #101](https://github.com/DenisSergeevitch/whales2human/pull/101). No discovery changed. The [clock correction](theories/failed/pursuit-rate.md) changes 53 July 1 pairings or exclusions. Recent activity still beats adding peak rate.*
 
 *Reviewed 2026-12-20. Added the [two-tag check](discoveries/pulse-views.md) and linked the [inconclusive sound-path test](experiments/pulse-path.md) by @khakhulin in [#85](https://github.com/DenisSergeevitch/whales2human/pull/85). The four launch findings are unchanged.*
