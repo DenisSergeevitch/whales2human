@@ -7885,6 +7885,17 @@ The output gives the file, A and B numbers, cue, side, forecasts, then match and
 
 The second command only counts earlier matches. Expect 50 repeats in 15 weeks, 27 separate in 12 weeks, 17 unresolved, 145 missing, 2 decoy repeats and `support False`. The later comparison by history stops there.
 
+## Which side speeds up within a recording?
+
+[T-3419](../theories/failed/flank-pace.md) · [Plan](flank-pace/plan.md) · [Inputs](flank-pace/inputs.csv) · [All decisions](flank-pace/decisions.csv) · [After scoring](flank-pace/after.md). From the root with Python 3.11+ and the checked-in T-2986 tables, no downloads or packages.
+
+```sh
+python3 -I experiments/flank-pace/score.py
+python3 -I experiments/flank-pace/check.py
+```
+
+Expect [641 forecasts, 304 measured in 46 blocks, loss 0.233302 to 0.239530](flank-pace/results.txt) and [MATCH](flank-pace/check.txt). Pass a fresh CSV path as the optional argument to the first program to regenerate the decisions. The second rebuilds the choices independently and compares them with the committed CSV. [Click-level follow-up and replay](flank-pace/recovery.md) adds 14 candidate directions. Run `python3 -I experiments/flank-pace/extremes.py` offline to check the possible gains from reassigning or omitting those candidates.
+
 ## Deleting clicks on two tags
 
 [T-2458](../theories/failed/paired-deletions.md) · [Plan and follow-up](paired-deletions-plan.md). Save the unchanged 417,146,705-byte `clall.txt` from Related Files in the [S429C supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) in an external directory `$D`. The program checks SHA-256. Tested with Python 3.12.10 and NumPy 2.5.1. No manual annotations or code from another PR needed.
