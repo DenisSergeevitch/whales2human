@@ -4223,6 +4223,8 @@ Expected: 23,429 typed 3–10-click calls and 672 untyped 11–29-click calls, i
 
 [T-2732 · Weekends, magnetic storms and thunder in the Gulf](gulf-calendar/README.md)
 
+[T-2866 · Thunder by the second](thunder-second/README.md)
+
 [T-2906 · Before a gale](before-gale/README.md)
 
 [T-2900 · A second quiet after sunset](dusk/README.md)
@@ -20489,6 +20491,20 @@ python3 -I experiments/listener-summary/count.py
 Expect 318 pages read, 303 that ask the question at least in part, 131 after buzzes, 108 after codas, 275 of 303 (91%) on the Dominica tags of 2014 to 2016 or the Norwegian tags, at least in part, 56 that name S160W, 32 pages linked in the first table of which 15 are not among those read, and no number without its page. The program also looks up the numbers of the summary on the pages linked in their line, but not its own counts or numbers written as words. It cannot tell whether the words around the number are right.
 
 In the table `in_scope`, `cue` and `recordings` are the judgement of four agents, who read the pages in full at `a6a07c941` or a little earlier. Fifteen entries of `recordings` were set by hand afterwards, one of them in review. `Norway` stands for the tags of 2005, 2017 and 2019. A page on several cues has one entry, the first of buzz, coda, slow clicks, start or stop, hunting clicks that its reader named.
+
+## Plan order
+
+[T-2810](plan-order/README.md) · [#2810](https://github.com/DenisSergeevitch/whales2human/pull/2810). Python 3.12 and git, the full history of `main`, no packages. About two minutes.
+
+```sh
+python3 -I experiments/plan-order/order.py --base d829e5e8f --score --out rows.csv
+python3 -I experiments/plan-order/compare.py rows.csv
+python3 -I experiments/plan-order/check.py
+python3 -I experiments/plan-order/admissions.py
+python3 -I experiments/plan-order/review.py
+```
+
+Expect 303 pages, plan first on 40 of 45 open and 241 of 258 retired ones, as in [output.txt](plan-order/output.txt), [check.txt](plan-order/check.txt) from the second program, and [admissions.txt](plan-order/admissions.txt) and [review.txt](plan-order/review.txt) from the checks after review.
 
 ## Surface codas and the next dive's depth
 
@@ -50547,6 +50563,12 @@ python3 experiments/blue-pitch/score.py "$D/calls.parquet"
 
 Expect Sep–Oct `score >= 2.0`: `210,331` calls on `638` days across `11` years (`2024` has `0` Sep–Oct recordings), slope `−0.240 Hz/yr` (OLS 95% t-CI across 11 years `[−0.262, −0.218]`, leave-one-year-out `[−0.250, −0.233]`, DOY-adjusted `−0.240 Hz/yr`, `58/210,331 = 0.03%` at `39.5/47.5 Hz` grid edges). Expect `score >= 3.0`: `36,158` calls on `524` days, `−0.245 Hz/yr` (`[−0.264, −0.225]`, DOY-adjusted `−0.244 Hz/yr`, `0/36,158 = 0.00%` at edges). All-months including `2024` (`12` years): `−0.252 Hz/yr` (`[−0.291, −0.213]`) at `>= 2.0` and `−0.262 Hz/yr` (`[−0.312, −0.212]`) at `>= 3.0`. Spacing peaks (`< 200 s` gaps): `blue` mode `53 s` (`26,658` of `478,921`), `fin` mode `44 s` (`16,979` of `474,219`; `41–45 s` range `15,879–16,979`). The detector itself (`mars-blue-shape-2`: `250 Hz`, `2 s` frames every `0.5 s`, `34–53 Hz`, fixed 17-pitch grid `39.5–47.5 Hz`) is not included here; `sample_calls.csv` gives MBARI WAV filenames and `2 kHz` sample offsets for direct audio checks.
 
+**Measured again from the sound** ([#2917](https://github.com/DenisSergeevitch/whales2human/pull/2917)): [method and results](blue-pitch/from-sound/README.md) · [plan 1](blue-pitch/from-sound/plan-v1.md) · [plan 2](blue-pitch/from-sound/plan-v2.md) · [expected output](blue-pitch/from-sound/output.txt). Needs numpy and pandas, no download:
+
+```sh
+python3 experiments/blue-pitch/from-sound/check.py
+```
+
 ## Leaving or hearing
 
 [Result](../theories/failed/leaving-or-hearing.md) · [Plan](leaving-or-hearing/plan.md) · [Expected output](leaving-or-hearing/output.txt).
@@ -57174,6 +57196,30 @@ python3 -I $E/boxes.py MOESM1.csv DCLDE
 
 Fixed seeds. Each prints its text file, and `count` the first lines of `score.txt`. All together take about ten minutes. Two labels need care. In `trial.txt` the name of the third verdict was changed by hand from "matching" to "within seconds". In `after.txt` the line "the most it can be" is not the most: `check.txt` has a higher figure, 1.14, and `boxes.txt` with a wider search 1.20. After the score the last line of `overlap.py` was changed so that the other programs can load it without running it. Expect `VERDICT no: ratio 0.99 (0.79 to 1.16)`.
 
+## T-2706 Ship passes
+
+[Result](../theories/failed/ship-passes.md) · [plan](ship-passes/plan.md) · [closest approaches](ship-passes/passes.py) · [program](ship-passes/ships.py), [counts](ship-passes/results/count.txt), [made-up passages](ship-passes/results/trials.txt), [score](ship-passes/results/score.txt) · [after the score](ship-passes/after.py), [output](ship-passes/results/after.txt) · [reviewer's program](ship-passes/check.py), [output](ship-passes/results/check.txt) · [one row per passage](ship-passes/results/rows.csv) and [its program](ship-passes/rows.py). Python with NumPy, one processor.
+
+Keep both tables outside the repository: [S397G](../SOURCES.md#s397g-gulf-click-classes) (`R4.x267.180.0012.zip`) and [S2706L](../SOURCES.md#s2706l-sperm-whale-clicks-per-minute-in-the-gulf-of-mexico) (`R4.x261.000.0022.zip`). GRIIDC packs each download anew, so compare the checksums of the files inside with [inputs.sha256](ship-passes/inputs.sha256).
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+E=experiments/ship-passes; H=R4.x267.180.0012.zip; L=R4.x261.000.0022.zip
+python3 -I $E/ships.py $H $L $E/passes_2015.csv $E/passes_2016.csv count
+python3 -I $E/ships.py $H $L $E/passes_2015.csv $E/passes_2016.csv trials 100 101
+python3 -I $E/ships.py $H $L $E/passes_2015.csv $E/passes_2016.csv trials 100 102
+python3 -I $E/ships.py $H $L $E/passes_2015.csv $E/passes_2016.csv score
+python3 -I $E/after.py $H $L $E/passes_2015.csv $E/passes_2016.csv
+python3 -I $E/check.py $H $L $E/passes_2015.csv $E/passes_2016.csv
+python3 -I $E/rows.py $H $L $E/passes_2015.csv $E/passes_2016.csv > rows.csv
+python3 -I $E/rows.py quiet $H $L $E/passes_2015.csv $E/passes_2016.csv > quiet.csv
+python3 -I $E/rows.py read $E/results/rows.csv     # the planned result without the two click tables
+```
+
+Expect `PLANNED clicks, 45 to 105 min after: no. passages 757 (mirror 775), weeks 71. missing +0.008 (-0.144 to +0.140); mirror +0.027` in seconds, and `MAIN, every comparison time counts the same: no. passages 759` from the reviewer's program. `score.txt` is the first run, which stopped at the empty table of fishing vessels. A run today prints three more lines at the end. `after.py` takes about 5 minutes. Fixed seeds. With `parts=6,7` it prints some parts only, and those that draw random numbers then differ in the last digit.
+
+`passes.py` makes the two lists of closest approaches from the ship tracks ([S2706A](../SOURCES.md#s2706a-ship-tracks-of-the-gulf-of-mexico), 2.8 GB a year, needs pyogrio). It is not needed for the replay and was not run again.
+
 ## T-2770 Whalers and the moon
 
 [Result](../theories/failed/whalers-moon.md) · [plan](whalers-moon/plan.md) · [program](whalers-moon/moon.py), [score](whalers-moon/results/score.txt), [trials with false months](whalers-moon/results/blind.txt) · [second program](whalers-moon/check.py), [output](whalers-moon/results/check.txt) · [checks after the score](whalers-moon/after.py), [output](whalers-moon/results/after.txt) · [recount and review](whalers-moon/review/) · [all commands](whalers-moon/README.md). Python 3.11 or newer with NumPy.
@@ -58904,3 +58950,43 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## T-2850 Raw closing-gap scaling with disjoint opening tempo (`S782M` & `S03`)
+
+Pre-registered plan: [`experiments/opening-tempo-cross-ocean/plan.md`](opening-tempo-cross-ocean/plan.md) (frozen in `7729a61ef`). Report: [`theories/current/opening-tempo-cross-ocean.md`](../theories/current/opening-tempo-cross-ocean.md).
+
+```sh
+python3 -I experiments/opening-tempo-cross-ocean/score.py --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --s03 "$D/S03/codasp.galapagos.20260423.csv" --out experiments/opening-tempo-cross-ocean/results.json
+python3 -I experiments/opening-tempo-cross-ocean/check.py --s782m "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --s03 "$D/S03/codasp.galapagos.20260423.csv"
+```
+
+## T-2851 No quiet before sunrise at W
+
+[Result](../theories/failed/ladc-sunrise.md) · [plan](ladc-sunrise/plan.md) · [program](ladc-sunrise/dawn.py), [score](ladc-sunrise/results/score.txt), [coverage](ladc-sunrise/results/count.txt), [made-up mornings](ladc-sunrise/results/trials.txt) · [which recorder is which](ladc-sunrise/origin.py), [output](ladc-sunrise/results/origin.txt) · [second count](ladc-sunrise/check.py), [output](ladc-sunrise/results/check.txt) · [after the score](ladc-sunrise/after.py), [output](ladc-sunrise/results/after.txt) · [reviewer's count](ladc-sunrise/check_review.py), [output](ladc-sunrise/results/check_review.txt) · [after the review](ladc-sunrise/corrections.py), [output](ladc-sunrise/results/corrections.txt) · [S6 by summer](ladc-sunrise/s6_years.py), [output](ladc-sunrise/results/s6_years.txt)
+
+The score needs only the small table [windows.csv.gz](ladc-sunrise/windows.csv.gz), Python 3 and numpy, about a second:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python3 -I experiments/ladc-sunrise/dawn.py experiments/ladc-sunrise/windows.csv.gz score
+```
+
+It prints `score.txt` exactly. Expect `PLANNED, minutes with 3 clicks or more: not as foretold. W +0.058 (-0.077 to +0.217)`.
+
+The rest needs the archives, kept outside the repository: `$L` is `R4.x261.000.0022.zip` and `$V` the unpacked folder of `R4.x261.000.0007.zip` ([S2851L](../SOURCES.md#s2851l-clicks-of-the-ladc-recorders-in-the-gulf)), `$H` is `R4.x267.180.0012.zip` ([S397G](../SOURCES.md#s397g-gulf-click-classes)). `$P` holds the two [ship lists](https://github.com/NikitaZhidkov/whales2human/tree/research/ship-passes/experiments/ship-passes) of T-2706 and `$Q` the [pieces](https://github.com/boris-timofeenko/whales2human/tree/a74c7736f75b8a179d7ebfa3887224f5e1a1ee72/experiments/twilight/pieces) of T-2802. Compare them with [inputs.sha256](ladc-sunrise/inputs.sha256).
+
+```sh
+E=experiments/ladc-sunrise
+python3 -I $E/origin.py $L $V $P/passes_2015.csv
+python3 -I $E/dawn.py $L count
+python3 -I $E/dawn.py $L trials 300 3
+python3 -I $E/dawn.py $L table windows.csv.gz $V $P/passes_2015.csv $P/passes_2016.csv
+python3 -I $E/check.py $L
+python3 -I $E/check_review.py $L $H
+python3 -I $E/after.py $L $H $V $P/passes_2015.csv $Q
+python3 -I $E/corrections.py $H $Q
+python3 -I $E/s6_years.py $Q
+```
+
+Fixed seeds, no manual step. The made-up mornings take many minutes, the others seconds to a few minutes.
+
