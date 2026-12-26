@@ -1,4 +1,7 @@
 # Reproduce the findings
+
+[T-3453 · Shared omissions let one source pass two grouping checks in 358 of 512 synthetic minutes](echo-dependence/README.md) · [Plan](echo-dependence/plan.md) · [Output](echo-dependence/result.txt). One simulated source with shared path omissions passes in 358/512 minutes versus 0/512 with both copies available and 511/512 for two sources.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 
