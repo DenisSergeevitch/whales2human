@@ -1,4 +1,10 @@
 # Reproduce the findings
+
+## Does a 1+1+3 repeat sharpen after an unmarked gap?
+
+[Replay from two tables](repeat-contrast/README.md) · [Plan](repeat-contrast/plan.md) · [Open question](../theories/current/repeat-contrast.md).
+Check why excluding overlaps reverses the estimate across 647 pairs and why a fixed three-second comparison of 100 repeats remains inconclusive.
+
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
 

@@ -17,6 +17,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[Does a 1+1+3 repeat sharpen after an unmarked gap?](repeat-contrast.md) The direction changes with overlap selection and a single date. The next test needs independently located callers on new dates.
+
 [T-3109 · Can an array distinguish moving sources from their images?](multi-scene.md)
 
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
