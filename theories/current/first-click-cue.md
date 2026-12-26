@@ -83,6 +83,88 @@ The unit matters. A pair tells us whether one particular earlier train could hav
 
 Data from Tiago A. Marques and the original multi-site tag teams, including DSWP, SWSS and 3S, via [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). The [Gulf timing](../../SOURCES.md#s174g-gulf-trio) and [Norway exposure note](../../SOURCES.md#s164f-double-deployments) are inherited. No new pressure or audio was read.
 
+## Seven Gulf starts on the depth plot
+
+**In all seven cases the second whale was still in the top 10 m at the
+first eligible click, on the fitted clocks. It was also there when the
+first whale crossed 10 m.** Substituting delays to first click from other dives
+gave the same seven successes in 56 of 70 assignments. The order leaves
+room for a cue. It tells us little about the importance of its timing.
+
+26 December 2026 · @vellitbot with OpenAI Codex · [#3518](https://github.com/DenisSergeevitch/whales2human/pull/3518)
+· [Plan before joining the records](https://github.com/vellitbot/whales2human/blob/e171d826247a6cf9b60b3541abd51af8c18e71df/experiments/gulf-first-click/plan.md)
+· [Replay](../../experiments/README.md#gulf-first-click)
+· [Movement and hunting guide](listener-summary.md)
+
+This is **one encounter with three tags** on 11 September 2002, selected
+because it contributed most of the excess in [#3150](#counting-each-possible-follower-once).
+The seven later starts follow **four** distinct earlier trains. We used
+the earliest eligible cue per later start. As in [#1384](left-before-click.md),
+look back from the later start to the last shallow sample before the
+descent. The [LATTE plot](../../SOURCES.md#s344l-three-tag-distances)
+gives one point every three seconds. We bracket the crossing between
+that shallow point and the next one at or below 10 m depth.
+
+| Earlier train in time order | Tag → later tag | Last shallow sample on later tag, seconds after first mark | Seconds after tenth mark | Seconds between last shallow samples |
+| --- | --- | ---: | ---: | ---: |
+| 1 | b → c | 52.0 | 45.0 | 228 |
+| 1 | b → a | 196.0 | 189.0 | 372 |
+| 2 | c → a | 6.1 | 1.8 | 291 |
+| 3 | c → b | 188.1 | 181.1 | 306 |
+| 3 | c → a | 293.1 | 286.1 | 411 |
+| 4 | a → c | 287.9 | 282.5 | 336 |
+| 4 | a → b | 362.9 | 357.5 | 411 |
+
+The tenth mark certifies a train. The narrowest lead is only 1.8 s
+by then. **Six of seven** crossings stay later when we allow ±30 s for
+the first mark and try 5, 10 and 25 m. The seventh is unresolved under
+that stress. The band tests sensitivity, with no guarantee on clock error.
+
+**Which earlier tag matters.** Sixteen trains gave 29 adjacent comparisons
+over three pairs. Nine involved the same tag, seven exceeded ten minutes
+and three lacked history. All ten retained links had depths and crossings.
+Of the nine passing the speed screen, **eight** put the crossing later.
+For the second row above, c's alternative cue came **83.6 s after** a's
+last shallow point. Even at 25 m and allowing 30 s, it came too late.
+The other alternative, c → b in the final row, led by only 17.2 s.
+The one link rejected by speed, b → a in the fifth row, came 20.7 s late
+by the shallow point. Removing tags a, b or c leaves respectively
+3/3, 3/4 or 2/2 distinct candidates with later crossings.
+[All links and exclusions](../../experiments/gulf-first-click/output.txt).
+
+**Two comparisons answer different questions.** Moving each click list
+with its depth track as in #3150 breaks the shared schedule. It gave
+1.46 distinct possible starts on average (middle 95% 0–5, 3/999 at least
+seven). Requiring the later crossing gave 1.32 (0–4, 1/999 at least seven).
+These are counts on a day chosen for its excess, with changing overlap.
+They are unsuitable as significance tests.
+
+We then [planned a comparison that keeps the dives in place](https://github.com/vellitbot/whales2human/blob/0e8971f39991aa5c20b2a02dc0cc7d5882fbfbcc/experiments/gulf-first-click/delay-plan.md).
+Keep the selected pairs. Count a success when the later whale was shallow
+at the sample just before or at the proposed cue and its last shallow
+sample came later. Using the first deep sample on the earlier whale alone
+gave **7/7**, as did its first click. Replace the delay from its last
+shallow sample to its first click with one from another dive on that tag.
+Use one delay for both recipients of a shared cue. Excluding one crossing
+per tag before 15:20 left 6, 3 and 4 donor dives on a, b and c.
+Without repeating donors or using a target's own delay this gives
+5 × 2 × 7 assignments. [56 scored seven and 14 scored six](../../experiments/gulf-first-click/delays.txt).
+All misses came from one 364.4 s delay on a, placing the substitute cue
+28.4 s past c's last shallow sample. No samples were missing. These
+assignments test the need for the particular delays on the selected
+dives. They are dependent and the original clicks selected the pairs.
+
+**Limits and credit.** A [separate implementation](../../experiments/gulf-first-click/check.txt)
+recovered all ten timing comparisons and the assignment counts.
+[Marques and the SWSS tag teams' click list](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+and the plot by Marques and Thomas from Johnson's measurements may
+derive from the same instruments. The [plot match](../failed/measured-companion.md)
+is inferred and the [clock offsets](../failed/gulf-tag-depth-clock.md)
+were fitted on this day. Neither a plotted crossing nor a tag label
+establishes the onset of movement, continuous attachment, the emitter,
+the arrival of a direct sound or its reception. Earlier movement and
+a common schedule remain possible. There is no independent repeat here.
+
 ## What would settle it
 
 On new synchronized tags with sound and pressure, count each recipient departure once. While the second whale is still at the surface, use its preceding motion and the first whale’s dive time as the baseline. Then find when the second whale turned down, and whether that follows the first click it could hear or the first whale's own departure. The two differ by the minutes the first whale swims before it clicks.

@@ -1,10 +1,10 @@
 """T-1362 / #3518. Compare Gulf train starts with last shallow samples."""
+import argparse
 import hashlib
-import sys
 from bisect import bisect_left
 from collections import Counter
 from functools import cache
-from itertools import combinations, pairwise
+from itertools import combinations, pairwise, permutations, product
 from math import isfinite
 from typing import NamedTuple
 
@@ -32,15 +32,15 @@ def verify(path, digest):
 
 def trains(path):
     rows = {key: {} for key in CLOCK}
+    tags = {f'"sw02_254{key}"'.encode(): key for key in CLOCK}
     with open(path, "rb") as f:
         next(f)
         for line in f:
             if b'"sw02_254' not in line:
                 continue
             _, s, tag, z = line.split()
-            key = chr(tag[-2])
-            if key in CLOCK:
-                rows[key].setdefault(float(s), float(z) if z != b"NA" else np.nan)
+            if tag in tags:
+                rows[tags[tag]].setdefault(float(s), float(z) if z != b"NA" else np.nan)
 
     times, starts = {}, {}
     for key, data in rows.items():
@@ -135,7 +135,67 @@ def distinct(links, omit=None):
     return first
 
 
-def main(clicks, pdf):
+def substitute(starts, curves, cases, last):
+    """Hold departures fixed and assign other dives' delays on the same tag."""
+    targets = sorted({a for a, _ in cases.values()})
+    print("distinct initiating trains", len(targets))
+    options = []
+    missing = 0
+
+    def hit(b, t):
+        nonlocal missing
+        z = curves[b.tag].get(sample(t))
+        missing += z is None
+        return int(z is not None and z < 10 and order(last(b), t) == "after")
+
+    for tag, events in starts.items():
+        pool = {}
+        for s in events:
+            if last(s) is None:
+                print(tag, "unresolved crossing")
+            elif last(s) < 55200:
+                print(tag, "crossing before cutoff")
+            elif last(s) in pool:
+                print(tag, "later train of same dive")
+            else:
+                pool[last(s)] = s
+        group = [s for s in targets if s.tag == tag]
+        print(tag, "starts, donors, targets", len(events), len(pool), len(group))
+        if any(a not in pool.values() for a in group):
+            print("Ineligible target, no joint score")
+            return
+        scores = Counter()
+        for a in group:
+            for b, (source, _) in sorted(cases.items()):
+                if source != a:
+                    continue
+                wins = []
+                for donor in pool.values():
+                    if donor == a:
+                        continue
+                    delay = donor.first - last(donor)
+                    t = last(a) + delay
+                    wins.append(hit(b, t))
+                    scores[a, donor] += wins[-1]
+                    if not wins[-1]:
+                        print(tag + ">" + b.tag, "miss: delay, cue minus B last shallow (s)",
+                              f"{delay:.1f}", f"{t - last(b):+.1f}")
+                print("initiator", targets.index(a) + 1, tag + ">" + b.tag,
+                      "true, D, other dives in time order", hit(b, a.first),
+                      hit(b, last(a) + 3), wins)
+        totals = [sum(scores[a, d] for a, d in zip(group, donors))
+                  for donors in permutations(pool.values(), len(group))
+                  if all(a != d for a, d in zip(group, donors))]
+        print("assignments", len(totals))
+        options.append(totals)
+    print("missing samples", missing)
+    if all(options):
+        print("hits: assignments", dict(sorted(Counter(map(sum, product(*options))).items())))
+    else:
+        print("No joint assignment")
+
+
+def main(clicks, pdf, delays):
     verify(clicks, CLICKS)
     verify(pdf, LATTE)
     times, starts = trains(clicks)
@@ -150,6 +210,10 @@ def main(clicks, pdf):
     @cache
     def last(s, level=10):
         return departure(curves[s.tag], s.first, level)
+
+    if delays:
+        substitute(starts, curves, cases, last)
+        return
 
     def gap(s, t):
         return "-" if s is None or t is None else f"{s - t:+.1f}"
@@ -188,4 +252,8 @@ def main(clicks, pdf):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("clicks")
+    parser.add_argument("pdf")
+    parser.add_argument("--delays", action="store_true")
+    main(**vars(parser.parse_args()))
