@@ -1,6 +1,8 @@
 # T-2097 · What hunting whales share lasts an hour or two
 
-**Sperm whales that hunt near one seafloor recorder resemble each other in four ways: course, depth, click pace, and whether they are going down or up.** The likeness fades over some six hours. For course it is gone after three days.
+**Sperm whales that hunt near one seafloor recorder resemble each other in three ways: course, depth and click pace.** The likeness fades over some six hours. For course it is gone after three days.
+
+> **"Down or up" is no longer sure, 25 December 2026.** We had a fourth likeness, whether whales are going down or up, and it had passed a planned test. **Without the days on which other animals, probably pilot whales, were heard it is on the line:** +0.06 (0.00 to 0.13), where whales three days apart reach as much by chance. With another person's vertical of the recorders it passes, +0.105 (0.03 to 0.23) against +0.07. On a [third set of tracks](https://github.com/DenisSergeevitch/whales2human/pull/3035#issuecomment-8073612232), by @GusevV1987, it does not, -0.02 (-0.12 to 0.07). So it is undecided. The depth of a later whale stands without them. [How we found it](../experiments/which-animal/README.md). What this page says below about "down or up" is as first scored.
 
 > **Checked in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** This page said that all four are gone after three days. For depth, pace and going up or down the site average was taken out, so the likeness of distant days is about zero by the way it is computed. The forecast below also holds against each deployment's own average: 13% for course, 17% for pace, 10% instead of 18% for depth, where a wider interval reaches zero. [Accepted findings, checked again](accepted-again.md). With the [tilt of one lander](../experiments/adeon/lander-moved.md) put right 9% (0.9 to 19) is left for depth. That is less than half of the gain, so by their rule the forecast of depth is **weakened**. Course and pace stand.
 
@@ -19,6 +21,8 @@ Owner @abarsegov, with a Claude Code agent. The sharing of "down or up" is new a
 *Seasons 2017-2018 and 2019-2020. Each point is the likeness of a whale and its partners, a mean product: 0 for none, about 1 for the same. It can pass 1.*
 
 ## The planned test: going down or up
+
+**No longer sure:** much of it comes from [the days of other animals](../experiments/which-animal/README.md#down-or-up-together-the-whole-test-again). As first scored:
 
 If one whale is on its way down, is another one too? We took the vertical speed of two whales in minutes no more than three apart, less what is usual at their depth. The two were at least 15 degrees apart as seen from the recorder. Every echo of a whale comes from its own bearing, so no echo can pose as the second whale.
 

@@ -114,6 +114,8 @@ A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 
 
 ## Limits
 
+The [two-cycle phase check](../../experiments/recheck-boing-return-phase/README.md) reused S2687M. It found 443 boings in 3,137 matched arrival windows against 666 in the controls. The control calls were too dispersed by the second later cycle to decide whether a delay carries forward. [#3028](https://github.com/DenisSergeevitch/whales2human/pull/3028)
+
 - Every row of the open table was used in the first look. There is no untouched part.
 - **The tracks are automatic.** The authors checked by hand only the 509 that touch a central area of 16 by 39 km, and joining or removing tracks there cut their number by 15.7%. One whale can stand as two tracks close together. The open copy does not say which tracks were checked. One whale in two tracks would also look like two that keep out of step. That is unlikely more than 10 km apart, and its quiet time would not move with the speed of sound, but we did not test it.
 - A track is not a named whale. One animal may return in many tracks.

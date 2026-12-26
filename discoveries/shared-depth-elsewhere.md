@@ -94,6 +94,7 @@ Whales of one size could keep company and hunt at one depth for that reason. Siz
 
 - **Wilmington in 2019 to 2020 shows nothing by itself:** +0.08 (-0.21 to 0.23), 81 pairs. The two seasons before it carry the result there. We have no explanation. Our table has one way up for that recorder, WIL2019-532, which leaned in two. With the leans of #2986 [it shows none either](https://github.com/DenisSergeevitch/whales2human/pull/3016), -0.10 (-0.33 to 0.09). With the whales of @GusevV1987 and our score Wilmington as a whole is weak: +0.11 (-0.06 to 0.35), and +0.18 (0.00 to 0.38) less strangers.
 - The recorder off Wilmington lies at 460 m, and our method cannot place a whale below its recorder. Deeper whales are missing.
+- **Other animals?** 10 of the 45 days, with 29% of the weight, may belong to pilot whales or dolphins. Without them the likeness is [+0.39 (0.21 to 0.59), less strangers +0.32 (0.11 to 0.53)](../experiments/which-animal/README.md).
 - Savannah Deep had been looked at before, with 33 pair-minutes (+0.28, -0.26 to 0.94).
 - All three places belong to one project off the southeastern United States. Whales may travel between them.
 
