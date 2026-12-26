@@ -94,6 +94,28 @@ python -I experiments/recheck-hunt-gap-timing/score.py "$D/clall.txt"
 python -I experiments/recheck-hunt-gap-timing/check.py "$D/clall.txt"
 ~~~
 
+## Paired acceleration
+
+[Plan](paired-effort-plan.md) · [Results](../theories/failed/paired-effort.md).
+Set D to an external directory containing [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals)
+v1 and [S160W](../SOURCES.md#s160w-norway-2019-paired-tags) 0a36e4c.
+Run from the repository root with Python 3.14.7, numpy 2.5.5,
+rdata 1.0.0 and pandas 3.1.2.
+
+~~~sh
+python -I experiments/paired-effort.py "$D/experiment_clean.RData" "$D/Supplementary_data.Rdata"
+~~~
+
+Omit the second input for the planned analysis alone. The reader checks
+hashes and reads primitive XDR vectors from the first input. POSIXct warnings
+on the second leave numeric UTC seconds. No manual steps. Expect 740 recent
+cues in 1,847 tests, MSE .115504 history, .115369 recent and .115227 older.
+Case lines give group, one-based mtab_all B row, log target, two cue flags
+(recent then older), three predictions in MSE order and two cue probabilities.
+Date lines give shift in ms, group, total, recent count, three losses and
+linear and quadratic coefficients for change in loss. The optional check
+prints matching grid and stroke counts, then two paired comparisons.
+
 ## Paired pursuit and stroke-drop order
 
 [T-3014 result](../theories/current/pursuit-before-stroke-drop.md) · [Frozen plan](recheck-pursuit-before-stroke-drop/plan.md) · [Aggregate output](recheck-pursuit-before-stroke-drop/output.json).

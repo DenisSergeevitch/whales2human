@@ -77,6 +77,7 @@ def read(path):
         duration = vector(528454145, n)
         buzz = np.array(list(strings(528882689, n))) == b"BUZZ"
 
+    print("mtab_all fluken zeros", (strokes == 0).sum(), len(strokes))
     result = {}
     for group, year in zip(GROUPS, ("05", "17", "17", "19", "19", "19")):
         for tag in group.split():
@@ -109,8 +110,8 @@ def history(x, i):
     return [z[-1], z[-1]-z[-2], z[-1]-z[0], np.log(e[-1]), np.log(e).mean(), f[-1], f.mean()]
 
 
-def cases(tracks, shift):
-    for group in GROUPS:
+def cases(tracks, shift, dates):
+    for group in dates:
         names = group.split()
         for a, b in zip(names, names[1:]+names[:1]):
             A, B = tracks[a], tracks[b]
@@ -149,10 +150,10 @@ def cases(tracks, shift):
             print("counts", shift, a, b, len(B.time), dict(counts))
 
 
-def run(tracks, shift):
-    groups, rows, features, labels = map(np.asarray, zip(*cases(tracks, shift)))
+def run(tracks, shift, dates=GROUPS):
+    groups, rows, features, labels = map(np.asarray, zip(*cases(tracks, shift, dates)))
     summary = []
-    for group in GROUPS:
+    for group in dates:
         test = groups == group[:3]
         x = features[~test]
         mu, scale = x.mean(axis=0), x.std(axis=0)
@@ -168,19 +169,51 @@ def run(tracks, shift):
         errors = forecasts-target[:, :1]
         slope = 2*np.mean(errors[:, 0]*residual[:, 0])
         curve = np.mean(residual[:, 0]**2)
-        if not shift:
+        if not shift and dates == GROUPS:
             for row, actual, est, q in zip(rows[test], target, forecasts, pred[:, 1:]):
                 print("case", group[:3], row, *actual, *est, *q.clip(0, 1))
         n = int(target[:, 1].sum())
         scores = np.mean(errors**2, axis=0)
         print("date", shift, group[:3], len(target), n, *scores, slope, curve)
         summary.append([*scores, slope, curve])
-    for drop in [None, *range(len(GROUPS))]:
-        print("omit", shift, GROUPS[drop][:3] if drop is not None else "none",
+    for drop in [None, *range(len(dates))]:
+        print("omit", shift, dates[drop][:3] if drop is not None else "none",
               *np.mean([s for k, s in enumerate(summary) if k != drop], axis=0))
+
+
+def check_strokes(tracks, path):
+    # Post hoc. Only use complete pairs with identical UTC and depth samples.
+    import rdata
+
+    digest = "aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8"
+    if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+        raise ValueError("Need S160W")
+    m = rdata.read_rda(path)["mtab"]
+    updated = {}
+    for group in GROUPS[3:]:
+        for tag in group.split():
+            x = tracks[tag]
+            rows = m[m.ind == "sw19_"+tag]
+            t = np.rint(rows.datetime.to_numpy()*1000).astype(np.int64)
+            if not np.isin(x.time, t).any():
+                print("disjoint grids", tag, x.time[0]-t[0])
+                continue
+            idx = np.searchsorted(t, x.time)
+            np.testing.assert_array_equal(t[idx], x.time)
+            np.testing.assert_array_equal(rows.depth_first.to_numpy(dtype=float)[idx], x.depth)
+            f = rows.fluken.to_numpy(dtype=float, na_value=np.nan)[idx]
+            print("exact", tag, len(idx), (f > 0).sum(), np.isfinite(f).sum())
+            updated[tag] = x._replace(strokes=f)
+    dates = [g for g in GROUPS[3:] if all(k in updated for k in g.split())]
+    print("matched pairs without stroke variation")
+    run(tracks, 0, dates)
+    print("matched pairs with S160W strokes")
+    run(updated, 0, dates)
 
 
 if __name__ == "__main__":
     data = read(Path(sys.argv[1]))
     for offset in (0, -15000, 15000):
         run(data, offset)
+    if len(sys.argv) == 3:
+        check_strokes(data, Path(sys.argv[2]))
