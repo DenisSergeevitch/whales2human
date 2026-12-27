@@ -15407,6 +15407,12 @@ gain is C loss minus F loss. Matched row is the other B case in
 the local comparison. The summary's bound gives the slope of loss at
 zero, best nonnegative coefficient and resulting saving.
 
+## T02 · A turn after a repeat
+
+[#4222](https://github.com/DenisSergeevitch/whales2human/pull/4222) · @Nafarion with OpenAI Codex · [Plan](repeat-turn/plan.md) · [Results](../theories/failed/repeat-turn.md) · [Code and independent check](repeat-turn/repeat-turn.mjs). The original role returned in 36/44 windows with an early entry and 36/44 without.
+
+    node experiments/repeat-turn/repeat-turn.mjs DATA > scores.json
+
 ## T02 · What follows a five-second pause?
 
 [Plan](pause-coverage/plan.md) · [Replay and results](../theories/failed/pause-coverage.md#replay). Return of both role classes after a five-second pause, observation near the surface and a prediction transferred to other recorders.
