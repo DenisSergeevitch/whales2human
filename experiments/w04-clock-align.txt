@@ -57,3 +57,19 @@ Clip set from tapes 90040: drawn, and located (placed or anchored)
   ordinary short (extension): 5/8 located: (19900609) (19900646) 19900679 19900580 (19900629) 19900578 19900577 19900598
   90033: start times rise with coda number across its clips: True
   90040: start times rise with coda number across its clips: True
+
+Blind count, opened after both counters had filed (w04_order_score.py)
+  19900668 90040 hit: annotated 7 | A AMBIGUOUS 6 | B AMBIGUOUS 7 | seven or more: AMBIGUOUS
+  19900103 90033 peer: annotated 7 | A SPLIT 7 | B SPLIT 7 | seven or more: CONFIRMED
+  19900594 90040 peer: annotated 5 | A AMBIGUOUS 5 | B ECHO 5 | seven or more: AMBIGUOUS
+  19900615 90040 ordinary short: annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900636 90040 ordinary short: annotated 5 | A SPLIT 5 | B SPLIT 5 | seven or more: NOT CONFIRMED
+  19900577 90040 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900578 90040 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900580 90040 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900598 90040 ordinary short (extension): annotated 5 | A AMBIGUOUS 5 | B AMBIGUOUS 5 | seven or more: AMBIGUOUS
+  19900679 90040 ordinary short (extension): annotated 6 | A CLEAN 6 | B CLEAN 6 | seven or more: AMBIGUOUS
+Accuracy on ordinary short codas, frozen draw: both counters give the annotated count in 2/2 (A 2, B 2): reliable
+Accuracy on ordinary short codas, with extension: both counters give the annotated count in 7/7 (A 7, B 7): reliable
+Ordinary long codas: {}; status A {}, B {}; both give the annotated count in 0/0
+All clips: counters agree on N in 9/10, on status in 9/10

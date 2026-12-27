@@ -37,3 +37,7 @@ The [search](w04-clock-align.txt) gave what was expected. Hit 19900668 has one f
 On 90009 the line was measured at 425–502 s only, and it drifts off later. From 1243 s it is wrong by 0.15 s and more, so the codas there count twice. Peer 19900356, placed in #2095, has two fits here for that reason. The line was not refitted.
 
 Ten clips were cut: the hit, the two peers and 7 ordinary short codas of 90040. The one ordinary long coda drawn on 90040 is not anchored, so **this set has no long control.** The sealed key's SHA-256 is `32005c336521ea8714e5a96e4f7e6baf372bc6aed64ca68c429a27f8ce5a7778`.
+
+## Dated note 2, 2026-12-27, after unblinding
+
+Both sheets were committed at `adfe6d3` before the key was opened (SHA-256 `50dbc179a23674633b553c146925f8ec2319fd2a0e8406790a8243c0edb9cd7f` and `c3e0506e3a689fd0ff8f3ee08b5fd40d787a30e0afb6ce2da0e0aa9f3b3e1ee0`). Hit 19900668 got 6 and 7 clicks, both AMBIGUOUS. The other nine clips got the annotated number from both. The result is on the [T-63 page](../theories/current/w04-recount.md#with-the-channel-clocks-aligned). No rule was changed.
