@@ -145,3 +145,44 @@ necessary checks, no joint physical paths, attachment, source
 counts, hearing or behavior are inferred. Check key decisions by a
 second implementation. Decisive evidence would require independent
 caller tracks and direct arrivals through the same full bouts.
+
+## 2026-12-27 · After the primary run
+
+35 of 49 raw S19A blocks allowed whole numbers, one required
+a split and 13 failed the free test. Four still failed after
+both screens. Among seven linked families five went from whole
+to split. Check how fragile those conclusions are, keeping the
+original numbers visible. These are descriptive checks.
+
+1. In each linked family with a free fit, how many links have
+   to be ignored for a whole-number solution? Enumerate binary
+   assignments to block-specific labels satisfying the raw within-
+   block overlap constraints. Minimize the number of >=4 matches
+   violated. Separately keep *all* these matches and minimize
+   exceptions to each label's preferred stream. Each receiver
+   row disagreeing with its preferred label costs one. Enumerate
+   all label preferences, then for each connected component of
+   rows use the cheaper of the two colour flips. No lag edges
+   in either cost. Repeat link deletion with only >=4 links
+   passing #3074's usual_rule (equal counts, gaps within 2 ms),
+   keeping family membership. Also test those original >=4 links
+   with overlaps after screen (a) and (c), preserving every row
+   and link, even when a span vanishes.
+2. Count feasible whole-number maps up to global reversal per
+   S19A multi-number block. For the one raw split-only block
+   list the different label pairs that force separation and
+   the cost in rows. For each of the four largest-margin
+   witnesses surviving both screens, check #3074 support of its
+   rows and count the minimum further click deletions destroying
+   that *specific* common intersection starting from screen (a)
+   before endpoint trimming. Removing an entire span costs
+   length minus one. Otherwise enumerate suffix and prefix drops
+   on two different rows until they no longer overlap. The result
+   concerns three fixed rows only. Count distinct labels too.
+3. One two-number control showed a triple. [#446](../../theories/current/audience-identity.md)
+   previously reported the stray ICI40 on line 3608. Separately
+   ignore that field, drop the four count-mismatched spans, and
+   use TsTo+Duration as end on every row (same tick rounding).
+   Recount the individual raw classifications on the original
+   denominators. List changes. Trace any mismatch in the earlier
+   result, without using it to choose favorable rows.
