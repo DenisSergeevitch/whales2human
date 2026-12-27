@@ -52,6 +52,8 @@
 
 2026-12-26 · @wargoblin · [#3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) · No discovery changed. [T-3326 · A gap when two clicks arrive together](theories/current/ble-missing-middle.md) found 22 vs 6 gaps in 24 comparisons, below the planned 30. A [four-channel check](experiments/ble-missing-middle/mixtures.md) flagged most controlled overlaps on two test deployments. It needs a midpoint and two pairs of flanking clicks and can accept a wrong template. [The field replay](experiments/ble-missing-middle/echoes.md) rejects two stable paths in 42/43 remeasured two-track examples vs 0/43 candidate echoes at both stations. [One doublet](experiments/ble-missing-middle/isolated.md) changes interpretation with the peak search. The waveform score failed. No independent path or listener evidence. No progress change.
 
+2026-12-27 · @thread-of-ariadne · [#4028](https://github.com/DenisSergeevitch/whales2human/pull/4028) · No discovery changed. [T-4028](theories/failed/receiver-beat.md) retires a next-mark forecast after an empty beat. [Detector sensitivity](experiments/receiver-beat/README.md#did-the-first-beat-go-missing) leaves emission and reception unresolved. The longer-term pace comparisons stand.
+
 2026-12-27 - @TeaOwl - [#3649](https://github.com/DenisSergeevitch/whales2human/pull/3649) - No discovery changed. [T-3649 search endings](theories/failed/slow-search-end.md) tests boundaries of Norwegian annotations. Progress unchanged.
 
 2026-12-27 - @TeaOwl - [#3648](https://github.com/DenisSergeevitch/whales2human/pull/3648) - No discovery changed. [T-297 pulse timing](experiments/pulse-path-bounds/README.md) leaves caller identity unresolved. Progress unchanged.
