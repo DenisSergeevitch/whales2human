@@ -29,3 +29,11 @@ A blind count runs with #1818's [protocol](w04-master-recount-protocol.md), unch
 **If none is newly placed,** that is reported and nothing is cut.
 
 Method: [`w04_clock_align.py`](w04_clock_align.py).
+
+## Dated note 1, 2026-12-27, after the search and before counting
+
+The [search](w04-clock-align.txt) gave what was expected. Hit 19900668 has one fit in a window of 94.0 s, where 4.0 % of foreign codas fit, and is **placed**. Hit 19900339 also has one fit, but 9.7 % of foreign codas fit in its window of 741.7 s, so it is **not placed**. 19900686 has no fit. Two peers are newly placed, 19900594 (90040) and 19900103 (90033). With the offset reversed, none of the three is placed.
+
+On 90009 the line was measured at 425–502 s only, and it drifts off later. From 1243 s it is wrong by 0.15 s and more, so the codas there count twice. Peer 19900356, placed in #2095, has two fits here for that reason. The line was not refitted.
+
+Ten clips were cut: the hit, the two peers and 7 ordinary short codas of 90040. The one ordinary long coda drawn on 90040 is not anchored, so **this set has no long control.** The sealed key's SHA-256 is `32005c336521ea8714e5a96e4f7e6baf372bc6aed64ca68c429a27f8ce5a7778`.
