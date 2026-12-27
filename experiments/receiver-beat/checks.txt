@@ -1,0 +1,36 @@
+check.py
+B Brier 0.228183824 probabilities agree within 1e-7
+H Brier 0.228036394 probabilities agree within 1e-7
+C Brier 0.228094495 probabilities agree within 1e-7
+early Brier 0.228011236 probabilities agree within 1e-7
+late Brier 0.228122723 probabilities agree within 1e-7
+G Brier 0.225529690 probabilities agree within 1e-7
+GC Brier 0.225498355 probabilities agree within 1e-7
+near Brier 0.221518133 alternative fit
+rest Brier 0.228410552 alternative fit
+both Brier 0.221593423 alternative fit
+both_C Brier 0.221575716 alternative fit
+BLE2018-384 7689 anchors, gates, near/rest and grades agree
+BLE2019-705 6560 anchors, gates, near/rest and grades agree
+SAV2018-509 1221 anchors, gates, near/rest and grades agree
+SAV2019-679 280 anchors, gates, near/rest and grades agree
+WIL2018-504 259 anchors, gates, near/rest and grades agree
+WIL2019-532 41 anchors, gates, near/rest and grades agree
+2516 witness searches agree including 695 mutual B links
+PASS
+
+prefix.py
+BLE2018-384 7689 decisions unchanged twice, including 1494 exact boundaries
+BLE2019-705 6560 decisions unchanged twice, including 1330 exact boundaries
+SAV2018-509 1221 decisions unchanged twice, including 246 exact boundaries
+SAV2019-679 280 decisions unchanged twice, including 64 exact boundaries
+WIL2018-504 259 decisions unchanged twice, including 47 exact boundaries
+WIL2019-532 41 decisions unchanged twice, including 11 exact boundaries
+PASS
+
+mask_check.py
+earlier deployments 36 last 20181008T060934Z first kept 20181106T140618Z
+listed candidates 230 missing Counter({'BLE2018-384': 43, 'BLE2019-705': 26})
+SHA256 of headers in recorder, stamp order 46bbc0560e0dbaebc75869fa1d047efd4ad5a2739d76039fa87ad71d8c8de850
+longest unlisted 538.996 s, longest listed 539 s
+minimum clearance after 3 s buffer 658.0 s
