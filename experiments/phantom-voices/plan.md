@@ -186,3 +186,27 @@ original numbers visible. These are descriptive checks.
    Recount the individual raw classifications on the original
    denominators. List changes. Trace any mismatch in the earlier
    result, without using it to choose favorable rows.
+
+## 2026-12-27 · Can another stream resolve a disagreement?
+
+Five linked families together needed at least 31 of 149 matches
+removed or 32 receiver-row exceptions for two streams. This
+could mean a third stream is needed, or the linked whole
+numbers could be inconsistent for **any** stream count.
+For each of those five families collapse the label equalities
+implied by matches. Look for an overlap within one resulting
+class. Report a shortest chain of match links from one endpoint
+label of an overlap to its other label, minimizing number of
+links over all conflicts. If no such overlap exists, test 3
+colours exactly before allowing unrestricted labels. Repeat
+on the usual_rule subset, on all >=4 links with spans after
+both screens, and on the intersection. No lag edges. If even
+the unrestricted model fails, compute the fewest link deletions
+it needs by enumerating every partition of local labels within
+each single block that respects its overlap edges. Across blocks
+classes can share names. Equivalently branch on each link of
+one conflicting equality chain, deleting one at a time until
+consistent, counting repeated links between labels as a bundle
+(cost = number of individual links). The count is conditional
+on the retained overlaps and labels. It does not identify which
+records, if any, are wrong.

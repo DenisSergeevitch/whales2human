@@ -222,14 +222,12 @@ def lag_edges(pairs, shared, allowance):
     return edges, sum(map(len, tracks.values()))
 
 
-def compare(blocks, shared, edges, multi, minimum):
-    rows = {r.line: r for group in blocks.values() for r in group}
-    pairs = list(links(rows, minimum))
+def families(multi, pairs):
     adjacent = defaultdict(set)
     for a, b in pairs:
         adjacent[a.block].add(b.block)
         adjacent[b.block].add(a.block)
-    seen, counts = set(), Counter()
+    seen = set()
     for seed in sorted(multi):
         if seed in seen:
             continue
@@ -239,7 +237,14 @@ def compare(blocks, shared, edges, multi, minimum):
             group.update(new)
             stack.extend(new)
         seen.update(group)
-        selected = [(a,b) for a,b in pairs if a.block in group]
+        yield group, [(a,b) for a,b in pairs if a.block in group]
+
+
+def compare(blocks, shared, edges, multi, minimum):
+    rows = {r.line: r for group in blocks.values() for r in group}
+    pairs = list(links(rows, minimum))
+    counts = Counter()
+    for group, selected in families(multi, pairs):
         local = [r for k in sorted(group) for r in blocks[k]]
         diff = [edge for k in group for edge in edges[k]]
         linked = diff + [(a.line, b.line, 0) for a,b in selected]
