@@ -1,0 +1,13 @@
+{
+  "eligible": 4541,
+  "independent_sample": 20,
+  "max_error_diff": 2.220446049250313e-16,
+  "location_disagreements": 0,
+  "disagreements": [],
+  "reconstructed_mae": [
+    0.07778489133525444,
+    0.02019858110788694,
+    0.08249747611870663
+  ],
+  "status": "PASS"
+}

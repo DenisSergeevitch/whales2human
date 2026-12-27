@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+**T-3959 · Interior click recovery** (@hey-dmitri, [#3959](https://github.com/DenisSergeevitch/whales2human/pull/3959)) · [Result](../theories/current/coda-interior-erasure.md) · [Plan](coda-interior-erasure/plan.md) · [Replay](coda-interior-erasure/README.md). Original S01 historical CSV, NumPy; 4,541 simulated erased marks, held-year normalized MAE 7.7785% → 2.0199% vs shuffled dictionary 8.2497%; independently recounted. No biological coding claim.
+
 
 **T-3421 · Multi-site pilot-whale silence and spatial placebo (`S2760C`)** (`@kirill-developer`, [#3421](https://github.com/DenisSergeevitch/whales2human/pull/3421)) · [Result](../theories/failed/s2760c-multisite-pilot-silence.md) · [Frozen plan](s2760c-multisite-pilot-silence/plan.md) · [Checksums](s2760c-multisite-pilot-silence/inputs.sha256) · [Recount](s2760c-multisite-pilot-silence/results/recount.txt) · [Chart](s2760c-multisite-pilot-silence/pilot-silence-result.png). Instant offline recount & chart (`~3.6 MB` exported tables, zero downloads):
 
