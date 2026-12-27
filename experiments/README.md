@@ -64840,6 +64840,18 @@ and calculated the average absolute error as the larger of the distance
 to the midpoint and half the prediction spread. All ten numeric contrasts
 agreed within 1e−10 m on every row.
 
+## Cross-ocean `log1p_term × depth_km` interaction
+
+[`research/cross-ocean-term-depth-interaction`](https://github.com/sliday/whales2human/tree/research/cross-ocean-term-depth-interaction) · [Plan](cross-ocean-term-depth-interaction/plan.md) · [Result](../theories/current/cross-ocean-term-depth-interaction.md). Set `S590Z_BUZZ_CSV`, `S101B_ZIP`, `S243C_DS2`, `S243C_DS3` to the pinned archives (`.Rd` never loaded, `D001..` never deanonymized) and run:
+
+```sh
+python3 -B experiments/cross-ocean-term-depth-interaction/test_score.py -v
+python3 -B experiments/cross-ocean-term-depth-interaction/score.py --s590z "$S590Z_BUZZ_CSV" --ds1 "$S101B_ZIP" --ds2 "$S243C_DS2" --ds3 "$S243C_DS3" --out-json results.json
+python3 -B experiments/cross-ocean-term-depth-interaction/check.py --s590z "$S590Z_BUZZ_CSV" --ds1 "$S101B_ZIP" --ds2 "$S243C_DS2" --ds3 "$S243C_DS3" --results-json results.json
+```
+
+Expect `4/4 OK`, `3,442` Dominica / `3,044` Norway pairs, and `CHECKED 10 quantities | MAX ABS DIFF: 9.159e-16`.
+
 
 ## Interpolating four prior speeds
 
