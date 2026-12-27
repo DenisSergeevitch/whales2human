@@ -28,6 +28,7 @@
 | | come nearer? | Not shown, one day. Closing in faster by more than about 0.09 m/s is excluded | [T-1710](../failed/come-closer.md) |
 | **clicks on the hunt** | follow its pace? | Not shown. At most about 5% of the change | [T-1171](side-by-side.md) |
 | | change its next interval with the other train’s beat? | Open. Adding phase raised forecast error from 35.77 to 36.03 ms on 1,528 Atlantic marks. The test missed its sensitivity requirement. | [Hawaii](past-phase.md), [Atlantic](frozen-directions.md) |
+| | return on beat two after an apparent miss? | Another direction's click raised error from 0.228036 to 0.228094 on 5,585 forecasts. A second recorder sometimes picked up the supposedly missing beat. | [T-4028](../failed/receiver-beat.md), [paired tags](../failed/missed-search-beat.md) |
 | | change its pace by more, in either direction, next minute? | None of three cues cut squared error by 5% across two Atlantic sites. Later cues did better in two of three comparisons on 497 cases. | [T-3091](../failed/pace-change-warning.md) |
 | | end its own hunt within ten minutes when the other speeds up? | The speedup saved 0.84% of the error against a 3% target at 708 forecast moments. The target tag's own history beat both models that used the two tags' histories. Only listed clicks were tested. | [T-3348](../failed/paired-hunt-pace.md) |
 | | turn with it? | No sign. Copying half of its turning or more is excluded, nearly all from one site | [T-2229](unseen-turns.md) |

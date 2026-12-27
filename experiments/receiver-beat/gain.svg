@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="418" viewBox="0 0 940 418">
+<title>Brier gain compared with history and setting</title>
+<desc>The other track gives no gain. The per-decision gain for a peak near the focal direction changes sign with equal weight for each date.</desc>
+<rect width="940" height="418" rx="12" fill="#f8fafb"/><g font-family="Arial, sans-serif">
+<text x="26" y="35" font-size="24" fill="#192f40" font-weight="700" text-anchor="start">How much did a peak at the empty beat help?</text>
+<text x="26" y="62" font-size="17" fill="#4b5e6d" font-weight="400" text-anchor="start">Reduction in Brier error × 1,000. Positive values improve the forecast.</text>
+<line x1="27" y1="92" x2="63" y2="92" stroke="#006e70" stroke-width="3" />
+<circle cx="45" cy="92" r="6" fill="#006e70"/>
+<text x="74" y="98" font-size="16" fill="#192f40" font-weight="400" text-anchor="start">Each decision equal, 95% interval by week</text>
+<path d="M 450 86 l 6 6 -6 6 -6 -6 Z" fill="#b54710"/>
+<text x="465" y="98" font-size="16" fill="#192f40" font-weight="400" text-anchor="start">Each date equal</text>
+<line x1="651" y1="92" x2="682" y2="92" stroke="#4b5e6d" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="692" y="98" font-size="16" fill="#192f40" font-weight="400" text-anchor="start">Planned target for the cue</text>
+<line x1="277.0" y1="124" x2="277.0" y2="367" stroke="#d7dfe4" stroke-width="1" />
+<text x="277.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">−2</text>
+<line x1="385.0" y1="124" x2="385.0" y2="367" stroke="#4b5e6d" stroke-width="1.5" />
+<text x="385.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">0</text>
+<line x1="439.0" y1="124" x2="439.0" y2="367" stroke="#4b5e6d" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="439.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">1</text>
+<line x1="493.0" y1="124" x2="493.0" y2="367" stroke="#d7dfe4" stroke-width="1" />
+<text x="493.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">2</text>
+<line x1="601.0" y1="124" x2="601.0" y2="367" stroke="#d7dfe4" stroke-width="1" />
+<text x="601.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">4</text>
+<line x1="709.0" y1="124" x2="709.0" y2="367" stroke="#d7dfe4" stroke-width="1" />
+<text x="709.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">6</text>
+<line x1="817.0" y1="124" x2="817.0" y2="367" stroke="#d7dfe4" stroke-width="1" />
+<text x="817.0" y="391" font-size="16" fill="#4b5e6d" font-weight="400" text-anchor="middle">8</text>
+<text x="26" y="143" font-size="14" fill="#4b5e6d" font-weight="700" text-anchor="start">PLANNED COMPARISONS</text>
+<text x="26" y="272" font-size="14" fill="#4b5e6d" font-weight="700" text-anchor="start">AFTER SCORING</text>
+<line x1="26" y1="247" x2="914" y2="247" stroke="#d7dfe4" stroke-width="1" />
+<text x="26" y="180" font-size="18" fill="#192f40" font-weight="600" text-anchor="start">Other track</text>
+<line x1="359.78" y1="170" x2="409.12" y2="170" stroke="#006e70" stroke-width="3" />
+<line x1="359.78" y1="164" x2="359.78" y2="176" stroke="#006e70" stroke-width="2" />
+<line x1="409.12" y1="164" x2="409.12" y2="176" stroke="#006e70" stroke-width="2" />
+<circle cx="381.86" cy="170" r="6" fill="#006e70"/>
+<path d="M 332.27 178 l 6 6 -6 6 -6 -6 Z" fill="#b54710"/>
+<text x="911" y="180" font-size="17" fill="#006e70" font-weight="600" text-anchor="end">−0.058</text>
+<text x="26" y="224" font-size="18" fill="#192f40" font-weight="600" text-anchor="start">Any peak</text>
+<line x1="357.6" y1="214" x2="647.82" y2="214" stroke="#006e70" stroke-width="3" />
+<line x1="357.6" y1="208" x2="357.6" y2="220" stroke="#006e70" stroke-width="2" />
+<line x1="647.82" y1="208" x2="647.82" y2="220" stroke="#006e70" stroke-width="2" />
+<circle cx="520.36" cy="214" r="6" fill="#006e70"/>
+<path d="M 469.59 222 l 6 6 -6 6 -6 -6 Z" fill="#b54710"/>
+<text x="911" y="224" font-size="17" fill="#006e70" font-weight="600" text-anchor="end">+2.507</text>
+<text x="26" y="309" font-size="18" fill="#192f40" font-weight="600" text-anchor="start">Peak within 6° of B</text>
+<line x1="643.01" y1="299" x2="791.66" y2="299" stroke="#006e70" stroke-width="3" />
+<line x1="643.01" y1="293" x2="643.01" y2="305" stroke="#006e70" stroke-width="2" />
+<line x1="791.66" y1="293" x2="791.66" y2="305" stroke="#006e70" stroke-width="2" />
+<circle cx="736.99" cy="299" r="6" fill="#006e70"/>
+<path d="M 347.8 307 l 6 6 -6 6 -6 -6 Z" fill="#b54710"/>
+<text x="911" y="309" font-size="17" fill="#006e70" font-weight="600" text-anchor="end">+6.518</text>
+<text x="26" y="353" font-size="18" fill="#192f40" font-weight="600" text-anchor="start">Peak outside 6°</text>
+<line x1="292.93" y1="343" x2="420.19" y2="343" stroke="#006e70" stroke-width="3" />
+<line x1="292.93" y1="337" x2="292.93" y2="349" stroke="#006e70" stroke-width="2" />
+<line x1="420.19" y1="337" x2="420.19" y2="349" stroke="#006e70" stroke-width="2" />
+<circle cx="364.8" cy="343" r="6" fill="#006e70"/>
+<path d="M 549.79 351 l 6 6 -6 6 -6 -6 Z" fill="#b54710"/>
+<text x="911" y="353" font-size="17" fill="#006e70" font-weight="600" text-anchor="end">−0.374</text>
+</g></svg>

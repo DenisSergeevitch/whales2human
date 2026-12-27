@@ -82,6 +82,19 @@ class Clock(unittest.TestCase):
         alt, _ = fit(data, [dict(y=0, c=1, const=4)], ["const", "c"])
         self.assertAlmostEqual(alt[0], p[1])
 
+    def test_microphones(self):
+        from wave_check import alignment
+        # A wave along arms with 4, 3 and 0 samples of advance at the tips.
+        arms = np.full(3, 5*1500/S)
+        direction = np.array([.8,.6,0.])
+        signal = np.random.default_rng(42).normal(size=2049*16)
+        up = np.stack([np.roll(signal,-k*16) for k in (0,4,0,3)],axis=1)
+        match = alignment(up,arms,direction)
+        wrong = alignment(up,arms,-direction)
+        np.testing.assert_allclose(match,1,atol=1e-10)
+        self.assertTrue(np.all(match>wrong))
+        self.assertTrue(np.isnan(alignment(np.zeros_like(up),arms,direction)).all())
+
 
 if __name__ == "__main__":
     unittest.main()
