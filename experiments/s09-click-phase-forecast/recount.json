@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "anchors": 105,
+  "pair_minutes": 40,
+  "nights": 5,
+  "m0_mae_ms": 223.84196410025908,
+  "m1_mae_ms": 228.5478276926304,
+  "gain_ms": -4.7058635923713386,
+  "max_night_loss_difference_ms": 4.320099833421409e-12
+}

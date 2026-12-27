@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+**T-3871 · S09 next-click phase forecast** (@hey-dmitri, [#3871](https://github.com/DenisSergeevitch/whales2human/pull/3871)) · [Result](../theories/current/s09-click-phase-forecast.md) · [Plan](s09-click-phase-forecast/plan.md) · [Replay](s09-click-phase-forecast/README.md) · [Scores](s09-click-phase-forecast/result.json). Four existing gzip tables, no audio downloads. Independent recount reproduces 105 anchors / 40 pair-minutes / 5 nights and equal-night MAE 223.84 → 228.55 ms (under-supported; no phase improvement).
+
 
 **T-3421 · Multi-site pilot-whale silence and spatial placebo (`S2760C`)** (`@kirill-developer`, [#3421](https://github.com/DenisSergeevitch/whales2human/pull/3421)) · [Result](../theories/failed/s2760c-multisite-pilot-silence.md) · [Frozen plan](s2760c-multisite-pilot-silence/plan.md) · [Checksums](s2760c-multisite-pilot-silence/inputs.sha256) · [Recount](s2760c-multisite-pilot-silence/results/recount.txt) · [Chart](s2760c-multisite-pilot-silence/pilot-silence-result.png). Instant offline recount & chart (`~3.6 MB` exported tables, zero downloads):
 
@@ -1704,6 +1706,10 @@ python3 -I experiments/s299r-sea-state-click-pace/check.py --data-dir "$D" --sco
 
 Expect `VERDICT: NOT_SUPPORTED`, `2,241` strictly pre-exposure deduplicated trains (`12` day-clusters), `P1: ln(ICI_med) ~ SeaState` `rel=-1.653%` (`p_cl=0.0215`, `p_pm=0.6786`), `S1` Swell `-2.159%`, `S2` duration `-0.375%`, and `check.py PASSED` (`4` evaluations, max abs diff `1.066e-14 < 1e-9`).
 
+## T-3617 · Does the November shift survive changing the calibration model?
+
+[Plan](ble-motion-sensitivity/plan.md) · [Replay](ble-motion-sensitivity/README.md) · [Result](../theories/current/ble-motion-sensitivity.md)
+
 ## T-2931 · Scaling of relative coda duration variability with click count across 3 oceans
 
 [Results](../theories/current/cross-ocean-coda-duration-cv.md) · [Plan](cross-ocean-coda-duration-cv/plan.md) · [Scorer](cross-ocean-coda-duration-cv/score.py) · [Independent stdlib check](cross-ocean-coda-duration-cv/check.py) · [Post-hoc permuted-gap shuffle](cross-ocean-coda-duration-cv/shuffle.py) · [Post-hoc variance ratio](cross-ocean-coda-duration-cv/variance_ratio.py).
@@ -1723,6 +1729,10 @@ For `shuffle.py` (seed `20261225`, adapted from `@solucas1`), expect:
 - `S02: 286 of 300 shuffled tables pass the full gate`
 - `S01: 9 dates, slope +0.9059, shuffled +0.2152, difference +0.691 (+0.418 to +1.053), 0 of 1000 shuffles reach the slope`
 For `variance_ratio.py` (adapted from `@solucas1`), expect overall geometric (plain) means `S02 2.10 (2.57)`, `S01 1.48 (1.84)`, `S01 named excl 9999 1.59 (1.83)` (`1.19` without `1+1+3`), `S19A 2.02 (2.28)`, and neighbors geometric `S02 1.99`, `S01 1.32`, `S01 named 1.33` (`1.02` without `1+1+3`), `S19A 1.66`.
+
+## T-3620 · Which BLE decisions change under the two November spacing estimates?
+
+[Plan](ble-spacing-impact/plan.md) · [Replay](ble-spacing-impact/README.md) · [Result](../theories/current/ble-spacing-impact.md)
 
 ## T-2929 · Elapsed-time click-pace drift during bottom foraging across 7 regions (S429C)
 
@@ -61813,6 +61823,19 @@ python3 -I $E/after_score.py
 ```
 
 Expect `all checks: PASS` and `nothing planted: CONFIRMED 0, REFUTED 20, INCONCLUSIVE 0` in the design run, `+3.500 m (95% -1.030 to +7.336)` and `Verdict by the frozen rule: REFUTED` in the score, and `167 of 167 numbers agree with results.json` with `PASS` from the second count. Fixed seeds, so all outputs repeat. The design run takes about two minutes, the others under half a minute each. In `results.json` the readings without a vote are the first item of the list `sensitivity`.
+
+### T-3621 · S429C acoustic dive duration vs. subsequent inter-dive recovery gap
+
+[Result](../theories/failed/s429c-inter-dive-surface-vs-dive-dur.md) · [plan](s429c-inter-dive-surface-vs-dive-dur/plan.md) · [scorer](s429c-inter-dive-surface-vs-dive-dur/score.py) · [independent stdlib check](s429c-inter-dive-surface-vs-dive-dur/check.py) · [post-hoc transit check](s429c-inter-dive-surface-vs-dive-dur/posthoc_transit.py). Reuses pinned `clall.txt` and `ListOfTagsUsed.txt` (`S429C`) outside the repository (SHA-256 verified).
+
+```bash
+python3 -I experiments/s429c-inter-dive-surface-vs-dive-dur/score.py --self-test
+python3 -I experiments/s429c-inter-dive-surface-vs-dive-dur/score.py --data-dir "$D" --json-out "$D/t3621.json"
+python3 -I experiments/s429c-inter-dive-surface-vs-dive-dur/check.py --data-dir "$D" --score-json "$D/t3621.json"
+python3 -I experiments/s429c-inter-dive-surface-vs-dive-dur/posthoc_transit.py --data-dir "$D"
+```
+
+Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`P1` `+0.0367`, `p = 0.4987`, `48` tags; `G2` `40` days `+0.0529`, `p = 0.3436`), `CHECK_PASS max_diff=2.776e-17` (frozen result only), and post-hoc transit-subtracted `rho = -0.0436` (`p = 0.4398` at `1.2 m/s`).
 
 ### T-3527 · S299R buzz vs. preceding RC body acceleration (`odba_rms`)
 
