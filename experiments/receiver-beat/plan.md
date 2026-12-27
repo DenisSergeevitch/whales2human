@@ -64,3 +64,7 @@ python3 -I experiments/receiver-beat/audio.py D
 ```
 
 Generate a private table of all decisions with locators, predictions, misses and exclusions. Independently recount the key comparisons and verify cases from source marks. Preserve the plan, any dated clarifications before scoring and failed attempts. Report any sensitivity after looking separately.
+
+## Implementation note, 27 December 2026 before scoring
+
+[T-4028](https://github.com/DenisSergeevitch/whales2human/pull/4028). Four synthetic tests passed. No grades from the recordings have been calculated. Keep the original thresholds. Use the first UTC date of the named file, exclude a day-changing 51 s correction or a file with samples on two days before joining, and use the exact common interval for both views. The 155 eligible pairs exclude 32 protected pairs after four midnight removals (one also protected). A direction's 120 ms thinning starts afresh at h−30 and continues without reset through h+13. Witness probes use this same interval without extending the cone. Every ± gate includes both edges. The whole-second diagnostic rounds **issue plus 10 ms** up to an integer second. Ignore any A when finding B's prior overdue count. Check exact ties in source time and stop if any occur. The exponential fit uses Newton updates from zero until the maximum absolute gradient is below 1e−8, at most 100 passes. A numerically constant column has divisor one. Verify the decision, held-out errors and timing controls with a separate calculation.
