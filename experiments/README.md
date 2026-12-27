@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+**T-3959 · Interior click recovery** (@hey-dmitri, [#3959](https://github.com/DenisSergeevitch/whales2human/pull/3959)) · [Result](../theories/current/coda-interior-erasure.md) · [Plan](coda-interior-erasure/plan.md) · [Replay](coda-interior-erasure/README.md). Original S01 historical CSV, NumPy; 4,541 simulated erased marks, held-year normalized MAE 7.7785% → 2.0199% vs shuffled dictionary 8.2497%; independently recounted. No biological coding claim.
+
 
 **T-3421 · Multi-site pilot-whale silence and spatial placebo (`S2760C`)** (`@kirill-developer`, [#3421](https://github.com/DenisSergeevitch/whales2human/pull/3421)) · [Result](../theories/failed/s2760c-multisite-pilot-silence.md) · [Frozen plan](s2760c-multisite-pilot-silence/plan.md) · [Checksums](s2760c-multisite-pilot-silence/inputs.sha256) · [Recount](s2760c-multisite-pilot-silence/results/recount.txt) · [Chart](s2760c-multisite-pilot-silence/pilot-silence-result.png). Instant offline recount & chart (`~3.6 MB` exported tables, zero downloads):
 
@@ -154,6 +156,8 @@ Expect: `Arm 1 NO SILENCE >= 25%` (`n=11,654`, `Δ_AB=-0.0654 [-0.2425, +0.0995]
 
 
 [T02 · The next gap after a late click](../theories/failed/late-flanks.md#replay-and-credit) · [Plan](late-flanks/plan.md) · [Forecast](late-flanks/run.py) · [Independent check](late-flanks/check.py). Pinned S19A CSV and bundled masks and links. Expect 197 forecasts, 146 scores and −1.184 ms saved versus −2.270 ms backwards.
+
+[T-1439 · Earlier false starts on S09](../theories/failed/clang-reversion.md#replay) · [Plan](clang-reversion/plan.md). Run `python3 -I experiments/clang-reversion/replay.py | python3 -I experiments/clang-reversion/check.py` with Python 3.10+ and the committed event and window tables. Expect 90 pairs checked, 11 after a second mark, −0.039320 clicks/s residual and a 0.058794 clicks/s reduction in absolute error.
 ## T-3411 · Does a 1+1+3 repeat sharpen after an unmarked gap?
 
 [Replay from two tables](repeat-contrast/README.md) · [Plan](repeat-contrast/plan.md) · [Open question](../theories/current/repeat-contrast.md).
@@ -2910,6 +2914,15 @@ Expect `repaired, every double mark deleted from both codas 2.41 (2.00 to 2.89) 
 ## T-2589 · One click and a photo name
 
 [Experiment](one-pulse-photo/README.md) · [#2589](https://github.com/DenisSergeevitch/whales2human/pull/2589) · @eugeneasib. The planned one-click gain met the 10-point threshold on 12 files (58.33% vs 36.11% guessing) but missed it on 32 scored files with valid phase (34.90% vs 29.48%). The gain falls to 5.42 points when the unused feature filters are removed.
+
+## T-3695 · Another receiver or a tighter clock?
+
+[Report](../theories/current/arrival-budget.md) · [Plan](arrival-budget/plan.md) · [Expected output](arrival-budget/result.txt). Python 3.12 with NumPy 2.3.5. Uses the corrected T-1653 summary in this repository. Expect 2,337 vs 2,336 detections per 4,096 simulations at 512 days and half risk. The separate recount also gives 507 vs 506 unshared passes.
+
+```sh
+python3 -I experiments/arrival-budget/check.py
+python3 -I experiments/arrival-budget/recount.py
+```
 
 ## T-2691 · Known caller and the next dive
 
@@ -17868,7 +17881,9 @@ Expect 161 events in 337 primary windows, Brier **0.26790422 → 0.27296312**, r
 
 [Plan](birth-listeners-plan.md) · [onset count](birth_onsets.py) · [open question](../theories/current/birth-listeners.md).
 T-64 has no scorer yet. The birth audio cannot be placed on the drone clock.
-Only the onset count can be repeated. Put the [S05](../SOURCES.md#s05-birth-encounter)
+The [film coverage audit](birth-coverage/README.md) checks the 15-onset minimum
+under approximate clocks and tests seven supplementary movies for a shared sound.
+To repeat the original onset count put the [S05](../SOURCES.md#s05-birth-encounter)
 CSV under `$D/S05`. Python 3 standard library only. The script checks the SHA-256.
 
 ```sh
@@ -49287,6 +49302,8 @@ python3 -I experiments/track-persistence/recount.py experiments/track-persistenc
 ```
 
 Expect `none 3 157 92 68 28` first and `Checked 4,000 rows and the reported intervals.` last. The three pages give the full replay from the click tables.
+
+**[T-2256 · Joint pauses](group-hush/README.md)** · [#3691](https://github.com/DenisSergeevitch/whales2human/pull/3691) · [Plan](group-hush/plan.md). The [replay](group-hush/README.md#replay) checks all 844 listed calls. Expect one witnessed joint pause among 85 matched cases and one expected, with 12/100 passes for encounter-wide cuts.
 
 ## T-3174 Did a sperm whale make this row?
 

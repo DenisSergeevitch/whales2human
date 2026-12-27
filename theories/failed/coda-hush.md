@@ -113,3 +113,5 @@ About half of a planted reaction arrives in the score, because some of these wha
 Small or close-range reactions and differences between listeners remain open. It needs two tags with audio on one clock: score the same pause only for codas that the listener's own tag received, split by received level. A hush should grow with loudness. A shared habit should not.
 
 [Phase follow-up, #2999](../current/coda-search-phase.md). Reuse of four Hawaiian encounters with a shorter phase measurement left no matched apparent interruption with interpretable returns. Both clean unmatched returns fit their own earlier clock more closely than the second coda click's clock.
+
+[Joint pauses, #3691](../../experiments/group-hush/README.md). At one second after the last listed coda click, two separate tracks went on clicking and then broke together in 1 of 85 matched cases, against 1.00 expected. In that case the middle track still registered five clicks in the central half of the overlap. This new rule missed most planted group breaks.
