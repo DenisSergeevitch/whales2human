@@ -1,0 +1,10 @@
+Tools: Python, numpy, scipy, matplotlib. Scripts: a.py (detection), b.py (waveform comparison), c.py (stacked IPI, matched filter), w.py (writes counts.csv).
+Filter: 4th-order Butterworth band-pass 2-20 kHz, zero phase; sample rate read from each file.
+Detection: 1 ms RMS envelope, peaks at least 2.8x the clip median (about 9 dB), 10 ms minimum spacing. Click time = Hilbert envelope maximum within 3 ms. SNR = RMS peak over clip median RMS, in dB.
+Per click: peak amplitude (dB), spectral centroid, peak normalised cross-correlation with every other click (-2 to +8 ms), secondary pulse delays.
+IPI: envelope of the waveform autocorrelation, 1.7-6.5 ms, averaged over the coda's clicks; for 53344a34 the median second-pulse delay in the envelope. Single-click IPI scatters by about 0.1 ms or more, so the 0.1 ms rule was applied to coda averages, not single clicks. Blank when no stable peak.
+Assignment: rhythm, amplitude, centroid/waveform and IPI in protocol order. In crowded clips the waveform correlation / matched filter decided which clicks belong together.
+Echo: weaker click at a delay repeating within 1 ms after the coda clicks. Echoes of other callers are also labelled echo.
+Status decisions: AMBIGUOUS if a coda candidate has SNR < 10 dB or a non-echo click with SNR >= 10 dB lies within 20 ms of a coda click, even when the assignment is otherwise clear; N is then the best count. This takes precedence over SPLIT. SPLIT if other callers are interleaved with, or continue, the series. A separate series starting more than 1.0 s after the coda ends does not change CLEAN.
+Other clicks: SNR >= 10 dB = other caller; weaker detections and noise bursts = uncertain. These labels were assigned by rule, not checked one by one; in dense clips the list is probably incomplete.
+8d442f70: 2.448, 2.665 and 2.820 were added by hand from a 3-9 kHz band-pass, where they reach about 11 dB SNR. This extra band was used on this clip only.
