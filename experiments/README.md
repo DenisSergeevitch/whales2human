@@ -5999,6 +5999,8 @@ python3 -I -B experiments/rest-clock-april/audit.py INPUT_DIR PATH_TO_CLALL_TXT
 [T-1832 · Type-change turn point](coda-boundary/README.md)
 [T03 · Anticipated ending](anticipated-ending/README.md)
 
+[T-4216 · Time left at click three](ending-history/plan.md) · [Scorer](ending-history/ending.mjs) · [Results and replay](../theories/current/ending-history.md#replay)
+
 [T-1832 · Tempo-bin variant, written with OpenAI Codex](coda-boundary-tempo/README.md) · [programs](prefix-transitions/)
 [T02 · Second-gap surprise](second-gap-surprise/README.md)
 
