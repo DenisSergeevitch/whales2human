@@ -1,5 +1,6 @@
 """Descriptive challenges following the two-stream census."""
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
+from functools import cache
 import csv
 from itertools import permutations, product
 from pathlib import Path
@@ -59,6 +60,89 @@ def spans(rows, shared, mode):
     return run.intervals(rows, shared, mode, run.ECHO)
 
 
+def reconcile(rows, diff, matches):
+    """Can any number of voices satisfy all equalities and inequalities?"""
+    names = {r.line: r.label for r in rows}
+    forbidden, bundles = {}, defaultdict(list)
+    for i, j, _ in diff:
+        forbidden.setdefault((names[i], names[j]), (i, j))
+    for i, j, _ in matches:
+        bundles[tuple(sorted([names[i], names[j]]))].append((i, j))
+
+    def conflict(active):
+        adj = defaultdict(list)
+        for u, v in sorted(active):
+            adj[u].append((v, (u, v)))
+            adj[v].append((u, (u, v)))
+        shortest = None
+        for (u, v), edge in forbidden.items():
+            queue = deque([(u, ())])
+            seen = {u}
+            while queue:
+                current, path = queue.popleft()
+                if current == v:
+                    if shortest is None or len(path) < len(shortest[0]):
+                        shortest = path, edge
+                    break
+                for other, link in adj[current]:
+                    if other not in seen:
+                        seen.add(other)
+                        queue.append((other, path + (link,)))
+        return shortest
+
+    @cache
+    def cost(active):
+        found = conflict(active)
+        if found is None:
+            return 0
+        # All copies of at least one equality in this path must be removed.
+        return min(len(bundles[e]) + cost(active - {e}) for e in found[0])
+
+    active = frozenset(bundles)
+    bad = conflict(active)
+    if bad:
+        path, edge = bad
+        return 'inconsistent', cost(active), edge, [bundles[e][0] for e in path]
+    if run.classify(rows, diff + matches)[0] == 'whole':
+        return 'two suffice', 0
+    labels = sorted(set(names.values()))
+    for tail in product(range(3), repeat=len(labels)-1):
+        m = dict(zip(labels, (0,) + tail))
+        if all(m[u] != m[v] for u,v in forbidden) and all(m[u] == m[v] for u,v in active):
+            return 'three suffice', 0
+    return 'more than three', 0
+
+
+def certificate(rows, diff, matches, discarded):
+    """Match each discarded link to a different kept link it contradicts."""
+    label = {r.line: r.label for r in rows}
+    forbidden = {frozenset((label[i], label[j])) for i, j, _ in diff}
+    names = {(i, j): {label[i], label[j]} for i, j, _ in matches}
+    kept = sorted(set(names) - set(discarded))
+    # Two links sharing one label force the other two labels to agree.
+    options = {e: [f for f in kept if (names[e] ^ names[f]) in forbidden]
+               for e in discarded}
+    paired = {}
+
+    def augment(e, seen):
+        for f in options[e]:
+            if f not in seen:
+                seen.add(f)
+                if f not in paired or augment(paired[f], seen):
+                    paired[f] = e
+                    return True
+        return False
+
+    for e in discarded:
+        if not augment(e, set()):
+            raise ValueError('No matching lower bound from two-link conflicts')
+    return sorted((e, f) for f, e in paired.items())
+
+
+def fewest_violations(maps, matches):
+    return min(([(i, j) for i, j, _ in matches if m[i] != m[j]] for m in maps), key=len)
+
+
 def cross_tag(blocks, shared, multi, pairs):
     with (run.ROOT / 'tools/coda-pairs.csv').open() as f:
         usual = {frozenset([int(r['line']), int(r['other_line'])]) for r in csv.DictReader(f)
@@ -77,10 +161,22 @@ def cross_tag(blocks, shared, multi, pairs):
         print('family', first, 'raw screen both', kinds[::-1])
         if kinds[-1] == 'impossible':
             continue
+        if kinds[-1] == 'split':
+            trimmed = [e for k in sorted(group)
+                       for e in run.sweep(spans(blocks[k], shared, 'both'))[0]]
+            for mode, constraints in [('raw', sorted(diff)), ('both', trimmed)]:
+                for subset in (eq, narrow):
+                    result = reconcile(rows, constraints, subset)
+                    print('chain', first[0], mode, len(subset), result)
+                    # Verify the upper bound with a two-stream map and the
+                    # lower bound with disjoint pairs, even for unlimited streams.
+                    dropped = fewest_violations(whole_maps(rows, constraints), subset)
+                    proof = certificate(rows, constraints, subset, dropped)
+                    assert len(proof) == result[1]
+                    print('disjoint pairs', len(proof), proof)
         maps = list(whole_maps(rows, diff))
         for matches in (eq, narrow):
-            failures = [[(i,j) for i,j,_ in matches if m[i] != m[j]] for m in maps]
-            best = min(failures, key=len)
+            best = fewest_violations(maps, matches)
             print('links', len(matches), 'minimum removed', len(best), 'one solution', best)
         print('row exceptions', exceptions(rows, diff+eq), 'of', len(rows))
 
