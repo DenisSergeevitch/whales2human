@@ -47,6 +47,14 @@ Three of the 5 eligible partner calls were followed by strokes, 9 to 14 s later.
 
 **The available examples point the wrong way for a clean test.** Every eligible partner call came from a caller already swimming. If the listener then started too, a shared departure explains the event as well as a cue does.
 
+## Were there repeated movements?
+
+A [recount on 31 March](../failed/fork-onsets.md) reproduced the three
+crossings. All three led into two alternating peaks and only one
+into three at the original height threshold. Matching the other tag's
+activity left fewer than ten controls for two of four windows.
+The original verdict stands. @TeaOwl · [#3406](https://github.com/DenisSergeevitch/whales2human/pull/3406)
+
 ## Next test
 
 1. Keep the frozen stroke rule. Allow listeners at any depth, but require the listener to be gliding rather than stroking, as during the descent glides that sperm whales use. Score on deployments not used here.

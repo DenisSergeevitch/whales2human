@@ -1,0 +1,57 @@
+S09 RIVAL-SIZE (IFF) INDEPENDENT RECOUNT
+table_sha256:  eee7e74a960096c22a32f81af5fb56680d6ae0109124bdc7fffd4a87972603e1
+delays_sha256: c2cb408aabd400d45a7f40fc2efa1b7e4077dbd31c380b0313b0c78a3f4eddf5
+boot_seed:     88881 (4000 whole-night draws)
+
+ARM 1 (YIELDING):
+  verdict=FAILED (well-powered null) support_ok=True
+  n_pairs=71 n_nights=11 p_obs=0.5493 p_null=0.4655 delta=+0.0838
+  indep_boot95_p_obs=[0.3704, 0.7711] (primary=[0.3708, 0.7705])
+  indep_boot95_delta=[-0.0951, +0.3056] (primary=[-0.0947, 0.305])
+  min_lono_delta=-0.0315 (worst night dropped: 2023-12-08)
+  A_vs_B: n=63 p=0.6032 | loud<=3dB: n=47 p=0.5532 | |dIPI|>=0.50: n=49 p=0.5510
+  median(rem_Big - rem_Small) = +8.0 min
+
+ARM 2 (OVERLAP-VS-SOLO DID):
+  verdict=FAILED (well-powered null) support_ok=True
+  n_pairs=145 n_nights=10
+  did_gap=-0.03365 s (sd=0.23304, z=-1.739, p_sign=0.0821)
+  indep_boot95_gap=[-0.1174, -0.0130] (primary=[-0.1097, -0.014])
+  lono_gap range=[-0.05013, -0.02524] s (all_same_sign=True)
+  did_lev=+0.2484 dB (sd=3.8761, z=+0.772, p_sign=0.4401)
+  indep_boot95_lev=[-0.5344, +1.2620] (primary=[-0.5372, 1.1921])
+  lono_lev range=[+0.0352, +0.3981] dB (all_same_sign=True)
+
+ARM 3 (TERRITORIAL SECONDARY):
+  n_pairs=47 p_intr=0.5319 (A_vs_B: n=43 p=0.5116)
+  big_res: n=28 p=0.6071 | small_res: n=19 p=0.4211 | delta_interact=+0.1861
+
+CHECKLIST (tol <= 1e-3 for floats, exact for counts):
+  [PASS] n_rows: 14632 vs 14632
+  [PASS] n_visits: 224 vs 224
+  [PASS] n_split_pairs_dropped: 3 vs 3
+  [PASS] arm1.n_pairs: 71 vs 71
+  [PASS] arm1.n_nights: 11 vs 11
+  [PASS] arm1.p_obs: 0.549296 vs 0.5493
+  [PASS] arm1.delta_yield: 0.083796 vs 0.0838
+  [PASS] arm1.min_lono_delta: -0.031538 vs -0.0316
+  [PASS] arm1.rem_med: 8.00 vs 8.0
+  [PASS] arm1.n_ab: 63 vs 63
+  [PASS] arm1.p_ab: 0.603175 vs 0.6032
+  [PASS] arm1.loud_n: 47 vs 47
+  [PASS] arm1.loud_p: 0.553191 vs 0.5532
+  [PASS] arm1.dv05_n: 49 vs 49
+  [PASS] arm1.dv05_p: 0.551020 vs 0.551
+  [PASS] arm2.n_pairs: 145 vs 145
+  [PASS] arm2.n_nights: 10 vs 10
+  [PASS] arm2.did_gap_s: -0.033652 vs -0.03365
+  [PASS] arm2.sd_did_gap_s: 0.233039 vs 0.23304
+  [PASS] arm2.did_lev_db: 0.248372 vs 0.2484
+  [PASS] arm2.sd_did_lev_db: 3.876068 vs 3.8761
+  [PASS] arm3.n_pairs: 47 vs 47
+  [PASS] arm3.p_intr: 0.531915 vs 0.5319
+  [PASS] arm3.n_ab: 43 vs 43
+  [PASS] arm3.p_ab: 0.511628 vs 0.5116
+  [PASS] arm3.d_interact: 0.186090 vs 0.1861
+
+RECOUNT: PASS (26/26 checks)

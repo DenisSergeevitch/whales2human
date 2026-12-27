@@ -1,0 +1,20 @@
+S19A sha256 17b37605e56a
+2014-04-29: clock sw14_119a->sw14_119b -1870.161 s
+2015-03-19: clock sw15_078a->sw15_078c -2466.838 s
+2015-03-31: clock sw15_090a->sw15_090b -1449.715 s
+2015-04-01: clock sw15_091a->sw15_091b -2000.202 s
+moments 139: third 90, partner 49
+F -1.77  P +6.34  D -8.11
+held-out MSE rival 6822116.82, with cue 6937821.55
+  2014-04-29: F -0.11 (n 38, third 25)
+  2015-03-31: F +0.56 (n 101, third 65)
+criterion (a) point estimate positive: False; (c) cue lowers held-out MSE: False; (d) positive dates 1 of 2 counted, needs >= 3: False
+verdict without bootstrap: NOT SUPPORTED
+
+POST HOC (after the frozen score): where each heard coda went, by date
+fate        listener tag only  own coda over cue  pitch  shallow  span  used partner  used third
+day                                                                                             
+2014-04-29                 23                  8      3        3     0            13          25
+2015-03-19                138                  0      0        7     3             0           0
+2015-03-31                188                 22     88       32    15            36          65
+2015-04-01                 81                 13     19        0    24             0           0

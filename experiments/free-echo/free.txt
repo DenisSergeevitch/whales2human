@@ -1,0 +1,83 @@
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+2092 primary
+grid us local, common 179827 176502
+first local failure us 179828 retained A pairs (2117, 4) (2117, 5) delta ms 166.491700000 166.500000000 caps mm 9328 8396 9120 8189
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+2092 uncapped
+grid us local, common 200000 176502
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+2092 300m
+grid us local, common 200000 176502
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+2092 distinct
+grid us local, common 179314 95313
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+2092 combined
+grid us local, common 200000 180082
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+2173 primary
+grid us local, common 14615 14615
+first local failure us 14616 retained A pairs (2168, 13) (2169, 3) delta ms -12.179900000 -9.953900000 caps mm 7258 2672 7258 2672
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 1 common pass False
+series [((2168, 2169), 1)]
+disjoint 1 (((2168, 13), (2169, 3)),)
+disjoint 1 ((2168, 2169),)
+25000000 ns local fail 2 common pass False
+series [((2168, 2169), 2)]
+disjoint 2 (((2168, 11), (2169, 1)), ((2168, 13), (2169, 3)))
+disjoint 1 ((2168, 2169),)
+50000000 ns local fail 33 common pass False
+series [((2168, 2169), 6), ((2170, 2170), 1), ((2171, 2172), 2), ((2172, 2172), 9), ((2173, 2174), 3), ((2174, 2174), 8), ((2178, 2179), 1), ((2180, 2181), 2), ((2190, 2191), 1)]
+disjoint 22 (((2168, 11), (2169, 1)), ((2168, 12), (2169, 2)), ((2168, 13), (2169, 3)), ((2168, 14), (2169, 5)), ((2170, 6), (2170, 7)), ((2171, 1), (2172, 1)), ((2171, 2), (2172, 16)), ((2172, 2), (2172, 3)), ((2172, 4), (2172, 5)), ((2172, 7), (2172, 8)), ((2172, 9), (2172, 10)), ((2172, 11), (2172, 12)), ((2173, 2), (2174, 13)), ((2173, 3), (2174, 15)), ((2174, 1), (2174, 2)), ((2174, 4), (2174, 5)), ((2174, 6), (2174, 7)), ((2174, 8), (2174, 9)), ((2178, 2), (2179, 1)), ((2180, 3), (2181, 1)), ((2180, 5), (2181, 4)), ((2190, 2), (2191, 2)))
+disjoint 7 ((2168, 2169), (2170, 2170), (2171, 2172), (2173, 2174), (2178, 2179), (2180, 2181), (2190, 2191))
+2173 uncapped
+grid us local, common 200000 50129
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+2173 300m
+grid us local, common 200000 50129
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 0 common pass True
+2173 distinct
+grid us local, common 14615 14615
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 1 common pass False
+25000000 ns local fail 2 common pass False
+50000000 ns local fail 33 common pass False
+2173 combined
+grid us local, common 27409 27409
+0 ns local fail 0 common pass True
+10000000 ns local fail 0 common pass True
+17173325 ns local fail 0 common pass True
+25000000 ns local fail 0 common pass True
+50000000 ns local fail 9 common pass False

@@ -1,0 +1,4 @@
+ABBA 2184 A focal A 16 common pairs 226 error < 0.469 ms
+ABBA 2184 C focal A 16 common pairs 226 error < 0.469 ms
+BABA 2184 A focal A 16 common pairs 226 error < 0.469 ms
+BABA 2184 C focal A 16 common pairs 226 error < 0.469 ms

@@ -1,0 +1,21 @@
+file,start,reason
+20110517_064115,163.2298,the call is fainter than 22 dB over the noise so far
+20110618_091230,1562.0821,the call is fainter than 22 dB over the noise so far
+20110618_095000,251.2976,the row does not begin like a call of W01 so far
+20110618_125730,1801.8039,the row has another click in the gap
+20110618_133500,1970.2787,the row has another click in the gap
+20110618_141230,203.0210,the click that ends the gap is not taken for the caller's yet
+20110618_141230,2227.9576,the click that ends the gap is not taken for the caller's yet
+20110618_145000,327.6378,the row does not begin like a call of W01 so far
+20110618_152730,480.9592,the call is fainter than 22 dB over the noise so far
+20110618_160500,977.3824,the call is fainter than 22 dB over the noise so far
+20110706_193500,823.8778,the click that ends the gap is not taken for the caller's yet
+20110706_193500,1452.7758,the call is fainter than 22 dB over the noise so far
+20110706_193500,1552.9233,the call is fainter than 22 dB over the noise so far
+20110706_193500,1574.3617,the call is fainter than 22 dB over the noise so far
+20110706_193500,1693.4053,the click that ends the gap is not taken for the caller's yet
+20110706_201230,113.5837,the call is fainter than 22 dB over the noise so far
+20110706_201230,546.8119,the row has another click in the gap
+20180707_135406,1009.3465,the click that ends the gap is not taken for the caller's yet
+20180707_135406,2579.4042,the click that ends the gap is not taken for the caller's yet
+20180709_095459,3116.2353,the click that ends the gap is not taken for the caller's yet

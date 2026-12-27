@@ -1,0 +1,39 @@
+{
+ "eistla_own_seconds": 160,
+ "eistla_own_clusters_gap10s": 96,
+ "balder_call_seconds": 67,
+ "balder_call_clusters_gap10s": 37,
+ "same_area_seconds": 55717,
+ "eistla_own_seconds_in_same_area": 43,
+ "cues_with_any_balder_call_within_600s": 25,
+ "same_area_test": {
+  "n_cue": 43,
+  "n_target_onsets": 67,
+  "overlap_s": 229672,
+  "max_M": 4,
+  "L_star": -83,
+  "tied_lags": [
+   -97,
+   -95,
+   -85,
+   -84,
+   -83
+  ],
+  "M_at_0": 0,
+  "share_cues_codetected_at_L_star": 0.093,
+  "null_p99": 5.0,
+  "null_mean": 1.158,
+  "null_max": 6,
+  "p_null_ge_obs": 0.0869,
+  "halves": [
+   null,
+   {
+    "n_cue": 43,
+    "max_M": 4,
+    "L_star": -83
+   }
+  ],
+  "halves_agree_within_2s": false,
+  "codetection_shown": false
+ }
+}

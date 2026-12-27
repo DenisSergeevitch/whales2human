@@ -1,0 +1,57 @@
+gulf, calls that end elsewhere without the ground's word
+   no forecast  by eye no forecast  2
+   no forecast  by eye not sure     4
+   open         by eye no forecast  1
+   open         by eye not sure     1
+   right        by eye right        2
+      the eye ends where the reading ends not sure         5
+      the eye ends where the reading ends neither          5
+pacific, calls that end elsewhere without the ground's word
+   no forecast  by eye not sure     3
+   open         by eye not sure     2
+   right        by eye not sure     2
+   right        by eye right        3
+      the eye ends where the reading ends not sure         7
+      the eye ends where the reading ends with the ground  2
+      the eye ends where the reading ends neither          1
+gulf, made-up calls, truth
+   right        by eye not sure     2
+   wrong        by eye not sure     1
+   wrong        by eye wrong        1
+pacific, made-up calls, truth
+   no forecast  by eye no forecast  2
+   no forecast  by eye not sure     1
+   wrong        by eye not sure     1
+gulf, calls whose forecast reads as right
+   right        by eye no forecast  1
+   right        by eye not sure     1
+   right        by eye right        8
+      the eye ends where the reading ends both             7
+      the eye ends where the reading ends not sure         1
+      the eye ends where the reading ends with the ground  1
+      the eye ends where the reading ends neither          1
+pacific, calls whose forecast reads as right
+   right        by eye no forecast  1
+   right        by eye not sure     3
+   right        by eye right        4
+   right        by eye wrong        2
+      the eye ends where the reading ends both             4
+      the eye ends where the reading ends neither          3
+      the eye ends where the reading ends not sure         3
+gulf, calls whose forecast reads as wrong
+   wrong        by eye no forecast  1
+   wrong        by eye not sure     3
+   wrong        by eye right        1
+   wrong        by eye wrong        5
+      the eye ends where the reading ends neither          4
+      the eye ends where the reading ends not sure         3
+      the eye ends where the reading ends both             2
+      the eye ends where the reading ends with the ground  1
+pacific, calls whose forecast reads as wrong
+   wrong        by eye no forecast  1
+   wrong        by eye not sure     4
+   wrong        by eye wrong        5
+      the eye ends where the reading ends neither          6
+      the eye ends where the reading ends not sure         4
+gulf: the eye is sure of 16 calls read as right or wrong and gives another word in 3, not more than one of four
+pacific: the eye is sure of 13 calls read as right or wrong and gives another word in 4, more than one of four

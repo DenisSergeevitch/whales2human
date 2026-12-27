@@ -1,0 +1,40 @@
+R3 offsets: pair | present rows, |lag|<=0.1 s | strict copies >1 s from mode, their range (s)
+dev sw090a sw090b | 512 512 | 3 -9948.0 to 2386.9
+held sw119a sw119b | 186 186 | 2 -1878.8 to -1861.5
+held sw078a sw078c | 42 41 | 0 -
+held sw078b sw078c | 10 10 | 0 -
+held sw091a sw091b | 140 140 | 28 -9320.3 to 20355.6
+held sw133a sw133b | 20 14 | 0 -
+
+R1 local chance: role status present_rows | expected rows with a foreign click by chance | planned non-strict splits
+dev isolated 241 | 0.1 | 0
+dev near 30 | 0.0 | 2
+dev overlapping 241 | 22.1 | 41
+held isolated 248 | 0.2 | 0
+held near 69 | 0.0 | 0
+held overlapping 81 | 12.2 | 17
+
+R2 one direction (first tag of each pair as view): role status present not_same share
+dev isolated 120 12 0.100
+dev near 15 2 0.133
+dev overlapping 122 44 0.361
+held isolated 122 14 0.115
+held near 36 4 0.111
+held overlapping 42 17 0.405
+
+R5 one-click (non-strict) splits left out as unresolved, both directions: role status rows not_same share
+dev isolated 241 25 0.104
+dev near 28 2 0.071
+dev overlapping 200 42 0.210
+held isolated 248 31 0.125
+held near 69 5 0.072
+held overlapping 64 16 0.250
+
+R4 confirmed held overlapping clusters 13 form 7 distinct moments
+   01-04-2015 7881.86 sw091b,sw091a
+   01-04-2015 15134.94 sw091b
+   01-04-2015 15154.05 sw091a,sw091b
+   01-04-2015 15166.91 sw091a,sw091b
+   29-04-2014 2895.45 sw119a,sw119b
+   29-04-2014 3568.41 sw119b,sw119a
+   29-04-2014 3575.95 sw119a,sw119b

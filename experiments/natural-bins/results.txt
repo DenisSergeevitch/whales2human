@@ -1,0 +1,36 @@
+short files 3 marks 48
+failed_clock files 3 marks 52
+passed_clock files 28 marks 460
+close excluded 4
+group files kept raw0 rawShift rawCombined decoy0 decoyShift decoyCombined B hits0 hitsShift hitsCombined
+2016-09-24 2 34 2 2 2 0 0 0 4 4 6 5
+2018-08-01 2 33 19 19 19 0 0 0 997 19 19 19
+2018-08-09 2 33 16 20 18 1 1 1 1269 16 20 18
+2018-08-10 1 17 15 15 15 0 0 0 157 15 15 15
+2018-08-11 3 52 21 22 22 0 0 0 771 21 22 21
+2018-08-12 1 18 17 17 17 0 0 0 199 17 17 17
+2018-08-13 1 14 9 10 9 0 0 0 8 9 10 9
+2018-08-15 1 15 13 13 13 0 0 0 25 13 13 13
+2018-08-16 1 15 14 14 14 0 0 0 5 14 14 14
+2018-11-07 2 33 17 18 16 6 6 6 3303 17 18 16
+2018-11-09 2 29 25 25 25 1 1 1 904 25 25 25
+2018-11-10 1 16 8 7 8 1 1 1 1083 8 7 8
+2018-11-11 2 33 25 26 25 3 3 3 1575 25 26 25
+2018-11-12 2 33 15 16 16 3 3 3 2653 15 16 16
+2018-11-15 4 67 36 38 38 1 2 1 1876 36 38 38
+2018-11-16 1 14 3 3 3 0 0 0 365 3 3 3
+CCES 26 422 253 263 258 16 17 16 15190 253 263 257
+PASCAL 2 34 2 2 2 0 0 0 4 4 6 5
+all 28 456 255 265 260 16 17 16 15194 257 269 262
+14 dB base peaks 15449 unmatched 15194
+14 dB shift peaks 15434 unmatched 15169
+14 dB both peaks 15649 unmatched 15389
+original only, shifted only, union at 14 dB 3 13 268
+matched 4 ms budget 15194 base shift both 257 269 262 gained lost 7 2
+matched 2 ms budget 15270 base shift both 179 199 186 gained lost 8 1
+CCES dates 15 over decoy pp 56.1611 effect pp 0.603
+PASCAL dates 1 over decoy pp 5.8824 effect pp 2.9412
+overall pp 1.7721 95% date interval [1.2686 2.2787] 2 ms 2.1568
+delete date pp 0.603 1.9019
+omit {'CCES_004': 1.6838, 'CCES_017': 1.8494, 'PASCAL_023': 0.603}
+verdict inconclusive

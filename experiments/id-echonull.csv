@@ -1,0 +1,13 @@
+method,band,deployment,measurable,supported,deployments,files,calls,later,donors,opportunities,observed,expected,omit_min_excess,omit_max_excess
+bins,near,all,16,9,2,7,18,9,26,26,8,1.000000,5.000000,7.000000
+bins,near,phr_b_13,8,7,1,6,14,7,21,21,6,1.000000,4.000000,5.000000
+bins,near,phr_b_15,3,0,0,0,0,0,0,0,,,,
+bins,near,phr_b_16,5,2,1,1,4,2,5,5,2,0.000000,,
+bins,control,all,1,1,1,1,2,1,2,2,1,0.000000,,
+bins,control,phr_b_13,1,1,1,1,2,1,2,2,1,0.000000,,
+count,near,all,16,16,3,13,32,16,820,1860,15,0.150741,12.849259,13.871815
+count,near,phr_b_13,8,8,1,7,16,8,563,1459,7,0.070059,5.929941,5.952497
+count,near,phr_b_15,3,3,1,2,6,3,62,100,3,0.000000,1.000000,2.000000
+count,near,phr_b_16,5,5,1,4,10,5,195,301,5,0.080682,2.987500,3.931818
+count,control,all,1,1,1,1,2,1,189,189,1,0.021164,,
+count,control,phr_b_13,1,1,1,1,2,1,189,189,1,0.021164,,

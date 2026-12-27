@@ -1,0 +1,43 @@
+The judge: whale 0: 37 places from 15 to 1055 s, 669 m deep, whale 1: 20 places from 35 to 975 s, 717 m deep, whale 2: 9 places from 315 to 655 s, 620 m deep, whale 3: 24 places from 135 to 1175 s, 1152 m deep, whale 4: 6 places from 335 to 475 s, 924 m deep, whale 5: 4 places from 535 to 595 s, 723 m deep, whale 6: 3 places from 655 to 695 s, 268 m deep
+
+19 whales heard by single microphones, 10 of them are one of the judge's whales, 10 count. They are 6 of the 35 pairs of a whale and a microphone
+
+microphone, whale: minutes, clicks | the judge's whale (support, next) | distance m, true, wrong by | guess wrong by | depth m, true | clicks the judge knows, of this whale
+  A  0:  9,  363 | not sure, 4 (0.94, 0.88) | - | - | - | 123, 27   no distance counted, score 2.77
+  A  1:  5,  192 | not sure, 3 (0.11, 0.01) | - | - | - | 22, 10   no distance counted
+  A  2:  4,  303 | whale 3 (1.12, 0.08) | 2034, 2198, 8% | 11% | 720, 936 | 115, 95
+  A  3:  7,  335 | not sure, 5 (0.37, 0.05) | - | - | - | 49, 10   no distance counted
+  A  4: 11,  406 | not sure, 4 (1.34, 0.71) | - | - | - | 171, 41   no distance counted
+  A  5:  8,  411 | not sure, 5 (0.18, 0.08) | - | - | - | 56, 9   no distance counted
+  A  6:  6,  415 | whale 3 (0.82, 0.13) | 1732, 1867, 7% | 38% | 913, 1262 | 134, 114
+  A  7:  4,  356 | whale 3 (0.89, 0.06) | 1824, 1886, 4% | 42% | 985, 1148 | 122, 99
+  B  0:  4,   80 | whale 1 (2.16, 0.8) | 7615, 7387, 4% | 47% | 492, 784 | 70, 47
+  B  1:  5,  154 | whale 0 (2.92, 1.31) | 3945, 3928, 1% | 24% | 567, 691 | 136, 125
+  B  2:  6,  243 | whale 0 (1.92, 0.04) | 3022, 3467, 13% | 30% | 483, 610 | 155, 144
+  C  0: 12,  470 | not sure, 0 (1.84, 1.37) | - | - | - | 327, 231   no distance counted
+  E  0:  5,  193 | not sure, 3 (0.56, 0.41) | - | - | - | 63, 35   no distance counted
+  E  1: 15,  600 | not sure, 0 (1.55, 0.85) | - | - | - | 366, 307   no distance counted
+  E  2:  5,  136 | whale 1 (1.39, 0.31) | 3788, 4509, 18% | 16% | 501, 609 | 79, 64
+  F  0:  5,  202 | whale 3 (1.44, 0.09) | 4415, 5476, 19% | 4% | 546, 900 | 79, 57
+  F  1:  8,  235 | whale 4 (1.42, 0.5) | 3894, 4757, 18% | 5% | 552, 893 | 70, 25
+  F  2:  5,  107 | whale 3 (1.72, 0.22) | 5776, 5911, 2% | 24% | 893, 1215 | 64, 61
+  F  3:  4,   77 | not sure, 0 (0.23, -0.06) | - | - | - | 9, 9   no distance counted
+
+RULE 1  distance wrong by 6 (3 to 18) in 100, asked for: 20 or less, upper limit 30 or less, 20 or less without any one: TOO FEW
+        without microphone A: 6, microphone B: 12, microphone E: 6, microphone F: 6, whale 0: 6, whale 1: 6, whale 3: 12, whale 4: 6
+RULE 2  both echoes less the guess of 700 m by the surface echo alone: -17 (-32 to -0) in 100, asked for: below 0, also without any one: TOO FEW   [guess wrong by 23, with 430 m by 32]
+        without microphone A: -13, microphone B: -9, microphone E: -20, microphone F: -24, whale 0: -16, whale 1: -14, whale 3: -12, whale 4: -22
+RULE 3  depth wrong by 236 m, the guess of 700 m by 176 m, difference +3 (-129 to +120) m, asked for: below 0, also without any one: TOO FEW
+        without microphone A: +55, microphone B: -53, microphone E: -5, microphone F: +5, whale 0: -6, whale 1: -51, whale 3: +106, whale 4: -25
+
+SHAM  the copy of another whale of the same microphone, or of any if it has no other, 1,000 times by lot:
+   distance wrong by 35 in 100, as good as the real ones in 0 of 1000
+
+HEIGHT of the microphone over the ground: distance wrong by, in 100
+   4.0 m: 13, 4.5 m: 6, 5.0 m: 9, 5.5 m: 7, 6.0 m: 10, 6.5 m: 13
+
+RULE 4  1510 of 2210 clicks are of the right whale, 68 (49 to 81) in 100, asked for: 80 or more, lower limit 70 or more, 80 or more without any one: UNDECIDED   [all clicks of the same minutes, not sorted: 34; only whales that the judge is sure of: 81]
+        without microphone A: 78, microphone B: 65, microphone C: 68, microphone E: 65, microphone F: 68, whale 0: 57, whale 1: 68, whale 3: 64, whale 4: 77, whale 5: 71
+        the limits draw 12 pairs of a whale and a microphone. With their 19 pieces drawn one by one: 54 to 79
+
+SIZE  the whale's own later pulse at two microphones, within .15 ms: the same whale 0 of 0, two whales 1 of 3

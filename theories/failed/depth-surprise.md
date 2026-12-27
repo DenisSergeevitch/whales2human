@@ -1,4 +1,91 @@
-# T-784 Faster search clicks did not reliably flag a depth projection miss
+# Faster search clicks gave little warning of a change in the other tag's depth
+
+## Corrected depth forecast
+
+**The small average change switched from harm to help. The prediction
+still fails.** Adding the change in A's click pace reduced the error
+of predicting a large depth deviation on B by 0.091%. The
+[original rule](../../experiments/depth-surprise-plan.md) required 1%.
+When B kept a steady pace, the extra information still hurt slightly.
+
+[#3328](https://github.com/DenisSergeevitch/whales2human/pull/3328) · @TeaOwl with Codex · 26 December 2026 · Exploratory correction to
+[#784](https://github.com/DenisSergeevitch/whales2human/pull/784).
+[Plan](../../experiments/depth-clock-plan.md) ·
+[Replay](../../experiments/README.md#t-784-depth-surprise) ·
+[Movement and hunting](../current/listener-summary.md) ·
+[Listener forecasts](../current/listener-map.md)
+
+At 30 s, forecast whether B will be more than two metres from the
+depth predicted by continuing its last ten seconds of travel for ten
+more seconds. Keep the same [features and date split](#what-the-forecasts-used).
+A shorter median gap on A should raise the predicted risk. Each
+date gets one vote. Lower Brier scores mean better probabilities.
+
+### What the clocks changed
+
+Use the same [Marques supplement](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+and [Jacobs et al. pressure series](../../SOURCES.md#s06-depth-and-posture).
+Of 5,320 directed opportunities, 4,048 failed the history screen and
+48 the duplicate screen. The [078c break](https://github.com/DenisSergeevitch/whales2human/pull/429#issuecomment-7924180692)
+then removes 97 blocks in both directions, including 64 misses.
+This alone reverses the average change (.192997 to .192842, 325
+misses). No further blocks fail pressure, depth or follow-up checks.
+
+On April 1 [091a pressure skips 11.23 seconds](next-click.md).
+Subtract that duration before indexing pressure after the skip.
+No qualifying block straddles it. Keep the two click trains 2,011.47 s
+apart on their local clocks. On 091a as B, 25 misses become hits
+and 21 hits become misses. On 091b as B no labels change, although
+A's movement history changes. The archived depth alongside each
+last 091a click now differs from pressure by over 2 m on **129 of
+150** blocks (median absolute difference 6.91 m, maximum 19.77 m).
+The earlier agreement checked two values with the same timing
+error. No other tag had a discrepancy above 2 m.
+
+### Results on 515 blocks
+
+| Held-out date | Misses / forecasts | History | Add A's pace change | A coefficient |
+| --- | ---: | ---: | ---: | ---: |
+| 2014-04-29 | 67 / 250 | .161135 | .161026 | +.02732 |
+| 2015-03-19 | 59 / 146 | .236241 | .236767 | +.02857 |
+| 2015-03-31 | 103 / 334 | .184432 | .184340 | +.02962 |
+| 2015-04-01 | 92 / 300 | .179919 | .178905 | +.01934 |
+| Equal dates | 321 / 1,030 | .190432 | .190259 | |
+
+Three dates improve and all slopes are positive. Training prevalence
+alone scores .219472. Dropping B's last pace from the full model gives
+.189565. Moving A's pace change one eligible block forward cyclically
+per recipient and refitting gives .190676. This single decoy also
+disturbs relations among A's own gaps. It supplies no significance test.
+
+| Recipient check | Misses / forecasts | History | Add A |
+| --- | ---: | ---: | ---: |
+| Pace stable within 5% | 177 / 632 | .175254 | .175282 |
+| Pace changed more | 144 / 398 | .216658 | .215965 |
+| Next bin fails regularity | 48 / 118 | .208206 | .208283 |
+| Next bin regular | 273 / 912 | .188407 | .188195 |
+| Previous projection missed | 172 / 312 | .245143 | .244358 |
+| Previous projection within 2 m | 149 / 718 | .166909 | .166740 |
+
+On 078a at block 17,640 s the error was only 1.67 m but adding A
+raised the miss probability from .804 to .906. On 078c at 11,320 s
+it rose from .275 to .345 for a real 3.45 m miss. Dropping one test
+date gives changes from −.000405 to +.000108. Dropping April reverses
+the sign. Refitting without each date gives savings of .000010 to
+.000144. Even choosing the best mixture separately after seeing
+each date reaches only .190026 (0.21% better than history).
+Rebuilding with second-clock shifts of −2 s and +2 s gives .186490
+to .186166 on 1,010 forecasts and .197672 to .198213 on 1,020.
+
+Independent integer binning and augmented least squares reproduced
+every corrected primary row and probability within 1e−9. These are
+four reused dates. Two directions share each block. Neither the
+duplicate screen nor pressure identifies which whale produced or
+heard a click. Shared dive phase remains plausible. Test new pairs
+with timed arrivals and continuous pressure before interpreting
+the small change. Missing detections cannot establish silence.
+
+## Original analysis before the two clock repairs
 
 **Retire this forecast.** Adding the other whale's latest change
 in regular click pace improved three dates slightly. A larger loss on

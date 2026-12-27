@@ -1,0 +1,15 @@
+case 2092 pool (173, 174) matched 160 kept 156
+first-control emissions 156 returns A B 0 3 edges 122148 floor ticks 25000000
+case 2173 pool (282, 283) matched 238 kept 226
+second-control emissions 226 returns A B 8 7 edges 256058 floor ticks 10000000
+full emissions 226 returns A B 10 7 edges 256058 floor ticks 14615973
+omit-2168 emissions 212 returns A B 9 13 edges 225356 floor ticks 27594566
+omit-2169 emissions 218 returns A B 9 6 edges 238274 floor ticks 27594566
+limiting indices 33 37 rows ((2168, 13), (2455, 13)) ((2169, 3), (2456, 3)) upper ticks 14615973 grid labels and order [('DD', 'RR', -1)]
+limiting indices 117 120 rows ((2180, 2), (2467, 2)) ((2181, 0), (2468, 0)) upper ticks 27594566 grid labels and order [('DD', 'RR', -1)]
+full input grid ms 14.615
+best omission grid ms 27.594
+reference ms 17.173325 passing A lines 2168 2169
+main pass 2 fail 40 unresolved 0
+without-latent pass 2 fail 40 unresolved 0
+without-copies pass 2 fail 40 unresolved 0

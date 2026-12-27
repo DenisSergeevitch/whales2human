@@ -1,0 +1,93 @@
+train rows 4590; |Duration-sum gaps| > 1 ms on 0 rows, max 0.000000 s
+library 22 types: 1+1+3(5), 1+31(4), 1+32(4), 10R(10), 10i(10), 2+3(5), 3D(3), 4D(4), 4R1(4), 4R2(4), 5R1(5), 5R2(5), 5R3(5), 6R(6), 6i(6), 7D1(7), 7R(7), 7i(7), 8R(8), 8i(8), 9R(9), 9i(9)
+click counts with a template: [3, 4, 5, 6, 7, 8, 9, 10]
+S3 in-sample coverage on training rows: 0.9510
+S3 coverage on S28V 2005-2012 rows (<=10 clicks, same DSWP codas as S01): 0.8947 of 4681
+test rows 6181 on 57 dates; |TotalDur-sum gaps| > 1 ms on 6 rows, max 286.348017 s
+test click counts: {3: 129, 4: 459, 5: 3943, 6: 547, 7: 268, 8: 244, 9: 343, 10: 156, 11: 71, 12: 21}
+test rows with a missing or non-positive gap: 3
+exact later copies (same date, n, every gap within 0.1 ms): 2
+
+PRIMARY (all 2019-2020 rows, date bootstrap)
+all: n=6181 groups=57 coverage 0.7588 [0.6998, 0.8131]; surrogate a=1 0.0218; difference 0.7370 [0.6760, 0.7941]
+surrogate a=5 (secondary, not scored): 0.1006
+year 2019: n=2830 groups=28 coverage 0.7710 [0.7026, 0.8374]; surrogate a=1 0.0276; difference 0.7435 [0.6673, 0.8150]
+year 2020: n=3351 groups=29 coverage 0.7484 [0.6565, 0.8246]; surrogate a=1 0.0170; difference 0.7315 [0.6388, 0.8108]
+P1 FAIL  P2 pass  P3 pass
+VERDICT BROKEN
+
+SENSITIVITIES
+encounter bootstrap (FVUnit, dates <=3 days chained): n=6181 groups=52 coverage 0.7588 [0.7005, 0.8110]; surrogate a=1 0.0218; difference 0.7370 [0.6768, 0.7920]
+later exact copies dropped: n=6179 groups=57 coverage 0.7590 [0.7001, 0.8131]; surrogate a=1 0.0217; difference 0.7373 [0.6767, 0.7942]
+3-10 click codas only (counts with templates): n=6089 groups=57 coverage 0.7702 [0.7084, 0.8278]; surrogate a=1 0.0221; difference 0.7481 [0.6846, 0.8081]
+
+S1 NEW CLAN (unit 12 = EC3 days)
+unit 12: n=598 groups=6 coverage 0.8629 [0.8313, 0.9229]; surrogate a=1 0.0014; difference 0.8615 [0.8304, 0.9206]
+all other units: n=5583 groups=51 coverage 0.7476 [0.6835, 0.8053]; surrogate a=1 0.0240; difference 0.7236 [0.6579, 0.7842]
+
+ASSIGNED TYPES (covered test codas)
+1+1+3 1422, 5R3 997, 5R1 383, 6i 344, 9R 317, 8R 233, 7i 167, 10R 142, 5R2 113, 6R 97, 2+3 81, 1+31 76, 4R2 66, 4R1 64, 7R 60, 4D 56, 3D 43, 7D1 12, 10i 8, 9i 6, 8i 3
+uncovered by click count: [(5, 947), (4, 197), (6, 106), (3, 86), (11, 71), (7, 29), (12, 21), (9, 20), (8, 8), (10, 6)]
+
+S2 CLAN IDENTITY CODA (consistency check, same codas Vachon et al. clustered)
+date x unit groups scored: 34; agree 34
+
+PER DATE (coverage, n)
+dates below 0.80: 21 of 57; minimum 0.0909
+  2020-03-01 n=33 cov=0.0909 units=16
+  2020-03-12 n=46 cov=0.3478 units=16
+  2020-01-29 n=331 cov=0.3837 units=16
+  2019-04-03 n=89 cov=0.4382 units=5
+  2019-04-30 n=223 cov=0.4843 units=A
+  2020-02-26 n=198 cov=0.4848 units=21
+  2020-03-05 n=84 cov=0.5595 units=22
+  2019-02-10 n=205 cov=0.5610 units=1
+  2019-02-17 n=44 cov=0.5909 units=J
+  2020-03-10 n=40 cov=0.6500 units=N-Z
+  2019-02-20 n=83 cov=0.6627 units=5
+  2019-04-14 n=73 cov=0.6986 units=F-U
+  2019-02-19 n=103 cov=0.7282 units=4
+  2019-03-06 n=194 cov=0.7526 units=8
+  2019-04-02 n=231 cov=0.7576 units=4
+  2020-01-22 n=175 cov=0.7600 units=15
+  2019-03-27 n=88 cov=0.7614 units=K
+  2019-04-20 n=34 cov=0.7647 units=UNK
+  2020-03-13 n=167 cov=0.7784 units=7-18
+  2020-02-22 n=314 cov=0.7803 units=20-Y
+  2019-02-26 n=180 cov=0.7833 units=6
+  2020-02-13 n=35 cov=0.8000 units=K
+  2019-04-21 n=25 cov=0.8000 units=F-U
+  2019-02-27 n=116 cov=0.8017 units=7
+  2019-04-25 n=32 cov=0.8125 units=A
+  2020-01-23 n=181 cov=0.8177 units=7-18-J
+  2020-01-21 n=46 cov=0.8261 units=K
+  2020-02-23 n=140 cov=0.8286 units=12
+  2020-02-14 n=35 cov=0.8286 units=4
+  2020-01-26 n=206 cov=0.8301 units=12
+  2020-02-01 n=56 cov=0.8393 units=15
+  2020-02-21 n=300 cov=0.8400 units=19-L
+  2020-02-06 n=76 cov=0.8421 units=12
+  2019-02-13 n=163 cov=0.8528 units=2
+  2020-01-18 n=198 cov=0.8535 units=14
+  2019-02-18 n=44 cov=0.8636 units=3
+  2020-03-07 n=59 cov=0.8644 units=23
+  2020-01-27 n=62 cov=0.8710 units=K
+  2019-05-02 n=72 cov=0.8750 units=A
+  2020-01-17 n=217 cov=0.8802 units=10-13
+  2020-02-08 n=118 cov=0.8814 units=18-J
+  2019-03-08 n=84 cov=0.8929 units=N
+  2020-02-02 n=29 cov=0.8966 units=18
+  2019-04-04 n=52 cov=0.9038 units=12
+  2019-04-19 n=76 cov=0.9079 units=UNK
+  2019-03-16 n=125 cov=0.9280 units=10-11
+  2019-03-19 n=212 cov=0.9292 units=X
+  2019-04-13 n=67 cov=0.9403 units=L
+  2020-03-06 n=122 cov=0.9508 units=12
+  2020-02-17 n=31 cov=0.9677 units=12-Y
+  2020-02-12 n=33 cov=0.9697 units=N
+  2019-05-04 n=35 cov=0.9714 units=F-U
+  2019-04-16 n=79 cov=0.9747 units=F-U
+  2020-02-05 n=2 cov=1.0000 units=12
+  2020-02-03 n=17 cov=1.0000 units=18
+  2019-03-31 n=70 cov=1.0000 units=A-J-N-Z
+  2019-04-18 n=31 cov=1.0000 units=N

@@ -1,0 +1,1 @@
+Counter({'rows': 1670, 'missing_components': 5, 'date_disagreement': 0, 'clock_disagreement': 0, 'different_components': 0, 'fraction': 0, 'timezone': 0})

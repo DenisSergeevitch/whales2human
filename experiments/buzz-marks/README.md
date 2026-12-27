@@ -8,6 +8,12 @@ The click lists of [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-wh
 
 This checks our records. It says nothing new about whales.
 
+**26 December follow-up.** [T-3375](../../theories/current/buzz-key.md)
+found archived start times matching all 257 repaired minutes, including
+all 140 on sw19_244a. Of the 1,371 minutes without a plot or checked
+click list, two additional zeros have a start on sw19_243a. The
+archive uses two different counts there. [Find each source row](../buzz-key/README.md).
+
 ## How we know
 
 A whale closing in on prey clicks faster and faster, a *buzz*. `BUZZ_pres` in S160W says for every minute whether one starts. The [cruise report](../../SOURCES.md#s300f-norwegian-depth-plots) draws the same audit over each dive, with a circle at every buzz start. We read the circles, the clock and the depth line from the vector drawings and compared them with the table minute by minute.

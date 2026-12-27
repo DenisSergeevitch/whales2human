@@ -1,0 +1,117 @@
+--- review
+fit pairs 221 narrow 112 always 96 never 98 either 27 half saves -17.34 ms, slid -43.53 ms
+fit disjoint pairs 101 narrow 53 always 45 never 44 either 12 half saves 7.44 ms, slid 29.01 ms
+later pairs 44 narrow 31 always 29 never 12 either 3 half saves 96.29 ms, slid 52.40 ms
+later disjoint pairs 30 narrow 22 always 20 never 7 either 3 half saves 101.82 ms, slid 68.90 ms
+retag pairs 44 narrow 31 always 29 never 12 either 3 half saves 96.29 ms, slid 52.40 ms
+retag disjoint pairs 30 narrow 22 always 20 never 7 either 3 half saves 101.82 ms, slid 68.90 ms
+extra pairs 5 narrow 4 always 4 never 1 either 0 half saves 91.08 ms, slid -17.52 ms
+extra disjoint pairs 3 narrow 3 always 3 never 0 either 0 half saves 189.22 ms, slid 136.43 ms
+--- support
+fit usable 206 of 221 on 7 dates; power +10: 0.52 +15: 0.82 +20: 0.97 +25: 1.00
+fit disjoint usable 90 of 101 on 7 dates; power +10: 0.32 +15: 0.55 +20: 0.75 +25: 0.89
+later usable 38 of 44 on 6 dates; power +10: 0.23 +15: 0.39 +20: 0.57 +25: 0.74
+later disjoint usable 25 of 30 on 6 dates; power +10: 0.21 +15: 0.33 +20: 0.52 +25: 0.67
+retag usable 38 of 44 on 6 dates; power +10: 0.23 +15: 0.38 +20: 0.56 +25: 0.74
+retag disjoint usable 25 of 30 on 6 dates; power +10: 0.21 +15: 0.33 +20: 0.51 +25: 0.67
+extra usable 5 of 5 on 1 dates; power +10: 0.11 +15: 0.17 +20: 0.24 +25: 0.32
+extra disjoint usable 3 of 3 on 1 dates; power +10: 0.00 +15: 0.00 +20: 0.00 +25: 0.00
+--- score
+fit narrow 104 of 206, usual rhythm 74.11 | by date 61.9% against 39.3% excess +22.6 (+11.0 to +38.4) p 0.0001
+  smallest without one date +15.3 (sw119a)
+  sw061b 131 46.6 34.5 +12.0
+  sw078a 11 45.5 36.2 +9.3
+  sw085a 35 54.3 33.0 +21.2
+  sw090a 15 60.0 50.7 +9.3
+  sw106a 6 66.7 36.0 +30.6
+  sw114b 5 60.0 50.8 +9.2
+  sw119a 3 100.0 33.9 +66.1
+  rank of A's wait 0.527
+  rank of B's wait 0.422
+fit disjoint narrow 46 of 90, usual rhythm 33.88 | by date 65.0% against 42.5% excess +22.5 (+5.9 to +36.7) p 0.0049
+  smallest without one date +18.1 (sw119a)
+  sw061b 56 41.1 35.0 +6.0
+  sw078a 3 66.7 43.9 +22.7
+  sw085a 15 60.0 36.8 +23.2
+  sw090a 8 87.5 49.5 +38.0
+  sw106a 3 66.7 30.0 +36.7
+  sw114b 3 33.3 51.5 -18.2
+  sw119a 2 100.0 50.8 +49.2
+  rank of A's wait 0.543
+  rank of B's wait 0.455
+later narrow 27 of 38, usual rhythm 15.78 | by date 78.0% against 36.9% excess +41.1 (+24.9 to +61.0) p 0.0001
+  smallest without one date +32.0 (sw115b)
+  sw091b 11 63.6 48.5 +15.1
+  sw097a 3 100.0 47.5 +52.5
+  sw100b 8 87.5 48.8 +38.7
+  sw115b 1 100.0 13.6 +86.4
+  sw133b 9 66.7 40.1 +26.6
+  sw134a 6 50.0 22.9 +27.1
+  rank of A's wait 0.659
+  rank of B's wait 0.425
+later disjoint narrow 19 of 25, usual rhythm 10.34 | by date 79.8% against 36.9% excess +43.0 (+24.2 to +63.9) p 0.0001
+  smallest without one date +34.3 (sw115b)
+  sw091b 5 60.0 50.2 +9.8
+  sw097a 2 100.0 39.2 +60.8
+  sw100b 6 83.3 45.7 +37.6
+  sw115b 1 100.0 13.6 +86.4
+  sw133b 7 85.7 42.4 +43.3
+  sw134a 4 50.0 30.0 +20.0
+  rank of A's wait 0.668
+  rank of B's wait 0.447
+retag narrow 27 of 38, usual rhythm 16.12 | by date 78.0% against 37.6% excess +40.4 (+24.2 to +60.9) p 0.0001
+  smallest without one date +31.2 (sw115b)
+  sw091b 11 63.6 48.5 +15.1
+  sw097a 3 100.0 47.5 +52.5
+  sw100b 8 87.5 53.0 +34.5
+  sw115b 1 100.0 13.6 +86.4
+  sw133b 9 66.7 40.1 +26.6
+  sw134a 6 50.0 22.9 +27.1
+  rank of A's wait 0.662
+  rank of B's wait 0.430
+retag disjoint narrow 19 of 25, usual rhythm 10.68 | by date 79.8% against 37.8% excess +42.0 (+22.7 to +63.5) p 0.0001
+  smallest without one date +33.2 (sw115b)
+  sw091b 5 60.0 50.2 +9.8
+  sw097a 2 100.0 39.2 +60.8
+  sw100b 6 83.3 51.3 +32.0
+  sw115b 1 100.0 13.6 +86.4
+  sw133b 7 85.7 42.4 +43.3
+  sw134a 4 50.0 30.0 +20.0
+  rank of A's wait 0.672
+  rank of B's wait 0.453
+extra narrow 4 of 5, usual rhythm 2.77 | by date 80.0% against 55.3% excess +24.7 (+24.7 to +24.7) p 0.2504
+  sw103a 5 80.0 55.3 +24.7
+  rank of A's wait 0.590
+  rank of B's wait 0.700
+extra disjoint narrow 3 of 3, usual rhythm 1.57 | by date 100.0% against 52.2% excess +47.8 (+47.8 to +47.8) p 0.1338
+  sw103a 3 100.0 52.2 +47.8
+  rank of A's wait 0.583
+  rank of B's wait 0.750
+--- swap
+fit fair 213 of 221, left out 8 (3 narrow) | narrower 109 against 73 after the swap, neither 31 | by date +41.9 p 0.0005
+  smallest without one date +32.2 (sw119a)
+  sw061b 130 +6, sw078a 12 +25, sw085a 40 +25, sw090a 19 +42, sw106a 4 +75, sw114b 5 +20, sw119a 3 +100
+fit disjoint fair 98 of 101, left out 3 (1 narrow) | narrower 52 against 33 after the swap, neither 13 | by date +47.1 p 0.0026
+  smallest without one date +38.3 (sw078a)
+  sw061b 57 -4, sw078a 3 +100, sw085a 20 +35, sw090a 11 +82, sw106a 2 +50, sw114b 3 -33, sw119a 2 +100
+later fair 44 of 44, left out 0 (0 narrow) | narrower 31 against 11 after the swap, neither 2 | by date +59.5 p 0.0006
+  smallest without one date +51.4 (sw097a)
+  sw091b 13 +38, sw097a 3 +100, sw100b 11 +45, sw115b 1 +100, sw133b 10 +40, sw134a 6 +33
+later disjoint fair 30 of 30, left out 0 (0 narrow) | narrower 22 against 7 after the swap, neither 1 | by date +61.3 p 0.0025
+  smallest without one date +53.6 (sw097a)
+  sw091b 7 +43, sw097a 2 +100, sw100b 8 +25, sw115b 1 +100, sw133b 8 +75, sw134a 4 +25
+retag fair 44 of 44, left out 0 (0 narrow) | narrower 31 against 11 after the swap, neither 2 | by date +59.5 p 0.0005
+  smallest without one date +51.4 (sw097a)
+  sw091b 13 +38, sw097a 3 +100, sw100b 11 +45, sw115b 1 +100, sw133b 10 +40, sw134a 6 +33
+retag disjoint fair 30 of 30, left out 0 (0 narrow) | narrower 22 against 7 after the swap, neither 1 | by date +61.3 p 0.0021
+  smallest without one date +53.6 (sw097a)
+  sw091b 7 +43, sw097a 2 +100, sw100b 8 +25, sw115b 1 +100, sw133b 8 +75, sw134a 4 +25
+extra fair 4 of 5, left out 1 (1 narrow) | narrower 3 against 1 after the swap, neither 0 | by date +50.0 p 0.3134
+  sw103a 4 +50
+extra disjoint fair 2 of 3, left out 1 (1 narrow) | narrower 2 against 0 after the swap, neither 0 | by date +100.0 p 0.2506
+  sw103a 2 +100
+--- backwards
+fit centres 148 of 159 on 7 dates | after 69 against 57, before 76 against 46 | by date after +31.8 before -0.3 difference +32.0 p 0.0982
+later centres 25 of 27 on 5 dates | after 15 against 8, before 13 against 9 | by date after +42.2 before -1.6 difference +43.8 p 0.2166
+retag centres 25 of 27 on 5 dates | after 15 against 8, before 13 against 9 | by date after +42.2 before -1.6 difference +43.8 p 0.2160
+extra centres 3 of 3 on 1 dates | after 2 against 1, before 1 against 2 | by date after +33.3 before -33.3 difference +66.7 p 0.4971

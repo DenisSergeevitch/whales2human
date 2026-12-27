@@ -1,0 +1,107 @@
+Two readers agree fresh 302 comparisons 1653
+Two readers agree rest 297 comparisons 1357
+Roster e959f52b593563e549fa7ab1237ea26aa5fe482d067be80f3a985e7a8231366c
+Excluded 3 invalid gaps, no other screen losses, 45 without partner
+551 events on 19 tags, 14593 pairs including 933 same REC and Bout
+Separate exact zero-margin check [('chain-1', 815), ('chain-2', 5), ('pace', 5280), ('shared', 8481), ('single-pace', 10), ('two-paces', 1), ('unresolved', 1)]
+Unresolved events 2 dates ['15_061'] groups 1
+Integer witness, center offset bounds in cs 130 161 signed floor 17/3600
+Integer witness, center offset bounds in cs 211 242 signed floor 1/1800
+Eligibility and successive exclusions [('exchange', 309), ('interpolation', 18), ('protected', 9421), ('spaced', 14373), ('split', 1)]
+Single-row packing, minimum 0.000318659061
+Two rows 1042 1096 minima 0.00279005197 0.00196171995
+Two rows 1198 1112 minima 0.000248813638 0.000307974944
+Two rows 3038 3077 minima 0.00694562829 0.00322362117
+Two rows 3048 3091 minima 0.0041582668 0.00102658338
+Single and double row decision checks passed, common-pulse cancellation 106 624
+One row edges in upper graph 4624
+Half units by tag [('sw061b', 58), ('sw078a', 11), ('sw085a', 20), ('sw090a', 14), ('sw090b', 20), ('sw091a', 4), ('sw100b', 4), ('sw119a', 4)]
+Matching upper and lower bounds by date
+14_106 0
+14_114 0
+14_119 2
+15_061 29
+15_078 5
+15_085 10
+15_090 17
+15_091 2
+15_097 0
+15_100 2
+16_103 0
+16_115 0
+16_133 0
+16_134 0
+Pairs by linked group [('14_114', 2), ('14_119', 4), ('15_061', 29), ('15_078', 32)]
+All pairs 67 dates 7 groups 4 14_114 14_119 15_061 15_078
+Without 2 and 19 March pairs 33 dates 5 groups 3 14_114 14_119 15_078
+Full observations edges in upper graph 4933
+Half units by tag [('sw061b', 60), ('sw078a', 11), ('sw085a', 20), ('sw090a', 14), ('sw090b', 20), ('sw091a', 4), ('sw100b', 6), ('sw119a', 4)]
+Matching upper and lower bounds by date
+14_106 0
+14_114 0
+14_119 2
+15_061 30
+15_078 5
+15_085 10
+15_090 17
+15_091 2
+15_097 0
+15_100 3
+16_103 0
+16_115 0
+16_133 0
+16_134 0
+Pairs by linked group [('14_114', 3), ('14_119', 4), ('15_061', 30), ('15_078', 32)]
+All pairs 69 dates 7 groups 4 14_114 14_119 15_061 15_078
+Without 2 and 19 March pairs 34 dates 5 groups 3 14_114 14_119 15_078
+Weaker dip, original pairs and weights passing without refit 56
+Weaker dip, original packing feasible with refitted rows 62
+Original scalar pairs ruled out [(162, 740), (335, 726), (630, 755), (711, 1165), (1043, 1130)] largest obstruction residual 8.06303595e-05
+New scalar packing, unchanged pairs 58 minimum 0.000371256886
+Weaker dip, one row edges in upper graph 4619
+Half units by tag [('sw061b', 58), ('sw078a', 11), ('sw085a', 20), ('sw090a', 14), ('sw090b', 20), ('sw091a', 4), ('sw100b', 4), ('sw119a', 4)]
+Matching upper and lower bounds by date
+14_106 0
+14_114 0
+14_119 2
+15_061 29
+15_078 5
+15_085 10
+15_090 17
+15_091 2
+15_097 0
+15_100 2
+16_103 0
+16_115 0
+16_133 0
+16_134 0
+Pairs by linked group [('14_114', 2), ('14_119', 4), ('15_061', 29), ('15_078', 32)]
+All pairs 67 dates 7 groups 4 14_114 14_119 15_061 15_078
+Without 2 and 19 March pairs 33 dates 5 groups 3 14_114 14_119 15_078
+Weaker dip, two rows 3038 3077 minimum 0.000576011063
+Weaker dip, three rows 3048 3091 minimum 0.000787932096
+Original 69 certified through ratio 5026325326965952337/1027198038468156380000 0.00489323883
+At most 68 from ratio 12315068372460009/289577482600000000 0.042527714
+Complete-profile collisions on 1198 [(376, 1198), (843, 1198), (847, 1198), (1038, 1198), (1112, 1198)]
+Weaker dip, full observations edges in upper graph 4928
+Half units by tag [('sw061b', 59), ('sw078a', 11), ('sw085a', 20), ('sw090a', 14), ('sw090b', 20), ('sw091a', 4), ('sw100b', 6), ('sw119a', 4)]
+Matching upper and lower bounds by date
+14_106 0
+14_114 0
+14_119 2
+15_061 29
+15_078 5
+15_085 10
+15_090 17
+15_091 2
+15_097 0
+15_100 3
+16_103 0
+16_115 0
+16_133 0
+16_134 0
+Pairs by linked group [('14_114', 3), ('14_119', 4), ('15_061', 29), ('15_078', 32)]
+All pairs 68 dates 7 groups 4 14_114 14_119 15_061 15_078
+Without 2 and 19 March pairs 34 dates 5 groups 3 14_114 14_119 15_078
+Synthetic graphs 100, invalid bounds 0, exact covers 100
+Star graph, loose upper 2, tight upper 1, spacing equality rejected

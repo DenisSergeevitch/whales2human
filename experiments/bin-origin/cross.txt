@@ -1,0 +1,7 @@
+floor sites donor retained weak_flips strong_flips difference_pp
+fixed A B 1700 283 0 16.6389
+fixed B A 699 56 0 8.8392
+local A A 1700 158 0 9.3403
+local A B 1700 259 0 15.2569
+local B A 699 60 1 8.6667
+local B B 699 77 1 11.7525

@@ -3,6 +3,101 @@
 @TeaOwl with Codex · [#340](https://github.com/DenisSergeevitch/whales2human/pull/340)
 · [Plan](../../experiments/azores-decoys-plan.md) · [Replay](../../experiments/README.md#t-340-azores-controls)
 
+**Correction · still inconclusive.** The simultaneous tag beats
+the Azores substitutes in three of four experiments. Both predictions
+about why the fourth advantage disappears failed. Fixing B's record
+alone preserves all four wins. Fixing A's cue alone loses experiment 3.
+
+## Corrected Azores comparison
+
+@TeaOwl with Codex · [#3351](https://github.com/DenisSergeevitch/whales2human/pull/3351) · [Plan](../../experiments/azores-repair-plan.md)
+
+[@sergey-nechaev's audit](../../experiments/buzz-marks/README.md)
+already found three wins after either repair in
+[#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964).
+We reused the same four experiments and 12 external donors described
+below. The ten [S300F](../../SOURCES.md#s300f-norwegian-depth-plots)
+pages from [#3334](https://github.com/DenisSergeevitch/whales2human/pull/3334)
+restore 140 minute flags on 244a and 117 on 255b.
+This is an exploratory correction. One forecast still predicts
+a marked start on B in the next minute using its previous five
+minutes and A's flag from a minute ending at least 30 s earlier.
+
+| Restored | B starts / scored | A alerts | Expected substitute alerts | B alone | B + A | B + Azores | B + A permuted within ten minutes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 422/1044 | 286 | 180.11 | .203554 | .203541 | .203788 | .204357 |
+| 3 | 144/375 | 70 | 58.96 | .186993 | .187650 | .187362 | .187665 |
+| 8 | 291/485 | 61 | 47.66 | .154934 | .154188 | .154640 | .153827 |
+| 9 | 121/255 | 103 | 77.26 | .201681 | .198713 | .200918 | .200743 |
+
+Equal-experiment Brier falls from .186790 for B alone to .186023
+with A, against .186677 with Azores donors. Omitting experiments
+1, 3, 8 and 9 in turn gives savings over Azores of .000790, .000968,
+.000721 and .000137. All four clear the original counts. A win needs
+all four comparisons against substitutes and the other controls to
+hold. Retirement needs two losses or ties against substitutes.
+Neither threshold is met.
+
+### Which repair matters?
+
+Positive entries mean lower Brier with A. B includes its outcome and
+five history flags. Cue changes only the .05 increment. Match changes
+the preceding A flag and rebuilds the controls. Only experiments 3
+and 8 have repaired tags.
+
+| Restored inputs | 3 | 8 |
+| --- | ---: | ---: |
+| None | +.000164 | +.000338 |
+| B | +.000239 | +.000391 |
+| Cue | −.000218 | +.000576 |
+| Match | +.000022 | +.000314 |
+| B and cue | −.000143 | +.000629 |
+| B and match | +.000097 | +.000367 |
+| Cue and match | −.000363 | +.000400 |
+| All | −.000288 | +.000453 |
+
+Of 2,824 candidates, 665 lack three controls after restoration.
+Experiment 3 retains 375 rows, loses three and adds none. Experiment 8
+retains 483, loses one and adds two. Keeping just common rows in 3,
+the gain falls from +.000095 to −.000290 with cue repair alone and
+−.000288 with all repairs. In 8 the same sequence is +.000217,
++.000456 and +.000515. Selection cannot explain the reversal in 3.
+
+After scoring, we counted the extra alerts on the original trials.
+On 245a only 4 of 12 precede a start. At B row 6015, A row 5381
+raises .714 to .764 before a zero. At 6079 the increase from .286
+to .336 precedes a start. The gain for 245a drops from +.000657 to
+−.000262 on cue repair alone. On 255c, 10 of 11 precede starts,
+moving that direction from −.000331 to +.000121. Several forecasts
+are consecutive. With all repairs the gains for B tags 244a, 245a,
+255b and 255c are −.000058, −.000618, +.001195 and −.000212.
+
+### Attempts to overturn the result
+
+In 3, tightening to 50 m and 15 m restores a small gain of .000084
+on 330 minutes. Omitting one Azores animal gives −.000369 to +.000034.
+Savings split by B's previous movement are +.001336 at most 30 m
+and −.001371 above it. Other Norwegian tags also beat A in 3
+(.187432 vs .187650). In 8 the ten-minute permutation beats A with
+both the simple forecast above and the 50-neighbour baseline
+(.121201 vs .121458). In 9 the neighbour baseline alone edges out
+adding A (.156856 vs .157066).
+
+Excluding entire affected dives instead leaves 1,877 forecasts.
+Among 8,774 rows, 4,318 fail current eligibility, 99 lack history,
+1,633 lack timely A, 316 fail A context and 531 lack three controls.
+In experiment order the counts are 1,044, 240, 338 and 255.
+Brier averages .185305 for B, .184784 adding A and .185391 with
+Azores donors. A loses to substitutes in 3 by .000624 and beats them
+in 8 by .000599. Both 3 and 8 now favor local permutation.
+
+Separate scalar matching reproduced donor rows, primary scores and
+all eight role contrasts using the same plot alignment. Neither
+repair adds encounters. The regional and annotation differences
+below remain, and shared activity could explain any timing advantage.
+
+## Original result before the plot audit
+
 **Inconclusive.** The simultaneous Norwegian tag gave slightly
 lower forecast error than matched Azores tags in all four experiments.
 It lost to the recipient's own history in experiment 3. In experiments

@@ -1,0 +1,24 @@
+a unique, retained, trains 48448 27618 7
+b unique, retained, trains 35509 14726 4
+c unique, retained, trains 44602 20020 5
+excluded adjacent pairs {'edge': 3, 'same': 9, 'far': 7}
+distinct initiating trains 4
+a crossing before cutoff
+a starts, donors, targets 7 6 1
+a>c miss: delay, cue minus B last shallow (s) 364.4 +28.4
+initiator 4 a>c true, D, other dives in time order 1 1 [0, 1, 1, 1, 1]
+initiator 4 a>b true, D, other dives in time order 1 1 [1, 1, 1, 1, 1]
+assignments 5
+b crossing before cutoff
+b starts, donors, targets 4 3 1
+initiator 1 b>c true, D, other dives in time order 1 1 [1, 1]
+initiator 1 b>a true, D, other dives in time order 1 1 [1, 1]
+assignments 2
+c crossing before cutoff
+c starts, donors, targets 5 4 2
+initiator 2 c>a true, D, other dives in time order 1 1 [1, 1, 1]
+initiator 3 c>b true, D, other dives in time order 1 1 [1, 1, 1]
+initiator 3 c>a true, D, other dives in time order 1 1 [1, 1, 1]
+assignments 7
+missing samples 0
+hits: assignments {6: 14, 7: 56}

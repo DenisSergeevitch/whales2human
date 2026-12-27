@@ -1,0 +1,3 @@
+enumerations 120, exchanges 120, renamings 120, informed strictly better 85
+zero information, opposite winners, ties passed
+one disputed answer, lower upper informed -1/2 -1/2 0

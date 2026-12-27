@@ -1,0 +1,48 @@
+exchange 1 V 5 mu 0.5 free 1 omissions 2 rate 47551792462641542663235/48125361700429524701008 steps adjacent-exclusion adjacent-exclusion 156
+A (2101, 0) (2100, 2)
+B (2386, 0) (2385, 2)
+exchange 1 V 5 mu 0.5 free 0 omissions 3 rate 1 steps adjacent-exclusion adjacent-exclusion adjacent-exclusion 156
+A (2100, 0) (2100, 1) (2100, 2)
+B (2385, 0) (2385, 1) (2385, 2)
+exchange 1 V 5 mu 1.0 free 1 omissions 0 rate 1 steps 156
+A
+B
+exchange 1 V 5 mu 1.0 free 0 omissions 0 rate 1 steps 156
+A
+B
+exchange 1 V 10 mu 0.5 free 1 omissions 1 rate 1 steps adjacent-exclusion 156
+A (2100, 2)
+B (2385, 2)
+exchange 1 V 10 mu 0.5 free 0 omissions 1 rate 1 steps adjacent-exclusion 156
+A (2100, 2)
+B (2385, 2)
+exchange 1 V 10 mu 1.0 free 1 omissions 0 rate 1 steps 156
+A
+B
+exchange 1 V 10 mu 1.0 free 0 omissions 0 rate 1 steps 156
+A
+B
+exchange 2 V 5 mu 0.5 free 1 omissions 5 rate 1 steps adjacent-exclusion adjacent-exclusion adjacent-exclusion adjacent-exclusion adjacent-exclusion 226
+A (2168, 10) (2169, 3) (2180, 2) (2180, 3) (2180, 4)
+B (2455, 10) (2456, 3) (2467, 2) (2467, 3) (2467, 4)
+exchange 2 V 5 mu 0.5 free 0 omissions 5 rate 1 steps adjacent-exclusion adjacent-exclusion adjacent-exclusion adjacent-exclusion adjacent-exclusion 226
+A (2168, 10) (2169, 3) (2180, 2) (2180, 3) (2180, 4)
+B (2455, 10) (2456, 3) (2467, 2) (2467, 3) (2467, 4)
+exchange 2 V 5 mu 1.0 free 1 omissions 1 rate 952418236641714688751/949726596199273102665 steps adjacent-exclusion 226
+A (2181, 0)
+B (2468, 0)
+exchange 2 V 5 mu 1.0 free 0 omissions 2 rate 1 steps adjacent-exclusion adjacent-exclusion 226
+A (2181, 0) (2180, 4)
+B (2468, 0) (2467, 4)
+exchange 2 V 10 mu 0.5 free 1 omissions 3 rate 874853407120646791/875819573163391318 steps adjacent-exclusion adjacent-exclusion adjacent-exclusion 226
+A (2181, 0) (2180, 3) (2180, 4)
+B (2468, 0) (2467, 3) (2467, 4)
+exchange 2 V 10 mu 0.5 free 0 omissions 4 rate 1 steps adjacent-exclusion adjacent-exclusion adjacent-exclusion adjacent-exclusion 226
+A (2168, 10) (2181, 0) (2180, 3) (2180, 4)
+B (2455, 10) (2468, 0) (2467, 3) (2467, 4)
+exchange 2 V 10 mu 1.0 free 1 omissions 0 rate 1 steps 226
+A
+B
+exchange 2 V 10 mu 1.0 free 0 omissions 0 rate 1 steps 226
+A
+B

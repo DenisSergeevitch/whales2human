@@ -1,0 +1,14 @@
+pairs 226 focal links 16
+order 1 1.687366085 (183,)
+order 2 1.676758198 (183, 183)
+order 3 3.068932297 (138, 139, 140)
+deleted [('1.687366085', 3), ('3.068932297', 39)]
+direct 3.068932297
+sensitivity {'one_sided': True} 3.068932297
+sensitivity {'mu': Decimal('1')} 1.568953292
+sensitivity {'extra': Decimal('0.15')} 2.844682297
+intercept 0.04608154296875 radius 3.000040390
+intercept 0.0461578369140625 radius 2.999926331
+direct focal marks 70 upper m 3.128590724 evaluated m 3.126607946
+2186 a direct earlier_ms 7.807561429
+echo focal marks 70 upper m 1.702666064 evaluated m 1.697041720

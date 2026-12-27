@@ -1,0 +1,10 @@
+2023                                           interval by day against evening -10% (-15% to -6%), log -0.109 (-0.161 to -0.058), 405 whales by day, 654 in the evening, 32 weeks
+2024                                           interval by day against evening -8% (-14% to +0%), log -0.080 (-0.155 to +0.003), 298 whales by day, 519 in the evening, 27 weeks
+MAIN  Northeast Channel 2023 to 2025           interval by day against evening -9% (-13% to -4%), log -0.096 (-0.140 to -0.046), 703 whales by day, 1173 in the evening, 59 weeks
+  -> HELD
+Inside the Gulf of Maine                       interval by day against evening -4% (-12% to +5%), log -0.045 (-0.123 to +0.052), 539 whales by day, 584 in the evening, 77 weeks
+  -> not confirmed
+Off Virginia to Florida                        interval by day against evening -4% (-6% to -2%), log -0.043 (-0.066 to -0.019), 2632 whales by day, 2371 in the evening, 237 weeks
+  -> HELD
+Pacific                                        interval by day against evening +14% (-5% to +33%), log +0.128 (-0.046 to +0.287), 208 whales by day, 263 in the evening, 22 weeks
+  -> not confirmed

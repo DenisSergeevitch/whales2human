@@ -10,6 +10,8 @@ The May checks share recordings. In particular [#296, #2071 and #1602](https://g
 
 **Are there missing marks?** On two May 2018 days, [#1647](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/missing-codas.md#L5-L11) estimated that the sheets missed 13% and 2% of the findable four- to ten-click codas. Three files accounted for most misses. The judges were AI agents and their errors can correlate. A missing mark alone cannot establish silence. Conversely a missing click need not overturn a forecast. In [#2698](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/ending-sound.md#L3-L10) two additional clicks on stereo clips left all 16 ending forecasts correct. That checks endings on those calls only.
 
+[T-3386](natural-bins.md) checked independent survey marks on natural clicks. Combining two bin alignments recovered 262/456 versus 257/456 at equal unmatched counts. Only one PASCAL date qualified. The marks do not establish coda starts or which extra peaks are false alarms.
+
 **Did we pick the click but miss the start?** On 23 May 2018, PhaseHunter v3 scored 0.9641 for click F1 but 0.7823 for start F1, against 0.809 for a simple envelope and gap rule ([#296](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/phasehunter-coda-benchmark.md#L26-L38), three-seed v3 mean). F1 balances precision and recall. [#2071](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/phasehunter-coda-benchmark.md#L62-L73) recounted the seed 137 export from those nine files. Start recall was 141/168 if any crop hit the distinct start, versus 173/231 per crop occurrence. Multiple crops give extra chances. The denominator and the rule for repeated starts both matter. Neither recall is the F1 above.
 
 **Was the candidate absent or assigned to the wrong call?** In [#2640](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/failed/hidden-opening-pairs.md#L3-L31) both first clicks were hidden. Clicks two through five were already grouped for each train. Shape, timing and level recovered both starts on the correct trains within 2 ms in 65/99 May and 77/124 Remote pairs. Level alone gave 61/99 and 67/124. Both gains missed the required ten percentage points. [Most of the May pairs came from 20 May, and 87 Remote pairs lack a documented day](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/failed/hidden-opening-pairs.md#L115-L141). The [post hoc error breakdown](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/failed/hidden-opening-pairs.md#L58-L80) is useful for choosing a fix. Of 81 failed pairs, 44 lacked a required peak, 35 recovered when competing peaks were removed with the answer key and two remained swapped. A better ranking alone cannot supply an absent peak. This is retrospective after both fifth clicks.
@@ -29,7 +31,15 @@ The [source-table audit #2762](https://github.com/DenisSergeevitch/whales2human/
 
 ## Checks that answer adjacent questions
 
+A window detector can meet some test recordings while learning its sound
+features. [#3407](pam-days.md) reconstructs such overlap for all 1,151
+test files in one public example. [Keep training and testing apart](../../experiments/pam-days/README.md#using-the-folds)
+before cropping recordings or fitting the feature extractor. A label
+for an entire window cannot locate the first click.
+
 The pending [#2584](https://github.com/eugeneasib/whales2human/blob/8ebd91e12e233ee5f19e1a0a4e7ffdd54f5b4793/theories/current/blind-clip-edges.md#L31-L35) found a slope peak within 5 ms for 44/44 near and 87/90 far energy peaks, yet no groups matched at both ends with a 250 ms gap rule. The near example had too few groups. [#2587](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/coincident-stereo.md#L5) concerns separation of constructed collisions, and [#2589](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/one-pulse-photo.md#L5) tests recovery of a dive label from a pulse interval. Neither establishes that the first marked click belongs to a known caller.
+
+[T-3376](bin-origin.md) adds a check for an absent peak. Moving only the energy bin boundaries by 0.25 ms changed detection of 222/2,399 weak planted pulses and 0/2,399 louder controls. For natural starts, compare the two alignments and their union at equal false detections per hour.
 
 ## Next decisive test
 

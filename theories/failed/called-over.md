@@ -66,6 +66,8 @@ The plan said "no" if both ranges stay below 5 points. They do, also at the birt
 
 **A stop at once.** We cut every click after the entry in 10, 30 and 60% of the real codas called over, one try each. The planned test said "no" every time. The review then looked at that step directly: moments when a coda had reached its third click or a later one, was due to go on, and another whale came in before the next click was due. There are only 22 in the three collections (1 stopped, about 0 expected) and 11 at the birth (none stopped). That cannot rule out one in twenty. A stop after the second click can never be seen, because none of the four lists contains a coda of two clicks.
 
+**26 December, [#3393](https://github.com/DenisSergeevitch/whales2human/pull/3393).** The [immediate-stop audit](pending-stop.md) reproduced the one stop in the tag data. Two of its three comparison calls came later. Even before screening, only two earlier calls matched the opening. The main 485 calls above are unchanged.
+
 ## Trying to break it
 
 The first three rows were planned, without a vote. The others were chosen after the score.

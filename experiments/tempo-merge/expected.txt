@@ -1,0 +1,16 @@
+Exhaustive checks passed on 2026 binary sequences
+Rows from R 3933 {'not one to one': 124, 'valid linked rows': 2789, 'click count': 20, 'intervals': 5, 'pair flags': 7, 'unselected tag': 988}
+Cells 144 {'eligible': 24, 'under ten': 111, 'one role': 8, 'ties': 1}
+Selected 13 cells, 1582 events
+Key preserves queues, role endpoints, switch count, all 8 7 1 1
+Units 12
+Score, mean, omit-one min and max, positive units
+timed       0.65328705  0.62892217  0.68200850 12
+key         0.75779056  0.74046558  0.78572795 12
+low        -0.16948562 -0.26864802 -0.13021466 3
+high        0.79854956  0.78739036  0.81166308 12
+bin_low     0.65058414  0.62597354  0.67942039 12
+bin_high    0.65715720  0.63314415  0.68623048 12
+merge cells spanning zero 9
+ten seconds cells spanning zero 0
+Both signs attainable including all omissions

@@ -1,0 +1,20 @@
+eligible cues 1
+matched cues 1 departures 0
+control uses 2 departures 0
+disputed focal rows 102
+D 0.000000
+  2014-04-29: cues 0/1 controls 0/2 D 0.000000
+largest date 2014-04-29 D without it 0.000000
+dates with lower cue rate 0
+p 1.0000
+verdict inconclusive
+movement cue_still: 0/1
+movement cue_moving: 0/0
+movement control_still: 0/2
+movement control_moving: 0/0
+exclusions 2014-04-29: {'focal_rows': 113, 'disputed': 74, 'spacing': 0, 'ineligible': 38, 'unmatched': 0} eligible 1 matched 1
+exclusions 2015-03-19: {'focal_rows': 92, 'disputed': 0, 'spacing': 0, 'ineligible': 92, 'unmatched': 0} eligible 0 matched 0
+exclusions 2015-03-31: {'focal_rows': 182, 'disputed': 16, 'spacing': 0, 'ineligible': 166, 'unmatched': 0} eligible 0 matched 0
+exclusions 2015-04-01: {'focal_rows': 110, 'disputed': 12, 'spacing': 0, 'ineligible': 98, 'unmatched': 0} eligible 0 matched 0
+matched cue list
+  2014-04-29 sw14_119b t=1021.051 row=3507 depth=6.47 y=0

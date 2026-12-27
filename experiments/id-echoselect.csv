@@ -1,0 +1,17 @@
+stage,comparison,band,files,deployments,calls,calls_kept,calls_lost,calls_added,pairs,pairs_kept,pairs_lost,pairs_added,prefix,prefix_kept,prefix_lost,prefix_added,fourth,fourth_kept,fourth_lost,fourth_added
+raw,raw,near,122,4,1369,1369,0,0,41,41,0,0,18,18,0,0,17,17,0,0
+raw,raw,control,122,4,1369,1369,0,0,124,124,0,0,1,1,0,0,1,1,0,0
+previous,raw,near,122,4,1260,1260,109,0,38,38,3,0,16,16,2,0,15,15,2,0
+previous,raw,control,122,4,1260,1260,109,0,124,124,0,0,1,1,0,0,1,1,0,0
+voters,raw,near,108,3,1346,1346,23,0,41,41,0,0,18,18,0,0,17,17,0,0
+voters,raw,control,108,3,1346,1346,23,0,124,124,0,0,1,1,0,0,1,1,0,0
+voiced,voters,near,107,3,1317,1317,29,0,40,40,1,0,18,18,0,0,17,17,0,0
+voiced,voters,control,107,3,1317,1317,29,0,117,117,7,0,1,1,0,0,1,1,0,0
+deecho,voiced,near,107,3,1295,1295,22,0,17,17,23,0,0,0,18,0,0,0,17,0
+deecho,voiced,control,107,3,1295,1295,22,0,114,114,3,0,1,1,0,0,1,1,0,0
+yes,deecho,near,60,3,536,536,759,0,4,4,13,0,0,0,0,0,0,0,0,0
+yes,deecho,control,60,3,536,536,759,0,108,108,6,0,1,1,0,0,1,1,0,0
+reread,raw,near,108,3,1346,1346,23,0,41,41,0,0,18,18,0,0,17,17,0,0
+reread,raw,control,108,3,1346,1346,23,0,124,124,0,0,1,1,0,0,1,1,0,0
+mended,reread,near,108,3,1348,1336,10,12,42,40,1,2,20,18,0,2,19,17,0,2
+mended,reread,control,108,3,1348,1336,10,12,126,124,0,2,1,1,0,0,1,1,0,0

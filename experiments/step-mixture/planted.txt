@@ -1,0 +1,8 @@
+random S02 to S01 matched step 978 0.000279712 0.016241587
+random S02 to S01 matched matched 966 -0.01544732 0.000276756
+random S02 to S01 independent step 804 -0.001699874 0.005293622
+random S02 to S01 independent independent 794 -0.005344261 0.002298562
+random S01 to S02 matched step 811 -0.002018619 0.006040656
+random S01 to S02 matched matched 803 -0.005573955 0.002429879
+random S01 to S02 independent step 558 -0.000665146 0.000803549
+random S01 to S02 independent independent 551 -0.000841376 0.000748107

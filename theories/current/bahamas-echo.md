@@ -100,6 +100,9 @@ differenced recording at the predicted delays of track 3. The detector
 recovers **429/498** planted delays within 1 ms. Only track 3 passes,
 with 436 total hits against 84.154 shifted, tail .001. This checks
 code on exact copies, not sensitivity to real ocean reflections.
+Later work on the same recording adds up the echoes of whole minutes
+instead of single ones, and finds four whales by their surface echoes at
+five microphones ([T-3251](measured-whales.md)).
 The rule for borrowing another whale's pace still needs independent
 channels, emission times and path assignments on new recordings.
 [Reproduce and list hits](../../experiments/README.md#bahamas-echo-test).

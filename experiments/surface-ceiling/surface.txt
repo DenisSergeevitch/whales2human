@@ -1,0 +1,62 @@
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+first A 2092 series, clicks 34 156
+cfg, no depth cap series/click, H=60 series/click, series H us (-1 none, 300000 censored)
+primary True True True True 149507
+Z mm A 9120 171092
+Z mm B 8189 170336
+four-way conflicts (clicks, series) 0 0
+maximum disjoint 0 []
+maximum disjoint 0 []
+edges, A-line ordinal twice, increments ms, Z mm (A,B twice), DD DE ED EE, DE ED floor us
+single deletions 34 feasible by series / click 34 34
+single deletions 156 feasible by series / click 156 156
+H ms 60.0 first extra mm (300001 = right censored) 0
+H ms 171.779675 first extra mm (300001 = right censored) 16594
+U=0 True True True True 148724
+V=20 True True True True 150863
+w=100 True True True True 148000
+w=11270 True True True True 167939
+error=5000 True True True True 154876
+mu=0 True True True True 148493
+mu=1000 True True True True 300000
+ppm=0 True True True True 149503
+ppm=200 True True True True 149510
+C=1450 True True True True 154597
+C=1550 True True True True 144747
+control=300 True True True True 300000
+combined True True True True 300000
+free True True True True 149507
+combinedFree True True True True 300000
+first A 2173 series, clicks 42 226
+cfg, no depth cap series/click, H=60 series/click, series H us (-1 none, 300000 censored)
+primary True True False False 5719
+Z mm A 3676 23572
+Z mm B 2535 22639
+four-way conflicts (clicks, series) 22 4
+maximum disjoint 9 [((2167, 1), (2166, 1)), ((2169, 1), (2168, 11)), ((2169, 2), (2168, 12)), ((2169, 3), (2168, 13)), ((2181, 1), (2180, 5)), ((2181, 2), (2180, 2)), ((2181, 3), (2180, 3)), ((2181, 4), (2180, 4)), ((2187, 1), (2186, 1))]
+maximum disjoint 4 [(2167, 2166), (2169, 2168), (2181, 2180), (2187, 2186)]
+edges, A-line ordinal twice, increments ms, Z mm (A,B twice), DD DE ED EE, DE ED floor us
+3 2166 1 2167 1 628.300000000 635.500000000 7136 2563 7210 2687 False False False False 7135 12208
+3 2168 13 2169 3 -12.179900000 -9.953900000 7258 2672 7258 2672 False False False False 3555 5719
+15 2180 3 2181 1 -18.116700000 -22.550400000 6218 3965 6218 3965 False False False False 7267 4188
+1 2186 1 2187 1 1168.633400000 1178.018300000 9709 9574 9961 10018 False False False False 19367 19641
+single deletions 42 feasible by series / click 0 0
+single deletions 226 feasible by series / click 0 0
+H ms 60.0 first extra mm (300001 = right censored) 40673
+H ms 171.779675 first extra mm (300001 = right censored) 124451
+U=0 True True False False 5606
+V=20 True True False False 7059
+w=100 True True False False 5459
+w=11270 True True False False 5927
+error=5000 True True False False 11017
+mu=0 True True False False 4204
+mu=1000 True True False False 8281
+ppm=0 True True False False 5718
+ppm=200 True True False False 5721
+C=1450 True True False False 5843
+C=1550 True True False False 5604
+control=300 True True True True 300000
+combined True True False False 18585
+free True True False False 7267
+combinedFree True True True True 300000

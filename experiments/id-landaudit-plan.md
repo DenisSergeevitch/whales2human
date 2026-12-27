@@ -1,0 +1,3 @@
+# Provenance audit of #3512
+
+Before computing any table summaries, trace the published selection, coordinate construction and calibration in [#3512](https://github.com/DenisSergeevitch/whales2human/pull/3512) and its upstream scripts. The published panel dimensions and timing selection are known. Check whether track formation, cross-recorder assignment or window retention uses the proposed predictors. Compare the compressed input hash to revision a7cc155c5ab97f859d3a953fcb4e50cdaed01c11. Count windows, exported links, file pairs, dates and support for multiple links per file pair. Inspect which competing tracks can be recovered independently. Report the scope of any closed-set permutation and prerequisites for an independent test. No fitting or accuracy estimates.

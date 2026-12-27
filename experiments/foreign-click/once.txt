@@ -1,0 +1,31 @@
+own calls 1412, second rows among them 121, rows of any pair 322
+as planned: 78 cases, 11 units | next gap +0.59%, gap before -0.12% | difference +0.71% (-2.90 to +5.33) p 0.6538 | longer in 42
+  2014-04-16 1 +8.4, 2014-04-24 4 -7.8, 2014-04-29 1 -8.4, 2015-03-02 22 -2.8, 2015-03-19 3 -4.3, 2015-03-26 25 +1.8, 2015-03-31 8 +6.0, 2015-04-01 2 -2.5, 2015-04-10 5 -2.6, 2016-04-12 4 -1.3, 2016-05-12 3 +23.1
+as planned, other voice leaves: 95 cases, 9 units | next gap -5.85%, gap before -0.35% | difference -5.50% (-8.00 to -2.53) p 0.0001 | longer in 27
+  2014-04-29 1 -8.4, 2015-03-02 51 -5.1, 2015-03-19 5 -5.8, 2015-03-26 15 -5.9, 2015-03-31 11 -10.8, 2015-04-01 2 -11.8, 2015-04-10 3 -4.5, 2016-04-12 4 -2.9, 2016-05-13 3 +7.4
+  as planned, opening, all days: second less first +19.8%, p 0.0006, 203 and 128 calls on 10 days
+  as planned, opening, without 2 March 2015: second less first +15.5%, p 0.0460, 107 and 98 calls on 9 days
+  as planned, opening, same tag and 2 minutes, against first: -1.8%, p 0.9035, 42 cells
+  as planned, opening, same tag and 2 minutes, against quiet: +2.0%, p 0.3380, 67 cells
+  as planned, opening, same tag and 10 minutes, against first: -0.7%, p 0.9560, 36 cells
+  as planned, opening, same tag and 10 minutes, against quiet: +1.8%, p 0.6225, 51 cells
+one row: 77 cases, 10 units | next gap +1.23%, gap before +0.03% | difference +1.20% (-2.38 to +6.05) p 0.4528 | longer in 42
+  2014-04-16 1 +8.4, 2014-04-24 4 -7.8, 2015-03-02 22 -2.8, 2015-03-19 3 -3.6, 2015-03-26 25 +1.8, 2015-03-31 8 +6.1, 2015-04-01 2 -1.3, 2015-04-10 5 -2.6, 2016-04-12 4 -1.3, 2016-05-12 3 +23.1
+one row, other voice leaves: 93 cases, 8 units | next gap -5.33%, gap before -0.18% | difference -5.15% (-7.44 to -2.15) p 0.0001 | longer in 27
+  2015-03-02 51 -5.1, 2015-03-19 5 -5.8, 2015-03-26 15 -5.9, 2015-03-31 10 -9.4, 2015-04-01 2 -12.0, 2015-04-10 3 -4.5, 2016-04-12 4 -2.9, 2016-05-13 3 +7.4
+  one row, opening, all days: second less first +18.5%, p 0.0024, 198 and 122 calls on 10 days
+  one row, opening, without 2 March 2015: second less first +13.2%, p 0.0764, 102 and 92 calls on 9 days
+  one row, opening, same tag and 2 minutes, against first: -4.4%, p 0.8420, 40 cells
+  one row, opening, same tag and 2 minutes, against quiet: +1.9%, p 0.4080, 64 cells
+  one row, opening, same tag and 10 minutes, against first: -3.4%, p 0.8890, 34 cells
+  one row, opening, same tag and 10 minutes, against quiet: +1.2%, p 0.7780, 48 cells
+no pair: 69 cases, 10 units | next gap +0.89%, gap before -0.38% | difference +1.27% (-2.36 to +6.92) p 0.4644 | longer in 37
+  2014-04-16 1 +8.4, 2014-04-24 4 -7.8, 2015-03-02 22 -2.8, 2015-03-19 3 -3.6, 2015-03-26 25 +1.8, 2015-03-31 1 +12.1, 2015-04-01 1 +2.1, 2015-04-10 5 -2.6, 2016-04-12 4 -1.3, 2016-05-12 3 +23.1
+no pair, other voice leaves: 85 cases, 7 units | next gap -4.53%, gap before -1.08% | difference -3.45% (-5.24 to +0.24) p 0.0024 | longer in 27
+  2015-03-02 51 -5.1, 2015-03-19 5 -5.8, 2015-03-26 15 -5.9, 2015-03-31 4 +0.9, 2015-04-10 3 -4.5, 2016-04-12 4 -2.9, 2016-05-13 3 +7.4
+  no pair, opening, all days: second less first +17.6%, p 0.0034, 179 and 107 calls on 9 days
+  no pair, opening, without 2 March 2015: second less first +10.6%, p 0.1636, 83 and 77 calls on 8 days
+  no pair, opening, same tag and 2 minutes, against first: -3.2%, p 0.8245, 37 cells
+  no pair, opening, same tag and 2 minutes, against quiet: +1.7%, p 0.5050, 59 cells
+  no pair, opening, same tag and 10 minutes, against first: -2.9%, p 0.9185, 31 cells
+  no pair, opening, same tag and 10 minutes, against quiet: +4.2%, p 0.1860, 43 cells
