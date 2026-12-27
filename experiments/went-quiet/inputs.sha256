@@ -1,0 +1,6 @@
+786d80c1d93013c6a33aa0a39ef9b17d10c6c7ef722a80c7a46149fb03ba8ddc  stn5_AMAR374.9.250000.HTI-99-HF_60secondMeans.csv
+9adf2b6e4353c7b1d33b657fcfe325ec861ac5841cb2205e6868d1e115a88c25  stn5_AMAR501.9.250000.M36-V35-100_60secondMeans.csv
+7a4673381afea8eca0ce92f094cb795c7ebe6227ec5f46641cab339bcc9b103d  ESRF_stn5_SpermWhale_Presence.csv
+b30573b4b350890d9f7292377ec2d953904d0f3ccfcade6aa571148368bfa535  names of the 49,651 recordings of station 5 at 8 kHz, sorted, joined by line feeds
+520e103aaaf38b8a31f85421ccfcf81990f1d1956d6a1c771b392269498f9c41  heard.csv without September 2015 and September 2016, as made by finder.py table
+59ece712bd88edb67a5e333f572c84eb97a1cdd9f204f1356b60327279909bc3  heard.csv with both Septembers, 49,650 rows, the version that was scored; here as heard.csv.gz

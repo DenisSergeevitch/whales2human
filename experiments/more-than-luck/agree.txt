@@ -1,0 +1,9 @@
+454 and 454 rows read, 454 by both
+  question   the same in 413 of 454, 91%
+  planned    the same in 426 of 454, 94%
+  p          the same in 435 of 454, 96%
+  limit      the same in 452 of 454, 100%
+  sides      the same in 317 of 454, 70%
+  direction  the same in 382 of 454, 84%
+  recordings the same in 440 of 454, 97%
+  passed     the same in 424 of 454, 93%

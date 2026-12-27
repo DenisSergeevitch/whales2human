@@ -1,0 +1,63 @@
+A. The trap
+S19A: 3933 rows, 14 days, 18 names
+    2015-03-02 1270 rows: 946 and 324
+    2015-03-19 254 rows: 182 and 72
+    2015-03-31 628 rows: 333 and 295
+    2016-05-12 209 rows: 157 and 52
+    rows on these days: 2361
+DominicaCodas.csv: 8719 rows, 97 days, 101 names
+    2015-03-02 1205 rows: 902 and 303
+    2015-03-19 249 rows: 178 and 71
+    2015-03-31 607 rows: 326 and 281
+    2016-05-12 206 rows: 154 and 52
+    rows on these days: 2267
+B. T-1374, tag wearers of S19A
+   text of the date
+    whales mixed                       D +0.0935  exact p 0.0300  dates 16  groups 26  calls 1090
+    one whale at a time                D +0.0992  exact p 0.0209  dates 16  groups 31  calls 1081
+    one whale, uneven                  D +0.0700  exact p 0.1465  dates 15  groups 26  calls 957
+   one name a day
+    whales mixed                       D +0.1302  exact p 0.0002  dates 13  groups 22  calls 1094
+    one whale at a time                D +0.1299  exact p 0.0012  dates 13  groups 29  calls 1080
+    one whale, uneven                  D +0.1004  exact p 0.0244  dates 12  groups 24  calls 956
+C. Coverage
+   programs.csv: 1210 programs; {'label only': 8, 'no table': 127, 'not tested': 373, 'other': 1, 'same': 683, 'spelling': 8, 'stops': 5, 'two names': 5}
+   commands.csv: 1915 commands; {'label only': 8, 'no table': 320, 'not tested': 721, 'other': 1, 'same': 844, 'spelling': 11, 'stops': 5, 'two names': 5}
+   only the 1,549 programs of the first list (the count of the page): 450 of 553 = 81.37%
+   added during the run, with Date in quotes: 112 {'no table': 21, 'not tested': 47, 'same': 44}
+   with all of the added programs (the sentence of the plan): 494 of 644 = 76.71%
+   added, not tested, and holding the SHA-256 of one of the two tables: 24
+   with the added programs that were tested or hold that SHA-256: 494 of 621 = 79.55%
+   not tested because the runner handed over a folder in place of a file: 47 programs, 20 of them hold that SHA-256
+   not started: 222 - of these read the field themselves: 7
+      experiments/coda-delay/score.py
+      experiments/hear_catalogue_posthoc.py
+      experiments/hear_catalogue_posthoc2.py
+      experiments/pressure-tempo/check.py
+      experiments/silent-sleep/score.py
+      experiments/slow-ending-caller/run.py
+      experiments/swim-rhythm/check.py
+D. Raw run records
+   programs that ran on the published tables: 785
+   print something else on `one`: 14
+       experiments/caller_history.py | author: other
+       experiments/count_convergence.py | author: two names
+       experiments/discovery-numbers/recount.py | author: spelling
+       experiments/far_groups.py | author: two names
+       experiments/inner-clock/rivals.py | author: spelling
+       experiments/number-two/rerun.py | author: spelling
+       experiments/sequence_heldout.py | author: spelling
+       experiments/sequence_heldout_check.py | author: spelling
+       experiments/wearer_join_interval_check.py | author: spelling
+       experiments/width-library.py | author: two names
+       experiments/width_library_repair.py | author: two names
+       experiments/width_library_transfer.py | author: two names
+       experiments/within_rhythm.py | author: spelling
+       tools/check_corpus_hygiene.py | author: spelling
+   fail on `one`: 53 {'same': 47, 'stops': 5, 'not tested': 1}
+   author says something moves, not seen here: []
+   T-338 on `plain`: 95 triples, Repeat 2.755, Local 6.863, Copy 4.315
+   T-338 on `one`: 10 triples, Repeat 0.594, Local 4.389, Copy 1.110
+   T-338 on `other`: 117 triples, Repeat 3.166, Local 6.116, Copy 3.581
+   T-338 on `swap`: 73 triples, Repeat 4.188, Local 7.644, Copy 3.793
+   T-338 on `slash`: 117 triples, Repeat 3.166, Local 6.116, Copy 3.581

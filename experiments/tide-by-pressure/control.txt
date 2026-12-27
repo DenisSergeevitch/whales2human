@@ -1,0 +1,10 @@
+no tide                                                              HELD   2.2%  UNDECIDED   5.2%  NOT HELD  92.7%  p<=.05   6.0%  middle swing   6 m, middle upper end  22 m, range holds the truth 93%
+no tide, a 60 m rhythm of 12 h by the sun that slips every 3 days    HELD  20.3%  UNDECIDED  72.5%  NOT HELD   7.2%  p<=.05  69.8%  middle swing  29 m, middle upper end  44 m, range holds the truth 29%
+the same, slips every 1.5 days                                       HELD   8.2%  UNDECIDED  72.0%  NOT HELD  19.8%  p<=.05  21.5%  middle swing  17 m, middle upper end  37 m, range holds the truth 77%
+the same, never slips                                                HELD   0.0%  UNDECIDED   7.5%  NOT HELD  92.5%  p<=.05   5.5%  middle swing   5 m, middle upper end  22 m, range holds the truth 94%
+tide 15 m                                                            HELD  16.8%  UNDECIDED  22.8%  NOT HELD  60.3%  p<=.05  32.2%  middle swing  15 m, middle upper end  28 m, range holds the truth 94%
+tide 20 m                                                            HELD  33.3%  UNDECIDED  33.8%  NOT HELD  32.8%  p<=.05  53.8%  middle swing  20 m, middle upper end  32 m, range holds the truth 95%
+tide 30 m, as at Blake                                               HELD  82.7%  UNDECIDED  15.5%  NOT HELD   1.8%  p<=.05  95.7%  middle swing  30 m, middle upper end  41 m, range holds the truth 96%
+tide 30 m, phase wanders 0.3 rad a day                               HELD  62.2%  UNDECIDED  28.3%  NOT HELD   9.5%  p<=.05  83.0%  middle swing  27 m, middle upper end  39 m, range holds the truth 89%
+tide 30 m, phase wanders 0.6 rad a day                               HELD  37.7%  UNDECIDED  44.5%  NOT HELD  17.8%  p<=.05  66.5%  middle swing  23 m, middle upper end  36 m, range holds the truth 82%
+tide 54 m                                                            HELD 100.0%  UNDECIDED   0.0%  NOT HELD   0.0%  p<=.05 100.0%  middle swing  53 m, middle upper end  65 m, range holds the truth 96%

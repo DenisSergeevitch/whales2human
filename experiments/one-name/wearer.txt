@@ -1,0 +1,6 @@
+Correlation of T-1752 with its p, 2,000 rotations with seed 1 as in one_name.py score
+  cut: nobody, as T-1752      all dates 3164 pairs -0.023 p 0.7521; 2 March 2390 pairs -0.060 p 0.9525; other dates 774 pairs +0.089 p 0.0025
+  cut: only the other whales  all dates 1897 pairs +0.013 p 0.2954; 2 March 1133 pairs -0.045 p 0.8716; other dates 764 pairs +0.099 p 0.0050
+  cut: only the wearer        all dates 2768 pairs -0.016 p 0.6962; 2 March 1995 pairs -0.060 p 0.9455; other dates 773 pairs +0.096 p 0.0025
+  cut: everybody, as T-2595   all dates 1590 pairs +0.049 p 0.0425; 2 March 826 pairs -0.005 p 0.5057; other dates 764 pairs +0.108 p 0.0055
+  only the other whales, 20,000 rotations with seed 5: all dates p 0.2824, 2 March p 0.8682, other dates p 0.0034

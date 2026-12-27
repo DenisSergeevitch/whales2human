@@ -1,0 +1,25 @@
+angle,shared,missed,round,as_it_is,10%_slower,20%_slower,10%_left_out,20%_left_out
+anywhere,as heard,0.0,0,8420,8137,7755,7470,6024
+anywhere,as heard,0.0,1,8334,8155,7756,7363,5910
+anywhere,as heard,0.15,0,7889,7397,6744,6199,4461
+anywhere,as heard,0.15,1,8101,7566,6925,6425,4570
+anywhere,more,0.0,0,8549,8288,7817,7576,6006
+anywhere,more,0.0,1,8402,8209,7743,7501,5880
+anywhere,more,0.15,0,8008,7484,6854,6340,4540
+anywhere,more,0.15,1,8043,7519,6893,6386,4601
+half near,as heard,0.0,0,8511,8288,7890,7573,6143
+half near,as heard,0.0,1,8607,8404,7950,7631,6123
+half near,as heard,0.15,0,8189,7615,7021,6540,4720
+half near,as heard,0.15,1,8026,7496,6914,6429,4623
+half near,more,0.0,0,8625,8349,7991,7698,6193
+half near,more,0.0,1,8450,8194,7878,7466,5993
+half near,more,0.15,0,8094,7471,6890,6392,4674
+half near,more,0.15,1,8184,7654,7075,6624,4777
+most close,as heard,0.0,0,9258,9093,8667,8386,6924
+most close,as heard,0.0,1,9272,9038,8665,8364,6903
+most close,as heard,0.15,0,8641,8150,7602,7185,5506
+most close,as heard,0.15,1,8583,8105,7550,7087,5382
+most close,more,0.0,0,9235,9051,8628,8289,6884
+most close,more,0.0,1,9341,9130,8710,8400,7021
+most close,more,0.15,0,8548,8084,7560,7062,5448
+most close,more,0.15,1,8596,8111,7518,7100,5472

@@ -32,6 +32,7 @@
 
 - **Shared underlying Dominica deployments:** `S01` and `S19A` overlap heavily on 2014–2016 Dominica recordings, so `S19A` is a cross-check of table/bout/duplicate handling, not an independent ocean.
 - **Retrospective caller labels:** As in [T-1560](agreement-scale.md), one whale split across two `Whale` labels would create `< 5 s` tempo closeness without interaction between two animals.
+- **Several conversations in one S01 file:** in the largest such file the caller numbers start again in each conversation. [T-2595](one-name.md) read the S01 contrast by conversation: +.044 (+.012 to +.087) against +.052 by file. It stands.
 - **Next decisive test:** Repeat the `< 5 s` vs `> 15 s` tempo test (plus a directional test controlling for each caller's own previous tempo, as in [T-34](../failed/rubato-following.md)) on **independently localized callers** (e.g. stereo or multi-tag deployments where caller identity is separated acoustically) on untouched encounters.
 
 ## Which marks were in before the next start?

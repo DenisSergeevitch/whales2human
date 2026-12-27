@@ -49,3 +49,5 @@ Three steps it still met open: the overlap of the sound frames (we took none), w
 ## What would move it forward
 
 A person who knows the sound should first check a sample of slow trains by night and day. A new test of the hours with any train needs recordings not used here, and a second receiver to tell silence from poor hearing.
+
+**Note, 24 December 2026.** At four other Pacific places slow rows (0.8 s or more) were *more* common in the evening than by day, 30% against 20% of the units, 9 points apart inside deployments (1 to 15), in [T-2636](pacific-pace-hour.md). That was found after its score, with another program and other hours (18 to 24 h), so it is a lead and changes nothing here.

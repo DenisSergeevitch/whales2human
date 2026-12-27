@@ -1,0 +1,5 @@
+Chosen after the score. Made-up seasons at the places of 2019-2020, of 200
+  shared velocity 0.00, own movement 0.6: {'common': 9, 'same': 5, 'opposite': 15, 'gate': 0}
+  shared velocity 0.09, own movement 0.6: {'common': 52, 'same': 55, 'opposite': 34, 'gate': 5}
+  shared velocity 0.18, own movement 0.6: {'common': 108, 'same': 116, 'opposite': 57, 'gate': 15}
+  shared velocity 0.36, own movement 0.6: {'common': 150, 'same': 171, 'opposite': 84, 'gate': 48}

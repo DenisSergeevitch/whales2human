@@ -1,0 +1,12 @@
+VERDICT HELD
+all 8 whales: swing 25 m (95% 13 to 37), p 0.0050; without the whale that carries most p 0.0140; other periods as strong 0.0% of 48; stronger than at 12.0 h by +8.2
+Gulf of California, 5 whales: swing 28 m (17 to 41), p 0.0001
+Bahamas, 3 whales: swing 0 m (0 to 40), p 0.7960
+  4405883: raw swing 70 m, deepest 1.5 h; freed of noise 66 m (33 to 103), p 0.000, 418 dives
+  4405910: raw swing 7 m, deepest 6.4 h; freed of noise 0 m (0 to 20), p 0.751, 213 dives
+  4405963: raw swing 59 m, deepest 11.6 h; freed of noise 51 m (14 to 93), p 0.010, 214 dives
+  4700837: raw swing 36 m, deepest 10.5 h; freed of noise 18 m (0 to 73), p 0.260, 234 dives
+  4810843: raw swing 27 m, deepest 10.8 h; freed of noise 23 m (3 to 44), p 0.021, 596 dives
+  111666: raw swing 54 m, deepest 9.2 h; freed of noise 0 m (0 to 208), p 0.907, 55 dives
+  111674: raw swing 27 m, deepest 6.9 h; freed of noise 9 m (0 to 60), p 0.326, 110 dives
+  133068: raw swing 27 m, deepest 8.9 h; freed of noise 0 m (0 to 81), p 0.718, 109 dives

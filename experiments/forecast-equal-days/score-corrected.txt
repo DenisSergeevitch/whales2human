@@ -1,0 +1,21 @@
+1306 forecasts, 55 station-days, 37 with 5 or more. Most: ble20180910 (215), ble20200626 (105)
+Beside own movement: m/s in the next two minutes for each m/s of the neighbours
+  EVERY DAY ALIKE                             +0.599 (+0.367 to +0.827)
+    without the two days with most forecasts  +0.617 (+0.365 to +0.863)
+    2017-2018, 8 days                         +0.754 (+0.274 to +1.275)
+    2018-2019, 14 days                        +0.622 (+0.199 to +0.947)
+    2019-2020, 15 days                        +0.433 (+0.142 to +0.770)
+    all days                                  +0.587 (+0.188 to +0.895)
+  every forecast alike                        +0.537 (+0.385 to +0.693)
+  error taken away on days left out of the fit+6.1% (+1.7 to +10.5)
+  days with a positive product 30 of 37, with less error 24
+Beside own and older course: m/s in the next two minutes for each m/s of the neighbours
+  EVERY DAY ALIKE                             +0.356 (+0.100 to +0.620)
+    without the two days with most forecasts  +0.374 (+0.106 to +0.653)
+    2017-2018, 8 days                         +0.382 (-0.042 to +0.929)
+    2018-2019, 14 days                        +0.576 (+0.088 to +0.993)
+    2019-2020, 15 days                        +0.092 (-0.215 to +0.406)
+    all days                                  +0.442 (+0.114 to +0.743)
+  every forecast alike                        +0.253 (+0.132 to +0.400)
+  error taken away on days left out of the fit+1.8% (-0.4 to +4.0)
+  days with a positive product 24 of 37, with less error 22

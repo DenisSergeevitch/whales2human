@@ -1,0 +1,100 @@
+block 1328 1469 size 6 edits 3 maps 2 windows 1 bounds 0 0 0 1 0 0 points 3
+block 1336 1477 size 1 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 1350 1478 size 4 edits 1 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 1356 1482 size 4 edits 1 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 1394 1488 size 2 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 1396 1489 size 2 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2029 2314 size 29 edits 15 maps 2 windows 2 bounds 0 2 0 1 0 2 points 2
+block 2058 2343 size 9 edits 0 maps 1 windows 1 bounds 0 0 1 1 0 0 points 1
+block 2067 2352 size 4 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2071 2356 size 13 edits 1 maps 1 windows 2 bounds 0 0 2 2 0 0 points 1
+block 2084 2369 size 34 edits 12 maps 1 windows 4 bounds 0 2 0 4 0 3 points 17
+target (2084, 2369) gain -3/4 (-0.750000) 1/4 (+0.250000) raw (1, -2, 0, 3) (1, 0, 0, 1)
+joint (-1, -2) (-1, -1) (-1, 0) (-1, 1) (-1, 2) (0, -3) (0, -2) (0, -1) (0, 0) (0, 1) (0, 2) (1, -3) (1, -2) (1, -1) (1, 0) (1, 1) (1, 2)
+case [(2087, 2372), (2088, 2373), (2089, 2374)] sign -1 possible AAA AAB ABA ABB ABC
+block 2118 2403 size 6 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2124 2409 size 12 edits 6 maps 3 windows 1 bounds 0 1 0 1 0 1 points 3
+block 2136 2421 size 6 edits 0 maps 1 windows 1 bounds 0 0 1 1 0 0 points 1
+block 2142 2430 size 8 edits 1 maps 1 windows 5 bounds 0 0 2 2 0 0 points 1
+block 2150 2438 size 6 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2156 2444 size 7 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2163 2451 size 42 edits 16 maps 1 windows 21 bounds 0 2 13 20 0 3 points 36
+target (2163, 2451) gain -10/21 (-0.476190) -2/7 (-0.285714) raw (7, -10, 0, 18) (7, -6, 0, 16)
+joint (2, -9) (2, -8) (2, -6) (3, -10) (3, -9) (3, -8) (3, -7) (3, -6) (4, -10) (4, -9) (4, -8) (4, -7) (4, -6) (5, -10) (5, -9) (5, -8) (5, -7) (5, -6) (6, -10) (6, -9) (6, -8) (6, -7) (6, -6) (7, -10) (7, -9) (7, -8) (7, -7) (7, -6) (8, -10) (8, -9) (8, -8) (8, -7) (8, -6) (9, -10) (9, -9) (9, -7)
+case [(2167, 2454), (2168, 2455), (2169, 2456)] sign 1 possible ABA ABC
+block 2208 2495 size 9 edits 0 maps 1 windows 2 bounds 0 0 1 1 0 0 points 1
+block 2217 2504 size 7 edits 0 maps 1 windows 1 bounds 0 0 1 1 0 0 points 1
+block 2224 2511 size 6 edits 0 maps 1 windows 1 bounds 0 0 1 1 0 0 points 1
+block 2230 2517 size 7 edits 0 maps 1 windows 1 bounds 0 0 0 0 0 0 points 1
+block 2237 2524 size 21 edits 4 maps 1 windows 4 bounds 0 0 0 0 0 0 points 1
+block 2258 2545 size 2 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2260 2555 size 4 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2264 2559 size 22 edits 0 maps 1 windows 9 bounds 0 0 2 2 0 0 points 1
+block 2609 2700 size 13 edits 0 maps 1 windows 7 bounds 0 0 1 1 0 0 points 1
+block 2622 2713 size 6 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2628 2719 size 8 edits 0 maps 1 windows 4 bounds 0 0 1 1 0 0 points 1
+block 2636 2727 size 2 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2659 2729 size 6 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 2665 2735 size 12 edits 0 maps 1 windows 7 bounds 0 0 6 6 0 0 points 1
+block 2677 2747 size 23 edits 0 maps 1 windows 12 bounds 0 0 9 9 0 0 points 1
+block 3495 3590 size 7 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 3502 3597 size 5 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 3507 3602 size 21 edits 0 maps 1 windows 12 bounds 0 0 3 3 0 0 points 1
+block 3528 3623 size 6 edits 0 maps 1 windows 1 bounds 0 0 0 0 0 0 points 1
+block 3534 3629 size 2 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 3537 3631 size 24 edits 3 maps 1 windows 9 bounds 0 1 2 5 0 1 points 8
+block 3561 3655 size 12 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 3573 3667 size 17 edits 0 maps 1 windows 7 bounds 0 0 0 0 0 0 points 1
+block 3688 3750 size 3 edits 0 maps 1 windows 0 bounds 0 0 0 0 0 0 points 1
+block 3691 3886 size 7 edits 0 maps 1 windows 1 bounds 0 0 0 0 0 0 points 1
+sw078 windows 1 edits 5 bounds 0 0 0 1 0 0 gain -1 (-1.000000) 0 (+0.000000) raw (0, 0) (0, 0)
+sw078 attainable 3 (-1, 0) (0, 0) (1, 0)
+drop sw078 -2499/12760 (-0.195846) -1589/12760 (-0.124530)
+sw090 windows 55 edits 55 bounds 0 7 24 37 0 9 gain -19/55 (-0.345455) -9/55 (-0.163636) raw (11, -18) (11, -12)
+sw090 attainable 128 (3, -17) (3, -16) (3, -15) (3, -14) (3, -13) (3, -12) (3, -11) (3, -10) (3, -9) (4, -18) (4, -17) (4, -16) (4, -15) (4, -14) (4, -13) (4, -12) (4, -11) (4, -10) (4, -9) (5, -19) (5, -18) (5, -17) (5, -16) (5, -15) (5, -14) (5, -13) (5, -12) (5, -11) (5, -10) (5, -9) (6, -19) (6, -18) (6, -17) (6, -16) (6, -15) (6, -14) (6, -13) (6, -12) (6, -11) (6, -10) (6, -9) (7, -19) (7, -18) (7, -17) (7, -16) (7, -15) (7, -14) (7, -13) (7, -12) (7, -11) (7, -10) (7, -9) (8, -19) (8, -18) (8, -17) (8, -16) (8, -15) (8, -14) (8, -13) (8, -12) (8, -11) (8, -10) (8, -9) (9, -19) (9, -18) (9, -17) (9, -16) (9, -15) (9, -14) (9, -13) (9, -12) (9, -11) (9, -10) (9, -9) (10, -19) (10, -18) (10, -17) (10, -16) (10, -15) (10, -14) (10, -13) (10, -12) (10, -11) (10, -10) (10, -9) (11, -19) (11, -18) (11, -17) (11, -16) (11, -15) (11, -14) (11, -13) (11, -12) (11, -11) (11, -10) (11, -9) (12, -19) (12, -18) (12, -17) (12, -16) (12, -15) (12, -14) (12, -13) (12, -12) (12, -11) (12, -10) (12, -9) (13, -19) (13, -18) (13, -17) (13, -16) (13, -15) (13, -14) (13, -13) (13, -12) (13, -11) (13, -10) (13, -9) (14, -19) (14, -18) (14, -17) (14, -16) (14, -15) (14, -14) (14, -13) (14, -12) (14, -11) (14, -10)
+drop sw090 -121/580 (-0.208621) -97/1160 (-0.083621)
+sw091 windows 30 edits 0 bounds 0 0 17 17 0 0 gain -3/10 (-0.300000) -3/10 (-0.300000) raw (6, -9) (6, -9)
+sw091 attainable 1 (6, -9)
+drop sw091 -1563/6380 (-0.244984) -79/1595 (-0.049530)
+sw119 windows 29 edits 3 bounds 0 1 5 8 0 1 gain -4/29 (-0.137931) -1/29 (-0.034483) raw (0, -4) (2, -1)
+sw119 attainable 8 (-1, -3) (-1, -2) (0, -4) (0, -3) (1, -3) (1, -2) (2, -2) (2, -1)
+drop sw119 -41/220 (-0.186364) -51/440 (-0.115909)
+sw133 windows 1 edits 0 bounds 0 0 0 0 0 0 gain 0 (+0.000000) 0 (+0.000000) raw (0, 0) (0, 0)
+sw133 attainable 1 (0, 0)
+drop sw133 -2499/12760 (-0.195846) -1589/12760 (-0.124530)
+all bounds 0 8 46 63 0 10
+left equal -2441/15950 (-0.153041) -2441/15950 (-0.153041) pooled -31/116 (-0.267241) -31/116 (-0.267241)
+right equal -1763/15950 (-0.110533) -1763/15950 (-0.110533) pooled -11/58 (-0.189655) -11/58 (-0.189655)
+primary dates 5 windows 116 edits 63 equal -2499/15950 (-0.156677) -1589/15950 (-0.099624) pooled -8/29 (-0.275862) -19/116 (-0.163793)
+delay200 dates 5 windows 102 edits 63 equal -251/1560 (-0.160897) -49/520 (-0.094231) pooled -9/34 (-0.264706) -5/34 (-0.147059)
+delay500 dates 5 windows 85 edits 63 equal -15829/97125 (-0.162976) -6977/97125 (-0.071835) pooled -4/17 (-0.235294) -9/85 (-0.105882)
+left dates 5 windows 119 edits 63 equal -2054/13485 (-0.152317) -1649/17081 (-0.096540) pooled -32/119 (-0.268908) -19/119 (-0.159664)
+right dates 5 windows 119 edits 63 equal -41578/256215 (-0.162278) -27287/256215 (-0.106500) pooled -2/7 (-0.285714) -3/17 (-0.176471)
+distinct_wearer_labels dates 5 windows 116 edits 114 equal -1493/7975 (-0.187210) -1259/15950 (-0.078934) pooled -9/29 (-0.310345) -4/29 (-0.137931)
+pair1 dates 5 windows 116 edits 58 equal -2499/15950 (-0.156677) -1589/15950 (-0.099624) pooled -8/29 (-0.275862) -19/116 (-0.163793)
+pair2 dates 4 windows 115 edits 58 equal -2499/12760 (-0.195846) -1589/12760 (-0.124530) pooled -32/115 (-0.278261) -19/115 (-0.165217)
+disjoint dates 5 windows 61 edits 63 equal -2811/14560 (-0.193063) -171/2912 (-0.058723) pooled -16/61 (-0.262295) -7/61 (-0.114754)
+reverse dates 5 windows 116 edits 63 equal -486/1595 (-0.304702) 41/275 (+0.149091) pooled -23/116 (-0.198276) -7/116 (-0.060345)
+without2092 dates 5 windows 112 edits 51 equal -5591/36975 (-0.151210) -8137/73950 (-0.110034) pooled -29/112 (-0.258929) -3/16 (-0.187500)
+without2173 dates 5 windows 95 edits 47 equal -3969/24650 (-0.161014) -1042/12325 (-0.084544) pooled -22/95 (-0.231579) -13/95 (-0.136842)
+rotation1 dates 5 windows 116 edits 63 equal -6967/47850 (-0.145601) -2048/23925 (-0.085601) pooled -15/58 (-0.258621) -17/116 (-0.146552)
+rotation2 dates 5 windows 116 edits 63 equal -349/2175 (-0.160460) -2213/23925 (-0.092497) pooled -17/58 (-0.293103) -9/58 (-0.155172)
+rotation3 dates 5 windows 116 edits 63 equal -3926/23925 (-0.164096) -82/825 (-0.099394) pooled -35/116 (-0.301724) -19/116 (-0.163793)
+rotation4 dates 5 windows 116 edits 63 equal -3676/23925 (-0.153647) -2041/23925 (-0.085308) pooled -8/29 (-0.275862) -15/116 (-0.129310)
+rotation5 dates 5 windows 116 edits 63 equal -73/550 (-0.132727) -1143/15950 (-0.071661) pooled -1/4 (-0.250000) -7/58 (-0.120690)
+rotation6 dates 5 windows 116 edits 63 equal -2169/15950 (-0.135987) -1079/15950 (-0.067649) pooled -1/4 (-0.250000) -3/29 (-0.103448)
+rotation7 dates 5 windows 116 edits 63 equal -523/3190 (-0.163950) -61/638 (-0.095611) pooled -17/58 (-0.293103) -17/116 (-0.146552)
+rotation8 dates 5 windows 116 edits 63 equal -1438/7975 (-0.180313) -977/7975 (-0.122508) pooled -9/29 (-0.310345) -21/116 (-0.181034)
+rotation9 dates 5 windows 116 edits 63 equal -479/3190 (-0.150157) -1369/15950 (-0.085831) pooled -8/29 (-0.275862) -17/116 (-0.146552)
+rotation10 dates 5 windows 116 edits 63 equal -254/1595 (-0.159248) -757/7975 (-0.094922) pooled -8/29 (-0.275862) -17/116 (-0.146552)
+rotation11 dates 5 windows 116 edits 63 equal -8059/47850 (-0.168422) -4981/47850 (-0.104096) pooled -9/29 (-0.310345) -21/116 (-0.181034)
+rotation12 dates 5 windows 116 edits 63 equal -3917/23925 (-0.163720) -2543/23925 (-0.106290) pooled -17/58 (-0.293103) -5/29 (-0.172414)
+rotation13 dates 5 windows 116 edits 63 equal -203/1650 (-0.123030) -3313/47850 (-0.069237) pooled -7/29 (-0.241379) -15/116 (-0.129310)
+rotation14 dates 5 windows 116 edits 63 equal -140/957 (-0.146290) -2126/23925 (-0.088861) pooled -31/116 (-0.267241) -17/116 (-0.146552)
+rotation15 dates 5 windows 116 edits 63 equal -766/4785 (-0.160084) -2369/23925 (-0.099018) pooled -33/116 (-0.284483) -9/58 (-0.155172)
+rotation16 dates 5 windows 116 edits 63 equal -523/3190 (-0.163950) -1699/15950 (-0.106520) pooled -17/58 (-0.293103) -5/29 (-0.172414)
+rotation17 dates 5 windows 116 edits 63 equal -6967/47850 (-0.145601) -2213/23925 (-0.092497) pooled -15/58 (-0.258621) -9/58 (-0.155172)
+rotation18 dates 5 windows 116 edits 63 equal -2227/15950 (-0.139624) -1259/15950 (-0.078934) pooled -15/58 (-0.258621) -4/29 (-0.137931)
+rotation19 dates 5 windows 116 edits 63 equal -832/4785 (-0.173877) -2708/23925 (-0.113187) pooled -35/116 (-0.301724) -21/116 (-0.181034)
+rotation20 dates 5 windows 116 edits 63 equal -109/638 (-0.170846) -1699/15950 (-0.106520) pooled -35/116 (-0.301724) -5/29 (-0.172414)
+primary strictly above 11 of 20

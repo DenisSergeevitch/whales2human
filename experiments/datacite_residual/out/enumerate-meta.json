@@ -1,0 +1,189 @@
+{
+ "query": "(odontocete* OR \"toothed whale*\" OR \"sperm whale*\" OR Physeter OR narwhal* OR Monodon OR beluga* OR Delphinapterus OR \"pilot whale*\" OR Globicephala OR \"killer whale*\" OR orca OR orcas OR Orcinus OR \"false killer whale*\" OR Pseudorca OR \"beaked whale*\" OR Ziphius OR Mesoplodon OR Hyperoodon OR Berardius OR dolphin* OR Tursiops OR Stenella OR Delphinus OR Grampus OR Lagenorhynchus OR Sotalia OR Sousa OR Cephalorhynchus OR porpoise* OR Phocoena OR Neophocaena OR Kogia) AND (tag OR tags OR tagged OR DTAG* OR Acousonde* OR biologg* OR \"bio-logg*\" OR CATS OR \"suction cup\" OR acceleromet* OR \"dive profile*\" OR hydrophone* OR array OR arrays OR localization OR localisation OR \"animal-borne\")",
+ "run_utc": "2026-12-26T08:41:45+00:00",
+ "api_total_full_query": 657,
+ "pages": 39,
+ "unique_records_union": 657,
+ "passes": [
+  {
+   "pass": "A cursor, full query",
+   "api_total": 657,
+   "unique": 657
+  },
+  {
+   "pass": "B numbered 200, full query",
+   "api_total": 657,
+   "unique": 629
+  },
+  {
+   "pass": "C taxon odontocete*",
+   "api_total": 26,
+   "unique": 26
+  },
+  {
+   "pass": "C taxon \"toothed whale*\"",
+   "api_total": 8,
+   "unique": 8
+  },
+  {
+   "pass": "C taxon \"sperm whale*\"",
+   "api_total": 59,
+   "unique": 59
+  },
+  {
+   "pass": "C taxon Physeter",
+   "api_total": 35,
+   "unique": 35
+  },
+  {
+   "pass": "C taxon narwhal*",
+   "api_total": 31,
+   "unique": 31
+  },
+  {
+   "pass": "C taxon Monodon",
+   "api_total": 33,
+   "unique": 33
+  },
+  {
+   "pass": "C taxon beluga*",
+   "api_total": 26,
+   "unique": 26
+  },
+  {
+   "pass": "C taxon Delphinapterus",
+   "api_total": 6,
+   "unique": 6
+  },
+  {
+   "pass": "C taxon \"pilot whale*\"",
+   "api_total": 10,
+   "unique": 10
+  },
+  {
+   "pass": "C taxon Globicephala",
+   "api_total": 10,
+   "unique": 10
+  },
+  {
+   "pass": "C taxon \"killer whale*\"",
+   "api_total": 68,
+   "unique": 68
+  },
+  {
+   "pass": "C taxon orca",
+   "api_total": 140,
+   "unique": 140
+  },
+  {
+   "pass": "C taxon orcas",
+   "api_total": 18,
+   "unique": 18
+  },
+  {
+   "pass": "C taxon Orcinus",
+   "api_total": 42,
+   "unique": 42
+  },
+  {
+   "pass": "C taxon \"false killer whale*\"",
+   "api_total": 36,
+   "unique": 36
+  },
+  {
+   "pass": "C taxon Pseudorca",
+   "api_total": 32,
+   "unique": 32
+  },
+  {
+   "pass": "C taxon \"beaked whale*\"",
+   "api_total": 28,
+   "unique": 28
+  },
+  {
+   "pass": "C taxon Ziphius",
+   "api_total": 14,
+   "unique": 14
+  },
+  {
+   "pass": "C taxon Mesoplodon",
+   "api_total": 15,
+   "unique": 15
+  },
+  {
+   "pass": "C taxon Hyperoodon",
+   "api_total": 4,
+   "unique": 4
+  },
+  {
+   "pass": "C taxon Berardius",
+   "api_total": 0,
+   "unique": 0
+  },
+  {
+   "pass": "C taxon dolphin*",
+   "api_total": 143,
+   "unique": 143
+  },
+  {
+   "pass": "C taxon Tursiops",
+   "api_total": 49,
+   "unique": 49
+  },
+  {
+   "pass": "C taxon Stenella",
+   "api_total": 5,
+   "unique": 5
+  },
+  {
+   "pass": "C taxon Delphinus",
+   "api_total": 16,
+   "unique": 16
+  },
+  {
+   "pass": "C taxon Grampus",
+   "api_total": 14,
+   "unique": 14
+  },
+  {
+   "pass": "C taxon Lagenorhynchus",
+   "api_total": 8,
+   "unique": 8
+  },
+  {
+   "pass": "C taxon Sotalia",
+   "api_total": 0,
+   "unique": 0
+  },
+  {
+   "pass": "C taxon Sousa",
+   "api_total": 130,
+   "unique": 130
+  },
+  {
+   "pass": "C taxon Cephalorhynchus",
+   "api_total": 5,
+   "unique": 5
+  },
+  {
+   "pass": "C taxon porpoise*",
+   "api_total": 59,
+   "unique": 59
+  },
+  {
+   "pass": "C taxon Phocoena",
+   "api_total": 26,
+   "unique": 26
+  },
+  {
+   "pass": "C taxon Neophocaena",
+   "api_total": 4,
+   "unique": 4
+  },
+  {
+   "pass": "C taxon Kogia",
+   "api_total": 3,
+   "unique": 3
+  }
+ ]
+}

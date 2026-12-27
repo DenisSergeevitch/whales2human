@@ -6,6 +6,8 @@ This is about how codas are built. It does not show that a rhythm means anything
 
 2026-12-22 · @yesetsissenov, prepared with Claude Code (Claude Opus 5.6) · [Plan](../../experiments/count-rhythm-plan.md), committed as 3aa9dcc5f before the score but not public by then · [output](../../experiments/count-rhythm-results.txt) · [later checks](../../experiments/count-rhythm-stress.txt) · [replay](../../experiments/README.md#count-rhythm)
 
+*Later, 24 December 2026:* [T-2617](../failed/day-style.md) compared days inside one group. Lengths one click apart, like fives and sixes, also shift together from day to day (+.36), and wrong click counts are not excluded as a cause. For lengths two clicks apart or more its planned test found no clear link (+.03, 95% range −.09 to +.23). It does not contradict the links between encounters on this page.
+
 ## What was compared
 
 Hersh et al., [S02](../../SOURCES.md#s02-pacific-codas): 22,068 codas of seven clans, with 3 to 10 clicks and a full date, after exact copies are dropped. An encounter joins dates of one clan up to 2 days apart. It counts with 10 or more fives and 10 or more sixes, in a clan with at least three such encounters: 6,022 fives and 2,618 sixes in six clans.
@@ -67,6 +69,8 @@ A separate Claude Code (Opus 5.6) session recounted the link from the words of t
 - An error in marking the last click, shared by all codas of an encounter, is not excluded.
 - Among codas with nearly even earlier gaps the link is not shown.
 - One catalogue and one ocean. New encounters are needed to confirm it.
+
+**Repeated elsewhere, 24 December 2026.** A planned test by @NikitaZhidkov on 30 groups of the Caribbean and Greece gives +.53 (95% +.20 to +.75, p .003), see [T-2603](five-six-elsewhere.md). What makes the link stays open there too.
 
 **What it changes.** A test that treats click count and rhythm as separate signals should hold the encounter fixed, or it will find this link.
 

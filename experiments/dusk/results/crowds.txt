@@ -1,0 +1,32 @@
+SUNRISE, more than 300 clicks: false hours, both sides mean +0.4%, error 3.1%; one side error 6.2%
+  VOTE all eleven        both sides -10% (-16 to -4) | early side +3% (-6 to +14) p 0.7641 | late side -21% (-27 to -14) p 0.0005
+  HZ, 890 m              both sides -6% (-27 to +17) | early side +14% (-14 to +53) p 0.8216 | late side -20% (-40 to +3) p 0.0465
+  OC, 880 m              both sides -4% (-21 to +13) | early side +5% (-20 to +32) p 0.6547 | late side -12% (-28 to +7) p 0.0985
+  NC, 900 m              both sides -18% (-33 to -4) | early side +0% (-21 to +24) p 0.4993 | late side -31% (-44 to -16) p 0.0005
+  BC, 1000 m             both sides -15% (-30 to +2) | early side -6% (-29 to +24) p 0.3293 | late side -21% (-35 to -5) p 0.0110
+  WC, 1040 m             both sides -5% (-25 to +17) | early side +7% (-16 to +37) p 0.7031 | late side -14% (-37 to +15) p 0.1344
+  NFC, 1110 m            both sides -15% (-32 to +2) | early side -13% (-32 to +6) p 0.0925 | late side -17% (-36 to +8) p 0.0875
+  HAT, 1210 m            both sides +2% (-18 to +24) | early side +57% (+15 to +129) p 0.9975 | late side -25% (-42 to -5) p 0.0055
+  by half hours, % of bins: -4.0:1.72 -3.5:1.78 -3.0:1.82 -2.5:1.85 -2.0:1.80 -1.5:1.66 -1.0:1.58 -0.5:1.68 +0.0:2.00 +0.5:2.14 +1.0:2.27 +1.5:2.33 +2.0:2.37 +2.5:2.37 +3.0:2.51 +3.5:2.56 +4.0:2.58
+SUNRISE, more than 600 clicks: false hours, both sides mean +0.4%, error 5.7%; one side error 8.1%
+  all eleven             both sides -13% (-23 to -3) | early side -1% (-14 to +14) p 0.4478 | late side -23% (-33 to -11) p 0.0005
+SUNRISE, more than 1200 clicks: false hours, both sides mean +0.2%, error 7.5%; one side error 11.5%
+  all eleven             both sides -11% (-28 to +6) | early side -2% (-23 to +25) p 0.4498 | late side -19% (-39 to +4) p 0.0500
+SUNRISE, more than 19 clicks: false hours, both sides mean +0.3%, error 2.1%; one side error 4.5%
+  all eleven             both sides -5% (-7 to -2) | early side +11% (+6 to +15) p 1.0000 | late side -16% (-19 to -13) p 0.0005
+SUNSET, early side is after dusk, more than 300 clicks: false hours, both sides mean -0.1%, error 4.9%; one side error 7.2%
+  all eleven             both sides +11% (+5 to +17) | early side +27% (+17 to +37) p 1.0000 | late side -1% (-8 to +5) p 0.3608
+  HZ, 890 m              both sides -0% (-18 to +20) | early side +20% (-6 to +52) p 0.9355 | late side -14% (-32 to +5) p 0.0680
+  OC, 880 m              both sides +5% (-10 to +19) | early side +3% (-13 to +20) p 0.6277 | late side +6% (-13 to +33) p 0.7116
+  NC, 900 m              both sides +1% (-13 to +16) | early side +30% (+7 to +63) p 0.9925 | late side -18% (-30 to -4) p 0.0055
+  BC, 1000 m             both sides +9% (-6 to +25) | early side +22% (+1 to +48) p 0.9830 | late side -1% (-20 to +22) p 0.4713
+  WC, 1040 m             both sides +8% (-11 to +28) | early side +9% (-17 to +41) p 0.7456 | late side +7% (-15 to +32) p 0.7241
+  NFC, 1110 m            both sides +15% (-2 to +32) | early side +27% (+1 to +61) p 0.9810 | late side +5% (-13 to +25) p 0.6867
+  HAT, 1210 m            both sides +37% (+24 to +52) | early side +86% (+58 to +127) p 1.0000 | late side +9% (-6 to +25) p 0.8766
+  by half hours, % of bins: -4.0:1.88 -3.5:1.88 -3.0:1.96 -2.5:2.03 -2.0:2.08 -1.5:2.28 -1.0:2.54 -0.5:2.78 +0.0:2.71 +0.5:2.74 +1.0:2.71 +1.5:2.87 +2.0:2.92 +2.5:2.89 +3.0:2.99 +3.5:3.01 +4.0:2.96
+SUNSET, early side is after dusk, more than 600 clicks: false hours, both sides mean -0.4%, error 6.2%; one side error 8.1%
+  all eleven             both sides +13% (+3 to +23) | early side +27% (+11 to +45) p 1.0000 | late side +1% (-9 to +12) p 0.5592
+SUNSET, early side is after dusk, more than 1200 clicks: false hours, both sides mean -1.8%, error 11.8%; one side error 14.7%
+  all eleven             both sides +30% (+9 to +51) | early side +51% (+16 to +98) p 0.9995 | late side +14% (-4 to +35) p 0.9280
+SUNSET, early side is after dusk, more than 19 clicks: false hours, both sides mean -0.2%, error 1.6%; one side error 3.8%
+  all eleven             both sides +6% (+3 to +9) | early side +22% (+17 to +26) p 1.0000 | late side -6% (-9 to -3) p 0.0010

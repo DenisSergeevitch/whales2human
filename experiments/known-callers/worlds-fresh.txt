@@ -1,0 +1,28 @@
+quick:0.1: 160 worlds, quick answers 141, no sign 14, together 5 | join 1.55 (1.37 to 1.77), above 1 in 155, below 1 in 0 | before 1.34 (1.21 to 1.48), above 1 in 155, below 1 in 0 | near 1.01 (0.82 to 1.22), above 1 in 8, below 1 in 8 | pause 0.94 (0.83 to 1.07), above 1 in 2, below 1 in 28
+     labels at 0.95 {'no sign': 9, 'together': 8, 'quick answers': 143}
+     labels at 0.98 {'no sign': 14, 'together': 5, 'quick answers': 141}
+     labels at 0.99 {'no sign': 20, 'together': 3, 'quick answers': 137}
+none: 100 worlds, no sign 99, quick answers 1 | join 1.00 (0.86 to 1.16), above 1 in 6, below 1 in 5 | before 0.99 (0.87 to 1.11), above 1 in 2, below 1 in 5 | near 1.03 (0.78 to 1.24), above 1 in 5, below 1 in 3 | pause 0.99 (0.88 to 1.12), above 1 in 1, below 1 in 8
+     labels at 0.95 {'no sign': 99, 'quick answers': 1}
+     labels at 0.98 {'no sign': 99, 'quick answers': 1}
+     labels at 0.99 {'no sign': 99, 'quick answers': 1}
+busy: 100 worlds, no sign 97, quick answers 3 | join 1.18 (1.05 to 1.40), above 1 in 38, below 1 in 0 | before 1.00 (0.90 to 1.14), above 1 in 4, below 1 in 3 | near 1.04 (0.87 to 1.20), above 1 in 10, below 1 in 1 | pause 1.25 (1.13 to 1.47), above 1 in 69, below 1 in 0
+     labels at 0.95 {'no sign': 96, 'quick answers': 4}
+     labels at 0.98 {'no sign': 97, 'quick answers': 3}
+     labels at 0.99 {'no sign': 98, 'quick answers': 2}
+together:0.1: 100 worlds, together 51, no sign 48, quick answers 1 | join 1.55 (1.39 to 1.78), above 1 in 99, below 1 in 0 | before 1.22 (1.09 to 1.33), above 1 in 67, below 1 in 0 | near 1.79 (1.50 to 2.01), above 1 in 99, below 1 in 0 | pause 0.93 (0.81 to 1.07), above 1 in 0, below 1 in 31
+     labels at 0.95 {'together': 66, 'no sign': 33, 'quick answers': 1}
+     labels at 0.98 {'no sign': 48, 'together': 51, 'quick answers': 1}
+     labels at 0.99 {'no sign': 55, 'together': 43, 'quick answers': 2}
+together:0.2: 100 worlds, together 98, no sign 2 | join 2.21 (1.92 to 2.45), above 1 in 100, below 1 in 0 | before 1.36 (1.25 to 1.47), above 1 in 100, below 1 in 0 | near 2.33 (2.08 to 2.56), above 1 in 100, below 1 in 0 | pause 0.88 (0.79 to 0.96), above 1 in 0, below 1 in 41
+     labels at 0.95 {'together': 100}
+     labels at 0.98 {'together': 98, 'no sign': 2}
+     labels at 0.99 {'together': 96, 'no sign': 4}
+quick:0.2: 100 worlds, quick answers 96, together 4 | join 2.18 (1.99 to 2.48), above 1 in 100, below 1 in 0 | before 1.57 (1.45 to 1.67), above 1 in 100, below 1 in 0 | near 1.06 (0.91 to 1.22), above 1 in 5, below 1 in 1 | pause 0.90 (0.79 to 1.01), above 1 in 0, below 1 in 34
+     labels at 0.95 {'quick answers': 95, 'together': 5}
+     labels at 0.98 {'quick answers': 96, 'together': 4}
+     labels at 0.99 {'quick answers': 97, 'together': 3}
+turn:0.2: 100 worlds, in turn 95, no sign 5 | join 0.43 (0.36 to 0.51), above 1 in 0, below 1 in 100 | before 0.60 (0.48 to 0.67), above 1 in 0, below 1 in 100 | near 0.35 (0.25 to 0.52), above 1 in 0, below 1 in 100 | pause 1.74 (1.52 to 1.95), above 1 in 100, below 1 in 0
+     labels at 0.95 {'in turn': 100}
+     labels at 0.98 {'in turn': 95, 'no sign': 5}
+     labels at 0.99 {'in turn': 79, 'no sign': 21}

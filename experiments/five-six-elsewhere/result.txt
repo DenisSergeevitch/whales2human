@@ -1,0 +1,57 @@
+Caribbean {'all rows': 18063, 'group unknown, mixed or of clan EC3': 4070, 'other length': 1089, 'gaps do not fit the count': 6} 
+Greece {'all rows': 5291, 'not a named Greek family with the fast dialect': 3033, 'other length': 339, 'gaps do not fit the count': 1} 
+calls of 4 to 7 clicks 14816 after copies 14331
+
+PRIMARY 30 groups, link +0.530 (+0.20 to +0.75), p 0.0028
+inside clan and team +0.530, p 0.0074; lowest without one group +0.456 (without ('EC1', 'DD')); limit from extra clicks +0.439, at 5% +0.475
+rules {'1 link': True, '2 same team': True, '3 no single group': True, '4 beyond extra clicks': True} 
+VERDICT HELD
+
+SHOWN WITHOUT A VOTE
+  EC1: 11 units, +0.564, p 0.0680, 95% -0.05 to +0.87
+  EC2: 12 units, +0.631, p 0.0391, 95% +0.09 to +0.88
+  GREECE: 7 units, +0.424, p 0.3351, 95% -0.48 to +0.89
+  without Greece: 23 units, +0.578, p 0.0052, 95% +0.21 to +0.80
+  groups T-1709 did not score: 9 units, +0.858, p 0.0587, 95% +0.39 to +0.97
+  the others: 21 units, +0.460, p 0.0403, 95% +0.01 to +0.76
+  clans left in: +0.868
+  meetings of one group: 34 units, +0.625, p 0.0007, 95% +0.35 to +0.80
+  meetings of one clan, as T-1650 joined them: 39 units, +0.535, p 0.0021, 95% +0.26 to +0.73
+  sixes that could be an own five plus a click: 119 of 1127
+  without them: 29 units, +0.499, p 0.0047, 95% +0.15 to +0.74
+  fives and sixes from different dates: 200 of 200 splits usable, 18.0 groups, mean link +0.034
+  4 against 5 clicks: 22 units, +0.379, p 0.1285, 95% -0.08 to +0.70
+  6 against 7 clicks: 22 units, +0.345, p 0.1843, 95% -0.11 to +0.68
+  5 against 7 clicks: 25 units, +0.387, p 0.0544, 95% -0.03 to +0.69
+
+clan, group, team, fives, sixes, last gap over the mean of the others in fives and sixes
+  EC1    14       EC1 from 2019      85  111  0.648  0.828
+  EC1    7-18     EC1 from 2019     273   16  0.732  1.057
+  EC1    8        EC1 from 2019      79   53  0.735  0.937
+  EC1    A        EC1 to 2018      1413  109  0.613  0.833
+  EC1    D        EC1 to 2018       174   16  0.762  1.309
+  EC1    DD       EC1 to 2018        72   67  0.579  0.672
+  EC1    F-U      EC1 to 2018      1587  140  0.674  0.870
+  EC1    J        EC1 to 2018       811   21  0.619  1.169
+  EC1    N        EC1 to 2018       268   29  0.739  0.906
+  EC1    R        EC1 to 2018       307   14  0.621  0.967
+  EC1    T-V      EC1 to 2018       580   34  0.735  0.994
+  EC2    15       EC2 from 2019      73   55  1.123  1.175
+  EC2    16       EC2 from 2019     279   45  1.378  1.270
+  EC2    20-Y     EC2 from 2019     238   25  1.046  1.151
+  EC2    21       EC2 from 2019      60   20  0.990  1.139
+  EC2    22       EC2 from 2019      51   10  1.008  1.008
+  EC2    4        EC2 from 2019     293   26  1.128  1.157
+  EC2    5        EC2 from 2019      73   17  1.202  1.248
+  EC2    EE       EC2 to 2018       173   11  1.039  1.009
+  EC2    H        EC2 to 2018       276   14  1.032  1.021
+  EC2    K        EC2 to 2018       517   44  1.039  1.110
+  EC2    P        EC2 to 2018       275   41  1.027  1.074
+  EC2    X        EC2 from 2019     332   14  1.034  0.833
+  GREECE Bestend  GREECE Greece      26   12  1.452  1.756
+  GREECE Casper   GREECE Greece      36   26  1.733  1.921
+  GREECE Chromo   GREECE Greece      88   33  1.643  1.829
+  GREECE Keri     GREECE Greece      69   47  2.024  2.148
+  GREECE Kythira  GREECE Greece      44   33  1.685  1.664
+  GREECE Palaio   GREECE Greece      34   13  2.005  1.714
+  GREECE Pylos    GREECE Greece      58   31  1.659  1.831

@@ -1,0 +1,67 @@
+COUNTS
+right whale days north of 10 N 5985 voyages 140 | 30 to 61 N 5522 | silent 822 27
+  early   1165 days 44 voyages, struck a day 0.334 {'E': 148, 'K': 654, 'O': 48, 'J': 315}
+  middle  1320 days 54 voyages, struck a day 0.329 {'E': 684, 'K': 215, 'O': 330, 'J': 91}
+  late    2096 days 80 voyages, struck a day 0.256 {'E': 1557, 'K': 125, 'O': 160, 'J': 254}
+  later   119 days 9 voyages, struck a day 0.336 {'E': 25, 'K': 6, 'O': 32, 'J': 56}
+  scored 3261 days 95 voyages, in both arms 29 | correlation of lag and year 0.56
+
+MAIN COMPARISON
+planned test: ground, five groups of years                         early  1165 late  2096  b +0.347 (+0.050 to +0.695)
+  without E                                                        early  1017 late   539  b +0.366 (-0.008 to +0.901)
+  without K                                                        early   511 late  1971  b +0.460 (+0.179 to +0.782)
+  without O                                                        early  1117 late  1936  b +0.289 (-0.015 to +0.654)
+  without J                                                        early   850 late  1842  b +0.169 (-0.125 to +0.688)
+years free                                                         early  1165 late  2096  b +0.579 (+0.293 to +0.862)
+same voyage early and late                                         early   780 late   758  b +0.251 (-0.116 to +0.719)
+every calendar year by itself                                      early  1165 late  2096  b +0.048 (-0.233 to +0.430)
+
+ATTACKS (not in the plan)
+a. shape: raw struck a day by years since the first sighting, sperm whales (10 to 50 N) beside right whales (30 to 61 N), silent voyages out
+   sperm {'0-1': (137, 0.99), '1-2.4': (41, 1.02), '2.4-5': (77, 1.04), '5-8': (161, 0.64), '8-11': (351, 0.67), '11-26': (934, 0.59)}
+   right {'0-1': (250, 0.54), '1-2.4': (915, 0.28), '2.4-5': (1320, 0.33), '5-8': (1361, 0.27), '8-11': (561, 0.23), '11-26': (174, 0.2)}
+   right, years 0 to 1 against 5 to 26, years held                 early   250 late  2096  b +0.743 (+0.221 to +1.528)
+   right, years 1 to 2.4 against 5 to 26, years held               early   915 late  2096  b +0.258 (-0.107 to +0.638)
+   right, years 2.4 to 5 against 5 to 26, years held               early  1320 late  2096  b +0.234 (-0.055 to +0.548)
+   sperm, first 2.4 years against the next 2.6, smooth place       early   178 late    77  b -0.041 (-0.554 to +0.566)
+   right, first 2.4 years against the next 2.6, smooth place       early  1165 late  1320  b +0.228 (-0.009 to +0.504)
+b. the sperm whale model (smooth place), same latitudes for both species, and the calendar year as a line
+   sperm 10-50 N, year free                                        early   178 late  1446  b +0.574 (+0.274 to +0.785)
+   sperm 10-50 N, year held                                        early   178 late  1446  b +0.375 (+0.022 to +0.647)
+   right 30-61 N, year free                                        early  1165 late  2096  b +0.509 (+0.208 to +0.786)
+   right 30-61 N, year held                                        early  1165 late  2096  b +0.206 (-0.134 to +0.491)
+   right 10-50 N, year free                                        early   743 late   439  b +0.555 (+0.116 to +1.002)
+   right 10-50 N, year held                                        early   743 late   439  b +0.367 (-0.122 to +0.790)
+   right 10-50 N, dated from all, year free                        early   740 late   440  b +0.562 (+0.156 to +1.027)
+   right 10-50 N, dated from all, year held                        early   740 late   440  b +0.372 (-0.088 to +0.803)
+c. old grounds only: does success fall with the calendar year at one place?
+   E late days by year: days, struck a day {1844: (239, 0.36), 1845: (291, 0.34), 1846: (398, 0.26), 1847: (356, 0.26), 1848: (230, 0.2)}
+   K late days by year: days, struck a day {1844: (34, 0.47), 1847: (11, 0.09), 1849: (20, 0.15), 1850: (22, 0.0), 1852: (10, 0.0)}
+   O late days by year: days, struck a day {1849: (83, 0.17), 1850: (12, 0.5)}
+   J late days by year: days, struck a day {1849: (102, 0.17), 1850: (34, 0.18), 1852: (48, 0.19)}
+d. who dates the grounds: the days that are the first sighting of the most early days
+   196 early days from [(1844, 36, 154, ''), (1844, 34, 192, 'silent'), (1844, 35, 176, 'silent'), (1844, 41, 165, 'silent')]
+   179 early days from [(1844, 54, 209, 'silent'), (1844, 54, 205, ''), (1844, 42, 195, 'silent'), (1844, 51, 202, '')]
+   111 early days from [(1847, 40, 143, ''), (1847, 42, 147, '')]
+   110 early days from [(1839, 53, 212, '')]
+   78 early days from [(1844, 38, 146, '')]
+   74 early days from [(1847, 37, 132, 'silent'), (1847, 40, 145, ''), (1847, 42, 147, '')]
+   52 early days from [(1844, 56, 207, 'silent'), (1844, 42, 191, 'silent'), (1844, 51, 203, ''), (1844, 45, 162, 'silent')]
+   50 early days from [(1847, 39, 145, ''), (1847, 42, 147, '')]
+e. how weak is the 'single years' form for half the published fall? 200 made-up tables, voyage SD .5, ground-year SD .2
+   planted 0: mean -0.01 SD 0.21, interval above 0 in 3%
+   planted 0.37: mean +0.38 SD 0.18, interval above 0 in 54%
+   planted 0.75: mean +0.77 SD 0.20, interval above 0 in 98%
+f. Okhotsk Sea days north of 53 N, where bowheads live, left out
+   days dropped, early and late: 0 70
+   planned model                                                   early  1165 late  2026  b +0.306 (+0.015 to +0.657)
+g. early days by ground and year: days, struck a day
+   E early days by year: {1839: (30, 0.87), 1840: (34, 0.26), 1841: (47, 0.51), 1845: (17, 0.35)}
+   K early days by year: {1844: (164, 0.57), 1845: (138, 0.3), 1846: (350, 0.21)}
+   O early days by year: {1846: (35, 0.4)}
+   J early days by year: {1848: (198, 0.39), 1849: (116, 0.14)}
+h. was the Japan Sea new in 1847? kept or dropped rows there by year in this workbook, any species or none
+   {1847: 86, 1848: 724, 1849: 760, 1850: 193, 1852: 151, 1853: 131, 1855: 74, 1856: 24, 1858: 20, 1859: 68, 1860: 49, 1862: 45, 1863: 25, 1864: 23, 1873: 9, 1874: 8, 1887: 100, 1888: 206}
+i. first year only and the rest of the early time, with every calendar year by itself
+   right, years 0 to 1 against 5 to 26, single years               early   250 late  2096  b +0.390 (-0.156 to +1.446)
+   right, years 1 to 2.4 against 5 to 26, single years             early   915 late  2096  b -0.070 (-0.460 to +0.389)

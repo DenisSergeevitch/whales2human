@@ -1,0 +1,99 @@
+rows 3933 kept 3919 excluded(n<3 or bad ICI) 14
+offset dev sw090a sw090b -1449.715 strict_matches 179 near_mode 176
+offset held sw119a sw119b -1870.161 strict_matches 77 near_mode 75
+offset held sw078a sw078c -2466.838 strict_matches 9 near_mode 9
+offset held sw078b sw078c -1242.614 strict_matches 4 near_mode 4
+offset held sw091a sw091b -2000.202 strict_matches 88 near_mode 60
+offset held sw133a sw133b -109.238 strict_matches 9 near_mode 9
+
+M1 outcome counts by own-view status (rows of the viewed tag, reference tag)
+role date view ref status n same missing extended merged split absent
+dev 31-03-2015 sw090a sw090b overlapping 150 78 12 3 0 29 28
+dev 31-03-2015 sw090a sw090b near 23 13 1 0 1 0 8
+dev 31-03-2015 sw090a sw090b isolated 160 108 10 2 0 0 40
+dev 31-03-2015 sw090b sw090a overlapping 136 80 10 2 0 27 17
+dev 31-03-2015 sw090b sw090a near 19 13 0 0 0 2 4
+dev 31-03-2015 sw090b sw090a isolated 140 108 11 2 0 0 19
+held 29-04-2014 sw119a sw119b overlapping 12 8 2 0 0 2 0
+held 29-04-2014 sw119a sw119b near 7 6 1 0 0 0 0
+held 29-04-2014 sw119a sw119b isolated 76 66 8 0 0 0 2
+held 29-04-2014 sw119b sw119a overlapping 12 8 1 0 0 3 0
+held 29-04-2014 sw119b sw119a near 7 6 1 0 0 0 0
+held 29-04-2014 sw119b sw119a isolated 74 66 8 0 0 0 0
+held 19-03-2015 sw078a sw078c overlapping 92 7 1 0 0 4 80
+held 19-03-2015 sw078a sw078c near 26 0 2 0 1 0 23
+held 19-03-2015 sw078a sw078c isolated 64 3 3 1 0 0 57
+held 19-03-2015 sw078c sw078a overlapping 23 4 3 0 0 2 14
+held 19-03-2015 sw078c sw078a near 0 0 0 0 0 0 0
+held 19-03-2015 sw078c sw078a isolated 35 4 4 1 0 2 24
+held 19-03-2015 sw078b sw078c overlapping 0 0 0 0 0 0 0
+held 19-03-2015 sw078b sw078c near 0 0 0 0 0 0 0
+held 19-03-2015 sw078b sw078c isolated 14 5 0 0 0 0 9
+held 19-03-2015 sw078c sw078b overlapping 23 0 0 0 0 0 23
+held 19-03-2015 sw078c sw078b near 0 0 0 0 0 0 0
+held 19-03-2015 sw078c sw078b isolated 35 5 0 0 0 0 30
+held 01-04-2015 sw091a sw091b overlapping 48 10 0 2 0 6 30
+held 01-04-2015 sw091a sw091b near 28 26 0 0 0 0 2
+held 01-04-2015 sw091a sw091b isolated 43 25 0 1 0 0 17
+held 01-04-2015 sw091b sw091a overlapping 36 11 4 0 0 3 18
+held 01-04-2015 sw091b sw091a near 34 26 0 0 0 0 8
+held 01-04-2015 sw091b sw091a isolated 58 25 1 0 0 0 32
+held 12-05-2016 sw133a sw133b overlapping 26 0 0 0 0 0 26
+held 12-05-2016 sw133a sw133b near 0 0 0 0 0 0 0
+held 12-05-2016 sw133a sw133b isolated 26 9 1 0 0 0 16
+held 12-05-2016 sw133b sw133a overlapping 64 0 0 0 0 0 64
+held 12-05-2016 sw133b sw133a near 21 0 0 0 0 0 21
+held 12-05-2016 sw133b sw133a isolated 72 9 1 0 0 0 62
+
+M1 totals: role status n same missing extended merged split absent | absent share, discordant share of present
+dev isolated 300 216 21 4 0 0 59 | 0.197 0.104
+dev near 42 26 1 0 1 2 12 | 0.286 0.133
+dev overlapping 286 158 22 5 0 56 45 | 0.157 0.344
+held isolated 497 217 26 3 0 2 249 | 0.501 0.125
+held near 123 64 4 0 1 0 54 | 0.439 0.072
+held overlapping 336 48 11 2 0 20 255 | 0.759 0.407
+
+clusters: role type total unscorable confirmed
+dev single 300 0 216
+dev sequential 20 0 12
+dev overlapping 143 0 56
+held single 462 0 217
+held sequential 58 0 30
+held overlapping 150 0 13
+
+dev gap grid best 218 of 284 tied g 0.51 - 0.92 chosen 0.71
+dev tracker best 224 of 284 tau 1.1 gmax 0.6 c1 0.9
+
+M2 dev confirmed clusters
+dev all n 284 tracker 224 gap 218 D 6 D/N 0.0211
+dev single n 216 tracker 214 gap 216 D -2 D/N -0.0093
+dev sequential n 12 tracker 6 gap 2 D 4 D/N 0.3333
+dev overlapping n 56 tracker 4 gap 0 D 4 D/N 0.0714
+dev non-overlapping tracker share 0.9649 gap share 0.9561
+dev date 31-03-2015 n 284 tracker 224 gap 218 D 6 D/N 0.0211
+dev date 31-03-2015 overlapping n 56 tracker 4 gap 0 D 4 D/N 0.0714
+dev sensitivity: all scorable clusters, confirmed or not
+dev all-unconfirmed-included n 463 tracker 306 gap 301 D 5 D/N 0.0108
+dev overlapping-unconfirmed-included n 143 tracker 9 gap 0 D 9 D/N 0.0629
+
+M2 held confirmed clusters
+held all n 260 tracker 232 gap 217 D 15 D/N 0.0577
+held single n 217 tracker 209 gap 215 D -6 D/N -0.0276
+held sequential n 30 tracker 21 gap 2 D 19 D/N 0.6333
+held overlapping n 13 tracker 2 gap 0 D 2 D/N 0.1538
+held non-overlapping tracker share 0.9312 gap share 0.8785
+held date 01-04-2015 n 83 tracker 71 gap 52 D 19 D/N 0.2289
+held date 01-04-2015 overlapping n 7 tracker 0 gap 0 D 0 D/N 0.0000
+held date 12-05-2016 n 18 tracker 18 gap 18 D 0 D/N 0.0000
+held date 12-05-2016 overlapping n 0 tracker 0 gap 0 D 0 D/N nan
+held date 19-03-2015 n 17 tracker 15 gap 15 D 0 D/N 0.0000
+held date 19-03-2015 overlapping n 0 tracker 0 gap 0 D 0 D/N nan
+held date 29-04-2014 n 142 tracker 128 gap 132 D -4 D/N -0.0282
+held date 29-04-2014 overlapping n 6 tracker 2 gap 0 D 2 D/N 0.3333
+held sensitivity: all scorable clusters, confirmed or not
+held all-unconfirmed-included n 670 tracker 476 gap 466 D 10 D/N 0.0149
+held overlapping-unconfirmed-included n 150 tracker 5 gap 0 D 5 D/N 0.0333
+
+held block bootstrap: blocks 10 D/N 0.0577 95% [-0.0560, 0.1877]
+held overlapping confirmed 13 on 2 dates; tracker share on them 0.1538; tracker loss vs gap on non-overlapping -0.0526
+VERDICT UNINFORMATIVE

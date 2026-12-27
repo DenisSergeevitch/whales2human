@@ -1,0 +1,38 @@
+# How many missed windows could erase the Svalbard noon deficit?
+
+@SeiOkami with Codex. Exploratory sensitivity audit of [T-2918](https://github.com/DenisSergeevitch/whales2human/pull/2918). [#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008) compares automated and validated day/night labels on other recorders. Here we ask a question about the exact capacities in T-2918's spent Eastern Fram Strait counts.
+
+T-2918 reports fewer detected click-bearing windows in the noon half, with a date-stratified odds ratio of 0.59 (0.39–0.89). One of the two autumns carries that result. T-2918 already tried two illustrative allocations of differential detector sensitivity, drawing on an aggregate across one month at each of two sites. We know those outcomes, the published 318 noon and 400 midnight detections, and the prior coverage summary. We froze these rules without inspecting the individual daily outcome rows. The table neither measures missed clicks by half nor resolves whether audibility or detector sensitivity varied around noon.
+
+## Observation and source
+
+A recorded hour contributes its first ten minutes, classified by the original study as the noon half from 06:00 up to 18:00 in local solar time or the midnight half otherwise. The label marks whether sperm-whale clicks were detected in that window. Each solar date is a stratum and each recorder-year is a group. One four-day block from the input is identified by its recorder-year and block field. The design has neither individual caller attribution nor a tracked recipient or action to forecast. There is no half-specific manual validation, ambient noise, or measurement of sounds outside those ten minutes.
+
+Use the daily table published by the parent in the immutable Git object `305cbbe9e0d59452704299e1af1ae9032ba7a6b4:experiments/svalbard-clock/days.csv` (blob `68b1a683a19cdc55f6ee32993a50d78d9a518b9d`, SHA-256 `76571829bd1309a6be59524aaf72cd6ddefd663df1a02db5ad48b4a2b77f6b22`). Obtain the bytes through Git without line-ending conversion. The table derives from Viivi Pöyhönen, Karolin Thomisch, Kit M. Kovacs, Christian Lydersen and Heidi Ahonen's [Norwegian Polar Institute release S2918S](https://doi.org/10.21334/npolar.2023.1cc4e28b). T-2918 records CC0 archive metadata and a CC BY 4.0 script notice. Credit the source as CC BY 4.0. Publish original code and aggregate results. This is a calculation from a published summary on shared recordings, without new input from the sound archive.
+
+Use only the rows in these inclusive solar-date ranges, which the parent assigned to the day-and-night season.
+
+| Recorder-year | Autumn | Spring |
+| --- | --- | --- |
+| 2016/17 | 2016-08-24 to 2016-10-21 | 2017-02-20 to 2017-04-18 |
+| 2018/19 | 2018-09-08 to 2018-10-21 | 2019-02-21 to 2019-04-18 |
+
+Check the input digest, expected columns, unique recorder-year/dates, one deployment per pair of ranges, and the exact set of 218 dates. Each observed or recorded count must be an integer with `0 <= heard <= recorded <= 12` in each half. Stop on inconsistent rows or unavailable input. Retain all-zero and all-detected dates. They add zero to the original odds sums but may constrain or permit corrections. Exclude a date from both calculations if either half has zero recorded windows, and report the exclusion. A partially covered half with positive exposure participates with its actual denominator. Unlisted windows never enter the completion. Compare the full eligible sample with each recorder-year, pooled autumns, the subset with twelve recorded windows per half, and the minimum and maximum results from deleting each original four-day block in turn. Identify the block with the most detected windows, breaking ties by date of first retained row. Case sets and scores use these fixed definitions.
+
+## False-negative audit
+
+For each date let `a` and `c` be observed detected windows, `N` and `M` be recorded windows, and `x` and `y` be missed click-bearing windows, in noon and midnight order. Assume observed detections are correct. The integer corrections have bounds `0 <= x <= N-a` and `0 <= y <= M-c`. The information in the table places no tighter bound on which recorded negative windows could have had audible clicks. Do not transfer the pooled sensitivity from the paper to either half.
+
+1. **Minimum to erase the pooled direction.** With no correction, reconstruct the Mantel–Haenszel numerator `A = sum(a*(M-c)/(N+M))` and denominator `B = sum((N-a)*c/(N+M))`. Apply the same equations to `a+x, c+y`. Qualify a completion when the corrected statistic is finite with `A >= B > 0` or is positive infinite with `A > B = 0`. Abstain for this test if the observed strata give `A = B = 0`, since there is no observed direction to erase. If the observed score qualifies, the minimum is zero. Otherwise minimize the total corrections. A noon correction adds `M/(N+M)` to `A-B`, while a midnight correction subtracts `N/(N+M)`. Use descending exact noon gains through their capacities until `A-B >= 0`, with earlier dates first on tied gains. Since midnight edits work against that sign, any completion with fewer total corrections is bounded by the best noon-only completion of that size. Check that the chosen completion qualifies. If it reaches a degenerate `A = B = 0`, test another allocation of the same number or the next larger size before declaring the boundary. If none qualifies, report it. Show the strongest difference one correction below the minimum and the corrected odds ratio at the minimum.
+2. **Minimum for exact equality on each retained date.** Require `(a+x)/N = (c+y)/M` on each date. This stronger constraint asks about identical completed fractions of the sampled windows within each date. It does not describe the expected behavior of a finite sample under a population-level null. With `g = gcd(N,M)`, the smallest admissible common fraction is `k/g`, where `k` is the larger of `ceil(a/(N/g))` and `ceil(c/(M/g))`. Compute both required additions, total them, and verify equality and capacities for every date. All-detected pairs stay fixed. An all-zero date can meet equality with zero additions. Report whether the partial date accounts for an otherwise atypical cost.
+
+Report correction counts alongside the eligible recorded negatives in each half and show the uncorrected odds and counts for comparison. A proposed error budget below a minimum falsifies that particular completion under the assumed one-way error model. A feasible completion means the model can fit these margins and says nothing about the measured or typical miss rate. There is no sampling interval for an exact finite-table bound. Use the prespecified partitions and deletion ranges to disclose concentration.
+
+## Verification and replay
+
+Run from the worktree root with Python's standard library and one process per implementation.
+
+- `python -I experiments/recheck-svalbard-missed-windows/score.py`
+- `python -I experiments/recheck-svalbard-missed-windows/check.py`
+
+Use an independent exact optimization for the pooled optimum at the boundary and independently enumerate attainable completed count pairs for the exact date-equality minimum. Check at least the pooled, recorder-year and complete-date subsets. Use synthetic cases for equal denominators, partial denominators, perfect and absent detections, and a case where pooling cancels date deficits while date equality still requires edits. Report mismatches and verify a feasible boundary assignment as well as a lower-bound argument. The next empirical test is blinded manual annotation of matched noon and midnight windows on these recordings, with detector misses and coverage reported separately by recorder-year and date block.

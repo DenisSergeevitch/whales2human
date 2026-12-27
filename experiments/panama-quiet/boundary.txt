@@ -1,0 +1,22 @@
+all 14 finds
+    0 to 30 s after an arrival: 9 calls, 8.8 due; whales moved in time: as few in 0.619, as many in 0.506
+    1 to 30 s after an arrival: 8 calls, 8.1 due; whales moved in time: as few in 0.595, as many in 0.547
+    2 to 30 s after an arrival: 7 calls, 7.3 due; whales moved in time: as few in 0.568, as many in 0.577
+    3 to 30 s after an arrival: 6 calls, 6.6 due; whales moved in time: as few in 0.518, as many in 0.632
+    4 to 30 s after an arrival: 2 calls, 5.9 due; whales moved in time: as few in 0.073, as many in 0.982
+    5 to 30 s after an arrival: 1 calls, 5.1 due; whales moved in time: as few in 0.038, as many in 0.994
+    6 to 30 s after an arrival: 1 calls, 4.4 due; whales moved in time: as few in 0.064, as many in 0.992
+    7 to 30 s after an arrival: 0 calls, 3.8 due; whales moved in time: as few in 0.019, as many in 1.000
+    8 to 30 s after an arrival: 0 calls, 3.1 due; whales moved in time: as few in 0.045, as many in 1.000
+   10 to 30 s after an arrival: 0 calls, 2.1 due; whales moved in time: as few in 0.146, as many in 1.000
+9 clear finds
+    0 to 30 s after an arrival: 4 calls, 8.6 due; whales moved in time: as few in 0.077, as many in 0.969
+    1 to 30 s after an arrival: 4 calls, 7.9 due; whales moved in time: as few in 0.118, as many in 0.950
+    2 to 30 s after an arrival: 3 calls, 7.1 due; whales moved in time: as few in 0.080, as many in 0.972
+    3 to 30 s after an arrival: 3 calls, 6.4 due; whales moved in time: as few in 0.121, as many in 0.951
+    4 to 30 s after an arrival: 1 calls, 5.7 due; whales moved in time: as few in 0.024, as many in 0.997
+    5 to 30 s after an arrival: 1 calls, 5.0 due; whales moved in time: as few in 0.049, as many in 0.992
+    6 to 30 s after an arrival: 1 calls, 4.3 due; whales moved in time: as few in 0.071, as many in 0.987
+    7 to 30 s after an arrival: 0 calls, 3.7 due; whales moved in time: as few in 0.027, as many in 1.000
+    8 to 30 s after an arrival: 0 calls, 3.1 due; whales moved in time: as few in 0.050, as many in 1.000
+   10 to 30 s after an arrival: 0 calls, 2.0 due; whales moved in time: as few in 0.149, as many in 1.000

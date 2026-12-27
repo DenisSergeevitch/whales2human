@@ -1,0 +1,39 @@
+# Numbers posted on #2969 (issuecomment-8075454369), beside the line of our programs that gives them.
+# run | the line begins with (or holds) | what it is | posted numbers in the order of the line, "." for a number that was not posted
+# lines of score.py: score, lower, upper, pairs, days, days above, 0, worth, p of random signs, factor, widened lower, widened upper
+main | all our pairs | ours, as planned | +0.37 -0.05 0.70 235 22 . . . 0.15 . -0.32 0.91
+main | AMAR381  | ours, AMAR381 | +0.36 -0.12 0.70
+main | AMAR509  | ours, AMAR509 | +0.60 -0.22 0.99 15
+main | the page's 13 days  | ours, the page's 13 days | +0.44 -0.01 0.80
+main | other days  | ours, the 9 other days | -0.12 -0.50 0.42 36 9
+main | 12 to 20 degrees apart  | ours, 12 to 20 degrees apart | +0.41 -0.02 0.73
+main | without the two heaviest days  | ours, without the two heaviest days | +0.30 -0.20 0.73
+main | every day the same: | ours, every day the same | +0.12 -0.21 0.44
+more draws | first, all ours, 20 degrees or more: | ours, from 20 degrees up | +0.35 -0.08 0.72
+compare | HAT  | the page's table in our program | +0.62 . . 71 13 . . . 0.006 . 0.02 1.19
+compare | ours, the common pairs  | pairs both have, our bearings | +0.62 0.39 0.89 60 13 . . . 0.008 . 0.19 1.13
+compare | theirs, the common pairs  | pairs both have, the page's bearings | +0.57 0.19 0.93 67
+compare | ours, pairs they do not have  | pairs only we have | +0.25 -0.24 0.66 175
+compare | whales of scored pairs: | whales of the page's scored pairs, found, within 3 degrees, drift | 97 97 . 3 94 97 30 30 0.90
+compare | chance, | chance to lie within 3 degrees, % | 8 . 3 6
+page | page, 20 degrees or more  | the page's table from 20 degrees up | +0.55 0.12 0.97 45
+strangers | strangers of other days: 95% below | whales of other days, 95% below, as high | +0.12 0 2000
+strangers | strangers put into the recording: 95% below | strangers put into the recording, 95% below, as high | +0.14 0 200
+turn | plain product, across  | 90 degrees or more apart, plain product | -0.03 -0.55 0.56 19
+turn | rates differ by more than two errors in | rates of two whales differ | 79 235
+turn | one whale surely slower than the other: | one whale surely less than half as fast | . 10
+turn | rests about the lines go together: r | rests about the lines | +0.02
+turn | days drawn again: | rests about the lines, interval | -0.10 0.19
+turn | slope on the drift of the whales | slope of the noise on the whales | +0.65 0.05 1.30
+turn | noise between the clicks: | recordings with a direction of the noise | 31
+turn | whales that move over 0.4 degrees a minute: | noise surely less than half as fast | 3 16
+twice | told | one whale in two directions | 1 235
+main, stricter | all our pairs | stricter reading | +0.52 0.16 0.77 80 13 . . . 0.04 . -0.13 0.97
+more draws | second, all ours, 20 degrees or more: | stricter, from 20 degrees up | +0.48 -0.05 0.85
+compare, stricter | whales of scored pairs: | stricter, whales of the page's scored pairs | 97 91 . 3 88
+compare, stricter | ours, pairs they do not have  | stricter, pairs only it has | +0.04 -0.61 0.60 28
+twice, stricter | told | stricter, one whale in two directions | 0 80
+rule A | critic | only the rule for steady clicks changed, ten steady intervals in a row | +0.57 0.35 0.82 119 . . . . 0.007
+rule A | critic, widened: | the same, widened | +0.19 1.00
+rule B | critic | only the rule for steady clicks changed, equal gaps to the neighbours | +0.42 0.17 0.65 127 . . . . 0.03
+rule B | critic, widened: | the same, widened | -0.01 0.81

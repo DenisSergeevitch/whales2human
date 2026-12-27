@@ -187,11 +187,11 @@ class Test:
             return (u < self.squash(self.base + w * z + c)).astype(float)
         return self.base + w * self.rest.std() * z + self.rest[(u * n).astype(int)]
 
-    def strength(self, link, shared):
+    def strength(self, link, shared, start=9):
         """Cue effect at which the median link of drawn replies equals the wanted one, or gives the strongest link if none does."""
         if link == 0:
             return 0.
-        reach = lambda w: np.median([self.link(self.draw(w, shared, np.random.default_rng([9, k]))) for k in range(21)])
+        reach = lambda w: np.median([self.link(self.draw(w, shared, np.random.default_rng([start, k]))) for k in range(21)])
         grid = np.append(np.arange(.25, 3, .25), np.arange(3, TOP + 1))      # the link can fall again when the effect is huge
         a = 0.
         for b in grid:
@@ -232,6 +232,7 @@ def main():
     a.add_argument("--shared", type=int, choices=(0, 1), default=1)
     a.add_argument("--worlds", type=int, default=60)
     a.add_argument("--gain-only", action="store_true", help="after review: count only worlds whose gain is no better than the real one, without shuffles")
+    a.add_argument("--calibration", type=int, default=9, help="after review: another random start for the 21 draws that set the effect")
     a.add_argument("--slopes", action="store_true", help="after review: coefficients of the real and the drawn replies, all dates and without each date")
     a = a.parse_args()
     t = Test(a.test, a.dialogues)
@@ -244,7 +245,7 @@ def main():
         print(f"{a.test}: {t.m.KIND}, {len(t.y)} cases, {t.cluster.max() + 1} next starts, gain {real.mean():+.5f}, {(real > 0).sum()}/{len(real)} dates, "
               f"link {t.link(t.y):+.3f}, largest difference from the original program {np.abs(t.gains(t.y, orders, begun) - old).max():.1e}")
         return
-    w = t.strength(a.link, a.shared) if a.effect is None else a.effect
+    w = t.strength(a.link, a.shared, a.calibration) if a.effect is None else a.effect
     name = f"{a.test}: {f'link {a.link}' if a.effect is None else 'fixed effect'}, next start {'shared' if a.shared else 'ignored'}"
     if a.slopes:
         sets = {"all": np.ones(len(t.y), bool)} | {d: t.tag != d for d in t.views}
@@ -255,12 +256,15 @@ def main():
             print(f"{name}: {'all dates' if d == 'all' else 'without ' + t.m.DEV[d]}, {keep.sum()} cases, real {r:+.3f} (odds x{np.exp(r):.2f}), "
                   f"drawn median {np.median(s):+.3f}, lowest {s.min():+.3f}, no higher than the real one {(s <= r).sum()} of {a.worlds}", flush=True)
         return
-    out, low, links, sixty = Counter(), 0, [], 0
+    out, low, links, sixty, lost = Counter(), 0, [], 0, []
     for k in range(a.worlds):
         rng = np.random.default_rng([k, int(100 * a.link), a.shared])
         y = t.draw(w, a.shared, rng)
         if a.gain_only:
-            low += t.gains(y, [np.arange(len(y))], t.start(y))[0].mean() <= real.mean()
+            try:
+                low += t.gains(y, [np.arange(len(y))], t.start(y))[0].mean() <= real.mean()
+            except np.linalg.LinAlgError:            # the logistic fit of this world has no solution in 60 steps
+                lost.append(k)
             sixty = low if k == 59 else sixty
             continue
         v, g = t.verdict(y, rng)
@@ -268,7 +272,7 @@ def main():
         low += g <= real.mean()
         links.append(t.link(y))
     if a.gain_only:
-        print(f"{name}: effect {w:.2f}, gain no better than the real one {low} of {a.worlds}, {sixty} of the first 60", flush=True)
+        print(f"{name}: effect {w:.2f}, gain no better than the real one {low} of {a.worlds}, {sixty} of the first 60" + (f", not fitted {len(lost)}: {lost}" if lost else ""), flush=True)
         return
     print(f"{name}: effect {w:.2f}, link reached {np.median(links):+.3f}, SUPPORT {out['SUPPORT']}, INCONCLUSIVE {out['INCONCLUSIVE']}, "
           f"FAIL {out['FAIL']} of {a.worlds}, gain no better than the real one {low}", flush=True)

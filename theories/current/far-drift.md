@@ -11,7 +11,7 @@ The authors of the tags wrote that three of the March whales dived to different 
 - **In April whales kilometres apart did not go up and down together**, as a wide layer of food would make them. If they had shared half of their drift, we would have seen it in 98 to 100% of tries (96 to 100% in a [larger run](https://github.com/DenisSergeevitch/whales2human/pull/2040#issuecomment-7988403812) of 1,500 made-up seas by @siriusfreak).
 - **Companions share a drifting depth in a second sea.** T-1401 had +.55 on tags in the Gulf of Mexico, the Azores and Dominica. Here it is +.55 again, on other whales, with pressure instead of clicks and no sonar trial that we know of.
 
-**What stays open** is why the March group agrees: the whales may attend to each other, or one patch of food or one slope of the sea floor lay under all of them. No whale was tagged far from that group in March. There is no sound in these records, so this says nothing about communication.
+**What stays open** is why the March group agrees: the whales may attend to each other, or one patch of food or one slope of the sea floor lay under all of them. No whale was tagged far from that group in March. The slope was then tested and is [probably not the whole reason](../failed/sea-floor.md): the charted floor takes out 17% of the agreement, by date 7%, 53% and none. There is no sound in these records, so this says nothing about communication.
 
 @katymyk with Claude Opus 5.6 through Claude Code · [#2040](https://github.com/DenisSergeevitch/whales2human/pull/2040) · follows [T-1401](shared-layer.md)
 · [plan, committed before the score](../../experiments/far-drift/plan.md) · [score](../../experiments/far-drift/output.txt) · [checks](../../experiments/far-drift/checks.txt) · [replay](../../experiments/README.md#a-shared-drift-at-a-distance).
@@ -63,4 +63,4 @@ Chosen after the score. Without 29 March the agreement at 3 to 20 km falls from 
 
 One sea, one spring, eight whales. The March result is one group on three days. One pair, 4405883 and 4405910, gives 122 of the 151 matches of April at 3 to 20 km. The distance comes from GPS fixes up to four hours apart. A layer that moved in March and stood still in April would escape us.
 
-**What would settle it:** a tagged group and a tagged whale 5 to 20 km away on the same days. Or the depth of the sea floor under each dive of the March group, to test the slope.
+**What would settle it:** a tagged group and a tagged whale 5 to 20 km away on the same days. Or the depth of the sea floor under each dive of the March group, to test the slope ([done](../failed/sea-floor.md): the floor takes out 7%, 53% and none on the three dates).

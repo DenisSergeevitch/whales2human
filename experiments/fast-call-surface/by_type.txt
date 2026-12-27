@@ -1,0 +1,10 @@
+not going down, 10 m or shallower: 66 quick starts of 396 calls
+  by type: 10i 46, 5R2 9, 9i 6, 6i 2, 10R 2, 8R 1
+  by whale: ATWOOD 33, FORK 19, TBB 7, PINCHY 3, SOPH 3, SOURSOP 1
+  a stay of 20 min below 10 m began within 5 min after 9 of them, by type: 10i 9
+  without 10i: 20 of 350 (5.7%)
+all 10i: 53, quick start 52, going down 6, 10 m or shallower and not going down 46
+going down, all calls: 371 of 1250 (30%)
+going down, a quick start: 275 of 347 (79%)
+going down, a quick start other than 10i: 269 of 295 (91%)
+going down, a slower start: 96 of 903 (11%)

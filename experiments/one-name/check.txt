@@ -1,0 +1,6 @@
+3472 calls
+by file name
+  245 voices, 2971 steps, 3164 pairs, 2390 on 2 March; correlation all -0.023 (p 0.745), 2 March -0.060 (p 0.951), other dates +0.089 (p 0.002)
+by conversation
+  302 voices, 2866 steps, 1590 pairs, 826 on 2 March; correlation all +0.049 (p 0.041), 2 March -0.005 (p 0.494), other dates +0.108 (p 0.002)
+sw061b00: conversations with other whales 35 and numbers 2, 3, ... without a gap in 35

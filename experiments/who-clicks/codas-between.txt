@@ -1,0 +1,5 @@
+moved by +0.05 s: runs needed 411, with three clicks 406, quality 1.2 or more 127, clear 18; codas that may give a case 142, cases 0, left out because the two earlier spacings are alike 0
+moved by +0.09 s: runs needed 411, with three clicks 406, quality 1.2 or more 124, clear 25; codas that may give a case 142, cases 0, left out because the two earlier spacings are alike 0
+moved by -0.05 s: runs needed 411, with three clicks 407, quality 1.2 or more 124, clear 14; codas that may give a case 142, cases 0, left out because the two earlier spacings are alike 0
+moved by -0.09 s: runs needed 411, with three clicks 402, quality 1.2 or more 141, clear 18; codas that may give a case 142, cases 0, left out because the two earlier spacings are alike 0
+rule 12, third pulse: above .5 in 35 of 53 clear readings

@@ -71,7 +71,7 @@ def gain(T, H, Z=None):
 
 
 def slid(T, who, window, rng):
-    q = {d: rng.choice([-1, 1]) * rng.integers(300, 2401) for d in {r["date"] for r in T}}
+    q = {d: rng.choice([-1, 1]) * rng.integers(300, 2401) for d in sorted({r["date"] for r in T})}
     return [within(r["codas"][who], r["t"] - q[r["date"]], window) for r in T]
 
 

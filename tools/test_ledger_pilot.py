@@ -442,12 +442,65 @@ def test_audit_subcommand() -> None:
     print("PASS: audit verifies real PR #1290 and catches misplaced/detached rows and broken links")
 
 
+def test_check_tables_subcommand() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        init_repo(repo)
+        (repo / "discoveries").mkdir(parents=True, exist_ok=True)
+        (repo / "discoveries" / "README.md").write_text(
+            "# Discoveries\n\n| Record | Prediction | Status | Inspect |\n| --- | --- | --- | --- |\n| W01 | p | s | i |\n",
+            encoding="utf-8",
+        )
+        (repo / "theories" / "current").mkdir(parents=True, exist_ok=True)
+        (repo / "theories" / "current" / "README.md").write_text(
+            "# Current\n\n| Track | Status |\n| --- | --- |\n| T-1 | ok |\n",
+            encoding="utf-8",
+        )
+        log_orig = (repo / "LOG.md").read_text(encoding="utf-8")
+        (repo / "LOG.md").write_text(
+            "## Open tracks\n\n| ID | Take this on | Evidence | Owner and PR |\n| --- | --- | --- | --- |\n| T-1 | A | E | @a |\n\n## Launch\n\n"
+            + log_orig,
+            encoding="utf-8",
+        )
+        ok = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "check-tables"])
+        assert ok.returncode == 0 and "TABLES PASS" in ok.stdout, f"{ok.stdout} {ok.stderr}"
+
+        # Break SOURCES.md with missing trailing pipe and break LOG.md Open tracks with a detached row
+        src_p = repo / "SOURCES.md"
+        src_p.write_text(
+            src_p.read_text(encoding="utf-8").replace(
+                "\n\nFor a new entry use the date,",
+                "\n| 2026-12-25 | @a · [#999](https://example.com/pull/999) | T-999 | Missing trailing pipe\n\nFor a new entry use the date,",
+            ),
+            encoding="utf-8",
+        )
+        log_p = repo / "LOG.md"
+        log_p.write_text(
+            log_p.read_text(encoding="utf-8").replace(
+                "## Launch\n",
+                "| T-999 | Detached | E | @a |\n\n## Launch\n",
+            ),
+            encoding="utf-8",
+        )
+        bad = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "check-tables"])
+        assert bad.returncode == 1
+        assert "SOURCES.md (Use log):" in bad.stderr and "has 0 columns (expected 4)" in bad.stderr, bad.stderr
+        assert "LOG.md (Open tracks):" in bad.stderr and "row is detached from the table" in bad.stderr, bad.stderr
+
+        # Heading-only file with deleted table must fail (not silently pass)
+        (repo / "theories" / "current" / "README.md").write_text("# Current\n\nNo table here.\n", encoding="utf-8")
+        missing_tbl = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "check-tables", "--only", "theories/current/README.md"])
+        assert missing_tbl.returncode == 1 and "no valid 2-column GFM table" in missing_tbl.stderr, missing_tbl.stderr
+    print("PASS: check-tables verifies clean shared tables and flags malformed/detached/missing tables")
+
+
 def main() -> None:
     test_two_branch_zero_conflict()
     test_validation_rejects_bad_fragments()
     test_preflight_ignores_unrelated_main_files_and_catches_real_drift()
     test_build_against_real_repo_ledgers()
     test_audit_subcommand()
+    test_check_tables_subcommand()
     print("All ledger_pilot tests passed.")
 
 

@@ -1,0 +1,171 @@
+T-2936 replay and same-anchor controls. All errors in microseconds.
+Screen {'flags': 1, 'low score': 439, 'pulse': 133}; clear 371; missing {'A': 84, 'B': 174, 'C': 38}
+Row 804 lacks B.
+Distinct B/C pairs 75; distinct B 75; distinct C 75
+Pooled
+  queries 75
+  line     mean  236.791 median   99.734 hits 69 over 1000 3 outside 0
+  midpoint mean  588.533 median   95.500 hits 67 over 1000 3 outside 0
+  nearer   mean  135.720 median  105.000 hits 70 over 1000 1 outside 0
+  hold B   mean  566.707 median  105.000 hits 62 over 1000 2 outside 0
+  vs midpoint wins/ties/losses 38/0/37
+  vs nearer   wins/ties/losses 47/0/28
+1705-264
+  queries 2
+  line     mean  156.010 median  156.010 hits  2 over 1000 0 outside 0
+  midpoint mean  242.000 median  242.000 hits  1 over 1000 0 outside 0
+  nearer   mean  128.500 median  128.500 hits  2 over 1000 0 outside 0
+  hold B   mean  355.500 median  355.500 hits  1 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 1/0/1
+  vs nearer   wins/ties/losses 1/0/1
+1705-97
+  queries 1
+  line     mean   57.158 median   57.158 hits  1 over 1000 0 outside 0
+  midpoint mean   58.500 median   58.500 hits  1 over 1000 0 outside 0
+  nearer   mean    9.000 median    9.000 hits  1 over 1000 0 outside 0
+  hold B   mean  108.000 median  108.000 hits  1 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 1/0/0
+  vs nearer   wins/ties/losses 0/0/1
+1706-121
+  queries 1
+  line     mean  105.771 median  105.771 hits  1 over 1000 0 outside 0
+  midpoint mean   84.500 median   84.500 hits  1 over 1000 0 outside 0
+  nearer   mean  147.000 median  147.000 hits  1 over 1000 0 outside 0
+  hold B   mean   22.000 median   22.000 hits  1 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 0/0/1
+  vs nearer   wins/ties/losses 1/0/0
+1706-285
+  queries 7
+  line     mean  109.546 median  109.140 hits  7 over 1000 0 outside 0
+  midpoint mean  120.000 median   84.000 hits  7 over 1000 0 outside 0
+  nearer   mean  102.571 median   85.000 hits  7 over 1000 0 outside 0
+  hold B   mean  128.143 median   85.000 hits  6 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 3/0/4
+  vs nearer   wins/ties/losses 5/0/2
+1706-41
+  queries 4
+  line     mean   15.370 median   11.598 hits  4 over 1000 0 outside 0
+  midpoint mean   22.500 median   19.000 hits  4 over 1000 0 outside 0
+  nearer   mean   44.500 median   29.000 hits  4 over 1000 0 outside 0
+  hold B   mean   32.000 median   27.500 hits  4 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 2/0/2
+  vs nearer   wins/ties/losses 4/0/0
+1706-58
+  queries 55
+  line     mean  286.100 median   99.734 hits 49 over 1000 3 outside 0
+  midpoint mean  759.827 median  101.500 hits 48 over 1000 3 outside 0
+  nearer   mean  150.327 median  110.000 hits 51 over 1000 1 outside 0
+  hold B   mean  724.127 median  107.000 hits 45 over 1000 2 outside 0
+  vs midpoint wins/ties/losses 28/0/27
+  vs nearer   wins/ties/losses 34/0/21
+1706-77
+  queries 5
+  line     mean  144.119 median  128.921 hits  5 over 1000 0 outside 0
+  midpoint mean  158.500 median  219.500 hits  5 over 1000 0 outside 0
+  nearer   mean  120.400 median   32.000 hits  4 over 1000 0 outside 0
+  hold B   mean  162.000 median  106.000 hits  4 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 3/0/2
+  vs nearer   wins/ties/losses 2/0/3
+B age <=5 s
+  queries 28
+  line     mean  135.650 median   71.197 hits 27 over 1000 1 outside 0
+  midpoint mean  247.554 median   81.000 hits 27 over 1000 1 outside 0
+  nearer   mean  127.929 median  109.000 hits 27 over 1000 0 outside 0
+  hold B   mean  104.929 median   80.000 hits 27 over 1000 0 outside 0
+  vs midpoint wins/ties/losses 9/0/19
+  vs nearer   wins/ties/losses 22/0/6
+B age >5 s
+  queries 47
+  line     mean  297.046 median  115.367 hits 42 over 1000 2 outside 0
+  midpoint mean  791.670 median  105.000 hits 40 over 1000 2 outside 0
+  nearer   mean  140.362 median  102.000 hits 43 over 1000 1 outside 0
+  hold B   mean  841.809 median  107.000 hits 35 over 1000 2 outside 0
+  vs midpoint wins/ties/losses 29/0/18
+  vs nearer   wins/ties/losses 25/0/22
+Equal-field absolute error reductions (positive favors line)
+All midpoint +81.679 nearer -24.539
+Without 1705-264 midpoint +80.961 nearer -24.044
+Without 1705-97 midpoint +95.069 nearer -20.603
+Without 1706-121 midpoint +98.837 nearer -35.501
+Without 1706-285 midpoint +93.550 nearer -27.467
+Without 1706-41 midpoint +94.104 nearer -33.484
+Without 1706-58 midpoint +16.338 nearer -6.000
+Without 1706-77 midpoint +92.895 nearer -24.676
+Without row 803 midpoint +82.960 nearer -25.051
+Verdict: fails
+Q A B C | field | line midpoint nearer hold_B absolute errors
+43 39 41 44 | 1706-41 | 18.841 18.500 29.000 8.000
+44 41 43 46 | 1706-41 | 4.355 18.000 29.000 29.000
+46 43 44 47 | 1706-41 | 3.860 19.500 26.000 65.000
+47 44 46 48 | 1706-41 | 34.426 34.000 94.000 26.000
+273 261 268 277 | 1706-58 | 329.933 312.000 475.000 475.000
+331 325 326 333 | 1706-58 | 298.495 430.500 230.000 631.000
+333 326 331 339 | 1706-58 | 246.478 272.000 230.000 230.000
+339 331 333 341 | 1706-58 | 145.500 175.500 37.000 314.000
+341 333 339 350 | 1706-58 | 134.594 296.500 37.000 37.000
+350 339 341 351 | 1706-58 | 99.734 300.000 44.000 556.000
+351 341 350 356 | 1706-58 | 74.080 87.000 44.000 44.000
+365 353 360 367 | 1706-58 | 93.017 93.500 87.000 100.000
+367 360 365 369 | 1706-58 | 45.601 39.500 87.000 87.000
+369 365 367 372 | 1706-58 | 49.622 58.000 8.000 8.000
+370 366 368 383 | 1706-58 | 1424.597 4589.000 6.000 6.000
+372 367 369 374 | 1706-58 | 47.987 69.500 31.000 108.000
+374 369 372 375 | 1706-58 | 10.118 9.500 31.000 31.000
+375 372 374 378 | 1706-58 | 18.111 26.500 3.000 50.000
+378 374 375 380 | 1706-58 | 32.633 39.000 3.000 3.000
+380 375 378 385 | 1706-58 | 93.102 95.500 75.000 75.000
+385 378 380 386 | 1706-58 | 191.233 185.500 255.000 116.000
+386 380 385 389 | 1706-58 | 166.265 165.000 255.000 255.000
+389 385 386 392 | 1706-58 | 176.012 161.500 248.000 75.000
+392 386 389 394 | 1706-58 | 203.890 201.000 248.000 248.000
+419 412 415 424 | 1706-58 | 41.669 1.000 110.000 110.000
+424 415 419 430 | 1706-58 | 118.420 116.000 124.000 108.000
+426 420 421 448 | 1706-58 | 127.661 66.500 228.000 228.000
+430 419 424 433 | 1706-58 | 14.148 19.000 124.000 124.000
+433 424 430 458 | 1706-58 | 3550.924 15412.500 162.000 162.000
+448 421 426 449 | 1706-58 | 10.226 179.000 3.000 361.000
+449 426 448 453 | 1706-58 | 26.387 55.000 3.000 3.000
+453 448 449 456 | 1706-58 | 146.084 141.500 176.000 107.000
+456 449 453 459 | 1706-58 | 111.854 107.000 176.000 176.000
+458 430 433 462 | 1706-58 | 5007.003 15276.500 110.000 30663.000
+459 453 456 460 | 1706-58 | 68.313 62.000 162.000 38.000
+481 474 476 484 | 1706-58 | 50.605 46.500 62.000 31.000
+482 478 479 483 | 1706-58 | 121.160 143.000 11.000 275.000
+483 479 482 489 | 1706-58 | 39.549 53.500 11.000 11.000
+489 482 483 492 | 1706-58 | 12.684 34.500 27.000 96.000
+520 516 517 521 | 1706-58 | 58.628 65.500 39.000 92.000
+628 625 627 629 | 1706-58 | 48.720 21.000 105.000 105.000
+629 627 628 630 | 1706-58 | 72.556 28.000 119.000 63.000
+630 628 629 632 | 1706-58 | 93.381 78.000 119.000 119.000
+704 702 703 705 | 1706-58 | 68.638 72.500 180.000 180.000
+705 703 704 706 | 1706-58 | 68.288 119.500 86.000 325.000
+722 720 721 726 | 1706-58 | 307.096 597.500 1260.000 1260.000
+795 791 793 796 | 1706-58 | 336.718 352.500 330.000 375.000
+796 793 795 799 | 1706-58 | 151.925 114.500 330.000 330.000
+799 795 796 801 | 1706-58 | 101.707 101.500 102.000 101.000
+801 796 799 803 | 1706-58 | 57.764 32.500 102.000 102.000
+803 799 801 805 | 1706-58 | 115.367 105.000 173.000 37.000
+805 801 803 807 | 1706-58 | 131.345 128.000 173.000 173.000
+815 811 813 816 | 1706-58 | 31.742 31.500 109.000 46.000
+816 813 815 818 | 1706-58 | 43.939 198.000 109.000 109.000
+826 824 825 828 | 1706-58 | 10.037 19.500 60.000 60.000
+828 825 826 829 | 1706-58 | 153.988 69.500 238.000 99.000
+829 826 828 833 | 1706-58 | 199.466 103.000 238.000 238.000
+833 828 829 834 | 1706-58 | 212.316 135.500 239.000 32.000
+837 835 836 839 | 1706-58 | 144.201 97.500 234.000 39.000
+2388 2384 2387 2389 | 1706-77 | 81.102 10.500 127.000 127.000
+2389 2387 2388 2390 | 1706-77 | 57.087 69.000 32.000 106.000
+2390 2388 2389 2395 | 1706-77 | 128.921 236.000 32.000 32.000
+2395 2389 2390 2396 | 1706-77 | 189.397 219.500 1.000 440.000
+2400 2397 2398 2402 | 1706-77 | 264.086 257.500 410.000 105.000
+1242 1238 1239 1244 | 1706-121 | 105.771 84.500 147.000 22.000
+2589 2587 2588 2590 | 1705-97 | 57.158 58.500 9.000 108.000
+1267 1265 1266 1268 | 1706-285 | 10.096 24.500 65.000 65.000
+1273 1270 1272 1274 | 1706-285 | 56.891 54.500 85.000 85.000
+1274 1272 1273 1275 | 1706-285 | 21.960 21.000 24.000 24.000
+1275 1273 1274 1276 | 1706-285 | 210.389 236.500 18.000 18.000
+1613 1611 1612 1614 | 1706-285 | 192.696 254.500 134.000 375.000
+1614 1612 1613 1616 | 1706-285 | 165.647 165.000 196.000 134.000
+1616 1613 1614 1619 | 1706-285 | 109.140 84.000 196.000 196.000
+2310 2306 2307 2311 | 1705-264 | 178.137 355.500 31.000 680.000
+2311 2307 2310 2312 | 1705-264 | 133.883 128.500 226.000 31.000

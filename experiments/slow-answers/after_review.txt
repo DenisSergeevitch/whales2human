@@ -1,0 +1,28 @@
+1. The same loss in both tests
+   all callers more than 15 degrees apart, 100% listed: 18 of 56, 15.4 by chance, p 0.251 (0.398 without the best week); as few if a third answered 0.002 (0.008)
+   all callers more than 15 degrees apart, 86% listed: 18 of 56, 13.8 by chance, p 0.122 (0.230 without the best week); as few if a third answered 0.011 (0.029)
+   all callers more than 15 degrees apart, 80% listed: 18 of 56, 13.1 by chance, p 0.081 (0.167 without the best week); as few if a third answered 0.022 (0.051)
+   all callers more than 15 degrees apart, 75% listed: 18 of 56, 12.5 by chance, p 0.054 (0.122 without the best week); as few if a third answered 0.038 (0.081)
+   callers more than 40 degrees apart, 100% listed: 18 of 45, 11.6 by chance, p 0.024 (0.057 without the best week); as few if a third answered 0.102 (0.214)
+   callers more than 40 degrees apart, 86% listed: 18 of 45, 10.4 by chance, p 0.007 (0.022 without the best week); as few if a third answered 0.222 (0.380)
+   callers more than 40 degrees apart, 80% listed: 18 of 45, 9.8 by chance, p 0.004 (0.013 without the best week); as few if a third answered 0.299 (0.471)
+   callers more than 40 degrees apart, 75% listed: 18 of 45, 9.4 by chance, p 0.002 (0.008 without the best week); as few if a third answered 0.378 (0.554)
+2. Clear and doubtful rows. A row is clear if it is still found in less than CUT of the trials with moved clicks
+   cut 0.20, two clear  4 of 21, by chance  5.8 from all callers,  5.6 from callers of the same kind, p 0.862
+   cut 0.20, doubtful  14 of 35, by chance  9.6 from all callers,  9.8 from callers of the same kind, p 0.077
+   cut 0.25, two clear  6 of 32, by chance  8.9 from all callers,  8.9 from callers of the same kind, p 0.923
+   cut 0.25, doubtful  12 of 24, by chance  6.4 from all callers,  6.5 from callers of the same kind, p 0.011
+   cut 0.30, two clear 11 of 41, by chance 11.8 from all callers, 11.5 from callers of the same kind, p 0.626
+   cut 0.30, doubtful   7 of 15, by chance  3.5 from all callers,  3.9 from callers of the same kind, p 0.061
+   cut 0.40, two clear 15 of 53, by chance 14.7 from all callers, 14.5 from callers of the same kind, p 0.496
+   cut 0.40, doubtful   3 of  3, by chance  0.7 from all callers,  0.7 from callers of the same kind, p 0.012
+   more than 40 degrees apart, cut 0.25, two clear  5 of 22, by chance  5.5 from all callers
+   more than 40 degrees apart, cut 0.25, doubtful  13 of 23, by chance  6.1 from all callers
+3. How often both callers are listed when one is added to the other's recording (overlap.csv), mean over pairs of recordings
+   rows that overlap or nearly do, against rows that do not (plan): 0.86 (95% 0.68 to 1.04), 36 pairs
+   begins at most 60 s apart, against more (as the rule counts): 0.80 (95% 0.59 to 1.04), 31 pairs
+4. A larger set, 100 recordings: our 56 and a copy of the first 44, put in other weeks but grouped in weeks the same way. 1000 studies a row
+   nobody answers                             together 0.026, not answered 0.947, undecided 0.027
+   nobody answers, 25% of close pairs lost    together 0.000, not answered 0.999, undecided 0.001
+   a third answer                             together 0.993, not answered 0.001, undecided 0.006
+   a third answer, 25% of close pairs lost    together 0.900, not answered 0.042, undecided 0.058

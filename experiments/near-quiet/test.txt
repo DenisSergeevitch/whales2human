@@ -1,0 +1,19 @@
+Each whale near in direction, whales of one day      x0.60 (0.39 to 0.90), 83 calls, 52 weeks with a caller, worth 16, p 0.026
+   -> HELD
+Without a vote
+  others 30 degrees or more away                     x0.88 (0.68 to 1.10), 83 calls, 58 weeks with a caller, worth 15, p 0.281
+  whales of one recording                            x1.10 (0.45 to 3.96), 83 calls, 16 weeks with a caller, worth 9, p 0.851
+  near: 13 to 19 degrees                             x0.51 (0.24 to 0.95), 83 calls, 51 weeks with a caller, worth 19, p 0.031
+  near: 20 to 29 degrees                             x0.75 (0.30 to 1.47), 83 calls, 46 weeks with a caller, worth 17, p 0.466
+  with whales in this direction 1 to 2 h away known  x0.48 (0.27 to 0.80), 83 calls, 52 weeks with a caller, worth 18, p 0.009
+     those whales themselves                         x3.34 (2.21 to 5.25), 83 calls, 62 weeks with a caller, worth 17, p 0.000
+  very steady rows, scatter below 0.04               x0.65 (0.35 to 1.20), 48 calls, 38 weeks with a caller, worth 11, p 0.198
+  all rows, chance ones among them                   x0.51 (0.38 to 0.67), 229 calls, 103 weeks with a caller, worth 38, p 0.000
+  without georges2022, 16 calls                      x0.56 (0.31 to 0.88), 68 calls, 43 weeks with a caller, worth 14, p 0.021
+  without georges2024, 36 calls                      x0.75 (0.34 to 1.34), 47 calls, 39 weeks with a caller, worth 13, p 0.323
+  without basin2023, 6 calls                         x0.58 (0.34 to 0.87), 77 calls, 48 weeks with a caller, worth 15, p 0.016
+  without jordan2022, 8 calls                        x0.66 (0.44 to 0.99), 75 calls, 48 weeks with a caller, worth 15, p 0.077
+  without jordan2023, 7 calls                        x0.51 (0.30 to 0.72), 77 calls, 42 weeks with a caller, worth 12, p 0.004
+   0 near: 12696 whales, 0.47 calls for 100 of them
+   1 near: 6582 whales, 0.33 calls for 100 of them
+   2 or more near: 6195 whales, 0.03 calls for 100 of them

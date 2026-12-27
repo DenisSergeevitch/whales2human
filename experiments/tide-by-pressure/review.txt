@@ -1,0 +1,61 @@
+PART 1. THE PLAN'S SCORE
+records 10 Gulf, 6 Bahamas; used 5 and 3; dives 1675 and 274
+all: strength 39.42, swing 25 m (13 to 37), p by dealt stretches 0.0050 (by chi square 0.0009); without the strongest 0.0170
+other periods as strong: 0 of 48, strongest 23.1
+stronger than at 12.0 h by +8.2
+
+PART 2. ATTACKS, AFTER THE RESULT
+a. p by the plan's own chance model (dealt stretches) beside the chi-square p that the page prints
+   Gulf, 5 whales: swing 28 m (17 to 41), chi square 0.00007, dealt 0.0012
+   Bahamas, 3 whales: swing 0 m (0 to 40), chi square 0.79604, dealt 0.8602
+   4405883: strength 16.12, swing 66 m (33 to 103), chi square 0.0003, dealt 0.0018
+   4405910: strength 0.57, swing 0 m (0 to 20), chi square 0.7508, dealt 0.7868
+   4405963: strength 9.18, swing 51 m (14 to 93), chi square 0.0102, dealt 0.0270
+   4700837: strength 2.70, swing 18 m (0 to 73), chi square 0.2599, dealt 0.2887
+   4810843: strength 7.75, swing 23 m (3 to 44), chi square 0.0208, dealt 0.0282
+   111666: strength 0.20, swing 0 m (0 to 208), chi square 0.9068, dealt 0.9372
+   111674: strength 2.24, swing 9 m (0 to 60), chi square 0.3257, dealt 0.3621
+   133068: strength 0.66, swing 0 m (0 to 81), chi square 0.7182, dealt 0.7425
+b. The same test aimed at other periods of the real records, 9.6 to 15.8 h, each at least one record length (5.1 days) from 12.42 and 12.0 h, then every period
+   all, far: 0 of 13 reach p .05, 0 also without the strongest
+      15.80 h 0.880/0.828, 15.32 h 0.436/0.446, 14.86 h 0.833/0.815, 14.43 h 0.898/0.943, 14.03 h 0.943/0.958, 13.64 h 0.933/0.858, 13.28 h 0.574/0.501, 12.94 h 0.254/0.224, 12.61 h 0.232/0.409, 11.46 h 0.606/0.564, 11.20 h 0.229/0.172, 10.95 h 0.172/0.097, 10.72 h 0.337/0.187, 10.49 h 0.332/0.337, 10.28 h 0.214/0.212, 10.07 h 0.292/0.229, 9.87 h 0.352/0.272, 9.68 h 0.908/0.940
+      named after the author's scan: 11.61 h 0.590/0.551, 11.80 h 0.104/0.151, 12.42 h 0.005/0.019, 13.00 h 0.091/0.083
+   Gulf, far: 0 of 13 reach p .05, 0 also without the strongest
+      15.80 h 0.905/0.853, 15.32 h 0.182/0.120, 14.86 h 0.541/0.509, 14.43 h 0.643/0.761, 14.03 h 0.865/0.958, 13.64 h 0.741/0.586, 13.28 h 0.509/0.479, 12.94 h 0.132/0.122, 12.61 h 0.097/0.102, 11.46 h 0.401/0.384, 11.20 h 0.394/0.514, 10.95 h 0.289/0.187, 10.72 h 0.479/0.514, 10.49 h 0.923/0.825, 10.28 h 0.810/0.718, 10.07 h 0.566/0.317, 9.87 h 0.367/0.384, 9.68 h 0.978/0.998
+      named after the author's scan: 11.61 h 0.284/0.223, 11.80 h 0.018/0.015, 12.42 h 0.002/0.002, 13.00 h 0.044/0.033
+c. Were the Gulf whales of spring 2007 separate cases? Distance between whales at fixes within 30 minutes, likeness of what is left of the depth at dives within 30 minutes
+   4405883 and 4405910: 7.2 common days, 519 fixes, median 6.1 km, within 5 km 36%, within 20 km 87%; depths 216 dive pairs, r -0.09
+   4405883 and 4405963: 3.1 common days, 233 fixes, median 74.1 km, within 5 km 0%, within 20 km 0%; depths 46 dive pairs, r +0.03
+   4405910 and 4405963: 3.1 common days, 190 fixes, median 73.8 km, within 5 km 0%, within 20 km 1%; depths 50 dive pairs, r -0.17
+d. The two strong whales without the days they share
+   4405883: 9.9 days, 323 dives, swing 60 m (17 to 109), dealt p 0.022
+   4405963: 6.1 days, 166 dives, swing 44 m (0 to 119), dealt p 0.198
+e. Share of the depth explained: at the tide, and the mean of other periods (what noise alone explains)
+   4405883: 5.7%, noise 0.7%, all rhythms of 24 h together 4.5%
+   4405910: 0.3%, noise 1.1%, all rhythms of 24 h together 0.5%
+   4405963: 3.4%, noise 0.7%, all rhythms of 24 h together 1.6%
+   4700837: 2.1%, noise 1.6%, all rhythms of 24 h together 3.5%
+   4810843: 2.1%, noise 0.5%, all rhythms of 24 h together 0.5%
+f. Whale 4810843 before and after it moved north past 28.7 degrees, where its authors saw it follow the sea floor (Irvine and others 2017)
+   before: 11.0 days, 283 dives, middle depth 374 m, swing 24 m (0 to 61), dealt p 0.154
+   after: 15.5 days, 313 dives, middle depth 435 m, swing 22 m (0 to 49), dealt p 0.080
+g. Telling 12.42 from 12.0 h. The usual rule asks for 14.8 days of record. Days, and the share of a 12.42 h wave that is left once 24 and 12 h are taken out
+   4405883: 13.0 days, 96%
+   4405910: 7.2 days, 51%
+   4405963: 9.2 days, 70%
+   4700837: 8.1 days, 65%
+   4810843: 26.6 days, 96%
+   111666: 5.1 days, 28%
+   111674: 7.6 days, 47%
+   133068: 12.2 days, 94%
+h. The plan's artefact at more sizes: no tide, a half-day habit by the sun whose moment is drawn anew every few days, 400 sets each, judged by the plan's four rules (my code)
+   the real whales: held True, Gulf strength at 12.42 h over the mirror period 11.61 h: 2.4
+   0 m, new moment every 3 days: HELD 0%; HELD and at least as far above the mirror as the real whales 0%
+   30 m, new moment every 3 days: HELD 8%; HELD and at least as far above the mirror as the real whales 3%
+   60 m, new moment every 2 days: HELD 16%; HELD and at least as far above the mirror as the real whales 6%
+   60 m, new moment every 3 days: HELD 25%; HELD and at least as far above the mirror as the real whales 11%
+   60 m, new moment every 4 days: HELD 17%; HELD and at least as far above the mirror as the real whales 8%
+   60 m, new moment every 5 days: HELD 8%; HELD and at least as far above the mirror as the real whales 3%
+   60 m, new moment every 7 days: HELD 0%; HELD and at least as far above the mirror as the real whales 0%
+   90 m, new moment every 3 days: HELD 32%; HELD and at least as far above the mirror as the real whales 12%
+   90 m, new moment every 5 days: HELD 9%; HELD and at least as far above the mirror as the real whales 3%

@@ -1,0 +1,31 @@
+A 0: most like whale 4, 0.94 microphones, the next 0.88; 27 of 123 clicks are of this whale
+A 1: most like whale 3, 0.11 microphones, the next 0.01; 10 of 22 clicks are of this whale
+A 2: most like whale 3, 1.12 microphones, the next 0.08, counts; 95 of 115 clicks are of this whale
+A 3: most like whale 5, 0.37 microphones, the next 0.05; 10 of 49 clicks are of this whale
+A 4: most like whale 4, 1.34 microphones, the next 0.71; 41 of 171 clicks are of this whale
+A 5: most like whale 5, 0.18 microphones, the next 0.08; 9 of 56 clicks are of this whale
+A 6: most like whale 3, 0.82 microphones, the next 0.13, counts; 114 of 134 clicks are of this whale
+A 7: most like whale 3, 0.89 microphones, the next 0.06, counts; 99 of 122 clicks are of this whale
+B 0: most like whale 1, 2.16 microphones, the next 0.80, counts; 47 of 70 clicks are of this whale
+B 1: most like whale 0, 2.92 microphones, the next 1.31, counts; 125 of 136 clicks are of this whale
+B 2: most like whale 0, 1.92 microphones, the next 0.04, counts; 144 of 155 clicks are of this whale
+C 0: most like whale 0, 1.84 microphones, the next 1.37; 231 of 327 clicks are of this whale
+E 0: most like whale 3, 0.56 microphones, the next 0.41; 35 of 63 clicks are of this whale
+E 1: most like whale 0, 1.55 microphones, the next 0.85; 307 of 366 clicks are of this whale
+E 2: most like whale 1, 1.39 microphones, the next 0.31, counts; 64 of 79 clicks are of this whale
+F 0: most like whale 3, 1.44 microphones, the next 0.09, counts; 57 of 79 clicks are of this whale
+F 1: most like whale 4, 1.42 microphones, the next 0.50, counts; 25 of 70 clicks are of this whale
+F 2: most like whale 3, 1.72 microphones, the next 0.22, counts; 61 of 64 clicks are of this whale
+F 3: most like whale 0, 0.23 microphones, the next -0.06; 9 of 9 clicks are of this whale
+
+6 pairs of a whale and a microphone count, asked for 8: too few for a verdict on rules 1 to 3
+   microphone A, whale 3: distance wrong by 6 in 100, by the guess 39; depth wrong by 205 m, by the guess 462 m
+   microphone B, whale 1: distance wrong by 4 in 100, by the guess 47; depth wrong by 266 m, by the guess 84 m
+   microphone B, whale 0: distance wrong by 6 in 100, by the guess 27; depth wrong by 123 m, by the guess 73 m
+   microphone E, whale 1: distance wrong by 18 in 100, by the guess 16; depth wrong by 203 m, by the guess 159 m
+   microphone F, whale 3: distance wrong by 2 in 100, by the guess 19; depth wrong by 327 m, by the guess 474 m
+   microphone F, whale 4: distance wrong by 18 in 100, by the guess 5; depth wrong by 341 m, by the guess 193 m
+rule 1: distance wrong by 6 (3 to 18) in 100
+rule 2: both echoes less the guess -17 (-31 to -0) in 100
+rule 3: depth, both echoes less the guess 3 (-129 to 125) m
+rule 4: 1510 of 2210 clicks are of the right whale, 68 (50 to 81) in 100 with 12 pairs of a whale and a microphone, at least 57 without any one whale or microphone: undecided

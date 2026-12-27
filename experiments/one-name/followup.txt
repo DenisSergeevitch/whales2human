@@ -1,0 +1,7 @@
+1. One other number inside one conversation, 6 codas or more, medians of its two halves within 0.10 ms
+  sw061b: every second coda 35/52 (67%); earlier half against later half 25/52 (48%)
+  other tags: every second coda 101/112 (90%); earlier half against later half 85/112 (76%)
+2. sw100b003, median pulse interval by conversation and number (3 codas or more)
+  conversation 5 number 2: 3.16 ms from 32; conversation 5 number 3: 3.17 ms from 23; conversation 6 number 1: 3.25 ms from 6; conversation 7 number 1: 3.25 ms from 5; conversation 7 number 2: 3.17 ms from 5
+3. Rows of S01 with no row of S19A on the same tag within 2 ms (all rows, before double views are removed)
+  found under another time: {('sw133a', 7446.3): 52}; all rows of sw133a in S01: 52; not found: 41

@@ -1,0 +1,4 @@
+all: 12173 trains, 6267 recordings, 85 calendar weeks; even trains in the recordings around, 10, 25, 50, 75, 90%: [ 1.  4.  7. 11. 14.]; none in 954
+six of ten clicks are its own: 1227 trains, 1019 recordings, 83 calendar weeks; even trains in the recordings around, 10, 25, 50, 75, 90%: [ 0.  1.  4.  7. 10.]; none in 187
+clear spacing: 4180 trains, 2849 recordings, 84 calendar weeks; even trains in the recordings around, 10, 25, 50, 75, 90%: [ 2.  5.  8. 12. 15.]; none in 139
+{'dep02_s1': 521, 'dep02_s3': 902, 'dep02_s6': 1267, 'dep02_s7': 190, 'dep02_s9_2': 2376, 'dep03_s1': 864, 'dep03_s3': 934, 'dep03_s6': 1649, 'dep03_s7': 210, 'dep03_s9': 808, 'dep04_s3': 1235, 'dep04_s6': 669, 'dep04_s7': 109, 'dep04_s9': 439}

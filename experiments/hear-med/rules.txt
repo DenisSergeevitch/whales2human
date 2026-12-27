@@ -1,0 +1,98 @@
+POST HOC. Same exclusions, split, library and features as the plan; other rules.
+train 3516, test 1755, test codas with a library label 1734
+test codas whose exact intervals also occur in training: 0
+
+== A. Later visits, trained on 2003-2009 ==
+mean, pooled SD
+  all test codas 1284/1755 = 0.7316 [0.6929, 0.7732]; leaving out any one date 0.7270-0.7497
+  over click count +0.5607 (lower +0.4786); tempo adds +0.2792 (lower +0.2253)
+  dates with >= 30 codas below 0.80: 13 of 20, lowest 0.4419
+  plan's lines: P1 fail  P2 pass  P3 pass  P4 fail
+  library labels 1284/1734 = 0.7405; four clicks 980/1371 = 0.7148; BAL 1029/1427 = 0.7211; HEL 255/328 = 0.7774
+  43->46 107, 43->42 63, 46->43 45; codamax < 0.90 463/783 = 0.5913; codamax >= 0.90 821/972 = 0.8447
+mean, own SD
+  all test codas 1372/1755 = 0.7818 [0.7589, 0.8103]; leaving out any one date 0.7777-0.7914
+  over click count +0.6108 (lower +0.5259); tempo adds +0.2849 (lower +0.2142)
+  dates with >= 30 codas below 0.80: 13 of 20, lowest 0.6863
+  plan's lines: P1 fail  P2 pass  P3 pass  P4 fail
+  library labels 1372/1734 = 0.7912; four clicks 1052/1371 = 0.7673; BAL 1106/1427 = 0.7751; HEL 266/328 = 0.8110
+  43->46 47, 43->42 60, 46->43 68; codamax < 0.90 501/783 = 0.6398; codamax >= 0.90 871/972 = 0.8961
+pooled cov
+  all test codas 1285/1755 = 0.7322 [0.6873, 0.7797]; leaving out any one date 0.7250-0.7516
+  over click count +0.5613 (lower +0.4924); tempo adds +0.2575 (lower +0.2134)
+  dates with >= 30 codas below 0.80: 11 of 20, lowest 0.4651
+  plan's lines: P1 fail  P2 pass  P3 pass  P4 fail
+  library labels 1285/1734 = 0.7411; four clicks 969/1371 = 0.7068; BAL 1011/1427 = 0.7085; HEL 274/328 = 0.8354
+  43->46 146, 43->42 62, 46->43 47; codamax < 0.90 461/783 = 0.5888; codamax >= 0.90 824/972 = 0.8477
+own cov
+  all test codas 1635/1755 = 0.9316 [0.9140, 0.9471]; leaving out any one date 0.9283-0.9368
+  over click count +0.7607 (lower +0.6633); tempo adds +0.3801 (lower +0.3001)
+  dates with >= 30 codas below 0.80: 0 of 20, lowest 0.8431
+  plan's lines: P1 pass  P2 pass  P3 pass  P4 pass
+  library labels 1635/1734 = 0.9429; four clicks 1287/1371 = 0.9387; BAL 1335/1427 = 0.9355; HEL 300/328 = 0.9146
+  43->46 10, 43->42 21, 46->43 5; codamax < 0.90 685/783 = 0.8748; codamax >= 0.90 950/972 = 0.9774
+1-NN
+  all test codas 1621/1755 = 0.9236 [0.9102, 0.9377]; leaving out any one date 0.9223-0.9277
+  over click count +0.7527 (lower +0.6617); tempo adds +0.4131 (lower +0.3489)
+  dates with >= 30 codas below 0.80: 0 of 20, lowest 0.8542
+  plan's lines: P1 pass  P2 pass  P3 pass  P4 pass
+  library labels 1621/1734 = 0.9348; four clicks 1285/1371 = 0.9373; BAL 1323/1427 = 0.9271; HEL 298/328 = 0.9085
+  43->46 10, 43->42 4, 46->43 17; codamax < 0.90 676/783 = 0.8633; codamax >= 0.90 945/972 = 0.9722
+5-NN
+  all test codas 1625/1755 = 0.9259 [0.9142, 0.9387]; leaving out any one date 0.9236-0.9289
+  over click count +0.7550 (lower +0.6659); tempo adds +0.3835 (lower +0.3228)
+  dates with >= 30 codas below 0.80: 0 of 20, lowest 0.8611
+  plan's lines: P1 pass  P2 pass  P3 pass  P4 pass
+  library labels 1625/1734 = 0.9371; four clicks 1286/1371 = 0.9380; BAL 1324/1427 = 0.9278; HEL 301/328 = 0.9177
+  43->46 3, 43->42 3, 46->43 29; codamax < 0.90 684/783 = 0.8736; codamax >= 0.90 941/972 = 0.9681
+
+== B. Training years only: each 2003-2009 area-date scored from the other dates ==
+mean, pooled SD  2649/3516 = 0.7534
+mean, own SD     2785/3516 = 0.7921
+pooled cov       2751/3516 = 0.7824
+own cov          3184/3516 = 0.9056
+1-NN             3158/3516 = 0.8982
+5-NN             3150/3516 = 0.8959
+
+== C. Spread of the four-click library types, training codas (SD) ==
+type    n  ICI1/D  ICI2/D  ICI3/D  log D
+41     256  0.022   0.020   0.029   0.094
+42     298  0.032   0.025   0.027   0.121
+43     323  0.034   0.028   0.054   0.201
+44      79  0.044   0.035   0.049   0.238
+45     196  0.022   0.031   0.045   0.114
+46     159  0.066   0.090   0.091   0.227
+47     344  0.047   0.055   0.096   0.354
+48      70  0.017   0.016   0.024   0.106
+49     433  0.017   0.017   0.033   0.094
+pooled      0.035   0.039   0.057   0.196
+
+== D. Absolute intervals instead of rhythm and tempo, later visits ==
+mean, pooled SD  1181/1755 = 0.6729
+mean, own SD     1338/1755 = 0.7624
+pooled cov       1275/1755 = 0.7265
+own cov          1658/1755 = 0.9447
+1-NN             1616/1755 = 0.9208
+5-NN             1627/1755 = 0.9271
+
+== E. Nearest neighbours under other feature scalings, later visits ==
+1-NN, pooled within-type SD (used above): 1621/1755 = 0.9236
+1-NN, SD of all codas: 1614/1755 = 0.9197
+1-NN, no scaling: 1602/1755 = 0.9128
+5-NN, pooled within-type SD (used above): 1625/1755 = 0.9259
+5-NN, SD of all codas: 1609/1755 = 0.9168
+5-NN, no scaling: 1587/1755 = 0.9043
+
+== F. One area to the other, all years ==
+BAL -> HEL  mean, pooled SD  library labels 510/592 = 0.8615; all codas 510/2538 = 0.2009
+BAL -> HEL  mean, own SD     library labels 520/592 = 0.8784; all codas 520/2538 = 0.2049
+BAL -> HEL  pooled cov       library labels 520/592 = 0.8784; all codas 520/2538 = 0.2049
+BAL -> HEL  own cov          library labels 543/592 = 0.9172; all codas 543/2538 = 0.2139
+BAL -> HEL  1-NN             library labels 574/592 = 0.9696; all codas 574/2538 = 0.2262
+BAL -> HEL  5-NN             library labels 571/592 = 0.9645; all codas 571/2538 = 0.2250
+HEL -> BAL  mean, pooled SD  library labels 1273/1708 = 0.7453; all codas 1273/2733 = 0.4658
+HEL -> BAL  mean, own SD     library labels 1414/1708 = 0.8279; all codas 1414/2733 = 0.5174
+HEL -> BAL  pooled cov       library labels 1310/1708 = 0.7670; all codas 1310/2733 = 0.4793
+HEL -> BAL  own cov          library labels 1526/1708 = 0.8934; all codas 1526/2733 = 0.5584
+HEL -> BAL  1-NN             library labels 1410/1708 = 0.8255; all codas 1410/2733 = 0.5159
+HEL -> BAL  5-NN             library labels 1369/1708 = 0.8015; all codas 1369/2733 = 0.5009

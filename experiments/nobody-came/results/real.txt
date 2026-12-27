@@ -1,0 +1,7 @@
+T-2752 no 122 scored, mirror 118, missing +0.124 (+0.028 to +0.219), mirror +0.030
+T-2769 loss 752 scored, mirror 713, missing +0.238 (+0.150 to +0.324), mirror +0.095
+T-2672 no 85 scored, mirror 77, missing +0.067 (-0.113 to +0.234), mirror +0.031
+T-2706 no 757 scored, mirror 775, missing +0.008 (-0.150 to +0.144), mirror +0.027
+T-2757 no 106 scored, mirror 94, missing +0.068 (-0.054 to +0.179), mirror -0.079
+T-2774 no 516 scored, mirror 352, missing -0.009 (-0.110 to +0.093), mirror +0.054
+T-2777 no 160 scored, mirror 155, missing +0.086 (+0.017 to +0.155), mirror +0.002

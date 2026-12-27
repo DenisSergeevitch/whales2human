@@ -1,0 +1,8 @@
+panel,events,names,candidates,aligned,unique,before_credit,used,switches,shared_lines,both_positive
+ledger,70,2,60,60,60,45,23,19,46,6
+mapped,70,2,60,60,60,45,23,19,46,6
+conflicts,6,2,6,6,6,6,0,0,0,6
+offers,3,2,3,3,3,3,0,0,0,3
+late5R1,3,2,3,3,3,3,0,0,0,3
+base,58,2,58,58,58,45,23,19,46,6
+base_conflicts,6,2,6,6,6,6,0,0,0,6

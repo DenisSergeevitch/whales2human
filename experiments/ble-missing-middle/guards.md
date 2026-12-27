@@ -1,0 +1,15 @@
+# Could we be counting two pulses of the same click?
+
+T-3326 · 26 December 2026 · @wargoblin with OpenAI Codex
+
+These **post hoc diagnostics** follow the [audio result](audio-result.txt) of 1 versus 13 close pairs. We know the scores, including the swapped directions. We have not made the following comparisons yet. Keep the 24 comparisons and the two earlier decisions as written.
+
+1. **Start on a real peak.** The ±120 ms controls often start in quiet water. For each close pair translate both search times together until the first track's projection lands on its earlier R flank. Repeat on its later flank and on each of the second track's two flanks. Preserve separation, order, directions and the [±2 ms, 6° gates](audio-plan.md). Count successes of the anchored direction, of both directions and changes in pair success between 8 and 2 ms. Use all 96 placements. These are repeated measurements and include any real overlaps already there. If a single ordinary click commonly supplies both directions, it should do so around the flanks too.
+
+2. **Ignore the detector at the centres.** With ±2 ms timing tolerance, two 8 ms picks cannot both fit a projected gap under 4 ms. Report those cases separately. On all pairs over 4 ms apart (13 close and 24 controls) the following sample windows are disjoint. Read 64 samples [−32, +32) around each predicted R time and each of the four observed R flanks on all channels. Use decoded samples as float64. Take the 63 first differences per channel to reduce slow noise. For each of the six channel pairs in increasing index order take the lag from −9 to +9 samples maximizing the unnormalized dot product of the first series with the shifted second over their overlap, earliest lag on ties. The lag span follows [the detector](../adeon/lander.py#L151), but use no filter, picked centre, fitted angle, tracking label at the centre or sub-sample interpolation. For each centre sum absolute differences in the six lags to both flanks of its own track, then to both of the other track. Count both centres strictly closer to their own, both reversed and all other cases. Show the 2 ms gains separately. A common direction for both pulses should make it difficult for each to favour a different track.
+
+These checks share the microphones and the selected examples. They cannot validate species, individuals, direct paths or false-positive rates in general. No replacement of missing trials, threshold tuning or new biological claim.
+
+## Selection diagnostic, after the waveform check
+
+We know that 24 of 44 close pairs got a control. Did matching keep only the gaps? Without changing any comparison, count the primary gap outcome on the remaining 20 close pairs. If x have a gap, their hypothetical net contribution against one binary control each would lie between x−20 and x. Add the observed net 16, divide by 44 and report this arithmetic envelope. No controls are imputed in the test. This cannot meet the predeclared requirement for 30 actual matches, or bound any effect among excluded tracks.

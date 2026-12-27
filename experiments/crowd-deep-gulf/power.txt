@@ -1,0 +1,5 @@
+planted +0.0%: found +0.01, width 1.1, planted value inside 93%; held 1%, held for all, not for the clean ones 3%, not seen, and the claimed size excluded 93%, the opposite 3%
+planted -0.5%: found -0.48, width 1.1, planted value inside 96%; held 10%, held for all, not for the clean ones 30%, not seen, and the claimed size excluded 60%
+planted -1.0%: found -0.98, width 1.1, planted value inside 94%; held 37%, held for all, not for the clean ones 55%, not seen, and the claimed size excluded 8%
+planted -1.4%: found -1.37, width 1.1, planted value inside 92%; held 66%, held for all, not for the clean ones 34%
+planted -2.3%: found -2.29, width 1.1, planted value inside 92%; held 97%, held for all, not for the clean ones 3%

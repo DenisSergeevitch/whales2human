@@ -1,0 +1,225 @@
+{
+ "any_disputed_coda_given_to_the_other_voice": {
+  "changes_max": 147,
+  "changes_min": 146,
+  "gain_above_zero": 0,
+  "gain_max": -0.00039626162307538135,
+  "gain_min": -0.0028483404783521534,
+  "readings": 512
+ },
+ "changes_in_the_two_clips": [
+  {
+   "A_starts": 132.73774999999998,
+   "clip": "sw140a_Coda_15",
+   "cue": 1,
+   "disputed_in_any_coda_used": false,
+   "disputed_in_pair": false,
+   "disputed_in_pair_or_cue": false,
+   "gain": -0.38090259877558963,
+   "overlap": 1
+  },
+  {
+   "A_starts": 141.48336693548387,
+   "clip": "sw140a_Coda_15",
+   "cue": 1,
+   "disputed_in_any_coda_used": false,
+   "disputed_in_pair": false,
+   "disputed_in_pair_or_cue": false,
+   "gain": -0.17247707817916036,
+   "overlap": 1
+  },
+  {
+   "A_starts": 146.71128333333334,
+   "clip": "sw140a_Coda_15",
+   "cue": 1,
+   "disputed_in_any_coda_used": false,
+   "disputed_in_pair": false,
+   "disputed_in_pair_or_cue": false,
+   "gain": -0.27358655202267057,
+   "overlap": 1
+  },
+  {
+   "A_starts": 14.708666666666668,
+   "clip": "sw140a_Coda_16",
+   "cue": 1,
+   "disputed_in_any_coda_used": false,
+   "disputed_in_pair": false,
+   "disputed_in_pair_or_cue": false,
+   "gain": 0.32669778012734496,
+   "overlap": 0
+  },
+  {
+   "A_starts": 19.781399999999998,
+   "clip": "sw140a_Coda_16",
+   "cue": 0,
+   "disputed_in_any_coda_used": false,
+   "disputed_in_pair": false,
+   "disputed_in_pair_or_cue": false,
+   "gain": -0.16722042571682944,
+   "overlap": 0
+  },
+  {
+   "A_starts": 124.97285000000002,
+   "clip": "sw140a_Coda_16",
+   "cue": 0,
+   "disputed_in_any_coda_used": true,
+   "disputed_in_pair": false,
+   "disputed_in_pair_or_cue": false,
+   "gain": -0.2508819103793791,
+   "overlap": 0
+  }
+ ],
+ "disputed_rows_end": {
+  "sw140a_Coda_15": 45.50956666666667,
+  "sw140a_Coda_16": 111.75256666666667
+ },
+ "fit_without_changes_that_use_a_coda_credited_to_two_S01_wearers": {
+  "codas": 90,
+  "cue_weight": -0.8617558497075706,
+  "may_as_scored": {
+   "by_date": {
+    "2018-05-20": -0.009461323504304587,
+    "2018-05-23": 0.017247210673486373
+   },
+   "ci_clips": [
+    -0.042213075263446725,
+    0.051928006569890994
+   ],
+   "gain": -0.0021936951566063657,
+   "n": 147,
+   "overlaps": 62,
+   "planned_rule_reads": "FAILED"
+  },
+  "may_disputed_dropped": {
+   "by_date": {
+    "2018-05-20": -0.007189920193818745,
+    "2018-05-23": 0.017247210673486373
+   },
+   "ci_clips": [
+    -0.04055805512453223,
+    0.05499698579071606
+   ],
+   "gain": -0.0004948158466118606,
+   "n": 146,
+   "overlaps": 62,
+   "planned_rule_reads": "FAILED"
+  },
+  "may_without_both_clips": {
+   "by_date": {
+    "2018-05-20": -0.0008471594317887977,
+    "2018-05-23": 0.017247210673486373
+   },
+   "ci_clips": [
+    -0.03428596037702378,
+    0.06483572174176248
+   ],
+   "gain": 0.004285995208005581,
+   "n": 141,
+   "overlaps": 59,
+   "planned_rule_reads": "UNDECIDED"
+  },
+  "n_dev": 1017
+ },
+ "listed_rows": {
+  "sw140a_Coda_15": [
+   3,
+   4,
+   5
+  ],
+  "sw140a_Coda_16": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ]
+ },
+ "may": {
+  "as_scored": {
+   "by_date": {
+    "2018-05-20": -0.00925715344949216,
+    "2018-05-23": 0.0170444827936819
+   },
+   "ci_clips": [
+    -0.04189065326423518,
+    0.051948267906199386
+   ],
+   "gain": -0.0021002456282203045,
+   "n": 147,
+   "overlaps": 62,
+   "planned_rule_reads": "FAILED"
+  },
+  "changes_that_use_a_disputed_coda_dropped": {
+   "by_date": {
+    "2018-05-20": -0.006977674610530957,
+    "2018-05-23": 0.0170444827936819
+   },
+   "ci_clips": [
+    -0.040108881417024685,
+    0.05499847871609681
+   ],
+   "gain": -0.00039626162307537793,
+   "n": 146,
+   "overlaps": 62,
+   "planned_rule_reads": "FAILED"
+  },
+  "disputed_rows_deleted_before_building": {
+   "by_date": {
+    "2018-05-20": -0.006977674610530957,
+    "2018-05-23": 0.0170444827936819
+   },
+   "ci_clips": [
+    -0.040108881417024685,
+    0.05499847871609681
+   ],
+   "gain": -0.00039626162307537793,
+   "n": 146,
+   "overlaps": 62,
+   "planned_rule_reads": "FAILED"
+  },
+  "without_both_clips": {
+   "by_date": {
+    "2018-05-20": -0.0007143033084096705,
+    "2018-05-23": 0.0170444827936819
+   },
+   "ci_clips": [
+    -0.034142102214970216,
+    0.06494664699029463
+   ],
+   "gain": 0.004323650195729786,
+   "n": 141,
+   "overlaps": 59,
+   "planned_rule_reads": "UNDECIDED"
+  },
+  "without_clip_15": {
+   "by_date": {
+    "2018-05-20": -0.0015725883665215425,
+    "2018-05-23": 0.0170444827936819
+   },
+   "ci_clips": [
+    -0.03383452256536682,
+    0.060957791019809464
+   ],
+   "gain": 0.003598820289090526,
+   "n": 144,
+   "overlaps": 59,
+   "planned_rule_reads": "UNDECIDED"
+  },
+  "without_clip_16": {
+   "by_date": {
+    "2018-05-20": -0.008645296760834588,
+    "2018-05-23": 0.0170444827936819
+   },
+   "ci_clips": [
+    -0.04411567948025532,
+    0.05204581789834666
+   ],
+   "gain": -0.0015092468845800092,
+   "n": 144,
+   "overlaps": 62,
+   "planned_rule_reads": "FAILED"
+  }
+ },
+ "note": "POST HOC, after result.json and a second review"
+}

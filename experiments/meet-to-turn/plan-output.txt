@@ -1,0 +1,6 @@
+144 pair-hours within 5 km with both depths, 12 pairs, 29 blocks; minutes up together in the two hours: quartiles [ 0.   5.3 10.1 14.1 64.9] ; under one minute 12%
+  agreement 0.7 when up together much, 0.7 when little: found in 7% of 300 seas
+  agreement 0.8 when up together much, 0.5 when little: found in 100% of 300 seas
+  agreement 0.8 when up together much, 0.4 when little: found in 100% of 300 seas
+  agreement 0.85 when up together much, 0.3 when little: found in 100% of 300 seas
+  agreement 0.9 when up together much, 0 when little: found in 100% of 300 seas

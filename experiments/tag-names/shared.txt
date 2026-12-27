@@ -1,0 +1,5 @@
+sw15_061b sw15_061c: foretold 3832 s, most runs that agree 259 at 3833.84 s; at 102 other shifts middle 6, most 9, as many in 0%
+sw15_090a sw15_090b: foretold 1449 s, most runs that agree 247 at 1449.80 s; at 102 other shifts middle 5, most 10, as many in 0%
+sw15_078a sw15_078b: foretold 1220 s, most runs that agree 4 at 1210.96 s; at 102 other shifts middle 4, most 7, as many in 74%
+sw15_061a sw15_061b: foretold 4986 s, most runs that agree 3 at 4988.85 s; at 102 other shifts middle 3, most 6, as many in 77%
+sw15_061a sw15_061c: foretold 8818 s, most runs that agree 4 at 8812.60 s; at 102 other shifts middle 4, most 8, as many in 74%

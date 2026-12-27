@@ -1,0 +1,228 @@
+3674458 FLAC and 791035 WAV files in 179 folders. Could not be compared: 0
+
+FLAC beside FLAC, length and MD5 of all samples: 56 sounds in 542 files
+   439 files: one value throughout 0
+           9 aeon4/aeon_aeon4_amar509.1.512000
+         430 wil/adeon_wil_amar504.1.512
+   5 files: one value throughout 192
+           2 aeon5/aeon_aeon5_amar501.1.512000
+           3 wil/aeon_wil_amar371.1.512000
+   98 files: same name in two folders 
+          64 chb/adeon_chb_amar493.1
+          34 chb/adeon_chb_amar507.1
+
+WAV beside WAV, length and first 960 bytes of samples: 1 sounds in 2 files. 1 more begin with one value repeated and are not compared
+   flat   aeon/audio/aeon3/aeon_aeon3_amar495.1.512000/audio/AMAR495.20220112T143018Z.wav
+        1 OTHER NAME: vac/amar510.1.16
+
+WAV beside FLAC: 265001 WAV files have a FLAC file of the same name in the same folder, 526033 have none
+   whole sound of 1792 WAV files, 64 spread evenly over each folder with 100 or more. Its MD5 is that of
+      aeon1/aeon_aeon1_amar511.1-2-3-4.16000: 64 none
+      aeon1/aeon_aeon1_amar511.1.16000: 64 none
+      aeon1/aeon_aeon1_amar511.1.512000: 64 none
+      aeon2-ecs/aeon_aeon2-ecs_amar705.1-2-3-4.16000: 64 the FLAC file of the same name
+      aeon2/aeon_aeon2_amar507.1.16000: 64 none
+      aeon2/aeon_aeon2_amar507.1.512000: 64 the FLAC file of the same name
+      aeon3-geb/aeon_aeon3-geb_amar679.1.512000: 64 the FLAC file of the same name
+      aeon3/aeon_aeon3_amar495.1-2-3-4.16000: 64 none
+      aeon3/aeon_aeon3_amar495.1.16000: 37 none, 27 the FLAC file of the same name
+      aeon3/aeon_aeon3_amar495.1.512000: 64 the FLAC file of the same name
+      aeon3/aeon_aeon3_amar509.1.16000: 38 none, 26 the FLAC file of the same name
+      aeon4-job/aeon_aeon4-job_amar929.1.16000: 64 the FLAC file of the same name
+      aeon4/aeon_aeon4_amar504.1-2-3-4.16000: 64 none
+      aeon4/aeon_aeon4_amar504.1.16000: 64 none
+      aeon4/aeon_aeon4_amar504.1.512000: 64 none
+      aeon4/aeon_aeon4_amar679.1.16000: 38 none, 26 the FLAC file of the same name
+      aeon5-wib/aeon_aeon5-wib_amar696.1-2-3-4.16000: 64 none
+      aeon5-wib/aeon_aeon5-wib_amar696.1-2-3-4.2000: 64 none
+      aeon5-wib/aeon_aeon5-wib_amar696.1.16000: 63 none, 1 the FLAC file of the same name
+      aeon5-wib/aeon_aeon5-wib_amar696.1.512000: 64 none
+      aeon5/aeon_aeon5_amar378.1.16000: 39 none, 25 the FLAC file of the same name
+      aeon5/aeon_aeon5_amar510.1-2-3-4.16000: 64 none
+      aeon5/aeon_aeon5_amar510.1.16000: 64 none
+      aeon5/aeon_aeon5_amar510.1.512000: 64 none
+      chb/adeon_chb_amar507.1-2-3-4.16: 64 the FLAC file of the same name
+      hat/adeon_hat_amar501.1-2-3-4.16: 64 the FLAC file of the same name
+      hat/adeon_hat_amar501.1.16: 64 the FLAC file of the same name
+      hat/adeon_hat_amar501.1.512: 64 the FLAC file of the same name
+
+files by folder (FLAC, WAV, SHA-256 of the sorted lines name,kind,samples,key):
+    26880      0 f2a7f16b8cfe80bb aeon1-nec/aeon_aeon1-nec_amar370.1-2-3-4.16000
+    17920      0 4130368a1ddc5df6 aeon1-nec/aeon_aeon1-nec_amar370.1.16000
+    53761      0 aa0de26411447774 aeon1-nec/aeon_aeon1-nec_amar370.1.512000
+    26884      0 efbf1f14c2ef1b11 aeon1-nec/aeon_aeon1-nec_amar700.1-2-3-4.16000
+    44808      0 b6ea95e8faeebac4 aeon1-nec/aeon_aeon1-nec_amar700.1.16000
+    53773      0 3c17233ff9520215 aeon1-nec/aeon_aeon1-nec_amar700.1.512000
+        0  28739 a3173bc8cad159cc aeon1/aeon_aeon1_amar511.1-2-3-4.16000
+        0  47899 0d4e63233c32eebb aeon1/aeon_aeon1_amar511.1.16000
+        0  57479 8a17a9076a07ac16 aeon1/aeon_aeon1_amar511.1.512000
+    26321      0 553c455881a29380 aeon2-ecs/aeon_aeon2-ecs_amar507.1-2-3-4.16000
+    17546      0 f6069a438ca7fe51 aeon2-ecs/aeon_aeon2-ecs_amar507.1.16000
+    52642      0 ee8ffc8b9c2aae8e aeon2-ecs/aeon_aeon2-ecs_amar507.1.512000
+    26880   1008 0ecddb73d16f1ed7 aeon2-ecs/aeon_aeon2-ecs_amar705.1-2-3-4.16000
+    44801      0 e4c72dcc684dbfc0 aeon2-ecs/aeon_aeon2-ecs_amar705.1.16000
+    53765      0 55ca031c3224a32f aeon2-ecs/aeon_aeon2-ecs_amar705.1.512000
+    28783      0 3e9801d43a1025e9 aeon2/aeon_aeon2_amar507.1-2-3-4.16000
+        0  47973 687f60eb3ad20544 aeon2/aeon_aeon2_amar507.1.16000
+    57566  38185 63a3d389a0e62479 aeon2/aeon_aeon2_amar507.1.512000
+    26884      0 b9714dd23eaa673a aeon3-geb/aeon_aeon3-geb_amar501.1-2-3-4.16000
+    17923      0 8c9be61ab163a266 aeon3-geb/aeon_aeon3-geb_amar501.1.16000
+    53773      0 56fb0fefe1c21b6b aeon3-geb/aeon_aeon3-geb_amar501.1.512000
+    26901      0 612ebc5bd779007d aeon3-geb/aeon_aeon3-geb_amar679.1-2-3-4.16000
+    44835      0 22b9d65bfae9678b aeon3-geb/aeon_aeon3-geb_amar679.1.16000
+    53810    465 af44a63b9114b919 aeon3-geb/aeon_aeon3-geb_amar679.1.512000
+        0  12506 856e262bfccd7f8e aeon3/aeon_aeon3_amar495.1-2-3-4.16000
+     8338  20844 0046cbbd35417a47 aeon3/aeon_aeon3_amar495.1.16000
+    25014  25014 3406151f2fbc7942 aeon3/aeon_aeon3_amar495.1.512000
+        1      0 cf3b257ea15091bd aeon3/aeon_aeon3_amar495.2.16000
+        1      0 55d1808c7ecd86a0 aeon3/aeon_aeon3_amar495.3.16000
+        1      0 d4597488ed1149b0 aeon3/aeon_aeon3_amar495.4.16000
+    28727      0 1b3029d1c67c70a1 aeon3/aeon_aeon3_amar509.1-2-3-4.16000
+    19152  47876 a703fc273d69515d aeon3/aeon_aeon3_amar509.1.16000
+    57454      0 a4ca0ac73559cab3 aeon3/aeon_aeon3_amar509.1.512000
+    26923      0 fba1c758173f6cac aeon4-job/aeon_aeon4-job_amar929.1-2-3-4.16000
+    44872  39271 1296a5e4085b9e62 aeon4-job/aeon_aeon4-job_amar929.1.16000
+    53853      0 9e062a87f583ae01 aeon4-job/aeon_aeon4-job_amar929.1.512000
+        0  24121 a1c7051ed6325182 aeon4/aeon_aeon4_amar504.1-2-3-4.16000
+        0  40201 eefdb6e838dcdcda aeon4/aeon_aeon4_amar504.1.16000
+        0  48239 e439b7aa029e9fee aeon4/aeon_aeon4_amar504.1.512000
+    13728      0 17f03dfc0fdae214 aeon4/aeon_aeon4_amar509.1-2-3-4.16000
+     9153      0 bdf87fce48114149 aeon4/aeon_aeon4_amar509.1.16000
+    27450      0 011b2d0f576f71f5 aeon4/aeon_aeon4_amar509.1.512000
+    14049      0 f4caa874814eec76 aeon4/aeon_aeon4_amar679.1-2-3-4.16000
+     9367  23416 1834de9824055006 aeon4/aeon_aeon4_amar679.1.16000
+    13526      0 bbaabdbc29c77129 aeon4/aeon_aeon4_amar679.1.512000
+    26883      0 d733cbd24f7f492e aeon5-wib/aeon_aeon5-wib_amar504.1-2-3-4.16000
+    17922      0 1a7a395b78c38978 aeon5-wib/aeon_aeon5-wib_amar504.1.16000
+    53770      0 c0febc513cb4038c aeon5-wib/aeon_aeon5-wib_amar504.1.512000
+        0  26894 7eac89d52892bb83 aeon5-wib/aeon_aeon5-wib_amar696.1-2-3-4.16000
+        0  26891 a89c732f044a8023 aeon5-wib/aeon_aeon5-wib_amar696.1-2-3-4.2000
+      811  44826 393e8fcebfc3c22e aeon5-wib/aeon_aeon5-wib_amar696.1.16000
+        0  53800 3b1a85d7dc65d68c aeon5-wib/aeon_aeon5-wib_amar696.1.512000
+    12387      0 d2ddcfc5693d34e8 aeon5/aeon_aeon5_amar378.1-2-3-4.16000
+     8259  15415 4ec445e802f0fcc8 aeon5/aeon_aeon5_amar378.1.16000
+    24778      0 09b8efa93a7c4d63 aeon5/aeon_aeon5_amar378.1.512000
+        1      0 3ee7ffc1b95addcf aeon5/aeon_aeon5_amar378.2.16000
+        1      0 d3c58424f361d1ad aeon5/aeon_aeon5_amar378.3.16000
+        1      0 d2d0c336cdd20ed0 aeon5/aeon_aeon5_amar378.4.16000
+      741      0 93f5452be53e0934 aeon5/aeon_aeon5_amar501.1-2-3-4.16000
+     7457      0 a5e8120dab643325 aeon5/aeon_aeon5_amar501.1.16000
+    22370      0 6d44bff9e3c25231 aeon5/aeon_aeon5_amar501.1.512000
+        0    639 2ae818eebd18231d aeon5/aeon_aeon5_amar510.1-2-3-4.16000
+        0   1066 603b2c377ab37058 aeon5/aeon_aeon5_amar510.1.16000
+        0   1015 58ab651f7bebd7ec aeon5/aeon_aeon5_amar510.1.512000
+    27012      0 26c3069b2630bd21 ble/adeon_ble_amar384.1-2-3-4.16
+    18011      0 b6ef76ad764707fc ble/adeon_ble_amar384.1.16
+    54028      0 fd6ae310c0f74570 ble/adeon_ble_amar384.1.512
+    26424      0 2de5684a34cd91d6 ble/adeon_ble_amar501.1
+    13212      0 646725cd9aad4557 ble/adeon_ble_amar501.2tr
+    13212      0 1b62bc22fbc30ebe ble/adeon_ble_amar501.3
+    13212      0 337e42c286ef0191 ble/adeon_ble_amar501.4
+    13212      0 87f8b424019bfd41 ble/adeon_ble_amar501.9
+    10711      0 50b9acbca6d7cdee ble/adeon_ble_amar508.1
+    10711      1 4da977884af6a466 ble/adeon_ble_amar508.2
+    10711      1 c0cd2de5ed5eb0a2 ble/adeon_ble_amar508.3
+    10711      1 c1894d9e0a4f0783 ble/adeon_ble_amar508.4
+    10710      0 afb987717bb93250 ble/adeon_ble_amar508.9
+    28848      0 3db453f35268dc2a ble/adeon_ble_amar705.1-2-3-4.16
+    19233      0 9b2119c4db14358a ble/adeon_ble_amar705.1.16
+    57698      0 4c83cc6185884f4c ble/adeon_ble_amar705.1.512
+    10394      0 ab819b70d2263473 chb/adeon_chb_amar493.1
+    10362      0 498c05d8c2f509c5 chb/adeon_chb_amar493.2
+    10362      0 95db0f2bd19c0819 chb/adeon_chb_amar493.3
+    10362      0 56b4de65aef58bdc chb/adeon_chb_amar493.4
+    10361      0 9bfd08be8cd1cca4 chb/adeon_chb_amar493.9
+    26344      0 8acbad550f67081e chb/adeon_chb_amar507.1
+    25933  25928 57d682b6cc190ec5 chb/adeon_chb_amar507.1-2-3-4.16
+    17289      0 71f8bf1f5dc092f6 chb/adeon_chb_amar507.1.16
+    51863      0 ca66f6056cd53e19 chb/adeon_chb_amar507.1.512
+    13164      0 63bed6e1504042a2 chb/adeon_chb_amar507.2
+    13162      0 6dc561b5ab9c3130 chb/adeon_chb_amar507.3
+    13164      0 4f53072a087b468c chb/adeon_chb_amar507.4
+    13163      0 6078a18a745cfe90 chb/adeon_chb_amar507.9
+    28837      0 f27a87efccb96427 chb/adeon_chb_amar706.1-2-3-4.16
+    19226      0 32613b899bd63dba chb/adeon_chb_amar706.1.16
+    57682      0 78a849b4a9c98200 chb/adeon_chb_amar706.1.512
+    28842      0 2521842718adfb98 hat/adeon_hat_amar378.1-2-3-4.16
+    19229      0 0a6770b3457e4d60 hat/adeon_hat_amar378.1.16
+    57691      0 e71f27f1a74c6d57 hat/adeon_hat_amar378.1.512
+    10509      1 c5a2c8aff4131b7c hat/adeon_hat_amar381.1
+    10508      2 80ebf0af8beabbe6 hat/adeon_hat_amar381.2
+    10508      2 d5a3909dc3583f51 hat/adeon_hat_amar381.3
+    10508      2 4295f9e1c41ecd5b hat/adeon_hat_amar381.4
+    10508      1 f6cc16a9c64e35b4 hat/adeon_hat_amar381.9
+    24906  24899 b32b293a916303fa hat/adeon_hat_amar501.1-2-3-4.16
+    16606  16600 6042b65d01d73aef hat/adeon_hat_amar501.1.16
+    49814  49798 331a66b382b9f503 hat/adeon_hat_amar501.1.512
+    28245      0 3f9fc30883d22dae hat/adeon_hat_amar509.1
+    14123      0 3208d513ed7eb5ea hat/adeon_hat_amar509.2
+    14123      0 cb9319e63149b11e hat/adeon_hat_amar509.3
+    14123      0 cfd9223abc25dd39 hat/adeon_hat_amar509.4
+    14122      0 f63c2974d402f921 hat/adeon_hat_amar509.9
+    10642      0 9c539b91a3b18c52 jax/adeon_jax_amar494.1
+    10642      0 2e2f4768fb23af25 jax/adeon_jax_amar494.2
+    10642      0 30ec49d11f5b5e39 jax/adeon_jax_amar494.3
+    10642      0 93a8fe05234bba29 jax/adeon_jax_amar494.4
+    10644      0 c912f21e777c3bb2 jax/adeon_jax_amar494.9
+    22060      0 a03ac8428979ded8 jax/adeon_jax_amar495.1-2-3-4.16
+    16123      0 4ff268c6944afaa5 jax/adeon_jax_amar495.1.16
+    48367      0 adb14b6a9f887f60 jax/adeon_jax_amar495.1.512
+    26406      0 9c9a8c8978331f7d jax/adeon_jax_amar504.1
+    13203      0 9079484cd3b6d5c3 jax/adeon_jax_amar504.2
+    13203      0 0f1393362f05138a jax/adeon_jax_amar504.3
+    13203      0 dc26c5bfa2d6559e jax/adeon_jax_amar504.4
+    13197      0 7b35eb93b74fbbdd jax/adeon_jax_amar504.9
+    27005      0 a5df829f56ae939e jax/adeon_jax_amar511.1-2-3-4.16
+    18004      0 b1be68583709e8aa jax/adeon_jax_amar511.1.16
+    54023      0 4b853b52be46a433 jax/adeon_jax_amar511.1.512
+    10030      2 76ca3288da6eb778 sav/adeon_sav_amar505.1
+    10030      2 10b04cc85501195b sav/adeon_sav_amar505.2
+    10030      2 89f18939e96b9546 sav/adeon_sav_amar505.3
+    10030      2 65bb5b6116ad05da sav/adeon_sav_amar505.4
+     9876      0 0aa9e5fafc743951 sav/adeon_sav_amar505.9
+    25262      0 b41ce3fa779d6084 sav/adeon_sav_amar509.1-2-3-4.16
+    16844      0 a2445c27ab788ee6 sav/adeon_sav_amar509.1.16
+    50527      0 7412e1d84755ad6f sav/adeon_sav_amar509.1.512
+    27289      0 a2674707e008c2fc sav/adeon_sav_amar510.1
+    13645      0 47a4e5c187b24f72 sav/adeon_sav_amar510.2
+    13645      0 6f567e3bd9b3c59e sav/adeon_sav_amar510.3
+    13647      0 f5bf41699926f1cc sav/adeon_sav_amar510.4
+    13644      0 ee115067021751a5 sav/adeon_sav_amar510.9
+    28848      0 4fab1664b418920e sav/adeon_sav_amar679.1-2-3-4.16
+    19231      0 90f88c9fd923721e sav/adeon_sav_amar679.1.16
+    57704      0 b413bc1dbb12dfe1 sav/adeon_sav_amar679.1.512
+    13447      0 cc5d2247d5f21100 vac/adeon_vac_amar375.1
+    13447      0 2b24cb3f5788c7c1 vac/adeon_vac_amar375.2
+    13447      0 e8af23eb2f3c6519 vac/adeon_vac_amar375.3
+    26894      0 4c9a727746ea9a3f vac/adeon_vac_amar375.5
+    13447      0 bfc261671f6f6586 vac/adeon_vac_amar375.9
+    10431      1 8240b0702d15c94e vac/adeon_vac_amar506.1
+    10432      1 a0ac8d819b6396b9 vac/adeon_vac_amar506.2
+    10431      1 4d4d55bc6de07160 vac/adeon_vac_amar506.3
+    10431      1 d0d49178fa76ba06 vac/adeon_vac_amar506.4
+    10432      0 0261703e6b01b69b vac/adeon_vac_amar506.9
+    19784      0 a8aa6972301902c9 vac/adeon_vac_amar510.1-2-3-4.16
+    13190      0 1530d1157e73e010 vac/adeon_vac_amar510.1.16
+    39564      0 60fbacb8122fc4a8 vac/adeon_vac_amar510.1.512
+    17782      2 663e956df3ae64b1 vac/amar510.1-2-3-4.16
+    11858      3 4be7f1056b034697 vac/amar510.1.16
+    35567      0 40f078f5565c8687 vac/amar510.1.512
+    10632      0 d924e35715746b62 wil/adeon_wil_amar379.1
+    10632      0 92369d783c24aa20 wil/adeon_wil_amar379.2
+    10632      0 766f08ede831c51c wil/adeon_wil_amar379.3
+    10632      0 d569e6cc83d91d9e wil/adeon_wil_amar379.4
+    10629      0 59155917beda9d6d wil/adeon_wil_amar379.9
+    25059      0 5af30c96af499717 wil/adeon_wil_amar504.1-2-3-4.16
+    16706      0 d0c892ac7cdb7d3d wil/adeon_wil_amar504.1.16
+    50117      0 de4c1c8b2780f8d4 wil/adeon_wil_amar504.1.512
+    27700      0 ae036a2f675a7b61 wil/adeon_wil_amar511.1
+    13850      0 51325cdeea41593d wil/adeon_wil_amar511.2
+    13850      0 41c5e676df421a32 wil/adeon_wil_amar511.3
+    13850      0 ff0ed0f188e9513b wil/adeon_wil_amar511.4
+    13850      0 775f1d53c77c3374 wil/adeon_wil_amar511.9
+    28844      0 6a0fb34853fb099a wil/adeon_wil_amar532.1-2-3-4.16
+    19228      0 b034bf52aa30c6bc wil/adeon_wil_amar532.1.16
+    57686      0 41acd304d10f96c5 wil/adeon_wil_amar532.1.512
+    28848      0 b33ddba8b99bc2ce wil/aeon_wil_amar371.1-2-3-4.16000
+    48081      0 9a2127e2d83d877f wil/aeon_wil_amar371.1.16000
+    57625      0 250767c292808ac1 wil/aeon_wil_amar371.1.512000

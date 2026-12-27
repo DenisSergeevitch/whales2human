@@ -1,0 +1,3 @@
+3840 calls, 439 without a type or of a rare one; 87 callers with 5 calls or more in 35 files on 8 days that have both kinds of pairs
+mean pace of the kinds a caller uses: callers of different files differ by +0.123 more than callers of one file, on 6 of 8 days, p 0.0062
+share of calls of unlike type: callers of different files differ by +0.057 more than callers of one file, on 6 of 8 days, p 0.0077

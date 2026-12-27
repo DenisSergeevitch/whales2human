@@ -1,0 +1,36 @@
+input SHA-256 verified: 1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2
+245 voices, 2971 steps, 3164 pairs
+all pairs: -0.041, rotated -0.006 [-0.055, +0.042], p higher 0.927, p lower 0.074
+without 2 March 2015: +0.116, rotated +0.001 [-0.058, +0.065], p higher 0.001, p lower 1.000
+dates equal: +0.108, rotated -0.006 [-0.069, +0.067], p higher 0.001, p lower 1.000
+dates equal without 2 March 2015: +0.137, rotated -0.005 [-0.078, +0.076], p higher 0.001, p lower 1.000
+date 061: -0.092, rotated -0.008 [-0.066, +0.054], p higher 0.999, p lower 0.002
+date 078: +0.076, rotated +0.022 [-0.116, +0.177], p higher 0.236, p lower 0.765
+date 085: +0.204, rotated +0.008 [-0.138, +0.168], p higher 0.006, p lower 0.995
+date 090: +0.045, rotated -0.006 [-0.092, +0.108], p higher 0.167, p lower 0.834
+date 091: +0.010, rotated +0.001 [-0.167, +0.161], p higher 0.430, p lower 0.571
+date 100: -0.009, rotated -0.004 [-0.105, +0.117], p higher 0.592, p lower 0.409
+date 106: +0.379, rotated -0.035 [-0.371, +0.381], p higher 0.028, p lower 0.973
+date 133: +0.254, rotated -0.023 [-0.214, +0.227], p higher 0.014, p lower 0.987
+POST HOC: what lies behind the difference between 2 March 2015 and the other dates?
+  pairs of steps without overlapping calls: 226 of 774 on the other dates
+  2 March, two voices (140 pairs): +0.045, rotated +0.006, p higher 0.382
+  2 March, three voices or more (2250 pairs): -0.093, rotated -0.009, p higher 1.000
+  others, two voices (466 pairs): +0.148, rotated -0.001, p higher 0.015
+  others, three voices or more (308 pairs): +0.154, rotated +0.009, p higher 0.027
+  others, partner's step 1 away: +0.045, rotated +0.015, p higher 0.224
+  others, partner's step 2 away: +0.016, rotated +0.017, p higher 0.519
+  others, partner's step 3 away: -0.012, rotated +0.017, p higher 0.743
+  2 March, partner's step 1 away: -0.038, rotated -0.005, p higher 0.910
+  2 March, partner's step 2 away: -0.044, rotated -0.002, p higher 0.983
+  2 March, partner's step 3 away: -0.041, rotated -0.001, p higher 0.963
+  others, same kind after a joint change: +0.156, rotated +0.148, p higher 0.399
+  2 March, same kind after a joint change: +0.181, rotated +0.146, p higher 0.195
+  others, without joint changes to the same kind: +0.115, rotated -0.020, p higher 0.007
+  others, without joint changes where one takes the other's old kind: +0.083, rotated -0.042, p higher 0.005
+  others, without both of these: +0.044, rotated -0.066, p higher 0.007
+  others, no overlapping calls: +0.076, rotated +0.016, p higher 0.244
+  others, two voices, no overlapping calls: +0.203, rotated +0.007, p higher 0.100
+  others, two voices, without same or traded kinds: +0.026, rotated -0.080, p higher 0.015
+  others, two voices, no overlap, no same or traded kinds: +0.037, rotated -0.127, p higher 0.080
+found in the table 3734 not found 92

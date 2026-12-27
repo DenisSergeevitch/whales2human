@@ -30,6 +30,12 @@ behaviour on one whale equally well."
 [#426](https://github.com/DenisSergeevitch/whales2human/pull/426) · @Takexito
 with Claude Opus 5.5 (Claude Code)
 
+**Later pitch audit.** [Revising pitch](../../experiments/posture-audit/README.md)
+changed the full forecast from inconclusive to failed under its original
+rule. On the [81 cues and 12,369 controls retained under both readings](../../experiments/stroke-turnover/README.md)
+the coda increased error with either reading ([#3382](https://github.com/DenisSergeevitch/whales2human/pull/3382)).
+The original scores below remain for comparison.
+
 ## The prediction
 
 A swimming sperm whale beats its tail at a steady rate. We accepted
@@ -548,3 +554,14 @@ the ascent rival. *Earlier version* of this section proposed freezing
 the rule with that restriction ("listeners that are descending or level,
 excluding ascents above 100 m") as the next test, without saying that it
 had been examined.
+
+## Allowing the period to change
+
+The [two-cycle follow-up](../../experiments/recheck-stroke-period/README.md)
+found four stable late cases with weaker movement at the original
+period. Zero recovered when the period could change. Three still
+weakened on both tag sensors and one was mixed. One of the three
+attenuations held at both ±1 s window shifts, on 119b. Two other late
+cases already weakened before the first marked click and had
+unstable histories. No suitable earlier moment matched in the same
+dive. The mechanism and the coda association remain open.

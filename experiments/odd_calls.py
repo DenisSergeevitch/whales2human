@@ -1,5 +1,6 @@
 """Does an unfamiliar call come back the same day? Plan: odd-calls-plan.md."""
 import argparse
+from collections import Counter
 import csv
 import hashlib
 import io
@@ -317,6 +318,8 @@ def main():
                         q[m] = who[rng.permutation(m)]
                     got.append((q[i] == q[j]).mean() if len(i) else np.nan)
                 print(f"  twins with two names: {len(i)} pairs, one whale in {(who[i] == who[j]).mean() if len(i) else np.nan:.3f}, names shuffled {np.mean(got):.3f} max {np.max(got):.3f}")
+                most = Counter((c.cells[t[0][x]][2], str(who[x]), int(t[1][x])) for x, y in zip(i, j) if who[x] == who[y] and t[1][x] == t[1][y]).most_common(2)
+                print("  largest groups (day, whale, clicks): " + "; ".join(f"{g[0]}, {g[1]}, {g[2]}: {m} pairs" for g, m in most))
 
 
 if __name__ == "__main__":

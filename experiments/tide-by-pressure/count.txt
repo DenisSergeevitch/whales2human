@@ -1,0 +1,18 @@
+Gulf of California   4400829   from 2007-04-02,   0.7 days,   16 dives, middle depth  342 m, spread  103 m, too short
+Gulf of California   4400837   from 2007-03-27,   2.4 days,   72 dives, middle depth  338 m, spread  143 m, too short
+Gulf of California   4405841   from 2007-03-27,   2.5 days,   87 dives, middle depth  331 m, spread  144 m, too short
+Gulf of California   4405843   from 2007-03-27,   0.5 days,   22 dives, middle depth  306 m, spread   34 m, too short
+Gulf of California   4405883   from 2007-04-02,  13.0 days,  418 dives, middle depth  378 m, spread  203 m, used
+Gulf of California   4405910   from 2007-04-02,   7.2 days,  213 dives, middle depth  326 m, spread   58 m, used
+Gulf of California   4405922   from 2007-04-02,   0.4 days,   10 dives, middle depth  272 m, spread    8 m, too short
+Gulf of California   4405963   from 2007-03-27,   9.2 days,  214 dives, middle depth  454 m, spread  186 m, used
+Gulf of California   4700837   from 2008-04-20,   8.1 days,  234 dives, middle depth  404 m, spread  139 m, used
+Gulf of California   4810843   from 2008-06-28,  26.6 days,  596 dives, middle depth  410 m, spread  128 m, used
+Bahamas              111665    from 2012-04-28,   2.3 days,   27 dives, middle depth  936 m, spread  185 m, too short
+Bahamas              111666    from 2012-04-28,   5.1 days,   55 dives, middle depth  920 m, spread  172 m, used
+Bahamas              111671    from 2013-06-04,   2.6 days,   51 dives, middle depth  856 m, spread   62 m, too short
+Bahamas              111673    from 2013-06-04,   0.9 days,   19 dives, middle depth  856 m, spread   30 m, too short
+Bahamas              111674    from 2013-06-20,   7.6 days,  110 dives, middle depth  904 m, spread   98 m, used
+Bahamas              133068    from 2014-04-27,  12.2 days,  109 dives, middle depth  936 m, spread  178 m, used
+share of each whale in what the pool can see: 4405883 9%, 4405910 37%, 4405963 8%, 4700837 6%, 4810843 30%, 111666 0%, 111674 8%, 133068 2% 
+other periods by whale: [21, 15, 16, 16, 47, 12, 15, 20]

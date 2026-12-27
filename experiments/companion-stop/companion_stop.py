@@ -73,7 +73,7 @@ def middle(t, z, low, high):
 
 
 class Whale:
-    """Dives of one tag: runs of usual clicks without a silence of 480 s."""
+    """Dives of one tag: runs with gaps under 480 s between listed usual clicks. Recording coverage is unknown."""
 
     def __init__(self, t, z):
         gap = np.r_[9, np.diff(t), 9]

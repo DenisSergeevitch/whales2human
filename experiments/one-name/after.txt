@@ -1,0 +1,49 @@
+1. How firm is p = .0425 over all dates? 20,000 rotations
+  by conversation                                         all 1590 pairs +0.049 p 0.0444; day 826 pairs -0.005 p 0.4916; rest 764 pairs +0.108 p 0.0028
+2. As many cuts at other moments, all dates, 100 draws of 200 rotations
+  correlation +0.038, p < .05 in 25 of 100, at or above +.049 in 28
+3. What makes the difference: the long steps, or the numbers?
+  by file name, only pairs with a step across conversations, 2 March: 1545 pairs -0.104, after rotation -0.013, p 0.9875
+  by file name, pairs without such a step, 2 March: 845 pairs +0.020, after rotation +0.001, p 0.3438
+  by file name, pairs without such a step, all dates: 1610 pairs +0.054, after rotation -0.001, p 0.0400
+4. Conversations cut at pauses in the file instead of the column Bout
+  every pause over 10 s, all files                        all 1632 pairs +0.050 p 0.0565; day 927 pairs +0.010 p 0.4443; rest 705 pairs +0.102 p 0.0060
+  every pause over 20 s, all files                        all 1993 pairs +0.029 p 0.1109; day 1233 pairs -0.014 p 0.5972; rest 760 pairs +0.099 p 0.0020
+  every pause over 30 s, all files                        all 2430 pairs +0.003 p 0.3903; day 1666 pairs -0.039 p 0.8516; rest 764 pairs +0.093 p 0.0030
+  every pause over 60 s, all files                        all 2504 pairs -0.012 p 0.5807; day 1736 pairs -0.058 p 0.9115; rest 768 pairs +0.090 p 0.0015
+  every pause over 120 s, all files                       all 2530 pairs -0.017 p 0.6677; day 1762 pairs -0.063 p 0.9485; rest 768 pairs +0.090 p 0.0040
+5. Leaving out one date, by conversation
+  without sw061: +0.108  without sw078: +0.042  without sw085: +0.038  without sw090: +0.049  without sw091: +0.043  without sw097: +0.050  without sw100: +0.054  without sw106: +0.036  without sw114: +0.049  without sw115: +0.049  without sw119: +0.049  without sw133: +0.044  without sw134: +0.054
+6. T-1560 and the S01 part of T-1866, read by conversation
+  T-1560 by file name: 1961 calls, 11 dates; same kind within 5 s 0.516, elsewhere in the episode 0.510, rest of the day 0.405, other days 0.391; episode over day +0.105 [+0.031, +0.176]; MOSTLY SETTING
+  T-1560 by conversation: 1928 calls, 11 dates; same kind within 5 s 0.515, elsewhere in the episode 0.512, rest of the day 0.414, other days 0.391; episode over day +0.098 [+0.025, +0.168]; MOSTLY SETTING
+  T-1866 on S01 by file name: 1963 calls, 13 dates, step +0.05228 [+0.02004, +0.09207], minus rotation +0.04680, p 0.001
+  T-1866 on S01 by conversation: 1931 calls, 13 dates, step +0.04405 [+0.01211, +0.08666], minus rotation +0.03935, p 0.001
+7. Label 2 of sw061b00, 20 to 60 minutes after 14,400 s: like the wearer (3.09 ms) alone and in overlap with her, by conversation
+  alone 16/192, in overlap 44/83
+  conversation 28: alone 0/10, in overlap 3/15
+  conversation 29: alone 0/3, in overlap 0/0
+  conversation 30: alone 0/12, in overlap 0/0
+  conversation 31: alone 1/18, in overlap 0/2
+  conversation 32: alone 0/2, in overlap 0/0
+  conversation 33: alone 1/4, in overlap 10/10
+  conversation 34: alone 0/8, in overlap 1/2
+  conversation 35: alone 0/4, in overlap 0/0
+  conversation 36: alone 0/5, in overlap 0/0
+  conversation 37: alone 2/6, in overlap 19/26
+  conversation 38: alone 0/15, in overlap 0/0
+  conversation 39: alone 0/0, in overlap 0/6
+  conversation 40: alone 0/1, in overlap 1/5
+  conversation 41: alone 0/9, in overlap 0/0
+  conversation 42: alone 2/7, in overlap 6/7
+  conversation 43: alone 3/7, in overlap 2/4
+  conversation 44: alone 0/7, in overlap 2/6
+  conversation 45: alone 0/5, in overlap 0/0
+  conversation 46: alone 0/17, in overlap 0/0
+  conversation 47: alone 0/21, in overlap 0/0
+  conversation 48: alone 0/7, in overlap 0/0
+  conversation 49: alone 0/14, in overlap 0/0
+  conversation 51: alone 3/3, in overlap 0/0
+  conversation 52: alone 2/5, in overlap 0/0
+  conversation 53: alone 2/2, in overlap 0/0
+  conversations with both: overlap 44/77, expected from the lone codas of the same conversation 15.0; overlapping codas in conversations without a lone one 0/6

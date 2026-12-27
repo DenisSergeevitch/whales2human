@@ -1,0 +1,5 @@
+ 128 iterations  7 lower 0.0012063657 upper 0.0012063657 terms 2
+ 256 iterations  8 lower 0.0007583753 upper 0.0007583826 terms 2
+ 512 iterations  9 lower 0.0004113411 upper 0.0004113490 terms 2
+1024 iterations  9 lower 0.0001442291 upper 0.0001442816 terms 2
+2048 iterations  6 lower 0.0000000000 upper 0.0000000000 terms 3

@@ -1,0 +1,13 @@
+2018-2019 alone, 20 degrees and more: 1135 pair-minutes, 26 days; real +0.35, strangers +0.01, E +0.33 (+0.09 to +0.61)
+  without its heaviest day, ble20181218 (184): 951 pair-minutes, 25 days; real +0.35, strangers +0.01, E +0.34 (+0.04 to +0.66)
+all three seasons, 20 degrees and more: 3496 pair-minutes, 61 days; real +0.32, strangers +0.08, E +0.23 (+0.10 to +0.41)
+  without 15 June 2020: 3393 pair-minutes, 60 days; real +0.26, strangers +0.07, E +0.19 (+0.07 to +0.33)
+  without 10 September 2018: 2876 pair-minutes, 60 days; real +0.33, strangers +0.10, E +0.23 (+0.08 to +0.44)
+  45 degrees and more: 2058 pair-minutes, 44 days; real +0.26, strangers +0.08, E +0.18 (+0.03 to +0.40)
+all three seasons, below 10 degrees: 778 pair-minutes, 53 days; real +0.34, strangers +0.09, E +0.25 (+0.09 to +0.45)
+delays within 2% of each other in 2018-2019, real pairs and strangers:
+  0 to 5 degrees: 3 of 105, 2.9%, 2.0%; on 2 days
+  5 to 10 degrees: 10 of 258, 3.9%, 1.7%; on 6 days
+  10 to 20 degrees: 21 of 435, 4.8%, 1.5%; on 6 days
+  20 to 45 degrees: 24 of 576, 4.2%, 1.7%; on 12 days
+  45 to 180 degrees: 9 of 559, 1.6%, 1.8%; on 5 days

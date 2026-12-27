@@ -1,0 +1,6 @@
+T-465 lonely same {'p': 0.12, 'notice': False, 'yes': False, 'side': -1, 'size': 0.7525} {'p': 0.12, 'notice': False, 'yes': False, 'side': -1, 'size': 0.7525}
+T-465 planted 30% same {'p': 0.02, 'notice': True, 'yes': False, 'side': -1, 'size': 0.822} {'p': 0.02, 'notice': True, 'yes': False, 'side': -1, 'size': 0.822}
+T-465 split same {'p': 0.02, 'notice': True, 'yes': False, 'side': 1, 'size': 2.2803} {'p': 0.02, 'notice': True, 'yes': False, 'side': 1, 'size': 2.2803}
+T-548 lonely same {'p': 0.8, 'notice': False, 'yes': False, 'side': 1, 'size': 1.0129} {'p': 0.8, 'notice': False, 'yes': False, 'side': 1, 'size': 1.0129}
+T-548 planted 30% same {'p': 0.02, 'notice': True, 'yes': True, 'side': 1, 'size': 4.392} {'p': 0.02, 'notice': True, 'yes': True, 'side': 1, 'size': 4.392}
+T-548 split same {'p': 0.02, 'notice': True, 'yes': True, 'side': 1, 'size': 1.7904} {'p': 0.02, 'notice': True, 'yes': True, 'side': 1, 'size': 1.7904}

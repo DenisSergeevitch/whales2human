@@ -1,0 +1,49 @@
+rows 3840, ornamented 151
+eligibility: {'targets': 3840, 'no other-role coda ended before': 716, 'other voice running at T start': 380, 'B called between H and T': 936, 'heard coda > 10 s before': 497, 'no own coda before H within 60 s': 134, 'eligible': 1177}
+
+== PRIMARY (authors' labels, all dates) ==
+primary: units 1177, cue+ 46, outcome+ 40, cue+ & outcome+ 2, gain -0.00008 bits/target, coef -0.111
+primary: within-date permutation (date x own-previous label), 2000 shuffles, one-sided p = 0.4588
+date        units cue+ out+ both  held-out gain (bits, summed)
+2014-04-16     40    2    4    0  -0.0085
+2014-04-24     17    0    0    0  -0.0001
+2014-04-29     16    0    0    0  +0.0007
+2015-03-02    468   26   24    1  +0.5213
+2015-03-19     70    1    1    0  -0.0199
+2015-03-26    131    4    2    0  +0.0111
+2015-03-31    159    5    2    0  +0.0045
+2015-04-01     84    2    2    0  +0.0055
+2015-04-07     14    0    0    0  +0.0005
+2015-04-10     89    3    2    0  -0.0063
+2016-04-24     17    2    1    1  -0.5639
+2016-05-12     57    0    2    0  -0.0349
+2016-05-13     15    1    0    0  -0.0025
+
+== MIRROR (units with an unheard F) ==
+heard H on mirror units: units 1017, cue+ 32, outcome+ 33, cue+ & outcome+ 0, gain -0.00363 bits/target, coef -0.675
+unheard F on mirror units: units 1017, cue+ 34, outcome+ 33, cue+ & outcome+ 0, gain +0.00074 bits/target, coef -0.639
+
+== WEARER-CREDITED SUBSET (A or B is role 1) ==
+wearer subset: units 803, cue+ 28, outcome+ 26, cue+ & outcome+ 0, gain -0.00029 bits/target, coef -0.852
+
+== DECISION ==
+ABSTAIN: 46 ornamented cues (need 20), 2 of them followed by an ornamented target (need 5); readings below are reported but do not decide
+1 gain>0 and coef>0: False
+2 permutation p<0.05: False
+3 heard gain > unheard gain: False
+4 positive on > half of 4 dates with >=3 cues: True (3)
+5 wearer subset coef>0: False
+VERDICT: INCONCLUSIVE (abstain)
+
+== SENSITIVITIES (do not decide) ==
+S1 causal recomputed increments: units 1177, cue+ 54, outcome+ 62, cue+ & outcome+ 1, gain +0.00497 bits/target, coef -0.984
+S2 cue+ turns with |n(H)-n(T)| = 1: 14 of 46
+S3 without 2015-03-02: units 709, cue+ 20, outcome+ 16, cue+ & outcome+ 1, gain -0.00150 bits/target, coef +0.077
+S4 development dates: units 901, cue+ 38, outcome+ 33, cue+ & outcome+ 1, gain +0.00058 bits/target, coef -0.444
+S4 later dates: units 276, cue+ 8, outcome+ 7, cue+ & outcome+ 1, gain -0.00092 bits/target, coef +0.471
+S5 both on mirror units: coef heard -0.687, coef unheard -0.651
+
+== CREDIT CHECK (S19A) ==
+credit: 2788 of 3840 S01 rows join an S19A row (same REC, TsTo within 1 ms)
+credit: (role1, Focal1) counts {(True, True): 1092, (False, False): 1536, (False, True): 3, 'Focal missing': 157}
+credit: scored turns with IPI1 on both H and T: 805; differ by >= 0.2 ms: 348; closer: 457

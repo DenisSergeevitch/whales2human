@@ -64,3 +64,10 @@ This can show that some unfamiliar calls are made again. It cannot tell a new ca
 ## Note after review, 23 December 2026
 
 The first plan speaks of calls of 4 to 10 clicks. The program also loaded calls of 3 and 11 clicks, which changed the dealing of dates and the count from 3,476 to 3,445. The plan did not say so. The [page](../theories/current/odd-calls.md#one-choice-that-decides-the-pacific-verdict) gives all readings. "Eastern Caribbean" in the second plan includes one day each off Atlantic Panama and in the Gulf of Mexico. Nothing above this note was changed.
+
+## Added 24 December, after the result
+
+Rules of the program that this plan left open ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). No result changes.
+
+- The random factor of a slip is exp(s · z), with z normal and drawn for each gap, and s the spread that grows from .10. The 5% wobble of the copies is made in the same way.
+- If a clan has no familiar call with that number of clicks, the slip starts from any familiar call with it.

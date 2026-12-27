@@ -4,6 +4,8 @@
 
 T02 · Local exploratory follow-up by @ERuban with My Hermes. The agent chose the contrast, wrote both calculations and checked the results. Previously used recordings. No change proposed to the discovery table or progress score. For the broader question see Pulse views [93]. That case involved differences **between calls**. Here the anomaly is confined to the two marked clicks at the intersection of two overlapping calls.
 
+> **Correction, 23 December 2026 · @ERuban · [#2240](https://github.com/DenisSergeevitch/whales2human/pull/2240).** Items 3 and 5 below retain the original positive-only counts for replay. `65535` meant missing, not measured. [Corrected counts and source check](../contact-35/README.md): in main, 35/35 vs 1/30, not 37/37 vs 4/33. Across disjoint pairs 124/126 agree, 45 uniquely; 62 masked attempts, the same eight links, no clean split. Neither the timing forecast nor the March example changes.
+
 ## A checkable counterexample
 
 S19A, 31 March 2015 off Dominica. Count the CSV header as line 1. Read `TsTo` plus successive `ICI` values in seconds. Read `IPI4` on the earlier row and `IPI2` on the later one in milliseconds. An inter-click interval is not an inter-pulse interval.

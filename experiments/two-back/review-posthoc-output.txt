@@ -1,0 +1,3 @@
+(d) tag-spanning history: scored 192 ({'wearer': 228, 'fewer than 2 earlier wearer codas': 6, 'scored': 192, 'gap rule': 30}), S04 gain -0.0141; sw140a +0.0642, sw140b -0.0731, sw143a +0.0163
+(e) dev without 2015-03-02 (517 rows): S04 gain -0.0195, worksheet bootstrap [-0.0679, +0.0357], theta +0.963
+(f) symmetric placebo, all fitted on 880 dev rows with t-3, scored on 175: cue -0.0202, t-3 placebo +0.0037

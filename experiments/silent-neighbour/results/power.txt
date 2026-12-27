@@ -1,0 +1,21 @@
+2351 recordings of the 31 tested recorders with a silence, the middle one lasts 533 s. 999 moves, 100 tries. Found: p ≤ .05/3 and an interval without 0
+
+A share of the listeners turns straight to the silent whale. Found in % of tries, and what one such listener adds to the effect
+  any silence       kept to the end      0%: 1  2%: 9  4%: 25  6%: 61  8%: 85  10%: 96  15%: 100   adds 0.57
+  any silence       for a minute         0%: 0  2%: 10  4%: 29  6%: 66  8%: 91  10%: 100  15%: 100   adds 0.66
+  any silence       as in the gate       0%: 2  2%: 15  4%: 58  6%: 89  8%: 99  10%: 100  15%: 100   adds 0.87
+  after a speed-up  kept to the end      0%: 0  4%: 8  6%: 24  10%: 57  15%: 93  20%: 99  30%: 100   adds 0.74
+  after a speed-up  for a minute         0%: 0  4%: 5  6%: 33  10%: 62  15%: 95  20%: 100  30%: 100   adds 0.80
+  after a speed-up  as in the gate       0%: 1  4%: 15  6%: 31  10%: 75  15%: 97  20%: 100  30%: 100   adds 0.86
+  within 1,000 m    kept to the end      0%: 0  10%: 8  20%: 24  30%: 41  40%: 67   adds 0.71
+  within 1,000 m    for a minute         0%: 0  10%: 6  20%: 29  30%: 43  40%: 74   adds 0.73
+  within 1,000 m    as in the gate       0%: 2  10%: 10  20%: 28  30%: 60  40%: 79   adds 0.83
+  Blake Escarpment, four recorders, any silence, kept to the end      10%: 97   adds 0.54
+  Blake Escarpment, four recorders, any silence, for a minute         10%: 100   adds 0.66
+  Blake Escarpment, four recorders, any silence, as in the gate       10%: 100   adds 0.92
+
+Every listener bends its course to the silent whale by so many degrees, no further than straight to it. Mean effect
+  tested recorders  kept to the end      3 degrees: +0.022  6 degrees: +0.044  9 degrees: +0.067
+  tested recorders  for a minute         3 degrees: +0.025  6 degrees: +0.049  9 degrees: +0.073
+  Blake Escarpment  kept to the end      3 degrees: +0.023  6 degrees: +0.047  9 degrees: +0.066
+  Blake Escarpment  for a minute         3 degrees: +0.026  6 degrees: +0.051  9 degrees: +0.079

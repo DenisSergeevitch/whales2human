@@ -1,0 +1,2 @@
+16 recorders, mean share 0.674, storm days with the two after 21 of 611, error 4.1%
+VOTE storm days against the rest +3.4%, by chance -8.2 to +8.1, one-sided p 0.8058

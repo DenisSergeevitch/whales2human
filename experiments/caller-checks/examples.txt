@@ -1,0 +1,3 @@
+120 blocks, lengths 3 to 6, five budgets, both tag orders
+all list distances and no-error minima checked, 64 exhaustive error-correcting cases
+three planted examples including ties passed

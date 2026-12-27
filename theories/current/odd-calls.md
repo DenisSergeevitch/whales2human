@@ -20,6 +20,7 @@ Calls that fit no type are usually put aside. A slip or a marking error should n
 - **Unfamiliar:** nothing alike, in any clan, on the other half of the dates. Dates are dealt in turn, so neighbouring days part and a form used for days is familiar.
 - **Twin:** another unfamiliar call alike, of the same clan, place and day. Copies within 2 ms do not count.
 - **Slips:** each unfamiliar call is replaced by a randomly distorted usual call of its own day, just far enough to be unfamiliar.
+- **Dates shuffled:** the dates change places among unfamiliar calls of one clan, one place and the same number of clicks, in the last column also of one year.
 - Calls that differ from a usual call of the day by **one missed or added click** are taken out first. That leaves 2,437 of 3,445.
 
 ## Result
@@ -50,7 +51,7 @@ Under the last two every planned condition holds. We do not change the verdict a
 
 - **The split matters.** Over 20 other splits the Pacific excess is 9.9 points on average (7.5 to 12.1), and Dominica 4.1 (−0.6 to 9.8). So the Dominica result does not stand alone. Over 60 splits (`--deals 60`) the Pacific gives 9.8 (6.8 to 12.1): the limit of 10 is reached in 27 of 60, and every split is above all of its 20 slip worlds. **There is an excess, but whether it passes 10 depends on the split.**
 - **A few days matter.** Without the five days with most twins, in the real calls and in the slips, the Pacific excess is 7.9 points (5.7 to 9.9).
-- **Other limits.** At 10% likeness 16.8% against 7.8%, at 20% likeness 19.6% against 12.5%. In each of these one clan falls below its slips (RI, then SH).
+- **Other limits.** At 10% likeness 16.8% against 7.9%, at 20% likeness 19.6% against 12.3%, with 200 slip worlds. (Corrected in [#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602) from 7.8% and 12.5%, which the program does not repeat.) In each of these one clan falls below its slips (RI, then SH).
 
 ## Two other tables
 
@@ -95,7 +96,7 @@ The same review tried slips that change the speed of the whole call. With the sh
 
 ## Whose calls are they?
 
-Off Dominica 78 pairs of twins have two named callers, and **in all 78 it is one whale**. This sounds stronger than it is: 71 of the pairs are seven-click calls of one whale, 5722, on 12 February 2010. The planned comparison with shuffled names (55%, at most 86%) therefore rests on one whale and one day.
+Off Dominica 78 pairs of twins have two named callers, and **in all 78 it is one whale**. This sounds stronger than it is: 71 of the pairs are seven-click calls of one whale, 5722, on 12 February 2010. The planned comparison with names shuffled among the named unfamiliar calls of one unit and day (55%, at most 86%) therefore rests on one whale and one day.
 
 ## What it means
 

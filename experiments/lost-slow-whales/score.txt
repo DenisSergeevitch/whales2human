@@ -1,0 +1,22 @@
+A  all trains: as counted -1.6% (-2.3 to -0.9)
+   {'stray': 0.4, 'lost': 0.1, 'spell': 8}: no link in the sea gives -0.33% (one sea to the next 0.22); left -1.3% (-2.0 to -0.5)
+   {'stray': 0.2, 'lost': 0.1, 'spell': 8}: no link in the sea gives -0.28% (one sea to the next 0.21); left -1.3% (-2.0 to -0.6)
+   {'stray': 0.2, 'lost': 0.2, 'spell': 8}: no link in the sea gives -0.74% (one sea to the next 0.30); left -0.9% (-1.5 to -0.1)
+   {'stray': 0.4, 'lost': 0.1, 'spell': 15}: no link in the sea gives -0.28% (one sea to the next 0.26); left -1.3% (-2.0 to -0.6)
+   {'stray': 0.2, 'lost': 0.2, 'spell': 15}: no link in the sea gives -0.57% (one sea to the next 0.30); left -1.0% (-1.7 to -0.3)
+   -1.4% planted in the first sea comes back as -1.05%
+L  trains of 30 s or more, also as company: as counted -2.5% (-3.2 to -1.7)
+   {'stray': 0.4, 'lost': 0.1, 'spell': 8}: no link in the sea gives -0.79% (one sea to the next 0.25); left -1.7% (-2.4 to -0.9)
+   {'stray': 0.2, 'lost': 0.1, 'spell': 8}: no link in the sea gives -0.53% (one sea to the next 0.21); left -2.0% (-2.7 to -1.2)
+   {'stray': 0.2, 'lost': 0.2, 'spell': 8}: no link in the sea gives -1.48% (one sea to the next 0.33); left -1.0% (-1.7 to -0.3)
+   {'stray': 0.4, 'lost': 0.1, 'spell': 15}: no link in the sea gives -0.40% (one sea to the next 0.33); left -2.1% (-2.8 to -1.3)
+   {'stray': 0.2, 'lost': 0.2, 'spell': 15}: no link in the sea gives -1.00% (one sea to the next 0.31); left -1.5% (-2.2 to -0.7)
+   -1.4% planted in the first sea comes back as -1.04%
+B  60% or more of the clicks: as counted -3.6% (-4.7 to -2.5)
+   {'stray': 0.4, 'lost': 0.1, 'spell': 8}: no link in the sea gives -1.18% (one sea to the next 0.38); left -2.4% (-3.5 to -1.3)
+   {'stray': 0.2, 'lost': 0.1, 'spell': 8}: no link in the sea gives -0.91% (one sea to the next 0.35); left -2.7% (-3.8 to -1.6)
+   {'stray': 0.2, 'lost': 0.2, 'spell': 8}: no link in the sea gives -0.99% (one sea to the next 0.36); left -2.6% (-3.7 to -1.5)
+   {'stray': 0.4, 'lost': 0.1, 'spell': 15}: no link in the sea gives -1.16% (one sea to the next 0.42); left -2.5% (-3.6 to -1.3)
+   {'stray': 0.2, 'lost': 0.2, 'spell': 15}: no link in the sea gives -0.71% (one sea to the next 0.41); left -2.9% (-4.0 to -1.8)
+   -1.4% planted in the first sea comes back as -0.99%
+  -> STANDS

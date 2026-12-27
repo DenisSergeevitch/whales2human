@@ -1,0 +1,34 @@
+sw061b002 74 calls, 3 runs, cross-Bout ties []
+sw061b003 731 calls, 31 runs, cross-Bout ties []
+sw061b004 41 calls, 3 runs, cross-Bout ties []
+S01 rows over 2 ms from S19A: [652, 866, 870, 871, 903, 909, 1026, 1252]
+triples, lost at A5, 500 ms, both: 142 24 24 20
+scope n early movable informative history updated gain mean_shuffle tail (decimal) min_tail
+B under five marks, B5 tied with A, B5 before A: 3 0 43
+fix-seven 103 34 17 15 +0.1968641 +0.1803956 +0.0164685 +0.0098761 6/35 (0.1714286) 3/35
+fix-seven-rotate 103 34 17 15 +0.1968641 +0.1803956 +0.0164685 +0.0098761 3/10 (0.3000000) 3/20
+B5 103 34 19 19 +0.1968641 +0.1803956 +0.0164685 +0.0074761 3/70 (0.0428571) 3/140
+B5-rotate 103 34 19 19 +0.1968641 +0.1803956 +0.0164685 +0.0074761 3/40 (0.0750000) 3/80
+role 103 34 17 17 +0.1968641 +0.1803956 +0.0164685 +0.0066126 4/525 (0.0076190) 2/525
+role-rotate 103 34 17 17 +0.1968641 +0.1803956 +0.0164685 +0.0066126 4/105 (0.0380952) 2/105
+both 103 34 14 14 +0.1968641 +0.1803956 +0.0164685 +0.0096983 1/15 (0.0666667) 1/30
+both-rotate 103 34 14 14 +0.1968641 +0.1803956 +0.0164685 +0.0096983 1/15 (0.0666667) 1/30
+scope n agree A-wrong-direction B-wrong-direction A-loss B-loss (equal dates)
+all 103 61 41 27 0.1803956 0.1800365
+061b 56 32 23 13 0.2315019 0.2128745
+078a 12 8 3 5 0.2142885 0.2607043
+085a 25 14 8 5 0.1508680 0.1485569
+090b 2 2 0 0 0.1614739 0.1614739
+106a 8 5 7 4 0.1438457 0.1165730
+seven 7 6 0 1 0.1731295 0.1911189
+A row, fast, B5 before A, early, lead of B5 (ms)
+1905 False True False 3.2814000
+1907 True True True 25.1499000
+1910 True True True 88.0500000
+1916 True True True 263.9033000
+1918 False False False -666.7833000
+1920 False False False -649.5834000
+1922 False False False -612.2666000
+ambiguous A rows under ±2 ms per mark: [175, 1905]
+best B loss 0.1780207
+worst B loss 0.1800365

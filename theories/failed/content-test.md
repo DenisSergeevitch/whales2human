@@ -82,7 +82,16 @@ We tried 21 statistics and 7 kinds of symbol on the building half, all listed in
 
 ## Checking the human half
 
-@DenisSergeevitch recomputed both whale scores with separate code. The human half is still to be checked. To make that easier, without any words or source rows:
+@DenisSergeevitch recomputed both whale scores with separate code. A later, exploratory participant-group holdout analysis of the Map Task labels is recorded in [#2064](https://github.com/DenisSergeevitch/whales2human/pull/2064) and its [plan](../../experiments/task-self-history-plan.md). It did not replace or independently confirm the original 200-sample positive-control result; every Map Task group was already used in #1533.
+
+In 16 leave-one-participant-group-out folds (14,003 eligible directed response opportunities), the mean squared error fell from 0.076132 with B's two recent labels to 0.075842 with B's eight recent labels, then to 0.075397 after adding A's latest heard label. The incremental cue gain was 0.000445 per ten-category prediction, positive in 14 of 16 groups; the exact group sign-flip *p* was 0.000519 and the 95% group-bootstrap interval was 0.000262 to 0.000628. The separate checker independently recounted group and opportunity counts and refit the three ridge models by augmented least squares; the largest fold-loss difference from the direct normal-equation solve was 2.78 × 10⁻¹⁷. It also reproduced the aggregate uncertainty. The human positive control therefore retained incremental cross-speaker predictive information beyond this longer self-history rival on these spent dialogues. This does not identify uptake or meaning: task role asymmetry (#2010), shared dialogue phase and other context remain possible. It says nothing about whale calls.
+
+The published materials contain only aggregate counts and losses, without words or source rows:
+
+- [Sixteen fold-level aggregate scores](../../experiments/task-self-history-fold-scores.csv).
+- [Plan and frozen comparison](../../experiments/task-self-history-plan.md), [analysis](../../experiments/task_self_history.py) and [independent recount](../../experiments/task_self_history_check.py).
+
+The original human samples remain available without words or source rows:
 
 - [Counts for each group of people](../../experiments/content-test-intake.csv): conversations, speakers, runs and possible pairs, to compare a reader before any score.
 - [Each of the 1,200 samples](../../experiments/content-test-samples.csv) behind the table above, with its statistic and p.
@@ -125,3 +134,7 @@ Allowing the cue to end exactly at the new B start, as stated in the original pl
 The scorer replayed both published exports byte-for-byte from the pinned archive. The exports contain sample counts, p-values and hit flags. The checker independently verifies the source digest, licence and role-file manifest and recomputes summary arithmetic from the exports. Extraction of run times, directional matching and the ridge fits are performed by the scorer. [200 matched samples](../../experiments/task-role-control-samples.csv) · [Eight group omissions](../../experiments/task-role-control-loo.csv)
 
 [Test](../../experiments/content_test.py) · [Whale output](../../experiments/content-test-whales.txt) · [Building half](../../experiments/content-test-build.csv) · [Confirmation](../../experiments/content-test-confirm.csv) · [Review checks](../../experiments/content-test-review.txt) · [Credit](../../SOURCES.md#s1533m-map-task-dialogues) · [Log](../../LOG.md)
+
+### Map Task drawing follow-up
+
+[Directional words and drawing starts](maptask-pen-starts.md) uses the same human corpus with a separately timed drawing endpoint. The fixed word list did not improve forecasts beyond activity history in any of four quads ([#2346](https://github.com/DenisSergeevitch/whales2human/pull/2346)).

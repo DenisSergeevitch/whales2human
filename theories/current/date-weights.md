@@ -95,7 +95,7 @@ asked by kind: after this kind of coda, does the listener move otherwise than af
 | Without tag sw133b, which never says who called | .042 | .014 | **.002** |
 | The 14 tags of the page | .29 | .055 | **.022** |
 
-The rule needed p ≤ .01 in both sets. **Inconclusive.** By kind the largest measure is belly-down share each time. With weights the other four
+The rule needed p ≤ .01 in both sets. **Inconclusive.** With the [drifting posture](../../discoveries/drifting-posture.md) put right the last two columns read .008 and **.002**, then .032 and **.012**. Still inconclusive ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)), and the belly-down share rests on the roll, the weakest part of that repair. By kind the largest measure is belly-down share each time. With weights the other four
 are ordinary (p from .07 to .49).
 
 After 1+1+3 the listener is more belly down by 0.024 of gravity (95% +0.003 to +0.044), on 7 of 9 dates. For a whale lying 45° off level that is about two
@@ -121,7 +121,7 @@ The score over all kinds is steadier, but it has weak spots too:
 - With all 21 labelled tags the largest of five has p = .15. The six second listeners alone cannot tell (−0.04, −0.19 to +0.11 after 1+1+3).
 
 **One hint fades.** T-1079 called vertical speed "the best hint against our answer". With weights the coda heard still saves 1.3% of its error without sw133b
-(p = .0015, all four steps of our rule pass) and 1.0% with it (p = .0125). So by the rule this is inconclusive too. But once each exchange's mean and
+(p = .0015, all four steps of our rule pass) and 1.0% with it (p = .0125). So by the rule this is inconclusive too. With the posture put right p is .0005 and .003, which passes the rule. But once each exchange's mean and
 slow drift are taken out, 0.1% is left in both sets (−0.2 to +0.4, p = .78 and .70; with equal votes 0.5%, p = .07 and .06). Most of it follows the course of
 an exchange, not single codas.
 
@@ -166,6 +166,10 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 - Who called rests on the labels of the table.
 - Two of the 14 tags have a [wrong compass axis](../../discoveries/compass-repair.md) (the plan says three, [by mistake](../../experiments/date-weights/plan.md#notes-after-the-score-2026-12-23)).
   Only turn could suffer, and it is never the largest measure in a planned score.
+
+## Recheck of pitch and roll, 25 December 2026
+
+[PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
 
 ## What would settle the lead
 

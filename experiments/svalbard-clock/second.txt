@@ -1,0 +1,76 @@
+======================================================================================================================================================
+presence.xlsx
+rows of Eastern_Fram_Strait: 16493; blank whale cell 0 []; no time 0; hours listed twice 0 (dropped, rows disagree: 0); largest distance from a whole hour 0.000000 h; whale values [0.0, 1.0]; sheets in file 1
+recorder-year 1: 2016-07-23 18:00 to 2017-07-18 16:00 UT, 8638 hours recorded and kept, 1 breaks, longest 1 h
+recorder-year 2: 2018-09-08 15:00 to 2019-08-01 21:00 UT, 7855 hours recorded and kept, 0 breaks, longest 0 h
+
+season runs (recorder-year, season, first, last, solar days, of which with a recorded hour)
+  1  midnight sun   2016-07-23  2016-08-23    32    32
+  1  day and night  2016-08-24  2016-10-21    59    59
+  1  polar night    2016-10-22  2017-02-19   121   121
+  1  day and night  2017-02-20  2017-04-18    58    58
+  1  midnight sun   2017-04-19  2017-07-18    91    91
+  2  day and night  2018-09-08  2018-10-21    44    44
+  2  polar night    2018-10-22  2019-02-20   122   122
+  2  day and night  2019-02-21  2019-04-18    57    57
+  2  midnight sun   2019-04-19  2019-08-01   105   105
+
+MAIN
+                                    hours heard days wdays wblk        noon    midnight       OR      low     high       df
+day and night                        5217   718  218    74   25    318/2607    400/2610   0.5877   0.3865   0.8934  18.0178
+polar night                          5831   894  243    95   42    432/2916    462/2915   0.8613   0.6094   1.2174  26.7369
+season ratio                                                                                            0.6823   0.3942   1.1809  18.0178
+READING: Test 1: REVERSED. Test 2 not read.
+
+EACH RECORDER-YEAR ALONE
+                                    hours heard days wdays wblk        noon    midnight       OR      low     high       df
+year 1, day and night                2808   551  117    48   15    238/1404    313/1404   0.5014   0.2951   0.8519  11.5363
+year 1, polar night                  2903   576  121    52   20    271/1452    305/1451   0.7363   0.4233   1.2810  12.8719
+year 1, season ratio                                                                                    0.6809   0.3148   1.4726  11.5363
+  -> Test 1: REVERSED. Test 2 not read.
+year 2, day and night                2409   167  101    26   10     80/1203     87/1206   0.8648   0.3562   2.0992   6.0059
+year 2, polar night                  2928   318  122    43   22    161/1464    157/1464   1.0442   0.6799   1.6036  13.2856
+year 2, season ratio                                                                                    0.8282   0.3011   2.2778   6.0059
+  -> Test 1: NOT CONFIRMED. Twofold odds are NOT excluded. Test 2 not read.
+
+PAPER'S CLASSES (sun's centre at the start of the hour), heard/recorded
+  day and night  above 0 364/2530; 0 to -24 354/2687; below -24 0/0; lowest sun -22.06
+  polar night    above 0 0/0; 0 to -24 628/3966; below -24 266/1865; lowest sun -34.37
+  midnight sun   above 0 513/5445; 0 to -24 0/0; below -24 0/0; lowest sun 0.20
+SUN UP AGAINST SUN DOWN WITHIN A SOLAR DATE (noon = up, midnight = down)
+                                    hours heard days wdays wblk        noon    midnight       OR      low     high       df
+day and night, sun up/down           5217   718  218    74   25    364/2530    354/2687   0.6664   0.4161   1.0674  16.3430
+
+VARIANTS
+                                    hours heard days wdays wblk        noon    midnight       OR      low     high       df
+blocks of 1 day, day and night       5217   718  218    74   74    318/2607    400/2610   0.5877   0.4034   0.8562  57.5289
+blocks of 1 day, polar night         5831   894  243    95   95    432/2916    462/2915   0.8613   0.6193   1.1979  75.9369
+blocks of 1 day, season ratio                                                                           0.6823   0.4132   1.1267  57.5289
+blocks of 7 days, day and night      5217   718  218    74   16    318/2607    400/2610   0.5877   0.4160   0.8302  10.6249
+blocks of 7 days, polar night        5831   894  243    95   26    432/2916    462/2915   0.8613   0.5871   1.2635  16.7832
+blocks of 7 days, season ratio                                                                          0.6823   0.4018   1.1585  10.6249
+clock 1 h ahead, day and night       5218   718  218    73   25    320/2608    398/2610   0.5993   0.3948   0.9098  18.1944
+clock 1 h ahead, polar night         5831   893  243    93   41    436/2916    457/2915   0.9003   0.6128   1.3226  26.9683
+clock 1 h ahead, season ratio                                                                           0.6657   0.3751   1.1815  18.1944
+clock 2 h ahead, day and night       5219   717  218    73   25    327/2609    390/2610   0.6579   0.4428   0.9775  18.5461
+clock 2 h ahead, polar night         5831   893  243    93   41    435/2916    458/2915   0.8913   0.5928   1.3401  27.1375
+clock 2 h ahead, season ratio                                                                           0.7381   0.4154   1.3116  18.5461
+sunrise -0.833, day and night        5265   745  220    76   26    329/2631    416/2634   0.5738   0.3743   0.8797  18.7938
+sunrise -0.833, polar night          5591   848  233    91   36    414/2796    434/2795   0.8990   0.6467   1.2499  24.8092
+sunrise -0.833, season ratio                                                                            0.6383   0.3709   1.0984  18.7938
+polar night, noon sun > -6           1775   354   74    25    9     176/888     178/887   0.9538   0.4657   1.9536   6.3505
+polar night, -6 to -12               2976   427  124    53   26    200/1488    227/1488   0.7870   0.4719   1.3124  15.5123
+polar night, -12 and below           1080   113   45    17   10      56/540      57/540   0.9692   0.4977   1.8871   6.8097
+midnight sun                         5445   513  228    61   26    247/2723    266/2722   0.8891   0.5167   1.5301  18.6037
+test 1 without each block in turn: odds ratio 0.5326 to 0.6374; low end 0.3553 to 0.4208; high end 0.7984 to 0.9656
+
+SUN CHECK, second formula (Spencer): hours in another half 0, on another solar date 0, in another season 120
+  nearest hour to 6 or 18 solar time: day and night 14.0 min, polar night 13.2 min, midnight sun 21.1 min
+  sun at the season borders (noon height, or midnight height for midnight sun), last day before / first day after:
+    midnight sun -> day and night, 2016-08-23 | 2016-08-24: almanac +0.199 / -0.144, Spencer +0.380 / +0.039
+    day and night -> polar night, 2016-10-21 | 2016-10-22: almanac +0.061 / -0.292, Spencer +0.236 / -0.120
+    polar night -> day and night, 2017-02-19 | 2017-02-20: almanac -0.108 / +0.251, Spencer -0.561 / -0.205
+    day and night -> midnight sun, 2017-04-18 | 2017-04-19: almanac -0.013 / +0.333, Spencer -0.460 / -0.111
+    day and night -> polar night, 2018-10-21 | 2018-10-22: almanac +0.068 / -0.287, Spencer +0.428 / +0.070
+    polar night -> day and night, 2019-02-20 | 2019-02-21: almanac -0.090 / +0.270, Spencer -0.372 / -0.013
+    day and night -> midnight sun, 2019-04-18 | 2019-04-19: almanac -0.016 / +0.331, Spencer -0.294 / +0.055

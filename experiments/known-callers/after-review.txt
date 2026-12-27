@@ -1,0 +1,22 @@
+whales, published: join 2.54, near 2.40, before 1.34, after 1.39, pause 0.78
+quick answers p 0.1, clean 0%: {'no sign': 3, 'quick answers': 24, 'together': 3} | join 1.55, near 1.02, before 1.35, after 1.35, pause 0.92 | join and near both at least the whales': 0 of 30
+quick answers p 0.1, split 2%: {'no sign': 1, 'quick answers': 25, 'together': 4} | join 1.62, near 1.09, before 1.38, after 1.37, pause 0.99 | join and near both at least the whales': 0 of 30
+quick answers p 0.1, split 4%: {'no sign': 1, 'quick answers': 17, 'together': 12} | join 1.72, near 1.18, before 1.43, after 1.38, pause 1.07 | join and near both at least the whales': 0 of 30
+quick answers p 0.1, split 8%: {'together': 23, 'quick answers': 7} | join 1.91, near 1.36, before 1.46, after 1.41, pause 1.18 | join and near both at least the whales': 0 of 30
+quick answers p 0.1, twice 2%: {'no sign': 2, 'quick answers': 14, 'together': 14} | join 1.63, near 1.24, before 1.36, after 1.36, pause 0.93 | join and near both at least the whales': 0 of 30
+quick answers p 0.1, twice 4%: {'together': 28, 'no sign': 2} | join 1.74, near 1.49, before 1.34, after 1.34, pause 0.93 | join and near both at least the whales': 0 of 30
+quick answers p 0.1, twice 8%: {'together': 28, 'no sign': 2} | join 2.01, near 1.91, before 1.34, after 1.36, pause 0.93 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, clean 0%: {'quick answers': 28, 'together': 2} | join 2.22, near 1.04, before 1.59, after 1.64, pause 0.90 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, split 2%: {'quick answers': 27, 'together': 3} | join 2.32, near 1.12, before 1.59, after 1.64, pause 0.94 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, split 4%: {'quick answers': 16, 'together': 14} | join 2.42, near 1.19, before 1.60, after 1.64, pause 1.01 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, split 8%: {'quick answers': 7, 'together': 23} | join 2.55, near 1.28, before 1.62, after 1.65, pause 1.11 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, twice 2%: {'quick answers': 13, 'together': 17} | join 2.32, near 1.27, before 1.57, after 1.64, pause 0.89 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, twice 4%: {'quick answers': 3, 'together': 27} | join 2.42, near 1.46, before 1.55, after 1.62, pause 0.90 | join and near both at least the whales': 0 of 30
+quick answers p 0.2, twice 8%: {'together': 30} | join 2.72, near 1.82, before 1.53, after 1.60, pause 0.88 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, clean 0%: {'in turn': 28, 'no sign': 2} | join 0.43, near 0.35, before 0.60, after 0.57, pause 1.66 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, split 2%: {'in turn': 24, 'no sign': 6} | join 0.51, near 0.48, before 0.67, after 0.62, pause 1.75 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, split 4%: {'in turn': 21, 'no sign': 9} | join 0.57, near 0.57, before 0.72, after 0.68, pause 1.88 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, split 8%: {'no sign': 22, 'in turn': 8} | join 0.72, near 0.76, before 0.84, after 0.76, pause 2.10 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, twice 2%: {'in turn': 26, 'no sign': 4} | join 0.52, near 0.67, before 0.64, after 0.60, pause 1.66 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, twice 4%: {'no sign': 14, 'in turn': 16} | join 0.60, near 0.92, before 0.68, after 0.63, pause 1.66 | join and near both at least the whales': 0 of 30
+turn takers p 0.2, twice 8%: {'no sign': 30} | join 0.81, near 1.40, before 0.73, after 0.67, pause 1.64 | join and near both at least the whales': 0 of 30

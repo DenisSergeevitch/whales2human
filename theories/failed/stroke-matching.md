@@ -9,6 +9,8 @@ The second whale’s own recent behavior gave the best overall forecast.
 @robikgrin · [#354](https://github.com/DenisSergeevitch/whales2human/pull/354)
 · [plan and decisions](../../experiments/stroke-matching-plan.md)
 · [replay and independent check](../../experiments/README.md#t-354-stroke-matching).
+A [follow-up](concurrent-stroke-change.md) tests whether simultaneous stroke-rate changes agree more than phase-matched changes from separate dives.
+
 This follows [T-95](shared-foraging.md) and
 [#148](https://github.com/DenisSergeevitch/whales2human/pull/148).
 A feeding attempt might involve slowing as well as speeding up. We ask

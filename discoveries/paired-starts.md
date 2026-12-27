@@ -32,6 +32,81 @@ at 1784/1785. None of the qualifying assignments reversed it at
 1917/1918 or in the May audio reconstruction. The broader
 [next-click forecast](../theories/failed/inside-opening.md) failed.
 
+## Could surface echoes hide the first gap?
+
+**At rows 1917/1918 the tag was too shallow.** Even if all ten marks
+could be surface echoes and we let the calls exchange clicks, at least
+one mark would need to arrive **57 ms** after its direct sound for B to
+have waited for A's first long gap. The depth permits at most **17.18 ms**
+under the model below. At 1784/1785 a different grouping already permits
+the order with no echoes. These are two excerpts of one encounter.
+
+[Plan and replay](../experiments/w03-surface/README.md) · @ormeilu with
+OpenAI Codex · [#3384](https://github.com/DenisSergeevitch/whales2human/pull/3384)
+· 26 December 2026 · exploratory follow-up to [one missed direct peak](../theories/current/w03-delayed-pick.md).
+
+A response to A's second click requires its direct arrival at the recorder
+by the direct arrival of B's first click. We minimized the largest delay
+from direct arrival to marked peak, allowing ±2 ms of marking error per
+click. Both direct series must meet the split-five rule above. Each click
+may have its own delay. This gives echoes more freedom than a single
+physical layout would. At zero extra delay both original assignments
+fail the order test.
+
+| S01 rows | Minimum delay with original groups | With any two fives | Surface limit | Wider allowances |
+| --- | ---: | ---: | ---: | ---: |
+| 1784/1785 | 44.65 ms | 0 ms | 13.46 ms | 24.97 ms |
+| 1917/1918 | 111.49 ms | 57 ms | 17.18 ms | 30.01 ms |
+
+**Why 57 ms?** If A2 precedes or ties B1, the earliest two direct arrivals
+are A1 and A2, at least 200 ms apart. At 1917/1918 the first two marks
+are only 139 ms apart. With delay bounded by D, no direct time is earlier
+than −2−D ms, and at least two are at or before 141 ms. So D must be at
+least 200−139−4 = 57 ms. A fit at that bound assigns marks 1, 2, 4, 6, 8
+to A in recorded order. A1 and A2 then fall at −59 and 141 ms and B1 at
+256.49 ms. This fit shows why allowing several late marks matters. The
+same allocation at 1784/1785 permits A2 at 237.8 and B1 at 286.45 ms
+without any delay. Dropping every shape constraint except a 200 ms first
+gap in A and 1 ms minimum spacing within each train leaves all four minima
+unchanged.
+
+**How much does the 200 ms rule matter?** As [@sergey-nechaev pointed
+out](https://github.com/DenisSergeevitch/whales2human/pull/3384#issuecomment-8093604934),
+200 ms is the rule's lower limit. For any proposed first gap G in ms at
+1917/1918 the same argument gives D ≥ G − 143. Even without the rest
+of the shape rule, the largest possible gap is 143 + 17.179221 ≈ 160.18 ms,
+or 143 + 30.010321 ≈ 173.01 ms with wider allowances. The two original first gaps are 254.49
+and 262.84 ms. Those measurements depend on the original grouping.
+
+**Why depth matters.** Mirror the receiver across a flat surface at the
+instant the reflection arrives. The image is twice the depth away from
+the receiver. The reflected route can therefore exceed the direct one
+by at most twice that depth plus the distance the receiver moved since
+the direct arrival. For speed ≤10 m/s in uniform water at 1450 m/s the
+delay in seconds is at most twice depth in metres divided by 1440.
+We used the deepest [Jacobs et al. S06](../SOURCES.md#s06-depth-and-posture)
+sample around each pair, adding 3 m and allowing a second of clock error,
+then 11 m and five seconds. These are sensitivity assumptions. A 57 ms
+delay would require at least 41.04 m under this model.
+
+**Coverage and limits.** Both pairs from [Sharma et al. S01](../SOURCES.md#s01-dominica-dialogues)
+passed the marked regular history screen (1779/1783 and 1915/1916).
+That gives four target calls with 20 marks and four prior calls on sw085a,
+26 March 2015. Neither pair abstained. The [retagged view](../experiments/w03-history-audit/README.md)
+shares that date. May remains outside this check because the picks are
+uncertain. Only 1917/1918 survives reassignment, so removing that excerpt
+leaves no such veto. Removing the date leaves no data.
+
+This rules out one surface reflection per mark as a way to restore
+the required order at 1917/1918, conditional on two five-click sources,
+a long first gap measured at the recorder and ten distinct arrivals.
+The [voice check](#voice-check) leaves this very pair ambiguous.
+Lost or duplicated clicks, bottom reflections and unequal propagation
+speeds remain open. No tag establishes what B heard. A shared schedule,
+an earlier cue or a start already in preparation could all fit. Testing
+a forecast beyond B's own pace and movement needs independent caller
+localization and synchronized first arrivals on new encounters.
+
 ## How often did both change?
 
 We found 19 opportunities in five recordings. Select adjacent starts from different roles no more than 1.5 s apart. Each role's previous call must have finished before both starts, begun within 16 s of its own next start and opened with five regular clicks. Require at least two recorded clicks in each new call.
@@ -202,3 +277,5 @@ A [separate April array test](../theories/failed/vertical-order.md) found a stro
 ## Public-label population check
 
 Exploratory recount, not a held test ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258)). On the public [S01](../SOURCES.md#s01-dominica-dialogues) dialogue table W03's rule admits 14 opportunities, including all 13 S01 rows of [paired-starts.csv](../experiments/paired-starts.csv), with 2/3 close and 0/11 farther joint switches. Dropping the regular-opening gate on the previous calls gives 907 pairs. Split by date, with 40 copies of the same exchange on a second tag removed, close pairs hold more joint switches on development dates (24/232 vs 17/463, one-sided Fisher p=0.0006) but not on the dates from 2015-04-01 that were already scored (5/80 vs 4/92, p=0.41). 31 of the 50 joint switches come from one tag on 2015-03-02; without it the development dates give 7/121 vs 3/212 (p=0.03). Joint switches have shorter lags (AUC 0.358). 84.3% of all close pairs start before the earlier call's second click could arrive, and a negative margin follows from a short lag, so the margin adds no evidence beyond the lag ([#778](https://github.com/DenisSergeevitch/whales2human/pull/778)). `Whale` labels have no voice check. [Notes](../experiments/w03-public-labels-funnels-part1.md) · [date split output](../experiments/w03-part5-date-split-output.txt).
+
+A proposed regular-opening control in [#1322](https://github.com/DenisSergeevitch/whales2human/pull/1322) **does not discriminate between the explanations**. Its initial shape-specific claim is withdrawn: after cross-tag deduplication its 14 static regular pairs comprise 10 persistent and 4 one-change pairs, but **zero genuine two-voice regular transitions**. Static co-occurrence is 2/312 close versus 12/555 farther, with 2 close observed against 4.164 expected under the exact within-REC null (lower tail .089), and eight pairs come from one REC. This correction leaves W03 unchanged and still requires new independently assigned two-voice transitions. [Correction, counts and replay](../experiments/w03-public-labels-funnels-part4-regular-control.md).

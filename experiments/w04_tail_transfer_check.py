@@ -5,6 +5,7 @@ The POST HOC part was added after the planned result was known.
 python3 -I w04_tail_transfer_check.py DIALOGUES OLDER BIRTH WORKBOOK
 """
 import csv
+import hashlib
 import math
 import random
 import re
@@ -13,6 +14,17 @@ import sys
 import xml.dom.pulldom as pulldom
 import zipfile
 from decimal import Decimal as D
+
+WANT = ["1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+        "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
+        "a5be2fc8c5f35efd3b5f815de7c9fcd4791e1e1e1e7eda8c116e399372f1e5b7",
+        "0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8"]         # dialogues, older, birth, workbook
+if len(sys.argv) != len(WANT) + 1:
+    sys.exit("expected files: DIALOGUES OLDER BIRTH WORKBOOK")
+for name, want in zip(sys.argv[1:], WANT):
+    with open(name, "rb") as f:
+        if hashlib.sha256(f.read()).hexdigest() != want:
+            sys.exit(f"refused: {name} is not the pinned input")
 
 dialogues, older, birth, workbook = sys.argv[1:5]
 Q = D("0.0000001")

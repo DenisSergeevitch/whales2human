@@ -1,0 +1,5 @@
+people laughing: near 86 / 35.5 = 2.42, before 1.90, after 1.80; starts with a cue 180, expected 87.5, ratio 2.06
+people talking: near 618 / 471.2 = 1.31, before 1.11, after 1.16; starts with a cue 1543, expected 1466.6, ratio 1.05
+marmosets apart: sessions in the authors' table 106 calls 11450
+pairs used 16
+marmosets apart: near 25 / 32.2 = 0.78, before 0.21, after 0.22; starts with a cue 26, expected 115.7, ratio 0.22

@@ -1,0 +1,15 @@
+all rows on UTC date 7016
+nearest before 15:02:05.406000 after 15:39:19.326000
+minutes 0 pad_s 0 rows 0 distinct 0 grid_us 0 max_gap_us None repeats None
+intervals_us
+minutes 0 pad_s 60 rows 0 distinct 0 grid_us 0 max_gap_us None repeats None
+intervals_us
+minutes -10 pad_s 0 rows 22 distinct 22 grid_us 1000 max_gap_us 9471000 repeats 1
+intervals_us 9471000 9429000 9429000 9412000 9433000 9434000 9430000 9438000 9432000 9420000 9430000 9423000 9423000 9425000 9440000 9425000 9441000 9425000 9415000 9438000 9431000
+minutes -10 pad_s 60 rows 35 distinct 35 grid_us 1000 max_gap_us 9471000 repeats 13
+intervals_us 9425000 9426000 9439000 9427000 9432000 9429000 9471000 9429000 9429000 9412000 9433000 9434000 9430000 9438000 9432000 9420000 9430000 9423000 9423000 9425000 9440000 9425000 9441000 9425000 9415000 9438000 9431000 9435000 9434000 9434000 9434000 9423000 9427000 9416000
+minutes 10 pad_s 0 rows 0 distinct 0 grid_us 0 max_gap_us None repeats None
+intervals_us
+minutes 10 pad_s 60 rows 0 distinct 0 grid_us 0 max_gap_us None repeats None
+intervals_us
+synthetic controls OK

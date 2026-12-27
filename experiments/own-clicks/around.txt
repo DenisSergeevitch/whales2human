@@ -1,0 +1,70 @@
+
+GULF, the caller's clicks
+   sure forecasts                      795 of 846 = 0.94 (0.92 to 0.96), 68 encounters
+   at click 9 to 11                    192 of 209 = 0.92 (0.87 to 0.97), 48 encounters
+   at click 12 to 25                   440 of 461 = 0.95 (0.93 to 0.98), 55 encounters
+   later                               163 of 176 = 0.93 (0.86 to 0.96), 30 encounters
+   22 to 26 dB over the noise          285 of 303 = 0.94 (0.90 to 0.97), 53 encounters
+   26 to 32 dB                         315 of 333 = 0.95 (0.93 to 0.97), 50 encounters
+   32 dB and more                      195 of 210 = 0.93 (0.90 to 0.96), 36 encounters
+   pace under 45 ms                    315 of 338 = 0.93 (0.89 to 0.97), 48 encounters
+   pace of 45 ms and more              480 of 508 = 0.94 (0.92 to 0.97), 58 encounters
+   the ground's word changes nothing   652 of 684 = 0.95 (0.94 to 0.97), 68 encounters
+   the ground's word changes the end   143 of 162 = 0.88 (0.83 to 0.93), 36 encounters
+   both readers sure, and of one mind  421 of 437 = 0.96 (0.94 to 0.98), 58 encounters
+   the call has no hole                585 of 609 = 0.96 (0.94 to 0.98), 66 encounters
+   without each encounter in turn      0.94 to 0.94
+   every encounter counts the same     0.92 (0.87 to 0.97), 68 encounters
+   by year                             2018 108 of 110, 2019 544 of 588, 2020 143 of 148
+   by place                            s1 142 of 149, s3 208 of 217, s6 220 of 238, s7 50 of 55, s9 175 of 187
+   more than counting? Every call as read, also the open ones
+      all                              right 537 of 663, expected 388.8, more by +0.223 (+0.134 to +0.295), 47 encounters
+      forecasts at click 9 to 11       right 186 of 246, expected 131.3, more by +0.222 (+0.106 to +0.342), 37 encounters
+      forecasts at click 12 and later  right 351 of 417, expected 257.5, more by +0.224 (+0.118 to +0.302), 37 encounters
+      without each encounter in turn   +0.202 to +0.254
+      every encounter counts the same  more by 0.30 (0.21 to 0.39), 47 encounters
+      without the 0 calls after which the sound stops within 0.6 s   right 537 of 663, expected 388.8, more by +0.223 (+0.134 to +0.295), 47 encounters
+   days: 85 with a call past the opening of W01, 63 with a sure forecast, 63 days and places
+   the 2021 calls without a gap of 100 ms: 808 have 9 to 12 clicks, 884 13 to 25, 329 more. Their last gap is 1.17 times the pace before it (half of them 1.00 to 1.46)
+
+PACIFIC, the caller's clicks
+   sure forecasts                      754 of 930 = 0.81 (0.73 to 0.90), 43 encounters
+   at click 9 to 11                    341 of 394 = 0.87 (0.80 to 0.93), 33 encounters
+   at click 12 to 25                   331 of 406 = 0.82 (0.75 to 0.91), 33 encounters
+   later                               82 of 130 = 0.63 (0.56 to 0.83), 18 encounters
+   22 to 26 dB over the noise          283 of 365 = 0.78 (0.72 to 0.86), 30 encounters
+   26 to 32 dB                         315 of 382 = 0.82 (0.72 to 0.94), 34 encounters
+   32 dB and more                      156 of 183 = 0.85 (0.74 to 0.93), 23 encounters
+   pace under 45 ms                    451 of 555 = 0.81 (0.74 to 0.92), 25 encounters
+   pace of 45 ms and more              303 of 375 = 0.81 (0.71 to 0.89), 38 encounters
+   the ground's word changes nothing   590 of 724 = 0.81 (0.72 to 0.92), 40 encounters
+   the ground's word changes the end   164 of 206 = 0.80 (0.73 to 0.87), 25 encounters
+   both readers sure, and of one mind  468 of 573 = 0.82 (0.70 to 0.92), 37 encounters
+   the call has no hole                657 of 765 = 0.86 (0.79 to 0.94), 35 encounters
+   without each encounter in turn      0.80 to 0.86
+   every encounter counts the same     0.78 (0.67 to 0.88), 43 encounters
+   by year                             2006 1 of 2, 2010 10 of 10, 2012 0 of 2, 2015 0 of 1, 2016 3 of 3, 2017 145 of 224, 2018 1 of 1, 2019 3 of 3, 2020 257 of 282, 2022 7 of 7, 2023 101 of 131, 2024 226 of 264
+   by place                            cross_a 1 of 2, hawaii_k 7 of 12, kauai_a 8 of 8, phr_a 10 of 10, phr_b 591 of 680, saipan_a 137 of 218
+   more than counting? Every call as read, also the open ones
+      all                              right 543 of 683, expected 349.5, more by +0.283 (+0.223 to +0.353), 26 encounters
+      forecasts at click 9 to 11       right 281 of 340, expected 164.3, more by +0.343 (+0.287 to +0.391), 25 encounters
+      forecasts at click 12 and later  right 262 of 343, expected 185.2, more by +0.224 (+0.171 to +0.340), 17 encounters
+      without each encounter in turn   +0.275 to +0.322
+      every encounter counts the same  more by 0.40 (0.27 to 0.54), 26 encounters
+      without the 3 calls after which the sound stops within 0.6 s   right 542 of 682, expected 349.5, more by +0.282 (+0.222 to +0.352), 26 encounters
+   days: 62 with a call past the opening of W01, 44 with a sure forecast, 44 days and places
+   the 813 calls without a gap of 100 ms: 363 have 9 to 12 clicks, 347 13 to 25, 103 more. Their last gap is 1.24 times the pace before it (half of them 1.03 to 1.66)
+
+IS THE SIGN A JUMP? Rule 4, looked at from more sides
+   the caller's clicks  both seas                after a jump 1443 of 1611, without one 106 of 165, difference +0.253 (+0.020 to +0.386); without each encounter in turn +0.087 to +0.270
+   the caller's clicks  the Gulf alone           after a jump 741 of 784, without one 54 of 62, difference +0.074 (-0.005 to +0.160); without each encounter in turn +0.059 to +0.094
+   the caller's clicks  the Pacific alone        after a jump 702 of 827, without one 52 of 103, difference +0.344 (-0.004 to +0.446); without each encounter in turn +0.121 to +0.375
+   the caller's clicks  without saipan_a_07      after a jump 1328 of 1458, without one 84 of 102, difference +0.087 (+0.004 to +0.184); without each encounter in turn +0.071 to +0.102
+   the caller's clicks  rows of up to 25 clicks  after a jump 1194 of 1288, without one 93 of 114, difference +0.111 (-0.003 to +0.201); without each encounter in turn +0.050 to +0.126
+   the caller's clicks  the lower limit with eight other draws: +0.017 to +0.028
+   second reader        both seas                after a jump 1325 of 1602, without one 68 of 104, difference +0.173 (+0.032 to +0.244); without each encounter in turn +0.108 to +0.186
+   second reader        the Gulf alone           after a jump 699 of 793, without one 33 of 42, difference +0.096 (-0.049 to +0.227); without each encounter in turn +0.055 to +0.116
+   second reader        the Pacific alone        after a jump 626 of 809, without one 35 of 62, difference +0.209 (-0.009 to +0.301); without each encounter in turn +0.134 to +0.230
+   second reader        without saipan_a_07      after a jump 1248 of 1448, without one 52 of 68, difference +0.097 (-0.009 to +0.208); without each encounter in turn +0.072 to +0.113
+   second reader        rows of up to 25 clicks  after a jump 1202 of 1308, without one 64 of 79, difference +0.109 (-0.016 to +0.188); without each encounter in turn +0.049 to +0.122
+   second reader        the lower limit with eight other draws: +0.023 to +0.034

@@ -4,12 +4,16 @@
 
 **Prediction.** On the record of one tag, codas of the kind `1+1+3` last longer while the tagged whale rises than while it sinks. On the five days with both that we have, by 57% on average and by 28% on the day with most calls.
 
+*Corrected on 24 December 2026, before any new data ([#2554](https://github.com/DenisSergeevitch/whales2human/pull/2554)).* **By the rules below the average is 42%, not 57%.** Our run on the old days left out sw16_133b without saying so. That tag is out of the main test because none of its codas is credited to its wearer, but here the codas of any whale count. By the rule for several tags on one day it stands for its day, with 18 codas sinking and 44 rising in place of 18 and 10. That day then gives +26% in place of +114%. The calls last longer while rising on all five days as before, and the second prediction does not change ([program](both_tags.py), [output](both-tags-output.txt)). The rules, the limits and the program for new tags are untouched.
+
+**A limit we had not named**, asked for by @YevgeniyMovsesov, who [recounted this from the text of the plan](https://github.com/DenisSergeevitch/whales2human/pull/2554) and got 50 rising codas on sw16_133b, not 44. Only time on the whale counts. We take it from [deployments.csv](../behaviour-labels/deployments.csv), which ends this tag at 16,260 s. Six rising codas start 1 to 22 s after that. The table seems to be cautious here: the tag went on rising at about 1 m/s and shaking as on a swimming whale, and floated evenly at 0.2 to 0.3 m/s only from 55 s later. With the six codas that day gives +29% and the average stays at 42%.
+
 **New data** means days that are not in S19A. Any clan that uses `1+1+3` will do. The codas may be the wearer's or another whale's.
 
 | Rule | |
 | --- | --- |
 | Direction | Change of depth from 15 s before to 15 s after the start of the coda. Sinking or rising: more than 0.4 m/s |
-| Left out | Codas above 10 m, where tables miss many |
+| Left out | Codas above 10 m, where tables miss many. Time when the tag is not on the whale (named on 24 December 2026, the program expects depth cut to it) |
 | A day counts | One tag with at least five such codas in each direction. Of several tags on one day the one with most in its rarer direction |
 | Score of a day | Mean ln duration rising minus sinking. Codas of one five-minute piece are averaged first |
 | **HOLDS** | At least five days, and one-sided p ≤ .05 when whole days change sign |

@@ -1,0 +1,56 @@
+1. Another way to count, with sunset and sunrise themselves: by which shift of the labels does the most activity fall between sunset and sunrise?
+   Gulf dolphins: best shift -0.25 h (weeks drawn again: -0.25 to +0.00). Excess share in the dark +0.414 there, +0.413 at 0, -0.284 at -10
+   Pacific white-sided dolphins: best shift +0.00 h (weeks drawn again: -0.25 to +0.00). Excess share in the dark +0.329 there, +0.329 at 0, -0.195 at -10
+   Western North Atlantic: best shift +0.00 h (weeks drawn again: -0.25 to +0.00). Excess share in the dark +0.317 there, +0.317 at 0, -0.211 at -10
+   Hawaii: best shift -10.00 h (weeks drawn again: -10.00 to -9.75). Excess share in the dark +0.337 there, -0.256 at 0, +0.337 at -10
+2. Single stretches: middle of the activity in every half year of every series, with 40 or more dates
+   Gulf dolphins: 47 stretches, middle half -1.0 to +0.8 from the table, more than 3 h off: 1 ['Gg MC 2016a -3.5']
+   Pacific white-sided dolphins: 20 stretches, middle half -1.6 to +0.7 from the table, more than 3 h off: 3 ['LoA CINMS_C 2019b -6.8', 'LoA SCB_H 2010b -9.4', 'LoA SCB_H 2017a +7.0']
+   Western North Atlantic: 71 stretches, middle half -0.4 to +0.4 from the table, more than 3 h off: 0 []
+   Hawaii: 59 stretches, middle half -0.7 to +0.4 from the table, more than 3 h off: 2 ['Gm Hawaii 2014a -5.6', 'Gm Hawaii 2015a -6.6']
+3. Ship surveys: which constant clocks (label minus universal time, whole hours) leave fewer than 3 dates and fewer than 10% of the dates with sightings in the dark?
+   1991 731820d0 NEFSC Harbor Porpoise 1991: [-6, -5, -4, -3]
+   1992 452c007f SEFSC Atlantic surveys 1992: [-5]
+   1992 9f5eb59d SEFSC GoMex Oceanic 1992 (199): [-5]
+   1993 21ad676e SEFSC GoMex Oceanic 1993 (W): [-6]
+   1993 65bdcbf8 SEFSC GoMex Oceanic 1993 (S): [-5]
+   1994 fd412600 SEFSC GoMex Oceanic 1994: [-4]
+   1994 44638b52 SEFSC Gomex Shelf 1994: [-5]
+   1995 44ead6c2 SEFSC Caribbean Survey 1995: [-5, -4]
+   1995 f2276bd7 NEFSC 1995 pe9501: [-6, -5, -4]
+   1995 0c77e38a NEFSC 1995 AJ9501 (Part I): [-7, -6, -5, -4, -3]
+   1995 820ebc77 NEFSC 1995 pe9502: [-5, -4, -3]
+   1996 56f10d68 SEFSC GoMex Oceanic 1996: [-5]
+   1997 72ea2b98 SEFSC GoMex Oceanic 1997: [-5]
+   1997 7844aadd NEFSC Survey 1997: [-6, -5, -4, -3]
+   1998 0f1784e3 NEFSC Survey 1998 1: [-6, -5, -4]
+   1998 52b430e7 SEFSC Atlantic surveys, 1998 (3): [-4]
+   1998 1f821639 NEFSC Survey 1998 2: [-6, -5, -4, -3]
+   1999 185fe247 SEFSC GoMex Oceanic 1999: [-5]
+   1999 9be55037 SEFSC Atlantic surveys 1999: [-4, -3]
+   2000 b7d5f7db SEFSC Caribbean Survey 2000: [-4]
+   2000 7e639463 SEFSC GoMex Oceanic 2000: [-5]
+   2000 82c4c3d2 Gomex Sperm Whale Survey 2000: [-6, -5]
+   2000 34b60255 SEFSC Gomex Shelf 2000: [-6, -5, -4]
+   2001 d3e48d53 SEFSC GoMex Oceanic 2001: [-5]
+   2001 2c308770 SEFSC Gomex Shelf 2001: [-5]
+   2002 a4ab13a5 NEFSC Deepwater Marine Mammal 2002: [-7, -6, -5, -4, -3, -2]
+   2004 eca6ce5b NEFSC Mid-Atlantic Marine Mammal Abundance Survey 20: [-6, -5, -4, -3]
+   2011 ae7dfcab AMAPPS Northeast Shipboard Cruise Summer 2011: [-5, -4, -3]
+   2011 402fe4b9 AMAPPS_NOAA/NMFS_NEFSCBoat2011: [-7, -6, -5, -4, -3, -2, -1]
+   2013 a5662ff8 AMAPPS Northeast Shipboard Cruise Summer 2013: [-6, -5, -4]
+   2014 de8134a7 AMAPPS Northeast Shipboard Cruise Spring 2014: [-4]
+   2016 5d89b3ba AMAPPS Northeast Shipboard Cruise Summer 2016: [-6, -5, -4, -3]
+   2016 40234e8a AMAPPS Southeast Shipboard Cruise Summer 2016: [-5, -4, -3]
+   2017 d9c4fc62 SEFSC GoMMAPPS Vessel Survey 2017 Summer: [-6, -5]
+   2018 5af68f8f SEFSC GoMMAPPS Vessel Survey 2018 Winter: [-7, -6, -5]
+   2018 8bd1df3e SEFSC GoMMAPPS Vessel Survey 2018 Summer: [-5, -4]
+   2021 5a915296 NOAA Ship Gordon Gunter Vessel Line-transect Survey : [-4, -3]
+   2021 e5de46e1 AMAPPS Northeast Shipboard Cruise Summer 2021: [-2, -1, 0, 1]
+   2023 0a785fa9 NOAA Ship Gordon Gunter Vessel Line-transect Survey : []
+   2023 5012a30d Vessel Surveys for Abundance and Distribution of Mar: [-5, -4]
+   2024 46a7de85 Vessel Surveys for Abundance and Distribution of Mar: [-5]
+   universal time possible in 1 surveys
+4. The Azores: trips of the firm Futurismo in both tables. Label in MONICET minus label in the Futurismo table, encounters within 2 km on one date, minutes
+   winter time: 104 encounters, within 10 min 0.91, 50 to 70 min apart 0.00
+   summer time: 780 encounters, within 10 min 0.94, 50 to 70 min apart 0.00

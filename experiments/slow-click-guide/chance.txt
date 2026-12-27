@@ -1,0 +1,32 @@
+1. Exact chance, by season. 95% ranges from whole weeks, 4,000 draws, seed 0
+                 cases weeks  after / last 20 s (planned)     after / earlier 20 s            last 20 s / earlier 20 s
+2022               591    30   -6.6% (-21.9 to +10.0)          -5.7% (-17.4 to  +6.0)          +0.9% (-10.1 to +12.3)
+2024-25            456    24  -14.4% (-24.3 to  -3.3)          -1.9% (-15.5 to  +8.8)         +14.6% ( -4.4 to +30.7)
+2023               559    25   -0.2% (-13.7 to +15.6)          -5.2% (-15.0 to  +7.3)          -5.0% (-19.7 to +13.1)
+2022 + 2024-25    1047    54  -10.3% (-19.9 to  -0.4)          -4.0% (-12.6 to  +4.0)          +7.0% ( -3.2 to +17.5)
+all three         1606    79   -6.9% (-15.0 to  +1.7)          -4.4% (-11.1 to  +2.4)          +2.7% ( -6.5 to +11.9)
+   Upper end of the planned range, 2022 + 2024-25, with bootstrap seeds 0 to 19: -0.5 to +0.6%, below 0 with 9 of 20
+   Lower end against the earlier 20 s, same seeds: -13.2 to -12.4%
+
+2. Bouts moved to the listeners of another recording of the same season and length, 2022 + 2024-25, 400 times, seed 2
+   after / last 20 s (planned)  mean -0.3%, 95% of them -11.5 to +12.9%. Measured -10.3%: as far that way in 4.5% of the runs
+   after / earlier 20 s         mean +0.4%, 95% of them -9.3 to +12.8%. Measured -4.0%: as far that way in 23.5% of the runs
+   last 20 s / earlier 20 s     mean +0.9%, 95% of them -8.0 to +10.4%. Measured +7.0%: as far that way in 9.2% of the runs
+
+3. Half the 95% range by number of cases, whole weeks of 2022 + 2024-25 drawn until there are that many
+      10 cases: planned baseline +-129.7 points, earlier baseline +-65.1 points
+      70 cases: planned baseline +-34.6 points, earlier baseline +-29.8 points
+     150 cases: planned baseline +-24.0 points, earlier baseline +-21.3 points
+     250 cases: planned baseline +-18.7 points, earlier baseline +-16.5 points
+     500 cases: planned baseline +-13.5 points, earlier baseline +-12.4 points
+    1047 cases: planned baseline +-9.7 points, earlier baseline +-8.4 points
+    2000 cases: planned baseline +-6.8 points, earlier baseline +-5.9 points
+    3000 cases: planned baseline +-5.6 points, earlier baseline +-4.8 points
+    3500 cases: planned baseline +-5.3 points, earlier baseline +-4.6 points
+    4000 cases: planned baseline +-4.9 points, earlier baseline +-4.2 points
+    4500 cases: planned baseline +-4.6 points, earlier baseline +-4.1 points
+    5000 cases: planned baseline +-4.4 points, earlier baseline +-3.8 points
+
+4. An earlier bout still sounds in the last 20 s in 2 of 1047 test cases, in the earlier 20 s in 12
+   T-1439, frozen rows: 16 pairs, 0.809 clicks/s in the 20 s before the forecast. Its -0.046 is -5.6% of that, and -5.6% of the 0.81 in the plan
+   T-1439, strictly causal rows: 16 pairs, 0.772 clicks/s in the 20 s before the forecast. Its -0.152 is -19.7% of that, and -18.8% of the 0.81 in the plan

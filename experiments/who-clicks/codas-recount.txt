@@ -1,0 +1,13 @@
+runs 1651, codas 436, candidate codas 142, runs needed 411, minutes 115
+with three clicks 408, quality 296, arrays agree 233, upright 289, clear 216, cases 46
+1706-41: candidates 18, spacing 5 of 6 (83%), loudness 3 of 6 (50%), tempo 3 of 6 (50%), time 6 of 6 (100%)
+1706-77: candidates 13, spacing 9 of 9 (100%), loudness 5 of 9 (56%), tempo 1 of 9 (11%), time 8 of 9 (89%)
+1706-121: candidates 12, spacing 5 of 6 (83%), loudness 4 of 6 (67%), tempo 5 of 6 (83%), time 6 of 6 (100%)
+1706-168: candidates 1, spacing 0 of 0, loudness 0 of 0, tempo 0 of 0, time 0 of 0
+1705-97: candidates 14, spacing 6 of 6 (100%), loudness 4 of 6 (67%), tempo 4 of 6 (67%), time 6 of 6 (100%)
+1706-285: candidates 57, spacing 12 of 14 (86%), loudness 8 of 14 (57%), tempo 11 of 14 (79%), time 11 of 14 (79%)
+1705-264: candidates 27, spacing 4 of 5 (80%), loudness 1 of 4 (25%), tempo 4 of 5 (80%), time 4 of 5 (80%)
+all: spacing 41 of 46 (89%), loudness 25 of 45 (56%), tempo 28 of 46 (61%), time 41 of 46 (89%)
+spacing where loudness is wrong: 17 of 20 (85%) | where the other whale called last: 5 of 5 (100%) | where all three runs are upright: 28 of 29 (97%)
+own and other swapped in 22 blocks: as many right or more in 0.0000 of 20,000 draws
+whole encounters drawn: 95% limits 0.833 to 0.956; encounters with three cases or more: 6

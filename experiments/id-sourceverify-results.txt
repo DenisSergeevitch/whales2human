@@ -1,0 +1,14 @@
+{'rows': 3933, 'meta': 1375, 'focal': 1423, 'excluded': Counter({'cross-tag match': 109, 'name or focal disagreement': 69, 'missing or nonunique join': 53, 'too long': 1, 'nonpositive gap': 1}), 'retained': Counter({'clicks': 6233, 'used': 6221, 'series': 1190, 'invalid IPI': 12, 'no IPI field': 0}), 'sizes': {'sw061b': 1940, 'sw078a': 397, 'sw078b': 33, 'sw078c': 117, 'sw085a': 1040, 'sw090a': 688, 'sw090b': 181, 'sw091a': 207, 'sw091b': 217, 'sw097a': 80, 'sw100a': 125, 'sw100b': 269, 'sw106a': 255, 'sw106b': 165, 'sw114a': 4, 'sw114b': 142, 'sw115b': 21, 'sw119b': 84, 'sw133a': 159, 'sw134a': 97}}
+focal 1423 excluded {'too long': 1, 'missing or nonunique join': 53, 'nonpositive gap': 1, 'cross-tag match': 109, 'name or focal disagreement': 69} ipi {'series': 1190, 'clicks': 6233, 'no IPI field': 0, 'invalid IPI': 12, 'used': 6221}
+128 full return 4 3 empty roster 0 sizes {1: 3, 4: 1} retained 4 expected 0.7714 false singleton 0 masked sizes {0: 3, 3: 1}
+128 full first 7 7 empty roster 2 sizes {0: 5, 1: 2} retained 0 expected 0 false singleton 2 masked sizes {0: 5, 1: 2}
+128 full lost 1 1 empty roster 0 sizes {1: 1} retained 0 expected 0 false singleton 1 masked sizes {1: 1}
+128 photo return 4 3 empty roster 0 sizes {1: 4} retained 4 expected 2.3333 false singleton 0 masked sizes {0: 4}
+128 photo first 7 7 empty roster 3 sizes {0: 7} retained 0 expected 0 false singleton 0 masked sizes {0: 7}
+128 photo lost 1 1 empty roster 0 sizes {0: 1} retained 0 expected 0 false singleton 0 masked sizes {0: 1}
+16 full return 6 4 empty roster 0 sizes {1: 3, 4: 2, 5: 1} retained 6 expected 1.556 false singleton 0 masked sizes {0: 3, 3: 2, 4: 1}
+16 full first 12 12 empty roster 2 sizes {0: 6, 2: 2, 3: 1, 1: 2, 4: 1} retained 0 expected 0 false singleton 2 masked sizes {0: 6, 2: 2, 3: 1, 1: 2, 4: 1}
+16 full lost 1 1 empty roster 0 sizes {1: 1} retained 0 expected 0 false singleton 1 masked sizes {1: 1}
+16 photo return 6 4 empty roster 0 sizes {1: 5, 2: 1} retained 6 expected 3.5 false singleton 0 masked sizes {0: 5, 1: 1}
+16 photo first 12 12 empty roster 6 sizes {0: 10, 1: 2} retained 0 expected 0 false singleton 2 masked sizes {0: 10, 1: 2}
+16 photo lost 1 1 empty roster 0 sizes {0: 1} retained 0 expected 0 false singleton 0 masked sizes {0: 1}

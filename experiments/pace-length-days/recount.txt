@@ -1,0 +1,4 @@
+test        140 pairs, length taken out +0.367. Unevenness 0.0: unrelated whales score as high in 0.03% of 20,400 worlds
+test        140 pairs, length taken out +0.367. Unevenness 0.5: unrelated whales score as high in 0.43% of 20,400 worlds
+test        140 pairs, length taken out +0.367. Unevenness 0.8: unrelated whales score as high in 2.37% of 20,400 worlds
+development 615 pairs, length taken out +0.307. Unevenness 0.8: unrelated whales score as high in 0.97% of 20,400 worlds

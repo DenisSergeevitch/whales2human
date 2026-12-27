@@ -1,0 +1,74 @@
+clock changes (s) 0 0
+a 35132 clicks 7 hunts 103 buzzes
+b 55756 clicks 14 hunts 177 buzzes
+c 30184 clicks 6 hunts 134 buzzes
+b eligible ticks 1891 buzzes 177 missed grid 126
+c eligible ticks 933 buzzes 134 missed grid 94
+group    geometry     n  flagged  mean S  mean excess  contribution (m)
+b        same        14       2   20.576       21.160        5.809
+b        missing     36       8   -0.663       -0.166       -0.117
+b        opposite     1       0    7.221        7.947        0.156
+b        all         51      10    5.322        5.847        5.847
+c        same        24       5    8.873        4.489        2.693
+c        missing     12       1   13.273        9.327        2.798
+c        opposite     4       0   23.186       19.501        1.950
+c        all         40       6   11.625        7.442        7.442
+both     same        38       7   13.185       10.631        4.439
+both     missing     48       9    2.821        2.207        1.164
+both     opposite     5       0   19.993       17.190        0.944
+both     all         91      16    8.092        6.548        6.548
+Flagged opposite: []
+case hunt toward   S(m) pre(m) control(m) ticks last-depth agrees
+b47     3 down      7.22    6.21       0.28    20 True
+c97     5 down     46.11   48.86        nan     0 True
+c114    6 down    -13.56   38.47      23.56    10 True
+c115    6 down      6.18  -28.24       7.03     2 True
+c116    6 down     54.01    3.61     -39.34     4 True
+opposite unflagged 5 wins/ties/losses [4, 0, 1] mean advantage (m) 39.986
+b 1 advantage 14.442
+c 4 advantage 46.371
+pre 5 paired observed, control, difference (m) 39.986 27.565 12.421
+null 4 paired observed, control, difference (m) 13.462 -2.118 15.58
+hunt 3 1 advantage, without 14.442 46.371
+hunt 5 1 advantage, without 92.228 26.925
+hunt 6 3 advantage, without 31.086 53.335
+clock changes (s) -1 -1
+opposite unflagged 5 wins/ties/losses [4, 0, 1] mean advantage (m) 39.523
+b 1 advantage 14.465
+c 4 advantage 45.788
+pre 5 paired observed, control, difference (m) 39.523 29.152 10.371
+null 4 paired observed, control, difference (m) 13.112 -1.641 14.753
+hunt 3 1 advantage, without 14.465 45.788
+hunt 5 1 advantage, without 92.718 26.225
+hunt 6 3 advantage, without 30.145 53.592
+lost [] added [] flipped []
+clock changes (s) -1 1
+opposite unflagged 5 wins/ties/losses [4, 0, 1] mean advantage (m) 40.355
+b 1 advantage 14.465
+c 4 advantage 46.827
+pre 5 paired observed, control, difference (m) 40.355 25.676 14.679
+null 4 paired observed, control, difference (m) 13.79 -1.817 15.607
+hunt 3 1 advantage, without 14.465 46.827
+hunt 5 1 advantage, without 91.454 27.58
+hunt 6 3 advantage, without 31.951 52.96
+lost [] added [] flipped []
+clock changes (s) 1 -1
+opposite unflagged 5 wins/ties/losses [4, 0, 1] mean advantage (m) 39.523
+b 1 advantage 14.465
+c 4 advantage 45.788
+pre 5 paired observed, control, difference (m) 39.523 29.1 10.424
+null 4 paired observed, control, difference (m) 13.112 -1.68 14.793
+hunt 3 1 advantage, without 14.465 45.788
+hunt 5 1 advantage, without 92.718 26.225
+hunt 6 3 advantage, without 30.145 53.591
+lost [] added [] flipped []
+clock changes (s) 1 1
+opposite unflagged 5 wins/ties/losses [4, 0, 1] mean advantage (m) 40.355
+b 1 advantage 14.465
+c 4 advantage 46.827
+pre 5 paired observed, control, difference (m) 40.355 25.623 14.731
+null 4 paired observed, control, difference (m) 13.79 -2.564 16.354
+hunt 3 1 advantage, without 14.465 46.827
+hunt 5 1 advantage, without 91.454 27.58
+hunt 6 3 advantage, without 31.951 52.96
+lost [] added [] flipped []

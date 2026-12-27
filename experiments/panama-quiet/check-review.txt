@@ -1,0 +1,51 @@
+calls of the three whales: [74, 27, 61]
+1. the list: heard 239; 10 to 30 s after 0 of 13.1; before 0 of 12.8; first 10 s 3 of 6.6
+   whales moved in time: none seen in 0 of 4999 worlds, p = 0.0002
+2. sounds at a whale's place that are not listed (time, whale, dB, km from best place, s since the nearest listed call of another whale)
+   15:36:02 ahead  27 dB  0.2 km  +15 s, arrival  +6.4 s
+   15:59:15 north  34 dB  0.3 km   +5 s, arrival  -2.1 s
+   15:59:19 north  20 dB  1.5 km   +9 s, arrival  +1.9 s  again or echo
+   16:20:12 ahead  27 dB  0.8 km   +6 s, arrival  -2.1 s
+   16:24:26 ahead  18 dB  2.5 km  +11 s, arrival  +2.0 s
+   16:45:02 ahead  31 dB  0.5 km   +5 s, arrival  -3.9 s
+   16:45:05 ahead  18 dB  6.7 km   +8 s, arrival  +0.0 s  again or echo
+   17:10:11 north  22 dB  0.7 km  +14 s, arrival  +4.0 s
+   17:18:15 north  37 dB  0.5 km   +5 s, arrival  -3.2 s
+   17:18:15 north  37 dB  0.5 km   +5 s, arrival  -3.2 s  again or echo
+   17:22:50 ahead  25 dB  3.2 km   +4 s, arrival  -3.7 s
+   17:34:52 north  28 dB  0.9 km   +4 s, arrival  -3.9 s
+   18:22:38 behind 28 dB  0.4 km   +6 s, arrival  -1.5 s
+   18:40:38 north  18 dB 13.4 km   -4 s, arrival  +nan s  not from there
+   18:50:26 behind 19 dB  3.7 km   +8 s, arrival  +0.2 s
+   18:59:53 north  37 dB  0.2 km   +3 s, arrival  -3.8 s
+   19:15:59 north  20 dB  1.0 km  +13 s, arrival  +3.5 s
+   20:26:03 north  17 dB  1.2 km  +12 s, arrival  +3.0 s
+   counted: 14, of 25 dB or more 9
+3. listed and found calls in the seconds listened to
+   on its way to 0 s:  2359 s, listed 0, with clear finds 8, with all 8, due 6.9; no link: as few 0.679, as many 0.450; as few when our hearing (88%) is allowed for 0.789
+   0 to 5 s:  1208 s, listed 3, with clear finds 3, with all 8, due 3.7; no link: as few 0.986, as many 0.044; as few when our hearing (80%) is allowed for 0.996
+   5 to 10 s:  1006 s, listed 0, with clear finds 1, with all 1, due 3.1; no link: as few 0.181, as many 0.959; as few when our hearing (90%) is allowed for 0.234
+   10 to 30 s:   658 s, listed 0, with clear finds 0, with all 0, due 2.2; no link: as few 0.131, as many 1.000; as few when our hearing (96%) is allowed for 0.140
+   5 to 30 s:  1664 s, listed 0, with clear finds 1, with all 1, due 5.3; no link: as few 0.035, as many 0.996; as few when our hearing (92%) is allowed for 0.051
+4. found calls put back: 10 to 30 s after 0 of 15.1, before 15 of 14.5 (clear); 0 of 15.8, 15 of 15.1 (all)
+5. the later pile-up: calls 60 to 130 s after an arrival, times the usual; and the highest of all 70 s windows that start 30 to 100 s after
+   real list 1.92, highest window 1.92
+   no link, calls lost for 0 s after an arrival: middle 0.98, as high 0.000; highest window as high 0.000
+   no link, calls lost for 30 s after an arrival: middle 1.17, as high 0.003; highest window as high 0.005
+   no link, calls lost for 45 s after an arrival: middle 1.25, as high 0.005; highest window as high 0.010
+   no link, calls lost for 60 s after an arrival: middle 1.36, as high 0.032; highest window as high 0.050
+   no link, calls lost for 75 s after an arrival: middle 1.10, as high 0.018; highest window as high 0.047
+   no link, calls lost for 90 s after an arrival: middle 0.76, as high 0.003; highest window as high 0.017
+6. how many separate couples of calls stand behind the row 'neither whale can have heard the other', and behind the pile-up
+   list: 0 counts, 0 couples of calls made closer in time than sound travels
+   with clear finds: 15 counts, 8 couples of calls made closer in time than sound travels
+   with all finds: 15 counts, 8 couples of calls made closer in time than sound travels
+   north and ahead, 60 to 130 s after an arrival: 22 of 12.4; -60 to -30 s: 0 of 6.8
+   north and behind, 60 to 130 s after an arrival: 53 of 22.6; -60 to -30 s: 0 of 11.2
+   ahead and behind, 60 to 130 s after an arrival: 13 of 10.9; -60 to -30 s: 0 of 5.7
+   14 to 17 h: 60 to 130 s after 53 of 30.1; 10 to 30 s after 0 of 8.6
+   17 to 22 h: 60 to 130 s after 35 of 15.8; 10 to 30 s after 0 of 4.5
+7. files of the whole set, all days: seconds from the start of one file to the next
+   all days: 1963 files; next file after 0 to 20 s 28, 20 to 50 s 102, 50 to 80 s 126
+   2015_01_29: 165 files; next file after 0 to 20 s 5, 20 to 50 s 0, 50 to 80 s 18
+   2015_02_14: 307 files; next file after 0 to 20 s 11, 20 to 50 s 57, 50 to 80 s 51

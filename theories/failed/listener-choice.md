@@ -23,6 +23,8 @@ both the caller and the pulse match. A bad match on 33 or 35 could
 undo the conclusion. With no timing restrictions we would need to
 verify the source of four clicks. We have no such identifications.
 
+*Added 2026-12-24 ([#2481](https://github.com/DenisSergeevitch/whales2human/pull/2481)):* Both whales, 241a/b, were in a sonar experiment ([S164F](../../SOURCES.md#s164f-double-deployments)). Of the same 26 cases [T-1372](sonar-clearance.md) counts 21 in minutes without sonar ([sonar audit](../../experiments/sonar-audit/README.md)).
+
 ## Why the two errors change together
 
 A and B are sw19_241a and b on 29–30 August 2019 in Norway. Keep

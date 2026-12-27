@@ -1,0 +1,113 @@
+$ course_map.py S06 clall.txt retag.csv --plan
+35504 moments of 11 listeners, ten seconds apart; mean turn 30 degrees in a minute, 34 in three
+  fresh slid seas: map wrong in 7.8% at p .05 and in 4.5% at 0.03, a cell in 5.2%; the largest |z| has to pass 3.03
+turns in the next minute
+   clicking now                error  1.4 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   began to click, 1 min       error  2.9 degrees; 10 degrees after the cue found by its cell in 93%, by the map in 68%
+   began to click, 5 min       error  1.7 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   stopped clicking, 1 min     error  2.7 degrees; 10 degrees after the cue found by its cell in 96%, by the map in 72%
+   stopped clicking, 5 min     error  1.6 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   a pause in the clicks       error  1.0 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   clicks faster than before   error  1.5 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   its own coda, 1 min         error  1.9 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 99%
+   another whale's coda, 1 min error  1.6 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+turns in the next three minutes
+   clicking now                error  1.5 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   began to click, 1 min       error  3.3 degrees; 10 degrees after the cue found by its cell in 86%, by the map in 50%
+   began to click, 5 min       error  2.1 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 97%
+   stopped clicking, 1 min     error  3.3 degrees; 10 degrees after the cue found by its cell in 84%, by the map in 45%
+   stopped clicking, 5 min     error  2.0 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 97%
+   a pause in the clicks       error  1.1 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   clicks faster than before   error  2.0 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 98%
+   its own coda, 1 min         error  2.8 degrees; 10 degrees after the cue found by its cell in 95%, by the map in 72%
+   another whale's coda, 1 min error  2.8 degrees; 10 degrees after the cue found by its cell in 95%, by the map in 71%
+turns towards the caller's course
+   clicking now                error  2.3 degrees; 10 degrees after the cue found by its cell in 99%, by the map in 91%
+   began to click, 1 min       error  3.7 degrees; 10 degrees after the cue found by its cell in 76%, by the map in 35%
+   began to click, 5 min       error  2.9 degrees; 10 degrees after the cue found by its cell in 94%, by the map in 67%
+   stopped clicking, 1 min     error  3.7 degrees; 10 degrees after the cue found by its cell in 79%, by the map in 37%
+   stopped clicking, 5 min     error  2.8 degrees; 10 degrees after the cue found by its cell in 95%, by the map in 70%
+   a pause in the clicks       error  1.2 degrees; 10 degrees after the cue found by its cell in 100%, by the map in 100%
+   clicks faster than before   error  2.2 degrees; 10 degrees after the cue found by its cell in 99%, by the map in 93%
+   its own coda, 1 min         error  3.3 degrees; 10 degrees after the cue found by its cell in 85%, by the map in 48%
+   another whale's coda, 1 min error  2.9 degrees; 10 degrees after the cue found by its cell in 93%, by the map in 65%
+
+$ course_map.py S06 clall.txt retag.csv --self
+35504 moments of 11 listeners, ten seconds apart; mean turn 30 degrees in a minute, 34 in three
+turns in the next minute
+   clicking now                  -1.5 degrees (  -4.9 to   +1.9)  z -0.87  p 0.370  10 degrees either way excluded
+   began to click, 1 min         -4.0 degrees (  -9.6 to   +1.7)  z -1.38  p 0.171  10 degrees either way excluded
+   began to click, 5 min         -1.9 degrees (  -5.0 to   +1.3)  z -1.14  p 0.255  10 degrees either way excluded
+   stopped clicking, 1 min      -10.2 degrees ( -15.3 to   -5.0)  z -3.85  p 0.001  open
+   stopped clicking, 5 min      -12.5 degrees ( -15.9 to   -9.2)  z -7.28  p 0.001  open
+   a pause in the clicks         +7.8 degrees (  +5.8 to   +9.7)  z +7.83  p 0.001  10 degrees either way excluded
+   clicks faster than before     -1.6 degrees (  -4.5 to   +1.3)  z -1.08  p 0.277  10 degrees either way excluded
+   its own coda, 1 min           +2.3 degrees (  -1.1 to   +5.7)  z +1.32  p 0.189  10 degrees either way excluded
+   another whale's coda, 1 min   +3.8 degrees (  +0.3 to   +7.3)  z +2.11  p 0.036  10 degrees either way excluded
+turns in the next three minutes
+   clicking now                  -9.1 degrees ( -13.3 to   -4.9)  z -4.29  p 0.001  open
+   began to click, 1 min         -5.8 degrees ( -11.8 to   +0.2)  z -1.89  p 0.060  open
+   began to click, 5 min         -3.4 degrees (  -6.9 to   +0.0)  z -1.94  p 0.051  10 degrees either way excluded
+   stopped clicking, 1 min      -10.4 degrees ( -15.9 to   -5.0)  z -3.75  p 0.001  open
+   stopped clicking, 5 min       -6.3 degrees ( -10.4 to   -2.2)  z -2.99  p 0.001  open
+   a pause in the clicks         +5.4 degrees (  +3.4 to   +7.4)  z +5.31  p 0.001  10 degrees either way excluded
+   clicks faster than before     -1.4 degrees (  -4.7 to   +2.0)  z -0.79  p 0.423  10 degrees either way excluded
+   its own coda, 1 min           +1.4 degrees (  -3.1 to   +5.9)  z +0.61  p 0.545  10 degrees either way excluded
+   another whale's coda, 1 min   +2.2 degrees (  -2.4 to   +6.9)  z +0.93  p 0.346  10 degrees either way excluded
+largest of 18: a pause in the clicks / turns in the next minute, |z| 7.83, needed 2.96, p of the whole map 0.0010 -> something is heard
+
+$ course_map.py S06 clall.txt retag.csv --extra
+35504 moments of 11 listeners, ten seconds apart; mean turn 30 degrees in a minute, 34 in three
+turns in the next minute
+   clicking now                  -1.9 degrees (  -4.6 to   +0.8)  z -1.36  p 0.182  10 degrees either way excluded
+   began to click, 1 min         -4.7 degrees ( -10.3 to   +0.9)  z -1.63  p 0.106  open
+   began to click, 5 min         +0.8 degrees (  -2.5 to   +4.1)  z +0.46  p 0.632  10 degrees either way excluded
+   stopped clicking, 1 min       +1.0 degrees (  -4.3 to   +6.4)  z +0.37  p 0.699  10 degrees either way excluded
+   stopped clicking, 5 min       +1.4 degrees (  -1.6 to   +4.5)  z +0.91  p 0.374  10 degrees either way excluded
+   a pause in the clicks         -0.8 degrees (  -2.8 to   +1.1)  z -0.85  p 0.392  10 degrees either way excluded
+   clicks faster than before     -0.9 degrees (  -3.9 to   +2.0)  z -0.64  p 0.526  10 degrees either way excluded
+   its own coda, 1 min           +1.7 degrees (  -2.1 to   +5.4)  z +0.88  p 0.388  10 degrees either way excluded
+   another whale's coda, 1 min   +3.4 degrees (  +0.3 to   +6.5)  z +2.12  p 0.039  10 degrees either way excluded
+turns in the next three minutes
+   clicking now                  -3.0 degrees (  -6.0 to   +0.0)  z -1.95  p 0.055  10 degrees either way excluded
+   began to click, 1 min         -3.8 degrees ( -10.4 to   +2.7)  z -1.14  p 0.250  open
+   began to click, 5 min         +1.5 degrees (  -2.6 to   +5.6)  z +0.71  p 0.477  10 degrees either way excluded
+   stopped clicking, 1 min       +0.4 degrees (  -6.2 to   +6.9)  z +0.12  p 0.899  10 degrees either way excluded
+   stopped clicking, 5 min       +1.7 degrees (  -2.2 to   +5.6)  z +0.83  p 0.415  10 degrees either way excluded
+   a pause in the clicks         +0.3 degrees (  -1.8 to   +2.4)  z +0.26  p 0.794  10 degrees either way excluded
+   clicks faster than before     -0.1 degrees (  -4.0 to   +3.7)  z -0.07  p 0.944  10 degrees either way excluded
+   its own coda, 1 min           +2.5 degrees (  -3.0 to   +8.0)  z +0.88  p 0.379  10 degrees either way excluded
+   another whale's coda, 1 min   +2.7 degrees (  -2.8 to   +8.2)  z +0.97  p 0.347  10 degrees either way excluded
+turns towards the caller's course
+   clicking now                  +4.5 degrees (  +0.1 to   +9.0)  z +1.99  p 0.045  10 degrees either way excluded
+   began to click, 1 min         +5.1 degrees (  -2.3 to  +12.4)  z +1.35  p 0.172  open
+   began to click, 5 min         +3.2 degrees (  -2.4 to   +8.8)  z +1.11  p 0.286  10 degrees either way excluded
+   stopped clicking, 1 min      -11.4 degrees ( -18.7 to   -4.2)  z -3.10  p 0.005  open
+   stopped clicking, 5 min       -2.4 degrees (  -7.9 to   +3.1)  z -0.86  p 0.408  10 degrees either way excluded
+   a pause in the clicks         -2.6 degrees (  -5.1 to   -0.2)  z -2.12  p 0.035  10 degrees either way excluded
+   clicks faster than before     +1.7 degrees (  -2.6 to   +6.0)  z +0.76  p 0.463  10 degrees either way excluded
+   its own coda, 1 min           -0.8 degrees (  -7.4 to   +5.7)  z -0.25  p 0.807  10 degrees either way excluded
+   another whale's coda, 1 min   +1.7 degrees (  -4.1 to   +7.5)  z +0.57  p 0.579  10 degrees either way excluded
+  without sw14_119: p of the map 0.038, its largest stopped clicking, 1 min / turns towards the caller's course -11.4; the largest of all dates here -11.4 (z -3.10)
+  without sw15_061: p of the map 0.112, its largest stopped clicking, 1 min / turns towards the caller's course -11.5; the largest of all dates here -11.5 (z -2.76)
+  without sw15_078: p of the map 0.314, its largest began to click, 1 min / turns towards the caller's course +11.3; the largest of all dates here -10.0 (z -2.29)
+  without sw15_090: p of the map 0.070, its largest another whale's coda, 1 min / turns in the next minute +5.5; the largest of all dates here -11.9 (z -2.90)
+  without sw15_091: p of the map 0.038, its largest stopped clicking, 1 min / turns towards the caller's course -13.4; the largest of all dates here -13.4 (z -3.12)
+  without sw16_133: p of the map 0.045, its largest stopped clicking, 1 min / turns towards the caller's course -11.4; the largest of all dates here -11.4 (z -3.10)
+largest of 27: stopped clicking, 1 min / turns towards the caller's course, |z| 3.10, needed 3.03, p of the whole map 0.0450 -> nothing shown
+
+$ recount.py S06 clall.txt retag.csv
+caller falls silent: 56 events; listener turns 32 degrees (at other times 34, p 0.751); comes -7.4 nearer to the caller's course (at other times +3.1, p 0.169); by date 061 -10 (15), 078 -16 (16), 090 +6 (10), 091 -5 (15)
+caller begins: 45 events; listener turns 39 degrees (at other times 35, p 0.535); comes +10.4 nearer to the caller's course (at other times +0.6, p 0.302); by date 061 +23 (10), 078 -5 (15), 090 +21 (8), 091 +13 (12)
+caller coda: 59 events; listener turns 36 degrees (at other times 33, p 0.777); comes -0.7 nearer to the caller's course (at other times +1.9, p 0.777); by date 061 -5 (16), 078 -4 (14), 090 +2 (20), 091 +5 (9)
+
+$ review.py   (after an internal review)
+listener moments 35504
+listeners used ['sw14_119a', 'sw15_061b', 'sw15_061c', 'sw15_078a', 'sw15_078b', 'sw15_078c', 'sw15_090a', 'sw15_090b', 'sw15_091a', 'sw15_091b'] tags without click cues ['sw16_133b']
+move 0 overlapping listener-caller moments 32877 used 31026 distinct listener moments used 26788 by date {'sw14_119': 3694, 'sw15_061': 4398, 'sw15_078': 9286, 'sw15_090': 6798, 'sw15_091': 6850} cue events {'clicking now': np.int64(234), 'began to click, 1 min': np.int64(59), 'began to click, 5 min': np.int64(59), 'stopped clicking, 1 min': np.int64(66), 'stopped clicking, 5 min': np.int64(71), 'a pause in the clicks': np.int64(691), 'clicks faster than before': np.int64(227), 'its own coda, 1 min': np.int64(61), "another whale's coda, 1 min": np.int64(64)}
+move 2 overlapping listener-caller moments 28977 used 27332 distinct listener moments used 23094 by date {'sw15_061': 4398, 'sw15_078': 9286, 'sw15_090': 6798, 'sw15_091': 6850} cue events {'clicking now': np.int64(223), 'began to click, 1 min': np.int64(55), 'began to click, 5 min': np.int64(55), 'stopped clicking, 1 min': np.int64(62), 'stopped clicking, 5 min': np.int64(66), 'a pause in the clicks': np.int64(647), 'clicks faster than before': np.int64(212), 'its own coda, 1 min': np.int64(57), "another whale's coda, 1 min": np.int64(61)}
+fresh 999 seas: top |z| 3.23 map p 0.0399 crit 3.14
+planted 30 deg turn within a minute after stopped clicking, 1 min -> estimated effect, 1 and 3 min: [5.2 6.2] cell found [0.4 0.4] map-level found [0.1 0.2]
+planted 60 deg turn within a minute after stopped clicking, 1 min -> estimated effect, 1 and 3 min: [18.6 21.1] cell found [1. 1.] map-level found [1. 1.]
+planted 30 deg turn within a minute after its own coda, 1 min -> estimated effect, 1 and 3 min: [3.  2.5] cell found [0.2 0. ] map-level found [0. 0.]
+planted 60 deg turn within a minute after its own coda, 1 min -> estimated effect, 1 and 3 min: [7.2 8.1] cell found [1.  0.8] map-level found [0.5 0.4]

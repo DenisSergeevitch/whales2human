@@ -1,0 +1,6 @@
+  1 clicks: right in 62% (61.0% to 63.3%), 2473 cases on 17 nights
+  2 clicks: right in 66% (65.8% to 68.5%), 2473 cases on 17 nights
+  5 clicks: right in 74% (71.8% to 75.4%), 2455 cases on 17 nights
+ 10 clicks: right in 78% (76.8% to 79.8%), 2248 cases on 17 nights
+ 20 clicks: right in 82% (78.0% to 84.4%), 1344 cases on 15 nights
+ 40 clicks: right in 89% (81.7% to 91.3%), 292 cases on 13 nights

@@ -1,0 +1,19 @@
+Pulse interval of one number in two conversations of a tag, medians of at least 3 codas; share within 0.10 ms
+  sw061b, pause under 30 s: wearer with herself 11/11, median 0.01 ms; same other number 11/32, median 0.18 ms; different other numbers 8/37, median 0.17 ms
+  sw061b, pause over 30 s: wearer with herself 517/517, median 0.02 ms; same other number 279/1092, median 0.28 ms; different other numbers 301/1292, median 0.29 ms
+  other tags, pause under 30 s: wearer with herself 27/31, median 0.02 ms; same other number 25/37, median 0.05 ms; different other numbers 15/25, median 0.06 ms
+  other tags, pause over 30 s: wearer with herself 420/472, median 0.02 ms; same other number 360/678, median 0.09 ms; different other numbers 246/586, median 0.12 ms
+by file name, as T-1752
+  all dates                     3164 pairs in  78 units, correlation -0.023 [-0.050, +0.088], after rotation -0.007, p 0.7521
+  2 March 2015                  2390 pairs in  13 units, correlation -0.060 [-0.167, +0.014], after rotation -0.008, p 0.9525
+  other dates                    774 pairs in  65 units, correlation +0.089 [+0.023, +0.158], after rotation -0.002, p 0.0025
+by conversation
+  all dates                     1590 pairs in  97 units, correlation +0.049 [-0.018, +0.117], after rotation -0.004, p 0.0425
+  2 March 2015                   826 pairs in  31 units, correlation -0.005 [-0.106, +0.093], after rotation -0.004, p 0.5057
+  other dates                    764 pairs in  66 units, correlation +0.108 [+0.029, +0.187], after rotation -0.003, p 0.0055
+  2 March 2015 without joint changes that wrong credits could make: -0.136, after rotation -0.120, p 0.6422
+VERDICT for 2 March 2015: undecided
+T-1752 planned test, all dates, by conversation: joint change found
+2 March by conversation, pairs and mean: 1 25 +0.05, 2 12 -0.33, 4 22 -0.50, 5 5 +0.06, 11 12 -0.48, 12 21 +0.36, 16 14 +0.10, 20 17 +0.53, 21 6 +0.01, 24 164 -0.06, 26 4 +0.02, 27 61 -0.34, 28 134 +0.19, 30 41 -0.05, 33 14 -0.00, 34 13 +0.02, 37 42 -0.09, 39 7 +0.01, 40 7 +0.00, 41 11 +0.12, 42 32 -0.13, 43 51 +0.06, 44 13 +0.02, 46 3 +0.03, 49 10 +1.23, 51 10 -0.05, 52 8 +0.01, 53 30 -0.07, 54 25 -0.09, 60 5 -0.11, 62 7 -0.01
+leaving out one conversation: -0.044 to +0.021
+control, as many cuts at other moments (200 draws): correlation -0.017, 95% -0.078 to +0.048, pairs 895; at or above the real cuts 69

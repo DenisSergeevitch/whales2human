@@ -1,0 +1,7 @@
+struck out by the eye: 2 of 60 deep ones and 8 of 60 without an echo
+every readable call with an echo and a known way
+   fast: 9 of 42 go down (21%, 7% to 40% from resampled encounters), 18 level, 15 up, in 15 encounters
+   slower: 6 of 28 go down (21%, 0% to 45% from resampled encounters), 14 level, 8 up, in 15 encounters
+only those that the eye takes for a call
+   fast: 9 of 41 go down (22%, 7% to 41% from resampled encounters), 18 level, 14 up, in 14 encounters
+   slower: 6 of 27 go down (22%, 0% to 47% from resampled encounters), 13 level, 8 up, in 14 encounters

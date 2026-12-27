@@ -1,0 +1,51 @@
+several exercises in one table, starts at least 16 days apart, 60 sets a row
+4 exercises; block rule 95% point +0.40; gale rule scatter 0.45
+nothing
+  T-2706 ship    loss 0.05 no 0.17, only the mirror stops a loss 0.07 | scored, mean 23.1, none 0.00, of 44 | missing, median +0.07 | no 10, undecided 47, yes 3
+  T-2752 visitor loss 0.02 no 0.00, only the mirror stops a loss 0.05 | scored, mean 14.2, none 0.00, of 44 | missing, median +0.07 | fewer 1, undecided 59
+  T-2757 boat    loss 0.02 no 0.17, only the mirror stops a loss 0.03 | scored, mean 22.2, none 0.00, of 44 | missing, median +0.06 | no 10, undecided 49, yes 1
+  T-2774 gale    loss 0.00 no 0.02, only the mirror stops a loss 0.00 | scored, mean 4.0, none 0.00, of 4 | missing, median +0.05 | no loss of a fifth 1, undecided 59
+  block          loss 0.05 no 0.00, only the mirror stops a loss 0.00 | scored, mean 7200.0, none 0.00, of 7200 | missing, median +0.04 | loss 3, undecided 57
+148 h
+  T-2706 ship    loss 0.10 no 0.05, only the mirror stops a loss 0.10 | scored, mean 9.2, none 0.00, of 44 | missing, median +0.19 | no 3, undecided 51, yes 6
+  T-2752 visitor loss 0.05 no 0.02, only the mirror stops a loss 0.10 | scored, mean 6.5, none 0.00, of 44 | missing, median +0.12 | fewer 3, more 2, no 1, undecided 54
+  T-2757 boat    loss 0.02 no 0.07, only the mirror stops a loss 0.08 | scored, mean 8.7, none 0.00, of 44 | missing, median +0.17 | fewer, perhaps hidden 1, no 4, undecided 55
+  T-2774 gale    loss 0.00 no 0.02, only the mirror stops a loss 0.00 | scored, mean 4.0, none 0.00, of 4 | missing, median +0.05 | no loss of a fifth 1, undecided 59
+  block          loss 1.00 no 0.00, only the mirror stops a loss 0.00 | scored, mean 7200.0, none 0.00, of 7200 | missing, median +0.82 | loss 60
+each bout and 6 h after it
+  T-2706 ship    loss 0.00 no 0.00, only the mirror stops a loss 1.00 | scored, mean 8.0, none 0.00, of 44 | missing, median +1.00 | undecided 60
+  T-2752 visitor loss 0.00 no 0.00, only the mirror stops a loss 1.00 | scored, mean 11.7, none 0.00, of 44 | missing, median +1.00 | undecided 60
+  T-2757 boat    loss 0.00 no 0.00, only the mirror stops a loss 1.00 | scored, mean 16.9, none 0.00, of 44 | missing, median +1.00 | undecided 60
+  T-2774 gale    loss 0.00 no 0.02, only the mirror stops a loss 0.00 | scored, mean 4.0, none 0.00, of 4 | missing, median +0.15 | no loss of a fifth 1, undecided 59
+  block          loss 0.93 no 0.00, only the mirror stops a loss 0.00 | scored, mean 7200.0, none 0.00, of 7200 | missing, median +0.53 | loss 56, undecided 4
+half of the pieces
+  T-2706 ship    loss 0.07 no 0.00, only the mirror stops a loss 0.33 | scored, mean 16.5, none 0.00, of 44 | missing, median +0.39 | undecided 56, yes 4
+  T-2752 visitor loss 0.07 no 0.00, only the mirror stops a loss 0.30 | scored, mean 10.8, none 0.00, of 44 | missing, median +0.31 | fewer 4, undecided 56
+  T-2757 boat    loss 0.08 no 0.00, only the mirror stops a loss 0.73 | scored, mean 15.7, none 0.00, of 44 | missing, median +0.43 | undecided 55, yes 5
+  T-2774 gale    loss 0.00 no 0.02, only the mirror stops a loss 0.00 | scored, mean 4.0, none 0.00, of 4 | missing, median +0.05 | no loss of a fifth 1, undecided 59
+  block          loss 0.88 no 0.00, only the mirror stops a loss 0.00 | scored, mean 7200.0, none 0.00, of 7200 | missing, median +0.53 | loss 53, undecided 7
+8 exercises; block rule 95% point +0.23; gale rule scatter 0.28
+nothing
+  T-2706 ship    loss 0.08 no 0.18, only the mirror stops a loss 0.02 | scored, mean 45.9, none 0.00, of 88 | missing, median +0.07 | no 11, undecided 44, yes 5
+  T-2752 visitor loss 0.03 no 0.02, only the mirror stops a loss 0.03 | scored, mean 29.2, none 0.00, of 88 | missing, median -0.01 | fewer 2, no 1, undecided 57
+  T-2757 boat    loss 0.00 no 0.32, only the mirror stops a loss 0.10 | scored, mean 46.6, none 0.00, of 88 | missing, median +0.06 | no 19, undecided 41
+  T-2774 gale    loss 0.00 no 0.05, only the mirror stops a loss 0.00 | scored, mean 8.0, none 0.00, of 8 | missing, median +0.08 | no loss of a fifth 3, undecided 57
+  block          loss 0.02 no 0.98, only the mirror stops a loss 0.00 | scored, mean 14400.0, none 0.00, of 14400 | missing, median +0.06 | loss 1, no loss of a quarter 59
+148 h
+  T-2706 ship    loss 0.05 no 0.02, only the mirror stops a loss 0.05 | scored, mean 18.8, none 0.00, of 88 | missing, median +0.08 | no 1, undecided 56, yes 3
+  T-2752 visitor loss 0.07 no 0.00, only the mirror stops a loss 0.08 | scored, mean 14.0, none 0.00, of 88 | missing, median +0.11 | fewer 4, undecided 56
+  T-2757 boat    loss 0.02 no 0.10, only the mirror stops a loss 0.10 | scored, mean 19.0, none 0.00, of 88 | missing, median +0.12 | no 6, undecided 53, yes 1
+  T-2774 gale    loss 0.00 no 0.05, only the mirror stops a loss 0.00 | scored, mean 8.0, none 0.00, of 8 | missing, median +0.08 | no loss of a fifth 3, undecided 57
+  block          loss 1.00 no 0.00, only the mirror stops a loss 0.00 | scored, mean 14400.0, none 0.00, of 14400 | missing, median +0.81 | loss 60
+each bout and 6 h after it
+  T-2706 ship    loss 0.00 no 0.00, only the mirror stops a loss 1.00 | scored, mean 16.1, none 0.00, of 88 | missing, median +1.00 | undecided 60
+  T-2752 visitor loss 0.00 no 0.00, only the mirror stops a loss 1.00 | scored, mean 23.6, none 0.00, of 88 | missing, median +1.00 | undecided 60
+  T-2757 boat    loss 0.00 no 0.00, only the mirror stops a loss 1.00 | scored, mean 35.2, none 0.00, of 88 | missing, median +1.00 | undecided 60
+  T-2774 gale    loss 0.00 no 0.02, only the mirror stops a loss 0.00 | scored, mean 8.0, none 0.00, of 8 | missing, median +0.14 | no loss of a fifth 1, undecided 59
+  block          loss 1.00 no 0.00, only the mirror stops a loss 0.00 | scored, mean 14400.0, none 0.00, of 14400 | missing, median +0.56 | loss 60
+half of the pieces
+  T-2706 ship    loss 0.12 no 0.00, only the mirror stops a loss 0.33 | scored, mean 34.3, none 0.00, of 88 | missing, median +0.33 | undecided 53, yes 7
+  T-2752 visitor loss 0.02 no 0.00, only the mirror stops a loss 0.48 | scored, mean 23.8, none 0.00, of 88 | missing, median +0.30 | fewer 1, undecided 59
+  T-2757 boat    loss 0.15 no 0.00, only the mirror stops a loss 0.78 | scored, mean 34.3, none 0.00, of 88 | missing, median +0.41 | undecided 51, yes 9
+  T-2774 gale    loss 0.00 no 0.05, only the mirror stops a loss 0.00 | scored, mean 8.0, none 0.00, of 8 | missing, median +0.08 | no loss of a fifth 3, undecided 57
+  block          loss 1.00 no 0.00, only the mirror stops a loss 0.00 | scored, mean 14400.0, none 0.00, of 14400 | missing, median +0.53 | loss 60

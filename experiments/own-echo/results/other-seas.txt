@@ -1,0 +1,7 @@
+pm10,pm13,sw01,sw02,sw03,sw05,sw08,sw09,sw10,sw17,sw18,sw19,sw20,sw21: 115 tags, 144382 meetings expected by an even spread; at the true delay +0.13% (95% over tags -1.56 to +1.85), lowest within 2% -0.20% 
+pm10,pm13: 14 tags, 16544 meetings expected by an even spread; at the true delay -0.03% (95% over tags -4.08 to +2.16), lowest within 2% -0.73% 
+sw01,sw02,sw03,sw05: 45 tags, 44041 meetings expected by an even spread; at the true delay -2.29% (95% over tags -5.51 to +1.37), lowest within 2% -3.22% 
+sw08,sw09,sw10: 8 tags, 3847 meetings expected by an even spread; at the true delay +0.25% (95% over tags -10.42 to +6.03), lowest within 2% -1.67% 
+sw17,sw18: 16 tags, 16724 meetings expected by an even spread; at the true delay +3.81% (95% over tags -0.78 to +6.98), lowest within 2% +2.27% 
+sw19: 19 tags, 40945 meetings expected by an even spread; at the true delay -0.37% (95% over tags -3.42 to +2.96), lowest within 2% -0.68% 
+sw20,sw21: 13 tags, 22277 meetings expected by an even spread; at the true delay +2.18% (95% over tags -0.16 to +4.81), lowest within 2% +1.26% 

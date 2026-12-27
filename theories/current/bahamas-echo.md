@@ -37,6 +37,14 @@ within 1 cm of one another. Those smooth stretches can bridge gaps
 between acoustic observations. Do not treat each row as an independently
 localized pulse or a new movement.
 
+## Reef echo and day balance
+
+2026-12-26 · @alitsvin · [#3265](https://github.com/DenisSergeevitch/whales2human/pull/3265) · [Report and replay](../../experiments/id-masterpeak-reefaudit.md)
+
+After matching on deployment, UTC date and time gap, the pulse-spacing score was .429 on 24 comparisons across six dates. The pulse-row score moved from .707 pooled to .638 with equal date weights and no shared calls within a comparison. Two dates provided 903 of 1,143 comparisons.
+
+This separate Pacific audit follows [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247). Neither pulse measure independently identifies the whale. No Bahamian records are reused in this comparison. Check independent localizations on new deployments.
+
 ## Is there a second source to test?
 
 For each H1 peak seek a weaker, later, phase-inverted waveform. Under
@@ -92,6 +100,9 @@ differenced recording at the predicted delays of track 3. The detector
 recovers **429/498** planted delays within 1 ms. Only track 3 passes,
 with 436 total hits against 84.154 shifted, tail .001. This checks
 code on exact copies, not sensitivity to real ocean reflections.
+Later work on the same recording adds up the echoes of whole minutes
+instead of single ones, and finds four whales by their surface echoes at
+five microphones ([T-3251](measured-whales.md)).
 The rule for borrowing another whale's pace still needs independent
 channels, emission times and path assignments on new recordings.
 [Reproduce and list hits](../../experiments/README.md#bahamas-echo-test).

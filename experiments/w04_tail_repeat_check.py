@@ -4,11 +4,20 @@ Works in exact decimals and compares ratios instead of logarithms. The section
 marked POST HOC was added after the frozen result was known.
 """
 import csv
+import hashlib
 import random
 import statistics
 import sys
 from decimal import Decimal as D
 from fractions import Fraction
+
+WANT = ["1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"]         # dialogues
+if len(sys.argv) != len(WANT) + 1:
+    sys.exit("expected files: DIALOGUES")
+for name, want in zip(sys.argv[1:], WANT):
+    with open(name, "rb") as f:
+        if hashlib.sha256(f.read()).hexdigest() != want:
+            sys.exit(f"refused: {name} is not the pinned input")
 
 DAY = dict(sw106="0416", sw114="0424", sw119="0429", sw061="0302",
            sw078="0319", sw085="0326", sw090="0331")

@@ -1,0 +1,24 @@
+the list alone
+   neither whale can have heard the other: 0 counts, 0 couples of calls
+   -60 to -30 s from the arrival: 0 counts, 0 couples
+   -30 to 0 s from the arrival: 3 counts, 3 couples
+   0 to 10 s from the arrival: 3 counts, 3 couples
+   -30 to 10 s from the arrival: 6 counts, 3 couples
+   10 to 40 s from the arrival: 0 counts, 0 couples
+   40 to 60 s from the arrival: 8 counts, 8 couples
+with the 9 clear finds
+   neither whale can have heard the other: 15 counts, 8 couples of calls
+   -60 to -30 s from the arrival: 0 counts, 0 couples
+   -30 to 0 s from the arrival: 19 counts, 12 couples
+   0 to 10 s from the arrival: 4 counts, 4 couples
+   -30 to 10 s from the arrival: 23 counts, 12 couples
+   10 to 40 s from the arrival: 0 counts, 0 couples
+   40 to 60 s from the arrival: 8 counts, 8 couples
+with all 14 finds
+   neither whale can have heard the other: 15 counts, 8 couples of calls
+   -60 to -30 s from the arrival: 0 counts, 0 couples
+   -30 to 0 s from the arrival: 24 counts, 17 couples
+   0 to 10 s from the arrival: 9 counts, 9 couples
+   -30 to 10 s from the arrival: 33 counts, 17 couples
+   10 to 40 s from the arrival: 0 counts, 0 couples
+   40 to 60 s from the arrival: 8 counts, 8 couples

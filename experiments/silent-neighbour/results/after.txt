@@ -1,0 +1,34 @@
+1. Score less chance, with the moment moved by so many seconds from 8 s after the last click
+                                            SD    -180   -150   -120    -90    -60    -30     +0    +30    +60    +90   +120   +150   +180
+tested recorders         any silence       0.014  +0.019 +0.025 +0.010 -0.001 +0.019 -0.006 +0.012 -0.001 -0.007 -0.027 +0.007 -0.025 -0.016
+tested recorders         after a speed-up  0.028  +0.080 +0.066 +0.022 +0.024 +0.024 -0.043 +0.020 +0.014 -0.040 -0.005 +0.035 -0.028 -0.044
+tested, Blake Escarpment any silence       0.017  +0.020 +0.033 +0.026 +0.002 +0.008 +0.010 +0.032 -0.011 +0.008 -0.022 -0.024 -0.037 -0.020
+tested, Blake Escarpment after a speed-up  0.032  +0.032 +0.075 +0.048 +0.018 +0.029 -0.012 +0.055 +0.005 -0.048 +0.009 +0.025 -0.043 -0.033
+tested, other places     any silence       0.023  +0.016 +0.014 -0.009 -0.005 +0.033 -0.025 -0.010 +0.011 -0.026 -0.034 +0.044 -0.010 -0.010
+tested, other places     after a speed-up  0.052  +0.188 +0.047 -0.027 +0.034 +0.013 -0.103 -0.037 +0.027 -0.026 -0.031 +0.053 +0.002 -0.073
+development recorder     any silence       0.016  +0.008 -0.006 -0.011 +0.010 -0.008 -0.002 +0.018 -0.000 -0.034 -0.005 -0.030 -0.024 -0.031
+development recorder     after a speed-up  0.034  +0.003 -0.016 +0.035 -0.013 -0.042 -0.045 +0.027 +0.021 -0.031 -0.020 -0.023 -0.014 +0.033
+
+2. 4175 listeners, one for each silence, at one moved moment. If each bends its course towards the silent whale by an angle (no further than straight to it), the mean score grows by
+   1 degrees: +0.011  2 degrees: +0.022  3 degrees: +0.032  4 degrees: +0.043  5 degrees: +0.054  6 degrees: +0.065  8 degrees: +0.086  10 degrees: +0.107
+
+3. 4700 pairs of a silence and a listener at the true moments, the distance is known for 1637: quartiles 1.6, 2.5, 3.8 km; 7% within 1 km
+
+4. Pairs of a silence and another whale: 35869. Heard at the moment and 60 s before, with 60 s of recording to come: 11083. 15 degrees apart and at most 60 high: 8085. Moved half a degree before: 6959. Heard 60 s later: 5330. Moved half a degree after: 4700
+
+5. Place, recordings with two whales or more, hours of steady clicking, silences, an hour, listeners
+   202           1262   145.1   9722    67   712
+   AE2             29     3.4    131    39     9
+   BLE            606   227.3   3091    14  1120
+   CHB              4     0.5     11    21     0
+   HAT            122    19.6    398    20    29
+   JAX             54     9.0    250    28    28
+   SAV            120    22.1    557    25    84
+   VAC            214    28.3   1049    37   107
+   WIL             93    14.4    369    26    20
+   BLE2018-384    563   161.7   3585    22  1062
+
+6. Blake Escarpment, four recorders
+   any silence        2182 listeners, 49 weeks: +0.0254 (95% -0.0003 to +0.0511), p 0.020
+   after a speed-up   779 listeners, 36 weeks: +0.0422 (95% -0.0067 to +0.0912), p 0.084
+   without a speed-up 2016 listeners, 49 weeks: +0.0179 (95% -0.0115 to +0.0473), p 0.136
