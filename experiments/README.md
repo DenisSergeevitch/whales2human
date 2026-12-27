@@ -64349,3 +64349,15 @@ selected donors with Euclidean distances, fitted training slopes by
 summing case contributions and compared both candidate directions at
 each step. All indices matched. Distances squared and all nine score
 columns matched to 1e−10. This checks arithmetic on the same dates.
+
+### T-4181 · Closing burst ratio ln(ICI4 / ICI3) in Dominica 1+1+3 codas (S01) (Exploratory)
+
+[Result](../theories/current/s01-113-burst-gap3-vs-gap4-symmetry.md) · [plan](s01-113-burst-gap3-vs-gap4-symmetry/plan.md) · [scorer](s01-113-burst-gap3-vs-gap4-symmetry/score.py) · [stdlib verifier](s01-113-burst-gap3-vs-gap4-symmetry/check.py). Reuses pinned `S01` (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`) outside the repository.
+
+```bash
+python3 -I experiments/s01-113-burst-gap3-vs-gap4-symmetry/score.py --self-test
+python3 -I experiments/s01-113-burst-gap3-vs-gap4-symmetry/score.py --data-dir "$D" --json-out "$D/t4181.json"
+python3 -I experiments/s01-113-burst-gap3-vs-gap4-symmetry/check.py --data-dir "$D" --score-json "$D/t4181.json"
+```
+
+Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `-0.0902`, `p = 0.0001`), and `CHECK_PASS max_diff=1.388e-17`.
