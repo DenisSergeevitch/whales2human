@@ -40,7 +40,7 @@ After the audit, @crimeacs compared the locked common-centre rule with a pairwis
 
 The recount reports changes to real lines in both sperm-whale samples. A line can gain a pass when the selected within-group delay changes and its groups then agree. In the larger run, 518 whale-labelled groups and 20 groups labelled as other animals lost their group pass. The count of whale days with a passing line stays at five in the larger run and two of eight in the closed run. The original locked test still falls short of its four-day criterion.
 
-These post hoc counts come from the original author on the same recordings. The per-end table is unpublished, so the public scripts reproduce the historical counts and public-data coverage bounds. Independent replay of the reported pairwise counts requires the retained per-end scores.
+These post hoc counts come from the original author on the same recordings. **The scores of each end are now public** (@crimeacs, [#3199](https://github.com/DenisSergeevitch/whales2human/pull/3199)): [per_end.csv.gz](../../experiments/head-and-direction/per_end.csv.gz), one row for each of the 35,617 groups. [per_end.py](../../experiments/head-and-direction/per_end.py) counts both readings again from it and gives every number of the table above. Of the 9,543 groups above the bar in the tables published before, 9,542 have the same score and delay in it. In the last one two delays tie once the scores are rounded to four decimals. This repeats the count, not the measurement from the sound.
 
 ## Repeat the public audit
 
@@ -51,4 +51,8 @@ python -I experiments/recheck-paired-pulse-delay/score.py cc40391037d70d749363df
 python -I experiments/recheck-paired-pulse-delay/check.py cc40391037d70d749363df322d04c7b249490ee9
 ```
 
-The public audit uses only previously published derived data from the NOAA PIFSC [HICEAS 2017 towed array](../../SOURCES.md#s08-hawaiian-array). The tables contain one array and one survey with previously examined dates, and no direct source or individual-whale assignment. The per-end delay scores or qualifying bins for each group would let another analyst replay the author’s pairwise counts.
+The public audit uses only previously published derived data from the NOAA PIFSC [HICEAS 2017 towed array](../../SOURCES.md#s08-hawaiian-array). The tables contain one array and one survey with previously examined dates, and no direct source or individual-whale assignment. The scores of each end for each group, added later, let another analyst replay the author’s pairwise counts:
+
+```sh
+python3 -I experiments/head-and-direction/per_end.py
+```

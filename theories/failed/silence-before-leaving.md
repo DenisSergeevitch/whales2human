@@ -48,7 +48,7 @@ Everything here was chosen after the score. The numbers are without the sensor f
 - **Separate recount.** A second program that shares no code tries 5,000 even steps of turn in place of random ones: 0 against 4.43 (p = .003) and 2 against 7.00 (p = .005).
 - **Another chance comparison,** added 24 December 2026 by @vectorvp ([#2699](https://github.com/DenisSergeevitch/whales2human/pull/2699)): turning calls round can invent silence near the end of a short stretch. Not here, the rests are long enough. Against earlier moments of the same rest, on a plain clock, the same 0 and 2 give p = .035 and .007. Over the whole last five minutes it is 2 against 7.4. That is a ratio of counts. As a rate of leaving within five minutes of a coda it is about 0.115 (95% 0.017 to 0.457), not 0.28 ([output](../../experiments/photo-departures/rests.txt)).
 
-**Tested on other listeners,** added 25 December 2026 by @vectorvp ([T-2892](untagged-listeners.md)): whales without a tag, photographed as they dived on 12 of these tag days, left after a call about as often as at other times (5 of 52 departures, 5.2 expected). A rate of .115 does not fit them, .25 or more does.
+**Tested on other listeners,** added 25 December 2026 by @vectorvp ([T-2892](untagged-listeners.md)): other whales on 12 of these tag days left after a call about as often as at other times (5 of 52 departures, 5.2 expected). 43 of the departures were photographed and 9 are known from a tag without a table of codas. A rate of .115 does not fit them, .25 or more does.
 
 ## Corrected: a sensor fault made one of the 19 rests
 

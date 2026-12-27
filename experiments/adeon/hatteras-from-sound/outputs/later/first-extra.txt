@@ -1,0 +1,31 @@
+                sum       w  pairs  theirs  score
+day                                              
+hat20181004  139.03  174.80     43   37.01   0.80
+hat20181005    1.24  117.35     34   16.66   0.01
+hat20181003   48.38  105.80     25   19.76   0.46
+hat20180628   94.75   95.19     18   39.03   1.00
+hat20180630  -41.59   89.54     59   -1.20  -0.46
+hat20180622  -11.41   31.57      8     NaN  -0.36
+hat20180827    0.72   16.14     10     NaN   0.04
+hat20181007   16.03   16.03      3   11.67   1.00
+hat20180412   15.46   15.46      2   15.46   1.00
+hat20180108   11.06   11.06      2    8.23   1.00
+hat20180530    8.98    9.88      4     NaN   0.91
+hat20171227   -7.91    9.56      4   -2.60  -0.83
+hat20180627   -8.56    8.56      3     NaN  -1.00
+hat20180806    2.35    5.68      5     NaN   0.41
+both                                          +0.622 (+0.393 to +0.891) 60 pairs, 13 days, 10 above 0, worth 5.8; signs p 0.0078
+    clicks a window (fewer one) 39.0  windows of the shorter 13.0  common windows 13.0 size 2.62
+not theirs, both whales known                 +0.229 (-0.234 to +0.859) 24 pairs, 7 days, 4 above 0, worth 4.9; signs p 0.4375
+    clicks a window (fewer one) 33.5  windows of the shorter 11.0  common windows 8.5 size 2.64
+one new whale                                 +0.222 (-0.341 to +0.657) 132 pairs, 19 days, 9 above 0, worth 6.7; signs p 0.5021
+    clicks a window (fewer one) 26.0  windows of the shorter 6.0  common windows 6.0 size 1.56
+two new                                       +0.439 (-0.004 to +0.814) 19 pairs, 8 days, 7 above 0, worth 5.5; signs p 0.1250
+    clicks a window (fewer one) 25.0  windows of the shorter 5.0  common windows 5.0 size 3.06
+both whales 15 steady clicks a window or more +0.398 (-0.030 to +0.702) 226 pairs, 22 days, 14 above 0, worth 7.1; signs p 0.1326
+both whales 20 steady clicks a window or more +0.365 (-0.023 to +0.683) 196 pairs, 22 days, 14 above 0, worth 7.3; signs p 0.1224
+both whales 30 steady clicks a window or more +0.321 (+0.011 to +0.664) 125 pairs, 21 days, 13 above 0, worth 7.5; signs p 0.0793
+both whales 40 steady clicks a window or more +0.219 (-0.144 to +0.657) 77 pairs, 19 days, 11 above 0, worth 8.7; signs p 0.2689
+both tracks 6 windows or more                 +0.374 (-0.077 to +0.748) 168 pairs, 22 days, 12 above 0, worth 7.0; signs p 0.1834
+both tracks 8 windows or more                 +0.498 (+0.095 to +0.817) 115 pairs, 20 days, 14 above 0, worth 7.0; signs p 0.0467
+both tracks 12 windows or more                +0.631 (+0.269 to +0.925) 60 pairs, 9 days, 8 above 0, worth 5.0; signs p 0.0352

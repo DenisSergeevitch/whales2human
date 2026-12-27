@@ -177,6 +177,8 @@ So strong lasting friendships through all families would hardly have been missed
 
 The [#3031 follow-up](https://github.com/DenisSergeevitch/whales2human/pull/3031) asks which cue wins when the two predictions disagree and all three whales are photographed again within 14 days. On 157 cases over 62 index dates, earlier history gave 33.6% equal-date hits and the latest neighbour gave 35.1% (−1.5 points, −21.2 to +11.5). The [exploratory comparison](../../experiments/recheck-photo-neighbour-history/result.md) leaves the better rule unresolved on these reused observations.
 
+The [#3231 follow-up](../../experiments/recheck-dominica-company-marker-trios/result.md) compared earlier company with independently measured nuclear-marker similarity. On 246 disagreements the equal-date hit rates were 47.5% and 30.0% (+17.4 points, −10.1 to +40.1). The one-hour subset gave +4.0 points. Direction remains unresolved on these reused photographs.
+
 ## Credit
 
 Photographs, clusters and families: Christine Konrad, Timothy Frasier, Hal Whitehead, Shane Gero and the Dominica Sperm Whale Project ([photographs](https://zenodo.org/records/4937636), [families](https://zenodo.org/records/4932377), both CC0; [S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), [S2511G](../../SOURCES.md#s2511g-dominica-family-table)).

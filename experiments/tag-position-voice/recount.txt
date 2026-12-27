@@ -1,0 +1,5 @@
+01-04-2015 ('sw091a', 'sw091b') links 60
+29-04-2014 ('sw119a', 'sw119b') links 75
+31-03-2015 ('sw090a', 'sw090b') links 176
+same<=2.0 other>=6.0: cases 0 on 0 pairs; spacing 0, R1 0; other later 0 (spacing 0); P1 False
+same<=0.5 other>=1.5: cases 20 on 3 pairs; spacing 16, R1 19; other later 1 (spacing 1); P1 False

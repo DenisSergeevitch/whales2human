@@ -62,6 +62,22 @@ At Wilkinson Basin the program missed whales. In half of the recordings the loud
 
 So inside the Gulf the pace and the course have each held once and failed once.
 
+## Counted again from the sound
+
+@GusevV1987 went back to all 218 recordings behind the scored pairs with an own program and own calibration ([report](https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8070226207), 25 December 2026). Rules and limits were fixed before.
+
+| | This page | Their tracks, all their pairs | Their tracks, pairs in both tables |
+| --- | --- | --- | --- |
+| **Pace** | +0.40 (0.25 to 0.52) | **+0.31 (0.08 to 0.52)**, 358 pairs | +0.35 (0.22 to 0.46), 185 pairs |
+| **Course** | +0.24 (-0.08 to +0.41) | +0.21 (0.07 to 0.34), 545 pairs | +0.27 (-0.03 to +0.51), 190 pairs |
+
+- **All 520 whales of our table are there.** At AMAR504 every bearing of a scored whale agrees within 3 degrees.
+- **At AMAR696 only 24 of 41 do.** Nearly all clicks come from one half of the circle there, so the shape of the array is loose, and which bearings are right is open. Turned to our way, their tracks give the same two scores.
+- **By their plan both scores agree in part.** 88% of the paces lie within 10%, 85% was asked. The correlation is 0.93, and 0.95 was asked.
+- **Pairs 30 degrees or more apart, not planned:** their pace score is +0.26 (-0.05 to +0.52), no longer sure.
+
+@DenisSergeevitch compared [eight of the recordings](https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6508862302), chosen among the heaviest: 20 of 21 whales found, all 20 paces within 6.2%. The recordings are the same, so none of this confirms the pattern in new whales.
+
 ## What it does not show
 
 - **Contact.** Nothing here is a reaction to a sound.

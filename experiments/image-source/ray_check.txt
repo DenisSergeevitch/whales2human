@@ -1,0 +1,2 @@
+2 paths, 1204 synthetic arrivals verified
+3 paths, 1806 synthetic arrivals verified

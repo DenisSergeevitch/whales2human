@@ -1,0 +1,5 @@
+# Sensitivity to ordinal click selection in #3201
+
+Freeze before scoring. Keep the three original April 1 switch chains and both role assignments. Use the variable-range calculation from [jointpath](id-bandnull-jointpath.md), changing only the mark selected in each coda. Reconstruct each time from TsTo plus preceding S19A ICIs in decimal seconds, separately on each tag. Sample clipped S06 pressure at zero-based floor(10t) for those marks. Compare last against first and report every fixed one-based index available on both sides throughout a chain. Keep duplicate choices visible. Do not select a preferred mark or require a shared fit across choices.
+
+Keep 1500 m/s, one constant clock offset per run and choice, one independent horizontal range and own path per event, direct other path and inclusive 1 ms lag tolerance. Report full offset bounds and minimum horizontal span brackets at the original 0.009 m solver tolerance. Check first-mark replay against archived results and verify all feasible witnesses by direct substitution from the selected marks. These are repeated measurements on the same links, not independent episodes or an identity test.

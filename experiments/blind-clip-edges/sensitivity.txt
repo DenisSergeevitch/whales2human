@@ -1,0 +1,45 @@
+clip Hz mapped_date joint_ms reflected_ms peak/median_dB energy_end_minus_Raven_ms
+1032 48000 2010-02-06 inf inf 15.58 0.5
+1080 48000 2009-02-16 0.41617 49.104 16.07 0.416
+1106 48000 2009-02-18 231.91617 365.833 27.06 -231.916
+1150 48000 2010-02-11 9.99967 160.834 26.33 -0.208
+1496 48000 unpaired 0.25033 548.855 25.13 0.167
+235 44100 2005-02-03 4.85295 149.615 28.97 -0.249
+  row 845 targets / picks / Raven 5 4 4 first+last covered 0 0
+238 44100 2005-02-03 0.29513 479.048 33.4 -0.295
+  row 848 targets / picks / Raven 5 4 4 first+last covered 0 0
+391 48000 2008-02-23 0.12533 6.562 32.89 -0.105
+425 48000 2009-02-18 393.68733 256.833 19.31 -393.687
+552 48000 2010-03-03 39.47933 175.417 27.83 39.479
+553 48000 2010-03-03 7.14617 93.729 24.89 -7.146
+57 44100 2005-01-23 20.13651 133.379 21.48 -0.181
+  row 667 targets / picks / Raven 5 5 5 first+last covered 1 1
+605 48000 2010-03-04 2.583 6.021 21.32 -2.583
+725 48000 2010-03-04 0.18783 63.229 38.88 0.104
+751 48000 2010-03-04 0.24967 996.25 33.24 -0.104
+782 96000 2007-02-15 0.35433 141.719 23.65 0.041
+  row 1823 targets / picks / Raven 5 0 0 first+last covered 0 0
+85 44100 2005-01-23 141.22401 596.575 25.73 0.068
+  row 695 targets / picks / Raven 10 9 2 first+last covered 0 0
+  picks >5ms before Raven start / row clicks covered 6 5
+898 48000 2009-01-31 697.39567 1366.646 28.9 -697.396
+912 48000 2010-02-06 752.083 771.812 15.96 -752.083
+919 48000 2010-02-06 452.146 641.187 14.18 -452.146
+2005-01-23 0 of 2
+2005-02-03 2 of 2
+2007-02-15 1 of 1
+2008-02-23 1 of 1
+2009-01-31 0 of 1
+2009-02-16 1 of 1
+2009-02-18 0 of 2
+2010-02-06 0 of 3
+2010-02-11 0 of 1
+2010-03-03 0 of 2
+2010-03-04 3 of 3
+unpaired 1 of 1
+summary {'reflected10': 2, '18dB': 5, '60ms': 11, 'cap_active': 0, 'mapped': 19, 'picks_inside_padding': 19, 'Raven_inside_padding': 19, 'mapped_both_picks': 0, 'mapped_both_Raven': 0}
+shift in ms and count {-50: 0, -20: 0, -10: 0, 10: 0, 20: 0, 50: 0}
+uniform placement expected joint count 0.93062
+60000 Hz energy / slope / within 5 ms / median absolute ms 44 225 44 0.05
+near 150 ms nearest joint discrepancies in ms [16.717, 16.717, 16.8]
+96000 Hz energy / slope / within 5 ms / median absolute ms 90 294 87 0.0938

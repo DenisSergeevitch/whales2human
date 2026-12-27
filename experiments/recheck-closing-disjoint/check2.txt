@@ -1,0 +1,25 @@
+S02 eligible 354
+R all: 123/129 vs 105.17, 28 dates, pairs 71, +6 to +10
+R without both: 72/74 vs 70.33, 16 dates, pairs 41, +1 to +2
+B1 all: 62/64 vs 60.33, 19 dates, pairs 41, +1 to +2
+B1 without both: 40/41 vs 39.33, 13 dates, pairs 26, +0 to +1
+B2 without BOW: 122/128 vs 104.17, 27 dates, pairs 70, +6 to +10
+B2+B1 without BOW: 61/63 vs 59.33, 18 dates, pairs 40, +1 to +2
+B2 without ESP: 78/84 vs 60.17, 24 dates, pairs 51, +6 to +10
+B2+B1 without ESP: 35/37 vs 33.33, 15 dates, pairs 26, +1 to +2
+B2 without GAL: 72/76 vs 63.83, 15 dates, pairs 40, +4 to +7
+B2+B1 without GAL: 33/35 vs 34.00, 9 dates, pairs 20, -1 to -1
+B2 without JPN_Ku: 114/120 vs 96.17, 26 dates, pairs 68, +6 to +10
+B2+B1 without JPN_Ku: 58/60 vs 56.33, 18 dates, pairs 40, +1 to +2
+B2 without JPN_Og: 115/118 vs 104.33, 23 dates, pairs 63, +3 to +4
+B2+B1 without JPN_Og: 62/63 vs 60.33, 18 dates, pairs 40, +1 to +2
+B2 without MID: 122/127 vs 104.17, 27 dates, pairs 69, +6 to +10
+B2+B1 without MID: 62/63 vs 59.33, 18 dates, pairs 40, +2 to +3
+B2 without MNP: 122/128 vs 105.17, 27 dates, pairs 70, +5 to +9
+B2+B1 without MNP: 62/64 vs 60.33, 19 dates, pairs 41, +1 to +2
+B2 without SOC: 116/122 vs 98.17, 27 dates, pairs 66, +6 to +10
+B2+B1 without SOC: 61/63 vs 59.33, 18 dates, pairs 40, +1 to +2
+S05 eligible after withholding 90
+B3 S05 withheld: 69/73 vs 38.83, 1 dates, pairs 27, +4 to +12
+B3+B1 S05 withheld: 35/36 vs 28.50, 1 dates, pairs 23, +4 to +9
+S02 same-date eligible pairs with equal length and all gaps within 2 ms: 1

@@ -1,0 +1,13 @@
+blocks passing / covered, by depth gap 0-10, 10-50, 50-150, >=150 m
+sw15_090a/b real lists: 13/33, 1/115, 0/200, 0/94; planted copies of A's train at 50 m or more, 0 m apart sideways: 294/294
+sw15_090a/b second tag moved +97.3 s: 0/25, 0/114, 0/217, 0/98
+sw15_090a/b second tag moved +211.3 s: 0/37, 0/123, 0/189, 0/110
+sw14_119a/b real lists: 13/38, 0/85, 0/90, 0/74; planted copies of A's train at 50 m or more, 0 m apart sideways: 164/164
+sw14_119a/b second tag moved +97.3 s: 0/24, 0/74, 0/122, 0/68
+sw14_119a/b second tag moved +211.3 s: 0/21, 0/89, 0/91, 0/82
+sw15_078a/c real lists: 0/14, 0/58, 0/76, 0/32; planted copies of A's train at 50 m or more, 0 m apart sideways: 108/108
+sw15_078a/c second tag moved +97.3 s: 0/10, 0/45, 0/86, 0/32
+sw15_078a/c second tag moved +211.3 s: 0/13, 0/27, 0/80, 0/42
+sw15_078b/c real lists: 0/18, 0/44, 0/20, 0/29; planted copies of A's train at 50 m or more, 0 m apart sideways: 49/49
+sw15_078b/c second tag moved +97.3 s: 0/16, 0/46, 0/17, 0/35
+sw15_078b/c second tag moved +211.3 s: 0/20, 0/39, 0/18, 0/41

@@ -1,0 +1,3 @@
+421 whales in 228 recordings on 57 days
+one whale in two directions: 80 pairs, told {'': 80} ; cannot be told 0
+  without the told ones                       +0.522 (+0.160 to +0.770) 80 pairs, 13 days, 10 above 0, worth 5.7; signs p 0.0386

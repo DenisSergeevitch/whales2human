@@ -1,0 +1,26 @@
+without a vote
+   1.5 to 6 hours, plain                        0 whales on 0 station-days, too few
+   1.5 to 6 hours, against the place            0 whales on 0 station-days, too few
+   three days or more, plain                    0 whales on 0 station-days, too few
+   three days or more, against the place        0 whales on 0 station-days, too few
+   0.2 to 1.5 hours, no far rule, plain         +0.32 (+0.15 to +0.50), widened x1.14 (+0.13 to +0.53); 495 whales, 3138 pairs, 60 station-days
+   0.2 to 1.5 hours, no far rule, against the place +0.40 (+0.21 to +0.61), widened x1.15 (+0.19 to +0.64); 432 whales, 2640 pairs, 55 station-days
+   1.5 to 6 hours, no far rule (added after), plain +0.09 (-0.04 to +0.26), widened x1.25 (-0.08 to +0.30); 303 whales, 1574 pairs, 27 station-days
+   1.5 to 6 hours, no far rule (added after), against the place +0.08 (-0.06 to +0.21), widened x1.29 (-0.10 to +0.25); 250 whales, 1094 pairs, 24 station-days
+   three days or more, no far rule (added after), plain -0.01 (-0.01 to -0.00), widened x1.08 (-0.01 to -0.00); 667 whales, 196038 pairs, 133 station-days
+   three days or more, no far rule (added after), against the place -0.00 (-0.01 to -0.00), widened x1.06 (-0.01 to -0.00); 608 whales, 163308 pairs, 131 station-days
+   farthest two places of one site: sav 7.9 km, wil 7.6 km
+   far rule with 1 km added, plain              +0.20 (-0.02 to +0.84), widened x4.21 (-0.71 to +2.90); 13 whales, 24 pairs, 3 station-days
+   far rule with 1 km added, against the place  7 whales on 1 station-days, too few
+   far rule at 2.5 m/s, plain                   +0.12 (-0.04 to +0.35), widened x2.00 (-0.20 to +0.57); 28 whales, 46 pairs, 7 station-days
+   far rule at 2.5 m/s, against the place       -0.12 (-0.32 to +0.05), widened x4.12 (-0.96 to +0.60); 14 whales, 30 pairs, 3 station-days
+   same recording, 2.4 km apart, plain          -0.01 (-0.34 to +0.41), widened x2.43 (-0.82 to +1.01); 28 whales, 40 pairs, 5 station-days
+   same recording, 2.4 km apart, against the place -0.24 (-0.59 to +0.24), widened x2.89 (-1.27 to +1.13); 16 whales, 22 pairs, 4 station-days
+   sav alone, plain                          +0.15 widened (-0.35 to +0.75), 11 station-days
+   wil alone, plain                          +0.34 widened (-1.93 to +4.19), 5 station-days
+   without the heaviest station-day, plain              +0.24 widened (-0.31 to +0.93)
+   same recording less 0.2 to 1.5 hours, plain              -0.25 widened (-0.75 to +0.22), 5 station-days
+   sav alone, against the place              +0.09 widened (-0.30 to +0.64), 9 station-days
+   wil alone, against the place              +0.26 widened (-2.16 to +3.35), 5 station-days
+   without the heaviest station-day, against the place  +0.17 widened (-0.40 to +0.90)
+   same recording less 0.2 to 1.5 hours, against the place  -0.45 widened (-0.86 to +0.03), 4 station-days

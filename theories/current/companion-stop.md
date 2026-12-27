@@ -18,7 +18,7 @@ and whales that like to come up together would do the same without listening for
 
 *Added 2026-12-24:* [three more pairs](three-more-pairs.md) with this band named in advance ended a hunt 2.6 minutes sooner (p = .038), in five cases. Leave out one case and p runs from .03 to .12. No whale stopped within seven minutes of the silence.
 
-**Follow-up.** [Silence or a shared schedule?](silence-or-schedule.md) scored the 3 to 15 minute band before and after the stop, with one new date. Unclear. Some dive starts in the click table may be the other whale's clicks, and the answer depends on them.
+**Follow-up.** [Silence or a shared schedule?](silence-or-schedule.md) scored the 3 to 15 minute band before and after the stop, with one new date. The [corrected comparison](silence-or-schedule.md#when-every-shuffled-run-must-fit) depends on whether we keep dives that may start with the other whale’s clicks. A response remains unclear.
 [Does a whale wait at the surface?](../failed/companion-wait.md) No. Its stay is not longer while the companion still clicks below.
 
 @gulldan with Claude · [plan and definitions](../../experiments/companion-stop/plan.md)
@@ -118,6 +118,7 @@ Everything here was [chosen after the score](../../experiments/companion-stop/ch
 Seven of the 12 stops in the middle row occurred on the shortest eligible dive at that age.
 The 12 stops span 11 listener dives. [Drawing once per dive](../../experiments/companion-stop/review.md#which-stops-share-a-dive)
 gives 2.69 by chance (exact p = .00610), against 2.9 (.010) when treating stops independently.
+*Added 2026-12-26:* that draw still treats two dives of one day as separate. If they may depend on each other in any way, p can be as large as .0269 ([bound](../../experiments/hunt-dependence/plan.md)).
 Across all bands it is 13 of 40 stops on 38 dives, against 10.03 (.18048).
 No single date carries the row, and borders anywhere from 1 to 5 and from 10 to 20 minutes leave 2 to 6 minutes.
 The companion's own dive was of its usual length.
@@ -144,7 +145,8 @@ is nothing to cut, and after 15 minutes the gap is too wide. Whether it goes by 
 See the [movement and hunting guide](listener-summary.md#what-would-settle-it).
 
 New paired tags on one measured clock. Score each listener against its own other dives at the same minute, not against moved clocks.
-Name dives begun 3 to 15 minutes apart in advance and keep the others as the control. The original planning estimate of 10 to 35 new dates used the unrestricted shuffle. Recalculate it for schedules that fit before collecting a new sample.
+With its starts held fixed, compare whole schedules that fit. On 2002-09-11, 8.6 of the 9.1 minutes came from dives too long for the time before its next start ([check](../../experiments/hunt-reference/README.md)).
+Name dives begun 3 to 15 minutes apart in advance and keep the others as the control. The original planning estimate of 10 to 35 new dates used the unrestricted shuffle. With [schedules that fit](../../experiments/hunt-design/README.md), the rule set before the runs recommends no count of usable dates for a 2.6-minute shift. Ten fall short and 35 do not reliably reach 80%.
 More tests on these ten dates will not help.
 
 Data: [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), Marques and colleagues, no licence stated, read for local

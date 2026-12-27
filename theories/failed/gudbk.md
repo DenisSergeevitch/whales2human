@@ -50,3 +50,5 @@ python3 -I experiments/gudbk.py "$D" --wave "$D/screen.json"
 Expect 59/32 acoustic/visual rows, approaches at 547/548, fast train 552–568, contact times above and the six rows of waveform comparisons. The selected impacts, visual interpretation and absence of a timed subsequent departure require manual review of the manuscript and audit text. No waveform was used to select the primary threshold.
 
 **Next test.** Collect independent, synchronized observations with source assignment, known travel-time uncertainty, blinded impact and retreat times, and comparable approaches without contact. Before either whale has committed to approach or retreat, compare a fixed sound-plus-motion forecast against prior movement and group activity alone on held-out dates.
+
+**26 December follow-up.** [#3196](https://github.com/DenisSergeevitch/whales2human/pull/3196) compared marked sound starts and completions against all four named movement starts in this same encounter, accounting for self-compatible labels and timing uncertainty. [Action and source audit](../current/azores-action-source-order.md).

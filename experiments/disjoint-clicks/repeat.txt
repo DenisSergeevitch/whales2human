@@ -1,0 +1,124 @@
+bout at 2092 aligned pairs 156 series 34 overlap 7
+ gate parent pairs 156 usable 33 edges 161 two True ['ABAB']
+   median triangles []
+ gate all pairs 156 usable 33 edges 161 two True ['ABAB']
+   median triangles []
+   overlap True repeat/eligible/total 5 7 7
+   overlap False repeat/eligible/total 158 521 554
+   triples repeat/eligible/total 0 5456 5984 including 2184 0 2184 middle 0
+   repeated orderings []
+   within-series single contrast/eligible [] 33
+ gate 12 pairs 147 usable 31 edges 151 two True ['ABAB']
+   median triangles []
+   overlap True repeat/eligible/total 4 6 7
+   overlap False repeat/eligible/total 142 459 554
+   triples repeat/eligible/total 0 4495 5984 including 2184 0 2184 middle 0
+   repeated orderings []
+   within-series single contrast/eligible [] 31
+ gate 13 pairs 149 usable 33 edges 167 two True ['ABAB']
+   median triangles []
+   overlap True repeat/eligible/total 4 7 7
+   overlap False repeat/eligible/total 156 521 554
+   triples repeat/eligible/total 0 5456 5984 including 2184 0 2184 middle 0
+   repeated orderings []
+   within-series single contrast/eligible [] 33
+   gate ticks, usable series, median graph fits two, triangles
+   0 0 True 0
+   1 2 True 0
+   2 8 True 0
+   3 14 True 0
+   4 18 False 1
+   5 21 False 1
+   6 24 False 1
+   7 26 False 1
+   8 27 False 2
+   9 27 False 2
+   10 30 True 0
+   11 31 True 0
+   12 31 True 0
+   13 33 True 0
+   14 33 True 0
+   15 33 True 0
+   16 33 True 0
+   17 33 True 0
+   18 33 True 0
+   19 33 True 0
+   20 33 True 0
+   21 33 True 0
+   22 33 True 0
+   23 33 True 0
+   24 33 True 0
+bout at 2173 aligned pairs 226 series 42 overlap 11
+ gate parent pairs 226 usable 31 edges 192 two False []
+   median triangles [(2171, 2184, 2185), (2171, 2184, 2199), (2171, 2184, 2201), (2175, 2184, 2185), (2175, 2184, 2199), (2175, 2184, 2201)]
+ gate all pairs 196 usable 31 edges 193 two False []
+   median triangles [(2171, 2184, 2185), (2171, 2184, 2199), (2171, 2184, 2201), (2175, 2184, 2185), (2175, 2184, 2199), (2175, 2184, 2201)]
+   original (2171, 2184, 2185) sizes 3 5 4 best 2 2184 middle 2
+   original (2171, 2184, 2199) sizes 3 5 5 best 2 2184 middle 2
+   original (2171, 2184, 2201) sizes 3 5 5 best 2 2184 middle 2
+   original (2175, 2184, 2185) sizes 5 5 4 best 3 2184 middle 3
+   original (2175, 2184, 2199) sizes 5 5 5 best 3 2184 middle 3
+   original (2175, 2184, 2201) sizes 5 5 5 best 3 2184 middle 3
+   overlap True repeat/eligible/total 6 6 11
+   overlap False repeat/eligible/total 185 459 850
+   triples repeat/eligible/total 4 4495 11480 including 2184 4 2184 middle 4
+   repeated orderings [(2175, 2184, 2185), (2175, 2184, 2199), (2175, 2184, 2201), (2175, 2184, 2205)]
+   max with 2184 middle 3
+   within-series single contrast/eligible [] 31
+   exploratory two vs remainder, both halves (2175, 2184, 2185) 576 600
+   exploratory two vs remainder, both halves (2175, 2184, 2199) 328 1000
+   exploratory two vs remainder, both halves (2175, 2184, 2201) 616 1000
+ gate 12 pairs 172 usable 26 edges 139 two True ['ABAB', 'ABBB']
+   median triangles []
+   original (2171, 2184, 2185) sizes 2 5 1 best 0 2184 middle 0
+   original (2171, 2184, 2199) sizes 2 5 5 best 1 2184 middle 1
+   original (2171, 2184, 2201) sizes 2 5 5 best 1 2184 middle 1
+   original (2175, 2184, 2185) sizes 1 5 1 best 0 2184 middle 0
+   original (2175, 2184, 2199) sizes 1 5 5 best 0 2184 middle 0
+   original (2175, 2184, 2201) sizes 1 5 5 best 0 2184 middle 0
+   overlap True repeat/eligible/total 5 5 11
+   overlap False repeat/eligible/total 130 320 850
+   triples repeat/eligible/total 0 2600 11480 including 2184 0 2184 middle 0
+   repeated orderings []
+   max with 2184 middle 1
+   within-series single contrast/eligible [] 26
+ gate 13 pairs 175 usable 27 edges 155 two False []
+   median triangles [(2171, 2184, 2199), (2171, 2184, 2201)]
+   original (2171, 2184, 2185) sizes 3 5 1 best 0 2184 middle 0
+   original (2171, 2184, 2199) sizes 3 5 5 best 2 2184 middle 2
+   original (2171, 2184, 2201) sizes 3 5 5 best 2 2184 middle 2
+   original (2175, 2184, 2185) sizes 1 5 1 best 0 2184 middle 0
+   original (2175, 2184, 2199) sizes 1 5 5 best 0 2184 middle 0
+   original (2175, 2184, 2201) sizes 1 5 5 best 0 2184 middle 0
+   overlap True repeat/eligible/total 6 6 11
+   overlap False repeat/eligible/total 144 345 850
+   triples repeat/eligible/total 0 2925 11480 including 2184 0 2184 middle 0
+   repeated orderings []
+   max with 2184 middle 2
+   within-series single contrast/eligible [] 27
+   gate ticks, usable series, median graph fits two, triangles
+   0 1 True 0
+   1 5 True 0
+   2 10 True 0
+   3 12 True 0
+   4 17 True 0
+   5 19 True 0
+   6 24 True 0
+   7 25 True 0
+   8 25 True 0
+   9 25 True 0
+   10 26 True 0
+   11 26 True 0
+   12 26 True 0
+   13 27 False 2
+   14 28 False 2
+   15 28 False 2
+   16 28 False 2
+   17 29 False 4
+   18 29 False 4
+   19 29 False 4
+   20 29 False 4
+   21 29 False 4
+   22 29 False 4
+   23 29 False 4
+   24 29 False 4

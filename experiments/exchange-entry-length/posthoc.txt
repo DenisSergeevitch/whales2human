@@ -1,0 +1,75 @@
+frozen result again: scored 27, rival 0.46317, with gap 0.47517, gain -0.01199, cue -0.3795
+
+1 FORECASTS WITHOUT THE RIVAL
+constant 0.800 (development share): later dates 0.42852, development 0.50040
+rival, 9 features fitted on 85 exchanges with 17 short: later dates 0.46317, development (fitting rows) 0.43157
+gap alone: later dates 0.42860, coefficient -0.0438, gain over constant -0.00008
+
+2 HOW MUCH OF ITS EXCERPT EACH USED EXCHANGE FILLS
+later: 27 used, 22 run from the first to the last listed coda of the excerpt; 23 long, of which 22 run to the last listed coda; 4 short
+development: 85 used, 36 run from the first to the last listed coda of the excerpt; 68 long, of which 45 run to the last listed coda; 17 short
+  short, later: sw100a002_9639 line 2930 entry gap +3.352 s, 3 more codas, gain +0.0328
+  short, later: sw100b003 line 3115 entry gap +0.010 s, 4 more codas, gain -0.2641
+  short, later: sw133a004_20304 line 3632 entry gap +4.477 s, 0 more codas, gain +0.2257
+  short, later: sw133b001_5231 line 3697 entry gap -1.267 s, 2 more codas, gain -0.0615
+
+3 ONE EXCHANGE LISTED ON TWO TAGS
+shared coda: same click count, every gap within 3 ms, and one clock offset per tag pair (densest 2 s window, >= 3 codas).
+pairs below: excerpt:CSV line of the entry = the same on the other tag (shared codas)
+  sw078a/sw078b: no coda with equal gaps
+  sw078a/sw078c: 10 shared codas, 5 of them inside an exchange with a second voice on both tags
+  sw078b/sw078c: 4 shared codas, 0 of them inside an exchange with a second voice on both tags
+  sw090a/sw090b: 189 shared codas, 163 of them inside an exchange with a second voice on both tags
+  sw091a/sw091b: 63 shared codas, 49 of them inside an exchange with a second voice on both tags
+  sw100a/sw100b: 5 pairs with equal gaps, no common offset
+  sw106a/sw106b: no coda with equal gaps
+  sw114a/sw114b: no coda with equal gaps
+  sw119a/sw119b: 78 shared codas, 37 of them inside an exchange with a second voice on both tags
+  sw133a/sw133b: 9 shared codas, 0 of them inside an exchange with a second voice on both tags
+scored later: 27 exchanges, 2 repeated pairs, 25 distinct events; pairs sw091a003_15105:2702=sw091b002_13101:2772 (12), sw091a003_15145:2714=sw091b002_13142:2784 (19)
+all later: 43 exchanges, 4 repeated pairs, 39 distinct events; pairs sw091a002_7862:2649=sw091b001_5849:2740 (11), sw091a002_7973:2667=sw091b001_5967:2758 (7), sw091a003_15105:2702=sw091b002_13101:2772 (12), sw091a003_15145:2714=sw091b002_13142:2784 (19)
+used development: 85 exchanges, 10 repeated pairs, 75 distinct events; pairs sw078a001_3209:1357=sw078c001_799:1508 (1), sw090a001_5117:2063=sw090b001_3663:2349 (21), sw090a001_5869:2105=sw090b001_4418:2392 (8), sw090a002_12388:2121=sw090b002_10922:2405 (22), sw090a004_29065:2199=sw090b004_27614:2489 (31), sw090a004_29203:2244=sw090b004_27750:2532 (4), sw090a005_32985:2273=sw090b005_31535:2561 (14), sw090a005_33673:2300=sw090b005_32219:2597 (15), sw119a001_2890:3414=sw119b001_1020:3509 (17), sw119a001_3559:3443=sw119b001_1690:3538 (20)
+all development: 129 exchanges, 20 repeated pairs, 109 distinct events; pairs sw078a001_3209:1357=sw078c001_780:1504 (3), sw078a001_3209:1357=sw078c001_799:1508 (1), sw078a001_3209:1410=sw078c001_872:1514 (1), sw090a001_5117:2063=sw090b001_3663:2349 (21), sw090a001_5294:2092=sw090b001_3840:2378 (8), sw090a001_5869:2105=sw090b001_4418:2392 (8), sw090a002_12388:2121=sw090b002_10922:2405 (22), sw090a002_13069:2161=sw090b002_11617:2446 (7), sw090a002_13169:2171=sw090b002_11715:2456 (6), sw090a002_14644:2179=sw090b002_13178:2462 (6), sw090a004_29065:2199=sw090b004_27614:2489 (31), sw090a004_29203:2244=sw090b004_27750:2532 (4), sw090a004_29203:2248=sw090b004_27750:2536 (3), sw090a004_29331:2253=sw090b004_27879:2541 (7), sw090a004_29878:2259=sw090b004_28424:2547 (5), sw090a004_29912:2266=sw090b004_28460:2554 (6), sw090a005_32985:2273=sw090b005_31535:2561 (14), sw090a005_33673:2300=sw090b005_32219:2597 (15), sw119a001_2890:3414=sw119b001_1020:3509 (17), sw119a001_3559:3443=sw119b001_1690:3538 (20)
+keeping the first tag's view: development 75, scored 25, rival 0.59519, with gap 0.61170, gain -0.01651, cue -0.3073
+keeping the second tag's view: development 75, scored 25, rival 0.51978, with gap 0.52842, gain -0.00864, cue -0.2487
+
+4 EARLIER CALLING LISTED IN OTHER EXCERPTS OF THE SAME TAG
+tags 22, excerpts 219, neighbouring excerpts of a tag that overlap in time: 0
+later: 11 of 27 used exchanges have listed codas in the 120 s before them that the frozen feature misses; 11 of the 26 that open an excerpt start 11.1 to 108.2 s after the previous excerpt's last coda, 8 of them under 20 s
+development: 22 of 85 used exchanges have listed codas in the 120 s before them that the frozen feature misses; 19 of the 53 that open an excerpt start 11.5 to 118.1 s after the previous excerpt's last coda, 11 of them under 20 s
+prior activity counted over the whole tag: rival 0.38920, with gap 0.40039, gain -0.01119, cue -0.3257
+
+5 PACE IMPUTED AS PLAN ITEM 6 READS (mean over all development exchanges, censored ones included)
+rival 0.46295, with gap 0.47502, gain -0.01207, cue -0.3805
+
+6 DROPPING ANY ONE SCORED EXCHANGE
+mean gain from -0.02113 to -0.00230
+
+7 WHAT THE DESIGN PRINTS WHEN THE EFFECT IS KNOWN
+the 85 development and 27 later exchanges and their features are kept; outcomes are drawn from the rival as fitted on development plus an effect of the gap per development SD; both models refitted; 1000 runs, 2000 bootstrap and 500 shuffle draws per run
+  effect +0.00: prints FAIL 81.9%; gain, sign and interval pass 3.1%; shuffle passes too 0.4%
+  effect -0.38: prints FAIL 59.6%; gain, sign and interval pass 7.4%; shuffle passes too 3.8%
+  effect -1.00: prints FAIL 40.7%; gain, sign and interval pass 18.1%; shuffle passes too 14.3%
+  effect -2.00: prints FAIL 26.2%; gain, sign and interval pass 29.5%; shuffle passes too 29.2%
+with 27 scored the first condition (at least 30) fails in every run, so HELD could not be printed
+
+8 LEFT-OUT EXCHANGES WHOSE END SHOWS IN THE NEXT EXCERPT OF THE TAG
+start of an excerpt's last coda to the first start in the tag's next excerpt: 197 steps, 2 of at most 10 s (3.6 after sw078c001_780, 4.0 after sw078c001_857), the next smallest 11.2 s, 49 from 10 to 20 s, 93 up to 60 s
+left out: 60, of which the exchange would go on in the next excerpt (at most 10 s): 2
+  development: 44 left out, next listed coda of the tag after more than 10 s and within 120 s: 21 (11.2 to 95.5 s)
+  later: 16 left out, next listed coda of the tag after more than 10 s and within 120 s: 9 (14.1 to 41.5 s)
+  both: 60 left out, next listed coda of the tag after more than 10 s and within 120 s: 30 (11.2 to 95.5 s)
+scored later exchanges that reach the excerpt's last coda: 22, followed the same way within 120 s: 13
+kept when the next listed coda comes within 60 s: development 102 (34 short), later 36 (13 short, 4 repeated pairs) on 6 dates; rival 0.71053, with gap 0.73072, constant 0.65577, gain -0.02019, cue -0.2926, date bootstrap 95% -0.04996 .. +0.01915; the scorer's order of tests gives FAIL
+  effect +0.00: prints FAIL 87.0%; gain, sign and interval pass 1.0%; shuffle passes too 0.0%
+  effect -0.29: prints FAIL 60.1%; gain, sign and interval pass 5.3%; shuffle passes too 3.5%
+  effect -1.00: prints FAIL 32.7%; gain, sign and interval pass 14.3%; shuffle passes too 12.0%
+  effect -2.00: prints FAIL 13.3%; gain, sign and interval pass 36.4%; shuffle passes too 36.3%
+kept when the next listed coda comes within 120 s: development 106 (38 short), later 36 (13 short, 4 repeated pairs) on 6 dates; rival 0.65498, with gap 0.66429, constant 0.65407, gain -0.00931, cue -0.1641, date bootstrap 95% -0.02368 .. +0.00887; the scorer's order of tests gives FAIL
+  effect +0.00: prints FAIL 84.4%; gain, sign and interval pass 1.6%; shuffle passes too 0.8%
+  effect -0.16: prints FAIL 69.5%; gain, sign and interval pass 3.5%; shuffle passes too 0.9%
+  effect -1.00: prints FAIL 28.9%; gain, sign and interval pass 19.8%; shuffle passes too 17.0%
+  effect -2.00: prints FAIL 13.4%; gain, sign and interval pass 38.5%; shuffle passes too 38.4%
+
+9 WITHOUT THE EXCHANGES AFTER THE RELEASE CUTOFF OF sw106a (30,625 s, the earlier of two in T-298)
+used development exchanges that begin after it: 3 (sw106a004_30637, sw106a004_30827, sw106a004_31356); K without them 10; gain -0.01436, cue -0.4043
