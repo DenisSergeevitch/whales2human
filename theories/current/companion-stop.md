@@ -18,7 +18,7 @@ and whales that like to come up together would do the same without listening for
 
 *Added 2026-12-24:* [three more pairs](three-more-pairs.md) with this band named in advance ended a hunt 2.6 minutes sooner (p = .038), in five cases. Leave out one case and p runs from .03 to .12. No whale stopped within seven minutes of the silence.
 
-**Follow-up.** [Silence or a shared schedule?](silence-or-schedule.md) scored the 3 to 15 minute band before and after the stop, with one new date. Unclear. Some dive starts in the click table may be the other whale's clicks, and the answer depends on them.
+**Follow-up.** [Silence or a shared schedule?](silence-or-schedule.md) scored the 3 to 15 minute band before and after the stop, with one new date. The [corrected comparison](silence-or-schedule.md#when-every-shuffled-run-must-fit) depends on whether we keep dives that may start with the other whale’s clicks. A response remains unclear.
 [Does a whale wait at the surface?](../failed/companion-wait.md) No. Its stay is not longer while the companion still clicks below.
 
 @gulldan with Claude · [plan and definitions](../../experiments/companion-stop/plan.md)

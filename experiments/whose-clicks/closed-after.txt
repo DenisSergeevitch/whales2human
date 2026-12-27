@@ -1,0 +1,18 @@
+After the score, no vote. If the limit had been set at Hatteras and Blake Escarpment themselves, so that so many rows without a sperm whale pass there, the network would find:
+  1% pass: 50% (49% and 51%)
+  2% pass: 58% (57% and 59%)
+  5% pass: 73% (64% and 83%)
+  10% pass: 81% (73% and 88%)
+  as many as the pulse test lets pass at each: HAT 65% with 5.2% passing, the pulse test 31%; BLE 53% with 1.1% passing, the pulse test 27%
+  BLE2018-384, without a sperm whale, taken: 15 rows in 6 recordings, 0% from below -5 degrees, 80% with 0.35 to 1.6 s from click to click, 7% with clear pulses
+  BLE2018-384, without a sperm whale, not taken: 372 rows in 47 recordings, 1% from below -5 degrees, 44% with 0.35 to 1.6 s from click to click, 0% with clear pulses
+  BLE2019-705, without a sperm whale, taken: 7 rows in 6 recordings, 0% from below -5 degrees, 57% with 0.35 to 1.6 s from click to click, 14% with clear pulses
+  BLE2019-705, without a sperm whale, not taken: 226 rows in 31 recordings, 1% from below -5 degrees, 37% with 0.35 to 1.6 s from click to click, 2% with clear pulses
+  HAT2018-501, without a sperm whale, taken: 103 rows in 20 recordings, 60% from below -5 degrees, 35% with 0.35 to 1.6 s from click to click, 8% with clear pulses
+  HAT2018-501, without a sperm whale, not taken: 290 rows in 59 recordings, 17% from below -5 degrees, 33% with 0.35 to 1.6 s from click to click, 7% with clear pulses
+  HAT2019-378, without a sperm whale, taken: 64 rows in 17 recordings, 9% from below -5 degrees, 81% with 0.35 to 1.6 s from click to click, 3% with clear pulses
+  HAT2019-378, without a sperm whale, not taken: 231 rows in 39 recordings, 10% from below -5 degrees, 46% with 0.35 to 1.6 s from click to click, 2% with clear pulses
+  recordings with a long steady train whose pulses could not be measured. Without them 14% (9 to 19) pass
+    BLE2018-384: 6 recordings, 72 rows, 1 taken
+    BLE2019-705: 1 recordings, 12 rows, 1 taken
+    HAT2019-378: 4 recordings, 48 rows, 24 taken

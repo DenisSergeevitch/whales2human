@@ -1,0 +1,13 @@
+# Sensitivity checks (exploratory, added after the primary score)
+S1 repeat-last + e*D: dev e=+0.0276
+  S04: n=109 gain -0.01423 nats; sign agreement of D with next change (D!=0): 51/109
+  later S19A: n=157 gain -0.00364 nats; sign agreement of D with next change (D!=0): 81/157
+S2 gap <= 10 s: dev n=506, e=+0.0694
+  S04: n=85 gain Mo-R -0.05145 nats
+  later S19A: n=148 gain Mo-R -0.00657 nats
+S3 records with earlier same-count codas: dev n=503, e=+0.0041
+  S04: n=94 gain Mo-R -0.00074 nats
+  later S19A: n=127 gain Mo-R +0.00140 nats
+S4 RMSE dev S19A: R0 0.08421 R1 0.45336 R 0.08159 Mo 0.08159
+S4 RMSE later S19A: R0 0.13610 R1 0.54538 R 0.13693 Mo 0.13691
+S4 RMSE S04: R0 0.10900 R1 0.53421 R 0.11271 Mo 0.11293

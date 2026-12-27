@@ -1,0 +1,30 @@
+Full
+none       0.00 N=64 median minutes=13432.0 mean E=+0.11292 p<=.05=3 U median=1.0367 range=0.5156..1.4622 misses=0 failed=0 no-limit=0 worst=0
+  E <= 0.343: 55 heaviest: {'2018-09-09': 59, '2020-06-07': 3, '2019-10-28': 2}
+completed  2.20 N=64 median minutes=13427.5 mean E=+2.96419 p<=.05=64 U median=2.6275 range=2.3063..2.8925 misses=0 failed=0 no-limit=0 worst=0
+  E <= 0.343: 0 heaviest: {'2018-09-09': 59, '2019-10-28': 4, '2020-06-07': 1}
+past       2.20 N=64 median minutes=13413.5 mean E=+1.04236 p<=.05=63 U median=1.7494 range=1.3231..2.1251 misses=64 failed=0 no-limit=0 worst=64
+  E <= 0.343: 0 heaviest: {'2018-09-09': 57, '2020-06-07': 3, '2019-10-28': 4}
+  Primary binomial upper tail=5.4210109e-84, worst=5.4210109e-84
+completed  1.25 N=64 median minutes=13425.5 mean E=+1.02108 p<=.05=64 U median=1.7011 range=1.3134..2.0045 misses=0 failed=0 no-limit=0 worst=0
+  E <= 0.343: 0 heaviest: {'2018-09-09': 59, '2019-10-28': 4, '2020-06-07': 1}
+past       1.25 N=64 median minutes=13432.0 mean E=+0.40331 p<=.05=31 U median=1.2747 range=0.6632..1.7813 misses=28 failed=0 no-limit=0 worst=28
+  E <= 0.343: 25 heaviest: {'2018-09-09': 58, '2020-06-07': 2, '2019-10-28': 4}
+divisor    2.20 N=64 median minutes=13432.5 mean E=+2.75790 p<=.05=64 U median=2.5523 range=2.2187..2.8746 misses=0 failed=0 no-limit=0 worst=0
+  E <= 0.343: 0 heaviest: {'2018-09-09': 57, '2019-10-28': 5, '2020-06-07': 2}
+past minus completed 2.2: E difference -1.92183 ± 0.06191, only first misses 64, only second 0
+past minus completed 1.25: E difference -0.61776 ± 0.03321, only first misses 28, only second 0
+divisor minus completed 2.2: E difference -0.20629 ± 0.02746, only first misses 0, only second 0
+divisor minus past 2.2: E difference +1.71555 ± 0.06139, only first misses 0, only second 64
+Omit heaviest
+none       0.00 N=64 median minutes=9325.5 mean E=+0.12080 p<=.05=3 U median=1.1049 range=0.3931..1.4973 misses=0 failed=0 no-limit=0 worst=0
+completed  2.20 N=64 median minutes=9317.5 mean E=+2.98383 p<=.05=64 U median=2.6568 range=2.2885..2.9489 misses=0 failed=0 no-limit=0 worst=0
+past       2.20 N=64 median minutes=9328.0 mean E=+1.11074 p<=.05=62 U median=1.8053 range=1.3084..2.1289 misses=64 failed=0 no-limit=0 worst=64
+completed  1.25 N=64 median minutes=9328.0 mean E=+1.03055 p<=.05=62 U median=1.7671 range=1.1719..2.0813 misses=1 failed=0 no-limit=0 worst=1
+past       1.25 N=64 median minutes=9326.5 mean E=+0.42583 p<=.05=25 U median=1.3315 range=0.6880..1.8455 misses=25 failed=0 no-limit=0 worst=25
+divisor    2.20 N=64 median minutes=9331.5 mean E=+2.80095 p<=.05=64 U median=2.5786 range=2.1308..2.8981 misses=1 failed=0 no-limit=0 worst=1
+past minus completed 2.2: E difference -1.87309 ± 0.07424, only first misses 64, only second 0
+past minus completed 1.25: E difference -0.60472 ± 0.04529, only first misses 24, only second 0
+divisor minus completed 2.2: E difference -0.18288 ± 0.02905, only first misses 1, only second 0
+divisor minus past 2.2: E difference +1.69021 ± 0.07132, only first misses 0, only second 63
+Nominal queries=76397337, completed=44524441 (58.280%), past=47541922 (62.230%), both=37351119 (48.891%), cosine when both=0.62327

@@ -1,0 +1,127 @@
+A152618 total missing weak accepted 59 0 12 47
+A154618 total missing weak accepted 107 0 0 107
+B151956 total missing weak accepted 59 0 0 59
+B153956 total missing weak accepted 107 0 7 100
+primary counts 47 107 59 100
+  A152618 median deg m 1.443 26.89
+  A154618 median deg m 0.600 23.32
+  A height condition positive 924.06 2.152 154/154
+  B151956 median deg m 2.731 45.41
+  B153956 median deg m 1.913 49.07
+  B height condition positive 836.29 3.487 157/159
+  EN length bearing errD errC change 268.10 73.61 278.02 74.65 73.51 203.77 0.00 pass True
+train half 1 counts 23 54 30 47
+  A152618 median deg m 1.611 29.65
+  A154618 median deg m 0.476 15.63
+  A height condition positive 906.06 2.026 77/77
+  B151956 median deg m 6.856 104.55
+  B153956 median deg m 5.712 82.50
+  B height condition positive 695.37 4.559 75/77
+  EN length bearing errD errC change 241.08 43.47 244.97 79.78 89.39 177.25 40.47 pass False
+  held counts 24 53 29 53 medians deg 2.388 0.977 8.589 5.849
+train half 2 counts 24 53 29 53
+  A152618 median deg m 0.694 12.92
+  A154618 median deg m 0.731 38.73
+  A height condition positive 939.94 2.368 77/77
+  B151956 median deg m 0.908 15.82
+  B153956 median deg m 0.444 14.45
+  B height condition positive 926.07 3.107 82/82
+  EN length bearing errD errC change 279.10 94.31 294.60 71.33 67.85 216.94 23.44 pass True
+  held counts 23 54 30 47 medians deg 2.703 0.667 0.776 0.758
+stability True
+per block counts 47 107 59 100
+  A152618 median deg m 1.463 27.60
+  A154618 median deg m 0.769 29.76
+  A height condition positive 937.45 3.092 154/154
+  B151956 median deg m 3.280 55.63
+  B153956 median deg m 1.655 42.47
+  B height condition positive 836.58 3.639 157/159
+  EN length bearing errD errC change 276.37 65.41 284.01 76.68 85.10 211.70 11.64 pass False
+{'cutoff': None} counts 59 107 59 107
+  A152618 median deg m 2.228 40.16
+  A154618 median deg m 0.987 35.62
+  A height condition positive 889.21 2.123 166/166
+  B151956 median deg m 4.784 74.52
+  B153956 median deg m 3.269 84.62
+  B height condition positive 779.23 3.332 162/166
+  EN length bearing errD errC change 248.21 55.60 254.36 77.37 79.66 183.58 26.83 pass False
+{'b_clock': 0} counts 47 107 59 100
+  A152618 median deg m 1.443 26.89
+  A154618 median deg m 0.600 23.32
+  A height condition positive 924.06 2.152 154/154
+  B151956 median deg m 2.568 42.89
+  B153956 median deg m 2.047 58.25
+  B height condition positive 849.64 3.487 157/159
+  EN length bearing errD errC change 273.41 77.39 284.15 74.19 74.19 209.33 6.52 pass True
+{'b_clock': 17} counts 47 107 59 100
+  A152618 median deg m 1.443 26.89
+  A154618 median deg m 0.600 23.32
+  A height condition positive 924.06 2.152 154/154
+  B151956 median deg m 3.406 55.67
+  B153956 median deg m 2.270 48.44
+  B height condition positive 817.53 3.487 157/159
+  EN length bearing errD errC change 260.34 68.01 269.08 75.36 73.61 195.75 9.57 pass True
+{'a_clock': 2} counts 47 107 59 100
+  A152618 median deg m 2.861 58.79
+  A154618 median deg m 0.978 47.58
+  A height condition positive 1016.74 2.152 154/154
+  B151956 median deg m 2.731 45.41
+  B153956 median deg m 1.913 49.07
+  B height condition positive 836.29 3.487 157/159
+  EN length bearing errD errC change 315.73 146.20 347.94 65.15 95.10 265.03 86.83 pass False
+{'north': -131.927} counts 47 107 59 100
+  A152618 median deg m 2.023 37.93
+  A154618 median deg m 0.589 22.96
+  A height condition positive 926.00 2.152 154/154
+  B151956 median deg m 2.731 45.41
+  B153956 median deg m 1.913 49.07
+  B height condition positive 836.29 3.487 157/159
+  EN length bearing errD errC change 284.05 75.85 294.01 75.05 82.96 219.84 16.11 pass False
+{'a_el': -1} counts 47 107 59 100
+  A152618 median deg m 1.509 26.85
+  A154618 median deg m 0.583 20.95
+  A height condition positive 876.24 2.231 154/154
+  B151956 median deg m 2.731 45.41
+  B153956 median deg m 1.913 49.07
+  B height condition positive 836.29 3.487 157/159
+  EN length bearing errD errC change 266.85 67.93 275.36 75.72 77.27 202.26 5.81 pass False
+{'a_el': 1} counts 47 107 59 100
+  A152618 median deg m 1.460 28.34
+  A154618 median deg m 0.798 29.20
+  A height condition positive 972.95 2.080 154/154
+  B151956 median deg m 2.731 45.41
+  B153956 median deg m 1.913 49.07
+  B height condition positive 836.29 3.487 157/159
+  EN length bearing errD errC change 269.14 78.32 280.31 73.77 70.60 205.15 4.83 pass False
+{'b_el': -1} counts 47 107 59 100
+  A152618 median deg m 1.443 26.89
+  A154618 median deg m 0.600 23.32
+  A height condition positive 924.06 2.152 154/154
+  B151956 median deg m 2.718 43.17
+  B153956 median deg m 1.789 48.83
+  B height condition positive 804.75 3.347 157/159
+  EN length bearing errD errC change 268.68 73.65 278.59 74.67 73.84 204.35 0.58 pass True
+{'b_el': 1} counts 47 107 59 100
+  A152618 median deg m 1.443 26.89
+  A154618 median deg m 0.600 23.32
+  A height condition positive 924.06 2.152 154/154
+  B151956 median deg m 2.711 47.36
+  B153956 median deg m 1.993 51.10
+  B height condition positive 868.90 3.637 157/159
+  EN length bearing errD errC change 267.36 73.60 277.31 74.61 73.05 203.03 0.74 pass True
+trim counts 43 97 54 90
+  A152618 median deg m 1.401 26.31
+  A154618 median deg m 0.668 25.42
+  A height condition positive 932.65 2.163 140/140
+  B151956 median deg m 0.663 11.96
+  B153956 median deg m 0.588 13.74
+  B height condition positive 919.01 3.903 144/144
+  EN length bearing errD errC change 283.96 101.95 301.71 70.25 68.44 223.02 32.48 pass True
+reverse counts 47 107 59 100
+  A152618 median deg m 7.382 166.93
+  A154618 median deg m 17.987 719.16
+  A height condition positive 1051.40 2.152 154/154
+  B151956 median deg m 30.958 396.45
+  B153956 median deg m 38.961 512.75
+  B height condition positive 553.89 3.487 159/159
+  EN length bearing errD errC change 260.53 84.11 273.77 72.11 60.59 197.17 12.94 pass False

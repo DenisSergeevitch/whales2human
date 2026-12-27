@@ -1,0 +1,7 @@
+clicks every 1.4 s or slower: 42 of 8459 whales, 36 of them at Virginia canyons, 34 of these from 18 to 6 hours
+all, as published                              interval by day against evening -4% (-6% to -2%), log -0.043 (-0.066 to -0.019), 2632 whales by day, 2371 in the evening, 237 weeks
+without slow ones                              interval by day against evening -4% (-6% to -2%), log -0.041 (-0.062 to -0.019), 2628 whales by day, 2358 in the evening, 235 weeks
+  every day once                               interval by day against evening -1% (-4% to +2%), log -0.013 (-0.041 to +0.016), 2628 whales by day, 2358 in the evening, 235 weeks
+Virginia canyons, as published                 interval by day against evening +3% (-9% to +11%), log +0.025 (-0.093 to +0.104), 158 whales by day, 167 in the evening, 23 weeks
+Virginia canyons, without slow ones            interval by day against evening +5% (-1% to +11%), log +0.051 (-0.007 to +0.101), 155 whales by day, 156 in the evening, 21 weeks
+without Blake Escarpment and slow ones         interval by day against evening -1% (-4% to +3%), log -0.006 (-0.038 to +0.025), 648 whales by day, 806 in the evening, 153 weeks

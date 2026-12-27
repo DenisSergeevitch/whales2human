@@ -181,7 +181,9 @@ Both labels returned within eight seconds in 120 of 154 later windows. Their sta
 
 This cannot tell us whether a whale will answer. Compare the two clocks on fresh staggered openings with both animals localized, their earlier motion measured and continuous coverage of possible nonreturns.
 
-Which voice starts next? In [#2102](https://github.com/DenisSergeevitch/whales2human/pull/2102), @ERuban tested [the order of the first two gaps](../failed/next-gap-order.md) against the history of two recent alternatives. A match picked the next role 40/87 times versus 57/87 for recency. If both consecutive choices were unambiguous, the first was correct 22/22 times [by construction](../../experiments/who-next/README.md#the-selection-identity). Keep the last choices and verify all three sources independently.
+Which voice starts next? In [#2102](https://github.com/DenisSergeevitch/whales2human/pull/2102), @ERuban tested [the order of the first two gaps](../failed/next-gap-order.md) against the history of two recent alternatives. A match picked the next role 40/87 times versus 57/87 for recency. If both consecutive choices were unambiguous, the first was correct 22/22 times [by construction](../../experiments/who-next/README.md#the-selection-identity). Keep the last choices and verify all three sources independently. [Moving click two by up to 1 ms](../../experiments/trio-middle/README.md) could not beat history even with the answers known. Keep each mark consistent when it becomes a reference for the next choice.
+
+After a staggered start, do the voices close the gap? In [this follow-up](../failed/stagger.md) (@ERuban, [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430)) the next gap was narrower in 31 of 44 later pairs that both returned. The planned forecast, half the gap, still lost to an unchanged gap on the development and May dates. Other gaps from the same excerpt predicted almost as well as the real one, so the usual local spacing explains most of the gain. The narrowing is stronger than a shared pace alone would give, but it is not clearly stronger after the late start than before it. That fits voices that usually start close together, and does not show that anyone catches up.
 
 Do they return on the same type? In [a follow-up](https://github.com/DenisSergeevitch/whales2human/pull/1753) by @ERuban, the voices began on different types in 69 of 83 scored cases and met on the next type eight times. A recent opening like the other role’s current one flagged two meetings, gave 17 false alarms and missed six meetings. [Giving that cue extra weight](../failed/remembered-openings.md) hurt the forecast. After scoring, [re-pairing the recorded transitions](../../experiments/reunion/README.md#how-much-can-a-pairing-change-the-total) showed that keeping the excerpt, role order by opening speed and both initial types forces at least eight matches. This constrains the count, not which calls match. Seek new, localized pairs with several plausible destinations before testing the specific pairings.
 
@@ -311,6 +313,8 @@ A [test of four sensors](../failed/second-drive.md) flagged 14 of 40 sums made f
 [Sound or beat](off-beat-join.md) ([#1336](https://github.com/DenisSergeevitch/whales2human/pull/1336)) finds that starting together does not depend on whether
 the caller kept its own beat. This is about any close start, not the joint switch to a split five.
 
+When a caller starts off its earlier beat, does the next voice follow the old beat or [a restarted one](../failed/grid-or-reset.md)? On 134 later returns, neither beat that voice's own recent timing. The restart looked useful against a weaker rival, mostly where both beats nearly coincide. @ERuban · [#3432](https://github.com/DenisSergeevitch/whales2human/pull/3432).
+
 The [short lead test](close-lead.md) isolated only two close pairs with human species marks. Its January order reversal failed a waveform check.
 
 The [Bahamas echo check](bahamas-echo.md) found two late peaks that each fit two candidate tracks. No pair passed the assignment test.
@@ -368,6 +372,12 @@ Allow general clustering. After two starts 1–5 ticks apart, do the next two ro
 The [cross-voice tempo forecast and shape sensitivity](../failed/tempo-forecast.md#review-correction-cross-tag-focal-claims) ([PR #9](https://github.com/DenisSergeevitch/whales2human/pull/9)) also failed after excluding a disputed focal opportunity identified in review. On 54 opportunities from five development dates, the wearer’s last span beat both forecasts; shifted cues also beat actual ones. This does not test joint starts or movement. New independently assigned paired tags remain needed. This overlaps the [merged recipient-pace test (#6)](../failed/recipient-pace.md) on 31/54 cue/target pairs; neither is independent evidence. [Comparison](../failed/tempo-forecast.md#relation-to-the-merged-recipient-pace-test-6).
 
 @ignatnikitenko ([#491](https://github.com/DenisSergeevitch/whales2human/pull/491)) tested [waiting until a regular opening is impossible](../failed/regular-deadline.md). The 200 ms wait fails only if W03’s caller assignments and direct paths hold. The [voice check](https://github.com/DenisSergeevitch/whales2human/pull/77) leaves March 1917/1918 ambiguous and May A6/b6 unlocated in the audio. March 1784/1785, the only pair separated by voice, fits. Test shorter expectations against B’s own rhythm on new dates.
+
+At 1917/1918, [the tag depth](../../discoveries/paired-starts.md#could-surface-echoes-hide-the-first-gap) limits
+surface echoes to 17.18 ms under a flat surface model. Even reassigning
+every click requires a delay of at least 57 ms for B to start after
+receiving A’s second click. This assumes a first interval of at least
+200 ms at the recorder. Hearing an overdue beat remains a separate question.
 
 The [side-by-side test](side-by-side.md) followed up to 16 foraging whales at once by direction off Hawaii. Their search clicks show no clear response to each other. Others follow less than about 5% of a change of pace, and one click moves another's by less than about 4 ms, if every whale heard pushes at once and the sound takes almost no extra travel time ([correction](side-by-side.md#for-which-pushes-does-the-4-ms-limit-hold)). The question about codas remains open.
 

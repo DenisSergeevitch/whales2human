@@ -1,0 +1,3 @@
+2092_full minlen cells rows 2 29711 143465 M3 range 171 171
+2092_isolated minlen cells rows 3 27289 125667 M3 range 165 165
+2173_isolated minlen cells rows 3 84954 502017 M3 range 286 288

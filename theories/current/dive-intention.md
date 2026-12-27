@@ -42,6 +42,18 @@ with verified arrivals, compare both tempos at similar depths and
 stages of a dive. Check whether each training date can be left out
 without changing the forecast.
 
+[Earlier clock matches](../../experiments/stay-clock-support/) support
+the same second for nine of the twelve openings. Line 2061 has no
+earlier matches. The only remaining gain over B's descent, line 1532,
+relies on matches before a clock gap. Require independent alignment
+through the prediction time on new pairs.
+
+[Photographs of the two wearers](../../experiments/photo-clock-090/)
+recover the March 31 scores without matching clicks across tags.
+On a common camera clock sound and B's prior speed or depth both
+score 7/7, against 6/7 for speed alone. All seven fits depend on
+later dives. The camera used for each photograph is unknown.
+
 ## What the one-minute test added
 
 In the [one-minute forecast](one-minute-departure.md), six shallow windows ended in just two 30 m crossings on one date. The wearer had already tilted down before the first click in all six. The forecast missed its target. All six eligible openings on the later primary tags were slow, and the one fast opening on the alternate tags had no departure.

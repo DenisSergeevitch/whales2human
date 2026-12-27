@@ -1,0 +1,7 @@
+253 whales of AMAR384 from 28 October to 16 November 2019, 7 without a track that fits the table
+whales with any click matched 105, with more than half 34; AMAR705 was recording for more than half of the clicks of 129
+pairs of the test on these days: 166, both tracks found again 155
+  all: 155 pairs, AMAR705 recording for more than half of the clicks of both 56; both matched for more than half 3, on 3 days; both matched at all 56
+  under 2 km: 101 pairs, AMAR705 recording for more than half of the clicks of both 42; both matched for more than half 1, on 1 days; both matched at all 39
+  2 to 3 km: 26 pairs, AMAR705 recording for more than half of the clicks of both 6; both matched for more than half 2, on 2 days; both matched at all 12
+  over 3 km: 28 pairs, AMAR705 recording for more than half of the clicks of both 8; both matched for more than half 0, on 0 days; both matched at all 5

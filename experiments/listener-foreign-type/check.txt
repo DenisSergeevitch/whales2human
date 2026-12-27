@@ -1,0 +1,99 @@
+rows 3933 unparsed/missing dates: []
+rows with usable TsTo+Duration 3933
+RECs 233 RECs spanning >1 tag: 0
+
+=== STAGE COUNTS (primary) ===
+  wearer_codas                     1423
+  abstain_target_type_missing      0
+  abstain_no_earlier_coda          101
+  abstain_cue_focal_missing        0
+  abstain_cue_is_wearer            541
+  abstain_cue_overlaps_target      316
+  abstain_cue_gap_gt_10s           6
+  abstain_cue_type_missing         0
+  abstain_history_lt2              67
+  non_foreign_cue                  230
+  foreign_cue_scored               162
+  uninformative                    87
+  informative                      75
+
+=== PRIMARY ===
+[primary] N informative 75, dates 11, M 1, E 2.176, M-E -1.176, p(one-sided exact) 0.9429
+[primary] per date (date: M E N):
+   2014-04-16  M=0 E=0.000 N=10
+   2014-04-29  M=0 E=0.000 N=1
+   2015-03-02  M=0 E=1.533 N=39
+   2015-03-19  M=0 E=0.143 N=4
+   2015-03-26  M=0 E=0.000 N=1
+   2015-03-31  M=0 E=0.000 N=4
+   2015-04-01  M=0 E=0.000 N=1
+   2015-04-10  M=1 E=0.500 N=9
+   2016-04-12  M=0 E=0.000 N=1
+   2016-04-24  M=0 E=0.000 N=4
+   2016-05-13  M=0 E=0.000 N=1
+[primary] per connected group (members: M-E, M, E, N):
+   {sw061b}  M-E=-1.533 M=0 E=1.533 N=39
+   {sw078a,sw085a,sw090a,sw090b}  M-E=-0.143 M=0 E=0.143 N=9
+   {sw091b,sw119b}  M-E=0.000 M=0 E=0.000 N=2
+   {sw100b,sw134a}  M-E=0.500 M=1 E=0.500 N=10
+   {sw103a}  M-E=0.000 M=0 E=0.000 N=1
+   {sw106a,sw106b}  M-E=0.000 M=0 E=0.000 N=10
+   {sw115b}  M-E=0.000 M=0 E=0.000 N=4
+[primary] top group {sw100b,sw134a} M-E=0.500; M-E without it = -1.676
+echo screen (S1) dropped 0 of 162 scored targets
+[primary+echo] N informative 75, dates 11, M 1, E 2.176, M-E -1.176, p(one-sided exact) 0.9429
+[primary+echo] per date (date: M E N):
+   2014-04-16  M=0 E=0.000 N=10
+   2014-04-29  M=0 E=0.000 N=1
+   2015-03-02  M=0 E=1.533 N=39
+   2015-03-19  M=0 E=0.143 N=4
+   2015-03-26  M=0 E=0.000 N=1
+   2015-03-31  M=0 E=0.000 N=4
+   2015-04-01  M=0 E=0.000 N=1
+   2015-04-10  M=1 E=0.500 N=9
+   2016-04-12  M=0 E=0.000 N=1
+   2016-04-24  M=0 E=0.000 N=4
+   2016-05-13  M=0 E=0.000 N=1
+[primary+echo] per connected group (members: M-E, M, E, N):
+   {sw061b}  M-E=-1.533 M=0 E=1.533 N=39
+   {sw078a,sw085a,sw090a,sw090b}  M-E=-0.143 M=0 E=0.143 N=9
+   {sw091b,sw119b}  M-E=0.000 M=0 E=0.000 N=2
+   {sw100b,sw134a}  M-E=0.500 M=1 E=0.500 N=10
+   {sw103a}  M-E=0.000 M=0 E=0.000 N=1
+   {sw106a,sw106b}  M-E=0.000 M=0 E=0.000 N=10
+   {sw115b}  M-E=0.000 M=0 E=0.000 N=4
+[primary+echo] top group {sw100b,sw134a} M-E=0.500; M-E without it = -1.676
+
+=== P1 PLACEBO ===
+  targets entering P1 (primary scored foreign-cue): 162
+  no_response          52
+  response_found       110
+  uninformative        57
+[P1] N informative 53, dates 10, M 3, E 2.976, M-E 0.024, p(one-sided exact) 0.6323
+[P1] per date (date: M E N):
+   2014-04-16  M=2 E=1.250 N=9
+   2015-03-02  M=0 E=1.083 N=26
+   2015-03-19  M=0 E=0.000 N=2
+   2015-03-26  M=0 E=0.000 N=1
+   2015-03-31  M=1 E=0.500 N=2
+   2015-04-01  M=0 E=0.000 N=1
+   2015-04-10  M=0 E=0.143 N=5
+   2016-04-12  M=0 E=0.000 N=2
+   2016-04-24  M=0 E=0.000 N=2
+   2016-05-13  M=0 E=0.000 N=3
+[P1] per connected group (members: M-E, M, E, N):
+   {sw061b}  M-E=-1.083 M=0 E=1.083 N=26
+   {sw078a,sw085a,sw090a,sw090b}  M-E=0.500 M=1 E=0.500 N=5
+   {sw091b}  M-E=0.000 M=0 E=0.000 N=1
+   {sw100b,sw134a}  M-E=-0.143 M=0 E=0.143 N=8
+   {sw103a}  M-E=0.000 M=0 E=0.000 N=2
+   {sw106a,sw106b}  M-E=0.750 M=2 E=1.250 N=9
+   {sw115b}  M-E=0.000 M=0 E=0.000 N=2
+[P1] top group {sw106a,sw106b} M-E=0.750; M-E without it = -0.726
+
+=== VERDICT ===
+  cond1 (>=20 informative, >=3 dates): True
+  cond2 (M>E and p<0.05): False
+  cond3 (M-E>0 after dropping top group): False
+  cond4 (cond 2 after echo screen): False
+FOUND: NOT PASSED

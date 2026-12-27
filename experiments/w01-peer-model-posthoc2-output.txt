@@ -1,0 +1,53 @@
+POST HOC, after a second review. No frozen number or verdict changes.
+Exact intervals: all draws of whole years (Pacific) or dates (Dominica), models not refitted.
+
+1. Dominica peers: does the 56% depend on fitting in the Pacific?
+  codas left for training, by date held out: 2014-04-16 98 (5 forecasts), 2015-03-02 58 (36 forecasts), 2015-03-19 108 (1 forecasts), 2015-03-26 100 (4 forecasts), 2015-03-31 96 (8 forecasts)
+  fit on the Pacific (split D)                 R1 expects  +9.08 of +19.33, share 0.470; O - E +10.25 (+0.81 to +22.07); mean p 0.824 at forecasts, 0.656 at peers
+  fit on the other Dominica dates              R1 expects +16.43 of +19.33, share 0.850; O - E +2.90 (-2.33 to +10.38); mean p 0.816 at forecasts, 0.512 at peers
+  fit on the Pacific and the other dates       R1 expects +12.31 of +19.33, share 0.637; O - E +7.03 (+0.46 to +13.59); mean p 0.797 at forecasts, 0.569 at peers
+  fit on the Pacific (split D)                 R2 expects +10.84 of +19.33, share 0.561; O - E +8.49 (+0.09 to +18.64); mean p 0.831 at forecasts, 0.630 at peers
+  fit on the other Dominica dates              R2 expects +16.65 of +19.33, share 0.861; O - E +2.68 (-1.63 to +8.97); mean p 0.832 at forecasts, 0.523 at peers
+  fit on the Pacific and the other dates       R2 expects +14.13 of +19.33, share 0.731; O - E +5.21 (-0.40 to +10.82); mean p 0.811 at forecasts, 0.549 at peers
+  fit on the Pacific (split D)                 W  expects +16.42 of +19.33, share 0.849; O - E +2.92 (-1.53 to +7.36); mean p 0.901 at forecasts, 0.597 at peers
+  fit on the other Dominica dates              W  expects +24.49 of +19.33, share 1.266; O - E -5.15 (-12.99 to +1.00); mean p 0.918 at forecasts, 0.464 at peers
+  fit on the Pacific and the other dates       W  expects +19.30 of +19.33, share 0.998; O - E +0.03 (-2.97 to +3.51); mean p 0.873 at forecasts, 0.516 at peers
+  Pacific, gap written as a log ratio          R2 expects +14.35 of +19.33, share 0.742; O - E +4.98 (-0.54 to +10.67); mean p 0.870 at forecasts, 0.604 at peers
+  other Dominica dates, log ratio              R2 expects +26.17 of +19.33, share 1.353; O - E -6.83 (-22.63 to +3.51); mean p 0.948 at forecasts, 0.463 at peers
+  other Dominica dates, ridge 0.1              R2 expects +18.31 of +19.33, share 0.947; O - E +1.03 (-3.23 to +5.75); mean p 0.856 at forecasts, 0.517 at peers
+  other Dominica dates, ridge 10               R2 expects +14.21 of +19.33, share 0.735; O - E +5.13 (+0.17 to +11.49); mean p 0.783 at forecasts, 0.520 at peers
+
+2. Pacific split B: seed, ridge and form (R2)
+  frozen setting, ridge 1                      R2 expects +27.50 of +17.83, share 1.542; O - E -9.66 (-23.99 to -0.07); mean p 0.873 at forecasts, 0.660 at peers
+  exact chance that a draw of nine years gives O - E(R2) >= 0: 0.0235; frozen rule: partial, undecided
+  9999 draws with seeds 0 to 999 in place of 20261226: upper end -0.32 to +0.21; 133 of 1000 seeds turn the frozen rule's answer into 'accounts for'
+  ridge 0.1                                    R2 expects +37.57 of +17.83, share 2.106; O - E -19.73 (-38.54 to -6.28); mean p 0.916 at forecasts, 0.625 at peers
+    frozen rule would say: partial, undecided
+  ridge 3                                      R2 expects +20.55 of +17.83, share 1.152; O - E -2.72 (-16.20 to +8.26); mean p 0.848 at forecasts, 0.689 at peers
+    frozen rule would say: accounts for
+  ridge 10                                     R2 expects +15.05 of +17.83, share 0.844; O - E +2.79 (-10.91 to +15.98); mean p 0.823 at forecasts, 0.706 at peers
+    frozen rule would say: accounts for
+  ridge 100                                    R2 expects  +8.67 of +17.83, share 0.486; O - E +9.16 (-5.35 to +25.23); mean p 0.751 at forecasts, 0.684 at peers
+    frozen rule would say: partial, undecided
+  gap written as a log ratio, ridge 1          R2 expects +38.22 of +17.83, share 2.143; O - E -20.39 (-39.80 to -6.36); mean p 0.923 at forecasts, 0.627 at peers
+    frozen rule would say: partial, undecided
+  split A, fit on Dominica                     R2 expects +26.07 of +17.83, share 1.462; O - E -8.23 (-26.52 to +4.81); mean p 0.888 at forecasts, 0.686 at peers
+    frozen rule would say (split A does not decide): accounts for
+  Ogasawara 2007 and 2008 as one group         R2 expects +27.50 of +17.83, share 1.542; O - E -9.66 (-23.54 to -0.66); mean p 0.873 at forecasts, 0.660 at peers
+  rows 19537 and 19539 differ by at most 0.029 ms at any gap
+  without row 19539 (128 forecasts)            R2 expects +27.41 of +17.83, share 1.537; O - E -9.58 (-23.72 to -0.08); mean p 0.872 at forecasts, 0.658 at peers
+  forecasts whose call and peers all have at most 11 clicks: 74, O +0.00 by arithmetic, R2 expects +13.59; the other 55: O +17.83, R2 expects +13.91 (split by the outcome, descriptive)
+
+3. What already differs before the trigger gap (forecast against the mean of its peers)
+  Pacific  elapsed time to the click before    440.7 ms against  442.1 ms; larger in 72 of 129
+  Pacific  last gap before the trigger gap      87.4 ms against   73.5 ms; larger in 114 of 129
+  Pacific  mean of the three gaps before it     72.2 ms against   67.8 ms; larger in 88 of 129
+  Dominica elapsed time to the click before    733.4 ms against  753.3 ms; larger in 15 of 54
+  Dominica last gap before the trigger gap      81.6 ms against   63.3 ms; larger in 51 of 54
+  Dominica mean of the three gaps before it     65.9 ms against   55.8 ms; larger in 48 of 54
+
+4. Counts for planning the next test (no outcome is used in the first two lines)
+  Pacific  354 eligible codas, 129 matched forecasts; 64 keep a peer whose last gap before the trigger is within 10 ms, 4 of them with the trigger at click 12 or later
+  Dominica 115 eligible codas, 54 matched forecasts; 30 keep a peer whose last gap before the trigger is within 10 ms, 27 of them with the trigger at click 12 or later
+  gain of W over R2 in T-1177 split B: +0.026 bits per coda, standard deviation between 56 dates 0.290
+  dates needed for 80% power (normal approximation, dates independent, two-sided 5%): 980 for a gain of 0.026, 265 for a gain of 0.050, 67 for a gain of 0.100, 17 for a gain of 0.200

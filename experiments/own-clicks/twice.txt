@@ -1,0 +1,6 @@
+Gulf of Mexico: 6 pairs that may be one call twice, delays in ms 5.1 7.4 8.9 9.4 11.7 14.8
+   every sure forecast        795 of 846 right, 94.0 of 100
+   without the fainter call   789 of 840 right, 93.9 of 100
+Pacific Islands: 10 pairs that may be one call twice, delays in ms 0.3 4.6 5.4 5.6 6.0 6.3 9.0 10.8 14.6 23.6
+   every sure forecast        754 of 930 right, 81.1 of 100
+   without the fainter call   748 of 921 right, 81.2 of 100

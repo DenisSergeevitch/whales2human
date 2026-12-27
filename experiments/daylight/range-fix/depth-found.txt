@@ -1,0 +1,11 @@
+DEPTH, m: by day less evening +106 (+62 to +148), 460 whales by day, 414 in the evening, 50 weeks
+  -> deeper by day
+  every day once: by day less evening +94 (+27 to +159), 460 whales by day, 414 in the evening, 50 weeks
+  by solar hour, m: 0-3h +13 3-6h -34 6-9h +14 9-12h +55 12-15h +95 15-18h +10 18-21h -61 21-24h -26
+  bleAMAR384: by day less evening +157 (+106 to +217), 129 whales by day, 152 in the evening, 18 weeks
+  bleAMAR501: by day less evening +65 (-143 to +265), 47 whales by day, 30 in the evening, 9 weeks
+  bleAMAR508: by day less evening +96 (-32 to +124), 130 whales by day, 120 in the evening, 7 weeks
+  bleAMAR705: by day less evening +76 (-21 to +173), 154 whales by day, 112 in the evening, 16 weeks
+PACE of whales with a depth, log: by day less evening -0.067 (-0.110 to -0.027), 439 whales by day, 398 in the evening, 47 weeks
+  the same, depth and range taken out: by day less evening -0.040 (-0.087 to +0.003), 439 whales by day, 398 in the evening, 47 weeks
+  100 m deeper: interval -2.5%

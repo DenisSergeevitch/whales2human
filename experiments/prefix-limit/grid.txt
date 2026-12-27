@@ -1,0 +1,39 @@
+248 synthetic sweeps agree with counting every phase
+R TsTo intervals 7637
+all rows 3109 constant 530 zero 38 min 24 at_us 1357 max 41 at_us 3469.3 mean 1633927/50000 phase_fraction_passing 0
+omit 2014-04-16 rows 2990 constant 477 zero 34 min 21 at_us 1357 max 35 at_us 9786.9 mean 2782033/100000 phase_fraction_passing 0
+omit 2014-04-24 rows 3059 constant 528 zero 38 min 24 at_us 1357 max 41 at_us 3469.3 mean 202471/6250 phase_fraction_passing 0
+omit 2014-04-29 rows 3016 constant 526 zero 35 min 22 at_us 1033.3 max 39 at_us 3500 mean 3049197/100000 phase_fraction_passing 0
+omit 2015-03-02 rows 2083 constant 338 zero 22 min 13 at_us 1033.3 max 22 at_us 0 mean 880651/50000 phase_fraction_passing 0
+omit 2015-03-19 rows 2888 constant 485 zero 30 min 22 at_us 1300 max 37 at_us 3469.3 mean 2914879/100000 phase_fraction_passing 0
+omit 2015-03-26 rows 2687 constant 481 zero 34 min 23 at_us 1357 max 39 at_us 3469.3 mean 3083101/100000 phase_fraction_passing 0
+omit 2015-03-31 rows 2561 constant 450 zero 34 min 22 at_us 1357 max 37 at_us 3452.1 mean 286737/10000 phase_fraction_passing 0
+omit 2015-04-07 rows 3066 constant 522 zero 37 min 24 at_us 1357 max 40 at_us 3469.3 mean 794227/25000 phase_fraction_passing 0
+omit 2015-04-10 rows 2890 constant 495 zero 35 min 21 at_us 1033.3 max 36 at_us 3469.3 mean 708307/25000 phase_fraction_passing 0
+omit 2016-04-12 rows 3018 constant 517 zero 38 min 24 at_us 1357 max 41 at_us 3469.3 mean 408013/12500 phase_fraction_passing 0
+omit 2016-04-24 rows 3072 constant 521 zero 36 min 21 at_us 1357 max 39 at_us 3500 mean 762419/25000 phase_fraction_passing 0
+omit 2016-05-12 rows 2910 constant 500 zero 35 min 22 at_us 1357 max 36 at_us 3469.3 mean 2968391/100000 phase_fraction_passing 0
+omit 2016-05-13 rows 3068 constant 520 zero 38 min 24 at_us 1357 max 41 at_us 3469.3 mean 1633927/50000 phase_fraction_passing 0
+every phase meets criterion False
+R onset intervals 7614
+all rows 3109 constant 530 zero 40 min 27 at_us 6984.9 max 40 at_us 0 mean 671139/20000 phase_fraction_passing 0
+omit 2014-04-16 rows 2990 constant 477 zero 34 min 24 at_us 4362.5 max 34 at_us 0 mean 1428111/50000 phase_fraction_passing 0
+omit 2014-04-24 rows 3059 constant 528 zero 40 min 26 at_us 6984.9 max 40 at_us 0 mean 3318779/100000 phase_fraction_passing 0
+omit 2014-04-29 rows 3016 constant 526 zero 37 min 25 at_us 6984.9 max 37 at_us 0 mean 3114567/100000 phase_fraction_passing 0
+omit 2015-03-02 rows 2083 constant 338 zero 19 min 14 at_us 8491.7 max 20 at_us 2266.7 mean 436793/25000 phase_fraction_passing 0
+omit 2015-03-19 rows 2888 constant 485 zero 35 min 25 at_us 8325 max 36 at_us 100 mean 1530729/50000 phase_fraction_passing 0
+omit 2015-03-26 rows 2687 constant 481 zero 39 min 25 at_us 6984.9 max 39 at_us 0 mean 3183289/100000 phase_fraction_passing 0
+omit 2015-03-31 rows 2561 constant 450 zero 38 min 25 at_us 4476.8 max 38 at_us 0 mean 379319/12500 phase_fraction_passing 0
+omit 2015-04-07 rows 3066 constant 522 zero 38 min 25 at_us 8491.7 max 38 at_us 0 mean 40487/1250 phase_fraction_passing 0
+omit 2015-04-10 rows 2890 constant 495 zero 34 min 23 at_us 8491.7 max 35 at_us 563.5 mean 2955187/100000 phase_fraction_passing 0
+omit 2016-04-12 rows 3018 constant 517 zero 40 min 27 at_us 6984.9 max 40 at_us 0 mean 671139/20000 phase_fraction_passing 0
+omit 2016-04-24 rows 3072 constant 521 zero 38 min 25 at_us 6984.9 max 38 at_us 0 mean 1576207/50000 phase_fraction_passing 0
+omit 2016-05-12 rows 2910 constant 500 zero 36 min 24 at_us 6984.9 max 37 at_us 27.1 mean 300887/10000 phase_fraction_passing 0
+omit 2016-05-13 rows 3068 constant 520 zero 40 min 27 at_us 6950.5 max 40 at_us 0 mean 1673067/50000 phase_fraction_passing 0
+every phase meets criterion False
+D TsTo intervals 7542
+all rows 3042 constant 491 zero 36 min 24 at_us 1300 max 40 at_us 6881.6 mean 3233981/100000 phase_fraction_passing 0
+every phase meets criterion False
+D onset intervals 7489
+all rows 3042 constant 491 zero 41 min 28 at_us 3916.7 max 41 at_us 0 mean 3340119/100000 phase_fraction_passing 0
+every phase meets criterion False

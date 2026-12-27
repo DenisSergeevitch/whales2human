@@ -1,0 +1,27 @@
+register views distinct-labels dates 76 31 17 {'development': 7, 'spent': 10}
+S19A shift, matching tags, matching dates 0 23 14 of 23 14
+S19A shift, matching tags, matching dates 365 0 0 of 23 14
+Norway overlapping tags, groups, date ceiling 8 4 9
+BLE rows distinct-pair-starts pairs dates 570 570 190 15
+A files, B files, A self-join hits 190 190 570
+reservation manifest rows files dates 802 335 133
+UTC day rows file date +/-1 day
+2019-10-28 30 9 30 30
+2019-10-29 63 6 63 63
+2019-10-30 57 9 57 57
+2019-10-31 54 6 54 54
+2019-11-01 42 6 42 42
+2019-11-02 114 33 114 114
+2019-11-03 9 6 9 9
+2019-11-04 57 6 57 57
+2019-11-05 57 12 57 57
+2019-11-06 39 3 39 39
+2019-11-08 3 0 3 3
+2019-11-09 3 3 3 3
+2019-11-10 18 0 0 18
+2019-11-11 15 0 0 0
+2019-11-12 9 0 0 0
+shift 0 rows all/file/date/buffer 570 99 528 546
+shift 0 pairs file/date/buffer 33 176 182
+shift 365 rows all/file/date/buffer 570 0 6 63
+shift 365 pairs file/date/buffer 0 2 21

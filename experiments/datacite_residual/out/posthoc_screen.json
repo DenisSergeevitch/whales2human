@@ -1,0 +1,63 @@
+{
+ "label": "post hoc, after the second review",
+ "residual": 513,
+ "screened_by_hand": {
+  "records": 37,
+  "by_subject": {
+   "toothed whale": 6,
+   "other animal": 10,
+   "other topic": 21
+  },
+  "records_failing": {
+   "U1": 2,
+   "U2": 31,
+   "U3": 31,
+   "U5": 35,
+   "U6": 29
+  },
+  "with_no_failed_criterion": 0
+ },
+ "not_screened": {
+  "records": 476,
+  "dropped_by_keyword_filter": 402,
+  "candidates_without_strict_term": 74,
+  "dropped_by_missing_terms": {
+   "no SOUND, no TWO": 110,
+   "no SOUND": 80,
+   "no SOUND, no MOVE": 65,
+   "no TWO": 58,
+   "no MOVE": 30,
+   "no SOUND, no TWO, no MOVE": 29,
+   "no TWO, no MOVE": 26,
+   "title excluded only": 4
+  },
+  "dropped_lacking_SOUND": 284,
+  "dropped_lacking_TWO": 223,
+  "dropped_lacking_MOVE": 150,
+  "dropped_with_excluded_title": 11
+ },
+ "titles_naming_cetacean_or_dtag": {
+  "enumeration": 269,
+  "residual": {
+   "records": 153,
+   "distinct_titles": 113
+  },
+  "screened": {
+   "records": 4,
+   "distinct_titles": 4
+  },
+  "not_screened": {
+   "records": 149,
+   "distinct_titles": 109
+  },
+  "not_screened_and_dropped_by_filter": {
+   "records": 125,
+   "distinct_titles": 93
+  }
+ },
+ "residual_distinct_titles": 316,
+ "second_animal_wording_in_unscreened": {
+  "records": 12,
+  "distinct_titles": 9
+ }
+}

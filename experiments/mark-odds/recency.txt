@@ -1,0 +1,12 @@
+one_pass W intervals at most one second 0
+joined scored n last_W last_C age_rule_diff last_rule_diff
+1 1 249 0 249 0 0
+1 0 8 0 8 0 0
+0 1 518 518 0 0 0
+0 0 32 32 0 0 0
+T1806 W intervals at most one second 0
+joined scored n last_W last_C age_rule_diff last_rule_diff
+1 1 262 0 262 0 0
+1 0 8 0 8 0 0
+0 1 544 544 0 0 0
+0 0 32 32 0 0 0

@@ -1,0 +1,12 @@
+fit backwards, centres 148: +32.0, exact p 0.1026
+fit 221 pairs, usable 206: 61.9% against 39.3%, fair 213: +41.9, exact p 0.0004
+fit disjoint 101 pairs, usable 90: 65.0% against 42.5%, fair 98: +47.1, exact p 0.0028
+later backwards, centres 25: +43.8, exact p 0.2153
+later 44 pairs, usable 38: 78.0% against 36.9%, fair 44: +59.5, exact p 0.0003
+later disjoint 30 pairs, usable 25: 79.8% against 36.9%, fair 30: +61.3, exact p 0.0020
+retag backwards, centres 25: +43.8, exact p 0.2153
+retag 44 pairs, usable 38: 78.0% against 37.6%, fair 44: +59.5, exact p 0.0003
+retag disjoint 30 pairs, usable 25: 79.8% against 37.8%, fair 30: +61.3, exact p 0.0020
+extra backwards, centres 3: +66.7, exact p 0.5000
+extra 5 pairs, usable 5: 80.0% against 55.3%, fair 4: +50.0, exact p 0.3125
+extra disjoint 3 pairs, usable 3: 100.0% against 52.2%, fair 2: +100.0, exact p 0.2500

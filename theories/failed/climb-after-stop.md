@@ -1,10 +1,12 @@
 # T-2988 · A hunting sperm whale does not climb when a neighbour's depth track ends
 
-**A strong and prompt following is excluded.** In the two minutes after the depth track of a neighbour ended, a hunting whale climbed **+3.5 m (−1.0 to +7.3)** more than in other minutes of the same recording. If one listener in four had started for the surface, the figure would be 18 m. Stops dealt at random inside the recordings give as much in 18 of 100 deals.
+**A strong and prompt following is excluded among whales with measured follow-up depth.** In the two minutes after the depth track of a neighbour ended, a hunting whale climbed **+3.5 m (−1.0 to +7.3)** more than in other minutes of the same recording. Adding 72 m of climb in a random quarter of measured A cases would add about 18 m per such case on average. Each case is one listener at one minute. Stops dealt at random inside the recordings give as much in 18 of 100 deals.
 
 **It says little about a small effect, and nothing about whales that left in silence.** A stop here is the end of a depth track, mostly a broken track and not a silence. A listener counts only if it still has a depth two minutes later, and 30% of listeners have none after a stop, against 21% otherwise. The lead that a whale ends its hunt sooner once its companion stops ([T-1229](../current/companion-stop.md)) implies an effect of a few cases in a hundred and is not touched.
 
 @apodgaiko with Claude Code (Claude Fable 5.2) · 2026-12-25 · [#2988](https://github.com/DenisSergeevitch/whales2human/pull/2988) · [Plan](../../experiments/climb-after-stop/plan.md), committed with the program and a blind design run in [`0bdf06fb0`](https://github.com/apodgaiko/whales2human/commit/0bdf06fb0e8fa8c85a4bd5245b9465be2f1341eb) before the score · Planned test on recordings that were all scored before for other questions
+
+**Coverage audit, 2026-12-26.** The [missing-depth audit](../../experiments/climb-after-stop/followup.md) ([#3309](https://github.com/DenisSergeevitch/whales2human/pull/3309)) reproduced the estimate. In a hypothetical completion that adds 72 m above a constant-speed projection for each of 98 missing focal depths after a level or rising neighbour's track ends, the full-roster estimate is +19.4 m (7.69 to 26.79). The measured-track limit does not resolve how those whales moved.
 
 ## The idea
 
@@ -35,7 +37,7 @@ A **case** is a listener with a depth in minutes `s−2`, `s−1` and `s+1`, wit
 **Verdict by the frozen rule: REFUTED.** The yes fails on three of its six conditions (interval, decoys, deals). The upper end, 7.3 m, is below 18 m.
 
 The decoys are a weak control here: a decoy set holds 69 cue cases on average against 223 real ones, and the decoy coefficients spread with sd 5.39 m (mean −0.34, from −14.63 to +12.95). The deals keep all 223 and spread with sd 3.58 m (mean +0.14, from −11.05 to +10.99).
-Taking that spread in place of the interval, the upper end is 3.50 + 1.96 × 3.58 = 10.5 m, still below 18. In shares of listeners on a full ascent (72 m in the last of the two minutes): at most about one in ten by the interval, one in seven by the deals.
+Taking that spread in place of the interval, the upper end is 3.50 + 1.96 × 3.58 = 10.5 m, still below 18. Expressed as shares of measured A cases with an added 72 m climb in the last of the two minutes: at most about one in ten by the interval, one in seven by the deals.
 
 ## What the small plus is
 
@@ -66,8 +68,8 @@ Other readings without a vote, as planned:
 
 ## What the test could see
 
-Checked before the score with stops dealt at random inside recordings and climbs of 72 m planted on a share of them ([design.txt](../../experiments/climb-after-stop/design.txt)). The whole frozen rule on 20 such worlds each: nothing planted gave REFUTED 20 times; one listener in four gave CONFIRMED 18 times and INCONCLUSIVE twice.
-One in eight would have been called by the interval in 64 of 100 trials only. One in four with half of the climbers lost gave +10.6 m on average. So the test decides on a strong following and on nothing weaker.
+Checked before the score with stops dealt at random inside recordings and climbs of 72 m planted on a share of them ([design.txt](../../experiments/climb-after-stop/design.txt)). The whole frozen rule on 20 such worlds each: nothing planted gave REFUTED 20 times; planting climbs in one measured A case in four gave CONFIRMED 18 times and INCONCLUSIVE twice.
+Planting climbs in one A case in eight cleared the interval in 64 of 100 trials. Planting climbs in one A case in four with half of the planted climbs lost gave +10.6 m on average. So the test decides on a strong following and on nothing weaker.
 
 ## What it cannot say
 

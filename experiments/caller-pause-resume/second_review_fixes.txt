@@ -1,0 +1,58 @@
+POST HOC after the second review. Counts and rounded summaries only; per-coda rows are withheld (S429C terms).
+
+1. The clock of sw15_091a
+   091a minus 091b: 2000.20 s by 64 shared codas. Shared click runs: 587 clicks at 2011.47 s, 5 at the offset of the codas
+   After the skip, depth listed with a click against S06: 0.20 m at the same second, 7.39 m at 11.23 s earlier.
+   The listed depths were read at the unshifted second (T-429, T-1623), so this agreement cannot test the clock.
+   Largest change of S06 depth within 1 s below 20 m: 7.0 m, at second 6432; next largest 2.2 m
+
+2. The planned score with sw15_091a on the sensor clock: depth and codas as recorded, 11.23 s off its later clicks
+   as planned (score.txt): development rows 2368, after an own coda 73, restarts 0; slope -2.1678
+     later rows 1574, pause episodes 121; after an own coda 47 on 4 dates, restarts 4, none 43; other times 153 of 1527
+     G -5.3065 (95% -15.0765 to +1.5281), rotation p 0.8382, sw15_091 +0.2944, sw15_100 +0.3200, sw16_103 -5.5808, sw16_133 -0.3718, sw16_134 +0.0317
+     gate FAILED -> inconclusive
+   corrected clock: development rows 2368, after an own coda 73, restarts 0; slope -2.1678
+     later rows 1578, pause episodes 120; after an own coda 47 on 4 dates, restarts 4, none 43; other times 154 of 1531
+     G -5.3365 (95% -15.0407 to +1.4210), rotation p 0.8412, sw15_091 +0.2644, sw15_100 +0.3200, sw16_103 -5.5808, sw16_133 -0.3718, sw16_134 +0.0317
+     gate FAILED -> inconclusive
+     with a 60 s horizon: slope -0.0069, G +0.0012
+
+3. Where the wearer's own codas lie in the dive (corrected clock, all tags with depth)
+   Own codas at 100 m or deeper: 410. Before the first regular click of the dive 251, between two of its regular clicks 19, after the last 109, no dive start or no click 31
+   The 19 between clicks form 4 bouts on 4 tags (own codas less than 60 s apart): sw14_106a, sw14_106b, sw15_090a, sw16_103a
+   All of them within 200 s of leaving 10 m, at most 150 regular clicks earlier in the dive and more than 3000 later, sinking 19 of 19, none deeper than 36% of the dive's greatest depth
+   After a pause of 10 s or more: 8 codas, 2 bouts (sw14_106b, sw16_103a)
+   Between two clicks and with at least 200 regular clicks earlier in the dive: 0
+   Codas behind the forecast times (10 to 600 s after the last regular click): development 76, rising 71, back at 10 m before any click 71; later 40, rising 37, back at 10 m before any click 37
+   Codas that meet the proposed next rule (at least 200 regular clicks earlier in the dive, one in the last 120 s, not rising): 0
+   Own codas at 10 m or deeper: 965. Before the first regular click of the dive 409, between two of its regular clicks 19, after the last 153, no dive start or no click 384
+
+4. Own codas (Focal = 1) credited to two tags, clocks from shared codas (T-429 CLOCK, click counts equal, within 1 s)
+   score.py used TagOnTime + TsTo within 5 s instead
+   sw14_119a 39 (on forecast times 0), sw14_119b 39 (on forecast times 0); TagOnTime is 0.2 s off this clock, planned matches on this pair 85
+   sw15_078a 0 (on forecast times 0), sw15_078b 0 (on forecast times 0); TagOnTime is 3658.8 s off this clock, planned matches on this pair 0
+   sw15_078a 0 (on forecast times 0), sw15_078c 0 (on forecast times 0); TagOnTime is 3599.2 s off this clock, planned matches on this pair 0
+   sw15_078b 0 (on forecast times 0), sw15_078c 0 (on forecast times 0); TagOnTime is 59.6 s off this clock, planned matches on this pair 0
+   sw15_090a 12 (on forecast times 0), sw15_090b 12 (on forecast times 0); TagOnTime is 3599.7 s off this clock, planned matches on this pair 20
+   sw15_091a 26 (on forecast times 0), sw15_091b 26 (on forecast times 0); TagOnTime is 9.8 s off this clock, planned matches on this pair 54
+   together 154
+
+5. Clicks listed on two tags of one day (T-429 shared() and EXACT clocks): is a restart credited to the wearer in doubt?
+   sw14_119a: 519 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw14_119b: 519 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw15_061b: 537 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw15_078a: 40 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw15_078b: 11 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw15_078c: 82 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw15_090a: 493 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 12, either one after an own coda 0
+   sw15_090b: 493 clicks listed twice; forecast rows with such a click in the next 30 s 0, as the last click before the pause 0, either one after an own coda 0
+   sw15_091a: 602 clicks listed twice; forecast rows with such a click in the next 30 s 1, as the last click before the pause 1, either one after an own coda 0
+   sw15_091b: 602 clicks listed twice; forecast rows with such a click in the next 30 s 3, as the last click before the pause 3, either one after an own coda 0
+   Without those rows: development 2356, later 1574, later rows after an own coda 47, restarts 4, G -5.2943
+
+6. Short gaps, and what the rows after an own coda can tell (corrected clock)
+   Gaps of 0.25 s or less (buzz clicks) make at most 0.17% of the listed gaps on any of the 22 tags
+   development: restarts at other times 308, of them after a gap under 30 s 228; rows after an own coda 73, at a pause of 120 s or more 66
+     other times with such a pause and a climb faster than 1 m/s: 1098 rows, 0 restarts
+   later: restarts at other times 154, of them after a gap under 30 s 120; rows after an own coda 47, at a pause of 120 s or more 40
+     other times with such a pause and a climb faster than 1 m/s: 823 rows, 0 restarts

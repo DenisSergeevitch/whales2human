@@ -1,0 +1,9 @@
+# POST HOC (after result.txt was committed); does not change the plan verdict
+S0 reproduction of the headline: held-out gain +0.00110 over 42 dives (252 events)
+S1 richer rival (+vz10, vz60, vz180, zsd60, dpitch): held-out gain +0.00075
+S3 lagged placebo, pace in (t-90, t-60]: held-out gain +0.00006
+S3b lagged placebo with richer rival: held-out gain +0.00005
+S2 ascent at 0.7 x max depth, horizon 60 s: held-out gain +0.00167 (richer rival +0.00120) over 42 dives, 252 events
+S2 ascent at 0.9 x max depth, horizon 60 s: held-out gain +0.00029 (richer rival +0.00016) over 42 dives, 252 events
+S2 ascent at 0.8 x max depth, horizon 120 s: held-out gain +0.00125 (richer rival +0.00086) over 42 dives, 504 events
+S4 within-dive rotation null (200 rotations, seed 1): observed +0.00110; null median -0.00001, 95th percentile +0.00054; share of null >= observed 0.0050

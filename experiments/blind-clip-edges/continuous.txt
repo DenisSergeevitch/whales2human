@@ -1,0 +1,8 @@
+60000 Hz energy / slope peaks 44 225
+gap 0.15 groups 3 26 both edges matched at 0/+50/-50 ms 0 0 0
+gap 0.25 groups 4 14 both edges matched at 0/+50/-50 ms 0 0 0
+gap 0.4 groups 7 12 both edges matched at 0/+50/-50 ms 0 0 0
+96000 Hz energy / slope peaks 90 294
+gap 0.15 groups 10 25 both edges matched at 0/+50/-50 ms 1 0 0
+gap 0.25 groups 14 12 both edges matched at 0/+50/-50 ms 0 0 0
+gap 0.4 groups 11 4 both edges matched at 0/+50/-50 ms 0 0 0

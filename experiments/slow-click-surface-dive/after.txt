@@ -1,0 +1,66 @@
+1. Same-day tags 199a, 199b, 199c: placed slow clicks (UTC) of one tag within 10 s of a placed slow click of another
+  sw05_199a (19) vs sw05_199b (14): 0
+  sw05_199a (19) vs sw05_199c (45): 0
+  sw05_199b (14) vs sw05_199c (45): 0
+
+2. Each case: whale, surfacing, minutes since surfacing, minutes of the dive before, minutes left seen, expected
+  sw05_196a 0 0 28 9 13.5
+  sw05_196a 1 0 32 9 13.8
+  sw05_196a 2 0 29 10 13.5
+  sw05_196a 3 0 24 14 14.2
+  sw05_196a 8 0 30 10 13.8
+  sw05_196a 9 0 25 11 13.6
+  sw05_196a 11 0 34 12 13.8
+  sw05_196a 12 0 31 20 13.4
+  sw05_196a 14 0 22 12 15.1
+  sw05_196a 15 0 30 9 13.8
+  sw05_196a 16 0 34 9 13.9
+  sw05_196a 17 0 32 7 13.9
+  sw05_196a 18 0 29 7 13.6
+  sw05_196a 19 0 26 8 13.6
+  sw05_196a 20 0 20 7 18.6
+  sw05_196a 21 0 33 11 13.8
+  sw05_196a 22 0 36 7 14.3
+  sw05_196a 23 0 35 11 14.1
+  sw05_196a 24 0 38 10 14.3
+  sw05_196a 25 0 32 10 13.8
+  sw05_196a 26 0 36 7 14.3
+  sw05_196a 27 0 27 9 13.5
+  sw05_196a 28 0 37 11 14.1
+  sw05_199a 10 0 29 8 7.9
+  sw05_199a 16 0 27 7 8.2
+  sw05_199a 19 0 20 6 8.6
+  sw05_199a 23 0 45 8 7.2
+  sw05_199a 25 0 39 6 7.5
+  sw05_199b 3 0 25 7 21.3
+  sw05_199b 6 0 27 7 21.3
+  sw05_199b 7 0 24 11 20.7
+  sw05_199b 8 0 26 105 7.3
+  sw05_199b 10 0 14 5 6.0
+  sw10_147a 0 0 32 11 11.2
+  sw10_147a 1 0 29 6 12.1
+  sw10_147a 3 0 29 11 11.8
+  sw10_147a 4 0 31 12 11.1
+  sw10_147a 5 0 30 10 11.2
+  sw10_147a 6 0 24 11 11.9
+  sw10_147a 7 0 32 13 11.0
+  sw10_147a 12 0 25 9 12.2
+  sw10_147a 20 0 24 13 11.8
+  sw10_147a 21 0 26 13 12.0
+  sw10_149a 1 0 31 8 8.1
+  sw10_149a 9 0 28 8 7.7
+  sw10_149a 23 0 23 8 7.6
+
+3. Share of cases with fewer minutes left than expected, by whale
+  sw05_196a: 22 of 23 sooner, 1 later
+  sw05_199a: 3 of 5 sooner, 2 later
+  sw05_199b: 4 of 5 sooner, 1 later
+  sw10_147a: 6 of 10 sooner, 4 later
+  sw10_149a: 1 of 3 sooner, 2 later
+
+4. Post hoc scores (chosen after seeing item 2), same rotation as the rule, 200,000 draws, seed 1
+                                                    cases whales    seen  expected   chance    whales   signs
+each case +1 sooner / -1 later (score = sooner minus later)   46      5      20      46.0   0.0142    4 to 1  0.1250
+ln minutes left (score in ln units)                    46      5     104     106.4   0.0999    3 to 2  0.5625
+
+5. Marked surface minutes that are the first minute of their surfacing: 46 of 51

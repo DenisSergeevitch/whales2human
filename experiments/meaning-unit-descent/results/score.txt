@@ -1,0 +1,85 @@
+S19A dswp-2014-2016-retagged-maor-2025.csv: sha256 matches experiments/inputs.sha256
+S06 files: all used files match experiments/inputs.sha256
+wearer calls (Focal 1.0) 1423; kept below 10 m 887; left out: after tag-off 25; credited to two wearers 102; shallower than 10 m 409
+tags whose Unit column differs from the plan's family list: ('sw114a', 'J')
+tags kept: sw061b 258, sw078a 34, sw078b 9, sw078c 15, sw085a 137, sw090a 88, sw090b 19, sw091a 35, sw091b 48, sw097a 15, sw100a 23, sw100b 29, sw103a 47, sw106a 25, sw106b 10, sw114a 1, sw114b 27, sw115b 7, sw119a 12, sw119b 11, sw133a 30, sw134a 7
+
+## PRIMARY: fast start (label-free), going down > 0.5 m/s
+family  calls  cue down/cue  other down/other  MH OR (Haldane)  bootstrap 95%  in informative strata: cue, other, excursions
+  A      300     82/83         71/217            27.83        4.67 to  110.65   83, 182, 14
+  F      103     35/36          4/67              8.73        3.00 to   13.67   33, 20, 5
+  J      116     41/41         35/75              3.61        0.50 to   39.06   39, 51, 8
+  S      121     86/86          2/35             62.57       10.07 to  437.00   78, 18, 8
+  U      190     33/33         12/157            25.95        1.77 to   47.41   24, 53, 13
+  N        9      2/2           0/7                nan         nan to     nan   0, 0, 0
+  ZZZ     47      0/0          32/47               nan         nan to     nan   0, 0, 0
+PRIMARY: fast start (label-free), going down > 0.5 m/s: log OR of A +3.326; scored 4 of 4, passed 3, failed 1, wrong side 0 -> HELD ACROSS FAMILIES (exploratory)
+   F: PASS  log OR +2.167 vs needed +1.663; bootstrap 95% 3.00 to 13.67
+   J: fail  log OR +1.283 vs needed +1.663; bootstrap 95% 0.50 to 39.06
+   S: PASS  log OR +4.136 vs needed +1.663; bootstrap 95% 10.07 to 437.00
+   U: PASS  log OR +3.256 vs needed +1.663; bootstrap 95% 1.77 to 47.41
+
+unit A fast calls by label: {'5R1': 56, '6i': 12, '9i': 6, '10i': 4, '8R': 3, '5R2': 1, '7i': 1}; label map uses '5R1'
+
+## SECONDARY label map: type == 5R1
+family  calls  cue down/cue  other down/other  MH OR (Haldane)  bootstrap 95%  in informative strata: cue, other, excursions
+  A      300     55/56         98/244            10.69        2.01 to   28.87   56, 209, 14
+  F      103     27/27         12/76              2.89        1.55 to    6.76   27, 9, 4
+  J      116     34/34         42/82              4.09        0.49 to   11.29   34, 47, 8
+  S      121     79/79          9/42             13.67        2.08 to   40.20   79, 25, 8
+  U      190      0/0          45/190              nan         nan to     nan   0, 0, 0
+  N        9      0/0           2/9                nan         nan to     nan   0, 0, 0
+  ZZZ     47      0/0          32/47               nan         nan to     nan   0, 0, 0
+SECONDARY label map: type == 5R1: log OR of A +2.369; scored 2 of 4, passed 1, failed 1, wrong side 0 -> INCONCLUSIVE
+   F: abstains (gate: 27 cue, 9 other calls in informative strata, 4 excursions)
+   J: fail  log OR +1.409 vs needed +1.185; bootstrap 95% 0.49 to 11.29
+   S: PASS  log OR +2.615 vs needed +1.185; bootstrap 95% 2.08 to 40.20
+   U: abstains (gate: 0 cue, 0 other calls in informative strata, 0 excursions)
+
+## SENSITIVITY: going down > 0.3 m/s
+family  calls  cue down/cue  other down/other  MH OR (Haldane)  bootstrap 95%  in informative strata: cue, other, excursions
+  A      300     83/83        101/217            14.38        2.08 to   53.50   83, 182, 14
+  F      103     35/36          5/67              8.73        3.00 to   13.67   33, 20, 5
+  J      116     41/41         35/75              3.61        0.50 to   39.06   39, 51, 8
+  S      121     86/86          2/35             62.57       10.07 to  437.00   78, 18, 8
+  U      190     33/33         12/157            25.95        1.77 to   47.41   24, 53, 13
+  N        9      2/2           0/7                nan         nan to     nan   0, 0, 0
+  ZZZ     47      0/0          32/47               nan         nan to     nan   0, 0, 0
+SENSITIVITY: going down > 0.3 m/s: log OR of A +2.666; scored 4 of 4, passed 3, failed 1, wrong side 0 -> HELD ACROSS FAMILIES (exploratory)
+   F: PASS  log OR +2.167 vs needed +1.333; bootstrap 95% 3.00 to 13.67
+   J: fail  log OR +1.283 vs needed +1.333; bootstrap 95% 0.50 to 39.06
+   S: PASS  log OR +4.136 vs needed +1.333; bootstrap 95% 10.07 to 437.00
+   U: PASS  log OR +3.256 vs needed +1.333; bootstrap 95% 1.77 to 47.41
+
+## SENSITIVITY: without the 10-60 m band
+family  calls  cue down/cue  other down/other  MH OR (Haldane)  bootstrap 95%  in informative strata: cue, other, excursions
+  A      222     73/73         50/149            34.31        8.07 to   98.75   73, 148, 11
+  F       45     35/35          4/10              7.22        2.36 to   10.33   32, 4, 4
+  J      101     40/40         25/61              7.59        0.67 to   37.62   38, 41, 8
+  S       90     83/83          2/7              42.50        9.00 to   95.00   75, 7, 7
+  U       40     28/28         12/12              1.56        0.62 to    4.71   19, 12, 7
+  N        9      2/2           0/7                nan         nan to     nan   0, 0, 0
+  ZZZ     42      0/0          29/42               nan         nan to     nan   0, 0, 0
+SENSITIVITY: without the 10-60 m band: log OR of A +3.535; scored 2 of 4, passed 0, failed 2, wrong side 0 -> FAILED
+   F: abstains (gate: 32 cue, 4 other calls in informative strata, 4 excursions)
+   J: fail  log OR +2.027 vs needed +1.768; bootstrap 95% 0.67 to 37.62
+   S: abstains (gate: 75 cue, 7 other calls in informative strata, 7 excursions)
+   U: fail  log OR +0.445 vs needed +1.768; bootstrap 95% 0.62 to 4.71
+
+## whale by whale (primary cue): fast down/fast, slower down/slower, MH OR
+  -    SOPH       tags sw114a                 fast   0/0    slower   0/1    OR     nan
+  A    ATWOOD     tags sw061b                 fast  57/58   slower  57/200  OR   19.76
+  A    FRUIT      tags sw106a                 fast  15/15   slower   7/10   OR    6.18
+  A    LADYO      tags sw115b                 fast   0/0    slower   7/7    OR     nan
+  A    SOURSOP    tags sw106b                 fast  10/10   slower   0/0    OR     nan
+  F    PINCHY     tags sw090a                 fast  25/26   slower   0/62   OR   11.00
+  F    TWEAK      tags sw078c                 fast  10/10   slower   4/5    OR    1.89
+  J    JOCASTA    tags sw114b,sw133a          fast  27/27   slower   0/30   OR  165.00
+  J    LAIUS      tags sw100a,sw134a          fast   0/0    slower  20/30   OR     nan
+  J    SOPH       tags sw100b                 fast  14/14   slower  15/15   OR    0.68
+  N    NALGENE    tags sw078b                 fast   2/2    slower   0/7    OR     nan
+  S    SALLY      tags sw119a                 fast   0/0    slower   0/12   OR     nan
+  S    SAM        tags sw091b                 fast  43/43   slower   0/5    OR     nan
+  S    TBB        tags sw091a,sw097a,sw119b   fast  43/43   slower   2/18   OR   32.87
+  U    FORK       tags sw078a,sw085a,sw090b   fast  33/33   slower  12/157  OR   25.95
+  ZZZ  UNID       tags sw103a                 fast   0/0    slower  32/47   OR     nan

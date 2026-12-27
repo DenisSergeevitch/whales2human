@@ -1,0 +1,15 @@
+far-first-test hat: 71 pairs, whales by recorder {'AMAR381': 356, 'AMAR509': 74}
+  strangers by the plan: 71 pairs have one for both whales, 71 for at least one
+  strangers of the own recorder: 71 pairs have one for both whales, 71 for at least one
+  no turn                                  as high as the whales in 0.0% of 10000 with strangers by the plan, in 0.0% with those of the own recorder
+  ships by the plan                        as high as the whales in 3.9% of 10000 with strangers by the plan, in 4.4% with those of the own recorder
+  ships without jumps                      as high as the whales in 2.1% of 10000 with strangers by the plan, in 1.9% with those of the own recorder
+  ships without jumps, HAT2018-381 alone   as high as the whales in 0.1% of 10000 with strangers by the plan, in 0.1% with those of the own recorder
+  turns of 0.5 degrees a minute            as high as the whales in 0.6% of 1000 with strangers by the plan, in 0.7% with those of the own recorder
+  turns of 1.0 degrees a minute            as high as the whales in 19.1% of 1000 with strangers by the plan, in 20.6% with those of the own recorder
+  turns of 1.4 degrees a minute            as high as the whales in 52.0% of 1000 with strangers by the plan, in 56.1% with those of the own recorder
+  turns of 2.0 degrees a minute            as high as the whales in 85.8% of 1000 with strangers by the plan, in 88.7% with those of the own recorder
+far-test hat: 13 pairs, whales by recorder {'AMAR501': 172}
+far-development hat: 32 pairs, whales by recorder {'AMAR378': 385}
+far-test vac: 190 pairs, whales by recorder {'AMAR510': 1002}
+far-development vac: 68 pairs, whales by recorder {'AMAR510': 581}

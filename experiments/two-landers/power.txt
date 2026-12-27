@@ -1,0 +1,8 @@
+landers 278 m apart, true scale 1.0: way found 276 m (272 to 278), scale 1.04, eight tenths 0.96 to 1.12, interval 0.33 wide, holds the truth in 98% | CONFIRMED 48%, UNDECIDED 52%, WRONG 0%
+landers 278 m apart, true scale 0.75: way found 276 m (272 to 278), scale 0.77, eight tenths 0.73 to 0.82, interval 0.20 wide, holds the truth in 97% | CONFIRMED 0%, UNDECIDED 36%, WRONG 64%
+landers 278 m apart, true scale 1.3: way found 276 m (272 to 278), scale 1.36, eight tenths 1.23 to 1.48, interval 0.57 wide, holds the truth in 98% | CONFIRMED 0%, UNDECIDED 47%, WRONG 53%
+landers 278 m apart, true scale 0.9: way found 276 m (272 to 278), scale 0.93, eight tenths 0.87 to 1.00, interval 0.27 wide, holds the truth in 96% | CONFIRMED 47%, UNDECIDED 52%, WRONG 1%
+landers 278 m apart, true scale 1.1: way found 276 m (273 to 278), scale 1.15, eight tenths 1.05 to 1.24, interval 0.40 wide, holds the truth in 98% | CONFIRMED 14%, UNDECIDED 85%, WRONG 1%
+landers 89 m apart, true scale 1.0: way found 88 m (87 to 90), scale 1.04, eight tenths 0.87 to 1.25, interval 1.19 wide, holds the truth in 98% | CONFIRMED 0%, UNDECIDED 99%, WRONG 1%
+landers 89 m apart, true scale 0.75: way found 88 m (87 to 90), scale 0.78, eight tenths 0.68 to 0.89, interval 0.59 wide, holds the truth in 99% | CONFIRMED 0%, UNDECIDED 86%, WRONG 14%
+landers 89 m apart, true scale 1.3: way found 88 m (87 to 90), scale 1.37, eight tenths 1.08 to 1.75, interval 2.44 wide, holds the truth in 97% | CONFIRMED 0%, UNDECIDED 95%, WRONG 5%

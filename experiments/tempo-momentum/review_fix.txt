@@ -1,0 +1,13 @@
+# Post hoc checks after review (not in the plan)
+P1 tol 2 ms: S04 wearer codas disputed 0, targets 109 (dropped 0), clips 16, gain -0.00300 nats [-0.00698, -0.00034]
+P1 tol 5 ms: S04 wearer codas disputed 21, targets 80 (dropped 29), clips 14, gain -0.00417 nats [-0.00877, -0.00072]
+P1 tol 10 ms: S04 wearer codas disputed 66, targets 51 (dropped 58), clips 10, gain -0.00626 nats [-0.01330, -0.00121]
+P1 tol 20 ms: S04 wearer codas disputed 124, targets 20 (dropped 89), clips 4, gain -0.00792 nats [-0.01696, -0.00047]
+P2 dev without 2015-03-02 (n=351): e=+0.0776, S04 gain -0.04029 [-0.10186, +0.00165]
+P3 planted e_true=0.05: fitted e=+0.0590, S04 gain -0.02286 [-0.05889, +0.00163], detected (CI>0) False
+P3 planted e_true=0.10: fitted e=+0.1090, S04 gain -0.04068 [-0.11363, +0.00579], detected (CI>0) False
+P3 planted e_true=0.20: fitted e=+0.2090, S04 gain -0.06931 [-0.21326, +0.02098], detected (CI>0) False
+P3 planted e_true=0.30: fitted e=+0.3090, S04 gain -0.08750 [-0.28890, +0.04076], detected (CI>0) False
+P4 in-set fit dev S19A: e=+0.0090; SD of D 0.0795; corr(D, rival residual) +0.008
+P4 in-set fit later S19A: e=+0.0611; SD of D 0.1284; corr(D, rival residual) +0.048
+P4 in-set fit S04: e=-0.2554; SD of D 0.1033; corr(D, rival residual) -0.231

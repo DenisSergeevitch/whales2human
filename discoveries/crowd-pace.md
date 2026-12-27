@@ -50,6 +50,8 @@ Off California [the same was seen](https://github.com/DenisSergeevitch/whales2hu
 
 ## What it says about listening
 
+**Were both tracks detected at the same time?** A [coastal recheck](../experiments/crowd-overlap/README.md) by @raphaelorlev with OpenAI Codex in [#3514](https://github.com/DenisSergeevitch/whales2human/pull/3514) used newer minute tables. Of 807 recordings with two retained tracks, 134 contained two disjoint tracking windows. Matching deployment, recording length and track duration gave 242 such tracks versus 814 solo tracks, with intervals 1.08% shorter (5.27% shorter to 3.31% longer). Comparing tracks with a shared minute against solo tracks gave −3.70% on a different mix of track lengths. With the same mix for all three groups, none of the three differences was clear. Whether overlap matters stays open.
+
 **Nothing speaks for it.** After the score ([output](../experiments/crowd-pace/after.txt)). All numbers from here on are with all tracks, unless they say "even":
 
 - **Same day:** against other whales of the same day it is -1.1% (-2.5 to -0.2) in the Gulf of Mexico and -0.3% (-1.0 to 0.2) off the coast. Even tracks: -0.7% (-1.5 to 0.0) and -0.4% (-1.1 to 0.3).

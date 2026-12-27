@@ -1,0 +1,19 @@
+tags 2014-16 {'quiet': 565, 'second': 205, 'first': 136}
+  all five-click calls
+    second, 205 calls on 11 units: +11.8% (p 0.022) +12.5% (p 0.009) +3.3% (p 0.310) +2.8% (p 0.385)
+    first, 136 calls on 12 units: -0.1% (p 0.980) -1.1% (p 0.850) -2.0% (p 0.628) +0.4% (p 0.912)
+    gap 1, second less first inside 10 units: +19.8%, p 0.0008
+  two long gaps then shorter ones only
+    second, 180 calls on 10 units: +13.7% (p 0.002) +14.1% (p 0.002) +4.3% (p 0.234) +4.2% (p 0.200)
+    first, 108 calls on 10 units: -0.6% (p 0.934) -1.2% (p 0.859) -2.6% (p 0.606) +0.3% (p 0.949)
+    gap 1, second less first inside 9 units: +16.0%, p 0.0022
+  days {'2015-03-02': 96, '2015-03-19': 14, '2015-03-26': 27, '2015-03-31': 22, '2015-04-01': 13, '2015-04-10': 11, '2016-04-12': 8, '2014-04-16': 3, '2014-04-29': 5, '2016-05-12': 4, '2016-05-13': 2} {'2015-03-02': 30, '2015-03-19': 8, '2015-03-26': 35, '2015-03-31': 18, '2015-04-01': 8, '2015-04-07': 2, '2015-04-10': 12, '2016-04-12': 4, '2014-04-16': 8, '2014-04-24': 6, '2014-04-29': 2, '2016-05-12': 3}
+birth 2023 {'first': 484, 'second': 1115, 'quiet': 1782}
+  all five-click calls
+    second, 1115 calls on 17 units: -2.4% (p 0.016) -0.8% (p 0.485) -0.9% (p 0.165) -2.0% (p 0.002)
+    first, 484 calls on 17 units: +1.4% (p 0.284) +3.3% (p 0.034) +1.7% (p 0.052) +1.1% (p 0.338)
+    gap 1, second less first inside 17 units: -3.2%, p 0.0346
+  two long gaps then shorter ones only
+    second, 838 calls on 17 units: -1.2% (p 0.252) +0.3% (p 0.783) -0.7% (p 0.301) -1.8% (p 0.002)
+    first, 371 calls on 17 units: +2.3% (p 0.029) +2.0% (p 0.204) +0.4% (p 0.696) +1.5% (p 0.035)
+    gap 1, second less first inside 17 units: -2.9%, p 0.0232

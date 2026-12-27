@@ -1,0 +1,5 @@
+119a/b matched codas 75; tag-A time 1976-4506 s
+offset minus clock (ms): quartiles -2.05 0.00 2.15; min -13.80 max 12.50
+share of coda offsets at or above +10.1 ms: 17 of 75
+histogram (2 ms bins from -16 ms): [0, 4, 0, 0, 2, 0, 13, 17, 19, 3, 0, 0, 0, 1, 16]
+codas within 30 min of the bout centre: 63

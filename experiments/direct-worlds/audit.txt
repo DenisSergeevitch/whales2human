@@ -1,0 +1,36 @@
+sample 2092 160 156 34
+separation lower 6.70683862
+width 1 conflicts 3 after deletions 32 largest ('1.357056304', (71, 74, 2100, 2101))
+width 2 conflicts 0 after deletions 0 largest -
+a 1385 pressure speed acceleration 0.99700005 1.94588341 1.41661218
+b 1385 pressure speed acceleration 0.99700004 1.94715110 1.41661218
+receiver separation bound 7.99395750
+continuous equal-distance window ms 1546.568821408
+ABAB max error ms 0.385250125 shortest gap ms 32.012182227 same emissions as ABAB 156
+ABBA max error ms 0.385250125 shortest gap ms 32.012182227 same emissions as ABAB 156
+single max error ms 0.385250125 shortest gap ms 32.012182227 same emissions as ABAB 156
+post hoc Focal=1 links a b 0 0
+sample 2173 238 226 42
+separation lower 18.50083792
+width 1 conflicts 10 after deletions 42 largest ('2.162513112', (117, 120, 2180, 2181))
+width 2 conflicts 2 after deletions 40 largest ('0.162474419', (117, 120, 2180, 2181))
+a 1149 pressure speed acceleration 0.99700061 3.01563587 1.98411547
+b 1149 pressure speed acceleration 0.99700079 2.35854747 1.98410716
+receiver separation bound 19.87615742
+continuous equal-distance window ms 2179.681396745
+ABAB max error ms 0.471730773 shortest gap ms 9.429700330 same emissions as ABAB 226
+ABBA max error ms 0.471730773 shortest gap ms 9.429700330 same emissions as ABAB 226
+single max error ms 0.471730773 shortest gap ms 9.429700330 same emissions as ABAB 226
+post hoc third-source extension, new tracks
+a 1149 pressure speed acceleration 0.99700054 2.91694810 1.98409422
+b 1149 pressure speed acceleration 0.99700048 2.77953845 1.98409237
+receiver separation bound 19.87615750
+continuous equal-distance window ms 2179.681396745
+third window ms 575.004428156
+ABAB max error ms 0.468047159 shortest gap ms 9.429819911 same emissions as ABAB 226
+ABBA max error ms 0.468047159 shortest gap ms 9.429819911 same emissions as ABAB 226
+single max error ms 0.468047159 shortest gap ms 9.429819911 same emissions as ABAB 226
+ABAB+C max error ms 0.468047159 shortest gap ms 9.429819911 same emissions as ABAB 226
+ABBA+C max error ms 0.468047159 shortest gap ms 9.429819911 same emissions as ABAB 226
+post hoc Focal=1 links a b 16 0
+different emitters on two Focal=1 lines 2177 2191
