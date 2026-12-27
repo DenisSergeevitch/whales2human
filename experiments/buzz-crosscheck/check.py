@@ -121,6 +121,32 @@ def check(matches, windows, stable, mode, detail=False):
     print(mode, dict(Counter(v[2] for v in results.values())))
     return results
 
+def schedule(records, matches, shift, windows):
+    """Post-score ceiling for seeing a minute before and a minute after on both."""
+    span = {}
+    for rec, correction in ((LEFT, shift), (RIGHT, 0)):
+        span[rec] = {r["recording"]: (t, t + float(r["seconds"])) for r in records[rec]
+                     if int(r["whales"]) for t in (stamp(r["recording"]) + correction,)}
+    long = sum(min(b, d) - max(a, c) >= 200 for a, b in span[LEFT].values()
+               for c, d in span[RIGHT].values())
+    n_pre = n_post = n_both = 0
+    for a, b in matches:
+        t = min(a[0], b[0])
+        last = max(x[0] + float(x[2]["lasts_s"]) for x in (a, b))
+        first_file, second_file = span[LEFT][a[1]], span[RIGHT][b[1]]
+        pre = t - max(first_file[0], second_file[0])
+        post = min(first_file[1], second_file[1]) - last
+        n_pre += pre >= 100
+        n_post += post >= 100
+        n_both += min(pre, post) >= 100
+        if shift == -51:
+            w = [q for q in windows if q["A"] == a[1] and q["B"] == b[1]
+                 and 40 <= t - first_file[0] - 60 * (1 + int(q["minute"])) <= 160]
+            print(a[2]["buzz"], f"pre {pre:.2f} post {post:.2f}", "minutes / full / unique",
+                  len(w), sum(q["full"] == "True" for q in w), len(links(a, b, windows, set(), "prior")))
+    print("Schedule", shift, "at least 200 s", long, "pre / post / both", n_pre, n_post, n_both)
+
+
 def main(folder):
     assert assign("0", [(0, 3, 1, 0)]) == ("called", 3, 0)
     assert assign("1", [(0, 3, 1, 0), (1, 3, 0, 2)])[0] == "ambiguous"
@@ -145,12 +171,14 @@ def main(folder):
     print("Coverage passed" if passed else "Coverage failed")
     for mode in ("during", "multiple", "stable"):
         check(matches, windows, stable, mode)
+    schedule(records, matches, -51, windows)
     for shift in (-52, -50):
         counts, other = pairs(records, buzzes, shift)
         after = check(other, windows, stable, str(shift))
         shared = result.keys() & after.keys()
         print("Offset", shift, counts, "lost", 10 - len(shared), "added", len(after) - len(shared),
               "predictions changed", sum(result[k][1] != after[k][1] for k in shared))
+        schedule(records, other, shift, windows)
 
 
 if __name__ == "__main__":
