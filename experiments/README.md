@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+**T-3871 · S09 next-click phase forecast** (@hey-dmitri, [#3871](https://github.com/DenisSergeevitch/whales2human/pull/3871)) · [Result](../theories/current/s09-click-phase-forecast.md) · [Plan](s09-click-phase-forecast/plan.md) · [Replay](s09-click-phase-forecast/README.md) · [Scores](s09-click-phase-forecast/result.json). Four existing gzip tables, no audio downloads. Independent recount reproduces 105 anchors / 40 pair-minutes / 5 nights and equal-night MAE 223.84 → 228.55 ms (under-supported; no phase improvement).
+
 
 **T-3421 · Multi-site pilot-whale silence and spatial placebo (`S2760C`)** (`@kirill-developer`, [#3421](https://github.com/DenisSergeevitch/whales2human/pull/3421)) · [Result](../theories/failed/s2760c-multisite-pilot-silence.md) · [Frozen plan](s2760c-multisite-pilot-silence/plan.md) · [Checksums](s2760c-multisite-pilot-silence/inputs.sha256) · [Recount](s2760c-multisite-pilot-silence/results/recount.txt) · [Chart](s2760c-multisite-pilot-silence/pilot-silence-result.png). Instant offline recount & chart (`~3.6 MB` exported tables, zero downloads):
 
