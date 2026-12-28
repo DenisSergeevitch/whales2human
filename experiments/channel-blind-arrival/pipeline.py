@@ -160,8 +160,8 @@ def track(env_npz, spec, pos, decoy=None):
             if (min(rs) >= 0.45 and all(r >= 0.65 and s >= 2.0 for r, s in zip(rs, levels))
                     and all(abs(observed[bi] - expected[bi]) <= 6.0 for bi in range(2))):
                 previous = tracks[ci][-1]
-                if any(abs(previous[4 + k] - ([t0] + bins)[k]) <= 2
-                       for k in range(3) if previous[4 + k] >= 0):
+                if any(abs(previous[3 + k] - ([t0] + bins)[k]) <= 2
+                       for k in range(3) if previous[3 + k] >= 0):
                     continue
                 error = float(np.mean([abs(observed[bi] - expected[bi]) for bi in range(2)]))
                 if error <= 8.0 + 0.25 * dt:
