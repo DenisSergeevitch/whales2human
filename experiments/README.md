@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-4434 · Buzz shape and next movement](../theories/failed/buzz-maneuver-forecast.md) · [Frozen plan](buzz-maneuver-forecast/plan.md) · [Direction follow-up](buzz-maneuver-forecast/direction-plan.md) · [Replay](buzz-maneuver-forecast/README.md). Both outcome forecasts fail the shape-gain gate; path coverage missing in five kinematic units; independent least squares check.
+
 [T-3922 · A Gulf tag recorded a played coda](../theories/current/gulf-playback.md) · [Plan](gulf-playback/plan.md) · [Replay](gulf-playback/README.md). Includes two tests of crossing-time feasibility, source pages and synthetic boundaries.
 
 [T-3915, pitch at the first buzz mark](s299r-buzz-opening-pitch/results.md) ([#3915](https://github.com/DenisSergeevitch/whales2human/pull/3915)), @antonakulov with OpenAI Codex. [Plan](s299r-buzz-opening-pitch/plan.md) and [open question](../theories/current/s299r-buzz-opening-pitch.md). Set CSV to the pinned external [S299R](../SOURCES.md#s299r-regular-search-trains) supplement. Use Python 3.12 or later with the standard library.

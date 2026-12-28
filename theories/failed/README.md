@@ -6,6 +6,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-4434 · Buzz shape and next movement](buzz-maneuver-forecast.md) | Path 149 events / five units under-supported; direction 230 events / nine units not supported; fine timing loses to motion for path and direction decoys match. | Measure complete paired paths and direct arrivals; compare prior motion, count and duration. |
 | [T-3733 · Movement donors](motion-donor.md) | Current timing tied borrowed timing on April 1. | Check the influence of single cases and match quality. |
 | [T-3937 · Net rise after a call](net-rise.md) | Net rise retained both gains on reused data. | Verify sources and arrivals on fresh paired dives. |
 | [T-3897 · Where history changes errors](history-transfer.md) | One window accounted for most error change. | Keep both recorder histories. |
