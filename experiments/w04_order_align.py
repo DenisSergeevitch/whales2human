@@ -318,6 +318,7 @@ def clip_set(args, rows, role, where):
         assert len(files) == len(chans)
         ci, start, err = min((e for e in events(chans, [g * scale for g in by_id[c]["gaps"]])
                               if abs(e[1] - start) < 1e-6), key=lambda e: e[2])
+        start = getattr(chans, "own_time", lambda _, s: s)(ci, start)    # w04_clock_align.py: back to the file's clock
         sr, x = pcm(files[ci])
         a, n = int(round((start - PRE) * sr)), int(round(LEN * sr))
         y = np.zeros(n)

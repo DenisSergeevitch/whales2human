@@ -52113,6 +52113,21 @@ The channel, clock and second start time in the anchors file, and the [offsets b
 python3 -I experiments/w04_order_clocks.py "$D/S28V/rsos211737_si_002.xlsx"
 ```
 
+### With the channel clocks aligned
+
+[#3947](https://github.com/DenisSergeevitch/whales2human/pull/3947) repeats this on three tapes with the clocks of channels 1–2 and 3–4 aligned ([result](../theories/current/w04-recount.md#with-the-channel-clocks-aligned), [plan](w04-clock-align-plan.md)). Each run takes about a minute. Add `--reverse` for the control. The lines equal those in [`w04-clock-align.txt`](w04-clock-align.txt).
+
+```bash
+for t in 90009 90033 90040; do
+  python3 -I experiments/w04_clock_align.py --vachon "$D/S28V/rsos211737_si_002.xlsx" \
+    --cases experiments/w04-transfer-cases.csv --tapes $t \
+    --peaks experiments/w04-order-align-peaks-c experiments/w04-order-align-peaks \
+    experiments/w04-master-recount-peaks > "$D/clock-$t.txt" &
+done; wait
+```
+
+The two [count sheets](w04-clock-align-counts/) and the [scores](w04-clock-align-scores.csv) are published. The clips stay outside the repository.
+
 ## Moving whole call sequences
 
 [T-1268 result](../theories/failed/pause-phase.md) · [Plan](pause-phase-plan.md).
