@@ -8,7 +8,7 @@
 
 ## Plain-language summary
 
-Within each recording date across four ocean catalogues (`S02`, `S782M`, `S01`, `S03`) for codas with `>= 5` clicks (`m >= 4` intervals), does `ln(mean(ICI_1, ICI_last) / mean(ICI_2 .. ICI_{m-1}))` differ systematically from zero? Results by catalogue: `S02` `0.1846` (`U=213`, `p=0.0001`), `S782M` `0.1345` (`U=43`, `p=0.0001`), `S01` `0.0217` (`U=93`, `p=0.0082`), `S03` `0.1527` (`U=22`, `p=0.0040`). Outcome: **`Exploratory`**.
+Within each recording date across four ocean catalogues (`S02`, `S782M`, `S01`, `S03`) for codas with `>= 5` clicks (`m >= 4` intervals), does `ln(mean(ICI_1, ICI_last) / mean(ICI_2 .. ICI_{m-1}))` differ systematically from zero? Results by catalogue: `S02` `0.1846` (`U=213`, `p=0.0001`), `S782M` `0.1345` (`U=43`, `p=0.0001`), `S01` `0.0212` (`U=89`, `p=0.0137`), `S03` `0.1527` (`U=22`, `p=0.0040`). Outcome: **`Exploratory`**.
 
 ## Observed results across ocean catalogues
 
@@ -16,13 +16,17 @@ Within each recording date across four ocean catalogues (`S02`, `S782M`, `S01`, 
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
 | **`S02`** | 213 | 16597 | `0.1846` | `0.0001` | `164/213` | `[0.1543, 0.2169]` |
 | **`S782M`** | 43 | 1107 | `0.1345` | `0.0001` | `42/43` | `[0.1115, 0.1620]` |
-| **`S01`** | 93 | 7763 | `0.0217` | `0.0082` | `55/93` | `[0.0062, 0.0383]` |
+| **`S01`** | 89 | 7762 | `0.0212` | `0.0137` | `52/89` | `[0.0053, 0.0379]` |
 | **`S03`** | 22 | 381 | `0.1527` | `0.0040` | `17/22` | `[0.0594, 0.2526]` |
 
 ## Strongest competing explanation & next decisive test
 
 - **Strongest competing explanation:** Coda-type specific long opening or closing intervals (e.g., `1+1+3` or `4+1` rubato) creating regional rather than species-universal edge lengthening.
 - **Next decisive test:** Compare edge-to-interior ratio within regular-rhythm codas across independent populations.
+
+
+
+**Interval stopping rule, `S01` date normalization, and one-copy sensitivity (`tools/coda-pairs.csv`):** Both `score.py` and `check.py` now stop at the first missing or nonpositive interval (aligning with `plan.md`, e.g., `DominicaCodas.csv` lines 5076 and 8424) and normalize `/` and `-` date separators in `S01` (`89` calendar dates, `7762` codas, `S01 = +0.02118`, `p = 0.0137`). Keeping one copy per linked call in `tools/coda-pairs.csv` (`445` later-listed duplicate rows dropped) gives `S01 = +0.02115` (`p = 0.0137`, `7322` codas across `89` dates).
 
 ## Reproduction
 

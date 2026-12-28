@@ -19,7 +19,6 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
-[T-4130 · Edge vs. interior interval ratio ln(mean_edge / mean_interior) across four ocean catalogues](cross-ocean-coda-edge-vs-interior-ratio.md) · @kviz781 · [#4130](https://github.com/DenisSergeevitch/whales2human/pull/4130). Exploratory cross-ocean pattern (`S02` `0.1846`, `S782M` `0.1345`, `S01` `0.0217`, `S03` `0.1527`, all `p < 0.01`). Next: Compare edge-to-interior ratio within regular-rhythm codas across independent populations.
 
 [T-3748 · Which way after the chase?](chase-side.md) · @ormeilu · [#3748](https://github.com/DenisSergeevitch/whales2human/pull/3748). All 21 forecasts gave the same side for ordinary clicks and a buzz. Seek close pairs with measured arrivals and different sides.
 

@@ -6,6 +6,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-4130 · Cross-ocean coda edge-vs-interior ICI ratio](cross-ocean-coda-edge-vs-interior-ratio.md) | `S02` `0.1846`, `S782M` `0.1345`, `S01` `0.0212` (`U=89`, `p=0.0137`), `S03` `0.1527` (`NOT_SUPPORTED` after date normalization & stopping rule) | Fails frozen `p < 0.01` gate in `S01` (`p = 0.0137`; one-copy `p = 0.0137`). |
 | [T-3733 · Movement donors](motion-donor.md) | Current timing tied borrowed timing on April 1. | Check the influence of single cases and match quality. |
 | [Training-date agreement](paired-transfer.md) | Agreement erased the prior ascent improvement. | Report when the model makes no correction. |
 | [One call at a time](call-influence.md) | No single deletion reversed the leading ascent gain. | Refit before concluding a forecast survives. |

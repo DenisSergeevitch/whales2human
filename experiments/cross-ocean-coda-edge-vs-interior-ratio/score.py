@@ -46,8 +46,9 @@ def extract_icis(r: dict, max_k: int = 25) -> list[float]:
     out = []
     for k in range(1, max_k + 1):
         v = pfloat(r.get(f"ICI{k}"))
-        if v is not None and v > 0:
-            out.append(v)
+        if v is None or v <= 0:
+            break
+        out.append(v)
     return out
 
 
@@ -76,7 +77,7 @@ def load_all(data_dir: Path) -> dict[str, list[tuple[str, list[float]]]]:
                 cats["S782M"].append((dt, icis))
     with (data_dir / "DominicaCodas.csv").open("r", encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
-            dt = (r.get("Date") or "").strip()
+            dt = (r.get("Date") or "").strip().replace("-", "/")
             icis = extract_icis(r, 25)
             if dt and icis:
                 cats["S01"].append((dt, icis))

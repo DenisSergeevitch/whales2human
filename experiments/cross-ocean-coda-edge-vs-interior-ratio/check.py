@@ -27,7 +27,13 @@ def pfloat(s):
 
 
 def icis_py(r):
-    return [v for k in range(1, 26) if (v := pfloat(r.get(f"ICI{k}"))) is not None and v > 0]
+    out = []
+    for k in range(1, 26):
+        v = pfloat(r.get(f"ICI{k}"))
+        if v is None or v <= 0:
+            break
+        out.append(v)
+    return out
 
 
 def load_all_py(data_dir: Path):
@@ -47,6 +53,8 @@ def load_all_py(data_dir: Path):
                     if cn is not None and int(round(cn)) in MED_DUPS:
                         continue
                 dt = (r.get(dcol) or "").strip()
+                if key == "S01":
+                    dt = dt.replace("-", "/")
                 icis = icis_py(r)
                 if dt and icis:
                     cats[key].append((dt, icis))
