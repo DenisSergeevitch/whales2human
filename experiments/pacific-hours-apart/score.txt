@@ -1,0 +1,41 @@
+A  0.9 to 3.1 h apart                                          +0.52 (+0.44 to +0.59), 1651 pairs, 1335 pieces, 178 weeks
+B  that less 1 to 3 days apart                                 +0.45 (+0.33 to +0.58), 1651 pairs, 1335 pieces, 178 weeks
+VERDICT HELD | A held | B held
+Without a vote
+C  A with sounds, noise, loudness, purity and hour taken out   +0.24 (+0.17 to +0.32), 1651 pairs, 1335 pieces, 178 weeks
+S  whales of unlike spacing, 0.9 to 3.1 h apart                too few: 4 pairs in 4 weeks
+   that less unlike spacing 1 to 3 days apart                  too few: 4 pairs in 4 weeks
+   0.4 to 0.9 h apart                                          +0.61 (+0.52 to +0.69), 495 pairs, 696 pieces, 128 weeks
+   0.9 to 1.6 h apart                                          +0.58 (+0.49 to +0.66), 671 pairs, 880 pieces, 139 weeks
+   1.6 to 3.1 h apart                                          +0.45 (+0.36 to +0.54), 980 pairs, 1055 pieces, 150 weeks
+   3.1 to 6.1 h apart                                          +0.39 (+0.28 to +0.49), 1200 pairs, 975 pieces, 118 weeks
+   6.1 to 12 h apart                                           +0.30 (+0.20 to +0.40), 1644 pairs, 1028 pieces, 117 weeks
+   12 to 24 h apart                                            +0.19 (+0.09 to +0.30), 2267 pairs, 1096 pieces, 111 weeks
+   24 to 72 h apart                                            +0.06 (-0.03 to +0.16), 6022 pairs, 1393 pieces, 131 weeks
+   72 to 240 h apart                                           +0.05 (-0.02 to +0.12), 12806 pairs, 1499 pieces, 165 weeks
+   only equator                                                too few: 2 pairs in 1 weeks
+   without equator: A                                          +0.52 (+0.44 to +0.59), 1649 pairs, 1332 pieces, 177 weeks
+   without equator: B                                          +0.46 (+0.33 to +0.58), 1649 pairs, 1332 pieces, 177 weeks
+   only hawaii                                                 +0.43 (+0.33 to +0.53), 895 pairs, 664 pieces, 76 weeks
+   without hawaii: A                                           +0.59 (+0.49 to +0.69), 756 pairs, 671 pieces, 102 weeks
+   without hawaii: B                                           +0.56 (+0.36 to +0.75), 756 pairs, 671 pieces, 102 weeks
+   only howland                                                +0.66 (+0.35 to +0.93), 97 pairs, 67 pieces, 5 weeks
+   without howland: A                                          +0.51 (+0.43 to +0.58), 1554 pairs, 1268 pieces, 173 weeks
+   without howland: B                                          +0.46 (+0.33 to +0.59), 1554 pairs, 1268 pieces, 173 weeks
+   only kingman                                                too few: 5 pairs in 2 weeks
+   without kingman: A                                          +0.52 (+0.44 to +0.59), 1646 pairs, 1328 pieces, 176 weeks
+   without kingman: B                                          +0.46 (+0.33 to +0.58), 1646 pairs, 1328 pieces, 176 weeks
+   only laddsm                                                 +0.65 (+0.35 to +0.82), 159 pairs, 128 pieces, 10 weeks
+   without laddsm: A                                           +0.50 (+0.42 to +0.57), 1492 pairs, 1207 pieces, 168 weeks
+   without laddsm: B                                           +0.41 (+0.29 to +0.54), 1492 pairs, 1207 pieces, 168 weeks
+   only pagan                                                  +0.67 (+0.55 to +0.78), 177 pairs, 203 pieces, 36 weeks
+   without pagan: A                                            +0.48 (+0.39 to +0.57), 1474 pairs, 1132 pieces, 142 weeks
+   without pagan: B                                            +0.43 (+0.28 to +0.57), 1474 pairs, 1132 pieces, 142 weeks
+   only palmyra                                                +0.22 (-0.32 to +0.60), 75 pairs, 75 pieces, 13 weeks
+   without palmyra: A                                          +0.53 (+0.46 to +0.60), 1576 pairs, 1260 pieces, 165 weeks
+   without palmyra: B                                          +0.46 (+0.33 to +0.58), 1576 pairs, 1260 pieces, 165 weeks
+   only tinian                                                 +0.54 (+0.30 to +0.74), 241 pairs, 188 pieces, 35 weeks
+   without tinian: A                                           +0.51 (+0.43 to +0.59), 1410 pairs, 1147 pieces, 143 weeks
+   without tinian: B                                           +0.44 (+0.32 to +0.57), 1410 pairs, 1147 pieces, 143 weeks
+   both paces below 0.8 s                                      +0.63 (+0.54 to +0.70), 1112 pairs, 906 pieces, 117 weeks
+   with the humpback months of Hawaii                          +0.49 (+0.42 to +0.56), 2186 pairs, 1772 pieces, 224 weeks

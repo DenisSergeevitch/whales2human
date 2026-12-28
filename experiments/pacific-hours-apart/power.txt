@@ -1,0 +1,8 @@
+share of the hours 0.00, of the week 0.00: A -0.02 held 1% | B -0.01 held 2% | both 1%
+share of the hours 0.00, of the week 0.10: A +0.06 held 45% | B +0.02 held 8% | both 8%
+share of the hours 0.05, of the week 0.00: A +0.01 held 6% | B +0.02 held 10% | both 4%
+share of the hours 0.10, of the week 0.00: A +0.04 held 24% | B +0.05 held 28% | both 19%
+share of the hours 0.15, of the week 0.00: A +0.07 held 64% | B +0.09 held 63% | both 55%
+share of the hours 0.20, of the week 0.00: A +0.10 held 86% | B +0.12 held 86% | both 82%
+share of the hours 0.30, of the week 0.00: A +0.16 held 100% | B +0.17 held 100% | both 100%
+share of the hours 0.20, of the week 0.10: A +0.18 held 100% | B +0.14 held 92% | both 92%

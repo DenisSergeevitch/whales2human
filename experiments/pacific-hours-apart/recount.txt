@@ -1,0 +1,6 @@
+1923 pieces, 1651 near pairs in 178 weeks, 6022 day pairs
+A +0.516 (+0.436 to +0.588)
+B +0.454 (+0.331 to +0.578)
+1340 pieces, 1112 near pairs in 117 weeks, 3911 day pairs
+A +0.210 (+0.121 to +0.305)
+B +0.231 (+0.128 to +0.345)

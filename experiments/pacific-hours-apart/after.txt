@@ -1,0 +1,37 @@
+1. Who is there? Slow clickers (0.8 s or more) and the rest, each against its own mean
+all                                                        A +0.52 (+0.44 to +0.59)  B +0.45 (+0.33 to +0.58)  1651 pairs, 178 weeks
+only whether slow or not                                   A +0.48 (+0.38 to +0.57)  B +0.40 (+0.26 to +0.54)  1651 pairs, 178 weeks
+slow or not taken out                                      A +0.17 (+0.10 to +0.24)  B +0.21 (+0.12 to +0.30)  1651 pairs, 178 weeks
+paces below 0.8 s                                          A +0.21 (+0.12 to +0.30)  B +0.23 (+0.12 to +0.34)  1112 pairs, 117 weeks
+paces of 0.8 s and more                                    A +0.17 (+0.02 to +0.33)  B +0.24 (+0.00 to +0.48)  254 pairs, 76 weeks
+2. The crowd. A slow whale makes fewer sounds itself, so C took out part of the pace. Here only the sounds of others
+others' sounds taken out                                   A +0.43 (+0.35 to +0.50)  B +0.38 (+0.26 to +0.51)  1651 pairs, 178 weeks
+others' sounds, noise, loudness and hour taken out         A +0.34 (+0.26 to +0.42)  B +0.32 (+0.18 to +0.46)  1651 pairs, 178 weeks
+the same, paces below 0.8 s                                A +0.17 (+0.07 to +0.27)  B +0.19 (+0.07 to +0.31)  1112 pairs, 117 weeks
+3. One whale again? Alone it is likely, in company less so. Paces below 0.8 s
+   fewer than 5 sounds of others in both                   A +0.34 (-0.02 to +0.64)  B +0.40 (-0.04 to +0.77)  53 pairs, 29 weeks
+   5 to 20                                                 A +0.06 (-0.14 to +0.30)  B +0.12 (-0.14 to +0.40)  78 pairs, 43 weeks
+   20 and more                                             A +0.17 (+0.06 to +0.30)  B +0.18 (+0.01 to +0.35)  441 pairs, 62 weeks
+   40 and more                                             A +0.12 (-0.11 to +0.35)  B +0.08 (-0.21 to +0.39)  160 pairs, 39 weeks
+4. How far does it reach? Paces below 0.8 s, slow or not taken out by the cut
+   0.15 to 0.4 h apart                                         +0.32 (+0.13 to +0.51), 249 pairs, 386 pieces, 73 weeks
+   0.4 to 0.9 h apart                                          +0.32 (+0.15 to +0.47), 342 pairs, 474 pieces, 90 weeks
+   0.9 to 1.6 h apart                                          +0.24 (+0.13 to +0.35), 451 pairs, 601 pieces, 92 weeks
+   1.6 to 3.1 h apart                                          +0.16 (+0.05 to +0.26), 661 pairs, 725 pieces, 101 weeks
+   3.1 to 6.1 h apart                                          +0.05 (-0.04 to +0.15), 869 pairs, 717 pieces, 90 weeks
+   6.1 to 12 h apart                                           +0.06 (-0.02 to +0.14), 1228 pairs, 743 pieces, 84 weeks
+   12 to 24 h apart                                            +0.05 (-0.05 to +0.17), 1623 pairs, 787 pieces, 78 weeks
+   24 to 72 h apart                                            -0.02 (-0.09 to +0.05), 3911 pairs, 907 pieces, 86 weeks
+   72 to 240 h apart                                           -0.01 (-0.05 to +0.05), 7389 pairs, 982 pieces, 112 weeks
+5. Better or fewer pieces
+15 clicks or more                                          A +0.52 (+0.42 to +0.61)  B +0.47 (+0.33 to +0.60)  914 pairs, 139 weeks
+half-hour looks only, without the second pass              A +0.55 (+0.43 to +0.65)  B +0.52 (+0.33 to +0.69)  395 pairs, 114 weeks
+ranks in place of paces                                    A +0.47 (+0.40 to +0.54)  B +0.42 (+0.31 to +0.54)  1651 pairs, 178 weeks
+every visit alike (visits: gaps of 12 h or more)           A +0.58 (+0.50 to +0.66)  241 visits
+any one week left out: A +0.50 to +0.53
+6. As a forecast that looks only back: the mean of the pieces 0.9 to 3.1 h before, weight from the other places
+   all: squared error -38.8% (-47.1 to -30.0), 740 pieces, 134 weeks
+   paces below 0.8 s: squared error -9.0% (-15.4 to -3.0), 472 pieces, 79 weeks
+7. The four places of T-2636 by the measure of this page (same program for the pace, six looks a day)
+all                                                        A +0.64 (+0.39 to +0.78)  B +0.56 (+0.27 to +0.75)  73 pairs, 42 weeks
+paces below 0.8 s                                          A +0.14 (-0.12 to +0.37)  B +0.15 (-0.14 to +0.43)  54 pairs, 35 weeks

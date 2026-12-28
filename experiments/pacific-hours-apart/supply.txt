@@ -1,0 +1,12 @@
+34128 files, 262 not read ['no clock'] | 366687 looks, 9955 with a row, 9955 pieces, 2709 with a pace
+1923 pieces with a pace, 68 with a clear spacing, 311 weeks of a deployment
+near pairs 1651 in 178 weeks, day pairs 6022, near pairs of unlike spacing 4 in 4 weeks
+heaviest week 5% of the near pairs
+  equator: 3 pieces, 2 near pairs in 1 weeks
+  hawaii: 935 pieces, 895 near pairs in 76 weeks
+  howland: 75 pieces, 97 near pairs in 5 weeks
+  kingman: 7 pieces, 5 near pairs in 2 weeks
+  laddsm: 158 pieces, 159 near pairs in 10 weeks
+  pagan: 383 pieces, 177 near pairs in 36 weeks
+  palmyra: 98 pieces, 75 near pairs in 13 weeks
+  tinian: 264 pieces, 241 near pairs in 35 weeks

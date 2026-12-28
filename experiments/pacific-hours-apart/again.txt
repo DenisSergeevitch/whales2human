@@ -1,0 +1,2 @@
+Fourteen files each of pagan_01, hawaii_28, tinian_04 and howland_01, read again from the archive with scan.py (read ... trial=14):
+56 files, 2184 looks, 55 pieces with a row, 10 with a pace. All 55 are in pieces.csv with the same number of sounds and the same pace.
