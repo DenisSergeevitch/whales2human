@@ -21,7 +21,7 @@ Python reads it with `gzip` and `csv`, a spreadsheet after unpacking. [`table.py
 | --- | --- |
 | `tag` | name of the tag, for example `sw19_255b` |
 | `start_utc` | first second of the minute, UTC. The minutes of two tags begin at different seconds. On five tags rows are missing, up to 162 in a row, so join by time and not by row number. The first row is 2 to 171 minutes after the tag went on (median 32, [output](../../experiments/tagged-course/norway/blind.txt)), because the authors begin later |
-| `heading_deg` | where the whale points: 0 north, 90 east, 180 south, 270 west ([which north](#how-we-checked-it), point 4). Mean over 60 seconds, taken on the circle, to one decimal. 360.0 is north too, rounded up from 359.95 or more |
+| `heading_deg` | where the whale points: 0 north, 90 east, 180 south, 270 west ([which north](#how-we-checked-it), point 4). Mean over 60 seconds, taken on the circle, to one decimal, in `[0, 360)` |
 | `pitch_deg` | how steeply it points, up is positive. Not the plain mean: the authors double the angle, take the mean on the circle and halve it. A whale that points steeply up and steeply down within one minute gets a steep value and not a flat one |
 | `least_depth_m` | least depth in the minute. Empty for `sw19_255d`, whose [depth sensor failed](../../tools/known-faults.csv) |
 | `sonar` | `yes` if a sonar of the ship or from elsewhere is marked in this minute |
@@ -31,6 +31,22 @@ Python reads it with `gzip` and `csv`, a spreadsheet after unpacking. [`table.py
 **`Baseline` does not mean "no sonar".** 715 of the 18,951 minutes with this name have a mark of a sonar. 697 of them are on the three whales of 18 July 2005. The other names: `NSF` and `NSS` are passes of the ship without sonar, `TSF` and `TSS` its short test signals ([S164F](../../SOURCES.md#s164f-double-deployments), Table 3.4, by time). A name that begins with `Post` is the time after something, not always after a sonar (`Post Tagging`). All others are sonar trials.
 
 **The times of 2005** are two hours earlier than in the [paper on these whales](../../SOURCES.md#s95t-norway-deployment-clocks), a [known fault](../../tools/known-faults.csv).
+
+### Join-key and range audit · T-4448 · [#4448](https://github.com/DenisSergeevitch/whales2human/pull/4448)
+
+An independent [frozen audit](../../experiments/tagged-course/norway/table-audit-plan.md)
+recounted all 37,301 rows and 42 tags. It found no duplicate exact or rounded
+tag-minute key, no malformed or non-minute interval, no blank category and no
+change of `usable` within a tag. A separate shell recount agreed on the rows, tags,
+eight header fields and zero raw-key duplicates.
+
+The first run found four headings printed as `360.0`, which this page already
+treated as north but which lie outside the usual half-open range. The generator and
+table now store those four as `0.0`; [both runs and hashes are preserved](../../experiments/tagged-course/norway/table-audit-results.txt).
+None belongs to a voting tag in the three-day test, and 360 and 0 have the same
+sine and cosine, so its +.109 score and unclear verdict do not change. This is a
+public-table correction on reused records, not a new encounter or biological
+replication.
 
 ## Which tags can be used
 

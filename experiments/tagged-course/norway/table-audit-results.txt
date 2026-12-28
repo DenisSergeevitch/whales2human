@@ -1,0 +1,57 @@
+Norway heading table integrity audit, 2026-12-28
+
+Frozen input SHA-256: 40861bc52ad8806c68e23821bbb3bee837b227b464123b85f6d0d28b3433759b
+
+First run
+---------
+rows 37301, tags 42
+exact duplicate rows 0
+duplicate raw keys 0, usable 0
+duplicate rounded keys 0, usable 0, rounding collisions 0
+bad timestamps 0, nonpositive intervals 0, non-minute intervals 0
+tags with reported gaps 5, gap count 7, largest per tag 2
+invalid numbers 0, out of range/nonfinite 4
+blank depth: sw19_255d 233, unexpected 0
+blank categorical values 0, mixed usable tags 0
+VERDICT FAIL: invalid numeric value
+
+The four values were heading_deg=360.0, the rounded representation of angles just
+below 360 degrees. They were on sw10_150a at 2010-05-30T16:08:44.2,
+sw17_182a at 2017-07-02T06:05:35.0, sw17_188a at
+2017-07-07T16:35:00.0 and sw19_241a at 2019-08-30T00:54:46.2.
+The table page had already documented 360.0 as north. This is a canonical-range
+interoperability correction, not evidence that T-3847 used a wrong direction.
+
+Correction
+----------
+The generator now rounds and then wraps heading to [0, 360). The four stored
+values are 0.0. No voting row of T-3847 changed: its tags are 199a/b/c, 255b/c and
+259a/b. The 182a row belongs to a far, non-voting description and is inside HPAS;
+the 241a row belongs to the together control and is at -0.1 m in Post HPASS-D.
+Cosine and sine also treat 360 and 0 as the same direction.
+
+Corrected SHA-256: b6a4970ca46733c0087e1670bfc612cfcf4bad63bc28f5c19997c99e070494a5
+
+Corrected run
+-------------
+rows 37301, tags 42
+exact duplicate rows 0
+duplicate raw keys 0, usable 0
+duplicate rounded keys 0, usable 0, rounding collisions 0
+bad timestamps 0, nonpositive intervals 0, non-minute intervals 0
+tags with reported gaps 5, gap count 7, largest per tag 2
+invalid numbers 0, out of range/nonfinite 0
+blank depth: sw19_255d 233, unexpected 0
+usable: care 7563, no 6459, yes 23279
+sonar: no 33410, yes 3891
+blank categorical values 0, mixed usable tags 0
+VERDICT PASS
+
+Independent shell recount
+-------------------------
+header fields 8
+rows 37301, tags 42, duplicate raw keys 0
+
+This verifies the packaged derived table and join keys only. It does not verify the
+320 MB source R object, compass calibration, identities, locations, clocks, hearing
+or the biological interpretation. It reuses the same records and adds no encounter.

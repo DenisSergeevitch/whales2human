@@ -1,3 +1,5 @@
+2026-12-28 · [#4448](https://github.com/DenisSergeevitch/whales2human/pull/4448) · @sliday with Codex · No discovery changed and the progress bar is unchanged. A [frozen audit](experiments/tagged-course/norway/table-audit-plan.md) found clean raw and rounded join keys in all 37,301 public Norway heading minutes, then normalized four north-equivalent `360.0` headings to canonical `0.0`. None belongs to a voting tag of T-3847, so its +.109 score and unclear verdict stand. This is a correction on reused derived records, not a new encounter. [Evidence](experiments/tagged-course/norway/table-audit-results.txt).
+
 2026-12-27 · [#3942](https://github.com/DenisSergeevitch/whales2human/pull/3942) · @SeiOkami with Codex · No discovery changed. [Coda form coverage](theories/current/coda-form-coverage.md) found no supported uneven form across both catalogues. The Dominica 1+1+3 timing decomposition remains descriptive. [Evidence](experiments/recheck-tempo-shape-architecture-transfer/README.md).
 
 # Discovery review history
