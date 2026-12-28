@@ -49,7 +49,7 @@ For daily regime means `(TW, NG, MD)` and `non_tw = 0.5 * (NG + MD)`:
 
 Effect-size bar: **`+10.0%`** on `C1_vs_all`.
 
-- **`REPLICATED_CREPUSCULAR`:** `C1_vs_all` `rel_pct >= +10.0%`, 95% CI excludes `0`, `p_block < 0.01`, **BOTH** `C1a_vs_night` and `C1b_vs_midday` have 95% CIs strictly `> 0`, AND both `C2_dawn` and `C2_dusk` point estimates `> 0`.
+- **`REPLICATED_CREPUSCULAR`:** `C1_vs_all` `rel_pct >= +10.0%`, 95% CI excludes `0`, `p_block < 0.01`, **BOTH** `C1a_vs_night` and `C1b_vs_midday` have 95% CIs strictly `> 0`, AND **both** `C2_dawn` and `C2_dusk` have 95% CIs strictly `> 0`.
 - **`FAIL`:** `C1_vs_all` 95% CI upper bound `< +10.0%`, OR either `C1a_vs_night` or `C1b_vs_midday` 95% CI upper bound `<= 0.0%`.
 - **`INCONCLUSIVE`:** Otherwise.
 

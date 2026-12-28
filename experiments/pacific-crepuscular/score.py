@@ -628,8 +628,8 @@ def determine_verdict(c1: dict, c1a: dict, c1b: dict, c2_dw: dict, c2_dk: dict) 
         and c1["p_block"] < 0.01
         and c1a["rel_ci_lo"] > 0.0
         and c1b["rel_ci_lo"] > 0.0
-        and (c2_dw["rel_pct"] or 0.0) > 0.0
-        and (c2_dk["rel_pct"] or 0.0) > 0.0
+        and (c2_dw["rel_ci_lo"] is not None and c2_dw["rel_ci_lo"] > 0.0)
+        and (c2_dk["rel_ci_lo"] is not None and c2_dk["rel_ci_lo"] > 0.0)
     ):
         return "REPLICATED_CREPUSCULAR"
     if c1["rel_ci_hi"] < EFFECT_BAR or c1a["rel_ci_hi"] <= 0.0 or c1b["rel_ci_hi"] <= 0.0:
