@@ -1,5 +1,17 @@
 # Reproduce the findings
 
+## T-4577 · Cross-ocean crepuscular (dawn + dusk) peak test (11 Atlantic HARPs & Monterey `S470O`)
+
+[Result](../theories/failed/pacific-crepuscular.md) · [Frozen plan](pacific-crepuscular/plan.md) · [Summary](pacific-crepuscular/summary.json). Download the 5 Zenodo `10017459` CSVs (CC0 1.0) into `$ATL` and `S470O` (`clicks_soldeg.csv`, `recording_time.mat`, MIT) into `$MARS` (outside checkout; SHA-256 verified against `inputs.sha256`).
+
+```sh
+python3 -I experiments/pacific-crepuscular/score.py --self-test
+python3 -I experiments/pacific-crepuscular/score.py --atlantic-dir "$ATL" --mars-dir "$MARS"
+python3 -I experiments/pacific-crepuscular/check.py --atlantic-dir "$ATL" --mars-dir "$MARS"
+```
+
+Expect: `SELF-TEST: ALL 4 PASSED`; Atlantic `FAIL` (`11,349` d, `C1=+0.39% [-1.81, +2.64], p=0.732`, `C1a=+20.12%`, `C1b=-16.10%`, `C3_sun=+29.45%`, dolphin-free `C1=+2.08%`, `C3_sun=+17.13%`, `C4_sun=+14.29%`); Monterey `FAIL` (`2,476` d, `C1=-12.46% [-18.87, -5.79], p=0.00010`, `C1b=-24.90%`, `C3_sun=+24.90%`, `C4_sun=+14.13%`); `check.py` → `VERIFY: PASS` (`max_abs_diff=3.73e-14` exact replay).
+
 [T-4019 · Unknown-count coda repair](../theories/failed/coda-unknown-corruption.md) · [Frozen plan](coda-unknown-corruption/plan.md) · [Replay and exact counts](coda-unknown-corruption/README.md) · [Review plan](coda-unknown-corruption/review-plan.md) · [120-panel mechanism audit](coda-unknown-corruption/mechanism-report.md). The primary gate fails; compare oracle restrictions, five template banks and independent checks.
 
 [T-4252 · Long-window (`<= 300 s`) `< 3.74 ms` dual-path IPI on deep Pacific HARPs](long-window-maternal-ipi/README.md) (`@rskvazh`, [#4252](https://github.com/DenisSergeevitch/whales2human/pull/4252), follow-up to `T04` / [#4172](https://github.com/DenisSergeevitch/whales2human/pull/4172)) · [Report](../theories/current/long-window-maternal-ipi.md) · [Frozen plan](long-window-maternal-ipi/plan.md) · [Score](long-window-maternal-ipi/score.py) · [Independent check](long-window-maternal-ipi/check.py) · [Results](long-window-maternal-ipi/results/results.json). Instant stdlib replay on `127` blind `SPIPAN200` files (`66` untruncated tracks, `0` errors): expect `CHECK PASS (0 mismatches)`, `UNDERPOWERED` (`n_e_clear = 2`, `1/2` 4-half matched, `1/2` disagreed, `0` seabed shifts, `0/1` PR `#3794` at `h = 10 m`, `0/60` quiet noise; positive control `>= 3.74 ms`: `2/2` matched, `decoy = 0/2`).
