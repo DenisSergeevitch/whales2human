@@ -64202,10 +64202,6 @@ python3 -I experiments/opening-tempo-within-whale/render_report.py
 
 Expect `VERDICT: REPLICATED_BOTH`, `S19A_FOCAL_BY_IDN_TYPE` `n=1288` (`10/13` dates scored, `Delta_MAE = +0.073758`, `beta = +0.605776`, `p_null = 0.0050`), `S01_NAMED_BY_IDN_TYPE` `n=2782` (`49/56` dates scored, `Delta_MAE = +0.044005`, `beta = +0.555126`, `p_null = 0.0050`), and `CHECK PASS` (`max_det_diff = 3.553e-15 < 1e-9`). Fixed seeds, no manual steps.
 
-## Companion depth and next-hour GPS travel
-
-[T-3939](../theories/failed/companion-depth-travel.md) · [Plan](recheck-companion-depth-travel/plan.md) · [Results and replay](recheck-companion-depth-travel/README.md). Adding companion pressure raised median error from 0.260 to 0.293 m/s on 81 near cases. Run the scorer and independent checker with the two pinned input files in INPUT_DIR, as described in the results.
-
 ## T-3170 Who makes the rows that look like codas
 
 [Result](../discoveries/coda-makers.md) · [plan](coda-makers/plan.md) · [program](coda-makers/makers.py) · [second program](coda-makers/second.py) · [checks after the score](coda-makers/after.py) · [picture](coda-makers/figure.py) · [clicks to look at](coda-makers/sets.csv) · [sound files with SHA-256](coda-makers/sound.csv) · [outputs](coda-makers/results)
@@ -65094,6 +65090,10 @@ Use Python 3.11+, NumPy, SciPy and scikit-learn with the pinned S07 WAV director
 python -I -B -X utf8 experiments/recheck-s07-forward-first-click-cross-phase-attribution/score.py WAV_DIR RETAG_CSV PRIVATE_CASES_JSON
 python -I -B -X utf8 experiments/recheck-s07-forward-first-click-cross-phase-attribution/check.py WAV_DIR RETAG_CSV PRIVATE_CASES_JSON
 ```
+
+## Companion depth and next-hour GPS travel
+
+[T-3939](../theories/failed/companion-depth-travel.md) · [Plan](recheck-companion-depth-travel/plan.md) · [Results and replay](recheck-companion-depth-travel/README.md). Adding companion pressure raised median error from 0.260 to 0.293 m/s on 81 near cases. Run the scorer and independent checker with the two pinned input files in INPUT_DIR, as described in the results.
 
 ## Training-date agreement
 
