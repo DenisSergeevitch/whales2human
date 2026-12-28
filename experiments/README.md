@@ -64352,7 +64352,7 @@ columns matched to 1e−10. This checks arithmetic on the same dates.
 
 ### T-4130 · Edge vs. interior interval ratio ln(mean_edge / mean_interior) across four ocean catalogues (Exploratory)
 
-[Result](../theories/current/cross-ocean-coda-edge-vs-interior-ratio.md) · [plan](cross-ocean-coda-edge-vs-interior-ratio/plan.md) · [scorer](cross-ocean-coda-edge-vs-interior-ratio/score.py) · [stdlib verifier](cross-ocean-coda-edge-vs-interior-ratio/check.py). Reuses pinned `S02`, `S782M` (`clean`, 33 `T-3340` duplicates excluded), `S01`, and `S03` outside the repository.
+[Result](../theories/failed/cross-ocean-coda-edge-vs-interior-ratio.md) · [plan](cross-ocean-coda-edge-vs-interior-ratio/plan.md) · [scorer](cross-ocean-coda-edge-vs-interior-ratio/score.py) · [stdlib verifier](cross-ocean-coda-edge-vs-interior-ratio/check.py). Reuses pinned `S02`, `S782M` (`clean`, 33 `T-3340` duplicates excluded), `S01`, and `S03` outside the repository.
 
 ```bash
 python3 -I experiments/cross-ocean-coda-edge-vs-interior-ratio/score.py --self-test
