@@ -8,9 +8,10 @@
 python3 -I experiments/alaska-diel-solar/score.py --self-test
 python3 -I experiments/alaska-diel-solar/score.py
 python3 -I experiments/alaska-diel-solar/check.py
+python3 -I experiments/alaska-diel-solar/exploratory_same_hour.py
 ```
 
-Expect: `SELF-TEST: ALL 4 PASSED`; `VERDICT: INCONCLUSIVE`, `P1 n_days=3573, n_blocks=525, rel_pct=+7.02% [+2.28, +11.81], p_block=0.00460`, `OR_sun=1.1241 [1.0404, 1.2146]`, `OR_noon=1.0652 [0.9893, 1.1468]`, `P2 combined discordant=+8.45% [+4.24, +12.67], p_block=0.00020`, `without_CB=+17.84%`; `check.py` → `VERIFY: PASS` (Spencer vs NOAA `diff=2.178e-03`, exact replay `max_abs_diff=2.776e-17`).
+Expect: `SELF-TEST: ALL 4 PASSED`; `VERDICT: INCONCLUSIVE`, `P1 n_days=3573, n_blocks=525, rel_pct=+7.02% [+2.28, +11.81], p_block=0.00460`, `OR_sun=1.1241 [1.0404, 1.2146]`, `OR_noon=1.0652 [0.9893, 1.1468]`, `P2 combined discordant=+8.45% [+4.24, +12.67], p_block=0.00020` (confounded by fixed midnight dip: fixed-clock null `+3.63%` pooled / `+4.00%` per-site), `without_CB=+17.84%`; `check.py` → `VERIFY: PASS` (Spencer vs NOAA `diff=2.178e-03`, exact replay `max_abs_diff=2.776e-17`); exploratory same-`(site, TST hour)` day-centered `+4.71% ± 1.77% [+1.23, +8.14], p_wald=0.0078` (raw `+16.32% ± 7.42%`).
 
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 

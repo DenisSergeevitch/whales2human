@@ -78,30 +78,43 @@ def main() -> None:
     ax.grid(True, axis="x")
     ax.legend(fontsize=7.8, loc="upper right", frameon=True, framealpha=0.95)
 
-    # (c) P2 discordant-hour solar test inside fixed 12-h clock halves
+    exp = json.loads((root / "exploratory_same_hour.json").read_text(encoding="utf-8"))
+
+    # (c) P2 vs fixed-clock null P2 & post-review exploratory same-(site, TST hour) check
     ax = axes[1, 0]
-    p2_items = [
-        ("Summer\nmidnight half\n(TST ∉ [6,18))\n1,909 d", summary["P2_discordant_solar"]["summer_midnight_half"], "#d97706"),
-        ("Winter\nnoon half\n(TST ∈ [6,18))\n1,462 d", summary["P2_discordant_solar"]["winter_noon_half"], "#2563eb"),
-        ("Combined\ndiscordant\n(fixed half)\n3,371 d", summary["P2_discordant_solar"]["combined_discordant"], "#7c3aed"),
+    p2_comb = summary["P2_discordant_solar"]["combined_discordant"]
+    fc_site = exp["fixed_clock_null_P2_site_specific"]["combined_discordant"]
+    same_ctr = exp["same_clock_hour_day_centered"]
+
+    labels = [
+        "Frozen P2\ncombined\n(confounded)\n3,371 d",
+        "Fixed-clock\nnull P2\n(same profile\nall year)",
+        "Same-(site,\nTST hour)\nday-centered\n(exploratory)",
     ]
-    x_pos = np.arange(len(p2_items))
-    vals = [x[1]["rel_pct"] for x in p2_items]
-    lo_err = [x[1]["rel_pct"] - x[1]["rel_ci_lo"] for x in p2_items]
-    hi_err = [x[1]["rel_ci_hi"] - x[1]["rel_pct"] for x in p2_items]
-    cols = [x[2] for x in p2_items]
-    bars = ax.bar(x_pos, vals, color=cols, alpha=0.82, width=0.58)
+    vals = [p2_comb["rel_pct"], fc_site["rel_pct"], same_ctr["weighted_rel_pct"]]
+    lo_err = [
+        p2_comb["rel_pct"] - p2_comb["rel_ci_lo"],
+        0.0,
+        same_ctr["weighted_rel_pct"] - same_ctr["weighted_rel_ci95"][0],
+    ]
+    hi_err = [
+        p2_comb["rel_ci_hi"] - p2_comb["rel_pct"],
+        0.0,
+        same_ctr["weighted_rel_ci95"][1] - same_ctr["weighted_rel_pct"],
+    ]
+    cols = ["#7c3aed", "#9ca3af", "#0f766e"]
+    x_pos = np.arange(len(labels))
+    bars = ax.bar(x_pos, vals, color=cols, alpha=0.85, width=0.55)
     ax.errorbar(x_pos, vals, yerr=[lo_err, hi_err], fmt="none", ecolor="#111827", elinewidth=1.8, capsize=4)
     ax.axhline(0, color="#6b7280", lw=1.0)
     ax.axhline(10, color="#dc2626", lw=1.0, ls="--", alpha=0.7)
     for b, v, hi in zip(bars, vals, hi_err):
-        y_txt = (v + hi + 0.9) if v >= 0 else (v - lo_err[vals.index(v)] - 2.3)
-        ax.text(b.get_x() + b.get_width() / 2.0, y_txt, f"{v:+.2f}%", ha="center", va="bottom", fontsize=8.8, fontweight="bold")
+        ax.text(b.get_x() + b.get_width() / 2.0, v + hi + 0.55, f"{v:+.2f}%", ha="center", va="bottom", fontsize=8.8, fontweight="bold")
     ax.set_xticks(x_pos)
-    ax.set_xticklabels([x[0] for x in p2_items], fontsize=8.3)
-    ax.set_ylim(-14, 24.5)
-    ax.set_ylabel("Sunlit − dark inside fixed 12-h clock half (%)")
-    ax.set_title("C. Discordant-hour test (clock half held fixed)")
+    ax.set_xticklabels(labels, fontsize=8.2)
+    ax.set_ylim(-2.5, 16.5)
+    ax.set_ylabel("Sunlit − dark relative contrast (%)")
+    ax.set_title("C. P2 fixed-clock confound & exploratory same-hour check")
     ax.grid(True, axis="y")
 
     # (d) Aligned to exact sunrise (n=3,553) and sunset (n=3,547)
