@@ -1,0 +1,10 @@
+pooled 50/120 net saved 15.005019 / 49.906879 shares N D zero saved 34.93578% 44.73208% 49.44995% 30.06603%
+early 41/68 net saved 8.418797 / 24.564310 shares N D zero saved 39.04631% 50.93786% 64.47104% 34.27248%
+near 41/68 net saved 13.546187 / 23.785217 shares N D zero saved 60.71175% 67.91842% 64.47104% 56.95213%
+H H 46/105 net saved 12.051154 / 45.539849 shares N D zero saved 35.55313% 53.80828% 47.46304% 26.46288%
+HF H 44/103 net saved 10.096079 / 43.584774 shares N D zero saved 32.64851% 51.70664% 46.52924% 23.16423%
+HF F 44/103 net saved 9.250493 / 41.949726 shares N D zero saved 31.15748% 49.56840% 46.52924% 22.05138%
+loss increase 0.845586 / 1.635048 = 51.71627%
+HR H 33/81 net saved 11.357693 / 39.310854 shares N D zero saved 34.63756% 47.97679% 44.00334% 28.89200%
+HR R 33/81 net saved 11.624021 / 38.553338 shares N D zero saved 35.52454% 48.16054% 44.00334% 30.15049%
+loss increase -0.266327 / 0.757516 = -35.15799%
