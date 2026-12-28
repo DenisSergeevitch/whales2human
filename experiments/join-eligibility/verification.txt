@@ -1,0 +1,12 @@
+{'B rows': 1423, 'B times': 8104, 'B starts': 1423, 'A times': 13259, 'no prior': 22, 'continuations': 6681, 'events': 1308, 'old events': 959, 'competitors past last mark': 974, 'entries at original events': 113384, 'entries': 128542, 'over horizon': 93}
+verified open events and prefix comparisons 1308 128542
+SciPy check 959 events max difference 1.1e-09, gains +0.06450131 -0.00141649 +0.04499376
+SciPy check 1308 events max difference 3.7e-10, gains +0.08125676 -0.00081986 +0.06031534
+verified optional competitors, event selection, tag and single-cutoff bounds 1308
+SciPy check 581 events max difference 1.5e-09, gains +0.04678588 -0.00374494 +0.02578220
+SciPy check 922 events max difference 5.8e-10, gains +0.06979872 -0.00198631 +0.04460972
+verified optional competitors, event selection, tag and single-cutoff bounds 922
+SciPy check 1041 events max difference 8.8e-10, gains +0.09002443 -0.00065631 +0.06917260
+{'deleted A rows': 154, 'B rows': 1423, 'B times': 8104, 'B starts': 1423, 'A times': 12276, 'no prior': 22, 'continuations': 6681, 'events': 1308, 'old events': 959, 'competitors past last mark': 974, 'entries at original events': 113384, 'entries': 128542, 'over horizon': 93}
+verified open events and prefix comparisons 1308 128542
+SciPy check 1308 events max difference 8.6e-10, gains +0.04398182 -0.00080999 +0.02930186

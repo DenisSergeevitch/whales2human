@@ -3,6 +3,7 @@
 Tables for [the result page](../../theories/failed/within-type-tempo-bimodality.md). @lebedevilya with Antigravity, corrected with an AI agent · [#3594](https://github.com/DenisSergeevitch/whales2human/pull/3594).
 
 - **Planned verdict:** `UNIMODAL_RUBATO`, the plan's name for under 10% on both counts. It does not show that calls have one tempo ([section 7](#7-added-after-scoring)).
+- **With each coda counted once it is `HETEROGENEOUS_OR_DATE_ARTIFACT`** ([corrected on 27 December 2026](../../theories/failed/within-type-tempo-bimodality.md#counted-again-each-coda-once)). Neither verdict is firm: 12 of 20 other seeds give the new one, 4,000 resamples the old one. All tables below are those of the first count, in which a coda on two tags counts twice.
 - **Frozen plan commit:** `cacf679c8` ([`plan.md`](plan.md))
 - **Framing:** Exploratory reanalysis of three familiar public coda catalogues ([S02](../../SOURCES.md#s02-pacific-codas), [S782M](../../SOURCES.md#s782m-mediterranean-dialects), [S01](../../SOURCES.md#s01-dominica-dialogues)). Does not change any discovery or the progress bar.
 - **Inputs (SHA-256 verified, never redistributed):**

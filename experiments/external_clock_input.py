@@ -21,8 +21,9 @@ RELEASE = dict(zip("106a 114b 119a 061b 078a 085a 090b".split(),
 TAGS = set(RELEASE) | set("091a 097a 100a 103a 115b 133a 134a 091b 100b".split())
 HERE = Path(__file__).parent
 READER = "6d3024d4c1286accfd717e5d11deb7fa92abad295d91fa4a39c1dba7f4b06c26"
+# The 29 rows of inputs.sha256 used here. Other studies can extend that manifest.
+ROWS = "7c0737943680b0745d6747b26b7516267ce4f155821cf188bc165861ceba996c"
 MANIFESTS = {
-    "inputs": "abfb251c4ff4c7c1f829f58b80ade22aa461e92de0a74318303d6a3f29e0c6a4",
     "dive-depth": "10a3b599520fbb55ba42a43ca9f1745fc32e05d160bcd2827b355e08265aab28",
     "may-audio": "79b905ad4ea01a7eb9f2bc1d3777592b3ef12242848f2f08089458058c8f8a86",
 }
@@ -37,8 +38,17 @@ def _checked(path, digest, limit=3_000_000):
     return raw
 
 
+def _numeric():
+    helper = HERE / "burst_input.py"
+    _checked(helper, READER, 100_000)
+    return runpy.run_path(str(helper))
+
+
 def _pins():
-    pins = {}
+    api = _numeric()
+    pins = api["manifest"]("inputs.sha256", {
+        "S01/sperm-whale-dialogues.csv", "S19A/dswp-2014-2016-retagged-maor-2025.csv",
+        *(f"S04/{stem}.xls" for stem in api["FILES"])}, ROWS)
     for stem, digest in MANIFESTS.items():
         raw = _checked(HERE / (stem + ".sha256"), digest)
         for h, name in map(str.split, raw.decode().splitlines()):
@@ -166,9 +176,7 @@ def _tags(root, pins):
 
 def _may(root, pins):
     # Reuse only the numeric BIFF reader. Its separate forecast uses rounded times.
-    helper = HERE / "burst_input.py"
-    _checked(helper, READER, 100_000)
-    api = runpy.run_path(str(helper))
+    api = _numeric()
     streams = {}
     for stem in api["FILES"]:
         name = f"S04/{stem}.xls"

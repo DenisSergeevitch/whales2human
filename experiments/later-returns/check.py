@@ -5,12 +5,18 @@ from collections import defaultdict
 from fractions import Fraction as F
 from hashlib import sha256
 from pathlib import Path
+import runpy
 from statistics import mean
 import sys
 
 import xlrd
 
 root = Path(sys.argv[1])
+# Pin only the 27 S04 rows. Other studies can extend the manifest.
+helper = Path("experiments/burst_input.py")
+assert sha256(helper.read_bytes()).hexdigest() == "6d3024d4c1286accfd717e5d11deb7fa92abad295d91fa4a39c1dba7f4b06c26"
+api = runpy.run_path(str(helper))
+books = api["manifest"]("inputs.sha256", {f"S04/{f}.xls" for f in api["FILES"]}, api["BASE"])
 records = defaultdict(dict)
 for file, pin, pick in (
     ("S01/sperm-whale-dialogues.csv",
@@ -35,12 +41,7 @@ for file, pin, pick in (
                     break
         records[name[:6], name][row] = (int(record["Whale"] or 0), marks)
 
-manifest = Path("experiments/inputs.sha256").read_bytes()
-assert sha256(manifest).hexdigest() == "1ecde7c4472add1346e79068863b1a4c961bf191d8286b2cd1065d9872b94404"
-for entry in manifest.decode().splitlines():
-    if "S04/" not in entry or not entry.endswith(".xls"):
-        continue
-    digest, path = entry.split()
+for path, digest in books.items():
     name = Path(path).stem
     if name.startswith("sw140b_") and int(name.split("_")[-1]) in [7, 8, 28, 30, 31, 33, 36, 38]:
         continue

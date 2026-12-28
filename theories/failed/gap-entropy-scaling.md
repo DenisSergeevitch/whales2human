@@ -10,7 +10,7 @@ Parents: [T-1762](../current/rhythm-universals.md) asked which gap of a coda is 
 
 `E` is the entropy of the gaps of a coda, divided by its largest possible value. It is 1 when all gaps are equal. Random gaps score higher when there are more of them. So the plan took away a baseline, `E_iid`: the mean `E` of 2,000 simulated codas with gaps drawn at random from the same group. The rest is `Delta_E`. For each day we fitted its slope on the logarithm of the number of gaps, and took the mean over days.
 
-The data are 32,161 codas of 12 groups in four known catalogues: [S02](../../SOURCES.md#s02-pacific-codas), [S782M](../../SOURCES.md#s782m-mediterranean-dialects), [S01](../../SOURCES.md#s01-dominica-dialogues) and [S03](../../SOURCES.md#s03-galapagos-codas). A 13th group, `S19A_FOCAL` from [S19A](../../SOURCES.md#s19a-retagged-deployment), overlaps S01 and is not in the counts.
+The data are 32,161 codas of 12 groups (417 of them counted twice, [see below](#counted-again-each-coda-once)) in four known catalogues: [S02](../../SOURCES.md#s02-pacific-codas), [S782M](../../SOURCES.md#s782m-mediterranean-dialects), [S01](../../SOURCES.md#s01-dominica-dialogues) and [S03](../../SOURCES.md#s03-galapagos-codas). A 13th group, `S19A_FOCAL` from [S19A](../../SOURCES.md#s19a-retagged-deployment), overlaps S01 and is not in the counts.
 
 ## The planned result
 
@@ -19,6 +19,19 @@ The data are 32,161 codas of 12 groups in four known catalogues: [S02](../../SOU
 - **`E` without the baseline:** 8 of 12 positive for the whole coda, 6 of 12 with the last gap dropped.
 
 The plan asked for 9 of 12 on the first line.
+
+## Counted again: each coda once
+
+*27 December 2026, [#4056](https://github.com/DenisSergeevitch/whales2human/pull/4056), after the result was known.* The program had removed only rows with the same gaps to a microsecond. A coda that two tags recorded has slightly different gaps on each, so it was counted twice. We left out 417 such rows of `S01_EC1` and 51 of `S19A_FOCAL` with the [list](../../tools/coda-pairs.md) of @lemonleks. `S01_EC2` has none. **The verdict, the counts of 8 and 11 of 12 and the class of every group stay.**
+
+| Group | Codas | Whole coda | Last gap dropped, 5 clicks or more |
+| --- | ---: | --- | --- |
+| `S01_EC1`, first count | 7,173 | -0.02284 [-0.03486, -0.01135], p .0005 | -0.03117 [-0.03597, -0.02617], p .0001 |
+| `S01_EC1`, each coda once | 6,756 | -0.02267 [-0.03385, -0.01155], p .0004 | -0.03654 [-0.04148, -0.03149], p .0001 |
+| `S19A_FOCAL`, first count | 1,353 | -0.01977 [-0.03593, -0.00401], p .0328 | -0.04291 [-0.06425, -0.02466], p .0005 |
+| `S19A_FOCAL`, each coda once | 1,302 | -0.02004 [-0.03645, -0.00415], p .0312 | -0.04856 [-0.07220, -0.02827], p .0002 |
+
+The slopes with the last gap dropped move most, but that is the simulated baseline and not the codas. Without the baseline the slope of `S01_EC1` is +0.00824 before and +0.00816 after. The mean over the 12 groups goes from +0.00235 to +0.00237 for the whole coda and from -0.01997 to -0.02042 with the last gap dropped. All other numbers on this page are those of the first count. The controls below were repeated for equal gaps, for codas of 5 clicks or more and with 4-click codas kept: all keep their sign, and every interval that left out zero still does. The runs with random gaps and with other seeds were not repeated. [All numbers](../../experiments/coda-copies-recount/numbers.md) · [rules](../../experiments/coda-copies-recount/plan.md)
 
 ## Constant evenness gives a negative slope too
 

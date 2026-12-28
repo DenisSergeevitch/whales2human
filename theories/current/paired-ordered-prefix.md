@@ -32,3 +32,5 @@ python -I -X utf8 experiments/recheck-paired-ordered-prefix/check.py retag.csv
 ```
 
 The separate checker reads the same pinned file, reconstructs candidate and target edges by scanning both recordings, and recomputes centered gap distances from paired differences. It verifies the 7 issued, 4 credited, zero acoustic disagreements, that both cue rules favor the cue wearer on all seven, and the reasons for all three endpoint exclusions in the registered and stricter runs. Add `--private path/to/misses.json` to the scoring command to reconstruct the complete audit list by CSV line. Keep that output outside the public tree.
+
+[Single-tag competing starts](../../experiments/entry-bits/README.md) · @alitsvin · [#4026](https://github.com/DenisSergeevitch/whales2human/pull/4026) · Keeping terminal windows on one tag per date left four dates with both starting roles. Eleven focal-first decisions shared six later starts. The paired result stands.

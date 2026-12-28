@@ -17,6 +17,8 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 ## Evidence on shared rhythm
 
+In [two overlapping rhythms](clock-order.md), a shared change of speed fits all 74 blocks when each call also gets its own stretch. With fixed rhythms and a twofold speed range, nine blocks fail. Next, constrain each tempo from earlier calls by localized emitters.
+
 [An unusually close match](record-match.md) changed eight of 64 choices between two personal clocks. Both changes with a candidate next came on 2 March. Even selecting from the caller's available shapes after seeing the answer could only tie recency, 18/64. Compare against recency as well as pace in independent localized trios.
 
 [Ordered coda prefixes](paired-ordered-prefix.md) gave four jointly credited next-wearer marks in seven issued opportunities, all from one reused encounter. The ordered and sorted rules agreed on all seven. Check independent pairing and cue disagreement before scoring the forecast. @SeiOkami [#3194](https://github.com/DenisSergeevitch/whales2human/pull/3194).
@@ -171,6 +173,14 @@ In the [one-second forecast](../../experiments/shared-tempo-audit/field-result.m
 raised log RMSE 10.71% on 161 marked returns. Screening sub-ms openings
 after scoring gave a 1.36% gain. An older opening still beat the current
 one on the comparable cases. Verify very short intervals against audio.
+
+At A's third click, @maximlafe ([#4009](https://github.com/DenisSergeevitch/whales2human/pull/4009))
+[forecast B's opening pace](../failed/return-opening-pace.md) conditional
+on a start within one second. Adding A's direction reduced mean absolute
+error from 53.13 to 50.46 ms across ten blocks. Repeating B's last pace
+gave 32.06 ms. The 2.67 ms gain reversed after omitting one case.
+With absolute instead of squared training loss, the two fits gave
+31.705 and 31.716 ms. The direction did not reliably improve prediction.
 
 At those same deadlines, [the middle click](../failed/second-click-forecast.md)
 ([#2914](https://github.com/DenisSergeevitch/whales2human/pull/2914), @weals-theater)
@@ -428,7 +438,7 @@ The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Pen
 
 [Avoiding a projected overlap](../failed/hawaii-phase.md) raised error on all three October minutes of [Hawaii pace](hawaii-pace.md). Nine more dates yielded no eligible pairs.
 
-On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md).
+On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md). *Corrected 27 December 2026 in [#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038):* 32 more two-tag copies had stayed in. Without them it is 24/213 vs 17/454 and 5/77 vs 4/91. On the already scored dates the close share is higher too, but [an excess is not shown](../../discoveries/paired-starts.md#public-label-population-check). Without 2015-03-02 it is [not shown on the development dates either](../../discoveries/paired-starts.md#how-far-the-p-can-be-trusted), once whole exchanges are the unit.
 
 [T02 · Cross-call pace change](../failed/third-pull.md) lost to shifted cues without the busiest date.
 The regular-opening control in [#1322](https://github.com/DenisSergeevitch/whales2human/pull/1322) is **inconclusive after correction**, not evidence that the association is split-five-specific. None of its 867 deduplicated F2 pairs is a genuine joint transition into regular-opening: ten static pairs are persistent and four have only one changing voice. Its static close count is compatible with the within-REC null (2 versus 4.164 expected; lower tail .089). A discriminating test still needs several independently localized encounters in which both voices actually change into the control rhythm. [Correction and replay](../../experiments/w03-regular-transition-plan.md).

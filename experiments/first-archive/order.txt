@@ -1,0 +1,4 @@
+pacific primary raw kept 24237 21077 {'untyped_or_size': 796, 'equal': 52, 'conflict': 0, 'coarse': 2276, 'year_only': 36}
+events compared, omitted 89 1
+raw, scaled 0.9117358154608333 0.8638329767447805
+scaled minus raw dropping each year -0.057612873590927996 -0.03805572508035386
