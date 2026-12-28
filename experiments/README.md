@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-4473 · Companion buzz × recipient inactivity](../theories/failed/buzz-receiver-gating.md) · [Frozen plan](buzz-receiver-gating/plan.md) · [Replay](buzz-receiver-gating/README.md). 2,139 forecasts across seven prior-exposed dates; gated cue fails gain and own-history comparator; future-cue control, local rotations, repair/exposure/coverage sensitivities and independent XDR/WLS check.
+
 [T-3922 · A Gulf tag recorded a played coda](../theories/current/gulf-playback.md) · [Plan](gulf-playback/plan.md) · [Replay](gulf-playback/README.md). Includes two tests of crossing-time feasibility, source pages and synthetic boundaries.
 
 [T-3915, pitch at the first buzz mark](s299r-buzz-opening-pitch/results.md) ([#3915](https://github.com/DenisSergeevitch/whales2human/pull/3915)), @antonakulov with OpenAI Codex. [Plan](s299r-buzz-opening-pitch/plan.md) and [open question](../theories/current/s299r-buzz-opening-pitch.md). Set CSV to the pinned external [S299R](../SOURCES.md#s299r-regular-search-trains) supplement. Use Python 3.12 or later with the standard library.
@@ -1257,6 +1259,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3326 · Check a missing click against a second recorder](ble-missing-middle/README.md) · [Result](../theories/current/ble-missing-middle.md). Rebuild 90 matched comparisons, replay 17 original files and [test overlapping clicks from separate dates](ble-missing-middle/replay-mixtures.md) on four deployments. [Test the echo alternative](ble-missing-middle/replay-echoes.md) against both Blake stations, two Mauritius scenes and marked tag returns. [Replay one ambiguous pair](ble-missing-middle/replay-isolated.md) with direction, time and pulse choice varied together.
 
+[T-3991 · Pairing pulse shapes](phase-products/README.md) · [Result](../theories/failed/phase-products.md) · [#3991](https://github.com/DenisSergeevitch/whales2human/pull/3991). Match three marked clicks between recorders, test proposed reflections and repeat with local background added.
+
 [T-3971 · Surface return from two local gaps](echo-spacing/README.md) · [Result](../theories/current/echo-spacing.md) · [#3971](https://github.com/DenisSergeevitch/whales2human/pull/3971). Recount T-3326 and check a sharp spacing bound with uncertain sample rates and depths. Standard library, no downloads.
 
 [T-2256 · Joint gaps on two recorders](paired-blackouts/README.md) · [Limits](../theories/failed/joint-gap-witness.md). Rebuild 133 planted pauses and selective losses on nine Blake dates, then test shifted clocks and earlier link cutoffs.
@@ -1278,6 +1282,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 [T-3935 · Mixed search click and phase calibration](../theories/failed/paired-search-overlap-phase-resolution.md) · [Plan](recheck-paired-search-overlap-phase-resolution/plan.md) · [Analysis and replay](recheck-paired-search-overlap-phase-resolution/README.md). Run the two commands in the analysis with the pinned local inputs. Expect 1,327 windows, zero joint passes and independent agreement.
 
 [T02 · Opening shape during a reply](recheck-s01-fresh-opening-shape/README.md) · [Plan](recheck-s01-fresh-opening-shape/plan.md). Replay with Python 3.11+, NumPy and the pinned S01 CSV using the score.py and check.py commands in the analysis. Expect 307 primary pairs and 49 distinguishable predictions.
+
+[T-4002 · Map Task reply retrieval](recheck-hcrc-reply-link-retrieval/README.md) · [Frozen plan](recheck-hcrc-reply-link-retrieval/plan.md). Run the scorer and independent checker with the pinned NXT ZIP. Expect 792/801 identical correct choices and Brier .056502 → .049554.
 
 [T-3978 · Interior-click compactness after the longer gap](recheck-s07-click-compactness/README.md) · [Frozen plan](recheck-s07-click-compactness/plan.md). Run score.py and check.py with the pinned WAV directory, retag CSV and private case path. Expect 11 acoustic pairs and an inconclusive result. The post hoc annotation-only replay gives 28 greedy pairs and a maximum of 32. See the report for commands and input pins.
 
@@ -1303,9 +1309,12 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T-3996 · Recent companion motion and a 20-second forecast](recheck-s06-paired-invariant-motion/README.md) · [Plan](recheck-s06-paired-invariant-motion/plan.md). Run score.py and check.py with the two S06 directories and the wear table as shown in the result. Expect 1,846 directional forecasts and a 0.157% gain.
 [T-1254 · Relative range on ADEON](recheck-adeon-differential-range-persistence/README.md) · [Frozen plan](recheck-adeon-differential-range-persistence/plan.md). Replay score.py and check.py with the three pinned CSVs and a private cases file as described in the result. Seven groups fall below the required eight; projection correction reverses 3/229 resolved comparisons beyond rounding.
+[T-3999 · Coda dispersion across dates](../theories/current/idcall-caller-dispersion.md) · [Frozen plan](recheck-idcall-caller-dispersion/plan.md) · [Replay](recheck-idcall-caller-dispersion/README.md#replay-and-limits). The six-call rule covers 2/16 pairs; use the pinned inputs to replay the descriptive contrast and independent check.
 [T-2256 · Search-click phase after a coda](../theories/current/coda-search-phase.md#replay) · [Frozen plan](recheck-coda-search-phase/plan.md). Rebuild the four spent Hawaiian click tables from pinned blobs. Expect 26 eligible opportunities, one matched shift and zero scorable interrupted pairs.
 
 [T-3264 · Forecasting a third number](../theories/current/before-third.md) · [Replays and timing matches](before-third/README.md). A shorter gap gave 10 first entries in 730 forecasts against 9 in 738. The rule lost on held-out dates overall.
+
+[T-3993 · Recent form rotation](recheck-recent-form-veto/README.md) · [Frozen plan](recheck-recent-form-veto/plan.md). Run the scorer with Python and NumPy and the independent SQLite checker on the pinned S19A CSV outside the repository. Expect 28 strict and 421 broad changeable targets; both decisions remain inconclusive. See the report for commands and limits.
 
 [T-1443 · Three-way wearer-form audit](recheck-wearer-repertoire/README.md) · [Frozen plan](recheck-wearer-repertoire/plan.md) · Reconstruct the original 145 corrected returns and the only eligible three-way comparison with two standard-library replays.
 
@@ -10270,6 +10279,8 @@ Expect 10 first rests and 21 returns, 31,028 seconds, 901 forecasts, no exceptio
 [T-2461 follow-up](../theories/current/return-to-rest.md#paired-catalogue-check--25-december-2026) · [Results and replay](recheck-paired-rest-gap/README.md#replay) · [Plan](recheck-paired-rest-gap/plan.md). The check uses the pinned S19A CSV, six S06 v2 sensor files and S1821W wear limits for the paired Dominica records. Both scripts compare the same eligible departures before adding the companion catalogue. The result is 0/16 filled gaps before departure and 1/16 after, on two reused dates with acoustic alignment.
 
 ## Order of search clicks on a tag
+
+[T-4003 · Order inside one coda](coda-imprint/README.md) · [Plan](coda-imprint/plan.md) · [Replay](coda-imprint/README.md#replay) · [Result](../theories/failed/coda-imprint.md). A planted search trace needed about 2.59 times its fitted amplitude to reach 60% on 430 schedules.
 
 [T-2648 findings](../discoveries/click-imprint.md) · [Inputs, commands and checks](click-imprint/README.md) · [Paired forecast](click-imprint/plan.md) · [Reversing gaps](click-imprint/order-plan.md). Expect four complete paired dates, then 1,610 of 2,445 choices right on nine other dates. [Moving only the faster component](click-imprint/bands.md) reduces accuracy to 50.20% at 0.9 Hz. The [time search](click-imprint/README.md#finding-the-time-of-a-train) recovered 9/12 shared offsets with early calibration and 2/12 without. The [mixed-list follow-up](click-imprint/mixed.md) covers 1,327 windows on the five reused dates. The [rising-tag control](click-imprint/phase-free.md) compares 44 and 43 codas on 106a. A [Norwegian check](click-imprint/paths.md) shows how different producers can give the same 73 arrival pairs on two lists. [Check against regular-click intervals](click-imprint/intervals.md) with S429C and S2648R. Expect 44/44 vs 35/44 at the first mark. [Clock from ship signals](click-imprint/pings.md), same files. Expect 45/45 on the selected tenth and 36/45 on all signals. [Rebuild both comparisons without OSF](click-imprint/review.md) from clall.txt and two small tables. On 18 July 2005 [locate attributed slow clicks](click-imprint/attribution.md) and recheck two depth forecasts. Expect three complete rows, 39 SC starts and a 27.37 m increase in mean absolute error. [Check printed names](click-imprint/illustration.md#replay) on three Dominica dates. Expect 19/45 agreements against 34/45 choosing b.
 
@@ -35175,6 +35186,7 @@ movement score changed.
 
 ## Regular clicking on both sides
 
+[Pursuit gaps and return to search](recheck-pursuit-gap-search-recovery/README.md) · [Frozen plan](recheck-pursuit-gap-search-recovery/plan.md). From the root run `python -I -X utf8 experiments/recheck-pursuit-gap-search-recovery/score.py DATA_SHEET_1_ZIP MTAB_RD` and the corresponding `check.py` with the same inputs.
 [T-795 plan](split-budget-plan.md) · [Report](../theories/current/split-budget.md).
 Set `$D` to a private directory outside the checkout. Use
 [S101B Data Sheet 1](../SOURCES.md#s101b-buzz-tables) and

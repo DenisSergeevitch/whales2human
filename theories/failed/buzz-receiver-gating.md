@@ -1,0 +1,9 @@
+# T-4473 · Companion feeding-buzz forecast gated by recipient inactivity
+
+**Status: not supported (exploratory reused data).** A companion's newly marked buzz-positive minute might forecast a recipient's upcoming buzz specifically following two recipient minutes without marked starts. A meaningful state interaction should improve out-of-date prediction beyond common cue, both animals' prior movements/history and the recipient-only baseline.
+
+[Frozen plan](../../experiments/buzz-receiver-gating/plan.md) · [Results and controls](../../experiments/buzz-receiver-gating/README.md) · [PR #4473](https://github.com/DenisSergeevitch/whales2human/pull/4473)
+
+On seven previously exposed Norwegian dates (S148M/S160W), 2,139 directional forecasts, gating improved Brier .15886893→.15842906, only 0.277% relative versus required 1%; recipient-only .15834252 was better; 5/7 positive dates versus required 6. Five supported dates; 7/7 overlapping training fits positive interaction slopes. None of 199 local rotations matched the small gain, not an exact randomization test. Original flags reverse the gain; strict pre-exposure and chart-only panels under-supported; common future-cue subset has future G outperform past G and past G worsens joint baseline. Nonoverlap subset 2.219% gain but only 3 supported dates and worse than R. Two independent binary readers, dictionary enumeration and augmented least squares match all primary rows and scores; exact replay.
+
+No inference that whales fail to respond or that the interaction is absent, nor evidence of shared semantic meaning. Minute-scale attached-tag annotation, unknown reception, uncertain proximity, prior-exposed dates, dependent forecasts and exposure/repair sensitivity. New independent pairs with verified arrivals, actual activity state, synchronized motion and prey field needed. No discovery changed.
