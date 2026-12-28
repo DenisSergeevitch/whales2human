@@ -7511,3 +7511,6 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 
 2026-12-28 · @ormeilu · [#4353](https://github.com/DenisSergeevitch/whales2human/pull/4353) · No discovery changed. [T-4353](experiments/blake-crossings/README.md) finds two changes in forecast gain at one apparent crossing. Neither has independent source verification, and the echo exclusions depend on position error. No progress check changes.
+
+2026-12-28 · @sliday with Gemini · [branch `research/s590z-3d-path-decomposition`](https://github.com/sliday/whales2human/tree/research/s590z-3d-path-decomposition) · No discovery changed and the progress bar is unchanged. [DSWP 2014–18 3-D path decomposition](theories/current/s590z-3d-path-decomposition.md) ([plan](experiments/s590z-3d-path-decomposition/plan.md), `S590Z`, `3,262` pairs, `20` ind, `226` dives) replicates all `3/3` pre-registered geometric verdicts (`P1 = DISTANCE_DOMINATES_REPLICATED`: `depth_m` `68.1%` shorter path / `31.9%` faster speed; `P2 = CLOSER_SPACING`: `chord -0.000703` vs `tort -0.000109`; `P3 = PLAT_LONGER_DISTANCE`: `79.2%` longer path, `tort +0.0531`, `20.8%` slower speed), all horizontal-plane driven. Single-whale kinematics only; no listener claim.
+
