@@ -64360,4 +64360,4 @@ python3 -I experiments/cross-ocean-coda-edge-vs-interior-ratio/score.py --data-d
 python3 -I experiments/cross-ocean-coda-edge-vs-interior-ratio/check.py --data-dir "$D" --score-json "$D/t4130.json"
 ```
 
-Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"`, and `CHECK_PASS max_diff=3.469e-18`.
+Expect `SELF_TEST_PASS`, `verdict: "NOT_SUPPORTED"` (`S01` `0.0212`, `p = 0.0137` over `89` calendar dates), and `CHECK_PASS max_diff=0.000e+00`.
