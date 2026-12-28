@@ -1,0 +1,24 @@
+stratum	file_name	exchange_id	call_start_s	n_quiet	d_conf	d_ipi_ms	e_conf	e_ipi_ms	noise_verified_dual
+exploratory_reanalysis	PHR_B_13_200603_054500.x.flac	enc32_20200603_0558	834.7672	3	abstain		low	3.5000	0
+exploratory_reanalysis	PHR_B_13_200603_054500.x.flac	enc32_20200603_0558	854.0570	4	low	5.4200	low	3.1400	0
+exploratory_reanalysis	PHR_B_13_200603_054500.x.flac	enc32_20200603_0558	892.7896	2	abstain		abstain		0
+exploratory_reanalysis	PHR_B_13_200603_054500.x.flac	enc32_20200603_0558	900.8727	3	low	3.7600	low	7.1400	0
+exploratory_reanalysis	PHR_B_13_200603_054500.x.flac	enc32_20200603_0558	906.9058	5	low	9.6800	low	8.7200	0
+exploratory_reanalysis	PHR_B_13_200603_054500.x.flac	enc32_20200603_0558	1668.1332	3	low	6.3000	abstain		0
+exploratory_reanalysis	PHR_B_13_200607_214615.x.flac	enc33_20200607_2146	15.3206	4	low	9.2200	low	5.3400	0
+exploratory_reanalysis	PHR_B_13_200607_214615.x.flac	enc33_20200607_2146	24.6944	4	abstain		low	7.6000	0
+unopened_in_task	PHR_B_13_200611_223845.x.flac	enc34_20200611_2238	43.1673	3	low	3.7800	low	4.8000	0
+unopened_in_task	PHR_B_13_200611_223845.x.flac	enc34_20200611_2238	1684.0882	3	low	1.8000	low	6.1400	0
+unopened_in_task	PHR_B_13_200611_231615.x.flac	enc34_20200611_2316	768.3399	4	abstain		low	5.7800	0
+unopened_in_task	PHR_B_13_200611_231615.x.flac	enc34_20200611_2316	772.0029	3	abstain		low	1.9200	0
+unopened_in_task	PHR_B_13_200623_024615.x.flac	enc35_20200623_0246	1919.2159	2	abstain		abstain		0
+unopened_in_task	PHR_B_13_200623_024615.x.flac	enc35_20200623_0246	2232.5510	4	low	3.2200	low	4.3200	0
+unopened_in_task	PHR_B_13_200623_024615.x.flac	enc35_20200623_0246	2236.0277	3	low	4.3400	abstain		0
+unopened_in_task	PHR_B_13_200623_032345.x.flac	enc35_20200623_0323	69.6463	4	low	8.3400	low	1.9200	0
+unopened_in_task	PHR_B_13_200623_032345.x.flac	enc35_20200623_0323	181.1894	2	abstain		abstain		0
+exploratory_reanalysis	PHR_B_16_240315_144230.x.flac	enc51_20240315_1517	2073.0827	4	low	4.3800	low	4.5400	0
+exploratory_reanalysis	PHR_B_16_240315_144230.x.flac	enc51_20240315_1517	2074.7542	3	low	8.0800	low	7.3000	0
+exploratory_reanalysis	PHR_B_16_240315_144230.x.flac	enc51_20240315_1517	2181.0738	4	low	6.2400	low	2.1800	0
+exploratory_reanalysis	PHR_B_16_240315_144230.x.flac	enc51_20240315_1517	2184.3944	4	low	1.9200	low	6.3600	0
+unopened_in_task	PHR_B_16_240626_211230.x.flac	enc55_20240626_2112	806.3193	2	abstain		abstain		0
+unopened_in_task	PHR_B_16_240626_211230.x.flac	enc55_20240626_2112	1368.4658	3	low	8.9400	low	3.6600	0
