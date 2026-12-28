@@ -1,0 +1,41 @@
+{
+  "counts_by_kind": {
+    "bootstrap": 26,
+    "coefficients": 280,
+    "decoy": 12,
+    "events": 10,
+    "gain": 129,
+    "group_n": 116,
+    "groups": 13,
+    "loo": 39,
+    "mae": 516,
+    "mse": 516,
+    "pooled_mae": 52,
+    "pooled_mse": 52,
+    "predictions": 1137,
+    "relative": 13,
+    "rows": 13,
+    "sign": 13
+  },
+  "max_abs_discrepancy": {
+    "bootstrap": 5.717648576819556e-15,
+    "coefficients": 8.293365993949919e-14,
+    "decoy": 1.0055975149803054e-15,
+    "events": 5.551115123125783e-17,
+    "gain": 1.9317880628477724e-14,
+    "group_n": 0.0,
+    "groups": 0.0,
+    "loo": 1.6601303665098044e-15,
+    "mae": 4.5075054799781356e-14,
+    "mse": 8.526512829121202e-14,
+    "pooled_mae": 2.097627627151155e-14,
+    "pooled_mse": 1.1685097334179773e-14,
+    "predictions": 1.992850329202156e-13,
+    "relative": 1.5515366769136563e-13,
+    "rows": 0.0,
+    "sign": 0.0
+  },
+  "method": "independent CSV parsing, augmented least-squares, direct group sums, 2x999 decoys, 13 model panels including both LOO panels",
+  "scalar_checks": 2937,
+  "status": "pass"
+}
