@@ -1,0 +1,29 @@
+channel-blind independent exact-arithmetic check
+artificial_assertions=36
+artificial_failures=0
+inverse_range_bins=32
+arithmetic=integer_and_Fraction
+manifest_track_rows=43
+manifest_groups=43
+manifest_candidate_pairs=0
+manifest_smallest_positive_gap_us=41000
+manifest_date=2023-12-11 candidate_pairs=0 smallest_positive_gap_us=60000
+manifest_date=2023-12-18 candidate_pairs=0 smallest_positive_gap_us=None
+manifest_date=2023-12-19 candidate_pairs=0 smallest_positive_gap_us=41000
+labels_compared=0
+label_agreements=0
+label_disagreements=0
+rejections_checked=0
+rejection_agreements=0
+rejection_disagreements=0
+causal_fits_checked=0
+causal_fit_agreements=0
+causal_fit_disagreements=0
+invalid_fits=0
+decisive_exclusions_reconstructed=0
+forced_labels_compared=0
+forced_disagreements=0
+field_verdict=no_candidates
+zero_candidate_arithmetic_agreement=True
+fit_checks_available=0
+exclusion_checks_available=0
