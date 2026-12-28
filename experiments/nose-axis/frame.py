@@ -1,4 +1,4 @@
-"""One turn from tag to whale for as long as the tag stays where it is, in place of the published one. Rules 12 to 16, 19 and 20 of plan.md.
+"""One turn from tag to whale for as long as the tag stays where it is, in place of the published one. Rules 12 to 16, 19, 20 and 22 of plan.md.
 
 frame.py S06             works the turns out again: writes stays.csv and prints the checks
 In another program:      from frame import put_right;  d = put_right(loadmat(file), "sw16_133a")
@@ -9,6 +9,10 @@ In another program:      from frame import put_right;  d = put_right(loadmat(fil
                          compass repair of T-1613 first. There is no repair for 115b, leave it out: it says so on stderr.
                          Never put this pitch or head together with the published roll: the three no longer describe one
                          body, and a turn worked out from them is wrong (mix.py). Take A and M for that, or whole=True.
+Between two stays:       from frame import tilt;  low, high = tilt(loadmat(file), "sw15_090b")
+                         how far the nose points up, in degrees, for every sample. Within a stay both are the same. Between
+                         two they are read with the stay before and the stay after, so the seconds before the first dive of
+                         a stay are not lost. high <= -5 is a nose down by 5 degrees or more, whichever of the two holds.
 Needs NumPy and SciPy. About half a minute.
 """
 import csv
@@ -25,6 +29,7 @@ from axis import SIGN, beats, between, parts, table  # noqa: E402
 from repair import angles  # noqa: E402  the formulas behind the published angles, T-1613
 from slide import TYPICAL, UNSTEADY, dive, record, unit  # noqa: E402
 
+THIRD = {("sw15_090a", 33079.0), ("sw16_115a", 3329.0)}  # gaps after these stays: the tag sat in neither place, rule 23 (gaps.py)
 COLUMNS = "tag from_s to_s dives drifts off forward_x forward_y forward_z right_x right_y right_z up_x up_y up_z".split()
 
 
@@ -96,6 +101,20 @@ def put_right(d, tag, table_=None, whole=False, every=False):
         if whole:
             d["Aw"][k], d["Mw"][k] = Aw, Mw
     return d
+
+
+def tilt(d, tag):
+    """How far the nose points up in every sample of a loaded S06 record, in degrees, as (low, high). Only A is read, so the published frame does not matter.
+    Between two stays the tag moved at a moment that nobody knows. There the two are the readings with the stay before and with the stay after.
+    Both down by x: so is the nose for every place of the tag on the short way between the two. Both level: that proves nothing.
+    NaN: off the whale, all of 115b, and the gaps of THIRD, in which the tag sat in neither place (gaps.py)."""
+    up, t, s = unit(np.asarray(d["A"], float)), np.arange(len(d["A"])) / float(np.asarray(d["fs"]).item()), read(tag)
+    low, high = np.full((2, len(t)), np.nan)
+    for a, b, turns_ in [(a, b, [C]) for a, b, C in s] + [(b, c, [C, D]) for (_, b, C), (c, _, D) in zip(s, s[1:]) if (tag, b) not in THIRD]:
+        k = (t >= a) & (t < b)
+        x = [np.degrees(np.arcsin(np.clip(up[k] @ C[0], -1, 1))) for C in turns_]
+        low[k], high[k] = np.minimum(x[0], x[-1]), np.maximum(x[0], x[-1])
+    return low, high
 
 
 def study(path):

@@ -1,0 +1,5 @@
+# How often does a second direction repeat the same check?
+
+@alitsvin with Codex. Independently reconstruct the [peer selection](peer-plan.md) on all 670 held views at nominal clocks for gap, timing and pulse. Keep all other eligible views as possible peers regardless of their decisions. At unique time support, dual issue and identical partition, collapse reverse directions into one unordered edge within each date. Do not merge transitive chains.
+
+Report directed correct and wrong, reciprocal and one-way edges, distinct endpoints, and local correctness of both endpoints on dual and agreeing edges. Distinguish opposite verdicts from two wrong answers. For timing-only edges with a silent peer report abstention separately. Expect at least 90% of agreeing gap edges exact at both ends and strictly fewer edges with a wrong endpoint than dual issue without losing any both-exact edge. Empty support fails. Reused marks, shared catalogue construction and prior exposure limit interpretation to annotation consistency.

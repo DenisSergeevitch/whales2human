@@ -1,5 +1,7 @@
 # Did two regular sonar trains leave extra time between clicks?
 
+[Follow-up without phone 3](../../experiments/pacific-order/) retained all four close histories and B targets. Only two return orders resolved beyond 25 ms.
+
 [T02](shared-rhythm.md) · [#55](https://github.com/DenisSergeevitch/whales2human/pull/55) · @vezmenov · 2026-12-20
 
 **Inconclusive.** Only four forecasts qualified, all in one minute of

@@ -1,0 +1,18 @@
+-- up to 4.6 km, as tested with ships: 547 whales, 84 pairs in 14 runs of dates
+whales go along with 0.32 (-0.40 to 1.11) of the tide, mean of 100 to 200 m
+whales go along with 0.20 (-0.26 to 0.71) of the tide, strongest level below 50 m
+common speed of pairs 0.48 m/s (-0.17 to 0.64)
+    water 1 times mean of 100 to 200 m: gives 0.23 m/s, as strong as real pairs in 13.7%, without the heaviest run of dates 26.0%
+    water 1.5 times mean of 100 to 200 m: gives 0.32 m/s, as strong as real pairs in 20.3%, without the heaviest run of dates 33.8%
+    water 1 times strongest level below 50 m: gives 0.35 m/s, as strong as real pairs in 23.8%, without the heaviest run of dates 36.5%
+    water 1.5 times strongest level below 50 m: gives 0.50 m/s, as strong as real pairs in 54.8%, without the heaviest run of dates 57.1%
+    BY THE RULE: NOT SHOWN TO GO WITH THE TIDE | WATER ALONE STAYS POSSIBLE
+-- farther than 4.6 km, not tested: 498 whales, 62 pairs in 13 runs of dates
+whales go along with 0.58 (-0.04 to 1.21) of the tide, mean of 100 to 200 m
+whales go along with 0.38 (-0.02 to 0.78) of the tide, strongest level below 50 m
+common speed of pairs 0.30 m/s (-0.49 to 0.55)
+    water 1 times mean of 100 to 200 m: gives 0.26 m/s, as strong as real pairs in 45.5%, without the heaviest run of dates 57.7%
+    water 1.5 times mean of 100 to 200 m: gives 0.30 m/s, as strong as real pairs in 50.7%, without the heaviest run of dates 62.5%
+    water 1 times strongest level below 50 m: gives 0.34 m/s, as strong as real pairs in 53.8%, without the heaviest run of dates 63.3%
+    water 1.5 times strongest level below 50 m: gives 0.44 m/s, as strong as real pairs in 67.1%, without the heaviest run of dates 73.7%
+    BY THE RULE: NOT SHOWN TO GO WITH THE TIDE | WATER ALONE STAYS POSSIBLE

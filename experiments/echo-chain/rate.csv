@@ -1,0 +1,17 @@
+intervals,regime,miss,speed,minutes,parent,retained,worst_omission
+original,exclusive,0.05,0,128,127,0,0.000000
+original,exclusive,0.05,2,128,127,0,0.000000
+original,exclusive,0.35,0,128,44,0,0.000000
+original,exclusive,0.35,2,128,43,0,0.000000
+original,two,0.05,0,128,128,128,1.000000
+original,two,0.05,2,128,128,128,1.000000
+original,two,0.35,0,128,126,126,0.984252
+original,two,0.35,2,128,125,125,0.976378
+wide,exclusive,0.05,0,128,127,113,0.889764
+wide,exclusive,0.05,2,128,127,112,0.881890
+wide,exclusive,0.35,0,128,31,19,0.149606
+wide,exclusive,0.35,2,128,27,17,0.133858
+wide,two,0.05,0,128,128,128,1.000000
+wide,two,0.05,2,128,128,128,1.000000
+wide,two,0.35,0,128,127,127,0.992126
+wide,two,0.35,2,128,126,126,0.984252

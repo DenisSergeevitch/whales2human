@@ -1,0 +1,3 @@
+arm,attempts,planted,time_7,cap_7,pass_7,time_8,cap_8,pass_8,pass_starts,cap_starts,time_starts,unsupported,timing_miss,cap_miss,supported,timing_miss_omit_min,timing_miss_omit_max,cap_miss_omit_min,cap_miss_omit_max,supported_omit_min,supported_omit_max
+original,40,39,0,0,0,0,18,138,138,18,0,1,0,3,36,0,0,2,3,35,36
+joint,40,39,0,15,63,0,6,72,135,21,0,1,0,3,36,0,0,2,3,35,36

@@ -1,0 +1,124 @@
+frozen lower k from fit 0.715205:0.715205
+--- fit
+k oracle 0.715205:0.715205 MAE-ms oracle,fit-only,keep,flat 597.688 602.878 638.214 664.159
+k win closure vs keep,flat; >=50ms both 0.532679:1.000000 0.485253:1.000000 none
+k omit range 0.699945:0.758062
+Duet-TightPace bits 0.0388817 binOnly,exactOnly 16 0
+ contribute reversed,shrink,n,bits False False 89 -0.0931259
+ contribute reversed,shrink,n,bits False True 89 -0.0047415
+ contribute reversed,shrink,n,bits True False 20 -0.0080402
+ contribute reversed,shrink,n,bits True True 23 0.1447892
+ joint omit sw061b 0.0614488
+ joint omit sw078a 0.0345216
+ joint omit sw085a 0.0488208
+ joint omit sw090a 0.0574811
+ joint omit sw106a 0.0509074
+ joint omit sw114b 0.0637543
+ joint omit sw119a -0.0447619
+ max excess without approach sw061b003 626 627 629 628 1441.200 -4307.700 720.600 -720.600 1441.200
+cap sweep ms 0,500,1000,1500,2000,4000,8000 0.000 16.880 89.283 191.627 240.502 268.888 278.053
+extrema ms,sign changes 0.000 278.053 0
+ clipped past,future,n,ms False False 91 49.965
+ clipped past,future,n,ms False True 24 -83.003
+ clipped past,future,n,ms True False 29 224.665
+ clipped past,future,n,ms True True 15 0.000
+ flank omit sw061b 62 233.305
+ flank omit sw078a 149 246.781
+ flank omit sw085a 131 198.497
+ flank omit sw090a 147 204.956
+ flank omit sw106a 154 139.068
+ flank omit sw114b 154 196.298
+ flank omit sw119a 157 122.481
+min3 157 6 122.481
+noReuse 96 7 231.762
+--- later
+k oracle 0.574133:0.574133 MAE-ms oracle,fit-only,keep,flat 415.785 429.879 523.598 541.282
+k win closure vs keep,flat; >=50ms both 0.205145:1.000000 0.162232:1.000000 0.345173:0.866471
+k omit range 0.574133:0.622938
+Duet-TightPace bits 0.1944585 binOnly,exactOnly 5 0
+ contribute reversed,shrink,n,bits False False 11 -0.0631889
+ contribute reversed,shrink,n,bits False True 27 0.2035065
+ contribute reversed,shrink,n,bits True False 2 -0.0096721
+ contribute reversed,shrink,n,bits True True 4 0.0638129
+ joint omit sw091b 0.2418231
+ joint omit sw097a 0.2311048
+ joint omit sw100b 0.2455257
+ joint omit sw115b 0.0274332
+ joint omit sw133b 0.1799924
+ joint omit sw134a 0.2408716
+ max excess without approach sw134a001_10 3813 3814 3816 3815 646.100 -1563.800 323.050 -323.050 646.100
+cap sweep ms 0,500,1000,1500,2000,4000,8000 0.000 14.282 140.794 181.401 244.409 453.703 477.950
+extrema ms,sign changes -11.563 477.950 1
+ clipped past,future,n,ms False False 20 106.072
+ clipped past,future,n,ms False True 1 -28.210
+ clipped past,future,n,ms True False 4 103.539
+ clipped past,future,n,ms True True 2 0.000
+ flank omit sw091b 18 185.354
+ flank omit sw097a 26 62.026
+ flank omit sw100b 20 154.172
+ flank omit sw133b 21 288.526
+ flank omit sw134a 23 216.926
+min3 26 4 62.026
+noReuse 16 5 267.763
+--- retag
+k oracle 0.574133:0.574133 MAE-ms oracle,fit-only,keep,flat 415.785 429.879 523.598 541.282
+k win closure vs keep,flat; >=50ms both 0.205145:1.000000 0.162232:1.000000 0.345173:0.866471
+k omit range 0.574133:0.622938
+Duet-TightPace bits 0.1944585 binOnly,exactOnly 5 0
+ contribute reversed,shrink,n,bits False False 11 -0.0631889
+ contribute reversed,shrink,n,bits False True 27 0.2035065
+ contribute reversed,shrink,n,bits True False 2 -0.0096721
+ contribute reversed,shrink,n,bits True True 4 0.0638129
+ joint omit sw091b 0.2418231
+ joint omit sw097a 0.2311048
+ joint omit sw100b 0.2455257
+ joint omit sw115b 0.0274332
+ joint omit sw133b 0.1799924
+ joint omit sw134a 0.2408716
+ max excess without approach sw134a001_10 3906 3907 3909 3908 646.100 -1563.800 323.050 -323.050 646.100
+cap sweep ms 0,500,1000,1500,2000,4000,8000 0.000 14.282 140.794 181.401 244.409 453.703 477.950
+extrema ms,sign changes -11.563 477.950 1
+ clipped past,future,n,ms False False 20 106.072
+ clipped past,future,n,ms False True 1 -28.210
+ clipped past,future,n,ms True False 4 103.539
+ clipped past,future,n,ms True True 2 0.000
+ flank omit sw091b 18 185.354
+ flank omit sw097a 26 62.026
+ flank omit sw100b 20 154.172
+ flank omit sw133b 21 288.526
+ flank omit sw134a 23 216.926
+min3 26 4 62.026
+noReuse 16 5 267.763
+--- extra
+k oracle 0.547854:0.547854 MAE-ms oracle,fit-only,keep,flat 278.776 313.873 376.280 366.100
+k win closure vs keep,flat; >=50ms both 0.296223:1.000000 0.318999:0.964238 0.430866:0.725825
+Duet-TightPace bits 0.3296128 binOnly,exactOnly 2 0
+ contribute reversed,shrink,n,bits False False 1 -0.0281799
+ contribute reversed,shrink,n,bits False True 3 0.1840746
+ contribute reversed,shrink,n,bits True True 1 0.1737182
+cap sweep ms 0,500,1000,1500,2000,4000,8000 0.000 64.967 164.767 164.767 164.767 164.767 164.767
+extrema ms,sign changes 0.000 164.767 0
+ clipped past,future,n,ms False False 3 164.767
+min3 3 1 164.767
+noReuse 1 1 -403.300
+--- may
+k oracle 1.000000:1.000000 MAE-ms oracle,fit-only,keep,flat 926.259 1008.434 926.259 969.675
+k win closure vs keep,flat; >=50ms both none 0.805435:1.000000 none
+k omit range 0.927552:1.000000
+Duet-TightPace bits -0.1566513 binOnly,exactOnly 2 0
+ contribute reversed,shrink,n,bits False False 11 -0.0487488
+ contribute reversed,shrink,n,bits False True 10 -0.0668876
+ contribute reversed,shrink,n,bits True False 1 -0.0410149
+ joint omit sw140a -0.1823956
+ joint omit sw143a -0.1309071
+ max excess without approach sw140a_Coda_2 2 3 4 5 646.644 -1342.742 323.322 -323.322 646.644
+cap sweep ms 0,500,1000,1500,2000,4000,8000 0.000 -20.546 -48.499 -154.085 -303.068 -755.702 -872.834
+extrema ms,sign changes -872.834 0.000 0
+ clipped past,future,n,ms False False 6 1.959
+ clipped past,future,n,ms False True 5 -249.609
+ clipped past,future,n,ms True False 1 93.565
+ clipped past,future,n,ms True True 1 0.000
+ flank omit sw140a 7 -323.117
+ flank omit sw143a 6 14.947
+min3 13 2 -154.085
+noReuse 10 2 -324.513

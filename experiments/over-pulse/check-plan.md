@@ -1,0 +1,5 @@
+# Independent overlap partition replay
+
+@alitsvin with Codex. Reconstruct [the frozen comparison](plan.md) via the original #3479 reader, clock and confirmation functions, without duplicate repair. Check 56 development and 13 held confirmed overlapping views with no interval >1 s. The tracker result is known. These are spent, partly repeated recordings.
+
+Exclude in order other than two rows, over 16 clicks, duplicate nearest-even microsecond timestamps, then missing or invalid nth IPI (finite >2.72 ms, excluding 65535). Use decimal half-up ticks at 120 per ms. Enumerate subsets containing the first click and leaving ≥3 on each side. Require strictly interleaving spans. Compare group absolute deviation from lower pulse medians and absolute successive gap changes separately by exact integer totals. Abstain on tied optima. Compare with the frozen tracker (1.1, 0.6, 0.9) on original times. Require ≥half held views correct and more correct than either rival on each of at least two held dates. Report counts only. Insufficient coverage under the original 20/3 criterion precludes independent validation or caller inference.

@@ -398,7 +398,8 @@ def score(made_up):
         votes = [found[m] for m in ("course", "depth", "pace")]
         print(f"\nREADME sentence, {rule} (course, depth, pace: {', '.join(votes)}): "
               + ("stands" if votes.count("stands") >= 2 and "falls" not in votes else "does not stand as written"))
-    print("\"Falls\" means: at most half of the published gain is left once deployment and clock are taken out. It does not mean \"no memory\".")
+    # Changed on 2026-12-25. score.txt, printed before, ends with a looser sentence: "at most half of the published gain is left".
+    print("\"Falls\" means: the interval lies wholly below 0, or it includes 0 and its upper end is below half of the published gain, or it lies above 0 with that upper end and the forecast does not beat wrong days. It does not mean \"no memory\".")
 
 
 if __name__ == "__main__":

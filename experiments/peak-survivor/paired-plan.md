@@ -1,0 +1,5 @@
+# Does the apparent history advantage distinguish time direction?
+
+After seeing 97/151 correct from earlier visibility and 91/144 from later visibility in close windows, compare on identical windows. Keep only singletons where both [rules](history-plan.md) decide. Report both accuracies and remote-order baseline by arm, event and evening weighting, and counts of disagreements won by each. Repeat after excluding each evening. Treat later visibility only as a control.
+
+For the earlier rule alone, group decided windows by the two train lines and the same remote receiver within each arm. Keep groups where both predicted sides occur. Average correct fractions within each predicted side, then the two sides equally, then groups equally per night and nights equally. Under a fixed winner for a train pair and receiver this is exactly one half. Report sample size and abstain from a claim of changing visibility unless at least ten such groups across three evenings contribute. Shared local anchors and upstream selection prevent causal inference.

@@ -72,7 +72,8 @@ def child(log, hashes, program, *arguments):
             size = None if isinstance(path, int) else published.get(os.path.abspath(os.fsdecode(path)))
             if size is None:
                 return r
-            return os.stat_result((*r[:6], size, *r[7:10]), {n: getattr(r, n) for n in dir(r) if n.startswith("st_") and n != "st_size"})
+            held = "st_mode st_ino st_dev st_nlink st_uid st_gid st_size".split()  # in the first ten already, and Python 3.14 refuses them twice
+            return os.stat_result((*r[:6], size, *r[7:10]), {n: getattr(r, n) for n in dir(r) if n.startswith("st_") and n not in held})
         os.stat = stat
     sys.addaudithook(hook)
     sys.argv = [program, *arguments]

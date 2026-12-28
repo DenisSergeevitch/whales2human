@@ -1,0 +1,7 @@
+axes of the grid taken for east and north: long axis 154 degrees true, 0.59 m/s, short over long -0.34, strongest at 4.47 h
+angle between XI-axis and EAST at station 52: 31.99 degrees
+turned to true east and north:             long axis 122 degrees true, 0.59 m/s, short over long -0.34, strongest at 4.47 h
+second table, mean of 100 to 200 m:        long axis 119 degrees true, 0.60 m/s, short over long -0.39, strongest at 4.66 h
+second table, strongest level:             long axis 120 degrees true, 0.64 m/s, short over long -0.30, strongest at 4.46 h
+tides-necofs:                              long axis 128 degrees true, 0.61 m/s, short over long -0.40, strongest at 4.20 h
+tides-necofs-bottom:                       long axis 137 degrees true, 0.56 m/s, short over long -0.40, strongest at 3.55 h

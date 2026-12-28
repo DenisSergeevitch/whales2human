@@ -1,0 +1,13 @@
+shape,rule,kind,valid_before,valid_after,intact,changed,gains,losses,omit_min,omit_max
+A,absolute,echo,200,200,0,0,0,0,0,0
+A,absolute,other,200,200,0,0,0,0,0,0
+A,absolute,swap,200,200,0,0,0,0,0,0
+A,adaptive,echo,200,200,151,183,45,13,29,34
+A,adaptive,other,200,200,0,120,120,0,116,120
+A,adaptive,swap,200,200,6,171,165,0,161,164
+B,absolute,echo,200,200,187,4,0,183,-181,-179
+B,absolute,other,200,200,0,0,0,0,0,0
+B,absolute,swap,200,200,3,0,0,3,-3,-2
+B,adaptive,echo,200,200,165,181,32,16,13,18
+B,adaptive,other,200,200,0,117,117,0,113,117
+B,adaptive,swap,200,200,0,166,166,0,162,165

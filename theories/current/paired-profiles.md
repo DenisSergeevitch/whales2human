@@ -119,3 +119,10 @@ reflections at 2185 and 2187 plus their paired rows on b. Check 2184
 against independently localized tracks spanning the preceding and later
 series. Separate this within-recording question from any future
 test on new encounters. No change to the discovery table.
+
+## Pulse order within a coda
+
+[Across five reused dates](../../experiments/ipi-trace/README.md),
+centred spacing traces scored 59.3% against matched rivals and 55.0%
+after reversing candidates. Omitting 12 May 2016 reversed the advantage.
+Timing links provide event references only.

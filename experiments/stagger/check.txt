@@ -1,0 +1,18 @@
+Hawaii listed,with rows,no rows 50 32 18
+strict 644 15 12 14 14 1 3
+relaxed 766 17 12 23 23 1 8
+fit issues,complete,mirror,Duet-TightPace 333 221 159 0.0388817
+ disjoint,strict,min3,n,movable True False False 101 58
+ disjoint,strict,min3,n,movable True True True 80 49
+later issues,complete,mirror,Duet-TightPace 61 44 27 0.1944585
+ disjoint,strict,min3,n,movable True False False 30 14
+ disjoint,strict,min3,n,movable True True True 22 9
+retag issues,complete,mirror,Duet-TightPace 61 44 27 0.1944585
+ disjoint,strict,min3,n,movable True False False 30 14
+ disjoint,strict,min3,n,movable True True True 22 9
+extra issues,complete,mirror,Duet-TightPace 7 5 3 0.3296128
+ disjoint,strict,min3,n,movable True False False 3 2
+may issues,complete,mirror,Duet-TightPace 30 22 13 -0.1566513
+ disjoint,strict,min3,n,movable True False False 13 11
+ disjoint,strict,min3,n,movable True True True 13 11
+OK: joins, loss columns, knots, rotations, paired timing scores, mirror, support

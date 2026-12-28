@@ -1,0 +1,5 @@
+arm,placements,decisions,errors,high_a,high_b,stable_a,stable_b,accepted,residual,false_rejects,minimum,maximum,empty
+clean,1,15,0,15,15,15,15,15,0,0,15,15,0
+single371,18,270,0,270,270,270,270,270,0,0,15,15,0
+single555,18,270,0,270,270,270,270,270,0,0,15,15,0
+double,306,4590,4590,4590,0,4590,0,0,0,0,0,0,306

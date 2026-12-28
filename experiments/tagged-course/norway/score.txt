@@ -1,0 +1,22 @@
+$ python3 norway.py score TABLE.npz
+18 July 2005: 199a-199b +0.211, 199a-199c -0.063, 199b-199c -0.020 mean +0.043 
+12 September 2019: 255b-255c +0.295 mean +0.295 
+16 September 2019: 259a-259b -0.012 mean -0.012 
+29 August 2019: 241a-241b +0.462 mean +0.462 (together)
+1 July 2017: 182a-182b +0.016 mean +0.016 (far apart, no vote)
+5 July 2017: 186a-186b +0.179 mean +0.179 (far apart, no vote)
+2 September 2019: 244a-245a +0.539 mean +0.539 (far apart, no vote)
+three days +0.109, needed for yes +0.227, chance +0.027, p 0.2567
+without 12 September 2019 +0.015, needed +0.258. For no both below +0.05 and the pair that dived together above +0.227, it has +0.462
+-> UNCLEAR
+less the clock moved by 30 to 180 minutes: days [-0.045  0.118 -0.144], mean -0.023, needed +0.149 -> NOT SHOWN (read only after a yes)
+three far days +0.245, needed +0.262 -> NOTHING SAID (read only after a yes)
+without 18 July 2005 +0.142, needed +0.293 -> a yes rests on this day (read only after a yes)
+without 16 September 2019 +0.169, needed +0.263 -> a yes rests on this day (read only after a yes)
+Without a vote
+   clock wrong by -5 minutes: +0.168
+   clock wrong by -2 minutes: +0.121
+   clock wrong by +2 minutes: +0.100
+   clock wrong by +5 minutes: +0.131
+   without the mean course of each dive: -0.083
+   12 September with sw19_255d: 255b-255c +0.295, 255b-255d +0.036, 255c-255d +0.222

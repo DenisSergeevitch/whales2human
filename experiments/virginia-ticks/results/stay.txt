@@ -1,0 +1,4 @@
+slow: 363 trains with a later one on 76 days, same direction 52.3%, by chance 34.5%, stay +0.18 (+0.10 to +0.25)
+usual: 2340 trains with a later one on 162 days, same direction 37.7%, by chance 19.2%, stay +0.19 (+0.15 to +0.22)
+slow less usual -0.01 (-0.09 to +0.08)
+TEST A: IT MOVES LIKE THE WHALES

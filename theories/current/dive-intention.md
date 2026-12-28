@@ -42,6 +42,18 @@ with verified arrivals, compare both tempos at similar depths and
 stages of a dive. Check whether each training date can be left out
 without changing the forecast.
 
+[Earlier clock matches](../../experiments/stay-clock-support/) support
+the same second for nine of the twelve openings. Line 2061 has no
+earlier matches. The only remaining gain over B's descent, line 1532,
+relies on matches before a clock gap. Require independent alignment
+through the prediction time on new pairs.
+
+[Photographs of the two wearers](../../experiments/photo-clock-090/)
+recover the March 31 scores without matching clicks across tags.
+On a common camera clock sound and B's prior speed or depth both
+score 7/7, against 6/7 for speed alone. All seven fits depend on
+later dives. The camera used for each photograph is unknown.
+
 ## What the one-minute test added
 
 In the [one-minute forecast](one-minute-departure.md), six shallow windows ended in just two 30 m crossings on one date. The wearer had already tilted down before the first click in all six. The forecast missed its target. All six eligible openings on the later primary tags were slow, and the one fast opening on the alternate tags had no departure.
@@ -83,6 +95,8 @@ We found fast calls in the minute before [1 of 87 departures](../failed/fast-dep
 ## Proposed test
 
 [Brief slowing and recovery](descent-pause-resumption.md) used an earlier matched time on the same excursion. Thirteen pairs and six common placebos fell short of the required coverage. Both arms yielded zero joint pressure dips and recoveries.
+
+[When slowing had already begun](pause-age.md), only one of four pauses had an earlier match of the same age. Both missed recovery. Check for varied recovery outcomes and earlier comparable pauses before reserving new dates.
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.
 - At click five, compare openings under 500 ms with slower openings. Use a listener near the surface. Choose a measurable endpoint in advance, for example the onset of a sustained descent within 60 seconds that ultimately crosses 30 m. Fix the depth, duration, recovery and coverage rules before viewing the outcome.

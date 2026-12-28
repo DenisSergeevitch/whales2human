@@ -1,0 +1,12 @@
+# Separate recount (posthoc_recount.py)
+S04: gain -0.00300, bootstrap 95% [-0.00699, -0.00034], permutation p 0.724; likelihood momentum +0.63622, repeat last +0.71783, usual tempo -0.82209
+later dates: gain +0.00190, bootstrap 95% [-0.00062, +0.00366], permutation p 0.247; likelihood momentum +0.19321, repeat last +0.24953, usual tempo -0.85143
+planned criteria met: 1 yes, 2 no, 3 no, 4 no, 5 no, 6 yes; momentum passes: False
+development: 574 triples, 7 with a type change p2 to p1 holding 47.7% of the summed squared change; A n=574 e=+0.0090, B n=567 e=-0.0020, C n=561 e=-0.0869
+  C without one date: 16-04-2014 -0.096, 24-04-2014 -0.079, 29-04-2014 -0.094, 02-03-2015 -0.043, 19-03-2015 -0.115, 26-03-2015 -0.102, 31-03-2015 -0.075
+later dates: 157 triples, 4 with a type change p2 to p1 holding 88.7% of the summed squared change; A n=157 e=+0.0611, B n=153 e=-0.1407, C n=148 e=-0.2544
+S04: n=109 e=-0.2554
+S04 gain: all -0.00300; without clips 15 and 16 -0.00323 (102); without the two largest losses -0.00072 (76% of the loss)
+S04 gain of the one-type fit: all +0.06394; without the same two -0.00373
+placements of the nine disputed rows: 144144, gain -0.00323 to -0.00305
+momentum passes criterion 2 in any of these S04 rows as scored: False

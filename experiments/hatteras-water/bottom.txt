@@ -1,0 +1,2 @@
+P6: 13868 hours, mean speed 0.047 m/s
+P5: 13674 hours, mean speed 0.038 m/s

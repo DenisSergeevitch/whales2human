@@ -1,0 +1,10 @@
+2018, canyon and S6, 10 km, same hour: 2678 couples of 331 trains and 1183 whales, 47 days in 9 runs worth 2.5, the heaviest 56%
+    S6 or S7 with itself +0.48. False pairings: 61, spread 0.081, middle +0.006, 95% of them -0.12 to +0.17
+    without the heaviest run (25 days): false pairings 72, spread 0.133, 95% below +0.20
+2018, canyon and S6, 10 km, same moment: 413 couples of 137 trains and 408 whales, 34 days in 7 runs worth 2.7, the heaviest 52%
+    S6 or S7 with itself +0.53. False pairings: 20, spread 0.126, middle +0.064, 95% of them -0.16 to +0.26
+    without the heaviest run (20 days): false pairings 19, spread 0.183, 95% below +0.31
+2019-20, canyon and S6, 10 km, same hour: 105 couples of 28 trains and 50 whales, 11 days in 9 runs worth 5.3, the heaviest 30%
+    S6 or S7 with itself +0.62. False pairings: 70, spread 0.348, middle -0.114, 95% of them -0.68 to +0.44
+2019-20, slope and S7, 5.5 km, same hour: 23 couples of 14 trains and 16 whales, 8 days in 6 runs worth 4.9, the heaviest 27%
+    S6 or S7 with itself +0.33. False pairings: 3, spread 0.411, middle -0.066, 95% of them -0.52 to +0.43

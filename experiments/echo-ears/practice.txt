@@ -1,0 +1,63 @@
+practice: 29 moments, 29 with a published place. Peaks taken for echoes: G 402 of 1207, H 318 of 912, I 311 of 888, J 472 of 1150
+GHIJ, echoes as ears: 1 ways, scores 17522; 38 to 575 s, 52 lines, 4323 clicks, 9210 arrivals within 4 ms, middle miss 1.3 ms
+GHIJ, echoes as ears, mended numbers: 1 ways, scores 20579; 38 to 575 s, 57 lines, 4769 clicks, 17146 arrivals within 4 ms, middle miss 1.3 ms
+GHI, echoes as ears: 1 ways, scores 13042; 38 to 575 s, 41 lines, 3283 clicks, 7987 arrivals within 4 ms, middle miss 1.0 ms
+GHI, echoes as ears, mended numbers: 1 ways, scores 13690; 38 to 575 s, 44 lines, 3479 clicks, 8799 arrivals within 4 ms, middle miss 1.0 ms
+GIJ, echoes as ears: 1 ways, scores 9540; 38 to 575 s, 43 lines, 3698 clicks, 9012 arrivals within 4 ms, middle miss 1.0 ms
+GIJ, echoes as ears, mended numbers: 1 ways, scores 9622; 38 to 575 s, 43 lines, 3698 clicks, 9655 arrivals within 4 ms, middle miss 1.3 ms
+HIJ, echoes as ears: 1 ways, scores 7505; 38 to 575 s, 41 lines, 3369 clicks, 8382 arrivals within 4 ms, middle miss 1.0 ms
+HIJ, echoes as ears, mended numbers: 1 ways, scores 7577; 38 to 575 s, 43 lines, 3566 clicks, 8667 arrivals within 4 ms, middle miss 1.0 ms
+GHJ, echoes as ears: 1 ways, scores 8736; 38 to 573 s, 33 lines, 2726 clicks, 5474 arrivals within 4 ms, middle miss 1.3 ms
+GHJ, echoes as ears, mended numbers: 1 ways, scores 7662; 38 to 573 s, 29 lines, 2303 clicks, 5958 arrivals within 4 ms, middle miss 0.9 ms
+GH, echoes as ears, side told: score 4325; the third microphone, I, hears the clicks +48 ms beside the time (15 of 100 clicks above chance), their echoes -221 ms (14 of 100)
+GH, echoes as ears, side told, mended numbers: score 3888; the third microphone, I, hears the clicks +7 ms beside the time (18 of 100 clicks above chance), their echoes -259 ms (19 of 100)
+GI, echoes as ears, side told: score 2629; the third microphone, H, hears the clicks +6 ms beside the time (20 of 100 clicks above chance), their echoes -206 ms (23 of 100)
+GI, echoes as ears, side told, mended numbers: score 2811; the third microphone, H, hears the clicks -15 ms beside the time (22 of 100 clicks above chance), their echoes -261 ms (22 of 100)
+HI, echoes as ears, side told: score 2278; the third microphone, G, hears the clicks +12 ms beside the time (25 of 100 clicks above chance), their echoes +48 ms (19 of 100)
+HI, echoes as ears, side told, mended numbers: score 2324; the third microphone, G, hears the clicks -12 ms beside the time (9 of 100 clicks above chance), their echoes -9 ms (8 of 100)
+
+microphones, way: moments with a place of those with a published one | m off, middle (90 of 100 within) | east, north | depth inside the teams' range, of 100; below their middle, m
+  GHIJ full sound, depth searched                  27 of 29 |   311 (  326) |  +289  -113 |   0, +178
+  GHIJ full sound, depth told                      28 of 29 |    19 (   37) |    -8    -4 |  96,  +22
+  GHIJ echoes taken out, depth searched            29 of 29 |    12 (   26) |   -11    -2 |  79,  +32
+  GHIJ echoes taken out, depth told                28 of 29 |    21 (   45) |   -13    -5 |  96,  +22
+  GHIJ echoes as ears                              27 of 29 |    15 (   63) |   -13    +2 |  85,   +4
+  GHIJ echoes as ears, mended numbers              26 of 29 |    11 (   19) |    -3    +3 |  96,   -0
+  GHI  full sound, depth searched                   8 of 29 |   737 (  884) |  -679  +286 |   0, -230
+  GHI  full sound, depth told                      28 of 29 |  1490 ( 1535) | +1385  -538 |  96,  +22
+  GHI  echoes taken out, depth searched            20 of 29 |  1569 ( 1822) | -1462  +600 |   5, -210
+  GHI  echoes taken out, depth told                25 of 29 |    78 (  185) |   +34    -9 |  96,  +24
+  GHI  echoes as ears                              27 of 29 |    63 (   75) |   -57   +22 |  85,   +8
+  GHI  echoes as ears, mended numbers              26 of 29 |    12 (   21) |    -0    +6 |  96,   +1
+  GIJ  full sound, depth searched                   4 of 29 |  1026 ( 1122) |  +383  +952 |   0, -462
+  GIJ  full sound, depth told                      19 of 29 |  1175 ( 1363) |  +487 +1079 |  94,  +24
+  GIJ  echoes taken out, depth searched            23 of 29 |   445 (  588) |  -237  -365 |   0, -424
+  GIJ  echoes taken out, depth told                26 of 29 |    61 (  118) |   -48   -48 | 100,  +22
+  GIJ  echoes as ears                              27 of 29 |    26 (   43) |   -24   -18 | 100,   -1
+  GIJ  echoes as ears, mended numbers              26 of 29 |    12 (   21) |    -4    +3 |  96,   +2
+  HIJ  full sound, depth searched                  21 of 29 |   306 (  315) |  +286  -108 |   0, -455
+  HIJ  full sound, depth told                      27 of 29 |    22 (   45) |   -13    -6 |  96,  +22
+  HIJ  echoes taken out, depth searched            20 of 29 |    24 (   32) |   -22    +6 |   0, -488
+  HIJ  echoes taken out, depth told                29 of 29 |    23 (   54) |   -13    -6 |  96,  +23
+  HIJ  echoes as ears                              27 of 29 |    15 (   23) |   -12    +3 | 100,   -7
+  HIJ  echoes as ears, mended numbers              26 of 29 |    11 (   19) |    -3    +4 |  96,   -0
+  GHJ  full sound, depth searched                  14 of 29 |   734 (  889) |  -636  -360 |   0, +727
+  GHJ  full sound, depth told                      24 of 29 |  2888 ( 3135) | +2468 +1501 | 100,  +22
+  GHJ  echoes taken out, depth searched            26 of 29 |   630 (  841) |  -543  -308 |   0, +714
+  GHJ  echoes taken out, depth told                28 of 29 |   129 (  384) |  -111   -66 |  96,  +22
+  GHJ  echoes as ears                              26 of 29 |   136 (  226) |   +99   +76 |  96,   -8
+  GHJ  echoes as ears, mended numbers              26 of 29 |   437 (  679) |  +359  +262 | 100,   -1
+  GH   echoes as ears, side told                   26 of 29 |   105 (  250) |   +30   +66 |  92,  +10
+  GH   echoes as ears, side told, mended numbers   26 of 29 |   125 (  218) |  -117   -30 |  92,  +16
+  GI   echoes as ears, side told                   25 of 29 |    89 (  153) |   +44   -79 |  96,  -10
+  GI   echoes as ears, side told, mended numbers   25 of 29 |    86 (  102) |   +10   -17 |  92,   +5
+  HI   echoes as ears, side told                   24 of 29 |   324 (  595) |  -302  +106 |  67,  +45
+  HI   echoes as ears, side told, mended numbers   24 of 29 |   485 (  693) |  +450  -174 |  67,  -38
+
+RULE 1  three microphones, echoes as ears: 63 m off, 93 of 100 moments placed, asked for: 100 m or less and 80 or more: HELD
+RULE 2  the usual way with the full sound, in the better of two ways: 737 m off, 11.7 times as much, asked for: 2 times or more: HELD
+RULE 3  mended numbers: 12 m off instead of 63, asked for: two thirds or less: HELD
+RULE 4  depth inside the range of the four teams, 20 m of room on both sides: 85 of 100 moments, asked for: 80 or more: HELD
+practice, G, H and I slid against each other: best ways 20, 17, 14, 14, 13, 11, 8, 8. In truth 13042
+G, H and I in the first five minutes: 69 m off, with numbers learned on the other five minutes from all four microphones 23 m (over the surface 1515.3 m/s, G -5.4, H +5.0, I +1.3, J -0.9 ms late)
+G, H and I in the second five minutes: 57 m off, with numbers learned on the other five minutes from all four microphones 12 m (over the surface 1516.8 m/s, G -6.0, H +6.3, I +0.2, J -0.5 ms late)

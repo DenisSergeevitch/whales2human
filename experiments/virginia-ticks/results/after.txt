@@ -1,0 +1,13 @@
+double: 100 trains. Second beat against the first -2.55/-1.37/-0.16 dB. Its side delays differ from those of the first by 0.00/3.91/7.81 millionths of a second. Loudest later sound, 15 to 420 ms, -30.67/-25.83/-20.65 dB under the click (background -23.15/-18.29/-14.34). Spectrum centre 2.38/2.48/2.68 kHz, height -15.53/-10.20/-5.43, hours 0 to 12 UTC 93%
+slow, not double: 20 trains. Second beat against the first -15.54/-1.48/1.53 dB. Its side delays differ from those of the first by 3.91/7.81/526.17 millionths of a second. Loudest later sound, 15 to 420 ms, -29.13/-23.54/-11.97 dB under the click (background -24.29/-17.86/-12.03). Spectrum centre 2.36/2.51/3.21 kHz, height -18.60/-8.53/0.53, hours 0 to 12 UTC 75%
+usual: 110 trains. Second beat against the first -22.20/-17.10/-9.67 dB. Its side delays differ from those of the first by 3.91/15.62/478.91 millionths of a second. Loudest later sound, 15 to 420 ms, -18.46/-11.88/-5.84 dB under the click (background -21.78/-15.71/-11.62). Spectrum centre 3.09/3.72/4.65 kHz, height -7.62/-2.10/7.35, hours 0 to 12 UTC 54%
+likeness of the first beat between trains of different days, double: 0.80/0.90/0.96
+likeness of the first beat between trains of different days, slow, not double: 0.30/0.85/0.95
+likeness of the first beat between trains of different days, usual: 0.26/0.53/0.75
+double trains, delay between the beats against the interval: correlation +0.73, slope of the logarithms +0.42
+VAC2018-510 51 delay 4.00/4.25/4.38 interval 1.61/1.78/2.02
+VAC2019-510 49 delay 4.18/4.56/4.94 interval 1.66/2.00/2.29
+VAC2018-510 double, 76 trains, twice the depth 283 ms: greatest pieces of 5 ms at 268 ms (3.0 scatters, -36 dB), 272 ms (2.3 scatters, -37 dB), 22 ms (1.9 scatters, -37 dB), 262 ms (1.5 scatters, -38 dB)
+VAC2018-510 usual, 52 trains, twice the depth 283 ms: greatest pieces of 5 ms at 32 ms (8.4 scatters, -19 dB), 38 ms (7.6 scatters, -19 dB), 18 ms (6.3 scatters, -20 dB), 22 ms (5.2 scatters, -21 dB)
+VAC2019-510 double, 80 trains, twice the depth 343 ms: greatest pieces of 5 ms at 332 ms (6.6 scatters, -36 dB), 338 ms (3.6 scatters, -38 dB), 328 ms (3.1 scatters, -39 dB), 18 ms (2.1 scatters, -40 dB)
+VAC2019-510 usual, 58 trains, twice the depth 343 ms: greatest pieces of 5 ms at 58 ms (15.5 scatters, -22 dB), 32 ms (12.0 scatters, -23 dB), 52 ms (11.9 scatters, -23 dB), 28 ms (11.9 scatters, -23 dB)

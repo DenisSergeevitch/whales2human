@@ -1,0 +1,28 @@
+2022 428 rows 347 first {'0 direction': 241, '1 direction': 40, 'edge': 63, 'too close': 1, 'fit': 1} 1 scored
+2023 343 rows 288 first {'0 direction': 199, 'edge': 50, '1 direction': 37, 'fit': 1} 1 scored
+2024 308 rows 264 first {'edge': 48, '0 direction': 180, '1 direction': 32, 'fit': 2, 'too close': 1} 1 scored
+Pairs, dates, weeks: 3 3 3
+Independent expected 1.0 in 3 strata, pairs with another partner 0
+all 3 hits at -10 -5 0 0 0 1
+2022 1 hits at -10 -5 0 0 0 0
+2023 1 hits at -10 -5 0 0 0 1
+2024 1 hits at -10 -5 0 0 0 0
+sperm 3 hits at -10 -5 0 0 0 1
+recent 1 hits at -10 -5 0 0 0 1
+early {'++': 1, '-.': 1, '..': 1}
+sham {'++': 1, '--': 2}
+hit {'+-': 1, '--': 1, '-.': 1}
+earlier sham real 0 1 created lost 0 0
+later sham real 0 1 created lost 0 0
+no_echo sham real 0 1 created lost 0 0
+both_loss sham real 0 1 created lost 0 0
+C_loss sham real 0 1 created lost 0 0
+Difference, interval, leave-one-week range [0.333333 0.       1.       0.       0.5     ]
+Week n -10 -5 0
+2022-05-23 1 0 0 0
+2023-08-14 1 0 0 1
+2024-06-17 1 0 0 0
+Season recording onset A company B:past C:past recent -10 -5 0 signs(-10,-5,0)
+2022 20220526T142110Z 100.7 64.8 2 10:64 -135:73 0/5 2/8 0/6 4/5 -. -- --
+2023 20230817T172138Z 252.9 101.0 2 -110:46 -70:49 8/6 6/6 6/7 8/1 ++ ++ +-
+2024 20240622T004124Z 247.4 -97.9 2 -155:40 24:62 1/6 4/7 3/5 0/6 .. -- -.

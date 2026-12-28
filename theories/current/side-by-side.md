@@ -64,6 +64,8 @@ So we count it as a lead, not a finding.
 
 **The control also showed a trap.** In the added recordings, whales that never heard each other seem to follow each other by +0.022 (p = 0.022), with the same sign at all four offsets. The same moments with each half processed alone show nothing (−0.004). So it is enough that two whales share one recording. We did not test which step does it. The real pairs' +0.014 and the stricter recount's +0.027 are of that size, so neither is evidence of listening.
 
+A [separate detector check](../failed/pace-noise.md) held the archived tracks fixed. Restoring weak marks on both tracks added .00123 percentage points beyond the separate changes on 5,639 comparable forecasts. The stricter floor lost 1,119 scores. The cause of the mixed-recording slope remains open.
+
 ## Does the comparison find a push where none is possible?
 
 Added by @yesetsissenov in [#1728](https://github.com/DenisSergeevitch/whales2human/pull/1728), after the result was known. At another site the same beat, with a different comparison, gave p ≤ 0.05 far too often for whales that never met. So we asked this of the comparison used here. No new recording was opened.

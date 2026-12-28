@@ -1,0 +1,5 @@
+arm,attempts,planted,both,added,interior_missing,interior_ineligible,interior_timing,interior_cap,interior_pass,interior_separated,interior_hit,seven_missing,seven_ineligible,seven_timing,seven_cap,seven_pass,seven_separated,seven_hit,union_missing,union_ineligible,union_timing,union_cap,union_pass,union_separated,union_hit,restricted_missing,restricted_ineligible,restricted_timing,restricted_cap,restricted_pass,restricted_separated,restricted_hit,interior_hit_omit_min,interior_hit_omit_max,seven_hit_omit_min,seven_hit_omit_max,union_hit_omit_min,union_hit_omit_max,restricted_hit_omit_min,restricted_hit_omit_max
+first,38,37,70,54,74,0,0,3,71,71,0,0,12,0,12,124,124,32,0,11,0,12,125,125,33,0,11,0,13,124,124,33,0,0,31,32,32,33,32,33
+last,38,37,70,55,74,0,0,3,71,71,0,0,10,0,13,125,125,33,0,9,0,13,126,126,34,0,9,0,14,125,125,34,0,0,32,33,33,34,33,34
+interior,38,37,70,1,0,0,0,13,135,135,36,74,1,0,2,71,71,0,0,0,0,12,136,136,36,0,0,0,13,135,135,36,35,36,0,0,35,36,35,36
+random,38,37,0,28,33,0,0,15,100,100,23,115,4,0,1,28,28,0,0,4,0,16,128,128,33,0,4,0,16,128,128,33,22,23,0,0,32,33,32,33

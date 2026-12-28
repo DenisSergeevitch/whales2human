@@ -1,0 +1,15 @@
+# Does withholding unstable pulse ranks travel to other dates?
+
+Follow [the original rule](id-rankhold-plan.md) after seeing its sw090 results, the five-date timing study of #3327 and raw catalogue sizes. Of 45 paired recording/bout groups, only sw119 and sw091 outside sw090 have groups with ten or more raw links. These dates are new to this stability comparison only. S19A and #3074 pair the same observations. The prediction is a rank after a complete matched series, conditional on both recordings being available. No caller assignment, future behavior or inter-animal response is tested.
+
+Use all S19A links excluding sw090, order each by ascending tag name, verify both source lines and drop links involving a line appearing more than once anywhere in this catalogue for S19A. Group by the ordered pair of (Tag,REC,Bout) triples, not by tag alone. Within each group order by left start then left line. Label groups from zero by sorted raw tuple of strings before exclusions. Assign quarters by floor(4*index/remaining links). Apply the #3321 masked alignment including within-tag collisions across all records on that tag at 1 ms, IPI validity, completeness, strict forward eligibility and full one/two/three-group fit requirements unchanged. Refit from scratch in each group. Use local elapsed times only, no absolute clock joins. Report known-fault dates separately and show what remains without each date. Empty groups count in coverage.
+
+For each eligible series apply the original two-deletion test on the left, right and both tags. Compare both-stable ranks with all, single-side gates and the same number of largest minimum margins within each group. Report high counts, lost agreements and retained errors by group and date. Require at least two other dates with >=10 scored series each, both ranks retained per side and >=50% coverage on each qualifying date, zero retained disagreements and fewer than margin on at least one date without a reversal. Otherwise no demonstrated transfer. No tuning. Independent checks will cover eligibility, fitted ranks, measurement masks, prevalence or continuous error as support allows.
+
+## After seeing 21 scores from 156 measured series
+
+Account for every exclusion by date without changing the protocol. Of the measured rows, count separately those in groups below ten measured links, those within the first nine measured positions in longer groups, later ones with fewer than nine strictly earlier completed measurements on both tags, and any remaining fit failures. Compare coverage with nominal group size and report the entire funnel. This is diagnostic only.
+
+## Truncated sequence sensitivity
+
+The timing audit found one sequence with fewer reconstructed clicks than listed. Drop all linked pairs with either sequence truncated before fitting. Keep the primary collision exclusions, group and quarter definitions, and the same eligibility rules. Compare scored and jointly retained counts, disagreements and changes on common targets in affected groups. Diagnostic only.

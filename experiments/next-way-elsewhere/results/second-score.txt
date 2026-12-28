@@ -1,0 +1,35 @@
+Cape Hatteras: 279 forecasts, 191 with an outcome, in 72 recordings and 28 weeks
+  score: +0.412 (-2.633 to +3.457), worth 2.0 weeks
+  reading: too uncertain to tell
+  way without spin: +0.339 (-0.147 to +0.825), worth 5.4 weeks
+Charleston Bump: 4 forecasts, 4 with an outcome, in 3 recordings and 2 weeks
+  score: under 8 weeks, no slope, worth 1.6 weeks
+  way without spin: under 8 weeks, no slope, worth 1.4 weeks
+Gulf of Maine, second site: 50 forecasts, 32 with an outcome, in 17 recordings and 8 weeks
+  score: -0.848 (-13.619 to +11.923), worth 2.7 weeks
+  reading: too uncertain to tell
+  way without spin: -0.030 (-4.730 to +4.670), worth 2.3 weeks
+Jacksonville: 134 forecasts, 107 with an outcome, in 40 recordings and 13 weeks
+  score: -0.412 (-2.645 to +1.821), worth 4.2 weeks
+  reading: too uncertain to tell
+  way without spin: -0.228 (-2.464 to +2.008), worth 4.9 weeks
+Savannah Deep: 163 forecasts, 138 with an outcome, in 47 recordings and 19 weeks
+  score: -0.424 (-2.650 to +1.802), worth 4.4 weeks
+  reading: too uncertain to tell
+  way without spin: +0.156 (-0.583 to +0.896), worth 5.6 weeks
+Virginia Canyons: 1119 forecasts, 748 with an outcome, in 313 recordings and 40 weeks
+  score: +0.304 (-0.047 to +0.654), worth 15.9 weeks
+  reading: too uncertain to tell
+  way without spin: +0.286 (+0.033 to +0.539), worth 19.0 weeks
+Wilmington: 160 forecasts, 124 with an outcome, in 50 recordings and 25 weeks
+  score: +0.315 (-0.172 to +0.801), worth 6.4 weeks
+  reading: too uncertain to tell
+  way without spin: +0.345 (-0.171 to +0.860), worth 12.1 weeks
+Seven other places together: 1909 forecasts, 1344 with an outcome, in 542 recordings and 135 weeks
+  score: +0.226 (-0.004 to +0.457), worth 26.3 weeks
+  reading: too uncertain to tell
+  way without spin: +0.263 (+0.089 to +0.437), worth 41.6 weeks
+Northeast Channel: 2234 forecasts, 1156 with an outcome, in 594 recordings and 59 weeks
+  score: +0.089 (-0.133 to +0.311), worth 18.2 weeks
+  reading: too uncertain to tell
+  way without spin: +0.105 (-0.124 to +0.334), worth 18.1 weeks

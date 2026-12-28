@@ -164,3 +164,9 @@ interpretation [remains possible](https://github.com/DenisSergeevitch/whales2hum
 Neither quartet has a verified head count. See the [start guide](start-detection-guide.md)
 and [joint starts](joining-summary.md) for attribution limits. No
 claim about tag wearers, behavior, silence or what another whale heard.
+
+## Withholding unstable ranks
+
+@alitsvin · [#3663](https://github.com/DenisSergeevitch/whales2human/pull/3663) · The [follow-up](../../experiments/id-rankhold.md) required each rank to survive every deletion of up to two earlier series. It kept 11 of 21 second-bout comparisons, including one disagreement. Requiring stability only on tag a kept all eight disagreements.
+
+On [the remaining dates](../../experiments/id-ranktransfer.md), both stability and distance from the split retained the same ten comparisons. Preserving group rank counts forces all nine agreements. Only one date supplied ten or more tests before selection.

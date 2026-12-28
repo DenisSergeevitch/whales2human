@@ -1,0 +1,13 @@
+seven other places, a test on new weeks only, if they are like the scored ones (seed 7, 1000 tries)
+  50 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.25: yes  30%
+  90 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.25: yes  58%
+  140 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.25: yes  82%
+  200 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.25: yes  94%
+  240 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.25: yes  97%
+  300 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.25: yes  99%
+  50 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.19: yes  19%
+  90 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.19: yes  37%
+  140 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.19: yes  61%
+  200 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.19: yes  73%
+  240 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.19: yes  83%
+  300 new weeks, drawn from 1321 forecasts in 130 weeks, true slope 0.19: yes  90%

@@ -1,0 +1,98 @@
+POST HOC AFTER REVIEW: widened independent recount (1,000 draws each; seeds differ from score.py)
+
+== primary 20 ms ==
+cases 673 C=1 331 sum_p 335.94 R 0.985 CI 0.869 1.173 A1 True
+bins obs [192, 42, 83, 233, 479] exp [27.0, 108.0, 135.0, 268.0, 491.1]
+A2 n n=673 diff +1.0226 p 0.0010
+A2 dur n=673 diff -0.0685 p 0.1648
+A2 prior n=673 diff -0.1265 p 0.0060
+A2 ofirst n=673 diff +0.0151 p 0.7622
+A2 ltp n=628 diff -0.0335 p 0.5325
+A2 later n=673 diff +0.1228 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1265 CI -0.2258 +0.0148
+eligible 281 RD +0.0485 CI -0.0978 +0.1164 p1 0.8571 | E +0.0252 CI +0.0096 +0.0577 | MDE 0.1505 too weak | placebo -0.1455 CI -0.2657 +0.0797
+found passes: False
+
+== development dates ==
+cases 538 C=1 240 sum_p 253.67 R 0.946 CI 0.837 1.178 A1 True
+A2 n n=538 diff +1.0089 p 0.0010
+A2 dur n=538 diff -0.0376 p 0.3477
+A2 prior n=538 diff -0.1400 p 0.0090
+A2 ofirst n=538 diff -0.0282 p 0.5005
+A2 ltp n=508 diff -0.0419 p 0.5085
+A2 later n=538 diff +0.0000 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1400 CI -0.2017 +0.0047
+eligible 209 RD +0.0791 CI -0.0574 +0.1546 p1 0.9720 | E +0.0098 CI -0.0085 +0.0308 | MDE 0.1486 too weak | placebo -0.2251 CI -0.2985 +0.0005
+found passes: False
+
+== later dates ==
+cases 135 C=1 91 sum_p 82.27 R 1.106 CI 0.721 1.242 A1 True
+A2 n n=135 diff +1.2156 p 0.2997
+A2 dur n=135 diff -0.0888 p 0.0689
+A2 prior n=135 diff -0.0036 p 1.0000
+A2 ofirst n=135 diff +0.1088 p 0.2258
+A2 ltp n=120 diff -0.0450 p 0.7173
+A2 later n=135 diff +0.0000 p 1.0000
+A2 pass True ; date-clustered prior gap -0.0036 CI -0.2467 +0.2343
+eligible 72 RD -0.0037 CI -0.3056 +0.1500 p1 0.1269 | E +0.0698 CI +0.0275 +0.1332 | MDE 0.3317 too weak | placebo +0.1579 CI -0.2918 +0.5812
+found passes: False
+
+== without 2015-03-02 ==
+cases 410 C=1 227 sum_p 208.54 R 1.089 CI 0.937 1.201 A1 True
+A2 n n=410 diff +1.0642 p 0.0020
+A2 dur n=410 diff -0.0903 p 0.1099
+A2 prior n=410 diff -0.1199 p 0.0539
+A2 ofirst n=410 diff +0.0367 p 0.6873
+A2 ltp n=370 diff -0.0195 p 0.6663
+A2 later n=410 diff +0.1082 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1199 CI -0.2514 +0.0918
+eligible 168 RD +0.0277 CI -0.1578 +0.1292 p1 0.4026 | E +0.0369 CI +0.0082 +0.0725 | MDE 0.2133 too weak | placebo -0.0960 CI -0.2753 +0.2011
+found passes: False
+
+== drop cases with a mark under 1 ms ==
+cases 521 C=1 179 sum_p 264.69 R 0.676 CI 0.581 0.847 A1 False
+A2 n n=521 diff +1.0213 p 0.0090
+A2 dur n=521 diff -0.0996 p 0.0140
+A2 prior n=521 diff -0.1667 p 0.0020
+A2 ofirst n=521 diff -0.0083 p 0.9520
+A2 ltp n=492 diff -0.0306 p 0.6054
+A2 later n=521 diff +0.1052 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1667 CI -0.2498 +0.0012
+eligible 220 RD +0.0405 CI -0.0685 +0.1900 p1 0.7243 | E +0.0242 CI +0.0052 +0.0759 | MDE 0.1796 too weak | placebo -0.1598 CI -0.2964 +0.1203
+found passes: False
+
+== C counts only 1-20 ms ==
+cases 673 C=1 231 sum_p 325.78 R 0.709 CI 0.607 0.857 A1 False
+A2 n n=673 diff +1.0867 p 0.0140
+A2 dur n=673 diff -0.0979 p 0.0010
+A2 prior n=673 diff -0.1480 p 0.0010
+A2 ofirst n=673 diff -0.0093 p 0.8022
+A2 ltp n=628 diff -0.0476 p 0.3067
+A2 later n=673 diff +0.0740 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1480 CI -0.2213 -0.0288
+eligible 281 RD +0.0190 CI -0.0570 +0.1244 p1 0.4645 | E +0.0252 CI +0.0096 +0.0577 | MDE 0.1297 too weak | placebo -0.1316 CI -0.2378 +0.0755
+found passes: False
+
+== window 10 ms ==
+cases 673 C=1 226 sum_p 206.69 R 1.093 CI 0.938 1.321 A1 True
+A2 n n=673 diff +0.6198 p 0.1808
+A2 dur n=673 diff -0.0500 p 0.2318
+A2 prior n=673 diff -0.0648 p 0.0649
+A2 ofirst n=673 diff -0.0289 p 0.4266
+A2 ltp n=628 diff -0.0090 p 0.8691
+A2 later n=673 diff +0.1124 p 1.0000
+A2 pass True ; date-clustered prior gap -0.0648 CI -0.1734 +0.0270
+eligible 281 RD +0.0267 CI -0.1053 +0.1264 p1 0.9061 | E +0.0252 CI +0.0096 +0.0577 | MDE 0.1588 too weak | placebo -0.1066 CI -0.2380 -0.0123
+found passes: False
+
+== window 30 ms ==
+cases 673 C=1 413 sum_p 425.26 R 0.971 CI 0.923 1.060 A1 True
+A2 n n=673 diff +0.9787 p 0.0010
+A2 dur n=673 diff -0.0960 p 0.0030
+A2 prior n=673 diff -0.1829 p 0.0010
+A2 ofirst n=673 diff -0.0180 p 0.6474
+A2 ltp n=628 diff +0.0086 p 0.8631
+A2 later n=673 diff +0.0817 p 1.0000
+A2 pass False ; date-clustered prior gap -0.1829 CI -0.2805 -0.0625
+eligible 281 RD -0.0123 CI -0.1646 +0.0807 p1 0.3337 | E +0.0252 CI +0.0096 +0.0577 | MDE 0.1604 too weak | placebo -0.1508 CI -0.2760 +0.0768
+found passes: False

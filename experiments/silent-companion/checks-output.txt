@@ -1,0 +1,7 @@
+future cue: matched 4 departures 0; controls 17 departures 0; D 0.000000
+  2014-04-29: cues 0/2 controls 0/8 D 0.000000
+  2015-03-31: cues 0/2 controls 0/9 D 0.000000
+own coda: matched 1 departures 0; controls 3 departures 0; D 0.000000
+  2014-04-29: cues 0/1 controls 0/3 D 0.000000
+companion deeper than 10 m: cues 0/0
+companion at or above 10 m: cues 0/1

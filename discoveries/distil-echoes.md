@@ -111,7 +111,7 @@ A named echo can be taken out of the recording. [clean.py](../experiments/distil
 ## Next
 
 - **Read the copy of a far whale,** or leave it out by rule. That should take the 31 whales out of the picture of the depth, and it can be tested on new hours.
-- **A model for rough ground** beside islands, where the rock should smear a click as the waves do.
+- **A model for rough ground** beside islands, where the rock should smear a click as the waves do. The mud of the Gulf smears it, too: in the middle recording two thirds of what comes back come later than a copy of the click would ([T-3821](two-numbers.md)). This program takes only a plain copy out.
 - **Which whale called?** At one moment every whale near a microphone has its own delay of the echo. Whether that tells the caller is asked in [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247).
 
 ## Closest results, and thanks

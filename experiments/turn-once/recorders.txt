@@ -1,0 +1,4 @@
+Hatteras 2017-2018, AMAR381: 65 pairs, 9 days, likeness +0.57. its own ships, 20 stretches of 14 passages, 0.36: twice 0.70%; mean square 1.15%; middle 1.60%; passages drawn again: middle 1.2%, 95% below 8.4%, 5% or more in 14%
+Hatteras 2017-2018, AMAR381: 65 pairs, 9 days, likeness +0.57. ships of all four, 44 stretches of 29 passages, 0.73: twice 10.25%; mean square 49.62%; middle 42.85%; passages drawn again: middle 48.7%, 95% below 100.0%, 5% or more in 98%
+Hatteras 2017-2018, AMAR509: 6 pairs, 4 days, likeness +0.93. its own ships, 5 stretches of 5 passages, 0.89: twice 7.55%; mean square 8.62%; middle 8.92%; passages drawn again: middle 8.0%, 95% below 40.0%, 5% or more in 68%
+Hatteras 2017-2018, AMAR509: 6 pairs, 4 days, likeness +0.93. ships of all four, 44 stretches of 29 passages, 0.73: twice 7.92%; mean square 8.77%; middle 9.60%; passages drawn again: middle 8.0%, 95% below 12.6%, 5% or more in 93%

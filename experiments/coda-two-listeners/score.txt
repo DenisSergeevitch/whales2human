@@ -1,0 +1,138 @@
+1135 labelled codas, 18 tags, 12 whales; with usable depth 1059
+median depth {'a': 83.9, 'i': 6.7}
+
+== Part 1 · balance matched within 1 dB
+
+any depth: 64 pairs, 11 tags, 7 whales {'FORK': 36, 'PINCHY': 8, 'ATWOOD': 7, 'LAIUS': 6, 'TBB': 4, 'SAM': 2, 'TWEAK': 1}
+  noise 1 dB  broad 0.667  detail 0.935  difference +0.268, without one whale +0.257 to +0.301, whales above 0: 7/7
+  noise 2 dB  broad 0.625  detail 0.898  difference +0.273, without one whale +0.260 to +0.314, whales above 0: 7/7
+  noise 4 dB  broad 0.577  detail 0.822  difference +0.245, without one whale +0.227 to +0.284, whales above 0: 7/7
+edited sound, one coda with 8 dB tilt, noise 2 dB: broad 0.993, detail 0.529
+
+== Part 2 · depth
+
+2.1 both codas within 5 m: 31 pairs, 8 tags, 6 whales {'FORK': 17, 'PINCHY': 7, 'ATWOOD': 3, 'TBB': 2, 'TWEAK': 1, 'LAIUS': 1}
+  noise 1 dB  broad 0.697  detail 0.936  difference +0.239, without one whale +0.214 to +0.273, whales above 0: 6/6
+  noise 2 dB  broad 0.638  detail 0.879  difference +0.242, without one whale +0.213 to +0.285, whales above 0: 6/6
+  noise 4 dB  broad 0.579  detail 0.794  difference +0.215, without one whale +0.189 to +0.256, whales above 0: 6/6
+  time between the two codas, median 54 s; depth of the pairs, median 7.2 m
+2.2 within 5 m, within 600 s: pairs {'same': 3101, 'a-i': 927}; 4 whales with 5 of each
+  sort     a-i  same  excess
+  whale                     
+  ATWOOD  5.24  1.02    4.23
+  FORK    5.49  1.26    4.23
+  PINCHY  5.02  1.06    3.96
+  TBB     8.10  1.32    6.78
+  a-i minus same label, mean over whales +4.80 dB, without one whale +4.14 to +5.08
+2.2 more than 20 m apart, within 600 s: pairs {'same': 2238, 'a-i': 957}; 4 whales with 5 of each
+  sort      a-i  same  excess
+  whale                      
+  ATWOOD  10.66  2.41    8.25
+  LAIUS    1.66  1.60    0.06
+  SAM      5.07  1.94    3.13
+  TBB      5.91  1.93    3.98
+  a-i minus same label, mean over whales +3.86 dB, without one whale +2.39 to +5.12
+
+== Part 3 · five letters, Atwood, sw061b
+91 clips, 493 clicks. Same letter as the published table: 233 of 268
+letter   A   O   U    E    I
+label                       
+a       35  19  15  156   41
+i        0   0   2   16  209
+codas by most common letter
+letter  A  O  U   E   I
+label                  
+a       6  4  3  30   5
+i       0  0  1   2  40
+3.1 letters that mean i, from odd clips: ['I']; balanced accuracy on even clips 0.898 (46 codas)
+3.1 within 5 m, a-i: letters differ in 0 of 1 disjoint pairs (0 of 1 in all)
+3.1 within 5 m, same label: letters differ in 4 of 24 disjoint pairs (37 of 567 in all)
+3.2 balance matched, a-i: letters differ in 1 of 1 disjoint pairs (1 of 1 in all)
+3.2 balance matched, same label: letters differ in 9 of 34 disjoint pairs (65 of 267 in all)
+3.2 balance 6 dB or more apart, a-i: letters differ in 13 of 14 disjoint pairs (374 of 408 in all)
+3.2 balance 6 dB or more apart, same label: letters differ in 3 of 11 disjoint pairs (28 of 121 in all)
+3.3 i codas, clicks by letter
+letter      A  O  U   E    I
+overloaded                  
+clean       0  0  0  11  154
+overloaded  0  0  2   5   55
+overloaded clicks in a codas: 0 of 266
+3.4 letters from the published spectra keep 176 of 248 clicks on even clips = 0.710; needed .700; A, O, U found again: 0 of 36
+other whales, codas by most common letter
+letter         A   O  U   E    I
+whale   label                   
+FORK    a      0  16  3  40  123
+        i      1   0  1  12   97
+FRUIT   a      0   0  0  24    2
+        i      0   2  2   2    0
+JOCASTA a      0   0  0  40    8
+        i      0   0  0   7    1
+LAIUS   a      0   5  0   9    6
+        i      0   2  0   1    6
+NALGENE a      0   0  0   0    4
+PINCHY  a      0   2  0  50   26
+        i      0   0  0   0   62
+SAM     a      0   8  0  37    2
+        i      0   1  0   1    3
+SOPH    a      0   8  0   6    0
+        i      0   0  0   0   14
+SOURSOP a      0  10  0   0    0
+TBB     a      0   0  0  72   16
+        i      0   0  0  13   16
+TWEAK   a      1   1  1  10    0
+        i      0   0  0   1    1
+
+== After the score (not in the plan)
+direction learned on the other whales only
+  any depth: detail 58 of 64, mean over whales 0.812, by whale {'ATWOOD': '5/7', 'FORK': '35/36', 'LAIUS': '6/6', 'PINCHY': '8/8', 'SAM': '1/2', 'TBB': '2/4', 'TWEAK': '1/1'}
+    balance 43 of 64, mean over whales 0.695, by whale {'ATWOOD': '4/7', 'FORK': '24/36', 'LAIUS': '3/6', 'PINCHY': '7/8', 'SAM': '1/2', 'TBB': '3/4', 'TWEAK': '1/1'}
+  within 5 m: detail 28 of 31, mean over whales 0.897, by whale {'ATWOOD': '3/3', 'FORK': '15/17', 'LAIUS': '1/1', 'PINCHY': '7/7', 'TBB': '1/2', 'TWEAK': '1/1'}
+    balance 22 of 31, mean over whales 0.810, by whale {'ATWOOD': '3/3', 'FORK': '11/17', 'LAIUS': '1/1', 'PINCHY': '5/7', 'TBB': '1/2', 'TWEAK': '1/1'}
+
+same label aa, equal balance, any depth: 263 pairs, 12 tags, 7 whales {'ATWOOD': 88, 'FORK': 79, 'TBB': 33, 'PINCHY': 33, 'SAM': 20, 'LAIUS': 8, 'TWEAK': 2}
+  noise 1 dB  broad 0.663  detail 0.859  difference +0.195, without one whale +0.180 to +0.211, whales above 0: 7/7
+  noise 2 dB  broad 0.623  detail 0.799  difference +0.175, without one whale +0.165 to +0.190, whales above 0: 7/7
+  noise 4 dB  broad 0.580  detail 0.716  difference +0.135, without one whale +0.119 to +0.148, whales above 0: 7/7
+
+same label ii, equal balance, any depth: 151 pairs, 9 tags, 6 whales {'ATWOOD': 67, 'FORK': 44, 'PINCHY': 26, 'TBB': 11, 'LAIUS': 2, 'TWEAK': 1}
+  noise 1 dB  broad 0.669  detail 0.880  difference +0.211, without one whale +0.197 to +0.224, whales above 0: 6/6
+  noise 2 dB  broad 0.616  detail 0.790  difference +0.173, without one whale +0.162 to +0.184, whales above 0: 6/6
+  noise 4 dB  broad 0.567  detail 0.681  difference +0.114, without one whale +0.106 to +0.122, whales above 0: 6/6
+
+same label aa, equal balance, within 5 m: 147 pairs, 11 tags, 6 whales {'FORK': 59, 'ATWOOD': 53, 'PINCHY': 18, 'TBB': 10, 'SAM': 5, 'LAIUS': 2}
+  noise 1 dB  broad 0.602  detail 0.805  difference +0.202, without one whale +0.168 to +0.214, whales above 0: 6/6
+  noise 2 dB  broad 0.569  detail 0.726  difference +0.157, without one whale +0.134 to +0.165, whales above 0: 6/6
+  noise 4 dB  broad 0.541  detail 0.639  difference +0.098, without one whale +0.087 to +0.103, whales above 0: 6/6
+
+same label ii, equal balance, within 5 m: 133 pairs, 9 tags, 6 whales {'ATWOOD': 63, 'FORK': 38, 'PINCHY': 25, 'TBB': 4, 'LAIUS': 2, 'TWEAK': 1}
+  noise 1 dB  broad 0.674  detail 0.865  difference +0.191, without one whale +0.181 to +0.200, whales above 0: 6/6
+  noise 2 dB  broad 0.620  detail 0.776  difference +0.157, without one whale +0.150 to +0.164, whales above 0: 6/6
+  noise 4 dB  broad 0.569  detail 0.670  difference +0.101, without one whale +0.096 to +0.107, whales above 0: 6/6
+I means i, other whales with 5 codas of each label
+         i_as_I  a_not_I      a      i  balanced
+FORK       0.87     0.32  182.0  111.0      0.60
+FRUIT      0.00     0.92   26.0    6.0      0.46
+JOCASTA    0.12     0.83   48.0    8.0      0.48
+LAIUS      0.67     0.70   20.0    9.0      0.68
+PINCHY     1.00     0.67   78.0   62.0      0.83
+SAM        0.60     0.96   47.0    5.0      0.78
+SOPH       1.00     1.00   14.0   14.0      1.00
+TBB        0.55     0.82   88.0   29.0      0.68
+mean over whales 0.690
+a codas written I, of all with a depth
+  under 20 m: ATWOOD 5/5, FORK 112/125, JOCASTA 3/3, LAIUS 3/3, PINCHY 21/35, TBB 9/10, TWEAK 0/1 | all 153/182
+  20 to 40 m: ATWOOD 3/9, FORK 10/13, JOCASTA 0/2, LAIUS 1/2, PINCHY 0/2, SOURSOP 0/1 | all 14/29
+  40 m or more: ATWOOD 9/194, FORK 0/43, FRUIT 0/22, JOCASTA 5/43, LAIUS 2/15, NALGENE 4/4, PINCHY 1/33, SAM 2/38, SOPH 0/14, SOURSOP 0/9, TBB 1/37, TWEAK 0/12 | all 24/464
+i codas written I, of all with a depth
+  under 20 m: ATWOOD 128/140, FORK 93/107, JOCASTA 1/1, LAIUS 6/7, PINCHY 62/62, SAM 1/1, SOPH 14/14, TBB 14/14, TWEAK 1/2 | all 320/348
+  20 to 40 m: ATWOOD 8/8, SAM 2/2 | all 10/10
+  40 m or more: ATWOOD 0/3, FRUIT 0/2, JOCASTA 0/7, LAIUS 0/2, SAM 0/1, TBB 0/11 | all 0/26
+5 to 20 m only, where a surface echo comes later than the 4.3 ms window: {'a': '142/168', 'i': '178/186'}
+from the sound itself, Atwood, codas by most common letter
+letter              A  O  U   E   I
+label zone                         
+a     under 20 m    0  0  0   0   1
+      40 m or more  6  4  3  30   4
+i     under 20 m    0  0  1   0  39
+      20 to 40 m    0  0  0   0   1
+      40 m or more  0  0  0   2   0

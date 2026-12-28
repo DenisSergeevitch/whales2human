@@ -1,0 +1,6 @@
+day,groups,raw,repeated,incomplete,short_group,initial_nine,not_completed,fit_failure,scored
+sw078,8,31,14,4,13,0,0,0,0
+sw091,7,70,0,13,21,27,1,5,3
+sw119,8,94,0,18,26,27,1,4,18
+sw133,2,10,0,0,10,0,0,0,0
+all,25,205,14,35,70,54,2,9,21

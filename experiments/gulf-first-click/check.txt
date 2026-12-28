@@ -1,0 +1,18 @@
+pair, eligible by speed, L minus first (5/10/25), minus tenth, shallow
+b>c True +49.0 +52.0 +61.0 +45.0 True
+b>a True +193.0 +196.0 +211.0 +189.0 True
+c>a True -86.6 -83.6 -68.6 -90.9 False
+c>a True +0.1 +6.1 +18.1 +1.8 True
+c>b True +185.1 +188.1 +200.1 +181.1 True
+c>a True +290.1 +293.1 +305.1 +286.1 True
+b>a False -23.7 -20.7 -8.7 -30.0 False
+a>c True +281.9 +287.9 +299.9 +282.5 True
+a>b True +356.9 +362.9 +374.9 +357.5 True
+c>b True +11.2 +17.2 +29.2 +11.4 True
+distinct, after, stable 7 7 6
+a excluded pre-cutoff
+b excluded pre-cutoff
+c excluded pre-cutoff
+targets, alternatives 4 [2, 3, 3, 5]
+observed, movement alone 7 7
+joint scores [(6, 14), (7, 56)]

@@ -1,0 +1,44 @@
+1682 pieces on 62 nights, temperature 5/50/95% 10.3/11.4/12.7, spread left after season and hour 0.63
+scatter of the known gaps: 2.8% inside a night, 1.5% from night to night, 0.66 of it left on the next one or two nights
+
+scatter x 1, a row in 5% of the pieces, 1000 trials
+  true +0.0% per degree: found +0.0 +- 0.6, true value inside the interval 92% | THE FORECAST FAILS 98%, IT FOLLOWS, BUT LESS THAN FORETOLD 2%, UNCLEAR 0%
+  true -1.0% per degree: found -1.0 +- 0.6, true value inside the interval 91% | THE FORECAST FAILS 71%, IT FOLLOWS, BUT LESS THAN FORETOLD 28%, THE FORECAST HOLDS 1%, UNCLEAR 0%
+  true -2.3% per degree: found -2.3 +- 0.6, true value inside the interval 93% | IT FOLLOWS, BUT LESS THAN FORETOLD 68%, THE FORECAST HOLDS 23%, THE FORECAST FAILS 8%, UNCLEAR 1%
+  true -3.5% per degree: found -3.5 +- 0.7, true value inside the interval 89% | THE FORECAST HOLDS 84%, IT FOLLOWS, BUT LESS THAN FORETOLD 15%, THE FORECAST FAILS 0%, UNCLEAR 0%
+  true -4.2% per degree: found -4.2 +- 0.6, true value inside the interval 92% | THE FORECAST HOLDS 97%, IT FOLLOWS, BUT LESS THAN FORETOLD 3%
+  true -4.7% per degree: found -4.7 +- 0.7, true value inside the interval 91% | THE FORECAST HOLDS 99%, IT FOLLOWS, MORE THAN FORETOLD 1%, IT FOLLOWS, BUT LESS THAN FORETOLD 0%
+  true -6.0% per degree: found -6.0 +- 0.6, true value inside the interval 92% | THE FORECAST HOLDS 76%, IT FOLLOWS, MORE THAN FORETOLD 24%
+
+scatter x 1, a row in 37% of the pieces, 1000 trials
+  true +0.0% per degree: found +0.0 +- 0.4, true value inside the interval 89% | THE FORECAST FAILS 98%, IT FOLLOWS, BUT LESS THAN FORETOLD 2%
+  true -1.0% per degree: found -1.0 +- 0.4, true value inside the interval 90% | IT FOLLOWS, BUT LESS THAN FORETOLD 68%, THE FORECAST FAILS 32%
+  true -2.3% per degree: found -2.3 +- 0.4, true value inside the interval 90% | IT FOLLOWS, BUT LESS THAN FORETOLD 99%, THE FORECAST HOLDS 1%
+  true -3.5% per degree: found -3.5 +- 0.4, true value inside the interval 90% | THE FORECAST HOLDS 69%, IT FOLLOWS, BUT LESS THAN FORETOLD 31%
+  true -4.2% per degree: found -4.2 +- 0.4, true value inside the interval 89% | THE FORECAST HOLDS 98%, IT FOLLOWS, BUT LESS THAN FORETOLD 2%
+  true -4.7% per degree: found -4.7 +- 0.4, true value inside the interval 91% | THE FORECAST HOLDS 100%, IT FOLLOWS, BUT LESS THAN FORETOLD 0%, IT FOLLOWS, MORE THAN FORETOLD 0%
+  true -6.0% per degree: found -6.0 +- 0.4, true value inside the interval 90% | IT FOLLOWS, MORE THAN FORETOLD 50%, THE FORECAST HOLDS 50%
+
+scatter x 1.5, a row in 5% of the pieces, 1000 trials
+  true +0.0% per degree: found +0.0 +- 1.0, true value inside the interval 91% | THE FORECAST FAILS 96%, UNCLEAR 2%, IT FOLLOWS, BUT LESS THAN FORETOLD 1%, THE FORECAST HOLDS 0%
+  true -1.0% per degree: found -1.0 +- 1.0, true value inside the interval 91% | THE FORECAST FAILS 78%, IT FOLLOWS, BUT LESS THAN FORETOLD 8%, UNCLEAR 8%, THE FORECAST HOLDS 6%
+  true -2.3% per degree: found -2.3 +- 1.0, true value inside the interval 92% | THE FORECAST HOLDS 40%, THE FORECAST FAILS 28%, IT FOLLOWS, BUT LESS THAN FORETOLD 20%, UNCLEAR 12%
+  true -3.5% per degree: found -3.5 +- 1.0, true value inside the interval 91% | THE FORECAST HOLDS 82%, IT FOLLOWS, BUT LESS THAN FORETOLD 8%, UNCLEAR 5%, THE FORECAST FAILS 5%
+  true -4.2% per degree: found -4.2 +- 1.0, true value inside the interval 90% | THE FORECAST HOLDS 94%, IT FOLLOWS, BUT LESS THAN FORETOLD 3%, UNCLEAR 2%, IT FOLLOWS, MORE THAN FORETOLD 0%, THE FORECAST FAILS 0%
+  true -4.7% per degree: found -4.7 +- 1.0, true value inside the interval 91% | THE FORECAST HOLDS 97%, IT FOLLOWS, MORE THAN FORETOLD 1%, UNCLEAR 1%, IT FOLLOWS, BUT LESS THAN FORETOLD 0%, THE FORECAST FAILS 0%
+  true -6.0% per degree: found -6.0 +- 1.0, true value inside the interval 92% | THE FORECAST HOLDS 85%, IT FOLLOWS, MORE THAN FORETOLD 15%
+
+scatter x 1.5, a row in 37% of the pieces, 1000 trials
+  true +0.0% per degree: found -0.0 +- 0.6, true value inside the interval 90% | THE FORECAST FAILS 96%, IT FOLLOWS, BUT LESS THAN FORETOLD 4%
+  true -1.0% per degree: found -1.0 +- 0.6, true value inside the interval 90% | THE FORECAST FAILS 62%, IT FOLLOWS, BUT LESS THAN FORETOLD 37%, THE FORECAST HOLDS 0%, UNCLEAR 0%
+  true -2.3% per degree: found -2.3 +- 0.6, true value inside the interval 91% | IT FOLLOWS, BUT LESS THAN FORETOLD 78%, THE FORECAST HOLDS 18%, THE FORECAST FAILS 4%, UNCLEAR 0%
+  true -3.5% per degree: found -3.5 +- 0.6, true value inside the interval 90% | THE FORECAST HOLDS 79%, IT FOLLOWS, BUT LESS THAN FORETOLD 21%
+  true -4.2% per degree: found -4.2 +- 0.6, true value inside the interval 91% | THE FORECAST HOLDS 98%, IT FOLLOWS, BUT LESS THAN FORETOLD 2%, IT FOLLOWS, MORE THAN FORETOLD 0%
+  true -4.7% per degree: found -4.7 +- 0.6, true value inside the interval 92% | THE FORECAST HOLDS 99%, IT FOLLOWS, BUT LESS THAN FORETOLD 0%, IT FOLLOWS, MORE THAN FORETOLD 0%
+  true -6.0% per degree: found -6.0 +- 0.6, true value inside the interval 90% | THE FORECAST HOLDS 71%, IT FOLLOWS, MORE THAN FORETOLD 29%
+
+the level, a row in 37% of the pieces, 1000 trials: how often it holds
+  scatter x 1, true change -4.7% per degree: 0% off 100%, 1% off 99%, 2% off 55%, 3% off 1%, 4% off 0%
+  scatter x 1, true change +0.0% per degree: 0% off 100%, 1% off 98%, 2% off 40%, 3% off 0%, 4% off 0%
+  scatter x 1.5, true change -4.7% per degree: 0% off 100%, 1% off 94%, 2% off 49%, 3% off 7%, 4% off 0%
+  scatter x 1.5, true change +0.0% per degree: 0% off 100%, 1% off 92%, 2% off 46%, 3% off 3%, 4% off 0%

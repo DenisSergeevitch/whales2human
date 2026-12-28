@@ -45,3 +45,11 @@ python -B experiments/recheck-company-identity/sensitivity.py
 ```
 
 Both count scripts should report 42 disputed test matches in 21 cases and 365 test matches after abstention. The sensitivity script should report 407, 365 and 386 pairs with the estimates above. The original recordings are [S-AEON](../SOURCES.md#s-aeon-aeon-recordings), University of New Hampshire and JASCO Applied Sciences, archived by NOAA NCEI ([DOI](https://doi.org/10.25921/3xxc-dy12)). The published derived measurements are credited to @abarsegov and the earlier AEON contributors. Source terms are recorded in the ledger. Only aggregate results and original code are included here.
+
+## Separation at common window centres
+
+[Checking the bearings at the same times](../experiments/coepoch/README.md)
+retained all 21 test cases across nine distinct company pairs. Each
+pair stayed at least 15° apart over three consecutive window centres.
+Nearby time shifts tied on matched coverage. The tracks could still
+represent different paths from one animal.

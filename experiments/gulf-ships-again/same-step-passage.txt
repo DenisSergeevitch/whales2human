@@ -1,0 +1,12 @@
+T-3175: 83 new whales of the Gulf, likeness +0.411, ships 360 s apart. Strangers as much alike in, and with passages drawn again 95% below
+heard drifts, root mean square in degrees a minute: hunters 0.68, new whales 0.71
+  all passages: 20 pairs, ships leave over 0.76 and 0.83
+    counted twice: 8.7% (20.3%)
+    counted once, 100% of what ships leave over: 56.7% (88.8%), own part left 0.00 and 0.00. LARGER THAN ALL THAT WAS HEARD, cannot be there
+    counted once, 75% of what ships leave over: 22.5% (79.5%), own part left 0.55 and 0.48
+    counted once, 50% of what ships leave over: 8.3% (28.7%), own part left 0.83 and 0.81
+  without 20230610T062117Z: 19 pairs, ships leave over 0.63 and 0.50
+    counted twice: 5.2% (15.3%)
+    counted once, 100% of what ships leave over: 15.9% (56.3%), own part left 0.40 and 0.71
+    counted once, 75% of what ships leave over: 6.9% (21.6%), own part left 0.73 and 0.85
+    counted once, 50% of what ships leave over: 4.1% (8.5%), own part left 0.89 and 0.94

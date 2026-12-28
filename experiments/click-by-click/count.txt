@@ -1,0 +1,5 @@
+A new recordings: 82 pairs, 202 gaps, 11 units; copies left out 4
+  pairs by unit [('CETI22-027', 17), ('sw140b', 15), ('CETI23-203', 13), ('sw140a', 11), ('CETI23-223', 5), ('CETI23-224', 4), ('CETI23-239', 4), ('CETI23-037', 3), ('CETI23-222', 3), ('CETI23-181', 2), ('CETI23-213', 2), ('CETI23-184', 1), ('CETI23-190', 1), ('CETI23-225', 1)]
+  kinds [((4, '1+1+3'), 69), ((4, '5R1'), 11), ((5, '6i'), 1), ((3, '4R2'), 1)]
+A S19A (seen before): 277 pairs, 709 gaps, 17 tags; copies 0
+B S19A 1+1+3 with the wearer's motion: 251 pairs, 10 dates [(np.str_('sw061'), 107), (np.str_('sw085'), 62), (np.str_('sw090'), 30), (np.str_('sw078'), 18), (np.str_('sw133'), 11), (np.str_('sw114'), 9), (np.str_('sw100'), 8), (np.str_('sw119'), 3), (np.str_('sw091'), 2), (np.str_('sw134'), 1)]

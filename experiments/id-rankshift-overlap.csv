@@ -1,0 +1,8 @@
+scope,id,shared,errors_shared,stable_only,errors_stable_only,margin_only,errors_margin_only
+all,all,10,1,0,0,0,0
+day,sw091,3,0,0,0,0,0
+group,14,3,0,0,0,0,0
+day,sw119,7,1,0,0,0,0
+group,17,4,0,0,0,0,0
+group,20,0,0,0,0,0,0
+group,22,3,1,0,0,0,0

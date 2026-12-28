@@ -1,0 +1,34 @@
+POST HOC second count of review.txt and limits.txt
+[in review.txt] informative targets 75; target type inside the candidate set S: 6;
+[in review.txt] informative targets whose type is neither the cue's nor any decoy's: 69
+[in review.txt] foreign-cue targets 162; wearer's next type new (not in its last 5): 24; of these, the cue's type: 4
+[in review.txt] N=182 informative on 12 dates; adoptions M=7; expected E=6.226; M-E=+0.774; exact one-sided p=0.4362
+[in limits.txt] as scored: foreign cues 162, taken up 4; wearer moved to a type outside its last five 24 (informative 15), stayed 138; informative N=75 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6
+[in limits.txt] without tag-off cases: foreign cues 155, taken up 4; wearer moved to a type outside its last five 23 (informative 15), stayed 132; informative N=72 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6
+[in limits.txt] without tag-off cases and targets credited twice: foreign cues 152, taken up 4; wearer moved to a type outside its last five 23 (informative 15), stayed 129; informative N=72 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6
+[in limits.txt] also without a history coda credited twice or a cue that copies a wearer row: foreign cues 151, taken up 4; wearer moved to a type outside its last five 23 (informative 15), stayed 128; informative N=72 on 11 dates, M=1, E=2.176, p=0.9429, type in the set 6
+[in limits.txt] labels of decision_tree_coda_type: foreign cues 163, taken up 5; wearer moved to a type outside its last five 25 (informative 17), stayed 138; informative N=82 on 11 dates, M=2, E=3.450, p=0.9235, type in the set 9
+[in limits.txt] each foreign coda of the minute, not each type, is equally likely to come last: E=2.351, p=0.9779
+[in limits.txt] the latest or an earlier one: 9 of 162
+[in limits.txt] as scored, informative cases: 1 of 75
+[in limits.txt] one decision per excerpt (REC) (24): chance of so few at a rate of 10% 0.1861, at 20% 0.0189, at 30% 0.0012; one-sided 95% upper limit 16.0%
+[in limits.txt] one decision per tag (13): chance of so few at a rate of 10% 0.4236, at 20% 0.1374, at 30% 0.0346; one-sided 95% upper limit 27.5%
+[in limits.txt] one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+[in limits.txt] one decision per case (75): chance of so few at a rate of 10% 0.0035, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 6.2%
+[in limits.txt] as scored, all foreign cues: 4 of 162
+[in limits.txt] one decision per excerpt (REC) (51): chance of so few at a rate of 10% 0.0862, at 20% 0.0014, at 30% 0.0000; one-sided 95% upper limit 11.5%
+[in limits.txt] one decision per tag (18): chance of so few at a rate of 10% 0.3597, at 20% 0.0907, at 30% 0.0165; one-sided 95% upper limit 23.7%
+[in limits.txt] one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+[in limits.txt] one decision per case (162): chance of so few at a rate of 10% 0.0002, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 5.6%
+[in limits.txt] tag-off cases and double credits removed, informative cases: 1 of 72
+[in limits.txt] one decision per excerpt (REC) (22): chance of so few at a rate of 10% 0.2188, at 20% 0.0277, at 30% 0.0022; one-sided 95% upper limit 17.4%
+[in limits.txt] one decision per tag (13): chance of so few at a rate of 10% 0.4236, at 20% 0.1374, at 30% 0.0346; one-sided 95% upper limit 27.5%
+[in limits.txt] one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+[in limits.txt] one decision per case (72): chance of so few at a rate of 10% 0.0046, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 6.4%
+[in limits.txt] tag-off cases and double credits removed, all foreign cues: 4 of 151
+[in limits.txt] one decision per excerpt (REC) (46): chance of so few at a rate of 10% 0.1177, at 20% 0.0033, at 30% 0.0000; one-sided 95% upper limit 12.7%
+[in limits.txt] one decision per tag (18): chance of so few at a rate of 10% 0.3713, at 20% 0.1011, at 30% 0.0205; one-sided 95% upper limit 24.7%
+[in limits.txt] one decision per connected group (7): chance of so few at a rate of 10% 0.5314, at 20% 0.2621, at 30% 0.1176; one-sided 95% upper limit 39.3%
+[in limits.txt] one decision per case (151): chance of so few at a rate of 10% 0.0005, at 20% 0.0000, at 30% 0.0000; one-sided 95% upper limit 6.0%
+[in limits.txt] wearer codas scored in both: 63 of 162 foreign-cue cases, 32 of 75 informative
+lines not found in the saved files: 0. Not counted again: the power figures, the limits with one group left out, the row with decoys timed from the cue.

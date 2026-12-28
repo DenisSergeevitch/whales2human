@@ -44,6 +44,8 @@ In the Mediterranean catalogue (`S782M`, [T-2124](weber-mediterranean.md)), as-m
 | `S19A_FOCAL_NC5_10_DROPBOTH` (drop-both sensitivity) | 13 | 37 | 1,073 | 4,392 | 4.55292 | 4.61958 | 4.52406 | `+0.06667 [-0.06719, +0.15769]` | `-0.00643` (`8/13`) | `+0.3777` | `11.76 / 8.29 ms` | `+0.5253` |
 | `S19A_FOCAL_ALL_4_10_DROPBOTH` (drop-both sensitivity) | 13 | 40 | 1,107 | 4,494 | 4.54651 | 4.62632 | 4.52226 | `+0.07981 [-0.04403, +0.17204]` | `+0.01270` (`9/13`) | `+0.3589` | `11.90 / 8.70 ms` | `+0.5253` |
 
+**2026-12-27:** if the true error were a fixed percentage, a marking error of 2.8 ms per click would be too small to give the score of all 4-click calls above. That is the figure [measured off Dominica](inner-clock.md) without the worst 5% of gaps (7.4 ms with them). 11 ms as planned, 10 ms with short gaps allowed (12 and 10 ms without the coarsely timed rows) would reach it, but with the scatter in the wrong gaps. So one fixed percentage plus equal marking errors does not describe these calls at any tested level that reaches the score. See [marking error in 4-click codas](marking-error-4click.md).
+
 ## Timing-grid sensitivity (added after scoring)
 
 On dates from June 1992 to April 1993, `2,276` `S02` rows have gaps in steps of 12.5 ms rounded to 5 ms, `386` of them 4-click. @sergey-nechaev found this (draft [#3399](https://github.com/DenisSergeevitch/whales2human/pull/3399)), and the maintainer asked for the check in review. The same scorer runs on the table without:

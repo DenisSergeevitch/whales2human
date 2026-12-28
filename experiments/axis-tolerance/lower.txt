@@ -1,0 +1,80 @@
+sensor sample shift 0 vertical lower m 0.000000 0.000000
+consecutive fails at 4,12 8 2
+largest m all, consecutive 0.146819 0.146819
+witness (one-based time ranks) 15 16 17 series 2180 2180 2180
+drop 2176 0.146819
+drop 2177 0.146819
+drop 2178 0.146819
+drop 2180 0.107713
+drop 2185 0.146819
+drop 2187 0.146819
+drop 2189 0.146819
+drop 2191 0.146819
+drop 2193 0.146819
+drop 2194 0.146819
+drop 2195 0.146819
+drop 2197 0.146819
+drop 2199 0.146819
+drop 2201 0.146819
+drop 2203 0.146819
+drop 2205 0.146819
+fixed control
+consecutive fails at 4,12 0 0
+largest m all, consecutive 0.000000 0.000000
+witness (one-based time ranks) 1 2 3 series 2176 2176 2176
+drop 2176 0.000000
+drop 2177 0.000000
+drop 2178 0.000000
+drop 2180 0.000000
+drop 2185 0.000000
+drop 2187 0.000000
+drop 2189 0.000000
+drop 2191 0.000000
+drop 2193 0.000000
+drop 2194 0.000000
+drop 2195 0.000000
+drop 2197 0.000000
+drop 2199 0.000000
+drop 2201 0.000000
+drop 2203 0.000000
+drop 2205 0.000000
+sensor sample shift -1 vertical lower m 0.000000 0.000000
+consecutive fails at 4,12 14 3
+largest m all, consecutive 0.164505 0.164505
+witness (one-based time ranks) 54 55 56 series 2199 2199 2199
+drop 2176 0.164505
+drop 2177 0.164505
+drop 2178 0.164505
+drop 2180 0.164505
+drop 2185 0.164505
+drop 2187 0.164505
+drop 2189 0.164505
+drop 2191 0.164505
+drop 2193 0.164505
+drop 2194 0.164505
+drop 2195 0.164505
+drop 2197 0.164505
+drop 2199 0.094791
+drop 2201 0.164505
+drop 2203 0.164505
+drop 2205 0.164505
+sensor sample shift 1 vertical lower m 0.000000 0.000000
+consecutive fails at 4,12 9 1
+largest m all, consecutive 0.303860 0.303860
+witness (one-based time ranks) 54 55 56 series 2199 2199 2199
+drop 2176 0.303860
+drop 2177 0.303860
+drop 2178 0.303860
+drop 2180 0.303860
+drop 2185 0.303860
+drop 2187 0.303860
+drop 2189 0.303860
+drop 2191 0.303860
+drop 2193 0.303860
+drop 2194 0.303860
+drop 2195 0.303860
+drop 2197 0.303860
+drop 2199 0.081431
+drop 2201 0.303860
+drop 2203 0.303860
+drop 2205 0.303860

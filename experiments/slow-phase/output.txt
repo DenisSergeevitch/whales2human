@@ -1,0 +1,60 @@
+cases 804 files 509 case ticks and B marks 8889 44552
+interior 7281 Counter({'history': 4165, 'compatible': 1547, 'no match': 963, 'competition': 395, 'edge': 49})
+matched pairs/cases/files/days/weeks/shams 162 106 96 71 37 162
+both at least one late mark 143
+real quarters 73 64 75 81 75 82
+erased marks/windows 295 151
+median first before/after ms 313.4 1227.9
+control quarters 78 79 79 80 84 78
+erased marks/windows 322 146
+median first before/after ms 252.1 1230.7
+quarter -1: 162 pairs 37 weeks -0.0749 [-0.1889, +0.0392]
+quarter 0: 162 pairs 37 weeks -0.1029 [-0.2297, +0.0239]
+quarter 1: 162 pairs 37 weeks -0.0571 [-0.1726, +0.0584]
+quarter 2: 162 pairs 37 weeks +0.0935 [-0.0465, +0.2335]
+quarter 3: 162 pairs 37 weeks -0.1226 [-0.2528, +0.0076]
+quarter 4: 162 pairs 37 weeks +0.1393 [-0.0147, +0.2933]
+late marks (capped at 3), real x sham [((0, 0), 1), ((0, 1), 2), ((0, 2), 1), ((0, 3), 8), ((1, 1), 1), ((1, 3), 8), ((2, 2), 2), ((2, 3), 13), ((3, 0), 7), ((3, 1), 5), ((3, 2), 4), ((3, 3), 110)]
+complete pairs/cases/files/days/weeks/shams 110 68 63 45 28 110
+prior gap trend difference ms: 110 pairs 28 weeks +2.4146 [-3.3817, +8.2109]
+pre gain difference ms: 47 pairs 21 weeks +5.8875 [-2.7853, +14.5604]
+real phase 1: 110 pairs 28 weeks +4.5293 [-23.7907, +32.8492]
+real phase 2: 110 pairs 28 weeks -4.8554 [-31.7564, +22.0456]
+real phase 3: 110 pairs 28 weeks -7.7758 [-38.9203, +23.3687]
+real MAE 1: 110 pairs 28 weeks +82.9518 [+68.4816, +97.4221]
+real MAE 2: 110 pairs 28 weeks +87.0501 [+72.7203, +101.3799]
+real gain: 110 pairs 28 weeks -4.0983 [-7.8516, -0.3450]
+control phase 1: 110 pairs 28 weeks -21.7723 [-40.1213, -3.4232]
+control phase 2: 110 pairs 28 weeks -9.0318 [-37.1712, +19.1077]
+control phase 3: 110 pairs 28 weeks +4.8956 [-27.8107, +37.6018]
+control MAE 1: 110 pairs 28 weeks +83.6690 [+64.8858, +102.4522]
+control MAE 2: 110 pairs 28 weeks +86.4462 [+68.3505, +104.5419]
+control gain: 110 pairs 28 weeks -2.7772 [-6.8904, +1.3360]
+gain contrast 1: 110 pairs 28 weeks -1.1942 [-7.7330, +5.3446]
+gain contrast 2: 110 pairs 28 weeks -2.8237 [-9.5806, +3.9331]
+gain contrast 3: 110 pairs 28 weeks +0.0546 [-8.0931, +8.2023]
+primary ms: 110 pairs 28 weeks -1.3211 [-6.6262, +3.9840]
+win/tie/loss 36 30 44
+low contrast (2022, 'AMAR511.20220721T044110Z', 1) 10 -40.0
+low contrast (2022, 'AMAR511.20220721T044110Z', 1) 11 -40.0
+low contrast (2023, 'AMAR700.20230601T224138Z', 0) 6 -40.0
+2022: 34 pairs 11 weeks -1.4456 [-12.0752, +9.1840]
+2023: 39 pairs 9 weeks -2.1726 [-9.9257, +5.5804]
+2024: 37 pairs 8 weeks -0.1919 [-9.1116, +8.7277]
+omit 2024-08-12: 95 pairs 27 weeks -1.0671 [-6.5482, +4.4140]
+missing -40: 162 pairs 37 weeks -17.8547 [-23.7455, -11.9639]
+missing 40: 162 pairs 37 weeks +16.4379 [+10.5275, +22.3484]
+plant vs sham: 139 pairs 33 weeks +0.0790 [-1.8387, +1.9968]
+post hoc: distinct control anchors 138
+crossed boundary=False: 135 pairs 32 weeks +1.3658 [+0.0725, +2.6592]
+crossed boundary=True: 4 pairs 4 weeks -20.5208 [-33.0670, -7.9747]
+all plant weeks, crossings set to zero: 139 pairs 33 weeks +1.2344 [+0.0201, +2.4487]
+pre gain difference, all available pairs: 62 pairs 23 weeks +6.1305 [-1.1590, +13.4200]
+B offset ms -0.1 lost/added matches 0 0
+shifted B: 110 pairs 28 weeks -1.3211 [-6.6262, +3.9840]
+B offset ms 0.1 lost/added matches 0 0
+shifted B: 110 pairs 28 weeks -1.3211 [-6.6262, +3.9840]
+worst real/sham phase ms [-33.95, -100.1, -158.75] [75.1, 79.1, 76.0]
+matched 162
+primary 110 28 [(-1, 44), (0, 30), (1, 36)] -1.3211 [-6.6262, +3.9840]
+plant 139 33 [(-1, 14), (0, 95), (1, 30)] +0.0790 [-1.8387, +1.9968]

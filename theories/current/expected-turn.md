@@ -168,6 +168,11 @@ activity. Separate verified returns from verified missed beats and unreadable
 audio. Require a gain on verified returns across dates before interpreting
 an average improvement as evidence about a listener.
 
+[Comparing only marked returns](../failed/marked-cadence.md) tested
+whether the spacing of three codas predicted slower turning. The
+fixed reduction raised error on six later dates taken together.
+This leaves the question about verified missed beats open.
+
 ## Does the current mark beat the recent return rate?
 
 [T-642 follow-up #3370](https://github.com/DenisSergeevitch/whales2human/pull/3370)

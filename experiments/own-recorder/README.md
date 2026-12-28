@@ -15,6 +15,8 @@ Shared depth is compared with *strangers*, whales of other days that hunted with
 | [Shared depth by distance](../../theories/failed/depth-by-distance.md), near less far | +0.13 (-0.03 to 0.55), not confirmed | +0.11 (-0.05 to 0.52), not confirmed |
 | the same less strangers | +0.08 (-0.10 to 0.52) | +0.12 (-0.06 to 0.51) |
 
+*Added 27 December 2026: the row "depth of a later whale" uses a rule for another whale that was wrong. [Judged by a tested rule](../two-ends/README.md) it is +0.26 (0.17 to 0.46) and stands.*
+
 - The plain numbers move a little too, because depth is first freed of what goes with range and bearing, and that fit is now made for each recorder
 - Fewer whales have three strangers near them, so fewer pairs are left
 - **Looked at and not touched:** the shared course of our two planned tests on the shelf took one recorder at each site, and tests with strangers at the same range do not use bearings

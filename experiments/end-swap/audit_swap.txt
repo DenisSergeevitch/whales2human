@@ -1,0 +1,4 @@
+events, scoring dates, groups 551 14 7
+primary 14593 pairs, energy/raw and post,pre,net 0.09447394 -0.01309818 0.06538673 -0.07848491
+tail 94 128
+same bout 933 pairs, energy/raw and post,pre,net 0.07848979 -0.27697103 0.00416621 -0.28113724

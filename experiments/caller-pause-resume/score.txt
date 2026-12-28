@@ -1,0 +1,95 @@
+caller-pause-resume score.py
+inputs sha256:
+  17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 dswp-2014-2016-retagged-maor-2025.csv
+  266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2 clall.txt
+  22565bea4ff573ea949fd30f37bd0ce32a242f5a995c503c2feaa39929d7460c sw14_106aprh10.mat
+  88b6b45e4ea385677e16b4f85fd9c6f33e454b238437f91028de92d14ac9d8ae sw14_106bprh10.mat
+  f01720a148eed19fbffafa9a29f5d683de84a584b377b4bb96771f73d7bb6d51 sw14_114aprh10.mat
+  f0a42b091984a804904e307dec6a76041d9007ec9c511731f23d9bd554a1fee6 sw14_114bprh10.mat
+  1b7cfcc18195c63bcd6e800f76269859ed84606be88e7f3a7a2a66c3b5648f48 sw14_119aprh10.mat
+  782295a97a144402a26f8b107704b21247c3b68ade1e96912a7e33f5c5942c4e sw14_119bprh10.mat
+  bab1873b7679ae30a1693cae9baa18fa00ce1b7078c7308b2c9b7c402bc7741d sw15_061aprh10.mat
+  3d3e087e4a81676b1d643f9f92687da0fd6879458521642f6cadafb7111f8861 sw15_061bprh10.mat
+  be609b63d2a8ba9a4d7e23b41a7eacd070009fd6d3e4eaf0a24536f62df9caa2 sw15_061cprh10.mat
+  d5ddb1935a153bfd8e9d95d2ba59e22f3a9465989e3c7f15a3b68f5ace7a011c sw15_078aprh10.mat
+  d72d1eebd2433a8ec2594ce3c06d864895f837611302fbe4b8da32d82c13d2ef sw15_078bprh10.mat
+  88f7fb43f9a8c70a68f669f66cdd297755e5afd86631bfeb2da7005da54e9704 sw15_078cprh10.mat
+  4eb203ba4c8e54d6a8531677f4bcaae9f7388c2899bfa65f1e012993b87491bc sw15_085aprh10.mat
+  3ea8e4faaeaba078b3497b354ee3f0212bd42bd3a08940d435ce816a0d1ec371 sw15_090aprh10.mat
+  277e832d6a0729ed0b7a0fae3a1127c0dbfc4d0a2aebe724612671b1613c7ff8 sw15_090bprh10.mat
+  a28ceb5e6a74977a6224539609979a07b6601ec4ddf6204dbc74b00ec0311da0 sw15_090cprh10.mat
+  f8a49612a76605918ee1876c7d5b16911c81ad5a3e2c3ced080f019aa879d82e sw15_091aprh10.mat
+  b7baa5cc481c90b2492d3cb0ade81c56fd33735ef0a8d885e965e5388c059853 sw15_091bprh10.mat
+  10bc24d323132cfc7db2fbde61b60b9dd98e6ec460ed84d7e96b86cac378aac5 sw15_097aprh10.mat
+  7e86b54c24c9d9d19a9d8ab12951967abaf66274f92c1cb2a211cdc46cc46792 sw15_100aprh10.mat
+  4d379bf111dc7341e2115b9fc4dc101b877f0358a546630e89f8c696a008467b sw15_100bprh10.mat
+  5a6a8e10032a2e332dacbd10a29df5ffca0023308f6287500fb1381a1717171d sw16_103aprh10.mat
+  e4defb825a88139d08d59353bf1c89cfd71f46edb02bfdf8225e3b7d9767514d sw16_115aprh10.mat
+  e15234d27247d4f55229e7116210c88b654761db105df60cff16fb31ef0fe274 sw16_115bprh10.mat
+  06f68cfe256c7cb2e5f8cc4cab128b8bb4d399bf58aebb8ddd2094a639066261 sw16_133aprh10.mat
+  83efd20d38baf9c3dd0131ffb616bd80c40177200eba8d43f29887a542768cd3 sw16_133bprh13.mat
+  c325460e2ad22bbdc32c7c736cf769d5f2fdedbf7959d04efdc71ea652349ed6 sw16_134aprh13.mat
+S19A tags without depth: []
+
+Per tag: group, clicks, median |S06-clall| depth m, clicks beyond depth record, clicks inside codas, own rows, grid rows, cue rows
+  sw14_106a dev    22859   1.35     0    2 own   50 grid   280 cue    2
+  sw14_106b dev    27494   0.31   132    1 own   35 grid     6 cue    5
+  sw14_114a dev    26031   0.78     0    0 own    1 grid     0 cue    0
+  sw14_114b dev    30547   0.19   105    0 own   28 grid   315 cue   15
+  sw14_119a dev    34648   0.76    45    0 own   59 grid     0 cue    0
+  sw14_119b dev    23139   0.82     0    0 own   54 grid     0 cue    0
+  sw15_061b dev    22812   0.45    14    3 own  407 grid   496 cue   42
+  sw15_078a dev    33511   0.88    40    0 own   70 grid     0 cue    0
+  sw15_078b dev    12204   0.36     0    0 own    9 grid    67 cue    6
+  sw15_078c dev    29918   0.32 18153    0 own   22 grid   124 cue    0
+  sw15_085a dev    22510   0.20     0    0 own  199 grid   293 cue    0
+  sw15_090a dev    28071   0.18     0    1 own  142 grid   408 cue    3
+  sw15_090b dev    25531   0.21     0    3 own   40 grid   379 cue    0
+  sw15_091a later  25788   0.19    75    0 own   56 grid   172 cue    5
+  sw15_091b later  24453   0.19    13    6 own   54 grid   438 cue    0
+  sw15_097a later  25715   0.18    80    2 own   15 grid     0 cue    0
+  sw15_100a later  11118   0.14     0    0 own   25 grid    17 cue    9
+  sw15_100b later  28462   0.19    85    0 own   55 grid   215 cue    0
+  sw16_103a later  23476   0.70     0    3 own   47 grid   344 cue   22
+  sw16_115b later   4645   8.24     0    1 own    7 grid     0 cue    0
+  sw16_133a later  29543   0.24     0    2 own   31 grid   387 cue   11
+  sw16_134a later  16025   8.45     0    0 own   17 grid     1 cue    0
+
+Development: 2368 grid rows, 73 cue rows, 218 pause episodes, Y share 0.1301
+Dev cue rows: Y=1 0, Y=0 73
+Rival coefficients (intercept, depth/100, vz, ln_elapsed, ln_pause, ln1p_clicks120, ln_maxdepth, heard): -5.3129 +2.1694 +0.2770 +0.0212 -1.5759 -0.3153 -1.0853 -0.1535
+Full coefficients (+ own coda last): -5.4127 +2.2851 +0.2511 +0.0947 -1.5587 -0.2975 -1.2481 -0.1629 -2.1678
+Fitted sign of the own-coda term on development: negative (restart later)
+
+Own codas also credited (Focal=1, same nClicks, within 5 s on TagOnTime+TsTo) to another tag of the same date: 159; cue grid rows touched: dev 0, later 0
+
+GATE: later cue rows 47 (need >=20), dates with cue rows 4 ['sw15_091', 'sw15_100', 'sw16_103', 'sw16_133'] (need >=3), cue Y=1 4, Y=0 43 (need >=5 each)
+GATE: FAILED -> inconclusive
+
+Later: 1574 grid rows, 121 pause episodes, Y share 0.0997
+Later cue rows: observed Y share 0.0851; without cue 0.1002
+Later cue rows: mean predicted Y, rival 0.0685, full 0.0266
+G (nats, full - rival, all later rows) = -5.3065; over cue rows -3.5361; over other rows -1.7704
+Bootstrap over 121 pause episodes: 95% interval -15.0765 to +1.5281
+Per later date: rows, cue rows, G
+  sw15_091   610    5 +0.2944
+  sw15_100   232    9 +0.3200
+  sw16_103   344   22 -5.5808
+  sw16_133   387   11 -0.3718
+  sw16_134     1    0 +0.0317
+Dates with cue rows and G>0: 2 of 4 (need 3)
+Rotation null: G larger or equal in 838 of 1000 rotations, p = 0.8382; rotated G median -2.6126
+
+PASS RULE: (1) G>0 False; (2) bootstrap lower bound>0 False; (3) dates False; (4) rotation p<=.05 False
+VERDICT: INCONCLUSIVE (gate)
+
+Sensitivities (do not decide): G, later cue rows, fitted own-coda slope
+  S1 pause >=20 s: G -3.5450, cue rows 45, slope -2.6470
+  S2 depth >=200 m: G -0.0108, cue rows 27, slope -0.0237
+  S3 cue window 20 s: G -4.7455, cue rows 63, slope -2.1709
+  S4 fit without sw15_061b: G -2.3371, cue rows 47, slope -2.1049
+  S5 drop dual-credit cue rows: G -5.3065, cue rows 47, slope -2.1678
+  S6 without sw15_091: G -5.6009
+  S6 without sw15_100: G -5.6265
+  S6 without sw16_103: G +0.2743
+  S6 without sw16_133: G -4.9347

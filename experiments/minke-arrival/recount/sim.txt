@@ -1,0 +1,10 @@
+REAL excess of gaps >550 s at dip, points: (np.float64(0.14507873996940807), array([0.08320613, 0.20978795]))
+injected slope 0.0 -> tmpl slope, cent slope, pair tmpl, pair cent, depth, gap excess, killed
+ mean [ 0.006  0.005 -0.042 -0.064  0.388  0.044  0.033] 
+ sd   [0.034 0.038 0.706 0.737 0.01  0.046 0.   ]
+injected slope 0.51 -> tmpl slope, cent slope, pair tmpl, pair cent, depth, gap excess, killed
+ mean [0.513 0.512 8.562 8.49  0.389 0.038 0.033] 
+ sd   [0.025 0.027 0.712 0.765 0.012 0.039 0.   ]
+injected slope 0.667 -> tmpl slope, cent slope, pair tmpl, pair cent, depth, gap excess, killed
+ mean [ 0.673  0.67  11.146 11.21   0.387  0.038  0.033] 
+ sd   [0.029 0.03  0.81  0.867 0.011 0.039 0.   ]

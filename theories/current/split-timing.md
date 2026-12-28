@@ -118,3 +118,11 @@ and one animal can have several propagation paths. The next check
 needs fresh nights, every candidate before export selection, the full
 detector and an independent localization reference. No change to
 caller counts, hearing, behavior, discoveries or progress.
+
+## When a train has multiple alternatives
+
+[Within-minute choice](../../experiments/id-splitchoice.md) found direct
+competition between similar and separated paths on just three nights.
+Timing won all 15 choices there. Across all competing trains the 29
+mutual high flags included eight separated pairs and 13 unresolved or
+underobserved pairs. Keep these flags for review only.

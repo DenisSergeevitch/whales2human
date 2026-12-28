@@ -1,0 +1,5 @@
+# Post hoc check · Can a longer series be cut more than once?
+
+26 December 2026. A single split per row already reversed the pooled sign at a minimum spacing of 0.2739312 s with two clicks per piece, but never when requiring three clicks per piece. A very permissive uniform rule also succeeded with two. Can multiple cuts inside a series defeat either limit?
+
+Keep the 908-cue sample, maximize the same difference, keep R times and roles, allow any number of cuts per R wearer row with **every** piece having at least k clicks. Use k = 2 and 3. Uncut original rows are always allowed. Check the maximum at unrestricted spacing and the largest successful spacing over observed gaps for each k, if any. A change in either conclusion would limit the earlier bound. Check the recurrence against direct enumeration on short examples and verify each returned assignment on all 908 cues. Count uniform longest-gap rules separately, including the strictest successful threshold if one exists. These tests use the outcomes, no forecast. Keep them separate from the initial data-backed audit.

@@ -24,6 +24,7 @@ def main() -> None:
     assert ls.returncode == 0
     for expected in (
         "tools/test_affected.py",
+        "tools/test_check_skill_sources.py",
         "tools/test_cutoff_check.py",
         "tools/test_ledger_pilot.py",
         "tools/test_listener_family.py",

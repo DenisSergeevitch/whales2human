@@ -1,0 +1,18 @@
+depth
+  1 to 5 min: +0.39 (+0.30 to +0.53), 1281 pairs, 628 later whales, 82 days, days turned as high 0.0000
+  5 to 12 min: +0.32 (+0.22 to +0.47), 941 pairs, 543 later whales, 49 days, days turned as high 0.0000
+  12 to 25 min: +0.25 (+0.13 to +0.36), 1408 pairs, 708 later whales, 45 days, days turned as high 0.0001
+  25 to 90 min: +0.13 (-0.22 to +0.41), 109 pairs, 81 later whales, 18 days, days turned as high 0.2371
+  12 to 90 min: +0.24 (+0.12 to +0.35), 1517 pairs, 733 later whales, 45 days, days turned as high 0.0006
+pace
+  1 to 5 min: +0.21 (+0.06 to +0.38), 477 pairs, 236 later whales, 33 days, days turned as high 0.0066
+  5 to 12 min: +0.14 (+0.00 to +0.33), 481 pairs, 320 later whales, 39 days, days turned as high 0.0316
+  12 to 25 min: +0.21 (+0.10 to +0.37), 611 pairs, 402 later whales, 36 days, days turned as high 0.0003
+  25 to 90 min: +0.47 (+0.34 to +0.55), 55 pairs, 41 later whales, 10 days, days turned as high 0.0064
+  12 to 90 min: +0.23 (+0.12 to +0.36), 666 pairs, 420 later whales, 36 days, days turned as high 0.0001
+sideways
+  1 to 5 min: +0.36 (+0.09 to +0.50), 435 pairs, 198 later whales, 33 days, days turned as high 0.0188
+  5 to 12 min: +0.43 (+0.26 to +0.64), 444 pairs, 284 later whales, 32 days, days turned as high 0.0001
+  12 to 25 min: +0.52 (+0.32 to +0.69), 485 pairs, 324 later whales, 32 days, days turned as high 0.0000
+  25 to 90 min: +0.82 (+0.75 to +0.86), 27 pairs, 22 later whales, 8 days, days turned as high 0.0124
+  12 to 90 min: +0.56 (+0.38 to +0.72), 512 pairs, 335 later whales, 33 days, days turned as high 0.0000

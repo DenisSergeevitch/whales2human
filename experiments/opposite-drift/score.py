@@ -85,11 +85,37 @@ def alone(r):
     return (r["y"] - r["own"])**2 - (r["y"] - r["own"] - .05 * r["vote"])**2
 
 
-def collect():
-    for line in (HERE / "inputs.sha256").read_text().splitlines():
-        digest, name = line.split()
-        if hashlib.sha256((HERE.parents[1] / name).read_bytes()).hexdigest() != digest:
+def verify_inputs():
+    """The 64 measurement tables never change. The two metadata hashes travel together."""
+    def pins(path):
+        lines = path.read_text().splitlines()
+        result = {name: digest for digest, name in (line.split() for line in lines)}
+        if len(result) != len(lines):
+            raise ValueError(f"Repeated input in {path.name}")
+        return result
+
+    original = pins(HERE / "inputs.sha256")
+    if len(original) != 66:
+        raise ValueError("Expected 66 original inputs")
+    versions = [original]
+    update = HERE / "metadata-3158.sha256"
+    # The historical replay in #3633 copies only the original manifest.
+    if update.is_file():
+        metadata = pins(update)
+        expected = {"experiments/whale-minutes/days.csv",
+                    "experiments/whale-minutes/recorders.csv"}
+        if set(metadata) != expected or not expected <= original.keys():
+            raise ValueError("Unexpected metadata paths")
+        versions.append(original | metadata)
+    for name in original:
+        digest = hashlib.sha256((HERE.parents[1] / name).read_bytes()).hexdigest()
+        versions = [v for v in versions if v[name] == digest]
+        if not versions:
             raise ValueError(name)
+
+
+def collect():
+    verify_inputs()
     days = {(r["recorder"], r["day"]): r["kind"] for r in table("days")}
     counts = Counter()
     rows = []

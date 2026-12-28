@@ -123,7 +123,7 @@ The model cannot see eddies smaller than about 9 km. We also withdraw one [earli
 
 ## Weak points
 
-- **One site.** WIL gave ten pair-minutes on three days and no forecast. SAV failed the entry rule (echo-delay error 43 and 58 ms, 40 allowed).
+- **One site.** WIL gave ten pair-minutes on three days and no forecast. SAV failed the entry rule (echo-delay error 43 and 58 ms, 40 allowed). Added in [#3642](https://github.com/DenisSergeevitch/whales2human/pull/3642): a [planned test at seven other places](../theories/current/next-way-elsewhere.md), from directions only, is too uncertain to tell, +0.23 (−0.00 to +0.46) where the same rule gives +0.38 at Blake Escarpment.
 - Few days carry most of the weight, and whales may return from year to year. We cannot tell individuals apart.
 - The pooled comparison and the simulation came after the score. The simulated whales are only roughly like real ones. They move at a similar speed and with a similar memory, but share less of their movement (about +0.15 instead of +0.28 in the first row).
 - At this sampling rate positions are poor. The script also prints a side-by-side score of -0.39 (-0.63 to -0.25). We had said beforehand that we would not count it, and we do not.

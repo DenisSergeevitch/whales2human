@@ -1,0 +1,38 @@
+# Post hoc checks of the S04 score (s04_checks.py, not in the plan)
+P1 nine sw140a codas credited to both wearers
+  wearer codas: clip 15 9, clip 16 13; targets in the two clips 7 of 109, on sw140a 7 of 20
+  every placement of the nine rows: 144144 placements, 102 to 107 targets left, gain -0.00323 to -0.00305 nats, above 0 in 0; sw140a gain -0.00016 to +0.00044
+  without both clips: 102 targets, gain -0.00323 nats, clip bootstrap 95% [-0.00735, -0.00048]; sw140a +0.00007 (13), sw140b -0.00300 (45), sw143a -0.00444 (44)
+P2 targets that make the S04 loss
+  summed gain -0.327 nats over 109 targets; 34 targets gain, 75 lose; median -0.00075
+  sw140b_Coda_25 sheet row 13: -0.137 nats; durations 0.922 > 1.238 > 0.816 s
+  sw143a_Coda_1 sheet row 4: -0.113 nats; durations 0.392 > 0.313 > 0.789 s
+  sw143a_Coda_3 sheet row 15: -0.021 nats; durations 0.321 > 0.363 > 0.332 s
+  sw143a_Coda_1 sheet row 5: -0.019 nats; durations 0.313 > 0.789 > 0.793 s
+  the first two hold 76% of the summed loss
+  the coda before the first ends with a gap of 0.528 s after gaps of 0.11 to 0.28 s; the other 19 wearer codas of 6 clicks in that clip end with a median gap of 0.121 s
+  second: change to the scored coda +0.93 in log duration; the largest change between neighbours of one named type in the S19A triples is 0.41
+  without those two, fit as scored: 107 targets, gain -0.00072 nats, clip bootstrap 95% [-0.00156, +0.00003]; sw140a +0.00013 (20), sw140b +0.00006 (44), sw143a -0.00192 (43)
+  all, fit on one-type development triples (type_mixing.py C): 109 targets, gain +0.06394 nats, clip bootstrap 95% [+0.00335, +0.15695]; sw140a -0.00510 (20), sw140b +0.06577 (45), sw143a +0.09345 (44)
+  without those two, one-type fit: 107 targets, gain -0.00373 nats, clip bootstrap 95% [-0.03261, +0.01588]; sw140a -0.00510 (20), sw140b -0.00168 (44), sw143a -0.00519 (43)
+P3 same-date S04 clips: most wearer codas that match (same count, every gap within 10 ms) at one common time offset (within 50 ms)
+  sw140b_Coda_12 (18 codas) and sw140b_Coda_14 (10): 42 matching pairs, at most 2 at one offset
+  sw143a_Coda_3 (19 codas) and sw143a_Coda_5 (10): 14 matching pairs, at most 1 at one offset
+  sw143a_Coda_3 (19 codas) and sw143a_Coda_6 (9): 8 matching pairs, at most 1 at one offset
+  sw143a_Coda_5 (10 codas) and sw143a_Coda_6 (9): 7 matching pairs, at most 1 at one offset
+  all 10 clip pairs with any match: at most 2 codas at one offset; offsets at which every wearer coda in the shared stretch matches: 0
+P4 worlds in which the next coda = last coda + e x last change + noise; 1000 worlds per row, seed 20261226
+  noise = the real changes from last to next coda, shuffled, random sign. Features, change and clips stay as observed.
+  root mean square change last to next: development 0.084, S04 0.109
+  S04 noise in the S04 worlds, e = 0.00: criteria 1 to 3 pass in 0.8%; with squared error in place of likelihood 1.7%
+  S04 noise in the S04 worlds, e = 0.05: criteria 1 to 3 pass in 9.4%; with squared error in place of likelihood 10.4%
+  S04 noise in the S04 worlds, e = 0.10: criteria 1 to 3 pass in 14.0%; with squared error in place of likelihood 17.7%
+  S04 noise in the S04 worlds, e = 0.20: criteria 1 to 3 pass in 11.7%; with squared error in place of likelihood 29.7%
+  S04 noise in the S04 worlds, e = 0.30: criteria 1 to 3 pass in 5.5%; with squared error in place of likelihood 41.0%
+  S04 noise in the S04 worlds, e = 0.50: criteria 1 to 3 pass in 3.1%; with squared error in place of likelihood 58.1%
+  development noise in the S04 worlds, e = 0.00: criteria 1 to 3 pass in 0.7%; with squared error in place of likelihood 1.0%
+  development noise in the S04 worlds, e = 0.05: criteria 1 to 3 pass in 9.3%; with squared error in place of likelihood 10.2%
+  development noise in the S04 worlds, e = 0.10: criteria 1 to 3 pass in 21.1%; with squared error in place of likelihood 16.6%
+  development noise in the S04 worlds, e = 0.20: criteria 1 to 3 pass in 37.8%; with squared error in place of likelihood 31.0%
+  development noise in the S04 worlds, e = 0.30: criteria 1 to 3 pass in 43.4%; with squared error in place of likelihood 44.5%
+  development noise in the S04 worlds, e = 0.50: criteria 1 to 3 pass in 48.6%; with squared error in place of likelihood 66.0%

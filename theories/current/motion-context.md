@@ -7,6 +7,10 @@ T-921 · [#921](https://github.com/DenisSergeevitch/whales2human/pull/921)
 · [Replay](../../experiments/README.md#alternate-tags-and-acceleration)
 · [Independent calculation](../../experiments/motion_context_check.py)
 
+**Correction, 26 December 2026 · Retire the broad first-gap prediction under revised posture.** On the 46 alternate windows the first-gap gain against history changed from +0.000266 to −0.002402. Revisit stays retired. Under whole posture Return and Cross move to open, but excluding correction edges retires them again. Neither advances. A loss on this supported panel suffices under the original rule. See [the posture audit by @sergey-nechaev](../../experiments/posture-audit/README.md) and [the reconstruction in #3595](../../experiments/first-gap-correction/README.md). The results below use the original published angles.
+
+## Original decision, 21 December 2026
+
 **Keep first-gap timing open. Retire the three broad transfer claims.**
 On alternate tags, adding the first gap improved the six-second forecast
 by 0.28% on average. Three of six dates improved, and omitting one date

@@ -1,0 +1,22 @@
+Long calls: 188 finished ends, 15 whales or dates | steady 81% (67 to 94) | one mistake forgiven 87% (72 to 98) | last two up 89% (74 to 100) | two before up 88% (78 to 97) | double gaps +1.1 points (-0.5 to +3.5) | long gaps 2.1% (-0.9 to 7.5) | split gaps 1.2% (-0.4 to 3.3) | deep steps back 14% (2 to 28)
+   S01: 88 finished on 8 dates with three or more, 100 long calls in all |       88%        93%        93%        93%
+   S02: 28 finished on 6 dates with three or more, 55 long calls in all |       75%        79%        82%        86%
+   S05: 72 finished on 1 dates with three or more, 83 long calls in all |       86%        86%        96%        89%
+   pace 30 to 60 ms: 134 calls |       90%        94%        94%        94%
+   pace faster than 30 ms: 54 calls |       74%        74%        89%        81%
+Buzzes off Dominica (S744C): 2668 finished ends, 19 whales or dates | steady 39% (29 to 50) | one mistake forgiven 61% (55 to 67) | last two up 74% (67 to 81) | two before up 51% (43 to 60) | double gaps +0.0 points (-0.7 to +0.7) | long gaps 2.3% (1.5 to 3.1) | split gaps 2.8% (1.6 to 4.1) | deep steps back 32% (23 to 41)
+   lowest share of buzzes with a finished end: 76%
+Buzzes off Norway 2005 to 2017 (S429C), whales with a vote: 702 finished ends, 9 whales or dates | steady 36% (23 to 49) | one mistake forgiven 50% (39 to 61) | last two up 74% (63 to 83) | two before up 47% (35 to 60) | double gaps -0.7 points (-1.4 to +0.1) | long gaps 1.5% (0.6 to 2.6) | split gaps 1.9% (0.1 to 3.9) | deep steps back 33% (18 to 49)
+   without a vote: 272 finished ends, 9 whales or dates | steady 26% (11 to 40) | one mistake forgiven 35% (19 to 51) | last two up 58% (41 to 72) | two before up 43% (29 to 56) | double gaps -0.1 points (-2.2 to +2.7) | long gaps 3.1% (0.6 to 5.9) | split gaps 7.0% (3.0 to 11.0) | deep steps back 40% (26 to 53)
+   Dominica: LESS STEADY, probably the whales, second question yes | steady, one mistake forgiven in the buzzes +20 (+5 to +34) | two steps before less last two +22 (+8 to +37) | steady, nothing forgiven +42 (+25 to +58) | last two steps up +14 (-2 to +28) | two steps before them up +36 (+23 to +49)
+   steady by whale: 82 66 64 53 52 44 43 42 37 32 31 30 30 26 24 24 20 20 19
+   Norway: LESS STEADY, probably the whales, second question yes | steady, one mistake forgiven in the buzzes +31 (+14 to +48) | two steps before less last two +26 (+7 to +44) | steady, nothing forgiven +46 (+26 to +63) | last two steps up +15 (-3 to +30) | two steps before them up +41 (+24 to +56)
+   steady by whale: 58 48 43 37 36 29 26 26 17
+   pace 25 to 30 ms: 158 buzzes of 8 old whales off Norway |       23%        39%        67%        32% | 13 calls |       62%        62%        69%        77%
+One whale off the Azores (S744A): 70 finished ends |       74%        80%        86%        86%
+Two tables off Norway (S429C, S243C). Times of the same click agree to 0.1 ms in 90%, once the shift of the clocks is taken off
+   whales with a vote, not finished in S429C: 58 ends stand in both, and in 40 S243C has ten clicks or more in the second in which S429C is silent
+   whales without a vote, not finished in S429C: 388 ends stand in both, and in 373 S243C has ten clicks or more in the second in which S429C is silent
+   finished, whales with a vote: 604 ends stand in both, 352 with the same last six clicks and nothing after them, in 101 S243C has at least one more click within a second
+   the last twelve clicks: S243C has the same click 3 to 8 ms away in 3.9%, 8 to 16 ms away in 0.4%
+   steady, if the last ten differences between the tables are settled in favour of a steady end, with clicks up to 0.15 s after it: 44% (34 to 54)

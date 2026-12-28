@@ -1,0 +1,167 @@
+{
+  "inputs_sha256": {
+    "Blainville_5minBin.csv": "0b222f5b3dc4341911187a764089359a8548ffa35ba85fef43361ba6f3c40833",
+    "Cuvier_5minBin.csv": "e66d0ac1a720a14cf7180b48cde6c732858eaa0a5c2b8109589c54497b4e7aee",
+    "Gervais_5minBin.csv": "1afc0e3296565c002ff5ea067249fa8dc382d2de8b222efdc2368a04b278c597",
+    "RissoGg1_5minBin.csv": "b24a5a0353113aa9ca58788a95c29affedf51f222e3566cbfed5964a94fddb19",
+    "RissoGg2_5minBin.csv": "33266e3646ecf43436ded93c815966b690d2e45d80fbcd1de38376fcf44408af",
+    "ShortBeakedCommonDolphin_5minBin.csv": "c8355275a4302382ca73996cfc056d0b685d3fe554355f207fb59655ad83dff0",
+    "ShortFinnedPilotWhale_5minBin.csv": "a6367e8540eb184749397902dbfb9b5283475b319ab836e60213c8b1103b25e3",
+    "Sowerby_5minBin.csv": "ddde2f7315c5e77a7bfad623b057a4fd9893d813f990ad9598d69f49ed1bde56",
+    "SpermWhale_5minBin.csv": "b21add8d0d98d1f9cd00e453a188bb0a32eeb8faf6b4f330037fd206a8e71cfd",
+    "True_5minBin.csv": "30682bb0e15927d69b6ec45df6be5aaf75937045281126248d74076270ddcc50"
+  },
+  "seed": 20261226,
+  "boot_draws": 4000,
+  "variance_inflate": 1.25,
+  "n_arm1_strata": 22,
+  "n_arm2_strata": 11,
+  "arm1_beaked_direct_ab": {
+    "verdict": "NO SILENCE >= 25%",
+    "support_ok": true,
+    "n_pilot": 11654,
+    "n_dolphin": 27633,
+    "n_spatial_placebo": 7268,
+    "n_weeks": 157,
+    "n_sites": 8,
+    "d_ab_pilot": -0.0654,
+    "ci95_pilot": [
+      -0.2425,
+      0.0995
+    ],
+    "d_ab_pilot_w": -0.0742,
+    "ci95_pilot_w": [
+      -0.2513,
+      0.0994
+    ],
+    "d_ab_dolphin_w": 0.0112,
+    "ci95_dolphin_w": [
+      -0.1135,
+      0.1266
+    ],
+    "pilot_minus_dolphin_w": -0.0855,
+    "pilot_minus_dolphin_p5_p95": [
+      -0.2567,
+      0.0896
+    ],
+    "d_ab_spatial": -0.0951,
+    "ci95_spatial": [
+      -0.2567,
+      0.0764
+    ],
+    "own_minus_spatial_p5": -0.1729,
+    "spatial_ok": true,
+    "loso": {
+      "BC": -0.0628,
+      "BP": 0.0133,
+      "BS": -0.0283,
+      "HZ": -0.1106,
+      "NC": -0.0552,
+      "NFC": -0.1017,
+      "OC": -0.0847,
+      "WC": -0.1274
+    },
+    "min_loso": -0.1274,
+    "lospo": {
+      "Blainville": -0.0342,
+      "Cuvier": -0.2481,
+      "Gervais": 0.0236,
+      "Sowerby": -0.0496,
+      "True": -0.0946
+    },
+    "min_lospo": -0.2481,
+    "loss_after_pilot": 0.0506,
+    "loss_before_pilot": 0.116,
+    "loss_after_dolphin_w": -0.0392,
+    "loss_before_dolphin_w": -0.0505
+  },
+  "arm1_beaked_matched_secondary": {
+    "n_pilot": 489,
+    "n_mirror": 522,
+    "n_dolphin": 1052,
+    "loss_after": -0.2605,
+    "ci95_after": [
+      -0.6752,
+      0.1053
+    ],
+    "loss_mirror": 0.1085,
+    "ci95_mirror": [
+      -0.1868,
+      0.3748
+    ],
+    "after_minus_mirror": -0.369,
+    "weighted_pilot": -0.2562,
+    "weighted_dolphin": -0.027
+  },
+  "arm2_sperm_direct_ab": {
+    "verdict": "NO SILENCE >= 15%",
+    "support_ok": true,
+    "n_pilot": 5706,
+    "n_dolphin": 11599,
+    "n_spatial_placebo": 0,
+    "n_weeks": 157,
+    "n_sites": 11,
+    "d_ab_pilot": -0.0593,
+    "ci95_pilot": [
+      -0.119,
+      0.0015
+    ],
+    "d_ab_pilot_w": -0.0517,
+    "ci95_pilot_w": [
+      -0.1119,
+      0.0105
+    ],
+    "d_ab_dolphin_w": -0.0293,
+    "ci95_dolphin_w": [
+      -0.0811,
+      0.0235
+    ],
+    "pilot_minus_dolphin_w": -0.0224,
+    "pilot_minus_dolphin_p5_p95": [
+      -0.0913,
+      0.047
+    ],
+    "d_ab_spatial": null,
+    "ci95_spatial": null,
+    "own_minus_spatial_p5": null,
+    "spatial_ok": true,
+    "loso": {
+      "BC": -0.0707,
+      "BP": -0.0608,
+      "BS": -0.0584,
+      "GS": -0.0644,
+      "HAT": -0.0777,
+      "HZ": -0.0614,
+      "JAX": -0.0586,
+      "NC": -0.0521,
+      "NFC": -0.0372,
+      "OC": -0.0579,
+      "WC": -0.0525
+    },
+    "min_loso": -0.0777,
+    "lospo": {},
+    "min_lospo": null,
+    "loss_after_pilot": 0.0703,
+    "loss_before_pilot": 0.1295,
+    "loss_after_dolphin_w": 0.0187,
+    "loss_before_dolphin_w": 0.048
+  },
+  "arm2_sperm_matched_secondary": {
+    "n_pilot": 1545,
+    "n_mirror": 1545,
+    "n_dolphin": 2543,
+    "loss_after": 0.0299,
+    "ci95_after": [
+      -0.0413,
+      0.1004
+    ],
+    "loss_mirror": 0.0623,
+    "ci95_mirror": [
+      -0.0067,
+      0.1313
+    ],
+    "after_minus_mirror": -0.0323,
+    "weighted_pilot": 0.0278,
+    "weighted_dolphin": -0.0414
+  }
+}

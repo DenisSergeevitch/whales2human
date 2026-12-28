@@ -52,6 +52,9 @@ T-929's shape is an association across the pooled dates: dip, then excess (froze
 
 ## Limits
 
+[Timing audit of the May transfer](../failed/pause-prefix.md) · [#3388](https://github.com/DenisSergeevitch/whales2human/pull/3388) reproduced +0.010024. Using only earlier A clicks for both the running flag and the end clock gave +0.016210 and −0.006181 nats per return on the two dates. The original score uses the completed annotations.
+
+
 - **Same recordings.** These are T-929's dates, and the band edges follow T-138's summary of overlapping recordings. Holding a date out checks forecasting within this collection. It is not an independent encounter, so the result is exploratory with respect to encounters.
 - **Small units.** 16 dates; one of them holds a third of the starts.
 - **Power** (from [@siriusfreak's review](https://github.com/DenisSergeevitch/whales2human/pull/949#pullrequestreview-6445503523) with his corrections [1](https://github.com/DenisSergeevitch/whales2human/pull/949#issuecomment-7921134325) and [2](https://github.com/DenisSergeevitch/whales2human/pull/949#issuecomment-7921456042); not recomputed here, [quoted](../../experiments/catch-up-forecast-checks.md#review-statements-quoted-not-recomputed)). In his simulations on these risk sets, with the effect the same on every date, the observed +0.0030 sits at the 99.5th percentile of a zero-effect null and at the 22nd percentile under T-929's effect. If that effect were real, the frozen criteria would pass at most about a third of the time. The observed bootstrap interval is wider than either simulation gives, so the dates differ more than sampling allows. A small positive gain, unlikely under a homogeneous null but not stable across dates, is what "weak or mixed" describes.

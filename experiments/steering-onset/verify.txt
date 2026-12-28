@@ -1,0 +1,6 @@
+Pairs, local tracks: 356 304
+Score and weighted post fraction: 9.6104e-05 0.520502326
+Zero, partial and full transfer: [102, 132, 122]
+Pair detections [500-draw CI, 4000-draw CI, both gates]: {"300": {"full": [253, 247, 234], "timed": [108, 108, 97], "ceiling": 133}, "2000": {"full": [1635, 1630, 1580], "timed": [703, 687, 625], "ceiling": 857, "clean_and_selected_reversals": [716, 1765, 1995]}}
+Full decisions after path refit [whole, timed]: [1506, 648]
+All checks passed.

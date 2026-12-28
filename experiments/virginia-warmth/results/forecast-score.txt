@@ -1,0 +1,8 @@
+VAC2018-506: 771 pieces with a row on 62 nights
+temperature 5/50/95% 10.5/11.7/12.9, spread left after season and hour 0.64
+slope: -4.29% per degree (-5.59 to -2.99)
+  a level for every 14 nights: -4.04% per degree (-5.49 to -2.59)
+  as low on 0.0% of 70 wrong dates
+BY THE PLAN: THE FORECAST HOLDS. -4.7% lies inside the interval
+level: the nights lie +2.1% from the line. THE LEVEL DOES NOT HOLD
+  told beside it, error of a night, root of the mean square: 3.1% with the temperature, 5.6% with one gap for all, 62 nights

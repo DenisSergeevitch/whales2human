@@ -1,0 +1,17 @@
+spacing,regime,miss,speed,minutes,eligible,fitted,known,gains,losses,both,neither
+original,exclusive,0.05,0,128,128,123,126,5,2,121,0
+original,exclusive,0.05,2,128,128,124,128,4,0,124,0
+original,exclusive,0.35,0,128,121,57,66,13,4,53,51
+original,exclusive,0.35,2,128,121,60,66,12,6,54,49
+original,two,0.05,0,128,128,5,7,5,3,2,118
+original,two,0.05,2,128,128,4,7,6,3,1,118
+original,two,0.35,0,128,128,8,8,7,7,1,113
+original,two,0.35,2,128,128,8,8,7,7,1,113
+wide,exclusive,0.05,0,128,128,102,122,22,2,100,4
+wide,exclusive,0.05,2,128,128,99,123,28,4,95,1
+wide,exclusive,0.35,0,128,121,32,56,32,8,24,57
+wide,exclusive,0.35,2,128,121,31,58,34,7,24,56
+wide,two,0.05,0,128,128,10,3,3,10,0,115
+wide,two,0.05,2,128,128,10,3,2,9,1,116
+wide,two,0.35,0,128,128,2,4,4,2,0,122
+wide,two,0.35,2,128,128,3,5,5,3,0,120

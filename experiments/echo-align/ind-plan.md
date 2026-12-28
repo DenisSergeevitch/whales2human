@@ -1,0 +1,7 @@
+# Independent replay of aligned path scores
+
+@alitsvin with Codex. Reproduce [the frozen alignment comparison](plan.md) after the known #3118 drift failure. Reuse only [the original inventory and scene construction](../recheck-shared-echo-path/score.py) on the same spent S07 day, 2 March 2015. Verify the manifest and all 219 pins. Candidate windows and injected filter family are known. No new caller, recipient or forecast.
+
+Solve each channel's ridge fit by augmented least squares with five causal taps 0,6,12,18,24 on clicks 1–2 and penalty 0.001 times mean column energy. Score clicks 3–4 after filtering, with inputs reversed, or without filtering. For each channel explicitly form all zero-padded shifts −60…60 frames and take the maximum absolute cosine (zero on zero norm). Average over channels and clicks. Compare also signed joint unshifted filtered cosine. Abstain on invalid scenes or fits.
+
+Rank echo over replacement, half credit for differences ≤1e−10 in magnitude. For each method and pair use the ascending fixed echo score of zero-based rank floor(n/5) among valid pairs disjoint in both components, accepting equality. Apply unchanged on drift. Count hits and false calls over all pairs. Omit each component in either role from evaluation with decisions frozen. Require ≥80% aligned hits with fewer false calls than relaxed on both panels, strict drift rank gain over relaxed and reversed after every omission. Report any failure.

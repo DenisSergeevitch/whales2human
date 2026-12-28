@@ -1,0 +1,8 @@
+Rows from R 3933 {'not one to one': 124, 'valid linked rows': 2789, 'click count': 20, 'intervals': 5, 'pair flags': 7, 'unselected tag': 988}
+Cells 144 {'eligible': 24, 'under ten': 111, 'one role': 8, 'ties': 1}
+Selected 13 cells, 1582 events
+Largest closed window 9
+Cells crossing zero 1
+Low units 12 positive 11 mean, omission extremes 0.413324771144258 0.37021175852309357 0.4614249877573714
+Positive guarantee True
+High units 12 positive 12 mean, omission extremes 0.8439242983600869 0.8337111768873804 0.8575901160915232

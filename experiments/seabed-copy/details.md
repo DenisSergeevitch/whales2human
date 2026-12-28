@@ -57,6 +57,8 @@ So we read all 189 recordings again ([exact_cut.py](exact_cut.py) mends the firs
 The table of the twelve places is on the page, every source with its distance and depth in [ground.csv](ground.csv).
 
 - **Ship's sonar** ([spot.csv](spot.csv)) was looked at after the test and has no vote. It also covers Kauai, where two whales had said soft. There it says hard. So it agrees with the sound at two spots of four.
+- **Where the sources differ.** The plan takes the first source that has something: samples, then photos, then world maps, then papers. The world maps name sediment at all five islands, sand at Saipan and ooze or clay at the others. At four of them samples or photos come first, and those say rock. At Kona nothing comes before the maps, so it counts as soft.
+- **The photos at Wake lean to rock.** They come from a list of deep-sea corals, and corals like hard ground. The plan wanted this said where that source decides, and it was missing here until 26 December. It decides at Wake only: of 89 notes on the ground 72 say bedrock, 10 boulders, 6 sediment and 1 something else.
 - **The queries.** For the ten places that samples or photos decide the exact query is in [SSEAFLOOR](../../SOURCES.md#sseafloor-known-sea-floor-at-the-recorders). After the review of 25 December we ran these queries again and every count was the same. One name was wrong in our table: the second dredge at Pearl and Hermes B is `KK720702` station 10. It also brought up volcanic rock.
 
 ## Does a weak copy tell mud from rock?

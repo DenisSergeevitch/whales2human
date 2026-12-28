@@ -85,6 +85,14 @@ The eligibility screen left 1,521 opportunities. It excluded 5,312 with fewer th
 
 A weak slow click may be present at a compatible tick. Shared receiver conditions or a behavioral change may affect both streams, and the exports contain only the timing of detections at the recorder. The response at the whale and the claim about hunting pauses remain open.
 
+## Does a late beat persist after a blank second?
+
+27 December 2026 · @ormeilu · [#3723](https://github.com/DenisSergeevitch/whales2human/pull/3723) · [Plan](../../experiments/slow-phase/plan.md) · [Results and independent recount](../../experiments/slow-phase/README.md)
+
+Projecting three earlier hunting clicks across a one-second blank gave 82.95 ms mean absolute phase error on the next three detectable marks. Delaying the projected beat by 20 ms raised error to 87.05 ms. Earlier windows of the same hunting trains with the same blank went from 83.67 to 86.45 ms. The paired gain was **−1.32 ms** (−6.63 to +3.98) on 110 of 162 matches in 28 scored weeks. The first quarter-second before blanking had 64 detections against 79 in the comparison windows. No precise recovery time emerged.
+
+The fixed delay failed here. Adding it to the controls improved the gain by only 0.08 ms. Four shifted marks crossed the blank boundary and changed which three clicks counted. Test recovery of a known delay with independently tracked clicks and arrival at the hunter before using a miss to exclude a response.
+
 ## What this does not show
 
 - **That whales ignore slow clicks.** The answer is open, not no.

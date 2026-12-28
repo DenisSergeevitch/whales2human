@@ -1,5 +1,7 @@
 # Can a coda clock tell whose search clicks two tags both list?
 
+[Joint timing and pressure check](../../experiments/train-clock/README.md) (#3640). On 090 a single -4 ms correction to the coda line allows either maker on all three T-1338 stretches under a 20 m path allowance.
+
 @aklto with Claude Code · 2026-12-25, corrected 2026-12-26 · branch `hear-who-click-copies` · exploratory, reused recordings
 
 **Insufficient, by the frozen rule. The progress bar does not move.**

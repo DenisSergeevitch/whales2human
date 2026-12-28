@@ -1,0 +1,78 @@
+depth-ahead/whales.csv
+  development: 2360 pairs, 1009 targets, b 0.3579642164
+  duration refit: 1051 pairs, 526 targets, b 0.2279872733
+All: 3081 initial pairs, 1206 retained
+  a, original: 634 tracks, 50 dates, +0.11877520 (+0.06188418, +0.18518744), 0 undefined
+  b, original on retained targets: 362 tracks, 35 dates, +0.11778161 (+0.04723325, +0.20026266), 0 undefined
+  c, duration rule on retained targets: 362 tracks, 35 dates, +0.03026891 (-0.05045409, +0.18149670), 0 undefined
+  paired change c minus b: 362 tracks, 35 dates, -0.08751270 (-0.12285914, -0.01218394), 0 undefined
+  original on lost targets: 272 tracks, 41 dates, +0.12033918 (+0.03331655, +0.19728468), 0 undefined
+  duration with zero on lost targets: 634 tracks, 50 dates, +0.01850973 (-0.02711020, +0.10122645), 0 undefined
+  duration refit on retained targets: 362 tracks, 35 dates, +0.04311042 (-0.00842345, +0.14378390), 0 undefined
+Different files: 2223 initial pairs, 755 retained
+  a, original: 432 tracks, 30 dates, +0.08528051 (+0.04198715, +0.17781606), 0 undefined
+  b, original on retained targets: 203 tracks, 14 dates, +0.08843583 (-0.01754751, +0.18722768), 0 undefined
+  c, duration rule on retained targets: 203 tracks, 14 dates, -0.04859813 (-0.14509695, +0.15243890), 0 undefined
+  paired change c minus b: 203 tracks, 14 dates, -0.13703396 (-0.18648597, -0.01503282), 0 undefined
+  original on lost targets: 229 tracks, 27 dates, +0.08184108 (+0.02837936, +0.19565516), 0 undefined
+  duration with zero on lost targets: 432 tracks, 30 dates, -0.02534587 (-0.06642678, +0.07047816), 0 undefined
+Gap under 720 s: 2214 initial pairs, 929 retained
+  a, original: 544 tracks, 47 dates, +0.13753046 (+0.05632496, +0.19867042), 0 undefined
+  b, original on retained targets: 325 tracks, 31 dates, +0.11976102 (-0.00969346, +0.20217816), 0 undefined
+  c, duration rule on retained targets: 325 tracks, 31 dates, +0.04400882 (-0.05211359, +0.19189113), 0 undefined
+  paired change c minus b: 325 tracks, 31 dates, -0.07575219 (-0.10726043, -0.00325245), 0 undefined
+  original on lost targets: 219 tracks, 34 dates, +0.17022721 (+0.04466434, +0.24329593), 0 undefined
+  duration with zero on lost targets: 544 tracks, 47 dates, +0.02851306 (-0.02227192, +0.11903491), 0 undefined
+Gap at least 720 s: 867 initial pairs, 277 retained
+  a, original: 280 tracks, 20 dates, +0.01088020 (-0.02789138, +0.17349967), 0 undefined
+  b, original on retained targets: 116 tracks, 10 dates, +0.07026389 (+0.00435375, +0.24334299), 0 undefined
+  c, duration rule on retained targets: 116 tracks, 10 dates, +0.01674538 (-0.09350977, +0.22670526), 0 undefined
+  paired change c minus b: 116 tracks, 10 dates, -0.05351851 (-0.14075871, +0.00873421), 0 undefined
+  original on lost targets: 164 tracks, 18 dates, -0.04121398 (-0.09735143, +0.13959929), 0 undefined
+  duration with zero on lost targets: 280 tracks, 20 dates, +0.00782520 (-0.03833696, +0.10100860), 0 undefined
+Without two heavy dates: 394 initial pairs, 125 retained
+  a, original: 234 tracks, 48 dates, +0.11198403 (+0.01596017, +0.20312372), 0 undefined
+  b, original on retained targets: 100 tracks, 33 dates, +0.10566280 (-0.01806346, +0.23575305), 0 undefined
+  c, duration rule on retained targets: 100 tracks, 33 dates, +0.03902811 (-0.11071067, +0.21066457), 0 undefined
+  paired change c minus b: 100 tracks, 33 dates, -0.06663469 (-0.12130467, -0.00772397), 0 undefined
+  original on lost targets: 134 tracks, 39 dates, +0.11695972 (-0.01421956, +0.23236075), 0 undefined
+  duration with zero on lost targets: 234 tracks, 48 dates, +0.01718980 (-0.04494944, +0.09544137), 0 undefined
+lander-moved/tables/whales.csv
+  development: 3000 pairs, 1228 targets, b 0.4108559262
+  duration refit: 1311 pairs, 648 targets, b 0.3529458408
+All: 3081 initial pairs, 1206 retained
+  a, original: 634 tracks, 50 dates, +0.12317869 (+0.05711335, +0.19639259), 0 undefined
+  b, original on retained targets: 362 tracks, 35 dates, +0.12371699 (+0.03992957, +0.21386437), 0 undefined
+  c, duration rule on retained targets: 362 tracks, 35 dates, +0.01726448 (-0.07600524, +0.18747129), 0 undefined
+  paired change c minus b: 362 tracks, 35 dates, -0.10645251 (-0.14711461, -0.01922577), 0 undefined
+  original on lost targets: 272 tracks, 41 dates, +0.12233138 (+0.02416859, +0.21111119), 0 undefined
+  duration with zero on lost targets: 634 tracks, 50 dates, +0.01055740 (-0.04030310, +0.10443462), 0 undefined
+  duration refit on retained targets: 362 tracks, 35 dates, +0.03126905 (-0.04807440, +0.18072292), 0 undefined
+Different files: 2223 initial pairs, 755 retained
+  a, original: 432 tracks, 30 dates, +0.08481794 (+0.03590916, +0.18986401), 0 undefined
+  b, original on retained targets: 203 tracks, 14 dates, +0.09126171 (-0.03387928, +0.19992910), 0 undefined
+  c, duration rule on retained targets: 203 tracks, 14 dates, -0.07376015 (-0.18326621, +0.15322487), 0 undefined
+  paired change c minus b: 203 tracks, 14 dates, -0.16502186 (-0.22119262, -0.02348684), 0 undefined
+  original on lost targets: 229 tracks, 27 dates, +0.07779398 (+0.01776166, +0.21034227), 0 undefined
+  duration with zero on lost targets: 432 tracks, 30 dates, -0.03846887 (-0.08495455, +0.07110483), 0 undefined
+Gap under 720 s: 2214 initial pairs, 929 retained
+  a, original: 544 tracks, 47 dates, +0.14476373 (+0.04973451, +0.21311163), 0 undefined
+  b, original on retained targets: 325 tracks, 31 dates, +0.12503057 (-0.02949762, +0.21614506), 0 undefined
+  c, duration rule on retained targets: 325 tracks, 31 dates, +0.03294785 (-0.07711517, +0.20012810), 0 undefined
+  paired change c minus b: 325 tracks, 31 dates, -0.09208272 (-0.12812920, -0.00876989), 0 undefined
+  original on lost targets: 219 tracks, 34 dates, +0.18107382 (+0.03701999, +0.26435084), 0 undefined
+  duration with zero on lost targets: 544 tracks, 47 dates, +0.02134671 (-0.03504821, +0.12292889), 0 undefined
+Gap at least 720 s: 867 initial pairs, 277 retained
+  a, original: 280 tracks, 20 dates, -0.00276225 (-0.04657852, +0.18002461), 0 undefined
+  b, original on retained targets: 116 tracks, 10 dates, +0.06850136 (-0.00923404, +0.25988007), 0 undefined
+  c, duration rule on retained targets: 116 tracks, 10 dates, +0.00236780 (-0.12796301, +0.23518263), 0 undefined
+  paired change c minus b: 116 tracks, 10 dates, -0.06613356 (-0.16658101, +0.00575389), 0 undefined
+  original on lost targets: 164 tracks, 18 dates, -0.06527805 (-0.12940101, +0.14260963), 0 undefined
+  duration with zero on lost targets: 280 tracks, 20 dates, +0.00110648 (-0.05252280, +0.10544639), 0 undefined
+Without two heavy dates: 394 initial pairs, 125 retained
+  a, original: 234 tracks, 48 dates, +0.11325210 (+0.00397788, +0.21755908), 0 undefined
+  b, original on retained targets: 100 tracks, 33 dates, +0.10376299 (-0.03673888, +0.25205860), 0 undefined
+  c, duration rule on retained targets: 100 tracks, 33 dates, +0.02462613 (-0.14813902, +0.22206330), 0 undefined
+  paired change c minus b: 100 tracks, 33 dates, -0.07913686 (-0.14187083, -0.01091056), 0 undefined
+  original on lost targets: 134 tracks, 39 dates, +0.12072135 (-0.02832177, +0.25219225), 0 undefined
+  duration with zero on lost targets: 234 tracks, 48 dates, +0.01084649 (-0.05948870, +0.09957936), 0 undefined

@@ -1,0 +1,47 @@
+30 March, minutes 0 to 10
+  whale 1 at G: 490 clicks, 0.8 km, 71 degrees, echo after 783 ms | 12.2 dB high, half of it 12.2 ms before and 23.2 ms after its top | seen after 10, 100, 62 of 100 clicks
+      G: 10, 50 and 90 of 100 of the energy: echo by -8.3, -0.8, 19.4 ms, straight click by -9.0, -4.7, 3.5 ms; the echo falls by e in 11 ms
+      G: 489 loud clicks, one echo against the time due: loudest step -7.2 ms, scatter 4.4; hump -11.0 ms, scatter 1.5
+  whale 1 at H: 546 clicks, 4.4 km, 27 degrees, echo after 255 ms | 7.9 dB high, half of it 8.5 ms before and 14.0 ms after its top | seen after 71, 81, 95 of 100 clicks
+      H: 10, 50 and 90 of 100 of the energy: echo by -3.8, 7.2, 29.0 ms, straight click by -1.8, 5.1, 13.2 ms; the echo falls by e in 11 ms
+      H: 333 loud clicks, one echo against the time due: loudest step -0.8 ms, scatter 5.9; hump -3.8 ms, scatter 4.1
+  whale 1 at I: 540 clicks, 4.4 km, 27 degrees, echo after 273 ms | 7.7 dB high, half of it 8.8 ms before and 15.2 ms after its top | seen after 60, 95, 91 of 100 clicks
+      I: 10, 50 and 90 of 100 of the energy: echo by -5.0, 4.1, 28.6 ms, straight click by -1.6, 3.4, 10.8 ms; the echo falls by e in 13 ms
+      I: 422 loud clicks, one echo against the time due: loudest step -3.5 ms, scatter 5.6; hump -5.5 ms, scatter 4.1
+  whale 1 at J: 535 clicks, 3.0 km, 34 degrees, echo after 350 ms | 9.2 dB high, half of it 11.0 ms before and 18.8 ms after its top | seen after 38, 87, 77 of 100 clicks
+      J: 10, 50 and 90 of 100 of the energy: echo by -6.3, 4.4, 41.3 ms, straight click by -0.8, 5.6, 24.6 ms; the echo falls by e in 18 ms
+      J: 378 loud clicks, one echo against the time due: loudest step -5.1 ms, scatter 5.4; hump -7.5 ms, scatter 4.4
+  in the middle of 4 pairs of whale and microphone: seen after 45 (test of ear.py), 91 (loudest step), 81 (hump) of 100 clicks; the hump sees more than the test of ear.py in 4 pairs
+30 March, minutes 10 to 25
+  whale 1 at G: 779 clicks, 1.3 km, 59 degrees, echo after 693 ms | 14.2 dB high, half of it 6.2 ms before and 24.5 ms after its top | seen after 93, 99, 100 of 100 clicks
+      G: 10, 50 and 90 of 100 of the energy: echo by -1.9, 7.1, 29.3 ms, straight click by -2.7, 0.9, 7.2 ms; the echo falls by e in 12 ms
+      G: 779 loud clicks, one echo against the time due: loudest step +1.2 ms, scatter 4.4; hump -0.5 ms, scatter 3.7
+  whale 1 at H: 785 clicks, 5.0 km, 25 degrees, echo after 244 ms | 7.3 dB high, half of it 4.8 ms before and 13.2 ms after its top | seen after 78, 99, 99 of 100 clicks
+      H: 10, 50 and 90 of 100 of the energy: echo by -4.3, 3.4, 28.3 ms, straight click by -2.5, 0.7, 6.9 ms; the echo falls by e in 12 ms
+      H: 774 loud clicks, one echo against the time due: loudest step -2.0 ms, scatter 3.7; hump -2.5 ms, scatter 1.9
+  whale 1 at I: 782 clicks, 3.9 km, 31 degrees, echo after 327 ms | 7.7 dB high, half of it 6.2 ms before and 15.0 ms after its top | seen after 49, 99, 96 of 100 clicks
+      I: 10, 50 and 90 of 100 of the energy: echo by -5.9, 2.6, 29.0 ms, straight click by -2.8, 0.9, 7.9 ms; the echo falls by e in 14 ms
+      I: 774 loud clicks, one echo against the time due: loudest step -4.0 ms, scatter 4.1; hump -5.0 ms, scatter 3.0
+  in the middle of 3 pairs of whale and microphone: seen after 73 (test of ear.py), 99 (loudest step), 98 (hump) of 100 clicks; the hump sees more than the test of ear.py in 3 pairs
+25 March
+  whale 1 at A: 1034 clicks, 5.9 km, 22 degrees, echo after 184 ms | 2.3 dB high, half of it 5.0 ms before and 12.5 ms after its top | seen after 30, 26, 38 of 100 clicks
+  whale 2 at A: 827 clicks, 1.8 km, 56 degrees, echo after 708 ms | 5.2 dB high, half of it 5.2 ms before and 16.2 ms after its top | seen after 50, 61, 65 of 100 clicks
+  whale 3 at A: 940 clicks, 3.1 km, 38 degrees, echo after 424 ms | 3.5 dB high, half of it 7.8 ms before and 10.8 ms after its top | seen after 24, 30, 40 of 100 clicks
+  whale 4 at A: 443 clicks, 2.1 km, 48 degrees, echo after 529 ms | 5.0 dB high, half of it 7.0 ms before and 13.2 ms after its top | seen after 32, 63, 67 of 100 clicks
+  whale 1 at B: 1097 clicks, 3.7 km, 32 degrees, echo after 315 ms | 3.7 dB high, half of it 5.2 ms before and 16.5 ms after its top | seen after 53, 55, 73 of 100 clicks
+  whale 2 at B: 1002 clicks, 8.5 km, 16 degrees, echo after 138 ms | 0.8 dB high, half of it 5.8 ms before and 10.0 ms after its top | seen after 2, 3, 8 of 100 clicks
+  whale 3 at B: 971 clicks, 7.1 km, 19 degrees, echo after 156 ms | 1.8 dB high, half of it 6.5 ms before and 9.5 ms after its top | seen after 17, 14, 28 of 100 clicks
+  whale 4 at B: 493 clicks, 7.7 km, 17 degrees, echo after 123 ms | 1.0 dB high, half of it 4.0 ms before and 5.2 ms after its top | seen after 4, 3, 11 of 100 clicks
+  whale 1 at C: 1097 clicks, 3.6 km, 32 degrees, echo after 323 ms | 4.2 dB high, half of it 5.2 ms before and 12.2 ms after its top | seen after 34, 59, 58 of 100 clicks
+  whale 2 at C: 1000 clicks, 6.1 km, 22 degrees, echo after 225 ms | 1.7 dB high, half of it 7.8 ms before and 7.5 ms after its top | seen after 32, 29, 46 of 100 clicks
+  whale 3 at C: 962 clicks, 4.8 km, 26 degrees, echo after 266 ms | 2.0 dB high, half of it 6.8 ms before and 9.0 ms after its top | seen after 31, 35, 49 of 100 clicks
+  whale 4 at C: 478 clicks, 5.7 km, 22 degrees, echo after 196 ms | 1.7 dB high, half of it 6.8 ms before and 6.5 ms after its top | seen after 31, 23, 55 of 100 clicks
+  whale 1 at E: 1072 clicks, 1.2 km, 63 degrees, echo after 665 ms | 5.0 dB high, half of it 8.5 ms before and 17.8 ms after its top | seen after 16, 73, 50 of 100 clicks
+  whale 2 at E: 985 clicks, 5.6 km, 24 degrees, echo after 253 ms | 1.6 dB high, half of it 6.5 ms before and 9.2 ms after its top | seen after 25, 20, 34 of 100 clicks
+  whale 3 at E: 930 clicks, 4.7 km, 28 degrees, echo after 287 ms | 3.3 dB high, half of it 6.2 ms before and 11.0 ms after its top | seen after 45, 46, 58 of 100 clicks
+  whale 4 at E: 474 clicks, 4.8 km, 26 degrees, echo after 249 ms | 2.7 dB high, half of it 6.0 ms before and 10.2 ms after its top | seen after 42, 39, 58 of 100 clicks
+  whale 1 at F: 1067 clicks, 6.3 km, 20 degrees, echo after 164 ms | 2.6 dB high, half of it 2.8 ms before and 9.2 ms after its top | seen after 37, 42, 51 of 100 clicks
+  whale 2 at F: 954 clicks, 5.9 km, 24 degrees, echo after 261 ms | 2.6 dB high, half of it 5.8 ms before and 7.8 ms after its top | seen after 40, 39, 58 of 100 clicks
+  whale 3 at F: 927 clicks, 4.8 km, 26 degrees, echo after 270 ms | 2.3 dB high, half of it 6.0 ms before and 7.8 ms after its top | seen after 32, 40, 48 of 100 clicks
+  whale 4 at F: 459 clicks, 5.7 km, 22 degrees, echo after 194 ms | 3.3 dB high, half of it 3.5 ms before and 9.8 ms after its top | seen after 51, 52, 67 of 100 clicks
+  in the middle of 20 pairs of whale and microphone: seen after 31 (test of ear.py), 38 (loudest step), 48 (hump) of 100 clicks; the hump sees more than the test of ear.py in 20 pairs

@@ -1,0 +1,28 @@
+POST HOC, after the frozen score and the review. Input hashes in inputs.sha256: True (9 files)
+
+== scorer reading (span from coda start) ==
+Fate of heard codas by caller class:
+fate     listener tag only  own coda over cue  pitch  shallow  span  used
+cls                                                                      
+partner                  0                 27     55       16    14    50
+single                 430                  0      0        0     0     0
+third                    0                 21     63       26    14    90
+  partner: lost to the pitch rule 55 of 105 that reached it
+  third: lost to the pitch rule 63 of 153 that reached it
+Moments by listener (third / all):
+  sw14_119a: 12 / 20
+  sw14_119b: 13 / 18
+  sw15_078a: 0 / 1
+  sw15_090a: 26 / 26
+  sw15_090b: 39 / 75
+moments 140 (third 90), episodes 9, dates 3
+F -1.77  P +6.34  D -8.11  held-out MSE 955.12 -> 980.67
+episode bootstrap (2000, seed 20261226, date strata): F [-7.55, +3.22]  D [-29.59, +2.54]  resamples dropped for losing a class or too few rows: 0
+listener fixed effects instead of date: F -0.42 [-7.70, +4.01]  D -7.31 [-29.31, +3.28]  dropped 0
+without listener sw15_090a (all third): n 114 (third 64) F +0.30
+moments whose window lies within 100 s of an unrepaired record skip (plan rule): 0
+
+== plan reading (span from 60 s before) ==
+moments 139 (third 90), episodes 8, dates 2
+F -1.77  P +6.34  D -8.11  held-out MSE 6822116.82 -> 6937821.55
+episode bootstrap (2000, seed 20261226, date strata): F [-7.55, +3.22]  D [-29.59, +2.54]  resamples dropped for losing a class or too few rows: 0

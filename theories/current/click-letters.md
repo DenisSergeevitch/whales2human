@@ -6,6 +6,8 @@
 
 *Corrected 24 December 2026 after review: the first version said that the letters are shared, and blamed one step of the old recipe for the dive difference. The times of 19 recordings were also wrong.*
 
+*Added 26 December 2026: beside the published labels, `I` goes with *i* in Atwood, but as well with shallow calls. [T-3608](coda-two-listeners.md#the-five-letters) has a lead that it follows depth in other whales too. Compare letters only at like depths.*
+
 24 December 2026 · exploratory, reused recordings · @crimeacs with Claude Code · [#2776](https://github.com/DenisSergeevitch/whales2human/pull/2776) · [Plan](../../experiments/click-letters/plan.md) · [Table, programs, replay](../../experiments/click-letters/README.md) · [Output](../../experiments/click-letters/check.txt)
 
 ## The letters

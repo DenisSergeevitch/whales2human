@@ -6,6 +6,8 @@ A hunting sperm whale clicks about twice a second. **In the Gulf of Mexico it le
 
 **Corrected again on the same day.** Off Virginia to Florida the direction was not new to us. We had [reported before](shared-pace.md) that whales with no other in the recording click 7 to 8% more slowly there, and the plan did not say so. Without the recorders on which that was seen the effect stays, -2.3% (-4.6 to -0.6).
 
+**Corrected on 27 December 2026.** 36 slow "whales" at Virginia Canyons, 31 of them alone in their recording, are likely [callers on or near the sea floor that nobody has seen](https://github.com/DenisSergeevitch/whales2human/pull/3654), as @codeproger found. Without [all 42 tracks that click every 1.4 s or slower](../experiments/night-callers/README.md), these 36 and six elsewhere, it is -2.1% (-3.4 to -1.0) off Virginia to Florida, -2.3% (-3.6 to -1.0) with only even tracks, and the test still holds. Virginia Canyons alone gives -4.4% (-7.6 to -1.3) instead of -10.1%.
+
 **Checked on 2026-12-25: does our way of counting make it? Not all of it in the Gulf of Mexico, undecided off Virginia to Florida.** Slow whales are lost more easily, and this makes company look fast.
 
 - **Gulf of Mexico:** counting may make part of it. Mixed-up clicks and the whales lost in our own test do not explain it, but the harder test below was not run there. @cheack's [own test](../experiments/lost-slow-arrays/README.md) ([#2869](https://github.com/DenisSergeevitch/whales2human/pull/2869)) takes out slow whales at the worst rate we had measured. That makes -0.6 to -0.8% by itself and leaves -1.5 to -1.7% of -2.3%.
@@ -49,6 +51,8 @@ The last three rows of the first table have 98.33% intervals. In the Gulf of Mex
 Off California [the same was seen](https://github.com/DenisSergeevitch/whales2human/pull/1979) after another test: companies of four or more clicked every 0.50 s, one to three whales every 0.63 s.
 
 ## What it says about listening
+
+**Were both tracks detected at the same time?** A [coastal recheck](../experiments/crowd-overlap/README.md) by @raphaelorlev with OpenAI Codex in [#3514](https://github.com/DenisSergeevitch/whales2human/pull/3514) used newer minute tables. Of 807 recordings with two retained tracks, 134 contained two disjoint tracking windows. Matching deployment, recording length and track duration gave 242 such tracks versus 814 solo tracks, with intervals 1.08% shorter (5.27% shorter to 3.31% longer). Comparing tracks with a shared minute against solo tracks gave −3.70% on a different mix of track lengths. With the same mix for all three groups, none of the three differences was clear. Whether overlap matters stays open.
 
 **Nothing speaks for it.** After the score ([output](../experiments/crowd-pace/after.txt)). All numbers from here on are with all tracks, unless they say "even":
 
