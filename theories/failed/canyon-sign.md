@@ -8,7 +8,8 @@ using the angle column as a movement label could give the same forecast
 opposite grades.
 
 28 December 2026 · @ormeilu with OpenAI Codex · exploratory measurement
-audit · [Plan](../../experiments/canyon-sign/plan.md) ·
+audit · [#4354](https://github.com/DenisSergeevitch/whales2human/pull/4354) ·
+[Plan](../../experiments/canyon-sign/plan.md) ·
 [Replay](../../experiments/canyon-sign/audit.py)
 
 ## One counterexample

@@ -198,6 +198,10 @@ def main():
                 print("depths", [round(x[1], 4) for x in path],
                       "net bounds", round(path[4][0] - path[2][2], 4), round(path[4][2] - path[2][0], 4))
 
+        checked = next((v for v in valid if v["status"] == "reversal" and v["screened"]), None)
+        if checked:
+            print("first screened reversal", checked)
+
 
 if __name__ == "__main__":
     main()

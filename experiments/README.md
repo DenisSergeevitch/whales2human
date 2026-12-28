@@ -3640,6 +3640,10 @@ seven groups and 373.5172 / 369.5258 / 378.8681 / 374.3543 Hz. Strict is a
 post hoc check with 1,732 scores. All decisions are in `cases.csv` and
 `strict.csv` in the working directory.
 
+## Canyon depth sign
+
+[T02 report](../theories/failed/canyon-sign.md) · [Plan](canyon-sign/plan.md). Run `python3 -I experiments/canyon-sign/audit.py` from the root with Python 3.10+ and the checked-in [Gulf tables](gulf-pace/). Add `--cases` for every decision. Expect 23/55 opposite signs at an assumed 500 m, 0/55 with range fixed twice and 4/38 at 1 km.
+
 ## Gulf track end
 
 [Report for #2615](../theories/failed/gulf-slowing.md) · [Plan](gulf-slowing-plan.md). Use Python 3.12.10 with NumPy 2.5.1. From the root, set `D` to an external directory containing the [13 named files](gulf-slowing.sha256) unchanged from @abarsegov's [#2560 tables at eed6ecf1f](https://github.com/abarsegov/whales2human/tree/eed6ecf1f14bfc1aa59ae4d3f09a69bfe5494892/experiments/gulf-pace) derived from [S1812G](../SOURCES.md#s1812g-gulf-receivers). Keep the four minutes files compressed. The program verifies each SHA-256 before use.
