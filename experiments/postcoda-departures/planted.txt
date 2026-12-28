@@ -1,0 +1,14 @@
+=== DEV planted-dive & null control (phr_a_04 real 200 kHz background ONLY) ===
+Background DEV file: PHR_A_04_110412_011230.x.flac (274.2 MB)
+Loaded 600.0 s of real DEV phr_a_04 200 kHz background
+Null (un-injected DEV noise): clicks=300, false departures=0
+  Planted x=  500m v=1.0m/s echoSNR=10.0dB -> HIT  t_det=120s (err=+0s), score=14.3, x_hat=1000m, v_hat=1.33m/s | rev_FP=0
+  Planted x=  500m v=1.4m/s echoSNR=10.0dB -> HIT  t_det=115s (err=-5s), score=7.1, x_hat=125m, v_hat=1.18m/s | rev_FP=0
+  Planted x= 1000m v=1.1m/s echoSNR= 9.0dB -> HIT  t_det=120s (err=+0s), score=15.7, x_hat=1400m, v_hat=1.38m/s | rev_FP=0
+  Planted x= 1500m v=1.2m/s echoSNR= 8.0dB -> HIT  t_det=120s (err=+0s), score=16.0, x_hat=2400m, v_hat=1.78m/s | rev_FP=0
+  Planted x= 2000m v=1.3m/s echoSNR= 8.0dB -> HIT  t_det=120s (err=+0s), score=16.2, x_hat=2000m, v_hat=1.30m/s | rev_FP=0
+  Planted x= 2500m v=1.5m/s echoSNR= 7.0dB -> HIT  t_det=120s (err=+0s), score=16.2, x_hat=1000m, v_hat=0.75m/s | rev_FP=0
+  Planted x=  800m v=0.9m/s echoSNR= 6.0dB -> HIT  t_det=120s (err=+0s), score=15.0, x_hat=750m, v_hat=0.88m/s | rev_FP=0
+  Planted x= 1200m v=1.2m/s echoSNR=12.0dB -> HIT  t_det=120s (err=+0s), score=16.3, x_hat=875m, v_hat=1.00m/s | rev_FP=0
+
+Summary: recovered 8/8 planted dives, median timing err=+0.0s (max |err|=5s), null_FP=0, time_reversed_FP=0/8

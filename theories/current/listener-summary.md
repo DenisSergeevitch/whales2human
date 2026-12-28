@@ -71,6 +71,8 @@ On 93 cases with both earlier and later matches, the other track helped estimate
 
 ## How much a "no" is worth
 
+**Which clicks are audible matters.** [T-3901](collision-coverage.md) shows why the [T-2655](../failed/near-collision.md) delay test needs exposure at near-collisions. In all 22 directions, the listener could have access to 70% of nearby partner marks yet none of the potential triggers. Independent losses give a different comparison.
+
 **A "no" excludes only what its interval leaves out, or what its page planted and found.** Of 49 failed whale tests on any question, drawn at random, at most about a third (35%) could have found an effect of plausible size ([T-1467](fair-chance.md)). Tests with a known or planted answer:
 
 | Found | Missed |
@@ -118,6 +120,7 @@ starting, including windows when both or neither start.
 - **Strangers pass as partners** when their first hunts begin together, in 52% of made-up studies by one usual way of counting chance ([T-1930](strangers.md)).
 - **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence. Even the published role and link decisions can use later marks. In the [T-2913 deadline audit](../failed/paired-spacing-prefix.md), five of 600 decisions changed when only completed marks were available at issue. In a [two-tag check](../failed/click-source-clocks.md), allowing just ±5 ms left the earlier side open on all 116 singly credited codas from 31 March and 1 April 2015.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
+- **One displacement must work in both directions if the control represents a shared alignment.** In [T-3895](clock-couplings.md), using opposite shifts for the two views of each pair and closing the triangle of tags increased the spread of [T-429's](../failed/next-click.md) simultaneous pace comparison but decreased it for changes ten seconds apart. Each direction kept its original shifts. The response verdict stands.
 
 A [third-listener check](../failed/third-listener.md) adds an example outside the original review. In a Norwegian foraging trio an apparent contrast after two overlapping buzzes was already visible before the pair. In the separate Dominica coda test most vocal comparisons came from one date.
 

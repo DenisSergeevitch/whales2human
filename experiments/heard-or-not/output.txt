@@ -1,0 +1,38 @@
+pages in the frame 288, coded 288, with a scored comparison 249
+types {'displaced': 238, 'nothing': 35, 'unheard': 76, 'unclear': 2} no direction 2
+VOTE 1, real against displaced cue: 127 ahead, 104 behind, 2 equal of 233 on 59 owners: 54.9% (47.8 to 62.5) no lean, target excluded
+VOTE 2, real against unheard cue: 27 ahead, 48 behind, 1 equal of 76 on 32 owners: 36.2% (23.9 to 49.2) behind
+
+No vote
+Vote 1 with the unmatched contrasts added: 128 ahead, 106 behind, 2 equal of 236 on 59 owners: 54.7% (47.5 to 62.4) no lean, target excluded
+Vote 1 on pages with both: 31 ahead, 32 behind, 0 equal of 63 on 31 owners: 49.2% (35.2 to 60.6) no lean, target excluded
+Vote 2 on pages with both: 21 ahead, 42 behind, 0 equal of 63 on 31 owners: 33.3% (19.7 to 49.0) behind
+pages with both, (displaced, unheard): {(0.0, 0.0): 26, (0.0, 1.0): 6, (1.0, 0.0): 16, (1.0, 1.0): 15}
+  displaced sub=moment: 48% of 21
+  displaced sub=source: 20% of 5
+  displaced sub=time: 57% of 207
+  displaced recordings=Dominica 2014-2016: 58% of 105
+  displaced recordings=Norway: 53% of 106
+  displaced recordings=both: 60% of 10
+  displaced recordings=other: 42% of 12
+  displaced cue=buzz: 53% of 106
+  displaced cue=coda: 52% of 86
+  displaced cue=hunting clicks: 73% of 22
+  displaced cue=slow clicks: 100% of 1
+  displaced cue=start, stop or silence: 56% of 18
+  displaced without the owner with most pages: 111 ahead, 91 behind, 2 equal of 204 on 58 owners: 54.9% (47.4 to 63.1) no lean, target excluded
+  displaced without equal pairs: 127 ahead, 104 behind, 0 equal of 231 on 59 owners: 55.0% (47.9 to 62.6) no lean, target excluded
+  displaced, control named in the plan: 119 ahead, 90 behind, 2 equal of 211 on 57 owners: 56.9% (49.7 to 65.0) undecided
+  unheard sub=before: 34% of 57
+  unheard sub=later: 42% of 19
+  unheard recordings=Dominica 2014-2016: 42% of 42
+  unheard recordings=Norway: 25% of 28
+  unheard recordings=both: 100% of 2
+  unheard recordings=other: 25% of 4
+  unheard cue=buzz: 34% of 32
+  unheard cue=coda: 39% of 35
+  unheard cue=hunting clicks: 17% of 6
+  unheard cue=start, stop or silence: 67% of 3
+  unheard without the owner with most pages: 22 ahead, 41 behind, 1 equal of 64 on 31 owners: 35.2% (22.3 to 50.8) no lean, target excluded
+  unheard without equal pairs: 27 ahead, 48 behind, 0 equal of 75 on 32 owners: 36.0% (23.3 to 49.2) behind
+  unheard, control named in the plan: 23 ahead, 41 behind, 1 equal of 65 on 30 owners: 36.2% (23.9 to 51.6) no lean, target excluded

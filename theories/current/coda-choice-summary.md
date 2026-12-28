@@ -4,6 +4,8 @@
 
 **Start with the returning whale’s own calls.** Suppose B calls, A calls, then B calls again. If A and B used different numbers of clicks, whose count is a better guess for B’s return? In [T-896](../failed/heard-count.md#what-the-wearer-actually-did-development-dates), the two predictions disagreed **156** times. B repeated its own count category **101** times, matched A’s **21** times and did neither **34** times. Those counts use the original annotations. Adding A’s coda still failed to improve the forecast after [removing disputed targets](../failed/heard-count.md#results-bits-per-wearer-coda-held-out-date).
 
+**Does B switch to five after A reaches five?** [T-3883](../failed/visible-five.md) saw 10 switches in 24 returns after five and 10 in 29 after other visible counts. At the same prior count in the same section, all eight comparisons tied. Restoring section names left five ties.
+
 **How much can those 156 disagreements tell us?** [T-3092](../failed/count-roles.md) found that always guessing five got 104 right. When the same two counts traded places between A and B within recording sections, only 18 returns belonged to groups where the lead could change. In a stricter comparison just four did, all on one day. A common local count can favour whichever role usually offers it.
 
 **Which count was available?** On the same dates [T-3378](../failed/count-at-entry.md) hid clicks from B’s first return click onward. The other role’s count class changed on 82 returns, appeared on 142 and disappeared on one. Giving the visible class 10% weight cost 0.0172 bits per return against B’s own recent calls.
@@ -39,6 +41,8 @@ For [two initiators and a third voice](third-coda.md), the next recorded type ma
 
 - **Different openings.** [T-1741](count-surprise.md) expected B to change count. The fitted effect went the other way. The [reverse prediction](count-repeat-transfer.md#attempts-to-disprove-the-warning-in-reverse) improved forecasts on both 2018 dates, but all 1,944 tested reassignments within recording and prior count also improved them. Even the wrong pairing could help.
 - **Keeping five clicks.** After two five-click codas, [T-1801](keep-five.md#can-timing-and-setting-account-for-it) could not separate a faster ending from a longer call. The [within-class comparison](../failed/five-brackets.md) changed direction without the largest date. In [May](may-five.md#why-the-apparent-overlap-vanishes), no primary clip offered both shapes at prediction time. The study stopped before checking returns.
+
+**Could different cases supply the returns?** In [T-3889](return-composition.md), pooling [T-3473’s](../failed/own-click-mask.md) overlaps gives similar listing rates. Preserving each date’s margins still permits either direction of the type contrast among opportunities listed under both conditions. Record the joint outcome including missing listings. A match among observed returns alone cannot show a change of choice.
 
 ## What would change the answer?
 

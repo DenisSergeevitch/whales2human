@@ -22,6 +22,8 @@ The May checks share recordings. In particular [#296, #2071 and #1602](https://g
 
 **Could the forecast have used both clicks?** In [#1602](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/warning-deadlines.md#L3-L7) the detector found both clicks within the published three-second windows on all ten warned returns. Only two of the ten had both detections available by the return. Check the end of the processing window, including lookahead. A stored timestamp alone can overstate readiness.
 
+[T-3911, first two clicks before the third](../../experiments/s04-s62r-causal-first-click/results.md) tested irreversible assignments without supplied times. Level found 76/172 starts versus 1/172 for Gap on May 23, but 38 of those 76 involved saturation. Vetoing these pairs still left more unmatched alerts than Gap. On Remote the same settings found 13/217 versus 26/217. Check saturation on the calibration day as well as the test day.
+
 ## What the newer Watkins analyses add
 
 The [source-table audit #2762](https://github.com/DenisSergeevitch/whales2human/pull/2762) and [ordinary-track audit #2846](https://github.com/DenisSergeevitch/whales2human/pull/2846) have since merged. The remaining Watkins checks below are pending at this update. The tapes, derived tables and catalogue marks overlap. No result in this section independently confirms another.
