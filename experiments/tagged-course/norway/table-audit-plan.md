@@ -26,7 +26,8 @@ report:
 2. timestamps that fail ISO parsing, rows out of chronological order within tag,
    and consecutive intervals that are not exactly 60 seconds;
 3. nonfinite or out-of-range values: heading outside `[0, 360)`, pitch outside
-   `[-90, 90]`, and nonnumeric depth;
+   `[-90, 90]`, and nonnumeric nonblank depth; blank depth is allowed only on
+   `sw19_255d`, whose failed depth sensor is already documented;
 4. distinct values and row counts for `usable`, `sonar`, and `session`, including
    blank categorical values;
 5. after rounding Unix timestamps divided by 60 to whole minutes with NumPy's
@@ -36,8 +37,9 @@ report:
 
 The audit **fails** if the header or published row/tag totals disagree, any exact or
 rounded usable key is duplicated, any timestamp is unparsable or nonincreasing,
-any interval is nonpositive, any numeric value is nonfinite/out of range, or a
-categorical field is blank. Gaps longer than 60 seconds are reported but do not
+any interval is nonpositive, any numeric value is nonfinite/out of range, depth is
+blank outside `sw19_255d`, or a categorical field is blank. Gaps longer than 60
+seconds are reported but do not
 fail: the page already says some rows are missing. Intervals shorter or longer than
 60 seconds do fail if they are not an integer multiple of 60 seconds, because that
 would break the one-row-per-minute interpretation. Values such as negative
