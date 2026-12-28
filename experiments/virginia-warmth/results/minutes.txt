@@ -1,0 +1,11 @@
+ar040-hat-55145: 8304 files, of 25 drawn 25 begin at minute 47
+ar040-jax-5146: 9434 files, of 25 drawn 25 begin at minute 47
+ar040-vac-55144: 6767 files, of 25 drawn 25 begin at minute 47
+ar049-hat-5145: 9435 files, of 25 drawn 25 begin at minute 47
+ar049-vac-5144: 6237 files, of 25 drawn 25 begin at minute 47
+en615-hat-55145: 4946 files, of 25 drawn 25 begin at minute 0
+en615-jax-55146: 4626 files, of 25 drawn 24 begin at minute 0, 1 begin at minute 24
+en615-vac-55144: 4600 files, of 25 drawn 25 begin at minute 0
+en626-hat-55145: 3505 files, of 25 drawn 25 begin at minute 47
+en626-jax-55146: 3551 files, of 25 drawn 25 begin at minute 47
+en626-vac-55144: 3481 files, of 25 drawn 25 begin at minute 47

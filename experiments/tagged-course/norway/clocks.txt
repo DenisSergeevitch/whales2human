@@ -1,0 +1,24 @@
+$ python3 clocks.py RDATA
+18 July 2005: pings of the unknown sonar (one about every 29.5 s), by the clocks of the tags
+  a: 119 pings. Between 15:00 and 15:30: 21, first 15:11:10.4, last 15:21:30.7
+  b: 76 pings. Between 15:00 and 15:30: 21, first 15:11:09.7, last 15:21:30.6
+  c: 27 pings. Between 15:00 and 15:30: 14, first 15:11:13.1, last 15:21:33.9
+  b less a, 76 pings, clocks up to 5 h apart: median -0.7 s. Most pings together: 60 at -0.8 s, 58 at -30.2 s, 57 at +29.0 s, 57 at -60.0 s
+  c less a, 14 pings, clocks up to 5 h apart: median +3.0 s. Most pings together: 14 at +2.2 s, 13 at +5444.0 s, 13 at +5473.8 s, 12 at -26.0 s
+  c less b, 14 pings, clocks up to 5 h apart: median +3.6 s. Most pings together: 13 at +3.2 s, 13 at -26.0 s, 13 at +32.8 s, 13 at -55.5 s
+2019: pings of the ship, less the time the sound needs from the ship
+  test pings as marked on sw19_255b: 15:26:16.4 15:26:57.5 15:28:21.2 15:28:46.8
+  test pings as marked on sw19_255c: 15:26:00.8 15:26:41.8 15:28:05.4 15:28:31.0
+  sw19_255b less 255c, 15:20-15:32, 4 and 4 pings, clocks up to 3600 s apart: median +12.3 s. Most pings together: 4 at +11.8 s, 1 at -12.8 s, 1 at -28.2 s, 1 at +37.2 s
+  sw19_255b less 255c, 16:00-16:20, 29 and 35 pings, clocks up to 20 s apart: median +12.5 s. Most pings together: 21 at +12.2 s, 18 at -10.5 s, 0 at +0.0 s, 0 at -4.2 s
+  sw19_255b less 255d, 16:00-16:50, 89 and 71 pings, clocks up to 3600 s apart: median +1.4 s. Most pings together: 66 at +1.2 s, 58 at -22.0 s, 58 at -160.5 s, 57 at +24.8 s
+  sw19_255b less 255d, 18:10-18:50, 79 and 75 pings, clocks up to 3600 s apart: median +0.8 s. Most pings together: 68 at +0.8 s, 62 at +24.2 s, 61 at -22.5 s, 54 at -161.2 s
+  sw19_244a less 245a, 23:10-03:00, 155 and 201 pings, clocks up to 3600 s apart: median -2.4 s. Most pings together: 115 at -2.0 s, 98 at -25.5 s, 97 at +21.2 s, 90 at +206.5 s
+  sw19_259b hears 02:32:33.5-03:13:17.9, pings listed 02:32:14.0-03:12:15.0, report 02:34-03:14
+  sw19_259b hears 04:40:39.0-05:19:56.6, pings listed 04:40:00.0-05:20:10.0, report 04:40-05:20
+sightings of the tagged whale from the ship (time to the nearest one is in the table), against the minutes with a depth under 3 m on the tag
+  sw19_259a seen at 10:17:51.0, 10:28:27.0 | at the surface by the tag: 10:15:23-10:27:23, 11:16:23-11:28:23, 12:17:23-12:28:23, 13:19:23-13:31:23, 14:23:23-14:36:23
+  share of sightings at the surface with the tag's clock moved by -240 -180 -120 -60 0 60 120 180 240 s
+  all 27 tags, 882 sightings: 0.64 0.73 0.86 0.96 0.96 0.74 0.62 0.52 0.44
+  sw19_259a, 2 sightings: 0.50 0.50 1.00 0.50 0.50 0.50 0.50 0.50 0.50
+  sw19_259b, 36 sightings: 0.64 0.86 1.00 1.00 0.94 0.78 0.72 0.67 0.58

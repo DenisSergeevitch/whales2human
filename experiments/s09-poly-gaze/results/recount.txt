@@ -1,0 +1,29 @@
+=== INDEPENDENT RECOUNT: S09 CROSS-CLUSTER BROADBAND ACOUSTIC GAZE ===
+  [OK] counts: n=2290 (+1:1109, -1:1181), nights=5, listener_tracks=617
+  [OK] D_slhf: got=0.2397 vs summary=0.2397
+  [OK] D_slmf: got=0.1091 vs summary=0.1091
+  [OK] D_hflf: got=0.5150 vs summary=0.515
+  [OK] sd_slhf: got=7.0875 vs summary=7.0875
+  [OK] sd_hflf: got=6.7945 vs summary=6.7945
+  [OK] slope_slhf_per_g: got=0.1413 vs summary=0.1413
+  [OK] D_placebo: got=0.1371 vs summary=0.1371
+  Welch z: D_slhf=+0.808 (se=0.296), D_hflf=+1.817 (se=0.283), D_slmf=+0.373 (se=0.293), placebo=+0.419 (se=0.327)
+  [OK] D_pause: got=0.2176 vs summary=0.2176
+  [OK] D_restart: got=0.2642 vs summary=0.2642
+  [OK] D_pre_dec11_no_b3: got=0.2298 vs summary=0.2298
+  [OK] D_post_dec11: got=nan vs summary=None
+
+Night-by-night verification:
+  2023-11-25: n= 616 (+1: 305, -1: 311) | D_slhf=+0.714 | D_hflf=+0.964 | lono=+0.059
+  2023-12-06: n=1127 (+1: 552, -1: 575) | D_slhf=+0.233 | D_hflf=+0.399 | lono=+0.252
+  2023-12-08: n= 532 (+1: 245, -1: 287) | D_slhf=-0.231 | D_hflf=+0.305 | lono=+0.384
+  2023-12-10: n=   8 (+1:   6, -1:   2) | D_slhf=-3.985 | D_hflf=+0.119 | lono=+0.266
+  2023-12-15: n=   7 (+1:   1, -1:   6) | D_slhf=+nan | D_hflf=+nan | lono=+0.230
+  [OK] min_lono_D_slhf: got=0.0588 vs summary=0.0588
+  Positive nights: 2/4
+
+Independent 4,000-draw cluster bootstrap 95% CI (seed 99991):
+  D_slhf:  [-0.3942, +0.8761] (primary 2,000-draw CI: [-0.4077, 0.8564])
+  Placebo: [-0.6157, +0.8730] (primary 2,000-draw CI: [-0.5631, 0.8629])
+
+RECOUNT VERDICT: PASS — all numeric & gate checks match (FAILED (well-powered null))

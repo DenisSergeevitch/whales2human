@@ -1,0 +1,84 @@
+Synthetic bounded 200 steady after delays 30
+Day flags across all candidate scenes {'sperm': 45}
+Panel | days positive ratio omit-low omit-high signs
+call vs real                   11  6 1.0483 0.9513 1.1823 802/2048
+true call vs real              11  7 1.1834 1.0871 1.3364 327/2048
+planted buzz vs real           11 10 1.3220 1.2114 1.4444 77/2048
+true buzz vs real              11  9 1.2489 1.1919 1.3444 68/2048
+call vs planted buzz           11  3 0.7930 0.7382 0.8359 1985/2048
+true call vs true buzz         11  4 0.9476 0.9121 0.9941 1516/2048
+P call vs real                 11  3 0.8310 0.7990 0.8681 2008/2048
+R-P call vs real               11  6 1.2614 1.1623 1.4361 289/2048
+all incl C048                  11  6 1.0525 0.9556 1.1875 774/2048
+sperm only                     11  6 1.0483 0.9513 1.1823 802/2048
+omit disagreements             10  5 1.0160 0.9090 1.1572 475/1024
+away from earlier scenes        9  4 0.9572 0.8891 1.1000 297/512
+add later A099                 11  5 1.0019 0.9052 1.1249 1008/2048
+Joint rule False
+Station-day | paired IDs | mean log contrast | ratio omitting day
+Blake Escarpment 2018-11-25 B002,N033 -0.23964 1.07876
+Blake Escarpment 2019-02-08 A050 1.01734 0.95134
+Blake Escarpment 2019-06-16 B056 -1.15602 1.18229
+Blake Escarpment 2019-11-02 A076 0.04076 1.04893
+Blake Escarpment 2020-01-26 B139 0.39270 1.01266
+Blake Escarpment 2020-06-07 A083 0.54687 0.99716
+Blake Escarpment 2020-06-12 A099 0.12751 1.03987
+Blake Escarpment 2020-07-03 B214 -0.00975 1.05424
+Savannah Deep 2018-11-30 A118,C033 -0.01141 1.05442
+Savannah Deep 2019-07-31 B356 0.22580 1.02970
+Savannah Deep 2019-08-01 B360 -0.41567 1.09792
+Time bounds on ratio, adverse shifts on both sides
+1200 1.00102 1.09782
+2100 0.96704 1.13659
+8000 0.77138 1.42974
+12000 0.66155 1.67499
+Zero adverse mean within ms 1.226665
+calls 1200 ordinal within 62 of 168 anchors 2 of 14
+calls 2100 ordinal within 62 of 168 anchors 2 of 14
+calls ordered hits 148 of 168 mean R error, median absolute, max absolute -0.12652 0.20877 0.32134
+buzzes 1200 ordinal within 52 of 168 anchors 2 of 14
+buzzes 2100 ordinal within 52 of 168 anchors 2 of 14
+buzzes ordered hits 144 of 168 mean R error, median absolute, max absolute 0.05290 0.16246 0.60392
+Ordered or repairable | us single full missing extra either
+old n 31 strict 10 global>local 6 median full ms 5.0900
+0 10 10 25 13 25
+1200 11 11 25 16 27
+2100 12 12 26 19 28
+8000 20 20 28 24 29
+12000 23 22 30 26 31
+new n 13 strict 4 global>local 2 median full ms 1.5850
+0 4 4 13 5 13
+1200 5 5 13 6 13
+2100 7 7 13 8 13
+8000 13 13 13 13 13
+12000 13 13 13 13 13
+pooled n 44 strict 14 global>local 8 median full ms 3.2875
+0 14 14 38 18 38
+1200 16 16 38 22 40
+2100 19 19 39 27 41
+8000 33 33 41 37 42
+12000 36 35 43 39 44
+calls planted n 14 strict 14 global>local 0 median full ms 0.0000
+0 14 14 14 14 14
+1200 14 14 14 14 14
+2100 14 14 14 14 14
+8000 14 14 14 14 14
+12000 14 14 14 14 14
+calls program n 14 strict 11 global>local 0 median full ms 0.0000
+0 11 11 14 12 14
+1200 11 11 14 12 14
+2100 11 11 14 12 14
+8000 13 13 14 13 14
+12000 13 13 14 13 14
+buzzes planted n 14 strict 4 global>local 1 median full ms 8.6158
+0 4 4 11 7 12
+1200 4 4 12 8 13
+2100 4 4 12 9 13
+8000 7 7 13 12 14
+12000 8 8 13 13 14
+buzzes program n 14 strict 1 global>local 1 median full ms 18.8350
+0 1 1 6 4 8
+1200 1 1 8 5 9
+2100 1 1 8 7 11
+8000 2 2 11 11 14
+12000 5 5 11 13 14

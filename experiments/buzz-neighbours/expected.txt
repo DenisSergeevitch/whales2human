@@ -1,0 +1,41 @@
+Graph verified {'AA': 535, 'AB': 375, 'AE': 60, 'BA': 383, 'BB': 359, 'BE': 112, 'SA': 75, 'SB': 89}
+34 deployments 243 dives {'?': 1198, 'A': 1346, 'B': 1142}
+Full sequence edges 3443 classified edges 1652
+Source                  K       K/L
+release            831.2233 0.503162
+individual         849.6047 0.514289
+dive               851.5444 0.515463
+observed           894.0000 0.541162
+ID    dives   K    L     K-E    residual fraction without ID
+W001    18   54  109    2.685 +0.025775
+W002    30  129  251   -6.786 +0.035147
+W003    10   30   64   -2.131 +0.028077
+W004     9   49   88    4.496 +0.024271
+W005    30  139  241   18.859 +0.016723
+W006     6   21   40    1.720 +0.025270
+W007    14   78  140    5.550 +0.024408
+W008     7   31   53    2.014 +0.025292
+W009     7   31   54    2.480 +0.025016
+W010     3   12   20    2.606 +0.024418
+W011     7   25   46    1.489 +0.025508
+W012     9   31   57    0.482 +0.026316
+W013     9   44   85    0.773 +0.026600
+W014     5   20   42   -0.589 +0.026736
+W015    14   31   66   -2.318 +0.028230
+W016    22   17   34    1.073 +0.025576
+W017    24   73  138    6.267 +0.023903
+W018     9   37   62    4.455 +0.023900
+W019     6   33   44    0.675 +0.025983
+W020     4    9   18   -1.344 +0.026805
+Complete K-E divided by full edges -0.151265 +0.177215
+primary: 219 variable dives, 894/1652, expected 851.544427, excess +0.025699
+two-sided tail 0.024186713
+histogram sha256 f58bc90e59743dd0300cb4ba078c4609884f8bbe124561d978deca8b823eaf55
+95% interval 1.01592 1.25723
+rejection probability at 5/6, 1, 6/5 0.916010 0.046562 0.921161
+fixed: 208 variable dives, 894/1652, expected 856.463354, excess +0.022722
+two-sided tail 0.042690847
+direction: 195 variable dives, 894/1652, expected 859.673122, excess +0.020779
+two-sided tail 0.058104302
+bridge: 219 variable dives, 1222/2262, expected 1171.868963, excess +0.022162
+two-sided tail 0.017972822

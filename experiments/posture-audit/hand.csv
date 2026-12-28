@@ -1,0 +1,61 @@
+id,ran
+0041,experiments/belly-up/check.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+0098,experiments/coda_1381.py $D/S06_1381 $D/inputs_21bcbbcf1.sha256
+0099,experiments/coda_1381_check.py $D/S06_1381 $D/inputs_21bcbbcf1.sha256
+0118,experiments/corkscrew/check.py $D/S06_A $D/S06_NEW
+0119,experiments/corkscrew/score.py $D/S06_A $D/S06_NEW --real
+0201,experiments/gesture/check.py $D/retag.csv $D/S06_A $D/S06_NEW
+0336,experiments/orca-right/sperm.py $D/S06_A $D/S06_NEW
+0337,experiments/orca-right/sperm_rock.py $D/S06_A $D/S06_NEW
+0338,experiments/orca-right/sperm_turns.py $D/S06_A $D/S06_NEW
+0454,experiments/recipient_pitch.py $D --roles $D/Assayag/roles.csv --details
+0455,experiments/recipient_pitch.py $D --details
+0487,experiments/right-handed/attack.py $D/S06_A $D/S06_NEW
+0488,experiments/right-handed/catch.py $D/S06_A $D/S06_NEW $D/clall_few.txt --real
+0489,experiments/right-handed/circle.py $D/S06_A $D/S06_NEW
+0490,experiments/right-handed/mirrored.py $D/S06_A $D/S06_NEW
+0491,experiments/right-handed/score.py $D/S06_A $D/S06_NEW --real
+0496,experiments/roll-to-look/check.py $D/S06_A $D/S06_NEW
+0505,experiments/scan-or-gaze/check.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+0506,experiments/scan-or-gaze/signs.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+0507,experiments/scan-step/check.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+0584,experiments/step-norway/coarse_tags.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+1079,experiments/corkscrew/share.py $D/S06_A $D/S06_NEW
+1199,experiments/right-handed/catch_why.py $D/S06_A $D/S06_NEW $D/clall_few.txt
+1202,experiments/right-handed/more.py $D/S06_A $D/S06_NEW
+1204,experiments/right-handed/place.py $D/S06_A $D/S06_NEW
+1206,experiments/right-handed/unwind.py $D/S06_A $D/S06_NEW --real
+1208,experiments/scan-step/check_side.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+1279,experiments/way-down/by_whale.py $D/retag.csv $D/S06_A $D/S06_NEW
+1280,experiments/way-down/fast_opening.py $D/retag.csv $D/S06_A $D/S06_NEW
+1282,experiments/way-down/steep.py $D/retag.csv $D/S06_A $D/S06_NEW
+3003,experiments/belly-up/attack.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+3004,experiments/belly-up/flex.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+3005,experiments/belly-up/match.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+3006,experiments/belly-up/rolled.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+3007,experiments/belly-up/score.py $D/clall_few.txt $D/S06_A $D/S06_NEW --real
+3008,experiments/belly-up/through_turning.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+3009,experiments/belly-up/tilt.py $D/clall_few.txt $D/S06_A $D/S06_NEW
+3019,experiments/gesture/first_measure.py $D/retag.csv $D/S06_A $D/S06_NEW
+3020,experiments/gesture/score.py $D/retag.csv $D/S06_A $D/S06_NEW --real
+3039,experiments/right-handed/check.py $D/S06_A $D/S06_NEW
+3040,experiments/right-handed/check.py $D/S06_A $D/S06_NEW
+3042,experiments/roll-to-look/attack.py --rock $D/S06_A $D/S06_NEW
+3043,experiments/roll-to-look/bands.py $D/S06_A $D/S06_NEW
+3045,experiments/roll-to-look/score.py $D/S06_A $D/S06_NEW --real
+3046,experiments/scan-step/attack.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3047,experiments/scan-step/attack.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3049,experiments/scan-step/match.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3050,experiments/scan-step/robust.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3051,experiments/scan-step/scan_or_gaze.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3052,experiments/scan-step/score.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW --real
+3053,experiments/scan-step/score.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW --real
+3054,experiments/scan-step/sideways.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3055,experiments/scan-step/sideways.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW --held
+3056,experiments/scan-step/sideways.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+3057,experiments/scan-step/sideways.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW --held
+4002,experiments/scan-or-gaze/attack.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+4003,experiments/scan-or-gaze/lag.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+4004,experiments/scan-or-gaze/score.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW --real
+4005,experiments/step-norway/coarse.py $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW
+4006,experiments/step-norway/size.py $D/Supplement_data.csv $D/clall_dominica_few.txt $D/S06_A $D/S06_NEW

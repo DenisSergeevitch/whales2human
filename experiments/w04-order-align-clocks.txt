@@ -1,0 +1,47 @@
+81031: starts from 81031CH1 4, 81031CH2 34
+  81031CH1 to 81031CH2: 22 codas, offset +0.012 s at 25 s and -0.024 s at 1640 s, drift +0.01 ms/s, residual median 0.6 ms, largest 46.1 ms
+81032: starts from 81032CH1 18, 81032CH2 32
+  81032CH1 to 81032CH2: 47 codas, offset -0.015 s at 6 s and +0.004 s at 1214 s, drift +0.01 ms/s, residual median 1.0 ms, largest 5.3 ms
+84015: starts from 84015hi1 13, 84015hi2 12, 84015hi3 33, 84015hi4 12
+  84015hi1 to 84015hi2: 65 codas, offset -0.016 s at 0 s and +0.017 s at 1467 s, drift +0.02 ms/s, residual median 3.1 ms, largest 13.2 ms
+  84015hi1 to 84015hi3: 61 codas, offset -0.026 s at 0 s and +0.002 s at 1467 s, drift +0.02 ms/s, residual median 3.9 ms, largest 30.1 ms
+  84015hi1 to 84015hi4: 56 codas, offset -0.018 s at 0 s and +0.001 s at 1467 s, drift +0.01 ms/s, residual median 3.2 ms, largest 46.1 ms
+  84015hi2 to 84015hi3: 63 codas, offset -0.010 s at 0 s and -0.015 s at 1467 s, drift +0.00 ms/s, residual median 1.3 ms, largest 33.3 ms
+  84015hi2 to 84015hi4: 59 codas, offset -0.002 s at 0 s and -0.016 s at 1467 s, drift -0.00 ms/s, residual median 7.0 ms, largest 47.4 ms
+  84015hi3 to 84015hi4: 55 codas, offset +0.008 s at 0 s and -0.001 s at 1467 s, drift -0.00 ms/s, residual median 0.7 ms, largest 21.7 ms
+90009: starts from 90009C12L 19, 90009C12R 12, 90009C34L 1
+  90009C12L to 90009C12R: 31 codas, offset -0.022 s at 425 s and +0.015 s at 1350 s, drift +0.04 ms/s, residual median 1.9 ms, largest 5.6 ms
+  90009C12L to 90009C34L: 15 codas, offset +2.035 s at 425 s and +2.404 s at 502 s, drift +4.85 ms/s, residual median 0.4 ms, largest 1.2 ms
+  90009C12L to 90009C34R: 13 codas, offset +2.035 s at 425 s and +2.402 s at 502 s, drift +4.81 ms/s, residual median 1.0 ms, largest 1.8 ms
+  90009C12R to 90009C34L: 15 codas, offset +2.056 s at 425 s and +2.426 s at 502 s, drift +4.85 ms/s, residual median 0.4 ms, largest 1.0 ms
+  90009C12R to 90009C34R: 13 codas, offset +2.057 s at 425 s and +2.424 s at 502 s, drift +4.82 ms/s, residual median 1.1 ms, largest 1.7 ms
+  90009C34L to 90009C34R: 12 codas, offset +0.000 s at 428 s and -0.002 s at 504 s, drift -0.04 ms/s, residual median 0.4 ms, largest 1.4 ms
+90033: starts from 90033C12L 2, 90033C12R 5, 90033C34L 12, 90033C34R 13
+  90033C12L to 90033C12R: 18 codas, offset +0.010 s at 1234 s and +0.003 s at 1432 s, drift -0.02 ms/s, residual median 1.2 ms, largest 4.0 ms
+  90033C12L to 90033C34L: 18 codas, offset +0.665 s at 1234 s and +0.841 s at 1432 s, drift +0.88 ms/s, residual median 0.3 ms, largest 1.0 ms
+  90033C12L to 90033C34R: 18 codas, offset +0.662 s at 1234 s and +0.850 s at 1432 s, drift +0.92 ms/s, residual median 3.7 ms, largest 9.5 ms
+  90033C12R to 90033C34L: 21 codas, offset +0.655 s at 1234 s and +0.838 s at 1432 s, drift +0.91 ms/s, residual median 2.6 ms, largest 5.5 ms
+  90033C12R to 90033C34R: 22 codas, offset +0.652 s at 1234 s and +0.833 s at 1435 s, drift +0.91 ms/s, residual median 2.6 ms, largest 17.0 ms
+  90033C34L to 90033C34R: 22 codas, offset -0.003 s at 1234 s and +0.009 s at 1433 s, drift +0.02 ms/s, residual median 0.7 ms, largest 10.9 ms
+90036: starts from 90036CH1 7, 90036CH2 5
+  90036CH1 to 90036CH2: 12 codas, offset +0.022 s at 569 s and +0.011 s at 1530 s, drift -0.01 ms/s, residual median 0.6 ms, largest 5.3 ms
+  90036CH1 to 90036CH3: 0 codas on both, offset not measured
+  90036CH1 to 90036CH4: 0 codas on both, offset not measured
+  90036CH2 to 90036CH3: 0 codas on both, offset not measured
+  90036CH2 to 90036CH4: 0 codas on both, offset not measured
+  90036CH3 to 90036CH4: 0 codas on both, offset not measured
+90039: starts from 90039CH3 2, 90039CH4 7
+  90039CH1 to 90039CH2: 0 codas on both, offset not measured
+  90039CH1 to 90039CH3: 0 codas on both, offset not measured
+  90039CH1 to 90039CH4: 0 codas on both, offset not measured
+  90039CH2 to 90039CH3: 0 codas on both, offset not measured
+  90039CH2 to 90039CH4: 0 codas on both, offset not measured
+  90039CH3 to 90039CH4: 6 codas, offset +0.022 s at 319 s and +0.023 s at 372 s, drift +0.06 ms/s, residual median 0.7 ms, largest 1.1 ms
+90040: starts from 90040CH1 15, 90040CH2 20, 90040CH3 5, 90040CH4 28
+  90040CH1 to 90040CH2: 53 codas, offset -0.002 s at 308 s and -0.018 s at 1462 s, drift -0.03 ms/s, residual median 1.1 ms, largest 9.9 ms
+  90040CH1 to 90040CH3: 34 codas, offset +0.129 s at 311 s and +0.603 s at 1462 s, drift +0.42 ms/s, residual median 5.4 ms, largest 14.1 ms
+  90040CH1 to 90040CH4: 52 codas, offset +0.144 s at 308 s and +0.609 s at 1462 s, drift +0.42 ms/s, residual median 3.5 ms, largest 16.6 ms
+  90040CH2 to 90040CH3: 38 codas, offset +0.131 s at 311 s and +0.620 s at 1462 s, drift +0.44 ms/s, residual median 3.8 ms, largest 19.2 ms
+  90040CH2 to 90040CH4: 60 codas, offset +0.146 s at 308 s and +0.634 s at 1470 s, drift +0.44 ms/s, residual median 3.2 ms, largest 56.9 ms
+  90040CH3 to 90040CH4: 38 codas, offset +0.016 s at 311 s and +0.006 s at 1463 s, drift -0.01 ms/s, residual median 1.3 ms, largest 4.0 ms
+311 codas, 100 of them also fit on the other clock

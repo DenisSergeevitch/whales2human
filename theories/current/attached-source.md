@@ -26,6 +26,8 @@ know neither the true clocks nor these distances to such precision.
 [Fourth observation after the first inverse fit](../../experiments/attached-source/return.md) ·
 [Inputs and replay](../../experiments/attached-source/README.md)
 
+**Posture follow-up, 27 December.** [#3796](https://github.com/DenisSergeevitch/whales2human/pull/3796) found the precise recorded-axis proxy incompatible with the acceleration limit. [T-3808](axis-tolerance.md) lets the paths move and brackets the minimum worst correction at 14.68–16.75 cm for a five-metre radius, nominal posture times and at least four metres of receiver spacing. Neither timing nor calibration is independently known.
+
 ## Exactly what stays fixed?
 
 Let A and B be the positions of the two tags in a common frame.
@@ -159,3 +161,7 @@ S01. Omitting it leaves no observations. DSWP and Assayag et al.
 links, Jacobs et al. [S06](../../SOURCES.md#s06-depth-and-posture)
 depths and the published map from Marques and the tag teams
 [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+
+## Recorded orientation on the published direct paths
+
+[Follow-up #3796](../../experiments/body-axis/README.md) keeps the example receiver tracks and substitutes a forward proxy from tag A for the fixed world direction. At most 40 of 70 marks clear a necessary check together. With [free receiver paths](../../experiments/body-axis/free.md), the proxy cannot maintain the example spacing under the same pressure and timing assumptions. Eight consecutive triples also violate the relative acceleration bound for those prescribed vectors. An [unknown fixed body direction](../../experiments/body-axis/rigid.md) can clear the pressure screen. The motion conflict persists for exact recorded rotations, with sensitivity to subdegree errors after interpolation. Using [only the magnetic projection](../../experiments/body-axis/magnetic.md) leaves smooth alternatives at the interpolated marks. The world-fixed construction remains valid.

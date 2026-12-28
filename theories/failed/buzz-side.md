@@ -34,6 +34,10 @@ whale's own last mark. We cannot establish that either whale heard the
 other. The [next test](#what-would-settle-it) needs new close pairs
 and an absolute forecast for a named recipient.
 
+[Absolute forecasts on these same pairs](buzz-recipient.md) separated
+the two rules. Updating shared context beat discounting the recipient's
+own mark but lost to the recipient's history alone on three pairs.
+
 ## Original result · 22 December 2026
 
 The rest of this page uses the flags as originally published.

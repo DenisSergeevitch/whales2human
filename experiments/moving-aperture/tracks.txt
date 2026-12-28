@@ -1,0 +1,30 @@
+screen CHB2018-507 tracks 6 grid 68 eligible 18
+screen CHB2019-706 tracks 7 grid 90 eligible 33
+screen HAT2018-501 tracks 114 grid 1388 eligible 369
+screen HAT2019-378 tracks 155 grid 1906 eligible 436
+screen JAX2018-511 tracks 65 grid 806 eligible 258
+screen JAX2020-495 tracks 153 grid 1838 eligible 571
+screen VAC2018-510 tracks 688 grid 8480 eligible 1999
+screen VAC2019-510 tracks 1 grid 14 eligible 2
+screen WIL2018-504 tracks 117 grid 1414 eligible 510
+screen WIL2019-532 tracks 29 grid 358 eligible 127
+screens [('fault', 6069), ('files', 31197), ('fit', 1339), ('grid', 16362), ('kind', 19583), ('labelled', 1461), ('midnight', 43), ('tracks', 1335), ('with_marks', 1335)]
+eligible tracks 1249 files 983 dates 204
+first and last day 20181108 20201211
+dates with removal 44
+deployment n fixed all moving cleared_all new_all cleared_moving new_moving regular regular_fixed
+CHB2018-507 18 3 3 4 0 0 0 1 4 0
+CHB2019-706 33 10 7 11 3 0 1 2 3 0
+HAT2018-501 369 54 48 69 6 0 2 17 24 0
+HAT2019-378 436 93 87 103 6 0 2 12 14 0
+JAX2018-511 258 22 22 27 0 0 0 5 7 0
+JAX2020-495 571 90 87 96 3 0 2 8 32 0
+VAC2018-510 1999 353 319 377 34 0 20 44 75 0
+VAC2019-510 2 1 0 0 1 0 1 0 1 0
+WIL2018-504 510 61 59 72 2 0 0 11 38 0
+WIL2019-532 127 14 13 13 1 0 1 0 9 0
+total 4323 701 645 772 56 0 29 100 207 0
+weeks 83 fixed minus all (percentage points) 1.295397 0.966363 1.644496
+drop deployments in order 1.300813 1.235431 1.264542 1.286339 1.377614 1.412580 0.946644 1.272854 1.416208 1.310772
+flag removed by all CHB2019-706 20200218T135634Z 0 330 1.185944 1 0 1 0
+flag introduced by motion CHB2018-507 20190910T231913Z 0 180 0.866783 0 0 1 0

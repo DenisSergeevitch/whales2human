@@ -1,0 +1,47 @@
+verified 7 sources, quiet 565
+file samples listed optical H0-5k40 H0-3k80 H0-5k80 H1-3k80
+81356 24714720 835 471 1158 846 834 933
+85315 24714720 1261 870 1445 1309 1305 1346
+85452 24714720 458 331 558 471 466 503
+scene track marks anchors triples pace crowded no_flanks eligible with_partner
+3 3 102 90 100 0 0 22 78 23
+3 4 95 55 93 0 0 57 36 20
+4 5 142 105 140 0 0 60 80 12
+4 6 74 30 72 2 0 57 13 5
+8 8 82 64 80 0 0 24 56 5
+8 9 53 38 51 0 0 26 25 4
+9 10 79 57 77 0 0 36 41 7
+9 11 49 20 47 0 0 35 12 7
+cuts [('eligible', 341), ('no_flanks', 317), ('pace', 2), ('partner', 83)]
+test detector n miss matched comparisons tracks scenes s3 s4 s8 s9 mean drop_min drop_max
+scene track eligible miss matched comparisons score
+3 3 78 0 0 0 -
+3 4 36 0 0 0 -
+4 5 80 0 0 0 -
+4 6 13 0 0 0 -
+8 8 56 0 0 0 -
+8 9 25 0 0 0 -
+9 10 41 0 0 0 -
+9 11 12 0 0 0 -
+contrary scene track lost hit (1-based centres) None
+all main256 341 0 0 0 0 0 - - - - - - -
+scene track eligible miss matched comparisons score
+3 3 78 0 0 0 -
+3 4 36 0 0 0 -
+4 5 80 0 0 0 -
+4 6 13 0 0 0 -
+8 8 56 8 8 247 0.366134
+8 9 25 0 0 0 -
+9 10 41 1 0 0 -
+9 11 12 0 0 0 -
+contrary scene track lost hit (1-based centres) (8, 8, 17, 49)
+all H1256 341 9 8 247 1 1 - - 0.366134 - 0.366134 - -
+all 5k256 341 8 8 240 2 1 - - 0.831434 - 0.831434 - -
+all main128 341 7 7 163 3 2 - - 0.446484 0.285714 0.366099 0.285714 0.446484
+all main512 341 0 0 0 0 0 - - - - - - -
+all H1128 341 15 14 349 5 3 - 0.111111 0.370583 0.528226 0.336640 0.240847 0.449405
+all H1512 341 1 0 0 0 0 - - - - - - -
+isolated main256 329 0 0 0 0 0 - - - - - - -
+pair-raw main256 83 0 0 0 0 0 - - - - - - -
+pair-adjust main256 83 0 0 0 0 0 - - - - - - -
+late 20ms hits / eligible 2 341

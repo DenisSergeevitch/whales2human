@@ -1,0 +1,5 @@
+72 exact absorption checks, including endpoint and no-deletion cases
+48 exact noise and lag checks
+latent switch 2/11: 510 words matched, R=4/7, P(wait=1)=4/7
+latent switch 1/2: 510 words matched, R=4/7, P(wait=1)=4/7
+latent switch 1: 510 words matched, R=4/7, P(wait=1)=1/4

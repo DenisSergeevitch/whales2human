@@ -1,0 +1,23 @@
+all 959 A at -1,0,+1 0 4 0 flags changed 4 0
+paired 842 A at -1,0,+1 0 4 0 flags changed 4 0
+A dropped forward, reverse, union 154 31 172
+flags old, revised, added, lost 457 548 101 10
+union 842 events 13 days R=1.436909 odd=0.956724
+T-3074 878 events 13 days R=1.546274 odd=0.976652
+both 878 events 13 days R=1.442585 odd=0.958360
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 196 candidate wearer rows: retained 147, no follow-up 49
+[build_intervals] 147 intervals, 147 events
+delay 0 sign 1 n 147 O=98/98 E=81.667/114.333 R=72.925318 SE=0.198333 bounds=49.437153/107.572981 votes=7/7 directional agrees with T-865
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 196 candidate wearer rows: retained 147, no follow-up 49
+[build_intervals] 147 intervals, 147 events
+delay 0 sign -1 n 147 O=98/98 E=81.667/114.333 R=72.925318 SE=0.198333 bounds=49.437153/107.572981 votes=7/7 directional agrees with T-865
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 196 candidate wearer rows: retained 147, no follow-up 49
+[build_intervals] 147 intervals, 147 events
+delay 1 sign 1 n 147 O=98/98 E=81.667/81.667 R=1.000000 SE=0.000000 bounds=1.000000/1.000000 votes=0/7 symmetric agrees with T-865
+[flag_duplicates] 0 rows flagged, 0 wearer rows
+[build_intervals] 196 candidate wearer rows: retained 147, no follow-up 49
+[build_intervals] 147 intervals, 147 events
+delay 1 sign -1 n 147 O=98/98 E=81.667/81.667 R=1.000000 SE=0.000000 bounds=1.000000/1.000000 votes=0/7 symmetric agrees with T-865

@@ -6,6 +6,10 @@ At 16 kHz, 33/64 own and 13/28 rival pairs matched versus 37/64 and 17/28 in the
 
 Only one Pacific rival pair. Neither spacing nor bandwidth establishes identity.
 
+[Follow-up #3824](../../experiments/ipi-rivals/README.md) uses the primary band across the full #3412 table with same-block alternatives. A unique match selected another track in 165 of 464 queries when the correct continuation was hidden. The [joint path rule](../../experiments/ipi-rivals/joint.md) still selected substitutes on 50 of 232 tracks. The table cannot verify temporal overlap.
+
 ## What would change the answer?
 
 Use independently assigned sources and run detection separately at both rates.
+
+[Overlap audit](../../experiments/ipi-rivals/README.md#could-the-substitute-be-another-part-of-the-same-dive). Only one substitution forces overlapping track spans by duration. Other tracks may represent a later stretch of the same dive.

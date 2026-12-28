@@ -12,6 +12,8 @@ hunting at a different depth, heads for that depth in the minute after the buzz.
 Plans, each pushed before its score: [first](../../experiments/towards-buzz/plan.md) (`e4edf59d7`), [second](../../experiments/towards-buzz/other-dates-plan.md) (`c890675e3`), [third](../../experiments/towards-buzz/heard-plan.md) (`616383d40`) · output: [first](../../experiments/towards-buzz/output.txt), [second](../../experiments/towards-buzz/other-dates-output.txt), [third](../../experiments/towards-buzz/heard-output.txt) · [replay](../../experiments/README.md#towards-a-buzz).
 Exploratory: every date was used in this project before. Parent: [T01](../current/dive-intention.md).
 
+[Follow-up on five pairs outside the trio](buzz-frontier.md) · The next pursuit was closer to the first buzz beyond B’s range than to its visited edge twice in 26 forecasts.
+
 ## Why ask again
 
 [T-1088](buzz-depth-pull.md), [#347](buzz-turnback.md) and [#1038](buzz-time-direction.md) found no such pull off Norway. Their records come by the minute, so the
@@ -122,6 +124,8 @@ Chosen after the first score, in [after.py](../../experiments/towards-buzz/after
 ## When either target works
 
 A [later audit of the two positive directions for 253a](buzz-depth-decoy.md) found only five cases with qualifying companions on opposite sides in depth. The buzzing whale was always deeper. Four movements favored it relative to the model, two were actual descents. [#3157](https://github.com/DenisSergeevitch/whales2human/pull/3157) leaves the seven-date result unchanged.
+
+[Two marked companions](../current/buzz-priority.md) on that same date gave nine choices where the first train was shallower. Only three forecasts differed and all three lost to averaging. This measures the value of order given two marks.
 
 ## What would settle it
 

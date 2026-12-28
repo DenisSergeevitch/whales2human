@@ -43,8 +43,8 @@
       "name": "CAUSE",
       "goal": "Show that the call, and not the shared situation, produces the response.",
       "level": 0,
-      "note": "DOES THE CALL CAUSE THE RESPONSE? NOT TESTED YET",
-      "status": "Not started. It needs playback or a natural experiment, and this repository [does not authorize playback](AGENTS.md#credit-and-data-handling)."
+      "note": "TWO TESTS LEFT THE CALL'S EFFECT UNRESOLVED",
+      "status": "Open. Across [four pairs of tags](https://github.com/DenisSergeevitch/whales2human/pull/3272), both tags logged all 160 eligible calls, leaving no missed calls for comparison. [Too few calls overlapped](https://github.com/DenisSergeevitch/whales2human/pull/3473) to tell whether whales copied a call less often when their own clicks might have masked it. This project [does not authorize playback](AGENTS.md#credit-and-data-handling)."
     },
     {
       "name": "MEANING",

@@ -1,0 +1,12 @@
+entrance: cell 315, 693, 0.3 km away, 243 m deep
+second: cell 431, 652, 0.2 km away, 231 m deep
+georges: cell 475, 488, 0.4 km away, 199 m deep
+jordan: cell 618, 623, 0.3 km away, 225 m deep
+wilkinson: cell 615, 308, 0.2 km away, 135 m deep
+0 files
+left out: <HTTPError 500: 'Internal Server Error'>
+left out: <HTTPError 500: 'Internal Server Error'>
+200 files
+400 files
+600 files
+734 files of 736, 3670 rows

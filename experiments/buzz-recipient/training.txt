@@ -1,0 +1,26 @@
+244a restored 140 affected dives 6
+255b restored 117 affected dives 6
+199a 199b left rows 1539 exclusions {'no match': 740, 'history': 6, 'shallow': 374} lost by cue {} scored 419 lead seconds 32.0
+199 eligible 419 dropped 132 kept 287
+182a 182b left rows 1208 exclusions {'history': 466, 'shallow': 132, 'no match': 465} lost by cue {} scored 145 lead seconds 41.2
+182 eligible 145 dropped 0 kept 145
+186a 186b left rows 1004 exclusions {'no match': 280, 'history': 459, 'shallow': 98, 'later mask': 2} lost by cue {(0, 0): 2} scored 165 lead seconds 53.0
+186 eligible 165 dropped 0 kept 165
+241a 241b left rows 1406 exclusions {'no match': 152, 'history': 278, 'shallow': 467, 'later mask': 6} lost by cue {(1, 0): 2, (1, 1): 1, (0, 0): 2, (0, 1): 1} scored 503 lead seconds 35.0
+244a 245a left rows 2075 exclusions {'no match': 1443, 'history': 338, 'shallow': 109, 'later mask': 4} lost by cue {(1, 0): 3, (1, 1): 1} scored 181 lead seconds 53.8
+255b 255c left rows 1059 exclusions {'no match': 567, 'history': 23, 'shallow': 210} lost by cue {} scored 259 lead seconds 43.2
+259a 259b left rows 363 exclusions {'no match': 63, 'history': 63, 'shallow': 59} lost by cue {} scored 178 lead seconds 36.0
+training windows 729
+pair windows H C F C-H C-F H-F
+241 503 +0.5837029 +0.5953783 +0.5820585 +0.0116754 +0.0133198 +0.0016444
+245 181 +0.5112752 +0.5226075 +0.5242732 +0.0113323 -0.0016657 -0.0129980
+255 259 +0.4085618 +0.4138550 +0.4102651 +0.0052931 +0.0035898 -0.0017033
+259 178 +0.5787995 +0.5891464 +0.5817428 +0.0103469 +0.0074037 -0.0029432
+equal pairs +0.5205849 +0.5302468 +0.5245849 +0.0096619 +0.0056619 -0.0040000
+training windows 597
+pair windows H C F C-H C-F H-F
+241 503 +0.5990476 +0.6212127 +0.6058374 +0.0221651 +0.0153753 -0.0067898
+245 181 +0.5159324 +0.5245807 +0.5259300 +0.0086483 -0.0013493 -0.0099977
+255 259 +0.4070729 +0.4121920 +0.4091407 +0.0051191 +0.0030513 -0.0020677
+259 178 +0.5888436 +0.6083760 +0.6018422 +0.0195324 +0.0065338 -0.0129986
+equal pairs +0.5277241 +0.5415903 +0.5356876 +0.0138662 +0.0059028 -0.0079634

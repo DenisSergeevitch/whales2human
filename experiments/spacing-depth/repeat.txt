@@ -1,0 +1,21 @@
+3 deg, differences by number and by bearing, respectively
+  large conflict: 19 of 93, 13 files, 9 dates
+    partner wins/ties/losses 15/0/4, median abs difference (ms) 0.285/0.018, within 0.08 ms 4/16
+  different: 31 of 192, 23 files, 12 dates
+    partner wins/ties/losses 25/0/6, median abs difference (ms) 0.285/0.017, within 0.08 ms 7/27
+  same: 31 of 69, 30 files, 18 dates
+    partner wins/ties/losses 0/31/0, median abs difference (ms) 0.012/0.012, within 0.08 ms 30/30
+1 deg, differences by number and by bearing, respectively
+  large conflict: 23 of 93, 17 files, 12 dates
+    partner wins/ties/losses 19/0/4, median abs difference (ms) 0.367/0.017, within 0.08 ms 4/20
+  different: 38 of 192, 29 files, 15 dates
+    partner wins/ties/losses 32/0/6, median abs difference (ms) 0.326/0.016, within 0.08 ms 7/34
+  same: 33 of 69, 32 files, 18 dates
+    partner wins/ties/losses 0/33/0, median abs difference (ms) 0.012/0.012, within 0.08 ms 31/31
+6 deg, differences by number and by bearing, respectively
+  large conflict: 15 of 93, 12 files, 9 dates
+    partner wins/ties/losses 13/0/2, median abs difference (ms) 0.285/0.017, within 0.08 ms 2/13
+  different: 25 of 192, 20 files, 12 dates
+    partner wins/ties/losses 21/0/4, median abs difference (ms) 0.281/0.017, within 0.08 ms 5/22
+  same: 30 of 69, 29 files, 18 dates
+    partner wins/ties/losses 0/30/0, median abs difference (ms) 0.0115/0.0115, within 0.08 ms 29/29

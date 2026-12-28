@@ -1,0 +1,16 @@
+scored links 454 blocks 45
+fits for every first-match choice, original or moved midpoint 45 45
+E ms 1.0
+links failing all choices 46 of five 3 blocks [4, 6, 8, 9, 11, 12, 13, 17, 18, 20, 23, 24, 25, 28, 29, 31, 34, 35, 38, 41]
+links failing at least one choice 46
+one any/all, strict any/all 24 24 25 25
+strict impossible blocks [4, 6, 8, 9, 11, 12, 13, 17, 18, 20, 23, 24, 25, 28, 29, 31, 34, 35, 38, 41]
+E ms 2.5
+links failing all choices 0 of five 0 blocks []
+links failing at least one choice 0
+one any/all, strict any/all 42 40 45 45
+strict impossible blocks []
+best largest within-link E ms 2.29753055 blocks [20]
+best strict E ms 2.29753055 blocks [20]
+worst largest within-link E ms 2.29753055 blocks [20]
+worst strict E ms 2.29753055 blocks [20]

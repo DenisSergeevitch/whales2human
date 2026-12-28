@@ -118,6 +118,8 @@ All planned in advance. Point values of Δ.
 | Moving from 0.5 m/s | −0.017 | |
 | Interval from 76 whole weeks instead of days | −0.030 to +0.051 | 1,622 |
 
+**27 December 2026 · [T-3780](../../experiments/spacing-depth/README.md)** found a large directional conflict in 59 of the 311 joins in the spacing check. Pulse spacing and depth were measured by different track finders. The main test needs no pulse spacing.
+
 **Depth does the work.** On the same day, without depth, whales going up click 5% faster. Whales going up are deeper (median 522 m against 320 m for whales going down), and deeper whales click faster (median pace 0.65 s above 300 m, 0.57 s at 600 m and deeper, all tracks). With depth in the model the difference is gone. On 49 days with both kinds the raw mean of the whales going up is the faster one on 28 and the slower one on 21.
 No version reaches 0.05 in either direction. The largest, +0.036, drops the level tracks, which the plan kept because they sharpen the values of days and bands.
 

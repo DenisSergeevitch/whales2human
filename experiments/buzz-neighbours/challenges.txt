@@ -1,0 +1,12 @@
+Graph verified {'AA': 535, 'AB': 375, 'AE': 60, 'BA': 383, 'BB': 359, 'BE': 112, 'SA': 75, 'SB': 89}
+34 deployments 243 dives {'?': 1198, 'A': 1346, 'B': 1142}
+offset 0         K=894 expected=863.291667 two-sided=0.034583628
+offset 1         K=894 expected=850.333333 two-sided=0.0027242808
+offset 2         K=894 expected=866.208333 two-sided=0.055759337
+offset 3         K=894 expected=865.444444 two-sided=0.045993731
+1102 triples  near 1186/2204  far 554/1102  difference +0.035390
+omit one individual +0.025871 to +0.043803
+common 0%        K=894 expected=851.544427 two-sided=0.024186713
+common 5%        K=894 expected=851.544427 two-sided=0.078579738
+common 10%       K=894 expected=851.544427 two-sided=0.12937411
+common 100%      K=894 expected=851.544427 two-sided=0.55868242

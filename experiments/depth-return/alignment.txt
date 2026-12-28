@@ -1,0 +1,45 @@
+day units in both orders 39 positive 25 mean of intercepts +0.02539554
+Common day pairs +/- 206 170 dates 39 D G Y+ Y- T+ T- +0.024880 -0.003047 +0.015803 +0.032917 +2.978663 -2.637427
+recorder-day units in both orders 42 positive 26 mean of intercepts +0.02183493
+Common recorder-day pairs +/- 195 170 dates 42 D G Y+ Y- T+ T- +0.021634 -0.003675 +0.010852 +0.031400 +2.933413 -2.657174
+Drop BLE2017-501 pairs +/- 224 176 dates 61 D G Y+ Y- T+ T- +0.028098 -0.007647 +0.006634 +0.048151 +2.806748 -2.622287
+Drop BLE2018-384 pairs +/- 153 125 dates 43 D G Y+ Y- T+ T- +0.042554 -0.011377 +0.010771 +0.072780 +2.793592 -2.656685
+Drop BLE2018-508 pairs +/- 149 117 dates 53 D G Y+ Y- T+ T- +0.030349 -0.011648 -0.001810 +0.060144 +2.760893 -2.557909
+Drop BLE2019-705 pairs +/- 159 121 dates 52 D G Y+ Y- T+ T- +0.016850 -0.006131 +0.000341 +0.032798 +2.692858 -2.601289
+Drop SAV2017-510 pairs +/- 225 179 dates 64 D G Y+ Y- T+ T- +0.030233 -0.009193 +0.004587 +0.054170 +2.789667 -2.603811
+Drop SAV2018-509 pairs +/- 223 178 dates 62 D G Y+ Y- T+ T- +0.029978 -0.009024 +0.004891 +0.053592 +2.779950 -2.616729
+Drop SAV2019-679 pairs +/- 223 179 dates 63 D G Y+ Y- T+ T- +0.029318 -0.009544 +0.002738 +0.054170 +2.784830 -2.603811
+Drop WIL2018-379 pairs +/- 226 178 dates 64 D G Y+ Y- T+ T- +0.031167 -0.009740 +0.004131 +0.056444 +2.775813 -2.595199
+Min projected depth -161.0
+Depth-only h=-30 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- -0.056420 +0.001441 -0.052419 -0.060172 +2.775813 -2.603811
+Min projected depth -57.5
+Depth-only h=-15 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- -0.028210 +0.000721 -0.026209 -0.030086 +2.775813 -2.603811
+Min projected depth 24.0
+Depth-only h=0 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- -0.000000 -0.000000 -0.000000 -0.000000 +2.775813 -2.603811
+Min projected depth -34.0
+Depth-only h=15 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.028210 -0.000721 +0.026209 +0.030086 +2.775813 -2.603811
+Min projected depth -98.0
+Depth-only h=30 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.056420 -0.001441 +0.052419 +0.060172 +2.775813 -2.603811
+Same D at h=+15.925602 seconds, slope times h=-0.015925602 s/m
+Min at required offset -37.94923508452669
+Depth plus drift 0.0 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.029951 -0.000765 +0.027827 +0.031943 +2.775813 -2.603811
+Depth plus drift -0.00930145 pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.029951 -0.010067 +0.002008 +0.056162 +2.775813 -2.603811
+Additional common trend needed to match both -0.00853636
+Two parameters for two order means pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.029951 -0.009301 +0.004131 +0.054170 +2.775813 -2.603811
+Margin 5 move pace -5 pairs +/- 219 177 dates 64 D G Y+ Y- T+ T- +0.029480 -0.007218 +0.009421 +0.048111 +2.778846 -2.581138
+Margin 5 move pace 0 pairs +/- 219 177 dates 64 D G Y+ Y- T+ T- +0.028565 -0.008196 +0.005790 +0.049719 +2.778846 -2.581138
+Margin 5 move pace 5 pairs +/- 219 177 dates 64 D G Y+ Y- T+ T- +0.027649 -0.009173 +0.002159 +0.051326 +2.778846 -2.581138
+Margin 10 move pace -10 pairs +/- 192 168 dates 61 D G Y+ Y- T+ T- +0.033740 -0.005411 +0.018404 +0.047703 +2.834469 -2.580723
+Margin 10 move pace 0 pairs +/- 192 168 dates 61 D G Y+ Y- T+ T- +0.032395 -0.007291 +0.011730 +0.051210 +2.834469 -2.580723
+Margin 10 move pace 10 pairs +/- 192 168 dates 61 D G Y+ Y- T+ T- +0.031050 -0.009171 +0.005057 +0.054717 +2.834469 -2.580723
+Margin 15 move pace -15 pairs +/- 146 138 dates 58 D G Y+ Y- T+ T- +0.038607 -0.006698 +0.019566 +0.055610 +2.842533 -2.538334
+Margin 15 move pace 0 pairs +/- 146 138 dates 58 D G Y+ Y- T+ T- +0.036351 -0.009406 +0.009614 +0.060228 +2.842533 -2.538334
+Margin 15 move pace 15 pairs +/- 146 138 dates 58 D G Y+ Y- T+ T- +0.034096 -0.012114 -0.000339 +0.064846 +2.842533 -2.538334
+Stress 10 m, undefined 0
+D 0.0045890 0.0177604 0.0301069
+count 513.0000000 536.0000000 561.0000000
+retained fraction 0.5728395 0.6148148 0.6592593
+Stress 20 m, undefined 0
+D -0.0008239 0.0130445 0.0265957
+count 694.9750000 723.0000000 752.0250000
+retained fraction 0.3901235 0.4308642 0.4765432

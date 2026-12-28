@@ -1,0 +1,13 @@
+Azores: 30 lists, 25 below 5%, 1 5% to under 10%, 4 at least 10%
+Delaware: 7 lists, 7 below 5%, 0 5% to under 10%, 0 at least 10%
+Dominica: 32 lists, 27 below 5%, 0 5% to under 10%, 5 at least 10%
+GoM: 26 lists, 26 below 5%, 0 5% to under 10%, 0 at least 10%
+Kaikoura: 6 lists, 1 below 5%, 0 5% to under 10%, 5 at least 10%
+Mediterranean: 8 lists, 1 below 5%, 0 5% to under 10%, 7 at least 10%
+Norway: 9 lists, 1 below 5%, 0 5% to under 10%, 8 at least 10%
+not listed, sonar: 32 lists, 2 below 5%, 1 5% to under 10%, 29 at least 10%
+118 listed tags, below 5%: 88, with 0.000 to 0.032 of the clicks in rapid runs. 43 hold a rapid run, at most 79. 7 checked against independently marked buzzes
+118 listed tags, 5% to under 10%: 1, with 0.087 to 0.087 of the clicks in rapid runs. 1 hold a rapid run, at most 42. 0 checked against independently marked buzzes
+118 listed tags, at least 10%: 29, with 0.102 to 0.765 of the clicks in rapid runs. 29 hold a rapid run, at most 374. 7 checked against independently marked buzzes
+listed tags with at least 10%: pm13_051a pm13_056a pm13_057a pm13_061a pm13_061b sw03_247a sw03_249a sw03_249b sw03_249c sw03_253a sw03_253b sw03_253c sw05_196a sw09_153a sw10_147a sw10_150a sw16_131a sw16_134a sw17_119c sw18_083a sw18_140a sw18_140b sw18_143a sw19_253b sw19_259a sw21_196a sw21_211a sw21_215a sw21_221a
+checked, below 5%: sw10_149a: 15 of 79 marked buzzes are on the list (S101B); sw18_292a: 9 rapid runs on the list where 49 buzzes were counted (S340A); sw19_088a: 11 rapid runs on the list where 344 buzzes were counted (S340A); sw19_137a: 6 rapid runs on the list where 120 buzzes were counted (S340A); sw19_158a: 15 rapid runs on the list where 67 buzzes were counted (S340A); sw19_160a: 16 rapid runs on the list where 180 buzzes were counted (S340A); sw19_163a: 25 rapid runs on the list where 85 buzzes were counted (S340A)

@@ -1,0 +1,17 @@
+spacing,regime,miss,speed,minutes,eligible,flags,zero,omit_min,omit_max
+original,exclusive,0.05,0,128,128,123,2,122,123
+original,exclusive,0.05,2,128,128,124,3,123,124
+original,exclusive,0.35,0,128,121,57,3,56,57
+original,exclusive,0.35,2,128,121,60,3,59,60
+original,two,0.05,0,128,128,5,7,4,5
+original,two,0.05,2,128,128,4,8,3,4
+original,two,0.35,0,128,128,8,2,7,8
+original,two,0.35,2,128,128,8,3,7,8
+wide,exclusive,0.05,0,128,128,102,15,101,102
+wide,exclusive,0.05,2,128,128,99,16,98,99
+wide,exclusive,0.35,0,128,121,32,8,31,32
+wide,exclusive,0.35,2,128,121,31,10,30,31
+wide,two,0.05,0,128,128,10,10,9,10
+wide,two,0.05,2,128,128,10,9,9,10
+wide,two,0.35,0,128,128,2,11,1,2
+wide,two,0.35,2,128,128,3,11,2,3

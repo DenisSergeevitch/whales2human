@@ -1,0 +1,24 @@
+one whale at both recorders: 41 couples, pace differs by 4.2% in the middle, within 5% in 56%
+two whales: 2182 couples, pace differs by 8.9% in the middle, within 5% in 34%
+0 to 1 hours apart: +0.16, 2678 couples, 47 days
+1 to 3 hours apart: +0.23, 4413 couples, 51 days
+3 to 6 hours apart: +0.16, 5939 couples, 53 days
+6 to 12 hours apart: +0.06, 9869 couples, 54 days
+12 to 24 hours apart: +0.13, 17394 couples, 68 days
+24 to 48 hours apart: +0.20, 32880 couples, 69 days
+10 km apart, same hour: +0.16, runs drawn again +0.02 to +0.39, without any one run +0.09 to +0.21
+S6 with itself: +0.48, runs drawn again +0.35 to +0.67, without any one run +0.41 to +0.51
+canyon with itself: +0.51, runs drawn again +0.27 to +1.00, without any one run +0.41 to +0.67
+10 km less one place: -0.33, runs drawn again -0.52 to -0.23, without any one run -0.38 to -0.29
+    9 runs of dates, 47 days
+10 km apart, same moment: +0.20, runs drawn again -0.07 to +0.46, without any one run +0.05 to +0.29
+two whales at the canyon at once: +0.54, runs drawn again +0.22 to +0.85, without any one run +0.25 to +0.76
+10 km less one place: -0.34, runs drawn again -0.53 to -0.15, without any one run -0.47 to -0.20
+    7 runs of dates, 34 days
+without any one day +0.121 (without 2018-09-17) to +0.188 (without 2018-07-07)
+2018 and the winter of 2019-20 together: +0.193, spread of 114 false pairings 0.095, as high in 1.8%
+share 0% of a full sharing: +0.000 expected, +0.164 or less in 97%
+share 25% of a full sharing: +0.125 expected, +0.164 or less in 70%
+share 50% of a full sharing: +0.250 expected, +0.164 or less in 13%
+share 75% of a full sharing: +0.375 expected, +0.164 or less in 0%
+share 100% of a full sharing: +0.500 expected, +0.164 or less in 0%

@@ -76,6 +76,8 @@ So we read all 189 recordings again with both mended and changed nothing else. T
 
 At flat angles no place known as rock sends back anything near 0.9. They have only nine such samples, so this is thin. Rough rock may scatter the sound, or the rock found a few kilometres away does not reach the microphone. Either way, **how weak the copy is does not name the ground.** What is left for the Gulf is which way up the copy is. That fits mud, but by our own table sand would turn a copy over as well, near 14 degrees.
 
+**Added on 27 December 2026:** the height of the first return is not a good number for a place. [T-3821](../../discoveries/two-numbers.md) asked for two others in 217 more hours of the Gulf: all that comes back within 2.2 ms, and the share of it that comes late. Both are alike on other days, though two of eight places carry that. The first return alone is not shown to be (chance .05).
+
 ## Every sample of the Gulf has a reason
 
 ![Nine panels with every sample. In the seven places of the Gulf black dots lie on a blue line that starts upside down and turns over between 13 and 19 degrees. Rings and grey dots are scattered on both sides of zero. Seven orange diamonds in the Gulf and four beside islands lie off the line](../../experiments/seabed-copy/places_mended.png)

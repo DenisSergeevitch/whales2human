@@ -1,0 +1,17 @@
+248a 248b 31.44% 36.59%
+248b 248a 26.67% 0.00%
+241a 243a 83.27% 65.71%
+243a 241a 99.13% 100.00%
+241a 241b 1.56% 0.82%
+241b 241a 1.86% 1.00%
+omit - floor 0 ['241a 243a']
+omit - floor 2 ['241a 243a']
+omit - floor 5 ['241a 243a']
+omit 243a floor 0 ['241a 241b']
+omit 243a floor 2 []
+omit 243a floor 5 []
+248 query half hits_inside inside rate
+a 1 271 735 36.87%
+a 2 348 951 36.59%
+b 1 610 1680 36.31%
+b 2 0 0 undefined

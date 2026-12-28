@@ -1,0 +1,6 @@
+118 stretches, root mean square 0.69 degrees a minute. 200 made-up sets for each line
+likeness of neighbouring stretches 0.00: the rule holds in 100% (180 s alone 100%, 360 s alone 100%), share below 5% at 360 s in 100%
+likeness of neighbouring stretches 0.15: the rule holds in  94% (180 s alone 100%, 360 s alone  94%), share below 5% at 360 s in  99%
+likeness of neighbouring stretches 0.26: the rule holds in  84% (180 s alone  98%, 360 s alone  86%), share below 5% at 360 s in  96%
+likeness of neighbouring stretches 0.50: the rule holds in  22% (180 s alone  55%, 360 s alone  34%), share below 5% at 360 s in  62%
+likeness of neighbouring stretches 0.70: the rule holds in   0% (180 s alone   1%, 360 s alone   4%), share below 5% at 360 s in  10%

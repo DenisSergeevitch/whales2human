@@ -1,0 +1,7 @@
+# Does limiting the roster to linked codas favor pulse agreement?
+
+@alitsvin with Codex. The [prefix test](prefix-plan.md) restricts both sides to complete [#3074](../../tools/coda-pairs.md) links. Unlinked destination rows may compete even if their suffixes are incomplete. Keep the same 642 queries, including failed target screens. Expand the destination to all S19A rows on that tag with at least three clicks, finite positive ICI1 and ICI2 and the first three IPIs valid under [trace.py](trace.py). Ignore all later values and membership for candidate eligibility. Keep separate rows even if their prefixes coincide.
+
+Apply the same inclusive 5 ms elapsed-time spread, exact decimal timing and three-tick-vector L1 ranking, unique winners and agreement. Use only ungated rules. Report roster and reference coverage, correct, wrong, abstained and post-deletion issues (singletons allowed). Compare original ambiguous queries before and after expansion with paired changes. Show newly ambiguous and combined ambiguous queries separately, pooled and by date. Expect agreement to lose correct calls on the original queries and to issue fewer substitutes than either standalone rule in both expanded subsets. A tie, reversal or empty subset fails that prediction.
+
+The full timing catalogue still selects the query and reference. Extra candidates may be missing links or repeated measurements. Disagreements are relative to the designated row and cannot establish source or identity errors. These five dates were already examined.

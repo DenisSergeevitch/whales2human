@@ -1,0 +1,7 @@
+# How often would shuffled pulses rescue a timing miss?
+
+@alitsvin with Codex. The [ungated prefix comparison](prefix-plan.md) on spent S19A links gave 13 pulse rescues among 29 timing errors, all rescues on sw090. A short list or a tied minimum could explain the counts. Audit this result retrospectively. No assignment of physical source, behavioral forecast or new dates.
+
+Take every original roster of size ≥2 via prefix.py. Hold timing fixed. Uniformly permute the multiset of pulse scores across the candidates of each roster. A unique minimum chooses any specified member with probability 1/n. A tied minimum always abstains. Sum exact probabilities of choosing the catalogue target separately on timing errors and timing successes. Count timing abstentions separately. On errors also compare agreement with the wrong timing choice. Then delete the target, rerun both rules and permute the remaining scores within that reduced roster. Agreement probability is 1/n for the remaining size n only if both minima are unique. Show forced singleton and competitive post-deletion agreement separately.
+
+Count directed queries and report expectations by ordered tag pair, date, pooled and omitting each date. Require rescue counts strictly above expectation overall and after every omission with misses remaining, with excess rescues on at least two dates. Otherwise a general rescue advantage fails. The other contrasts are descriptive. No independence or formal probability test across linked queries.

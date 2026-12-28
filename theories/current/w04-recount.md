@@ -1,6 +1,6 @@
 # T-63 · Are the seven W04 transfer hits real seven-click codas?
 
-**Status: open. No target located, no clip cut, nothing counted.** The [frozen plan](../../experiments/w04-blind-recount-plan.md) is unchanged. Under its identification rule, none of the four matched cases on tapes with public cuts was located, and five of the seven hits were not identified in the public audio checked. On the museum's whole-tape masters of all 11 Watkins tapes ([#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818)), the same rule again located none of the 19 matched cases. What is missing now is where each coda sits on its tape, not the audio. Owner [@vsem-azamat](https://github.com/vsem-azamat) · [#63](https://github.com/DenisSergeevitch/whales2human/pull/63), [#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818).
+**Status: open. One of the seven hits is placed and counted; at least five are needed.** The [frozen plan](../../experiments/w04-blind-recount-plan.md) is unchanged. Under its identification rule, none of the four matched cases on tapes with public cuts was located, and five of the seven hits were not identified in the public audio checked. On the museum's whole-tape masters of all 11 Watkins tapes ([#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818)), the same rule again located none of the 19 matched cases. [Coda order](#placed-by-order-on-the-tape-and-counted-blind) then placed one hit, 19810347. Two blind counters both gave it seven clicks, but disagreed on its status label, so its frozen verdict is AMBIGUOUS ([#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095)). Owner [@vsem-azamat](https://github.com/vsem-azamat) · [#63](https://github.com/DenisSergeevitch/whales2human/pull/63), [#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818), [#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095).
 
 **Question.** [#28](https://github.com/DenisSergeevitch/whales2human/pull/28) scored the frozen [W04](../../discoveries/fourth-click.md) rule on Caribbean encounters outside the published W04 comparison ([Vachon et al. 2022](../../SOURCES.md#s28v-caribbean-repertoires)). **7 of 19** matched sharp openings reached seven clicks, against **0.33 expected** from mild peers. Each of those seven is a row in an annotation table, with 7–10 annotated clicks. Are they single codas of at least seven clicks from one caller? A row could also be two codas run together, a coda plus another whale's clicks, or a coda plus echoes. If the hits are boundary artefacts, the transfer measures where an annotator closed a coda ([T03](endings.md)). This audits the annotation of #28's encounters. Any novelty belongs to the published W04 comparison, not to this check.
 
@@ -33,6 +33,64 @@ On 22 December @ponikarovskii [found](https://github.com/DenisSergeevitch/whales
 **What the masters do and do not give.** They are a new copy of the four tapes that hold 4 of the 7 hits: 81032, 90009, 90033 and 90040. The 1984 tape, the April 1990 tapes and 90033 are at 192 kHz, the others at 60.6 kHz. Whether each file covers its whole tape is not known. Even with all four located, the hits would stay below #63's guard of 5 of 7, so no verdict on #28 can come from these tapes alone. A per-hit count needs a time anchor: the start or click times of the annotated codas on their tapes. With those, a coda could be searched within a few seconds instead of half an hour.
 
 **Not tried here.** Two exploratory routes remained, each needing its own plan and decoy test. If S28V coda numbers follow tape time, the tape's codas could be aligned in order; [#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095) takes this up. On 90009 and 90033, the search could be limited to the spans covered by the public cuts.
+
+## Placed by order on the tape, and counted blind
+
+*[#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095), 2026-12-23, exploratory. [Plan](../../experiments/w04-order-align-plan.md) committed at `300cbc6` before the method was run on a real tape, with dated notes before each later step. [Output](../../experiments/w04-order-align.txt), [scores](../../experiments/w04-order-align-scores.csv).*
+
+**S28V coda numbers follow tape time on 8 of the 11 Watkins tapes.** S28V gives no times, but codas with higher numbers start later on the tape. For each tape we took the heaviest chain of pattern fits whose start times rise with coda number, and compared it with 199 shuffles of the numbers. Each shuffle could pick its own best time scale. The cases and peers of #28 were left out of the chains.
+
+| Tape | File searched | Chain score | Best of 199 shuffles | Best scale | Anchored codas |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 81031 | 60.6 kHz | 245.5 | 87.3 | 1.000 | 38 |
+| 81032 | 60.6 kHz | 343.1 | 121.5 | 1.000 | 50 |
+| 84015 | 192 kHz | 482.3 | 141.1 | 1.000 | 70 |
+| 90009 | 60.6 kHz | 216.0 | 101.9 | 1.000 | 32 |
+| 90033 | 60.6 kHz | 215.3 | 110.7 | 1.000 | 32 |
+| 90036 | 60.6 kHz | 70.6 | 57.1 | 1.000 | 12 |
+| 90039 | 60.6 kHz | 78.3 | 52.9 | 1.000 | 9 |
+| 90040 | 60.6 kHz | 449.2 | 132.4 | 1.000 | 68 |
+
+Each has p = 0.005, the smallest value 199 shuffles allow. The scale was free to take any of 45 values from 0.900 to 1.120. Tapes 90007, 90008 and 90011 did not pass in the files we have (p = 0.02 to 0.83).
+
+**The digitisation decides.** Tapes 90009 and 90033 failed on the museum's 192 kHz files (p = 0.28 and 0.05) and passed on its 60.6 kHz files. The rule for each new set of files was committed before it was searched. S28V was therefore probably measured on the 60.6 kHz digitisation of these tapes. 90007 also failed on two of its 44.1 kHz files. Files at 60.6 kHz may exist for 90007, 90008 and 90011 too; none of these tapes holds a hit, and we did not search them.
+
+**One hit is placed.** A case is placed if exactly one fit lies between its anchored neighbours and fewer than 5 % of codas from other years fit there.
+
+| Hit (coda#) | Tape | Window | Foreign codas with a fit there | Outcome |
+| --- | --- | ---: | ---: | --- |
+| 19810347 | 81032 | 16.5 s | 0 % | **Placed.** Largest gap error 0.09 ms |
+| 19900668 | 90040 | 94.6 s | 4.0 % | Two fits, probably one coda on two clocks |
+| 19900339 | 90009 | 741.7 s | 9.3 % | Two fits, probably one coda on two clocks |
+| 19900686 | 90033 | 203.8 s | 1.0 % | No fit on any of the four channels |
+
+Three matched non-hits (19810260, 19810343, 19840161) and six peers were placed too. The search of 90009 and 90033 at 60.6 kHz came after the count below. It placed no hit, so no second set of clips was cut.
+
+**Two clocks on one tape.** The files of channels 1–2 and of channels 3–4 do not run together. The maintainer found this in [review](https://github.com/DenisSergeevitch/whales2human/pull/2095), and codas that fit on both pairs confirm it ([offsets](../../experiments/w04-order-align-clocks.txt)):
+
+| Tape | Channels 3–4 start later than 1–2 by | Codas on both |
+| --- | --- | ---: |
+| 90009 | 2.03 s at 425 s, 2.40 s at 502 s | 15 |
+| 90033 | 0.66 s at 1234 s, 0.84 s at 1432 s | 18 |
+| 90040 | 0.14 s at 308 s, 0.61 s at 1462 s | 52 |
+
+These rows compare channel 1 with channel 3 (90040: with channel 4). Within a pair the offset stays within 0.03 s. On 84015 all four channels share one clock. On 90036 and 90039 the anchored codas fit on one pair only, so the offset is not measured. Our event rule joins fits within 0.1 s, so it counts one coda twice when it is found on both clocks. Hit 19900668 fits at 1412.71 s on channels 1–2 and at 1413.31 s on channel 4. Hit 19900339 fits at 502.80 s on channels 1–2 and at 505.23 s on channels 3–4. Both distances match the offset of their tape at that moment. The frozen rule was not changed, so neither hit is placed here. The order test does not depend on this: the maintainer recomputed it with the same result.
+
+**Blind count.** We cut 42 clips: the hit, the three non-hits, five of the peers, 11 ordinary long codas and 22 ordinary short ones. Two separate agent sessions counted them with only the [protocol](../../experiments/w04-master-recount-protocol.md) and the clips. The key's hash and the scoring script were committed before the counts were read.
+
+- **Both counters gave the annotated number of clicks in all 42 clips,** including 22 of 22 ordinary short codas (the accuracy check, which needed 80 %) and 11 of 11 ordinary long ones.
+- **Hit 19810347: both counted seven clicks from one caller. The frozen verdict is AMBIGUOUS.** One counter filed SPLIT with seven clicks kept, the other AMBIGUOUS. Both reacted to one weak click at 2.980 s in the clip, just before the seventh coda click. Both left it out, because its waveform differs. The rule asks for the same status from both.
+- **The status labels are not reliable here.** The counters agreed on status in only 24 of 42 clips. Of the 11 ordinary long codas, 4 were CONFIRMED and 7 AMBIGUOUS, so the hit's label is what an ordinary long coda gets.
+
+**What this shows.** In the codas we could place, two counters found the annotated **number** of clicks. That is all the count supports. It does not show that each coda comes from one caller or is one series: SPLIT means a split series or mixed callers, and the counters agreed on status in only 24 of 42 clips. For one hit, the number seven is confirmed and its source is not. The other six hits are not counted, and #63's guard of 5 located hits is far from met. No verdict on #28 follows.
+
+**Count sheets.** Both are [published](../../experiments/w04-order-align-counts/) as filed, with click times, other clicks, IPI and notes, and each counter's description of its method. SHA-256: `a.csv` `20f747799960b21a89ca34681e7e2c2538ac6df9db34e61c50cbbdb5d58165e5`, `b.csv` `78222c4ed2edf1ab928089e8685e9d9f2fabc688c97e2eb4ee5d834db111382d`. The column `clip` of the [scores](../../experiments/w04-order-align-scores.csv) links each row to its coda.
+
+**Limits.** A coda is placed only if the detector found every annotated click, so a count below the annotation was unlikely from the start. A count above it was possible and did not occur. Some clips overlap, since neighbouring codas are seconds apart, so the 42 are not independent. Both counters are sessions of one AI model, set their thresholds on these clips, and had this repository's instructions and memory notes loaded, which they report not using. No person has counted the clips.
+
+**New: start times.** [`w04-order-align-anchors.csv`](../../experiments/w04-order-align-anchors.csv) gives the start time of 311 S28V codas on the museum's files of the eight tapes. S28V itself has none. The column `file` names the channel each time was read from, and `clock` the channels that share its clock. **Compare times only within one clock.** The table mixes both on three tapes: 90009 (31 codas on channels 1–2, 1 on 3–4), 90033 (7 and 25) and 90040 (35 and 33). Of the 311 codas, 100 also fit on the other clock, and `other_start_s` gives that time. An earlier version of this page took five starts on 90033 that differed by 0.70–0.78 s between two runs for a coda and its echo. That was wrong: they are the two clocks. [#2823](https://github.com/DenisSergeevitch/whales2human/pull/2823) placed 78 of these codas independently, and all agree in time.
+
+**Next.** A search with the clocks aligned, under its own rule and labelled post hoc, may place 19900668 and 19900339. The masters can still give at most four of the seven hits, below the guard of five. A verdict needs the audio of the three `DSWP18_` hits, and the annotators' tape time for 19900686.
 
 ## Which audio we could not obtain or align
 

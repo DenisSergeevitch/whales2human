@@ -1,0 +1,21 @@
+Recount primary
+2022 284 files at keys 0 850399 1549707 all agree
+2024 186 files at keys 0 289451 688788 1300921 1525987 1970784 all agree
+primary unique weekly arrays 144 138 products 19872 weeks 54 N 1039 1051
+point, lower, upper endpoint ranges -1.251994 -1.073473 -3.012448 -2.777851 +0.167607 +0.427517
+inside margin 19872 excludes zero 0
+2022 unique weekly arrays 144 products 144 weeks 30 N 580 585
+point, lower, upper endpoint ranges -2.205040 -1.997717 -4.544193 -4.317460 -0.129932 +0.268958
+inside margin 0 excludes zero 10
+2024 unique weekly arrays 138 products 138 weeks 24 N 459 466
+point, lower, upper endpoint ranges -0.053996 +0.090777 -2.436729 -2.161577 +1.552333 +1.808622
+inside margin 138 excludes zero 0
+without busiest week unique weekly arrays 144 96 products 13824 weeks 53 N 957 968
+point, lower, upper endpoint ranges -1.567914 -1.383126 -3.326825 -3.084742 -0.068287 +0.191140
+inside margin 13824 excludes zero 730
+Recount reverse
+2022 284 files at keys 0 65805 871295 all agree
+2024 186 files at keys 0 944833 1799899 all agree
+Recount coarser
+2022 284 files at keys 0 8505 15499 all agree
+2024 186 files at keys 0 6888 19708 all agree

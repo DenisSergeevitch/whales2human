@@ -1,0 +1,35 @@
+original pooled -0.244592
+prefix 16 groups 51 days 51 expected pooled -0.197178 residual -0.085263 (-0.217657 0.056288)
+prefix 100 groups 358 days 38 expected pooled -0.251394 residual 0.038461 (-0.137761 0.221547)
+AMAR384 all (1, -94) omitting date [((1, -94), 64), ((1, -93), 1)]
+AMAR705 all (1, -4) omitting date [((1, -7), 7), ((1, -5), 1), ((1, -4), 35)]
+all dates
+same 595 over 10, over 45, pace within factor 1.05 68.235% 30.924% 28.739%
+same counts 406 184 171
+near 70 151 r -0.321342
+far 93 406 r -0.194039
+all depth
+other edges 2055 over 10, over 45, pace within factor 1.05 69.051% 32.165% 27.883%
+same on common tracks 555 over 10, over 45, pace within factor 1.05 70.090% 32.252% 28.468%
+other on common tracks 555 over 10, over 45, pace within factor 1.05 65.775% 29.270% 28.652%
+same minus other, percentage points 49 dates +4.315 (-0.405, +8.482) +2.982 (+0.094, +5.927) -0.183 (-5.430, +4.836)
+fixed roster
+other edges 652 over 10, over 45, pace within factor 1.05 69.172% 35.583% 28.067%
+same on common tracks 404 over 10, over 45, pace within factor 1.05 73.020% 35.891% 27.228%
+other on common tracks 404 over 10, over 45, pace within factor 1.05 66.935% 33.457% 28.692%
+same minus other, percentage points 38 dates +6.085 (-1.798, +13.911) +2.434 (-1.363, +6.695) -1.465 (-8.222, +4.735)
+omitting date
+same 595 over 10, over 45, pace within factor 1.05 68.235% 30.756% 28.739%
+same counts 406 183 171
+near 69 151 r -0.302980
+far 93 406 r -0.194039
+all depth
+other edges 2055 over 10, over 45, pace within factor 1.05 69.246% 32.117% 27.883%
+same on common tracks 555 over 10, over 45, pace within factor 1.05 70.090% 32.072% 28.468%
+other on common tracks 555 over 10, over 45, pace within factor 1.05 66.007% 29.234% 28.652%
+same minus other, percentage points 49 dates +4.084 (-0.550, +8.100) +2.838 (+0.005, +5.799) -0.183 (-5.430, +4.836)
+fixed roster
+other edges 652 over 10, over 45, pace within factor 1.05 69.172% 35.276% 28.067%
+same on common tracks 404 over 10, over 45, pace within factor 1.05 73.020% 35.891% 27.228%
+other on common tracks 404 over 10, over 45, pace within factor 1.05 66.935% 33.251% 28.692%
+same minus other, percentage points 38 dates +6.085 (-1.798, +13.911) +2.640 (-1.228, +6.966) -1.465 (-8.222, +4.735)

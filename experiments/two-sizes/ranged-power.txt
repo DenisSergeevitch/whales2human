@@ -1,0 +1,8 @@
+  depth, shared part 0.35 at one moment, fading over 70 min: passes in 92% of 300 draws
+  depth, shared part 0.20 at one moment, fading over 70 min: passes in 33% of 300 draws
+  depth, shared part 0.10 at one moment, fading over 70 min: passes in 1% of 300 draws
+  depth, shared part 0.00 at one moment, fading over 70 min: passes in 0% of 300 draws
+  sideways, shared part 0.35 at one moment, fading over 70 min: passes in 62% of 300 draws
+  sideways, shared part 0.20 at one moment, fading over 70 min: passes in 14% of 300 draws
+  sideways, shared part 0.10 at one moment, fading over 70 min: passes in 2% of 300 draws
+  sideways, shared part 0.00 at one moment, fading over 70 min: passes in 0% of 300 draws

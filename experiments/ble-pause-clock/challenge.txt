@@ -1,0 +1,12 @@
+384 (2239937, 2261420) 0.943469 98 0.300937
+later, earlier best and sample 0.943469 0.541342 2249064
+scans >= earlier, >= later, total 11 0 99
+history [7454757, 7465464, 7489817, 7501373] deadline 7518707.0 next 7522855
+period 10707.00 skip
+period 24353.00 abstain
+period 11556.00 skip
+period 15538.67 abstain
+restored age 104
+705 (7501373, 7522855) 0.947078 105 0.393659
+later, earlier best and sample 0.972505 0.306264 7511836
+scans >= earlier, >= later, total 58 0 69

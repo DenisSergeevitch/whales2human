@@ -1,0 +1,52 @@
+listed finite distinct 512475 512475 512475
+changed tag dive degrees marks_before marks_after bound_before bound_after new_stay
+inventory 106a 6 marks prev next 0 4614 - finite 25410 25410 empty bins 237 237
+change 114b 1 14.450 5293 4636 10571 9257 True
+change 114b 6 55.143 4642 1420 9269 2825 True
+inventory 119b 1 marks prev next 4031 - 3473 finite 26580 26580 empty bins 28 234
+inventory 119b 2 marks prev next 3473 4031 0 finite 24510 24510 empty bins 48 213
+inventory 119b 3 marks prev next 0 3473 0 finite 34490 34490 empty bins 315 315
+inventory 119b 4 marks prev next 0 0 5286 finite 36660 36660 empty bins 338 338
+inventory 119b 5 marks prev next 5286 0 5158 finite 34340 34340 empty bins 30 313
+inventory 119b 6 marks prev next 5158 5286 5191 finite 32020 32020 empty bins 27 293
+inventory 119b 7 marks prev next 5191 5158 0 finite 31700 31700 empty bins 31 287
+inventory 119b 8 marks prev next 0 5191 - finite 23820 23820 empty bins 217 217
+change 119b 2 16.250 3473 0 6931 0 True
+change 061b 2 19.183 3863 3051 7711 6087 True
+change 061b 4 55.159 3785 3362 7555 6709 True
+inventory 078c 7 marks prev next 0 3641 3419 finite 24530 24530 empty bins 218 218
+change 090a 1 13.857 3096 4339 6177 8663 True
+change 090a 5 25.333 4149 4480 8283 8945 True
+change 090a 6 40.599 4480 4518 8945 9021 True
+change 090b 5 56.588 4824 4463 9633 8911 True
+change 091a 1 27.421 2923 3053 5831 6091 True
+change 091b 2 23.075 3305 3809 6595 7603 True
+change 100b 3 16.831 4207 3551 8399 7087 True
+change 103a 1 10.226 4563 3698 9111 7381 True
+counts [('H_before_wear', 240154), ('bins', 33979), ('dives', 139), ('empty_bins', 5212), ('empty_dives', 5), ('readable_pairs', 111)]
+changes groups 13 6 upper bound 12 5
+axes eligible changed stable 111 13 98
+excess changed stable (fractions)
+date 061 2 -0.005726 -0.008969 -0.003243
+date 090 4 -0.028561 -0.024887 0.003674
+date 091 2 -0.062867 -0.066680 -0.003813
+date 100 1 0.104696 0.056933 -0.047763
+date 103 1 0.025187 0.015457 -0.009730
+date 114 2 -0.019962 -0.026475 -0.006513
+date 119 1 0.757032 0.774648 0.017616
+axes n dates groups 13 7 6
+mean 0.135919 0.127635 -0.008284
+drop_min 0.011696 -0.001768 -0.013464
+drop_max 0.172245 0.162319 -0.000388
+without119b eligible changed stable 104 12 92
+excess changed stable (fractions)
+without119b n dates groups 12 6 5
+mean 0.011696 -0.001768 -0.013464
+drop_min -0.011554 -0.016443 -0.016812
+drop_max 0.026049 0.009236 -0.004889
+stays eligible changed stable 111 13 98
+excess changed stable (fractions)
+stays n dates groups 13 7 6
+mean 0.135919 0.127635 -0.008284
+drop_min 0.011696 -0.001768 -0.013464
+drop_max 0.172245 0.162319 -0.000388

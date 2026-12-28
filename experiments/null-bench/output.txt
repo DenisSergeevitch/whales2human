@@ -9,6 +9,7 @@ shuffling codas inside a date          | 35.7 (33.6-37.8) | 39.8 (37.7-42.0) |  
 turned pairs, 3 to 30 turns a file     |  7.6 ( 6.5- 8.8) | 12.2 (10.9-13.8) |  4.2 ( 3.4- 5.1) |  9.4 ( 8.2-10.8) |  78 to  79 |  85 to  78
 sign test over dates                   | 57.1 (54.9-59.3) | 71.7 (69.7-73.6) |  1.7 ( 1.2- 2.4) |  4.7 ( 3.8- 5.7) |  48 to  49 |  97 to  29
 shuffling dates                        | 20.8 (19.0-22.6) | 28.6 (26.7-30.7) |  5.0 ( 4.1- 6.0) | 10.5 ( 9.3-12.0) |  59 to  78 |  84 to  79
+shuffling coda types, repeats cut      | 34.0 (32.0-36.1) | 51.2 (49.1-53.4) |  5.8 ( 4.8- 6.9) | 10.7 ( 9.4-12.1) |   - to  89 |  94 to  90
 
 $ python3 experiments/null-bench/measure.py
 S01: 75 exchanges of two voices on 13 dates, [17, 10, 10, 7, 6, 6, 6, 4, 2, 2, 2, 2, 1] per date; 7 second views left out
@@ -118,3 +119,27 @@ Number of dates, evenly heard dives only: smallest p of a sign test, alarms and 
   40 0.000   3.2  81.7   3.9  86.8
 
 Fewest dates for p <= .05 at all: sign test 5 one-sided, 6 two-sided; two equal groups of shuffled dates, two-sided, 8
+
+$ python3 experiments/null-bench/measure_types.py
+S782M BAL: 222 files, 2579 codas, median 6.5, SD of log 1.06, longest 81; 22 types, shares 0.33 0.14 0.13 0.10 0.08 0.06 0.06 0.02; 161 files with 1155 changes of type
+S782M HEL: 132 files, 2300 codas, median 10.0, SD of log 1.14, longest 110; 37 types, shares 0.22 0.15 0.09 0.06 0.05 0.05 0.04 0.04; 116 files with 1464 changes of type
+
+The same files, each put in random order, then repeats cut: alarms at .05, per cent,
+  equal types meet and are dropped, equal types never meet; 500 studies
+  BAL    26.6 (22.9-30.6)   4.6 (3.1-6.8)
+  HEL     2.8 (1.7-4.6)   5.6 (3.9-8.0)
+  both   97.6 (95.9-98.6)   4.0 (2.6-6.1)
+
+Made files: number of files, number of types, the same alarms; 2000 studies
+   20  8   2.6 (2.0-3.4)   4.7 (3.9-5.7)
+   60  8  34.0 (32.0-36.1)   5.8 (4.8-6.9)
+  160  8  99.7 (99.3-99.8)   5.2 (4.4-6.3)
+   20 28   0.0 (0.0-0.2)   4.9 (4.0-5.9)
+   60 28   0.0 (0.0-0.2)   5.0 (4.1-6.0)
+  160 28   0.3 (0.1-0.7)   5.2 (4.3-6.3)
+
+The real files again, in random order only inside each half of a file, then repeats cut:
+  the mix of types can change at the middle; the same alarms; 500 studies
+  BAL   100.0 (99.2-100.0)  96.0 (93.9-97.4)
+  HEL    42.4 (38.1-46.8)  54.6 (50.2-58.9)
+  both  100.0 (99.2-100.0)  99.2 (98.0-99.7)

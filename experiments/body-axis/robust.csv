@@ -1,0 +1,9 @@
+time,method,cap,necessary_deg,omit_min_deg,omit_max_deg
+arrival,nearest,4,1.452801,0.338767,1.452801
+arrival,nearest,12,0.074523,0.000000,0.074523
+arrival,slerp,4,0.709036,0.187471,0.709036
+arrival,slerp,12,0.000000,0.000000,0.000000
+emission,nearest,4,1.452801,0.338767,1.452801
+emission,nearest,12,0.074523,0.000000,0.074523
+emission,slerp,4,0.747614,0.154163,0.747614
+emission,slerp,12,0.000000,0.000000,0.000000

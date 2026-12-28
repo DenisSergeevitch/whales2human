@@ -14,6 +14,8 @@ T-3326 · [#3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) ·
 
 On 31 October 2019, recorder 384 placed two clicks **50.56 ms apart**. The different travel delays of the two trains put their expected arrivals at recorder 705 only **6.625 ms apart**, in reverse order. There the catalogue showed a gap on track 4. In [case 7](../../experiments/ble-missing-middle/README.md#inspect-one-gain) the detector originally kept a peak at 106.6°. Shortening the exclusion kept that peak and added one 6.5 ms earlier at 131.3°. Each fell within one sample of its expected time. The two predicted bearings were 106.50° and 131.85°.
 
+**Did B pause after A?** In a [follow-up to case 7](../../experiments/ble-pause-clock/README.md) ([#3724](https://github.com/DenisSergeevitch/whales2human/pull/3724), @ormeilu), track 4’s recovered peak preceded the warning by 6.5 ms. On both recorders it matched its neighbouring clicks better than every false placement around other A clicks (0/98 and 0/105 as strong). Restoring it puts B too early in its next interval to issue the warning. The direct paths remain uncertain.
+
 ## Predict a gap from the other recorder
 
 We reused the two Blake Escarpment landers in [T-3063](https://github.com/DenisSergeevitch/whales2human/pull/3063), which linked two trains in 143 of 228 candidate minutes. [T-2986](../../tools/whale-minutes.md) dropped close clicks in simulated mixtures. Here the witness recorder had to show both middle clicks separately. The other recorder was the target. We used each in turn.

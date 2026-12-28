@@ -1,0 +1,38 @@
+valid, later, repeated fives, distinct keys or labels among those 5290 33 7 0
+removed 0 dates pairs larger smaller gap
+main 20 65 0.45924267 0.56871958 -0.10947690
+fives, groups, used fives, singletons, ties, strata used, strata total 563 147 315 54 7 21 65
+years, wins, ties, losses 7 7 1 12
+date omissions -0.15925798 -0.06260727
+year omissions -0.18374698 -0.06335806
+primary miss
+twice 15 38 0.48973416 0.65791534 -0.16818118
+three 12 38 0.47942121 0.49661376 -0.01719255
+five 8 19 0.50653774 0.48346561 0.02307213
+draw-five 8 19 2.28769107 2.17757937 0.11011170
+all 71 678 0.39998207 0.42194484 -0.02196277
+units 17 42 0.48059329 0.60514161 -0.12454832
+removed 33 dates pairs larger smaller gap
+main 20 65 0.45662912 0.57250529 -0.11587617
+fives, groups, used fives, singletons, ties, strata used, strata total 556 147 308 54 7 21 65
+years, wins, ties, losses 7 6 1 13
+date omissions -0.16599406 -0.06934334
+year omissions -0.19227934 -0.07249987
+primary miss
+twice 15 36 0.48115242 0.65910053 -0.17794811
+three 12 38 0.47506529 0.50292328 -0.02785799
+five 8 19 0.49442694 0.49923942 -0.00481248
+draw-five 8 19 2.25805057 2.21875000 0.03930057
+all 71 677 0.40158825 0.42199041 -0.02040216
+units 17 42 0.48059329 0.60514161 -0.12454832
+minimum five, order labels
+0 0 8 19 0.50653774 0.48346561 0.02307213
+1 0 8 19 0.49320594 0.49679742 -0.00359148
+0 1 8 19 0.51020075 0.48346561 0.02673514
+1 1 8 19 0.49442694 0.49923942 -0.00481248
+changed 2004-07-31 0.1497964997964998 -0.07328042328042328
+eligible file counts by type [[1, 4], [2, 7], [1, 1, 8], [4, 4, 6]]
+eligible file counts by type [[1, 4], [2, 2, 3], [2, 7], [1, 1, 8]]
+same, reversed, lost, added 17 2 0 0
+drop from order, labels, both 0.029105616605616606 -0.001221001221001221 0.027884615384615386
+ordering accounts for more than half True

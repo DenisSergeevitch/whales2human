@@ -1,0 +1,9 @@
+# Does a three-receiver fit reject another local track's delay?
+
+2026-12-27 · @alitsvin with Codex · exploratory challenge to #3588. A fixed +30 ms displacement may not represent confusable directions. Compare real delay values from other local tracks after aligning reference arrivals, not raw detections.
+
+Use #3588 check.py pinned S09 tables, exact main selection (one nearest complete mark within 1 s per tid, earlier tie), geometry and expanded surface. Require >=2 selected tracks in the snapshot. Each mark and each omitted nonreference receiver gives a query. Offer every selected track's delay at that receiver relative to its own reference. This synthetic synchronization holds reference time fixed. Count candidates by track, including ties. Accept a candidate if any expanded prediction lies within 2.5 ms. Assign only if exactly one passes. Repeat after removing the designated track from offers without changing predictions. Count correct, wrong, abstain, any rival admitted and false unique assignments when absent.
+
+Baseline uses only triangle bounds against each visible receiver including reference. Absolute delay difference must be <= interreceiver travel ms plus 2.5 ms, with 0.5 ms extra for nonreference visible delays. Report each date, pooled and equal-date rates, date omissions. Require >=30 queries on each of >=3 dates, >=50% correct per query and <=5% absent false assignments on every represented date, plus positive equal-date correct-rate gain over bounds after each date omission. No tuning. Independent recount, nominal grid, close-delay competition and reuse checks are diagnostics.
+
+Selected assignments already use all receivers. Same track labels may split or merge sources. No independent identity, actual simultaneous arrival, calibrated position, behavioral claim or deployment error estimate.

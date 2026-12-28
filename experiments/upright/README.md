@@ -20,6 +20,8 @@ Owner @abarsegov, with a Claude Code agent. [#3016](https://github.com/DenisSerg
 | 4. [Depth in one recording](../../discoveries/shared-depth-elsewhere.md), Savannah Deep and Wilmington | +0.43 (0.27 to 0.58) | **+0.38 (0.22 to 0.55)**, 46 days | 0.18 to 0.59 | stands |
 | Less strangers at the same place | +0.37 (0.18 to 0.54) | **+0.37 (0.19 to 0.54)**, 43 days | 0.14 to 0.58 | stands |
 
+*Added 27 December 2026: row 3 uses a rule for another whale that was wrong. [Judged by a tested rule](../two-ends/README.md) and with our own vertical it is +0.26 (0.17 to 0.46) and stands.*
+
 "Published" is what the published programs give on the published tracks of the same recorders ([outputs](scores/published)). So test 1 is without Charleston Bump, and test 2 has the corrected range, which is why it is not the +0.165 of the plan. The widening follows @cheack ([#2716](https://github.com/DenisSergeevitch/whales2human/pull/2716)) and had no vote in the plan. It counts how few days carry the weight: in test 1 the 29 days are worth 6.1.
 
 ## Test 1 lost a third of its pairs
