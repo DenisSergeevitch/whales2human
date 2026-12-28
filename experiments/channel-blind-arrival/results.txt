@@ -1,0 +1,55 @@
+Artificial causal and assignment examples retained 220
+track_coverage 2023-12-11 clicks 263 minimum_adjacent_gap_ms 60.0 adjacent_pairs_le_40000us 0
+real 2023-12-11 ref D {'raw_peaks': 4363, 'spectral_peaks': 2425, 'tracks': 416, 'emitted_tracks': 9, 'ambiguous': 185} candidate_pairs 0
+decoy 2023-12-11 CD ref D {'raw_peaks': 4309, 'spectral_peaks': 2399, 'tracks': 430, 'emitted_tracks': 0, 'ambiguous': 10} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-11 A ref D {'raw_peaks': 4363, 'spectral_peaks': 2425, 'tracks': 443, 'emitted_tracks': 0, 'ambiguous': 53} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-11 C ref D {'raw_peaks': 4363, 'spectral_peaks': 2425, 'tracks': 416, 'emitted_tracks': 0, 'ambiguous': 41} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-11 D ref D {'raw_peaks': 4338, 'spectral_peaks': 2415, 'tracks': 469, 'emitted_tracks': 0, 'ambiguous': 79} candidate_pairs 0 two_unshifted_applicable False
+track_coverage 2023-12-18 clicks 0 minimum_adjacent_gap_ms None adjacent_pairs_le_40000us 0
+real 2023-12-18 ref D {'raw_peaks': 338, 'spectral_peaks': 334, 'tracks': 104, 'emitted_tracks': 0, 'ambiguous': 1} candidate_pairs 0
+decoy 2023-12-18 CD ref D {'raw_peaks': 337, 'spectral_peaks': 333, 'tracks': 73, 'emitted_tracks': 0, 'ambiguous': 0} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-18 A ref D {'raw_peaks': 338, 'spectral_peaks': 334, 'tracks': 89, 'emitted_tracks': 0, 'ambiguous': 0} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-18 C ref D {'raw_peaks': 338, 'spectral_peaks': 334, 'tracks': 98, 'emitted_tracks': 0, 'ambiguous': 0} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-18 D ref D {'raw_peaks': 339, 'spectral_peaks': 335, 'tracks': 98, 'emitted_tracks': 0, 'ambiguous': 0} candidate_pairs 0 two_unshifted_applicable False
+track_coverage 2023-12-19 clicks 2728 minimum_adjacent_gap_ms 41.0 adjacent_pairs_le_40000us 0
+real 2023-12-19 ref A {'raw_peaks': 15888, 'spectral_peaks': 9964, 'tracks': 740, 'emitted_tracks': 34, 'ambiguous': 1536} candidate_pairs 0
+decoy 2023-12-19 CD ref A {'raw_peaks': 15888, 'spectral_peaks': 9964, 'tracks': 1247, 'emitted_tracks': 1, 'ambiguous': 173} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-19 A ref A {'raw_peaks': 15845, 'spectral_peaks': 9933, 'tracks': 1134, 'emitted_tracks': 7, 'ambiguous': 421} candidate_pairs 0 two_unshifted_applicable False
+decoy 2023-12-19 C ref A {'raw_peaks': 15888, 'spectral_peaks': 9964, 'tracks': 982, 'emitted_tracks': 30, 'ambiguous': 463} candidate_pairs 0 two_unshifted_applicable True
+decoy 2023-12-19 D ref A {'raw_peaks': 15888, 'spectral_peaks': 9964, 'tracks': 1065, 'emitted_tracks': 60, 'ambiguous': 1094} candidate_pairs 0 two_unshifted_applicable True
+total real candidate pairs 0
+direct {} fitted strict directional exclusions 0
+slow {} fitted strict directional exclusions 0
+  original primary retained 0
+fast {} fitted strict directional exclusions 0
+  original primary retained 0
+interval {} fitted strict directional exclusions 0
+  original primary retained 0
+wide {} fitted strict directional exclusions 0
+  original primary retained 0
+wide_joint {} fitted strict directional exclusions 0
+  original primary retained 0
+surface {} fitted strict directional exclusions 0
+  original primary retained 0
+single {} fitted strict directional exclusions 0
+  original primary retained 0
+primary exclusions retained by every direct sensitivity 0
+strict fitted pairs by date {}
+primary exclusions by date {} coverage_dates 0 coverage_pairs 0
+non-reused rows pairs and primary exclusions 0 0
+surface forced associations {} with direct fits 0 primary retained 0
+combined forced associations {} with direct fits 0 primary retained 0
+decoy result 2023-12-11 CD candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-11 A candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-11 C candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-11 D candidates 0 strict_directional 0 counted_for_gate False
+decoy result 2023-12-18 CD candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-18 A candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-18 C candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-18 D candidates 0 strict_directional 0 counted_for_gate False
+decoy result 2023-12-19 CD candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-19 A candidates 0 strict_directional 0 counted_for_gate False
+decoy result 2023-12-19 C candidates 0 strict_directional 0 counted_for_gate True
+decoy result 2023-12-19 D candidates 0 strict_directional 0 counted_for_gate True
+decoy candidates for gate 0 real 0 rate 0.0
+VERDICT UNDERPOWERED

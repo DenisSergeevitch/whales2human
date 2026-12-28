@@ -69,8 +69,10 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3886 · Post-coda surface departures across two oceans](postcoda-departures.md) · @rskvazh · [#3886](https://github.com/DenisSergeevitch/whales2human/pull/3886). Pre-registered 6–12 min surface-departure test across 22 continuous/near-continuous 200 kHz NOAA HARPs (`87,530` files indexed, `0` tile/cache errors) found `N = 16` verified whole encounters (`2` Atlantic, `14` Pacific; `12` strict zero-gap): `2` vs `0.93` all-moments (`2.14×`, `p = 0.264`), `2` vs `1.57` frozen surfacing-matched (`p = 0.488`, non-overlapping `1.91`, `p = 0.663`), blind-eye `3` vs `0` (`p = 0.251`), **undecided** (`N < 40`, Stage-B recount `19/19` parity). Needs new continuous 200 kHz shelf-break/Gulf HARP releases ([#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062)).
 
+[T-4285 · Can arrival-order geometry survive removing Rec-B before detection?](channel-blind-arrival.md) · **Underpowered:** zero close pairs on three dates; smallest gap 41 ms against the frozen 40 ms maximum. No fit or exclusion scored. Next: fresh recordings selected by documented sub-40 ms coverage without threshold retuning. @siriusfreak · [#4285](https://github.com/DenisSergeevitch/whales2human/pull/4285)
 
 [T-3840 · Two views of the same cue](paired-view-next-coda.md) · All three conditional forecasts fail frozen gates on 23 targets; both views lose to simple history, and only two reused encounters score. Next: synchronized independently attributed tagged pairs and power planning.
+
 
 [T-3806 · Which marked hunting direction changes after a slow-click bout?](slow-angular-paired-response.md) · @hey-dmitri · [#3806](https://github.com/DenisSergeevitch/whales2human/pull/3806) · Eight matched pairs on seven weeks; five tests inconclusive. The later clear-bout design has at most 16 prefix-compatible recordings. Seek fresh verified receivers.
 

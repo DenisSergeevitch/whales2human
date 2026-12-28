@@ -90,6 +90,7 @@ def prepare(data_folder):
     audio = json.loads(audio_path.read_text()) if audio_path.exists() else {}
     conn = KeepAliveConn()
     real, decoys = [], []
+    track_manifest = {"schema_version": 1, "tracks": []}
     try:
         for spec in SPECS:
             date, filename, start, duration = spec
@@ -102,6 +103,17 @@ def prepare(data_folder):
                 audio_path.write_text(json.dumps(audio, indent=2, sort_keys=True))
             pos = load_navigation(data_folder, spec)
             ref, emitted, stats = track(env, spec, pos)
+            # Post-result denominator diagnostic: no selection rule or score changes.
+            gaps = []
+            for _, local_id, rows in emitted:
+                times = [round(row[0] * 1_000_000) for row in rows]
+                gaps.extend(b - a for a, b in zip(times, times[1:]))
+                track_manifest["tracks"].append({
+                    "id": len(track_manifest["tracks"]), "date": date, "ref": ref,
+                    "local_track_id": local_id, "reference_times_us": times})
+            print("track_coverage", date, "clicks", sum(len(rows) for _, _, rows in emitted),
+                  "minimum_adjacent_gap_ms", min(gaps) / 1000 if gaps else None,
+                  "adjacent_pairs_le_40000us", sum(g <= 40000 for g in gaps))
             pairs = reconstruct(spec, emitted, pos)
             print("real", date, "ref", ref, dict(stats), "candidate_pairs", len(pairs))
             real.extend(pairs)
@@ -114,6 +126,7 @@ def prepare(data_folder):
                 decoys.append((date, name, pairs_d, applicable))
     finally:
         conn.close()
+    Path("/tmp/channel-blind-tracks.json").write_text(json.dumps(track_manifest))
     return real, decoys, audio
 
 
