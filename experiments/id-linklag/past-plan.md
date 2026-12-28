@@ -1,0 +1,5 @@
+# Does a lag veto need later anchors?
+
+Exploratory sensitivity on the [parent lag panel](plan.md) and [#3651 four-mark graph](../coda-sequence-links/four-marks-plan.md). The published pre-veto counts are known. Compare the nearest three other mandatory links (earlier A first on distance ties) with the latest three strictly preceding by A start, for either query direction. Accept absolute deviation from their median B minus A start lag ≤0.100 s. Abstain with fewer than three. The full mandatory chain still uses later rows.
+
+Rebuild per date on intact lists and after removing the designated partner and the rival's ledger owner as in #3651. For each directed query and owned rival score only that rival. Count trials, compulsory substitutes and unique affected queries. Separate unsupported cases from residual rejections. Compare intact reference retention with the 95% target per date, require no intact unlisted or targeted forced substitute passing, and show paired changes against nearest. This targeted subset cannot certify robustness to every second deletion or establish identity.

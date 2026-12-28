@@ -1,0 +1,33 @@
+SCB_M LoA rows unique repeated 48145 48145 0
+SCB_M LoB rows unique repeated 48145 48145 0
+31M passport UTC 2009-01-13T06:00:00+00:00 2009-03-08T12:18:13+00:00 SHA256 1face0393650b19ba87e8b7fb102febc4cc50833ff1e1b92997f6b6e60b70fa9
+objects FLAC repeated_names repeated_starts 2119 2096 0 0
+object bytes min max sum 112297632 600150196 1022416110118
+inventory SHA256 f3446872805e1442e7931832f573727b1e3d7e90808f7e3559f4f766643f73c8
+prefix bytes and SHA256 12877824 6a37eb5a72dc7b5b58c8f7be6f4ba2228d2af5719f4c98a6b68161a58daa99a9
+unavailable 0 instrument conflicts 0 name conflicts 0 all faults 0
+verified files sectors 2096 62512
+name minus header abs max seconds 0.0
+opening sector 2009-01-13T02:06:00+00:00 2009-01-13T02:07:15+00:00
+opening sector 2009-01-13T06:00:00+00:00 2009-01-13T06:01:15+00:00
+header limits 2009-01-13T02:06:00+00:00 2009-03-08T12:18:45+00:00
+within boundaries 60416
+gaps over_2s count seconds max_seconds 1 13965.0 13965.0 at_most_2s count seconds max_seconds 0 0.0 0.0
+overlaps over_2s count seconds max_seconds 0 0.0 0.0 at_most_2s count seconds max_seconds 0 0.0 0.0
+between boundaries 2095
+gaps over_2s count seconds max_seconds 0 0.0 0.0 at_most_2s count seconds max_seconds 0 0.0 0.0
+overlaps over_2s count seconds max_seconds 0 0.0 0.0 at_most_2s count seconds max_seconds 0 0.0 0.0
+verified union seconds 4688293.0 uncovered declared seconds 0.0 distinct touched hours 1303 pieces 1
+32M matching objects 0
+31M calendar hours 1224 eligible Pm intervals unavailable
+A matched missing calendar 1224 0
+A matched missing verified 1303 0 verified within span 1224 shared within span 1224
+B matched missing calendar 1224 0
+B matched missing verified 1303 0 verified within span 1224 shared within span 1224
+either matched missing calendar 1224 0
+either matched missing verified 1303 0 verified within span 1224 shared within span 1224
+32M calendar hours 1104 eligible Pm intervals unavailable
+A matched missing calendar 1104 0
+B matched missing calendar 1104 0
+either matched missing calendar 1104 0
+No verified independent Site M encounter hours available for the forecast.

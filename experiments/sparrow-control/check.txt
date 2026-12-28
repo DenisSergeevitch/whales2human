@@ -1,0 +1,22 @@
+lonely recordings 66, real pairs 32, possible lonely pairs 860, possible stranger pairs 1649
+
+share of calls that the other bird follows within a time after their end
+  s after the end     real   strangers   lonely
+   0.0 to  0.1      1.41%     0.71%     0.71%
+   0.1 to  0.2      8.13%     0.69%     0.71%
+   0.2 to  0.3      6.14%     0.69%     0.73%
+   0.3 to  0.5      4.88%     1.34%     1.31%
+   0.5 to  1.0      8.37%     3.28%     3.02%
+   1.0 to  2.0     10.41%     6.26%     5.70%
+   2.0 to  5.0     25.85%    15.70%    13.49%
+   5.0 to 10.0     38.13%    22.74%    18.75%
+
+pairs in which the other bird follows within 0.5 s more often than at 5 to 60 s wrong clocks (5% level)
+  real: 14 of 32 (44%)
+  strangers: 44 of 1649 (3%)
+  lonely: 49 of 860 (6%)
+
+T-2381 with both callers moved anywhere, own code: pairs with p <= .05
+  real: 16 of 32 (50%)
+  strangers: 21 of 300 (7%)
+  lonely: 26 of 300 (9%)

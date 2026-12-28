@@ -97,6 +97,7 @@ The predictions and limits were written first, but the plan was only hashed on o
 
 - **Treat `drift_rest` and `level_at_surface` as unconfirmed by sound.**
 - **Do not use `phase_b` for the start of ascent.** The last click comes 688 s after it, against 104 s for `phase`.
+- Check pressure before splitting dives at `phase_b` surface labels. In [four five-second spans on 061b/c](../between-climbs/README.md#four-false-surface-labels-on-2-march) all pressure readings were deeper than 590 m.
 - **Do not read the start of `ascent` as the end of clicking**, or `bottom` as all of the hunting.
 - **Leave out the 61 codas of 106a that are listed after the tag let go**, 27 of them given to the wearer. They cannot be joined to its movement. 133b has 6 more.
 

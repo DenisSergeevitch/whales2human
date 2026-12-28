@@ -1,0 +1,2 @@
+900 arbitrary small graphs agree with deletion and label enumeration
+480 valid assignments, 32 positive optima, 337 positive components, 22509 candidate repairs one below those component optima rejected

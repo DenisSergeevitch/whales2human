@@ -1,0 +1,137 @@
+Programs of this folder's tests that read S06, with the records cut where the tag came off (#1953) and the faults of #1927 mended, by cut/sitecustomize.py (MEND=1).
+The same programs without it print their output.txt again.
+
+$ course-minutes/heading_turn.py S06 --extra
+10 min: 547 moments every 300 s {'sw14_119a-b': 97, 'sw15_061b-c': 65, 'sw15_078a-b': 55, 'sw15_078a-c': 46, 'sw15_078b-c': 46, 'sw15_090a-b': 101, 'sw15_091a-b': 91, 'sw16_133a-b': 46} own weights [0.44 0.37]
+  agreement +0.168, by chance +0.005 (to +0.067), p 0.0001 -> they change together
+by the length of the window
+    1 min: -0.021, by chance +0.016 (to +0.061), p 0.9120, 605 moments
+    2 min: +0.058, by chance +0.009 (to +0.052), p 0.0335, 599 moments
+    5 min: +0.077, by chance +0.010 (to +0.060), p 0.0125, 579 moments
+   10 min: +0.168, by chance +0.004 (to +0.065), p 0.0005, 547 moments
+   20 min: +0.246, by chance -0.012 (to +0.062), p 0.0005, 483 moments
+   30 min: +0.286, by chance -0.133 (to -0.055), p 0.0005, 419 moments
+   60 min: -0.002, by chance -0.083 (to +0.114), p 0.2615, 118 moments
+by pair, 10 min
+  sw14_119a-b: -0.18, by chance -0.08 (to +0.08), p 0.831, 97 moments
+  sw15_061b-c: +0.53, by chance +0.00 (to +0.18), p 0.001, 65 moments
+  sw15_078a-b: +0.18, by chance +0.01 (to +0.24), p 0.088, 55 moments
+  sw15_078a-c: +0.17, by chance -0.03 (to +0.11), p 0.001, 46 moments
+  sw15_078b-c: +0.12, by chance -0.01 (to +0.15), p 0.093, 46 moments
+  sw15_090a-b: +0.23, by chance +0.08 (to +0.23), p 0.046, 101 moments
+  sw15_091a-b: +0.01, by chance +0.06 (to +0.21), p 0.700, 91 moments
+  sw16_133a-b: +0.41, by chance +0.04 (to +0.30), p 0.001, 46 moments
+  without sw14_119: +0.217, p 0.0005
+  without sw15_061: +0.112, p 0.0020
+  without sw15_078: +0.174, p 0.0005
+  without sw15_090: +0.160, p 0.0005
+  without sw15_091: +0.194, p 0.0005
+  without sw16_133: +0.155, p 0.0005
+by pair, 30 min
+  sw14_119a-b: -0.60, by chance -0.29 (to -0.18), p 1.000, 81 moments
+  sw15_061b-c: +0.78, by chance -0.09 (to +0.10), p 0.001, 49 moments
+  sw15_078a-b: +0.20, by chance -0.08 (to +0.03), p 0.001, 39 moments
+  sw15_078a-c: +0.37, by chance -0.41 (to -0.10), p 0.001, 30 moments
+  sw15_078b-c: +0.23, by chance -0.22 (to -0.12), p 0.001, 30 moments
+  sw15_090a-b: +0.21, by chance +0.24 (to +0.49), p 0.531, 85 moments
+  sw15_091a-b: +0.48, by chance +0.13 (to +0.63), p 0.133, 75 moments
+  sw16_133a-b: +0.71, by chance -0.13 (to +0.07), p 0.001, 30 moments
+  without sw14_119: +0.384, p 0.0005
+  without sw15_061: +0.197, p 0.0005
+  without sw15_078: +0.309, p 0.0005
+  without sw15_090: +0.294, p 0.0005
+  without sw15_091: +0.266, p 0.0005
+  without sw16_133: +0.271, p 0.0005
+
+$ course-minutes/course.py S06
+all moments: cosine +0.581, moved +0.360 (to +0.412), p 0.0001; 15_061bc +0.82 (71), 15_078ab +0.14 (61), 15_078ac +0.35 (52), 15_078bc +0.39 (52), 15_090ab +0.82 (107), 15_091ab +0.65 (97)
+   without sw15_061: +0.535, moved +0.381, p 0.0002
+   without sw15_078: +0.760, moved +0.525, p 0.0002
+   without sw15_090: +0.505, moved +0.227, p 0.0002
+   without sw15_091: +0.562, moved +0.333, p 0.0002
+both deeper than 200 m: cosine +0.580, moved +0.371 (to +0.490), p 0.0020; 15_061bc +0.73 (41), 15_078ab -0.15 (19), 15_078ac +0.09 (22), 15_078bc +0.43 (14), 15_090ab +0.81 (53), 15_091ab +0.75 (47)
+   without sw15_061: +0.540, moved +0.438, p 0.0962
+   without sw15_078: +0.769, moved +0.526, p 0.0006
+   without sw15_090: +0.495, moved +0.222, p 0.0010
+   without sw15_091: +0.525, moved +0.286, p 0.0070
+both shallower than 50 m: cosine +0.635, moved +0.388 (to +0.549), p 0.0046; 15_061bc +0.99 (10), 15_078ab +0.53 (26), 15_078ac +0.63 (22), 15_078bc +0.35 (22), 15_090ab +0.81 (35), 15_091ab +0.61 (12)
+
+$ course-minutes/recount_same.py S06
+6 pairs, 404 moments, weights [0.48 0.32]: agreement +0.204; whales of other dates +0.017 (to +0.089), p 0.0002
+
+$ coda-turn/coda_turn.py S06 retag.csv --extra
+404 moments; pair, moments, of them with a coda in the ten minutes before: 15_061bc 65 34, 15_078ab 55 12, 15_078ac 46 9, 15_078bc 46 9, 15_090ab 101 21, 15_091ab 91 14
+  common part, after codas less without: -0.056, listing moved +0.004 (to +0.102), p 0.8495, 99 of 404 moments after codas
+  -> not shown
+  without sw15_061: -0.055, listing moved +0.008 (to +0.118), p 0.8470, 65 of 339 moments after codas
+  without sw15_078: -0.069, listing moved +0.003 (to +0.110), p 0.8780, 69 of 257 moments after codas
+  without sw15_090: -0.049, listing moved +0.002 (to +0.132), p 0.7535, 78 of 303 moments after codas
+  without sw15_091: -0.054, listing moved +0.004 (to +0.113), p 0.8080, 85 of 313 moments after codas
+  coda in the last 5 minutes: -0.043, listing moved +0.005 (to +0.113), p 0.7660, 64 of 404 moments after codas
+  coda in the last 20 minutes: -0.039, listing moved +0.006 (to +0.091), p 0.8090, 142 of 404 moments after codas
+  coda in the same ten minutes as the turn (yardstick): -0.072, listing moved +0.004 (to +0.105), p 0.9070, 101 of 404 moments after codas
+  coda in the ten minutes after the turn: -0.010, listing moved +0.004 (to +0.097), p 0.5885, 101 of 404 moments after codas
+  both deeper than 200 m on average before: +0.026, listing moved +0.000 (to +0.141), p 0.3595, 25 of 184 moments after codas
+  one of them shallower than 200 m before: -0.091, listing moved -0.000 (to +0.133), p 0.8945, 74 of 220 moments after codas
+  size of the two turns, whatever their direction: -0.037, listing moved +0.002 (to +0.125), p 0.6910, 99 of 404 moments after codas
+  mean common part without: +0.093, as agreement +0.27, 305 moments
+  mean common part after codas: +0.089, as agreement +0.27, 99 moments
+
+$ coda-turn/recount.py S06 retag.csv
+213 windows, 51 after codas; agreement of the two changes +0.585; after codas less without +0.013, labels moved +0.007 (to +0.166), p 0.4865
+  061: after codas +0.80 (18), without +0.52 (16)
+  078: after codas +0.48 (15), without +0.47 (65)
+  090: after codas +0.69 (11), without +0.78 (41)
+  091: after codas +0.36 (7), without +0.56 (40)
+
+$ course-map/course_map.py S06 clall.txt retag.csv --extra
+29923 moments of 11 listeners, ten seconds apart; mean turn 25 degrees in a minute, 30 in three
+turns in the next minute
+   clicking now                  -0.4 degrees (  -2.5 to   +1.7)  z -0.41  p 0.701  10 degrees either way excluded
+   began to click, 1 min         -1.2 degrees (  -6.9 to   +4.4)  z -0.42  p 0.679  10 degrees either way excluded
+   began to click, 5 min         +3.2 degrees (  -0.1 to   +6.5)  z +1.88  p 0.054  10 degrees either way excluded
+   stopped clicking, 1 min       +0.1 degrees (  -5.2 to   +5.4)  z +0.04  p 0.963  10 degrees either way excluded
+   stopped clicking, 5 min       +2.1 degrees (  -1.2 to   +5.4)  z +1.24  p 0.223  10 degrees either way excluded
+   a pause in the clicks         -0.2 degrees (  -2.0 to   +1.6)  z -0.23  p 0.810  10 degrees either way excluded
+   clicks faster than before     +0.0 degrees (  -2.9 to   +2.9)  z +0.01  p 0.996  10 degrees either way excluded
+   its own coda, 1 min           +3.5 degrees (  -0.7 to   +7.7)  z +1.64  p 0.104  10 degrees either way excluded
+   another whale's coda, 1 min   +4.8 degrees (  +1.4 to   +8.1)  z +2.77  p 0.006  10 degrees either way excluded
+turns in the next three minutes
+   clicking now                  -1.0 degrees (  -3.8 to   +1.7)  z -0.74  p 0.462  10 degrees either way excluded
+   began to click, 1 min         -0.1 degrees (  -6.5 to   +6.4)  z -0.02  p 0.983  10 degrees either way excluded
+   began to click, 5 min         +4.4 degrees (  +0.1 to   +8.6)  z +2.02  p 0.034  10 degrees either way excluded
+   stopped clicking, 1 min       +0.7 degrees (  -6.0 to   +7.4)  z +0.21  p 0.825  10 degrees either way excluded
+   stopped clicking, 5 min       +1.4 degrees (  -2.6 to   +5.5)  z +0.69  p 0.509  10 degrees either way excluded
+   a pause in the clicks         +0.4 degrees (  -1.5 to   +2.4)  z +0.44  p 0.644  10 degrees either way excluded
+   clicks faster than before     +1.0 degrees (  -2.8 to   +4.8)  z +0.50  p 0.634  10 degrees either way excluded
+   its own coda, 1 min           +4.0 degrees (  -1.1 to   +9.1)  z +1.52  p 0.125  10 degrees either way excluded
+   another whale's coda, 1 min   +4.3 degrees (  -0.9 to   +9.4)  z +1.63  p 0.094  10 degrees either way excluded
+turns towards the caller's course
+   clicking now                  +7.8 degrees (  +3.0 to  +12.7)  z +3.18  p 0.001  open
+   began to click, 1 min         +5.6 degrees (  -1.8 to  +13.0)  z +1.49  p 0.132  open
+   began to click, 5 min         +5.5 degrees (  -0.3 to  +11.3)  z +1.86  p 0.062  open
+   stopped clicking, 1 min      -12.1 degrees ( -19.0 to   -5.2)  z -3.44  p 0.003  open
+   stopped clicking, 5 min       -5.6 degrees ( -11.5 to   +0.3)  z -1.86  p 0.067  open
+   a pause in the clicks         -1.9 degrees (  -4.1 to   +0.3)  z -1.66  p 0.096  10 degrees either way excluded
+   clicks faster than before     +2.0 degrees (  -2.3 to   +6.3)  z +0.90  p 0.394  10 degrees either way excluded
+   its own coda, 1 min           -0.2 degrees (  -6.8 to   +6.4)  z -0.06  p 0.959  10 degrees either way excluded
+   another whale's coda, 1 min   +2.4 degrees (  -3.5 to   +8.3)  z +0.80  p 0.423  10 degrees either way excluded
+  without sw14_119: p of the map 0.013, its largest stopped clicking, 1 min / turns towards the caller's course -12.1; the largest of all dates here -12.1 (z -3.44)
+  without sw15_061: p of the map 0.065, its largest stopped clicking, 1 min / turns towards the caller's course -12.0; the largest of all dates here -12.0 (z -3.01)
+  without sw15_078: p of the map 0.542, its largest stopped clicking, 1 min / turns towards the caller's course -8.7; the largest of all dates here -8.7 (z -2.10)
+  without sw15_090: p of the map 0.021, its largest stopped clicking, 1 min / turns towards the caller's course -13.1; the largest of all dates here -13.1 (z -3.27)
+  without sw15_091: p of the map 0.006, its largest stopped clicking, 1 min / turns towards the caller's course -14.6; the largest of all dates here -14.6 (z -3.54)
+  without sw16_133: p of the map 0.014, its largest stopped clicking, 1 min / turns towards the caller's course -12.1; the largest of all dates here -12.1 (z -3.44)
+largest of 27: stopped clicking, 1 min / turns towards the caller's course, |z| 3.44, needed 3.01, p of the whole map 0.0140 -> something is heard
+
+$ course-map/recount.py S06 clall.txt retag.csv
+caller falls silent: 55 events; listener turns 30 degrees (at other times 33, p 0.651); comes -8.0 nearer to the caller's course (at other times +3.0, p 0.136); by date 061 -12 (14), 078 -16 (16), 090 +6 (10), 091 -5 (15)
+caller begins: 44 events; listener turns 38 degrees (at other times 34, p 0.542); comes +8.8 nearer to the caller's course (at other times +0.4, p 0.369); by date 061 +16 (9), 078 -5 (15), 090 +21 (8), 091 +13 (12)
+caller coda: 59 events; listener turns 36 degrees (at other times 32, p 0.674); comes -0.7 nearer to the caller's course (at other times +1.8, p 0.781); by date 061 -5 (16), 078 -4 (14), 090 +2 (20), 091 +5 (9)
+
+$ rise-faster/recount.py GOC S06
+Gulf of California: 611 ascents; place of the ascent among the whale's own (0 fastest, 1 slowest) with a companion ahead, less without: -0.014, by chance +0.004 (from -0.040 to +0.044), p for faster 0.256
+Dominica: 51 ascents; place of the ascent among the whale's own (0 fastest, 1 slowest) with a companion ahead, less without: -0.067, by chance -0.034 (from -0.209 to +0.138), p for faster 0.380
+
+$ course-map/review.py, its line on fresh seas
+fresh 999 seas: top |z| 3.55 map p 0.02 crit 3.07

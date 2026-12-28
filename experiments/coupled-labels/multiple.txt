@@ -1,0 +1,8 @@
+Exhaustive valid single-row segmentations 294
+minimum piece size, boundary 2 0.2739312
+g, best points, table, rows changed, cuts 0 27.346243 (175, 435, 4, 294) 169 169
+g, best points, table, rows changed, cuts 0.2739312 0.022043 (175, 436, 85, 212) 88 88
+g, best points, table, rows changed, cuts 0.2743085 -0.314658 (175, 436, 86, 211) 87 87
+minimum piece size, boundary 3 None
+g, best points, table, rows changed, cuts 0 -16.720370 (175, 411, 150, 172) 23 23
+First uniform success: g, points, table, edits 0.2349500 0.033471 (175, 476, 69, 188) 757

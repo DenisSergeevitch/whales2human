@@ -4,7 +4,7 @@
 
 **Not shown. Of 52 departures of other whales, 5 had a call of the tagged whale in the five minutes before. Without any link it would be 5.2 (p = .53).** [T-1606](silence-before-leaving.md) saw tagged whales leave about .115 times as often after another whale's coda. A hold that strong does not fit these whales: it would give 5 or more in 1 of 1,000 tries. **From .25 to 2.8 times as often still fits,** so a weaker hold, or a push to leave, stays possible.
 
-**Why it matters.** Both sides are known here. The caller is the wearer of a tag. The listener is another whale, named by its tail as it dives or by a tag of its own. Earlier tests of this kind had only tagged listeners, and often an unknown caller. [T-2023](../current/dive-order.md#a-listener-test-that-we-did-not-run) and [T-2699](../current/dive-order.md#sized-again-68-close-to-the-first-70-t-2699-24-december-2026) sized this test and left it unrun as too weak. An exact comparison and three more tags with a clock ([#2858](https://github.com/DenisSergeevitch/whales2human/pull/2858)) made it strong enough: 92% for an effect like T-1606's, 4% false alarms.
+**Why it matters.** Both sides are known here. The caller is the wearer of a tag. The listener is another whale, named by its tail as it dives (43 departures) or known by a tag of its own that has no table of codas (9). So "other whales" is more exact than "whales without a tag" (corrected in [#3089](https://github.com/DenisSergeevitch/whales2human/pull/3089) after a note of @DenisSergeevitch). Earlier tests of this kind had only tagged listeners, and often an unknown caller. [T-2023](../current/dive-order.md#a-listener-test-that-we-did-not-run) and [T-2699](../current/dive-order.md#sized-again-68-close-to-the-first-70-t-2699-24-december-2026) sized this test and left it unrun as too weak. An exact comparison and three more tags with a clock ([#2858](https://github.com/DenisSergeevitch/whales2human/pull/2858)) made it strong enough: 92% for an effect like T-1606's, 4% false alarms.
 
 ## The test
 
@@ -39,7 +39,7 @@ If the clocks were up to 90 seconds off, the answer is the same (p .23 to .49, a
 
 ## One lead, not a finding
 
-**After a whale without a tag had left, the tagged whale seldom called.** 0.5 of 52 in the next five minutes, 3.5 expected (a half stands for one of two possible times). In ten minutes it is 2.5 against 6.4. The plan used this row only for the wording of a yes and expected the opposite, more calls after than before. It is one of many rows, without 31 March 2015 it has p = .07, and with only the 37 departures whose camera time is certain p = .06 (none against 2.5), a weakness that @siriusfreak [pointed to](https://github.com/DenisSergeevitch/whales2human/pull/2892) after replaying all three programs. One plain reading: departures come when the gathering, and its calling, is over. But then calls should be rare before a departure too, and they are not. [T-1442](../current/hush-then-call.md) saw codas just *after* a tagged whale itself had left, which is another question.
+**After another whale had left, the tagged whale seldom called.** 0.5 of 52 in the next five minutes, 3.5 expected (a half stands for one of two possible times). In ten minutes it is 2.5 against 6.4. The plan used this row only for the wording of a yes and expected the opposite, more calls after than before. It is one of many rows, without 31 March 2015 it has p = .07, and with only the 37 departures whose camera time is certain p = .06 (none against 2.5), a weakness that @siriusfreak [pointed to](https://github.com/DenisSergeevitch/whales2human/pull/2892) after replaying all three programs. One plain reading: departures come when the gathering, and its calling, is over. But then calls should be rare before a departure too, and they are not. [T-1442](../current/hush-then-call.md) saw codas just *after* a tagged whale itself had left, which is another question.
 
 ## Limits
 
@@ -50,7 +50,7 @@ If the clocks were up to 90 seconds off, the answer is the same (p .23 to .49, a
 - 14 of the 52 departures are from 31 March 2015.
 - For 15 departures the camera is not known. We count half of each of two times.
 - One tag, 133b, has no caller labels. It adds no calls, and its dives count as those of a tagged whale.
-- The clocks of three tags come from #2858, which is not merged yet. Without them the answer is the same.
+- The clocks of three tags come from [#2858](https://github.com/DenisSergeevitch/whales2human/pull/2858) and are exploratory. Without them the answer is the same.
 - **These departures are now spent for this question.**
 
 ## Next

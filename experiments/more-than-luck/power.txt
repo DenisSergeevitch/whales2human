@@ -1,0 +1,10 @@
+  common shift 0.00 sd, shared luck 0.0:   2.5 of 69 pass (luck 2.6), more passes than luck in 1%, a lean in 3%
+  common shift 0.00 sd, shared luck 0.3:   2.6 of 69 pass (luck 2.6), more passes than luck in 0%, a lean in 3%
+  common shift 0.25 sd, shared luck 0.0:   4.3 of 69 pass (luck 2.6), more passes than luck in 5%, a lean in 27%
+  common shift 0.25 sd, shared luck 0.3:   4.3 of 69 pass (luck 2.6), more passes than luck in 1%, a lean in 12%
+  common shift 0.50 sd, shared luck 0.0:   7.1 of 69 pass (luck 2.6), more passes than luck in 13%, a lean in 72%
+  common shift 0.50 sd, shared luck 0.3:   7.2 of 69 pass (luck 2.6), more passes than luck in 4%, a lean in 22%
+  common shift 0.75 sd, shared luck 0.0:  10.2 of 69 pass (luck 2.6), more passes than luck in 38%, a lean in 95%
+  common shift 0.75 sd, shared luck 0.3:  10.1 of 69 pass (luck 2.6), more passes than luck in 10%, a lean in 41%
+  common shift 1.00 sd, shared luck 0.0:  14.9 of 69 pass (luck 2.6), more passes than luck in 65%, a lean in 100%
+  common shift 1.00 sd, shared luck 0.3:  14.6 of 69 pass (luck 2.6), more passes than luck in 19%, a lean in 67%

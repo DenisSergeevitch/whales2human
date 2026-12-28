@@ -1,0 +1,17 @@
+date category calls ties shared_nearest any_competitor
+all hit 216 0 18 22
+all wrong 4 0 1 1
+all outside 24 0 7 8
+all mask 33 0 7 7
+20191030 hit 35 0 1 1
+20191030 wrong 0 0 0 0
+20191030 outside 7 0 1 1
+20191030 mask 9 0 2 2
+20191031 hit 82 0 6 7
+20191031 wrong 3 0 0 0
+20191031 outside 7 0 2 3
+20191031 mask 15 0 4 4
+20191105 hit 99 0 11 14
+20191105 wrong 1 0 1 1
+20191105 outside 10 0 4 4
+20191105 mask 9 0 1 1

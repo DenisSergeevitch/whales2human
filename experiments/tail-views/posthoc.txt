@@ -1,0 +1,118 @@
+POST HOC, not part of the frozen plan. The verdict stays NO VERDICT.
+
+== held: caller labels ==
+tag      rows  no S19A row, frozen join  no S19A row, repaired join
+sw091a    119                         0                           0
+sw091b    130                         2                           2
+sw100a     47                         0                           0
+sw100b    173                       121                           0
+sw133a     52                        52                           0
+sw133b    158                         1                           1
+all       679                       176                           3
+rows the repair adds: 173, with more than one fit: 0
+the repair rule tried on rows the frozen join finds: 501 fit, 501 with the same Focal
+sw133a, S01 start minus S19A start of equal calls, no shift assumed: 52 matches, 7446.3355 to 7446.3355 s
+
+-- held, frozen join --
+rows credited to the wearer: 153; outside every accepted file pair: 59 {'sw091b': 16, 'sw100a': 25, 'sw100b': 18}
+coverage in accepted file pairs (rows; a row can sit in several pairs):
+   other linked                         80
+   other nothing on the other tag       67
+  wearer linked                         74
+  wearer nothing on the other tag       20
+near/far calls, blank label read as not credited: NF 62 {'2015-04-01': 62}, far ends first 1, near ends first 0, frozen bootstrap upper +0.0333
+near/far calls, blank label read as unknown     : NF 62 {'2015-04-01': 62}, far ends first 1, near ends first 0, frozen bootstrap upper +0.0333
+verdict: NO VERDICT (sample below the frozen minimum)
+
+-- held, repaired join --
+rows credited to the wearer: 221; outside every accepted file pair: 103 {'sw091b': 16, 'sw100a': 25, 'sw100b': 55, 'sw133a': 7}
+coverage in accepted file pairs (rows; a row can sit in several pairs):
+   other linked                         73
+   other nothing on the other tag       50
+  wearer linked                         81
+  wearer nothing on the other tag       37
+near/far calls, blank label read as not credited: NF 69 {'2015-04-01': 62, '2016-05-12': 7}, far ends first 1, near ends first 0, frozen bootstrap upper +0.0303
+near/far calls, blank label read as unknown     : NF 62 {'2015-04-01': 62}, far ends first 1, near ends first 0, frozen bootstrap upper +0.0333
+verdict: NO VERDICT (sample below the frozen minimum)
+
+== development: caller labels ==
+tag      rows  no S19A row, frozen join  no S19A row, repaired join
+sw078a    185                         3                           3
+sw078b     20                         6                           6
+sw078c     59                         1                           1
+sw090a    334                         1                           1
+sw090b    297                         2                           2
+sw106a    107                         2                           2
+sw106b     68                         0                           0
+sw114a      1                         0                           0
+sw114b     50                         0                           0
+sw119a     95                         0                           0
+sw119b     94                         0                           0
+all      1310                        15                          15
+rows the repair adds: 0, with more than one fit: 0
+the repair rule tried on rows the frozen join finds: 1273 fit, 1271 with the same Focal
+
+-- development, frozen join --
+rows credited to the wearer: 508; outside every accepted file pair: 162 {'sw078a': 25, 'sw078b': 9, 'sw078c': 14, 'sw106a': 50, 'sw106b': 35, 'sw114a': 1, 'sw114b': 28}
+coverage in accepted file pairs (rows; a row can sit in several pairs):
+   other linked                         528
+   other nothing on the other tag       148
+   other overlapping row, not linked    8
+  wearer linked                         243
+  wearer nothing on the other tag       111
+near/far calls, blank label read as not credited: NF 150 {'2014-04-29': 38, '2015-03-19': 10, '2015-03-31': 102}, far ends first 0, near ends first 3, frozen bootstrap upper -0.0057
+near/far calls, blank label read as unknown     : NF 150 {'2014-04-29': 38, '2015-03-19': 10, '2015-03-31': 102}, far ends first 0, near ends first 3, frozen bootstrap upper -0.0057
+verdict: PASS (faint-tail rival ruled out at the frozen bounds)
+
+-- development, repaired join --
+rows credited to the wearer: 508; outside every accepted file pair: 162 {'sw078a': 25, 'sw078b': 9, 'sw078c': 14, 'sw106a': 50, 'sw106b': 35, 'sw114a': 1, 'sw114b': 28}
+coverage in accepted file pairs (rows; a row can sit in several pairs):
+   other linked                         528
+   other nothing on the other tag       148
+   other overlapping row, not linked    8
+  wearer linked                         243
+  wearer nothing on the other tag       111
+near/far calls, blank label read as not credited: NF 150 {'2014-04-29': 38, '2015-03-19': 10, '2015-03-31': 102}, far ends first 0, near ends first 3, frozen bootstrap upper -0.0057
+near/far calls, blank label read as unknown     : NF 150 {'2014-04-29': 38, '2015-03-19': 10, '2015-03-31': 102}, far ends first 0, near ends first 3, frozen bootstrap upper -0.0057
+verdict: PASS (faint-tail rival ruled out at the frozen bounds)
+
+-- development, labels taken by clicks where the two joins differ --
+row 1999 (sw090a): 2 S19A rows with its REC and TsTo, Focal 0.0 by the frozen join, 1.0 by clicks
+row 2300 (sw090a): 2 S19A rows with its REC and TsTo, Focal 0.0 by the frozen join, 1.0 by clicks
+near/far calls: NF 151, far ends first 0, near ends first 3, frozen bootstrap upper -0.0056
+
+== held: how many calls could be linked at all ==
+For each tag pair, all clock offsets are tried. At the best one (WINDOW either side) count
+rows with a partner sharing MIN_MATCH clicks within TOL. The smaller side bounds the links.
+sw091a/sw091b: rows 119 and 130, at most 70 calls near 2000.2 s (best window more than 2 s away: 50); linked by the frozen program 70
+sw100a/sw100b: rows 47 and 173, at most 8 calls near 10065.8 s (best window more than 2 s away: 8); linked by the frozen program 0
+sw133a/sw133b: rows 52 and 158, at most 10 calls near 7555.6 s (best window more than 2 s away: 9); linked by the frozen program 7
+sum over the three dates: 88, frozen minimum 100
+sw100a/sw100b: TagOnTime 07:11:18 and 07:57:09, so 2751 s apart; closest marked calls of the two tags on that clock are 2500 s apart
+
+== held: rows outside every accepted sound-file pair ==
+sw091a:   0 rows, 0 with a marked click of sw091b at the same time
+sw091b:  60 rows, 0 with a marked click of sw091a at the same time
+sw100a:  47 rows, 0 with a marked click of sw100b at the same time
+sw100b: 173 rows, 0 with a marked click of sw100a at the same time
+sw133a:   7 rows, 3 with a marked click of sw133b at the same time
+sw133b: 151 rows, 3 with a marked click of sw133a at the same time
+
+== held: rows inside the accepted sound-file pairs that were not linked ==
+sw091a: 49 rows, 0 with a marked click of sw091b at the same time; nearest marked click of sw091b: 387.8 s to 1089 s away, median 487 s
+sw133a: 38 rows, 0 with a marked click of sw133b at the same time; nearest marked click of sw133b: 3147.3 s to 3982 s away, median 3889 s
+on the sw133a/sw133b clock but not linked: rows 3594/3657, clicks 5/5, shared 5, shift 7555.712 s
+on the sw133a/sw133b clock but not linked: rows 3595/3658, clicks 5/5, shared 5, shift 7555.712 s
+on the sw133a/sw133b clock but not linked: rows 3596/3659, clicks 5/5, shared 5, shift 7555.712 s
+
+== held: the frozen pass rule without its sample minimum ==
+p1 0.75, p2 0.50, bootstrap upper 0.0000 (limit 0.03) and 0.0333 (limit 0.05): would print PASS
+near/far calls come from 5 excerpt pairs of tag pairs [('sw091a', 'sw091b')]
+exact one-sided 95% upper bound, calls taken as independent:
+  1 of 62: 0.0742
+  0 of 62: 0.0472
+  0 events fall below 0.05 from n = 59: 0.04951
+  1 events fall below 0.05 from n = 93: 0.04999
+
+== held: largest difference between the two sets of marks, per linked call ==
+within 0.1 ms: 33, within 0.02 ms: 16, within 0.01 ms: 7, of 77

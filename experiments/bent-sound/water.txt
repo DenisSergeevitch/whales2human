@@ -1,0 +1,11 @@
+escarpment: how much too high the echo comes in, two whales of one recording: +0.45 (+0.36 to +0.56), 5374 pairs on 94 days
+    ble384: +0.55 (+0.43 to +0.64), 1912 pairs on 38 days
+    ble705: +0.60 (+0.52 to +0.66), 1327 pairs on 30 days
+    ble508: +0.19 (+0.11 to +0.29), 2005 pairs on 11 days
+    ble501: +0.34 (+0.25 to +0.47), 130 pairs on 15 days
+elsewhere: how much too high the echo comes in, two whales of one recording: +0.37 (+0.14 to +0.53), 344 pairs on 45 days
+    sav509: +0.60 (+0.25 to +0.77), 124 pairs on 9 days
+    sav679: +0.35 (+0.21 to +0.62), 30 pairs on 4 days
+    wil379: +0.36 (-0.17 to +0.75), 19 pairs on 8 days
+    wil504: +0.39 (-0.05 to +0.70), 78 pairs on 11 days
+    wil532: +0.05 (-0.39 to +0.43), 81 pairs on 8 days

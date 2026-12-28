@@ -1,0 +1,12 @@
+identical ordered row keys 13360 changed eligibility cells 1
+changed row (zero-based) 810 slide s 55.0
+excess, unshifted score, mean of shifted scores
+original 0.757026224 0.456564481 -0.300461743
+one-cell check 0.757030671 0.456564481 -0.300466190
+parent 0.757030685 0.456564522 -0.300466163
+identical ordered row keys 10589 changed eligibility cells 1
+changed row (zero-based) 653 slide s 55.0
+excess, unshifted score, mean of shifted scores
+original 0.881978321 0.529883550 -0.352094771
+one-cell check 0.881983730 0.529883550 -0.352100180
+parent 0.881983753 0.529883608 -0.352100145

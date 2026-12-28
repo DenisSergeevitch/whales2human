@@ -1,0 +1,24 @@
+Gulf dolphins: middle -0.21 h (-0.99 to +0.42) from where the assumed clock puts it. AS ASSUMED
+   each series, hours (strength 0 to 1, dates): Gg DT -1.3 (0.59, 781), Gg GC -0.2 (0.62, 78), Gg MC -1.3 (0.48, 451), Ssp DT +0.2 (0.62, 884), Ssp GC +0.6 (0.57, 913), Ssp MC +0.6 (0.55, 1334)
+   step at summer time: -0.13 h (-0.56 to +0.30), dates [350, 328, 297, 293]. NO SUMMER TIME
+   planted +1 h: +0.79 (+0.04 to +1.44) as assumed
+   planted +4 h: +3.79 (+3.06 to +4.44) off by +4
+   planted +5 h: +4.79 (+4.09 to +5.43) off by +5
+   planted +10 h: +9.79 (+9.07 to +10.44) off by +10
+   planted -1 h: -1.21 (-1.91 to -0.55) as assumed
+   planted -4 h: -4.21 (-4.91 to -3.58) off by -4
+   planted -5 h: -5.21 (-5.89 to -4.56) off by -5
+   planted -10 h: -10.21 (-10.93 to -9.56) off by -10
+   planted summer time: +0.87 (+0.43 to +1.29) summer time
+Pacific white-sided dolphins: middle -0.79 h (-1.40 to -0.17) from where the assumed clock puts it. AS ASSUMED
+   each series, hours (strength 0 to 1, dates): LoA OCNMS -1.4 (0.62, 270), LoA PS -0.7 (0.55, 443), LoA CINMS_C -0.2 (0.45, 599), LoA SCB_H -0.6 (0.23, 549)
+   step at summer time: -0.77 h (-1.97 to +0.52), dates [150, 120, 99, 131]. NO SUMMER TIME
+   planted +1 h: +0.21 (-0.40 to +0.79) as assumed
+   planted +4 h: +3.21 (+2.62 to +3.85) off by +3
+   planted +5 h: +4.21 (+3.61 to +4.84) off by +4
+   planted +10 h: +9.21 (+8.59 to +9.80) off by +9
+   planted -1 h: -1.79 (-2.42 to -1.15) cannot tell
+   planted -4 h: -4.79 (-5.43 to -4.17) off by -5
+   planted -5 h: -5.79 (-6.41 to -5.14) off by -6
+   planted -10 h: -10.79 (-11.44 to -10.12) cannot tell
+   planted summer time: +0.23 (-0.93 to +1.45) cannot tell

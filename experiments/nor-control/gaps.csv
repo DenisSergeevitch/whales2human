@@ -1,0 +1,5 @@
+panel,tag,rows,invalid_times,finite_depth,duplicates,times,duration_s,non60,over90,longest_s,shared_span_s,shared_bracket_s,opposite_in_span,bracketed
+all,248a,612,0,612,0,612,36660.0,0,0,60.0,33720.0,33720.0,563,563
+all,248b,1466,0,1466,0,1466,87900.0,0,0,60.0,33720.0,33720.0,563,563
+finite,248a,612,0,612,0,612,36660.0,0,0,60.0,33720.0,33720.0,563,563
+finite,248b,1466,0,1466,0,1466,87900.0,0,0,60.0,33720.0,33720.0,563,563

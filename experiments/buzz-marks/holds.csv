@@ -1,0 +1,151 @@
+recording,place,clicks,rapid_runs,share_in_runs,group,checked
+pm10_211b,Azores,44449,13,0.017,below 5%,
+pm10_222a,Azores,18802,6,0.015,below 5%,
+pm10_222b,Azores,30004,10,0.008,below 5%,
+pm10_226a,Azores,53124,5,0.001,below 5%,
+pm10_227b,Azores,1169,0,0.000,below 5%,
+pm10_228a,Azores,51366,13,0.005,below 5%,
+pm10_228b,Azores,39821,13,0.016,below 5%,
+pm10_230a,Azores,47084,0,0.000,below 5%,
+pm13_050a,Kaikoura,4838,0,0.000,below 5%,
+pm13_051a,Kaikoura,10866,20,0.102,at least 10%,
+pm13_056a,Kaikoura,40608,169,0.340,at least 10%,
+pm13_057a,Kaikoura,9281,15,0.106,at least 10%,
+pm13_061a,Kaikoura,30064,74,0.465,at least 10%,
+pm13_061b,Kaikoura,22397,96,0.311,at least 10%,
+sw01_200a,GoM,26431,0,0.000,below 5%,
+sw01_204a,GoM,20332,4,0.005,below 5%,
+sw01_208b,GoM,2935,0,0.000,below 5%,
+sw01_209c,GoM,14452,0,0.000,below 5%,
+sw01_265a,Mediterranean,8632,6,0.005,below 5%,
+sw02_235c,GoM,6278,0,0.000,below 5%,
+sw02_237a,GoM,7642,0,0.000,below 5%,
+sw02_238a,GoM,18138,0,0.000,below 5%,
+sw02_238b,GoM,8929,0,0.000,below 5%,
+sw02_239a,GoM,55641,14,0.005,below 5%,
+sw02_239b,GoM,3946,0,0.000,below 5%,
+sw02_240a,GoM,3092,0,0.000,below 5%,
+sw02_240c,GoM,21241,1,0.001,below 5%,
+sw02_248a,GoM,4436,0,0.000,below 5%,
+sw02_249a,GoM,7820,0,0.000,below 5%,
+sw02_253a,GoM,14507,0,0.000,below 5%,
+sw02_254a,GoM,48449,3,0.001,below 5%,
+sw02_254b,GoM,35533,9,0.002,below 5%,
+sw02_254c,GoM,44602,3,0.001,below 5%,
+sw03_156a,GoM,22733,0,0.000,below 5%,
+sw03_162a,GoM,4221,0,0.000,below 5%,
+sw03_163a,GoM,2895,0,0.000,below 5%,
+sw03_164a,GoM,49082,0,0.000,below 5%,
+sw03_165a,GoM,50517,10,0.002,below 5%,
+sw03_165b,GoM,81535,26,0.003,below 5%,
+sw03_167a,GoM,7744,0,0.000,below 5%,
+sw03_173b,GoM,4050,1,0.012,below 5%,
+sw03_197a,Delaware,5637,0,0.000,below 5%,
+sw03_197b,Delaware,3710,0,0.000,below 5%,
+sw03_201b,Delaware,6026,0,0.000,below 5%,
+sw03_202a,Delaware,2385,0,0.000,below 5%,
+sw03_206a,Delaware,15597,2,0.003,below 5%,
+sw03_206c,Delaware,9287,0,0.000,below 5%,
+sw03_207a,Delaware,16041,1,0.001,below 5%,
+sw03_247a,Mediterranean,15831,46,0.508,at least 10%,
+sw03_249a,Mediterranean,17074,51,0.597,at least 10%,
+sw03_249b,Mediterranean,3276,7,0.669,at least 10%,
+sw03_249c,Mediterranean,77071,171,0.615,at least 10%,
+sw03_253a,Mediterranean,35132,262,0.297,at least 10%,
+sw03_253b,Mediterranean,55756,368,0.224,at least 10%,
+sw03_253c,Mediterranean,30184,212,0.307,at least 10%,
+sw05_196a,Norway,156410,178,0.658,at least 10%,132 of 139 marked buzzes are on the list (S101B)
+sw05_199a,"not listed, sonar",7252,33,0.040,below 5%,0 of 120 marked buzzes are on the list (S101B)
+sw05_199b,"not listed, sonar",22212,74,0.027,below 5%,0 of 193 marked buzzes are on the list (S101B)
+sw05_199c,"not listed, sonar",28882,441,0.265,at least 10%,77 of 241 marked buzzes are on the list (S101B)
+sw08_152a,"not listed, sonar",27340,39,0.327,at least 10%,14 of 31 marked buzzes are on the list (S101B)
+sw09_141a,"not listed, sonar",43436,120,0.110,at least 10%,8 of 12 marked buzzes are on the list (S101B)
+sw09_142a,"not listed, sonar",56979,84,0.633,at least 10%,40 of 45 marked buzzes are on the list (S101B)
+sw09_153a,Norway,70410,81,0.542,at least 10%,54 of 54 marked buzzes are on the list (S101B)
+sw09_160a,"not listed, sonar",140211,268,0.692,at least 10%,217 of 252 marked buzzes are on the list (S101B)
+sw10_147a,Norway,35366,118,0.159,at least 10%,46 of 131 marked buzzes are on the list (S101B)
+sw10_149a,Norway,48411,79,0.028,below 5%,15 of 79 marked buzzes are on the list (S101B)
+sw10_150a,Norway,142731,281,0.761,at least 10%,166 of 187 marked buzzes are on the list (S101B)
+sw14_092a,Dominica,8038,0,0.000,below 5%,
+sw14_106a,Dominica,22859,0,0.000,below 5%,
+sw14_106b,Dominica,27494,2,0.002,below 5%,
+sw14_114a,Dominica,26031,0,0.000,below 5%,
+sw14_114b,Dominica,30547,2,0.001,below 5%,
+sw14_119a,Dominica,34648,0,0.000,below 5%,
+sw14_119b,Dominica,23139,1,0.000,below 5%,
+sw15_061a,Dominica,17618,2,0.001,below 5%,
+sw15_061b,Dominica,22812,0,0.000,below 5%,
+sw15_061c,Dominica,24058,1,0.000,below 5%,
+sw15_078a,Dominica,33511,0,0.000,below 5%,
+sw15_078b,Dominica,12204,0,0.000,below 5%,
+sw15_078c,Dominica,29918,0,0.000,below 5%,
+sw15_078d,Dominica,98329,1,0.000,below 5%,
+sw15_085a,Dominica,22510,0,0.000,below 5%,
+sw15_090a,Dominica,28071,2,0.001,below 5%,
+sw15_090b,Dominica,25531,0,0.000,below 5%,
+sw15_090c,Dominica,20387,0,0.000,below 5%,
+sw15_091a,Dominica,25788,0,0.000,below 5%,
+sw15_091b,Dominica,24453,0,0.000,below 5%,
+sw15_097a,Dominica,25715,0,0.000,below 5%,
+sw15_100a,Dominica,11118,0,0.000,below 5%,
+sw15_100b,Dominica,28462,0,0.000,below 5%,
+sw16_103a,Dominica,23476,0,0.000,below 5%,
+sw16_115b,Dominica,4645,0,0.000,below 5%,
+sw16_126a,"not listed, sonar",230656,1197,0.646,at least 10%,71 of 71 marked buzzes are on the list (S101B)
+sw16_130a,"not listed, sonar",68534,346,0.399,at least 10%,65 of 66 marked buzzes are on the list (S101B)
+sw16_131a,Norway,61767,359,0.499,at least 10%,41 of 42 marked buzzes are on the list (S101B)
+sw16_133a,Dominica,29543,0,0.000,below 5%,
+sw16_134a,Norway,44246,119,0.765,at least 10%,22 of 22 marked buzzes are on the list (S101B)
+sw16_134ad,Dominica,16025,1,0.000,below 5%,
+sw16_134b,"not listed, sonar",114090,446,0.588,at least 10%,114 of 117 marked buzzes are on the list (S101B)
+sw16_135a,"not listed, sonar",98641,313,0.393,at least 10%,123 of 137 marked buzzes are on the list (S101B)
+sw16_136a,"not listed, sonar",101915,564,0.494,at least 10%,65 of 65 marked buzzes are on the list (S101B)
+sw17_119c,Dominica,25861,47,0.560,at least 10%,
+sw17_180a,"not listed, sonar",170263,399,0.633,at least 10%,115 of 119 marked buzzes are on the list (S101B)
+sw17_182a,"not listed, sonar",143245,391,0.636,at least 10%,137 of 137 marked buzzes are on the list (S101B)
+sw17_182b,"not listed, sonar",71430,96,0.507,at least 10%,73 of 75 marked buzzes are on the list (S101B)
+sw17_184a,"not listed, sonar",160803,178,0.752,at least 10%,113 of 113 marked buzzes are on the list (S101B)
+sw17_186a,"not listed, sonar",78438,475,0.167,at least 10%,84 of 187 marked buzzes are on the list (S101B)
+sw17_186b,"not listed, sonar",88235,275,0.572,at least 10%,264 of 277 marked buzzes are on the list (S101B)
+sw17_188a,"not listed, sonar",161431,671,0.689,at least 10%,230 of 233 marked buzzes are on the list (S101B)
+sw17_191a,"not listed, sonar",187500,339,0.742,at least 10%,204 of 204 marked buzzes are on the list (S101B)
+sw18_083a,Dominica,52396,133,0.436,at least 10%,
+sw18_140a,Dominica,73166,214,0.467,at least 10%,
+sw18_140b,Dominica,64724,177,0.451,at least 10%,
+sw18_143a,Dominica,60522,142,0.352,at least 10%,
+sw18_267a,Azores,4362,1,0.002,below 5%,
+sw18_281a,Azores,3450,4,0.016,below 5%,
+sw18_292a,Azores,13247,9,0.020,below 5%,9 rapid runs on the list where 49 buzzes were counted (S340A)
+sw19_088a,Azores,69386,11,0.001,below 5%,11 rapid runs on the list where 344 buzzes were counted (S340A)
+sw19_137a,Azores,28911,6,0.004,below 5%,6 rapid runs on the list where 120 buzzes were counted (S340A)
+sw19_158a,Azores,39725,15,0.014,below 5%,15 rapid runs on the list where 67 buzzes were counted (S340A)
+sw19_160a,Azores,110529,16,0.004,below 5%,16 rapid runs on the list where 180 buzzes were counted (S340A)
+sw19_163a,Azores,66256,25,0.009,below 5%,25 rapid runs on the list where 85 buzzes were counted (S340A)
+sw19_241a,"not listed, sonar",168025,665,0.578,at least 10%,358 of 369 marked buzzes are on the list (plots)
+sw19_241b,"not listed, sonar",91942,540,0.244,at least 10%,188 of 343 marked buzzes are on the list (plots)
+sw19_243a,"not listed, sonar",135228,1169,0.588,at least 10%,17 of 210 marked buzzes are on the list (plots)
+sw19_245a,"not listed, sonar",63166,402,0.355,at least 10%,64 of 100 marked buzzes are on the list (plots)
+sw19_248a,"not listed, sonar",31985,54,0.075,5% to under 10%,6 of 260 marked buzzes are on the list (plots of sw19_248b)
+sw19_248b,"not listed, sonar",261046,916,0.714,at least 10%,425 of 426 marked buzzes are on the list (plots)
+sw19_250a,"not listed, sonar",205778,587,0.703,at least 10%,391 of 393 marked buzzes are on the list (plots)
+sw19_253b,Norway,81280,374,0.628,at least 10%,298 of 298 marked buzzes are on the list (plots)
+sw19_253c,"not listed, sonar",133409,393,0.589,at least 10%,73 of 74 marked buzzes are on the list (plots)
+sw19_254a,"not listed, sonar",213017,600,0.661,at least 10%,242 of 243 marked buzzes are on the list (plots)
+sw19_255b,"not listed, sonar",130500,406,0.648,at least 10%,329 of 330 marked buzzes are on the list (plots)
+sw19_255c,"not listed, sonar",105481,1600,0.713,at least 10%,293 of 296 marked buzzes are on the list (plots)
+sw19_259a,Norway,54580,194,0.661,at least 10%,
+sw19_259b,"not listed, sonar",155863,932,0.585,at least 10%,260 of 327 marked buzzes are on the list (plots)
+sw20_161a,Azores,68008,11,0.008,below 5%,
+sw20_184a,Azores,26136,7,0.005,below 5%,
+sw20_189a,Azores,9340,15,0.030,below 5%,
+sw20_191a,Azores,378,0,0.000,below 5%,
+sw20_192a,Azores,32122,4,0.002,below 5%,
+sw20_225a,Azores,40560,18,0.011,below 5%,
+sw21_196a,Azores,94028,138,0.423,at least 10%,
+sw21_209a,Azores,45933,42,0.087,5% to under 10%,
+sw21_211a,Azores,106667,372,0.551,at least 10%,
+sw21_215a,Azores,55700,87,0.315,at least 10%,
+sw21_215b,Azores,28300,32,0.032,below 5%,
+sw21_221a,Azores,38959,16,0.124,at least 10%,
+sw21_230a,Azores,27436,27,0.027,below 5%,
+sw21_242a,Azores,11999,8,0.008,below 5%,

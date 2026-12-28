@@ -1,0 +1,33 @@
+Likely calls (the rule of the card of T-1539): 8 encounters with both kinds of pairs, 64 after .6 to 2.5 s and 253 after 2.5 to 10 s
+   from the same direction 60% (39 to 94) after short pauses, 75% (63 to 85) after long ones, step +15 points (-15 to 34). All pairs alike, whatever the encounter: 25 of 64 (39%) and 186 of 253 (74%). Calls 1 to 5 minutes apart: 6% of 4864
+Without the biggest encounter, 1706-58: 7 encounters with both kinds of pairs, 18 after .6 to 2.5 s and 151 after 2.5 to 10 s
+   from the same direction 72% (46 to 100) after short pauses, 81% (75 to 88) after long ones, step +10 points (-22 to 36). All pairs alike, whatever the encounter: 13 of 18 (72%) and 129 of 151 (85%). Calls 1 to 5 minutes apart: 8% of 1265
+      1705-264: 1 of 1 and 36 of 39
+      1705-97: 1 of 1 and 5 of 5
+      1706-121: 6 of 7 and 16 of 20
+      1706-168: 1 of 1 and 1 of 2
+      1706-285: 2 of 6 and 43 of 52
+      1706-41: 1 of 1 and 22 of 24
+      1706-58: 12 of 46 and 57 of 102
+      1706-77: 1 of 1 and 6 of 9
+Calls by their clearness alone (10 dB or more, delay steady to 0.039 ms): 8 encounters with both kinds of pairs, 126 after .6 to 2.5 s and 314 after 2.5 to 10 s
+   from the same direction 69% (53 to 86) after short pauses, 76% (66 to 84) after long ones, step +7 points (-2 to 14). All pairs alike, whatever the encounter: 61 of 126 (48%) and 216 of 314 (69%). Calls 1 to 5 minutes apart: 8% of 8769
+The same without 1706-58: 7 encounters with both kinds of pairs, 55 after .6 to 2.5 s and 211 after 2.5 to 10 s
+   from the same direction 76% (63 to 90) after short pauses, 80% (76 to 86) after long ones, step +4 points (-5 to 13). All pairs alike, whatever the encounter: 40 of 55 (73%) and 165 of 211 (78%). Calls 1 to 5 minutes apart: 13% of 3037
+24 of 2802 rows repeat an earlier one within 8 s, 10 of them likely calls and 16 clear ones. Without them:
+Likely calls, no late copies: 7 encounters with both kinds of pairs, 61 after .6 to 2.5 s and 227 after 2.5 to 10 s
+   from the same direction 58% (37 to 93) after short pauses, 75% (60 to 85) after long ones, step +16 points (-14 to 36). All pairs alike, whatever the encounter: 24 of 61 (39%) and 182 of 250 (73%). Calls 1 to 5 minutes apart: 6% of 4692
+Clear calls, no late copies: 8 encounters with both kinds of pairs, 120 after .6 to 2.5 s and 308 after 2.5 to 10 s
+   from the same direction 67% (52 to 83) after short pauses, 75% (64 to 84) after long ones, step +8 points (0 to 15). All pairs alike, whatever the encounter: 56 of 120 (47%) and 210 of 308 (68%). Calls 1 to 5 minutes apart: 8% of 8527
+Likely calls, one direction is up to 0.15 ms: 8 encounters with both kinds of pairs, 64 after .6 to 2.5 s and 253 after 2.5 to 10 s
+   from the same direction 50% (26 to 88) after short pauses, 52% (40 to 65) after long ones, step +3 points (-32 to 30). All pairs alike, whatever the encounter: 21 of 64 (33%) and 133 of 253 (53%). Calls 1 to 5 minutes apart: 3% of 4864
+Likely calls, one direction is up to 0.6 ms: 8 encounters with both kinds of pairs, 64 after .6 to 2.5 s and 253 after 2.5 to 10 s
+   from the same direction 61% (41 to 94) after short pauses, 85% (75 to 95) after long ones, step +24 points (-2 to 43). All pairs alike, whatever the encounter: 27 of 64 (42%) and 208 of 253 (82%). Calls 1 to 5 minutes apart: 15% of 4864
+By pause, likely calls, all pairs alike:
+    0.0 to  0.6 s: 2 of 11
+    0.6 to  1.5 s: 9 of 31
+    1.5 to  2.5 s: 16 of 33
+    2.5 to  4.0 s: 97 of 119
+    4.0 to  6.0 s: 37 of 61
+    6.0 to 10.0 s: 52 of 73
+   10.0 to 30.0 s: 50 of 96

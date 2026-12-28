@@ -1,0 +1,144 @@
+1. TWO GAPS IN THE DEVELOPMENT DATA: TABLE (S148M, S160W) AGAINST PAGE (S300F)
+minutes with sound: all, inside the drawing; with a buzz in both, table only (of these inside the drawing), page only;
+deep dives with no buzz in the table and buzzes on the page; scored dives, of these without a drawn climbing minute
+  sw16_126a   990   780    39   27 (0)    0   0   30   5
+  sw16_130a   780   780    59    0 (0)    0   0   22   0
+  sw16_134a   317   317    18    0 (0)    0   0    7   0
+  sw16_134b   941   827   113    4 (0)    0   0   33   4
+  sw16_135a   902   827   113    9 (0)    0   0   21   1
+  sw16_136a   950   841    61    4 (0)    0   0   24   2
+  sw17_179a  1074   897   122   14 (1)    0   0   23   4
+  sw17_180a   988   945   106    8 (1)    1   0   22   0
+  sw17_182a  1208   822    70   47 (0)    0   0   23   8
+  sw17_182b   743   743    83    0 (0)    0   0   24   0
+  sw17_184a   933   806    89   13 (0)    0   0   18   2
+  sw17_186a  1004  1004   133    0 (0)    0   0   19   0
+  sw17_186b   828   828   215    4 (4)    1   0   12   0
+  sw17_188a  1007   864   189   17 (1)    0   0   29   5
+  sw17_191a   928   928   184    0 (0)    0   0   18   0
+  sw19_241a  1400  1080   307   65 (2)    0   0   25   5
+  sw19_241b  1253  1080   293   40 (0)    0   0   23   2
+  sw19_243a  1249   579   192  148 (1)    0   0   27  15
+  sw19_244a  1907  1876   396    9 (1)  141   5   27   0   filled below
+  sw19_245a   764   480    84   93 (0)    0   0   14   2
+  sw19_248b  1463   908   363  105 (0)    0   0   26  11
+  sw19_250b  1155   925   282   82 (6)   10   0   22   3
+  sw19_253b   556   465   187   50 (0)    0   0    7   0
+  sw19_253c  1091   444    59  260 (0)    0   0   14   9
+  sw19_254a  1382   608   207  257 (0)    0   0   28  14
+  sw19_255b  1057   810   121   38 (0)  116   5   15   3   filled below
+  sw19_255c   490   459   192   20 (0)    0   0    6   0
+  sw19_259b  1344  1144   283   78 (1)    0   0   26   0
+  all        28704 23067  4560 1392 (18)  269  10  585  95
+  scored dives without a climbing minute that touches the drawing at all: 94
+  clock settled from the depths minus the clock printed on the page, and page-only minutes by the printed clock: sw17_180a +0 s, 1; sw17_186b +1 s, 0; sw19_244a +0 s, 141; sw19_250b -3 s, 0; sw19_255b +0 s, 116
+'Filled' sets the page-only minutes of the two tags to one buzz mark, as the table does. No mark is removed.
+'Drawn dives' leaves out the scored dives of the last column. 'Drawn rows' counts sound only inside the drawing, as the plan does for the test whales.
+
+2. DEVELOPMENT TRIES AGAIN, dives as cases (the fifth try, surface slow clicks, uses no buzzes)
+                                                whl    mean    whales   signs    roll   (200,000 random turns)
+as scored
+  surface minutes before it, log                 20  +0.124  10 to 10   0.150   0.060
+  next dive minutes, log                         20  +0.089  13 to 7    0.005   0.032
+  next dive depth / 100 m                        20  +0.101  10 to 10   0.414   0.452
+  next dive log(1 + buzzes)                      20  +0.262  13 to 7    0.004   0.020
+    sw19_244a +0.954, sw19_255b +0.883, rival -0.025 +0.048 +0.017 +0.251 -0.083; 585 dives, 89 marked
+two tags filled from the pages
+  surface minutes before it, log                 20  +0.129  10 to 10   0.141   0.053
+  next dive minutes, log                         20  +0.088  13 to 7    0.006   0.035
+  next dive depth / 100 m                        20  +0.096  10 to 10   0.418   0.455
+  next dive log(1 + buzzes)                      20  +0.176  13 to 7    0.019   0.071
+    sw19_244a +0.329, sw19_255b -0.388, rival +0.019 +0.062 +0.040 +0.115 -0.105; 585 dives, 89 marked
+without the two tags
+  surface minutes before it, log                 18  +0.065   8 to 10   0.297   0.183
+  next dive minutes, log                         18  +0.095  11 to 7    0.006   0.036
+  next dive depth / 100 m                        18  +0.268   9 to 9    0.250   0.355
+  next dive log(1 + buzzes)                      18  +0.194  12 to 6    0.014   0.068
+    rival +0.087 +0.056 +0.042 +0.109 -0.108; 543 dives, 81 marked
+2016 and 2017 only
+  surface minutes before it, log                 10  +0.061   6 to 4    0.205   0.207
+  next dive minutes, log                         10  +0.060   6 to 4    0.181   0.273
+  next dive depth / 100 m                        10  -0.182   4 to 6    0.791   0.671
+  next dive log(1 + buzzes)                      10  +0.155   5 to 5    0.141   0.224
+    rival -0.275 +0.059 +0.038 +0.040 -0.180; 325 dives, 48 marked
+drawn dives
+  surface minutes before it, log                 20  +0.080   9 to 11   0.204   0.170
+  next dive minutes, log                         20  +0.058  12 to 8    0.057   0.122
+  next dive depth / 100 m                        20  -0.210   9 to 11   0.650   0.648
+  next dive log(1 + buzzes)                      20  +0.210  13 to 7    0.017   0.052
+    sw19_244a +0.985, sw19_255b +0.927, rival -0.076 +0.040 +0.001 +0.222 -0.068; 490 dives, 89 marked
+filled and drawn dives
+  surface minutes before it, log                 20  +0.085   9 to 11   0.195   0.158
+  next dive minutes, log                         20  +0.057  12 to 8    0.058   0.124
+  next dive depth / 100 m                        20  -0.211   9 to 11   0.652   0.645
+  next dive log(1 + buzzes)                      20  +0.099  12 to 8    0.129   0.219
+    sw19_244a +0.331, sw19_255b -0.682, rival +0.010 +0.052 +0.029 +0.056 -0.098; 490 dives, 89 marked
+filled and drawn rows
+  surface minutes before it, log                 20  +0.083   9 to 11   0.202   0.167
+  next dive minutes, log                         20  +0.059  12 to 8    0.053   0.114
+  next dive depth / 100 m                        20  -0.179   9 to 11   0.632   0.631
+  next dive log(1 + buzzes)                      20  +0.104  12 to 8    0.128   0.209
+    sw19_244a +0.332, sw19_255b -0.951, rival -0.069 +0.063 +0.017 +0.023 -0.134; 462 dives, 84 marked
+2016 and 2017 only, drawn dives
+  surface minutes before it, log                 10  +0.036   5 to 5    0.378   0.287
+  next dive minutes, log                         10  +0.042   6 to 4    0.239   0.380
+  next dive depth / 100 m                        10  -0.355   2 to 8    0.882   0.713
+  next dive log(1 + buzzes)                      10  +0.096   5 to 5    0.232   0.346
+    rival -0.169 +0.051 +0.016 -0.001 -0.155; 294 dives, 48 marked
+
+3. THE SIX TEST WHALES, untouched, with the rival of each version (not the planned score)
+                                                whl    mean    whales   signs    roll   (every combination of turns)
+  as scored                                       5  +0.290   4 to 1    0.125   0.260
+    sw05_196a -0.391, sw05_199a +0.544, sw05_199c +0.256, sw10_147a +0.390, sw10_149a +0.648
+  two tags filled from the pages                  5  +0.272   4 to 1    0.125   0.280
+    sw05_196a -0.379, sw05_199a +0.511, sw05_199c +0.198, sw10_147a +0.372, sw10_149a +0.656
+  without the two tags                            5  +0.257   4 to 1    0.125   0.297
+    sw05_196a -0.389, sw05_199a +0.469, sw05_199c +0.181, sw10_147a +0.368, sw10_149a +0.656
+  2016 and 2017 only                              5  +0.266   3 to 2    0.125   0.287
+    sw05_196a -0.296, sw05_199a +0.585, sw05_199c -0.040, sw10_147a +0.374, sw10_149a +0.707
+  drawn dives                                     5  +0.261   4 to 1    0.094   0.290
+    sw05_196a -0.342, sw05_199a +0.574, sw05_199c +0.049, sw10_147a +0.384, sw10_149a +0.638
+  filled and drawn dives                          5  +0.227   3 to 2    0.156   0.331
+    sw05_196a -0.329, sw05_199a +0.507, sw05_199c -0.052, sw10_147a +0.359, sw10_149a +0.648
+  filled and drawn rows                           5  +0.237   3 to 2    0.156   0.321
+    sw05_196a -0.303, sw05_199a +0.562, sw05_199c -0.094, sw10_147a +0.359, sw10_149a +0.663
+  2016 and 2017 only, drawn dives                 5  +0.216   3 to 2    0.156   0.348
+    sw05_196a -0.265, sw05_199a +0.565, sw05_199c -0.257, sw10_147a +0.357, sw10_149a +0.680
+  no rival                                        5  +0.094   3 to 2    0.375   0.483
+    sw05_196a -0.208, sw05_199a +0.476, sw05_199c -0.727, sw10_147a +0.333, sw10_149a +0.595
+  1,278,018 combinations of turns
+  mean buzzes in the next deep dive after marked and unmarked dives: sw05_196a 5.5 v 6.2, sw05_199a 7.0 v 5.2, sw05_199c 17.5 v 18.8, sw10_147a 9.2 v 9.2, sw10_149a 6.5 v 3.0
+
+4. HOW OFTEN DEVELOPMENT WHALES PASS (4,000 draws, 4,000 turns each)
+  as scored, 6 whales: signs 22.2%, roll 17.6%, both 11.2%, all of rule 8 11.2%
+  as scored, 5 whales: signs 8.1%, roll 15.8%, both 4.8%, all of rule 8 4.8%
+  two tags filled from the pages, 6 whales: signs 16.2%, roll 6.7%, both 5.3%, all of rule 8 5.3%
+  two tags filled from the pages, 5 whales: signs 8.8%, roll 7.1%, both 3.2%, all of rule 8 3.2%
+  drawn dives, 6 whales: signs 16.3%, roll 8.5%, both 6.3%, all of rule 8 6.3%
+  drawn dives, 5 whales: signs 8.8%, roll 8.8%, both 4.4%, all of rule 8 4.3%
+  filled and drawn dives, 6 whales: signs 8.9%, roll 2.5%, both 2.1%, all of rule 8 2.1%
+  filled and drawn dives, 5 whales: signs 5.4%, roll 3.1%, both 1.7%, all of rule 8 1.7%
+  filled and drawn rows, 6 whales: signs 11.0%, roll 1.2%, both 1.0%, all of rule 8 1.0%
+  filled and drawn rows, 5 whales: signs 5.4%, roll 1.2%, both 0.6%, all of rule 8 0.6%
+  smallest sign chance with five whales and one of them below zero: 0.0625
+
+5. SONAR OF 2019. tables.py marks no sound session in 2019. Here a minute with SEL_max_incr > 0 counts as one,
+anywhere from the start of the case dive to the end of the next deep dive, as in the planned check
+  used by that check: 260 case dives of 2019, 41 marked; outside sonar: 202 case dives of 2019, 29 marked
+  test outside sessions, as scored                5  +0.409   4 to 1    0.125   0.153
+  test outside sessions, with the sonar of 2019   5  +0.406   4 to 1    0.125   0.153
+
+6. CASE DIVES WITH A MINUTE WITHOUT SOUND (counted as no buzz in the rival)
+  sw05_199c: 1 of 7 scored dives, marked among them 0
+  without them, rival as scored                   5  +0.324   4 to 1    0.094   0.173
+    sw05_196a -0.391, sw05_199a +0.544, sw05_199c +0.431, sw10_147a +0.390, sw10_149a +0.648
+
+7. THE REFITS AGAIN WITH THE DIVES, CASES AND FEATURES OF recount.py
+  as scored                          development 20 whales +0.262, 13 up, signs 0.004; test 5 whales +0.290, 4 up, signs 0.125
+  two tags filled from the pages     development 20 whales +0.176, 13 up, signs 0.019; test 5 whales +0.272, 4 up, signs 0.125
+  without the two tags               development 18 whales +0.194, 12 up, signs 0.014; test 5 whales +0.257, 4 up, signs 0.125
+  2016 and 2017 only                 development 10 whales +0.155, 5 up, signs 0.141; test 5 whales +0.266, 3 up, signs 0.125
+  drawn dives                        development 20 whales +0.210, 13 up, signs 0.017; test 5 whales +0.261, 4 up, signs 0.094
+  filled and drawn dives             development 20 whales +0.099, 12 up, signs 0.129; test 5 whales +0.227, 3 up, signs 0.156
+  filled and drawn rows              development 20 whales +0.104, 12 up, signs 0.128; test 5 whales +0.237, 3 up, signs 0.156
+  2016 and 2017 only, drawn dives    development 10 whales +0.096, 5 up, signs 0.232; test 5 whales +0.216, 3 up, signs 0.156

@@ -1,0 +1,47 @@
+order.py
+input rows 3933
+raw groups 18 selected rows 3590 direct links 287 eligible days 17 pairs 2192 D 0.4661616
+calendar groups 14 selected rows 3185 direct links 0 eligible days 14 pairs 1989 D 0.4907026
+model D E residual SD E/D informative mean-info leave-range movable/nodes touched/edges
+geometry 0.4907026 0.2176880 0.2730146 0.0513590 0.443625 14 0.2730146 0.2300137 0.3026513 2388/2883 1857/1989
+bout 0.4907026 0.2313518 0.2593508 0.0512649 0.471471 14 0.2593508 0.2152988 0.2879364 2288/2883 1837/1989
+role 0.4907026 0.4558122 0.0348904 0.0250501 0.928897 14 0.0348904 0.0202509 0.0586778 1935/2883 1649/1989
+count 0.4907026 0.4857519 0.0049507 0.0233733 0.989911 14 0.0049507 -0.0104836 0.0264350 1677/2883 1505/1989
+fixed 0.4907026 0.4566723 0.0340303 0.0257055 0.930650 14 0.0340303 0.0167872 0.0636454 2134/2883 1699/1989
+role model support True tail bound 0.3401413 composition benchmark True counterexample False
+largest group 799 remaining residual 0.0320047
+primary residuals in increasing order
+-0.274346 -0.100822 -0.086087 -0.035229 +0.003086 +0.039678 +0.045411 +0.072404 +0.072601 +0.084999 +0.129986 +0.137752 +0.173828 +0.225204
+views 23 ineligible 3 days with multiple qualifying views 6 qualifying choices 64 mandatory days 11
+all dates observed 0.4844550 0.5243144
+all dates residual 0.0231771 0.0799098
+allow day removal via ineligible views 0.0184215 0.1090071
+
+check.py
+synthetic graphs and models 15 enumerated orders 30408 means and variances verified
+geometry D 0.4907026 E 0.2176880 residual 0.2730146
+bout D 0.4907026 E 0.2313518 residual 0.2593508
+role D 0.4907026 E 0.4558122 residual 0.0348904
+count D 0.4907026 E 0.4857519 residual 0.0049507
+fixed D 0.4907026 E 0.4566723 residual 0.0340303
+eligibility and rank tests 5600
+complete-view assignments 64
+D range 0.4844550 0.5243144
+residual range 0.0231771 0.0799098
+including lost days 384 0.0184215 0.1090071
+
+release.py
+toy orders 240 fixed 0.6000000 exact -0.1700000 simulated -0.1717438
+within role touched 1951/1989 complete 32768/32768
+per-day finite draws and conditional mean, sorted by mean
+32768/-0.25819 32768/0.06622 32768/0.10245 32768/0.10749 32768/0.15636 32768/0.18007 32768/0.27031 32768/0.34202 32768/0.37418 32768/0.43309 32768/0.69905 32768/0.72159 32768/0.76327 32768/1.23901
+E 0.3712079 residual 0.1194947 SD 0.0457447 MCSE 0.0002527
+at or above 105/32768 = 0.0032043 deletion range 0.0631996 0.1583841
+half-width 0.0300101 residual bounds 0.0894846 0.1495048
+retains False counters False
+with counts touched 1863/1989 complete 32768/32768
+per-day finite draws and conditional mean, sorted by mean
+32768/-0.20946 32768/0.09360 32768/0.15936 32768/0.19188 32768/0.20360 32768/0.25867 32768/0.43532 32768/0.48561 32768/0.54305 32768/0.72652 32768/0.75724 32768/0.76698 32768/0.87624 32768/1.23751
+E 0.4661522 residual 0.0245504 SD 0.0294762 MCSE 0.0001628
+at or above 6699/32768 = 0.2044373 deletion range 0.0050488 0.0560208
+half-width 0.0300101 residual bounds -0.0054597 0.0545605

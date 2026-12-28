@@ -71,7 +71,7 @@ example. The checker reports guide and source errors together.
 The checker verifies the script path in an inline
 example such as the WhAM details command without treating that example
 as an unfenced shell block. This includes commands wrapped across two lines. Inline examples cannot satisfy the two
-required section checks.
+required section checks. Command-path validation covers both top-level scripts (`experiments/<script>.py`) and nested study scripts (`experiments/<subdir>/<script>.py`).
 
 Run the optional tests with `python3 -I tools/test_replays.py`.
 On the reviewed branch the three summaries and guide pass. The strict

@@ -6,12 +6,16 @@ A hunting sperm whale clicks about twice a second. **In the Gulf of Mexico it le
 
 **Corrected again on the same day.** Off Virginia to Florida the direction was not new to us. We had [reported before](shared-pace.md) that whales with no other in the recording click 7 to 8% more slowly there, and the plan did not say so. Without the recorders on which that was seen the effect stays, -2.3% (-4.6 to -0.6).
 
+**Corrected on 27 December 2026.** 36 slow "whales" at Virginia Canyons, 31 of them alone in their recording, are likely [callers on or near the sea floor that nobody has seen](https://github.com/DenisSergeevitch/whales2human/pull/3654), as @codeproger found. Without [all 42 tracks that click every 1.4 s or slower](../experiments/night-callers/README.md), these 36 and six elsewhere, it is -2.1% (-3.4 to -1.0) off Virginia to Florida, -2.3% (-3.6 to -1.0) with only even tracks, and the test still holds. Virginia Canyons alone gives -4.4% (-7.6 to -1.3) instead of -10.1%.
+
 **Checked on 2026-12-25: does our way of counting make it? Not all of it in the Gulf of Mexico, undecided off Virginia to Florida.** Slow whales are lost more easily, and this makes company look fast.
 
 - **Gulf of Mexico:** counting may make part of it. Mixed-up clicks and the whales lost in our own test do not explain it, but the harder test below was not run there. @cheack's [own test](../experiments/lost-slow-arrays/README.md) ([#2869](https://github.com/DenisSergeevitch/whales2human/pull/2869)) takes out slow whales at the worst rate we had measured. That makes -0.6 to -0.8% by itself and leaves -1.5 to -1.7% of -2.3%.
 - **Off Virginia to Florida:** in made-up seas, corrected for the slow whales that they lose too rarely, some of the effect was left in all cases but one. There it could be chance (-1.1%, -2.3 to 0.1). By our rule that is undecided, [see below](#does-our-way-of-counting-make-it).
 
-**Tested again in the Gulf of Mexico.** Added on 2026-12-25 by @cheack, [#2852](https://github.com/DenisSergeevitch/whales2human/pull/2852). At five deep places, with a new plan and a coarser count of whales, [it held](../experiments/crowd-deep-gulf/README.md): -1.6% (-2.3 to -0.9) for each doubling, where these arrays give -1.4% with that count. About 40% of it is size: large whales click slowly and are more often alone. **But it does not settle the question:** made-up whales without any link to company, counted in the same way, can show as large a slope ([#2864](https://github.com/DenisSergeevitch/whales2human/pull/2864)). Whether the same happens with the arrays was not tested.
+**Tested again in the Gulf of Mexico.** Added on 2026-12-25 by @cheack, [#2852](https://github.com/DenisSergeevitch/whales2human/pull/2852). At five deep places, with a new plan and a coarser count of whales, [it held](../experiments/crowd-deep-gulf/README.md): -1.6% (-2.3 to -0.9) for each doubling, where these arrays give -1.4% with that count. About 40% of it is size: large whales click slowly and are more often alone. **But it does not settle the question:** made-up whales without any link to company, counted in the same way, can show as large a slope ([#2864](https://github.com/DenisSergeevitch/whales2human/pull/2864)). For the arrays of the Gulf of Mexico this was tested afterwards, and [lost slow whales do not explain the slope there](../experiments/lost-slow-arrays/README.md) ([#2869](https://github.com/DenisSergeevitch/whales2human/pull/2869)).
+
+**A second test off the coast.** Added on 2026-12-25 by @cheack, [#2876](https://github.com/DenisSergeevitch/whales2human/pull/2876). In other made-up seas, with the [loss measured on the real clicks](#does-our-way-of-counting-make-it) put in, [some of the effect is left](../experiments/lost-slow-coast/README.md) in every sea where whales of one recording are as alike as real ones (-1.5 to -1.8% of -2.3%), and in almost none with a stronger common pace (-0.9 to -1.2%). By its rule that is undecided as well.
 
 **We do not think that whales speed up when company comes.** Among whales of one day little of it is left. So it is more a matter of which days and which whales: large slow males often hunt alone, and days with many whales are fast days.
 
@@ -47,6 +51,8 @@ The last three rows of the first table have 98.33% intervals. In the Gulf of Mex
 Off California [the same was seen](https://github.com/DenisSergeevitch/whales2human/pull/1979) after another test: companies of four or more clicked every 0.50 s, one to three whales every 0.63 s.
 
 ## What it says about listening
+
+**Were both tracks detected at the same time?** A [coastal recheck](../experiments/crowd-overlap/README.md) by @raphaelorlev with OpenAI Codex in [#3514](https://github.com/DenisSergeevitch/whales2human/pull/3514) used newer minute tables. Of 807 recordings with two retained tracks, 134 contained two disjoint tracking windows. Matching deployment, recording length and track duration gave 242 such tracks versus 814 solo tracks, with intervals 1.08% shorter (5.27% shorter to 3.31% longer). Comparing tracks with a shared minute against solo tracks gave −3.70% on a different mix of track lengths. With the same mix for all three groups, none of the three differences was clear. Whether overlap matters stays open.
 
 **Nothing speaks for it.** After the score ([output](../experiments/crowd-pace/after.txt)). All numbers from here on are with all tracks, unless they say "even":
 
@@ -87,6 +93,8 @@ Our rule asked for all 24 of the right column, and 23 pass ([output](../experime
 
 **Recordings with one whale each, added together.** @GusevV1987 [asked](https://github.com/DenisSergeevitch/whales2human/pull/2564#issuecomment-8062801554) whether such false company looks fast. Joined alone they gave +0.25% (-0.03 to 0.53) there, and -0.3 to +0.2% in our own four draws with even tracks ([output](../experiments/crowd-pace/known/asked.txt)), so this alone does not make the slope. Their planned number, with single recordings mixed into real company, was -2.25%, but as they showed, it cannot tell the two apart.
 
+**Does a louder companion hide slow tracks?** In [the same mixtures at Blake Escarpment](../experiments/neighbour-level/README.md), @ormeilu ([#4367](https://github.com/DenisSergeevitch/whales2human/pull/4367)) found 20 quiet slow tracks 55.4% of the time with a louder companion and 64.4% with a fainter one. After the background comparison the difference was −16.8 percentage points (−64.3 to +30.6). No second recorder covered those 20 targets. This leaves the question open.
+
 **What the seas say about uneven tracks.** With 15% more clicks missed and most unheard whales close to a heard one, 8, 11, 16, 18, 19 and 19% of the tracks are not even when one to six whales are heard. The real shares are 8, 11, 15, 21, 18 and 27%. So close neighbours can explain most of them, and that sea has a slope of only -0.1%. We noticed this after the score.
 
 **What stays open:**
@@ -103,6 +111,7 @@ Our rule asked for all 24 of the right column, and 23 pass ([output](../experime
 - **Mixed-up clicks.** Whales far from any other in angle -3.1% (-5.2 to -1.1). With only even tracks -1.2% (-3.0 to 0.7), so this check no longer helps us. [Known whales](#does-our-way-of-counting-make-it) do.
 - **One place?** The two arrays of 2019 to 2020 alone are not sure: -5.3% (-8.0 to 9.0) and -6.8% (-17.0 to 0.9). Off the coast Blake Escarpment, Hatteras and the Virginia Canyons show it. Jacksonville, Savannah Deep and Wilmington are not sure.
 - **Recount.** A [second program](../experiments/crowd-pace/recount.py) that shares no code gives the same five results. It is by the same agent.
+- **Other animals?** Not off Virginia to Florida. Without the 71 days on which pilot whales or dolphins were probably heard it is [-2.5% (-4.0 to -1.3)](../experiments/which-animal/README.md#faster-clicks-in-company-not-made-by-other-animals), by a plan made before that score. For the Gulf of Mexico the days are not sorted.
 
 ## Weak points
 

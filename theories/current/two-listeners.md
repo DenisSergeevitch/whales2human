@@ -154,6 +154,12 @@ to that click. Compare [#1045](https://github.com/DenisSergeevitch/whales2human/
   within one sample. This checks one clipping convention only. It cannot
   establish audibility or absence from the full recordings.
 
+A [later test](../failed/prior-clarity.md) ([#3685](https://github.com/DenisSergeevitch/whales2human/pull/3685)) tried the pulse spacing
+of a preceding shared coda instead of the missing noise classes. It
+favored one side in ten of these 73 windows but never switched sides
+within paired excerpts. On a separate tag the next coda stood out less
+against background after steady pulses.
+
 For a new test, identify the caller independently and record two possible
 listeners continuously. Check clock and arrival uncertainty, local noise
 and click detectability on each tag. Seek repeated cues where the quieter

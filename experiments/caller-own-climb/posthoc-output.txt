@@ -1,0 +1,45 @@
+sw061b 2015-03-02 sw15_061bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 26800 s, where the tag came off] codas=1270 own=407 points=621 C1+=198 C2+=55 skipped={'shallow': 400}
+sw078a 2015-03-19 sw15_078aprh10.mat sha256 ok [2 faults of the depth bridged; ends at 35570 s, where the tag came off] codas=182 own=70 points=15 C1+=4 C2+=4 skipped={'shallow': 172}
+sw078b 2015-03-19 sw15_078bprh10.mat sha256 ok [2 faults of the depth bridged] codas=14 own=9 points=36 C1+=7 C2+=2 skipped={'shallow': 10}
+sw078c 2015-03-19 sw15_078cprh10.mat sha256 ok [ends at 36143 s, where the tag came off; NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown] codas=58 own=22 points=36 C1+=12 C2+=10 skipped={'shallow': 61}
+sw085a 2015-03-26 sw15_085aprh10.mat sha256 ok [ends at 34230 s, where the tag came off] codas=427 own=199 points=93 C1+=32 C2+=14 skipped={'edge': 2, 'shallow': 353}
+sw090a 2015-03-31 sw15_090aprh10.mat sha256 ok [ends at 36851 s, where the tag came off] codas=333 own=142 points=189 C1+=37 C2+=27 skipped={'shallow': 256}
+sw090b 2015-03-31 sw15_090bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 32480 s, where the tag came off] codas=295 own=40 points=177 C1+=21 C2+=17 skipped={'shallow': 214}
+sw106a 2014-04-16 sw14_106aprh10.mat sha256 ok [1 faults of the depth bridged; ends at 30625 s, where the tag came off] codas=105 own=50 points=54 C1+=21 C2+=13 skipped={'edge': 95}
+sw106b 2014-04-16 sw14_106bprh10.mat sha256 ok [1 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 32120 s, where the tag came off] codas=68 own=35 points=36 C1+=9 C2+=9 skipped={'shallow': 53}
+sw114a 2014-04-24 sw14_114aprh10.mat sha256 ok [2 faults of the depth bridged; ends at 27988 s, where the tag came off] codas=1 own=1 points=12 C1+=1 C2+=0 skipped={}
+sw114b 2014-04-24 sw14_114bprh10.mat sha256 ok [1 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 23360 s, where the tag came off] codas=50 own=28 points=80 C1+=22 C2+=6 skipped={'shallow': 14}
+sw119a 2014-04-29 sw14_119aprh10.mat sha256 ok [1 faults of the depth bridged; ends at 33440 s, where the tag came off] codas=95 own=59 points=75 C1+=25 C2+=14 skipped={'shallow': 77}
+sw119b 2014-04-29 sw14_119bprh10.mat sha256 ok [3 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 31580 s, where the tag came off] codas=94 own=54 points=82 C1+=25 C2+=14 skipped={'shallow': 70}
+total points 1506; C1+ 414; C2+ 185; mean y +0.0041 m/s, sd 0.1474
+sw091a 2015-04-01 sw15_091aprh10.mat sha256 ok [ends at 31520 s, where the tag came off; NOT repaired: the record skips 11.23 s at 6,432 s] codas=119 own=56 points=124 C1+=34 C2+=30 skipped={'shallow': 50}
+sw091b 2015-04-01 sw15_091bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 29540 s, where the tag came off] codas=128 own=54 points=143 C1+=48 C2+=44 skipped={'shallow': 14}
+sw097a 2015-04-07 sw15_097aprh10.mat sha256 ok [ends at 23060 s, where the tag came off] codas=44 own=15 points=52 C1+=13 C2+=11 skipped={}
+sw100a 2015-04-10 sw15_100aprh10.mat sha256 ok [ends at 20510 s, where the tag came off] codas=47 own=25 points=51 C1+=20 C2+=0 skipped={'shallow': 18}
+sw100b 2015-04-10 sw15_100bprh10.mat sha256 ok [1 faults of the depth bridged; ends at 33920 s, where the tag came off] codas=173 own=55 points=73 C1+=26 C2+=14 skipped={'shallow': 81}
+sw103a 2016-04-12 sw16_103aprh10.mat sha256 ok [1 faults of the depth bridged; ends at 22118 s, where the tag came off] codas=134 own=47 points=202 C1+=45 C2+=0 skipped={'shallow': 16}
+sw115b 2016-04-24 sw16_115bprh10.mat sha256 ok [3 faults of the depth bridged; ends at 3220 s, where the tag came off] codas=45 own=7 points=47 C1+=7 C2+=0 skipped={'edge': 3}
+sw133a 2016-05-12 sw16_133aprh10.mat sha256 ok [2 faults of the depth bridged; ends at 22280 s, where the tag came off] codas=52 own=31 points=84 C1+=29 C2+=20 skipped={'shallow': 24}
+sw133b: excluded (no own codas)
+sw134a 2016-05-13 sw16_134aprh13.mat sha256 ok [3 faults of the depth bridged; ends at 13510 s, where the tag came off] codas=42 own=17 points=42 C1+=6 C2+=0 skipped={'edge': 10, 'shallow': 10}
+total points 818; C1+ 228; C2+ 119; mean y -0.0013 m/s, sd 0.1705
+
+## P1 disputed credits excluded: dev points 1336 (cue 244), later points 690 (cue 100), frozen coefficient -0.00085
+  2015-04-01: n=218 cue+=33 gain=-0.000000 contrast=+0.0216 scored
+  2015-04-07: n=42 cue+=3 gain=+0.000042 contrast=-0.2827 not scored
+  2015-04-10: n=98 cue+=20 gain=+0.000004 contrast=-0.0094 scored
+  2016-04-12: n=179 cue+=22 gain=+0.000013 contrast=-0.0541 scored
+  2016-04-24: n=44 cue+=4 gain=+0.000012 contrast=-0.0290 not scored
+  2016-05-12: n=71 cue+=16 gain=-0.000005 contrast=+0.0080 scored
+  2016-05-13: n=38 cue+=2 gain=+0.000001 contrast=-0.0834 not scored
+  gain +0.000003 on 2/4 scored dates; rotation null mean -0.000000, p=0.276; contrast -0.0085, one-sided p=0.291
+
+## P2 without absolute pitch: dev points 1506 (cue 414), later points 818 (cue 228), frozen coefficient -0.01325
+  2015-04-01: n=267 cue+=82 gain=+0.000076 contrast=-0.0032 scored
+  2015-04-07: n=52 cue+=13 gain=+0.000188 contrast=-0.0033 scored
+  2015-04-10: n=124 cue+=46 gain=+0.000019 contrast=-0.0092 scored
+  2016-04-12: n=202 cue+=45 gain=+0.000135 contrast=-0.0375 scored
+  2016-04-24: n=47 cue+=7 gain=+0.000383 contrast=-0.0215 scored
+  2016-05-12: n=84 cue+=29 gain=-0.000023 contrast=+0.0032 scored
+  2016-05-13: n=42 cue+=6 gain=-0.000354 contrast=+0.0961 scored
+  gain +0.000061 on 5/7 scored dates; rotation null mean +0.000014, p=0.362; contrast +0.0035, one-sided p=0.544

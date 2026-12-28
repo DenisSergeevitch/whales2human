@@ -1,0 +1,53 @@
+== attack.py FOLDER echo --sets 6
+set 1: 1266 of 5911 pair-minutes with a ghost got through; sum of their scores 1.9, of their weights 2.6
+set 2: 1233 of 5333 pair-minutes with a ghost got through; sum of their scores 6.1, of their weights 3.9
+set 3: 1249 of 5423 pair-minutes with a ghost got through; sum of their scores 3.3, of their weights 2.5
+set 4: 1253 of 5510 pair-minutes with a ghost got through; sum of their scores -0.7, of their weights 2.9
+set 5: 1236 of 5488 pair-minutes with a ghost got through; sum of their scores -1.8, of their weights 2.3
+set 6: 1295 of 5610 pair-minutes with a ghost got through; sum of their scores -6.0, of their weights 7.0
+== attack.py FOLDER far --sets 8
+test	set	estimate_ms2	sd_by_chance	p	pair_minutes	share_of_weight
+2.2 ms from every whale, distances off by 30%	1	2.389	0.302	0.000	13543	1.0000
+2.2 ms from every whale, distances off by 30%	2	3.434	0.297	0.000	13526	1.0000
+2.2 ms from every whale, distances off by 30%	3	2.680	0.351	0.000	13336	1.0000
+2.2 ms from every whale, distances off by 30%	4	2.869	0.306	0.000	13291	1.0000
+2.2 ms from every whale, distances off by 30%	5	2.555	0.301	0.000	13424	1.0000
+2.2 ms from every whale, distances off by 30%	6	2.668	0.325	0.000	13466	1.0000
+2.2 ms from every whale, distances off by 30%	7	2.190	0.327	0.000	13155	1.0000
+2.2 ms from every whale, distances off by 30%	8	2.266	0.300	0.000	13445	1.0000
+== attack.py FOLDER pace --sets 16
+test	set	estimate_ms2	sd_by_chance	p	pair_minutes	share_of_weight
+like beats	1	0.760	1.161	0.246	2946	0.0450
+like beats	2	1.341	1.113	0.118	2868	0.0459
+like beats	3	1.845	1.248	0.079	3002	0.0404
+like beats	4	2.060	1.014	0.031	2881	0.0426
+like beats	5	0.577	1.063	0.285	2956	0.0386
+like beats	6	0.512	1.102	0.301	2857	0.0372
+like beats	7	1.737	1.178	0.078	2867	0.0418
+like beats	8	1.619	1.355	0.124	2949	0.0410
+like beats	9	1.996	1.030	0.037	2949	0.0401
+like beats	10	0.119	1.038	0.436	2846	0.0347
+like beats	11	1.981	0.950	0.029	2982	0.0412
+like beats	12	0.465	1.184	0.323	2896	0.0323
+like beats	13	2.633	0.993	0.010	2974	0.0431
+like beats	14	0.563	1.112	0.295	2996	0.0407
+like beats	15	-1.812	1.290	0.925	2950	0.0450
+like beats	16	2.271	1.079	0.026	2902	0.0345
+== attack.py FOLDER fade --sets 32
+slides of 0 to 0 s: squared push +1.83 ms2 with like beats, -0.56 without
+slides of 5 to 10 s: squared push +1.63 ms2 with like beats, -0.65 without
+slides of 12.5 to 30 s: squared push +1.01 ms2 with like beats, -0.64 without
+slides of 32.5 to 60 s: squared push +0.32 ms2 with like beats, -0.63 without
+== attack.py FOLDER chance --sets 12
+set 1: 46 slides in SD by chance, mean +0.01, SD 1.07, above 1.645 0.043; the moment without a slide -0.82; sum of weights 56.1
+set 2: 46 slides in SD by chance, mean -0.06, SD 0.87, above 1.645 0.043; the moment without a slide +1.87; sum of weights 65.6
+set 3: 46 slides in SD by chance, mean -0.00, SD 0.97, above 1.645 0.043; the moment without a slide +0.58; sum of weights 62.2
+set 4: 46 slides in SD by chance, mean -0.07, SD 1.06, above 1.645 0.065; the moment without a slide +1.95; sum of weights 55.5
+set 5: 46 slides in SD by chance, mean -0.01, SD 1.03, above 1.645 0.065; the moment without a slide -0.49; sum of weights 59.8
+set 6: 46 slides in SD by chance, mean -0.09, SD 1.11, above 1.645 0.065; the moment without a slide +1.84; sum of weights 59.0
+set 7: 46 slides in SD by chance, mean -0.01, SD 1.15, above 1.645 0.087; the moment without a slide -0.33; sum of weights 58.1
+set 8: 46 slides in SD by chance, mean +0.02, SD 0.82, above 1.645 0.022; the moment without a slide -0.45; sum of weights 61.6
+set 9: 46 slides in SD by chance, mean -0.04, SD 1.14, above 1.645 0.043; the moment without a slide +0.75; sum of weights 62.0
+set 10: 46 slides in SD by chance, mean +0.01, SD 1.01, above 1.645 0.065; the moment without a slide -0.53; sum of weights 64.4
+set 11: 46 slides in SD by chance, mean -0.07, SD 1.12, above 1.645 0.043; the moment without a slide +1.65; sum of weights 60.2
+set 12: 46 slides in SD by chance, mean +0.03, SD 1.10, above 1.645 0.087; the moment without a slide -0.25; sum of weights 63.9

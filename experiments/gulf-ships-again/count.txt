@@ -1,0 +1,7 @@
+2022          24 stretches in 15 passages | 180 s apart  9 pairs in  6, days  6 | 360 s apart  3 pairs in  3, days  3
+2023          18 stretches in  9 passages | 180 s apart  9 pairs in  5, days  3 | 360 s apart  4 pairs in  4, days  3
+2024          41 stretches in 19 passages | 180 s apart 22 pairs in 11, days  9 | 360 s apart 11 pairs in 11, days  9
+AE22023-705   10 stretches in  7 passages | 180 s apart  2 pairs in  2, days  2 | 360 s apart  1 pairs in  1, days  1
+AEON4JOB-929  14 stretches in 10 passages | 180 s apart  4 pairs in  2, days  2 | 360 s apart  2 pairs in  2, days  2
+AEON5WIB-696  69 stretches in 36 passages | 180 s apart 33 pairs in 21, days 14 | 360 s apart 12 pairs in 12, days 10
+all six      176 stretches in 96 passages | 180 s apart 79 pairs in 47, days 36 | 360 s apart 33 pairs in 33, days 28

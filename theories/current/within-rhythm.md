@@ -142,6 +142,10 @@ beat Copy 4.315 and Local 6.863. On 103 with an earlier accepted A
 in the same recording within 60 s, Copy did better than substituting
 that earlier example, 5.619 vs 6.296. The earlier source may differ.
 
+*Note of 25 December 2026 from [T-2793](../../experiments/one-day-two-names/README.md), [#2793](https://github.com/DenisSergeevitch/whales2human/pull/2793).* The program finds March 2015 by the ending
+`03/2015` and misses 762 rows written `03-2015`. With all dates read, 117 early triples have both labels:
+Repeat 3.166, Copy 3.581, Local 6.116. The order and the verdict stay. The numbers above are left to the owner.
+
 On all 138 early cases add recent activity, both spans, lags, P's
 positions and the wearer's depth, pitch and their two-second changes
 before A ([Jacobs et al., S06](../../SOURCES.md#s06-depth-and-posture)).

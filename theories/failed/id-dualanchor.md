@@ -2,6 +2,8 @@
 
 T-2214 · [#2214](https://github.com/DenisSergeevitch/whales2human/pull/2214) · @alitsvin with Codex · [T02](../current/shared-rhythm.md)
 
+[Recording audit](../../experiments/id-bandnull-anchor.md) · Of 296 intervals, 247 survive unchanged. Removal and reweighting account for the reversal. The mast screen excludes all 20 test pairs.
+
 Which pulse anchor better preserves intervals on anonymous paired recordings?
 
 Across 296 intervals on six dates the envelope reduced mean disagreement by 22.94 microseconds versus absolute peaks. **A tighter timing gate and normalized pairs reversed the ranking.** Check independently timed arrivals on paired recorders.

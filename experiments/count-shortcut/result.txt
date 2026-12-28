@@ -1,0 +1,40 @@
+threshold, scenes, peak correct, span correct
+8 12 7 7
+9 22 15 16
+10 148 122 126
+single guess 0,1,2 0 69 22
+errors 008 021 026 043 052 055 058 081 101 105 114 143 155 158 169 177 194 197 253 254 265 272
+single spans 0,1,2 0 65 26
+errors 010 021 044 052 055 058 060 080 090 093 097 101 110 114 123 153 155 157 162 171 177 197 219 250 254 255
+echo guess 0,1,2 0 16 75
+errors 025 031 034 045 053 075 078 115 116 120 145 173 183 212 213 251
+echo spans 0,1,2 0 7 84
+errors 014 030 112 120 128 161 245
+clean guess 0,1,2 0 17 74
+errors 022 033 035 049 070 083 086 089 096 109 129 131 141 152 201 246 270
+clean spans 0,1,2 0 7 84
+errors 068 082 141 146 221 240 268
+primary hits 144 149
+loss tie gain 27 133 22
+omit 1032 net -2
+omit 1080 net -10
+omit 1106 net -5
+omit 1150 net -6
+omit 1496 net -4
+omit 391 net -5
+omit 425 net -2
+omit 552 net -5
+omit 553 net -7
+omit 605 net -1
+omit 725 net -4
+omit 751 net 0
+omit 898 net -1
+omit 919 net -8
+same peaks 6 span differences {1: 28, 0: 1}
+same peaks 7 span differences {0: 20, 1: 9}
+same peaks 8 span differences {0: 41, 1: 4}
+same peaks 9 span differences {1: 28, 0: 11, -1: 1}
+same peaks 11 span differences {1: 24, 0: 16, -1: 2}
+same peaks 12 span differences {0: 30, 1: 18}
+same peaks 13 span differences {0: 7, -1: 3}
+equal count comparisons 243 rank points 174.0 vs 121.5

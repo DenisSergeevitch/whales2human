@@ -1,0 +1,5 @@
+# Does the veto depend on minimum spacing?
+
+@alitsvin with Codex. The original [spacing rule](plan.md) rejected all exclusive-path passes on the repeat seeds. Challenge that result by widening only the generator's uniform intervals from 0.36–0.94 s to 0.16–1.14 s. Both means are 0.65 s. Short intervals could make a real single train incompatible with the imposed floor. Reuse seeds 102128–102255 for each speed (0 or 2 m/s), omission rate (5% or 35%) and regime (exclusive or two). No recordings, biological bound or new independent seeds.
+
+Repeat both generators. Recompute the unchanged parent run()[3] gate, counting failed passes as abstentions. Retain a passing two-source call only if no constant shift in closed ±2 s separates all labelled A cross-group arrivals by ≥250 ms. Include equality. Report parent passes, retained calls and worst leave-one-seed-out rate per cell. Require ≤5% false flags for exclusive and ≥90% retention for two across all 128 minutes per cell. Never refit the spacing threshold. Changing the number of generated arrivals can alter subsequent random draws, so this is a distribution challenge.

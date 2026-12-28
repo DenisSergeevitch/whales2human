@@ -1,0 +1,55 @@
+Every call, 4947 in all:
+     695  yes: long pause
+     357  yes: short pause
+     137  yes: short pause and long pause
+    2316  no: recorder without a vote
+    1210  no: more than 10 s from any other call
+      78  no: its encounter has no pair of the other kind
+      55  no: main pulse changes within the call, no voice
+      53  no: less than .6 s from the next call
+      46  no: echo of another call
+
+Encounters: 80, 27 count. The others: 3 with only short pauses, 18 with only long pauses, 32 with no pair of next calls
+   its own step can be read in 25: below 0 in 14, above 0 in 11, above +36 in 5. Weights of all 27: 44 below, 25 above, 1 cannot be read
+
+By place, the same count in each:
+   Pearl and Hermes B: 19 encounters at phr_b_08, phr_b_09, phr_b_13, phr_b_15, phr_b_16, 148 and 286 pairs, the same whale next in 70% and 52%, step -18 (-41 to -1)
+   Pearl and Hermes A: 5 encounters at phr_a_02, phr_a_04, 126 and 191 pairs, the same whale next in 51% and 50%, step -0 (-27 to +49)
+   Kona: 2 encounters at hawaii_k_29, 2 and 4 pairs, too few to say anything
+   Kauai: 1 encounter at kauai_a_05, 1 and 5 pairs, too few to say anything
+
+The same count on parts of the calls, chosen after the count: a pair belongs to a part if both of its calls do
+   even calls, longest gap at most twice the shortest: 15 encounters, 136 and 208 pairs, the same whale next in 63% (44% to 78%) and 45%, step -18 (-37 to +10)
+   calls that slow down, last gap more than 2.5 times the first: 7 encounters, 36 and 70 pairs, the same whale next in 83% (57% to 135%) and 68%, step -15 (-101 to +23)
+   28 dB or more over the noise: 14 encounters, 106 and 161 pairs, the same whale next in 65% (50% to 83%) and 63%, step -1 (-15 to +14)
+   less than 28 dB: 15 encounters, 77 and 185 pairs, the same whale next in 74% (54% to 97%) and 45%, step -30 (-60 to -5)
+   a clear voice, halves alike by .5 or more: 24 encounters, 161 and 317 pairs, the same whale next in 64% (49% to 79%) and 56%, step -7 (-22 to +7)
+
+How many calls there are around: other calls within a minute of the two, in the middle of both
+   0 to 3: 21 encounters, 102 and 196 pairs, the same whale next in 68% and 44%, step -24 (-53 to -2)
+   4 to 8: 17 encounters, 111 and 218 pairs, the same whale next in 62% and 53%, step -9 (-29 to +9)
+   9 or more: 8 encounters, 67 and 111 pairs, the same whale next in 63% and 50%, step -12 (-44 to +18)
+
+How much of its voice would a caller have to lose? One that clicks alone keeps 0.83 over the short pauses and 0.79 over the long ones. If a caller kept over a long pause only
+   0.79: the same whale next in 51% after long pauses, step -14 points (-32 to +2), no step like the one off Dominica
+   0.75: the same whale next in 55% after long pauses, step -10 points (-28 to +6), no step like the one off Dominica
+   0.70: the same whale next in 62% after long pauses, step -3 points (-22 to +14), no step like the one off Dominica
+   0.65: the same whale next in 70% after long pauses, step +5 points (-15 to +23), undecided
+   0.60: the same whale next in 81% after long pauses, step +16 points (-5 to +36), undecided
+   0.55: the same whale next in 96% after long pauses, step +31 points (+7 to +55), undecided
+   0.50: the same whale next in 118% after long pauses, step +52 points (+25 to +89), undecided
+
+Is the next call the call before once more? Next calls .6 to 10 s later that repeat it click by click: 0 of 805 in the Pacific, 5 of 1715 in the Gulf
+
+Can a caller keep its voice for minutes? In 9 encounters calls 1 to 5 minutes apart have more than half of the likeness of two halves, perhaps because one whale calls there: 0.60 (396 pairs), next calls after short pauses 0.76 (19 pairs), after long ones 0.63 (20 pairs)
+
+Next calls by likeness, in parts of what two halves have (only pairs whose halves have .3 or more, in encounters that count)
+                            pairs -0.4 to -0.2 -0.2 to 0.0  0.0 to 0.2  0.2 to 0.4  0.4 to 0.6  0.6 to 0.8  0.8 to 1.0  1.0 to 1.4
+   after .6 to 2.5 s          241          2%          7%         11%         11%         12%         20%         33%          3%
+   after 2.5 to 10 s          434          3%         10%         12%          9%         22%         24%         19%          2%
+   calls 1 to 5 min apart    6540          8%         19%         21%         18%         14%         11%          6%          1%
+   two calls at once           19          5%         21%         26%         16%         21%         11%          0%          0%
+
+Off Dominica, by the labels of T-1268:
+   four clicks or more: the same role next in 31% after short pauses (27% to 37%; 676 pairs) and in 67% after long ones (63% to 72%; 1649 pairs), step +36 points (+31 to +41), 21 tags drawn as wholes
+   5 to 9 clicks: the same role next in 33% after short pauses (28% to 39%; 542 pairs) and in 70% after long ones (64% to 75%; 1567 pairs), step +37 points (+30 to +43), 21 tags drawn as wholes

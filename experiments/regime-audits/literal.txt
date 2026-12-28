@@ -1,0 +1,4 @@
+checks 1 laws 90 max marks 8 terms per law and score 24 exact tests 540 nonzero 348
+checks 3 laws 90 max marks 14 terms per law and score 1080 exact tests 1080 nonzero 496
+checks 5 laws 6 max marks 20 terms per law and score 40824 exact tests 108 nonzero 72
+checks 7 laws 1 max marks 26 terms per law and score 1487160 exact tests 24 nonzero 24

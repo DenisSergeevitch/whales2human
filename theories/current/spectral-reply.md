@@ -33,3 +33,5 @@ Across the seven date-level means, the sample SD is 0.167 log10 and the standard
 The next annotated non-wearer coda is not an identified recipient. No coda within ten seconds is unobserved, not evidence of silence. Partial annotation, overlap, propagation, caller state, and shared activity can affect whether an event is recorded. The source dates are reused, and neither label nor outcome proves audibility or meaning.
 
 Run the [independent score and recount](../../experiments/spectral-reply/README.md). Both check pinned input hashes and emit aggregate summaries only. No source rows, spectra, recordings, or local paths are included in this pull request.
+
+[T-3041](spectral-annotation-portability.md) compares the timing opportunities across S19A and S01 on seven reused dates. Among 177 supported clean S19A cues with a unique first nonwearer mark, S01 retains 169 with the same target and leaves eight unresolved.

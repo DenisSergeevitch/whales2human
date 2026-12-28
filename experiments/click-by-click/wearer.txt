@@ -1,0 +1,21 @@
+left out: [(('sw133b', 'blank', 'blank'), 11)]
+
+wearer named (main since review): 240 pairs, 9 dates, the largest date holds 107
+  whole tempo: k +0.437 (+0.234 to +0.751), with motion +0.385; k1 - k0/2 (-0.072 to +0.376), frozen rule: undecided
+    k,            +0.437, expanded (+0.053 to +0.857), jackknife (+0.151 to +0.723)
+    k1 - k0/2,    +0.167, expanded (-0.299 to +0.451), jackknife (-0.130 to +0.463)
+    each date left out: k +0.347 to +0.517, with motion +0.299 to +0.555
+  first gap: k +0.549 (+0.351 to +1.024), with motion +0.478; k1 - k0/2 (+0.081 to +0.510), frozen rule: mostly not the dive
+    k,            +0.549, expanded (+0.204 to +1.109), jackknife (+0.150 to +0.947)
+    k1 - k0/2,    +0.204, expanded (-0.152 to +0.586), jackknife (-0.223 to +0.631)
+    each date left out: k +0.433 to +0.677, with motion +0.362 to +0.729
+
+all pairs (as first scored): 251 pairs, 10 dates, the largest date holds 107
+  whole tempo: k +0.454 (+0.300 to +0.778), with motion +0.407; k1 - k0/2 (+0.082 to +0.388), frozen rule: mostly not the dive
+    k,            +0.454, expanded (+0.218 to +0.868), jackknife (+0.165 to +0.744)
+    k1 - k0/2,    +0.180, expanded (-0.069 to +0.417), jackknife (-0.095 to +0.454)
+    each date left out: k +0.371 to +0.544, with motion +0.326 to +0.570
+  first gap: k +0.567 (+0.393 to +1.012), with motion +0.497; k1 - k0/2 (+0.110 to +0.509), frozen rule: mostly not the dive
+    k,            +0.567, expanded (+0.343 to +1.094), jackknife (+0.172 to +0.963)
+    k1 - k0/2,    +0.214, expanded (+0.076 to +0.536), jackknife (-0.163 to +0.590)
+    each date left out: k +0.459 to +0.703, with motion +0.389 to +0.728

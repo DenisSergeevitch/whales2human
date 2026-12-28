@@ -1,0 +1,17 @@
+escarpment-2017 769, adeon-other 60, northeast-2023 88, northeast-2024 48, gulf 55 pairs with a newcomer
+1 to 3 min: partners of other days give +0.017
+  the newcomer follows, less chance            +0.025 (-0.047 to +0.076), p 0.293, every day alike +0.106. 1020 pairs, 128 days
+    without ble20180910, 27% of the weight     +0.003 (-0.067 to +0.069), p 0.563, every day alike +0.107. 640 pairs, 127 days
+    escarpment-2017                            +0.059 (-0.008 to +0.117), p 0.069, every day alike +0.117. 769 pairs, 15 days
+    adeon-other                                +0.111 (+0.021 to +0.247), p 0.008, every day alike +0.164. 60 pairs, 26 days
+    northeast-2023                             +0.018 (-0.082 to +0.165), p 0.511, every day alike +0.151. 88 pairs, 41 days
+    northeast-2024                             -0.109 (-0.417 to +0.220), p 0.678, every day alike +0.085. 48 pairs, 26 days
+    gulf                                       -0.038 (-0.215 to +0.129), p 0.810, every day alike -0.040. 55 pairs, 20 days
+4 to 6 min: partners of other days give +0.029
+  the newcomer follows, less chance            +0.008 (-0.075 to +0.152), p 0.388, every day alike +0.046. 499 pairs, 45 days
+    without ble20180910, 43% of the weight     +0.048 (-0.096 to +0.192), p 0.308, every day alike +0.048. 261 pairs, 44 days
+    escarpment-2017                            -0.012 (-0.100 to +0.139), p 0.723, every day alike +0.145. 445 pairs, 13 days
+    adeon-other                                +0.210 (-0.013 to +0.392), p 0.113, every day alike +0.166. 25 pairs, 12 days
+    northeast-2023                             +0.308 (-0.533 to +0.638), p 0.464, every day alike +0.083. 8 pairs, 7 days
+    northeast-2024                             -0.214 (-0.773 to +0.409), p 0.568, every day alike -0.136. 8 pairs, 8 days
+    gulf                                       -0.037 (-0.691 to +0.394), p 1.000, every day alike -0.256. 13 pairs, 5 days

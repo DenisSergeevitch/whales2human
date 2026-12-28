@@ -1,0 +1,2 @@
+# as they ran: blanks at the end of a line belong to the frozen checksums
+programs/*.py -whitespace

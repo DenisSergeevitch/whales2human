@@ -1,0 +1,9 @@
+# Does a single matched click support the entire conflict?
+
+@alitsvin with Codex, retrospective diagnostics for [#3335](https://github.com/DenisSergeevitch/whales2human/pull/3335). I read its [plan](https://github.com/weals-theater/whales2human/blob/b2a6e1e6253a5101b2be051c7d1896a185290125/experiments/path-count/plan.md) and input headers. It tests whole-bout thresholds after deletions in two March 31 bouts. This extension follows individual edges across all S19A dates, including outside March 31.
+
+Use #3074 S19A links with both endpoints unique within unordered tag pair. Match positive finite ICI reconstructions by mutually unique relative arrivals within 1 ms inclusive and mask either arrival within 1 ms inclusive of another row on its deployment. Keep links with at least one match, group by paired (Tag, REC, Bout), require two surviving links. Repeat restricting both endpoints of each contrast to links with at least three surviving matches before deletion, requiring two such links per group.
+
+Freeze 6 ms/s and 0.5 ms per mark. Compare each pair of links by whether any pair of matched observations violates the #3335 common-path inequality strictly. Count conflicts that remain after every possible single matched observation deletion. Drop both tag times together, never rematch or remask. Emptying a link removes its conflict. Separately test internal conflicts and flag compromised groups. Check direct deletions against intersection of violating witness endpoints.
+
+Expect at least one robust cross-link conflict outside March 31 on the three-match panel in an internally consistent group. Otherwise this prediction fails. Give support by date, overall and excluding March 31. Shared links, bouts and possible reflections limit interpretation. No tuning, inference on independent samples, caller, recipient, behavior, forecast or animal counts. A next test could check robustness to deployment-wide clock drift.

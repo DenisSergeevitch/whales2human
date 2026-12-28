@@ -1,0 +1,26 @@
+Synthetic edge/loss checks 18432
+Rows and edges are distinct within each column, P includes F.
+clock/date refF intactP intactF lostRowsP lostRowsF edgesP edgesF queryAP AF BP BF [twoAP AF BP BF for first clock]
+1/119 76 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1/090 195 0 0 7 0 3 0 2 0 3 0 3 2 3 3
+1/091 59 2 0 215 0 3 0 2 0 1 0 3 2 1 1
+1/all 330 2 0 222 0 6 0 4 0 4 0 6 4 4 4
+Same required references and one-loss query counts as click one: True
+2/all 330 2 0 222 0 6 0 4 0 4 0
+Same required references and one-loss query counts as click one: True
+3/all 330 2 0 222 0 6 0 4 0 4 0
+Same required references and one-loss query counts as click one: True
+4/all 326 2 0 222 0 6 0 4 0 4 0
+Same required references and one-loss query counts as click one: False
+5/all 330 2 0 222 0 6 0 4 0 4 0
+Same required references and one-loss query counts as click one: True
+Clock four: inter-row separations in ms, by date (first A/B, fourth A/B)
+119 +39.600000 +40.400000 +15.501200 -0.005900 first OK reversal
+Omissions for each pair, B shift in microseconds: [1, 2, 3, 4, 5] [4] 11.8
+119 lost, gained, lost touching conflict, lost still required without rivals: 2 0 2 0
+119 adjusted compulsory count, equals first-clock set 76 True
+090 +66.300000 +66.400000 +4.554000 -0.003300 first OK reversal
+Omissions for each pair, B shift in microseconds: [4] [1, 2, 3, 4, 5] 6.6
+090 lost, gained, lost touching conflict, lost still required without rivals: 2 0 2 0
+090 adjusted compulsory count, equals first-clock set 195 True
+091 lost, gained, lost touching conflict, lost still required without rivals: 0 0 0 0

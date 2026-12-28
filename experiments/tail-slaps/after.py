@@ -47,3 +47,17 @@ for x in L:                                                               # the 
         v = days.setdefault(x["day"], [0, 0, 0]); v[0] += log.others(x, 0, m.W); v[1] += np.mean(c); v[2] += 1
 V = np.array(list(days.values())); d = V[rng.integers(0, len(V), (20000, len(V)))].sum(1); lo, hi = np.quantile(d[:, 0] / d[:, 1], [.025, .975])
 print(f"15 min, random minutes of the same day: {V[:, 2].sum():.0f} bouts on {len(V)} days, {V[:, 0].sum():.0f} left, {V[:, 1].sum():.1f} expected, ratio {V[:, 0].sum() / V[:, 1].sum():.2f} (95% range {lo:.2f} to {hi:.2f}, whole days drawn again)")
+
+# after a second review by @DenisSergeevitch: the same range at 5 and 10 minutes
+for w in (300, 600):
+    days, rng = {}, np.random.default_rng(4)
+    for x in m.cases(log, w)[0]:
+        t, c = log.time[x["day"]], []
+        for s in range(t[0] + 60, t[-1], 60):
+            y = dict(day=x["day"], s=s, who=set(), cluster="")
+            if log.watched(y) and not any(v["day"] == y["day"] and v["s"] <= s + m.W and v["end"] >= s - m.W for v in noise) and min(log.others(y, -w - 1, -1), 1) == x["before"]:
+                c.append(log.others(y, 0, w))
+        if len(c) >= 20:
+            v = days.setdefault(x["day"], [0, 0, 0]); v[0] += log.others(x, 0, w); v[1] += np.mean(c); v[2] += 1
+    V = np.array(list(days.values())); d = V[rng.integers(0, len(V), (20000, len(V)))].sum(1); lo, hi = np.quantile(d[:, 0] / d[:, 1], [.025, .975])
+    print(f"{w // 60} min, random minutes of the same day: {V[:, 2].sum():.0f} bouts on {len(V)} days, {V[:, 0].sum():.0f} left, {V[:, 1].sum():.1f} expected, ratio {V[:, 0].sum() / V[:, 1].sum():.2f} (95% range {lo:.2f} to {hi:.2f}, whole days drawn again)")

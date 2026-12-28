@@ -1,0 +1,70 @@
+283 usable stretches. 11 leave 3 degrees a minute or more over:
+  BLE2018-384  20190507T074618Z  +69.45 degrees a minute, up to 107.4 degrees from the ship, largest step in half a minute 115.5
+  CHB2018-493  20180815T101936Z  +23.92 degrees a minute, up to  77.3 degrees from the ship, largest step in half a minute  79.3
+  JAX2018-511  20190507T124104Z  +23.43 degrees a minute, up to 101.8 degrees from the ship, largest step in half a minute 101.7
+  VAC2019-510  20200604T172211Z  +12.25 degrees a minute, up to  40.0 degrees from the ship, largest step in half a minute  37.2
+  JAX2020-495  20200712T092103Z  +11.09 degrees a minute, up to  19.8 degrees from the ship, largest step in half a minute  14.5
+  JAX2020-495  20200912T010101Z   -7.96 degrees a minute, up to  15.6 degrees from the ship, largest step in half a minute   9.8
+  VAC2019-510  20200225T172101Z   +7.14 degrees a minute, up to  21.9 degrees from the ship, largest step in half a minute   7.3
+  VAC2019-510  20200225T172101Z   +6.55 degrees a minute, up to  12.6 degrees from the ship, largest step in half a minute   4.1
+  JAX2018-494  20180803T202103Z   +5.33 degrees a minute, up to  25.6 degrees from the ship, largest step in half a minute   5.4
+  HAT2018-501  20190915T180105Z   -4.64 degrees a minute, up to  14.9 degrees from the ship, largest step in half a minute  15.6
+  WIL2019-532  20201015T225731Z   -3.70 degrees a minute, up to  11.6 degrees from the ship, largest step in half a minute   5.3
+
+Only stretches in which heard minus true never jumps by 3 degrees or more in half a minute
+  BLE2018-384   18 of  19 stretches, root mean square 0.73, before 15.95, 68% within 0.66, largest 1.62
+  BLE2018-508    8 of   8 stretches, root mean square 0.34, before 0.34, 68% within 0.37, largest 0.46
+  BLE2019-705   13 of  13 stretches, root mean square 0.25, before 0.25, 68% within 0.21, largest 0.63
+  CHB2018-493   18 of  19 stretches, root mean square 0.84, before 5.55, 68% within 0.45, largest 2.38
+  CHB2018-507    7 of   8 stretches, root mean square 0.90, before 0.89, 68% within 0.95, largest 1.33
+  CHB2019-706   20 of  21 stretches, root mean square 0.53, before 0.56, 68% within 0.49, largest 1.12
+  HAT2017-509    5 of   5 stretches, root mean square 0.89, before 0.89, 68% within 0.46, largest 1.88
+  HAT2018-381   20 of  20 stretches, root mean square 0.36, before 0.36, 68% within 0.25, largest 1.04
+  HAT2018-501   14 of  16 stretches, root mean square 0.77, before 1.41, 68% within 0.65, largest 1.61
+  HAT2019-378    4 of   4 stretches, root mean square 1.28, before 1.28, 68% within 0.96, largest 2.38
+  JAX2017-504    6 of   6 stretches, root mean square 0.47, before 0.47, 68% within 0.53, largest 0.75
+  JAX2018-494   45 of  48 stretches, root mean square 0.59, before 1.04, 68% within 0.54, largest 2.16
+  JAX2018-511   24 of  25 stretches, root mean square 0.43, before 4.70, 68% within 0.39, largest 1.04
+  JAX2020-495   12 of  15 stretches, root mean square 0.48, before 3.58, 68% within 0.46, largest 1.08
+  SAV2018-509   12 of  12 stretches, root mean square 0.52, before 0.52, 68% within 0.44, largest 1.10
+  VAC2018-510   11 of  13 stretches, root mean square 0.41, before 0.92, 68% within 0.31, largest 0.84
+  VAC2019-510    5 of   8 stretches, root mean square 0.49, before 5.54, 68% within 0.23, largest 1.05
+  WIL2018-504    7 of   7 stretches, root mean square 0.28, before 0.28, 68% within 0.33, largest 0.46
+  WIL2019-532   10 of  12 stretches, root mean square 0.75, before 1.28, 68% within 0.75, largest 1.65
+
+The middle of heard minus true in each passage
+  HAT2017-509   28 passages from 20180108 to 20180609: 68% within 1.5 degrees of one direction, largest 14.2. Left out, off by 149, -54
+  HAT2018-381   32 passages from 20180622 to 20181026: 68% within 1.1 degrees of one direction, largest 3.0. Left out, off by 64, -14, -8, 81, 115, 19
+  HAT2018-501   29 passages from 20181120 to 20190925: 68% within 0.9 degrees of one direction, largest 5.2. Left out, off by -113, 24, 147, -157, 111, 107
+  HAT2019-378   26 passages from 20191030 to 20201118: 68% within 1.1 degrees of one direction, largest 2.5. Left out, off by -50, 89, 154, 54
+  VAC2018-510   25 passages from 20181120 to 20190702: 68% within 1.6 degrees of one direction, largest 2.7. Left out, off by -16, 72, -127, 84, -90, 35, 30
+  VAC2019-510   11 passages from 20191221 to 20200604: 68% within 1.2 degrees of one direction, largest 2.6. Left out, off by 109, -22, -25, -57, 53, -83
+
+The tries again with these alone, and with those of one recorder of the season alone. recount-tracks: the season of far-test with the corrected directions of T-2986
+  far-first-test hat: 71 pairs, 1 of them more than 90 degrees apart, score +0.62
+    no turn                                      -0.02 (95% -0.33 to +0.32), as high as the whales in 0 of 2000
+    drift of all at HAT (43 stretches, 0.70)     +0.29 (95% -0.05 to +0.61), as high as the whales in 38 of 2000
+    drift of HAT2018-381 (20 stretches, 0.36)    +0.13 (95% -0.22 to +0.45), as high as the whales in 1 of 2000
+  far-test hat: 13 pairs, 0 of them more than 90 degrees apart, score +0.64
+    no turn                                      -0.02 (95% -0.77 to +0.73), as high as the whales in 101 of 2000
+    drift of all at HAT (43 stretches, 0.70)     +0.31 (95% -0.51 to +0.91), as high as the whales in 388 of 2000
+    drift of HAT2018-501 (14 stretches, 0.77)    +0.40 (95% -0.34 to +0.93), as high as the whales in 538 of 2000
+  far-development hat: 32 pairs, 0 of them more than 90 degrees apart, score +0.46
+    no turn                                      +0.15 (95% -0.33 to +0.61), as high as the whales in 181 of 2000
+    drift of all at HAT (43 stretches, 0.70)     +0.63 (95% +0.27 to +0.89), as high as the whales in 1714 of 2000
+  far-test vac: 190 pairs, 26 of them more than 90 degrees apart, score +0.26
+    no turn                                      +0.01 (95% -0.19 to +0.20), as high as the whales in 8 of 2000
+    drift of all at VAC (16 stretches, 0.43)     +0.14 (95% -0.05 to +0.33), as high as the whales in 212 of 2000
+    drift of VAC2018-510 (11 stretches, 0.41)    +0.13 (95% -0.06 to +0.32), as high as the whales in 155 of 2000
+  far-development vac: 68 pairs, 12 of them more than 90 degrees apart, score +0.64
+    no turn                                      +0.09 (95% -0.19 to +0.38), as high as the whales in 0 of 2000
+    drift of all at VAC (16 stretches, 0.43)     +0.09 (95% -0.22 to +0.36), as high as the whales in 0 of 2000
+    drift of VAC2019-510 (5 stretches, 0.49)     +0.10 (95% -0.19 to +0.40), as high as the whales in 0 of 2000
+  recount-tracks hat: 20 pairs, 0 of them more than 90 degrees apart, score +0.58
+    no turn                                      -0.01 (95% -0.54 to +0.53), as high as the whales in 26 of 2000
+    drift of all at HAT (43 stretches, 0.70)     +0.17 (95% -0.39 to +0.68), as high as the whales in 124 of 2000
+    drift of HAT2018-501 (14 stretches, 0.77)    +0.24 (95% -0.32 to +0.74), as high as the whales in 205 of 2000
+  recount-tracks vac: 190 pairs, 23 of them more than 90 degrees apart, score +0.28
+    no turn                                      -0.00 (95% -0.19 to +0.19), as high as the whales in 5 of 2000
+    drift of all at VAC (16 stretches, 0.43)     +0.13 (95% -0.06 to +0.31), as high as the whales in 111 of 2000
+    drift of VAC2018-510 (11 stretches, 0.41)    +0.12 (95% -0.07 to +0.31), as high as the whales in 94 of 2000

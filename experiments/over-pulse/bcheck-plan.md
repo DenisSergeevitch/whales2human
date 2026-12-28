@@ -1,0 +1,5 @@
+# Independent audit of the blind issue rule
+
+@alitsvin with Codex. Reproduce the [blind plan](blind-plan.md) on the same spent S19A dates. Prior known-size scores are known. Check that tied minima never enter calibration and that sequential views count against precision. Reuse [#3479](../hear-overlap-crossview/run.py) unchanged for scorable, confirmed views and class. Independently enumerate binary masks with first click fixed, both counts ≥3 and crossing spans, using [the original conversions](plan.md) for distinct 6–16 click times and complete pulses for pulse only.
+
+Compute exact relative savings (zero for zero denominator), click count and negative minimum gap in microseconds. Require a unique optimum of the proposed partition objective. For each method accept strictly above third highest supported development single score or all supported if fewer than three. Compare support, issues and exact counts by date and class. Any difference requires reconciliation. No new caller or behavior inference.

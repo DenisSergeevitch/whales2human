@@ -1,0 +1,5 @@
+affected 361 groups 12
+all-file replay, every common factor below 0.001
+up to 1 intervals 5 upper in billionths 882973
+1 and above intervals 7 upper in billionths 968521
+all omissions upper in billionths 1908772

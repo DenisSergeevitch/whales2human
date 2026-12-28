@@ -1,0 +1,3 @@
+Certified contrast: observed -0.038288, null mean -0.017797, central 95% [-0.063280, +0.022277], null <= observed 64/400
+Certified minus all: observed -0.025877, null mean -0.015590, central 95% [-0.051254, +0.016060], null <= observed 98/400
+Impossible share: observed +0.157119, null mean +0.158816, central 95% [+0.134483, +0.187075], null <= observed 171/400

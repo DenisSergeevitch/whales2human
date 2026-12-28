@@ -1,0 +1,3 @@
+# as they ran: blanks at the end of a line belong to the outputs and programs that the plan and the check refer to
+*.py -whitespace
+outputs/*.txt -whitespace

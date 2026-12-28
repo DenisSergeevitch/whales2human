@@ -25,6 +25,8 @@
 | **P3. Other calls wear it away** | +.005 [.000, .011], 7/13, p .09 | fitted gain .002, below the rotated mean of .005, p .98 | **Not shown** |
 | P4. Other calls pull it | +.009 [.003, .016], 10/13, p .017 | fitted gain .007, rotated 95th percentile .011, p .31 | Not shown |
 
+**With the types listed in the table P1, P2 and P3 stay. P4 turns to supported, unconfirmed.** *Added on 25 December 2026, [T-3106](../../experiments/listed-types/README.md).* P1 +.121, P2 +.083 (.033 to .135, p .01), P3 +.017. For P4 the fitted gain is +.012, p .0125 of 400, and the held-out gain −.004. The +.182 for P2 with quick calls of five clicks apart came from mending only one of several mixed types. With the caller numbers renewed in each conversation as well, P1 is +.132, P2 +.104 (.052 to .158, p .002), P3 −.013. P4 is supported in that reading (fitted +.014, p .010, held-out +.007, p .43) and not shown by conversation (p .032, limit .025). **This is no evidence that whales answer each other:** the plan warned that a hit on P4 could be a shared mood, and the dates are spent. *(An earlier version of this note said that all four outcomes stay. Corrected after review.)*
+
 **Without the best date, and in halves.** The plan promised both and the page left them out until 24 December. No outcome changes.
 
 | Held-out gain | Without the best date | Seven development dates | Six later dates |

@@ -1,0 +1,27 @@
+Input minutes, lines, peaks 443 1718 92149
+Control minutes 137
+Other-time donors before count filter 137 distinct 91
+Prefix-only fits identical 1441
+Group | pairs minutes | train pass fixed any50 any30 any15 | distinct minutes
+July 165 43 | 0 0 0 0 0 10 | 0 0 0 0 0 9
+1706_20170716 164 42 | 0 0 0 0 0 10 | 0 0 0 0 0 9
+1706_20170731 1 1 | 0 0 0 0 0 0 | 0 0 0 0 0 0
+Phase minutes 0 0 0 0 0 0 0 0 0 0 0 0 0
+Train-qualified interior 0 hits 0 0 0 0 0 0 0 0 0 0 0 0 0
+Best held fraction of quota after train no fits
+bent 137 137 | 137 0 0 46 137 137 | 137 0 0 46 137 137
+far 137 137 | 137 137 0 137 137 137 | 137 137 0 137 137 137
+far-loss 136 136 | 136 136 0 136 136 136 | 136 136 0 136 136 136
+near 137 137 | 137 137 0 137 137 137 | 137 137 0 137 137 137
+near-loss 136 136 | 136 136 0 136 136 136 | 136 136 0 136 136 136
+other-time 134 134 | 0 0 0 0 0 6 | 0 0 0 0 0 6
+survey 459 137 | 0 0 0 0 0 18 | 0 0 0 0 0 18
+1705_20171028 261 83 | 0 0 0 0 0 8 | 0 0 0 0 0 8
+omit-1705_20171028 198 54 | 0 0 0 0 0 10 | 0 0 0 0 0 10
+1706_20170801 13 7 | 0 0 0 0 0 0 | 0 0 0 0 0 0
+omit-1706_20170801 446 130 | 0 0 0 0 0 18 | 0 0 0 0 0 18
+1706_20170918 185 47 | 0 0 0 0 0 10 | 0 0 0 0 0 10
+omit-1706_20170918 274 90 | 0 0 0 0 0 8 | 0 0 0 0 0 8
+Phase minutes 0 0 0 0 0 0 0 0 0 0 0 0 0
+Train-qualified interior 0 hits 0 0 0 0 0 0 0 0 0 0 0 0 0
+Best held fraction of quota after train no fits

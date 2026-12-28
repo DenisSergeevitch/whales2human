@@ -1,0 +1,163 @@
+Hawaii: raw,encounters,likely = 2802 32 881
+retained,encounters,dates,separated,issued,complete_dates,both
+strict all 644 15 12 14 14 1 3
+strict development 554 5 5 14 14 1 3
+strict other 90 10 9 0 0 0 0
+relaxed all 766 17 12 23 23 1 8
+relaxed development 661 5 5 23 23 1 8
+relaxed other 105 12 9 0 0 0 0
+Training median, ms 786.900
+score: days n flips shrink f=0 close underHalf exactHalf | ms zero keep half flat switched signed unsigned excess flat-half flat-switched
+mirror: n prevShrink nextShrink nextSmaller equal | ms prev next cappedDifference
+--- fit
+fit both/A/B/neither 221 51 41 20 shrink bounds 112 224 333
+fit score 7 221 43 112 0 67 49 0 1013.897 638.214 655.550 664.159 688.228 73.560 -17.336 90.896 8.609 -24.069
+ omit-min half-vs-keep/flat -48.837 -54.306
+ rotated movable/meanErrorMs/tail 176 672.250 0.0005
+ pooled signed/unsigned/excess -10.630 -104.035 93.405
+ equal-gap / positive-order same-gap / flip without shrink 0 0 20
+ date sw061b 194 133 22 61 0 36 29 0 1280.069 762.274 927.602 852.240 908.496 -67.982 -165.328 97.346 -75.362 -56.256
+ date sw078a 23 13 2 6 0 4 4 0 1534.738 1100.923 1179.600 1060.631 1101.012 53.684 -78.678 132.362 -118.969 -40.381
+ date sw085a 65 42 10 23 0 15 12 0 957.542 687.162 692.769 674.504 698.676 81.246 -5.606 86.852 -18.265 -24.172
+ date sw090a 35 19 5 12 0 5 4 0 958.568 585.742 587.929 502.558 545.276 52.924 -2.187 55.111 -85.371 -42.718
+ date sw106a 7 6 2 4 0 3 0 0 1125.517 720.217 732.317 767.417 709.400 149.900 -12.100 162.000 35.100 58.017
+ date sw114b 6 5 0 3 0 1 0 0 887.280 378.880 408.000 345.030 408.000 -29.120 -29.120 0.000 -62.970 -62.970
+ date sw119a 3 3 2 3 0 3 0 0 353.567 232.300 60.633 446.733 446.733 274.267 171.667 102.600 386.100 0.000
+ match=False both/A/B/neither 77 21 20 9 shrink bounds 37 87 127
+ match=False score 6 77 20 37 0 27 18 0 1347.722 906.873 999.247 952.424 952.424 20.885 -92.374 113.259 -46.823 0.000
+ match=True both/A/B/neither 144 30 21 11 shrink bounds 75 137 206
+ match=True score 6 144 23 75 0 40 31 0 982.573 614.918 616.603 595.347 616.603 65.050 -1.685 66.735 -21.256 -21.256
+ example loss sw061b002_14375 359 360 362 364 d f signed unsigned excess 1494.200 2268.300 -747.100 -747.100 0.000
+ example win sw061b003 1041 1042 1044 1043 d f signed unsigned excess 1423.300 -218.800 711.650 711.650 0.000
+mirror fit days 7 pooled 159 80 76 85 0 1236.364 1179.899 19.212 date cap/omit/tail 191.627 122.481 0.125
+ mirror-date sw061b 97 52 46 47 0 1133.884 1221.001 -58.446
+ mirror-date sw078a 10 5 3 4 0 1549.109 1839.950 -139.301
+ mirror-date sw085a 28 14 13 16 0 1484.632 975.943 150.404
+ mirror-date sw090a 12 5 5 8 0 1090.200 1203.933 111.650
+ mirror-date sw106a 5 1 4 4 0 1721.060 779.380 506.980
+ mirror-date sw114b 5 2 3 4 0 1145.420 887.280 163.600
+ mirror-date sw119a 2 1 2 2 0 1059.750 330.200 606.500
+disjoint both/A/B/neither 101 25 19 13 shrink bounds 53 110 158
+disjoint score 7 101 22 53 0 29 19 0 1019.667 658.217 650.780 663.676 687.994 99.201 7.437 91.764 12.897 -24.318
+strict-complete-only both/A/B/neither 182 0 0 0 shrink bounds 85 85 182
+strict-complete-only score 7 182 33 85 0 46 33 0 1062.592 641.513 686.543 679.583 715.166 43.086 -45.031 88.116 -6.961 -35.583
+minus20 both/A/B/neither 219 52 41 20 shrink bounds 111 224 332
+minus20 score 7 219 43 111 0 67 49 0 1034.520 660.079 671.907 674.961 700.674 81.454 -11.828 93.282 3.054 -25.713
+plus20 both/A/B/neither 217 49 42 20 shrink bounds 110 221 328
+plus20 score 7 217 42 110 0 66 50 0 1034.157 653.374 673.583 672.852 692.484 79.037 -20.209 99.246 -0.731 -19.632
+--- later
+later both/A/B/neither 44 12 2 3 shrink bounds 31 48 61
+later score 6 44 6 31 0 18 14 0 632.418 523.598 427.311 541.282 421.380 128.237 96.287 31.950 113.971 119.902
+ omit-min half-vs-keep/flat 64.515 30.415
+ rotated movable/meanErrorMs/tail 33 438.358 0.136
+ pooled signed/unsigned/excess 68.276 42.135 26.141
+ equal-gap / positive-order same-gap / flip without shrink 0 0 2
+ date sw091b 15 13 2 9 0 4 4 0 515.138 334.023 312.312 301.962 323.142 21.712 21.712 0.000 -10.350 -21.181
+ date sw097a 4 3 0 3 0 2 1 0 562.133 339.600 116.267 237.367 29.683 223.333 223.333 0.000 121.100 207.683
+ date sw100b 17 11 1 8 0 4 3 0 815.627 492.464 453.900 539.418 514.041 38.564 38.564 0.000 85.518 25.377
+ date sw115b 3 1 0 1 0 1 1 0 0.100 510.200 255.050 786.800 255.050 255.150 255.150 0.000 531.750 531.750
+ date sw133b 16 10 0 7 0 5 4 0 626.440 386.020 388.880 482.080 506.295 -2.860 -2.860 0.000 93.200 -24.215
+ date sw134a 6 6 3 3 0 2 1 0 1275.067 1079.283 1037.458 900.067 900.067 233.525 41.825 191.700 -137.392 0.000
+ match=False both/A/B/neither 22 7 2 1 shrink bounds 16 26 32
+ match=False score 5 22 3 16 0 9 6 0 699.201 496.539 394.678 387.890 387.890 140.201 101.861 38.340 -6.788 0.000
+ match=True both/A/B/neither 22 5 0 2 shrink bounds 15 22 29
+ match=True score 5 22 3 15 0 9 8 0 602.551 429.104 389.984 549.717 389.984 39.121 39.121 0.000 159.734 159.734
+ example loss sw133b001_5000 3675 3676 3677 3678 d f signed unsigned excess 1401.700 1397.700 -692.850 -692.850 0.000
+ example win sw134a001_10 3801 3802 3804 3803 d f signed unsigned excess 1325.100 -200.800 662.550 662.550 0.000
+mirror later days 5 pooled 27 13 15 17 0 1261.137 851.170 105.778 date cap/omit/tail 181.401 62.026 0.3125
+ mirror-date sw091b 9 4 5 6 0 705.744 540.156 165.589
+ mirror-date sw097a 1 0 1 1 0 1054.300 395.400 658.900
+ mirror-date sw100b 7 3 5 6 0 1780.757 771.829 290.314
+ mirror-date sw133b 6 5 3 1 0 698.117 882.083 -247.100
+ mirror-date sw134a 4 1 1 3 0 2497.675 1757.375 39.300
+disjoint both/A/B/neither 30 5 1 0 shrink bounds 22 28 36
+disjoint score 6 30 4 22 0 14 11 0 554.056 467.976 366.158 469.480 361.016 128.739 101.818 26.921 103.322 108.464
+strict-complete-only both/A/B/neither 37 0 0 0 shrink bounds 25 25 37
+strict-complete-only score 5 37 5 25 0 13 11 0 806.677 554.456 509.864 529.835 495.678 90.600 44.592 46.008 19.971 34.157
+minus20 both/A/B/neither 43 12 2 3 shrink bounds 30 47 60
+minus20 score 6 43 5 30 0 18 12 0 601.410 491.806 392.358 504.976 385.522 120.318 99.448 20.870 112.618 119.454
+plus20 both/A/B/neither 45 13 2 3 shrink bounds 32 50 63
+plus20 score 6 45 6 32 0 18 15 0 614.411 520.605 424.214 554.964 420.860 129.452 96.391 33.061 130.749 134.104
+--- retag
+retag both/A/B/neither 44 12 2 3 shrink bounds 31 48 61
+retag score 6 44 6 31 0 18 14 0 632.418 523.598 427.311 541.282 421.380 128.237 96.287 31.950 113.971 119.902
+ omit-min half-vs-keep/flat 64.515 30.415
+ rotated movable/meanErrorMs/tail 33 438.309 0.135
+ pooled signed/unsigned/excess 68.276 42.135 26.141
+ equal-gap / positive-order same-gap / flip without shrink 0 0 2
+ date sw091b 15 13 2 9 0 4 4 0 515.138 334.023 312.312 301.962 323.142 21.712 21.712 0.000 -10.350 -21.181
+ date sw097a 4 3 0 3 0 2 1 0 562.133 339.600 116.267 237.367 29.683 223.333 223.333 0.000 121.100 207.683
+ date sw100b 17 11 1 8 0 4 3 0 815.627 492.464 453.900 539.418 514.041 38.564 38.564 0.000 85.518 25.377
+ date sw115b 3 1 0 1 0 1 1 0 0.100 510.200 255.050 786.800 255.050 255.150 255.150 0.000 531.750 531.750
+ date sw133b 16 10 0 7 0 5 4 0 626.440 386.020 388.880 482.080 506.295 -2.860 -2.860 0.000 93.200 -24.215
+ date sw134a 6 6 3 3 0 2 1 0 1275.067 1079.283 1037.458 900.067 900.067 233.525 41.825 191.700 -137.392 0.000
+ match=False both/A/B/neither 22 7 2 1 shrink bounds 16 26 32
+ match=False score 5 22 3 16 0 9 6 0 699.201 496.539 394.678 387.890 387.890 140.201 101.861 38.340 -6.788 0.000
+ match=True both/A/B/neither 22 5 0 2 shrink bounds 15 22 29
+ match=True score 5 22 3 15 0 9 8 0 602.551 429.104 389.984 549.717 389.984 39.121 39.121 0.000 159.734 159.734
+ example loss sw133b001_5000 3768 3769 3770 3771 d f signed unsigned excess 1401.700 1397.700 -692.850 -692.850 0.000
+ example win sw134a001_10 3894 3895 3897 3896 d f signed unsigned excess 1325.100 -200.800 662.550 662.550 0.000
+mirror retag days 5 pooled 27 13 15 17 0 1261.137 851.170 105.778 date cap/omit/tail 181.401 62.026 0.3125
+ mirror-date sw091b 9 4 5 6 0 705.744 540.156 165.589
+ mirror-date sw097a 1 0 1 1 0 1054.300 395.400 658.900
+ mirror-date sw100b 7 3 5 6 0 1780.757 771.829 290.314
+ mirror-date sw133b 6 5 3 1 0 698.117 882.083 -247.100
+ mirror-date sw134a 4 1 1 3 0 2497.675 1757.375 39.300
+disjoint both/A/B/neither 30 5 1 0 shrink bounds 22 28 36
+disjoint score 6 30 4 22 0 14 11 0 554.056 467.976 366.158 469.480 361.016 128.739 101.818 26.921 103.322 108.464
+strict-complete-only both/A/B/neither 37 0 0 0 shrink bounds 25 25 37
+strict-complete-only score 5 37 5 25 0 13 11 0 806.677 554.456 509.864 529.835 495.678 90.600 44.592 46.008 19.971 34.157
+minus20 both/A/B/neither 43 12 2 3 shrink bounds 30 47 60
+minus20 score 6 43 5 30 0 18 12 0 601.410 491.806 392.358 504.976 385.522 120.318 99.448 20.870 112.618 119.454
+plus20 both/A/B/neither 45 13 2 3 shrink bounds 32 50 63
+plus20 score 6 45 6 32 0 18 15 0 614.411 520.605 424.214 554.964 420.860 129.452 96.391 33.061 130.749 134.104
+--- extra
+extra both/A/B/neither 5 1 1 0 shrink bounds 4 6 7
+extra score 1 5 1 4 0 2 1 0 539.960 376.280 285.200 366.100 285.040 91.080 91.080 0.000 80.900 81.060
+ omit-min half-vs-keep/flat nan nan
+ rotated movable/meanErrorMs/tail 4 316.089 0.232
+ pooled signed/unsigned/excess 91.080 91.080 0.000
+ equal-gap / positive-order same-gap / flip without shrink 0 0 0
+ date sw103a 7 5 1 4 0 2 1 0 539.960 376.280 285.200 366.100 285.040 91.080 91.080 0.000 80.900 81.060
+ match=False both/A/B/neither 4 1 1 0 shrink bounds 3 5 6
+ match=False score 1 4 0 3 0 1 0 0 655.400 299.100 280.650 280.450 280.450 18.450 18.450 0.000 -0.200 0.000
+ match=True both/A/B/neither 1 0 0 0 shrink bounds 1 1 1
+ match=True score 1 1 1 1 0 1 1 0 78.200 685.000 303.400 708.700 303.400 381.600 381.600 0.000 405.300 405.300
+ example loss sw103a001_4395 3135 3136 3137 3138 d f signed unsigned excess 674.800 1084.800 -337.400 -337.400 0.000
+ example win sw103a001_4395 3137 3138 3139 3140 d f signed unsigned excess 1084.800 556.900 513.400 513.400 0.000
+mirror extra days 1 pooled 3 1 2 2 0 813.700 648.933 164.767 date cap/omit/tail 164.767 nan 1.0
+ mirror-date sw103a 3 1 2 2 0 813.700 648.933 164.767
+disjoint both/A/B/neither 3 0 1 0 shrink bounds 3 4 4
+disjoint score 1 3 1 3 0 1 1 0 436.633 406.533 217.317 350.267 215.167 189.217 189.217 0.000 132.950 135.100
+strict-complete-only both/A/B/neither 2 0 0 0 shrink bounds 2 2 2
+strict-complete-only score 1 2 1 2 0 1 1 0 376.500 345.850 318.725 410.400 207.750 27.125 27.125 0.000 91.675 202.650
+minus20 both/A/B/neither 6 1 1 0 shrink bounds 5 7 8
+minus20 score 1 6 2 5 0 3 2 0 505.767 354.067 243.350 387.100 229.883 110.717 110.717 0.000 143.750 157.217
+plus20 both/A/B/neither 5 1 1 0 shrink bounds 4 6 7
+plus20 score 1 5 1 4 0 2 1 0 519.960 384.280 283.200 378.100 299.040 101.080 101.080 0.000 94.900 79.060
+--- may
+may both/A/B/neither 22 4 2 2 shrink bounds 10 18 30
+may score 2 22 1 10 0 3 1 0 1567.783 926.259 1133.683 969.675 1096.837 -171.500 -207.424 35.925 -164.009 -127.162
+ omit-min half-vs-keep/flat -280.278 -236.596
+ rotated movable/meanErrorMs/tail 19 1158.874 0.0805
+ pooled signed/unsigned/excess -191.278 -220.671 29.393
+ equal-gap / positive-order same-gap / flip without shrink 0 0 1
+ date sw140a 13 9 1 5 0 2 1 0 1208.668 676.401 810.972 719.551 756.809 -62.721 -134.571 71.849 -91.421 -37.259
+ date sw143a 17 13 0 5 0 1 0 0 1926.898 1176.117 1456.395 1219.799 1436.864 -280.278 -280.278 0.000 -236.596 -217.065
+ match=False both/A/B/neither 3 2 1 1 shrink bounds 1 5 7
+ match=False score 2 3 0 1 0 0 0 0 1164.446 355.110 748.837 500.021 500.021 -393.727 -393.727 0.000 -248.816 0.000
+ match=True both/A/B/neither 19 2 1 1 shrink bounds 9 13 23
+ match=True score 2 19 1 9 0 3 1 0 1656.466 1030.992 1210.760 1069.231 1210.760 -133.579 -179.768 46.189 -141.529 -141.529
+ example loss sw140a_Coda_2 5 4 6 7 d f signed unsigned excess 1342.742 4845.850 -671.371 -671.371 0.000
+ example win sw143a_Coda_7 20 19 22 21 d f signed unsigned excess 1329.983 706.847 581.280 581.280 0.000
+mirror may days 2 pooled 13 6 6 4 0 972.166 1885.696 -167.087 date cap/omit/tail -154.085 -323.117 1.0
+ mirror-date sw140a 6 4 5 2 0 908.917 1252.697 14.947
+ mirror-date sw143a 7 2 1 2 0 1026.378 2428.267 -323.117
+disjoint both/A/B/neither 13 4 1 1 shrink bounds 6 12 19
+disjoint score 2 13 1 6 0 2 1 0 1217.111 614.092 792.431 623.775 730.988 -113.675 -178.339 64.664 -168.656 -107.212
+strict-complete-only both/A/B/neither 22 0 0 0 shrink bounds 10 10 22
+strict-complete-only score 2 22 1 10 0 3 1 0 1567.783 926.259 1133.683 969.675 1096.837 -171.500 -207.424 35.925 -164.009 -127.162
+minus20 both/A/B/neither 22 4 2 2 shrink bounds 10 18 30
+minus20 score 2 22 1 10 0 3 1 0 1561.287 924.037 1130.436 965.581 1090.051 -169.363 -206.399 37.036 -164.855 -124.470
+plus20 both/A/B/neither 22 4 2 2 shrink bounds 10 18 30
+plus20 score 2 22 1 10 0 3 1 0 1574.279 928.481 1136.931 973.948 1103.802 -173.636 -208.450 34.814 -162.983 -129.854

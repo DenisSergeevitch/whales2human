@@ -1,0 +1,5 @@
+# Does training alignment matter beyond daily totals?
+
+Exploratory control for the [policy plan](plan.md), using the same pinned #3311 table and known panel summaries. Keep the parent choices, features and held labels fixed. Within each UTC training date sort labelled both-proposal minutes by UTC and rotate the paired (first, L280) recovery flags together to the right by a uniform offset including zero. Draw in ascending date order for nonempty lists with Python random.Random(3311). Reuse each date's shift across every fold where it trains. Make 10,000 independent draws. Never rotate held labels, scores for one-proposal minutes or cell features.
+
+Compare observed extra recoveries over fallback, equal-date gain and minimum pooled gain after one scored date omission to their shifted means, nearest-rank 2.5/50/97.5 percentiles and fractions at least observed. Count draws meeting all parent criteria and report effective rotation support. Cyclic shifts preserve paired totals but may break structural constraints, panel selection and nonstationary temporal associations. This is a descriptive challenge, not an exchangeable significance test or new field sample.

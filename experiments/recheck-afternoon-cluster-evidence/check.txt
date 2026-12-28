@@ -1,0 +1,5 @@
+Window digest: d359b9d7bdcbb32197bb46c41bd9312a2ffc29795b2f9e8b4879200a6b045212
+Windows 5618, dates 376, follows 484
+Old, same-window, photo, cluster ID, ID+count: 213 199 3331 3297 3292
+Positive categories: 199 2 0 1 11
+OR old 2.793731, same 3.060464, difference -0.091189, ratio 0.912846

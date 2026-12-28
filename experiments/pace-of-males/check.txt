@@ -1,0 +1,55 @@
+114 tags
+Posdaljian 2024 and Westell 2024: up to 0.6 s, from 0.8 s
+   male, Kaikoura, 6 tags. 5 windows in a row: 5 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 5 have such a fast run, 5 a slow one, 4 both
+   male, Norway, 9 tags. 5 windows in a row: 4 have such a fast run, 6 a slow one, 2 both. 2 windows in a row: 7 have such a fast run, 7 a slow one, 5 both
+   male, Georges Bank, 2 tags. 5 windows in a row: 0 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 1 have such a fast run, 1 a slow one, 0 both
+   male, Norway, more, 29 tags. 5 windows in a row: 21 have such a fast run, 17 a slow one, 9 both. 2 windows in a row: 28 have such a fast run, 28 a slow one, 27 both
+   female, 38 tags. 5 windows in a row: 38 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 38 have such a fast run, 0 a slow one, 0 both
+   small, 22 tags. 5 windows in a row: 22 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 22 have such a fast run, 6 a slow one, 6 both
+   unknown, Mediterranean, 8 tags. 5 windows in a row: 3 have such a fast run, 2 a slow one, 0 both. 2 windows in a row: 7 have such a fast run, 6 a slow one, 5 both
+   the 17 males, 17 tags. 5 windows in a row: 9 have such a fast run, 6 a slow one, 2 both. 2 windows in a row: 13 have such a fast run, 13 a slow one, 9 both
+Solsona-Berga 2022: below 0.6 s, from 0.8 s
+   male, Kaikoura, 6 tags. 5 windows in a row: 4 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 5 have such a fast run, 5 a slow one, 4 both
+   male, Norway, 9 tags. 5 windows in a row: 3 have such a fast run, 6 a slow one, 1 both. 2 windows in a row: 5 have such a fast run, 7 a slow one, 3 both
+   male, Georges Bank, 2 tags. 5 windows in a row: 0 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 0 have such a fast run, 1 a slow one, 0 both
+   male, Norway, more, 29 tags. 5 windows in a row: 14 have such a fast run, 17 a slow one, 5 both. 2 windows in a row: 24 have such a fast run, 28 a slow one, 23 both
+   female, 38 tags. 5 windows in a row: 37 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 37 have such a fast run, 0 a slow one, 0 both
+   small, 22 tags. 5 windows in a row: 18 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 21 have such a fast run, 6 a slow one, 6 both
+   unknown, Mediterranean, 8 tags. 5 windows in a row: 3 have such a fast run, 2 a slow one, 0 both. 2 windows in a row: 5 have such a fast run, 6 a slow one, 3 both
+   the 17 males, 17 tags. 5 windows in a row: 7 have such a fast run, 6 a slow one, 1 both. 2 windows in a row: 10 have such a fast run, 13 a slow one, 7 both
+As our plan had them: bands of 0.3 to 0.4 s and so on, up to 0.6 s, from 0.8 s
+   male, Kaikoura, 6 tags. 5 windows in a row: 5 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 5 have such a fast run, 4 a slow one, 4 both
+   male, Norway, 9 tags. 5 windows in a row: 3 have such a fast run, 3 a slow one, 1 both. 2 windows in a row: 7 have such a fast run, 6 a slow one, 4 both
+   male, Georges Bank, 2 tags. 5 windows in a row: 0 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 0 have such a fast run, 0 a slow one, 0 both
+   male, Norway, more, 29 tags. 5 windows in a row: 19 have such a fast run, 15 a slow one, 7 both. 2 windows in a row: 26 have such a fast run, 26 a slow one, 23 both
+   female, 38 tags. 5 windows in a row: 37 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 38 have such a fast run, 0 a slow one, 0 both
+   small, 22 tags. 5 windows in a row: 21 have such a fast run, 0 a slow one, 0 both. 2 windows in a row: 22 have such a fast run, 2 a slow one, 2 both
+   unknown, Mediterranean, 8 tags. 5 windows in a row: 3 have such a fast run, 1 a slow one, 0 both. 2 windows in a row: 7 have such a fast run, 6 a slow one, 5 both
+   the 17 males, 17 tags. 5 windows in a row: 8 have such a fast run, 3 a slow one, 1 both. 2 windows in a row: 12 have such a fast run, 10 a slow one, 8 both
+Windows of the first limits, mean of the tags: share at 0.6 s or less, at 0.8 s or more
+   male, Kaikoura: 48%, 27%
+   male, Norway: 35%, 42%
+   male, Georges Bank: 25%, 27%
+   male, Norway, more: 44%, 36%
+   female: 97%, 2%
+   small: 90%, 5%
+   unknown, Mediterranean: 51%, 38%
+The planned vote: of the windows of a tag that lie in runs of five or more of one class, the share in fast and in slow runs, mean of the tags
+   the 17 males, 16 with such windows: 38% fast, 12% slow. All windows in one heap: 37%, 9%
+   females, 38 with such windows: 97% fast, 0% slow. All windows in one heap: 100%, 0%
+
+On the sea floor, 792 visits of whales. Length by the pulses in m, middle and 95% from draws of whole weeks. Shares under 11 m, of 12.5 m or longer, with a click every 0.6 s or faster. The pace of those of 12.5 m or longer
+   Blake Escarpment, 868 m deep: 159 visits, 52 days. 9.3 (8.9 to 10.7) m. 77%, 9%, 47%. 0.78 s, 14 visits
+   Jacksonville, 317 m deep: 21 visits, 13 days. 10.0 (9.9 to 10.6) m. 90%, 5%, 62%. too few large ones
+   Savannah Deep, 790 m deep: 28 visits, 12 days. 10.4 (9.9 to 11.3) m. 68%, 4%, 25%. too few large ones
+   Charleston Bump, 401 m deep: 1 visits, 1 days. 11.2 m. 0%, 0%, 0%. too few large ones
+   Wilmington, 460 m deep: 11 visits, 10 days. 11.4 (10.8 to 11.6) m. 27%, 0%, 18%. too few large ones
+   Cape Hatteras, 291 m deep: 9 visits, 8 days. 11.5 m. 33%, 22%, 33%. too few large ones
+   Virginia Canyons, 212 m deep: 66 visits, 41 days. 11.7 (11.4 to 12.2) m. 27%, 27%, 82%. 0.51 (0.46 to 0.55) s, 18 visits
+   Entrance of the Gulf of Maine, 239 to 244 m deep: 282 visits, 161 days. 13.7 (13.5 to 14.0) m. 4%, 73%, 61%. 0.54 (0.52 to 0.57) s, 206 visits
+   85 km inside the Gulf of Maine, 231 m deep: 85 visits, 51 days. 14.7 (14.2 to 15.4) m. 0%, 81%, 31%. 0.71 (0.62 to 0.82) s, 69 visits
+   Wilkinson Basin, 136 m deep: 18 visits, 7 days. 12.3 m. 0%, 44%, 6%. 1.05 s, 8 visits
+   Jordan Basin, 224 m deep: 112 visits, 50 days. 14.6 (14.0 to 14.8) m. 1%, 79%, 3%. 1.12 (1.08 to 1.19) s, 89 visits
+   Of 171 visits with a click every 0.6 s or faster at the entrance of the Gulf of Maine: 153 of whales of 12 m or longer, 122 of 13 m or longer
+   Of 54 visits with a click every 0.6 s or faster at Virginia Canyons: 22 of whales of 12 m or longer, 9 of 13 m or longer
+   Of 100 visits with a click every 0.6 s or faster at the five places south of it: 0 of whales of 12 m or longer, 0 of 13 m or longer

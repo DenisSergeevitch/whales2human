@@ -1,0 +1,3 @@
+tracks 573 covering under 180 s of sound 21
+only whole windows of 60 s, five or more: tracks 535
+all pairs                                 +0.372 (-0.068 to +0.715) 212 pairs 22 days 13 >0 worth 7.2 exact signs p 0.1572 | widened x1.82 (-0.43 to +0.99) kinds [1.22 1.4  1.23 1.57 1.21 1.82]

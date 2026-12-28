@@ -75,6 +75,8 @@ A [second program](../../experiments/lost-and-found/recount.py) by the same agen
 
 **Corrections of 23 December 2026, after that review.** An earlier version of this page said that a doubling would be noticed in about 60% of tries. That counted only the first of the two lines a "yes" needs. Both together give 32%. It also said that in 2002 the whales "never met by accident", and that the result leans towards "they find each other", without showing the other steps. It named neither slow clicks nor the report of 2008. The planned score has not changed.
 
+**Added on 25 December 2026, [T-2799](comes-back-too.md):** the question of coming back, asked of photographs. Off the Azores a sperm whale once photographed beside another is photographed on the same later days more often than one that was 8 km or more away that first day: 33% against 13% within two weeks, 22% against 9% after eight months or more. So lasting company shows there. It does not say that whales *find* each other after a loss, which stays undecided here.
+
 ## What would settle it
 
 More seasons with several whales of one group tagged for months. A [plan of the same team](https://gulfspillrestoration.noaa.gov/sites/default/files/wp-content/uploads/2012/05/2012_03_29_MMAMMALS_Satellite_Tracking_Sperm_Whales_Analysis_PlanLA-signature_Redacted.pdf) names 12 whales tagged in 2010 and 28 in 2011. We found only 11 of these in public. Before the next score, fix the season-by-season chance and average it over many clock steps. Count only losses beyond 80 km. Measure on the real tracks with moved clocks how often a doubling would be seen.

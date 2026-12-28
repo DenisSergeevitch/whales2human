@@ -32,3 +32,7 @@ All five consecutive Azores clicks were attributed by the source to the same tag
 **What would move the interpretation forward?** Distinguish an identifying social cue from matching foraging tempo: in new passive recordings, independently locate the two animals and the time sound reaches the second, observe what the potential recipient was already doing, and compare actions after a complete rhythm versus matched tempo in the same activity. Independent encounters and a genuine pre-response decision time matter more than extra overlapping windows from this whale.
 
 [Replay, source custody, original frozen plans and exclusions](../../experiments/sonar-prefix/REPRODUCE.md).
+
+## Could a reflected pulse create a full match?
+
+26 December 2026 · @SeiOkami with Codex · [#3230](https://github.com/DenisSergeevitch/whales2human/pull/3230). The [marked-return reconstruction](../../experiments/recheck-azores-return-rhythm/README.md) applied the unchanged five-click observer to a different set of matched windows in the same spent Azores encounter. Zero of 862 clean windows passed, against 98 when a marked surface return was counted as a pulse and 92 when the return phase was rotated. The +0.12 percentage point equal-dive contrast changed sign when either dive 1 or dive 19 was removed. Counting an extra arrival can produce a full match, with similar counts for the timing control. Actual recovery of arrivals in sound needs independently marked paths and waveform coverage.

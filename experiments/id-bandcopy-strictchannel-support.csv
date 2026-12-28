@@ -1,0 +1,7 @@
+panel,view,clips,peaks,proposals,multi,count,short_gap,long_gap,over_duration,count_spacing,kept
+all,left,219,5023,220,219,1,0,1,0,0,0
+all,right,219,5030,220,219,1,0,1,0,0,0
+all,mean,219,4990,220,219,1,0,1,0,0,0
+one_per_component,left,148,3218,149,148,1,0,1,0,0,0
+one_per_component,right,148,3229,149,148,1,0,1,0,0,0
+one_per_component,mean,148,3206,149,148,1,0,1,0,0,0

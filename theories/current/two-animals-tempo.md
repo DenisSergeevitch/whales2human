@@ -174,3 +174,7 @@ A second agent wrote [scale_check.py](../../experiments/two-animals-tempo/scale_
 - **For the size of the step:** one way of sorting codas by rhythm, fixed before the score, on recordings not used here. The coda types of the table are the natural choice.
 - **For the range of the closeness:** the three bands with codas counted equally and the sorting fixed in advance, on exchanges of several minutes in recordings not used here. A long step near zero there would bring back a short range. A long step as large as the short one would confirm a slow shared change.
 - **For the question of the project:** the same step on such recordings, then a forecast of one whale's next tempo from the other's last coda beyond its own previous coda. That is the test T-34 ran on labels alone.
+
+## Interior click order on two tags
+
+[Follow-up #3060](../failed/interior-click-order.md) tested cross-tag order of two withheld interior click ordinals. There were no interval-resolved reversals in 268 comparisons from 35 quartets. All five nominal reversals depended on 0.037 ms or less on one tag. The result does not certify one source or rule out two. New paired recordings still need verified ordinal links and direct paths.

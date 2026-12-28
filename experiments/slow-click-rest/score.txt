@@ -1,0 +1,26 @@
+test whales read 6: sw05_196a, sw05_199a, sw05_199b, sw05_199c, sw10_147a, sw10_149a
+test deep dives left out: {'not deep': 17, 'no heard climb': 19, 'no next deep dive': 3, 'gap before next deep dive': 0}
+  sw05_196a: case dives 28, with a slow click on the climb 18, next dive fully heard 27, of them marked 17
+  sw05_199a: case dives 22, with a slow click on the climb 1, next dive fully heard 21, of them marked 1
+  sw05_199b: case dives 15, with a slow click on the climb 0, next dive fully heard 15, of them marked 0
+  sw05_199c: case dives 8, with a slow click on the climb 2, next dive fully heard 7, of them marked 2
+  sw10_147a: case dives 14, with a slow click on the climb 10, next dive fully heard 14, of them marked 10
+  sw10_149a: case dives 24, with a slow click on the climb 3, next dive fully heard 23, of them marked 2
+
+                                                     whl mark unmrk    mean     whales   signs    roll   w/o 1
+THE RULE: next dive log(1+buzzes)                      5   32    60  +0.290   4 to 1    0.1250  0.2615  +0.200
+    sw05_196a marked 17 unmarked 10 difference -0.391
+    sw05_199a marked 1 unmarked 20 difference +0.544
+    sw05_199c marked 2 unmarked 5 difference +0.256
+    sw10_147a marked 10 unmarked 4 difference +0.390
+    sw10_149a marked 2 unmarked 21 difference +0.648
+
+Secondary, do not decide:
+next dive log minutes                                  5   34    62  +0.046   3 to 2    0.3438  0.2976  -0.008
+rival + hours since the tag went on                    5   32    60  +0.307   4 to 1    0.0938  0.2415  +0.219
+only dives outside sound sessions                      5   31    59  +0.409   4 to 1    0.1250  0.1509  +0.196
+without sw05_196a                                      4   15    50  +0.460   4 to 0    0.0625  0.1803  +0.397
+no rival (raw difference within whale)                 5   32    60  +0.094   3 to 2    0.3750  0.4855  -0.031
+circles placed by the clock alone                      6   30    77  +0.562   4 to 2    0.1094  0.0679  +0.151
+
+NOT HELD

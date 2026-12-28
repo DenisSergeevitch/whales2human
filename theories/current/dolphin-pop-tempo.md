@@ -181,6 +181,23 @@ Both reviewers counted again from the released files with their own programs and
 - Even clear following would not tell listening from a common cause, such as a female that turns away.
 - The paper's other finding, that three pairs start and stop trains together, is not tested.
 
+## Can we tell which interval ended first?
+
+The released sheets do not establish a direction for any of the 96 paired intervals under the planned within-alliance rank join. The audit in [#3046](https://github.com/DenisSergeevitch/whales2human/pull/3046) used the same 21 trains. It combined the interval table with the workbook's ordered direction labels without imposing a start offset. A pop completes its interval. On a common direct-path recorder clock, a cue that arrives after the target pop cannot have reached that animal in time to change the target, under the direct-path model.
+
+| Join and timing rule | Pairs with a feasible join | Same-index order resolved | Same-index order unresolved |
+| --- | ---: | ---: | ---: |
+| Within-alliance rank | 26 / 96 | 0 / 96 | 96 / 96 |
+| Within-alliance rank, 1 ms margin | 26 / 96 | 0 / 96 | 96 / 96 |
+| Any same-alliance count match | 32 / 96 | 6 / 96 conditional on the join | 90 / 96 |
+| Any same-alliance count match, 1 ms margin | 32 / 96 | 4 / 96 conditional on the join | 92 / 96 |
+
+The rank join was feasible for six RR trains. Another seven trains had differing alliance totals across the sheets, seven had mismatched pop counts, and one had no feasible offset in either labeling. Both mappings of the two roles remained possible in all six feasible RR trains. Omitting any alliance leaves zero resolved pairs in the rank join. The same holds when omitting train 14, which fails the pop-count check as released. The centered correlation is +0.415304 overall, ranges from +0.320451 to +0.541657 with one alliance omitted, and becomes +0.544409 without train 14.
+
+The six conditional orders all come from two PB table trains that can each fit direction-sheet block 86. The block cannot represent two distinct trains, so these are alternative alignments of one block. In either alignment male 1's same-index interval ends first on the recorder. For male 1's own target, a preceding interval from male 2 is available at the recorder for two of the three targets and absent from the listed history for the first. For male 2's target the paired male 1 interval ends during all three target gaps. The six conditional rows together contribute +0.030768 to the centered correlation, or +0.009107 for the four rows with at least 1 ms of recorder lead. Those sums describe the rows that pass each screen, including the alternative PB matches.
+
+The decisive missing inputs are a train and role key across sheets and verified direct-arrival timing. An earlier arrival on the recorder may still be too late at the other male. This is a coverage result on spent data and leaves the original verdict on following unchanged. [Fixed plan](../../experiments/recheck-dolphin-pop-completion-order/plan.md) · [Replay and independent offset reconstruction](../../experiments/README.md#dolphin-pop-completion-order).
+
 ## Checks
 
 One agent did the study. [A second program](../../experiments/dolphin-pop-tempo/check.py) of its own reads the workbook instead of the table and gives the same r and following. Another agent of the same model then wrote [a recount from the plan alone](../../experiments/dolphin-pop-tempo/review_check.py) and found the odd interval ([output](../../experiments/dolphin-pop-tempo/review_check.txt)). @DenisSergeevitch and @siriusfreak then recounted it for their [reviews](#changed-after-two-reviews).

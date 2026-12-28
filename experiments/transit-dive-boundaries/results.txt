@@ -1,0 +1,98 @@
+Nonfinite click rows {}
+sw05_199b matches, median, p90 190 0.486 1.284 segments, dives 6 6
+sw08_152a matches, median, p90 173 0.141 0.629 segments, dives 2 6
+sw09_141a matches, median, p90 263 0.113 0.508 segments, dives 6 11
+sw09_142a matches, median, p90 282 0.159 0.562 segments, dives 6 6
+sw09_153a matches, median, p90 363 0.137 0.513 segments, dives 1 5
+sw09_160a matches, median, p90 450 0.345 0.986 segments, dives 12 15
+sw10_147a matches, median, p90 335 0.353 0.913 segments, dives 14 16
+sw10_149a matches, median, p90 513 0.218 0.664 segments, dives 6 15
+sw10_150a matches, median, p90 430 0.342 1.015 segments, dives 9 19
+sw16_126a matches, median, p90 353 0.256 0.817 segments, dives 6 18
+sw16_130a matches, median, p90 500 0.211 0.588 segments, dives 4 12
+sw16_131a matches, median, p90 382 0.294 0.821 segments, dives 2 11
+sw16_134a matches, median, p90 145 0.295 0.879 segments, dives 4 7
+sw16_134b matches, median, p90 627 0.231 0.693 segments, dives 1 18
+sw16_135a matches, median, p90 641 0.311 1.003 segments, dives 2 15
+sw16_136a matches, median, p90 674 0.201 0.595 segments, dives 1 15
+sw17_180a matches, median, p90 678 0.881 2.541 segments, dives 4 11
+sw17_182b matches, median, p90 518 0.314 0.793 segments, dives 2 5
+sw17_186a matches, median, p90 583 0.518 1.239 segments, dives 3 13
+sw17_186b matches, median, p90 425 0.699 2.002 segments, dives 6 6
+sw17_188a matches, median, p90 645 0.631 1.604 segments, dives 7 24
+sw17_191a matches, median, p90 552 0.409 1.191 segments, dives 11 21
+sw19_241a matches, median, p90 683 0.526 1.209 segments, dives 20 22
+sw19_245a matches, median, p90 488 0.254 0.946 segments, dives 7 14
+sw19_248b matches, median, p90 964 0.361 1.016 segments, dives 15 27
+sw19_253b matches, median, p90 273 0.754 1.545 segments, dives 10 8
+sw19_253c matches, median, p90 563 0.467 1.270 segments, dives 15 15
+sw19_254a matches, median, p90 710 0.465 1.135 segments, dives 22 28
+sw19_255b matches, median, p90 512 0.532 1.239 segments, dives 13 14
+sw19_255c matches, median, p90 347 0.559 1.470 segments, dives 1 8
+sw19_259a matches, median, p90 210 0.484 1.098 segments, dives 6 6
+sw19_259b matches, median, p90 728 0.299 1.021 segments, dives 13 20
+Excluded {'depth agreement': ['sw05_196a', 'sw05_199a', 'sw05_199c', 'sw17_182a', 'sw17_184a'], 'missing clicks': ['sw17_179a', 'sw19_244a', 'sw19_250b', 'sw19_255d'], 'missing minutes': ['sw19_241b', 'sw19_248a', 'sw19_250a'], 'duplicate': ['sw19_243a']}
+segment {'eligible': 237, 'positive': 191, 'negative': 46, 'marks': 22, 'depth': 30, 'exposure': 2}
+archive {'eligible': 437, 'positive': 354, 'empty': 65, 'negative': 83, 'depth': 228, 'marks': 35, 'exposure': 4}
+minus5 {'eligible': 437, 'positive': 353, 'empty': 65, 'negative': 84, 'depth': 228, 'marks': 35, 'exposure': 4}
+plus5 {'eligible': 437, 'positive': 354, 'empty': 65, 'negative': 83, 'depth': 228, 'marks': 35, 'exposure': 4}
+clicks {'retained': 3430609, 'outside': 231374}
+stress {'ascent gaps': 5937, 'shallow minute': 23, 'flagged': 677, 'seconds removed': 14335.58025457519}
+gap 0 different shallow 158 73078.84
+gap 0 different unknown 29 10359.788
+gap 0 outside other 5 41.379
+gap 0 outside shallow 45 5296.574
+gap 0 outside unknown 1840 33856.101
+gap 0 same other 1134 25515.544
+gap 0 same shallow 30 875.747
+gap 0 same unknown 5711 56062.329
+gap 1 different other 1 58.768
+gap 1 different shallow 186 78220.408
+gap 1 different unknown 10 4388.275
+gap 1 outside other 19 696.843
+gap 1 outside shallow 35 4457.536
+gap 1 outside unknown 976 9994.83
+gap 1 same other 1534 43261.861
+gap 1 same shallow 61 2451.043
+gap 1 same unknown 6673 60460.724
+Shallow between dives (tag, segment, 0 down/1 up) [('sw08_152a', 5, 0), ('sw08_152a', 5, 0), ('sw08_152a', 5, 0), ('sw08_152a', 5, 0), ('sw08_152a', 5, 1), ('sw08_152a', 5, 1), ('sw09_141a', 2, 1), ('sw09_141a', 5, 0)]
+Common tags, UTC groups 32 23
+Shallow stress contrast (pp) 13.357976606720005
+segment tags, units, missing 32 237 [] down, up, difference (pp) [26.9796487 45.0126424 18.0329936]
+Contributions (pp) ('same', 'different', 'outside') [19.1408471 -3.294778   2.1869245]
+archive tags, units, missing 32 437 [] down, up, difference (pp) [17.2414137 37.8852624 20.6438488]
+Without longest (pp) 14.433642641114966
+minus5 tags, units, missing 32 437 [] down, up, difference (pp) [17.2429821 37.8651504 20.6221683]
+plus5 tags, units, missing 32 437 [] down, up, difference (pp) [16.9049814 37.875773  20.9707916]
+listed tags, units, missing 8 87 [] down, up, difference (pp) [13.9026611 34.1305976 20.2279365]
+2005-07-18 2005-07-19 sw05_199b pp [9.7893019 9.7893019 0.       ]
+2008-05-31 2008-06-01 sw08_152a pp [-8.2683198 -6.5541629  1.7141569]
+2009-05-21 2009-05-21 sw09_141a pp [16.2436065  8.3705885 -7.8730179]
+2009-05-22 2009-05-23 sw09_142a pp [35.2444173 34.0692522 -1.1751651]
+2009-06-02 2009-06-03 sw09_153a pp [-5.194228   3.1163437  8.3105717]
+2009-06-09 2009-06-09 sw09_160a pp [16.6938042 17.4888911  0.7950869]
+2010-05-27 2010-05-28 sw10_147a pp [ 7.4136981  5.5370188 -1.8766793]
+2010-05-29 2010-05-29 sw10_149a pp [1.6306153 3.0850009 1.4543855]
+2010-05-30 2010-05-31 sw10_150a pp [ 5.7204075  2.5218503 -3.1985572]
+2016-05-05 2016-05-06 sw16_126a pp [15.1444395 30.8731351 15.7286956]
+2016-05-09 2016-05-09 sw16_130a pp [-0.2058888  0.513995   0.7198838]
+2016-05-10 2016-05-10 sw16_131a pp [-17.1170611  20.8212864  37.9383475]
+2016-05-13 2016-05-16 sw16_134a,sw16_134b,sw16_135a,sw16_136a pp [ 1.9250879 12.5726314 10.6475435]
+2017-06-29 2017-06-30 sw17_180a pp [11.729309   8.2679919 -3.4613171]
+2017-07-01 2017-07-02 sw17_182b pp [-8.7637534  6.1561208 14.9198742]
+2017-07-05 2017-07-06 sw17_186a,sw17_186b pp [ 37.7047517  25.473323  -12.2314287]
+2017-07-07 2017-07-08 sw17_188a pp [33.1216865 26.7658638 -6.3558227]
+2017-07-10 2017-07-11 sw17_191a pp [23.6572241 22.2015201 -1.455704 ]
+2019-08-29 2019-08-30 sw19_241a pp [24.742224  25.6045304  0.8623064]
+2019-09-02 2019-09-03 sw19_245a pp [22.6513465 20.3170216 -2.3343249]
+2019-09-05 2019-09-06 sw19_248b pp [ 53.9289273  31.3104924 -22.6184349]
+2019-09-10 2019-09-13 sw19_253b,sw19_253c,sw19_254a,sw19_255c,sw19_255b pp [29.9800032 38.3294478  8.3494446]
+2019-09-16 2019-09-17 sw19_259a,sw19_259b pp [52.942084  48.7313541 -4.2107299]
+Segment, archive, change (pp) [18.0329936 20.6438488  2.6108551]
+Delete one group min/max (pp) [15.7057209 17.3687378  1.4627568] [20.334123  21.7968798  3.6003407]
+Group bootstrap limits (pp) [ 8.9635609 12.8248372 -2.4863295] [26.2453807 27.6097229  6.6872668]
+Archive rule passes
+Counts {('units', 0): 237, 'flagged': 677, ('units', 1): 437, ('crossed', 0): 187, ('shallow', 0): 158, ('crossed', 1): 197, ('shallow', 1): 186}
+Method, tags, descent, ascent, contrast 0 32 0.26979648739732154 0.45012642362385147 0.18032993622652993
+Method, tags, descent, ascent, contrast 1 32 0.17241413661359306 0.37885262432586625 0.2064384877122732
+Stress contrast 0.13357976606720007

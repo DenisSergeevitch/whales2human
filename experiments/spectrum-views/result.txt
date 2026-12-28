@@ -1,0 +1,38 @@
+file 1 screen events3_4_5 candidates absent multiple unique kept no_donor queries unique_marks unique_donors
+short 17 639 751 536 62 62 0 0 0 0 0 0 0
+short 13 639 751 536 62 62 0 0 0 0 0 0 0
+regular 17 639 751 536 3 1 0 2 2 2 0 0 0
+regular 13 639 751 536 3 1 0 2 2 2 0 0 0
+file 5 screen events3_4_5 candidates absent multiple unique kept no_donor queries unique_marks unique_donors
+short 17 899 815 858 104 104 0 0 0 0 0 0 0
+short 13 899 815 858 104 104 0 0 0 0 0 0 0
+regular 17 899 815 858 0 0 0 0 0 0 0 0 0
+regular 13 899 815 858 0 0 0 0 0 0 0 0 0
+file 9 screen events3_4_5 candidates absent multiple unique kept no_donor queries unique_marks unique_donors
+short 17 933 838 1043 205 205 0 0 0 0 0 0 0
+short 13 933 838 1043 205 205 0 0 0 0 0 0 0
+regular 17 933 838 1043 0 0 0 0 0 0 0 0 0
+regular 13 933 838 1043 0 0 0 0 0 0 0 0 0
+file 13 screen events3_4_5 candidates absent multiple unique kept no_donor queries unique_marks unique_donors
+short 17 923 867 1073 182 182 0 0 0 0 0 0 0
+short 13 923 867 1073 182 182 0 0 0 0 0 0 0
+regular 17 923 867 1073 0 0 0 0 0 0 0 0 0
+regular 13 923 867 1073 0 0 0 0 0 0 0 0 0
+file 17 screen events3_4_5 candidates absent multiple unique kept no_donor queries unique_marks unique_donors
+short 17 1140 1045 1157 53 53 0 0 0 0 0 0 0
+short 13 1140 1045 1157 53 53 0 0 0 0 0 0 0
+regular 17 1140 1045 1157 0 0 0 0 0 0 0 0 0
+regular 13 1140 1045 1157 0 0 0 0 0 0 0 0 0
+support short 17 pulse5 0 0
+support short 17 pulse10 0 0
+support short 17 early5 0 0
+support short 13 pulse5 0 0
+support short 13 pulse10 0 0
+support short 13 early5 0 0
+support regular 17 pulse5 0 0
+support regular 17 pulse10 0 0
+support regular 17 early5 0 0
+support regular 13 pulse5 0 0
+support regular 13 pulse10 0 0
+support regular 13 early5 0 0
+primary abstain

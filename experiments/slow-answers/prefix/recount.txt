@@ -1,0 +1,22 @@
+different pairs AMAR511.20220609T100110Z clear at 100.7 300.5
+{'two clear': 32, 'any hit': 6, 'same pair': 5}
+stamp first-date clear A5 last D B B-earlier Bcheck drop-first mask
+20220502T180110Z 1 0 317.126 325.191 328 340.03 340.03 1 beyond 0
+20220513T200110Z 1 1 125.688 145.143 148 105.83 105.83 1 already 0
+20220605T012110Z 1 0 408.727 408.727 412 404.88 397.58 1 lost 0
+20220609T100110Z 1 0 94.05 110.695 114 100.67 94.57 1 lost 0
+20220812T180110Z 1 1 205.454 205.454 208 228.55 201.65 0 - 0
+20220813T194110Z 1 0 83.939 88.687 92 104.23 104.23 1 later 0
+20220903T220110Z 1 1 unresolved 289.75
+20221011T210110Z 1 0 unresolved 427.75
+20230531T200138Z 0 0 217.901 224.906 228 193.2 173.9 1 already 0
+20230706T084138Z 1 1 68.407 72.362 75 74.75 68.85 1 later 0
+20230802T200138Z 1 0 47.122 47.122 50 71.88 71.88 1 later 0
+20230807T170138Z 0 0 135.574 139.93 143 127.58 127.58 1 already 0
+20230913T172138Z 1 0 unresolved 205.21
+20240622T000124Z 1 0 503.706 509.726 513 485.03 485.03 1 already 0
+20240725T170124Z 1 0 73.926 73.926 77 56.23 56.23 1 already 0
+20240729T190124Z 1 0 167.688 175.145 178 174.26 174.26 1 lost 0
+20240812T112124Z 1 1 91.949 91.949 95 90.79 90.79 1 later 0
+20240819T140124Z 1 0 40.843 45.281 48 69.66 69.66 1 lost 0
+{'prior A unknown': 15, 'hits': 18, 'clear': 5, 'date-first': 16, 'prior D unknown': 5, 'delete beyond': 1, 'newly later': 2, 'by fifth': 7, 'date by fifth': 5, 'by last': 9, 'date by last': 7, 'by D': 10, 'date by D': 8, 'later': 5, 'date later': 5, 'both': 4, 'date both': 4, 'clear later': 1, 'date clear later': 1, 'clear both': 0, 'date clear both': 0, 'delete already': 5, 'delete lost': 4, 'delete later': 4, 'prior A other': 2}

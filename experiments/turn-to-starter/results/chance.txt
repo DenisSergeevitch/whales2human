@@ -1,0 +1,2 @@
+odd weeks, no click before round the first click, 18 dB or louder: 58, a faint train before 22%. Drawn again 20000 times: less than 35% in 98.7%
+odd weeks, no click before round the mean direction, 18 dB or louder: 56, a faint train before 23%. Drawn again 20000 times: less than 35% in 97.6%

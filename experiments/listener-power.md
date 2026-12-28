@@ -144,3 +144,5 @@ The first command is the frozen script on the first table and still prints the f
 [Plan](listener-power-plan.md) · [Corrected dispositions and quotations](listener-power-rows-reviewed.csv) · [First table](listener-power-rows.csv) · [#955](https://github.com/DenisSergeevitch/whales2human/pull/955) (unmerged) · [T-89](../theories/failed/positive-control.md)
 
 **Note, 24 December 2026.** [T-2642](../theories/current/largest-hidden-effect.md) went back to the coda tables and the depth records to get what the published pages could not give: an upper limit for each act of a listener, tried on planted answers first. Two of four acts can be bounded.
+
+**Later, by dates.** This audit warned that treating cases as independent is optimistic. [T-2779](../theories/current/one-scale.md) puts a number on it for 44 tests on calls: a link of x3.91 is found in 80% of tries by 26 of them if every case stands by itself, and by 9 if whole dates are the unit. *Added 2026-12-25 in [#2779](https://github.com/DenisSergeevitch/whales2human/pull/2779).*

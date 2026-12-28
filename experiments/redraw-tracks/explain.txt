@@ -1,0 +1,23 @@
+switch VAC2018-510 20190416T222139Z 210 0
+pre votes 41 41 echo changes 4 frozen echo gap 0
+pace and last earlier wait 0.324158 0.166306
+qualifying gaps, start relative to a, follow-up capped at +18 s
+fixed +1.94569 for 4.77512 s refitted none
+added / lost within edit 2 0
+added marks and angle range (degrees) 2 3.1333 3.9973
+relative time, angle, sufficient, necessary +2.8183 3.9973 1 1
+relative time, angle, sufficient, necessary +6.2326 3.1333 0 0
+additions sufficient alone / necessary alone 1 1
+case counts and marks summed over separate interventions
+cases 48
+cases with different echoes 11
+changed pre support 7
+different echoes 87
+raw added 13
+raw changed 9
+raw lost 4
+switches 1
+switches with echo flags frozen 1
+thinned added 13
+thinned changed 9
+thinned lost 4

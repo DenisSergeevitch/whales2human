@@ -1,0 +1,20 @@
+Tags: short, incomplete, unparseable, longer, unsafe five, eligible five
+sw090a 2 0 0 38 0 294
+sw090b 3 0 0 49 0 245
+sw091a 1 0 0 20 0 98
+sw091b 0 0 0 12 0 118
+sw119a 2 0 0 4 0 89
+sw119b 2 0 0 5 1 86
+Roster eligible, unique, parent, selected 366 366 246 136
+intact tag references compulsory kept unlisted
+loss tag side target_edges forced kept single_forced vulnerable_queries still_vulnerable
+intact sw119 86 76 76 0
+loss sw119 A 0 0 0 0 0 0
+loss sw119 B 0 0 0 0 0 0
+intact sw090 216 195 195 0
+loss sw090 A 9 2 0 0 2 0
+loss sw090 B 9 2 0 0 3 0
+intact sw091 64 59 59 0
+loss sw091 A 15 1 0 0 2 0
+loss sw091 B 15 1 0 0 1 0
+pass True

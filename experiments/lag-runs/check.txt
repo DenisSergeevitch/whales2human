@@ -1,0 +1,8 @@
+128 synthetic role and skip patterns agree
+links, unique, groups, alternative lags 461 455 45 15
+scored, malformed, short, tie 194 0 257 4
+scored, malformed, short, tie 197 1 257 0
+shared targets 192 forward only 2 reverse only 5
+forward 194 targets, 620 scores compared, gains +0.0097551 +0.0947104 +0.2963455
+reverse 197 targets, 637 scores compared, gains +0.0141946 +0.0981234 +0.2918575
+primary roles, multiplicities, scores and gains agree within 1e-8

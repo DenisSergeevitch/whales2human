@@ -1,0 +1,14 @@
+sign -1 shift 0 interval_s 115.0
+depth A B S, min AB V, max AB, max speed A B S, max accel A B S
+1.181979500 0.465838753 1.382020521 4.916155462 4.984146324 19.340928496 1.638755047 1.743628560 1.723189910 1.969999387 1.498420032 1.800007163
+pressure A B 0.790318872 0.805985236
+endpoint margins m 0.906622452 0.052107394
+credited max local error ms 0.481631616 max discrepancy m 0.167407298 rank 48 emission bracket endpoints m 0.167421905
+other slack m 0.171621304 min emission gap ms 11.068924591
+sign 1 shift 0 interval_s 115.0
+depth A B S, min AB V, max AB, max speed A B S, max accel A B S
+1.025097333 0.446735721 1.127542384 6.097220765 4.986526317 19.537600763 1.904909100 1.884029168 2.008936807 1.738109612 1.418573723 1.742659520
+pressure A B 0.671684281 0.565597886
+endpoint margins m 0.573396963 0.160396701
+credited max local error ms 0.445532473 max discrepancy m 0.174307962 rank 16 emission bracket endpoints m 0.174361882
+other slack m 0.269284549 min emission gap ms 11.069908602

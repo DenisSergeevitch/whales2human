@@ -1,0 +1,8 @@
+question 1 without double trains: clear 8 of 11, usual 68%, share of sperm whales 1.09 (0.48 to 2.38): UNDECIDED
+test C, before 1 January 2020 at VAC2019-510: double 1 of 1
+test C, all others: double 68 of 79
+slow: spacing under 2.2 ms in 0 of 112 clear trains
+usual: spacing under 2.2 ms in 1 of 163 clear trains
+recordings listed by T-3642 with a slow train in our count: 35, with a double one: 30
+unopened recordings of test D: double 88 of 102 trains, one a day
+double trains found in all: 238 on 133 days

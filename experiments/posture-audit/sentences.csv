@@ -1,0 +1,118 @@
+id,page,study,pull_request,owner,kind,first_version,words,published,repaired
+0321,theories/current/motion-context.md,T-921,#921,weals-theater,verdict,no,Retire the three broad transfer claims,"Return, least gain over a control: -.00085 on the original tags and -.00015 on the alternate ones","+.00006 and +.00056, so open by the letter"
+0321,theories/current/motion-context.md,T-921,#921,weals-theater,verdict,no,Retire the three broad transfer claims,"Cross, least gain over a control: +.00038 on the original tags and -.00159 on the alternate ones","+.00018 and +.00047, so open by the letter"
+0217,theories/failed/hydrocue.md,T-756,#756,weals-theater,limit,no,2.02% saving then 5.20% loss,"H3 saves 2.02% on the first dates, 2% asked, and loses 5.20% on the later ones",saves .85% and .40%
+0401,theories/failed/pitch-phase.md,T-408,#408,9yocat-rgb,limit,no,The gain rose to +.0118 on 114,"gain .0118 on the first dates without disputed calls, .01 asked",+.0002
+2021,theories/current/quorum-descent.md,T-1416,#1416,meowfield,limit,no,Secondary B: not descending,"saves -.00123, .01 asked","+.01150, with a slope against the idea in every fold as before"
+0438,theories/failed/rare-turn.md,T-369,#369,Takexito,limit,no,299 | 51 | +0.00049,"+.00049, above zero asked, in two rows of the table made after the score",-.01385 and -.01397
+1198,theories/failed/rhythm-disruption.md,T-874,#874,felixjkee,limit,no,Positive slope in at least 5 of 6 folds: **5 of 6**,"slopes above zero in 5 of 6 folds, 5 asked",4 of 6: 085a and 106a below
+0520,theories/failed/second-sensor.md,T-426 second sensor,#427,vezmenov,limit,no,Both fail the score rule,"the later gain of the forecast of a joint delay -.00153, above zero asked",+.00450. The earlier one stays below zero
+0585,theories/current/step-radius.md,T-916,#916,weals-theater,limit,no,Future minus earlier,"95% range of the gain over the earlier one +.000016 to +.003729, above zero asked",-.001048 to +.004636
+0595,theories/current/stretch.md,T-212,#212,Waland2,limit,no,Dropping dates in table order left −0.009°,"one of three dates left out turns the saving into a loss, -.0085, none may","+.0118, and the other two save as well"
+0028,theories/failed/axis-order.md,T-670,#670,weals-theater,sentence,no,"On 085a the added cue helped (0.313494 to 0.313228), but on 097a error rose from 0.467937 to 0.469306","085a .313494 to .313228, 097a .467937 to .469306","085a .311783 to .312032, 097a .470177 to .468173: the other way round"
+0028,theories/failed/axis-order.md,T-670,#670,weals-theater,sentence,no,"The paired date bootstrap interval was [−0.000809, −0.000126]",-.000809 to -.000126,"-.001045 to +.000263, so it holds zero"
+3004,theories/failed/belly-up.md,T-1908,#1908,boris-timofeenko,sentence,no,"The closer the comparison is kept within one dive, the smaller the difference","+2.5%, +1.9% and +1.5%","+3.5%, +4.2% and +3.0%. It is about roll, so this is open"
+0061,theories/current/caller-own-turn.md,T-1938,#1938,aklto,sentence,no,which is why the rotation null centres above zero (+0.82),+.82,-1.29
+0061,theories/current/caller-own-turn.md,T-1938,#1938,aklto,sentence,no,gained about as much as the real coda (+3.57 against +2.83),+3.57 against +2.83,+3.82 against +1.67
+0064,theories/current/caller-own-turn.md,T-1938,#1938,aklto,sentence,no,randomly placed labels earn +1.02 of the +2.83,+1.02 of +2.83,-.78 of +1.67
+0076,theories/failed/click-edge.md,#1820,#1820,ormeilu,sentence,no,+.000366 with a 1.5 s gap,+.000366,-.00247
+0088,theories/failed/coda-1134.md,T-1134,#1134,weals-theater,sentence,no,Only 078 improved and that gain fell below 0.002,078 +.001149 and 090 -.000594,"-.004448 and +.006023, so only 090 improves, and by more than .002"
+1043,theories/current/coda-1380.md,T-1380,#1380,weals-theater,sentence,no,The update also lost to B's own history on both better supported dates,29 April 2014 .5457 against .5251,".5341 against .5436, so on one"
+1059,theories/failed/coda-1536.md,T-1536,#1536,weals-theater,sentence,no,against B alone on two dates,31 March 2015 .6423 against .6383,".6319 against .6412, so on one"
+1063,theories/failed/coda-1547.md,T-1547,#1547,weals-theater,sentence,no,The update raised loss on two dates versus shared history and two versus B alone,"19 March 2015 .2673 against .2696 for B alone, 29 April 2014 .2409 against .2394 shared",".2504 against .2409, and .2497 against .2506: one date versus shared history and all three versus B alone"
+0140,theories/failed/crest.md,T-683,#683,weals-theater,sentence,no,"[−.000495,+.000174] for the planned sign",-.000495 to +.000174,"-.000638 to -.000005, so it no longer holds zero"
+0140,theories/failed/crest.md,T-683,#683,weals-theater,sentence,no,The mean cue slopes were −.007707 and +.001164,the second one +.001164,-.001977
+0155,theories/failed/depthcurve.md,T-728,#728,weals-theater,sentence,no,The role change reduced error by **0.25% on 563 starts and 1.31% on 208 later starts**,+.2524% and +1.3085%,-.0489% and +1.6434%
+0155,theories/failed/depthcurve.md,T-728,#728,weals-theater,sentence,no,**-3.11% to +4.83%**,one later date left out at a time gives -3.11% to +4.83%,+.52% to +1.99%
+0164,theories/failed/dialect-turn.md,T-329,#329,Waland2,sentence,no,"when no other click was marked between them (374, −.00071)","savings ""stayed negative"", -.00071",+.00005
+0164,theories/failed/dialect-turn.md,T-329,#329,Waland2,sentence,no,Reversing the four gaps saved −.00011,-.00011,+.00039
+0164,theories/failed/dialect-turn.md,T-329,#329,Waland2,sentence,no,Shifting the motion clock −1 or +1 s saved −.00056 or +.00327,-.00056 with the clock moved by -1 s,+.00005
+2007,theories/failed/dive-map.md,T-2377,#2377,eugeneasib,sentence,no,the full model won 7/13 (55.33% by date and tag),.5533 against .5933 with motion alone,.5667 with both
+0176,theories/failed/even-pitch.md,T-1361,#1361,SergeyRolich,sentence,no,"Error fell from 8.762° to 8.692°, still above holding at 8.627°","8.762 to 8.692, holding 8.627","8.851 to 8.476, holding 8.733, so it falls below"
+0190,theories/failed/fifth-rank.md,T-1044,#1044,Waland2,sentence,no,Removing 061b and refitting gave −0.12% early,-.12%,+.06%
+0190,theories/failed/fifth-rank.md,T-1044,#1044,Waland2,sentence,no,Moving all sensor windows 12 seconds earlier gave −0.22% and −0.32%,-.32% on the later dates,+1.63%
+0210,theories/failed/heard-coda-surfacing.md,T-1174,#1174,aklto,sentence,no,The only positive value comes from deleting 2014-04-16,+.000049,-.000078
+0212,theories/failed/heard-coda-surfacing.md,T-1174,#1174,aklto,sentence,no,"In the recount, deleting 2015-03-26 leaves 2/7 dates positive, against 1/7 in the scorer",2 of 7 and 1 of 7,4 of 7 in both
+0216,theories/failed/hydroaxis.md,T-758,#758,weals-theater,sentence,no,0.013% saving then 0.56% loss,.013% saved,-.001%
+0217,theories/failed/hydrocue.md,T-756,#756,weals-theater,sentence,no,"0.61% / 0.14% saving, larger at the earlier time",+.612% and +.136%,-.781% and -1.268%
+0242,theories/failed/incoming-rotation.md,T-688,#688,ormeilu,sentence,no,and on five of seven earlier dates,"31 March 2015 .23262 with the caller label, .23294 without",".23241 and .23238, so on six"
+0250,theories/failed/intervening.md,T-800,#800,Waland2,sentence,no,Negative values mean worse forecasts,"the frozen forecast on the first dates and two of its variants lose, -3.307%, -1.847% and -2.568%","+.570%, +.930% and +.208%"
+0252,theories/failed/intervening.md,T-800,#800,Waland2,sentence,no,"With clipping, absolute error in degrees was 2.80 vs 2.86 early",2.80 against 2.86,2.992 against 2.989
+0262,theories/failed/label-dispute.md,T-674,#674,weals-theater,sentence,no,Omitting one date score at a time gave gains from −0.000016 to +0.001459,-.000016 to +.001459,+.000003 to +.001475
+0268,theories/failed/later-motion.md,T-276,#276,TeaOwl,sentence,no,raised mean squared log error from .50855 to .51849,.50855 to .51849,".515220 to .515217, so it changed nothing"
+0268,theories/failed/later-motion.md,T-276,#276,TeaOwl,sentence,no,gave .491589 vs .496723,".491589 against .496723, a loss",".496007 against .493978, a gain"
+0269,theories/failed/later-motion.md,T-276,#276,TeaOwl,sentence,no,Removing possible other-tag matches turns that into a loss of .00511 on 27,-.00511,+.00602
+0490,theories/current/left-roll.md,T-1838,#1838,boris-timofeenko,sentence,no,Without them the tags differ no more than chance allows,p .1185,"p .0472. It is about roll, so this is open"
+6023,theories/failed/level-pitch.md,T-618,#618,SergeyRolich,sentence,no,"was +5.806°, so sufficiently small reductions would help there",+5.806,-.895
+0287,theories/failed/listener-clock.md,F05 audit,#169,Waland2,sentence,no,Deleting one date and refitting gives S19A savings −.000215 to +.001382,the least one -.000215,"+.000281, and none is below zero"
+0291,theories/failed/local-motion.md,T-620,#620,TeaOwl,sentence,no,Only removing March 31 reverses the contrast,+.01399 without it,"-.00204, so none does"
+0321,theories/current/motion-context.md,T-921,#921,weals-theater,sentence,no,error fell from .096624 to .095771,"the first gap against history, one opening for each P: .095771 against .096624",".111491 against .109960, so it rises"
+0321,theories/current/motion-context.md,T-921,#921,weals-theater,sentence,no,The other three cues still lost to history on alternate tags,Return .115114 against .114986,.128601 against .130494
+0322,theories/current/motion-context.md,T-921,#921,weals-theater,sentence,no,still loses to substitution on original tags (.160452 vs .159616),.160452 against .159616,.156257 against .156307
+0328,theories/current/motion-transfer-test.md,T-936,#936,weals-theater,sentence,no,training still hurt the 13 May forecast (.211990 versus .210884),.211990 against .210884,.208951 against .209121
+2015,theories/failed/overlap-packing.md,#2089,#2089,alexalexalex333000-ctrl,sentence,no,Each date lost ground,19 March 2015 -.000498,+.000180
+0381,theories/current/paired-turn-cue.md,T-341,#341,ildarshidullin-png,sentence,no,The .000188 gain rests entirely on 090,.181519 to .181331,".167517 to .168569, a loss"
+0381,theories/current/paired-turn-cue.md,T-341,#341,ildarshidullin-png,sentence,no,Dropping 078 gave .262415 → .262133,.262415 to .262133,".239158 to .240737, a loss"
+0399,theories/failed/path-rivals.md,T-976,#976,weals-theater,sentence,no,Pitch drift and pitch replay also beat history on average,pitch replay 2.7660 to 2.7291,"2.8066 to 2.8102, so only pitch drift does"
+0408,theories/failed/pitch-cycles.md,pitch-cycles,#96,SeiOkami,sentence,no,the same predictions improved by just **0.27%** (0.056529 to 0.056379),.056529 to .056379,".056853 to .057019, so they got worse"
+0421,theories/failed/pulse-turn-5s.md,pulse-turn-5s,#85,khakhulin,sentence,no,yet error **rose 0.043%**,+.043% error,-.301%
+0421,theories/failed/pulse-turn-5s.md,pulse-turn-5s,#85,khakhulin,sentence,no,Holding both dates of the same named wearer out together raised error 0.177%,+.177% error,-.208%
+0427,theories/failed/rare-turn.md,T-369,#369,Takexito,sentence,no,Without 2016-05-12 the later gain is +0.0064,+.0064,-.0028
+0454,theories/failed/recipient-pitch.md,T01 recipient-pitch,#30,weals-theater,sentence,no,Substituting the last available instrument per date left a small positive gain,+.165,-.065
+0497,theories/failed/recipient-roll.md,T-31,#31,levdikpavel,sentence,no,Adding the other voice's tempo made the five-second forecast slightly worse,-.00506,+.00056
+0497,theories/failed/recipient-roll.md,T-31,#31,levdikpavel,sentence,no,"Removing the one forecast with a disputed start in its history (2095, prior row 2093) gave .25886 → .26440",.25886 to .26440,".24029 to .23969. It is about roll, so this is open"
+0462,theories/failed/recipient-turn.md,T-13,#13,KarimovDev,sentence,no,That 0.075° saving,+.075,-.055
+0478,theories/failed/reversal.md,#1089,#1089,admitricks,sentence,no,any positive gain needs a weight below 1.010%,1.010%,"-9.856%, so no weight gains"
+0493,theories/failed/righting.md,T-666,#666,weals-theater,sentence,no,"The cue improved on a more elaborate movement and call-history model on all six dates, 66.19 to 57.42",66.19 to 57.42,"59.18 to 59.30, so it does not. It forecasts the roll itself, so this is open"
+0493,theories/failed/righting.md,T-666,#666,weals-theater,sentence,no,**Holding bank constant beat the forecast with the acoustic cue**,56.15 against 57.42,"59.85 against 59.30, so it does not. It forecasts the roll itself, so this is open"
+0493,theories/failed/righting.md,T-666,#666,weals-theater,sentence,no,"Omitting FORK leaves just 30 trials, gain −7.83%",-7.83%,"+5.60%. It forecasts the roll itself, so this is open"
+0498,theories/failed/roll-return.md,T-536,#536,weals-theater,sentence,no,Repeating recent movement still beat that augmented model,.9920 against 1.0877,".8746 against .7133. It is about roll, so this is open"
+0498,theories/failed/roll-return.md,T-536,#536,weals-theater,sentence,no,246 cases give −.002154 forward,-.002154,"+.001160. It is about roll, so this is open"
+3051,theories/current/scan-step.md,T-1894,#1894,boris-timofeenko,sentence,no,Where the nose swings back it is no weaker,"one way -0.71, swinging back -0.90",-1.04 and -0.82
+3055,theories/current/scan-step.md,T-1894,#1894,boris-timofeenko,sentence,no,but one whale of the three carries it,"-.13, -1.63 and +.06","-.88, -.88 and +.06, so two do"
+0511,theories/failed/search-jitter.md,T-568,#568,Oyshoboy,sentence,no,ran from −.003680 to −.000189,-.003680 to -.000189,"-.003687 to +.000087, so it holds zero"
+0513,theories/failed/search-return.md,T-496,#496,Waland2,sentence,no,Removing one date and refitting changed savings to between −0.0069% and +0.0386%,-.0069% to +.0386%,"-.0779% to -.0072%, so all lose"
+0516,theories/failed/search-reversal.md,T-527,#527,Oyshoboy,sentence,no,Gains remained negative (−.000132 and −.003321),-.000132,+.000103
+0516,theories/failed/search-reversal.md,T-527,#527,Oyshoboy,sentence,no,Omitting one scored date without refitting gave −.000640 to −.000090,-.000640 to -.000090,-.000649 to +.000269
+0520,theories/failed/second-sensor.md,T-426 second sensor,#427,vezmenov,sentence,no,Gains +.01075 and +.02963,pitch alone gains +.02963 on the later dates,-.00064
+0520,theories/failed/second-sensor.md,T-426 second sensor,#427,vezmenov,sentence,no,gains −.02643 and −.00219,-.00219 on the later dates,+.00210
+0546,theories/current/side-roll.md,T-525,#525,Oyshoboy,sentence,no,positive only without 078a and 085a,highest gain with one wearer left out +.0040,-.0027
+0556,theories/failed/small-caller-rise.md,T-1587,#1587,aklto,sentence,no,0/3 every time,without 19 March 2015 0/3 dates gain,2/3
+7045,theories/failed/small-caller-rise.md,T-1587,#1587,aklto,sentence,no,"(2/3 positive: +0.0326, +0.0102; 2015-03-02 −1.9233)",+.0326 and +.0102,"-.0710 and +.0058, so 1/3"
+7045,theories/failed/small-caller-rise.md,T-1587,#1587,aklto,sentence,no,"364 anchors, 67 S=1, gain −0.1604 (1/4), coefficient +0.05 m","-.1604 (1/4), +.048 m","-.1286 (3/4), -.035 m"
+0562,theories/current/spectral-entry.md,T-58,#58,vezmenov,sentence,no,Savings ranged from −.000618 to +.000096 after dropping one test date from the mean,-.000618 to +.000096,"-.000669 to -.0000002, so all lose"
+0567,theories/failed/spectral-order-turn.md,#1788,#1788,ormeilu,sentence,no,Repeating B's last turn beat both forecasts overall,.5462 against .5520 and .5626,.5545 against .5090 and .5144
+0595,theories/current/stretch.md,T-212,#212,Waland2,sentence,no,only one date lost,31 March 2015 -.0171,"+.0237, so none did"
+0600,theories/current/stroke-pause.md,T-426,#426,Takexito,sentence,no,"gives +0.093, 95% +0.008 to +0.173",range over dives +0.0077 to +0.173,"-0.0217 to +0.147, so it holds zero"
+0621,theories/current/swing.md,T-572,#572,Oyshoboy,sentence,no,All three rising cases lost (mean gain −0.428°),"3 cases, -.428","4 cases, +.844"
+0639,theories/failed/three-click-pitch.md,T-336,#336,PureTuber,sentence,no,Error fell from 0.01957 to 0.01772 across three dates,.01957 to .01772,.01410 to .01428
+1251,theories/failed/tilt-mismatch.md,T-1329,#1329,SeiOkami,sentence,no,The sign flips without the single case on 134a,-.006145 to +.000259 with one later date left out,"-.002471 to -.000137, so it flips no more"
+1251,theories/failed/tilt-mismatch.md,T-1329,#1329,SeiOkami,sentence,no,"119b and 090b, gave −.007348 development and −.002237 later",-.002237 later,+.002068
+1251,theories/failed/tilt-mismatch.md,T-1329,#1329,SeiOkami,sentence,no,−.005417 and −.002086,with the clock .1 s back or ahead -.005417 and -.002086 later,-.005349 and +.001247
+5024,theories/failed/turn-excess.md,T-1307,#1307,SeiOkami,sentence,no,seconds earlier gave a **.322% gain**,+.322%,-.007%
+5024,theories/failed/turn-excess.md,T-1307,#1307,SeiOkami,sentence,no,Relative savings were +.023% and −.155% early,+.023% and -.155%,-.115% and +.001%
+0654,theories/current/turn-path.md,T-429 turn path,#453,weals-theater,sentence,no,cutting that simpler forecast gave a small loss (−0.000037 gain),-.000037,+.000234
+0653,theories/failed/turn-reversal.md,T-103,#103,SeiOkami,sentence,no,gave a **2.58%** improvement,+2.584%,-.412%
+0653,theories/failed/turn-reversal.md,T-103,#103,SeiOkami,sentence,no,Refitting without 16 April left a **0.043%** gain,+.043%,-.447%
+2032,theories/failed/turns-motion.md,T01 turns-motion,#1378,unomat20b,sentence,no,"The pair gain of 0.68% is below 2%, with two winning days","+0.6840%, two of three days","-1.0860%, one of three"
+0671,theories/failed/unanswered-turn.md,unanswered-turn,#1943,aklto,sentence,no,unanswered minus answered is positive in 5 of 9,5 of 9,4 of 9
+7000,theories/failed/buzz-braking.md,T-300,#300,lazarevtill,sentence,yes,against 100/136 in April. Nine April blanks,"100 of 136, nine blanks","108 of 136, five blanks"
+1047,theories/failed/coda-1431.md,T-1431,#1431,weals-theater,sentence,yes,B's own history won on every date,19 March 2015 too,"not on 19 March 2015, .568 against .547"
+1051,theories/failed/coda-1482.md,T-1482,#1482,weals-theater,sentence,yes,The update lost to shared history twice,"twice, mean loss .41586 against .41111","once, .45715 against .45886, a gain of .0017 where .002 asked"
+0134,theories/current/course-again.md,T-2421,#2421,Danikanik,sentence,yes,"Only 100a/b is free of it: +.25, p = .042","+.25, p .042","+.18, p .074"
+0035,theories/failed/earlier-state.md,#1810,#1810,ormeilu,sentence,yes,Movement added .000366,+.000366,-.0025
+0307,theories/current/minimal-vowels.md,#1312,#1312,dshvedov,sentence,yes,"Two disjoint pairs, both from Fork in one recording",two pairs,"a third one on 31 March 2015, rows 2001 and 2016. The planned screen still fails"
+0323,theories/failed/motion-links.md,T-966,#966,weals-theater,sentence,yes,The training median beat all 16 forecasts,16 of 16,"15 of 16. The other one is about roll, so this is open"
+0331,theories/failed/offbeat.md,T-186,#186,Waland2,sentence,yes,saved **0.40 ms** on seven dates,".40 ms, 10 asked",.61 ms
+0332,theories/failed/offbeat.md,T-186,#186,Waland2,sentence,yes,**8.52 ms** on a separate date,8.52 ms,"10.29 ms, 10 asked"
+0493,theories/failed/righting.md,T-666,#666,weals-theater,sentence,yes,That 13.26% reduction depended on the model,13.26%,"-.21%. It forecasts the roll itself, so this is open"
+0513,theories/failed/search-return.md,T-496,#496,Waland2,sentence,yes,cut prediction error by **0.018%**,+.018%,-.029%
+0513,theories/failed/search-return.md,T-496,#496,Waland2,sentence,yes,All four fits predicted *less* turning after a return,four of four,two of four
+0563,theories/failed/spectral-glide.md,T-644,#644,ormeilu,sentence,yes,raised average error slightly,.5601 to .5606,".5160 to .5150, 2% asked"
+0563,theories/failed/spectral-glide.md,T-644,#644,ormeilu,sentence,yes,Repeating the other whale's last turn beat both models,.5462 against .5601 and .5606,".5545 against .5160 and .5150, so both models beat it"
+0613,theories/current/surface-opening.md,#1590,#1590,aklto,sentence,yes,The primary later gain is positive but tiny,+.0020,-.0039
+0642,theories/failed/tilt-side.md,T-940,#940,weals-theater,sentence,yes,A 1.11% improvement,mean loss .18530 to .18325,".18221 to .18335, so it grows"
+1257,theories/current/turn-path.md,T-429 turn path,#453,weals-theater,sentence,yes,The 10% cut did not improve the calibrated forecast,-.0006 of .169,+.0001 of .169
+0653,theories/failed/turn-reversal.md,T-103,#103,SeiOkami,sentence,yes,reduced date-balanced probability error by **0.76%**,+.76%,-.43%
+0670,theories/failed/unanswered-turn.md,unanswered-turn,#1943,aklto,sentence,yes,the wearer's heading changed over the next 30 s by +2.1° more,+2.1,-1.3
+6136,theories/failed/vertical-persistence.md,T01 vertical-persistence,#2034,Nafarion,sentence,yes,**0/17 on each side**,0 of 17 and 0 of 17,"0 of 19 with a recent coda, 1 of 19 without"

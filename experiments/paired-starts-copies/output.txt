@@ -1,0 +1,73 @@
+The published program gives the published output: yes
+
+development dates
+  screen                   pairs  close joint   far joint  Fisher p
+  A  nothing removed         720       24/240      17/480    0.0006
+  B  published, 3 ms         695       24/232      17/463    0.0006
+  C  list (main)             667       24/213      17/454    0.0003
+  C2 list, stricter          661       24/212      17/449    0.0003
+  D  C, no copied rhythm     663       23/211      17/452    0.0005
+  E  D, no shared click      556       19/166      13/390    0.0003
+
+development dates without 2015-03-02
+  screen                   pairs  close joint   far joint  Fisher p
+  A  nothing removed         358        7/129       3/229    0.0288
+  B  published, 3 ms         333        7/121       3/212    0.0301
+  C  list (main)             305        7/102       3/203    0.0184
+  C2 list, stricter          299        7/101       3/198    0.0194
+  D  C, no copied rhythm     304        7/102       3/202    0.0187
+  E  D, no shared click      250         5/77       2/173    0.0303
+
+dates scored before
+  screen                   pairs  close joint   far joint  Fisher p
+  A  nothing removed         187         5/84       4/103    0.3740
+  B  published, 3 ms         172         5/80        4/92    0.4127
+  C  list (main)             168         5/77        4/91    0.3959
+  C2 list, stricter          168         5/77        4/91    0.3959
+  D  C, no copied rhythm     163         5/74        4/89    0.3852
+  E  D, no shared click      122         4/51        3/71    0.3212
+
+Taken out, all dates: pairs (joint among them)
+  step                           close         far
+  A to B                        12 (0)      28 (0)
+  A to C                        34 (0)      38 (0)
+  A to C2                       35 (0)      43 (0)
+  C to D                         5 (1)       4 (0)
+  D to E                        68 (5)      80 (5)
+  C to D, lines (difference of the starts in ms, j = joint): 881/882 (573), 913/914 (6), 915/916 (7 j), 1365/1366 (1014), 2870/2871 (395), 2872/2873 (287), 3664/3665 (223), 3692/3693 (59), 3694/3695 (51)
+  Taken out by B and C: 40, by B only: 0, by C only: 32
+
+All dates together, added after a review
+  A: AUC of the lag 0.358, close pairs that start before click two of the earlier call 273/324 (84.3%)
+  B: AUC of the lag 0.360, close pairs that start before click two of the earlier call 264/312 (84.6%)
+  C: AUC of the lag 0.352, close pairs that start before click two of the earlier call 247/290 (85.2%)
+
+Main screen C by date
+  date         close joint   far joint  difference, points
+  2014-04-16          0/16        0/27                +0.0
+  2014-04-24           0/0         0/8                none
+  2014-04-29           0/2         0/5                +0.0
+  2015-03-02        17/111      14/251                +9.7
+  2015-03-19          1/14        3/37                -1.0
+  2015-03-26          6/40        0/84               +15.0
+  2015-03-31          0/30        0/42                +0.0
+  2015-04-01          0/17        0/24                +0.0
+  2015-04-07           0/4         0/6                +0.0
+  2015-04-10          3/22        3/35                +5.1
+  2016-04-24           0/5         0/2                +0.0
+  2016-05-12          2/25        0/19                +8.0
+  2016-05-13           0/4         1/5               -20.0
+
+Mean of the dates, each counted once, and its range when one date is left out
+  development dates: +3.96 points on 6 dates, +1.75 (without 2015-03-26) to +4.95 (without 2015-03-19)
+  dates scored before: -1.16 points on 6 dates, -2.99 (without 2016-05-12) to +2.61 (without 2016-05-13)
+
+Pairs of one exchange are not independent. Screen C with whole exchanges, or whole days, drawn again with replacement.
+Added after the review of #4038. Idea and first count by @sergey-nechaev, the days are ours. An exchange ends when nobody has called for 60 s.
+  dates                                 unit        units  with a close joint    excess, points (95% range)  draws at 0 or below
+  development dates                     exchange       71                   7          +7.5 (+0.6 to +14.7)                 1.4%
+  development dates                     day             7                   3          +7.5 (-1.1 to +11.4)                 9.5%
+  development dates without 2015-03-02  exchange       52                   3          +5.4 (-1.4 to +14.8)                10.3%
+  development dates without 2015-03-02  day             6                   2          +5.4 (-1.3 to +12.8)                32.9%
+  dates scored before                   exchange       31                   3           +2.1 (-3.7 to +9.3)                28.3%
+  dates scored before                   day             6                   2           +2.1 (-4.5 to +5.5)                19.1%

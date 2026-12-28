@@ -1,0 +1,5 @@
+# Does an early competitor veto a false late match?
+
+Post hoc after the joint failure. On the [same roster](joint-plan.md) use the directed graph of all early to late joint cross-path matches with the same pace and block filters. Require one outgoing edge and only one incoming edge to its target. Keep the 232 eligible queries. When removing a reference delete the entire late column, retaining all early nodes and other columns. Also report deletion of the corresponding candidate's own early row as an adversarial test of the veto's dependence on its presence: after deleting query i's late column, if the only remaining match is j, delete early row j before checking incoming degree. This extra deletion is defined only for the removal test. Neither operation alters the available early query.
+
+Compare against joint counts with and without the veto. Report per ocean, pooled, and omitting each ocean-week. Retain the original thresholds. This diagnostic assumes all other early rows are available and full-track pace metadata are known. Do not equate missing columns to natural observation loss.

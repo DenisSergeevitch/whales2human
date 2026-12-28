@@ -1,0 +1,12 @@
+prior_file file history_files history_calls cutoff eligible_natural eligible_masks
+prior_file AMAR384.20191030T100618Z.flac 0 0 None 31 4
+prior_file AMAR384.20191030T104618Z.flac 1 31 0.6316972338756134 11 5
+prior_file AMAR384.20191031T094618Z.flac 2 42 0.6141596205039925 81 14
+prior_file AMAR384.20191031T100618Z.flac 3 123 0.7416607287398661 11 1
+prior_file AMAR384.20191105T174618Z.flac 4 134 0.7352429433182972 110 9
+prior_date file history_files history_calls cutoff eligible_natural eligible_masks
+prior_date AMAR384.20191030T100618Z.flac 0 0 None 31 4
+prior_date AMAR384.20191030T104618Z.flac 0 0 None 11 5
+prior_date AMAR384.20191031T094618Z.flac 2 42 0.6141596205039925 81 14
+prior_date AMAR384.20191031T100618Z.flac 2 42 0.6141596205039925 11 1
+prior_date AMAR384.20191105T174618Z.flac 4 134 0.7352429433182972 110 9

@@ -173,3 +173,64 @@ gain alone cannot establish communication.
 The next useful input is a calibrated, continuous multi-whale recording
 with a steward-verified encounter split and enough independent groups.
 No movement result here qualifies for an acoustic follow-up.
+
+## Recovering clicks without the row links
+
+27 December 2026 · @ormeilu with OpenAI Codex · [#3709](https://github.com/DenisSergeevitch/whales2human/pull/3709) ·
+[Plan](../../experiments/listen-clocks/plan.md) ·
+[Counts by date and replay](../../experiments/listen-clocks/README.md)
+
+Both counts ran locally before the first push and draft. The plan was
+committed before matching and the next-gap extension after matching
+but before checking the next gap.
+
+**Some timing survives in the GC14 detections. Neither pair of raw clocks
+is verified.** On the same [beaked whale recordings](../../SOURCES.md#s1916g-listen-tracking-arrays)
+as above, we discarded the row links and looked for the same six gaps
+between seven consecutive detections on each recorder. We allowed any
+start delay within a date and required a unique partner in both directions.
+Of 1,883 candidate sequences on GC01 against 5,461 on GC02, **212**
+nonoverlapping pairs remained, against **12** with the GC02 gaps in
+reverse order. Dropping any one date left 148 to 200 more forward pairs.
+Only 143 of the 212 first clicks were linked in the original rows.
+
+As a further check chosen after this count, the next gaps agreed in
+170/180 usable pairs. Substituting the first GC02 gap gave 18/180.
+One pair lacked a next gap and 31 fell outside the planned range.
+Even where none of the seven aligned clicks shared a row, this was
+49/53 against 3/53 (10 more outside range). Reversed matches gave 3/11
+next-gap hits. Rhythms can coincide. The original selection of which
+detections to keep still affects both columns.
+
+**What would pass the one-second requirement?** Suppose every retained
+start was the same direct click, with the ±560 ms path allowance above.
+Subtract GC01 time from GC02 time and allow 560 ms either way. For
+161/212 starts that whole interval lies within ±1 s, as it does for
+6/12 controls. Assuming one offset per day and intersecting the forward
+intervals puts **15 of 35 dates** wholly inside, including 3 February
+2022 (13 pairs, −123 to +113 ms). Four extend outside (30 September,
+4 February, 10 and 13 March). Fifteen have no match. On 9 January the
+four delays were 57, 388, −634384 and −90 ms. No daily offset fits them.
+Two implementations agree. These are conditional bounds on selected
+timestamps. An echo, an alias of a regular train or undocumented clock
+correction could defeat them. They cannot certify sample timing or
+continuous coverage, even on the 15 dates.
+
+**MR03 has a separate coverage problem.** The [raw catalogue](../../SOURCES.md#s1916g-listen-tracking-arrays)
+marks all four recorders good and supplies neither metadata nor audio
+links. The two MR03 quality ranges intersect for 210 days 5 h 29 min 47 s,
+equal to the sampling intersection. [Pérez-Carballo et al. (2026)](https://doi.org/10.25923/6jdg-jw85)
+§4.2 describe 221 days on both recorders from 9 July 2022 and 73 selected
+sperm whale dives. Table 1 starts both on 19 July and gives 207 and 197
+days recorded. On those totals at most 197 days could be joint, at least
+24 fewer than 221. Section 2.2 describes six days lost on one and cable
+damage on the other from 3 February 2023. The gaps could overlap. No
+individual dive is invalidated by that accounting.
+
+The next check needs original headers and gap logs plus direct, independently
+identified pulses on both arrays around the candidate turns. Test clock
+corrections against separate pulses with known path differences.
+GC14 cannot calibrate MR03. The [existing MR03 request](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8012997210)
+covers clock logs and paired sound. Neither a timing match nor a selected
+dive establishes a continuously observed trio. No sperm whale response
+was scored.

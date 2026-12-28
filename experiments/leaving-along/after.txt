@@ -1,0 +1,54 @@
+How close is together? The planned cue, every limit
+  within 15 s                                    67 departures, 10 joint, 18 with a call: both  6, expected  3.7, p 0.047 (fewer: 0.997)
+  within 30 s                                    67 departures, 10 joint, 18 with a call: both  6, expected  3.7, p 0.047 (fewer: 0.997)
+  within 45 s                                    67 departures, 11 joint, 18 with a call: both  6, expected  3.9, p 0.073 (fewer: 0.990)
+  within 60 s                                    67 departures, 12 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  within 75 s                                    67 departures, 13 joint, 18 with a call: both  7, expected  4.5, p 0.052 (fewer: 0.993)
+  within 90 s                                    67 departures, 14 joint, 18 with a call: both  7, expected  5.0, p 0.115 (fewer: 0.977)
+  within 120 s                                   67 departures, 17 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  within 180 s                                   67 departures, 19 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  within 240 s                                   67 departures, 19 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  within 300 s                                   67 departures, 22 joint, 18 with a call: both  8, expected  7.4, p 0.450 (fewer: 0.826)
+
+Within 60 s, as in T-1710
+  with another named whale in the 30 min before  40 departures,  8 joint, 14 with a call: both  6, expected  4.5, p 0.150 (fewer: 0.983)
+  without the three days with two cameras        53 departures,  6 joint, 10 with a call: both  2, expected  0.9, p 0.160 (fewer: 0.988)
+  a call of any whale                            67 departures, 12 joint, 22 with a call: both  7, expected  5.0, p 0.106 (fewer: 0.982)
+  a call in the 10 min before leaving            67 departures, 12 joint, 13 with a call: both  7, expected  3.5, p 0.006 (fewer: 1.000)
+  boat there in the 15 min before                61 departures, 12 joint, 16 with a call: both  7, expected  4.0, p 0.013 (fewer: 0.999)
+  without 2014-04-16                             63 departures, 12 joint, 17 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  without 2014-04-24                             60 departures, 11 joint, 17 with a call: both  7, expected  4.2, p 0.021 (fewer: 0.999)
+  without 2014-04-29                             60 departures,  9 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  without 2015-03-02                             63 departures, 10 joint, 16 with a call: both  6, expected  3.4, p 0.021 (fewer: 0.999)
+  without 2015-03-19                             61 departures, 10 joint, 15 with a call: both  5, expected  3.4, p 0.129 (fewer: 0.982)
+  without 2015-03-26                             63 departures, 10 joint, 15 with a call: both  5, expected  2.9, p 0.066 (fewer: 0.992)
+  without 2015-03-31                             60 departures, 11 joint, 14 with a call: both  6, expected  3.8, p 0.059 (fewer: 0.993)
+  without 2015-04-01                             58 departures, 12 joint, 17 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  without 2015-04-10                             60 departures, 11 joint, 17 with a call: both  6, expected  4.2, p 0.130 (fewer: 0.979)
+  without 2016-05-12                             62 departures, 12 joint, 16 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+
+The window for the call, minutes before and after coming up, together within 1 and 2 min
+  5 before to 1 after, within 60 s               67 departures, 12 joint, 17 with a call: both  7, expected  4.2, p 0.029 (fewer: 0.997)
+  5 before to 1 after, within 120 s              67 departures, 17 joint, 17 with a call: both  7, expected  5.9, p 0.328 (fewer: 0.883)
+  10 before to 0 after, within 60 s              67 departures, 12 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  10 before to 0 after, within 120 s             67 departures, 17 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  10 before to 1 after, within 60 s              67 departures, 12 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  10 before to 1 after, within 120 s             67 departures, 17 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  10 before to 3 after, within 60 s              67 departures, 12 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  10 before to 3 after, within 120 s             67 departures, 17 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  15 before to 1 after, within 60 s              67 departures, 12 joint, 18 with a call: both  7, expected  4.4, p 0.037 (fewer: 0.996)
+  15 before to 1 after, within 120 s             67 departures, 17 joint, 18 with a call: both  7, expected  6.2, p 0.411 (fewer: 0.836)
+  20 before to 1 after, within 60 s              67 departures, 12 joint, 19 with a call: both  7, expected  4.7, p 0.061 (fewer: 0.992)
+  20 before to 1 after, within 120 s             67 departures, 17 joint, 19 with a call: both  7, expected  6.7, p 0.560 (fewer: 0.729)
+  30 before to 1 after, within 60 s              67 departures, 12 joint, 19 with a call: both  7, expected  4.7, p 0.061 (fewer: 0.992)
+  30 before to 1 after, within 120 s             67 departures, 17 joint, 19 with a call: both  7, expected  6.7, p 0.560 (fewer: 0.729)
+
+If the odds are 8.5 or 36, how often is the planned count as low as the one seen?
+  odds x2: 0.510
+  odds x4: 0.185
+  odds x8.5: 0.033
+  odds x36: 0.000
+
+A call from surfacing to leaving, the window named in the plan
+  from surfacing, within 120 s                   67 departures, 17 joint, 10 with a call: both  6, expected  4.1, p 0.111 (fewer: 0.981)
+  from surfacing, within 60 s                    67 departures, 12 joint, 10 with a call: both  6, expected  3.0, p 0.013 (fewer: 0.999)

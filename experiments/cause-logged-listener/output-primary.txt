@@ -1,0 +1,20 @@
+exposure: L (any other-voice row within 1 s)
+clock sw14_119a/sw14_119b 2014-04-29: listed -1870.161 s, re-estimated -1870.161 s
+clock sw15_078a/sw15_078c 2015-03-19: listed -2466.838 s, re-estimated -2466.838 s
+clock sw15_090a/sw15_090b 2015-03-31: listed -1449.715 s, re-estimated -1449.715 s
+clock sw15_091a/sw15_091b 2015-04-01: listed -2000.202 s, re-estimated -2000.202 s
+
+Eligibility
+  A-own codas                              497
+  x fewer than 2 clicks or bad interval    0
+  x credited to both wearers               102
+  x outside annotated span                 155
+  x outside movement record                0
+  x shallower than 5 m                     80
+  used                                     160
+  logged L=1: 160   unlogged L=0: 0   bouts: 19
+
+Verdict
+  ONE ARM IS EMPTY: there is no comparison of logged and unlogged calls, so the as-if-random
+  assumption cannot be tested and the natural experiment does not exist on these rows.
+  Stage 5 Cause 'found' NOT passed.

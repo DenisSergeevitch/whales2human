@@ -1,0 +1,19 @@
+all but Blake Escarpment       6502 rows: pulse test 8%, network 17%, spectrum, fading and pulses 9%
+the same without HAT2018-501   5435 rows: pulse test 8%, network 8%, spectrum, fading and pulses 7%
+Blake Escarpment                185 rows: pulse test 12%, network 18%, spectrum, fading and pulses 4%
+2022                             23 rows: pulse test 0%, network 26%, spectrum, fading and pulses 13%
+2024                             53 rows: pulse test 8%, network 13%, spectrum, fading and pulses 11%
+AE22023-705                     217 rows: pulse test 3%, network 16%, spectrum, fading and pulses 9%
+BLE2018-384                      52 rows: pulse test 21%, network 33%, spectrum, fading and pulses 6%
+BLE2019-705                     133 rows: pulse test 8%, network 13%, spectrum, fading and pulses 3%
+HAT2018-501                    1067 rows: pulse test 7%, network 67%, spectrum, fading and pulses 17%
+HAT2019-378                     372 rows: pulse test 7%, network 9%, spectrum, fading and pulses 11%
+JAX2018-511                     266 rows: pulse test 10%, network 13%, spectrum, fading and pulses 12%
+JAX2020-495                     442 rows: pulse test 15%, network 15%, spectrum, fading and pulses 18%
+SAV2018-509                      56 rows: pulse test 9%, network 14%, spectrum, fading and pulses 12%
+SAV2019-679                       5 rows: pulse test 40%, network 80%, spectrum, fading and pulses 40%
+VAC2018-510                    1874 rows: pulse test 9%, network 4%, spectrum, fading and pulses 4%
+VAC2019-510                    1101 rows: pulse test 7%, network 7%, spectrum, fading and pulses 5%
+WIL2018-504                     235 rows: pulse test 4%, network 4%, spectrum, fading and pulses 2%
+WIL2019-532                     353 rows: pulse test 9%, network 8%, spectrum, fading and pulses 7%
+WIL2020-371                     438 rows: pulse test 9%, network 8%, spectrum, fading and pulses 8%

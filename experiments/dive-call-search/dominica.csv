@@ -1,0 +1,145 @@
+source,draw,similarity_from,recordings,hours,diving_call_wins,decoy_wins,wins_at_marked_call,decoy_at_marked_call
+CETI remote,0,0.55,33,0.313,55,30,47,3
+CETI remote,0,0.6,33,0.313,30,12,29,0
+CETI remote,0,0.65,33,0.313,12,7,12,0
+CETI remote,0,0.7,33,0.313,2,2,2,0
+CETI remote,1,0.55,33,0.313,52,25,43,2
+CETI remote,1,0.6,33,0.313,30,11,28,0
+CETI remote,1,0.65,33,0.313,13,6,12,0
+CETI remote,1,0.7,33,0.313,2,4,2,0
+CETI remote,2,0.55,33,0.313,55,30,47,1
+CETI remote,2,0.6,33,0.313,30,16,29,0
+CETI remote,2,0.65,33,0.313,12,4,12,0
+CETI remote,2,0.7,33,0.313,2,3,2,0
+CETI remote,3,0.55,33,0.313,53,29,45,1
+CETI remote,3,0.6,33,0.313,29,18,28,1
+CETI remote,3,0.65,33,0.313,12,11,12,0
+CETI remote,3,0.7,33,0.313,2,5,2,0
+CETI remote,4,0.55,33,0.313,54,29,45,2
+CETI remote,4,0.6,33,0.313,30,16,29,0
+CETI remote,4,0.65,33,0.313,12,6,12,0
+CETI remote,4,0.7,33,0.313,2,4,2,0
+CETI remote,5,0.55,33,0.313,53,23,45,0
+CETI remote,5,0.6,33,0.313,28,12,28,0
+CETI remote,5,0.65,33,0.313,11,5,11,0
+CETI remote,5,0.7,33,0.313,2,2,2,0
+May 2018 tags,0,0.55,27,1.035,162,235,98,6
+May 2018 tags,0,0.6,27,1.035,75,127,46,2
+May 2018 tags,0,0.65,27,1.035,26,66,16,0
+May 2018 tags,0,0.7,27,1.035,4,29,4,0
+May 2018 tags,1,0.55,27,1.035,162,222,94,15
+May 2018 tags,1,0.6,27,1.035,75,100,44,4
+May 2018 tags,1,0.65,27,1.035,27,31,16,0
+May 2018 tags,1,0.7,27,1.035,4,9,4,0
+May 2018 tags,2,0.55,27,1.035,168,195,100,10
+May 2018 tags,2,0.6,27,1.035,78,106,48,3
+May 2018 tags,2,0.65,27,1.035,27,55,16,1
+May 2018 tags,2,0.7,27,1.035,4,24,4,0
+May 2018 tags,3,0.55,27,1.035,162,322,94,7
+May 2018 tags,3,0.6,27,1.035,75,160,45,2
+May 2018 tags,3,0.65,27,1.035,27,73,16,1
+May 2018 tags,3,0.7,27,1.035,4,32,4,0
+May 2018 tags,4,0.55,27,1.035,158,306,94,10
+May 2018 tags,4,0.6,27,1.035,73,188,43,3
+May 2018 tags,4,0.65,27,1.035,25,106,14,0
+May 2018 tags,4,0.7,27,1.035,4,48,4,0
+May 2018 tags,5,0.55,27,1.035,165,199,98,3
+May 2018 tags,5,0.6,27,1.035,76,113,46,2
+May 2018 tags,5,0.65,27,1.035,26,55,15,0
+May 2018 tags,5,0.7,27,1.035,4,26,4,0
+S07 clips,0,0.55,396,0.88,78,66,53,0
+S07 clips,0,0.6,396,0.88,48,32,37,0
+S07 clips,0,0.65,396,0.88,23,19,18,0
+S07 clips,0,0.7,396,0.88,9,4,8,0
+S07 clips,1,0.55,396,0.88,80,51,53,1
+S07 clips,1,0.6,396,0.88,47,30,36,0
+S07 clips,1,0.65,396,0.88,23,15,18,0
+S07 clips,1,0.7,396,0.88,9,7,8,0
+S07 clips,2,0.55,396,0.88,80,55,54,0
+S07 clips,2,0.6,396,0.88,48,38,37,0
+S07 clips,2,0.65,396,0.88,23,20,18,0
+S07 clips,2,0.7,396,0.88,9,11,8,0
+S07 clips,3,0.55,396,0.88,76,92,53,1
+S07 clips,3,0.6,396,0.88,47,46,36,0
+S07 clips,3,0.65,396,0.88,23,19,18,0
+S07 clips,3,0.7,396,0.88,9,10,8,0
+S07 clips,4,0.55,396,0.88,80,80,53,1
+S07 clips,4,0.6,396,0.88,48,44,36,0
+S07 clips,4,0.65,396,0.88,24,23,18,0
+S07 clips,4,0.7,396,0.88,9,13,8,0
+S07 clips,5,0.55,396,0.88,81,47,54,1
+S07 clips,5,0.6,396,0.88,48,27,37,0
+S07 clips,5,0.65,396,0.88,23,12,18,0
+S07 clips,5,0.7,396,0.88,9,9,8,0
+S07 clips that patterns came from,0,0.55,32,0.071,18,13,15,0
+S07 clips that patterns came from,0,0.6,32,0.071,12,10,10,0
+S07 clips that patterns came from,0,0.65,32,0.071,5,10,5,0
+S07 clips that patterns came from,0,0.7,32,0.071,1,6,1,0
+S07 clips that patterns came from,1,0.55,32,0.071,12,19,10,0
+S07 clips that patterns came from,1,0.6,32,0.071,5,18,4,0
+S07 clips that patterns came from,1,0.65,32,0.071,3,15,3,0
+S07 clips that patterns came from,1,0.7,32,0.071,1,11,1,0
+S07 clips that patterns came from,2,0.55,32,0.071,19,12,17,0
+S07 clips that patterns came from,2,0.6,32,0.071,13,10,11,0
+S07 clips that patterns came from,2,0.65,32,0.071,6,9,6,0
+S07 clips that patterns came from,2,0.7,32,0.071,2,4,2,0
+S07 clips that patterns came from,3,0.55,32,0.071,10,23,10,0
+S07 clips that patterns came from,3,0.6,32,0.071,5,19,5,0
+S07 clips that patterns came from,3,0.65,32,0.071,3,15,3,0
+S07 clips that patterns came from,3,0.7,32,0.071,1,10,1,0
+S07 clips that patterns came from,4,0.55,32,0.071,15,17,13,0
+S07 clips that patterns came from,4,0.6,32,0.071,10,14,9,0
+S07 clips that patterns came from,4,0.65,32,0.071,6,9,6,0
+S07 clips that patterns came from,4,0.7,32,0.071,2,4,2,0
+S07 clips that patterns came from,5,0.55,32,0.071,25,6,21,0
+S07 clips that patterns came from,5,0.6,32,0.071,17,4,15,0
+S07 clips that patterns came from,5,0.65,32,0.071,7,1,7,0
+S07 clips that patterns came from,5,0.7,32,0.071,3,1,3,0
+mono clips,0,0.55,133,0.064,2,2,0,0
+mono clips,0,0.6,133,0.064,0,0,0,0
+mono clips,0,0.65,133,0.064,0,0,0,0
+mono clips,0,0.7,133,0.064,0,0,0,0
+mono clips,1,0.55,133,0.064,2,1,0,0
+mono clips,1,0.6,133,0.064,0,0,0,0
+mono clips,1,0.65,133,0.064,0,0,0,0
+mono clips,1,0.7,133,0.064,0,0,0,0
+mono clips,2,0.55,133,0.064,2,5,0,0
+mono clips,2,0.6,133,0.064,0,3,0,0
+mono clips,2,0.65,133,0.064,0,1,0,0
+mono clips,2,0.7,133,0.064,0,0,0,0
+mono clips,3,0.55,133,0.064,2,9,0,0
+mono clips,3,0.6,133,0.064,0,3,0,0
+mono clips,3,0.65,133,0.064,0,1,0,0
+mono clips,3,0.7,133,0.064,0,1,0,0
+mono clips,4,0.55,133,0.064,2,9,0,0
+mono clips,4,0.6,133,0.064,0,6,0,0
+mono clips,4,0.65,133,0.064,0,4,0,0
+mono clips,4,0.7,133,0.064,0,0,0,0
+mono clips,5,0.55,133,0.064,2,7,0,0
+mono clips,5,0.6,133,0.064,0,2,0,0
+mono clips,5,0.65,133,0.064,0,0,0,0
+mono clips,5,0.7,133,0.064,0,0,0,0
+stereo clips,0,0.55,940,0.476,33,41,0,0
+stereo clips,0,0.6,940,0.476,20,16,0,0
+stereo clips,0,0.65,940,0.476,13,6,0,0
+stereo clips,0,0.7,940,0.476,8,2,0,0
+stereo clips,1,0.55,940,0.476,34,26,0,0
+stereo clips,1,0.6,940,0.476,19,12,0,0
+stereo clips,1,0.65,940,0.476,12,8,0,0
+stereo clips,1,0.7,940,0.476,8,4,0,0
+stereo clips,2,0.55,940,0.476,33,42,0,0
+stereo clips,2,0.6,940,0.476,20,21,0,0
+stereo clips,2,0.65,940,0.476,13,8,0,0
+stereo clips,2,0.7,940,0.476,8,2,0,0
+stereo clips,3,0.55,940,0.476,32,42,0,0
+stereo clips,3,0.6,940,0.476,19,21,0,0
+stereo clips,3,0.65,940,0.476,12,13,0,0
+stereo clips,3,0.7,940,0.476,8,7,0,0
+stereo clips,4,0.55,940,0.476,34,53,0,0
+stereo clips,4,0.6,940,0.476,20,17,0,0
+stereo clips,4,0.65,940,0.476,13,6,0,0
+stereo clips,4,0.7,940,0.476,8,1,0,0
+stereo clips,5,0.55,940,0.476,33,32,0,0
+stereo clips,5,0.6,940,0.476,20,14,0,0
+stereo clips,5,0.65,940,0.476,13,8,0,0
+stereo clips,5,0.7,940,0.476,8,5,0,0

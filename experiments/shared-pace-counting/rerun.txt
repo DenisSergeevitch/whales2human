@@ -1,0 +1,10 @@
+
+test-other: published +0.63, lower end 0.13; a run and its mirror correlate at 0.56
+   plain: means -0.075 to -0.007, upper ends to +0.027; below the lower end 20 of 20; half the published reached in 0; single runs reaching it 1 of 2000
+   uneven loss: means -0.053 to +0.043, upper ends to +0.073; below the lower end 20 of 20; half the published reached in 0; single runs reaching it 1 of 2000
+
+test-third: published +0.59, lower end 0.25; a run and its mirror correlate at 0.57
+   plain: means -0.096 to +0.006, upper ends to +0.030; below the lower end 20 of 20; half the published reached in 0; single runs reaching it 0 of 2000
+   uneven loss: means -0.075 to +0.060, upper ends to +0.084; below the lower end 20 of 20; half the published reached in 0; single runs reaching it 1 of 2000
+
+-> STANDS

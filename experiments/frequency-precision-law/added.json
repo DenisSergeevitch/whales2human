@@ -1,0 +1,1316 @@
+{
+ "note": "Added after scoring. Not in plan.md. results.json is unchanged.",
+ "plan_seed": {
+  "ln_count_vs_tempo_mad": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.21438960880582147,
+   "median_r_partial": -0.15120865655260568,
+   "n_positive": 2,
+   "n_negative": 9,
+   "n_sig_pos_p05": 0,
+   "n_sig_neg_p05": 2,
+   "p_sign_two_sided": 0.0654296875,
+   "p_meta_perm_two_sided": 0.005,
+   "ocean_means": {
+    "Caribbean": -0.07069944368905329,
+    "Mediterranean": -0.14221558265445663,
+    "Pacific": -0.27606509202528806
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "ln_count_vs_rhythm_l2": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.3458439573379119,
+   "median_r_partial": -0.5325110508226729,
+   "n_positive": 3,
+   "n_negative": 8,
+   "n_sig_pos_p05": 0,
+   "n_sig_neg_p05": 5,
+   "p_sign_two_sided": 0.2265625,
+   "p_meta_perm_two_sided": 0.001,
+   "ocean_means": {
+    "Caribbean": -0.4201741252798113,
+    "Mediterranean": -0.21343373136305638,
+    "Pacific": -0.36243825963304216
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "date_prevalence_vs_tempo_mad": {
+   "n_cohorts": 11,
+   "mean_r_partial": 0.06224844393660911,
+   "median_r_partial": 0.013582375617610725,
+   "n_positive": 7,
+   "n_negative": 4,
+   "n_sig_pos_p05": 1,
+   "n_sig_neg_p05": 1,
+   "p_sign_two_sided": 0.548828125,
+   "p_meta_perm_two_sided": 0.455,
+   "ocean_means": {
+    "Caribbean": 0.15620425360883827,
+    "Mediterranean": 0.1280344477460721,
+    "Pacific": 0.01660792579898278
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "date_prevalence_vs_rhythm_l2": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.11649990673112892,
+   "median_r_partial": -0.12319976716012845,
+   "n_positive": 5,
+   "n_negative": 6,
+   "n_sig_pos_p05": 1,
+   "n_sig_neg_p05": 3,
+   "p_sign_two_sided": 1.0,
+   "p_meta_perm_two_sided": 0.141,
+   "ocean_means": {
+    "Caribbean": -0.17256629160192627,
+    "Mediterranean": 0.0035178351968239707,
+    "Pacific": -0.13477172303317336
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "verdict_tempo_mad": "NULL_OR_MIXED",
+  "verdict_rhythm_l2": "NULL_OR_MIXED"
+ },
+ "plan_seed_date_balanced": {
+  "ln_count_vs_tempo_mad": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.3239419623347743,
+   "median_r_partial": -0.22398794424218482,
+   "n_positive": 2,
+   "n_negative": 9,
+   "n_sig_pos_p05": 0,
+   "n_sig_neg_p05": 3,
+   "p_sign_two_sided": 0.0654296875,
+   "p_meta_perm_two_sided": 0.001,
+   "ocean_means": {
+    "Caribbean": -0.346546029286058,
+    "Mediterranean": -0.1453166660845974,
+    "Pacific": -0.36851945642017236
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "ln_count_vs_rhythm_l2": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.37047337984593065,
+   "median_r_partial": -0.4482200123732307,
+   "n_positive": 2,
+   "n_negative": 9,
+   "n_sig_pos_p05": 0,
+   "n_sig_neg_p05": 4,
+   "p_sign_two_sided": 0.0654296875,
+   "p_meta_perm_two_sided": 0.001,
+   "ocean_means": {
+    "Caribbean": -0.5785493203342938,
+    "Mediterranean": -0.16853248777287666,
+    "Pacific": -0.368720508870128
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  }
+ },
+ "t_interval_95": {
+  "ln_count_vs_tempo_mad": [
+   -0.4198043131005792,
+   -0.008974904511063725
+  ],
+  "ln_count_vs_rhythm_l2": [
+   -0.5638003862599712,
+   -0.12788752841585255
+  ]
+ },
+ "leave_one_cohort_out": {
+  "S01:EC1": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.26532509671751786,
+    "median_r_partial": -0.2387090883901973,
+    "n_positive": 1,
+    "n_negative": 9,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.021484375,
+    "p_meta_perm_two_sided": 0.004,
+    "ocean_means": {
+     "Caribbean": -0.43636415768924863,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.27606509202528806
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.3698052337081215,
+    "median_r_partial": -0.5594296615390111,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 5,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.7341170569238074,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.36243825963304216
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.029846472420090593,
+    "median_r_partial": 0.011854429655617574,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.718,
+    "ocean_means": {
+     "Caribbean": -0.0738596518841177,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": 0.01660792579898278
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.14311367852760754,
+    "median_r_partial": -0.24792435600288804,
+    "n_positive": 4,
+    "n_negative": 6,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.075,
+    "ocean_means": {
+     "Caribbean": -0.49477039443750975,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.13477172303317336
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S01:EC2": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.19219215391747876,
+    "median_r_partial": -0.11502292940684523,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.017,
+    "ocean_means": {
+     "Caribbean": 0.29496527031114206,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.27606509202528806
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.3070166473793223,
+    "median_r_partial": -0.3540282108856952,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 5,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.10623119363581521,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.36243825963304216
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.0758592535186818,
+    "median_r_partial": 0.12976239370806525,
+    "n_positive": 7,
+    "n_negative": 3,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.286,
+    "ocean_means": {
+     "Caribbean": 0.38626815910179424,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": 0.01660792579898278
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.07867285796049084,
+    "median_r_partial": 0.0035178351968239707,
+    "n_positive": 5,
+    "n_negative": 5,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 1.0,
+    "p_meta_perm_two_sided": 0.302,
+    "ocean_means": {
+     "Caribbean": 0.14963781123365724,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.13477172303317336
+    },
+    "ocean_counts": {
+     "Caribbean": 1,
+     "Mediterranean": 2,
+     "Pacific": 7
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:FP": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.22804925114351446,
+    "median_r_partial": -0.2387090883901973,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.01,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.3091104097913541
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.38064533593624367,
+    "median_r_partial": -0.5594296615390111,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 5,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.42320627434611685
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.03452452059588374,
+    "median_r_partial": 0.011854429655617574,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.67,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": -0.03720536612516389
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.17604417693024205,
+    "median_r_partial": -0.24792435600288804,
+    "n_positive": 4,
+    "n_negative": 6,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.033,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.237057476082036
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:PALI": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.17913657958394544,
+    "median_r_partial": -0.11502292940684523,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.029,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.22758929052540577
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.32106971350909597,
+    "median_r_partial": -0.3540282108856952,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 4,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.32391357030087076
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.09311816572983662,
+    "median_r_partial": 0.12976239370806525,
+    "n_positive": 7,
+    "n_negative": 3,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.246,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": 0.06045070909809091
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.08366393544522273,
+    "median_r_partial": 0.0035178351968239707,
+    "n_positive": 5,
+    "n_negative": 5,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 1.0,
+    "p_meta_perm_two_sided": 0.312,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.0830904069403371
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:PO": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.1629622098495867,
+    "median_r_partial": -0.11502292940684523,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.052,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.20063200763480785
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.321178487323052,
+    "median_r_partial": -0.3540282108856952,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 4,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.32409485999079735
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.13095593241150777,
+    "median_r_partial": 0.12976239370806525,
+    "n_positive": 7,
+    "n_negative": 3,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 0,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.103,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": 0.12351365356754285
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.07337918396396198,
+    "median_r_partial": 0.0035178351968239707,
+    "n_positive": 5,
+    "n_negative": 5,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 1.0,
+    "p_meta_perm_two_sided": 0.36,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.0659491544715692
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:REG": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.20320761766362475,
+    "median_r_partial": -0.11502292940684523,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.016,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.26770768732487127
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.31408970650332757,
+    "median_r_partial": -0.3540282108856952,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 4,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.3122802252912568
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.07078481726397602,
+    "median_r_partial": 0.12976239370806525,
+    "n_positive": 7,
+    "n_negative": 3,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.389,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": 0.023228461654989905
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.07038116776508493,
+    "median_r_partial": 0.0035178351968239707,
+    "n_positive": 5,
+    "n_negative": 5,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 1.0,
+    "p_meta_perm_two_sided": 0.401,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.06095246080677411
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:RI": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.22794484946029514,
+    "median_r_partial": -0.2387090883901973,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.007,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.3089364069859886
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.3876411046640732,
+    "median_r_partial": -0.5594296615390111,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 5,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.43486588889249944
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.043642129230231363,
+    "median_r_partial": 0.011854429655617574,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.593,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": -0.022009351734584518
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.15349644086853076,
+    "median_r_partial": -0.24792435600288804,
+    "n_positive": 4,
+    "n_negative": 6,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.057,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.19947791597918385
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:SH": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.23554621165501421,
+    "median_r_partial": -0.2387090883901973,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.007,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.32160534397718704
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.3628738159768313,
+    "median_r_partial": -0.5594296615390111,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 5,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.3935870744137629
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.027546854252657717,
+    "median_r_partial": 0.011854429655617574,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.752,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": -0.0488348100305406
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.15485916781375184,
+    "median_r_partial": -0.24792435600288804,
+    "n_positive": 4,
+    "n_negative": 6,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.056,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.20174912755455232
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S02:SI": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.22070770403114306,
+    "median_r_partial": -0.20252336124443687,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.011,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.14221558265445663,
+     "Pacific": -0.2968744979374018
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.3217935258461681,
+    "median_r_partial": -0.3540282108856952,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 4,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.21343373136305638,
+     "Pacific": -0.325119924195991
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.06711505076850895,
+    "median_r_partial": 0.1280344477460721,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.372,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.1280344477460721,
+     "Pacific": 0.017112184162544786
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.09088500291967706,
+    "median_r_partial": 0.0035178351968239707,
+    "n_positive": 5,
+    "n_negative": 5,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 1.0,
+    "p_meta_perm_two_sided": 0.255,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.0035178351968239707,
+     "Pacific": -0.095125519397761
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 2,
+     "Pacific": 6
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S782M:BAL": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.24697783361949116,
+    "median_r_partial": -0.2387090883901973,
+    "n_positive": 1,
+    "n_negative": 9,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.021484375,
+    "p_meta_perm_two_sided": 0.003,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": -0.39592380463978855,
+     "Pacific": -0.27606509202528806
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.3909927118813591,
+    "median_r_partial": -0.5594296615390111,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 5,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": -0.5325110508226729,
+     "Pacific": -0.36243825963304216
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.043879047150418043,
+    "median_r_partial": 0.011854429655617574,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.565,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.010126483693624424,
+     "Pacific": 0.01660792579898278
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.14117344115961944,
+    "median_r_partial": -0.24792435600288804,
+    "n_positive": 4,
+    "n_negative": 6,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.064,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": -0.12319976716012845,
+     "Pacific": -0.13477172303317336
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  },
+  "S782M:HEL": {
+   "ln_count_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.19623618922242478,
+    "median_r_partial": -0.11502292940684523,
+    "n_positive": 2,
+    "n_negative": 8,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 2,
+    "p_sign_two_sided": 0.109375,
+    "p_meta_perm_two_sided": 0.019,
+    "ocean_means": {
+     "Caribbean": -0.07069944368905329,
+     "Mediterranean": 0.11149263933087526,
+     "Pacific": -0.27606509202528806
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "ln_count_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.32717724798943576,
+    "median_r_partial": -0.3809468216020333,
+    "n_positive": 3,
+    "n_negative": 7,
+    "n_sig_pos_p05": 0,
+    "n_sig_neg_p05": 4,
+    "p_sign_two_sided": 0.34375,
+    "p_meta_perm_two_sided": 0.001,
+    "ocean_means": {
+     "Caribbean": -0.4201741252798113,
+     "Mediterranean": 0.10564358809656017,
+     "Pacific": -0.36243825963304216
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_tempo_mad": {
+    "n_cohorts": 10,
+    "mean_r_partial": 0.06746063996090758,
+    "median_r_partial": 0.12976239370806525,
+    "n_positive": 6,
+    "n_negative": 4,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 1,
+    "p_sign_two_sided": 0.75390625,
+    "p_meta_perm_two_sided": 0.396,
+    "ocean_means": {
+     "Caribbean": 0.15620425360883827,
+     "Mediterranean": 0.24594241179851975,
+     "Pacific": 0.01660792579898278
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "date_prevalence_vs_rhythm_l2": {
+    "n_cohorts": 10,
+    "mean_r_partial": -0.11582992068822898,
+    "median_r_partial": -0.1212067536459356,
+    "n_positive": 5,
+    "n_negative": 5,
+    "n_sig_pos_p05": 1,
+    "n_sig_neg_p05": 3,
+    "p_sign_two_sided": 1.0,
+    "p_meta_perm_two_sided": 0.133,
+    "ocean_means": {
+     "Caribbean": -0.17256629160192627,
+     "Mediterranean": 0.1302354375537764,
+     "Pacific": -0.13477172303317336
+    },
+    "ocean_counts": {
+     "Caribbean": 2,
+     "Mediterranean": 1,
+     "Pacific": 7
+    }
+   },
+   "verdict_tempo_mad": "NULL_OR_MIXED",
+   "verdict_rhythm_l2": "NULL_OR_MIXED"
+  }
+ },
+ "coarse_timing": {
+  "first_date": "1992-06-01",
+  "last_date": "1993-04-30",
+  "n_dates": 22,
+  "n_kept": 1933,
+  "n_near_equal_dropped": 684,
+  "n_near_equal_dropped_all_s02": 1060,
+  "share_gaps_on_steps": 0.8220908669448308,
+  "share_gaps_on_steps_other_dates": 0.05920319516312323,
+  "finely_timed_dates": {
+   "1993-04-19": {
+    "calls": 30,
+    "share_gaps_on_steps": 0.016129032258064516
+   }
+  },
+  "lowest_share_on_the_rest": 0.40583232077764275
+ },
+ "without_coarse_timing": {
+  "ln_count_vs_tempo_mad": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.2649558559067747,
+   "median_r_partial": -0.32620952022778893,
+   "n_positive": 2,
+   "n_negative": 9,
+   "n_sig_pos_p05": 0,
+   "n_sig_neg_p05": 2,
+   "p_sign_two_sided": 0.0654296875,
+   "p_meta_perm_two_sided": 0.002,
+   "ocean_means": {
+    "Caribbean": -0.07069944368905329,
+    "Mediterranean": -0.14221558265445663,
+    "Pacific": -0.35552633746964313
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "ln_count_vs_rhythm_l2": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.3882917284299128,
+   "median_r_partial": -0.5325110508226729,
+   "n_positive": 2,
+   "n_negative": 9,
+   "n_sig_pos_p05": 0,
+   "n_sig_neg_p05": 5,
+   "p_sign_two_sided": 0.0654296875,
+   "p_meta_perm_two_sided": 0.001,
+   "ocean_means": {
+    "Caribbean": -0.4201741252798113,
+    "Mediterranean": -0.21343373136305638,
+    "Pacific": -0.4291418999204723
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "date_prevalence_vs_tempo_mad": {
+   "n_cohorts": 11,
+   "mean_r_partial": 0.01560838322804603,
+   "median_r_partial": 0.010126483693624424,
+   "n_positive": 6,
+   "n_negative": 5,
+   "n_sig_pos_p05": 1,
+   "n_sig_neg_p05": 1,
+   "p_sign_two_sided": 1.0,
+   "p_meta_perm_two_sided": 0.835,
+   "ocean_means": {
+    "Caribbean": 0.15620425360883827,
+    "Mediterranean": 0.1280344477460721,
+    "Pacific": -0.05668359817161634
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "date_prevalence_vs_rhythm_l2": {
+   "n_cohorts": 11,
+   "mean_r_partial": -0.11575577677334598,
+   "median_r_partial": -0.12319976716012845,
+   "n_positive": 5,
+   "n_negative": 6,
+   "n_sig_pos_p05": 1,
+   "n_sig_neg_p05": 3,
+   "p_sign_two_sided": 1.0,
+   "p_meta_perm_two_sided": 0.142,
+   "ocean_means": {
+    "Caribbean": -0.17256629160192627,
+    "Mediterranean": 0.0035178351968239707,
+    "Pacific": -0.1336023759566573
+   },
+   "ocean_counts": {
+    "Caribbean": 2,
+    "Mediterranean": 2,
+    "Pacific": 7
+   }
+  },
+  "verdict_tempo_mad": "NULL_OR_MIXED",
+  "verdict_rhythm_l2": "NULL_OR_MIXED",
+  "changed_cohorts": {
+   "S02:FP": {
+    "calls": 1793,
+    "types": 27
+   },
+   "S02:PALI": {
+    "calls": 2008,
+    "types": 26
+   },
+   "S02:PO": {
+    "calls": 1767,
+    "types": 17
+   },
+   "S02:SH": {
+    "calls": 3446,
+    "types": 44
+   },
+   "S02:SI": {
+    "calls": 990,
+    "types": 13
+   }
+  },
+  "r_partial": {
+   "S01:EC1": {
+    "ln_count_vs_tempo_mad": 0.29496527031114206,
+    "ln_count_vs_rhythm_l2": -0.10623119363581521,
+    "date_prevalence_vs_tempo_mad": 0.38626815910179424,
+    "date_prevalence_vs_rhythm_l2": 0.14963781123365724
+   },
+   "S01:EC2": {
+    "ln_count_vs_tempo_mad": -0.43636415768924863,
+    "ln_count_vs_rhythm_l2": -0.7341170569238074,
+    "date_prevalence_vs_tempo_mad": -0.0738596518841177,
+    "date_prevalence_vs_rhythm_l2": -0.49477039443750975
+   },
+   "S02:FP": {
+    "ln_count_vs_tempo_mad": -0.19279393728033936,
+    "ln_count_vs_rhythm_l2": -0.1651018277244664,
+    "date_prevalence_vs_tempo_mad": 0.27415520131370624,
+    "date_prevalence_vs_rhythm_l2": 0.5255396200605904
+   },
+   "S02:PALI": {
+    "ln_count_vs_tempo_mad": -0.5521553884254177,
+    "ln_count_vs_rhythm_l2": -0.626530244952135,
+    "date_prevalence_vs_tempo_mad": -0.40173325317460706,
+    "date_prevalence_vs_rhythm_l2": -0.4693276573473194
+   },
+   "S02:PO": {
+    "ln_count_vs_tempo_mad": -0.7508988296269243,
+    "ln_count_vs_rhythm_l2": -0.6075417073890989,
+    "date_prevalence_vs_tempo_mad": -0.568317464095425,
+    "date_prevalence_vs_rhythm_l2": -0.49956085875147416
+   },
+   "S02:REG": {
+    "ln_count_vs_tempo_mad": -0.32620952022778893,
+    "ln_count_vs_rhythm_l2": -0.6633864656837544,
+    "date_prevalence_vs_tempo_mad": -0.02311528933706,
+    "date_prevalence_vs_rhythm_l2": -0.5776872963915689
+   },
+   "S02:RI": {
+    "ln_count_vs_tempo_mad": -0.07883720226108479,
+    "ln_count_vs_rhythm_l2": 0.07212751592370145,
+    "date_prevalence_vs_tempo_mad": 0.24831159100038655,
+    "date_prevalence_vs_rhythm_l2": 0.2534654346428895
+   },
+   "S02:SH": {
+    "ln_count_vs_tempo_mad": -0.08516530182325913,
+    "ln_count_vs_rhythm_l2": -0.26398370282495826,
+    "date_prevalence_vs_tempo_mad": 0.4156434268867687,
+    "date_prevalence_vs_rhythm_l2": 0.2312317448640489
+   },
+   "S02:SI": {
+    "ln_count_vs_tempo_mad": -0.5026241826426876,
+    "ln_count_vs_rhythm_l2": -0.7495768667925944,
+    "date_prevalence_vs_tempo_mad": -0.34172939979508377,
+    "date_prevalence_vs_rhythm_l2": -0.3988776187737675
+   },
+   "S782M:BAL": {
+    "ln_count_vs_tempo_mad": 0.11149263933087526,
+    "ln_count_vs_rhythm_l2": 0.10564358809656017,
+    "date_prevalence_vs_tempo_mad": 0.24594241179851975,
+    "date_prevalence_vs_rhythm_l2": 0.1302354375537764
+   },
+   "S782M:HEL": {
+    "ln_count_vs_tempo_mad": -0.39592380463978855,
+    "ln_count_vs_rhythm_l2": -0.5325110508226729,
+    "date_prevalence_vs_tempo_mad": 0.010126483693624424,
+    "date_prevalence_vs_rhythm_l2": -0.12319976716012845
+   }
+  }
+ },
+ "shared_pacific_types": {
+  "units": 199,
+  "distinct_types": 91,
+  "clan_pairs": 21,
+  "mean_r_rhythm_spread": 0.6197967897317649
+ }
+}

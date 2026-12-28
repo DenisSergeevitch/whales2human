@@ -1,0 +1,8 @@
+14 recordings, 65 stretches of 12 blocks, each asked with three made-up ways. Heard in 8 of 12 blocks or more:
+   adds more than 0.45: a way of no ship 16.4%, the ship 92%
+   adds more than 0.48: a way of no ship 6.7%, the ship 90%
+   adds more than 0.50: a way of no ship 5.1%, the ship 86%
+   adds more than 0.52: a way of no ship 2.6%, the ship 85%
+   adds more than 0.55: a way of no ship 1.5%, the ship 80%
+   adds more than 0.60: a way of no ship 0.5%, the ship 71%
+over three minutes at once, 66 stretches, each with three made-up ways: 95% of the ways of no ship add less than 0.512, the ship adds more in 85%

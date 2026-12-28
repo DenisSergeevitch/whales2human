@@ -1,0 +1,108 @@
+sw14_119a finite input rows, unique 34648 34648
+sw14_119b finite input rows, unique 23139 23139
+sw15_061b finite input rows, unique 22812 22812
+sw15_061c finite input rows, unique 24058 24058
+sw15_078a finite input rows, unique 33511 33511
+sw15_078b finite input rows, unique 12204 12204
+sw15_090a finite input rows, unique 28071 28071
+sw15_090b finite input rows, unique 25531 25531
+sw15_091a finite input rows, unique 25788 25788
+sw15_091b finite input rows, unique 24453 24453
+methods fast -17 +17 slow zero single movement alone 0.5
+sw14_119a sw14_119b skip/buffer 0 5 early, late: short irregular copy retained [407, 17, 13, 83] [348, 41, 0, 131]
+2014-04-29 primary
+A early/late 83 131 fast/slow lag -0.3 0.5 correct 56 54 53 71 76 65 ties 0 0 0 0 0 0
+B early/late 83 131 fast/slow lag 0.1 -0.4 correct 70 59 60 71 70 71 ties 0 0 0 0 0 0
+2014-04-29 accuracy 0.48092 0.43130 0.43130 0.54198 0.55725 0.51908
+fast 0 errors 75.0 61.0 accepted 131 131 coverage 1.00000 risk 0.51908
+fast 0.5 errors 45.0 36.0 accepted 83 80 coverage 0.62214 risk 0.49608
+fast 1 errors 23.0 13.0 accepted 44 33 coverage 0.29389 risk 0.45833
+fast 2 errors 4.0 1.0 accepted 5 2 coverage 0.02672 risk 0.65000
+-17 0 errors 77.0 72.0 accepted 131 131 coverage 1.00000 risk 0.56870
+-17 0.5 errors 45.0 45.0 accepted 77 80 coverage 0.59924 risk 0.57346
+-17 1 errors 24.0 18.0 accepted 39 31 coverage 0.26718 risk 0.59801
+-17 2 errors 2.0 4.0 accepted 3 5 coverage 0.03053 risk 0.73333
++17 0 errors 78.0 71.0 accepted 131 131 coverage 1.00000 risk 0.56870
++17 0.5 errors 45.0 42.0 accepted 76 75 coverage 0.57634 risk 0.57605
++17 1 errors 18.0 18.0 accepted 30 38 coverage 0.25954 risk 0.53684
++17 2 errors 3.0 3.0 accepted 4 5 coverage 0.03435 risk 0.67500
+2014-04-29 including copies
+A early/late 96 131 fast/slow lag -0.3 0.4 correct 56 52 53 69 76 64 ties 0 0 0 0 0 0
+B early/late 96 131 fast/slow lag 0.3 -0.4 correct 76 64 67 72 69 67 ties 0 0 0 0 0 0
+2014-04-29 accuracy 0.50382 0.44275 0.45802 0.53817 0.55344 0.50000
+sw15_061b sw15_061c skip/buffer 0 5 early, late: short irregular copy retained [160, 36, 5, 157] [214, 28, 4, 111]
+2015-03-02 primary
+A early/late 157 111 fast/slow lag 0.2 -0.5 correct 71 63 61 58 62 56 ties 0 0 0 0 0 0
+B early/late 157 111 fast/slow lag 0.0 0.5 correct 65 55 57 64 65 61 ties 0 0 0 0 0 0
+2015-03-02 accuracy 0.61261 0.53153 0.53153 0.54955 0.57207 0.52703
+fast 0 errors 40.0 46.0 accepted 111 111 coverage 1.00000 risk 0.38739
+fast 0.5 errors 22.0 27.0 accepted 69 73 coverage 0.63964 risk 0.34435
+fast 1 errors 12.0 13.0 accepted 41 45 coverage 0.38739 risk 0.29079
+fast 2 errors 1.0 1.0 accepted 8 8 coverage 0.07207 risk 0.12500
+-17 0 errors 48.0 56.0 accepted 111 111 coverage 1.00000 risk 0.46847
+-17 0.5 errors 25.0 34.0 accepted 63 70 coverage 0.59910 risk 0.44127
+-17 1 errors 9.0 19.0 accepted 30 39 coverage 0.31081 risk 0.39359
+-17 2 errors 3.0 3.0 accepted 5 4 coverage 0.04054 risk 0.67500
++17 0 errors 50.0 54.0 accepted 111 111 coverage 1.00000 risk 0.46847
++17 0.5 errors 33.0 30.0 accepted 72 62 coverage 0.60360 risk 0.47110
++17 1 errors 18.0 15.0 accepted 37 31 coverage 0.30631 risk 0.48518
++17 2 errors 1.0 3.0 accepted 5 6 coverage 0.04955 risk 0.35000
+2015-03-02 including copies
+A early/late 162 115 fast/slow lag 0.2 -0.5 correct 73 66 62 60 63 58 ties 0 0 0 0 0 0
+B early/late 162 115 fast/slow lag 0.0 0.5 correct 68 57 59 67 68 63 ties 0 0 0 0 0 0
+2015-03-02 accuracy 0.61304 0.53478 0.52609 0.55217 0.56957 0.52609
+sw15_078a sw15_078b skip/buffer 0 5 early, late: short irregular copy retained [301, 0, 0, 0] [174, 25, 0, 101]
+2015-03-19 primary
+abstain 0 101
+2015-03-19 including copies
+abstain 0 101
+sw15_090a sw15_090b skip/buffer 0 5 early, late: short irregular copy retained [334, 53, 6, 143] [299, 62, 5, 170]
+2015-03-31 primary
+A early/late 143 170 fast/slow lag 0.1 0.5 correct 99 80 83 81 89 77 ties 0 0 0 0 0 0
+B early/late 143 170 fast/slow lag 0.0 0.5 correct 84 83 85 82 84 80 ties 0 0 0 0 0 0
+2015-03-31 accuracy 0.53824 0.47941 0.49412 0.47941 0.50882 0.46176
+fast 0 errors 71.0 86.0 accepted 170 170 coverage 1.00000 risk 0.46176
+fast 0.5 errors 47.0 52.0 accepted 110 100 coverage 0.61765 risk 0.47364
+fast 1 errors 25.0 22.0 accepted 51 42 coverage 0.27353 risk 0.50700
+fast 2 errors 4.0 3.0 accepted 10 6 coverage 0.04706 risk 0.45000
+-17 0 errors 90.0 87.0 accepted 170 170 coverage 1.00000 risk 0.52059
+-17 0.5 errors 57.0 47.0 accepted 105 94 coverage 0.58529 risk 0.52143
+-17 1 errors 28.0 20.0 accepted 51 47 coverage 0.28824 risk 0.48728
+-17 2 errors 3.0 4.0 accepted 8 7 coverage 0.04412 risk 0.47321
++17 0 errors 87.0 85.0 accepted 170 170 coverage 1.00000 risk 0.50588
++17 0.5 errors 58.0 43.0 accepted 109 97 coverage 0.60588 risk 0.48770
++17 1 errors 29.0 21.0 accepted 54 48 coverage 0.30000 risk 0.48727
++17 2 errors 7.0 1.0 accepted 8 2 coverage 0.02941 risk 0.68750
+2015-03-31 including copies
+A early/late 149 175 fast/slow lag 0.1 0.5 correct 102 87 87 85 92 79 ties 0 0 0 0 0 0
+B early/late 149 175 fast/slow lag 0.0 0.5 correct 83 89 88 84 83 81 ties 0 0 0 0 0 0
+2015-03-31 accuracy 0.52857 0.50286 0.50000 0.48286 0.50000 0.45714
+sw15_091a sw15_091b skip/buffer 0 5 early, late: short irregular copy retained [206, 66, 10, 116] [223, 45, 0, 129]
+2015-04-01 primary
+A early/late 116 129 fast/slow lag -0.4 -0.3 correct 82 63 68 66 65 75 ties 0 0 0 0 0 0
+B early/late 116 129 fast/slow lag -0.2 0.2 correct 78 63 62 65 79 68 ties 0 0 0 0 0 0
+2015-04-01 accuracy 0.62016 0.48837 0.50388 0.50775 0.55814 0.55426
+fast 0 errors 47.0 51.0 accepted 129 129 coverage 1.00000 risk 0.37984
+fast 0.5 errors 31.0 23.0 accepted 86 80 coverage 0.64341 risk 0.32398
+fast 1 errors 16.0 11.0 accepted 43 44 coverage 0.33721 risk 0.31105
+fast 2 errors 0.0 1.0 accepted 7 8 coverage 0.05814 risk 0.06250
+-17 0 errors 66.0 66.0 accepted 129 129 coverage 1.00000 risk 0.51163
+-17 0.5 errors 39.0 35.0 accepted 77 73 coverage 0.58140 risk 0.49297
+-17 1 errors 18.0 17.0 accepted 32 45 coverage 0.29845 risk 0.47014
+-17 2 errors 2.0 2.0 accepted 2 10 coverage 0.04651 risk 0.60000
++17 0 errors 61.0 67.0 accepted 129 129 coverage 1.00000 risk 0.49612
++17 0.5 errors 37.0 43.0 accepted 78 80 coverage 0.61240 risk 0.50593
++17 1 errors 17.0 20.0 accepted 34 33 coverage 0.25969 risk 0.55303
++17 2 errors 1.0 1.0 accepted 4 1 coverage 0.01938 risk 0.62500
+2015-04-01 including copies
+A early/late 126 129 fast/slow lag -0.4 -0.3 correct 83 64 68 66 64 75 ties 0 0 0 0 0 0
+B early/late 126 129 fast/slow lag -0.2 0.2 correct 77 62 61 65 78 69 ties 0 0 0 0 0 0
+2015-04-01 accuracy 0.62016 0.48837 0.50000 0.50775 0.55039 0.55814
+primary
+dates 4 mean 0.56298 0.48265 0.49021 0.51967 0.54907 0.51553
+omit one: fast, vs shifts, vs slow 0.54392..0.59033 0.06072..0.08553 0.02027..0.07810
+adjacent dates bound 0.55757 0.48224 0.48728 0.52837 0.55427 0.51804
+including copies
+dates 4 mean 0.56640 0.49219 0.49603 0.52024 0.54335 0.51034
+omit one: fast, vs shifts, vs slow 0.54848..0.58726 0.05440..0.08734 0.02408..0.07300
+adjacent dates bound 0.56374 0.49105 0.49470 0.52855 0.54940 0.51124

@@ -1,0 +1,56 @@
+validated rows 896 paired draws, not independent recordings
+
+all 2.2 ms, cap 10981, low through 0.343, draws 128
+kept means (n, E) raw / capped / common / omitted 13473.72 1.864413 10613.02 1.878697 10287.84 1.876818 7281.12 1.923703
+  short of cap on average 367.98 not common 41624 of 1358467
+  low 0/128 one-sided upper 0.023132
+prefix means (n, E) raw / capped / common / omitted 13476.74 1.558514 10614.20 1.570523 10287.84 1.570947 7281.78 1.608575
+  short of cap on average 366.80 not common 41774 of 1358617
+  low 0/128 one-sided upper 0.023132
+low neither, K only, P only, both 128 0 0 0
+P minus K, mean and 95% Monte Carlo interval -0.308174 -0.331244 -0.285103 negative 126 range -0.678701 0.068677
+means raw / common / omitted -0.305898 -0.305871 -0.315127
+primary decision material loss
+
+all 1.3 ms, cap 10981, low through 0.343, draws 64
+kept means (n, E) raw / capped / common / omitted 13461.00 0.737346 10611.05 0.751600 10384.47 0.750897 7281.97 0.805996
+  short of cap on average 369.95 not common 14501 of 679107
+  low 2/64 one-sided upper 0.095122 at most three
+prefix means (n, E) raw / capped / common / omitted 13458.72 0.635755 10609.53 0.640497 10384.47 0.639458 7279.70 0.701995
+  short of cap on average 371.47 not common 14404 of 679010
+  low 7/64 one-sided upper 0.195640 over three
+low neither, K only, P only, both 57 0 5 2
+P minus K, mean and 95% Monte Carlo interval -0.111104 -0.129271 -0.092937 negative 61 range -0.265961 0.073625
+means raw / common / omitted -0.101590 -0.111439 -0.104001
+
+all 0.0 ms, cap 10981, low through 0.343, draws 64
+none means (n, E) raw / capped / common / omitted 13451.28 0.114381 10606.00 0.127989 10606.00 0.127989 7279.70 0.191540
+  short of cap on average 375.00 not common 0 of 678784
+  low 54/64 one-sided upper 0.912705
+
+nearest 2.2 ms, cap 6489, low through 0.303, draws 128
+kept means (n, E) raw / capped / common / omitted 7119.27 1.611244 6065.41 1.607415 5834.66 1.608143 4245.70 1.647972
+  short of cap on average 423.59 not common 29537 of 776373
+  low 0/128 one-sided upper 0.023132
+prefix means (n, E) raw / capped / common / omitted 7119.62 1.371098 6065.57 1.365601 5834.66 1.373069 4245.86 1.397623
+  short of cap on average 423.43 not common 29557 of 776393
+  low 0/128 one-sided upper 0.023132
+low neither, K only, P only, both 128 0 0 0
+P minus K, mean and 95% Monte Carlo interval -0.241815 -0.270175 -0.213454 negative 118 range -0.614175 0.137295
+means raw / common / omitted -0.240146 -0.235073 -0.250349
+
+nearest 1.7 ms, cap 6489, low through 0.303, draws 64
+kept means (n, E) raw / capped / common / omitted 7108.69 1.048174 6065.55 1.055554 5875.28 1.058727 4244.80 1.105186
+  short of cap on average 423.45 not common 12177 of 388195
+  low 4/64 one-sided upper 0.137340 over three
+prefix means (n, E) raw / capped / common / omitted 7111.19 0.912774 6065.52 0.922977 5875.28 0.919793 4244.50 0.967665
+  short of cap on average 423.48 not common 12175 of 388193
+  low 4/64 one-sided upper 0.137340 over three
+low neither, K only, P only, both 59 1 1 3
+P minus K, mean and 95% Monte Carlo interval -0.132577 -0.164577 -0.100577 negative 52 range -0.360439 0.115442
+means raw / common / omitted -0.135400 -0.138934 -0.137521
+
+nearest 0.0 ms, cap 6489, low through 0.303, draws 64
+none means (n, E) raw / capped / common / omitted 7106.25 0.135127 6064.33 0.155992 6064.33 0.155992 4244.48 0.196033
+  short of cap on average 424.67 not common 0 of 388117
+  low 46/64 one-sided upper 0.809674

@@ -1,0 +1,134 @@
+cut, lowest, highest 11.800000190734863 11.75 11.850000381469727
+cut, lowest, highest 0.4000000059604645 0.39499998092651367 0.4050000011920929
+drop week, printed pairs 2849 81
+
+pooled
+files, dates, starts, retained or optional, optional 470 182 512 254496 5524
+source    N D weeks point lower upper, percentage points
+printed 1047 -125 54 -0.994906 -2.712843 +0.481287 inside
+none 1038 -135 54 -1.083815 -2.801883 +0.391296 inside
+all 1050 -136 55 -1.079365 -2.720040 +0.361145 inside
+N limits 1038 1050
+D limits -199 -72
+weeks that can enter or leave [2845]
+weeks, direction, point, draw bound 54 min -1.591491 -3.280545
+weeks, direction, point, draw bound 54 max -0.590112 +0.879141
+weeks, direction, point, draw bound 55 min -1.573985 -3.234864
+weeks, direction, point, draw bound 55 max -0.573614 +0.859534
+weekly N vectors checked 3072
+low point witness 1042 -199 54 -1.591491 -3.280545 -0.139922 inside
+low endpoint witness 1042 -199 54 -1.591491 -3.280545 -0.139922 inside
+high point witness 1046 -72 55 -0.573614 -2.240190 +0.858650 inside
+high endpoint witness 1043 -74 54 -0.591243 -2.321620 +0.879141 inside
+exact 54 <=-4 min/max % 0.01203486617 0.3302818399 max below 2.5%
+exact 54 >=+4 min/max % 3.539140531e-10 1.536671658e-07 max below 2.5%
+exact 55 <=-4 min/max % 0.01091714921 0.3062951738 max below 2.5%
+exact 55 >=+4 min/max % 4.766912629e-10 1.890293766e-07 max below 2.5%
+positive D impossible, maximum -72
+local starts 512, start both 2, start from zero 1, pairs 1047, near zero 1037, near all fillings 1036, both 3, both at one centre 3, zero to opposite 1, zero to opposite same centre 1, uniform opposite 1, missed from zero 0, missed same strict endpoints 0
+both signs: UTC split printed, none/all D, (cost, mask, centre, D)
+20220506T132110Z 61 39 0 0 (1, 64, 39, -1) (1, 128, 39, 1)
+20221017T062110Z 42 172 1 -1 (2, 5, 172, -1) (0, 0, 172, 1)
+20240817T232124Z 77 5 0 -1 (1, 131072, 5, -1) (1, 4194304, 5, 1)
+  stamp, split, printed centre, cost, mask 20221017T062110Z 42 172 2 5
+  none centre D before after 172 1 000001000000 000010000001
+  witness centre D before after 172 -1 001001000001 000010000001
+  all centre D before after 172 -1 001001000001 000010000001
+  optional bit, second, microdegrees, flags 0 162.4632568359375 170980478 1
+  optional bit, second, microdegrees, flags 2 207.4370574951172 169894858 2
+(N,D) necessary, loud/alike/both, files, incompatible none/every 148 123 24 1 101 69 10
+roster necessary, loud/alike/both, files, incompatible none/every 179 146 30 3 112 99 31
+
+2022
+files, dates, starts, retained or optional, optional 284 111 310 142113 2988
+source    N D weeks point lower upper, percentage points
+printed 591 -101 30 -1.424140 -3.760149 +0.736541 inside
+none 584 -119 30 -1.698059 -4.085702 +0.466830 outside
+all 591 -107 30 -1.508742 -3.869696 +0.686288 inside
+N limits 584 591
+D limits -148 -78
+weeks that can enter or leave []
+weeks, direction, point, draw bound 30 min -2.108262 -4.492838
+weeks, direction, point, draw bound 30 max -1.101695 +1.034887
+weekly N vectors checked 96
+low point witness 585 -148 30 -2.108262 -4.492838 +0.101825 outside
+low endpoint witness 585 -148 30 -2.108262 -4.492838 +0.101825 outside
+high point witness 590 -78 30 -1.101695 -3.460041 +1.030070 inside
+high endpoint witness 589 -78 30 -1.103565 -3.460145 +1.034887 inside
+exact 30 <=-4 min/max % 0.964446396 6.324578438 max above 2.5%
+exact 30 >=+4 min/max % 1.412703472e-05 0.0003524401178 max below 2.5%
+positive D impossible, maximum -78
+2022 annual diagnostic, exhausted lower cost counts 1 38 713
+nonzero masks 20220929T090110Z=134217728 20221001T004110Z=32 20221011T202110Z=128
+first passing annual witness 584 -116 30 -1.655251 -3.994193 +0.490342 inside
+seeds 1-100, neither / only witness / only baseline / both pass 84 15 0 1
+million draws none -4.117839 +0.502874
+million draws three -4.053238 +0.534188
+exact 2022 none <=-4 / >=+4 % 3.082656183 0.000062559
+exact 2022 three <=-4 / >=+4 % 2.753620295 0.000069146
+cost 0 best exact lower tail % at or below cost 3.082656183
+cost 1 best exact lower tail % at or below cost 2.933164434
+cost 2 best exact lower tail % at or below cost 2.804376404
+cost 3 best exact lower tail % at or below cost 2.683371593
+cost 4 best exact lower tail % at or below cost 2.582352370
+2022 exact-law diagnostic, exhausted cheaper choices 1 18 163 992 4572
+nonzero masks 20220701T122110Z=32 20220726T220110Z=32 20220810T220110Z=1 20220910T192110Z=32 20221011T202110Z=128
+exact-law witness on original draws 586 -114 30 -1.621160 -3.952800 +0.519076 inside
+exact 30 <=-4 min/max % 2.493434702 2.493434702 max below 2.5%
+exact 30 >=+4 min/max % 6.79461921e-05 6.79461921e-05 max below 2.5%
+local starts 310, start both 2, start from zero 1, pairs 591, near zero 584, near all fillings 584, both 2, both at one centre 2, zero to opposite 1, zero to opposite same centre 1, uniform opposite 1, missed from zero 0, missed same strict endpoints 0
+(N,D) necessary, loud/alike/both, files, incompatible none/every 82 68 13 1 57 34 6
+roster necessary, loud/alike/both, files, incompatible none/every 92 72 18 2 61 52 19
+
+2024
+files, dates, starts, retained or optional, optional 186 71 202 112383 2536
+source    N D weeks point lower upper, percentage points
+printed 456 -24 24 -0.438596 -2.895368 +1.415545 inside
+none 454 -16 24 -0.293686 -2.751012 +1.460707 inside
+all 459 -29 25 -0.526507 -2.670961 +1.310410 inside
+N limits 454 459
+D limits -51 6
+weeks that can enter or leave [2845]
+weeks, direction, point, draw bound 24 min -0.929978 -3.251160
+weeks, direction, point, draw bound 24 max +0.073421 +1.860638
+weeks, direction, point, draw bound 25 min -0.891557 -3.001734
+weeks, direction, point, draw bound 25 max +0.109890 +1.928927
+weekly N vectors checked 32
+low point witness 457 -51 24 -0.929978 -3.251160 +0.835195 inside
+low endpoint witness 457 -51 24 -0.929978 -3.251160 +0.835195 inside
+high point witness 455 6 25 +0.109890 -2.166871 +1.928927 inside
+high endpoint witness 455 6 25 +0.109890 -2.166871 +1.928927 inside
+exact 24 <=-4 min/max % 0.1510331823 0.6632916805 max below 2.5%
+exact 24 >=+4 min/max % 5.185535061e-05 0.00274272768 max below 2.5%
+exact 25 <=-4 min/max % 0.127538955 0.5785037395 max below 2.5%
+exact 25 >=+4 min/max % 8.819550654e-05 0.003678393983 max below 2.5%
+D gain from none never exceeds cost in any file of this panel
+minimum admissions for positive D 17 best D at lower cost 0
+nonzero masks 20240612T224124Z=2 20240617T132124Z=524288 20240621T232124Z=256 20240708T132124Z=256 20240711T204124Z=3 20240719T182124Z=65536 20240725T180124Z=4096 20240815T234124Z=128 20240816T092124Z=32768 20240816T194124Z=32768 20240817T192124Z=8192 20240817T232124Z=4194304 20240819T140124Z=64 20240827T212124Z=1024 20240831T202124Z=768
+positive D witness 455 1 25 +0.018315 -2.258422 +1.771143 inside
+local starts 202, start both 0, start from zero 0, pairs 456, near zero 453, near all fillings 452, both 1, both at one centre 1, zero to opposite 0, zero to opposite same centre 0, uniform opposite 0, missed from zero 0, missed same strict endpoints 0
+(N,D) necessary, loud/alike/both, files, incompatible none/every 66 55 11 0 44 35 4
+roster necessary, loud/alike/both, files, incompatible none/every 87 74 12 1 51 47 12
+
+drop largest printed week
+files, dates, starts, retained or optional, optional 441 176 481 236868 5108
+source    N D weeks point lower upper, percentage points
+printed 966 -139 53 -1.199103 -2.942479 +0.371993 inside
+none 957 -157 53 -1.367119 -3.082957 +0.169690 inside
+all 969 -149 54 -1.281390 -3.057147 +0.262775 inside
+N limits 957 969
+D limits -212 -94
+weeks that can enter or leave [2845]
+weeks, direction, point, draw bound 53 min -1.838363 -3.567066
+weeks, direction, point, draw bound 53 max -0.829876 +0.715692
+weeks, direction, point, draw bound 54 min -1.819127 -3.568250
+weeks, direction, point, draw bound 54 max -0.811744 +0.725706
+weekly N vectors checked 3072
+low point witness 961 -212 53 -1.838363 -3.567066 -0.266013 inside
+low endpoint witness 962 -210 54 -1.819127 -3.568250 -0.288265 inside
+high point witness 965 -94 54 -0.811744 -2.577751 +0.725560 inside
+high endpoint witness 962 -95 54 -0.822938 -2.589732 +0.725706 inside
+exact 53 <=-4 min/max % 0.03420662255 0.7911842166 max below 2.5%
+exact 53 >=+4 min/max % 1.200775179e-09 3.694806201e-07 max below 2.5%
+exact 54 <=-4 min/max % 0.03106431973 0.7359045704 max below 2.5%
+exact 54 >=+4 min/max % 1.597887602e-09 4.511634658e-07 max below 2.5%

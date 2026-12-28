@@ -1,0 +1,35 @@
+Every sound that both readers call a buzz, once
+   Blake Escarpment, 3 dB less: 210 of 381, 55% (48% to 63%), 37 dates with a buzz in the originals
+   Blake Escarpment, 6 dB less: 114 of 381, 30% (23% to 38%), 37 dates with a buzz in the originals
+   Blake Escarpment, 9 dB less: 43 of 381, 11% (7% to 16%), 37 dates with a buzz in the originals
+   Blake Escarpment, 12 dB less: 23 of 381, 6% (3% to 10%), 37 dates with a buzz in the originals
+   Blake Escarpment, 3 dB less, whales that were followed: 197 of 351, 56% (49% to 64%)
+   Jordan Basin, 3 dB less: 50 of 106, 47% (32% to 62%), 19 dates with a buzz in the originals
+   Jordan Basin, 3 dB less, whales that were followed: 49 of 97, 51% (35% to 67%)
+Blake Escarpment, originals: 316 buzzes in 98 h of following on 47 dates
+   3 dB less: 174 buzzes, 55% (47% to 64%), in an hour of following 64% (54% to 74%). To put it right by 1.8 (1.6 to 2.1), formula for a layer 2.0, for the whole volume 2.8. Loudest whale of the recording under 30 dB 50%, 30 or more 61%
+   6 dB less: 98 buzzes, 31% (23% to 40%), in an hour of following 45% (32% to 57%). To put it right by 3.2 (2.5 to 4.4), formula for a layer 4.0, for the whole volume 7.9. Loudest whale of the recording under 30 dB 24%, 30 or more 40%
+   9 dB less: 36 buzzes, 11% (7% to 16%), in an hour of following 22% (13% to 32%). To put it right by 8.8 (6.1 to 14.8), formula for a layer 7.9, for the whole volume 22.4. Loudest whale of the recording under 30 dB 5%, 30 or more 19%
+   12 dB less: 21 buzzes, 7% (3% to 11%), in an hour of following 19% (9% to 31%). To put it right by 15.0 (9.3 to 33.0), formula for a layer 15.8, for the whole volume 63.1. Loudest whale of the recording under 30 dB 3%, 30 or more 11%
+Single buzzes found again
+   3 dB less: 153 of 316, 48% (40% to 57%). By their level: under 11 dB 2 of 47, 4%, 11 to 13 dB 49 of 125, 39%, 13 to 16 dB 54 of 91, 59%, 16 or more dB 48 of 53, 91%
+   6 dB less: 86 of 316, 27% (20% to 35%). By their level: under 11 dB 2 of 47, 4%, 11 to 13 dB 15 of 125, 12%, 13 to 16 dB 31 of 91, 34%, 16 or more dB 38 of 53, 72%
+   9 dB less: 37 of 316, 12% (7% to 17%). By their level: under 11 dB 0 of 47, 0%, 11 to 13 dB 4 of 125, 3%, 13 to 16 dB 12 of 91, 13%, 16 or more dB 21 of 53, 40%
+   12 dB less: 18 of 316, 6% (3% to 9%). By their level: under 11 dB 0 of 47, 0%, 11 to 13 dB 2 of 125, 2%, 13 to 16 dB 5 of 91, 5%, 16 or more dB 11 of 53, 21%
+Jordan Basin, 3 dB less: 33 of 97 found again, 34% (24% to 41%), foretold by level and clicks 48, by the level 35, by the clicks 59
+Real whales for one from the copies with 6 and 12 dB less, buzzes in an hour, same recorder and loudness, under 27 dB
+   PLANNED: 0.96 (0.71 to 1.50), real 311 in 343 h, copies 93 in 98 h
+   only other recordings, and copies of whales that were loud themselves: 0.77 (0.53 to 1.42), real 160 in 266 h, copies 71 in 55 h
+   the same, only real ones of dates without a counted minute of the originals: 1.25 (0.50 to 2.92), real 40 in 60 h, copies 71 in 55 h
+   the same, and without the first and last date of every recording that was copied: 1.15 (0.35 to 2.82), real 34 in 58 h, copies 71 in 55 h
+   like depth of the whale as well, unknown depth as a class of its own: 1.32 (1.02 to 2.01), real 311 in 343 h, copies 93 in 98 h
+   like depth, only minutes with a known depth: 1.44 (1.06 to 2.44), real 231 in 169 h, copies 77 in 76 h. The depth is unknown in 51% of the real minutes and in 22% of the copies
+   the same minutes, whatever the depth: 0.99 (0.69 to 1.65), real 231 in 169 h, copies 77 in 76 h
+   without copies to which a recording with quick clicks was added: 0.91 (0.66 to 1.46), real 311 in 343 h, copies 82 in 79 h
+   all rows of the rule, whatever the readers say: 1.29 (1.03 to 1.77), real 753 in 343 h, copies 167 in 98 h
+   only minutes of 21 to 27 dB: 1.04 (0.77 to 1.58), real 208 in 76 h, copies 56 in 22 h
+   each class of loudness, no vote, under 15 dB: 0.48 (0.14 to 403.43), real 10 in 62 h, copies 5 in 15 h
+   each class of loudness, no vote, 15 to 18 dB: 1.30 (0.56 to 10.22), real 33 in 123 h, copies 7 in 34 h
+   each class of loudness, no vote, 18 to 21 dB: 0.78 (0.50 to 1.43), real 60 in 81 h, copies 25 in 27 h
+   each class of loudness, no vote, 21 to 24 dB: 1.11 (0.71 to 2.16), real 92 in 49 h, copies 25 in 15 h
+   each class of loudness, no vote, 24 to 27 dB: 0.99 (0.71 to 1.46), real 116 in 27 h, copies 31 in 7 h

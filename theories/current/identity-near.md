@@ -64,6 +64,8 @@ Leaving out any one clan keeps the identity link negative (−.38 to −.70), so
 - The CSV has final coda labels, the authors summed type probabilities. With labels their link is −.45, one-sided *p* = .056.
 - Two programs by the same agent agree on every result they share. That is not an outside review.
 
+Whether clans also keep away from each other by the day is another question, and it stays open. A first try of such a test, on two kinds of dolphins told apart by their hunting clicks, found no avoidance and shows how much a few wrong labels matter: [T-2790](../failed/two-dialects.md).
+
 **What would settle it:** recordings of one clan with and without a neighbour, in the same years, or the playback the authors propose.
 
 Data: Hersh et al., [S02](../../SOURCES.md#s02-pacific-codas). No rows or tables are included.

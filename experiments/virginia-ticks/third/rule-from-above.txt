@@ -1,0 +1,16 @@
+RULE "FROM ABOVE", written before any beam of the late sound was computed (second analyst)
+
+Trains: the double trains of fresh.csv, as in test D. Sound 1.5 to 7.6 kHz, clicks lined up as in energy.py.
+Array: Table 23 of the BOEM report and the arm lengths in recorders.csv. Hydrophone 1 on top of the upright arm, 3 in the corner, 2 and 4 at the ends of the level arms. 1500 m/s. Lean unknown, taken as 0.
+Beam in direction u: the four hydrophones shifted by r.u/c and averaged. Beams: straight up; 24 at the horizon, every 15 degrees; straight down; toward the caller (median bearing and height of the train in the click table).
+Energy of a beam: 2 ms sums, median over the clicks of a train, less the background of the same beam (median from -200 to -25 ms), divided by the click as the four hydrophones hear it (the same number as in test D), cut to -1..0.05, averaged over trains with the weights of test D.
+X(beam, window) = mean in the window less the mean of the flanks (15 to 60 ms outside both edges). Windows as in amendment 5: 257-283 ms and 317-343 ms.
+U = X(up), H = mean of X over the 24 beams at the horizon, O = X of the plain four hydrophones (no beam). Days drawn 4,000 times.
+
+Power first, with the due windows closed: into the sound of the same trains I add, 150 ms after each click (each train its own offset, uniform within 7 ms; each click within 0.5 ms), the mean click of the train on hydrophone 3 as it would reach the array (a) from straight above, (b) from 80 degrees at a random azimuth, (c) from the direction of the caller, (d) from the floor below. Its strength is set so that O of the planted window (137-163 ms) equals the O that the energy of test D gives in the due window. Sound after 225 ms is not read in this step.
+
+Reading, for each recorder:
+ FROM ABOVE      if the lower 2.5% end of U and that of U - H are above 0 in the own window, and not both so in the window of the other recorder.
+ NOT FROM ABOVE  if the upper 97.5% end of U - H lies below half of what plant (a) gives, and plant (a) itself passes "from above" at this recorder.
+ NO ANSWER       otherwise. If plant (a) does not pass, the array is too small or the echo too faint, and I say so.
+Told beside, without a vote: the beam toward the caller and straight down, a map of X over all directions, and the same in 15 ms round the highest place of test D.

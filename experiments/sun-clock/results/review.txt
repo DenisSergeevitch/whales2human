@@ -1,0 +1,24 @@
+1. "Mean direction" and "one vote" read as length 1: every date an arrow of length 1, and every series too. The scorer keeps the length, so a date or a series spread over the day counts less
+   Gulf dolphins: as scored -0.21 as assumed | dates of length 1 -0.18 (-0.85 to +0.44) as assumed | dates and series of length 1 -0.23 | summer time step, dates of length 1 -0.10 (-0.50 to +0.33) no summer time
+   Pacific white-sided dolphins: as scored -0.79 as assumed | dates of length 1 -0.71 (-1.32 to -0.05) as assumed | dates and series of length 1 -0.60 | summer time step, dates of length 1 -0.74 (-2.03 to +0.43) no summer time
+   Western North Atlantic: as scored -0.49 as assumed | dates of length 1 -0.37 (-0.67 to -0.09) as assumed | dates and series of length 1 -0.40 | summer time step, dates of length 1 -0.08 (-0.36 to +0.19) no summer time
+   Hawaii: as scored -9.80 off by -10 | dates of length 1 -9.80 (-10.33 to -9.22) off by -10 | dates and series of length 1 -9.76 | summer time step, dates of length 1 +0.10 (-0.28 to +0.45) no summer time
+2. Ship surveys, 60 other seeds of the random draw: how often each answer comes out
+   surveys named over the seeds: legal 25 to 27, universal 0 to 1, cannot tell 13 to 15. Universal time ruled out by the dark in 40 of 41, no draw needed
+   changes with the seed: NEFSC Survey 1998 1: legal 36, cannot tell 24
+   changes with the seed: SEFSC GoMex Oceanic 2001: legal 52, cannot tell 8
+   changes with the seed: AMAPPS Northeast Shipboard Cruise Summer 2021: universal 52, cannot tell 8
+3. First sound file in the archive minus 10 hours, rounded down to the hour, against the first label of the table
+   Hawaii: table 2008-04-18 20:00, archive in Hawaiian time 2008-04-18 20:56:00
+   Hawaii: table 2010-04-30 14:00, archive in Hawaiian time 2010-04-30 14:34:04
+   Hawaii: table 2016-07-03 14:00, archive in Hawaiian time 2016-07-03 14:00:00
+   Kauai: table 2016-07-08 14:00, archive in Hawaiian time 2016-07-08 14:00:00
+   Manawai: table 2010-05-31 14:00, archive in Hawaiian time 2010-05-31 14:33:45
+   Manawai: table 2016-08-19 14:00, archive in Hawaiian time 2016-08-19 14:00:00
+   Manawai: table 2018-10-14 14:00, archive in Hawaiian time 2018-10-14 14:00:00
+   the same hour in 7 of 16, to the second in 4, other in 9
+4. Hours printed by the owners in Hawaiian time (Ziegenhorn 2023), against the labels of the table: share of recorded hours with clicks, in %, labels 0 to 23
+   rough-toothed dolphins, printed: fewest at 14:00 to 15:00, Kauai: 4038 hours, most at 4, fewest at 14: 31.3 31.3 33.3 33.6 35.9 35.8 31.4 25.8 24.3 23.3 20.9 14.9 10.6 8.3 7.4 9.5 11.4 15.8 23.9 32.0 32.8 30.9 30.3 30.3
+   Cuvier's beaked whales, printed: most at 8:00 to 9:00, Manawai: 1192 hours, most at 9, fewest at 19: 1.9 2.0 2.3 2.8 3.1 3.2 3.3 3.6 4.0 4.4 3.2 3.2 3.0 3.0 2.9 2.6 2.7 3.3 2.2 1.5 2.6 1.8 1.7 2.3
+   false killer whales, printed: most at 10:00 to 11:00, Kauai: 480 hours, most at 7, fewest at 21: 2.0 2.3 1.6 2.5 3.2 3.8 4.1 4.3 4.3 3.9 3.5 3.5 2.5 3.6 2.3 1.9 3.2 3.6 4.2 3.6 2.5 1.0 1.0 1.2
+   Kogia, printed: most around 13:00, Hawaii: 2043 hours, most at 10, fewest at 4: 2.1 2.3 2.5 2.6 1.9 2.4 3.4 3.0 3.2 3.9 5.0 4.5 4.2 4.0 3.5 3.7 3.0 2.7 3.2 3.2 2.9 2.9 2.6 2.4

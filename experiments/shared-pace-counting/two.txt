@@ -1,0 +1,8 @@
+
+test-other: published +0.63, lower end 0.13
+   both ends lost, rate 3: means -0.001 to +0.315, upper ends to +0.341; below the lower end 6 of 20; half the published reached in 1
+   both ends lost, rate 1: means -0.094 to +0.032, upper ends to +0.066; below the lower end 20 of 20; half the published reached in 0
+
+test-third: published +0.59, lower end 0.25
+   both ends lost, rate 3: means +0.056 to +0.313, upper ends to +0.328; below the lower end 8 of 20; half the published reached in 3
+   both ends lost, rate 1: means -0.081 to +0.047, upper ends to +0.069; below the lower end 20 of 20; half the published reached in 0

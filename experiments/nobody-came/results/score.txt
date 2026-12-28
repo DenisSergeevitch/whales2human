@@ -1,0 +1,46 @@
+T-2752 days   400 tables,   137 scored | missing +0.008 sd 0.047 mirror -0.003 sd 0.061 | printed loss 0.013 gain 0.003 (both 0.007 to 0.032) no 0.985 undecided 0.000 | range leaves out 0: 0.030 | clean
+        printed +0.124, remains +0.116 (+0.019 to +0.214), as far off in 0.017 (without scaling 0.012)
+T-2752 year   400 tables,   140 scored | missing -0.005 sd 0.053 mirror +0.002 sd 0.054 | printed loss 0.007 gain 0.025 (both 0.019 to 0.055) no 0.965 undecided 0.003 | range leaves out 0: 0.048 | clean
+        printed +0.124, remains +0.129 (+0.018 to +0.240), as far off in 0.032 (without scaling 0.022)
+T-2752 hit    200 tables,   136 scored | missing +0.000 sd 0.049 mirror +0.000 sd 0.059 | printed loss 0.000 gain 0.015 (both 0.005 to 0.043) no 0.980 undecided 0.005 | range leaves out 0: 0.045 | clean
+T-2752 plant  100 tables,   139 scored | missing +0.100 sd 0.041 mirror -0.017 sd 0.058 | printed loss 0.320 gain 0.000 (both 0.237 to 0.417) no 0.650 undecided 0.030 | range leaves out 0: 0.500 | biased
+T-2769 days   400 tables,   637 scored | missing -0.011 sd 0.033 mirror -0.014 sd 0.037 | printed loss 0.000 gain 0.003 (both 0.000 to 0.014) no 0.998 undecided 0.000 | range leaves out 0: 0.005 | clean
+        printed +0.238, remains +0.249 (+0.190 to +0.309), as far off in 0.002 (without scaling 0.002)
+T-2769 year   400 tables,   668 scored | missing -0.014 sd 0.037 mirror -0.022 sd 0.036 | printed loss 0.000 gain 0.003 (both 0.000 to 0.014) no 0.995 undecided 0.003 | range leaves out 0: 0.007 | clean
+        printed +0.238, remains +0.252 (+0.184 to +0.320), as far off in 0.002 (without scaling 0.002)
+T-2769 hit    200 tables,   647 scored | missing +0.117 sd 0.039 mirror +0.095 sd 0.048 | printed loss 0.070 gain 0.000 (both 0.042 to 0.114) no 0.770 undecided 0.160 | range leaves out 0: 0.630 | biased
+T-2769 plant  100 tables,   414 scored | missing +0.081 sd 0.052 mirror -0.077 sd 0.068 | printed loss 0.010 gain 0.000 (both 0.002 to 0.054) no 0.760 undecided 0.230 | range leaves out 0: 0.230 | biased
+T-2672 days   400 tables,    98 scored | missing -0.000 sd 0.080 mirror -0.011 sd 0.092 | printed loss 0.013 gain 0.000 (both 0.005 to 0.029) no 0.853 undecided 0.135 | range leaves out 0: 0.055 | clean
+        printed +0.067, remains +0.067 (-0.101 to +0.235), as far off in 0.449 (without scaling 0.411)
+T-2672 year   400 tables,    82 scored | missing +0.017 sd 0.113 mirror +0.001 sd 0.112 | printed loss 0.018 gain 0.000 (both 0.009 to 0.036) no 0.625 undecided 0.357 | range leaves out 0: 0.095 | clean
+        printed +0.067, remains +0.050 (-0.167 to +0.266), as far off in 0.651 (without scaling 0.656)
+T-2672 hit    200 tables,    95 scored | missing +0.006 sd 0.080 mirror -0.001 sd 0.086 | printed loss 0.015 gain 0.000 (both 0.005 to 0.043) no 0.855 undecided 0.130 | range leaves out 0: 0.040 | clean
+T-2672 plant  100 tables,    99 scored | missing +0.092 sd 0.074 mirror +0.012 sd 0.094 | printed loss 0.120 gain 0.000 (both 0.070 to 0.198) no 0.550 undecided 0.330 | range leaves out 0: 0.260 | biased
+T-2706 days   400 tables,  1196 scored | missing -0.012 sd 0.042 mirror +0.002 sd 0.051 | printed loss 0.000 gain 0.000 (both 0.000 to 0.010) no 1.000 undecided 0.000 | range leaves out 0: 0.035 | clean
+        printed +0.008, remains +0.020 (-0.084 to +0.124), as far off in 0.723 (without scaling 0.643)
+T-2706 hit    200 tables,  1243 scored | missing +0.009 sd 0.040 mirror +0.019 sd 0.053 | printed loss 0.005 gain 0.000 (both 0.001 to 0.028) no 0.990 undecided 0.005 | range leaves out 0: 0.015 | clean
+T-2706 plant  100 tables,  1193 scored | missing +0.069 sd 0.033 mirror -0.024 sd 0.049 | printed loss 0.190 gain 0.000 (both 0.125 to 0.278) no 0.790 undecided 0.020 | range leaves out 0: 0.260 | biased
+T-2757 days   400 tables,    83 scored | missing -0.002 sd 0.073 mirror +0.015 sd 0.077 | printed loss 0.010 gain 0.000 (both 0.004 to 0.025) no 0.755 undecided 0.235 | range leaves out 0: 0.043 | clean
+        printed +0.068, remains +0.070 (-0.057 to +0.197), as far off in 0.284 (without scaling 0.362)
+T-2757 year   400 tables,    89 scored | missing -0.032 sd 0.092 mirror +0.020 sd 0.070 | printed loss 0.018 gain 0.000 (both 0.009 to 0.036) no 0.843 undecided 0.140 | range leaves out 0: 0.122 | clean
+        printed +0.068, remains +0.100 (-0.065 to +0.265), as far off in 0.244 (without scaling 0.277)
+T-2757 hit    200 tables,    79 scored | missing -0.012 sd 0.079 mirror +0.023 sd 0.075 | printed loss 0.000 gain 0.000 (both 0.000 to 0.019) no 0.765 undecided 0.235 | range leaves out 0: 0.040 | clean
+T-2757 plant  100 tables,    83 scored | missing +0.093 sd 0.074 mirror +0.012 sd 0.080 | printed loss 0.120 gain 0.000 (both 0.070 to 0.198) no 0.310 undecided 0.570 | range leaves out 0: 0.220 | biased
+T-2774 days   400 tables,   487 scored | missing -0.032 sd 0.046 mirror -0.001 sd 0.078 | printed loss 0.003 gain 0.083 (both 0.061 to 0.116) no 0.915 undecided 0.000 | range leaves out 0: 0.085 | biased
+        printed -0.009, remains +0.023 (-0.065 to +0.111), as far off in 0.613 (without scaling 0.633)
+T-2774 year   400 tables,   451 scored | missing -0.028 sd 0.048 mirror -0.070 sd 0.102 | printed loss 0.003 gain 0.058 (both 0.041 to 0.088) no 0.938 undecided 0.003 | range leaves out 0: 0.060 | in between
+        printed -0.009, remains +0.019 (-0.069 to +0.107), as far off in 0.683 (without scaling 0.701)
+T-2774 plant  100 tables,   488 scored | missing +0.073 sd 0.036 mirror +0.010 sd 0.078 | printed loss 0.180 gain 0.000 (both 0.117 to 0.267) no 0.760 undecided 0.060 | range leaves out 0: 0.180 | biased
+T-2777 days   400 tables,   148 scored | missing +0.013 sd 0.038 mirror +0.010 sd 0.042 | printed loss 0.005 gain 0.003 (both 0.003 to 0.022) no 0.990 undecided 0.003 | range leaves out 0: 0.025 | clean
+        printed +0.086, remains +0.073 (+0.002 to +0.144), as far off in 0.050 (without scaling 0.065)
+T-2777 year   400 tables,   165 scored | missing +0.009 sd 0.037 mirror +0.010 sd 0.037 | printed loss 0.003 gain 0.003 (both 0.001 to 0.018) no 0.995 undecided 0.000 | range leaves out 0: 0.030 | clean
+        printed +0.086, remains +0.077 (+0.003 to +0.150), as far off in 0.032 (without scaling 0.027)
+T-2777 hit    200 tables,   161 scored | missing +0.033 sd 0.034 mirror +0.020 sd 0.034 | printed loss 0.010 gain 0.000 (both 0.003 to 0.036) no 0.985 undecided 0.005 | range leaves out 0: 0.130 | clean
+T-2777 plant  100 tables,   146 scored | missing +0.104 sd 0.039 mirror +0.002 sd 0.045 | printed loss 0.380 gain 0.000 (both 0.291 to 0.478) no 0.550 undecided 0.070 | range leaves out 0: 0.680 | biased
+
+by page: {'T-2752': 'clean', 'T-2769': 'clean', 'T-2672': 'clean', 'T-2706': 'clean', 'T-2757': 'clean', 'T-2774': 'biased', 'T-2777': 'clean'} 
+ANSWER: mixed
+
+naive, 100 tables
+T-2752: missing after, against all free times at that hour -0.387 (sd 0.071), against the hour before +0.105 (sd 0.048)
+T-2769: missing after, against all free times at that hour -0.184 (sd 0.043), against the hour before -0.083 (sd 0.044)

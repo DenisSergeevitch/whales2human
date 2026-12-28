@@ -1,0 +1,4 @@
+p, masks, event outcomes, gap outcomes 1/4 5462 37326 15982
+p, masks, event outcomes, gap outcomes 1/2 5462 37326 15982
+p, masks, event outcomes, gap outcomes 3/4 5462 37326 15982
+All conditional means and variances match exactly.

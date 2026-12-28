@@ -1,0 +1,66 @@
+empty clip phases 0
+phase pair windows standard recent level recent-standard recent-level
+0 1 13 4 4 4 0 0
+0 2 29 27 27 27 0 0
+0 3 12 5 6 6 1 0
+0 4 21 4 5 4 1 1
+0 5 13 7 8 8 1 0
+0 6 35 29 29 29 0 0
+0 pool 123 76 79 78 3 1
+equal mixture pp 6 +3.46459 +0.79365
+1 1 17 4 4 4 0 0
+1 2 30 27 27 27 0 0
+1 3 13 4 5 4 1 1
+1 4 20 4 5 4 1 1
+1 5 17 10 10 10 0 0
+1 6 36 32 32 32 0 0
+1 pool 133 81 83 81 2 2
+equal mixture pp 6 +2.11538 +2.11538
+2 1 15 4 6 5 2 1
+2 2 30 26 26 26 0 0
+2 3 10 4 4 4 0 0
+2 4 16 3 4 3 1 1
+2 5 13 4 4 4 0 0
+2 6 36 32 32 32 0 0
+2 pool 120 73 76 74 3 2
+equal mixture pp 6 +3.26389 +2.15278
+3 1 15 6 8 7 2 1
+3 2 31 27 27 27 0 0
+3 3 13 5 5 5 0 0
+3 4 17 2 4 2 2 2
+3 5 13 7 7 7 0 0
+3 6 36 32 32 32 0 0
+3 pool 125 79 83 80 4 3
+equal mixture pp 6 +4.18301 +3.07190
+4 1 16 5 5 5 0 0
+4 2 29 26 25 26 -1 -1
+4 3 11 4 4 4 0 0
+4 4 18 4 6 4 2 2
+4 5 16 9 10 10 1 0
+4 6 34 29 29 29 0 0
+4 pool 124 77 79 78 2 1
+equal mixture pp 6 +2.31881 +1.27714
+5 1 16 7 7 7 0 0
+5 2 27 25 24 25 -1 -1
+5 3 13 5 5 5 0 0
+5 4 18 4 6 5 2 1
+5 5 12 6 7 7 1 0
+5 6 38 33 33 33 0 0
+5 pool 124 80 82 82 2 0
+equal mixture pp 6 +2.62346 +0.30864
+against standard pair min_net max_net defined_combinations min_pp max_pp
+standard 1 0 2 36 +0.00000 +14.28571
+standard 2 -1 0 36 -3.70370 +0.00000
+standard 3 0 1 36 +0.00000 +10.00000
+standard 4 1 2 36 +4.76190 +11.76471
+standard 5 0 1 36 +0.00000 +8.33333
+standard 6 0 0 36 +0.00000 +0.00000
+standard pooled net 0 6 equal mixture pp +0.17637 +7.39729
+against level pair min_net max_net defined_combinations min_pp max_pp
+level 1 0 1 36 +0.00000 +7.14286
+level 2 -1 0 36 -3.70370 +0.00000
+level 3 0 1 36 +0.00000 +10.00000
+level 4 0 2 36 +0.00000 +11.76471
+level 5 0 0 36 +0.00000 +0.00000
+level 6 0 0 36 +0.00000 +0.00000
+level pooled net -1 4 equal mixture pp -0.61728 +4.81793

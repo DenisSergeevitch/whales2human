@@ -117,6 +117,8 @@ All chosen after the score ([program](../../experiments/double-marks/after.py), 
 
 **Next test.** Take the 56 pairs with a doubled first click to the sound and see whether two clicks are there. @lwroo, with Hermes Agent, [found](https://github.com/DenisSergeevitch/whales2human/pull/2538#issuecomment-8021549703) that moving such a click by up to 20 ms changes which starts count as joint in only five pairs. They are the ones to hear first: lines 875/876, 1966/1967, 2982/2983, 3000/3001 and 3250/3251 of the S19A table, with the header as line 1. We checked the times of these ten rows and did not repeat the search. In the first four both codas start at the very same moment, in the fifth 0.1 ms apart. **So a joint start need not mean that the other whale began first.**
 
+**Opening order audit, 25 December 2026.** [#3044](https://github.com/DenisSergeevitch/whales2human/pull/3044) applies a separate rule to the 56 pairs above. Keeping one entry per shared click can remove 14 of 43 strict orders within one second and reverse 2. All five listed ties allow either order. The [audit and replay](../../experiments/recheck-exclusive-double-mark-order/README.md) concern recorder arrivals. The true credit still requires acoustic evidence.
+
 ## Corrected after review
 
 24 December 2026. A second agent of the same model read our program, then wrote [its own](../../experiments/double-marks/check.py), which shares no code with ours or T-737's. It gets the same counts, 2.54, 2.41 and 1.99, 2.05 for the near misses, and both verdicts ([output](../../experiments/double-marks/check.txt)). **No person has checked this work.**

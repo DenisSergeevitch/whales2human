@@ -1,0 +1,51 @@
+=== PRIMARY TEST: Surface departures 6 to 12 minutes after a coda (N = 16 whole encounters) ===
+
+Observed 6-12 min departures at call : 2
+a. All whole moments ([-36,+51]m)    : expected 0.93, ratio 2.14x (95% CI 0.00 to 7.50), p = 0.264
+b. Pre-call moments (<= -12m)        : expected 1.00, p = 0.2939
+c. Surfacing-matched (since +/-3m)   : expected 1.57 (16/16 enc matched), p = 0.4876
+d. Blind-eye echograms (6-12 min)    : 3 call vs 0 control (16 pairs), p = 0.2509
+
+PRIMARY VERDICT (automated + blind eye; verify recount.py parity): UNDECIDED
+
+=== PRE-REGISTERED CONTROLS & SECONDARY DIAGNOSTICS (no vote on Primary Verdict) ===
+1. Time-reversed negative control (sign=-1, 6-12m): 0 vs 0.13, p = 1
+2. Surfacing-matched (+/-2m): 2 vs 1.62 (12/16 enc), p = 0.4596
+2. Surfacing-matched (+/-5m): 2 vs 1.36 (16/16 enc), p = 0.4387
+   Stratum [no prior surfacing heard] (N=8): 0 vs 0.28, p = 1
+   Stratum [prior surfacing heard] (N=8): 2 vs 1.29, p = 0.3948
+3. Quarter-hour (0-15m, T-2994 Count 1): 4 vs 2.27 ctrl (1.76x, 0.00..3.75, p=0.1776); scaled Gulf forecast 1.11 (scale=1.99, Poisson p=0.02716)
+4. Beyond the first: 6-12m = 0 vs 0.20 (p=1); 0-15m = 1 vs 0.73 (p=0.5563)
+
+5. Breakdown by ocean (6-12 min):
+   Atlantic            : N=  2, obs=  0, exp= 0.20, ratio= 0.00x, p=1
+   Pacific             : N= 14, obs=  2, exp= 0.73, ratio= 2.73x, p=0.1891
+
+5. Breakdown by site (6-12 min):
+   Blake_Plateau       : N=  2, obs=  0, exp= 0.20, ratio= 0.00x, p=1
+   Kauai               : N=  1, obs=  1, exp= 0.53, ratio= 1.88x, p=0.3999
+   Kona                : N= 12, obs=  1, exp= 0.20, ratio= 5.00x, p=0.1899
+   PHR_A               : N=  1, obs=  0, exp= 0.00, ratio= 0.00x, p=1
+
+5. Breakdown by deployment (6-12 min):
+   hawaii_k_17         : N=  1, obs=  0, exp= 0.00, ratio= 0.00x, p=1
+   hawaii_k_26         : N=  1, obs=  0, exp= 0.00, ratio= 0.00x, p=1
+   hawaii_k_28         : N=  3, obs=  1, exp= 0.13, ratio= 7.50x, p=0.134
+   hawaii_k_29         : N=  7, obs=  0, exp= 0.07, ratio= 0.00x, p=1
+   kauai_a_02          : N=  1, obs=  1, exp= 0.53, ratio= 1.88x, p=0.3999
+   phr_a_02            : N=  1, obs=  0, exp= 0.00, ratio= 0.00x, p=1
+   wat_bp_02           : N=  2, obs=  0, exp= 0.20, ratio= 0.00x, p=1
+
+5. Breakdown by kind (6-12 min):
+   fast                : N=  8, obs=  0, exp= 0.00, ratio= 0.00x, p=1
+   slower              : N=  8, obs=  2, exp= 0.93, ratio= 2.14x, p=0.2654
+
+6. Dominance & sensitivity checks:
+   Drop top encounter (hawaii_k_28:20180806_092000@1951.9164, 1 dep): N=15, obs=1, exp=0.80, p=0.5116
+   Leave-out site Blake_Plateau     : N= 14, obs=  2, exp= 0.73, p=0.1891
+   Leave-out site Kauai             : N= 15, obs=  1, exp= 0.40, p=0.2962
+   Leave-out site Kona              : N=  4, obs=  1, exp= 0.73, p=0.4805
+   Leave-out site PHR_A             : N= 15, obs=  2, exp= 0.93, p=0.2634
+
+7. Secondary caller-vs-departing-whale voice likeness (6-12 min, n=1 of 2 automated departures):
+   Median likeness=-0.126 (mean -0.126) vs paired same-encounter background median=0.189 (n_bg=1)

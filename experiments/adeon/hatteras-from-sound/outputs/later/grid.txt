@@ -1,0 +1,12 @@
+consecutive, link 3, click 15.1               +0.522 (+0.160 to +0.770) 80 pairs, 13 days, 10 above 0, worth 5.7; signs p 0.0386; widened x1.81 (-0.134 to +0.973)
+   20 degrees or more                         +0.480 (-0.065 to +0.852) 46 pairs, 11 days, 8 above 0, worth 5.5; signs p 0.1445
+any three, link 3, click 15.1                 +0.475 (+0.252 to +0.719) 101 pairs, 17 days, 11 above 0, worth 5.5; signs p 0.0229; widened x1.79 (+0.075 to +0.912)
+   20 degrees or more                         +0.424 (+0.151 to +0.737) 62 pairs, 16 days, 11 above 0, worth 5.0; signs p 0.0343
+consecutive, link 6, click 15.1               +0.573 (+0.349 to +0.752) 74 pairs, 13 days, 11 above 0, worth 6.2; signs p 0.0103; widened x1.74 (+0.183 to +0.884)
+   20 degrees or more                         +0.591 (+0.282 to +0.814) 46 pairs, 11 days, 9 above 0, worth 6.8; signs p 0.0215
+any three, link 6, click 15.1                 +0.299 (+0.130 to +0.479) 100 pairs, 17 days, 11 above 0, worth 7.0; signs p 0.0128; widened x1.63 (+0.024 to +0.592)
+   20 degrees or more                         +0.377 (+0.149 to +0.643) 62 pairs, 15 days, 12 above 0, worth 7.0; signs p 0.0186
+consecutive, link 3, click 11.8               +0.501 (+0.108 to +0.824) 95 pairs, 14 days, 10 above 0, worth 5.7; signs p 0.0624; widened x1.92 (-0.253 to +1.120)
+   20 degrees or more                         +0.569 (+0.156 to +0.896) 56 pairs, 12 days, 8 above 0, worth 6.2; signs p 0.0464
+consecutive, link 3, click 20                 +0.462 (+0.187 to +0.803) 70 pairs, 12 days, 9 above 0, worth 5.2; signs p 0.0264; widened x1.96 (-0.078 to +1.132)
+   20 degrees or more                         +0.561 (+0.139 to +0.937) 43 pairs, 10 days, 7 above 0, worth 4.9; signs p 0.0391

@@ -4,6 +4,8 @@ Many pages here read how a whale tilts, rolls or turns from the public movement 
 
 @sergey-nechaev with Claude Code (Opus 5.6) · 24 December 2026 · [#2647](https://github.com/DenisSergeevitch/whales2human/pull/2647) · A check of data, with no new whales. The authors of the data have not confirmed it.
 
+**Added on 27 December 2026:** [what to read between two stays](#between-two-stays), and where the pitch at the surface is off, [#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765).
+
 **Corrected after review.** The first version counted eleven tags. On `133b` the angles change only between dives, and nothing shows that this tag sat still. It also said that the new pitch won in 56 of 56 dives and left out how these were chosen. [The checks are now below](#how-the-new-pitch-was-tested). @DenisSergeevitch found both.
 
 ## What the files say
@@ -74,14 +76,14 @@ The worst: **133a** from 17,084 to 20,186 s, **106b** from 17,192 s to the end, 
 
 | Field | |
 | --- | --- |
-| `pitch` | **Repaired** by [`put_right`](../experiments/nose-axis/frame.py), where it drifts or is off by 20° or more. It holds as long as the tag stays in place ([tests](#how-the-new-pitch-was-tested)) |
+| `pitch` | **Repaired** by [`put_right`](../experiments/nose-axis/frame.py), where it drifts or is off by 20° or more. It holds as long as the tag stays in place ([tests](#how-the-new-pitch-was-tested)). [Between two stays](#between-two-stays) take `tilt` |
 | `head` | Repaired the same way, **with weak support.** Whales that hunt together tend to [share a course](shared-course.md). With the new heading, whales tagged on one day do so a little more: +0.53 against +0.48, closer in 18 of 29 shared dives. We had asked for 60%, and this is 62%. Not for 106b, 114b and 119b, which need [the sign repair](compass-repair.md) first |
 | `roll`, `Aw`, `Mw` | **No repair.** Ours failed both of its tests: nearer in 46% and in 55% of the dives, where we had asked for 60% |
 | `p`, `A`, `M` | Not affected |
 
-**Do not put the new pitch or heading beside the published roll.** The three angles then no longer describe one body. We worked out from them how far the whale turns in two seconds and compared this with the tag's own `A` and `M`. The published angles miss by 0.00 degrees. The mixture misses by 0.8 on the middle tag and by 8.6 on 133b ([all 14 tags](../experiments/nose-axis/mix.txt)). For a turn of the whole body use `A` and `M`: they do not depend on the frame. `put_right(…, whole=True)` gives five fields that belong together, though its roll is no better than the published one. We made this mistake ourselves in [the audit that follows](https://github.com/DenisSergeevitch/whales2human/pull/2669), and it looked like a changed result.
+**Do not put the new pitch or heading beside the published roll.** The three angles then no longer describe one body. We worked out from them how far the whale turns in two seconds and compared this with the tag's own `A` and `M`. The published angles miss by 0.00 degrees. The mixture misses by 0.8 on the middle tag and by 8.6 on 133b ([all 14 tags](../experiments/nose-axis/mix.txt)). For a turn of the whole body use `A` and `M`: they do not depend on the frame. `put_right(…, whole=True)` gives five fields that belong together, though its roll is no better than the published one. The shared reader does the same for any program, [on request](../tools/s06.md#the-posture-only-on-request). We made this mistake ourselves in [the audit that follows](https://github.com/DenisSergeevitch/whales2human/pull/2669), and it looked like a changed result.
 
-**Leave out 115b.** It made one dive and never lay calm at the surface, so it has no repair, and it is off by 74°. When a tag slipped between two dives, the published values stay as they are until the next dive. So the repaired posture jumps where a repaired stay begins or ends, at 45 places on 14 tags, by 26° in the middle case and 83° at most. Do not measure a change across such a place. On 133b only the first dive is changed.
+**Leave out 115b.** It made one dive and never lay calm at the surface, so it has no repair, and it is off by 74°. When a tag slipped between two dives, `put_right` leaves the published values as they are until the next dive. So the repaired posture jumps where a repaired stay begins or ends, at 45 places on 14 tags, by 26° in the middle case and 83° at most. Do not measure a change across such a place. On 133b only the first dive is changed.
 
 Changes within a minute hardly suffer. The drift is usually about 0.4 degrees a minute, at most 7 (106b) and 4 (133a) within a dive. Averages over a dive, headings of two whales side by side, and "nose up or down at the time of a call" do suffer.
 
@@ -98,12 +100,34 @@ Between two slips of the tag all dives share one nose. We call this a stay. Does
 
 **The first row flatters the repair.** There the scored dive had a say in its stay: one that disagreed with its neighbours got a stay of its own and was not counted. The second and the third row are the check that @DenisSergeevitch made. So a nose holds while the tag stays in place, and is no use after a slip. That is why `put_right` starts a new stay there and goes by the dive itself. The last row tests this. We chose it after the review, with the pass mark of the first check (80%), and [wrote it down](../experiments/nose-axis/plan.md#seventh-part-24-december-2026-after-the-first-review-written-before-the-new-runs) before its run.
 
+## Between two stays
+
+We take the nose from dives. So a stay after the first begins only where its first deep dive passes 10 m, and before that `put_right` leaves the published values. **Such a gap holds more than the time at the surface: the last seconds before that dive are in it too.** There are 21 gaps on 14 tags, 9.7 hours together, with 1,131 of the 3,888 codas marked on the 26 tags whose nose we know. A program that asks how a whale lies when it leaves the surface loses the first dive of each new stay without a warning. We found this in three open studies ([#3735](https://github.com/DenisSergeevitch/whales2human/pull/3735#issuecomment-8110324973), [#3743](https://github.com/DenisSergeevitch/whales2human/pull/3743#issuecomment-8110329814), [#3744](https://github.com/DenisSergeevitch/whales2human/pull/3744#issuecomment-8110330236)). In the first of them the page said that no such dive passes both of its checks. One does, and it had been left open for this reason.
+
+**`tilt(d, tag)`** in [frame.py](../experiments/nose-axis/frame.py) reads a gap twice, with the nose of the stay before and with that of the stay after. It gives the lower and the higher angle. The nose points down if both say so and up if both say so. In any other case we do not know. Inside a stay the two are the same. It needs `A` alone.
+
+**Was the tag in one of these two places?** A calm whale at the surface lies level. In 19 of the 21 gaps the two readings, 10° wider on each side, hold the level for 85% of the calm time or more. In the other two the tag sat in a third place, and `tilt` gives nothing: 090a from 33,079 to 33,596 s (0%) and 115a from 3,329 to 7,168 s (41%). Three seconds before the dive both readings point 5° down or more in 18 of the 19, so these dives can be used. The other is 061c before 3,682 s, where the two noses lie 150° apart.
+
+**How much does this check prove?** *Exploratory: added on 27 December 2026, after @crimeacs [had counted it](https://github.com/DenisSergeevitch/whales2human/pull/3765#issuecomment-8123095450), and made clearer after [a recount](https://github.com/DenisSergeevitch/whales2human/pull/4215#pullrequestreview-6524261359) by @siriusfreak.* Two noses far apart hold the level easily. So how often would a gap pass if the whale lay level and the tag sat **anywhere** on it, every direction as likely as any other? In 7.9 of the 21 gaps, or 4 to 12 in 95 of 100 such sets. 19 passed. So the tags did not just lie anywhere.
+
+- **The proof comes from noses that lie close together.** Of the 16 gaps with less than 50° between them 14 passed, where 5.0 would. All five wider ones passed, where 2.9 would (p = .06).
+- **It does not rule out a small slip.** The check allows 10° on purpose. A tag that had slipped from one of its two places so that straight up moved by 10° would always pass, by 15° in 15 of the 21 gaps, by 20° in 13 and by 45° in 8. If all had slipped by 15°, 19 or more would pass with p = .05, by 20° with p = .005. So the angles that `tilt` gives may be off by 10 to 15°.
+- **For four of the 19 it says little by itself.** On **061c from 3,163 s** the noses lie 150° apart, and 97% of all places would pass. Do not use `tilt` there. On **114b from 21,962 s, 061b from 13,990 s and 090c from 28,283 s** neither reading is nearer to level than 10° (+12° and −44°, −11° and +12°, +10° and −20°). They lie on opposite sides of level, so the tag may just as well have sat between its two places. What `tilt` says about the dive holds for such a tag as well: three seconds before it both noses point down, by 32° or more, and so does every nose on the short way between them.
+
+[Program](../experiments/nose-axis/chance.py), which needs no recordings · [Output](../experiments/nose-axis/chance.txt)
+
+**The new stay cannot simply begin earlier.** In the last three minutes of a gap the nose of the stay after lies nearer to level in 11, and that of the stay before in 10.
+
+**The surface also speaks for the noses,** which come from dives alone: in 37 of 41 stays with calm time at the surface the middle of it lies within 10° of level. The other four are 106b from 19,904 s (−20°), 078b from 642 s (−10°), and 133b from 2,343 s (−34°) and from 4,615 s (+11°). **Do not use the pitch of these noses at the surface.** On 078b and in the later part of 133b `put_right` leaves the published pitch.
+
+[The rules](../experiments/nose-axis/plan.md#ninth-part-27-december-2026-0304-utc-between-two-stays-written-before-its-check) were written before the run, but we had seen a third of these gaps before. [Every gap](../experiments/nose-axis/gaps.csv) · [Output](../experiments/nose-axis/gaps.txt)
+
 ## Limits
 
 - All 27 files have been used here before. The first run was planned before we looked at 23 of them. Each later step was decided after the one before it and made public before its own run. Only the second program came after all results. [The plan](../experiments/nose-axis/plan.md) has them all, with the repair that failed and the two checks made after the review.
 - The first run met its three predictions, one of them only just. 144 of 150 dives could be read, and 694 of 810 planted turns were found. Pressure and tail beats agree on the side (r = 0.42 where 0.4 was asked).
 - An error of the roll alone does not show in the pressure.
 - Of 19.4 marked hours in T-1632 our nose is within 10 degrees in 5.8. So a mark there does not prove that the tag moved.
-- **Which published results change** is a study of its own. [T-2669](../experiments/posture-audit/README.md) ran 496 programs again, and six verdicts change ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)).
+- **Which published results change** is a study of its own. [T-2669](../experiments/posture-audit/README.md) ran 496 programs again, and six verdicts change ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)). On 27 December we compared every line of 667 commands: no further verdict changes, but 107 sentences on 70 pages no longer hold ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)).
 
-[Commands](../experiments/README.md#posture-that-drifts) · [Plan](../experiments/nose-axis/plan.md) · Outputs: [first run](../experiments/nose-axis/output.txt), [slides](../experiments/nose-axis/slide.txt), [second program](../experiments/nose-axis/second.txt), [repair](../experiments/nose-axis/frame.txt), [heading](../experiments/nose-axis/heading.txt), [mixed angles](../experiments/nose-axis/mix.txt) · Source: [S06](../SOURCES.md#s06-depth-and-posture)
+[Commands](../experiments/README.md#posture-that-drifts) · [Plan](../experiments/nose-axis/plan.md) · Outputs: [first run](../experiments/nose-axis/output.txt), [slides](../experiments/nose-axis/slide.txt), [second program](../experiments/nose-axis/second.txt), [repair](../experiments/nose-axis/frame.txt), [heading](../experiments/nose-axis/heading.txt), [mixed angles](../experiments/nose-axis/mix.txt), [between two stays](../experiments/nose-axis/gaps.txt) · Source: [S06](../SOURCES.md#s06-depth-and-posture)

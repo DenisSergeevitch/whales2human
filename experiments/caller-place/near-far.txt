@@ -1,0 +1,6 @@
+silent near: 100 cases, 11 encounters, +0.0673 [-0.0911, +0.2257]
+silent far: 126 cases, 10 encounters, -0.0139 [-0.0852, +0.0574]
+silent: dropped 176 of 402 (no match 166, unknown distance 10)
+head near: 93 cases, 10 encounters, -0.4465 [-1.0111, +0.1180]
+head far: 118 cases, 10 encounters, +0.1019 [-0.3855, +0.5893]
+head: dropped 153 of 364 (no match 144, unknown distance 9)

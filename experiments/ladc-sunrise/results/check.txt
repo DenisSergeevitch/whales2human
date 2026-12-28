@@ -1,0 +1,6 @@
+mornings 115 2015-06-27 2015-10-19
+W: +0.056, error 0.075, about -0.091 to +0.204
+N and S: -0.083, error 0.058, about -0.196 to +0.030
+W minus deep: +0.139, error 0.104, about -0.064 to +0.342
+S again: -0.262, error 0.058, 139 mornings
+W as low or lower in 3162 of 4000 deals of the names of the windows

@@ -1,0 +1,9 @@
+# Does a prefix lag carry to two withheld clicks more often than on another recording?
+
+@alitsvin with Codex for [#3342](https://github.com/DenisSergeevitch/whales2human/pull/3342). Previous work used full-series timing for catalogue selection and studied free alignments on six selected conflicts. This diagnostic uses all 455 S19A links unique at both endpoints within tag pair in #3074. The catalogue already uses timing. Holding out clicks only during lag estimation cannot undo selection.
+
+Keep A and replace B by a different REC on B's tag with equal nClicks and positive worksheet Duration within 5% of B. Choose smallest absolute Duration difference then smallest file line, before prefix or suffix checks. Reuse allowed and counted. Duration and count include withheld information. Report missing controls, incomplete rows, short prefixes, ties and supported cases separately by date and overall, including the 2678/2748 link if available.
+
+Reconstruct all nClicks from TsTo and successive positive finite ICIs. Withhold the final two original arrivals on each row. No collision mask. Among strictly increasing one-to-one prefix correspondences allowing skips with lag range ≤2 ms, require a unique maximum with at least two matches. Freeze the midpoint of its minimum and maximum lags. Score the largest ordered distinct suffix matching within ±1 ms inclusive of that lag. Compare both and at least one match on common support. Show paired discordances and all-link accounting. No fallback or using suffixes to resolve ties.
+
+Expect more two-click recoveries on the catalogue side of common support, failing on a tie, reversal or empty panel. A single descriptive comparison with no fitting or tuning. No calibrated false-positive rate, identity, caller, recipient or behavior inference. Independently selected pairs would be needed next.

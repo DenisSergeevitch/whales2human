@@ -1,0 +1,9 @@
+# Post hoc stress test · How permissive would splits have to be?
+
+26 December 2026. The planned data-backed splits produced four tables and no joint one-edit witness on 908 cues. The extreme pooled differences were −23.8632 and −23.3362 points. The first prediction failed. Do not change it.
+
+What happens if a critic can split **any** R wearer row once, between any two clicks leaving at least two clicks on each side? Use exactly the fixed R blocks, cues, X, Y and clocks of [the original plan](plan.md). D is no longer used. Each row either stays whole or splits at one position. Keep the two pieces on their original wearer. Never join calls, shift clicks, split outside series, invent a click or make different decisions for different cues about the same row. These scenarios need no annotation support. The best-case critic chooses boundaries with full knowledge of outcomes. No edit rate or normal coda shape is implied.
+
+For threshold g allow a cut only if the two clicks straddling it are at least g seconds apart. Ask whether **any** such global edit makes the pooled conditional difference nonnegative with both groups observed. Find the largest successful g among actual candidate spacings. If even all unrestricted cuts cannot do so, report impossibility. If possible, exhibit a full assignment and prove failure when the spacing must be strictly greater. This is a measurement bound about one contingency table. It says nothing about true silent periods, biological response or the relative likelihoods of different segmentations.
+
+Check on small exhaustive cases and with separate code at the boundary or, if impossible, on the unrestricted set. Inspect which groups carry the solution. Keep the original annotation-backed results and separate all these deliberately hostile alternatives.

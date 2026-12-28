@@ -1,0 +1,15 @@
+R all constant 530 uniform 25299554999831/500000000000 ceiling 51 recording 64 onset 70
+R 2014-04-16 constant 477 uniform 21548124999831/500000000000 ceiling 44 recording 53 onset 60
+R 2014-04-24 constant 528 uniform 24978634999831/500000000000 ceiling 50 recording 64 onset 71
+R 2014-04-29 constant 526 uniform 23947279999831/500000000000 ceiling 48 recording 61 onset 67
+R 2015-03-02 constant 338 uniform 1244659/50000 ceiling 25 recording 31 onset 35
+R 2015-03-19 constant 485 uniform 22235594999831/500000000000 ceiling 45 recording 55 onset 59
+R 2015-03-26 constant 481 uniform 22849699999831/500000000000 ceiling 46 recording 61 onset 64
+R 2015-03-31 constant 450 uniform 22650444999831/500000000000 ceiling 46 recording 56 onset 59
+R 2015-04-07 constant 522 uniform 24646629999831/500000000000 ceiling 50 recording 62 onset 68
+R 2015-04-10 constant 495 uniform 23185524999831/500000000000 ceiling 47 recording 59 onset 64
+R 2016-04-12 constant 517 uniform 25080389999831/500000000000 ceiling 51 recording 63 onset 70
+R 2016-04-24 constant 521 uniform 24219954999831/500000000000 ceiling 49 recording 62 onset 68
+R 2016-05-12 constant 500 uniform 23323129999831/500000000000 ceiling 47 recording 58 onset 66
+R 2016-05-13 constant 520 uniform 25299554999831/500000000000 ceiling 51 recording 64 onset 70
+D all constant 491 uniform 4658329/100000 ceiling 47 recording 55 onset 64

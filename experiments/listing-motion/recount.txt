@@ -1,0 +1,8 @@
+date | moving | moving loss | other | other loss | hit | miss | Y | ascents | exchanges | first | pairs | hit pairs | miss pairs | control Y hit | control Y miss | hidden | new ascent | upper risk with one extra, also on new ascent
+119 | 2 | 1 | 0 | 0 | 62 | 1 | 0 | 2 | 6 | 5 | 0 | 0 | 0 | 0 | 0 | 1457 | 1457 | - | -
+078 | 59 | 59 | 100 | 100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 746 | 746 | - | -
+090 | 24 | 11 | 39 | 30 | 163 | 43 | 0 | 7 | 10 | 5 | 3 | 3 | 0 | 0 | 0 | 510 | 346 | 0.25 | 0.25
+091 | 17 | 17 | 22 | 22 | 0 | 39 | 0 | 2 | 2 | 2 | 2 | 0 | 2 | 0 | 0 | 931 | 774 | 0.33333 | 0.33333
+133 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 766 | 766 | - | -
+exchange contrast -0.060515873015873016
+total {'hit': 225, 'first': 12, 'ascents': 11, 'exchanges': 18, 'hidden': 4410, 'new ascent': 4089, 'moving': 102, 'moving loss': 88, 'miss': 83, 'other': 161, 'other loss': 152, 'pairs': 5, 'hit pairs': 3, 'miss pairs': 2}

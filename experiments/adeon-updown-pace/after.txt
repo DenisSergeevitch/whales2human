@@ -1,0 +1,29 @@
+AFTER THE SCORE, NO VOTE
+planned tables, added: the days are worth 28.7 equal days (2017-2018 6.8, 2018-2019 15.9, 2019-2020 8.2)
+  without AMAR384: +0.0417 (-0.0082 to +0.1071), 940 tracks, worth 13.5 equal days
+#2968: tracks of 2018-2019: 682 planned, 760 with its depths, 584 in both; of these 488 keep down, up or level and 227 keep their 50 m band; depth changes by 32.8 m in the middle
+#2986: our station-days by its mark: absent 3, cannot tell 42, other 18, sperm 65; on days marked other: down 85, up 8, level 21
+with the depths of #2968: 1700 tracks (down 662, up 191, level 847) on 129 station-days, worth 28.2 equal days
+  up less down: +0.0156 (-0.0161 to +0.0527); decoy p 0.2659; by the rule of the plan REFUTED
+  without ble20180910 and ble20180911: +0.0180 (-0.0206 to +0.0603)
+  2017-2018: +0.0388 (-0.0082 to +0.1193), 450 tracks, worth 6.8 equal days
+  2018-2019: -0.0132 (-0.0524 to +0.0219), 760 tracks, worth 14.6 equal days
+  2019-2020: +0.0666 (-0.0393 to +0.1643), 490 tracks, worth 8.2 equal days
+  above 600 m: +0.0024 (-0.0392 to +0.0530), 109 tracks going up
+  600 m and deeper: +0.0357 (+0.0041 to +0.0709), 82 tracks going up
+without the days #2986 marks other: 1508 tracks (down 540, up 161, level 807) on 110 station-days, worth 26.8 equal days
+  up less down: +0.0083 (-0.0262 to +0.0489); decoy p 0.5732; by the rule of the plan REFUTED
+  without ble20180910 and ble20180911: +0.0106 (-0.0306 to +0.0572)
+  2017-2018: +0.0388 (-0.0082 to +0.1193), 450 tracks, worth 6.8 equal days
+  2018-2019: -0.0455 (-0.0767 to -0.0155), 620 tracks, worth 14.9 equal days
+  2019-2020: +0.1038 (-0.0061 to +0.1939), 438 tracks, worth 6.9 equal days
+  above 600 m: +0.0031 (-0.0430 to +0.0581), 92 tracks going up
+  600 m and deeper: +0.0162 (-0.0168 to +0.0534), 69 tracks going up
+both: 1585 tracks (down 567, up 186, level 832) on 112 station-days, worth 26.7 equal days
+  up less down: +0.0191 (-0.0134 to +0.0603); decoy p 0.1884; by the rule of the plan REFUTED
+  without ble20180910 and ble20180911: +0.0220 (-0.0163 to +0.0648)
+  2017-2018: +0.0388 (-0.0082 to +0.1193), 450 tracks, worth 6.8 equal days
+  2018-2019: -0.0166 (-0.0565 to +0.0198), 697 tracks, worth 14.1 equal days
+  2019-2020: +0.1038 (-0.0061 to +0.1939), 438 tracks, worth 6.9 equal days
+  above 600 m: +0.0087 (-0.0343 to +0.0640), 105 tracks going up
+  600 m and deeper: +0.0344 (+0.0024 to +0.0695), 81 tracks going up

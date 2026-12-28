@@ -1,0 +1,129 @@
+2022 file dates/weeks, boundaries, open cells 111 31 128757 128757
+printed supported starts/files/dates/weeks 271 251 103 30
+zero supported starts/files/dates/weeks 271 251 103 30
+zero N active before after 584 1923 1804
+unrounded zero N active before after 584 1923 1804
+always matched and both signs in open cells, dates/weeks 2 2
+always=577 at_zero=584 both=2 both_always=2 both_open=2 both_open_always=2 cases=591 ever=586 files=284 flip_files=2 matched_raw=584 peaks=139125 roster_size_changes=10 start_flips=1 starts=310 zero_mismatches=0
+2024 file dates/weeks, boundaries, open cells 71 25 103150 103150
+printed supported starts/files/dates/weeks 178 166 65 24
+zero supported starts/files/dates/weeks 178 166 65 24
+zero N active before after 454 1441 1425
+unrounded zero N active before after 454 1441 1425
+always matched and both signs in open cells, dates/weeks 1 1
+always=446 at_zero=453 both=2 both_always=2 both_open=2 both_open_always=2 cases=456 ever=453 files=186 flip_files=2 matched_raw=453 peaks=109847 roster_size_changes=8 start_flips=3 starts=202 zero_mismatches=0
+change angles / length, nearby, same signed change, exact centre, also all bits
+0 0 1018 910 114 95
+0 1 1019 918 113 93
+1 0 1034 960 966 899
+1 1 1037 974 988 930
+nearby activity bits without requiring the same centre
+all cases and equal old/new 1047 900 971
+cases gain loss tie 76 5 966
+weeks gain loss tie 32 0 22
+both found cases and equal old/new 1016 899 951
+cases gain loss tie 56 4 956
+weeks gain loss tie 28 0 26
+transformed phase units 2000000 states 178 149
+zero N weeks points low high 1038 54 -1.083815 -2.801883 +0.391296
+common point range -1.176753 -0.917065
+cases min max weeks 1034 1048 54
+points min max and outer limits -1.180154 -0.917065 -2.932753 +0.616062
+fixed 112431 192233 : 1038 54 -1.180154 -2.890862 +0.282132
+fixed 1357609 1329263 : 1045 54 -0.917065 -2.626050 +0.572277
+every choice inside the margin by this bound True
+earlier 20220825T220110Z 1
+published / sound / identical direction and full bin row 4 4 4
+usable, directed, outside caller exclusion 1081 1042 1014
+original detector reproduces printed begins and bearings True
+mismatched seconds / loud / alike / vector 0 0 0 0
+listener/start 3 1 previous case True
+transformed
+widths in microdegrees (-, zero, +, missing) 713797 128431 157772 0 always matched True
+same index possible True selected before/after 2 1 vs 2 3 peaks shared/union 17 19 open cell left edges 658392 410254
+sound
+widths in microdegrees (-, zero, +, missing) 705306 113089 181605 0 always matched True
+same index possible True selected before/after 2 1 vs 2 3 peaks shared/union 17 19 open cell left edges 664036 387614
+unrounded phase 0.6642970 same in-window peaks True active 2 1
+unrounded phase 0.3882700 same in-window peaks True active 2 3
+both negative / both positive widths 697510 149976 survives True
+earlier 20220927T160110Z 2
+published / sound / identical direction and full bin row 2 2 2
+usable, directed, outside caller exclusion 1411 1355 1308
+original detector reproduces printed begins and bearings True
+mismatched seconds / loud / alike / vector 0 0 0 0
+listener/start 1 1 previous case True
+transformed
+widths in microdegrees (-, zero, +, missing) 0 0 1000000 0 always matched True
+sound
+widths in microdegrees (-, zero, +, missing) 0 0 1000000 0 always matched True
+both negative / both positive widths 0 1000000 survives False
+listener/start 2 1 previous case True
+transformed
+widths in microdegrees (-, zero, +, missing) 1000000 0 0 0 always matched True
+sound
+widths in microdegrees (-, zero, +, missing) 1000000 0 0 0 always matched True
+both negative / both positive widths 1000000 0 survives False
+earlier 20221011T200110Z 1
+published / sound / identical direction and full bin row 3 3 3
+usable, directed, outside caller exclusion 1598 1536 1524
+original detector reproduces printed begins and bearings True
+mismatched seconds / loud / alike / vector 0 0 0 0
+listener/start 2 1 previous case True
+transformed
+widths in microdegrees (-, zero, +, missing) 728242 271758 0 0 always matched True
+sound
+widths in microdegrees (-, zero, +, missing) 756734 243266 0 0 always matched True
+both negative / both positive widths 728242 0 survives False
+additional 20221017T062110Z 1
+published / sound / identical direction and full bin row 1 1 1
+usable, directed, outside caller exclusion 456 296 84
+original detector reproduces printed begins and bearings True
+mismatched seconds / loud / alike / vector 0 0 0 0
+original precision loud / alike / vector, kept, widths (-, zero, +, missing)
+0 0 0 81 861672 0 138328 0
+0 0 1 81 809241 0 190759 0
+within this screen, original alike > .4 but released .40 3
+0 1 0 84 861672 138328 0 0
+0 1 1 84 809241 190759 0 0
+1 0 0 81 861672 0 138328 0
+1 0 1 81 809241 0 190759 0
+1 1 0 84 861672 138328 0 0
+1 1 1 84 809241 190759 0 0
+listener/start 1 1 previous case False
+transformed
+widths in microdegrees (-, zero, +, missing) 861672 0 138328 0 always matched True
+same index possible True selected before/after 2 1 vs 1 2 peaks shared/union 10 12 open cell left edges 41724 934870
+sound
+widths in microdegrees (-, zero, +, missing) 809241 190759 0 0 always matched True
+both negative / both positive widths 795885 0 survives False
+additional 20240812T012124Z 1
+published / sound / identical direction and full bin row 5 5 5
+usable, directed, outside caller exclusion 745 716 662
+original detector reproduces printed begins and bearings True
+mismatched seconds / loud / alike / vector 0 0 0 0
+listener/start 1 1 previous case False
+transformed
+widths in microdegrees (-, zero, +, missing) 918231 0 81769 0 always matched True
+same index possible False selected before/after 4 3 vs 2 5 peaks shared/union 25 47 open cell left edges 0 10611
+sound
+widths in microdegrees (-, zero, +, missing) 982773 0 17227 0 always matched True
+same index possible False selected before/after 5 3 vs 2 5 peaks shared/union 25 48 open cell left edges 764438 21146
+unrounded phase 0.7671515 same in-window peaks True active 5 3
+unrounded phase 0.0239820 same in-window peaks True active 2 5
+both negative / both positive widths 918231 17227 survives True
+additional 20240812T110124Z 1
+published / sound / identical direction and full bin row 3 3 3
+usable, directed, outside caller exclusion 454 443 373
+original detector reproduces printed begins and bearings True
+mismatched seconds / loud / alike / vector 0 0 0 0
+listener/start 1 1 previous case False
+transformed
+widths in microdegrees (-, zero, +, missing) 152168 18307 829525 0 always matched True
+same index possible True selected before/after 1 0 vs 1 2 peaks shared/union 3 8 open cell left edges 750544 76024
+sound
+widths in microdegrees (-, zero, +, missing) 176591 2233 821176 0 always matched True
+same index possible True selected before/after 1 0 vs 1 2 peaks shared/union 6 8 open cell left edges 130678 89858
+unrounded phase 0.1308400 same in-window peaks True active 1 0
+unrounded phase 0.0905490 same in-window peaks True active 1 2
+both negative / both positive widths 117061 769995 survives True

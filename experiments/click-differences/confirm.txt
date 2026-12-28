@@ -1,0 +1,22 @@
+date 1 links at -30 0 30 4 88 4
+size 5 usable 3 82 3
+size 6 usable 0 1 0
+size 7 usable 0 2 0
+date 2 links at -30 0 30 7 189 6
+size 5 usable 6 152 5
+size 6 usable 0 2 0
+size 7 usable 0 5 0
+date 3 links at -30 0 30 2 52 1
+size 5 usable 2 48 1
+size 6 usable 0 0 0
+size 7 usable 0 3 0
+primary 1 (0.26561062, 0.26561065]
+primary 2 zero
+primary 3 (0.28589719, 0.28589722]
+primary 4 zero
+primary 5 (0.03528961, 0.03528964]
+intersection 1 (0.26561062, 0.26561065]
+intersection 2 zero
+intersection 3 (0.28589719, 0.28589722]
+intersection 4 zero
+intersection 5 (0.09359820, 0.09359823]

@@ -1,0 +1,88 @@
+C lies 57 m beside the line from B to F, which is 7591 m long
+
+Whale 2 of the judge and the mirror image of its whale 0 on this line:
+   315 s: 296 m apart, 335 s: 246 m apart, 375 s: 169 m apart, 415 s: 244 m apart, 475 s: 436 m apart, 515 s: 481 m apart, 595 s: 314 m apart, 615 s: 361 m apart, 655 s: 499 m apart
+
+Clicks that two whales of the judge share (first number: clicks of the first whale while both have places; in brackets: shared if the second one's clicks are awaited at 24 wrong times)
+   whale 0 with whale 1: A 10 of 263 (8), B 29 of 500 (18), C 12 of 484 (17), E 19 of 425 (14), F 10 of 359 (11)
+   whale 0 with whale 2: A 7 of 114 (4), B 200 of 262 (6), C 208 of 257 (5), E 11 of 206 (7), F 203 of 266 (5)
+   whale 0 with whale 3: A 9 of 211 (6), B 18 of 391 (14), C 20 of 371 (14), E 18 of 330 (12), F 19 of 279 (10)
+   whale 0 with whale 4: A 1 of 87 (2), B 17 of 157 (6), C 9 of 163 (6), E 15 of 122 (4), F 4 of 160 (5)
+   whale 0 with whale 5: A 0 of 31 (1), B 5 of 109 (3), C 7 of 98 (3), E 2 of 89 (2), F 2 of 114 (3)
+   whale 0 with whale 6: A 0 of 26 (0), B 14 of 55 (1), C 2 of 52 (2), E 4 of 48 (0), F 0 of 37 (1)
+   whale 1 with whale 0: A 10 of 236 (6), B 29 of 161 (7), C 12 of 233 (7), E 19 of 241 (8), F 10 of 206 (5)
+   whale 1 with whale 2: A 1 of 35 (1), B 20 of 31 (1), C 7 of 27 (1), E 2 of 50 (2), F 4 of 36 (1)
+   whale 1 with whale 3: A 6 of 142 (5), B 34 of 112 (6), C 29 of 144 (6), E 20 of 162 (7), F 25 of 123 (6)
+   whale 1 with whale 4: A 2 of 23 (1), B 1 of 16 (1), C 3 of 18 (1), E 5 of 29 (1), F 3 of 19 (0)
+   whale 2 with whale 0: A 7 of 64 (2), B 200 of 235 (6), C 208 of 259 (6), E 11 of 56 (2), F 203 of 260 (4)
+   whale 2 with whale 1: A 1 of 48 (1), B 20 of 174 (6), C 7 of 188 (7), E 2 of 46 (1), F 4 of 185 (6)
+   whale 2 with whale 3: A 1 of 14 (1), B 1 of 48 (2), C 1 of 57 (2), E 3 of 13 (0), F 1 of 55 (2)
+   whale 2 with whale 4: A 4 of 39 (1), B 8 of 162 (7), C 9 of 183 (7), E 9 of 37 (1), F 4 of 175 (6)
+   whale 2 with whale 5: A 1 of 22 (1), B 5 of 96 (3), C 6 of 100 (3), E 5 of 17 (0), F 3 of 105 (3)
+   whale 2 with whale 6: A 3 of 9 (0), B 12 of 27 (0), C 1 of 27 (1), E 0 of 7 (0), F 0 of 34 (1)
+   whale 3 with whale 0: A 9 of 279 (8), B 18 of 240 (8), C 20 of 322 (11), E 18 of 187 (7), F 19 of 309 (12)
+   whale 3 with whale 1: A 6 of 228 (9), B 34 of 180 (7), C 29 of 250 (11), E 20 of 158 (7), F 25 of 203 (9)
+   whale 3 with whale 2: A 1 of 25 (1), B 1 of 20 (1), C 1 of 34 (1), E 3 of 17 (1), F 1 of 26 (0)
+   whale 3 with whale 4: A 0 of 21 (0), B 1 of 20 (1), C 2 of 30 (1), E 5 of 15 (1), F 1 of 21 (1)
+   whale 4 with whale 0: A 1 of 100 (4), B 17 of 82 (3), C 9 of 122 (5), E 15 of 128 (4), F 4 of 99 (4)
+   whale 4 with whale 1: A 2 of 86 (2), B 1 of 72 (2), C 3 of 110 (3), E 5 of 111 (3), F 3 of 83 (2)
+   whale 4 with whale 2: A 4 of 100 (3), B 8 of 82 (3), C 9 of 122 (4), E 9 of 128 (5), F 4 of 99 (3)
+   whale 4 with whale 3: A 0 of 12 (0), B 1 of 43 (2), C 2 of 43 (1), E 5 of 43 (1), F 1 of 6 (0)
+   whale 5 with whale 0: A 0 of 58 (2), B 5 of 27 (1), C 7 of 55 (2), E 2 of 57 (2), F 2 of 42 (1)
+   whale 5 with whale 1: A 0 of 53 (2), B 1 of 27 (2), C 5 of 49 (2), E 2 of 49 (1), F 7 of 37 (1)
+   whale 5 with whale 2: A 1 of 58 (2), B 5 of 27 (1), C 6 of 55 (1), E 5 of 57 (2), F 3 of 42 (1)
+   whale 6 with whale 0: A 0 of 41 (0), B 14 of 42 (0), C 2 of 6 (0), E 4 of 47 (1), F 0 of 7 (0)
+   whale 6 with whale 2: A 3 of 40 (1), B 12 of 39 (1), C 1 of 4 (0), E 0 of 45 (1), F 0 of 6 (0)
+
+m beside the straight way of whale 1 from its place at 115 s to that at 735 s
+   whale 4: 335 s: 143, 355 s: 97, 375 s: 71, 395 s: 79, 455 s: 49, 475 s: 62
+   whale 1 itself: 335 s: 588, 435 s: 402, 575 s: 377, 595 s: 318
+
+The shared course of T-1254, which rests on the whales 0, 1 and 3: +0.986, p 0.0038. With whale 4 in place of these places of whale 1: +0.992, p 0.0022
+
+
+THE PLAN ONCE MORE, without whale 2 and with whale 4 put into whale 1. After the count, so no verdict
+
+The judge: whale 0: 37 places from 15 to 1055 s, 669 m deep, whale 1: 22 places from 35 to 975 s, 765 m deep, whale 3: 24 places from 135 to 1175 s, 1152 m deep, whale 5: 4 places from 535 to 595 s, 723 m deep, whale 6: 3 places from 655 to 695 s, 268 m deep
+
+19 whales heard by single microphones, 13 of them are one of the judge's whales, 12 count. They are 8 of the 25 pairs of a whale and a microphone
+
+microphone, whale: minutes, clicks | the judge's whale (support, next) | distance m, true, wrong by | guess wrong by | depth m, true | clicks the judge knows, of this whale
+  A  0:  9,  363 | whale 1 (1.28, 0.1) | 1695, 3271, 48% | 6% | 378, 865 | 121, 95   no distance counted, score 2.77
+  A  1:  5,  192 | not sure, 3 (0.11, 0.01) | - | - | - | 24, 10   no distance counted
+  A  2:  4,  303 | whale 3 (1.12, 0.02) | 2034, 2198, 8% | 11% | 720, 936 | 112, 96
+  A  3:  7,  335 | not sure, 5 (0.37, 0.06) | - | - | - | 41, 10   no distance counted
+  A  4: 11,  406 | whale 1 (1.35, 0.24) | 2938, 3237, 9% | 7% | 653, 861 | 174, 139
+  A  5:  8,  411 | not sure, 5 (0.18, 0.09) | - | - | - | 45, 9   no distance counted
+  A  6:  6,  415 | whale 3 (0.82, 0.13) | 1732, 1867, 7% | 38% | 913, 1262 | 134, 114
+  A  7:  4,  356 | whale 3 (0.89, 0.06) | 1824, 1886, 4% | 42% | 985, 1148 | 122, 99
+  B  0:  4,   80 | whale 1 (2.03, 0.8) | 7615, 7387, 3% | 47% | 492, 733 | 73, 50
+  B  1:  5,  154 | whale 0 (2.92, -0.02) | 3945, 3928, 1% | 24% | 567, 691 | 143, 141
+  B  2:  6,  243 | whale 0 (1.92, 0.04) | 3022, 3467, 13% | 30% | 483, 610 | 155, 144
+  C  0: 12,  470 | whale 0 (1.84, 0.35) | 2484, 3553, 30% | 23% | 424, 688 | 362, 301
+  E  0:  5,  193 | not sure, 1 (0.69, 0.56) | - | - | - | 79, 36   no distance counted
+  E  1: 15,  600 | not sure, 0 (1.55, 0.85) | - | - | - | 357, 307   no distance counted
+  E  2:  5,  136 | whale 1 (1.41, 0.31) | 3788, 4509, 18% | 16% | 501, 609 | 80, 65
+  F  0:  5,  202 | whale 3 (1.44, 0.09) | 4415, 5476, 19% | 4% | 546, 900 | 77, 57
+  F  1:  8,  235 | whale 1 (1.47, 0.22) | 3918, 4986, 21% | 7% | 521, 888 | 80, 66
+  F  2:  5,  107 | whale 3 (1.72, 0.22) | 5776, 5911, 2% | 24% | 893, 1215 | 64, 61
+  F  3:  4,   77 | not sure, 0 (0.23, -0.06) | - | - | - | 9, 9   no distance counted
+
+RULE 1  distance wrong by 7 (4 to 21) in 100, asked for: 20 or less, upper limit 30 or less, 20 or less without any one: HELD
+        without microphone A: 12, microphone B: 13, microphone C: 6, microphone E: 6, microphone F: 7, whale 0: 7, whale 1: 6, whale 3: 13
+RULE 2  both echoes less the guess of 700 m by the surface echo alone: -11 (-25 to +2) in 100, asked for: below 0, also without any one: UNDECIDED   [guess wrong by 21, with 430 m by 32]
+        without microphone A: -10, microphone B: -4, microphone C: -14, microphone E: -13, microphone F: -15, whale 0: -13, whale 1: -16, whale 3: -7
+RULE 3  depth wrong by 238 m, the guess of 700 m by 174 m, difference +34 (-79 to +136) m, asked for: below 0, also without any one: UNDECIDED
+        without microphone A: +86, microphone B: +3, microphone C: +10, microphone E: +33, microphone F: +45, whale 0: +3, whale 1: -37, whale 3: +113
+
+SHAM  the copy of another whale of the same microphone, or of any if it has no other, 1,000 times by lot:
+   distance wrong by 29 in 100, as good as the real ones in 0 of 1000
+
+HEIGHT of the microphone over the ground: distance wrong by, in 100
+   4.0 m: 14, 4.5 m: 7, 5.0 m: 9, 5.5 m: 8, 6.0 m: 10, 6.5 m: 13
+
+RULE 4  1809 of 2252 clicks are of the right whale, 80 (71 to 86) in 100, asked for: 80 or more, lower limit 70 or more, 80 or more without any one: UNDECIDED   [all clicks of the same minutes, not sorted: 40; only whales that the judge is sure of: 84]
+        without microphone A: 84, microphone B: 78, microphone C: 80, microphone E: 81, microphone F: 80, whale 0: 74, whale 1: 83, whale 3: 80, whale 5: 83
+        the limits draw 11 pairs of a whale and a microphone. With their 19 pieces drawn one by one: 73 to 85
+
+SIZE  the whale's own later pulse at two microphones, within .15 ms: the same whale 3 of 3, two whales 0 of 6

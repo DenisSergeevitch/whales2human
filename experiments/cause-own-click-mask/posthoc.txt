@@ -1,0 +1,10 @@
+POST HOC (chosen after the score)
+10 strata: o_n diff=+0.9190 perm p=0.0006
+10 strata: prior diff=-0.1257 perm p=0.0014
+20 strata: o_n diff=+0.7173 perm p=0.0150
+20 strata: prior diff=-0.1186 perm p=0.0044
+OLS o_n ~ C + p_hat + p_hat^2 + date: C coef +0.5255  95% date CI -0.0186 to +1.0664
+OLS prior ~ C + p_hat + p_hat^2 + date: C coef -0.1326  95% date CI -0.2153 to -0.0164
+prior match=1: cases 354 C=1 143 sum p_hat 146.5 R 0.976 95% date CI 0.814 to 1.234
+prior match=0: cases 319 C=1 188 sum p_hat 189.4 R 0.993 95% date CI 0.883 to 1.180
+eligible cases 281, SE 0.0548, E 0.0252: cases needed for MDE = E about 10406 (37 times this sample)

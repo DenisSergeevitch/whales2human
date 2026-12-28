@@ -59,6 +59,27 @@ A place counts as a click of the caller if its likeness is 0.80 or more and it i
 
 Our first search went by loudness and direction and found no missing click. A second agent, who had only the text of its rules, found both in the waveform. We then built the search by shape. A third agent wrote that search again from its text, got the same counts and the same two clicks, and found no further one. All were Claude.
 
+## What if the wrong ending is added?
+
+2026-12-26 · @alitsvin · [#3236](https://github.com/DenisSergeevitch/whales2human/pull/3236)
+
+[SeiOkami’s subtraction test](https://github.com/DenisSergeevitch/whales2human/pull/3235) used a weak click from the same coda as the detector template. We kept the background, search, added level and held-block thresholds fixed. A recovery requires a peak above threshold within 0.5 ms of the planted time.
+
+* [Replace the ending](../../experiments/id-bandnull-impostor.md). On 86 backgrounds at four offsets each, subtracting a competing waveform increased recoveries of the template coda’s ending from 111 to 175 of 344. Recoveries of a different slot’s ending also rose, from 13 to 30.
+* [Replace both endings](../../experiments/id-bandcopy-impostor.md). On 72 backgrounds with four distinct recording components per comparison, another coda from the same slot rose from 37 to 72 of 288. A different slot rose from 9 to 25. Keeping 14 comparisons with no shared components gave 18 versus 6 of 56 after subtraction.
+
+The score threshold matters. Counting any highest peak within 0.5 ms regardless of strength gave 205 same-slot versus 211 different-slot placements after subtraction. Moving the added sound to ±22 or ±24 ms gave 112 versus 32 above-threshold recoveries before and after subtraction.
+
+**Does that gap distinguish callers?** The [Focal audit](../../experiments/id-bandcopy-roleimp.md) found that on 64 of 72 backgrounds only the same-slot donor matched the template’s Focal flag. Those backgrounds account for 43 of the 47 extra recoveries. On the other eight, both donors and the template had Focal = 0. The counts there were 8 versus 4 of 32 placements, all in one recording block. Only one of the 14 disjoint comparisons qualified. Dropping that block leaves no comparison. The Focal annotation cannot independently confirm the source.
+
+**Does the final match need stereo?** Keeping the stereo fit and subtraction, [scoring one channel at a time](../../experiments/id-bandnull-monoimp.md) gave 67 versus 26 recoveries on channel one and 63 versus 16 on channel two out of 288 placements per slot. Each channel had six alerts on 101 unchanged backgrounds, compared with five for stereo. Both channels retained a gap. They share the tag, processing and encounter.
+
+**Could different donors fix the imbalance?** [Enumerating all alternatives](../../experiments/id-bandcopy-poolimp.md) found two eligible nonfocal slots in only one of seven recording bouts with nonfocal donors. All 219 possible combinations drew on just 16 recording components and at most three combinations could avoid sharing one. Applying the Focal requirement before ranking by time retained the same eight backgrounds.
+
+**What distinguishes the sounds before mixing?** In a [direct comparison](../../experiments/id-bandnull-envelopeimp.md) with the template, six spectral bands favored the same slot in 48 of 72 cases. Full spectral magnitudes gave 40, waveform correlation 43 and phase alone 42. On 14 disjoint comparisons the six bands and waveform each gave nine. These counts give no consistent advantage to fine timing over the coarse spectrum.
+
+The offsets repeat the same waveforms. The slots are annotations from one encounter on 2 March 2015. The comparison measures how a detector responds to a planted sound. Recording geometry and level patterns can distinguish slots. Testing individual whales requires independent labels and other days. The two missing marks above remain unchanged.
+
 ## Credit
 
 The questions are from T03, from #1941 by @aklto and from #348 by @Anarh2404. [#619](post-ending-audio.md) by @sgordeychuk had searched the half second after 18 endings, 12 of them among these, and found no further click of the caller, two endings short of a verdict. The join of clips to rows is from [#748](caller-audio.md) by @egbred. Sound: Paradise and colleagues with the Dominica Sperm Whale Project, S07, CC BY 4.0. Marks: Sharma, Gero and colleagues, S01.

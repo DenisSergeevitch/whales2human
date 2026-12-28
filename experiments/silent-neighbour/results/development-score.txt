@@ -1,0 +1,14 @@
+536 recordings with a silence, 3585 silences, 598 of them after a speed-up; 31 weeks; 999 moves
+any silence       moved silences:  1003.3 listeners, mean score +0.030, SD 0.0156
+after a speed-up  moved silences:   327.2 listeners, mean score +0.050, SD 0.0339
+within 1,000 m    moved silences:   106.2 listeners, mean score +0.100, SD 0.0523
+any silence       1062 listeners, 22 weeks: +0.0186 (95% -0.0191 to +0.0564), p 0.222, corrected 0.666: not seen. At most 6.1% turned straight to it. A minute earlier -0.0074, p 0.643
+after a speed-up  364 listeners, 17 weeks: +0.0273 (95% -0.0447 to +0.0992), p 0.444, corrected 0.666: not seen. At most 11.0% turned straight to it. A minute earlier -0.0410, p 0.232
+within 1,000 m    149 listeners, 15 weeks: -0.0536 (95% -0.1822 to +0.0751), p 0.285, corrected 0.666: not seen. At most 8.8% turned straight to it. A minute earlier +0.0385, p 0.456
+side: Blake Escarpment: 1062 listeners, 22 weeks: +0.0186 (-0.0191 to +0.0564), p 0.222
+side: all other places: fewer than 20 listeners
+side: without the largest week: 726 listeners, 21 weeks: +0.0194 (-0.0377 to +0.0765), p 0.312
+side: days marked as sperm whales: 1052 listeners, 19 weeks: +0.0176 (-0.0210 to +0.0563), p 0.249
+side: not scored by T-1060 or T-1255: 1062 listeners, 22 weeks: +0.0186 (-0.0191 to +0.0564), p 0.222
+side: silences without a speed-up: 993 listeners, 22 weeks: +0.0114 (-0.0270 to +0.0498), p 0.496
+followed 60 s later: 81.4% of 4086 at the true moments, 81.5% at moved ones

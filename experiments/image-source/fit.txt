@@ -1,0 +1,32 @@
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+B offset subtracted -1449718.3574
+first largest g through 200 61
+first 1 minimum reflected 7 H intervals [60,300]
+first 10 minimum reflected 7 H intervals [60,102.3609] [119.45705,300]
+first 25 minimum reflected 7 H intervals [60,74.98625] [134.45705,299.8474]
+first 50 minimum reflected 15 H intervals [186.7085,210.43755] [260.856,274.8474]
+first 61 minimum reflected 20 H intervals [197.7085,199.43755]
+first 75 minimum reflected None H intervals empty
+first 100 minimum reflected None H intervals empty
+second largest g through 200 17
+second 1 minimum reflected 24 H intervals [60,92.05945] [92.29905,97.78365] [99.15325,117.182200000255] [118.868799999745,235.0284] [236.7852,253.90895] [253.93955,300]
+second 10 minimum reflected 24 H intervals [80.7009,81.29905] [108.15325,108.182200000255] [145.73425,147.5474] [164.60635,178.953] [179.3641,188.75] [208.75,213.058650000255] [219.375999999745,226.0284] [262.93955,272.2352]
+second 17 minimum reflected 44 H intervals [171.60635,171.953]
+second 25 minimum reflected None H intervals empty
+second 50 minimum reflected None H intervals empty
+second 75 minimum reflected None H intervals empty
+second 100 minimum reflected None H intervals empty
+both largest g through 200 17
+both 1 minimum reflected 31 H intervals [60,92.05945] [92.29905,97.78365] [99.15325,117.182200000255] [118.868799999745,235.0284] [236.7852,253.90895] [253.93955,300]
+both 10 minimum reflected 31 H intervals [80.7009,81.29905] [145.73425,147.5474] [164.60635,178.953] [179.3641,188.75] [208.75,213.058650000255] [219.375999999745,226.0284] [262.93955,272.2352]
+both 17 minimum reflected 51 H intervals [171.60635,171.953]
+both 25 minimum reflected None H intervals empty
+both 50 minimum reflected None H intervals empty
+both 75 minimum reflected None H intervals empty
+both 100 minimum reflected None H intervals empty
+shared example g H reflected realized_gap 17 171.60635 51 17
+reflected A lines 2092 2101 2166 2168 2171 2174 2180 2182 2186 2190
+direct and reflected by bout [(149, 7), (182, 44)]
+M contraction speed/c ceiling 52.2426 0.08358816 0.004643553
+receptions 764 all ranges and emissions within 0.000001 ms

@@ -12,6 +12,11 @@ The [five-second pitch check](../failed/recipient-pitch.md) used the same develo
 
 ## What two tags showed
 
+[Comparing Fork with herself on earlier days](../failed/fork-swap.md),
+the fast-opening rule beat the substitute in six of 55 cases, each time
+by leaving the speed forecast alone. Requiring a second tag to support
+the caller left just one comparison, with two slow openings.
+
 In the [paired descent check](paired-descent.md), all 28 windows with later
 downward movement came from four excursions on one date. The potential
 listener was already descending ten seconds before click one in each case.
@@ -41,6 +46,18 @@ Neither opening has a matching mark on the second tag. On new dates
 with verified arrivals, compare both tempos at similar depths and
 stages of a dive. Check whether each training date can be left out
 without changing the forecast.
+
+[Earlier clock matches](../../experiments/stay-clock-support/) support
+the same second for nine of the twelve openings. Line 2061 has no
+earlier matches. The only remaining gain over B's descent, line 1532,
+relies on matches before a clock gap. Require independent alignment
+through the prediction time on new pairs.
+
+[Photographs of the two wearers](../../experiments/photo-clock-090/)
+recover the March 31 scores without matching clicks across tags.
+On a common camera clock sound and B's prior speed or depth both
+score 7/7, against 6/7 for speed alone. All seven fits depend on
+later dives. The camera used for each photograph is unknown.
 
 ## What the one-minute test added
 
@@ -78,7 +95,13 @@ The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded
 
 We found fast calls in the minute before [1 of 87 departures](../failed/fast-departure.md), even with all roles. The two tables share recordings. New encounters need continuous audio before the wearer leaves the surface.
 
+[Prefix shape and surfacing](external-prefix-surfacing.md) compares two shapes on already marked openings for the reverse endpoint. Only two dates support contrasting the shapes, and the source-confirmed estimate remains unavailable.
+
 ## Proposed test
+
+[Brief slowing and recovery](descent-pause-resumption.md) used an earlier matched time on the same excursion. Thirteen pairs and six common placebos fell short of the required coverage. Both arms yielded zero joint pressure dips and recoveries.
+
+[When slowing had already begun](pause-age.md), only one of four pauses had an earlier match of the same age. Both missed recovery. Check for varied recovery outcomes and earlier comparable pauses before reserving new dates.
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.
 - At click five, compare openings under 500 ms with slower openings. Use a listener near the surface. Choose a measurable endpoint in advance, for example the onset of a sustained descent within 60 seconds that ultimately crosses 30 m. Fix the depth, duration, recovery and coverage rules before viewing the outcome.

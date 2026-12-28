@@ -1,0 +1,53 @@
+== part closed. finds: of the rows from a sperm whale with measured pulses, passes: of the rows from recordings without one for three days
+rows at random, HAT and BLE, months in which a recorder has both kinds. This decides
+  1428 rows with a sperm whale in 79 weeks, 1215 without in 62 weeks
+  pulse test: finds 29% (25 to 32); passes 2% (1 to 4)
+  network: finds 81% (76 to 85); passes 15% (10 to 19); over the pulse test: finds +52 points (+47.0 to +56.7), passes +12 points (+7.4 to +17.0); in order 0.924 (0.901 to 0.945)
+  spectrum, fading and pulses: finds 46% (40 to 52); passes 5% (3 to 7); over the pulse test: finds +17 points (+11.9 to +22.8), passes +3 points (+1.0 to +4.2); in order 0.813 (0.777 to 0.848)
+  middle of the spectrum: finds 22% (18 to 26); passes 17% (11 to 22); over the pulse test: finds -7 points (-13.0 to -0.4), passes +15 points (+8.4 to +20.7); in order 0.620 (0.558 to 0.680)
+  loudness, height and number: finds 6% (4 to 7); passes 9% (6 to 12); over the pulse test: finds -23 points (-27.0 to -19.1), passes +6 points (+3.3 to +9.8); in order 0.674 (0.618 to 0.727)
+  -> network: finds more, at a price
+  -> spectrum, fading and pulses: finds more, at a price
+  -> middle of the spectrum: worse than the pulse test
+  -> loudness, height and number: worse than the pulse test
+  network over the regression with pulses: finds +35 points (+29.7 to +39.6), passes +10 points (+5.1 to +14.3) -> the regression, it is simpler
+No vote:
+BLE, all months
+  1284 rows with a sperm whale in 58 weeks, 620 without in 25 weeks
+  pulse test: finds 27% (23 to 31); passes 1% (0 to 2)
+  network: finds 76% (71 to 80); passes 4% (2 to 6); over the pulse test: finds +49 points (+43.0 to +53.9), passes +2 points (+0.6 to +4.4); in order 0.944 (0.922 to 0.962)
+  spectrum, fading and pulses: finds 34% (28 to 40); passes 2% (0 to 3); over the pulse test: finds +7 points (+1.8 to +12.2), passes +1 points (-1.0 to +2.3); in order 0.803 (0.763 to 0.836)
+  middle of the spectrum: finds 19% (15 to 23); passes 4% (2 to 7); over the pulse test: finds -8 points (-14.0 to -2.0), passes +3 points (+0.3 to +5.8); in order 0.724 (0.654 to 0.779)
+  loudness, height and number: finds 2% (1 to 4); passes 1% (0 to 2); over the pulse test: finds -25 points (-29.1 to -20.6), passes -0 points (-1.5 to +1.3); in order 0.824 (0.743 to 0.885)
+HAT, all months
+  804 rows with a sperm whale in 46 weeks, 688 without in 45 weeks
+  pulse test: finds 31% (27 to 35); passes 5% (3 to 9)
+  network: finds 88% (85 to 92); passes 24% (16 to 32); over the pulse test: finds +57 points (+53.1 to +62.0), passes +19 points (+9.9 to +27.8); in order 0.920 (0.886 to 0.949)
+  spectrum, fading and pulses: finds 57% (49 to 65); passes 10% (6 to 15); over the pulse test: finds +26 points (+18.6 to +34.2), passes +4 points (+1.8 to +7.3); in order 0.822 (0.764 to 0.871)
+  middle of the spectrum: finds 26% (20 to 32); passes 30% (21 to 40); over the pulse test: finds -5 points (-13.5 to +4.0), passes +25 points (+14.2 to +35.7); in order 0.530 (0.442 to 0.611)
+  loudness, height and number: finds 10% (7 to 13); passes 15% (10 to 20); over the pulse test: finds -21 points (-26.8 to -15.4), passes +9 points (+3.0 to +16.1); in order 0.571 (0.493 to 0.656)
+VAC, all months
+  1908 rows with a sperm whale in 46 weeks, 143 without in 3 weeks
+  pulse test: finds 41% (37 to 46); passes 10% (0 to 16)
+  network: finds 75% (67 to 82); passes 3% (0 to 7); over the pulse test: finds +34 points (+22.9 to +43.2), passes -7 points (-13.4 to +0.0); in order 0.918 (0.880 to 0.970)
+  spectrum, fading and pulses: finds 62% (56 to 68); passes 20% (0 to 53); over the pulse test: finds +21 points (+15.8 to +25.1), passes +9 points (+0.0 to +53.3); in order 0.789 (0.568 to 0.949)
+  middle of the spectrum: finds 28% (21 to 35); passes 37% (0 to 73); over the pulse test: finds -13 points (-19.3 to -7.2), passes +27 points (+0.0 to +73.3); in order 0.526 (0.313 to 0.905)
+  loudness, height and number: finds 21% (17 to 24); passes 14% (0 to 20); over the pulse test: finds -20 points (-26.3 to -15.2), passes +3 points (-4.6 to +11.6); in order 0.614 (0.573 to 0.932)
+rows that look like codas, all months
+  6 rows with a sperm whale in 6 weeks, 156 without in 26 weeks
+  pulse test: finds 50% (17 to 83); passes 3% (0 to 8)
+  network: finds 33% (0 to 67); passes 20% (9 to 28); over the pulse test: finds -17 points (-66.7 to +33.3), passes +17 points (+6.6 to +27.4); in order 0.748 (0.564 to 0.929)
+  spectrum, fading and pulses: finds 17% (0 to 50); passes 2% (0 to 7); over the pulse test: finds -33 points (-83.3 to +33.3), passes -0 points (-8.7 to +7.9); in order 0.986 (0.962 to 1.000)
+  middle of the spectrum: finds 0% (0 to 24); passes 23% (13 to 31); over the pulse test: finds -50 points (-94.9 to -5.1), passes +21 points (+10.7 to +31.0); in order 0.353 (0.172 to 0.504)
+  loudness, height and number: finds 0% (0 to 24); passes 13% (5 to 19); over the pulse test: finds -50 points (-94.9 to -5.1), passes +10 points (+1.4 to +19.1); in order 0.830 (0.675 to 0.955)
+network with the first five clicks only: in order 0.915 (0.889 to 0.938)
+  0 to 14 dB: finds 68% of 183, passes 10% of 630
+  14 to 16 dB: finds 78% of 282, passes 17% of 332
+  16 to 19 dB: finds 78% of 365, passes 22% of 191
+  19 to 23 dB: finds 83% of 312, passes 21% of 52
+  23 to 99 dB: finds 91% of 286, passes 40% of 10
+moments without a click: in order 0.605 (0.567 to 0.643), 0.5 is chance
+  the calmer half: 0.580 (0.532 to 0.632)
+  the sharper half: 0.628 (0.532 to 0.686)
+noise added from the same kind: finds 38% (35 to 42), from the other kind: finds 37% (34 to 41), -1 points (-2.4 to -0.1)
+noise added from the same kind: passes 3% (2 to 5), from the other kind: passes 4% (2 to 5), +0 points (-0.7 to +1.7)

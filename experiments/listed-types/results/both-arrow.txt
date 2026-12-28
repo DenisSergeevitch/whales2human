@@ -1,0 +1,9 @@
+arrow, reading: file, kinds: listed
+T-1751 Dominica: 205 blocks, 599 unlike neighbors, 57.5% right, chance up to 54.6%, p 0.0042
+names: {'named': 3383, 'not in the table': 89}
+arrow, reading: numbers, kinds: listed
+T-1751 Dominica: 205 blocks, 566 unlike neighbors, 58.7% right, chance up to 54.9%, p 0.0032
+names: {'named': 3383, 'not in the table': 89}
+arrow, reading: talk, kinds: listed
+T-1751 Dominica: 241 blocks, 563 unlike neighbors, 58.7% right, chance up to 54.8%, p 0.0016
+names: {'named': 3383, 'not in the table': 89}

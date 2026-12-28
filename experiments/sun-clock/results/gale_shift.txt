@@ -1,0 +1,6 @@
+T-2774 (gale.py of commit 90c942839) with the wind moved by the hours in front, see shift_wind.py. 0 is the published run.
+-2 h | === wind 15.0 m/s or more: 511 gales, 117 weather events   VERDICT: no loss of a fifth | 72 h after, against usual (main)       loss +0.005 (-0.097 to +0.107)
+-1 h | === wind 15.0 m/s or more: 514 gales, 117 weather events   VERDICT: no loss of a fifth | 72 h after, against usual (main)       loss -0.001 (-0.103 to +0.101)
+0 h | === wind 15.0 m/s or more: 516 gales, 117 weather events   VERDICT: no loss of a fifth | 72 h after, against usual (main)       loss -0.009 (-0.110 to +0.093)
+1 h | === wind 15.0 m/s or more: 513 gales, 117 weather events   VERDICT: no loss of a fifth | 72 h after, against usual (main)       loss -0.009 (-0.111 to +0.093)
+2 h | === wind 15.0 m/s or more: 513 gales, 117 weather events   VERDICT: no loss of a fifth | 72 h after, against usual (main)       loss +0.002 (-0.101 to +0.105)

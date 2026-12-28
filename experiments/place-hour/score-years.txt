@@ -1,0 +1,31 @@
+THE TEST: same hour, other years
+    whales of one recording    +0.232, widened +0.144 to +0.316
+    these strangers            +0.004, widened -0.026 to +0.037
+    difference                 +0.228, widened +0.141 to +0.312
+    BY THE RULE: NOT THE MAIN CAUSE
+no vote: same hour, other encounters
+    whales of one recording    +0.232, widened +0.144 to +0.316
+    these strangers            -0.001, widened -0.027 to +0.030
+    difference                 +0.233, widened +0.141 to +0.323
+no vote: same hour, same year, 3 to 30 days away
+    whales of one recording    +0.232, widened +0.137 to +0.314
+    these strangers            -0.030, widened -0.121 to +0.079
+    difference                 +0.262, widened +0.120 to +0.409
+no vote: same hour, date within 30 days, any year
+    whales of one recording    +0.232, widened +0.144 to +0.316
+    these strangers            -0.021, widened -0.086 to +0.038
+    difference                 +0.253, widened +0.143 to +0.374
+no vote: any hour, other encounters
+    whales of one recording    +0.232, widened +0.144 to +0.316
+    these strangers            -0.001, widened -0.007 to +0.010
+    difference                 +0.233, widened +0.146 to +0.316
+no vote: any hour, other years
+    whales of one recording    +0.232, widened +0.144 to +0.316
+    these strangers            +0.001, widened -0.007 to +0.012
+    difference                 +0.231, widened +0.143 to +0.314
+no vote: same phase of the main tide, other years
+    whales of one recording    +0.232, widened +0.144 to +0.316
+    these strangers            -0.003, widened -0.024 to +0.018
+    difference                 +0.235, widened +0.144 to +0.324
+no vote: with a random north for each recorder +0.000 +- 0.008, as high as with the true ones in 30.3%
+no vote: company without the heaviest encounter +0.215

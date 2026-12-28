@@ -1,0 +1,1564 @@
+{
+  "primary": [
+    {
+      "added": 0.49935967931384306,
+      "adverse": 13,
+      "allowed": 27,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.04893456591724249,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.030636987611283577,
+          "to": 1
+        }
+      ],
+      "baseline": 0.48146923459305113,
+      "direction": "H0_to_H1",
+      "final_residual": -0.01789044472079193,
+      "free": 13,
+      "gain": -0.01789044472079193,
+      "initial_min_residual": 0.06168110880773414,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.03715802264274133,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          211,
+          1
+        ],
+        [
+          228,
+          1
+        ],
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          0
+        ],
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          0
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.30711553125492597,
+      "adverse": 5,
+      "allowed": 5,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.048305083185286646,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.02538863572538555,
+          "to": 0
+        }
+      ],
+      "baseline": 0.2951029211519879,
+      "direction": "H1_to_H0",
+      "final_residual": -0.012012610102938082,
+      "free": 13,
+      "gain": -0.012012610102938082,
+      "initial_min_residual": 0.06168110880773414,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.04070651031187585,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          211,
+          1
+        ],
+        [
+          228,
+          1
+        ],
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          0
+        ],
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          0
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.5230883809484522,
+      "adverse": 18,
+      "allowed": 32,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.04893456591724249,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.048305083185286646,
+          "to": 0
+        }
+      ],
+      "baseline": 0.4875298406536572,
+      "direction": "either",
+      "final_residual": -0.03555854029479505,
+      "free": 13,
+      "gain": -0.03555854029479505,
+      "initial_min_residual": 0.06168110880773414,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.07293613093943095,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          211,
+          1
+        ],
+        [
+          228,
+          1
+        ],
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          0
+        ],
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          0
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.628878430435857,
+      "adverse": 15,
+      "allowed": 27,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.051592238235261274,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.029909714884010855,
+          "to": 1
+        }
+      ],
+      "baseline": 0.6112035550048179,
+      "direction": "H0_to_H1",
+      "final_residual": -0.02989894653113543,
+      "free": 13,
+      "gain": -0.017674875431039072,
+      "initial_min_residual": 0.0516030065881367,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.028918148931414096,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          211,
+          1
+        ],
+        [
+          228,
+          1
+        ],
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          1
+        ],
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          1
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.4366342823769399,
+      "adverse": 5,
+      "allowed": 5,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.04769902257922604,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.024197769653370952,
+          "to": 0
+        }
+      ],
+      "baseline": 0.4248372415637547,
+      "direction": "H1_to_H0",
+      "final_residual": -0.020293785644460317,
+      "free": 13,
+      "gain": -0.011797040813185222,
+      "initial_min_residual": 0.0516030065881367,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.02776837729612002,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          211,
+          1
+        ],
+        [
+          228,
+          1
+        ],
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          1
+        ],
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          1
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.6526071320704662,
+      "adverse": 20,
+      "allowed": 32,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.051592238235261274,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.04769902257922604,
+          "to": 0
+        }
+      ],
+      "baseline": 0.617264161065424,
+      "direction": "either",
+      "final_residual": -0.04768825422635062,
+      "free": 13,
+      "gain": -0.035342971005042134,
+      "initial_min_residual": 0.0516030065881367,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.05725744864895229,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          211,
+          1
+        ],
+        [
+          228,
+          1
+        ],
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          1
+        ],
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          1
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    }
+  ],
+  "recorded_fixed": [
+    {
+      "added": 0.593903855888544,
+      "adverse": 13,
+      "allowed": 27,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.04893456591724249,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.030636987611283577,
+          "to": 1
+        },
+        {
+          "anchor": 3556,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.030210237199931253,
+          "to": 1
+        }
+      ],
+      "baseline": 0.5714757426615953,
+      "direction": "H0_to_H1",
+      "final_residual": -0.02242811322694871,
+      "free": 5,
+      "gain": -0.02242811322694871,
+      "initial_min_residual": 0.08735367750150858,
+      "minimum_flips": 3,
+      "n": 45,
+      "relative": -0.039245958406724055,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.40390755571024867,
+      "adverse": 5,
+      "allowed": 5,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.048305083185286646,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.02538863572538555,
+          "to": 0
+        },
+        {
+          "anchor": 507,
+          "date": "2015-03-02",
+          "from": 1,
+          "residual_decrease": 0.019739963349059683,
+          "to": 0
+        }
+      ],
+      "baseline": 0.3978275509520254,
+      "direction": "H1_to_H0",
+      "final_residual": -0.00608000475822329,
+      "free": 5,
+      "gain": -0.00608000475822329,
+      "initial_min_residual": 0.08735367750150858,
+      "minimum_flips": 3,
+      "n": 45,
+      "relative": -0.015283015828525377,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.6109856352641543,
+      "adverse": 18,
+      "allowed": 32,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.04893456591724249,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.048305083185286646,
+          "to": 0
+        }
+      ],
+      "baseline": 0.6010996636631337,
+      "direction": "either",
+      "final_residual": -0.00988597160102056,
+      "free": 5,
+      "gain": -0.00988597160102056,
+      "initial_min_residual": 0.08735367750150858,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.016446476680380948,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.691153037525649,
+      "adverse": 15,
+      "allowed": 27,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.051592238235261274,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.029909714884010855,
+          "to": 1
+        }
+      ],
+      "baseline": 0.6989351614986317,
+      "direction": "H0_to_H1",
+      "final_residual": -0.00619657925699002,
+      "free": 5,
+      "gain": 0.007782123972982613,
+      "initial_min_residual": 0.075305373862282,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": 0.011134257369877432,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          1
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ]
+      ]
+    },
+    {
+      "added": 0.5078036596063525,
+      "adverse": 5,
+      "allowed": 5,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.04769902257922604,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.024197769653370952,
+          "to": 0
+        },
+        {
+          "anchor": 507,
+          "date": "2015-03-02",
+          "from": 1,
+          "residual_decrease": 0.019523059484870903,
+          "to": 0
+        }
+      ],
+      "baseline": 0.5017236548481293,
+      "direction": "H1_to_H0",
+      "final_residual": -0.01611447785518582,
+      "free": 5,
+      "gain": -0.006080004758223234,
+      "initial_min_residual": 0.075305373862282,
+      "minimum_flips": 3,
+      "n": 45,
+      "relative": -0.012118234210152278,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          1
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ]
+      ]
+    },
+    {
+      "added": 0.7148817391602582,
+      "adverse": 20,
+      "allowed": 32,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.051592238235261274,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.04769902257922604,
+          "to": 0
+        }
+      ],
+      "baseline": 0.7049957675592377,
+      "direction": "either",
+      "final_residual": -0.023985886952205313,
+      "free": 5,
+      "gain": -0.00988597160102056,
+      "initial_min_residual": 0.075305373862282,
+      "minimum_flips": 2,
+      "n": 45,
+      "relative": -0.014022738938202045,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          454,
+          0
+        ],
+        [
+          1211,
+          1
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ]
+      ]
+    }
+  ],
+  "without_largest": [
+    {
+      "added": 0.5226006924191418,
+      "adverse": 11,
+      "allowed": 18,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05382802250896672,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.03370068637241194,
+          "to": 1
+        }
+      ],
+      "baseline": 0.5055760304226418,
+      "direction": "H0_to_H1",
+      "final_residual": -0.01702466199649999,
+      "free": 9,
+      "gain": -0.01702466199649999,
+      "initial_min_residual": 0.0705040468848786,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.03367379181775695,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          0
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.31113212955433295,
+      "adverse": 4,
+      "allowed": 4,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05313559150381532,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.02792749929792411,
+          "to": 0
+        }
+      ],
+      "baseline": 0.3005730856374721,
+      "direction": "H1_to_H0",
+      "final_residual": -0.010559043916860855,
+      "free": 9,
+      "gain": -0.010559043916860855,
+      "initial_min_residual": 0.0705040468848786,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.035129705291033125,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          0
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.5487022642172118,
+      "adverse": 15,
+      "allowed": 22,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05382802250896672,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05313559150381532,
+          "to": 0
+        }
+      ],
+      "baseline": 0.5122426970893084,
+      "direction": "either",
+      "final_residual": -0.036459567127903436,
+      "free": 9,
+      "gain": -0.036459567127903436,
+      "initial_min_residual": 0.0705040468848786,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.07117635319171138,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          0
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.6507856043676428,
+      "adverse": 12,
+      "allowed": 18,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05675146205878738,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.03290068637241194,
+          "to": 1
+        }
+      ],
+      "baseline": 0.633998068589871,
+      "direction": "H0_to_H1",
+      "final_residual": -0.02946749714956923,
+      "free": 9,
+      "gain": -0.01678753577777181,
+      "initial_min_residual": 0.06018465128163008,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.026478843721259904,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          1
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.43931704150283396,
+      "adverse": 4,
+      "allowed": 4,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05246892483714864,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.02661754661870805,
+          "to": 0
+        }
+      ],
+      "baseline": 0.42899512380470134,
+      "direction": "H1_to_H0",
+      "final_residual": -0.018901820174226647,
+      "free": 9,
+      "gain": -0.010321917698132621,
+      "initial_min_residual": 0.06018465128163008,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.02406068769870597,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          1
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.6768871761657128,
+      "adverse": 16,
+      "allowed": 22,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05675146205878738,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05246892483714864,
+          "to": 0
+        }
+      ],
+      "baseline": 0.6406647352565377,
+      "direction": "either",
+      "final_residual": -0.0490357356143059,
+      "free": 9,
+      "gain": -0.036222440909175146,
+      "initial_min_residual": 0.06018465128163008,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.05653883992018197,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          1432,
+          0
+        ],
+        [
+          1526,
+          1
+        ],
+        [
+          1769,
+          0
+        ],
+        [
+          2242,
+          0
+        ],
+        [
+          3102,
+          0
+        ],
+        [
+          3114,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ],
+        [
+          3727,
+          0
+        ]
+      ]
+    }
+  ],
+  "without_largest_recorded_fixed": [
+    {
+      "added": 0.6330905327680075,
+      "adverse": 11,
+      "allowed": 18,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05382802250896672,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.03370068637241194,
+          "to": 1
+        },
+        {
+          "anchor": 3556,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.033231260919924385,
+          "to": 1
+        }
+      ],
+      "baseline": 0.6027442103608586,
+      "direction": "H0_to_H1",
+      "final_residual": -0.030346322407148962,
+      "free": 3,
+      "gain": -0.030346322407148962,
+      "initial_min_residual": 0.09041364739415408,
+      "minimum_flips": 3,
+      "n": 31,
+      "relative": -0.05034693305304557,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.38744849048015856,
+      "adverse": 4,
+      "allowed": 4,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05313559150381532,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.02792749929792411,
+          "to": 0
+        },
+        {
+          "anchor": 1974,
+          "date": "2015-03-31",
+          "from": 1,
+          "residual_decrease": 0.008174190262003587,
+          "to": 0
+        },
+        {
+          "anchor": 1535,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.001184629932794235,
+          "to": 0
+        }
+      ],
+      "baseline": 0.3874402268777754,
+      "direction": "H1_to_H0",
+      "final_residual": -8.263602383151714e-06,
+      "free": 3,
+      "gain": -8.263602383151714e-06,
+      "initial_min_residual": 0.09041364739415408,
+      "minimum_flips": 4,
+      "n": 31,
+      "relative": -2.1328715527927375e-05,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.6518804900811789,
+      "adverse": 15,
+      "allowed": 22,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05382802250896672,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05313559150381532,
+          "to": 0
+        }
+      ],
+      "baseline": 0.6353305234625509,
+      "direction": "either",
+      "final_residual": -0.016549966618627954,
+      "free": 3,
+      "gain": -0.016549966618627954,
+      "initial_min_residual": 0.09041364739415408,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.026049380609687454,
+      "threshold": 0.0,
+      "unknown_assignment": [
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          0
+        ]
+      ]
+    },
+    {
+      "added": 0.7257789182831088,
+      "adverse": 12,
+      "allowed": 18,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05675146205878738,
+          "to": 1
+        },
+        {
+          "anchor": 3557,
+          "date": "2014-04-29",
+          "from": 0,
+          "residual_decrease": 0.03290068637241194,
+          "to": 1
+        }
+      ],
+      "baseline": 0.7286638567958843,
+      "direction": "H0_to_H1",
+      "final_residual": -0.011688338623142194,
+      "free": 3,
+      "gain": 0.0028849385127754923,
+      "initial_min_residual": 0.077963809808057,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": 0.003959217252055403,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ]
+      ]
+    },
+    {
+      "added": 0.5143103554183,
+      "adverse": 4,
+      "allowed": 4,
+      "applied": [
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05246892483714864,
+          "to": 0
+        },
+        {
+          "anchor": 3460,
+          "date": "2016-04-24",
+          "from": 1,
+          "residual_decrease": 0.02661754661870805,
+          "to": 0
+        }
+      ],
+      "baseline": 0.5236609120107146,
+      "direction": "H1_to_H0",
+      "final_residual": -0.0011226616477996096,
+      "free": 3,
+      "gain": 0.009350556592414683,
+      "initial_min_residual": 0.077963809808057,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": 0.01785612860908618,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ]
+      ]
+    },
+    {
+      "added": 0.7518804900811789,
+      "adverse": 16,
+      "allowed": 22,
+      "applied": [
+        {
+          "anchor": 2734,
+          "date": "2015-04-01",
+          "from": 0,
+          "residual_decrease": 0.05675146205878738,
+          "to": 1
+        },
+        {
+          "anchor": 1870,
+          "date": "2015-03-26",
+          "from": 1,
+          "residual_decrease": 0.05246892483714864,
+          "to": 0
+        }
+      ],
+      "baseline": 0.7353305234625509,
+      "direction": "either",
+      "final_residual": -0.031256577087878976,
+      "free": 3,
+      "gain": -0.016549966618627954,
+      "initial_min_residual": 0.077963809808057,
+      "minimum_flips": 2,
+      "n": 31,
+      "relative": -0.022506840244706387,
+      "threshold": 0.02,
+      "unknown_assignment": [
+        [
+          3102,
+          0
+        ],
+        [
+          3147,
+          1
+        ],
+        [
+          3391,
+          1
+        ]
+      ]
+    }
+  ]
+}

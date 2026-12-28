@@ -4,7 +4,7 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds. They are thought
 
 **Nor do they answer in kind.** Another whale slow-clicks in 13.2% of the recordings with a bout, and in 14.3% of the recordings 15 to 45 minutes away. *Note of 24 December 2026: this cannot tell an exchange that goes on for half an hour from no exchange. Whether a second male begins soon after the first is [not settled](../theories/current/slow-click-answers.md): in 18 of 56 recordings two callers began within a minute, against 15.4 by chance ([#2619](https://github.com/DenisSergeevitch/whales2human/pull/2619)).*
 
-**Nor do they swim towards him or away.** 356 whales followed by direction: 0.00 (-0.13 to +0.13), where +1 would mean that all head his way.
+**There was no strong net drift towards him or away over whole tracks.** The score was 0.00 (−0.13 to +0.13) on 356 bout–track pairs. Some tracks enter more than once. A [change after the first click](../theories/current/steering-onset.md) remains open.
 
 The first two came out as predicted, on two years kept aside for the test. So the first slow click of a whale tells nothing we could detect about what the whales around it do in the next minute. It may still mean something: we tested hunting whales, a few minutes and one place.
 
@@ -29,9 +29,13 @@ The intervals draw whole weeks. In made-up reactions, one listener in ten fallin
 
 *Corrected on 24 December 2026 by @DenisKOMAROV with a Claude Code agent. This page said that one in ten "was found in every trial with the 559 cases of 2023 alone". Those trials added the silence to the real cases, which already lean 1.1 points towards silence. The new ones start without a change. The verdict stays.*
 
+**Could a simulated silence make the listener disappear from the study?** In a [replay of one simulation](../experiments/slow-silence-selection/README.md) by @ivan-magda with OpenAI Codex ([#3151](https://github.com/DenisSergeevitch/whales2human/pull/3151), 26 December 2026), removing a minute of clicks left fewer than the required 30 clicks in 37 of 1,047 cases. With one in ten silenced, rechecking this minimum changed detection from 905 to 897 trials out of 1,000. The five-second bins alone left 379 cases uncertain under the 20-gap rule.
+
+[After review](../experiments/slow-silence-selection/README.md#individual-clicks), we repeated @sergey-nechaev’s check using individual click times from @lemonleks. The detector found 1,018 of the original 1,047 cases again. It lost **47 of those 1,018** when a minute of clicks was removed, and **329** when we removed clicks through the end of the recording. With one in ten silenced, the test detected a change in 893 and 779 of 1,000 simulations respectively, keeping the 29 unmatched cases. A longer pause can hide a listener from the study. This changes how we read the simulation, while the measured average stays the same.
+
 ## Do they swim to him?
 
-The recorder follows a whale only by direction. That is enough: a whale that swims straight at the caller drifts round the recorder towards the caller's side, whatever the distances. [A second plan](../experiments/slow-listeners/steer-plan.md) was made on 2023 and frozen before the other years were looked at.
+The recorder follows a whale only by direction. Swimming straight towards the caller would shift the bearing towards his side. A bearing can also drift that way while the whale continues on its earlier course. [A second plan](../experiments/slow-listeners/steer-plan.md) was made on 2023 and frozen before the other years were looked at.
 
 | | Score | Cases |
 | --- | ---: | ---: |
@@ -39,7 +43,9 @@ The recorder follows a whale only by direction. That is enough: a whale that swi
 | **2022 and 2024 to 2025, the test** | **0.00 (-0.13 to +0.13)** | 356 in 47 weeks |
 | Whales of other days instead | -0.01 | |
 
-If a fifth of the listeners swam towards him, the test would find it in 84% of trials, a tenth in only 31%. So a few may do it. A turn that comes later than the 5 or 9 minutes of a recording is not seen either.
+The [original noisy simulation](../experiments/slow-listeners/steer-noise.txt) assigned drift towards the caller to a random 20% of pairs across **the entire track**, including time before the call. The interval was above zero in 253 of 300 trials (84%). With the same draws and a change starting only at the first click, it was above zero in 108 (36%). At a 10% assignment the counts were 94 and 36. [T-3626](../theories/current/steering-onset.md) also checked the full decision and refitted paths. These rates depend on how the change is imposed. They cannot tell how many whales turned.
+
+An [exploratory check of later bearings](../theories/current/steering-onset.md#recorded-bearings) gave −0.002 (−0.161 to +0.166) on 195 pairs with at least four window centres after the click. In 122 all centres were already later. Only 31 pairs had four complete later windows and two complete earlier ones. Their change in drift was −0.060°/min (−0.270 to +0.123). Both directions remain plausible.
 
 ## Tried to break it
 

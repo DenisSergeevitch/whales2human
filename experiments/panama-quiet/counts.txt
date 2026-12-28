@@ -1,0 +1,9 @@
+north: 74 calls, 14:25 to 21:02, own gap: shortest 169, quarter 222, middle 260, three quarters 357, longest 1162 s
+south, ahead: 27 calls, 14:31 to 17:34, own gap: shortest 244, quarter 289, middle 327, three quarters 391, longest 997 s
+south, behind: 61 calls, 14:43 to 21:28, own gap: shortest 204, quarter 289, middle 334, three quarters 438, longest 1243 s
+10 to 45 km: calls heard 239, due in 20 s 13.1, due in first 10 s 6.6, due while neither has heard the other 12.8, distance 10.4 to 22.8, middle 13.6 km
+  north and south, ahead: calls heard 63, due 3.6, distance 11.4 to 15.2 km
+  north and south, behind: calls heard 127, due 6.4, distance 10.8 to 22.8 km
+  south, ahead and south, behind: calls heard 49, due 3.1, distance 10.4 to 18.0 km
+all distances: calls heard 241, due 13.2
+link cut by moving tracks, ratio: mean 1.00, percentiles 1, 2, 5, 25, 50, 75, 95: [0.37 0.42 0.52 0.76 0.97 1.19 1.58]

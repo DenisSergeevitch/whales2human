@@ -1,0 +1,8 @@
+gate,split,n,late15,primary15,rank15,best_ms
+different,after,275,-0.007786,0.022541,55,-2
+different,before,41,0.063044,-0.010712,3,14
+different,near,8,0.065961,0.054169,3,-23
+same,after,51,-0.037866,0.090809,29,-12
+same,before,33,0.088998,-0.003933,3,14
+same,four,4,0.677612,-0.273575,1,15
+same,near,9,0.388192,-0.165370,1,15

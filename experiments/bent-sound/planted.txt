@@ -1,0 +1,8 @@
+escarpment: spread of the bend between recordings 0.33, 1 is the sharp column
+  depths of whales of other days, bends spread 0.33: plain +0.02, less the water +0.01 and +0.01, bend 0.29, trace +0.75, spread of the misfit 1.31 degrees. HOLDS 5%, WEAKENED 0%, THE WATER CAN DO IT 95%
+  depths of whales of other days, bends spread 1.31: plain +0.04, less the water +0.03 and +0.02, bend 0.39, trace +0.68, spread of the misfit 1.58 degrees. HOLDS 15%, WEAKENED 0%, THE WATER CAN DO IT 85%
+  each whale at its own depth, bends spread 0.33: plain +0.46, less the water +0.42 and +0.45, bend 0.30, trace +1.91, spread of the misfit 1.27 degrees. HOLDS 100%, WEAKENED 0%, THE WATER CAN DO IT 0%
+elsewhere: spread of the bend between recordings 0.54, 1 is the sharp column
+  depths of whales of other days, bends spread 0.54: plain +0.00, less the water -0.02 and -0.02, bend 0.35, trace +0.83, spread of the misfit 1.22 degrees. HOLDS 2%, WEAKENED 0%, THE WATER CAN DO IT 98%
+  depths of whales of other days, bends spread 2.17: plain +0.01, less the water -0.01 and -0.02, bend 0.42, trace +0.54, spread of the misfit 1.44 degrees. HOLDS 0%, WEAKENED 0%, THE WATER CAN DO IT 100%
+  each whale at its own depth, bends spread 0.54: plain +0.37, less the water +0.35 and +0.35, bend 0.37, trace +0.83, spread of the misfit 1.23 degrees. HOLDS 75%, WEAKENED 0%, THE WATER CAN DO IT 25%

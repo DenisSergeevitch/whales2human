@@ -1,0 +1,21 @@
+all: 3268 pair-minutes, 47 days, real minus strangers +0.177 (+0.04 to +0.38)
+20 degrees and more: 2361 pair-minutes, 35 days, real minus strangers +0.200 (+0.04 to +0.41)
+under 10 degrees: 415 pair-minutes, 27 days, real minus strangers +0.167 (-0.05 to +0.48)
+30 degrees and more: 2007 pair-minutes, 28 days, real minus strangers +0.187 (+0.00 to +0.43)
+planted in pairs under 10 degrees, on top of what is there: a share given the partner's depth.
+one draw each, as in our first output; the 30% draw was a high one, see below
+  10%: 415 pair-minutes, 27 days, real minus strangers +0.234 (+0.03 to +0.50)
+  30%: 415 pair-minutes, 27 days, real minus strangers +0.490 (+0.23 to +0.77)
+  50%: 415 pair-minutes, 27 days, real minus strangers +0.504 (+0.27 to +0.81)
+after review: 500 plantings each. close = under 10 degrees, wide = 20 and more; seen = the range of close minus wide is above zero
+  nothing planted: close +0.17, close minus wide -0.03, lower end -0.25
+  given the partner's depth
+     10%: close +0.24 (95% of plantings +0.20 to +0.30), seen in 0%, at or below the real +0.17 in 0%
+     30%: close +0.39 (95% of plantings +0.33 to +0.47), seen in 16%, at or below the real +0.17 in 0%
+     50%: close +0.54 (95% of plantings +0.46 to +0.62), seen in 100%, at or below the real +0.17 in 0%
+    100%: close +0.91 (95% of plantings +0.91 to +0.91), seen in 100%, at or below the real +0.17 in 0%
+  given the partner's delay, depth worked out at its own range
+     10%: close +0.21 (95% of plantings +0.17 to +0.26), seen in 0%, at or below the real +0.17 in 2%
+     30%: close +0.29 (95% of plantings +0.24 to +0.37), seen in 0%, at or below the real +0.17 in 0%
+     50%: close +0.38 (95% of plantings +0.31 to +0.46), seen in 35%, at or below the real +0.17 in 0%
+    100%: close +0.59 (95% of plantings +0.54 to +0.64), seen in 99%, at or below the real +0.17 in 0%

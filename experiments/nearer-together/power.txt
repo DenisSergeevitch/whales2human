@@ -1,0 +1,15 @@
+A, entrance, whales go along with 0.0 of the tide: found 0.01 +- 0.16, lower end above 0 in 1%
+A, entrance, whales go along with 0.25 of the tide: found 0.25 +- 0.17, lower end above 0 in 21%
+A, entrance, whales go along with 0.5 of the tide: found 0.50 +- 0.17, lower end above 0 in 76%
+A, entrance, whales go along with 0.75 of the tide: found 0.75 +- 0.16, lower end above 0 in 98%
+B, inside, common way 0 m/s, recorder turns 0 degrees a minute: p < .025 in 4%, also without the heaviest run p < .05 in 3%. Square of the speed -0.00 +- 0.07
+B, inside, common way 0 m/s, recorder turns 0.9 degrees a minute: p < .025 in 2%, also without the heaviest run p < .05 in 2%. Square of the speed -0.00 +- 0.12
+B, inside, common way 0.3 m/s, recorder turns 0 degrees a minute: p < .025 in 19%, also without the heaviest run p < .05 in 18%. Square of the speed 0.09 +- 0.07
+B, inside, common way 0.43 m/s, recorder turns 0 degrees a minute: p < .025 in 46%, also without the heaviest run p < .05 in 44%. Square of the speed 0.17 +- 0.09
+B, inside, common way 0.6 m/s, recorder turns 0 degrees a minute: p < .025 in 91%, also without the heaviest run p < .05 in 90%. Square of the speed 0.36 +- 0.10
+B, inside, common way 0.8 m/s, recorder turns 0 degrees a minute: p < .025 in 100%, also without the heaviest run p < .05 in 100%. Square of the speed 0.63 +- 0.13
+B, inside, common way 0.43 m/s, recorder turns 0.9 degrees a minute: p < .025 in 13%, also without the heaviest run p < .05 in 12%. Square of the speed 0.15 +- 0.14
+C, Jordan Basin, carried in full by the water and a common way of their own of 0.0 m/s: water alone falls short in 0%
+C, Jordan Basin, carried in full by the water and a common way of their own of 0.43 m/s: water alone falls short in 0%
+C, Jordan Basin, carried in full by the water and a common way of their own of 0.6 m/s: water alone falls short in 66%
+C, Jordan Basin, carried in full by the water and a common way of their own of 0.8 m/s: water alone falls short in 100%

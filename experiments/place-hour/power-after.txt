@@ -1,0 +1,2 @@
+pairs +0.16: 'more than the hour' in 44% of 500 worlds
+pairs +0.22: 'more than the hour' in 70% of 500 worlds

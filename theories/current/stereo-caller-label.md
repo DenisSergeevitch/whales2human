@@ -338,6 +338,10 @@ script). These numbers do not change the frozen verdict.
   validate on pairs of different audio pulse interval rather than on
   overlapping annotated trains.
 
+### Possible 061b anchors for a second tag
+
+[Coverage audit](../../experiments/id-bandnull-wearer.md) · [#3161](https://github.com/DenisSergeevitch/whales2human/pull/3161). Of the nine mixed groups proposed in [#3054](https://github.com/DenisSergeevitch/whales2human/pull/3054), three have inferred stereo on 061b. Only 7071 and 7223 remain mixed with both roles represented under every clock control. The inventory lacks corresponding 061c clips.
+
 ## Credit
 
 - **Data.** S07: Paradise et al. (WhAM, DSWP recordings, CC BY 4.0).

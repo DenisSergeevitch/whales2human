@@ -1,0 +1,3 @@
+valid assignments with insertion choices 1094076
+budget comparisons 15984
+minimum flip costs for target words, three pin rules agree 3060

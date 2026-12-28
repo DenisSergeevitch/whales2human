@@ -1,0 +1,15 @@
+69 tests, 12 passed, luck 2.59, 6 kinds of recording
+passes less luck, in 100: +13.6 (+8.7 to +18.6)
+lean, sd: +0.54 (+0.40 to +0.69)
+   clicks     12 tests, 3 passed, luck 0.50000
+   dominica   34 tests, 6 passed, luck 1.34505
+   gulf        8 tests, 1 passed, luck 0.30000
+   moored      7 tests, 1 passed, luck 0.21250
+   norway      7 tests, 1 passed, luck 0.21010
+   pacific     1 tests, 0 passed, luck 0.02500
+chance of 12 or more if no test had anything to find and all were independent: 8e-06
+   the same if a test passed by mistake in 8%: 0.008
+   the same if a test passed by mistake in 10%: 0.040
+   the same if a test passed by mistake in 12%: 0.119
+   the same if a test passed by mistake in 13%: 0.180
+   the same if a test passed by mistake in 15%: 0.337

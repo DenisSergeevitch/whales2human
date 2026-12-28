@@ -1,0 +1,14 @@
+row 2695 of the table: 3343 m too far
+  test, 0 to 2000 m away: 645 tracks, own ends too far apart 2.2%, by more than 300 m 0.0%, by more than the spare way of the rule 0.0%
+  test, 2000 to 3000 m away: 508 tracks, own ends too far apart 18.5%, by more than 300 m 3.0%, by more than the spare way of the rule 0.6%
+  test, 3000 to 4000 m away: 561 tracks, own ends too far apart 33.3%, by more than 300 m 15.5%, by more than the spare way of the rule 1.4%
+  development, 0 to 2000 m away: 695 tracks, own ends too far apart 0.4%, by more than 300 m 0.0%, by more than the spare way of the rule 0.0%
+  development, 2000 to 3000 m away: 911 tracks, own ends too far apart 6.7%, by more than 300 m 0.7%, by more than the spare way of the rule 0.4%
+  development, 3000 to 4000 m away: 1079 tracks, own ends too far apart 17.7%, by more than 300 m 3.7%, by more than the spare way of the rule 1.3%
+likeness by the rule of the second step, test seasons, whole days drawn again
+  depth, all: +0.26 (+0.17 to +0.45), 1437 pairs, 380 later whales, 36 days, days turned as high 0.0042
+  depth, without tracks whose own ends lie too far apart: +0.33 (+0.24 to +0.61), 992 pairs, 293 later whales, 32 days, days turned as high 0.0001
+  sideways, all: +0.44 (+0.36 to +0.68), 600 pairs, 175 later whales, 10 days, days turned as high 0.0083
+  sideways, without tracks whose own ends lie too far apart: +0.52 (+0.47 to +0.65), 458 pairs, 147 later whales, 10 days, days turned as high 0.0132
+  pace, all: +0.19 (+0.06 to +0.43), 630 pairs, 197 later whales, 13 days, days turned as high 0.0276
+  pace, without tracks whose own ends lie too far apart: +0.20 (+0.07 to +0.58), 499 pairs, 168 later whales, 11 days, days turned as high 0.0125

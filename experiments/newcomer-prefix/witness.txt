@@ -1,0 +1,13 @@
+77 recordings checked, 735 B/H/F rows agree in all seven fields
+ble501 B 2 newcomers, 0 near, 0 early
+ble501 H 0 newcomers, 2 near, 0 early
+ble501 F 0 newcomers, 2 near, 0 early
+ble508 B 60 newcomers, 0 near, 0 early
+ble508 H 0 newcomers, 134 near, 85 early
+ble508 F 0 newcomers, 126 near, 79 early
+ble705 B 39 newcomers, 0 near, 0 early
+ble705 H 0 newcomers, 65 near, 30 early
+ble705 F 0 newcomers, 65 near, 30 early
+sav509 B 4 newcomers, 0 near, 0 early
+sav509 H 0 newcomers, 5 near, 1 early
+sav509 F 0 newcomers, 5 near, 1 early

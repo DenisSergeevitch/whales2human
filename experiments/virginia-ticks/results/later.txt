@@ -1,0 +1,161 @@
+slow: trains of two nights 1 to 7 apart come from within 5 degrees in 15.0% (10.0% to 20.6%) of pairs. By chance 2.8%
+usual: trains of two nights 1 to 7 apart come from within 5 degrees in 5.0% (3.3% to 7.0%) of pairs. By chance 2.8%
+difference 4.7% to 15.7%
+the fullest direction, picked after looking: the stretch of 15 nights and the 10 degrees that hold most slow trains
+VAC2018-510, 2019-05-12 and 14 nights more, direction 88: 36 of 87 slow trains, on 13 of the 15 nights with any; usual trains 0 of 116
+VAC2019-510, 2020-04-28 and 14 nights more, direction 182: 87 of 167 slow trains, on 14 of the 15 nights with any; usual trains 4 of 132
+
+VAC2018-510, March to July: 9983 recordings made, 43% by night. In the tables 60% of those of the night and 25% of those of the day
+  293 slow trains, 91% by night. A recording of the night holds 5.5 times as many as one of the day (3.4 to 10.6, days drawn again). With all recordings listened to alike it would be 81% by night
+VAC2019-510, March to July: 10336 recordings made, 43% by night. In the tables 55% of those of the night and 34% of those of the day
+  465 slow trains, 80% by night. A recording of the night holds 3.3 times as many as one of the day (2.4 to 4.7, days drawn again). With all recordings listened to alike it would be 71% by night
+VAC2018-510 and VAC2019-510, March to July: 20319 recordings made, 43% by night. In the tables 57% of those of the night and 29% of those of the day
+  758 slow trains, 84% by night. A recording of the night holds 3.6 times as many as one of the day (2.8 to 4.9, days drawn again). With all recordings listened to alike it would be 73% by night
+VAC2018-510, in the tables of all made, by month: 2018-11 84/1320, 2018-12 221/2231, 2019-01 186/2232, 2019-02 417/2016, 2019-03 510/2232, 2019-04 1059/2160, 2019-05 1140/2232, 2019-06 852/2160, 2019-07 420/1199
+VAC2019-510, in the tables of all made, by month: 2019-10 105/736, 2019-11 6/2160, 2019-12 228/2232, 2020-01 633/2232, 2020-02 747/2088, 2020-03 1218/2232, 2020-04 1053/2160, 2020-05 1158/2232, 2020-06 1017/2160, 2020-07 6/1552
+
+VAC2018-510 20190507: loses the mark. Its rows: not heard. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 1.0
+VAC2018-510 20190509: loses the mark. Its rows: double, not heard. Slow trains heard that day: 6, double 5. Share of its hours marked for sperm whales by JASCO: 0.5
+VAC2018-510 20190510: loses the mark. Its rows: not heard. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2018-510 20190515: loses the mark. Its rows: double, not heard. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2018-510 20190518: loses the mark. Its rows: double, double. Slow trains heard that day: 4, double 4. Share of its hours marked for sperm whales by JASCO: 1.0
+VAC2018-510 20190519: loses the mark. Its rows: double. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 1.0
+VAC2018-510 20190608: loses the mark. Its rows: not heard. Slow trains heard that day: 3, double 3. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2018-510 20190614: loses the mark. Its rows: not heard. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2018-510 20190627: loses the mark. Its rows: double. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2018-510 20190703: loses the mark. Its rows: double. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2019-510 20191024: loses the mark. Its rows: double, double, not heard. Slow trains heard that day: 3, double 3. Share of its hours marked for sperm whales by JASCO: 0.33
+VAC2019-510 20200308: loses the mark. Its rows: no double click. Slow trains heard that day: 1, double 0. Share of its hours marked for sperm whales by JASCO: 0.67
+VAC2019-510 20200407: loses the mark. Its rows: not heard. Slow trains heard that day: 1, double 1. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2019-510 20200408: loses the mark. Its rows: not heard. Slow trains heard that day: 1, double 1. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2019-510 20200502: loses the mark. Its rows: not heard, double, not heard, not heard, not heard. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2019-510 20200507: loses the mark. Its rows: double. Slow trains heard that day: 2, double 2. Share of its hours marked for sperm whales by JASCO: 1.0
+VAC2019-510 20200525: loses the mark. Its rows: not heard, not heard. Slow trains heard that day: 8, double 7. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2019-510 20200526: loses the mark. Its rows: double, double, double. Slow trains heard that day: 12, double 11. Share of its hours marked for sperm whales by JASCO: 0.0
+VAC2019-510 20200527: loses the mark. Its rows: not heard, not heard, not heard, not heard, not heard. Slow trains heard that day: 5, double 3. Share of its hours marked for sperm whales by JASCO: 0.17
+rows of the rule: double 18, no double click 2, not heard 27
+
+VAC2018-510, double, loudest train of 14 days: dB over the background 100-300 Hz 0, 300-600 Hz 5, 600-1000 Hz 10, 1000-1500 Hz 11, 1500-2000 Hz 16, 2000-2500 Hz 15, 2500-3500 Hz 14, 3500-4300 Hz 9, 4300-5500 Hz 7, 5500-7500 Hz 3. Centre from 1 to 4.3 kHz 1.93 kHz
+   single clicks by the rule of test C: 250 of 280 double (89%), 239 with a delay of 4.0 to 4.5 ms (85%)
+VAC2018-510, usual, loudest train of 14 days: dB over the background 100-300 Hz 0, 300-600 Hz 1, 600-1000 Hz 1, 1000-1500 Hz 2, 1500-2000 Hz 2, 2000-2500 Hz 6, 2500-3500 Hz 10, 3500-4300 Hz 11, 4300-5500 Hz 10, 5500-7500 Hz 8. Centre from 1 to 4.3 kHz 2.86 kHz
+   single clicks by the rule of test C: 38 of 280 double (14%), 0 with a delay of 4.0 to 4.5 ms (0%)
+VAC2019-510, double, loudest train of 14 days: dB over the background 100-300 Hz 0, 300-600 Hz 4, 600-1000 Hz 9, 1000-1500 Hz 13, 1500-2000 Hz 18, 2000-2500 Hz 17, 2500-3500 Hz 17, 3500-4300 Hz 7, 4300-5500 Hz 3, 5500-7500 Hz 1. Centre from 1 to 4.3 kHz 1.94 kHz
+   single clicks by the rule of test C: 266 of 280 double (95%), 126 with a delay of 4.0 to 4.5 ms (45%)
+VAC2019-510, usual, loudest train of 14 days: dB over the background 100-300 Hz 0, 300-600 Hz 2, 600-1000 Hz 3, 1000-1500 Hz 1, 1500-2000 Hz 3, 2000-2500 Hz 7, 2500-3500 Hz 10, 3500-4300 Hz 11, 4300-5500 Hz 16, 5500-7500 Hz 16. Centre from 1 to 4.3 kHz 3.09 kHz
+   single clicks by the rule of test C: 41 of 280 double (15%), 5 with a delay of 4.0 to 4.5 ms (2%)
+New Jersey, Audio_2.WAV, loud pulses: dB over the background 100-300 Hz 2, 300-600 Hz 2, 600-1000 Hz 4, 1000-1500 Hz 4, 1500-2000 Hz 7, 2000-2500 Hz 9, 2500-3500 Hz 5, 3500-4300 Hz 3. Centre from 1 to 4.3 kHz 1.91 kHz
+New Jersey, Audio_3.WAV, loud pulses: dB over the background 100-300 Hz 2, 300-600 Hz 6, 600-1000 Hz 7, 1000-1500 Hz 6, 1500-2000 Hz 9, 2000-2500 Hz 11, 2500-3500 Hz 7, 3500-4300 Hz 3. Centre from 1 to 4.3 kHz 1.90 kHz
+
+the rule of test C as it is, and with its window begun 10 ms before the click, not 2
+  virginia, slow, 1.5 to 2 s: 69 and 76 of 80
+  virginia, slow, 2 to 3 s: 31 and 36 of 40
+  virginia, usual: 1 and 1 of 221
+  listed: 55 and 68 of 70
+  fresh, slow: 88 and 97 of 102
+  north, slow: 0 and 0 of 25
+  north, usual: 0 and 0 of 25
+  pilot: 0 and 0 of 87
+  sperm: 0 and 0 of 39
+285 different slow trains measured at Virginia Canyons, 47 fail the rule as it is, 33 of these pass with the earlier window. All 47: second beat and delay as it is, then with the earlier window
+  VAC2018-510 20190218T052139Z from -134: 0.117 4.94 ms, 0.111 4.94 ms no
+  VAC2018-510 20190328T184139Z from 35: 0.084 6.81 ms, 0.085 6.81 ms no
+  VAC2018-510 20190329T090139Z from -77: 0.065 6.44 ms, 0.063 6.44 ms no
+  VAC2018-510 20190409T102139Z from -133: 0.023 1.38 ms, 0.211 3.94 ms double
+  VAC2018-510 20190410T162139Z from -120: 0.049 5.81 ms, 0.052 5.62 ms no
+  VAC2018-510 20190411T040139Z from -122: 0.036 6.25 ms, 0.042 6.25 ms no
+  VAC2018-510 20190416T180139Z from -106: 0.030 5.81 ms, 0.035 5.81 ms no
+  VAC2018-510 20190425T054139Z from -138: 0.091 3.81 ms, 0.284 3.81 ms double
+  VAC2018-510 20190502T052139Z from -138: 0.155 4.19 ms, 0.450 4.19 ms double
+  VAC2018-510 20190505T030139Z from -159: 0.186 3.88 ms, 0.191 3.88 ms no
+  VAC2018-510 20190509T094139Z from 42: 0.153 4.00 ms, 0.364 4.00 ms double
+  VAC2018-510 20190512T050139Z from -126: 0.051 4.31 ms, 0.043 3.69 ms no
+  VAC2018-510 20190523T094139Z from 6: 0.151 4.12 ms, 0.319 4.12 ms double
+  VAC2018-510 20190525T070139Z from -115: 0.172 4.12 ms, 0.194 4.12 ms no
+  VAC2018-510 20190525T084139Z from -153: 0.187 3.88 ms, 0.228 3.88 ms double
+  VAC2018-510 20190526T024139Z from -151: 0.164 4.00 ms, 0.317 4.06 ms double
+  VAC2018-510 20190527T052139Z from -151: 0.165 4.00 ms, 0.429 4.06 ms double
+  VAC2018-510 20190611T232139Z from 151: 0.184 3.94 ms, 0.341 3.94 ms double
+  VAC2018-510 20190624T092139Z from 115: 0.167 4.75 ms, 0.189 4.75 ms no
+  VAC2019-510 20200226T124101Z from -22: 0.094 6.19 ms, 0.099 6.25 ms no
+  VAC2019-510 20200308T134101Z from -124: 0.049 1.44 ms, 0.250 4.00 ms double
+  VAC2019-510 20200324T104211Z from -30: 0.102 3.88 ms, 0.374 3.88 ms double
+  VAC2019-510 20200325T110211Z from 4: 0.153 4.25 ms, 0.337 4.12 ms double
+  VAC2019-510 20200330T110213Z from -163: 0.048 4.38 ms, 0.238 4.56 ms double
+  VAC2019-510 20200330T110213Z from -104: 0.039 3.69 ms, 0.346 4.00 ms double
+  VAC2019-510 20200416T072211Z from 11: 0.056 1.69 ms, 0.287 4.06 ms double
+  VAC2019-510 20200419T100211Z from 13: 0.075 1.69 ms, 0.299 4.50 ms double
+  VAC2019-510 20200421T100211Z from 6: 0.099 1.69 ms, 0.243 4.31 ms double
+  VAC2019-510 20200424T100211Z from -114: 0.125 1.75 ms, 0.163 4.38 ms no
+  VAC2019-510 20200427T100213Z from -95: 0.067 1.56 ms, 0.213 3.75 ms double
+  VAC2019-510 20200427T100213Z from 20: 0.037 1.56 ms, 0.283 4.12 ms double
+  VAC2019-510 20200430T010211Z from 84: 0.107 4.56 ms, 0.364 4.44 ms double
+  VAC2019-510 20200506T132211Z from 79: 0.127 1.69 ms, 0.370 4.69 ms double
+  VAC2019-510 20200508T032211Z from 165: 0.193 5.06 ms, 0.175 5.00 ms no
+  VAC2019-510 20200510T020211Z from -117: 0.117 1.69 ms, 0.229 4.00 ms double
+  VAC2019-510 20200514T102211Z from 114: 0.086 1.69 ms, 0.383 4.88 ms double
+  VAC2019-510 20200523T094211Z from 113: 0.089 1.62 ms, 0.407 4.62 ms double
+  VAC2019-510 20200525T094211Z from 90: 0.086 1.56 ms, 0.374 4.31 ms double
+  VAC2019-510 20200526T070211Z from 88: 0.162 4.25 ms, 0.428 4.25 ms double
+  VAC2019-510 20200527T102211Z from -80: 0.134 4.50 ms, 0.241 4.50 ms double
+  VAC2019-510 20200527T102211Z from -125: 0.126 1.69 ms, 0.309 4.12 ms double
+  VAC2019-510 20200601T232211Z from -172: 0.072 2.69 ms, 0.291 4.12 ms double
+  VAC2019-510 20200602T060211Z from 83: 0.104 1.62 ms, 0.399 4.50 ms double
+  VAC2019-510 20200605T082211Z from -124: 0.087 1.62 ms, 0.303 3.88 ms double
+  VAC2019-510 20200613T024211Z from 79: 0.171 4.75 ms, 0.347 4.75 ms double
+  VAC2019-510 20200614T030213Z from 84: 0.163 4.62 ms, 0.423 4.62 ms double
+  VAC2019-510 20200629T130211Z from -101: 0.010 1.94 ms, 0.009 1.69 ms no
+early echoes, loudest 5 ms from 15 to 60 ms after the click
+  usual: 110 trains, -14.6 dB (middle train), above -20 dB in 83
+  double by the rule as it is: 238 trains, -32.3 dB (middle train), above -20 dB in 0
+  double with the earlier window only: 33 trains, -32.2 dB (middle train), above -20 dB in 0
+  double with neither: 14 trains, -18.1 dB (middle train), above -20 dB in 7
+
+VAC2018-510 double clicks, gap and interval: 112 trains of 67 days, rank correlation +0.34 (+0.13 to +0.51), without the day of the year +0.34
+VAC2018-510 usual trains with clear pulses, their spacing and interval: 67 trains of 27 days, rank correlation +0.10 (-0.16 to +0.32), without the day of the year +0.15
+  slope of the logarithms of gap on interval: between trains +0.18 (+0.08 to +0.27), between the halves of a train +0.03 (-0.05 to +0.14). In 63 trains the halves differ in pace by over 3%, 6.2% in the middle, and in gap by 0.4%
+VAC2019-510 double clicks, gap and interval: 126 trains of 66 days, rank correlation +0.75 (+0.64 to +0.84), without the day of the year +0.72
+VAC2019-510 usual trains with clear pulses, their spacing and interval: 96 trains of 37 days, rank correlation +0.23 (+0.03 to +0.43), without the day of the year +0.28
+  slope of the logarithms of gap on interval: between trains +0.47 (+0.40 to +0.53), between the halves of a train +0.00 (-0.02 to +0.04). In 47 trains the halves differ in pace by over 3%, 5.7% in the middle, and in gap by 0.5%
+
+VAC2019-510 20200408T040213Z, the clicks 20 dB or more over the background after 175 s from two directions, chosen by eye
+  bearing -48, height -17 degrees: 166 clicks from 175 to 470 s, one every 1.71 s, second beat 0.40 after 3.94 ms, double, with the earlier window 0.41, double
+  bearing -152, height -5 degrees: 108 clicks from 311 to 513 s, one every 1.75 s, second beat 0.44 after 4.19 ms, double, with the earlier window 0.46, double
+  from a click of the second to the nearest one of the first, 10/25/50/75/90% of 82: -0.72/-0.50/+0.05/+0.28/+0.46 s. An echo would keep one delay
+
+1344 forecasts of T-3642, 38 with a slow train, from 26 recordings on 23 days
+  29 at the two recorders, all slow trains of 29 heard, with the clicks before the forecast alone: double click in 17, from 15 recordings, none in 12, from 5. Not heard, at other recorders: 9
+  by that rule or with its window begun 10 ms before the click, not 2: double click in 23, from 18 recordings, none in 6, from 1
+  VAC2018-510 20190218T052139Z half minute 4, whale at -126: whale 34 clicks, second beat 0.108 after 4.94 ms, no, with the earlier window 0.106, no
+  VAC2018-510 20190218T052139Z half minute 4, whale at 55: neighbour 34 clicks, second beat 0.108 after 4.94 ms, no, with the earlier window 0.106, no
+  VAC2018-510 20190218T052139Z half minute 8, whale at -128: whale 89 clicks, second beat 0.117 after 4.94 ms, no, with the earlier window 0.114, no
+  VAC2018-510 20190218T052139Z half minute 8, whale at 54: neighbour 89 clicks, second beat 0.117 after 4.94 ms, no, with the earlier window 0.114, no
+  VAC2018-510 20190218T052139Z half minute 12, whale at -130: whale 120 clicks, second beat 0.130 after 4.94 ms, no, with the earlier window 0.125, no
+  VAC2018-510 20190218T052139Z half minute 12, whale at 55: neighbour 120 clicks, second beat 0.130 after 4.94 ms, no, with the earlier window 0.125, no
+  VAC2018-510 20190430T100139Z half minute 4, whale at -58: neighbour 32 clicks, second beat 0.195 after 4.25 ms, no, with the earlier window 0.251, double
+  VAC2018-510 20190430T100139Z half minute 8, whale at -56: neighbour 55 clicks, second beat 0.422 after 4.56 ms, double, with the earlier window 0.432, double
+  VAC2018-510 20190505T062139Z half minute 12, whale at 20: neighbour 49 clicks, second beat 0.329 after 4.19 ms, double, with the earlier window 0.443, double
+  VAC2018-510 20190518T042139Z half minute 4, whale at 90: neighbour 44 clicks, second beat 0.404 after 4.12 ms, double, with the earlier window 0.399, double; whale 52 clicks, second beat 0.365 after 4.31 ms, double, with the earlier window 0.349, double
+  VAC2018-510 20190520T060139Z half minute 12, whale at -154: whale 69 clicks, second beat 0.223 after 4.12 ms, double, with the earlier window 0.180, no; neighbour 43 clicks, second beat 0.368 after 4.25 ms, double, with the earlier window 0.339, double
+  VAC2018-510 20190527T032139Z half minute 12, whale at 61: neighbour 67 clicks, second beat 0.376 after 4.38 ms, double, with the earlier window 0.367, double
+  VAC2018-510 20190620T060139Z half minute 8, whale at 93: whale 49 clicks, second beat 0.352 after 4.25 ms, double, with the earlier window 0.323, double; neighbour 39 clicks, second beat 0.404 after 4.31 ms, double, with the earlier window 0.406, double
+  VAC2019-510 20191022T030101Z half minute 4, whale at 176: whale 58 clicks, second beat 0.328 after 4.31 ms, double, with the earlier window 0.305, double; neighbour 37 clicks, second beat 0.411 after 4.62 ms, double, with the earlier window 0.427, double
+  VAC2019-510 20200318T034101Z half minute 4, whale at -48: neighbour 76 clicks, second beat 0.132 after 4.31 ms, no, with the earlier window 0.284, double
+  VAC2019-510 20200421T024211Z half minute 4, whale at 162: neighbour 38 clicks, second beat 0.339 after 4.00 ms, double, with the earlier window 0.343, double
+  VAC2019-510 20200427T100213Z half minute 8, whale at -94: whale 54 clicks, second beat 0.072 after 1.56 ms, no, with the earlier window 0.196, no; neighbour 35 clicks, second beat 0.035 after 1.56 ms, no, with the earlier window 0.262, double
+  VAC2019-510 20200427T100213Z half minute 8, whale at 19: neighbour 54 clicks, second beat 0.072 after 1.56 ms, no, with the earlier window 0.196, no; whale 35 clicks, second beat 0.035 after 1.56 ms, no, with the earlier window 0.262, double
+  VAC2019-510 20200428T230211Z half minute 4, whale at -177: neighbour 47 clicks, second beat 0.390 after 4.12 ms, double, with the earlier window 0.384, double
+  VAC2019-510 20200502T044211Z half minute 4, whale at 178: whale 39 clicks, second beat 0.428 after 4.56 ms, double, with the earlier window 0.439, double; neighbour 35 clicks, second beat 0.259 after 4.06 ms, double, with the earlier window 0.319, double
+  VAC2019-510 20200521T060211Z half minute 12, whale at -22: whale 53 clicks, second beat 0.321 after 4.12 ms, double, with the earlier window 0.310, double; neighbour 43 clicks, second beat 0.440 after 4.69 ms, double, with the earlier window 0.454, double
+  VAC2019-510 20200525T070211Z half minute 8, whale at 131: whale 45 clicks, second beat 0.267 after 4.69 ms, double, with the earlier window 0.287, double; neighbour 35 clicks, second beat 0.372 after 4.62 ms, double, with the earlier window 0.371, double
+  VAC2019-510 20200525T070211Z half minute 12, whale at -25: neighbour 92 clicks, second beat 0.250 after 4.69 ms, double, with the earlier window 0.280, double; whale 40 clicks, second beat 0.311 after 4.12 ms, double, with the earlier window 0.274, double
+  VAC2019-510 20200526T070211Z half minute 4, whale at -20: neighbour 43 clicks, second beat 0.439 after 4.56 ms, double, with the earlier window 0.448, double; whale 33 clicks, second beat 0.290 after 4.06 ms, double, with the earlier window 0.273, double; neighbour 34 clicks, second beat 0.189 after 4.62 ms, no, with the earlier window 0.294, double
+  VAC2019-510 20200526T070211Z half minute 4, whale at 170: whale 43 clicks, second beat 0.439 after 4.56 ms, double, with the earlier window 0.448, double; neighbour 33 clicks, second beat 0.290 after 4.06 ms, double, with the earlier window 0.273, double; neighbour 34 clicks, second beat 0.189 after 4.62 ms, no, with the earlier window 0.294, double
+  VAC2019-510 20200526T072211Z half minute 8, whale at 168: neighbour 88 clicks, second beat 0.364 after 4.00 ms, double, with the earlier window 0.334, double; whale 41 clicks, second beat 0.405 after 4.50 ms, double, with the earlier window 0.386, double
+  VAC2019-510 20200526T082211Z half minute 4, whale at 174: neighbour 52 clicks, second beat 0.346 after 4.12 ms, double, with the earlier window 0.333, double; whale 38 clicks, second beat 0.422 after 4.69 ms, double, with the earlier window 0.444, double
+  VAC2019-510 20200527T102211Z half minute 4, whale at -118: neighbour 47 clicks, second beat 0.168 after 4.50 ms, no, with the earlier window 0.306, double; whale 41 clicks, second beat 0.131 after 1.62 ms, no, with the earlier window 0.295, double
+  VAC2019-510 20200527T102211Z half minute 8, whale at -122: neighbour 67 clicks, second beat 0.134 after 4.50 ms, no, with the earlier window 0.241, double; whale 106 clicks, second beat 0.128 after 1.62 ms, no, with the earlier window 0.297, double
+slope of T-3642 by its own program
+    all (1344)                                                   +0.226 (-0.004 to +0.457)  p 0.0542  135 units worth 26.3
+    without the double clicks (1327)                             +0.127 (-0.059 to +0.312)  p 0.1703  131 units worth 23.3
+    without those of either window (1321)                        +0.113 (-0.071 to +0.298)  p 0.2168  130 units worth 23.0
+    without all slow trains (1306)                               +0.095 (-0.083 to +0.274)  p 0.2803  127 units worth 22.4

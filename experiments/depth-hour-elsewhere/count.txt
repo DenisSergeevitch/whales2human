@@ -1,0 +1,3 @@
+Savannah Deep and Wilmington: 667 whales, 84 with a partner, 160 pairs, 16 station-days, worth 13.9 equal ones
+   sav: 11 station-days
+   wil: 5 station-days

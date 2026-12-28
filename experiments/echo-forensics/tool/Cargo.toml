@@ -1,0 +1,15 @@
+[package]
+name = "echo-forensics"
+version = "0.3.0"
+edition = "2021"
+description = "Echoes, whale size and the least number of clicking whales from one underwater microphone"
+publish = false
+
+[dependencies]
+rustfft = "6"
+rayon = "1"
+claxon = "0.4"
+hound = "3"
+
+[profile.release]
+debug = 1

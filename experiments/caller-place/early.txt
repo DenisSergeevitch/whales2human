@@ -1,0 +1,12 @@
+row     all            72 on 9 days, with a later copy  25%, the same before the row   0%
+row     16 to 20 dB     2 on 2 days, with a later copy  50%, the same before the row   0%
+row     20 to 26 dB    35 on 8 days, with a later copy  20%, the same before the row   0%
+  with a place 18, 15 of them by a copy that came over the sea floor. Best fit: 0 to 60 m 9, 60 to 150 m 6, 150 to 300 m 3, 300 to 500 m 0, 500 to 868 m 0
+  every depth that fits is at 300 m or less: 10, deeper than 300 m: 0, neither: 8
+hunting all           756 on 8 days, with a later copy  62%, the same before the row   4%
+hunting 16 to 20 dB   174 on 8 days, with a later copy  45%, the same before the row   2%
+hunting 20 to 26 dB   279 on 8 days, with a later copy  58%, the same before the row   6%
+  with a place 399, 110 of them by a copy that came over the sea floor. Best fit: 0 to 60 m 0, 60 to 150 m 1, 150 to 300 m 11, 300 to 500 m 37, 500 to 868 m 350
+  every depth that fits is at 300 m or less: 9, deeper than 300 m: 362, neither: 28
+a later copy: rows 10%, hunting 51%, each of 4 encounters the same (71 rows). Rows less half of hunting -15 points (-38 to +8): too few
+from lower than 12 degrees: rows 7%, hunting 78%, each of 5 encounters the same (72 rows). Rows less half of hunting -32 points (-53 to -11): too few

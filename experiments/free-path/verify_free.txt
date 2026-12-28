@@ -1,0 +1,82 @@
+exhaustive monotone and unrestricted 807 412
+additional all subsets and permutations, ties allowed 7350
+checked two colors, second group 2092 [2093, 2101]
+2092 full N M unmatched excess K K-M 173 174 161 12 13 12 156 -5
+support forced lose_a lose_b old forced optional absent 171 152 20 19 148 7 1
+required optional never 153 16 4
+required optional never 155 13 6
+row n must maybe never old forced optional absent other 2092 5 4 1 0 4 4 0 0 2
+row n must maybe never old forced optional absent other 2093 5 4 1 0 5 4 1 0 0
+row n must maybe never old forced optional absent other 2094 5 4 1 0 4 4 0 0 1
+row n must maybe never old forced optional absent other 2095 5 4 1 0 4 4 0 0 1
+row n must maybe never old forced optional absent other 2100 5 0 4 1 3 0 2 1 2
+row n must maybe never old forced optional absent other 2101 5 1 4 0 3 1 2 0 2
+2092 K N M unmatched excess K K-M 156 156 153 3 3 3 156 3
+support forced lose_a lose_b old forced optional absent 156 150 6 6 150 6 0
+required optional never 150 6 0
+required optional never 150 6 0
+row n must maybe never old forced optional absent other 2092 4 4 0 0 4 4 0 0 0
+row n must maybe never old forced optional absent other 2093 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2094 4 4 0 0 4 4 0 0 0
+row n must maybe never old forced optional absent other 2095 4 4 0 0 4 4 0 0 0
+row n must maybe never old forced optional absent other 2100 3 0 3 0 3 0 3 0 0
+row n must maybe never old forced optional absent other 2101 3 0 3 0 3 0 3 0 0
+2092 first N M unmatched excess K K-M 170 172 161 9 11 9 156 -5
+2092 last N M unmatched excess K K-M 170 172 161 9 11 9 156 -5
+2092 isolated N M unmatched excess K K-M 167 170 157 10 13 10 156 -1
+checked two colors, second group 2173 [2167, 2169, 2172, 2174, 2181, 2183, 2187, 2191]
+2173 full N M unmatched excess K K-M 311 311 267 44 44 44 226 -41
+support forced lose_a lose_b old forced optional absent 285 249 57 60 203 9 14
+required optional never 254 26 31
+required optional never 251 32 28
+row n must maybe never old forced optional absent other 2166 15 12 2 1 1 0 1 0 13
+row n must maybe never old forced optional absent other 2167 8 0 0 8 7 0 0 7 0
+row n must maybe never old forced optional absent other 2168 15 12 3 0 14 11 3 0 1
+row n must maybe never old forced optional absent other 2169 9 6 3 0 8 5 3 0 1
+row n must maybe never old forced optional absent other 2173 5 4 0 1 3 3 0 0 2
+row n must maybe never old forced optional absent other 2174 19 17 0 2 17 17 0 0 0
+row n must maybe never old forced optional absent other 2175 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2176 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2180 5 1 0 4 5 1 0 4 0
+row n must maybe never old forced optional absent other 2181 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2184 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2186 5 4 0 1 1 0 0 1 4
+row n must maybe never old forced optional absent other 2187 5 5 0 0 3 3 0 0 2
+row n must maybe never old forced optional absent other 2193 5 3 0 2 5 3 0 2 0
+2173 K N M unmatched excess K K-M 226 226 217 9 9 9 226 9
+support forced lose_a lose_b old forced optional absent 221 213 13 13 213 8 5
+required optional never 213 8 5
+required optional never 213 8 5
+row n must maybe never old forced optional absent other 2166 1 0 0 1 1 0 0 1 0
+row n must maybe never old forced optional absent other 2167 7 7 0 0 7 7 0 0 0
+row n must maybe never old forced optional absent other 2168 14 11 3 0 14 11 3 0 0
+row n must maybe never old forced optional absent other 2169 8 5 3 0 8 5 3 0 0
+row n must maybe never old forced optional absent other 2173 3 3 0 0 3 3 0 0 0
+row n must maybe never old forced optional absent other 2174 17 17 0 0 17 17 0 0 0
+row n must maybe never old forced optional absent other 2175 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2176 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2180 5 1 0 4 5 1 0 4 0
+row n must maybe never old forced optional absent other 2181 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2184 5 5 0 0 5 5 0 0 0
+row n must maybe never old forced optional absent other 2186 1 0 1 0 1 0 1 0 0
+row n must maybe never old forced optional absent other 2187 3 2 1 0 3 2 1 0 0
+row n must maybe never old forced optional absent other 2193 5 5 0 0 5 5 0 0 0
+2173 first N M unmatched excess K K-M 302 300 262 40 38 38 226 -36
+2173 last N M unmatched excess K K-M 302 300 262 40 38 38 226 -36
+2173 isolated N M unmatched excess K K-M 295 291 252 43 39 39 226 -26
+2092 full v err0001 M 6 500 160
+2092 full v err0001 M 6 10000 167
+2092 full v err0001 M 12 5000 163
+2092 full thresholds δ0001 v 0 1
+2092 K v err0001 M 6 500 153
+2092 K v err0001 M 6 10000 156
+2092 K v err0001 M 12 5000 153
+2092 K thresholds δ0001 v 9002 55
+2173 full v err0001 M 6 500 244
+2173 full v err0001 M 6 10000 289
+2173 full v err0001 M 12 5000 276
+2173 full thresholds δ0001 v 0 1
+2173 K v err0001 M 6 500 207
+2173 K v err0001 M 6 10000 223
+2173 K v err0001 M 12 5000 221
+2173 K thresholds δ0001 v 10780 None

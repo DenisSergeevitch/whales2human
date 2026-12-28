@@ -1,0 +1,12 @@
+rows outside invalid scenes 3933 2406 0 129
+links flagged fixed_drops all_drops singles 461 27 431 454 21
+partial component settings [16, 4]
+date starts empty eligible lost global_last first_last first_ten first_gates single last ten gate component_checks
+2014-04-29 189 102 0 0 43 0 0 0 7 7 7 0 0
+2015-03-19 254 79 78 0 9 2 8 0 2 2 8 0 3
+2015-03-31 628 132 89 36 194 13 28 0 72 76 93 0 42
+2015-04-01 247 86 10 4 46 0 0 0 21 21 21 0 0
+2016-05-12 209 82 16 0 0 0 0 0 0 0 0 0 0
+total 1527 481 193 40 292 15 36 0 102 106 129 0 45
+pooled equal_date omit_min omit_max 0.069417 0.050190 0.014970 0.062738
+example date target off on ('2014-04-29', 3648, [3641], [])

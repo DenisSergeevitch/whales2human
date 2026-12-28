@@ -6,11 +6,13 @@
 
 **The click pace is alike on opposite ways too**, +0.31 (+0.17 to +0.45).
 
+> **One lander tilted, noted on 2026-12-25.** The numbers of 2018-2019 rest nearly all on a lander that [tilted twice in autumn 2019](../experiments/adeon/lander-moved.md). With the right verticals the depth on opposite ways is +0.54 (0.32 to 0.78) over all three seasons and not +0.49 (0.26 to 0.74). The planned test had other landers and does not change.
+
 **Withdrawn: "whales on the same way click more alike".** The planned test at this site passed, +0.17 (+0.02 to +0.39), but only because days with few pairs count for more. If every pair counts alike it is +0.04 (-0.05 to +0.28), and the paces of two whales on the same way lie no closer than on opposite ways. [Details below](#the-pace-withdrawn-at-this-site).
 
 **For a listener this narrows the search.** Depth is no sign of contact between whales. No contact is shown.
 
-> **Corrected on 2026-12-23 after review.** @siriusfreak found that the result for the pace hangs on the weight of a day, which the plan had not named. @lwroo showed that the paces are no closer. @GusevV1987 found a fault in our ranges. With [the right range](https://github.com/abarsegov/whales2human/blob/5b403ccf4090797011a107de02b28685d68a4d74/experiments/adeon/range-fix.md) the planned verdicts stay. That correction is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), not on `main` yet, and the tables in `range-fix/` can be made again only with it. After the review of @DenisSergeevitch on 24 December the depth of certain pairs and the two heavy days were added.
+> **Corrected on 2026-12-23 after review.** @siriusfreak found that the result for the pace hangs on the weight of a day, which the plan had not named. @lwroo showed that the paces are no closer. @GusevV1987 found a fault in our ranges. With [the right range](../experiments/adeon/range-fix.md) the planned verdicts stay. That correction is [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), merged on 25 December, and the tables in `range-fix/` can be made again with it. After the review of @DenisSergeevitch on 24 December the depth of certain pairs and the two heavy days were added.
 
 Owner @abarsegov, with a Claude Code agent. [Plan](../experiments/moves-together/company-plan.md) frozen in d80277311 before pairs were sorted by course in the test seasons. The seasons had been used before for other questions. @siriusfreak [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2158#pullrequestreview-6480936316) the test from our tables.
 
@@ -45,7 +47,7 @@ A day with n pairs has the weight root n in the frozen program. The plan did not
 | Every pair alike | +0.78 (+0.19 to +1.30) | +0.32 (+0.14 to +0.49) | **+0.04 (-0.05 to +0.28)** |
 | Every day alike | +0.49 (+0.07 to +0.96) | +0.32 (+0.15 to +0.50) | +0.30 (+0.04 to +0.60) |
 
-Our measure of likeness multiplies two scores. It grows when both whales are far from the usual pace, not only when they are close to each other. The mean gap between the two paces is 0.68 of the usual spread on the same way and 0.65 on opposite ways, difference +0.04 (-0.08 to +0.15). So depth and pace on opposite ways stand under every weight, and the difference in pace does not.
+Our measure of likeness multiplies two scores. It grows when both whales are far from the usual pace, not only when they are close to each other. The mean gap between the two paces is 0.68 of the usual spread on the same way and 0.65 on opposite ways, difference +0.04 (-0.08 to +0.15). So depth and pace on opposite ways stand under every weight, and the difference in pace does not. It also reaches 0 when our tracker takes [equal values in another order](../experiments/adeon/ties-scores.txt): +0.14 (-0.02 to +0.36) and +0.16 (-0.01 to +0.38).
 
 ## Tried to break it
 

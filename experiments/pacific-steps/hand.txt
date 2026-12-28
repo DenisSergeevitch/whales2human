@@ -1,0 +1,43 @@
+python3 -I experiments/accent/single_call.py "$D/S02.csv"
+python3 -I experiments/clan-opening-swap/check.py "$D/S02.csv"
+python3 -I experiments/clan-opening-swap/score.py "$D/S02.csv"
+python3 -I experiments/contrast/chains.py "$D/S02.csv"
+python3 -s -E experiments/count-rhythm-audit/attacks.py "$D/pacific_coda_data.csv"
+python3 -s -E experiments/count-rhythm-audit/followups.py "$D/pacific_coda_data.csv"
+python3 -s -E experiments/count-rhythm-audit/joins.py "$D/pacific_coda_data.csv"
+python3 -s -E experiments/count-rhythm-audit/recount.py "$D/pacific_coda_data.csv"
+python3 -s -E experiments/count-rhythm-audit/wrong_counts.py "$D/pacific_coda_data.csv"
+python3 -IB experiments/cut_scale.py "$D/S01/sperm-whale-dialogues.csv" "$D/pacific_coda_data.csv"
+python3 -I experiments/dialect-map/check_power.py "$D/S02.csv"
+python3 experiments/dive-call-islands/count.py "$D/S28V.xlsx" "$D/S02.csv" "$D/S782M.csv" "$D/S19A.csv"
+python3 -I experiments/inner-clock/endings.py "$D/S02.csv" "$D/S782M.csv" "$D/S01.csv" "$D/S19A.csv"
+python3 -I experiments/inner-clock/noise.py "$D/S02.csv" "$D/S782M.csv" "$D/S01.csv" "$D/S19A.csv"
+python3 -I experiments/inner-clock/types.py "$D/S02.csv" "$D/S782M.csv" "$D/S01.csv" "$D/S19A.csv"
+python3 -I experiments/inner-clock/why.py "$D/S02.csv" "$D/S782M.csv" "$D/S01.csv" "$D/S19A.csv" --simulate
+python3 -I experiments/inner-clock/why.py "$D/S02.csv" "$D/S782M.csv" "$D/S01.csv" "$D/S19A.csv" --real
+python3 -I -X utf8 experiments/pacific-release-order/diagnostics.py "$D/S02.csv" "$D/IDcallR_SpermWhaleCodas.csv"
+python3 -I experiments/pacific_cut.py "$D/pacific_coda_data.csv"
+python3 -I experiments/rhythm-universals/after.py "$D/S02.csv" "$D/S28V.xlsx" "$D/S782M.csv"
+python3 -I experiments/rhythm-universals/by_length.py "$D/S02.csv" "$D/S28V.xlsx" "$D/S782M.csv"
+python3 -I experiments/rhythm-universals/profile.py "$D/S02.csv" "$D/S28V.xlsx" "$D/S782M.csv"
+python3 -I experiments/tempo-decades-confounds/check.py "$D/S02/pacific_coda_data.csv" "$D/S01/DominicaCodas.csv"
+python3 -I experiments/tempo-decades-confounds/score.py "$D/S02/pacific_coda_data.csv" "$D/S01/DominicaCodas.csv"
+python3 -I experiments/topic-words/repeat.py "$D/S02.csv" "$D/S01.csv"
+python3 -I experiments/topic-words/which.py "$D/S02.csv" "$D/S01.csv"
+python3 -I experiments/topic-words/why.py "$D/S02.csv" "$D/S01.csv"
+python3 -I experiments/weber-all-clans/check.py "$D/S02/pacific_coda_data.csv"
+python3 -I experiments/weber-all-clans/score.py "$D/S02/pacific_coda_data.csv"
+python3 -I -X utf8 experiments/accent/date-resolution.py "$D/S02.csv"
+python3 -I -X utf8 experiments/accent/date-resolution-check.py "$D/S02.csv"
+python3 -I experiments/call-entropy-local/check.py "$D/S02.csv"
+python3 -I experiments/call-entropy-local/run.py "$D/S02.csv"
+python3 -IB experiments/clan-openings/score.py "$D/S02.csv" --output "$O/scores.json"
+python3 -I experiments/recheck-pacific-disjoint-tempo/check.py "$D/S02.csv"
+python3 -I experiments/recheck-pacific-disjoint-tempo/score.py "$D/S02.csv"
+python3 -I -B experiments/advance_warning.py pacific "$D/S02/pacific_coda_data.csv"
+python3 -I -B experiments/advance_warning_sensitivity.py pacific "$D/S02/pacific_coda_data.csv"
+python3 -I experiments/day-style/checks.py "$D/S02/pacific_coda_data.csv" "$D/S28V/rsos211737_si_002.xlsx" "$D/S782M/hvj6k.csv" 2
+python3 -I experiments/day-style/checks.py "$D/S02/pacific_coda_data.csv" "$D/S28V/rsos211737_si_002.xlsx" "$D/S782M/hvj6k.csv" 4 5 6
+python3 -I experiments/day-style/checks.py "$D/S02/pacific_coda_data.csv" "$D/S28V/rsos211737_si_002.xlsx" "$D/S782M/hvj6k.csv" 7
+python3 -I experiments/day-style/checks.py "$D/S02/pacific_coda_data.csv" "$D/S28V/rsos211737_si_002.xlsx" "$D/S782M/hvj6k.csv" 8
+python3 -I experiments/syntax.py "$D" --details > /tmp/syntax-details.txt; python3 -I experiments/syntax_check.py "$D" /tmp/syntax-details.txt

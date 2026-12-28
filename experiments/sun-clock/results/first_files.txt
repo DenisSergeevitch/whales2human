@@ -1,0 +1,17 @@
+recordings with a first file name 67
+Hawaii: table 2008-04-18 20:00, archive 2008-04-19 06:56:00 pipan_hawaii_02: table minus archive -10.93 h
+Hawaii: table 2008-07-07 14:00, archive 2008-07-07 19:50:00 pipan_hawaii_k_03_200: table minus archive -5.83 h
+Hawaii: table 2009-02-09 14:00, archive 2009-02-09 01:40:00 pipan_hawaii_k_05_200: table minus archive +12.33 h
+Hawaii: table 2009-04-23 00:00, archive 2009-04-23 11:46:15 pipan_hawaii_06: table minus archive -11.77 h
+Hawaii: table 2009-10-24 14:00, archive 2009-10-25 22:18:45 pipan_hawaii_07: table minus archive -32.31 h
+Hawaii: table 2010-04-30 14:00, archive 2010-05-01 00:34:04 pipan_hawaii_k_09_200: table minus archive -10.57 h
+Hawaii: table 2010-09-29 14:00, archive 2010-10-01 00:43:45 pipan_hawaii_10: table minus archive -34.73 h
+Hawaii: table 2012-05-24 14:00, archive 2012-05-23 04:15:30 pipan_hawaii_13: table minus archive +33.74 h
+Hawaii: table 2016-07-03 14:00, archive 2016-07-04 00:00:00 pipan_hawaii_23: table minus archive -10.00 h
+Hawaii: table 2017-07-11 14:00, archive 2017-07-10 20:22:29 pipan_hawaii_k_26_200: table minus archive +17.63 h
+Hawaii: table 2017-10-25 14:00, archive 2017-10-24 18:24:59 pipan_hawaii_k_27_200: table minus archive +19.58 h
+Kauai: table 2016-07-08 14:00, archive 2016-07-09 00:00:00 pipan_kauai_a_05_200: table minus archive -10.00 h
+Manawai: table 2010-05-31 14:00, archive 2010-06-01 00:33:45 pipan_phr_a_02: table minus archive -10.56 h
+Manawai: table 2011-04-11 14:00, archive 2011-04-12 22:18:45 pipan_phr_a_04: table minus archive -32.31 h
+Manawai: table 2016-08-19 14:00, archive 2016-08-20 00:00:00 pipan_phr_b_10: table minus archive -10.00 h
+Manawai: table 2018-10-14 14:00, archive 2018-10-15 00:00:00 pipan_phr_b_12_200: table minus archive -10.00 h

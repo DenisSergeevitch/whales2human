@@ -1,0 +1,17 @@
+far-first-test.csv.gz hat: 71 pairs, score +0.62
+   no turn                              1 rates, rms 0.00: -0.02 (-0.33 to +0.29), as high in 0.03%
+   ships of all four                   44 rates, rms 0.73: +0.34 (+0.04 to +0.59), as high in 1.30%
+   ships of HAT2018-381                20 rates, rms 0.36: +0.16 (-0.13 to +0.45), as high in 0.07%
+far-test.csv.gz hat: 13 pairs, score +0.64
+   no turn                              1 rates, rms 0.00: -0.03 (-0.76 to +0.74), as high in 4.35%
+   ships of all four                   44 rates, rms 0.73: +0.38 (-0.27 to +0.92), as high in 21.55%
+   ships of HAT2018-501                15 rates, rms 0.83: +0.50 (-0.13 to +0.96), as high in 34.80%
+far-development.csv.gz hat: 32 pairs, score +0.46
+   no turn                              1 rates, rms 0.00: +0.15 (-0.33 to +0.58), as high in 8.82%
+   ships of all four                   44 rates, rms 0.73: +0.68 (+0.37 to +0.91), as high in 92.50%
+far-development.csv.gz vac: 68 pairs, score +0.64
+   no turn                              1 rates, rms 0.00: +0.09 (-0.18 to +0.37), as high in 0.00%
+   ships of both                       18 rates, rms 0.83: +0.16 (-0.11 to +0.42), as high in 0.00%
+far-test.csv.gz vac: 190 pairs, score +0.26
+   no turn                              1 rates, rms 0.00: +0.00 (-0.19 to +0.19), as high in 0.43%
+   ships of both                       18 rates, rms 0.83: +0.25 (+0.09 to +0.42), as high in 45.95%

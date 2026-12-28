@@ -1,0 +1,9 @@
+BLE2017-501  forwards   14, reversed   1, days   6  enters
+BLE2018-508  forwards   73, reversed   3, days   9  enters
+BLE2019-705  forwards   25, reversed  12, days   6
+BLE (tested): 25 encounters, more forwards in 16, more reversed in 9, sign test p = 0.23; without the largest 62 forwards
+  first day of the encounter forwards:reversed  20171202 1:0  20171207 3:1  20171211 1:0  20180120 3:0  20180331 2:0  20180604 4:0  20180625 12:0  20180701 1:0  20180710 3:0  20180910 50:3  20181006 7:0  20200102 0:1  20200126 0:1  20200129 0:1  20200208 0:1  20200224 0:1  20200414 7:0  20200609 9:0  20200612 0:1  20200626 3:0  20200703 0:1  20200706 3:1  20200907 0:1  20200927 3:2  20201026 0:1
+  after the score: only reversed runs in 9 encounters, 9 runs; three or more forwards in 12, 107 forwards, 7 reversed
+  after the score: sign flips p = 0.0036, without the largest encounter 0.0073
+enter the listener test: BLE2017-501 BLE2018-508 
+45 of 87 codas there have another within 30 s

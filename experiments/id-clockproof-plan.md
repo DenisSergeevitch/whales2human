@@ -1,0 +1,11 @@
+# Direct enumeration check for the flexible clock matcher
+
+Audit the [clockflex search](id-clockflex-plan.md) with synthetic data only. The prefix implementation at 33a7e12876 and the prior interleaving studies are known. Check if bin pruning, dense intervening detections or omission position loses valid origins or emits spurious origins.
+
+For every list pair in both directions take all eligible consecutive eights using [the original window helper](broken_clocks.py). Source gaps must be in [0.1,2] s, population SD >0.025 s. Drop each of the six interior indices separately. Enumerate every increasing seven-index target tuple with no gap or SD filter. With positive elapsed source times u and corresponding target elapsed times v, take the maximum of −0.001 and all (v−u−0.002)/u and the minimum of +0.001 and all (v−u+0.002)/u. Require lower ≤ upper using binary64 and no slack. Compare sets of (source start, target start) exactly per direction against the compiled executable via its scan wrapper. One disagreement fails. Do not compare only peak summaries.
+
+Use deterministic irregular and uniform trains, too-short targets, nonzero offsets, every omission position, jitter, both signs of slope at and around the allowed limits, dense distractors, multiple valid paths, individually feasible marks with incompatible slopes, adjacent 10 ms prefix bins, near the 4 and 6 s prefix limits and one floating-point step either side of a terminal tolerance boundary. Include 24 generated cases from NumPy default_rng(3639), cycling omissions and varying slope and noise. Require positive and negative examples. No field score or efficiency claim.
+
+## Before running, after seeing the bitset revision
+
+Also prepend 63, 64 or 65 distinct distractors in a burst shorter than 0.1 s separated by over 20 s from a valid target seven. This exercises the 64-bit word boundary. For these three additional cases enumerate only within the final segment: seven matches need a source span ≥0.7 s, at most 14 s and feasible target span in [0.6973,14.016] s. The burst alone is too short and crossing the gap is impossible. The reverse side has no eligible source eight. Compare full lists to these known origin sets.

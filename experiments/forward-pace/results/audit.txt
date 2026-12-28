@@ -1,0 +1,7 @@
+13 hashes, 386 forecasts, 165 matches. All locators and date results agree.
+History, cue, persistence, last-half losses 14.544442 14.817242 15.070594 15.673829
+Gain -0.2728 completion bounds -2.595943 2.36272
+93 two-sided matches, gains later -0.355190 earlier 0.655750
+Common, actual, displaced signature matches 365 160 69
+Edges 225 compatible assignments 2229534720
+One-to-one gain from -0.659230 to -0.050957, closest -0.390054

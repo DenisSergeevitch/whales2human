@@ -67,7 +67,7 @@ That fits what we knew. Companions often leave **within ten seconds** of each ot
 - Codas of both tags of a date are pooled, and one coda can be listed twice.
 - Nothing here shows that a coda keeps a whale at the surface.
 
-**Note, 24 December 2026.** [T-2642](largest-hidden-effect.md) puts an upper limit on this for codas of *other* whales, on 21 tags and 14 dates, these six among them. A dive began once in the two minutes after such a coda, against 6.0 in like moments, so at most 0.72 times as often. For a listener that had been silent for two minutes there were 0 dives against 0.9, and even 4.7 times as often is not excluded. That agrees with the reading here: it is not yet a listener.
+**Note, 24 December 2026.** [T-2642](largest-hidden-effect.md) puts an upper limit on this for codas of *other* whales, on 21 tags and 14 dates, these six among them. A dive began once in the two minutes after such a coda, against 6.0 in like moments, upper rate ratio 0.72. The [25 December audit](../../experiments/departure-own-history/) matched recent own calling as well and found 1 against 1.78, upper limit 4.75. For a listener that had been silent for two minutes there were 0 dives against 0.9, and even 4.7 times as often is not excluded. That agrees with the reading here: it is not yet a listener.
 
 ## What would settle it
 

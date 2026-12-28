@@ -1,0 +1,8 @@
+sum of observed date scores 5.817295233208
+same sign tail 0.0007465308 to 0.0007491845, lockstep 0/216
+reversed without closure tail 0.0174952590 to 0.0175259294, lockstep 8/216
+March ticks -9543 9415 independent combinations 21936950640377856
+tail lower bound with unrestricted March dependence 0.014097846469
+dual constraints 27936 independent combinations 4738381338321616896
+lower: 0.015249377606, price adjustment 0
+upper: 0.017271663077, price adjustment 0

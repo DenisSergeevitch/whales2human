@@ -1,0 +1,39 @@
+2202 calls, 1520 readable, in 259 encounters; 8 with an echo at 100 ms or more and a known way, in 7 encounters
+struck out by the eye: 8 of 8 deep callers, 88 of 88 calls of count two (8 of 8 fast, 80 of 80 slower), 22 of 22 without an echo
+
+COUNT ONE, ARE DEEP CALLERS ON THE MOVE?
+votes: no vote
+   UNDECIDED, TOO FEW VOTES, if the second program agrees
+
+COUNT TWO, DOES A FAST CALL MARK THE WAY DOWN?
+callers with a readable echo and a known way, taken for a call by the eye
+   fast: 0 of 0 go down (0%, nan% to nan%), 0 level, 0 up, in 0 encounters
+   slower: 0 of 0 go down (0%, nan% to nan%), 0 level, 0 up, in 0 encounters
+   difference, fast less slower: +0% (90% limits +nan% to +nan%)
+   OPEN
+
+Without a vote
+one vote a week: no vote
+all deep callers that the eye took for a call: no vote
+count two, echoes at 100 ms or more only
+   fast: 0 of 0 go down (0%, nan% to nan%), 0 level, 0 up, in 0 encounters
+   slower: 0 of 0 go down (0%, nan% to nan%), 0 level, 0 up, in 0 encounters
+   difference, fast less slower: +0% (90% limits +nan% to +nan%)
+
+Without a vote, all callers but those struck out
+   with time turned round, where no echo can be: 64 calls with an echo at 100 ms or more, 9 of them with a way by the same rule
+   by rule E alone, 100 ms or more, callers: 1 of 1 on the move, 1 up, 0 down, 0 level
+   by rule E alone, 100 ms or more, hunting whales: 24 of 27 on the move, 15 up, 9 down, 3 level
+   21 to 50 ms, callers: 10 of 15 on the move, 3 up, 7 down, 5 level, in 7 encounters
+   21 to 50 ms, fast ones: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   21 to 50 ms, slower ones: 10 of 15 on the move, 3 up, 7 down, 5 level, in 7 encounters
+   21 to 50 ms, hunting whales: 0 of 0 on the move, 0 up, 0 down, 0 level
+   50 to 100 ms, callers: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   50 to 100 ms, fast ones: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   50 to 100 ms, slower ones: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   50 to 100 ms, hunting whales: 0 of 0 on the move, 0 up, 0 down, 0 level
+   100 to 900 ms, callers: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   100 to 900 ms, fast ones: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   100 to 900 ms, slower ones: 0 of 0 on the move, 0 up, 0 down, 0 level, in 0 encounters
+   100 to 900 ms, hunting whales: 0 of 0 on the move, 0 up, 0 down, 0 level
+   AS, 100 ms or more: 0 up, 0 down, 0 level

@@ -1,0 +1,5 @@
+# Post hoc contrast-depth sensitivity
+
+In response to [the review](https://github.com/DenisSergeevitch/whales2human/pull/3942#issuecomment-8121892538), test whether coarse forms conceal differences in contrast depth. Keep the original observations, templates, scores and date weights. Within uneven cells, measure each coda's mean log long gap minus mean log short gap, then take the cell median. Append floor(median / log(1.5)) to the original form key. This fixed multiplicative resolution separates contrasts differing by roughly 50% per bin, with boundaries anchored at zero. The choice is exploratory and boundary-sensitive.
+
+Require eight dates and 100 codas in each catalogue for a shared bin, as in the original comparison. Report coverage and the symmetric composition and within-bin split of the Pearson difference, or unavailable if no bins qualify. Retain original weights within dates before restriction. No new inferential verdict, shuffles or threshold tuning. Contrast and score use the same gaps, so conditioning may itself alter associations. Independently reconstruct the cells and split using the existing independent parser and scorer.

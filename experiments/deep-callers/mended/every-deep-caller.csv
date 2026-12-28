@@ -1,0 +1,60 @@
+call,recorder,encounter,kind,echo_ms,at_least_m,way,ms_per_s,moving_line,level_line,before_clicks,way_rule_e,eye,why
+20191207_111615@1063.8221,phr_b_13,25,fast,173,130,cannot tell,,5.3,3.6,4.4,cannot tell,call,way not beyond doubt
+20191207_111615@1414.4569,phr_b_13,25,fast,393,295,cannot tell,,3.3,2.4,3.1,cannot tell,not,way not beyond doubt
+20200425_230000@69.5879,phr_b_13,28,fast,101,76,cannot tell,,12.7,14.3,7.4,level,call,way not beyond doubt
+20200426_005230@849.5686,phr_b_13,28,slower,171,128,down,0.8,6.9,0.9,5.0,down,not,the eye does not take it for a call
+20200426_005230@1014.1972,phr_b_13,28,fast,143,108,cannot tell,,10.6,16.5,10.4,level,call,way not beyond doubt
+20200426_005230@1360.6722,phr_b_13,28,fast,102,77,up,-0.3,27.4,22.5,8.3,up,call,votes
+20200426_005230@1374.0777,phr_b_13,28,fast,103,77,cannot tell,,16.2,16.3,4.3,level,not,way not beyond doubt
+20200426_013000@868.0075,phr_b_13,28,fast,340,255,down,2.3,9.4,7.3,3.3,down,not,the eye does not take it for a call
+20200510_053000@1761.6844,phr_b_13,29,slower,379,284,cannot tell,,4.2,3.4,3.8,cannot tell,not,way not beyond doubt
+20200514_220000@1067.3685,phr_b_13,30,slower,101,76,level,0.1,8.9,15.5,4.8,level,call,votes
+20200514_220000@1439.7972,phr_b_13,30,fast,201,151,cannot tell,,3.3,1.9,3.7,cannot tell,call,way not beyond doubt
+20200603_035230@242.0764,phr_b_13,32,slower,280,210,cannot tell,,4.9,2.3,4.1,cannot tell,call,way not beyond doubt
+20200603_035230@706.6723,phr_b_13,32,fast,231,173,cannot tell,,4.1,2.1,4.4,cannot tell,call,way not beyond doubt
+20200603_043000@867.1293,phr_b_13,32,fast,220,165,cannot tell,,3.9,3.2,5.1,cannot tell,call,way not beyond doubt
+20200603_054500@834.7672,phr_b_13,32,fast,227,170,level,-0.1,14.1,23.4,4.9,level,call,another call of its encounter has the vote by lot
+20200603_054500@854.0570,phr_b_13,32,slower,227,170,level,-0.1,6.6,17.9,5.3,level,call,another call of its encounter has the vote by lot
+20200603_054500@892.7896,phr_b_13,32,slower,224,168,level,0.0,7.6,16.5,3.0,level,call,votes
+20200603_054500@900.8727,phr_b_13,32,slower,217,163,cannot tell,,4.5,5.2,3.4,cannot tell,"not, after the count",way not beyond doubt
+20200603_054500@906.9058,phr_b_13,32,fast,226,169,level,0.1,11.5,13.8,3.0,level,call,another call of its encounter has the vote by lot
+20200603_054500@1668.1332,phr_b_13,32,fast,305,229,level,0.1,14.0,26.8,3.1,level,call,another call of its encounter has the vote by lot
+20200603_070000@312.5103,phr_b_13,32,fast,245,183,cannot tell,,4.2,4.2,4.5,cannot tell,call,way not beyond doubt
+20200603_070000@1958.1606,phr_b_13,32,fast,102,77,cannot tell,,4.0,3.3,4.7,cannot tell,call,way not beyond doubt
+20200603_104500@1900.5384,phr_b_13,32,fast,340,255,cannot tell,,1.3,0.4,5.6,cannot tell,not,way not beyond doubt
+20200607_214615@15.3206,phr_b_13,33,fast,143,107,level,0.0,21.4,40.0,14.8,level,call,another call of its encounter has the vote by lot
+20200607_214615@24.6944,phr_b_13,33,fast,143,108,level,0.0,19.6,41.9,17.3,level,call,votes
+20200611_220115@1728.9085,phr_b_13,34,fast,101,76,level,0.0,5.4,10.6,4.2,level,call,another call of its encounter has the vote by lot
+20200611_223845@38.9849,phr_b_13,34,slower,115,87,level,0.1,8.8,15.7,6.4,level,not,the eye does not take it for a call
+20200611_223845@43.1673,phr_b_13,34,fast,115,87,level,0.1,9.0,18.3,6.1,level,call,votes
+20200611_223845@1684.0882,phr_b_13,34,slower,159,119,cannot tell,,10.9,11.5,4.2,level,call,way not beyond doubt
+20200611_231615@768.3399,phr_b_13,34,slower,270,202,cannot tell,,6.8,8.1,6.9,cannot tell,call,way not beyond doubt
+20200611_231615@772.0029,phr_b_13,34,slower,247,185,level,-0.2,27.5,35.5,4.7,level,call,another call of its encounter has the vote by lot
+20200611_235345@343.5516,phr_b_13,34,fast,323,242,cannot tell,,3.4,3.6,4.1,cannot tell,"not, after the count",way not beyond doubt
+20200611_235345@364.5362,phr_b_13,34,fast,287,215,cannot tell,,3.8,2.8,5.0,cannot tell,"not, after the count",way not beyond doubt
+20200611_235345@1352.7368,phr_b_13,34,fast,237,178,up,-1.7,6.1,2.4,3.5,up,call,another call of its encounter has the vote by lot
+20200612_022345@1083.5726,phr_b_13,34,fast,107,80,cannot tell,,3.6,4.0,4.1,cannot tell,call,way not beyond doubt
+20200612_033845@1708.3589,phr_b_13,34,fast,230,172,up,-0.9,38.9,7.8,3.9,up,"call, after the count",passed over: five other calls of its encounter came first by lot
+20200612_091615@1683.4686,phr_b_13,34,fast,183,137,cannot tell,,4.3,4.5,3.8,cannot tell,call,way not beyond doubt
+20200612_103115@522.0204,phr_b_13,34,slower,364,273,cannot tell,,4.9,2.7,3.6,cannot tell,call,way not beyond doubt
+20200623_013115@2192.3343,phr_b_13,35,fast,157,118,up,-0.5,6.1,3.2,5.9,up,not,the eye does not take it for a call
+20200623_020845@312.1769,phr_b_13,35,fast,156,117,level,-0.1,9.3,15.0,3.8,level,not,the eye does not take it for a call
+20200623_024615@1919.2159,phr_b_13,35,slower,115,86,down,0.5,12.2,2.4,5.7,down,call,another call of its encounter has the vote by lot
+20200623_024615@2232.5510,phr_b_13,35,fast,293,219,down,0.7,10.1,6.2,4.1,down,call,another call of its encounter has the vote by lot
+20200623_024615@2236.0277,phr_b_13,35,fast,296,222,down,0.7,10.5,6.4,3.7,down,call,votes
+20200623_032345@69.6463,phr_b_13,35,fast,222,166,cannot tell,,3.4,1.9,4.7,cannot tell,call,way not beyond doubt
+20200623_032345@181.1894,phr_b_13,35,fast,148,111,cannot tell,,5.8,4.6,4.1,cannot tell,call,way not beyond doubt
+20200623_140115@1268.8519,phr_b_13,36,fast,197,148,cannot tell,,6.0,10.9,7.8,cannot tell,call,way not beyond doubt
+20220915_171730@204.3981,phr_b_15,37,slower,168,126,down,0.3,19.2,8.6,6.9,down,call,votes
+20230224_030115@214.0387,phr_b_15,40,slower,173,129,down,1.6,29.3,0.8,4.2,down,call,votes
+20230603_031730@1721.2111,phr_b_15,45,fast,344,258,cannot tell,,3.6,4.9,3.6,cannot tell,call,way not beyond doubt
+20240309_203500@282.2946,phr_b_16,50,slower,288,216,cannot tell,,3.0,1.6,3.7,cannot tell,call,way not beyond doubt
+20240315_105730@1875.9596,phr_b_16,51,fast,131,98,cannot tell,,2.2,0.8,3.6,cannot tell,call,way not beyond doubt
+20240315_140500@799.5876,phr_b_16,51,slower,395,296,cannot tell,,2.8,2.4,5.4,cannot tell,call,way not beyond doubt
+20240315_144230@2073.0827,phr_b_16,51,slower,155,116,level,0.0,13.2,32.4,3.9,level,call,another call of its encounter has the vote by lot
+20240315_144230@2074.7542,phr_b_16,51,fast,155,116,level,0.0,15.2,32.6,4.1,level,call,another call of its encounter has the vote by lot
+20240315_144230@2181.0738,phr_b_16,51,slower,162,122,level,0.0,22.2,33.6,3.6,level,call,votes
+20240315_144230@2184.3944,phr_b_16,51,fast,165,124,level,0.0,16.4,29.6,3.9,level,call,another call of its encounter has the vote by lot
+20240626_211230@806.3193,phr_b_16,55,slower,232,174,cannot tell,,5.7,2.6,4.6,cannot tell,call,way not beyond doubt
+20240626_211230@1368.4658,phr_b_16,55,fast,170,127,cannot tell,,4.1,2.6,3.6,cannot tell,call,way not beyond doubt
+20240705_124230@1401.8560,phr_b_16,56,slower,186,139,level,0.0,6.3,18.1,2.4,level,not,the eye does not take it for a call

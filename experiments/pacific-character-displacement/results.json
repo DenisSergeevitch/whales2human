@@ -1,0 +1,1437 @@
+{
+  "experiment": "pacific-character-displacement",
+  "plan_commit_sha": "512fea23267512adaf9c43e700f6aa3b060671d1",
+  "input": {
+    "source_id": "S02",
+    "filename": "pacific_coda_data.csv",
+    "sha256": "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf"
+  },
+  "parameters": {
+    "nclicks_range": [
+      4,
+      8
+    ],
+    "min_ici": 0.02,
+    "max_ici": 3.0,
+    "min_cell_codas": 5,
+    "year_match_tol": 5.0,
+    "shared_min_clans": 2,
+    "shared_min_clan_codas": 5,
+    "shared_max_clan_share": 0.8,
+    "shared_min_cell_codas": 3,
+    "perm_draws": 999,
+    "boot_draws": 999,
+    "seed": 20261226
+  },
+  "hygiene": {
+    "total_rows": 24237,
+    "dropped_missing_clan_loc_grpvar": 682,
+    "dropped_nclicks_out_of_range": 5928,
+    "dropped_invalid_year_or_date": 12,
+    "dropped_invalid_ici": 62,
+    "dropped_exact_duplicate": 100,
+    "eligible_codas": 17453,
+    "unique_clans": 7,
+    "unique_locs": 23,
+    "unique_grpvars": 190,
+    "unique_dates": 193
+  },
+  "primary": {
+    "n_cells": 621,
+    "n_active_grpvars": 185,
+    "delta_tempo": -0.062440985755778514,
+    "delta_rhythm": -0.014974954106857726,
+    "summary": {
+      "n_strata": 95,
+      "n_clan_pairs": 21,
+      "total_sym_pairs": 10670,
+      "total_allo_pairs": 21234,
+      "mean_sym_tempo": 0.45139510388247234,
+      "mean_allo_tempo": 0.5138360896382508,
+      "mean_sym_rhythm": 0.13069865246513887,
+      "mean_allo_rhythm": 0.1456736065719966,
+      "mean_sym_dyear": 13.933381861999097,
+      "mean_allo_dyear": 11.071893524085253,
+      "frac_strata_pos_tempo": 0.37894736842105264,
+      "frac_strata_pos_rhythm": 0.45263157894736844,
+      "equal_clan_pair_delta_tempo": -0.06045103266779004,
+      "equal_clan_pair_delta_rhythm": -0.01411948038487889,
+      "by_class": [
+        {
+          "class": 4,
+          "n_strata": 21,
+          "n_sym_pairs": 1529,
+          "n_allo_pairs": 4795,
+          "delta_tempo": -0.019907245435004228,
+          "delta_rhythm": -0.02600636076255199,
+          "frac_pos_tempo": 0.42857142857142855,
+          "frac_pos_rhythm": 0.3333333333333333
+        },
+        {
+          "class": 5,
+          "n_strata": 21,
+          "n_sym_pairs": 3509,
+          "n_allo_pairs": 6583,
+          "delta_tempo": -0.05497396486969565,
+          "delta_rhythm": -0.0092112483453136,
+          "frac_pos_tempo": 0.42857142857142855,
+          "frac_pos_rhythm": 0.5714285714285714
+        },
+        {
+          "class": 6,
+          "n_strata": 21,
+          "n_sym_pairs": 2714,
+          "n_allo_pairs": 5361,
+          "delta_tempo": -0.12796940540853705,
+          "delta_rhythm": -0.019843279636607244,
+          "frac_pos_tempo": 0.23809523809523808,
+          "frac_pos_rhythm": 0.47619047619047616
+        },
+        {
+          "class": 7,
+          "n_strata": 21,
+          "n_sym_pairs": 1802,
+          "n_allo_pairs": 3449,
+          "delta_tempo": -0.003832324291691168,
+          "delta_rhythm": -0.004437465791060048,
+          "frac_pos_tempo": 0.42857142857142855,
+          "frac_pos_rhythm": 0.47619047619047616
+        },
+        {
+          "class": 8,
+          "n_strata": 11,
+          "n_sym_pairs": 1116,
+          "n_allo_pairs": 1046,
+          "delta_tempo": -0.14468653697231534,
+          "delta_rhythm": -0.01574138135502667,
+          "frac_pos_tempo": 0.36363636363636365,
+          "frac_pos_rhythm": 0.36363636363636365
+        }
+      ],
+      "by_clan_pair": [
+        {
+          "clan_pair": "FP-PALI",
+          "n_strata": 4,
+          "n_sym_pairs": 230,
+          "n_allo_pairs": 680,
+          "delta_tempo": -0.11166879750399909,
+          "delta_rhythm": -0.002999741381110102
+        },
+        {
+          "clan_pair": "FP-PO",
+          "n_strata": 4,
+          "n_sym_pairs": 276,
+          "n_allo_pairs": 771,
+          "delta_tempo": -0.01222545522569083,
+          "delta_rhythm": -0.0027006894632777764
+        },
+        {
+          "clan_pair": "FP-REG",
+          "n_strata": 4,
+          "n_sym_pairs": 757,
+          "n_allo_pairs": 2026,
+          "delta_tempo": 0.03553076025682881,
+          "delta_rhythm": -0.020832978263495824
+        },
+        {
+          "clan_pair": "FP-RI",
+          "n_strata": 4,
+          "n_sym_pairs": 85,
+          "n_allo_pairs": 1103,
+          "delta_tempo": -0.25923102021324185,
+          "delta_rhythm": 0.012133568394348211
+        },
+        {
+          "clan_pair": "FP-SH",
+          "n_strata": 4,
+          "n_sym_pairs": 318,
+          "n_allo_pairs": 2102,
+          "delta_tempo": 0.03242111375470012,
+          "delta_rhythm": -0.0034613779619657725
+        },
+        {
+          "clan_pair": "FP-SI",
+          "n_strata": 4,
+          "n_sym_pairs": 219,
+          "n_allo_pairs": 640,
+          "delta_tempo": 0.05834948605287181,
+          "delta_rhythm": -0.005094621751128955
+        },
+        {
+          "clan_pair": "PALI-PO",
+          "n_strata": 5,
+          "n_sym_pairs": 524,
+          "n_allo_pairs": 205,
+          "delta_tempo": -0.1518263331917242,
+          "delta_rhythm": 0.013470751205976416
+        },
+        {
+          "clan_pair": "PALI-REG",
+          "n_strata": 5,
+          "n_sym_pairs": 1431,
+          "n_allo_pairs": 582,
+          "delta_tempo": -0.017617983377343088,
+          "delta_rhythm": -0.009483421214136423
+        },
+        {
+          "clan_pair": "PALI-RI",
+          "n_strata": 5,
+          "n_sym_pairs": 113,
+          "n_allo_pairs": 646,
+          "delta_tempo": -0.1343536440213819,
+          "delta_rhythm": -0.0679021947443488
+        },
+        {
+          "clan_pair": "PALI-SH",
+          "n_strata": 5,
+          "n_sym_pairs": 425,
+          "n_allo_pairs": 1095,
+          "delta_tempo": -0.08217946171607798,
+          "delta_rhythm": 0.01324354224330834
+        },
+        {
+          "clan_pair": "PALI-SI",
+          "n_strata": 4,
+          "n_sym_pairs": 302,
+          "n_allo_pairs": 163,
+          "delta_tempo": -0.04009610363427886,
+          "delta_rhythm": 0.012225038143863358
+        },
+        {
+          "clan_pair": "PO-REG",
+          "n_strata": 5,
+          "n_sym_pairs": 1817,
+          "n_allo_pairs": 625,
+          "delta_tempo": -0.026425642365479042,
+          "delta_rhythm": -0.0007526227543263903
+        },
+        {
+          "clan_pair": "PO-RI",
+          "n_strata": 5,
+          "n_sym_pairs": 136,
+          "n_allo_pairs": 693,
+          "delta_tempo": -0.2568693428948194,
+          "delta_rhythm": -0.08286376248074281
+        },
+        {
+          "clan_pair": "PO-SH",
+          "n_strata": 5,
+          "n_sym_pairs": 512,
+          "n_allo_pairs": 1148,
+          "delta_tempo": 0.11619776455990646,
+          "delta_rhythm": 0.01634987888160494
+        },
+        {
+          "clan_pair": "PO-SI",
+          "n_strata": 5,
+          "n_sym_pairs": 372,
+          "n_allo_pairs": 163,
+          "delta_tempo": -0.024126137702965258,
+          "delta_rhythm": 0.0012430697153917674
+        },
+        {
+          "clan_pair": "REG-RI",
+          "n_strata": 5,
+          "n_sym_pairs": 337,
+          "n_allo_pairs": 1880,
+          "delta_tempo": -0.21213015618583878,
+          "delta_rhythm": -0.09114356974545736
+        },
+        {
+          "clan_pair": "REG-SH",
+          "n_strata": 5,
+          "n_sym_pairs": 1346,
+          "n_allo_pairs": 3104,
+          "delta_tempo": 0.16092019592286877,
+          "delta_rhythm": 0.009460812507676974
+        },
+        {
+          "clan_pair": "REG-SI",
+          "n_strata": 4,
+          "n_sym_pairs": 884,
+          "n_allo_pairs": 419,
+          "delta_tempo": -0.07479676254123374,
+          "delta_rhythm": 0.015482654474579798
+        },
+        {
+          "clan_pair": "RI-SH",
+          "n_strata": 5,
+          "n_sym_pairs": 130,
+          "n_allo_pairs": 1735,
+          "delta_tempo": -0.22559616173174085,
+          "delta_rhythm": -0.03820677143660385
+        },
+        {
+          "clan_pair": "RI-SI",
+          "n_strata": 4,
+          "n_sym_pairs": 96,
+          "n_allo_pairs": 531,
+          "delta_tempo": -0.213014710286858,
+          "delta_rhythm": -0.07443336935189915
+        },
+        {
+          "clan_pair": "SH-SI",
+          "n_strata": 4,
+          "n_sym_pairs": 360,
+          "n_allo_pairs": 923,
+          "delta_tempo": 0.16926670602190602,
+          "delta_rhythm": 0.00975671689928673
+        }
+      ]
+    },
+    "permutation": {
+      "n_draws": 999,
+      "seed": 20261226,
+      "tempo": {
+        "n_valid_draws": 999,
+        "p_two_sided": 0.142,
+        "null_mean": 0.0005727839675926622,
+        "null_sd": 0.04152820370078605,
+        "null_ci95": [
+          -0.07938669341406633,
+          0.07927398697665979
+        ],
+        "z_score": -1.517372872118195
+      },
+      "rhythm": {
+        "n_valid_draws": 999,
+        "p_two_sided": 0.108,
+        "null_mean": -6.241908573102849e-06,
+        "null_sd": 0.009589229238994476,
+        "null_ci95": [
+          -0.0193946689471835,
+          0.018109333394711314
+        ],
+        "z_score": -1.5609922158722151
+      }
+    },
+    "bootstrap": {
+      "n_draws": 999,
+      "seed": 20261226,
+      "n_valid_draws": 999,
+      "tempo_ci95": [
+        -0.10904923756672918,
+        -0.027942311715083917
+      ],
+      "rhythm_ci95": [
+        -0.024629181310481515,
+        -0.005604599285056078
+      ]
+    },
+    "extremes": {
+      "most_convergent_tempo": [
+        {
+          "clan_a": "RI",
+          "clan_b": "SI",
+          "class": 6,
+          "n_sym": 11,
+          "n_allo": 154,
+          "mean_sym_tempo": 0.4204088770731993,
+          "mean_allo_tempo": 0.9603685108213968,
+          "delta_tempo": -0.5399596337481976,
+          "mean_sym_rhythm": 0.10451145781587923,
+          "mean_allo_rhythm": 0.1654518591395956,
+          "delta_rhythm": -0.060940401323716364,
+          "mean_sym_dyear": 9.818181818181818,
+          "mean_allo_dyear": 8.136363636363637
+        },
+        {
+          "clan_a": "PO",
+          "clan_b": "RI",
+          "class": 6,
+          "n_sym": 15,
+          "n_allo": 210,
+          "mean_sym_tempo": 0.44516904761267745,
+          "mean_allo_tempo": 0.9801295090963335,
+          "delta_tempo": -0.5349604614836561,
+          "mean_sym_rhythm": 0.01766001769167209,
+          "mean_allo_rhythm": 0.12587395035281437,
+          "delta_rhythm": -0.10821393266114228,
+          "mean_sym_dyear": 1.2666666666666666,
+          "mean_allo_dyear": 17.366666666666667
+        },
+        {
+          "clan_a": "REG",
+          "clan_b": "RI",
+          "class": 6,
+          "n_sym": 34,
+          "n_allo": 551,
+          "mean_sym_tempo": 0.47076920947927975,
+          "mean_allo_tempo": 0.9704088923332751,
+          "delta_tempo": -0.49963968285399535,
+          "mean_sym_rhythm": 0.11865704923106746,
+          "mean_allo_rhythm": 0.21464305637793368,
+          "delta_rhythm": -0.09598600714686623,
+          "mean_sym_dyear": 2.588235294117647,
+          "mean_allo_dyear": 14.59709618874773
+        },
+        {
+          "clan_a": "PALI",
+          "clan_b": "PO",
+          "class": 8,
+          "n_sym": 90,
+          "n_allo": 31,
+          "mean_sym_tempo": 0.43580888849204474,
+          "mean_allo_tempo": 0.8723841099422773,
+          "delta_tempo": -0.4365752214502326,
+          "mean_sym_rhythm": 0.09847269480484656,
+          "mean_allo_rhythm": 0.09521681671444349,
+          "delta_rhythm": 0.0032558780904030776,
+          "mean_sym_dyear": 26.42222222222222,
+          "mean_allo_dyear": 14.838709677419354
+        },
+        {
+          "clan_a": "FP",
+          "clan_b": "RI",
+          "class": 6,
+          "n_sym": 12,
+          "n_allo": 333,
+          "mean_sym_tempo": 0.5019416366620698,
+          "mean_allo_tempo": 0.9364868658178808,
+          "delta_tempo": -0.43454522915581095,
+          "mean_sym_rhythm": 0.13082728557889514,
+          "mean_allo_rhythm": 0.11347648231082176,
+          "delta_rhythm": 0.01735080326807338,
+          "mean_sym_dyear": 8.416666666666666,
+          "mean_allo_dyear": 9.087087087087086
+        }
+      ],
+      "most_displaced_tempo": [
+        {
+          "clan_a": "FP",
+          "clan_b": "SI",
+          "class": 7,
+          "n_sym": 6,
+          "n_allo": 30,
+          "mean_sym_tempo": 0.48151070222252024,
+          "mean_allo_tempo": 0.20028734692638217,
+          "delta_tempo": 0.28122335529613807,
+          "mean_sym_rhythm": 0.17969074582685252,
+          "mean_allo_rhythm": 0.15425683082012293,
+          "delta_rhythm": 0.02543391500672959,
+          "mean_sym_dyear": 13.0,
+          "mean_allo_dyear": 7.1
+        },
+        {
+          "clan_a": "REG",
+          "clan_b": "SH",
+          "class": 6,
+          "n_sym": 340,
+          "n_allo": 713,
+          "mean_sym_tempo": 0.6554807574298028,
+          "mean_allo_tempo": 0.4056790382080233,
+          "delta_tempo": 0.24980171922177952,
+          "mean_sym_rhythm": 0.09583135183415109,
+          "mean_allo_rhythm": 0.10872459640453246,
+          "delta_rhythm": -0.012893244570381365,
+          "mean_sym_dyear": 22.591176470588234,
+          "mean_allo_dyear": 12.367461430575036
+        },
+        {
+          "clan_a": "FP",
+          "clan_b": "REG",
+          "class": 7,
+          "n_sym": 126,
+          "n_allo": 402,
+          "mean_sym_tempo": 0.37698499888687453,
+          "mean_allo_tempo": 0.1370307451498486,
+          "delta_tempo": 0.23995425373702595,
+          "mean_sym_rhythm": 0.20585142999215056,
+          "mean_allo_rhythm": 0.200550801313356,
+          "delta_rhythm": 0.00530062867879455,
+          "mean_sym_dyear": 16.103174603174605,
+          "mean_allo_dyear": 11.156716417910447
+        },
+        {
+          "clan_a": "REG",
+          "clan_b": "SH",
+          "class": 7,
+          "n_sym": 266,
+          "n_allo": 614,
+          "mean_sym_tempo": 0.592304423421174,
+          "mean_allo_tempo": 0.37839155385571,
+          "delta_tempo": 0.21391286956546396,
+          "mean_sym_rhythm": 0.1343773740706673,
+          "mean_allo_rhythm": 0.14583669599517504,
+          "delta_rhythm": -0.011459321924507743,
+          "mean_sym_dyear": 22.924812030075188,
+          "mean_allo_dyear": 10.618892508143322
+        },
+        {
+          "clan_a": "SH",
+          "clan_b": "SI",
+          "class": 5,
+          "n_sym": 121,
+          "n_allo": 287,
+          "mean_sym_tempo": 0.6982376058348051,
+          "mean_allo_tempo": 0.48983436732694374,
+          "delta_tempo": 0.20840323850786135,
+          "mean_sym_rhythm": 0.16650032494184336,
+          "mean_allo_rhythm": 0.11334240760454299,
+          "delta_rhythm": 0.05315791733730037,
+          "mean_sym_dyear": 14.925619834710744,
+          "mean_allo_dyear": 9.094076655052264
+        }
+      ],
+      "most_convergent_rhythm": [
+        {
+          "clan_a": "REG",
+          "clan_b": "RI",
+          "class": 5,
+          "n_sym": 161,
+          "n_allo": 574,
+          "mean_sym_tempo": 0.4963498075877432,
+          "mean_allo_tempo": 0.7446611632951281,
+          "delta_tempo": -0.24831135570738488,
+          "mean_sym_rhythm": 0.12736507983387513,
+          "mean_allo_rhythm": 0.2457701397148265,
+          "delta_rhythm": -0.11840505988095137,
+          "mean_sym_dyear": 9.29192546583851,
+          "mean_allo_dyear": 13.55574912891986
+        },
+        {
+          "clan_a": "RI",
+          "clan_b": "SI",
+          "class": 4,
+          "n_sym": 41,
+          "n_allo": 211,
+          "mean_sym_tempo": 1.0633119554071717,
+          "mean_allo_tempo": 1.0994280765333022,
+          "delta_tempo": -0.036116121126130496,
+          "mean_sym_rhythm": 0.08816022665711115,
+          "mean_allo_rhythm": 0.20590154188974782,
+          "delta_rhythm": -0.11774131523263667,
+          "mean_sym_dyear": 8.975609756097562,
+          "mean_allo_dyear": 9.156398104265403
+        },
+        {
+          "clan_a": "PALI",
+          "clan_b": "RI",
+          "class": 4,
+          "n_sym": 40,
+          "n_allo": 212,
+          "mean_sym_tempo": 0.6068226808148639,
+          "mean_allo_tempo": 0.7186258693732066,
+          "delta_tempo": -0.1118031885583427,
+          "mean_sym_rhythm": 0.20480903228863362,
+          "mean_allo_rhythm": 0.3142173834035873,
+          "delta_rhythm": -0.10940835111495367,
+          "mean_sym_dyear": 16.2,
+          "mean_allo_dyear": 8.443396226415095
+        },
+        {
+          "clan_a": "PO",
+          "clan_b": "RI",
+          "class": 5,
+          "n_sym": 54,
+          "n_allo": 171,
+          "mean_sym_tempo": 0.7740539259106404,
+          "mean_allo_tempo": 0.9987431827335143,
+          "delta_tempo": -0.22468925682287388,
+          "mean_sym_rhythm": 0.05497129855506806,
+          "mean_allo_rhythm": 0.16411321076495877,
+          "delta_rhythm": -0.10914191220989071,
+          "mean_sym_dyear": 9.481481481481481,
+          "mean_allo_dyear": 16.257309941520468
+        },
+        {
+          "clan_a": "PO",
+          "clan_b": "RI",
+          "class": 6,
+          "n_sym": 15,
+          "n_allo": 210,
+          "mean_sym_tempo": 0.44516904761267745,
+          "mean_allo_tempo": 0.9801295090963335,
+          "delta_tempo": -0.5349604614836561,
+          "mean_sym_rhythm": 0.01766001769167209,
+          "mean_allo_rhythm": 0.12587395035281437,
+          "delta_rhythm": -0.10821393266114228,
+          "mean_sym_dyear": 1.2666666666666666,
+          "mean_allo_dyear": 17.366666666666667
+        }
+      ],
+      "most_displaced_rhythm": [
+        {
+          "clan_a": "FP",
+          "clan_b": "RI",
+          "class": 7,
+          "n_sym": 6,
+          "n_allo": 114,
+          "mean_sym_tempo": 0.586699332352922,
+          "mean_allo_tempo": 0.9234368342201221,
+          "delta_tempo": -0.3367375018672001,
+          "mean_sym_rhythm": 0.18567032557585003,
+          "mean_allo_rhythm": 0.12369469431761763,
+          "delta_rhythm": 0.0619756312582324,
+          "mean_sym_dyear": 12.0,
+          "mean_allo_dyear": 9.298245614035087
+        },
+        {
+          "clan_a": "PO",
+          "clan_b": "SH",
+          "class": 5,
+          "n_sym": 156,
+          "n_allo": 354,
+          "mean_sym_tempo": 0.6953770042370263,
+          "mean_allo_tempo": 0.4923353351194964,
+          "delta_tempo": 0.2030416691175299,
+          "mean_sym_rhythm": 0.14943976878843018,
+          "mean_allo_rhythm": 0.0958802195107253,
+          "delta_rhythm": 0.053559549277704885,
+          "mean_sym_dyear": 21.185897435897434,
+          "mean_allo_dyear": 14.3954802259887
+        },
+        {
+          "clan_a": "SH",
+          "clan_b": "SI",
+          "class": 5,
+          "n_sym": 121,
+          "n_allo": 287,
+          "mean_sym_tempo": 0.6982376058348051,
+          "mean_allo_tempo": 0.48983436732694374,
+          "delta_tempo": 0.20840323850786135,
+          "mean_sym_rhythm": 0.16650032494184336,
+          "mean_allo_rhythm": 0.11334240760454299,
+          "delta_rhythm": 0.05315791733730037,
+          "mean_sym_dyear": 14.925619834710744,
+          "mean_allo_dyear": 9.094076655052264
+        },
+        {
+          "clan_a": "PO",
+          "clan_b": "REG",
+          "class": 4,
+          "n_sym": 64,
+          "n_allo": 35,
+          "mean_sym_tempo": 0.30115512986417037,
+          "mean_allo_tempo": 0.46118280981005305,
+          "delta_tempo": -0.16002767994588268,
+          "mean_sym_rhythm": 0.15814922756150593,
+          "mean_allo_rhythm": 0.10787753610481766,
+          "delta_rhythm": 0.050271691456688264,
+          "mean_sym_dyear": 2.125,
+          "mean_allo_dyear": 12.0
+        },
+        {
+          "clan_a": "PALI",
+          "clan_b": "SH",
+          "class": 5,
+          "n_sym": 108,
+          "n_allo": 232,
+          "mean_sym_tempo": 0.27988621502185895,
+          "mean_allo_tempo": 0.25882345380230093,
+          "delta_tempo": 0.021062761219558024,
+          "mean_sym_rhythm": 0.17135284413186766,
+          "mean_allo_rhythm": 0.1272994226861158,
+          "delta_rhythm": 0.04405342144575186,
+          "mean_sym_dyear": 7.398148148148148,
+          "mean_allo_dyear": 11.900862068965518
+        }
+      ]
+    }
+  },
+  "controls": {
+    "year_matched": {
+      "delta_tempo": -0.005029152524061347,
+      "delta_rhythm": 0.004428487444660916,
+      "meta": {
+        "n_strata": 94,
+        "total_sym_pairs": 10670,
+        "matched_sym_pairs": 9155,
+        "mean_match_year_gap": 0.7580557072637902,
+        "frac_strata_pos_tempo": 0.4787234042553192,
+        "frac_strata_pos_rhythm": 0.574468085106383
+      },
+      "permutation": {
+        "n_draws": 999,
+        "seed": 20261226,
+        "tempo": {
+          "n_valid_draws": 999,
+          "p_two_sided": 0.954,
+          "null_mean": 0.041318029776376025,
+          "null_sd": 0.02603917730381451,
+          "null_ci95": [
+            -0.009965701870828398,
+            0.08815071295660062
+          ],
+          "z_score": -1.779901943893132
+        },
+        "rhythm": {
+          "n_valid_draws": 999,
+          "p_two_sided": 0.781,
+          "null_mean": 0.009512358637194476,
+          "null_sd": 0.007031026179711323,
+          "null_ci95": [
+            -0.0038820237517052745,
+            0.023347210804725984
+          ],
+          "z_score": -0.7230624751766025
+        }
+      }
+    },
+    "gal_excluded": {
+      "n_rows": 9188,
+      "n_cells": 251,
+      "n_active_grpvars": 82,
+      "delta_tempo": -0.19110505652654275,
+      "delta_rhythm": -0.01886048805425489,
+      "summary": {
+        "n_strata": 51,
+        "n_clan_pairs": 16,
+        "total_sym_pairs": 245,
+        "total_allo_pairs": 4301,
+        "mean_sym_tempo": 0.37411144676537966,
+        "mean_allo_tempo": 0.5652165032919224,
+        "mean_sym_rhythm": 0.13652058121451002,
+        "mean_allo_rhythm": 0.1553810692687649,
+        "mean_sym_dyear": 1.2602980780851405,
+        "mean_allo_dyear": 8.702043277809542,
+        "frac_strata_pos_tempo": 0.17647058823529413,
+        "frac_strata_pos_rhythm": 0.45098039215686275,
+        "equal_clan_pair_delta_tempo": -0.17890529155823454,
+        "equal_clan_pair_delta_rhythm": -0.013348550852201529,
+        "by_class": [
+          {
+            "class": 4,
+            "n_strata": 13,
+            "n_sym_pairs": 57,
+            "n_allo_pairs": 1283,
+            "delta_tempo": -0.16066088187166258,
+            "delta_rhythm": -0.02318074334641494,
+            "frac_pos_tempo": 0.15384615384615385,
+            "frac_pos_rhythm": 0.38461538461538464
+          },
+          {
+            "class": 5,
+            "n_strata": 13,
+            "n_sym_pairs": 76,
+            "n_allo_pairs": 1307,
+            "delta_tempo": -0.17784110012127494,
+            "delta_rhythm": -0.03540800790203932,
+            "frac_pos_tempo": 0.23076923076923078,
+            "frac_pos_rhythm": 0.46153846153846156
+          },
+          {
+            "class": 6,
+            "n_strata": 10,
+            "n_sym_pairs": 62,
+            "n_allo_pairs": 1047,
+            "delta_tempo": -0.24014576023598577,
+            "delta_rhythm": -0.012902118408639173,
+            "frac_pos_tempo": 0.0,
+            "frac_pos_rhythm": 0.6
+          },
+          {
+            "class": 7,
+            "n_strata": 12,
+            "n_sym_pairs": 46,
+            "n_allo_pairs": 618,
+            "delta_tempo": -0.14470357966358904,
+            "delta_rhythm": -0.0008005019896255398,
+            "frac_pos_tempo": 0.3333333333333333,
+            "frac_pos_rhythm": 0.4166666666666667
+          },
+          {
+            "class": 8,
+            "n_strata": 3,
+            "n_sym_pairs": 4,
+            "n_allo_pairs": 46,
+            "delta_tempo": -0.40264385287418863,
+            "delta_rhythm": -0.020534638858398555,
+            "frac_pos_tempo": 0.0,
+            "frac_pos_rhythm": 0.3333333333333333
+          }
+        ],
+        "by_clan_pair": [
+          {
+            "clan_pair": "FP-PALI",
+            "n_strata": 3,
+            "n_sym_pairs": 4,
+            "n_allo_pairs": 95,
+            "delta_tempo": -0.04360680975984386,
+            "delta_rhythm": -0.003876650978784512
+          },
+          {
+            "clan_pair": "FP-PO",
+            "n_strata": 1,
+            "n_sym_pairs": 2,
+            "n_allo_pairs": 30,
+            "delta_tempo": -0.2472969239107093,
+            "delta_rhythm": 0.026139017510489138
+          },
+          {
+            "clan_pair": "FP-REG",
+            "n_strata": 4,
+            "n_sym_pairs": 79,
+            "n_allo_pairs": 266,
+            "delta_tempo": -0.009097873307377942,
+            "delta_rhythm": -0.01380233087635534
+          },
+          {
+            "clan_pair": "FP-RI",
+            "n_strata": 4,
+            "n_sym_pairs": 19,
+            "n_allo_pairs": 658,
+            "delta_tempo": -0.3723448227790886,
+            "delta_rhythm": 0.053010695634131265
+          },
+          {
+            "clan_pair": "FP-SH",
+            "n_strata": 4,
+            "n_sym_pairs": 59,
+            "n_allo_pairs": 1032,
+            "delta_tempo": -0.002960161914359244,
+            "delta_rhythm": -0.011274080852976966
+          },
+          {
+            "clan_pair": "FP-SI",
+            "n_strata": 2,
+            "n_sym_pairs": 3,
+            "n_allo_pairs": 85,
+            "delta_tempo": -0.15797021350825624,
+            "delta_rhythm": -0.07943098775749866
+          },
+          {
+            "clan_pair": "PALI-SH",
+            "n_strata": 1,
+            "n_sym_pairs": 1,
+            "n_allo_pairs": 38,
+            "delta_tempo": -0.17029102146702024,
+            "delta_rhythm": 0.07146138925744588
+          },
+          {
+            "clan_pair": "PALI-SI",
+            "n_strata": 1,
+            "n_sym_pairs": 2,
+            "n_allo_pairs": 14,
+            "delta_tempo": -0.032965332028209726,
+            "delta_rhythm": -0.007689857888446408
+          },
+          {
+            "clan_pair": "PO-RI",
+            "n_strata": 4,
+            "n_sym_pairs": 7,
+            "n_allo_pairs": 75,
+            "delta_tempo": -0.40060744268897513,
+            "delta_rhythm": -0.08992369048404478
+          },
+          {
+            "clan_pair": "PO-SH",
+            "n_strata": 3,
+            "n_sym_pairs": 6,
+            "n_allo_pairs": 79,
+            "delta_tempo": 0.02263848145703934,
+            "delta_rhythm": 0.07141878444898107
+          },
+          {
+            "clan_pair": "PO-SI",
+            "n_strata": 3,
+            "n_sym_pairs": 4,
+            "n_allo_pairs": 6,
+            "delta_tempo": -0.16580375735046435,
+            "delta_rhythm": -0.005610985550668852
+          },
+          {
+            "clan_pair": "REG-RI",
+            "n_strata": 3,
+            "n_sym_pairs": 3,
+            "n_allo_pairs": 243,
+            "delta_tempo": -0.4734149509054067,
+            "delta_rhythm": -0.13121002571477905
+          },
+          {
+            "clan_pair": "REG-SH",
+            "n_strata": 5,
+            "n_sym_pairs": 37,
+            "n_allo_pairs": 437,
+            "delta_tempo": -0.10970861456238856,
+            "delta_rhythm": 0.01232608739612443
+          },
+          {
+            "clan_pair": "RI-SH",
+            "n_strata": 5,
+            "n_sym_pairs": 9,
+            "n_allo_pairs": 978,
+            "delta_tempo": -0.514497904357287,
+            "delta_rhythm": -0.0783129302940086
+          },
+          {
+            "clan_pair": "RI-SI",
+            "n_strata": 4,
+            "n_sym_pairs": 4,
+            "n_allo_pairs": 97,
+            "delta_tempo": -0.3628169817229406,
+            "delta_rhythm": -0.10765668177477727
+          },
+          {
+            "clan_pair": "SH-SI",
+            "n_strata": 4,
+            "n_sym_pairs": 6,
+            "n_allo_pairs": 168,
+            "delta_tempo": 0.17825966387353565,
+            "delta_rhythm": 0.08085543428994417
+          }
+        ]
+      },
+      "permutation": {
+        "n_draws": 999,
+        "seed": 20261226,
+        "tempo": {
+          "n_valid_draws": 999,
+          "p_two_sided": 0.004,
+          "null_mean": -3.050796362221987e-05,
+          "null_sd": 0.08279086482463706,
+          "null_ci95": [
+            -0.1609008739863453,
+            0.12950887575181916
+          ],
+          "z_score": -2.307918258465398
+        },
+        "rhythm": {
+          "n_valid_draws": 999,
+          "p_two_sided": 0.22,
+          "null_mean": 0.00029491156429378696,
+          "null_sd": 0.014755778309400494,
+          "null_ci95": [
+            -0.030054170872179348,
+            0.026599816524080812
+          ],
+          "z_score": -1.298162605651598
+        }
+      }
+    },
+    "shared_coda_type_guard": {
+      "n_valid_coda_type_rows": 17453,
+      "n_shared_coda_types": 33,
+      "shared_coda_types": [
+        "41",
+        "411",
+        "414",
+        "42",
+        "43",
+        "45",
+        "47",
+        "48",
+        "49",
+        "511",
+        "513",
+        "52",
+        "53",
+        "55",
+        "57",
+        "61",
+        "610",
+        "612",
+        "64",
+        "66",
+        "67",
+        "710",
+        "715",
+        "72",
+        "76",
+        "77",
+        "79",
+        "82",
+        "83",
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "n_shared_rows": 6849,
+      "n_cells": 674,
+      "n_active_grpvars": 165,
+      "delta_tempo": -0.00910245313417978,
+      "delta_rhythm": 0.008477097003847708,
+      "summary": {
+        "n_strata": 201,
+        "n_clan_pairs": 21,
+        "total_sym_pairs": 1721,
+        "total_allo_pairs": 4533,
+        "mean_sym_tempo": 0.2934999949634846,
+        "mean_allo_tempo": 0.3026024480976644,
+        "mean_sym_rhythm": 0.10849820220486951,
+        "mean_allo_rhythm": 0.10002110520102181,
+        "mean_sym_dyear": 11.857149898170885,
+        "mean_allo_dyear": 10.77688681493483,
+        "frac_strata_pos_tempo": 0.44776119402985076,
+        "frac_strata_pos_rhythm": 0.6119402985074627,
+        "equal_clan_pair_delta_tempo": -0.019424782058076625,
+        "equal_clan_pair_delta_rhythm": 0.0075532633955975766,
+        "by_class": [
+          {
+            "class": "411",
+            "n_strata": 11,
+            "n_sym_pairs": 107,
+            "n_allo_pairs": 241,
+            "delta_tempo": -0.004573579113982337,
+            "delta_rhythm": -0.0037395334365893985,
+            "frac_pos_tempo": 0.45454545454545453,
+            "frac_pos_rhythm": 0.7272727272727273
+          },
+          {
+            "class": "414",
+            "n_strata": 15,
+            "n_sym_pairs": 210,
+            "n_allo_pairs": 489,
+            "delta_tempo": 0.0031920108636716055,
+            "delta_rhythm": 0.03746435229977245,
+            "frac_pos_tempo": 0.5333333333333333,
+            "frac_pos_rhythm": 0.9333333333333333
+          },
+          {
+            "class": "42",
+            "n_strata": 15,
+            "n_sym_pairs": 202,
+            "n_allo_pairs": 622,
+            "delta_tempo": 0.0395306069661346,
+            "delta_rhythm": 0.001234343227666504,
+            "frac_pos_tempo": 0.6,
+            "frac_pos_rhythm": 0.7333333333333333
+          },
+          {
+            "class": "43",
+            "n_strata": 4,
+            "n_sym_pairs": 15,
+            "n_allo_pairs": 79,
+            "delta_tempo": 0.0949325233140293,
+            "delta_rhythm": 0.019527394345426496,
+            "frac_pos_tempo": 0.75,
+            "frac_pos_rhythm": 0.75
+          },
+          {
+            "class": "45",
+            "n_strata": 14,
+            "n_sym_pairs": 86,
+            "n_allo_pairs": 481,
+            "delta_tempo": -0.0607083491191591,
+            "delta_rhythm": -0.00792341023906174,
+            "frac_pos_tempo": 0.2857142857142857,
+            "frac_pos_rhythm": 0.5
+          },
+          {
+            "class": "48",
+            "n_strata": 3,
+            "n_sym_pairs": 27,
+            "n_allo_pairs": 17,
+            "delta_tempo": -0.02725487723643617,
+            "delta_rhythm": -0.009644900616475952,
+            "frac_pos_tempo": 0.3333333333333333,
+            "frac_pos_rhythm": 0.0
+          },
+          {
+            "class": "49",
+            "n_strata": 2,
+            "n_sym_pairs": 4,
+            "n_allo_pairs": 20,
+            "delta_tempo": 0.2007405814093993,
+            "delta_rhythm": -0.02177775570577142,
+            "frac_pos_tempo": 1.0,
+            "frac_pos_rhythm": 0.0
+          },
+          {
+            "class": "511",
+            "n_strata": 9,
+            "n_sym_pairs": 36,
+            "n_allo_pairs": 68,
+            "delta_tempo": 0.026866241661322385,
+            "delta_rhythm": 0.005083204289483969,
+            "frac_pos_tempo": 0.6666666666666666,
+            "frac_pos_rhythm": 0.5555555555555556
+          },
+          {
+            "class": "513",
+            "n_strata": 20,
+            "n_sym_pairs": 124,
+            "n_allo_pairs": 316,
+            "delta_tempo": -0.018747124862650698,
+            "delta_rhythm": 0.014344908537735051,
+            "frac_pos_tempo": 0.5,
+            "frac_pos_rhythm": 0.7
+          },
+          {
+            "class": "52",
+            "n_strata": 15,
+            "n_sym_pairs": 96,
+            "n_allo_pairs": 381,
+            "delta_tempo": -0.00769874784910531,
+            "delta_rhythm": 0.0016122614575932856,
+            "frac_pos_tempo": 0.3333333333333333,
+            "frac_pos_rhythm": 0.5333333333333333
+          },
+          {
+            "class": "53",
+            "n_strata": 8,
+            "n_sym_pairs": 34,
+            "n_allo_pairs": 185,
+            "delta_tempo": -0.07851604944302581,
+            "delta_rhythm": -0.025656424974545764,
+            "frac_pos_tempo": 0.25,
+            "frac_pos_rhythm": 0.25
+          },
+          {
+            "class": "57",
+            "n_strata": 3,
+            "n_sym_pairs": 36,
+            "n_allo_pairs": 77,
+            "delta_tempo": -0.001834277215777405,
+            "delta_rhythm": 0.003989904576954219,
+            "frac_pos_tempo": 0.6666666666666666,
+            "frac_pos_rhythm": 0.6666666666666666
+          },
+          {
+            "class": "61",
+            "n_strata": 2,
+            "n_sym_pairs": 5,
+            "n_allo_pairs": 37,
+            "delta_tempo": -0.0335757556575505,
+            "delta_rhythm": 0.04242517706443752,
+            "frac_pos_tempo": 0.0,
+            "frac_pos_rhythm": 1.0
+          },
+          {
+            "class": "610",
+            "n_strata": 6,
+            "n_sym_pairs": 25,
+            "n_allo_pairs": 89,
+            "delta_tempo": -0.008040076853886396,
+            "delta_rhythm": 0.008125377949261369,
+            "frac_pos_tempo": 0.3333333333333333,
+            "frac_pos_rhythm": 0.5
+          },
+          {
+            "class": "64",
+            "n_strata": 7,
+            "n_sym_pairs": 20,
+            "n_allo_pairs": 228,
+            "delta_tempo": -0.07574542021861812,
+            "delta_rhythm": -0.010933603911654146,
+            "frac_pos_tempo": 0.14285714285714285,
+            "frac_pos_rhythm": 0.42857142857142855
+          },
+          {
+            "class": "66",
+            "n_strata": 14,
+            "n_sym_pairs": 490,
+            "n_allo_pairs": 763,
+            "delta_tempo": -0.05897620550738778,
+            "delta_rhythm": 0.02327593818441211,
+            "frac_pos_tempo": 0.35714285714285715,
+            "frac_pos_rhythm": 0.7142857142857143
+          },
+          {
+            "class": "67",
+            "n_strata": 4,
+            "n_sym_pairs": 7,
+            "n_allo_pairs": 8,
+            "delta_tempo": -0.05506661066176406,
+            "delta_rhythm": -0.05323334978137311,
+            "frac_pos_tempo": 0.25,
+            "frac_pos_rhythm": 0.0
+          },
+          {
+            "class": "715",
+            "n_strata": 1,
+            "n_sym_pairs": 3,
+            "n_allo_pairs": 9,
+            "delta_tempo": 0.026624498178280193,
+            "delta_rhythm": -0.005676824466361058,
+            "frac_pos_tempo": 1.0,
+            "frac_pos_rhythm": 0.0
+          },
+          {
+            "class": "72",
+            "n_strata": 6,
+            "n_sym_pairs": 18,
+            "n_allo_pairs": 73,
+            "delta_tempo": 0.1103740188545551,
+            "delta_rhythm": 0.01972142849392139,
+            "frac_pos_tempo": 0.5,
+            "frac_pos_rhythm": 0.8333333333333334
+          },
+          {
+            "class": "76",
+            "n_strata": 3,
+            "n_sym_pairs": 3,
+            "n_allo_pairs": 3,
+            "delta_tempo": 0.23906080009337508,
+            "delta_rhythm": 0.01139438200834459,
+            "frac_pos_tempo": 1.0,
+            "frac_pos_rhythm": 0.6666666666666666
+          },
+          {
+            "class": "77",
+            "n_strata": 6,
+            "n_sym_pairs": 22,
+            "n_allo_pairs": 74,
+            "delta_tempo": -0.0576655864517455,
+            "delta_rhythm": -0.009892466303862667,
+            "frac_pos_tempo": 0.5,
+            "frac_pos_rhythm": 0.3333333333333333
+          },
+          {
+            "class": "79",
+            "n_strata": 6,
+            "n_sym_pairs": 27,
+            "n_allo_pairs": 108,
+            "delta_tempo": -0.05706179395414431,
+            "delta_rhythm": 0.025615508891578386,
+            "frac_pos_tempo": 0.3333333333333333,
+            "frac_pos_rhythm": 0.6666666666666666
+          },
+          {
+            "class": "82",
+            "n_strata": 1,
+            "n_sym_pairs": 24,
+            "n_allo_pairs": 3,
+            "delta_tempo": 0.06993444805612102,
+            "delta_rhythm": 0.025874137794211917,
+            "frac_pos_tempo": 1.0,
+            "frac_pos_rhythm": 1.0
+          },
+          {
+            "class": "83",
+            "n_strata": 3,
+            "n_sym_pairs": 6,
+            "n_allo_pairs": 12,
+            "delta_tempo": -0.02665677995629423,
+            "delta_rhythm": 0.0217410201018436,
+            "frac_pos_tempo": 0.0,
+            "frac_pos_rhythm": 1.0
+          },
+          {
+            "class": "85",
+            "n_strata": 6,
+            "n_sym_pairs": 6,
+            "n_allo_pairs": 41,
+            "delta_tempo": 0.09786792618799058,
+            "delta_rhythm": 0.03920631766156057,
+            "frac_pos_tempo": 0.8333333333333334,
+            "frac_pos_rhythm": 0.8333333333333334
+          },
+          {
+            "class": "86",
+            "n_strata": 1,
+            "n_sym_pairs": 44,
+            "n_allo_pairs": 4,
+            "delta_tempo": 0.18212083401378332,
+            "delta_rhythm": 0.028903225110252492,
+            "frac_pos_tempo": 1.0,
+            "frac_pos_rhythm": 1.0
+          },
+          {
+            "class": "88",
+            "n_strata": 16,
+            "n_sym_pairs": 44,
+            "n_allo_pairs": 105,
+            "delta_tempo": -0.07330187133698143,
+            "delta_rhythm": 0.021243841225310603,
+            "frac_pos_tempo": 0.3125,
+            "frac_pos_rhythm": 0.5
+          }
+        ],
+        "by_clan_pair": [
+          {
+            "clan_pair": "FP-PALI",
+            "n_strata": 11,
+            "n_sym_pairs": 68,
+            "n_allo_pairs": 95,
+            "delta_tempo": -0.060222470070322866,
+            "delta_rhythm": -0.021506736351456734
+          },
+          {
+            "clan_pair": "FP-PO",
+            "n_strata": 8,
+            "n_sym_pairs": 40,
+            "n_allo_pairs": 90,
+            "delta_tempo": -0.03682773334853294,
+            "delta_rhythm": -0.004313344625525641
+          },
+          {
+            "clan_pair": "FP-REG",
+            "n_strata": 13,
+            "n_sym_pairs": 61,
+            "n_allo_pairs": 183,
+            "delta_tempo": 0.08807606475946869,
+            "delta_rhythm": 0.01720227829871842
+          },
+          {
+            "clan_pair": "FP-RI",
+            "n_strata": 9,
+            "n_sym_pairs": 39,
+            "n_allo_pairs": 251,
+            "delta_tempo": -0.09943752190902783,
+            "delta_rhythm": 0.009673545080176642
+          },
+          {
+            "clan_pair": "FP-SH",
+            "n_strata": 19,
+            "n_sym_pairs": 121,
+            "n_allo_pairs": 620,
+            "delta_tempo": 0.002087200100030585,
+            "delta_rhythm": 0.016843520437016035
+          },
+          {
+            "clan_pair": "FP-SI",
+            "n_strata": 6,
+            "n_sym_pairs": 53,
+            "n_allo_pairs": 86,
+            "delta_tempo": -0.061129602431626184,
+            "delta_rhythm": 0.03513394745462028
+          },
+          {
+            "clan_pair": "PALI-PO",
+            "n_strata": 5,
+            "n_sym_pairs": 36,
+            "n_allo_pairs": 17,
+            "delta_tempo": -0.1341402411804204,
+            "delta_rhythm": 0.0032515602113299654
+          },
+          {
+            "clan_pair": "PALI-REG",
+            "n_strata": 8,
+            "n_sym_pairs": 63,
+            "n_allo_pairs": 112,
+            "delta_tempo": 0.034169530651626444,
+            "delta_rhythm": 0.019235497526096667
+          },
+          {
+            "clan_pair": "PALI-RI",
+            "n_strata": 9,
+            "n_sym_pairs": 31,
+            "n_allo_pairs": 159,
+            "delta_tempo": -0.01481563233378741,
+            "delta_rhythm": 0.012992484575936766
+          },
+          {
+            "clan_pair": "PALI-SH",
+            "n_strata": 21,
+            "n_sym_pairs": 161,
+            "n_allo_pairs": 347,
+            "delta_tempo": -0.00862793275859262,
+            "delta_rhythm": 0.012915673571139758
+          },
+          {
+            "clan_pair": "PALI-SI",
+            "n_strata": 5,
+            "n_sym_pairs": 38,
+            "n_allo_pairs": 23,
+            "delta_tempo": -0.10902724253490907,
+            "delta_rhythm": 0.008066154310884168
+          },
+          {
+            "clan_pair": "PO-REG",
+            "n_strata": 7,
+            "n_sym_pairs": 165,
+            "n_allo_pairs": 74,
+            "delta_tempo": 0.03672187616091706,
+            "delta_rhythm": -0.014112061691066519
+          },
+          {
+            "clan_pair": "PO-RI",
+            "n_strata": 5,
+            "n_sym_pairs": 23,
+            "n_allo_pairs": 54,
+            "delta_tempo": -0.04073412473091383,
+            "delta_rhythm": 0.010981374400337425
+          },
+          {
+            "clan_pair": "PO-SH",
+            "n_strata": 13,
+            "n_sym_pairs": 97,
+            "n_allo_pairs": 313,
+            "delta_tempo": 0.021753520257071564,
+            "delta_rhythm": 0.03214465477285363
+          },
+          {
+            "clan_pair": "PO-SI",
+            "n_strata": 4,
+            "n_sym_pairs": 53,
+            "n_allo_pairs": 40,
+            "delta_tempo": -0.008681028941777011,
+            "delta_rhythm": -0.000444952558801278
+          },
+          {
+            "clan_pair": "REG-RI",
+            "n_strata": 8,
+            "n_sym_pairs": 50,
+            "n_allo_pairs": 279,
+            "delta_tempo": 0.06519776379755116,
+            "delta_rhythm": 0.008475776622353291
+          },
+          {
+            "clan_pair": "REG-SH",
+            "n_strata": 17,
+            "n_sym_pairs": 224,
+            "n_allo_pairs": 664,
+            "delta_tempo": 0.02843641791085086,
+            "delta_rhythm": -0.004752426418852479
+          },
+          {
+            "clan_pair": "REG-SI",
+            "n_strata": 4,
+            "n_sym_pairs": 167,
+            "n_allo_pairs": 97,
+            "delta_tempo": -0.09062541280482977,
+            "delta_rhythm": -0.00578479496903563
+          },
+          {
+            "clan_pair": "RI-SH",
+            "n_strata": 14,
+            "n_sym_pairs": 61,
+            "n_allo_pairs": 628,
+            "delta_tempo": -0.06730645484952849,
+            "delta_rhythm": -0.004432557045884226
+          },
+          {
+            "clan_pair": "RI-SI",
+            "n_strata": 6,
+            "n_sym_pairs": 30,
+            "n_allo_pairs": 74,
+            "delta_tempo": -0.011659105251355176,
+            "delta_rhythm": -0.005779210778049946
+          },
+          {
+            "clan_pair": "SH-SI",
+            "n_strata": 9,
+            "n_sym_pairs": 140,
+            "n_allo_pairs": 327,
+            "delta_tempo": 0.058871706288498075,
+            "delta_rhythm": 0.032828148484758526
+          }
+        ]
+      },
+      "permutation": {
+        "n_draws": 999,
+        "seed": 20261226,
+        "tempo": {
+          "n_valid_draws": 999,
+          "p_two_sided": 0.558,
+          "null_mean": -0.0002312986285817902,
+          "null_sd": 0.01539282467203506,
+          "null_ci95": [
+            -0.028243549057597843,
+            0.02957390832017844
+          ],
+          "z_score": -0.5763175177142551
+        },
+        "rhythm": {
+          "n_valid_draws": 999,
+          "p_two_sided": 0.095,
+          "null_mean": 0.00016254329297856645,
+          "null_sd": 0.005103006102979721,
+          "null_ci95": [
+            -0.00964791846504176,
+            0.010240703125337463
+          ],
+          "z_score": 1.629344261613591
+        }
+      }
+    }
+  },
+  "verdict": {
+    "verdict": "NULL_OR_MIXED",
+    "supporting_metrics": [],
+    "primary_tempo_p": 0.142,
+    "primary_rhythm_p": 0.108
+  }
+}

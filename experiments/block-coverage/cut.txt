@@ -1,0 +1,29 @@
+original | rows 2888 | strata 84 137 | score 12.06258776 | K 15 | minimal pairs 16
+  minimum uniform 102
+  inspect 101 0 worst pair 15 0 risk 0.051027142 within .05 False
+  inspect 102 0 worst pair 15 0 risk 0.049900754 within .05 True
+  original split
+  inspect 42 40 worst pair 7 12 risk 0.049360410 within .05 True
+  minimum balanced split 82 | all passing [(40, 42), (41, 41), (42, 40), (43, 39)]
+  inspect 42 39 worst pair 7 12 risk 0.050664089 within .05 False
+  inspect 42 40 worst pair 7 12 risk 0.049360410 within .05 True
+remove25 | rows 2863 | strata 83 145 | score 12.00933332 | K 15 | minimal pairs 16
+  minimum uniform 106
+  inspect 102 0 worst pair 15 0 risk 0.053622045 within .05 False
+  inspect 105 0 worst pair 15 0 risk 0.050241407 within .05 False
+  inspect 106 0 worst pair 15 0 risk 0.049201464 within .05 True
+  original split
+  inspect 42 40 worst pair 4 17 risk 0.054239794 within .05 False
+  minimum balanced split 84 | all passing [(40, 44), (41, 43)]
+  inspect 40 43 worst pair 7 12 risk 0.050741212 within .05 False
+  inspect 41 43 worst pair 4 17 risk 0.049424391 within .05 True
+remove59 | rows 2829 | strata 83 133 | score 12.00933332 | K 15 | minimal pairs 16
+  minimum uniform 100
+  inspect 99 0 worst pair 15 0 risk 0.050612806 within .05 False
+  inspect 100 0 worst pair 15 0 risk 0.049488296 within .05 True
+  inspect 102 0 worst pair 15 0 risk 0.047313574 within .05 True
+  original split
+  inspect 42 40 worst pair 7 12 risk 0.047057711 within .05 True
+  minimum balanced split 80 | all passing [(40, 40), (41, 39)]
+  inspect 40 39 worst pair 7 12 risk 0.051128507 within .05 False
+  inspect 40 40 worst pair 7 12 risk 0.049679497 within .05 True

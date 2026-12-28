@@ -1,0 +1,65 @@
+== luck
+T-2381: chance that 3 or more of 16 fair pairs reach p <= .05: 4.3%, 4 or more: 0.7%
+  T-2381        lonely         4 or more   0.5%   3 or more   4.5%   single pairs   5.3%
+  T-2381        strangers      4 or more   0.5%   3 or more   1.5%   single pairs   3.9%
+  T-2381        real           4 or more  98.5%   3 or more  99.5%   single pairs  38.7%
+  T-2381        real thinned   4 or more  37.5%   3 or more  66.5%   single pairs  19.2%
+  T-2381        shared pauses  4 or more   3.0%   3 or more  16.0%   single pairs   9.2%
+  T-2381        split          4 or more  93.0%   3 or more  96.0%   single pairs  39.2%
+  T-2381-whole  lonely         4 or more   4.5%   3 or more  16.5%   single pairs   8.8%
+  T-2381-whole  strangers      4 or more   0.5%   3 or more   4.0%   single pairs   5.9%
+  T-2381-whole  real           4 or more 100.0%   3 or more 100.0%   single pairs  53.3%
+  T-2381-whole  real thinned   4 or more  91.5%   3 or more  97.0%   single pairs  33.4%
+  T-2381-whole  shared pauses  4 or more  29.0%   3 or more  50.0%   single pairs  17.0%
+  T-2381-whole  split          4 or more 100.0%   3 or more 100.0%   single pairs  78.2%
+== answers
+Calls the other bird follows 0.1 to 0.3 s after their end: 578 of 4123 = 14.0%; middle session 3.7%; under 3% in 14 of 32 sessions
+  B4-C4: 318 of 1157 = 27.5%   sessions 4
+  B3-C3:  45 of  174 = 25.9%   sessions 2
+  B3-C4: 147 of  632 = 23.3%   sessions 4
+  B4-C3:  26 of  144 = 18.1%   sessions 1
+  B2-C3:  10 of   93 = 10.8%   sessions 2
+  B2-B3:   3 of   64 =  4.7%   sessions 1
+  C3-C4:   7 of  173 =  4.0%   sessions 1
+  B1-C4:   8 of  295 =  2.7%   sessions 3
+  B1-B3:  10 of  480 =  2.1%   sessions 4
+  B2-C4:   1 of   83 =  1.2%   sessions 2
+  B1-C3:   2 of  239 =  0.8%   sessions 3
+  B1-B4:   1 of  481 =  0.2%   sessions 3
+  B1-B2:   0 of   63 =  0.0%   sessions 1
+  B3-B4:   0 of   45 =  0.0%   sessions 1
+== moved
+Real pairs, as they are and with one bird moved by 3 to 10 s
+  T-866, as is           sets   40  notices 80.0%  says yes 40.0%  more than chance in 100% of these  no answer   0%  middle size 0.05
+  T-866, moved           sets   40  notices  7.5%  says yes  2.5%  more than chance in 100% of these  no answer   0%  middle size -0.01
+  T-2381 simple, own code, window 36.1 s, as is: 4 or more 100.0%   3 or more 100.0%   single pairs  54.0%
+  T-2381 simple, own code, window 36.1 s, moved: 4 or more  74.0%   3 or more  90.0%   single pairs  30.2%
+  T-2381 simple, own code, window  3.0 s, as is: 4 or more 100.0%   3 or more 100.0%   single pairs  43.8%
+  T-2381 simple, own code, window  3.0 s, moved: 4 or more  26.0%   3 or more  57.0%   single pairs  16.9%
+== rests
+  lonely birds, on the whale clock   gaps  3920   over 30 s 16.3%   over 60 s  7.8%
+  tag wearers, all codas             gaps  1401   over 30 s  8.5%   over 60 s  6.6%
+  spells cut at 60 s (planned)       gaps  1123   over 30 s  2.1%   over 60 s  0.0%
+  spells cut at 600 s                gaps  1270   over 30 s  5.3%   over 60 s  3.4%
+Whales that never met, spells cut at 60 s: 62 spells, 19 tags, 13 dates, 1185 codas, 16 pairs a set
+  T-124                  sets  200  notices 12.5%  says yes  0.0%  more than chance in  72% of these  no answer   0%  middle size 1.02
+                         size from 0.74 to 1.30
+  T-178                  sets  200  notices  9.0%  says yes  4.0%  more than chance in  44% of these  no answer   0%  middle size -0.00
+                         size from -0.08 to 0.09
+  T-1027                 sets  200  notices  9.0%  says yes  0.0%  more than chance in 100% of these  no answer   0%  middle size -0.10  close starts seen 1.0%
+                         size from -1.11 to 1.83
+  T-465                  sets  100  notices  3.0%  says yes  2.0%  more than chance in  67% of these  no answer   0%  middle size 1.05
+                         size from 0.68 to 1.51
+  T-548                  sets  100  notices  3.0%  says yes  4.0%  more than chance in 100% of these  no answer   0%  middle size 1.04
+                         size from 0.65 to 1.77
+Whales that never met, spells cut at 600 s: 48 spells, 19 tags, 13 dates, 1318 codas, 16 pairs a set
+  T-124                  sets  200  notices 14.0%  says yes  0.5%  more than chance in  54% of these  no answer   0%  middle size 1.01
+                         size from 0.57 to 1.37
+  T-178                  sets  200  notices 16.0%  says yes  2.5%  more than chance in  16% of these  no answer   0%  middle size -0.02
+                         size from -0.16 to 0.12
+  T-1027                 sets  200  notices 12.0%  says yes  1.5%  more than chance in 100% of these  no answer   0%  middle size -0.06  close starts seen 2.5%
+                         size from -1.23 to 1.74
+  T-465                  sets  100  notices  2.0%  says yes  2.0%  more than chance in   0% of these  no answer   0%  middle size 1.08
+                         size from 0.71 to 1.68
+  T-548                  sets  100  notices  8.0%  says yes  5.0%  more than chance in  75% of these  no answer   0%  middle size 1.08
+                         size from 0.68 to 1.90

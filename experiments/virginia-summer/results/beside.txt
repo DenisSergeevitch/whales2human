@@ -1,0 +1,14 @@
+VAC2018-506, middle background: gate, by day -75.9 dB, July by day -73.5 dB, August by day -76.7 dB, July by night -60.3 dB, August by night -66.4 dB. Usable up to -65.9 dB
+  month 07, 1 to 15: usable 0 of 375 pieces by night, a row in 0 of 0 usable ones and in 228 of 375 louder ones
+  month 07, from 16: usable 81 of 422 pieces by night, a row in 40 of 81 usable ones and in 156 of 341 louder ones
+  month 08, 1 to 15: usable 244 of 415 pieces by night, a row in 76 of 244 usable ones and in 47 of 171 louder ones
+  month 08, from 16: usable 260 of 470 pieces by night, a row in 43 of 260 usable ones and in 30 of 210 louder ones
+  by day a row in 0 of 224 usable pieces and in 0 of 24 louder ones
+with the louder pieces too: the double click sounds in 28 of 31 nights of July, 22 of 31 nights of August, 50 of 62 in all (81%)
+  first night without: 2018-07-28. Pieces with a row a night: 07-01:19/25 07-02:16/25 07-03:18/25 07-04:11/25 07-05:16/25 07-06:16/25 07-07:9/25 07-08:17/25 07-09:16/25 07-10:12/25 07-11:18/25 07-12:22/25 07-13:12/25 07-14:12/25 07-15:14/25 07-16:15/25 07-17:21/25 07-18:8/25 07-19:10/26 07-20:15/26 07-21:22/26 07-22:14/26 07-23:19/27 07-24:22/27 07-25:17/27 07-26:6/27 07-27:11/27 07-28:2/27 07-29:8/27 07-30:4/27 07-31:2/27 08-01:8/27 08-02:7/27 08-03:4/27 08-04:7/27 08-05:7/27 08-06:9/27 08-07:15/27 08-08:6/27 08-09:8/27 08-10:13/27 08-11:11/29 08-12:7/29 08-13:9/29 08-14:3/29 08-15:9/29 08-16:4/29 08-17:7/29 08-18:4/29 08-19:5/29 08-20:5/29 08-21:3/29 08-22:3/29 08-23:1/29 08-24:8/29 08-25:2/29 08-26:7/30 08-27:5/30 08-28:5/30 08-29:5/30 08-30:4/30 08-31:5/30
+night pieces of July and August that are also in the click tables of T-2986: 63, a row in 34 of 63
+VAC2019-510 after the lifting: a row in 0 of 621 pieces, longest row 6, most double pulses in a piece 41
+VAC2019-510, June 2020 by night: a row in 28 of 116 pieces, on 19 of 29 nights
+middle loudness by night less that by day, dB, thirds of an octave around 315 400 500 630 800 1000 1250 1600 2000 2500 3150 Hz
+  July: -2.4 -1.4 +0.1 +0.4 +1.8 +3.2 +5.0 +13.5 +18.0 +12.6 +7.0
+  August: -1.4 +0.2 +1.4 +2.2 +2.9 +4.4 +6.0 +11.5 +15.2 +10.9 +5.5

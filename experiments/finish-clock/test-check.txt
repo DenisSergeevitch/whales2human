@@ -1,0 +1,5 @@
+ties, overlaps, multiple hits, exact cuts and censoring agree
+20 pair and setting splits, shared source lines 0
+post hoc exact time and three-call shape overlaps across folds 0 0
+landmarks with unique target query within their stream and shift 4980069
+direct history scans 1061 eligible truncated feature checks 540

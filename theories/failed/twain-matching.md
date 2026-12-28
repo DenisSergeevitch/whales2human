@@ -131,3 +131,7 @@ Nothing about whether they answer or match. It is a rule for method. If people o
 - The two settings changed before the plan are now named.
 
 Data and claim: McCowan, Hubbard, Walker, Sharpe, Frediani and Doyle, [S2689T](../../SOURCES.md#s2689t-twain-playback-session), CC BY 4.0.
+
+## Next-call forecast against the operator schedule
+
+26 December 2026 · @SeiOkami with Codex · [#3233](https://github.com/DenisSergeevitch/whales2human/pull/3233). The follow-up asked whether recent playback improves a forecast of Twain's next annotated call beyond her previous calling and the operator's adaptive schedule. Five starts in 116 recent-playback seconds compared with 11 in 294 matched control seconds, a reweighted difference of +0.84 percentage points with empirical tail .208. Adding playback history lost 0.465 log-score units over 676 held-forward seconds. The two forecast tests gave no positive evidence in this encounter. See the [schedule analysis, calibration and replay](../../experiments/recheck-twain-adaptive-schedule/README.md). The earlier delay-matching result is unchanged.

@@ -1,0 +1,35 @@
+METHOD (blind click count, 42 clips)
+
+Only PROTOCOL.md and clips/ were read. Code: Python, numpy, scipy, matplotlib; scripts are in work/ (final.py writes counts.csv).
+
+Signal chain
+- Sample rate read from each file (60.6 or 192 kHz). Band-pass 2-20 kHz, 4th-order Butterworth, zero phase.
+- Detection: 0.5 ms RMS envelope, peaks >= 10 dB over the local median envelope (+-0.4 s), 12 ms minimum spacing.
+- SNR = envelope peak over that median. Peak amplitude = largest absolute sample near the peak, dB re full scale.
+- Click time = strongest pulse of the click, from clip start.
+- Centroid: 1-24 kHz, 6 ms Hann window. Waveform similarity: maximum normalised cross-correlation (cc) over a 7.5 ms window.
+- IPI: strongest peak of the autocorrelation envelope, 2.0-7.5 ms, median of six variants (3 bands x 2 windows).
+  Measurable if peak strength >= 0.12 and SNR >= 15 dB. Clip ipi_ms = median over the measurable coda clicks.
+
+Protocol rules as applied
+- Coda clicks were first picked from the envelope plots and a table of pairwise cc, amplitude, centroid and IPI, then every rule was checked by script against the median of the whole assembled coda (not a running median).
+- Rhythm: 1.0 s or 2.5 x longest earlier gap. Amplitude: +-10 dB. Spectrum fails if the centroid is off by > 25 %, or cc with the coda < 0.5, or the click matches non-coda clicks better by >= 0.1 (that match being >= 0.7).
+- IPI fails if all six variants differ from the coda IPI by >= 0.1 ms and the autocorrelation envelope at the coda IPI is < 90 % of its peak. If it is >= 90 % the two IPIs were treated as not resolvable.
+- other caller: fails IPI, or fails amplitude and spectrum, or has cc >= 0.8 with a click already labelled other caller. uncertain: any other unassigned click, including one failing only one rule.
+- echo: weaker click at the same delay (+-1 ms) after at least three coda clicks (delays 4-600 ms).
+- "Other" clicks are listed across the whole clip if SNR >= 18 dB; within the coda's rhythm window also if SNR >= 10 dB and within +-10 dB of the coda. Fainter transients are not listed.
+
+Status (first that applies)
+- AMBIGUOUS: a coda click with SNR < 10 dB; another click within 20 ms of a coda click; a coda click failing only the IPI rule; or an uncertain click between the anchor and the end of the rhythm window.
+- SPLIT: an other-caller click between the first and last coda click. ECHO: an echo there. CLEAN: none of these.
+- Clicks of other callers only before the anchor or after the last coda click do not change the status.
+- N is always the best assignment. The notes give alternatives where the count could change.
+
+Manual decisions
+- Zoomed waveforms and a matched filter showed clicks hidden within 12 ms of another click. They were added by hand: coda clicks 3c7b18dc 2.606 and 954df1c5 2.614 (a scaled coda click overlays each one; it does not fit the neighbouring clicks of the regular train), and other clicks in 05988e85, 620435ef, 8cf321b2, 993ca5e5, c77b4022, de07ed3c and e9f4ed12.
+- 8ce7f2b3: 2.725 and 3.108 pass all thresholds but were set to uncertain, because with 3.464/3.640/3.810 they look like a second 5-click series.
+
+Limits
+- Thresholds not given in the protocol (18 dB listing limit, cc limits, the 90 % IPI test, the status scope) are my own choices. They were set while looking at the clips, before counts.csv was written.
+- IPI scatter within one coda is often about 0.1 ms, the size of the protocol's limit.
+- AMBIGUOUS mostly reflects the overlap and rule-conflict criteria, not doubt about N.

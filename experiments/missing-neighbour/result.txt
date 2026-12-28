@@ -1,0 +1,102 @@
+Synthetic tie, reversal, strict boundary and shared deletion passed.
+S19A rows 3933 retained 1469 out 2464 invalid records 0 included records 117
+a/b links 435 clean 420
+excluded 0 [('first tie', 2), ('missing clean link', 608), ('separate partner REC', 1), ('tie', 3)]
+excluded 1 [('first tie', 4), ('missing clean link', 588), ('separate partner REC', 2), ('tie', 4)]
+excluded 2 [('first tie', 6), ('missing clean link', 570), ('separate partner REC', 2), ('tie', 3)]
+first one-tag errors or shared flags (removed, one, both) -> tag, lines, spans, next delay
+(2, (True, True), (True, False)) ('sw091b', 2748, 2751, Decimal('10.5742'), Decimal('10.4632'), Decimal('10.5499'))
+date tag removed n errors_time order shared_time shared_order disagree
+2014-04-29 sw119a 0 84 0 0 0 0 0
+2014-04-29 sw119a 1 75 0 0 75 75 0
+2014-04-29 sw119a 2 67 0 0 67 67 0
+2014-04-29 sw119b 0 84 0 0 0 0 0
+2014-04-29 sw119b 1 75 0 0 75 75 0
+2014-04-29 sw119b 2 67 0 0 67 67 0
+per two deletions (singles, block) 2014-04-29 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 1.0), 'shared_order': (2.0, 1.0)}
+2015-03-19 sw078a 0 2 0 0 0 0 0
+2015-03-19 sw078a 1 1 0 0 1 1 0
+2015-03-19 sw078a 2 0 0 0 0 0 0
+2015-03-19 sw078b 0 2 0 0 0 0 0
+2015-03-19 sw078b 1 1 0 0 1 1 0
+2015-03-19 sw078b 2 0 0 0 0 0 0
+2015-03-31 sw090a 0 215 0 0 0 0 0
+2015-03-31 sw090a 1 187 0 0 187 187 0
+2015-03-31 sw090a 2 160 0 0 160 160 0
+2015-03-31 sw090b 0 213 0 0 0 0 0
+2015-03-31 sw090b 1 185 0 0 185 185 0
+2015-03-31 sw090b 2 160 0 0 160 160 0
+per two deletions (singles, block) 2015-03-31 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 1.0), 'shared_order': (2.0, 1.0)}
+2015-04-01 sw091a 0 61 0 0 0 0 0
+2015-04-01 sw091a 1 53 0 0 53 53 0
+2015-04-01 sw091a 2 46 0 0 46 46 0
+2015-04-01 sw091b 0 61 0 0 0 0 0
+2015-04-01 sw091b 1 53 0 0 53 53 0
+2015-04-01 sw091b 2 46 0 0 45 46 0
+per two deletions (singles, block) 2015-04-01 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 0.98913), 'shared_order': (2.0, 1.0)}
+2016-05-12 sw133a 0 8 0 0 0 0 0
+2016-05-12 sw133a 1 6 0 0 6 6 0
+2016-05-12 sw133a 2 4 0 0 4 4 0
+2016-05-12 sw133b 0 8 0 0 0 0 0
+2016-05-12 sw133b 1 6 0 0 6 6 0
+2016-05-12 sw133b 2 4 0 0 4 4 0
+per two deletions (singles, block) 2016-05-12 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 1.0), 'shared_order': (2.0, 1.0)}
+total removed 0 {'n': 738, 'time': 0, 'order': 0, 'shared_time': 0, 'shared_order': 0, 'differ': 0}
+total removed 1 {'n': 642, 'time': 0, 'order': 0, 'shared_time': 642, 'shared_order': 642, 'differ': 0}
+total removed 2 {'n': 554, 'time': 0, 'order': 0, 'shared_time': 553, 'shared_order': 554, 'differ': 0}
+gain / extra false rejections by day [('2014-04-29', Fraction(0, 1), Fraction(0, 1)), ('2015-03-19', Fraction(0, 1), Fraction(0, 1)), ('2015-03-31', Fraction(0, 1), Fraction(0, 1)), ('2015-04-01', Fraction(0, 1), Fraction(0, 1)), ('2016-05-12', Fraction(0, 1), Fraction(0, 1))]
+equal-date 0.0 0.0 omit {'2014-04-29': Fraction(0, 1), '2015-03-19': Fraction(0, 1), '2015-03-31': Fraction(0, 1), '2015-04-01': Fraction(0, 1), '2016-05-12': Fraction(0, 1)}
+withhold preference
+dialogues rows 3840 retained 1484 out 2356 invalid records 0 included records 117
+a/b links 435 clean 432
+excluded 0 [('first tie', 2), ('missing clean link', 587), ('separate partner REC', 1), ('tie', 3)]
+excluded 1 [('first tie', 4), ('missing clean link', 557), ('separate partner REC', 2), ('tie', 4)]
+excluded 2 [('first tie', 6), ('missing clean link', 529), ('separate partner REC', 2), ('tie', 3)]
+first one-tag errors or shared flags (removed, one, both) -> tag, lines, spans, next delay
+(0, (True, True), (True, True)) ('sw090a', 2292, 2293, Decimal('5.6122'), Decimal('5.6130'), Decimal('1.8312'))
+(1, (True, True), (True, True)) ('sw090b', 2398, 2400, Decimal('9.5001'), Decimal('9.4970'), Decimal('4.7505'))
+(2, (True, True), (True, False)) ('sw091b', 2784, 2787, Decimal('10.5742'), Decimal('10.4632'), Decimal('10.5499'))
+(2, (True, True), (True, True)) ('sw090b', 2397, 2400, Decimal('10.1730'), Decimal('10.1734'), Decimal('5.4269'))
+date tag removed n errors_time order shared_time shared_order disagree
+2014-04-29 sw119a 0 86 0 0 0 0 0
+2014-04-29 sw119a 1 78 0 0 78 78 0
+2014-04-29 sw119a 2 71 0 0 71 71 0
+2014-04-29 sw119b 0 86 0 0 0 0 0
+2014-04-29 sw119b 1 78 0 0 78 78 0
+2014-04-29 sw119b 2 71 0 0 71 71 0
+per two deletions (singles, block) 2014-04-29 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 1.0), 'shared_order': (2.0, 1.0)}
+2015-03-19 sw078a 0 4 0 0 0 0 0
+2015-03-19 sw078a 1 3 0 0 3 3 0
+2015-03-19 sw078a 2 2 0 0 2 2 0
+2015-03-19 sw078b 0 4 0 0 0 0 0
+2015-03-19 sw078b 1 3 0 0 3 3 0
+2015-03-19 sw078b 2 2 0 0 2 2 0
+per two deletions (singles, block) 2015-03-19 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 1.0), 'shared_order': (2.0, 1.0)}
+2015-03-31 sw090a 0 229 1 1 1 1 0
+2015-03-31 sw090a 1 204 0 0 204 204 0
+2015-03-31 sw090a 2 180 0 0 180 180 0
+2015-03-31 sw090b 0 227 1 1 1 1 0
+2015-03-31 sw090b 1 204 0 0 202 202 0
+2015-03-31 sw090b 2 183 0 0 180 180 0
+per two deletions (singles, block) 2015-03-31 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (1.990196, 0.991736), 'shared_order': (1.990196, 0.991736)}
+2015-04-01 sw091a 0 61 0 0 0 0 0
+2015-04-01 sw091a 1 53 0 0 53 53 0
+2015-04-01 sw091a 2 46 0 0 46 46 0
+2015-04-01 sw091b 0 61 0 0 0 0 0
+2015-04-01 sw091b 1 53 0 0 53 53 0
+2015-04-01 sw091b 2 46 0 0 45 46 0
+per two deletions (singles, block) 2015-04-01 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 0.98913), 'shared_order': (2.0, 1.0)}
+2016-05-12 sw133a 0 8 0 0 0 0 0
+2016-05-12 sw133a 1 6 0 0 6 6 0
+2016-05-12 sw133a 2 4 0 0 4 4 0
+2016-05-12 sw133b 0 8 0 0 0 0 0
+2016-05-12 sw133b 1 6 0 0 6 6 0
+2016-05-12 sw133b 2 4 0 0 4 4 0
+per two deletions (singles, block) 2016-05-12 {'time': (0.0, 0.0), 'order': (0.0, 0.0), 'shared_time': (2.0, 1.0), 'shared_order': (2.0, 1.0)}
+total removed 0 {'n': 774, 'time': 2, 'order': 2, 'shared_time': 2, 'shared_order': 2, 'differ': 0}
+total removed 1 {'n': 688, 'time': 0, 'order': 0, 'shared_time': 686, 'shared_order': 686, 'differ': 0}
+total removed 2 {'n': 609, 'time': 0, 'order': 0, 'shared_time': 605, 'shared_order': 606, 'differ': 0}
+gain / extra false rejections by day [('2014-04-29', Fraction(0, 1), Fraction(0, 1)), ('2015-03-19', Fraction(0, 1), Fraction(0, 1)), ('2015-03-31', Fraction(0, 1), Fraction(0, 1)), ('2015-04-01', Fraction(0, 1), Fraction(0, 1)), ('2016-05-12', Fraction(0, 1), Fraction(0, 1))]
+equal-date 0.0 0.0 omit {'2014-04-29': Fraction(0, 1), '2015-03-19': Fraction(0, 1), '2015-03-31': Fraction(0, 1), '2015-04-01': Fraction(0, 1), '2016-05-12': Fraction(0, 1)}
+withhold preference
+Direct and rank checks agree.

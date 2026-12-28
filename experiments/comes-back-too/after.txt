@@ -1,0 +1,50 @@
+
+== days
+planned: 196 cases, 97 dates, near 0.332, far 0.126, +0.206 (+0.127 to +0.318)
+families among the cases 41 ; cases in the five largest [52, 39, 21, 12, 9] ; whales in them [9, 18, 7, 8, 6]
+without family 1: 144 cases, 76 dates, near 0.353, far 0.113, +0.241 (+0.136 to +0.352)
+without family 2: 157 cases, 83 dates, near 0.316, far 0.115, +0.201 (+0.117 to +0.331)
+without family 3: 175 cases, 90 dates, near 0.326, far 0.118, +0.209 (+0.122 to +0.325)
+without the three largest: 84 cases, 52 dates, near 0.327, far 0.074, +0.253 (+0.130 to +0.385)
+families with near above far 21, below 6, equal 14
+A seen on fewer than 20 dates: 61 cases, 43 dates, near 0.323, far 0.088, +0.236 (+0.098 to +0.384)
+each whale A counts once: whales 85, near 0.430, far 0.189
+first day from Steiner: 32 cases, 20 dates, near 0.221, far 0.083, +0.138 (+0.016 to +0.275)
+first day from DBUAC: 144 cases, 71 dates, near 0.385, far 0.153, +0.231 (+0.117 to +0.354)
+first day from other sources: 24 cases, 12 dates, near 0.220, far 0.045, +0.174 (+0.027 to +0.439)
+first day to 2013: 130 cases, 63 dates, near 0.366, far 0.165, +0.201 (+0.082 to +0.321)
+2014 on: 66 cases, 34 dates, near 0.276, far 0.061, +0.215 (+0.071 to +0.413)
+later day from another source: 45 cases, 35 dates, near 0.283, far 0.149, +0.134 (+0.029 to +0.324)
+A 15 km or more away: 106 cases, 62 dates, near 0.420, far 0.179, +0.241 (+0.116 to +0.358)
+A 25 km or more away: 40 cases, 29 dates, near 0.430, far 0.068, +0.362 (+0.197 to +0.533)
+far whale photographed 0 to 1 h apart: 42 cases, 22 dates, near 0.356, far 0.167, +0.189 (-0.002 to +0.394)
+far whale photographed 1 to 4 h apart: 54 cases, 31 dates, near 0.247, far 0.108, +0.140 (-0.064 to +0.362)
+far whale photographed 4 to 24 h apart: 143 cases, 71 dates, near 0.354, far 0.127, +0.227 (+0.125 to +0.358)
+both seen on the later day with a place, near on the first: {'side by side': '174 (38%)', 'under 8 km': '182 (40%)', '8 km or more': '100 (22%)'}
+both seen on the later day with a place, far on the first: {'side by side': '66 (14%)', 'under 8 km': '220 (47%)', '8 km or more': '180 (39%)'}
+whales named there within 30 days before but not on the first day: share seen with A later 0.024
+
+== years
+planned: 419 cases, 165 dates, near 0.222, far 0.092, +0.131 (+0.089 to +0.176)
+families among the cases 114 ; cases in the five largest [75, 64, 36, 20, 17] ; whales in them [9, 18, 7, 8, 9]
+without family 1: 344 cases, 141 dates, near 0.220, far 0.087, +0.133 (+0.085 to +0.182)
+without family 2: 355 cases, 144 dates, near 0.217, far 0.087, +0.130 (+0.085 to +0.180)
+without family 3: 383 cases, 156 dates, near 0.216, far 0.092, +0.124 (+0.081 to +0.168)
+without the three largest: 244 cases, 106 dates, near 0.203, far 0.080, +0.123 (+0.063 to +0.189)
+families with near above far 43, below 16, equal 55
+A seen on fewer than 20 dates: 218 cases, 110 dates, near 0.193, far 0.077, +0.115 (+0.053 to +0.184)
+each whale A counts once: whales 198, near 0.212, far 0.098
+first day from Steiner: 141 cases, 60 dates, near 0.221, far 0.090, +0.131 (+0.037 to +0.226)
+first day from DBUAC: 255 cases, 102 dates, near 0.221, far 0.107, +0.114 (+0.075 to +0.156)
+first day from other sources: 37 cases, 17 dates, near 0.233, far 0.003, +0.230 (+0.134 to +0.333)
+first day to 2013: 226 cases, 85 dates, near 0.210, far 0.122, +0.088 (+0.039 to +0.128)
+2014 on: 193 cases, 80 dates, near 0.233, far 0.065, +0.168 (+0.098 to +0.242)
+later day from another source: 368 cases, 154 dates, near 0.191, far 0.070, +0.121 (+0.080 to +0.162)
+A 15 km or more away: 363 cases, 150 dates, near 0.229, far 0.093, +0.137 (+0.089 to +0.186)
+A 25 km or more away: 324 cases, 142 dates, near 0.194, far 0.088, +0.106 (+0.061 to +0.154)
+far whale photographed 0 to 1 h apart: 69 cases, 30 dates, near 0.255, far 0.186, +0.069 (-0.037 to +0.177)
+far whale photographed 1 to 4 h apart: 128 cases, 59 dates, near 0.183, far 0.091, +0.092 (-0.001 to +0.162)
+far whale photographed 4 to 24 h apart: 316 cases, 125 dates, near 0.237, far 0.082, +0.155 (+0.105 to +0.209)
+both seen on the later day with a place, near on the first: {'side by side': '1418 (37%)', 'under 8 km': '1646 (42%)', '8 km or more': '814 (21%)'}
+both seen on the later day with a place, far on the first: {'side by side': '964 (34%)', 'under 8 km': '1274 (45%)', '8 km or more': '598 (21%)'}
+whales named there within 30 days before or after but not on the first day: share seen with A later 0.009

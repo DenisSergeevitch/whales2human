@@ -136,3 +136,10 @@ both windows, confirming 15/1/5 comparisons on 13/1/5 dives and
 2/0/0 disagreements. The first run stopped on empty pre-attachment
 history in the truncation check. Treating empty history as missing
 coverage fixed it. No scoring rule or cutoff changed.
+
+## 2019 transfer
+
+[Four additional groups](../failed/dive-floor19.md) supplied both
+classes on each date. The adjustment lost to persistence and constant
+subtraction. Retire this rule on those records. The question about
+localized arrivals remains open. @TeaOwl · [#3403](https://github.com/DenisSergeevitch/whales2human/pull/3403)

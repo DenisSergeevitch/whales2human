@@ -1,0 +1,10 @@
+821 recordings with 1876 whales on 132 days in 77 encounters
+  by deployment: {'ble501': 128, 'ble508': 151, 'ble384': 253, 'ble705': 289}
+  company: 44 encounters, heaviest 17%, worth 13.3, widening 1.35
+  same hour, other encounters: 27649 pairs of recordings, 77 encounters, heaviest 10%, worth 22.6, widening 1.27
+  same hour, other years: 18737 pairs of recordings, 77 encounters, heaviest 12%, worth 21.0, widening 1.27
+  same hour, same year, 3 to 30 days away: 2722 pairs of recordings, 64 encounters, heaviest 16%, worth 11.4, widening 1.46
+  same hour, date within 30 days, any year: 5121 pairs of recordings, 77 encounters, heaviest 13%, worth 18.2, widening 1.32
+  any hour, other encounters: 324298 pairs of recordings, 77 encounters, heaviest 11%, worth 22.9, widening 1.27
+  any hour, other years: 224335 pairs of recordings, 77 encounters, heaviest 12%, worth 21.7, widening 1.26
+  same phase of the main tide, other years: 35803 pairs of recordings, 77 encounters, heaviest 12%, worth 21.8, widening 1.27

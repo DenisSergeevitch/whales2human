@@ -1,5 +1,7 @@
 # T-2251 · Two broad listener tests, with each date weighted by what it can tell
 
+[Follow-up to the roll recheck](../../experiments/roll-context/README.md) (#3625). Other codas were marked in 115 of 118 measurement spans. Excluding earlier neighbors alone leaves no comparison of both types within a caller role and bout. The question remains open.
+
 **In the 2014–2016 recordings, knowing what the other whales just did helps to forecast *when* a tagged whale calls next: +0.07 bits per gap on all 14 dates
 (95% +0.02 to +0.12). On the seven dates of T-866 alone the interval includes zero. The clearest part is that whales start together. *Which* coda it heard does
 not measurably help, and we can now say how large an effect could still hide.** For movement a sharper question leads back to a faint lead that T-1079 had already
@@ -166,6 +168,18 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 - Who called rests on the labels of the table.
 - Two of the 14 tags have a [wrong compass axis](../../discoveries/compass-repair.md) (the plan says three, [by mistake](../../experiments/date-weights/plan.md#notes-after-the-score-2026-12-23)).
   Only turn could suffer, and it is never the largest measure in a planned score.
+
+## Recheck of pitch and roll, 25 December 2026
+
+[PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
+
+## Recovery after a recent own call, 27 December 2026
+
+[The recovery audit](../../experiments/roll-return/README.md) matched the recent calling and movement of the wearer in the six dates above. Of 31 matched comparisons, only one followed recent own calls on both sides. Adding .024 saved the same .024 of absolute error before and after the marks in that pair. The role of recovery remains unresolved.
+
+## Posture windows counted once, 27 December 2026
+
+[#3767](https://github.com/DenisSergeevitch/whales2human/pull/3767) [rebuilt 31 comparisons](../../experiments/posture-once/README.md) from [#3721](https://github.com/DenisSergeevitch/whales2human/pull/3721). At most six pairs fit without sharing measured movement. Adding .024 after 1+1+3 helped against prior posture in every largest set. In six of 18 sets it helped just as much before the sound, and in two it helped more before. The prediction below stays open.
 
 ## What would settle the lead
 

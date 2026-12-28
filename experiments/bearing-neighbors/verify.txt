@@ -1,0 +1,3 @@
+dates matched by alternate inversion 4
+synthetic inverse checks 3360
+same file but no overlapping snapshots verified

@@ -1,0 +1,128 @@
+Edge checks passed
+Nonfinite click rows {}
+sw19_241a rows/unique/windows 168025 168025 55144 depth n/med/p90 683.000 0.526 1.209
+sw19_241b 91942 missing minutes
+secondary sw19_241b rows/unique/windows 91942 91942 53219 depth n/med/p90 676.000 0.516 1.283
+sw19_244a 0 missing clicks
+sw19_245a rows/unique/windows 63166 63166 32961 depth n/med/p90 488.000 0.254 0.946
+sw19_248a 31985 missing minutes
+secondary sw19_248a rows/unique/windows 31985 31985 25756 depth n/med/p90 316.000 0.584 1.320
+sw19_248b rows/unique/windows 261046 261046 56906 depth n/med/p90 964.000 0.361 1.016
+sw19_255b rows/unique/windows 130500 130500 36076 depth n/med/p90 512.000 0.532 1.239
+sw19_255c rows/unique/windows 105481 105481 18314 depth n/med/p90 347.000 0.559 1.470
+sw19_259a rows/unique/windows 54580 54580 15637 depth n/med/p90 210.000 0.484 1.098
+sw19_259b rows/unique/windows 155863 155863 49484 depth n/med/p90 728.000 0.299 1.021
+sw19_255b sw19_255c aligned bins, >=4, candidate bins, starts 492 16 156 4607
+original flag: starts, bins 273 7
+anchors A/B 0 16 >=4 16 original/retained max km 5.282851 5.282851
+v e h | starts, any, all
+0 0 0 | 273 7 7
+0 0 0.25 | 273 7 7
+0 0 0.5 | 273 7 7
+0 1 0 | 273 7 7
+0 1 0.25 | 273 7 7
+0 1 0.5 | 273 7 7
+0 30 0 | 273 7 7
+0 30 0.25 | 273 7 7
+0 30 0.5 | 273 7 7
+3 0 0 | 273 7 7
+3 0 0.25 | 273 7 7
+3 0 0.5 | 273 7 7
+3 1 0 | 273 7 7
+3 1 0.25 | 273 7 7
+3 1 0.5 | 273 7 7
+3 30 0 | 273 7 7
+3 30 0.25 | 273 7 7
+3 30 0.5 | 273 7 7
+6 0 0 | 273 7 7
+6 0 0.25 | 273 7 7
+6 0 0.5 | 239 7 5
+6 1 0 | 273 7 7
+6 1 0.25 | 273 7 7
+6 1 0.5 | 236 7 5
+6 30 0 | 273 7 7
+6 30 0.25 | 273 7 7
+6 30 0.5 | 62 4 1
+12 0 0 | 273 7 7
+12 0 0.25 | 203 7 3
+12 0 0.5 | 27 4 1
+12 1 0 | 273 7 7
+12 1 0.25 | 195 6 2
+12 1 0.5 | 19 4 0
+12 30 0 | 124 6 1
+12 30 0.25 | 0 0 0
+12 30 0.5 | 0 0 0
+all-start speed ceiling m/s 13.24402468
+bin, starts, primary certified, minute bound km
+1 5 5 5.021963
+2 46 46 4.938314
+3 33 33 4.922592
+4 55 55 4.878383
+5 55 55 4.793216
+6 49 49 4.782444
+7 30 30 4.868102
+leave bin: n, certified, any, all (componentwise ranges)
+min 218 218 6 6 max 268 268 6 6
+omit anchor 1 starts/any/all 273 7 7 both ends 1
+omit anchor 2 starts/any/all 273 7 7 both ends 1
+omit anchor 3 starts/any/all 273 7 7 both ends 1
+omit anchor 4 starts/any/all 273 7 7 both ends 1
+omit anchor 5 starts/any/all 273 7 7 both ends 1
+omit anchor 6 starts/any/all 273 7 7 both ends 1
+omit anchor 7 starts/any/all 273 7 7 both ends 1
+omit anchor 8 starts/any/all 273 7 7 both ends 1
+omit anchor 9 starts/any/all 273 7 7 both ends 1
+omit anchor 10 starts/any/all 273 7 7 both ends 1
+omit anchor 11 starts/any/all 273 7 7 both ends 1
+omit anchor 12 starts/any/all 273 7 7 both ends 1
+omit anchor 13 starts/any/all 273 7 7 both ends 1
+omit anchor 14 starts/any/all 273 7 7 both ends 1
+omit anchor 15 starts/any/all 273 7 7 both ends 1
+omit anchor 16 starts/any/all 273 7 7 both ends 1
+leave anchor min 273 7 7 max 273 7 7
+other anchors certify both ends 16 of 16
+sw19_241a sw19_241b aligned bins, >=4, candidate bins, starts 1254 0 611 26806
+original flag: starts, bins 0 0
+anchors A/B 27 71 >=4 0 original/retained max km 2.036191 2.036191
+v e h | starts, any, all
+0 0 0 | 0 0 0
+0 0 0.25 | 0 0 0
+0 0 0.5 | 0 0 0
+0 1 0 | 0 0 0
+0 1 0.25 | 0 0 0
+0 1 0.5 | 0 0 0
+0 30 0 | 0 0 0
+0 30 0.25 | 0 0 0
+0 30 0.5 | 0 0 0
+3 0 0 | 0 0 0
+3 0 0.25 | 0 0 0
+3 0 0.5 | 0 0 0
+3 1 0 | 0 0 0
+3 1 0.25 | 0 0 0
+3 1 0.5 | 0 0 0
+3 30 0 | 0 0 0
+3 30 0.25 | 0 0 0
+3 30 0.5 | 0 0 0
+6 0 0 | 0 0 0
+6 0 0.25 | 0 0 0
+6 0 0.5 | 0 0 0
+6 1 0 | 0 0 0
+6 1 0.25 | 0 0 0
+6 1 0.5 | 0 0 0
+6 30 0 | 0 0 0
+6 30 0.25 | 0 0 0
+6 30 0.5 | 0 0 0
+12 0 0 | 0 0 0
+12 0 0.25 | 0 0 0
+12 0 0.5 | 0 0 0
+12 1 0 | 0 0 0
+12 1 0.25 | 0 0 0
+12 1 0.5 | 0 0 0
+12 30 0 | 0 0 0
+12 30 0.25 | 0 0 0
+12 30 0.5 | 0 0 0
+all-start speed ceiling m/s none
+leave bin: n, certified, any, all (componentwise ranges)
+min 26694 0 0 0 max 26805 0 0 0
+leave anchor min 0 0 0 max 0 0 0
+other anchors certify both ends 0 of 98

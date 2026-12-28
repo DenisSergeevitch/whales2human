@@ -1,0 +1,7 @@
+# Does removing disputed SAV peaks alter the T-1622 transfer comparison?
+
+Follow [T-1622](id-peakquality.md) with the [T-3162 screens](id-bandcopy-adeondays.md) and original local quality1622 and twoarrays caches. The [pair inventory](id-bandcopy-adeongap.md) already shows AMAR384 flagged for every original BLE pair. Recheck both file roles. If geometry alone or combined leaves no pairs, stop that branch at coverage. Dropping the receiver as a prediction input would still leave its inferred labels in the comparison.
+
+Before changing training, reproduce the published full counts table and equal-budget report for raw, level and full rules where applicable. Stop on mismatch. Apply only the 18 recorder-day keys to training and test manifests. Refit both classifiers with the original equal class weights, training-only scaling and 0.5 gate. Keep all unflagged queries, dense lag searches, four-pick minimum, shifted and reversed controls and equal pick budgets unchanged. No replacement or tuning.
+
+Report directions separately and the clock screen separately. Compare query recovery, issues without recovery, hits, picks matching a different track and residual unmatched picks. Neither unmatched picks nor failed recovery are verified false source assignments. The original task requires the linked target to exist and cannot estimate open-set errors. Show dates, query-level changes and equal-budget scores. This is a cache-only refit conditional on the original four-channel references. No new audio or changes to shared inputs.

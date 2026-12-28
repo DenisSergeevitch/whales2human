@@ -1,0 +1,45 @@
+DAL trios 0 without cluster requirement 0
+5151 5133 shared clusters, meetings, attendance 0 0 0 in trio 0
+5151 6070 shared clusters, meetings, attendance 2 11 11 in trio 0
+5133 6070 shared clusters, meetings, attendance 0 0 0 in trio 0
+all trios 0 without cluster requirement 0
+5151 5133 shared clusters, meetings, attendance 0 0 0 in trio 0
+5151 6070 shared clusters, meetings, attendance 3 13 13 in trio 0
+5133 6070 shared clusters, meetings, attendance 0 0 0 in trio 0
+components by tag mask a=1 b=2 c=4 [(1, 103), (2, 9), (4, 18), (5, 14), (6, 1), (7, 3)]
+single 0 103 clear [99, 98, 97, 96]
+single 0 0 clear [0, 0, 0, 0]
+single 1 9 clear [9, 9, 9, 9]
+single 1 9 clear [9, 9, 9, 9]
+line 1459 nearest other click s 4221.4 lower bounds (m, s) at 2 then 30 s (338.7, 0.1887) (290.0, 0.1573)
+line 1460 nearest other click s 4224.4 lower bounds (m, s) at 2 then 30 s (344.6, 0.1925) (294.5, 0.1602)
+line 1461 nearest other click s 4227.6 lower bounds (m, s) at 2 then 30 s (351.1, 0.1967) (299.0, 0.1631)
+line 1462 nearest other click s 4234.0 lower bounds (m, s) at 2 then 30 s (363.4, 0.2046) (308.9, 0.1695)
+line 1463 nearest other click s 4238.1 lower bounds (m, s) at 2 then 30 s (371.5, 0.2099) (316.3, 0.1743)
+line 1464 nearest other click s 4239.7 lower bounds (m, s) at 2 then 30 s (374.6, 0.2119) (319.4, 0.1763)
+line 1465 nearest other click s 4241.1 lower bounds (m, s) at 2 then 30 s (377.5, 0.2138) (322.1, 0.178)
+line 1466 nearest other click s 4964.5 lower bounds (m, s) at 2 then 30 s (655.2, 0.3929) (607.1, 0.3619)
+line 1467 nearest other click s 4970.4 lower bounds (m, s) at 2 then 30 s (644.5, 0.386) (595.8, 0.3546)
+single 2 18 clear [18, 18, 16, 18]
+single 2 1 clear [1, 1, 1, 1]
+B 0 observed [1333, 1334, 1335]
+stage 0 pairs 0 rhythm 0 by cost []
+stage 1 pairs 72 rhythm 0 by cost []
+stage 2 pairs 3121 rhythm 317 by cost [(1, 6), (2, 311)]
+full graph nodes, edges, labelings and +/- numerator 10 7 16 1
+stage 3 pairs 3992 rhythm 373 by cost [(1, 6), (2, 313), (3, 54)]
+B 1 observed []
+stage 0 pairs 0 rhythm 0 by cost []
+stage 1 pairs 400 rhythm 65 by cost [(2, 65)]
+distinct projected starts 21 first own minus latest projected s 10297.1976
+shift -0.5 both histories 0
+shift 0.0 both histories 0
+shift 0.5 both histories 0
+stage 2 pairs 408 rhythm 65 by cost [(2, 65)]
+stage 3 pairs 4288 rhythm 525 by cost [(2, 65), (3, 426), (4, 34)]
+B 2 observed [1477, 1478, 1480, 1482, 1484, 1490]
+only history-qualified line 1477 age 18.7375 marked target False
+stage 0 pairs 0 rhythm 0 by cost []
+stage 1 pairs 450 rhythm 0 by cost []
+stage 2 pairs 1637 rhythm 183 by cost [(1, 37), (2, 146)]
+stage 3 pairs 5413 rhythm 621 by cost [(1, 37), (2, 157), (3, 427)]

@@ -1,0 +1,30 @@
+page | move | ahead | happened | own record | always the same | less error
+failed/final-buzz.md | this buzz minute is the last of the dive | rest of the dive | 52/964, mean share 0.057 | Brier 0.0358 | 0.0533 | +33%
+failed/partner-silence.md | the hunt ends | 10 min | 42/110, mean share 0.402 | Brier 0.0895 | 0.2404 | +63%
+failed/surface-buzz.md | leaves the surface | 1 min | 13/170, mean share 0.180 | Brier 0.1264 | 0.1474 | +14%
+failed/gulf-turn.md, early | up by 100 m | 6 min | 37/207, mean share 0.179 | Brier 0.1302 | 0.1468 | +11%
+failed/gulf-turn.md, later | up by 100 m | 6 min | 27/164, mean share 0.165 | Brier 0.0965 | 0.1375 | +30%
+failed/ascent-start.md | an ascent begins | 2 min | 20/268, mean share 0.106 | Brier 0.0899 | 0.0946 | +5%
+current/w02-before-crossing.md | goes below 10 m after a call | 1 min | 4/15, mean share 0.188 | Brier 0.1546 | 0.1523 | -2%
+failed/shared-foraging.md | a minute with a buzz | 1 min | 340/1964, mean share 0.173 | Brier 0.0668 | 0.1431 | +53%
+current/buzz-gap.md | no new buzz after one | 2 min | 40/118, mean share 0.430 | Brier 0.2654 | 0.2451 | -8%
+current/buzz-within.md | starts a buzz | 1 min | 1174/2874, mean share 0.408 | Log 0.4741 | 0.6762 | +30%
+failed/buzz-direction.md | starts a buzz after 3 min without | 1 min | 51/411, mean share 0.145 | Log 0.4043 | 0.4144 | +2%
+current/buzz-dive-swap.md | starts a buzz | 1 min | 903/2104, mean share 0.427 | Log 0.4820 | 0.6825 | +29%
+failed/restart-repeat.md | a buzz again, just after a restart | 1 min | 82/173, mean share 0.512 | Log 0.6992 | 0.6928 | -1%
+failed/companion-gain.md: up or down like the companion just did, 10 min | 546/1183 | wrong guesses in 100, always the usual answer 34.0
+  own clock                    14.6 | +57%
+  with the clocks mended       16.1 | +53%
+  trained on other encounters  25.3 | +26%
+  the same, as first scored    30.0 | +12%
+failed/caller-ascent.md: up by 100 m within 4 min. Log error, every date alike. Rivals: the share of the training windows, 19/425, known beforehand,
+  and the best constant for these windows, known only afterwards
+  GoM_held       12/314 on 7 dates | own 0.1071 | 0.1588, +33% | 0.1580, +32%
+  Azores         162/1592 on 26 dates | own 0.2719 | 0.3206, +15% | 0.3020, +10%
+  Mediterranean  29/261 on 4 dates | own 0.1806 | 0.2818, +36% | 0.2716, +33%
+  Kaikoura       9/134 on 5 dates | own 0.1813 | 0.2329, +22% | 0.2300, +21%
+  Norway         38/212 on 9 dates | own 1.4210 | 0.9591, -48% | 0.6094, -133%
+  Delaware       10/74 on 5 dates | own 0.8069 | 0.6659, -21% | 0.5039, -60%
+  Dominica       125/1096 on 19 dates | own 0.3189 | 0.4081, +22% | 0.3636, +12%
+  S744A          10/101 on 1 dates | own 0.3719 | 0.3489, -7% | 0.3229, -15%
+  five seas      248/2273 on 49 dates | own 0.5208 | 0.4610, -13% | 0.3969, -31%

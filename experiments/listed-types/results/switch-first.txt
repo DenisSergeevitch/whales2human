@@ -1,0 +1,6 @@
+2971 steps of 245 voices, 3164 pairs of steps, by date {'sw061': 2390, 'sw078': 122, 'sw085': 193, 'sw090': 127, 'sw091': 51, 'sw100': 103, 'sw106': 58, 'sw133': 61}
+joint change: correlation -0.043; dates equal +0.103 [+0.006, +0.212], 6/8 dates, pooled after rotation -0.007, p 0.9385
+the other voice changes +3.3 points more often when one does, rotated +4.2, p 0.6372
+same kind after a joint change: 0.176 of 323, rotated 0.147, p 0.1824
+  sw061 -0.09, sw078 +0.04, sw085 +0.20, sw090 +0.04, sw091 +0.01, sw100 -0.01, sw106 +0.38, sw133 +0.25
+names: {'named': 3737, 'not in the table': 89}

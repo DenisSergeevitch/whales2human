@@ -1,0 +1,15 @@
+303 pages, 76 authors
+current {'plan first': 40, 'no plan file': 1, 'same commit': 4}
+failed {'plan first': 241, 'outcome file first': 3, 'no plan file': 4, 'same commit': 10}
+
+A. Plan visibly first (all pages with a history)
+  current   40/ 45 = 0.889  (0.765 to 0.952)
+  failed   241/258 = 0.934  (0.897 to 0.958)
+  difference -0.045  (-0.146 to +0.050, whole authors redrawn)  p 0.7959 (folders shuffled within author)
+
+B. No numbered plan line cut after the first outcome file (plan-first pages)
+  current   39/ 40 = 0.975  (0.871 to 0.996)
+  failed   235/241 = 0.975  (0.947 to 0.989)
+  difference -0.000  (-0.066 to +0.042, whole authors redrawn)  p 1.0000 (folders shuffled within author)
+
+C. Minutes from plan to first outcome file, author dates: quartiles 4.8 7.9 14.7; under 5 minutes 78/281, negative 0

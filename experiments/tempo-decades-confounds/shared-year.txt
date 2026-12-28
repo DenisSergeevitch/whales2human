@@ -1,0 +1,80 @@
+
+Pacific clan
+  means    -4.51% per decade | p old 0.062, shared years 0.0732 | panels chosen again 0.0732, calendar years 0.1230
+  interval old -9.26 to +0.48 | by group-year -8.95 to +0.15 (60 clusters) | by calendar year -10.50 to +1.88 (21 clusters)
+  added after the first run, narrower form by group-year: -8.59 to -0.25 (60 clusters)
+  past the old 5% limit without any trend: 5.0% of shared-year orders
+  panels 7, orders 2.85e+38: FP 479,001,600, PALI 24, PO 120, REG 362,880, RI 3,628,800, SH 1,307,674,368,000, SI 120
+  medians  -2.50% per decade | p old 0.411, shared years 0.4200 | panels chosen again 0.4200, calendar years 0.3682
+
+Pacific clan, type
+  means    -3.04% per decade | p old 0.001, shared years 0.0186 | panels chosen again 0.0192, calendar years 0.0088
+  interval old -4.31 to -1.75 | by group-year -5.56 to -0.45 (60 clusters) | by calendar year -5.83 to -0.17 (21 clusters)
+  added after the first run, narrower form by group-year: -5.27 to -0.75 (60 clusters)
+  past the old 5% limit without any trend: 30.9% of shared-year orders
+  panels 277, orders 2.85e+38: FP 479,001,600, PALI 24, PO 120, REG 362,880, RI 3,628,800, SH 1,307,674,368,000, SI 120
+  medians  -2.91% per decade | p old 0.001, shared years 0.0266 | panels chosen again 0.0266, calendar years 0.0124
+
+Pacific clan, place (GAL only)
+  means    +1.28% per decade | p old 0.715, shared years 0.7412 | panels chosen again 0.7404, calendar years 0.6940
+  interval old -5.17 to +8.18 | by group-year -5.88 to +8.99 (22 clusters) | by calendar year -8.36 to +11.94 (9 clusters)
+  added after the first run, narrower form by group-year: -4.54 to +7.46 (22 clusters)
+  past the old 5% limit without any trend: 5.0% of shared-year orders
+  panels 5, orders 1.99e+08: FP 24, PO 24, REG 120, RI 24, SH 120
+  medians  +3.09% per decade | p old 0.556, shared years 0.5692 | panels chosen again 0.5504, calendar years 0.5108
+
+Pacific clan, place, type (GAL only)
+  means    +1.28% per decade | p old 0.295, shared years 0.3966 | panels chosen again 0.4418, calendar years 0.1014
+  interval old -0.78 to +3.38 | by group-year -2.08 to +4.75 (22 clusters) | by calendar year -1.30 to +3.92 (9 clusters)
+  added after the first run, narrower form by group-year: -1.40 to +4.02 (22 clusters)
+  past the old 5% limit without any trend: 9.7% of shared-year orders
+  panels 106, orders 1.99e+08: FP 24, PO 24, REG 120, RI 24, SH 120
+  medians  +1.31% per decade | p old 0.303, shared years 0.3794 | panels chosen again 0.4268, calendar years 0.1182
+
+Pacific GAL rows without place: clan, type
+  means    +1.28% per decade | p old 0.295, shared years 0.3966 | panels chosen again 0.3954, calendar years 0.1014
+  interval old -0.78 to +3.38 | by group-year -2.08 to +4.75 (22 clusters) | by calendar year -1.30 to +3.92 (9 clusters)
+  added after the first run, narrower form by group-year: -1.40 to +4.02 (22 clusters)
+  past the old 5% limit without any trend: 9.7% of shared-year orders
+  panels 106, orders 1.99e+08: FP 24, PO 24, REG 120, RI 24, SH 120
+  medians  +1.31% per decade | p old 0.303, shared years 0.3794 | panels chosen again 0.3802, calendar years 0.1182
+
+Pacific from 2000: clan, type
+  means    -4.02% per decade | p old 0.011, shared years 0.2270 | panels chosen again 0.2250, calendar years 0.3678
+  interval old -7.20 to -0.73 | by group-year -8.43 to +0.60 (29 clusters) | by calendar year -8.40 to +0.57 (11 clusters)
+  added after the first run, narrower form by group-year: -7.74 to -0.15 (29 clusters)
+  past the old 5% limit without any trend: 35.3% of shared-year orders
+  panels 145, orders 3.16e+14: FP 5,040, PALI 6, REG 24, RI 120, SH 3,628,800
+  medians  -3.58% per decade | p old 0.036, shared years 0.2956 | panels chosen again 0.2952, calendar years 0.4288
+
+Pacific from 2000: clan, place, type
+  means    -6.99% per decade | p old 0.314, shared years 0.6667 (all orders) | panels chosen again 0.3389, calendar years 0.6667
+  interval old -19.47 to +7.44 | by group-year -47.38 to +64.40 (3 clusters) | by calendar year -47.38 to +64.40 (3 clusters)
+  added after the first run, narrower form by group-year: -13.38 to -0.12 (3 clusters)
+  past the old 5% limit without any trend: 0.0% of shared-year orders
+  panels 13, orders 6: SH 6
+  medians  -5.93% per decade | p old 0.413, shared years 0.6667 (all orders) | panels chosen again 0.3875, calendar years 0.6667
+
+Dominica 1+1+3 pooled
+  means    +10.46% per decade | p old 0.227, shared years 0.2176 | panels chosen again 0.2176, calendar years 0.2176
+  interval old -4.39 to +27.62 | by group-year -9.21 to +34.39 (8 clusters) | by calendar year -9.21 to +34.39 (8 clusters)
+  added after the first run, narrower form by group-year: -4.49 to +27.75 (8 clusters)
+  past the old 5% limit without any trend: 5.0% of shared-year orders
+  panels 1, orders 4.03e+04: all 40,320
+  medians  +17.77% per decade | p old 0.238, shared years 0.2312 | panels chosen again 0.2312, calendar years 0.2312
+
+Dominica unit, 1+1+3
+  means    +13.28% per decade | p old 0.184, shared years 0.1996 | panels chosen again 0.1998, calendar years 0.1740
+  interval old -5.91 to +36.38 | by group-year -4.50 to +34.37 (22 clusters) | by calendar year -6.61 to +37.40 (8 clusters)
+  added after the first run, narrower form by group-year: -1.30 to +30.01 (22 clusters)
+  past the old 5% limit without any trend: 5.0% of shared-year orders
+  panels 5, orders 5.23e+08: A 24, F 120, J 5,040, N 6, U 6
+  medians  +22.48% per decade | p old 0.099, shared years 0.1014 | panels chosen again 0.0996, calendar years 0.0968
+
+Dominica unit, type
+  means    +13.27% per decade | p old 0.005, shared years 0.0792 | panels chosen again 0.0686, calendar years 0.0792
+  interval old +3.86 to +23.54 | by group-year -4.22 to +33.96 (26 clusters) | by calendar year -7.68 to +38.97 (8 clusters)
+  added after the first run, narrower form by group-year: -1.07 to +29.70 (26 clusters)
+  past the old 5% limit without any trend: 19.3% of shared-year orders
+  panels 43, orders 4.39e+11: A 5,040, F 120, J 5,040, N 6, U 24
+  medians  +15.19% per decade | p old 0.005, shared years 0.0358 | panels chosen again 0.0276, calendar years 0.0326

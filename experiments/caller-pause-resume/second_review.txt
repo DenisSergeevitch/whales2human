@@ -1,0 +1,12 @@
+dev rows 2368, dev cue rows 73, dev cue Y=1 0
+later rows 1574, later cue rows 47, cue Y=1 4, cue Y=0 43, dates with cue ['sw15_091', 'sw15_100', 'sw16_103', 'sw16_133']
+dev pause episodes 218, other rows 2295 with restart 308
+later pause episodes 121, other rows 1527 with restart 153
+own-coda slope -2.1678
+G later -5.3065
+  sw15_091 rows 610 cue 5 G +0.2944
+  sw15_100 rows 232 cue 9 G +0.3200
+  sw16_103 rows 344 cue 22 G -5.5808
+  sw16_133 rows 387 cue 11 G -0.3718
+  sw16_134 rows 1 cue 0 G +0.0317
+gate failed

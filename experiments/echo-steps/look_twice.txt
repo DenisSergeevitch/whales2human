@@ -1,0 +1,167 @@
+new: 296 recordings, 690 pieces of 186 of them hold a line
+
+1. Every piece
+   way                                         clicks on the list      lines   turned round, so false
+   the finder of the test                       515427 = 100 of 100       4599        803
+   looking twice                                445202 =  86 of 100       4246        321
+   as many clicks taken off by lot              445202 =  86 of 100       4009        552
+   only the strongest click in each 0.35 s      197268 =  38 of 100       3287        425
+   as many clicks taken off by lot              197268 =  38 of 100       2593        448
+
+2. By the rule of the plan (a half counts if the other half is clean)
+   the finder of the test                     false 201 of 3575 = 5.6 of 100 (3.5 to 8.1), 243 recordings; 117 recordings clean
+   looking twice                              false 33 of 3672 = 0.9 of 100 (0.5 to 1.4), 250 recordings; 122 recordings clean
+   as many clicks taken off by lot            false 156 of 3177 = 4.9 of 100 (3.1 to 7.0), 239 recordings; 114 recordings clean
+   only the strongest click in each 0.35 s    false 54 of 2564 = 2.1 of 100 (1.3 to 3.1), 240 recordings; 116 recordings clean
+   as many clicks taken off by lot            false 98 of 1830 = 5.4 of 100 (3.2 to 7.9), 217 recordings; 100 recordings clean
+
+3. The same by place: false lines, lines, clean recordings of all. The finder of the test, looking twice
+   Kauai          23 of  176 = 13.1,   5 of  13 |    1 of  205 =  0.5,   6 of  13
+   PHR A           0 of  128 =  0.0,   7 of  15 |    0 of  119 =  0.0,   8 of  15
+   PHR B north    27 of  335 =  8.1,  16 of  31 |    0 of  367 =  0.0,  19 of  31
+   PHR B south    90 of  805 = 11.2,  21 of  42 |   14 of  817 =  1.7,  21 of  42
+   Kona            1 of   72 =  1.4,   7 of  50 |    1 of   66 =  1.5,   7 of  50
+   Saipan         29 of  468 =  6.2,  21 of  80 |    9 of  498 =  1.8,  21 of  80
+   Wake east      18 of  599 =  3.0,  20 of  42 |    5 of  586 =  0.9,  20 of  42
+   Wake west       0 of  115 =  0.0,   3 of   3 |    0 of  109 =  0.0,   3 of   3
+   Howland         0 of    0 =  0.0,   0 of   2 |    0 of    0 =  0.0,   0 of   2
+   Ladd           13 of  877 =  1.5,  17 of  18 |    3 of  905 =  0.3,  17 of  18
+
+4. Every recording with five false lines or more: lines and lines turned round of the finder of the test, looking twice, as many clicks taken off by lot
+   howland_a_01_20170710_234000      279  266 |  113   81 |   36   46
+   phr_b_12_20190226_120000          135  108 |  102   75 |  134  108
+   howland_a_01_20170712_124115       87   87 |   18   15 |   87   87
+   phr_b_11_20180204_012959           40   29 |   22    5 |   22    5
+   kauai_a_05_20160721_232300          4   27 |    4   27 |    4   27
+   phr_b_16_20240226_191230            2   22 |    2   22 |    2   22
+   phr_b_13_20200119_180730          121   20 |  117    2 |   95   27
+   saipan_a_07_20170309_215500        83   20 |   83    0 |   71   21
+   hawaii_k_23_20160730_025230        14   18 |   12   17 |   12   17
+   phr_b_09_20160209_130345           56   18 |   61    0 |   53   17
+   phr_b_12_20181024_120114           18   18 |   15   11 |   15   11
+   hawaii_k_14_20130205_104115        19   16 |   19   16 |   19   16
+   kauai_a_05_20170323_045930         54   15 |   54    1 |   48   10
+   phr_b_13_20200110_071500           67   13 |   65    1 |   59   15
+   kauai_a_05_20170415_084030         24    8 |   18    0 |   15    6
+   wake_s_04_20120507_020000          87    8 |   81    1 |   74    7
+   ladd_d_03_20090801_115230          39    7 |   37    1 |   33    5
+   phr_b_11_20170921_163000           36    7 |   33    1 |   31    6
+   phr_b_12_20190315_130345           70    7 |   67    3 |   66    4
+   phr_b_12_20190504_090115           46    7 |   43    0 |   40    6
+   phr_b_09_20151210_093115           43    6 |   39    0 |   35    7
+   wake_s_03_20110328_102345          73    6 |   74    2 |   56    4
+   phr_b_10_20170301_090000           40    5 |   41    0 |   38    3
+   phr_b_13_20191019_051345           77    5 |   79    1 |   69    6
+   saipan_a_07_20161017_215715         2    5 |    2    5 |    2    6
+   all 55 recordings with a false line: none left in 17 after looking twice, in 3 by lot
+
+5. Clean recordings: lines and lines turned round of the finder of the test, looking twice
+   clean both times, 115: 3627 127, 3568 28
+   clean only after looking twice, 7: kauai_a_05_20170323_045930 54 15, 54 1; kauai_a_05_20170415_084030 24 8, 18 0; phr_a_06_20121217_094115 4 0, 5 0; phr_b_09_20160209_130345 56 18, 61 0; phr_b_10_20160928_013000 7 2, 6 1; phr_b_10_20170124_063230 12 4, 13 0; saipan_a_07_20170309_215500 83 20, 83 0
+   clean no longer, 2: kauai_a_05_20170704_120930 6 1, 5 2; saipan_a_05_20150218_141745 14 1, 11 3
+
+known: 80 recordings, 491 pieces of 80 of them hold a line
+
+1. Every piece
+   way                                         clicks on the list      lines   turned round, so false
+   the finder of the test                      1085269 = 100 of 100       6820       2579
+   looking twice                                546750 =  50 of 100       5127        746
+   as many clicks taken off by lot              546750 =  50 of 100       5046       1663
+   only the strongest click in each 0.35 s      202293 =  19 of 100       4560       1834
+   as many clicks taken off by lot              202293 =  19 of 100       3169       1553
+
+2. By the rule of the plan (a half counts if the other half is clean)
+   the finder of the test                     false 251 of 3733 = 6.7 of 100 (4.7 to 8.9), 121 recordings; 62 recordings clean
+   looking twice                              false 64 of 4089 = 1.6 of 100 (1.0 to 2.2), 130 recordings; 69 recordings clean
+   as many clicks taken off by lot            false 159 of 3072 = 5.2 of 100 (3.6 to 6.9), 117 recordings; 60 recordings clean
+   only the strongest click in each 0.35 s    false 81 of 2660 = 3.0 of 100 (1.9 to 4.4), 125 recordings; 66 recordings clean
+   as many clicks taken off by lot            false 76 of 1293 = 5.9 of 100 (3.5 to 8.6), 103 recordings; 51 recordings clean
+
+3. The same by place: false lines, lines, clean recordings of all. The finder of the test, looking twice
+   Kauai           8 of   77 = 10.4,   1 of   6 |    1 of   80 =  1.2,   1 of   6
+   PHR A           7 of  411 =  1.7,  10 of  10 |    1 of  415 =  0.2,  10 of  10
+   PHR B north    29 of  655 =  4.4,   9 of  10 |   14 of  620 =  2.3,  10 of  10
+   PHR B south    49 of  639 =  7.7,   7 of  10 |    9 of  941 =  1.0,  10 of  10
+   Kona           32 of  374 =  8.6,   7 of  10 |   25 of  382 =  6.5,   9 of  10
+   Saipan        109 of  888 = 12.3,   9 of  10 |    9 of  943 =  1.0,  10 of  10
+   Wake east      12 of  362 =  3.3,   9 of  10 |    1 of  390 =  0.3,   9 of  10
+   Wake west       5 of  327 =  1.5,  10 of  10 |    4 of  318 =  1.3,  10 of  10
+   Howland         0 of    0 =  0.0,   0 of   4 |    0 of    0 =  0.0,   0 of   4
+
+4. Every recording with five false lines or more: lines and lines turned round of the finder of the test, looking twice, as many clicks taken off by lot
+   hawaii_k_28_20180710_072000       412  342 |   43   28 |  221  208
+   kauai_a_05_20161019_101000        350  274 |  107   81 |  170  163
+   kauai_a_05_20161116_075700        290  265 |  124   67 |  109  112
+   howland_a_01_20180117_104115      252  252 |    0    0 |    0    0
+   kauai_a_05_20170216_211930        282  234 |  134   72 |  105  109
+   howland_a_01_20171214_053230      224  224 |   24   39 |  197  195
+   kauai_a_05_20161114_172700        246  204 |  135   76 |  121  127
+   kauai_a_05_20161028_162500        194  153 |  154   56 |  106  119
+   howland_a_01_20170829_043000      108  108 |   99  103 |  108  108
+   howland_a_01_20171105_111230      108  108 |   98  102 |  108  108
+   wake_s_05_20150503_100000          18   56 |   18   56 |   18   56
+   phr_b_16_20240617_152000          141   40 |  140    2 |  124   36
+   saipan_a_05_20140726_150900       139   35 |  124    2 |  105   39
+   phr_b_16_20240826_053345          126   33 |  118    1 |  115   25
+   phr_b_15_20230312_144500          119   30 |  104    4 |  109   46
+   saipan_a_06_20150707_024945       162   25 |  140    0 |  111   36
+   phr_b_09_20160715_123230           82   21 |   62    8 |   43   14
+   saipan_a_03_20121203_190600       138   21 |  133    2 |  118   24
+   saipan_a_05_20141115_042500       126   15 |  104    0 |  102   17
+   phr_b_16_20240105_075000          173   11 |  179    0 |  150    9
+   saipan_a_06_20150722_072915        99   11 |  104    1 |   75   15
+   hawaii_k_16_20140125_124845        40    9 |   38    4 |   40    6
+   saipan_a_05_20140922_183600        85    9 |   89    3 |   77    4
+   kauai_a_05_20170412_111530         77    8 |   80    1 |   68    7
+   wake_s_04_20121111_163345          69    8 |   65    1 |   65    5
+   hawaii_k_27_20180206_101849        29    7 |   26    4 |   24    8
+   hawaii_k_31_20191029_085845        90    7 |   85    4 |   83    6
+   phr_b_13_20200501_124500          108    7 |  108    0 |   98    5
+   phr_b_08_20141006_084230          136    6 |  137    1 |  118    3
+   saipan_a_07_20170314_111630        43    6 |   38    1 |   39    6
+   hawaii_k_27_20171126_163615        54    5 |   51    5 |   50    5
+   all 53 recordings with a false line: none left in 18 after looking twice, in 3 by lot
+
+5. Clean recordings: lines and lines turned round of the finder of the test, looking twice
+   clean both times, 62: 3660 184, 3579 41
+   clean only after looking twice, 7: hawaii_k_16_20140125_124845 40 9, 38 4; hawaii_k_27_20180206_101849 29 7, 26 4; phr_b_09_20160715_123230 82 21, 62 8; phr_b_15_20230312_144500 119 30, 104 4; phr_b_16_20240617_152000 141 40, 140 2; phr_b_16_20240826_053345 126 33, 118 1; saipan_a_05_20140726_150900 139 35, 124 2
+   clean no longer, 0: none
+
+lot: 50 recordings, 10 pieces of 4 of them hold a line
+
+1. Every piece
+   way                                         clicks on the list      lines   turned round, so false
+   the finder of the test                        14760 = 100 of 100        114         61
+   looking twice                                  8649 =  59 of 100         95         36
+   as many clicks taken off by lot                8649 =  59 of 100         87         46
+   only the strongest click in each 0.35 s        4236 =  29 of 100         76         43
+   as many clicks taken off by lot                4236 =  29 of 100         60         39
+
+2. By the rule of the plan (a half counts if the other half is clean)
+   the finder of the test                     false 0 of 22 = 0.0 of 100 (0.0 to 0.0), 2 recordings; 1 recordings clean
+   looking twice                              false 6 of 45 = 13.3 of 100 (0.0 to 26.1), 3 recordings; 2 recordings clean
+   as many clicks taken off by lot            false 0 of 22 = 0.0 of 100 (0.0 to 0.0), 2 recordings; 1 recordings clean
+   only the strongest click in each 0.35 s    false 0 of 14 = 0.0 of 100 (0.0 to 0.0), 2 recordings; 1 recordings clean
+   as many clicks taken off by lot            false 0 of 18 = 0.0 of 100 (0.0 to 0.0), 2 recordings; 1 recordings clean
+
+3. The same by place: false lines, lines, clean recordings of all. The finder of the test, looking twice
+   Kauai           0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   PHR A           0 of    0 =  0.0,   0 of   5 |    6 of   23 = 26.1,   1 of   5
+   PHR B north     0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   PHR B south     0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   Kona            0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   Saipan          0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   Wake east       0 of   22 =  0.0,   1 of   5 |    0 of   22 =  0.0,   1 of   5
+   Wake west       0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   Howland         0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+   Ladd            0 of    0 =  0.0,   0 of   5 |    0 of    0 =  0.0,   0 of   5
+
+4. Every recording with five false lines or more: lines and lines turned round of the finder of the test, looking twice, as many clicks taken off by lot
+   phr_a_05_20110817_025714           64   34 |   45    9 |   37   19
+   howland_a_01_20170816_180730       27   27 |   27   27 |   27   27
+   all 2 recordings with a false line: none left in 0 after looking twice, in 0 by lot
+
+5. Clean recordings: lines and lines turned round of the finder of the test, looking twice
+   clean both times, 1: 22 0, 22 0
+   clean only after looking twice, 1: phr_a_05_20110817_025714 64 34, 45 9
+   clean no longer, 0: none

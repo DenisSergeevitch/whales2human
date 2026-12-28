@@ -1,0 +1,79 @@
+reference 462 excluded {'outside': 21, 'multiple': 5, 'surface': 13, 'roles': 223, 'competing': 4, 'gaps': 1, 'coverage': 3}
+clicks A B 997 999
+unequal A/B (B count minus A) [(2228, 2516, 1), (2714, 2784, 1), (2789, 2719, -1), (3419, 3514, 1)]
+matched scores B A rotatedB absSpeedB
+reject 2067/2353 0.0000 0.3333 0.0000 0.6667 controls 2063,2071,2073
+reject 2075/2361 1.0000 0.7500 1.0000 0.0000 controls 2063,2065,2069,2071
+reject 2101/2387 unsupported controls -
+reject 2102/2388 unsupported controls -
+reject 2103/2389 unsupported controls -
+reject 2105/2391 unsupported controls -
+reject 2107/2393 unsupported controls -
+reject 2109/2395 unsupported controls -
+reject 2166/2451 1.0000 0.1429 1.0000 0.5714 controls 2154,2155,2156,2157,2162,2163,2164
+reject 2167/2452 1.0000 0.3333 0.3333 0.6667 controls 2152,2153,2165
+reject 2168/2453 0.3333 0.3333 1.0000 0.6667 controls 2152,2153,2165
+reject 2169/2454 1.0000 0.6667 0.6667 1.0000 controls 2152,2153,2165
+reject 2219/2507 unsupported controls -
+reject 2228/2516 unsupported controls -
+reject 2267/2555 unsupported controls -
+reject 2268/2556 unsupported controls -
+reject 2279/2567 1.0000 1.0000 1.0000 0.0000 controls 2282
+reject 2392/2106 unsupported controls -
+reject 2396/2110 unsupported controls -
+reject 2398/2112 unsupported controls -
+reject 2476/2188 unsupported controls -
+reject 2552/2264 unsupported controls -
+reject 2702/2772 0.0000 1.0000 1.0000 0.0000 controls 2705
+reject 2714/2784 0.0000 0.0000 0.0000 1.0000 controls 2717
+reject 2715/2785 unsupported controls -
+reject 2746/2655 unsupported controls -
+reject 2760/2669 unsupported controls -
+reject 2783/2713 unsupported controls -
+reject 2788/2718 0.0000 1.0000 0.0000 0.0000 controls 2791
+reject 2789/2719 0.0000 0.0000 0.0000 0.0000 controls 2792
+reject 2802/2732 unsupported controls -
+reject 3419/3514 unsupported controls -
+reject 3421/3516 unsupported controls -
+reject 3424/3519 unsupported controls -
+reject 3444/3538 unsupported controls -
+reject 3447/3541 1.0000 0.0000 1.0000 0.0000 controls 3451
+reject 3449/3543 unsupported controls -
+reject 3467/3561 0.0000 1.0000 0.0000 0.0000 controls 3470,3475,3477,3478
+reject 3468/3562 unsupported controls -
+reject 3469/3563 0.3333 1.0000 0.6667 1.0000 controls 3475,3477,3478
+reject 3471/3565 0.6667 1.0000 0.6667 0.0000 controls 3475,3477,3478
+reject 3472/3566 0.7500 1.0000 0.2500 0.5000 controls 3470,3475,3477,3478
+reject 3473/3567 0.2500 0.2500 0.0000 1.0000 controls 3470,3475,3477,3478
+reject 3474/3568 0.0000 0.3333 0.0000 0.6667 controls 3470,3477,3478
+reject 3476/3570 0.0000 0.0000 0.5000 1.0000 controls 3470,3478
+2014-04-29 pass/reject/supported 20 14 8 0.3750 0.5729 0.3854 0.5208
+2015-03-19 pass/reject/supported 3 0 0 unsupported
+2015-03-31 pass/reject/supported 76 22 7 0.7619 0.5085 0.7143 0.5102
+2015-04-01 pass/reject/supported 48 9 4 0.0000 0.5000 0.2500 0.2500
+group 090 11 0.4848 0.5054 0.5455 0.4156 omit 0.3750 0.5729 0.3854 0.5208
+group 119 8 0.3750 0.5729 0.3854 0.5208 omit 0.4848 0.5054 0.5455 0.4156
+equal groups 0.4299 0.5392 0.4654 0.4682
+direction only scores B A rotatedB absSpeedB
+2014-04-29 pass/reject/supported 20 14 14 0.4643 0.4762 0.5000 0.5000
+2015-03-19 pass/reject/supported 3 0 0 unsupported
+2015-03-31 pass/reject/supported 76 22 22 0.5037 0.3018 0.4714 0.4589
+2015-04-01 pass/reject/supported 48 9 9 0.2609 0.3254 0.4155 0.3418
+group 090 31 0.4332 0.3087 0.4552 0.4249 omit 0.4643 0.4762 0.5000 0.5000
+group 119 14 0.4643 0.4762 0.5000 0.5000 omit 0.4332 0.3087 0.4552 0.4249
+equal groups 0.4487 0.3924 0.4776 0.4625
+stable scores B A rotatedB absSpeedB
+2014-04-29 pass/reject/supported 20 14 8 0.3750 0.5729 0.3854 0.5208
+2015-03-19 pass/reject/supported 0 0 0 unsupported
+2015-03-31 pass/reject/supported 0 0 0 unsupported
+2015-04-01 pass/reject/supported 0 0 0 unsupported
+group 119 8 0.3750 0.5729 0.3854 0.5208 omit unsupported
+equal groups 0.3750 0.5729 0.3854 0.5208
+isolated scores B A rotatedB absSpeedB
+2014-04-29 pass/reject/supported 16 9 7 0.2857 0.6548 0.2976 0.5952
+2015-03-19 pass/reject/supported 3 0 0 unsupported
+2015-03-31 pass/reject/supported 44 14 4 0.8333 0.3690 0.7500 0.7262
+2015-04-01 pass/reject/supported 36 4 2 0.0000 0.5000 0.5000 0.0000
+group 090 6 0.5556 0.4127 0.6667 0.4841 omit 0.2857 0.6548 0.2976 0.5952
+group 119 7 0.2857 0.6548 0.2976 0.5952 omit 0.5556 0.4127 0.6667 0.4841
+equal groups 0.4206 0.5337 0.4821 0.5397

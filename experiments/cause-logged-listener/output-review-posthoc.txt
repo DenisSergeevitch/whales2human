@@ -1,0 +1,126 @@
+A. The plan's rules on the other same-day S19A pairs
+  pair                   clock, s                       exact shared codas on it   direction eligible logged not logged
+  sw14_106a/106b  -12898.000 written tag-on times               0   106a->106b    0    0    0
+  sw14_106a/106b  -12898.000 written tag-on times               0   106b->106a    0    0    0
+  sw14_114a/114b   -4286.000 written tag-on times               0   114a->114b    0    0    0
+  sw14_114a/114b   -4286.000 written tag-on times               0   114b->114a    0    0    0
+  sw15_078a/078b   -1224.218 through sw15_078c                  0   078a->078b    0    0    0
+  sw15_078a/078b   -1224.218 through sw15_078c                  0   078b->078a    0    0    0
+  sw15_078b/078c   -1242.620 shared codas                       4   078b->078c    7    0    7
+      not logged: 1 bout, listener at 627 to 635 m, depth gap 366 to 390 m, silent stretch of the listener's table 20268 to 20268 s, nearest listed coda 9958 to 9978 s away
+  sw15_078b/078c   -1242.620 shared codas                       4   078c->078b    0    0    0
+  sw15_100a/100b   -2751.000 written tag-on times               0   100a->100b   13    0   13
+      not logged: 1 bout, listener at 662 to 679 m, depth gap 542 to 633 m, silent stretch of the listener's table 9774 to 9774 s, nearest listed coda 2532 to 2598 s away
+      clock moved by -3600 s: eligible 13, logged 0
+      clock moved by +3600 s: eligible 13, logged 0
+  sw15_100a/100b   -2751.000 written tag-on times               0   100b->100a    0    0    0
+  sw16_133a/133b    -109.238 shared codas, estimated here       9   133a->133b    3    3    0
+  sw16_133a/133b    -109.238 shared codas, estimated here       9   133b->133a    0    0    0
+  total: eligible 23, logged 3, not logged 20
+  depth gap, m, median: 1.35 for the 160 planned eligible calls, 559 for these 20 not logged; SMD if pooled -6.9
+  Listener's own coda within 10 s after these 20: 0 (not interpreted)
+
+B. Calls without a copy on the four planned pairs, not credited to both wearers
+  all 182: {'shallow': 60, 'outside record': 107, 'listener margin': 1, 'caller margin': 14}
+  where the listener was               outside record  listener margin  caller margin  shallow gate
+  no tag yet, before its record starts             68              0              0              0
+  tag not yet on its whale (labels)                 5              0              0              0
+  tag off the whale again                           0              0              0              0
+  shallower than 2 m                                8              1             14             60
+  2 to 200 m                                        0              0              0              0
+  200 m or deeper                                  26              0              0              0
+  both whales at 5 m or deeper: 26, all outside the listener's record: True; 3 bouts, by listener {'sw15_078a': 14, 'sw15_090b': 1, 'sw15_091a': 11}
+    listener at 383 to 888 m, depth gap 300 to 522 m, nearest listed coda 2380 to 14941 s away
+  the 60 lost to the 5 m gate, by the silent stretch of the listener's table around the call
+    sw14_119b:   1 calls in a stretch of 500 s
+    sw15_078a:   5 calls in a stretch of 5293 s
+    sw15_078c:   1 calls in a stretch of 12 s
+    sw15_078c:   4 calls in a stretch of 13 s
+    sw15_078c:   4 calls in a stretch of 31 s
+    sw15_078c:   9 calls in a stretch of 48 s
+    sw15_078c:  21 calls in a stretch of 20268 s
+    sw15_090a:   3 calls in a stretch of 2777 s
+    sw15_091b:  12 calls in a stretch of 7015 s
+    longer than 600 s: 41 of 60
+
+C. The calls lost to the 5 m gate
+  both whales shallower than 5 m    48, copy  16, no copy  32
+  only the listener shallower       31, copy   3, no copy  28
+  only the caller shallower          1, copy   1, no copy   0
+  without a copy: listener no deeper than 1.53 m, caller down to 19.2 m
+  both at    1 m or deeper: 173 of 177 have a copy
+  both at  1.5 m or deeper: 170 of 171 have a copy
+  both at    2 m or deeper: 168 of 168 have a copy
+  both at    3 m or deeper: 164 of 164 have a copy
+  both at    5 m or deeper: 160 of 160 have a copy
+  both at   10 m or deeper: 126 of 126 have a copy
+
+D. Any other-voice row within 1 s of the arrival moved by +-30, +-60, +-90 s
+  all wearer codas   n 497  6.3%
+  eligible calls     n 160  10.5%
+
+E. The 42 eligible calls without a strict copy
+  42 calls: {'same click count': 36, 'more clicks': 3, 'fewer clicks': 3}
+  same click count, number of intervals off by more than 2 ms: {1: 15, 2: 16, 3: 3, 4: 2}
+  clicks of the shorter row that line up within 20 ms: 217 of 220; calls with every one: 39, with one short: 3, more: 0
+
+F. Strict exposure and the listener's own calling
+  planned flag (counts codas started up to 1 s after the call)
+    flagged 41 of 160, SMD -0.232
+    flag 0: logged 5/91, not 3/28
+    flag 1: logged 23/27, not 14/14
+    raw difference -0.167 = -0.088 from a different share of flagged calls (53%) -0.079 within flag classes
+  flag limited to codas started by the end of the call
+    flagged 33 of 160, SMD -0.330
+    flag 0: logged 12/98, not 4/29
+    flag 1: logged 16/20, not 13/13
+    raw difference -0.167 = -0.108 from a different share of flagged calls (64%) -0.060 within flag classes
+  flagged only by a coda started after the call: 8 (7 logged), of which followed by a listener coda within 10 s: 8
+  adjusted difference of the plan (all eight covariates): -0.095, 57% of the raw one
+
+G. Strict exposure, both directions of an exchange resampled together (gaps of 60 s or less on one clock)
+  bouts by direction 19, joined exchanges 14, by date {'2014-04-29': 3, '2015-03-31': 9, '2015-04-01': 2}
+  gap SMD                  -0.426  [-0.840, +0.348]
+  placebo difference       -0.077  [-0.220, +0.024]
+  raw response difference  -0.167  [-0.346, +0.008]
+
+H. Wearer codas by date
+  2014-04-29: 113, credited to both wearers 74, eligible 34
+  2015-03-19: 92, credited to both wearers 0, eligible 0
+  2015-03-31: 182, credited to both wearers 16, eligible 91
+  2015-04-01: 110, credited to both wearers 12, eligible 35
+  102 double credits are 51 calls counted from both sides
+
+I. One definition on all ten same-day pairs: a wearer coda not credited to both wearers, no other-voice row within 1 s
+   on the listener's tag, both whales at 5 m or deeper, at any eligibility step. A call counts once per listener's tag.
+  caller -> listener       calls  no copy  bouts   under 100 m  100 to 300 m  300 m or more   listener, m    nearest row, s   by step
+  sw14_119a -> sw14_119b    18       0
+  sw14_119b -> sw14_119a    16       0
+  sw15_078a -> sw15_078c     0       0
+  sw15_078c -> sw15_078a    17      14      1           0            0            14     589 to 623   14200 to 14317   {'outside record': 14}
+  sw15_090a -> sw15_090b    75       1      1           0            0             1     888 to 888     2380 to 2380   {'outside record': 1}
+  sw15_090b -> sw15_090a    19       0
+  sw15_091a -> sw15_091b    30       0
+  sw15_091b -> sw15_091a    43      11      1           0            0            11     383 to 429   14888 to 14941   {'outside record': 11}
+  sw14_106a -> sw14_106b     3       3      2           0            2             1       6 to 362    9222 to 23444   {'outside record': 3}
+  sw14_106b -> sw14_106a     0       0
+  sw14_114a -> sw14_114b     1       1      1           0            1             0     550 to 550     2083 to 2083   {'caller margin': 1}
+  sw14_114b -> sw14_114a    16      16      4           0            6            10       8 to 620    2083 to 16173   {'outside record': 16}
+  sw15_078a -> sw15_078b     4       4      1           4            0             0       13 to 14     4222 to 4237   {'caller margin': 4}
+  sw15_078b -> sw15_078a     9       9      2           0            0             9     612 to 831     4222 to 4971   {'outside record': 9}
+  sw15_078b -> sw15_078c     9       9      2           0            0             9     627 to 905     9229 to 9978   {'eligible': 7, 'caller margin': 2}
+  sw15_078c -> sw15_078b     3       3      1           3            0             0       21 to 21           4 to 9   {'listener margin': 3}
+  sw15_100a -> sw15_100b    23      23      2          10            0            13     112 to 679     2532 to 3290   {'caller margin': 10, 'eligible': 13}
+  sw15_100b -> sw15_100a    18      18      1           0            0            18     533 to 600     6507 to 6607   {'outside record': 18}
+  sw16_133a -> sw16_133b     4       0
+  sw16_133b -> sw16_133a     0       0
+  four planned pairs     26 calls: under 100 m apart in depth 0, 100 to 300 m 0, 300 m or more 26
+  six other pairs        86 calls: under 100 m apart in depth 17, 100 to 300 m 9, 300 m or more 60
+  all ten               112 calls: under 100 m apart in depth 17, 100 to 300 m 9, 300 m or more 86
+  103 different calls, 19 bouts by direction
+  with a listed coda on the listener's tag within 60 s: 3, within 600 s: 3
+  not counted, because one of the two tags had come off its whale (tools/s06.py): {'sw14_106a -> sw14_106b': 25, 'sw14_106b -> sw14_106a': 35, 'sw15_078c -> sw15_078b': 14, 'sw15_100b -> sw15_100a': 11, 'sw16_133a -> sw16_133b': 17}
+  The calls under 100 m apart in depth, by bout
+    sw15_078a -> sw15_078b: 4 calls, listener at 13 to 14 m, caller at 68 to 85 m, depth gap 55 to 71 m, nearest listed coda 4221.8 to 4236.6 s away, step {'caller margin': 4}
+    sw15_078c -> sw15_078b: 3 calls, listener at 21 to 21 m, caller at 9 to 11 m, depth gap 10 to 12 m, nearest listed coda 4.0 to 8.7 s away, step {'listener margin': 3}
+    sw15_100a -> sw15_100b: 10 calls, listener at 112 to 161 m, caller at 157 to 200 m, depth gap 3 to 88 m, nearest listed coda 3254.3 to 3289.7 s away, step {'caller margin': 10}
