@@ -1,0 +1,5 @@
+Training: 3043 Dominica calls on 14 tags, 48 of three clicks
+Dominica as recorded, full against none: 0.064527 against 0.114970 s, gain +43.88% (+24.59 to +60.88), better on 13 of 14 dates
+Dominica as recorded, full against tempo: 0.064527 against 0.068513 s, gain +5.82% (+0.30 to +13.75), better on 11 of 14 dates
+Dominica shuffled, full against none: 0.098074 against 0.096043 s, gain -2.12% (-3.16 to -1.09), better on 3 of 14 dates
+Dominica shuffled, full against tempo: 0.098074 against 0.098646 s, gain +0.58% (-0.39 to +1.40), better on 11 of 14 dates

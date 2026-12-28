@@ -1,0 +1,111 @@
+Training: 3043 Dominica calls on 14 tags, 48 of three clicks
+
+== S02 Pacific: 23917 eligible calls on 256 dates
+Full against no opening: 0.362224 against 0.323647 s, gain -11.92% (-14.30 to -9.78), better on 32 of 221 dates
+Full against tempo: 0.362224 against 0.362193 s, gain -0.01% (-1.11 to +1.09), better on 89 of 221 dates
+DECISION FAILED
+1. Full against local, no opening: 0.362224 against 0.267218 s, gain -35.55% (-38.99 to -32.04), better on 27 of 221 dates
+1. Local full against local, no opening: 0.242646 against 0.267218 s, gain +9.20% (+5.90 to +12.33), better on 144 of 221 dates
+1. Local full against no opening: 0.242646 against 0.323647 s, gain +25.03% (+21.45 to +28.26), better on 153 of 221 dates
+2. Openings moved, against no opening: 0.351728 against 0.323647 s, gain -8.68%, better on 16 of 221 dates
+3. Without three clicks, no opening: 0.370976 against 0.327131 s, gain -13.40%, better on 22 of 208 dates
+3. Without three clicks, tempo: 0.370976 against 0.377524 s, gain +1.73%, better on 102 of 208 dates
+3. Five clicks or more, no opening: 0.441264 against 0.386133 s, gain -14.28%, better on 20 of 198 dates
+3. Five clicks or more, tempo: 0.441264 against 0.449400 s, gain +1.81%, better on 96 of 198 dates
+4. clan #N/A, 642 calls, no opening: 0.364735 against 0.312398 s, gain -16.75%, better on 7 of 29 dates
+4. clan #N/A, tempo: 0.364735 against 0.368770 s, gain +1.09%, better on 12 of 29 dates
+4. clan FP, 2533 calls, no opening: 0.473013 against 0.437474 s, gain -8.12%, better on 3 of 26 dates
+4. clan FP, tempo: 0.473013 against 0.495124 s, gain +4.47%, better on 17 of 26 dates
+4. clan PALI, 2108 calls, no opening: 0.196331 against 0.137965 s, gain -42.31%, better on 0 of 15 dates
+4. clan PALI, tempo: 0.196331 against 0.199022 s, gain +1.35%, better on 8 of 15 dates
+4. clan PO, 2072 calls, no opening: 0.441336 against 0.376355 s, gain -17.27%, better on 0 of 15 dates
+4. clan PO, tempo: 0.441336 against 0.431307 s, gain -2.33%, better on 4 of 15 dates
+4. clan REG, 8285 calls, no opening: 0.453690 against 0.425796 s, gain -6.55%, better on 3 of 50 dates
+4. clan REG, tempo: 0.453690 against 0.454239 s, gain +0.12%, better on 20 of 50 dates
+4. clan RI, 1759 calls, no opening: 0.234835 against 0.164059 s, gain -43.14%, better on 4 of 19 dates
+4. clan RI, tempo: 0.234835 against 0.216372 s, gain -8.53%, better on 3 of 19 dates
+4. clan SH, 5257 calls, no opening: 0.273603 against 0.251353 s, gain -8.85%, better on 15 of 51 dates
+4. clan SH, tempo: 0.273603 against 0.265131 s, gain -3.20%, better on 14 of 51 dates
+4. clan SI, 1261 calls, no opening: 0.406918 against 0.384469 s, gain -5.84%, better on 0 of 16 dates
+4. clan SI, tempo: 0.406918 against 0.417336 s, gain +2.50%, better on 11 of 16 dates
+4. area BAK, 276 calls, no opening: 0.364933 against 0.322068 s, gain -13.31%, better on 0 of 3 dates
+4. area BAK, tempo: 0.364933 against 0.358669 s, gain -1.75%, better on 0 of 3 dates
+4. area CHL_N, 5526 calls, no opening: 0.342650 against 0.298605 s, gain -14.75%, better on 1 of 12 dates
+4. area CHL_N, tempo: 0.342650 against 0.362443 s, gain +5.46%, better on 7 of 12 dates
+4. area ECU, 779 calls, no opening: 0.347105 against 0.325615 s, gain -6.60%, better on 2 of 9 dates
+4. area ECU, tempo: 0.347105 against 0.340141 s, gain -2.05%, better on 3 of 9 dates
+4. area ESP, 263 calls, no opening: 0.194645 against 0.101809 s, gain -91.19%, better on 0 of 5 dates
+4. area ESP, tempo: 0.194645 against 0.185571 s, gain -4.89%, better on 1 of 5 dates
+4. area GAL, 10862 calls, no opening: 0.407048 against 0.374491 s, gain -8.69%, better on 16 of 117 dates
+4. area GAL, tempo: 0.407048 against 0.404071 s, gain -0.74%, better on 47 of 117 dates
+4. area JPN_Ku, 833 calls, no opening: 0.234228 against 0.108090 s, gain -116.70%, better on 0 of 13 dates
+4. area JPN_Ku, tempo: 0.234228 against 0.209010 s, gain -12.07%, better on 0 of 13 dates
+4. area JPN_Og, 942 calls, no opening: 0.276927 against 0.264166 s, gain -4.83%, better on 4 of 14 dates
+4. area JPN_Og, tempo: 0.276927 against 0.299005 s, gain +7.38%, better on 10 of 14 dates
+4. area KIR, 510 calls, no opening: 0.244576 against 0.234512 s, gain -4.29%, better on 1 of 3 dates
+4. area KIR, tempo: 0.244576 against 0.185509 s, gain -31.84%, better on 0 of 3 dates
+4. area MNP, 178 calls, no opening: 0.312503 against 0.234671 s, gain -33.17%, better on 0 of 4 dates
+4. area MNP, tempo: 0.312503 against 0.326572 s, gain +4.31%, better on 2 of 4 dates
+4. area NZL_S, 121 calls, no opening: 0.392157 against 0.393710 s, gain +0.39%, better on 2 of 5 dates
+4. area NZL_S, tempo: 0.392157 against 0.394836 s, gain +0.68%, better on 2 of 5 dates
+4. area PER, 672 calls, no opening: 0.364608 against 0.327741 s, gain -11.25%, better on 1 of 6 dates
+4. area PER, tempo: 0.364608 against 0.368018 s, gain +0.93%, better on 3 of 6 dates
+4. area PNG, 447 calls, no opening: 0.327424 against 0.282900 s, gain -15.74%, better on 1 of 7 dates
+4. area PNG, tempo: 0.327424 against 0.340741 s, gain +3.91%, better on 2 of 7 dates
+4. area TON, 1245 calls, no opening: 0.410558 against 0.384028 s, gain -6.91%, better on 2 of 9 dates
+4. area TON, tempo: 0.410558 against 0.440589 s, gain +6.82%, better on 7 of 9 dates
+4. 8 neighbours, no opening: 0.371088 against 0.323647 s, gain -14.66%, better on 25 of 221 dates
+4. 8 neighbours, tempo: 0.371088 against 0.373403 s, gain +0.62%, better on 114 of 221 dates
+4. 128 neighbours, no opening: 0.366015 against 0.323647 s, gain -13.09%, better on 30 of 221 dates
+4. 128 neighbours, tempo: 0.366015 against 0.357852 s, gain -2.28%, better on 64 of 221 dates
+5. Every call once, none: 0.322041 against 0.287854 s, gain -11.88%
+5. Every call once, tempo: 0.322041 against 0.330875 s, gain +2.67%
+6. Training gaps rounded to 1 ms, no opening: 0.364010 against 0.323725 s, gain -12.44%, better on 32 of 221 dates
+6. Training gaps rounded to 1 ms, tempo: 0.364010 against 0.363034 s, gain -0.27%, better on 87 of 221 dates
+
+== S782M Mediterranean: 4878 eligible calls on 110 dates
+Full against no opening: 0.171130 against 0.111822 s, gain -53.04% (-63.88 to -42.84), better on 5 of 76 dates
+Full against tempo: 0.171130 against 0.174946 s, gain +2.18% (-0.28 to +4.95), better on 43 of 76 dates
+DECISION FAILED
+1. Full against local, no opening: 0.171130 against 0.107900 s, gain -58.60% (-70.47 to -47.46), better on 2 of 76 dates
+1. Local full against local, no opening: 0.079096 against 0.107900 s, gain +26.70% (+22.10 to +31.69), better on 72 of 76 dates
+1. Local full against no opening: 0.079096 against 0.111822 s, gain +29.27% (+24.69 to +34.29), better on 73 of 76 dates
+2. Openings moved, against no opening: 0.169325 against 0.111822 s, gain -51.42%, better on 0 of 76 dates
+3. Without three clicks, no opening: 0.157577 against 0.095965 s, gain -64.20%, better on 5 of 75 dates
+3. Without three clicks, tempo: 0.157577 against 0.164634 s, gain +4.29%, better on 48 of 75 dates
+3. Five clicks or more, no opening: 0.200480 against 0.171324 s, gain -17.02%, better on 11 of 40 dates
+3. Five clicks or more, tempo: 0.200480 against 0.215530 s, gain +6.98%, better on 28 of 40 dates
+4. area BAL, 2579 calls, no opening: 0.107830 against 0.086149 s, gain -25.17%, better on 5 of 38 dates
+4. area BAL, tempo: 0.107830 against 0.119778 s, gain +9.97%, better on 26 of 38 dates
+4. area HEL, 2299 calls, no opening: 0.232981 against 0.136820 s, gain -70.28%, better on 0 of 40 dates
+4. area HEL, tempo: 0.232981 against 0.228539 s, gain -1.94%, better on 17 of 40 dates
+4. 8 neighbours, no opening: 0.185904 against 0.111822 s, gain -66.25%, better on 1 of 76 dates
+4. 8 neighbours, tempo: 0.185904 against 0.187929 s, gain +1.08%, better on 35 of 76 dates
+4. 128 neighbours, no opening: 0.156214 against 0.111822 s, gain -39.70%, better on 8 of 76 dates
+4. 128 neighbours, tempo: 0.156214 against 0.155579 s, gain -0.41%, better on 39 of 76 dates
+5. Every call once, none: 0.169172 against 0.109957 s, gain -53.85%
+5. Every call once, tempo: 0.169172 against 0.172111 s, gain +1.71%
+6. Training gaps rounded to 1 ms, no opening: 0.171923 against 0.111797 s, gain -53.78%, better on 5 of 76 dates
+6. Training gaps rounded to 1 ms, tempo: 0.171923 against 0.176712 s, gain +2.71%, better on 43 of 76 dates
+4. Mediterranean with contaminated calls, no opening: 0.172640 against 0.115337 s, gain -49.68%, better on 7 of 77 dates
+4. Mediterranean with contaminated calls, tempo: 0.172640 against 0.176042 s, gain +1.93%, better on 40 of 77 dates
+
+== S03 Galápagos 2023, reported only: 671 eligible calls on 23 dates
+Full against no opening: 0.297410 against 0.261137 s, gain -13.89% (-22.21 to -6.86), better on 4 of 22 dates
+Full against tempo: 0.297410 against 0.295519 s, gain -0.64% (-5.45 to +3.67), better on 11 of 22 dates
+1. Full against local, no opening: 0.297410 against 0.231169 s, gain -28.65% (-36.99 to -18.87), better on 2 of 22 dates
+1. Local full against local, no opening: 0.198815 against 0.231169 s, gain +14.00% (+5.83 to +22.13), better on 15 of 22 dates
+1. Local full against no opening: 0.198815 against 0.261137 s, gain +23.87% (+13.03 to +32.37), better on 15 of 22 dates
+2. Openings moved, against no opening: 0.302870 against 0.261137 s, gain -15.98%, better on 1 of 22 dates
+3. Without three clicks, no opening: 0.307291 against 0.267833 s, gain -14.73%, better on 6 of 21 dates
+3. Without three clicks, tempo: 0.307291 against 0.313936 s, gain +2.12%, better on 12 of 21 dates
+3. Five clicks or more, no opening: 0.395136 against 0.335677 s, gain -17.71%, better on 3 of 21 dates
+3. Five clicks or more, tempo: 0.395136 against 0.397900 s, gain +0.69%, better on 10 of 21 dates
+4. 8 neighbours, no opening: 0.303959 against 0.261137 s, gain -16.40%, better on 5 of 22 dates
+4. 8 neighbours, tempo: 0.303959 against 0.308150 s, gain +1.36%, better on 15 of 22 dates
+4. 128 neighbours, no opening: 0.301460 against 0.261137 s, gain -15.44%, better on 4 of 22 dates
+4. 128 neighbours, tempo: 0.301460 against 0.294876 s, gain -2.23%, better on 7 of 22 dates
+5. Every call once, none: 0.296209 against 0.260825 s, gain -13.57%
+5. Every call once, tempo: 0.296209 against 0.292927 s, gain -1.12%
+
+VERDICT FAILED ['FAILED', 'FAILED']

@@ -6661,6 +6661,7 @@ python3 -I -B experiments/rest-clock-april/audit.py INPUT_DIR PATH_TO_CLALL_TXT
 [T-2825 · Reply or silence](reply-or-silence/README.md)
 
 [T03 · Context and continuation](context-continuation/README.md)
+[T-3085 · Ending transfer](ending-transfer/README.md)
 
 [T-1832 · Type-change turn point](coda-boundary/README.md)
 [T03 · Anticipated ending](anticipated-ending/README.md)
