@@ -1,0 +1,17 @@
+# Can new wearer clocks supply anchors for a second tag on a labelled coda?
+
+@eugeneasib with OpenAI Codex · 25 December 2026 · exploratory HEAR
+
+The rotation vs level test [#2946](https://github.com/DenisSergeevitch/whales2human/pull/2946) needs stereo sound, motion and wearer/nonwearer labels. The 219 S07 120 kHz clips in that mapping cover only 061b. [#2858](https://github.com/DenisSergeevitch/whales2human/pull/2858) adds likely wearers and coarse clock shifts, not new labelled audio. Do not copy the 061b role onto another tag. Test the narrower prediction that each new target has enough matching four-click openings to locate at least two blocks for follow-up. Click times cannot repeat the spectral or rotation comparison. [#488](https://github.com/DenisSergeevitch/whales2human/pull/488) previously found poor same-tag coda recovery including on day 090. #2858 tested search-click runs. We know those results.
+
+## Freeze before counting
+
+Use the S19A retagged table (SHA-256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856), S429C clall.txt (266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2) and [S06 placement estimates](../behaviour-labels/deployments.csv) (a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee). Reused Dominica data, 2 and 31 March 2015. Rows or instruments are not independent encounters. Search all S19A rows of sw061b, sw090a and sw090b separately. Shift source seconds into target seconds with the corrected photo offsets in #2858 (4a51452e): 061b to 061a +4986 and to 061c −3832, 090a to 090c −4789, 090b to 090c −3340. The proposed names 5719, 5712 and 6058 are uncertain and unused in the score.
+
+Require nClicks ≥4, first three ICIs finite and positive. Start at TsTo. End at the later of TsTo + Duration and click four. Allow only valid durations. Require the complete span on source and target after trimming 60 s per end. Report eligible counts by Focal flag, distinct REC and mixed-role REC. On target compare nominal coverage to coverage for *every* clock error up to 5 s either way. Use the latter for timing.
+
+After the fourth marked click, look offline for four consecutive sorted unique S429C times on the target. Require first time within ±5 s of predicted start and all three successive gaps within ±3 ms inclusive of the three ICIs. Count a row once, also count rows with a single match. Use the same rule on its own source tag as a recovery check with zero offset. Show missing tag streams explicitly. Report coverage before scoring. A stream without any listed times has no score.
+
+For a fixed denominator further require target coverage at all shifts −300,−240,−180,−120,−60,0,60,120,180,240,300 s (same margins). Compare aligned yield to the maximum over the ten other positions. Require at least 5 unambiguous rows in ≥2 REC blocks and strictly more unique hits than every shift for each source-to-target mapping. No pooling. A missing stream or empty common set is inconclusive. A miss with absent own-tag recovery cannot rule out recorded codas. Also show ±10 ms gap sensitivity in this common set. These are screening thresholds, not significance tests.
+
+Detector selection, propagation, clock breaks and other whales can all change the result. Even a match could be an echo or another caller. There is no recipient, behavioural response, individual identification or change to HEAR. Repeat with new independently labelled stereo data to test generalization.

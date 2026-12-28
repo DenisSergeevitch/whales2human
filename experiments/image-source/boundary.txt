@@ -1,0 +1,18 @@
+2000 weighted minimum and lexicographic witness comparisons passed
+mask 1 1 first 2092 linked used clicks 34 34 156 below 3 [(2085, 1)]
+mask 1 1 first 2173 linked used clicks 42 42 226 below 3 [(2166, 1), (2179, 2), (2182, 1), (2186, 1), (2190, 2), (2192, 2)]
+first
+max g 61.864525 H [198.573025,198.573025]
+minimum reflected 20 H 198.573025 lines 2092 2095 2096 2098 2101
+tight retained marks 2094 2 2095 2 reflected 0 1
+tight retained marks 2094 4 2095 4 reflected 0 1
+second
+max g 17.173325 H [171.779675,171.779675]
+minimum reflected 44 H 171.779675 lines 2166 2168 2171 2174 2180 2182 2186 2190
+tight retained marks 2168 12 2169 1 reflected 1 0
+tight retained marks 2180 4 2181 1 reflected 1 0
+joint
+max g 17.173325 H [171.779675,171.779675]
+minimum reflected 51 H 171.779675 lines 2092 2101 2166 2168 2171 2174 2180 2182 2186 2190
+tight retained marks 2168 12 2169 1 reflected 1 0
+tight retained marks 2180 4 2181 1 reflected 1 0

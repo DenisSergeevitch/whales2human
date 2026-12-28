@@ -1,0 +1,16 @@
+policy,source_pair,changes,hits,errors,held
+high_high,baseline,0,615,0,1138
+high_high,172 185,5,637,1,1115
+high_high,172 196,6,638,2,1113
+high_low,baseline,0,598,0,1155
+high_low,172 185,2,602,1,1150
+high_low,172 196,3,604,2,1147
+low_high,baseline,0,638,0,1115
+low_high,172 185,2,650,1,1102
+low_high,172 196,3,649,2,1102
+low_low,baseline,0,440,0,1313
+low_low,172 185,1,440,1,1312
+low_low,172 196,2,437,2,1314
+residual,baseline,0,440,0,1313
+residual,172 185,1,440,1,1312
+residual,172 196,2,437,2,1314

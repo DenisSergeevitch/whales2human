@@ -1,4 +1,4 @@
-"""One reader for the movement records of S06 (Jacobs et al.) that removes the four kinds of error known in them.
+"""One reader for the movement records of S06 (Jacobs et al.) that removes the errors known in them.
 
   In a program:     sys.path.insert(0, "tools"); import s06;  m = s06.loadmat("D/S06/sw14_119aprh10.mat")
                     m is what scipy.io.loadmat gives, repaired. s06.notes(m) says what was done.
@@ -9,6 +9,8 @@
   The list:         python tools/s06.py list
 
 Choose with S06_REPAIR=faults,end,compass (the default, any part of it, or none) and S06_COMPASS=acc (default) or mag.
+A fourth repair, posture, runs only if you name it: S06_REPAIR=faults,end,compass,posture, or s06.loadmat(file, repair=s06.ALL + ("posture",)).
+Without it s06.notes(m) says where pitch, roll and heading are known to be wrong. `run` and s06_path print that on stderr, s06.loadmat prints nothing.
 What each repair does, who found the error, and what stays unrepaired: tools/s06.md. Files on disk are never changed."""
 import os
 import re
@@ -33,10 +35,18 @@ END = {"sw14_106a": 30625, "sw14_106b": 32120, "sw14_114b": 23360, "sw14_119a": 
        "sw16_133b": 16260, "sw16_134a": 13510}
 # One axis of one sensor has the wrong sign. @abarsegov, #1613. Most likely the accelerometer: test by @ponikarovskii, in #2118 by @sergey-nechaev
 MIRROR = ("sw14_106b", "sw14_114b", "sw14_119b")
+# Pitch, roll, heading, Aw and Mw drift during dives although the tag sat still, or the nose is off by 20 degrees or more. The turns that put them
+# right are a table of #2647, @sergey-nechaev. 115b is off as well and has no repair
+POSTURE = ("sw14_106b", "sw14_114b", "sw15_061b", "sw15_061c", "sw15_090a", "sw15_090b", "sw15_090c", "sw15_091a", "sw15_100a", "sw16_103a", "sw16_115a",
+           "sw16_133a", "sw16_133b", "sw16_134a")
+TURNS = Path(__file__).resolve().parents[1] / "experiments" / "nose-axis" / "stays.csv"
+TURNED = ("pitch", "roll", "head", "Aw", "Mw")
 # Known and not repaired here
-STAYS = {"sw16_133b": "unsteady magnetometer: heading not usable", "sw15_091a": "the record skips 11.23 s at 6,432 s",
+STAYS = {"sw16_115b": "pitch, roll, heading, Aw and Mw, the nose is off by some 74 degrees: leave them out",
+         "sw16_133b": "unsteady magnetometer: heading not usable", "sw15_091a": "the record skips 11.23 s at 6,432 s",
          "sw15_078c": "the record skips 9 to 17 s at 16,346 s, length unknown"}
-ALL = ("faults", "end", "compass")
+ALL = ("faults", "end", "compass")                                     # what runs unless you choose
+KNOWN = ALL + ("posture",)
 real, say = None, False
 
 
@@ -61,25 +71,68 @@ def mend(p, fs, found):
     return q.reshape(np.shape(p))
 
 
-def unmirror(m, blame="acc"):
-    """Raw and turned axes, pitch, roll and heading of a record with a wrong sign, by the repair of #1613.
-    The turn from tag to whale is found from the raw and the turned axes, the first magnetometer axis changes its sign, and if the
-    accelerometer is to blame left and right change places as well."""
+def stays(tag):
+    """[(from, to, turn)] in seconds: where the published posture is put right, and the turn from tag to whale there, rows forward, right, up.
+    The rule of #2647: the published turn moves by 5 degrees or more within a dive, or its nose is off by 20 or more."""
+    import csv
+
+    import numpy as np
+    with open(TURNS, newline="") as f:
+        return [(float(r["from_s"]), float(r["to_s"]), np.array([[float(r[f"{axis}_{c}"]) for c in "xyz"] for axis in ("forward", "right", "up")]))
+                for r in csv.DictReader(f) if r["tag"] == tag and (r["drifts"] == "1" or float(r["off"]) >= 20)]
+
+
+def jumps(tag):
+    """Seconds at which the posture jumps after the repair called posture. Take no difference across one."""
+    return sorted({x for a, b, _ in stays(tag) for x in (a, b) if x > 0})
+
+
+def angles(Aw, Mw):
+    """pitch, roll and heading as the files work them out from the turned axes"""
+    import numpy as np
+    A = unit(Aw)
+    pitch, roll = np.arcsin(np.clip(A[:, 0], -1, 1)), np.arctan2(A[:, 1], A[:, 2])
+    x = Mw[:, 0] * np.cos(pitch) - Mw[:, 1] * np.sin(roll) * np.sin(pitch) - Mw[:, 2] * np.cos(roll) * np.sin(pitch)
+    return pitch, roll, np.arctan2(-(Mw[:, 1] * np.cos(roll) - Mw[:, 2] * np.sin(roll)), x)
+
+
+def turn_of(m):
+    """the turn from tag to whale that a record holds, for each sample, from its raw and its turned axes"""
     import numpy as np
 
     def frame(a, b):
         x = unit(a)
         y = unit(np.cross(x, unit(b)))
         return np.stack([x, y, np.cross(x, y)], -1)
-    turn = np.einsum("nij,nkj->nik", frame(m["Aw"], m["Mw"]), frame(m["A"], m["M"]))
+    return np.einsum("nij,nkj->nik", frame(m["Aw"], m["Mw"]), frame(m["A"], m["M"]))
+
+
+def straighten(m, tag, fs):
+    """One turn from tag to whale for as long as the tag stays where it is, in place of the published one. All five fields together: a new pitch
+    beside the old roll describes no body."""
+    import numpy as np
+    A, M = np.asarray(m["A"], float), np.asarray(m["M"], float)
+    new, t = {k: np.array(m[k], float) for k in TURNED if k in m}, np.arange(len(A)) / fs
+    for a, b, turn in stays(tag):
+        k = (t >= a) & (t < b)
+        Aw, Mw = A[k] @ turn.T, M[k] @ turn.T
+        for name, x in zip(TURNED, (*angles(Aw, Mw), Aw, Mw)):
+            if name in new:
+                new[name][k] = x.reshape(new[name][k].shape)
+    return new
+
+
+def unmirror(m, blame="acc"):
+    """Raw and turned axes, pitch, roll and heading of a record with a wrong sign, by the repair of #1613.
+    The turn from tag to whale is found from the raw and the turned axes, the first magnetometer axis changes its sign, and if the
+    accelerometer is to blame left and right change places as well."""
+    import numpy as np
+    turn = turn_of(m)
     out = {"M": m["M"] * [-1, 1, 1], "A": m["A"], "Aw": m["Aw"]}
     out["Mw"] = np.einsum("nij,nj->ni", turn, out["M"])
     if blame == "acc":
         out.update(M=m["M"], A=m["A"] * [-1, 1, 1], Aw=m["Aw"] * [1, -1, 1], Mw=out["Mw"] * [1, -1, 1])
-    A, M = unit(out["Aw"]), out["Mw"]
-    pitch, roll = np.arcsin(np.clip(A[:, 0], -1, 1)), np.arctan2(A[:, 1], A[:, 2])
-    x = M[:, 0] * np.cos(pitch) - M[:, 1] * np.sin(roll) * np.sin(pitch) - M[:, 2] * np.cos(roll) * np.sin(pitch)
-    out.update(pitch=pitch, roll=roll, head=np.arctan2(-(M[:, 1] * np.cos(roll) - M[:, 2] * np.sin(roll)), x))
+    out.update(zip(("pitch", "roll", "head"), angles(out["Aw"], out["Mw"])))
     return out
 
 
@@ -93,8 +146,8 @@ def dip_spread(m, where=slice(None)):
 def choice(repair=None):
     part = os.environ.get("S06_REPAIR", ",".join(ALL)) if repair is None else ",".join(repair)
     part = [x for x in part.replace("none", "").split(",") if x]
-    if set(part) - set(ALL):
-        raise ValueError(f"S06_REPAIR knows {', '.join(ALL)} and none, not {part}")
+    if set(part) - set(KNOWN):
+        raise ValueError(f"S06_REPAIR knows {', '.join(KNOWN)} and none, not {part}")
     return part
 
 
@@ -109,6 +162,16 @@ def fix(m, tag, repair=None, blame=None):
     if "faults" in part and tag in FAULTS and "p" in m:
         m["p"] = mend(m["p"], fs, FAULTS[tag])
         done.append(f"{len(FAULTS[tag])} faults of the depth bridged")
+    if tag in POSTURE and any(k in m for k in TURNED):                 # before the compass: the table belongs to the raw axes as published
+        if "posture" not in part:
+            done.append("NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR")
+        elif missing := [k for k in ("A", "M") if k not in m]:
+            raise KeyError(f"{tag}: the repair of the posture needs {', '.join(missing)}. Use s06.loadmat")
+        elif tag in MIRROR and dip_spread(m) < 20:
+            done.append("posture left alone: the compass of this file is already repaired, the table is for the published one")
+        else:
+            m.update(straighten(m, tag, fs))
+            done.append(f"posture put right from {', from '.join(f'{a:.0f} to {b:.0f} s' for a, b, _ in stays(tag))}, it jumps there")
     if "compass" in part and tag in MIRROR and any(k in m for k in ("head", "Mw", "M", "A", "Aw", "roll", "pitch")):
         missing = [k for k in ("A", "M", "Aw", "Mw") if k not in m]
         if missing:
@@ -146,7 +209,8 @@ def loadmat(file, *args, repair=None, blame=None, variable_names=None, **options
     if tag is None:
         return real(file, *args, variable_names=variable_names, **options)
     asked = None if variable_names is None else {variable_names} if isinstance(variable_names, str) else set(variable_names)
-    more = None if asked is None else sorted(asked | {"fs"} | ({"A", "M", "Aw", "Mw"} if tag in MIRROR and "compass" in choice(repair) and asked - {"p", "fs"} else set()))
+    axes = tag in MIRROR and "compass" in choice(repair) or tag in POSTURE and "posture" in choice(repair)
+    more = None if asked is None else sorted(asked | {"fs"} | ({"A", "M", "Aw", "Mw"} if axes and asked - {"p", "fs"} else set()))
     plain = {k: v for k, v in options.items() if k != "squeeze_me"}
     m = real(file, *args, variable_names=more, **plain)
     m = fix(m, tag, repair, blame)
@@ -197,6 +261,13 @@ def check(folder):
                 say(low < 5, f"end at {END[tag]} s: at {clean.ravel()[n]:.0f} m, at the surface within two minutes; deepest from ten minutes on {low:.0f} m")
             else:
                 say(.15 < rise < .35, f"end at {END[tag]} s: then rises from {p[n + int(100 * fs)]:.0f} m at {rise:.2f} m/s, roll moves by {calm(n + int(100 * fs), up):.0f} degrees; deepest after ten minutes at the surface {low:.0f} m")
+        for a, b, turn in stays(tag) if tag in POSTURE else ():
+            k = np.arange(round(a * fs), min(round(b * fs), len(p)), round(fs))
+            now = turn_of({x: np.asarray(m[x], float)[k] for x in ("A", "M", "Aw", "Mw")})
+            now = now[np.isfinite(now).all((1, 2))]
+            moves = np.degrees(np.arccos(np.clip((np.einsum("nij,ij->n", now, now[0]) - 1) / 2, -1, 1))).max()
+            off = np.degrees(np.arccos(np.clip(now[:, 0] @ turn[0], -1, 1))).max()
+            say(moves >= 5 or off >= 20, f"posture from {a:.0f} to {b:.0f} s: the published turn from tag to whale moves by {moves:.0f} degrees, its nose is off by up to {off:.0f}")
         if tag in MIRROR or tag == "sw16_133b":
             deep = np.ravel(clean) > 50
             now = dip_spread(m, deep)
@@ -216,8 +287,9 @@ if __name__ == "__main__":
     elif what == "check" and len(rest) == 1:
         sys.exit(1 if check(rest[0]) else 0)
     elif what == "list":
-        for tag in sorted({*FAULTS, *END, *MIRROR, *STAYS}):
+        for tag in sorted({*FAULTS, *END, *MIRROR, *POSTURE, *STAYS}):
             print(tag, "|", "; ".join(filter(None, [f"depth faults at {', '.join(f'{a:.0f} s' for a, _ in FAULTS[tag])}" if tag in FAULTS else "", f"tag off at {END[tag]} s" if tag in END else "",
-                                                    "compass mirrored" if tag in MIRROR else "", STAYS.get(tag, "")])))
+                                                    "compass mirrored" if tag in MIRROR else "",
+                                                    f"posture wrong from {', from '.join(f'{a:.0f} to {b:.0f} s' for a, b, _ in stays(tag))}" if tag in POSTURE else "", STAYS.get(tag, "")])))
     else:
         print(__doc__)

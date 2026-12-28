@@ -1,0 +1,102 @@
+k and fixed gap us 4003/5597 672200
+--- fit
+n days wins / keep k flat rotated / gains / oracle level,loss 221 7 5 638.214 602.878 667.987 631.617 35.336 65.109 28.739 672.200 644.051
+ reductions >20,100,250; >100 same order 107 101 80 79
+ pooled gains -31.738 25.275 24.319
+ day sw061b 133 -74.592 35.866 34.939
+ day sw078a 13 -8.962 12.439 28.656
+ day sw085a 42 22.671 -25.254 -14.935
+ day sw090a 19 53.969 9.111 10.296
+ day sw106a 6 57.775 63.575 75.649
+ day sw114b 5 54.749 39.949 66.571
+ day sw119a 3 141.743 320.076 0.000
+ disjoint strict min3 False False True n days wins / keep k flat rotated / gains / oracle level,loss 221 7 5 638.214 602.878 667.987 631.617 35.336 65.109 28.739 672.200 644.051
+ disjoint strict min3 True False False n days wins / keep k flat rotated / gains / oracle level,loss 101 7 5 658.217 593.594 662.435 609.664 64.623 68.841 16.070 672.200 643.322
+ disjoint strict min3 True False True n days wins / keep k flat rotated / gains / oracle level,loss 99 6 4 729.095 678.694 709.949 697.442 50.401 31.256 18.748 764.200 696.602
+ disjoint strict min3 False True False n days wins / keep k flat rotated / gains / oracle level,loss 182 7 5 641.513 616.317 692.841 649.349 25.195 76.524 33.032 711.200 665.809
+ disjoint strict min3 False True True n days wins / keep k flat rotated / gains / oracle level,loss 182 7 5 641.513 616.317 692.841 649.349 25.195 76.524 33.032 711.200 665.809
+ disjoint strict min3 True True False n days wins / keep k flat rotated / gains / oracle level,loss 84 7 5 717.881 670.646 743.162 687.283 47.235 72.516 16.637 764.200 714.545
+ disjoint strict min3 True True True n days wins / keep k flat rotated / gains / oracle level,loss 80 5 3 720.013 689.579 746.557 712.871 30.434 56.978 23.292 952.700 694.478
+ shift -20000 n days wins / keep k flat rotated / gains / oracle level,loss 219 7 5 660.079 621.639 680.348 650.124 38.440 58.708 28.484 672.000 656.046
+ shared keys,targets; direction/shrink switches on same targets 214 214 1 0
+ shift 20000 n days wins / keep k flat rotated / gains / oracle level,loss 217 7 5 653.374 620.272 678.343 644.736 33.102 58.071 24.464 672.200 654.728
+ shared keys,targets; direction/shrink switches on same targets 216 216 0 0
+ binary n days wins / keep k flat rotated / gains / oracle level,loss 160 7 5 591.528 554.278 635.121 580.893 37.251 80.843 26.615 613.500 613.243
+ shared keys,targets; direction/shrink switches on same targets 148 136 0 0
+--- later
+n days wins / keep k flat rotated / gains / oracle level,loss 44 6 6 523.598 429.879 495.398 434.881 93.719 65.519 5.002 485.200 457.159
+ reductions >20,100,250; >100 same order 30 28 21 24
+ pooled gains 63.013 24.470 3.072
+ day sw091b 13 48.865 -42.943 25.815
+ day sw097a 3 222.303 81.836 59.243
+ day sw100b 11 71.062 99.553 7.097
+ day sw115b 1 145.331 307.231 0.000
+ day sw133b 10 23.715 75.615 -20.843
+ day sw134a 6 51.040 -128.177 -41.297
+ disjoint strict min3 False False True n days wins / keep k flat rotated / gains / oracle level,loss 43 5 5 526.278 442.881 460.058 448.884 83.397 17.177 6.003 551.200 447.273
+ disjoint strict min3 True False False n days wins / keep k flat rotated / gains / oracle level,loss 30 6 6 467.976 365.719 431.752 365.777 102.257 66.034 0.058 485.200 400.076
+ disjoint strict min3 True False True n days wins / keep k flat rotated / gains / oracle level,loss 27 4 4 498.364 435.988 439.529 436.076 62.375 3.540 0.087 599.400 432.497
+ disjoint strict min3 False True False n days wins / keep k flat rotated / gains / oracle level,loss 37 5 4 554.456 482.727 498.078 486.410 71.730 15.351 3.684 566.200 487.386
+ disjoint strict min3 False True True n days wins / keep k flat rotated / gains / oracle level,loss 37 5 4 554.456 482.727 498.078 486.410 71.730 15.351 3.684 566.200 487.386
+ disjoint strict min3 True True False n days wins / keep k flat rotated / gains / oracle level,loss 24 5 4 468.777 382.724 405.092 381.185 86.053 22.368 -1.539 599.400 397.574
+ disjoint strict min3 True True True n days wins / keep k flat rotated / gains / oracle level,loss 22 4 3 509.921 457.033 466.290 455.109 52.888 9.257 -1.923 599.400 456.892
+ shift -20000 n days wins / keep k flat rotated / gains / oracle level,loss 43 6 6 491.806 396.560 458.745 400.820 95.246 62.184 4.259 465.200 418.953
+ shared keys,targets; direction/shrink switches on same targets 42 42 0 0
+ shift 20000 n days wins / keep k flat rotated / gains / oracle level,loss 45 6 6 520.605 429.735 505.741 438.532 90.871 76.006 8.797 440.100 463.439
+ shared keys,targets; direction/shrink switches on same targets 44 44 0 0
+ binary n days wins / keep k flat rotated / gains / oracle level,loss 26 4 4 548.087 452.241 479.999 476.545 95.846 27.758 24.303 504.100 454.529
+ shared keys,targets; direction/shrink switches on same targets 26 26 0 0
+--- retag
+n days wins / keep k flat rotated / gains / oracle level,loss 44 6 6 523.598 429.879 495.398 434.881 93.719 65.519 5.002 485.200 457.159
+ reductions >20,100,250; >100 same order 30 28 21 24
+ pooled gains 63.013 24.470 3.072
+ day sw091b 13 48.865 -42.943 25.815
+ day sw097a 3 222.303 81.836 59.243
+ day sw100b 11 71.062 99.553 7.097
+ day sw115b 1 145.331 307.231 0.000
+ day sw133b 10 23.715 75.615 -20.843
+ day sw134a 6 51.040 -128.177 -41.297
+ disjoint strict min3 False False True n days wins / keep k flat rotated / gains / oracle level,loss 43 5 5 526.278 442.881 460.058 448.884 83.397 17.177 6.003 551.200 447.273
+ disjoint strict min3 True False False n days wins / keep k flat rotated / gains / oracle level,loss 30 6 6 467.976 365.719 431.752 365.777 102.257 66.034 0.058 485.200 400.076
+ disjoint strict min3 True False True n days wins / keep k flat rotated / gains / oracle level,loss 27 4 4 498.364 435.988 439.529 436.076 62.375 3.540 0.087 599.400 432.497
+ disjoint strict min3 False True False n days wins / keep k flat rotated / gains / oracle level,loss 37 5 4 554.456 482.727 498.078 486.410 71.730 15.351 3.684 566.200 487.386
+ disjoint strict min3 False True True n days wins / keep k flat rotated / gains / oracle level,loss 37 5 4 554.456 482.727 498.078 486.410 71.730 15.351 3.684 566.200 487.386
+ disjoint strict min3 True True False n days wins / keep k flat rotated / gains / oracle level,loss 24 5 4 468.777 382.724 405.092 381.185 86.053 22.368 -1.539 599.400 397.574
+ disjoint strict min3 True True True n days wins / keep k flat rotated / gains / oracle level,loss 22 4 3 509.921 457.033 466.290 455.109 52.888 9.257 -1.923 599.400 456.892
+ shift -20000 n days wins / keep k flat rotated / gains / oracle level,loss 43 6 6 491.806 396.560 458.745 400.820 95.246 62.184 4.259 465.200 418.953
+ shared keys,targets; direction/shrink switches on same targets 42 42 0 0
+ shift 20000 n days wins / keep k flat rotated / gains / oracle level,loss 45 6 6 520.605 429.735 505.741 438.532 90.871 76.006 8.797 440.100 463.439
+ shared keys,targets; direction/shrink switches on same targets 44 44 0 0
+--- extra
+n days wins / keep k flat rotated / gains / oracle level,loss 5 1 1 376.280 313.873 298.320 313.391 62.407 -15.553 -0.481 556.900 275.260
+ reductions >20,100,250; >100 same order 3 3 3 2
+ pooled gains 62.407 -15.553 -0.481
+ day sw103a 5 62.407 -15.553 -0.481
+ disjoint strict min3 False False True n days wins / keep k flat rotated / gains / oracle level,loss 5 1 1 376.280 313.873 298.320 313.391 62.407 -15.553 -0.481 556.900 275.260
+ disjoint strict min3 True False False n days wins / keep k flat rotated / gains / oracle level,loss 3 1 1 406.533 291.329 237.300 252.029 115.205 -54.029 -39.300 556.900 198.867
+ disjoint strict min3 True False True n days wins / keep k flat rotated / gains / oracle level,loss 3 1 1 406.533 291.329 237.300 252.029 115.205 -54.029 -39.300 556.900 198.867
+ disjoint strict min3 False True False n days wins / keep k flat rotated / gains / oracle level,loss 2 1 1 345.850 327.516 298.300 327.516 18.334 -29.216 0.000 78.200 298.300
+ disjoint strict min3 False True True empty
+ disjoint strict min3 True True False n days wins / keep k flat rotated / gains / oracle level,loss 2 1 1 345.850 327.516 298.300 327.516 18.334 -29.216 0.000 78.200 298.300
+ disjoint strict min3 True True True empty
+ shift -20000 n days wins / keep k flat rotated / gains / oracle level,loss 6 1 1 354.067 278.432 318.167 278.980 75.635 39.735 0.548 325.100 286.400
+ shared keys,targets; direction/shrink switches on same targets 5 5 0 0
+ shift 20000 n days wins / keep k flat rotated / gains / oracle level,loss 5 1 1 384.280 320.734 309.280 319.113 63.546 -11.454 -1.621 536.900 275.260
+ shared keys,targets; direction/shrink switches on same targets 5 5 0 0
+--- may
+n days wins / keep k flat rotated / gains / oracle level,loss 22 2 0 926.259 1008.434 1016.373 1035.871 -82.175 7.939 27.437 908.617 948.472
+ reductions >20,100,250; >100 same order 10 8 5 8
+ pooled gains -91.490 5.589 20.711
+ day sw140a 9 -30.941 20.868 64.432
+ day sw143a 13 -133.409 -4.990 -9.558
+ disjoint strict min3 False False True n days wins / keep k flat rotated / gains / oracle level,loss 22 2 0 926.259 1008.434 1016.373 1035.871 -82.175 7.939 27.437 908.617 948.472
+ disjoint strict min3 True False False n days wins / keep k flat rotated / gains / oracle level,loss 13 2 0 614.092 687.325 664.575 670.921 -73.233 -22.750 -16.404 908.617 615.825
+ disjoint strict min3 True False True n days wins / keep k flat rotated / gains / oracle level,loss 13 2 0 614.092 687.325 664.575 670.921 -73.233 -22.750 -16.404 908.617 615.825
+ disjoint strict min3 False True False n days wins / keep k flat rotated / gains / oracle level,loss 22 2 0 926.259 1008.434 1016.373 1035.871 -82.175 7.939 27.437 908.617 948.472
+ disjoint strict min3 False True True n days wins / keep k flat rotated / gains / oracle level,loss 22 2 0 926.259 1008.434 1016.373 1035.871 -82.175 7.939 27.437 908.617 948.472
+ disjoint strict min3 True True False n days wins / keep k flat rotated / gains / oracle level,loss 13 2 0 614.092 687.325 664.575 670.921 -73.233 -22.750 -16.404 908.617 615.825
+ disjoint strict min3 True True True n days wins / keep k flat rotated / gains / oracle level,loss 13 2 0 614.092 687.325 664.575 670.921 -73.233 -22.750 -16.404 908.617 615.825
+ shift -20000 n days wins / keep k flat rotated / gains / oracle level,loss 22 2 0 924.037 1005.628 1012.784 1033.803 -81.591 7.156 28.176 928.617 944.541
+ shared keys,targets; direction/shrink switches on same targets 22 22 0 0
+ shift 20000 n days wins / keep k flat rotated / gains / oracle level,loss 22 2 0 928.481 1011.241 1019.963 1037.992 -82.759 8.723 26.752 919.684 953.997
+ shared keys,targets; direction/shrink switches on same targets 22 22 0 0

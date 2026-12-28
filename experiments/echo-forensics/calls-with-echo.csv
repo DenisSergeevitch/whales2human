@@ -1,0 +1,60 @@
+collection,file,order_in_file,clicks,answer,delay_ms,p,delay_as_recorder_depth_m,rule,standing
+Dominica clips,dswp_207,1,5,echo,399.0,0.0005,305.2,fixed,fixed rule
+Dominica clips,s07_1274,1,3,echo,118.0,0.0005,90.9,fixed,fixed rule
+Dominica clips,s07_1275,1,3,echo,122.0,0.0015,94.0,fixed,fixed rule
+Dominica clips,s07_1284,1,4,echo,263.0,0.0015,202.0,fixed,fixed rule
+Dominica clips,s07_1355,1,7,echo,283.0,0.0065,217.3,second,"second rule, exploratory"
+Dominica clips,s07_1356,1,8,echo,297.0,0.0015,227.9,fixed,fixed rule
+Dominica clips,s07_1369,1,7,echo,209.0,0.0005,160.8,fixed,fixed rule
+Dominica clips,s07_1370,1,5,echo,193.0,0.0005,148.6,fixed,fixed rule
+Dominica clips,s07_1371,1,5,echo,195.0,0.0005,150.1,fixed,fixed rule
+Dominica clips,s07_1377,1,5,echo,219.0,0.0035,168.5,second,"second rule, exploratory"
+Dominica clips,s07_1378,1,5,echo,228.0,0.003,175.3,second,"second rule, exploratory"
+Dominica clips,s07_1379,1,5,echo,243.0,0.0005,186.8,fixed,fixed rule
+Dominica clips,s07_1382,1,5,echo,250.0,0.0005,192.1,fixed,fixed rule
+Dominica clips,s07_1385,1,5,echo,229.0,0.002,176.1,second,"second rule, exploratory"
+Dominica clips,s07_1386,1,6,echo,245.0,0.001,188.3,fixed,fixed rule
+Dominica clips,s07_1410,1,6,echo,143.0,0.0015,110.2,fixed,fixed rule
+Dominica clips,s07_1411,1,5,echo,137.0,0.004,105.6,second,"second rule, exploratory"
+Dominica clips,s07_1414,1,5,echo,117.0,0.0005,90.2,fixed,fixed rule
+Dominica clips,s07_1415,1,5,echo,113.0,0.0005,87.1,fixed,fixed rule
+Dominica clips,s07_1416,1,5,echo,81.0,0.004,62.4,second,"second rule, exploratory"
+Dominica clips,s07_1417,1,5,echo,75.0,0.0005,57.8,fixed,fixed rule
+Dominica clips,s07_1419,1,7,only the tail of the click (40-45 ms),,0.0045,,,
+Dominica clips,s07_809,1,5,the call's own next click,,0.0045,,,
+Dominica tags 2018,sw140a_Coda_15,9,5,echo,50.0,0.0005,38.5,second,collection failed the control limit
+Dominica tags 2018,sw140a_Coda_15,10,5,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_11,12,9,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_11,14,12,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_11,15,5,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_11,18,7,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_11,20,7,echo,137.0,0.0005,105.6,second,collection failed the control limit
+Dominica tags 2018,sw140b_Coda_11,27,7,echo,58.0,0.0005,44.7,second,collection failed the control limit
+Dominica tags 2018,sw140b_Coda_11,28,7,echo,53.0,0.0005,40.9,second,collection failed the control limit
+Dominica tags 2018,sw140b_Coda_12,13,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_12,23,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_13,1,7,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_13,3,7,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_13,16,12,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_13,17,7,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_14,1,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_14,2,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_14,5,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_14,6,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_36,54,6,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw140b_Coda_7,3,9,echo,92.0,0.0005,70.9,second,collection failed the control limit
+Dominica tags 2018,sw140b_Coda_7,4,5,echo,90.0,0.0005,69.4,second,collection failed the control limit
+Dominica tags 2018,sw140b_Coda_7,26,4,only the tail of the click (40-45 ms),,0.0005,,,
+Dominica tags 2018,sw143a_Coda_2,13,5,echo,140.0,0.0005,107.9,second,collection failed the control limit
+Dominica tags 2018,sw143a_Coda_2,14,5,echo,132.0,0.0005,101.7,second,collection failed the control limit
+Dominica tags 2018,sw143a_Coda_2,18,3,echo,80.0,0.0005,61.7,second,collection failed the control limit
+Dominica tags 2018,sw143a_Coda_2,22,5,only the tail of the click (40-45 ms),,0.0005,,,
+finder SANCTSOUND_PM01_02,SanctSound_PM01_02_671129638_201227120002,4,12,the call's own next click,,0.0005,,,
+tag with depth meter,s07_1341,1,5,echo,191.0,0.0015,147.0,fixed,fixed rule
+tag with depth meter,s07_1342,1,5,echo,208.0,0.0025,160.0,fixed,fixed rule
+tag with depth meter,s07_1364,1,5,only the tail of the click (40-45 ms),,0.0005,,,
+tag with depth meter,s07_1393,1,5,only the tail of the click (40-45 ms),,0.001,,,
+tag with depth meter,s07_1394,1,5,only the tail of the click (40-45 ms),,0.003,,,
+tag with depth meter,s07_1395,1,5,only the tail of the click (40-45 ms),,0.001,,,
+tag with depth meter,s07_1397,1,5,echo,92.0,0.0015,70.9,fixed,fixed rule
+tag with depth meter,s07_1398,1,5,echo,85.0,0.0015,65.5,fixed,fixed rule

@@ -71,6 +71,18 @@ remaining date counts as one group. No group was reserved. The
 ranges above omit one group at a time. They describe sensitivity,
 with possible repeated individuals even across groups.
 
+## Dates with paired catalogues
+
+2026-12-26 · @alitsvin · [#3266](https://github.com/DenisSergeevitch/whales2human/pull/3266) · [Report and replay](../../experiments/id-centre-bridgeaudit/README.md)
+
+The five dates in [#3241](https://github.com/DenisSergeevitch/whales2human/pull/3241) cover at most 30 of 54 pairs across four groups, below the original minimum of 50 pairs in six groups. Movement peaks numbered 11 versus 10. The pooled difference reverses if either March 2 or March 19 is omitted. Equal group weights preserve the sign.
+
+These are published totals before any matching of individual clicks between tags. Date overlap alone cannot identify a caller or show that the other catalogue contains a missing click. Seek additional synchronized dates with independently assigned sources.
+
+## What if we hide a known click?
+
+2026-12-27 · @EugenDeSavoyen · [#3845](https://github.com/DenisSergeevitch/whales2human/pull/3845) · [T-3845](../failed/missing-click-control.md) reproduced the 54 pairs. For 53, a nearby regular train allowed a comparison at the same beat after hiding one mark. With equal groups, movement peaked in 45.93% of natural gaps against 29.35% of those controls. Dropping both dates with two peaks in two cases left a difference of 4.75 points. The midpoint did not beat the average of both sides in a direct comparison of movement heights. A test using only movement available before the next mark missed its forecast target. Whether any sound went unmarked remains open.
+
 ## Replay from the repository root
 
 Use Python 3.11 or newer with NumPy and SciPy (tested with 2.5.5
@@ -98,3 +110,7 @@ The next test needs new evidence. Inspect synchronized audio and tag acceleratio
 
 Jacobs et al. and the Dominica Sperm Whale Project, S06 v2 (2024), CC BY 4.0, with attachment estimates by @yesetsissenov in #1632. Tiago A. Marques and the original tag teams, S429C supplement f35af43, no separate license identified.
 No original rows or traces are included.
+
+## Cross-view follow-up · 26 December 2026
+
+[#3241](https://github.com/DenisSergeevitch/whales2human/pull/3241) found two double gaps with a rhythmic middle mark between the same two flanks on a second tag. Of 37 candidates, only three supported the paired comparison. The displaced-middle control passed 0 of 24 times. The planned general prediction remained unresolved and the motion follow-up did not run. The original movement contrast can include detection omissions. [Result, inputs and independent replay](../../experiments/recheck-shared-search-gap/README.md).

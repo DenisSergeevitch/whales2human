@@ -1,0 +1,112 @@
+111 recordings, 1090 MB
+quiet 20160914T013509 first 22 s in table 0 windows with a row 0 of 30 clicks 765 noise -74.1
+quiet 20160914T033509 first 22 s in table 0 windows with a row 0 of 30 clicks 199 noise -78.0
+quiet 20160914T053509 first 22 s in table 0 windows with a row 0 of 30 clicks 111 noise -78.4
+quiet 20160914T073509 first 22 s in table 0 windows with a row 0 of 30 clicks 120 noise -78.0
+quiet 20160914T093509 first 22 s in table 0 windows with a row 0 of 30 clicks 127 noise -76.8
+quiet 20160914T113509 first 22 s in table 0 windows with a row 0 of 30 clicks 703 noise -76.9
+quiet 20160914T133509 first 22 s in table 0 windows with a row 0 of 30 clicks 1542 noise -76.1
+quiet 20160914T153509 first 22 s in table 0 windows with a row 0 of 30 clicks 1328 noise -77.7
+quiet 20160914T173509 first 22 s in table 0 windows with a row 0 of 30 clicks 1764 noise -78.4
+quiet 20160914T193509 first 22 s in table 0 windows with a row 0 of 30 clicks 617 noise -82.4
+quiet 20160914T213509 first 22 s in table 0 windows with a row 0 of 30 clicks 202 noise -80.7
+quiet 20160914T233509 first 22 s in table 0 windows with a row 0 of 30 clicks 282 noise -78.9
+quiet 20160915T013509 first 22 s in table 0 windows with a row 0 of 30 clicks 243 noise -81.1
+quiet 20160915T033509 first 22 s in table 0 windows with a row 0 of 30 clicks 1288 noise -70.8
+quiet 20160915T053509 first 22 s in table 0 windows with a row 0 of 30 clicks 88 noise -75.4
+quiet 20160915T073509 first 22 s in table 0 windows with a row 0 of 30 clicks 105 noise -72.5
+quiet 20160915T093509 first 22 s in table 0 windows with a row 0 of 30 clicks 94 noise -74.2
+quiet 20160915T113509 first 22 s in table 0 windows with a row 0 of 30 clicks 121 noise -72.6
+quiet 20160915T133509 first 22 s in table 0 windows with a row 0 of 30 clicks 154 noise -72.7
+quiet 20160915T153509 first 22 s in table 0 windows with a row 0 of 30 clicks 86 noise -74.1
+quiet 20160915T173509 first 22 s in table 0 windows with a row 0 of 30 clicks 96 noise -74.5
+quiet 20160915T193509 first 22 s in table 0 windows with a row 0 of 30 clicks 142 noise -74.1
+quiet 20160915T213509 first 22 s in table 0 windows with a row 0 of 30 clicks 246 noise -75.4
+quiet 20160915T233509 first 22 s in table 0 windows with a row 0 of 30 clicks 238 noise -74.9
+quiet 20160916T001509 first 22 s in table 0 windows with a row 0 of 30 clicks 305 noise -74.8
+quiet 20160916T021509 first 22 s in table 0 windows with a row 0 of 30 clicks 267 noise -75.1
+quiet 20160916T041509 first 22 s in table 0 windows with a row 0 of 30 clicks 150 noise -75.1
+quiet 20160916T061509 first 22 s in table 0 windows with a row 0 of 30 clicks 388 noise -76.2
+quiet 20160916T081509 first 22 s in table 0 windows with a row 0 of 30 clicks 345 noise -80.6
+quiet 20160916T101509 first 22 s in table 0 windows with a row 0 of 30 clicks 446 noise -76.9
+quiet 20160916T121509 first 22 s in table 0 windows with a row 0 of 30 clicks 276 noise -78.7
+quiet 20160916T141509 first 22 s in table 0 windows with a row 0 of 30 clicks 2458 noise -62.5
+quiet 20160916T161509 first 22 s in table 0 windows with a row 0 of 30 clicks 644 noise -76.5
+quiet 20160916T181509 first 22 s in table 0 windows with a row 0 of 30 clicks 593 noise -80.5
+quiet 20160916T201509 first 22 s in table 0 windows with a row 0 of 30 clicks 440 noise -81.5
+quiet 20160916T221509 first 22 s in table 0 windows with a row 0 of 30 clicks 439 noise -80.9
+quiet 20160917T013509 first 22 s in table 0 windows with a row 0 of 30 clicks 442 noise -77.0
+quiet 20160917T033509 first 22 s in table 0 windows with a row 0 of 30 clicks 490 noise -77.1
+quiet 20160917T053509 first 22 s in table 0 windows with a row 0 of 30 clicks 855 noise -76.2
+quiet 20160917T073509 first 22 s in table 0 windows with a row 0 of 30 clicks 602 noise -77.4
+quiet 20160917T093509 first 22 s in table 0 windows with a row 0 of 30 clicks 1545 noise -75.9
+quiet 20160917T113509 first 22 s in table 0 windows with a row 0 of 30 clicks 3611 noise -72.5
+quiet 20160917T133509 first 22 s in table 0 windows with a row 0 of 30 clicks 1443 noise -80.4
+quiet 20160917T153509 first 22 s in table 0 windows with a row 0 of 30 clicks 808 noise -79.7
+quiet 20160917T173509 first 22 s in table 0 windows with a row 0 of 30 clicks 2223 noise -76.1
+quiet 20160917T193509 first 22 s in table 0 windows with a row 0 of 30 clicks 2356 noise -63.2
+quiet 20160917T213509 first 22 s in table 0 windows with a row 0 of 30 clicks 1662 noise -70.9
+quiet 20160917T233509 first 22 s in table 0 windows with a row 0 of 30 clicks 142 noise -77.6
+quiet 20160918T005509 first 22 s in table 0 windows with a row 0 of 30 clicks 433 noise -75.7
+quiet 20160918T025509 first 22 s in table 0 windows with a row 0 of 30 clicks 2551 noise -71.4
+quiet 20160918T045509 first 22 s in table 0 windows with a row 0 of 30 clicks 748 noise -72.8
+quiet 20160918T065509 first 22 s in table 0 windows with a row 0 of 30 clicks 452 noise -75.0
+quiet 20160918T085509 first 22 s in table 0 windows with a row 0 of 30 clicks 763 noise -71.4
+quiet 20160918T105509 first 22 s in table 0 windows with a row 0 of 30 clicks 657 noise -76.5
+quiet 20160918T125509 first 22 s in table 0 windows with a row 0 of 30 clicks 524 noise -75.0
+quiet 20160918T145509 first 22 s in table 0 windows with a row 0 of 30 clicks 3290 noise -67.2
+quiet 20160918T165509 first 22 s in table 0 windows with a row 0 of 30 clicks 1923 noise -68.1
+quiet 20160918T185509 first 22 s in table 0 windows with a row 0 of 30 clicks 156 noise -77.2
+quiet 20160918T205509 first 22 s in table 0 windows with a row 1 of 30 clicks 682 noise -76.8
+quiet 20160918T225509 first 22 s in table 0 windows with a row 0 of 30 clicks 130 noise -76.2
+quiet 20160919T011509 first 22 s in table 0 windows with a row 0 of 30 clicks 112 noise -77.9
+quiet 20160919T031509 first 22 s in table 0 windows with a row 0 of 30 clicks 167 noise -78.3
+quiet 20160919T051509 first 22 s in table 0 windows with a row 0 of 30 clicks 129 noise -79.5
+quiet 20160919T071509 first 22 s in table 0 windows with a row 0 of 30 clicks 135 noise -80.6
+quiet 20160919T091509 first 22 s in table 0 windows with a row 0 of 30 clicks 177 noise -78.4
+quiet 20160919T111509 first 22 s in table 0 windows with a row 0 of 30 clicks 214 noise -81.1
+quiet 20160919T131509 first 22 s in table 0 windows with a row 0 of 30 clicks 2535 noise -65.8
+quiet 20160919T151509 first 22 s in table 0 windows with a row 0 of 30 clicks 2672 noise -61.3
+quiet 20160919T171509 first 22 s in table 0 windows with a row 0 of 30 clicks 1716 noise -72.9
+quiet 20160919T191509 first 22 s in table 0 windows with a row 0 of 30 clicks 1947 noise -70.6
+quiet 20160919T211509 first 22 s in table 0 windows with a row 1 of 30 clicks 1415 noise -80.5
+quiet 20160919T231509 first 22 s in table 0 windows with a row 0 of 30 clicks 1893 noise -73.9
+NA day 20160210T053358 first 22 s in table 0 windows with a row 0 of 30 clicks 556 noise -75.8
+NA day 20160204T131358 first 22 s in table 0 windows with a row 0 of 30 clicks 158 noise -77.7
+NA day 20160214T213358 first 22 s in table 0 windows with a row 0 of 30 clicks 130 noise -71.1
+NA day 20170121T211509 first 22 s in table 0 windows with a row 0 of 30 clicks 824 noise -77.1
+NA day 20160211T205358 first 22 s in table 0 windows with a row 0 of 30 clicks 458 noise -83.2
+NA day 20161230T073509 first 22 s in table 0 windows with a row 0 of 30 clicks 72 noise -65.4
+NA day 20160123T003358 first 22 s in table 0 windows with a row 0 of 30 clicks 291 noise -77.6
+NA day 20160203T185358 first 22 s in table 0 windows with a row 0 of 30 clicks 1088 noise -76.4
+NA day 20170222T165509 first 22 s in table 0 windows with a row 0 of 30 clicks 95 noise -77.7
+NA day 20151116T183358 first 22 s in table 0 windows with a row 0 of 30 clicks 123 noise -77.0
+NA day 20170211T001509 first 22 s in table 0 windows with a row 0 of 30 clicks 93 noise -68.3
+NA day 20160329T005358 first 22 s in table 0 windows with a row 0 of 30 clicks 120 noise -72.9
+NA day 20160218T121358 first 22 s in table 0 windows with a row 0 of 30 clicks 247 noise -85.5
+NA day 20170201T081509 first 22 s in table 0 windows with a row 0 of 30 clicks 294 noise -81.4
+NA day 20160310T103358 first 22 s in table 0 windows with a row 0 of 30 clicks 201 noise -75.8
+NA day 20151113T223358 first 22 s in table 0 windows with a row 0 of 30 clicks 137 noise -76.2
+NA day 20170208T045509 first 22 s in table 0 windows with a row 0 of 30 clicks 73 noise -69.9
+NA day 20170129T125509 first 22 s in table 0 windows with a row 0 of 30 clicks 89 noise -73.9
+NA day 20170127T075509 first 22 s in table 0 windows with a row 0 of 30 clicks 101 noise -66.2
+NA day 20160119T071358 first 22 s in table 0 windows with a row 0 of 30 clicks 123 noise -71.7
+NA day 20160116T193358 first 22 s in table 0 windows with a row 0 of 30 clicks 146 noise -72.1
+NA day 20170107T035509 first 22 s in table 0 windows with a row 0 of 30 clicks 83 noise -72.9
+NA day 20170203T073509 first 22 s in table 0 windows with a row 0 of 30 clicks 88 noise -69.1
+NA day 20160302T025358 first 22 s in table 0 windows with a row 0 of 30 clicks 227 noise -81.0
+before 20160908T165509 first 22 s in table 1 windows with a row 29 of 30 clicks 7028 noise -75.8
+before 20160908T033509 first 22 s in table 0 windows with a row 0 of 30 clicks 1588 noise -70.0
+before 20160908T063509 first 22 s in table 0 windows with a row 5 of 30 clicks 4997 noise -79.6
+before 20160909T185509 first 22 s in table 0 windows with a row 0 of 30 clicks 355 noise -78.3
+before 20160909T191509 first 22 s in table 0 windows with a row 0 of 30 clicks 314 noise -78.6
+before 20160909T035509 first 22 s in table 0 windows with a row 5 of 30 clicks 1605 noise -75.2
+before 20160910T073509 first 22 s in table 0 windows with a row 17 of 30 clicks 5145 noise -78.0
+before 20160910T191509 first 22 s in table 0 windows with a row 13 of 30 clicks 5947 noise -79.3
+before 20160910T033509 first 22 s in table 1 windows with a row 14 of 30 clicks 3282 noise -78.2
+before 20160911T231509 first 22 s in table 1 windows with a row 27 of 30 clicks 6864 noise -75.0
+before 20160911T115509 first 22 s in table 0 windows with a row 2 of 30 clicks 2879 noise -78.4
+before 20160911T065509 first 22 s in table 0 windows with a row 4 of 30 clicks 3739 noise -78.7
+before 20160912T073509 first 22 s in table 0 windows with a row 1 of 30 clicks 559 noise -73.4
+before 20160912T003509 first 22 s in table 0 windows with a row 12 of 30 clicks 4695 noise -76.1
+before 20160912T223509 first 22 s in table 0 windows with a row 20 of 30 clicks 5922 noise -74.2

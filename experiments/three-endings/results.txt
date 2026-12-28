@@ -1,0 +1,161 @@
+Two readers agree fresh 302 comparisons 1653
+Two readers agree rest 297 comparisons 1357
+Roster e959f52b593563e549fa7ab1237ea26aa5fe482d067be80f3a985e7a8231366c
+Excluded 3 invalid gaps, no other screen losses, 45 without partner
+551 events on 19 tags, 14593 pairs including 933 same REC and Bout
+Abstract pairwise overlaps and common control 0.25000 0.00000
+Integer witness, center offset bounds in cs 130 161 signed floor 17/3600
+Integer witness, center offset bounds in cs 211 242 signed floor 1/1800
+Single responding arm, width, unclipped, baseline .1 .25 .5 .75
+First row per case: optimized coefficient gain. Second: integer witness gain.
+1 1 1.08574058 0.14660145 0.69870053 1.09090419 1.08574058
+1 1 4512667/240000000 -1/720 -487333/240000000 3538001/720000000 8538001/720000000
+1 2 1.79800894 0.06645168 0.31665198 0.70710475 1.40580528
+1 2 7487333/360000000 170889/160000000 670889/160000000 2287333/144000000 4987333/360000000
+1 3 0.84615391 0.05185632 0.08455363 0.13904916 0.45570114
+1 3 3487333/360000000 -1/240 -1487333/240000000 -1487333/240000000 -961999/480000000
+2 1 0.60440313 0.07642887 0.19107217 0.34765152 0.31161135
+2 1 100493/11250000 0 23081/15000000 225493/22500000 100493/11250000
+2 2 1.71763727 0.23519102 0.82670254 1.36998576 1.56105793
+2 2 225493/22500000 0 0 0 23081/15000000
+2 3 0.83697832 -0.41472503 -0.50416272 -0.53300743 0.29369511
+2 3 738979/90000000 -1/480 51479/30000000 738979/90000000 738979/90000000
+Rechecked pair witnesses [('chain-1', 815), ('chain-2', 5), ('pace', 5280), ('shared', 8481), ('single-pace', 10), ('two-paces', 1), ('unresolved', 1)]
+Date: same tag/count, spaced, all pairs impossible, single/shared/nested losses, candidates, selected, untested
+14_106 5 1 1 1 0 0 0 0 0
+14_114 4 0 0 0 0 0 0 0 0
+14_119 35 17 17 0 17 0 0 0 0
+15_061 377278 365581 365578 218683 87599 54558 4738 1727 3011
+15_078 2028 1673 1673 432 1004 190 47 47 0
+15_085 14190 13013 13013 4738 5505 2694 76 76 0
+15_090 48414 44175 44175 30331 13563 83 198 198 0
+15_091 1495 1118 1118 1100 0 18 0 0 0
+15_097 35 9 9 9 0 0 0 0 0
+15_100 364 316 316 309 0 7 0 0 0
+16_103 285 269 269 269 0 0 0 0 0
+16_115 560 357 357 357 0 0 0 0 0
+16_133 35 18 18 11 7 0 0 0 0
+16_134 56 20 20 20 0 0 0 0 0
+Total 444784 426567 426564 256260 107695 57550 5059 2048 3011
+Chosen lines digest bad7e33110d9de0f10c580436e84d52ab65849632fa690e2111031b3b4a128ba
+Post hoc, any number of calls. Group, survivors, singletons, common, nested, unresolved classes
+14_106 4 1 1 0 0
+  nested sw100b 5 3 2 L and t (ticks) 6327077000000000 5799597000000000
+14_114 19 0 4 1 0
+  nested sw091a 5 6 2 L and t (ticks) 5770583000000000 6680850000000000
+14_119 17 0 2 1 0
+  nested sw061b 6 1 5 L and t (ticks) 5000000000000000 5353333000000000
+  nested sw061b 7 1 4 L and t (ticks) 5330843999989000 5497489000011000
+  nested sw061b 15 1 1 L and t (ticks) 5000000000000000 7958833000000000
+15_061 120 2 1 3 2
+15_078 133 1 2 0 4
+16_103 1 1 0 0 0
+16_115 0 0 0 0 0
+Possibly usable groups under same nuisance family 15_061 15_078
+primary below retained uncertain failed
+15_061 1292 435 0 0
+15_078 47 0 0 0
+15_085 76 0 0 0
+15_090 198 0 0 0
+Total 1613 435 0 0
+Max errors equality norm bounds gain dual 1.3e-12 1.5e-12 4.5e-13 7e-14 1.7e-09
+Largest below-floor numerical upper bound 7.7761e-05
+Margins min median max 0.0001108523234 0.001127979558 0.005968398982
+
+primary 130500 interior shapes. Max vertex, shortfall, nuisance, sign errors 1.98e-16 0 4.91e-12 0
+Top lines 162 998 1074 pair reasons chain-1 chain-1 pace
+Exact rank 90 of 103
+Digits 12 min 242638629274760582901963200299/40653822164741756121898988000000 0.0059684087831
+Integer witness SHA-256 ba4a0b67d5c6c916153732a94a9942b0bf46e330436b7cff3c0344794cc4ecba
+Common denominator 121961466494225268365696964
+Line 162 gain 3639579492833126828903739981809/609807332471126341828484820000000 mass 121961466494225268365696964
+Line 998 gain 242638629274760582901963200299/40653822164741756121898988000000 mass 121961465708962565162071786
+Line 1074 gain 3639579481212298024289742437779/609807332471126341828484820000000 mass 121961464971847120919041938
+Digits 18 min 1819789756757537486538944402986827181/304903662521647165992331926433120000000 0.0059684089778
+Digits 24 min 14558318054060188934327541253746884958305149/2439229300173190071656298706690027904860000000 0.0059684089778
+Positive rational certificate True
+Small integer proof, d from 68 to 69 cs, floor 1/3550
+Small integer proof, d from 112 to 113 cs, floor 3/7100
+Small integer proof, d from 155 to 156 cs, floor 3/7100
+Arbitrary clipping exact exclusions by range then pace, unresolved 435 0 0
+all_paces below retained uncertain failed
+15_061 435 0 0 0
+Total 435 0 0 0
+Max errors equality norm bounds gain dual 0 0 0 0 8e-12
+Largest below-floor numerical upper bound 8.0048e-12
+
+all_paces 0 interior shapes. Max vertex, shortfall, nuisance, sign errors 0 0 0 0
+half below retained uncertain failed
+15_061 435 0 0 0
+Total 435 0 0 0
+Max errors equality norm bounds gain dual 0 0 0 0 4.3e-10
+Largest below-floor numerical upper bound 4.2618e-10
+
+half 0 interior shapes. Max vertex, shortfall, nuisance, sign errors 0 0 0 0
+arbitrary below retained uncertain failed
+15_061 435 0 0 0
+Total 435 0 0 0
+Max errors equality norm bounds gain dual 0 0 0 0 0
+Largest below-floor numerical upper bound 0
+
+arbitrary 0 interior shapes. Max vertex, shortfall, nuisance, sign errors 0 0 0 0
+Lines in every qualifying triple 1074
+Date | primary | within >18s | disjoint | same REC+Bout
+14_106 0 0 0 0
+14_114 0 0 0 0
+14_119 0 0 0 0
+15_061 435 430 1 0
+15_078 0 0 0 0
+15_085 0 0 0 0
+15_090 0 0 0 0
+15_091 0 0 0 0
+15_097 0 0 0 0
+15_100 0 0 0 0
+16_103 0 0 0 0
+16_115 0 0 0 0
+16_133 0 0 0 0
+16_134 0 0 0 0
+Triple, date, distinct event and group counts
+primary 435 1 91 1
+spaced 430 1 91 1
+disjoint 1 1 3 1
+Lost to internal and external proximity 5 429
+Selected lines 162 998 1074 margin 0.005968398982
+M post pre difference -8.66264067 6.72581159 -15.38845226
+Date numerator denominator deletion
+15_061 -0.001644492479 0.0001068653592 undefined
+Group s0 s1 s2 sum spread variance s0^2/2
+15_061 -0.00164449248 0.00229605175 -0.000651559274 -9.36750677e-17 0.00394054423 2.80024622e-06 1.35217776e-06
+Cyclic upper tail 3 of 3 including ties 1
+Sign upper tail 2 of 2 full pass False
+A post pre difference -5.27049618 10.46659620 -15.73709238
+Common shifts -1 to 1 s by .1 10.6370262 7.4405715 6.8771215 12.1041280 11.6797107 9.5133893 5.5179618 -1.6855755 -7.4001439 -13.9864576 -15.3884523 -13.0338872 -5.3185584 0.4526562 4.1234287 8.6449899 7.4679206 7.5692668 5.4264438 1.8445723 -4.1946352
+Individual shift range -15.38845226 12.10412796
+Raw half-angle check, max score error over 21 shifts M 7.91e-16
+Raw half-angle check, max score error over 21 shifts A 6.12e-16
+Ideal group triple counts 1
+Noiseless q, five active groups, full criterion 1.0 0.0 0.0
+Noiseless q, five active groups, full criterion 0.5 0.0 0.0
+Simulations 1024 unique assignments 3
+Drop largest date 15_061 triples left 0
+Omission has empty support
+Condition | positive (Wilson) | post positive (Wilson) | full (Wilson) | failed
+unchanged | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+random-0.1-all | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+random-0.1-half | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+random-0.3-all | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+random-0.3-half | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+random-0.7-all | 337 0.30101 0.35847 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+random-0.7-half | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+fixed-2 | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+fixed-3 | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+unclipped | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+onset-up | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+onset-down | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+late-up | 333 0.29720 0.35449 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+late-down | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+pace-up | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+pace-down | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+prefix-up | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+prefix-down | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024
+reverse | 331 0.29530 0.35250 | 331 0.29530 0.35250 | 0 0.00000 0.00374 | 1024

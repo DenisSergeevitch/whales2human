@@ -2,7 +2,7 @@
 
 after_score.py clall.txt S06 [--stays]
 
-S06 is a folder with the files named in pressure.sha256 and no other tag. Needs scipy. --stays also lists single stays: the click table has no licence, keep them local.
+Use the 23 files named in pressure.sha256 for the original replay or all 27 S06 records for the review. Needs scipy. --stays also lists single stays: the click table has no licence, keep them local.
 In step: a companion came up within 5 min of the whale, before or after it. Timing alike: two stays for which the nearest coming up of a companion was equally
 far away and on the same side, within 5 min.
 """
@@ -85,7 +85,7 @@ def days(data, whales, shift):
 def minutes(rows, found):
     """Minutes the cue adds and their 95% range, as in companion_wait.py."""
     grid = np.arange(-15, 15.01, .1)
-    z = np.array([pool(sums((date, y - k * on, on, gap) for date, y, on, gap in rows))[1][0] for k in grid])
+    z = np.array([pool(sums(((date, y - k * on, on, gap) for date, y, on, gap in rows), same_side=True))[1][0] for k in grid])
     low, middle, high = np.array([np.nanpercentile(pool(x)[1], [2.5, 50, 97.5]) for x in found[1:]]).T
     inside, off = grid[(z >= low.min()) & (z <= high.max())], np.abs(z - middle[0])
     return grid[off <= off.min() + 1e-9].mean(), inside.min(), inside.max()
@@ -121,10 +121,12 @@ def report(name, data, rng):
                                ("one in step", lambda on, gap, date: abs(gap) < 5, False),
                                *((f"one within {m} min, all stays beside silent companions", lambda on, gap, date, m=m: np.where(on == 0, abs(gap) < m, np.nan), False) for m in (3, 5, 10))):
         rows, *others = ([(date, y, np.where(np.isnan(on), np.nan, rule(on, gap, date)), gap if alike else None) for date, y, on, gap in world] for world in worlds)
-        pairs = np.array([share(y, on, gap)[1, 0] * np.isfinite(on).sum() for _, y, on, gap in rows]).round()
+        pairs = np.array([share(y, on, gap, same_side=alike)[1, 0] * np.isfinite(on).sum() for _, y, on, gap in rows]).round()
         if not pairs.any():
             continue
-        found = [sums(x) for x in (rows, *others)]
+        found = [sums(x, same_side=alike) for x in (rows, *others)]
+        if label.startswith("one within 3 min"):
+            print("  three-minute check, tails at higher precision: {:.8f} / {:.8f}".format(*verdict(found)[2:]))
         print("{:58s} {:5.0f} {:6d} {:6.1f}   {:.2f}   {:.2f}   {:.3f}   {:.3f}        {:+.1f} ({:+.1f} to {:+.1f})".format(
             label, pairs.sum(), (pairs > 0).sum(), sum(found[0].values())[1, 0], *verdict(found), *minutes(rows, found)))
     band = (far >= 5) & (far < 15)

@@ -1,0 +1,43 @@
+# echoes with the published tracks and vertical
+sav505: 46 recordings, 0 not remade, 154 whales. Middle misfit +0.5 deg, beyond 5 deg 40.3%, taken out 65 whales (42.2%), echoes taken out 51.5%
+sav510: 34 recordings, 0 not remade, 60 whales. Middle misfit -0.0 deg, beyond 5 deg 41.7%, taken out 25 whales (41.7%), echoes taken out 38.1%
+wil511: 74 recordings, 0 not remade, 161 whales. Middle misfit +2.0 deg, beyond 5 deg 28.6%, taken out 39 whales (24.2%), echoes taken out 31.7%
+sav509: 178 recordings, 0 not remade, 678 whales. Middle misfit +1.2 deg, beyond 5 deg 31.0%, taken out 188 whales (27.7%), echoes taken out 30.3%
+sav679: 89 recordings, 0 not remade, 259 whales. Middle misfit +1.5 deg, beyond 5 deg 20.8%, taken out 51 whales (19.7%), echoes taken out 21.6%
+wil504: 171 recordings, 0 not remade, 507 whales. Middle misfit +2.0 deg, beyond 5 deg 17.0%, taken out 63 whales (12.4%), echoes taken out 20.1%
+wil532: 158 recordings, 0 not remade, 525 whales. Middle misfit +3.0 deg, beyond 5 deg 23.4%, taken out 95 whales (18.1%), echoes taken out 24.9%
+wil379: 198 recordings, 0 not remade, 637 whales. Middle misfit +2.4 deg, beyond 5 deg 35.9%, taken out 200 whales (31.4%), echoes taken out 39.6%
+ble501: 298 recordings, 0 not remade, 794 whales. Middle misfit +0.7 deg, beyond 5 deg 16.2%, taken out 116 whales (14.6%), echoes taken out 15.8%
+ble705: 723 recordings, 0 not remade, 3203 whales. Middle misfit +0.8 deg, beyond 5 deg 13.0%, taken out 388 whales (12.1%), echoes taken out 7.6%
+ble508: 402 recordings, 0 not remade, 2839 whales. Middle misfit -0.2 deg, beyond 5 deg 32.3%, taken out 881 whales (31.0%), echoes taken out 13.8%
+# with the shape and the corrected vertical of #2986. NAME-0 is the time before the recorder first moved, NAME-1 after that
+wil532-0: 42 recordings, 0 not remade, 154 whales. Middle misfit +2.8 deg, beyond 5 deg 26.6%, taken out 33 whales (21.4%), echoes taken out 24.6%
+wil532-1: 120 recordings, 0 not remade, 401 whales. Middle misfit +3.0 deg, beyond 5 deg 23.7%, taken out 75 whales (18.7%), echoes taken out 26.9%
+wil511-0: 39 recordings, 0 not remade, 103 whales. Middle misfit +1.5 deg, beyond 5 deg 18.4%, taken out 14 whales (13.6%), echoes taken out 27.9%
+wil511-1: 35 recordings, 0 not remade, 62 whales. Middle misfit +3.3 deg, beyond 5 deg 35.5%, taken out 18 whales (29.0%), echoes taken out 34.5%
+wil504-0: 171 recordings, 0 not remade, 513 whales. Middle misfit +2.1 deg, beyond 5 deg 18.5%, taken out 74 whales (14.4%), echoes taken out 21.6%
+wil379-0: 197 recordings, 0 not remade, 645 whales. Middle misfit +2.3 deg, beyond 5 deg 37.4%, taken out 219 whales (34.0%), echoes taken out 40.0%
+sav679-0: 89 recordings, 0 not remade, 258 whales. Middle misfit +1.6 deg, beyond 5 deg 20.5%, taken out 56 whales (21.7%), echoes taken out 22.8%
+sav505-0: 45 recordings, 0 not remade, 152 whales. Middle misfit +0.3 deg, beyond 5 deg 36.2%, taken out 54 whales (35.5%), echoes taken out 49.2%
+sav510-0: 31 recordings, 0 not remade, 56 whales. Middle misfit -1.0 deg, beyond 5 deg 46.4%, taken out 25 whales (44.6%), echoes taken out 42.4%
+sav509-0: 178 recordings, 0 not remade, 685 whales. Middle misfit +1.3 deg, beyond 5 deg 31.2%, taken out 191 whales (27.9%), echoes taken out 30.9%
+ble501-0: 305 recordings, 0 not remade, 811 whales. Middle misfit +0.9 deg, beyond 5 deg 17.5%, taken out 123 whales (15.2%), echoes taken out 15.7%
+ble705-0: 725 recordings, 0 not remade, 3217 whales. Middle misfit +0.9 deg, beyond 5 deg 13.2%, taken out 392 whales (12.2%), echoes taken out 8.0%
+ble508-0: 408 recordings, 0 not remade, 2930 whales. Middle misfit +0.7 deg, beyond 5 deg 35.4%, taken out 965 whales (32.9%), echoes taken out 21.5%
+# with the first leans of #2986, withdrawn by their author
+sav505: 44 recordings, 0 not remade, 156 whales. Middle misfit +0.3 deg, beyond 5 deg 36.5%, taken out 51 whales (32.7%), echoes taken out 48.6%
+sav510: 32 recordings, 0 not remade, 60 whales. Middle misfit -0.1 deg, beyond 5 deg 41.7%, taken out 23 whales (38.3%), echoes taken out 39.8%
+wil511: 71 recordings, 0 not remade, 143 whales. Middle misfit +1.8 deg, beyond 5 deg 30.8%, taken out 32 whales (22.4%), echoes taken out 35.5%
+sav509: 182 recordings, 0 not remade, 689 whales. Middle misfit +1.2 deg, beyond 5 deg 30.2%, taken out 192 whales (27.9%), echoes taken out 30.3%
+sav679: 91 recordings, 0 not remade, 253 whales. Middle misfit +1.6 deg, beyond 5 deg 21.7%, taken out 54 whales (21.3%), echoes taken out 22.1%
+wil504: 169 recordings, 0 not remade, 510 whales. Middle misfit +2.1 deg, beyond 5 deg 19.4%, taken out 82 whales (16.1%), echoes taken out 22.0%
+wil532: 159 recordings, 0 not remade, 511 whales. Middle misfit +2.8 deg, beyond 5 deg 21.7%, taken out 93 whales (18.2%), echoes taken out 23.4%
+wil379: 189 recordings, 0 not remade, 588 whales. Middle misfit +1.9 deg, beyond 5 deg 33.2%, taken out 172 whales (29.3%), echoes taken out 37.1%
+ble501: 306 recordings, 0 not remade, 789 whales. Middle misfit +0.9 deg, beyond 5 deg 18.3%, taken out 127 whales (16.1%), echoes taken out 16.2%
+ble705: 722 recordings, 0 not remade, 3199 whales. Middle misfit +0.9 deg, beyond 5 deg 13.3%, taken out 397 whales (12.4%), echoes taken out 8.1%
+ble508: 409 recordings, 0 not remade, 2899 whales. Middle misfit +0.7 deg, beyond 5 deg 35.3%, taken out 947 whales (32.7%), echoes taken out 21.4%
+# with that shape and the mast taken as upright
+wil379: 173 recordings, 0 not remade, 493 whales. Middle misfit +0.2 deg, beyond 5 deg 34.3%, taken out 151 whales (30.6%), echoes taken out 39.1%
+wil504: 133 recordings, 0 not remade, 324 whales. Middle misfit +0.6 deg, beyond 5 deg 26.2%, taken out 76 whales (23.5%), echoes taken out 29.6%
+wil511: 63 recordings, 0 not remade, 122 whales. Middle misfit +0.8 deg, beyond 5 deg 50.0%, taken out 51 whales (41.8%), echoes taken out 48.6%
+wil532: 147 recordings, 0 not remade, 415 whales. Middle misfit +1.9 deg, beyond 5 deg 13.0%, taken out 48 whales (11.6%), echoes taken out 15.6%

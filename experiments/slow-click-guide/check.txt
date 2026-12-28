@@ -1,0 +1,2 @@
+test years 2022 + 2024-25: 1047 cases, 54 weeks, R_obs 0.8936, R_chance 1.0004, E -0.1067
+2023: 559 cases, 25 weeks, R_obs 0.9946, R_chance 0.9968, E -0.0022

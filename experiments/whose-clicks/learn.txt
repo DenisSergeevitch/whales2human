@@ -1,0 +1,5 @@
+1679 rows of sperm whales and 1358 of others in 110 weeks teach
+0 rows of sperm whales and 982 of others in 59 weeks set the limits
+whose-models\0.pt: 6000 steps in 257 s, loss 0.590 at first, 0.013 at the end
+whose-models\1.pt: 6000 steps in 257 s, loss 0.581 at first, 0.014 at the end
+{'spectrum, fading and pulses': 1.05, 'middle of the spectrum': 0.776, 'loudness, height and number': 0.443, 'network': 1.292}

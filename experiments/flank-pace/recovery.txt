@@ -1,0 +1,14 @@
+measured 304 {'0': 58, '1': 86, 'lost': 94, 'small': 66} flagged 4 off-axis 0 of 912
+unscored 337 {'0': 12, '1': 17, 'lost': 292, 'small': 16} flagged 15 off-axis 2 of 1011
+agreement 133 of 140 additional 14 in 11 blocks
+original reason {'missing': 11, 'sparse': 1, 'tie': 2}
+first disagreement 2024 20240807T022124Z 0 2 1 0
+measurement gates pass
+set n dates blocks motion cue gain lo hi delete_min delete_max
+original 304 67 46 0.2333023 0.2395300 -0.0062277 -0.0198371 0.0076053 -0.0092344 -0.0037887
+unresolved 337 limits -0.04690459 +0.03508587 minimum for >0 and >=.010 48 74
+additional 14 13 11 0.2222190 0.2285452 -0.0063262 -0.0464449 0.0333247 -0.0156054 0.0049496
+extended 318 68 47 0.2300613 0.2374844 -0.0074230 -0.0203991 0.0060111 -0.0103904 -0.0050631
+unresolved 323 limits -0.04612667 +0.03362713 minimum for >0 and >=.010 47 73
+with_flags 333 68 47 0.2283873 0.2350935 -0.0067062 -0.0197606 0.0067780 -0.0096579 -0.0043306
+no_gaps 307 67 46 0.2329638 0.2384027 -0.0054389 -0.0191008 0.0083489 -0.0084281 -0.0029824

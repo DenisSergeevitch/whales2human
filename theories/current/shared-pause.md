@@ -66,7 +66,7 @@ The gain fades between 2 and 2.5 s and is gone by 3 s.
 
 - **A timing fact.** On these annotations another role's coda, when it comes, starts within about 2.5 s of the previous coda's end far more often than the same role's next coda does. Beyond that the pause says nothing about who comes next.
 - **The two explanations both predict that step.** A minimum gap before a whale repeats itself and a habit of replying quickly would both give it. Same-role repeats do occur from 0.5 s (3 of 148 arrivals under 1 s, 45 of 127 between 1 and 2 s), so it is not a hard limit. This test cannot separate the two.
-- A local role is an annotation, not a verified individual. Annotators may have used timing to split roles, and that cannot be checked without the audio.
+- A local role is an annotation, not a verified individual. Annotators may have used timing to split roles, and that cannot be checked without the audio. [T-3086](who-calls-next.md) asked the same with callers told apart by the sound of their clicks or by direction: at one Pacific reef the 2.5 s step does not show, off Hawaii it is open. Undecided.
 - Gaps between annotated codas are not proof of silence. A missed coda would change both the pause and the predecessor.
 - The arrival is given. Nothing here predicts when the next coda starts.
 - The progress bar does not move. A timing correlation on spent dates passes no listener check.

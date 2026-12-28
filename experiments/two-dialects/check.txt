@@ -1,0 +1,6 @@
+SCB_H  visits 127  used 118  left out 9  heard 32  expected 23.39
+SCB_N  visits 48  used 41  left out 7  heard 11  expected 7.81
+SCB_M  visits 23  used 17  left out 6  heard 3  expected 2.86
+SCB_P  visits 32  used 24  left out 8  heard 0  expected 0.11
+SCB_T  visits 33  used 30  left out 3  heard 0  expected 0.36
+all  heard 46  expected 34.53  ratio 1.332

@@ -3,6 +3,10 @@
 [Report](../../theories/failed/buzz-side.md) · [plan](plan.md)
 · [decisions](decisions.md) · [#1286](https://github.com/DenisSergeevitch/whales2human/pull/1286)
 
+For the corrected flags and timing checks see the
+[one-second replay](clock.md). It uses the same fit and decision rule
+with a third source, S2648R. The original replay below is unchanged.
+
 ## Run from the repository root
 
 POSIX shell, tested analysis with Python 3.11.1. Keep the originals and

@@ -1,0 +1,21 @@
+outside windows 27885 25287 common 443 votes 11 edges 434 long pairs 36 decoys 0 0 0 0 0 0
+clock exact 29786908090383526662348837183541179206057099/20545125743756161823323224537000000000 205450067768625183022964074073/205451257437561618233232245370
+block deletions 11 ppm -5.796242454 -5.786384424
+constant brackets and limiting pairs 77
+constant 20m 1449748.978256697 1449682.017922326 (2092, 155, 2117, 2402) (2173, 119, 2180, 2467)
+fitted 20m 1449827.197992989 1449842.210903158 (2173, 0, 2163, 2451) (2173, 119, 2180, 2467)
+reversed 20m 1449684.828837818 1449521.824941495 (2092, 155, 2117, 2402) (2173, 119, 2180, 2467)
+fixed map 2092 first surviving whole mm 0
+fixed map 2173 first surviving whole mm 18067
+group omitted ppm -5.855320206 20m margin ms 0.903863911
+group omitted ppm -5.802604415 20m margin ms 1.012631662
+group omitted ppm -5.777927274 20m margin ms 1.556179899
+2092 distinct emissions 156 min gap ms 31.365160953 separation upper um 7935651
+failures per block deletion 0 0 0 0 0 0 0 0 0 0 0 distinct maps passing 7 / 7
+disjoint per group deletion 16 0 3
+2173 distinct emissions 226 min gap ms 11.528271479 separation upper um 19836626
+failures per block deletion 14 0 14 0 22 22 18 24 24 18 18 distinct maps passing 1 / 7
+disjoint per group deletion 55 39 34
+2173-alt distinct emissions 226 min gap ms 11.448491400 separation upper um 19948592
+failures per block deletion 0 0 0 0 0 0 0 0 0 0 0 distinct maps passing 7 / 7
+disjoint per group deletion 35 25 34

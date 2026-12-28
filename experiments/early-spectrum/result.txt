@@ -1,0 +1,106 @@
+codes, metadata, tags 1375 1375 3933
+spectrum rows, IDs, IDs outside codes, IDs missing metadata or tags 7168 1375 0 6
+Fields give count, pooled percent, equal-date percent
+
+restore second views False
+first exclusion or kept {'kept': 1236, 'length': 9, 'missing metadata': 6, 'second view': 124}
+single-click maximum
+extra clicks until stable {0: 6456}
+all dates 14 positions 6456
+revised 0 0.00000 0.00000
+early 120 1.85874 1.65917
+full 120 1.85874 1.65917
+nonterminal dates 14 positions 5220
+revised 0 0.00000 0.00000
+early 104 1.99234 1.76011
+full 104 1.99234 1.76011
+common dates 14 positions 5220
+revised 0 0.00000 0.00000
+early 93 1.78161 1.54371
+full 93 1.78161 1.54371
+copy 424 8.12261 8.79121
+common_nonterminal dates 14 positions 3984
+revised 0 0.00000 0.00000
+early 77 1.93273 1.64152
+full 77 1.93273 1.64152
+copy 344 8.63454 9.33566
+dates, nonterminal n and early errors, common n and early and copy errors
+2014-106 333 10 252 6 43
+2014-114 112 0 84 0 3
+2014-119 240 5 181 4 26
+2015-061 1564 16 1195 15 54
+2015-078 438 7 342 4 24
+2015-085 834 32 640 23 63
+2015-090 630 4 478 2 29
+2015-091 262 5 197 3 15
+2015-097 65 0 50 0 4
+2015-100 313 14 237 10 36
+2016-103 207 10 161 10 35
+2016-115 14 0 7 0 0
+2016-133 128 0 97 0 6
+2016-134 80 1 63 0 6
+copy minus early, equal-date points, omission min and max 7.69414 7.09154 8.28599
+passes True
+artificial shared maximum
+extra clicks until stable {0: 6340, 1: 68, 2: 24, 3: 16, 4: 6, 5: 1, 8: 1}
+all dates 14 positions 6456
+revised 116 1.79678 2.09847
+early 323 5.00310 4.99504
+full 439 6.79988 7.09350
+nonterminal dates 14 positions 5220
+revised 116 2.22222 2.59552
+early 244 4.67433 4.57239
+full 360 6.89655 7.16791
+common dates 14 positions 5220
+revised 46 0.88123 1.07894
+early 296 5.67050 5.66162
+full 342 6.55172 6.74056
+copy 424 8.12261 8.79121
+common_nonterminal dates 14 positions 3984
+revised 46 1.15462 1.41311
+early 217 5.44679 5.30787
+full 263 6.60141 6.72098
+copy 344 8.63454 9.33566
+
+restore second views True
+first exclusion or kept {'kept': 1357, 'length': 12, 'missing metadata': 6}
+single-click maximum
+extra clicks until stable {0: 7094}
+all dates 14 positions 7094
+revised 0 0.00000 0.00000
+early 124 1.74796 1.55593
+full 124 1.74796 1.55593
+nonterminal dates 14 positions 5737
+revised 0 0.00000 0.00000
+early 108 1.88252 1.66511
+full 108 1.88252 1.66511
+common dates 14 positions 5737
+revised 0 0.00000 0.00000
+early 96 1.67335 1.44446
+full 96 1.67335 1.44446
+copy 454 7.91354 8.50189
+common_nonterminal dates 14 positions 4380
+revised 0 0.00000 0.00000
+early 80 1.82648 1.55452
+full 80 1.82648 1.55452
+copy 368 8.40183 8.96233
+artificial shared maximum
+extra clicks until stable {0: 6969, 1: 71, 2: 29, 3: 17, 4: 6, 5: 1, 8: 1}
+all dates 14 positions 7094
+revised 125 1.76205 2.08869
+early 344 4.84917 4.91940
+full 469 6.61122 7.00809
+nonterminal dates 14 positions 5737
+revised 125 2.17884 2.58236
+early 258 4.49712 4.49785
+full 383 6.67596 7.08021
+common dates 14 positions 5737
+revised 51 0.88897 1.08648
+early 316 5.50811 5.59359
+full 367 6.39707 6.68007
+copy 454 7.91354 8.50189
+common_nonterminal dates 14 positions 4380
+revised 51 1.16438 1.42198
+early 230 5.25114 5.24357
+full 281 6.41553 6.66555
+copy 368 8.40183 8.96233

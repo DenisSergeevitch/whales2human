@@ -1,0 +1,5 @@
+  ends at any minute alike: error taken off -0.9%, 95% range above 0 in 0%, below 10% in 100% of 48 worlds
+  lengths spread by a factor of 2.23: error taken off -1.1%, 95% range above 0 in 0%, below 10% in 100% of 48 worlds
+  lengths spread by a factor of 1.65: error taken off +2.2%, 95% range above 0 in 52%, below 10% in 100% of 48 worlds
+  lengths spread by a factor of 1.35: error taken off +14.7%, 95% range above 0 in 100%, below 10% in 0% of 48 worlds
+  lengths spread by a factor of 1.22: error taken off +30.2%, 95% range above 0 in 100%, below 10% in 0% of 48 worlds

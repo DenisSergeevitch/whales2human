@@ -1,0 +1,3 @@
+all: ours +0.522; strangers put into the recording: middle -0.026, 95% below +0.193, as high in 0.0050 of 200; 76 pairs each
+12 to 20 degrees: ours +0.583; strangers put into the recording: middle +0.001, 95% below +0.361, as high in 0.0100 of 200; 30 pairs each
+20 or more: ours +0.480; strangers put into the recording: middle -0.044, 95% below +0.315, as high in 0.0100 of 200; 46 pairs each

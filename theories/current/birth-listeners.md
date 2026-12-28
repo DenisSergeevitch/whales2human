@@ -17,6 +17,17 @@
 
 We rejected digitising Fig. 6 as a substitute for item 1: its one-minute bars are coarser than the 10 s horizon, and an onset misplaced by 30 s would compare unrelated movement. Item 2 has a separate limit that does not block the test: the telemetry read by the public loader has no drone yaw or compass field, so headings exist only in image coordinates and the plan uses turns relative to the group.
 
+## Do 15 starts fit the film?
+
+[Coverage audit](../../experiments/birth-coverage/README.md) · @ormeilu · [#3694](https://github.com/DenisSergeevitch/whales2human/pull/3694) · 27 December 2026.
+On the approximate T-237 clock, 18 annotated starts fall inside the 17
+public clips and 14 clear the revised margins, one short of the minimum.
+Moving all origins three seconds later gives 15. This illustrates the
+uncertainty. Neither clock qualifies for scoring. Of the seven movies
+attached to Aluma et al., two lack audio and five decode entirely to zeros.
+Once independent clock records exist, check the actual aligned frame
+intervals and count eligible starts before opening any movement outcomes.
+
 ## The test that runs when both arrive
 
 The scorer records the input versions and checksums, checks the abstention rules and then runs the [frozen plan](../../experiments/birth-listeners-plan.md#frozen-design-to-run-once-alignment-and-tracks-are-available) once, as revised [before scoring](../../experiments/birth-listeners-plan.md#revision-after-review-2026-12-20-before-any-scoring):

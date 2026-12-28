@@ -1,0 +1,112 @@
+list 199a 36 498 497
+list 199b 38 414 412
+list 199c 84 385 384
+list 182a 149 506 504
+list 182b 137 349 347
+list 186a 5 841 832
+list 186b 35 621 618
+list 241a 225 1465 1459
+list 241b 140 1197 1195
+list 244a 58 1398 1388
+list 245a 29 538 538
+list 255b 41 740 738
+list 255c 29 473 471
+list 259a 21 405 405
+list 259b 20 1017 1017
+illustrated 199c 199a 14 eligible
+illustrated 199c 199a 50 preceding-SC
+illustrated 199c 199a 75 no-aged-RC
+illustrated 199c 199b 14 no-aged-RC
+illustrated 199c 199b 50 preceding-SC
+illustrated 199c 199b 75 no-aged-RC
+flow 199a 199b 199c {'outside': 16, 'preceding-SC': 254, 'eligible': 19, 'no-aged-RC': 27, 'later': 1}
+direction 199a 199b 2 2 0
+direction 199a 199c 2 1 0
+direction 199b 199a 4 1 0
+direction 199b 199c 3 1 1
+direction 199c 199a 7 1 0
+direction 199c 199b 0 0 0
+case A B SCrank run control end earlier 199b 199a 1 186 170 1 0
+case A B SCrank run control end earlier 199c 199a 4 188 187 0 0
+case A B SCrank run control end earlier 199b 199a 7 225 224 0 0
+case A B SCrank run control end earlier 199c 199a 8 228 227 0 0
+case A B SCrank run control end earlier 199b 199a 18 248 247 0 0
+case A B SCrank run control end earlier 199c 199a 9 252 251 1 0
+case A B SCrank run control end earlier 199c 199a 11 271 256 0 0
+case A B SCrank run control end earlier 199c 199a 14 283 281 0 0
+case A B SCrank run control end earlier 199c 199a 69 316 314 0 0
+case A B SCrank run control end earlier 199b 199a 30 393 392 0 0
+case A B SCrank run control end earlier 199c 199a 83 467 466 0 0
+case A B SCrank run control end earlier 199a 199b 6 19 18 1 0
+case A B SCrank run control end earlier 199a 199b 22 246 192 1 0
+case A B SCrank run control end earlier 199b 199c 6 61 60 0 1
+case A B SCrank run control end earlier 199b 199c 7 153 152 1 0
+case A B SCrank run control end earlier 199b 199c 13 157 156 0 0
+case A B SCrank run control end earlier 199a 199c 18 197 196 1 0
+case A B SCrank run control end earlier 199a 199c 26 359 358 0 0
+flow 182a 182b {'outside': 11, 'preceding-SC': 232, 'no-aged-RC': 28, 'eligible': 15, 'later': 0}
+direction 182a 182b 7 1 0
+direction 182b 182a 8 1 1
+case A B SCrank run control end earlier 182b 182a 1 11 9 0 0
+case A B SCrank run control end earlier 182b 182a 7 12 11 0 0
+case A B SCrank run control end earlier 182b 182a 14 45 43 0 0
+case A B SCrank run control end earlier 182b 182a 18 58 57 0 0
+case A B SCrank run control end earlier 182b 182a 33 142 141 0 0
+case A B SCrank run control end earlier 182b 182a 37 162 86 0 1
+case A B SCrank run control end earlier 182b 182a 69 163 162 1 0
+case A B SCrank run control end earlier 182b 182a 84 218 215 0 0
+case A B SCrank run control end earlier 182a 182b 64 24 22 0 0
+case A B SCrank run control end earlier 182a 182b 71 57 54 0 0
+case A B SCrank run control end earlier 182a 182b 72 81 78 0 0
+case A B SCrank run control end earlier 182a 182b 81 97 96 0 0
+case A B SCrank run control end earlier 182a 182b 91 245 244 0 0
+case A B SCrank run control end earlier 182a 182b 93 259 254 0 0
+case A B SCrank run control end earlier 182a 182b 100 341 322 1 0
+flow 186a 186b {'outside': 4, 'preceding-SC': 28, 'no-aged-RC': 7, 'eligible': 1, 'later': 0}
+direction 186a 186b 0 0 0
+direction 186b 186a 1 0 0
+case A B SCrank run control end earlier 186b 186a 17 546 536 0 0
+flow 241a 241b {'no-aged-RC': 30, 'preceding-SC': 319, 'eligible': 15, 'outside': 1, 'later': 0}
+direction 241a 241b 9 3 4
+direction 241b 241a 6 3 2
+case A B SCrank run control end earlier 241b 241a 69 98 97 1 0
+case A B SCrank run control end earlier 241b 241a 94 129 87 0 0
+case A B SCrank run control end earlier 241b 241a 101 260 259 1 1
+case A B SCrank run control end earlier 241b 241a 124 1003 1002 0 0
+case A B SCrank run control end earlier 241b 241a 132 1198 1196 1 1
+case A B SCrank run control end earlier 241b 241a 134 1279 1277 0 0
+case A B SCrank run control end earlier 241a 241b 80 175 172 1 1
+case A B SCrank run control end earlier 241a 241b 86 245 243 0 0
+case A B SCrank run control end earlier 241a 241b 95 307 306 0 0
+case A B SCrank run control end earlier 241a 241b 125 665 662 1 1
+case A B SCrank run control end earlier 241a 241b 127 730 729 0 0
+case A B SCrank run control end earlier 241a 241b 139 733 731 0 0
+case A B SCrank run control end earlier 241a 241b 167 1019 1018 0 0
+case A B SCrank run control end earlier 241a 241b 181 1130 1123 1 1
+case A B SCrank run control end earlier 241a 241b 206 1143 1141 0 1
+flow 244a 245a {'outside': 20, 'preceding-SC': 62, 'no-aged-RC': 4, 'eligible': 1, 'later': 0}
+direction 244a 245a 0 0 0
+direction 245a 244a 1 0 1
+case A B SCrank run control end earlier 245a 244a 6 1076 1074 0 1
+flow 255b 255c {'outside': 5, 'preceding-SC': 49, 'no-aged-RC': 13, 'eligible': 3, 'later': 0}
+direction 255b 255c 1 1 1
+direction 255c 255b 2 2 1
+case A B SCrank run control end earlier 255c 255b 6 92 90 1 1
+case A B SCrank run control end earlier 255c 255b 25 482 480 1 0
+case A B SCrank run control end earlier 255b 255c 8 292 290 1 1
+flow 259a 259b {'outside': 6, 'preceding-SC': 30, 'no-aged-RC': 3, 'eligible': 2, 'later': 0, 'no-control': 1}
+direction 259a 259b 1 0 1
+direction 259b 259a 0 0 0
+case A B SCrank run control end earlier 259a 259b 12 186 182 0 1
+0 n/end/control/win/tie/loss/reused 54 17 12 10 39 5 0 equal -0.188889 best-sign 0.03125 {'199': 0.277778, '182': 0.066667, '186': 0, '241': 0, '244': -1, '255': 0.333333, '259': -1}
+omit-199 n/end/control/win/tie/loss/reused 36 11 11 4 28 4 0 equal -0.266667 best-sign 0.0625 {'182': 0.066667, '186': 0, '241': 0, '244': -1, '255': 0.333333, '259': -1}
+omit-182 n/end/control/win/tie/loss/reused 39 15 11 8 27 4 0 equal -0.231481 best-sign 0.0625 {'199': 0.277778, '186': 0, '241': 0, '244': -1, '255': 0.333333, '259': -1}
+omit-186 n/end/control/win/tie/loss/reused 53 17 12 10 38 5 0 equal -0.22037 best-sign 0.03125 {'199': 0.277778, '182': 0.066667, '241': 0, '244': -1, '255': 0.333333, '259': -1}
+omit-241 n/end/control/win/tie/loss/reused 39 11 6 9 26 4 0 equal -0.22037 best-sign 0.03125 {'199': 0.277778, '182': 0.066667, '186': 0, '244': -1, '255': 0.333333, '259': -1}
+omit-244 n/end/control/win/tie/loss/reused 53 17 11 10 39 4 0 equal -0.053704 best-sign 0.0625 {'199': 0.277778, '182': 0.066667, '186': 0, '241': 0, '255': 0.333333, '259': -1}
+omit-255 n/end/control/win/tie/loss/reused 51 14 10 9 37 5 0 equal -0.275926 best-sign 0.0625 {'199': 0.277778, '182': 0.066667, '186': 0, '241': 0, '244': -1, '259': -1}
+omit-259 n/end/control/win/tie/loss/reused 53 17 11 10 39 4 0 equal -0.053704 best-sign 0.0625 {'199': 0.277778, '182': 0.066667, '186': 0, '241': 0, '244': -1, '255': 0.333333}
+-5 n/end/control/win/tie/loss/reused 50 12 11 7 37 6 0 equal -0.380952 best-sign 0.0625 {'199': 0.333333, '182': 0, '186': -1, '241': 0, '244': -1, '255': 0, '259': -1}
+5 n/end/control/win/tie/loss/reused 52 16 11 9 39 4 0 equal -0.081933 best-sign 0.125 {'199': 0, '182': 0.176471, '186': 0, '241': 0.25, '244': -1, '255': 0, '259': 0}
+-15 n/end/control/win/tie/loss/reused 52 14 13 8 37 7 0 equal 0.063265 best-sign 0.015625 {'199': 0, '182': 0.142857, '186': -0.333333, '241': -0.2, '244': 0.333333, '255': 1, '259': -0.5}
+screen n/end/control/win/tie/loss/reused 54 17 12 10 39 5 0 equal -0.188889 best-sign 0.03125 {'199': 0.277778, '182': 0.066667, '186': 0, '241': 0, '244': -1, '255': 0.333333, '259': -1}

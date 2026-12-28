@@ -1,0 +1,51 @@
+the table holds dives from 10 m on, the plan said 100 m; the same rule on dives to 100 m only
+  sw15_061a: 5719, 4 of 4 dives fit, begins 9:54:14, next best score 2
+  sw15_061c: 5712, 4 of 4 dives fit, begins 12:23:41, next best score 2
+  sw15_090c: 6058, 4 of 5 dives fit, begins 10:14:00, next best score 1
+  tags with a known wearer: 11 named, 11 as in S19A; named before and no longer: sw15_078a, sw15_078b, sw16_133b
+bouts of surface photographs that fall in a dive, clock of the camera that reads late, a photograph may read 149 or 155 s early
+  sw15_061a 5719: 0 of 3
+  sw15_061b 5586: 0 of 5
+  sw15_061c 5712: 0 of 2
+  sw15_078a 5151: 0 of 1
+  sw15_078b 5133: 0 of 8
+  sw15_085a 5151: 0 of 1
+the planned check passes with all three clocks wrong by 10 to 120 min in 18% of tries
+seconds between the starts of two records, by photographs and by sounds on both tags
+  sw15_061b and sw15_061c: 3832 and 3833.8, -1.8
+  sw15_090a and sw15_090b: 1449 and 1449.8, -0.8
+  sw15_078a and sw15_078b: 1220 and 1224.2, -4.2
+new pairs of tags on one clock
+  sw15_061a sw15_061b: time on the second = time on the first less 4986 s; both on a whale for 2.8 h; dives to 100 m 3 and 3
+  sw15_061a sw15_061c: time on the second = time on the first less 8818 s; both on a whale for 1.7 h; dives to 100 m 2 and 2
+  sw15_090a sw15_090c: time on the second = time on the first less 4789 s; both on a whale for 7.9 h; dives to 100 m 5 and 6
+  sw15_090b sw15_090c: time on the second = time on the first less 3340 s; both on a whale for 7.6 h; dives to 100 m 5 and 6
+rests of a minute or more that two whales share, between a dive to 50 m and one to 200 m, and how much later the second leaves
+  sw15_061a sw15_061b: -423 s
+  sw15_061a sw15_061c: none
+  sw15_090a sw15_090c: -3537 s, 407 s, 11 s
+  sw15_090b sw15_090c: -3536 s, 407 s, 11 s
+records begin, by the camera that reads late: sw15_061a 5719 9:56:43, sw15_061b 5586 11:19:49, sw15_061c 5712 12:23:41, sw15_090a 5560 8:54:11, sw15_090b 5151 9:18:20, sw15_090c 6058 10:14:00
+one lift of the tail counted once, also if both cameras took it
+  sw15_061a: 5719, 4 of 4, next best score 2, named
+  sw15_061c: 5712, 3 of 3, next best score 2, named
+  sw15_090c: 6058, 5 of 5, next best score 2, named
+  tags with a known wearer: 12 named, 12 as in S19A
+  these are 9 whales on 12 tags; the new names in S19A: 5719 on 106b, 5712 on 115b
+adults and calves in the pictures of the tails that name sw15_061a: 1 and 0, 1 and 0, 1 and 0, 1 and 0
+photographs of a tag being put on, near the start of sw16_133b: +16 s, age class C
+last photograph of a whale with a number in the 30 s before the tag went on, clock from the rule
+  sw15_061a: 5719, 2 s before; rule 5719, S19A -
+  sw15_061c: 5712, 6 s before; rule 5712, S19A -
+  sw15_090a: 5560, 3 s before; rule 5560, S19A 5560
+  sw15_090c: 6219, 7 s before; rule 6058, S19A -
+  sw15_091a: 5759, 21 s before; rule 5759, S19A 5759
+  sw15_100b: 5979, 5 s before; rule 5979, S19A 5979
+  the calf 6219: 3 minutes with a photograph of it while the tag was deep
+the rule names some whale when the dives of the tag come in another order, of 600 tries; one lift counted once
+  sw15_061a: 4, with a score as high as the real one (4) 0
+  sw15_061c: 16, with a score as high as the real one (3) 16
+  sw15_090c: 0, with a score as high as the real one (5) 0
+real dives of a tag against the photographs of each other day
+  as planned: a whale is named in 3 of 264, 3 of 21 on 2 March 2015; with a score of 4 or more in 0
+  one lift counted once: a whale is named in 1 of 264, 1 of 21 on 2 March 2015; with a score of 4 or more in 0

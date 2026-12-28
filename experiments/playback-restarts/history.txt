@@ -1,0 +1,42 @@
+bouts, matches, earlier active, earlier stops, active, stops 66 45 32 8 31 10
+within each group: all pairs, disjoint, paired range, completed range
+day
+1 6 2 0 0 | 0 0
+2 6 1 0 1 | 1/2 1/2
+3 7 1 -1 -1 | -1 -1
+totals 19 4
+equal groups -1/6 -1/6
+Short recipient 1/4 1/4
+Regular recipient 1 1
+half-difference -3/8 -3/8
+half-sum 5/8 5/8
+presence
+1 6 2 0 0 | 0 0
+2 2 1 0 1 | -1/14 1/2
+3 1 1 -1 -1 | -1 -1/4
+totals 9 4
+equal groups -5/14 1/12
+Short recipient -1/28 1/4
+Regular recipient 1/4 1
+half-difference -29/56 0
+half-sum 3/28 5/8
+presence+size
+1 2 1 0 0 | -1/5 1/5
+2 0 0 NA NA | -3/7 4/7
+3 1 1 -1 -1 | -1 -1/4
+totals 3 2
+equal groups -19/35 73/420
+Short recipient -11/35 27/70
+Regular recipient 1/4 1
+half-difference -23/35 19/280
+half-sum -9/280 97/140
+count+size
+1 2 1 0 0 | -1/5 1/5
+2 0 0 NA NA | -3/7 4/7
+3 0 0 NA NA | -1 0
+totals 2 1
+equal groups -19/35 9/35
+Short recipient -11/35 27/70
+Regular recipient 0 1
+half-difference -23/35 27/140
+half-sum -11/70 97/140

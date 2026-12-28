@@ -35,14 +35,16 @@ These are the results we found in which a sound was produced on purpose and a re
 
 | What was played | Result | Read | Here |
 | --- | --- | --- | --- |
-| Killer whale sounds to five solitary males off Norway | Shorter and shallower dives and less time clicking than baseline (P = 0.043, n = 5). The control playback had n = 2, too few to test. Three of the five showed a social response. Two were joined by other whales at the next surfacing. Codas were recorded with two: twelve from a group that formed at the surface after the playback, and two during the playback from a whale that had made one coda in its baseline. The codas were described and not tested. [Curé et al. 2013](https://doi.org/10.1038/srep01579) | Full | [S-PUB](../SOURCES.md#s-pub-published-findings) |
+| Killer whale sounds to five solitary males off Norway | Dives were shorter and shallower than at baseline (Fig. 1a,b, P < 0.05). The whales spent a smaller fraction of each dive clicking (Fig. 1c, P = 0.043). The three measures concern the same five males. The control playback had n = 2, too few to test. Three of the five showed a social response. Two were joined by other whales at the next surfacing. Codas were recorded with two: twelve from a group that formed at the surface after the playback, and two during the playback from a whale that had made one coda in its baseline. The codas were described and not tested. [Curé et al. 2013](https://doi.org/10.1038/srep01579) | Full | [S-PUB](../SOURCES.md#s-pub-published-findings) |
 | Sonar and killer whale sounds to 12 tagged males off Norway | Odds of moving into foraging fell to 0.4 times baseline during low-frequency sonar and killer whale sounds. Odds of an active non-foraging state rose 6.5 and 5.7 times. [Isojunno et al. 2016](https://doi.org/10.1890/15-0040) | Full | [S23](../SOURCES.md#s23-norway-sonar-states) |
 | Airgun array sounds to eight tagged whales in the Gulf of Mexico | None of the seven whales with a usable track turned away from the airgun vessel at 1 to 13 km. Six of the seven foraging whales kept up their deep dives without a break. The seventh dived deep for the first 49 minutes of full-array exposure and then made one shallow dive of 17.8 minutes, during which the exposure ended. The authors say this may show an aversion to deep diving, but such dives are not unusual and one case cannot settle it. Pitching during foraging dives was 6.4% lower during full-array exposure than after it (P = 0.014). Buzzes were 19.0% fewer, which was not significant (P = 0.141). The eighth whale rested near the surface for 265 minutes, the longest of 44 rests the authors had on record, and stopped 4 minutes after the last airgun pulse. [Miller et al. 2009](https://doi.org/10.1016/j.dsr.2009.02.008), sections 3.1 to 3.3 of the [author copy](https://www.marinebioacoustics.com/files/2009/Miller_et_al_2009.pdf) | Full | [S174G](../SOURCES.md#s174g-gulf-trio) |
 | **Codas** of the own clan and of another clan to four groups off northern Chile | 66 bouts of playback on five days, scored by the number of codas in the 15 s before and after the start. No test was significant, and the authors put the power of their tests at 0.26. No obvious reaction to 49 of 66 playbacks. Of the 17 reactions noted, 10 were a stop in coda production, which is [no sign of a reaction by itself](#the-coda-playbacks). [Rendell and Whitehead 2005](https://doi.org/10.1111/j.1748-7692.2005.tb01230.x), closed. The same experiment is open as chapter 5 of [Rendell's 2003 thesis](http://hdl.handle.net/10222/55940). | Article in excerpts; thesis chapter in full | [S-PUB](../SOURCES.md#s-pub-published-findings) |
 | Artificial codas, hammered on metal, in two older reports | A group stopped calling after one such coda (Watkins, Moore and Tyack 1985, a single incident). One or more whales stopped clicking after 7 of 39 playbacks off the Canary Islands (André, Terada and Watanabe 1997). Rendell calls neither study systematic. | As described in Rendell's thesis, p. 80; the place from Deecke 2006, p. 465 | [S-PUB](../SOURCES.md#s-pub-published-findings) |
 | Recordings of socialising females to six juveniles in Scapa Flow, Orkney | One attempt to lure the whales to open water, which did not work ([Goold 1999](https://doi.org/10.1017/S0025315498000666)). A review adds that the recordings were codas and that one whale came close to the boat ([Deecke 2006](https://doi.org/10.1578/AM.32.4.2006.461)). | Abstract; review in part | [S-PUB](../SOURCES.md#s-pub-published-findings) |
 
-The Norway and Gulf experiments show that a sperm whale changes what it does after hearing a sound. Codas appear in them only as part of the response: in Curé et al. two of five whales were recorded with codas during or just after the killer whale playback, a description without a test. The Chile playback is the only systematic test of codas as a cause that we found, and our search was not systematic. It found nothing consistent. With its low power it does not show that codas have no effect either. Stage 5 of the progress bar has no outside result to lean on.
+**A separate Gulf trial, added 27 December 2026.** Miller, Tyack and Johnson report a tag recording a played Mediterranean coda on ascent in 2002. The wearer and other whales reportedly produced codas at the following surfacing. [T-3922](../theories/current/gulf-playback.md) traces the two accounts to one trial. The reported duration does not identify the recording. Ordinary surfacing remains an alternative explanation.
+
+The Norway and Gulf experiments with other sounds show that a sperm whale changes what it does after hearing a sound. In those tests codas appear only as part of the response. In Curé et al. two of five whales were recorded with codas during or just after the killer whale playback, a description without a test. The Chile playback is the only systematic test of codas as a cause that we found, and our search was not systematic. It found nothing consistent. With its low power it does not show that codas have no effect either. Stage 5 of the progress bar has no outside result to lean on.
 
 ## Published claims with an open rival explanation
 
@@ -60,7 +62,7 @@ The Norway and Gulf experiments show that a sperm whale changes what it does aft
 
 - **A meaning for any coda.** Sharma et al. 2024 and Beguš et al. 2025 both say so in their own limits.
 - **That a listener uses the identity cues.** Gero et al. 2016a name this as their main limit.
-- **That a coda causes a response.** The only systematic coda playback we found saw no consistent reaction and had low power. The three older reports are not systematic tests, and the other experiments used sounds that are not a sperm whale's. Reviews of the field ([Andreas et al. 2022](https://doi.org/10.1016/j.isci.2022.104393); [King and Jensen 2023](https://doi.org/10.1111/2041-210X.13935), both read as search results only and credited in [S-PUB](../SOURCES.md#s-pub-published-findings)) call for new playbacks.
+- **That a coda causes a response.** The only systematic coda playback we found saw no consistent reaction and had low power. The three older reports are not systematic tests. The [2002 Gulf playback](../theories/current/gulf-playback.md) gives one trial without a matched ordinary surfacing. The whale, sonar and airgun comparisons used other sounds. Reviews of the field ([Andreas et al. 2022](https://doi.org/10.1016/j.isci.2022.104393); [King and Jensen 2023](https://doi.org/10.1111/2041-210X.13935), both read as search results only and credited in [S-PUB](../SOURCES.md#s-pub-published-findings)) call for new playbacks.
 
 ## What this suggests testing here
 
@@ -84,7 +86,7 @@ The t-tests printed in the thesis (Table 5.2) do not follow exactly from its tab
 
 ## The odds ratio in the WhaleLM preprint
 
-Both versions posted on bioRxiv give three sentences in a row. The first says that most pre-dive calls, those within 15 minutes before a foraging dive, contain `1+1+3/5` codas, the `1+1+3` rhythm in tempo category 5. The second gives the two percentages for exchanges in which every call is of the long `1+1+3` type. The third says that pre-dive call sequences mostly contain a repeated `1+1+3/5` coda and attaches a Fisher exact test, odds ratio 8.94 and p = 8.2e−7. A later version on [OpenReview](https://openreview.net/pdf?id=ppCEqgYXHd) rounds the percentages to 67.4% and 19.6% and attaches the same test to them directly.
+Both versions posted on bioRxiv give three sentences in a row. The first says that most pre-dive calls, those within 15 minutes before a foraging dive, contain `1+1+3/5` codas, the `1+1+3` rhythm in tempo category 5. The second gives the two percentages for exchanges in which every call is of the long `1+1+3` type. The third says that pre-dive call sequences mostly contain a repeated `1+1+3/5` coda and attaches a Fisher exact test, odds ratio 8.94 and p = 8.2e−7.
 
 The numbers do not fit together. 67.35% against 19.61% is an odds ratio of (0.6735 / 0.3265) / (0.1961 / 0.8039) = 8.46, whatever the counts behind the percentages. The smallest counts that round to them are 33 of 49 and 10 of 51, for which a two-sided Fisher test gives p = 2.2e−6. Every larger pair we tried gives a p below 5e−8. So neither 8.94 nor 8.2e−7 follows from a table with those two percentages. The preprint gives no counts, and we could not reconstruct the table the test used. The first version of this page printed "odds ratio 8.94" beside the percentages without this caveat.
 
@@ -95,6 +97,17 @@ python3 -c "from scipy.stats import fisher_exact; print(fisher_exact([[33, 16], 
 This prints an odds ratio of 8.456 and p = 2.15e−6. We read the wording through an automatic reader on 2026-12-22. Check the originals before reusing a sentence.
 
 ## Changes after review
+
+**2026-12-25 · [Final review of #475](https://github.com/DenisSergeevitch/whales2human/pull/475#pullrequestreview-6458264536).**
+The Norway row used to give one exact P for three outcomes. In [Curé et al.](https://doi.org/10.1038/srep01579)
+the results on regular clicks report 0.043 for the fraction of the dive spent clicking. The dive-duration and
+maximum-depth results are described as significant at the threshold in the [Figure 1 legend](https://pmc.ncbi.nlm.nih.gov/articles/PMC3613802/figure/f1/).
+The authors described the codas separately.
+
+After [review of #2901](https://github.com/DenisSergeevitch/whales2human/pull/2901#pullrequestreview-6508330427)
+we withdrew the statement about the placement of the Fisher test in the OpenReview version of WhaleLM.
+We could not provide an independently accessible copy of that version for review.
+The [calculation from the two reported percentages](#the-odds-ratio-in-the-whalelm-preprint) is unchanged.
 
 Revised 2026-12-22 after the [maintainer's review](https://github.com/DenisSergeevitch/whales2human/pull/475#pullrequestreview-6453448450). Nothing here is a check passed in this repository, before or after.
 

@@ -1,0 +1,46 @@
+pair  raw_unique  ordinary  removed  full_bins  eligible_directions
+sw14_119a sw14_119b 34648/23139 34646/23131 519/519 846 574
+sw15_061b sw15_061c 22812/24058 22806/24043 536/536 669 679
+sw15_078a sw15_078b 33511/12204 33506/12198 0/0 301 278
+sw15_078a sw15_078c 33511/11768 33506/11757 25/29 291 373
+sw15_078b sw15_078c 12204/11768 12198/11757 6/6 258 233
+sw15_078c2 sw15_078d 18150/98329 18150/98305 42/42 637 567
+sw15_090a sw15_090b 28071/25531 28036/25529 493/493 1048 884
+sw15_091a sw15_091b 25788/24453 25784/24445 597/597 784 756
+sw18_140a sw18_140b 73166/64724 38844/35473 202/202 886 963
+sw19_241a sw19_241b 168025/91942 67219/65062 2319/2319 2660 2373
+sw21_215a sw21_215b 55700/28300 37987/27304 29/29 1006 555
+Parent exclusions after reserving two bins per direction {'pace': 541, 'activity': 7073, 'depth': 2879}
+Prefix decisions checked with future removed and mark at cutoff {'zero_shared': 355, 'positive_shared': 613, 'zero_scored': 2917, 'positive_scored': 4177, 'ineligible': 10714, 'zero_followup': 14, 'positive_followup': 6}
+all with carried time 1482 with new gaps 4296
+
+new gaps, all n=8235
+prior   date MSE 0.0291018 -> 0.0290244  gain +0.208560%
+same    date MSE 0.0291018 -> 0.0288469  gain +0.644005%
+future  date MSE 0.0291018 -> 0.0288962  gain +0.585403%
+date     n  prior_gain  same_gain future_gain  refit_prior_without_date
+sw14_119  574   -0.87081   -0.98072   -0.25801   +0.50011
+sw15_061  679   +0.22998   +1.50824   -0.17332   +0.36043
+sw15_078 1451   +0.12320   +0.85720   +0.49009   +0.45722
+sw15_090  884   +0.95662   +1.76941   +0.26603   +0.32867
+sw15_091  756   +0.77916   -0.15139   +0.67335   +0.24632
+sw18_140  963   +0.45871   -2.11092   +0.58992   +0.36067
+sw19_241 2373   +0.34826   +1.50529   +0.99701   -0.02673
+sw21_215  555   -0.35665   +2.75493   +2.09813   +0.32592
+Independent prior gain +0.208560%
+unchanged pauses with carried time 1283 with new gaps 3877
+
+new gaps, unchanged pauses n=7649
+prior   date MSE 0.0246942 -> 0.0247455  gain -0.230658%
+same    date MSE 0.0246942 -> 0.0246774  gain -0.029598%
+future  date MSE 0.0246942 -> 0.0246730  gain +0.044858%
+date     n  prior_gain  same_gain future_gain  refit_prior_without_date
+sw14_119  552   -0.88976   -1.05264   -0.46743   -0.10333
+sw15_061  658   +0.14763   +0.74350   -0.19079   -0.23421
+sw15_078 1411   -0.09633   +0.43805   +0.21654   -0.27340
+sw15_090  868   +0.19871   +0.75956   -0.06908   -0.21689
+sw15_091  726   -0.23168   -1.25010   -0.25648   -0.20964
+sw18_140  950   -0.00281   -1.33434   +0.26443   -0.23338
+sw19_241 1937   -0.18798   +0.46346   +0.23382   -0.00975
+sw21_215  547   -0.78305   +0.99572   +0.62784   -0.18015
+Independent prior gain -0.230658%

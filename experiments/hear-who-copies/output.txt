@@ -1,0 +1,69 @@
+retag.csv sha256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 OK
+clall.txt sha256 266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2 OK
+e multiplier 1.0
+
+# C1 coda clocks (o = TsTo_A - TsTo_B = a + b*TsTo_B)
+pair	n	span_s	a_s	b_ppm	sd_ms	omin	omax
+sw090a/sw090b	176	28614	1449.8271	-5.65	1.50	1449.6454	1449.8057
+sw119a/sw119b	75	2530	1870.1607	0.00	6.85	1870.1469	1870.1732
+sw078a/sw078c	9	153	2466.8383	0.00	27.78	2466.8277	2466.8862
+sw078b/sw078c	4	17	1242.6144	0.00	1.18	1242.6128	1242.6157
+
+# K choice on dev (090a/b)
+K=6: real shared 14, decoy mean 0.0, rate 0.000
+K=8: real shared 13, decoy mean 0.0, rate 0.000
+K=10: real shared 13, decoy mean 0.0, rate 0.000
+K=12: real shared 12, decoy mean 0.0, rate 0.000
+K = 6
+
+# Per pair
+
+## sw090a/sw090b (dev, 2015-03-31)
+covered blocks 442; covered clicks A 20902, B 22094
+shared blocks 14 in 3 bouts; decoy mean 0.0 (rate 0.000)
+classes: A-first 0, B-first 0, undecided 14
+bouts with A later 0, with B later 0
+wrong credits: A 0/20902 = 0.0000; B 0/22094 = 0.0000
+ambiguous (undecided shared): A 446, B 446
+C6 depth check: 0/0 decided pass; dz>=50 m: 0/0
+bootstrap over bouts 95%: A 0.0000-0.0000; B 0.0000-0.0000
+blocks: s	nA	nB	n*	L*_ms	e_ms	class	dz_m	floor_ms	C6
+  [14 rows withheld on 26 December 2026: each places clicks in a 30 s block and gives their depth gap]
+
+## sw119a/sw119b (test, 2014-04-29)
+covered blocks 287; covered clicks A 15558, B 16453
+shared blocks 12 in 1 bouts; decoy mean 0.0 (rate 0.000)
+classes: A-first 0, B-first 0, undecided 12
+bouts with A later 0, with B later 0
+wrong credits: A 0/15558 = 0.0000; B 0/16453 = 0.0000
+ambiguous (undecided shared): A 471, B 471
+C6 depth check: 0/0 decided pass; dz>=50 m: 0/0
+bootstrap over bouts 95%: A 0.0000-0.0000; B 0.0000-0.0000
+blocks: s	nA	nB	n*	L*_ms	e_ms	class	dz_m	floor_ms	C6
+  [12 rows withheld on 26 December 2026: each places clicks in a 30 s block and gives their depth gap]
+
+## sw078a/sw078c (test, 2015-03-19)
+covered blocks 423; covered clicks A 23684, B 23228
+shared blocks 0 in 0 bouts; decoy mean 0.0 (rate nan)
+classes: A-first 0, B-first 0, undecided 0
+bouts with A later 0, with B later 0
+wrong credits: A 0/23684 = 0.0000; B 0/23228 = 0.0000
+ambiguous (undecided shared): A 0, B 0
+C6 depth check: 0/0 decided pass; dz>=50 m: 0/0
+blocks: s	nA	nB	n*	L*_ms	e_ms	class	dz_m	floor_ms	C6
+
+## sw078b/sw078c (test, 2015-03-19)
+covered blocks 121; covered clicks A 6279, B 6971
+shared blocks 0 in 0 bouts; decoy mean 0.0 (rate nan)
+classes: A-first 0, B-first 0, undecided 0
+bouts with A later 0, with B later 0
+wrong credits: A 0/6279 = 0.0000; B 0/6971 = 0.0000
+ambiguous (undecided shared): A 0, B 0
+C6 depth check: 0/0 decided pass; dz>=50 m: 0/0
+blocks: s	nA	nB	n*	L*_ms	e_ms	class	dz_m	floor_ms	C6
+
+# Verdict (held-out dates)
+held-out decided blocks 0; shared 12; decoy rate 0.000
+2014-04-29: inconclusive (decided 0, C6 pass 0, decoy rate 0.000)
+2015-03-19: inconclusive (decided 0, C6 pass 0, decoy rate 0.000)
+OVERALL: insufficient

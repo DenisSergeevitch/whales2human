@@ -1,0 +1,32 @@
+
+MONICET
+  sperm   {'meetings': 7949, 'no number': 28, 'entered twice': 99, 'clock before 6 or after 21': 1} left 7821
+  risso   {'meetings': 1815, 'entered twice': 19, 'no number': 7} left 1789
+  common  {'meetings': 6670, 'no number': 46, 'entered twice': 92} left 6532
+  share of meetings with 4 or more: 0.146; sizes for the control {'risso': 24, 'common': 70}
+  date and firm (main)   strata 756, dates 537, weeks 211, meetings 1694 before noon, 1683 after 14:00, 510 big in all
+  date and island group  strata 691, dates 591, weeks 222, meetings 2364 before noon, 1996 after 14:00, 656 big in all
+  date                   strata 663, dates 663, weeks 234, meetings 2981 before noon, 2382 after 14:00, 797 big in all
+  main strata that decide (some big, some not): 282
+  main strata by firm, no names [165, 157, 145, 99, 93, 33, 32, 18, 9, 5]
+  by year {2009: 28, 2010: 44, 2011: 33, 2012: 39, 2013: 27, 2014: 21, 2015: 54, 2016: 48, 2017: 114, 2018: 157, 2019: 149, 2020: 42} by month {3: 2, 4: 15, 5: 54, 6: 132, 7: 249, 8: 194, 9: 90, 10: 18, 11: 2}
+  days with one half only: strata 195, months 82, meetings 1865 before noon, 960 after 14:00, big 380
+  control strata 817, meetings 1150 and 1085
+  afternoon and next morning, same firm: strata 597
+  meetings by hour {8: 1, 9: 1206, 10: 2361, 11: 1015, 12: 135, 13: 336, 14: 635, 15: 869, 16: 846, 17: 312, 18: 74, 19: 29, 20: 2}
+
+second table (Futurismo)
+  sperm   {'meetings': 3037, 'no number': 131, 'entered twice': 13, 'no time or place': 38, 'also in MONICET': 239} left 2616
+  risso   {'meetings': 473, 'no number': 72, 'no time or place': 8, 'also in MONICET': 33} left 360
+  common  {'meetings': 4603, 'no number': 589, 'entered twice': 8, 'no time or place': 62, 'also in MONICET': 164} left 3780
+  share of meetings with 4 or more: 0.115; sizes for the control {'risso': 30, 'common': 80}
+  date and firm (main)   strata 345, dates 345, weeks 186, meetings 754 before noon, 679 after 14:00, 162 big in all
+  date and island group  strata 345, dates 345, weeks 186, meetings 754 before noon, 679 after 14:00, 162 big in all
+  date                   strata 345, dates 345, weeks 186, meetings 754 before noon, 679 after 14:00, 162 big in all
+  main strata that decide (some big, some not): 100
+  main strata by firm, no names [345]
+  by year {2008: 44, 2009: 27, 2010: 4, 2011: 28, 2012: 28, 2013: 25, 2014: 22, 2015: 34, 2016: 42, 2017: 48, 2018: 43} by month {2: 1, 3: 5, 4: 7, 5: 24, 6: 71, 7: 85, 8: 64, 9: 45, 10: 32, 11: 9, 12: 2}
+  days with one half only: strata 76, months 76, meetings 559 before noon, 341 after 14:00, big 106
+  control strata 549, meetings 896 and 771
+  afternoon and next morning, same firm: strata 240
+  meetings by hour {9: 87, 10: 910, 11: 493, 12: 38, 13: 39, 14: 431, 15: 502, 16: 87, 17: 18, 18: 9, 19: 2}

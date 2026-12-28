@@ -1,0 +1,6 @@
+input complete candidates in-window unique blocks 247 247 88 60 60 7
+first excluded {'overlap': 12, 'disagree': 1, 'unassigned': 5}
+unpadded one two lower upper 0.538940 0.493958 -0.922120 2.233435
+all excluded {'overlap': 12, 'disagree': 2, 'unassigned': 4}
+last excluded {'overlap': 12, 'disagree': 3, 'unassigned': 4}
+verified 60 panels and four controls

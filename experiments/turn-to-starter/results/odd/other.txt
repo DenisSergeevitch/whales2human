@@ -1,0 +1,11 @@
+From the last faint click to the first loud one:
+   the same whale (its loud train cut 20 s after the beginning): 55% in one row, 20% half a step or less, mean +0.35 of 359
+The same whale, as a share of the faint trains whose rhythm can be read (95% over weeks):
+   all: 89% (75% to 111%). 53% in one row, 23% half a step or less, mean +0.29 of 232, another whale (loud clicks moved) -0.18
+   not after a noise: 95% (82% to 116%). 55% in one row, 23% half a step or less, mean +0.32 of 195, another whale (loud clicks moved) -0.17
+   faint train within 3 degrees: 91% (61% to 122%). 53% in one row, 23% half a step or less, mean +0.30 of 145, another whale (loud clicks moved) -0.17
+   faint train 3 to 5 degrees off: 56% (19% to 103%). 42% in one row, 30% half a step or less, mean +0.11 of 53, another whale (loud clicks moved) -0.19
+   found only in the last 10 s, not counted by the gate: 133% (81% to 200%). 68% in one row, 15% half a step or less, mean +0.53 of 34, another whale (loud clicks moved) -0.19
+
+No vote. A second train between the loud clicks, middle one 17 of 50 s searched: with a faint train before 53% of 240, without 40% of 191. If the faint whale had clicked on: 69%
+   so clicking on beside the beginner: 45% of the faint trains (26% to 59%)

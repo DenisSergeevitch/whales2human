@@ -1,0 +1,94 @@
+Original cohort 13498 minutes, 788 rests, 104 tags, 78 dates, +/-/? 3638/9860/0
+Real complete-rest only: 5914 minutes, 98 rests, 55 tags, 46 dates, +/-/? 445/5469/0 rate [0.075245,0.075245] clock [0.070260,0.070260] constant [0.069767,0.069767] difference [-0.000493,-0.000493]
+Parent relative Brier gain -0.007063
+Real added terminal only: 384 minutes, 2 rests, 2 tags, 2 dates, +/-/? 0/374/10 rate [0.000000,0.026042] clock [0.041327,0.056630] constant [0.006831,0.028568] difference [-0.034850,-0.027707]
+Real edge-aware: 6298 minutes, 100 rests, 57 tags, 48 dates, +/-/? 445/5843/10 rate [0.070657,0.072245] clock [0.068496,0.069429] constant [0.065930,0.067255] difference [-0.002588,-0.002152]
+Real complete-rest only, date-weighted scoring: 5914 minutes, 98 rests, 55 tags, 46 dates, +/-/? 445/5469/0 rate [0.221503,0.221503] clock [0.175215,0.175215] constant [0.194133,0.194133] difference [0.018918,0.018918]
+Real edge-aware, date-weighted scoring: 6298 minutes, 100 rests, 57 tags, 48 dates, +/-/? 445/5843/10 rate [0.212274,0.214519] clock [0.169186,0.170948] constant [0.186329,0.188202] difference [0.017090,0.017307]
+Real complete-minus-edge rate [+0.003000,+0.004588]
+Date-weighted real rate difference [+0.006985,+0.009229]
+Unknown flags horizon 10, short 10, both 10
+Real coverage by sea
+  Azores: 3237 minutes, 42 rests, 22 tags, 20 dates, +/-/? 192/3035/10; added 384
+  Dominica: 1565 minutes, 32 rests, 17 tags, 13 dates, +/-/? 136/1429/0; added 0
+  Gulf of Mexico: 1068 minutes, 12 rests, 9 tags, 7 dates, +/-/? 57/1011/0; added 0
+  Kaikoura: 55 minutes, 5 rests, 3 tags, 2 dates, +/-/? 25/30/0; added 0
+  Mediterranean: 1 minutes, 1 rests, 1 tags, 1 dates, +/-/? 1/0/0; added 0
+  Norway: 372 minutes, 8 rests, 5 tags, 5 dates, +/-/? 34/338/0; added 0
+Cut 0.50 unmatched 0 full-list-unknown 0
+  Known full-list reference: 2169 minutes, 50 rests, 33 tags, 28 dates, +/-/? 157/2012/0 rate [0.072384,0.072384] clock [0.066041,0.066041] constant [0.067281,0.067281] difference [0.001240,0.001240]
+  Cut complete-rest only: 1189 minutes, 36 rests, 24 tags, 22 dates, +/-/? 152/1037/0 rate [0.127839,0.127839] clock [0.111806,0.111806] constant [0.114228,0.114228] difference [0.002422,0.002422]
+  Cut edge-aware: 2169 minutes, 50 rests, 33 tags, 28 dates, +/-/? 152/1947/70 rate [0.070078,0.102351] clock [0.064424,0.092021] constant [0.065306,0.092625] difference [-0.000330,0.001817]
+  Lost full-list positives 5 negatives 975
+  Rate difference and 95% date interval +0.055455 +0.013015 +0.097894
+Cut 0.65 unmatched 0 full-list-unknown 0
+  Known full-list reference: 3477 minutes, 69 rests, 44 tags, 37 dates, +/-/? 247/3230/0 rate [0.071038,0.071038] clock [0.066474,0.066474] constant [0.066204,0.066204] difference [-0.000270,-0.000270]
+  Cut complete-rest only: 2583 minutes, 54 rests, 34 tags, 29 dates, +/-/? 242/2341/0 rate [0.093690,0.093690] clock [0.084286,0.084286] constant [0.085286,0.085286] difference [0.001000,0.001000]
+  Cut edge-aware: 3477 minutes, 69 rests, 44 tags, 37 dates, +/-/? 242/3163/72 rate [0.069600,0.090308] clock [0.065488,0.081739] constant [0.065000,0.082381] difference [-0.000926,0.001082]
+  Lost full-list positives 5 negatives 889
+  Rate difference and 95% date interval +0.022651 +0.001136 +0.044166
+Cut 0.80 unmatched 0 full-list-unknown 0
+  Known full-list reference: 5028 minutes, 91 rests, 56 tags, 47 dates, +/-/? 335/4693/0 rate [0.066627,0.066627] clock [0.063604,0.063604] constant [0.062525,0.062525] difference [-0.001079,-0.001079]
+  Cut complete-rest only: 3346 minutes, 71 rests, 41 tags, 35 dates, +/-/? 316/3030/0 rate [0.094441,0.094441] clock [0.085254,0.085254] constant [0.085906,0.085906] difference [0.000652,0.000652]
+  Cut edge-aware: 5028 minutes, 91 rests, 56 tags, 47 dates, +/-/? 316/4612/100 rate [0.062848,0.082737] clock [0.060344,0.076280] constant [0.059333,0.076062] difference [-0.001291,0.000061]
+  Lost full-list positives 19 negatives 1663
+  Rate difference and 95% date interval +0.027814 +0.006341 +0.049288
+Mean cut rate difference and 95% common-date interval +0.035307 +0.015736 +0.054877
+Largest date Gulf of Mexico sw02_254 and sea omissions (real lower/upper, mean cut difference)
+  largest date: +0.003464 +0.005175 +0.032943
+  Azores: +0.000000 +0.000000 +0.044520
+  Dominica: +0.003652 +0.005765 +0.042943
+  Gulf of Mexico: +0.003967 +0.005879 +0.026989
+  Kaikoura: +0.002807 +0.004409 +0.034477
+  Mediterranean: +0.002991 +0.004579 +0.035307
+  Norway: +0.003118 +0.004806 +0.034516
+Date denominators (real +/-/? and artificial cut known/lost)
+  Azores pm10_222: 330 minutes, 1 rests, 1 tags, 1 dates, +/-/? 0/325/5; cuts 0/0 19/19 152/152
+  Azores pm10_226: 130 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/125/0; cuts 0/0 0/0 19/19
+  Azores pm10_228: 289 minutes, 5 rests, 2 tags, 1 dates, +/-/? 25/264/0; cuts 8/8 29/0 100/71
+  Azores pm10_230: 36 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/31/0; cuts 36/0 36/0 36/0
+  Azores sw18_292: 147 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/137/0; cuts 6/0 36/30 95/89
+  Azores sw19_088: 100 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/95/0; cuts 0/0 100/0 100/0
+  Azores sw19_137: 107 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/102/0; cuts 107/0 107/0 107/0
+  Azores sw19_160: 144 minutes, 3 rests, 1 tags, 1 dates, +/-/? 15/129/0; cuts 144/0 144/0 144/0
+  Azores sw19_163: 81 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/71/0; cuts 0/0 19/19 81/0
+  Azores sw20_161: 138 minutes, 3 rests, 1 tags, 1 dates, +/-/? 15/123/0; cuts 79/0 90/11 138/0
+  Azores sw20_184: 148 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/138/0; cuts 148/0 148/0 148/0
+  Azores sw20_189: 54 minutes, 1 rests, 1 tags, 1 dates, +/-/? 0/49/5; cuts 0/0 0/0 22/22
+  Azores sw20_192: 143 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/138/0; cuts 0/0 76/76 135/135
+  Azores sw20_225: 277 minutes, 6 rests, 1 tags, 1 dates, +/-/? 26/251/0; cuts 44/0 195/151 264/0
+  Azores sw21_209: 93 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/88/0; cuts 88/88 93/0 93/0
+  Azores sw21_211: 77 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/67/0; cuts 0/0 6/6 77/0
+  Azores sw21_215: 391 minutes, 4 rests, 2 tags, 1 dates, +/-/? 20/371/0; cuts 218/218 312/0 332/20
+  Azores sw21_221: 54 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/49/0; cuts 54/0 54/0 54/0
+  Azores sw21_230: 276 minutes, 3 rests, 1 tags, 1 dates, +/-/? 11/265/0; cuts 15/0 26/11 144/129
+  Azores sw21_242: 222 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/217/0; cuts 20/20 86/86 152/152
+  Dominica sw14_106: 138 minutes, 3 rests, 1 tags, 1 dates, +/-/? 15/123/0; cuts 121/0 121/0 138/0
+  Dominica sw14_114: 73 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/63/0; cuts 73/0 73/0 73/0
+  Dominica sw14_119: 143 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/133/0; cuts 102/88 143/0 143/0
+  Dominica sw15_061: 73 minutes, 2 rests, 2 tags, 1 dates, +/-/? 10/63/0; cuts 0/0 51/43 73/0
+  Dominica sw15_078: 42 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/37/0; cuts 0/0 0/0 27/27
+  Dominica sw15_085: 169 minutes, 3 rests, 1 tags, 1 dates, +/-/? 15/154/0; cuts 143/0 169/0 169/0
+  Dominica sw15_090: 400 minutes, 8 rests, 3 tags, 1 dates, +/-/? 31/369/0; cuts 290/168 388/0 389/0
+  Dominica sw15_091: 8 minutes, 3 rests, 1 tags, 1 dates, +/-/? 7/1/0; cuts 8/0 8/0 8/0
+  Dominica sw15_100: 200 minutes, 3 rests, 2 tags, 1 dates, +/-/? 14/186/0; cuts 150/146 200/0 200/0
+  Dominica sw17_119: 25 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/20/0; cuts 0/0 0/0 24/24
+  Dominica sw18_083: 2 minutes, 1 rests, 1 tags, 1 dates, +/-/? 2/0/0; cuts 0/0 0/0 2/0
+  Dominica sw18_140: 117 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/112/0; cuts 0/0 0/0 23/23
+  Dominica sw18_143: 175 minutes, 2 rests, 1 tags, 1 dates, +/-/? 7/168/0; cuts 2/0 98/96 175/0
+  Gulf of Mexico sw01_200: 108 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/103/0; cuts 48/48 108/0 108/0
+  Gulf of Mexico sw02_239: 37 minutes, 3 rests, 1 tags, 1 dates, +/-/? 14/23/0; cuts 4/0 25/0 37/0
+  Gulf of Mexico sw02_240: 3 minutes, 1 rests, 1 tags, 1 dates, +/-/? 3/0/0; cuts 3/0 3/0 3/0
+  Gulf of Mexico sw02_253: 13 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/8/0; cuts 0/0 0/0 9/9
+  Gulf of Mexico sw02_254: 454 minutes, 3 rests, 3 tags, 1 dates, +/-/? 15/439/0; cuts 0/0 110/110 406/406
+  Gulf of Mexico sw03_163: 307 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/302/0; cuts 152/152 206/206 260/260
+  Gulf of Mexico sw03_165: 146 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/136/0; cuts 0/0 30/30 33/0
+  Kaikoura pm13_056: 29 minutes, 3 rests, 1 tags, 1 dates, +/-/? 15/14/0; cuts 8/0 8/0 14/0
+  Kaikoura pm13_061: 26 minutes, 2 rests, 2 tags, 1 dates, +/-/? 10/16/0; cuts 26/10 26/0 26/0
+  Mediterranean sw03_249: 1 minutes, 1 rests, 1 tags, 1 dates, +/-/? 1/0/0; cuts 0/0 0/0 0/0
+  Norway sw05_196: 96 minutes, 3 rests, 1 tags, 1 dates, +/-/? 13/83/0; cuts 72/34 96/0 96/0
+  Norway sw10_147: 250 minutes, 2 rests, 1 tags, 1 dates, +/-/? 10/240/0; cuts 0/0 38/0 174/136
+  Norway sw10_149: 16 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/11/0; cuts 0/0 0/0 16/0
+  Norway sw10_150: 9 minutes, 1 rests, 1 tags, 1 dates, +/-/? 5/4/0; cuts 0/0 0/0 8/8
+  Norway sw19_253: 1 minutes, 1 rests, 1 tags, 1 dates, +/-/? 1/0/0; cuts 0/0 0/0 1/0
+Verdict: material change unresolved

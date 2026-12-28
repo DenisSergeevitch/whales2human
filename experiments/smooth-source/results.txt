@@ -1,0 +1,36 @@
+sample 2092 pool (173, 174) unique 160 kept 156 pressure 1383 1383 offset_ms -1449766.4
+fixed_ray 5 violations 3 / 12090 max_excess_ms 1.571842000 indices_A_lines (71, 74, 2100, 2101)
+fixed_ray 10 violations 3 / 12090 max_excess_ms 1.343884000 indices_A_lines (71, 74, 2100, 2101)
+budget 5 2 checked 156 H_ms 500 source_m 25.0 returns_A_B 0 3
+peak_speed_m_s 1.637851 1.641469 peak_accel_m_s2 0.453115 0.453200
+pressure_error_m 0.204853 0.204850 time_error_ms 0.473734
+range_m 990.497673 1012.660558 all_time_radius_floor_m 979
+gap_ms 31.347230124 pair_indices 71 74 A_line_ordinal (2100, 2) (2101, 2)
+budget 10 10 checked 156 H_ms 500 source_m 25.0 returns_A_B 0 3
+peak_speed_m_s 1.637851 1.641469 peak_accel_m_s2 0.453115 0.453200
+pressure_error_m 0.204853 0.204850 time_error_ms 0.473734
+range_m 990.497673 1012.660558 all_time_radius_floor_m 979
+gap_ms 31.347230124 pair_indices 71 74 A_line_ordinal (2100, 2) (2101, 2)
+sample 2173 pool (282, 283) unique 238 kept 226 pressure 1147 1147 offset_ms -1449674.0074
+fixed_ray 5 violations 19 / 25425 max_excess_ms 2.291476333 indices_A_lines (117, 120, 2180, 2181)
+fixed_ray 10 violations 9 / 25425 max_excess_ms 2.149252667 indices_A_lines (117, 120, 2180, 2181)
+budget 5 2 checked 226 H_ms 500 source_m 840.0 returns_A_B 8 7
+peak_speed_m_s 2.058268 2.068800 peak_accel_m_s2 1.990648 1.990401
+pressure_error_m 0.211557 0.211554 time_error_ms 0.487002
+range_m 1177.913718 1201.453600 all_time_radius_floor_m 836
+gap_ms 11.359476501 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+budget 10 10 checked 226 H_ms 500 source_m 840.0 returns_A_B 8 7
+peak_speed_m_s 2.058268 2.068800 peak_accel_m_s2 1.990648 1.990401
+pressure_error_m 0.211557 0.211554 time_error_ms 0.487002
+range_m 1177.913718 1201.453600 all_time_radius_floor_m 836
+gap_ms 11.359476501 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+budget 5 2 checked 226 H_ms 500 source_m 840.0 returns_A_B 8 6
+peak_speed_m_s 2.114600 2.114600 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.437881 0.437872 time_error_ms 0.483966
+range_m 1177.752432 1207.009396 all_time_radius_floor_m 836
+gap_ms 11.453586225 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+budget 10 10 checked 226 H_ms 500 source_m 840.0 returns_A_B 8 6
+peak_speed_m_s 2.114600 2.114600 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.437881 0.437872 time_error_ms 0.483966
+range_m 1177.752432 1207.009396 all_time_radius_floor_m 836
+gap_ms 11.453586225 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)

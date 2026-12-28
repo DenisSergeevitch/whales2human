@@ -1,0 +1,6 @@
+59 calls with an echo at 100 ms or more. Pause to the nearest click of the same shape:
+  before the call: 0.6 to 1.2 s 8, 1.2 to 1.8 s 5, 1.8 to 2.4 s 1, 2.4 to 4 s 12, 4 to 12 s 13, none within 12 s 20
+  after the call: 0.6 to 1.2 s 15, 1.2 to 1.8 s 3, 1.8 to 2.4 s 4, 2.4 to 4 s 11, 4 to 12 s 10, none within 12 s 16
+If pauses under .6 s were as common as those from .6 to 1.2 s, 30% of such calls would be missed.
+beyond doubt (sure.py): 10 of 29 callers on the move. If all that are missed were level it would be 24%. Of those that click within 4 s both before and after the call: 1 up, 3 down, 9 level
+the best line (direction.py): 11 of 34 callers on the move. If all that are missed were level it would be 23%. Of those that click within 4 s both before and after the call: 1 up, 3 down, 10 level

@@ -1,0 +1,44 @@
+call 1 call
+call 2 not
+call 3 not
+call 4 call
+call 5 not
+call 6 call
+call 7 not
+call 8 call
+call 9 call
+call 10 call
+call 11 call
+call 12 call
+call 13 call
+call 14 not
+call 15 call
+call 16 call
+call 17 call
+call 18 call
+call 19 call
+call 20 not
+call 21 not
+call 22 not
+call 23 not
+call 24 not
+echo 1 none
+echo 2 none
+echo 3 none
+echo 4 echo
+echo 5 echo
+echo 6 echo
+echo 7 cannot tell
+echo 8 none
+echo 9 none
+echo 10 echo
+echo 11 echo
+echo 12 cannot tell
+echo 13 echo
+echo 14 none
+echo 15 none
+echo 16 cannot tell
+echo 17 cannot tell
+echo 18 echo
+echo 19 echo
+echo 20 cannot tell

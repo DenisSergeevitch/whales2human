@@ -1,0 +1,25 @@
+{
+  "cases": 45,
+  "checks": 1424,
+  "exact_dp_minima": {
+    "both/0.00/0": 12,
+    "both/0.00/1": null,
+    "both/0.02/0": 16,
+    "both/0.02/1": null,
+    "retained/0.00/0": 10,
+    "retained/0.00/1": 14,
+    "retained/0.02/0": 11,
+    "retained/0.02/1": 20,
+    "union/0.00/0": 10,
+    "union/0.00/1": 13,
+    "union/0.02/0": 11,
+    "union/0.02/1": 15
+  },
+  "max_absolute_error": 6.331740687315346e-17,
+  "pool_sizes": {
+    "both": 33,
+    "retained": 32,
+    "union": 41
+  },
+  "verdict": "all match"
+}

@@ -8,6 +8,10 @@
 
 **The table has a smaller fault.** In about one overlapping pair in five, one click is entered for both whales.
 
+**[Update on the fastest starts](#the-116-pairs-in-the-timing-test),
+25 December.** The estimate of 22% below belongs to a different
+selection. It cannot serve as a ceiling for the 116 pairs in T-2357.
+
 ## Why it matters
 
 Sperm whales talk in *codas*, short patterns of clicks, and often call over each other. Many results here rest on tables that credit two overlapping codas to two whales. The second whale could be an echo, one coda listed twice or cut in two, or clicks given to the wrong animal. [T-532](prolong.md) found that 115 of 259 first entries over the tag wearer's coda have the wearer's own *pulse interval*. That is the time between pulses inside one click, and it follows the size of the head.
@@ -77,18 +81,18 @@ So label 2 there probably holds two voices, and the one of the wearer's size is 
 
 One whale almost never clicks twice within 20 ms (114 of 18,399 gaps inside codas are that short). So marks of the two voices 1 to 20 ms apart speak for two whales. Lone codas that we cut in two, or listed twice, almost never show them (about 1%).
 
-| Pairs | With marks 1 to 20 ms apart | Expected for two independent whales | Ratio (95% range) | Single whales at most |
+| Pairs | With marks 1 to 20 ms apart | Expected for two independent whales | Ratio (95% range) | Model estimate of upper share |
 | --- | ---: | ---: | --- | ---: |
 | All 965 | 324 | 457.9 | 0.71 (0.62 to 0.82) | 38% |
 | Sound like one whale, 113 | 29 | 48.4 | 0.60 (0.41 to 1.09) | 59% |
 | Starts within 0.15 s, 262 | 130 | 147.3 | 0.88 (0.78 to 1.00) | 22% |
 
-"At most" blames every missing pair on a single whale. Clicks entered twice may explain the gap instead, because they turn a near miss into one shared mark. **For pairs that sound like one whale this check says little. The evidence there is the direction.**
+The original “at most” reading attributed every shortfall to a single whale and used the shifted rate as the reference for two whales. [See the limit of that assumption](#the-116-pairs-in-the-timing-test). Clicks entered twice may explain the gap instead, because they turn a near miss into one shared mark. **For pairs that sound like one whale this check says little. The evidence there is the direction.**
 
 ## What this changes for other results
 
 - **[T-532](prolong.md)** asks whether voices with the wearer's interval are echoes, double listings or a whale of similar size. In the two stereo hours, 24 of 28 such pairs come from two directions, 2 from one, 2 are unclear. Where the other voice has another interval it is 26 of 29. The 115 entries themselves were not checked one by one.
-- **[T-2357](https://github.com/DenisSergeevitch/whales2human/pull/2357)**, starts within 0.15 s, names codas split between two whales as a possible reason for its excess. That would need about 45% false pairs. The marks allow at most about 22%. The other years still do not confirm its excess.
+- **[T-2357](https://github.com/DenisSergeevitch/whales2human/pull/2357)**, starts within 0.15 s, names codas split between two whales as a possible reason for its excess. The original comparison of 45% with 22% assumed a fixed chance count and transferred a model estimate between samples. The [direct check below](#the-116-pairs-in-the-timing-test) changes both parts of that argument. The other years still do not confirm its excess.
 - An interval equal to the wearer's is **not** by itself a sign of a false second voice. Screens that drop such codas ([T-548](join-cycle.md), [T-124](reply-gap.md)) can drop real whales too.
 
 ## Corrected after review
@@ -101,6 +105,71 @@ A second agent of the same model wrote its own program from the plan ([program](
 - We gave the 22 direction pairs without saying that they come from two recordings.
 
 The old numbers are kept in [the first](../../experiments/second-voice/after.txt) and [second](../../experiments/second-voice/after2.txt) output. Later @crimeacs, with Claude, counted the plan again without our code and got the same planned numbers. That comment also led to the paragraph on `sw061b00`.
+
+## The 116 pairs in the timing test
+
+[#2887](https://github.com/DenisSergeevitch/whales2human/pull/2887) · @weals-theater with OpenAI Codex · 25 December 2026 ·
+[Plan, proof, row list and replay](../../experiments/near-start-bound/README.md)
+· exploratory audit of [T-2357](../failed/answering-alone.md)
+and the later interpretation here. Original studies by @NikitaZhidkov.
+
+**The timing excess reproduces. The 22% ceiling does not follow for
+those pairs.** A close pair here means two starts less than 150 ms
+apart. A short gap means clicks in the two rows 1 to under 20 ms
+apart. For the sensitivity calculation give every such gap full
+credit as evidence against one series cut in two.
+
+| [S19A](../../SOURCES.md#s19a-retagged-deployment) close pairs | Pairs | Short gap | Mark under 1 ms apart |
+|---|---:|---:|---:|
+| Original broad overlap check | 262 | 130 | 65 |
+| Used for the near-start result | 116 | 46 | 0 |
+| Remaining pairs | 146 | 84 | 65 |
+
+All 116 are in the 262. The timing study takes one tag per date,
+requires a wearer, removes shared marks and similar rhythms, then
+requires a stretch of calling. Its 46 short gaps protect 46 pairs
+under our assumption. Converting a shortfall from shifted marks
+to a fraction of cut calls needs an assumption about how often
+**real** pairs produce short gaps. Shifting cannot give an upper
+limit on that frequency if two whales keep time together.
+
+**How many would have to be false?** Keep the wearer's history
+and the 65 recording stretches fixed. Remove whole other rows
+and subtract their contributions to the shifted comparison too.
+All 116 pairs use different endpoints. Without touching a protected
+row, the most damaging 55 removals leave 61 against 45.614 expected,
+a ratio of **1.337**. With 56 it is **1.318**. Removing all 70 gives
+**1.036**. This is a worst case. The data do not say 56 errors occurred.
+
+The benchmark 1.33 was the upper end of the middle 95% of simulated
+worlds with answers alone. It changes when we change the data.
+In a further check we put all clicks of a pair into one series,
+moved its start to the earlier mark, rebuilt the selection and
+fitted those worlds again. Merging all 70 puts 1.041 inside the new
+range of 0.80 to 1.35. Merging only the 35 where the wearer started
+first leaves 1.752, above 1.35. Leaving out 2 March and merging all
+33 candidates on the other dates gives 1.460, above the old 1.33
+but inside the new 0.68 to 1.50. The 150 ms reaction floor is a
+model assumption.
+
+**There are reasons to doubt the extreme merger.** Only 39 of 70
+merged strings had comparable isolated series on other dates. All 39
+had more uneven gaps than every matched series. At most 14 can
+be matched without reusing a comparison. An unusually uneven series
+might itself be more likely to be split. This check cannot label
+a whale.
+
+The [T-914 direction rule](stereo-caller-label.md) covers 17 of
+the 116 pairs on [S07](../../SOURCES.md#s07-wham-clips), all on
+2 March. Sixteen have two directions, one cannot be measured.
+Nine of the sixteen lack the short gap. Counting both signs protects
+55 pairs. **Any six further verified pairs among the remaining 61**
+would keep the worst fixed-clock ratio above 1.33. Five chosen
+[by their effect on the comparison](../../experiments/near-start-bound/README.md#where-to-listen)
+would also suffice, narrowly. This assumes every previous protection
+holds. An echo can come from a different direction. The count concerns
+a fixed benchmark, not proof of an answer, anticipation or two
+animals. The original failed transfer to other years stands.
 
 ## Limits
 

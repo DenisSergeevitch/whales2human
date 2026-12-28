@@ -154,3 +154,5 @@ at a boundary can create an apparent gain. For that
 question seek separate tracks assigned from waveform or
 direction before the decision, with detection effort recorded
 even when the next window is empty.
+
+**Ships in the same table, 24 December 2026.** At Mississippi Canyon the clicks do not fall by a clear amount in the hour after a ship, but that place alone is undecided ([T-2706](ship-passes.md)). Its [plan](../../experiments/ship-passes/plan.md#why-not-alaska-and-why-not-the-cut-out-times) also found that the minutes cut out for ship noise come more often when no whale clicks. So these gaps in the effort are not random with respect to whales.

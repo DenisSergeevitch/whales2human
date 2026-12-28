@@ -1,0 +1,4 @@
+prefix and anchor matches 767 distinct next marks 767
+all probability errors below 1e-12 True
+join 1 two log products 18.219953997 18.219953997
+join 0 two log products -19.246371571 -19.246371571

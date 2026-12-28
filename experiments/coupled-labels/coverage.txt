@@ -1,0 +1,10 @@
+all wearer, splittable, rules including none, cuts at 0.2349500 1423 1408 1397 920
+eligible blocks wearer, splittable, rules including none, cuts at 0.2349500 1104 1095 1093 757
+cut, cue, change, next new start minus cue, old Y lines 860 861 (1, 0) (1, 1) 0.8400167 []
+cut, cue, change, next new start minus cue, old Y lines 1882 1883 (1, 1) (0, 1) 0.2915161 [1884]
+cut, cue, change, next new start minus cue, old Y lines 3209 3210 (1, 0) (1, 1) 0.4880966 []
+exact right endpoint 3242 [3243]
+outside starts in R, in sample 2353 908
+number of X and Y providers per cue [((0, 0), 175), ((0, 1), 360), ((0, 2), 50), ((1, 0), 173), ((1, 1), 150)]
+X distinct providers, repeated, maximum uses 315 7 3
+Y distinct providers, repeated, maximum uses 518 77 5

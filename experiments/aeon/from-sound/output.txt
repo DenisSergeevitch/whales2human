@@ -1,0 +1,94 @@
+T-2233 from the sound: posted numbers beside those from the tables of this folder
+
+FIRST RUN: rules fixed before the sound was opened
+ok  our tracks, common course: posted +0.20 (0.07 to 0.37), 531 pairs | recalculated 0.1958 0.0737 0.3706 531
+ok  the table: posted +0.37 (0.24 to 0.56), 238 pairs | recalculated 0.3742 0.2413 0.5552 238
+ok  recordings with a scored pair, others: posted 155, 30 | recalculated 155 30
+ok  whales of the table, all and in our recordings: posted 1,757, 436 | recalculated 1757 436
+ok  whales of table pairs found: posted 364 of 370 | recalculated 364 370
+ok    in per cent: posted 98 | recalculated 98.378
+ok  all whales found: posted 430 of 436 | recalculated 430 436
+ok  directions within 3 degrees: posted 416 of 430, 97 | recalculated 416 430 96.744
+ok  drifts: correlation, same sign: posted 0.82, 166 of 170 | recalculated 0.817 166 170
+ok  whole tracks: score, above so many draws: posted +0.15, 1,997 of 2,000 | recalculated 0.151 1997 2000
+ok  the +0.20 itself, above so many draws: posted 1,998 | recalculated 1998
+ok  pairs the table has too: posted +0.31 (0.13 to 0.51), 215 pairs | recalculated 0.3109 0.1313 0.5063 215
+ok  pairs the table lacks: posted +0.10 (-0.04 to 0.29), 316 pairs | recalculated 0.0986 -0.0394 0.2937 316
+ok  2024-25: drifts: posted 0.47, 24 of 27 | recalculated 0.471 24 27
+ok    on the common half minutes: posted 0.83, 26 of 26 | recalculated 0.834 26 26
+ok  Wilkinson Basin: drifts, directions: posted -0.20, 1 of 2, 13 of 15 | recalculated -0.2 1 2 13 15
+ok  Georges Basin: whales: posted 2 | recalculated 2
+ok  score without turning a recorder: posted +0.20 (0.07 to 0.37), 531 pairs | recalculated 0.196 0.074 0.371 531
+ok  recorders that had to be mirrored to fit the table (posted in words): posted 4 of 5 | recalculated 4 5
+
+AFTERWARDS: with the rules of the page for a track
+ok  all rules: posted +0.41 (0.21 to 0.65), 223 pairs | recalculated 0.4125 0.2059 0.6498 223
+ok    what they add: posted +0.22 (0.06 to 0.42) | recalculated 0.2167 0.0631 0.4241
+ok    6 degrees, our "steady", no loudness limit: posted +0.36, +0.37, +0.37 | recalculated 0.3567 0.3677 0.3739
+ok  first run with the loudness limit: posted +0.25 | recalculated 0.2487
+ok  error of a drift as on the page: posted +0.21, +0.44 | recalculated 0.21 0.442
+ok  without the tracks of four steps: posted +0.19, 11 tracks | recalculated 0.1926 11
+
+AFTERWARDS: from the score of the table to ours
+ok  the whole gap: posted -0.18 (-0.36 to -0.06) | recalculated -0.1784 -0.3624 -0.0575
+ok  pairs that both have: posted 219 | recalculated 219
+ok  217 of them: table, our whole tracks: posted 217, +0.35, +0.34 | recalculated 217 0.3493 0.339
+ok    change: posted -0.01 (-0.20 to 0.12) | recalculated -0.0102 -0.2035 0.1162
+ok    our directions in the half minutes of the table: posted +0.44 | recalculated 0.4409
+ok  our further pairs, added to our 217: posted 314, -0.14 (-0.25 to -0.04) | recalculated 314 -0.1432 -0.2511 -0.0363
+ok    added to the 217 of the table: posted -0.16 (-0.29 to -0.06) | recalculated -0.1609 -0.2899 -0.0609
+ok  one track for one whale: found, without a partner, all: posted 418, 182, 600 | recalculated 418 182 600
+ok    pairs with such a track: posted 283, +0.07 | recalculated 283 0.0696
+ok  planned matching: found, without a partner: posted 430, 186 | recalculated 430 186
+ok    pairs with such a track: posted 286, +0.10 | recalculated 286 0.0977
+
+AFTERWARDS: places, seasons, days
+ok  2024-25: table: posted 43 pairs, +0.44 | recalculated 43 0.4361
+ok    first run: posted -0.00, 156 pairs | recalculated -0.0015 156
+ok    with the rules of the page: posted +0.43, 26 pairs | recalculated 0.4305 26
+ok    ranges, weeks from Mon: posted -0.15 to 0.51 and -0.20 to 1.00 | recalculated -0.1493 0.5052 -0.1957 0.9973
+ok    ranges, weeks from Thu: posted -0.20 to 0.48 and 0.12 to 1.00 | recalculated -0.2014 0.4848 0.1208 0.9962
+ok  first run: 2022-23, Jordan Basin: posted +0.46, 56 pairs, +0.22, 303 pairs | recalculated 0.4553 56 0.2174 303
+ok    these two and all scores over all places, both kinds of weeks: ranges that reach 0: posted 0 | recalculated 0
+ok  same day, first run: left, score, draws as high: posted +0.13 of +0.21, 130 of 2,000 | recalculated 0.1266 0.2097 130 2000
+ok  same day, table: left, score, draws as high: posted +0.21 of +0.37, 45 | recalculated 0.2064 0.3739 45
+ok  same day, rules of the page: left, score, draws as high: posted +0.20 of +0.44, 3 | recalculated 0.1999 0.4423 3
+ok    our first version: posted +0.11 of +0.16, 17% | recalculated 0.111 0.161 17.4
+ok    our second version: posted +0.10 of +0.19, 3.6% | recalculated 0.103 0.193 3.6
+ok  Wilkinson Basin: table: posted 4 pairs, -1.00 | recalculated 4 -1
+ok    the same with our tracks, all of ours: posted -0.23, 16 pairs, -0.02 | recalculated -0.2264 16 -0.0211
+
+LATER (split/): do large errors explain the 314 further pairs?
+ok  matched 217, smaller drift over its error 2 or more: posted 75 pairs, 35%, +0.49 (0.22 to 0.80) | recalculated 75 35 0.487 0.2188 0.7971
+ok  matched 217, smaller drift over its error 1 to 2: posted 66 pairs, 30%, +0.15 (-0.10 to 0.36) | recalculated 66 30 0.152 -0.1046 0.3642
+ok  matched 217, smaller drift over its error below 1: posted 76 pairs, 35%, +0.05 (-0.18 to 0.26) | recalculated 76 35 0.048 -0.1783 0.2568
+ok  others 314, smaller drift over its error 2 or more: posted 57 pairs, 18%, +0.05 (-0.13 to 0.41) | recalculated 57 18 0.046 -0.1311 0.4058
+ok  others 314, smaller drift over its error 1 to 2: posted 96 pairs, 31%, +0.08 (-0.21 to 0.32) | recalculated 96 31 0.085 -0.2117 0.3152
+ok  others 314, smaller drift over its error below 1: posted 161 pairs, 51%, +0.10 (-0.04 to 0.24) | recalculated 161 51 0.098 -0.0434 0.2399
+ok  foretold for the 314 from the 217: posted +0.49, +0.40, +0.14 | recalculated 0.487 0.399 0.145
+ok  clear pairs: difference: posted 0.44 (0.15 to 0.69) | recalculated 0.4413 0.1457 0.686
+ok  weights of the page: 217, 314: posted +0.23, +0.08 | recalculated 0.2278 0.0845
+ok    gap, errors, rest: posted 0.14, 0.03 (0.01 to 0.07), 0.11 (-0.04 to 0.22) | recalculated 0.1433 0.0334 0.0091 0.0662 0.1099 -0.0363 0.2225
+ok  weights of the score: gap, errors, rest: posted 0.34, 0.02, 0.32 (0.11 to 0.55) | recalculated 0.3394 0.0225 0.3169 0.1117 0.5486
+ok  table: 260 pairs, below 1: posted 260, 53% | recalculated 260 53.5
+ok    signs agree, beside our 314: posted +0.25, +0.08 | recalculated 0.245 0.085
+ok    difference: posted 0.16 (-0.04 to 0.34) | recalculated 0.16 -0.04 0.343
+ok  clear pairs of the 314 with a track without a partner: posted 50 of 57 | recalculated 50 57
+ok  week of 19 June 2023: clear pairs, 217 and 314: posted 31 of 75, 29 of 57 | recalculated 31 75 29 57
+ok    without it: posted +0.65, +0.21, 0.44 (0.05 to 0.76) | recalculated 0.6537 0.2087 0.445 0.0485 0.7644
+ok  two pairs moved to the 217: posted 0.40 (0.04 to 0.67) | recalculated 0.402 0.043 0.673
+ok  foretold for the 314 from their own clear pairs: posted +0.05, +0.04, +0.01 | recalculated 0.046 0.038 0.014
+ok    from the clear pairs of the table: posted +0.44, +0.36, +0.13 | recalculated 0.442 0.362 0.131
+ok  plain error: clear pairs: posted +0.38, 104, +0.09, 101 | recalculated 0.382 104 0.085 101
+ok  without the week of 17 July 2023: clear pairs: posted 0.33 (0.05 to 0.61) | recalculated 0.3286 0.0549 0.6143
+ok    rest, weights of the page and of the score: posted 0.05 (-0.08 to 0.12), 0.21 (0.07 to 0.41) | recalculated 0.049 -0.077 0.116 0.2123 0.0673 0.412
+ok    days of that week, June 2023: posted 22 and 23 | recalculated 22 23
+ok  without unwrapping: the 217 in three groups, the middle one agrees by: posted 74, 66, 77, +0.16 | recalculated 74 66 77 0.162
+ok    ranges of the rest that reach 0: weights of the page, of the score, clear pairs (posted in words: all three readings stay): posted 1, 0, 0 | recalculated 1 0 0
+ok  plain error or weeks from Thursday: the same, of three each (posted in words: both readings stay): posted 3 and 0 | recalculated 3 0
+
+Posted, but not recalculated here
+--  the tracks themselves: clicks, directions and tracks need the sound (README, "From the sound")
+--  that the six recordings of the Northeast Channel gave the same tracks by every reading of "steady" (frozen.txt): their tracks are not kept here
+
+ALL AGREE: 77 of 77 posted lines come out of the committed tables, 2 are listed as not recalculated.

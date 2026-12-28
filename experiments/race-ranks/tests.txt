@@ -1,0 +1,2 @@
+analytic races, zero rates, swapped sides, subdivision, timing bound passed
+density cap, minimax, assignments and dual bounds passed

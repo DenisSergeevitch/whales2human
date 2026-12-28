@@ -85,6 +85,14 @@ All cases and source lines print on replay.
   and rotation won. Pressure only labels groups. Faults can split
   dives and simultaneous tags can share them.
 
+## Can the earlier and later changes be compared on these dates?
+
+[Pre-mark smoothness coverage](../../experiments/recheck-repeat-smoothness-before-first-mark/README.md) ([#3042](https://github.com/DenisSergeevitch/whales2human/pull/3042)) reconstructed all 102 opportunities with a preceding mark.
+Of 63 with the required histories, no quick and slow events could be
+paired in separate bouts on the same tag and pressure run with the same
+vertical motion class in both periods. The planned contrast in movement
+before the preceding mark versus after the repeat remains unmeasured.
+
 ## Coverage and limits
 
 The [Figshare screen](../../experiments/paired-smooth-archive.md)

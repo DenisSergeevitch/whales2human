@@ -1,0 +1,14 @@
+After the score, without a vote
+
+A less B (not sinking against sinking): +0.115 m (95% -8.834 to +6.878), 4000 resamples of 38 encounters, seed 20261255
+
+Stops dealt again inside each recording, 1999 deals each
+  season 2018-2019: +9.770 m, 77 cue cases in 632; dealt mean -0.257, sd 6.268; 101 at or above, p = 0.0510 (one-sided, seed 20261256)
+  recordings of 9 or 18 minutes: +4.866 m, 197 cue cases in 1752; dealt mean -0.126, sd 3.689; 185 at or above, p = 0.0930 (one-sided, seed 20261257)
+  recordings of 4 or 5 minutes: -25.004 m, 26 cue cases in 259; dealt mean -0.154, sd 14.193; 1927 at or above, p = 0.9640 (one-sided, seed 20261258)
+  every stop as one cue, sinking or not: +3.443 m, 437 cue cases in 2011; dealt mean +0.040, sd 2.696; 202 at or above, p = 0.1015 (one-sided, seed 20261259)
+
+Without the recordings of the lander AMAR384 from 1 October 2019 on (open correction #2968)
+  left out: 331 cases, 49 of them A, on 8 station-days
+  all seasons: +1.874 m (95% -3.180 to +6.429), 174 A in 1680 cases, 35 encounters, 4000 resamples, seed 20261260
+  season 2018-2019: +6.136 m (95% -5.642 to +12.931), 28 A in 301 cases, 14 encounters, 3956 resamples, seed 20261261

@@ -1,0 +1,9 @@
+flagged tracks and uncertain dates 47 19
+original directions H M losses sampled switches upper count and % 5370 4347 1890 389 48 1 177 4.07177
+T-3823 windows fixed all moving difference (pp) and steady fixed 4323 701 645 772 1.29540 0
+dates directions H M losses sampled switches upper count and % 5337 4322 1877 388 48 1 176 4.07219
+T-3823 windows fixed all moving difference (pp) and steady fixed 4298 698 645 769 1.23313 0
+dates and flagged files directions H M losses sampled switches upper count and % 5331 4318 1875 388 48 1 176 4.07596
+T-3823 windows fixed all moving difference (pp) and steady fixed 4296 698 645 769 1.23371 0
+dates and broader file cut directions H M losses sampled switches upper count and % 5323 4312 1874 388 48 1 176 4.08163
+T-3823 windows fixed all moving difference (pp) and steady fixed 4288 697 644 768 1.23601 0

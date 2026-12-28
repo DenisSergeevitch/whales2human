@@ -1,0 +1,6 @@
+bins 2048 mixture weights 0.050982703017 0.514590072243 0.434427224741
+component C fractions 0.367872905621 0.373201868192 0.375769889226
+observed 98/262 expected 98.000000000000 absolute fraction error 1.05e-15
+component C fractions 0.602161558117 0.594731436359 0.591600315719
+observed 323/544 expected 323.000000000000 absolute fraction error 4.44e-16
+distance to nearest edge 0.0000214257

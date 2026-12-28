@@ -149,3 +149,5 @@ previously. The next decisive test needs new paired tags with confirmed
 direct arrivals at B, independent source tracks and pressure through
 the whole follow-up. Compare received and missed sequences at similar
 depth, range and prior motion.
+
+The [future-list selection audit](search-pressure-selection.md) found little change in fixed-forecast advantage after screening.

@@ -1,0 +1,41 @@
+inventory {'geometries': 140, '5ms pass 0': 140, '5ms pass 1': 140, '5ms pass 3': 140, 'marks': 10674, 'incomplete': 1154}
+zero-inventory {'geometries': 137, '5ms pass 0': 137, '5ms pass 1': 137, '5ms pass 3': 137, 'marks': 4627, 'incomplete': 632, 'no geometry': 13}
+survivor clicks (493, 1253) [25.5, 7.5, 0.5, 0.5] within 1 ms 2
+survivor zero-clicks (4083, 4133) [27.5, 0.5, 27.5, 0.5] within 1 ms 2
+survivor zero-clicks (4097, 4160) [27.0, 1.0, 27.0, 0.5] within 1 ms 2
+ms per arrival 1 witnesses {False: ('clicks', (310, 634), [25.5, 381.0, 475.0, 128.0]), True: ('clicks', (493, 1253), [25.5, 7.5, 0.5, 0.5])}
+2023-12-07 {'n': 5, 'ref': 0, 'all': 0} ('omit rejected', 105, 'of', 108)
+2023-12-24 {'n': 158, 'ref': 73, 'all': 1} ('omit rejected', 33, 'of', 35)
+2023-12-29 {'n': 56, 'ref': 0, 'all': 0} ('omit rejected', 105, 'of', 108)
+2024-01-02 {'n': 98, 'ref': 28, 'all': 2} ('omit rejected', 79, 'of', 80)
+2024-01-04 {'n': 14, 'ref': 6, 'all': 0} ('omit rejected', 99, 'of', 102)
+2024-01-11 {'n': 5, 'ref': 1, 'all': 0} ('omit rejected', 104, 'of', 107)
+other {'n': 333, 'ref': 108, 'all': 3}
+same {'n': 3, 'ref': 0, 'all': 0}
+table {'n': 233, 'ref': 80, 'all': 1}
+total {'n': 336, 'ref': 108, 'all': 3}
+zero-table {'n': 103, 'ref': 28, 'all': 2}
+ms per arrival 0 witnesses {False: ('clicks', (1344, 1224), [25.0, 16.0, 16.0, 16.5])}
+2023-12-07 {'n': 5, 'ref': 0, 'all': 0} ('omit rejected', 28, 'of', 28)
+2023-12-24 {'n': 158, 'ref': 13, 'all': 0} ('omit rejected', 15, 'of', 15)
+2023-12-29 {'n': 56, 'ref': 0, 'all': 0} ('omit rejected', 28, 'of', 28)
+2024-01-02 {'n': 98, 'ref': 11, 'all': 0} ('omit rejected', 17, 'of', 17)
+2024-01-04 {'n': 14, 'ref': 4, 'all': 0} ('omit rejected', 24, 'of', 24)
+2024-01-11 {'n': 5, 'ref': 0, 'all': 0} ('omit rejected', 28, 'of', 28)
+other {'n': 333, 'ref': 28, 'all': 0}
+same {'n': 3, 'ref': 0, 'all': 0}
+table {'n': 233, 'ref': 17, 'all': 0}
+total {'n': 336, 'ref': 28, 'all': 0}
+zero-table {'n': 103, 'ref': 11, 'all': 0}
+ms per arrival 3 witnesses {False: ('clicks', (310, 634), [25.5, 381.0, 475.0, 128.0]), True: ('clicks', (1301, 1215), [25.0, 17.5, 15.5, 14.5])}
+2023-12-07 {'n': 5, 'ref': 0, 'all': 0} ('omit rejected', 142, 'of', 164)
+2023-12-24 {'n': 158, 'ref': 102, 'all': 14} ('omit rejected', 54, 'of', 62)
+2023-12-29 {'n': 56, 'ref': 0, 'all': 0} ('omit rejected', 142, 'of', 164)
+2024-01-02 {'n': 98, 'ref': 53, 'all': 8} ('omit rejected', 97, 'of', 111)
+2024-01-04 {'n': 14, 'ref': 7, 'all': 0} ('omit rejected', 135, 'of', 157)
+2024-01-11 {'n': 5, 'ref': 2, 'all': 0} ('omit rejected', 140, 'of', 162)
+other {'n': 333, 'ref': 164, 'all': 22}
+same {'n': 3, 'ref': 0, 'all': 0}
+table {'n': 233, 'ref': 111, 'all': 14}
+total {'n': 336, 'ref': 164, 'all': 22}
+zero-table {'n': 103, 'ref': 53, 'all': 8}

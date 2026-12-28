@@ -1,0 +1,13 @@
+#1976 course, 2017-2018, the planned score   +0.56, again from the days +0.56, 12 of 15 days above 0, p 0.0127
+   every day alike, a planned variation      +0.59, again from the days +0.59, 12 of 15 days above 0, p 0.0108
+#1782 course, 2018-2019, the planned score   +0.06, again from the days +0.06, 19 of 29 days above 0, p 0.5400
+both, every unread day                       +0.25, again from the days +0.25, 31 of 44 days above 0, p 0.0173
+#1978 pace, Blake Escarpment                 +0.24, again from the days +0.24, 20 of 31 days above 0, p 0.3312
+#1978 pace, other sites                      +0.63, again from the days +0.63, 12 of 15 days above 0, p 0.0296
+#1978 pace, third set                        +0.59, again from the days +0.59, 26 of 30 days above 0, p 0.0000
+#2559 depth, Savannah Deep and Wilmington    +0.43, again from the days +0.43, 34 of 45 days above 0, p 0.0000
+#2559 less strangers at the same place       +0.37, again from the days +0.37, 30 of 43 days above 0, p 0.0011
+#2560 pace, Gulf of Mexico, new hours        +0.52, again from the days +0.52, 25 of 30 days above 0, p 0.0000
+#2560 pace, Gulf of Mexico, new days         +0.62, again from the days +0.62, 10 of 12 days above 0, p 0.0099
+#2097 down or up together, Blake Escarpment  +0.17, again from the days +0.17, 31 of 45 days above 0, p 0.0015
+side by side, to compare with #2716          -0.50, again from the days -0.50, 10 of 25 days above 0, p 0.0078

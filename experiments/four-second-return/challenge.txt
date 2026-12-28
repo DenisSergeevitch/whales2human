@@ -1,0 +1,48 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+[build_intervals] 1580 candidate wearer rows: retained 1002, no follow-up 50, origin blocked 6, unknown end 2, duplicate flag 363, focal unknown 157
+[build_intervals] 1002 intervals, 959 events
+main earlier dates 14 units 23 retained 367 [('early stop', 635), ('missing', 2), ('one', 146), ('zero', 219)]
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+[load] 27 worksheets, 758 rows
+[flag_duplicates] 2 rows flagged, 1 wearer rows
+[build_intervals] 517 candidate wearer rows: retained 258, no follow-up 14, duplicate flag 1, own overlap 1, focal unknown 243
+[build_intervals] 258 intervals, 248 events
+main May dates 2 units 27 retained 110 [('early stop', 148), ('missing', 2), ('one', 44), ('zero', 64)]
+sample N returns X Xhits control hits unknown rate meanH meanHX gainX gainControl H-B BX-B Brier_reduction placement low high
+all-early 365 146 67 19 12 3 57 +0.4000000 +0.4230630 +0.4229735 -0.0003456 -0.0023241 -0.0112303 +0.0007141 -0.0005132 +0.0010018 -0.0037087 +0.0023015
+all-early total, X total, min max 422 72 -0.00370872 +0.00230153
+all-May 108 44 13 3 4 0 18 +0.4074074 +0.4575555 +0.4563694 -0.0002670 +0.0011337 -0.0034300 +0.0012575 -0.0000247 -0.0014132 -0.0058852 +0.0037561
+all-May total, X total, min max 126 16 -0.00588522 +0.00375614
+all-May-20-05-2018 56 23 5 1 3 0 6 +0.4107143 +0.4634654 +0.4638512 +0.0008988 +0.0015610 -0.0002995 +0.0018201 +0.0004829 -0.0023996 -0.0029382 +0.0029891
+all-May-20-05-2018 total, X total, min max 62 6 -0.00293815 +0.00298915
+all-May-23-05-2018 52 21 8 2 1 0 12 +0.4038462 +0.4511909 +0.4483121 -0.0015225 +0.0006735 -0.0068013 +0.0006516 -0.0005714 -0.0003510 -0.0087402 +0.0044992
+all-May-23-05-2018 total, X total, min max 64 10 -0.00874019 +0.00449916
+spanned 108 44 13 3 4 0 12 +0.4074074 +0.4575555 +0.4563694 -0.0002670 +0.0011337 -0.0034300 +0.0012575 -0.0000247 -0.0014132 -0.0057963 +0.0032692
+spanned total, X total, min max 120 16 -0.00579632 +0.00326921
+spanned-20-05-2018 56 23 5 1 3 0 4 +0.4107143 +0.4634654 +0.4638512 +0.0008988 +0.0015610 -0.0002995 +0.0018201 +0.0004829 -0.0023996 -0.0025302 +0.0021264
+spanned-20-05-2018 total, X total, min max 60 6 -0.00253023 +0.00212636
+spanned-23-05-2018 52 21 8 2 1 0 8 +0.4038462 +0.4511909 +0.4483121 -0.0015225 +0.0006735 -0.0068013 +0.0006516 -0.0005714 -0.0003510 -0.0090624 +0.0044121
+spanned-23-05-2018 total, X total, min max 60 10 -0.00906241 +0.00441206
+listed 120 44 16 3 4 0 0 +0.3666667 +0.4513525 +0.4490347 +0.0018829 +0.0009681 -0.0068885 +0.0020261 +0.0008991 -0.0003621 +0.0018829 +0.0018829
+listed total, X total, min max 120 16 +0.00188286 +0.00188286
+listed-20-05-2018 60 23 6 1 3 0 0 +0.3833333 +0.4517245 +0.4519113 +0.0008848 +0.0013437 +0.0006714 +0.0017193 +0.0003601 -0.0019857 +0.0008848 +0.0008848
+listed-20-05-2018 total, X total, min max 60 6 +0.00088485 +0.00088485
+listed-23-05-2018 60 21 10 2 1 0 0 +0.3500000 +0.4509806 +0.4461581 +0.0028809 +0.0005925 -0.0144484 +0.0023328 +0.0014382 +0.0012616 +0.0028809 +0.0028809
+listed-23-05-2018 total, X total, min max 60 10 +0.00288087 +0.00288087
+Intact older coda control, refit on common support
+older-early 309 117 65 18 71 22 2 +0.3786408 +0.3987505 +0.3985892 +0.0005892 -0.0026773 -0.0091042 +0.0029926 -0.0000061 +0.0022891 -0.0000509 +0.0010210
+older-early total, X total, min max 311 66 -0.00005086 +0.00102095
+older-May 89 34 12 2 15 3 2 +0.3820225 +0.4277891 +0.4265698 +0.0015483 +0.0007161 -0.0024629 +0.0047597 +0.0006023 +0.0001173 -0.0008070 +0.0024017
+older-May total, X total, min max 91 13 -0.00080705 +0.00240168
+older-20-05-2018 47 18 5 1 9 1 2 +0.3829787 +0.4424210 +0.4427685 -0.0004666 +0.0044280 +0.0063341 +0.0013413 -0.0002288 -0.0034526 -0.0047585 +0.0012005
+older-20-05-2018 total, X total, min max 49 6 -0.00475852 +0.00120054
+older-23-05-2018 42 16 7 1 6 2 0 +0.3809524 +0.4114154 +0.4084426 +0.0038030 -0.0034376 -0.0123072 +0.0085851 +0.0015324 +0.0041121 +0.0038030 +0.0038030
+older-23-05-2018 total, X total, min max 42 7 +0.00380301 +0.00380301

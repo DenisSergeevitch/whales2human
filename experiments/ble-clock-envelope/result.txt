@@ -1,0 +1,77 @@
+linked
+L 89.037 minutes 143 possible 109
+A constant fits 44 / 60 
+day constant fits 1 / 9 ['20191104']
+all constant lower upper 1338.780 -994.674 ms slope ms/day empty
+possible constant lower upper 1338.780 -344.505 ms slope ms/day empty
+L 250 minutes 143 possible 138
+A constant fits 58 / 60 
+day constant fits 4 / 9 ['20191028', '20191104', '20191106', '20191111']
+all constant lower upper 1231.471 -887.365 ms slope ms/day empty
+possible constant lower upper 1231.471 -887.365 ms slope ms/day empty
+L 280 minutes 143 possible 141
+A constant fits 59 / 60 
+day constant fits 5 / 9 ['20191028', '20191101', '20191104', '20191106', '20191111']
+all constant lower upper 1211.471 -867.365 ms slope ms/day empty
+possible constant lower upper 1211.471 -867.365 ms slope ms/day empty
+shortlist
+L 89.037 minutes 17 possible 14
+A constant fits 12 / 15 
+day constant fits 1 / 6 ['20191106']
+all constant lower upper 645.130 -821.575 ms slope ms/day empty
+possible constant lower upper 645.130 -319.023 ms slope ms/day empty
+L 250 minutes 17 possible 17
+A constant fits 15 / 15 
+day constant fits 4 / 6 ['20191030', '20191031', '20191101', '20191106']
+all constant lower upper 537.821 -714.266 ms slope ms/day empty
+possible constant lower upper 537.821 -714.266 ms slope ms/day empty
+L 280 minutes 17 possible 17
+A constant fits 15 / 15 
+day constant fits 4 / 6 ['20191030', '20191031', '20191101', '20191106']
+all constant lower upper 517.821 -694.266 ms slope ms/day empty
+possible constant lower upper 517.821 -694.266 ms slope ms/day empty
+date minutes blocks coherent shifted_blocks shifted_coherent
+20191028 6 17 3 0 0
+20191030 22 7 0 0 0
+20191031 14 46 8 0 0
+20191101 11 17 2 0 0
+20191102 45 106 18 0 0
+20191104 3 8 1 0 0
+20191105 24 1 0 0 0
+20191106 13 0 0 0 0
+20191111 5 0 0 0 0
+sum 143 202 32 0 0 files checked 120
+Post hoc: coherent UTC median_ms compatible_at_280 shortlisted
+2019-10-28T17:05:27Z -449.0000 1 0
+2019-10-28T17:06:27Z -449.7188 1 0
+2019-10-28T17:07:27Z -449.5312 1 0
+2019-10-31T09:45:27Z 187.3750 1 0
+2019-10-31T09:46:27Z 187.1250 1 0
+2019-10-31T09:47:27Z 187.3750 1 0
+2019-10-31T10:07:27Z 189.1250 1 0
+2019-10-31T11:45:27Z 197.0000 1 0
+2019-10-31T11:46:27Z 196.9375 1 0
+2019-10-31T11:47:27Z 196.9062 1 0
+2019-10-31T12:05:27Z 197.9375 1 1
+2019-11-01T21:45:27Z 279.6875 1 0
+2019-11-01T21:46:27Z 274.0000 1 0
+2019-11-02T09:45:27Z 103.0625 1 0
+2019-11-02T09:46:27Z 104.1875 1 0
+2019-11-02T09:47:27Z 104.8125 1 0
+2019-11-02T10:05:27Z 117.0312 1 0
+2019-11-02T10:06:27Z 116.1562 1 1
+2019-11-02T10:07:27Z 116.6875 1 0
+2019-11-02T14:46:27Z 244.5000 1 0
+2019-11-02T14:47:27Z 243.8750 1 0
+2019-11-02T15:05:27Z 226.3125 1 0
+2019-11-02T15:07:27Z 223.6875 1 0
+2019-11-02T16:05:27Z 138.8438 1 0
+2019-11-02T16:06:27Z 142.0625 1 0
+2019-11-02T17:45:27Z 291.0625 1 0
+2019-11-02T17:46:27Z 293.8125 1 1
+2019-11-02T17:47:27Z 296.5312 1 0
+2019-11-02T18:05:27Z 340.5625 1 0
+2019-11-02T18:06:27Z 342.2812 1 0
+2019-11-02T18:07:27Z 344.3125 1 0
+2019-11-04T06:47:27Z 499.0000 1 0
+compatible 32 shortlisted 3

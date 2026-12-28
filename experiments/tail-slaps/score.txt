@@ -1,0 +1,39 @@
+bouts of slaps or leaps 95 on 67 days, boat already there 53 on 40 days: 41 begin with a slap, 12 with a leap
+quiet acts, boat already there, no slap within 15 min 131 on 87 days: 112 side flukes, 19 heads or rolls
+others left in the 15 min before: slaps 0.53, quiet 0.52 of bouts
+whales that began: slaps {'A': 28, 'C': 20, 'AC': 3, '': 1}, quiet {'A': 80, 'C': 35, 'M': 10, 'AC': 3}
+others that left in the 15 min after a quiet act: 0.58, any in 0.35
+bouts of one named adult: slaps 49 by 33 whales, quiet 110 by 51 whales
+
+THE OTHER WHALES
+  planned: 15 min, quiet acts                     53 slaps  131 quiet   left  23, expected  28.6, ratio 0.81, p 0.426
+  against random minutes of the same day          50 slaps              left  22, expected  21.3, ratio 1.03, p 0.934
+  VERDICT NOT SHOWN
+  5 min                                           53 slaps  131 quiet   left   4, expected  10.5, ratio 0.38, p 0.057
+  10 min                                          53 slaps  131 quiet   left  12, expected  19.8, ratio 0.61, p 0.132
+  30 min                                          53 slaps  131 quiet   left  49, expected  49.7, ratio 0.99, p 0.997
+  tail slaps only                                 44 slaps  131 quiet   left  17, expected  23.3, ratio 0.73, p 0.296
+  side flukes only as quiet acts                  53 slaps  119 quiet   left  23, expected  29.0, ratio 0.79, p 0.386
+  begun by an adult                               28 slaps   80 quiet   left  16, expected  17.5, ratio 0.91, p 0.868
+  others from another cluster                     53 slaps  131 quiet   left  11, expected  14.4, ratio 0.76, p 0.481
+  without days of two camera clocks               48 slaps  105 quiet   left  23, expected  25.4, ratio 0.90, p 0.753
+  first bout of each day                          40 slaps   87 quiet   left  12, expected  18.8, ratio 0.64, p 0.098
+  compared within a year only                     53 slaps  131 quiet   left  23, expected  29.9, ratio 0.77, p 0.284
+  mirror: the 15 min BEFORE                       53 slaps  131 quiet   left  37, expected  40.0, ratio 0.92, p 0.686
+  without 2005                                    50 slaps  130 quiet   left  22, expected  27.2, ratio 0.81, p 0.449
+  without 2006                                    52 slaps  131 quiet   left  22, expected  27.9, ratio 0.79, p 0.391
+  without 2008                                    48 slaps  115 quiet   left  20, expected  27.0, ratio 0.74, p 0.284
+  without 2009                                    52 slaps  125 quiet   left  22, expected  28.0, ratio 0.78, p 0.385
+  without 2010                                    31 slaps   95 quiet   left  15, expected  16.6, ratio 0.90, p 0.863
+  without 2011                                    50 slaps  109 quiet   left  23, expected  26.4, ratio 0.87, p 0.626
+  without 2012                                    50 slaps  123 quiet   left  23, expected  28.3, ratio 0.81, p 0.445
+  without 2015                                    50 slaps  113 quiet   left  23, expected  27.0, ratio 0.85, p 0.591
+  without 2016                                    41 slaps  110 quiet   left  14, expected  19.5, ratio 0.72, p 0.329
+
+THE WHALE ITSELF, describes only
+  15 min, one named adult                         49 slaps  110 quiet   left  23, expected  18.2, ratio 1.26, p 0.128
+  5 min                                           49 slaps  110 quiet   left   9, expected   8.0, ratio 1.12, p 0.802
+  30 min                                          49 slaps  110 quiet   left  30, expected  24.6, ratio 1.22, p 0.097
+  one bout for each whale and day                 44 slaps   95 quiet   left  20, expected  17.1, ratio 1.17, p 0.366
+  compared within a year only                     49 slaps  110 quiet   left  23, expected  19.1, ratio 1.20, p 0.207
+  boat already there                              23 slaps   56 quiet   left  10, expected   8.4, ratio 1.19, p 0.577

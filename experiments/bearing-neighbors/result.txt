@@ -1,0 +1,18 @@
+date snapshots empty marks | nominal and expanded each: N abstain hit shifted factor2 angle30
+2023-12-24 38 0 84 252 8 233 40 173 0 252 3 244 41 195 0
+2023-12-29 81 1 192 576 1 541 183 122 8 576 0 559 194 177 11
+2024-01-04 17 0 24 72 4 60 21 9 0 72 1 67 25 24 0
+2024-01-11 4 0 8 24 0 24 10 2 0 24 0 24 10 3 0
+all 140 1 308 924 13 858 254 306 8 924 4 894 270 399 11
+hidden and ambiguity pass False
+synthetic angle separation n angle_correct distance_correct wrong abstain
+10 1.5 192 192 52 0 140
+10 4.0 192 0 46 0 146
+40 1.5 192 0 75 0 117
+40 4.0 192 192 91 0 101
+synthetic pass False
+bouts and dates | same file | snapshot in span | >=2 tracks
+39 7
+6 2
+0 0
+0 0

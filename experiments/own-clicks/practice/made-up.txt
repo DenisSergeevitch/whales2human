@@ -1,0 +1,58 @@
+
+gulf: 300 made-up calls (as 100, lot 100, on 100), 269 found and of 22 dB and more as read; in 22 the clicks that are no arrivals would change the word
+   place
+      right in truth          73   read as right 42, open 12, no forecast 9, not found 5, not eligible 3, wrong 2
+      wrong in truth         162   read as wrong 64, open 50, not eligible 14, not found 13, no forecast 11, right 10
+      no forecast in truth    53   read as no forecast 32, not eligible 12, not found 6, open 2, right 1
+   voice
+      right in truth          73   read as right 39, open 13, no forecast 9, not eligible 7, not found 5
+      wrong in truth         162   read as wrong 56, open 52, not eligible 24, not found 13, right 9, no forecast 8
+      no forecast in truth    53   read as no forecast 26, not eligible 14, not found 6, right 5, open 2
+   second
+      right in truth          73   read as right 34, no forecast 17, open 8, wrong 6, not found 5, not eligible 3
+      wrong in truth         162   read as wrong 61, open 45, right 17, not eligible 15, not found 13, no forecast 11
+      no forecast in truth    53   read as no forecast 27, not eligible 12, not found 6, right 5, open 2, wrong 1
+   copies_out
+      right in truth          73   read as not eligible 62, not found 5, wrong 5, no forecast 1
+      wrong in truth         162   read as not eligible 136, not found 13, wrong 11, no forecast 2
+      no forecast in truth    53   read as not eligible 44, not found 6, wrong 3
+   as_heard
+      right in truth          73   read as not eligible 68, not found 5
+      wrong in truth         162   read as not eligible 148, not found 13, wrong 1
+      no forecast in truth    53   read as not eligible 47, not found 6
+
+pacific: 300 made-up calls (as 100, lot 100, on 100), 244 found and of 22 dB and more as read; in 14 the clicks that are no arrivals would change the word
+   place
+      right in truth          64   read as right 32, not found 10, no forecast 10, open 8, not eligible 4
+      wrong in truth         152   read as wrong 59, open 48, right 14, not found 11, no forecast 11, not eligible 9
+      no forecast in truth    74   read as not found 27, no forecast 21, not eligible 19, open 5, right 2
+   voice
+      right in truth          64   read as right 28, no forecast 13, not found 10, open 7, not eligible 4, wrong 2
+      wrong in truth         152   read as wrong 60, open 45, not eligible 17, not found 11, right 11, no forecast 8
+      no forecast in truth    74   read as not found 27, not eligible 22, no forecast 21, open 2, right 2
+   second
+      right in truth          64   read as right 32, not found 10, no forecast 9, not eligible 6, open 5, wrong 2
+      wrong in truth         152   read as wrong 70, open 46, not found 11, right 11, not eligible 10, no forecast 4
+      no forecast in truth    74   read as not found 27, no forecast 24, not eligible 19, wrong 2, right 2
+   copies_out
+      right in truth          64   read as not eligible 50, not found 10, wrong 4
+      wrong in truth         152   read as not eligible 122, wrong 17, not found 11, right 2
+      no forecast in truth    74   read as not eligible 39, not found 27, wrong 7, no forecast 1
+   as_heard
+      right in truth          64   read as not eligible 54, not found 10
+      wrong in truth         152   read as not eligible 141, not found 11
+      no forecast in truth    74   read as not eligible 47, not found 27
+
+Is the last click that is an arrival also the last one read?
+   gulf    269 calls: with the copies 69.9, by the voice alone 58.7, second reader 45.4 of 100. The copies bring +11.2 (+6.2 to +16.3)
+      place   cut short 59, too long 22; whole call without a fault 99
+      voice   cut short 84, too long 27; whole call without a fault 65
+      second  cut short 103, too long 44; whole call without a fault 44
+   pacific 244 calls: with the copies 52.0, by the voice alone 49.6, second reader 55.3 of 100. The copies bring +2.5 (-1.2 to +6.3)
+      place   cut short 78, too long 39; whole call without a fault 50
+      voice   cut short 73, too long 50; whole call without a fault 46
+      second  cut short 67, too long 42; whole call without a fault 44
+   both    513 calls: with the copies 61.4, by the voice alone 54.4, second reader 50.1 of 100. The copies bring +7.0 (+3.8 to +10.3)
+      place   cut short 137, too long 61; whole call without a fault 149
+      voice   cut short 157, too long 77; whole call without a fault 111
+      second  cut short 170, too long 86; whole call without a fault 88

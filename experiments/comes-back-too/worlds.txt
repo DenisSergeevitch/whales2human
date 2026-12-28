@@ -1,0 +1,19 @@
+Made-up whales, whole rule (600 draws for a range, 199 exchanges of names). Command: comeback.py worlds NAME RUNS 7
+null days 200 runs {'undecided': 165, 'no': 34, 'yes, place not excluded': 1} mean near 0.021 far 0.022 diff -0.001 dates 135 lift -0.000 moved -0.001
+null years 200 runs {'undecided': 169, 'no': 30, 'yes, place not excluded': 1} mean near 0.004 far 0.003 diff 0.000 dates 235 lift 0.000 moved 0.000
+residents days 200 runs {'undecided': 160, 'yes, place not excluded': 40} mean near 0.051 far 0.017 diff 0.035 dates 82 lift 0.035 moved -0.016
+residents years 200 runs {'undecided': 160, 'yes, place not excluded': 40} mean near 0.017 far 0.004 diff 0.013 dates 157 lift 0.010 moved -0.001
+place days 200 runs {'undecided': 140, 'yes, place not excluded': 60} mean near 0.052 far 0.015 diff 0.037 dates 106 lift 0.040 moved -0.013
+place years 200 runs {'yes, place not excluded': 74, 'undecided': 126} mean near 0.008 far 0.002 diff 0.006 dates 203 lift 0.006 moved -0.002
+names days 200 runs {'undecided': 142, 'no': 57, 'yes, place not excluded': 1} mean near 0.025 far 0.025 diff -0.000 dates 165 lift 0.000 moved -0.001
+names years 200 runs {'no': 65, 'undecided': 135} mean near 0.004 far 0.004 diff 0.000 dates 332 lift 0.000 moved 0.000
+visit days 100 runs {'undecided': 82, 'yes': 17, 'yes, place not excluded': 1} mean near 0.055 far 0.019 diff 0.036 dates 118 lift 0.029 moved 0.042
+visit years 100 runs {'undecided': 80, 'no': 20} mean near 0.004 far 0.004 diff -0.000 dates 214 lift 0.000 moved -0.000
+company days 100 runs {'yes': 12, 'undecided': 80, 'yes, place not excluded': 8} mean near 0.057 far 0.021 diff 0.037 dates 124 lift 0.032 moved 0.041
+company years 100 runs {'yes': 100} mean near 0.072 far 0.003 diff 0.069 dates 187 lift 0.068 moved 0.070
+half days 100 runs {'yes, place not excluded': 5, 'undecided': 90, 'yes': 5} mean near 0.041 far 0.020 diff 0.021 dates 115 lift 0.021 moved 0.023
+half years 100 runs {'yes': 73, 'yes, place not excluded': 4, 'undecided': 23} mean near 0.015 far 0.002 diff 0.013 dates 190 lift 0.013 moved 0.013
+third days 100 runs {'undecided': 96, 'no': 3, 'yes, place not excluded': 1} mean near 0.033 far 0.022 diff 0.011 dates 133 lift 0.010 moved 0.011
+third years 100 runs {'undecided': 85, 'yes': 13, 'yes, place not excluded': 2} mean near 0.006 far 0.003 diff 0.004 dates 219 lift 0.004 moved 0.004
+company-photo days 60 runs {'yes': 60} mean near 0.185 far 0.056 diff 0.129 dates 433 lift 0.119 moved 0.133
+company-photo years 60 runs {'yes': 60} mean near 0.197 far 0.006 diff 0.190 dates 432 lift 0.189 moved 0.191

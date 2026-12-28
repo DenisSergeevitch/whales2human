@@ -1,0 +1,13 @@
+2092_full rows 34 34 marks 173 174 witness sources joint 25 100 500
+2092_full cells 30102 1502 1396 483 445 445 leaves 0 witnesses 4 L=H 1 1 1 1 1 D 1
+2092_isolated rows 34 34 marks 167 170 witness sources joint
+2092_isolated additional optimum by replacing B14 with B13
+2092_isolated cells 28390 317 316 314 314 leaves 1 witnesses 1 L=H 0 0 0 0 2 D 2
+2173_full rows 45 44 marks 311 311 witness sources joint 25 100
+triple rank 1 offset range ms -1.1765 14.5601
+triple rank 2 offset range ms -7.2676 -7.2497
+triple rank 3 offset range ms 31.133 31.1505
+omission patterns 96 triples per pattern 2 distinct triples 16 B gap and A gap in microseconds 17.9 17.5
+2173_full cells 96721 500 497 497 leaves 24 witnesses 3 L=H 2 2 3 3 3 D 3
+2173_isolated rows 45 44 marks 295 291 witness sources joint 25 100
+2173_isolated cells 85845 388 381 366 366 leaves 2 witnesses 3 L=H 0 1 1 1 2 D 2

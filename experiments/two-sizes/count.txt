@@ -1,0 +1,3 @@
+pace: 1397 whales with a clear spacing
+  1 to 45 min: 3557 pairs, 1630 of different size, 975 of one size. Other days: 73% and 10%. So about 22% of all pairs are one whale come back. If one in ten of these were read more than 0.3 ms off, 77 of the 1630 would be one whale. 54 days
+  45 to 90 min: 2914 pairs, 1439 of different size, 748 of one size. Other days: 73% and 10%. So about 19% of all pairs are one whale come back. If one in ten of these were read more than 0.3 ms off, 57 of the 1439 would be one whale. 51 days

@@ -1,0 +1,33 @@
+1. Are the two kinds of vote alike in what makes an echo readable? median fast, median slower, p (Mann-Whitney)
+   clutter, dB: -30.75, -31.79, p = 0.92
+   level of the call, dB: 33.20, 33.85, p = 0.99
+   clicks: 6.00, 6.00, p = 0.39
+   depth of the recorder, m: 1375.00, 1375.00, p = 0.26
+   share of dives the test would see: 0.33, 0.35, p = 0.01
+2. Only encounters with both votes, 44 pairs. goes down for sure: only the fast caller 0, only the slower one 1, two-sided p = 1.00
+   goes down, or deep with its way unknown: only the fast caller 2, only the slower one 3, two-sided p = 1.00
+   deep at all: only the fast caller 5, only the slower one 4, two-sided p = 1.00
+3. One vote of each kind per group of encounters less than three days, a week or a month apart at one place
+   3 days, goes down for sure: fast 0 of 61 (0% to 6%), slower 1 of 54 (0% to 10%), p = 1 that fast is not higher
+   3 days, goes down or way unknown: fast 4 of 61 (2% to 16%), slower 5 of 54 (3% to 20%), p = 0.81 that fast is not higher
+   7 days, goes down for sure: fast 0 of 54 (0% to 7%), slower 1 of 45 (0% to 12%), p = 1 that fast is not higher
+   7 days, goes down or way unknown: fast 4 of 54 (2% to 18%), slower 5 of 45 (4% to 24%), p = 0.84 that fast is not higher
+   30 days, goes down for sure: fast 0 of 30 (0% to 12%), slower 1 of 24 (0% to 21%), p = 1 that fast is not higher
+   30 days, goes down or way unknown: fast 2 of 30 (1% to 22%), slower 3 of 24 (3% to 32%), p = 0.89 that fast is not higher
+4. The slope that counts as down. Down for sure, fast and slower
+   0.1 ms/s or more:  0 of 71  1 of 60
+   0.2 ms/s or more:  0 of 71  1 of 60
+   0.3 ms/s or more:  0 of 71  1 of 60
+   0.4 ms/s or more:  0 of 71  1 of 60
+   0.6 ms/s or more:  0 of 71  1 of 60
+5. Left out one place at a time: down for sure, fast and slower
+   without S1:  0 of 65  1 of 55
+   without S1 moved:  0 of 60  1 of 49
+   without S3:  0 of 65  1 of 59
+   without S3 moved:  0 of 53  1 of 44
+   without S6:  0 of 58  1 of 49
+   without S7:  0 of 67  1 of 59
+   without S9:  0 of 61  0 of 50
+   without S9 moved:  0 of 68  1 of 55
+6. The second count by the eye with four more lines, first seen at 105 to 131 ms, that lead back to the surface within the window (added after the blind look, before any count)
+   a whale leaves the surface: fast 9 of 71 (6% to 23%), slower 8 of 60 (6% to 25%), p = 0.65 that fast is not higher

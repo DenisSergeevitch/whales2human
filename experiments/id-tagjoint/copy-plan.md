@@ -1,0 +1,5 @@
+# Does including likely copies change paired recovery?
+
+Exploratory sensitivity on the [same five dates](plan.md), with prior #3598 individual scores known. Reuse [check.py](../tag-motion-clicks/check.py) including its clock corrections, masks and minimum ten eligible windows in each half. Independently include flagged windows in neither half, calibration only, later test only or both. The flag means that starts of two five-click sequences differ by at most 3 s and their four corresponding gaps differ by strictly less than 2 ms each. It need not imply duplicate measurements.
+
+Within each variant sum device scores per late window, count positives plus half of ties and compare with separate fast, joint slow and mean joint ±17 s controls. Show per-date and equal-date results, primary and flagged test windows separately, common-date changes and date omission minima. Check the joint plan criteria in each variant. Only training inclusion can change predictions on fixed test windows. No new sample or emitter identity claim.

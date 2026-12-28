@@ -1,0 +1,62 @@
+summer 2018: 1909 rows of 8 clicks or more in 744 of 771 recordings, 28223 clicks
+  rows of 20 clicks or more: 338, they last 52 s in the middle, the longest 237 s, and the gap scatters by 0.4% inside a row
+how many sets? Lines with one slope for all. Weeks left out: log likelihood of each week by the lines of the others, higher is better
+  1: weeks left out -5404, -4.9% per degree, scatter 3.8%, gaps at 11 degrees 4.39 ms (100%)
+  2: weeks left out -4846, -4.8% per degree, scatter 1.4%, gaps at 11 degrees 4.26 ms (58%), 4.58 ms (42%)
+  3: weeks left out -4693, -5.0% per degree, scatter 1.0%, gaps at 11 degrees 4.25 ms (52%), 4.42 ms (11%), 4.60 ms (37%)
+  4: weeks left out -4643, -5.1% per degree, scatter 0.9%, gaps at 11 degrees 4.26 ms (51%), 4.43 ms (11%), 4.60 ms (37%), 4.84 ms (1%)
+  5: weeks left out -4574, -5.1% per degree, scatter 0.8%, gaps at 11 degrees 4.26 ms (51%), 4.41 ms (9%), 4.53 ms (9%), 4.61 ms (30%), 4.85 ms (1%)
+  6: weeks left out -4546, -5.1% per degree, scatter 0.7%, gaps at 11 degrees 4.16 ms (1%), 4.26 ms (50%), 4.41 ms (9%), 4.53 ms (10%), 4.62 ms (29%), 4.85 ms (1%)
+  gain week by week: two over one 132 167 131 -95 28 51 87 46 19 -8; three over two 13 20 21 109 16 -1 6 13 -29 -15; five over three 6 25 47 36 -6 -14 13 4 5 3
+the three sets lie 3.9 and 3.9% apart, the outer two 7.8%
+  the middle one holds 111 of 336 rows on 21 to 24 July, in 64 recordings, and 96 of 1573 on all other nights. Nights with two rows or more of both outer sets: 53 of 62
+  without 21 to 24 July, 1: weeks left out -4488, 4.40 ms (100%)
+  without 21 to 24 July, 2: weeks left out -3759, 4.26 ms (55%), 4.59 ms (45%)
+  without 21 to 24 July, 3: weeks left out -3716, 4.26 ms (55%), 4.58 ms (45%), 4.83 ms (1%)
+each of the three with its own slope, weeks drawn again 200 times: -5.1% (-5.3 to -4.8), -6.4% (-6.8 to -4.8), -5.0% (-5.5 to -4.6)
+  each set at its own level, hour and date taken out: -5.12% per degree (-5.30 to -4.93)
+is the slope put in by the division into sets? Divided by the gap alone, without any line. In brackets what the same count finds in 20 made-up summers, the same rows at three gaps that stand still, and at three that move by -5% per degree
+  each night cut in two at its widest hollow, 37 nights, the shorter side from night to night: -5.4% per degree (-6.1 to -4.9) [-0.1 (-0.6 to 0.3); -5.2 (-5.8 to -4.6)]
+  each night cut in two at its widest hollow, 37 nights, the longer side from night to night: -4.5% per degree (-5.7 to -3.4) [+0.0 (-0.2 to 0.2); -4.8 (-5.3 to -4.0)]
+  bands of 0.3 degrees, three sets in each, inside band and set: -3.65% per degree (-4.44 to -2.85) [+0.1 (-0.5 to 0.6); -3.9 (-4.5 to -3.4)]
+  each night cut where no gap lies for 1.5%, inside night and part: -1.70% per degree (-3.15 to -0.26) [+0.8 (0.1 to 1.3); -2.3 (-2.6 to -1.9)]
+clicks in rows by how far the row lies from the foretold line, % (lower end of each half)
+                      -6.0 -5.5 -5.0 -4.5 -4.0 -3.5 -3.0 -2.5 -2.0 -1.5 -1.0 -0.5  0.0  0.5  1.0  1.5  2.0  2.5  3.0  3.5  4.0  4.5  5.0  5.5  6.0  6.5  7.0  7.5
+  1 to 20 July           8   62   59  187  369  646 1951 3163 2588 1337  307  114   94  133    8    0   10   12   13   37  169  498  982  684  158   57   23    0
+  21 to 24 July          0    8    0  176  370  677 1003  319  109   11    9   26  195  581  488  185   42   37   10   53   84  164  288   86   11   16    0    0
+  25 July to 4 August   34    9   16   10  127   93  532  347  160   95   96   52   23   79   88   12    0    9   83   80  149  167  263  256   98   86   29    0
+  5 to 31 August        12    9   61   85  143  202  288  253  125  165   20    0   12    0   41   44  110  203  347  632  566  582  487  627  762  450  129   81
+the envelope alone: distance of the first and of the third set from the middle one, %
+  1200 to 3700 Hz: -3.5 and +5.2. Weeks left out with 1, 2, 3 sets of these gaps: -5602, -5118, -5113
+  1200 to 2400 Hz: -2.8 and +4.7. Weeks left out with 1, 2, 3 sets of these gaps: -5611, -5568, -5525
+  2400 to 3700 Hz: -5.1 and +5.3. Weeks left out with 1, 2, 3 sets of these gaps: -6123, -5960, -5929
+two rows with gaps 2.5% or more apart at once for 15 s or more: in 64 of 771 recordings, on 25 nights. With the gaps dealt out anew among the clicks of each recording: 0.3, at most 2 in 20 tries. Three at once: 1 (20180812T052044Z)
+  gaps 2.5% or more apart: 81 pairs of rows in 64 recordings. With alike steps and halfway between each other, as one caller faster than 1.4 s would look: 8 pairs, 3.9 if one row is moved by a time at random. Recordings without such a pair: 56, on 23 nights
+    those halfway, middle steps of the two rows in s: 20180702T042044Z 2.01 and 2.04, 20180703T024044Z 1.86 and 1.85, 20180710T032044Z 1.85 and 1.89, 20180723T050044Z 1.58 and 1.62, 20180726T070044Z 1.84 and 1.88, 20180810T032044Z 2.32 and 2.46, 20180815T020044Z 2.59 and 2.66, 20180821T070044Z 2.13 and 2.23
+    an echo would come at one delay. all pairs: the best delay (30 ms wide) holds 177 of 881 clicks, delays at random 155 (95% up to 163). It holds 90% of the clicks in 0 pairs
+    an echo would come at one delay. without those halfway: the best delay (30 ms wide) holds 154 of 809 clicks, delays at random 141 (95% up to 150). It holds 90% of the clicks in 0 pairs
+  gaps less than 1% apart: 27 pairs of rows in 25 recordings. With alike steps and halfway between each other, as one caller faster than 1.4 s would look: 9 pairs, 2.5 if one row is moved by a time at random. Recordings without such a pair: 17, on 14 nights
+    those halfway, middle steps of the two rows in s: 20180713T032044Z 2.94 and 2.88, 20180713T032044Z 2.93 and 2.88, 20180713T040044Z 2.87 and 2.86, 20180714T050044Z 3.07 and 3.02, 20180716T070044Z 2.83 and 2.96, 20180717T020044Z 2.85 and 2.85, 20180717T040044Z 2.80 and 2.76, 20180725T074044Z 3.02 and 3.00, 20180726T012044Z 2.96 and 3.01
+    an echo would come at one delay. all pairs: the best delay (30 ms wide) holds 72 of 281 clicks, delays at random 48 (95% up to 52). It holds 90% of the clicks in 0 pairs
+    an echo would come at one delay. without those halfway: the best delay (30 ms wide) holds 32 of 186 clicks, delays at random 34 (95% up to 38). It holds 90% of the clicks in 0 pairs
+  do the steps of the two rows change together? Correlation +0.04 over 382 steps. If one caller clicked twice in each round, the same count gives +0.55 with the second click always half a step later, and +0.47 (0.39 to 0.56 in 200 tries) with the scatter of the round shared by its two halves
+does the choice of rows make the sets, or two rows at once, by itself?
+  only the clicks of the longest row by its beat, whatever their gaps: two rows at once in 0 recordings
+  the same clicks from one made-up caller, gap scattered by 0.4%, 10% of the clicks up to 8% off: two rows at once in 0
+  the same clicks from one made-up caller, gap scattered by 1.5%, 20% of the clicks up to 8% off: two rows at once in 0
+  the same clicks from one made-up caller, gap scattered by 4.0%, 0% of the clicks up to 8% off: two rows at once in 0
+  one broad set put in, 3.8% wide, one draw for each row, 5 tries: weeks left out change by -1 to 0 with two sets, by -2 to 2 with three
+  one broad set put in, 3.8% wide, one draw for all rows of a night, 5 tries: weeks left out change by -172 to 41 with two sets, by -268 to -100 with three
+  gap allowed to change by 1.0% from click to click: 1532 rows, three sets at 4.25 ms (56%), 4.43 ms (10%), 4.60 ms (34%), two rows at once in 31 recordings
+  gap allowed to change by 1.5% from click to click: 1839 rows, three sets at 4.25 ms (52%), 4.42 ms (10%), 4.60 ms (38%), two rows at once in 56 recordings
+  gap allowed to change by 3.0% from click to click: 1945 rows, three sets at 4.25 ms (52%), 4.42 ms (11%), 4.60 ms (38%), two rows at once in 67 recordings
+  gap allowed to change by 5.0% from click to click: 1991 rows, three sets at 4.25 ms (51%), 4.42 ms (11%), 4.60 ms (39%), two rows at once in 70 recordings
+the springs, from the recordings opened for T-3654
+  spring 2019, the same spot: 1243 rows
+    1: weeks left out -3299, 4.37 ms (100%)
+    2: weeks left out -3295, 4.25 ms (48%), 4.47 ms (52%)
+    3: weeks left out -3288, 4.11 ms (7%), 4.28 ms (49%), 4.50 ms (44%)
+  spring 2020, 4 km away: 1197 rows
+    1: weeks left out -3672, 4.49 ms (100%)
+    2: weeks left out -3680, 4.49 ms (100%), 5.89 ms (0%)
+    3: weeks left out -3695, 4.34 ms (49%), 4.63 ms (50%), 5.88 ms (0%)

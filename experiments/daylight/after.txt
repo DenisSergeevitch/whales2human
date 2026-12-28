@@ -1,0 +1,80 @@
+
+Northeast Channel 2023 to 2025
+  every day once                               interval by day against evening -9% (-12% to -5%), log -0.096 (-0.133 to -0.055), 703 whales by day, 1173 in the evening, 59 weeks
+  noise, lowest third                          interval by day against evening -5% (-12% to +3%), log -0.049 (-0.128 to +0.034), 395 whales by day, 276 in the evening, 47 weeks
+  noise, middle                                interval by day against evening -8% (-12% to -4%), log -0.086 (-0.131 to -0.039), 167 whales by day, 417 in the evening, 43 weeks
+  noise, highest third                         interval by day against evening -12% (-16% to -7%), log -0.126 (-0.176 to -0.073), 141 whales by day, 480 in the evening, 48 weeks
+  loudness, lowest third                       interval by day against evening -8% (-11% to -4%), log -0.078 (-0.119 to -0.036), 241 whales by day, 333 in the evening, 53 weeks
+  loudness, middle                             interval by day against evening -7% (-11% to -3%), log -0.075 (-0.112 to -0.033), 231 whales by day, 429 in the evening, 50 weeks
+  loudness, highest third                      interval by day against evening -12% (-18% to -5%), log -0.126 (-0.200 to -0.048), 231 whales by day, 411 in the evening, 54 weeks
+  one whale in the recording                   interval by day against evening -11% (-15% to -7%), log -0.118 (-0.160 to -0.073), 420 whales by day, 518 in the evening, 58 weeks
+  two or more                                  interval by day against evening -7% (-12% to -1%), log -0.077 (-0.132 to -0.014), 283 whales by day, 655 in the evening, 43 weeks
+  only intervals below 0.8 s                   interval by day against evening -8% (-9% to -6%), log -0.079 (-0.100 to -0.060), 665 whales by day, 1051 in the evening, 59 weeks
+  aeon1-nec alone                              interval by day against evening -9% (-13% to -4%), log -0.096 (-0.140 to -0.046), 703 whales by day, 1173 in the evening, 59 weeks
+  mean by solar hour, log: 0-3h +0.052 (453) 3-6h +0.002 (353) 6-9h -0.064 (200) 9-12h -0.081 (205) 12-15h -0.053 (298) 15-18h -0.038 (392) 18-21h +0.020 (613) 21-24h +0.046 (560)
+  likeness, one recording: +0.176, without the daily curve of 2022 +0.182, 791 pairs
+  likeness, other recordings up to 1.5 hours: +0.147, without the daily curve of 2022 +0.143, 5258 pairs
+  likeness, one to seven days apart, same solar hour: +0.039, without the daily curve of 2022 +0.017, 46194 pairs
+  likeness, one to seven days apart, 9 to 12 hours off: -0.058, without the daily curve of 2022 -0.005, 61100 pairs
+
+Inside the Gulf of Maine
+  every day once                               interval by day against evening -4% (-9% to +3%), log -0.040 (-0.099 to +0.026), 539 whales by day, 584 in the evening, 77 weeks
+  noise, lowest third                          interval by day against evening +4% (-5% to +13%), log +0.035 (-0.047 to +0.125), 194 whales by day, 155 in the evening, 49 weeks
+  noise, middle                                interval by day against evening -4% (-13% to +6%), log -0.045 (-0.139 to +0.059), 214 whales by day, 176 in the evening, 51 weeks
+  noise, highest third                         interval by day against evening -13% (-20% to -4%), log -0.136 (-0.226 to -0.038), 131 whales by day, 253 in the evening, 49 weeks
+  loudness, lowest third                       interval by day against evening -7% (-12% to -1%), log -0.075 (-0.130 to -0.011), 169 whales by day, 194 in the evening, 60 weeks
+  loudness, middle                             interval by day against evening -7% (-15% to +3%), log -0.076 (-0.168 to +0.028), 172 whales by day, 220 in the evening, 63 weeks
+  loudness, highest third                      interval by day against evening -1% (-11% to +13%), log -0.006 (-0.120 to +0.122), 198 whales by day, 170 in the evening, 48 weeks
+  one whale in the recording                   interval by day against evening -4% (-11% to +4%), log -0.042 (-0.114 to +0.036), 330 whales by day, 355 in the evening, 77 weeks
+  two or more                                  interval by day against evening -5% (-13% to +9%), log -0.048 (-0.142 to +0.083), 209 whales by day, 229 in the evening, 39 weeks
+  only intervals below 0.8 s                   interval by day against evening -8% (-12% to -3%), log -0.083 (-0.129 to -0.029), 302 whales by day, 300 in the evening, 62 weeks
+  aeon2 alone                                  interval by day against evening +8% (-9% to +27%), log +0.079 (-0.092 to +0.241), 106 whales by day, 109 in the evening, 15 weeks
+  aeon2-ecs alone                              interval by day against evening -11% (-20% to +3%), log -0.112 (-0.229 to +0.030), 199 whales by day, 256 in the evening, 26 weeks
+  aeon4 alone                                  interval by day against evening -16% (-20% to +32%), log -0.180 (-0.220 to +0.279), 40 whales by day, 22 in the evening, 5 weeks
+  aeon4-job alone                              interval by day against evening -3% (-14% to +10%), log -0.032 (-0.148 to +0.099), 153 whales by day, 134 in the evening, 19 weeks
+  aeon5-wib alone                              interval by day against evening -5% (-16% to +2%), log -0.053 (-0.176 to +0.022), 33 whales by day, 26 in the evening, 6 weeks
+  mean by solar hour, log: 0-3h +0.026 (254) 3-6h +0.022 (224) 6-9h +0.039 (127) 9-12h -0.024 (188) 12-15h -0.077 (224) 15-18h -0.042 (221) 18-21h +0.035 (304) 21-24h -0.010 (280)
+  likeness, one recording: +0.133, without the daily curve of 2022 +0.188, 338 pairs
+  likeness, other recordings up to 1.5 hours: +0.108, without the daily curve of 2022 +0.138, 2548 pairs
+  likeness, one to seven days apart, same solar hour: -0.022, without the daily curve of 2022 -0.002, 5979 pairs
+  likeness, one to seven days apart, 9 to 12 hours off: -0.088, without the daily curve of 2022 -0.103, 9604 pairs
+
+Off Virginia to Florida
+  every day once                               interval by day against evening -3% (-6% to +0%), log -0.032 (-0.067 to +0.003), 2632 whales by day, 2371 in the evening, 237 weeks
+  noise, lowest third                          interval by day against evening -4% (-7% to -1%), log -0.045 (-0.072 to -0.013), 1031 whales by day, 716 in the evening, 113 weeks
+  noise, middle                                interval by day against evening -4% (-7% to -1%), log -0.041 (-0.068 to -0.013), 888 whales by day, 832 in the evening, 130 weeks
+  noise, highest third                         interval by day against evening -4% (-7% to -1%), log -0.042 (-0.072 to -0.011), 713 whales by day, 823 in the evening, 152 weeks
+  loudness, lowest third                       interval by day against evening -4% (-7% to -2%), log -0.046 (-0.068 to -0.023), 857 whales by day, 774 in the evening, 196 weeks
+  loudness, middle                             interval by day against evening -4% (-6% to -1%), log -0.036 (-0.057 to -0.013), 875 whales by day, 761 in the evening, 188 weeks
+  loudness, highest third                      interval by day against evening -4% (-8% to -1%), log -0.046 (-0.079 to -0.013), 900 whales by day, 836 in the evening, 169 weeks
+  one whale in the recording                   interval by day against evening -2% (-5% to +1%), log -0.022 (-0.049 to +0.006), 743 whales by day, 659 in the evening, 233 weeks
+  two or more                                  interval by day against evening -5% (-7% to -3%), log -0.051 (-0.072 to -0.032), 1889 whales by day, 1712 in the evening, 143 weeks
+  only intervals below 0.8 s                   interval by day against evening -4% (-6% to -2%), log -0.041 (-0.058 to -0.023), 2470 whales by day, 2176 in the evening, 227 weeks
+  ble alone                                    interval by day against evening -5% (-8% to -4%), log -0.056 (-0.080 to -0.036), 1981 whales by day, 1553 in the evening, 82 weeks
+  hat alone                                    interval by day against evening -1% (-7% to +5%), log -0.011 (-0.069 to +0.050), 241 whales by day, 180 in the evening, 50 weeks
+  jax alone                                    interval by day against evening +2% (-17% to +29%), log +0.023 (-0.188 to +0.257), 29 whales by day, 106 in the evening, 20 weeks
+  sav alone                                    interval by day against evening -0% (-7% to +6%), log -0.000 (-0.071 to +0.054), 122 whales by day, 235 in the evening, 30 weeks
+  vac alone                                    interval by day against evening +3% (-9% to +11%), log +0.025 (-0.093 to +0.104), 158 whales by day, 167 in the evening, 23 weeks
+  wil alone                                    interval by day against evening -10% (-17% to -1%), log -0.106 (-0.181 to -0.005), 86 whales by day, 124 in the evening, 29 weeks
+  mean by solar hour, log: 0-3h +0.028 (1192) 3-6h +0.019 (1118) 6-9h -0.028 (950) 9-12h -0.027 (773) 12-15h -0.020 (909) 15-18h -0.030 (925) 18-21h +0.011 (1120) 21-24h +0.024 (1251)
+  likeness, one recording: +0.159, without the daily curve of 2022 +0.285, 6798 pairs
+  likeness, other recordings up to 1.5 hours: +0.140, without the daily curve of 2022 +0.263, 54864 pairs
+  likeness, one to seven days apart, same solar hour: +0.007, without the daily curve of 2022 +0.148, 109529 pairs
+  likeness, one to seven days apart, 9 to 12 hours off: -0.086, without the daily curve of 2022 -0.052, 188919 pairs
+
+Pacific
+  every day once                               interval by day against evening +1% (-9% to +13%), log +0.006 (-0.093 to +0.120), 208 whales by day, 263 in the evening, 22 weeks
+  noise, lowest third                          interval by day against evening +8% (-4% to +28%), log +0.072 (-0.044 to +0.249), 70 whales by day, 23 in the evening, 12 weeks
+  noise, middle                                interval by day against evening +6% (-9% to +21%), log +0.061 (-0.099 to +0.190), 82 whales by day, 93 in the evening, 9 weeks
+  noise, highest third                         interval by day against evening +27% (-11% to +102%), log +0.240 (-0.117 to +0.705), 56 whales by day, 147 in the evening, 7 weeks
+  loudness, lowest third                       interval by day against evening +8% (-6% to +35%), log +0.080 (-0.059 to +0.298), 62 whales by day, 55 in the evening, 16 weeks
+  loudness, middle                             interval by day against evening +20% (+3% to +41%), log +0.180 (+0.029 to +0.341), 67 whales by day, 96 in the evening, 17 weeks
+  loudness, highest third                      interval by day against evening +12% (-12% to +29%), log +0.110 (-0.133 to +0.257), 79 whales by day, 112 in the evening, 16 weeks
+  one whale in the recording                   interval by day against evening +9% (-7% to +25%), log +0.082 (-0.076 to +0.226), 85 whales by day, 47 in the evening, 18 weeks
+  two or more                                  interval by day against evening +14% (+0% to +31%), log +0.133 (+0.000 to +0.271), 123 whales by day, 216 in the evening, 17 weeks
+  only intervals below 0.8 s                   interval by day against evening +1% (-10% to +5%), log +0.010 (-0.103 to +0.049), 128 whales by day, 246 in the evening, 21 weeks
+  mean by solar hour, log: 0-3h -0.034 (109) 3-6h -0.032 (37) 6-9h +0.034 (80) 9-12h +0.004 (85) 12-15h +0.282 (43) 15-18h +0.064 (56) 18-21h -0.016 (98) 21-24h -0.079 (165)
+  likeness, one recording: +0.248, without the daily curve of 2022 +0.495, 2531 pairs
+  likeness, other recordings up to 1.5 hours: +0.336, without the daily curve of 2022 +0.547, 10463 pairs
+  likeness, one to seven days apart, same solar hour: +0.059, without the daily curve of 2022 +0.254, 1034 pairs
+  likeness, one to seven days apart, 9 to 12 hours off: -0.239, without the daily curve of 2022 -0.393, 2812 pairs

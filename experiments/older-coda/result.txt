@@ -1,0 +1,27 @@
+May20 {'files': 18, 'rows': 586, 'marks': 3468, 'invalid': 0, 'overlap': 242, 'duplicate': 0, 'kept': 344}
+May23 {'files': 9, 'rows': 172, 'marks': 953, 'invalid': 0, 'overlap': 50, 'duplicate': 0, 'kept': 122}
+CETI22 {'files': 1, 'rows': 91, 'marks': 453, 'invalid': 0, 'overlap': 48, 'duplicate': 0, 'kept': 43}
+CETI23 {'files': 32, 'rows': 1093, 'marks': 5768, 'invalid': 0, 'overlap': 484, 'duplicate': 158, 'kept': 609}
+strict disjoint
+May20 89 +0.114006
+May23 34 +0.099383
+CETI22 9 +0.192844
+CETI23 151 -0.207018
+total equal pooled 283 +0.049804 -0.056532
+omit in group order +0.028403 +0.033277 +0.002124 +0.135411
+segments changed fraction 127 0.422593
+reference mean 95th rank pass +0.012870 +0.060275 0.096 False
+strict sliding
+May20 214 +0.148533
+May23 82 +0.082379
+CETI22 22 +0.136410
+CETI23 383 -0.136028
+total equal pooled 701 +0.057824 -0.015059
+omit in group order +0.027587 +0.049638 +0.031628 +0.122441
+permissive disjoint
+May20 187 +0.170473
+May23 55 +0.105145
+CETI22 30 +0.077882
+CETI23 351 -0.046134
+total equal pooled 623 +0.076841 +0.038210
+omit in group order +0.045631 +0.067407 +0.076494 +0.117833

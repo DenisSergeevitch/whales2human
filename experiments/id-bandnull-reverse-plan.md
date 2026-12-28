@@ -1,0 +1,5 @@
+# Reverse the early BLE support check while preserving physical windows
+
+The [forward audit](id-bandnull-approach.md) found two windows across two dates. Freeze its exact 573 covered minutes and the same 30-second early slices on both instruments. Do not start a fresh grid on BLE2019-705 because its minute boundaries could expose previously held-out samples. Express time in the unadjusted BLE2018-384 frame by adding 51 s to BLE2019-705, verify exact equality of both local offsets to the original and retain the original corrected UTC day.
+
+Reproduce forward counts. Reverse only the selection roles, using BLE2019-705 for the separated pair and BLE2018-384 for the close linked pair. Keep the published local thresholds, groups, ordered matching, common bins on the selecting device and three-date and three-recording-pair reference minima. Report both directions separately by date, shared physical windows and recording pairs at coverage, separated-pair selection and close-link stages. No pooling, time shifts, later-half test or release of source data, regardless of support.

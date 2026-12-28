@@ -1,0 +1,19 @@
+265 calls, 35 struck out
+   of short pairs: 15 of 114
+   of long pairs: 10 of 117
+   hawaii_k_17: 0 of 2
+   hawaii_k_28: 0 of 2
+   hawaii_k_29: 1 of 12
+   hawaii_k_33: 1 of 2, no vote
+   hawaii_k_36: 7 of 7, no vote
+   kauai_a_05: 1 of 12
+   phr_a_01: 0 of 8
+   phr_a_02: 0 of 5
+   phr_a_04: 4 of 43
+   phr_b_08: 0 of 9
+   phr_b_09: 0 of 12
+   phr_b_13: 12 of 67
+   phr_b_15: 2 of 31
+   phr_b_16: 2 of 41
+   saipan_a_03: 0 of 2
+   saipan_a_07: 5 of 10, no vote

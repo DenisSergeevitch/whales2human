@@ -1,0 +1,64 @@
+[load] 3933 rows, 23 tags, 14 dates
+[flag_duplicates] 457 rows flagged, 281 wearer rows
+starts, blocks, tags, wearers, dates
+381 86 19 13 13
+6 6 4 3 4
+19-03-2015 local k 1 vs [5]
+next marks through wearer in 12 s
++2.789300 earlier
++3.209500 B
+26-03-2015 local k 3 vs [1, 2, 5, 5, 5, 5, 5, 15]
+next marks through wearer in 12 s
++3.523500 entrant
++5.603200 entrant
++10.803000 B
+02-03-2015 R kept lost added 5 0 0
+ C remaining +1.641150 other starts 0 capped +4.242800
+ R remaining +0.358992 other starts 0 capped +9.352100
+ R remaining +0.609600 other starts 0 capped +1.457400
+ R remaining +0.364458 other starts 0 capped +4.089400
+ R remaining +0.338617 other starts 0 capped +4.021500
+ R remaining +0.658233 other starts 0 capped +3.139300
+19-03-2015 R kept lost added 0 1 1
+ C remaining +0.577392 other starts 0 capped +3.209500
+ R remaining +1.034895 other starts 0 capped +4.065500
+26-03-2015 R kept lost added 5 0 0
+ C remaining +0.170958 other starts 0 capped +10.803000
+ R remaining +0.366042 other starts 0 capped +4.030200
+ R remaining +0.269425 other starts 0 capped +12.000000
+ R remaining +0.316758 other starts 0 capped -
+ R remaining +0.239208 other starts 0 capped -
+ R remaining +0.307008 other starts 0 capped +3.906200
+all seconds inclusive lower bound, contrast, additions
++2.000000 -0.066667
++3.139300 -0.133333 sw061b-R
++3.209500 +0.200000 sw078a-C
++3.906200 +0.088889 sw085a-R
++4.000000 +0.088889
++4.021500 +0.022222 sw061b-R
++4.030200 -0.088889 sw085a-R
++4.065500 -0.422222 sw078a-R
++4.089400 -0.488889 sw061b-R
++4.242800 -0.155556 sw061b-C
++8.000000 -0.155556
+all fraction inclusive lower bound, contrast, additions
++0.000000 +0.088889
++0.063291 -0.244444 sw078a-R
++0.063494 -0.311111 sw061b-R
++0.082504 -0.422222 sw085a-R
++0.147945 -0.088889 sw061b-C
++0.245296 -0.155556 sw061b-R
++1.000000 -0.155556
+FORK seconds inclusive lower bound, contrast, additions
++2.000000 +0.000000
++3.209500 +0.500000 sw078a-C
++3.906200 +0.333333 sw085a-R
++4.000000 +0.333333
++4.030200 +0.166667 sw085a-R
++4.065500 -0.333333 sw078a-R
++8.000000 -0.333333
+FORK fraction inclusive lower bound, contrast, additions
++0.000000 +0.333333
++0.063291 -0.166667 sw078a-R
++0.082504 -0.333333 sw085a-R
++1.000000 -0.333333

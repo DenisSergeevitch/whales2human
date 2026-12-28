@@ -1,0 +1,179 @@
+sw03_253a 35132 marks
+sw03_253b 55756 marks
+sw03_253c 30184 marks
+sw18_140a 73166 marks
+sw18_140b 64724 marks
+sw03_253a -> sw03_253b  buzzes=103 ticks=1932 cases=63 distinct=61
+  outside/hunts/depth/past/follow-up/kept 0 0 36 0 4 63
+  cases   S=+3.1504 D=+2.2042 C=+7.6830 O(f)=0.0000 O(m)=0.4731
+  shift   S=+2.5263 D=+0.9468 C=+2.2825 O(f)=0.6432 O(m)=1.4330
+  side    S=+2.0800 D=+0.6780 C=+1.5827 O(f)=0.6578 O(m)=1.3588
+  contrasts (case minus reference)
+    shift S=+0.6241 D=+1.2575 C=+5.4005
+    all   S=+0.6467 D=+1.2713 C=+5.3813
+    hunts S=+1.2701 D=+1.8694 C=+5.2846
+    side  S=+1.0704 D=+1.5262 C=+6.1004
+    phase S=+0.2108 D=+0.3989 C=+1.9580
+    split S=+0.9568 D=+1.1821 C=+2.7792
+  recent B starts=16 D with=-2.3920 without=+2.3988
+  singleton/no alternative >=60s side=0/0 phase=0/2 split=0/9
+  B hunt:cases:omit D 1:12:+3.2767 2:6:+1.1613 3:15:+1.9310 4:6:+0.0396 5:7:+3.2179 6:7:+2.4088 7:10:-1.2535
+  side D minus half shift D=+0.8975 (unselected), minus half shift S=+1.2142 (descriptive)
+  overshoots fit/actual=0/3 closer=38 D>0=30 D>0 and C<=0=6
+  side D negative/zero=35/0 worst case #52 B hunt 6 D=-76.6848 contrast=-70.0713
+  largest overshoot case #12 B hunt 1 O(m)=19.5895 O(f)=0.0000 S=+60.2723 D=+21.0933 C=+29.4265
+  A-20s cases=66 side D=-0.0638
+  A+20s cases=63 side D=+1.5423
+sw03_253a -> sw03_253c  buzzes=103 ticks=976 cases=32 distinct=31
+  outside/hunts/depth/past/follow-up/kept 31 25 12 0 3 32
+  cases   S=+4.7145 D=+3.3213 C=+30.5823 O(f)=0.0000 O(m)=0.6966
+  shift   S=+1.3813 D=+0.5594 C=+17.8903 O(f)=0.4755 O(m)=0.8864
+  side    S=+8.2088 D=+6.9765 C=+32.2398 O(f)=0.6763 O(m)=1.2925
+  contrasts (case minus reference)
+    shift S=+3.3331 D=+2.7619 C=+12.6920
+    all   S=+3.0656 D=+2.5154 C=+12.1583
+    hunts S=-0.1164 D=-0.5925 C=+4.2733
+    side  S=-3.4943 D=-3.6552 C=-1.6575
+    phase S=-4.8536 D=-4.5607 C=+1.4893
+    split S=-2.7162 D=-1.9185 C=+1.7890
+  recent B starts=14 D with=-3.0379 without=-1.0478
+  singleton/no alternative >=60s side=0/0 phase=0/0 split=0/5
+  B hunt:cases:omit D 1:5:-4.8465 2:4:-3.9183 3:5:-3.3161 4:6:-5.4597 5:8:-0.0969 6:4:-3.9446
+  side D minus half shift D=-5.0361 (unselected), minus half shift S=-5.3218 (descriptive)
+  overshoots fit/actual=0/1 closer=22 D>0=22 D>0 and C<=0=4
+  side D negative/zero=17/0 worst case #23 B hunt 5 D=-64.9331 contrast=-54.8822
+  largest overshoot case #26 B hunt 5 O(m)=22.2909 O(f)=0.0000 S=+37.6160 D=-6.9657 C=+24.4923
+  A-20s cases=32 side D=+8.1004
+  A+20s cases=30 side D=-7.7000
+sw03_253b -> sw03_253a  buzzes=177 ticks=1891 cases=51 distinct=50
+  outside/hunts/depth/past/follow-up/kept 85 8 27 1 5 51
+  cases   S=+5.3219 D=+3.9942 C=+16.7116 O(f)=0.0000 O(m)=0.6639
+  shift   S=-0.5253 D=-0.9859 C=+7.0666 O(f)=0.0780 O(m)=0.3083
+  side    S=-1.6682 D=-1.9778 C=+8.2146 O(f)=0.0754 O(m)=0.2302
+  contrasts (case minus reference)
+    shift S=+5.8471 D=+4.9800 C=+9.6450
+    all   S=+5.8649 D=+4.9961 C=+9.6137
+    hunts S=+6.7328 D=+5.7010 C=+9.6502
+    side  S=+6.9900 D=+5.9719 C=+8.4970
+    phase S=+3.6792 D=+3.2285 C=+6.0269
+    split S=+2.8523 D=+2.1032 C=+5.1623
+  recent B starts=25 D with=-1.1468 without=+5.2282
+  singleton/no alternative >=60s side=0/0 phase=0/3 split=0/10
+  B hunt:cases:omit D 1:16:+10.6649 2:6:+5.1688 3:10:+4.8642 4:5:+7.0977 5:5:+4.2928 6:4:+5.6234 7:5:+5.0838
+  side D minus half shift D=+3.4819 retained, minus half shift S=+3.0484 (descriptive)
+  overshoots fit/actual=0/4 closer=35 D>0=26 D>0 and C<=0=6
+  side D negative/zero=19/0 worst case #43 B hunt 6 D=-49.8144 contrast=-40.3203
+  largest overshoot case #40 B hunt 5 O(m)=14.5707 O(f)=0.0000 S=+35.2856 D=+6.1443 C=+30.5670
+  A-20s cases=54 side D=+4.5535
+  A+20s cases=53 side D=+1.1114
+sw03_253b -> sw03_253c  buzzes=177 ticks=1006 cases=27 distinct=27
+  outside/hunts/depth/past/follow-up/kept 109 23 18 0 0 27
+  cases   S=-1.0349 D=-3.4968 C=+11.9462 O(f)=1.3194 O(m)=2.5503
+  shift   S=+1.6242 D=+0.2373 C=+17.2144 O(f)=0.5813 O(m)=1.2747
+  side    S=-3.0454 D=-4.7320 C=+12.9284 O(f)=0.6822 O(m)=1.5256
+  contrasts (case minus reference)
+    shift S=-2.6591 D=-3.7341 C=-5.2682
+    all   S=-2.4163 D=-3.5143 C=-5.2320
+    hunts S=-0.6908 D=-1.9942 C=-3.6107
+    side  S=+2.0104 D=+1.2352 C=-0.9822
+    phase S=+2.4192 D=+0.7022 C=+0.9907
+    split S=+2.7989 D=+1.0877 C=+1.1534
+  recent B starts=11 D with=+11.7755 without=-6.2601
+  singleton/no alternative >=60s side=0/0 phase=0/0 split=0/3
+  B hunt:cases:omit D 1:5:-2.7429 2:5:+2.5029 3:1:+2.3820 4:4:+5.0170 5:8:-6.1264 6:4:+4.8310
+  side D minus half shift D=+3.1022 (unselected), minus half shift S=+2.5648 (descriptive)
+  overshoots fit/actual=1/2 closer=15 D>0=14 D>0 and C<=0=2
+  side D negative/zero=14/0 worst case #18 B hunt 5 D=-46.8078 contrast=-40.6202
+  largest overshoot case #12 B hunt 4 O(m)=36.2848 O(f)=35.6237 S=+0.6611 D=-0.6611 C=-4.1851
+  A-20s cases=24 side D=+3.3072
+  A+20s cases=26 side D=+0.4487
+sw03_253c -> sw03_253a  buzzes=134 ticks=933 cases=40 distinct=40
+  outside/hunts/depth/past/follow-up/kept 2 69 19 3 1 40
+  cases   S=+11.6246 D=+11.0218 C=+20.1703 O(f)=0.0000 O(m)=0.3014
+  shift   S=+4.1831 D=+3.8326 C=+12.8375 O(f)=0.1139 O(m)=0.2892
+  side    S=+7.7653 D=+7.5208 C=+17.9384 O(f)=0.1058 O(m)=0.2280
+  contrasts (case minus reference)
+    shift S=+7.4415 D=+7.1892 C=+7.3328
+    all   S=+7.1203 D=+6.8844 C=+7.0687
+    hunts S=+4.4324 D=+4.4735 C=+5.4789
+    side  S=+3.8593 D=+3.5010 C=+2.2319
+    phase S=+2.3072 D=+2.4408 C=+2.4136
+    split S=+0.8234 D=+1.2535 C=+0.6330
+  recent B starts=15 D with=+2.8531 without=+0.2938
+  singleton/no alternative >=60s side=0/0 phase=0/4 split=1/12
+  B hunt:cases:omit D 2:3:+4.7207 3:6:+4.8811 4:9:+2.0423 5:13:+1.6411 6:9:+3.6101
+  side D minus half shift D=-0.0936 fails, minus half shift S=-0.2198 (descriptive)
+  overshoots fit/actual=0/1 closer=28 D>0=28 D>0 and C<=0=3
+  side D negative/zero=16/0 worst case #9 B hunt 3 D=-52.9628 contrast=-56.6301
+  largest overshoot case #29 B hunt 5 O(m)=12.0569 O(f)=0.0000 S=+27.7898 D=+3.6759 C=+46.7603
+  post hoc #29 weights case/side/shift=0.0250000/0.0009375/0.0010169
+  margin S=+0.1385 D=-0.0936 change from #29=-0.2911 rest=+0.0589
+  A(g-5) seconds before/after=0.05071/2.27400
+  B(g) seconds before/after=4.59743/4.99377
+  B(g+60) seconds before/after=0.54130/0.01174
+  nearest depths, B minus target start=+64.6615 end=-12.0232
+  A-20s cases=39 side D=+8.3270
+  A+20s cases=42 side D=-1.4227
+sw03_253c -> sw03_253b  buzzes=134 ticks=976 cases=41 distinct=41
+  outside/hunts/depth/past/follow-up/kept 2 56 33 1 1 41
+  cases   S=+0.0522 D=+1.3619 C=+19.3365 O(f)=0.7908 O(m)=0.1359
+  shift   S=+4.3483 D=+4.1210 C=+12.2213 O(f)=0.1459 O(m)=0.2596
+  side    S=+5.0470 D=+5.1775 C=+20.7734 O(f)=0.1423 O(m)=0.0771
+  contrasts (case minus reference)
+    shift S=-4.2961 D=-2.7591 C=+7.1152
+    all   S=-4.3592 D=-2.8402 C=+6.8591
+    hunts S=-4.2542 D=-2.9381 C=+4.3380
+    side  S=-4.9948 D=-3.8156 C=-1.4369
+    phase S=-4.7300 D=-3.6425 C=-1.6736
+    split S=-2.6072 D=-2.1839 C=-1.3307
+  recent B starts=6 D with=-10.6923 without=-0.7253
+  singleton/no alternative >=60s side=0/1 phase=0/4 split=0/8
+  B hunt:cases:omit D 2:5:-5.0858 3:8:-2.4180 4:6:-5.3188 5:12:-1.3931 6:10:-4.3972
+  side D minus half shift D=-2.4360 (unselected), minus half shift S=-1.6675 (descriptive)
+  overshoots fit/actual=1/1 closer=28 D>0=24 D>0 and C<=0=6
+  side D negative/zero=23/0 worst case #30 B hunt 5 D=-52.2667 contrast=-59.4834
+  largest overshoot case #2 B hunt 2 O(m)=5.5732 O(f)=32.4217 S=-26.8485 D=+26.8485 C=+34.5288
+  A-20s cases=42 side D=-4.6643
+  A+20s cases=44 side D=+0.4945
+sw18_140a -> sw18_140b  buzzes=205 ticks=1955 cases=93 distinct=93
+  outside/hunts/depth/past/follow-up/kept 43 34 29 3 3 93
+  cases   S=-0.2504 D=-2.0940 C=+9.3945 O(f)=0.3292 O(m)=1.2510
+  shift   S=+1.5258 D=-0.7063 C=+10.1331 O(f)=0.0939 O(m)=1.2099
+  side    S=+2.0456 D=+0.0228 C=+12.6237 O(f)=0.0927 O(m)=1.1041
+  contrasts (case minus reference)
+    shift S=-1.7762 D=-1.3877 C=-0.7387
+    all   S=-1.7630 D=-1.3847 C=-0.7591
+    hunts S=-2.2326 D=-1.8747 C=-2.9057
+    side  S=-2.2960 D=-2.1169 C=-3.2292
+    phase S=-1.2236 D=-1.5298 C=-1.7427
+    split S=-0.9211 D=-1.4121 C=-1.9380
+  recent B starts=48 D with=+1.9637 without=-5.0129
+  singleton/no alternative >=60s side=0/0 phase=0/2 split=0/5
+  B hunt:cases:omit D 1:6:-1.9833 2:10:-1.3729 3:13:-3.2447 4:18:-1.3523 5:13:-2.4176 6:13:-4.2404 7:11:-1.0330 8:9:-1.3481
+  side D minus half shift D=-1.4230 (unselected), minus half shift S=-1.2288 (descriptive)
+  overshoots fit/actual=3/4 closer=59 D>0=41 D>0 and C<=0=3
+  side D negative/zero=46/0 worst case #74 B hunt 7 D=-76.2502 contrast=-69.9032
+  largest overshoot case #10 B hunt 2 O(m)=59.6700 O(f)=23.7334 S=+35.9366 D=-35.9366 C=-20.2909
+  A-20s cases=94 side D=-3.0289
+  A+20s cases=94 side D=-2.5829
+sw18_140b -> sw18_140a  buzzes=176 ticks=2025 cases=93 distinct=93
+  outside/hunts/depth/past/follow-up/kept 3 40 36 0 4 93
+  cases   S=+8.7880 D=+8.7079 C=+14.2523 O(f)=0.0000 O(m)=0.0400
+  shift   S=+1.2044 D=+0.8557 C=+5.4836 O(f)=0.0080 O(m)=0.1823
+  side    S=+2.4070 D=+1.9965 C=+6.5422 O(f)=0.0062 O(m)=0.2115
+  contrasts (case minus reference)
+    shift S=+7.5836 D=+7.8522 C=+8.7687
+    all   S=+7.5476 D=+7.8198 C=+8.7011
+    hunts S=+7.0336 D=+7.3319 C=+6.9762
+    side  S=+6.3809 D=+6.7114 C=+7.7101
+    phase S=+4.8268 D=+5.3486 C=+4.4350
+    split S=+4.3791 D=+4.6974 C=+3.9701
+  recent B starts=55 D with=+6.7017 without=+1.7964
+  singleton/no alternative >=60s side=0/2 phase=0/7 split=0/19
+  B hunt:cases:omit D 2:3:+6.3899 3:5:+5.9184 4:12:+6.8379 5:17:+7.8542 6:18:+8.2006 7:7:+6.1205 8:16:+7.4243 9:15:+5.2482
+  side D minus half shift D=+2.7853 retained, minus half shift S=+2.9196 (descriptive)
+  overshoots fit/actual=0/1 closer=62 D>0=55 D>0 and C<=0=4
+  side D negative/zero=37/0 worst case #46 B hunt 6 D=-65.3577 contrast=-70.1828
+  largest overshoot case #34 B hunt 5 O(m)=3.7227 O(f)=0.0000 S=+35.1561 D=+27.7107 C=+61.1932
+  A-20s cases=97 side D=+4.1290
+  A+20s cases=94 side D=+4.0559

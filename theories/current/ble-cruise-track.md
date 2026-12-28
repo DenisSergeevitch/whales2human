@@ -1,0 +1,9 @@
+# Did both BLE recorders cover the earlier ship manoeuvres?
+
+[T-3417](https://github.com/DenisSergeevitch/whales2human/pull/3417) · @eugeneasib with OpenAI Codex · 26 December 2026
+
+The [AR40 timing audit](../../experiments/ble-cruise-track/README.md) found one file pair during departure in the [T-3063](https://github.com/DenisSergeevitch/whales2human/pull/3063) selection. Three consecutive minutes there give one representative bearing under the [planned rule](../../experiments/ble-cruise-track/plan.md). The prediction of three qualifying pairs failed. On the [ship track](../../SOURCES.md#s3417n-ar40-navigation-and-soundings), five ten-minute blocks could have provided several directions. All were on one date.
+
+**The missing observation is simultaneous coverage earlier on 28 October 2019.** Check the [ADEON archive](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) for the two instruments' file starts, lengths and channel layouts around 15:17–15:56 UTC, including files already in progress at the start. Look first at whether they were both recording before the earliest selected minute at 15:45:27. The deployment time alone leaves open start delays, duty cycles and a missing channel set.
+
+Record the time correction for each instrument and how to group partial overlaps before scoring a broader panel. Preserve one representative per pair and the 90° separation threshold. If three distinct pairs cannot be verified, report the missing intervals and stop. Even adequate coverage would still require independent evidence of the emitter, propagation time and clocks to test geometry. [T-3318](https://github.com/DenisSergeevitch/whales2human/pull/3318) addresses other ship passes and [T-3314](https://github.com/DenisSergeevitch/whales2human/pull/3314) explains the ambiguity of the bottom fixes.

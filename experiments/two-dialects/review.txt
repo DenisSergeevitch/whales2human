@@ -1,0 +1,75 @@
+SCB_H hours A file 91151 B file 91151 both 91151 repeated rows 0 0
+SCB_N hours A file 89998 B file 89998 both 89998 repeated rows 0 0
+SCB_M hours A file 48145 B file 48145 both 48145 repeated rows 0 0
+SCB_P hours A file 25795 B file 25795 both 25795 repeated rows 0 0
+SCB_T hours A file 9523 B file 9523 both 9523 repeated rows 0 0
+
+B visits 263 too few hours 0 too few shifts 33 used 230
+B hours 709 of them with A 48
+MAIN                                                 visits 230  heard  46  expected  34.53  ratio 1.332  (1.07 to 1.61, 100 blocks)
+SCB_H                                                visits 118  heard  32  expected  23.39  ratio 1.368  (1.01 to 1.73, 47 blocks)
+other four                                           visits 112  heard  14  expected  11.14  ratio 1.257  (0.81 to 1.61, 53 blocks)
+place SCB_H                                          visits 118  heard  32  expected  23.39  ratio 1.368  (1.01 to 1.73, 47 blocks)
+place SCB_N                                          visits  41  heard  11  expected   7.81  ratio 1.409  (0.95 to 1.85, 24 blocks)
+place SCB_M                                          visits  17  heard   3  expected   2.86  ratio 1.049  (0.00 to 2.52, 11 blocks)
+place SCB_P                                          visits  24  heard   0  expected   0.11  ratio 0.000  (0.00 to 0.00, 10 blocks)
+place SCB_T                                          visits  30  heard   0  expected   0.36  ratio 0.000  (0.00 to 0.00, 8 blocks)
+moved 2 to 4 days                                    visits 1364  heard 231  expected 201.79  ratio 1.145  (0.90 to 1.45, 100 blocks)
+moved -6 days                                        visits 226  heard  31  expected  33.45  ratio 0.927  (0.67 to 1.22, 98 blocks)
+moved -5 days                                        visits 226  heard  36  expected  33.45  ratio 1.076  (0.84 to 1.34, 98 blocks)
+moved -4 days                                        visits 226  heard  40  expected  33.45  ratio 1.196  (0.87 to 1.53, 98 blocks)
+moved -3 days                                        visits 227  heard  40  expected  33.84  ratio 1.182  (0.86 to 1.61, 97 blocks)
+moved -2 days                                        visits 226  heard  38  expected  33.79  ratio 1.125  (0.79 to 1.48, 97 blocks)
+moved -1 days                                        visits 227  heard  54  expected  34.33  ratio 1.573  (1.28 to 1.88, 98 blocks)
+moved +1 days                                        visits 229  heard  49  expected  34.04  ratio 1.439  (1.10 to 1.84, 99 blocks)
+moved +2 days                                        visits 229  heard  39  expected  34.04  ratio 1.146  (0.77 to 1.53, 99 blocks)
+moved +3 days                                        visits 228  heard  37  expected  33.34  ratio 1.110  (0.78 to 1.47, 99 blocks)
+moved +4 days                                        visits 228  heard  37  expected  33.34  ratio 1.110  (0.78 to 1.42, 99 blocks)
+moved +5 days                                        visits 227  heard  41  expected  33.27  ratio 1.232  (0.94 to 1.52, 98 blocks)
+moved +6 days                                        visits 227  heard  39  expected  33.27  ratio 1.172  (0.85 to 1.43, 98 blocks)
+inside                                               visits 236  heard  30  expected   8.08  ratio 3.711  (2.64 to 5.42, 100 blocks)
+before                                               visits 236  heard  34  expected  20.32  ratio 1.673  (1.22 to 2.16, 101 blocks)
+after                                                visits 233  heard  28  expected  20.19  ratio 1.387  (1.02 to 1.85, 100 blocks)
+10+ minutes                                          visits  82  heard  14  expected  11.32  ratio 1.237  (0.62 to 1.71, 46 blocks)
+under 10 minutes                                     visits 148  heard  32  expected  23.21  ratio 1.379  (1.06 to 1.75, 89 blocks)
+A also inside B's hours                              visits  26  heard  16  expected   7.83  ratio 2.043  (1.51 to 2.73, 20 blocks)
+no A inside B's hours (test side only)               visits 204  heard  30  expected  26.70  ratio 1.124  (0.80 to 1.47, 94 blocks)
+year 2008                                            visits   2  heard   2  expected   0.94  ratio 2.136  (1.87 to 2.50, 2 blocks)
+year 2009                                            visits  15  heard   5  expected   4.76  ratio 1.051  (0.25 to 1.46, 9 blocks)
+year 2010                                            visits   9  heard   5  expected   3.19  ratio 1.569  (1.03 to 2.85, 4 blocks)
+year 2011                                            visits   5  heard   4  expected   2.55  ratio 1.571  (0.67 to 2.29, 4 blocks)
+year 2012                                            visits   3  heard   2  expected   0.77  ratio 2.588  (0.00 to 12.57, 3 blocks)
+year 2013                                            visits   4  heard   1  expected   0.52  ratio 1.922  (0.00 to 3.67, 3 blocks)
+year 2014                                            visits   9  heard   0  expected   0.34  ratio 0.000  (0.00 to 0.00, 6 blocks)
+year 2015                                            visits  22  heard   4  expected   2.64  ratio 1.517  (0.00 to 3.38, 7 blocks)
+year 2016                                            visits  28  heard   0  expected   0.62  ratio 0.000  (0.00 to 0.00, 12 blocks)
+year 2017                                            visits  49  heard   9  expected   7.75  ratio 1.161  (0.65 to 1.50, 17 blocks)
+year 2018                                            visits  24  heard   0  expected   0.61  ratio 0.000  (0.00 to 0.00, 13 blocks)
+year 2019                                            visits  19  heard   6  expected   4.74  ratio 1.265  (0.35 to 1.94, 7 blocks)
+year 2020                                            visits  24  heard   3  expected   1.70  ratio 1.760  (0.00 to 4.24, 10 blocks)
+year 2021                                            visits  17  heard   5  expected   3.40  ratio 1.469  (0.62 to 2.03, 7 blocks)
+
+Is one A visit counted for several B visits?
+  B visits with A around 46 ; different A visits behind them 45 ; A visits used for two or more B visits 6
+  A hours inside two windows 13 of 186
+  B visits whose A is one single hour 15 ; one single minute in all 2
+
+Chosen after the result
+main again                                           visits 230  heard  46  expected  34.53  ratio 1.332  (1.07 to 1.61, 100 blocks)
+compared with 2 to 6 days away                       visits 237  heard  47  expected  40.20  ratio 1.169  (0.97 to 1.40, 98 blocks)
+compared with 3 to 7 days away                       visits 232  heard  47  expected  37.70  ratio 1.247  (1.02 to 1.50, 97 blocks)
+compared with 14 to 28 days away                     visits 206  heard  43  expected  31.47  ratio 1.366  (1.08 to 1.68, 92 blocks)
+one day off (-1)                                     visits 227  heard  54  expected  34.33  ratio 1.573  (1.28 to 1.88, 98 blocks)
+  first version, B's hours out on one side only      visits 227  heard  43  expected  34.33  ratio 1.253  (0.97 to 1.54, 98 blocks)
+one day off (-1), B's own hours left out             visits 227  heard  43  expected  32.36  ratio 1.329  (1.05 to 1.63, 98 blocks)
+  against the visit itself                           ratio higher by -0.01 (-0.24 to +0.23)
+  B's hours out, not the hour beside each            visits 227  heard  47  expected  33.61  ratio 1.398  (1.11 to 1.68, 98 blocks)
+  against the visit itself                           ratio higher by +0.06 (-0.17 to +0.31)
+one day off (+1)                                     visits 229  heard  49  expected  34.04  ratio 1.439  (1.10 to 1.84, 99 blocks)
+  first version, B's hours out on one side only      visits 229  heard  39  expected  34.04  ratio 1.146  (0.83 to 1.51, 99 blocks)
+one day off (+1), B's own hours left out             visits 229  heard  39  expected  32.07  ratio 1.216  (0.88 to 1.60, 99 blocks)
+  against the visit itself                           ratio higher by -0.11 (-0.37 to +0.17)
+  B's hours out, not the hour beside each            visits 229  heard  43  expected  33.23  ratio 1.294  (0.96 to 1.68, 99 blocks)
+  against the visit itself                           ratio higher by -0.03 (-0.31 to +0.26)
+any one year left out: ratio 1.30 to 1.38
+hours with A 2682 ; with both labels 48

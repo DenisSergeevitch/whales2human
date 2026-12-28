@@ -1,0 +1,232 @@
+screen {'pulse': 133, 'low score': 439, 'flags': 1} retained 371
+radius us 50 rows 371 excluded {'no B': 174, 'no A': 84}
+all extrapolate n 113
+line median us 181.837 hits 78 over ms 12 outside 0
+hold median us 108.0 hits 93 over ms 5 outside 0
+all interpolate n 75
+line median us 99.734 hits 69 over ms 3 outside 0
+hold median us 105.0 hits 62 over ms 2 outside 0
+1705-264 extrapolate n 4
+line median us 242.06 hits 3 over ms 0 outside 0
+hold median us 160.5 hits 3 over ms 0 outside 0
+1705-264 interpolate n 2
+line median us 156.01 hits 2 over ms 0 outside 0
+hold median us 355.5 hits 1 over ms 0 outside 0
+omit 1705-264 extrapolate n 109
+line median us 181.512 hits 75 over ms 12 outside 0
+hold median us 108.0 hits 90 over ms 5 outside 0
+omit 1705-264 interpolate n 73
+line median us 93.381 hits 67 over ms 3 outside 0
+hold median us 105.0 hits 61 over ms 2 outside 0
+1705-97 extrapolate n 3
+line median us 111.297 hits 3 over ms 0 outside 0
+hold median us 46.0 hits 3 over ms 0 outside 0
+1705-97 interpolate n 1
+line median us 57.158 hits 1 over ms 0 outside 0
+hold median us 108.0 hits 1 over ms 0 outside 0
+omit 1705-97 extrapolate n 110
+line median us 183.511 hits 75 over ms 12 outside 0
+hold median us 108.5 hits 90 over ms 5 outside 0
+omit 1705-97 interpolate n 74
+line median us 100.721 hits 68 over ms 3 outside 0
+hold median us 103.5 hits 61 over ms 2 outside 0
+1706-121 extrapolate n 3
+line median us 157.827 hits 3 over ms 0 outside 0
+hold median us 147.0 hits 3 over ms 0 outside 0
+1706-121 interpolate n 1
+line median us 105.771 hits 1 over ms 0 outside 0
+hold median us 22.0 hits 1 over ms 0 outside 0
+omit 1706-121 extrapolate n 110
+line median us 183.511 hits 75 over ms 12 outside 0
+hold median us 108.0 hits 90 over ms 5 outside 0
+omit 1706-121 interpolate n 74
+line median us 96.558 hits 68 over ms 3 outside 0
+hold median us 105.0 hits 61 over ms 2 outside 0
+1706-285 extrapolate n 11
+line median us 123.462 hits 8 over ms 0 outside 0
+hold median us 114.0 hits 9 over ms 0 outside 0
+1706-285 interpolate n 7
+line median us 109.14 hits 7 over ms 0 outside 0
+hold median us 85.0 hits 6 over ms 0 outside 0
+omit 1706-285 extrapolate n 102
+line median us 183.511 hits 70 over ms 12 outside 0
+hold median us 108.0 hits 84 over ms 5 outside 0
+omit 1706-285 interpolate n 68
+line median us 96.558 hits 62 over ms 3 outside 0
+hold median us 105.0 hits 56 over ms 2 outside 0
+1706-41 extrapolate n 6
+line median us 36.106 hits 6 over ms 0 outside 0
+hold median us 47.0 hits 6 over ms 0 outside 0
+1706-41 interpolate n 4
+line median us 11.598 hits 4 over ms 0 outside 0
+hold median us 27.5 hits 4 over ms 0 outside 0
+omit 1706-41 extrapolate n 107
+line median us 200.21 hits 72 over ms 12 outside 0
+hold median us 109.0 hits 87 over ms 5 outside 0
+omit 1706-41 interpolate n 71
+line median us 105.771 hits 65 over ms 3 outside 0
+hold median us 106.0 hits 58 over ms 2 outside 0
+1706-58 extrapolate n 80
+line median us 192.698 hits 53 over ms 12 outside 0
+hold median us 109.5 hits 65 over ms 5 outside 0
+1706-58 interpolate n 55
+line median us 99.734 hits 49 over ms 3 outside 0
+hold median us 107.0 hits 45 over ms 2 outside 0
+omit 1706-58 extrapolate n 33
+line median us 126.437 hits 25 over ms 0 outside 0
+hold median us 105.0 hits 28 over ms 0 outside 0
+omit 1706-58 interpolate n 20
+line median us 93.437 hits 20 over ms 0 outside 0
+hold median us 75.0 hits 17 over ms 0 outside 0
+1706-77 extrapolate n 6
+line median us 413.35 hits 2 over ms 0 outside 0
+hold median us 116.5 hits 4 over ms 0 outside 0
+1706-77 interpolate n 5
+line median us 128.921 hits 5 over ms 0 outside 0
+hold median us 106.0 hits 4 over ms 0 outside 0
+omit 1706-77 extrapolate n 107
+line median us 181.512 hits 76 over ms 12 outside 0
+hold median us 108.0 hits 89 over ms 5 outside 0
+omit 1706-77 interpolate n 70
+line median us 96.558 hits 64 over ms 3 outside 0
+hold median us 101.5 hits 58 over ms 2 outside 0
+over 5s False extrapolate n 44
+line median us 136.171 hits 36 over ms 0 outside 0
+hold median us 94.5 hits 42 over ms 0 outside 0
+over 5s False interpolate n 28
+line median us 71.197 hits 27 over ms 1 outside 0
+hold median us 80.0 hits 27 over ms 0 outside 0
+over 5s True extrapolate n 69
+line median us 231.758 hits 42 over ms 12 outside 0
+hold median us 110.0 hits 51 over ms 5 outside 0
+over 5s True interpolate n 47
+line median us 115.367 hits 42 over ms 2 outside 0
+hold median us 107.0 hits 35 over ms 2 outside 0
+radius us 50 rows 247 excluded {'no B': 119, 'no A': 52}
+strict extrapolate n 76
+line median us 174.782 hits 53 over ms 7 outside 0
+hold median us 105.5 hits 66 over ms 1 outside 0
+strict interpolate n 52
+line median us 87.06 hits 49 over ms 2 outside 0
+hold median us 100.5 hits 46 over ms 1 outside 0
+radius us 100 rows 371 excluded {'no B': 152, 'no A': 86}
+wider extrapolate n 133
+line median us 207.919 hits 84 over ms 25 outside 3
+hold median us 110.0 hits 103 over ms 12 outside 0
+wider interpolate n 94
+line median us 115.288 hits 79 over ms 11 outside 0
+hold median us 108.0 hits 72 over ms 10 outside 0
+query A B C | absolute errors in us: extrapolate hold interpolate
+43 39 41 44 | 35.714 8 18.841
+44 41 43 46 | 36.497 29 4.355
+46 43 44 47 | 12.273 65 3.86
+47 44 46 48 | 5.745 26 34.426
+48 46 47 - | 68.367 94 -
+192 190 191 - | 230.974 180 -
+273 261 268 277 | 335.641 475 329.933
+277 268 273 - | 741.441 149 -
+331 325 326 333 | 8105.643 631 298.495
+333 326 331 339 | 359.983 230 246.478
+339 331 333 341 | 1256.444 314 145.5
+341 333 339 350 | 239.191 37 134.594
+350 339 341 351 | 715.764 556 99.734
+351 341 350 356 | 111.917 44 74.08
+356 350 351 - | 211.796 130 -
+365 353 360 367 | 231.758 100 93.017
+367 360 365 369 | 173.163 87 45.601
+369 365 367 372 | 104.64 8 49.622
+370 366 368 383 | 8.747 6 1424.597
+372 367 369 374 | 119.221 108 47.987
+374 369 372 375 | 61.57 31 10.118
+375 372 374 378 | 39.245 50 18.111
+378 374 375 380 | 26.693 3 32.633
+380 375 378 385 | 79.289 75 93.102
+383 368 370 - | 9151.457 9184 -
+385 378 380 386 | 210.866 116 191.233
+386 380 385 389 | 353.32 255 166.265
+389 385 386 392 | 337.272 75 176.012
+392 386 389 394 | 301.45 248 203.89
+394 389 392 - | 434.501 154 -
+419 412 415 424 | 178.194 110 41.669
+424 415 419 430 | 132.941 108 118.42
+426 420 421 448 | 1674.187 228 127.661
+430 419 424 433 | 181.837 124 14.148
+433 424 430 458 | 29.289 162 3550.924
+448 421 426 449 | 749.388 361 10.226
+449 426 448 453 | 10.611 3 26.387
+453 448 449 456 | 117.341 107 146.084
+456 449 453 459 | 257.9 176 111.854
+458 430 433 462 | 31959.032 30663 5007.003
+459 453 456 460 | 240.636 38 68.313
+460 456 459 - | 128.513 162 -
+462 430 458 - | 5297.413 110 -
+481 474 476 484 | 103.1 31 50.605
+482 478 479 483 | 367.787 275 121.16
+483 479 482 489 | 207.919 11 39.549
+484 476 481 - | 80.018 62 -
+489 482 483 492 | 117.751 96 12.684
+492 483 489 - | 18.725 27 -
+520 516 517 521 | 126.672 92 58.628
+521 517 520 - | 93.11 39 -
+524 513 519 - | 873.33 101 -
+574 572 573 - | 884.343 530 -
+628 625 627 629 | 185.185 105 48.72
+629 627 628 630 | 145.431 63 72.556
+630 628 629 632 | 97.415 119 93.381
+632 629 630 - | 298.896 37 -
+649 643 647 - | 4790.648 63 -
+698 693 695 - | 0.872 300 -
+704 702 703 705 | 48.636 180 68.638
+705 703 704 706 | 139.409 325 68.288
+706 704 705 - | 109.331 86 -
+722 720 721 726 | 507.711 1260 307.096
+726 721 722 - | 1197.249 2455 -
+728 721 722 - | 2211.798 2355 -
+747 740 745 - | 5472.803 241 -
+758 751 754 - | 117.575 146 -
+766 752 764 - | 177.104 162 -
+795 791 793 796 | 2415.356 375 336.718
+796 793 795 799 | 395.805 330 151.925
+799 795 796 801 | 367.707 101 101.707
+801 796 799 803 | 143.829 102 57.764
+803 799 801 805 | 181.512 37 115.367
+805 801 803 807 | 200.21 173 131.345
+807 803 805 - | 283.783 83 -
+815 811 813 816 | 150.954 46 31.742
+816 813 815 818 | 63.287 109 43.939
+818 815 816 - | 176.401 505 -
+826 824 825 828 | 171.938 60 10.037
+828 825 826 829 | 31.941 99 153.988
+829 826 828 833 | 205.124 238 199.466
+833 828 829 834 | 1397.603 32 212.316
+834 825 833 - | 272.457 239 -
+837 835 836 839 | 100.505 39 144.201
+839 836 837 - | 214.883 234 -
+842 840 841 - | 13.271 51 -
+2388 2384 2387 2389 | 126.437 127 81.102
+2389 2387 2388 2390 | 411.715 106 57.087
+2390 2388 2389 2395 | 86.367 32 128.921
+2395 2389 2390 2396 | 542.707 440 189.397
+2400 2397 2398 2402 | 414.986 105 264.086
+2402 2398 2400 - | 506.307 410 -
+1015 1011 1013 - | 36.268 215 -
+1242 1238 1239 1244 | 265.529 22 105.771
+1244 1239 1242 - | 157.827 147 -
+2580 2574 2579 - | 61.566 46 -
+2589 2587 2588 2590 | 277.948 108 57.158
+2590 2588 2589 - | 111.297 9 -
+1267 1265 1266 1268 | 61.71 65 10.096
+1268 1266 1267 - | 24.065 114 -
+1273 1270 1272 1274 | 31.5 85 56.891
+1274 1272 1273 1275 | 123.462 24 21.96
+1275 1273 1274 1276 | 64.585 18 210.389
+1276 1274 1275 - | 468.884 491 -
+1322 1320 1321 - | 113.259 121 -
+1613 1611 1612 1614 | 326.215 375 192.696
+1614 1612 1613 1616 | 254.739 134 165.647
+1616 1613 1614 1619 | 324.522 196 109.14
+1619 1614 1616 - | 281.456 28 -
+1754 1751 1753 - | 38.284 95 -
+2310 2306 2307 2311 | 401.718 680 178.137
+2311 2307 2310 2312 | 230.363 31 133.883
+2312 2310 2311 - | 253.756 226 -

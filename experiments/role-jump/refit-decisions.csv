@@ -1,0 +1,9 @@
+scope,model,cut,pairs,issued,units,correct,false_change,missed_change,false_one,right_one,true_one
+all,baseline,0.5,312,312,6,239,13,60,40,126,159
+all,baseline,0.9,312,3,2,2,1,0,1,1,159
+all,extended,0.5,312,312,6,210,70,32,61,118,159
+all,extended,0.9,312,65,4,25,40,0,30,14,159
+unseen,baseline,0.5,98,98,2,60,5,33,20,24,42
+unseen,baseline,0.9,98,0,0,0,0,0,0,0,42
+unseen,extended,0.5,98,98,2,55,38,5,29,28,42
+unseen,extended,0.9,98,49,2,20,29,0,21,11,42

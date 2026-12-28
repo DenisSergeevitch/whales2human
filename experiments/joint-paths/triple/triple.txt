@@ -1,0 +1,2 @@
+2173_full M3 308 excluded 309 weights 157 80 38 bins 11
+2173_isolated M3 286 excluded 287 weights 1100 577 261 bins 17

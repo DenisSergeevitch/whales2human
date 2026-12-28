@@ -1,0 +1,38 @@
+All models use the same evaluation windows. Lower is better.
+280 loss 97 minutes 9 dates
+minute wins image 13
+image 1.38978 wins omitting one date 0
+physical 93 wins 13 selected capped 2
+minute wins two 20
+two 0.99003 wins omitting one date 0
+physical 97 wins 20 selected capped 2
+minute wins constant 64
+constant 0.62800 wins omitting one date 9
+both physical 93 and neither selected fit capped 91
+250 loss 97 minutes 9 dates
+minute wins image 14
+image 1.68098 wins omitting one date 0
+physical 68 wins 13 selected capped 3
+minute wins two 18
+two 1.49364 wins omitting one date 0
+physical 97 wins 18 selected capped 3
+minute wins constant 65
+constant 0.62800 wins omitting one date 9
+both physical 68 and neither selected fit capped 66
+89.037 loss 97 minutes 9 dates
+minute wins image 3
+image 5.90461 wins omitting one date 0
+physical 25 wins 2 selected capped 34
+minute wins two 3
+two 5.72908 wins omitting one date 0
+physical 97 wins 3 selected capped 34
+minute wins constant 91
+constant 0.62800 wins omitting one date 9
+both physical 25 and neither selected fit capped 14
+280 db_ 93 minutes 9 dates
+minute wins image 30
+image 3.04290 wins omitting one date 0
+minute wins two 28
+two 3.10099 wins omitting one date 0
+minute wins constant 35
+constant 2.52628 wins omitting one date 9

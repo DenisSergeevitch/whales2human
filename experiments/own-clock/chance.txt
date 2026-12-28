@@ -1,0 +1,10 @@
+chance that the hunt ends within 5, 10 and 20 minutes, at 850 m, deepest 900 m, not rising; last columns: its earlier hunts lasted 35 or 45 minutes
+minute 10:   1%   2%  22%  | within 10:   1%   0%
+minute 15:   1%   4%  42%  | within 10:   4%   1%
+minute 20:   2%   9%  65%  | within 10:  10%   2%
+minute 25:   6%  25%  84%  | within 10:  33%   9%
+minute 30:  15%  53%  94%  | within 10:  70%  31%
+minute 35:  27%  68%  98%  | within 10:  90%  64%
+minute 40:  44%  81%  99%  | within 10:  93%  88%
+minute 45:  45%  87% 100%  | within 10:  97%  98%
+minute 50:  47%  92% 100%  | within 10:  98%  99%

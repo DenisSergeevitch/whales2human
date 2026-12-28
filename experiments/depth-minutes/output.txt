@@ -1,0 +1,87 @@
+$ depth_minutes.py GOC --plan
+139 meetings of dives of 8 whales within 5 km, 877 minutes; the news of two minutes is 23 m
+  same two minutes, correlation 0: found in 2% of 120 seas
+  same two minutes, correlation 0.05: found in 32% of 120 seas
+  same two minutes, correlation 0.1: found in 92% of 120 seas
+  same two minutes, correlation 0.2: found in 100% of 120 seas
+  one goes two minutes before, correlation 0: found in 4% of 120 seas
+  one goes two minutes before, correlation 0.05: found in 40% of 120 seas
+  one goes two minutes before, correlation 0.1: found in 88% of 120 seas
+  one goes two minutes before, correlation 0.2: found in 100% of 120 seas
+
+$ depth_minutes.py GOC --extra
+139 meetings of dives of 8 whales within 5 km, 877 minutes; the news of two minutes is 23 m
+  same two minutes: correlation -0.046, with the companion's other dives +0.005 (to +0.079), p 0.8738, 103 meetings, 877 minutes
+  one goes two minutes before: correlation -0.016, with the companion's other dives +0.008 (to +0.055), p 0.7975, 196 meetings, 1737 minutes
+  -> together: not shown ; one after the other: not shown
+  one goes 1 minutes before: correlation -0.030, with the companion's other dives -0.003 (to +0.041), p 0.8560, 203 meetings, 1752 minutes
+  one goes 3 minutes before: correlation -0.025, with the companion's other dives +0.013 (to +0.061), p 0.9050, 191 meetings, 1709 minutes
+  one goes 4 minutes before: correlation -0.029, with the companion's other dives -0.001 (to +0.039), p 0.8410, 187 meetings, 1679 minutes
+  one goes 5 minutes before: correlation +0.031, with the companion's other dives -0.001 (to +0.042), p 0.1100, 179 meetings, 1616 minutes
+  0 to 1 km apart, same two minutes: correlation -0.114, with the companion's other dives +0.010 (to +0.119), p 0.9610, 42 meetings, 432 minutes
+  0 to 1 km apart, one goes before: correlation -0.025, with the companion's other dives +0.001 (to +0.072), p 0.7260, 85 meetings, 881 minutes
+  1 to 5 km apart, same two minutes: correlation +0.008, with the companion's other dives +0.003 (to +0.105), p 0.4420, 61 meetings, 445 minutes
+  1 to 5 km apart, one goes before: correlation -0.009, with the companion's other dives +0.013 (to +0.075), p 0.7200, 111 meetings, 856 minutes
+  5 to 20 km apart, same two minutes: correlation +0.033, with the companion's other dives -0.001 (to +0.078), p 0.2550, 71 meetings, 636 minutes
+  5 to 20 km apart, one goes before: correlation -0.053, with the companion's other dives -0.009 (to +0.037), p 0.9340, 140 meetings, 1261 minutes
+  20 to 300 km apart, same two minutes: correlation -0.001, with the companion's other dives +0.011 (to +0.072), p 0.6200, 70 meetings, 608 minutes
+  20 to 300 km apart, one goes before: correlation +0.010, with the companion's other dives +0.012 (to +0.064), p 0.5210, 148 meetings, 1240 minutes
+  without 4400829, same two minutes: correlation -0.048, with the companion's other dives +0.012 (to +0.091), p 0.8930, 91 meetings, 698 minutes
+  without 4400837, same two minutes: correlation -0.034, with the companion's other dives -0.003 (to +0.080), p 0.7280, 69 meetings, 625 minutes
+  without 4405841, same two minutes: correlation +0.030, with the companion's other dives +0.024 (to +0.127), p 0.4370, 75 meetings, 644 minutes
+  without 4405843, same two minutes: correlation -0.044, with the companion's other dives -0.004 (to +0.071), p 0.8330, 92 meetings, 784 minutes
+  without 4405883, same two minutes: correlation -0.085, with the companion's other dives +0.013 (to +0.105), p 0.9630, 67 meetings, 621 minutes
+  without 4405910, same two minutes: correlation -0.083, with the companion's other dives -0.004 (to +0.096), p 0.9170, 62 meetings, 518 minutes
+  without 4405922, same two minutes: correlation -0.046, with the companion's other dives +0.005 (to +0.080), p 0.8480, 100 meetings, 833 minutes
+  without 4405963, same two minutes: correlation -0.037, with the companion's other dives -0.006 (to +0.111), p 0.6930, 62 meetings, 539 minutes
+  changes over 1 minutes, same time: correlation +0.038, with the companion's other dives +0.026 (to +0.086), p 0.3370, 140 meetings, 1222 minutes
+  changes over 5 minutes, same time: correlation -0.056, with the companion's other dives -0.027 (to +0.171), p 0.5730, 31 meetings, 274 minutes
+
+$ recount.py GOC
+same two minutes: rank correlation +0.092 over 817 pairs of windows; moved +0.005 (to +0.071), p 0.014
+one goes two minutes before: rank correlation +0.019 over 1603 pairs of windows; moved -0.008 (to +0.035), p 0.145
+
+$ recount.py GOC --shape
+same two minutes: rank correlation +0.082 over 811 pairs of windows; moved +0.014 (to +0.077), p 0.037
+one goes two minutes before: rank correlation +0.033 over 1591 pairs of windows; moved +0.003 (to +0.043), p 0.111
+
+$ near.py GOC   (after the score)
+news, 0 to 5 km: -0.046, other dives +0.003 (to +0.078), p 0.8675, 877 minutes
+news, 0 to 300 km: -0.017, other dives +0.003 (to +0.048), p 0.7630, 2121 minutes
+second difference, 0 to 5 km: +0.023, other dives -0.013 (to +0.076), p 0.2615, 877 minutes
+second difference, 0 to 300 km: +0.033, other dives -0.001 (to +0.057), p 0.1720, 2121 minutes
+
+$ review.py   (after an internal review)
+all windows > 0.7 of max: spearman +0.092 pearson +0.068 n 817; neighbour-dive null +0.017 to +0.070, p 0.018; pearson p 0.090
+all windows > 0.75 of max: spearman +0.039 pearson -0.000 n 568; neighbour-dive null +0.009 to +0.079, p 0.240; pearson p 0.641
+all windows > 0.8 of max: spearman +0.051 pearson -0.024 n 369; neighbour-dive null +0.001 to +0.081, p 0.158; pearson p 0.577
+.7, both windows wholly >.8: spearman +0.051 pearson -0.024 n 369; neighbour-dive null +0.001 to +0.080, p 0.146; pearson p 0.599
+.7, at least one in the .7-.8 shoulder: spearman +0.118 pearson +0.108 n 448; neighbour-dive null +0.033 to +0.101, p 0.022; pearson p 0.040
+.7, both in shoulder: spearman +0.240 pearson +0.236 n 64; neighbour-dive null +0.083 to +0.258, p 0.074; pearson p 0.168
+.7 all, after own mean by minutes from entry and to exit of the bottom removed: spearman +0.015 pearson +0.042 n 817; neighbour-dive null -0.004 to +0.050, p 0.297; pearson p 0.152
+(0, 1) gap closes 3.3% of the gap in 2 min; chance 2.4 (sd 0.9) p 0.186 108
+(0, 1) gap within meeting closes 18.9% of the gap in 2 min; chance 17.7 (sd 3.4) p 0.345 108
+(0, 5) gap closes 1.2% of the gap in 2 min; chance 1.1 (sd 0.5) p 0.458 257
+(0, 5) gap within meeting closes 19.9% of the gap in 2 min; chance 17.5 (sd 2.3) p 0.152 257
+(5, 300) gap closes 0.5% of the gap in 2 min; chance 0.9 (sd 0.3) p 0.873 337
+(5, 300) gap within meeting closes 14.6% of the gap in 2 min; chance 12.2 (sd 2.0) p 0.136 337
+
+$ review_power.py   (after an internal review)
+('same', 0) same: mean r -0.015 found 0.00 (min 491) | lag: mean r 0.000 found 0.02
+('same', 0.1) same: mean r 0.121 found 0.42 (min 505) | lag: mean r 0.005 found 0.08
+('same', 0.2) same: mean r 0.234 found 0.87 (min 473) | lag: mean r -0.009 found 0.05
+('same', 0.3) same: mean r 0.326 found 0.97 (min 499) | lag: mean r -0.012 found 0.02
+('lag', 0.1) same: mean r -0.009 found 0.02 (min 499) | lag: mean r 0.046 found 0.17
+('lag', 0.2) same: mean r 0.010 found 0.00 (min 491) | lag: mean r 0.107 found 0.60
+('level', 0.05) same: mean r 0.006 found 0.02 (min 414) | lag: mean r 0.006 found 0.03
+('level', 0.1) same: mean r 0.033 found 0.05 (min 433) | lag: mean r 0.011 found 0.03
+('level', 0.2) same: mean r 0.078 found 0.22 (min 429) | lag: mean r 0.034 found 0.12
+direct test, one whale drawn to the other, share of the gap per minute 0
+(0, 5) gap closes 2.1% of the gap in 2 min; chance 2.0 (sd 0.7) p 0.437 149
+(0, 5) gap within meeting closes 15.0% of the gap in 2 min; chance 17.7 (sd 3.2) p 0.810 149
+direct test, one whale drawn to the other, share of the gap per minute 0.05
+(0, 5) gap closes 6.3% of the gap in 2 min; chance 3.0 (sd 0.9) p 0.001 141
+(0, 5) gap within meeting closes 14.1% of the gap in 2 min; chance 17.6 (sd 3.2) p 0.863 141
+direct test, one whale drawn to the other, share of the gap per minute 0.1
+(0, 5) gap closes 10.7% of the gap in 2 min; chance 3.4 (sd 1.1) p 0.001 123
+(0, 5) gap within meeting closes 13.6% of the gap in 2 min; chance 17.7 (sd 3.3) p 0.895 123

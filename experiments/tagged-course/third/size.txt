@@ -1,0 +1,11 @@
+sw15_061a with sw15_061b: 84 minutes with both below 100 m
+sw15_061a with sw15_061c: 53 minutes with both below 100 m
+sw15_090c with sw15_090a: 178 minutes with both below 100 m
+sw15_090c with sw15_090b: 162 minutes with both below 100 m
+21 whales. Strangers in the place of the new whale: [18, 17]. Chance +0.149, 95% below +0.442, needed +0.442
+   planted +0.17 on average: held in 3% of 300 studies
+   planted +0.27 on average: held in 9% of 300 studies
+   planted +0.35 on average: held in 22% of 300 studies
+   planted +0.40 on average: held in 37% of 300 studies
+   planted +0.45 on average: held in 57% of 300 studies
+   planted +0.50 on average: held in 79% of 300 studies

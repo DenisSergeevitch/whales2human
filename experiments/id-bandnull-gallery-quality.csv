@@ -1,0 +1,13 @@
+category,field,queries,galleries,refs_pass,query_pass,all_pass
+outside,all,11,11,1,6,0
+matched,all,101,100,50,87,45
+outside,common,11,11,1,6,0
+matched,common,85,84,37,71,32
+outside,1705-264,4,4,0,2,0
+matched,1705-264,23,23,7,18,5
+outside,1706-121,1,1,0,1,0
+matched,1706-121,3,3,0,2,0
+outside,1706-285,5,5,1,2,0
+matched,1706-285,43,42,22,35,19
+outside,1706-41,1,1,0,1,0
+matched,1706-41,16,16,8,16,8

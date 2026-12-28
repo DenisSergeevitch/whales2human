@@ -1,0 +1,6 @@
+all all 21 12 351 15 5 3
+all pureAB 21 14 259 10 3 2
+all pureAll 21 13 259 13 3 2
+masked all 8 2 179 15 10 6
+masked pureAB 8 3 99 7 4 4
+masked pureAll 8 3 99 10 5 3

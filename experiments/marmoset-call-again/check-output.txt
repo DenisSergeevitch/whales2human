@@ -1,0 +1,8 @@
+wild: 596 pairs, 378 unanswered, 218 answered
+  same type: unanswered 230/378, answered 131/218
+  boxes of recording and first call            -7.2 points, p 0.217, 225 pairs in 56 boxes
+  boxes of recording, first call and silence   -12.8 points, p 0.114, 83 pairs in 31 boxes
+cage: 15471 pairs, 11303 unanswered, 4168 answered
+  same type: unanswered 5936/11303, answered 2676/4168
+  boxes of recording and first call            -7.0 points, p 0.001, 14246 pairs in 239 boxes
+  boxes of recording, first call and silence   -1.3 points, p 0.140, 11497 pairs in 648 boxes

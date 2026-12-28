@@ -1,0 +1,12 @@
+recount rows: dev 890, later 222, May 192; frozen G -0.0167
+recount (g) trained on T-284 original, 858 codas: May P2 over P1 equal dates +0.0146, pooled +0.0190 on 138
+recount (g) trained on T-284 release screen, 838 codas: May P2 over P1 equal dates +0.0202, pooled +0.0191 on 138
+recount (h) any rows: 144144 placements, G -0.0323 to -0.0174, above 0: 0
+recount (h) rows allowed by T-202: 6930 placements, G -0.0312 to -0.0175, above 0: 0
+recount (h) without both clips: G -0.0303 on 174
+recount (i) S04: two back on base +0.0529, mix on base +0.0372, two back after mix -0.0167, mix after two back -0.0324, two back minus mix +0.0157, both on base +0.0205
+recount (i) S19A later: two back on base +0.0003, mix on base +0.0075, two back after mix -0.0177, mix after two back -0.0105, two back minus mix -0.0072, both on base -0.0101
+recount (j) leave one worksheet out: -0.0295 (without sw143a_Coda_3) to +0.0050 (without sw140b_Coda_25), above 0: 1; penalty 0.1 -0.0231, 0.3 -0.0216, 1 -0.0167, 3 -0.0071, 10 +0.0066
+recount (k) S04: 53 after a switch, returned 19, rival expects 9.7, gain +0.0552
+recount (k) S19A later: 31 after a switch, returned 7, rival expects 5.6, gain -0.0545
+recount (l) release screen: dev 869, G -0.0158

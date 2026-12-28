@@ -1,0 +1,7 @@
+# Can the other array supply all three spacing readings?
+
+Audit the fixed 294 later-minute queries from [the pooled comparison](id-bandcopy-next.md), with labels, time blocks and both references unchanged. The pooled result is known. Rule 15 in #2686 and the far panel of #2933 compare a distant query with local references for the same minute. Their later-minute tests and #3123 use pooled estimates. This check requires all three readings exclusively from outside the bearing triangle.
+
+Before any decision comparisons inventory coverage of voiceB for site A and voiceA for B. Inventory voiceC separately as the other published remote option. No mixing or fallback. On each row require a finite reading, quality ≥2 and spacing >5.750 ms. Require both references clear, query clear and reference readings separated by ≥0.100 ms. Report finite and clear coverage by role, all three together, reference separation, distinct galleries, evenings and within-gallery present/outside pairs. Include unresolved queries. Do not select different references.
+
+Use the same support gate as the [later-minute audit](id-bandcopy-next-plan.md), ≥50 supported queries on ≥3 evenings separately for present and outside under a given remote view. Stop at coverage for an unsupported view. Only for a supported view compare the unchanged 0.100 ms rule with pooled on identical supported rows, keeping ties and omissions as before. This cannot remove conditioning on pooled readability or the local train used to align distant clicks. No new data, audio or animal identity claims.

@@ -1,0 +1,91 @@
+078a 078b onsets 182 14
+plain unique/disjoint/cluster/bins 57/41/1/1 no fit
+reverse unique/disjoint/cluster/bins 47/37/1/1 no fit
+masked unique/disjoint/cluster/bins 57/41/1/1 no fit
+078a 078c onsets 182 40
+plain unique/disjoint/cluster/bins 180/108/1/1 no fit
+reverse unique/disjoint/cluster/bins 143/85/2/2 span_s=24705.743..25425.613 offset_s=10118.539725 ppm=-1238.666
+masked unique/disjoint/cluster/bins 180/108/1/1 no fit
+078b 078c onsets 14 40
+plain unique/disjoint/cluster/bins 11/10/1/1 no fit
+reverse unique/disjoint/cluster/bins 20/18/1/1 no fit
+masked unique/disjoint/cluster/bins 11/10/1/1 no fit
+090a 090b onsets 333 295
+plain unique/disjoint/cluster/bins 473/88/57/5 span_s=5964.515..30005.215 offset_s=1449.802337 ppm=-5.778
+reverse unique/disjoint/cluster/bins 58/42/4/4 span_s=5991.467..29961.880 offset_s=1449.102200 ppm=-9.839
+masked unique/disjoint/cluster/bins 326/69/38/3 span_s=5987.938..21669.158 offset_s=1449.802221 ppm=-5.789
+091a 091b onsets 119 128
+plain unique/disjoint/cluster/bins 538/93/70/4 span_s=8060.793..15374.616 offset_s=2011.473544 ppm=-6.126
+reverse unique/disjoint/cluster/bins 34/24/7/3 span_s=8104.724..15365.371 offset_s=2011.034673 ppm=9.018
+masked unique/disjoint/cluster/bins 421/77/54/3 span_s=8222.427..15374.616 offset_s=2011.473146 ppm=-6.208
+119a 119b onsets 95 94
+plain unique/disjoint/cluster/bins 975/326/60/2 span_s=4675.073..4825.090 offset_s=1870.173140 ppm=-1.083
+reverse unique/disjoint/cluster/bins 542/287/7/2 span_s=4654.971..4818.105 offset_s=1869.590323 ppm=3559.826
+masked unique/disjoint/cluster/bins 918/319/53/2 span_s=4692.779..4825.090 offset_s=1870.173133 ppm=-1.181
+
+All links / within wear / within plain reference span
+model radius_ms shift_s | predicted agree extra missed_in_wear | bracketed_predicted agree
+078a 078b 5 5 0
+078a 078c 21 21 0
+078b 078c 5 5 0
+090a 090b 256 256 152
+  plain 10 0 | 249 248 1 8 | 148 147
+   missed S19A 2034 2319 onset residual_s=-0.084663
+  plain 100 0 | 225 224 1 32 | 139 138
+  plain 10 -17 | 0 0 0 256 | 0 0
+  plain 10 -1 | 2 0 2 256 | 2 0
+  plain 10 1 | 2 0 2 256 | 2 0
+  plain 10 17 | 2 0 2 256 | 1 0
+  constant 10 0 | 19 13 6 243 | 14 13
+  constant 100 0 | 209 208 1 48 | 137 136
+  reverse 10 0 | 0 0 0 256 | 0 0
+  reverse 100 0 | 6 0 6 256 | 4 0
+  masked 10 0 | 249 248 1 8 | 78 78
+  masked 100 0 | 225 224 1 32 | 73 73
+091a 091b 70 70 41
+  plain 10 0 | 69 69 0 1 | 40 40
+   missed S19A 2678 2748 onset residual_s=+0.108042
+  plain 100 0 | 60 60 0 10 | 33 33
+  plain 10 -17 | 0 0 0 70 | 0 0
+  plain 10 -1 | 0 0 0 70 | 0 0
+  plain 10 1 | 0 0 0 70 | 0 0
+  plain 10 17 | 0 0 0 70 | 0 0
+  plain 10 -11.23 | 0 0 0 70 | 0 0
+  plain 10 11.23 | 0 0 0 70 | 0 0
+  constant 10 0 | 1 0 1 70 | 1 0
+  constant 100 0 | 60 60 0 10 | 33 33
+  reverse 10 0 | 0 0 0 70 | 0 0
+  reverse 100 0 | 1 0 1 70 | 0 0
+  masked 10 0 | 69 69 0 1 | 40 40
+  masked 100 0 | 60 60 0 10 | 33 33
+119a 119b 94 94 0
+  plain 10 0 | 17 17 0 77 | 0 0
+   missed S19A 3495 3590 onset residual_s=-0.018163
+  plain 100 0 | 90 90 0 4 | 0 0
+  plain 10 -17 | 0 0 0 94 | 0 0
+  plain 10 -1 | 0 0 0 94 | 0 0
+  plain 10 1 | 0 0 0 94 | 0 0
+  plain 10 17 | 0 0 0 94 | 0 0
+  constant 10 0 | 20 20 0 74 | 0 0
+  constant 100 0 | 90 90 0 4 | 0 0
+  masked 10 0 | 17 17 0 77 | 0 0
+  masked 100 0 | 90 90 0 4 | 0 0
+S19A links 461 distinct rows 906 component sizes [(2, 445), (3, 4), (4, 1)]
+pair raw flags 00/01/10/11/0-/1- | drops ambiguous inventory gaps shared wear credit transcription | kept
+078ab 5 0 0 0 0 0 | 5 0 0 0 0 0 0 | 0
+078ac 11 3 7 0 0 0 | 5 0 7 5 0 1 0 | 3
+078bc 5 0 0 0 0 0 | 4 0 0 0 0 1 0 | 0
+090ab 145 19 84 8 0 0 | 2 0 78 23 0 85 0 | 68
+091ab 2 32 30 6 0 0 | 0 0 10 4 0 8 0 | 48
+119ab 19 17 21 37 0 0 | 0 0 19 1 0 51 1 | 22
+133ab 0 0 0 0 0 10 | 0 10 0 0 0 0 0 | 0
+
+Earlier side vs Focal, correct/decided at +/- 0,2,5,10,20,50 ms
+078a 078c 3 no clock
+078b 078c 0 no clock
+090a 090b all 68 26/68 10/30 0/0 0/0 0/0 0/0
+090a 090b inside 28 13/28 5/10 0/0 0/0 0/0 0/0
+091a 091b all 48 37/48 15/15 0/0 0/0 0/0 0/0
+091a 091b inside 33 26/33 8/8 0/0 0/0 0/0 0/0
+119a 119b all 22 7/22 7/22 7/22 7/22 4/4 0/0
+119a 119b inside 0 0/0 0/0 0/0 0/0 0/0 0/0

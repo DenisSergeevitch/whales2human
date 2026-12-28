@@ -1,0 +1,56 @@
+tag date descent free wearer-first gap-only
+sw061b 02-03-2015 9 5 4 6
+sw085a 26-03-2015 2 0 0 0
+sw090a 31-03-2015 6 1 1 1
+sw091a 01-04-2015 2 0 0 0
+sw100b 10-04-2015 5 2 1 2
+sw103a 12-04-2016 7 6 4 6
+sw134a 13-05-2016 1 0 0 0
+02-03-2015 down/other 9/2.012358 42/22.783156 states 64 lost 0
+26-03-2015 down/other 2/0.226650 14/6.292627 states 1 lost 0
+31-03-2015 down/other 6/0.675000 5/3.020188 states 2 lost 0
+01-04-2015 down/other 2/1.132263 2/0.730750 states 1 lost 0
+10-04-2015 down/other 5/1.077125 2/0.585600 states 4 lost 0
+12-04-2016 down/other 7/1.210679 1/0.373575 states 64 lost 0
+13-05-2016 down/other 1/0.271875 0/0.388100 states 1 lost 0
+original: down 32 / 6.6 = 4.84; not down 66 / 34.2 = 1.93; ratio inside a date 2.65 on 7 dates
+primary
+below 2.20 4 margin 0.430547 -> -0.169907 ratio 2.170042 238/237 246/247 1184/1185 1192/1193
+at most one unreachable
+at most one without 02-03-2015 unreachable
+at most one without 26-03-2015 unreachable
+at most one without 31-03-2015 unreachable
+at most one without 01-04-2015 unreachable
+at most one without 10-04-2015 unreachable
+at most one without 12-04-2016 unreachable
+at most one without 13-05-2016 unreachable
+wearer-first
+below 2.20 4 margin 0.430547 -> -0.169907 ratio 2.170042 241/242 246/247 1184/1185 1192/1193
+at most one unreachable
+at most one without 02-03-2015 unreachable
+at most one without 26-03-2015 unreachable
+at most one without 31-03-2015 unreachable
+at most one without 01-04-2015 unreachable
+at most one without 10-04-2015 unreachable
+at most one without 12-04-2016 unreachable
+at most one without 13-05-2016 unreachable
+gap-only
+below 2.20 4 margin 0.430547 -> -0.263529 ratio 2.153892 143/142 246/247 1184/1185 1192/1193
+at most one unreachable
+at most one without 02-03-2015 unreachable
+at most one without 26-03-2015 unreachable
+at most one without 31-03-2015 unreachable
+at most one without 01-04-2015 unreachable
+at most one without 10-04-2015 unreachable
+at most one without 12-04-2016 unreachable
+at most one without 13-05-2016 unreachable
+protect March 31
+below 2.20 4 margin 0.430547 -> -0.169907 ratio 2.170042 238/237 246/247 1184/1185 1192/1193
+at most one unreachable
+at most one without 02-03-2015 unreachable
+at most one without 26-03-2015 unreachable
+at most one without 31-03-2015 unreachable
+at most one without 01-04-2015 unreachable
+at most one without 10-04-2015 unreachable
+at most one without 12-04-2016 unreachable
+at most one without 13-05-2016 unreachable

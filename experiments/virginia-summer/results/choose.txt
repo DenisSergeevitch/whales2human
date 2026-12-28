@@ -1,0 +1,11 @@
+gate   VAC2019-510: 180 recordings of 30 days, 5.4 GB
+gate   VAC2018-506: 240 recordings of 40 days, 3.6 GB
+gate   BLE2018-508: 100 recordings of 40 days, 0.9 GB
+gate   HAT2018-381: 100 recordings of 53 days, 1.1 GB
+gate   SAV2018-505: 100 recordings of 44 days, 1.0 GB
+gate   WIL2018-379: 100 recordings of 43 days, 0.9 GB
+night  VAC2019-510: 529 recordings of 21 nights, 9.3 GB
+day    VAC2019-510: 85 recordings of 22 days, 1.7 GB
+night  VAC2018-506: 1682 recordings of 62 nights, 21.0 GB
+day    VAC2018-506: 248 recordings of 62 days, 3.8 GB
+june   VAC2019-510: 120 recordings of 30 nights, 3.9 GB

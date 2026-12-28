@@ -1,0 +1,62 @@
+rows incomplete 3933 14
+within-tag row pairs at 2 ms, 0.1 ms, exact, two or more at 2 ms 228 226 7 42
+rows near another row 450
+sw078a sw078b raw, mode 0 None
+sw078a sw078c raw, mode 9 -2467
+strict external clock passed failed unavailable 0 0 4
+base links blocks inconsistent losses 9 4 1 1
+unique links blocks inconsistent losses 4 2 0 0
+strict links blocks inconsistent losses 4 2 0 0
+external links blocks inconsistent losses 0 0 0 0
+sw078b sw078c raw, mode 4 None
+sw090a sw090b raw, mode 179 -1450
+strict external clock passed failed unavailable 145 0 0
+base links blocks inconsistent losses 176 20 5 33
+base FORK nonfocal links blocks inconsistent losses 154 18 5 33
+FORK nonfocal to PINCHY slot 1 64
+FORK bout, PINCHY bout, FORK slot counts 3 6 [(3, 1), (4, 6)]
+FORK bout, PINCHY bout, FORK slot counts 10 12 [(2, 2), (3, 3)]
+FORK bout, PINCHY bout, FORK slot counts 15 17 [(2, 4), (3, 9)]
+FORK bout, PINCHY bout, FORK slot counts 20 22 [(2, 3), (3, 5)]
+unique links blocks inconsistent losses 150 20 5 28
+unique FORK nonfocal links blocks inconsistent losses 133 18 5 28
+FORK nonfocal to PINCHY slot 1 54
+FORK bout, PINCHY bout, FORK slot counts 3 6 [(3, 1), (4, 4)]
+FORK bout, PINCHY bout, FORK slot counts 10 12 [(2, 2), (3, 2)]
+FORK bout, PINCHY bout, FORK slot counts 15 17 [(2, 4), (3, 6)]
+FORK bout, PINCHY bout, FORK slot counts 20 22 [(2, 3), (3, 4)]
+strict links blocks inconsistent losses 145 20 5 26
+strict FORK nonfocal links blocks inconsistent losses 128 18 5 26
+FORK nonfocal to PINCHY slot 1 52
+FORK bout, PINCHY bout, FORK slot counts 3 6 [(3, 1), (4, 4)]
+FORK bout, PINCHY bout, FORK slot counts 10 12 [(2, 2), (3, 2)]
+FORK bout, PINCHY bout, FORK slot counts 15 17 [(2, 3), (3, 6)]
+FORK bout, PINCHY bout, FORK slot counts 20 22 [(2, 3), (3, 4)]
+external links blocks inconsistent losses 145 20 5 26
+external FORK nonfocal links blocks inconsistent losses 128 18 5 26
+FORK nonfocal to PINCHY slot 1 52
+FORK bout, PINCHY bout, FORK slot counts 3 6 [(3, 1), (4, 4)]
+FORK bout, PINCHY bout, FORK slot counts 10 12 [(2, 2), (3, 2)]
+FORK bout, PINCHY bout, FORK slot counts 15 17 [(2, 3), (3, 6)]
+FORK bout, PINCHY bout, FORK slot counts 20 22 [(2, 3), (3, 4)]
+sw091a sw091b raw, mode 88 -2000
+strict external clock passed failed unavailable 38 0 0
+base links blocks inconsistent losses 60 7 0 0
+unique links blocks inconsistent losses 39 7 0 0
+strict links blocks inconsistent losses 38 7 0 0
+external links blocks inconsistent losses 38 7 0 0
+sw100a sw100b raw, mode 2 None
+sw106a sw106b raw, mode 0 None
+sw114a sw114b raw, mode 0 None
+sw119a sw119b raw, mode 77 -1870
+strict external clock passed failed unavailable 66 0 0
+base links blocks inconsistent losses 75 8 1 1
+unique links blocks inconsistent losses 72 8 1 1
+strict links blocks inconsistent losses 66 8 0 0
+external links blocks inconsistent losses 66 8 0 0
+sw133a sw133b raw, mode 9 -109
+strict external clock passed failed unavailable 0 3 6
+base links blocks inconsistent losses 9 2 0 0
+unique links blocks inconsistent losses 9 2 0 0
+strict links blocks inconsistent losses 9 2 0 0
+external links blocks inconsistent losses 0 0 0 0

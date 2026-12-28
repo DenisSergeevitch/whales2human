@@ -37,7 +37,7 @@ In the development season the common course seemed to swing within a visit: whal
 ## What stays open
 
 - **Tides inside the ocean** can lose their phase within days, and this test would miss them. The second prediction looked for them and found none, but it is weak.
-- **Daily tides**, as above.
+- **Daily tides**, as above. *Closed on 26 December 2026:* whales of different years at the same phase of the daily tides do not swim alike, −0.001 (−0.038 to 0.032) and +0.010 (−0.034 to 0.049), beside +0.23 for whales of one recording ([page](../../discoveries/way-of-the-place.md)).
 - **Slow currents** and those made by wind were compared with an ocean model in [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522). They are far too weak in 2017-2018 and unlikely in 2019-2020.
 - **Food or a slope that all whales follow** is untouched. A common course is still a shared situation and no evidence that one whale listens to another.
 

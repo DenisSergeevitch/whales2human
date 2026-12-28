@@ -1,0 +1,9 @@
+# Does earlier visibility transfer to events without a wide comparison?
+
+27 December 2026 · @alitsvin with Codex · T-3563 / #3833. After the matched-event result, freeze the [visibility rule](history-plan.md) and [primary projections](plan.md). The same exports and their overall counts are familiar. No fresh field sample, named source or listener response.
+
+Use every event returned by the parent opportunities generator whose mode M coverage contains a close receiver and no wide receiver. Do not remove receivers to manufacture eligibility. Keep close receivers only. In each window represented on exactly one train list compare earlier visibility (5–15 s back) with earlier remote arrival and local level on the decided subset. Repeat with later visibility as a control, restricting to common decisions for the time-direction comparison. Use the same event then evening weights as before and report counts, abstentions, evening omissions and the number of predicted train changes within a train pair and receiver as in the paired test.
+
+Report all close-only events. For the main transfer test exclude all ten-minute UTC blocks (integer minute midpoint timestamp divided by 600, floor) represented by any of the original 230 matched events, across sites. Require at least three evenings each with ten or more decided events in this disjoint panel. Expect earlier visibility to exceed half and earlier arrival in the equal-evening mean overall and after every evening omission. Fail on any reversal, abstain on inadequate data. Also report support excluding any previously used evening. This separates export blocks only. Full-minute tracking, printed delays and later flanks prevent online forecasting.
+
+Independent checks cover reconstruction, temporal overlap, changes within train pairs and sensitivity to the receiver subset. No raw marks or local identifiers.

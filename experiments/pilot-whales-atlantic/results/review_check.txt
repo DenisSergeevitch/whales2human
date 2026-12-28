@@ -1,0 +1,33 @@
+  SpermWhale: 2 entries "Inf", taken as not recorded
+1. The planned numbers, recounted
+visits 8029, one piece only 2203, 6 h or longer 1174, left 4652
+{'mirror, no sperm whale before': 3312, 'mirror, not recorded': 2, 'mirror, too few days': 441, 'after, no sperm whale before': 3296, 'after, not recorded': 2, 'after, too few days': 431}
+planned: visits 923, mirror 897; missing -0.0276 (-0.116 to +0.057), mirror +0.0167 (-0.061 to +0.089), after minus mirror -0.0443 (90% -0.134 to +0.048); weeks 154; before: real 0.343, comparison 0.332
+by recorder {'WAT_HZ': (177, -0.045), 'WAT_OC': (99, -0.047), 'WAT_NC': (116, -0.123), 'WAT_BC': (99, -0.048), 'WAT_WC': (98, 0.147), 'NFC': (162, 0.021), 'HAT': (142, -0.025), 'WAT_GS': (17, -0.627), 'WAT_BP': (2, 1.0), 'WAT_BS': (4, 0.064), 'JAX': (7, 0.299)}
+without one recorder [-0.042, -0.038, -0.028, -0.028, -0.028, -0.028, -0.026, -0.026, -0.025, -0.023, -0.011]
+no sperm whale before: visits 3024, mirror 3062; missing -0.0002 (-0.125 to +0.115), mirror -0.0544 (-0.182 to +0.071), after minus mirror +0.0542 (90% -0.072 to +0.176); weeks 158; before: real 0.000, comparison 0.000
+all visits: visits 3947, mirror 3959; missing -0.0191 (-0.090 to +0.051), mirror -0.0049 (-0.070 to +0.061), after minus mirror -0.0142 (90% -0.096 to +0.064); weeks 158; before: real 0.080, comparison 0.078
+number of clicks: visits 923, mirror 897; missing -0.1455 (-0.391 to +0.075), mirror +0.0427 (-0.153 to +0.213), after minus mirror -0.1882 (90% -0.404 to +0.037); weeks 154; before: real 0.343, comparison 0.332
+share of drawn weeks with a loss of 12.4% or more 0.0000, of 6.2% 0.018
+2. How close was the start? Comparison times also held to the same share of pieces in the 2 h before
+within 0.125: visits 714, mirror 702; missing -0.0388 (-0.131 to +0.054), mirror +0.0002 (-0.085 to +0.080), after minus mirror -0.0390 (90% -0.140 to +0.068); weeks 150; before: real 0.308, comparison 0.306
+within 0.0625: visits 536, mirror 526; missing -0.0423 (-0.147 to +0.053), mirror -0.0349 (-0.141 to +0.066), after minus mirror -0.0074 (90% -0.125 to +0.109); weeks 145; before: real 0.298, comparison 0.297
+3. Smallest counts written in the tables, and what a floor on them does
+  sperm: smallest 16.650, 1, 5, 50% points [ 41.3  50.6 141.7]
+  pilot: smallest 9.250, 1, 5, 50% points [ 32.6  43.1 214.7]
+  visits from pieces with at least 50 pilot whale clicks (weaker ones still bar comparison times): visits 844, mirror 845; missing -0.0176 (-0.105 to +0.071), mirror -0.0102 (-0.094 to +0.070), after minus mirror -0.0074 (90% -0.105 to +0.089); weeks 153; before: real 0.352, comparison 0.342
+  visits from pieces with at least 100 pilot whale clicks (weaker ones still bar comparison times): visits 752, mirror 758; missing -0.0476 (-0.136 to +0.044), mirror -0.0131 (-0.089 to +0.063), after minus mirror -0.0344 (90% -0.120 to +0.051); weeks 153; before: real 0.357, comparison 0.350
+  a sperm whale piece needs at least 50 clicks: visits 887, mirror 861; missing -0.0236 (-0.115 to +0.062), mirror +0.0076 (-0.076 to +0.086), after minus mirror -0.0312 (90% -0.128 to +0.064); weeks 154; before: real 0.341, comparison 0.332
+  a sperm whale piece needs at least 100 clicks: visits 621, mirror 604; missing -0.0626 (-0.176 to +0.057), mirror +0.0017 (-0.107 to +0.106), after minus mirror -0.0643 (90% -0.188 to +0.061); weeks 146; before: real 0.288, comparison 0.282
+  a sperm whale piece needs at least 200 clicks: visits 360, mirror 360; missing -0.0412 (-0.222 to +0.136), mirror +0.0246 (-0.157 to +0.190), after minus mirror -0.0658 (90% -0.270 to +0.147); weeks 136; before: real 0.264, comparison 0.243
+4. The same visits pretended whole days earlier or later (planned rule, real pilot whale times still barred from comparison)
+  -48 h: visits 900, mirror 899; missing +0.0120 (-0.071 to +0.094), mirror -0.0650 (-0.149 to +0.010), after minus mirror +0.0770 (90% -0.020 to +0.179); weeks 154; before: real 0.345, comparison 0.334
+  -24 h: visits 890, mirror 921; missing +0.0228 (-0.054 to +0.107), mirror +0.0068 (-0.071 to +0.082), after minus mirror +0.0160 (90% -0.072 to +0.109); weeks 153; before: real 0.342, comparison 0.334
+  +24 h: visits 896, mirror 946; missing +0.0048 (-0.080 to +0.088), mirror +0.0422 (-0.046 to +0.129), after minus mirror -0.0374 (90% -0.122 to +0.046); weeks 154; before: real 0.325, comparison 0.326
+  +48 h: visits 880, mirror 894; missing -0.0209 (-0.090 to +0.050), mirror +0.0686 (-0.011 to +0.147), after minus mirror -0.0895 (90% -0.166 to -0.008); weeks 154; before: real 0.334, comparison 0.329
+5. Do the two seas agree? From the ranges, as in the plan
+  difference -0.152, z -2.32, two-sided p 0.021; pooled +0.041
+6. Which recorders? The makers of the table call the pilot whale clicks at Heezen (HZ) an anomaly, perhaps another kind (Cohen and others 2022), and find the type mainly from BC to HAT
+  without HZ: visits 746, mirror 728; missing -0.0234 (-0.114 to +0.068), mirror +0.0331 (-0.044 to +0.107), after minus mirror -0.0565 (90% -0.151 to +0.037); weeks 153; before: real 0.340, comparison 0.329
+  BC, WC, NFC and HAT: visits 501, mirror 488; missing +0.0106 (-0.098 to +0.114), mirror +0.0438 (-0.065 to +0.148), after minus mirror -0.0333 (90% -0.141 to +0.070); weeks 138; before: real 0.323, comparison 0.315
+  HZ alone: visits 177, mirror 169; missing -0.0450 (-0.223 to +0.135), mirror -0.0540 (-0.262 to +0.136), after minus mirror +0.0090 (90% -0.218 to +0.236); weeks 97; before: real 0.354, comparison 0.341

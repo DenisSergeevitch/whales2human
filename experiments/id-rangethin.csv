@@ -1,0 +1,11 @@
+mic,sequence,rivals,passing,absent_subsets,false_declarations,single_removals_with_false_pick
+A,2,2,0,4,0,
+A,6,2,0,4,0,
+A,7,2,0,4,0,
+B,0,2,1,4,2,0
+B,1,4,1,16,8,1 3 4
+B,2,2,0,4,0,
+E,2,2,0,4,0,
+F,0,4,2,16,8,1 4
+F,1,5,1,32,16,0 2 3 5
+F,2,2,2,4,2,0 1

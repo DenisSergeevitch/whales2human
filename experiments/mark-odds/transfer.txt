@@ -1,0 +1,48 @@
+train training date sampled_W sampled_C
+train isolated sw061b 67 67
+train isolated sw078a 228 489
+train isolated sw085a 267 554
+train isolated sw090a 362 630
+train isolated sw091b 446 732
+train isolated sw097a 464 774
+train isolated sw100b 468 791
+train isolated sw103a 489 841
+train isolated sw115b 512 902
+train isolated sw134a 516 927
+arm training subset joined n C sum_p log_end zero_W zero_C
+arm isolated combined 1 249 93 136.028145 18.2199540 57 0
+arm isolated combined 0 518 308 303.873739 -19.2463716 194 0
+arm isolated 2015 1 232 85 128.689292 19.5497090 56 0
+arm isolated 2015 0 486 290 285.572879 -18.1693461 189 0
+arm isolated 2016 1 17 8 7.338853 -1.3297550 1 0
+arm isolated 2016 0 32 18 18.300860 -1.0770255 5 0
+date_signs isolated 1 +++++++-+- 8
+date_signs isolated 0 +------+-- 2
+profile isolated one 11.7677653 129025.5
+profile isolated date -2.3923487 0.09141473
+adaptive_shift isolated 0 -9.4581968 7.80472e-05
+adaptive_shift isolated 1 1.4150274 4.116599
+train all sw061b 100 112
+train all sw078a 505 971
+train all sw085a 575 1083
+train all sw090a 774 1307
+train all sw091b 908 1498
+train all sw097a 956 1572
+train all sw100b 971 1600
+train all sw103a 1026 1718
+train all sw115b 1073 1805
+train all sw134a 1080 1843
+arm training subset joined n C sum_p log_end zero_W zero_C
+arm all combined 1 249 93 128.679128 13.1051356 30 0
+arm all combined 0 518 308 288.300523 -30.6943129 135 0
+arm all 2015 1 232 85 121.609299 14.6397268 30 0
+arm all 2015 0 486 290 270.664970 -29.0218213 134 0
+arm all 2016 1 17 8 7.069828 -1.5345912 0 0
+arm all 2016 0 32 18 17.635553 -1.6724917 1 0
+date_signs all 1 ++++-++-+- 7
+date_signs all 0 -------+-- 1
+profile all one 12.0524194 171513.9
+profile all date 1.1650197 3.205986
+adaptive_shift all 0 -8.1149225 0.0002990432
+adaptive_shift all 1 2.6830635 14.62984
+training prediction False

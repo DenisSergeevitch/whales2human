@@ -81,6 +81,26 @@ def compare(rows):
     return s, s0.mean(), (1 + (s0 <= s).sum()) / (1 + len(s0))
 
 
+def fitted(start, length, free, n, rng):
+    """Uniform orders subject to a gap before each next fixed start.
+
+    The longest remaining hunt picks first. Every shorter hunt can use any
+    slot it could pick, so this choice leaves the same number of completions.
+    """
+    order = np.tile(np.arange(len(start)), (n, 1))
+    room = np.diff(start)[free] - cs.SILENCE + 1e-6
+    vacant = np.ones((n, len(free)), bool)
+    rows = np.arange(n)
+    for dive in free[np.argsort(-length[free], kind="stable")]:
+        allowed = vacant & (room >= length[dive])
+        if not allowed.any(axis=1).all():
+            raise ValueError("no admissible slot for a hunt")
+        place = np.where(allowed, rng.random(vacant.shape), -1).argmax(axis=1)
+        order[rows, free[place]] = dive
+        vacant[rows, place] = False
+    return order
+
+
 class Deals:
     """One date with each whale's complete hunting dives in another order on its true dive starts: nobody can respond.
 
@@ -88,7 +108,8 @@ class Deals:
     row per world, naming the dive that comes at each start."""
 
     def __init__(self, date, groups, pool, bias):
-        self.groups, self.pool, self.bias, self.whale, self.start, self.free = groups, pool, bias, [], {}, {}
+        self.groups, self.pool, self.bias = groups, pool, bias
+        self.whale, self.start, self.free, self.dives = [], {}, {}, {}
         doubt = {}
         for number, g in enumerate(groups):
             self.whale.append([])
@@ -104,6 +125,7 @@ class Deals:
                     start=w.start, length=length, alive=alive, stops=w.stops, seen=w.seen_start, deep=w.last_depth >= 100,
                     sure=sure, blocked=cs.beside(when, twice) | (when < quiet),
                     low=low, high=high, quiet=quiet))
+                self.dives[tag] = w.start, length
                 self.start[tag], self.free[tag] = np.arange(len(w.start)), np.flatnonzero(w.whole & (w.end >= quiet))
 
     def cases(self, order, shift, near=0, far=np.inf):
@@ -136,12 +158,10 @@ class Deals:
         return {k: v[None] for k, v in self.start.items()}
 
     def worlds(self, n, rng, **how):
-        """n orders that keep three cases, and their means at the true clock."""
+        """n orders that keep the required case count, and their means at the true clock."""
         kept, means = [], np.zeros(0)
         while len(means) < n:
-            order = {k: np.tile(v, (n, 1)) for k, v in self.start.items()}
-            for k, v in self.free.items():
-                order[k][:, v] = rng.permuted(np.tile(v, (n, 1)), axis=1)
+            order = {k: fitted(*self.dives[k], free, n, rng) for k, free in self.free.items()}
             m = self.true(order, **how)
             kept.append({k: v[~np.isnan(m)] for k, v in order.items()})
             means = np.r_[means, m[~np.isnan(m)]]
@@ -163,7 +183,7 @@ class Deals:
 
 
 def dealt(pool, bias, groups, tables):
-    print("each whale's own dives in random order on its true dive starts, so that nobody can respond")
+    print("each whale's own dives in random order on its true dive starts, each ending at least 480 s before the next run")
     rng, deck = np.random.default_rng(12), {d: Deals(d, groups[d], pool, bias) for d in SETS["both sets"]}
     for d, x in deck.items():
         assert np.isclose(x.true(x.real())[0], cs.true_cases(groups[d], tables[d]).mean()), "the real order must give the score"
@@ -198,6 +218,28 @@ def dealt(pool, bias, groups, tables):
           f"{np.mean(effect <= here):.1%}")
 
 
+def shortest(dates, groups, tables, length, **how):
+    """One uniform choice per listener dive, shared by all its eligible stops."""
+    dives = {}
+    for date in dates:
+        for g, t, x in zip(groups[date], tables[date], length[date]):
+            for i, dive, column, _, ok in find(g, t, TRUE[len(g.tags)], **how):
+                for d, a in zip(dive[ok], column[ok]):
+                    options = x[i][:, a]
+                    if np.isfinite(options).sum() > 1:
+                        dives.setdefault((date, g.tags[i], d), []).append(options)
+    observed, cases, mass = 0, 0, np.array([1.])
+    for (_, _, d), stops in dives.items():
+        values = np.stack(stops)
+        eligible = np.isfinite(values).all(axis=0)
+        hits = (values == np.nanmin(values, axis=1, keepdims=True)).sum(axis=0)
+        assert eligible[d], "the actual listener dive must qualify at every retained stop"
+        observed += hits[d]
+        cases += len(stops)
+        mass = np.convolve(mass, np.bincount(hits[eligible]) / eligible.sum())
+    return observed, cases, len(dives), mass @ np.arange(len(mass)), mass[observed:].sum()
+
+
 def own(groups, tables):
     print("same whale, same minute: the dive with the stop against its other dives still going, if it has one")
     rng, others = np.random.default_rng(6), {d: joined(gs, tables[d]) for d, gs in groups.items()}
@@ -211,19 +253,11 @@ def own(groups, tables):
                 s, _, p = compare(rows)
                 print(f"    {name:23s} {label:26s} {len(rows)} dates {sum(r[2] for r in rows):2d} cases  "
                       f"effect {s:+.2f}  p {p:.3f}")
-    print("listeners whose dive is the shortest of all their dives that lasted to that minute (two or more)")
+    print("shortest among eligible dives still going, one draw per listener dive")
     for name, dates in SETS.items():
         for label, how in APART.items():
-            shortest, chance = [], []
-            for g, t, x in (y for d in dates for y in zip(groups[d], tables[d], length[d])):
-                for i, dive, c, _, ok in find(g, t, TRUE[len(g.tags)], **how):
-                    for d, a in zip(dive[ok], c[ok]):
-                        if (n := (~np.isnan(x[i][:, a])).sum()) > 1:
-                            shortest.append(x[i][d, a] == np.nanmin(x[i][:, a]))
-                            chance.append(1 / n)
-            k = (rng.random((99999, len(chance))) < chance).sum(1)
-            print(f"  {name:23s} {label:26s} {sum(shortest)} of {len(shortest)}, expected {sum(chance):.1f}, "
-                  f"p {(1 + (k >= sum(shortest)).sum()) / 100000:.3f}")
+            hits, n, dives, expected, p = shortest(dates, groups, tables, length, **how)
+            print(f"  {name:23s} {label:26s} {hits} of {n} stops on {dives} dives, expected {expected:.2f}, p {p:.5f}")
     print("listeners that end within 130 s, against the lengths of their other dives (three or more still going)")
     for name, dates in SETS.items():
         seen = expected = cases = 0

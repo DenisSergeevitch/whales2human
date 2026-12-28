@@ -31,7 +31,7 @@ The first row would read "does not transfer" if the calls were real. False calls
 **A second look, exploratory.** Three new judges, two per picture, saw all 496 loud calls (four clicks or more, 18 dB or more, a clear spacing) and all 187 runs of the third question. Both accepted 101 calls and 40 runs, and none of 40 sham groups. In the pictures the false ones look like dolphin click trains, noise of instruments and pieces cut from longer trains. We did not count these kinds.
 
 - **Joining and order.** Among the accepted calls there are 3 joins against 6 waits and three pairs of a run and a coda. Too few for any answer.
-- **The W01 rule.** The gain of 8.0 right forecasts comes from pieces that no judge accepted: 7.5 from those, 1.0 where the judges differ and −0.5 from accepted runs, of which only two could be matched. So this table shows how a program cuts trains of clicks, not how whales end runs. It says nothing against W01 on annotated calls. It does show that its rival, the cutting, has to be checked wherever a program makes the calls.
+- **The W01 rule.** The gain of 8.0 right forecasts comes from pieces that no judge accepted: 7.5 from those, 1.0 where the judges differ and −0.5 from accepted runs, of which only two could be matched. So this table shows how a program cuts trains of clicks, not how whales end runs. It says nothing against W01 on annotated calls. It does show that its rival, the cutting, has to be checked wherever a program makes the calls. A later test did that in the same sea with clicks that a reader, again a program, assigns to one caller: 795 of 846 right when read afterwards and 767 of 918 at the moment itself, where the forecast stays open ([T-3250](../../discoveries/own-clicks.md)).
 
 ## What is in the 82 codas
 

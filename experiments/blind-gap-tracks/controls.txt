@@ -1,0 +1,58 @@
+post-score union screen, other line, alert, surviving either veto, exact
+review 061b 384 383 union False alert False kept False exact False
+review 085a 1942 1941 union False alert False kept False exact False
+review 090a 2245 2246 union False alert False kept False exact False
+review 090a 2250 2251 union False alert False kept False exact False
+review 103a 3111 3112 union False alert True kept True exact True
+review 103a 3132 3131 union False alert True kept True exact False
+review 106a 3297 3298 union False alert False kept False exact False
+union / alert / vetoed by labels / vetoed by union / kept / kept exact 0 57 0 0 57 27
+drop-one, pairs, variants, exact local constant odd-even 110 900 285 154 103
+by pair exact, partial 0.32221 0.17312 0.11714 0.81442 0.74521 0.73148
+worst drop per pair 0.00000 0.00000 0.00000 0.60319 0.56010 0.55387
+post-score union screen, other line, alert, surviving either veto, exact
+union / alert / vetoed by labels / vetoed by union / kept / kept exact 0 3 0 0 3 0
+drop-one, pairs, variants, exact local constant odd-even 6 54 2 1 4
+by pair exact, partial 0.03704 0.02083 0.07037 0.68476 0.67722 0.67824
+worst drop per pair 0.00000 0.00000 0.00000 0.52874 0.52874 0.52874
+rounded collision in isolated row 085a 1843
+rounded collision in isolated row 115b 3462
+S19A isolated flag 061b 550 0101100 True union veto False
+S19A isolated flag 106a 3231 010101000 True union veto False
+S19A isolated flag 115b 3491 0101010 True union veto False
+S19A isolated days total possible alerts after-label after-both 14 224 131 3 3 3
+S01 noise=None flag 2010-03-18 562 0101010 False union veto True
+S01 noise=None flag 2005-02-18 946 000111 True union veto False
+S01 noise=None flag 2008-05-04 2014 010101010 True union veto False
+S01 noise=None flag 2010-03-30 2302 01010100 True union veto False
+S01 noise=None flag 2010-03-12 3073 0101010 True union veto False
+S01 noise=None flag 2010-03-12 3074 0101010 True union veto False
+S01 noise=None flag 2010-04-14 3144 010101011 True union veto False
+S01 noise=None flag 2009-02-16 3354 011010 True union veto False
+S01 noise=None flag 2010-01-22 3940 010101 True union veto False
+S01 noise=None days total possible alerts after-label after-both 62 990 521 9 8 8
+S01 noise=True flag 2009-02-16 3354 011010 True union veto False
+S01 noise=True days total possible alerts after-label after-both 25 112 8 1 1 1
+S01 noise=False flag 2010-03-18 562 0101010 False union veto True
+S01 noise=False flag 2005-02-18 946 000111 True union veto False
+S01 noise=False flag 2008-05-04 2014 010101010 True union veto False
+S01 noise=False flag 2010-03-30 2302 01010100 True union veto False
+S01 noise=False flag 2010-03-12 3073 0101010 True union veto False
+S01 noise=False flag 2010-03-12 3074 0101010 True union veto False
+S01 noise=False flag 2010-04-14 3144 010101011 True union veto False
+S01 noise=False flag 2010-01-22 3940 010101 True union veto False
+S01 noise=False days total possible alerts after-label after-both 61 878 513 8 7 7
+historical anchors and days 3195 78
+arm rate lost total eligible union alert labelVeto unionVeto kept days dateMeanUnion
+different 100 0 19170 11120 34 4300 7 8 4287 78 0.006626
+different 100 3 9585 5718 10 1517 4 2 1511 78 0.003886
+different 100 5 9585 5402 24 2783 3 6 2776 78 0.010392
+different 101 0 19170 11047 18 4322 9 6 4311 78 0.003951
+different 101 3 9585 5702 1 1549 4 0 1545 78 0.000285
+different 101 5 9585 5345 17 2773 5 6 2766 78 0.009891
+same 100 0 19170 14999 14999 3675 2683 3675 0 78 1.000000
+same 100 3 9585 7631 7631 603 28 603 0 78 1.000000
+same 100 5 9585 7368 7368 3072 2655 3072 0 78 1.000000
+same 101 0 19170 14447 2862 3553 546 938 2590 78 0.382465
+same 101 3 9585 7386 1477 634 15 392 234 78 0.380556
+same 101 5 9585 7061 1385 2919 531 546 2356 78 0.383655

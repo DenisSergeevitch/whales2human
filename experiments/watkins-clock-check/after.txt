@@ -1,0 +1,11 @@
+1-2 first second to last including empty 1400 median 1.0 max 176 max bins 1 at 597 176 median occupied only 4
+1-2 early n 5 source codes 5 delay range ms -41.000 41.477 dB -4.3 6.4
+3-4 anchor n 5 source codes 2 delay range ms 4.830 5.027 dB 24.7 24.9
+1-2 later n 5 source codes 1 delay range ms -10.025 -9.959 dB 23.7 24.4
+early 1-2 delays ms 41.477 28.714 -41.000 -7.820 5.616
+3-4 minus later 1-2 ms 11.28000 14.64000 11.30000 11.34000 14.61000
+later minus 3-4 cumulative offsets ms 0.00000 -3.36000 -0.02000 -0.06000 -3.33000
+max error vs catalogue bounded in ms 2.86000 3.86000
+necessarily miss 1 ms 2 necessarily fit 1 ms 2 plus the start
+original 1-2 kept/total 19 47 shared 39 19840134 on 1-2,3-4 True True
+corrected 1-2 kept/total 19 46 shared 38 19840134 on 1-2,3-4 False True

@@ -1,0 +1,14 @@
+Blake Escarpment: 4032 forecasts in 770 recordings
+  way of the neighbours, beside its own drift and a turn         +0.380 (+0.243 to +0.518)  p 0.0001  61 units worth 10.8
+    a turn (spin), beside its own drift and the way              -0.162 (-0.273 to -0.052)  p 0.0083  61 units worth 11.4
+    way, beside its own drift only                               +0.277 (+0.160 to +0.394)  p 0.0003  61 units worth 12.4
+    way, beside whales of earlier recordings too                 +0.262 (+0.137 to +0.387)  p 0.0009  61 units worth 11.0
+    way, beside one pooled way too                               +0.099 (-0.045 to +0.242)  p 0.1557  61 units worth 10.7
+    less squared error than its own drift, numbers of Blake      +1.6% (+0.4 to +2.8)
+    only if all neighbours are on the other side (325), no turn  +0.482 (+0.048 to +0.915)  p 0.0333  26 units worth 9.5
+    runs of dates as units                                       +0.380 (+0.264 to +0.497)  p 0.0001  53 units worth 7.6
+    without the week Blake Escarpment 2018-48                    +0.353 (+0.199 to +0.508)  p 0.0005  60 units worth 10.5
+    every week alike                                             +0.361 (-0.067 to +0.789)  p 0.0940  61 units worth 21.3
+    neighbours of other days instead                             mean +0.009, 3827 forecasts, middle 95% -0.068 to +0.089
+    neighbours of another recording of the day instead           mean +0.124, 3596 forecasts, middle 95% +0.019 to +0.209
+  last and long alone [0.113 0.269]  last, long, way, spin [ 0.111  0.24   0.38  -0.162]

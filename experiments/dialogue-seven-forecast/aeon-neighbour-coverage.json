@@ -1,0 +1,196 @@
+{
+  "checked": {
+    "sql_checked_stages": 6,
+    "sql_focal_keys": 385,
+    "sql_strict_keys": 29
+  },
+  "focal_separated": {
+    "test": {
+      "candidates": {
+        "2": 3
+      },
+      "dates": 2,
+      "deployments": [
+        "AMAR370"
+      ],
+      "recordings": 2,
+      "rows": 3,
+      "weeks": 2
+    },
+    "train": {
+      "candidates": {
+        "2": 82,
+        "3": 13,
+        "4": 4
+      },
+      "dates": 29,
+      "deployments": [
+        "AMAR504",
+        "AMAR511",
+        "AMAR696",
+        "AMAR700",
+        "AMAR929"
+      ],
+      "recordings": 49,
+      "rows": 99,
+      "weeks": 22
+    }
+  },
+  "margin": {
+    "test": {
+      "candidates": {
+        "2": 3
+      },
+      "dates": 2,
+      "deployments": [
+        "AMAR370"
+      ],
+      "recordings": 2,
+      "rows": 3,
+      "weeks": 2
+    },
+    "train": {
+      "candidates": {
+        "2": 64,
+        "3": 7
+      },
+      "dates": 22,
+      "deployments": [
+        "AMAR504",
+        "AMAR511",
+        "AMAR700",
+        "AMAR929"
+      ],
+      "recordings": 33,
+      "rows": 71,
+      "weeks": 19
+    }
+  },
+  "mutually_separated": {
+    "test": {
+      "candidates": {
+        "2": 3
+      },
+      "dates": 2,
+      "deployments": [
+        "AMAR370"
+      ],
+      "recordings": 2,
+      "rows": 3,
+      "weeks": 2
+    },
+    "train": {
+      "candidates": {
+        "2": 72,
+        "3": 7
+      },
+      "dates": 22,
+      "deployments": [
+        "AMAR504",
+        "AMAR511",
+        "AMAR700",
+        "AMAR929"
+      ],
+      "recordings": 34,
+      "rows": 79,
+      "weeks": 19
+    }
+  },
+  "no_angle": {
+    "test": {
+      "candidates": {
+        "2": 46,
+        "3": 11
+      },
+      "dates": 22,
+      "deployments": [
+        "AMAR370",
+        "AMAR504",
+        "AMAR507"
+      ],
+      "recordings": 31,
+      "rows": 57,
+      "weeks": 11
+    },
+    "train": {
+      "candidates": {
+        "2": 261,
+        "3": 53,
+        "4": 14
+      },
+      "dates": 70,
+      "deployments": [
+        "AMAR504",
+        "AMAR509",
+        "AMAR511",
+        "AMAR679",
+        "AMAR696",
+        "AMAR700",
+        "AMAR929"
+      ],
+      "recordings": 149,
+      "rows": 328,
+      "weeks": 36
+    }
+  },
+  "quarantined": 0,
+  "scores": 0,
+  "strict": {
+    "test": {
+      "candidates": {},
+      "dates": 0,
+      "deployments": [],
+      "recordings": 0,
+      "rows": 0,
+      "weeks": 0
+    },
+    "train": {
+      "candidates": {
+        "2": 29
+      },
+      "dates": 9,
+      "deployments": [
+        "AMAR504",
+        "AMAR511",
+        "AMAR700",
+        "AMAR929"
+      ],
+      "recordings": 12,
+      "rows": 29,
+      "weeks": 8
+    }
+  },
+  "two_centers": {
+    "test": {
+      "candidates": {
+        "2": 9
+      },
+      "dates": 5,
+      "deployments": [
+        "AMAR370",
+        "AMAR507"
+      ],
+      "recordings": 7,
+      "rows": 9,
+      "weeks": 4
+    },
+    "train": {
+      "candidates": {
+        "2": 115,
+        "3": 20,
+        "4": 8
+      },
+      "dates": 36,
+      "deployments": [
+        "AMAR504",
+        "AMAR511",
+        "AMAR696",
+        "AMAR700",
+        "AMAR929"
+      ],
+      "recordings": 63,
+      "rows": 143,
+      "weeks": 24
+    }
+  }
+}

@@ -1,0 +1,12 @@
+The real slope is -2.30%. Its upper end reaches 0 when the seas make -1.21% or more
+base: without a link -0.04% (0.08), distance 0.048, likeness +0.68; found 72% of the faster half and 74% of the slower, -0.28% more for each 1% of pace
+everything shared: without a link -0.12% (0.07), distance 0.049, likeness +0.80; found 73% of the faster half and 73% of the slower, -0.01% more for each 1% of pace
+everything shared, for days: without a link -0.07% (0.17), distance 0.049, likeness +0.75; found 74% of the faster half and 73% of the slower, 0.22% more for each 1% of pace
+much slower whales: without a link +0.03% (0.18), distance 0.047, likeness +0.74; found 73% of the faster half and 74% of the slower, -0.11% more for each 1% of pace
+half as many whales again, unfound or not: without a link -0.06% (0.07), distance 0.150, likeness +0.69; found 72% of the faster half and 73% of the slower, -0.24% more for each 1% of pace
+twice the clicks missed: without a link +0.18% (0.07), distance 0.197, likeness +0.25; found 68% of the faster half and 70% of the slower, -0.36% more for each 1% of pace
+three times the clicks missed: without a link +1.38% (0.12), distance 0.261, likeness +0.04; found 57% of the faster half and 56% of the slower, 0.32% more for each 1% of pace
+all of it: shared for days, slower, extra 0.5, twice missed: without a link -0.82% (0.20), distance 0.283, likeness +0.56; found 68% of the faster half and 67% of the slower, 0.12% more for each 1% of pace
+Real slope, files or whales left out
+   without files with one or two whales: -2.2% (-3.8 to -0.8), 857 whales
+   without files with 12 whales or more: -2.3% (-4.4 to -0.1), 319 whales

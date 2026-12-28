@@ -1,0 +1,16 @@
+100 tiny cases matched unrestricted enumeration
+all outer limits over subsets under primary rule
+min -0.1355112260 pairs 1799 later 488
+max +0.5478789231 pairs 1963 later 522
+  tighter geometry: 1244 pairs, 367 later, 35 days
+    score +0.178081 (+0.073289, +0.398159), 0 undefined
+without two dates outer limits over subsets under primary rule
+min -0.0905110681 pairs 205 later 156
+max +0.5656882225 pairs 236 later 173
+  tighter geometry: 125 pairs, 100 later, 33 days
+    score +0.224393 (-0.016009, +0.478729), 0 undefined
+hour and place outer limits over subsets under primary rule
+min -0.1164220662 pairs 966 later 312
+max +0.5073321384 pairs 1014 later 321
+  tighter geometry: 665 pairs, 217 later, 25 days
+    score +0.197309 (+0.115478, +0.449089), 0 undefined

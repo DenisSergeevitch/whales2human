@@ -1,0 +1,13 @@
+1382 new calls, 1265 of the same kind here, 117 not a call here; 2120 readable calls in all
+
+first question: 59 deep callers with a known way, 2 without a look, 4 struck out
+  fast {'down': 2, 'level': 25, 'up': 12}
+  slower {'level': 8, 'down': 1, 'up': 5}
+  fast 5% (at most 27%) in 12 encounters, slower 7%, difference at least -17%: no tie
+
+second question, votes by lot (35 calls passed over that nobody looked at)
+  fast {'no echo': 72, 'down': 1, 'level': 4, 'cannot tell': 4, 'up': 4} of 85
+  slower {'no echo': 62, 'cannot tell': 3, 'down': 1, 'up': 1} of 67
+  p = 0.81, S = 0.31, at most 46% of fast callers go down: does not carry over
+
+BOTH, by the second program: does not carry over

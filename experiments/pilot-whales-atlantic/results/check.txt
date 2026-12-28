@@ -1,0 +1,23 @@
+HZ after: scored 177, {'no sperm whale': 243, 'too few days': 11}, seen 49.583, expected 47.448
+HZ mirror: scored 169, {'no sperm whale': 250, 'too few days': 12}, seen 48.958, expected 46.451
+OC after: scored 99, {'no sperm whale': 97, 'too few days': 3}, seen 30.625, expected 29.260
+OC mirror: scored 90, {'no sperm whale': 102, 'too few days': 7}, seen 26.250, expected 25.489
+NC after: scored 116, {'no sperm whale': 155}, seen 40.500, expected 36.065
+NC mirror: scored 122, {'no sperm whale': 148, 'too few days': 1}, seen 39.958, expected 42.127
+BC after: scored 99, {'no sperm whale': 287, 'too few days': 32}, seen 22.333, expected 21.316
+BC mirror: scored 91, {'no sperm whale': 296, 'too few days': 31}, seen 22.708, expected 21.784
+WC after: scored 98, {'no sperm whale': 585, 'too few days': 101, 'not recorded': 1}, seen 15.458, expected 18.113
+WC mirror: scored 109, {'no sperm whale': 591, 'too few days': 84, 'not recorded': 1}, seen 19.417, expected 18.797
+NFC after: scored 162, {'no sperm whale': 733, 'too few days': 147}, seen 41.583, expected 42.493
+NFC mirror: scored 156, {'no sperm whale': 725, 'too few days': 161}, seen 37.542, expected 44.111
+HAT after: scored 142, {'too few days': 90, 'no sperm whale': 398, 'not recorded': 1}, seen 48.750, expected 47.499
+HAT mirror: scored 132, {'no sperm whale': 391, 'too few days': 107, 'not recorded': 1}, seen 45.167, expected 45.776
+GS after: scored 17, {'no sperm whale': 288, 'too few days': 20}, seen 1.000, expected 0.614
+GS mirror: scored 21, {'no sperm whale': 292, 'too few days': 12}, seen 2.125, expected 1.554
+BP after: scored 2, {'no sperm whale': 113, 'too few days': 6}, seen 0.000, expected 0.091
+BP mirror: scored 0, {'no sperm whale': 118, 'too few days': 3}, seen 0.000, expected 0.000
+BS after: scored 4, {'no sperm whale': 89, 'too few days': 5}, seen 1.042, expected 1.113
+BS mirror: scored 2, {'no sperm whale': 94, 'too few days': 2}, seen 0.583, expected 0.555
+JAX after: scored 7, {'no sperm whale': 308, 'too few days': 16}, seen 0.125, expected 0.178
+JAX mirror: scored 5, {'no sperm whale': 305, 'too few days': 21}, seen 0.000, expected 0.111
+after: 923 visits, missing -0.0279 (-0.116 to +0.056); mirror: 897 visits, missing +0.0164; difference -0.0443, 5 and 95% points -0.133 +0.042

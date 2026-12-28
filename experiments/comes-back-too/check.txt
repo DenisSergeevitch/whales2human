@@ -1,0 +1,9 @@
+days all cases 196 first dates 97 near 0.3322 far 0.1259 difference +0.2063
+days A away cases 151 first dates 82 near 0.3382 far 0.1466 difference +0.1916
+days beyond own rate cases 190 first dates 93 near 0.2795 far 0.0802 difference +0.1993
+months all cases 158 first dates 85 near 0.1445 far 0.0905 difference +0.0540
+months A away cases 128 first dates 75 near 0.1168 far 0.0862 difference +0.0306
+months beyond own rate cases 144 first dates 77 near 0.1246 far 0.0811 difference +0.0436
+years all cases 419 first dates 165 near 0.2222 far 0.0917 difference +0.1306
+years A away cases 381 first dates 156 near 0.2346 far 0.0929 difference +0.1416
+years beyond own rate cases 320 first dates 131 near 0.2477 far 0.1224 difference +0.1253

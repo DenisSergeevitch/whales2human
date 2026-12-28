@@ -1,0 +1,29 @@
+{
+  "single": 121,
+  "edges": 225,
+  "single_gain": -0.01779054,
+  "original": {
+    "changed": 0,
+    "gain": -0.2728,
+    "mismatch_us": 30.10909090909091,
+    "delay_s": 2210.909090909091
+  },
+  "nearest": {
+    "changed": 20,
+    "gain": -0.3900543,
+    "mismatch_us": 27.533333333333335,
+    "delay_s": 2450.909090909091
+  },
+  "low": {
+    "changed": 8,
+    "gain": -0.65922951,
+    "mismatch_us": 29.818181818181817,
+    "delay_s": 2312.7272727272725
+  },
+  "high": {
+    "changed": 5,
+    "gain": -0.05095744,
+    "mismatch_us": 29.915151515151514,
+    "delay_s": 2254.5454545454545
+  }
+}

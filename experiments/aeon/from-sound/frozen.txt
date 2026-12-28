@@ -1,0 +1,25 @@
+Frozen 2026-12-25 02:08:01 UTC, before any sample recording was opened. Constants as in the programs with these checksums.
+Changed on the six development recordings: a track must span 120 s between the middles of its first and last step (five steps, three minutes with the windows), because the shortest published tracks have five steps. How 'steady' is defined (15, 20 or 30%; 4, 6 or 8 degrees) made no difference.
+e032133df85b98f6f281ae68a344205eb41771b0daf800f1aa8518a95238f1fb  plan.md
+825e3d648da8b2f66ffed348a2d69e7716b456d43731e00803d3a6843d8a2627  course.py
+2501569916c60b140f4eb431e96392686c44a78045d385e629e0c2f1d3f575a3  draw.py
+2ccd7d178be324389cee4c7f34be2be9d8aca2f37d521ea03ad2e57340fd091f  sample.csv
+283cefec03c33991fda528aea578048aaff9e9203638d4a236921588292635b7  sample-files.csv
+4048cdd83c9da24aed7188a80f1227493821f66ae9aaee7a7704563093bf4fa4  pairs-table.csv
+1d6e62ae7325ea9dad8bf02d3d357576fe6fa683728dfcb58a2bcf4f6ed87057  gclicks.py
+946a602f5e33529940444417a7da5f5dfb5d630c4d94d8b85cc467d3483d7001  beams.py
+ddd34f5c1f1333ba1cfb735fd3d9f1ae2c92e9785e81162db0895cb1740bf501  tracks.py
+8b684e68b4b028b014488f5515aac8854f671c1a44ba1768a323451fda7eeece  compare.py
+bf4df8151d7db488dd6593e30a849fe96c64c831df9c585b60708d2c4680a5f4  ../depth/clicks.py
+fd09a04b4647253daa77ed633a94a0a85566d0cebb47db8d72119c1135bf9359  ../depth/track.py
+669fad5562eae9d47551cdac397903514bae0c0b84a9b941199fc66fd4372a94  ../depth/calib.py
+2026-12-25 02:23:46 UTC first comparison with the table queued
+2026-12-25 02:32:50 UTC: rebuild from the text closed (first-run.txt). From here on definitions are looked up in the author's programs.
+2026-12-25 02:54:45 UTC: runs with looked-up rules finished: tracks2.py (strict3, strict6, loose3, strict3-faint), tracks_loud.py (first-loud); sameday.py, rough.py, diff.py. Exploratory: made after I had seen the first comparison.
+2026-12-25 04:28 UTC onwards, after an outside review of the first draft: common.py, round2.py, exchange.py, loud.py and a corrected faint.py (outputs from 04:30 UTC, parts 11 and 12 of round2.py until 04:51 UTC after a second critic). Exploratory where they do not quote the plan. Checksums:
+71230ce038dc11ae7bb89b857e7b97e9fa1c48c67cb06bb049058415bcd8ec64  common.py
+1875434192ee23186d276f2924c75e49764b4fcd5ff2ad02b25c7e711926e3f3  round2.py
+c8605f44450cfadc7325985b062015825cf2dd5fb2e3c8bc8f0391cf1780ea54  exchange.py
+1fcb328c609c6c7e9e696c39f6fb7ad86890ff6af8692af0b10cc01d4cf63cf5  loud.py
+68edf4f86b875b92213baa9f149adb5bf1d4ce16fee94b31d52f64aceeeabbe4  faint.py
+e7edb91db129b4c83569cbd778b1fd736efc76e882060fc26a21bc742dd5b58a  faint_wrong_minute.py

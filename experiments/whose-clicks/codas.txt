@@ -1,0 +1,14 @@
+60 rows at Blake Escarpment without clear pulses, 156 rows without a sperm whale in 26 weeks
+  network: sperm whale for 33% (14 to 49) of the first and 32% (22 to 41) of the second at the same loudness, +1 points (-19.9 to +20.2) -> not shown
+  spectrum, fading and pulses: sperm whale for 18% (6 to 30) of the first and 2% (0 to 11) of the second at the same loudness, +16 points (+1.2 to +27.5) -> not shown
+No vote: said to be a sperm whale by the network, by the regression with pulses, by the pulse test
+  Blake Escarpment, backwards: 5 rows, 40% (0 to 80), 20% (0 to 60), 0%
+  Blake Escarpment, beside a clear one: 15 rows, 60% (33 to 87), 20% (0 to 47), 0%
+  Blake Escarpment, clear: 111 rows, 83% (73 to 91), 66% (51 to 78), 100%
+  Blake Escarpment, hunting: 273 rows, 68% (59 to 76), 29% (21 to 37), 27%
+  Blake Escarpment, not clear: 60 rows, 33% (14 to 49), 18% (6 to 30), 0%
+  other places, a sperm whale near: 98 rows, 33% (23 to 43), 31% (21 to 41), 23%
+  other places, a sperm whale near, backwards: 11 rows, 41% (15 to 63), 32% (8 to 51), 36%
+  other places, a sperm whale near, hunting: 93 rows, 69% (58 to 79), 36% (25 to 47), 46%
+  other places, none near: 51 rows, 15% (4 to 25), 11% (0 to 21), 6%
+  other places, none near, backwards: 11 rows, 25% (7 to 43), 12% (0 to 31), 9%

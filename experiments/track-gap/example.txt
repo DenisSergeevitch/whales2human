@@ -1,0 +1,9 @@
+Post hoc construction using data rows 2344 and 2346.
+  1 to 121 s, path 0.000 m, speed at emission at most 0.000000 m/s
+  121 to 232 s, path 270.000 m, speed at emission at most 2.436383 m/s
+  232 to 340 s, path 254.024 m, speed at emission at most 2.355768 m/s
+  340 to 426 s, path 209.000 m, speed at emission at most 2.434176 m/s
+  426 to 518 s, path 0.000 m, speed at emission at most 0.000000 m/s
+  232 samples at 1 to 232 s, median radius 3179 m, mean bearing -99.9 deg, depth 308 m
+  179 samples at 340 to 518 s, median radius 3768 m, mean bearing -96.5 deg, depth 404 m
+Timing, reported summaries and speed cap compatible with one path.

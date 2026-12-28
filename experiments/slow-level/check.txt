@@ -1,0 +1,30 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+flow 0 {'anchors': 5252, 'history': 99, 'eligible': 4438, 'follow': 3, 'span': 712}
+flow 1 {'anchors': 1960, 'history': 13, 'eligible': 1492, 'follow': 1, 'span': 454}
+flow 2 {'anchors': 1832, 'history': 45, 'eligible': 1432, 'span': 354, 'follow': 1}
+flow 3 {'directions missing depth': 2}
+flow 4 {'anchors': 2638, 'history': 28, 'eligible': 888, 'span': 1721, 'follow': 1}
+flow 5 {'anchors': 1527, 'history': 12, 'eligible': 971, 'follow': 1, 'span': 543}
+flow 6 {'anchors': 1644, 'history': 70, 'eligible': 470, 'span': 1103, 'follow': 1}
+example 0 199a 199b 5580200 3 forecast, corrected, observed 0.0046 0.0035 -0.0298
+example 1 182a 182b 3060200 2 forecast, corrected, observed 77.6152 58.2114 33.4903
+example 2 186b 186a 27900200 3 forecast, corrected, observed -116.2235 -87.1676 -130.0036
+example 4 245a 244a 89340200 5 forecast, corrected, observed -5.0 -3.75 4.7222
+example 5 255b 255c 662200 2 forecast, corrected, observed 0.6515 0.4886 -13.5967
+example 6 259a 259b 3720200 3 forecast, corrected, observed -0.0372 -0.0279 96.0705
+[0, 1, 2, 5] 114 [17.2152 19.9867 15.7221 33.4619]
+[0, 1, 2, 4, 5, 6] 126 [20.825  22.1188 18.0319 38.6466]

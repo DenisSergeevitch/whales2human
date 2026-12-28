@@ -1,0 +1,83 @@
+subset natural substitutions witnessed [retained verified substitutes] for spectrum level activity nearest
+Remote missing flanks 0 clipped 0
+all 11 34 11 1 1 4 2 2 10 3 1 10 11 11 31
+active 11 8 11 1 1 1 2 2 1 3 1 4 11 11 8
+internal 2 34 2 0 0 4 0 0 10 1 0 10 2 2 31
+internal_active 2 8 2 0 0 1 0 0 1 1 0 4 2 2 8
+unclipped 11 34 11 1 1 4 2 2 10 3 1 10 11 11 31
+stem CETI23-038 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1
+omit stem CETI23-038 11 33 11 1 1 4 2 2 9 3 1 10 11 11 30
+stem CETI23-093b 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1
+omit stem CETI23-093b 11 33 11 1 1 4 2 2 9 3 1 10 11 11 30
+stem CETI23-104 0 3 0 0 0 0 0 0 1 0 0 0 0 0 3
+omit stem CETI23-104 11 31 11 1 1 4 2 2 9 3 1 10 11 11 28
+stem CETI23-203 0 2 0 0 0 0 0 0 0 0 0 1 0 0 2
+omit stem CETI23-203 11 32 11 1 1 4 2 2 10 3 1 9 11 11 29
+stem CETI23-203b 1 1 1 0 0 1 0 0 1 0 0 1 1 1 1
+omit stem CETI23-203b 10 33 10 1 1 3 2 2 9 3 1 9 10 10 30
+stem CETI23-213 0 2 0 0 0 0 0 0 1 0 0 1 0 0 2
+omit stem CETI23-213 11 32 11 1 1 4 2 2 9 3 1 9 11 11 29
+stem CETI23-222 4 14 4 0 0 1 2 2 4 1 0 2 4 4 13
+omit stem CETI23-222 7 20 7 1 1 3 0 0 6 2 1 8 7 7 18
+stem CETI23-223 4 6 4 0 0 2 0 0 1 1 0 2 4 4 5
+omit stem CETI23-223 7 28 7 1 1 2 2 2 9 2 1 8 7 7 26
+stem CETI23-224 0 3 0 0 0 0 0 0 0 0 0 3 0 0 3
+omit stem CETI23-224 11 31 11 1 1 4 2 2 10 3 1 7 11 11 28
+stem CETI23-225 2 0 2 1 1 0 0 0 0 1 1 0 2 2 0
+omit stem CETI23-225 9 34 9 0 0 4 2 2 10 2 0 10 9 9 31
+stem CETI23-232 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+omit stem CETI23-232 11 33 11 1 1 4 2 2 10 3 1 10 11 11 31
+block 2023-03-03 0 3 0 0 0 0 0 0 1 0 0 0 0 0 3
+omit block 2023-03-03 11 31 11 1 1 4 2 2 9 3 1 10 11 11 28
+block 2023-03-13 2 0 2 1 1 0 0 0 0 1 1 0 2 2 0
+omit block 2023-03-13 9 34 9 0 0 4 2 2 10 2 0 10 9 9 31
+block 2023-03-15 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+omit block 2023-03-15 11 33 11 1 1 4 2 2 10 3 1 10 11 11 31
+block CETI23-038 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1
+omit block CETI23-038 11 33 11 1 1 4 2 2 9 3 1 10 11 11 30
+block CETI23-093 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1
+omit block CETI23-093 11 33 11 1 1 4 2 2 9 3 1 10 11 11 30
+block CETI23-203 1 3 1 0 0 1 0 0 1 0 0 2 1 1 3
+omit block CETI23-203 10 31 10 1 1 3 2 2 9 3 1 8 10 10 28
+block CETI23-213 0 2 0 0 0 0 0 0 1 0 0 1 0 0 2
+omit block CETI23-213 11 32 11 1 1 4 2 2 9 3 1 9 11 11 29
+block CETI23-222 4 14 4 0 0 1 2 2 4 1 0 2 4 4 13
+omit block CETI23-222 7 20 7 1 1 3 0 0 6 2 1 8 7 7 18
+block CETI23-223 4 6 4 0 0 2 0 0 1 1 0 2 4 4 5
+omit block CETI23-223 7 28 7 1 1 2 2 2 9 2 1 8 7 7 26
+block CETI23-224 0 3 0 0 0 0 0 0 0 0 0 3 0 0 3
+omit block CETI23-224 11 31 11 1 1 4 2 2 10 3 1 7 11 11 28
+S04 missing flanks 0 clipped 5
+all 12 40 12 1 1 0 2 2 4 5 1 0 12 12 36
+active 12 10 12 1 1 0 2 2 2 5 1 0 12 12 8
+internal 7 40 7 0 0 0 0 0 4 4 0 0 7 7 36
+internal_active 7 10 7 0 0 0 0 0 2 4 0 0 7 7 8
+unclipped 8 39 8 0 0 0 2 2 4 4 0 0 8 8 36
+stem sw140a_Coda_15 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1
+omit stem sw140a_Coda_15 12 39 12 1 1 0 2 2 4 5 1 0 12 12 35
+stem sw140a_Coda_16 1 1 1 0 0 0 0 0 1 0 0 0 1 1 1
+omit stem sw140a_Coda_16 11 39 11 1 1 0 2 2 3 5 1 0 11 11 35
+stem sw140b_Coda_11 1 4 1 0 0 0 0 0 0 1 0 0 1 1 3
+omit stem sw140b_Coda_11 11 36 11 1 1 0 2 2 4 4 1 0 11 11 33
+stem sw140b_Coda_13 0 4 0 0 0 0 0 0 0 0 0 0 0 0 4
+omit stem sw140b_Coda_13 12 36 12 1 1 0 2 2 4 5 1 0 12 12 32
+stem sw140b_Coda_25 3 3 3 0 0 0 2 2 1 0 0 0 3 3 3
+omit stem sw140b_Coda_25 9 37 9 1 1 0 0 0 3 5 1 0 9 9 33
+stem sw140b_Coda_27 3 11 3 0 0 0 0 0 0 2 0 0 3 3 11
+omit stem sw140b_Coda_27 9 29 9 1 1 0 2 2 4 3 1 0 9 9 25
+stem sw140b_Coda_28 0 3 0 0 0 0 0 0 1 0 0 0 0 0 2
+omit stem sw140b_Coda_28 12 37 12 1 1 0 2 2 3 5 1 0 12 12 34
+stem sw140b_Coda_30 0 4 0 0 0 0 0 0 1 0 0 0 0 0 4
+omit stem sw140b_Coda_30 12 36 12 1 1 0 2 2 3 5 1 0 12 12 32
+stem sw140b_Coda_31 2 4 2 0 0 0 0 0 0 1 0 0 2 2 4
+omit stem sw140b_Coda_31 10 36 10 1 1 0 2 2 4 4 1 0 10 10 32
+stem sw140b_Coda_36 1 4 1 0 0 0 0 0 0 0 0 0 1 1 3
+omit stem sw140b_Coda_36 11 36 11 1 1 0 2 2 4 5 1 0 11 11 33
+stem sw143a_Coda_4 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+omit stem sw143a_Coda_4 12 39 12 1 1 0 2 2 4 5 1 0 12 12 36
+stem sw143a_Coda_7 1 0 1 1 1 0 0 0 0 1 1 0 1 1 0
+omit stem sw143a_Coda_7 11 40 11 0 0 0 2 2 4 4 0 0 11 11 36
+block 2018-05-20 11 39 11 0 0 0 2 2 4 4 0 0 11 11 36
+omit block 2018-05-20 1 1 1 1 1 0 0 0 0 1 1 0 1 1 0
+block 2018-05-23 1 1 1 1 1 0 0 0 0 1 1 0 1 1 0
+omit block 2018-05-23 11 39 11 0 0 0 2 2 4 4 0 0 11 11 36

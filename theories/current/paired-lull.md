@@ -1,5 +1,12 @@
 ﻿# T-175 · Does a gap in feeding buzzes forecast a gap on another tag?
 
+**Correction, 26 December 2026.** With missing starts restored,
+the [2019 forecast fails](../failed/paired-lull.md). Excluding
+affected dives preserves the original inconclusive score. The
+[other deployments](buzz-gap.md) remain a separate question.
+
+## Original result before the plot audit
+
 **Inconclusive.** On 451 occasions one whale had started a feeding buzz
 after the other whale's cue window closed. Adding a break in the other
 whale's buzz starts then improved the forecast of a two-minute gap on

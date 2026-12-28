@@ -1,0 +1,36 @@
+wild: 596 pairs, 400 trials a row. Columns: same again, another form, not told from the setting, not told from phases, no, undecided
+no link, own favourites only (repeats 71%)                      0.0   0.8   0.8   2.2  44.5  51.8   mean -0.2   T-2637's own rule: yes 1.5   yes and above 5 points 0.2, inside 5 points 0.0
+no link, kind goes with company within 10 s (repeats 65%)       0.0   3.2   1.2   8.8  24.0  62.8   mean -3.7   T-2637's own rule: yes 4.5   yes and above 5 points 0.8, inside 5 points 0.0
+no link, kind goes with company within 30 s (repeats 67%)       0.0   0.5   1.2   4.5  36.0  57.8   mean -2.1   T-2637's own rule: yes 1.8   yes and above 5 points 0.2, inside 5 points 0.0
+no link, kind goes with company within 120 s (repeats 69%)      0.2   0.5   1.8   4.2  44.0  49.2   mean -0.3   T-2637's own rule: yes 2.5   yes and above 5 points 0.5, inside 5 points 0.0
+no link, more changes with company within 10 s (repeats 65%)    5.2   0.0   0.2  13.2   7.8  73.5   mean +8.1   T-2637's own rule: yes 5.5   yes and above 5 points 2.8, inside 5 points 0.0
+no link, more changes with company within 30 s (repeats 62%)    2.2   0.0   1.2   3.8  17.2  75.5   mean +5.5   T-2637's own rule: yes 3.5   yes and above 5 points 0.2, inside 5 points 0.0
+no link, more changes with company within 120 s (repeats 60%)   1.2   0.2   1.2   3.8  24.0  69.5   mean +3.3   T-2637's own rule: yes 2.8   yes and above 5 points 0.8, inside 5 points 0.0
+no link, the same within 10 s, half as strong again (repeats 61%)  9.5   0.0   0.5  26.0   1.5  62.5   mean +11.9   T-2637's own rule: yes 10.0   yes and above 5 points 7.5, inside 5 points 0.0
+no link, 10% of unknown voices are hers (repeats 67%)           0.5   0.5   1.5   4.0  36.0  57.5   mean -0.4   T-2637's own rule: yes 2.5   yes and above 5 points 0.0, inside 5 points 0.0
+no link, 30% of unknown voices are hers (repeats 66%)           2.8   0.8   2.8   8.5  30.0  55.2   mean +2.6   T-2637's own rule: yes 6.2   yes and above 5 points 1.0, inside 5 points 0.0
+planted +5 points (repeats 68%)                                 3.2   0.0   3.2   4.8  33.0  55.8   mean +3.0   T-2637's own rule: yes 6.5   yes and above 5 points 0.5, inside 5 points 0.0
+planted +8 points (repeats 68%)                                 8.5   0.0   3.2  13.5  14.0  60.8   mean +6.0   T-2637's own rule: yes 11.8   yes and above 5 points 1.0, inside 5 points 0.0
+planted +10 points (repeats 69%)                               22.2   0.0   6.0  15.2   6.5  50.0   mean +8.1   T-2637's own rule: yes 28.2   yes and above 5 points 6.8, inside 5 points 0.0
+planted +15 points (repeats 70%)                               50.0   0.0   3.2  21.0   0.2  25.5   mean +13.1   T-2637's own rule: yes 53.2   yes and above 5 points 34.0, inside 5 points 0.0
+planted -5 points (repeats 67%)                                 0.0   6.5   1.5  12.8  11.0  68.2   mean -6.8   T-2637's own rule: yes 8.0   yes and above 5 points 2.5, inside 5 points 0.0
+planted -10 points (repeats 66%)                                0.0  23.0   1.2  30.0   1.2  44.5   mean -11.4   T-2637's own rule: yes 24.2   yes and above 5 points 15.0, inside 5 points 0.0
+planted -15 points (repeats 65%)                                0.0  54.0   0.8  30.2   0.0  15.0   mean -16.2   T-2637's own rule: yes 54.8   yes and above 5 points 46.0, inside 5 points 0.0
+unanswered 378 answered 218
+cage: 15471 pairs, 100 trials a row. Columns: same again, another form, not told from the setting, not told from phases, no, undecided
+no link, own favourites only (repeats 71%)                      0.0   0.0   1.0   1.0  98.0   0.0   mean -0.0   T-2637's own rule: yes 1.0   yes and above 5 points 0.0, inside 5 points 98.0
+no link, kind goes with company within 10 s (repeats 66%)       0.0   7.0   1.0  36.0  56.0   0.0   mean -1.9   T-2637's own rule: yes 8.0   yes and above 5 points 0.0, inside 5 points 67.0
+no link, kind goes with company within 30 s (repeats 69%)       0.0   3.0   1.0   9.0  87.0   0.0   mean -0.7   T-2637's own rule: yes 4.0   yes and above 5 points 0.0, inside 5 points 92.0
+no link, kind goes with company within 120 s (repeats 70%)      1.0   0.0   3.0   1.0  95.0   0.0   mean -0.1   T-2637's own rule: yes 4.0   yes and above 5 points 0.0, inside 5 points 99.0
+no link, more changes with company within 10 s (repeats 63%)   27.0   0.0   1.0  70.0   2.0   0.0   mean +4.1   T-2637's own rule: yes 28.0   yes and above 5 points 0.0, inside 5 points 8.0
+no link, more changes with company within 30 s (repeats 60%)    4.0   0.0   2.0   9.0  85.0   0.0   mean +1.5   T-2637's own rule: yes 6.0   yes and above 5 points 0.0, inside 5 points 87.0
+no link, more changes with company within 120 s (repeats 58%)   1.0   1.0   2.0   3.0  93.0   0.0   mean +0.3   T-2637's own rule: yes 4.0   yes and above 5 points 0.0, inside 5 points 93.0
+no link, the same within 10 s, half as strong again (repeats 59%) 59.0   0.0   0.0  41.0   0.0   0.0   mean +6.3   T-2637's own rule: yes 59.0   yes and above 5 points 13.0, inside 5 points 0.0
+planted +5 points (repeats 70%)                                91.0   0.0   5.0   3.0   1.0   0.0   mean +4.2   T-2637's own rule: yes 96.0   yes and above 5 points 1.0, inside 5 points 11.0
+planted +8 points (repeats 71%)                               100.0   0.0   0.0   0.0   0.0   0.0   mean +7.2   T-2637's own rule: yes 100.0   yes and above 5 points 50.0, inside 5 points 0.0
+planted +10 points (repeats 71%)                              100.0   0.0   0.0   0.0   0.0   0.0   mean +9.4   T-2637's own rule: yes 100.0   yes and above 5 points 95.0, inside 5 points 0.0
+planted +15 points (repeats 72%)                              100.0   0.0   0.0   0.0   0.0   0.0   mean +14.0   T-2637's own rule: yes 100.0   yes and above 5 points 100.0, inside 5 points 0.0
+planted -5 points (repeats 67%)                                 0.0  99.0   0.0   1.0   0.0   0.0   mean -5.7   T-2637's own rule: yes 99.0   yes and above 5 points 9.0, inside 5 points 0.0
+planted -10 points (repeats 66%)                                0.0 100.0   0.0   0.0   0.0   0.0   mean -10.5   T-2637's own rule: yes 100.0   yes and above 5 points 100.0, inside 5 points 0.0
+planted -15 points (repeats 65%)                                0.0 100.0   0.0   0.0   0.0   0.0   mean -15.6   T-2637's own rule: yes 100.0   yes and above 5 points 100.0, inside 5 points 0.0
+unanswered 11303 answered 4168

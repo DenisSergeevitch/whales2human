@@ -1,0 +1,7 @@
+# The order advantage reverses without one small date
+
+The [independent replay](ind-plan.md) fails the omission criterion. Equal-date centred credit was 0.592872 versus 0.549770 for reversing both candidates. Omitting sw133, with 18 issued queries, gives 0.532757 versus 0.541380. Across all omissions centred credit ranged from 0.532757 to 0.629111, and the difference from reversal ranged from −0.008622 to +0.108565. Mean gap alone scored 0.665255 overall and raw distance scored 0.673864.
+
+Of 461 links, first exclusions were six partial, 12 duplicated click, 60 inconsistent counts, two too short and 60 with invalid pulse spacings. The remaining 321 links produced 642 directed opportunities. Twenty-seven lacked alternatives. The other 615 supplied 34,568 comparisons in 12 ordered tag pairs across five dates. [Date and omission counts](ind.csv) treat competitors, queries and ordered pairs as nested within each date. The two directions reuse the same observations. Target-conditioned competitors and timing-based pair selection preclude interpreting credit as blind retrieval or source identification.
+
+Run `python3 -IB experiments/ipi-trace/ind.py S19A.csv` with [Assayag et al.'s S19A table](../../SOURCES.md#s19a-retagged-deployment) from the Dominica Sperm Whale Project. The [script](ind.py) verifies both that file and [@lemonleks's pair list](../../tools/coda-pairs.md). It rescales centred mean absolute distances by the squared click count and uses exact fractions through date averaging.

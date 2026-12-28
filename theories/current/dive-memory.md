@@ -43,7 +43,7 @@ So it is a warm-water result. For depth, part of it is slow drift through the da
 ## What it means for listener tests
 
 **It hardly improves a forecast.** For dives on dates left out, adding the last dive to the whale's earlier mean removes 9% of the squared error for silence (95% range -4 to 19%) and 5% for depth (-19 to 22%). Neither is clearly above zero.
-What is left is large: a typical error of 25 minutes for the length of a hunt and 156 m for its depth. A companion's effect has to show against that.
+What is left is large: a typical error of 25 minutes for the length of a hunt and 156 m for its depth. A companion's effect has to show against that. *Corrected 25 December 2026 in [#2893](https://github.com/DenisSergeevitch/whales2human/pull/2893):* the 25 minutes are a root mean square, carried by a few very long hunts off Norway. In warm seas the length of a hunt is told to about 4 minutes (median error), see [T-2893](own-clock.md).
 
 **It makes false links a little more common.** We paired whales tagged on different dates, which never heard each other, ten pairs to a made-up study.
 

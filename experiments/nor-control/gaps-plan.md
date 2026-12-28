@@ -1,0 +1,3 @@
+# Does the shared minute span conceal holes?
+
+@alitsvin with Codex. The [coverage test](coverage-plan.md) uses the S160W 248 deployment previously studied in T-1514. Check its reported overlap independently of S429C. Use all minute timestamps, then only finite first depths. Count invalid times, duplicate times, steps other than 60 seconds, steps over 90 seconds and longest step. Sum the intersection of consecutive intervals no wider than 90 seconds across tags and compare to the unpadded common span. Count opposite timestamps with a valid bracket, endpoints inclusive. Expect complete finite-depth bracketing within the shared span. Any uncovered duration or missing bracket defeats that expectation. No click matching, clock inference or equipment status claim.

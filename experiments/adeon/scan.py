@@ -135,6 +135,8 @@ def main():
             first.setdefault(hour(f[0]), tuple(f))
         done = json.loads((work / "screen.json").read_text()) if (work / "screen.json").exists() else {}
         todo = [v for v in first.values() if v[0] not in done]
+        if lander.load.__module__ == "lander" and any(v[0].endswith(".wav") for v in todo):      # its length comes from a FLAC header, a WAV file would be cut to about 8 s
+            raise SystemExit("WAV files: python3 ../aeon/sides.py wav screen WORK")
         with Pool(2 * a.jobs) as pool:
             for i, (n, r) in enumerate(pool.imap_unordered(screen, todo, chunksize=4)):
                 done[n] = r

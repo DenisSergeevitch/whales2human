@@ -1,0 +1,8 @@
+intersection 1861 inventory only 0 table only 0 excluded {'fit': 8, 'continuing': 1678, 'new': 1691, 'other': 148}
+negative control unchanged 41 files 37
+published (3, 0, 1, 30, 30, 537, 494, 487, 544)
+full 3867 (3, 0, 1, 30, 30, 537, 494, 487, 544) 449.091 458.560
+detections 2071 (3, 0, 1, 30, 30, 548, 494, 487, 544) 449.091 460.890
+same pair True
+sound 2071 (3, 0, 1, 30, 30, 548, 494, 487, 544) 449.091 460.890
+same pair True

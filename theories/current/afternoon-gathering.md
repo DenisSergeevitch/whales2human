@@ -11,6 +11,8 @@ We counted three or more adults side by side as a gathering. At equal time follo
 
 **The rise for four or more is a weak lead and no result.** The verdict was not tied to it, it is one of four sizes we looked at, and chance alone gives one as strong in about 4% of tries.
 
+**Added on 25 December 2026: tried off the Azores, no rise by half up to early afternoon.** [T-2842](../failed/azores-afternoon.md) compared 756 mornings and afternoons of the same day and firm. Whale-watch crews had 1.09 times the odds of meeting four or more sperm whales at once after 14:00 as before 12:00 (0.84 to 1.39). By the sun that is about 12:30 to 16 h against 8 to 10 h, so **late afternoon stays open**. So do clusters of adults side by side, because those crews count all whales around the boat. The lead above would look like 1.2 to 2.2 there by the clock, each with a wide range. It is weaker now, not refuted.
+
 **For tests of calls this is a precaution, not a finding:** the hour of the day may matter, so compare moments with and without calls at similar hours.
 
 ## Why ask
@@ -122,6 +124,7 @@ On 5 March 2010 cluster numbers 201026028 to 201026036 are used twice, in the mo
 - It does not refute the afternoon gathering, and it does not confirm it.
 - No sound was used. Nothing here is about codas themselves.
 - Hours in which no whale could be named leave no rows. Whales that rest without showing their tails may be missed. Nights are not covered.
+- **Related, 25 December 2026.** Words for a state depend on who writes them. Two whale-watch crews at one place off the Azores agree only 9.5 in 100 beyond chance ([T-2780](../failed/groups-apart.md)). Those are other observers than here, but a test by noted states should first ask how well two observers agree.
 
 **How it was checked.** The author agent wrote a [second program](../../experiments/afternoon-gathering/recount.py). Then another agent of the same model reviewed the study with [its own program](../../experiments/afternoon-gathering/check.py), written from the plan. Both give the same counts, factors and ranges. The review found the straight line, the unsteady trios, the wrong chance level and the reused numbers. No person has checked it.
 
@@ -134,3 +137,7 @@ Photographs or notes from other years with **four or more adults and blocks of t
 ## Sources
 
 Photographs: **Christine M. Konrad, Timothy R. Frasier, Hal Whitehead, Shane Gero** and the Dominica Sperm Whale Project ([S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), CC0). Galápagos 2023: **Ana Eguiguren, Luke Rendell, Elizabeth Zwamborn, Isabel Fernandez-McAuley, Hal Whitehead** ([S1645E](../../SOURCES.md#s1645e-galapagos-group-behaviour), CC BY-NC-SA 4.0, no rows published). Earlier work on the hour of the day: **Hal Whitehead and Linda Weilgart** 1991, **Hal Whitehead** 1999, **Marina Milligan** 2013 ([S2543A](../../SOURCES.md#s2543a-gathering-by-hour-of-day)).
+
+## Follow-up with same-window counts
+
+[T-3095](afternoon-cluster-evidence.md) compared the whole-cluster assignment with counts recorded inside each 20-minute window. The 16:30 versus 07:30 odds ratios were 2.79 and 3.06, respectively (old-to-same-window ratio 0.913, 0.828–1.017). The positive contrast persisted with contemporaneous evidence. Windows without a qualifying photograph leave whale state unknown.

@@ -1,0 +1,45 @@
+1. sounds not listed, placed with a narrow search; echoes (3 to 12 s after an earlier one of the same whale) left out
+  15:36:02 south, ahead   27 dB; best place 26 dB,  0.2 km from the whale; last listed call 1.47, next 1.02 usual gaps away; after north +15 s  <- counted
+  15:59:15 north          34 dB; best place 35 dB,  0.3 km from the whale; last listed call 0.75, next 1.57 usual gaps away; after south, ahead +5 s  <- counted
+  15:59:19 north          20 dB; best place 22 dB,  1.5 km from the whale; last listed call 0.76, next 1.56 usual gaps away; after south, ahead +9 s  (echo or the same)
+  16:20:12 south, ahead   27 dB; best place 27 dB,  0.8 km from the whale; last listed call 0.82, next 1.63 usual gaps away; after north +6 s  <- counted
+  16:24:26 south, ahead   18 dB; best place 22 dB,  2.5 km from the whale; last listed call 1.57, next 0.88 usual gaps away; after south, behind +11 s  <- counted
+  16:45:01 south, ahead   31 dB; best place 32 dB,  0.5 km from the whale; last listed call 1.78, next 0.94 usual gaps away; after north +5 s  <- counted
+  16:45:05 south, ahead   18 dB; best place 20 dB,  6.7 km from the whale; last listed call 1.79, next 0.92 usual gaps away; after north +8 s  (echo or the same)
+  17:10:11 north          22 dB; best place 23 dB,  0.7 km from the whale; last listed call 0.81, next 1.04 usual gaps away; after south, behind +14 s  <- counted
+  17:18:15 north          38 dB; best place 38 dB,  0.5 km from the whale; last listed call 0.96, next 1.09 usual gaps away; after south, ahead +5 s  <- counted
+  17:18:15 north          37 dB; best place 38 dB,  0.5 km from the whale; last listed call 0.96, next 1.09 usual gaps away; after south, ahead +5 s  (echo or the same)
+  17:22:50 south, ahead   25 dB; best place 31 dB,  3.2 km from the whale; last listed call 0.89, next 2.29 usual gaps away; after north +4 s  <- counted
+  17:34:52 north          28 dB; best place 32 dB,  0.9 km from the whale; last listed call 0.92, next 1.38 usual gaps away; after south, ahead +4 s  <- counted
+  18:22:38 south, behind  28 dB; best place 28 dB,  0.4 km from the whale; last listed call 0.62, next 0.89 usual gaps away; after north +6 s  <- counted
+  18:40:38 north          18 dB; best place 24 dB, 13.3 km from the whale; last listed call 0.82, next 0.54 usual gaps away; after south, behind -4 s  (not from there)
+  18:50:26 south, behind  19 dB; best place 19 dB,  3.7 km from the whale; last listed call 0.28, next 1.48 usual gaps away; after north +8 s  <- counted
+  18:59:53 north          37 dB; best place 36 dB,  0.2 km from the whale; last listed call 0.98, next 1.25 usual gaps away; after south, behind +3 s  <- counted
+  19:15:59 north          20 dB; best place 21 dB,  1.0 km from the whale; last listed call 0.78, next 1.93 usual gaps away; after south, behind +13 s  <- counted
+  20:26:02 north          17 dB; best place 18 dB,  1.2 km from the whale; last listed call 0.79, next 2.24 usual gaps away; after south, behind +12 s  <- counted
+  counted as calls lost by the list: 14
+2. seconds listened to, by time since a neighbour's call arrived: listed + found in the sound, against due at the usual pace
+  neighbours' listed calls
+    on its way: 2357 s, listed 0, found 8, due 6.9; whales moved in time: 7.4 on average, as few in 0.675, as many in 0.476
+    0 to 5 s after: 1207 s, listed 3, found 5, due 3.7; whales moved in time: 3.8 on average, as few in 0.984, as many in 0.039
+    5 to 10 s after: 998 s, listed 0, found 1, due 3.1; whales moved in time: 3.1 on average, as few in 0.201, as many in 0.947
+    10 to 30 s after: 625 s, listed 0, found 0, due 2.1; whales moved in time: 1.9 on average, as few in 0.134, as many in 1.000
+    5 to 30 s after: 1624 s, listed 0, found 1, due 5.1; whales moved in time: 5.0 on average, as few in 0.042, as many in 0.995
+  neighbours' listed and found calls
+    on its way: 2464 s, listed 0, found 8, due 7.2; whales moved in time: 7.7 on average, as few in 0.630, as many in 0.519
+    0 to 5 s after: 1283 s, listed 3, found 5, due 3.9; whales moved in time: 4.0 on average, as few in 0.977, as many in 0.056
+    5 to 10 s after: 1042 s, listed 0, found 1, due 3.2; whales moved in time: 3.2 on average, as few in 0.182, as many in 0.950
+    10 to 30 s after: 620 s, listed 0, found 0, due 2.0; whales moved in time: 1.9 on average, as few in 0.136, as many in 1.000
+    5 to 30 s after: 1662 s, listed 0, found 1, due 5.2; whales moved in time: 5.1 on average, as few in 0.034, as many in 0.995
+3. T-2751's measure with the found calls put back
+   10 to 30 s after arrival: 0 seen, 15.8 due, ratio 0.00
+   neither has heard the other: 15 seen, 15.1 due, ratio 0.99
+   first 10 s: 9 seen, 7.9 due, ratio 1.14
+   10 s steps, seen/due: -60: 0/7.9, -50: 0/7.9, -40: 0/7.9, -30: 7/7.9, -20: 9/7.9, -10: 8/7.9, 0: 9/7.9, 10: 0/7.9, 20: 0/7.9, 30: 0/7.9, 40: 2/7.9, 50: 6/7.9, 60: 9/7.9, 70: 13/7.9, 80: 11/7.9, 90: 17/7.9, 100: 13/7.9, 110: 18/7.9, 120: 15/7.9, 130: 9/7.9, 140: 7/7.9
+4. calls listed 60 to 130 s after an arrival, times the usual
+   no link, nothing lost: middle 1.00, 2.5 to 97.5% 0.62 to 1.44; as high as the real 1.92 in 0.000
+   no link, lost for 30 s: middle 1.16, 2.5 to 97.5% 0.78 to 1.67; as high as the real 1.92 in 0.001
+   no link, lost for 45 s: middle 1.25, 2.5 to 97.5% 0.78 to 1.79; as high as the real 1.92 in 0.012
+   no link, lost for 60 s: middle 1.35, 2.5 to 97.5% 0.85 to 1.85; as high as the real 1.92 in 0.019
+   put off by 10 to 60 s as in T-2751: middle 1.55, 2.5 to 97.5% 1.30 to 1.79; as high as the real 1.92 in 0.000
+5. shortest times between listed calls of two whales, s: [13 14 15 53 60 65 66 68] ; found calls against the nearest listed call of another whale, s: [3, 4, 4, 5, 5, 5, 6, 6, 8, 11, 12, 13, 14, 15]

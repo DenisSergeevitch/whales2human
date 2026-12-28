@@ -66,16 +66,35 @@ def jaccard(a: set, b: set) -> float:
     return inter / (len(a) + len(b) - inter)
 
 
-def _safe_is_file(arg: str) -> Path | None:
+def _safe_is_file(arg: str, root: Path | None = None) -> Path | None:
     try:
         p = Path(arg)
-        return p if p.is_file() else None
+        if p.is_file():
+            return p
+        if root is not None and not p.is_absolute():
+            candidate = root / p
+            if candidate.is_file():
+                return candidate
+        return None
     except OSError:
         return None
 
 
+def _resolve_path(path: Path, root: Path, *, require_file: bool = False) -> Path:
+    if path.is_absolute():
+        return path
+    exists = path.is_file() if require_file else path.exists()
+    if exists:
+        return path
+    candidate = root / path
+    cand_exists = candidate.is_file() if require_file else candidate.exists()
+    if cand_exists:
+        return candidate
+    return path
+
+
 def query_prior_work(root: Path, query_arg: str, top_k: int = 8) -> tuple[list[dict], str, int]:
-    q_file = _safe_is_file(query_arg)
+    q_file = _safe_is_file(query_arg, root=root)
     exclude_resolved: Path | None = None
     if q_file is not None:
         q_text = q_file.read_text(encoding="utf-8", errors="replace")
@@ -176,7 +195,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--query", help="Draft markdown path or free-text query to match against discoveries/ and theories/")
     ap.add_argument("--top", type=int, default=8, help="Number of closest prior studies to display (default: 8)")
     ap.add_argument("--clones", type=Path, help="Python file to check for 5-line shingle overlap")
-    ap.add_argument("--against", type=Path, default=Path("experiments"), help="Reference file or directory for --clones (default: experiments)")
+    ap.add_argument("--against", type=Path, default=None, help="Reference file or directory for --clones (default: <root>/experiments)")
     ap.add_argument("--threshold", type=float, default=0.5, help="Similarity threshold for --clones (default: 0.5)")
     args = ap.parse_args(argv)
 
@@ -192,7 +211,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.clones:
         did_work = True
-        hits = stdlib_clone_scan(args.clones, args.against, threshold=args.threshold)
+        clones_path = _resolve_path(args.clones, args.root, require_file=True)
+        against_path = (
+            args.root / "experiments"
+            if args.against is None
+            else _resolve_path(args.against, args.root, require_file=False)
+        )
+        hits = stdlib_clone_scan(clones_path, against_path, threshold=args.threshold)
         print(f"5-line shingle matches >= {args.threshold} ({len(hits)} shown):")
         for h in hits:
             print(f"  {h['line5_jaccard']:.4f}  {h['file']}")

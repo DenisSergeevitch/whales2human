@@ -1,0 +1,13 @@
+recorder    vertical of #2986: from the mast | ours: from it, from the mast | the same click, height by ours less by theirs: middle, half within
+ble501    0.0 |   3.4   3.4 |  +0.0   1.6
+ble508    0.0 |   2.4   2.4 |  -1.5   1.8
+ble705    0.0 |   1.7   1.7 |  -0.0   1.9
+chb706    0.0 |  17.5  17.5 |  -1.1  12.5
+sav505    0.0 |   5.1   5.1 |  -0.2   3.4
+sav509    0.0 |   2.5   2.5 |  -0.2   2.7
+sav510    0.0 |   1.4   1.4 |  -0.3   2.9
+sav679    0.0 |   4.0   4.0 |  +0.3   4.9
+wil379    9.9 |  11.9  21.7 |  -0.7   8.7
+wil504   16.4 |   3.8  20.1 |  +0.0   2.1
+wil511   11.4 |   6.3  17.6 |  -0.4   5.4
+wil532    6.5 |   6.2  11.9 |  -0.3   4.9

@@ -1,0 +1,4 @@
+[load] 3933 rows, 23 tags, 14 dates
+A rows, within 1 ms of B, complete overlap pairs, within 1 ms, exact 2353 154 671 149 5
+[load] 27 worksheets, 758 rows
+A rows, within 1 ms of B, complete overlap pairs, within 1 ms, exact 241 0 94 0 0

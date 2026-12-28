@@ -1,0 +1,8 @@
+20220526T142110Z [(64, 100), (73, -1350)] [[2, 8], [0, 6], [0, 5], [4, 5]] [False, False, False, False] T-2038 ['100.71']
+20230817T172138Z [(46, -1100), (49, -700)] [[6, 6], [6, 7], [8, 6], [8, 1]] [False, False, False, True] T-2038 ['252.94']
+Assigned track marks 14 maximum discrepancy ms 0.0
+T-2827 0 252.9369 matches B,C [14, 0] recent, after 8 8 bracketing gap 0.4194
+Assigned track marks 8 maximum discrepancy ms 34.5
+T-2827 1 252.9369 matches B,C [0, 7] recent, after 6 1 bracketing gap 2.6806
+20240622T004124Z [(40, -1550), (62, 240)] [[4, 7], [3, 5], [1, 6], [0, 6]] [False, False, False, False] T-2038 ['247.41']
+Counter({'files': 899, 0: 620, 1: 109, 2: 5})

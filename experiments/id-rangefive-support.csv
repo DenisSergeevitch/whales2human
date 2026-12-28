@@ -1,0 +1,4 @@
+version,tracks,fixes,exact,common_time,median_m,max_m,sequences,eligible,supported,competing,candidates,known,lost,new
+published,7,103,103,103,0.000,0.000,19,18,18,18,76,10,0,0
+full,7,96,0,96,1.776,6845.532,19,18,18,18,76,9,1,0
+rounded,7,96,0,96,1.776,6845.542,19,18,18,18,76,9,1,0

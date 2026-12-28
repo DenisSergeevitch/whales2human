@@ -1,0 +1,38 @@
+Pace: n then rejections for 1/2/4 ms per pick
+scene 3 validated 835 Ali Daren 102 95 other 638
+all centres n, exceed 5m/6m 72 69 55 raw 64 63 55
+closest raw 37.921492188 37.929039063 gap 7.54688 ms
+two linked centres n, exceed 5m/6m 37 35 27 raw 33 32 27
+closest raw 37.921492188 37.929039063 gap 7.54688 ms
+closest pair T_H0 37.9202890625 37.92864453125
+Ali optical earlier/middle/later 0 1 1
+Daren optical earlier/middle/later 1 1 0
+0 peak Daren minus Ali ms -22.0156 +7.5469 +12.0898
+0 crossing Daren minus Ali ms -22.0547 +8.5742 +12.1367
+1 peak Daren minus Ali ms -22.1094 +7.6680 +12.1328
+1 crossing Daren minus Ali ms -22.0469 +8.5625 +12.2070
+4 peak Daren minus Ali ms -20.5898 +6.9766 +12.0898
+4 crossing Daren minus Ali ms -22.0234 +8.4336 +12.1523
+full prior 70 : 52/46/40 all 70 : 65/61/53 common table 45 : 43/39/32 raw 45 : 43/40/32 raw prior 45 : 33/28/21
+disjoint prior 24 : 18/15/14 all 24 : 22/21/17 common table 16 : 15/14/10 raw 16 : 15/14/10 raw prior 16 : 12/10/8
+six linked prior 16 : 11/11/10 all 16 : 13/13/13 common table 10 : 8/8/8 raw 10 : 8/8/8 raw prior 10 : 7/7/6
+closest T_H0 36.85240234375 36.862875 raw samples 9403564 9434286 9464285 9411904 9436985 9495413 reject True
+scene 8 validated 458 Ali Daren 82 53 other 323
+all centres n, exceed 5m/6m 16 16 13 raw 13 13 12
+closest raw 14.507238281 14.517644531 gap 10.40625 ms
+two linked centres n, exceed 5m/6m 8 8 7 raw 8 8 7
+closest raw 14.507238281 14.517644531 gap 10.40625 ms
+full prior 15 : 15/15/15 all 15 : 15/15/15 common table 10 : 10/10/10 raw 10 : 10/10/10 raw prior 10 : 10/10/10
+disjoint prior 5 : 5/5/5 all 5 : 5/5/5 common table 4 : 4/4/4 raw 4 : 4/4/4 raw prior 4 : 4/4/4
+six linked prior 2 : 2/2/2 all 2 : 2/2/2 common table 2 : 2/2/2 raw 2 : 2/2/2 raw prior 2 : 2/2/2
+closest T_H0 14.5058046875 14.51625 raw samples 3687641 3713853 3740539 3652578 3716517 3791357 reject True
+surface {'cells': 513, '2 windows': 562, '3 windows': 49, '2 unmatched CLclean': 4, 'other shape': 1}
+2 all 558 : 0/0/0 consecutive 1 : 0/0/0 common 556 : 0/0/0 advanced 556 : 65/63/58
+dive n/reject/advanced 1=210/0/30 2=86/0/11 17=15/0/0 19=150/0/19 20=97/0/5
+3 all 49 : 0/0/0 consecutive 0 : 0/0/0 common 49 : 0/0/0 advanced 49 : 10/10/9
+dive n/reject/advanced 1=48/0/10 19=1/0/0
+bottom {'cells': 2411, '2 windows': 2415, '3 windows': 4, '2 unmatched CLclean': 1, 'other shape': 2}
+2 all 2414 : 0/0/0 consecutive 0 : 0/0/0 common 2414 : 0/0/0 advanced 2414 : 246/236/221
+dive n/reject/advanced 1=309/0/80 2=142/0/26 3=86/0/4 4=113/0/4 5=119/0/7 6=116/0/11 7=89/0/6 8=91/0/5 9=104/0/8 10=109/0/10 11=79/0/1 12=117/0/7 13=83/0/9 14=57/0/3 15=59/0/3 16=21/0/3 19=121/0/12 20=112/0/6 21=7/0/1 22=135/0/12 23=2/0/0 24=75/0/5 25=102/0/12 26=96/0/6 27=70/0/5
+3 all 4 : 0/0/0 consecutive 0 : 0/0/0 common 4 : 0/0/0 advanced 4 : 1/1/1
+dive n/reject/advanced 1=1/0/1 19=2/0/0 20=1/0/0

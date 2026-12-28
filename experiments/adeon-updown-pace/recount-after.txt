@@ -1,0 +1,6 @@
+with the depths of #2968: tracks 1700 on 129 station-days, delta +0.0156 (-0.0161 to +0.0527), verdict REFUTED; 2018-2019 -0.0132 (-0.0524 to +0.0219)
+without the days #2986 marks other: tracks 1508 on 110 station-days, delta +0.0083 (-0.0262 to +0.0489), verdict REFUTED; 2018-2019 -0.0455 (-0.0767 to -0.0155)
+both: tracks 1585 on 112 station-days, delta +0.0191 (-0.0134 to +0.0603), verdict REFUTED; 2018-2019 -0.0166 (-0.0565 to +0.0198)
+planned tables without AMAR384 +0.0417 (-0.0082 to +0.1071), worth 28.7 equal days with every recorder
+compared 77 exact values and 87 numbers of after.json (largest difference 4.26e-14)
+PASS (after.json)

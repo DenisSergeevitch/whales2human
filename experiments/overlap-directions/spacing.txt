@@ -1,0 +1,19 @@
+fields [('2017-07-16', '1706-41'), ('2017-07-19', '1706-58'), ('2017-07-31', '1706-121'), ('2017-09-18', '1706-285'), ('2017-10-28', '1705-264')]
+screen {'in five': 2360, 'likely': 715} broad 646
+lines (429, 430, 431) no co-detection False
+429 delay_us 9498 spacing_ms 3.594 clear True upright 1 third 1.000
+430 delay_us 10714 spacing_ms 3.806 clear True upright 1 third 1.000
+431 delay_us 3951 spacing_ms 3.604 clear True upright 1 third 1.000
+429 430 difference_ms 0.212 separated True
+429 431 difference_ms 0.010 separated False
+430 431 difference_ms 0.202 separated True
+lines (524, 525) no co-detection True
+524 delay_us -8500 spacing_ms 3.772 clear False upright 0 third 0.759
+525 delay_us -16134 spacing_ms 3.599 clear True upright 1 third 0.929
+lines (805, 806) no co-detection True
+805 delay_us -11631 spacing_ms 4.096 clear True upright 1 third 0.893
+806 delay_us -2148 spacing_ms 3.912 clear True upright 0 third 0.062
+805 806 difference_ms 0.184 separated True
+lines (1314, 1315) no co-detection True
+1314 delay_us -10368 spacing_ms 3.3 clear False upright 0 third 0.488
+1315 delay_us 8915 spacing_ms 3.913 clear False upright 0 third 0.895

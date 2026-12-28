@@ -1,0 +1,2 @@
+second reading, upright wrong by 10 degrees towards 0+0.538 (+0.315 to +0.775) 82 pairs, 13 days, 10 above 0, worth 5.9; signs p 0.0146; widened x1.83 (+0.129 to +0.971)
+   strangers {'real': np.float64(0.5383630578686915), 'middle': -0.07029999793426404, 'top': 0.15521258989837022, 'p': np.float64(0.001996007984031936), 'pairs': 82}

@@ -1,0 +1,112 @@
+dives sw14_106a 5 4 1.848 2.499 0 2.489 2.711 0
+coverage sw14_106a {'panel': 20, 'no_nose_other': 20, 'outside': 20}
+dives sw14_114b 6 5 1.774 9.472 0 1.891 9.548 0
+coverage sw14_114b {'panel': 22, 'no_nose_repaired': 17, 'both_repaired': 5, 'mirror': 22}
+dives sw14_119a 8 7 2.033 3.347 0 1.612 3.341 0
+coverage sw14_119a {'panel': 36, 'no_nose_other': 36, 'outside': 36}
+dives sw14_119b 7 6 4.477 12.423 1 4.034 12.375 1
+dives sw15_061b 6 5 3.699 41.05 2 3.699 40.765 2
+first sw15_061b cut 1550 samples, base [-24.2024  -10.18485  -1.62625] plus 20 y [-41.57692 -10.04544   0.10672]
+sw15_061b zero max [0.00016 0.00008 0.00021]
+coverage sw15_061b {'panel': 850, 'no_nose_repaired': 38, 'both_repaired': 175, 'both_other': 637, 'outside': 637, 'late': 189, 'paired': 24}
+dives sw15_078a 7 6 2.293 2.666 0 1.95 3.171 0
+coverage sw15_078a {'panel': 112, 'no_nose_other': 112, 'outside': 112}
+dives sw15_085a 6 5 3.279 5.194 0 2.645 3.613 0
+coverage sw15_085a {'panel': 227, 'no_nose_other': 125, 'both_other': 102, 'outside': 227}
+dives sw15_090a 7 6 9.502 31.799 2 9.193 32.968 2
+first sw15_090a cut 6200 samples, base [-25.17778  -8.53495  19.05311] plus 20 y [-11.69498   4.92144  18.68834]
+sw15_090a zero max [0.0001  0.00006 0.00006]
+coverage sw15_090a {'panel': 190, 'no_nose_repaired': 26, 'both_other': 65, 'both_repaired': 99, 'outside': 65, 'late': 99, 'paired': 26}
+dives sw15_090b 6 5 4.107 34.334 1 4.107 37.173 1
+dives sw15_091a 8 7 2.35 12.691 1 2.75 13.694 1
+coverage sw15_091a {'panel': 62, 'no_nose_repaired': 16, 'both_other': 3, 'both_repaired': 43, 'outside': 3, 'late': 59}
+dives sw15_097a 6 5 1.771 2.109 0 1.771 2.492 0
+coverage sw15_097a {'panel': 27, 'no_nose_other': 27, 'outside': 27}
+dives sw15_100b 7 6 1.823 11.122 1 2.356 10.894 1
+coverage sw15_100b {'panel': 118, 'no_nose_other': 34, 'both_other': 84, 'outside': 118}
+dives sw16_103a 6 5 1.706 7.349 0 1.686 7.349 0
+coverage sw16_103a {'panel': 84, 'no_nose_repaired': 14, 'both_other': 1, 'both_repaired': 69, 'outside': 1, 'late': 83}
+dives sw16_133a 5 4 1.158 1.938 0 1.413 1.753 0
+coverage sw16_133a {'panel': 21, 'both_repaired': 21, 'outside': 0, 'late': 21}
+dives sw16_134a 3 2 2.083 3.049 0 2.294 3.429 0
+first sw16_134a cut 682 samples, base [-9.29999 -1.82628  4.47901] plus 20 y [-15.93827  -2.14851   1.73917]
+sw16_134a zero max [0.00009 0.00006 0.00011]
+coverage sw16_134a {'panel': 20, 'no_nose_repaired': 20, 'outside': 0, 'late': 18, 'paired': 2}
+coverage total {'panel': 1789, 'no_nose_other': 354, 'outside': 1246, 'no_nose_repaired': 131, 'both_repaired': 412, 'mirror': 22, 'both_other': 892, 'late': 469, 'paired': 52}
+dives total 93 78 2.345 15.219 8 2.627 14.991 8
+dives without sw14_106 88 74 2.422 16.242 8 2.627 15.711 8
+dives without sw14_114 87 73 2.493 16.378 8 2.645 15.771 8
+dives without sw14_119 78 65 2.34 16.155 7 2.551 15.881 7
+dives without sw15_061 87 73 2.295 13.127 6 2.551 13.127 6
+dives without sw15_078 86 72 2.482 16.754 8 2.643 16.07 8
+dives without sw15_085 87 73 2.291 16.498 8 2.613 15.891 8
+dives without sw15_090 80 67 2.245 8.793 5 2.313 9.191 5
+dives without sw15_091 85 71 2.34 14.451 7 2.613 14.451 7
+dives without sw15_097 87 73 2.613 16.498 8 2.645 15.891 8
+dives without sw15_100 86 72 2.422 14.391 7 2.627 14.391 7
+dives without sw16_103 87 73 2.35 16.498 8 2.641 15.891 8
+dives without sw16_133 88 74 2.553 16.242 8 2.655 15.711 8
+dives without sw16_134 90 76 2.345 15.731 8 2.627 15.351 8
+prior repaired 5.6 412 median [1.40379 0.12286 0.13434] max [50.09418 20.74737 35.9896 ] witness 409 large [100 101  95] flips P,Y [20 20]
+prior repaired 0 412 median [4.64355 0.73092 0.66832] max [48.81875 24.2214  43.12237] witness 412 large [178 169 162] flips P,Y [34 27]
+prior other 5.6 892 median [5.11965 0.28308 0.33665] max [14.80033  8.85211  9.89137] witness 892 large [457 229 175] flips P,Y [40 11]
+prior other 0 892 median [3.14403 0.19218 0.2398 ] max [16.94388 11.63991  7.51275] witness 892 large [253 188 140] flips P,Y [30  9]
+prior sw14_114b repaired 0 5 median [15.59192  0.2727   0.33092] max [16.08413  1.01909  2.19358] witness 5 large [5 1 1] flips P,Y [0 0]
+prior sw14_114b repaired 5.6 5 median [10.50566  0.51483  0.30338] max [11.01718  1.45682  2.98047] witness 5 large [5 1 1] flips P,Y [0 0]
+prior sw15_061b other 0 637 median [3.4318  0.21228 0.27428] max [11.49498 11.63991  7.47419] witness 637 large [207 130 106] flips P,Y [15  8]
+prior sw15_061b other 5.6 637 median [6.09678 0.29726 0.33505] max [14.80033  8.85211  9.89137] witness 637 large [388 163 135] flips P,Y [28  9]
+prior sw15_061b repaired 0 175 median [4.07245 0.45183 0.35985] max [48.81875 15.7962  11.48889] witness 175 large [70 54 52] flips P,Y [7 9]
+prior sw15_061b repaired 5.6 175 median [1.42694 0.03601 0.04701] max [50.09418 15.83477 13.55392] witness 175 large [34 34 33] flips P,Y [ 8 11]
+prior sw15_085a other 0 102 median [1.71601 0.19717 0.26493] max [4.42405 3.78784 2.58168] witness 102 large [ 0 20  7] flips P,Y [4 0]
+prior sw15_085a other 5.6 102 median [4.41765 0.2066  0.27888] max [7.37152 8.40258 6.41908] witness 102 large [41 24  9] flips P,Y [3 2]
+prior sw15_090a other 0 65 median [9.2314  1.23188 0.6092 ] max [14.68227  9.5662   7.51275] witness 65 large [45 37 25] flips P,Y [11  1]
+prior sw15_090a other 5.6 65 median [4.64554 0.67003 0.45798] max [9.94075 7.63148 4.05631] witness 65 large [27 23 17] flips P,Y [4 0]
+prior sw15_090a repaired 0 99 median [5.02581 1.09466 1.0109 ] max [42.1917  24.2214  43.12237] witness 99 large [50 51 50] flips P,Y [12  5]
+prior sw15_090a repaired 5.6 99 median [3.97352 0.89486 0.79597] max [40.19849 20.74737 35.9896 ] witness 99 large [44 46 45] flips P,Y [7 4]
+prior sw15_091a other 0 3 median [1.91833 0.08266 0.22371] max [2.37153 1.269   0.29423] witness 3 large [0 1 0] flips P,Y [0 0]
+prior sw15_091a other 5.6 3 median [3.31799 0.07886 0.056  ] max [3.37236 0.65305 0.07363] witness 3 large [0 0 0] flips P,Y [0 0]
+prior sw15_091a repaired 0 43 median [4.99546 0.68955 0.70422] max [29.02572  6.79239  9.67653] witness 43 large [21 19 17] flips P,Y [6 6]
+prior sw15_091a repaired 5.6 43 median [0.13777 0.05807 0.10955] max [27.43064  9.24159  8.80254] witness 42 large [6 9 7] flips P,Y [3 4]
+prior sw15_100b other 0 84 median [0.43656 0.0125  0.04189] max [0.63058 0.69463 1.08701] witness 84 large [0 0 1] flips P,Y [0 0]
+prior sw15_100b other 5.6 84 median [3.12633 0.19685 0.39102] max [4.92788 7.75781 7.37794] witness 84 large [ 0 19 13] flips P,Y [5 0]
+prior sw16_103a other 0 1 median [16.94388  0.29785  5.70733] max [16.94388  0.29785  5.70733] witness 1 large [1 0 1] flips P,Y [0 0]
+prior sw16_103a other 5.6 1 median [11.89748  0.2072   5.24162] max [11.89748  0.2072   5.24162] witness 1 large [1 0 1] flips P,Y [0 0]
+prior sw16_103a repaired 0 69 median [4.59502 0.94751 0.8603 ] max [16.50769 14.33622  6.66529] witness 69 large [27 33 32] flips P,Y [5 4]
+prior sw16_103a repaired 5.6 69 median [0.44855 0.20819 0.13462] max [11.73743 14.06273  6.63745] witness 69 large [11 10  9] flips P,Y [2 1]
+prior sw16_133a repaired 0 21 median [3.79327 1.16798 0.78741] max [ 5.30963 13.82702  8.38834] witness 21 large [ 5 11 10] flips P,Y [4 3]
+prior sw16_133a repaired 5.6 21 median [0.24751 0.05713 0.11615] max [0.51697 1.80738 0.57186] witness 19 large [0 1 0] flips P,Y [0 0]
+suffix all 20 52 median [16.61129  5.55959  2.9511 ] max [19.7395  25.86006 20.10204] witness 52 large [52 52 42] flips P,Y [26 11]
+suffix all 5 52 median [4.14753 1.384   0.69097] max [ 4.93734 13.1407   4.98516] witness 52 large [ 0 32 20] flips P,Y [7 0]
+suffix sw15_061b 20 24 median [16.8864   4.09591  3.06034] max [18.76639 14.587   20.10204] witness 24 large [24 24 19] flips P,Y [11  6]
+suffix sw15_061b 5 24 median [4.21611 1.94279 0.76821] max [4.68426 6.89001 4.98516] witness 24 large [ 0 15  9] flips P,Y [3 0]
+suffix sw15_090a 20 26 median [16.56043  6.07493  2.9511 ] max [19.7395  25.86006 10.82285] witness 26 large [26 26 22] flips P,Y [13  4]
+suffix sw15_090a 5 26 median [4.13111 1.24061 0.68376] max [ 4.93734 13.1407   2.74824] witness 26 large [ 0 15 10] flips P,Y [3 0]
+suffix sw16_134a 20 2 median [14.89019  5.39632  6.28288] max [18.19705  6.47313 12.12751] witness 2 large [2 2 1] flips P,Y [2 1]
+suffix sw16_134a 5 2 median [3.66966 2.3668  1.55039] max [4.54588 3.19523 3.0589 ] witness 2 large [0 2 1] flips P,Y [1 0]
+suffix x 20 52 median [1.41748 0.15322 0.14988] max [ 9.10568 12.98531  2.2378 ] witness 52 large [2 9 6] flips P,Y [3 0]
+suffix y 20 52 median [14.91435  2.26007  1.03082] max [19.7395  25.86006 18.52399] witness 52 large [44 40 28] flips P,Y [8 3]
+suffix z 20 52 median [10.68884  2.48842  1.86647] max [19.02366 20.84754 12.03474] witness 52 large [41 41 36] flips P,Y [7 2]
+suffix x -20 52 median [1.47386 0.16191 0.10211] max [6.97153 8.46645 4.1365 ] witness 52 large [1 6 6] flips P,Y [1 0]
+suffix y -20 52 median [14.42279  2.44279  1.06854] max [19.73547 12.78777 20.10204] witness 52 large [44 37 27] flips P,Y [7 2]
+suffix z -20 52 median [10.51601  3.37791  2.07356] max [19.23325 13.23053 12.50707] witness 52 large [41 39 38] flips P,Y [15  4]
+suffix x 5 52 median [0.37672 0.03026 0.03183] max [2.11246 6.09144 0.67972] witness 52 large [0 3 0] flips P,Y [1 0]
+suffix y 5 52 median [3.72735 0.32043 0.2774 ] max [ 4.93707 13.1407   4.88372] witness 52 large [ 0 13 11] flips P,Y [3 0]
+suffix z 5 52 median [2.70317 0.48915 0.54712] max [4.78499 7.64326 3.05538] witness 51 large [ 0 15 14] flips P,Y [1 0]
+suffix x -5 52 median [0.37725 0.03317 0.02328] max [1.97859 3.17644 0.81977] witness 51 large [0 1 0] flips P,Y [1 0]
+suffix y -5 52 median [3.70665 0.36811 0.27121] max [4.93734 8.32029 4.98516] witness 52 large [ 0  9 11] flips P,Y [2 0]
+suffix z -5 52 median [2.64227 0.76527 0.57773] max [ 4.79646 12.98932  3.0589 ] witness 52 large [ 0 20 15] flips P,Y [5 0]
+post hoc: mean >5, frequency changed, P flipped free, P flipped fixed
+common x 20 cases [ 2 10  3  0] dates [1, 3, 3, 0]
+common y 20 cases [44 31  8  2] dates [3, 3, 2, 2]
+common z 20 cases [41 29  7  2] dates [3, 3, 2, 1]
+common x -20 cases [1 5 1 0] dates [1, 3, 1, 0]
+common y -20 cases [44 35  7  1] dates [3, 3, 3, 1]
+common z -20 cases [41 35 15  2] dates [3, 3, 3, 2]
+common x 5 cases [0 4 1 0] dates [0, 2, 1, 0]
+common y 5 cases [ 0 14  3  0] dates [0, 3, 3, 0]
+common z 5 cases [ 0 15  1  0] dates [0, 2, 1, 0]
+common x -5 cases [0 2 1 0] dates [0, 2, 1, 0]
+common y -5 cases [ 0 16  2  0] dates [0, 3, 1, 0]
+common z -5 cases [ 0 17  5  0] dates [0, 3, 2, 0]
+common union 20 cases [52 50 26  6] dates [3, 3, 3, 3]
+common union 5 cases [ 0 32  7  0] dates [0, 3, 3, 0]

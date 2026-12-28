@@ -1,0 +1,23 @@
+2022 {'offset': 1871, 'eligible': 620, 'short': 120, 'other': 23}
+2023 {'eligible': 661, 'offset': 1931, 'other': 5, 'short': 71}
+2024 {'offset': 1343, 'eligible': 572, 'short': 52, 'other': 12}
+revised lag-2 response +1.000000 +1.000000 +0.000000
+observed original and revised -0.010477 -0.010213
+0 to 0.25 s: +0.00000000
+0 to 0.5 s: +0.00000000
+0 to 1 s: +0.00000000
+1 to 5 s: +0.00212639
+2 to 5 s: +0.50041970
+early weight=0.52709608 late weight=0.47290392 net=-0.0000000000
+primary equal rows=+0.007601 first only=+0.060188 n=415
+2022 equal rows=+0.022224 first only=+0.043117 n=231
+2023 equal rows=-0.058296 first only=-0.510128 n=229
+2023 661 cases 229 weeks 19 beta=-0.357392 prior=-0.071033 signed=-0.046454 raw=-0.129189
+totals actual,swap P B immediate 1050 1013 1044 1028 68 117 unique seconds=351.6765 shared=970.3235
+ticks 425 bouts 148 recordings 141 days 55
+residual x2=0.979003 first quarter loss=+0.091745
+swap sign -1 392 A,C,Y per unique second -0.106626 +0.166599 -0.273225
+swap sign 1 269 A,C,Y per unique second -0.137113 +0.122820 -0.259933
+SE=0.310663 range=-0.966291,+0.251507 deletions=-0.504537,-0.093607
+counterexample AMAR700.20230522T060138Z case 0 tick from 1 3 counts 2 1 1 2 0 0
+2024 equal rows=-0.008614 first only=+0.062735 n=184

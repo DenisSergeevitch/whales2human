@@ -1,0 +1,48 @@
+Strict manifest check: PASS (36/36 pinned files verified, none missing).
+
+=== 1. EXACT POOLED TOTALS & TRUE TIME-REVERSAL PLACEBO (12 SCORING TRUSTED TABLES) ===
+  Pooled clicks in ghost_50: 17497 / 120229 (14.55%)
+  Pooled ghost_50 sources:   1018 / 5019 (20.28%)
+  Opposite-sign ghost_50:    2 / 5019 (0.04%)
+  True time-rev ghost_50:    1 / 5019 (0.02%)
+  Table g50 range:           5.0% to 38.6%
+  Table g35 range:           11.3% to 48.6%
+
+=== 2. LEAVE-ONE-DATE-OUT STABILITY (5 TRUSTED SCORING DATES) ===
+  drop 1981-11-12: pooled_g50= 15.2%, med_date_g50= 16.9%, louder= 28.1%
+  drop 1983-11-09: pooled_g50= 21.5%, med_date_g50= 19.3%, louder= 24.6%
+  drop 1984-03-20: pooled_g50= 20.6%, med_date_g50= 18.6%, louder= 19.8%
+  drop 1990-04-06: pooled_g50= 24.1%, med_date_g50= 19.3%, louder= 22.5%
+  drop 1994-05-05: pooled_g50= 20.2%, med_date_g50= 16.9%, louder= 18.9%
+  LODO ranges: pooled_g50=15.2%–24.1%, med_date_g50=16.9%–19.3%, louder=18.9%–28.1%
+
+=== 3. COLLISION STABILITY (HALF-TAPE, 0.1 ms TOLERANCE, STABLE INTERIOR CLICKS) ===
+  First half of each table:  dom=18142, opp= 694 (26.1x); sign preserved in both halves: 12/12
+  Second half of each table: dom=17152, opp= 569 (30.1x)
+  Tight tolerance (0.1 ms):  dom=12126, opp= 226 (53.7x)
+  Stable interior clicks:    dom= 7938, opp= 220 (36.1x)
+
+=== 4. BURST-OVERLAP DENSITY CONTROL (12 TRUSTED SCORING TABLES) ===
+  Observed ghost_50 removal:                1698 -> 691 (59.3% reduction)
+  Analytic table-matched random removal:    1698 -> 839.2 (50.6% reduction)
+  Stratified perm (burst-count + len bin, 2000 draws): mean=789.5 (53.5% red.), 95% range=[744, 837], draws <= 691: 0/2000
+  Excluding 81019 (10 tables):              539 -> 363 (32.7%) vs random 389.2 (27.8%)
+  81019 share of all removed overlaps:      831 / 1007 (82.5%)
+  Removed pairs w/ direct click u-collision:630 / 1007 (none: 377); ghost-primary-leader pairs: 158 / 1007
+
+=== 5. APPROXIMATE drop_echoes COUNTERFACTUAL & 0.1 dB ROUNDING CHECK (1,018 ghost_50) ===
+  Louder vs primary leader (n=228): lt60=87, ge60_no_const_lag=32, pass_both_timing=109 (against ANY published source: 111)
+  Quieter/equal vs primary (n=790): lt60=416, ge60_no_const_lag=371, pass_both_timing=3 (against ANY published source: 3)
+  Rounding check: dB_louder=228 (22.4%), linear_amp_louder=231 (22.7%), exceeding >0.1 dB rounding bound=222 (21.8%), exact dB ties=5
+
+=== 6. CAUSAL-PREFIX W01 SENSITIVITY (GHOST LABELS RESTRICTED TO <= CLICK 9 + 5 ms) ===
+  81019_23  : openings=45, orig_clean= 3, retro_clean= 6, causal_clean= 6, diff_openings=4
+  83022_34  : openings= 7, orig_clean= 0, retro_clean= 0, causal_clean= 0, diff_openings=0
+  83031_34  : openings= 2, orig_clean= 1, retro_clean= 1, causal_clean= 1, diff_openings=0
+  84015_34  : openings= 7, orig_clean= 0, retro_clean= 0, causal_clean= 0, diff_openings=0
+  84017_12  : openings= 2, orig_clean= 2, retro_clean= 2, causal_clean= 2, diff_openings=0
+  87018_34  : openings= 1, orig_clean= 0, retro_clean= 0, causal_clean= 0, diff_openings=0
+  90012_12  : openings= 6, orig_clean= 0, retro_clean= 0, causal_clean= 0, diff_openings=0
+  90026_12  : openings=13, orig_clean= 0, retro_clean= 0, causal_clean= 0, diff_openings=0
+  94002_34  : openings= 2, orig_clean= 1, retro_clean= 1, causal_clean= 1, diff_openings=0
+  POOLED (10 shift-passing scoring tapes): openings=85, orig_clean=7, retro_clean=10, causal_clean=10, openings changing cleanliness=4

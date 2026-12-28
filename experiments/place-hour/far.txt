@@ -1,0 +1,6 @@
+inside        15 to 60 days away, same hour                                  pairs +0.23 (-0.01 to +0.41)   strangers +0.12 (+0.04 to +0.23)   more by +0.11 (-0.13 to +0.30)   475 pairs
+inside        15 to 60 days away, same hour, without the two heaviest weeks  pairs +0.20 (-0.09 to +0.45)   strangers +0.14 (+0.02 to +0.27)   more by +0.05 (-0.21 to +0.31)   333 pairs
+inside        15 to 60 days away, any hour                                   pairs +0.23 (-0.01 to +0.41)   strangers +0.01 (-0.03 to +0.05)   more by +0.21 (-0.04 to +0.41)   489 pairs
+inside,south  15 to 60 days away, same hour                                  pairs +0.24 (+0.05 to +0.41)   strangers +0.08 (-0.01 to +0.17)   more by +0.16 (-0.03 to +0.34)   650 pairs
+inside,south  15 to 60 days away, same hour, without the two heaviest weeks  pairs +0.18 (-0.01 to +0.39)   strangers +0.09 (-0.01 to +0.20)   more by +0.09 (-0.09 to +0.28)   531 pairs
+inside,south  15 to 60 days away, any hour                                   pairs +0.24 (+0.03 to +0.41)   strangers +0.01 (-0.02 to +0.04)   more by +0.23 (+0.02 to +0.40)   665 pairs

@@ -59,7 +59,7 @@ class Pulse:
     retired: tuple
 
 
-def detect(x, day, count, reverse):
+def detect(x, day, count, reverse, witness="either"):
     if reverse:
         x = x[::-1]
         span, short, near, far = REVERSE[day]
@@ -92,7 +92,8 @@ def detect(x, day, count, reverse):
         b, c = a+round(near*slope), a+round(far*slope)
         _, r2 = match(ref, x[1], b-10, b+10)
         _, r3 = match(ref, x[2], c-15, c+15)
-        if r1 < .60 or max(r2, r3) < .60:
+        support = {"either": max(r2, r3), "two": r2, "three": r3}[witness]
+        if r1 < .60 or support < .60:
             count["first triplet"] += 1
             continue
         count["all six support"] += int(min(r2, r3) >= .60)

@@ -42,6 +42,16 @@ def angles(m):
     return pitch, roll, np.arctan2(-(M[:, 1] * np.cos(roll) - M[:, 2] * np.sin(roll)), x)
 
 
+def slide(m, turn, by):
+    """the record as a file would hold it if its turn from tag to whale moved by the angle `by` (one for each sample) about the axis of the head"""
+    c, s, o = np.cos(by), np.sin(by), 0 * by
+    move = np.stack([np.stack([c, -s, o], -1), np.stack([s, c, o], -1), np.stack([o, o, o + 1], -1)], -2)
+    m = {k: v.copy() for k, v in m.items()}
+    m["Aw"], m["Mw"] = (np.einsum("nij,nj->ni", move, m[k] @ turn.T) for k in ("A", "M"))
+    m["pitch"], m["roll"], m["head"] = (x[:, None] for x in angles(m))
+    return m
+
+
 class Repairs(unittest.TestCase):
     def setUp(self):
         self.box = tempfile.TemporaryDirectory()
@@ -98,6 +108,69 @@ class Repairs(unittest.TestCase):
                 np.testing.assert_allclose(np.exp(1j * got[k][:, 0]), np.exp(1j * want), atol=1e-6, err_msg=f"{k}, {blame}")
             again = s06.loadmat(self.save(got, "sw14_119b"), blame=blame)
             np.testing.assert_array_equal(again["head"], got["head"])
+
+    def table(self, tag, *rows):
+        """a table of turns for this test: from, to, turn"""
+        old, s06.TURNS = s06.TURNS, Path(self.box.name) / "stays.csv"
+        self.addCleanup(setattr, s06, "TURNS", old)
+        head = ["tag", "from_s", "to_s", "dives", "drifts", "off", *(f"{a}_{c}" for a in ("forward", "right", "up") for c in "xyz")]
+        s06.TURNS.write_text("\n".join([",".join(head)] + [",".join(map(str, (tag, a, b, 1, 1, 0, *turn.ravel()))) for a, b, turn in rows]) + "\n")
+
+    def test_a_posture_that_drifts_is_put_right_on_request(self):
+        good = record(1200)
+        turn = good["Aw"].T @ good["A"] @ np.linalg.inv(good["A"].T @ good["A"])
+        m = slide(good, turn, np.radians(np.linspace(0, 60, 12000)))
+        self.table("sw15_061b", (100, 700, turn), (900, 1200, turn))
+        f, inside = self.save(m, "sw15_061b"), np.zeros(12000, bool)
+        inside[1000:7000] = inside[9000:] = True
+        self.assertGreater(np.abs(m["pitch"] - good["pitch"])[inside].max(), .5)
+        got = s06.loadmat(f, repair=("posture",))
+        for k in ("Aw", "Mw"):
+            np.testing.assert_allclose(got[k][inside], good[k][inside], atol=1e-6, err_msg=k)
+        for k, want in zip(("pitch", "roll", "head"), angles(good)):
+            np.testing.assert_allclose(np.exp(1j * got[k][inside, 0]), np.exp(1j * want[inside]), atol=1e-6, err_msg=k)
+        for k in m:
+            same = slice(None) if k in ("p", "A", "M", "fs") else ~inside
+            np.testing.assert_array_equal(got[k][same], m[k][same], err_msg=k)
+        self.assertEqual(s06.jumps("sw15_061b"), [100, 700, 900, 1200])
+        np.testing.assert_array_equal(s06.loadmat(f, repair=("posture",), variable_names="pitch")["pitch"], got["pitch"])
+
+    def test_nothing_changes_the_posture_unasked(self):
+        good = record(1200)
+        turn = good["Aw"].T @ good["A"] @ np.linalg.inv(good["A"].T @ good["A"])
+        m = slide(good, turn, np.radians(np.linspace(0, 60, 12000)))
+        said = io.StringIO()
+        with contextlib.redirect_stderr(said):
+            got = s06.loadmat(self.save(m, "sw15_061b"))
+        for k in ("pitch", "roll", "head", "Aw", "Mw"):
+            np.testing.assert_array_equal(got[k], m[k])
+        self.assertIn("add posture to S06_REPAIR", " ".join(s06.notes(got)))
+        self.assertEqual(said.getvalue(), "")                          # a direct call prints nothing: only notes(m) says it
+        self.assertNotIn("posture", " ".join(s06.notes(s06.loadmat(self.save(m, "sw15_061b"), variable_names=["p", "fs"]))))
+
+    def test_a_drift_and_a_mirrored_sensor_in_one_record(self):
+        for blame in ("acc", "mag"):
+            good, mirror = record(1200), np.array([-1, 1, 1.])
+            turn = good["Aw"].T @ good["A"] @ np.linalg.inv(good["A"].T @ good["A"])
+            bad = {k: v.copy() for k, v in good.items()}
+            key = "A" if blame == "acc" else "M"
+            bad[key] = bad[key] * mirror
+            held = np.diag([1, -1, 1]) @ turn @ np.diag(mirror) if blame == "acc" else turn          # the turn that fits the raw axes as published
+            bad = slide(bad, held, np.radians(np.linspace(0, 60, 12000)))
+            self.table("sw14_106b", (0, 1200, held))
+            got = s06.loadmat(self.save(bad, "sw14_106b"), repair=("compass", "posture"), blame=blame)
+            for k in ("A", "M", "Aw", "Mw"):
+                np.testing.assert_allclose(got[k], good[k], atol=1e-6, err_msg=f"{k}, {blame}")
+            for k, want in zip(("pitch", "roll", "head"), angles(good)):
+                np.testing.assert_allclose(np.exp(1j * got[k][:, 0]), np.exp(1j * want), atol=1e-6, err_msg=f"{k}, {blame}")
+            again = s06.loadmat(self.save(got, "sw14_106b"), repair=("compass", "posture"), blame=blame)
+            np.testing.assert_array_equal(again["pitch"], got["pitch"])
+            self.assertIn("left alone", " ".join(s06.notes(again)))
+
+    def test_the_list_of_drifting_tags_is_that_of_the_table(self):
+        with open(s06.TURNS) as f:
+            tags = {line.split(",")[0] for line in f} - {"tag"}
+        self.assertEqual({t for t in tags if s06.stays(t)}, set(s06.POSTURE))
 
     def test_only_what_was_asked_for_comes_back(self):
         f = self.save(record(1200), "sw14_106b")

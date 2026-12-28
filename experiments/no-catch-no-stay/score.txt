@@ -1,0 +1,66 @@
+NORWAY, THE NEW DATES ALONE: 198 dives, 181 with an ascent at risk, 173 with a dive to compare, 10 units; cue at the ascent 21, expected 15.4
+  MAIN                                                       hazard x0.75 (0.38 to 1.48), p 0.3694
+  without one unit: x0.63 (without 2019-09-16) to x0.84 (without 2019-08-31)
+  cue one minute earlier (guard 2)                           hazard x0.54 (0.36 to 0.83), p 0.0099
+  cue two minutes earlier                                    hazard x0.68 (0.45 to 1.02), p 0.0618
+  not yet rising (< 10 m in 3 min)                           hazard x0.74 (0.22 to 2.44), p 0.5768
+  cue of the previous dive, same minute                      hazard x2.04 (1.16 to 3.58), p 0.0186
+  dose min(G,5), per minute                                  hazard x0.91 (0.81 to 1.02), p 0.0830
+  risk sets of the whole sea                                 hazard x0.79 (0.47 to 1.33), p 0.3333
+  cue and clock only, no other feature                       hazard x1.57 (0.75 to 3.27), p 0.2016
+  ascent by the study teams' states                          hazard x0.93 (0.48 to 1.78), p 0.7989
+      191 dives
+  without dives after other sounds                           hazard x1.49 (0.61 to 3.67), p 0.3347
+      78 dives
+  heaviest units: 2019-08-31 29%, 2019-09-05 19%, 2019-08-29 10%, 2019-09-07 9%
+  unit: cue at ascent - expected: 2019-08-29 3-1.2, 2019-08-31 5-5.8, 2019-09-01 0-0.2, 2019-09-02 1-0.8, 2019-09-05 4-2.7, 2019-09-07 1-1.2, 2019-09-10 1-0.8, 2019-09-11 2-0.6, 2019-09-12 0-0.9, 2019-09-16 4-1.1
+  forecast, log loss: constant 0.1746, without the cue 0.1448, with the cue 0.1450 | gain of the cue -0.00020 (-0.00099 to +0.00050); 4269 moments, 181 ascents
+NORWAY, THE OLD DATES ALONE: 235 dives, 173 with an ascent at risk, 155 with a dive to compare, 19 units; cue at the ascent 52, expected 53.2
+  MAIN                                                       hazard x1.14 (0.57 to 2.31), p 0.6970
+  without one unit: x0.95 (without 2005-07-15) to x1.44 (without 2010-05-30)
+  cue one minute earlier (guard 2)                           hazard x0.68 (0.48 to 0.96), p 0.0313
+  cue two minutes earlier                                    hazard x0.86 (0.62 to 1.19), p 0.3417
+  not yet rising (< 10 m in 3 min)                           hazard x1.73 (0.49 to 6.11), p 0.3687
+  cue of the previous dive, same minute                      hazard x0.73 (0.28 to 1.86), p 0.4843
+  dose min(G,5), per minute                                  hazard x0.99 (0.81 to 1.20), p 0.9151
+  risk sets of the whole sea                                 hazard x0.89 (0.47 to 1.68), p 0.6970
+  cue and clock only, no other feature                       hazard x0.96 (0.59 to 1.54), p 0.8447
+  ascent by the study teams' states                          hazard x0.88 (0.41 to 1.91), p 0.7316
+      216 dives
+  without dives after other sounds                           hazard x1.89 (0.79 to 4.54), p 0.1396
+      136 dives
+  with pitch and hour                                        hazard x1.29 (0.69 to 2.45), p 0.4051
+  without the clicking rule                                  hazard x1.11 (0.54 to 2.28), p 0.7582
+  heaviest units: 2005-07-18 19%, 2005-07-15 13%, 2017-07-05 10%, 2010-05-30 10%
+  unit: cue at ascent - expected: 2005-07-15 10-6.8, 2005-07-18 8-8.6, 2009-06-02 4-3.8, 2009-06-09 0-0.0, 2010-05-27 5-6.1, 2010-05-29 5-5.1, 2010-05-30 1-3.8, 2016-05-05 0-0.0, 2016-05-09 1-0.7, 2016-05-10 2-1.0, 2016-05-13 3-5.1, 2016-05-14 0-0.0, 2016-05-15 0-0.8, 2017-06-28 0-1.7, 2017-07-01 2-1.8, 2017-07-03 1-1.3, 2017-07-05 6-4.3, 2017-07-07 1-1.0, 2017-07-10 3-1.4
+  forecast, log loss: constant 0.2366, without the cue 0.2180, with the cue 0.2185 | gain of the cue -0.00053 (-0.00136 to +0.00024); 3189 moments, 173 ascents
+NORWAY, ALL DATES (decides): 433 dives, 354 with an ascent at risk, 328 with a dive to compare, 29 units; cue at the ascent 73, expected 68.7
+  MAIN                                                       hazard x0.94 (0.59 to 1.51), p 0.8032
+  without one unit: x0.83 (without 2005-07-15) to x1.06 (without 2010-05-30)
+  cue one minute earlier (guard 2)                           hazard x0.63 (0.48 to 0.83), p 0.0018
+  cue two minutes earlier                                    hazard x0.81 (0.62 to 1.06), p 0.1196
+  not yet rising (< 10 m in 3 min)                           hazard x1.26 (0.49 to 3.24), p 0.6189
+  cue of the previous dive, same minute                      hazard x1.01 (0.55 to 1.85), p 0.9724
+  dose min(G,5), per minute                                  hazard x0.95 (0.85 to 1.07), p 0.3770
+  risk sets of the whole sea                                 hazard x0.85 (0.55 to 1.32), p 0.4657
+  cue and clock only, no other feature                       hazard x1.12 (0.76 to 1.63), p 0.5587
+  ascent by the study teams' states                          hazard x0.87 (0.52 to 1.45), p 0.5756
+      407 dives
+  without dives after other sounds                           hazard x1.57 (0.89 to 2.78), p 0.1111
+      214 dives
+  heaviest units: 2005-07-18 14%, 2005-07-15 9%, 2019-08-31 8%, 2017-07-05 7%
+  unit: cue at ascent - expected: 2005-07-15 10-6.8, 2005-07-18 8-8.6, 2009-06-02 4-3.8, 2009-06-09 0-0.0, 2010-05-27 5-6.1, 2010-05-29 5-5.1, 2010-05-30 1-3.8, 2016-05-05 0-0.0, 2016-05-09 1-0.7, 2016-05-10 2-1.0, 2016-05-13 3-5.1, 2016-05-14 0-0.0, 2016-05-15 0-0.8, 2017-06-28 0-1.7, 2017-07-01 2-1.8, 2017-07-03 1-1.3, 2017-07-05 6-4.3, 2017-07-07 1-1.0, 2017-07-10 3-1.4, 2019-08-29 3-1.2, 2019-08-31 5-5.8, 2019-09-01 0-0.2, 2019-09-02 1-0.8, 2019-09-05 4-2.7, 2019-09-07 1-1.2, 2019-09-10 1-0.8, 2019-09-11 2-0.6, 2019-09-12 0-0.9, 2019-09-16 4-1.1
+  forecast, log loss: constant 0.2188, without the cue 0.1997, with the cue 0.1998 | gain of the cue -0.00011 (-0.00085 to +0.00065); 7458 moments, 354 ascents
+DOMINICA: 208 dives, 208 with an ascent at risk, 194 with a dive to compare, 20 units; cue at the ascent 29, expected 22.3
+  MAIN                                                       hazard x1.25 (0.60 to 2.59), p 0.5362
+  without one unit: x0.97 (without W017) to x1.56 (without W002)
+  cue one minute earlier (guard 2)                           hazard x1.36 (0.75 to 2.47), p 0.2928
+  cue two minutes earlier                                    hazard x1.08 (0.59 to 1.99), p 0.7833
+  not yet rising (< 10 m in 3 min)                           hazard x2.04 (0.47 to 8.79), p 0.3174
+  cue of the previous dive, same minute                      hazard x1.09 (0.49 to 2.44), p 0.8225
+  dose min(G,5), per minute                                  hazard x1.07 (0.93 to 1.24), p 0.3330
+  risk sets of the whole sea                                 hazard x1.04 (0.61 to 1.80), p 0.8719
+  cue and clock only, no other feature                       hazard x1.44 (0.71 to 2.93), p 0.2902
+  heaviest units: W002 22%, W005 14%, W017 12%, W001 11%
+  unit: cue at ascent - expected: W001 3-2.3, W002 3-5.2, W003 1-0.2, W004 0-0.6, W005 5-2.8, W006 0-0.0, W007 3-1.7, W008 1-0.5, W009 2-1.1, W010 0-0.0, W011 0-0.3, W012 2-1.2, W013 0-0.6, W014 0-0.0, W015 0-0.9, W016 0-0.0, W017 7-2.5, W018 1-0.3, W019 1-1.4, W020 0-0.6
+  forecast, log loss: constant 0.1517, without the cue 0.1132, with the cue 0.1135 | gain of the cue -0.00033 (-0.00061 to -0.00011); 5952 moments, 208 ascents

@@ -1,0 +1,57 @@
+== 3 clicks or more (the rule)
+SHALLOW, 685 to 1,067 m -5% (-10 to +0), against before +0%, after -10%, shares 0.276 0.277 0.306, 1156 evenings
+DEEP, 1,375 m and more +5% (+0 to +11), against before +4%, after +7%, shares 0.246 0.256 0.239, 1220 evenings
+VOTE 1, below both sides together: one-sided p 0.0285
+HOLE, below each side: before p 0.5279, after p 0.0010
+shallow minus deep -10 points (-18 to -3), one-sided p 0.0026
+  S6 685 m             -3% (-10 to +4), against before +4%, after -9%, shares 0.259 0.268 0.296, 658 evenings
+  S3 712 m             -10% (-20 to +1), against before -5%, after -14%, shares 0.219 0.207 0.241, 311 evenings
+  S9 1,067 m           -4% (-14 to +6), against before -2%, after -6%, shares 0.433 0.423 0.449, 187 evenings
+  S3 1,375 m           +1% (-8 to +11), against before +1%, after +1%, shares 0.253 0.256 0.253, 395 evenings
+  S1 1,413 m           +5% (-8 to +17), against before +5%, after +6%, shares 0.187 0.196 0.185, 313 evenings
+  S9 1,526 m           +7% (-4 to +19), against before +2%, after +12%, shares 0.255 0.262 0.234, 329 evenings
+  S1 2,148 m           +12% (+0 to +24), against before +10%, after +13%, shares 0.317 0.349 0.309, 183 evenings
+== 1 click or more
+SHALLOW, 685 to 1,067 m -3% (-7 to +1), against before +0%, after -6%, shares 0.337 0.338 0.361, 1156 evenings
+DEEP, 1,375 m and more +2% (-2 to +6), against before -0%, after +4%, shares 0.320 0.319 0.306, 1220 evenings
+shallow minus deep -5 points (-11 to +1), one-sided p 0.0568
+  S6 685 m             -1% (-7 to +5), against before +4%, after -5%, shares 0.311 0.323 0.340, 658 evenings
+  S3 712 m             -4% (-11 to +5), against before -1%, after -8%, shares 0.288 0.285 0.309, 311 evenings
+  S9 1,067 m           -7% (-16 to +0), against before -6%, after -8%, shares 0.508 0.478 0.521, 187 evenings
+  S3 1,375 m           +4% (-4 to +13), against before -0%, after +8%, shares 0.329 0.329 0.305, 395 evenings
+  S1 1,413 m           -3% (-14 to +7), against before -5%, after -0%, shares 0.252 0.240 0.241, 313 evenings
+  S9 1,526 m           +0% (-10 to +10), against before -2%, after +2%, shares 0.331 0.325 0.319, 329 evenings
+  S1 2,148 m           +6% (-3 to +18), against before +6%, after +6%, shares 0.396 0.422 0.396, 183 evenings
+== 6 clicks or more
+SHALLOW, 685 to 1,067 m -6% (-11 to -0), against before -1%, after -10%, shares 0.240 0.237 0.264, 1156 evenings
+DEEP, 1,375 m and more +4% (-1 to +10), against before +1%, after +7%, shares 0.205 0.207 0.193, 1220 evenings
+shallow minus deep -10 points (-18 to -2), one-sided p 0.0060
+  S6 685 m             -6% (-13 to +2), against before +1%, after -12%, shares 0.225 0.228 0.259, 658 evenings
+  S3 712 m             -5% (-18 to +8), against before +2%, after -11%, shares 0.170 0.174 0.196, 311 evenings
+  S9 1,067 m           -6% (-17 to +5), against before -8%, after -5%, shares 0.406 0.375 0.393, 187 evenings
+  S3 1,375 m           +0% (-10 to +11), against before -1%, after +2%, shares 0.213 0.209 0.206, 395 evenings
+  S1 1,413 m           +3% (-9 to +16), against before +1%, after +5%, shares 0.158 0.160 0.152, 313 evenings
+  S9 1,526 m           +7% (-5 to +19), against before +4%, after +10%, shares 0.202 0.210 0.191, 329 evenings
+  S1 2,148 m           +9% (-3 to +25), against before +3%, after +17%, shares 0.270 0.278 0.238, 183 evenings
+== more than 4 clicks a second
+SHALLOW, 685 to 1,067 m -2% (-10 to +7), against before +4%, after -7%, shares 0.107 0.111 0.120, 1156 evenings
+DEEP, 1,375 m and more +16% (+5 to +29), against before +2%, after +35%, shares 0.071 0.073 0.054, 1220 evenings
+shallow minus deep -18 points (-34 to -4), one-sided p 0.0055
+  S6 685 m             -6% (-18 to +5), against before +17%, after -22%, shares 0.099 0.115 0.147, 658 evenings
+  S3 712 m             +15% (-8 to +42), against before +2%, after +32%, shares 0.064 0.066 0.050, 311 evenings
+  S9 1,067 m           -1% (-19 to +15), against before -17%, after +22%, shares 0.209 0.173 0.142, 187 evenings
+  S3 1,375 m           +12% (-6 to +32), against before +4%, after +22%, shares 0.084 0.087 0.071, 395 evenings
+  S1 1,413 m           +5% (-15 to +30), against before -13%, after +32%, shares 0.080 0.069 0.053, 313 evenings
+  S9 1,526 m           +35% (+2 to +89), against before +35%, after +35%, shares 0.036 0.049 0.036, 329 evenings
+  S1 2,148 m           +27% (+2 to +86), against before -3%, after +83%, shares 0.093 0.090 0.049, 183 evenings
+== dolphins, 10 high clicks or more
+SHALLOW, 685 to 1,067 m -4% (-16 to +10), against before +48%, after -29%, shares 0.078 0.116 0.164, 1156 evenings
+DEEP, 1,375 m and more -13% (-24 to -2), against before +86%, after -44%, shares 0.064 0.118 0.209, 1220 evenings
+shallow minus deep +9 points (-7 to +27), one-sided p 0.8588
+  S6 685 m             -7% (-22 to +10), against before +58%, after -34%, shares 0.070 0.110 0.168, 658 evenings
+  S3 712 m             +7% (-18 to +38), against before +110%, after -28%, shares 0.058 0.121 0.169, 311 evenings
+  S9 1,067 m           -9% (-40 to +37), against before -9%, after -9%, shares 0.142 0.129 0.142, 187 evenings
+  S3 1,375 m           -9% (-27 to +15), against before +63%, after -37%, shares 0.076 0.124 0.197, 395 evenings
+  S1 1,413 m           -24% (-44 to +0), against before +117%, after -54%, shares 0.040 0.087 0.188, 313 evenings
+  S9 1,526 m           +4% (-15 to +27), against before +103%, after -30%, shares 0.065 0.133 0.190, 329 evenings
+  S1 2,148 m           -30% (-49 to -8), against before +78%, after -57%, shares 0.074 0.131 0.303, 183 evenings

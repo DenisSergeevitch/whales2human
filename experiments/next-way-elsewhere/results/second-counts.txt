@@ -1,0 +1,10 @@
+Blake Escarpment: 4578 forecasts, 4032 with an outcome, in 770 recordings and 61 weeks
+Cape Hatteras: 279 forecasts, 191 with an outcome, in 72 recordings and 28 weeks
+Charleston Bump: 4 forecasts, 4 with an outcome, in 3 recordings and 2 weeks
+Gulf of Maine, second site: 50 forecasts, 32 with an outcome, in 17 recordings and 8 weeks
+Jacksonville: 134 forecasts, 107 with an outcome, in 40 recordings and 13 weeks
+Savannah Deep: 163 forecasts, 138 with an outcome, in 47 recordings and 19 weeks
+Virginia Canyons: 1119 forecasts, 748 with an outcome, in 313 recordings and 40 weeks
+Wilmington: 160 forecasts, 124 with an outcome, in 50 recordings and 25 weeks
+Seven other places together: 1909 forecasts, 1344 with an outcome, in 542 recordings and 135 weeks
+Northeast Channel: 2234 forecasts, 1156 with an outcome, in 594 recordings and 59 weeks

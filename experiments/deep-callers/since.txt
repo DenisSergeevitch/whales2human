@@ -1,0 +1,10 @@
+34 encounters, in 22 of them a whale was heard to come up in the hour before the call, 8 minutes before it in the middle. 6 to 12 minutes after the calls 1 whales leave in these encounters and 4 in the others
+   within 2 minutes, a whale was heard to come up: 15 encounters with such moments, 7.2 each with the call. 1 whales leave after the calls, 0.8 after a moment drawn by lot, p = 0.72
+   within 2 minutes, none was heard: 12 encounters with such moments, 25.7 each with the call. 4 whales leave after the calls, 0.8 after a moment drawn by lot, p = 0.0019
+   within 2 minutes, all: 27 encounters with such moments, 15.4 each with the call. 5 whales leave after the calls, 1.7 after a moment drawn by lot, p = 0.0056
+   within 3 minutes, a whale was heard to come up: 22 encounters with such moments, 7.9 each with the call. 1 whales leave after the calls, 0.7 after a moment drawn by lot, p = 0.55
+   within 3 minutes, none was heard: 12 encounters with such moments, 25.7 each with the call. 4 whales leave after the calls, 0.8 after a moment drawn by lot, p = 0.0019
+   within 3 minutes, all: 34 encounters with such moments, 14.2 each with the call. 5 whales leave after the calls, 1.5 after a moment drawn by lot, p = 0.0057
+   within 5 minutes, a whale was heard to come up: 22 encounters with such moments, 9.6 each with the call. 1 whales leave after the calls, 0.7 after a moment drawn by lot, p = 0.58
+   within 5 minutes, none was heard: 12 encounters with such moments, 25.7 each with the call. 4 whales leave after the calls, 0.8 after a moment drawn by lot, p = 0.0017
+   within 5 minutes, all: 34 encounters with such moments, 15.3 each with the call. 5 whales leave after the calls, 1.5 after a moment drawn by lot, p = 0.0075

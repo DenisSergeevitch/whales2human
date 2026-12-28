@@ -1,0 +1,50 @@
+$ first.py gps.csv
+steps of 30 minutes: sum of leads 1.36, by chance 1.01 (to 1.38), p 0.0589
+  4400829-4405910: same time +0.41, second whale later +0.39, earlier +0.27, p 0.750, 17 steps
+  4400837-4405841: same time +0.70, second whale later +0.32, earlier +0.64, p 0.141, 33 steps
+  4400837-4405963: same time +0.77, second whale later +0.46, earlier +0.74, p 0.039, 78 steps
+  4405841-4405963: same time +0.91, second whale later +0.62, earlier +0.59, p 0.780, 43 steps
+  4405883-4405910: same time +0.36, second whale later +0.43, earlier +0.22, p 0.103, 91 steps
+  4700828-4700837: same time +0.66, second whale later +0.37, earlier +0.45, p 0.470, 64 steps
+  4800837-4810843: same time +0.75, second whale later +0.61, earlier +0.30, p 0.497, 17 steps
+steps of 60 minutes: sum of leads 1.42, by chance 0.98 (to 1.46), p 0.0691
+  4400829-4405910: same time +0.41, second whale later +0.36, earlier +0.27, p 0.741, 17 steps
+  4400837-4405841: same time +0.70, second whale later -0.13, earlier +0.29, p 0.092, 33 steps
+  4400837-4405963: same time +0.77, second whale later +0.13, earlier +0.32, p 0.070, 78 steps
+  4405841-4405963: same time +0.91, second whale later +0.08, earlier -0.03, p 0.688, 43 steps
+  4405883-4405910: same time +0.36, second whale later +0.31, earlier +0.14, p 0.098, 91 steps
+  4700828-4700837: same time +0.66, second whale later -0.05, earlier -0.02, p 0.805, 64 steps
+  4800837-4810843: same time +0.75, second whale later +0.16, earlier -0.26, p 0.498, 17 steps
+
+$ recount_two.py first gps.csv
+  4400829-4405910: second whale later less earlier +0.09
+  4400837-4405841: second whale later less earlier -0.33
+  4400837-4405963: second whale later less earlier -0.28
+  4405841-4405963: second whale later less earlier +0.03
+  4405883-4405910: second whale later less earlier +0.21
+  4700828-4700837: second whale later less earlier -0.09
+  4800837-4810843: second whale later less earlier +0.34
+sum of leads 1.36, by chance 1.03, p 0.1086
+
+$ review.py   (after an internal review)
+real steps/same-time/blocks [(17, np.float64(0.41), 3), (33, np.float64(0.7), 9), (78, np.float64(0.77), 9), (43, np.float64(0.91), 10), (91, np.float64(0.36), 18), (64, np.float64(0.66), 14), (17, np.float64(0.75), 3)]
+late 0 planted steps per pair [ 18.  33.  84.  38. 263.  67.   0.] sum 502.8666666666667 same-time [0.83 0.83 0.82 0.84 0.8  0.74  nan] blocks [ 2.  9. 10. 10. 28. 15.  0.]
+late 10 planted steps per pair [ 19.  33.  83.  37. 263.  67.   0.] sum 503.3333333333333 same-time [0.79 0.8  0.79 0.8  0.77 0.73  nan] blocks [ 3.  9. 10.  9. 28. 14.  0.]
+real-near-only, wander x 1 late 0 power 0.08 same-time 0.80 steps/pair 47
+real-near-only, wander x 1 late 5 power 0.28 same-time 0.80 steps/pair 47
+real-near-only, wander x 1 late 10 power 0.98 same-time 0.77 steps/pair 47
+real-near-only, wander x 1 late 15 power 1.00 same-time 0.73 steps/pair 47
+real-near-only, wander x 1 late 20 power 1.00 same-time 0.67 steps/pair 47
+real-near-only, wander x 1 late 30 power 1.00 same-time 0.53 steps/pair 47
+real-near-only, wander x 1.6 late 0 power 0.06 same-time 0.66 steps/pair 47
+real-near-only, wander x 1.6 late 5 power 0.11 same-time 0.66 steps/pair 47
+real-near-only, wander x 1.6 late 10 power 0.53 same-time 0.63 steps/pair 47
+real-near-only, wander x 1.6 late 15 power 0.96 same-time 0.60 steps/pair 47
+real-near-only, wander x 1.6 late 20 power 1.00 same-time 0.56 steps/pair 47
+real-near-only, wander x 1.6 late 30 power 1.00 same-time 0.44 steps/pair 47
+real-near-only, wander x 2.2 late 0 power 0.07 same-time 0.54 steps/pair 47
+real-near-only, wander x 2.2 late 5 power 0.14 same-time 0.54 steps/pair 47
+real-near-only, wander x 2.2 late 10 power 0.36 same-time 0.52 steps/pair 47
+real-near-only, wander x 2.2 late 15 power 0.82 same-time 0.49 steps/pair 47
+real-near-only, wander x 2.2 late 20 power 0.94 same-time 0.45 steps/pair 47
+real-near-only, wander x 2.2 late 30 power 1.00 same-time 0.36 steps/pair 47

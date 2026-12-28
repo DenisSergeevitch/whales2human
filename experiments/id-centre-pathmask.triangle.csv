@@ -1,0 +1,7 @@
+minimum,radius_ms,links,vertex_1_marks,vertex_2_marks,vertex_3_marks,vertices_kept,triangle_edges,edges,lost_vertex,lost_witness,added,two_fail
+1,0,23,1,4,2,3,3,12,0,0,0,1
+1,1,23,1,4,2,3,3,12,0,0,0,1
+1,2,23,1,4,2,3,3,12,0,0,0,1
+3,0,18,1,4,2,1,0,5,7,0,0,0
+3,1,18,1,4,2,1,0,5,7,0,0,0
+3,2,18,1,4,2,1,0,5,7,0,0,0

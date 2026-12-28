@@ -1,0 +1,94 @@
+test    an encounter with a short and b long pairs weighs ab / (a + b), at most 5, as in plan.md
+alike   every encounter with both kinds of pairs weighs the same
+pairs   every pair weighs the same, whatever its encounter
+In brackets 95% limits: whole encounters (off Dominica whole tags or whole days) drawn by lot 10,000 times. They can lie a point beside those of the other outputs, because other lots are drawn.
+
+Dominica, by the labels, whole tags: 676 short and 1649 long pairs, 21 tags have both
+   test   the same whale next in 33% (23 to 44) after short pauses and in 69% (63 to 75) after long ones, step +36 (+26 to +46)
+   alike  the same whale next in 37% (24 to 52) after short pauses and in 71% (65 to 77) after long ones, step +33 (+21 to +46)
+   pairs  the same whale next in 31% (27 to 37) after short pauses and in 67% (63 to 72) after long ones, step +36 (+31 to +41)
+
+Dominica, by the labels, whole days: 676 short and 1649 long pairs, 14 days have both
+   test   the same whale next in 31% (21 to 42) after short pauses and in 69% (62 to 76) after long ones, step +38 (+27 to +51)
+   alike  the same whale next in 31% (18 to 46) after short pauses and in 70% (64 to 77) after long ones, step +39 (+25 to +54)
+   pairs  the same whale next in 31% (26 to 38) after short pauses and in 67% (62 to 73) after long ones, step +36 (+30 to +42)
+
+Recorders of the Pacific, by voice, the test: 280 short and 525 long pairs, 27 encounters have both
+   test   the same whale next in 65% (51 to 80) after short pauses and in 51% (41 to 61) after long ones, step -14 (-32 to +2)
+   alike  the same whale next in 62% (35 to 88) after short pauses and in 52% (34 to 69) after long ones, step -11 (-37 to +12)
+   pairs  the same whale next in 59% (45 to 80) after short pauses and in 48% (40 to 56) after long ones, step -11 (-30 to +1)
+
+Gulf of Mexico, by voice: 620 short and 1095 long pairs, 60 encounters have both
+   test   the same whale next in 58% (50 to 66) after short pauses and in 45% (39 to 51) after long ones, step -13 (-20 to -6)
+   alike  the same whale next in 51% (38 to 64) after short pauses and in 49% (41 to 57) after long ones, step -3 (-16 to +12)
+   pairs  the same whale next in 57% (50 to 64) after short pauses and in 48% (42 to 53) after long ones, step -10 (-17 to -3)
+
+Off Hawaii, by direction, likely calls, all pairs: 64 short and 253 long pairs, 8 encounters have both
+   test   the same whale next in 60% (39 to 94) after short pauses and in 75% (63 to 85) after long ones, step +15 (-15 to +34)
+   alike  the same whale next in 81% (57 to 98) after short pauses and in 77% (65 to 89) after long ones, step -3 (-23 to +18)
+   pairs  the same whale next in 39% (29 to 93) after short pauses and in 74% (61 to 89) after long ones, step +34 (-10 to +43)
+
+Off Hawaii, by direction, likely calls, the pairs of the check: 62 short and 224 long pairs, 8 encounters have both
+   test   the same whale next in 60% (39 to 94) after short pauses and in 85% (72 to 96) after long ones, step +25 (-2 to +42)
+   alike  the same whale next in 81% (57 to 98) after short pauses and in 90% (80 to 98) after long ones, step +9 (-6 to +27)
+   pairs  the same whale next in 40% (30 to 93) after short pauses and in 81% (69 to 97) after long ones, step +41 (-1 to +49)
+
+Off Hawaii, by voice, likely calls, the pairs of the check: 62 short and 224 long pairs, 8 encounters have both
+   test   the same whale next in 57% (15 to 140) after short pauses and in 102% (91 to 121) after long ones, step +45 (-27 to +88)
+   alike  the same whale next in 104% (56 to 146) after short pauses and in 117% (102 to 138) after long ones, step +13 (-27 to +52)
+   pairs  the same whale next in 42% (9 to 142) after short pauses and in 102% (87 to 129) after long ones, step +60 (-25 to +104)
+
+Off Hawaii, by direction, likely calls, all pairs, without 19 July 2017: 18 short and 151 long pairs, 7 encounters have both
+   test   the same whale next in 72% (46 to 100) after short pauses and in 81% (75 to 88) after long ones, step +10 (-22 to +36)
+   alike  the same whale next in 88% (69 to 100) after short pauses and in 80% (68 to 91) after long ones, step -8 (-27 to +14)
+   pairs  the same whale next in 72% (45 to 100) after short pauses and in 85% (79 to 91) after long ones, step +13 (-14 to +38)
+
+Off Hawaii, by direction, likely calls, the pairs of the check, without 19 July 2017: 18 short and 136 long pairs, 7 encounters have both
+   test   the same whale next in 71% (46 to 100) after short pauses and in 92% (88 to 97) after long ones, step +21 (-8 to +44)
+   alike  the same whale next in 88% (69 to 100) after short pauses and in 94% (87 to 99) after long ones, step +5 (-10 to +25)
+   pairs  the same whale next in 72% (45 to 100) after short pauses and in 93% (89 to 98) after long ones, step +21 (-6 to +45)
+
+Off Hawaii, by voice, likely calls, the pairs of the check, without 19 July 2017: 18 short and 136 long pairs, 7 encounters have both
+   test   the same whale next in 63% (11 to 149) after short pauses and in 108% (102 to 137) after long ones, step +45 (-35 to +95)
+   alike  the same whale next in 111% (58 to 155) after short pauses and in 122% (108 to 143) after long ones, step +10 (-37 to +54)
+   pairs  the same whale next in 50% (-1 to 153) after short pauses and in 116% (102 to 137) after long ones, step +65 (-36 to +114)
+
+How much larger the step off Hawaii is than at the recorders of the Pacific: by direction there, likely calls, all pairs, by voice here
+   test   +29 (-5 to +55) points
+   alike  +8 (-23 to +41) points
+   pairs  +45 (0 to +65) points
+
+Off Hawaii, by direction, clear calls, all pairs: 126 short and 314 long pairs, 8 encounters have both
+   test   the same whale next in 69% (52 to 85) after short pauses and in 76% (66 to 84) after long ones, step +7 (-2 to +15)
+   alike  the same whale next in 72% (56 to 87) after short pauses and in 77% (68 to 84) after long ones, step +4 (-4 to +13)
+   pairs  the same whale next in 48% (35 to 84) after short pauses and in 69% (58 to 82) after long ones, step +20 (-2 to +25)
+
+Off Hawaii, by direction, clear calls, the pairs of the check: 116 short and 273 long pairs, 8 encounters have both
+   test   the same whale next in 74% (57 to 90) after short pauses and in 84% (73 to 92) after long ones, step +10 (0 to +19)
+   alike  the same whale next in 79% (62 to 93) after short pauses and in 86% (76 to 93) after long ones, step +7 (-3 to +16)
+   pairs  the same whale next in 53% (38 to 90) after short pauses and in 78% (65 to 92) after long ones, step +25 (0 to +30)
+
+Off Hawaii, by voice, clear calls, the pairs of the check: 116 short and 273 long pairs, 8 encounters have both
+   test   the same whale next in 43% (-5 to 101) after short pauses and in 104% (92 to 121) after long ones, step +61 (+6 to +110)
+   alike  the same whale next in 52% (6 to 99) after short pauses and in 115% (96 to 148) after long ones, step +63 (+14 to +110)
+   pairs  the same whale next in 22% (-3 to 98) after short pauses and in 95% (79 to 114) after long ones, step +73 (+11 to +103)
+
+Off Hawaii, by direction, clear calls, all pairs, without 19 July 2017: 55 short and 211 long pairs, 7 encounters have both
+   test   the same whale next in 76% (63 to 90) after short pauses and in 80% (76 to 86) after long ones, step +4 (-5 to +13)
+   alike  the same whale next in 79% (66 to 91) after short pauses and in 81% (76 to 86) after long ones, step +2 (-6 to +11)
+   pairs  the same whale next in 73% (60 to 90) after short pauses and in 78% (75 to 84) after long ones, step +5 (-5 to +15)
+
+Off Hawaii, by direction, clear calls, the pairs of the check, without 19 July 2017: 50 short and 183 long pairs, 7 encounters have both
+   test   the same whale next in 82% (71 to 94) after short pauses and in 89% (85 to 94) after long ones, step +7 (-4 to +16)
+   alike  the same whale next in 86% (74 to 96) after short pauses and in 90% (85 to 95) after long ones, step +4 (-5 to +14)
+   pairs  the same whale next in 80% (69 to 95) after short pauses and in 88% (84 to 94) after long ones, step +8 (-4 to +17)
+
+Off Hawaii, by voice, clear calls, the pairs of the check, without 19 July 2017: 50 short and 183 long pairs, 7 encounters have both
+   test   the same whale next in 50% (-5 to 115) after short pauses and in 110% (103 to 128) after long ones, step +60 (-4 to +114)
+   alike  the same whale next in 58% (7 to 108) after short pauses and in 120% (102 to 157) after long ones, step +62 (+6 to +115)
+   pairs  the same whale next in 44% (-8 to 114) after short pauses and in 107% (102 to 118) after long ones, step +63 (-4 to +114)
+
+How much larger the step off Hawaii is than at the recorders of the Pacific: by direction there, clear calls, all pairs, by voice here
+   test   +20 (+3 to +40) points
+   alike  +15 (-9 to +43) points
+   pairs  +31 (+5 to +50) points

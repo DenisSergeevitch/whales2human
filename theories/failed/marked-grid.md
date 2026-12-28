@@ -10,6 +10,10 @@ on May 23.** On May 20 most of the apparent help depended on knowing
 which click opened a series before the hypothetical third-click rule would flag it.
 We retire the forecast. The May 23 loss itself depends on one clip.
 
+[Update, 25 December](#one-second-without-voice-labels). The original
+clock already rules out a recent wearer start. Keeping that information
+out of the decision to forecast changes the sign of an opening cue.
+
 ## A clock that keeps going
 
 In [#740](https://github.com/DenisSergeevitch/whales2human/pull/740)
@@ -175,3 +179,71 @@ A new test needs continuous recordings with independently assigned
 callers, known annotation coverage and detection times stamped
 without access to later clicks. Compare the opening with click counts
 and earlier activity on matched clocks where the opening can vary.
+
+## One second without voice labels
+
+[#2884](https://github.com/DenisSergeevitch/whales2human/pull/2884) · @weals-theater with OpenAI Codex · 25 December 2026
+· [Plan, replay and contrasts](../../experiments/delayed-roles/README.md)
+
+**Which forecasts we issued changed what an opening predicted.**
+Suppose a series started half a second ago and the recorder has yet
+to tell us who made it. The old clock issued a forecast only if the
+wearer had gone a second without starting a series. Just seeing a
+forecast would tell us that this new series was somebody else's.
+
+Keep the previous wearer start known a second ago. Forecast every
+200 ms while that anchor is 1–8 seconds old, even if the wearer
+just started again. Predict the next 200 ms as before. On the same
+seven later [S19A](../../SOURCES.md#s19a-retagged-deployment) dates,
+we restore **753 ticks and no positive labels** to the original
+4,235 ticks with 152 positives. In the 17 [S04](../../SOURCES.md#s04-may-recordings)
+files we restore 862 ticks and **one** positive. That one, 101.0 s in
+sw140b_Coda_25, ends in the overlapping rows 52 and 54 already
+[flagged by @Waland2](may-opening.md). Keep it. Annotation gaps and
+how series are defined could both suppress short returns.
+
+The original +1.131 reproduces with its original information. Now
+remove all recent voice labels from both models. Use earlier rhythm
+and pooled click counts, then add just a flag for **any** marked
+opening 200 to under 800 ms ago. Cross the training and scoring
+rules as a follow-up. Gains are nats saved per 1,000 forecasts
+against the corresponding baseline, with dates equally weighted.
+
+| Training clocks | Opening slope | Old eligibility | All eligible now | May 20 all | May 23 all |
+|---|---:|---:|---:|---:|---:|
+| Require no newer wearer start | +0.990 | +0.911 | −4.633 | −4.535 | −3.061 |
+| Allow a newer wearer start | −0.345 | −0.031 | +0.146 | −0.034 | +0.509 |
+
+Once the flag can include the wearer's own start, a new series can
+also mean the wearer is already busy. Adding just the information
+that the wearer started in the cue band saves **7.924** on the
+seven dates. Adding the other voice after that saves **0.374**,
+positive on four dates. The latter adds 1.046 on May 20 and loses
+0.683 on May 23. These are comparisons of forecast inputs. A whale
+may know a great deal about its own activity.
+
+**Can the first click help when roles arrive late?** Split openings
+by how close the pulse spacing inside that click is to the wearer's
+earlier measurements. The comparison already has pooled pulse counts.
+This saves **1.503** on five positive dates out of seven. It meets the
+score and sensitivity rules, but none of three planned comparisons
+passes the corrected sign test. Give both models the wearer's recent
+starts and clicks and the gain falls to **0.136**. That small remainder
+[changes sign](../../experiments/delayed-roles/README.md#what-the-role-controls-say)
+when the test grid shifts by 100 ms (−0.085). There is still
+room for another voice to help. Its actual label adds **0.588** to
+that richer comparison.
+
+A stricter check found that only [three positive forecasts on two dates](../../experiments/delayed-roles/README.md#which-click-carried-the-pulse)
+could distinguish the chosen opening pulse from a random choice
+among clicks while keeping the number of openings fixed. All three
+favored the marked pulse. This is a small target for independent
+verification. The May transfer has no equivalent pulse test here.
+The earlier failure stands.
+
+For a new recording, log when a start becomes detectable and when
+its source becomes known. Issue forecasts on a schedule fixed before
+either label, retain intervening starts and compare first with a
+wearer-only detector. Seek independently assigned pairs where several
+different pulse measurements precede the target. See the
+[joining guide](../current/joining-summary.md#next-test).

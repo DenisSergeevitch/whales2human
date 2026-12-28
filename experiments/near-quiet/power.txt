@@ -1,0 +1,8 @@
+true effect of each near whale, spread of it between weeks: calls, middle estimate | HELD, the wrong way round, as large as at the entrance excluded
+  x1.00, 0.0: 81, x1.01 | 4%, 1%, 72%
+  x1.00, 0.5: 81, x1.06 | 3%, 3%, 68%
+  x0.85, 0.0: 81, x0.85 | 14%, 0%, 42%
+  x0.70, 0.0: 81, x0.68 | 39%, 0%, 16%
+  x0.54, 0.0: 81, x0.50 | 79%, 0%, 2%
+  x0.54, 0.5: 81, x0.56 | 57%, 0%, 4%
+  x0.40, 0.0: 81, x0.36 | 98%, 0%, 0%

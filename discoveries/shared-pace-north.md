@@ -2,7 +2,7 @@
 
 At the entrance to the Gulf of Maine we heard sperm whales for three years. **Whales heard together clicked at a similar pace in every year**: +0.39, +0.26 and +0.36, on a scale where 1 is always the same pace and 0 no relation. Each year was a planned test, and each held. The rule had been fixed on recorders 1,000 km and more to the south.
 
-**Inside the Gulf it was not confirmed.** At four places there whales of one recording gave +0.24 (-0.08 to +0.46). The value is close to the others, but the interval includes 0 ([below](#inside-the-gulf)). A later test there is in [#2388](https://github.com/DenisSergeevitch/whales2human/pull/2388), not reviewed yet.
+**Inside the Gulf the first try did not confirm it. A [second one](gulf-second-look.md) on three other recorders did,** +0.40 (0.25 to 0.52). In the first, at four places inside, whales of one recording gave +0.24 (-0.08 to +0.46). The value is close to the others, but the interval includes 0 ([below](#inside-the-gulf)).
 
 **At the entrance we found nothing else they share.** A common course was not confirmed in any year. And a whale's neighbours do not tell what it does next:
 
@@ -27,6 +27,7 @@ AEON is a network of seafloor recorders with four hydrophones, which tell the di
 | All three, no vote | +0.35 (0.26 to 0.44), 850 pairs | +0.07 (-0.03 to 0.20), 1,050 pairs | |
 
 - Whales of other days score as high as the pace in at most 0.05% of draws, each year (the least that 2,000 draws can show).
+- **Tracked again on 2026-12-26 with [the makers' frame](gulf-water.md#with-distances-measured-inside)** of hydrophones, since our fit had bent that of 2023 and of 2024 to 2025, the course is +0.18, +0.06 and +0.07 in the three years and +0.11 (0.00 to 0.25) together ([output](../experiments/gulf-water/built-score.txt)). Still not confirmed. The [tide alone](gulf-water.md) can make as much.
 - **The course of 2022 is close to the line**: whales of other days score as high in 2.1% of draws, but the interval includes 0 ([output](../experiments/aeon/first-2022.txt)).
 - In 2022 and in 2024 to 2025 the vote was on whales less than 90 degrees apart: +0.41 (0.23 to 0.59, with 12 pairs of a second site) and +0.37 (0.12 to 0.58). The table shows all pairs, by the rule of the first plan.
 - The last column is squared error removed. A minus means more error. **It does not mean that neighbours mislead.** The frozen rule also trusts the own pace less, 0.50 instead of 0.60, and that alone costs 8 to 14%. These whales would need 0.72 to 0.83. With weights fitted to them neighbours get 0.03, 0.08 and 0.00 ([output](../experiments/aeon/review.txt)).
@@ -53,7 +54,7 @@ In 2023 only whales on the same side of the recorder were alike, not those on op
 
 All after the scores, three years together. [Output](../experiments/aeon/after.txt), [check for echoes](../experiments/aeon/twins.txt).
 
-- **Only the same hour?** Whales of one recording are no more alike than whales of other recordings up to 1.5 hours away: -0.02 (-0.08 to 0.06), both 12 degrees apart or more. Being heard together adds nothing we can see, as @siriusfreak found for [the first recorders](shared-pace.md#tried-to-break-it).
+- **Only the same hour?** Whales of one recording are no more alike than whales of other recordings up to 1.5 hours away: -0.02 (-0.08 to 0.06), both 12 degrees apart or more. Being heard together adds nothing we can see, as @siriusfreak found for [the first recorders](shared-pace.md#tried-to-break-it). **Whales heard twice had hidden a little.** Added on 2026-12-25 by @cheack, [#2845](https://github.com/DenisSergeevitch/whales2human/pull/2845): about 13% of the pairs within 1.5 hours are one whale heard again. [Without them](../experiments/together-or-hour/README.md) it is +0.03 (-0.05 to 0.12). So being heard at the same moment probably adds no more than about a third of the likeness. **That bound is fragile:** the upper end is 0.118 against a limit of 0.12, and other reasonable ways to count pass the limit.
 - **How long?** Up to 1.5 hours apart +0.37 (0.25 to 0.48), 1.5 to 6 hours +0.18 (0.07 to 0.29), later the same day 0.00. All 12 degrees apart or more. Closer than that it is often the same whale again, +0.50.
 - **Noise and loudness?** They matter. With both, the number of whales and the time of day taken out **+0.21 (0.13 to 0.29)** is left.
 - **One whale counted twice?** Without pairs that look like an echo or a split train +0.36, only whales 20 degrees apart or more +0.30 (0.19 to 0.41).

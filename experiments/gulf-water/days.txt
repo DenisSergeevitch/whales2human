@@ -1,0 +1,15 @@
+one moment for each recording, as planned: 298 moments
+    mean, times 1                                                  +0.054 (-0.07 to +0.18), as high as the whales in 0.0%
+    mean, times 1.5                                                +0.107 (-0.02 to +0.23), as high as the whales in 0.0%
+    top, times 1                                                   +0.077 (-0.05 to +0.20), as high as the whales in 0.0%
+    top, times 1.5                                                 +0.148 (+0.02 to +0.28), as high as the whales in 1.4%
+one moment for each date and recorder: 71 moments
+    mean, times 1                                                  +0.055 (-0.07 to +0.18), as high as the whales in 0.1%
+    mean, times 1.5                                                +0.108 (-0.02 to +0.24), as high as the whales in 0.1%
+    top, times 1                                                   +0.078 (-0.05 to +0.21), as high as the whales in 0.1%
+    top, times 1.5                                                 +0.148 (+0.01 to +0.29), as high as the whales in 1.9%
+one moment for each run of dates: 53 moments
+    mean, times 1                                                  +0.055 (-0.07 to +0.18), as high as the whales in 0.0%
+    mean, times 1.5                                                +0.108 (-0.02 to +0.24), as high as the whales in 0.4%
+    top, times 1                                                   +0.079 (-0.05 to +0.20), as high as the whales in 0.1%
+    top, times 1.5                                                 +0.149 (+0.01 to +0.28), as high as the whales in 1.7%

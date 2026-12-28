@@ -1,0 +1,16 @@
+as published
+  development: 4258 pairs, 1222 later whales on 49 days
+  test: 3537 pairs, 1045 later whales on 54 days
+whales that are too far away to be the same one
+  course          weight 0.40  squared error -11.2% (-15.5% to -6.8%)  377 whales, 23 station-days, lower on 65%
+  depth           weight 0.21  squared error -8.7% (-14.0% to -1.2%)  354 whales, 24 station-days, lower on 67%
+  vertical_speed  weight 0.10  squared error -1.4% (-4.2% to -0.3%)  354 whales, 24 station-days, lower on 67%
+  pace            weight 0.21  squared error -6.7% (-12.9% to -1.5%)  748 whales, 47 station-days, lower on 66%
+with room for the recording and for wrong distances
+  development: 1408 pairs, 578 later whales on 31 days
+  test: 398 pairs, 206 later whales on 24 days
+whales that are too far away to be the same one
+  course          weight 0.03  squared error -2.4% (-3.9% to -0.9%)  8 whales, 3 station-days, lower on 100%
+  depth           weight -0.13  squared error +10.4% (+3.0% to +28.5%)  10 whales, 4 station-days, lower on 0%
+  vertical_speed  weight 0.16  squared error -19.7% (-36.0% to -15.3%)  10 whales, 4 station-days, lower on 100%
+  pace            weight 0.11  squared error -5.6% (-9.2% to +2.4%)  92 whales, 17 station-days, lower on 35%

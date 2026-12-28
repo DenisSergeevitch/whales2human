@@ -1,0 +1,10 @@
+== B. S02 leave one year out: 129 matched forecasts
+   R1: forecasts hit 0.953 vs mean p 0.832 (sum +15.73); peers hit 0.815 vs mean p 0.711 (sum +13.45); O - E = +2.28
+   R2: forecasts hit 0.953 vs mean p 0.873 (sum +10.42); peers hit 0.815 vs mean p 0.660 (sum +20.09); O - E = -9.66
+   W: forecasts hit 0.953 vs mean p 0.924 (sum +3.85); peers hit 0.815 vs mean p 0.603 (sum +27.38); O - E = -23.53
+   E(R2) - E(R1), the part added by the current gap: +11.94
+== D. S02 -> S01 development dates: 54 matched forecasts
+   R1: forecasts hit 0.963 vs mean p 0.824 (sum +7.50); peers hit 0.605 vs mean p 0.656 (sum -2.76); O - E = +10.25
+   R2: forecasts hit 0.963 vs mean p 0.831 (sum +7.13); peers hit 0.605 vs mean p 0.630 (sum -1.37); O - E = +8.49
+   W: forecasts hit 0.963 vs mean p 0.901 (sum +3.37); peers hit 0.605 vs mean p 0.597 (sum +0.45); O - E = +2.92
+   E(R2) - E(R1), the part added by the current gap: +1.76

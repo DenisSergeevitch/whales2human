@@ -1,0 +1,24 @@
+hours 26 near flashes 683 flashes at 25 to 60 km 4621
+VOTE within 15 km                  +2.4% (chance -4.8 to +4.6) one-sided p 0.8596, 683 flashes, 25 hours, 11916 clicks before
+upper quarter by level             -9.7% (chance -10.2 to +12.0) one-sided p 0.0340, 171 flashes, 21 hours, 3112 clicks before
+after two quiet minutes            -9.1% (chance -10.7 to +9.7) one-sided p 0.0480, 122 flashes, 25 hours, 3037 clicks before
+CONTROL 25 to 60 km                -0.9% (chance -2.3 to +1.1) one-sided p 0.3803, 4488 flashes, 25 hours, 84012 clicks before
+storm of 20180605                  -100.0% (chance -100.0 to +22.4) one-sided p 0.7021, 9 flashes, 1 hours, 0 clicks before
+storm of 20180702                  -24.5% (chance -53.6 to +93.2) one-sided p 0.1239, 28 flashes, 2 hours, 49 clicks before
+storm of 20180719                  -14.6% (chance -42.5 to +63.1) one-sided p 0.2324, 18 flashes, 2 hours, 492 clicks before
+storm of 20180801                  -29.3% (chance -60.7 to +129.9) one-sided p 0.1594, 9 flashes, 1 hours, 82 clicks before
+storm of 20180813                  +25.0% (chance -71.4 to +210.0) one-sided p 0.6712, 145 flashes, 1 hours, 8 clicks before
+storm of 20180822                  -0.1% (chance -22.9 to +21.5) one-sided p 0.6192, 111 flashes, 1 hours, 1793 clicks before
+storm of 20180829                  +9.1% (chance -90.0 to +600.0) one-sided p 0.5822, 8 flashes, 1 hours, 11 clicks before
+storm of 20181112                  -100.0% (chance -100.0 to +33.3) one-sided p 0.4133, 5 flashes, 1 hours, 0 clicks before
+storm of 20181203                  +20.0% (chance -11.2 to +15.8) one-sided p 0.9910, 51 flashes, 1 hours, 973 clicks before
+storm of 20190123                  -100.0% (chance -100.0 to +155.3) one-sided p 0.1154, 33 flashes, 1 hours, 1 clicks before
+storm of 20190227                  +2.8% (chance -12.5 to +12.5) one-sided p 0.6907, 33 flashes, 4 hours, 1970 clicks before
+storm of 20190618                  +0.8% (chance -9.3 to +12.3) one-sided p 0.5047, 133 flashes, 3 hours, 3157 clicks before
+storm of 20190826                  +8.6% (chance -9.0 to +8.6) one-sided p 0.9745, 66 flashes, 3 hours, 2721 clicks before
+storm of 20200418                  -100.0% (chance -100.0 to +100.0) one-sided p 0.1664, 6 flashes, 1 hours, 0 clicks before
+storm of 20200528                  -17.9% (chance -23.0 to +24.9) one-sided p 0.0665, 28 flashes, 2 hours, 659 clicks before
+course, clicks per flash in 5 s: -60:4.41 -55:4.52 -50:4.45 -45:4.64 -40:4.51 -35:4.46 -30:4.40 -25:4.45 -20:4.44 -15:4.31 -10:4.39 -5:4.30 +0:4.25 +5:4.49 +10:4.54 +15:4.57 +20:4.50 +25:4.76 +30:4.74 +35:4.58 +40:4.75 +45:4.72 +50:4.76 +55:4.75
+level low -30:-64.34 -25:-64.37 -20:-64.34 -15:-64.42 -10:-64.29 -5:-64.39 +0:-64.34 +5:-64.38 +10:-64.32 +15:-64.33 +20:-64.34 +25:-64.42
+level mid -30:-65.90 -25:-65.89 -20:-65.88 -15:-65.90 -10:-65.90 -5:-65.91 +0:-65.88 +5:-65.90 +10:-65.87 +15:-65.90 +20:-65.86 +25:-65.92
+level sperm -30:-51.26 -25:-51.24 -20:-51.24 -15:-51.25 -10:-51.26 -5:-51.23 +0:-51.22 +5:-51.18 +10:-51.17 +15:-51.16 +20:-51.15 +25:-51.16

@@ -1,0 +1,9 @@
+group n min_m median_m down level up
+all 45 9.90 39.10 28 13 4
+long 21 21.41 107.19 21 0 0
+short 24 9.90 15.34 7 13 4
+first-to-fifth span s min max 0.14480 1.55056
+previous sample <=5 m count, gap s min median 44 18.0 79.8
+no previous sample <=5 m, source rows 1553
+nominal depth >5 m 45
+entire clock range >5 m 45 min m 8.45

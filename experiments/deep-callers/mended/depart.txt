@@ -1,0 +1,19 @@
+35 encounters, the forecast is multiplied by 0.73
+
+COUNT ONE, all whales: 9 leave in the quarter hour after the call, forecast 2.9
+a. less the forecast, all moments: 6.1 at the call, 1.6 at a moment drawn by lot, p = 0.022
+b. only moments whose quarter hour ends before the call: 6.1 at the call, 0.8 at a moment drawn by lot, p = 0.0034
+c. whales that leave one by one, as often as foretold: p = 0.0028
+by eye: 18 after the calls, 9 after the other moments, p = 0.11
+times the forecast: 3.13 (95% limits 0.78 to 7.95)
+VERDICT: undecided
+
+COUNT TWO, beyond the first (without a vote, because count one does not hold): 3, forecast 0.3
+a. less the forecast, all moments: 2.7 at the call, 0.4 at a moment drawn by lot, p = 0.028
+b. only moments whose quarter hour ends before the call: 2.7 at the call, 0.3 at a moment drawn by lot, p = 0.032
+c. whales that leave one by one, as often as foretold: p = 0.011
+by eye: 8 after the calls, 1 after the other moments, p = 0.079
+
+COUNT THREE, whales that leave 6 to 12 minutes after the call (without a vote, because count one does not hold)
+a. all moments: 6.0 at the call, 1.8 at a moment drawn by lot, p = 0.005
+b. only moments whose twelve minutes end before the call: 6.0 at the call, 1.7 at a moment drawn by lot, p = 0.0027

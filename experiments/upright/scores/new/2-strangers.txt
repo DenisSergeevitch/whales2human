@@ -1,0 +1,3 @@
+1001 recordings with a whale, 590 with two or more
+turn      second whale three days away or more, planted 0.00: mean +0.014, sd 0.111, 95% below +0.162, interval above 0 in 4% of 100 runs
+vertical  second whale three days away or more, planted 0.00: mean -0.002, sd 0.050, 95% below +0.086, interval above 0 in 5% of 100 runs

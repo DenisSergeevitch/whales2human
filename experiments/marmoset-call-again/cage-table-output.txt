@@ -1,0 +1,19 @@
+calls in the table 17588
+
+CAGE, all three settings, from the table: 15471 pairs, 10 units, 11 kinds with a term
+  same type again: unanswered 5936/11303 (53%), answered 2676/4168 (64%)
+  effect -1.6 points, 95% over units -4.0 to +0.8; chance -1.0 +- 1.7, p 0.5312
+  one call earlier -1.1, one call later +1.1; beyond both -1.6 (chance -0.8), p 0.4723
+  without pair 03 -1.4; leaving out one unit -2.2 to -0.8
+  same session and same first call: -6.3 points in 12642 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: inside 5 points
+    pair 01  unanswered 540/737 (73%), answered 176/224 (79%)
+    pair 02  unanswered 652/987 (66%), answered 375/449 (84%)
+    pair 03  unanswered 872/2186 (40%), answered 605/1140 (53%)
+    pair 04  unanswered 315/1332 (24%), answered 48/58 (83%)
+    pair 05  unanswered 935/1852 (50%), answered 494/838 (59%)
+    pair 06  unanswered 387/578 (67%), answered 112/129 (87%)
+    pair 07  unanswered 502/813 (62%), answered 276/410 (67%)
+    pair 08  unanswered 501/1001 (50%), answered 91/189 (48%)
+    pair 09  unanswered 535/931 (57%), answered 184/339 (54%)
+    pair 10  unanswered 697/886 (79%), answered 315/392 (80%)

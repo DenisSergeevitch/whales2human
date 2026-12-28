@@ -1,0 +1,2 @@
+all moments: 23863 moments, 69 dates, error taken off +41.4% (95% +36.4% to +45.9%); Azores +49%, Delaware +53%, Dominica +53%, Gulf +44%, Kaikoura +49%, Mediterranean +54%, Norway -7%
+still at the hunting depth: 12172 moments, 69 dates, error taken off +26.5% (95% +19.2% to +33.6%); Azores +36%, Delaware +40%, Dominica +39%, Gulf +36%, Kaikoura +17%, Mediterranean +41%, Norway -34%

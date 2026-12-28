@@ -1,0 +1,28 @@
+T-3419, 26 pinned inputs checked. Time units are seconds.
+published issues files dates: 641 143 84
+  scored files dates: 304 109 67
+  correct motion cue: 208 194
+  Brier motion cue gain: 0.215658 0.222678 -0.007020
+  omit one scored date, gain: -0.008900 to -0.004867
+five windows could have closed issues files dates: 316 94 60
+  scored files dates: 151 64 49
+  correct motion cue: 111 104
+  Brier motion cue gain: 0.200395 0.207043 -0.006648
+  omit one scored date, gain: -0.008810 to -0.002903
+late B only issues files dates: 103 90 63
+late neighbour only issues files dates: 102 92 62
+late both issues files dates: 120 58 43
+late neither issues files dates: 316 94 60
+minimum extra time : issues [(0, 316), (30, 100), (60, 191), (90, 34)]
+permissive at issue issues files dates: 416 115 71
+closed by target start issues files dates: 607 137 82
+late share per date: 0.000000 to 1.000000
+omit one issue date, late share: 0.502362 to 0.518578
+T-3234 new source rule only. No case data.
+F mod 60, T-F, extra to close, extra to start (strictly greater than): 0 60 90 30
+F mod 60, T-F, extra to close, extra to start (strictly greater than): 30 90 60 0
+synthetic closed prefix, then silence / continued success, total hits: 3 3 5
+Recount by enumerating slots through last centre: 316 416 607
+Post hoc comparison to parent weighting, reusing published block labels
+published n, flat gain, blocks, gain by date then block: 304 -0.007020 46 -0.006228
+closed n, flat gain, blocks, gain by date then block: 151 -0.006648 35 -0.002500

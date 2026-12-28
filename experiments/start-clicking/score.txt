@@ -1,0 +1,20 @@
+dives that begin with a companion's tag on its whale: 106, companion clicking 55, silent 51, between and left out 0
+whales 19 on 8 days, with both states 15: 92 dives; steady clicking begins after 194 s in the middle, spread of the log inside a whale 0.38 and 217 s in the middle, spread of the log inside a whale 0.43 (without clicks on both tags)
+silent and leaving within 2 min of the companion: 24
+dives with the companion clicking and silent, change in the time to steady clicking (range) by the list as it is | without clicks that both tags have
+  PLANNED                                                     55 and  51   +10% (-6 to +29) p 0.269 |   -9% (-24 to +8) p 0.297
+VERDICT OPEN
+checks, no decision
+  silent dives begun together with the companion left out     55 and  27    +4% (-16 to +28) p 0.698 |   +4% (-16 to +28) p 0.708
+  every dive begun together with the companion left out       55 and  27    +4% (-16 to +30) p 0.706 |   +4% (-16 to +30) p 0.708
+  companion clicking in the last 5 min in place of 1          62 and  44   +10% (-6 to +29) p 0.262 |  -11% (-26 to +7) p 0.233
+  first dive of each tag left out                             48 and  46   +10% (-8 to +32) p 0.329 |  -10% (-26 to +10) p 0.310
+  rest before the dive under 25 min                           44 and  41   +10% (-8 to +34) p 0.388 |  -11% (-27 to +10) p 0.282
+  without sw14_106                                            52 and  46    +5% (-11 to +23) p 0.579 |  -15% (-29 to +1) p 0.081
+  without sw14_114                                            45 and  49   +14% (-2 to +34) p 0.124 |   -8% (-23 to +11) p 0.423
+  without sw14_119                                            49 and  43   +10% (-8 to +30) p 0.253 |   -6% (-21 to +13) p 0.545
+  without sw15_061                                            50 and  41   +11% (-5 to +30) p 0.248 |  -10% (-26 to +10) p 0.319
+  without sw15_078                                            42 and  46   +11% (-9 to +33) p 0.296 |  -12% (-28 to +8) p 0.244
+  without sw15_090                                            46 and  41   +11% (-11 to +36) p 0.330 |   -7% (-25 to +16) p 0.527
+  without sw15_091                                            49 and  42    +9% (-11 to +33) p 0.386 |   -6% (-23 to +14) p 0.536
+  without sw15_100                                            52 and  49    +9% (-9 to +30) p 0.365 |  -11% (-26 to +9) p 0.222

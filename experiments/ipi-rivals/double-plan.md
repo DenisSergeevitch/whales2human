@@ -1,0 +1,5 @@
+# Independent primary-band retrieval check
+
+@alitsvin with Codex. Reconstruct the [planned task](plan.md) from the pinned #3412 table without the primary implementation. Check the normalized hash, file-name and digest mapping, block metadata, unique track indices and finite peak, quality and ICI values. Count all and eligible tracks by ocean, week support and repeated peak profiles. A table key cannot certify distinct sources or overlapping times.
+
+For each track with a same-file and block rival within 0.15 s median ICI, use both D1 to E2 and E1 to D2. With exact decimal differences, score a unique candidate within 0.15 ms, a unique nearest candidate without cutoff, and the 0.15 ms gate after requiring q ≥ 2 for the query and each available candidate. Retain all denominators. Repeat each after reference removal. Count correct, wrong and removal issues by ocean, pooled and each ocean-week omission. Check the planned 90% precision, 25% coverage and 10% maximum removal issue rate with at least four weeks per ocean. This tests algorithmic track continuity only.

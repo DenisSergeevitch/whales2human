@@ -1,0 +1,22 @@
+listeners.py BLE2018-384
+65 recordings with a coda, 148 codas, 143 hunting whales, 22 encounters, 999 moves
+turn  whales  45, encounters  6: +0.051, by chance +0.059, difference -0.008 (95% -0.306 to +0.289), p 0.949
+pause whales  58, encounters  7: +0.163, by chance +0.153, difference +0.010 (95% -0.108 to +0.127), p 0.810
+pace  whales  51, encounters  7: -0.018, by chance -0.011, difference -0.007 (95% -0.038 to +0.025), p 0.562
+answers: 0 of 63 listeners make a coda themselves within 60 s
+callers: a followed whale within 6 degrees of the caller in the 20 s before 8 and 3 to 23 s after 8 of 148 codas
+
+listeners.py BLE2018-384 --before 60
+65 recordings with a coda, 148 codas, 143 hunting whales, 22 encounters, 999 moves
+turn  whales  49, encounters  6: +0.022, by chance +0.059, difference -0.038 (95% -0.389 to +0.314), p 0.733
+pause whales  64, encounters  7: +0.098, by chance +0.153, difference -0.055 (95% -0.155 to +0.045), p 0.166
+pace  whales  62, encounters  7: -0.005, by chance -0.011, difference +0.006 (95% -0.025 to +0.036), p 0.614
+
+listeners.py BLE2018-384 --gate
+65 recordings with a coda, 148 codas, 143 hunting whales, 22 encounters, 999 moves
+turn  moved codas:   45.0 whales in  6.6 encounters, mean +0.059, SD 0.1158
+pause moved codas:   65.6 whales in  7.4 encounters, mean +0.153, SD 0.0409
+pace  moved codas:   61.5 whales in  7.3 encounters, mean -0.011, SD 0.0125
+turn  planted (share of whales that answer): found in % of tries  0%: 0   10%: 3   20%: 8   30%: 36   40%: 61   50%: 76
+pause planted (share of whales that answer): found in % of tries  0%: 0   5%: 4   10%: 19   15%: 44   20%: 70   30%: 92
+pace  planted (change of every interval): found in % of tries  0%: 0   2%: 12   3%: 33   4%: 64   5%: 82   10%: 100

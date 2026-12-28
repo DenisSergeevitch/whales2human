@@ -1,0 +1,9 @@
+Empty DataFrame
+Columns: [recording, band, direction, drift, error, height, strength, windows]
+Index: []
+Empty DataFrame
+Columns: [recording, band, direction, drift, error, height, strength, windows]
+Index: []
+high 53 recordings with error under 0.2; still (under 0.1): 13 ; directions per 30 deg, all [ 0  3  9 10 19  3  3  3  1  1  1  0] still [0 0 1 1 9 0 1 1 0 0 0 0]
+low 56 recordings with error under 0.2; still (under 0.1): 6 ; directions per 30 deg, all [ 4  2  3  3  1  4  3  1  2 15 17  1] still [0 0 1 0 0 0 1 0 0 1 2 1]
+mid 51 recordings with error under 0.2; still (under 0.1): 7 ; directions per 30 deg, all [ 2  5 12  8 11  3  3  2  2  1  1  1] still [0 2 2 0 3 0 0 0 0 0 0 0]

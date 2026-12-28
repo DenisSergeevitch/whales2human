@@ -1,0 +1,19 @@
+Likeness of pairs within 1.5 h, 12 degrees apart, by their spacing
+  one spacing          +0.651  150 pairs
+  surely two whales    +0.375  333 pairs
+  in between           +0.219  141 pairs
+  not both clear       +0.277  1232 pairs
+Likeness in one recording
+  both clear           +0.431  248 pairs
+  not both clear       +0.268  602 pairs
+Pairs within the hour, by the time between
+    0 to 0.5 h, 588 pairs                                    +0.040 (-0.107 to +0.186)  one recording +0.349, within 1.5 h +0.328, heard twice 5.0%
+    0.5 to 0.9 h, 533 pairs                                  +0.066 (-0.128 to +0.260)  one recording +0.349, within 1.5 h +0.372, heard twice 22.5%
+    0.9 to 1.5 h, 735 pairs                                  +0.126 (-0.009 to +0.261)  one recording +0.349, within 1.5 h +0.280, heard twice 12.6%
+Whales heard twice counted in each season by itself, then one value
+  +0.031 (-0.051 to +0.113)
+Weeks drawn at random instead of left out, 20,000 draws, four seeds
+  seed 0: -0.042 to +0.121, above 0.12 in 2.6%
+  seed 1: -0.042 to +0.122, above 0.12 in 2.7%
+  seed 2: -0.042 to +0.121, above 0.12 in 2.6%
+  seed 3: -0.043 to +0.122, above 0.12 in 2.7%

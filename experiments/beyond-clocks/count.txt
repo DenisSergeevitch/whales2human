@@ -1,0 +1,9 @@
+Dominica, depth: 17 whales, 99 dives, 38 pairs of dives begun within 25 min in 8 blocks: sw14_106 2, sw14_114 5, sw14_119 7, sw15_061 5, sw15_078 5, sw15_090 6, sw15_091 6, sw15_100 2
+   begun within 2 min 11, 2 to 15 17, later 10; length of their dives 47 min (44 to 51), of 24 other whales 47 (43 to 50)
+   whales with fewer than 3 dives: ['sw15_078b', 'sw15_078c']
+Gulf of California, depth: 4 whales, 252 dives, 246 pairs of dives begun within 25 min in 5 blocks: Gulf of California 0 95, Gulf of California 1 49, Gulf of California 2 47, Gulf of California 3 37, Gulf of California 18
+   begun within 2 min 66, 2 to 15 161, later 19; length of their dives 26 min (20 to 32), of 6 other whales 32 (26 to 40)
+   whales with fewer than 3 dives: []
+other seas, clicks: 11 whales, 82 dives, 29 pairs of dives begun within 25 min in 5 blocks: sw18_140 4, sw21_215 3, sw02_254 7, pm10_222 4, pm10_228 11
+   begun within 2 min 3, 2 to 15 19, later 7; length of their dives 36 min (31 to 40), of 57 other whales 37 (33 to 41)
+   whales with fewer than 3 dives: ['sw02_254b']

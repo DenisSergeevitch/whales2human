@@ -1,0 +1,8 @@
+as published: [[0.44, 0.65], [0.6, 0.59]], average +0.569
+repaired: [[0.5, 0.68], [0.59, 0.62]], average +0.600
+repaired: chance +0.158, 95% below +0.456, p 0.0011
+sw15_061a with sw15_061b: 84 minutes, 58 of them changed by less than 15 degrees in both whales, score there +0.50
+sw15_061a with sw15_061c: 53 minutes, 43 of them changed by less than 15 degrees in both whales, score there +0.68
+sw15_090c with sw15_090a: 178 minutes, 109 of them changed by less than 15 degrees in both whales, score there +0.61
+sw15_090c with sw15_090b: 162 minutes, 106 of them changed by less than 15 degrees in both whales, score there +0.64
+average of the two dates in unchanged minutes: +0.608

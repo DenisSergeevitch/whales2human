@@ -1,0 +1,12 @@
+81019: codas with a direction 50, pairs of starts at 0.15 to 3 s from two directions 9
+81031: codas with a direction 5, pairs of starts at 0.15 to 3 s from two directions 0
+81032: codas with a direction 44, pairs of starts at 0.15 to 3 s from two directions 0
+83031: codas with a direction 17, pairs of starts at 0.15 to 3 s from two directions 0
+84015: codas with a direction 79, pairs of starts at 0.15 to 3 s from two directions 2
+90009: codas with a direction 31, pairs of starts at 0.15 to 3 s from two directions 0
+90033: codas with a direction 22, pairs of starts at 0.15 to 3 s from two directions 0
+90036: codas with a direction 12, pairs of starts at 0.15 to 3 s from two directions 0
+90039: codas with a direction 2, pairs of starts at 0.15 to 3 s from two directions 0
+90040: codas with a direction 76, pairs of starts at 0.15 to 3 s from two directions 0
+94002: codas with a direction 19, pairs of starts at 0.15 to 3 s from two directions 0
+all 11 tapes: 357 codas, 11 pairs (a test needs 80)

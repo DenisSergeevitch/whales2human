@@ -1,0 +1,8 @@
+line gap speed_bound | selected direct half and pass (moving fixed single internal) | recovers
+50 0.687 6.165380 d1=0 d1=0 d1=0 d1=1 0
+52 0.667 4.433707 d1=1 d1=0 d1=0 d1=1 1
+54 0.689 8.087196 d1=1 d2=0 d1=0 d1=1 1
+55 0.728 8.360779 d1=1 d1=0 d1=0 d1=1 1
+285 0.796 5.934025 d2=1 d2=0 d1=0 d1=1 1
+313 0.887 5.461688 d1=1 d1=0 d1=0 d1=1 1
+542 0.715 5.687054 d1=1 d1=0 d1=0 d1=1 1

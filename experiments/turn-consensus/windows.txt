@@ -1,0 +1,12 @@
+sw078a sw078c all 21 unique 19 used True
+sw078b sw078c all 5 unique 5 used False
+sw078a sw078b all 5 unique 3 used False
+sw090a sw090b all 256 unique 254 used True
+sw091a sw091b all 70 unique 70 used True
+sw119a sw119b all 94 unique 94 used True
+sw133a sw133b all 10 unique 10 used True
+sw078 blocks=6 links=19 triples=8 order_or_tie=6 horizon=0 gap=0 U_late=0 V_late=1 sign=0 keep=1
+sw090 blocks=20 links=254 triples=214 order_or_tie=7 horizon=108 gap=0 U_late=12 V_late=30 sign=2 keep=55
+sw091 blocks=7 links=70 triples=56 order_or_tie=0 horizon=20 gap=0 U_late=1 V_late=4 sign=1 keep=30
+sw119 blocks=8 links=94 triples=78 order_or_tie=0 horizon=45 gap=0 U_late=2 V_late=2 sign=0 keep=29
+sw133 blocks=2 links=10 triples=6 order_or_tie=0 horizon=5 gap=0 U_late=0 V_late=0 sign=0 keep=1

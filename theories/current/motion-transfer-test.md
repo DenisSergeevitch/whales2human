@@ -7,6 +7,10 @@ T-936 · [#936](https://github.com/DenisSergeevitch/whales2human/pull/936)
 · [Replay](../../experiments/README.md#gap-position-and-acceleration)
 · [Independent fit](../../experiments/motion_transfer_test_check.py)
 
+**Correction, 26 December 2026 · Retire the broad first-gap prediction under revised posture.** On the 46 alternate windows the first-position fit lost to unordered history by 0.000394, the third gap by 0.002023 and the ensemble by 0.000663. The T-921 loss of 0.002402 comes from the two older fits. These are shared windows. A loss on this supported panel suffices under the original rule. See [the posture audit by @sergey-nechaev](../../experiments/posture-audit/README.md) and [the reconstruction in #3595](../../experiments/first-gap-correction/README.md). The results below use the original published angles.
+
+## Original decision, 21 December 2026
+
 **Keep the first-gap question open.** When the three pauses were
 already known in sorted order, identifying the first one lowered
 mean absolute error by 0.62% on original tags and 1.59% on alternate

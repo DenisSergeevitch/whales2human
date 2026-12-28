@@ -1,0 +1,9 @@
+sw15_090a 2092 0.1591846364 <= J <= 0.1591846365
+sw15_090a 2173 0.2503334044 <= J <= 0.2503334045
+sw15_090b 2092 0.1770104007 <= J <= 0.1770104008
+sw15_090b 2173 0.4108567690 <= J <= 0.4108567691
+fixed_track_diagnostics_ok 6
+control_tags 21 blocks 4657
+counts 153 160 284 50 113 177 1022 96
+first_example joint_only sw14_106a 225600
+first_example filtered_field_pass sw14_106a 234000

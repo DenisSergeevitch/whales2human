@@ -1,0 +1,71 @@
+2022: {'recordings': 3654, 'eligible': 175, 'empty': 23, 'bouts': 439, 'edges': 102, 'separation': 27, 'coverage': 110, 'prior_bout': 25, 'eligible_recordings': 175, 'eligible_dates': 91, 'eligible_weeks': 29}
+  all           n=355 rec/onsets/dates/weeks=152/152/81/29 prior active=0.265962 post=0.193427 pre=0.207277 absolute=-0.013850 signed=-0.021596 numerators=-59,-92
+  certified     n=123 rec/onsets/dates/weeks=95/95/57/27 prior active=0.433604 post=0.233740 pre=0.275745 absolute=-0.042005 signed=-0.084688 numerators=-62,-125
+  impossible    n=48 rec/onsets/dates/weeks=38/38/28/17 prior active=0.055556 post=0.137153 pre=0.079861 absolute=+0.057292 signed=+0.112847 numerators=33,65
+  indeterminate n=184 rec/onsets/dates/weeks=116/116/69/28 prior active=0.208786 post=0.181159 pre=0.194746 absolute=-0.013587 signed=-0.014493 numerators=-30,-32
+  lower click gate=307 lower gap gate=123 rounding-class flips=0
+  certified minus all=-0.028155654795984576
+  minute [elapsed minute, recording length]: certified/impossible/indeterminate
+    3 long: 14/14/34
+    3 short: 7/3/13
+    4 long: 19/15/30
+    5 long: 19/8/32
+    6 long: 37/7/47
+    7 long: 27/1/28
+2023: {'recordings': 3030, 'eligible': 123, 'empty': 6, 'bouts': 332, 'coverage': 90, 'edges': 83, 'separation': 20, 'prior_bout': 16, 'eligible_recordings': 123, 'eligible_dates': 59, 'eligible_weeks': 24}
+  all           n=311 rec/onsets/dates/weeks=117/117/56/21 prior active=0.279207 post=0.210075 pre=0.206324 absolute=+0.003751 signed=-0.022508 numerators=14,-84
+  certified     n=101 rec/onsets/dates/weeks=72/72/40/18 prior active=0.433993 post=0.254950 pre=0.245050 absolute=+0.009901 signed=-0.053630 numerators=12,-65
+  impossible    n=53 rec/onsets/dates/weeks=41/41/27/12 prior active=0.069182 post=0.149371 pre=0.094340 absolute=+0.055031 signed=+0.086478 numerators=35,55
+  indeterminate n=157 rec/onsets/dates/weeks=89/89/44/19 prior active=0.250531 post=0.201699 pre=0.219214 absolute=-0.017516 signed=-0.039278 numerators=-33,-74
+  lower click gate=257 lower gap gate=101 rounding-class flips=0
+  certified minus all=0.0061496503348084
+  minute [elapsed minute, recording length]: certified/impossible/indeterminate
+    3 long: 10/17/25
+    3 short: 4/3/7
+    4 long: 16/14/31
+    5 long: 26/6/28
+    6 long: 22/9/38
+    7 long: 23/4/28
+2024: {'recordings': 2695, 'eligible': 100, 'empty': 6, 'bouts': 298, 'edges': 82, 'coverage': 83, 'separation': 14, 'prior_bout': 19, 'eligible_recordings': 100, 'eligible_dates': 54, 'eligible_weeks': 19}
+  all           n=256 rec/onsets/dates/weeks=94/94/51/18 prior active=0.266927 post=0.202148 pre=0.212565 absolute=-0.010417 signed=+0.004232 numerators=-32,13
+  certified     n=62 rec/onsets/dates/weeks=46/46/28/11 prior active=0.482527 post=0.212366 pre=0.243280 absolute=-0.030914 signed=-0.115591 numerators=-23,-86
+  impossible    n=48 rec/onsets/dates/weeks=34/34/27/13 prior active=0.034722 post=0.180556 pre=0.081597 absolute=+0.098958 signed=+0.149306 numerators=57,86
+  indeterminate n=146 rec/onsets/dates/weeks=82/82/45/17 prior active=0.251712 post=0.204909 pre=0.242580 absolute=-0.037671 signed=+0.007420 numerators=-66,13
+  lower click gate=207 lower gap gate=62 rounding-class flips=0
+  certified minus all=-0.02049731182795699
+  minute [elapsed minute, recording length]: certified/impossible/indeterminate
+    3 long: 7/22/32
+    3 short: 4/2/9
+    4 long: 10/9/28
+    5 long: 12/9/35
+    6 long: 17/4/22
+    7 long: 12/2/20
+Primary 2022+2024: {'recordings': 6349, 'eligible': 275, 'empty': 29, 'bouts': 737, 'edges': 184, 'separation': 41, 'coverage': 193, 'prior_bout': 44, 'eligible_recordings': 275, 'eligible_dates': 145, 'eligible_weeks': 48}
+  all           n=611 rec/onsets/dates/weeks=246/246/132/47 prior active=0.266367 post=0.197081 pre=0.209493 absolute=-0.012411 signed=-0.010775 numerators=-91,-79
+  certified     n=185 rec/onsets/dates/weeks=141/141/85/38 prior active=0.450000 post=0.226577 pre=0.264865 absolute=-0.038288 signed=-0.095045 numerators=-85,-211
+  impossible    n=96 rec/onsets/dates/weeks=72/72/55/30 prior active=0.045139 post=0.158854 pre=0.080729 absolute=+0.078125 signed=+0.131076 numerators=90,151
+  indeterminate n=330 rec/onsets/dates/weeks=198/198/114/45 prior active=0.227778 post=0.191667 pre=0.215909 absolute=-0.024242 signed=-0.004798 numerators=-96,-19
+  lower click gate=514 lower gap gate=185 rounding-class flips=0
+  certified minus all=-0.025876940770557796
+  minute [elapsed minute, recording length]: certified/impossible/indeterminate
+    3 long: 21/36/66
+    3 short: 11/5/22
+    4 long: 29/24/58
+    5 long: 31/17/67
+    6 long: 54/11/69
+    7 long: 39/3/48
+All seasons: {'recordings': 9379, 'eligible': 398, 'empty': 35, 'bouts': 1069, 'edges': 267, 'separation': 61, 'coverage': 283, 'prior_bout': 60, 'eligible_recordings': 398, 'eligible_dates': 204, 'eligible_weeks': 72}
+  all           n=922 rec/onsets/dates/weeks=363/363/188/68 prior active=0.270698 post=0.201464 pre=0.208424 absolute=-0.006960 signed=-0.014732 numerators=-77,-163
+  certified     n=286 rec/onsets/dates/weeks=213/213/125/56 prior active=0.444347 post=0.236597 pre=0.257867 absolute=-0.021270 signed=-0.080420 numerators=-73,-276
+  impossible    n=149 rec/onsets/dates/weeks=113/113/82/42 prior active=0.053691 post=0.155481 pre=0.085570 absolute=+0.069911 signed=+0.115213 numerators=125,206
+  indeterminate n=487 rec/onsets/dates/weeks=287/287/158/64 prior active=0.235113 post=0.194901 pre=0.216975 absolute=-0.022074 signed=-0.015914 numerators=-129,-93
+  lower click gate=771 lower gap gate=286 rounding-class flips=0
+  certified minus all=-0.014310887955139582
+  minute [elapsed minute, recording length]: certified/impossible/indeterminate
+    3 long: 31/53/91
+    3 short: 15/8/29
+    4 long: 45/38/89
+    5 long: 57/23/95
+    6 long: 76/20/107
+    7 long: 62/7/76
+Primary leverage point / interval / leave-one-week-out / verdict: (-0.025876940770557796, (-0.05710205063443382, 0.008680130558955529), (-0.03356811202782197, -0.018466503316799138), 'material leverage unresolved')

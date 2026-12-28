@@ -12,6 +12,8 @@
 
 *Later check, 2026-12-23:* with [each date weighted by what it can tell](../current/date-weights.md) everything together gains +0.044 bits on these gaps (95% −0.057 to +0.145) and +0.072 on all 14 dates without codas credited to two whales (+0.021 to +0.123). It is all timing, and the clearest part is that whales start together. Click count and duration still add nothing. The verdict here stays: the weights were chosen after these gains were public.
 
+*Later check, 2026-12-26:* [moving the decision clock](onset-phase.md) gave +0.0121 to +0.0355 bits per gap for the post hoc recent-start flag added to M1, or +0.0192 to +0.0421 after excluding disputed credits. The gain stayed positive. The original tests below keep their verdicts.
+
 ## What was asked, for someone new to whales
 
 Sperm whales exchange short click patterns called codas. A tag on one whale (the "wearer") records its own codas and those of nearby whales ("other voices"). More than twenty earlier tests here each picked **one** feature of the other voice and asked whether it predicts the wearer's next call. Examples include tempo, coda type, click count and the identity coda. All failed or stayed inconclusive. This test asks the question once for **everything** at the same time, in the spirit of Granger causality. Does the other voices' past help forecast the wearer's next start, beyond what the wearer's own past already tells us? Three nested steps then ask where any help comes from: the overall calling rate, exact timing, or the click pattern.

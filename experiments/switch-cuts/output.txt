@@ -1,0 +1,46 @@
+binary rings=496 reindexings=2024
+toy nonzero upper-tail rejections=16/256
+toy all upper-tail rejections=0/256
+toy conditional upper-tail rejections=0/256
+S01=3840 valid=3826 retained=3472 S19A=3933 Bout-span fallback before filtering=41 matched after filtering=3383
+guy_coda_type rows=3472 voices=289 steps=2896 paired=1897 joint=139 score=+0.049512355
+equal-date mean (at least 20 pairs)=+0.12966032
+date pairs score full-refit-without-date
+sw061 1133 -0.0024496 +0.1585255
+sw078 122 +0.0397467 +0.0511841
+sw085 193 +0.2351977 +0.0274643
+sw090 127 +0.0504179 +0.0485303
+sw091 51 +0.0100848 +0.0491485
+sw097 10 +0.2959421 +0.0484095
+sw100 93 -0.0157617 +0.0529141
+sw106 58 +0.4353473 +0.0382566
+sw114 13 +0.0006743 +0.0494201
+sw115 14 +0.1473928 +0.0494348
+sw119 10 +0.0063806 +0.0496093
+sw133 61 +0.2846995 +0.0405900
+sw134 12 -0.5588133 +0.0535155
+free voices=146 conditionally mobile=91 expected count changes=45.241824 full mass(no zeros)=10^-8.630208
+nonzero first=fixed mean=+0.0000256 exceed=79/2000 p=0.039980 CP95=[0.031395,0.048988]
+nonzero first=fixed mean=-0.0005025 exceed=842/19999 p=0.042150 CP95=[0.039361,0.044978]
+all first=fixed mean=+0.0045773 exceed=1212/19999 p=0.060650 CP95=[0.057335,0.063999]
+drop-date without-refit-score exceed p
+sw061 +0.1265711 39 0.002000
+sw078 +0.0501836 1298 0.064950
+sw085 +0.0284811 3809 0.190500
+sw090 +0.0494474 1467 0.073400
+sw091 +0.0506016 1205 0.060300
+sw097 +0.0482064 1330 0.066550
+sw100 +0.0528774 1089 0.054500
+sw106 +0.0373436 2514 0.125750
+sw114 +0.0498493 1215 0.060800
+sw115 +0.0487846 1287 0.064400
+sw119 +0.0497409 1213 0.060700
+sw133 +0.0416984 2051 0.102600
+sw134 +0.0533850 940 0.047050
+conditional first=fixed mean=+0.0136404 exceed=1936/19999 p=0.096850 CP95=[0.092741,0.100987]
+conditional first=free mean=+0.0021176 exceed=871/19999 p=0.043600 CP95=[0.040765,0.046473]
+decision_tree_coda_type rows=3472 voices=289 steps=2896 paired=1897 joint=142 score=+0.042020528
+all first=fixed mean=+0.0044155 exceed=424/4999 p=0.085000 CP95=[0.077238,0.092885]
+Restricted exclusions in sequence {'tiny gap': 19, 'paired': 569, 'tag': 229, 'attachment': 60}
+guy_coda_type rows=2595 voices=194 steps=2237 paired=1683 joint=121 score=+0.046969573
+all first=fixed mean=+0.0049497 exceed=363/4999 p=0.072800 CP95=[0.065572,0.080161]

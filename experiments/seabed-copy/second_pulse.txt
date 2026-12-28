@@ -1,0 +1,11 @@
+Gulf: 273 of 298 whales have a line that stays in half of the other minutes or more. Its delay: 3.05 ms (half of them 2.85 to 3.35, 90% 2.13 to 4.82), its height 0.20 (0.14 to 0.28) of the click's
+Pacific: 88 of 126 whales have a line that stays in half of the other minutes or more. Its delay: 3.40 ms (half of them 3.15 to 3.71, 90% 2.54 to 6.00), its height 0.21 (0.13 to 0.31) of the click's
+
+steps by angle and verdict
+                        sea floor  mixed  cannot tell
+Gulf      0 to 12 degrees          74       31       14
+Gulf     12 to 22 degrees          22       45       11
+Gulf     22 to 91 degrees          98       22        0
+Pacific   0 to 12 degrees           7        0        1
+Pacific  12 to 22 degrees          13        5        7
+Pacific  22 to 91 degrees          61       11        5

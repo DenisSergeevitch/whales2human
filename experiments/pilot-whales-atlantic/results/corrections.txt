@@ -1,0 +1,7 @@
+  SpermWhale: 2 entries "Inf", taken as not recorded
+sperm: 284075 pieces with clicks, smallest count 16.65, under 40 clicks 0.009, under 50 clicks 0.044
+pilot: 78377 pieces with clicks, smallest count 9.25, under 40 clicks 0.029, under 50 clicks 0.097
+"Inf" taken as not recorded, pieces: visits 923, missing -0.0276
+"Inf" taken as not recorded, number of clicks: visits 923, missing -0.1455
+"Inf" kept, pieces: visits 923, missing -0.0276
+"Inf" kept, number of clicks: visits 845, missing -0.1350

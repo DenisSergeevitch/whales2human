@@ -1,0 +1,37 @@
+PLANNED: answer at least 1 s before the approach     had answered 17 of 23, waiting groups 8.9 | link +1.6 (+0.9 to +8.0), times 5.0 | p 0.0010
+VERDICT yes | link of half the geese refused: False p 0.8916
+FORECAST at 5 s on left-out dates: groups 131, came later 15, answered by then 48 | error taken off -2.0% (-6.5% to +0.5%)
+
+no vote
+groups: answered and came 19 | answered, stayed 57 | silent, came 4 | silent, stayed 59
+of the groups that did both: answer first by 1 s or more 17 | within 1 s 1 | approach first 1
+MIRROR: approach before the answer                   had answered 1 of 76, waiting groups 0.7 | link -0.2 (-4.0 to +1.4), times 0.8 | p 0.9609
+answer at least 0 s before                           had answered 18 of 23, waiting groups 9.8 | link +1.5 (+0.9 to +8.0), times 4.5 | p 0.0010
+answer at least 3 s before                           had answered 12 of 23, waiting groups 7.1 | link +1.0 (-0.2 to +3.4), times 2.7 | p 0.1426
+nothing held equal                                   had answered 17 of 23, waiting groups 8.9 | link +1.7 (+1.1 to +8.0), times 5.5 | p 0.0010
+head lifted in place of the answer                   had answered 15 of 23, waiting groups 7.5 | link +1.3 (+0.2 to +2.9), times 3.7 | p 0.0312
+ALERTNESS ROW: answer, with head lifted held equal   had answered 17 of 23, waiting groups 8.9 | link +1.3 (+0.6 to +8.0), times 3.7 | p 0.0010
+groups silent in the minute before                   had answered 15 of 20, waiting groups 7.3 | link +1.8 (+0.9 to +8.0), times 6.0 | p 0.0039
+groups of two or more                                had answered 13 of 19, waiting groups 6.5 | link +1.5 (+0.7 to +8.0), times 4.5 | p 0.0059
+played call: flat                                    had answered 3 of 4, waiting groups 1.7 | link +1.0 (-4.0 to +8.0), times 2.7 | p 0.5000
+played call: mod                                     had answered 7 of 8, waiting groups 3.0 | link +2.2 (-0.9 to +8.0), times 9.0 | p 0.0781
+played call: tv                                      had answered 7 of 11, waiting groups 4.2 | link +1.4 (-4.0 to +8.0), times 4.1 | p 0.0938
+birds were: commuting                                had answered 5 of 8, waiting groups 2.4 | link +1.5 (-4.0 to +8.0), times 4.5 | p 0.1250
+birds were: searching                                had answered 8 of 10, waiting groups 5.9 | link +1.5 (-0.4 to +8.0), times 4.5 | p 0.1289
+birds were: after                                    had answered 4 of 5, waiting groups 1.7 | link +3.6 (-4.0 to +8.0), times 36.6 | p 0.2500
+played first: call                                   had answered 12 of 17, waiting groups 8.0 | link +1.2 (+0.3 to +8.0), times 3.3 | p 0.0234
+played first: control                                had answered 5 of 6, waiting groups 1.7 | link +2.6 (-4.0 to +8.0), times 13.5 | p 0.0625
+single birds: 15 answered and came 4 | answered, stayed 10 | silent, came 0 | silent, stayed 1
+by date, approaches and excess of answered: 06/06/2022:3/+0.3 07/06/2022:1/+0.4 08/06/2022:0/+0.0 09/06/2022:3/+1.7 10/06/2022:1/+0.4 15/06/2022:1/+0.8 16/06/2022:2/+0.3 22/06/2022:2/+1.0 25/06/2022:3/+0.7 26/06/2022:1/+0.4 27/06/2022:4/+0.4 28/06/2022:2/+0.3
+  without 06/06/2022: p 0.0020, direction +
+  without 07/06/2022: p 0.0020, direction +
+  without 09/06/2022: p 0.0020, direction +
+  without 10/06/2022: p 0.0020, direction +
+  without 15/06/2022: p 0.0020, direction +
+  without 16/06/2022: p 0.0020, direction +
+  without 22/06/2022: p 0.0020, direction +
+  without 25/06/2022: p 0.0020, direction +
+  without 26/06/2022: p 0.0020, direction +
+  without 27/06/2022: p 0.0020, direction +
+  without 28/06/2022: p 0.0020, direction +
+answers shuffled among groups of the same date: p 0.0055, one-sided

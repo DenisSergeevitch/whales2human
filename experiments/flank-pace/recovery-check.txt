@@ -1,0 +1,2 @@
+MATCH 641 paths, 318 directions with originals
+motion, cue, full lower and upper 0.23006132 0.23748436 -0.04612667 0.03362713

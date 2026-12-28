@@ -1,0 +1,7 @@
+first_A,roles,events,patterns,passing,isolated_failures,failed_A,span_lo_m,span_hi_m
+2667,listed,8,256,256,0,,0,1e-06
+2667,reversed,8,256,256,0,,0,1e-06
+2686,listed,10,1024,512,0,,1.4953748481182083,1.4970914624526486
+2686,reversed,10,1024,63,0,,43.97132373567848,43.9733255986867
+2697,listed,3,8,8,0,,0,1e-06
+2697,reversed,3,8,5,0,,0,1e-06

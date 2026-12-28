@@ -1,0 +1,13 @@
+panel,view_a,view_b,mode,a,a_filtered,a_missing,a_only,a_peaks,a_regrouped,b,b_filtered,b_missing,b_only,b_peaks,b_regrouped,both_differ,both_issue,clips,equal_active,matched_peaks,matches,nonzero,only_a,only_b,silent,union,jaccard
+all,left,mean,fixed_delay,0,0,0,0,5023,0,0,0,0,0,4990,0,0,0,219,0,4811,0,0,0,0,219,0,
+all,left,mean,zero,0,0,0,0,5023,0,0,0,0,0,4990,0,0,0,219,0,4811,0,0,0,0,219,0,
+all,left,right,fixed_delay,0,0,0,0,5023,0,0,0,0,0,5030,0,0,0,219,0,4841,0,0,0,0,219,0,
+all,left,right,zero,0,0,0,0,5023,0,0,0,0,0,5030,0,0,0,219,0,4841,0,0,0,0,219,0,
+all,right,mean,fixed_delay,0,0,0,0,5030,0,0,0,0,0,4990,0,0,0,219,0,4813,0,0,0,0,219,0,
+all,right,mean,zero,0,0,0,0,5030,0,0,0,0,0,4990,0,0,0,219,0,4813,0,0,0,0,219,0,
+one_per_component,left,mean,fixed_delay,0,0,0,0,3218,0,0,0,0,0,3206,0,0,0,148,0,3084,0,0,0,0,148,0,
+one_per_component,left,mean,zero,0,0,0,0,3218,0,0,0,0,0,3206,0,0,0,148,0,3084,0,0,0,0,148,0,
+one_per_component,left,right,fixed_delay,0,0,0,0,3218,0,0,0,0,0,3229,0,0,0,148,0,3106,0,0,0,0,148,0,
+one_per_component,left,right,zero,0,0,0,0,3218,0,0,0,0,0,3229,0,0,0,148,0,3106,0,0,0,0,148,0,
+one_per_component,right,mean,fixed_delay,0,0,0,0,3229,0,0,0,0,0,3206,0,0,0,148,0,3094,0,0,0,0,148,0,
+one_per_component,right,mean,zero,0,0,0,0,3229,0,0,0,0,0,3206,0,0,0,148,0,3094,0,0,0,0,148,0,

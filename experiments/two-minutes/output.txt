@@ -1,0 +1,34 @@
+$ two_minutes.py Supplementary_data.Rdata --plan S06
+leaving 10 m from depth once a minute, Dominica: error median +1 s, 90% within 6 s, over 60 s in 0.0%
+sw19_241a: 17 departures that count, sw19_241b: 21 departures in all, median from one to the next 50 min
+  if a companion due within 15 min joins in 0% of cases: passes in 1%
+  if a companion due within 15 min joins in 10% of cases: passes in 14%
+  if a companion due within 15 min joins in 20% of cases: passes in 27%
+  if a companion due within 15 min joins in 30% of cases: passes in 40%
+  if a companion due within 15 min joins in 50% of cases: passes in 60%
+  whales that dive in step, but only to within 5 min: passes in 37%, the stricter comparison in 38%
+  whales that dive in step, but only to within 10 min: passes in 10%, the stricter comparison in 9%
+  whales that dive in step, but only to within 15 min: passes in 9%, the stricter comparison in 11%
+
+$ two_minutes.py Supplementary_data.Rdata
+17 departures of sw19_241a: 3 with one of sw19_241b within 2 min, by chance 1.2, p 0.2353
+  against the companion's record slid by only 3 to 8 min: by chance 1.2, p 0.2607
+-> not repeated
+
+$ checks.py Supplementary_data.Rdata
+  as planned                          3 of 17, by chance  1.2, p 0.2318; slid by 3 to 8 min p 0.2613
+  within 60 s                         2 of 17, by chance  0.6, p 0.1327; slid by 3 to 8 min p 0.2021
+  within 180 s                        4 of 17, by chance  1.8, p 0.1972; slid by 3 to 8 min p 0.2461
+  from hour 1                         3 of 17, by chance  1.2, p 0.2385; slid by 3 to 8 min p 0.2635
+  with the minutes of sonar           3 of 20, by chance  1.4, p 0.2455; slid by 3 to 8 min p 0.3647
+  the other way round                 3 of 18, by chance  1.2, p 0.2409; slid by 3 to 8 min p 0.2665
+  arrivals at 10 m                    1 of 15, by chance  1.1, p 0.5365; slid by 3 to 8 min p 0.4965
+pairs 5 to 59 km apart
+  244a / 245a                        too few (3, 14)
+  255b / 255c                         0 of 5, by chance  0.3, p 1.0000; slid by 3 to 8 min p 1.0000
+  254a / 255b                         0 of 4, by chance  0.4, p 1.0000; slid by 3 to 8 min p 1.0000
+every departure of 241a, hours after the later tagging: minutes until the nearest of 241b (minus: 241b left first)
+  0.3: +229.9, 4.1: +0.5, 4.8: -2.7, 5.6: +13.9, 6.5: +11.2, 7.7: -6.6, 8.6: -9.8, 9.4: -6.0, 10.3: -6.3, 11.1: -0.1, 12.0: -13.7, 12.9: -6.9, 13.7: -13.3, 14.4: -15.7, 15.3: -7.4, 16.0: -11.9, 16.9: -17.3, 17.9: +19.4, 18.7: +10.8, 19.6: +11.3, 20.6: +1.2
+
+$ recount.py Supplementary_data.Rdata
+17 departures, 3 joint within 2 min; whole-minute slides of 3 to 40 min: mean 1.1, as many or more in 18%

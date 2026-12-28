@@ -1,0 +1,13 @@
+PLANNED. Stays of 20 min or more, companion gone within 10 min before the end
+   all near companions: 118 stays beside a companion, 18 blocks; companion gone in the 10 min before the end in 23, expected 18.0; +4.2 in 100 stays (-5.0 to +13.4)
+   VERDICT: open
+BESIDE, no vote
+   by clicks only, companions one could hear: 69 stays beside a companion, 13 blocks; companion gone in the 10 min before the end in 16, expected 10.0; +8.8 in 100 stays (-5.1 to +22.6)
+   four near whales by depth: 49 stays beside a companion, 5 blocks; companion gone in the 10 min before the end in 7, expected 8.0; -2.1 in 100 stays (-14.0 to +9.8)
+   six whales of the same sea, not near: 88 stays beside a companion, 14 blocks; companion gone in the 10 min before the end in 20, expected 20.0; +0.0 in 100 stays (-7.1 to +7.1)
+   all near companions: 118 stays beside a companion, 18 blocks; companion gone in the 2 min before the end in 10, expected 4.9; +4.4 in 100 stays (-0.9 to +9.7)
+   not near: 88 stays beside a companion, 14 blocks; companion gone in the 2 min before the end in 4, expected 3.2; +0.9 in 100 stays (-4.4 to +6.2)
+   all near companions: 118 stays beside a companion, 18 blocks; companion gone in the 5 min before the end in 17, expected 10.1; +5.9 in 100 stays (-1.5 to +13.3)
+   not near: 88 stays beside a companion, 14 blocks; companion gone in the 5 min before the end in 10, expected 8.8; +1.3 in 100 stays (-4.0 to +6.6)
+   all near companions: 118 stays beside a companion, 18 blocks; companion gone in the 20 min before the end in 44, expected 34.4; +8.2 in 100 stays (-0.1 to +16.4)
+   not near: 88 stays beside a companion, 14 blocks; companion gone in the 20 min before the end in 42, expected 39.0; +3.4 in 100 stays (-5.5 to +12.3)

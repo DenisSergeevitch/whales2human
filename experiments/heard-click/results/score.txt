@@ -1,0 +1,16 @@
+all: 10,981 pair-minutes, +0.343 ms2, SD by chance 0.267, p 0.1038, at the slides -0.579
+nearest: 6,489 pair-minutes, +0.303 ms2, SD by chance 0.362, p 0.1988, at the slides -0.453
+all, without the heaviest encounter: 7,576 pair-minutes, +0.503 ms2, SD by chance 0.308, p 0.0562, at the slides -0.567
+all, without like beats: 7,948 pair-minutes, +0.355 ms2, SD by chance 0.273, p 0.1016, at the slides -0.694
+all, on 501 and 508: 3,833 pair-minutes, -0.023 ms2, SD by chance 0.480, p 0.5082, at the slides -0.631
+all, on 384 and 705: 7,148 pair-minutes, +0.524 ms2, SD by chance 0.321, p 0.0558, at the slides -0.555
+heaviest encounter from 2018-09-09 | whale-minutes 15057 | recordings with a pair 448 | days 61
+corrected p {'all': 0.2077, 'nearest': 0.2077}
+limit, all: 1.25 ms
+limit, nearest: 1.54 ms
+reading: not found, and a push of 2.2 ms is excluded
+41 encounters; without one of them the estimate goes from +0.201 to +0.517 ms2
+BLE2017-501: 263 pair-minutes, -1.180 ms2, SD by chance 1.648, p 0.7578, at the slides -0.604
+BLE2018-508: 3,570 pair-minutes, +0.098 ms2, SD by chance 0.502, p 0.4111, at the slides -0.649
+BLE2018-384: 2,792 pair-minutes, +0.569 ms2, SD by chance 0.434, p 0.1017, at the slides -0.694
+BLE2019-705: 4,356 pair-minutes, +0.482 ms2, SD by chance 0.463, p 0.1499, at the slides -0.380

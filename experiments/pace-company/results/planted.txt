@@ -1,0 +1,4 @@
+lean 0.0: link -0.00 (-0.14 to +0.13), holds in 0.03 of 80 worlds
+lean 0.25: link +0.03 (-0.13 to +0.20), holds in 0.11 of 80 worlds
+lean 0.5: link +0.08 (-0.08 to +0.25), holds in 0.30 of 80 worlds
+lean 1.0: link +0.46 (+0.33 to +0.60), holds in 1.00 of 80 worlds

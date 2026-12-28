@@ -1,0 +1,11 @@
+POST HOC after independent review (planned verdict unchanged)
+
+R1 same-table control
+  S01 2005-2012 all rows incl. NOISE: n=4930 dates=83 coverage 0.9028 [0.8747, 0.9265]
+  S28V 2005-2012, 3-10 clicks: n=4681 dates=57 coverage 0.8947 [0.8630, 0.9220]
+  S28V 2019-2020, 3-10 clicks: n=6089 dates=57 coverage 0.7702 [0.7084, 0.8278]
+  difference 2019-2020 minus 2005-2012 in the same table: -0.1244
+
+R2 dominant units (2019-2020, all click counts)
+  without unit 16: n=5771 dates=54 coverage 0.7874 [0.7431, 0.8281]
+  leave-one-unit-out coverage: 0.7476 (without 12) to 0.7874 (without 16); units 34

@@ -1,0 +1,23 @@
+Off Virginia to Florida
+   anywhere  only even tracks, second way +0.15% (-0.3 to +0.6), 11740 on 691 days
+             all tracks                   +0.23% (-0.2 to +0.6), 14040 on 712 days
+             planted interval of those heard -0.02% (-0.5 to +0.4), 11740 on 691 days
+   beside    only even tracks, second way -0.74% (-1.3 to -0.2), 9138 on 686 days
+             all tracks                   -0.59% (-1.1 to -0.2), 10973 on 708 days
+             planted interval of those heard -0.60% (-1.1 to -0.1), 9138 on 686 days
+   on top    only even tracks, second way -1.83% (-2.4 to -1.3), 7188 on 684 days
+             all tracks                   -1.92% (-2.5 to -1.4), 8662 on 706 days
+             planted interval of those heard -1.42% (-2.0 to -0.8), 7188 on 684 days
+Gulf of Mexico, new hours
+   anywhere  only even tracks, second way +0.06% (-0.1 to +0.3), 5343 on 64 days
+             all tracks                   +0.15% (-0.0 to +0.3), 5928 on 107 days
+             planted interval of those heard +0.02% (-0.2 to +0.2), 5343 on 64 days
+             nobody else at the same time +0.54% (-0.4 to +1.4), 708 on 55 days
+   beside    only even tracks, second way +0.11% (-0.1 to +0.4), 3234 on 64 days
+             all tracks                   +0.46% (+0.2 to +0.7), 3761 on 105 days
+             planted interval of those heard +0.17% (-0.1 to +0.5), 3234 on 64 days
+             nobody else at the same time +0.32% (-0.6 to +1.2), 711 on 55 days
+   on top    only even tracks, second way +0.32% (+0.0 to +0.6), 2686 on 64 days
+             all tracks                   +0.46% (+0.2 to +0.7), 3167 on 106 days
+             planted interval of those heard +0.56% (+0.3 to +0.9), 2686 on 64 days
+             nobody else at the same time +0.11% (-0.8 to +0.9), 710 on 55 days

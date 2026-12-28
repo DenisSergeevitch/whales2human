@@ -1,0 +1,8 @@
+date,pair,clock,A_REC,A_train,A_trimmed,A_test,B_REC,B_train,B_trimmed,B_test
+19-03-2015,sw078a-sw078b,no_vote,8,56,0,126,3,5,0,9
+19-03-2015,sw078a-sw078c,few,8,56,0,126,12,23,0,35
+19-03-2015,sw078b-sw078c,calibrated,3,5,0,9,12,23,0,35
+31-03-2015,sw090a-sw090b,calibrated,23,183,0,150,21,152,0,143
+01-04-2015,sw091a-sw091b,calibrated,13,41,0,78,11,35,0,93
+29-04-2014,sw119a-sw119b,calibrated,8,39,0,56,8,39,0,55
+12-05-2016,sw133a-sw133b,calibrated,8,15,0,37,14,64,0,93

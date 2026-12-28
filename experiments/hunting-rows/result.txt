@@ -1,0 +1,36 @@
+THE FORECAST OF W01
+Hunting rows, 100 m and deeper: 577 rows, no forecast 150, open 174 | right 118 of 253 (47%, 28% to 62%, 39 units) | rows of 9 to 12 clicks 24 of 24, 13 to 25 24 of 40, more 70 of 189 | after three steps up 56 of 116
+  from 200 m: 458 rows, no forecast 126, open 129 | right 100 of 203 (49%, 30% to 65%, 38 units) | rows of 9 to 12 clicks 17 of 17, 13 to 25 18 of 29, more 65 of 157 | after three steps up 46 of 91
+  all lists but sw19_243a: 804 rows, no forecast 201, open 213 | right 202 of 390 (52%, 36% to 63%, 47 units) | rows of 9 to 12 clicks 78 of 78, 13 to 25 46 of 76, more 78 of 236 | after three steps up 110 of 192
+Calls off Dominica: 115 rows, no forecast 41, open 0 | right 71 of 74 (96%, 88% to 100%, 5 units) | rows of 9 to 12 clicks 3 of 3, 13 to 25 68 of 71, more 0 of 0 | after three steps up 67 of 69
+Calls in the Pacific: 354 rows, no forecast 68, open 2 | right 267 of 284 (94%, 88% to 98%, 47 units) | rows of 9 to 12 clicks 236 of 240, 13 to 25 30 of 42, more 1 of 2 | after three steps up 235 of 248
+Calls in raw sound, Gulf of Mexico (T-3250): 2867 rows, no forecast 2020, open 1 | right 795 of 846 (94%, 92% to 96%, 68 units) | rows of 9 to 12 clicks 222 of 227, 13 to 25 402 of 426, more 171 of 193 | after three steps up 598 of 626
+
+1. THE SAME MOMENT IN A CALL AND IN A HUNTING ROW
+All: 83 of 253 forecasts have a call beside them, 24 tags | right 38 (46%), in their calls 93% | difference -0.47 (-0.73 to -0.25) | each tag alike (9 tags) -0.46 (-0.71 to -0.16)
+Verdict: it belongs to calls
+Without the tag with most forecasts (sw16_126a, 36): 68 of 217 forecasts have a call beside them, 23 tags | right 25 (37%), in their calls 93% | difference -0.56 (-0.78 to -0.31) | each tag alike (8 tags) -0.50 (-0.77 to -0.21)
+From 200 m: 64 of 203 forecasts have a call beside them, 23 tags | right 28 (44%), in their calls 93% | difference -0.49 (-0.74 to -0.24) | each tag alike (9 tags) -0.49 (-0.70 to -0.09)
+Beside the calls in raw sound: 111 of 253 forecasts have a call beside them, 25 tags | right 47 (42%), in their calls 97% | difference -0.55 (-0.80 to -0.36) | each tag alike (12 tags) -0.60 (-0.77 to -0.40)
+
+2. AFTER THREE STEPS UP
+Hunting rows and calls: 40 of 116 forecasts have a call beside them, 13 tags | right 18 (45%), in their calls 96% | difference -0.51 (-0.85 to -0.21) | each tag alike (6 tags) -0.47 (-0.79 to -0.07)
+Beside the calls in raw sound: 49 of 116 forecasts have a call beside them, 15 tags | right 22 (45%), in their calls 94% | difference -0.49 (-0.83 to -0.25) | each tag alike (6 tags) -0.46 (-0.76 to -0.17)
+
+3. MORE THAN COUNTING?
+Hunting rows: 118 of 253 forecasts have such rows beside them, 19 units | right 68, expected 7.3 | more by +0.51 (+0.18 to +0.73): yes
+Calls off Dominica: 54 of 74 forecasts have such rows beside them, 5 units | right 52, expected 32.7 | more by +0.36 (+0.14 to +0.44): yes
+Calls in the Pacific: 129 of 284 forecasts have such rows beside them, 28 units | right 123, expected 105.2 | more by +0.14 (+0.03 to +0.29): yes
+
+4. ONE WHALE THAT WE HAD NOT OPENED
+sw17_196a, units are dives: 11 rows, no forecast 2, open 2 | right 4 of 7 (57%, 22% to 100%, 5 units) | rows of 9 to 12 clicks 0 of 0, 13 to 25 0 of 0, more 4 of 7 | after three steps up 4 of 7
+
+BY SEA AND TAG
+  ?: 62 of 153, 16 tags
+  Azores: 36 of 49, 8 tags
+  Dominica: 4 of 6, 5 tags
+  Mediterranean: 10 of 23, 4 tags
+  Norway: 6 of 22, 6 tags
+  sw16_126a 22/36, sw21_211a 34/36, sw17_188a 17/26, sw16_136a 4/22, sw16_130a 0/17, sw03_253c 6/14, sw19_241a 8/12, sw19_248b 3/8, sw16_134b 4/7, sw10_150a 0/6, sw17_191a 1/6, sw09_160a 2/5, sw16_131a 1/5, sw16_134a 3/5, sw03_253b 1/4, sw17_182b 0/4, sw21_215a 2/4, sw03_253a 1/3, sw16_135a 1/3, sw18_292a 0/3, sw19_259a 2/3, pm10_211b 0/2, sw03_247a 2/2, sw05_196a 0/2, sw17_184a 0/2, sw18_143a 2/2, sw19_250a 0/2, pm10_228a 0/1, sw15_090a 1/1, sw17_119c 0/1, sw17_180a 0/1, sw17_182a 0/1, sw18_083a 0/1, sw18_140b 1/1, sw19_253b 0/1, sw19_253c 0/1, sw20_225a 0/1, sw21_215b 0/1, sw21_230a 0/1
+
+AFTER A WRONG FORECAST (135): clicks that follow, middle 45 | the next gap is below 100 ms in 32% | the middle of the next four gaps is below 100 ms in 28%

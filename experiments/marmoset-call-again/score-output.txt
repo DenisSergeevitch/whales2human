@@ -1,0 +1,159 @@
+{'recordings in which the followed animal has no call': 170, 'recordings without a code of a followed animal': 4}
+=== FIRST TEST
+
+WILD, the followed animal: 596 pairs, 33 units, 4 kinds with a term
+  same type again: unanswered 230/378 (61%), answered 131/218 (60%)
+  effect -1.8 points, 95% over units -9.0 to +5.4; chance +0.9 +- 7.2, p 0.4713
+  one call earlier +3.8, one call later +7.8; beyond both -7.6 (chance -1.2), p 0.2289
+  without 2022-09-26 -2.8; leaving out one unit -2.9 to +0.0
+  same session and same first call: -5.1 points in 207 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: between points
+    2022-07-27  unanswered 0/0, answered 1/1 (100%)
+    2022-07-30  unanswered 1/6 (17%), answered 0/0
+    2022-08-01  unanswered 0/0, answered 0/1 (0%)
+    2022-08-02  unanswered 3/3 (100%), answered 0/0
+    2022-09-17  unanswered 0/1 (0%), answered 1/2 (50%)
+    2022-09-19  unanswered 11/13 (85%), answered 3/6 (50%)
+    2022-09-20  unanswered 8/15 (53%), answered 3/5 (60%)
+    2022-09-21  unanswered 11/24 (46%), answered 11/27 (41%)
+    2022-09-22  unanswered 8/9 (89%), answered 4/7 (57%)
+    2022-09-23  unanswered 5/6 (83%), answered 2/3 (67%)
+    2022-09-25  unanswered 2/3 (67%), answered 2/2 (100%)
+    2022-09-26  unanswered 59/67 (88%), answered 34/39 (87%)
+    2022-10-11  unanswered 3/3 (100%), answered 2/3 (67%)
+    2022-10-12  unanswered 2/2 (100%), answered 2/2 (100%)
+    2022-10-13  unanswered 2/4 (50%), answered 2/3 (67%)
+    2022-10-14  unanswered 3/15 (20%), answered 4/8 (50%)
+    2022-10-15  unanswered 5/10 (50%), answered 4/8 (50%)
+    2022-10-16  unanswered 15/43 (35%), answered 6/9 (67%)
+    2022-10-17  unanswered 19/28 (68%), answered 11/16 (69%)
+    2022-10-18  unanswered 4/6 (67%), answered 0/2 (0%)
+    2022-11-02  unanswered 11/13 (85%), answered 9/10 (90%)
+    2022-11-03  unanswered 11/12 (92%), answered 3/3 (100%)
+    2022-11-04  unanswered 1/8 (12%), answered 5/8 (62%)
+    2022-11-06  unanswered 0/1 (0%), answered 3/11 (27%)
+    2022-12-13  unanswered 12/18 (67%), answered 2/3 (67%)
+    2022-12-14  unanswered 15/30 (50%), answered 6/8 (75%)
+    2022-12-15  unanswered 0/2 (0%), answered 0/3 (0%)
+    2022-12-16  unanswered 2/3 (67%), answered 2/5 (40%)
+    2022-12-17  unanswered 2/2 (100%), answered 2/4 (50%)
+    2022-12-18  unanswered 2/6 (33%), answered 1/2 (50%)
+    2023-03-12  unanswered 11/21 (52%), answered 3/10 (30%)
+    2023-03-13  unanswered 2/4 (50%), answered 2/5 (40%)
+    2023-03-17  unanswered 0/0, answered 1/2 (50%)
+
+=== SECOND TEST
+
+CAGE, all three settings: 15471 pairs, 10 units, 11 kinds with a term
+  same type again: unanswered 5936/11303 (53%), answered 2676/4168 (64%)
+  effect -1.6 points, 95% over units -4.0 to +0.8; chance -1.0 +- 1.7, p 0.4813
+  one call earlier -1.1, one call later +1.1; beyond both -1.6 (chance -0.8), p 0.4493
+  without pair 03 -1.4; leaving out one unit -2.2 to -0.8
+  same session and same first call: -6.3 points in 12642 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: inside 5 points
+    pair 01  unanswered 540/737 (73%), answered 176/224 (79%)
+    pair 02  unanswered 652/987 (66%), answered 375/449 (84%)
+    pair 03  unanswered 872/2186 (40%), answered 605/1140 (53%)
+    pair 04  unanswered 315/1332 (24%), answered 48/58 (83%)
+    pair 05  unanswered 935/1852 (50%), answered 494/838 (59%)
+    pair 06  unanswered 387/578 (67%), answered 112/129 (87%)
+    pair 07  unanswered 502/813 (62%), answered 276/410 (67%)
+    pair 08  unanswered 501/1001 (50%), answered 91/189 (48%)
+    pair 09  unanswered 535/931 (57%), answered 184/339 (54%)
+    pair 10  unanswered 697/886 (79%), answered 315/392 (80%)
+
+=== PLANNED READINGS, no verdict rests on them
+
+wild, pairs with an unknown voice left out: 411 pairs, 32 units, 4 kinds with a term
+  same type again: unanswered 230/378 (61%), answered 21/33 (64%)
+  effect -7.1 points, 95% over units -28.2 to +14.0; chance +3.8 +- 9.4, p 0.0299
+  one call earlier +9.3, one call later -1.7; beyond both -10.9 (chance -1.3), p 0.1517
+  without 2022-09-26 -10.9; leaving out one unit -13.0 to -2.1
+  same session and same first call: -9.4 points in 21 pairs
+  T-2637's rule: not told from shared phases.   VERDICT here: not told from shared phases.   Over units: between points
+
+wild, every named animal: 847 pairs, 38 units, 4 kinds with a term
+  same type again: unanswered 333/519 (64%), answered 209/328 (64%)
+  effect -1.6 points, 95% over units -7.5 to +4.3; chance +1.5 +- 5.7, p 0.2774
+  one call earlier +1.7, one call later +6.3; beyond both -5.6 (chance -0.5), p 0.2156
+  without 2022-09-26 -2.7; leaving out one unit -2.7 to +0.3
+  same session and same first call: -3.0 points in 281 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: between points
+
+wild, without Male_7: 481 pairs, 33 units, 4 kinds with a term
+  same type again: unanswered 191/300 (64%), answered 113/181 (62%)
+  effect -2.6 points, 95% over units -11.7 to +6.5; chance +2.6 +- 8.1, p 0.2136
+  one call earlier -1.5, one call later +5.1; beyond both -4.4 (chance +2.6), p 0.2455
+  without 2022-09-26 -4.0; leaving out one unit -4.2 to -0.5
+  same session and same first call: -6.5 points in 186 pairs
+  T-2637's rule: undecided.   VERDICT here: undecided.   Over units: between points
+
+wild, without group pom: 331 pairs, 23 units, 4 kinds with a term
+  same type again: unanswered 136/215 (63%), answered 81/116 (70%)
+  effect -4.7 points, 95% over units -19.2 to +9.7; chance +0.7 +- 9.8, p 0.2834
+  one call earlier +6.9, one call later -0.7; beyond both -7.8 (chance +1.7), p 0.1317
+  without 2022-09-26 -9.8; leaving out one unit -9.8 to -1.7
+  same session and same first call: -12.8 points in 150 pairs
+  T-2637's rule: undecided.   VERDICT here: undecided.   Over units: between points
+
+cage, together: 7519 pairs, 10 units, 9 kinds with a term
+  same type again: unanswered 2738/5817 (47%), answered 984/1702 (58%)
+  effect +0.2 points, 95% over units -3.4 to +3.8; chance -0.2 +- 2.6, p 0.7365
+  one call earlier -2.5, one call later +3.5; beyond both -0.3 (chance +0.1), p 0.8024
+  without pair 03 -0.6; leaving out one unit -0.6 to +1.2
+  same session and same first call: -7.1 points in 5659 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: inside 5 points
+
+cage, animal 2 out: 3673 pairs, 10 units, 10 kinds with a term
+  same type again: unanswered 1198/2306 (52%), answered 962/1367 (70%)
+  effect -2.5 points, 95% over units -6.3 to +1.2; chance -1.0 +- 3.2, p 0.3473
+  one call earlier +0.5, one call later -1.9; beyond both -1.8 (chance +0.0), p 0.3693
+  without pair 03 -2.4; leaving out one unit -3.4 to -1.5
+  same session and same first call: -6.5 points in 3385 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: between points
+
+cage, animal 1 out: 4279 pairs, 10 units, 10 kinds with a term
+  same type again: unanswered 2000/3180 (63%), answered 730/1099 (66%)
+  effect -3.0 points, 95% over units -9.1 to +3.1; chance -1.8 +- 3.1, p 0.4611
+  one call earlier -1.2, one call later -0.3; beyond both -2.3 (chance -1.8), p 0.8164
+  without pair 05 -3.2; leaving out one unit -4.5 to -1.4
+  same session and same first call: -4.9 points in 3598 pairs
+  T-2637's rule: no.   VERDICT here: no.   Over units: between points
+
+cage, together, calls from other cages count as answers: 7519 pairs, 10 units, 9 kinds with a term
+  same type again: unanswered 1770/4264 (42%), answered 1952/3255 (60%)
+  effect +1.3 points, 95% over units -1.2 to +3.9; chance -1.8 +- 2.6, p 0.0259
+  one call earlier -2.2, one call later +2.2; beyond both +1.3 (chance -0.4), p 0.2655
+  without pair 03 +1.7; leaving out one unit +0.6 to +1.9
+  same session and same first call: -9.8 points in 7199 pairs
+  T-2637's rule: not told from shared phases.   VERDICT here: not told from shared phases.   Over units: inside 5 points
+
+wild, by the kind of the first call
+  Phee           unanswered 152/183, answered 78/102
+  Trill          unanswered 50/69, answered 26/42
+  Twitter        unanswered 8/61, answered 21/46
+  Trill_Phee     unanswered 6/37, answered 3/17
+  Chirp          unanswered 11/14, answered 1/1
+  Twitter_Phee   unanswered 0/2, answered 1/5
+  Phee_String    unanswered 0/3, answered 0/2
+  Egg            unanswered 3/4, answered 0/0
+
+cage, by the kind of the first call
+  tr             unanswered 3972/5690, answered 2228/2711
+  ek             unanswered 577/1497, answered 104/239
+  ts             unanswered 280/1096, answered 13/37
+  chi            unanswered 550/841, answered 133/227
+  tw             unanswered 101/663, answered 40/394
+  trph           unanswered 144/610, answered 80/259
+  ph             unanswered 144/422, answered 39/165
+  ot             unanswered 53/213, answered 8/64
+
+=== THINNED, T-2637's own rule
+  wild, 5 date: undecided 99%, another form 0%, not told from shared phases 0%; effect from -27.6 to +22.5
+  wild, 14 date: undecided 95%, no 4%, another form 0%; effect from -9.5 to +5.5
+  wild, 25 date: undecided 60%, no 40%; effect from -5.6 to +2.7
+  cage, 300 pairs: undecided 82%, no 8%, not told from shared phases 6%, same again 3%, another form 2%; effect from -13.9 to +12.4
+  cage, 600 pairs: undecided 60%, no 28%, not told from shared phases 8%, another form 2%, same again 1%; effect from -14.3 to +7.4
+  cage, 1183 pairs: no 70%, undecided 23%, another form 4%, not told from shared phases 3%; effect from -8.3 to +3.8
+  cage, 2500 pairs: no 90%, not told from shared phases 4%, another form 3%, undecided 2%, same again 0%; effect from -6.3 to +2.5
+  cage, 5000 pairs: no 92%, not told from shared phases 4%, another form 3%; effect from -4.9 to +0.8

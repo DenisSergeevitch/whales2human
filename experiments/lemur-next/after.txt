@@ -1,0 +1,63 @@
+1. A blunter eye that needs no forecast: are some names followed by some others more often than the own forecast deals?
+  unevenness 132.7, without a link 140.2 (95% up to 164.7), p 0.675
+  a planted link of spread 0.25 is noticed in 7% of 200 tables
+  a planted link of spread 0.50 is noticed in 90% of 200 tables
+2. Other settings of the forecast
+  pair numbers pulled harder to zero (0.25)                               -0.25% (-0.55 to +0.04)  754 steps
+      own forecast against blind guessing +0.0%
+  and harder still (0.1)                                                  -0.03% (-0.08 to +0.03)  754 steps
+      own forecast against blind guessing +0.0%
+  pair numbers freer (1.0)                                                -4.28% (-5.94 to -2.62)  754 steps
+      own forecast against blind guessing +0.0%
+  own forecast pulled harder (0.5, slope 0.3)                             -1.63% (-2.54 to -0.71)  754 steps
+      own forecast against blind guessing +0.8%
+  both pulled harder (0.5, 0.3, pairs 0.25)                               -0.34% (-0.66 to -0.02)  754 steps
+      own forecast against blind guessing +0.8%
+  blocks of 3, 2 neighbours kept out                                      -1.46% (-2.34 to -0.58)  754 steps
+  blocks of 10, 2 neighbours kept out                                     -1.40% (-2.25 to -0.55)  754 steps
+  blocks of 5, 0 neighbours kept out                                      -1.50% (-2.45 to -0.56)  754 steps
+  choice only among those that did follow (hindsight)                     -1.73% (-2.59 to -0.86)  698 steps
+3. The nearest goes first? 31 departures with every distance noted; distances dealt anew among the followers
+  nearest first 12.3 of 31, dealt anew 6.9, p 0.00200
+    group A: 1.4 of 4, blind 1.0
+    group B: 2.3 of 6, blind 1.6
+    group F: 4.7 of 13, blind 2.7
+    group J: 3.9 of 8, blind 1.6
+  mean class of distance (0 to 4) by place in the row: {1: 1.39, 2: 1.87, 3: 2.36, 4: 2.42, 5: 2.44, 6: 3.12, 7: 2.6}
+4. Same order of two animals in neighbouring departures: is 62% for two females more than chance? Departures of a group put in random order
+  two females  61.7% of 188, random order 52.1% (95% up to 58.3%), p 0.0055
+  all adults   56.7% of 848, random order 53.6% (95% up to 56.8%), p 0.0550
+  everybody    55.2% of 2072, random order 53.0% (95% up to 55.3%), p 0.0585
+5. Part 1 again: p of the rows shown beside the test (blocks reversed by a coin, two-sided)
+  T-2531, all adults: 58.7%, p 0.0075
+  T-2531, everybody: 57.7%, p 0.0010
+  two females without J.ca: 57.7% of 227 (50.3 to 65.1)
+  two females without J.ge: 57.4% of 230 (49.8 to 65.0)
+  two females without J.ca and J.ge: 53.4% of 178 (45.0 to 61.7)
+6. The paper's friendship effect on our steps, all data at once: log odds for each root of the index
+  slope +0.189 (+0.063 to +0.316); groups A, B, F, J: [0.15, -0.32, 0.25, 0.23]
+  root of the index: half of the pairs below 0.62, largest 3.42
+7. How strong a link would still give a gain as low as ours (-1.35% or less)? 200 made-up tables each
+  no link                                          mean gain -1.01%, as low as ours in 25.0%
+  spread 0.25                                      mean gain -0.35%, as low as ours in 4.0%
+  spread 0.35                                      mean gain +0.38%, as low as ours in 1.0%
+  spread 0.5                                       mean gain +1.62%, as low as ours in 0.0%
+  draws friends, 0.25 for each root of the index   mean gain -0.72%, as low as ours in 12.0%
+  draws friends, 0.5                               mean gain +0.42%, as low as ours in 0.0%
+8. Added after the review. T-2531's rule with the departures next to a block also kept out of the record
+  0 kept out, two females                       61.3% of 305 (52.6 to 70.0)
+  0 kept out, two males                         59.5% of 215 (52.3 to 66.7)
+  0 kept out, all adults                        58.7% of 1322 (55.6 to 61.8)
+  0 kept out, females and males, no mixed pair  60.6% of 520 (54.8 to 66.4)
+  2 kept out, two females                       58.5% of 305 (50.0 to 67.0)
+  2 kept out, two males                         60.2% of 215 (53.0 to 67.5)
+  2 kept out, all adults                        58.4% of 1322 (55.6 to 61.2)
+  2 kept out, females and males, no mixed pair  59.2% of 520 (53.7 to 64.7)
+  5 kept out, two females                       58.5% of 305 (51.5 to 65.6)
+  5 kept out, two males                         58.8% of 215 (51.9 to 65.8)
+  5 kept out, all adults                        58.7% of 1322 (55.7 to 61.6)
+  5 kept out, females and males, no mixed pair  58.7% of 520 (54.2 to 63.1)
+  two females, same order in neighbouring departures, group A: 32 of 58
+  two females, same order in neighbouring departures, group B: 9 of 17
+  two females, same order in neighbouring departures, group F: 8 of 19
+  two females, same order in neighbouring departures, group J: 67 of 94

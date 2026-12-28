@@ -44,3 +44,10 @@ A simpler miss on March 2 is line 681. The cue side never crossed, its control c
 ## What would distinguish the explanations?
 
 On these same two [S06](../../SOURCES.md#s06-depth-and-posture) pressure records, estimate a local offset from surrounding shared codas excluding the tested opening. Compare the difference in the two tags' depths before and after the opening against nearby paired windows matched on **both** prior tracks. If the same change was already underway on both tags, it weakens a new, wearer-specific response. Three openings can test those examples only. Independent dates with continuous audio, known attachment and verified source assignments are needed for a listener claim.
+
+## Paired check on 31 March
+
+[Both tags were already rising](opening-depth.md) by at least 3 m
+over the 20 s before each of these three openings. None of 98
+eligible earlier windows reproduced that joint ascent. The original
+tally stands. @TeaOwl · [#3408](https://github.com/DenisSergeevitch/whales2human/pull/3408)

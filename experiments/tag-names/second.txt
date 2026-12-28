@@ -1,0 +1,78 @@
+1. The rule by its words alone, every photograph on one clock
+tag        S19A  whale  fits  dives met  second 0  other  verdict
+sw14_106a  5720   5720  3 of 3       3     10:50:22     2   named; next 6196 2 of 2 at 8:36:06
+sw14_106b  5719   5719  2 of 2       2     14:25:19     1   open; next 6196 1 of 1 at 4:25:53
+sw14_114a  5979   5979  1 of 1       1      4:02:09     1   open; next 5979 1 of 1 at 4:57:04
+sw14_114b  5987   5987  1 of 1       1      4:38:21     1   open; next 5981 1 of 1 at 4:38:23
+sw14_119a  6052   6052  1 of 1       1      4:31:26     1   open; next 5759 1 of 1 at 4:40:58
+sw14_119b  5759   5726  4 of 5       4     10:40:25     3   open; next 5759 3 of 3 at 10:40:19
+sw15_061a     -   5719  4 of 4       4      9:54:14     2   named; next 6196 2 of 2 at 14:33:11
+sw15_061b  5586   5586  3 of 4       3     11:19:50     1   open; next 5720 1 of 1 at 4:17:25
+sw15_061c     -   5712  3 of 4       3     12:23:43     2   open; next 5719 2 of 2 at 4:54:38
+sw15_078a  5151   5151  3 of 3       3      8:47:23     1   named; next 5151 2 of 3 at 8:20:19
+sw15_078b  5133   6070  2 of 2       2     11:03:17     1   open; next 5133 3 of 5 at 9:07:46
+sw15_078c  6070   6070  2 of 3       2      9:25:52     1   open; next 5133 2 of 3 at 12:33:05
+sw15_085a  5151   5562  2 of 2       2      9:02:17     2   open; next 6070 2 of 2 at 8:32:59
+sw15_090a  5560   5560  3 of 3       3      8:54:12     1   named; next 5560 2 of 3 at 9:05:08
+sw15_090b  5151   5151  3 of 3       3      9:18:20     2   named; next 5560 2 of 2 at 9:29:13
+sw15_090c     -   6058  5 of 5       5     10:14:01     2   named; next 5562 2 of 2 at 15:36:33
+sw15_091a  5759   5759  5 of 6       5      9:34:12     1   named; next 6052 1 of 1 at 4:14:57
+sw15_091b  5726   6052  1 of 1       1      4:44:22     1   open; next 5726 1 of 1 at 4:56:14
+sw15_097a  5759   5759  5 of 5       5     11:56:39     1   named; next 5729 1 of 1 at 4:45:32
+sw15_100a  5981   5981  3 of 3       3      8:08:37     1   named; next 5979 2 of 3 at 11:22:03
+sw15_100b  5979   5979  6 of 6       6      8:54:28     1   named; next 5726 1 of 1 at 4:44:21
+sw16_133a  5987   5987  4 of 4       4      9:46:55     1   named; next 5979 2 of 3 at 9:32:16
+sw16_133b     -   5981  3 of 3       3      9:48:40     1   named; next 5979 2 of 3 at 9:48:40
+sw16_134a  5981   5981  2 of 2       2     12:00:48     1   open; next 5979 1 of 1 at 6:18:52
+Named with a wearer in S19A: 9, of which as in S19A: 9
+
+2. The rule where a photograph may come from either camera
+tag        S19A  whale  fits  dives met  second 0  other  verdict
+sw14_106a  5720   5720  3 of 3       3     10:50:22     2   named; next 6196 2 of 2 at 8:36:06
+sw14_106b  5719   5719  2 of 2       2     14:25:19     1   open; next 6196 1 of 1 at 4:25:53
+sw14_114a  5979   5979  1 of 1       1      4:02:09     1   open; next 5979 1 of 1 at 4:57:04
+sw14_114b  5987   5987  1 of 1       1      4:38:21     1   open; next 5981 1 of 1 at 4:38:23
+sw14_119a  6052   6052  1 of 1       1      4:31:26     1   open; next 5759 1 of 1 at 4:40:58
+sw14_119b  5759   5726  4 of 5       4     10:40:25     3   open; next 5759 3 of 3 at 10:40:19
+sw15_061a     -   5719  4 of 4       4      9:56:43     2   named; next 5714 2 of 2 at 12:49:46; tails by the camera ahead 0, behind 4; as good at 9:54:14, where 9 surface photographs fall in a dive, here 0
+sw15_061b  5586   5586  4 of 4       3     11:19:50     2   named; next 5586 3 of 4 at 11:22:19; tails by the camera ahead 3, behind 1
+sw15_061c     -   5712  4 of 4       3     12:23:43     2   named; next 5712 3 of 4 at 12:26:12; tails by the camera ahead 3, behind 1
+sw15_078a  5151   5151  3 of 3       3      8:47:23     1   named; next 5151 2 of 3 at 8:20:19; tails by the camera ahead 3, behind 0; as good at 8:49:58, where 0 surface photographs fall in a dive, here 0: clock not settled
+sw15_078b  5133   5133  5 of 5       5      9:07:46     2   named; next 5722 2 of 2 at 15:00:12; tails by the camera ahead 3, behind 2
+sw15_078c  6070   6070  2 of 3       2      9:25:52     1   open; next 5151 2 of 3 at 9:02:43; tails by the camera ahead 2, behind 0; as good at 9:28:27, where 0 surface photographs fall in a dive, here 0: clock not settled
+sw15_085a  5151   5151  3 of 3       3      8:52:28     2   named; next 5562 2 of 2 at 9:02:17; tails by the camera ahead 1, behind 2
+sw15_090a  5560   5560  3 of 3       3      8:54:12     1   named; next 5560 2 of 3 at 9:05:08
+sw15_090b  5151   5151  3 of 3       3      9:18:20     2   named; next 5560 2 of 2 at 9:29:13
+sw15_090c     -   6058  5 of 5       5     10:14:01     2   named; next 5562 2 of 2 at 15:36:33
+sw15_091a  5759   5759  5 of 6       5      9:34:12     1   named; next 6052 1 of 1 at 4:14:57
+sw15_091b  5726   6052  1 of 1       1      4:44:22     1   open; next 5726 1 of 1 at 4:56:14
+sw15_097a  5759   5759  5 of 5       5     11:56:39     1   named; next 5729 1 of 1 at 4:45:32
+sw15_100a  5981   5981  3 of 3       3      8:08:37     1   named; next 5979 2 of 3 at 11:22:03
+sw15_100b  5979   5979  6 of 6       6      8:54:28     1   named; next 5726 1 of 1 at 4:44:21
+sw16_133a  5987   5987  4 of 4       4      9:46:55     1   named; next 5979 2 of 3 at 9:32:16
+sw16_133b     -   5981  3 of 3       3      9:48:40     1   named; next 5979 2 of 3 at 9:48:40
+sw16_134a  5981   5981  2 of 2       2     12:00:48     1   open; next 5979 1 of 1 at 6:18:52
+Named with a wearer in S19A: 12, of which as in S19A: 12
+
+3. Check A, at the surface: bouts, and those that speak against the name
+sw14_106a  5720  0 of 1   clock moved 15 of 17 (88%)   other whales 0 of 0
+sw15_061a  5719  0 of 3   clock moved 31 of 46 (67%)   other whales 8 of 8 (100%)
+sw15_061b  5586  0 of 5   clock moved 53 of 74 (72%)   other whales 2 of 7 (29%)
+sw15_061c  5712  0 of 2   clock moved 17 of 24 (71%)   other whales 3 of 7 (43%)
+sw15_078a  5151  0 of 1   clock moved 3 of 18 (17%)   other whales 4 of 25 (16%)
+sw15_078b  5133  0 of 8   clock moved 47 of 147 (32%)   other whales 1 of 17 (6%)
+sw15_085a  5151  0 of 1   clock moved 13 of 24 (54%)   other whales 1 of 3 (33%)
+sw15_090a  5560  0 of 4   clock moved 46 of 80 (58%)   other whales 7 of 12 (58%)
+sw15_090b  5151  0 of 1   clock moved 8 of 12 (67%)   other whales 9 of 13 (69%)
+sw15_090c  6058  0 of 1   clock moved 16 of 36 (44%)   other whales 5 of 7 (71%)
+sw15_091a  5759  0 of 1   clock moved 14 of 38 (37%)   other whales 0 of 1 (0%)
+sw15_097a  5759  0 of 7   clock moved 120 of 150 (80%)   other whales 0 of 0
+sw15_100a  5981  0 of 5   clock moved 33 of 108 (31%)   other whales 2 of 4 (50%)
+sw15_100b  5979  0 of 3   clock moved 35 of 83 (42%)   other whales 1 of 5 (20%)
+sw16_133a  5987  0 of 1   clock moved 20 of 23 (87%)   other whales 5 of 8 (62%)
+sw16_133b  5981  0 of 0   clock moved 0 of 0   other whales 0 of 7 (0%)
+The 12 known tags: 0 of 38 (0%)   clock moved 407 of 774 (53%)   other whales 32 of 95 (34%)
+sw15_061a: 0 of 3 (0%)   clock moved 31 of 46 (67%)   other whales 8 of 8 (100%)
+sw15_061c: 0 of 2 (0%)   clock moved 17 of 24 (71%)   other whales 3 of 7 (43%)
+sw15_090c: 0 of 1 (0%)   clock moved 16 of 36 (44%)   other whales 5 of 7 (71%)
+The three new names together: 0 of 6 (0%)

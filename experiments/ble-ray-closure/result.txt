@@ -1,0 +1,12 @@
+control true yaw and both depths recovered, admissible yaws 3
+short L minutes eligible ok10 rev10 ok20 rev20 dates_ok10
+1 89.037 17 15 0 0 0 0 []
+1 250 17 15 1 0 1 0 ['2019-11-02']
+2019-11-02T17:46:27Z 6 41 833.4..838.0 847.2..852.3
+1 280 17 15 1 0 1 0 ['2019-11-02']
+2019-11-02T17:46:27Z 8 74 834.3..839.0 847.2..852.1
+0 89.037 126 98 0 0 2 3 []
+0 250 126 98 1 0 2 0 ['2019-11-06']
+0 280 126 98 1 0 1 0 ['2019-11-06']
+post hoc 250 yaw degrees [30, 31, 32, 33, 34, 35] clock spans ms 23.888..24.986 at most 10 0
+post hoc 280 yaw degrees [11, 12, 13, 14, 15, 16, 17, 18] clock spans ms 25.581..26.480 at most 10 0
