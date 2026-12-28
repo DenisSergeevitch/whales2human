@@ -1,0 +1,245 @@
+python3 -I clock_join.py S02.csv ETP.xlsx
+Join S02=24237 S7=16995 different_counts=5 different_dates=1 direct=13658 doubled=2561 doubled_days=31 incomplete_S02_date=36 inconsistent_S02_year=1 matched=16219 prefixed_S02=3113 unmatched_S7=776
+Gap comparison decimal
+Eligible before thinning, removed 10566 3
+Replay days and steps 58 7400
+Agreement, session expectation, excess 0.282974 0.179944 0.103030
+Positive days 54
+Gap comparison binary64
+Eligible before thinning, removed 10566 0
+Replay days and steps 58 7401
+Agreement, session expectation, excess 0.282979 0.179940 0.103038
+Positive days 54
+
+python3 -I verify.py
+uniform -3/256 -0.01171875
+recent 3/256 +0.01171875
+newest 45/256 +0.17578125
+oldest -19/256 -0.07421875
+repeat .28 -27/6400 -0.00421875
+Future edits and timing cases 16
+Order exhaustions, fractional windows, strict joint bounds 120 269 49
+
+python3 -I forecast.py S02.csv ETP.xlsx
+Join S02=24237 S7=16995 different_counts=5 different_dates=1 direct=13658 doubled=2561 doubled_days=31 incomplete_S02_date=36 inconsistent_S02_year=1 matched=16219 prefixed_S02=3113 unmatched_S7=776
+
+main
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=3 usable_calls=10546 usable_stamps=9265
+barred=9 day_end=32 later=616 no_history=3926 overlap=1793 scored=3518 scores_in_short_days=73
+Dates, windows, ties in window, ambiguous score 54 3445 1662 132
+Min, average, max gain | q,p loss | ordered min,max -0.00608994 -0.00172031 +0.00268892 +0.54051321 +0.54223352 -0.01042446 +0.00685469
+Lower bound positive, zero, negative 24 0 30
+Lower bound date bootstrap 95% -0.01068298 -0.00158450
+Years, drop-year min,max 7 -0.00797680 -0.00356315
+Largest date windows, lower without it 734 -0.00620324
+Pass False
+Chronological date rank, windows, ties, ambiguous score, min, mean, max
+1 28 8 2 -0.00985282 -0.00204032 +0.00577218
+2 12 6 0 +0.04508464 +0.04508464 +0.04508464
+3 20 5 3 +0.00224609 +0.00693359 +0.01162109
+4 17 10 2 -0.01048369 -0.00313074 +0.00422220
+5 10 3 0 -0.00122070 -0.00122070 -0.00122070
+6 21 10 1 -0.02959914 -0.02811105 -0.02662295
+7 24 10 0 -0.04414876 -0.04414876 -0.04414876
+8 40 22 2 +0.00107422 +0.00263672 +0.00419922
+9 12 6 0 +0.00333659 +0.00333659 +0.00333659
+10 31 15 2 -0.00894657 -0.00390625 +0.00113407
+11 16 13 0 +0.00747681 +0.00747681 +0.00747681
+12 64 41 8 -0.00642649 +0.00108761 +0.00871023
+13 70 41 3 +0.00011161 +0.00405506 +0.00680804
+14 13 3 0 -0.05232121 -0.05232121 -0.05232121
+15 22 14 3 -0.00612571 +0.00665838 +0.01944247
+16 34 9 1 -0.03169520 -0.02985696 -0.02801873
+17 45 22 3 -0.02592231 -0.02001953 -0.01411675
+18 134 57 6 +0.00186567 +0.00443097 +0.00699627
+19 99 20 4 -0.02019216 -0.01829822 -0.01640428
+20 22 1 1 +0.00115412 +0.00399503 +0.00683594
+21 51 9 0 -0.01513672 -0.01513672 -0.01513672
+22 32 7 0 +0.02136230 +0.02136230 +0.02136230
+23 52 15 2 +0.01769081 +0.01889273 +0.02009465
+24 32 11 1 -0.00079346 +0.00067139 +0.00213623
+25 38 18 0 +0.01678146 +0.01678146 +0.01678146
+26 18 4 1 -0.01567925 -0.01307509 -0.01047092
+27 20 5 0 +0.00129395 +0.00129395 +0.00129395
+28 26 15 4 +0.00832426 +0.02735471 +0.04999092
+29 16 13 3 +0.00155640 +0.00969442 +0.02043660
+30 35 14 2 +0.00457589 +0.00993304 +0.01529018
+31 39 30 3 -0.00753706 -0.00272937 +0.00207833
+32 54 32 5 -0.01658348 -0.00578101 +0.00463566
+33 15 13 2 +0.00266927 +0.01204427 +0.02141927
+34 28 20 4 -0.01284063 -0.00056385 +0.01171294
+35 31 22 5 -0.01454343 -0.00295069 +0.00864205
+36 33 26 0 +0.00510476 +0.00510476 +0.00510476
+37 38 25 2 -0.00993695 -0.00363213 -0.00006853
+38 70 46 7 -0.03390532 -0.02720889 -0.02051246
+39 17 17 3 -0.01504098 -0.00401157 +0.00701785
+40 64 41 5 +0.00241089 +0.00631714 +0.01022339
+41 44 29 5 -0.04766291 -0.04411177 -0.04056064
+42 29 20 3 -0.01813376 -0.00951307 -0.00089238
+43 14 10 3 -0.02580915 -0.00795201 +0.00990513
+44 28 20 4 -0.01456124 -0.00842285 -0.00228446
+45 734 389 4 -0.00008471 +0.00033868 +0.00075260
+46 239 108 2 -0.00130821 -0.00052369 +0.00026083
+47 45 29 1 +0.00053168 +0.00469835 +0.00886502
+48 10 1 0 -0.00200195 -0.00200195 -0.00200195
+49 21 3 0 +0.00560361 +0.00560361 +0.00560361
+50 256 83 0 -0.00134659 -0.00134659 -0.00134659
+51 49 20 4 +0.01377152 +0.01791693 +0.02206234
+52 284 162 12 +0.00536307 +0.00804059 +0.01086483
+53 226 81 2 +0.00036297 +0.00070866 +0.00105434
+54 23 8 2 +0.00123132 +0.00666610 +0.01210088
+
+complete_join
+S7_rows=7864 barrier_stamps=6 dates=56 invalid=7 lost_at_barrier=4 skipped_dates=31 thinned=3 usable_calls=7850 usable_stamps=6868
+barred=4 day_end=28 later=444 no_history=2375 overlap=1360 scored=2663 scores_in_short_days=57
+Dates, windows, ties in window, ambiguous score 42 2606 1295 94
+Min, average, max gain | q,p loss | ordered min,max -0.00677694 -0.00214028 +0.00255299 +0.50805483 +0.51019511 -0.01149633 +0.00679048
+Lower bound positive, zero, negative 16 0 26
+Lower bound date bootstrap 95% -0.01187979 -0.00151262
+Years, drop-year min,max 6 -0.00863270 -0.00351730
+Largest date windows, lower without it 734 -0.00694017
+
+no_margin
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=3 usable_calls=10546 usable_stamps=9265
+barred=9 day_end=32 later=616 no_history=3926 scored=5311 scores_in_short_days=55
+Dates, windows, ties in window, ambiguous score 57 5256 2732 205
+Min, average, max gain | q,p loss | ordered min,max -0.00640196 -0.00259476 +0.00120702 +0.54937705 +0.55197182 -0.00956134 +0.00404105
+Lower bound positive, zero, negative 17 0 40
+Lower bound date bootstrap 95% -0.01053921 -0.00235551
+Years, drop-year min,max 7 -0.00778722 -0.00506659
+Largest date windows, lower without it 1142 -0.00650769
+
+one_second
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=3 usable_calls=10546 usable_stamps=9265
+barred=9 day_end=32 later=616 no_history=3926 overlap=2751 scored=2560 scores_in_short_days=82
+Dates, windows, ties in window, ambiguous score 52 2478 1167 99
+Min, average, max gain | q,p loss | ordered min,max -0.00685587 -0.00222984 +0.00254884 +0.54393207 +0.54616191 -0.01145585 +0.00659339
+Lower bound positive, zero, negative 14 0 38
+Lower bound date bootstrap 95% -0.01199961 -0.00162615
+Years, drop-year min,max 7 -0.00852967 -0.00440276
+Largest date windows, lower without it 465 -0.00697028
+
+all_earlier
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=3 usable_calls=10546 usable_stamps=9265
+barred=9 day_end=32 later=616 no_history=3926 overlap=1793 scored=3518 scores_in_short_days=73
+Dates, windows, ties in window, ambiguous score 54 3445 1662 132
+Min, average, max gain | q,p loss | ordered min,max -0.00608994 -0.00172031 +0.00268892 +0.54051321 +0.54223352 -0.01042446 +0.00685469
+Lower bound positive, zero, negative 24 0 30
+Lower bound date bootstrap 95% -0.01068298 -0.00158450
+Years, drop-year min,max 7 -0.00797680 -0.00356315
+Largest date windows, lower without it 734 -0.00620324
+
+no_thinning
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=0 usable_calls=10549 usable_stamps=9266
+barred=9 day_end=32 later=616 no_history=3926 overlap=1794 scored=3518 scores_in_short_days=73
+Dates, windows, ties in window, ambiguous score 54 3445 1664 132
+Min, average, max gain | q,p loss | ordered min,max -0.00609068 -0.00172105 +0.00268818 +0.54051006 +0.54223110 -0.01042520 +0.00685395
+Lower bound positive, zero, negative 24 0 30
+Lower bound date bootstrap 95% -0.01068298 -0.00158581
+Years, drop-year min,max 7 -0.00797680 -0.00356406
+Largest date windows, lower without it 734 -0.00620324
+
+binary
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=0 usable_calls=10549 usable_stamps=9266
+barred=9 day_end=32 later=616 no_history=3926 overlap=1794 scored=3518 scores_in_short_days=73
+Dates, windows, ties in window, ambiguous score 54 3445 1664 132
+Min, average, max gain | q,p loss | ordered min,max -0.00609068 -0.00172105 +0.00268818 +0.54051006 +0.54223110 -0.01042520 +0.00685395
+Lower bound positive, zero, negative 24 0 30
+Lower bound date bootstrap 95% -0.01068298 -0.00158581
+Years, drop-year min,max 7 -0.00797680 -0.00356406
+Largest date windows, lower without it 734 -0.00620324
+
+single
+S7_rows=11277 barrier_stamps=629 dates=87 invalid=11 lost_at_barrier=7 no_match=710 thinned=3 usable_calls=10546 usable_stamps=9265
+barred=9 day_end=32 later=616 no_history=3926 overlap=729 scored=1831 scores_in_short_days=153 tie=2751
+Dates, windows, ties in window, ambiguous score 37 1678 0 0
+Min, average, max gain | q,p loss | ordered min,max -0.00474143 -0.00474143 -0.00474143 +0.53969010 +0.54443152 -0.00474143 -0.00474143
+Lower bound positive, zero, negative 16 1 20
+Lower bound date bootstrap 95% -0.01143081 +0.00176712
+Years, drop-year min,max 7 -0.00713941 -0.00188466
+Largest date windows, lower without it 345 -0.00479152
+
+types
+S7_rows=11277 barrier_stamps=867 dates=87 invalid=11 lost_at_barrier=65 no_match=710 no_type=245 thinned=3 usable_calls=10243 usable_stamps=9027
+barred=93 day_end=27 later=565 no_history=4414 overlap=1585 scored=3210 scores_in_short_days=91
+Dates, windows, ties in window, ambiguous score 50 3119 1475 228
+Min, average, max gain | q,p loss | ordered min,max -0.00636942 -0.00163521 +0.00313337 +0.87158852 +0.87322373 -0.01240442 +0.00735459
+Lower bound positive, zero, negative 15 0 35
+Lower bound date bootstrap 95% -0.01102738 -0.00154305
+Years, drop-year min,max 7 -0.00805802 -0.00378422
+Largest date windows, lower without it 734 -0.00644161
+
+python3 -I weights.py S02.csv ETP.xlsx
+Toy optima verified 6
+Join S02=24237 S7=16995 different_counts=5 different_dates=1 direct=13658 doubled=2561 doubled_days=31 incomplete_S02_date=36 inconsistent_S02_year=1 matched=16219 prefixed_S02=3113 unmatched_S7=776
+
+ main adverse dates, windows 54 3445
+Fixed gain range, mean in middle -0.00608994 -0.00172031 +0.00268892
+Pooled optimum +0.00006231 positive True direction triangles 83
+Weights oldest to newest +0.24374582 +0.24374582 +0.25625418 +0.25625418
+Pooled lower, mean, upper +0.00006231 +0.00058070 +0.00110338
+Held year rank | dates | fitted weights | lower, mean, upper
+1 12 +0.25000000 +0.25000000 +0.25000000 +0.25000000 +0.00000000 +0.00000000 +0.00000000
+2 9 +0.23613165 +0.23846233 +0.25691489 +0.26849114 -0.00180577 -0.00104761 -0.00030418
+3 1 +0.24784819 +0.24784819 +0.25215181 +0.25215181 +0.00153272 +0.00153272 +0.00153272
+4 5 +0.24500425 +0.24500425 +0.25499575 +0.25499575 +0.00024685 +0.00032865 +0.00041044
+5 7 +0.24668529 +0.24668529 +0.25331471 +0.25331471 +0.00025808 +0.00064181 +0.00104959
+6 10 +0.22243786 +0.22243786 +0.27756214 +0.27756214 -0.00878244 -0.00345992 +0.00181426
+7 10 +0.25000000 +0.25000000 +0.25000000 +0.25000000 +0.00000000 +0.00000000 +0.00000000
+Cross-fitted lower, mean, upper -0.00184264 -0.00067332 +0.00048772
+Positive lower, years 3 / 7
+Transfers False
+
+ main mean dates, windows 54 3445
+Fixed gain range, mean in middle -0.00608994 -0.00172031 +0.00268892
+Pooled optimum +0.00166173 positive True direction triangles 1
+Weights oldest to newest +0.21584794 +0.21967774 +0.28223716 +0.28223716
+Pooled lower, mean, upper -0.00103181 +0.00166173 +0.00437328
+Held year rank | dates | fitted weights | lower, mean, upper
+1 12 +0.22346258 +0.22723832 +0.27108900 +0.27821010 +0.00183349 +0.00361577 +0.00540572
+2 9 +0.20962987 +0.20962987 +0.27863172 +0.30210855 -0.00701796 -0.00468657 -0.00238001
+3 1 +0.21857164 +0.22328709 +0.27907063 +0.27907063 +0.01829540 +0.01829540 +0.01829540
+4 5 +0.21694755 +0.21809663 +0.28247791 +0.28247791 +0.00052591 +0.00105865 +0.00159139
+5 7 +0.22197912 +0.22197912 +0.27802088 +0.27802088 +0.00101016 +0.00425398 +0.00770119
+6 10 +0.20390804 +0.20390804 +0.29330731 +0.29887662 -0.01620048 -0.00736962 +0.00137060
+7 10 +0.21318301 +0.23477057 +0.27602321 +0.27602321 +0.00189969 +0.00269344 +0.00348544
+Cross-fitted lower, mean, upper -0.00289207 +0.00014472 +0.00318833
+Positive lower, years 5 / 7
+
+ single adverse dates, windows 37 1678
+Fixed gain range, mean in middle -0.00474143 -0.00474143 -0.00474143
+Pooled optimum +0.00038079 positive True direction triangles 1
+Weights oldest to newest +0.23058523 +0.23983765 +0.26478856 +0.26478856
+Pooled lower, mean, upper +0.00038079 +0.00038079 +0.00038079
+Held year rank | dates | fitted weights | lower, mean, upper
+1 7 +0.23755549 +0.23755549 +0.26244451 +0.26244451 +0.00086846 +0.00086846 +0.00086846
+2 8 +0.22284757 +0.22927388 +0.27164026 +0.27623829 -0.00250755 -0.00250755 -0.00250755
+3 1 +0.23478170 +0.24653354 +0.25934238 +0.25934238 +0.00606929 +0.00606929 +0.00606929
+4 5 +0.23398027 +0.24117346 +0.26242314 +0.26242314 +0.00097083 +0.00097083 +0.00097083
+5 3 +0.22873693 +0.24611503 +0.26257402 +0.26257402 +0.00073770 +0.00073770 +0.00073770
+6 4 +0.22366726 +0.22366726 +0.27633274 +0.27633274 -0.00812345 -0.00812345 -0.00812345
+7 9 +0.21719210 +0.26093597 +0.26093597 +0.26093597 -0.00172350 -0.00172350 -0.00172350
+Cross-fitted lower, mean, upper -0.00132027 -0.00132027 -0.00132027
+Positive lower, years 4 / 7
+
+python3 -I scope.py S02.csv ETP.xlsx
+Join S02=24237 S7=16995 different_counts=5 different_dates=1 direct=13658 doubled=2561 doubled_days=31 incomplete_S02_date=36 inconsistent_S02_year=1 matched=16219 prefixed_S02=3113 unmatched_S7=776
+main held year rank, zero optimum outside year, derivatives IN year, certificate
+1 True +0.03420836 +0.04609542 +0.01735256 False
+2 False -0.05404357 +0.00160367 +0.00353495 False
+3 False +0.23437500 +0.17968750 +0.05729167 False
+4 False +0.06919766 +0.01580325 +0.00903375 False
+5 False +0.14067715 +0.06537044 +0.02322699 False
+6 False -0.03383952 -0.01571767 -0.00422640 True
+7 True +0.05284872 +0.03873167 +0.00145375 False
+Newest stamp only. Linear, penalty, best weight, best gain
+adverse -0.01084648 +0.30298423 +0.00000000 +0.00000000 positive False
+mean +0.02411058 +0.30298423 +0.03978851 +0.00047966 positive True
+single held year rank, zero optimum outside year, derivatives IN year, certificate
+1 False -0.02095402 +0.02451097 +0.03021593 False
+2 False -0.07039574 -0.01271136 -0.00147409 True
+3 False +0.17000000 +0.18000000 +0.05000000 False
+4 False +0.11303089 +0.02236165 +0.01033462 False
+5 False +0.07575758 +0.03373016 -0.00024050 False
+6 False -0.14430916 -0.06649944 -0.00141502 True
+7 False +0.04192449 +0.02837920 -0.01033154 False

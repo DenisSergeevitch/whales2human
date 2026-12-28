@@ -99,6 +99,16 @@ One pair of tags on one whale with depth ten times a second. If they agree withi
 **Sources.** [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) and [S164F](../../SOURCES.md#s164f-double-deployments) (Wensveen, Kvadsheim and the 3S teams), [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) (Marques et al. and the tag teams, no licence: counts, clocks and medians only),
 [S06](../../SOURCES.md#s06-depth-and-posture) (Jacobs et al., CC BY 4.0), [S19A](../../SOURCES.md#s19a-retagged-deployment) (Assayag et al.). Earlier checks on the same two whales: [two tags](../failed/two-tags.md), [T-554](../failed/two-depth.md), [T-429](../failed/thirty-checks.md).
 
+## Can a single correction work on two different whales?
+
+On [241a/b](../failed/two-whale-clock.md), the first three hours
+gave no usable matches. Even fitting the later links directly,
+one line covered at most 32 of 42 within 100 ms. Allowing either
+whale to emit at a constant separation raised that to 35, short
+of 38. Independent clock readings and positions at the arrivals
+would help distinguish clock changes from changing paths
+(@ivanbaluta, [#4401](https://github.com/DenisSergeevitch/whales2human/pull/4401)).
+
 ## Can click order find the double deployment without a clock?
 
 [The bilateral search](../../experiments/nor-control/README.md) missed 248, with zero matches in 1,615 late groups from 248b. After excluding a suspected partial copy, only two different wearers passed. A shared sequence can warn of dependence. [Depth alignment](../../experiments/nor-control/coverage.md) placed every late 248b query over three hours beyond the last 248a minute. This check leaves the depth lags above unchanged.
