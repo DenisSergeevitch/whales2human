@@ -65167,3 +65167,15 @@ Expect four tests, printed post hoc checks by date and speed tolerance, support.
 ## Two recorder switches
 
 [T-3842 plan](view-history/plan.md) · [Replay](view-history/README.md) · [Report](../theories/failed/view-history.md). Separate timing measurements and intervening history in #3829.
+
+## DSWP 2014–18 3-D inter-buzz path decomposition
+
+[`research/s590z-3d-path-decomposition`](https://github.com/sliday/whales2human/tree/research/s590z-3d-path-decomposition) · [Plan](s590z-3d-path-decomposition/plan.md) · [Result](../theories/current/s590z-3d-path-decomposition.md). Set `BUZZ_CSV`, `TIDX_CSV`, and `TRAJ_DIR` to the pinned `S590Z` release (`8ae26d84773c1748a65d23e0a3a6799161f6f79e`, `.npz` loaded with `allow_pickle=False`) and run:
+
+```sh
+python3 -B experiments/s590z-3d-path-decomposition/test_score.py -v
+python3 -B experiments/s590z-3d-path-decomposition/score.py --buzz-csv "$BUZZ_CSV" --tidx-csv "$TIDX_CSV" --traj-dir "$TRAJ_DIR" --out results.json
+python3 -B experiments/s590z-3d-path-decomposition/check.py --buzz-csv "$BUZZ_CSV" --tidx-csv "$TIDX_CSV" --traj-dir "$TRAJ_DIR" --results results.json
+```
+
+Expect `4/4 OK`, `VALID=3262 (20i/226d) MAX_ID_ERR=3.886e-16`, verdicts `P1=DISTANCE_DOMINATES_REPLICATED`, `P2=CLOSER_SPACING`, `P3=PLAT_LONGER_DISTANCE`, and `CHECK 10/10 MAX ABS DIFF: 2.304e-15`.
