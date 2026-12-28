@@ -79,6 +79,8 @@ That last page says it does not show that the effects are absent. A later note o
 
 ## Before you score
 
+**Later method, 28 Dec · [T-4481](listener-stream.md).** If new independent groups arrive over time, repeated ordinary one-sided 5% tests in an exact synthetic law crossed 27.59% by 384 looks. A frozen bounded mean Brier-gain wealth process crossed 2.29% under its conditional zero null, and tight cap substantially improved sensitivity over a generic bound. But a shared latent condition or selective loss of only 30% of negative groups gave 50.03% and 59.65% crossing under a latent marginal-zero target. Freeze the family, roster, cap, coverage and conditional-null justification; calibrate the complete forecast pipeline before consuming fresh encounters. Not a new whale result or a remedy for hidden confounding.
+
 1. Run your whole rule on worlds without an effect that keep each animal's own rhythm and the gaps in the record. [The null bench](../../tools/null-bench.md) does part of this for exchanges of codas. Its whales share no mood, noise or company, so real false alarms can be higher.
 2. Print where the shuffled values lie, and how many cases the shuffle can change. Count separately the cases in groups whose **score** can change. In the [T02 return forecast](../../experiments/target-clock-bouts/README.md), 24 of 103 tempo flags could move within conversations. Two could only swap between returns that were both early, leaving the score fixed.
 3. Plant the effect in the raw record, all cases together, and pass it through every step. Say [what the study could detect](../../.agents/skills/autoresearch/references/commands/classic.md#what-could-this-study-detect) before the score.

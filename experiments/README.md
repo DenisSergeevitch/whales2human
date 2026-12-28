@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-4481 · Sequential bounded recipient forecast gain](../theories/current/listener-stream.md) · [Frozen plan](listener-stream/plan.md) · [Replay](listener-stream/README.md). Synthetic exact/clustered design, repeated-test inflation, fixed bound, conditional-null and missingness attacks; independent order enumeration/backward decimal verification, local calculator.
+
 [T-4022 · Short-to-long coda fragments](short-long-motifs/README.md) · [#4022](https://github.com/DenisSergeevitch/whales2human/pull/4022) · [Frozen plan](short-long-motifs/plan.md) · [Results](short-long-motifs/result.json) · [Independent replay](short-long-motifs/check.py). 779 unseen-position predictions, ordered 1.65711 bits/gap vs 1.31702 even pace; failed joint gate. 4,674 independent model predictions verified.
 
 [T-3922 · A Gulf tag recorded a played coda](../theories/current/gulf-playback.md) · [Plan](gulf-playback/plan.md) · [Replay](gulf-playback/README.md). Includes two tests of crossing-time feasibility, source pages and synthetic boundaries.
@@ -1194,6 +1196,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 [T-3460 · Permuting ship headings beats the joint clock and hull fit on the next day](ship-clock-arm/README.md) · [Plan](ship-clock-arm/plan.md) · [Output](ship-clock-arm/result.txt). The joint model gave 1.982° median bearing error on four later files, versus 2.029° for time alone and 1.705° with permuted headings. The predicted 0.5° advantage failed.
 
 [T-3189 · Faster ongoing turns](../theories/current/ongoing-turn-innovation.md#replay-and-limits) · [Frozen plan](recheck-ongoing-turn-innovation/plan.md). Rebuild 42 marked openings from pinned S19A and S06 v2. Expect zero earlier matches.
+
+[T02 · Competing starts](entry-bits/README.md) · [Plan](entry-bits/plan.md) · Single-tag prefix coverage.
 
 [T02 · Ordered coda prefix coverage](../theories/current/paired-ordered-prefix.md#recordings-and-replay) · [Frozen plan](recheck-paired-ordered-prefix/plan.md). With pinned S19A, expect seven issued cues, four jointly credited next marks and zero cue disagreements in both timing settings.
 
@@ -6540,6 +6544,8 @@ python3 -I -B experiments/rest-clock-april/audit.py INPUT_DIR PATH_TO_CLALL_TXT
 [T-2141 · Shared audio in the multi-date verifier](id-pcmfolds.md)
 
 [T-1480 · Filtering peaks before track recovery](id-clutter.md)
+
+[T-1186 · Returning to an earlier opening](return-shape/README.md) · [Plan](return-shape/plan.md) · S19A support audit.
 
 [T-1186 · Timing at an overlapped gap](repair-turn.md)
 

@@ -1,0 +1,13 @@
+date tag records discarded exposed packed
+2014-04-24 sw114a 1 0 0 0
+2014-04-29 sw119a 8 0 0 0
+2015-03-02 sw061b 21 5 2 2
+2015-03-19 sw078a 8 0 0 0
+2015-03-26 sw085a 27 4 2 2
+2015-03-31 sw090a 23 0 5 4
+2015-04-07 sw097a 3 1 0 0
+2015-04-10 sw100a 5 0 0 0
+2016-04-12 sw103a 14 2 0 0
+2016-04-24 sw115b 2 1 0 0
+2016-05-13 sw134a 5 0 0 0
+exposed=9 packed=8 dates_with_exposure=3

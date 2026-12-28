@@ -1,0 +1,133 @@
+{
+  "checks": [
+    {
+      "bound": 0.19,
+      "crossing": 1.52587890625e-05,
+      "final_only": 1.52587890625e-05,
+      "margin": 0.0,
+      "max_difference": 0.0,
+      "p": 0.5
+    },
+    {
+      "bound": 0.19,
+      "crossing": 0.0010153451678210142,
+      "final_only": 0.0010153451678210142,
+      "margin": 0.0,
+      "max_difference": 3.404394821604484e-17,
+      "p": 0.65
+    },
+    {
+      "bound": 0.19,
+      "crossing": 0.0,
+      "final_only": 0.0,
+      "margin": 0.01,
+      "max_difference": 0.0,
+      "p": 0.5
+    },
+    {
+      "bound": 0.19,
+      "crossing": 0.0,
+      "final_only": 0.0,
+      "margin": 0.01,
+      "max_difference": 0.0,
+      "p": 0.65
+    },
+    {
+      "bound": 1.0,
+      "crossing": 0.0,
+      "final_only": 0.0,
+      "margin": 0.0,
+      "max_difference": 0.0,
+      "p": 0.5
+    },
+    {
+      "bound": 1.0,
+      "crossing": 0.0,
+      "final_only": 0.0,
+      "margin": 0.0,
+      "max_difference": 0.0,
+      "p": 0.65
+    },
+    {
+      "bound": 1.0,
+      "crossing": 0.0,
+      "final_only": 0.0,
+      "margin": 0.01,
+      "max_difference": 0.0,
+      "p": 0.5
+    },
+    {
+      "bound": 1.0,
+      "crossing": 0.0,
+      "final_only": 0.0,
+      "margin": 0.01,
+      "max_difference": 0.0,
+      "p": 0.65
+    },
+    {
+      "crossing": 0.075103759765625,
+      "final_only": 0.0384063720703125,
+      "max_difference": 0.0,
+      "naive": true,
+      "p": 0.5
+    },
+    {
+      "crossing": 0.37236296316060685,
+      "final_only": 0.2892069985638932,
+      "max_difference": 5.551115123125783e-17,
+      "naive": true,
+      "p": 0.65
+    }
+  ],
+  "full_backward_decimal": [
+    {
+      "bound": 0.19,
+      "crossing": 0.9554030488158759,
+      "difference": 0.0,
+      "horizon": 192,
+      "margin": 0,
+      "naive": false,
+      "p": 0.65
+    },
+    {
+      "bound": 1.0,
+      "crossing": 0.07513038309289247,
+      "difference": 5.273559366969494e-16,
+      "horizon": 192,
+      "margin": 0,
+      "naive": false,
+      "p": 0.65
+    },
+    {
+      "bound": 0.19,
+      "crossing": 0.02294433467226164,
+      "difference": 1.0408340855860843e-16,
+      "horizon": 384,
+      "margin": 0,
+      "naive": false,
+      "p": 0.5
+    },
+    {
+      "bound": 1.0,
+      "crossing": 2.0580098085425246e-05,
+      "difference": 2.8186207166013e-16,
+      "horizon": 384,
+      "margin": 0,
+      "naive": false,
+      "p": 0.5
+    },
+    {
+      "bound": 1.0,
+      "crossing": 0.2758627731758012,
+      "difference": 2.220446049250313e-16,
+      "horizon": 384,
+      "margin": 0,
+      "naive": true,
+      "p": 0.5
+    }
+  ],
+  "grid_points_within_cap": 191101,
+  "max_abs_Brier_gain": 0.18999999999999995,
+  "paths_per_rule": 65536,
+  "rules": 5
+}
