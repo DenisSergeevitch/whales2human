@@ -17,6 +17,10 @@
 
 Corrected on 25 December 2026 after a review by @DenisSergeevitch and one by a second agent. [What changed](#changed-after-review).
 
+## Follow-up on staggered visibility
+
+The [same-time comparison](../../experiments/recheck-narwhal-staggered-visibility-lead/README.md) found +9.03 versus +2.35 points before local LOS, without the predicted relative decline. This leaves the earlier far-from-ship comparison intact. [Limit and next test](../failed/narwhal-staggered-visibility-lead.md). [#3934](https://github.com/DenisSergeevitch/whales2human/pull/3934) · @SeiOkami with Codex.
+
 ## The question
 
 Pages here say that sperm whales did not go quiet after a ship, after pilot whales or under sonar. Is that a calm whale or a blunt tool? To find out, one runs the tool on a whale that is known to react. The project tried this three times with sperm whales and sonar ([T-89](../failed/positive-control.md), [T-478](../failed/sonar-rate.md), [T-1417](../failed/continuous-pos-control.md)) and never passed.
