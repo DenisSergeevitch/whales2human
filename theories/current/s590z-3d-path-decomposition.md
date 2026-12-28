@@ -1,7 +1,7 @@
 # DSWP 2014–18 3-D Inter-Buzz Path, Chord, Tortuosity & Speed Decomposition (`S590Z`)
 
 - **Status:** **All three pre-registered verdicts replicated cleanly (`3/3`)** on **`3,262` intra-dive buzz pairs across `20` individuals and `226` true dives** (`23.8×` the sample size and `4×` the whales of `CETI 2024` `C4`). Frozen plan commit: `39ca833a8c` ([plan.md](../../experiments/s590z-3d-path-decomposition/plan.md)).
-- **Branch:** [`research/s590z-3d-path-decomposition`](https://github.com/sliday/whales2human/tree/research/s590z-3d-path-decomposition) (owner `@sliday`, with Gemini).
+- **Branch / PR:** [`research/s590z-3d-path-decomposition`](https://github.com/sliday/whales2human/tree/research/s590z-3d-path-decomposition) · [#4591](https://github.com/DenisSergeevitch/whales2human/pull/4591) (`T-4591`, owner `@sliday`, with Gemini).
 - **Scope:** Single-whale foraging kinematics only — zero listener or communication claim. No discovery-table or progress-bar edit. Note on frozen count: `plan.md` checked trajectory bounds on `3,263` pairs; scoring excluded `1` row with missing `median_click_rate_hz` (`skipped_bad_pred = 1`), giving **`3,262` valid pairs** (all `20` individuals, `226` dives).
 
 ## Frozen Verdicts (Evaluated Unchanged)
