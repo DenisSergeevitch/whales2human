@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Pre-registered scorer for prospective North Pacific crepuscular peak test.
+"""Pre-registered scorer for cross-ocean crepuscular (dawn + dusk) peak test.
 
-Cohort 1 (Primary, unopened): Aleutian HARPs BD & KS (S2672G, CC0, East longitude).
-Cohort 2 (Secondary, cross-basin): MBARI MARS (S470O, MIT, 5-min bins/hr).
+Cohort 1 (Atlantic): 11 Scripps HARPs (S2802W/S2854C, Zenodo 10017459, CC0 1.0)
+                     + nocturnal dolphin-masking control (#2760).
+Cohort 2 (Pacific):  MBARI MARS (S470O, MIT, 12 x 5-min bins/hr).
 
 Usage:
   python3 -I experiments/pacific-crepuscular/score.py --self-test
   python3 -I experiments/pacific-crepuscular/score.py \
-    --aleutians-csv /path/to/AllSites_HourlyBinaryData.csv \
+    --atlantic-dir /path/to/atlantic_11harps \
     --mars-dir /path/to/pacific_sunrise_data \
     --sha256 experiments/pacific-crepuscular/inputs.sha256 \
     --out-dir experiments/pacific-crepuscular
@@ -34,19 +35,36 @@ EFFECT_BAR = 10.0
 SPLIT_CUTOFF = "2018-12-17"  # #1670 reserved boundary
 UTC = dt.timezone.utc
 
-# Verified East longitudes for BD & KS (correcting Posdaljian 2024 Table 1 W-header typo)
-BD_DEP2_CUT = dt.datetime(2011, 5, 28, 0, 0, tzinfo=UTC)
-BD_DEP1 = (52.6333, 175.6332)
-BD_DEP2 = (52.0760, 175.6398)
-KS_POS = (52.3168, 178.5207)
+ATL_SITES: Dict[str, Tuple[float, float]] = {
+    "HZ": (41.06, -66.35),
+    "OC": (40.23, -67.98),
+    "NC": (39.83, -69.98),
+    "BC": (39.19, -72.23),
+    "WC": (38.37, -73.37),
+    "NFC": (37.16, -74.47),
+    "HAT": (35.30, -74.88),
+    "GS": (33.67, -76.00),
+    "BP": (32.11, -77.09),
+    "BS": (30.58, -77.39),
+    "JAX": (30.28, -80.22),
+}
+ATL_ORDER = list(ATL_SITES)
+ATL_NORTH = {"HZ", "OC", "NC", "BC", "WC", "NFC"}
+ATL_START = dt.datetime(2016, 5, 1, 0, 0, tzinfo=UTC)
+ATL_DAYS = 1095
+ATL_ROWS = ATL_DAYS * 288
+ATL_DOLPHINS = [
+    "ShortBeakedCommonDolphin_5minBin.csv",
+    "RissoGg1_5minBin.csv",
+    "RissoGg2_5minBin.csv",
+    "ShortFinnedPilotWhale_5minBin.csv",
+]
 MARS_POS = (36.7125, -122.1869)
 
 
-def site_pos(site: str, t_start: dt.datetime) -> Tuple[float, float]:
-    if site == "BD":
-        return BD_DEP1 if t_start < BD_DEP2_CUT else BD_DEP2
-    if site == "KS":
-        return KS_POS
+def site_pos(site: str) -> Tuple[float, float]:
+    if site in ATL_SITES:
+        return ATL_SITES[site]
     if site == "MARS":
         return MARS_POS
     raise ValueError(f"Unknown site: {site}")
@@ -71,10 +89,9 @@ def noaa_solar(unix_ts: float, lat_deg: float, lon_deg: float) -> Tuple[float, f
     eps0 = 23.0 + (26.0 + (21.448 - t * (46.8150 + t * (0.00059 - t * 0.001813))) / 60.0) / 60.0
     eps = eps0 + 0.00256 * math.cos(omega_r)
     eps_r = math.radians(eps)
-    lam_r = math.radians(lam)
-    l0_r = math.radians(l0)
-    decl = math.asin(max(-1.0, min(1.0, math.sin(eps_r) * math.sin(lam_r))))
+    decl = math.asin(max(-1.0, min(1.0, math.sin(eps_r) * math.sin(math.radians(lam)))))
     y = math.tan(eps_r / 2.0) ** 2
+    l0_r = math.radians(l0)
     eot_min = 4.0 * math.degrees(
         y * math.sin(2.0 * l0_r)
         - 2.0 * e * math.sin(mr)
@@ -91,8 +108,6 @@ def noaa_solar(unix_ts: float, lat_deg: float, lon_deg: float) -> Tuple[float, f
 
 
 def noaa_day_sr_ss(day_int: int, lat_deg: float, lon_deg: float) -> Tuple[float | None, float | None]:
-    """Return geometric (alt=0) sunrise & sunset UTC unix timestamps for local solar day day_int."""
-    # Local mean solar noon in UTC
     t_noon_approx = (day_int + 0.5) * 86400.0 - lon_deg * 240.0
     jd = t_noon_approx / 86400.0 + 2440587.5
     t = (jd - 2451545.0) / 36525.0
@@ -156,73 +171,89 @@ def verify_sha256_map(sha_path: pathlib.Path, paths_by_name: Dict[str, pathlib.P
     return verified
 
 
-def parse_tbin(s: str) -> dt.datetime:
-    return dt.datetime.strptime(s.strip(), "%m/%d/%Y %H:%M").replace(tzinfo=UTC)
+def _read_atl_matrix(path: pathlib.Path) -> np.ndarray:
+    with path.open("r", encoding="utf-8") as f:
+        head = f.readline().strip().split(",")
+        cols = [h.split("_")[-1] for h in head[1:]]
+        assert cols == ATL_ORDER, f"Unexpected columns in {path.name}: {cols}"
+        first = f.readline()
+        assert first.startswith("01-May-2016 00:00:00"), f"Unexpected start in {path.name}: {first[:30]}"
+    arr = np.genfromtxt(path, delimiter=",", skip_header=1, usecols=range(1, 12), dtype=np.float32)
+    assert arr.shape == (ATL_ROWS, 11), f"Unexpected shape in {path.name}: {arr.shape}"
+    return arr
 
 
-def annotate_rows(rows: List[dict]) -> None:
-    for r in rows:
-        lat, lon = site_pos(r["site"], r["t_start"])
-        t_mid = r["t_start"].timestamp() + 1800.0
-        alt, tst = noaa_solar(t_mid, lat, lon)
-        day_int = math.floor((t_mid + lon * 240.0) / 86400.0)
-        d_obj = dt.datetime.fromtimestamp(day_int * 86400.0, tz=UTC)
-        r["lat"] = lat
-        r["lon"] = lon
-        r["t_mid_unix"] = t_mid
-        r["alt_deg"] = alt
-        r["tst_hr"] = tst
-        r["noon_half"] = 6.0 <= tst < 18.0
-        r["day_int"] = day_int
-        r["date"] = d_obj.strftime("%Y-%m-%d")
-        r["year"] = d_obj.year
+def load_atlantic_hourly(atl_dir: pathlib.Path) -> Tuple[List[dict], List[dict], dict]:
+    """Return (all_rows, dolphin_free_rows, qc) for 11 Atlantic HARPs."""
+    sp = _read_atl_matrix(atl_dir / "SpermWhale_5minBin.csv")
+    sp_rec = ~np.isnan(sp)
+    sp_pos = np.where(sp_rec, sp, 0.0) > 0.0
 
+    dol_any = np.zeros_like(sp_pos, dtype=bool)
+    dol_rec_all = np.ones_like(sp_rec, dtype=bool)
+    for fn in ATL_DOLPHINS:
+        dm = _read_atl_matrix(atl_dir / fn)
+        dr = ~np.isnan(dm)
+        dol_rec_all &= dr
+        dol_any |= (np.where(dr, dm, 0.0) > 0.0)
 
-def load_aleutians(csv_path: pathlib.Path) -> Tuple[List[dict], dict]:
-    counts: Dict[Tuple[str, dt.datetime], int] = defaultdict(int)
-    raw = []
-    with csv_path.open("r", encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f):
-            site = r["Site"].strip()
-            if site not in ("BD", "KS"):
-                continue
-            t0 = parse_tbin(r["tbin"])
-            counts[(site, t0)] += 1
-            cb = int(r["Count_Bin"])
-            cc = int(r["Count_Click"])
-            eb = int(r["Effort_Bin"])
-            es = int(r["Effort_Sec"])
-            dep = ("BD_dep1" if t0 < BD_DEP2_CUT else "BD_dep2") if site == "BD" else "KS"
-            raw.append({
+    n_hours = ATL_ROWS // 12
+    sp_rec_h = sp_rec.reshape(n_hours, 12, 11).sum(axis=1)
+    sp_pos_h = sp_pos.reshape(n_hours, 12, 11).sum(axis=1)
+
+    # Dolphin-free mask: recorded in sperm table AND all 4 dolphin tables, with zero dolphin clicks
+    df_rec = (sp_rec & dol_rec_all & (~dol_any)).reshape(n_hours, 12, 11).sum(axis=1)
+    df_pos = (sp_pos & dol_rec_all & (~dol_any)).reshape(n_hours, 12, 11).sum(axis=1)
+
+    start_ts = ATL_START.timestamp()
+    all_rows: List[dict] = []
+    df_rows: List[dict] = []
+
+    # Precompute solar geometry per (site, hour)
+    for j, site in enumerate(ATL_ORDER):
+        lat, lon = ATL_SITES[site]
+        rec_j = sp_rec_h[:, j]
+        pos_j = sp_pos_h[:, j]
+        dfr_j = df_rec[:, j]
+        dfp_j = df_pos[:, j]
+        # Only materialize hours with >= 6 recorded bins in either set (huge speed win)
+        active_h = np.nonzero((rec_j >= 6) | (dfr_j >= 6))[0]
+        for h_idx in active_h:
+            hi = int(h_idx)
+            tm = start_ts + hi * 3600.0 + 1800.0
+            alt, tst = noaa_solar(tm, lat, lon)
+            di = math.floor((tm + lon * 240.0) / 86400.0)
+            d_obj = dt.datetime.fromtimestamp(di * 86400.0, tz=UTC)
+            base = {
                 "site": site,
-                "dep": dep,
-                "t_start": t0,
-                "count_bin": cb,
-                "count_click": cc,
-                "effort_bin": eb,
-                "effort_sec": es,
-                "y": (cb / eb) if eb > 0 else math.nan,
-                "h": 1 if cb > 0 else 0,
-                "c_bin": (cc / cb) if cb > 0 else math.nan,
-            })
-    dup_keys = {k for k, v in counts.items() if v > 1}
-    n_dup_rows = 0
-    for r in raw:
-        is_dup = (r["site"], r["t_start"]) in dup_keys
-        r["is_dup"] = is_dup
-        if is_dup:
-            n_dup_rows += 1
-    annotate_rows(raw)
+                "lat": lat,
+                "lon": lon,
+                "t_mid_unix": tm,
+                "alt_deg": alt,
+                "tst_hr": tst,
+                "noon_half": 6.0 <= tst < 18.0,
+                "day_int": di,
+                "date": d_obj.strftime("%Y-%m-%d"),
+                "year": d_obj.year,
+            }
+            if rec_j[hi] >= 6:
+                cb = int(pos_j[hi])
+                eb = int(rec_j[hi])
+                all_rows.append({**base, "effort_bin": eb, "count_bin": cb, "y": cb / eb, "h": 1 if cb > 0 else 0})
+            if dfr_j[hi] >= 6:
+                cb = int(dfp_j[hi])
+                eb = int(dfr_j[hi])
+                df_rows.append({**base, "effort_bin": eb, "count_bin": cb, "y": cb / eb, "h": 1 if cb > 0 else 0})
+
     qc = {
-        "raw_rows_BD_KS": len(raw),
-        "raw_rows_BD": sum(1 for r in raw if r["site"] == "BD"),
-        "raw_rows_BD_dep1": sum(1 for r in raw if r["dep"] == "BD_dep1"),
-        "raw_rows_BD_dep2": sum(1 for r in raw if r["dep"] == "BD_dep2"),
-        "raw_rows_KS": sum(1 for r in raw if r["site"] == "KS"),
-        "dup_keys": len(dup_keys),
-        "dup_rows_dropped": n_dup_rows,
+        "grid_rows": ATL_ROWS,
+        "n_sites": 11,
+        "n_hours_all_ge6": len(all_rows),
+        "n_hours_dolphin_free_ge6": len(df_rows),
+        "pct_recorded_bins_dolphin_masked": round(100.0 * float((sp_rec & dol_any).sum() / sp_rec.sum()), 2),
+        "site_recorded_days": {s: round(float(sp_rec[:, j].sum() / 288.0), 1) for j, s in enumerate(ATL_ORDER)},
     }
-    return raw, qc
+    return all_rows, df_rows, qc
 
 
 def load_mars_effort_dates(mat_path: pathlib.Path, min_hours: float = 23.0) -> Tuple[set[dt.date], dict]:
@@ -250,8 +281,6 @@ def load_mars_effort_dates(mat_path: pathlib.Path, min_hours: float = 23.0) -> T
 
 
 def load_mars_hourly(clicks_csv: pathlib.Path, mat_path: pathlib.Path, bin_min: int = 5, use_effort: bool = True) -> Tuple[List[dict], dict]:
-    import time as _t
-    # Load click timestamps sorted
     ts_list: List[float] = []
     with clicks_csv.open("r", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
@@ -273,57 +302,50 @@ def load_mars_hourly(clicks_csv: pathlib.Path, mat_path: pathlib.Path, bin_min: 
             d += dt.timedelta(days=1)
         eff_meta = {"n_effort_dates": len(elig_dates), "first": d_first.isoformat(), "last": d_last.isoformat()}
 
+    lat, lon = MARS_POS
     n_sub = 60 // bin_min
     bin_sec = bin_min * 60.0
     rows: List[dict] = []
     for d in sorted(elig_dates):
-        day0 = dt.datetime(d.year, d.month, d.day, 0, 0, tzinfo=UTC)
-        day0_ts = day0.timestamp()
+        day0_ts = dt.datetime(d.year, d.month, d.day, 0, 0, tzinfo=UTC).timestamp()
         i0 = int(np.searchsorted(ts_arr, day0_ts, side="left"))
         i1 = int(np.searchsorted(ts_arr, day0_ts + 86400.0, side="left"))
         sub_present = np.zeros((24, n_sub), dtype=np.int8)
-        sub_counts = np.zeros(24, dtype=np.int64)
         if i1 > i0:
             offs = ts_arr[i0:i1] - day0_ts
             hrs = np.clip((offs // 3600.0).astype(np.int64), 0, 23)
             subs = np.clip(((offs % 3600.0) // bin_sec).astype(np.int64), 0, n_sub - 1)
             sub_present[hrs, subs] = 1
-            np.add.at(sub_counts, hrs, 1)
         for hr in range(24):
             cb = int(sub_present[hr].sum())
-            cc = int(sub_counts[hr])
+            tm = day0_ts + hr * 3600.0 + 1800.0
+            alt, tst = noaa_solar(tm, lat, lon)
+            di = math.floor((tm + lon * 240.0) / 86400.0)
+            d_obj = dt.datetime.fromtimestamp(di * 86400.0, tz=UTC)
             rows.append({
                 "site": "MARS",
-                "dep": "MARS",
-                "t_start": day0 + dt.timedelta(hours=hr),
-                "count_bin": cb,
-                "count_click": cc,
+                "lat": lat,
+                "lon": lon,
+                "t_mid_unix": tm,
+                "alt_deg": alt,
+                "tst_hr": tst,
+                "noon_half": 6.0 <= tst < 18.0,
+                "day_int": di,
+                "date": d_obj.strftime("%Y-%m-%d"),
+                "year": d_obj.year,
                 "effort_bin": n_sub,
-                "effort_sec": 3600,
+                "count_bin": cb,
                 "y": cb / n_sub,
                 "h": 1 if cb > 0 else 0,
-                "c_bin": (cc / cb) if cb > 0 else math.nan,
-                "is_dup": False,
             })
-    annotate_rows(rows)
     qc = {**eff_meta, "bin_min": bin_min, "use_effort": use_effort, "n_clicks": int(len(ts_arr)), "n_hours": len(rows)}
     return rows, qc
 
 
-def block_pair_stats(
-    pairs: Sequence[Tuple[str, int, float, float]],
-    seed: int = SEED,
-    n_boot: int = N_BOOT,
-    n_perm: int = N_PERM,
-) -> dict:
-    """Compute rel_pct, abs_diff, 7-day block bootstrap 95% CI, and sign-flip p_block.
-
-    Each element: (site, day_int, val_a, val_b); contrast is a - b.
-    """
+def block_pair_stats(pairs: Sequence[Tuple[str, int, float, float]], seed: int = SEED, n_boot: int = N_BOOT, n_perm: int = N_PERM) -> dict:
     n = len(pairs)
     if n == 0:
         return {"n_days": 0, "n_blocks": 0, "mean_a": None, "mean_b": None, "abs_diff": None, "rel_pct": None, "rel_ci_lo": None, "rel_ci_hi": None, "p_block": None}
-
     blocks: Dict[Tuple[str, int], List[Tuple[float, float]]] = defaultdict(list)
     for site, di, va, vb in pairs:
         blocks[(site, di // 7)].append((va, vb))
@@ -339,10 +361,8 @@ def block_pair_stats(
     ad = ma - mb
     denom = 0.5 * (ma + mb)
     rp = (100.0 * ad / denom) if denom > 0 else None
-
     if nb < 2 or denom <= 0:
         return {"n_days": n, "n_blocks": nb, "mean_a": ma, "mean_b": mb, "abs_diff": ad, "rel_pct": rp, "rel_ci_lo": None, "rel_ci_hi": None, "p_block": None}
-
     rng = np.random.default_rng(seed)
     idx = rng.integers(0, nb, size=(n_boot, nb))
     bn = b_cnt[idx].sum(axis=1)
@@ -353,7 +373,6 @@ def block_pair_stats(
         brel = np.where(bden > 0, 100.0 * (bsa - bsb) / bden, np.nan)
     bv = brel[np.isfinite(brel)]
     lo, hi = (float(x) for x in np.percentile(bv, [2.5, 97.5])) if len(bv) else (None, None)
-
     obs = abs(ad)
     ge = 0
     done = 0
@@ -362,31 +381,17 @@ def block_pair_stats(
         signs = rng.choice([-1.0, 1.0], size=(m, nb))
         ge += int(np.sum(np.abs((signs @ b_sd) / tot_n) >= obs - 1e-15))
         done += m
-    p_block = float((ge + 1) / (n_perm + 1))
-
-    return {
-        "n_days": n,
-        "n_blocks": nb,
-        "mean_a": ma,
-        "mean_b": mb,
-        "abs_diff": ad,
-        "rel_pct": rp,
-        "rel_ci_lo": lo,
-        "rel_ci_hi": hi,
-        "p_block": p_block,
-    }
+    return {"n_days": n, "n_blocks": nb, "mean_a": ma, "mean_b": mb, "abs_diff": ad, "rel_pct": rp, "rel_ci_lo": lo, "rel_ci_hi": hi, "p_block": float((ge + 1) / (n_perm + 1))}
 
 
 def mh_odds_ratio(tables: Sequence[Tuple[str, int, int, int, int, int]], seed: int = SEED + 5) -> dict:
     info = []
     for site, di, a, b, c, d in tables:
         n = a + b + c + d
-        if n <= 0:
-            continue
-        ai = a * d / n
-        bi = b * c / n
-        if ai + bi > 0:
-            info.append((site, di, ai, bi))
+        if n > 0:
+            ai, bi = a * d / n, b * c / n
+            if ai + bi > 0:
+                info.append((site, di, ai, bi))
     sa = sum(x[2] for x in info)
     sb = sum(x[3] for x in info)
     if not info or sa <= 0 or sb <= 0:
@@ -408,8 +413,7 @@ def mh_odds_ratio(tables: Sequence[Tuple[str, int, int, int, int, int]], seed: i
         w = a4 + b4a
         df = max(1.0, float((w.sum() ** 2) / np.sum(w * w) - 1.0))
         tc = float(stats.t.ppf(0.975, df))
-        ci4_lo = math.exp(math.log(or_mh) - tc * se)
-        ci4_hi = math.exp(math.log(or_mh) + tc * se)
+        ci4_lo, ci4_hi = math.exp(math.log(or_mh) - tc * se), math.exp(math.log(or_mh) + tc * se)
     else:
         ci4_lo = ci4_hi = None
     a7 = np.array([v[0] for v in b7.values() if v[0] + v[1] > 0], dtype=np.float64)
@@ -418,8 +422,7 @@ def mh_odds_ratio(tables: Sequence[Tuple[str, int, int, int, int, int]], seed: i
     if k7 >= 2:
         rng = np.random.default_rng(seed)
         idx = rng.integers(0, k7, size=(N_BOOT, k7))
-        sa_b = a7[idx].sum(axis=1)
-        sb_b = b7a[idx].sum(axis=1)
+        sa_b, sb_b = a7[idx].sum(axis=1), b7a[idx].sum(axis=1)
         with np.errstate(divide="ignore", invalid="ignore"):
             bors = np.where((sa_b > 0) & (sb_b > 0), sa_b / sb_b, np.nan)
         bors = bors[np.isfinite(bors)]
@@ -429,30 +432,14 @@ def mh_odds_ratio(tables: Sequence[Tuple[str, int, int, int, int, int]], seed: i
     return {"n_informative_days": len(info), "n_blocks_4d": k4, "or_mh": float(or_mh), "ci4_lo": ci4_lo, "ci4_hi": ci4_hi, "ci7_lo": ci7_lo, "ci7_hi": ci7_hi}
 
 
-def assign_day_regimes(
-    rows: Sequence[dict],
-    half_width_h: float = 2.0,
-    elev_band_deg: float | None = None,
-    min_each_regime: int = 2,
-    min_eff_bin: int = 6,
-    min_eff_sec: int = 1500,
-    metric: str = "y",
-) -> Tuple[List[dict], List[Tuple[str, int, int, int, int, int]], List[Tuple[str, int, int, int, int, int]]]:
+def assign_day_regimes(rows: Sequence[dict], half_width_h: float = 2.0, elev_band_deg: float | None = None, min_each_regime: int = 2):
     grouped: Dict[Tuple[str, int], List[dict]] = defaultdict(list)
     for r in rows:
-        if r["is_dup"]:
-            continue
-        if r["effort_bin"] < min_eff_bin or r["effort_sec"] < min_eff_sec:
-            continue
         grouped[(r["site"], r["day_int"])].append(r)
 
-    daily: List[dict] = []
-    or_sun_t = []
-    or_noon_t = []
-    sr_ss_cache: Dict[Tuple[str, int, float, float], Tuple[float | None, float | None]] = {}
-
+    daily, or_sun_t, or_noon_t = [], [], []
+    sr_ss_cache: Dict[Tuple[str, int], Tuple[float | None, float | None]] = {}
     for (site, di), grp in sorted(grouped.items()):
-        # Standard diel OR tables
         a_s = sum(1 for r in grp if r["alt_deg"] > 0.0 and r["h"] == 1)
         b_s = sum(1 for r in grp if r["alt_deg"] > 0.0 and r["h"] == 0)
         c_s = sum(1 for r in grp if r["alt_deg"] <= 0.0 and r["h"] == 1)
@@ -466,59 +453,42 @@ def assign_day_regimes(
         if (a_n + b_n) > 0 and (c_n + d_n) > 0:
             or_noon_t.append((site, di, a_n, b_n, c_n, d_n))
 
-        lat, lon = grp[0]["lat"], grp[0]["lon"]
-        ck = (site, di, lat, lon)
-        if ck not in sr_ss_cache:
-            sr_ss_cache[ck] = noaa_day_sr_ss(di, lat, lon)
-        t_sr, t_ss = sr_ss_cache[ck]
+        if (site, di) not in sr_ss_cache:
+            sr_ss_cache[(site, di)] = noaa_day_sr_ss(di, grp[0]["lat"], grp[0]["lon"])
+        t_sr, t_ss = sr_ss_cache[(site, di)]
         if t_sr is None or t_ss is None:
             continue
-
-        tw, dawn, dusk, ng, md = [], [], [], [], []
-        sun_v, dark_v = [], []
-        overlap = False
+        tw, dawn, dusk, ng, md, sun_v, dark_v = [], [], [], [], [], [], []
+        ov = False
+        hw = half_width_h * 3600.0
         for r in grp:
-            val = r[metric]
-            if not math.isfinite(val):
-                continue
-            if r["alt_deg"] > 0.0:
-                sun_v.append(val)
-            else:
-                dark_v.append(val)
+            val = r["y"]
+            (sun_v if r["alt_deg"] > 0.0 else dark_v).append(val)
             if elev_band_deg is not None:
-                is_dawn = (-elev_band_deg <= r["alt_deg"] <= elev_band_deg) and r["tst_hr"] < 12.0
-                is_dusk = (-elev_band_deg <= r["alt_deg"] <= elev_band_deg) and r["tst_hr"] >= 12.0
+                i_dw = (-elev_band_deg <= r["alt_deg"] <= elev_band_deg) and r["tst_hr"] < 12.0
+                i_dk = (-elev_band_deg <= r["alt_deg"] <= elev_band_deg) and r["tst_hr"] >= 12.0
             else:
-                hw = half_width_h * 3600.0
-                is_dawn = abs(r["t_mid_unix"] - t_sr) <= hw
-                is_dusk = abs(r["t_mid_unix"] - t_ss) <= hw
-            if is_dawn and is_dusk:
-                overlap = True
+                i_dw = abs(r["t_mid_unix"] - t_sr) <= hw
+                i_dk = abs(r["t_mid_unix"] - t_ss) <= hw
+            if i_dw and i_dk:
+                ov = True
                 break
-            if is_dawn:
+            if i_dw:
                 dawn.append(val)
                 tw.append(val)
-            elif is_dusk:
+            elif i_dk:
                 dusk.append(val)
                 tw.append(val)
             elif r["alt_deg"] <= 0.0:
                 ng.append(val)
             else:
                 md.append(val)
-        if overlap:
-            continue
-        if len(tw) >= min_each_regime and len(ng) >= min_each_regime and len(md) >= min_each_regime and len(dawn) >= 1 and len(dusk) >= 1:
+        if not ov and len(tw) >= min_each_regime and len(ng) >= min_each_regime and len(md) >= min_each_regime and dawn and dusk:
             m_tw = sum(tw) / len(tw)
             m_ng = sum(ng) / len(ng)
             m_md = sum(md) / len(md)
-            m_dw = sum(dawn) / len(dawn)
-            m_dk = sum(dusk) / len(dusk)
-            m_non = 0.5 * (m_ng + m_md)
-            m_sun = (sum(sun_v) / len(sun_v)) if sun_v else math.nan
-            m_drk = (sum(dark_v) / len(dark_v)) if dark_v else math.nan
             daily.append({
                 "site": site,
-                "dep": grp[0]["dep"],
                 "day_int": di,
                 "date": grp[0]["date"],
                 "year": grp[0]["year"],
@@ -530,51 +500,40 @@ def assign_day_regimes(
                 "mean_tw": m_tw,
                 "mean_ng": m_ng,
                 "mean_md": m_md,
-                "mean_dawn": m_dw,
-                "mean_dusk": m_dk,
-                "mean_non_tw": m_non,
-                "mean_sun": m_sun,
-                "mean_dark": m_drk,
+                "mean_dawn": sum(dawn) / len(dawn),
+                "mean_dusk": sum(dusk) / len(dusk),
+                "mean_non_tw": 0.5 * (m_ng + m_md),
+                "mean_sun": (sum(sun_v) / len(sun_v)) if sun_v else math.nan,
+                "mean_dark": (sum(dark_v) / len(dark_v)) if dark_v else math.nan,
             })
     return daily, or_sun_t, or_noon_t
 
 
-def same_clock_hour_centered(rows: Sequence[dict], half_width_h: float = 2.0, min_eff_bin: int = 6, min_eff_sec: int = 1500, mode: str = "tw", seed: int = SEED + 80) -> dict:
-    """Within-day centered (y - day_mean_y) contrast strictly inside same (site, TST hour)."""
-    filt = [r for r in rows if (not r["is_dup"]) and r["effort_bin"] >= min_eff_bin and r["effort_sec"] >= min_eff_sec]
-    if not filt:
+def same_clock_hour_centered(rows: Sequence[dict], half_width_h: float = 2.0, mode: str = "tw", seed: int = SEED + 80) -> dict:
+    if not rows:
         return {"n_cells": 0, "weighted_rel_pct": None}
-
-    sr_ss: Dict[Tuple[str, int, float, float], Tuple[float | None, float | None]] = {}
+    sr_ss: Dict[Tuple[str, int], Tuple[float | None, float | None]] = {}
     day_ys: Dict[Tuple[str, int], List[float]] = defaultdict(list)
-    for r in filt:
+    for r in rows:
         day_ys[(r["site"], r["day_int"])].append(r["y"])
     day_mean = {k: sum(v) / len(v) for k, v in day_ys.items()}
-    grand_mean = sum(r["y"] for r in filt) / len(filt)
+    grand_mean = sum(r["y"] for r in rows) / len(rows)
+    hw = half_width_h * 3600.0
 
     tagged = []
     cnt_a: Dict[Tuple[str, int], int] = defaultdict(int)
     cnt_b: Dict[Tuple[str, int], int] = defaultdict(int)
-    for r in filt:
-        lat, lon = r["lat"], r["lon"]
-        ck = (r["site"], r["day_int"], lat, lon)
-        if ck not in sr_ss:
-            sr_ss[ck] = noaa_day_sr_ss(r["day_int"], lat, lon)
-        t_sr, t_ss = sr_ss[ck]
+    for r in rows:
+        sk = (r["site"], r["day_int"])
+        if sk not in sr_ss:
+            sr_ss[sk] = noaa_day_sr_ss(r["day_int"], r["lat"], r["lon"])
+        t_sr, t_ss = sr_ss[sk]
         if t_sr is None or t_ss is None:
             continue
-        if mode == "tw":
-            hw = half_width_h * 3600.0
-            flag = (abs(r["t_mid_unix"] - t_sr) <= hw) or (abs(r["t_mid_unix"] - t_ss) <= hw)
-        else:
-            flag = r["alt_deg"] > 0.0
-        hr = int(math.floor(r["tst_hr"])) % 24
-        key = (r["site"], hr)
-        if flag:
-            cnt_a[key] += 1
-        else:
-            cnt_b[key] += 1
-        tagged.append((r["site"], r["day_int"], key, flag, r["y"] - day_mean[(r["site"], r["day_int"])]))
+        fl = ((abs(r["t_mid_unix"] - t_sr) <= hw) or (abs(r["t_mid_unix"] - t_ss) <= hw)) if mode == "tw" else (r["alt_deg"] > 0.0)
+        ck = (r["site"], int(math.floor(r["tst_hr"])) % 24)
+        (cnt_a if fl else cnt_b)[ck] += 1
+        tagged.append((r["site"], r["day_int"], ck, fl, r["y"] - day_mean[sk]))
 
     qual = sorted(k for k in set(cnt_a) | set(cnt_b) if cnt_a[k] >= 15 and cnt_b[k] >= 15)
     if not qual or grand_mean <= 0:
@@ -605,14 +564,12 @@ def same_clock_hour_centered(rows: Sequence[dict], half_width_h: float = 2.0, mi
     diff = (sa.sum(axis=0) / tca) - (sb.sum(axis=0) / tcb)
     obs_abs = float(np.sum(w * diff) / np.sum(w))
     obs_rel = 100.0 * obs_abs / grand_mean
-
     rng = np.random.default_rng(seed)
     brel = np.empty(N_BOOT, dtype=np.float64)
     valid = 0
     for _ in range(N_BOOT):
         idx = rng.integers(0, nb, size=nb)
-        ca_b = ca[idx].sum(axis=0)
-        cb_b = cb[idx].sum(axis=0)
+        ca_b, cb_b = ca[idx].sum(axis=0), cb[idx].sum(axis=0)
         mk = (ca_b > 0) & (cb_b > 0)
         if not np.any(mk):
             continue
@@ -624,25 +581,13 @@ def same_clock_hour_centered(rows: Sequence[dict], half_width_h: float = 2.0, mi
     se = float(np.std(brel, ddof=1)) if valid > 1 else None
     ci = [float(x) for x in np.percentile(brel, [2.5, 97.5])] if valid > 1 else None
     pw = float(2.0 * stats.norm.sf(abs(obs_rel) / se)) if se and se > 0 else None
-    return {
-        "mode": mode,
-        "n_cells": nc,
-        "n_blocks_7d": nb,
-        "n_hours_used": int(tca.sum() + tcb.sum()),
-        "weighted_abs_diff": obs_abs,
-        "weighted_rel_pct": obs_rel,
-        "weighted_rel_se": se,
-        "weighted_rel_ci95": ci,
-        "p_wald_two_sided": pw,
-    }
+    return {"mode": mode, "n_cells": nc, "n_blocks_7d": nb, "n_hours_used": int(tca.sum() + tcb.sum()), "weighted_abs_diff": obs_abs, "weighted_rel_pct": obs_rel, "weighted_rel_se": se, "weighted_rel_ci95": ci, "p_wald_two_sided": pw}
 
 
-def aligned_profile(rows: Sequence[dict], min_eff_bin: int = 6, min_eff_sec: int = 1500) -> dict:
-    filt = [r for r in rows if (not r["is_dup"]) and r["effort_bin"] >= min_eff_bin and r["effort_sec"] >= min_eff_sec]
+def aligned_profile(rows: Sequence[dict]) -> dict:
     by_site: Dict[str, List[dict]] = defaultdict(list)
-    for r in filt:
+    for r in rows:
         by_site[r["site"]].append(r)
-
     sr_y: Dict[int, List[float]] = defaultdict(list)
     ss_y: Dict[int, List[float]] = defaultdict(list)
     n_sr = n_ss = 0
@@ -657,8 +602,7 @@ def aligned_profile(rows: Sequence[dict], min_eff_bin: int = 6, min_eff_sec: int
             if a0 <= 0.0 < a1:
                 tc = srows[i - 1]["t_mid_unix"] + (-a0 / (a1 - a0)) * 3600.0
                 n_sr += 1
-                lo = int(np.searchsorted(times, tc - 4.0 * 3600.0, side="left"))
-                hi = int(np.searchsorted(times, tc + 5.0 * 3600.0, side="left"))
+                lo, hi = int(np.searchsorted(times, tc - 14400.0)), int(np.searchsorted(times, tc + 18000.0))
                 for j in range(lo, hi):
                     b = int(math.floor((times[j] - tc) / 3600.0))
                     if -4 <= b <= 4:
@@ -666,16 +610,12 @@ def aligned_profile(rows: Sequence[dict], min_eff_bin: int = 6, min_eff_sec: int
             elif a0 > 0.0 >= a1:
                 tc = srows[i - 1]["t_mid_unix"] + (-a0 / (a1 - a0)) * 3600.0
                 n_ss += 1
-                lo = int(np.searchsorted(times, tc - 4.0 * 3600.0, side="left"))
-                hi = int(np.searchsorted(times, tc + 5.0 * 3600.0, side="left"))
+                lo, hi = int(np.searchsorted(times, tc - 14400.0)), int(np.searchsorted(times, tc + 18000.0))
                 for j in range(lo, hi):
                     b = int(math.floor((times[j] - tc) / 3600.0))
                     if -4 <= b <= 4:
                         ss_y[b].append(ys[j])
-
-    def fmt(d):
-        return [{"rel_hour": b, "n": len(d[b]), "mean_y": (sum(d[b]) / len(d[b])) if d[b] else None} for b in range(-4, 5)]
-
+    fmt = lambda d: [{"rel_hour": b, "n": len(d[b]), "mean_y": (sum(d[b]) / len(d[b])) if d[b] else None} for b in range(-4, 5)]
     return {"sunrise": {"n_transitions": n_sr, "bins": fmt(sr_y)}, "sunset": {"n_transitions": n_ss, "bins": fmt(ss_y)}}
 
 
@@ -697,8 +637,8 @@ def determine_verdict(c1: dict, c1a: dict, c1b: dict, c2_dw: dict, c2_dk: dict) 
     return "INCONCLUSIVE"
 
 
-def score_cohort(rows: Sequence[dict], name: str, min_eff_bin: int = 6, min_eff_sec: int = 1500, seed_off: int = 0) -> Tuple[dict, dict, List[dict]]:
-    daily, or_sun_t, or_noon_t = assign_day_regimes(rows, half_width_h=2.0, min_each_regime=2, min_eff_bin=min_eff_bin, min_eff_sec=min_eff_sec)
+def score_cohort(rows: Sequence[dict], name: str, seed_off: int = 0) -> Tuple[dict, dict, List[dict]]:
+    daily, or_sun_t, or_noon_t = assign_day_regimes(rows, half_width_h=2.0, min_each_regime=2)
     c1 = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in daily], seed=SEED + seed_off)
     c1a = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_ng"]) for r in daily], seed=SEED + seed_off + 1)
     c1b = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_md"]) for r in daily], seed=SEED + seed_off + 2)
@@ -707,41 +647,40 @@ def score_cohort(rows: Sequence[dict], name: str, min_eff_bin: int = 6, min_eff_
     c3_sun = block_pair_stats([(r["site"], r["day_int"], r["mean_sun"], r["mean_dark"]) for r in daily if math.isfinite(r["mean_sun"]) and math.isfinite(r["mean_dark"])], seed=SEED + seed_off + 5)
     or_sun = mh_odds_ratio(or_sun_t, seed=SEED + seed_off + 6)
     or_noon = mh_odds_ratio(or_noon_t, seed=SEED + seed_off + 7)
-    c4_tw = same_clock_hour_centered(rows, half_width_h=2.0, min_eff_bin=min_eff_bin, min_eff_sec=min_eff_sec, mode="tw", seed=SEED + seed_off + 8)
-    c4_sun = same_clock_hour_centered(rows, half_width_h=2.0, min_eff_bin=min_eff_bin, min_eff_sec=min_eff_sec, mode="sun", seed=SEED + seed_off + 9)
+    c4_tw = same_clock_hour_centered(rows, half_width_h=2.0, mode="tw", seed=SEED + seed_off + 8)
+    c4_sun = same_clock_hour_centered(rows, half_width_h=2.0, mode="sun", seed=SEED + seed_off + 9)
 
     sens = {}
-    for lbl, kw in [
-        ("hw_1p5h", dict(half_width_h=1.5)),
-        ("hw_3p0h", dict(half_width_h=3.0)),
-        ("elev_pm12deg", dict(elev_band_deg=12.0)),
-    ]:
-        sd, _, _ = assign_day_regimes(rows, min_each_regime=1, min_eff_bin=min_eff_bin, min_eff_sec=min_eff_sec, **kw)
+    for i, (lbl, kw) in enumerate([("hw_1p5h", dict(half_width_h=1.5)), ("hw_3p0h", dict(half_width_h=3.0)), ("elev_pm12deg", dict(elev_band_deg=12.0))]):
+        sd, _, _ = assign_day_regimes(rows, min_each_regime=1, **kw)
         sens[lbl] = {
-            "C1_vs_all": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in sd], seed=SEED + seed_off + 20 + len(sens)),
-            "C1a_vs_night": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_ng"]) for r in sd], seed=SEED + seed_off + 30 + len(sens)),
-            "C1b_vs_midday": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_md"]) for r in sd], seed=SEED + seed_off + 40 + len(sens)),
+            "C1_vs_all": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in sd], seed=SEED + seed_off + 20 + i),
+            "C1a_vs_night": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_ng"]) for r in sd], seed=SEED + seed_off + 30 + i),
+            "C1b_vs_midday": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_md"]) for r in sd], seed=SEED + seed_off + 40 + i),
         }
 
-    # Sub-groups
-    if name == "aleutians":
-        for dep in ("BD_dep1", "BD_dep2", "KS"):
-            sub = [r for r in daily if r["dep"] == dep]
-            sens[f"sub_{dep}"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in sub], seed=SEED + seed_off + 50 + len(sens))
-        sd_f, _, _ = assign_day_regimes(rows, half_width_h=2.0, min_each_regime=2, min_eff_bin=12, min_eff_sec=3600)
-        sens["full_effort_3600"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in sd_f], seed=SEED + seed_off + 60)
-        sd_cb, _, _ = assign_day_regimes(rows, half_width_h=2.0, min_each_regime=1, min_eff_bin=min_eff_bin, min_eff_sec=min_eff_sec, metric="c_bin")
-        sens["clicks_per_active_bin"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in sd_cb], seed=SEED + seed_off + 61)
+    per_site = {}
+    if name == "atlantic":
+        for i, s in enumerate(ATL_ORDER):
+            sub = [r for r in daily if r["site"] == s]
+            per_site[s] = {
+                "lat": ATL_SITES[s][0],
+                "C1_vs_all": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in sub], seed=SEED + seed_off + 60 + i),
+                "C3_sun": block_pair_stats([(r["site"], r["day_int"], r["mean_sun"], r["mean_dark"]) for r in sub if math.isfinite(r["mean_sun"]) and math.isfinite(r["mean_dark"])], seed=SEED + seed_off + 80 + i),
+            }
+        n_sub = [r for r in daily if r["site"] in ATL_NORTH]
+        s_sub = [r for r in daily if r["site"] not in ATL_NORTH]
+        sens["north_HZ_NFC"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in n_sub], seed=SEED + seed_off + 100)
+        sens["south_HAT_JAX"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in s_sub], seed=SEED + seed_off + 101)
     else:
         pre = [r for r in daily if r["date"] < SPLIT_CUTOFF]
         post = [r for r in daily if r["date"] >= SPLIT_CUTOFF]
-        sens["pre_2018_12_17"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in pre], seed=SEED + seed_off + 50)
-        sens["post_2018_12_17"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in post], seed=SEED + seed_off + 51)
+        sens["pre_2018_12_17"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in pre], seed=SEED + seed_off + 60)
+        sens["post_2018_12_17"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in post], seed=SEED + seed_off + 61)
 
-    verdict = determine_verdict(c1, c1a, c1b, c2_dw, c2_dk)
     res = {
         "cohort": name,
-        "verdict": verdict,
+        "verdict": determine_verdict(c1, c1a, c1b, c2_dw, c2_dk),
         "C1_vs_all": c1,
         "C1a_vs_night": c1a,
         "C1b_vs_midday": c1b,
@@ -752,29 +691,27 @@ def score_cohort(rows: Sequence[dict], name: str, min_eff_bin: int = 6, min_eff_
         "C3_or_noon": or_noon,
         "C4_same_hour_tw_centered": c4_tw,
         "C4_same_hour_sun_centered": c4_sun,
+        "per_site": per_site,
         "sensitivities": sens,
     }
-    return res, aligned_profile(rows, min_eff_bin=min_eff_bin, min_eff_sec=min_eff_sec), daily
+    return res, aligned_profile(rows), daily
 
 
 def _synthetic(mode: str) -> List[dict]:
     rng = np.random.default_rng(777)
-    start = dt.datetime(2016, 1, 1, 0, 0, tzinfo=UTC)
+    start_ts = dt.datetime(2016, 5, 1, 0, 0, tzinfo=UTC).timestamp()
     rows = []
-    for site in ("BD", "KS"):
+    for site in ("HZ", "HAT"):
+        lat, lon = ATL_SITES[site]
         for h_i in range(450 * 24):
-            t0 = start + dt.timedelta(hours=h_i)
-            lat, lon = site_pos(site, t0)
-            tm = t0.timestamp() + 1800.0
+            tm = start_ts + h_i * 3600.0 + 1800.0
             alt, tst = noaa_solar(tm, lat, lon)
             di = math.floor((tm + lon * 240.0) / 86400.0)
             t_sr, t_ss = noaa_day_sr_ss(di, lat, lon)
-            is_dw = (t_sr is not None) and abs(tm - t_sr) <= 2.0 * 3600.0
-            is_dk = (t_ss is not None) and abs(tm - t_ss) <= 2.0 * 3600.0
+            is_dw = (t_sr is not None) and abs(tm - t_sr) <= 7200.0
+            is_dk = (t_ss is not None) and abs(tm - t_ss) <= 7200.0
             p = 0.25
-            if mode == "null":
-                pass
-            elif mode == "step_day_25":
+            if mode == "step_day_25":
                 p = 0.285 if alt > 0.0 else 0.22
             elif mode == "crepuscular_25":
                 p = 0.30 if (is_dw or is_dk) else 0.22
@@ -783,45 +720,32 @@ def _synthetic(mode: str) -> List[dict]:
             p = max(0.02, min(0.95, p + 0.05 * math.sin(di / 17.0)))
             cb = int(rng.binomial(12, p))
             rows.append({
-                "site": site,
-                "dep": site,
-                "t_start": t0,
-                "count_bin": cb,
-                "count_click": cb * 20,
-                "effort_bin": 12,
-                "effort_sec": 3600,
-                "y": cb / 12.0,
-                "h": 1 if cb > 0 else 0,
-                "c_bin": 20.0 if cb > 0 else math.nan,
-                "is_dup": False,
+                "site": site, "lat": lat, "lon": lon, "t_mid_unix": tm, "alt_deg": alt, "tst_hr": tst,
+                "noon_half": 6.0 <= tst < 18.0, "day_int": di, "date": dt.datetime.fromtimestamp(di * 86400.0, tz=UTC).strftime("%Y-%m-%d"),
+                "year": 2016, "effort_bin": 12, "count_bin": cb, "y": cb / 12.0, "h": 1 if cb > 0 else 0,
             })
-    annotate_rows(rows)
     return rows
 
 
 def run_self_test() -> None:
     print("Running 4-scenario synthetic crepuscular self-test...")
-    r_null, _, _ = score_cohort(_synthetic("null"), "aleutians", seed_off=0)
-    assert r_null["verdict"] == "FAIL", f"null got {r_null['verdict']}: {r_null['C1_vs_all']}"
+    r_null, _, _ = score_cohort(_synthetic("null"), "atlantic", seed_off=0)
+    assert r_null["verdict"] == "FAIL", r_null["C1_vs_all"]
     print(f"  [PASS] null: C1={r_null['C1_vs_all']['rel_pct']:+.2f}%, verdict={r_null['verdict']}")
-
-    r_step, _, _ = score_cohort(_synthetic("step_day_25"), "aleutians", seed_off=100)
-    assert r_step["verdict"] == "FAIL", f"step_day_25 got {r_step['verdict']}: {r_step['C1_vs_all']}, C1b={r_step['C1b_vs_midday']}"
+    r_step, _, _ = score_cohort(_synthetic("step_day_25"), "atlantic", seed_off=100)
+    assert r_step["verdict"] == "FAIL", r_step["C1b_vs_midday"]
     print(f"  [PASS] step_day_25: C1={r_step['C1_vs_all']['rel_pct']:+.2f}%, C1b_vs_MD={r_step['C1b_vs_midday']['rel_pct']:+.2f}%, verdict={r_step['verdict']}")
-
-    r_crep, _, _ = score_cohort(_synthetic("crepuscular_25"), "aleutians", seed_off=200)
-    assert r_crep["verdict"] == "REPLICATED_CREPUSCULAR", f"crep got {r_crep['verdict']}: {r_crep['C1_vs_all']}"
-    assert r_crep["C4_same_hour_tw_centered"]["weighted_rel_pct"] > 5.0
-    print(f"  [PASS] crepuscular_25: C1={r_crep['C1_vs_all']['rel_pct']:+.2f}%, C1a={r_crep['C1a_vs_night']['rel_pct']:+.2f}%, C1b={r_crep['C1b_vs_midday']['rel_pct']:+.2f}%, C4={r_crep['C4_same_hour_tw_centered']['weighted_rel_pct']:+.2f}%, verdict={r_crep['verdict']}")
-
-    r_dawn, _, _ = score_cohort(_synthetic("dawn_only_25"), "aleutians", seed_off=300)
-    assert r_dawn["verdict"] != "REPLICATED_CREPUSCULAR", f"dawn_only should NOT replicate, got {r_dawn['verdict']}"
+    r_crep, _, _ = score_cohort(_synthetic("crepuscular_25"), "atlantic", seed_off=200)
+    assert r_crep["verdict"] == "REPLICATED_CREPUSCULAR" and r_crep["C4_same_hour_tw_centered"]["weighted_rel_pct"] > 5.0
+    print(f"  [PASS] crepuscular_25: C1={r_crep['C1_vs_all']['rel_pct']:+.2f}%, C4={r_crep['C4_same_hour_tw_centered']['weighted_rel_pct']:+.2f}%, verdict={r_crep['verdict']}")
+    r_dawn, _, _ = score_cohort(_synthetic("dawn_only_25"), "atlantic", seed_off=300)
+    assert r_dawn["verdict"] != "REPLICATED_CREPUSCULAR"
     print(f"  [PASS] dawn_only_25: C1={r_dawn['C1_vs_all']['rel_pct']:+.2f}%, Dawn={r_dawn['C2_dawn']['rel_pct']:+.2f}%, Dusk={r_dawn['C2_dusk']['rel_pct']:+.2f}%, verdict={r_dawn['verdict']}")
     print("SELF-TEST: ALL 4 PASSED")
 
 
 def write_daily(path: pathlib.Path, daily: List[dict]) -> None:
-    cols = ["site", "dep", "day_int", "date", "year", "n_tw", "n_ng", "n_md", "n_dawn", "n_dusk",
+    cols = ["site", "day_int", "date", "year", "n_tw", "n_ng", "n_md", "n_dawn", "n_dusk",
             "mean_tw", "mean_ng", "mean_md", "mean_dawn", "mean_dusk", "mean_non_tw", "mean_sun", "mean_dark"]
     with path.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
@@ -832,37 +756,43 @@ def write_daily(path: pathlib.Path, daily: List[dict]) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--self-test", action="store_true")
-    ap.add_argument("--aleutians-csv", type=pathlib.Path)
+    ap.add_argument("--atlantic-dir", type=pathlib.Path)
     ap.add_argument("--mars-dir", type=pathlib.Path)
     ap.add_argument("--sha256", type=pathlib.Path, default=pathlib.Path("experiments/pacific-crepuscular/inputs.sha256"))
     ap.add_argument("--out-dir", type=pathlib.Path, default=pathlib.Path("experiments/pacific-crepuscular"))
     args = ap.parse_args()
-
     if args.self_test:
         run_self_test()
         return
 
-    clicks_csv = args.mars_dir / "clicks_soldeg.csv"
-    mat_path = args.mars_dir / "recording_time.mat"
-    sha_map = verify_sha256_map(args.sha256, {
-        "AllSites_HourlyBinaryData.csv": args.aleutians_csv,
-        "clicks_soldeg.csv": clicks_csv,
-        "recording_time.mat": mat_path,
-    })
+    files = {"SpermWhale_5minBin.csv": args.atlantic_dir / "SpermWhale_5minBin.csv"}
+    for fn in ATL_DOLPHINS:
+        files[fn] = args.atlantic_dir / fn
+    files["clicks_soldeg.csv"] = args.mars_dir / "clicks_soldeg.csv"
+    files["recording_time.mat"] = args.mars_dir / "recording_time.mat"
+    sha_map = verify_sha256_map(args.sha256, files)
 
-    al_rows, al_qc = load_aleutians(args.aleutians_csv)
-    al_res, al_prof, al_daily = score_cohort(al_rows, "aleutians", min_eff_bin=6, min_eff_sec=1500, seed_off=0)
+    atl_all, atl_df, atl_qc = load_atlantic_hourly(args.atlantic_dir)
+    atl_res, atl_prof, atl_daily = score_cohort(atl_all, "atlantic", seed_off=0)
+    # Dolphin-free control
+    df_d, _, _ = assign_day_regimes(atl_df, half_width_h=2.0, min_each_regime=2)
+    atl_res["sensitivities"]["dolphin_free"] = {
+        "C1_vs_all": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in df_d], seed=SEED + 200),
+        "C1a_vs_night": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_ng"]) for r in df_d], seed=SEED + 201),
+        "C1b_vs_midday": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_md"]) for r in df_d], seed=SEED + 202),
+        "C2_dawn": block_pair_stats([(r["site"], r["day_int"], r["mean_dawn"], r["mean_non_tw"]) for r in df_d], seed=SEED + 203),
+        "C2_dusk": block_pair_stats([(r["site"], r["day_int"], r["mean_dusk"], r["mean_non_tw"]) for r in df_d], seed=SEED + 204),
+        "C3_diel_sun_vs_dark": block_pair_stats([(r["site"], r["day_int"], r["mean_sun"], r["mean_dark"]) for r in df_d if math.isfinite(r["mean_sun"]) and math.isfinite(r["mean_dark"])], seed=SEED + 205),
+    }
+    df_prof = aligned_profile(atl_df)
 
-    ms_rows, ms_qc = load_mars_hourly(clicks_csv, mat_path, bin_min=5, use_effort=True)
-    ms_res, ms_prof, ms_daily = score_cohort(ms_rows, "mars", min_eff_bin=12, min_eff_sec=3600, seed_off=500)
-
-    # Sensitivities: MARS 10-min bins and MARS all calendar days (for check.py Spencer comparison)
-    ms10_rows, _ = load_mars_hourly(clicks_csv, mat_path, bin_min=10, use_effort=True)
-    ms10_d, _, _ = assign_day_regimes(ms10_rows, half_width_h=2.0, min_each_regime=2, min_eff_bin=6, min_eff_sec=3600)
+    ms_rows, ms_qc = load_mars_hourly(files["clicks_soldeg.csv"], files["recording_time.mat"], bin_min=5, use_effort=True)
+    ms_res, ms_prof, ms_daily = score_cohort(ms_rows, "mars", seed_off=500)
+    ms10_rows, _ = load_mars_hourly(files["clicks_soldeg.csv"], files["recording_time.mat"], bin_min=10, use_effort=True)
+    ms10_d, _, _ = assign_day_regimes(ms10_rows, half_width_h=2.0, min_each_regime=2)
     ms_res["sensitivities"]["mars_10min_bins"] = block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in ms10_d], seed=SEED + 601)
-
-    ms_all_rows, ms_all_qc = load_mars_hourly(clicks_csv, mat_path, bin_min=5, use_effort=False)
-    ms_all_d, _, _ = assign_day_regimes(ms_all_rows, half_width_h=2.0, min_each_regime=2, min_eff_bin=12, min_eff_sec=3600)
+    ms_all_rows, ms_all_qc = load_mars_hourly(files["clicks_soldeg.csv"], files["recording_time.mat"], bin_min=5, use_effort=False)
+    ms_all_d, _, _ = assign_day_regimes(ms_all_rows, half_width_h=2.0, min_each_regime=2)
     ms_res["sensitivities"]["mars_all_calendar_days"] = {
         "n_calendar_days": ms_all_qc["n_effort_dates"],
         "C1_vs_all": block_pair_stats([(r["site"], r["day_int"], r["mean_tw"], r["mean_non_tw"]) for r in ms_all_d], seed=SEED + 602),
@@ -871,27 +801,22 @@ def main() -> None:
         "C3_diel_sun_vs_dark": block_pair_stats([(r["site"], r["day_int"], r["mean_sun"], r["mean_dark"]) for r in ms_all_d if math.isfinite(r["mean_sun"]) and math.isfinite(r["mean_dark"])], seed=SEED + 605),
     }
 
-    summary = {
-        "seed": SEED,
-        "effect_bar_pct": EFFECT_BAR,
-        "inputs_sha256": sha_map,
-        "aleutians_qc": al_qc,
-        "mars_qc": ms_qc,
-        "aleutians": al_res,
-        "mars": ms_res,
-    }
+    summary = {"seed": SEED, "effect_bar_pct": EFFECT_BAR, "inputs_sha256": sha_map, "atlantic_qc": atl_qc, "mars_qc": ms_qc, "atlantic": atl_res, "mars": ms_res}
     args.out_dir.mkdir(parents=True, exist_ok=True)
     (args.out_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    (args.out_dir / "profiles.json").write_text(json.dumps({"aleutians": al_prof, "mars": ms_prof}, indent=2) + "\n", encoding="utf-8")
-    write_daily(args.out_dir / "daily_aleutians.csv", al_daily)
+    (args.out_dir / "profiles.json").write_text(json.dumps({"atlantic": atl_prof, "atlantic_dolphin_free": df_prof, "mars": ms_prof}, indent=2) + "\n", encoding="utf-8")
+    write_daily(args.out_dir / "daily_atlantic_n.csv", [r for r in atl_daily if r["site"] in ATL_NORTH])
+    write_daily(args.out_dir / "daily_atlantic_s.csv", [r for r in atl_daily if r["site"] not in ATL_NORTH])
     write_daily(args.out_dir / "daily_mars.csv", ms_daily)
 
-    for lbl, r in (("ALEUTIANS (BD+KS)", al_res), ("MONTEREY (MARS)", ms_res)):
+    for lbl, r in (("ATLANTIC (11 HARPs)", atl_res), ("MONTEREY (MARS)", ms_res)):
         c1, c1a, c1b = r["C1_vs_all"], r["C1a_vs_night"], r["C1b_vs_midday"]
         print(f"=== {lbl}: {r['verdict']} ===")
         print(f"  C1_vs_all: n={c1['n_days']} d, {c1['rel_pct']:+.2f}% [{c1['rel_ci_lo']:+.2f}, {c1['rel_ci_hi']:+.2f}], p={c1['p_block']:.5f}")
         print(f"  C1a_vs_NG: {c1a['rel_pct']:+.2f}% [{c1a['rel_ci_lo']:+.2f}, {c1a['rel_ci_hi']:+.2f}], C1b_vs_MD: {c1b['rel_pct']:+.2f}% [{c1b['rel_ci_lo']:+.2f}, {c1b['rel_ci_hi']:+.2f}]")
         print(f"  Dawn: {r['C2_dawn']['rel_pct']:+.2f}%, Dusk: {r['C2_dusk']['rel_pct']:+.2f}%, C3_sun: {r['C3_diel_sun_vs_dark']['rel_pct']:+.2f}%, C4_tw: {r['C4_same_hour_tw_centered']['weighted_rel_pct']:+.2f}%")
+    dfc1 = atl_res["sensitivities"]["dolphin_free"]["C1_vs_all"]
+    print(f"  ATL dolphin-free C1: n={dfc1['n_days']} d, {dfc1['rel_pct']:+.2f}% [{dfc1['rel_ci_lo']:+.2f}, {dfc1['rel_ci_hi']:+.2f}]")
 
 
 if __name__ == "__main__":
