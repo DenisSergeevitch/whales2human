@@ -1,6 +1,6 @@
 # Cross-Ocean `log1p_term × depth_km` Interaction & Matched Depth Strata (Dominica `S590Z` vs Norway `S243C`)
 
-- **Status:** Pre-registered falsification complete (`2026-12-27`, frozen plan [`7182791098`](../../experiments/cross-ocean-term-depth-interaction/plan.md)).
+- **Status:** Pre-registered falsification complete (`2026-12-27`, frozen plan [`7182791098`](../../experiments/cross-ocean-term-depth-interaction/plan.md)) · [#4603](https://github.com/DenisSergeevitch/whales2human/pull/4603) (`T-4603`).
 - **Owner:** `@sliday` (with Gemini).
 - **Verdicts (frozen rules):** **`S590Z_DEPTH_INTERACTION_NULL`** · **`NORWAY_DEPTH_INTERACTION_NULL`** · **`DEPTH_LAW_NULL_OR_OPPOSITE`** · **`PAUSE_DEPTH_INVARIANT`**.
 - **Scope & listener caveat:** Single tagged whales only (`S590Z` `20` ind / `243` true dives, `D001..` never deanonymized; `S101B`/`S243C` `28` deps / `23` dates, `.Rd` never loaded); zero listener claim, discovery-table edit, or progress-bar change.
