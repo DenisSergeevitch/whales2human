@@ -64464,6 +64464,19 @@ python3 -I experiments/file-tempo-contamination-audit/score.py "$D/S782M/data_Me
 python3 -I experiments/file-tempo-contamination-audit/check.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --results experiments/file-tempo-contamination-audit/results.json
 ```
 
+## T-3185 correction · Do the two seas differ in file tempo?
+
+[Result](../theories/current/file-tempo-contamination-audit.md#do-the-two-seas-differ) · [Plan](file-tempo-contamination-audit/seas-plan.md) · [Program](file-tempo-contamination-audit/seas.py) · [Second program](file-tempo-contamination-audit/seas_check.py) · [Output](file-tempo-contamination-audit/seas.json). Same table as above, Python 3.11 or newer, standard library only:
+
+```sh
+E=experiments/file-tempo-contamination-audit
+python3 -I $E/seas.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" --json-out $E/seas.json
+python3 -I $E/seas_check.py "$D/S782M/data_MedSpermWhales_AnalysedCodas.csv" $E/seas.json
+python3 -I $E/render_report.py --results $E/results.json --seas $E/seas.json --out theories/current/file-tempo-contamination-audit.md
+```
+
+Expect for the run `main` a difference of +18.52 points with equal dates (p seas 0.1001) and +13.07 pooled (p seas 0.0855), both `not shown`, then `PASS: 136 numbers of seas.json came out again, 4 runs`. The first two take about a minute each. The third writes the page.
+
 ## Partner coda and the first search click
 
 [Page](../theories/current/partner-coda-first-click.md) · [plan](partner-coda-first-click/plan.md). Python 3.11 or newer with numpy, scipy and pandas. Put the S19A `retag.csv`, the S429C `clall.txt` and the S06 prh files of 119a/b, 061b/c, 078a/c, 090a/b and 091a/b outside the repository. Every file is checked by SHA-256. Expected: `score.txt` prints 57 dives, 49 at risk, 2,008 steps, 38 first clicks, 111 cue steps in 7 dives, gain -37.6877 bits, p = 0.8900, `VERDICT: inconclusive (exposure)`. Since 26 December 2026 the saved `score.txt` leaves out the rows that locate single clicks, which `score.py` prints. `recount.txt` gives the same counts and -37.6752 bits (p = 0.880 with 199 draws; until 26 December the order of the draws was not fixed and the page said 0.860). `posthoc.txt`, written after an independent review, prints `first clicks in cue steps left: 2` and also reads the prh files of 106a/b, 114a/b, 100a/b, 061a, 078b and 090c. Under two minutes in all.
@@ -64728,6 +64741,21 @@ python3 -I experiments/opening-tempo-within-whale/render_report.py
 ```
 
 Expect `VERDICT: REPLICATED_BOTH`, `S19A_FOCAL_BY_IDN_TYPE` `n=1288` (`10/13` dates scored, `Delta_MAE = +0.073758`, `beta = +0.605776`, `p_null = 0.0050`), `S01_NAMED_BY_IDN_TYPE` `n=2782` (`49/56` dates scored, `Delta_MAE = +0.044005`, `beta = +0.555126`, `p_null = 0.0050`), and `CHECK PASS` (`max_det_diff = 3.553e-15 < 1e-9`). Fixed seeds, no manual steps.
+
+### T-4027 The same result with codas that two tags recorded counted once
+
+Correction of 27 December 2026. [Plan](opening-tempo-within-whale/copies-plan.md) · [Results](../theories/current/opening-tempo-within-whale.md#7-codas-recorded-by-two-tags-counted-once-27-december-2026) · [program](opening-tempo-within-whale/copies.py) · [numbers](opening-tempo-within-whale/copies.json) · [second program](opening-tempo-within-whale/copies_check.py). The same two files, Python 3.11 or later, standard library only, about half a minute.
+
+```sh
+python3 -I experiments/opening-tempo-within-whale/copies.py \
+  "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S01/DominicaCodas.csv"
+python3 -I experiments/opening-tempo-within-whale/copies_check.py \
+  "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S01/DominicaCodas.csv"
+python3 -I experiments/opening-tempo-within-whale/render_report.py
+git diff --exit-code experiments/opening-tempo-within-whale/copies.json theories/current/opening-tempo-within-whale.md
+```
+
+Expect `REPLICATED_BOTH` three times, `S01_NAMED_BY_IDN_TYPE` under `once` with 2,732 rows and a gain of +0.043422, `CHECK PASS` with 292 values, and no difference at the end.
 
 ## T-3170 Who makes the rows that look like codas
 
