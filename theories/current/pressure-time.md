@@ -115,3 +115,12 @@ time marks on both recorders throughout the encounter and a
 localized source with a known direct path. Test whether pressure
 alignment predicts those marks within the measurement error on
 another deployment. No listener response or translation follows.
+
+## Do earlier depths help estimate the lag?
+
+On these tags [recent depth differences](../../experiments/depth-delay/README.md)
+reduced the mean absolute error across six test hours to 369 ms
+from 407 ms at fixed range. Each method put just one of 20 links
+within 100 ms. The advantage reversed under an assumed rate of
+-50 ppm. A new test needs independent clock readings and horizontal
+positions (@ivanbaluta, [#4406](https://github.com/DenisSergeevitch/whales2human/pull/4406)).

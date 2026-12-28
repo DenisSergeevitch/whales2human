@@ -12238,6 +12238,20 @@ echo band. Both programs check the paper hash. Tick calibrations and
 the ends of connector lines were read from the drawing and are fixed
 in code. No manual click selection or audio required.
 
+## Three hours of calibration on two tags on one whale
+
+[T-1514 follow-up](one-whale-clock/README.md) · [Plan](one-whale-clock/plan.md).
+Use Python 3.12, standard library, and only [S429C clall.txt](click-imprint/README.md#inputs-and-commands)
+in D outside the checkout.
+
+```sh
+python -I experiments/one-whale-clock/test_method.py &&
+python -I experiments/one-whale-clock/run.py "$D/S429C/clall.txt"
+```
+
+Expect eight tests, 205 early and 411 late pairs in the first run,
+and `Gain rule pass` in all three runs.
+
 ## Two tags on one whale
 
 [Source check](../theories/failed/two-tags.md) · [Plan](two-tags-plan.md) ·
@@ -23779,6 +23793,14 @@ The script verifies all input SHA-256 digests, parses Table 1 (`S95T`), Table 3.
 ## One lander at Blake Escarpment moved
 
 [Page](adeon/lander-moved.md), [commands and corrected tables](lander-moved/README.md). Without the audio, 20 minutes with Python 3.11, numpy, scipy and matplotlib, twelve of them for the first command. `python3 moved.py step windows.csv.gz` in `experiments/lander-moved` finds a step of 9.0 degrees between 26 August and 3 October 2019 ([output](lander-moved/step.txt)), `second.py` one of 7.8 degrees on 5 November. `python3 again.py scores/after/again` runs ten programs that read our tables, most of them studies of others, on the corrected ones. Expect +0.308 (+0.151 to +0.466) for the shared depth with every day alike.
+
+## Time for a reply from earlier echoes
+
+[T-4400](../theories/current/before-reply.md) · [Plan](before-reply/plan.md) · [Proof, sources and full replay](before-reply/README.md) · [#4400](https://github.com/DenisSergeevitch/whales2human/pull/4400). With Python 3.12 alone, recompute 1,272 earlier-pair bounds. Expect 78 measurable windows from 427, 12 after checks and ten with stable order.
+
+```sh
+python3 -ISB experiments/before-reply/check.py
+```
 
 ## Two landers side by side
 
@@ -40820,6 +40842,21 @@ python3 -I experiments/surface_pairs.py "$D/S01/sperm-whale-dialogues.csv" "$D/S
 
 154 directed links, six eligible windows, no crossings. One false alarm vs zero for both controls. All 57 later links began below 44 m. Inconclusive. Seek both tempos before verified departures on new paired tags.
 
+## Earlier depths and arrival differences
+
+[T-1514 follow-up](depth-delay/README.md) · [Plan](depth-delay/plan.md).
+Use the [two T-505 inputs](#t-505-norwegian-pressure-time) in D
+outside the checkout. With Python 3.12 and the [listed versions](depth-delay/README.md#replay)
+run from the root.
+
+```sh
+python -I experiments/depth-delay/test_method.py &&
+python -I experiments/depth-delay/run.py "$D"
+```
+
+Expect nine tests. The main run prints `Decision pass` and the
+stricter 2 ms comparison prints `Decision fail`.
+
 ## T-505 Norwegian pressure time
 
 [Question and results](../theories/current/pressure-time.md) ·
@@ -54942,6 +54979,20 @@ python3 -I experiments/birth_specificity.py "$HOME/whales2human-inputs" --out /t
 
 Expect `5,727` usable S05 calls (`625` in the delivery window, `723` excluded by the two-minute buffer, `4,379` in other retained phases), `2,746` deduplicated S01 calls across the seven development dates (after removing `270` cross-tag duplicates), `760` comparison rows written to `--out`, and `0` of `40` rules passing the specificity criteria (best supported rule: W03 split five with `177/625` delivery hits, `10.06%` equal-date S01 flag rate, `2.77%` modeled PPV at 1% prevalence).
 
+## Timing bounds on two different Norwegian whales
+
+[T-1514 follow-up](../theories/failed/two-whale-clock.md) · [Plan](two-whale-clock/plan.md).
+Python 3.12, standard library. Use only [S429C clall.txt](click-imprint/README.md#inputs-and-commands)
+in D outside the checkout.
+
+```sh
+python -I experiments/two-whale-clock/test_method.py &&
+python -I experiments/two-whale-clock/run.py "$D/S429C/clall.txt"
+```
+
+Expect eight tests, `forecast gate False`, `hindsight support True`
+and `42 38 32 26 416` in the first run.
+
 ## Finding two tags without clocks
 
 [T-1514 search, checks and replay](nor-control/README.md) · 19 Norwegian lists, one known double deployment missed.
@@ -67001,6 +67052,8 @@ Expect four tests, printed post hoc checks by date and speed tolerance, support.
 [Result](../theories/failed/group-pace-agreement.md) · [Frozen trio plan](group-pace-agreement/plan.md) · [Follow-up frozen after trio score](group-pace-agreement/context-plan.md) · [Blob pins](group-pace-agreement/inputs.json) · [Primary summary](group-pace-agreement/summary.json) · [Context summary](group-pace-agreement/context-summary.json) · [Independent check](group-pace-agreement/check.txt). Run fetch.py, score.py, context_score.py and check.py with the pinned cache and exact commands on the report. Expect 62/28 and 544/284 issued/scored, 10 and 97 scored dates, all five gates false, RECOUNT PASS.
 
 - [T-4253 · Paired signs in the listener audit](listener-audit-paired-dates/README.md) compares exact null passage under independent and paired encounter signs.
+[T-4405 · Runs ending at two marks](surviving-windows/README.md) · [Plan](surviving-windows/plan.md) · [Proof](surviving-windows/proof.md) · [Count check](surviving-windows/recover.py) · [#4405](https://github.com/DenisSergeevitch/whales2human/pull/4405) · @weals-theater with OpenAI Codex. Joint counts can identify the direction under factorized stopping. The recordings cannot test that assumption.
+
 ## Matching intervening calls
 
 [T-3860 plan](common-history/plan.md) · [Replay](common-history/README.md) · [Report](../theories/failed/common-history.md). Compare local and paired histories in #3842.
