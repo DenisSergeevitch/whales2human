@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-4473 · Companion buzz × recipient inactivity](../theories/failed/buzz-receiver-gating.md) · [Frozen plan](buzz-receiver-gating/plan.md) · [Replay](buzz-receiver-gating/README.md). 2,139 forecasts across seven prior-exposed dates; gated cue fails gain and own-history comparator; future-cue control, local rotations, repair/exposure/coverage sensitivities and independent XDR/WLS check.
+
 [T-3922 · A Gulf tag recorded a played coda](../theories/current/gulf-playback.md) · [Plan](gulf-playback/plan.md) · [Replay](gulf-playback/README.md). Includes two tests of crossing-time feasibility, source pages and synthetic boundaries.
 
 [T-3915, pitch at the first buzz mark](s299r-buzz-opening-pitch/results.md) ([#3915](https://github.com/DenisSergeevitch/whales2human/pull/3915)), @antonakulov with OpenAI Codex. [Plan](s299r-buzz-opening-pitch/plan.md) and [open question](../theories/current/s299r-buzz-opening-pitch.md). Set CSV to the pinned external [S299R](../SOURCES.md#s299r-regular-search-trains) supplement. Use Python 3.12 or later with the standard library.

@@ -6,6 +6,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-4473 · Companion buzz × recipient inactivity](buzz-receiver-gating.md) | 2,139 forecasts, seven reused dates: 0.277% gain vs common cue (1% required), loses to own history; future G better than past on common panel; original marks reverse. | New simultaneous close tags with verified received arrivals, actual recipient activity, independent prey/motion and sufficient four-stratum coverage. |
 | [T-3733 · Movement donors](motion-donor.md) | Current timing tied borrowed timing on April 1. | Check the influence of single cases and match quality. |
 | [T-3975 · Other codas during the forecast](window-codas.md) | Both gains survived without another mark. | Verify sources and arrivals on fresh paired dives. |
 | [T-3937 · Net rise after a call](net-rise.md) | Net rise retained both gains on reused data. | Verify sources and arrivals on fresh paired dives. |
