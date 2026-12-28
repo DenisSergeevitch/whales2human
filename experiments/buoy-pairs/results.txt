@@ -1,0 +1,84 @@
+--- score.py ---
+Counter({'rows': 15301, 'incomplete': 1786, 'geometries': 277, 'missing': 13}) covered 336 reference 108 signed local 3
+controls [('local', 3984), ('moving 2', 166), ('selected', 166), ('splice passes', 166), ('two sources 3', 138), ('two sources 4', 28)]
+subset 108 bounds 1 2 3 4 5
+primary 0 88 19 1 0
+positive durations x emission bound [((0, 2), 3), ((1, 2), 85), ((2, 3), 10), ((3, 3), 9), ((3, 4), 1)]
+unordered tracks by segment 40 same ID 0
+e3 17 71 19 1 0
+r1 1 87 19 1 0
+r5 41 47 19 1 0
+v20 0 88 19 1 0
+joint 63 26 19 0 0
+nonoverlapping rows 0 87 19 1 0
+any one buoy dropped 14 84 10 0 0
+at least three 20 / 108
+2023-12-24 73 0 62 11 0 0 omit 9 / 35
+2024-01-02 28 0 22 5 1 0 omit 14 / 80
+2024-01-04 6 0 4 2 0 0 omit 18 / 102
+2024-01-11 1 0 0 1 0 0 omit 19 / 107
+subset 336 bounds 1 2 3 4 5
+primary 0 173 86 66 11
+positive durations x emission bound [((0, 2), 3), ((1, 2), 170), ((2, 3), 61), ((3, 3), 25), ((3, 4), 17), ((4, 4), 49), ((4, 5), 11)]
+any one buoy dropped 16 194 113 13 0
+at least three 163 / 336
+2023-12-07 5 0 4 0 1 0 omit 162 / 331
+2023-12-24 158 0 82 47 29 0 omit 87 / 178
+2023-12-29 56 0 11 11 23 11 omit 118 / 280
+2024-01-02 98 0 70 20 8 0 omit 135 / 238
+2024-01-04 14 0 6 5 3 0 omit 155 / 322
+2024-01-11 5 0 0 3 2 0 omit 158 / 331
+
+--- check.py ---
+matching cases 336 matched bounds 3360
+
+--- positions.py ---
+controls [('local', 3984), ('moving 2', 166), ('selected', 166), ('splice passes', 166), ('two sources 3', 138), ('two sources 4', 28)]
+reference-compatible
+bounds (original, refined, direct-only upper) and counts [((2, 2, 3), 64), ((2, 2, 4), 22), ((2, 2, 5), 2), ((3, 3, 4), 16), ((3, 3, 5), 3), ((4, 4, 5), 1)]
+whole panel 108 same lower and direct upper 0 two distinct positions 73
+stationary two 82 also distinct positions 51
+clock spread ms (min, max) 76.132653 485.94498
+date cases old>=3 new>=3 fixed two-positions both omit-new>=3 omit-total
+2023-12-24 73 11 11 60 46 35 9 35
+2024-01-02 28 6 6 20 21 14 14 80
+2024-01-04 6 2 2 2 5 2 18 102
+2024-01-11 1 1 1 0 1 0 19 107
+all (two-pulse search restricted to reference subset)
+bounds (original, refined, direct-only upper) and counts [((2, 2, 2), 4), ((2, 2, 3), 104), ((2, 2, 4), 60), ((2, 2, 5), 5), ((3, 3, 3), 2), ((3, 3, 4), 55), ((3, 3, 5), 29), ((4, 4, 4), 14), ((4, 4, 5), 52), ((5, 5, 5), 11)]
+whole panel 336 same lower and direct upper 31 two distinct positions 264
+stationary two 82 also distinct positions 51
+clock spread ms (min, max) 76.132653 485.94498
+date cases old>=3 new>=3 fixed two-positions both omit-new>=3 omit-total
+2023-12-07 5 1 1 0 4 0 162 331
+2023-12-24 158 76 76 60 113 35 87 178
+2023-12-29 56 45 45 0 50 0 118 280
+2024-01-02 98 28 28 20 79 14 135 238
+2024-01-04 14 8 8 2 13 2 155 322
+2024-01-11 5 5 5 0 5 0 158 331
+
+--- tracks.py ---
+matched T-1469 snapshots 160
+
+--- clocks.py ---
+controls [(('far', 'duration'), 108), (('image', 'open'), 108), (('moving', 'open'), 108), (('split', 'open'), 108)]
+station separation >0 cases 15 maximum mm 103
+old stationary examples 82 new two-location witnesses 74
+setting n duration geometry total-veto old-stationary-veto two-location-veto
+published 108 20 3 23 1 20
+nominal 108 20 13 33 9 21
+wide 108 19 1 20 0 19
+10ms 108 17 0 17 0 16
+published by date, followed by veto/total on other dates
+2023-12-24 73 11 1 12 1 10 11 / 35
+2024-01-02 28 6 1 7 0 7 16 / 80
+2024-01-04 6 2 1 3 0 2 20 / 102
+2024-01-11 1 1 0 1 0 1 22 / 107
+
+--- witness.py ---
+counts [('2023-12-24', 13), ('2024-01-02', 6), ('T-3114 cases', 3), ('T-3114 stationary', 2), ('also distinct', 14), ('checks', 108), ('extra', 0), ('single excluded 10ms', 0), ('single excluded nominal', 3), ('single excluded published', 3), ('single excluded wide', 1), ('stationary', 19), ('tested', 85)]
+
+--- verify.py ---
+one-pulse order checks 3 minimum strict W limit m 6.334183301617507
+cases [('distinct', 74), ('distinct and veto', 20), ('duration', 20), ('fixed', 19), ('geometry', 3), ('open', 85)] both [('2023-12-24', 11), ('2024-01-02', 3)] track pairs 7
+maximum residual us, fixed and distinct 999.3547 900.7194

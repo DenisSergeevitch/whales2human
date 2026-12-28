@@ -72,6 +72,14 @@ At r = 100 ms there are 41 listed continuations definitely late enough for an ef
 
 **The biggest limitation is what never became a coda row.** Of the 41 clear continuations, 38 follow just two clicks. An interruption could erase such a case from the list. After three or four clicks the corresponding ceiling is 1 of 4. Across all eligible cases after three or more clicks including ordinary endings, it is 36 of 40. [Calculations and assumptions](../../experiments/coda-in-progress/capacity-plan.md) · [Counts and missingness](../../experiments/coda-in-progress/results/capacity_errors.tsv) · [Interruption simulations](../../experiments/coda-in-progress/replay-plan.md)
 
+## Did the only apparent stop differ from an ordinary ending?
+
+**Not once we also matched recent movement and activity.** On 12 April 2016, another role began 124.881 ms after the fourth click in C3100. That was the last mark in the row. At the same wait in two similar calls, C3096 continued and C3099 ended. Only C3099 also matched recent movement and activity. [The earlier forecast audit](../failed/pending-stop.md) found too few earlier calls for a warning by that rule.
+
+**Correction, 28 December 2026.** C3099 began 4.2016 seconds earlier. The [original comparison](../../experiments/coda-in-progress/results/familiar.tsv#L518-L519) gives **46.5383 ms** for the largest difference between corresponding gaps. The text had reported 4.20 ms. The second gaps alone differ by 46.54 ms after rounding. Neither the waiting score nor the 1 in 4 upper bound uses that descriptive number. The bound assumes correct assignment of the clicks. None of its four cases has both trains linked to another tag in the [pair list](../../tools/coda-pairs.md).
+
+@ormeilu with OpenAI Codex · [#4338](https://github.com/DenisSergeevitch/whales2human/pull/4338) · [Matched comparisons, timing checks and replay](../../experiments/stop-witness/README.md)
+
 ## What would settle more?
 
 A promising opportunity is a reversal of the **expected order of second arrivals**. In a constructed example this separates the joint forecast by 30 ms from its nearest rival. Use the [calculation at C2](../../experiments/coda-in-progress/README.md#screen-new-opportunities) to check the gap and the effect of timing uncertainty before unblinding future outcomes.

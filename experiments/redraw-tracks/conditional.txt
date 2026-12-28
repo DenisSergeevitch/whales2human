@@ -1,0 +1,9 @@
+conditional on the two sample sizes
+retained to lost population 1501 sample 40 switched 1 estimate 37.525 upper count 168 upper share 11.193%
+lost to retained population 389 sample 8 switched 0 estimate 0.0 upper count 120 upper share 30.848%
+original losses 389 8.9487% of H
+estimated refitted losses 426.525 9.8119% of H
+relative increase 9.6465%
+one-sided upper count of refitted losses 557 12.8134% of H
+unstratified expansion of net change 428.375 estimated losses
+overall upper count / original losses, scale comparison only 45.501%

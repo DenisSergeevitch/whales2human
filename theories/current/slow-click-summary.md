@@ -76,6 +76,7 @@ Every AEON result above comes from directions on one recorder, and **slow clicks
 - **This does not hide an audience effect in T-2122.** [#3019](https://github.com/DenisSergeevitch/whales2human/pull/3019) added 12,474 rows to its recordings. 58 to 61% are found with up to three hunting whales and 53% with six or more. But for the whales the test counts, more than 90° away, no loss is seen (x1.02, 0.99 to 1.06, for each further one), and the corrected result is x1.00 (0.86 to 1.18).
 - **Who counts as a listener is read from the whole recording,** the time after the slow clicks included. [#3045](https://github.com/DenisSergeevitch/whales2human/pull/3045) finds that at least 96 of the 611 cases of T-2748 had too few clicks before the onset to qualify by then. For 330 more it cannot tell. The new calculation uses the same lists.
 - **Rebuilding a direction from rounded peaks can change its sign.** In [T-3850](../../experiments/listener-rounding/README.md), both signs were possible in three of the 1,047 cases at the same centre. With vectors and printed bouts fixed, every choice at two rounded filters kept the pooled one-minute interval inside ±4 points.
+- **One peak outside both minutes can change the selected directions.** [T-3921](nearby-peaks.md) merged nearby peaks and repeated the selection. The pooled change stayed small at −1.22 points (−2.91 to +0.21). Keeping the loudest peak instead reversed one local rise on the same grid. That reversal [requires more than one partner](../../experiments/nearby-peaks/surface.md) under the single surface return model. Which peaks share an emission remains open.
 
 ## New calculation: the 20 seconds after the second slow click
 
@@ -137,6 +138,8 @@ Do not use these again for a slow-click question about listeners, answers, audie
 - **No drop of 5 points or more in the whales:** the whole range lies within ±5 points.
 - **A drop in the whales:** the difference is −5 points or lower and the whole range lies below 0, also without the heaviest week. It would still be open to a shared change of situation, such as a group that stops hunting when a male starts to call.
 - **Undecided** in all other cases. A true drop of 4%, what T-2038 saw in a minute, would mostly end here.
+
+**Check what comes with the added sound.** On [two reused AMAR511 excerpts](../../experiments/slow-probes/README.md), raising the gain on 400 ms taken two seconds before the donor click cost weak hunting probes 24.12 points more than strong ones in May and 4.45 more in August. The prediction of at least five on both dates failed. Taking the background two seconds later than the donor click gave 17.68 and 8.91. Check the insertion against native slow clicks and matched backgrounds at different received levels before using it to correct counts. These are detector losses over 250 ms. The 20 s question remains open.
 
 **It needs about 9,000 to 14,000 cases.** I drew made-up studies from the weeks of these tables, with a known effect put in ([program](../../experiments/slow-click-guide/power.py), [output](../../experiments/slow-click-guide/power.txt), post hoc). The spread of the added rows comes on top.
 

@@ -1,0 +1,2 @@
+motion bounds and polygon extrema agree for 1455 pair/scenario combinations
+independent schedule projections agree in all 144 sweeps

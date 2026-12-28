@@ -1,5 +1,17 @@
 # Which whale will start a feeding buzz?
 
+## Exploratory training sensitivity · 27 December 2026
+
+**The third win depends on which training minutes we keep.**
+With the same 556 single starts, omitting the first 132 eligible windows
+on the 2005 pair kept three wins against shared context. Each of the
+156 later blocks of 132 left only two wins when omitted. On 244a/245a
+the gain of .001089 nats became a loss in every later deletion.
+The blocks overlap. With full training, the repaired forecast is a fragile
+candidate (+0.111 nats total on 245). Excluding affected dives retains
+three wins across the same deletions on fewer cases.
+[Training comparison and limits](../../experiments/buzz-side/training.md).
+
 ## Update · 26 December 2026
 
 **Keep the conditional forecast as a candidate on the same four pairs.**

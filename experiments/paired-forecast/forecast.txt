@@ -1,0 +1,44 @@
+unchanged                   -0.001953501 nats per opportunity
+odds doubled                +0.001919592 nats per opportunity
+return probability doubled  -0.002614432 nats per opportunity
+views {'verified': 22, 'unavailable': 5} selected dates 14
+selection {'integer grid': 321777, 'B history': 5101, 'unknown': 0, 'short': 50, 'linked': 855, 'shared': 919, 'shallow': 249}
+Order of gains: doubled, halved, future, stale.
+primary groups grid cues lead stale 12 4852 661 651 665 gains -0.00007167 -0.00096222 +0.00006306 +0.00044986
+  cue groups R N E 11 83 278 300
+  cue RM sums reference and doubled 36.7819 42.6504
+  cue-only R and M (sum of predictions, observed) 85.785 83 404.439 407
+  losses 1.26702790 1.26709957 1.26799012 1.26696484 1.26657804
+  cue-only gain -0.00138923
+  cue 1 RM R- NM N- EM E- 33 50 159 119 215 85
+  cue 0 RM R- NM N- EM E- 429 790 751 1076 736 409
+  group n cue train-noC-nonE K gain reverse lead stale
+   1 115 10 2962 1.000000 -0.00005566 -0.00055914 +0.00021461 -0.00000019
+   2 7 0 3039 1.000000 +0.00000000 +0.00000000 +0.00000000 +0.00000000
+   3 280 13 2867 1.000000 +0.00036007 -0.00096770 +0.00047408 +0.00002940
+   4 1769 330 2005 0.840896 -0.00076824 -0.00069312 +0.00020588 -0.00111662
+   5 321 56 2857 1.000000 -0.00083979 -0.00135162 +0.00148066 +0.00023064
+   6 958 120 2441 1.000000 -0.00076453 -0.00008125 -0.00060731 -0.00088634
+   7 727 60 2558 1.000000 -0.00016689 +0.00003075 -0.00186373 -0.00015806
+   8 74 12 2996 1.000000 -0.00692151 +0.00557866 -0.00623161 +0.00387945
+   9 109 11 2980 1.000000 -0.00039793 -0.00161322 +0.00022711 +0.00156075
+  10 259 23 2866 1.000000 -0.00124289 +0.00085551 -0.00291231 -0.00146883
+  11 37 7 3022 1.000000 +0.00938929 -0.01204361 +0.01136378 +0.00429548
+  12 196 19 2913 1.000000 +0.00054805 -0.00070185 -0.00159444 -0.00096732
+  omissions -0.00093176 +0.00055104 bootstrap -0.00190688 +0.00207750
+spaced groups grid cues lead stale 12 1619 216 233 212 gains -0.00026685 -0.00042376 -0.00050736 +0.00216829
+  cue groups R N E 11 22 97 97
+continuous groups grid cues lead stale 11 4011 624 637 598 gains +0.00024318 -0.00148059 -0.00017735 +0.00055207
+  cue groups R N E 11 78 258 288
+clean groups grid cues lead stale 11 3197 426 412 428 gains -0.00057150 -0.00043304 -0.00036200 +0.00014510
+  cue groups R N E 10 55 188 183
+older flag groups grid cues lead stale 12 4852 672 651 665 gains -0.00180342 +0.00076677 +0.00010997 +0.00031936
+  cue groups R N E 11 176 356 140
+sensor -0.2 groups grid cues lead stale 12 4850 661 651 666 gains -0.00042552 -0.00041040 +0.00095346 +0.00023158
+  cue groups R N E 11 83 278 300
+  removed added motion-changes 3 1 718
+sensor +0.2 groups grid cues lead stale 12 4855 661 651 665 gains -0.00072829 -0.00020672 -0.00152226 +0.00069650
+  cue groups R N E 11 83 278 300
+  removed added motion-changes 0 3 678
+last view groups grid cues lead stale 12 4374 611 600 618 gains -0.00032047 -0.00046198 -0.00032540 -0.00062818
+  cue groups R N E 11 75 263 273

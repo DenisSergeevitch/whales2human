@@ -10,6 +10,8 @@
 
 **Which count was available?** On the same dates [T-3378](../failed/count-at-entry.md) hid clicks from B’s first return click onward. The other role’s count class changed on 82 returns, appeared on 142 and disappeared on one. Giving the visible class 10% weight cost 0.0172 bits per return against B’s own recent calls.
 
+These tests copy only the class of A’s clicks visible strictly before B starts. Later clicks change 220 of 339 recent classes. [Testing every fixed weight](../failed/copy-weight.md) puts the best gain at zero on those seven dates and below .000031 bits even without March 2. [Timing and repetition](../failed/copy-weight.md#does-context-rescue-the-forecast) cost .0156 bits per return. Recent agreement rose from 63/339 to 218/339 when later clicks were revealed.
+
 A *coda* is a short sequence of clicks. Some studies group codas by count alone. Others distinguish rhythms within a count. A and B are labels in recordings. They can pool animals, and the recorder picking up A does not establish that B heard A. Most tests below ask **which coda B made, given a recorded return**. For whether or when B calls, see [pauses](pause-summary.md) and [joint starts](joining-summary.md).
 
 **Does a match last?** A [follow-up to T-3092](retained-count.md) traced the next call too. Of 19 exact matches with follow-up, 15 repeated, 13 of those at five. Only one change could be compared with and without a match in the same section. B went from five to four and repeated four both times. The stricter screen left no matches.
@@ -19,6 +21,8 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 ## Which prediction are you testing?
 
 At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues after click five. Adding whether A reached six to B’s prefix and history reduced mean squared error by .000165 on seven reused dates, below the .005 target.
+
+[Conditioning on recording and previous count](sixth-context.md) leaves only five groups in which the number of joint sixths can change.
 
 | Prediction | What the comparison showed | What limits the answer |
 | --- | --- | --- |
@@ -33,6 +37,8 @@ At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues
 | A’s type predicts a different type from B | [T-1533](../failed/content-test.md#results) found no clear association after accounting for habit and removing direct copies. Its 897 pairs came from 11 groups of nearby dates. May 2018 added 157 pairs in one group. | In [T-1994](../failed/content-loss.md#same-number-of-omissions-different-outcomes), 1,000 simulations yielded 932 detections of a planted rule under random loss and 610 when the same number of omissions targeted the shortest delays. That extreme case has no measured field rate. |
 | A’s earlier type helps after a switch | [Delayed type](https://github.com/DenisSergeevitch/whales2human/pull/3730) raised exact-form Brier loss from .538286 to .545699 on 36 returns. | Half the returns also scored in [third form](https://github.com/DenisSergeevitch/whales2human/pull/3684). [One return](../../experiments/return-reuse/README.md) carries the gain over history on that subset. |
 
+**Was the form new to B?** The [foreign-type test](../failed/foreign-type.md) counted four matches in 162 returns after a form absent from B’s last two to five calls. [Looking further back](../../experiments/foreign-history/README.md) found earlier B marks in three. The fourth had only two prior B calls on record. On the sole match with an alternative in that minute, the form also appeared first in a third role within the bout. Seek cases where the roles offer different predictions.
+
 **How much a "no" is worth** *(added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806))*. With an extra copied rhythm hidden in about every eleventh coda, 0 of 16 tests of this kind noticed it, among them T-251, T-252, T-298 and T-1111 ([T-2806](planted-answer.md)). A single "not shown" therefore says little about rare copying.
 
 For [two initiators and a third voice](third-coda.md), the next recorded type matched a sender in three of five returns after close starts and three of five after staggered starts. No comparison matching both sender counts, order and conversation had a return in both windows. [Selection can change which forms we record](../../experiments/third-coda/choice-results.md) even at equal calling rates.
@@ -43,14 +49,14 @@ For [two initiators and a third voice](third-coda.md), the next recorded type ma
 
 ## Two leads that still need a fair comparison
 
-- **Different openings.** [T-1741](count-surprise.md) expected B to change count. The fitted effect went the other way. The [reverse prediction](count-repeat-transfer.md#attempts-to-disprove-the-warning-in-reverse) improved forecasts on both 2018 dates, but all 1,944 tested reassignments within recording and prior count also improved them. Even the wrong pairing could help.
+- **Different openings.** [T-1741](count-surprise.md) expected B to change count. The fitted effect went the other way. The [reverse prediction](count-repeat-transfer.md#attempts-to-disprove-the-warning-in-reverse) improved forecasts on both 2018 dates, but all 1,944 tested reassignments within recording and prior count also improved them. Even the wrong pairing could help. On the earlier S01 dates [three apparent wins over recent frequency](count-conflicts.md) all depended on reusing the earlier answer. Seek conflicts on separate histories.
 - **Keeping five clicks.** After two five-click codas, [T-1801](keep-five.md#can-timing-and-setting-account-for-it) could not separate a faster ending from a longer call. The [within-class comparison](../failed/five-brackets.md) changed direction without the largest date. In [May](may-five.md#why-the-apparent-overlap-vanishes), no primary clip offered both shapes at prediction time. The study stopped before checking returns.
 
 **Could different cases supply the returns?** In [T-3889](return-composition.md), pooling [T-3473’s](../failed/own-click-mask.md) overlaps gives similar listing rates. Preserving each date’s margins still permits either direction of the type contrast among opportunities listed under both conditions. Record the joint outcome including missing listings. A match among observed returns alone cannot show a change of choice.
 
 ## What would change the answer?
 
-[T-3160](historical-count-clock.md) found eight earlier Dominica dates with enough different counts for the approach comparison under an ideal ordering. Only four could qualify even granting every indexed clip link. No verified sequence emerged from the surviving indexed fragments.
+[T-3160](historical-count-clock.md) found eight earlier Dominica dates with enough different counts for the approach comparison under an ideal ordering. Only four could qualify even granting every indexed clip link. No verified sequence emerged from the surviving indexed fragments. On 23 January 2005, [allowing two separate returns and one new time offset](../../experiments/count-fragment-order/README.md) leaves six candidates. All six contradict the samples if the cuts come from one unchanged mono channel.
 
 Look for unused encounters with independently identified callers, verified arrivals and continuous coverage. Seek cases where the two histories disagree, including uncommon counts. [Switching classifiers](copy-verdict.md) can remove the choice itself. A [later call from A](../failed/coda-context.md#a-flaw-in-our-plan-and-what-the-test-could-have-seen) might reflect B’s answer, so it cannot by itself separate copying from shared activity.
 

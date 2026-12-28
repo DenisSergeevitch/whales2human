@@ -1,0 +1,62 @@
+original rows, altered-day rows, groups 3185 105 193
+older seven excluded too few dates, no variation 303 606 max identity and direct errors 1.2e-15 5.6e-16
+older seven windows=1352 days=14 scored=443 days=14 gain=+0.00671740 J=0.00106115 T=-0.00000000 observed_vs_shuffle=+0.00777856 zero_fill=+0.00161797
+days with >=5 12 largest eligible / scored shares 0.454882 0.505643
+gain range, omissions, bootstrap -0.01560802 +0.05844665 +0.00273823 +0.00843474 -0.00240729 +0.01770182
+support True thresholds False signs + 0 - 7 0 7
+0 excluded too few dates, no variation 303 606 max identity and direct errors 3.3e-16 5.6e-16
+first windows=1352 days=14 scored=443 days=14 gain=-0.00360917 J=0.00710247 T=-0.00230795 observed_vs_shuffle=+0.00580124 zero_fill=-0.00202350
+6 excluded too few dates, no variation 303 606 max identity and direct errors 4.4e-16 5.6e-16
+seventh windows=1352 days=14 scored=443 days=14 gain=+0.04070726 J=0.01006350 T=+0.01049025 observed_vs_shuffle=+0.04028050 zero_fill=+0.01255380
+nonpositive mass 1009673793810747 11112006825558016 share 0.09086331656
+2.5% and 97.5% quantiles, numerator ranges over 1400000000000000
+-3470111407459 -3470111407437 about -0.0024786510
+24926395672875 24926395672898 about +0.0178045683
+end rows, altered-day rows, groups 3126 46 189
+older seven excluded too few dates, no variation 308 607 max identity and direct errors 1.2e-15 5.6e-16
+older seven windows=1331 days=14 scored=416 days=14 gain=+0.00858198 J=0.00100841 T=-0.00000000 observed_vs_shuffle=+0.00959039 zero_fill=+0.00167947
+days with >=5 11 largest eligible / scored shares 0.462059 0.504808
+gain range, omissions, bootstrap -0.01560802 +0.08582075 +0.00264054 +0.01044275 -0.00267601 +0.02330581
+support True thresholds False signs + 0 - 8 0 6
+0 excluded too few dates, no variation 308 607 max identity and direct errors 3.3e-16 5.6e-16
+first windows=1331 days=14 scored=416 days=14 gain=-0.00464726 J=0.00632824 T=-0.00330622 observed_vs_shuffle=+0.00498721 zero_fill=-0.00162811
+6 excluded too few dates, no variation 308 607 max identity and direct errors 4.4e-16 5.6e-16
+seventh windows=1331 days=14 scored=416 days=14 gain=+0.04744891 J=0.01013027 T=+0.01513213 observed_vs_shuffle=+0.04244705 zero_fill=+0.01173383
+nonpositive mass 1008876797197727 11112006825558016 share 0.09079159265
+2.5% and 97.5% quantiles, numerator ranges over 1400000000000000
+-3870796381815 -3870796381791 about -0.0027648546
+32835586927355 32835586927378 about +0.0234539907
+choose rows, altered-day rows, groups 3148 68 190
+older seven excluded too few dates, no variation 291 602 max identity and direct errors 5.6e-16 5.6e-16
+older seven windows=1335 days=14 scored=442 days=14 gain=+0.01041643 J=0.00115062 T=-0.00000000 observed_vs_shuffle=+0.01156705 zero_fill=+0.00327539
+days with >=5 12 largest eligible / scored shares 0.460674 0.522624
+gain range, omissions, bootstrap -0.01560802 +0.08996915 +0.00429699 +0.01241831 -0.00001193 +0.02485256
+support True thresholds False signs + 0 - 9 0 5
+0 excluded too few dates, no variation 291 602 max identity and direct errors 3.3e-16 5.6e-16
+first windows=1335 days=14 scored=442 days=14 gain=+0.00119448 J=0.00763640 T=-0.00589078 observed_vs_shuffle=+0.01472166 zero_fill=+0.00069798
+6 excluded too few dates, no variation 291 602 max identity and direct errors 4.4e-16 5.6e-16
+seventh windows=1335 days=14 scored=442 days=14 gain=+0.04186682 J=0.01046351 T=+0.00810519 observed_vs_shuffle=+0.04422514 zero_fill=+0.01125440
+nonpositive mass 302421950203258 11112006825558016 share 0.02721578154
+2.5% and 97.5% quantiles, numerator ranges over 1400000000000000
+-185618329584 -185618329558 about -0.0001325845
+35023141201730 35023141201756 about +0.0250165294
+original to end
+older seven altered-day counts, common, lost, added, revised 9 3 413 21 0 29
+G old, new, test, fit, eligibility, only test, only other days +0.006717404 +0.008581982 +0.001955293 -0.000529192 +0.000438477 +0.008672697 +0.006626689
+vs shuffled old, new, test, fit, eligibility, only test, only other days +0.007778555 +0.009590394 +0.001961267 -0.000557217 +0.000407789 +0.009739822 +0.007629128
+first altered-day counts, common, lost, added, revised 9 3 413 21 0 29
+G old, new, test, fit, eligibility, only test, only other days -0.003609169 -0.004647259 -0.000786630 -0.001101246 +0.000849786 -0.004395798 -0.003860629
+vs shuffled old, new, test, fit, eligibility, only test, only other days +0.005801244 +0.004987206 +0.000065061 -0.001360768 +0.000481669 +0.005866305 +0.004922145
+seventh altered-day counts, common, lost, added, revised 9 3 413 21 0 29
+G old, new, test, fit, eligibility, only test, only other days +0.040707257 +0.047448914 +0.009570619 -0.000405149 -0.002423814 +0.050277876 +0.037878295
+vs shuffled old, new, test, fit, eligibility, only test, only other days +0.040280502 +0.042447045 +0.004070777 -0.000802606 -0.001101628 +0.044351279 +0.038376268
+end to choose
+older seven altered-day counts, common, lost, added, revised 3 5 406 7 31 32
+G old, new, test, fit, eligibility, only test, only other days +0.008581982 +0.010416427 +0.000296314 +0.000588395 +0.000949736 +0.008878296 +0.010120113
+vs shuffled old, new, test, fit, eligibility, only test, only other days +0.009590394 +0.011567051 +0.000281513 +0.000747793 +0.000947350 +0.009871907 +0.011285538
+first altered-day counts, common, lost, added, revised 3 5 406 7 31 32
+G old, new, test, fit, eligibility, only test, only other days -0.004647259 +0.001194479 +0.002562796 +0.000715887 +0.002563056 -0.002084463 -0.001368317
+vs shuffled old, new, test, fit, eligibility, only test, only other days +0.004987206 +0.014721660 +0.006632184 +0.002510240 +0.000592030 +0.011619390 +0.008089477
+seventh altered-day counts, common, lost, added, revised 3 5 406 7 31 32
+G old, new, test, fit, eligibility, only test, only other days +0.047448914 +0.041866817 -0.004907905 -0.000872175 +0.000197984 +0.042541008 +0.046774723
+vs shuffled old, new, test, fit, eligibility, only test, only other days +0.042447045 +0.044225141 +0.000276748 +0.000267132 +0.001234215 +0.042723794 +0.043948392

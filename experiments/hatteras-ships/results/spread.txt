@@ -1,0 +1,2 @@
+HAT2018-381, degrees a minute: the 65 real pairs drift by 0.95 (root mean square), 0.56 in the middle, error 0.25
+strangers 0.91, 95% of seasons 0.75 to 1.07, 0.45 in the middle, 95% of seasons 0.37 to 0.58, error 0.28

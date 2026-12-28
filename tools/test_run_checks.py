@@ -23,7 +23,9 @@ def main() -> None:
     ls = run([sys.executable, "-I", str(TOOL), "--list"])
     assert ls.returncode == 0
     for expected in (
+        "tools/check_guide_numbers.py --accepted --note-numbers",
         "tools/test_affected.py",
+        "tools/test_check_guide_numbers.py",
         "tools/test_check_skill_sources.py",
         "tools/test_cutoff_check.py",
         "tools/test_ledger_pilot.py",
@@ -56,6 +58,23 @@ def main() -> None:
         (tdir / "check_whale_guides.py").write_text("import sys; sys.exit(3)\n", encoding="utf-8")
         fail = run([sys.executable, "-I", str(TOOL), "--root", tmp2, "--only", "check_whale_guides"])
         assert fail.returncode == 1 and "FAIL" in fail.stderr and "0/1 curated offline checks passed" in fail.stdout
+
+    # 5. An entry with arguments passes them on. Lines of a passing check that begin with "NOTE: "
+    #    are repeated under its PASS line, its other lines are not, and the run still passes.
+    with tempfile.TemporaryDirectory() as tmp3:
+        tdir = Path(tmp3) / "tools"
+        tdir.mkdir()
+        (tdir / "check_guide_numbers.py").write_text(
+            "import sys\nprint('a line of the report')\nprint('NOTE: got ' + ' '.join(sys.argv[1:]))\nprint('  NOTE: not at the start')\n",
+            encoding="utf-8")
+        noted = run([sys.executable, "-I", str(TOOL), "--root", tmp3, "--only", "check_guide_numbers.py --accepted"])
+        assert noted.returncode == 0 and "1/1 curated offline checks passed" in noted.stdout, f"{noted.stdout} {noted.stderr}"
+        assert "tools/check_guide_numbers.py --accepted --note-numbers\n      NOTE: got --accepted --note-numbers\n" in noted.stdout, noted.stdout
+        assert "a line of the report" not in noted.stdout and "not at the start" not in noted.stdout, noted.stdout
+        # A failing check with arguments is reported whole, as any failing check.
+        (tdir / "check_guide_numbers.py").write_text("import sys\nprint('NOTE: a note')\nprint('the report')\nsys.exit(1)\n", encoding="utf-8")
+        failed = run([sys.executable, "-I", str(TOOL), "--root", tmp3, "--only", "check_guide_numbers.py --accepted"])
+        assert failed.returncode == 1 and "the report" in failed.stderr and "0/1 curated offline checks passed" in failed.stdout, f"{failed.stdout} {failed.stderr}"
 
     print("All run_checks tests passed.")
 

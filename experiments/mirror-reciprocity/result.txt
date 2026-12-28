@@ -1,0 +1,48 @@
+grid 244 parallel vx=0 34
+schedule radius panel | step reciprocal parallelism union extra_over_step extra_reciprocal_only extra_parallelism_only unsafe_union vx0_union
+full 0 side | 0 0 0 0 0 0 0 0 0
+full 0 surface | 0 0 0 0 0 0 0 0 0
+full 0 pair | 244 244 244 244 0 0 0 244 34
+full 0 parallel | 0 210 0 210 210 210 0 210 0
+full 5 side | 0 0 0 0 0 0 0 244 0
+full 5 surface | 0 0 0 0 0 0 0 244 0
+full 5 pair | 238 209 244 244 6 0 0 244 34
+full 5 parallel | 0 210 0 210 210 210 0 244 0
+full 25 side | 0 0 0 0 0 0 0 244 0
+full 25 surface | 0 0 0 0 0 0 0 244 0
+full 25 pair | 55 128 196 219 164 20 62 244 27
+full 25 parallel | 0 184 0 184 184 184 0 244 0
+full 50 side | 0 0 0 0 0 0 0 244 0
+full 50 surface | 0 0 0 0 0 0 0 244 0
+full 50 pair | 6 53 112 143 137 27 87 244 14
+full 50 parallel | 0 126 0 126 126 126 0 244 0
+full 100 side | 0 0 0 0 0 0 0 244 0
+full 100 surface | 0 0 0 0 0 0 0 244 0
+full 100 pair | 0 6 32 37 37 5 31 244 3
+full 100 parallel | 0 43 0 43 43 43 0 244 0
+alt 0 side | 0 0 0 0 0 0 0 0 0
+alt 0 surface | 0 0 0 0 0 0 0 0 0
+alt 0 pair | 244 244 244 244 0 0 0 244 34
+alt 0 parallel | 0 210 0 210 210 210 0 210 0
+alt 5 side | 0 0 0 0 0 0 0 244 0
+alt 5 surface | 0 0 0 0 0 0 0 244 0
+alt 5 pair | 219 207 244 244 25 0 0 244 34
+primary holds []
+primary equal-speed held / eligible 0 0
+alt 5 parallel | 0 210 0 210 210 210 0 244 0
+alt 25 side | 0 0 0 0 0 0 0 244 0
+alt 25 surface | 0 0 0 0 0 0 0 244 0
+alt 25 pair | 3 52 119 151 148 31 97 244 15
+alt 25 parallel | 0 126 0 126 126 126 0 244 0
+alt 50 side | 0 0 0 0 0 0 0 244 0
+alt 50 surface | 0 0 0 0 0 0 0 244 0
+alt 50 pair | 0 8 38 46 46 8 38 244 4
+alt 50 parallel | 0 56 0 56 56 56 0 244 0
+alt 100 side | 0 0 0 0 0 0 0 244 0
+alt 100 surface | 0 0 0 0 0 0 0 244 0
+alt 100 pair | 0 0 0 0 0 0 0 244 0
+alt 100 parallel | 0 3 0 3 3 3 0 244 0
+side accelerating allowance m/s^2 0 rejections 244
+side accelerating allowance m/s^2 0.1 rejections 0
+vectors of three flags verified 20008
+primary passed True

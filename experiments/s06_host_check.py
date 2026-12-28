@@ -12,7 +12,9 @@ version 2) without one. This script:
    SHA-256 equals both the catalogue hash and the pin here.
 
 Exits with an error if any pin differs from the catalogue or any download
-differs. Standard library only.
+differs. Use a full checkout for a repository-wide result. A partial scan
+can miss conflicting pins even when all catalogue names appear.
+Standard library only.
 
     python3 experiments/s06_host_check.py
     python3 experiments/s06_host_check.py --out ../s06 --download sw15_061cprh10.mat sw16_115aprh10.mat
@@ -22,6 +24,7 @@ import argparse
 import json
 import re
 import subprocess
+import sys
 from hashlib import sha256
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -31,6 +34,69 @@ HOST = "https://elsevier.digitalcommonsdata.com"
 CATALOG = HOST + "/public-api/datasets/msvscjgtfp/files?folder_id=root&version=2"
 FILE = HOST + "/public-files/datasets/msvscjgtfp/files/{}/file_downloaded"
 HEX = re.compile(r"\b[0-9a-f]{64}\b")
+SOURCE_LINK = re.compile(r"\[S[A-Z0-9]+\]\((?:(?:\.\./)*SOURCES\.md)?#s[a-z0-9-]+\)")
+# Capture the basename even for paths outside the catalogue. Their hashes
+# must not fall through to the nearest sensor on the same line.
+FILE_LABEL = re.compile(
+    r"""([\w.-]+\.[\w-]+)['"`]?(?:\s*[:=]\s*|[, (]+SHA-?256(?: is)?[: ]+)['"`]?$""",
+    re.I,
+)
+MANIFEST_LABEL = re.compile(
+    r"(?:\b(?:digest|hash|SHA-?256) of (?:the )?manifest|"
+    r"(?:\bmanifest|\.sha256[`)\]]*),? (?:whose )?(?:digest|hash|SHA-?256))"
+    r"(?: is)?[: ]+`?$", re.I,
+)
+LIST_SEPARATOR = re.compile(r"`?\s*(?:,\s*(?:and\s+)?|and\s+)`?")
+
+
+def item_lists(line, items):
+    """Group consecutive names or digests connected by commas or 'and'."""
+    group = []
+    for item in items:
+        if group and not LIST_SEPARATOR.fullmatch(line[group[-1].end():item.start()]):
+            if len(group) > 1:
+                yield group
+            group = []
+        group.append(item)
+    if len(group) > 1:
+        yield group
+
+
+def associations(line, name_re):
+    """Use explicit labels first. Keep separate mentions, even for repeated keys."""
+    hashes = list(HEX.finditer(line))
+    if not hashes:
+        return
+    hits = list(name_re.finditer(line))
+    if not hits:
+        return
+    # "A and B, SHA-256 H1 and H2" pairs by position. Never zip away
+    # an extra digest, which could represent a conflicting pin.
+    ordered = {}
+    for names in item_lists(line, hits):
+        for digests in item_lists(line, hashes):
+            label = line[names[-1].end():digests[0].start()]
+            if len(names) == len(digests) and re.fullmatch(r"`?[, ]+SHA-?256[: ]+`?", label, re.I):
+                ordered.update(zip(digests, names, strict=True))
+    for h in hashes:
+        if h in ordered:
+            yield ordered[h].group(), h.group()
+            continue
+        pos = h.start()
+        prefix = line[max(0, pos - 200):pos]
+        if MANIFEST_LABEL.search(prefix):
+            continue
+        label = FILE_LABEL.search(prefix)
+        if label:
+            yield label[1], h.group()
+            continue
+
+        def distance(hit):
+            return min(abs(pos - hit.start()), abs(pos - hit.end()))
+
+        near = min(hits, key=distance)
+        if distance(near) <= 200:
+            yield near.group(), h.group()
 
 
 def get(url):
@@ -41,37 +107,33 @@ def get(url):
 def pins(names):
     """Map file name -> set of SHA-256 values pinned for it in tracked text files.
 
-    On each line, every SHA-256 is assigned to the nearest catalogue file name
-    on that line (manifests have one name and one hash per line; prose lines
-    may name several files, each next to its own hash). A hash more than 200
-    characters from any catalogue name is ignored: on long rows it belongs to
-    another source.
+    A Markdown source citation starts a new search region. For unlabelled
+    hashes use the nearest catalogue name within 200 characters on that line.
     """
     found = {n: set() for n in names}
     name_re = re.compile("|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)))
     files = subprocess.run(
-        ["git", "-C", str(ROOT), "ls-files"], capture_output=True, text=True, check=True
-    ).stdout.splitlines()
+        ["git", "-C", str(ROOT), "ls-files", "-z"], capture_output=True, encoding="utf8", check=True
+    ).stdout.split("\0")
+    skipped = 0
     for f in files:
         p = ROOT / f
         if p.suffix not in {".md", ".sha256", ".py", ".txt", ".csv", ".tsv", ".json"}:
             continue
         try:
-            text = p.read_text(errors="ignore")
+            text = p.read_text(encoding="utf8", errors="ignore")
         except OSError:
+            skipped += 1
             continue
+        if p.suffix == ".md":
+            # A single ledger row can cite several datasets with separate hashes.
+            text = SOURCE_LINK.sub("\n", text)
         for line in text.splitlines():
-            hashes = [(m.start(), m.group()) for m in HEX.finditer(line)]
-            if not hashes:
-                continue
-            hits = [(m.start(), m.end(), m.group()) for m in name_re.finditer(line)]
-            if not hits:
-                continue
-            for pos, h in hashes:
-                dist = lambda t: min(abs(pos - t[0]), abs(pos - t[1]))
-                near = min(hits, key=dist)
-                if dist(near) <= 200:
-                    found[near[2]].add(h)
+            for name, digest in associations(line, name_re):
+                if name in found:
+                    found[name].add(digest)
+    if skipped:
+        print(f"Partial scan: could not read {skipped} tracked text files.", file=sys.stderr)
     return found
 
 

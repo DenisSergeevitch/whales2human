@@ -1,0 +1,28 @@
+20220812T180110Z 18228 30 separating directions, original min max 2 2 2
+excluded ticks, normal:gap in each frame 2943049 2943198 108:0.00911826 58:0.00968031
+excluded ticks, normal:gap in each frame 3603561 3603694 133:0.01667783 85:0.01640796
+excluded ticks, normal:gap in each frame 3703558 3703693 142:0.01679563 90:0.01638354
+20220901T100110Z 26568 -122 separating directions, original min max -1 -1 2
+20220901T100110Z 26568 -122 before/after, then paired, across rounding [(6, 5, 4, 5)]
+tilt_deg max_deg max_ms depth_m range_m 9.43320 1.25990 1.25993 232.38095 7406.09658
+tilt_deg max_deg max_ms depth_m range_m 3.54588 1.98400 1.98400 232.38095 8263.70492
+Minimum timing allowance, ms 1.09375 ticks [[3977681, 3977859], [4052671, 4052814]]
+20220901T100110Z 26568 -122 before/after, then paired, across rounding [(6, 5, 4, 5)]
+tilt_deg max_deg max_ms depth_m range_m 3.79570 1.89999 1.09375 236.89320 7675.38972
+20240708T132124Z 15351 -18 separating directions, original min max -1 -1 -1
+excluded ticks, normal:gap in each frame 1964494 1964837 92:0.01609781 89:0.00557776
+excluded ticks, normal:gap in each frame 1978728 1979071 88:0.01516733 98:0.00426526
+20240818T130124Z 33099 -153 separating directions, original min max -1 -1 2
+20240818T130124Z 33099 -153 before/after, then paired, across rounding [(9, 8, 7, 8)]
+tilt_deg max_deg max_ms depth_m range_m 10.49836 1.40179 1.40182 39.09302 1556.06722
+tilt_deg max_deg max_ms depth_m range_m 1.74065 1.98400 1.98400 227.61905 9892.10274
+Minimum timing allowance, ms 0.125 ticks [[4618882, 4619014], [4997791, 4997919]]
+20240818T130124Z 33099 -153 before/after, then paired, across rounding [(9, 8, 7, 8)]
+tilt_deg max_deg max_ms depth_m range_m 2.61888 1.89999 0.12500 232.03883 9094.58567
+20240901T020124Z 31688 -63 separating directions, original min max -1 -1 0
+excluded ticks, normal:gap in each frame 4603334 4603546 71:0.01315343 101:0.01559024
+Strict rows, primary deletions, any disjoint, primary matched, with other released partners
+2022 139125 15671 14568 14543 14620
+2024 109847 19501 17658 17591 17720
+both 248972 35172 32226 32134 32340
+Candidates, ruled out, constructed 5 3 2

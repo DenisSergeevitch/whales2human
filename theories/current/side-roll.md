@@ -98,3 +98,17 @@ samples. It agreed on all 76 rows. New synchronized encounters with
 localized callers, both rhythms and enough initially level wearers to
 meet the [support gates](../../experiments/side-roll-plan.md) could test
 this unchanged rule. These records cannot resolve it.
+
+## Would a misplaced zero change the paired result?
+
+28 December 2026 · @ormeilu with OpenAI Codex · [#4300](https://github.com/DenisSergeevitch/whales2human/pull/4300) · [Plan and replay](../../experiments/bank-zero/README.md).
+On these two reused dates, every constant roll offset that keeps the
+opening within the initial limits preserves the bank on 119a and the
+non-bank on 078a. Estimating level from the last 120 qualifying shallow
+seconds before each call instead removes **both** forecasts, including
+when each half supplies the estimate separately. Both earlier controls
+remain eligible. The [whole-frame sensitivity](../../experiments/posture-audit/decisions.csv)
+gave 7 banks in 71 development issues, still below ten. Neither
+comparison establishes that a tag slipped. To test the opening rule
+on new dates, verify the wearer's initial posture and track the mount
+relative to its body through the turn.

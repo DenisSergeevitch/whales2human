@@ -3,6 +3,7 @@
 from collections import Counter, defaultdict
 import itertools
 from pathlib import Path
+import runpy
 import sys
 import numpy as np
 from scipy.signal import butter, sosfiltfilt, resample_poly
@@ -15,8 +16,8 @@ from residual import predict, fraction
 from geometry import Placement, positions, assemble
 from pulses import period, flag
 
+READER = "6d3024d4c1286accfd717e5d11deb7fa92abad295d91fa4a39c1dba7f4b06c26"
 MAY = {
-    "inputs.sha256": "6669ad80142cec467dc2a51f1e66f4121cc177c2f696edfbd5130e50f9fabbbb",
     "may-audio.sha256": "79b905ad4ea01a7eb9f2bc1d3777592b3ef12242848f2f08089458058c8f8a86",
     "sensor-shape.sha256": "bf967176bb164c1a0a5417f8783483c2d13f7b7dca2a13dedde3c06201a6baac",
 }
@@ -24,7 +25,13 @@ SKIP = {"sw140b_Coda_" + str(i) for i in [19, 21, 26, 27]} | {"sw143a_Coda_8"}
 
 
 def may(root):
-    files = {}
+    # Pin only the 27 worksheet rows. Other studies can extend inputs.sha256.
+    helper = PARENT / "burst_input.py"
+    verify(helper, READER)
+    api = runpy.run_path(str(helper))
+    names = {f"S04/{f}.xls" for f in api["FILES"]}
+    rows = api["manifest"]("inputs.sha256", names, api["BASE"])
+    files = {Path(name).name: h for name, h in rows.items()}
     for manifest, digest in MAY.items():
         f = PARENT / manifest
         verify(f, digest)

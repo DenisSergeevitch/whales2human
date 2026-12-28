@@ -1,0 +1,51 @@
+flags 457
+onset change sw061b 875 simultaneous A [876]
+onset change sw090a 1966 simultaneous A [1967]
+onset change sw100b 2982 simultaneous A [2983]
+onset change sw100b 3000 simultaneous A [3001]
+eligibility Counter({'start': 959, 'flagged': 363, 'unknown role': 157, 'empty': 50, 'censored': 43, 'blocked': 6, 'incomplete': 2})
+prefix failures: tag, B origin/start lines, t, (A line, visible, total, age, wait to next) 2 [('sw061b', 174, 176, 7182.5412, (175, 5, 10, 0.4615732, 0.2144297)), ('sw106a', 3227, 3229, 10009.9343, (3228, 9, 23, 0.4657442, 0.2493239))]
+events, risk entries, cue events, equal choices 959 100565 262.0 135.90308219013554
+design 0 to 1 changes (on, end, older ends, older starts, own) events [4 0 0 0 0] any 4 all [4 0 0 0 0] any 4
+design 1 to 2 changes (on, end, older ends, older starts, own) events [ 0 67 62  0  0] any 124 all [   0 5020 6533    0    0] any 11353
+design 0 to 2 changes (on, end, older ends, older starts, own) events [ 4 67 62  0  0] any 128 all [   4 5020 6533    0    0] any 11357
+original omitted None beta 0.931411621223286 HR 2.5380894709781097
+ jackknife HR interval [2.24461033 2.86994053]
+ positive dates with >=10 events 11 / 12
+ LODO gain 0.06543155913265399 equal date 0.07102843178183176 positive folds 13 / 14 events +/-/tie 341 608 10
+ test-only 250 ms gain 0.06517801589329722
+strict omitted None beta 0.9080756849662939 HR 2.4795465109449366
+ jackknife HR interval [2.20524668 2.78796516]
+ positive dates with >=10 events 10 / 12
+ LODO gain 0.061881414975778835 equal date 0.0675781155609735 positive folds 12 / 14 events +/-/tie 337 612 10
+250 ms omitted None beta 0.9343485467327218 HR 2.545554607599847
+ jackknife HR interval [2.28979673 2.82987925]
+ positive dates with >=10 events 11 / 12
+ LODO gain 0.06288154124480251 equal date 0.06580391154674622 positive folds 13 / 14 events +/-/tie 330 619 10
+10 s earlier omitted None beta 0.07036926858332791 HR 1.0729042979631427
+ jackknife HR interval [0.86073906 1.33736656]
+ positive dates with >=10 events 3 / 12
+ LODO gain -0.0008904332598510335 equal date -0.0029020172689798447 positive folds 3 / 14 events +/-/tie 219 730 10
+date events original strict 250ms shifted
+2014-04-16 73 0.071167342 0.070243854 0.077862378 -0.002658708
+2014-04-24 23 -0.071524243 -0.069351599 -0.082049256 0.001526391
+2014-04-29 2 0.002304244 0.002247571 0.002389482 -0.000269483
+2015-03-02 378 0.086919443 0.084285311 0.084410617 0.000027433
+2015-03-19 60 0.010570040 0.011426330 0.016481223 -0.001327715
+2015-03-26 184 0.027309102 0.028478052 0.030338892 0.000595844
+2015-03-31 59 0.007444061 -0.004194680 0.007485542 -0.001151754
+2015-04-01 21 0.186525554 0.183626838 0.193662663 -0.010265498
+2015-04-07 13 0.209046394 0.205726319 0.198051214 -0.010512350
+2015-04-10 67 0.086941255 0.060442537 0.057441472 -0.002743783
+2016-04-12 40 0.089778590 0.088774099 0.084370352 -0.000582913
+2016-04-24 6 0.046825491 0.046254211 0.037384880 -0.010632857
+2016-05-12 18 0.097370069 0.096132619 0.097015177 -0.001373517
+2016-05-13 15 0.143720701 0.142002157 0.116410127 -0.001259334
+250 ms omitted 2015-03-02 beta 0.9333265726963802 HR 2.5429544457580437
+ jackknife HR interval [1.99957936 3.23398883]
+ positive dates with >=10 events 10 / 11
+ LODO gain 0.04672573095687321 equal date 0.06122843456226676 positive folds 12 / 13 events +/-/tie 185 386 10
+10 s earlier omitted 2015-03-02 beta 0.10445695920778116 HR 1.1101076129268508
+ jackknife HR interval [0.70240492 1.75445654]
+ positive dates with >=10 events 2 / 11
+ LODO gain -0.0038024727074269255 equal date -0.005865536599782636 positive folds 2 / 13 events +/-/tie 151 420 10

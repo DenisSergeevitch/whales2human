@@ -1,0 +1,10 @@
+r 2 budgets 5 6 policies 3
+one word difference -1/1087163596800000
+full budget total variation 1/4147200000
+windows necessary for both errors <= 5% 170389332997665561
+if even is misread as adjacent, single level -12007/96000
+r 3 budgets 9 10 policies 3
+one word difference -567/17179869184000000000000000000
+full budget total variation 567/16000000000000000000
+windows necessary for both errors <= 5% 418765832698098416326530612245
+if even is misread as adjacent, single level -100021/800000

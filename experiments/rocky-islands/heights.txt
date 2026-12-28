@@ -1,0 +1,24 @@
+height in m     10.0   11.0   12.0   12.5   13.0   13.5   14.0   14.5   15.0   16.0   17.0
+Kauai              3      3      3      3      3      3      3      3      2      2      2   2 whales
+Kona              56     56     57     57     57     59     59     59     59     59     59   13 whales
+PHR A             51     52     51     51     51     51     51     51     51     51     51   16 whales
+PHR B south      145    150    159    159    163    172    172    172    172    172    172   29 whales
+Saipan           168    168    176    176    176    176    181    181    181    181    181   39 whales
+Wake east         54     54     56     59     67     67     66     66     66     66     61   33 whales
+Wake west          3      3      3      3      3      3      3      3      3      3      3   3 whales
+all places       480    486    506    509    521    532    536    536    536    536    531   135 whales
+
+Latest echo that was followed, with 17 m allowed, the three latest whales of each recorder, in ms
+hawaii_k_22   18.3, 12.4, 10.2   11 whales
+hawaii_k_28   15.2   1 whales
+hawaii_k_29   6.4   1 whales
+kauai_a_05    5.6   1 whales
+phr_a_01      18.8, 13.8, 13.3   10 whales
+phr_a_02      5.1   1 whales
+phr_b_15      19.2, 18.5, 18.3   29 whales
+saipan_a_03   16.0, 11.1, 10.0   12 whales
+saipan_a_05   13.4, 12.6, 9.1   8 whales
+saipan_a_06   19.3, 9.0, 8.0   6 whales
+saipan_a_07   16.4, 13.7, 13.1   7 whales
+wake_s_01     8.6   1 whales
+wake_s_04     17.8, 17.0, 16.8   15 whales

@@ -1,0 +1,23 @@
+unchanged windows 183
+exact min/max displacement 0.121229005 0.127796502
+conservative upper min/max displacement 0.121229051 0.127796518
+largest enclosure excess 0.0000000458
+groups supported 6 max amplitude 10.78101909
+grid 4096 fourth group, grid index starting at zero, lower, upper
+original 4060 0.445244791 0.448001124 certified
+alternative 4061 0.321450132 0.324206464 certified
+both 4061 0.196563830 0.199320163 certified
+both omit 1 4061 0.196563830 0.199320163 certified
+both omit 2 2089 0.062551291 0.065307623 no guarantee
+both omit 3 4037 0.187176226 0.189932559 no guarantee
+both omit 4 2089 0.062551291 0.065307623 no guarantee
+both omit 5 2089 0.062551291 0.065307623 no guarantee
+both omit 6 2089 0.062551291 0.065307623 no guarantee
+two-sided group minima and group scores at grid witness
+1 0.0000000 0.1641279
+2 0.4504007 1.1267231
+3 0.0496850 0.1993202
+4 0.4874313 0.5963651
+5 0.8184881 1.2984005
+6 0.1899325 0.1990186
+two-sided curves matched sorted-input calculation to 1e-9

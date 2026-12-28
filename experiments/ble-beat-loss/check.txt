@@ -1,0 +1,14 @@
+AMAR384.20191101T210618Z file samples 1071244 1079995 1088002
+level dB 20.212378 19.237487 19.747943
+change peak background level -0.819965 +0.154925 -0.974891
+template anchor real early late 0.6424 0.2143 0.2675
+template flank real early late 0.8206 0.2612 0.3545
+AMAR705.20191101T205956Z file samples 6366677 6375425 6383432
+level dB 18.276591 17.974064 18.693410
+change peak background level -0.320080 -0.017552 -0.302527
+template anchor real early late 0.7489 0.2296 0.2954
+template flank real early late 0.8451 0.2850 0.3330
+verified 355 rows, means +0.110646 +0.104492 +0.107290
+distinct missed anchors, recovered peaks 35 12
+unique total single trend last reverse recoveries 284 26 18 18 19 7
+reused total single trend last reverse recoveries 71 11 7 6 6 6

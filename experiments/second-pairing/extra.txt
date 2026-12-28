@@ -1,0 +1,12 @@
+one-path synthetic costs 0.00000000 0.24868989
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+pairs clip=2 eligible=25 overlap=1 retained=22 blocks 5
+outside role started first 19
+isolated clip=3 eligible=101 retained=98 blocks 5
+eligible references 59 89 reference blocks 4 4
+subdivision assignments=2 centers=1900 edges=2 max_depth=2
+continuous listed=13 reversed=2 both=1 neither=6 unresolved=0
+fixed listed=0 reversed=0 both=22 neither=0 edge=0 chronological unique 0 criterion False
+cosine listed=0 reversed=2 both=4 neither=16 edge=0 chronological unique 1 criterion False
+quarter listed=0 reversed=12 both=9 neither=1 edge=0 chronological unique 0 criterion False
+linear listed=3 reversed=2 both=15 neither=2 edge=0 chronological unique 3 criterion False

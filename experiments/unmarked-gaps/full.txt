@@ -1,0 +1,3 @@
+all four joint coefficients agree for each reported time 1 through 12
+true lambda -3/10 2/15 rho 5/12 mu 2 k 4/69 gX 32/575
+m c2 c3 t 24/5 512/2737575 2048/188892675 -1048576/499621125375 chi 78/25 common-mean reading -3/10

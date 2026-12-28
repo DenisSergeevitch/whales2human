@@ -95,7 +95,13 @@ def main(root,result):
             for k,X,L in subset:g[k[1]].append((X,L))
             dest=original['test'] if yy is None else original['seasons'][str(yy)]
             assert len(subset)==dest['pairs'] and len(g)==dest['weeks']
+            if yy is None and (len(subset) < 50 or len(g) < 12):
+                if original['verdict'] != ['INCONCLUSIVE_COVERAGE'] * 5:
+                    raise ValueError(f"{mode}: verdict contradicts the coverage rule")
             if g:
+                reported = sorted((w['week'], w['n']) for w in dest['weekly'])
+                if reported != sorted((week, len(rows)) for week, rows in g.items()):
+                    raise ValueError(f"{mode} {yy}: weekly counts do not match cases")
                 wx=[avg(X for X,L in v) for v in g.values()]; wl=[avg(L for X,L in v) for v in g.values()]
                 assert close(avg(wx),dest['effect']) and close(avg(wl),dest['lead'])
                 for w in dest['weekly']:

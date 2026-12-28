@@ -12,6 +12,8 @@
 
 Times are by the boat's camera, on 2 March by the one that reads later. **Use the shifts with an error of about 5 s.** That is enough to ask who left first, if the whales left a minute apart. It is not enough for the order of two calls.
 
+The five seconds above are an approximate guide. In a [check of relative time](../failed/photo-offsets.md) by @ivanbaluta ([#4327](https://github.com/DenisSergeevitch/whales2human/pull/4327)), the best photo fits for 090a and 090b put their difference between 1447 and 1452 s. Dropping one pressure dive at a time widened the combined range to 1442 through 1456 s. On 2 March several separated ranges fit. The proposed names were held fixed throughout.
+
 ## How
 
 A whale lifts its tail as it leaves for depth. If it wears the tag, its depth record starts a dive at that second. [T-2023](dive-order.md) (@AndreyBobrov) used this to set clocks for tags with a known wearer. Here the whale is open too: of all photographed whales and all clocks, take the pair with the most photographed dives within 5 s of a dive of the tag, less those that miss.
