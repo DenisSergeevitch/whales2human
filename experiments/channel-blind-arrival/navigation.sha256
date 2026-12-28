@@ -1,0 +1,5 @@
+# SHA-256 of local packed Rec-A,Rec-C,Rec-D x,y,z float64 navigation arrays
+# Twelve columns become nine in recorder order A,C,D and axis order x,y,z.
+3f91aad2b50772c68dd9992b5033fa1d97feedefa8fa2417ae694e921099eb76  2023-12-11--22-17-30--02-03-33.hdf5.acd.f64
+d656331ec5761326a89b166be68ea0bf46303637b0af9c1fdb2d55235aafdea0  2023-12-18--10-18-00--00-35-00.hdf5.acd.f64
+42bb2ce28972f310e1adee034878c4939f12fe9d1f4dcd57dc2bd4c3859b05d0  2023-12-19--00-09-19--00-56-20.hdf5.acd.f64
