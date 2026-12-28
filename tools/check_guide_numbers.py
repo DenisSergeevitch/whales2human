@@ -12,8 +12,11 @@ Usage, from the repository root:
     python3 -I tools/check_guide_numbers.py --all           # also list rounded and unlinked numbers and links not read
     python3 -I tools/check_guide_numbers.py --strict        # exit 1 if anything is not found
     python3 -I tools/check_guide_numbers.py --chance        # how much is a found number worth?
+    python3 -I tools/check_guide_numbers.py --accepted      # leave out the numbers a reader has sorted; exit 1 for a new one
+    python3 -I tools/check_guide_numbers.py --accepted --note-numbers   # exit 1 only for a link that does not lead where it says
 
-Exit 2 means the tool could not start: a page that is no file here, or an index without pages.
+Exit 2 means the tool could not start: a page that is no file here, an index without pages,
+or a list of sorted numbers that cannot be read as one.
 
 A number that is found is on the linked page. The tool cannot tell whether it means
 the same thing there. See tools/guide-numbers.md for the rules and their limits.
@@ -23,6 +26,7 @@ from __future__ import annotations
 import argparse
 import csv
 import io
+import posixpath
 import re
 import sys
 from decimal import ROUND_HALF_EVEN, ROUND_HALF_UP, Decimal
@@ -34,6 +38,14 @@ MAX_BYTES = 5_000_000  # larger linked files are not read
 MAX_NUMBERS = 1000  # a file with more different numbers would confirm almost any number
 HINT_FILES = 3  # other files named beside a number that was not found
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+
+# The numbers that were not found and that a reader has sorted by hand, one row for each.
+# A row fits a number of the same guide, written the same, that was looked for on the same files.
+ACCEPTED = "tools/guide-numbers-accepted.csv"
+COLUMNS = ["guide", "number", "looked_on", "kind", "reason"]
+KINDS = ("computed", "elsewhere", "further", "outside", "word", "label", "own", "unsupported", "unsettled")
+OPEN_KINDS = ("unsupported", "unsettled")  # listed so that they are known, and printed on every run
+ABOUT_LIST = "tools/guide-numbers.md#the-accepted-list"
 
 # What became of a link. A broken link does not lead where it says. An unread one leads to
 # something that is there but holds no text to look numbers up in.
@@ -142,6 +154,17 @@ def unlisted(text: str):
         yield line, kind
 
 
+def one_line(name: str) -> str:
+    """A file name as it is printed. A line break in it, or another sign that does not print, is written
+    as its escape: a name could otherwise pass for a line of the tool, such as a NOTE."""
+    return "".join(c if c.isprintable() else c.encode("unicode_escape", "backslashreplace").decode("ascii") for c in name)
+
+
+def printed_path(path: Path, root: Path) -> str:
+    """A file as the report names it: its path from the root, or its name alone when it lies outside."""
+    return one_line(path.relative_to(root).as_posix() if path.is_relative_to(root) else path.name)
+
+
 def slug(heading: str) -> str:
     """The anchor GitHub gives a heading."""
     heading = LINK.sub(lambda m: m.group(1), heading)
@@ -238,7 +261,7 @@ def check_page(page: Path, sources: Sources) -> dict:
     """Look up the numbers of one guide. Returns counts and the findings, in page order."""
     root = sources.root
     page = page.resolve()
-    rel = lambda p: p.relative_to(root).as_posix() if p.is_relative_to(root) else p.name
+    rel = lambda p: printed_path(p, root)
     counts = dict.fromkeys(("lines", "looked_up", "exact", "rounded", "missing", "dates", "unlinked",
                             "links", "bad_links", "unread", "ledgers"), 0)
     findings: list[dict] = []
@@ -306,7 +329,8 @@ def check_page(page: Path, sources: Sources) -> dict:
                 continue
             counts["missing"] += 1
             missing.append({"line": lineno, "kind": "missing", "text": n["text"], "value": abs(n["value"]),
-                            "why": "not on " + ", ".join(rel(t) for t in targets), "hint": ""})
+                            "why": "not on " + ", ".join(rel(t) for t in targets), "hint": "",
+                            "files": [rel(t) for t in targets], "row": None})
             findings.append(missing[-1])
         # Where else the guide links a file with exactly this number. A file that holds more of
         # the numbers missing on this line comes first: it is the likelier source of the line.
@@ -384,6 +408,100 @@ def default_pages(root: Path) -> list[Path]:
     return pages
 
 
+def load_accepted(path: Path, name: str) -> list[dict]:
+    """The rows of the list of sorted numbers. A list that cannot be read as one stops the tool."""
+    if not path.is_file():
+        stop(f"{name}: no such list")
+    try:
+        # A byte order mark at the start is passed over. A quote that is not closed is a fault,
+        # not the start of a cell that swallows the rows after it.
+        with path.open(encoding="utf-8-sig", newline="") as handle:
+            # Rows are numbered as in the file, so an empty line counts although it is passed over.
+            table = [(at, row) for at, row in enumerate(csv.reader(handle, strict=True), 1) if row]
+    except (OSError, UnicodeDecodeError, csv.Error) as fault:
+        stop(f"{name}: cannot be read as a table: {fault}")
+    if not table or table[0][1] != COLUMNS:
+        stop(f"{name}: the first row must be {','.join(COLUMNS)}")
+    rows = []
+    for at, cells in table[1:]:
+        if len(cells) != len(COLUMNS):
+            stop(f"{name}, row {at}: {len(cells)} cells, not {len(COLUMNS)}")
+        if any(cell.splitlines() not in ([], [cell]) for cell in cells):
+            # A cell is printed in the report. A line break in it could pass for a line of the tool.
+            # splitlines() is how run_checks.py reads the report. It also breaks at U+2028, a form feed and others.
+            stop(f"{name}, row {at}: a line break inside a cell")
+        row = dict(zip(COLUMNS, (cell.strip() for cell in cells)))
+        empty = [column for column in COLUMNS if not row[column]]
+        if empty:
+            stop(f"{name}, row {at}: no {empty[0]}")
+        guide = row["guide"]
+        if guide != posixpath.normpath(guide) or guide.startswith(("/", "../")) or not guide.endswith(".md"):
+            # One spelling only, or a row would fit nothing without a word about it.
+            stop(f"{name}, row {at}: guide {guide!r} is not the plain path of a .md page from the repository root")
+        read = numbers(row["number"])
+        if len(read) != 1 or read[0]["text"] != plain(row["number"]):
+            stop(f"{name}, row {at}: {row['number']!r} is not one number as the tool prints it")
+        if row["kind"] not in KINDS:
+            stop(f"{name}, row {at}: kind {row['kind']!r} is none of {', '.join(KINDS)}")
+        files = frozenset(part.strip() for part in row["looked_on"].split(",") if part.strip())
+        rows.append({**row, "number": read[0]["text"], "files": files, "row": at, "used": False})
+    return rows
+
+
+def sort_missing(results: list[dict], rows: list[dict]) -> None:
+    """Give each number that was not found its row of the list, if one is left for it.
+
+    Each row is used once, so a number that a line holds twice needs two rows.
+    Rows that are alike stand for one another: it does not matter which of them a number takes.
+    """
+    for result in results:
+        for f in result["findings"]:
+            if f["kind"] != "missing":
+                continue
+            key = (result["page"], f["text"], frozenset(f["files"]))
+            f["row"] = next((row for row in rows if not row["used"] and (row["guide"], row["number"], row["files"]) == key), None)
+            if f["row"]:
+                f["row"]["used"] = True
+
+
+def why_stale(row: dict, missing: list[tuple[str, dict]], gone: set[str]) -> str:
+    """Why a row of the list fits no number, so that a reader knows whether to correct it or to remove it."""
+    if row["guide"] in gone:
+        return "the guide is no file here"
+    same = [f for page, f in missing if (page, f["text"]) == (row["guide"], row["number"])]
+    free = next((f for f in same if not f["row"]), None)
+    if free:
+        return f"on line {free['line']} it is missing on other files, {', '.join(free['files'])}: correct looked_on"
+    if same:
+        return "each such number that is missing there has another row"
+    return "no such number is missing there now"
+
+
+def few(items: list[str]) -> str:
+    """The first three of a list for a note, and how many are left out."""
+    return "; ".join(items[:3]) + (f" and {len(items) - 3} more" if len(items) > 3 else "")
+
+
+def report_accepted(result: dict, show_all: bool) -> str:
+    """What is open on one guide once the sorted numbers are left out."""
+    c = result["counts"]
+    missing = [f for f in result["findings"] if f["kind"] == "missing"]
+    listed = [f["row"]["kind"] for f in missing if f["row"]]
+    kinds = ", ".join(f"{listed.count(kind)} {kind}" for kind in KINDS if kind in listed)
+    out = [result["page"],
+           f"  {len(missing)} numbers not found: {len(listed)} on the list{f' ({kinds})' if kinds else ''}, {len(missing) - len(listed)} not on it",
+           f"  {c['links']} links to files and folders here: {c['bad_links']} do not lead where they say"]
+    for f in result["findings"]:
+        if f["kind"] == "link":
+            out.append(f"  line {f['line']}: link {f['text']}: {f['why']}")
+        elif f["kind"] == "missing" and not f["row"]:
+            hint = f"  (but on {f['hint']})" if f["hint"] else ""
+            out.append(f"  line {f['line']}: {f['text']} {f['why']}{hint}: not on the list")
+        elif f["kind"] == "missing" and (show_all or f["row"]["kind"] in OPEN_KINDS):
+            out.append(f"  line {f['line']}: {f['text']} {f['why']}: {f['row']['kind']}, row {f['row']['row']} of the list. {f['row']['reason']}")
+    return "\n".join(out)
+
+
 def report(result: dict, show_all: bool) -> str:
     c = result["counts"]
     out = [result["page"],
@@ -429,28 +547,87 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Look up each number of a question guide on the pages linked beside it. Read-only.")
     ap.add_argument("pages", nargs="*", type=Path, help="Guide pages. Default: the pages linked under 'Start with a question'.")
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1], help="Repository root.")
-    ap.add_argument("--all", action="store_true", help="Also list rounded numbers, numbers without a linked file and links that are not read.")
+    ap.add_argument("--all", action="store_true",
+                    help="Also list rounded numbers, numbers without a linked file and links that are not read. "
+                         "With --accepted: also each sorted number with its kind and its reason.")
     ap.add_argument("--chance", action="store_true", help="Also print how often a number is found on the wrong page or with its last digit raised by one.")
     ap.add_argument("--strict", action="store_true", help="Exit 1 if a number is not found or a link does not lead where it says.")
+    ap.add_argument("--accepted", action="store_true",
+                    help="Leave out the numbers that a reader has sorted by hand. Exit 1 if a number is not found and not on "
+                         "the list, or a link does not lead where it says. Without pages: the default ones and the guides of the list.")
+    ap.add_argument("--list", type=Path, default=None, metavar="CSV", help=f"With --accepted: the list. Default: {ACCEPTED}.")
+    ap.add_argument("--note-numbers", action="store_true",
+                    help="With --accepted: exit 1 only for a link that does not lead where it says. New numbers, numbers sorted as "
+                         f"{' or '.join(OPEN_KINDS)} and rows that fit nothing are named in lines that begin with NOTE, at most three in each.")
     args = ap.parse_args(argv)
+    if args.accepted and args.strict:
+        ap.error("--strict takes no list: leave out one of --strict and --accepted")
+    if not args.accepted and (args.list or args.note_numbers):
+        ap.error("--list and --note-numbers need --accepted")
 
     root = args.root.resolve()
-    pages = [p.resolve() for p in args.pages] or default_pages(root)
+    rows, gone = [], set()
+    if args.accepted:
+        at = (args.list or root / ACCEPTED).resolve()
+        name = printed_path(at, root)
+        rows = load_accepted(at, name)
+    pages = [p.resolve() for p in args.pages]
+    named = bool(pages)
+    if not named:
+        pages = default_pages(root)
+    for guide in dict.fromkeys(row["guide"] for row in rows):
+        listed = (root / guide).resolve()
+        if not listed.is_file() or not listed.is_relative_to(root):
+            gone.add(guide)  # its rows fit no number: said below
+        elif not named and listed not in pages:
+            pages.append(listed)
+    if args.accepted:
+        pages = list(dict.fromkeys(pages))  # a page named twice would use up its rows the first time
     sources = Sources(root)
-    open_items = 0
     results = []
     for page in pages:
         if not page.is_file() or not page.is_relative_to(root):
             print(f"{page}: not a file of this repository", file=sys.stderr)
             return 2
-        result = check_page(page, sources)
-        open_items += result["counts"]["missing"] + result["counts"]["bad_links"]
-        results.append(result)
-        print(report(result, args.all))
+        results.append(check_page(page, sources))
+        if not args.accepted:
+            print(report(results[-1], args.all))
+    if not args.accepted:
+        if args.chance:
+            print(report_chance(results, sources))
+        open_items = sum(result["counts"]["missing"] + result["counts"]["bad_links"] for result in results)
+        print(f"\n{len(pages)} pages, {open_items} numbers or links to look at by hand.")
+        return 1 if args.strict and open_items else 0
+
+    sort_missing(results, rows)
+    for result in results:
+        print(report_accepted(result, args.all))
     if args.chance:
         print(report_chance(results, sources))
-    print(f"\n{len(pages)} pages, {open_items} numbers or links to look at by hand.")
-    return 1 if args.strict and open_items else 0
+    checked = {result["page"] for result in results}
+    mine = [row for row in rows if row["guide"] in checked or row["guide"] in gone]
+    stale = [row for row in mine if not row["used"]]
+    missing = [(result["page"], f) for result in results for f in result["findings"] if f["kind"] == "missing"]
+    print(f"\n{name}\n  {len(mine)} rows for these pages: {len(mine) - len(stale)} fit a number that is not found, {len(stale)} fit none")
+    for row in stale:
+        print(f"  row {row['row']}: {row['guide']}: {row['number']} not on {row['looked_on']} ({row['kind']}): {why_stale(row, missing, gone)}")
+    new = [f"{page} line {f['line']}: {f['text']}" for page, f in missing if not f["row"]]
+    still_open = [f"{page} line {f['line']}: {f['text']}" for page, f in missing if f["row"] and f["row"]["kind"] in OPEN_KINDS]
+    bad_links = sum(result["counts"]["bad_links"] for result in results)
+    print(f"\n{len(pages)} pages: {bad_links} links that do not lead where they say, {len(new)} numbers not found and not on the list, "
+          f"{len(still_open)} on the list as {' or '.join(OPEN_KINDS)}, {len(stale)} rows of the list that fit no number.")
+    if args.note_numbers:
+        if new:
+            print(f"NOTE: {len(new)} numbers of the question guides are not found on a linked file and not on {name}: "
+                  f"{few(new)}. No fault by itself, see {ABOUT_LIST}")
+        if still_open:
+            print(f"NOTE: {len(still_open)} numbers of the question guides are on {name} as {' or '.join(OPEN_KINDS)}: "
+                  f"{few(still_open)}. See {ABOUT_LIST}")
+        if stale:
+            unfit = few([f"row {row['row']}, {row['number']} of {row['guide']}" for row in stale])
+            print(f"NOTE: {len(stale)} rows of {name} fit no number that is missing now: "
+                  f"{unfit}. See {ABOUT_LIST}")
+    return 1 if bad_links or (new and not args.note_numbers) else 0
 
 
 if __name__ == "__main__":

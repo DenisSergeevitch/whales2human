@@ -24,6 +24,35 @@ def fci(pair: list[float | None]) -> str:
     return f"[{pair[0]:+.6f}, {pair[1]:+.6f}]"
 
 
+def recount_note() -> str:
+    """Dated note of 27 December 2026, numbers from experiments/coda-copies-recount/numbers.json."""
+    path = Path(__file__).resolve().parents[1] / "coda-copies-recount" / "numbers.json"
+    runs = json.loads(path.read_text(encoding="utf-8"))["3182"]
+    new = runs["once"]
+
+    def part(name: str) -> str:
+        m, g = new[f"subsets/{name}/loss_mae_equal_date"], new[f"subsets/{name}/paired_gain"]
+        return (
+            f"`{name}` stays `{new[f'subsets/{name}/verdict']}` (error {f6(m['exact_form'])} vs {f6(m['count_only'])} and {f6(m['zero'])}, "
+            f"{fpct(g['pct_reduction_vs_count'])} / {fpct(g['pct_reduction_vs_zero'])}, "
+            f"95% CI {fci(new[f'subsets/{name}/date_bootstrap_ci95']['count_only_minus_exact'])} vs count-only, "
+            f"`p_null = {new[f'subsets/{name}/permutation_null/p_null']:.4f}`)"
+        )
+
+    lost = runs["all"]["subsets/S01_ALL/load_counts/rows"] - new["subsets/S01_ALL/load_counts/rows"]
+    day = new["posthoc/day_shuffle_exploratory/datasets/S01_ALL"]
+    circ = new["posthoc/circularity_random_centroids/datasets/S01_ALL"]
+    return (
+        "**Counted again on 27 December 2026, no verdict changes** ([#4056](https://github.com/DenisSergeevitch/whales2human/pull/4056), after the result was known). "
+        "\"Duplicate\" on this page means a row with exactly the same gaps. A coda that two tags recorded has slightly different gaps on each, so in `S01` it was counted twice. "
+        f"We left out {lost} such rows with the [list](../../tools/coda-pairs.md) of @lemonleks. {part('S01_ALL')}. {part('S01_CROSS_CLAN')}. "
+        f"The day-to-day variation in `S01` stays: {f6(day['true_days_mae_exact'])} on true days against {f6(day['shuffled_days_mae_exact_mean'])} on shuffled days, "
+        f"{day['n_shuffled_ge_true']} of {day['draws']} shuffles reach it. Labels made at random still pass in {circ['real_codas']['n_pass_5pct_and_p005']} of 20 and "
+        f"{circ['typeless_shuffled_icis']['n_pass_5pct_and_p005']} of 20 trials, so `CANNOT_TELL` stays too. `S782M` is not touched. "
+        "All numbers below are those of the first count. [Old and new side by side](../../experiments/coda-copies-recount/numbers.md)."
+    )
+
+
 def render(data: dict[str, Any]) -> str:
     s = data["subsets"]
     c80 = s["S782M_CLEAN_CONF80"]
@@ -115,6 +144,8 @@ def render(data: dict[str, Any]) -> str:
         "[independent check](../../experiments/coda-profile-transfer-cross-ocean/check.py) · "
         "[results](../../experiments/coda-profile-transfer-cross-ocean/results.json) · "
         "[replay](../../experiments/README.md#cross-ocean-within-coda-profile-transfer).",
+        "",
+        recount_note(),
         "",
         "## Summary across pre-registered subsets (frozen plan)",
         "",

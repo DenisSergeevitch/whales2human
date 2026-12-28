@@ -1,0 +1,30 @@
+shift 0
+consecutive 68 positive 8 delta 0.146819488497 ranks (15, 16, 17) lines [2180, 2180, 2180] omit 0.107713119018 0.146819488497
+all 54740 positive 11 delta 0.146819488497 ranks (15, 16, 17) lines [2180, 2180, 2180] omit 0.107713119018 0.146819488497
+cap 4 fails 8 series 6
+cap 12 fails 2 series 2
+speed -1 marks 0 vertical 0.0 sphere 0.0 line -
+interpolation -1 marks 0 vertical 0.0 sphere 0.0 line -
+speed 1 marks 0 vertical 0.0 sphere 0.0 line -
+interpolation 1 marks 0 vertical 0.0 sphere 0.0 line -
+world +x 1.481523169 70
+yaw -1 4.181742989 39
+yaw 1 3.695334331 40
+shift -1
+consecutive 68 positive 14 delta 0.164505306416 ranks (54, 55, 56) lines [2199, 2199, 2199] omit 0.094791690959 0.164505306416
+all 54740 positive 20 delta 0.164505306416 ranks (54, 55, 56) lines [2199, 2199, 2199] omit 0.094791690959 0.164505306416
+cap 4 fails 14 series 11
+cap 12 fails 3 series 3
+speed -1 marks 0 vertical 0.0 sphere 0.0 line -
+interpolation -1 marks 0 vertical 0.0 sphere 0.0 line -
+speed 1 marks 0 vertical 0.0 sphere 0.0 line -
+interpolation 1 marks 0 vertical 0.0 sphere 0.0 line -
+shift 1
+consecutive 68 positive 9 delta 0.303860421678 ranks (54, 55, 56) lines [2199, 2199, 2199] omit 0.069309506771 0.303860421678
+all 54740 positive 16 delta 0.303860421678 ranks (54, 55, 56) lines [2199, 2199, 2199] omit 0.081431452399 0.303860421678
+cap 4 fails 9 series 6
+cap 12 fails 1 series 1
+speed -1 marks 0 vertical 0.0 sphere 0.0 line -
+interpolation -1 marks 0 vertical 0.0 sphere 0.0 line -
+speed 1 marks 0 vertical 0.0 sphere 0.0 line -
+interpolation 1 marks 0 vertical 0.0 sphere 0.0 line -

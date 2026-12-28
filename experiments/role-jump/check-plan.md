@@ -1,0 +1,5 @@
+# Independent replay of role changes
+
+@alitsvin with Codex. Check the [role-change plan](plan.md) for feature construction, training-only scaling and equal unit weights on the same spent dates. Reuse the [T-3540 roster](../tempo-merge/run.py), rebuild duration and normalized shape from decimal S01 intervals and form consecutive receiver-onset pairs. Test S19A Focal inequality. Compare log onset separation in seconds, its square, both log durations and absolute log duration difference with the same five plus normalized interval L1 distance.
+
+Hold March 31 and April 1 2015 together and each other date separately. Scale by training pair mean and population SD (replace zero SD by one). Use SciPy least squares on the logistic score equations with unit ridge penalty except the intercept. Require small gradient residuals. Average losses per date then within recording unit and equally over units. Report gains and every scored-unit omission without refitting. Expect matching counts and losses, requiring positive average, eight positive units and all positive omissions for support. No independent new date or identity test.

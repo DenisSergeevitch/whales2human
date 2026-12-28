@@ -1,0 +1,8 @@
+Independent issued/scored: 62 28 544 284
+Independent scored UTC dates: 10 97
+H1 28 locators, target and four published forecasts agree; equal-date MSE: {'own': 0.025411817, 'context': 0.040145267, 'cue': 0.039672629, 'simple': 0.029997044}
+H2 28 locators, target and four published forecasts agree; equal-date MSE: {'own': 0.025411817, 'context': 0.040145267, 'cue': 0.041277721, 'simple': 0.029997044}
+H3 28 locators, target and four published forecasts agree; equal-date MSE: {'own': 0.01539212, 'context': 0.013303551, 'cue': 0.015020678, 'simple': 0.014450415}
+H4 284 locators, target and four published forecasts agree; equal-date MSE: {'own': 0.027963768, 'context': 0.027626447, 'cue': 0.028424448, 'placebo': 0.027518151, 'simple': 0.030078464}
+H5 284 locators, target and four published forecasts agree; equal-date MSE: {'own': 0.027963768, 'context': 0.027626447, 'cue': 0.027811927, 'placebo': 0.027756246, 'simple': 0.030078464}
+RECOUNT PASS

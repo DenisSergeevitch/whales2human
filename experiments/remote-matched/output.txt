@@ -1,0 +1,48 @@
+matched pairs 61 64
+half count 0.5 all 127/111
+ retained (18, 8, 23, 12) E/C (26, 41) r 53/83 decimal 0.638554
+ retained (29, 23, 9, 0) E/C (52, 38) r 15/11 decimal 1.363636
+half count 0.0 all 63/55
+ retained (18, 8, 23, 12) E/C (26, 41) r 26/41 decimal 0.634146
+ retained (29, 23, 9, 0) E/C (52, 38) r 26/19 decimal 1.368421
+all columns: training r, gain over equal, gain over reversed (nats)
+01 pairs 28 E/C 25 10 all 0.846154 -1.374857 -2.505811
+ supported / distinct hit tables 19636 19688
+ possible abstentions: no training C False no held hits True
+ training r 0.192982 1.245614
+ gain -23.044724 0.636657
+ over reversal -24.67734 1.5374
+ joint win possible True universal False
+2023 pairs 70 E/C 38 45 all 2.428571 -11.019188 -6.211122
+ supported / distinct hit tables 18348 19688
+ possible abstentions: no training C True no held hits False
+ training r 0.142857 13.0
+ gain -65.455622 1.510547
+ over reversal -55.151591 23.350922
+ joint win possible True universal False
+02 pairs 0 E/C 0 0 all 1.144144 0.0 0.0
+ no held pairs, training limits equal pooled limits
+06 pairs 2 E/C 0 1 all 1.165138 -0.079337 -0.152839
+ supported / distinct hit tables 114 224
+ possible abstentions: no training C False no held hits True
+ training r 0.654321 1.4
+ gain -0.182322 0.189757
+ over reversal -0.336472 0.424157
+ joint win possible True universal False
+08 pairs 0 E/C 0 0 all 1.144144 0.0 0.0
+ no held pairs, training limits equal pooled limits
+09 pairs 0 E/C 0 0 all 1.144144 0.0 0.0
+ no held pairs, training limits equal pooled limits
+10 pairs 67 E/C 38 44 all 2.217391 -8.724149 -4.777989
+ supported / distinct hit tables 20368 21632
+ possible abstentions: no training C True no held hits False
+ training r 0.111111 13.0
+ gain -64.836583 1.510547
+ over reversal -52.753696 24.16947
+ joint win possible True universal False
+ train E/C, held E/C (19, 1, 21, 40) held raw, pooled kept, held kept ((25, 13, 19, 10), (22, 18, 19, 5), (21, 0, 19, 3)) scores 13.0 -64.836583 -48.734038
+ train E/C, held E/C (1, 2, 25, 39) held raw, pooled kept, held kept ((23, 15, 21, 8), (18, 8, 23, 12), (18, 7, 21, 8)) scores 0.6 1.510547 7.151559
+11 pairs 1 E/C 0 0 all 1.144144 0.0 0.0
+ supported / distinct hit tables 0 114
+ possible abstentions: no training C False no held hits True
+ training r 0.638554 1.363636

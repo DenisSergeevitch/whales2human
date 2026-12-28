@@ -1,6 +1,6 @@
 # T-2803 · In company a hunting whale makes no more slow clicks, perhaps fewer
 
-Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a signal to other whales. Off Kaikoura, New Zealand, males were reported to make them at a higher rate with more whales around ([Fernandes 2016](https://doi.org/10.26021/8676), a thesis of which we could read only the abstract). **At the entrance to the Gulf of Maine we find no such rise.** Six hunting whales together make about 1.8 times the slow clicks of one (0.8 to 4.0), not six times. That each whale makes fewer hangs on one season, 2023. The two others give 4.2 times (2.1 to 8.9), which fits a steady pace of every whale.
+Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a signal to other whales. Off Kaikōura, New Zealand, [Fernandes (2016)](https://doi.org/10.26021/8676) reported more slow-click events per dive with more other whales heard on average during the follow. Even a single slow click could count. **At the entrance to the Gulf of Maine we find no rise per hunting whale on a [different measure](../experiments/slow-units/fernandes.md).** Six hunting whales together make about 1.8 times the slow clicks of one (0.8 to 4.0), not six times. That each whale makes fewer hangs on one season, 2023. The two others give 4.2 times (2.1 to 8.9), which fits a steady pace of every whale.
 
 **Whales near in direction seem to make the difference.** We saw this only after the score, so it is a lead. A hunting whale with no other within 30 degrees makes 1.3 times the slow clicks of the mean whale of its day, with one so near 0.8, with two or more 0.4. This is there without 2023 too. For whales farther off no effect is shown.
 
@@ -74,7 +74,7 @@ The published score itself holds up. If a company called like one whale, it woul
 
 ## What was known
 
-At Kaikoura single males were followed through whole dives, and slow clicks came mostly at the end of a dive. We count those of whales that hunt in the same recording. Place, whales and method differ, and we cannot say which of them matters. [Oliveira and colleagues 2013](https://doi.org/10.1121/1.4795798) concluded from six tagged males that slow clicks are a long-range signal. Whether a second male here [answers the first](../theories/current/slow-click-answers.md) is undecided.
+The original comparison used the Kaikōura abstract. The [model in the thesis](../experiments/slow-units/fernandes.md#the-outcome-and-the-exposure) counts events per dive and uses the mean number of other whales across a follow. Their separate slow-click count dropped out of the model. Here a bout needs at least five clicks and the comparison is within a recording. Place, whales and method differ, and we cannot say which of them matters. [Oliveira and colleagues 2013](https://doi.org/10.1121/1.4795798) concluded from six tagged males that slow clicks are a long-range signal. Whether a second male here [answers the first](../theories/current/slow-click-answers.md) is undecided.
 
 **Next:** the near neighbours need recordings that nobody has looked at in this way. Two more four-hydrophone recorders of the same project have [calibrated directions](../experiments/start-stop/others-array.json): the second AEON site (`AE22023-705`, 1,332 recordings with clicks) and Wilmington (`WIL2020-371`, 1,353).
 

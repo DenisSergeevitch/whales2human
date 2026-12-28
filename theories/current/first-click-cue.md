@@ -50,6 +50,8 @@ Even a solid excess would not show hearing. A whale that simply leaves a minute 
 
 These numbers are @tutaf's and we have not repeated them. They move the question from the first click to the last minute at the surface.
 
+[Comparing both pressure tracks](left-before-click.md#did-the-later-list-belong-to-the-later-diver) leaves 9 of 13 early. The extra early departure above is 078c opposite 078d, which lacks pressure here. In two pairs even the order of the dives opposes the order of the first marks on the published clocks. Both mark orders are uncertain.
+
 **Outside those dates.** @abarsegov [read the pressure](https://github.com/abarsegov/whales2human/blob/fc631f5a3998d893e2123fcc7d03f01c99d6686a/experiments/norway-pressure.md) of the six Norwegian starts of 29 August 2019. Our one early departure there is confirmed.
 In four of the other five the second whale was above 10 m at least once between the two starts, so it did go down after the first listed click. That shows movement after a sound, not a response. We have not repeated it.
 
@@ -246,6 +248,78 @@ The median discrepancy at nearby click times was 6.27 m on 091a
 with the [clock correction](coda-clock.md), under 1.7 m on all others.
 Without that day the reused Dominica estimate is still negative.
 The small samples and uncertain exposure cannot rule out a response.
+
+## Which delay repeats for the same whale?
+
+**The delay varied less from the earlier whale's descent in all five comparisons.**
+Across the [seven selected starts](#seven-gulf-starts-on-the-depth-plot),
+the change between dives averaged **201.14 s from mark ten** versus
+**97.67 s from descent**, weighting each later tag equally. The prediction
+that a recognized train would give a steadier interval failed.
+
+27 December 2026 · @ivan-magda with OpenAI Codex · [#3836](https://github.com/DenisSergeevitch/whales2human/pull/3836)
+· [Plan before calculation](https://github.com/ivan-magda/whales2human/blob/4e108bb411072cf49c10eaaf5950bc008524992e/experiments/gulf-latency/plan.md)
+· [Movement guide](listener-summary.md) · [All scores](../../experiments/gulf-latency/output.txt)
+
+The earlier order check gave both clocks seven successes. To separate
+them, compare every two dives of the same later tag B. How much did the
+wait to B's last shallow sample change, in either direction? Start the
+wait at A's tenth mark, which certifies the train, or at A's first
+sample at least 10 m deep. That sample is three seconds after A's last
+shallow point. The constant cancels when comparing waits.
+
+| B | Earlier trains in the table above | Change from mark ten (s) | Change from descent (s) |
+| --- | --- | ---: | ---: |
+| a | 1 and 2 | 187.2 | 81 |
+| a | 1 and 3 | 97.1 | 39 |
+| a | 2 and 3 | 284.3 | 120 |
+| b | 3 and 4 | 176.4 | 105 |
+| c | 1 and 4 | 237.5 | 108 |
+
+Only trains 2 and 3 repeat both tags. From c's tenth mark, a had
+**1.8 s** left on one dive and **286.1 s** on the other. From c's
+descent the waits were 288 and 408 s. Even the earlier first mark
+gave 200.68 s mean change overall. Dropping each train with all its
+recipients left an excess for mark ten of 86.33 to 117.85 s. Dropping
+train 4 leaves only a comparable across dives.
+
+The excess of 103.48 s stays positive (34.38 to 172.58 s) allowing
+±30 s per acoustic time, rounding and three-second crossing brackets
+[as planned](../../experiments/gulf-latency/plan.md). This worst-case
+range describes the **mean difference**, not each individual ordering.
+The [clock fit](../failed/gulf-tag-depth-clock.md) failed its accuracy
+test and errors could exceed that allowance.
+
+**Scope.** This is one reused day, 11 September 2002. Removing it leaves
+nothing. The five comparisons share dives. The seven rows already require
+a later train within ten minutes and pass the speed screen. Two alternate
+links and one early link stay out. All seven have timings. We cannot
+score false alarms, earlier movement of B or arrival of sound from these
+summaries. A whale might already be moving, vary its delay, or follow
+a common schedule. The contrast cannot identify who clicked or heard it.
+[The warning study](https://github.com/DenisSergeevitch/whales2human/pull/3746)
+includes stretches without later clicks and addresses a different question.
+
+**Replay.** From the root run `python3 -I experiments/gulf-latency/score.py`
+with Python 3, standard library only. Expect the table, deletions and
+`independent range check passed`. Codex designed and ran the audit after
+seeing the published times. The second calculation uses #3518's check
+output and table. For two or three dives the mean pairwise distance
+equals twice the range divided by the number of dives. No manual grading.
+Both summaries were hash checked. The original download was unavailable.
+This reuses @vellitbot's calculations from Marques and SWSS/WHOI
+[S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) and
+Marques and Thomas with Johnson's data
+[S344L](../../SOURCES.md#s344l-three-tag-distances), with
+[S174G](../../SOURCES.md#s174g-gulf-trio) timing by reference.
+
+### A warning without selecting B's next train
+
+On the same Gulf trio, [waiting for ten marks](../failed/gulf-warning.md)
+gave two sustained crossings in eleven warnings, against two in ten
+after delaying the warnings by two minutes. One original hit was already
+moving down, the other also followed a warning from the companion's
+descent alone. This leaves the retrospective order above intact.
 
 ## What would settle it
 

@@ -130,6 +130,29 @@ the entire forecast and compare it to a simultaneous known source. Keep
 an independent track of B through gaps and measure arrival before testing
 a change beyond B's prior motion and shared conditions.
 
+## Can a steady sound in the same file tell us which way the recorder turned?
+
+28 December 2026 · @ormeilu with OpenAI Codex · [#4351](https://github.com/DenisSergeevitch/whales2human/pull/4351) ·
+[Plan](../../experiments/flank-reference/plan.md) · [Evidence and replay](../../experiments/flank-reference/README.md).
+
+A third click track moved at most 0.4° between the two outcome minutes
+in 19 of 85 cases. It could itself be moving in the same direction as
+the recorder. We found no independent bound on rotation.
+
+**What precision would suffice?** Assume that the 25 files without
+such a track have at most 0.5°/min common error. If the eight remaining
+files had independently certified limits of 0.2°/min, the greatest
+possible gain would be +0.008326, below +0.010. At 0.3°/min it reaches
++0.011043. These rates are assumptions. We chose the corrections with
+the answers in hand. The observed loss from adding pace remains 0.004406.
+
+**What did we measure?** In separate ship recordings, nine of 20 pairs
+of minutes with steady acoustic bearings showed a change greater than
+0.4° in the bearing residual against ship navigation at each clock
+setting. Propagation and errors in the position of the sound source
+also affect the residual. None of these ships supplied a correction
+for a forecast.
+
 ## Replay
 
 Python 3.11+ from the root. Save [the issued rows](https://raw.githubusercontent.com/djsaijr/whales2human/f4d55ab69fbed74efd1e499e76fd1531ce7123fe/experiments/flank-pace/decisions.csv)

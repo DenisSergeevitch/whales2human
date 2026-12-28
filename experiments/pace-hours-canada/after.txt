@@ -1,0 +1,32 @@
+The clock
+  different whales 1 to 3 days apart at the same clock hour      +0.13 (+0.10 to +0.15), 51695 pairs, 14939 trains, 428 weeks
+  A less that                                                    +0.10 (+0.08 to +0.12), 44857 pairs, 17192 trains, 566 weeks
+  A, pace less the mean of its deployment and clock hour         +0.20 (+0.17 to +0.22), 44857 pairs, 17192 trains, 566 weeks
+Slow change
+  A, pace less the mean of its deployment and 30 days            +0.17 (+0.15 to +0.20), 44857 pairs, 17192 trains, 566 weeks
+  A, pace less the mean of its deployment and week               +0.12 (+0.09 to +0.14), 44857 pairs, 17192 trains, 566 weeks
+  A, pace less the mean of its deployment and day                -0.03 (-0.05 to -0.01), 44857 pairs, 17192 trains, 566 weeks
+What C takes out, one at a time
+  log spacing and square                                         +0.22 (+0.19 to +0.25), 44857 pairs, 17192 trains, 566 weeks
+  log clicks in the file                                         +0.21 (+0.19 to +0.24), 44857 pairs, 17192 trains, 566 weeks
+  noise                                                          +0.21 (+0.18 to +0.23), 44857 pairs, 17192 trains, 566 weeks
+  level                                                          +0.22 (+0.19 to +0.24), 44857 pairs, 17192 trains, 566 weeks
+  share of the clicks                                            +0.23 (+0.21 to +0.26), 44857 pairs, 17192 trains, 566 weeks
+Readings that could be wrong
+  whales that differ by 1 ms or more                             +0.22 (+0.19 to +0.25), 25572 pairs, 13569 trains, 473 weeks
+  jitter 0.01 or more (no machine-regular trains)                +0.23 (+0.20 to +0.26), 43775 pairs, 16896 trains, 561 weeks
+  pace 0.45 to 1.0 s only                                        +0.25 (+0.22 to +0.28), 32894 pairs, 14092 trains, 554 weeks
+  trains of 50 clicks or more                                    +0.29 (+0.25 to +0.33), 15948 pairs, 8176 trains, 430 weeks
+  a clearer spacing (peak above 8 and twice the next)            +0.24 (+0.20 to +0.28), 13845 pairs, 8104 trains, 442 weeks
+  no other clicks meanwhile (train is 90% of them)               +0.33 (+0.23 to +0.42), 589 pairs, 754 trains, 197 weeks
+Who carries it
+  without station 17                                             +0.22 (+0.19 to +0.25), 22864 pairs, 10916 trains, 464 weeks
+  stn13                                                          +0.21 (+0.10 to +0.33), 550 pairs, 478 trains, 48 weeks
+  stn15                                                          +0.16 (+0.10 to +0.22), 3720 pairs, 1601 trains, 74 weeks
+  stn16                                                          +0.23 (+0.16 to +0.30), 1220 pairs, 913 trains, 76 weeks
+  stn17                                                          +0.24 (+0.19 to +0.29), 21993 pairs, 6276 trains, 102 weeks
+  stn19                                                          +0.11 (+0.07 to +0.16), 7690 pairs, 2876 trains, 58 weeks
+  stn4                                                           +0.34 (+0.28 to +0.41), 4093 pairs, 1997 trains, 79 weeks
+  stn5                                                           +0.26 (+0.20 to +0.32), 4870 pairs, 2414 trains, 62 weeks
+  stn6                                                           +0.37 (+0.24 to +0.49), 721 pairs, 637 trains, 67 weeks
+  share of trains by spacing: below 3.6 ms 38%, 4.3 ms or more 40%

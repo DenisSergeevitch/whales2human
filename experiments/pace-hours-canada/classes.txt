@@ -1,0 +1,8 @@
+class of spacing difference, ms: 0 to 0.04, 0.04 to 0.15, 0.15 to 0.3, 0.3 to 1.0, 1.0 to 99
+likeness of near pairs: +0.30 +0.25 +0.24 +0.20 +0.23
+one whale sampled by trains in turn in one recording: returns 20% of near pairs; share by class 75% 46% 30% 11% 6%
+  other whales +0.21 (+0.18 to +0.25); a returned whale +0.31 (+0.25 to +0.37)
+  likeness if a returned whale were +0.67 and others what A leaves, by class: +0.54 +0.39 +0.31 +0.22 +0.19
+one whale sampled by overlapping trains: returns 23% of near pairs; share by class 76% 40% 31% 18% 11%
+  other whales +0.21 (+0.17 to +0.25); a returned whale +0.31 (+0.25 to +0.38)
+  likeness if a returned whale were +0.67 and others what A leaves, by class: +0.55 +0.36 +0.32 +0.25 +0.21

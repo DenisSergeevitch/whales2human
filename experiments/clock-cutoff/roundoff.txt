@@ -1,0 +1,13 @@
+Original reader versus parent positions, 2.2 ms, 8 matched seeds
+all kept different counts (raw / capped / common / omission) 0 0 0 0
+changed low decisions 0 max absolute score changes 0.000066990 0.000080510 0.000080777 0.000110136
+all prefix different counts (raw / capped / common / omission) 0 0 0 0
+changed low decisions 0 max absolute score changes 0.000001716 0.000002114 0.000001748 0.000001715
+all P minus K change in seed order -0.000001872 -0.000000119 0.000002081 -0.000000082 -0.000000410 -0.000080404 0.000000003 0.000017132
+mean change -0.000007959
+nearest kept different counts (raw / capped / common / omission) 0 0 0 0
+changed low decisions 0 max absolute score changes 0.000006744 0.000007888 0.000007948 0.000010889
+nearest prefix different counts (raw / capped / common / omission) 0 0 0 0
+changed low decisions 0 max absolute score changes 0.000077066 0.000107775 0.000108211 0.000017336
+nearest P minus K change in seed order -0.000002771 -0.000000046 -0.000008673 0.000107900 -0.000000063 -0.000000698 0.000005489 -0.000000051
+mean change 0.000012636

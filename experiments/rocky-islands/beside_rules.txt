@@ -1,0 +1,55 @@
+Middle distance of two hydrophones, chance by lot as in rule 1
+
+1. The recorder's own part. Two hydrophones differ by (middle, number of pairs)
+   what comes back: at one place 4.67 (15), the same one at two places 5.85 (4), nothing in common 5.65 (86)
+   the stretch: at one place 0.16 (15), the same one at two places 0.17 (4), nothing in common 0.20 (86)
+
+2. Rule 1 with other units
+   what comes back: with every recording as a unit 0.00005, with every recorder as a unit 0.46073 (12 recorders)
+   the stretch: with every recording as a unit 0.00005, with every recorder as a unit 0.10109 (12 recorders)
+
+3. Do the known recordings foretell the order of the places? Rank correlation, chance
+   what comes back: +0.40, 0.3750 (4 places with three recordings or more in both)
+   the stretch: +0.80, 0.1667 (4 places with three recordings or more in both)
+
+4. Rule 1 without one place, and without any two
+   what comes back: without Howland 0.3179, without Kauai 0.2227, without Kona 0.2227, without PHR A 0.2227, without PHR B north 0.3374, without PHR B south 0.8623, without Saipan 0.2234, without Samoa 0.2227, without Wake east 0.2227, without Wake west 0.2227. Of 45 pairs 0 leave .05 or less; the largest: without PHR B north and PHR B south nan, without PHR B north and Saipan nan, without PHR B south and Saipan nan
+   the stretch: without Howland 0.1082, without Kauai 0.1117, without Kona 0.1117, without PHR A 0.1082, without PHR B north 0.6918, without PHR B south 0.1145, without Saipan 0.2302, without Samoa 0.1082, without Wake east 0.1082, without Wake west 0.1082. Of 45 pairs 0 leave .05 or less; the largest: without PHR B north and PHR B south nan, without PHR B north and Saipan nan, without PHR B south and Saipan nan
+
+5. The two parts of the energy by themselves, rule 1
+   the first return alone 0.05010, the late energy alone 0.34398
+
+6. More taken out, rule 1
+   taken out nothing: what comes back 0.40468, the stretch 0.02940
+   taken out angle, noise: what comes back 0.04250, the stretch 0.50762
+   taken out angle, loudness: what comes back 0.22044, the stretch 0.17209
+   taken out angle, noise, loudness: what comes back 0.02415, the stretch 0.50762
+   taken out angle, own second pulse of the whale (its size): what comes back 0.12219, the stretch 0.12989
+   taken out angle, echo off the surface (how deep the whale is): what comes back 0.40903, the stretch 0.11179
+   taken out angle, noise, loudness, own second pulse of the whale (its size), echo off the surface (how deep the whale is): what comes back 0.08160, the stretch 0.37058
+   what 'comes back' 14.5 to 19 ms after the click, 155 whales whose first return comes before 12 ms (a hydrophone at 14.5 m can hear the ground until 19.3 ms): rule 1 0.5381, middle -32.6 dB; the stretch of a perfect copy of the clicks: 0.3722
+
+7. How much nearer is a guess if the place is known? Middle distance between a hydrophone and the middle of the others at its place, and of the other places
+   what comes back: 3.78 and 4.44
+   the stretch: 0.05 and 0.13
+
+8. Depth of the water and slope of the ground (recorders.csv) against the numbers of the places, three recordings or more: rank correlation, share of orders that go as far to either side
+   what comes back and depth: -0.04, 0.963 (7 places)
+   what comes back and slope: +0.58, 0.187 (7 places)
+   the stretch and depth: +0.36, 0.444 (7 places)
+   the stretch and slope: +0.09, 0.859 (7 places)
+
+9. Rule 2 in other ways: rank correlation with the sonar, chance
+   what comes back, sites: +0.26, 0.3292 (6)
+   the stretch, sites: +0.94, 0.0083 (6)
+   the first return alone, sites: +0.14, 0.4014 (6)
+   the late energy alone, sites: +0.49, 0.1778 (6)
+   what comes back, every place by itself: +0.43, 0.1768 (7)
+   what comes back, without Howland: +0.26, 0.3292 (6)
+   what comes back, without Kauai: -0.30, 0.7417 (5)
+   what comes back, without Kona: +0.30, 0.3417 (5)
+   what comes back, without PHR A: +0.30, 0.3417 (5)
+   what comes back, without PHR B: +0.50, 0.2250 (5)
+   what comes back, without Saipan: +0.20, 0.3917 (5)
+   what comes back, without Samoa: +0.26, 0.3292 (6)
+   what comes back, without Wake: +0.50, 0.2250 (5)

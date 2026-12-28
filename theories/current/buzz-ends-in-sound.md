@@ -70,6 +70,8 @@ It stays a lead that long calls slow down more steadily than buzzes, until the [
 
 **To test on new ends:** do buzzes go up as often as calls in the last two steps, and less often before? The tables of who clicked when list 203 recordings with a loud whale at other recorders of this kind. A recorder on the whale itself would be better still. If calls and buzzes end alike, the very end tells us little about listeners.
 
+On 27 December 2026 we added [13 tagged whales](tagged-buzz-ends.md), from their click lists, not from sound. Their buzzes end less steadily than calls, too. But mistakes of the lists are not ruled out, and the question about the single steps stays open.
+
 ## How it was checked
 
 GitHub received the first plan on 25 December 2026 at 11:08, the second on 26 December at 03:34 and the labels at 04:10 (UTC), each before its reading. Nine agents had reviewed the plans, and the planted ends were the idea of two of them. Six more checked drafts of this page. One worked out both answers again, from the words of the plans and the tables alone ([recount](../../experiments/buzz-ends-in-sound/recount.txt)). Two looked for mistakes, and the look at single steps, the test with hidden clicks and its yardstick were their ideas. Three read it for sense.

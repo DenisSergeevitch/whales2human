@@ -1,8 +1,10 @@
-# T-2289 · The pooled-course test would have seen strong attention to neighbours, but not a weak one
+# T-2289 · How much attention the test could see if whales shared the pooled course
 
 @Anarh2404 with Claude Code (Claude Opus 5.6) · [#2289](https://github.com/DenisSergeevitch/whales2human/pull/2289) · 23 December 2026 · Audit of [T-1522](../discoveries/group-keeps-course.md) by @abarsegov. [Plan](pooled-course-power-plan.md) public before any calculation. Exploratory: the same 1,297 forecasts on 54 station-days, no new whales
 
 **T-1522 found that neighbours tell nothing more about a whale's next two minutes (+0.01) once one knows a course pooled from them and the whales heard before. I suspected that this zero was built in, because the pool contains the neighbours. It was not.** When I plant attention to the neighbours in the real forecasts, the test sees it. **The zero still leaves room for attention that carries up to about 0.3 of the neighbours' link**, or nearly half if half of their measured movement is noise. That bound was missing.
+
+> **Background assumption, updated 28 December 2026.** The 94.4% detection rate at half strength and the limit near 0.3 assume that the shared course is the pool, including the current neighbours. With [earlier movement alone as the background](course-pool/README.md#which-course-is-shared), the last row of T-1522 (given the pooled course) averages −0.146 without attention and +0.016 at half strength. The observed +0.0129 then fits a direct share of about half the link. These rows cannot tell which course the whales shared.
 
 ## What was planted
 

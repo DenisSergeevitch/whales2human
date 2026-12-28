@@ -1,0 +1,56 @@
+Permutation and difference-constraint comparisons 1728
+Independent reblocking comparisons 48
+S19A 3933 rows 23 views 14 dates
+First views {'rows': 2896, 'tied': 8, 'nonbinary': 0, 'dropped': 8} largest date rank 4
+Date rank / rows / observed / U / minimum A at 0.2 / excess
+1 105 35 36.807692 31 -5.807692
+2 1 0 0.000000 0 0.000000
+3 95 18 15.619048 16 0.380952
+4 1266 561 443.148559 532 88.851441
+5 182 91 72.060714 87 14.939286
+6 427 226 167.573001 211 43.426999
+7 329 130 114.375648 114 -0.375648
+8 119 68 46.456283 60 13.543717
+9 44 23 18.254658 20 1.745342
+10 47 28 17.664160 28 10.335840
+11 134 46 42.667666 42 -0.667666
+12 45 14 9.333333 10 0.666667
+13 52 18 16.190476 16 -0.190476
+14 42 20 15.701961 18 2.298039
+Drop date 14 80.295360 174.954493
+Drop run 12 80.295360 174.954493
+Roster 221 blocks 2888 starts U 1015.853200
+A S at 0, 0.02, 0.2, 1 1278 1272 1185 897 prior 0.5577 1016 first 0.5580 1014 residual -1.853200
+A strict 0.2 1185 weak threshold under strict rule 1016 infimum 0.5580 at 1016 just above 1014
+P S at 0, 0.02, 0.2, 1 1278 1272 1231 1108 prior 2.9121 1016 first 2.9126 1014 residual -1.853200
+P strict 0.2 1231 weak threshold under strict rule 1016 infimum 2.9126 at 1016 just above 1014
+M S at 0, 0.02, 0.2, 1 1278 1272 1235 1162 prior 7.5566 1016 first 7.5610 1014 residual -1.853200
+M strict 0.2 1235 weak threshold under strict rule 1016 infimum 7.5610 at 1016 just above 1014
+C S at 0, 0.02, 0.2, 1 1278 1272 1242 1186 prior 10.0789 1016 first 10.0904 1015 residual -0.853200
+C strict 0.2 1242 weak threshold under strict rule 1016 infimum 10.0904 at 1016 just above 1015
+Roster 150 blocks 1622 starts U 572.704640
+A S at 0, 0.02, 0.2, 1 717 711 653 498 prior 0.5345 574 first 0.5393 572 residual -0.704640
+A strict 0.2 653 weak threshold under strict rule 574 infimum 0.5393 at 574 just above 572
+P S at 0, 0.02, 0.2, 1 717 711 680 610 prior 2.9901 574 first 2.9920 572 residual -0.704640
+P strict 0.2 680 weak threshold under strict rule 574 infimum 2.9920 at 574 just above 572
+M S at 0, 0.02, 0.2, 1 717 711 684 645 prior 5.2431 574 first 5.2590 572 residual -0.704640
+M strict 0.2 684 weak threshold under strict rule 574 infimum 5.2590 at 574 just above 572
+C S at 0, 0.02, 0.2, 1 717 711 688 658 prior 7.8824 573 first 7.8876 571 residual -1.704640
+C strict 0.2 688 weak threshold under strict rule 573 infimum 7.8876 at 573 just above 571
+Joint errors under A. Each witness gives S, U, S-U.
+0 full errors 104 before 1072 1071.820422 0.179578 after 1070 1072.010077 -2.010077 lower at one fewer 54/25 0.075055
+0 reduced errors 60 before 599 598.958759 0.041241 after 597 599.083759 -2.083759 lower at one fewer 54/25 0.002029
+0.02 full errors 101 before 1072 1070.601374 1.398626 after 1070 1070.791851 -0.791851 lower at one fewer 54/25 1.263626
+0.02 reduced errors 57 before 599 597.792257 1.207743 after 597 597.930188 -0.930188 lower at one fewer 54/25 1.190600
+0.2 full errors 63 before 1061 1058.695700 2.304300 after 1059 1059.052842 -0.052842 lower at one fewer 7/3 2.258269
+0.2 reduced errors 32 before 591 589.576292 1.423708 after 589 589.849020 -0.849020 lower at one fewer 7/3 1.321597
+0.2 strict full errors 63 before 1061 1058.695700 2.304300 after 1059 1059.052842 -0.052842 lower at one fewer 7/3 2.258269
+0.2 strict reduced errors 32 before 591 589.576292 1.423708 after 589 589.849020 -0.849020 lower at one fewer 7/3 1.321597
+Flags before union {'invalid': 48, 'shared': 298, 'copy': 4, 'both': 51, 'part': 4, 'late': 119}
+Screened full 335 2393 S U 954 759.677975 A P M C at 0.2 888 920 920 922
+Common delay per permanent run full 150 0.2000 fixed 228.146800 rebuilt 228.146800 joins 0 splits 0 probes 742
+Common delay per permanent run full 150 1.0000 fixed 182.146800 rebuilt 180.756449 joins 1 splits 1 probes 1704
+Screened reduced 191 1290 S U 503 409.063467 A P M C at 0.2 461 477 477 478
+Common delay per permanent run reduced 127 0.2000 fixed 115.295360 rebuilt 115.295360 joins 0 splits 0 probes 551
+Common delay per permanent run reduced 127 1.0000 fixed 87.295360 rebuilt 86.795360 joins 1 splits 0 probes 1057
+Independent A/P bin, M/C cone and label cost certificates passed.

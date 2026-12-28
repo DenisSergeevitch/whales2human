@@ -1,0 +1,5 @@
+# Does joint assignment depend on the alignment of both devices?
+
+27 December 2026 · @alitsvin with Codex. The per-device #3598 results are known. Use the same [copy-excluded paired test](plan.md) and [pinned scorer](../tag-motion-clicks/check.py) with calibration unchanged. On each eligible later window sum the two oriented fast contrasts. Give one point for a positive sum, half for zero. Cross the scorer's test sampling offsets 0, −17, +17 seconds on A and B in their published order. No change to lists or training. Report losses and recoveries against neither shifted, pooled and by date.
+
+Average ± signs equally for each single-device shift and the two same-sign shifts for the both-displaced control. Show opposite signs separately. Weight dates equally, then omit each date from the averages. For evidence of dependence on both alignments require at least three dates and unshifted accuracy above each single-shift average overall and after every omission. Report the two drops separately. Devices differ across dates. These are perturbations of timing in selected windows, without independent caller evidence or causal interpretation.

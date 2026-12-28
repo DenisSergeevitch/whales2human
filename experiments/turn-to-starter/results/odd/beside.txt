@@ -1,0 +1,21 @@
+Condition C: N, share still none d, N (1 - d)2, N (1 - d). Needed 1,000 and 910. A 85%, B 8%
+   as written: each beginning one vote (the verdict), 431: 1269, 0.31, 609, 879. If a train planted in that minute and direction must be found, as in 68% of the clean: 863, 0.31, 414, 598
+   each listener one vote, 107: 1579, 0.17, 1082, 1307. If a train planted in that minute and direction must be found, as in 62% of the clean: 972, 0.17, 666, 804
+   each beginning, without those after a noise, 337: 1249, 0.32, 578, 850. If a train planted in that minute and direction must be found, as in 68% of the clean: 846, 0.32, 392, 576
+   each listener, without those after a noise, 104: 1578, 0.17, 1081, 1306. If a train planted in that minute and direction must be found, as in 61% of the clean: 961, 0.17, 658, 795
+   planted in that minute and direction, all beginnings: 86% found, after a noise 83%, others 87%
+
+A faint train before (95% over weeks), in turned directions, and without the false finds:
+   all, 431: 56% (52 to 59), turned 11%, without false 50% (47 to 54)
+   within 3 degrees, 431: 41% (37 to 44), turned 6%, without false 37% (33 to 40)
+   within 8 degrees, 431: 67% (60 to 74), turned 14%, without false 62% (53 to 70)
+   after a noise, 94: 44% (25 to 55), turned 9%, without false 38% (17 to 51)
+   not after a noise, 337: 59% (54 to 64), turned 11%, without false 54% (49 to 60)
+   at most 5 clicks from all sides in these 50 s, within 3 degrees, 59: 53% (31 to 70), turned 1%, without false 52% (31 to 70)
+   at most 5 clicks from all sides in these 50 s, within 5 degrees, 59: 59% (35 to 79), turned 3%, without false 58% (34 to 78)
+   at most 5 clicks from all sides in these 50 s, within 8 degrees, 59: 61% (35 to 81), turned 5%, without false 59% (32 to 80)
+   with a listener, 104: 45% (40 to 50), turned 14%, without false 36% (30 to 42)
+   without one, 233: 65% (57 to 72), turned 9%, without false 62% (53 to 68)
+   rule of use, 58: 22% (0 to 33), turned 9%, without false 15% (-6 to 27)
+   rule of use, not after a noise, 46: 17% (0 to 31), turned 8%, without false 10% (-5 to 26)
+   not by the rule, not after a noise, 291: 66% (61 to 71), turned 11%, without false 61% (56 to 68)

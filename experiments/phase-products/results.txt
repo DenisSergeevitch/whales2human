@@ -1,0 +1,130 @@
+--- score.py ---
+Methods: Q M P corr
+fixed 200 paired credits, ties, Q range after one donor omission
+other 200 200 200 198 | 0 0 0 0 | 100.000% to 100.000%, min Q-M 0.000%
+swap 200 200 194 173 | 0 0 0 0 | 100.000% to 100.000%, min Q-M 0.000%
+reverse 200 100 200 200 | 0 200 0 0 | 100.000% to 100.000%, min Q-M 50.000%
+accepted true 157 159 159 157
+accepted other 7 5 20 84
+accepted swap 90 73 99 151
+accepted reverse 0 159 0 2
+drift 200 paired credits, ties, Q range after one donor omission
+other 200 200 200 197 | 0 0 0 0 | 100.000% to 100.000%, min Q-M 0.000%
+swap 200 200 196 171 | 0 0 0 0 | 100.000% to 100.000%, min Q-M 0.000%
+reverse 200 100 200 200 | 0 200 0 0 | 100.000% to 100.000%, min Q-M 50.000%
+accepted true 158 164 159 159
+accepted other 10 6 19 84
+accepted swap 93 77 103 153
+accepted reverse 0 164 0 2
+field 43 additional exclusions []
+Methods: Q M P corr
+both order wins E then D 13 14 11 9 10 6 12 10
+both reversed 9 14 6 9 5 6 9 7
+both supplied E over D 4 5 6 25
+20191028 1 0 0 0 0 0 0 0 0
+20191101 20 6 6 4 5 5 3 6 5
+20191102 11 2 2 4 1 1 0 1 3
+20191105 9 5 6 3 3 4 3 5 2
+20191111 2 0 0 0 0 0 0 0 0
+equal-date rates E then D 0.207475 0.229697 0.179394 0.134848 0.157071 0.0966667 0.189293 0.14899
+equal-date reversed E then D 0.316667 0.229697 0.100808 0.386364 0.0622222 0.0966667 0.126768 0.276364
+Q E-D dropping one date 0.0630051 0.0505051 0.0402778 0.0352273 0.0630051
+Q misses E [1, 3, 5, 7, 8, 9, 12, 16, 18, 20, 21, 25, 30, 33, 34, 35, 36, 43, 44, 45, 46, 47, 48, 50, 51, 54, 57, 59, 64, 65]
+Q hits D [12, 18, 19, 33, 34, 50, 51, 53, 55, 59]
+Q in order [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+('20191028', 1) E then D 0.537225 0.513708 0.533786 0.541576 0.509552 0.545722 0.853442 0.850235 0.869491 0.873699 0.857543 0.867505
+('20191102', 43) E then D 0.76507 0.764673 0.765234 0.769418 0.76861 0.773168 0.643868 0.530497 0.646479 0.593005 0.560867 0.609184
+('20191105', 53) E then D 0.512801 0.503472 0.497675 0.495519 0.470083 0.478152 0.815986 0.809131 0.788706 0.739352 0.785148 0.741107
+384 order wins E then D 9 9 7 8 9 8 12 13
+384 reversed 9 9 9 4 7 8 10 9
+384 supplied E over D 5 7 5 28
+705 order wins E then D 13 13 11 16 12 3 14 12
+705 reversed 9 13 6 7 3 3 7 6
+705 supplied E over D 4 5 5 20
+
+--- check.py ---
+ideal images, reversal and all six false pairings checked
+fixed 200 pairs agree on all four scenarios and scores
+drift 200 pairs agree on all four scenarios and scores
+43 field comparisons agree on all six orders and both readings
+
+--- controls.py ---
+extra exclusions []
+panel 43 nonoverlap 30 retained pairs [1, 2, 3, 4, 5, 8, 9, 12, 13, 16, 20, 21, 25, 29, 34, 35, 36, 41, 42, 44, 45, 50, 51, 53, 54, 55, 58, 60, 61, 64]
+Methods: Q M P corr
+full count | equal dates (%) | nonoverlap count
+near X E 43 42 43 26 | 100 80 100 48.8788 | 30 29 30 15
+near X D 41 40 39 32 | 97.1818 77.1818 95.1818 71.8283 | 28 27 26 22
+near Y E 43 43 43 43 | 100 100 100 100 | 30 30 30 30
+near Y D 41 41 40 25 | 97.1818 88.1818 77.1818 45.4242 | 29 29 28 18
+earlier X E 28 32 22 32 | 50.4646 47.5152 43.2424 56.9192 | 20 21 15 21
+earlier X D 28 31 22 28 | 48.8384 62.0606 40.798 51.2828 | 20 21 14 19
+earlier Y E 30 35 22 32 | 73.101 68.9192 54.4646 75.101 | 20 24 13 21
+earlier Y D 33 35 27 36 | 67.5152 71.5556 57.4343 80.3333 | 24 24 19 25
+across X E 37 29 35 18 | 64.7778 43.2929 80.9596 45.9798 | 25 20 24 13
+across X D 31 29 29 11 | 83.5152 60.4747 72.9192 43.0808 | 18 17 17 6
+across Y E 10 7 8 13 | 16.9293 19.2626 11.6667 21.1515 | 6 5 5 8
+across Y D 35 33 32 23 | 80.1414 66.101 67.3232 60.3939 | 25 22 23 17
+near384 X E 40 40 37 26 | 69 69 66 54.202 | 28 28 26 19
+near384 X D 41 38 37 28 | 97.1818 64.9596 91.9596 56.1919 | 28 26 24 23
+near384 Y E 43 43 41 43 | 100 100 98 100 | 30 30 29 30
+near384 Y D 40 39 37 25 | 77.1818 84.9596 73.3636 54.8283 | 28 28 26 17
+near705 X E 41 40 42 33 | 79 76.7778 97.7778 57.9192 | 28 27 29 21
+near705 X D 40 40 39 32 | 85.9596 87.1818 84.9596 77.1414 | 27 27 26 20
+near705 Y E 43 43 43 42 | 100 100 100 99 | 30 30 30 30
+near705 Y D 41 39 40 33 | 95.9596 85.7778 94.9596 56.2828 | 28 28 27 25
+earlier384 X E 24 27 17 27 | 46.4646 50.697 35.3838 41.697 | 16 16 12 16
+earlier384 X D 24 24 17 23 | 44.0202 44.8384 23.9394 41.3838 | 18 17 12 17
+earlier384 Y E 24 24 20 26 | 37.4646 35.8283 31.4242 67.4646 | 17 17 14 18
+earlier384 Y D 21 19 14 24 | 30.798 38.6162 39.5354 35.4343 | 15 12 12 16
+earlier705 X E 23 27 14 22 | 34.8384 38.8384 29.1212 33.0202 | 14 18 8 16
+earlier705 X D 24 24 21 18 | 41.5758 51.798 40.202 37.6162 | 16 16 14 14
+earlier705 Y E 22 27 11 23 | 49.798 56.0202 25.303 40.9899 | 16 17 9 14
+earlier705 Y D 27 25 22 28 | 59.4747 58.697 52.0202 67.8485 | 21 21 15 19
+Q across stations by date: n, E-X, E-Y, D-X, D-Y
+20191028 1 0 0 1 1
+20191101 20 17 4 12 16
+20191102 11 11 1 10 9
+20191105 9 8 5 6 8
+20191111 2 1 0 2 1
+Q on X by date: n, near, earlier, across, original XY (E/D pooled)
+20191028 1 1 0 0.5 0
+20191101 20 19.5 14.5 14.5 5.5
+20191102 11 10.5 6.5 10.5 1.5
+20191105 9 9 6 7 4.5
+20191111 2 2 1 1.5 0
+equal dates (%) 98.5909 49.6515 74.1465 18.2273
+differences (%) 48.9394 55.9192
+deletions (%)
+20191028 36.1742 57.399
+20191101 54.9242 58.649
+20191102 52.0833 49.4444
+20191105 52.8409 62.9545
+20191111 48.6742 51.149
+time-domain convolution agrees on diagnostic scores
+
+--- noise.py ---
+support 43 omitted []
+median dB E-Y E-X D-Y 13.0825 19.4627 18.8648
+original 10 37 35
+windows per linked track 258
+matched E-X then D-Y, order credits / changed / wholly replaced
+[[ 27.21875 231.        0.     ]
+ [ 29.8125  225.        0.     ]]
+equal dates (%) E-Y E-X D-Y mixed E-X D-Y 16.9293 64.7778 80.1414 45.4792 62.8665
+fraction closed 0.403328 0.273285
+reduction omitting 20191028 24.1233 10.6562
+reduction omitting 20191101 17.4045 17.9609
+reduction omitting 20191102 18.6545 21.9488
+reduction omitting 20191105 20.3906 16.5589
+reduction omitting 20191111 15.9201 19.2499
+shifted E-X then D-Y, order credits / changed / wholly replaced
+[[ 27.03125 229.        0.     ]
+ [ 29.875   225.        0.     ]]
+equal dates (%) E-Y E-X D-Y mixed E-X D-Y 16.9293 64.7778 80.1414 44.0893 62.1477
+fraction closed 0.432374 0.284656
+reduction omitting 20191028 25.8606 11.5546
+reduction omitting 20191101 18.8684 18.7421
+reduction omitting 20191102 20.5339 22.8472
+reduction omitting 20191105 22.4751 18.2386
+reduction omitting 20191111 15.7043 18.5859

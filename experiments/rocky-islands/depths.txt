@@ -1,0 +1,46 @@
+amsam_a_01    listed   750 m, ships   738 m from 2 files (737 to 739), slope 19.8 degrees
+hawaii_k_06   listed   620 m, ships   731 m from 1 files (731 to 731), slope 22.4 degrees   more than 100 m apart
+hawaii_k_07   listed   620 m, ships   719 m from 1 files (719 to 719), slope 21.7 degrees
+hawaii_k_10   listed   652 m, ships   714 m from 1 files (714 to 714), slope 22.0 degrees
+hawaii_k_11   listed   652 m, ships   714 m from 1 files (714 to 714), slope 22.0 degrees
+hawaii_k_13   listed   610 m, ships   715 m from 1 files (715 to 715), slope 22.2 degrees   more than 100 m apart
+hawaii_k_14   listed   680 m, ships   720 m from 1 files (720 to 720), slope 22.3 degrees
+hawaii_k_15   listed   680 m, ships   720 m from 1 files (720 to 720), slope 22.3 degrees
+hawaii_k_16   listed   680 m, ships   720 m from 1 files (720 to 720), slope 22.3 degrees
+hawaii_k_17   listed   716 m, ships   716 m from 1 files (716 to 716), slope 22.3 degrees
+hawaii_k_22   listed   716 m, ships   716 m from 1 files (716 to 716), slope 22.3 degrees
+hawaii_k_23   listed   665 m, ships   712 m from 1 files (712 to 712), slope 22.2 degrees
+hawaii_k_26   listed   682 m, ships   720 m from 1 files (720 to 720), slope 21.7 degrees
+hawaii_k_27   listed   630 m, ships   733 m from 1 files (733 to 733), slope 22.3 degrees   more than 100 m apart
+hawaii_k_28   listed   730 m, ships   719 m from 1 files (719 to 719), slope 22.4 degrees
+hawaii_k_29   listed   710 m, ships   719 m from 1 files (719 to 719), slope 22.4 degrees
+hawaii_k_30   listed   730 m, ships   702 m from 1 files (702 to 702), slope 22.0 degrees
+hawaii_k_31   listed   730 m, ships   688 m from 1 files (688 to 688), slope 22.0 degrees
+hawaii_k_32   listed   645 m, ships   692 m from 1 files (692 to 692), slope 21.7 degrees
+hawaii_k_33   listed   619 m, ships   671 m from 1 files (671 to 671), slope 22.6 degrees
+howland_a_01  listed   780 m, ships   841 m from 6 files (816 to 850), slope 15.7 degrees
+kauai_a_01    listed   706 m, ships   721 m from 1 files (721 to 721), slope  0.6 degrees
+kauai_a_02    listed   720 m, ships   724 m from 1 files (724 to 724), slope  1.1 degrees
+kauai_a_05    listed   717 m, ships   721 m from 1 files (721 to 721), slope  0.8 degrees
+phr_a_01      listed   753 m, ships   782 m from 1 files (782 to 782), slope  6.9 degrees
+phr_a_02      listed   752 m, ships   742 m from 2 files (734 to 750), slope  6.8 degrees
+phr_a_04      listed   550 m, ships   776 m from 1 files (776 to 776), slope  5.0 degrees   more than 100 m apart
+phr_a_05      listed   790 m, ships   775 m from 1 files (775 to 775), slope  4.8 degrees
+phr_a_06      listed   783 m, ships   788 m from 1 files (788 to 788), slope  8.5 degrees
+phr_b_08      listed   945 m, ships   975 m from 2 files (973 to 977), slope  2.8 degrees
+phr_b_09      listed   945 m, ships   970 m from 2 files (970 to 971), slope  3.8 degrees
+phr_b_10      listed   915 m, ships   959 m from 2 files (959 to 959), slope  7.7 degrees
+phr_b_11      listed   600 m, ships  1080 m from 1 files (1080 to 1080), slope 17.5 degrees   more than 100 m apart
+phr_b_12      listed  1100 m, ships  1142 m from 1 files (1142 to 1142), slope 15.9 degrees
+phr_b_13      listed  1000 m, ships  1081 m from 1 files (1081 to 1081), slope 17.7 degrees
+phr_b_15      listed  1081 m, ships  1124 m from 1 files (1124 to 1124), slope 16.1 degrees
+phr_b_16      listed  1173 m, ships  1111 m from 1 files (1111 to 1111), slope 15.9 degrees
+saipan_a_03   listed   700 m, ships   752 m from 2 files (751 to 753), slope 16.0 degrees
+saipan_a_05   listed   786 m, ships   742 m from 2 files (741 to 742), slope 16.5 degrees
+saipan_a_06   listed   786 m, ships   742 m from 2 files (741 to 742), slope 16.5 degrees
+saipan_a_07   listed   786 m, ships   742 m from 2 files (741 to 742), slope 16.5 degrees
+wake_s_01     listed   800 m, ships  1262 m from 4 files (1260 to 1269), slope 22.8 degrees   more than 100 m apart
+wake_s_03     listed   886 m, ships   962 m from 5 files (960 to 994), slope 20.6 degrees
+wake_s_04     listed   935 m, ships   962 m from 5 files (960 to 994), slope 20.6 degrees
+wake_s_05     listed   849 m, ships   912 m from 4 files (846 to 920), slope 11.1 degrees
+6 of 45 recorders more than 100 m apart

@@ -1,0 +1,13 @@
+rows=3933 keyed=3933 adjacent=3664 unique=3643 assigned=771 two=771 attached=761 overlapping=138 linked=23 train_flags=28 restricted=97
+dates 13 views 17
+L 0 uncertain 0 stamp_ms 12737/8000 fits_at_edge 0
+size cases essential switch 2 1 2 2
+L 0 uncertain 1 stamp_ms 12737/8000 fits_at_edge 0
+size cases essential switch 2 1 2 2
+L 1/10 uncertain 0 stamp_ms 10247/8000 fits_at_edge 0
+size cases essential switch 3 1 3 3
+L 1/10 uncertain 1 stamp_ms 10247/8400 fits_at_edge 0
+size cases essential switch 3 1 3 3
+wider view lower 3709/1400 limit certified 1 max_low_changes 1
+wider day lower 3709/1400 limit certified 1 max_low_changes 1
+wider all lower 3709/1400 limit certified 1 max_low_changes 1

@@ -1,0 +1,17 @@
+sw05_199a and sw05_199b: 13.3 h, their minutes begin at 47.2 and 15.2 s, by number the last minute of sw05_199a runs 32.0 s into the next of sw05_199b
+sw05_199a and sw05_199c: 12.8 h, their minutes begin at 47.2 and 12.2 s, by number the last minute of sw05_199a runs 35.0 s into the next of sw05_199c
+sw05_199b and sw05_199c: 11.1 h, their minutes begin at 15.2 and 12.2 s, by number the last minute of sw05_199b runs  3.0 s into the next of sw05_199c
+sw17_182a and sw17_182b: 12.4 h, their minutes begin at 35.0 and 16.2 s, by number the last minute of sw17_182a runs 18.8 s into the next of sw17_182b
+sw17_186a and sw17_186b: 12.0 h, their minutes begin at 51.2 and 58.2 s, by number the last minute of sw17_186b runs  7.0 s into the next of sw17_186a
+sw19_241a and sw19_241b: 20.9 h, their minutes begin at 51.2 and 16.2 s, by number the last minute of sw19_241a runs 35.0 s into the next of sw19_241b
+sw19_244a and sw19_245a: 10.5 h, their minutes begin at  6.2 and  0.0 s, by number the last minute of sw19_244a runs  6.2 s into the next of sw19_245a
+sw19_248a and sw19_248b:  9.4 h, their minutes begin at  0.0 and  0.0 s, together
+sw19_250a and sw19_250b: 19.1 h, their minutes begin at  0.0 and 35.2 s, by number the last minute of sw19_250b runs 35.2 s into the next of sw19_250a
+sw19_254a and sw19_255b:  7.0 h, their minutes begin at  0.0 and 43.2 s, by number the last minute of sw19_255b runs 43.2 s into the next of sw19_254a
+sw19_254a and sw19_255c:  6.1 h, their minutes begin at  0.0 and  0.0 s, together
+sw19_254a and sw19_255d:  4.3 h, their minutes begin at  0.0 and  0.0 s, together
+sw19_255b and sw19_255c:  8.2 h, their minutes begin at 43.2 and  0.0 s, by number the last minute of sw19_255b runs 43.2 s into the next of sw19_255c
+sw19_255b and sw19_255d:  4.3 h, their minutes begin at 43.2 and  0.0 s, by number the last minute of sw19_255b runs 43.2 s into the next of sw19_255d
+sw19_255c and sw19_255d:  4.3 h, their minutes begin at  0.0 and  0.0 s, together
+sw19_259a and sw19_259b:  5.0 h, their minutes begin at 23.2 and 47.2 s, by number the last minute of sw19_259b runs 24.0 s into the next of sw19_259a
+16 pairs, 12 of them do not begin together

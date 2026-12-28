@@ -1,0 +1,9 @@
+# Which train retains a remote mark?
+
+27 December 2026 · @alitsvin with Codex · T-3563. The [parent comparison](../peak-restarts/README.md) reports both or fewer than two marks. We know one of 270 close and 190 of 301 wide windows retained both. Here condition on exactly one represented train and ask which one. A retrospective export diagnostic after the minute is complete. No independent animal identity, acoustic detection or response ground truth.
+
+Use [the parent plan](../peak-restarts/plan.md) and audit.py on the same four pinned tables. Mode M only, same 230 matched events with both close and wide receivers, identical projections, hit radius and train lists. Count zero, one and two represented trains in each arm. For windows with exactly one represented train predict the one with the earlier projected remote arrival. Compare later (complement), earlier local anchor (first local receiver, same ordinal) and higher printed local train median level from voices (ties abstain). Do not use order in the export as a predictor.
+
+Score correct / decided and coverage among singletons. Average decided receivers within event, events within UTC evening as defined by parent, then evenings equally. Show raw counts, omission of each evening, and an additional mean limited to evenings with at least ten qualifying events. Compare early remote against 50% and local order on the same eligible windows. Expect early remote to exceed both on close windows overall and after each evening omission, with ≥3 evenings and ≥10 events per evening in the restricted comparison. Otherwise no stable preference. Show wide windows separately and isolate remote versus local order reversals. These selected windows do not estimate the detector behavior in all recordings.
+
+Independently replay, test receiver disagreement and level, and vary matching tolerance. No raw marks, record identifiers or private diagnostics.

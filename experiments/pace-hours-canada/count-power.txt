@@ -1,0 +1,18 @@
+station 4: 7852 trains, 0 files left out as repeats
+station 5: 9043 trains, 0 files left out as repeats
+station 6: 3759 trains, 0 files left out as repeats
+station 13: 2735 trains, 0 files left out as repeats
+station 15: 4638 trains, 0 files left out as repeats
+station 16: 4717 trains, 0 files left out as repeats
+station 17: 16730 trains, 0 files left out as repeats
+station 19: 7687 trains, 0 files left out as repeats
+57161 trains
+44406 clean trains, 19788 with a clear spacing
+different whales 0.5 to 3.1 h apart: 44857 pairs, 17192 trains, 566 weeks; 1 to 3 days apart: 353371 pairs
+heaviest week 4% of the pairs; by deployment {'AMAR370_stn6': 327, 'AMAR373_stn4': 1326, 'AMAR374_stn5': 1394, 'AMAR377_stn15': 936, 'AMAR383_stn17': 8332, 'AMAR384_stn16': 402, 'AMAR385_stn19': 1439, 'AMAR386_stn13': 91, 'AMAR501_stn5': 3476, 'AMAR505_stn17': 13661, 'AMAR506_stn15': 2784, 'AMAR507_stn13': 459, 'AMAR508_stn6': 394, 'AMAR509_stn19': 6251, 'AMAR510_stn16': 818, 'AMAR511_stn4': 2767}
+share of the hours 0.00 (fades in 4 h), of the week 0.00: A -0.00, held in 1%; B -0.00, held in 2%
+share of the hours 0.00 (fades in 4 h), of the week 0.05: A +0.05, held in 100%; B +0.01, held in 56%
+share of the hours 0.05 (fades in 4 h), of the week 0.00: A +0.03, held in 100%; B +0.03, held in 100%
+share of the hours 0.10 (fades in 4 h), of the week 0.00: A +0.07, held in 100%; B +0.07, held in 100%
+share of the hours 0.15 (fades in 4 h), of the week 0.00: A +0.10, held in 100%; B +0.10, held in 100%
+share of the hours 0.20 (fades in 4 h), of the week 0.05: A +0.18, held in 100%; B +0.15, held in 100%

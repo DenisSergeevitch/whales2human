@@ -1,0 +1,11 @@
+pace, rule sure: +0.21 (+0.11 to +0.34), 746 later whales on 54 days worth 16.5, days turned as high 0.0000; without the two heavy days +0.21 (+0.11 to +0.37), 578 later whales on 52 days worth 20.4, days turned as high 0.0001   STANDS
+pace, rule ends: +0.25 (+0.15 to +0.38), 886 later whales on 61 days worth 14.9, days turned as high 0.0000; without the two heavy days +0.26 (+0.16 to +0.40), 652 later whales on 59 days worth 22.8, days turned as high 0.0000
+pace, rule first: +0.22 (+0.13 to +0.35), 1008 later whales on 67 days worth 17.0, days turned as high 0.0000; without the two heavy days +0.23 (+0.12 to +0.37), 764 later whales on 65 days worth 24.8, days turned as high 0.0000
+sideways, rule sure: +0.49 (+0.39 to +0.59), 616 later whales on 46 days worth 16.3, days turned as high 0.0000; without the two heavy days +0.51 (+0.40 to +0.63), 471 later whales on 44 days worth 20.2, days turned as high 0.0000   STANDS
+sideways, rule ends: +0.44 (+0.36 to +0.56), 707 later whales on 56 days worth 14.8, days turned as high 0.0000; without the two heavy days +0.48 (+0.36 to +0.60), 514 later whales on 54 days worth 22.3, days turned as high 0.0000
+sideways, rule first: +0.41 (+0.33 to +0.50), 813 later whales on 65 days worth 16.4, days turned as high 0.0000; without the two heavy days +0.43 (+0.30 to +0.54), 605 later whales on 63 days worth 24.5, days turned as high 0.0000
+without a vote, season by season, and as a forecast learned on the other seasons
+  test, pace: +0.19 (+0.05 to +0.47), 630 pairs, 197 later whales on 13 days; forecast 0.23 times, +5.1% (-0.9% to +16.2%)
+  test, sideways: +0.44 (+0.36 to +0.69), 600 pairs, 175 later whales on 10 days; forecast 0.54 times, +11.6% (+7.6% to +21.7%)
+  development, pace: +0.21 (+0.10 to +0.37), 994 pairs, 549 later whales on 41 days; forecast 0.32 times, +4.6% (-3.4% to +14.9%)
+  development, sideways: +0.50 (+0.38 to +0.63), 791 pairs, 441 later whales on 36 days; forecast 0.79 times, +10.0% (+2.1% to +18.5%)

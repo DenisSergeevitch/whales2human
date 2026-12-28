@@ -87,6 +87,8 @@ These are **160 pairs of clicks**, each tested 12 ways. Both deployments passed 
 
 **Use the flag to review a proposed overlap.** Moving the window just 4 ms cut recovery to 22–27%. When we tried all eligible substitutes for B, at least one wrong template passed in about 35% of settings. A second path from the same emitter could also pass. On the original 11 Blake cases under 4 ms, cancellation flagged ten, including the three found by the 2 ms picker. Case 22 also passed with a deliberately altered template. [These checks](../../experiments/ble-missing-middle/mixtures.md#what-this-tells-us-about-blake) cannot tell which natural cases really included two clicks.
 
+A [separate fourth-channel test](../failed/ble-folded-returns.md) on constructed overlaps at Blake accepted 20/22 two-track mixtures and 12/22 possible returns. At most one of 44 one-input trials passed in any control. A delayed copy taking the original path misses an important alternative.
+
 **Check the ends of tracks separately.** [@abarsegov's matched challenge](../../experiments/ble-missing-middle/mixtures.md#what-if-there-is-no-following-mark) used earlier exemplars and a search for the midpoint. Recovery was lower before a gap than on continuing tracks at both Blake and Savannah. A missed overlap just before a gap offers weak evidence of a true pause.
 
 ## Limits and next test

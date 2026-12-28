@@ -1,0 +1,10 @@
+verified clips histories 18 1073
+method infeasible first rescue both any | mixture_first rescue both any
+P 0 14 2 12 16 | 5 2 4 7
+D 0 12 2 7 14 | 3 2 1 5
+earliest 0 8 0 5 8 | 1 0 1 1
+unrestricted 0 14 2 14 16 | 5 2 5 7
+ceiling 0 18 0 17 18 | 9 0 8 9
+P versus D wins losses omission range 2 0 1 2
+P versus earliest wins losses omission range 6 0 5 6
+P versus unrestricted wins losses omission range 0 0 0 0

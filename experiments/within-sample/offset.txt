@@ -1,0 +1,11 @@
+integer offset checks 120 including ties, rate groups and common phases
+marks unique tails off-wear-blocks middle-blocks early late 268425 268425 53145 18 17 2005 2445
+views dates 12 9 decimal segmentation changed views 0
+decimal early late 2005 2445
+bounds in ms 0 1 2 5 10 20 50
+A common, by rate, by view 0.0010833 -0.0007574 -0.0156587
+date deletion ranges -0.0019621 0.0045646 -0.0050285 0.0040404 -0.0194791 -0.0099571
+bounded 0.0064315 -0.0026643 -0.0044804 -0.0093442 -0.0136039 -0.0153315 -0.0156587 first nonpositive 1
+M common, by rate, by view 0.0201709 0.0161981 -0.0033776
+date deletion ranges 0.0074721 0.0295546 0.0025251 0.0264633 -0.0145506 0.0059236
+bounded 0.0281400 0.0208297 0.0149880 0.0119949 0.0062760 -0.0022790 -0.0033776 first nonpositive 17

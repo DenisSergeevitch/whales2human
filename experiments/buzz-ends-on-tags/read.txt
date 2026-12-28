@@ -1,0 +1,45 @@
+Answer: LESS STEADY, not excluded: clicks lost in a row, extra clicks | 13 whales with a vote, 2283 finished ends
+   calls less buzzes, steady, one mistake forgiven in the buzzes: +23 points (+6 to +38)
+   calls less buzzes, two steps before less last two: +30 points (+14 to +45)
+   calls less buzzes, steady, nothing forgiven: +45 points (+24 to +64)
+   calls less buzzes, last two steps up: +13 points (-4 to +27)
+   calls less buzzes, two steps before them up: +43 points (+25 to +59)
+   double gaps: -0.0 (-0.6 to 0.5)
+   long gaps: 2.9 (1.0 to 5.0)
+   split gaps: 3.8 (1.7 to 6.2)
+   ends with a deep step back: 34.4 (22.3 to 45.8)
+   could it be the lists? single lost clicks: excluded, clicks lost in a row: not excluded, extra clicks: not excluded, clicks marked at a wrong pulse: excluded
+Second question, mostly in the two steps before the last two: cannot say
+
+                                  buzzes finished    steady   forgiven   last two     before
+calls                15 dates                 188        81%        87%        89%        88%
+Azores 2021          sw21_196a        65       44        45%        66%        75%        59%
+Azores 2021          sw21_211a       236      182        32%        58%        68%        46%
+Azores 2021          sw21_215a        34       27        63%        74%        89%        74%
+Mediterranean 2003   sw03_249c       120       84        79%        82%        96%        80%
+New Zealand 2013     pm13_061a        37       35        26%        49%        74%        29%
+Norway 2019          sw19_241a       318      295        29%        53%        74%        42%
+Norway 2019          sw19_248b       268      231        23%        56%        66%        32%
+Norway 2019          sw19_250a       251      230        22%        50%        63%        39%
+Norway 2019          sw19_253b+c     371      249        24%        49%        77%        31%
+Norway 2019          sw19_254a       412      409        53%        65%        90%        58%
+Norway 2019          sw19_255b       199      186        26%        49%        73%        38%
+Norway 2019          sw19_255c       222      209        21%        55%        61%        33%
+Norway 2019          sw19_259a       104      102        22%        53%        75%        28%
+without a vote, fewer than 60% of the buzzes with a finished end:
+Azores 2021          sw21_209a        24        1       100%       100%       100%       100%
+Mediterranean 2003   sw03_247a        36       18        61%        61%        89%        67%
+Mediterranean 2003   sw03_249a        35       16        44%        56%        88%        56%
+Mediterranean 2003   sw03_253c        34        6        33%        33%        50%        33%
+
+The same answer in other ways:
+   Azores 2021: 3 |       47%        66%        77%        60% | calls less buzzes, one mistake forgiven +15 (-22 to +52) | OPEN
+   Mediterranean 2003: 1 |       79%        82%        96%        80%
+   New Zealand 2013: 1 |       26%        49%        74%        29%
+   Norway 2019: 8 |       27%        54%        72%        37% | calls less buzzes, one mistake forgiven +28 (+12 to +41) | LESS STEADY, not excluded: clicks lost in a row, extra clicks
+   without Norway: 5 |       49%        66%        80%        57% | calls less buzzes, one mistake forgiven +15 (-13 to +43) | OPEN
+   without sw21_211a: 12 |       36%        58%        76%        45% | calls less buzzes, one mistake forgiven +23 (+6 to +38) | LESS STEADY, not excluded: clicks lost in a row, extra clicks
+   all whales with five finished ends, vote or not: 16 |       38%        57%        75%        46% | calls less buzzes, one mistake forgiven +24 (+8 to +39) | LESS STEADY, not excluded: clicks lost in a row
+   days, each with one vote: 12 |       37%        59%        76%        46% | calls less buzzes, one mistake forgiven +22 (+5 to +37) | LESS STEADY, not excluded: clicks lost in a row, extra clicks
+   ends after which the whale clicks on within a second: 13 |       36%        54%        69%        52% | calls less buzzes, one mistake forgiven +27 (+9 to +43) | LESS STEADY, probably the whales
+   whales less steady than the calls (81%), one mistake forgiven: 12 of 13

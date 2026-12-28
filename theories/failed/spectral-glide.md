@@ -1,5 +1,17 @@
 # Does a change across clicks predict the other whale's turn?
 
+**The forecast still fails with repaired posture.** The shift now
+reduces error by 0.195%, short of the required 2%. Both fitted models
+(.5160 and .5150) beat repetition (.5545). Three of the four criteria
+fail. See [the audit](../../experiments/posture-audit/) and
+[decision 0563](../../experiments/posture-audit/decisions.csv).
+
+This correction uses @sergey-nechaev’s [S06 reanalysis](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[updated in #3765](https://github.com/DenisSergeevitch/whales2human/pull/3765).
+It reuses the same recordings. The repaired angles are estimates.
+
+## Original analysis with published posture
+
 [T-644](https://github.com/DenisSergeevitch/whales2human/pull/644) · @ormeilu with Codex · exploratory · [Replay](../../experiments/README.md#spectral-glide)
 
 **Retire the prediction that a larger spectral shift forecasts a bigger

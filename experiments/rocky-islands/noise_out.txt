@@ -1,0 +1,11 @@
+what comes back, taken out:
+   the angle (as planned): rule 1 0.2204, new and known recordings together 0.2867. Two hydrophones differ by 4.67 at one place, 5.85 the same one at two places, 5.65 nothing in common. Halves: 13 hydrophones, rank correlation +0.51, chance 0.04097
+   angle and noise: rule 1 0.0425, new and known recordings together 0.0155. Two hydrophones differ by 3.86 at one place, 8.01 the same one at two places, 5.39 nothing in common. Halves: 13 hydrophones, rank correlation +0.51, chance 0.04078
+   angle, noise and loudness: rule 1 0.0241, new and known recordings together 0.0155. Two hydrophones differ by 3.04 at one place, 6.25 the same one at two places, 5.33 nothing in common. Halves: 13 hydrophones, rank correlation +0.59, chance 0.01932
+   goes with the noise over 15 hydrophones: rank correlation +0.57, chance 0.028 to either side
+the stretch, taken out:
+   the angle (as planned): rule 1 0.1111, new and known recordings together 0.0386. Two hydrophones differ by 0.16 at one place, 0.17 the same one at two places, 0.20 nothing in common. Halves: 13 hydrophones, rank correlation +0.88, chance 0.00011
+   angle and noise: rule 1 0.5076, new and known recordings together 0.2232. Two hydrophones differ by 0.12 at one place, 0.13 the same one at two places, 0.15 nothing in common. Halves: 13 hydrophones, rank correlation +0.86, chance 0.00014
+   angle, noise and loudness: rule 1 0.5076, new and known recordings together 0.2232. Two hydrophones differ by 0.12 at one place, 0.13 the same one at two places, 0.15 nothing in common. Halves: 13 hydrophones, rank correlation +0.87, chance 0.00010
+   goes with the noise over 15 hydrophones: rank correlation +0.68, chance 0.006 to either side
+the noise itself, halves: 13 hydrophones, rank correlation +0.87, chance 0.00016

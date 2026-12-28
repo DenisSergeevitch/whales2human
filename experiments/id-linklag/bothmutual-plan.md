@@ -1,0 +1,5 @@
+# Does requiring reciprocal uniqueness remove three-mark substitutes?
+
+Exploratory diagnostic using the [two-sided loss plan](both-plan.md) on the same S01 catalogue and 366 ledger pairs. For each of its 25 systematic deletions, retain every eligible row as a potential competitor in both directions. Use its ordered three-mark, 1 ms range and 100 ms matched-onset clock test. Count distinct compatible rows. Compare a single candidate against additionally requiring that candidate to have only the query as a match. No iterative pruning.
+
+Hide the designated partner by deleting its entire opposite-side row including all incident edges. Retain every other competitor. Report trials, correct, wrong, abstained, queries correct throughout and unique substitute trials and affected queries by date, direction and equal vs different loss. Check whether mutual filtering removes all errors without sacrificing correct decisions. The same records recur, so this is not independent validation or emitter attribution.

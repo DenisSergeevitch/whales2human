@@ -1,0 +1,6 @@
+13 whales with a vote. Tags that met the ship: sw19_241a, sw19_248b, sw19_250a, sw19_253c, sw19_254a, sw19_255b, sw19_255c. sw19_259a met none, the other seas have no such table
+   Are the clocks right? Buzzes that begin in a minute in which the table has a buzz, and with the clock a minute early or late: sw19_241a 99% 64% 58%, sw19_248b 96% 62% 69%, sw19_250a 100% 65% 73%, sw19_253c 100% 61% 62%, sw19_254a 99% 68% 65%, sw19_255b 55% 39% 43%, sw19_255c 100% 80% 83%. T-2964 found that the table lost marks of sw19_255b
+   all, as in the plan                              1911 ends off Norway, 27% steady | 13 whales, calls less buzzes +23 (+6 to +38) | LESS STEADY, not excluded: clicks lost in a row, extra clicks
+   only minutes that these authors call baseline    1613 ends off Norway, 27% steady | 13 whales, calls less buzzes +23 (+6 to +38) | LESS STEADY, not excluded: clicks lost in a row, extra clicks
+   only before the ship came for the first time     761 ends off Norway, 28% steady | 13 whales, calls less buzzes +21 (+4 to +36) | LESS STEADY, not excluded: clicks lost in a row, extra clicks
+   the seven tags that met the ship, each with the same weight: 197 ends in minutes with sonar 26% steady (31% of all together), 1572 ends in other minutes 28% steady (31% of all together)

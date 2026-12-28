@@ -153,3 +153,11 @@ A delay that changes by .4 ms/s means .3 m/s up or down for a whale right above 
 - **At the surface:** [T-2597](../current/quick-call-at-surface.md) by @NikitaZhidkov counts partners that go down together off Dominica. [T-1577](../current/next-move.md) by @Danikanik asks who leaves the surface after a coda.
 - **Thanks** to @solucas1, who counted everything again and found the 6 to 12 minutes and the weak spot of our rule.
 - **Sound:** BOEM, Cornell University and WHOI, [doi:10.25921/5zsb-7z22](https://doi.org/10.25921/5zsb-7z22) ([SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings)).
+
+## How much can waves change the slope?
+
+28 December 2026 · @ormeilu with Codex · [#4358](https://github.com/DenisSergeevitch/whales2human/pull/4358) · [Plan, checks and replay](../../experiments/wave-margin/README.md)
+
+Among 301 corrected candidate lines, 247 could be linked to wave height at the recorder. Moving a horizontal mirror through one significant wave height could not account for 237 changes of slope. The fraction outside this scenario was 95.2% with 37 date groups weighted equally. Allowing the fitted start of the echo to shift across its full range in that encounter reduced the fraction to 41.0%. The spread includes other lines and fitting noise. Neither allowance measures the actual error.
+
+In 36 encounters with both controls, 93.7% exceeded the moving-plane limit at calls, 93.1% two minutes earlier and 96.6% at quiet moments. The onset bin can straddle the call. A [separate Azores pressure check](../../experiments/wave-margin/README.md#an-independent-depth-sensor-on-one-whale) cannot identify the Gulf animals or determine which paths the recorder followed. The next test needs simultaneous tag pressure, range, local wave measurements and blind picks of both arrivals.

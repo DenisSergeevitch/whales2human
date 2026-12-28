@@ -1,0 +1,40 @@
+1. Trend of the misfit, as degrees of false drift per minute (0.001 of length are 0.057 degrees)
+   whole tracks     BACNH   614 tracks in 28 runs of dates: middle size 0.0251, middle error 0.0328, left beyond the errors 0.0225 (0.0138 to 0.0292)
+   whole tracks     CQSH    282 tracks in 24 runs of dates: middle size 0.0263, middle error 0.0299, left beyond the errors 0.0200 (0.0164 to 0.0245)
+   whole tracks     CBCH     43 tracks in 10 runs of dates: middle size 0.0201, middle error 0.0285, left beyond the errors 0.0159 (0.0000 to 0.0245)
+   whole tracks     KEMFH    38 tracks in  8 runs of dates: middle size 0.0263, middle error 0.0270, left beyond the errors 0.0084 (0.0033 to 0.0378)
+   whole tracks     all     977 tracks in 70 runs of dates: middle size 0.0251, middle error 0.0310, left beyond the errors 0.0206 (0.0150 to 0.0252)
+   within one file  BACNH   743 tracks in 27 runs of dates: middle size 0.0320, middle error 0.0404, left beyond the errors 0.0347 (0.0300 to 0.0389)
+   within one file  CQSH    331 tracks in 24 runs of dates: middle size 0.0328, middle error 0.0347, left beyond the errors 0.0283 (0.0225 to 0.0357)
+   within one file  CBCH     45 tracks in 10 runs of dates: middle size 0.0222, middle error 0.0403, left beyond the errors 0.0179 (0.0037 to 0.0275)
+   within one file  KEMFH    43 tracks in  8 runs of dates: middle size 0.0235, middle error 0.0237, left beyond the errors 0.0159 (0.0000 to 0.0347)
+   within one file  all    1162 tracks in 69 runs of dates: middle size 0.0317, middle error 0.0376, left beyond the errors 0.0309 (0.0267 to 0.0347)
+   The whales of these stretches drift by 0.1080 degrees a minute in the middle
+
+2. Do the misfits of two whales go the same way? Product of the two trends, each by its error and cut at 3
+   12 to 60 degrees: +0.08 (-0.05 to +0.17), 422 pairs in 45 runs of dates
+   60 to 180 degrees: +0.25 (-0.04 to +0.52), 161 pairs in 26 runs of dates
+
+3. What such a slip does to the score. Whales turned at random, then one slip for all whales of a stretch, 300 tries each
+   score of the paired stretches as they are +0.212
+   no slip                (0.0000): -0.003 on average, as much as found or more in 0.3%
+   upper limit of 1       (0.0252): +0.023 on average, as much as found or more in 0.0%
+   0.02 degrees a minute  (0.0200): +0.015 on average, as much as found or more in 0.0%
+   0.05 degrees a minute  (0.0500): +0.071 on average, as much as found or more in 1.7%
+   0.1 degrees a minute   (0.1000): +0.205 on average, as much as found or more in 47.7%
+
+4. Would step 1 see a slip? Planted in the misfits of all tracks, 100 tries: size found, middle of the tries
+   0.005 degrees a minute: 0.0219
+   0.010 degrees a minute: 0.0238
+   0.020 degrees a minute: 0.0309
+   0.050 degrees a minute: 0.0566
+
+5. One hydrophone alone slips, the same one at all places. Upper limits (97.5%) in microseconds a minute, and what they do to the score
+   a: from all that is left of the misfits, as in 1. b: from the part that two whales of a stretch share, as they must if clocks do it
+   hydrophone 1: pushes straight up or down. No misfit shows it, and it moves no bearing of a whale that is heard flat
+   hydrophone 2, a: +0.37, upper limit 0.48: score +0.018 on average, as much as found or more in 0.3%
+   hydrophone 2, b: +0.10, upper limit 0.15: score -0.004 on average, as much as found or more in 0.0%
+   hydrophone 3, a: +0.33, upper limit 0.48: score +0.050 on average, as much as found or more in 1.3%
+   hydrophone 3, b: +0.08, upper limit 0.13: score +0.004 on average, as much as found or more in 1.0%
+   hydrophone 4, a: +0.31, upper limit 0.41: score +0.017 on average, as much as found or more in 0.0%
+   hydrophone 4, b: -0.08, upper limit 0.13: score -0.002 on average, as much as found or more in 0.0%

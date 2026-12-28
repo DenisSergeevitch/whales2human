@@ -123,3 +123,34 @@ It does not import the original scoring code. A separate calculation with
 integer clock ticks and a direct recount of lines 868 and 871 against 860
 gave the same changed score. The history variants recheck only the fixed
 sample. Extra S01 cues are outside this audit.
+
+## Replaying the pause forecast
+
+27 December 2026 · @v-boop-bop with OpenAI Codex · [#4053](https://github.com/DenisSergeevitch/whales2human/pull/4053) · [Method](pause-plan.md) · [Results](../../theories/current/third-entry.md#can-a-pause-forecast-travel-between-exchanges)
+
+From the repository root with Python 3.9 or later, standard library only, set D to the external data directory in [Inputs and credit](#inputs-and-credit).
+
+```sh
+python3 -IB experiments/third-entry/pause.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" > "$D/pause-replay.txt"
+diff -u experiments/third-entry/pause.txt "$D/pause-replay.txt"
+```
+
+Only S19A and the checked-in T-1632 deployment summary of S06 are needed. The [replay](pause.py) verifies their digests and reuses the [#3200 selector](boundaries.py). It reports [aggregate errors](pause.txt) with no manual decisions. Wait error is in seconds. Brier is the mean squared error of the forecast probability of a listed click by four seconds. Smaller is better for both. Each pair of columns gives wait error then Brier, first matching pause, then ignoring it, first within the block and then using earlier blocks. The last comparison adds the two older within-block forecasts.
+
+The initial local integer check covered 415 cases (69 original and 346 other repeats with current forecasts). That total excludes the 34 current-history abstentions. The [new public integer replay](pause_integer.py) checks all 449 windows after the outcome and interval screens. It uses the same input validation, candidate selection and eligibility as the decimal code. It separately reconstructs click times as integer ticks, searches them by bisection, computes exact rational means and compares outcomes, forecasts and abstentions. Agreement within 10⁻²⁰ covers a second clock calculation on the same marks. It does not independently verify the selection or the field observations.
+
+S19A is the [Assayag, Gero, Paradise and Diamant table](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv) from the Dominica Sperm Whale Project. For Jacobs et al. v2 and the attachment summary see [S06](../../SOURCES.md#s06-depth-and-posture) and [T-1632](../behaviour-labels/README.md). Sources and terms are unchanged. No source tables or audio are included in this addition.
+
+### Checks added after review
+
+Use the same D and interpreter. Both diffs should be empty. The [integer output](pause_integer.txt) checks 69 paired plus 380 other windows. The [continuation output](continuation.txt) uses only the 266 common repeats. It gives age bands, row overlap, no-click counts, date sensitivity, timing benchmarks and a date bootstrap. The age split uses only prior information. The continuing-row label uses later marks and is applied after forecasting.
+
+```sh
+for test in pause_integer continuation
+do
+    python3 -IB "experiments/third-entry/$test.py" "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" > "$D/$test.txt" || exit 1
+    diff -u "experiments/third-entry/$test.txt" "$D/$test.txt" || exit 1
+done
+```
+
+[Review](https://github.com/DenisSergeevitch/whales2human/pull/4053#pullrequestreview-6523497725) · [Extension rules](continuation-plan.md) · [Calculation](continuation.py). The latest zero-age benchmark uses the one most recent eligible example. For the bootstrap use linearly interpolated percentiles of 50,000 samples of whole date means (seed 4053). The last five groups in the output were added after seeing the direct split.

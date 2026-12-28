@@ -100,7 +100,7 @@ We ran two more that compare numbers within a file, after the score. **Both stan
 | Result | By file | By conversation |
 | --- | --- | --- |
 | [T-1560](agreement-scale.md): whales of one episode use the same kind of coda, whether or not one has just called | .516 within 5 s, .510 elsewhere in the episode | .515 and .512, same verdict |
-| [T-1866](tempo-agreement-scale.md): codas of two whales within 5 s are closer in tempo than over 15 s apart | +.052 (+.020 to +.092) | +.044 (+.012 to +.087) |
+| [T-1866](tempo-agreement-scale.md): codas of two whales within 5 s are closer in tempo than over 15 s apart *(28 December 2026, note by @lebedevilya: the +.052 is partly rhythm. It is +.034 with listed types and +.001 with the lower middle gap, [correction](tempo-agreement-scale.md#correction-27-december-2026). Not rerun by conversation.)* | +.052 (+.020 to +.092) | +.044 (+.012 to +.087) |
 
 T-1866 leaves open that one whale was given two numbers. T-2307 tested that: it does not explain the result if it holds through a whole conversation. Single wrong numbers stay open.
 

@@ -1,0 +1,69 @@
+1. One whale left out each time
+   without sw19_241a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +22 (+5 to +38) | long gaps 3.0 (1.1 to 5.4), split gaps 4.1 (1.8 to 6.6)
+   without sw19_248b                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +23 (+5 to +38) | long gaps 2.8 (0.9 to 5.2), split gaps 3.6 (1.4 to 6.2)
+   without sw19_250a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +22 (+5 to +37) | long gaps 2.9 (0.9 to 5.3), split gaps 3.9 (1.5 to 6.4)
+   without sw19_253b+c                            LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +22 (+5 to +37) | long gaps 2.9 (0.9 to 5.3), split gaps 3.9 (1.6 to 6.5)
+   without sw19_254a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +23 (+6 to +38) | long gaps 3.1 (1.2 to 5.4), split gaps 4.1 (2.0 to 6.6)
+   without sw19_255b                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +22 (+5 to +37) | long gaps 3.0 (1.1 to 5.3), split gaps 3.9 (1.6 to 6.5)
+   without sw19_255c                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +23 (+5 to +38) | long gaps 2.8 (0.8 to 5.2), split gaps 3.6 (1.4 to 6.1)
+   without sw19_259a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +22 (+5 to +38) | long gaps 2.6 (0.8 to 4.9), split gaps 3.8 (1.5 to 6.4)
+   without sw03_249c                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +25 (+9 to +39) | long gaps 3.1 (1.2 to 5.3), split gaps 4.1 (2.0 to 6.5)
+   without sw21_196a                              LESS STEADY, probably the whales | second question yes | calls less buzzes +24 (+6 to +38) | long gaps 2.3 (1.0 to 3.8), split gaps 3.3 (1.5 to 5.1)
+   without sw21_211a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +23 (+6 to +38) | long gaps 2.8 (0.9 to 5.2), split gaps 3.7 (1.4 to 6.3)
+   without sw21_215a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +24 (+8 to +39) | long gaps 3.0 (1.1 to 5.3), split gaps 3.9 (1.6 to 6.5)
+   without pm13_061a                              LESS STEADY, not excluded: clicks lost in a row, extra clicks | second question cannot say | calls less buzzes +22 (+5 to +37) | long gaps 2.9 (0.9 to 5.2), split gaps 3.9 (1.6 to 6.5)
+   sw19_253b by itself: 40 finished ends in 158 buzzes
+   sw19_253c by itself: 209 finished ends in 213 buzzes
+
+2. The same click twice: marks less than 3 ms after the one before, inside the buzzes of the 13 whales
+   sw19_253c: 1 in 1 of 213 buzzes, middle one 0.8 ms after
+   sw21_196a: 82 in 21 of 65 buzzes, middle one 1.5 ms after
+   long calls: 21 in 6 of 188 calls, of S01 day 061 and S01 day 085 and S01 day 106 and S02 2013-02-11
+   without second marks up to 2 ms, 13 whales     LESS STEADY, probably the whales | second question yes | calls less buzzes +23 (+6 to +37) | long gaps 2.4 (1.1 to 3.8), split gaps 3.5 (1.8 to 5.4)
+   without second marks up to 3 ms, 13 whales     LESS STEADY, probably the whales | second question yes | calls less buzzes +23 (+6 to +37) | long gaps 2.4 (1.1 to 3.8), split gaps 3.5 (1.8 to 5.4)
+      the calls cleaned in the same way           LESS STEADY, probably the whales | second question yes | calls less buzzes +26 (+12 to +39) | long gaps 2.4 (1.1 to 3.8), split gaps 3.5 (1.8 to 5.4)
+      calls that turn steady or uneven by this: 0. Dates that lose their vote: S02 2013-02-11. Steady calls in %, then: 84 (74 to 95) on 14 dates
+   without second marks up to 5 ms, 13 whales     LESS STEADY, probably the whales | second question yes | calls less buzzes +23 (+6 to +37) | long gaps 2.4 (1.1 to 3.8), split gaps 3.6 (1.8 to 5.5)
+   without second marks up to 8 ms, 13 whales     LESS STEADY, probably the whales | second question yes | calls less buzzes +23 (+6 to +37) | long gaps 2.4 (1.1 to 3.7), split gaps 3.6 (1.8 to 5.5)
+
+3. Ends without any trace: none of the 2nd to 5th last gaps is 1.8 times its neighbours or longer, and no pair is split. Made-up lists: whales as steady as the calls, in the shape of buzzes
+                                                                    all ends: steady, forgiven | long, split gaps, deep steps, deeper than 24 ms | without any trace: share, steady, one mistake forgiven
+   the 13 new whales                                                36% 58% | 2.9% 3.8% 34% 27% | 69% 48% 60% (range 51 to 70; deeper than 24 ms 17 to 37)
+   long calls                                                       81% 87% | 2.1% 1.2% 14% 14% | 88% 92% 93%
+   made up, no mistakes                                             81% 87% | 0.6% 1.3% 10% 8% | 91% 86% 90%
+      13% lost, two or three in a row                               64% 77% | 2.7% 3.8% 24% 20% | 74% 81% 86%
+      the same, and an extra click in every fiftieth gap            60% 75% | 2.8% 4.9% 29% 24% | 70% 78% 85%
+      30% lost, two or three in a row                               38% 57% | 6.4% 8.0% 47% 42% | 49% 68% 75%
+      an extra click in every fourth gap                            33% 67% | 2.1% 9.7% 51% 42% | 49% 51% 73%
+      both at once                                                  18% 44% | 7.1% 12.7% 66% 57% | 32% 38% 59%
+      one in five lost                                              36% 67% | 3.4% 5.2% 51% 43% | 53% 61% 73%
+      30% marked 8 ms late                                          58% 68% | 0.6% 1.8% 10% 7% | 88% 62% 69%
+      30% marked 8 ms late and one in twenty lost                   48% 66% | 1.4% 2.7% 23% 18% | 76% 59% 68%
+      40% marked 8 ms late and one in ten lost                      37% 61% | 2.0% 3.8% 33% 26% | 67% 50% 62%
+      30% marked 12 ms late                                         50% 63% | 0.9% 2.4% 21% 8% | 83% 56% 64%
+      40% marked 12 ms late and one in twenty lost                  36% 58% | 1.9% 3.6% 32% 19% | 71% 47% 58%
+
+   The middles of the buzzes, their second third: clicks out of 1,000 that lie 3 to 16 ms off their place, where the two gaps around them add up to two usual ones (to 10%)
+   the 13 lists as they are                                         1 to 22
+   with 40% marked 8 ms late and one in ten lost                    476 to 574
+   with 40% marked 12 ms late and one in twenty lost                454 to 508
+
+4. Speed, and which calls
+   usual gap under 30 ms: 1906 of 2283 buzzes and 54 of 188 calls, 33 of these from one day
+   usual gap under 30 ms                                      50 calls on 5 dates 65% steady, 1906 buzzes of 13 whales 58% with one mistake forgiven, difference +6 (-51 to +60)
+   usual gap of 30 ms or more                                 132 calls on 12 dates 88% steady, 370 buzzes of 8 whales 54% with one mistake forgiven, difference +35 (+11 to +53)
+      of these buzzes 365 are from whales off Norway
+   inside the whales: slower half of the buzzes 34% steady, faster half 37%
+   only the Pacific calls                                     28 calls on 6 dates 73% steady, 2283 buzzes of 13 whales 58% with one mistake forgiven, difference +15 (-27 to +55)
+   only the calls off Dominica                                160 calls on 9 dates 87% steady, 2283 buzzes of 13 whales 58% with one mistake forgiven, difference +28 (+13 to +43)
+   dates with 1 finished call or more                         198 calls on 22 dates 73% steady, 2283 buzzes of 13 whales 58% with one mistake forgiven, difference +15 (-4 to +32)
+   dates with 2 finished calls or more                        194 calls on 18 dates 79% steady, 2283 buzzes of 13 whales 58% with one mistake forgiven, difference +20 (+5 to +35)
+   shorter calls, 9 to 15 clicks: 161 finished on 24 dates with three or more, 86% steady, 150 of them from the Pacific
+
+5. How often each step goes up, fourth last to last | how far a gap near the end usually lies from its neighbours | the last gap against the fifth last
+   long calls                  95%  93%  91%  96% | 11% | 3.1 times
+   the 13 new whales           67%  74%  81%  94% | 24% | 3.7 times
+   old whales off Norway       70%  73%  80%  92% | 17% | 2.9 times
+   old whales off Dominica     73%  75%  82%  91% | 23% | 3.6 times
+
+6. Of all 42 whales read so far, those with a vote and the one of S744A, 1 ends its buzzes at least as steadily as the calls (81%). Middle whale: 32%

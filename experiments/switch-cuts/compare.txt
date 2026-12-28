@@ -1,0 +1,8 @@
+S01=3840 valid=3826 retained=3472 S19A=3933 Bout-span fallback before filtering=41 matched after filtering=3383
+guy_coda_type rows=3472 voices=289 steps=2896 paired=1897 joint=139 score=+0.049512355
+multiple 79 paired 78
+first earliest 79
+last latest 79
+all 35 comparisons within 1e-12
+nonzero 35 comparisons within 1e-12
+conditional 35 comparisons within 1e-12

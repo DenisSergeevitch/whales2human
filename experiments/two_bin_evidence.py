@@ -14,7 +14,7 @@ from typing import NamedTuple
 
 def library():
     lib = Path(__file__).with_name("two_bin.py")
-    digest = "5d79d8738fbd83a4b6ccd448ec9154e88884f460b395d7dff3b78bb6a9bb9810"
+    digest = "a5017a70936b80d7bc3d48e0f634cf1425d9d9adc8d8dabc9b77b36dc4c41d80"
     if (not __debug__ or lib.is_symlink() or lib.stat().st_size > 100_000
             or sha256(lib.read_bytes()).hexdigest() != digest):
         raise ValueError("Check interpreter and input module")

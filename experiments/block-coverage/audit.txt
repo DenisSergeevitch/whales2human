@@ -1,0 +1,112 @@
+dates 14 blocks 221 starts 2888 sign counts + 0 - 84 117 20
+block T 12.062587762 mean 0.054581845 K 15 days 1
+residual at K-1 and K 0.129261073 -0.666596915
+two runs of 256 per faulty block give -0.289559547
+sensitivity 1/2 min m for 1..16 and N - - - - 150 121 109 102 98 95 93 91 90 89 88 87 80
+r 8 cap two -
+m-1 0.0510271416 m 0.0499007543 expected listed starts 1332.923
+r 221 cap two 80
+m-1 0.0500500681 m 0.0479996871 expected listed starts 1045.430
+NEGEXP expected blocks 56.759486 starts 786.842695
+independent upper 0.04978707 single shared reviewer 0.50037873
+sensitivity 3/4 min m for 1..16 and N - - 72 63 60 58 57 56 56 55 55 55 54 54 54 54 53
+r 8 cap two -
+m-1 0.0522343419 m 0.0494868416 expected listed starts 731.801
+r 221 cap two 53
+m-1 0.0505074730 m 0.0473990018 expected listed starts 692.597
+NEGEXP expected blocks 37.839658 starts 524.561797
+independent upper 0.04978707 single shared reviewer 0.25930481
+sensitivity 1 min m for 1..16 and N 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39
+r 8 cap two -
+m-1 0.0531921625 m 0.0488321491 expected listed starts 509.647
+r 221 cap two 39
+m-1 0.0531921625 m 0.0488321491 expected listed starts 509.647
+NEGEXP expected blocks 28.379743 starts 393.421348
+independent upper 0.04978707 single shared reviewer 0.04218104
+day T 0.721519571 mean 0.051537112 K 2 days 2
+residual at K-1 and K 0.221519571 -0.139591540
+two runs of 32 per faulty block give -0.018773170
+sensitivity 1/2 min m for 1..16 and N - - - - - - - - - - - - - - - - -
+r 8 cap two -
+r 221 cap two -
+sensitivity 3/4 min m for 1..16 and N - - - - - - - - - - - - - - - - -
+r 8 cap two -
+r 221 cap two -
+sensitivity 1 min m for 1..16 and N 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172 172
+r 8 cap two -
+m-1 0.0503907857 m 0.0483751543 expected listed starts 2247.674
+r 221 cap two 172
+m-1 0.0503907857 m 0.0483751543 expected listed starts 2247.674
+listed T 262.146800252 mean 0.090771053 K 5 days 1
+residual at K-1 and K 19.053207552 -25.858557154
+two runs of 512 per faulty block give -3.130174512
+sensitivity 1/2 min m for 1..16 and N - - - - - - - - - - - - - - - - 200
+r 8 cap two -
+r 221 cap two 200
+m-1 0.0500569526 m 0.0490408157 expected listed starts 2613.575
+sensitivity 3/4 min m for 1..16 and N - - 184 162 153 148 145 143 142 141 140 139 138 138 137 137 133
+r 8 cap two -
+m-1 0.0509468675 m 0.0497106427 expected listed starts 1868.706
+r 221 cap two 133
+m-1 0.0502380121 m 0.0487042379 expected listed starts 1738.027
+sensitivity 1 min m for 1..16 and N 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99
+r 8 cap two -
+m-1 0.0514758140 m 0.0493833012 expected listed starts 1293.719
+r 221 cap two 99
+m-1 0.0514758140 m 0.0493833012 expected listed starts 1293.719
+dates 13 blocks 150 starts 1622 sign counts + 0 - 55 79 16
+block T 7.737950527 mean 0.051586337 K 10 days 1
+residual at K-1 and K 0.037472244 -0.784841805
+two runs of 128 per faulty block give -0.309648466
+sensitivity 1/2 min m for 1..16 and N - - - - 146 118 106 100 96 93 91 89 88 87 86 85 77
+r 8 cap two -
+m-1 0.0504391609 m 0.0492944867 expected listed starts 1081.333
+r 150 cap two 77
+m-1 0.0520568870 m 0.0497652007 expected listed starts 832.627
+NEGEXP expected blocks 57.438494 starts 658.486581
+independent upper 0.04978707 single shared reviewer 0.50012687
+sensitivity 3/4 min m for 1..16 and N - - 70 62 58 57 56 55 54 54 54 53 53 53 53 53 51
+r 8 cap two -
+m-1 0.0509427471 m 0.0480901464 expected listed starts 594.733
+r 150 cap two 51
+m-1 0.0525689795 m 0.0490889597 expected listed starts 551.480
+NEGEXP expected blocks 38.292329 starts 438.991054
+independent upper 0.04978707 single shared reviewer 0.25679716
+sensitivity 1 min m for 1..16 and N 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+r 8 cap two -
+m-1 0.0530873739 m 0.0483893762 expected listed starts 410.907
+r 150 cap two 38
+m-1 0.0530873739 m 0.0483893762 expected listed starts 410.907
+NEGEXP expected blocks 28.719247 starts 329.243291
+independent upper 0.04978707 single shared reviewer 0.03672554
+day T 0.660609188 mean 0.050816091 K 2 days 2
+residual at K-1 and K 0.160609188 -0.200501923
+two runs of 32 per faulty block give -0.079683553
+sensitivity 1/2 min m for 1..16 and N - - - - - - - - - - - - - - - - -
+r 8 cap two -
+r 150 cap two -
+sensitivity 3/4 min m for 1..16 and N - - - - - - - - - - - - - - - - -
+r 8 cap two -
+r 150 cap two -
+sensitivity 1 min m for 1..16 and N 117 117 117 117 117 117 117 117 117 117 117 117 117 117 117 117 117
+r 8 cap two -
+m-1 0.0502013423 m 0.0472483221 expected listed starts 1265.160
+r 150 cap two 117
+m-1 0.0502013423 m 0.0472483221 expected listed starts 1265.160
+listed T 144.295359558 mean 0.088961381 K 5 days 1
+residual at K-1 and K 0.377071921 -25.622928079
+two runs of 256 per faulty block give -10.041459553
+sensitivity 1/2 min m for 1..16 and N - - - - - - - - - - - - - - - - 136
+r 8 cap two -
+r 150 cap two 136
+m-1 0.0500798404 m 0.0485922322 expected listed starts 1470.613
+sensitivity 3/4 min m for 1..16 and N - - 125 110 104 100 98 97 96 95 95 94 94 93 93 93 90
+r 8 cap two -
+m-1 0.0508564274 m 0.0490600406 expected listed starts 1048.893
+r 150 cap two 90
+m-1 0.0511131184 m 0.0488334008 expected listed starts 973.200
+sensitivity 1 min m for 1..16 and N 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+r 8 cap two -
+m-1 0.0521839324 m 0.0490777460 expected listed starts 724.493
+r 150 cap two 67
+m-1 0.0521839324 m 0.0490777460 expected listed starts 724.493

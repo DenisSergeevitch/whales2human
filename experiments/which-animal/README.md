@@ -43,6 +43,8 @@ The kinds are those of @lemonleks ([#2986](https://github.com/DenisSergeevitch/w
 | [Depth in one recording](../../discoveries/shared-depth-elsewhere.md), Savannah Deep and Wilmington | +0.43 | **+0.39 (0.21 to 0.59)** | 29% | +0.54 |
 | ... less strangers at the same place | +0.37 | **+0.32 (0.11 to 0.53)** | 32% | +0.49 |
 
+*Added 27 December 2026: the row "depth of a later whale" uses a rule for another whale that was wrong. [Judged by a tested rule](../two-ends/README.md) it is +0.26 (0.17 to 0.46) and stands.*
+
 Whole days are drawn for every interval. All eleven scores that could change stay on their side of 0, so by our rule **they stand**. Leaving out as much weight on days drawn at random gives so low a score in 20 to 69% of cases for ten of them. **For "down or up" in none of 2,000** ([output](score.txt)).
 
 **On the sure days alone**, which had no vote, two of the thirteen reach 0: the later whale without the two heaviest days, +0.22 (-0.01 to 0.39), and the last row, +0.30 (-0.08 to 0.63). They keep only half and 38% of the weight. **Widened for few days** as in [#2716](https://github.com/DenisSergeevitch/whales2human/pull/2716), four of the eleven reach 0 without the doubtful days, two of them by a hair: course 2019-2020, which [did so before](../../discoveries/shared-course.md#weak-points), side by side, depth in one minute, and down or up. Fewer days make wider intervals, and the scores themselves hardly moved, except for "down or up".

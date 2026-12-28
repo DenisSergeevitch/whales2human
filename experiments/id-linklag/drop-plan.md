@@ -1,0 +1,9 @@
+# Does matching from the first shared mark tolerate an absent opening?
+
+2026-12-27 · @alitsvin with Codex · exploratory extension of #3923 after close-competitor results. Freeze before deletion scores. Distinct from removing a whole coda or calibrating an eight-click train.
+
+Reuse near.py catalog, fixed #3643 line, all 366 S01 five-click ledger pairs and every eligible opposite 4–6 mark row. Each direction separately, remove each query click in turn. Keep the four remaining absolute timestamps, with the original 091a step correction, and no placeholder or indication of the deleted position. Offers unchanged. Never prefilter on the original query onset. Test both partner present and designated offer removed. Select exactly one qualifying offer or abstain.
+
+Baseline: the first observed query and offer marks meet the 100 ms start test, and some ordered four-mark match has raw offset range <=1 ms. Proposed: use the same range test but require the 100 ms gate on the first matched marks of that very subsequence instead. Use clock line at the corresponding A time. Count offers, not alignments. Report correct, other, abstain and substitute after removal, by date, direction and lost position. Require at least 50 percentage points more correct on missing openings on each date each direction, no decrease on remaining positions, and no full or missing-offer substitute under the proposed rule. Also report fraction of original queries surviving every position. Three dates in two encounters do not give independent errors.
+
+Independent recount, four-mark compatibility ceiling, frozen near-rival subset and clock sensitivity are diagnostics. Ledger uses partial click agreement, clock fit shares deployments, artificial missing marks are not known detector failures. No whale identity inference.

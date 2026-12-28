@@ -1,0 +1,180 @@
+119b rows excluded absent ambiguous duplicate ticks 94 0 0 1 4 89
+078b rows excluded absent ambiguous duplicate ticks 14 0 0 0 0 14
+078c rows excluded absent ambiguous duplicate ticks 58 0 0 1 8 49
+090a rows excluded absent ambiguous duplicate ticks 333 0 0 5 46 282
+090b rows excluded absent ambiguous duplicate ticks 295 0 0 2 42 251
+091a rows excluded absent ambiguous duplicate ticks 119 0 0 3 16 100
+091b rows excluded absent ambiguous duplicate ticks 128 0 0 0 17 111
+ceiling 30 trim 0
+119b wear excluded recent unmatchedMarks 31572 25751 506 60
+119b mark 29 departures 0 gaps {} unresolved 0
+119b comparison 5286 departures 788 gaps {} unresolved 0
+078b wear excluded recent unmatchedMarks 18288 9013 132 10
+078b mark 4 departures 0 gaps {} unresolved 0
+078b comparison 9139 departures 293 gaps {'pressure': 150} unresolved 150
+  seconds before pressure 1-150
+078c wear excluded recent unmatchedMarks 36143 24346 330 15
+078c mark 34 departures 0 gaps {} unresolved 0
+078c comparison 11433 departures 872 gaps {'end': 150} unresolved 150
+  seconds before end 1-150
+090a wear excluded recent unmatchedMarks 36851 22628 1587 147
+090a mark 135 departures 0 gaps {} unresolved 0
+090a comparison 12501 departures 673 gaps {'end': 150} unresolved 150
+  seconds before end 1-150
+090b wear excluded recent unmatchedMarks 32423 19843 1373 147
+090b mark 104 departures 0 gaps {} unresolved 0
+090b comparison 11103 departures 699 gaps {} unresolved 0
+091a wear excluded recent unmatchedMarks 31504 23148 394 79
+091a mark 21 departures 0 gaps {} unresolved 0
+091a comparison 7941 departures 923 gaps {} unresolved 0
+091b wear excluded recent unmatchedMarks 24127 20040 112 111
+091b mark 0 departures 0 gaps {} unresolved 0
+091b comparison 3975 departures 679 gaps {} unresolved 0
+earlier
+119b pairs controls 19 13 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+078b no pairs
+078c pairs controls 31 16 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090a pairs controls 135 83 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.014815 +0.014815 +0.014815
+090b pairs controls 68 45 mark/control gaps, unknown, dives 0 0 0 0 0 24 D complete, low, high +0.352941 +0.352941 +0.352941
+091a pairs controls 21 11 mark/control gaps, unknown, dives 0 0 0 0 0 5 D complete, low, high +0.238095 +0.238095 +0.238095
+091b no pairs
+deepening=False pairs controls 142 92 mark/control gaps, unknown, dives 0 0 0 0 0 7 D complete, low, high +0.049296 +0.049296 +0.049296
+deepening=True pairs controls 132 77 mark/control gaps, unknown, dives 0 0 0 0 0 24 D complete, low, high +0.181818 +0.181818 +0.181818
+119 pairs controls 19 13 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+078 pairs controls 31 16 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090+091 pairs controls 224 139 mark/control gaps, unknown, dives 0 0 0 0 0 31 D complete, low, high +0.138393 +0.138393 +0.138393
+omit None +0.046131 +0.046131 +0.046131
+omit 119 +0.069196 +0.069196 +0.069196
+omit 078 +0.069196 +0.069196 +0.069196
+omit 090+091 +0.000000 +0.000000 +0.000000
+later
+119b pairs controls 12 10 mark/control gaps, unknown, dives 0 0 0 0 0 3 D complete, low, high +0.250000 +0.250000 +0.250000
+078b pairs controls 4 4 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+078c pairs controls 34 29 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.058824 +0.058824 +0.058824
+090a pairs controls 122 76 mark/control gaps, unknown, dives 0 0 0 0 0 8 D complete, low, high +0.065574 +0.065574 +0.065574
+090b pairs controls 85 71 mark/control gaps, unknown, dives 0 0 0 0 0 22 D complete, low, high +0.258824 +0.258824 +0.258824
+091a pairs controls 21 12 mark/control gaps, unknown, dives 0 0 0 0 0 17 D complete, low, high +0.809524 +0.809524 +0.809524
+091b no pairs
+deepening=False pairs controls 147 115 mark/control gaps, unknown, dives 0 0 0 0 0 12 D complete, low, high +0.081633 +0.081633 +0.081633
+deepening=True pairs controls 131 88 mark/control gaps, unknown, dives 0 0 0 0 0 40 D complete, low, high +0.305344 +0.305344 +0.305344
+119 pairs controls 12 10 mark/control gaps, unknown, dives 0 0 0 0 0 3 D complete, low, high +0.250000 +0.250000 +0.250000
+078 pairs controls 38 33 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.052632 +0.052632 +0.052632
+090+091 pairs controls 228 159 mark/control gaps, unknown, dives 0 0 0 0 0 47 D complete, low, high +0.206140 +0.206140 +0.206140
+omit None +0.169591 +0.169591 +0.169591
+omit 119 +0.129386 +0.129386 +0.129386
+omit 078 +0.228070 +0.228070 +0.228070
+omit 090+091 +0.151316 +0.151316 +0.151316
+ceiling 2 trim 0
+119b wear excluded recent unmatchedMarks 31572 27167 67 89
+119b mark 0 departures 0 gaps {} unresolved 0
+119b comparison 4338 departures 778 gaps {} unresolved 0
+078b wear excluded recent unmatchedMarks 18288 13536 27 14
+078b mark 0 departures 0 gaps {} unresolved 0
+078b comparison 4725 departures 291 gaps {'pressure': 150} unresolved 150
+  seconds before pressure 1-150
+078c wear excluded recent unmatchedMarks 36143 26906 241 32
+078c mark 17 departures 0 gaps {} unresolved 0
+078c comparison 8979 departures 865 gaps {'end': 150} unresolved 150
+  seconds before end 1-150
+090a wear excluded recent unmatchedMarks 36851 29362 654 281
+090a mark 1 departures 0 gaps {} unresolved 0
+090a comparison 6834 departures 666 gaps {'end': 150} unresolved 150
+  seconds before end 1-150
+090b wear excluded recent unmatchedMarks 32423 25504 773 213
+090b mark 38 departures 0 gaps {} unresolved 0
+090b comparison 6108 departures 673 gaps {} unresolved 0
+091a wear excluded recent unmatchedMarks 31504 24332 278 100
+091a mark 0 departures 0 gaps {} unresolved 0
+091a comparison 6894 departures 913 gaps {} unresolved 0
+091b wear excluded recent unmatchedMarks 24127 20190 87 111
+091b mark 0 departures 0 gaps {} unresolved 0
+091b comparison 3850 departures 671 gaps {} unresolved 0
+earlier
+119b no pairs
+078b no pairs
+078c pairs controls 17 8 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090a pairs controls 1 1 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090b pairs controls 37 24 mark/control gaps, unknown, dives 0 0 0 0 0 20 D complete, low, high +0.540541 +0.540541 +0.540541
+091a no pairs
+091b no pairs
+deepening=False pairs controls 20 16 mark/control gaps, unknown, dives 0 0 0 0 0 7 D complete, low, high +0.350000 +0.350000 +0.350000
+deepening=True pairs controls 35 17 mark/control gaps, unknown, dives 0 0 0 0 0 13 D complete, low, high +0.371429 +0.371429 +0.371429
+078 pairs controls 17 8 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090+091 pairs controls 38 25 mark/control gaps, unknown, dives 0 0 0 0 0 20 D complete, low, high +0.526316 +0.526316 +0.526316
+omit None +0.263158 +0.263158 +0.263158
+omit 078 +0.526316 +0.526316 +0.526316
+omit 090+091 +0.000000 +0.000000 +0.000000
+later
+119b no pairs
+078b no pairs
+078c pairs controls 17 14 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.117647 +0.117647 +0.117647
+090a pairs controls 1 1 mark/control gaps, unknown, dives 0 0 0 0 0 1 D complete, low, high +1.000000 +1.000000 +1.000000
+090b pairs controls 37 31 mark/control gaps, unknown, dives 0 0 0 0 0 20 D complete, low, high +0.540541 +0.540541 +0.540541
+091a no pairs
+091b no pairs
+deepening=False pairs controls 19 17 mark/control gaps, unknown, dives 0 0 0 0 0 7 D complete, low, high +0.368421 +0.368421 +0.368421
+deepening=True pairs controls 36 29 mark/control gaps, unknown, dives 0 0 0 0 0 16 D complete, low, high +0.444444 +0.444444 +0.444444
+078 pairs controls 17 14 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.117647 +0.117647 +0.117647
+090+091 pairs controls 38 32 mark/control gaps, unknown, dives 0 0 0 0 0 21 D complete, low, high +0.552632 +0.552632 +0.552632
+omit None +0.335139 +0.335139 +0.335139
+omit 078 +0.552632 +0.552632 +0.552632
+omit 090+091 +0.117647 +0.117647 +0.117647
+ceiling 30 trim 150
+119b wear excluded recent unmatchedMarks 31422 25601 506 60
+119b mark 29 departures 0 gaps {} unresolved 0
+119b comparison 5286 departures 788 gaps {} unresolved 0
+078b wear excluded recent unmatchedMarks 18138 8863 132 10
+078b mark 4 departures 0 gaps {} unresolved 0
+078b comparison 9139 departures 293 gaps {'pressure': 150} unresolved 150
+  seconds before pressure 1-150
+078c wear excluded recent unmatchedMarks 35993 24346 330 15
+078c mark 34 departures 0 gaps {} unresolved 0
+078c comparison 11283 departures 872 gaps {'end': 150} unresolved 150
+  seconds before end 1-150
+090a wear excluded recent unmatchedMarks 36701 22628 1587 147
+090a mark 135 departures 0 gaps {} unresolved 0
+090a comparison 12351 departures 673 gaps {'end': 118} unresolved 118
+  seconds before end 1-118
+090b wear excluded recent unmatchedMarks 32273 19693 1373 147
+090b mark 104 departures 0 gaps {} unresolved 0
+090b comparison 11103 departures 699 gaps {'end': 18} unresolved 0
+091a wear excluded recent unmatchedMarks 31354 22998 394 79
+091a mark 21 departures 0 gaps {} unresolved 0
+091a comparison 7941 departures 923 gaps {} unresolved 0
+091b wear excluded recent unmatchedMarks 23977 19890 112 111
+091b mark 0 departures 0 gaps {} unresolved 0
+091b comparison 3975 departures 679 gaps {} unresolved 0
+earlier
+119b pairs controls 19 13 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+078b no pairs
+078c pairs controls 31 16 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090a pairs controls 135 83 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.014815 +0.014815 +0.014815
+090b pairs controls 68 45 mark/control gaps, unknown, dives 0 0 0 0 0 24 D complete, low, high +0.352941 +0.352941 +0.352941
+091a pairs controls 21 11 mark/control gaps, unknown, dives 0 0 0 0 0 5 D complete, low, high +0.238095 +0.238095 +0.238095
+091b no pairs
+deepening=False pairs controls 142 92 mark/control gaps, unknown, dives 0 0 0 0 0 7 D complete, low, high +0.049296 +0.049296 +0.049296
+deepening=True pairs controls 132 77 mark/control gaps, unknown, dives 0 0 0 0 0 24 D complete, low, high +0.181818 +0.181818 +0.181818
+119 pairs controls 19 13 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+078 pairs controls 31 16 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+090+091 pairs controls 224 139 mark/control gaps, unknown, dives 0 0 0 0 0 31 D complete, low, high +0.138393 +0.138393 +0.138393
+omit None +0.046131 +0.046131 +0.046131
+omit 119 +0.069196 +0.069196 +0.069196
+omit 078 +0.069196 +0.069196 +0.069196
+omit 090+091 +0.000000 +0.000000 +0.000000
+later
+119b pairs controls 12 10 mark/control gaps, unknown, dives 0 0 0 0 0 3 D complete, low, high +0.250000 +0.250000 +0.250000
+078b pairs controls 4 4 mark/control gaps, unknown, dives 0 0 0 0 0 0 D complete, low, high +0.000000 +0.000000 +0.000000
+078c pairs controls 34 29 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.058824 +0.058824 +0.058824
+090a pairs controls 122 76 mark/control gaps, unknown, dives 0 5 0 5 0 8 D complete, low, high +0.068376 +0.065574 +0.106557
+090b pairs controls 85 71 mark/control gaps, unknown, dives 0 1 0 0 0 22 D complete, low, high +0.258824 +0.258824 +0.258824
+091a pairs controls 21 12 mark/control gaps, unknown, dives 0 0 0 0 0 17 D complete, low, high +0.809524 +0.809524 +0.809524
+091b no pairs
+deepening=False pairs controls 147 115 mark/control gaps, unknown, dives 0 5 0 5 0 12 D complete, low, high +0.084507 +0.081633 +0.115646
+deepening=True pairs controls 131 88 mark/control gaps, unknown, dives 0 1 0 0 0 40 D complete, low, high +0.305344 +0.305344 +0.305344
+119 pairs controls 12 10 mark/control gaps, unknown, dives 0 0 0 0 0 3 D complete, low, high +0.250000 +0.250000 +0.250000
+078 pairs controls 38 33 mark/control gaps, unknown, dives 0 0 0 0 0 2 D complete, low, high +0.052632 +0.052632 +0.052632
+090+091 pairs controls 228 159 mark/control gaps, unknown, dives 0 6 0 5 0 47 D complete, low, high +0.210762 +0.206140 +0.228070
+omit None +0.171131 +0.169591 +0.176901
+omit 119 +0.131697 +0.129386 +0.140351
+omit 078 +0.230381 +0.228070 +0.239035
+omit 090+091 +0.151316 +0.151316 +0.151316

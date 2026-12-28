@@ -1,0 +1,17 @@
+K published, P prefix, D delayed. Scores in ms squared.
+all nominal ms 1.4 low through 0.343
+K raw n / E, capped n / E (means) 13446.171875 0.812357 10608.484375 0.783214 low 3 of 64
+P raw n / E, capped n / E (means) 13447.609375 0.673427 10609.578125 0.649166 low 7 of 64
+D raw n / E, capped n / E (means) 13446.656250 0.685208 10610.109375 0.645861 low 8 of 64
+P minus K mean and interval -0.134048 -0.157954 -0.110141 low only in P 4 K 0
+D minus K mean and interval -0.137353 -0.158067 -0.116639 low only in D 5 K 0
+P minus D mean and interval 0.003305 -0.013505 0.020115 low only in P 1 D 2
+P lower and over three low True less than half the mean discrepancy remains True
+nearest nominal ms 1.8 low through 0.303
+K raw n / E, capped n / E (means) 7119.921875 1.138881 6066.171875 1.093885 low 3 of 64
+P raw n / E, capped n / E (means) 7118.359375 0.985735 6064.984375 0.939456 low 4 of 64
+D raw n / E, capped n / E (means) 7118.046875 0.984360 6065.421875 0.935220 low 3 of 64
+P minus K mean and interval -0.154428 -0.189020 -0.119837 low only in P 1 K 0
+D minus K mean and interval -0.158665 -0.186507 -0.130823 low only in D 0 K 0
+P minus D mean and interval 0.004237 -0.016416 0.024889 low only in P 1 D 0
+P lower and over three low True less than half the mean discrepancy remains True

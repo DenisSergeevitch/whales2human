@@ -1,0 +1,11 @@
+clicks at an end lie from their place: middle 36 m, one in twenty more than 250 m
+development, as published: 3000 pairs, 1228 later whales on 65 days worth 25.2 equal ones, without the two heavy days 1228 later whales
+development, whole tracks (T-3784, simple bound): 736 pairs, 394 later whales on 43 days worth 17.4 equal ones, without the two heavy days 394 later whales
+development, by the ends: 2526 pairs, 1085 later whales on 57 days worth 23.6 equal ones, without the two heavy days 1085 later whales
+development, as published and by the ends: 2491 pairs, 1073 later whales on 56 days worth 23.4 equal ones, without the two heavy days 1073 later whales
+development, as published, but within reach by the ends: 509 pairs, 423 later whales on 51 days worth 22.5 equal ones, without the two heavy days 423 later whales
+test, as published: 3081 pairs, 634 later whales on 50 days worth 4.3 equal ones, without the two heavy days 234 later whales
+test, whole tracks (T-3784, simple bound): 664 pairs, 225 later whales on 18 days worth 2.9 equal ones, without the two heavy days 50 later whales
+test, by the ends: 2717 pairs, 582 later whales on 46 days worth 3.9 equal ones, without the two heavy days 192 later whales
+test, as published and by the ends: 2563 pairs, 551 later whales on 43 days worth 3.7 equal ones, without the two heavy days 173 later whales
+test, as published, but within reach by the ends: 518 pairs, 316 later whales on 38 days worth 3.8 equal ones, without the two heavy days 101 later whales

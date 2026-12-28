@@ -1,0 +1,13 @@
+stage all_tags dates one_clock_tags dates two_clock_tags dates
+all_tags 24 12 17 9 7 3
+no_votes 4 3 2 2 2 1
+multiple_IDs 0 0 0 0 0 0
+tied_modes 0 0 0 0 0 0
+zero_mode 0 0 0 0 0 0
+named_mode 20 12 15 9 5 3
+mode_seen 20 12 15 9 5 3
+mode_tail 20 12 15 9 5 3
+mode_three 18 12 13 9 5 3
+any_two_three 21 10 14 7 7 3
+proxy_and_rival 16 10 11 7 5 3
+single_ID_and_rival 16 10 11 7 5 3

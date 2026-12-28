@@ -9,3 +9,7 @@ The ordered-prefix comparison passed for released annotations. Real-time label a
 ## What would change the answer?
 
 Freeze both rules on fresh recordings and verify when each label becomes available.
+
+## Can the labels also flag a mistaken continuation?
+
+[Swap benchmark](../../experiments/id-letterjoin/README.md) · [#3841](https://github.com/DenisSergeevitch/whales2human/pull/3841) · @alitsvin with Codex. Both exports showed more alarms on artificial swaps, but even intact rows triggered 7.89% and 12.67% of the time by equal date. The 5% safety criterion failed. This leaves the next-letter comparison unchanged.

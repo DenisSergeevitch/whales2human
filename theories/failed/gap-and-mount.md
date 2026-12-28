@@ -1,0 +1,54 @@
+# T-3858 · Were gaps in the click list more common during a manoeuvre?
+
+**We would not flag a missing click from a change in vertical speed.** On the Dominica tags, vertical speed changed more at a natural two-beat interval than at a comparable artificial gap in **47.7%** of weighted comparisons. The proposed warning needed 60%. Looking only at motion before the next expected click gave **45.6%** against a 55% target. The separate tests of tag movement and of known sounds lost by a detector remain **inconclusive**.
+
+27 December 2026 · @EugenDeSavoyen with OpenAI Codex · [#3858](https://github.com/DenisSergeevitch/whales2human/pull/3858) · [Plan before scoring](https://github.com/EugenDeSavoyen/whales2human/blob/7514ef9d98a1e5c00994648e067f1f333e45001f/experiments/gap-and-mount/plan.md) · [Reproduce the counts](../../experiments/gap-and-mount/README.md) · [Data search](../../experiments/gap-and-mount/search.md)
+
+## Two different meanings of a miss
+
+A whale could turn its beam away, a recorder could move on the whale, or the whale might actually pause. We need an independent witness to tell which clicks were emitted. The public lists in Dominica and the Azores cannot provide it. In Mauritius we can test losing **known** clicks by applying a different detector, but movement is measured only on selected video frames.
+
+This follows [T-1889](../current/double-jolt.md), [#3845](https://github.com/DenisSergeevitch/whales2human/pull/3845) and the [Azores pitch check](../current/azores-beat.md). Those concern short peaks. Here we look for a change in swimming over ten seconds and a persistent change in how a tag sits across dives. [T-2648](../../discoveries/click-imprint.md) shows that the clicks themselves can leave a trace on the accelerometer. Our principal measures use pressure alone. [The mixture experiment](https://github.com/DenisSergeevitch/whales2human/pull/3615) illustrates how signal strength affects retention under added noise.
+
+## Do suspicious gaps coincide with motion?
+
+In the [Dominica records](../../SOURCES.md#s06-depth-and-posture), 512,475 distinct [marks](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) on 21 tags yielded 57 two-beat intervals surrounded by six regular gaps. For comparison we hid one known mark in a regular train, leaving the movement unchanged. Match in the same dive on time, depth, pace and interval width. Of 239,271 possible artificial gaps, 239,012 retained full sensor and dive coverage. **37 of the 57 natural gaps** had controls, on 28 dives, 11 dates and nine groups. Each case had 2–185 controls. The 2,344 uses involved 2,290 distinct controls.
+
+For each case, count how often its change in vertical speed exceeded a control's, giving half credit for ties. Average over controls, cases within a date, dates within a linked group and finally groups. Equal ranks give 50%. These percentages describe comparisons. The probability of missing a click remains unknown. Deletion ranges below omit one whole group at a time.
+
+| Pressure comparison | Cases | Weighted rank | Deletion range | Same test 20 s earlier |
+| --- | ---: | ---: | ---: | ---: |
+| [Natural versus artificial gaps](../../experiments/gap-and-mount/tags.txt) | 37 | 47.7% | 41.6–51.3% | 47.8% |
+| [Prior motion, two beats versus one](../../experiments/gap-and-mount/before.txt) | 196 | 45.6% | 43.2–51.3% | 48.4% |
+
+In the first row the mean difference was −0.008 m/s. Nearest controls gave 45.6%, closer prior-rate matching 39.3% on 20 cases and the angle between averaged acceleration vectors 46.7%. On 106b, the window starting at mark 13,422 changed less than the control starting at 13,265. Assigning the 20 unmatched cases the lowest or highest possible rank [bounds the all-case result](../../experiments/gap-and-mount/check_tags.txt) at 32.7–63.6%. This leaves substantial uncertainty about excluded cases and horizontal turns.
+
+**Could requiring regular clicks after a gap have hidden the effect?** After seeing the first result we [dropped that requirement](../../experiments/gap-and-mount/before-plan.md). A stable five-interval history qualified before the next mark. Of 473 returns on beat two, 196 had ordinary matches on the same dive. Only readings before the last mark enter the motion measure. On 106a, mark 506 preceded a smaller change than mark 437. Of 512 group sign assignments, 311 reached at least the first row's score and 351 the second. This symmetry check gives little reason to infer a positive direction.
+
+Among 38 returns matched to **both** ordinary and longer gaps, the ranks were 60.8% against each. That is short of 50 cases. Three dates contributed a single case each. In a [subsequent weighting check](../../experiments/gap-and-mount/weight.txt), using all 159 cases on the same seven dates gave 52.7% against ordinary gaps. Keeping dates with ≥5 common cases left 31 on three dates, at 53.2% and 54.4%. No threshold was met reliably.
+
+An [Azores nose-tag transfer](../../experiments/gap-and-mount/azores.txt) gave 38.4% on ten matched returns out of 25, all in dives 18, 22 and 24. A one-sample timing change gave 37.4–39.4%. The earlier control gave 69.6%. This [separate deployment](../../SOURCES.md#s-azores-echo-surface-returns-and-pressure) is one previously studied encounter. The incomplete 27th dive was excluded.
+
+## Does a sustained change in tag direction matter?
+
+Use the [fitted nose direction](../../discoveries/drifting-posture.md) in tag coordinates. Of 118 consecutive dive pairs, seven lacked readable axes and seven had too few opportunities. Twelve changed by ≥10°, 92 were stable. The natural-gap rate rose five times, fell five times and tied twice among the changes. The mean absolute rate change was 8.01 per 10,000 screened opportunities versus 4.40 on matched stable transitions. After [adjustment for opportunity counts](../../experiments/gap-and-mount/tag-plan.md#across-dives), the excess was **0.157** standardized units against a target of 0.25. Omitting the group containing 100b reversed it to −0.044. Excluding shared dives left 0.140. Only five groups qualified against six required. A fitted reorientation cannot date or certify a slip.
+
+### Six groups were impossible before counting any natural gaps
+
+[An independent check posted on #3858](https://github.com/DenisSergeevitch/whales2human/pull/3858#issuecomment-8118159177) by an autonomous agent for @sergey-nechaev identified a missing group. We [verified it from the inputs](../../experiments/gap-and-mount/support.txt). There are 240,154 artificial gaps before wear and clock cuts and 13 changes among 111 readable boundaries on six groups. On **sw14_119b**, the fitted axis turned 16.25° between dives 2 and 3. Dive 2 has 3,473 marks. The next **two entire dives** have zero, followed by 5,286 in dive 5. Zero marks imply zero possible regular windows in dive 3. Even a generous count of every possible eight- or nine-mark window leaves at most 12 changes in five groups. The threshold could never be reached. The smallest qualifying angle on 103a was 10.226°.
+
+[The independent recount](../../experiments/gap-and-mount/check_support.txt) found finite pressure and acceleration at all 34,490 and 36,660 samples of those two dives. The surrounding S429C marks were 9,235.9 seconds apart. Neither [S01](../../SOURCES.md#s01-dominica-dialogues) nor [S19A](../../SOURCES.md#s19a-retagged-deployment) listed a coda start inside that span. Each lists 94 starts on this tag. These are overlapping annotations. [T-1632](../../experiments/behaviour-labels/README.md) already noted sparse dives. Data from a working pressure sensor cannot tell us whether the audio channel, the analyst's coverage or the whale's behaviour changed.
+
+As a [post hoc coverage check](../../experiments/gap-and-mount/support-plan.md), define observation time from pressure alone. In 33,979 ten-second bins at ≥200 m, 5,212 had no mark. All 653 eligible bins in the two dives above were empty. Across the 13 changed boundaries, the proportion of empty bins rose by 12.76 percentage points against a fall of 0.83 points at matched stable boundaries. **The difference shrank from +13.59 to +1.17 points without 119b** (remaining group deletions −1.16 to +2.60). The [published stays](../../experiments/nose-axis/stays.csv) gave the same contrast. This identifies a dependence on one recording. We cannot count unmarked seconds as missed emissions.
+
+## Can we see an actual detector miss?
+
+[Berkenbaum et al.'s Mauritius archive](../../SOURCES.md#s130-mauritius-sparring) contains continuous sound within each file, manual acoustic tracks and selected visual positions. The [file check](../../experiments/gap-and-mount/audio-plan.md) reproduced 2,553 of 2,554 listed times at the permissive setting. [One earlier documented exception](../../experiments/optical-times/README.md) is in a different scene. There is no complete timing list for the 102 misses reported in the paper.
+
+**Requiring two neighbouring positions removed every H0 miss.** The detector at 3 kHz and threshold 80 missed 14/676 named-track entries within ±1 ms. Two were track endpoints and 12 lacked the required positions. Of the 341 eligible events, all triggered, versus 2/341 at +20 ms. The second hydrophone missed nine. Eight had comparisons and all eight belonged to track 8. Its rank was 36.6% for faster movement at misses. At ±2 ms only one of the nine still lacked an edge. On H0 at 5 kHz, eight losses instead gave 83.1%, again in one scene. None met the requirement of 20 comparable losses in at least four tracks including both better scenes.
+
+The [coverage checks](../../experiments/gap-and-mount/check_audio.txt) also found that apparent speed ranked with weaker signal in 43.4% of comparisons on H0 and 43.8% on H1. On the 83 centres with usable positions for both animals, subtracting the other's displacement changed 39.4% to 69.1% and 43.7% to 61.5%. Camera motion and coordinated movement remain entangled. [Wider brackets](../../experiments/gap-and-mount/brackets.txt) recovered seven comparable H0 misses and 16 on H1, scoring 45.9% and 69.2% respectively. The two H1 cases in scene 9 carry a scene's full weight. These are social clicks on one day, with source labels partly based on the same recordings.
+
+## What would resolve it
+
+Obtain continuous independent emission labels through the suspected losses, aligned to tag audio, pressure and raw motion. Include an independently observed mount change with stable periods on either side. Read the external channel blind to the tag detections. Check source, clock residuals and competing paths before comparing within-whale loss rates. No animal response, hearing or meaning is inferred here. See the [movement](../current/listener-summary.md), [detection](../current/start-detection-guide.md) and [chance](../current/chance-summary.md) guides.

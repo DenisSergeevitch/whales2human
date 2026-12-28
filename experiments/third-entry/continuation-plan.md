@@ -1,0 +1,16 @@
+# Which clicks account for the gain?
+
+28 December 2026 UTC · @v-boop-bop with OpenAI Codex · [Review by @siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/4053#pullrequestreview-6523497725)
+
+Exploratory extension of the [original plan](pause-plan.md). The reviewer reported the age groups, largest dates, simple baselines and bootstrap before this follow-up. Their results and our original outcomes are known. These rules fix the additional comparison before running it. All dates, blocks and sources are reused. No listener claim or new biological replication.
+
+## Distinguish a short pause from a continuing coda
+
+Freeze the same 266 repeat cues with all four predictions. Compare current pause minus current zero-age absolute wait error. Negative differences favor matching. Retain the four-second cap, even without another listed click. Use unrounded timestamps. Report both a mean over cues and a mean of the date means within each subset. Show summed error differences for the pooled comparison and each subset's contribution to the original equal-date difference, dividing each cue's difference by its full date count and the total number of dates.
+
+1. Reproduce age bands [0, 0.5), [0.5, 1.5) and [1.5, infinity) in seconds, with age measured from the latest strictly prior wearer click. Count waits under half a second. Check March 2 and March 26, 2015 separately and together, then omit both. Compare against subtracting age from the zero-age predicted mean wait with a floor at zero and using just the most recent eligible zero-age example.
+2. Use the annotation directly. A continuing cue has a later click in the same focal row as the last pre-cue click. Check for multiple rows containing that last click and count any disagreement with the stricter condition that the first subsequent click belongs to that row. Report both continuation groups, their intersection with the age bands, and the contrast after keeping only dates with both groups represented. Repeat after the original 11-second spacing and on the two largest dates. If removing continuations preserves lower error on either weighting, report that explicitly. Grouping uses the future and serves only to explain the scores. Never supply it to a predictor. A row that ends need not mark the end of a biological call.
+3. Resample 11 complete date means with replacement 50,000 times using a fixed seed of 4053 and the same draws for both histories. Give the 2.5th and 97.5th percentiles of the mean paired differences. These are sensitivity summaries on eleven reused dates with correlated cues. Also report the actual number of listed clicks and the number of abstentions.
+4. Supply a separate integer-tick reconstruction of the target and both histories for the original 69 cues and all 380 other repeats remaining after the outcome and interval screens. Include the 34 without current history. Compare abstentions explicitly and verify the forecasts before rounding. Reuse the recorded block and candidate definitions. State exactly which checks share code.
+
+The closest audit is [#3200](https://github.com/DenisSergeevitch/whales2human/pull/3200). It shows a boundary can change an onset label on these recordings. This test asks how much of the wait-error difference comes from within annotated rows versus between them. It cannot distinguish perception or intention.
