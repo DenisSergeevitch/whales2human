@@ -32,7 +32,7 @@ def read_s28v(path):
         if gaps:
             year = int(r[at["Year"]])
             era = next((f"{a}-{b}" for a, b in ERAS if a <= year <= b), "other years")
-            place = {"DOM": "Dominica", None: "place unknown"}.get(r[at["LocName"]], "other islands")
+            place = {"DOM": "Dominica", None: "place unknown"}.get(r[at["LocName"]], "other named places")
             calls.append((date, gaps, {"era": era, "place": place, "loc": r[at["LocName"]] or "unknown"}))
     kept = [c for c in calls if c[0] not in train_dates]
     print(f"S28V: {total} rows, {len(calls)} eligible, {len(train_dates)} training dates left out, "

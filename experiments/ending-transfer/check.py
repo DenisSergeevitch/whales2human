@@ -6,6 +6,7 @@ the primary lines with the printed results.
 """
 
 import csv
+import hashlib
 import re
 import sys
 import zipfile
@@ -16,6 +17,13 @@ from pathlib import Path
 
 import numpy as np
 
+PINNED = {
+    "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
+    "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71",
+    "7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d",
+    "0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8",
+}
 TAGS = set("106a 114b 119a 061b 078a 085a 090a 091a 097a 100b 103a 115b 133a 134a".split())
 
 
@@ -185,6 +193,9 @@ def compare(name, mine, theirs):
 
 def main():
     s19a, s02, s782m, s03, s28v, results = map(Path, sys.argv[1:7])
+    for path in (s19a, s02, s782m, s03, s28v):
+        if hashlib.sha256(path.read_bytes()).hexdigest() not in PINNED:
+            raise SystemExit(f"{path.name} is not one of the five pinned tables")
     first = (results / "score.txt").read_text()
     second = (results / "second.txt").read_text()
     train = arrays(dominica(s19a))

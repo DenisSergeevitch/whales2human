@@ -1,25 +1,69 @@
 S28V: 18063 rows, 18023 eligible, 14 training dates left out, 14100 calls kept
+== Samples
+S28V Caribbean: 14100 eligible calls on 139 dates; 14098 calls on 138 dates enter the date average
+S02 Pacific: 23917 eligible calls on 256 dates; 23780 calls on 221 dates enter the date average
+S782M Mediterranean: 4878 eligible calls on 110 dates; 4736 calls on 76 dates enter the date average
+S03 Galápagos 2023: 671 eligible calls on 23 dates; 665 calls on 22 dates enter the date average
+S28V place groups (LocName, eligible calls): {'Dominica': {'DOM': 7936}, 'other named places': {'ANT': 194, 'AtPAN': 359, 'BEQ': 71, 'CAN': 137, 'CAR': 55, 'GOM': 102, 'GRN': 369, 'GUA': 232, 'MAR': 1594, 'MNT': 216, 'SLU': 1611, 'STK': 125, 'STV': 544}, 'place unknown': {'unknown': 555}}
 
 == S28V Caribbean: 14100 calls, 19 years, 15 places
+Dates: better on 108, worse on 30, median gain +28.0%
+  worst: 2020-03-07, 59 calls, 0.1280 against 0.0748 s, gain -71.1%
+  worst: 2010-02-25, 36 calls, 0.1132 against 0.0827 s, gain -36.9%
+  worst: 2009-02-01, 25 calls, 0.1927 against 0.1436 s, gain -34.2%
+  best: 2010-03-11, 26 calls, 0.0179 against 0.1546 s, gain +88.4%
+  best: 2008-03-21, 44 calls, 0.0243 against 0.1623 s, gain +85.0%
+  best: 2020-02-12, 33 calls, 0.0266 against 0.1428 s, gain +81.4%
 Learned from other years, against local none: 0.102236 against 0.148996 s, gain +31.38% (+25.75 to +36.93), better on 104 of 138 dates
 Learned from other years, against local tempo: 0.102236 against 0.119493 s, gain +14.44% (+10.25 to +18.67), better on 100 of 138 dates
-Learned from other places, against local none: 0.134357 against 0.190030 s, gain +29.30% (+24.18 to +34.38), better on 110 of 138 dates
-Learned from other places, against local tempo: 0.134357 against 0.153556 s, gain +12.50% (+9.08 to +15.74), better on 96 of 138 dates
+Learned from other places (first version: own date not left out), against local none: 0.134357 against 0.190030 s, gain +29.30% (+24.18 to +34.38), better on 110 of 138 dates
+Learned from other places (first version: own date not left out), against local tempo: 0.134357 against 0.153556 s, gain +12.50% (+9.08 to +15.74), better on 96 of 138 dates
+Learned from other places and other dates, against local none: 0.134389 against 0.190055 s, gain +29.29% (+24.18 to +34.37), better on 110 of 138 dates
+Learned from other places and other dates, against local tempo: 0.134389 against 0.153567 s, gain +12.49% (+9.07 to +15.73), better on 96 of 138 dates
 Openings moved inside the table, against local none: 0.148511 against 0.143877 s, gain -3.22% (-3.83 to -2.68), better on 11 of 138 dates
 Openings moved inside the table, against local tempo: 0.148511 against 0.114361 s, gain -29.86% (-38.26 to -22.98), better on 30 of 138 dates
 
 == S02 Pacific: 23917 calls, 27 years, 23 places
+Dates: better on 144, worse on 77, median gain +9.2%
+  worst: 1992-09-14, 85 calls, 0.3395 against 0.1954 s, gain -73.8%
+  worst: 1989-04-20, 151 calls, 0.3801 against 0.2273 s, gain -67.3%
+  worst: 1993-02-04, 90 calls, 0.2301 against 0.1430 s, gain -60.9%
+  best: 1999-03-13, 78 calls, 0.0639 against 0.3165 s, gain +79.8%
+  best: 1991-02-03, 73 calls, 0.0947 against 0.3114 s, gain +69.6%
+  best: 1993-04-24, 111 calls, 0.1565 against 0.3445 s, gain +54.6%
 Learned from other years, against local none: 0.251815 against 0.270718 s, gain +6.98% (+3.65 to +10.20), better on 128 of 221 dates
 Learned from other years, against local tempo: 0.251815 against 0.274188 s, gain +8.16% (+5.51 to +10.82), better on 144 of 221 dates
-Learned from other places, against local none: 0.294597 against 0.284578 s, gain -3.52% (-6.32 to -0.78), better on 80 of 221 dates
-Learned from other places, against local tempo: 0.294597 against 0.307313 s, gain +4.14% (+1.80 to +6.44), better on 136 of 221 dates
+Learned from other places (first version: own date not left out), against local none: 0.294597 against 0.284578 s, gain -3.52% (-6.32 to -0.78), better on 80 of 221 dates
+Learned from other places (first version: own date not left out), against local tempo: 0.294597 against 0.307313 s, gain +4.14% (+1.80 to +6.44), better on 136 of 221 dates
+Learned from other places and other dates, against local none: 0.294597 against 0.284578 s, gain -3.52% (-6.32 to -0.78), better on 80 of 221 dates
+Learned from other places and other dates, against local tempo: 0.294597 against 0.307312 s, gain +4.14% (+1.80 to +6.44), better on 136 of 221 dates
 Openings moved inside the table, against local none: 0.275385 against 0.267218 s, gain -3.06% (-3.49 to -2.64), better on 24 of 221 dates
 Openings moved inside the table, against local tempo: 0.275385 against 0.264556 s, gain -4.09% (-6.11 to -2.09), better on 89 of 221 dates
 
 == S782M Mediterranean: 4878 calls, 16 years, 2 places
+Dates: better on 72, worse on 4, median gain +26.5%
+  worst: 2019-08-02, 25 calls, 0.0902 against 0.0737 s, gain -22.3%
+  worst: 2007-07-27, 57 calls, 0.0930 against 0.0852 s, gain -9.1%
+  worst: 2019-08-15, 52 calls, 0.0971 against 0.0896 s, gain -8.4%
+  best: 2019-09-03, 28 calls, 0.0297 against 0.1505 s, gain +80.3%
+  best: 2015-07-28, 22 calls, 0.0143 against 0.0549 s, gain +74.0%
+  best: 2008-07-20, 44 calls, 0.0334 against 0.0982 s, gain +66.0%
 Learned from other years, against local none: 0.079995 against 0.108562 s, gain +26.31% (+21.82 to +31.28), better on 71 of 76 dates
 Learned from other years, against local tempo: 0.079995 against 0.097073 s, gain +17.59% (+13.07 to +22.54), better on 68 of 76 dates
-Learned from other places, against local none: 0.117970 against 0.117805 s, gain -0.14% (-5.49 to +5.20), better on 41 of 76 dates
-Learned from other places, against local tempo: 0.117970 against 0.126638 s, gain +6.84% (+3.97 to +10.10), better on 56 of 76 dates
+Learned from other places (first version: own date not left out), against local none: 0.117970 against 0.117805 s, gain -0.14% (-5.49 to +5.20), better on 41 of 76 dates
+Learned from other places (first version: own date not left out), against local tempo: 0.117970 against 0.126638 s, gain +6.84% (+3.97 to +10.10), better on 56 of 76 dates
+Learned from other places and other dates, against local none: 0.117935 against 0.117806 s, gain -0.11% (-5.46 to +5.25), better on 42 of 76 dates
+Learned from other places and other dates, against local tempo: 0.117935 against 0.126609 s, gain +6.85% (+3.97 to +10.11), better on 56 of 76 dates
 Openings moved inside the table, against local none: 0.110971 against 0.107900 s, gain -2.85% (-3.50 to -2.22), better on 11 of 76 dates
 Openings moved inside the table, against local tempo: 0.110971 against 0.095941 s, gain -15.67% (-21.43 to -10.32), better on 10 of 76 dates
+
+== S02 Pacific, calls with a named clan: 23275 calls, 7 clans
+Other places and dates, same clan: 23275 calls with 32 known calls or more
+Other places and dates, same clan, against local none: 0.236570 against 0.261210 s, gain +9.43% (+5.97 to +12.91), better on 131 of 192 dates
+Other places and dates, same clan, against local tempo: 0.236570 against 0.240798 s, gain +1.76% (-0.05 to +3.48), better on 119 of 192 dates
+Other places and dates, other clans: 23275 calls with 32 known calls or more
+Other places and dates, other clans, against local none: 0.341478 against 0.298539 s, gain -14.38% (-17.20 to -11.72), better on 33 of 192 dates
+Other places and dates, other clans, against local tempo: 0.341478 against 0.340667 s, gain -0.24% (-2.38 to +1.75), better on 109 of 192 dates
+Other places and dates, any clan: 23275 calls with 32 known calls or more
+Other places and dates, any clan, against local none: 0.290737 against 0.284273 s, gain -2.27% (-5.22 to +0.59), better on 80 of 192 dates
+Other places and dates, any clan, against local tempo: 0.290737 against 0.307747 s, gain +5.53% (+3.04 to +7.90), better on 124 of 192 dates

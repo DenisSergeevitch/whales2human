@@ -16,8 +16,8 @@ DECISION A UNDECIDED
 2. Era 2019-2020, 6171 calls, tempo: 0.187231 against 0.195280 s, gain +4.12% (+0.71 to +7.07), better on 32 of 56 dates
 3. Dominica, 7936 calls, none: 0.085221 against 0.099200 s, gain +14.09% (+5.08 to +23.27), better on 58 of 90 dates
 3. Dominica, 7936 calls, tempo: 0.085221 against 0.084078 s, gain -1.36% (-5.37 to +2.65), better on 42 of 90 dates
-3. other islands, 5609 calls, none: 0.252419 against 0.234924 s, gain -7.45% (-12.38 to -3.19), better on 18 of 44 dates
-3. other islands, 5609 calls, tempo: 0.252419 against 0.267014 s, gain +5.47% (+2.95 to +8.06), better on 31 of 44 dates
+3. other named places, 5609 calls, none: 0.252419 against 0.234924 s, gain -7.45% (-12.38 to -3.19), better on 18 of 44 dates
+3. other named places, 5609 calls, tempo: 0.252419 against 0.267014 s, gain +5.47% (+2.95 to +8.06), better on 31 of 44 dates
 3. place unknown, 555 calls, none: 0.185005 against 0.176236 s, gain -4.98% (-18.17 to +8.74), better on 2 of 7 dates
 3. place unknown, 555 calls, tempo: 0.185005 against 0.187166 s, gain +1.15% (-1.22 to +3.93), better on 4 of 7 dates
 6. Without three clicks, 13902 calls, none: 0.141334 against 0.143413 s, gain +1.45% (-3.26 to +6.49), better on 76 of 138 dates
