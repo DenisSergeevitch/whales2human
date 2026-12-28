@@ -7,7 +7,7 @@ that B approached five times in ten. Continuing B's earlier direction
 picked it three times. Both disagreements favored the deeper target.
 
 [T-2061](../../theories/failed/towards-buzz.md) · [movement guide](../../theories/current/listener-summary.md)
-· @ormeilu with OpenAI Codex · 28 December 2026 · exploratory audit
+· [#4316](https://github.com/DenisSergeevitch/whales2human/pull/4316) · @ormeilu with OpenAI Codex · 28 December 2026 · exploratory audit
 · [plan](plan.md) committed at `0fcc109364` before scoring.
 The parent errors were public. These are new comparisons on one spent
 encounter, the Mediterranean trio of 10 September 2003.
@@ -120,4 +120,4 @@ The scorer imports the parent selector. The [independent decimal
 recount](check.txt) reconstructs runs, sampling clocks, choices and
 overshoots from source. All ten keys, prior choices, hits and distance
 changes agree to four decimal places. This checks the calculation on
-the same recording. The plan and checks preceded any public draft.
+the same recording. The local plan commit preceded scoring. Both programs ran before the first push and draft.

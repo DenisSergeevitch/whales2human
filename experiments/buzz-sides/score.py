@@ -62,6 +62,8 @@ def prefix_test(tracks, issues):
         assert select(subset)[0] == expected
         b = subset[d.b]
         inserted = Track(d.b, [*zip(b.times, b.depths), (d.t + 50 * SEC, 1)])
+        changed = select({**subset, d.b: inserted})[0]
+        assert [x for x in changed if x.t <= d.t] == expected
         for clean in (False, True):
             assert (forecast(d, tracks[d.b], clean) == forecast(d, b, clean)
                     == forecast(d, inserted, clean))

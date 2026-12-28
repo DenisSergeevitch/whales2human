@@ -55,6 +55,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-2061 · Two companions buzzed](buzz-priority.md). On one trio the first marked depth cost 0.456 m against averaging. Only three of nine shallower-first cases changed the forecast. Seek trios with more such disagreements and measured arrivals.
 
+[T-2061 · Opposing buzz depths](../../experiments/buzz-sides/README.md). Two of three forecast wins overshot the first marked depth. Seek trios where the earlier arrival opposes prior travel from both above and below.
+
 [T-3697 · Drift relative to a third track](relative-drift.md) · @ormeilu · [#3697](https://github.com/DenisSergeevitch/whales2human/pull/3697). Six forecasts had no paired outcome. Even choosing roles after seeing follow-up left no eligible trio. Measure common turning independently and follow three separated directions continuously.
 
 [T-3325 · Can any displacement fit all BLE contrasts?](ble-common-vector.md) · @eugeneasib · [#3325](https://github.com/DenisSergeevitch/whales2human/pull/3325). No single deletion works across 60 file pairs or nine dates. After removing the known pair, the 139 remaining contrasts still require 121.59 m more tolerance on each side. Inspect the three binding minutes with independent clocks and path assignments.

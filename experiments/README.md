@@ -54198,6 +54198,19 @@ python3 -I experiments/buzz-priority/check.py "$D/clall.txt"
 
 Expect 29 scored of 30 issued, 20.6689 m first against 20.2134 m pooled, and 26 prior controls. The best possible mixture saved 0.5459 m on nine shallower-first scores.
 
+## Opposing buzz depths
+
+[T-2061 · Did B finish closer?](buzz-sides/README.md) · [Plan](buzz-sides/plan.md) · [All comparisons](buzz-sides/output.txt) · [Independent recount](buzz-sides/check.txt).
+
+Use Python 3.11+ and the same original [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt as above. Set D to its directory outside Git. Both programs check SHA-256. No manual scoring.
+
+~~~sh
+python3 -I experiments/buzz-sides/score.py "$D/clall.txt"
+python3 -I experiments/buzz-sides/check.py "$D/clall.txt"
+~~~
+
+Expect ten scored between the two depths. B closed on the first depth five times, the second three times and neither twice. Both overshoots had smaller forecast errors for the first train than for averaging.
+
 ## First buzz beyond the other tag's range
 
 [T-2061 · Report](../theories/failed/buzz-frontier.md) · [Plan](buzz-frontier/plan.md) · [All issues](buzz-frontier/output.txt) · [Independent check](buzz-frontier/check.txt).
