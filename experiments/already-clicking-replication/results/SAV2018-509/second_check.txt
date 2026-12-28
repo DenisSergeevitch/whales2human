@@ -1,0 +1,21 @@
+Independent raw-audio check (SAV2018-509, n=20): decision agreement 20/20, max |dscore|=0.00, max |doff|=0.0 deg
+20190516T022141Z  70.42  primary=(96.09,  1.0, 1)  second=(96.09,  1.0, 1)  match=True
+20190801T070141Z  80.14  primary=(25.40,  1.0, 1)  second=(25.40,  1.0, 1)  match=True
+20190731T180141Z 138.11  primary=(79.11,  2.2, 1)  second=(79.11,  2.2, 1)  match=True
+20190813T072141Z 254.95  primary=(64.84,  5.0, 1)  second=(64.84,  5.0, 1)  match=True
+20190616T074141Z 411.31  primary=(85.32,  2.8, 1)  second=(85.32,  2.8, 1)  match=True
+20181206T094141Z 288.64  primary=(56.34,  2.2, 1)  second=(56.34,  2.2, 1)  match=True
+20181206T094141Z  98.87  primary=(58.14,  2.2, 1)  second=(58.14,  2.2, 1)  match=True
+20190801T000141Z 509.77  primary=(31.13,  2.0, 1)  second=(31.13,  2.0, 1)  match=True
+20190801T044141Z 285.10  primary=(60.41,  0.0, 1)  second=(60.41,  0.0, 1)  match=True
+20190430T124141Z 405.13  primary=(44.14,  3.6, 1)  second=(44.14,  3.6, 1)  match=True
+20190330T024141Z  61.75  primary=(-0.94, 15.6, 0)  second=(-0.94, 15.6, 0)  match=True
+20190801T030141Z 342.83  primary=(71.13,  6.1, 0)  second=(71.13,  6.1, 0)  match=True
+20190206T084141Z 235.81  primary=( 1.39,  9.1, 0)  second=( 1.39,  9.1, 0)  match=True
+20190731T150141Z  70.25  primary=(-0.53,  8.1, 0)  second=(-0.53,  8.1, 0)  match=True
+20181230T120141Z 363.12  primary=(-1.02,  9.1, 0)  second=(-1.02,  9.1, 0)  match=True
+20190731T214141Z 422.48  primary=( 0.05,  8.0, 0)  second=( 0.05,  8.0, 0)  match=True
+20190407T134141Z 401.01  primary=( 3.51,  3.2, 0)  second=( 3.51,  3.2, 0)  match=True
+20181130T020141Z 219.71  primary=( 1.46,  9.2, 0)  second=( 1.46,  9.2, 0)  match=True
+20190312T060141Z 440.49  primary=( 0.08,  5.4, 0)  second=( 0.08,  5.4, 0)  match=True
+20190116T230141Z 158.99  primary=( 7.54,  7.2, 0)  second=( 7.54,  7.2, 0)  match=True

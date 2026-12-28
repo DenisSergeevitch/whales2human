@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-3944 follow-up · Faint trains on BLE2019-705 and SAV2018-509 and directional masking](../theories/current/already-clicking-second-recorders.md) · `@angryarabianman` (PR pending) · [Frozen plan](already-clicking-replication/plan.md) (`3c897ff4`) · [Replay](already-clicking-replication/README.md). Offline stdlib recount (`python3 -I experiments/already-clicking-replication/recount.py experiments/already-clicking-replication/results`): exact pass (`tol=1e-9`) on `BLE2019-705` (502 beginnings, adj1216 `57.4%`, `15° vs 90°` `5.8 dB` masking `−30.4 pp`, loud+masking-adjusted companion gap `−4.6 pp`) and `SAV2018-509` (241 beginnings, adj1216 `59.2%`, `51/241` `:41` hum). Independent raw-audio check: `40/40` agreement (`max |Δscore|=0.00`, `max |Δoff|=0.0°`).
+
 [T-3922 · A Gulf tag recorded a played coda](../theories/current/gulf-playback.md) · [Plan](gulf-playback/plan.md) · [Replay](gulf-playback/README.md). Includes two tests of crossing-time feasibility, source pages and synthetic boundaries.
 
 [T-3915, pitch at the first buzz mark](s299r-buzz-opening-pitch/results.md) ([#3915](https://github.com/DenisSergeevitch/whales2human/pull/3915)), @antonakulov with OpenAI Codex. [Plan](s299r-buzz-opening-pitch/plan.md) and [open question](../theories/current/s299r-buzz-opening-pitch.md). Set CSV to the pinned external [S299R](../SOURCES.md#s299r-regular-search-trains) supplement. Use Python 3.12 or later with the standard library.
