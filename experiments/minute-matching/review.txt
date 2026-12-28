@@ -1,0 +1,2 @@
+substitutions pp, date bootstrap 95% 11.932 0.813 22.464
+including neighbour losses pp, date bootstrap 95% 9.659 -1.333 21.774

@@ -1,0 +1,72 @@
+Gulf rows, test, test classes 7633 3836 Counter({'quiet': 2531, 'bout': 513, '120 s before': 510, '600 s before': 280, 'hole': 2})
+bout {'S7': 2, 'eye': 34, 'kept': 247, 'no anchor': 52, 'no line': 176, 'own': 2}
+120 s before {'S7': 2, 'eye': 33, 'kept': 230, 'no anchor': 64, 'no line': 180, 'no wave match': 1}
+quiet {'kept': 1271, 'missing': 5, 'no anchor': 472, 'no line': 767, 'no wave match': 16}
+groups: dates | encounters | moments | lines | outside H | share by moment
+2018-05-26,2018-05-27 1 1 2 2 1.00000
+2018-06-08 2 4 8 8 1.00000
+2018-07-15 1 2 3 3 1.00000
+2018-08-06 1 1 1 1 1.00000
+2018-08-09 1 2 3 3 1.00000
+2018-11-09 1 4 7 7 1.00000
+2018-11-11 1 2 3 3 1.00000
+2018-11-28 2 4 10 10 1.00000
+2018-12-02 1 1 1 1 1.00000
+2018-12-07 1 1 2 2 1.00000
+2018-12-23 1 20 21 20 0.95000
+2019-01-18 2 5 5 4 0.80000
+2019-02-10,2019-02-11 1 5 5 2 0.40000
+2019-03-24 1 1 3 3 1.00000
+2019-04-17 1 1 1 1 1.00000
+2019-04-27 1 13 23 23 1.00000
+2019-05-06 1 4 7 7 1.00000
+2019-05-15 1 6 11 11 1.00000
+2019-06-14 1 1 1 1 1.00000
+2019-06-17 1 18 32 32 1.00000
+2019-06-20 1 4 6 5 0.87500
+2019-06-21,2019-06-22 2 3 3 1 0.33333
+2019-06-26,2019-06-27 1 1 1 1 1.00000
+2019-06-29 1 3 4 4 1.00000
+2019-07-06 1 10 21 21 1.00000
+2019-07-24,2019-07-25 2 5 9 8 0.93333
+2019-07-26,2019-07-27 1 9 10 10 1.00000
+2019-08-21,2019-08-22 1 1 1 1 1.00000
+2019-08-24 1 1 2 2 1.00000
+2019-11-03,2019-11-04 1 2 2 2 1.00000
+2019-11-08,2019-11-09 1 1 1 1 1.00000
+2019-12-05 1 4 6 6 1.00000
+2019-12-14 1 6 8 7 0.91667
+2020-04-10 1 5 11 11 1.00000
+2020-04-22 1 3 3 3 1.00000
+2020-05-27 1 1 1 1 1.00000
+2020-06-01 1 5 9 9 1.00000
+all: encounters, moments, lines, groups 42 160 247 37
+outside H / twice H / H plus fitted spread / post hoc spread alone [237 228 132 140]
+outside for .4 [247 247 247 247]
+equal groups [0.95157658 0.89775352 0.40989258 0.43076923]
+delete one [0.95023148 0.89491334 0.39350071 0.41495726] [0.96875    0.92269112 0.42127849 0.44273504]
+required span m, median 7.7972
+nearest False encounter 37 H, required 0.5 0.211644
+nearest True encounter 87 H, required 0.26 0.298226
+H min median max 0.26 0.645 1.88
+post hoc: fitted spread min median max, full grid encounters 6.5 9.75 11.0 9
+lower 19 141 139 [0.97894737 0.96900585 0.49619883 0.49766082]
+higher 20 106 98 [0.92375    0.83362179 0.32288462 0.36011752]
+matched encounters/groups, bout lead quiet 36 33 [0.93737374 0.93141026 0.96600765]
+bout minus lead/quiet, delete one [ 0.00596348 -0.02863391] [-0.00947516 -0.03473705] [ 0.01656651 -0.00051086]
+Azores dives 27 {'cells': 513, 'shallow': 15, 'invalid cell': 1}
+dive 1 marks 368 abstain 122 scale 1.097182
+pairs, median errors echo/zero, wins 0/1/2 m 246 [ 0.59270047 56.51303489] [245 243 242]
+dive 2 marks 172 abstain 103 scale 1.098051
+pairs, median errors echo/zero, wins 0/1/2 m 69 [ 0.70804811 84.67772124] [69 68 67]
+dive 17 marks 27 abstain 27 scale 1.09796
+dive 19 marks 299 abstain 139 scale 1.098564
+pairs, median errors echo/zero, wins 0/1/2 m 160 [ 0.47463769 45.21422781] [160 158 158]
+dive 20 marks 194 abstain 128 scale 1.098103
+pairs, median errors echo/zero, wins 0/1/2 m 66 [ 0.88612996 40.91803389] [64 64 63]
+marks, median raw/scaled error m 1060 [46.58395109  0.9068667 ]
+2 m misses by dive {1: 4, 2: 2, 19: 2, 20: 3}
+all
+pairs, median errors echo/zero, wins 0/1/2 m 541 [ 0.59286609 53.50003063] [538 533 530]
+drop largest
+pairs, median errors echo/zero, wins 0/1/2 m 295 [ 0.59407472 51.06514016] [293 290 288]

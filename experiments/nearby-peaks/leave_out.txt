@@ -1,0 +1,7 @@
+All pairs and weekly 95% interval (points) 1026 -2.909 0.207
+week omissions 54 within four 54
+lowest -3.171 omitting 2022-07-14 (55 pairs)
+highest +0.399 omitting 2022-10-06 (16 pairs)
+month omissions 16 within four 16
+lowest -3.635 omitting 2024-08 (207 pairs)
+highest +0.697 omitting 2022-08 (132 pairs)

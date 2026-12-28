@@ -39,7 +39,7 @@ Three planned variations leave the verdict as it is: without the two heaviest da
 | **Wrong 5** | **+0.25 (0.06 to 0.54)** | **+0.24, p .04** | **met** |
 | Wrong 6 | +0.11 (-0.03 to 0.34) | +0.18 | missed |
 
-So "not confirmed" holds for the vertical that fits the clicks best, and it is not proof against an error of 10 degrees. @DenisSergeevitch [found this](https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6496104644). An earlier version of this page said that no variation changes the verdict. [Output](../../experiments/adeon/far-tilts.txt).
+So "not confirmed" holds for the vertical that fits the clicks best, and it is not proof against an error of 10 degrees. @DenisSergeevitch [found this](https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6496104644). An earlier version of this page said that no variation changes the verdict. [Output](../../experiments/adeon/far-tilts.txt). With 20 degrees none of the six passes, the best with +0.24 (-0.004 to 0.53) ([output](../../experiments/adeon/far-tilts-20.txt)).
 
 ## Could the test have seen it?
 

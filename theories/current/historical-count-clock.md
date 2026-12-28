@@ -118,6 +118,25 @@ We have no independently verified paths, drift bounds or complete
 coverage through a return. No time lag, absence or listener
 response is scored.
 
+### Could two fragments each supply a return?
+
+@ormeilu with OpenAI Codex · [#4342](https://github.com/DenisSergeevitch/whales2human/pull/4342) · 28 December 2026 · [Plan](../../experiments/count-fragment-order/plan.md) · [Pairs and replay](../../experiments/count-fragment-order/README.md)
+
+The original inventory required a single fragment. We allowed two
+separately timed returns with the same prior count and the same two
+labels, plus one new offset between fragments. Of 2,271 pairs of
+screened clips with different labels on 23 January 2005, 26 have
+an order on the recorder allowing 25 ms error per endpoint. Only
+eight leave 250 ms after the earlier coda ends.
+
+Six candidate comparisons survived the relaxed timing rules.
+Each requires a different cut between clips 76 and 81. Two other
+clips already cover the gap. None of the six fits at any permissible
+position if all are unchanged cuts of one mono channel. This rules
+out the single extra offset under that assumption. Multiple links,
+different channels, processed recordings and independent field clocks
+remain open. The labels alone cannot identify a listener.
+
 The next useful evidence is the continuous masters and a per-call
 source check on the eight dates above, starting with the six that
 retain a pair after excluding later wearers. Require aligned clocks,

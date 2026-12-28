@@ -34,6 +34,12 @@ Our detector finds the click of #43 with the same delays, to 0.01 ms.
 - **Codas are untested.** A track can merge whales that are close together, and it misses clicks. So its gaps can neither show nor exclude codas. Three of four gaps are 0.4 to 0.8 s.
 - **Leave out the end.** From minute 18 on a fast ticking sound next to channel 3 fills the recording.
 
+## Which second belongs with which?
+
+In [file 005](../../experiments/cable-phase/README.md), @ormeilu froze the cable pulse phase in the first 28 seconds. All nine later channel comparisons passed within two samples, exactly as with zero relative delay. All nine still passed after reading one channel a whole second earlier or later. A one-millisecond shift failed all nine. The pulse checks phase within a second. It cannot certify the second number.
+
+Sounds between pulses favored the released pairing in 78 of 81 comparisons. This supports the released alignment in that minute, with three counterexamples. It gives no independent caller label. Numbered marks on the original channels would let us check for a missed cycle without using the sounds.
+
 ## Limits
 
 - **One deployment.** We cannot say how the others were rigged.

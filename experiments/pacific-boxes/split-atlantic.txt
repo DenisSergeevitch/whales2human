@@ -1,0 +1,18 @@
+Cape Hatteras
+  12 to 45 degrees: +0.60 (+0.46 to +0.86), 106 pairs, 24 runs of dates
+  45 to 90 degrees: +0.39 (-1.00 to +1.00), 8 pairs, 5 runs of dates
+  90 to 180 degrees: 1 pairs on 1 runs of dates, too few
+  January to June: +0.82 (+0.66 to +0.98), 46 pairs, 13 runs of dates
+  July to December: +0.40 (-0.16 to +0.78), 69 pairs, 13 runs of dates
+Virginia canyons
+  12 to 45 degrees: +0.46 (+0.25 to +0.68), 140 pairs, 41 runs of dates
+  45 to 90 degrees: +0.33 (+0.07 to +0.69), 80 pairs, 23 runs of dates
+  90 to 180 degrees: +0.00 (-0.40 to +0.52), 38 pairs, 12 runs of dates
+  January to June: +0.39 (+0.17 to +0.61), 258 pairs, 46 runs of dates
+  July to December: 0 pairs on 0 runs of dates, too few
+all shallow landers
+  12 to 45 degrees: +0.50 (+0.36 to +0.65), 281 pairs, 71 runs of dates
+  45 to 90 degrees: +0.34 (+0.10 to +0.66), 96 pairs, 31 runs of dates
+  90 to 180 degrees: -0.06 (-0.46 to +0.44), 42 pairs, 14 runs of dates
+  January to June: +0.44 (+0.24 to +0.63), 318 pairs, 62 runs of dates
+  July to December: +0.44 (+0.13 to +0.72), 101 pairs, 16 runs of dates

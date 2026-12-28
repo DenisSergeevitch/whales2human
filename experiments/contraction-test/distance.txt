@@ -1,0 +1,123 @@
+disjoint lag 0
+date, group, windows, cells, singletons, pairs 1 1 4 3 2 1
+date, group, windows, cells, singletons, pairs 2 2 3 3 3 0
+date, group, windows, cells, singletons, pairs 10 2 20 12 8 13
+date, group, windows, cells, singletons, pairs 12 2 6 4 3 3
+date, group, windows, cells, singletons, pairs 3 3 6 3 2 6
+date, group, windows, cells, singletons, pairs 8 3 16 11 9 9
+date, group, windows, cells, singletons, pairs 9 3 4 4 4 0
+date, group, windows, cells, singletons, pairs 4 4 110 20 5 633
+date, group, windows, cells, singletons, pairs 5 5 20 9 5 24
+date, group, windows, cells, singletons, pairs 6 5 38 13 6 90
+date, group, windows, cells, singletons, pairs 7 5 45 15 5 112
+date, group, windows, cells, singletons, pairs 11 6 20 12 7 12
+total 292 109 59 903
+disjoint lag 7
+date, group, windows, cells, singletons, pairs 1 1 4 4 4 0
+date, group, windows, cells, singletons, pairs 2 2 3 3 3 0
+date, group, windows, cells, singletons, pairs 10 2 21 12 3 9
+date, group, windows, cells, singletons, pairs 12 2 6 5 4 1
+date, group, windows, cells, singletons, pairs 3 3 6 5 4 1
+date, group, windows, cells, singletons, pairs 8 3 16 9 5 11
+date, group, windows, cells, singletons, pairs 9 3 5 3 1 2
+date, group, windows, cells, singletons, pairs 4 4 109 18 1 617
+date, group, windows, cells, singletons, pairs 5 5 21 9 4 29
+date, group, windows, cells, singletons, pairs 6 5 38 11 5 93
+date, group, windows, cells, singletons, pairs 7 5 44 15 4 79
+date, group, windows, cells, singletons, pairs 11 6 19 10 3 11
+total 292 104 41 853
+disjoint lag 30
+date, group, windows, cells, singletons, pairs 1 1 4 4 4 0
+date, group, windows, cells, singletons, pairs 2 2 3 3 3 0
+date, group, windows, cells, singletons, pairs 10 2 20 10 5 19
+date, group, windows, cells, singletons, pairs 12 2 5 3 2 3
+date, group, windows, cells, singletons, pairs 3 3 6 5 4 1
+date, group, windows, cells, singletons, pairs 8 3 16 12 9 5
+date, group, windows, cells, singletons, pairs 9 3 6 5 4 1
+date, group, windows, cells, singletons, pairs 4 4 113 19 3 669
+date, group, windows, cells, singletons, pairs 5 5 19 9 5 26
+date, group, windows, cells, singletons, pairs 6 5 34 11 6 122
+date, group, windows, cells, singletons, pairs 7 5 45 15 4 112
+date, group, windows, cells, singletons, pairs 11 6 20 11 6 16
+total 291 107 55 974
+largest amplitude 10.78101909
+phase grid 4096 fourth group, grid index starting at zero, lower, upper
+original 96 0.501661481 0.504417814 above
+two-pair 4086 0.435200141 0.437956474 above
+pre-error 97 0.377676385 0.380432718 above
+two-degree 2934 0.238866730 0.239378077 above
+adjacent dates 4046 0.439809996 0.442566329 above
+omit 1 96 0.501661481 0.504417814 above
+omit 2 4046 0.439809996 0.442566329 above
+omit 3 4046 0.439809996 0.442566329 above
+omit 4 4046 0.439809996 0.442566329 above
+omit 5 4046 0.439809996 0.442566329 above
+omit 6 2168 0.468781909 0.471538241 above
+individual grid ranges and values at the original witness
+1 0.0000000 0.5357114 0.4374863
+2 0.7693568 1.3754021 1.3466808
+3 0.4715382 0.7769114 0.5044178
+4 0.7703299 1.1235515 0.8338788
+5 1.0673692 1.8234352 1.3292244
+6 0.4425663 0.7387856 0.4913349
+groups above on grid, min/max 5 6
+all lag 0 windows cells singles pairs 292 109 59 903
+group windows cells singles pairs above fraction max
+1 4 3 2 1 1 1.00000 9.019363
+2 29 19 14 16 16 1.00000 15.236534
+3 26 18 15 15 15 1.00000 17.258188
+4 110 20 5 633 633 1.00000 38.807386
+5 103 37 16 226 226 1.00000 52.278127
+6 20 12 7 12 12 1.00000 7.810557
+pooled above, equal group fraction among supported groups 903 1.00000
+fourth, then omitting each group in order 15.236534 15.236534 9.019363 9.019363 9.019363 9.019363 15.236534
+common lag 0 windows cells singles pairs 147 86 55 104
+group windows cells singles pairs above fraction max
+1 4 3 2 1 1 1.00000 9.019363
+2 22 18 15 5 5 1.00000 4.113470
+3 17 12 10 9 9 1.00000 9.904812
+4 38 17 8 39 39 1.00000 17.082399
+5 56 29 15 46 46 1.00000 45.388026
+6 10 7 5 4 4 1.00000 7.810557
+pooled above, equal group fraction among supported groups 104 1.00000
+fourth, then omitting each group in order 9.019363 7.810557 9.019363 7.810557 7.810557 7.810557 9.019363
+all lag 7 windows cells singles pairs 292 104 41 853
+group windows cells singles pairs above fraction max
+1 4 4 4 0 0 - 0.000000
+2 30 20 10 10 10 1.00000 10.224186
+3 27 17 10 14 14 1.00000 32.674513
+4 109 18 1 617 617 1.00000 50.262942
+5 103 35 13 201 200 0.99502 27.977772
+6 19 10 3 11 11 1.00000 17.372273
+pooled above, equal group fraction among supported groups 852 0.99900
+fourth, then omitting each group in order 17.372273 17.372273 17.372273 10.224186 10.224186 10.224186 10.224186
+common lag 7 windows cells singles pairs 147 81 41 119
+group windows cells singles pairs above fraction max
+1 4 4 4 0 0 - 0.000000
+2 22 17 12 5 5 1.00000 10.224186
+3 17 10 6 11 11 1.00000 15.487665
+4 38 15 3 53 53 1.00000 20.632230
+5 56 29 13 45 45 1.00000 22.012365
+6 10 6 3 5 5 1.00000 4.547207
+pooled above, equal group fraction among supported groups 119 1.00000
+fourth, then omitting each group in order 10.224186 10.224186 4.547207 4.547207 4.547207 4.547207 10.224186
+all lag 30 windows cells singles pairs 291 107 55 974
+group windows cells singles pairs above fraction max
+1 4 4 4 0 0 - 0.000000
+2 28 16 10 22 22 1.00000 11.937700
+3 28 22 17 7 7 1.00000 8.673356
+4 113 19 3 669 668 0.99851 55.607028
+5 98 35 15 260 260 1.00000 39.069175
+6 20 11 6 16 16 1.00000 27.067182
+pooled above, equal group fraction among supported groups 973 0.99970
+fourth, then omitting each group in order 11.937700 11.937700 8.673356 11.937700 8.673356 8.673356 8.673356
+common lag 30 windows cells singles pairs 147 82 50 144
+group windows cells singles pairs above fraction max
+1 4 4 4 0 0 - 0.000000
+2 22 14 11 15 15 1.00000 10.788494
+3 17 13 10 5 5 1.00000 8.380130
+4 38 18 9 53 52 0.98113 36.551656
+5 56 25 10 69 69 1.00000 24.046224
+6 10 8 6 2 2 1.00000 2.516527
+pooled above, equal group fraction among supported groups 143 0.99623
+fourth, then omitting each group in order 8.380130 8.380130 2.516527 2.516527 2.516527 2.516527 8.380130

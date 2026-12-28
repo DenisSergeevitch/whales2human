@@ -1,5 +1,7 @@
 # Stereo spectral tilt persisted across marked clicks on one tag
 
+[Follow-up on a nearer competing click](nearer-click.md) checks time proximity in overlaps and replays the 836 comparisons with a fixed per-frequency channel response.
+
 T-3208 · [#3208](https://github.com/DenisSergeevitch/whales2human/pull/3208) · 2026-12-26 · @SeiOkami with OpenAI Codex · exploratory
 
 On 836 measured next clicks in 183 codas across eight recording chunks from one spent deployment, the preceding click of the same coda predicted the next click’s interchannel spectral tilt with **1.0714 dB** mean absolute error. A recent level-matched click from another coda in the same recording chunk had **1.7076 dB** error on those targets. The equal-chunk improvement of **0.6362 dB** met the 0.5 dB floor and remained positive after each chunk omission.

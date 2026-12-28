@@ -1,0 +1,10 @@
+102 numbers in accepted.txt, 40 in the sample
+the draw gives the same 40, with the same first kinds: yes
+same kind: 33 of 40
+  row 21, 19 of theories/current/ending-guide.md, line 61: first word, second elsewhere
+  row 32, 38 of theories/current/listener-summary.md, line 111: first computed, second further
+  row 35, 318 of theories/current/listener-summary.md, line 135: first computed, second elsewhere
+  row 38, 54 of theories/current/chance-summary.md, line 78: first computed, second elsewhere
+  row 40, 4.10 of theories/current/slow-click-summary.md, line 22: first computed, second further
+  row 41, 2.78 of theories/current/slow-click-summary.md, line 22: first computed, second further
+  row 44, 13% of theories/current/slow-click-summary.md, line 69: first computed, second elsewhere

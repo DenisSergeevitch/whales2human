@@ -157,6 +157,10 @@ A comparison of two lists, and even more of two seas, can therefore be one of ra
 
 The six lists off the Azores are short by our own line above, too, so it is 19 of 46. We did not score the 28 studies again without them. The runs on the 27 confirmed lists leave them out.
 
+## The minutes of two tags
+
+*Added on 27 December 2026.* Both tables cut every record into minutes counted from its own start. So the minutes of two whales that wore tags at the same time begin at different seconds in 12 of 16 pairs, 3 to 43 s apart ([program](minutes.py), [output](minutes.txt)). Whoever matches them by number (time // 60) and asks what the last minute of one whale says about the next of the other then reads up to 43 s of the answer, in one of the two directions. @kateryna-che found and mended this [in T-1655](../../theories/failed/buzz-next-move.md#corrected-on-23-december-the-clocks-of-2019), and @SeiOkami went by the seconds from the start in [#1914](https://github.com/DenisSergeevitch/whales2human/pull/1914), both for tags of 2019. The five pairs of 2005 and 2017 are looked up here. **Take the sender's last minute that is over when the listener's next one begins.**
+
 ## How close the others are
 
 The other 89 studies on S160W keep their word, and we found no sentence on their pages that falls: 87 with other numbers, two with the same. So do 18 of the 28 on S429C with other numbers, and three with the same output. [decisions.csv](decisions.csv) has a row for each: what its rule asks, the word on the page, the word now and what moved.

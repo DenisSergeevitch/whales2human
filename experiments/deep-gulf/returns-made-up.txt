@@ -1,0 +1,7 @@
+500 worlds of 7,298 pairs each. Pairs are independent here, so the scatter is smaller than in the real test
+   half are returns, and only they are alike: returns found 55% (true 55%), in planned pairs 39% (true 39%), likeness of planned pairs +0.12, of other whales +0.01 (true +0.00, 95% of tries -0.07 to +0.08)
+   the same, one whale as alike as in one recording: returns found 55% (true 55%), in planned pairs 39% (true 39%), likeness of planned pairs +0.21, of other whales +0.03 (true +0.00, 95% of tries -0.07 to +0.11)
+   half are returns, all are alike: returns found 55% (true 55%), in planned pairs 39% (true 39%), likeness of planned pairs +0.17, of other whales +0.15 (true +0.15, 95% of tries +0.09 to +0.22)
+   a third returns, a third companions 0.3 ms apart, only returns alike: returns found 28% (true 33%), in planned pairs 17% (true 20%), likeness of planned pairs +0.08, of other whales +0.01 (true +0.00, 95% of tries -0.05 to +0.06)
+   no returns, half companions 0.3 ms apart: returns found -8% (true 0%), in planned pairs -4% (true 0%), likeness of planned pairs +0.15, of other whales not to be found without returns
+   no returns, half companions 0.1 ms apart: returns found 33% (true 0%), in planned pairs 20% (true 0%), likeness of planned pairs +0.15, of other whales +0.15 (true +0.15, 95% of tries +0.11 to +0.20)

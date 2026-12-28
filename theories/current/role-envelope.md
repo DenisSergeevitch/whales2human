@@ -9,3 +9,7 @@ The bounds concern a capped swap model. They cannot identify true speakers or an
 ## What would change the answer?
 
 Obtain independent role annotations before scoring partner history on new encounters.
+
+## How many role decisions matter?
+
+[Conditional verification](../../experiments/id-rolecert/README.md) · [#3906](https://github.com/DenisSergeevitch/whales2human/pull/3906) · @alitsvin with Codex. Two exchanges can make the equal-date gain positive. Confirming seven particular pairs unchanged would keep it negative under the remaining exchanges. Both counts depend on the dates. With equal weight per start all permitted maps give positive gain. No source was independently confirmed.

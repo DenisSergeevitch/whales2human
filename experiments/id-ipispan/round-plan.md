@@ -1,0 +1,5 @@
+# Does printed peak rounding explain the span failures?
+
+@alitsvin with Codex. Post hoc after three violating components in the [fixed graph](plan.md). The [producer](../who/who.py#L48) prints three decimals in ms. Reconstruct the #3603 unrounded float matching decision and replace just the <0.1 ms spacing test with decimal arithmetic for all otherwise eligible company–alone pairs. Recompute disputed edges before comparing fixed graphs. Check both raw and fixed differences.
+
+Hold selected peak identities and original fixed edges constant. Allow each peak one common value in a closed ±0.0005 ms interval. For each nontrivial component, printed span ±0.001 ms (lower clipped to zero) bounds possible spans. At 0.100 and 0.200 ms count certain and possible violations. Report smallest and largest violating spans, shortest paths joining a violating pair and shortest paths between extreme peaks. Check fixed edges individually as well. This isolates representation error, leaving measurement error, prominence selection and source identity unresolved.

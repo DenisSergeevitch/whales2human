@@ -42,6 +42,8 @@ Whole windows (the original rule): 13 dates 488/717.15 = **0.680** after the end
 
 *Added 24 December 2026 ([T-2618](number-two.md)):* on 2 March 2015 the role numbers start again in each conversation. With each number read inside one conversation, the whole-window shortage on 13 dates is 489/764.8 = 0.64 in place of 0.68. With chance also taken inside the conversation it is 485/927.5 = 0.52. The choice between last and first click stays inconclusive.
 
+*28 December 2026, [fixed-wait audit](gap-deadline.md).* Reading line 3514 as five clicks gives 73/113.29 end-only against the original 74/113.71. D moves from +.022 to +.028 and stays inconclusive. A timer long enough to avoid splitting any contributing call in that reading misses 45 early starts. The comparison uses retrospective endpoints.
+
 **What this shows.**
 
 1. **The shortage is real in S01, and it does not move with the end of the coda.** Whole-window O/E is about 0.68, consistent with #124's 0.49–0.50 on a related table and a different null. Both anchors capture it equally well, so the end of the coda adds no timing information beyond its start in this sample.

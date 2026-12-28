@@ -1,0 +1,2 @@
+screen {'hidden': 39, 'hit1': 20, 'hit4': 20, 'natural': 30, 'quiet_hit4': 0, 'quiet_shift4': 1, 'shift1': 9, 'shift4': 8, 'weak': 10, 'weak_exact4': 9, 'weak_hit1': 10, 'weak_hit4': 10}
+tick designs 255 identical insertions 600

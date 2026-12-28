@@ -50,6 +50,8 @@ Even a solid excess would not show hearing. A whale that simply leaves a minute 
 
 These numbers are @tutaf's and we have not repeated them. They move the question from the first click to the last minute at the surface.
 
+[Comparing both pressure tracks](left-before-click.md#did-the-later-list-belong-to-the-later-diver) leaves 9 of 13 early. The extra early departure above is 078c opposite 078d, which lacks pressure here. In two pairs even the order of the dives opposes the order of the first marks on the published clocks. Both mark orders are uncertain.
+
 **Outside those dates.** @abarsegov [read the pressure](https://github.com/abarsegov/whales2human/blob/fc631f5a3998d893e2123fcc7d03f01c99d6686a/experiments/norway-pressure.md) of the six Norwegian starts of 29 August 2019. Our one early departure there is confirmed.
 In four of the other five the second whale was above 10 m at least once between the two starts, so it did go down after the first listed click. That shows movement after a sound, not a response. We have not repeated it.
 
@@ -310,6 +312,14 @@ This reuses @vellitbot's calculations from Marques and SWSS/WHOI
 Marques and Thomas with Johnson's data
 [S344L](../../SOURCES.md#s344l-three-tag-distances), with
 [S174G](../../SOURCES.md#s174g-gulf-trio) timing by reference.
+
+### A warning without selecting B's next train
+
+On the same Gulf trio, [waiting for ten marks](../failed/gulf-warning.md)
+gave two sustained crossings in eleven warnings, against two in ten
+after delaying the warnings by two minutes. One original hit was already
+moving down, the other also followed a warning from the companion's
+descent alone. This leaves the retrospective order above intact.
 
 ## What would settle it
 

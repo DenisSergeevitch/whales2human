@@ -1,0 +1,23 @@
+passing directions / H / M / joint losses with frozen labels 5370 4347 1890 389
+deterministic ceiling (%) 43.47826
+draws / files / UTC dates 48 46 35
+station / sampled / retained both runs* / loss only after refit / loss only frozen / lost both runs / unresolved
+* retained means at least one extra method registers the increase
+CHB2019-706 1 1 0 0 0 0
+HAT2018-501 2 2 0 0 0 0
+HAT2019-378 4 4 0 0 0 0
+JAX2018-511 3 1 0 0 2 0
+JAX2020-495 4 2 0 0 2 0
+VAC2018-510 27 23 1 0 3 0
+WIL2018-504 6 5 0 0 1 0
+WIL2019-532 1 1 0 0 0 0
+total 48 39 1 0 8 0
+old_missing 9
+new_missing 10
+old_tie 0
+new_tie 0
+number of tracks changed 2
+switch VAC2018-510 20190416T222139Z 210 0 110 100
+possible switches in sample 1 1
+one-sided 95% upper count among candidates 177 upper % of H 4.07177
+bound strictly below five percent True

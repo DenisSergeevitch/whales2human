@@ -1,0 +1,77 @@
+report.py
+S429C historical reconstruction, eight dates and eleven unordered pairs
+sum over both directions, for these paired comparisons only
+  marks: 711686
+  vetoed marks: 30208
+  eligible listener anchors: 608200
+cumulative gates out of 40 seeds
+  published:  40 40 38
+  masked:  40 40 36
+  seven:  40 40 36
+seven dates with one pair, 128 fixed assignments x 40 seeds
+arm, passed all dates / with omissions / with subset, out of 40 on average
+  two: 39.0000 36.0000 36.0000
+  mean: 24.4141 18.7578 15.9219
+    min median max, assignments at least 32/40: 8 15.5 24 0
+    total complete decisions: 2038 of 5120
+    specific omission failures (increasing order): 10 20 30 34 47 103 603
+  known: 32.6094 28.2812 26.7578
+    min median max, assignments at least 32/40: 18 27.0 35 16
+    total complete decisions: 3425 of 5120
+    specific omission failures (increasing order): 7 9 19 36 44 65 473
+  max: 29.3750 21.1328 19.0234
+    min median max, assignments at least 32/40: 9 19.0 29 0
+    total complete decisions: 2435 of 5120
+    specific omission failures (increasing order): 18 79 85 98 102 132 864
+  null mean: 1/256 (0.3906%)
+  null known: 213/32768 (0.6500%)
+  null max: 4/256 (1.5625%)
+active-side selection, date percentages sorted: 53.750 70.000 71.250 76.250 81.250 87.500 93.750
+mean 76.250%, vs half +26.250 pp
+paired mean loss 50.195 pp, 95% resampling [38.476, 62.442]
+primary: material loss
+known gain +27.090 pp, diagnostic rescue False
+max gain +7.754 pp, diagnostic rescue False
+mean seeds 0 to 7, frozen 525/1024, rebuilt 304/1024, lost 237, gained 16, abstained 0
+known seeds 0 to 7, frozen 774/1024, rebuilt 685/1024, lost 115, gained 26, abstained 0
+
+check.py
+synthetic checks passed. Toy ranks: two 1, one pooled 55, known 1, maximum 1
+independent seed-zero scores 28 max absolute error 2.36e-09
+ranks checked 457712 disagreements 0
+
+reference_report.py
+Three cumulative gates. First all 40 draws, then the 32 added draws.
+F two: 39/36/36 of 40, 0 abstentions | 31/29/29 of 32, 0 abstentions
+F mean: 3125/2401/2038 of 5120, 0 abstentions | 2316/1746/1513 of 4096, 0 abstentions
+F known: 4174/3620/3425 of 5120, 0 abstentions | 3248/2798/2651 of 4096, 0 abstentions
+F max: 3760/2705/2435 of 5120, 0 abstentions | 2939/2101/1891 of 4096, 0 abstentions
+C two: 39/38/38 of 40, 0 abstentions | 31/30/30 of 32, 0 abstentions
+C known: 3933/3516/3216 of 5120, 0 abstentions | 3057/2759/2534 of 4096, 0 abstentions
+C mean: 2506/2078/1742 of 5120, 0 abstentions | 2016/1725/1443 of 4096, 0 abstentions
+C max: 2880/2435/2129 of 5120, 0 abstentions | 2239/1900/1661 of 4096, 0 abstentions
+P two: 38/38/38 of 40, 0 abstentions | 30/30/30 of 32, 0 abstentions
+P known: 3981/3557/3236 of 5120, 0 abstentions | 3098/2772/2551 of 4096, 0 abstentions
+P mean: 2462/2073/1712 of 5120, 0 abstentions | 1944/1691/1408 of 4096, 0 abstentions
+P max: 3047/2508/2238 of 5120, 0 abstentions | 2370/1967/1778 of 4096, 0 abstentions
+null_F mean: 2/2/0 of 40, 0 abstentions | 2/2/0 of 32, 0 abstentions
+null_F known: 120/57/50 of 5120, 0 abstentions | 103/51/44 of 4096, 0 abstentions
+null_F max: 2/1/1 of 40, 0 abstentions | 2/1/1 of 32, 0 abstentions
+null_C known: 99/60/39 of 5120, 0 abstentions | 89/53/34 of 4096, 0 abstentions
+null_C mean: 1/1/0 of 40, 0 abstentions | 1/1/0 of 32, 0 abstentions
+null_C max: 1/1/1 of 40, 0 abstentions | 1/1/1 of 32, 0 abstentions
+F-C, pp on last 32: +1.7090 [-2.9297, +6.4941]
+C-P, pp on last 32: +0.8545 [-2.9053, +5.0537]
+F-P, pp on last 32: +2.5635 [-2.3682, +7.8125]
+(F-C)-(C-P), pp on last 32: +0.8545 [-6.1523, +7.8613]
+larger contributor: unresolved
+
+reference_check.py
+168 raw reference scores, max absolute error 9.85e-08
+Roundoff diagnostic, same subtraction order in the generator
+168 raw reference scores, max absolute error 1.33e-14
+ranks sorted independently 509400 disagreements 0
+contrast 1: +1.7090 [-2.9297, +6.4941]
+contrast 2: +0.8545 [-2.9053, +5.0537]
+contrast 3: +2.5635 [-2.3682, +7.8125]
+contrast 4: +0.8545 [-6.1523, +7.8613]

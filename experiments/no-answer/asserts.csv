@@ -1,0 +1,638 @@
+program,line,part,condition,commands,published,turned09,family09,all01,asks
+experiments/before-joining/check.py,195,1,set(lines) == set(expected),119,holds,holds,holds,holds,
+experiments/before-joining/check.py,197,1,lengths == [expected[i][0] for i in lines],119,holds,holds,holds,holds,
+experiments/before-joining/check.py,227,1,error < 1e-05,119,holds,holds,holds,holds,
+experiments/before-joining/score.py,78,1,"rate in (20, 25)",120,holds,holds,holds,holds,
+experiments/before-joining/score.py,78,2,rate == 2 * data['fs'],120,holds,holds,holds,holds,
+experiments/before-joining/score.py,88,1,np.all(old >= 0),120,holds,holds,holds,holds,
+experiments/before-joining/score.py,88,2,"np.all(idx[:, 0] < len(p))",120,holds,holds,holds,holds,
+experiments/before-joining/score.py,122,1,"(len(vs), len(first)) == (1002, 959)",120,holds,fails,fails,fails,result
+experiments/before-joining/score.py,165,1,"tuple(X[k, :10]) == acoustic(*args, prefix)",120,holds,holds,holds,holds,
+experiments/before-joining/score.py,178,1,"np.isfinite(X[valid, -18:]).all()",120,holds,holds,holds,holds,
+experiments/before-joining/score.py,207,1,np.max(abs(grad[train].sum(0) - beta)) < 1e-06,120,holds,holds,holds,holds,
+experiments/before-joining/score.py,256,1,"round(gains.mean(), 5) == 0.05017",120,holds,fails,fails,fails,result
+experiments/body-clocks/check.py,90,1,(stop - 1) * S < t * hz <= stop * S,142,holds,holds,holds,,
+experiments/body-clocks/check.py,122,1,"(fa, fm, ok) == (v['m']['a']['mhz'], v['m']['m']['mhz'], v['m']['m_ok'])",142,holds,holds,holds,,
+experiments/body-clocks/check.py,124,1,p == v['p'],142,holds,holds,holds,,
+experiments/body-clocks/check.py,130,1,y == v['y'],142,holds,holds,holds,,
+experiments/body-clocks/check.py,133,1,not by_row,142,holds,holds,holds,,
+experiments/body-clocks/check.py,136,1,"sum(map(len, v)) == n",142,holds,fails,fails,,result
+experiments/body-clocks/check.py,179,1,"[r['na'], r['nb']] == [na[0][1], nb[0][1]]",142,holds,,,,
+experiments/body-clocks/check.py,180,1,"(ea < 0, eb < 0, ea * eb > 0) == (r['earlyA'], r['earlyB'], r['same'])",142,holds,,,,
+experiments/body-clocks/check.py,183,1,hz == 10,142,holds,,,,
+experiments/body-clocks/check.py,185,1,abs(r[k]['speed'] - speed) < 1e-06,142,holds,,,,
+experiments/body-clocks/check.py,186,1,"fit(hz, q[:, :6])[0] == r[k]['a']['mhz']",142,holds,,,,
+experiments/body-clocks/check.py,187,1,not found,142,holds,,,,
+experiments/body-clocks/check.py,187,2,len(led) == 11,142,holds,,,,
+experiments/body-clocks/check.py,187,3,all((not r['speed'] for r in led)),142,holds,,,,
+experiments/body-clocks/check.py,188,1,sum((r['cycles'] for r in led)) == 8,142,holds,,,,
+experiments/body-clocks/check.py,188,2,not any((r['cycles'] and r['different'] for r in led)),142,holds,,,,
+experiments/body-clocks/check.py,248,1,center == (4 if strict else 14),142,holds,,,,
+experiments/body-clocks/check.py,254,1,a['ok'],142,holds,,,,
+experiments/body-clocks/check.py,254,2,b['ok'],142,holds,,,,
+experiments/body-clocks/check.py,254,3,b['tag'] == OFF[a['tag']][0],142,holds,,,,
+experiments/body-clocks/check.py,256,1,b['t'] + offset - a['t'] == r['lag'],142,holds,,,,
+experiments/body-clocks/check.py,265,1,bool(local) == r['reciprocal'],142,holds,,,,
+experiments/body-clocks/check.py,284,1,"{(q['i'], q['peer']) for q in v['starts0'] if 'peer' in q} == {(q['peer'], q['i']) for q in v['starts1'] if 'peer' in q}",142,holds,,,,
+experiments/body-clocks/detail.py,52,1,hz == 10,143,holds,holds,holds,,
+experiments/body-clocks/run.py,259,1,len(orig) == n,145,holds,fails,fails,,result
+experiments/body-clocks/run.py,259,2,sum((r['same'] for r in orig)) == h,145,holds,fails,fails,,result
+experiments/body-clocks/sensors.py,54,1,int(c['row']) == i,143 144 145,holds,holds,holds,holds,
+experiments/body-clocks/sensors.py,54,2,c['tag'] == r['Tag'],143 144 145,holds,holds,fails and holds,holds,input
+experiments/body-clocks/sensors.py,114,1,"hz in (10, 12.5)",143 145,holds,holds,holds,,
+experiments/body-clocks/sensors.py,114,2,x.shape[1] == 8,143 145,holds,holds,holds,,
+experiments/caller-depth/score.py,37,1,d['tag'] == r['Tag'],228,holds,holds,fails and holds,fails and holds,input
+experiments/catch_up_forecast.py,179,1,"abs(logp([('d', [(0.0,)], [4], (0.0,))], [1.0])[0][1] + math.log(4)) < 1e-12",273,holds,holds,holds,holds,
+experiments/catch_up_forecast.py,181,1,"gains(lp, 'K', 'B')[0][1] == 0",273,holds,holds,holds,holds,
+experiments/catch_up_forecast.py,189,1,g > 0 if kind == 'postpone' else g < 0.005,273,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,118,1,"all((dates[tag].startswith('2016-') for tag in ('sw115b', 'sw133b', 'sw134a')))",277 278,holds,holds,holds,holds,input
+experiments/catch_up_forecast_check.py,202,1,sum(reasons.values()) == sum((r.focal != 0 for rs in by_tag.values() for r in rs)),277 278,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,456,1,end < stream[-1],276,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,469,1,"log_probabilities(events, risk, {zeros: 3.0, different: 3.0})[zeros] == -log(5)",276,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,471,1,"gains(sample, sample, (('K', 'K'),)) == {('K', 'K'): 0.0}",276,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,476,1,gain > 0 if postpone else gain < 0.005,276,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,494,1,"(len(members), sum((iv.event for iv in members)), len(dates)) == expected",277 278,holds,fails and holds,fails and holds,fails and holds,result
+experiments/catch_up_forecast_check.py,495,1,not a.keys() & b.keys(),277 278,holds,holds,holds,holds,
+experiments/catch_up_forecast_check.py,499,1,len(counts) == 16,277 278,holds,holds,holds,holds,
+experiments/click-edge/score.py,42,1,"data['fs'] in (10, 12.5)",763,holds,holds,holds,holds,
+experiments/click-edge/score.py,57,1,min(old) >= 0,763,holds,holds,holds,holds,
+experiments/click-edge/score.py,57,2,max(z) < len(p),763,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,76,1,key not in data[tag],340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,76,2,np.isfinite(end),340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,76,3,end >= start,340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,78,1,"n <= 41 or (line, tag, n) == (396, 'sw061b', 54)",340,holds,fails and holds,fails and holds,fails and holds,result
+experiments/click-imprint/illustration.py,84,1,len(links) == 334,340,holds,fails,fails,fails,result
+experiments/click-imprint/illustration.py,91,1,len(named) == 172,340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,92,1,sorted((k for rows in data.values() for k in rows if k in named)) == sorted(named),340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,103,1,candidates == expected,340,holds,fails,fails,fails,result
+experiments/click-imprint/illustration.py,114,1,named[p[side]] == name,340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,114,2,p[other] not in named,340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,115,1,data['sw' + base[-3:] + 'ab'[side]][p[side]][3] == '1.0',340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,116,1,"data['sw' + base[-3:] + 'ab'[other]][p[other]][3] in ('0.0', '1.0')",340,holds,holds,error KeyError and holds,error KeyError and holds,input
+experiments/click-imprint/illustration.py,159,1,"all(((a[i][4], b[j][4]) == (3573 + k, 3667 + k) for k, (i, j) in enumerate(keys)))",340,holds,,,,
+experiments/click-imprint/illustration.py,197,1,sum(safe) >= 20,340,holds,,,,
+experiments/click-imprint/illustration.py,207,1,j.min() >= 0,340,holds,,,,
+experiments/click-imprint/illustration.py,207,2,j.max() + 1 < len(d),340,holds,,,,
+experiments/click-imprint/illustration.py,207,3,np.isfinite(z).all(),340,holds,,,,
+experiments/click-imprint/illustration.py,217,1,len(g) == n - 1,340,holds,,,,
+experiments/click-imprint/illustration.py,217,2,np.all(np.isfinite(g) & (g > 0)),340,holds,,,,
+experiments/click-imprint/illustration.py,218,1,lo >= wear[0] + 48,340,holds,,,,
+experiments/click-imprint/illustration.py,218,2,hi <= wear[1] - 48,340,holds,,,,
+experiments/click-imprint/illustration.py,219,1,tag != 'sw15_091a' or hi < 6414 or lo > 6450,340,holds,,,,
+experiments/click-imprint/illustration.py,235,1,hashlib.sha256(path.read_bytes()).hexdigest() == pins[path.name],340,holds,,,,
+experiments/click-imprint/illustration.py,237,1,raw['fs'] == 10,340,holds,,,,
+experiments/click-imprint/illustration.py,298,1,np.all(c != 0),340,holds,,,,
+experiments/click-imprint/illustration.py,323,1,hashlib.sha256(dialogues.read_bytes()).hexdigest() == '1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2',340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,351,1,"hashlib.file_digest(f, 'sha256').hexdigest() == source.edge.SHA256",340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,352,1,hashlib.sha256(path.read_bytes()).hexdigest() == S19A,340,holds,holds,holds,holds,
+experiments/click-imprint/illustration.py,357,1,"hashlib.sha256(dep.read_bytes().replace(b'\r\n', b'\n')).hexdigest() == source.WEAR",340,holds,holds,holds,holds,
+experiments/click-imprint/score.py,190,1,ix.min() >= 0,340,holds,,,,
+experiments/click-imprint/score.py,190,2,ix.max() + 1 < len(d),340,holds,,,,
+experiments/click-imprint/score.py,190,3,np.isfinite(x).all(),340,holds,,,,
+experiments/click-imprint/score.py,200,1,w @ cov @ w > 0,340,holds,,,,
+experiments/closing-support/guards.py,26,1,max((y.end for y in block)) >= horizon,371,holds,holds,holds,holds,
+experiments/closing-support/guards.py,31,1,future[0][0] > 0,371,holds,holds,holds,holds,
+experiments/closing-support/guards.py,31,2,future[0][1] in trusted,371,holds,fails and holds,holds,fails and holds,program
+experiments/closing-support/guards.py,32,1,len(future) == 1 or future[0][0] != future[1][0],371,holds,holds,holds,holds,
+experiments/closing-support/matching.py,115,1,len(set((j for edge in chosen for j in edge))) == 2 * len(chosen),371 372,holds,,,,
+experiments/closing-support/pairs.py,173,1,obs[2],371 372,holds,fails and holds,holds,fails and holds,program
+experiments/closing-support/pairs.py,173,2,alt[2],371 372,holds,holds,holds,holds,
+experiments/closing-support/pairs.py,173,3,len(units[x.tag]) == 1,371 372,holds,holds,holds,holds,
+experiments/closing-support/pairs.py,188,1,not any((e.tag in LATE for e in edges)),371 372,holds,fails,fails,fails,program
+experiments/closing-support/pairs.py,189,1,len({e.key for e in edges}) == len(edges),371 372,holds,holds,holds,holds,
+experiments/co_onset.py,33,1,y == int(y),390,holds,holds,holds,holds,
+experiments/co_onset.py,48,1,not remainder,390,holds,holds,holds,holds,
+experiments/co_onset.py,48,2,all((g > 0 for g in gaps)),390,holds,holds,holds,holds,
+experiments/co_onset.py,80,1,len(result) == 39,390,holds,fails,fails,fails,result
+experiments/co_onset.py,80,2,len(rows) == 153,390,holds,holds,fails,fails,result
+experiments/co_onset.py,81,1,"[fails[k] for k in ('single', 'few', 'short')] == [60, 49, 5]",390,holds,fails,fails,fails,result
+experiments/co_onset.py,104,1,length >= 20 * U,390,holds,holds,,holds,
+experiments/co_onset.py,218,1,len(pairs) == 4,390,holds,fails,,fails,result
+experiments/co_onset.py,218,2,len(set(chain.from_iterable(pairs))) == 8,390,holds,fails,,fails,result
+experiments/co_onset.py,226,1,len(selected) == 35,390,holds,fails,,fails,result
+experiments/co_onset.py,269,1,len(labels) == late['n'],390,holds,holds,,holds,
+experiments/co_onset.py,269,2,len(set(labels)) <= late['k'],390,holds,holds,,holds,
+experiments/co_onset_bound.py,124,1,0 <= loss <= whole,390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,176,1,overlaps == used_budget <= budget,390,holds,holds,fails and holds,holds,program
+experiments/co_onset_bound.py,209,1,sorted(labels) == sorted(original),390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,209,2,not overlap,390,holds,holds,fails and holds,holds,program
+experiments/co_onset_bound.py,210,1,c == sum((row[2] for row in edges)),390,holds,holds,fails and holds,holds,program
+experiments/co_onset_bound.py,257,1,not overlap,390,holds,holds,,holds,
+experiments/co_onset_bound.py,304,1,strong <= whole,390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,306,1,count >= forced,390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,306,2,expected <= strong,390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,312,1,"max(e, low['E'], high['E']) <= cap <= strong",390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,315,1,not budget,390,holds,holds,,holds,
+experiments/co_onset_bound.py,317,1,witness['C'] >= forced,390,holds,holds,,holds,
+experiments/co_onset_bound.py,317,2,witness['E'] <= result['cap'],390,holds,holds,,holds,
+experiments/co_onset_bound.py,325,1,witness['E'] <= result['refined'],390,holds,holds,,holds,
+experiments/co_onset_bound.py,327,1,not extra,390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,327,2,not budget,390,holds,holds,fails and holds,holds,program
+experiments/co_onset_bound.py,327,3,low['min3'],390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,330,1,swap['C'] == c,390,holds,holds,fails and holds,holds,program
+experiments/co_onset_bound.py,330,2,swap['E'] <= result['cap'],390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,333,1,all((initial.count(i) >= 3 for i in range(k))),390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,335,1,more['min3'],390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,335,2,more['C'] >= forced,390,holds,holds,holds,holds,
+experiments/co_onset_bound.py,335,3,more['E'] <= result['cap'],390,holds,holds,holds,holds,
+experiments/co_onset_price.py,70,1,lower <= target,390,holds,holds,,holds,
+experiments/co_onset_price.py,95,1,clash == (ends[i] > starts[j]),390,holds,holds,,holds,
+experiments/co_onset_price.py,95,2,p >= 0,390,holds,holds,,holds,
+experiments/co_onset_price.py,103,1,len(labels) == n,390,holds,holds,,holds,
+experiments/co_onset_price.py,103,2,len(set(labels)) <= k,390,holds,holds,,holds,
+experiments/coda-contour-contagion/check.py,256,1,len(clean) == ref['n'],406,holds,holds,holds,holds,program
+experiments/coda-contour-contagion/check.py,257,1,abs(dmse - ref['dmse']) < 1e-09,406,holds,holds,holds,holds,
+experiments/coda-contour-contagion/check.py,258,1,abs(p_val - ref['p_exact']) < 1e-12,406,holds,holds,holds,holds,
+experiments/coda-contour-contagion/check.py,259,1,pos_b == ref['pos_beta_folds'],406,holds,holds,holds,holds,
+experiments/coda-contour-contagion/score.py,514,1,"abs(compute_slope(np.array([0.2, 0.2, 0.2, 0.2]))) < 1e-12",407,holds,holds,holds,holds,
+experiments/coda-contour-contagion/score.py,517,1,abs(s_dec - math.log(8.0)) < 1e-09,407,holds,holds,holds,holds,
+experiments/coda-contour-contagion/score.py,528,1,r['dmse'] > 0.15,407,holds,holds,holds,holds,
+experiments/coda-contour-contagion/score.py,528,2,r['p_exact'] < 0.01,407,holds,holds,holds,holds,
+experiments/coda-contour-contagion/score.py,528,3,r['pos_beta_folds'] == 10,407,holds,holds,holds,holds,
+experiments/coda-delay/score.py,43,1,len(raw) == 3933,416 417 419 420 421,holds,holds,holds,holds,
+experiments/coda-delay/score.py,43,2,len(d) == 3776,416 417 419 420 421,holds,holds,fails,fails,result
+experiments/coda-delay/score.py,43,3,d.Focal.notna().all(),416 417 419 420 421,holds,holds,holds,holds,
+experiments/coda-delay/score.py,184,1,"seen(ci, 'CI')",417 421,holds,holds,holds,holds,
+experiments/coda-delay/score.py,184,2,"seen(cb, 'CB')",417 421,holds,holds,holds,holds,
+experiments/coda-delay/score.py,205,1,got == want,417 421,holds,fails,fails,fails,result
+experiments/coda_end.py,555,1,(len(before) == 0) == (r['cue'][q] < 0),480,holds,holds,holds,holds,
+experiments/coda_end.py,557,1,abs(r['lag'][q] - (t - before[-1])) < 1e-09,480,holds,holds,holds,holds,
+experiments/coda_end.py,558,1,"math.isclose(r['cues'][q], math.log1p(((d.start > t - 60) & (d.start <= t - 4)).sum()))",480,holds,holds,holds,holds,
+experiments/coda_end.py,560,1,(s != d.dur).any(),480,holds,holds,holds,holds,
+experiments/coda_end.py,561,1,all((sorted(s[d.block == b]) == sorted(d.dur[d.block == b]) for b in set(d.block))),480,holds,holds,holds,holds,
+experiments/coda_end.py,563,1,not (run * post).any(),480,holds,holds,holds,holds,
+experiments/coda_end.py,564,1,"set(np.bincount(d.block)) <= {9, 10, 11}",480,holds,holds,holds,holds,
+experiments/coda_end.py,568,1,"math.isclose(excess_of(r, w)(d.dur)[k, j], x[r['is_start']].sum() - w @ x, abs_tol=1e-09)",480,holds,holds,holds,holds,
+experiments/coda_end.py,583,1,abs(got) < 0.9 if sign == 0 else got * sign > 0.9,480,holds,holds,holds,holds,
+experiments/coda_end.py,590,1,"answers(good, [good], wide) == both",480,holds,holds,holds,holds,
+experiments/coda_end.py,591,1,"answers(good, [t(1, 0.4, 1, 0.4)], wide) == ""joining follows the coda's end""",480,holds,holds,holds,holds,
+experiments/coda_end.py,592,1,"answers(t(3, 0.01), [good], wide) == ""joining follows the coda's end""",480,holds,holds,holds,holds,
+experiments/coda_end.py,593,1,"answers(good, [t(-1, 0.4)], narrow) == 'undetermined'",480,holds,holds,holds,holds,
+experiments/coda_end.py,594,1,"answers(t(-3, 0.01), [t(-1, 0.3)], wide) == 'caller mix-ups or missed overlaps dominate'",480,holds,holds,holds,holds,
+experiments/coda_end.py,595,1,"answers(t(1, 0.3, -3, 0.01), [good], narrow) == ""the coda's start is enough""",480,holds,holds,holds,holds,
+experiments/coda_end.py,596,1,"answers(t(1, 0.3), [good], wide) == 'undetermined'",480,holds,holds,holds,holds,
+experiments/coda_end_check.py,124,1,"all((joined[t].startswith('2016-') for t in ('sw115b', 'sw133b', 'sw134a')))",483,holds,holds,holds,holds,
+experiments/coda_end_check.py,532,1,pooled_beta is not None,483,holds,,,,
+experiments/deferral/check.py,64,1,len(pairs) == 40,650,holds,fails,fails,fails,result
+experiments/deferral/check.py,64,2,abs(avg(pairs) + 226.3225) < 1e-08,650,holds,fails,fails,fails,result
+experiments/deferral/check.py,66,1,"[(d, *x.keys, *y.keys, str(x.wait - y.wait)) for d, x, y in pairs] == [(*z[:9], z[-1]) for z in original]",650,holds,holds,holds,holds,
+experiments/deferral/check.py,112,1,len(hits) == 1,650,holds,holds,holds,holds,
+experiments/deferral/check.py,114,1,b.role == c.role,650,holds,holds,holds,holds,
+experiments/deferral/verify.py,18,1,"all((r['REC'] == a['REC'] for r in [b, c, z]))",651,holds,holds,holds,holds,
+experiments/deferral/verify.py,19,1,"[int(r['Whale']) == 1 for r in (a, b, c, z)] == [True, True, False, True]",651,holds,holds,holds,holds,
+experiments/deferral/verify.py,21,1,(3 * (v - u) > 2 * (u - t)) == late,651,holds,holds,holds,holds,
+experiments/deferral/verify.py,28,1,"a | b == set(map(int, r['all_rows'].split()))",651,holds,holds,holds,holds,
+experiments/deferral/verify.py,30,1,abs(diff[i] - float(r['delta_ms'])) < 1e-06,651,holds,holds,holds,holds,
+experiments/deferral/verify.py,57,1,"all((abs(v - float(ref[k])) < 1e-06 for v, k in zip(ans, ['max_pairs', 'solutions', 'min_ms', 'max_ms'])))",651,holds,holds,holds,holds,
+experiments/early_return.py,50,1,"(len(waits), sum((w['event'] for w in waits))) == (1002, 959)",763,holds,fails,fails,fails,result
+experiments/early_return.py,96,1,h[8] == 0 or recent,763,holds,holds,holds,holds,
+experiments/early_return.py,97,1,pooled or not recent,763,holds,holds,holds,holds,
+experiments/early_return.py,119,1,sum(lost.values()) + 17 * lost['skip waits'] + sum(keep) == 18 * len(waits),763,holds,holds,holds,holds,
+experiments/early_return.py,140,1,fit.success,763,holds,holds,holds,holds,
+experiments/early_return.py,140,2,abs(fit.jac).max() < 1e-06,763,holds,holds,holds,holds,
+experiments/early_return.py,151,1,fast,763,holds,holds,holds,holds,
+experiments/early_return.py,235,1,abs(parts.sum() - (main[1] - main[2])) < 1e-10,763,holds,holds,holds,holds,
+experiments/early_return.py,261,1,"np.array_equal(any_mark, x[:, 9] > 0)",763,holds,holds,holds,holds,
+experiments/early_return.py,261,2,np.all(~opening | any_mark),763,holds,holds,holds,holds,
+experiments/early_return.py,303,1,np.all(~three | opening),763,holds,holds,holds,holds,
+experiments/early_return.py,308,1,"np.array_equal(parts.sum(1), gap)",763,holds,holds,holds,holds,
+experiments/entry_deferral.py,67,1,"[int(float(r['Whale'])) == 1 for r in rows] == [True, True, False, True]",809,holds,holds,holds,holds,
+experiments/entry_deferral.py,68,1,len({r['REC'] for r in rows}) == 1,809,holds,holds,holds,holds,
+experiments/entry_deferral.py,70,1,(2 * b - a - cue < (b - a) / 3) == case.late,809,holds,holds,holds,holds,
+experiments/entry_deferral.py,71,1,b < cue <= 2 * b - a < end,809,holds,holds,holds,holds,
+experiments/entry_deferral.py,90,1,"delta == recount(raw, x) - recount(raw, y)",809,holds,holds,holds,holds,
+experiments/final-gap-latency/check.py,195,1,n_dup == EXPECTED_COUNTS['disputed'],898,holds,holds,holds,holds,
+experiments/final-gap-latency/check.py,256,1,len(dev) == EXPECTED_COUNTS['dev'],898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,257,1,len(later) == EXPECTED_COUNTS['later'],898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,258,1,len(sep) == EXPECTED_COUNTS['sep'],898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,264,1,abs(mod_a[2][-1] - EXPECTED_SLOPE) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,265,1,abs(mod_b[2][-1] - EXPECTED_BIN_SLOPE) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,275,1,got_n == exp_n,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,275,2,abs(got_g - exp_g) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,276,1,abs(eq_h - EXPECTED_EQ_H) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,277,1,abs(eq_a - EXPECTED_EQ_A) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,278,1,abs(eq_g - EXPECTED_EQ_GAIN) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,279,1,abs(bin_g - EXPECTED_BIN_GAIN) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,282,1,abs(min(lodos) - EXPECTED_LODO_MIN) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,283,1,abs(max(lodos) - EXPECTED_LODO_MAX) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,286,1,len(focal_idx) == EXPECTED_FOCAL_N,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,288,1,abs(f_g - EXPECTED_FOCAL_GAIN) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,295,1,abs(sep_g - EXPECTED_SEP_GAIN) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,296,1,abs(sep_bg - EXPECTED_SEP_BIN_GAIN) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,301,1,"(m_rows, m_blks) == (98, 33)",898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,302,1,abs(p95 - EXPECTED_SHIFT_P95) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,303,1,abs(tail_2026 - EXPECTED_SHIFT_TAIL) < 1e-06,898,holds,fails,fails,fails,result
+experiments/final-gap-latency/check.py,307,1,tail_alt > 0.2,898,holds,holds,holds,holds,
+experiments/five-click-scaling.py,80,1,z['tag'] == rec[:6],923,holds,holds,fails and holds,fails and holds,input
+experiments/five-click-scaling.py,80,2,int(z['row']) == j,923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,104,1,fingerprint == tuple((round(g * 10000) for g in ref['g'][:4])),923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,138,1,"(len(streams), sum(map(len, streams))) == (159, 1177)",923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,149,1,sum(('row' in x for seq in streams for x in seq)) == 1134,923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,211,1,len({r[0] for r in rows}) == len(rows),922 923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,211,2,min((r[1] for r in rows)) > 0,922 923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,215,1,list(actual[:2]) == saved[:2],923,holds,holds,holds,holds,
+experiments/five-click-scaling.py,216,1,"all((math.isclose(x, y, abs_tol=1e-05) for x, y in zip(saved[2:], actual[2:], strict=True)))",923,holds,holds,holds,holds,
+experiments/identity_coda_turn.py,206,1,abs(est - pub) <= 1.0,1204,holds,holds,fails and holds,fails and holds,input
+experiments/identity_coda_turn_check.py,91,1,abs(off - pub) < 1,1205,holds,holds,fails and holds,fails and holds,input
+experiments/identity_coda_turn_review.py,150,1,len(rows) == len(used) == 138,1206,holds,holds,fails,fails,result
+experiments/identity_coda_turn_review.py,152,1,mine['used'] == stats['used'],1206,holds,holds,holds,holds,
+experiments/identity_coda_turn_review.py,152,2,mine['credited to both wearers'] == stats['x credited to both wearers'],1206,holds,holds,holds,holds,
+experiments/identity_coda_turn_review.py,153,1,mine['outside prh record'] == stats['x outside prh record'],1206,holds,holds,holds,holds,
+experiments/identity_coda_turn_review.py,154,1,mine['outside annotated stretch'] == stats['x outside annotated stretch of a tag'],1206,holds,holds,holds,holds,
+experiments/identity_coda_turn_review.py,155,1,mine['listener deeper than 20 m'] == stats['x listener deeper than gate'],1206,holds,holds,holds,holds,
+experiments/identity_coda_turn_review.py,156,1,mine['heading undefined'] == stats['x heading undefined (|pitch| > 70)'],1206,holds,holds,holds,holds,
+experiments/joint_quiet_posthoc.py,112,1,hits == MERGED_HITS,1309,holds,fails,fails,fails,result
+experiments/joint_quiet_posthoc2.py,105,1,pairs_m == pairs_j,1310,holds,holds,holds,holds,
+experiments/joint_quiet_posthoc2.py,113,1,"ph.ok(A, ia)",1310,holds,holds,holds,,
+experiments/joint_quiet_posthoc2.py,113,2,"ph.ok(B, ib)",1310,holds,holds,holds,,
+experiments/joint_quiet_posthoc2.py,138,1,len(ref) == len(res),1310,holds,holds,holds,,
+experiments/joint_quiet_posthoc2.py,138,2,sum(ref) == sum(res),1310,holds,holds,holds,,
+experiments/joint_quiet_posthoc3.py,103,1,len(cues) == 51,1311,holds,fails,fails,fails,result
+experiments/joint_quiet_posthoc3.py,103,2,len(matched_rows) == 222,1311,holds,holds,fails,fails,result
+experiments/joint_quiet_posthoc3.py,187,1,old[2]['scored'] == 237,1311,holds,fails,fails,,result
+experiments/joint_quiet_posthoc3.py,187,2,old[2]['excluded'] == 226,1311,holds,holds,fails,,result
+experiments/joint_quiet_posthoc3.py,187,3,"round(g_old, 4) == 0.0452",1311,holds,fails,fails,,result
+experiments/joint_quiet_recheck.py,57,1,sha(path) == CSV_SHA,1310 1311 1312 1313,holds,holds,holds,holds,
+experiments/joint_quiet_recheck.py,136,1,sha(p) == PRH_SHA[tag],1312 1313,holds,holds,holds,holds,
+experiments/joint_quiet_recheck.py,138,1,float(m['fs']) == 10.0,1312 1313,holds,holds,holds,holds,
+experiments/joint_quiet_recheck.py,184,1,A.valid(ia),1312 1313,holds,holds,holds,,
+experiments/joint_quiet_recheck.py,184,2,B.valid(ib),1312 1313,holds,holds,holds,,
+experiments/joint_quiet_recheck.py,323,1,len(cues) == 51,1312 1313,holds,fails,fails,fails,result
+experiments/joint_quiet_recheck.py,323,2,len(matched_rows) == 222,1312 1313,holds,holds,fails,fails,result
+experiments/lead_placebo.py,38,1,f.denominator == 1,1376,holds,holds,holds,holds,
+experiments/lead_placebo.py,101,1,date[tag].endswith('2016'),1376,holds,holds,holds,holds,
+experiments/lead_placebo.py,103,1,not missing,1376,holds,holds,holds,holds,
+experiments/lead_placebo.py,417,1,"ind(lst, 10 * SEC, -1, 0) == 1.0",1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,417,2,"ind(lst, 9 * SEC, 0, 1) == 1.0",1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,418,1,"ind(lst, 11 * SEC, -1, 0) == 0.0",1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,418,2,"ind(lst, 10 * SEC, 0, 1) == 0.0",1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,426,1,b[0] > 1,1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,426,2,b[1] < 0,1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,431,1,abs(b[0] - b[1]) < 1e-09,1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,432,1,"decide(959, 136, 130, 0.0, 0.1, 5, 12).startswith('symmetric')",1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,433,1,"decide(959, 136, 130, 0.8, 0.1, 9, 12).startswith('directional')",1375,holds,holds,holds,holds,
+experiments/lead_placebo.py,434,1,"decide(50, 136, 130, 0.8, 0.1, 9, 12) == 'evidence gap'",1375,holds,holds,holds,holds,
+experiments/listener-power.py,97,1,PINS[0] in text,1424,holds,holds,holds,holds,
+experiments/off-beat-audit/audit.py,73,1,"(len(ivs), len(risk[3]), counts) == (1002, 959, [91, 73])",1684,holds,fails,fails,fails,result
+experiments/off-beat-audit/audit.py,74,1,"list(design[risk[3]][:, [sc.HF, sc.UF]].sum(0)) == counts",1684,holds,holds,holds,holds,
+experiments/off-beat-audit/audit.py,217,1,"[(totals[g, s]['found'], totals[g, s]['n']) for g in ('all', 'own') for s in SIDES] == [(52, 56), (51, 63), (28, 28), (27, 29)]",1684,holds,fails,fails,fails,result
+experiments/off-beat-audit/audit.py,269,1,"features(t, v['due'], streams(prefix))[:-1] == f[:-1]",1684,holds,holds,holds,holds,
+experiments/off-beat-audit/audit.py,284,1,np.max(abs(grad[use].sum(0) - beta)) < 1e-07,1684,holds,holds,holds,holds,
+experiments/off-beat-audit/check.py,23,1,hashlib.sha256(data.read_bytes()).hexdigest() == digest,1685,holds,holds,holds,holds,
+experiments/off-beat-audit/check.py,134,1,"expected == {(s, b, a) for (s, b), cues in exposed.items() for a in cues}",1685,holds,holds,holds,holds,
+experiments/off-beat-audit/check.py,181,1,"not found.intersection(exposed.get((side, i), set()))",1685,holds,holds,holds,holds,
+experiments/off-beat-audit/check.py,182,1,"travel == {(int(w[1]), int(w[2])): D(w[3]) for w in map(str.split, records) if w[0] == 'travel'}",1685,holds,holds,holds,holds,
+experiments/off-beat-audit/check.py,185,1,"[probe_counts[k, x] for k in ('before', 'after') for x in (True, False)] == [52, 4, 51, 12]",1685,holds,fails,fails,fails,result
+experiments/off-beat-audit/check.py,217,1,len(lines) == len(observed) == 959,1685,holds,fails,fails,fails,result
+experiments/off-beat-audit/check.py,243,1,max(errors) < 1e-05,1685,holds,holds,holds,holds,
+experiments/opening-effort/replay.py,42,1,set(out) == set(src.DEV),1782,holds,holds,holds,holds,
+experiments/opening-effort/replay.py,51,1,len({r.b.row for r in rows}) == len(rows) == 174,1782,holds,fails,fails,fails,result
+experiments/opening-effort/replay.py,224,1,"np.array_equal(p.tag, tag[order])",1782,holds,holds,,,
+experiments/opening-effort/replay.py,224,2,"np.array_equal(p.y, y[order])",1782,holds,holds,,,
+experiments/opening-effort/replay.py,225,1,"np.array_equal(p.cue, cue[order])",1782,holds,holds,,,
+experiments/opening-effort/validate.py,22,1,hashlib.sha256(path.read_bytes()).hexdigest() == PIN,1781 1782,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,80,1,z['tag'] == rec[:6],1788,holds,holds,fails and holds,fails and holds,input
+experiments/opening-vertical-speed.py,80,2,int(z['row']) == j,1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,104,1,fingerprint == tuple((round(g * 10000) for g in ref['g'][:4])),1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,138,1,"(len(streams), sum(map(len, streams))) == (159, 1177)",1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,149,1,sum(('row' in x for seq in streams for x in seq)) == 1134,1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,176,1,len(counts) >= 2,1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,253,1,len({r[0] for r in rows}) == len(rows),1787 1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,253,2,min((r[1] for r in rows)) > 0,1787 1788,holds,holds,holds,holds,
+experiments/opening-vertical-speed.py,257,1,list(actual[:2]) == saved[:2],1788,holds,fails and holds,fails and holds,fails and holds,result
+experiments/opening-vertical-speed.py,258,1,"all((math.isclose(x, y, abs_tol=1e-05) for x, y in zip(saved[2:], actual[2:], strict=True)))",1788,holds,fails,fails,fails,result
+experiments/ornament_choices.py,72,1,all((not any(row[0::4] + row[1::4]) for row in changes)),1823,holds,holds,holds,holds,
+experiments/ornament_choices.py,220,1,count == len(scores),1822,holds,holds,holds,holds,
+experiments/ornament_choices.py,221,1,"optimize(base, groups, 1) == min(scores)",1822,holds,holds,holds,holds,
+experiments/ornament_choices.py,222,1,"-optimize(base, groups, -1) == max(scores)",1822,holds,holds,holds,holds,
+experiments/ornament_choices.py,233,1,"optimize(base, groups, 1) == min(scores)",1822,holds,holds,holds,holds,
+experiments/ornament_choices.py,234,1,"optimize(base, groups, -1) == -max(scores)",1822,holds,holds,holds,holds,
+experiments/ornament_time.py,16,1,len(raw) == 7694,1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,16,2,raw[:5] == bytes.fromhex('80035d7100'),1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,21,1,raw[i] == 40,1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,21,2,raw[end] == 101,1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,21,3,raw[i + 1:end:2] == b'K' * n,1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,24,1,raw[i:] == b'.',1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,24,2,"set(bits) == {0, 1}",1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,30,1,sha256(raw).hexdigest() == '1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2',1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,31,1,sha256(b).hexdigest() == '8e37ba3e6ee9938286cc255be0a5fd07067fd8aa4b0393c8978e9968c1655f1d',1823 1833 1834,holds,holds,holds,holds,
+experiments/ornament_time.py,39,1,len(blocks) == 254,1823 1833 1834,holds,fails,fails,fails,result
+experiments/ornament_time.py,41,1,len(data) == 234,1823 1833 1834,holds,fails,fails,fails,result
+experiments/ornament_time.py,41,2,"sum(map(len, data)) == 3820",1823 1833 1834,holds,holds,fails,fails,result
+experiments/ornament_time.py,50,1,gap >= 0,1822 1823 1832 1833 1834,holds,fails and holds,fails and holds,fails and holds,input
+experiments/ornament_time.py,162,1,"greedy(v, True) == [1, 1, 1, 1, 0]",1832,holds,holds,holds,holds,
+experiments/ornament_time.py,163,1,"greedy(v, True, True) == [0, 1, 1, 1, 1]",1832,holds,holds,holds,holds,
+experiments/ornament_time.py,165,1,"collect([v], True, True, 'common')['a'] == collect([u], True, True, 'common')['a'][::-1]",1832,holds,holds,holds,holds,
+experiments/ornament_time.py,166,1,"[r[1] for r in mark(v[:4], [0, 1, 1, 0], False)] == [True, False, False, True]",1832,holds,holds,holds,holds,
+experiments/ornament_views.py,27,1,lo <= observed <= hi,1834,holds,holds,holds,holds,
+experiments/other_count_frequency.py,34,1,sum((v['n'] for v in groups.values())) == len(diff),1838,holds,,,,
+experiments/overlap-suite/iter04/check.py,175,1,n == len(pitch) == len(head),1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,175,2,n > 200,1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,179,1,ar == n,1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,179,2,ac == 3,1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,187,1,0.85 <= med <= 1.15,1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,190,1,"max((abs(pitch[i]) for i in range(0, n, stride) if math.isfinite(pitch[i]))) <= math.pi / 2.0 + 0.15",1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,191,1,"max((abs(head[i]) for i in range(0, n, stride) if math.isfinite(head[i]))) <= math.pi + 0.15",1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,664,1,len(rows) == 3933,1870,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/check.py,664,2,len(disputed) == 102,1870,holds,holds,fails,holds,result
+experiments/overlap-suite/iter04/check.py,728,1,gv == ev,1870,holds,fails and holds,fails and holds,fails and holds,result
+experiments/overlap-suite/iter04/check.py,733,1,diff < 1e-06,1870,holds,fails,fails,fails,result
+experiments/overlap-suite/iter04/check.py,733,2,raw_diff < 1e-06,1870,holds,fails,fails,fails,result
+experiments/overlap-suite/iter04/score.py,1090,1,err < 1e-12,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1121,1,len(c_clean) == 1,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1121,2,len(c_pert) == 1,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1122,1,c_clean[0].features == c_pert[0].features,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1123,1,c_clean[0].cue == c_pert[0].cue == 1,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1124,1,c_clean[0].y_post != c_pert[0].y_post,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1134,1,len(c_yaw_s) == 0,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1134,2,cnt_yaw_s['excl_steep_pitch'] == 1,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1135,1,len(c_pit_s) == 1,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1135,2,cnt_pit_s['excl_steep_pitch'] == 0,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1175,1,parity_err < 1e-12,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1182,1,res_pos['eq_gain'] > 0.005,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1182,2,pos_folds == 7,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1182,3,p_rot_pos < 0.05,1871,holds,holds,holds,holds,
+experiments/overlap-suite/iter04/score.py,1188,1,res_null['eq_gain'] < 0.005 or p_rot_null >= 0.05,1871,holds,holds,holds,holds,
+experiments/own_cycle_2018.py,53,1,start.denominator == 1,1936,holds,holds,holds,holds,
+experiments/own_start.py,53,1,"file_digest(f, 'sha256').hexdigest() == h",1946 1947 1984,holds,holds,holds,holds,
+experiments/own_start.py,65,1,len(mats) == 23,1946 1947 1984,holds,holds,holds,holds,
+experiments/own_start.py,98,1,tag == r['Tag'],1946 1947 1984,holds,holds,holds,holds,
+experiments/own_start.py,102,1,float(r['Focal']) == role,1946 1947 1984,holds,holds,fails and holds,holds,input
+experiments/own_start.py,132,1,"a.shape == m.shape == (len(p), 3)",1946 1947,holds,holds,holds,,
+experiments/own_start.py,132,2,"mat['fs'] in (10, 12.5)",1946 1947,holds,holds,holds,,
+experiments/own_start.py,397,1,set(mats) == {r[:6] for r in main_calls},1946,holds,holds,holds,,
+experiments/own_start_verify.py,33,1,hashlib.sha256(p.read_bytes()).hexdigest() == h,1948 1985,holds,holds,holds,holds,
+experiments/own_start_verify.py,180,1,np.abs(res.jac).max() < 0.0001,1948,holds,holds,,,
+experiments/own_start_verify.py,192,1,old['ahead'] == now['near'],1948,holds,holds,holds,,
+experiments/own_start_verify.py,225,1,"[int(bool(q)) for q in pair] == [orig['ahead'], orig['near']]",1948,holds,holds,fails and holds,,program
+experiments/own_start_verify.py,227,1,not rows['development'],1948,holds,holds,,,
+experiments/own_start_verify.py,227,2,not rows['test'],1948,holds,holds,,,
+experiments/own_start_verify.py,239,1,err < 1e-06,1948,holds,holds,,,
+experiments/own_start_verify.py,239,2,"np.array_equal(alarm, [r['flag'][m] for r in audit])",1948,holds,holds,,,
+experiments/own_start_verify.py,251,1,not rows['immediate'],1948,holds,holds,,,
+experiments/pace-stability/check.py,41,1,key in expected,1962,holds,holds,holds,holds,
+experiments/pace-stability/check.py,43,1,len(vals) == len(scores),1962,holds,holds,holds,holds,
+experiments/pace-stability/check.py,43,2,"np.allclose(scores, vals, rtol=0, atol=1e-09)",1962,holds,holds,holds,holds,
+experiments/pace-stability/check.py,55,1,name not in expected,1962,holds,holds,holds,holds,
+experiments/pace-stability/check.py,179,1,not expected,1962,holds,holds,holds,holds,
+experiments/pace-stability/check.py,203,1,"np.allclose(identity.pop((d, u, k, n, w, prev, j)), actual)",1962,holds,holds,holds,error KeyError,program
+experiments/pace-stability/check.py,204,1,not identity,1962,holds,holds,holds,holds,
+experiments/pace-stability/run.py,119,1,hashlib.sha256(depthfile.read_bytes()).hexdigest() == 'dbd6385981db117d575a95a392780383fd48b57b8f88bed53fe865ec57a45eda',1963,holds,holds,holds,holds,
+experiments/pace-stability/run.py,120,1,hashlib.sha256((root / 'roles.csv').read_bytes()).hexdigest() == '17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856',1963,holds,holds,holds,holds,
+experiments/pace-stability/run.py,128,1,d['tag'] == tag,1963,holds,holds,fails and holds,fails and holds,input
+experiments/pair_motion.py,37,1,a.at == one.ticks(row['TsTo']) - (one.ticks(7446.3355) if name == 'S01' and tag == 'sw133a' else 0),1984,holds,holds,holds,,
+experiments/pair_motion.py,82,1,a.shape[1] == 3,1984,holds,holds,holds,holds,
+experiments/pair_motion.py,82,2,"m['fs'] in (10, 12.5)",1984,holds,holds,holds,holds,
+experiments/pair_motion.py,101,1,len(part) >= 10,1984,holds,holds,holds,,
+experiments/pair_motion.py,159,1,a.role + b.role <= 1,1984,holds,holds,holds,,
+experiments/pair_motion_check.py,27,1,len(values) >= 5,1985,holds,holds,holds,,
+experiments/pair_motion_check.py,27,2,np.isfinite(values).all(),1985,holds,holds,holds,,
+experiments/pair_motion_check.py,128,1,len(recorded) == len(seen),1985,holds,holds,holds,,
+experiments/pair_motion_check.py,138,1,"e['tags'] == [rec[i][:6], rec[j][:6]]",1985,holds,holds,holds,,
+experiments/pair_motion_check.py,138,2,"e['section'] == [rec[i], rec[j]]",1985,holds,holds,holds,,
+experiments/pair_motion_check.py,142,1,e['first'] == role[i] - role[j],1985,holds,holds,holds,,
+experiments/pair_motion_check.py,142,2,"e['at'] == [onset[i], onset[j]]",1985,holds,holds,holds,,
+experiments/pair_motion_check.py,149,1,"e['reply'] == ([u, v] if flip else [])",1985,holds,holds,holds,,
+experiments/pair_motion_check.py,150,1,e['clear'] == (max(past[0] + past[1]) < -52 * H),1985,holds,holds,holds,,
+experiments/pair_motion_check.py,151,1,e['after'] == bool(flip and onset[u] > times[i][-1] and (onset[v] > times[j][-1])),1985,holds,holds,holds,,
+experiments/pair_motion_check.py,161,1,direct == e['signs'],1985,holds,holds,holds,,
+experiments/pair_motion_check.py,174,1,"e['same'] == ([u, v] if e['repeat'] else [])",1985,holds,holds,holds,,
+experiments/pair_motion_check.py,177,1,"e['delay'] == [onset[u] - onset[i], onset[v] - onset[j]]",1985,holds,,,,
+experiments/pair_motion_check.py,196,1,not recorded,1985,holds,holds,holds,,
+experiments/paired_context.py,55,1,d['fs'] == 10,,holds,holds,holds,holds,
+experiments/paired_recent.py,40,1,"h == history(A[:ja + 1], B[:t + 1], ja, jb, t, means)",,holds,holds,,,
+experiments/paired_recent.py,41,1,"h['b'] == window(B[:jb + 1], jb, means)",,holds,holds,,,
+experiments/paired_turns.py,79,1,"abs(angle - 2 * degrees(asin(min(1.0, dist(u, v) / 2)))) < 1e-06",2056,holds,holds,holds,holds,
+experiments/paired_turns.py,91,1,m['fs'] == 10,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,102,1,"np.allclose(axis[valid], check[valid], rtol=0, atol=1e-09)",2056,holds,holds,holds,holds,
+experiments/paired_turns.py,113,1,np.min(end) >= 5,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,113,2,np.max(end) <= len(m),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,115,1,np.isfinite(samples).all(),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,138,1,"abs(changes[20, 20] - rotation(*now)) < 1e-06",2056,holds,holds,holds,holds,
+experiments/paired_turns.py,146,1,5 <= end <= len(data),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,147,1,np.isfinite(data[end - 5:end]).all(),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,177,1,int(i) == len(centers[n]) + 1,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,177,2,power.min() >= 0,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,181,1,indexed == set(labels),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,182,1,set(centers) == set(selected),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,190,1,"all((labels[k]['focal'] == 'True' and float(selected[k]['Focal']) == 1 for k in (i, j)))",2056,holds,holds,holds,holds,
+experiments/paired_turns.py,192,1,len(center[j]) == len(center[i]) == int(a['nClicks']) == int(b['nClicks']),2056,holds,holds,holds,holds,
+experiments/paired_turns.py,217,1,min(elapsed) > 0,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,267,1,len(starts) == 5,2056,holds,fails,fails,,result
+experiments/paired_turns.py,275,1,"v['Name'] == ('FORK', 'NALGENE', 'TWEAK')[j]",2056,holds,,,,
+experiments/paired_turns.py,276,1,int(r['Whale']) == 2,2056,holds,,,,
+experiments/paired_turns.py,276,2,int(v['Whale']) == 2,2056,holds,,,,
+experiments/paired_turns.py,277,1,ident(v) not in labels,2056,holds,,,,
+experiments/paired_turns.py,294,1,"[int(r['nClicks']) for r in (a, b, c)] == [5, 6, 6]",2056,holds,,,,
+experiments/paired_turns.py,335,1,len(block) == 17,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,335,2,sum((e['clicks'] for e in block)) == 92,2056,holds,holds,holds,holds,
+experiments/paired_turns.py,373,1,"(len(rhythmic), tally(moving), tally(quiet)) == expected[name]",2056,holds,holds,holds,holds,
+experiments/partner-step.py,80,1,z['tag'] == rec[:6],2071,holds,holds,fails and holds,fails and holds,input
+experiments/partner-step.py,80,2,int(z['row']) == j,2071,holds,holds,holds,holds,
+experiments/partner-step.py,104,1,fingerprint == tuple((round(g * 10000) for g in ref['g'][:4])),2071,holds,holds,holds,holds,
+experiments/partner-step.py,138,1,"(len(streams), sum(map(len, streams))) == (159, 1177)",2071,holds,holds,holds,holds,
+experiments/partner-step.py,149,1,sum(('row' in x for seq in streams for x in seq)) == 1134,2071,holds,holds,holds,holds,
+experiments/partner-step.py,201,1,len(counts) >= 2,2071,holds,holds,holds,holds,
+experiments/partner-step.py,258,1,len({r[0] for r in rows}) == len(rows),2070 2071,holds,holds,holds,holds,
+experiments/partner-step.py,258,2,min((r[1] for r in rows)) > 0,2070 2071,holds,holds,holds,holds,
+experiments/partner-step.py,262,1,list(actual[:2]) == saved[:2],2071,holds,fails,fails and holds,fails,result
+experiments/partner-step.py,263,1,"all((math.isclose(x, y, abs_tol=1e-05) for x, y in zip(saved[2:], actual[2:], strict=True)))",2071,holds,fails,fails,fails,result
+experiments/pause-after-repeats.py,80,1,z['tag'] == rec[:6],2096,holds,holds,fails and holds,fails and holds,input
+experiments/pause-after-repeats.py,80,2,int(z['row']) == j,2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,104,1,fingerprint == tuple((round(g * 10000) for g in ref['g'][:4])),2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,138,1,"(len(streams), sum(map(len, streams))) == (159, 1177)",2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,149,1,sum(('row' in x for seq in streams for x in seq)) == 1134,2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,176,1,len(counts) >= 2,2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,201,1,result.success,2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,201,2,max(abs(result.jac)) < 0.0001,2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,259,1,len({r[0] for r in rows}) == len(rows),2095 2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,259,2,min((r[1] for r in rows)) > 0,2095 2096,holds,holds,holds,holds,
+experiments/pause-after-repeats.py,263,1,list(actual[:2]) == saved[:2],2096,holds,fails and holds,fails and holds,fails and holds,result
+experiments/pause-after-repeats.py,264,1,"all((math.isclose(x, y, abs_tol=1e-05) for x, y in zip(saved[2:], actual[2:], strict=True)))",2096,holds,fails and holds,fails and holds,fails and holds,result
+experiments/prefix-order/analyze.py,96,1,abs(sum((v[i] for v in full.values())) - 1) < 1e-12,2268 2269 2272 2273,holds,holds,holds,holds,
+experiments/prefix-order/analyze.py,205,1,total == (size if size <= 50000 else 9999),2268,holds,holds,holds,holds,
+experiments/prefix-order/benchmark.py,21,1,"sum(map(len, runs)) == 489",2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,21,2,len(edges) == 40,2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,22,1,"sum((x != y for _, _, x, y, *_ in edges)) == 6",2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,23,1,len(scored) == 13,2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,23,2,all((r['old'] == r['observed'] == '1+1+3' for r in scored)),2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,26,1,all((len({m.kind for m in block}) == 1 for block in blocks if block[0].name in names)),2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,37,1,abs(order - 0.4182078860722166) < 1e-12,2269,holds,fails,fails,fails,result
+experiments/prefix-order/benchmark.py,37,2,abs(pos - 0.04800509452377434) < 1e-12,2269,holds,fails,fails,fails,result
+experiments/prefix-order/cohort.py,18,1,len(by_key) == len(rows),2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,20,1,len(labels) == 25,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,21,1,all((r['CodaType'] in labels or 'NOISE' in r['CodaType'] for r in rows)),2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,23,1,sha256(path.read_bytes()).hexdigest() == BOOK,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,36,1,2005 <= day.year <= 2012,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,36,2,day == r['Date'].date(),2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,36,3,r['REC'],2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,38,1,n == r['nClicks'],2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,38,2,"all((vintage[k] == str(r[k]) for k in ('IDN', 'Unit')))",2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,40,1,gaps[0] == round(r['ICI1'] * 1000000.0),2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,40,2,gaps[0] > 0,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,41,1,key not in historical,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,44,1,key not in timed,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,47,1,len(historical) == 4930,2268 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,82,1,"(t['Tag'], t['REC'], t['nClicks']) == (m.tag, v['REC'], m.n)",2268 2273,holds,holds,fails and holds,fails and holds,input
+experiments/prefix-order/cohort.py,83,1,abs(s.ns(t['TsTo']) - m.t) <= 1000,2268 2273,holds,fails and holds,fails and holds,fails and holds,input
+experiments/prefix-order/cohort.py,83,2,abs(s.ns(t['Duration']) - m.duration) <= 1000,2268 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,84,1,int(t['Whale']) == int(m.role),2268 2273,holds,holds,fails and holds,fails and holds,input
+experiments/prefix-order/cohort.py,84,2,int(t['Bout']) == int(m.bout),2268 2273,holds,fails and holds,fails and holds,fails and holds,input
+experiments/prefix-order/cohort.py,85,1,(t['Focal'] == 1) == m.focal,2268 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,87,1,t['Name'] == m.name,2268 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,87,2,str(t['IDN']) == m.who,2268 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,87,3,t['Unit'] == v['Unit'],2268 2273,holds,holds,holds,holds,
+experiments/prefix-order/cohort.py,91,1,people[m.who] == v['Unit'],2268 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,65,1,xy in pairs,2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,65,2,xy not in seen,2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,68,1,a.tag == b.tag,2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,68,2,a.day == b.day == r['date'],2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,68,3,a.name == b.name,2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,74,1,aligned.keys() <= others,2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/guards.py,89,1,set(robust) <= set(nominal) <= set(possible),2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,47,1,hashlib.sha256(sheet.read_bytes()).hexdigest() == 'eafc86ec9aa42ecdfee20407cf0fd3b76e8719639d92e3a7e447365044d7bd29',2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,55,1,values[hdr.index('TsTo')] is None,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,58,1,key not in ledger,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,63,1,len(catalog) == len(s01),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,65,1,len(alphabet) == 25,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,71,1,int(key) == k,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,71,2,w['Date'].date() == day(s),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,71,3,w['REC'],2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,72,1,2005 <= day(s).year <= 2012,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,72,2,"(who, unit, n) == (str(w['IDN']), w['Unit'], w['nClicks'])",2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,74,1,gaps[0] == round(w['ICI1'] * 10 ** 6) > 0,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,80,1,all((len(u) == 1 for u in units.values())),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,100,1,len(md) == 1375,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,100,2,len(pairs) == 1097,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,102,1,len(marks) == 3933,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,102,2,len({s['guy_coda_type'] for s in marks.values()}) == 23,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,109,1,date.timetuple().tm_yday == int(tag[2:5]),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,109,2,r['REC'].startswith(tag),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,142,1,"all((len(x) == 1 for x in (*identities.values(), *names.values())))",2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,160,1,"(w['Tag'], w['Name'], str(w['IDN']), w['Unit']) == (r['Tag'], r['Name'], r['IDN'], r['Unit'])",2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,161,1,w['Date'].date() == r['day'],2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,161,2,w['Focal'] == w['Whale'] == 1,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,162,1,w['nClicks'] == int(r['nClicks']),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,162,2,w['Coda'] == int(r['Coda']),2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,163,1,abs(D(str(w['TsTo'])) - r['t']) <= MS,2271,holds,holds,holds,holds,
+experiments/prefix-order/independent.py,232,1,sum((p[model] for p in matrix.values())) == 1,2271,holds,holds,holds,holds,
+experiments/prefix-order/screen.py,79,1,dt.strftime('%j') == tag[2:5],2268 2269 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/screen.py,79,2,tag == r['REC'][:6],2268 2269 2270 2273,holds,holds,holds,holds,
+experiments/prefix-order/screen.py,121,1,len({m.key for m in marks}) == len(marks),2268 2269 2273,holds,holds,holds,holds,
+experiments/prefix-order/screen.py,122,1,all((m.kind in ALPHABET for m in marks)),2268 2269 2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,23,1,sorted(kept) == sorted((r['key'] for r in ids)),2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,28,1,sorted(these) == sorted(alt),2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,33,1,len(ours) == len(theirs) > 0,2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,39,1,abs(float(v) - float(result)) < 1e-12,2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,42,1,result == '',2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,44,1,v == result,2273,holds,holds,holds,holds,
+experiments/prefix-order/verify.py,62,1,size == len(vals) == 36,2273,holds,fails,fails,fails,result
+experiments/prefix-order/verify.py,140,1,"all((old == x for old, *_ in earlier))",2273,holds,fails and holds,holds,fails and holds,program
+experiments/prefix-order/verify.py,141,1,"len({order for old, new, gap, order in earlier if gap == band}) <= 1",2273,holds,fails and holds,holds,fails and holds,program
+experiments/prefix-order/verify.py,143,1,special['target'] == '6958',2273,holds,,,,
+experiments/prefix-order/verify.py,143,2,float(special['conditional_A']) == 4,2273,holds,,,,
+experiments/prefix-order/verify.py,144,1,results[0]['n'] == 23,2273,holds,,,,
+experiments/prefix-order/verify.py,144,2,results[0]['informed_changes'] == results[0]['distinct_position'] == 0,2273,holds,,,,
+experiments/recent-starts/audit.py,108,1,all(dates.values()),2410,holds,holds,holds,holds,
+experiments/recent-starts/audit.py,108,2,"(len(flags), len(iv), len(first)) == (457, 1002, 959)",2410,holds,fails,fails,fails,result
+experiments/recent-starts/audit.py,118,1,"[(v['line'], v['event']) for v in iv] == [(v['line'], v['event']) for v in independent]",2410,holds,holds,holds,holds,
+experiments/recent-starts/audit.py,166,1,n == 2,2410,holds,fails and holds,fails and holds,fails and holds,program
+experiments/recent-starts/audit.py,176,1,"features(t, v['due'], streams([r for r in group if r['start'] < t])) == f",2410,holds,holds,holds,holds,
+experiments/recent-starts/audit.py,283,1,np.max(abs(grad[train].sum(0) - beta)) < 1e-07,2410,holds,,,,
+experiments/recent-starts/audit.py,322,1,"abs(gain[:, 0].mean() - 0.05017369) < 1e-07",2410,holds,,,,
+experiments/recent-starts/check.py,64,1,n <= 2,2411,holds,fails and holds,fails and holds,fails and holds,program
+experiments/recent-starts/check.py,67,1,label[a.line] != label[b.line],2411,holds,holds,fails and holds,fails and holds,program
+experiments/recent-starts/check.py,113,1,"(len(seen), len(doubles), len(survivors), len(proxy), len(separate)) == (43, 10, 5, 4, 1)",2411,holds,fails,fails,fails,result
+experiments/recent-starts/check.py,128,1,[int(r[1]) for r in lines] == targets,2411,holds,fails,fails,fails,result
+experiments/recent-starts/check.py,129,1,[int(r[2]) for r in lines] == n,2411,holds,fails,fails,fails,result
+experiments/recent-starts/check.py,129,2,[int(r[3]) for r in lines] == many,2411,holds,fails,fails,fails,result
+experiments/recount_quiet.py,49,1,own == (row['Focal'] == '1.0'),1309 1310,holds,holds,fails and holds,fails and holds,input
+experiments/recount_quiet.py,87,1,"(raw, aligned, len(selected)) == (111, 92, 51)",1309 1310,holds,fails,fails,fails,result
+experiments/rubato-consistency/history.py,19,1,"sum((m for _, m in ORDERS)) == 46656",2847 2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history.py,39,1,len(rows) == 546,2847,holds,fails,fails,fails,result
+experiments/rubato-consistency/history.py,86,1,"(d, past) == on_start(seq[:j + 1]) == on_start(seq)",2847 2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history.py,87,1,"(d, past) == on_start(seq[:j] + [dict(c, n=99, dur=999.0) for c in seq[j:]])",2847 2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history.py,127,1,scale > 1e-10,2847 2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history.py,146,1,len(splits) == 6,2847,holds,holds,holds,holds,
+experiments/rubato-consistency/history.py,155,1,"max((abs(fitted[i] - dot(x[i], b)) for i in test)) < 1e-08",2847,holds,holds,holds,holds,
+experiments/rubato-consistency/history.py,210,1,len(cases) == 630,2847,holds,fails,fails,fails,result
+experiments/rubato-consistency/history_check.py,29,1,[c['line'] for c in seen] == list(reversed(r['old'])),2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history_check.py,42,1,"all((abs(x - y) < 1e-12 for x, y in zip(ci, limits(gains))))",2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history_check.py,54,1,"not isinstance(original, str)",2849,holds,holds,holds,holds,
+experiments/rubato-consistency/history_check.py,57,1,"(issue(shifted, *args) == original) == (dt >= 0)",2849,holds,holds,holds,holds,
+experiments/rubato-consistency/run.py,94,1,"decision == issue(series, *args)",2855,holds,,,,
+experiments/same-call/check.py,30,1,len(table) == 3933,634,holds,holds,holds,holds,
+experiments/same-call/check.py,30,2,table[ICI].notna().all(axis=None),634,holds,holds,holds,holds,
+experiments/same-call/check.py,42,1,len(table) == 3933 - 17,634,holds,fails,fails,fails,result
+experiments/same-call/check.py,55,1,"force.shape == (self.depth.size, 3)",634,holds,holds,holds,holds,
+experiments/third-shape/assess.py,95,1,len(fc) == len(steps),3421,holds,fails and holds,fails and holds,fails and holds,program
+experiments/third-shape/assess.py,139,1,out['up_clip']['gain'] >= out['up_raw']['gain'],3421,holds,,,,
+experiments/third-shape/assess.py,140,1,out['down_clip']['gain'] >= out['down_raw']['gain'],3421,holds,,,,
+experiments/third-shape/assess.py,141,1,all((Fraction(q['exact_ms']) >= 0 for q in out.values())),3421,holds,,,,
+experiments/third-shape/assess.py,150,1,len({q.day for q in keep}) == 6,3421,holds,holds,holds,holds,
+experiments/third-shape/assess.py,153,1,len(inside) == len(keep),3421,holds,holds,holds,holds,
+experiments/third-shape/assess.py,153,2,all((f.case.day != day for f in inside)),3421,holds,holds,holds,holds,
+experiments/third-shape/assess.py,156,1,"c.predict([f.case for f in test], keep) == test",3421,holds,holds,holds,holds,
+experiments/third-shape/assess.py,159,1,len(out) == len(fc),3421,holds,holds,holds,holds,
+experiments/third-shape/assess.py,168,1,len(development) == 509,3421,holds,fails,fails,fails,result
+experiments/third-shape/assess.py,168,2,sum((f.case.clear() for f in development)) == 426,3421,holds,fails,fails,fails,result
+experiments/third-shape/assess.py,169,1,"Counter((f.case.day for f in transfer)) == {'2016-04-12': 22, '2018-05-20': 51, '2018-05-23': 33}",3421,holds,fails,fails,fails,result
+experiments/third-shape/assess.py,176,1,"[round(v, 3) for v in check[:3]] == [22.951, 23.911, 25.502]",3421,holds,fails,fails,fails,result
+experiments/third-shape/bounds.py,45,1,"direction in [-1, 1]",3421 3423,holds,holds,holds,holds,
+experiments/third-shape/bounds.py,84,1,predict(0) == 0,3421 3423,holds,holds,holds,holds,
+experiments/third-shape/bounds.py,84,2,"mean_loss(rows, predict, clip) == Fraction(opt, total)",3421 3423,holds,holds,holds,holds,
+experiments/third-shape/bounds.py,90,1,"d in [1, 2, 4]",3421,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,24,1,0 <= e <= 5000,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,24,2,"direction in [-1, 1]",3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,24,3,(HIGH - LOW) * total < 2 ** 58,3422,holds,fails and holds,holds,holds,program
+experiments/third-shape/inputs.py,57,1,knots[0] == 0,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,64,1,a <= b,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,69,1,j <= right,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,72,1,abs(u - x) <= e,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,79,1,y <= v,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,79,2,x != u or y == v,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,80,1,raw == int(dp.min()),3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,121,1,"fit(rows, s, a, e) == mean_loss(rows, lambda x: 0) - Fraction(optimum, total)",3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,132,1,"select(0) == stress.best(rows, s, a, 0)",3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,141,1,select(lo) < 2000,3422,holds,holds,holds,holds,
+experiments/third-shape/inputs.py,143,1,select(hi) >= 2000,3422,holds,holds,holds,,
+experiments/third-shape/stress.py,27,1,total * (HIGH - LOW) < 2 ** 58,3422 3423,holds,fails and holds,holds,holds,program
+experiments/third-shape/stress.py,57,1,"scores[0] == mean_loss(rows, lambda x: 0) - monotone(rows, sign)[0]",3423,holds,holds,holds,holds,
+experiments/third-shape/stress.py,66,1,f(hi) >= 2000,3423,holds,holds,holds,holds,
+experiments/third-shape/stress.py,68,1,f(lo) < 2000,3423,holds,holds,holds,holds,
+experiments/third-shape/stress.py,108,1,"best(rows, way, locked, e) == brute(rows, way, locked, e)",3423,holds,holds,holds,holds,
+experiments/third_gap.py,47,1,focal == (float(r['Focal']) == 1),1424,holds,holds,fails and holds,fails and holds,input
+experiments/third_gap.py,47,2,r['Tag'] == r['REC'][:6],1424,holds,holds,holds,holds,
+experiments/third_gap.py,139,1,len(peers) == 25,1424,holds,holds,holds,holds,
+experiments/track_credit.py,41,1,"len(rows) == len(set((x for x, n, g in rows))) == 3933",3477,holds,holds,holds,holds,
+experiments/track_credit.py,66,1,"len({d for d, _, _ in items}) == 7",3477,holds,holds,holds,holds,
+experiments/track_fit.py,184,1,all((isfinite(x) for x in beta)),3476 3477 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_fit.py,186,1,"abs(logit(result, row) - fsum([beta[0]] + [beta[code[k]] * x for k, x in unpack(row)])) < 1e-10",3476 3477 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,25,1,None not in row,3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,25,2,None not in row.values(),3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,36,1,known == day,3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,46,1,track.denominator == 1,3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,52,1,len(merged) == 838,3476 3477 3478 3479 3480 3481,holds,holds,fails,fails,input
+experiments/track_input.py,53,1,"[merged[i][0] - merged[i - 1][0] for i in (74, 798)] == [629011800000000, 2734990700000000]",3476 3477 3478 3479 3480 3481,holds,fails,fails,error IndexError,input
+experiments/track_input.py,65,1,len(b) <= 1,3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,65,2,not a & b,3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,73,1,len(dates[label]) == 7,3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,74,1,dates['later'] == dates['alt'],3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_input.py,75,1,dates['dev'].isdisjoint(dates['later']),3476 3477 3478 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_refit.py,74,1,1 <= count <= 199,3479 3480,holds,holds,holds,holds,
+experiments/track_roles.py,18,1,0 < p < 1,3476 3477 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_roles.py,28,1,"abs(fsum((w * x for w, x in zip(weights, q))) - target) < 2e-13",3476 3477 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_roles.py,80,1,c['n'] == c['last'] + c['mixed'] + c['single'],3476 3477 3479 3480 3481,holds,holds,holds,holds,
+experiments/track_roles.py,124,1,abs(fsum((t['contribution'][k] for t in terms.values())) - value) < 1e-12,3477 3479 3480 3481,holds,holds,holds,holds,
+experiments/unanswered_turn.py,33,1,digest in listed,1204 1206,holds,holds,holds,holds,
+experiments/unanswered_turn.py,88,1,int(m['fs']) == FS,1204 1206,holds,holds,holds,holds,
+experiments/unanswered_turn.py,94,1,np.nanmax(np.abs(head)) < 2 * math.pi + 0.1,1204 1206,holds,holds,holds,holds,
+experiments/w02_whale_shared.py,48,1,line[i_rec].startswith(t['tag']),3758,holds,holds,fails and holds,fails and holds,input
+experiments/w02_whale_shared.py,51,1,len(names) == 1,3758,holds,holds,holds,holds,
+experiments/wearer_join_check.py,34,1,q.denominator == 1,2411,holds,holds,holds,holds,
+experiments/wearer_join_check.py,59,1,h.hexdigest() == want[p],2411,holds,holds,holds,holds,
+experiments/wearer_join_check.py,110,1,q.denominator == 1,2411,holds,holds,holds,holds,
+experiments/wearer_join_check.py,142,1,mc,2411,holds,holds,holds,holds,
+experiments/wearer_join_check.py,144,1,len(top) == 1,2411,holds,holds,holds,holds,
+experiments/wearer_join_check.py,148,1,tagdate[t].startswith('2016'),2411,holds,holds,holds,holds,
+experiments/wearer_join_check.py,210,1,all((r.role is not None for r in rs)),2411,holds,holds,holds,holds,

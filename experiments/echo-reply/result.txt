@@ -1,0 +1,110 @@
+30 0 GHI input used ambiguous leftover 3007 621 0 2386
+30 0 GHJ input used ambiguous leftover 3269 327 0 2942
+30 0 GIJ input used ambiguous leftover 3245 687 0 2558
+30 0 HIJ input used ambiguous leftover 2950 1365 2 1583
+30 0 marks 1000
+surface edge short gap 0 127 384
+surface issued/resolved 95 74 B mean A prior 20 14 54 22 vetoed 51 removed-hits 16 14 36 15 A-minus-each 34 40 32 gain_pp 33.684
+drop-G issued/resolved 70 58 B mean A prior 17 11 42 20 vetoed 39 removed-hits 14 11 28 14 A-minus-each 25 31 22 gain_pp 31.429
+drop-H issued/resolved 7 7 B mean A prior 0 0 5 0 vetoed 5 removed-hits 0 0 4 0 A-minus-each 5 5 5 gain_pp 71.429
+drop-I issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+drop-J issued/resolved 18 9 B mean A prior 3 3 7 2 vetoed 7 removed-hits 2 3 4 1 A-minus-each 4 4 5 gain_pp 22.222
+30 5000 GHI input used ambiguous leftover 3007 15 0 2992
+30 5000 GHJ input used ambiguous leftover 3269 60 0 3209
+30 5000 GIJ input used ambiguous leftover 3245 63 0 3182
+30 5000 HIJ input used ambiguous leftover 2950 96 0 2854
+30 5000 marks 78
+surface edge short gap 0 77 0
+surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+30 60 GHI input used ambiguous leftover 3007 318 0 2689
+30 60 GHJ input used ambiguous leftover 3269 225 0 3044
+30 60 GIJ input used ambiguous leftover 3245 312 0 2933
+30 60 HIJ input used ambiguous leftover 2950 1050 6 1894
+30 60 marks 635
+surface edge short gap 0 38 249
+surface issued/resolved 42 34 B mean A prior 8 3 21 8 vetoed 18 removed-hits 6 2 11 6 A-minus-each 13 18 13 gain_pp 30.952
+30 -60 GHI input used ambiguous leftover 3007 405 0 2602
+30 -60 GHJ input used ambiguous leftover 3269 222 0 3047
+30 -60 GIJ input used ambiguous leftover 3245 603 0 2642
+30 -60 HIJ input used ambiguous leftover 2950 846 0 2104
+30 -60 marks 692
+surface edge short gap 0 134 343
+surface issued/resolved 22 17 B mean A prior 3 2 8 3 vetoed 5 removed-hits 1 2 3 2 A-minus-each 5 6 5 gain_pp 22.727
+25 0 ABC input used ambiguous leftover 8431 1677 3 6751
+25 0 ABE input used ambiguous leftover 9097 2034 5 7058
+25 0 ABF input used ambiguous leftover 9113 1200 11 7902
+25 0 ACE input used ambiguous leftover 9589 2100 5 7484
+25 0 ACF input used ambiguous leftover 9605 2412 11 7182
+25 0 AEF input used ambiguous leftover 10271 2574 11 7686
+25 0 BCE input used ambiguous leftover 7068 2406 14 4648
+25 0 BCF input used ambiguous leftover 7084 1965 1 5118
+25 0 BEF input used ambiguous leftover 7750 2007 5 5738
+25 0 CEF input used ambiguous leftover 8242 2457 20 5765
+25 0 marks 6944
+surface edge short gap 0 5064 1768
+surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+drop-A issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+drop-B issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+drop-C issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+drop-E issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+drop-F issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+distinct edge short gap 0 2205 17354
+distinct issued/resolved 937 718 B mean A prior 162 108 35 35 vetoed 5 removed-hits 3 3 0 3 A-minus-each -127 -73 0 gain_pp -13.554
+drop-A issued/resolved 419 336 B mean A prior 68 48 20 10 vetoed 0 removed-hits 0 0 0 0 A-minus-each -48 -28 10 gain_pp -11.456
+drop-B issued/resolved 482 371 B mean A prior 95 60 13 20 vetoed 4 removed-hits 3 3 0 3 A-minus-each -82 -47 -7 gain_pp -17.012
+drop-C issued/resolved 367 279 B mean A prior 56 37 11 16 vetoed 3 removed-hits 1 1 0 1 A-minus-each -45 -26 -5 gain_pp -12.262
+drop-E issued/resolved 257 190 B mean A prior 40 32 16 11 vetoed 1 removed-hits 1 1 0 1 A-minus-each -24 -16 5 gain_pp -9.339
+drop-F issued/resolved 349 260 B mean A prior 65 39 10 13 vetoed 2 removed-hits 1 1 0 1 A-minus-each -55 -29 -3 gain_pp -15.759
+matched-surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+matched-distinct issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+25 5000 ABC input used ambiguous leftover 8431 90 0 8341
+25 5000 ABE input used ambiguous leftover 9097 141 0 8956
+25 5000 ABF input used ambiguous leftover 9113 159 0 8954
+25 5000 ACE input used ambiguous leftover 9589 135 0 9454
+25 5000 ACF input used ambiguous leftover 9605 186 0 9419
+25 5000 AEF input used ambiguous leftover 10271 231 1 10039
+25 5000 BCE input used ambiguous leftover 7068 111 0 6957
+25 5000 BCF input used ambiguous leftover 7084 165 1 6918
+25 5000 BEF input used ambiguous leftover 7750 153 0 7597
+25 5000 CEF input used ambiguous leftover 8242 171 2 8069
+25 5000 marks 514
+surface edge short gap 0 224 139
+surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+distinct edge short gap 0 632 457
+distinct issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+matched-surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+matched-distinct issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+25 60 ABC input used ambiguous leftover 8431 1743 4 6684
+25 60 ABE input used ambiguous leftover 9097 1911 6 7180
+25 60 ABF input used ambiguous leftover 9113 1293 4 7816
+25 60 ACE input used ambiguous leftover 9589 1680 7 7902
+25 60 ACF input used ambiguous leftover 9605 2082 10 7513
+25 60 AEF input used ambiguous leftover 10271 2154 13 8104
+25 60 BCE input used ambiguous leftover 7068 1914 7 5147
+25 60 BCF input used ambiguous leftover 7084 1737 1 5346
+25 60 BEF input used ambiguous leftover 7750 1863 2 5885
+25 60 CEF input used ambiguous leftover 8242 1965 43 6234
+25 60 marks 6114
+surface edge short gap 0 4385 1613
+surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+distinct edge short gap 0 1998 15331
+distinct issued/resolved 665 491 B mean A prior 106 85 26 27 vetoed 2 removed-hits 1 1 0 1 A-minus-each -80 -59 -1 gain_pp -12.03
+matched-surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+matched-distinct issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+25 -60 ABC input used ambiguous leftover 8431 534 1 7896
+25 -60 ABE input used ambiguous leftover 9097 864 0 8233
+25 -60 ABF input used ambiguous leftover 9113 564 1 8548
+25 -60 ACE input used ambiguous leftover 9589 1317 2 8270
+25 -60 ACF input used ambiguous leftover 9605 1626 5 7974
+25 -60 AEF input used ambiguous leftover 10271 1812 7 8452
+25 -60 BCE input used ambiguous leftover 7068 1503 7 5558
+25 -60 BCF input used ambiguous leftover 7084 1239 0 5845
+25 -60 BEF input used ambiguous leftover 7750 1047 0 6703
+25 -60 CEF input used ambiguous leftover 8242 1980 2 6260
+25 -60 marks 4162
+surface edge short gap 0 2741 1298
+surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+distinct edge short gap 0 2281 9570
+distinct issued/resolved 266 190 B mean A prior 35 24 7 5 vetoed 1 removed-hits 0 0 0 0 A-minus-each -28 -17 2 gain_pp -10.526
+matched-surface issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA
+matched-distinct issued/resolved 0 0 B mean A prior 0 0 0 0 vetoed 0 removed-hits 0 0 0 0 A-minus-each 0 0 0 gain_pp NA

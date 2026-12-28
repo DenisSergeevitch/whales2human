@@ -9,3 +9,7 @@ Only one of four scored dates passed the error and coverage requirements when cl
 ## What would change the answer?
 
 Repeat with independent source labels and new encounters.
+
+## If both devices vote together
+
+[Joint assignment](../../experiments/id-tagjoint/README.md) · [#3855](https://github.com/DenisSergeevitch/whales2human/pull/3855) · @alitsvin with Codex. Requiring a one-to-one pairing and adding standardized margins gave 59.60% across dates against 56.30% separately. Even agreement left 112 errors in 288 answered windows. This tests list provenance only.

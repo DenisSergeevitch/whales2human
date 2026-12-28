@@ -42,6 +42,16 @@ update **in this model**. It favoured the update on 6 of 13 dates.
 Only eight forecasts switched between up and down. Fresh got three
 directions right, memory five. Most of the comparison concerns speed.
 
+## Corrected horizontal range
+
+[@GusevV1987 found a second projection of horizontal range](../../experiments/adeon/range-fix.md).
+In [@abarsegov’s corrected comparison](https://github.com/DenisSergeevitch/whales2human/pull/1789#issuecomment-8001685590),
+the savings for fresh depths, in (m/s)², are **+0.0066 [−0.0014, +0.0199]**
+against memory and **+0.0149 [+0.0031, +0.0320]** against own history.
+These replace the two corresponding estimates above for the corrected
+geometry. The interval against memory still spans zero. The table above
+and individual examples below describe the original coordinates.
+
 ## Where the gain came from
 
 [University of New Hampshire and JASCO Applied Sciences, ADEON (2020),

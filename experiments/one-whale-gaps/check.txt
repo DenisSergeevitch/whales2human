@@ -1,0 +1,18 @@
+same · One whale 38 cells, 1233 codas, 26 dates, 15 whales
+same · 51 cells, 3254 codas, 48 dates, -0.3089
+same · 38 cells, 1233 codas, 26 dates, -0.1713
+same · 2005-2012 -0.2899, 2014-2016 +0.0185
+same · cells below zero 29 of 38
+same · Matched, 22 pooled cells on 20 dates
+same · pooled minus one whale -0.1945
+same · one whale -0.2233, 41 cells, 1316 codas: 1237 1+1+3, 63 5R1, 16 5-NOISE
+same · 2005-2012 -0.1943, 2014-2016 -0.2655
+same · pooled minus one whale -0.0528
+same · -0.17 with 19 codas
+same · one whale -0.1322, 38 cells, 1227 codas: 1211 1+1+3, 16 5-NOISE
+same · 2005-2012 -0.2291, 2014-2016 +0.0228
+same · pooled minus one whale -0.2282
+same · +2.07 with 10 codas
+own draws of dates [-0.378, +0.074]
+own draws of whales [-0.359, -0.023]
+highest cell: 2016-05-12, whale 5987, 10 codas, +2.07. SD of all cell scores 0.61

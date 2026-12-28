@@ -40,6 +40,10 @@ could explain this. No mark establishes a confirmed direct arrival.
 
 ### Public files checked on 23 December 2026
 
+**28 December follow-up.** The [CORE search](profile-wear/README.md)
+also locates [239b](https://api.core.ac.uk/v3/outputs/4166822), handle
+1912/2306, serial 12. This adds a profile reference only.
+
 We checked [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062),
 the [WHOAS inventory](../SOURCES.md#two-profiles-on-a-date) and the
 queries below. Of 18 OpenAlex results, one matched the date or ID.

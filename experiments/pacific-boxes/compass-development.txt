@@ -1,0 +1,2 @@
+33 of 47 dates have the sensor, 798 tracks. The heading drifts by 0.038 degrees a minute in the middle, of which noise 0.028. The whales drift by 0.106
+slope of the whales against the heading -0.03 (error 0.13). A turn that alone gives a likeness of 0.16 would show as -0.75

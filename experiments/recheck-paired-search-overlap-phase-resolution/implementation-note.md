@@ -1,0 +1,3 @@
+# Pre-score implementation note
+
+26 December 2026 · @SeiOkami with Codex. At the fixed three-second gate, implement the plan's stream-name invariance by testing −10 and +10 ms on either stream separately and requiring the nominal class to survive every placement. Shifting only whichever stream receives the second arbitrary name can change gate membership when one mark is near an edge. The original plan remains in the first commit. The first attempt stopped on the missing sparse-checkout pressure-mask path before processing any window. Resolve pinned repository inputs from HEAD when they are absent from the sparse checkout.

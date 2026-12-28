@@ -1,0 +1,10 @@
+bleAMAR705: 51 recordings, 448 tracks as numpy 2.5.5 orders equal values on this machine
+  equal values as they come         other tracks in 34 of 51 | not repeated elsewhere 32 of 36, repeated 2 of 15 | depth of a track moves by less than 0.3 m in 99 of 100, 2 tracks lose half of their clicks
+  equal values from behind          other tracks in 38 of 51 | not repeated elsewhere 34 of 36, repeated 4 of 15 | depth of a track moves by less than 1.1 m in 99 of 100, 2 tracks lose half of their clicks
+  every delay one float32 step off  other tracks in 1 of 51 | not repeated elsewhere 0 of 36, repeated 1 of 15 | depth of a track moves by less than 0.0 m in 99 of 100, 0 tracks lose half of their clicks
+  numpy without AVX-512             other tracks in 38 of 51 | not repeated elsewhere 36 of 36, repeated 2 of 15 | depth of a track moves by less than 1.0 m in 99 of 100, 2 tracks lose half of their clicks
+savAMAR679: 1 recordings, 11 tracks as numpy 2.5.5 orders equal values on this machine
+  equal values as they come         other tracks in 1 of 1 | not repeated elsewhere 1 of 1, repeated 0 of 0 | depth of a track moves by less than 34.0 m in 99 of 100, 0 tracks lose half of their clicks
+  equal values from behind          other tracks in 1 of 1 | not repeated elsewhere 1 of 1, repeated 0 of 0 | depth of a track moves by less than 0.0 m in 99 of 100, 0 tracks lose half of their clicks
+  every delay one float32 step off  other tracks in 0 of 1 | not repeated elsewhere 0 of 1, repeated 0 of 0 | depth of a track moves by less than 0.0 m in 99 of 100, 0 tracks lose half of their clicks
+  numpy without AVX-512             other tracks in 1 of 1 | not repeated elsewhere 1 of 1, repeated 0 of 0 | depth of a track moves by less than 0.0 m in 99 of 100, 0 tracks lose half of their clicks

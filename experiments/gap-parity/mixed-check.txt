@@ -1,0 +1,13 @@
+n 3 short False checks 4080 nonzero 1260
+length by t 14 14 14 14
+n 3 short True checks 4080 nonzero 1260
+length by t 14 14 14 14
+n 5 short False checks 9180 nonzero 2742
+length by t 20 20 20 20 20 20
+n 5 short True checks 9180 nonzero 2742
+length by t 20 20 16 16 20 20
+n 7 short False checks 16320 nonzero 4792
+length by t 26 26 26 26 26 26 26 26
+n 7 short True checks 16320 nonzero 4792
+length by t 26 26 22 22 22 22 26 26
+Total exact checks 59160
