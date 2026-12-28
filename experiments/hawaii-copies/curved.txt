@@ -1,0 +1,32 @@
+Input minutes, lines, peaks 443 1718 92149
+Control minutes 137
+Other-time donors before count filter 137 distinct 91
+Envelope and interval checks agree in all six columns for 1441 pairs
+Group | pairs | D=.012 any50 any30 any15 | D=.024 any50 any30 any15
+1705_20171028 261 | 0 8 198 | 0 86 227
+1706_20170716 164 | 0 7 116 | 1 45 138
+1706_20170731 1 | 0 0 0 | 0 1 1
+1706_20170801 13 | 0 2 11 | 1 4 12
+1706_20170918 185 | 0 3 119 | 0 46 154
+July 165 | 0 7 116 | 1 46 139
+bent 137 | 137 137 137 | 137 137 137
+far 137 | 137 137 137 | 137 137 137
+far-loss 136 | 136 136 136 | 136 136 136
+near 137 | 137 137 137 | 137 137 137
+near-loss 136 | 136 136 136 | 136 136 136
+other-time 134 | 0 3 112 | 1 50 119
+survey 459 | 0 13 328 | 1 136 393
+First feasible drift in ms/s, integer grid 12..24, -1 if none
+July 1706_20170716_042021_568 0 6 positive 24 negative -1
+  A B needed 43 33 17
+  A B needed 37 46 19
+  direction 0.4919 0.2223 pulse ms 3.916667 3.333333
+survey 1706_20170801_010310_693 6 10 positive 23 negative 21
+  A B needed 36 43 18
+  A B needed 48 12 7
+  direction -0.9786 -0.8288 pulse ms 3.750000 4.125000
+other-time 1706_20170918_220520_615 0 1 positive 22 negative -1
+  A B needed 96 36 18
+  A B needed 87 19 10
+Intervals under 60 s in ms 59999 58714 59999 59999
+Exclude both files 7 files removed, remaining pairs and counts 441 0 13 320 1 130 380

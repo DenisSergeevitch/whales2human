@@ -1,0 +1,15 @@
+894 agreements 969421 orders enumerated across dives
+completion extremes -0.15126490371307713 0.1772146606547208
+model 0 p=0.024186713
+histogram sha256 f58bc90e59743dd0300cb4ba078c4609884f8bbe124561d978deca8b823eaf55
+interval endpoint 1.01592195
+interval endpoint 1.25722266
+model 1 p=0.042690847
+model 2 p=0.058104302
+model 3 p=0.034583628
+model 4 p=0.0027242808
+model 5 p=0.055759337
+model 6 p=0.045993731
+5% shared p=0.078579738
+10% shared p=0.12937411
+100% shared p=0.55868242

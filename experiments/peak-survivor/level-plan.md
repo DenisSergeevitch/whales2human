@@ -1,0 +1,5 @@
+# Does stronger local contrast predict which mark survives?
+
+Use the [same singleton panel](plan.md) and @weals-theater's [pinned Mode M audit](../peak-restarts/plan.md). The published double counts are known. Compare the printed train medians on the first local hydrophone after minute completion. Predict the higher value on exactly one represented train, abstaining at equality. Split absolute difference into zero, small (0,3), middle [3,6) and substantial ≥6 dB, roughly twofold and fourfold mean square ratios at 3 and 6 dB. No threshold fitting.
+
+Separate close and wide. Report singleton and decision coverage by UTC evening and receiver. Average correct fractions within event across decided receivers, then across events within evening, then equally across evenings. Compare substantial against small on common evenings, expecting a positive difference for close cases with at least three common evenings and no reversal after one omission. Otherwise flag inadequate support or failure. Local level can vary differently from remote level due to propagation. No caller inference or new independent sample.

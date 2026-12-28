@@ -1,0 +1,23 @@
+Dominica rows empty unknown 1375 0 0
+length:count 1:2 2:4 3:13 4:40 5:1163 6:60 7:18 8:28 9:36 10:11
+with letters at 1 through 6 1375 1373 1369 1356 1316 153
+Galapagos rows empty unknown 687 0 0
+length:count 2:2 3:122 4:178 5:178 6:74 7:48 8:28 9:24 10:7 11:10 12:6 13:5 14:2 15:1 19:1 26:1
+with letters at 1 through 6 687 687 685 563 385 207
+missing join, role mismatch, kept 6 0 1369
+Dominica joined, short, invalid gap, kept 1369 0 19 1350
+Dominica dates, switches, switch dates, same 13 112 13 1238
+Galapagos joined, short, invalid gap, kept 687 2 129 556
+Galapagos dates, switches, switch dates, same 23 108 21 448
+groups, multiple eligible, differing switch 1299 51 8
+linked eligible 320
+by line order: neither later_only earlier_only both
+2014-119 32 1 4 0
+2015-090 6 2 0 0
+2015-091 5 1 0 0
+all 43 4 4 0
+close 43 4 4 0
+choice rows switches coefficient quadratic repeat nearest25 augmented
+first 1299 108 0.10908695 0.66168745 0.49845697 0.65202359 0.65066275
+last 1299 108 0.10425281 0.66169533 0.49845697 0.65207182 0.65082581
+single 1248 104 0.11079297 0.66280693 0.49845697 0.65249835 0.65162573

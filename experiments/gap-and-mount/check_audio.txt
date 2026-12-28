@@ -1,0 +1,38 @@
+track all H0loss H1loss eligible
+3 102 0 0 78
+4 95 1 0 36
+6 74 1 1 13
+5 142 0 0 80
+8 82 8 13 56
+9 53 3 3 25
+11 49 0 0 12
+10 79 1 8 41
+stage all H0loss H1loss
+endpoint 16 2 2
+pace 2 0 0
+competing 0 0 0
+no flanks 317 12 14
+eligible 341 0 9
+eligible paired isolated late_hits 341 83 329 2
+H1 lost recovered_2ms crossed_80 9 8 0
+channel samples subset lost matched comparisons s3 s4 s8 s9 mean
+h0 128 all 7 7 163 - - 0.446484 0.285714 0.366099
+h0 256 all 0 0 0 - - - - -
+h0 512 all 0 0 0 - - - - -
+h0 256 clean 0 0 0 - - - - -
+h0 256 pair-raw 0 0 0 - - - - -
+h0 256 pair-adj 0 0 0 - - - - -
+h1 128 all 15 14 349 - 0.111111 0.370583 0.528226 0.336640
+h1 256 all 9 8 247 - - 0.366134 - 0.366134
+h1 512 all 1 0 0 - - - - -
+h1 256 clean 9 8 240 - - 0.376907 - 0.376907
+h1 256 pair-raw 0 0 0 - - - - -
+h1 256 pair-adj 0 0 0 - - - - -
+alt 256 all 8 8 240 - - 0.831434 - 0.831434
+strength channel subset motion pairs s3 s4 s8 s9 mean
+strength h0 341 raw 4957 0.375572 0.353338 0.538773 0.470182 0.434466
+strength h0 83 raw 275 0.280098 0.510870 0.416667 0.370192 0.394457
+strength h0 83 adj 275 0.444513 0.597826 1.000000 0.721154 0.690873
+strength h1 341 raw 4957 0.351309 0.361936 0.504911 0.534515 0.438168
+strength h1 83 raw 275 0.285934 0.489130 0.500000 0.471154 0.436554
+strength h1 83 adj 275 0.396499 0.576087 0.916667 0.572115 0.615342

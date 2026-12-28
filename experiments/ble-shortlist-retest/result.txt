@@ -1,0 +1,43 @@
+shortlist IDs match and all pass each of the three length gates
+trained on links outside shortlist 252 on dates 9
+20191030 full inner substitutes 28 cutoff 1.393480
+20191030 angular inner substitutes 140 cutoff 2.731135
+20191031 full inner substitutes 24 cutoff 2.256013
+20191031 angular inner substitutes 152 cutoff 3.486431
+20191101 full inner substitutes 27 cutoff 2.014905
+20191101 angular inner substitutes 156 cutoff 2.202268
+20191102 full inner substitutes 15 cutoff 4.277300
+20191102 angular inner substitutes 98 cutoff 2.441537
+20191105 full inner substitutes 6 cutoff 4.464148
+20191105 angular inner substitutes 34 cutoff 3.052561
+20191106 full inner substitutes 7 cutoff 2.879861
+20191106 angular inner substitutes 52 cutoff 2.266807
+full ok wrong missing no_fit hold substitutes 4 0 27 0 3 0
+angle ok wrong missing no_fit hold substitutes 16 1 0 0 17 1
+group n original_labels followup_labels audio full_dual angle_dual real id_only minus2 minus1 plus1 plus2 supported also_labels
+all 17 15 13 17 1 3 9 4 0 0 0 0 1 1
+2019-10-30 4 4 3 4 0 1 2 1 0 0 0 0 0 0
+omit2019-10-30 13 11 10 13 1 2 7 3 0 0 0 0 1 1
+2019-10-31 2 2 2 2 0 0 1 1 0 0 0 0 0 0
+omit2019-10-31 15 13 11 15 1 3 8 3 0 0 0 0 1 1
+2019-11-01 1 1 1 1 0 0 0 0 0 0 0 0 0 0
+omit2019-11-01 16 14 12 16 1 3 9 4 0 0 0 0 1 1
+2019-11-02 6 5 4 6 1 1 4 1 0 0 0 0 1 1
+omit2019-11-02 11 10 9 11 0 2 5 3 0 0 0 0 0 0
+2019-11-05 3 2 2 3 0 0 2 1 0 0 0 0 0 0
+omit2019-11-05 14 13 11 14 1 3 7 3 0 0 0 0 1 1
+2019-11-06 1 1 1 1 0 1 0 0 0 0 0 0 0 0
+omit2019-11-06 16 14 12 16 1 2 9 4 0 0 0 0 1 1
+real links passing, unscored 26 2
+id_only links passing, unscored 14 2
+passes minutes pairs days, beats shifts, useful 1 1 1 True False
+post hoc roster audit: links, complete linked estimates, complete roster
+training 252 122 41
+test 34 11 7
+post hoc remove an extra training date for 2019-11-02T07:46:27Z
+None inner n 15 cutoff 4.277300 [('ok', 0), ('ok', 0)] pass True
+20191028 inner n 11 cutoff 3.962298 [('ok', 0), ('ok', 0)] pass True
+20191030 inner n 13 cutoff 4.958382 [('ok', 0), ('ok', 0)] pass True
+20191031 inner n 9 cutoff 4.158769 [('ok', 0), ('ok', 0)] pass True
+20191101 inner n 12 cutoff 4.543312 [('ok', 0), ('ok', 0)] pass True
+20191104 inner n 15 cutoff 4.296194 [('ok', 0), ('ok', 0)] pass True

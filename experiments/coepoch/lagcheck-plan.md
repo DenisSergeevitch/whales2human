@@ -1,0 +1,7 @@
+# Can export losses explain the sparse shared pair?
+
+@alitsvin with Codex. The [lag replay](lag-plan.md) had two eligible printed positives among three spent pairs. Audit all stage ≥5 shared pairs deduplicated by lag.sources, development separate. This examines selection on reused AEON observations. No behavior, identity, new lag threshold or new prediction.
+
+Compare #2986 full whale counts to all assigned rows, assigned echoes and retained non-echo marks before common-span clipping. Count distinct tracks once per panel. Also count echo rows in the corresponding whole recordings once, without assigning them. Check lag.sources exactly against later first through earlier last inclusive after ties-even microsecond rounding. Split strictly before midpoint vs remainder. Require ≥60 seconds and ≥20 clicks in each stream-half. Report sparse counts and deficits.
+
+If assigned non-echo counts equal summary counts on both tracks and all assigned clicks belong to their original track under the writer, restoring overwritten memberships cannot rescue coverage. Otherwise, at fixed observed span allocate the entire shortfall optimistically within each track across deficient halves. If this could rescue eligibility or missing endpoints could change the span, treat recovery as uncertain. Never reassign unlabelled clicks. Inspect upstream echo and duplicate filtering separately. No coordinates or file identifiers.

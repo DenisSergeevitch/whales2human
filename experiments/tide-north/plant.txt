@@ -1,0 +1,9 @@
+tracks {'2022': 1471, '2023': 1388, '2024': 931} | 1,000 tries for each line
+nothing: same way 1.8%, opposite way 2.0%, cannot tell 96.2% | mean direction off by 90 degrees or less in half of the tries
+nothing, two recorders: same way 2.5%, opposite way 1.5%, cannot tell 96.0% | mean direction off by 90 degrees or less in half of the tries
+the tide, 1%: same way 99.2%, opposite way 0.0%, cannot tell 0.8% | mean direction off by 8 degrees or less in half of the tries
+the tide, 2%: same way 99.9%, opposite way 0.0%, cannot tell 0.1% | mean direction off by 6 degrees or less in half of the tries
+the tide, 3%: same way 100.0%, opposite way 0.0%, cannot tell 0.0% | mean direction off by 5 degrees or less in half of the tries
+the tide turned by one unknown angle, the same in all years, 2%: same way 24.9%, opposite way 24.7%, cannot tell 50.4% | mean direction off by 91 degrees or less in half of the tries
+whales that swim up and down the channel at an hour of their own, 2%: same way 33.7%, opposite way 34.6%, cannot tell 31.7% | mean direction off by 96 degrees or less in half of the tries
+the tide in the busiest week of each recorder only, 2% of this week: same way 6.9%, opposite way 0.4%, cannot tell 92.7% | mean direction off by 50 degrees or less in half of the tries

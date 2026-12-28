@@ -1,0 +1,7 @@
+share of 200 tries with a chance of .025 or less, for what comes back and the stretch
+places as far apart as they seem,  6 recordings each: 0.82 and 0.82
+places as far apart as they seem, 10 recordings each: 0.99 and 0.99
+places as far apart as they seem, 14 recordings each: 1.00 and 1.00
+places half as far apart,  6 recordings each: 0.34 and 0.23
+places half as far apart, 10 recordings each: 0.56 and 0.47
+places half as far apart, 14 recordings each: 0.83 and 0.65

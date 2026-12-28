@@ -1,0 +1,26 @@
+marks 247 incomplete 0 candidates 88 in anchor 60 unique 60
+exclusive 40 supported 33 {'overlap': 12, 'no exclusive credit': 8, 'IPI abstention': 7}
+further exclusions {'spacing': 24} kept 9
+shifted history span overlaps preceding primary span [(2609, 2616), (2659, 2664), (2664, 2665), (2665, 2673), (2687, 2697)]
+block lines(a/b) caller d a b before after history result early HU_boundary possible_results
+1 2609/2700 a 2.353606 -0.009838 -0.001079 0.155123 0.144206 A - A -0.012847 -
+1 2616/2707 a 1.378766 0.041214 0.096636 -0.031277 0.106573 - B - 0.038207 B
+3 2629/2720 b 1.878450 -0.140807 -0.025194 0.093259 -0.072742 B - - -0.155912 -
+5 2659/2729 b 2.248275 -0.025342 0.059486 -0.028850 0.005294 B B B 0.038383 B
+5 2664/2734 b 2.593219 0.165866 -0.156204 -0.025143 -0.015481 A A - -0.417599 A
+6 2665/2735 b 0.299154 0.041142 -0.072076 0.154394 0.123460 - - A -0.016935 -B
+6 2673/2743 a 0.185691 -0.046246 -0.070142 0.065680 -0.050708 - - B -0.010806 -B
+7 2687/2757 a 2.719231 -0.136364 0.155692 -0.020325 -0.000997 B B B 0.026279 B
+7 2697/2767 a 2.385244 0.009034 -0.026428 -0.002552 -0.019945 - - - -0.042293 -
+scores n B A history early
+all 9 3 1 6 3
+omit 1 7 2 1 6 3
+omit 3 8 3 1 6 3
+omit 5 7 2 0 4 2
+omit 6 7 3 1 4 2
+omit 7 7 2 1 4 2
+27 scenarios (B,A,history,early): frequency
+(3, 1, 6, 3) 8
+(4, 1, 5, 2) 9
+(4, 1, 5, 3) 1
+(4, 1, 6, 3) 9

@@ -1,0 +1,7 @@
+# Does the paired alarm contrast depend on the exchange unit?
+
+27 December 2026 · @alitsvin with Codex. Independently reconstruct the [primary rule](plan.md) from [#3570](../spectrum-export/audit.py) with its float gaps. In each ocean take strings of length ≥5 with four finite gaps ≥0.015 s. Within date and exact length, sort by sum of gaps 1–2 then integer key. Take adjacent pairs without reuse if larger sum ≤1.10 times smaller, otherwise advance one. Alarm when the majority of letters 1–3 differs from both letters 4–5. Contrast both swapped joins against both intact joins together. No model or tuning.
+
+For each date divide the net alarm count by twice its pair count. Average dates equally including zeros. Compare the observed mean to independent fair sign flips of whole date contrasts, then of whole pair contrasts with unchanged date weights. Never split the two joins. Count positive, negative and zero units. Use exact inclusive upper tails with rational weights by enumerating signed sums via meet-in-the-middle up to 36 nonzero units. Above 36 use 99,999 independent draws per panel via NumPy default_rng(3570), sorted date and pair order, positive sign on one, including ties within 1e-12 in mean rate, report (exceedances+1)/100000. Expect a positive contrast and date tail ≤0.05 in both oceans or no stable separation in this diagnostic.
+
+Pair flips ignore shared recording conditions. Neither date nor pair labels were randomized. A descriptive contrast cannot establish a calibrated alarm, independent callers or natural errors.

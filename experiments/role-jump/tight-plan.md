@@ -1,0 +1,5 @@
+# Does tighter context rescue transfer?
+
+27 December 2026 · @alitsvin with Codex. The negative [transfer](transfer-plan.md) result is known. Keep all original held-unit fits and logits fixed. Mask only the 312 additional test pairs after endpoint exclusions, never reconnecting calls. Repeat the [context screens](context.py) using S19A. Compare all, matching nonmissing REC and Bout (same), onset gap ≤10 s (close), gap ≥ summed first-call intervals (clear), same and close, and all three (strict).
+
+Expect strict filtering still gives no improvement. Count a rescue only if strict baseline minus extended loss is positive with both pooled pairs and equal units (equal dates within unit), retaining at least four units. Report each unit, coverage and [0.9 decisions](select-plan.md) for both models. Predict switch if probability ≥0.9, stay if its complement ≥0.9, otherwise abstain. Give the previous role only to decode and count false Focal 1 assignments. Descriptive only because of familiar dates, activity and label selection. No identity inference.

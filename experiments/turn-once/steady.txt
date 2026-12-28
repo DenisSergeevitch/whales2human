@@ -1,0 +1,11 @@
+inside the Gulf: 472 pairs, likeness +0.295
+steady turns in every recording, rates normal, root mean square in degrees a minute
+entrance, 354 pairs less than 90 degrees apart: counted twice, up to 0.19 hidden there, our likeness here in 0.3%; counted once, mean square, up to 0.18 hidden there, our likeness here in 0.3%; counted once, middle, up to 0.17 hidden there, our likeness here in 0.4%; counted once, shape kept, up to 0.17 hidden there, our likeness here in 1.3%
+entrance, 267 pairs less than 45 degrees apart: counted twice, up to 0.22 hidden there, our likeness here in 1.0%; counted once, mean square, up to 0.21 hidden there, our likeness here in 1.1%; counted once, middle, up to 0.18 hidden there, our likeness here in 1.0%; counted once, shape kept, up to 0.19 hidden there, our likeness here in 3.6%
+entrance, 180 pairs less than 30 degrees apart: counted twice, up to 0.26 hidden there, our likeness here in 4.4%; counted once, mean square, up to 0.24 hidden there, our likeness here in 5.0%; counted once, middle, up to 0.22 hidden there, our likeness here in 8.8%; counted once, shape kept, up to 0.22 hidden there, our likeness here in 20.0%
+entrance, 354 pairs less than 90 degrees apart, half of the lone ones opposite: counted twice, up to 0.26 hidden there, our likeness here in 3.5%; counted once, mean square, up to 0.23 hidden there, our likeness here in 3.0%; counted once, middle, up to 0.19 hidden there, our likeness here in 1.8%; counted once, shape kept, up to 0.19 hidden there, our likeness here in 5.5%
+    turns of 0.1: counted twice 0.0%, counted once, mean square 0.0%, counted once, middle 0.0%, counted once, shape kept 0.0%
+    turns of 0.15: counted twice 0.1%, counted once, mean square 0.1%, counted once, middle 0.2%, counted once, shape kept 0.3%
+    turns of 0.2: counted twice 0.6%, counted once, mean square 0.9%, counted once, middle 3.1%, counted once, shape kept 7.1%
+    turns of 0.25: counted twice 3.3%, counted once, mean square 6.6%, counted once, middle 33.0%, counted once, shape kept 46.4%
+    turns of 0.3: counted twice 11.2%, counted once, mean square 25.1%, counted once, middle 90.0%, counted once, shape kept 90.7%

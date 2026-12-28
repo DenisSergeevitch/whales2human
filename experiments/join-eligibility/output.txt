@@ -1,0 +1,97 @@
+{'B rows': 1423, 'B times': 8104, 'B starts': 1423, 'A times': 13259, 'no prior': 22, 'continuations': 6681, 'events': 1308, 'old events': 959, 'competitors past last mark': 974, 'entries at original events': 113384, 'entries': 128542, 'over horizon': 93}
+
+Original waits: 959 events, 959 original, 100565 entries
+baseline, restart, shift, any click: -3.86886327 -3.80436197 -3.87027976 -3.82386951
+restart: gain +0.06450131, equal day +0.06673647, original +0.06450131, win/tie/loss 317/10/632, worst sw078a line 1425 -0.58316997
+shift: gain -0.00141649, equal day -0.00267646, original -0.00141649, win/tie/loss 334/10/615, worst sw100b line 2981 -0.04259926
+click: gain +0.04499376, equal day +0.04437460, original +0.04499376, win/tie/loss 371/10/578, worst sw100b line 3009 -0.62211060
+
+Every B click: 1308 events, 959 original, 128542 entries
+baseline, restart, shift, any click: -3.98869174 -3.90743498 -3.98951160 -3.92837639
+restart: gain +0.08125676, equal day +0.08435667, original +0.08815386, win/tie/loss 434/0/874, worst sw115b line 3463 -0.69225661
+shift: gain -0.00081986, equal day -0.00209565, original -0.00044046, win/tie/loss 298/0/1010, worst sw090b line 2518 -0.05191549
+click: gain +0.06031534, equal day +0.05699423, original +0.06690220, win/tie/loss 488/0/820, worst sw078a line 1308 -0.74453748
+added events alone +0.06230453
+restart exposure at observed event, equal-weights expected: 317 136.0433
+date events old exposed restart shift any_click
+2014-04-16 76 73 14 +0.0954277 -0.0018081 +0.0651629
+2014-04-24 24 23 0 -0.0802767 +0.0017941 -0.1663319
+2014-04-29 102 2 6 -0.0354655 +0.0016623 -0.0319374
+2015-03-02 386 378 128 +0.1078402 -0.0004544 +0.0945143
+2015-03-19 92 60 20 +0.0667717 +0.0015735 +0.0311998
+2015-03-26 187 184 37 +0.0502644 +0.0011490 +0.0353471
+2015-03-31 164 59 31 +0.0759431 -0.0045538 +0.0438146
+2015-04-01 101 21 32 +0.1352822 -0.0038575 +0.1309825
+2015-04-07 13 13 7 +0.2297467 -0.0113433 +0.2250020
+2015-04-10 74 67 19 +0.1091283 +0.0015602 +0.0534792
+2016-04-12 42 40 10 +0.1069857 -0.0017948 +0.0691427
+2016-04-24 6 6 1 +0.0337006 -0.0125060 -0.0131380
+2016-05-12 26 18 5 +0.1132776 -0.0001418 +0.1085609
+2016-05-13 15 15 7 +0.1723673 -0.0006186 +0.1521205
+competitor bounds at original events: +0.03786501 +0.10464381
+competitor bounds at all events: -0.03476283 +0.12854729
+min varying competitors and added events -0.06491958, keeping 235 extras
+max varying competitors and added events +0.15836191, keeping 92 extras
+require scored waits, all events: +0.05451081 +0.09163395
+require scored waits, restore by tag: +0.02910279 +0.10820081 min n 1114 restored ['sw078c', 'sw091b', 'sw106b', 'sw119a', 'sw119b']
+date gains positive: 12 of 14
+
+Original waits: 581 events, 581 original, 24813 entries
+baseline, restart, shift, any click: -3.10145368 -3.05466780 -3.10519862 -3.07567148
+restart: gain +0.04678588, equal day +0.06148043, original +0.04678588, win/tie/loss 187/10/384, worst sw100b line 3009 -0.55941347
+shift: gain -0.00374494, equal day -0.00589063, original -0.00374494, win/tie/loss 152/10/419, worst sw100b line 2981 -0.07952896
+click: gain +0.02578220, equal day +0.03706193, original +0.02578220, win/tie/loss 198/10/373, worst sw100b line 3009 -0.56763936
+
+Every B click: 922 events, 581 original, 45745 entries
+baseline, restart, shift, any click: -3.50093540 -3.43113669 -3.50292171 -3.45632569
+restart: gain +0.06979872, equal day +0.08015192, original +0.07511878, win/tie/loss 301/0/621, worst sw115b line 3463 -0.70776049
+shift: gain -0.00198631, equal day -0.00358162, original -0.00096669, win/tie/loss 241/0/681, worst sw090b line 2518 -0.08356269
+click: gain +0.04460972, equal day +0.05101048, original +0.05030593, win/tie/loss 305/0/617, worst sw078a line 1308 -0.74604785
+added events alone +0.06073432
+restart exposure at observed event, equal-weights expected: 189 80.5030
+date events old exposed restart shift any_click
+2014-04-16 76 73 14 +0.0978371 -0.0030520 +0.0659715
+2014-04-24 24 23 0 -0.0981137 +0.0024699 -0.1638516
+2014-04-29 102 2 6 -0.0286928 +0.0022421 -0.0318759
+2015-03-19 92 60 20 +0.0597969 +0.0019932 +0.0293652
+2015-03-26 187 184 37 +0.0493902 +0.0014319 +0.0374290
+2015-03-31 164 59 31 +0.0793131 -0.0079009 +0.0440353
+2015-04-01 101 21 32 +0.1322924 -0.0062199 +0.1204153
+2015-04-07 13 13 7 +0.2318909 -0.0161820 +0.2133634
+2015-04-10 74 67 19 +0.1084114 +0.0006155 +0.0537270
+2016-04-12 42 40 10 +0.1066089 -0.0028894 +0.0665202
+2016-04-24 6 6 1 +0.0225740 -0.0179119 -0.0154482
+2016-05-12 26 18 5 +0.1121794 -0.0003235 +0.1011456
+2016-05-13 15 15 7 +0.1684870 -0.0008340 +0.1423397
+competitor bounds at original events: +0.00623428 +0.10160672
+competitor bounds at all events: -0.08457868 +0.13631019
+min varying competitors and added events -0.13435849, keeping 201 extras
+max varying competitors and added events +0.18358240, keeping 82 extras
+require scored waits, all events: +0.04031689 +0.08410995
+require scored waits, restore by tag: -0.00066448 +0.10697043 min n 690 restored ['sw078c', 'sw106b', 'sw119a', 'sw119b']
+date gains positive: 11 of 13
+
+First labels ['sw061b', 'sw078a', 'sw085a', 'sw090a', 'sw091a', 'sw097a', 'sw100a', 'sw103a', 'sw106a', 'sw114a', 'sw115b', 'sw119a', 'sw133a', 'sw134a']
+
+One tag per date: 1041 events, 825 original, 121953 entries
+baseline, restart, shift, any click: -4.24209576 -4.15207134 -4.24275207 -4.17292316
+restart: gain +0.09002443, equal day +0.10176392, original +0.08917492, win/tie/loss 350/0/691, worst sw115b line 3463 -0.70153893
+shift: gain -0.00065631, equal day -0.00193520, original -0.00062043, win/tie/loss 217/0/824, worst sw091a line 2656 -0.03926060
+click: gain +0.06917260, equal day +0.07455909, original +0.06933980, win/tie/loss 401/0/640, worst sw078a line 1308 -0.76974643
+{'deleted A rows': 154, 'B rows': 1423, 'B times': 8104, 'B starts': 1423, 'A times': 12276, 'no prior': 22, 'continuations': 6681, 'events': 1308, 'old events': 959, 'competitors past last mark': 974, 'entries at original events': 113384, 'entries': 128542, 'over horizon': 93}
+
+Remove A rows with shared clicks: 1308 events, 959 original, 128542 entries
+baseline, restart, shift, any click: -3.98968982 -3.94570801 -3.99049982 -3.96038796
+restart: gain +0.04398182, equal day +0.05062066, original +0.05270246, win/tie/loss 386/0/922, worst sw115b line 3463 -0.51815775
+shift: gain -0.00080999, equal day -0.00108994, original -0.00027332, win/tie/loss 434/0/874, worst sw090b line 2364 -0.03032668
+click: gain +0.02930186, equal day +0.03124621, original +0.03648664, win/tie/loss 440/0/868, worst sw078a line 1308 -0.53853866
+Decision: pass
+
+Post hoc, one censoring time per unscored wait
+{'B rows': 1423, 'B times': 8104, 'B starts': 1423, 'A times': 13259, 'no prior': 22, 'continuations': 6681, 'events': 1308, 'old events': 959, 'competitors past last mark': 974, 'entries at original events': 113384, 'entries': 128542, 'over horizon': 93}
+events 1308 lower bound and feasible gain
+all events +0.05639449 +0.05881205
+restore by tag +0.03211263 +0.03698454
+events 922 lower bound and feasible gain
+all events +0.04295846 +0.04635225
+restore by tag +0.00362403 +0.01117596

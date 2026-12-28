@@ -1,0 +1,28 @@
+dep01_s1    S1        loud hours  189, far from known sound  100, far from closed hours   93, two days apart  19
+dep02_s1    S1        loud hours  120, far from known sound   61, far from closed hours   53, two days apart  19
+dep01_s3    S3        loud hours  282, far from known sound  187, far from closed hours  178, two days apart  28
+dep02_s3    S3        loud hours  233, far from known sound  176, far from closed hours  164, two days apart  35
+dep01_s6    S6        loud hours  516, far from known sound    9, far from closed hours    9, two days apart   4
+dep02_s6    S6        loud hours  324, far from known sound  169, far from closed hours  150, two days apart  22
+dep03_s6    S6        loud hours  428, far from known sound  174, far from closed hours  163, two days apart  19
+dep04_s6    S6        loud hours  256, far from known sound  126, far from closed hours  112, two days apart  25
+dep01_s7    S7        loud hours   32, far from known sound   12, far from closed hours   12, two days apart   8
+dep02_s7    S7        loud hours   27, far from known sound   19, far from closed hours   18, two days apart  14
+dep03_s7    S7        loud hours   45, far from known sound   26, far from closed hours   26, two days apart  13
+dep04_s7    S7        loud hours   43, far from known sound   40, far from closed hours   37, two days apart  13
+dep02_s9_2  S9        loud hours  514, far from known sound  257, far from closed hours  246, two days apart  40
+dep03_s1    S1 moved  loud hours  208, far from known sound   77, far from closed hours   71, two days apart  21
+dep03_s3    S3 moved  loud hours  235, far from known sound  130, far from closed hours  124, two days apart  25
+dep04_s3    S3 moved  loud hours  305, far from known sound  109, far from closed hours  102, two days apart  22
+dep03_s9    S9 moved  loud hours  256, far from known sound  152, far from closed hours  145, two days apart  30
+dep04_s9    S9 moved  loud hours  144, far from known sound   97, far from closed hours   95, two days apart  20
+S1: 28 hours, dep01_s1 14, dep02_s1 14
+S3: 28 hours, dep01_s3 14, dep02_s3 14
+S6: 28 hours, dep01_s6 4, dep02_s6 8, dep03_s6 8, dep04_s6 8
+S7: 28 hours, dep01_s7 7, dep02_s7 7, dep03_s7 7, dep04_s7 7
+S9: 28 hours, dep02_s9_2 28
+S1 moved: 21 hours, dep03_s1 21
+S3 moved: 28 hours, dep03_s3 14, dep04_s3 14
+S9 moved: 28 hours, dep03_s9 14, dep04_s9 14
+SHA-256 of the closed list: 3ccec15968e598d96da210c5ae455f6ad0903cef5310cda3d3c1e4315aebfff9
+217 hours, 276 GB

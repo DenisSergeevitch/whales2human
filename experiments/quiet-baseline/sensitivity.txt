@@ -1,0 +1,22 @@
+2022 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2023 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2024 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+fixed 2023 weights, order learned last earlier neither
+negative expectations at control times 3473 10577 11637 0 of 39252
+control MSE with floor 258.475751 356.661571 434.691469 277.106413
+earlier controls only 906 cases, control MSE 290.210602 433.516835 554.083898 306.558080
+original / floor at zero cases 906 weeks 53
+original change % -5.310189 -8.421689 -3.222900 -4.416758 learned interval -15.262438 4.264251
+floor at zero change % -5.811880 -14.481043 -11.754521 -4.416758 learned interval -15.828141 3.796646
+difference in learned percentage points, second minus first -0.501691 -0.851273 -0.239354
+same state and within ranges cases 699 weeks 49
+same state and within ranges change % -2.782177 23.088876 31.168035 -12.700114 learned interval -15.724415 9.715088
+same subset / earlier references only cases 753 weeks 52
+same subset change % -7.479313 -11.153371 -3.704629 -6.588639 learned interval -16.831945 1.754749
+earlier references only change % -10.216400 -11.939709 -7.548104 -9.942095 learned interval -19.350617 -1.198455
+difference in learned percentage points, second minus first -2.737087 -7.231918 1.744573
+placebo eligibility [('guard', 76), ('kept', 744), ('no pair', 30), ('other bout', 56)]
+before / after cases 744 weeks 52
+before change % 6.102328 8.264061 8.135483 5.054961 learned interval -6.314726 19.284853
+after change % -6.429122 -10.862574 -1.889059 -5.331705 learned interval -16.171995 2.891290
+difference in learned percentage points, second minus first -12.531450 -29.962684 3.764377

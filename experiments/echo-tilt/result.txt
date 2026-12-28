@@ -1,0 +1,20 @@
+day candidates after_timing_and_wear after_pose
+119 37 37 32
+090 8 3 1
+091 6 6 6
+spectra 406 shared links 39 of 461 flagged 0 one endpoint removed per link
+control smooth mean absolute dB 0.00000000 0.00000000 0.00000000
+control varying mean absolute dB 2.96979410 0.00000000 2.71301053
+aliases verified at 512-d and d+512 samples, sample rate 120000 Hz
+methods smooth copy sham cells MAE_dB/sign_percent
+119 32 3.074317/90.625 3.119417/78.125 3.298995/84.375 near-delay counts 1 to 256 median 3.0 multiple 608/672, all 256 7
+090 1 4.532990/100.000 5.850921/100.000 6.213493/100.000 near-delay counts 1 to 13 median 3.0 multiple 15/20, all 256 0
+091 6 3.665813/83.333 3.498829/66.667 3.480210/83.333 near-delay counts 1 to 16 median 2.0 multiple 87/120, all 256 0
+predicted flips on 13 reversed 12 9 9
+predicted flips on 26 others 2 5 7
+all near-delay counts 1 to 256 median 3.0 multiple 710/812, all 256 7
+omit None 3.757707/91.319 4.156389/81.597 4.330899/89.236
+omit 119 4.099401/91.667 4.674875/83.333 4.846851/91.667
+omit 090 3.370065/86.979 3.309123/72.396 3.389603/83.854
+omit 091 3.803653/95.312 4.485169/89.062 4.756244/92.188
+copy advantage False

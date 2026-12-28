@@ -173,6 +173,14 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 
 [PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
 
+## Recovery after a recent own call, 27 December 2026
+
+[The recovery audit](../../experiments/roll-return/README.md) matched the recent calling and movement of the wearer in the six dates above. Of 31 matched comparisons, only one followed recent own calls on both sides. Adding .024 saved the same .024 of absolute error before and after the marks in that pair. The role of recovery remains unresolved.
+
+## Posture windows counted once, 27 December 2026
+
+[#3767](https://github.com/DenisSergeevitch/whales2human/pull/3767) [rebuilt 31 comparisons](../../experiments/posture-once/README.md) from [#3721](https://github.com/DenisSergeevitch/whales2human/pull/3721). At most six pairs fit without sharing measured movement. Adding .024 after 1+1+3 helped against prior posture in every largest set. In six of 18 sets it helped just as much before the sound, and in two it helped more before. The prediction below stays open.
+
 ## What would settle the lead
 
 New tags with labelled callers. The prediction: in the five seconds after a 1+1+3 coda the listener's belly-down share is higher than after the other codas of the

@@ -76,6 +76,8 @@ So we read all 189 recordings again with both mended and changed nothing else. T
 
 At flat angles no place known as rock sends back anything near 0.9. They have only nine such samples, so this is thin. Rough rock may scatter the sound, or the rock found a few kilometres away does not reach the microphone. Either way, **how weak the copy is does not name the ground.** What is left for the Gulf is which way up the copy is. That fits mud, but by our own table sand would turn a copy over as well, near 14 degrees.
 
+**Added on 27 December 2026:** the height of the first return is not a good number for a place. [T-3821](../../discoveries/two-numbers.md) asked for two others in 217 more hours of the Gulf: all that comes back within 2.2 ms, and the share of it that comes late. Both are alike on other days, though two of eight places carry that. The first return alone is not shown to be (chance .05).
+
 ## Every sample of the Gulf has a reason
 
 ![Nine panels with every sample. In the seven places of the Gulf black dots lie on a blue line that starts upside down and turns over between 13 and 19 degrees. Rings and grey dots are scattered on both sides of zero. Seven orange diamonds in the Gulf and four beside islands lie off the line](../../experiments/seabed-copy/places_mended.png)
@@ -98,6 +100,7 @@ At flat angles no place known as rock sends back anything near 0.9. They have on
 - **A program that finds what is not there.** Where nothing can come from the bottom it finds a line for 5% of 368 whales, before that for 40%.
 - **One program.** A [second one](../../experiments/seabed-copy/second_program_mended.txt) confirms the flat part in the Gulf, 105 of 139 upside down. It does not confirm the steep part, 19 the right way up and 12 upside down.
 - **Rules made while looking.** The way to measure was found on this same sound. So heights that lie near a curve prove nothing. Only the maps were a blind test.
+- **The island microphones hang higher than we took them** *(added on 27 December 2026)*. We took 10 m at every island but Pearl and Hermes B, as listed. The echoes say about 14.5 m everywhere ([T-3987](rocky-islands.md)). So the angles given here for the other islands are too steep, and echoes later than 13.3 ms were not looked for. This page has not been counted again with it.
 - **Ground that changes over a short way.** Samples and photos at the islands lie 2 to 12 km from the microphone. A slope can be lava here and sand a few hundred metres on. So a wrong word may be the fault of the sound or of the sample.
 
 [More on each](../../experiments/seabed-copy/details.md#what-else-could-explain-it), with how fast sound is in the mud and what comes back from [below the sea floor](../../experiments/seabed-copy/details.md#the-mud-in-numbers).

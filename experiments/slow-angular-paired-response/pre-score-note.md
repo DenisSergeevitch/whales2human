@@ -1,0 +1,3 @@
+# Pre-score clarification (2026-12-27)
+
+The frozen sensitivity screen `P starts strictly after end+.5s` cannot be satisfied with the primary issue time (10–15s after end and P is 30s long). It is retained as a structurally impossible check, not an empirical failure. Before decoding/scoring the CSV rows, add a separate no-vote sensitivity with issue `i=floor((end+35)/5)+1` (35–40s after end), the same P/F/Q/R definitions, >=7 clicks, scatter<.05, angular gap>=45°, and P starts strictly after end+.5s. It tests a later forecast when both P and F avoid the immediate marked-bout mask, not the same target time. No primary rule changed. The nine input SHA-256 values were checked and match the plan. No outcomes inspected.

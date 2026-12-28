@@ -1,0 +1,13 @@
+104063 recordings, 12 deployments
+station | shots found, 8 or more: by day, in the evening | no shots in it and the hour before, a whale in 3 minutes or more:
+        |                                              | recordings by day, evening | days by day, evening | weeks by day, evening, both
+stn13   |  31.3%  33.6% |   882   343 |  103   64 |   39   36   31
+stn14   |  42.3%  37.2% |   223    85 |   26   18 |   17   16   12
+stn15   |  58.3%  59.4% |   481   302 |   73   57 |   33   29   22
+stn16   |  37.7%  36.3% |  1365   711 |  160  109 |   47   43   41
+stn17   |  33.1%  37.4% |  2300  1521 |  226  185 |   50   49   49
+stn19   |  63.7%  64.8% |  1145   931 |  140  114 |   40   34   33
+all     |  45.2%  46.4% |  6396  3893 |  728  547 |  226  207  188
+16359 such recordings at any hour, in 256 weeks of a recorder
+without asking about the hour before: 7831 by day, 4897 in the evening
+recordings with shots, all peaks kept and a whale in 3 minutes or more, for the company: 5562 by day, 3994 in the evening

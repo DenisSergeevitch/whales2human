@@ -1,0 +1,3 @@
+# Invert the free-bearing check
+
+After seeing the coarse grid and nearest-pressure results, compute the largest possible simultaneous separation at each mark in the outer ball of radius target + 1.605 m centered on d. Intersect with the vertical strip from either the nearest pressure readings (replicate depth.py) or all retained readings (free.py). The farthest point is along d from the origin if allowed. Otherwise clamp its height to the feasible strip and extend horizontally in the direction of d to the ball boundary. Compare 4 and 8.28 m. Take the smallest upper bound across all marks and repeat omitting each whole credited series. Check fixed +x and both signs. This post hoc diagnostic allows free motion between marks.

@@ -1,5 +1,12 @@
 # T-442 · Does a feeding buzz help more at similar depths?
 
+**27 December 2026 follow-up.** The figures below use the original marks.
+[Restoring the 257 lost minutes](../../experiments/buzz-search-state/README.md)
+on the test pairs alone reverses the comparison with B's own history.
+With training and test corrected, the cue saves .000989 over both
+histories, below .001. On earlier tags after a full minute of search clicks,
+the only pair beating B alone had two starts in 22 forecasts. The rule stays retired.
+
 **Weighting one whale's buzz by the depth gap gave no reliable gain
 over the second whale's own history.** On held-out pairs, using both
 histories increased average error. The buzz adjustment recovered a

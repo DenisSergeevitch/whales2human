@@ -1,0 +1,44 @@
+===== even 841
+own found 467 of 841 | clicks in a found train: 1: 0 2-3: 4 4-6: 16 7+: 447
+   score>=3.6 regardless of direction 0.782
+turned found 572 of 5624 | clicks in a found train: 1: 1 2-3: 25 4-6: 51 7+: 495
+   score>=3.6 regardless of direction 0.172
+clicks within 6 degrees of the mean direction in the minute before, own: {0: 411, 1: 149, 2: 112, 3: 72, 4: 23, 5: 14, 6: 7, 7: 4, 8: 6, 9: 3, 10: 5, 11: 4, 12: 2, 13: 3, 14: 3, 16: 5, 19: 2, 20: 1, 21: 1, 22: 1, 23: 1, 24: 2, 28: 2, 29: 1, 31: 1, 32: 1, 34: 1, 36: 1, 45: 1, 46: 1, 69: 1}
+   with 0 own 0.431 411 turned 0.098 5512
+   with 1 own 0.638 149 turned 0.231 65
+   with 2 own 0.688 112 turned 0.393 28
+   with 3 own 0.736 72 turned 0.368 19
+   with >3 own 0.67 97
+   false finds if turned directions had as many clicks before as the own ones: 0.215 corrected share 0.433
+   turn 45 756 0.097;   turn 90 816 0.116;   turn 135 833 0.092;   turn 180 824 0.096;   turn 225 821 0.089;   turn 270 814 0.118;   turn 315 760 0.104;
+   found and 4 clicks: own 0.551 turned 0.097 corrected 0.502
+   found and 7 clicks: own 0.532 turned 0.088 corrected 0.486
+not read: {'notfound': 270, 'few': 53, 'loudfew': 0, 'late': 39} x nan 0 x>4.5 64
+   x histogram [44, 39, 29, 131, 111, 19, 15, 6, 8, 4, 1, 2, 3, 0, 2, 1, 0, 0]
+   score with none table clicks in the minute before 0.353 another -0.17 150
+   score with some table clicks in the minute before 0.287 another -0.152 265
+   score -1 83 median weight of last faint / first loud clicks 2.24 3.73
+   score 0 120 median weight of last faint / first loud clicks 2.01 3.65
+   score 1 212 median weight of last faint / first loud clicks 2.35 3.77
+===== odd 431
+own found 240 of 431 | clicks in a found train: 1: 0 2-3: 2 4-6: 4 7+: 234
+   score>=3.6 regardless of direction 0.722
+turned found 307 of 2912 | clicks in a found train: 1: 0 2-3: 11 4-6: 22 7+: 274
+   score>=3.6 regardless of direction 0.178
+clicks within 6 degrees of the mean direction in the minute before, own: {0: 216, 1: 94, 2: 61, 3: 37, 4: 4, 5: 3, 6: 5, 7: 1, 8: 1, 9: 1, 11: 1, 14: 1, 21: 1, 27: 2, 34: 1, 37: 1, 56: 1}
+   with 0 own 0.417 216 turned 0.1 2860
+   with 1 own 0.67 94 turned 0.48 25
+   with 2 own 0.787 61 turned 0.263 19
+   with 3 own 0.622 37 turned 0.625 8
+   with >3 own 0.696 23
+   false finds if turned directions had as many clicks before as the own ones: 0.279 corrected share 0.385
+   turn 45 405 0.114;   turn 90 413 0.143;   turn 135 423 0.083;   turn 180 425 0.106;   turn 225 428 0.093;   turn 270 413 0.111;   turn 315 405 0.089;
+   found and 4 clicks: own 0.552 turned 0.102 corrected 0.502
+   found and 7 clicks: own 0.543 turned 0.094 corrected 0.495
+not read: {'notfound': 115, 'few': 41, 'loudfew': 1, 'late': 7} x nan 0 x>4.5 34
+   x histogram [27, 26, 22, 71, 60, 7, 4, 7, 3, 2, 0, 1, 1, 1, 0, 0, 0, 1]
+   score with none table clicks in the minute before 0.395 another -0.196 81
+   score with some table clicks in the minute before 0.243 another -0.174 152
+   score -1 53 median weight of last faint / first loud clicks 1.85 3.77
+   score 0 58 median weight of last faint / first loud clicks 2.11 3.69
+   score 1 122 median weight of last faint / first loud clicks 2.09 3.96

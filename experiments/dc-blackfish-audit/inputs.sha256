@@ -1,0 +1,13 @@
+# Pinned upstream inputs for experiments/dc-blackfish-audit
+# Format: <sha256>  <relative_filename>
+# Raw upstream archives (never redistributed in this repository; a compact credited CC BY 4.0 extract of S2648R is committed in extract/):
+# - S160W (Wensveen et al. 2025, MPB 214:117742): Supplementary_data.Rdata
+# - S2648R (Burslem, Miller & Isojunno 2026, OSF g698z): experiment_clean.RData, mtabs.rd, dtabs.rd
+# - S429C (Marques et al. 2024, SpermWhaleCueRates f35af43): clall.txt
+# - S148M (Isojunno et al. 2020, St Andrews 10.17630/73a5ddb2-78b0-4e99-a56b-6fc6c48e8a7b): Manuscript_mtab_etab.Rd
+aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8  Supplementary_data.Rdata
+22da2fa0fb7addd25370766265a278a475922f5265cd5bf8181d16ace4602bd9  experiment_clean.RData
+d400813cf6e4485c13ea6d9cfe15bb9f378a61cecac0a6ea0d19752641bfb0fe  mtabs.rd
+8deb27c094070102bb224ca5d22990631bbb46f07fdc3ff39b21dfd85589771f  dtabs.rd
+266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2  clall.txt
+966fe64865e55ed970cfd2e1cc54f271b9daa00dc8ae6b5764fcb9c5e06860bb  Manuscript_mtab_etab.Rd

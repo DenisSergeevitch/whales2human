@@ -1,0 +1,88 @@
+Literal, both bearings, both intervals: 595 595 595
+T-2991 two minutes with spacing: 311
+AMAR384 omitted dates by (sign, turn): [((1, -94), 64), ((1, -93), 1)]
+AMAR705 omitted dates by (sign, turn): [((1, -7), 7), ((1, -5), 1), ((1, -4), 35)]
+6 deg, rotation 0: 261 candidates among literal rows, 261 with depth/pace, 192 different
+All: 93 of 595 in 77 files, 28 dates, partner wins/ties/losses 62/0/31
+  median absolute log ratio, number/link 0.12365/0.06644
+  weakest win share omitting one date 0.6477
+AMAR384: 49 of 358 in 41 files, 16 dates, partner wins/ties/losses 34/0/15
+  median absolute log ratio, number/link 0.12864/0.07974
+  weakest win share omitting one date 0.6591
+AMAR705: 44 of 237 in 36 files, 12 dates, partner wins/ties/losses 28/0/16
+  median absolute log ratio, number/link 0.10463/0.05851
+  weakest win share omitting one date 0.6098
+  T-2991 conflicts with two minutes by number: 59
+  systematic by plan: True
+  examples (file, far, scan, literal/partner deg, far/literal/partner pace)
+    AMAR384.20181125T020618Z 3 1 50.92 0.84 0.6128 0.6643 0.6504
+    AMAR384.20181125T050618Z 1 0 154.78 1.69 0.6379 0.6594 0.6553
+    AMAR384.20181125T052618Z 3 0 131.91 0.56 0.6399 0.7393 0.6387
+3 deg, rotation 0: 278 candidates among literal rows, 278 with depth/pace, 201 different
+All: 88 of 595 in 74 files, 26 dates, partner wins/ties/losses 57/0/31
+  median absolute log ratio, number/link 0.12815/0.06982
+  weakest win share omitting one date 0.6220
+AMAR384: 47 of 358 in 41 files, 15 dates, partner wins/ties/losses 32/0/15
+  median absolute log ratio, number/link 0.13224/0.08643
+  weakest win share omitting one date 0.6341
+AMAR705: 41 of 237 in 33 files, 11 dates, partner wins/ties/losses 25/0/16
+  median absolute log ratio, number/link 0.10298/0.06247
+  weakest win share omitting one date 0.5625
+  T-2991 conflicts with two minutes by number: 58
+10 deg, rotation 0: 192 candidates among literal rows, 192 with depth/pace, 136 different
+All: 70 of 595 in 61 files, 27 dates, partner wins/ties/losses 49/0/21
+  median absolute log ratio, number/link 0.12884/0.06470
+  weakest win share omitting one date 0.6818
+AMAR384: 37 of 358 in 33 files, 15 dates, partner wins/ties/losses 27/0/10
+  median absolute log ratio, number/link 0.14439/0.06608
+  weakest win share omitting one date 0.6970
+AMAR705: 33 of 237 in 28 files, 12 dates, partner wins/ties/losses 22/0/11
+  median absolute log ratio, number/link 0.10627/0.04681
+  weakest win share omitting one date 0.6452
+  T-2991 conflicts with two minutes by number: 40
+6 deg, rotation 90: 17 candidates among literal rows, 17 with depth/pace, 12 different
+All: 6 of 595 in 6 files, 4 dates, partner wins/ties/losses 3/0/3
+  median absolute log ratio, number/link 0.13829/0.07209
+  weakest win share omitting one date 0.4000
+AMAR384: 4 of 358 in 4 files, 3 dates, partner wins/ties/losses 3/0/1
+  median absolute log ratio, number/link 0.11736/0.03273
+  weakest win share omitting one date 0.6667
+AMAR705: 2 of 237 in 2 files, 1 dates, partner wins/ties/losses 0/0/2
+  median absolute log ratio, number/link 0.27716/0.38684
+  T-2991 conflicts with two minutes by number: 5
+T-1978 by number
+  pooled, 595 rows, 358 files, 51 dates
+    fixed roster extrema [-0.364975, -0.142842]
+    r -0.244592 (-0.362498, -0.089118), undefined 0
+  within, 404 rows, 167 files, 38 dates
+    fixed roster extrema [-0.642298, +0.613854]
+    r +0.038461 (-0.137761, +0.221547), undefined 0
+Bearing, all links
+  pooled, 342 rows, 255 files, 48 dates
+    r -0.287328 (-0.409736, -0.132653), undefined 0
+  within, 158 rows, 71 files, 26 dates
+    r +0.047451 (-0.191260, +0.200976), undefined 0
+Bearing and pace ratio at most 1.02
+  pooled, 71 rows, 65 files, 27 dates
+    r -0.358886 (-0.549458, -0.146934), undefined 0
+  within, 12 rows, 6 files, 6 dates
+    r +0.240949 (-0.863086, +0.800422), undefined 0
+Same far tracks
+  pooled, 261 rows, 201 files, 42 dates
+    by number -0.278242 (-0.418794, -0.099565), undefined 0
+    by bearing -0.344197 (-0.476853, -0.183981), undefined 0
+    change -0.065956 (-0.169554, +0.041170), undefined 0
+  within, 111 rows, 51 files, 23 dates
+    by number -0.121879 (-0.452982, +0.180945), undefined 0
+    by bearing +0.019372 (-0.248066, +0.255718), undefined 0
+    change +0.141251 (-0.312821, +0.630187), undefined 0
+T-2559, same scan track
+  pooled, 1003 rows, 499 files, 68 dates
+    r -0.250304 (-0.321777, -0.146890), undefined 0
+  within, 764 rows, 260 files, 50 dates
+    r -0.093777 (-0.174658, -0.016864), undefined 0
+T-2559, same scan track, files also used by T-1978
+  pooled, 535 rows, 234 files, 42 dates
+    r -0.288034 (-0.385492, -0.154377), undefined 0
+  within, 451 rows, 150 files, 36 dates
+    r -0.082862 (-0.221436, +0.028358), undefined 0

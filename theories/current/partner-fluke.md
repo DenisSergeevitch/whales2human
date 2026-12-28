@@ -4,6 +4,8 @@
 
 **Short answer: inconclusive.** We could test only **5** calls whose pulse interval was consistent with the partner's while the listener rested near the surface. The plan required 15, and all three threshold crossings came from one listener on one day. In all 5, the caller was already swimming. The test cannot separate a cue from a departure both whales had already begun.
 
+**[Return to cycling audit](../failed/glide-return.md).** The three crossings reproduce. All five windows had repeated motion on two sensors before the first click. At any depth only one low-motion episode had an earlier comparison, with a repeat in both windows.
+
 ## Why this test
 
 [T01](dive-intention.md) asks for a listener whose behaviour was recorded before the call. On four days in 2014 and 2015, two whales of one family wore tags at the same time. A call by one of them is recorded on both tags. The [voice marker audit](https://github.com/DenisSergeevitch/whales2human/pull/71) showed that the wearer label can credit the wrong whale. Here a call counts as the partner's only if its pulse interval on the listener's tag matches the caller's own voice.

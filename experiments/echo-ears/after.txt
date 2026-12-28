@@ -1,0 +1,349 @@
+$ python3 after.py several
+25 March 2002, microphones A, B, C, E, F: 4 whales, looked for down to a score of 40 (the plan stops at 400)
+  whale 1: score 7185, 14 to 1060 s, 68 lines (A 5, B 17, C 17, E 22, F 7), 1183 clicks, 7865 arrivals within 4 ms, middle miss 0.8 ms, depth 603 to 664 m, 1.02 m/s on the straight line, course 157 degrees from the east axis, 80 s or more from the middle of one line to the next: never
+  whale 2: score 3240, 64 to 1180 s, 48 lines (A 22, B 2, C 7, E 7, F 10), 1546 clicks, 3983 arrivals within 4 ms, middle miss 1.1 ms, depth 756 to 1107 m, 0.94 m/s on the straight line, course 148 degrees from the east axis, 80 s or more from the middle of one line to the next: 293.5 to 380.0 s, 643.5 to 763.5 s
+  whale 3: score 2523, 14 to 1084 s, 44 lines (A 20, B 2, C 1, E 8, F 13), 1060 clicks, 3548 arrivals within 4 ms, middle miss 0.8 ms, depth 660 to 829 m, 0.96 m/s on the straight line, course 139 degrees from the east axis, 80 s or more from the middle of one line to the next: 93.5 to 203.5 s, 233.5 to 323.5 s, 595.0 to 678.5 s
+  whale 4: score 715, 15 to 540 s, 16 lines (A 8, B 0, C 1, E 0, F 7), 485 clicks, 1594 arrivals within 4 ms, middle miss 1.0 ms, depth 654 to 715 m, 1.36 m/s on the straight line, course 126 degrees from the east axis, 80 s or more from the middle of one line to the next: 158.5 to 258.5 s, 258.5 to 348.5 s
+  whales 1 and 2: 4807 to 5172 m apart
+  whales 1 and 3: 3568 to 4007 m apart
+  whales 1 and 4: 3961 to 4124 m apart
+  whales 2 and 3: 1141 to 1662 m apart
+  whales 2 and 4: 845 to 1049 m apart
+  whales 3 and 4: 936 to 1279 m apart
+  shared course as in T-1254, the three heard for ten minutes or more: mean cosine +0.976, random courses reach it with p = 0.0066
+  shared course as in T-1254, all: mean cosine +0.949, random courses reach it with p = 0.0021
+  peaks that meet two or more other ears of a whale: A 2960 of 4327, B 1624 of 1806, C 2040 of 2298, E 2451 of 2964, F 2406 of 2980
+
+25 March: 234 lines of echoes, 199 are the surface echo of a whale at its place, 35 are not: 7 a click of another whale, 20 an echo read beside its top, 6 the whale's next click, 2 unknown
+
+the test, second put back: 83 lines of echoes, 77 are the surface echo of a whale at its place, 6 are not: 3 the whale's next click, 3 unknown
+    25 March | A | 78 | 582 | 78 | 2 | 596 | 799 | 780 | nothing known 63; whale 3 straight 4; whale 4 straight 3 | whale 2 echo 46; nothing known 8; a click of another whale 7 | an echo read beside its top
+    25 March | A | 94 | 384 | 54 | 3 | 397 | 699 | 676 | whale 3 straight 53; whale 4 straight 1 | nothing known 30; a click of another whale 16; whale 3 echo 5 | an echo read beside its top
+    25 March | A | 264 | 421 | 35 | 3 | 458 | 809 | 746 | whale 3 straight 15; nothing known 13; whale 4 straight 3 | nothing known 24; a click of another whale 7; the same click's echo 1 | an echo read beside its top
+    25 March | A | 294 | 438 | 41 | 3 | 501 | 885 | 777 | nothing known 31; whale 2 straight 3; whale 1 straight 2 | nothing known 29; a click of another whale 4; whale 1 echo 4 | unknown
+    25 March | A | 734 | 902 | 31 | 2 | 927 | 1035 | 1005 | nothing known 22; whale 3 straight 7; whale 1 echo 1 | nothing known 22; a click of another whale 4; whale 1 straight 3 | an echo read beside its top
+    25 March | A | 894 | 246 | 41 | 1 | 163 |  |  | whale 2 straight 18; whale 1 straight 8; nothing known 4 | a click of another whale 17; the whale's next click 15; nothing known 5 | a click of another whale
+    25 March | A | 948 | 906 | 155 | 2 | 925 | 1099 | 1075 | whale 2 straight 137; whale 3 straight 11; whale 1 straight 3 | nothing known 65; the same click's echo 58; a click of another whale 22 | an echo read beside its top
+    25 March | A | 1008 | 764 | 26 | 2 | 886 |  |  | whale 2 straight 12; whale 2 echo 8; nothing known 3 | the whale's next click 12; a click of another whale 10; nothing known 2 | the whale's next click
+    25 March | A | 1034 | 896 | 34 | 2 | 879 | 1038 | 1060 | whale 2 straight 26; nothing known 2; whale 1 straight 2 | the same click's echo 23; a click of another whale 4; the whale's next click 3 | an echo read beside its top
+    25 March | A | 1038 | 1420 | 25 | 2 | 877 |  |  | whale 2 straight 14; whale 2 echo 5; whale 3 straight 3 | the whale's next click 16; a click of another whale 8; whale 3 straight 1 | the whale's next click
+    25 March | A | 1084 | 618 | 20 | 3 | 407 |  |  | whale 2 straight 12; whale 2 echo 7; whale 3 straight 1 | the whale's next click 17; a click of another whale 3 | the whale's next click
+    25 March | A | 1128 | 1505 | 19 | 2 | 856 |  |  | whale 2 straight 9; nothing known 5; whale 2 echo 5 | the whale's next click 14; whale 2 straight 3; whale 2 echo 2 | the whale's next click
+    25 March | B | 68 | 168 | 15 | 3 | 145 | 709 | 790 | whale 3 straight 9; whale 1 straight 2; whale 3 echo 2 | the same click's echo 8; a click of another whale 6; nothing known 1 | an echo read beside its top
+    25 March | B | 968 | 336 | 20 | 1 | 317 | 585 | 619 | whale 1 straight 20 | the same click's echo 16; a click of another whale 3; the whale's next click 1 | an echo read beside its top
+    25 March | C | 34 | 1056 | 21 | 1 | 361 |  |  | whale 1 straight 9; whale 1 echo 7; whale 3 straight 4 | the whale's next click 11; a click of another whale 6; nothing known 4 | the whale's next click
+    25 March | C | 98 | 1539 | 22 | 1 | 357 |  |  | whale 3 straight 5; whale 1 echo 4; whale 1 straight 4 | a click of another whale 12; the whale's next click 8; nothing known 1 | a click of another whale
+    25 March | C | 278 | 1045 | 13 | 3 | 330 |  |  | whale 1 straight 4; nothing known 2; whale 1 echo 2 | nothing known 5; a click of another whale 4; the whale's next click 4 | unknown
+    25 March | E | 155 | 569 | 52 | 1 | 581 | 640 | 627 | whale 1 straight 49; whale 2 straight 2; whale 4 echo 1 | nothing known 25; a click of another whale 14; the same click's echo 13 | an echo read beside its top
+    25 March | E | 240 | 582 | 36 | 1 | 601 | 647 | 627 | whale 1 straight 34; whale 2 straight 1; whale 4 straight 1 | the same click's echo 16; a click of another whale 10; nothing known 9 | an echo read beside its top
+    25 March | E | 310 | 1556 | 22 | 1 | 609 |  |  | whale 1 straight 16; nothing known 5; whale 2 straight 1 | a click of another whale 7; nothing known 5; the whale's next click 5 | a click of another whale
+    25 March | E | 410 | 929 | 39 | 1 | 658 |  |  | whale 1 straight 28; whale 2 straight 5; whale 4 straight 3 | the whale's next click 26; a click of another whale 9; nothing known 2 | the whale's next click
+    25 March | E | 420 | 651 | 65 | 1 | 663 | 668 | 656 | whale 1 straight 51; whale 2 straight 9; whale 4 echo 2 | nothing known 24; a click of another whale 23; the same click's echo 17 | an echo read beside its top
+    25 March | E | 550 | 107 | 16 | 2 | 233 |  |  | whale 1 straight 5; nothing known 4; whale 3 straight 4 | a click of another whale 9; nothing known 3; the whale's next click 1 | a click of another whale
+    25 March | E | 580 | 1086 | 20 | 1 | 693 |  |  | whale 1 straight 12; whale 2 straight 3; whale 3 straight 3 | a click of another whale 7; the whale's next click 7; nothing known 4 | a click of another whale
+    25 March | E | 740 | 683 | 30 | 1 | 717 | 648 | 617 | whale 1 straight 28; whale 3 straight 2 | the same click's echo 14; nothing known 6; a click of another whale 5 | an echo read beside its top
+    25 March | E | 785 | 659 | 57 | 1 | 676 | 610 | 595 | whale 1 straight 56; whale 3 echo 1 | nothing known 29; the same click's echo 25; a click of another whale 3 | an echo read beside its top
+    25 March | E | 845 | 311 | 15 | 3 | 296 | 714 | 746 | whale 3 straight 8; whale 1 straight 4; whale 2 straight 2 | a click of another whale 6; the same click's echo 6; nothing known 1 | an echo read beside its top
+    25 March | E | 845 | 666 | 48 | 1 | 680 | 616 | 602 | whale 1 straight 47; whale 3 echo 1 | the same click's echo 28; nothing known 10; a click of another whale 7 | an echo read beside its top
+    25 March | E | 855 | 406 | 20 | 2 | 393 | 1112 | 1147 | nothing known 12; whale 1 straight 3; whale 3 echo 2 | nothing known 11; whale 1 straight 3; a click of another whale 2 | an echo read beside its top
+    25 March | E | 875 | 680 | 29 | 1 | 700 | 639 | 621 | whale 1 straight 25; whale 3 straight 3; whale 3 echo 1 | a click of another whale 12; nothing known 11; the same click's echo 3 | an echo read beside its top
+    25 March | E | 905 | 659 | 41 | 1 | 685 | 624 | 600 | whale 1 straight 34; whale 3 straight 4; whale 2 straight 3 | a click of another whale 21; the same click's echo 10; nothing known 6 | an echo read beside its top
+    25 March | E | 960 | 276 | 18 | 3 | 290 | 680 | 650 | whale 3 straight 17; whale 1 straight 1 | the same click's echo 8; nothing known 4; a click of another whale 3 | an echo read beside its top
+    25 March | E | 1015 | 660 | 73 | 1 | 678 | 616 | 600 | whale 1 straight 69; whale 2 echo 2; whale 2 straight 1 | nothing known 29; the same click's echo 22; a click of another whale 19 | an echo read beside its top
+    25 March | F | 105 | 387 | 16 | 3 | 270 |  |  | whale 2 straight 5; whale 4 straight 4; whale 1 straight 3 | a click of another whale 14; nothing known 2 | a click of another whale
+    25 March | F | 115 | 1148 | 16 | 3 | 266 |  |  | whale 2 straight 7; whale 4 straight 5; whale 1 straight 2 | a click of another whale 7; the whale's next click 7; nothing known 1 | a click of another whale
+    the test, second put back | G | 803 | 100 | 20 | 1 | 824 |  |  | nothing known 14; whale 1 echo 4; whale 1 straight 2 | nothing known 8; whale 1 echo 8; the whale's next click 3 | unknown
+    the test, second put back | G | 1148 | 1569 | 14 | 1 | 672 |  |  | whale 1 straight 11; whale 1 echo 2; nothing known 1 | nothing known 7; the whale's next click 6; whale 1 echo 1 | unknown
+    the test, second put back | G | 1283 | 858 | 32 | 1 | 635 |  |  | whale 1 echo 20; whale 1 straight 9; nothing known 3 | the whale's next click 18; nothing known 13; whale 1 echo 1 | the whale's next click
+    the test, second put back | G | 1458 | 869 | 33 | 1 | 557 |  |  | whale 1 echo 18; whale 1 straight 10; nothing known 5 | the whale's next click 25; nothing known 8 | the whale's next click
+    the test, second put back | I | 630 | 969 | 11 | 1 | 287 |  |  | whale 1 straight 11 | nothing known 10; the whale's next click 1 | unknown
+    the test, second put back | I | 1440 | 1193 | 16 | 1 | 320 |  |  | whale 1 straight 16 | the whale's next click 16 | the whale's next click
+
+$ python3 after.py teams
+Minutes 10 to 25 of 30 March, middle distance on the map (moments). The teams from each other:
+  white and giraudet: 64 m (2)
+  white and morrissey: 145 m (36)
+  white and nosal: 90 m (26)
+  giraudet and morrissey: 127 m (4)
+  giraudet and nosal: 428 m (2)
+  morrissey and nosal: 225 m (26)
+Three microphones, from each team:
+  full sound, depth searched: white 1262 m (29), giraudet 1337 m (4), morrissey 1244 m (31), nosal 1260 m (19) | by the plan, minutes 10 to 15, 15 to 20, 20 to 25: 1777 m (10), 1258 m (14), 997 m (7)
+  full sound, depth told: white 1406 m (37), giraudet 1429 m (4), morrissey 1435 m (37), nosal 1426 m (27) | by the plan, minutes 10 to 15, 15 to 20, 20 to 25: 1372 m (14), 1406 m (15), 1495 m (10)
+  echoes taken out, depth searched: white 1163 m (32), giraudet 1279 m (4), morrissey 1133 m (32), nosal 1245 m (25) | by the plan, minutes 10 to 15, 15 to 20, 20 to 25: 1609 m (11), 1159 m (15), 943 m (8)
+  echoes taken out, depth told: white 258 m (33), giraudet 235 m (4), morrissey 260 m (33), nosal 286 m (26) | by the plan, minutes 10 to 15, 15 to 20, 20 to 25: 257 m (12), 277 m (14), 258 m (9)
+  echoes as ears: white 53 m (38), giraudet 40 m (4), morrissey 137 m (38), nosal 101 m (28) | by the plan, minutes 10 to 15, 15 to 20, 20 to 25: 55 m (15), 57 m (15), 34 m (10)
+  echoes as ears, mended numbers: white 20 m (38), giraudet 37 m (4), morrissey 132 m (38), nosal 95 m (29) | by the plan, minutes 10 to 15, 15 to 20, 20 to 25: 20 m (15), 20 m (15), 23 m (11)
+Rules 1 to 3 if one team alone is the judge:
+  white: 1. 53.0 m, held; 2. the usual way 1262 m, 23.8 times, held; 3. with the mended numbers 20.2 m, 0.38 of it, held
+  giraudet: 1. 39.8 m, held; 2. the usual way 1337 m, 33.6 times, held; 3. with the mended numbers 37.4 m, 0.94 of it, NOT HELD
+  morrissey: 1. 136.5 m, NOT HELD; 2. the usual way 1244 m, 9.1 times, held; 3. with the mended numbers 131.9 m, 0.97 of it, NOT HELD
+  nosal: 1. 101.5 m, NOT HELD; 2. the usual way 1260 m, 12.4 times, held; 3. with the mended numbers 95.5 m, 0.94 of it, NOT HELD
+The plan takes a mark of White and others within 8 s of the moment. published.py wanted eight pixels of it. With the mark that stands in the row 5 s before or after:
+  moments that change: 895 s (white, -5 s), 1195 s (white, -5 s), 1415 s (white, -5 s)
+  1. 53.9 m, held; 2. the usual way 1262 m, 23.4 times, held; 3. with the mended numbers 20.9 m, 0.39 of it, held
+  full sound, depth searched 1262 m, full sound, depth told 1406 m, echoes taken out, depth searched 1174 m, echoes taken out, depth told 258 m, echoes as ears 54 m, echoes as ears, mended numbers 21 m
+  895 s, echoes as ears: 63 m
+  1195 s, echoes as ears: 86 m
+Marks of each team that we could read, every 5 s of the 25 minutes, and at the 44 moments: white 274 and 38, giraudet 47 and 4, morrissey 262 and 38, nosal 212 and 32
+
+$ python3 after.py cuts
+Every click of G around the place, and the arrivals at H less the time that the whale's place at 1,390 s gives, ms (12 or less from 0, −615 or −1,000 are marked)
+  1383.05 s at G, due at H at 1385.36 s of its file: -781 +6=
+  1383.89 s at G, due at H at 1386.20 s of its file: -828 +6=
+  1384.70 s at G, due at H at 1387.00 s of its file: -804 +6=
+  1385.45 s at G, due at H at 1387.75 s of its file: -744 +1=
+  1386.23 s at G, due at H at 1388.53 s of its file: -778 +0=
+  1387.08 s at G, due at H at 1389.38 s of its file: -850 +0=
+  1388.02 s at G, due at H at 1390.32 s of its file: -940 -713 +0=
+  1388.89 s at G, due at H at 1391.20 s of its file: -874 -648 +0=
+  1389.69 s at G, due at H at 1392.00 s of its file: -803 -577 +0=
+  1390.46 s at G, due at H at 1392.76 s of its file: -760 -534 +0=
+  1391.21 s at G, due at H at 1393.52 s of its file: -752 +0=
+  1391.94 s at G, due at H at 1394.24 s of its file: -728 -503 +0=
+  1392.66 s at G, due at H at 1394.96 s of its file: -720 -500 -0=
+  1393.36 s at G, due at H at 1395.67 s of its file: -703 +0=
+  1394.06 s at G, due at H at 1396.37 s of its file: -698
+  1394.83 s at G, due at H at 1397.13 s of its file: -402 +200
+  1395.65 s at G, due at H at 1397.95 s of its file: -621a -401 +111
+  1396.38 s at G, due at H at 1398.69 s of its file: -1133 -621a -401 +53
+  1397.05 s at G, due at H at 1399.36 s of its file: -1075 -621a -401
+  1397.74 s at G, due at H at 1400.05 s of its file: -1088 -314 -94
+  1398.43 s at G, due at H at 1400.74 s of its file: -1004b -784 -117
+  1399.10 s at G, due at H at 1401.40 s of its file: -784
+  1399.80 s at G, due at H at 1402.11 s of its file: -247
+  1400.56 s at G, due at H at 1402.86 s of its file: -1004b -263
+  1401.30 s at G, due at H at 1403.60 s of its file: -1004b -413 +99
+  1401.88 s at G, due at H at 1404.19 s of its file: -994b -482 -94
+  1402.41 s at G, due at H at 1404.71 s of its file: -1009b -621a -321
+  1402.79 s at G, due at H at 1405.10 s of its file: -1009b -710
+  1403.09 s at G, due at H at 1405.40 s of its file: -1004b
+  1403.84 s at G, due at H at 1406.14 s of its file: 
+  1424.89 s at G, due at H at 1427.20 s of its file: -1000b -62
+  1425.84 s at G, due at H at 1428.14 s of its file: -1006b +28
+  1426.87 s at G, due at H at 1429.18 s of its file: -1006b -122
+  1427.75 s at G, due at H at 1430.06 s of its file: -1006b -174
+  1428.59 s at G, due at H at 1430.89 s of its file: -1006b -200
+  1429.39 s at G, due at H at 1431.70 s of its file: -1006b -202
+  1430.19 s at G, due at H at 1432.50 s of its file: -1001b -171 +38
+  1431.02 s at G, due at H at 1433.33 s of its file: -1001b -792 -158 +56
+  1431.87 s at G, due at H at 1434.17 s of its file: -1002b -789 -142 +72
+ways as recorded: score 16444, 613 to 1403 s, 65 lines; score 422, 1403 to 1463 s, 2 lines
+ways with the second put back: score 18022, 613 to 1469 s, 71 lines
+
+The count once more, with the second put back (rules and moments as in the plan):
+test: 44 moments, 44 with a published place. Peaks taken for echoes: G 667 of 2045, H 406 of 1285, I 412 of 1278
+GHI, echoes as ears: 1 ways, scores 18022; 613 to 1469 s, 71 lines, 5281 clicks, 13151 arrivals within 4 ms, middle miss 1.0 ms
+GHI, echoes as ears, mended numbers: 1 ways, scores 18227; 613 to 1469 s, 73 lines, 5386 clicks, 13612 arrivals within 4 ms, middle miss 0.8 ms
+GH, echoes as ears, side told: score 7088; the third microphone, I, hears the clicks -62 ms beside the time (18 of 100 clicks above chance), their echoes -382 ms (18 of 100)
+GH, echoes as ears, side told, mended numbers: score 7615; the third microphone, I, hears the clicks -8 ms beside the time (20 of 100 clicks above chance), their echoes -338 ms (17 of 100)
+GI, echoes as ears, side told: score 1968; the third microphone, H, hears the clicks +30 ms beside the time (35 of 100 clicks above chance), their echoes -211 ms (29 of 100)
+GI, echoes as ears, side told, mended numbers: score 1908; the third microphone, H, hears the clicks +17 ms beside the time (35 of 100 clicks above chance), their echoes -220 ms (29 of 100)
+HI, echoes as ears, side told: score 1066; the third microphone, G, hears the clicks +17 ms beside the time (19 of 100 clicks above chance), their echoes +33 ms (13 of 100)
+HI, echoes as ears, side told, mended numbers: score 924; the third microphone, G, hears the clicks +97 ms beside the time (20 of 100 clicks above chance), their echoes +131 ms (13 of 100)
+
+microphones, way: moments with a place of those with a published one | m off, middle (90 of 100 within) | east, north | depth inside the teams' range, of 100; below their middle, m
+  GHI  full sound, depth searched                  33 of 44 |  1255 ( 1777) | -1024  +690 |   0, -691
+  GHI  full sound, depth told                      42 of 44 |  1409 ( 1523) | +1230  -694 |  90,  -48
+  GHI  echoes taken out, depth searched            38 of 44 |  1157 ( 1619) |  -943  +672 |   0, -652
+  GHI  echoes taken out, depth told                38 of 44 |   258 (  337) |  -206  +155 |  91,  -43
+  GHI  echoes as ears                              43 of 44 |    52 (   62) |   -38   +31 | 100,   -6
+  GHI  echoes as ears, mended numbers              43 of 44 |    20 (   38) |    +1   +14 | 100,  -10
+  GH   echoes as ears, side told                   43 of 44 |    88 (  158) |   -64   -46 | 100,  -24
+  GH   echoes as ears, side told, mended numbers   43 of 44 |    35 (   90) |    +2   +16 |  95,   -9
+  GI   echoes as ears, side told                   43 of 44 |    87 (  172) |   +39   -58 | 100,  -31
+  GI   echoes as ears, side told, mended numbers   43 of 44 |    72 (  170) |   +48   -43 | 100,  -21
+  HI   echoes as ears, side told                   36 of 44 |   341 (  740) |  -299  +174 |  72,  +30
+  HI   echoes as ears, side told, mended numbers   38 of 44 |   488 (  860) |  -414  +243 |  55,  +68
+
+RULE 1  three microphones, echoes as ears: 52 m off, 98 of 100 moments placed, asked for: 100 m or less and 80 or more: HELD
+RULE 2  the usual way with the full sound, in the better of two ways: 1255 m off, 24.1 times as much, asked for: 2 times or more: HELD
+RULE 3  mended numbers: 20 m off instead of 52, asked for: two thirds or less: HELD
+RULE 4  depth inside the range of the four teams, 20 m of room on both sides: 100 of 100 moments, asked for: 80 or more: HELD
+
+test, second put back: 83 lines of echoes, 77 are the surface echo of a whale at its place, 6 are not: 3 the whale's next click, 3 unknown
+
+$ python3 after.py wide
+The test with the second put back, the usual way with the echoes taken out:
+  4 ms on both sides, as in the plan, depth searched: 3123 of 4608 peaks left, 1157 m off, 38 of 44 moments
+  4 ms on both sides, as in the plan, depth told: 3123 of 4608 peaks left, 258 m off, 38 of 44 moments
+  from 10 ms before to 25 ms after, depth searched: 2735 of 4608 peaks left, 1219 m off, 39 of 44 moments
+  from 10 ms before to 25 ms after, depth told: 2735 of 4608 peaks left, 258 m off, 39 of 44 moments
+
+$ python3 after.py third
+Two microphones and their echoes place the whale, the side is told. Then the third one, which had no part in it, is asked at the times that the place gives, each time at the best common shift of up to 120 ms.
+For chance its clock is shifted by 1 to 13 whole seconds to both sides.
+  GH place, I is asked for 2183 clicks: 19 of 100 come, -30 ms beside the time. With a shifted clock 3 in the middle, 6 at most
+  GH place, I is asked for 2183 echoes: 11 of 100 come, -34 ms beside the time. With a shifted clock 3 in the middle, 4 at most
+     (the echo is due 279 to 341 ms after the click)
+  GI place, H is asked for 1524 clicks: 31 of 100 come, +31 ms beside the time. With a shifted clock 3 in the middle, 7 at most
+  GI place, H is asked for 1524 echoes: 17 of 100 come, +30 ms beside the time. With a shifted clock 3 in the middle, 5 at most
+     (the echo is due 209 to 278 ms after the click)
+  HI place, G is asked for 1114 clicks: 19 of 100 come, +20 ms beside the time. With a shifted clock 4 in the middle, 18 at most
+  HI place, G is asked for 1114 echoes: 13 of 100 come, +49 ms beside the time. With a shifted clock 4 in the middle, 9 at most
+     (the echo is due 597 to 796 ms after the click)
+test.txt gives other numbers for the echoes at H and I, -211 and -360 ms. count.py looks 400 ms to both sides, and there the click itself lies inside, which is heard more often
+
+$ python3 after.py tracker
+The tracker of T-1254, full sound, 14375 of 14375 peaks
+  track 1, 36 places, 15 to 1055 s: whale 1, 12 m from our way, its depth +21 m against ours
+      the place at 215 s lies 219 m beside it. It does not fit the whale's straight clicks at A by 181 ms, E by 273 ms
+      the place at 355 s lies 139 m beside it. It does not fit the whale's straight clicks at A by 101 ms, E by 173 ms
+  track 2, 19 places, 35 to 975 s: whale 3, 20 m from our way, its depth +29 m against ours
+      the place at 335 s lies 554 m beside it. It does not fit the whale's straight clicks at A by 174 ms, C by 196 ms, E by 165 ms, F by 411 ms
+      the place at 435 s lies 371 m beside it. It does not fit the whale's straight clicks at A by 408 ms, C by 66 ms, E by 134 ms, F by 64 ms
+      the place at 575 s lies 378 m beside it. It does not fit the whale's straight clicks at A by 392 ms, B by 87 ms, C by 98 ms
+  track 3, 9 places, 315 to 655 s: no whale, 6542 m from the next. Straight clicks (S) and echoes (E) of whale 1 at B, C and F (SSS) give it to 4 ms, but at A and E they are 3,616 and 3,638 ms away from it
+  track 4, 24 places, 135 to 1175 s: whale 2, 22 m from our way, its depth +128 m against ours
+  track 5, 6 places, 335 to 475 s: whale 3, 20 m from our way, its depth +131 m against ours
+      the place at 335 s lies 232 m beside it. It does not fit the whale's straight clicks at A by 201 ms, F by 93 ms
+  track 6, 4 places, 535 to 595 s: whale 4, 15 m from our way, its depth +74 m against ours
+  track 7, 3 places, 655 to 695 s: no whale, 4038 m from the next. Straight clicks (S) and echoes (E) of whale 1 at A, B and E (SSS) give it to 13 ms, but at C and F they are 1,271 and 1,408 ms away from it
+The tracker of T-1254, echoes taken out, 12271 of 14375 peaks
+  track 1, 36 places, 15 to 1055 s: whale 1, 13 m from our way, its depth +20 m against ours
+      the place at 515 s lies 166 m beside it. It does not fit the whale's straight clicks at A by 132 ms, E by 241 ms
+      the place at 595 s lies 105 m beside it. It does not fit the whale's straight clicks at A by 90 ms, E by 223 ms
+      the place at 795 s lies 124 m beside it. It does not fit the whale's straight clicks at A by 134 ms
+  track 2, 24 places, 35 to 975 s: whale 3, 32 m from our way, its depth +24 m against ours
+      the place at 135 s lies 160 m beside it. It does not fit the whale's straight clicks at A by 144 ms, F by 66 ms
+      the place at 335 s lies 541 m beside it. It does not fit the whale's straight clicks at A by 174 ms, C by 181 ms, E by 169 ms, F by 395 ms
+      the place at 435 s lies 341 m beside it. It does not fit the whale's straight clicks at A by 396 ms, E by 134 ms
+      the place at 555 s lies 401 m beside it. It does not fit the whale's straight clicks at A by 412 ms, B by 106 ms, C by 105 ms
+      the place at 575 s lies 378 m beside it. It does not fit the whale's straight clicks at A by 393 ms, B by 86 ms, C by 97 ms
+      the place at 595 s lies 341 m beside it. It does not fit the whale's straight clicks at A by 349 ms, B by 76 ms, C by 77 ms
+  track 3, 9 places, 175 to 655 s: no whale, 6302 m from the next. Straight clicks (S) and echoes (E) of whale 1 at B, C and F (SSS) give it to 2 ms, but at A and E they are 3,547 and 3,522 ms away from it
+  track 4, 24 places, 55 to 1155 s: whale 2, 21 m from our way, its depth +135 m against ours
+  track 5, 2 places, 675 to 695 s: no whale, 4039 m from the next. Straight clicks (S) and echoes (E) of whale 1 at A, B and E (SSS) give it to 13 ms, but at C and F they are 1,270 and 1,407 ms away from it
+  track 6, 4 places, 535 to 595 s: whale 4, 26 m from our way, its depth -53 m against ours
+  track 7, 10 places, 335 to 835 s: whale 3, 24 m from our way, its depth +92 m against ours
+      the place at 775 s lies 446 m beside it. It does not fit the whale's straight clicks at A by 463 ms, C by 93 ms, E by 159 ms, F by 90 ms
+      the place at 795 s lies 496 m beside it. It does not fit the whale's straight clicks at A by 541 ms, C by 88 ms, E by 194 ms, F by 87 ms
+      the place at 815 s lies 520 m beside it. It does not fit the whale's straight clicks at A by 559 ms, C by 95 ms, E by 203 ms, F by 97 ms
+      the place at 835 s lies 582 m beside it. It does not fit the whale's straight clicks at A by 490 ms, C by 153 ms, E by 220 ms, F by 226 ms
+
+$ python3 after.py mixture
+Whale 1's echo at A with its straight clicks at B, C and F, placed with 1,500 m/s, 688 to 947 s: a way with 1.70 m/s in the middle, 2.1 at most, 118 to 172 m deep, 206 m beside whale 1. The four times fit to 0.00 ms
+  E should hear each of its 298 clicks, too, +307 ms after whale 1. Within 12 ms of that time it hears something in 3 of 100 cases. The straight clicks of whale 1 it hears in 85
+  The same some time beside it, in brackets how many of 100 such times fall on a straight click of whale 1 itself: -310 ms 53 (76), -230 ms 3 (0), -170 ms 4 (3), +170 ms 6 (2), +230 ms 4 (2), +310 ms 4 (1), +430 ms 9 (6), +530 ms 14 (12). Without the times that do: 4 of 100
+  Clicks at B in this time that A, C and F hear, too, two of the three or more within 12 ms of the time that a place asks for; in brackets by chance, mean and most of 300 tries with each of the three moved by .05 to .6 s
+    at the place of the mixture, clicks of whale 1: of 234 clicks 40 (1, 11), within 25 ms 59 (5, 25)
+    at the place of the mixture, everything else that B hears: of 285 clicks 3 (4, 12), within 25 ms 8 (14, 36)
+    whale 1 at its own place: of 234 clicks 108 (1, 6), within 25 ms 120 (5, 13)
+    whale 2 at its own place: of 88 clicks 63 (1, 5), within 25 ms 65 (3, 14)
+    whale 3 at its own place: of 59 clicks 33 (0, 4), within 25 ms 37 (2, 7)
+
+$ python3 after.py motion
+The test, 37 steps of 60 s, 97 m in the middle on the published way: echoes as ears miss a step by 11.6 m, with mended numbers by 13.6 m, better in 20 of 37
+If the published way as a whole lies aside, the mended numbers lose rule 3 from 16 m on in the worst direction, and are no better at all from 26 m on
+
+$ python3 after.py fewer ears
+25 March with fewer microphones, echoes as ears. Of 100 moments of a whale (every 5 s), how many have a place within 100 m of the way that all five microphones give; minutes of ways that are 300 m or more from every whale
+  ABCE: 4 ways | whale 1 100, whale 2 96, whale 3 95, whale 4 0 | 7.2 of 61 minutes
+  ABCF: 4 ways | whale 1 98, whale 2 87, whale 3 98, whale 4 0 | 8.2 of 61 minutes
+  ABEF: 3 ways | whale 1 81, whale 2 35, whale 3 93, whale 4 41 | 3.6 of 53 minutes
+  ACEF: 4 ways | whale 1 100, whale 2 46, whale 3 98, whale 4 100 | 8.8 of 63 minutes
+  BCEF: 2 ways | whale 1 100, whale 2 0, whale 3 86, whale 4 0 | 0.0 of 35 minutes
+  ABC: 3 ways | whale 1 34, whale 2 33, whale 3 38, whale 4 0 | 9.8 of 35 minutes
+  ABE: 3 ways | whale 1 46, whale 2 62, whale 3 40, whale 4 0 | 1.4 of 44 minutes
+  ABF: 1 ways | whale 1 0, whale 2 0, whale 3 0, whale 4 0 | 3.0 of 6 minutes
+  ACE: 4 ways | whale 1 15, whale 2 29, whale 3 88, whale 4 0 | 25.2 of 58 minutes
+  ACF: 4 ways | whale 1 14, whale 2 25, whale 3 0, whale 4 0 | 25.7 of 39 minutes
+  AEF: 3 ways | whale 1 32, whale 2 31, whale 3 0, whale 4 48 | 13.7 of 55 minutes
+  BCE: 2 ways | whale 1 100, whale 2 0, whale 3 0, whale 4 0 | 4.8 of 22 minutes
+  BCF: 1 ways | whale 1 55, whale 2 0, whale 3 0, whale 4 0 | 0.0 of 10 minutes
+  BEF: 1 ways | whale 1 72, whale 2 0, whale 3 0, whale 4 0 | 0.0 of 17 minutes
+  CEF: 2 ways | whale 1 95, whale 2 0, whale 3 47, whale 4 0 | 0.0 of 27 minutes
+  all sets of 4: 68 of 100 moments of a whale placed, 10 of 100 minutes of ways are no whale
+  all sets of 3: 23 of 100 moments of a whale placed, 27 of 100 minutes of ways are no whale
+
+$ python3 after.py fewer full
+25 March with fewer microphones, the tracker of T-1254 with the full sound. Of 100 moments of a whale (every 5 s), how many have a place within 100 m of the way that all five microphones give; minutes of ways that are 300 m or more from every whale
+  ABCEF: 7 ways | whale 1 93, whale 2 60, whale 3 50, whale 4 4 | 14.1 of 62 minutes
+  ABCE, as much from each pair: 8 ways | whale 1 95, whale 2 32, whale 3 61, whale 4 0 | 32.2 of 71 minutes
+  ABCE, 16 points: 5 ways | whale 1 80, whale 2 29, whale 3 32, whale 4 0 | 17.3 of 45 minutes
+  ABCF, as much from each pair: 6 ways | whale 1 87, whale 2 67, whale 3 89, whale 4 0 | 35.6 of 90 minutes
+  ABCF, 16 points: 6 ways | whale 1 59, whale 2 50, whale 3 83, whale 4 0 | 15.9 of 61 minutes
+  ABEF, as much from each pair: 8 ways | whale 1 22, whale 2 31, whale 3 50, whale 4 0 | 42.1 of 67 minutes
+  ABEF, 16 points: 5 ways | whale 1 11, whale 2 43, whale 3 13, whale 4 0 | 10.3 of 35 minutes
+  ACEF, as much from each pair: 6 ways | whale 1 73, whale 2 53, whale 3 81, whale 4 83 | 10.4 of 68 minutes
+  ACEF, 16 points: 5 ways | whale 1 68, whale 2 37, whale 3 79, whale 4 16 | 4.8 of 44 minutes
+  BCEF, as much from each pair: 6 ways | whale 1 97, whale 2 31, whale 3 69, whale 4 0 | 22.5 of 69 minutes
+  BCEF, 16 points: 5 ways | whale 1 97, whale 2 49, whale 3 69, whale 4 0 | 14.5 of 66 minutes
+  ABC, as much from each pair: 8 ways | whale 1 46, whale 2 0, whale 3 0, whale 4 0 | 97.8 of 110 minutes
+  ABC, 16 points: 3 ways | whale 1 15, whale 2 7, whale 3 0, whale 4 0 | 2.2 of 20 minutes
+  ABE, as much from each pair: 8 ways | whale 1 15, whale 2 0, whale 3 8, whale 4 0 | 101.0 of 114 minutes
+  ABE, 16 points: 6 ways | whale 1 2, whale 2 8, whale 3 19, whale 4 0 | 1.9 of 12 minutes
+  ABF, as much from each pair: 8 ways | whale 1 36, whale 2 4, whale 3 5, whale 4 0 | 25.1 of 35 minutes
+  ABF, 16 points: 6 ways | whale 1 0, whale 2 21, whale 3 4, whale 4 0 | 4.3 of 19 minutes
+  ACE, as much from each pair: 8 ways | whale 1 6, whale 2 0, whale 3 16, whale 4 0 | 50.2 of 59 minutes
+  ACE, 16 points: 4 ways | whale 1 0, whale 2 0, whale 3 5, whale 4 4 | 3.9 of 9 minutes
+  ACF, as much from each pair: 7 ways | whale 1 0, whale 2 56, whale 3 22, whale 4 82 | 36.8 of 68 minutes
+  ACF, 16 points: 4 ways | whale 1 0, whale 2 20, whale 3 33, whale 4 0 | 1.2 of 11 minutes
+  AEF, as much from each pair: 8 ways | whale 1 0, whale 2 4, whale 3 44, whale 4 0 | 10.2 of 22 minutes
+  AEF, 16 points: 3 ways | whale 1 0, whale 2 3, whale 3 2, whale 4 0 | 0.4 of 5 minutes
+  BCE, as much from each pair: 8 ways | whale 1 89, whale 2 0, whale 3 21, whale 4 0 | 69.2 of 101 minutes
+  BCE, 16 points: 5 ways | whale 1 2, whale 2 0, whale 3 2, whale 4 0 | 6.5 of 15 minutes
+  BCF, as much from each pair: 7 ways | whale 1 92, whale 2 33, whale 3 0, whale 4 0 | 43.7 of 85 minutes
+  BCF, 16 points: 5 ways | whale 1 38, whale 2 15, whale 3 0, whale 4 0 | 25.9 of 50 minutes
+  BEF, as much from each pair: 8 ways | whale 1 8, whale 2 0, whale 3 0, whale 4 0 | 89.8 of 100 minutes
+  BEF, 16 points: 3 ways | whale 1 29, whale 2 20, whale 3 0, whale 4 0 | 4.2 of 28 minutes
+  CEF, as much from each pair: 8 ways | whale 1 24, whale 2 12, whale 3 28, whale 4 0 | 17.1 of 31 minutes
+  CEF, 16 points: 5 ways | whale 1 0, whale 2 0, whale 3 0, whale 4 0 | 2.0 of 2 minutes
+  all sets of 5: 52 of 100 moments of a whale placed, 23 of 100 minutes of ways are no whale
+  all sets of 4, as much from each pair: 51 of 100 moments of a whale placed, 39 of 100 minutes of ways are no whale
+  all sets of 4, 16 points: 41 of 100 moments of a whale placed, 25 of 100 minutes of ways are no whale
+  all sets of 3, as much from each pair: 16 of 100 moments of a whale placed, 75 of 100 minutes of ways are no whale
+  all sets of 3, 16 points: 6 of 100 moments of a whale placed, 31 of 100 minutes of ways are no whale
+
+$ python3 after.py fewer clean
+25 March with fewer microphones, the tracker of T-1254 with the echoes taken out. Of 100 moments of a whale (every 5 s), how many have a place within 100 m of the way that all five microphones give; minutes of ways that are 300 m or more from every whale
+  ABCEF: 7 ways | whale 1 97, whale 2 64, whale 3 70, whale 4 4 | 17.8 of 71 minutes
+  ABCE, as much from each pair: 8 ways | whale 1 95, whale 2 14, whale 3 53, whale 4 0 | 37.9 of 74 minutes
+  ABCE, 16 points: 6 ways | whale 1 94, whale 2 31, whale 3 40, whale 4 0 | 1.9 of 33 minutes
+  ABCF, as much from each pair: 6 ways | whale 1 94, whale 2 60, whale 3 87, whale 4 0 | 43.2 of 96 minutes
+  ABCF, 16 points: 5 ways | whale 1 80, whale 2 48, whale 3 78, whale 4 0 | 15.8 of 64 minutes
+  ABEF, as much from each pair: 8 ways | whale 1 59, whale 2 30, whale 3 60, whale 4 0 | 39.9 of 72 minutes
+  ABEF, 16 points: 5 ways | whale 1 65, whale 2 42, whale 3 13, whale 4 0 | 11.2 of 45 minutes
+  ACEF, as much from each pair: 7 ways | whale 1 67, whale 2 56, whale 3 62, whale 4 79 | 14.8 of 69 minutes
+  ACEF, 16 points: 5 ways | whale 1 60, whale 2 59, whale 3 80, whale 4 42 | 1.8 of 51 minutes
+  BCEF, as much from each pair: 8 ways | whale 1 94, whale 2 33, whale 3 70, whale 4 0 | 39.2 of 80 minutes
+  BCEF, 16 points: 6 ways | whale 1 94, whale 2 51, whale 3 70, whale 4 0 | 15.1 of 66 minutes
+  ABC, as much from each pair: 8 ways | whale 1 56, whale 2 0, whale 3 0, whale 4 0 | 109.2 of 121 minutes
+  ABC, 16 points: 3 ways | whale 1 12, whale 2 8, whale 3 24, whale 4 0 | 9.0 of 33 minutes
+  ABE, as much from each pair: 8 ways | whale 1 10, whale 2 0, whale 3 12, whale 4 0 | 115.8 of 125 minutes
+  ABE, 16 points: 5 ways | whale 1 0, whale 2 5, whale 3 5, whale 4 0 | 11.0 of 21 minutes
+  ABF, as much from each pair: 8 ways | whale 1 32, whale 2 0, whale 3 8, whale 4 0 | 23.1 of 36 minutes
+  ABF, 16 points: 5 ways | whale 1 2, whale 2 0, whale 3 4, whale 4 0 | 15.2 of 18 minutes
+  ACE, as much from each pair: 7 ways | whale 1 11, whale 2 10, whale 3 17, whale 4 0 | 77.2 of 87 minutes
+  ACE, 16 points: 3 ways | whale 1 0, whale 2 0, whale 3 4, whale 4 0 | 4.2 of 10 minutes
+  ACF, as much from each pair: 7 ways | whale 1 27, whale 2 47, whale 3 42, whale 4 83 | 29.5 of 75 minutes
+  ACF, 16 points: 5 ways | whale 1 0, whale 2 20, whale 3 54, whale 4 0 | 1.2 of 18 minutes
+  AEF, as much from each pair: 8 ways | whale 1 0, whale 2 13, whale 3 41, whale 4 0 | 12.2 of 24 minutes
+  AEF, 16 points: 4 ways | whale 1 0, whale 2 5, whale 3 37, whale 4 0 | 0.8 of 9 minutes
+  BCE, as much from each pair: 8 ways | whale 1 95, whale 2 0, whale 3 4, whale 4 0 | 86.2 of 110 minutes
+  BCE, 16 points: 4 ways | whale 1 65, whale 2 0, whale 3 4, whale 4 0 | 4.8 of 27 minutes
+  BCF, as much from each pair: 8 ways | whale 1 84, whale 2 17, whale 3 0, whale 4 0 | 29.2 of 62 minutes
+  BCF, 16 points: 5 ways | whale 1 65, whale 2 10, whale 3 0, whale 4 0 | 31.8 of 56 minutes
+  BEF, as much from each pair: 8 ways | whale 1 16, whale 2 0, whale 3 0, whale 4 0 | 104.4 of 117 minutes
+  BEF, 16 points: 3 ways | whale 1 0, whale 2 12, whale 3 0, whale 4 0 | 3.1 of 18 minutes
+  CEF, as much from each pair: 8 ways | whale 1 62, whale 2 12, whale 3 24, whale 4 0 | 26.1 of 49 minutes
+  CEF, 16 points: 6 ways | whale 1 3, whale 2 0, whale 3 0, whale 4 0 | 2.7 of 3 minutes
+  all sets of 5: 59 of 100 moments of a whale placed, 25 of 100 minutes of ways are no whale
+  all sets of 4, as much from each pair: 51 of 100 moments of a whale placed, 45 of 100 minutes of ways are no whale
+  all sets of 4, 16 points: 47 of 100 moments of a whale placed, 18 of 100 minutes of ways are no whale
+  all sets of 3, as much from each pair: 18 of 100 moments of a whale placed, 76 of 100 minutes of ways are no whale
+  all sets of 3, 16 points: 8 of 100 moments of a whale placed, 39 of 100 minutes of ways are no whale
+
+$ python3 after.py tables FOLDER
+The tables of Glotin and others, every tenth second, first and last one: rows noted to the metre from the files with the known SHA-256, read in a browser
+  table 1, 10 to 961 s, 97 moments: nearest is our whale 1, 14 m apart in the middle of 97 moments (90 of 100 within 27), its depth -116 m against ours
+      its differences of time at A, B, C and F: 16 ms from whale 1 SSSS, 79 ms from whale 1 EEEE, 108 ms from whale 1 ESSE
+  table 2, 688 to 947 s, 28 moments: nearest is our whale 1, 200 m apart in the middle of 28 moments (90 of 100 within 206), its depth -495 m against ours
+      its differences of time at A, B, C and F: 14 ms from whale 1 ESSS, 144 ms from whale 1 ESSE, 146 ms from whale 1 SSSS
+      the mixture lies 17 m from it (90 of 100 within 26), and the depth of the table is -30 m against that of the mixture
+  table 3, 42 to 1039 s, 101 moments: nearest is our whale 3, 13 m apart in the middle of 101 moments (90 of 100 within 35), its depth -186 m against ours
+      its differences of time at A, B, C and F: 15 ms from whale 3 SSSS, 147 ms from whale 3 EEEE, 150 ms from whale 3 SSEE
+  table 4, 130 to 599 s, 48 moments: nearest is our whale 4, 19 m apart in the middle of 45 moments (90 of 100 within 48), its depth -196 m against ours
+      its differences of time at A, B, C and F: 29 ms from whale 4 SSSS, 126 ms from whale 4 SEES, 127 ms from whale 4 SSEE
+  table 5, 98 to 1199 s, 112 moments: nearest is our whale 2, 33 m apart in the middle of 112 moments (90 of 100 within 82), its depth -295 m against ours
+      its differences of time at A, B, C and F: 36 ms from whale 2 SSSS, 153 ms from whale 2 SESS, 154 ms from whale 2 SEES

@@ -1,0 +1,15 @@
+panel,arm,pairs,screened,flags,remaining_flags
+development,observed,7,0,0,0
+development,exact,7,7,7,0
+development,jitter2,7,7,7,0
+development,jitter10,7,7,0,0
+development,thin,7,6,6,0
+development,mixed,7,7,7,0
+development,foil,7,0,0,0
+spent,observed,2,0,0,0
+spent,exact,2,2,2,0
+spent,jitter2,2,2,2,0
+spent,jitter10,2,2,0,0
+spent,thin,2,2,1,0
+spent,mixed,2,2,1,0
+spent,foil,2,0,0,0

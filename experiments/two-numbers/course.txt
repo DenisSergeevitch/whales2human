@@ -1,0 +1,2 @@
+metres : likeness with the earlier recordings of the own place +0.27, +0.165 more than with other places, chance 0.0000 (93 recordings). S1 +0.12, S1 moved +0.14, S3 +0.05, S3 moved +0.35, S6 +0.25, S9 +0.13, S9 moved +0.10
+time   : likeness with the earlier recordings of the own place +0.17, +0.068 more than with other places, chance 0.0213 (93 recordings). S1 -0.18, S1 moved +0.04, S3 -0.15, S3 moved +0.10, S6 +0.25, S9 -0.00, S9 moved +0.27

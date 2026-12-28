@@ -15,3 +15,7 @@ An extraction agreement is not a count of whales. Reference and test share the s
 **Next.** Keep both candidates for independent review when methods disagree. Score on untouched labelled data before replacing any existing match.
 
 [Plan](../../experiments/ble-joint-assignment/plan.md) · [How to repeat and credits](../../experiments/ble-joint-assignment/README.md) · [Results](../../experiments/ble-joint-assignment/result.txt). No discovery changed.
+
+## If only one proposal can be reviewed
+
+[Held-date selection](../../experiments/id-blepolicy/README.md) · [#3893](https://github.com/DenisSergeevitch/whales2human/pull/3893) · @alitsvin with Codex. Joint matching with legacy fallback recovered 51 of 143 references. A rule trained on other dates recovered 53. This misses the planned five extra recoveries and leaves the recommendation to review alternatives unchanged.

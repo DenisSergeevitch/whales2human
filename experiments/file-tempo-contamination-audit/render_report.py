@@ -1,7 +1,7 @@
 """Programmatically generate the T-1882 file-tempo contamination audit report from results.json.
 
 Standard library only (Python 3.11+). Reads experiments/file-tempo-contamination-audit/results.json
-and writes theories/current/file-tempo-contamination-audit.md (or theories/failed/ if collapsed).
+and seas.json (the comparison of the two seas, added 27 December 2026) and writes theories/current/file-tempo-contamination-audit.md (or theories/failed/ if collapsed).
 """
 from __future__ import annotations
 
@@ -24,7 +24,74 @@ def fmt_range(lo: float | None, hi: float | None) -> str:
     return f"{lo * 100:.2f}–{hi * 100:.2f}%"
 
 
-def render(data: dict) -> str:
+def points(val: float, digits: int = 1) -> str:
+    return f"{val * 100:+.{digits}f}".replace("-", "−")
+
+
+def seas_section(seas: dict) -> list[str]:
+    names = {
+        "main": "**Both filters**",
+        "without_date_in_both_seas": "Without the two dates recorded in both seas",
+        "second_copies_out": "Only second copies of double rows left out ([T-3340](../../experiments/mediterranean-repeats/README.md))",
+        "no_filter": "All calls, no filter",
+    }
+    rows = []
+    for key, name in names.items():
+        run = seas["runs"][key]
+        for measure, label in (("equal_dates", "equal dates"), ("pooled", "pooled")):
+            m = run[measure]
+            rows.append(
+                f"| {name}, {label} | {run['dates']['BAL']} / {run['dates']['HEL']} | {pct(m['BAL'])} | {pct(m['HEL'])} | "
+                f"{points(m['difference'], 2)} | {points(m['difference_range'][0])} to {points(m['difference_range'][1])} | "
+                f"{pval(m['p_seas_shuffled'])} | {pval(m['p_files_shuffled'])} |"
+            )
+    main = seas["runs"]["main"]
+    eq, po = main["equal_dates"], main["pooled"]
+    if eq["shown"] or po["shown"]:
+        raise SystemExit("The text below says that no difference is shown. Rewrite it.")
+    po_shared = seas["runs"]["without_date_in_both_seas"]["pooled"]
+    return [
+        "## Do the two seas differ?",
+        "",
+        "Added on 27 December 2026, after the results above were known, so exploratory. "
+        "The plan was committed before these programs ran, but a rough result for equal dates was already known. "
+        "[Plan](../../experiments/file-tempo-contamination-audit/seas-plan.md) · "
+        "[program](../../experiments/file-tempo-contamination-audit/seas.py) · "
+        "[output](../../experiments/file-tempo-contamination-audit/seas.json) · "
+        "[second program](../../experiments/file-tempo-contamination-audit/seas_check.py). "
+        "@sergey-nechaev had [tested equal dates in review](https://github.com/DenisSergeevitch/whales2human/pull/3185#issuecomment-8095428863) "
+        "and proposed softer wording.",
+        "",
+        "**Neither measure shows a difference, and the ranges are too wide to exclude a large one.**",
+        "",
+        "| Calls and measure | Dates, Balearic / Hellenic | Balearic | Hellenic | Difference, points | 95% range | p, sea names shuffled over dates | p, files shuffled inside visits |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+        *rows,
+        "",
+        f"- **The date is the unit.** The range draws the dates of each sea again, {seas['draws']:,} times. The first p deals the names "
+        f"of the seas anew to the dates, {seas['draws']:,} times. Both p values are two-sided.",
+        f"- **The last column asks less.** It keeps the recorded dates and shuffles only the files, {seas['file_draws']:,} times. "
+        f"There the pooled gap is larger than chance usually gives (p = {pval(po['p_files_shuffled'])}). So these recordings may differ, "
+        f"which does not show that other dates would. Without the two dates recorded in both seas it is p = {pval(po_shared['p_files_shuffled'])}.",
+        "- **Corrected on 27 December 2026 after review.** The plan leaves out every date recorded in both seas. Our first run left out only "
+        "23 July 2006, the one date with comparisons in both, and kept 24 July 2006. It gave +18.22 points with equal dates (p = 0.1250, files 0.0955) "
+        "and +10.45 pooled (p = 0.1751, files 0.0590).",
+        f"- **Single dates weigh much in the pooled value.** The largest date gives {main['largest_date']['BAL']} of {main['comparisons']['BAL']} Balearic "
+        f"and {main['largest_date']['HEL']} of {main['comparisons']['HEL']} Hellenic comparisons. With dates drawn again the pooled "
+        f"agreement is {fmt_range(*po['BAL_range'])} in the Balearic and {fmt_range(*po['HEL_range'])} in the Hellenic calls. "
+        "Both ranges include 50%.",
+        f"- **No single date makes the difference.** Leaving out any one date gives {points(eq['one_date_left_out'][0])} to "
+        f"{points(eq['one_date_left_out'][1])} points with equal dates and {points(po['one_date_left_out'][0])} to "
+        f"{points(po['one_date_left_out'][1])} pooled.",
+        "- **Which measure comes first.** The first plan calls a filter primary, not a measure. Its condition for the two seas (C4) uses "
+        "equal dates only, and [T-1882](file-tempo.md) planned equal dates and added pooling afterwards.",
+        "",
+        "The two sets of recordings come from partly different years and share no group. Even a clear difference would not show a dialect.",
+        "",
+    ]
+
+
+def render(data: dict, seas: dict) -> str:
     sub = data["subsets"]
     b0 = sub["BASELINE_UNFILTERED"]
     b1 = sub["BASELINE_UNFILTERED_DIFF_CLICKS"]
@@ -40,6 +107,10 @@ def render(data: dict) -> str:
     vc = data["verdict_checks"]
     plan_sha = data["frozen_plan_commit"]
     plan_short = plan_sha[:9]
+    main = seas["runs"]["main"]
+    above = {sea: f"{v:+.0f}".replace("-", "−") for sea, v in main["score_above_half"].items()}
+    unfiltered = seas["runs"]["no_filter"]["equal_dates"]
+    he_sd = (he["perm_equal_date_null_mean"] - he["equal_date_mean"]) / he["perm_equal_date_null_sd"]
 
     table_rows = []
     labels = {
@@ -76,11 +147,21 @@ def render(data: dict) -> str:
     lines = [
         f"# File-tempo contamination, confidence, and dialect-LOO audit of T-1882",
         "",
-        f"@lebedevilya · 25 December 2026 · pre-registered audit (exploratory reuse of S782M) · "
+        f"@lebedevilya · 25 December 2026, corrected 27 December 2026 with an AI agent · pre-registered audit (exploratory reuse of S782M) · "
         f"[frozen plan `{plan_short}`](../../experiments/file-tempo-contamination-audit/plan.md) · "
         f"[parent T-1882](file-tempo.md)",
         "",
         f"**Pre-registered verdict: `{verdict}`.**",
+        "",
+        "> **Corrected on 27 December 2026. A difference between the two seas is not shown.** This page said that the pooled signal is "
+        "\"driven entirely by a sharp dialect split\", that Hellenic agreement \"reverses below chance\" and that the signal is \"confined entirely to "
+        "Balearic recordings\". It had compared each sea with 50% and never the seas with each other. "
+        f"The [direct test](#do-the-two-seas-differ) gives {points(main['equal_dates']['difference'])} points with equal dates "
+        f"(p = {pval(main['equal_dates']['p_seas_shuffled'])}) and {points(main['pooled']['difference'])} points pooled "
+        f"(p = {pval(main['pooled']['p_seas_shuffled'])}). The numbers and the frozen verdict stay. "
+        "@sergey-nechaev [pointed this out](https://github.com/DenisSergeevitch/whales2human/pull/3185#issuecomment-8095428863). "
+        "How much of the fall under the filters comes from lost comparisons is another question, first measured by @sergey-nechaev in the same comment and studied by @weals-theater in "
+        "[#3810](https://github.com/DenisSergeevitch/whales2human/pull/3810) (open).",
         "",
         f"We audited [T-1882](file-tempo.md) on [S782M](../../SOURCES.md#s782m-mediterranean-dialects) "
         f"(`{data['input_filename']}`, SHA-256 `{data['input_sha256']}`) against contamination (`codacontam == clean`), "
@@ -101,12 +182,14 @@ def render(data: dict) -> str:
         "",
         f"However, the effect does not collapse uniformly to chance: **pooled agreement** under `CLEAN_AND_CONF80` "
         f"rises to **{pct(pr['pooled_mean'])}** (`{pr['agree']}/{pr['type_pairs']}`, permutation `p = {pval(pr['perm_pooled_p'])}`), "
-        f"driven entirely by a sharp **dialect split**. In the Balearic subset (`BAL_CLEAN_CONF80`, `{ba['dates']}` dates, "
+        f"and by count that surplus lies in the Balearic calls (`{above['BAL']}` above half, Hellenic `{above['HEL']}`). "
+        f"A difference between the two seas is [not shown](#do-the-two-seas-differ). In the Balearic subset (`BAL_CLEAN_CONF80`, `{ba['dates']}` dates, "
         f"`{ba['file_pairs']}` file pairs, `{ba['type_pairs']}` type pairs), agreement is **{pct(ba['equal_date_mean'])}** "
         f"equal-date (`p = {pval(ba['perm_equal_date_p'])}`) and **{pct(ba['pooled_mean'])}** pooled (`p = {pval(ba['perm_pooled_p'])}`). "
         f"In the Hellenic subset (`HEL_CLEAN_CONF80`, `{he['dates']}` dates, `{he['file_pairs']}` file pairs, `{he['type_pairs']}` type pairs), "
-        f"agreement reverses below chance to **{pct(he['equal_date_mean'])}** equal-date (`p = {pval(he['perm_equal_date_p'])}`, "
-        f"LODO `{fmt_range(he['lodo_min'], he['lodo_max'])}`) and **{pct(he['pooled_mean'])}** pooled (`p = {pval(he['perm_pooled_p'])}`).",
+        f"agreement is **{pct(he['equal_date_mean'])}** equal-date, {he_sd:.1f} standard deviations below the shuffled mean (`p = {pval(he['perm_equal_date_p'])}`, "
+        f"LODO `{fmt_range(he['lodo_min'], he['lodo_max'])}`) and **{pct(he['pooled_mean'])}** pooled (`p = {pval(he['perm_pooled_p'])}`). "
+        "Neither a signal nor a reversal is shown there.",
         "",
         "## Main audit results",
         "",
@@ -125,6 +208,7 @@ def render(data: dict) -> str:
         "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
         *null_rows,
         "",
+        *seas_section(seas),
         "## Pre-registered verdict criteria",
         "",
         f"Frozen plan commit `{plan_sha}` defined four strict survival criteria (`SURVIVES_STRICT_GATES`), three "
@@ -159,16 +243,19 @@ def render(data: dict) -> str:
         f"`{pct(cl['pooled_mean'])}` (`p = {pval(cl['perm_pooled_p'])}`). Removing low-confidence type assignments alone "
         f"(`CONF80_ONLY`) drops equal-date agreement to `{pct(c8['equal_date_mean'])}` (`p = {pval(c8['perm_equal_date_p'])}`) "
         f"while raising pooled agreement to `{pct(c8['pooled_mean'])}` (`p = {pval(c8['perm_pooled_p'])}`). Applying both "
-        f"gates together (`CLEAN_AND_CONF80`) exposes that `T-1882`'s equal-date result depended on contaminated or "
-        f"low-confidence calls (especially in `HEL`, where clean high-confidence dates fall to `{pct(he['equal_date_mean'])}`), "
-        f"whereas the residual pooled signal (`{pct(pr['pooled_mean'])}`, `p = {pval(pr['perm_pooled_p'])}`) is confined "
-        f"entirely to Balearic recordings (`{ba['file_pairs']}` of `{pr['file_pairs']}` file pairs; `{pct(ba['pooled_mean'])}` pooled, "
+        f"gates together (`CLEAN_AND_CONF80`) leaves `T-1882`'s equal-date agreement lower than with contaminated or "
+        f"low-confidence calls included (`BAL` goes from `{pct(unfiltered['BAL'])}` to `{pct(ba['equal_date_mean'])}`, `HEL` from "
+        f"`{pct(unfiltered['HEL'])}` to `{pct(he['equal_date_mean'])}`, and whether the two falls differ was not tested). "
+        "Part of the fall comes from having fewer calls: @sergey-nechaev [removed as many calls at random](https://github.com/DenisSergeevitch/whales2human/pull/3185#issuecomment-8095428863) "
+        "and got 59.4% on average, about 5 of the 12 points. "
+        f"The residual pooled signal (`{pct(pr['pooled_mean'])}`, `p = {pval(pr['perm_pooled_p'])}`) is found in the "
+        f"Balearic recordings and not detected in the Hellenic ones (`{ba['file_pairs']}` of `{pr['file_pairs']}` file pairs; `{pct(ba['pooled_mean'])}` pooled, "
         f"`p = {pval(ba['perm_pooled_p'])}`).",
         "",
         "As in `T-1882`, this audit reuses existing `S782M` annotations without caller IDs, clock calibration, or blind "
         "type relabeling; it cannot separate a Balearic-specific recording/clock artifact or repeated caller from a "
         "genuine Balearic tempo shift. Next: test Balearic (`BAL`) file-pair tempo coherence on calibrated, caller-resolved "
-        "recordings with independent type assignments, and inspect why `HEL` clean high-confidence pairs trend below 50%.",
+        "recordings with independent type assignments, and compare the two seas directly on more Hellenic and Balearic dates.",
         "",
         "## Replay and independent verification",
         "",
@@ -181,14 +268,20 @@ def render(data: dict) -> str:
         "  --json-out experiments/file-tempo-contamination-audit/results.json",
         "python3 -I experiments/file-tempo-contamination-audit/check.py \"$D/S782M/data_MedSpermWhales_AnalysedCodas.csv\" \\",
         "  --results experiments/file-tempo-contamination-audit/results.json",
+        "python3 -I experiments/file-tempo-contamination-audit/seas.py \"$D/S782M/data_MedSpermWhales_AnalysedCodas.csv\" \\",
+        "  --json-out experiments/file-tempo-contamination-audit/seas.json",
+        "python3 -I experiments/file-tempo-contamination-audit/seas_check.py \"$D/S782M/data_MedSpermWhales_AnalysedCodas.csv\" \\",
+        "  experiments/file-tempo-contamination-audit/seas.json",
         "python3 -I experiments/file-tempo-contamination-audit/render_report.py \\",
         "  --results experiments/file-tempo-contamination-audit/results.json \\",
+        "  --seas experiments/file-tempo-contamination-audit/seas.json \\",
         "  --out theories/current/file-tempo-contamination-audit.md",
         "```",
         "",
         "`check.py` has zero imports from `score.py`, uses exact integer nanosecond (`Fraction`) arithmetic and reversed "
         "traversal (label pairs before shared files), and verified all 8 subsets, exact `T-1882` baseline targets, "
-        "1,000-draw permutation nulls, and verdict (`CHECK PASS`).",
+        "1,000-draw permutation nulls, and verdict (`CHECK PASS`). `seas_check.py` imports no other program, uses other random "
+        "numbers and found the comparison of the seas again (`PASS`).",
         "",
     ]
     return "\n".join(lines)
@@ -197,11 +290,13 @@ def render(data: dict) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Render report markdown from results.json.")
     parser.add_argument("--results", type=Path, required=True)
+    parser.add_argument("--seas", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
 
     data = json.loads(args.results.read_text(encoding="utf-8"))
-    md = render(data)
+    seas = json.loads(args.seas.read_text(encoding="utf-8"))
+    md = render(data, seas)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(md, encoding="utf-8")
     print(f"Wrote {args.out} ({len(md)} bytes, verdict={data['verdict']})")

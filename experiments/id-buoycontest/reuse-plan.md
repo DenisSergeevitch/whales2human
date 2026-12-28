@@ -1,0 +1,5 @@
+# Does one reference mark contribute to several snapshots?
+
+@alitsvin with Codex. The [contest](plan.md) had 825 queries and 152 substitute choices. Audit the 308 chosen marks before requiring rivals, then the 275 competing marks. Reproduce [#3588](../bearing-neighbors/check.py) selection with all four finite arrivals, nearest within one second per track, earlier ties. Compare exact file, reference receiver and decimal absolute time regardless of track or segment. Count reuse across snapshots and multiple assignments inside snapshots separately. Check a secondary file and time key ignoring reference, without treating it as proof of shared sound.
+
+Exclude all occurrences of repeated primary keys across or within snapshots using the full selection. Do not select new marks. Require at least two surviving tracks. If anything changes, rerun the expanded surface at 2.5 ms with remaining offers, reporting coverage, correct choices and unique rivals after removal. Otherwise verify unchanged support. This tests exact printed reuse only.

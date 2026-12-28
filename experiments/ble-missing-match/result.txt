@@ -1,0 +1,63 @@
+rows tracks pairs dates queries query_dates 824 235 98 12 178 8
+ordering n correct wrong held substitutes
+T3536 pooled 178 25 58 95 60
+T3536 early 145 125 17 3 68
+ranks [(1, 168), (2, 10)] query-weighted uniform chance 0.4163
+epoch15 early 145 125 17 3 68
+epoch15 late 33 33 0 0 14
+epoch15 178 158 17 3 82 rates correct substitute precision 0.8876 0.4607 0.9029
+date 8 equal unit means of correct wrong hold substitute chance 0.9137 0.0786 0.0077 0.4456 0.4324
+file_pair 58 equal unit means of correct wrong hold substitute chance 0.9103 0.0767 0.0129 0.4575 0.4381
+nearest early 145 135 10 0 145
+nearest late 33 33 0 0 33
+nearest 178 168 10 0 178 rates correct substitute precision 0.9438 1.0000 0.9438
+date 8 equal unit means of correct wrong hold substitute chance 0.9389 0.0611 0.0000 1.0000 0.4324
+file_pair 58 equal unit means of correct wrong hold substitute chance 0.9575 0.0425 0.0000 1.0000 0.4381
+20191028 angle 1.276413 9 0 1 8 1
+20191030 angle 1.156287 28 6 0 22 0
+20191031 angle 2.144916 37 2 1 34 1
+20191101 angle 1.114439 13 4 1 8 1
+20191102 angle 1.675084 58 18 3 37 3
+calibrated_angle early 145 30 6 109 6
+20191105 angle 7.134454 18 17 0 1 0
+20191106 angle 8.304454 13 13 0 0 1
+20191111 angle 8.048074 2 2 0 0 0
+calibrated_angle late 33 32 0 1 1
+calibrated_angle 178 62 6 110 7 rates correct substitute precision 0.3483 0.0393 0.9118
+date 8 equal unit means of correct wrong hold substitute chance 0.4789 0.0333 0.4878 0.0430 0.4324
+file_pair 58 equal unit means of correct wrong hold substitute chance 0.3845 0.0264 0.5891 0.0322 0.4381
+20191028 flat 1.609411 9 2 1 6 1
+20191030 flat 1.349481 28 4 0 24 0
+20191031 flat 1.221154 37 0 1 36 1
+20191101 flat 1.586791 13 2 0 11 1
+20191102 flat 2.035100 58 42 2 14 7
+no_depth early 145 50 4 91 10
+20191105 flat 2.586836 18 15 0 3 0
+20191106 flat 3.842709 13 13 0 0 3
+20191111 flat 2.941172 2 2 0 0 0
+no_depth late 33 30 0 3 3
+no_depth 178 80 4 94 13 rates correct substitute precision 0.4494 0.0730 0.9524
+date 8 equal unit means of correct wrong hold substitute chance 0.5095 0.0216 0.4689 0.0708 0.4324
+file_pair 58 equal unit means of correct wrong hold substitute chance 0.5011 0.0164 0.4825 0.0658 0.4381
+20191028 full 2.266547 9 3 1 5 1
+20191030 full 1.926251 28 6 0 22 0
+20191031 full 1.658963 37 0 1 36 1
+20191101 full 2.308738 13 7 1 5 2
+20191102 full 2.276946 58 45 0 13 3
+primary early 145 61 3 81 7
+20191105 full 3.658178 18 18 0 0 1
+20191106 full 4.358819 13 13 0 0 4
+20191111 full 3.367228 2 2 0 0 0
+primary late 33 33 0 0 5
+primary 178 94 3 81 12 rates correct substitute precision 0.5281 0.0674 0.9691
+date 8 equal unit means of correct wrong hold substitute chance 0.6077 0.0269 0.3654 0.0884 0.4324
+file_pair 58 equal unit means of correct wrong hold substitute chance 0.5713 0.0135 0.4152 0.0753 0.4381
+omit 20191028 169 91 2 76 11 0.5385 0.0651 0.9785 True
+omit 20191030 150 88 3 59 12 0.5867 0.0800 0.9670 True
+omit 20191031 141 94 2 45 11 0.6667 0.0780 0.9792 True
+omit 20191101 165 87 2 76 10 0.5273 0.0606 0.9775 True
+omit 20191102 120 49 3 68 9 0.4083 0.0750 0.9423 False
+omit 20191105 160 76 3 81 11 0.4750 0.0688 0.9620 False
+omit 20191106 165 81 3 81 8 0.4909 0.0485 0.9643 False
+omit 20191111 176 92 3 81 12 0.5227 0.0682 0.9684 True
+stable False

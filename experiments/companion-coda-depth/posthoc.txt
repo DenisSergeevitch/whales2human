@@ -1,0 +1,22 @@
+gap-pass cues and control counts
+  grid 2014-04-29 sw14_119a->sw14_119b: ok moments 1958 of 3134
+  grid 2014-04-29 sw14_119b->sw14_119a: ok moments 1956 of 3135
+  grid 2015-03-19 sw15_078a->sw15_078c: ok moments 694 of 1620
+  grid 2015-03-19 sw15_078c->sw15_078a: ok moments 698 of 1620
+  grid 2015-03-31 sw15_090a->sw15_090b: ok moments 1520 of 3228
+    cue sw15_090a->sw15_090b tC=2343.4 gap=520.6 dL=887.6 v=-1.107 n_time=1512 n_depthgap=0 n_vel=0 n_quiet=0 n_match=0
+  grid 2015-03-31 sw15_090b->sw15_090a: ok moments 1521 of 3228
+  grid 2015-04-01 sw15_091a->sw15_091b: ok moments 1484 of 2398
+  grid 2015-04-01 sw15_091b->sw15_091a: ok moments 1483 of 2398
+    cue sw15_091b->sw15_091a tC=28086.1 gap=312.5 dL=383.8 v=1.140 n_time=1475 n_depthgap=2 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28091.1 gap=312.4 dL=389.2 v=1.118 n_time=1475 n_depthgap=1 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28096.9 gap=312.3 dL=395.0 v=1.076 n_time=1475 n_depthgap=3 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28103.1 gap=312.4 dL=400.7 v=1.009 n_time=1475 n_depthgap=2 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28108.2 gap=311.9 dL=405.2 v=0.948 n_time=1475 n_depthgap=2 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28112.8 gap=310.9 dL=409.0 v=0.904 n_time=1475 n_depthgap=2 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28118.4 gap=309.0 dL=413.4 v=0.854 n_time=1475 n_depthgap=2 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28123.4 gap=307.3 dL=417.3 v=0.816 n_time=1475 n_depthgap=2 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28131.2 gap=304.4 dL=423.1 v=0.778 n_time=1475 n_depthgap=4 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28135.3 gap=302.3 dL=426.3 v=0.766 n_time=1475 n_depthgap=4 n_vel=0 n_quiet=0 n_match=0
+    cue sw15_091b->sw15_091a tC=28139.5 gap=300.2 dL=429.6 v=0.764 n_time=1475 n_depthgap=4 n_vel=0 n_quiet=0 n_match=0
+gap-pass total 12

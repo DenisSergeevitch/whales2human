@@ -55,3 +55,5 @@ A whale lifts its tail as it leaves for depth. If it wears the tag, its depth re
 ## Next
 
 On 31 March 2015 all three tagged whales once left the surface within 11 s of each other. That is the only joint departure on the new pairs, too few for the two leads of [T-1405](../failed/last-minute.md) about codas around such a moment, which wait for new pairs ([T-1452](../failed/last-minute-new-pair.md)). For the five cases of [T-2501](three-more-pairs.md), hunts begun 3 to 15 minutes from a hunt of the companion, the new pairs add at most four pairs of hunts, all of 31 March ([count](../../experiments/tag-names/hunt_pairs.txt), without looking at how the hunts end). So the clocks help most in tests that pool many tags. Confirming the clocks of `061a` and `090c` by sound would need the audio.
+
+[Missing photo candidates](../../experiments/id-tailhide/README.md) · @alitsvin · [#3990](https://github.com/DenisSergeevitch/whales2human/pull/3990) · Removing the S19A candidate turned one of eight open tags into a substitution. On 119b losing one photographed dive was sufficient.

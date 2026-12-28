@@ -4,7 +4,7 @@
 
 **Once each day's average is taken out, 0 of 108 groups (one coda type in one clan or region) pass the plan's test for two tempos. The test often misses two tempos that are there, so this does not show that a group has one tempo.** Dominica's `1+1+3` does show two inside single days, as [T-1895](../current/exchange-state.md#one-call-at-two-speeds) had found.
 
-- **Planned verdict:** `UNIMODAL_RUBATO`. This is the plan's name for under 10% on both counts below, not a finding of one tempo.
+- **Planned verdict:** `UNIMODAL_RUBATO`. This is the plan's name for under 10% on both counts below, not a finding of one tempo. **With each coda counted once it is `HETEROGENEOUS_OR_DATE_ARTIFACT`** ([corrected on 27 December 2026](#counted-again-each-coda-once)). Neither verdict is firm: 12 of 20 other seeds give the new one, 4,000 resamples the old one.
 - **Plan:** [frozen](../../experiments/within-type-tempo-bimodality/plan.md) in `cacf679c8` before scoring. [All tables](../../experiments/within-type-tempo-bimodality/report.md), [results](../../experiments/within-type-tempo-bimodality/results.json), [second program](../../experiments/within-type-tempo-bimodality/check.py).
 - **Recordings:** [S02](../../SOURCES.md#s02-pacific-codas), [S782M](../../SOURCES.md#s782m-mediterranean-dialects), [S01](../../SOURCES.md#s01-dominica-dialogues), all used before. No discovery and no progress bar change.
 
@@ -19,6 +19,25 @@
 | Single dates, 30 calls or more | 5 of 106 | 0 of 18 | 12 of 55 | 17 of 179 |
 
 With day averages removed, 33 of 108 groups reach `Delta_BIC`, 25 reach `D`, 89 the 10% share and 18 reject one mode. None does all four. `S01 EC1 7D1` fails only on Silverman's `p`. The day averages hold a median 34.13% of the variance.
+
+## Counted again: each coda once
+
+*27 December 2026, [#4056](https://github.com/DenisSergeevitch/whales2human/pull/4056), after the result was known.* The program had removed only rows with the same gaps. A coda that two tags recorded has slightly different gaps on each, so it was counted twice. We left out 419 such rows of the Dominica table with the [list](../../tools/coda-pairs.md) of @lemonleks and changed nothing else ([rules](../../experiments/coda-copies-recount/plan.md), [all numbers](../../experiments/coda-copies-recount/numbers.md)).
+
+| Calls compared | First count | Each coda once |
+| --- | ---: | ---: |
+| Day averages removed (primary) | 0 of 108 (0.00%) | 0 of 108 (0.00%) |
+| All dates pooled | 7 of 108 (6.48%) | 6 of 108 (5.56%) |
+| Single dates, 30 calls or more | 17 of 179 (9.50%) | 18 of 178 (10.11%) |
+| Verdict of the plan | `UNIMODAL_RUBATO` | `HETEROGENEOUS_OR_DATE_ARTIFACT` |
+
+**The verdict of the plan changes, but neither verdict is firm.** The limit is 10% of the single dates. One group makes the difference, `1+1+3` on 31 March 2015. It now passes, because its smaller mode holds 10.6% of the calls and not 8.3%, and the plan asks for 10%. That alone is enough (18 of 179 is 10.06%). `5R1` of the same day had 45 calls and drops out with fewer than 30. With 20 other random seeds 12 give the new verdict, before it was 2. With 4,000 resamples 17 of 178 pass (9.55%), which gives the old one.
+
+*Added on 28 December 2026 after [the review](https://github.com/DenisSergeevitch/whales2human/pull/4056) by @siriusfreak, who recounted this with two programs of their own and named the first of these two groups.* **The new verdict also needs two groups from which no row was left out and which pass only with some seeds.** Of the 18 groups, 16 pass with each of the 20 other seeds, `1+1+3` on 31 March 2015 among them. `EC1 1+1+3` on 15 February 2007 (33 calls, `p` 0.0348, limit .05) passes with 15, and the Pacific `REG 81` on 1 May 1989 (35 calls, `p` 0.0448) with only 4. If one of them fails and nothing else changes, it is 17 of 178 and the old verdict. That is what happens with 4,000 resamples: there the first still passes (0.0420) and the second fails (0.0620). Three groups that fail here pass with 1, 2 and 11 of the 20 seeds.
+
+The list names codas on two tags, not a coda that stands twice on one tag. @siriusfreak found six of those in S19A, three on `sw061b` (2 March 2015) and three on `sw133b` (12 May 2016). Our own search gives the same: two rows of one tag that start less than 0.1 s apart, with every gap within 5 ms. In `DominicaCodas.csv` they are lines 5379 and 5393, 5780 and 5795, 5781 and 5796, 8575 and 8579, 8576 and 8580, 8591 and 8607. Without the later line of each no verdict of the three studies changes, and here the counts stay 0 and 6 of 108 and 18 of 178. We ran this once beside `recount.py`, which does not leave these rows out.
+
+The main finding stays: no group passes once day averages are removed. `1+1+3` comes closer there and now fails only on Silverman's `p` (0.0995). With dates pooled `EC1 9i` no longer passes. For one whale on one date it is 2 of 9 groups, before 2 of 10. The test still misses many planted pairs of tempos. **All other numbers on this page are those of the first count.**
 
 ## What this cannot show
 

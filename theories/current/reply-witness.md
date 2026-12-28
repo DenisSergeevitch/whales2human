@@ -35,6 +35,8 @@ all starts vary and test whether even that freedom suffices.
 Both checks are on annotations within a recording. They require no assumption about who
 heard a call.
 
+**With recorded starts, keep the assignments together too.** In [T-3779](../../experiments/one-response/README.md) the same 38 first starts had to serve 45 windows from [T-3272](../failed/listener-tag-gap.md). Allow three loose matches to count as validated copies while keeping strict matches positive. Either contrast could point either way, but only five of nine sign pairs were possible across all exclusive assignments. No new evidence of hearing.
+
 ## Nine timing tests, same seven development dates
 
 The planned criterion was at least 95% flagged in five or more of the

@@ -1,0 +1,121 @@
+WATKINS JOINT 4-CHANNEL TRACKER & WITNESS V2 BENCHMARK (role=evaluation)
+Shifts: C=+23.137s, D=+47.319s (incommensurate with 1/60s & 1/50s per #456)
+
+================ REUSED S63W BENCHMARK (23 groups, 6 dates -- REUSED FROM #3021, NOT FRESH BLIND) ================
+Groups total=23, p12-trusted=14 across 5 dates (15-Oct-1990, 19-Oct-1990, 20-Mar-1984, 21-Mar-1984, 22-Oct-1990)
+
+[PART 1] Witness v2 (Zero-Shift Same-3D Physical Duplicate Witness)
+  Adversarial S2b_1.00x: N= 18  D=  0 (  0.0%)  F=  2 ( 11.1%)  U= 16  pl_off=0  pl_pre=0
+  Adversarial S2b_0.25x: N= 18  D=  0 (  0.0%)  F=  0 (  0.0%)  U= 18  pl_off=0  pl_pre=0
+  Adversarial S2b_0.00x: N= 18  D=  0 (  0.0%)  F=  0 (  0.0%)  U= 18  pl_off=0  pl_pre=0
+  Real mismatched-whale ctrl: N= 90  false_D=  0 ( 0.00%)
+    date 15-Oct-1990: N= 17 D=  4 F=  7 U=  6 max_pl= 0 net=+23.5 pp
+    date 19-Oct-1990: N=150 D=  0 F= 40 U=110 max_pl= 0 net= +0.0 pp
+    date 20-Mar-1984: N=  9 D=  3 F=  1 U=  5 max_pl= 0 net=+33.3 pp
+    date 21-Mar-1984: N=  2 D=  0 F=  0 U=  2 max_pl= 0 net= +0.0 pp
+    date 22-Oct-1990: N=  6 D=  0 F=  3 U=  3 max_pl= 0 net= +0.0 pp
+  Real ghost_50 pooled   : N=184  D=  7 (  3.8%)  F= 51 ( 27.7%)  U=126  pl_off=0  pl_pre=0  net_pool= +3.8 pp  net_deq=+11.4 pp (2/5 dates > 0)
+    mech=ipi              : N=100  D=  7 (  7.0%)  F= 32  U= 61  max_pl=0
+    mech=ref_echo         : N= 84  D=  0 (  0.0%)  F= 19  U= 65  max_pl=0
+
+[PART 2A] Real Unfiltered Audio: V0_base vs joint4_v6 (ALL groups in cohort)
+  V0_base (pairwise 1-2): tracks=1058, clicks= 24983, ghost_50=184 ( 17.4%)
+  joint4_v6 (4-ch 3D)   : tracks=1274, clicks= 20608, ghost_50= 15 (  1.2%)
+  joint4_v6 SHIFT NULL  : tracks=  16, clicks=   144 (false track rate = 1.26%)
+  #456 LOCO >=2ms 3D sep: 7948/8854 (89.8%) overlapping joint4_v6 pairs
+  #2846-style 5-click ordinary continuity from independent ch2-3 (diagnostic):
+    ch2-3 -> V0_base(0,1): elig= 957 uniq= 98 (10.2%) 1-label= 32/ 98 ( 32.7%) shift_uniq=5
+    ch2-3 -> joint4_v6   : elig= 957 uniq=119 (12.4%) 1-label= 51/119 ( 42.9%) shift_uniq=1
+
+[PART 2B] Head-to-Head Equal-SNR Planted 4-Ch Synthetic Suite (p12-trusted groups)
+  Scenario       | V0_base recall (intact, ex, fj)   | joint4_v6 recall (intact, ex, fj) | Delta J4 vs V0
+  S1a_p1_louder  |  15.3% ( 28/289, ex= 61, fj= 0) |  20.6% ( 52/289, ex= 30, fj= 0) | rec  +5.3 pp, ex 61->30
+  S1c_ref_echo   |   8.7% ( 20/289, ex=  4, fj= 0) |  13.6% ( 31/289, ex=  2, fj= 0) | rec  +5.0 pp, ex 4->2
+  S1d_4ch_echo   |   7.6% ( 14/289, ex= 16, fj= 0) |  12.1% ( 29/289, ex=  3, fj= 0) | rec  +4.6 pp, ex 16->3
+  S2_close_2w    |   8.4% ( 36/578, ex= 31, fj= 0) |   8.9% ( 41/578, ex= 44, fj= 0) | rec  +0.6 pp, ex 31->44
+  S2b_1.00x      |  18.7% ( 72/494, ex= 22, fj= 0) |  20.4% ( 86/494, ex= 11, fj= 0) | rec  +1.8 pp, ex 22->11
+  S2b_0.25x      |  18.7% ( 72/494, ex= 22, fj= 0) |  15.3% ( 64/494, ex=  5, fj= 0) | rec  -3.4 pp, ex 22->5
+  S2b_0.00x      |  24.2% ( 48/247, ex= 12, fj= 0) |  26.9% ( 60/247, ex=  3, fj= 0) | rec  +2.7 pp, ex 12->3 decoy_hijack J4=18/247 (7.3%)
+
+================ FRESH 1972 TRANSFER CHECK (2 groups, 1 date -- UNTOUCHED PRIOR TO FREEZE, SMALL SUPPORT) ================
+Groups total=2, p12-trusted=2 across 1 dates (06-Aug-1972)
+
+[PART 1] Witness v2 (Zero-Shift Same-3D Physical Duplicate Witness)
+  Adversarial S2b_1.00x: N=  6  D=  0 (  0.0%)  F=  2 ( 33.3%)  U=  4  pl_off=0  pl_pre=0
+  Adversarial S2b_0.25x: N=  6  D=  0 (  0.0%)  F=  0 (  0.0%)  U=  6  pl_off=0  pl_pre=0
+  Adversarial S2b_0.00x: N=  6  D=  0 (  0.0%)  F=  0 (  0.0%)  U=  6  pl_off=0  pl_pre=0
+  Real mismatched-whale ctrl: N= 46  false_D=  0 ( 0.00%)
+    date 06-Aug-1972: N= 67 D=  8 F= 24 U= 35 max_pl= 0 net=+11.9 pp
+  Real ghost_50 pooled   : N= 67  D=  8 ( 11.9%)  F= 24 ( 35.8%)  U= 35  pl_off=0  pl_pre=0  net_pool=+11.9 pp  net_deq=+11.9 pp (1/1 dates > 0)
+    mech=ipi              : N= 48  D=  8 ( 16.7%)  F= 17  U= 23  max_pl=0
+    mech=ref_echo         : N= 19  D=  0 (  0.0%)  F=  7  U= 12  max_pl=0
+
+[PART 2A] Real Unfiltered Audio: V0_base vs joint4_v6 (ALL groups in cohort)
+  V0_base (pairwise 1-2): tracks= 168, clicks=  3602, ghost_50= 67 ( 39.9%)
+  joint4_v6 (4-ch 3D)   : tracks=  75, clicks=  1557, ghost_50=  2 (  2.7%)
+  joint4_v6 SHIFT NULL  : tracks=   1, clicks=     5 (false track rate = 1.33%)
+  #456 LOCO >=2ms 3D sep: 369/404 (91.3%) overlapping joint4_v6 pairs
+  #2846-style 5-click ordinary continuity from independent ch2-3 (diagnostic):
+    ch2-3 -> V0_base(0,1): elig= 201 uniq= 24 (11.9%) 1-label=  6/ 24 ( 25.0%) shift_uniq=0
+    ch2-3 -> joint4_v6   : elig= 201 uniq= 32 (15.9%) 1-label= 18/ 32 ( 56.2%) shift_uniq=0
+
+[PART 2B] Head-to-Head Equal-SNR Planted 4-Ch Synthetic Suite (p12-trusted groups)
+  Scenario       | V0_base recall (intact, ex, fj)   | joint4_v6 recall (intact, ex, fj) | Delta J4 vs V0
+  S1a_p1_louder  |  31.0% (  3/ 28, ex= 32, fj= 0) |  39.6% (  8/ 28, ex=  7, fj= 0) | rec  +8.6 pp, ex 32->7
+  S1c_ref_echo   |  28.0% (  3/ 28, ex=  9, fj= 0) |  13.4% (  3/ 28, ex=  2, fj= 0) | rec -14.6 pp, ex 9->2
+  S1d_4ch_echo   |  31.0% (  5/ 28, ex=  9, fj= 0) |  33.9% (  5/ 28, ex=  5, fj= 0) | rec  +3.0 pp, ex 9->5
+  S2_close_2w    |  21.3% (  3/ 56, ex= 26, fj= 0) |  13.7% (  2/ 56, ex= 13, fj= 0) | rec  -7.6 pp, ex 26->13
+  S2b_1.00x      |  28.1% (  5/ 46, ex= 20, fj= 0) |  26.4% (  9/ 46, ex=  6, fj= 0) | rec  -1.6 pp, ex 20->6
+  S2b_0.25x      |  28.1% (  5/ 46, ex= 20, fj= 0) |  23.0% (  7/ 46, ex=  4, fj= 0) | rec  -5.1 pp, ex 20->4
+  S2b_0.00x      |  28.3% (  3/ 23, ex= 11, fj= 0) |  37.3% (  6/ 23, ex=  4, fj= 0) | rec  +9.1 pp, ex 11->4 decoy_hijack J4=3/23 (13.0%)
+
+================ COMBINED EVALUATION (reused_s63w + fresh_1972) ================
+Groups total=25, p12-trusted=16 across 6 dates (06-Aug-1972, 15-Oct-1990, 19-Oct-1990, 20-Mar-1984, 21-Mar-1984, 22-Oct-1990)
+
+[PART 1] Witness v2 (Zero-Shift Same-3D Physical Duplicate Witness)
+  Adversarial S2b_1.00x: N= 24  D=  0 (  0.0%)  F=  4 ( 16.7%)  U= 20  pl_off=0  pl_pre=0
+  Adversarial S2b_0.25x: N= 24  D=  0 (  0.0%)  F=  0 (  0.0%)  U= 24  pl_off=0  pl_pre=0
+  Adversarial S2b_0.00x: N= 24  D=  0 (  0.0%)  F=  0 (  0.0%)  U= 24  pl_off=0  pl_pre=0
+  Real mismatched-whale ctrl: N=136  false_D=  0 ( 0.00%)
+    date 06-Aug-1972: N= 67 D=  8 F= 24 U= 35 max_pl= 0 net=+11.9 pp
+    date 15-Oct-1990: N= 17 D=  4 F=  7 U=  6 max_pl= 0 net=+23.5 pp
+    date 19-Oct-1990: N=150 D=  0 F= 40 U=110 max_pl= 0 net= +0.0 pp
+    date 20-Mar-1984: N=  9 D=  3 F=  1 U=  5 max_pl= 0 net=+33.3 pp
+    date 21-Mar-1984: N=  2 D=  0 F=  0 U=  2 max_pl= 0 net= +0.0 pp
+    date 22-Oct-1990: N=  6 D=  0 F=  3 U=  3 max_pl= 0 net= +0.0 pp
+  Real ghost_50 pooled   : N=251  D= 15 (  6.0%)  F= 75 ( 29.9%)  U=161  pl_off=0  pl_pre=0  net_pool= +6.0 pp  net_deq=+11.5 pp (3/6 dates > 0)
+    mech=ipi              : N=148  D= 15 ( 10.1%)  F= 49  U= 84  max_pl=0
+    mech=ref_echo         : N=103  D=  0 (  0.0%)  F= 26  U= 77  max_pl=0
+
+[PART 2A] Real Unfiltered Audio: V0_base vs joint4_v6 (ALL groups in cohort)
+  V0_base (pairwise 1-2): tracks=1226, clicks= 28585, ghost_50=251 ( 20.5%)
+  joint4_v6 (4-ch 3D)   : tracks=1349, clicks= 22165, ghost_50= 17 (  1.3%)
+  joint4_v6 SHIFT NULL  : tracks=  17, clicks=   149 (false track rate = 1.26%)
+  #456 LOCO >=2ms 3D sep: 8317/9258 (89.8%) overlapping joint4_v6 pairs
+  #2846-style 5-click ordinary continuity from independent ch2-3 (diagnostic):
+    ch2-3 -> V0_base(0,1): elig=1158 uniq=122 (10.5%) 1-label= 38/122 ( 31.1%) shift_uniq=5
+    ch2-3 -> joint4_v6   : elig=1158 uniq=151 (13.0%) 1-label= 69/151 ( 45.7%) shift_uniq=1
+
+[PART 2B] Head-to-Head Equal-SNR Planted 4-Ch Synthetic Suite (p12-trusted groups)
+  Scenario       | V0_base recall (intact, ex, fj)   | joint4_v6 recall (intact, ex, fj) | Delta J4 vs V0
+  S1a_p1_louder  |  16.7% ( 31/317, ex= 93, fj= 0) |  22.3% ( 60/317, ex= 37, fj= 0) | rec  +5.6 pp, ex 93->37
+  S1c_ref_echo   |  10.4% ( 23/317, ex= 13, fj= 0) |  13.6% ( 34/317, ex=  4, fj= 0) | rec  +3.2 pp, ex 13->4
+  S1d_4ch_echo   |   9.6% ( 19/317, ex= 25, fj= 0) |  14.0% ( 34/317, ex=  8, fj= 0) | rec  +4.4 pp, ex 25->8
+  S2_close_2w    |   9.5% ( 39/634, ex= 57, fj= 0) |   9.4% ( 43/634, ex= 57, fj= 0) | rec  -0.1 pp, ex 57->57
+  S2b_1.00x      |  19.5% ( 77/540, ex= 42, fj= 0) |  21.0% ( 95/540, ex= 17, fj= 0) | rec  +1.5 pp, ex 42->17
+  S2b_0.25x      |  19.5% ( 77/540, ex= 42, fj= 0) |  15.9% ( 71/540, ex=  9, fj= 0) | rec  -3.5 pp, ex 42->9
+  S2b_0.00x      |  24.5% ( 51/270, ex= 23, fj= 0) |  27.8% ( 66/270, ex=  7, fj= 0) | rec  +3.2 pp, ex 23->7 decoy_hijack J4=21/270 (7.8%)
+
+--- Gates evaluated on REUSED S63W benchmark (23 groups, 6 dates) ---
+
+================ FROZEN ENGINEERING GATES ================
+  CLAIM 1 (Witness v2 calibration + duplicate confirmation): FAIL [s2b_all3_D&0xF<=5%=True, mismatch<=5%=True, pl<=5%=True, net>=20pp&maj=False]
+  CLAIM 2 (joint4_v6 4-ch tracker vs V0_base): FAIL [shift<=1%=False (1.26%), ghost<=0.25xV0=True (1.2% vs 17.4%), excess_red=True, recall_guard=True, false_join<=5%=True]
+
+--- Gates evaluated on COMBINED EVALUATION (25 groups, 7 dates) ---
+
+================ FROZEN ENGINEERING GATES ================
+  CLAIM 1 (Witness v2 calibration + duplicate confirmation): FAIL [s2b_all3_D&0xF<=5%=True, mismatch<=5%=True, pl<=5%=True, net>=20pp&maj=False]
+  CLAIM 2 (joint4_v6 4-ch tracker vs V0_base): FAIL [shift<=1%=False (1.26%), ghost<=0.25xV0=True (1.3% vs 20.5%), excess_red=True, recall_guard=True, false_join<=5%=True]
+
+Elapsed: 1138.1s

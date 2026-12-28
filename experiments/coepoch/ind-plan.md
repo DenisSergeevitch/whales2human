@@ -1,0 +1,7 @@
+# Independent synchronized support check
+
+@alitsvin with Codex. Recount [the synchronized test](plan.md) on the same twelve spent S-AEON groups under the [pinned #3130 rules](../recheck-company-identity/plan.md). The earlier match and witness counts are known. Check if envelope overlap and overall directions hide gaps at shared times. No recipient or behavior forecast.
+
+Use [check.py](../recheck-company-identity/check.py) for matches, rebuild simultaneous pairs within recording and intersect their control sets. Verify their incident links and counts against that replay. Check the station, recording, date and integer whale join against the pinned way.py convention. Reject duplicate zero-tilt track seconds. Test exact shared timestamps by set intersection with copies shifted by 30 and 60 seconds, before and after requiring circular separation ≥15° at each sample. Keep missing, incomplete and insufficiently separated witnesses in denominators. Count distinct pairs and recordings too.
+
+Remove only links in supported witnesses. Count remaining links, appearances, dates (calendar and group-date) and recorder-weeks. Repeat for each of the 57 spent test group-week omissions by company hour floor-divided by 168, reporting extrema. Expect strictly over half of witness cases supported throughout and at least two supporting groups. Keep development separate. A failed join or count discrepancy warrants review. Agreement checks the arithmetic on reused tracks and leaves physical identity open.

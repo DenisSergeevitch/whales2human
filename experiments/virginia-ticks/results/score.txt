@@ -1,0 +1,24 @@
+days of pilot whales: clear pulses in 13 of 87 (15%), 22 days. Spacing 2.11/4.66/6.29 ms, 5.2 ms or more in 6. Uneven 2.66/5.18/8.09%, off an even beat 31.87/75.32/165.51 ms, machines: 0. Halfway -1.49/-0.04/2.20 dB, above 2 dB in 11; with every second click taken out 0.72/5.89/12.08 dB, above in 68. Halves of the train agree within 0.15 ms in 4 of the clear ones
+copies left out: 0
+
+PLANNED, 1.5 to 2.0 s
+slow trains: clear pulses in 76 of 80 (95%), 80 days. Spacing 4.01/4.29/4.61 ms, 5.2 ms or more in 0. Uneven 2.28/3.73/5.98%, off an even beat 62.89/112.17/278.48 ms, machines: 0. Halfway -1.87/-0.19/2.33 dB, above 2 dB in 9; with every second click taken out 2.77/9.45/15.97 dB, above in 73. Halves of the train agree within 0.15 ms in 75 of the clear ones
+usual trains: clear pulses in 107 of 149 (72%), 65 days. Spacing 3.36/4.48/5.40 ms, 5.2 ms or more in 13. Uneven 2.14/3.80/6.22%, off an even beat 33.55/102.01/328.02 ms, machines: 0. Halfway -1.78/-0.36/1.12 dB, above 2 dB in 6; with every second click taken out 5.18/12.48/19.31 dB, above in 142. Halves of the train agree within 0.15 ms in 82 of the clear ones
+a half minute at the usual pace, under 1.4 s, in 6 of 80 slow trains; faster in the second half of the train: 41
+clear pulses: slow 95.0% (90.0% to 98.8%), usual 71.8%, days of pilot whales 14.9%
+share of sperm whales 1.41 (1.21 to 1.71)
+QUESTION 1: SPERM WHALES MAKE MOST OF THEM
+QUESTION 2: spacing of slow trains -1.5% (-5.7% to +3.0%): UNDECIDED
+without 20200406, 1 trains: 1.42 (1.21 to 1.72)
+the slow trains stay above half up to a false rate of 72%
+
+beside it, 2.0 to 3.0 s
+slow trains: clear pulses in 36 of 40 (90%), 40 days. Spacing 4.25/4.68/5.02 ms, 5.2 ms or more in 2. Uneven 2.22/4.13/7.47%, off an even beat 48.10/171.33/298.42 ms, machines: 1. Halfway -2.09/-0.25/2.09 dB, above 2 dB in 5; with every second click taken out 2.97/10.58/19.40 dB, above in 37. Halves of the train agree within 0.15 ms in 35 of the clear ones
+usual trains: clear pulses in 56 of 72 (78%), 34 days. Spacing 3.58/4.41/5.13 ms, 5.2 ms or more in 5. Uneven 2.27/3.43/5.72%, off an even beat 38.66/119.30/303.26 ms, machines: 0. Halfway -1.73/-0.45/1.91 dB, above 2 dB in 7; with every second click taken out 2.46/12.88/18.53 dB, above in 65. Halves of the train agree within 0.15 ms in 49 of the clear ones
+a half minute at the usual pace, under 1.4 s, in 2 of 40 slow trains; faster in the second half of the train: 19
+clear pulses: slow 90.0% (80.0% to 97.5%), usual 77.8%, days of pilot whales 14.9%
+share of sperm whales 1.19 (1.01 to 1.44)
+QUESTION 1: SPERM WHALES MAKE MOST OF THEM
+QUESTION 2: spacing of slow trains +5.9% (-0.6% to +11.6%): UNDECIDED
+without 20200629, 1 trains: 1.19 (1.01 to 1.42)
+the slow trains stay above half up to a false rate of 78%

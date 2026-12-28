@@ -22,7 +22,10 @@ in B2 lasts 1,199.84 s and B3 supplies five position files. The
 [methods paper](../../SOURCES.md#s185b-bahamas-tracks) describes
 20 minutes for the multiple-whale set D1 and shows five tracks.
 Use those as five hypotheses from **one** encounter. No confidence
-bounds come with the files.
+bounds come with the files. Later work places whales at four of these
+tracks. The second track fits the echo of the first whale at one
+microphone with its straight clicks at three others, and is probably
+no whale ([T-3786](../../discoveries/echo-ears.md#the-whale-that-is-not-there)).
 
 Two disjoint four-second stretches of the separate H1 WAV align
 to the soundtrack with correlations .670 and .691. The offsets are

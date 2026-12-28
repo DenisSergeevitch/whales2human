@@ -1,0 +1,55 @@
+July and August 2018: 1909 rows in 10 weeks
+  1, 2, 3 lines alone -5404 -4846 -4693   with a cloud -4712 -4537 -4569
+  with a cloud 2 lines gain +175 over 1 (0.092 a row), in 7 of 10 weeks: +25 +24 +63 -32 +32 +34 +37 +27 -16 -19. 3 lines over 2 -32. 2 lines alone over 1 line and a cloud -134, 3 lines alone +19
+  2 lines and a cloud: 4.26 ms with 45% of the rows, 4.61 ms with 27%, 8.0% apart, slope -5.1% per degree, scatter 0.7%; the cloud 4.45 ms with 29%, scatter 3.1%
+  3 lines and a cloud: 4.26 ms with 44%, 4.54 ms with 5%, 4.62 ms with 26%; the cloud 4.42 ms with 26%
+  1 line and a cloud: 4.26 ms with 47% of the rows, scatter 0.8%; the cloud 4.54 ms with 53%, scatter 3.0%
+without 21 to 24 July: 1573 rows in 10 weeks
+  1, 2, 3 lines alone -4488 -3759 -3716   with a cloud -3870 -3644 -3608
+  with a cloud 2 lines gain +226 over 1 (0.144 a row), in 8 of 10 weeks: +30 +23 +76 +3 +32 +39 +37 +28 -19 -22. 3 lines over 2 +35. 2 lines alone over 1 line and a cloud +111, 3 lines alone +154
+  2 lines and a cloud: 4.26 ms with 47% of the rows, 4.60 ms with 34%, 7.8% apart, slope -5.0% per degree, scatter 0.8%; the cloud 4.46 ms with 19%, scatter 3.5%
+  3 lines and a cloud: 4.26 ms with 46%, 4.53 ms with 9%, 4.62 ms with 30%; the cloud 4.41 ms with 15%
+  1 line and a cloud: 4.26 ms with 48% of the rows, scatter 0.8%; the cloud 4.56 ms with 52%, scatter 3.0%
+July: 1337 rows in 5 weeks
+  1, 2, 3 lines alone -3641 -3410 -3125   with a cloud -3215 -3124 -3083
+  with a cloud 2 lines gain +91 over 1 (0.068 a row), in 4 of 5 weeks: +22 +28 +71 -62 +32. 3 lines over 2 +40. 2 lines alone over 1 line and a cloud -196, 3 lines alone +90
+  2 lines and a cloud: 4.26 ms with 54% of the rows, 4.61 ms with 21%, 8.0% apart, slope -5.1% per degree, scatter 0.6%; the cloud 4.40 ms with 25%, scatter 3.1%
+  3 lines and a cloud: 4.26 ms with 60%, 4.41 ms with 11%, 4.61 ms with 24%; the cloud 4.45 ms with 5%
+  1 line and a cloud: 4.26 ms with 58% of the rows, scatter 0.7%; the cloud 4.52 ms with 42%, scatter 3.0%
+August: 572 rows in 6 weeks
+  1, 2, 3 lines alone -1552 -1322 -1334   with a cloud -1389 -1336 -1309
+  with a cloud 2 lines gain +53 over 1 (0.092 a row), in 6 of 6 weeks: +4 +4 +22 +15 +3 +5. 3 lines over 2 +27. 2 lines alone over 1 line and a cloud +68, 3 lines alone +55
+  2 lines and a cloud: 4.24 ms with 26% of the rows, 4.58 ms with 69%, 7.7% apart, slope -5.5% per degree, scatter 1.2%; the cloud 4.53 ms with 5%, scatter 3.0%
+  3 lines and a cloud: 4.24 ms with 21%, 4.53 ms with 29%, 4.62 ms with 40%; the cloud 4.40 ms with 10%
+  1 line and a cloud: 4.59 ms with 70% of the rows, scatter 1.3%; the cloud 4.28 ms with 30%, scatter 3.0%
+more lines beside the cloud, all of July and August, over 2: 3 lines -32, 4 lines -30, 5 lines -28
+the 2 lines beside the cloud, each with a slope of its own
+  4.26 ms -5.2% per degree, 4.61 ms -5.1% per degree, the cloud -5.3
+is there a hollow between 4.26 and 4.61 ms? Rows for each 1% of gap, carried to 11 degrees with -5.1% per degree
+  July and August: 390 at the shorter place, 253 at the longer, 48 in the emptiest 2% between, that is 19% of the smaller, 95% of draws of whole weeks up to 27%
+  without 21 to 24 July: 316 at the shorter place, 231 at the longer, 24 in the emptiest 2% between, that is 11% of the smaller, 95% of draws of whole weeks up to 15%
+  July: 340 at the shorter place, 144 at the longer, 11 in the emptiest 2% between, that is 8% of the smaller, 95% of draws of whole weeks up to 17%
+  August: 50 at the shorter place, 108 at the longer, 4 in the emptiest 2% between, that is 7% of the smaller, 95% of draws of whole weeks up to 14%
+  made-up rows of one set at 4.26 ms, 25 or 50% of them any gap within 6.5% of the middle, 572 rows, 400 tries: in the middle 80% of the smaller, at least 34%
+  made-up rows of one set at 4.61 ms, 25 or 50% of them any gap within 6.5% of the middle, 572 rows, 400 tries: in the middle 80% of the smaller, at least 33%
+spring 2019, the same spot: 1243 rows in 15 weeks
+  1, 2, 3 lines alone -3299 -3295 -3288   with a cloud -3235 -3237 -3237
+  with a cloud 2 lines gain -2 over 1 (-0.002 a row), in 5 of 15 weeks: +0 +0 +0 -0 +1 -0 -0 -1 -0 -0 -0 +0 -0 -0 -0. 3 lines over 2 -0. 2 lines alone over 1 line and a cloud -60, 3 lines alone -53
+  2 lines and a cloud: 4.19 ms with 3% of the rows, 4.54 ms with 19%, 8.0% apart, slope -4.7% per degree, scatter 0.7%; the cloud 4.33 ms with 79%, scatter 3.1%
+  3 lines and a cloud: 4.00 ms with 1%, 4.19 ms with 4%, 4.55 ms with 18%; the cloud 4.34 ms with 77%
+  1 line and a cloud: 4.54 ms with 19% of the rows, scatter 0.8%; the cloud 4.33 ms with 81%, scatter 3.1%
+spring 2020, 4 km away: 1197 rows in 17 weeks
+  1, 2, 3 lines alone -3672 -3680 -3695   with a cloud -3680 -3663 -3685
+  with a cloud 2 lines gain +17 over 1 (0.014 a row), in 10 of 17 weeks: +0 +0 +0 +2 -1 -5 -4 -1 +4 +1 +2 +6 +14 +3 -1 -2 -0. 3 lines over 2 -22. 2 lines alone over 1 line and a cloud +0, 3 lines alone -16
+  2 lines and a cloud: 4.77 ms with 18% of the rows, 5.88 ms with 0%, 20.9% apart, slope -4.9% per degree, scatter 1.8%; the cloud 4.42 ms with 81%, scatter 4.1%
+  3 lines and a cloud: 4.23 ms with 23%, 4.46 ms with 45%, 4.75 ms with 29%; the cloud 4.46 ms with 3%
+  1 line and a cloud: 5.89 ms with 0% of the rows, scatter 2.2%; the cloud 4.49 ms with 100%, scatter 4.8%
+one set made up at the longer or the shorter place, scatter 1%, among rows with any gap within 6.5% of the middle, 20 tries each: gain of 2 lines over 1, alone and with a cloud, 5, 50, 95%
+  4.25 ms, 25% any gap: alone +654 +686 +737   with a cloud +9 +14 +21
+  4.25 ms, 50% any gap: alone +446 +497 +526   with a cloud +22 +32 +39
+  4.60 ms, 25% any gap: alone +642 +680 +746   with a cloud +6 +15 +20
+  4.60 ms, 50% any gap: alone +429 +485 +526   with a cloud +21 +30 +41
+why the gaps of the autumn alone would not settle it
+  the summer with 1.5% more scatter for each row, 20 tries: with a cloud 2 lines gain 0.010 a row over 1 (0.003 to 0.017), as heard 0.092
+  26 to 31 August against all other nights, rows shared out between 2 lines: the shorter set -1.0% (18 rows), the longer set -1.5% (64 rows)
+  animals with a gap at random within 6.5% of the middle: chance that both places, 4.25 and 4.60 ms, are hit by one or more, within 2% and within 0.75%: 3 animals 39% and 7%, 5 animals 69% and 19%, 10 animals 95% and 49%

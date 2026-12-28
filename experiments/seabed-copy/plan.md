@@ -199,3 +199,5 @@ So every step gets a second look ([second_pulse.py](second_pulse.py)). The botto
 **Which count is the answer?** The plan fixed the recordings, the way to measure and the rule. It did not foresee a fault in the program. The first count stays on the page as it was made. We take the mended one as our answer, as it is what the plan meant to count. It goes against what we expected: a yes.
 
 The page is shorter since today. What it said in more detail stands word for word in [details.md](details.md).
+
+*Note of 12:28 UTC, 26 December 2026, no new count.* We went through this plan line by line and compared what it promises with the page. Two things were missing there. Under "The known sea floor" it says that the database of corals leans to rock, and that we say so where it decides. It decides at Wake. And it says that all sources are shown where more than one speaks. They stood only in [ground.csv](ground.csv). Both now stand on the page or in [details.md](details.md). No verdict changes.

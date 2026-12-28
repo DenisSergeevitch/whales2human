@@ -1,0 +1,518 @@
+link shift unique unmatched01 ambiguous01 unmatched19 ambiguous19
+link 0 2983 47 0 9 0
+link -30 0 3030 0 2992 0
+link 30 0 3030 0 2992 0
+screen table policy all dev nine missing nonpositive view opening eligible
+pairs table stage links missed listed_removals
+screen S01 old 3840 3030 198 0 0 11 72 115
+screen S01 list 3840 3030 198 0 0 18 67 113
+pairs S01 all 462 123 457
+pairs S01 dev 382 112 377
+pairs S01 nine 18 7 18
+pairs S01 old 2 2 2
+pairs S01 list 0 0 0
+lost S01 52 129
+screen S19A old 3933 2992 208 1 6 10 82 109
+screen S19A list 3933 2992 208 1 6 20 73 108
+pairs S19A all 461 128 454
+pairs S19A dev 381 117 374
+pairs S19A nine 19 9 20
+pairs S19A old 1 1 1
+pairs S19A list 0 0 0
+lost S19A 52 129
+day table mask policy date raw_hits issued O matched E edges size L U
+total table mask policy eligible raw_hits issued O matched E T78 edges disagree size L U minLOO maxLOO T843
+sign table mask policy positive tied negative tail
+boot table mask draws old_low old_high list_low list_high change_low change_high
+day S01 base old 2014-04-16 8 8 5 5 14/3 12 4 1 1
+day S01 base old 2014-04-24 0 0 0 0 0 0 0 0 0
+day S01 base old 2014-04-29 0 0 0 0 0 0 0 0 0
+day S01 base old 2015-03-02 39 40 35 36 43/2 98 14 0 5
+day S01 base old 2015-03-19 5 5 1 1 1 1 1 0 0
+day S01 base old 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S01 base old 2015-03-31 11 11 8 8 4 18 5 2 3
+total S01 base old 115 71 74 52 54 98/3 PASS 139 0 28 4 11 2 4 PASS
+day S19A base old 2014-04-16 7 8 5 5 14/3 12 4 1 1
+day S19A base old 2014-04-24 0 0 0 0 0 0 0 0 0
+day S19A base old 2014-04-29 0 0 0 0 0 0 0 0 0
+day S19A base old 2015-03-02 37 38 33 34 41/2 92 14 1 6
+day S19A base old 2015-03-19 3 4 1 1 1 1 1 0 0
+day S19A base old 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S19A base old 2015-03-31 10 10 7 7 7/2 16 5 2 3
+total S19A base old 109 65 70 49 51 187/6 PASS 131 0 28 5 12 3 5 PASS
+day common base old 2014-04-16 - - - - - 12 4 1 1
+day common base old 2014-04-24 - - - - - 0 0 0 0
+day common base old 2014-04-29 - - - - - 0 0 0 0
+day common base old 2015-03-02 - - - - - 89 13 0 5
+day common base old 2015-03-19 - - - - - 1 1 0 0
+day common base old 2015-03-26 - - - - - 10 4 1 2
+day common base old 2015-03-31 - - - - - 16 5 2 3
+total common base old - - - - - - - 128 0 27 4 11 2 4 PASS
+day S01 base list 2014-04-16 8 8 5 5 14/3 12 4 1 1
+day S01 base list 2014-04-24 0 0 0 0 0 0 0 0 0
+day S01 base list 2014-04-29 0 0 0 0 0 0 0 0 0
+day S01 base list 2015-03-02 39 40 35 36 43/2 98 14 0 5
+day S01 base list 2015-03-19 5 5 1 1 1 1 1 0 0
+day S01 base list 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S01 base list 2015-03-31 9 9 6 6 19/6 13 4 1 3
+total S01 base list 113 69 72 50 52 191/6 PASS 134 0 27 3 11 2 3 PASS
+day S19A base list 2014-04-16 7 8 5 5 14/3 12 4 1 1
+day S19A base list 2014-04-24 0 0 0 0 0 0 0 0 0
+day S19A base list 2014-04-29 0 0 0 0 0 0 0 0 0
+day S19A base list 2015-03-02 37 38 33 34 41/2 92 14 1 6
+day S19A base list 2015-03-19 3 4 1 1 1 1 1 0 0
+day S19A base list 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S19A base list 2015-03-31 9 9 6 6 19/6 13 4 1 3
+total S19A base list 108 64 69 48 50 185/6 PASS 128 0 27 4 12 3 4 PASS
+day common base list 2014-04-16 - - - - - 12 4 1 1
+day common base list 2014-04-24 - - - - - 0 0 0 0
+day common base list 2014-04-29 - - - - - 0 0 0 0
+day common base list 2015-03-02 - - - - - 89 13 0 5
+day common base list 2015-03-19 - - - - - 1 1 0 0
+day common base list 2015-03-26 - - - - - 10 4 1 2
+day common base list 2015-03-31 - - - - - 13 4 1 3
+total common base list - - - - - - - 125 0 26 3 11 2 3 PASS
+sign S01 base old 3 2 0 1/8
+sign S01 base list 3 2 0 1/8
+boot S01 base 3125 1 7 1 5 -3 0
+sign S19A base old 4 1 0 1/16
+sign S19A base list 4 1 0 1/16
+boot S19A base 3125 2 8 2 5 -3 0
+sign common base old 3 2 0 1/8
+sign common base list 3 2 0 1/8
+boot common base 3125 1 7 1 5 -3 0
+day S01 lost old 2014-04-16 8 8 5 5 14/3 12 4 1 1
+day S01 lost old 2014-04-24 0 0 0 0 0 0 0 0 0
+day S01 lost old 2014-04-29 0 0 0 0 0 0 0 0 0
+day S01 lost old 2015-03-02 37 38 28 29 68/3 79 16 1 4
+day S01 lost old 2015-03-19 5 5 1 1 1 1 1 0 0
+day S01 lost old 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S01 lost old 2015-03-31 11 11 8 8 4 18 5 2 3
+total S01 lost old 113 69 72 45 47 203/6 PASS 120 0 30 5 10 3 5 PASS
+day S19A lost old 2014-04-16 7 8 5 5 14/3 12 4 1 1
+day S19A lost old 2014-04-24 0 0 0 0 0 0 0 0 0
+day S19A lost old 2014-04-29 0 0 0 0 0 0 0 0 0
+day S19A lost old 2015-03-02 35 36 26 27 43/2 74 16 2 3
+day S19A lost old 2015-03-19 3 4 1 1 1 1 1 0 0
+day S19A lost old 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S19A lost old 2015-03-31 10 10 7 7 7/2 16 5 2 3
+total S19A lost old 107 63 68 42 44 193/6 PASS 113 0 30 6 9 4 6 PASS
+day common lost old 2014-04-16 - - - - - 12 4 1 1
+day common lost old 2014-04-24 - - - - - 0 0 0 0
+day common lost old 2014-04-29 - - - - - 0 0 0 0
+day common lost old 2015-03-02 - - - - - 72 16 2 3
+day common lost old 2015-03-19 - - - - - 1 1 0 0
+day common lost old 2015-03-26 - - - - - 10 4 1 2
+day common lost old 2015-03-31 - - - - - 16 5 2 3
+total common lost old - - - - - - - 111 0 30 6 9 4 6 PASS
+day S01 lost list 2014-04-16 8 8 5 5 14/3 12 4 1 1
+day S01 lost list 2014-04-24 0 0 0 0 0 0 0 0 0
+day S01 lost list 2014-04-29 0 0 0 0 0 0 0 0 0
+day S01 lost list 2015-03-02 37 38 28 29 68/3 79 16 1 4
+day S01 lost list 2015-03-19 5 5 1 1 1 1 1 0 0
+day S01 lost list 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S01 lost list 2015-03-31 9 9 6 6 19/6 13 4 1 3
+total S01 lost list 111 67 70 43 45 33 PASS 115 0 29 4 10 3 4 PASS
+day S19A lost list 2014-04-16 7 8 5 5 14/3 12 4 1 1
+day S19A lost list 2014-04-24 0 0 0 0 0 0 0 0 0
+day S19A lost list 2014-04-29 0 0 0 0 0 0 0 0 0
+day S19A lost list 2015-03-02 35 36 26 27 43/2 74 16 2 3
+day S19A lost list 2015-03-19 3 4 1 1 1 1 1 0 0
+day S19A lost list 2015-03-26 8 10 3 4 3/2 10 4 1 2
+day S19A lost list 2015-03-31 9 9 6 6 19/6 13 4 1 3
+total S19A lost list 106 62 67 41 43 191/6 PASS 110 0 29 5 9 3 5 PASS
+day common lost list 2014-04-16 - - - - - 12 4 1 1
+day common lost list 2014-04-24 - - - - - 0 0 0 0
+day common lost list 2014-04-29 - - - - - 0 0 0 0
+day common lost list 2015-03-02 - - - - - 72 16 2 3
+day common lost list 2015-03-19 - - - - - 1 1 0 0
+day common lost list 2015-03-26 - - - - - 10 4 1 2
+day common lost list 2015-03-31 - - - - - 13 4 1 3
+total common lost list - - - - - - - 108 0 29 5 9 3 5 PASS
+sign S01 lost old 4 1 0 1/16
+sign S01 lost list 4 1 0 1/16
+boot S01 lost 3125 2 8 2 5 -3 0
+sign S19A lost old 4 1 0 1/16
+sign S19A lost list 4 1 0 1/16
+boot S19A lost 3125 3 9 2 8 -3 0
+sign common lost old 4 1 0 1/16
+sign common lost list 4 1 0 1/16
+boot common lost 3125 3 9 2 8 -3 0
+day S01 strict old 2014-04-16 7 7 5 5 14/3 12 4 1 1
+day S01 strict old 2014-04-24 0 0 0 0 0 0 0 0 0
+day S01 strict old 2014-04-29 0 0 0 0 0 0 0 0 0
+day S01 strict old 2015-03-02 34 35 25 26 65/3 73 16 2 3
+day S01 strict old 2015-03-19 5 5 1 1 1 1 1 0 0
+day S01 strict old 2015-03-26 4 4 2 2 0 2 1 1 1
+day S01 strict old 2015-03-31 6 6 3 3 5/3 5 2 0 2
+total S01 strict old 97 56 57 36 37 29 PASS 93 0 24 4 7 2 4 PASS
+day S19A strict old 2014-04-16 7 8 5 5 14/3 12 4 1 1
+day S19A strict old 2014-04-24 0 0 0 0 0 0 0 0 0
+day S19A strict old 2014-04-29 0 0 0 0 0 0 0 0 0
+day S19A strict old 2015-03-02 32 33 24 25 21 69 15 0 3
+day S19A strict old 2015-03-19 3 4 1 1 1 1 1 0 0
+day S19A strict old 2015-03-26 4 4 2 2 0 2 1 1 1
+day S19A strict old 2015-03-31 6 6 3 3 5/3 5 2 0 2
+total S19A strict old 93 52 55 35 36 85/3 PASS 89 0 23 2 7 1 2 PASS
+day common strict old 2014-04-16 - - - - - 12 4 1 1
+day common strict old 2014-04-24 - - - - - 0 0 0 0
+day common strict old 2014-04-29 - - - - - 0 0 0 0
+day common strict old 2015-03-02 - - - - - 67 15 1 3
+day common strict old 2015-03-19 - - - - - 1 1 0 0
+day common strict old 2015-03-26 - - - - - 2 1 1 1
+day common strict old 2015-03-31 - - - - - 5 2 0 2
+total common strict old - - - - - - - 87 0 23 3 7 2 3 PASS
+day S01 strict list 2014-04-16 7 7 5 5 14/3 12 4 1 1
+day S01 strict list 2014-04-24 0 0 0 0 0 0 0 0 0
+day S01 strict list 2014-04-29 0 0 0 0 0 0 0 0 0
+day S01 strict list 2015-03-02 34 35 25 26 65/3 73 16 2 3
+day S01 strict list 2015-03-19 5 5 1 1 1 1 1 0 0
+day S01 strict list 2015-03-26 4 4 2 2 0 2 1 1 1
+day S01 strict list 2015-03-31 6 6 3 3 5/3 5 2 0 2
+total S01 strict list 97 56 57 36 37 29 PASS 93 0 24 4 7 2 4 PASS
+day S19A strict list 2014-04-16 7 8 5 5 14/3 12 4 1 1
+day S19A strict list 2014-04-24 0 0 0 0 0 0 0 0 0
+day S19A strict list 2014-04-29 0 0 0 0 0 0 0 0 0
+day S19A strict list 2015-03-02 32 33 24 25 21 69 15 0 3
+day S19A strict list 2015-03-19 3 4 1 1 1 1 1 0 0
+day S19A strict list 2015-03-26 4 4 2 2 0 2 1 1 1
+day S19A strict list 2015-03-31 6 6 3 3 5/3 5 2 0 2
+total S19A strict list 93 52 55 35 36 85/3 PASS 89 0 23 2 7 1 2 PASS
+day common strict list 2014-04-16 - - - - - 12 4 1 1
+day common strict list 2014-04-24 - - - - - 0 0 0 0
+day common strict list 2014-04-29 - - - - - 0 0 0 0
+day common strict list 2015-03-02 - - - - - 67 15 1 3
+day common strict list 2015-03-19 - - - - - 1 1 0 0
+day common strict list 2015-03-26 - - - - - 2 1 1 1
+day common strict list 2015-03-31 - - - - - 5 2 0 2
+total common strict list - - - - - - - 87 0 23 3 7 2 3 PASS
+sign S01 strict old 3 2 0 1/8
+sign S01 strict list 3 2 0 1/8
+boot S01 strict 3125 1 7 1 7 0 0
+sign S19A strict old 2 3 0 1/4
+sign S19A strict list 2 3 0 1/4
+boot S19A strict 3125 0 4 0 4 0 0
+sign common strict old 3 2 0 1/8
+sign common strict list 3 2 0 1/8
+boot common strict 3125 1 5 1 5 0 0
+cases table line tag S19A_link k left peer/left arms
+case S01 2 sw061b 2 15 1 52/5,466/3,129/4 b0,b1
+case S01 2 sw061b 2 15 1 407/2,50/2,38/3 s0,s1
+case S01 2 sw061b 2 15 1 466/3,407/2,50/2 l0,l1
+case S01 3 sw061b 3 18 1 - l0,l1,s0,s1
+case S01 3 sw061b 3 18 1 52/2,129/1 b0,b1
+case S01 38 sw061b 38 17 1 - l0,l1,s0,s1
+case S01 38 sw061b 38 17 1 129/2,52/3 b0,b1
+case S01 39 sw061b 39 17 2 482/2,481/2,480/2 b0,b1,l0,l1,s0,s1
+case S01 42 sw061b 42 14 2 476/2,129/5,400/2 b0,b1
+case S01 42 sw061b 42 14 2 476/2,400/2,119/3 s0,s1
+case S01 42 sw061b 42 14 2 476/2,400/2,881/3 l0,l1
+case S01 45 sw061b 45 14 2 400/2,476/2,119/3 s0,s1
+case S01 45 sw061b 45 14 2 400/2,476/2,129/5 b0,b1
+case S01 45 sw061b 45 14 2 400/2,476/2,881/3 l0,l1
+case S01 46 sw061b 46 17 1 124/1,480/2,3/2 l0,l1,s0,s1
+case S01 46 sw061b 46 17 1 129/2,52/3,124/1 b0,b1
+case S01 48 sw061b 48 15 1 38/3,50/2,121/3 s0,s1
+case S01 48 sw061b 48 15 1 129/4,466/3,38/3 b0,b1
+case S01 48 sw061b 48 15 1 466/3,38/3,50/2 l0,l1
+case S01 50 sw061b 50 16 1 38/2,466/2,479/2 l0,l1
+case S01 50 sw061b 50 16 1 38/2,479/2,46/2 s0,s1
+case S01 50 sw061b 50 16 1 129/3,38/2,466/2 b0,b1
+case S01 51 sw061b 51 17 1 124/1,52/3,129/2 b0,b1
+case S01 51 sw061b 51 17 1 124/1,480/2,3/2 l0,l1,s0,s1
+case S01 52 sw061b 52 19 1 - b0,b1
+case S01 56 sw061b 56 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 119 sw061b 119 15 2 38/3,50/2,121/3 s0,s1
+case S01 119 sw061b 119 15 2 129/4,466/3,38/3 b0,b1
+case S01 119 sw061b 119 15 2 466/3,38/3,50/2 l0,l1
+case S01 121 sw061b 121 16 2 38/2,129/3,466/2 b0,b1
+case S01 121 sw061b 121 16 2 38/2,466/2,479/2 l0,l1
+case S01 121 sw061b 121 16 2 38/2,479/2,328/3 s0,s1
+case S01 123 sw061b 123 16 1 38/2,479/2,46/2 s0,s1
+case S01 123 sw061b 123 16 1 466/2,38/2,52/4 b0,b1
+case S01 123 sw061b 123 16 1 466/2,38/2,479/2 l0,l1
+case S01 124 sw061b 124 18 0 - l0,l1,s0,s1
+case S01 124 sw061b 124 18 0 129/1,52/2 b0,b1
+case S01 129 sw061b 129 19 0 - b0,b1
+case S01 155 sw061b 155 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 232 sw061b 229 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 234 sw061b 231 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 267 sw061b 264 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 268 sw061b 265 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 328 sw061b 324 17 2 124/1,3/2,480/2 l0,l1,s0,s1
+case S01 328 sw061b 324 17 2 129/2,52/3,124/1 b0,b1
+case S01 329 sw061b 325 17 2 52/3,124/1,129/2 b0,b1
+case S01 329 sw061b 325 17 2 124/1,480/2,3/2 l0,l1,s0,s1
+case S01 360 sw061b 356 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 398 sw061b 394 14 1 476/2,129/5,400/2 b0,b1
+case S01 398 sw061b 394 14 1 476/2,400/2 s0,s1
+case S01 398 sw061b 394 14 1 476/2,400/2,881/3 l0,l1
+case S01 400 sw061b 396 15 1 - s0,s1
+case S01 400 sw061b 396 15 1 129/4,466/3,52/5 b0,b1
+case S01 400 sw061b 396 15 1 466/3 l0,l1
+case S01 401 sw061b - 15 2 50/2,38/3,407/2 s0,s1
+case S01 401 sw061b - 15 2 129/4,52/5,466/3 b0,b1
+case S01 401 sw061b - 15 2 466/3,50/2,38/3 l0,l1
+case S01 404 sw061b 398 16 1 46/2,479/2,38/2 s0,s1
+case S01 404 sw061b 398 16 1 52/4,466/2,46/2 b0,b1
+case S01 404 sw061b 398 16 1 466/2,46/2,479/2 l0,l1
+case S01 407 sw061b 401 16 1 38/2,46/2,479/2 s0,s1
+case S01 407 sw061b 401 16 1 38/2,466/2,46/2 l0,l1
+case S01 407 sw061b 401 16 1 129/3,38/2,466/2 b0,b1
+case S01 410 sw061b 404 17 1 124/1,480/2,3/2 b0,b1,l0,l1,s0,s1
+case S01 412 sw061b 406 15 2 407/2,121/3,883/2 b0,b1,l0,l1,s0,s1
+case S01 415 sw061b 409 17 1 52/3,124/1,129/2 b0,b1
+case S01 415 sw061b 409 17 1 124/1,480/2,3/2 l0,l1,s0,s1
+case S01 466 sw061b 460 17 1 124/1 l0,l1
+case S01 466 sw061b 460 17 1 129/2,52/3,124/1 b0,b1
+case S01 476 sw061b 470 15 1 - l0,l1,s0,s1
+case S01 476 sw061b 470 15 1 129/4 b0,b1
+case S01 477 sw061b 471 12 4 398/3,476/4,42/4 s0,s1
+case S01 477 sw061b 471 12 4 466/6,881/5,398/3 b0,b1,l0,l1
+case S01 479 sw061b 473 17 1 124/1 l0,l1,s0,s1
+case S01 479 sw061b 473 17 1 129/2,52/3,124/1 b0,b1
+case S01 480 sw061b 474 18 1 - l0,l1,s0,s1
+case S01 480 sw061b 474 18 1 52/2,129/1 b0,b1
+case S01 481 sw061b 475 18 1 - l0,l1,s0,s1
+case S01 481 sw061b 475 18 1 52/2,129/1 b0,b1
+case S01 482 sw061b 476 18 1 - l0,l1,s0,s1
+case S01 482 sw061b 476 18 1 52/2,129/1 b0,b1
+case S01 483 sw061b 477 17 1 480/2,482/2,3/2 b0,b1,l0,l1,s0,s1
+case S01 702 sw061b 695 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 879 sw061b 869 17 1 124/1,3/2,480/2 l0,l1,s0,s1
+case S01 879 sw061b 869 17 1 129/2,52/3,124/1 b0,b1
+case S01 881 sw061b 871 15 2 129/4,466/3,52/5 b0,b1
+case S01 881 sw061b 871 15 2 466/3,50/2,38/3 l0,l1
+case S01 883 sw061b 873 16 1 38/2,46/2,479/2 s0,s1
+case S01 883 sw061b 873 16 1 466/2,38/2,46/2 l0,l1
+case S01 883 sw061b 873 16 1 466/2,52/4,38/2 b0,b1
+case S01 903 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1062 sw061b 1049 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1065 sw061b 1052 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1066 sw061b 1053 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1067 sw061b 1054 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1069 sw061b 1056 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1075 sw061b 1062 20 0 1066/1 b0,b1,l0,l1,s0,s1
+case S01 1160 sw061b 1147 19 1 - b0,b1,l0,l1
+case S01 1162 sw061b 1149 19 1 - b0,b1,l0,l1,s0,s1
+case S01 1224 sw061b 1211 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1225 sw061b 1212 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1226 sw061b 1213 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1362 sw078a 1347 19 1 - b0,b1,l0,l1,s0,s1
+case S01 1363 sw078a - 16 1 - b0,b1,l0,l1,s0,s1
+case S01 1365 sw078a 1349 17 0 - b0,b1,l0,l1,s0,s1
+case S01 1468 sw078a 1451 8 0 1470/0 b0,b1,l0,l1,s0,s1
+case S01 1470 sw078a 1453 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1510 sw078c 1486 18 1 - b0,b1,l0,l1,s0,s1
+case S01 1549 sw078c 1525 0 -1 - b0,b1,l0,l1
+case S01 1676 sw085a 1649 16 2 1688/3 s0,s1
+case S01 1676 sw085a 1649 16 2 1688/3,1844/4,1701/3 b0,b1,l0,l1
+case S01 1688 sw085a 1660 17 2 - b0,b1,l0,l1,s0,s1
+case S01 1690 sw085a 1662 18 1 - s0,s1
+case S01 1690 sw085a 1662 18 1 1703/3,1847/2 b0,b1,l0,l1
+case S01 1701 sw085a 1673 17 2 - b0,b1,l0,l1
+case S01 1703 sw085a 1675 19 2 - b0,b1,l0,l1
+case S01 1706 sw085a 1678 18 1 - b0,b1,l0,l1
+case S01 1760 sw085a 1732 16 2 1688/3 s0,s1
+case S01 1760 sw085a 1732 16 2 1688/3,1844/4,1701/3 b0,b1,l0,l1
+case S01 1762 sw085a 1734 17 3 1706/2,1690/2 b0,b1,l0,l1
+case S01 1766 sw085a 1738 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1767 sw085a 1739 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1768 sw085a 1740 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1769 sw085a 1741 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 1844 sw085a 1814 17 3 - b0,b1,l0,l1
+case S01 1847 sw085a 1817 19 1 - b0,b1,l0,l1
+case S01 1984 sw085a 1951 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2100 sw090a 2067 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2184 sw090a 2150 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2185 sw090a 2151 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2186 sw090a 2152 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2204 sw090a 2170 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2206 sw090a 2172 18 1 - s0,s1
+case S01 2206 sw090a 2172 18 1 2339/2,2322/3 b0,b1,l0,l1
+case S01 2208 sw090a 2174 17 1 2321/3,2336/2,2322/4 b0,b1,l0,l1
+case S01 2294 sw090a 2260 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2295 sw090a 2261 9 0 2296/0,2204/2,2332/8 b0,b1,l0,l1,s0,s1
+case S01 2296 sw090a 2262 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2297 sw090a 2263 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 2321 sw090b 2287 19 1 - b0,b1,l0,l1,s0,s1
+case S01 2322 sw090b 2288 20 1 - b0,b1,l0,l1
+case S01 2332 sw090b 2298 15 2 - b0,b1,l0,l1,s0,s1
+case S01 2336 sw090b 2302 18 1 2321/2 s0,s1
+case S01 2336 sw090b 2302 18 1 2322/3,2321/2,2339/2 b0,b1,l0,l1
+case S01 2339 sw090b 2305 19 1 2322/2 b0,b1,l0,l1
+case S01 2461 sw090b 2427 16 1 2321/4 b0,b1,l0,l1,s0,s1
+case S01 2494 sw090b 2459 18 1 2339/2,2322/3 b0,l0
+case S01 2496 sw090b 2461 17 1 2321/3,2336/2,2322/4 b0,l0
+case S01 3130 sw106a 3226 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3132 sw106a 3228 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3133 sw106a 3229 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3136 sw106a 3230 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3137 sw106a 3231 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3139 sw106a 3233 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3141 sw106a 3235 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3213 sw106a 3307 21 1 3222/1,3216/2 b0,b1,l0,l1,s0,s1
+case S01 3215 sw106a 3309 20 2 3221/2,3213/2,3216/3 b0,b1,l0,l1,s0,s1
+case S01 3216 sw106a 3310 22 1 - b0,b1,l0,l1,s0,s1
+case S01 3219 sw106a 3313 23 1 - b0,b1,l0,l1
+case S01 3220 sw106a 3314 20 1 3221/2,3213/2 b0,b1,l0,l1,s0,s1
+case S01 3221 sw106a 3315 21 1 3222/1,3216/2 b0,b1,l0,l1,s0,s1
+case S01 3222 sw106a 3316 22 0 - b0,b1,l0,l1,s0,s1
+case S01 3224 sw106a 3318 0 -1 - b0,b1,l0,l1,s0,s1
+case S01 3233 sw106a 3327 8 0 3139/0,3133/0,3136/1 b0,b1,l0,l1,s0,s1
+case S01 3298 sw106b 3392 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2 sw061b - 15 1 52/5,460/3,129/4 b0,b1
+case S19A 2 sw061b - 15 1 401/2,50/2,38/3 s0,s1
+case S19A 2 sw061b - 15 1 460/3,401/2,50/2 l0,l1
+case S19A 3 sw061b - 18 1 - l0,l1,s0,s1
+case S19A 3 sw061b - 18 1 52/2,129/1 b0,b1
+case S19A 38 sw061b - 17 1 - l0,l1,s0,s1
+case S19A 38 sw061b - 17 1 129/2,52/3 b0,b1
+case S19A 39 sw061b - 17 2 476/2,475/2,474/2 b0,b1,l0,l1,s0,s1
+case S19A 42 sw061b - 14 2 470/2,119/3,48/2 s0,s1
+case S19A 42 sw061b - 14 2 470/2,129/5,871/3 b0,b1
+case S19A 42 sw061b - 14 2 470/2,871/3,460/4 l0,l1
+case S19A 45 sw061b - 14 2 470/2,119/3,48/2 s0,s1
+case S19A 45 sw061b - 14 2 470/2,129/5,871/3 b0,b1
+case S19A 45 sw061b - 14 2 470/2,871/3,460/4 l0,l1
+case S19A 46 sw061b - 17 1 124/1,474/2,3/2 l0,l1,s0,s1
+case S19A 46 sw061b - 17 1 129/2,52/3,124/1 b0,b1
+case S19A 48 sw061b - 15 1 38/3,50/2,121/3 s0,s1
+case S19A 48 sw061b - 15 1 129/4,460/3,38/3 b0,b1
+case S19A 48 sw061b - 15 1 460/3,38/3,50/2 l0,l1
+case S19A 50 sw061b - 16 1 38/2,460/2,473/2 l0,l1
+case S19A 50 sw061b - 16 1 38/2,473/2,46/2 s0,s1
+case S19A 50 sw061b - 16 1 129/3,38/2,460/2 b0,b1
+case S19A 51 sw061b - 17 1 124/1,52/3,129/2 b0,b1
+case S19A 51 sw061b - 17 1 124/1,474/2,3/2 l0,l1,s0,s1
+case S19A 52 sw061b - 19 1 - b0,b1
+case S19A 56 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 119 sw061b - 15 2 38/3,50/2,121/3 s0,s1
+case S19A 119 sw061b - 15 2 129/4,460/3,38/3 b0,b1
+case S19A 119 sw061b - 15 2 460/3,38/3,50/2 l0,l1
+case S19A 121 sw061b - 16 2 38/2,129/3,460/2 b0,b1
+case S19A 121 sw061b - 16 2 38/2,460/2,473/2 l0,l1
+case S19A 121 sw061b - 16 2 38/2,473/2,324/3 s0,s1
+case S19A 123 sw061b - 16 1 38/2,473/2,46/2 s0,s1
+case S19A 123 sw061b - 16 1 460/2,38/2,52/4 b0,b1
+case S19A 123 sw061b - 16 1 460/2,38/2,473/2 l0,l1
+case S19A 124 sw061b - 18 0 - l0,l1,s0,s1
+case S19A 124 sw061b - 18 0 129/1,52/2 b0,b1
+case S19A 129 sw061b - 19 0 - b0,b1
+case S19A 155 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 229 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 231 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 264 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 265 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 324 sw061b - 17 2 124/1,3/2,474/2 l0,l1,s0,s1
+case S19A 324 sw061b - 17 2 129/2,52/3,124/1 b0,b1
+case S19A 325 sw061b - 17 2 52/3,124/1,129/2 b0,b1
+case S19A 325 sw061b - 17 2 124/1,474/2,3/2 l0,l1,s0,s1
+case S19A 356 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 394 sw061b - 14 1 470/2 s0,s1
+case S19A 394 sw061b - 14 1 470/2,129/5,871/3 b0,b1
+case S19A 394 sw061b - 14 1 470/2,871/3 l0,l1
+case S19A 398 sw061b - 16 1 46/2,473/2,38/2 s0,s1
+case S19A 398 sw061b - 16 1 52/4,460/2,46/2 b0,b1
+case S19A 398 sw061b - 16 1 460/2,46/2,473/2 l0,l1
+case S19A 401 sw061b - 16 1 38/2,46/2,473/2 s0,s1
+case S19A 401 sw061b - 16 1 38/2,460/2,46/2 l0,l1
+case S19A 401 sw061b - 16 1 129/3,38/2,460/2 b0,b1
+case S19A 404 sw061b - 17 1 124/1,474/2,3/2 b0,b1,l0,l1,s0,s1
+case S19A 406 sw061b - 15 2 401/2,121/3,873/2 b0,b1,l0,l1,s0,s1
+case S19A 409 sw061b - 17 1 52/3,124/1,129/2 b0,b1
+case S19A 409 sw061b - 17 1 124/1,474/2,3/2 l0,l1,s0,s1
+case S19A 460 sw061b - 17 1 124/1 l0,l1
+case S19A 460 sw061b - 17 1 129/2,52/3,124/1 b0,b1
+case S19A 470 sw061b - 15 1 - l0,l1,s0,s1
+case S19A 470 sw061b - 15 1 129/4 b0,b1
+case S19A 471 sw061b - 12 4 394/3,470/4,42/4 s0,s1
+case S19A 471 sw061b - 12 4 460/6,871/5,394/3 b0,b1,l0,l1
+case S19A 473 sw061b - 17 1 124/1 l0,l1,s0,s1
+case S19A 473 sw061b - 17 1 129/2,52/3,124/1 b0,b1
+case S19A 474 sw061b - 18 1 - l0,l1,s0,s1
+case S19A 474 sw061b - 18 1 52/2,129/1 b0,b1
+case S19A 475 sw061b - 18 1 - l0,l1,s0,s1
+case S19A 475 sw061b - 18 1 52/2,129/1 b0,b1
+case S19A 476 sw061b - 18 1 - l0,l1,s0,s1
+case S19A 476 sw061b - 18 1 52/2,129/1 b0,b1
+case S19A 477 sw061b - 17 1 474/2,476/2,3/2 b0,b1,l0,l1,s0,s1
+case S19A 695 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 869 sw061b - 17 1 124/1,3/2,474/2 l0,l1,s0,s1
+case S19A 869 sw061b - 17 1 129/2,52/3,124/1 b0,b1
+case S19A 871 sw061b - 15 2 129/4,460/3,52/5 b0,b1
+case S19A 871 sw061b - 15 2 460/3,50/2,38/3 l0,l1
+case S19A 873 sw061b - 16 1 38/2,46/2,473/2 s0,s1
+case S19A 873 sw061b - 16 1 460/2,38/2,46/2 l0,l1
+case S19A 873 sw061b - 16 1 460/2,52/4,38/2 b0,b1
+case S19A 1049 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1052 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1053 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1054 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1056 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1062 sw061b - 20 0 1053/1 b0,b1,l0,l1,s0,s1
+case S19A 1147 sw061b - 19 1 - b0,b1,l0,l1
+case S19A 1149 sw061b - 19 1 - b0,b1,l0,l1,s0,s1
+case S19A 1211 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1212 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1213 sw061b - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1347 sw078a - 19 19 - b0,b1,l0,l1,s0,s1
+case S19A 1349 sw078a - 17 0 - b0,b1,l0,l1,s0,s1
+case S19A 1451 sw078a - 8 0 1453/0 b0,b1,l0,l1,s0,s1
+case S19A 1453 sw078a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1486 sw078c - 18 1 - b0,b1,l0,l1,s0,s1
+case S19A 1525 sw078c - 0 -1 - b0,b1,l0,l1
+case S19A 1649 sw085a - 16 2 1660/3 s0,s1
+case S19A 1649 sw085a - 16 2 1660/3,1814/4,1673/3 b0,b1,l0,l1
+case S19A 1660 sw085a - 17 2 - b0,b1,l0,l1,s0,s1
+case S19A 1662 sw085a - 18 1 - s0,s1
+case S19A 1662 sw085a - 18 1 1675/3,1817/2 b0,b1,l0,l1
+case S19A 1673 sw085a - 17 2 - b0,b1,l0,l1
+case S19A 1675 sw085a - 19 2 - b0,b1,l0,l1
+case S19A 1678 sw085a - 18 1 - b0,b1,l0,l1
+case S19A 1732 sw085a - 16 2 1660/3 s0,s1
+case S19A 1732 sw085a - 16 2 1660/3,1814/4,1673/3 b0,b1,l0,l1
+case S19A 1734 sw085a - 17 3 1678/2,1662/2 b0,b1,l0,l1
+case S19A 1738 sw085a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1739 sw085a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1740 sw085a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1741 sw085a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 1814 sw085a - 17 3 - b0,b1,l0,l1
+case S19A 1817 sw085a - 19 1 - b0,b1,l0,l1
+case S19A 1951 sw085a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2067 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2150 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2151 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2152 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2170 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2172 sw090a - 18 1 - s0,s1
+case S19A 2172 sw090a - 18 1 2305/2,2288/3 b0,b1,l0,l1
+case S19A 2174 sw090a - 17 1 2287/3,2302/2,2288/4 b0,b1,l0,l1
+case S19A 2260 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2261 sw090a - 9 0 2262/0,2170/2,2298/8 b0,b1,l0,l1,s0,s1
+case S19A 2262 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2263 sw090a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 2287 sw090b - 19 1 - b0,b1,l0,l1,s0,s1
+case S19A 2288 sw090b - 20 1 - b0,b1,l0,l1
+case S19A 2298 sw090b - 15 2 - b0,b1,l0,l1,s0,s1
+case S19A 2302 sw090b - 18 1 2287/2 s0,s1
+case S19A 2302 sw090b - 18 1 2288/3,2287/2,2305/2 b0,b1,l0,l1
+case S19A 2305 sw090b - 19 1 2288/2 b0,b1,l0,l1
+case S19A 2427 sw090b - 16 1 2287/4 b0,b1,l0,l1,s0,s1
+case S19A 2461 sw090b - 17 1 2287/3,2302/2,2288/4 b0,l0
+case S19A 3226 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3228 sw106a - 9 13 - b0,b1,l0,l1,s0,s1
+case S19A 3229 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3230 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3231 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3233 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3235 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3307 sw106a - 21 1 3316/1,3310/2 b0,b1,l0,l1,s0,s1
+case S19A 3309 sw106a - 20 2 3315/2,3307/2,3310/3 b0,b1,l0,l1,s0,s1
+case S19A 3310 sw106a - 22 1 - b0,b1,l0,l1,s0,s1
+case S19A 3314 sw106a - 20 1 3315/2,3307/2 b0,b1,l0,l1,s0,s1
+case S19A 3315 sw106a - 21 1 3316/1,3310/2 b0,b1,l0,l1,s0,s1
+case S19A 3316 sw106a - 22 0 - b0,b1,l0,l1,s0,s1
+case S19A 3318 sw106a - 0 -1 - b0,b1,l0,l1,s0,s1
+case S19A 3327 sw106a - 8 0 3233/0,3229/0,3230/1 b0,b1,l0,l1,s0,s1
+case S19A 3392 sw106b - 0 -1 - b0,b1,l0,l1,s0,s1

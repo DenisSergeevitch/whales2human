@@ -1,0 +1,16 @@
+T-2953 repeated: 51 cells, 3489 codas, 48 dates, -0.3048 [-0.4093, -0.1858], p 0.0001
+Every coda once: pooled 51 cells, 3254 codas, 48 dates. One whale 38 cells, 1233 codas, 26 dates, 15 whales
+  up to 2012 24 cells, 492 codas, 16 dates. Matched pooled cells 22, with 32 one-whale cells
+
+From the pooled cells: mean correlation of first and last gap +0.616, true spread between cells 0.341
+Pooling alone gives the published score if whales differ in the two opening gaps by 1.47 times the spread of one whale
+
+400 made-up tables per line        one whale  pooled minus one   WITHIN_WHALE  POOLING  UNDECIDED
+no effect                           +0.003            -0.001           5.2%     6.2%      88.5%
+inside each whale                   -0.298            +0.002          94.8%     0.0%       5.2%
+pooling alone                       +0.001            -0.377           3.5%    53.5%      43.0%
+no effect, clipped                  +0.015            +0.003           5.0%     5.2%      89.8%
+inside each whale, clipped          -0.271            +0.007          91.8%     0.5%       7.8%
+pooling alone, clipped              +0.018            -0.330           3.5%    64.2%      32.2%
+
+Stop rule: passed, a verdict may be given

@@ -1,0 +1,51 @@
+retag.csv, 3933 rows, 76 moved tables with the same columns
+   76 of 76  as many rows
+   76 of 76  every time is a number, and times go up within a recording
+   76 of 76  the same columns have gaps
+   76 of 76  the side is known for as many calls outside sw133b
+   76 of 76  the wearer's calls stand at the same times
+   76 of 76  each call keeps its number and its clicks
+  rows that hold the call of the same row of the published table: published 3933
+    turned  938 to 1031, as published in 0 of 28
+    family  8 to 127, as published in 0 of 28
+    all     11 to 92, as published in 0 of 20
+  rows in recordings that the published table does not have: published 0
+    turned  0 to 0, as published in 28 of 28
+    family  0 to 0, as published in 28 of 28
+    all     0 to 0, as published in 20 of 20
+  seconds before the first or after the last published call of the recording, at most: published 0
+    turned  3 to 17, as published in 0 of 28
+    family  4 to 33, as published in 0 of 28
+    all     4 to 9, as published in 0 of 20
+  times of a row that go back behind the row before it, of the same tag: published 0
+    turned  0 to 0, as published in 28 of 28
+    family  0 to 0, as published in 28 of 28
+    all     0 to 0, as published in 20 of 20
+  calls of which the side is known: published 3776
+    turned  3776 to 3776, as published in 28 of 28
+    family  3744 to 3783, as published in 1 of 28
+    all     3766 to 3791, as published in 1 of 20
+  calls with the number 1 of the wearer, but of another whale by the column Focal: published 0
+    turned  0 to 0, as published in 28 of 28
+    family  1 to 4, as published in 0 of 28
+    all     0 to 1, as published in 6 of 20
+sperm-whale-dialogues.csv, 3840 rows, 76 moved tables with the same columns
+   76 of 76  as many rows
+   76 of 76  every time is a number, and times go up within a recording
+   76 of 76  the same columns have gaps
+  rows that hold the call of the same row of the published table: published 3840
+    turned  897 to 989, as published in 0 of 28
+    family  9 to 94, as published in 0 of 28
+    all     7 to 46, as published in 0 of 20
+  rows in recordings that the published table does not have: published 0
+    turned  0 to 0, as published in 28 of 28
+    family  0 to 0, as published in 28 of 28
+    all     85 to 120, as published in 0 of 20
+  seconds before the first or after the last published call of the recording, at most: published 0
+    turned  12 to 77, as published in 0 of 28
+    family  31 to 249, as published in 0 of 28
+    all     9 to 249, as published in 0 of 20
+  times of a row that go back behind the row before it, of the same tag: published 0
+    turned  0 to 2, as published in 2 of 28
+    family  1 to 4, as published in 0 of 28
+    all     1 to 5, as published in 0 of 20

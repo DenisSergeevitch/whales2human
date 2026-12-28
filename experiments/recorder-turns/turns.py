@@ -204,7 +204,8 @@ def strangers(real, whales):
 
 
 def tries(real, near, rate, times, rng):
-    """Scores when one whale of each pair is replaced by a stranger and the recorder turns by one rate in each recording."""
+    """Scores when one whale of each pair is replaced by a stranger and the recorder turns by one rate in each recording.
+    WRONG for the question: what was heard has a turn in it already, and here comes another. once.py counts it once."""
     out = []
     for _ in range(times):
         turns, new = {}, []

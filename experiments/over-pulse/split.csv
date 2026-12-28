@@ -1,0 +1,4 @@
+role,date_code,all,other,large,same_time,missing,eligible,pulse_right,pulse_wrong,pulse_hold,tempo_right,tempo_wrong,tempo_hold,tracker_right,tracker_wrong
+dev,sw090,56,0,0,0,11,45,34,10,1,6,39,0,4,41
+held,sw091,7,0,0,0,2,5,4,1,0,5,0,0,0,5
+held,sw119,6,0,0,0,2,4,4,0,0,4,0,0,2,2

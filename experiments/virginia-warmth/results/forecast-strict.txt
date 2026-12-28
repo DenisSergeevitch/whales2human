@@ -1,0 +1,10 @@
+summer 2018: 784 pieces with a strict row, 771 in the score, 21 fall out, 34 come in
+  slope: -4.33% per degree (-5.59 to -3.07)
+  a level for every 14 nights: -4.06% per degree (-5.48 to -2.64)
+  as low on 0.0% of 70 wrong dates
+  the plan would say: THE FORECAST HOLDS
+  level: the nights lie +2.04% from the foretold line (in the score +2.07%), the plan would say: the level does not hold. Error of a night 3.1% with the temperature, 5.5% without
+the known recordings with a strict row, from which the forecast would then come
+  both: -4.65% per degree (-5.27 to -4.03), 293 pieces
+  VAC2018-510: 4.351 ms at 11 degrees
+  VAC2019-510: 4.526 ms at 11 degrees

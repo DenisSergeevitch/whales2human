@@ -176,3 +176,10 @@ could also change the price. A practical next check is to measure
 whether independent observers can answer the proposed comparisons
 reproducibly while blinded to forecasts, and count abstentions.
 No evidence was obtained here about hearing or response.
+
+## If one coda cannot be checked
+
+[Suppressing all questions involving a single coda](../../experiments/caller-loss/README.md)
+can leave three score differences ambiguous together, even with every
+other answer known. At E=2 this maximum survives each date omission.
+The earlier budgets assume answers can be obtained.
