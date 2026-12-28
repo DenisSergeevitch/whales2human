@@ -1,0 +1,1322 @@
+clip	s19a_line	focal	click_idx	has_tab	c0_ipi_ms	gross_gt5pct	c0_conf	c0_reason	c0_snr_db	c0_ac_r	c0_guard	c0_clipped	c1_ipi_ms	c1_conf	ch_agree
+1204	2	1	0	1	3.1320	0	low	xcheck_fail	75.95	0.333	0	0	3.1318	confident	
+1204	2	1	1	1	3.1435	0	confident	ok	68.59	0.349	0	0	3.1482	confident	1
+1204	2	1	2	1	3.1191	0	confident	ok	67.21	0.318	0	0	3.1183	confident	1
+1204	2	1	3	1	3.1061	0	confident	ok	73.51	0.301	0	0	3.1121	confident	1
+1204	2	1	4	1	3.1148	0	confident	ok	72.67	0.292	0	0	3.1125	confident	1
+1204	2	1	5	1	3.1201	0	confident	ok	73.54	0.291	0	0	3.1153	confident	1
+1204	2	1	6	1	3.1185	0	confident	ok	73.10	0.283	0	0	3.1123	confident	1
+1204	2	1	7	1	3.1131	0	confident	ok	71.35	0.287	0	0	3.1120	confident	1
+1204	2	1	8	1	3.1068	0	confident	ok	68.52	0.283	0	0	3.1065	confident	1
+1204	2	1	9	1	3.1069	0	confident	ok	69.47	0.292	0	0	3.1039	confident	1
+1204	2	1	10	1	3.1029	0	confident	ok	68.89	0.293	0	0	3.0985	confident	1
+1204	2	1	11	1	3.0970	0	confident	ok	65.86	0.288	0	0	3.0927	confident	1
+1204	2	1	12	1	3.0858	0	confident	ok	70.93	0.289	0	0	3.0746	confident	1
+1204	2	1	13	1	3.0591	0	confident	ok	70.67	0.285	0	0	3.0640	confident	1
+1204	2	1	14	1	3.0567	0	confident	ok	68.97	0.290	0	0	3.0670	confident	1
+1204	2	1	15	1	3.0690	0	low	xcheck_fail	72.67	0.301	0	0	3.0649	low	
+1204	2	1	16	1	3.0738	0	low	xcheck_fail	73.66	0.302	0	0	3.0726	low	
+1205	3	1	0	1	3.1648	0	low	xcheck_fail	76.86	0.293	0	0	3.1413	low	
+1205	3	1	1	1	3.1619	0	confident	ok	67.85	0.297	0	0	3.1448	low	
+1205	3	1	2	1	3.1384	0	low	xcheck_fail	73.24	0.287	0	0	3.1067	low	
+1205	3	1	3	1	3.0531	0	confident	ok	74.60	0.283	0	0	3.0741	low	
+1205	3	1	4	1	3.1374	0	low	xcheck_fail	74.10	0.291	0	0	3.1316	low	
+1205	3	1	5	1	3.1430	0	low	xcheck_fail	75.01	0.277	0	0	3.1000	low	
+1205	3	1	6	1	3.0318	0	confident	ok	42.38	0.246	0	0	3.1972	low	
+1205	3	1	7	1	3.1046	0	low	xcheck_fail	66.32	0.317	0	0	3.1144	low	
+1205	3	1	8	1	3.0958	0	low	xcheck_fail	67.12	0.318	0	0	3.1137	low	
+1205	3	1	9	1	3.1215	0	low	xcheck_fail	72.00	0.321	0	0	3.1382	low	
+1205	3	1	10	1	3.1232	0	low	xcheck_fail	71.00	0.310	0	0	3.1134	low	
+1205	3	1	11	1	3.1175	0	low	xcheck_fail	71.92	0.304	0	0	3.1182	confident	
+1205	3	1	12	1	3.1098	0	low	xcheck_fail	73.46	0.286	0	0	3.1157	confident	
+1205	3	1	13	1	3.1088	0	confident	ok	74.41	0.270	0	0	3.0997	confident	1
+1205	3	1	14	1	3.0997	0	confident	ok	72.45	0.261	0	0	3.0899	confident	1
+1205	3	1	15	1	3.0924	0	confident	ok	75.79	0.262	0	0	3.0962	confident	1
+1205	3	1	16	1	3.0980	0	confident	ok	76.71	0.269	0	0	3.0942	confident	1
+1205	3	1	17	1	3.0921	0	confident	ok	76.94	0.278	0	0	3.0858	confident	1
+1205	3	1	18	1	3.0908	0	confident	ok	76.95	0.284	0	0	3.0652	low	
+1205	3	1	19	1	3.0733	0	low	xcheck_fail	79.17	0.277	0	0	3.0484	low	
+1206	4	1	0	1	3.0257	0	low	xcheck_fail	84.74	0.279	0	0	2.9956	confident	
+1206	4	1	1	1	2.9902	0	low	xcheck_fail	90.92	0.287	0	0	2.9801	confident	
+1206	4	1	2	1	3.0005	0	low	xcheck_fail	89.55	0.268	0	0	2.9973	low	
+1206	4	1	3	1	2.9821	1	low	xcheck_fail	89.33	0.257	0	0	2.9922	low	
+1206	4	1	4	1	2.9916	1	low	xcheck_fail	88.91	0.272	0	0	3.0040	low	
+1207	5	1	0	1	3.0441	0	low	xcheck_fail	88.95	0.368	0	0	3.0390	low	
+1207	5	1	1	1	3.0443	0	low	xcheck_fail	90.83	0.342	0	0	3.0360	low	
+1207	5	1	2	1	3.0532	0	low	xcheck_fail	90.74	0.332	0	0	3.0510	low	
+1207	5	1	3	1	2.9648	0	confident	ok	90.74	0.329	0	0	2.9910	low	
+1207	5	1	4	1	2.9757	0	confident	ok	89.04	0.355	0	0	2.9968	low	
+1208	6	1	0	1	3.0839	0	low	xcheck_fail	92.31	0.340	0	1	3.0120	low	
+1208	6	1	1	1	3.0053	0	low	xcheck_fail	90.43	0.298	0	0	3.0018	low	
+1208	6	1	2	1	3.0121	0	low	xcheck_fail	90.81	0.311	0	1	3.0056	low	
+1208	6	1	3	1	3.0035	0	low	xcheck_fail	92.50	0.276	0	0	3.0018	low	
+1208	6	1	4	1	3.0852	0	confident	ok	89.98	0.291	0	0	3.0915	confident	1
+1209	7	1	0	1	3.1087	0	confident	ok	90.41	0.293	0	1	3.1088	confident	1
+1209	7	1	1	1	3.0117	0	low	xcheck_fail	91.77	0.295	0	0	3.0146	low	
+1209	7	1	2	1	3.0098	0	low	xcheck_fail	92.33	0.288	0	0	3.0132	low	
+1209	7	1	3	1	3.0094	0	low	xcheck_fail	91.34	0.274	0	0	3.0059	low	
+1209	7	1	4	1	3.0056	0	low	xcheck_fail	90.21	0.277	0	0	3.0001	confident	
+1210	8	1	0	1	3.0127	0	low	xcheck_fail	83.76	0.317	0	0	2.9974	low	
+1210	8	1	1	1	3.0062	0	low	xcheck_fail	85.91	0.291	0	0	3.0067	low	
+1210	8	1	2	1	3.0126	0	low	xcheck_fail	91.95	0.284	0	0	3.0121	low	
+1210	8	1	3	1	3.0065	0	low	xcheck_fail	91.33	0.283	0	0	3.0043	low	
+1210	8	1	4	1	3.0122	0	low	xcheck_fail	89.23	0.286	0	0	3.0094	low	
+1211	9	1	0	1	3.0072	0	low	xcheck_fail	91.11	0.299	0	1	3.0062	low	
+1211	9	1	1	1	3.0082	0	low	xcheck_fail	89.33	0.289	0	1	3.0082	low	
+1211	9	1	2	1	3.0108	0	low	xcheck_fail	93.74	0.276	0	0	3.0083	low	
+1211	9	1	3	1	3.0072	0	low	xcheck_fail	92.64	0.271	0	0	3.0039	low	
+1211	9	1	4	1	3.0079	0	low	xcheck_fail	93.74	0.272	0	0	3.0047	low	
+1212	12	1	0	1	3.0103	0	low	xcheck_fail	92.91	0.295	0	1	3.0122	low	
+1212	12	1	1	1	3.0092	0	low	xcheck_fail	91.45	0.295	0	0	3.0134	low	
+1212	12	1	2	1	3.0108	0	low	xcheck_fail	93.20	0.281	0	0	3.0146	low	
+1212	12	1	3	1	3.0066	0	low	xcheck_fail	92.50	0.271	0	0	3.0114	low	
+1212	12	1	4	1	3.0106	0	low	xcheck_fail	93.40	0.276	0	0	3.0119	low	
+1213	14	1	0	1	3.0318	0	low	xcheck_fail	94.09	0.301	0	0	3.0275	low	
+1213	14	1	1	1	3.0323	0	low	xcheck_fail	92.80	0.293	0	0	3.0266	low	
+1213	14	1	2	1	3.0365	0	low	xcheck_fail	93.25	0.289	0	0	3.0302	low	
+1213	14	1	3	1	3.0294	0	low	xcheck_fail	95.37	0.282	0	0	3.0250	low	
+1213	14	1	4	1	3.0255	0	low	xcheck_fail	89.51	0.296	0	0	3.0228	low	
+1214	17	1	0	1	3.0370	0	confident	ok	85.42	0.329	0	0	3.0443	low	
+1214	17	1	1	1	3.0385	0	confident	ok	83.55	0.330	0	0	3.0472	confident	1
+1214	17	1	2	1	3.0371	0	confident	ok	83.78	0.324	0	0	3.0421	confident	1
+1214	17	1	3	1	3.0328	0	confident	ok	86.26	0.334	0	0	3.0387	confident	1
+1214	17	1	4	1	3.0261	0	confident	ok	86.79	0.336	0	0	3.0304	confident	1
+1215	18	1	0	1	3.0213	0	confident	ok	87.03	0.342	0	0	3.0301	confident	1
+1215	18	1	1	1	3.0261	0	confident	ok	89.14	0.329	0	0	3.0361	confident	1
+1215	18	1	2	1	3.0249	0	confident	ok	85.50	0.333	0	0	3.0337	confident	1
+1215	18	1	3	1	3.0225	0	confident	ok	90.25	0.323	0	0	3.0323	confident	1
+1215	18	1	4	1	3.0248	0	confident	ok	49.91	0.322	0	0	3.0354	confident	1
+1216	21	1	0	1	3.0073	0	confident	ok	91.39	0.313	0	0	3.0128	confident	1
+1216	21	1	1	1	3.0093	0	confident	ok	88.80	0.312	0	0	3.0139	confident	1
+1216	21	1	2	1	3.0089	0	confident	ok	88.61	0.317	0	0	3.0120	confident	1
+1216	21	1	3	1	3.0211	0	confident	ok	88.96	0.342	0	0	3.0189	confident	1
+1216	21	1	4	1	3.0221	0	confident	ok	80.23	0.347	0	0	3.0210	confident	1
+1217	23	1	0	1	3.0029	0	confident	ok	91.35	0.335	0	0	3.0090	confident	1
+1217	23	1	1	1	3.0031	0	confident	ok	91.64	0.318	0	0	3.0098	confident	1
+1217	23	1	2	1	2.9942	0	confident	ok	90.59	0.304	0	0	3.0013	confident	1
+1217	23	1	3	1	2.9948	0	confident	ok	87.82	0.304	0	0	3.0033	confident	1
+1217	23	1	4	1	2.9972	0	confident	ok	92.42	0.304	0	0	3.0056	confident	1
+1218	26	1	0	1	3.0794	0	confident	ok	83.17	0.347	0	0	3.0739	confident	1
+1218	26	1	1	1	3.0861	0	confident	ok	90.47	0.336	0	0	3.0799	confident	1
+1218	26	1	2	1	3.0856	0	confident	ok	90.90	0.322	0	0	3.0789	confident	1
+1218	26	1	3	1	3.0860	0	confident	ok	89.93	0.318	0	0	3.0079	low	
+1218	26	1	4	1	3.0828	0	confident	ok	90.84	0.319	0	0	3.0099	low	
+1219	28	1	0	1	3.0129	0	low	xcheck_fail	55.88	0.318	0	0	3.0256	confident	
+1219	28	1	1	1	3.0242	0	confident	ok	90.09	0.314	0	0	3.0383	confident	1
+1219	28	1	2	1	3.0122	0	low	xcheck_fail	90.11	0.303	0	0	3.0284	confident	
+1219	28	1	3	1	3.0041	0	low	xcheck_fail	90.55	0.305	0	0	3.0170	confident	
+1219	28	1	4	1	3.0058	0	low	xcheck_fail	89.30	0.310	0	1	3.0170	confident	
+1220	30	1	0	1	3.0073	0	confident	ok	91.48	0.348	0	0	3.0101	confident	1
+1220	30	1	1	1	3.0054	0	confident	ok	90.39	0.332	0	0	3.0146	confident	1
+1220	30	1	2	1	3.0050	0	low	xcheck_fail	91.13	0.320	0	0	3.0136	confident	
+1220	30	1	3	1	3.0028	0	low	xcheck_fail	90.67	0.325	0	0	3.0082	confident	
+1220	30	1	4	1	3.0051	0	confident	ok	89.83	0.330	0	0	3.0082	low	
+1221	32	1	0	1	3.0116	0	confident	ok	89.91	0.366	0	0	3.0089	confident	1
+1221	32	1	1	1	3.0092	0	confident	ok	88.80	0.359	0	0	3.0096	confident	1
+1221	32	1	2	1	3.0022	0	confident	ok	91.72	0.338	0	0	3.0054	confident	1
+1221	32	1	3	1	3.0025	0	confident	ok	91.92	0.342	0	0	3.0052	confident	1
+1221	32	1	4	1	3.0027	0	confident	ok	91.17	0.343	0	0	3.0055	confident	1
+1222	34	1	0	1	3.0103	0	confident	ok	84.26	0.319	0	0	3.0125	confident	1
+1222	34	1	1	1	3.0128	0	confident	ok	87.07	0.318	0	0	3.0142	confident	1
+1222	34	1	2	1	3.0080	0	confident	ok	85.69	0.307	0	1	3.0118	confident	1
+1222	34	1	3	1	3.0067	0	confident	ok	87.31	0.308	0	0	3.0097	confident	1
+1222	34	1	4	1	3.0064	0	confident	ok	87.22	0.315	0	0	3.0087	confident	1
+1223	38	1	0	1	3.0483	0	confident	ok	85.70	0.277	0	0	3.0588	confident	1
+1223	38	1	1	1	3.0431	0	confident	ok	76.23	0.277	0	0	3.0557	confident	1
+1223	38	1	2	1	3.0401	0	confident	ok	80.73	0.268	0	0	3.0479	confident	1
+1223	38	1	3	1	3.0374	0	confident	ok	84.14	0.261	0	0	3.0443	confident	1
+1223	38	1	4	1	3.0388	0	confident	ok	85.59	0.268	0	0	3.0463	confident	1
+1223	38	1	5	1	3.0399	0	confident	ok	82.38	0.269	0	0	3.0504	confident	1
+1223	38	1	6	1	3.0376	0	confident	ok	82.81	0.265	0	0	3.0456	confident	1
+1223	38	1	7	1	3.0385	0	confident	ok	79.69	0.269	0	0	3.0495	confident	1
+1223	38	1	8	1	3.0372	0	confident	ok	79.66	0.265	0	0	3.0478	confident	1
+1223	38	1	9	1	3.0391	0	confident	ok	78.83	0.268	0	0	3.0495	confident	1
+1223	38	1	10	1	3.0370	0	confident	ok	78.76	0.266	0	0	3.0445	confident	1
+1223	38	1	11	1	3.0374	0	confident	ok	81.86	0.260	0	0	3.0440	confident	1
+1223	38	1	12	1	3.0400	0	confident	ok	81.17	0.256	0	0	3.0454	confident	1
+1223	38	1	13	1	3.0374	0	confident	ok	81.29	0.263	0	0	3.0421	confident	1
+1223	38	1	14	1	3.0343	0	confident	ok	81.05	0.265	0	0	3.0412	confident	1
+1223	38	1	15	1	3.0366	0	confident	ok	80.80	0.282	0	0	3.0424	confident	1
+1223	38	1	16	1	3.0377	0	confident	ok	83.64	0.291	0	0	3.0457	confident	1
+1223	38	1	17	1	3.0363	0	confident	ok	85.66	0.273	0	0	3.0422	confident	1
+1223	38	1	18	1	3.0407	0	confident	ok	84.78	0.305	0	0	3.0491	confident	1
+1224	39	1	0	1	3.0408	0	confident	ok	89.08	0.286	0	0	3.0456	confident	1
+1224	39	1	1	1	3.0291	0	confident	ok	74.49	0.294	0	0	3.0353	confident	1
+1224	39	1	2	1	3.0285	0	confident	ok	74.11	0.277	0	0	3.0343	confident	1
+1224	39	1	3	1	3.0245	0	confident	ok	76.18	0.278	0	0	3.0303	confident	1
+1224	39	1	4	1	3.0239	1	confident	ok	77.56	0.273	0	0	3.0298	confident	1
+1224	39	1	5	1	3.0325	0	confident	ok	78.31	0.295	0	0	3.0364	confident	1
+1224	39	1	6	1	3.0301	0	confident	ok	73.87	0.281	0	0	3.0375	confident	1
+1224	39	1	7	1	3.0313	0	confident	ok	82.93	0.276	0	0	3.0374	confident	1
+1224	39	1	8	1	3.0330	0	confident	ok	75.72	0.275	0	0	3.0479	low	
+1224	39	1	9	1	3.0329	0	confident	ok	74.06	0.275	0	0	3.0517	low	
+1224	39	1	10	1	3.0350	0	confident	ok	71.57	0.289	0	0	3.0494	confident	1
+1224	39	1	11	1	3.0883	0	low	xcheck_fail	76.11	0.278	0	0	3.0827	low	
+1224	39	1	12	1	3.0856	0	low	xcheck_fail	79.09	0.282	0	0	3.0934	low	
+1224	39	1	13	1	3.0971	0	low	xcheck_fail	74.27	0.260	0	0	3.0998	confident	
+1224	39	1	14	1	3.0236	0	confident	ok	78.50	0.259	0	0	1.0461	low	
+1224	39	1	15	1	3.0189	0	confident	ok	81.54	0.226	0	0	0.9923	low	
+1224	39	1	16	1	3.0343	0	low	xcheck_fail	78.36	0.263	0	0	3.0446	confident	
+1224	39	1	17	1	3.0280	0	confident	ok	35.38	0.240	0	0	3.0211	confident	1
+1224	39	1	18	1	3.0024	0	confident	ok	82.64	0.263	0	0	3.0110	confident	1
+1224	39	1	19	1	3.0379	0	confident	ok	88.64	0.259	0	0	3.0483	confident	1
+1225	42	1	0	1	0.9868	1	low	edge_or_out_of_range	85.65	0.387	3	0	1.0039	low	
+1225	42	1	1	1	3.1186	0	confident	ok	79.93	0.291	0	0	3.1163	confident	1
+1225	42	1	2	1	3.1147	0	confident	ok	83.29	0.292	0	0	3.1116	confident	1
+1225	42	1	3	1	3.1197	0	low	xcheck_fail	76.38	0.277	0	0	3.1173	confident	
+1225	42	1	4	1	3.1052	0	confident	ok	73.01	0.279	0	0	3.1164	confident	1
+1225	42	1	5	1	3.0812	0	confident	ok	75.95	0.277	0	0	3.1092	confident	1
+1225	42	1	6	1	3.0846	0	confident	ok	77.96	0.273	0	0	3.1029	confident	1
+1225	42	1	7	1	3.0851	0	confident	ok	36.61	0.236	0	0	3.0975	confident	1
+1225	42	1	8	1	3.0699	0	confident	ok	77.02	0.264	0	0	3.0960	confident	1
+1225	42	1	9	1	3.0927	0	confident	ok	76.20	0.263	0	0	3.1077	confident	1
+1225	42	1	10	1	3.0861	0	confident	ok	76.81	0.251	0	0	3.0540	confident	1
+1225	42	1	11	1	2.2084	1	confident	ok	77.99	0.282	0	0	2.2392	confident	1
+1225	42	1	12	1	2.2268	1	confident	ok	79.85	0.252	0	0	3.0442	confident	0
+1225	42	1	13	1	3.0398	0	confident	ok	66.19	0.267	0	0	3.0380	confident	1
+1225	42	1	14	1	3.0346	0	confident	ok	82.90	0.257	0	0	3.0379	confident	1
+1225	42	1	15	1	3.0308	0	confident	ok	81.50	0.250	0	0	3.0439	confident	1
+1225	42	1	16	1	3.0278	0	confident	ok	81.63	0.241	0	0	3.0327	confident	1
+1226	45	1	0	1	3.1270	0	confident	ok	79.66	0.304	0	0	3.1274	confident	1
+1226	45	1	1	1	3.1202	0	confident	ok	76.33	0.285	0	0	3.1177	confident	1
+1226	45	1	2	1	3.1273	0	confident	ok	81.59	0.292	0	0	3.1239	confident	1
+1226	45	1	3	1	3.1267	0	confident	ok	78.95	0.284	0	0	3.1253	confident	1
+1226	45	1	4	1	3.1293	0	confident	ok	78.80	0.282	0	0	3.1284	confident	1
+1226	45	1	5	1	3.1316	0	confident	ok	42.73	0.267	0	0	3.1299	confident	1
+1226	45	1	6	1	3.1315	0	confident	ok	74.81	0.281	0	0	3.1295	confident	1
+1226	45	1	7	1	3.1309	0	confident	ok	75.04	0.282	0	0	3.1291	confident	1
+1226	45	1	8	1	3.1243	0	confident	ok	72.54	0.277	0	0	3.1230	confident	1
+1226	45	1	9	1	3.1189	0	confident	ok	75.53	0.275	0	0	3.1209	confident	1
+1226	45	1	10	1	3.0440	0	confident	ok	76.43	0.259	0	0	3.1065	confident	1
+1226	45	1	11	1	3.0396	0	confident	ok	80.09	0.256	0	0	3.0445	confident	1
+1226	45	1	12	1	3.0345	0	confident	ok	64.10	0.251	0	0	3.0361	confident	1
+1226	45	1	13	1	3.0303	0	confident	ok	84.28	0.258	0	0	3.0350	confident	1
+1226	45	1	14	1	3.0282	0	confident	ok	81.29	0.252	0	0	3.0334	confident	1
+1226	45	1	15	1	3.0281	0	confident	ok	83.50	0.255	0	0	3.0338	confident	1
+1226	45	1	16	1	3.0265	0	confident	ok	83.13	0.266	0	0	3.0302	confident	1
+1227	46	1	0	1	3.1428	0	confident	ok	87.14	0.302	0	0	3.1428	confident	1
+1227	46	1	1	1	3.1216	0	low	xcheck_fail	72.11	0.284	0	0	3.1197	confident	
+1227	46	1	2	1	3.1265	0	confident	ok	85.95	0.287	0	0	3.1244	confident	1
+1227	46	1	3	1	3.1313	0	confident	ok	84.12	0.299	0	0	3.1308	confident	1
+1227	46	1	4	1	3.1351	0	confident	ok	78.84	0.304	0	0	3.1362	confident	1
+1227	46	1	5	1	3.1357	0	confident	ok	79.91	0.307	0	0	3.1369	confident	1
+1227	46	1	6	1	3.1379	0	confident	ok	80.20	0.305	0	0	3.1380	confident	1
+1227	46	1	7	1	3.1353	0	confident	ok	77.59	0.296	0	0	3.1333	confident	1
+1227	46	1	8	1	3.1305	0	confident	ok	79.56	0.284	0	0	3.1271	confident	1
+1227	46	1	9	1	3.1295	0	confident	ok	80.44	0.278	0	0	3.1233	confident	1
+1227	46	1	10	1	3.1211	0	confident	ok	73.75	0.272	0	0	3.1105	confident	1
+1227	46	1	11	1	3.1136	0	confident	ok	79.54	0.263	0	0	3.1013	confident	1
+1227	46	1	12	1	3.0924	0	confident	ok	80.80	0.261	0	0	3.0775	confident	1
+1227	46	1	13	1	3.0634	0	confident	ok	83.33	0.261	0	0	3.0670	confident	1
+1227	46	1	14	1	3.0536	0	confident	ok	84.03	0.261	0	0	3.0594	confident	1
+1227	46	1	15	1	3.0486	0	confident	ok	38.29	0.233	0	0	3.0532	confident	1
+1227	46	1	16	1	3.0443	0	confident	ok	84.89	0.258	0	0	3.0498	confident	1
+1227	46	1	17	1	3.0422	0	confident	ok	78.78	0.262	0	0	3.0477	confident	1
+1227	46	1	18	1	3.0407	0	confident	ok	80.90	0.264	0	0	3.0442	confident	1
+1228	48	1	0	1	3.1466	0	confident	ok	86.39	0.309	0	0	3.1550	confident	1
+1228	48	1	1	1	3.1335	0	confident	ok	76.15	0.301	0	0	3.1365	low	
+1228	48	1	2	1	3.1312	0	confident	ok	81.76	0.293	0	0	3.1339	confident	1
+1228	48	1	3	1	3.1346	0	confident	ok	83.38	0.292	0	0	3.1363	confident	1
+1228	48	1	4	1	3.1300	0	confident	ok	80.19	0.285	0	0	3.1299	confident	1
+1228	48	1	5	1	3.1306	0	confident	ok	79.99	0.273	0	0	3.1269	confident	1
+1228	48	1	6	1	3.1343	0	confident	ok	81.84	0.282	0	0	3.1319	confident	1
+1228	48	1	7	1	3.1319	0	confident	ok	78.74	0.282	0	0	3.1304	confident	1
+1228	48	1	8	1	3.1249	0	confident	ok	71.33	0.290	0	0	3.1200	confident	1
+1228	48	1	9	1	3.1243	0	confident	ok	81.25	0.272	0	0	3.1211	confident	1
+1228	48	1	10	1	3.1188	0	confident	ok	80.70	0.263	0	0	3.1143	confident	1
+1228	48	1	11	1	3.1096	0	confident	ok	82.15	0.252	0	0	3.0525	confident	1
+1228	48	1	12	1	3.0432	0	confident	ok	82.71	0.253	0	0	3.0464	confident	1
+1228	48	1	13	1	3.0382	0	confident	ok	82.61	0.246	0	0	3.0417	confident	1
+1228	48	1	14	1	3.0368	0	confident	ok	82.29	0.271	0	0	3.0398	confident	1
+1228	48	1	15	1	3.0370	0	confident	ok	85.23	0.278	0	0	3.0398	confident	1
+1228	48	1	16	1	3.0360	0	confident	ok	84.17	0.281	0	0	3.0393	confident	1
+1229	50	1	0	1	3.1357	0	low	xcheck_fail	86.79	0.303	0	0	3.1312	low	
+1229	50	1	1	1	3.1164	0	confident	ok	73.76	0.291	0	0	3.1009	low	
+1229	50	1	2	1	3.1155	0	confident	ok	83.75	0.291	0	0	3.0969	low	
+1229	50	1	3	1	3.1083	0	confident	ok	84.94	0.284	0	0	3.0847	low	
+1229	50	1	4	1	3.1237	0	confident	ok	86.09	0.296	0	0	3.1150	confident	1
+1229	50	1	5	1	3.1151	0	confident	ok	81.68	0.287	0	0	3.1039	confident	1
+1229	50	1	6	1	3.1184	0	confident	ok	85.29	0.283	0	0	3.1110	confident	1
+1229	50	1	7	1	3.1145	0	confident	ok	81.60	0.281	0	0	3.1042	confident	1
+1229	50	1	8	1	3.1025	0	confident	ok	81.27	0.270	0	0	3.0759	confident	1
+1229	50	1	9	1	3.1073	0	confident	ok	84.07	0.270	0	0	3.0756	confident	1
+1229	50	1	10	1	3.1012	0	confident	ok	83.39	0.267	0	0	3.0692	confident	1
+1229	50	1	11	1	3.0566	0	confident	ok	83.52	0.263	0	0	3.0609	confident	1
+1229	50	1	12	1	3.0548	0	confident	ok	83.82	0.264	0	0	3.0598	confident	1
+1229	50	1	13	1	3.0484	0	confident	ok	84.53	0.264	0	0	3.0529	confident	1
+1229	50	1	14	1	3.0432	0	confident	ok	82.95	0.267	0	0	3.0466	confident	1
+1229	50	1	15	1	3.0399	0	confident	ok	86.84	0.274	0	0	3.0430	confident	1
+1229	50	1	16	1	3.0380	0	confident	ok	86.58	0.278	0	0	3.0415	confident	1
+1229	50	1	17	1	3.0357	0	confident	ok	84.98	0.280	0	0	3.0390	confident	1
+1230	51	1	0	1	3.1525	0	low	xcheck_fail	86.77	0.288	0	0	3.1553	low	
+1230	51	1	1	1	3.1258	0	low	xcheck_fail	77.39	0.279	0	0	3.1155	low	
+1230	51	1	2	1	3.1283	0	low	xcheck_fail	86.78	0.280	0	0	3.1221	low	
+1230	51	1	3	1	3.1447	0	low	xcheck_fail	84.64	0.294	0	0	3.1483	low	
+1230	51	1	4	1	3.1348	0	confident	ok	80.77	0.286	0	0	3.1335	confident	1
+1230	51	1	5	1	3.1396	0	confident	ok	82.27	0.283	0	0	3.1383	confident	1
+1230	51	1	6	1	3.1332	0	confident	ok	80.61	0.279	0	0	3.1307	confident	1
+1230	51	1	7	1	3.1345	0	confident	ok	80.01	0.286	0	0	3.1303	confident	1
+1230	51	1	8	1	3.1282	0	confident	ok	80.75	0.285	0	0	3.1215	confident	1
+1230	51	1	9	1	3.1201	0	confident	ok	80.17	0.279	0	0	3.1122	confident	1
+1230	51	1	10	1	3.1159	0	confident	ok	81.60	0.279	0	0	3.1086	confident	1
+1230	51	1	11	1	3.1088	0	confident	ok	80.63	0.271	0	0	3.1011	confident	1
+1230	51	1	12	1	3.1043	0	confident	ok	84.51	0.262	0	0	3.0991	confident	1
+1230	51	1	13	1	3.1052	0	confident	ok	83.68	0.266	0	0	3.1001	confident	1
+1230	51	1	14	1	3.0543	0	confident	ok	84.01	0.261	0	0	3.0538	confident	1
+1230	51	1	15	1	3.0384	0	confident	ok	85.52	0.263	0	0	3.0390	confident	1
+1230	51	1	16	1	3.0363	0	confident	ok	85.13	0.261	0	0	3.0359	confident	1
+1230	51	1	17	1	3.0305	0	confident	ok	84.86	0.277	0	0	3.0319	confident	1
+1230	51	1	18	1	3.0276	0	confident	ok	87.82	0.282	0	0	3.0268	confident	1
+1231	53	1	0	1	3.0222	0	confident	ok	55.52	0.298	0	0	3.0196	confident	1
+1231	53	1	1	1	3.0033	0	confident	ok	61.55	0.290	0	0	3.0059	confident	1
+1231	53	1	2	1	3.0048	0	confident	ok	90.75	0.319	0	0	3.0094	confident	1
+1231	53	1	3	1	2.9977	0	confident	ok	91.99	0.311	0	0	3.0070	confident	1
+1231	53	1	4	1	2.9937	0	confident	ok	52.17	0.321	0	0	3.0049	confident	1
+1232	54	1	0	1	3.0172	0	low	xcheck_fail	84.88	0.338	0	1	3.0086	low	
+1232	54	1	1	1	3.0173	0	low	xcheck_fail	86.48	0.291	0	1	3.0186	confident	
+1232	54	1	2	1	3.0175	0	confident	ok	86.20	0.283	0	0	3.0158	low	
+1232	54	1	3	1	3.0156	0	low	xcheck_fail	89.06	0.279	0	0	3.0115	confident	
+1232	54	1	4	1	3.0126	0	low	xcheck_fail	85.66	0.278	0	0	3.0101	low	
+1233	55	1	0	1	3.0245	0	confident	ok	87.61	0.292	0	1	3.1120	confident	1
+1233	55	1	1	1	3.0171	0	low	xcheck_fail	89.59	0.272	0	0	3.1196	confident	
+1233	55	1	2	1	3.0268	0	low	xcheck_fail	89.79	0.266	0	0	3.1203	confident	
+1233	55	1	3	1	3.0160	1	low	xcheck_fail	85.01	0.246	0	0	3.1476	confident	
+1233	55	1	4	1	3.0064	1	low	xcheck_fail	89.76	0.263	0	0	3.0024	low	
+1233	55	1	5	1	2.9876	1	confident	ok	84.12	0.247	0	1	2.9862	low	
+1234	10	0	0	1	1.1180	1	low	edge_or_out_of_range	44.98	0.655	2	0	1.0572	low	
+1234	10	0	1	1	2.0707	1	confident	ok	53.24	0.527	0	0	1.9972	low	
+1234	10	0	2	1	2.0378	1	low	edge_or_out_of_range	54.25	0.517	0	0	1.0489	low	
+1234	10	0	3	1	2.0249	1	low	edge_or_out_of_range	48.28	0.528	0	0	3.1065	low	
+1235	11	0	0	1	1.0308	1	low	edge_or_out_of_range	57.85	0.687	2	0	2.1434	confident	
+1235	11	0	1	1	2.0032	1	low	edge_or_out_of_range	56.98	0.414	0	0	1.0500	low	
+1235	11	0	2	1	3.1628	0	confident	ok	60.75	0.394	0	0	3.1698	confident	1
+1235	11	0	3	1	1.0528	1	low	edge_or_out_of_range	59.05	0.435	3	0	1.5241	low	
+1235	11	0	4	1	3.0106	0	low	xcheck_fail	93.41	0.276	0	0	3.0119	low	
+1236	13	0	0	1	3.1887	1	confident	ok	56.45	0.446	0	0	3.1806	confident	1
+1236	13	0	1	1	1.5150	1	low	edge_or_out_of_range	54.11	0.514	2	0	3.1317	confident	
+1236	13	0	2	1	1.0154	1	low	edge_or_out_of_range	56.86	0.466	3	0	1.0634	low	
+1236	13	0	3	1	3.1526	0	confident	ok	55.25	0.427	0	0	1.0064	low	
+1237	15	0	0	1	3.1647	0	confident	ok	71.37	0.296	0	0	3.1637	confident	1
+1237	15	0	1	1	3.1563	0	confident	ok	51.12	0.281	0	0	3.1558	confident	1
+1237	15	0	2	1	3.1647	0	confident	ok	64.07	0.291	0	0	3.1627	confident	1
+1237	15	0	3	1	3.1734	0	confident	ok	74.92	0.268	0	0	3.1825	confident	1
+1238	16	0	0	1	3.1392	0	confident	ok	75.95	0.242	0	0	3.1318	confident	1
+1238	16	0	1	1	3.1508	0	confident	ok	67.24	0.260	0	0	3.1538	confident	1
+1238	16	0	2	1	3.1575	0	confident	ok	71.62	0.313	0	0	3.1605	confident	1
+1238	16	0	3	1	3.1566	0	confident	ok	58.94	0.310	0	0	3.1669	confident	1
+1239	19	0	0	1	3.1792	0	confident	ok	80.40	0.400	0	0	3.1826	low	
+1239	19	0	1	1	3.1691	0	confident	ok	79.46	0.417	0	0	3.1713	confident	1
+1239	19	0	2	1	3.1717	0	confident	ok	79.41	0.440	0	0	3.1736	confident	1
+1239	19	0	3	1	3.1791	0	confident	ok	75.36	0.440	0	0	3.1843	confident	1
+1240	20	0	0	1	3.1838	0	confident	ok	86.42	0.296	0	0	3.1908	confident	1
+1240	20	0	1	1	3.1933	0	confident	ok	86.61	0.269	0	0	3.2010	confident	1
+1240	20	0	2	1	3.2007	0	confident	ok	84.30	0.252	0	0	3.2014	confident	1
+1240	20	0	3	1	3.1999	0	confident	ok	81.53	0.244	0	0	3.1972	confident	1
+1241	22	0	0	1	3.1588	0	confident	ok	73.06	0.366	0	0	3.1635	confident	1
+1241	22	0	1	1	3.1648	0	confident	ok	80.94	0.353	0	0	3.1657	confident	1
+1241	22	0	2	1	3.1657	0	confident	ok	79.84	0.364	0	0	3.1676	confident	1
+1241	22	0	3	1	3.1717	0	confident	ok	80.80	0.356	0	0	3.1708	confident	1
+1241	22	0	4	1	2.9933	0	confident	ok	74.91	0.309	0	0	2.9996	confident	1
+1242	24	0	0	1	3.1909	0	confident	ok	77.26	0.446	0	0	3.1921	confident	1
+1242	24	0	1	1	3.1909	0	confident	ok	79.57	0.398	0	0	3.1923	confident	1
+1242	24	0	2	1	3.1923	0	confident	ok	78.34	0.397	0	0	3.1920	confident	1
+1242	24	0	3	1	3.1899	0	confident	ok	76.08	0.350	0	0	3.1953	confident	1
+1243	25	0	0	1	3.1881	0	confident	ok	77.15	0.341	0	0	3.2058	confident	1
+1243	25	0	1	1	3.1914	0	confident	ok	73.67	0.374	0	0	3.2050	confident	1
+1243	25	0	2	1	3.1906	1	confident	ok	71.47	0.420	0	0	3.1977	confident	1
+1243	25	0	3	1	3.1928	1	confident	ok	68.05	0.400	0	0	3.2015	confident	1
+1244	27	0	0	1	3.2740	0	confident	ok	71.92	0.371	0	0	1.0564	low	
+1244	27	0	1	1	2.0029	1	low	edge_or_out_of_range	68.58	0.369	0	0	1.0661	low	
+1244	27	0	2	1	1.5857	1	low	edge_or_out_of_range	68.89	0.528	2	0	1.5856	low	
+1244	27	0	3	1	1.5912	1	low	edge_or_out_of_range	71.59	0.465	2	0	3.1792	confident	
+1245	29	0	0	1	2.1969	1	confident	ok	70.42	0.341	0	0	2.1458	confident	1
+1245	29	0	1	1	1.0377	1	low	edge_or_out_of_range	68.04	0.553	3	0	1.9984	low	
+1245	29	0	2	1	2.0216	1	low	edge_or_out_of_range	67.87	0.394	0	0	2.0027	low	
+1245	29	0	3	1	2.1923	1	low	xcheck_fail	67.88	0.316	0	0	2.5920	low	
+1246	31	0	0	1	2.0154	1	low	edge_or_out_of_range	68.35	0.300	0	0	2.9367	low	
+1246	31	0	1	1	1.5062	1	low	edge_or_out_of_range	68.79	0.495	2	0	3.1337	confident	
+1246	31	0	2	1	2.1157	1	confident	ok	64.46	0.437	0	0	2.0063	low	
+1246	31	0	3	1	1.0187	1	low	edge_or_out_of_range	49.70	0.542	2	0	2.1179	low	
+1247	33	0	0	1	2.1967	1	confident	ok	64.10	0.423	0	0	2.1912	low	
+1247	33	0	1	1	2.0470	1	low	xcheck_fail	65.54	0.398	0	0	2.0000	low	
+1247	33	0	2	1	1.0758	1	low	edge_or_out_of_range	63.27	0.539	2	0	2.0377	low	
+1247	33	0	3	1	2.0489	1	low	xcheck_fail	57.79	0.436	0	0	1.1114	low	
+1248	35	0	0	1	2.1797	1	confident	ok	67.62	0.452	0	0	2.1613	confident	1
+1248	35	0	1	1	2.1624	1	confident	ok	66.58	0.447	0	0	1.1088	low	
+1248	35	0	2	1	2.0751	1	confident	ok	60.11	0.428	0	0	1.0521	low	
+1248	35	0	3	1	1.6029	1	low	edge_or_out_of_range	66.44	0.630	2	0	1.5977	low	
+1249	36	0	0	1	2.1634	1	low	xcheck_fail	63.49	0.430	0	0	2.5383	confident	
+1249	36	0	1	1	0.9819	1	low	edge_or_out_of_range	66.73	0.463	2	0	2.0143	low	
+1249	36	0	2	1	3.0943	1	confident	ok	65.73	0.418	0	0	2.1850	confident	0
+1249	36	0	3	1	3.1015	1	confident	ok	63.88	0.395	0	0	3.0915	confident	1
+1250	37	0	0	1	3.2049	1	low	xcheck_fail	66.38	0.492	0	0	1.0314	low	
+1250	37	0	1	1	1.5939	1	low	edge_or_out_of_range	68.53	0.560	2	0	1.0406	low	
+1250	37	0	2	1	3.0646	1	confident	ok	66.66	0.438	0	0	1.5991	low	
+1250	37	0	3	1	3.2168	1	low	xcheck_fail	68.00	0.421	0	0	3.0968	low	
+1251	40	0	0	0	4.3831		low	xcheck_fail	32.90	0.271	0	0	4.3219	low	
+1251	40	0	1	1	5.7446	1	confident	ok	17.50	0.267	0	0	5.7156	low	
+1251	40	0	2	1	3.0279	1	confident	ok	60.92	0.272	0	0	3.0209	confident	1
+1251	40	0	3	1	3.1458	1	confident	ok	68.60	0.532	0	0	2.4748	low	
+1252	41	0	0	1	3.1198	0	confident	ok	75.25	0.436	0	0	3.1168	confident	1
+1252	41	0	1	1	3.1116	0	confident	ok	71.30	0.430	0	0	3.1122	confident	1
+1252	41	0	2	1	3.1051	0	confident	ok	70.71	0.395	0	0	3.1062	confident	1
+1252	41	0	3	1	3.1169	0	confident	ok	71.16	0.512	0	0	3.1186	confident	1
+1253	43	0	0	1	3.0814	1	low	xcheck_fail	72.14	0.295	0	0	3.1150	low	
+1253	43	0	1	1	3.0471	0	low	low_ac_r	54.82	0.084	0	0	3.0652	low	
+1253	43	0	2	1	3.0603	0	confident	ok	73.56	0.364	0	0	3.0629	confident	1
+1253	43	0	3	1	3.0592	0	low	xcheck_fail	70.92	0.336	0	0	3.0555	low	
+1254	44	0	0	1	3.1387	0	confident	ok	72.09	0.360	0	0	3.1333	confident	1
+1254	44	0	1	1	3.1262	0	confident	ok	57.77	0.351	0	0	3.1170	confident	1
+1254	44	0	2	1	3.1306	0	confident	ok	63.92	0.353	0	0	3.1167	confident	1
+1254	44	0	3	1	3.1316	0	confident	ok	77.38	0.343	0	0	3.1025	confident	1
+1255	47	0	0	1	3.1082	0	confident	ok	40.56	0.313	0	0	3.1049	confident	1
+1255	47	0	1	1	3.0491	0	low	xcheck_fail	76.54	0.262	0	0	3.0529	low	
+1255	47	0	2	1	3.1253	0	confident	ok	78.46	0.375	0	0	3.1232	confident	1
+1255	47	0	3	1	3.1236	0	confident	ok	82.85	0.373	0	0	3.1228	confident	1
+1256	49	0	0	1	3.1287	1	confident	ok	57.06	0.287	0	0	3.1231	confident	1
+1256	49	0	1	1	3.1491	0	confident	ok	30.15	0.305	0	0	3.1500	confident	1
+1256	49	0	2	1	3.1499	0	confident	ok	69.72	0.346	0	0	3.1524	confident	1
+1256	49	0	3	1	3.1477	0	confident	ok	66.90	0.322	0	0	3.1546	confident	1
+1257	52	0	0	1	3.2521	0	confident	ok	65.50	0.286	0	0	3.2407	confident	1
+1257	52	0	1	1	3.4305	0	confident	ok	69.94	0.307	0	0	3.4411	low	
+1257	52	0	2	1	3.4247	0	confident	ok	67.62	0.318	0	0	3.4410	confident	1
+1257	52	0	3	1	3.4177	0	confident	ok	63.27	0.308	0	0	3.4399	confident	1
+1257	52	0	4	1	3.4126	0	confident	ok	68.18	0.314	0	0	3.4320	confident	1
+1257	52	0	5	1	3.0214	1	low	xcheck_fail	65.70	0.268	0	0	3.0195	low	
+1257	52	0	6	1	3.4159	0	confident	ok	42.64	0.313	0	0	3.4298	confident	1
+1257	52	0	7	1	3.4150	0	confident	ok	64.08	0.320	0	0	3.4273	confident	1
+1257	52	0	8	1	3.4133	0	confident	ok	67.84	0.301	0	0	3.2457	low	
+1257	52	0	9	1	3.4130	0	confident	ok	68.24	0.277	0	0	3.2415	low	
+1257	52	0	10	1	3.2514	0	confident	ok	67.18	0.262	0	0	3.2397	confident	1
+1257	52	0	11	1	9.0584	1	low	low_ac_r	69.95	0.003	0	0	9.0604	low	
+1257	52	0	12	1	3.2308	0	confident	ok	48.73	0.226	0	0	3.2245	confident	1
+1257	52	0	13	1	3.2206	0	confident	ok	69.24	0.217	0	0	3.2126	confident	1
+1257	52	0	14	1	3.2023	0	confident	ok	66.73	0.223	0	0	3.1889	confident	1
+1257	52	0	15	1	3.1874	0	confident	ok	70.52	0.217	0	0	3.1744	confident	1
+1257	52	0	16	1	3.1706	0	confident	ok	63.96	0.231	0	0	3.1638	confident	1
+1257	52	0	17	1	3.1630	0	low	low_ac_r	37.07	0.193	0	0	3.1545	confident	
+1257	52	0	18	1	3.1741	0	confident	ok	71.66	0.206	0	0	3.1638	confident	1
+1257	52	0	19	1	2.9948	0	confident	ok	70.64	0.301	0	0	3.0063	confident	1
+1257	52	0	20	1	3.1767	0	confident	ok	67.02	0.236	0	0	3.1760	confident	1
+1258	56	1	0	1	3.0612	0	confident	ok	80.16	0.511	0	0	3.0617	confident	1
+1258	56	1	1	1	3.0370	0	low	xcheck_fail	58.23	0.476	0	0	3.0362	confident	
+1258	56	1	2	1	3.0351	0	low	xcheck_fail	73.77	0.480	0	0	3.0318	confident	
+1258	56	1	3	1	3.0334	0	low	xcheck_fail	74.42	0.485	0	0	3.0326	confident	
+1258	56	1	4	1	3.0333	0	low	xcheck_fail	69.08	0.491	0	0	3.0329	confident	
+1258	56	1	5	1	3.0271	0	low	xcheck_fail	65.84	0.486	0	0	3.0277	confident	
+1258	56	1	6	1	3.0263	0	low	xcheck_fail	63.78	0.488	0	0	3.0267	confident	
+1258	56	1	7	1	3.0273	0	low	xcheck_fail	67.85	0.488	0	0	3.0259	confident	
+1258	56	1	8	1	3.0380	0	confident	ok	74.94	0.512	0	0	3.0352	confident	1
+1259	57	1	0	1	3.0929	0	confident	ok	80.02	0.522	0	0	3.1050	confident	1
+1259	57	1	1	1	3.0612	0	confident	ok	60.45	0.479	0	0	3.0665	confident	1
+1259	57	1	2	1	3.0522	0	confident	ok	59.26	0.479	0	0	3.0572	confident	1
+1259	57	1	3	1	3.0592	0	confident	ok	72.95	0.494	0	0	3.0662	confident	1
+1259	57	1	4	1	3.0582	0	confident	ok	68.80	0.507	0	0	3.0636	confident	1
+1259	57	1	5	1	3.0490	0	confident	ok	61.28	0.511	0	0	3.0547	confident	1
+1259	57	1	6	1	3.0416	0	confident	ok	65.24	0.502	0	0	3.0446	low	
+1259	57	1	7	1	3.0549	0	confident	ok	73.99	0.530	0	0	3.0579	confident	1
+1260	58	1	0	1	3.0412	0	confident	ok	83.09	0.469	0	0	3.0402	confident	1
+1260	58	1	1	1	3.0529	0	confident	ok	83.90	0.485	0	0	3.0561	confident	1
+1260	58	1	2	1	3.0366	0	confident	ok	77.22	0.481	0	0	3.0355	confident	1
+1260	58	1	3	1	3.0416	0	confident	ok	79.88	0.477	0	0	3.0422	confident	1
+1260	58	1	4	1	3.0492	0	confident	ok	80.08	0.508	0	0	3.0506	confident	1
+1261	59	1	0	1	3.0378	0	low	xcheck_fail	81.78	0.457	0	0	3.0348	confident	
+1261	59	1	1	1	3.0521	0	confident	ok	82.40	0.470	0	0	3.0514	confident	1
+1261	59	1	2	1	3.0443	0	confident	ok	83.64	0.464	0	0	3.0410	confident	1
+1261	59	1	3	1	3.0461	0	confident	ok	58.39	0.471	0	0	3.0427	confident	1
+1261	59	1	4	1	3.0481	0	confident	ok	81.12	0.490	0	0	3.0456	confident	1
+1262	61	1	0	1	3.0268	0	confident	ok	80.30	0.421	0	0	3.0288	confident	1
+1262	61	1	1	1	3.0446	0	confident	ok	72.24	0.430	0	0	3.0462	confident	1
+1262	61	1	2	1	3.0389	0	confident	ok	65.85	0.425	0	0	3.0376	confident	1
+1262	61	1	3	1	3.0381	0	low	xcheck_fail	82.54	0.431	0	0	3.0365	confident	
+1262	61	1	4	1	3.0345	0	confident	ok	66.84	0.428	0	0	3.0328	confident	1
+1262	61	1	5	1	3.0408	0	confident	ok	61.34	0.449	0	0	3.0406	confident	1
+1263	64	1	0	1	3.0645	0	confident	ok	80.94	0.525	0	0	3.0606	confident	1
+1263	64	1	1	1	3.0571	0	confident	ok	79.67	0.537	0	0	3.0528	confident	1
+1263	64	1	2	1	3.0579	0	confident	ok	79.19	0.530	0	0	3.0526	confident	1
+1263	64	1	3	1	3.0545	0	confident	ok	73.31	0.524	0	0	3.0494	confident	1
+1263	64	1	4	1	3.0551	0	confident	ok	71.39	0.556	0	0	3.0513	confident	1
+1264	66	1	0	1	3.0434	0	confident	ok	85.08	0.513	0	0	3.0407	confident	1
+1264	66	1	1	1	3.0496	0	confident	ok	78.80	0.532	0	0	3.0478	confident	1
+1264	66	1	2	1	3.0446	0	confident	ok	79.26	0.523	0	0	3.0421	confident	1
+1264	66	1	3	1	3.0464	0	confident	ok	69.54	0.534	0	0	3.0437	confident	1
+1264	66	1	4	1	3.0405	0	confident	ok	73.26	0.546	0	0	3.0391	confident	1
+1265	68	1	0	1	3.0622	0	confident	ok	82.25	0.514	0	0	3.0616	confident	1
+1265	68	1	1	1	3.0530	0	confident	ok	78.45	0.530	0	0	3.0520	confident	1
+1265	68	1	2	1	3.0508	0	confident	ok	75.60	0.525	0	0	3.0491	confident	1
+1265	68	1	3	1	3.0538	0	confident	ok	73.80	0.525	0	0	3.0525	confident	1
+1265	68	1	4	1	3.0553	0	confident	ok	77.59	0.547	0	0	3.0547	confident	1
+1266	70	1	0	1	3.0626	0	confident	ok	79.91	0.513	0	0	3.0600	confident	1
+1266	70	1	1	1	3.0418	0	confident	ok	79.02	0.510	0	0	3.0396	confident	1
+1266	70	1	2	1	3.0367	0	confident	ok	81.84	0.504	0	0	3.0345	confident	1
+1266	70	1	3	1	3.0371	0	confident	ok	68.07	0.502	0	0	3.0347	confident	1
+1266	70	1	4	1	3.0383	0	confident	ok	74.73	0.527	0	0	3.0353	confident	1
+1267	72	1	0	1	3.0603	0	confident	ok	45.22	0.498	0	0	3.0529	confident	1
+1267	72	1	1	1	3.0436	0	confident	ok	82.49	0.504	0	0	3.0395	confident	1
+1267	72	1	2	1	3.0444	0	confident	ok	65.91	0.505	0	0	3.0399	confident	1
+1267	72	1	3	1	3.0491	0	confident	ok	42.96	0.499	0	0	3.0443	confident	1
+1267	72	1	4	1	3.0484	0	confident	ok	73.70	0.528	0	0	3.0433	confident	1
+1268	73	1	0	1	3.0513	0	confident	ok	82.01	0.478	0	0	3.0548	confident	1
+1268	73	1	1	1	3.0314	0	low	xcheck_fail	85.05	0.464	0	0	3.0334	low	
+1268	73	1	2	1	3.0254	0	confident	ok	69.90	0.452	0	0	3.0287	low	
+1268	73	1	3	1	3.0237	0	low	xcheck_fail	79.03	0.439	0	0	3.0278	low	
+1268	73	1	4	1	3.0226	0	low	xcheck_fail	77.13	0.449	0	0	3.0255	low	
+1268	73	1	5	1	3.0230	0	low	xcheck_fail	79.54	0.461	0	0	3.0269	low	
+1269	75	1	0	1	3.0985	0	confident	ok	77.34	0.501	0	0	3.0869	confident	1
+1269	75	1	1	1	3.0940	0	confident	ok	79.25	0.487	0	0	3.0865	confident	1
+1269	75	1	2	1	3.0875	0	confident	ok	78.50	0.489	0	0	3.0832	confident	1
+1269	75	1	3	1	3.0863	0	confident	ok	69.97	0.511	0	0	3.0841	confident	1
+1269	75	1	4	1	3.0896	0	confident	ok	76.76	0.541	0	0	3.0878	confident	1
+1270	77	1	0	1	3.0909	0	confident	ok	77.15	0.478	0	0	3.0897	confident	1
+1270	77	1	1	1	3.0843	0	confident	ok	76.45	0.468	0	0	3.0834	confident	1
+1270	77	1	2	1	3.0757	0	confident	ok	72.67	0.454	0	0	3.0769	confident	1
+1270	77	1	3	1	3.0764	0	confident	ok	75.90	0.464	0	0	3.0777	confident	1
+1270	77	1	4	1	3.0783	0	confident	ok	77.48	0.496	0	0	3.0780	confident	1
+1271	79	1	0	1	3.0939	0	confident	ok	79.83	0.483	0	0	3.0944	confident	1
+1271	79	1	1	1	3.0916	0	confident	ok	82.45	0.481	0	0	3.0935	confident	1
+1271	79	1	2	1	3.1026	0	confident	ok	78.42	0.540	0	0	3.1009	confident	1
+1271	79	1	3	1	3.0871	0	confident	ok	76.00	0.483	0	0	3.0891	confident	1
+1271	79	1	4	1	3.0884	0	confident	ok	77.17	0.521	0	0	3.0901	confident	1
+1272	81	1	0	1	3.0916	0	confident	ok	80.97	0.474	0	0	3.0919	confident	1
+1272	81	1	1	1	3.0888	0	confident	ok	82.60	0.467	0	0	3.0899	confident	1
+1272	81	1	2	1	3.0832	0	confident	ok	80.71	0.465	0	0	3.0872	confident	1
+1272	81	1	3	1	3.0808	0	confident	ok	76.78	0.473	0	0	3.0861	confident	1
+1272	81	1	4	1	3.0838	0	confident	ok	80.71	0.475	0	0	3.0883	confident	1
+1272	81	1	5	1	3.0849	0	confident	ok	81.46	0.496	0	0	3.0882	confident	1
+1273	60	0	0	1	3.1636	0	confident	ok	60.52	0.600	0	0	1.5263	low	
+1273	60	0	1	1	3.1619	0	confident	ok	61.19	0.555	0	0	3.1638	confident	1
+1273	60	0	2	1	3.1600	0	confident	ok	55.88	0.549	0	0	1.5247	low	
+1274	62	0	0	1	3.1677	0	confident	ok	56.98	0.603	0	0	2.9507	low	
+1274	62	0	1	1	3.1651	0	confident	ok	57.25	0.588	0	0	3.1628	confident	1
+1274	62	0	2	1	3.1657	0	confident	ok	57.25	0.601	0	0	3.1676	confident	1
+1275	63	0	0	1	2.0128	0	low	edge_or_out_of_range	52.92	0.628	0	0	3.1805	confident	
+1275	63	0	1	1	1.0598	1	low	edge_or_out_of_range	57.02	0.680	3	0	3.1677	confident	
+1275	63	0	2	1	1.0482	1	low	edge_or_out_of_range	57.35	0.647	2	0	3.1669	confident	
+1276	65	0	0	1	3.1690	0	confident	ok	62.14	0.486	0	0	3.1656	confident	1
+1276	65	0	1	1	3.1845	0	confident	ok	53.29	0.562	0	0	3.1834	confident	1
+1276	65	0	2	1	3.1780	0	confident	ok	64.13	0.550	0	0	3.1762	confident	1
+1277	67	0	0	1	3.1737	0	confident	ok	59.44	0.551	0	0	3.1698	confident	1
+1277	67	0	1	1	3.1650	0	confident	ok	65.80	0.587	0	0	3.1684	confident	1
+1277	67	0	2	1	3.1613	0	confident	ok	66.37	0.574	0	0	3.1678	confident	1
+1278	69	0	0	1	2.1296	1	confident	ok	68.32	0.302	0	0	2.1265	confident	1
+1278	69	0	1	1	2.1672	1	confident	ok	57.93	0.281	0	0	2.1712	confident	1
+1278	69	0	2	1	2.1428	1	confident	ok	54.23	0.266	0	0	2.1434	low	
+1278	69	0	3	1	3.0418	0	confident	ok	79.03	0.510	0	0	3.0396	confident	1
+1278	69	0	4	1	3.0330	1	confident	ok	54.61	0.490	0	0	3.0319	confident	1
+1278	69	0	5	1	3.0383	0	confident	ok	74.74	0.527	0	0	3.0353	confident	1
+1279	71	0	0	1	3.0519	1	confident	ok	70.04	0.399	0	0	3.0429	confident	1
+1279	71	0	1	1	7.5635	1	low	low_ac_r	49.38	0.008	0	0	7.5972	low	
+1279	71	0	2	1	3.1360	1	confident	ok	63.34	0.352	0	0	3.1319	confident	1
+1279	71	0	3	1	3.1411	1	confident	ok	73.05	0.365	0	0	3.1365	confident	1
+1280	74	0	0	1	3.1381	0	confident	ok	66.92	0.356	0	0	3.1319	confident	1
+1280	74	0	1	1	3.1432	0	confident	ok	49.54	0.377	0	0	3.1244	confident	1
+1280	74	0	2	1	2.2532	1	low	xcheck_fail	35.98	0.423	0	0	2.2572	low	
+1280	74	0	3	1	2.1917	0	confident	ok	40.98	0.396	0	0	2.1773	confident	1
+1281	76	0	0	1	3.1699	0	confident	ok	60.63	0.477	0	0	3.1696	confident	1
+1281	76	0	1	1	3.1541	0	confident	ok	74.79	0.450	0	0	3.1581	confident	1
+1281	76	0	2	1	3.1362	0	confident	ok	65.92	0.422	0	0	3.1423	confident	1
+1281	76	0	3	1	3.1356	0	confident	ok	74.72	0.418	0	0	3.1426	confident	1
+1282	78	0	0	1	3.1632	0	confident	ok	31.44	0.363	0	0	3.1707	confident	1
+1282	78	0	1	1	3.1812	0	confident	ok	64.22	0.400	0	0	3.1745	confident	1
+1282	78	0	2	1	3.1731	0	confident	ok	69.81	0.407	0	0	3.1724	confident	1
+1282	78	0	3	1	3.1740	0	confident	ok	72.13	0.415	0	0	3.1701	confident	1
+1283	80	0	0	1	3.1029	0	confident	ok	69.94	0.541	0	0	3.1022	confident	1
+1283	80	0	1	1	3.1902	0	confident	ok	70.86	0.401	0	0	3.1805	confident	1
+1283	80	0	2	1	3.1596	0	confident	ok	70.54	0.402	0	0	3.1570	confident	1
+1283	80	0	3	1	3.1684	0	confident	ok	72.69	0.436	0	0	3.1663	confident	1
+1284	82	0	0	1	3.0118	0	confident	ok	71.26	0.278	0	0	3.0071	confident	1
+1284	82	0	1	1	3.0020	0	low	xcheck_fail	66.36	0.338	0	0	2.9987	confident	
+1284	82	0	2	1	2.9899	1	confident	ok	65.89	0.383	0	0	2.9878	confident	1
+1284	82	0	3	1	2.3241	1	confident	ok	69.86	0.400	0	0	3.1872	confident	0
+1285	83	1	0	1	3.0787	0	confident	ok	81.94	0.555	0	0	3.0745	confident	1
+1285	83	1	1	1	3.0731	0	confident	ok	79.20	0.555	0	0	3.0724	confident	1
+1285	83	1	2	1	3.0719	0	confident	ok	78.21	0.556	0	0	3.0708	confident	1
+1285	83	1	3	1	3.0730	0	confident	ok	69.59	0.560	0	0	3.0717	confident	1
+1285	83	1	4	1	3.0719	0	confident	ok	74.47	0.569	0	0	3.0712	confident	1
+1285	83	1	5	1	3.0699	0	confident	ok	73.89	0.585	0	0	3.0692	confident	1
+1286	84	1	0	1	3.0748	0	confident	ok	83.72	0.544	0	0	3.0753	confident	1
+1286	84	1	1	1	3.0711	0	confident	ok	80.13	0.545	0	0	3.0720	confident	1
+1286	84	1	2	1	3.0749	0	confident	ok	79.41	0.546	0	0	3.0754	confident	1
+1286	84	1	3	1	3.0708	0	confident	ok	74.88	0.543	0	0	3.0719	confident	1
+1286	84	1	4	1	3.0695	0	confident	ok	70.99	0.561	0	0	3.0703	confident	1
+1287	86	1	0	1	3.0826	0	confident	ok	80.00	0.540	0	0	3.0861	confident	1
+1287	86	1	1	1	3.0675	0	confident	ok	74.29	0.541	0	0	3.0690	confident	1
+1287	86	1	2	1	3.0702	0	confident	ok	82.76	0.540	0	0	3.0715	confident	1
+1287	86	1	3	1	3.0733	0	confident	ok	77.89	0.550	0	0	3.0747	confident	1
+1287	86	1	4	1	3.0689	0	confident	ok	75.15	0.549	0	0	3.0713	confident	1
+1288	88	1	0	1	3.0774	0	confident	ok	82.48	0.549	0	0	3.0822	confident	1
+1288	88	1	1	1	3.0687	0	confident	ok	81.47	0.532	0	0	3.0711	confident	1
+1288	88	1	2	1	3.0709	0	confident	ok	79.61	0.524	0	0	3.0731	confident	1
+1288	88	1	3	1	3.0718	0	confident	ok	77.26	0.517	0	0	3.0736	confident	1
+1288	88	1	4	1	3.0742	0	confident	ok	73.29	0.533	0	0	3.0755	confident	1
+1288	88	1	5	1	3.0718	0	confident	ok	59.58	0.546	0	0	3.0735	confident	1
+1289	85	0	0	1	3.1654	0	confident	ok	21.19	0.532	0	0	3.1641	confident	1
+1289	85	0	1	1	1.5235	1	low	edge_or_out_of_range	52.05	0.366	2	0	3.1614	confident	
+1289	85	0	2	1	3.0695	0	low	xcheck_fail	35.21	0.582	0	0	3.0672	confident	
+1290	87	0	0	1	3.0735	0	confident	ok	56.23	0.540	0	0	3.0751	confident	1
+1290	87	0	1	1	3.1640	1	confident	ok	66.42	0.620	0	0	3.1622	confident	1
+1290	87	0	2	1	1.6326	1	low	edge_or_out_of_range	56.23	0.509	2	0	3.1582	confident	
+1291	89	1	0	1	3.0639	0	confident	ok	80.52	0.289	0	0	3.0768	confident	1
+1291	89	1	1	1	3.0828	0	confident	ok	44.29	0.250	0	0	3.1048	confident	1
+1291	89	1	2	1	3.0819	0	confident	ok	83.57	0.256	0	0	3.1023	low	
+1291	89	1	3	1	3.0678	0	confident	ok	82.03	0.260	0	0	3.1004	confident	1
+1291	89	1	4	1	3.0647	0	confident	ok	84.15	0.262	0	0	3.1053	low	
+1291	89	1	5	1	3.1059	0	low	xcheck_fail	84.20	0.247	0	0	3.1181	low	
+1292	90	1	0	1	3.0739	0	confident	ok	85.29	0.291	0	0	3.1136	low	
+1292	90	1	1	1	3.0329	0	confident	ok	77.92	0.327	0	0	3.0485	confident	1
+1292	90	1	2	1	3.0702	0	confident	ok	84.58	0.284	0	0	3.1118	low	
+1292	90	1	3	1	3.0758	0	confident	ok	85.20	0.288	0	0	3.1201	low	
+1292	90	1	4	1	3.0723	0	confident	ok	84.08	0.284	0	0	3.1202	low	
+1293	93	1	0	1	3.0465	0	confident	ok	85.99	0.280	0	0	3.0547	confident	1
+1293	93	1	1	1	3.0387	0	confident	ok	84.98	0.281	0	0	3.0445	confident	1
+1293	93	1	2	1	3.0400	0	confident	ok	86.67	0.274	0	0	3.0496	confident	1
+1293	93	1	3	1	3.0017	0	confident	ok	87.51	0.290	0	0	3.0250	confident	1
+1293	93	1	4	1	3.0426	0	confident	ok	86.16	0.277	0	0	3.0521	confident	1
+1294	95	1	0	1	3.0449	0	confident	ok	79.19	0.291	0	0	3.0535	confident	1
+1294	95	1	1	1	3.0440	0	confident	ok	87.39	0.289	0	0	3.0527	confident	1
+1294	95	1	2	1	3.0480	0	confident	ok	85.42	0.282	0	0	3.0591	confident	1
+1294	95	1	3	1	3.0527	0	confident	ok	88.08	0.295	0	0	3.0658	confident	1
+1294	95	1	4	1	3.0595	0	confident	ok	87.11	0.300	0	0	3.0837	confident	1
+1295	98	1	0	1	3.0739	0	confident	ok	84.37	0.338	0	0	3.0904	confident	1
+1295	98	1	1	1	3.0861	0	confident	ok	87.94	0.332	0	0	3.0989	low	
+1295	98	1	2	1	3.0920	0	low	xcheck_fail	86.32	0.317	0	0	3.1019	confident	
+1295	98	1	3	1	3.0924	0	low	xcheck_fail	85.81	0.319	0	0	3.1009	low	
+1295	98	1	4	1	3.0993	0	confident	ok	84.48	0.315	0	0	3.1027	confident	1
+1296	100	1	0	1	3.0979	0	confident	ok	85.45	0.290	0	0	3.1019	confident	1
+1296	100	1	1	1	3.0992	0	confident	ok	85.75	0.279	0	0	3.1037	confident	1
+1296	100	1	2	1	3.0941	0	confident	ok	82.70	0.261	0	0	3.0983	confident	1
+1296	100	1	3	1	3.0960	0	confident	ok	84.87	0.264	0	0	3.0994	confident	1
+1296	100	1	4	1	3.0963	0	confident	ok	82.70	0.277	0	0	3.0992	confident	1
+1297	102	1	0	1	3.0958	0	confident	ok	87.46	0.274	0	0	3.0992	confident	1
+1297	102	1	1	1	3.0970	0	confident	ok	83.03	0.282	0	0	3.1003	confident	1
+1297	102	1	2	1	3.0969	0	confident	ok	85.28	0.270	0	0	3.1009	confident	1
+1297	102	1	3	1	3.0992	0	confident	ok	83.00	0.275	0	0	3.1021	confident	1
+1297	102	1	4	1	3.0992	0	confident	ok	85.09	0.286	0	0	3.1022	confident	1
+1298	104	1	0	1	3.1003	0	confident	ok	86.88	0.276	0	0	3.1046	confident	1
+1298	104	1	1	1	3.1004	0	confident	ok	86.76	0.321	0	0	3.1040	confident	1
+1298	104	1	2	1	3.0978	0	confident	ok	70.13	0.260	0	0	3.1022	confident	1
+1298	104	1	3	1	3.0977	0	confident	ok	85.01	0.254	0	0	3.1015	confident	1
+1298	104	1	4	1	3.0966	0	confident	ok	84.65	0.260	0	0	3.1010	confident	1
+1298	104	1	5	1	3.0884	0	confident	ok	77.38	0.277	0	0	3.0929	confident	1
+1299	108	1	0	1	3.0694	0	confident	ok	88.03	0.348	0	0	3.0729	confident	1
+1299	108	1	1	1	3.0671	0	confident	ok	89.02	0.369	0	0	3.0693	confident	1
+1299	108	1	2	1	3.0782	0	confident	ok	86.33	0.353	0	0	3.0976	confident	1
+1299	108	1	3	1	3.0817	0	confident	ok	86.02	0.365	0	0	3.1012	confident	1
+1299	108	1	4	1	3.0830	0	confident	ok	87.01	0.367	0	0	3.1002	confident	1
+1300	109	1	0	1	3.0481	0	confident	ok	86.45	0.347	0	0	3.0537	confident	1
+1300	109	1	1	1	3.0476	0	confident	ok	87.26	0.342	0	0	3.0524	confident	1
+1300	109	1	2	1	3.0486	0	confident	ok	87.71	0.329	0	0	3.0558	confident	1
+1300	109	1	3	1	3.0473	0	confident	ok	88.62	0.334	0	0	3.0533	confident	1
+1300	109	1	4	1	3.0509	0	confident	ok	86.96	0.343	0	0	3.0584	confident	1
+1301	111	1	0	1	3.0821	0	confident	ok	84.25	0.330	0	0	3.0942	confident	1
+1301	111	1	1	1	3.0907	0	confident	ok	84.15	0.355	0	0	3.1001	confident	1
+1301	111	1	2	1	3.0863	0	confident	ok	50.42	0.332	0	0	3.0987	confident	1
+1301	111	1	3	1	3.0841	0	confident	ok	85.21	0.339	0	0	3.0983	confident	1
+1301	111	1	4	1	3.0856	0	confident	ok	83.34	0.348	0	0	3.0975	confident	1
+1302	113	1	0	1	3.0882	0	confident	ok	68.54	0.317	0	0	3.0968	confident	1
+1302	113	1	1	1	3.1008	0	confident	ok	83.95	0.333	0	0	3.1073	confident	1
+1302	113	1	2	1	3.0945	0	confident	ok	82.33	0.334	0	0	3.1017	confident	1
+1302	113	1	3	1	3.0964	0	confident	ok	84.55	0.352	0	0	3.1044	confident	1
+1302	113	1	4	1	3.0925	0	confident	ok	83.76	0.354	0	0	3.1016	confident	1
+1303	114	1	0	1	3.0908	0	confident	ok	80.33	0.293	0	0	3.0961	confident	1
+1303	114	1	1	1	3.1023	0	confident	ok	83.92	0.304	0	0	3.1049	confident	1
+1303	114	1	2	1	3.1020	0	confident	ok	81.43	0.288	0	0	3.1026	confident	1
+1303	114	1	3	1	1.5493	1	low	low_ac_r	83.97	0.156	2	0	3.1011	confident	
+1303	114	1	4	1	3.0969	0	confident	ok	78.96	0.308	0	0	3.0997	confident	1
+1304	116	1	0	1	3.1163	0	low	low_ac_r	75.54	0.200	0	0	3.1219	low	
+1304	116	1	1	1	3.1050	0	low	low_ac_r	71.75	0.182	0	0	3.0370	low	
+1304	116	1	2	1	3.1230	0	low	low_ac_r	70.86	0.158	0	0	3.1290	low	
+1304	116	1	3	1	3.1363	0	low	low_ac_r	70.08	0.163	0	0	3.1485	low	
+1304	116	1	4	1	3.1439	0	low	low_ac_r	71.50	0.174	0	0	3.1664	low	
+1304	116	1	5	1	3.1269	0	low	low_ac_r	71.13	0.182	0	0	3.1302	low	
+1304	116	1	6	1	3.1153	0	low	low_ac_r	74.41	0.182	0	0	3.1177	low	
+1304	116	1	7	1	3.1140	0	low	low_ac_r	73.69	0.182	0	0	3.1102	confident	
+1305	119	1	0	1	3.1213	0	confident	ok	81.33	0.286	0	0	3.1185	confident	1
+1305	119	1	1	1	3.1215	0	confident	ok	66.73	0.300	0	0	3.1191	confident	1
+1305	119	1	2	1	3.1127	0	confident	ok	72.05	0.268	0	0	3.1109	confident	1
+1305	119	1	3	1	3.1084	0	confident	ok	72.28	0.275	0	0	3.1085	confident	1
+1305	119	1	4	1	1.5757	1	low	edge_or_out_of_range	68.09	0.201	3	0	1.5761	low	
+1305	119	1	5	1	3.1084	0	confident	ok	66.70	0.266	0	0	3.1080	confident	1
+1305	119	1	6	1	3.1060	0	confident	ok	67.45	0.260	0	0	3.1053	confident	1
+1305	119	1	7	1	3.1047	0	confident	ok	69.84	0.257	0	0	3.1031	confident	1
+1305	119	1	8	1	3.1066	0	confident	ok	73.02	0.248	0	0	3.1038	confident	1
+1305	119	1	9	1	3.0993	0	confident	ok	72.50	0.238	0	0	3.0978	confident	1
+1305	119	1	10	1	3.0993	0	confident	ok	73.94	0.235	0	0	3.0975	confident	1
+1305	119	1	11	1	3.0923	0	confident	ok	40.28	0.214	0	0	3.0906	confident	1
+1305	119	1	12	1	3.0962	0	confident	ok	74.67	0.237	0	0	3.0929	confident	1
+1305	119	1	13	1	3.0935	0	confident	ok	78.82	0.218	0	0	3.0930	confident	1
+1305	119	1	14	1	3.0847	0	confident	ok	76.23	0.209	0	0	3.0820	low	
+1305	119	1	15	1	3.1070	1	confident	ok	75.19	0.277	0	0	3.1048	confident	1
+1305	119	1	16	1	3.0904	0	confident	ok	80.39	0.210	0	0	3.0867	confident	1
+1305	119	1	17	1	3.0995	0	confident	ok	80.26	0.223	0	0	3.0904	confident	1
+1306	121	1	0	1	3.1117	0	confident	ok	60.39	0.294	0	0	3.1151	confident	1
+1306	121	1	1	1	3.1108	0	confident	ok	75.19	0.265	0	0	3.1121	confident	1
+1306	121	1	2	1	3.1059	0	confident	ok	76.09	0.253	0	0	3.1061	confident	1
+1306	121	1	3	1	3.1036	0	confident	ok	77.17	0.257	0	0	3.1031	confident	1
+1306	121	1	4	1	3.1047	0	confident	ok	76.63	0.268	0	0	3.1034	confident	1
+1306	121	1	5	1	3.1071	0	confident	ok	72.32	0.278	0	0	3.1068	confident	1
+1306	121	1	6	1	3.1090	0	confident	ok	74.87	0.270	0	0	3.1086	confident	1
+1306	121	1	7	1	3.1102	0	confident	ok	35.06	0.256	0	0	3.1101	confident	1
+1306	121	1	8	1	3.1069	0	confident	ok	71.64	0.298	0	0	3.1077	confident	1
+1306	121	1	9	1	3.1064	0	confident	ok	68.46	0.294	0	0	3.1073	confident	1
+1306	121	1	10	1	3.1075	0	confident	ok	73.30	0.280	0	0	3.1102	confident	1
+1306	121	1	11	1	3.0984	0	confident	ok	75.07	0.278	0	0	3.1001	confident	1
+1306	121	1	12	1	3.0987	0	confident	ok	78.36	0.275	0	0	3.1018	confident	1
+1306	121	1	13	1	3.1155	0	confident	ok	76.73	0.262	0	0	3.1158	confident	1
+1306	121	1	14	1	3.0909	0	confident	ok	76.36	0.250	0	0	3.0927	confident	1
+1306	121	1	15	1	3.0915	0	confident	ok	79.45	0.258	0	0	3.0956	confident	1
+1306	121	1	16	1	3.1035	0	confident	ok	77.09	0.267	0	0	3.1075	confident	1
+1306	121	1	17	1	3.1018	0	confident	ok	78.68	0.278	0	0	3.1093	confident	1
+1306	121	1	18	1	3.1035	0	confident	ok	82.67	0.280	0	0	3.1111	confident	1
+1307	123	1	0	1	3.1325	0	low	xcheck_fail	85.04	0.380	0	0	3.1184	confident	
+1307	123	1	1	1	3.1281	0	confident	ok	72.65	0.362	0	0	3.1189	confident	1
+1307	123	1	2	1	3.1090	0	confident	ok	71.24	0.346	0	0	3.1107	confident	1
+1307	123	1	3	1	3.1211	0	confident	ok	79.31	0.345	0	0	3.1250	confident	1
+1307	123	1	4	1	3.1166	0	confident	ok	76.01	0.330	0	0	3.1282	low	
+1307	123	1	5	1	3.1268	0	confident	ok	77.64	0.319	0	0	3.1321	low	
+1307	123	1	6	1	3.1347	0	low	xcheck_fail	74.36	0.369	0	0	3.1385	low	
+1307	123	1	7	1	3.1352	0	low	xcheck_fail	73.20	0.316	0	0	3.1247	low	
+1307	123	1	8	1	3.0949	0	confident	ok	75.97	0.296	0	0	3.0889	confident	1
+1307	123	1	9	1	3.1090	0	confident	ok	77.68	0.307	0	0	3.0967	confident	1
+1307	123	1	10	1	3.0826	0	confident	ok	75.71	0.298	0	0	3.0796	confident	1
+1307	123	1	11	1	3.0755	0	confident	ok	78.69	0.292	0	0	3.0748	confident	1
+1307	123	1	12	1	3.0724	0	confident	ok	80.51	0.293	0	0	3.0728	confident	1
+1307	123	1	13	1	3.0693	0	confident	ok	35.68	0.262	0	0	3.0690	confident	1
+1307	123	1	14	1	3.0658	0	confident	ok	79.58	0.297	0	0	3.0667	confident	1
+1307	123	1	15	1	3.0693	0	confident	ok	84.23	0.307	0	0	3.0706	confident	1
+1307	123	1	16	1	3.0817	0	confident	ok	85.62	0.326	0	0	3.0867	confident	1
+1307	123	1	17	1	3.0787	0	confident	ok	77.46	0.334	0	0	3.0873	confident	1
+1308	124	1	0	1	3.1593	0	confident	ok	86.57	0.344	0	0	3.1469	confident	1
+1308	124	1	1	1	3.1698	0	confident	ok	71.93	0.341	0	0	3.1651	confident	1
+1308	124	1	2	1	3.1533	0	confident	ok	69.58	0.314	0	0	3.1406	confident	1
+1308	124	1	3	1	3.1507	0	confident	ok	73.65	0.312	0	0	3.1305	low	
+1308	124	1	4	1	3.1524	0	confident	ok	73.59	0.311	0	0	3.1332	low	
+1308	124	1	5	1	3.1582	0	confident	ok	55.83	0.316	0	0	3.1438	confident	1
+1308	124	1	6	1	3.1550	0	confident	ok	75.13	0.313	0	0	3.1384	low	
+1308	124	1	7	1	3.1511	0	confident	ok	77.10	0.309	0	0	3.1309	low	
+1308	124	1	8	1	3.1377	0	confident	ok	77.83	0.294	0	0	3.1152	confident	1
+1308	124	1	9	1	3.1337	0	low	xcheck_fail	79.36	0.288	0	0	3.1169	confident	
+1308	124	1	10	1	3.1247	0	low	xcheck_fail	79.56	0.283	0	0	3.1095	confident	
+1308	124	1	11	1	3.1021	0	low	xcheck_fail	79.33	0.273	0	0	3.0899	confident	
+1308	124	1	12	1	3.0968	0	low	xcheck_fail	38.33	0.247	0	0	3.0890	confident	
+1308	124	1	13	1	3.0899	0	low	xcheck_fail	82.95	0.273	0	0	3.0851	confident	
+1308	124	1	14	1	3.0819	0	low	xcheck_fail	83.15	0.269	0	0	3.0786	confident	
+1308	124	1	15	1	3.0740	0	confident	ok	84.97	0.275	0	0	3.0723	confident	1
+1308	124	1	16	1	3.0686	0	confident	ok	87.08	0.279	0	0	3.0688	confident	1
+1308	124	1	17	1	3.0701	0	confident	ok	86.11	0.285	0	0	3.0690	confident	1
+1308	124	1	18	1	3.0734	0	low	xcheck_fail	85.05	0.294	0	0	3.0765	low	
+1309	127	1	0	1	3.0327	0	confident	ok	86.92	0.286	0	0	3.0526	confident	1
+1309	127	1	1	1	3.0047	0	confident	ok	40.32	0.272	0	0	3.0024	confident	1
+1309	127	1	2	1	3.0047	0	confident	ok	88.45	0.266	0	0	3.0460	confident	1
+1309	127	1	3	1	3.0031	0	confident	ok	92.77	0.271	0	0	3.0523	low	
+1309	127	1	4	1	3.0016	0	confident	ok	80.26	0.272	0	0	3.0547	low	
+1310	128	1	0	1	3.0618	0	confident	ok	83.73	0.313	0	0	3.0752	low	
+1310	128	1	1	1	3.0137	0	confident	ok	81.30	0.305	0	0	3.0756	confident	1
+1310	128	1	2	1	3.0636	0	confident	ok	86.66	0.284	0	0	3.0791	confident	1
+1310	128	1	3	1	3.0698	0	low	xcheck_fail	89.07	0.244	0	0	3.0779	low	
+1310	128	1	4	1	2.9985	0	low	xcheck_fail	87.77	0.266	0	0	3.0742	low	
+1311	130	1	0	1	3.0579	0	confident	ok	49.01	0.293	0	0	3.0657	confident	1
+1311	130	1	1	1	2.9995	0	confident	ok	84.88	0.295	0	0	3.0649	low	
+1311	130	1	2	1	3.0611	0	low	xcheck_fail	81.82	0.276	0	0	3.0758	confident	
+1311	130	1	3	1	3.0692	0	low	xcheck_fail	79.41	0.258	0	0	3.0819	confident	
+1311	130	1	4	1	2.9937	0	confident	ok	85.47	0.268	0	0	3.0755	low	
+1312	131	1	0	1	3.0077	0	confident	ok	84.60	0.312	0	0	3.0696	low	
+1312	131	1	1	1	3.0049	0	confident	ok	90.82	0.297	0	0	3.0702	confident	1
+1312	131	1	2	1	3.1329	0	confident	ok	85.23	0.253	0	0	3.1366	confident	1
+1312	131	1	3	1	3.0786	0	low	xcheck_fail	89.89	0.268	0	0	3.0838	confident	
+1312	131	1	4	1	3.0599	0	low	xcheck_fail	87.16	0.268	0	0	3.0783	confident	
+1313	132	1	0	1	3.1341	0	confident	ok	83.02	0.291	0	0	3.1347	confident	1
+1313	132	1	1	1	3.1256	0	confident	ok	77.22	0.298	0	0	3.1302	confident	1
+1313	132	1	2	1	3.1280	0	confident	ok	81.41	0.279	0	0	3.1249	confident	1
+1313	132	1	3	1	3.1269	0	confident	ok	77.84	0.302	0	0	3.1305	confident	1
+1313	132	1	4	1	3.1267	0	low	xcheck_fail	69.28	0.307	0	0	3.1230	confident	
+1314	133	1	0	1	3.2592	0	confident	ok	76.11	0.346	0	0	3.2587	confident	1
+1314	133	1	1	1	3.0686	0	confident	ok	75.52	0.262	0	0	3.1997	low	
+1314	133	1	2	1	3.1370	0	confident	ok	88.69	0.252	0	0	3.1369	confident	1
+1314	133	1	3	1	3.0590	0	confident	ok	89.11	0.272	0	0	3.0598	confident	1
+1314	133	1	4	1	3.0545	0	confident	ok	90.16	0.280	0	0	3.0563	confident	1
+1315	91	0	0	1	1.6010	1	low	edge_or_out_of_range	66.61	0.543	2	0	1.5950	low	
+1315	91	0	1	1	3.1488	0	confident	ok	73.88	0.491	0	0	3.1520	confident	1
+1315	91	0	2	1	3.0702	0	confident	ok	84.62	0.284	0	0	3.1118	low	
+1315	91	0	3	1	2.1378	1	low	xcheck_fail	66.42	0.538	0	0	1.1358	low	
+1316	92	0	0	1	1.0389	1	low	edge_or_out_of_range	67.65	0.548	2	0	1.0718	low	
+1316	92	0	1	1	2.0476	0	low	xcheck_fail	59.60	0.583	0	0	1.0147	low	
+1316	92	0	2	1	1.0808	1	low	edge_or_out_of_range	69.45	0.495	2	0	1.0904	low	
+1316	92	0	3	1	2.2337	1	confident	ok	26.12	0.438	0	0	2.2158	confident	1
+1317	94	0	0	1	2.1362	1	confident	ok	47.05	0.531	0	0	1.0240	low	
+1317	94	0	1	1	2.1651	1	low	xcheck_fail	70.28	0.588	0	0	2.1788	confident	
+1317	94	0	2	1	2.1742	1	confident	ok	59.97	0.503	0	0	2.1979	confident	1
+1317	94	0	3	1	2.2197	1	confident	ok	19.99	0.448	0	0	2.2223	confident	1
+1318	96	0	0	1	2.0981	0	low	xcheck_fail	66.60	0.534	0	0	2.1358	confident	
+1318	96	0	1	1	2.1299	1	confident	ok	68.10	0.530	0	0	2.1117	confident	1
+1318	96	0	2	1	1.0592	1	low	edge_or_out_of_range	71.53	0.415	2	0	2.1579	confident	
+1318	96	0	3	1	1.0633	0	low	edge_or_out_of_range	71.47	0.385	2	0	2.1526	confident	
+1319	97	0	0	1	3.1389	1	confident	ok	73.34	0.415	0	0	3.1312	confident	1
+1319	97	0	1	1	1.6300	0	low	edge_or_out_of_range	72.58	0.592	2	0	1.6053	low	
+1319	97	0	2	1	1.5879	0	low	edge_or_out_of_range	68.62	0.606	2	0	2.1091	low	
+1319	97	0	3	1	1.5930	0	low	edge_or_out_of_range	71.34	0.613	2	0	1.5921	low	
+1320	99	0	0	1	3.1218	0	confident	ok	67.52	0.350	0	0	3.0898	confident	1
+1320	99	0	1	1	2.9431	1	confident	ok	68.44	0.344	0	0	1.5646	low	
+1320	99	0	2	1	1.5424	1	low	edge_or_out_of_range	68.40	0.485	2	0	3.1181	confident	
+1320	99	0	3	1	1.0613	1	low	edge_or_out_of_range	56.29	0.500	3	0	2.0147	low	
+1321	101	0	0	1	3.1456	0	confident	ok	68.43	0.391	0	0	1.5787	low	
+1321	101	0	1	1	3.1177	1	confident	ok	70.74	0.367	0	0	3.1261	confident	1
+1321	101	0	2	1	3.1157	1	confident	ok	70.74	0.369	0	0	3.1188	confident	1
+1321	101	0	3	1	3.1276	0	confident	ok	73.87	0.381	0	0	3.1132	confident	1
+1322	103	0	0	1	3.0605	0	low	xcheck_fail	71.10	0.431	0	0	2.9402	low	
+1322	103	0	1	1	3.0539	0	low	xcheck_fail	58.11	0.393	0	0	1.0263	low	
+1322	103	0	2	1	3.1003	0	confident	ok	69.29	0.321	0	0	3.1040	confident	1
+1322	103	0	3	1	3.0679	0	low	xcheck_fail	69.69	0.405	0	0	1.0443	low	
+1323	105	0	0	1	1.6152	1	low	edge_or_out_of_range	70.04	0.288	2	0	3.1117	confident	
+1323	105	0	1	1	1.6070	1	low	edge_or_out_of_range	70.15	0.265	2	0	1.6004	low	
+1323	105	0	2	1	3.1320	0	low	xcheck_fail	65.31	0.243	0	0	3.2239	low	
+1323	105	0	3	1	1.5024	1	low	edge_or_out_of_range	68.81	0.295	2	0	3.2236	confident	
+1324	106	0	0	1	3.1656	0	confident	ok	56.48	0.306	0	0	3.1693	confident	1
+1324	106	0	1	1	1.5680	1	low	edge_or_out_of_range	46.36	0.206	2	0	2.8981	confident	
+1324	106	0	2	1	3.1182	0	confident	ok	52.72	0.477	0	0	2.9612	low	
+1324	106	0	3	1	5.7864	1	confident	ok	57.48	0.289	0	0	3.2081	confident	0
+1324	106	0	4	1	5.7864	1	confident	ok	57.48	0.289	0	0	3.2081	confident	0
+1325	107	0	0	1	5.3006	1	confident	ok	60.66	0.337	0	0	3.2117	confident	0
+1325	107	0	1	1	5.0597	1	confident	ok	42.88	0.449	0	0	5.0881	low	
+1325	107	0	2	1	4.7698	1	confident	ok	53.67	0.286	0	0	3.1833	confident	0
+1325	107	0	3	1	4.6807	1	confident	ok	48.63	0.314	0	0	1.5443	low	
+1326	110	0	0	1	3.0971	0	low	xcheck_fail	63.02	0.358	0	0	3.2124	confident	
+1326	110	0	1	1	3.0657	0	confident	ok	66.74	0.302	0	0	3.2189	confident	0
+1326	110	0	2	1	3.0908	1	confident	ok	73.68	0.355	0	0	3.1001	confident	1
+1326	110	0	3	1	3.2039	0	confident	ok	60.32	0.342	0	0	3.2091	confident	1
+1326	110	0	4	1	3.1989	0	confident	ok	62.44	0.262	0	0	3.0848	confident	1
+1326	110	0	5	1	3.1688	0	confident	ok	62.65	0.272	0	0	3.1670	low	
+1326	110	0	6	1	2.0553	1	low	low_ac_r	60.41	0.025	0	0	2.0738	low	
+1326	110	0	7	1	3.0863	0	confident	ok	50.42	0.332	0	0	3.0987	confident	1
+1326	110	0	8	1	3.0863	0	confident	ok	50.42	0.332	0	0	3.0987	confident	1
+1326	110	0	9	1	3.0863	0	confident	ok	50.42	0.332	0	0	3.0987	confident	1
+1326	110	0	10	1	3.0863	0	confident	ok	50.42	0.332	0	0	3.0987	confident	1
+1326	110	0	11	1	3.3477	0	confident	ok	63.03	0.354	0	0	3.1960	confident	0
+1327	112	0	0	1	3.1723	0	confident	ok	59.60	0.417	0	0	3.1875	confident	1
+1327	112	0	1	1	3.1313	0	confident	ok	77.53	0.458	0	0	3.1893	confident	1
+1327	112	0	2	1	3.0813	0	confident	ok	76.21	0.542	0	0	3.1529	confident	1
+1327	112	0	3	1	3.0723	0	confident	ok	68.47	0.497	0	0	3.0863	low	
+1328	115	0	0	1	1.1380	1	low	edge_or_out_of_range	73.41	0.379	3	0	3.4308	confident	
+1328	115	0	1	1	3.0618	0	low	xcheck_fail	68.12	0.475	0	0	3.0175	low	
+1328	115	0	2	1	3.0788	0	confident	ok	71.38	0.480	0	0	3.0259	low	
+1328	115	0	3	1	3.0642	0	confident	ok	69.30	0.435	0	0	3.0145	confident	1
+1329	117	0	0	1	2.4314	0	low	xcheck_fail	70.37	0.390	0	0	2.5292	confident	
+1329	117	0	1	1	2.4491	1	confident	ok	43.84	0.418	0	0	2.4181	confident	1
+1329	117	0	2	1	1.5583	1	low	edge_or_out_of_range	72.25	0.265	2	0	3.1194	confident	
+1329	117	0	3	1	2.2410	0	confident	ok	69.67	0.359	0	0	2.2297	confident	1
+1330	118	0	0	1	2.5460	1	confident	ok	73.06	0.362	0	0	1.2351	low	
+1330	118	0	1	1	4.7248	1	confident	ok	56.57	0.333	0	0	4.7220	confident	1
+1330	118	0	2	1	1.2018	1	low	edge_or_out_of_range	54.31	0.366	2	0	1.2026	low	
+1330	118	0	3	1	6.8825	1	confident	ok	72.58	0.355	0	0	6.8842	confident	1
+1331	120	0	0	1	1.0595	1	low	edge_or_out_of_range	76.20	0.369	2	0	3.2313	confident	
+1331	120	0	1	1	9.6095	1	confident	ok	76.49	0.359	0	0	9.6093	confident	1
+1331	120	0	2	1	3.1429	0	low	low_ac_r	52.14	0.075	0	0	3.1471	low	
+1331	120	0	3	1	3.1369	1	confident	ok	27.02	0.267	0	0	3.1332	confident	1
+1332	122	0	0	1	3.1327	0	confident	ok	80.78	0.228	0	0	3.1279	confident	1
+1332	122	0	1	1	3.1348	0	confident	ok	78.98	0.245	0	0	3.1367	confident	1
+1332	122	0	2	1	3.1347	0	confident	ok	61.80	0.367	0	0	3.1385	low	
+1332	122	0	3	1	9.7830	1	low	low_ac_r	68.90	0.138	0	0	3.2721	low	
+1333	125	0	0	1	3.1169	0	confident	ok	37.65	0.275	0	0	3.1057	confident	1
+1333	125	0	1	1	3.0633	0	low	low_ac_r	67.54	0.063	0	0	3.0563	low	
+1333	125	0	2	1	3.1433	0	confident	ok	52.87	0.271	0	0	3.1375	confident	1
+1333	125	0	3	1	3.1144	0	confident	ok	78.32	0.241	0	0	3.1198	confident	1
+1334	126	0	0	1	3.1362	0	confident	ok	81.10	0.290	0	0	3.1357	confident	1
+1334	126	0	1	1	3.1425	0	confident	ok	80.13	0.248	0	0	3.1419	confident	1
+1334	126	0	2	1	3.0040	0	low	xcheck_fail	72.26	0.267	0	0	3.0004	low	
+1334	126	0	3	0	2.0682		low	xcheck_fail	54.44	0.347	0	0	2.0892	confident	
+1335	129	0	0	1	3.2493	0	confident	ok	69.83	0.272	0	0	3.2447	confident	1
+1335	129	0	1	1	3.3069	0	confident	ok	63.05	0.338	0	0	3.3004	confident	1
+1335	129	0	2	1	3.3046	0	confident	ok	63.26	0.330	0	0	3.2979	confident	1
+1335	129	0	3	1	3.2904	0	low	xcheck_fail	67.32	0.328	0	0	3.2847	confident	
+1335	129	0	4	1	3.2907	0	low	xcheck_fail	68.59	0.311	0	0	3.2863	confident	
+1335	129	0	5	1	3.2787	0	low	xcheck_fail	69.74	0.324	0	0	3.2778	confident	
+1335	129	0	6	1	3.2516	0	confident	ok	68.66	0.340	0	0	3.2697	confident	1
+1335	129	0	7	1	3.0560	1	confident	ok	68.50	0.277	0	0	3.0643	confident	1
+1335	129	0	8	1	3.2525	0	confident	ok	49.39	0.314	0	0	3.2669	confident	1
+1335	129	0	9	1	3.2606	0	confident	ok	69.91	0.292	0	0	3.2665	confident	1
+1335	129	0	10	1	3.2668	0	confident	ok	69.15	0.279	0	0	3.2630	confident	1
+1335	129	0	11	1	3.2546	0	confident	ok	60.51	0.267	0	0	3.2487	confident	1
+1335	129	0	12	1	3.2393	0	confident	ok	68.86	0.260	0	0	3.2372	confident	1
+1335	129	0	13	1			abstain	no_ac_peak	10.97	0.000	0	0	3.2533	low	
+1335	129	0	14	1	3.2216	0	confident	ok	65.90	0.262	0	0	3.2251	confident	1
+1335	129	0	15	1	3.2257	0	confident	ok	66.77	0.255	0	0	3.2192	confident	1
+1335	129	0	16	1	3.2179	0	confident	ok	63.12	0.259	0	0	3.2131	confident	1
+1335	129	0	17	1	3.2122	0	confident	ok	60.17	0.255	0	0	3.2062	confident	1
+1335	129	0	18	1	3.2058	0	confident	ok	54.45	0.234	0	0	3.2007	confident	1
+1335	129	0	19	1	3.1911	0	confident	ok	57.39	0.211	0	0	3.1779	confident	1
+1336	135	1	0	1	3.1039	0	confident	ok	79.62	0.503	0	0	3.1056	confident	1
+1336	135	1	1	1	3.0853	0	confident	ok	80.45	0.528	0	0	3.0868	confident	1
+1336	135	1	2	1	3.0880	0	confident	ok	76.94	0.527	0	0	3.0884	confident	1
+1336	135	1	3	1	3.0814	0	confident	ok	69.24	0.522	0	0	3.0833	confident	1
+1336	135	1	4	1	3.0844	0	confident	ok	71.46	0.547	0	0	3.0857	confident	1
+1336	135	1	5	1	3.0847	0	confident	ok	76.48	0.574	0	0	3.0857	confident	1
+1337	137	1	0	1	3.0925	0	confident	ok	64.41	0.529	0	0	3.0917	confident	1
+1337	137	1	1	1	3.0848	0	confident	ok	81.42	0.507	0	0	3.0833	confident	1
+1337	137	1	2	1	3.0766	0	confident	ok	50.95	0.490	0	0	3.0763	confident	1
+1337	137	1	3	1	3.0756	0	confident	ok	67.28	0.508	0	0	3.0758	confident	1
+1337	137	1	4	1	3.0822	0	confident	ok	64.96	0.538	0	0	3.0809	confident	1
+1338	139	1	0	1	3.0870	0	confident	ok	83.66	0.506	0	0	3.0881	confident	1
+1338	139	1	1	1	3.0806	0	confident	ok	83.25	0.493	0	0	3.0800	confident	1
+1338	139	1	2	1	3.0669	0	confident	ok	75.26	0.479	0	0	3.0697	confident	1
+1338	139	1	3	1	3.0657	0	confident	ok	67.82	0.487	0	0	3.0692	confident	1
+1338	139	1	4	1	3.0735	0	confident	ok	66.21	0.513	0	0	3.0751	confident	1
+1339	140	1	0	1	3.0867	0	confident	ok	80.77	0.487	0	0	3.0905	confident	1
+1339	140	1	1	1	3.0766	0	confident	ok	83.96	0.468	0	0	3.0799	confident	1
+1339	140	1	2	1	3.0724	0	confident	ok	78.01	0.462	0	0	3.0773	confident	1
+1339	140	1	3	1	3.0661	0	confident	ok	76.67	0.473	0	0	3.0736	confident	1
+1339	140	1	4	1	3.0712	0	confident	ok	70.86	0.474	0	0	3.0776	confident	1
+1339	140	1	5	1	3.0732	0	confident	ok	69.31	0.496	0	0	3.0779	confident	1
+1340	143	1	0	1	3.0782	0	confident	ok	84.48	0.485	0	0	3.0820	confident	1
+1340	143	1	1	1	3.0726	0	confident	ok	76.32	0.487	0	0	3.0754	confident	1
+1340	143	1	2	1	3.0664	0	confident	ok	71.58	0.473	0	0	3.0714	confident	1
+1340	143	1	3	1	3.0708	0	confident	ok	78.99	0.488	0	0	3.0734	confident	1
+1340	143	1	4	1	3.0643	0	confident	ok	67.43	0.496	0	0	3.0672	confident	1
+1341	145	1	0	1	3.0915	0	confident	ok	81.67	0.547	0	0	3.0971	confident	1
+1341	145	1	1	1	3.0777	0	confident	ok	84.73	0.537	0	0	3.0808	confident	1
+1341	145	1	2	1	3.0769	0	confident	ok	78.62	0.521	0	0	3.0800	confident	1
+1341	145	1	3	1	3.0725	0	confident	ok	70.28	0.539	0	0	3.0758	confident	1
+1341	145	1	4	1	3.0752	0	confident	ok	79.70	0.550	0	0	3.0791	confident	1
+1342	146	1	0	1	3.0874	0	confident	ok	82.44	0.546	0	0	3.0917	confident	1
+1342	146	1	1	1	3.0784	0	confident	ok	81.51	0.539	0	0	3.0830	confident	1
+1342	146	1	2	1	3.0799	0	confident	ok	73.67	0.525	0	0	3.0832	confident	1
+1342	146	1	3	1	3.0795	0	confident	ok	77.61	0.538	0	0	3.0823	confident	1
+1342	146	1	4	1	3.0776	0	confident	ok	77.22	0.554	0	0	3.0820	confident	1
+1343	147	1	0	1	3.0924	0	confident	ok	81.57	0.521	0	0	3.0999	confident	1
+1343	147	1	1	1	3.0842	0	confident	ok	76.58	0.521	0	0	3.0901	confident	1
+1343	147	1	2	1	3.0814	0	confident	ok	57.72	0.521	0	0	3.0858	confident	1
+1343	147	1	3	1	3.0847	0	confident	ok	65.16	0.538	0	0	3.0865	confident	1
+1343	147	1	4	1	3.0794	0	confident	ok	64.04	0.550	0	0	3.0810	confident	1
+1344	148	1	0	1	3.0936	0	confident	ok	80.58	0.503	0	0	3.1004	confident	1
+1344	148	1	1	1	3.0859	0	confident	ok	80.17	0.504	0	0	3.0932	confident	1
+1344	148	1	2	1	3.0838	0	confident	ok	78.93	0.499	0	0	3.0907	confident	1
+1344	148	1	3	1	3.0836	0	confident	ok	73.20	0.518	0	0	3.0905	confident	1
+1344	148	1	4	1	3.0852	0	confident	ok	55.85	0.532	0	0	3.0927	confident	1
+1345	149	1	0	1	3.0885	0	confident	ok	81.24	0.528	0	0	3.0917	confident	1
+1345	149	1	1	1	3.0858	0	confident	ok	82.11	0.522	0	0	3.0872	confident	1
+1345	149	1	2	1	3.0828	0	confident	ok	81.98	0.511	0	0	3.0848	confident	1
+1345	149	1	3	1	3.0835	0	confident	ok	75.32	0.534	0	0	3.0837	confident	1
+1345	149	1	4	1	3.0780	0	confident	ok	80.09	0.545	0	0	3.0792	confident	1
+1346	150	1	0	1	3.0905	0	confident	ok	81.99	0.510	0	0	3.0928	confident	1
+1346	150	1	1	1	3.0830	0	confident	ok	81.75	0.489	0	0	3.0845	confident	1
+1346	150	1	2	1	3.0778	0	confident	ok	74.11	0.478	0	0	3.0805	confident	1
+1346	150	1	3	1	3.0716	0	confident	ok	73.95	0.494	0	0	3.0766	confident	1
+1346	150	1	4	1	3.0742	0	confident	ok	71.52	0.507	0	0	3.0782	confident	1
+1346	150	1	5	1	3.0738	0	confident	ok	72.91	0.526	0	0	3.0773	confident	1
+1347	151	1	0	1	3.0884	0	confident	ok	82.71	0.504	0	0	3.0919	confident	1
+1347	151	1	1	1	3.0861	0	confident	ok	81.45	0.486	0	0	3.0918	confident	1
+1347	151	1	2	1	3.0788	0	confident	ok	71.29	0.460	0	0	3.0848	confident	1
+1347	151	1	3	1	3.0871	0	confident	ok	75.51	0.486	0	0	3.0907	confident	1
+1347	151	1	4	1	3.0810	0	confident	ok	66.04	0.490	0	0	3.0854	confident	1
+1348	134	0	0	1	3.1608	0	confident	ok	60.95	0.472	0	0	3.1684	confident	1
+1348	134	0	1	1	3.1536	0	confident	ok	56.78	0.556	0	0	3.1536	confident	1
+1348	134	0	2	1	3.1405	0	confident	ok	58.73	0.588	0	0	3.1370	confident	1
+1349	136	0	0	1	3.1790	0	confident	ok	67.99	0.620	0	0	3.1746	confident	1
+1349	136	0	1	1	3.1736	0	confident	ok	39.71	0.560	0	0	3.1639	confident	1
+1349	136	0	2	1	2.9088	1	low	xcheck_fail	34.27	0.581	0	0	2.9054	low	
+1350	138	0	0	1	1.0456	1	low	edge_or_out_of_range	67.23	0.369	3	0	1.6471	low	
+1350	138	0	1	1	1.6499	1	low	edge_or_out_of_range	61.50	0.616	2	0	3.2721	low	
+1350	138	0	2	1	1.6343	0	low	edge_or_out_of_range	64.55	0.590	2	0	2.0681	low	
+1351	141	0	0	1	2.8881	1	low	xcheck_fail	36.08	0.605	0	0	2.8842	low	
+1351	141	0	1	1	1.0953	1	low	edge_or_out_of_range	46.99	0.440	3	0	1.0515	low	
+1351	141	0	2	1	3.1614	0	confident	ok	63.41	0.595	0	0	3.1585	confident	1
+1352	142	0	0	1	3.1653	1	confident	ok	63.85	0.591	0	0	3.1651	confident	1
+1352	142	0	1	1	3.1641	1	confident	ok	42.80	0.562	0	0	3.1635	confident	1
+1352	142	0	2	1	3.1573	1	confident	ok	52.54	0.547	0	0	3.1612	confident	1
+1353	144	0	0	1	3.1755	0	confident	ok	63.03	0.580	0	0	1.5987	low	
+1353	144	0	1	1	3.1661	0	confident	ok	60.44	0.445	0	0	3.1408	confident	1
+1353	144	0	2	1	3.1539	0	confident	ok	63.18	0.480	0	0	3.1409	confident	1
+1354	152	0	0	1	3.1023	0	confident	ok	68.19	0.625	0	0	1.0870	low	
+1354	152	0	1	1	3.1590	0	confident	ok	59.83	0.624	0	0	3.1655	confident	1
+1354	152	0	2	1	3.1550	0	confident	ok	59.26	0.616	0	0	3.1554	confident	1
+1354	152	0	3	1	3.1554	0	confident	ok	56.99	0.615	0	0	3.1598	confident	1
+1354	152	0	4	1	3.1516	0	confident	ok	62.12	0.608	0	0	3.1549	confident	1
+1354	152	0	5	1	3.1563	0	confident	ok	64.72	0.591	0	0	3.1601	confident	1
+1354	152	0	6	1	3.1634	0	confident	ok	58.87	0.606	0	0	3.1630	confident	1
+1355	153	0	0	1	3.1735	0	confident	ok	62.02	0.624	0	0	3.1709	low	
+1355	153	0	1	1	3.1528	0	confident	ok	52.39	0.599	0	0	3.1541	confident	1
+1355	153	0	2	1	3.1552	0	confident	ok	51.31	0.556	0	0	3.1534	confident	1
+1355	153	0	3	1	3.1506	0	confident	ok	57.06	0.554	0	0	3.1514	confident	1
+1355	153	0	4	1	3.1449	0	confident	ok	61.79	0.546	0	0	3.1472	confident	1
+1355	153	0	5	1	3.1496	0	confident	ok	61.90	0.551	0	0	3.1492	confident	1
+1355	153	0	6	1	3.1442	0	confident	ok	63.45	0.542	0	0	3.1451	confident	1
+1356	154	0	0	1	3.0990	0	confident	ok	52.45	0.441	0	0	1.0654	low	
+1356	154	0	1	1	3.2328	0	confident	ok	50.63	0.494	0	0	3.1345	confident	1
+1356	154	0	2	1	3.1408	0	confident	ok	51.02	0.486	0	0	3.1356	confident	1
+1356	154	0	3	1	3.1363	0	confident	ok	51.29	0.486	0	0	3.1328	confident	1
+1356	154	0	4	1	3.1333	0	confident	ok	52.44	0.470	0	0	3.1251	confident	1
+1356	154	0	5	1	3.1182	0	confident	ok	52.47	0.475	0	0	3.1227	confident	1
+1356	154	0	6	1	7.8949	1	low	low_ac_r	57.75	0.017	0	0	7.8850	low	
+1356	154	0	7	1	3.1799	0	confident	ok	37.38	0.490	0	0	3.1090	confident	1
+1357	155	0	0	1	3.0924	0	confident	ok	78.97	0.492	0	0	3.0875	confident	1
+1357	155	0	1	1	3.0826	0	confident	ok	40.42	0.451	0	0	3.0806	confident	1
+1357	155	0	2	1	3.0762	0	confident	ok	59.59	0.471	0	0	3.0747	confident	1
+1357	155	0	3	1	3.0642	0	confident	ok	55.76	0.446	0	0	3.0618	confident	1
+1357	155	0	4	1	3.0536	0	confident	ok	64.71	0.445	0	0	3.0522	confident	1
+1357	155	0	5	1	3.0501	0	confident	ok	66.11	0.427	0	0	3.0490	confident	1
+1357	155	0	6	1	3.0394	0	confident	ok	71.78	0.454	0	0	3.0378	confident	1
+1357	155	0	7	1	3.0448	0	confident	ok	69.72	0.464	0	0	3.0440	confident	1
+1357	155	0	8	1	3.0508	0	confident	ok	73.60	0.489	0	0	3.0495	confident	1
+1358	156	0	0	0	4.8513		low	low_snr	7.73	0.278	0	1	2.3288	low	
+1358	156	0	1	0	4.8513		low	low_snr	7.73	0.278	0	1	2.3288	low	
+1358	156	0	2	0	3.5149		low	low_snr	8.01	0.328	0	1	3.4605	low	
+1358	156	0	3	0	3.5149		low	low_snr	8.01	0.328	0	1	3.4605	low	
+1358	156	0	4	0	3.5149		low	low_snr	8.01	0.328	0	1	3.4605	low	
+1358	156	0	5	0	3.5149		low	low_snr	8.01	0.328	0	1	3.4605	low	
+1358	156	0	6	1	2.7117	1	low	low_ac_r	45.67	0.131	0	0	2.7532	low	
+1359	173	1	0	1	3.1023	0	confident	ok	67.08	0.510	0	0	3.1031	confident	1
+1359	173	1	1	1	3.1002	0	low	xcheck_fail	67.09	0.504	0	0	3.1010	confident	
+1359	173	1	2	1	3.1024	0	confident	ok	68.13	0.488	0	0	3.1007	confident	1
+1359	173	1	3	1	3.1033	0	confident	ok	69.20	0.479	0	0	3.1013	confident	1
+1359	173	1	4	1	3.1012	0	confident	ok	66.38	0.496	0	0	3.0995	confident	1
+1359	173	1	5	1	3.1043	0	confident	ok	69.68	0.519	0	0	3.1021	confident	1
+1360	174	1	0	1	3.0966	0	confident	ok	68.42	0.527	0	0	3.0948	confident	1
+1360	174	1	1	1	3.0985	0	confident	ok	70.15	0.542	0	0	3.0967	confident	1
+1360	174	1	2	1	3.0961	0	confident	ok	70.81	0.525	0	0	3.0948	confident	1
+1360	174	1	3	1	3.0940	0	confident	ok	69.76	0.530	0	0	3.0921	confident	1
+1360	174	1	4	1	3.0986	0	confident	ok	69.07	0.537	0	0	3.0962	confident	1
+1360	174	1	5	1	3.0978	0	confident	ok	64.60	0.548	0	0	3.0957	confident	1
+1361	176	1	0	1	3.0995	0	confident	ok	72.38	0.548	0	0	3.0984	confident	1
+1361	176	1	1	1	3.0983	0	confident	ok	51.62	0.560	0	0	3.0972	confident	1
+1361	176	1	2	1	3.0971	0	confident	ok	68.82	0.555	0	0	3.0951	confident	1
+1361	176	1	3	1	3.0968	0	confident	ok	71.69	0.560	0	0	3.0942	confident	1
+1361	176	1	4	1	3.0971	0	confident	ok	71.18	0.567	0	0	3.0953	confident	1
+1361	176	1	5	1	3.0966	0	confident	ok	71.63	0.555	0	0	3.0959	confident	1
+1361	176	1	6	1	3.0924	0	confident	ok	70.44	0.533	0	0	3.0916	confident	1
+1361	176	1	7	1	3.0934	0	confident	ok	67.18	0.542	0	0	3.0913	confident	1
+1361	176	1	8	1	3.0926	0	confident	ok	70.18	0.551	0	0	3.0911	confident	1
+1361	176	1	9	1	3.0909	0	confident	ok	71.41	0.554	0	0	3.0901	confident	1
+1362	177	1	0	1	3.1025	0	confident	ok	67.58	0.487	0	0	3.1056	confident	1
+1362	177	1	1	1	3.0994	0	confident	ok	67.75	0.489	0	0	3.1022	confident	1
+1362	177	1	2	1	3.0984	0	confident	ok	68.91	0.483	0	0	3.1035	confident	1
+1362	177	1	3	1	3.0998	0	confident	ok	73.80	0.473	0	0	3.1052	confident	1
+1362	177	1	4	1	3.0991	0	confident	ok	70.66	0.493	0	0	3.1030	confident	1
+1363	179	1	0	1	3.0923	0	confident	ok	75.03	0.546	0	0	3.0951	confident	1
+1363	179	1	1	1	3.0926	0	confident	ok	75.81	0.518	0	0	3.0954	confident	1
+1363	179	1	2	1	3.0922	0	confident	ok	74.85	0.505	0	0	3.0944	confident	1
+1363	179	1	3	1	3.0895	0	confident	ok	70.67	0.480	0	0	3.0899	confident	1
+1363	179	1	4	1	3.0851	0	confident	ok	72.73	0.481	0	0	3.0877	confident	1
+1364	180	1	0	1	3.0626	0	confident	ok	79.65	0.499	0	0	3.0845	confident	1
+1364	180	1	1	1	3.0735	0	confident	ok	79.59	0.508	0	0	3.0893	confident	1
+1364	180	1	2	1	3.0809	0	confident	ok	76.39	0.505	0	0	3.0912	confident	1
+1364	180	1	3	1	3.0787	0	confident	ok	66.75	0.491	0	0	3.0901	confident	1
+1364	180	1	4	1	3.0751	0	confident	ok	79.17	0.489	0	0	3.0866	confident	1
+1365	182	1	0	1	3.0635	0	confident	ok	80.63	0.499	0	0	3.0788	confident	1
+1365	182	1	1	1	3.0676	0	confident	ok	79.06	0.506	0	0	3.0772	confident	1
+1365	182	1	2	1	3.0683	0	confident	ok	80.09	0.497	0	0	3.0769	confident	1
+1365	182	1	3	1	3.0683	0	confident	ok	80.07	0.497	0	0	3.0769	confident	1
+1365	182	1	4	1	3.0683	0	confident	ok	80.07	0.497	0	0	3.0769	confident	1
+1365	182	1	5	1	3.0683	0	confident	ok	80.07	0.497	0	0	3.0769	confident	1
+1365	182	1	6	1	3.0683	0	confident	ok	80.07	0.497	0	0	3.0769	confident	1
+1365	182	1	7	1	3.0627	0	confident	ok	78.02	0.493	0	0	3.0759	confident	1
+1366	184	1	0	1	3.0681	0	confident	ok	81.55	0.509	0	0	3.0822	confident	1
+1366	184	1	1	1	3.0634	0	confident	ok	80.60	0.517	0	0	3.0760	confident	1
+1366	184	1	2	1	3.0725	0	confident	ok	79.98	0.508	0	0	3.0807	confident	1
+1366	184	1	3	1	3.0727	0	confident	ok	78.49	0.508	0	0	3.0819	confident	1
+1366	184	1	4	1	3.0699	0	confident	ok	78.10	0.513	0	0	3.0826	confident	1
+1367	185	1	0	1	3.0642	0	confident	ok	62.67	0.515	0	0	3.0750	confident	1
+1367	185	1	1	1	3.0677	0	confident	ok	55.64	0.534	0	0	3.0760	confident	1
+1367	185	1	2	1	3.0652	0	confident	ok	79.74	0.522	0	0	3.0736	confident	1
+1367	185	1	3	1	3.0643	0	confident	ok	80.09	0.506	0	0	3.0765	confident	1
+1367	185	1	4	1	3.0649	0	confident	ok	78.23	0.516	0	0	3.0778	confident	1
+1368	187	1	0	1	3.0631	0	confident	ok	79.85	0.534	0	0	3.0706	confident	1
+1368	187	1	1	1	3.0728	0	confident	ok	24.54	0.459	0	0	3.0824	confident	1
+1368	187	1	2	1	3.0755	0	confident	ok	81.20	0.513	0	0	3.0851	confident	1
+1368	187	1	3	1	3.0761	0	confident	ok	71.55	0.510	0	0	3.0848	confident	1
+1368	187	1	4	1	3.0765	0	confident	ok	79.91	0.520	0	0	3.0852	confident	1
+1369	188	1	0	1	3.0685	0	confident	ok	80.77	0.524	0	0	3.0774	confident	1
+1369	188	1	1	1	3.0690	0	confident	ok	80.64	0.530	0	0	3.0786	confident	1
+1369	188	1	2	1	3.0726	0	confident	ok	81.66	0.516	0	0	3.0817	confident	1
+1369	188	1	3	1	2.8753	1	low	low_snr	3.87	0.403	0	0	2.8817	low	
+1369	188	1	4	1	3.0733	0	confident	ok	78.08	0.512	0	0	3.0838	confident	1
+1369	188	1	5	1	2.9276	0	low	xcheck_fail	14.47	0.567	0	0	2.9193	low	
+1369	188	1	6	1	3.0724	0	confident	ok	80.36	0.520	0	0	3.0842	confident	1
+1370	157	0	0	1	2.5038	1	confident	ok	51.22	0.443	0	0	2.4970	confident	1
+1370	157	0	1	1	2.4901	1	confident	ok	51.34	0.420	0	0	2.4949	confident	1
+1370	157	0	2	1	2.4694	1	low	xcheck_fail	43.50	0.406	0	0	2.3986	confident	
+1370	157	0	3	1	2.4768	1	low	xcheck_fail	50.75	0.416	0	0	2.4809	low	
+1370	157	0	4	1	2.4788	1	low	xcheck_fail	51.47	0.410	0	0	2.4848	low	
+1371	158	0	0	1	2.5976	1	confident	ok	42.65	0.413	0	0	2.5928	confident	1
+1371	158	0	1	1	2.5961	1	confident	ok	45.85	0.313	0	0	2.5938	confident	1
+1371	158	0	2	1	2.7119	1	confident	ok	49.68	0.338	0	0	2.5936	low	
+1371	158	0	3	1	2.6064	1	low	xcheck_fail	48.57	0.380	0	0	2.5324	low	
+1371	158	0	4	1	2.4259	1	low	xcheck_fail	46.83	0.448	0	0	2.4216	low	
+1372	159	0	0	1	1.2730	1	low	edge_or_out_of_range	43.57	0.223	2	0	2.5919	low	
+1372	159	0	1	1	2.0724	0	confident	ok	42.34	0.489	0	0	2.0726	confident	1
+1372	159	0	2	1	2.1434	1	confident	ok	39.43	0.507	0	0	2.1419	confident	1
+1372	159	0	3	1	2.1565	1	confident	ok	38.74	0.427	0	0	2.1578	confident	1
+1372	159	0	4	1	2.1566	1	low	xcheck_fail	44.16	0.381	0	0	2.1543	confident	
+1373	161	0	0	1	2.6093	0	low	low_ac_r	59.39	0.113	0	0	2.6143	low	
+1373	161	0	1	1	2.6130	0	low	low_ac_r	59.09	0.119	0	0	2.6138	low	
+1373	161	0	2	1	2.6174	0	low	low_ac_r	63.90	0.110	0	0	2.6207	low	
+1373	161	0	3	1	2.6138	0	low	low_ac_r	67.47	0.077	0	0	2.6118	low	
+1373	161	0	4	1	2.5737	1	low	low_ac_r	67.06	0.054	0	0	2.5763	low	
+1373	161	0	5	1	2.5737	1	low	low_ac_r	67.06	0.054	0	0	2.5763	low	
+1373	161	0	6	1	2.5737	1	low	low_ac_r	67.06	0.054	0	0	2.5763	low	
+1374	162	0	0	1	2.3372	1	low	low_ac_r	52.62	0.164	0	0	2.3214	low	
+1374	162	0	1	1	2.5288	0	low	low_ac_r	62.83	0.071	0	0	2.4044	low	
+1374	162	0	2	1	2.5627	0	low	low_ac_r	65.90	0.083	0	0	2.5550	low	
+1374	162	0	3	1	2.5679	0	low	low_ac_r	66.27	0.093	0	0	2.5706	low	
+1374	162	0	4	1	2.5707	0	low	low_ac_r	67.00	0.093	0	0	2.5744	low	
+1375	163	0	0	1	2.5774	0	low	low_ac_r	58.96	0.087	0	0	2.5860	low	
+1375	163	0	1	1	2.5784	0	low	low_ac_r	64.55	0.082	0	0	2.5765	low	
+1375	163	0	2	1	2.5880	0	low	low_ac_r	64.03	0.081	0	0	2.5878	low	
+1375	163	0	3	1	2.5806	0	low	low_ac_r	67.43	0.056	0	0	2.5903	low	
+1375	163	0	4	1	2.5244	0	low	low_ac_r	67.17	0.039	0	0	2.5139	low	
+1376	164	0	0	1	2.3977	1	low	low_ac_r	58.05	0.075	0	0	2.4034	low	
+1376	164	0	1	1	2.4536	1	low	low_ac_r	64.70	0.067	0	0	2.4518	low	
+1376	164	0	2	1	2.4631	1	low	low_ac_r	64.67	0.062	0	0	2.4698	low	
+1376	164	0	3	1	2.5637	0	low	low_ac_r	58.35	0.061	0	0	2.5561	low	
+1377	165	0	0	1	2.3704	1	low	low_ac_r	57.11	0.144	0	0	2.3743	low	
+1377	165	0	1	1	2.4182	1	low	low_ac_r	59.59	0.101	0	0	2.4130	low	
+1377	165	0	2	1	2.4052	1	low	low_ac_r	65.55	0.075	0	0	2.4078	low	
+1377	165	0	3	1	2.4012	1	low	low_ac_r	67.20	0.059	0	0	2.4060	low	
+1377	165	0	4	1	2.3985	1	low	low_ac_r	66.91	0.054	0	0	2.3938	low	
+1378	167	0	0	1	2.3644	1	confident	ok	58.75	0.251	0	0	2.3030	low	
+1378	167	0	1	1	2.3357	1	low	low_ac_r	66.28	0.170	0	0	2.3382	low	
+1378	167	0	2	1	2.3403	1	low	low_ac_r	61.65	0.174	0	0	2.3451	low	
+1378	167	0	3	1	2.5098	0	low	low_ac_r	69.93	0.122	0	0	2.4180	low	
+1378	167	0	4	1	2.5160	0	low	low_ac_r	67.59	0.100	0	0	2.6111	low	
+1379	169	0	0	1	2.3852	1	confident	ok	60.47	0.294	0	0	2.3879	low	
+1379	169	0	1	1	2.4623	1	confident	ok	67.16	0.236	0	0	2.4666	confident	1
+1379	169	0	2	1	2.4758	0	confident	ok	68.68	0.205	0	0	2.4756	confident	1
+1379	169	0	3	1	2.4720	0	confident	ok	67.56	0.214	0	0	2.4734	confident	1
+1379	169	0	4	1	2.4720	0	confident	ok	67.56	0.214	0	0	2.4734	confident	1
+1379	169	0	5	1	2.4749	1	confident	ok	68.10	0.219	0	0	2.4732	confident	1
+1380	171	0	0	1	2.1726	1	low	low_ac_r	72.12	0.141	0	0	2.5942	low	
+1380	171	0	1	1	2.5493	0	confident	ok	63.13	0.216	0	0	2.5529	confident	1
+1380	171	0	2	1	2.5248	1	low	low_ac_r	71.37	0.161	0	0	2.5280	low	
+1380	171	0	3	1	2.2652	1	low	low_ac_r	72.63	0.112	0	0	2.5257	low	
+1380	171	0	4	1	2.5354	0	low	low_ac_r	76.21	0.082	0	0	2.2770	low	
+1381	175	0	0	1	3.0986	0	confident	ok	69.07	0.537	0	0	3.0962	confident	1
+1381	175	0	1	1	2.0963	0	confident	ok	69.83	0.281	0	0	2.0973	confident	1
+1381	175	0	2	1	2.0963	0	low	xcheck_fail	61.43	0.218	0	0	2.0914	low	
+1381	175	0	3	1	2.0682	1	low	xcheck_fail	70.74	0.209	0	0	2.0604	low	
+1381	175	0	4	1	2.0098	1	low	edge_or_out_of_range	70.66	0.220	0	0	2.0003	low	
+1381	175	0	5	1	2.2709	1	low	low_ac_r	73.94	0.159	0	0	2.2711	low	
+1381	175	0	6	1	2.0302	1	low	edge_or_out_of_range	73.82	0.210	0	0	2.0288	low	
+1381	175	0	7	1	2.1686	1	low	low_ac_r	54.92	0.159	0	0	2.1598	low	
+1381	175	0	8	1	2.2954	1	low	low_ac_r	74.46	0.145	0	0	1.9995	low	
+1381	175	0	9	1	2.4142	1	low	low_ac_r	50.93	0.111	0	0	2.1484	low	
+1382	178	0	0	1	2.1249	1	confident	ok	71.26	0.261	0	0	1.2672	low	
+1382	178	0	1	1	2.1653	1	low	xcheck_fail	64.78	0.388	0	0	2.1355	confident	
+1382	178	0	2	1	2.1211	1	confident	ok	74.12	0.389	0	0	2.0648	confident	1
+1382	178	0	3	1	1.1229	1	low	edge_or_out_of_range	68.56	0.430	2	0	2.6300	confident	
+1382	178	0	4	1	2.1100	1	low	xcheck_fail	74.82	0.308	0	0	2.1006	low	
+1383	160	0	0	1	2.4328	1	confident	ok	48.95	0.376	0	0	2.4246	confident	1
+1383	160	0	1	1	2.5165	0	confident	ok	51.54	0.314	0	0	2.5201	confident	1
+1383	160	0	2	1	2.4925	0	low	low_ac_r	59.21	0.168	0	0	2.4893	low	
+1383	160	0	3	1	2.5253	0	low	low_ac_r	57.46	0.142	0	0	2.5207	low	
+1383	160	0	4	1	2.5630	0	low	low_ac_r	53.86	0.111	0	0	2.5597	low	
+1384	166	0	0	1	2.4079	1	low	low_ac_r	68.17	0.065	0	0	2.4245	low	
+1384	166	0	1	1	2.4999	0	low	low_ac_r	65.24	0.068	0	0	2.5017	low	
+1384	166	0	2	1	2.4796	0	low	low_ac_r	62.33	0.070	0	0	2.4766	low	
+1384	166	0	3	1	2.4796	0	low	low_ac_r	62.33	0.070	0	0	2.4766	low	
+1384	166	0	4	1	2.4043	1	low	low_ac_r	69.53	0.058	0	0	2.4080	low	
+1384	166	0	5	1	2.4034	1	low	low_ac_r	70.14	0.056	0	0	2.4050	low	
+1385	168	0	0	1	2.4291	1	low	low_ac_r	67.18	0.114	0	0	2.4314	low	
+1385	168	0	1	1	2.4253	1	low	low_ac_r	69.40	0.093	0	0	2.4362	low	
+1385	168	0	2	1	2.4252	1	low	low_ac_r	67.98	0.091	0	0	2.4369	low	
+1385	168	0	3	1	2.4121	1	low	low_ac_r	71.16	0.086	0	0	2.4373	low	
+1385	168	0	4	1	2.4110	1	low	low_ac_r	72.70	0.077	0	0	2.4428	low	
+1386	170	0	0	1	2.4266	1	low	xcheck_fail	68.96	0.215	0	0	2.3616	confident	
+1386	170	0	1	1	2.4573	0	low	low_ac_r	73.80	0.140	0	0	2.4672	low	
+1386	170	0	2	1	2.4590	0	low	low_ac_r	76.52	0.118	0	0	2.4701	low	
+1386	170	0	3	1	2.4549	1	low	low_ac_r	76.71	0.113	0	0	2.4640	low	
+1386	170	0	4	1	2.4522	1	low	low_ac_r	73.40	0.095	0	0	2.4559	low	
+1386	170	0	5	1	2.4627	1	low	low_ac_r	76.41	0.105	0	0	2.4536	low	
+1387	172	0	0	1	2.4705	1	low	low_ac_r	75.69	0.192	0	0	2.4677	low	
+1387	172	0	1	1	2.5511	1	low	low_ac_r	76.93	0.142	0	0	2.5642	low	
+1387	172	0	2	1	2.5643	1	low	low_ac_r	73.44	0.179	0	0	2.5640	low	
+1387	172	0	3	1	2.5762	1	confident	ok	64.73	0.337	0	0	2.5766	confident	1
+1387	172	0	4	1	2.5739	1	confident	ok	30.70	0.310	0	0	2.5698	confident	1
+1388	181	0	0	1	2.0404	0	confident	ok	77.30	0.305	0	0	2.0437	confident	1
+1388	181	0	1	1	1.9999	1	low	edge_or_out_of_range	76.79	0.216	0	0	2.5885	confident	
+1388	181	0	2	1	2.3666	1	confident	ok	72.55	0.210	0	0	2.3772	confident	1
+1388	181	0	3	1	2.5903	0	confident	ok	81.31	0.244	0	0	2.5931	confident	1
+1388	181	0	4	1	2.6007	0	confident	ok	82.79	0.249	0	0	2.5940	confident	1
+1389	183	0	0	1	2.6237	1	confident	ok	85.54	0.201	0	0	2.6222	confident	1
+1389	183	0	1	1	2.6364	1	low	low_ac_r	82.93	0.198	0	0	2.6246	low	
+1389	183	0	2	1	2.0178	0	low	edge_or_out_of_range	85.14	0.464	0	0	2.0208	low	
+1389	183	0	3	1	2.0808	0	confident	ok	75.50	0.508	0	0	2.0826	confident	1
+1389	183	0	4	1	2.1211	0	confident	ok	77.49	0.562	0	0	2.1223	confident	1
+1391	186	0	0	1	1.2921	1	low	edge_or_out_of_range	80.08	0.360	2	0	2.6413	confident	
+1391	186	0	1	1	2.0728	0	low	xcheck_fail	81.48	0.422	0	0	2.0580	confident	
+1391	186	0	2	1	1.0099	1	low	edge_or_out_of_range	73.12	0.419	2	0	2.0330	low	
+1391	186	0	3	1	2.2424	1	low	xcheck_fail	80.92	0.394	0	0	1.9972	low	
+1391	186	0	4	1	3.0638	1	confident	ok	71.76	0.328	0	0	3.0721	low	
+1392	190	1	0	1	3.0749	0	confident	ok	75.57	0.523	0	0	3.0802	confident	1
+1392	190	1	1	1	3.0799	0	confident	ok	78.03	0.527	0	0	3.0819	confident	1
+1392	190	1	2	1	3.0770	0	confident	ok	82.23	0.519	0	0	3.0789	confident	1
+1392	190	1	3	1	3.0719	0	confident	ok	74.45	0.521	0	0	3.0753	confident	1
+1392	190	1	4	1	3.0726	0	confident	ok	69.06	0.533	0	0	3.0765	confident	1
+1393	192	1	0	1	3.0574	0	confident	ok	59.44	0.533	0	0	3.0574	confident	1
+1393	192	1	1	1	3.0553	0	confident	ok	79.89	0.536	0	0	3.0574	confident	1
+1393	192	1	2	1	3.0621	0	confident	ok	81.90	0.522	0	0	3.0639	confident	1
+1393	192	1	3	1	3.0614	0	confident	ok	82.39	0.529	0	0	3.0645	confident	1
+1393	192	1	4	1	3.0624	0	confident	ok	80.66	0.538	0	0	3.0654	confident	1
+1394	194	1	0	1	3.0656	0	confident	ok	83.53	0.538	0	0	3.0696	confident	1
+1394	194	1	1	1	3.0637	0	confident	ok	83.55	0.545	0	0	3.0684	confident	1
+1394	194	1	2	1	3.0664	0	confident	ok	85.43	0.522	0	0	3.0684	confident	1
+1394	194	1	3	1	3.0677	0	confident	ok	84.27	0.529	0	0	3.0702	confident	1
+1394	194	1	4	1	3.0647	0	confident	ok	81.82	0.530	0	0	3.0681	confident	1
+1395	196	1	0	1	3.0641	0	confident	ok	75.57	0.553	0	0	3.0719	confident	1
+1395	196	1	1	1	3.0672	0	confident	ok	83.32	0.553	0	0	3.0735	confident	1
+1395	196	1	2	1	3.0632	0	confident	ok	84.81	0.540	0	0	3.0674	confident	1
+1395	196	1	3	1	3.0613	0	confident	ok	69.33	0.541	0	0	3.0665	confident	1
+1395	196	1	4	1	3.0616	0	confident	ok	78.85	0.550	0	0	3.0678	confident	1
+1396	205	1	0	1	3.0689	0	low	xcheck_fail	53.00	0.469	0	0	3.0800	confident	
+1396	205	1	1	1	3.0694	0	confident	ok	78.93	0.477	0	0	3.0778	confident	1
+1396	205	1	2	1	3.0681	0	confident	ok	76.47	0.472	0	0	3.0767	confident	1
+1396	205	1	3	1	3.0650	0	confident	ok	78.68	0.471	0	0	3.0757	confident	1
+1396	205	1	4	1	3.0639	0	confident	ok	78.13	0.477	0	0	3.0749	confident	1
+1397	206	1	0	1	3.0759	0	confident	ok	75.27	0.490	0	0	3.0979	low	
+1397	206	1	1	1	3.0767	0	confident	ok	75.08	0.476	0	0	3.0930	confident	1
+1397	206	1	2	1	3.0789	0	confident	ok	75.56	0.476	0	0	3.0917	confident	1
+1397	206	1	3	1	3.0751	0	confident	ok	75.72	0.472	0	0	3.0872	confident	1
+1397	206	1	4	1	3.0692	0	confident	ok	75.94	0.473	0	0	3.0768	confident	1
+1398	207	1	0	1	3.0721	0	confident	ok	77.65	0.497	0	0	3.0859	confident	1
+1398	207	1	1	1	3.0752	0	confident	ok	79.45	0.492	0	0	3.0888	confident	1
+1398	207	1	2	1	3.0752	0	low	xcheck_fail	75.33	0.499	0	0	3.0872	confident	
+1398	207	1	3	1	3.0757	0	confident	ok	77.69	0.495	0	0	3.0893	confident	1
+1398	207	1	4	1	3.0710	0	confident	ok	78.10	0.493	0	0	3.0875	confident	1
+1399	209	1	0	1	3.0684	0	confident	ok	74.27	0.493	0	0	3.0802	confident	1
+1399	209	1	1	1	3.0659	0	confident	ok	71.77	0.499	0	0	3.0783	confident	1
+1399	209	1	2	1	3.0674	0	confident	ok	71.38	0.485	0	0	3.0776	confident	1
+1399	209	1	3	1	3.0573	0	confident	ok	71.26	0.481	0	0	3.0717	confident	1
+1399	209	1	4	1	3.0541	0	confident	ok	70.42	0.485	0	0	3.0661	confident	1
+1400	211	1	0	1	2.6342	0	confident	ok	77.00	0.308	0	0	2.6271	confident	1
+1400	211	1	1	1	2.6321	0	confident	ok	80.00	0.302	0	0	2.6266	confident	1
+1400	211	1	2	1	2.6262	0	confident	ok	80.65	0.305	0	0	2.6155	confident	1
+1400	211	1	3	1	2.6227	0	confident	ok	77.90	0.300	0	0	2.6160	confident	1
+1400	211	1	4	1	2.6142	0	confident	ok	80.42	0.305	0	0	2.6086	confident	1
+1400	211	1	5	1	2.6045	0	confident	ok	76.64	0.302	0	0	2.5963	confident	1
+1401	214	1	0	1	3.0391	0	low	low_ac_r	71.40	0.149	0	0	3.0524	low	
+1401	214	1	1	1	3.0315	0	low	low_ac_r	73.42	0.131	0	0	3.0259	low	
+1401	214	1	2	1	3.0115	0	low	low_ac_r	74.88	0.128	0	0	3.0183	low	
+1401	214	1	3	1	3.0045	0	low	low_ac_r	72.53	0.118	0	0	3.0066	low	
+1401	214	1	4	1	3.0162	0	low	low_ac_r	73.89	0.152	0	0	3.0148	low	
+1401	214	1	5	1	3.0201	0	low	low_ac_r	73.89	0.132	0	0	3.0264	low	
+1401	214	1	6	1	3.0423	0	low	low_ac_r	61.49	0.139	0	0	3.0476	low	
+1401	214	1	7	1	3.0663	0	low	low_ac_r	63.36	0.188	0	0	3.1128	low	
+1402	216	1	0	1	3.0515	0	low	low_ac_r	70.71	0.133	0	0	3.0602	low	
+1402	216	1	1	1	3.0319	0	low	low_ac_r	76.02	0.141	0	0	3.0433	low	
+1402	216	1	2	1	3.0409	0	low	low_ac_r	74.82	0.152	0	0	3.0470	low	
+1402	216	1	3	1	3.0478	0	low	low_ac_r	75.82	0.160	0	0	3.0567	low	
+1402	216	1	4	1	3.0346	0	low	low_ac_r	66.69	0.146	0	0	3.0554	low	
+1402	216	1	5	1	3.0576	0	low	low_ac_r	76.26	0.161	0	0	3.0659	low	
+1402	216	1	6	1	3.0383	0	low	low_ac_r	75.82	0.158	0	0	3.0469	low	
+1403	218	1	0	1	3.0124	0	low	low_ac_r	75.38	0.110	0	0	3.0222	low	
+1403	218	1	1	1	3.0305	0	low	low_ac_r	76.19	0.122	0	0	3.0300	low	
+1403	218	1	2	1	3.6850	1	confident	ok	77.09	0.241	0	0	3.6939	confident	1
+1403	218	1	3	1	3.0421	0	low	low_ac_r	77.64	0.115	0	0	3.0520	low	
+1403	218	1	4	1	3.0318	0	low	low_ac_r	77.20	0.110	0	0	3.0374	low	
+1403	218	1	5	1	2.9620	0	confident	ok	73.07	0.211	0	0	2.9553	confident	1
+1403	218	1	6	1	3.0323	0	low	low_ac_r	74.61	0.115	0	0	3.0490	low	
+1403	218	1	7	1	3.0389	0	low	low_ac_r	74.71	0.107	0	0	3.0542	low	
+1403	218	1	8	1	3.0472	0	low	low_ac_r	74.64	0.108	0	0	3.3523	low	
+1404	189	0	0	1	1.3411	1	low	edge_or_out_of_range	47.00	0.636	2	0	1.3219	low	
+1404	189	0	1	1	1.3505	0	low	edge_or_out_of_range	54.28	0.631	2	0	1.3692	low	
+1404	189	0	2	1	2.8847	1	low	xcheck_fail	60.17	0.602	0	0	2.8919	low	
+1404	189	0	3	1	1.3571	0	low	edge_or_out_of_range	44.35	0.691	2	0	1.3448	low	
+1404	189	0	4	1	1.3154	0	low	edge_or_out_of_range	53.88	0.665	2	0	1.3040	low	
+1405	191	0	0	1	2.6302	1	confident	ok	57.37	0.433	0	0	1.0133	low	
+1405	191	0	1	1	2.6517	1	confident	ok	49.90	0.437	0	0	2.6664	confident	1
+1405	191	0	2	1	2.3336	1	confident	ok	50.55	0.428	0	0	2.6509	confident	0
+1405	191	0	3	1	2.0189	1	low	edge_or_out_of_range	46.82	0.424	0	0	2.6036	confident	
+1405	191	0	4	1	2.4985	0	low	xcheck_fail	50.59	0.364	0	0	2.6674	confident	
+1406	193	0	0	1	2.6438	0	confident	ok	53.43	0.405	0	0	2.6499	confident	1
+1406	193	0	1	1	2.6601	0	confident	ok	54.12	0.349	0	0	2.6451	confident	1
+1406	193	0	2	1	2.2030	1	low	xcheck_fail	50.22	0.425	0	0	2.1648	confident	
+1406	193	0	3	1	2.6541	0	confident	ok	48.47	0.491	0	0	2.6581	confident	1
+1406	193	0	4	1	2.6680	0	confident	ok	45.82	0.525	0	0	2.6545	low	
+1407	195	0	0	1	2.6356	0	confident	ok	58.68	0.469	0	0	2.6603	confident	1
+1407	195	0	1	1	2.6274	0	confident	ok	58.52	0.494	0	0	2.6329	low	
+1407	195	0	2	1	2.6500	0	low	xcheck_fail	56.55	0.388	0	0	2.6588	low	
+1407	195	0	3	1	2.6462	0	confident	ok	54.47	0.408	0	0	2.6540	confident	1
+1407	195	0	4	1	2.6356	0	confident	ok	47.89	0.393	0	0	2.6380	low	
+1408	197	0	0	1	2.6484	0	confident	ok	64.48	0.337	0	0	2.6463	confident	1
+1408	197	0	1	1	2.6563	1	confident	ok	66.40	0.346	0	0	2.6554	confident	1
+1408	197	0	2	1	2.6622	1	confident	ok	66.07	0.390	0	0	2.6606	confident	1
+1408	197	0	3	1	2.6513	1	confident	ok	62.04	0.427	0	0	2.6444	confident	1
+1408	197	0	4	1	2.6482	1	confident	ok	65.13	0.443	0	0	2.6453	confident	1
+1409	198	0	0	1	2.6227	0	confident	ok	65.97	0.358	0	0	2.6282	confident	1
+1409	198	0	1	1	2.6272	0	confident	ok	57.98	0.346	0	0	2.6289	confident	1
+1409	198	0	2	1	2.6480	0	confident	ok	63.99	0.361	0	0	2.6511	confident	1
+1409	198	0	3	1	2.6597	0	confident	ok	64.19	0.383	0	0	2.6650	confident	1
+1409	198	0	4	1	2.6615	0	confident	ok	62.15	0.409	0	0	2.6609	confident	1
+1410	199	0	0	1	2.6218	0	confident	ok	66.78	0.304	0	0	2.6183	confident	1
+1410	199	0	1	1	2.3940	0	low	xcheck_fail	66.24	0.335	0	0	2.4131	low	
+1410	199	0	2	1	2.6454	0	confident	ok	67.73	0.327	0	0	2.6376	confident	1
+1410	199	0	3	1	2.6469	0	confident	ok	67.40	0.344	0	0	2.6433	confident	1
+1410	199	0	4	1	2.6523	0	confident	ok	67.47	0.333	0	0	2.5254	confident	1
+1410	199	0	5	1	2.6477	0	confident	ok	68.18	0.327	0	0	2.6370	confident	1
+1411	200	0	0	1	2.6401	0	confident	ok	64.99	0.411	0	0	2.6363	confident	1
+1411	200	0	1	1	2.6246	0	confident	ok	68.36	0.405	0	0	2.6287	confident	1
+1411	200	0	2	1	2.6517	0	confident	ok	67.70	0.338	0	0	2.6320	confident	1
+1411	200	0	3	1	2.5520	0	confident	ok	49.89	0.361	0	0	2.6291	confident	1
+1411	200	0	4	1	1.2833	1	low	edge_or_out_of_range	66.97	0.583	2	0	1.2981	low	
+1412	201	0	0	1	2.6386	1	confident	ok	66.95	0.365	0	0	2.6433	confident	1
+1412	201	0	1	1	2.6425	1	confident	ok	68.82	0.347	0	0	2.6473	confident	1
+1412	201	0	2	1	2.6532	1	confident	ok	70.72	0.349	0	0	2.6601	confident	1
+1412	201	0	3	1	2.6557	1	confident	ok	69.71	0.403	0	0	2.6584	confident	1
+1412	201	0	4	1	2.6491	1	confident	ok	68.28	0.404	0	0	2.6566	confident	1
+1412	201	0	5	1	2.6513	1	confident	ok	71.30	0.310	0	0	2.6538	confident	1
+1413	202	0	0	1	2.6424	1	confident	ok	69.77	0.377	0	0	2.6429	confident	1
+1413	202	0	1	1	2.6288	1	confident	ok	65.99	0.439	0	0	2.6292	confident	1
+1413	202	0	2	1	2.6221	1	confident	ok	65.31	0.378	0	0	2.6157	confident	1
+1413	202	0	3	1	2.6211	1	confident	ok	64.78	0.328	0	0	2.6158	confident	1
+1413	202	0	4	1	2.6158	1	confident	ok	56.57	0.334	0	0	2.6138	confident	1
+1414	203	0	0	1	2.5851	1	confident	ok	72.89	0.287	0	0	2.5802	confident	1
+1414	203	0	1	1	1.3005	0	low	edge_or_out_of_range	66.58	0.623	2	0	2.0712	low	
+1414	203	0	2	1	1.3537	1	low	edge_or_out_of_range	70.82	0.570	2	0	1.3592	low	
+1414	203	0	3	1	2.5900	1	confident	ok	72.21	0.271	0	0	2.5835	confident	1
+1414	203	0	4	1	2.5817	1	confident	ok	69.23	0.257	0	0	2.5792	confident	1
+1415	204	0	0	1	2.7050	1	confident	ok	68.93	0.310	0	0	2.7095	confident	1
+1415	204	0	1	1	2.5567	1	low	xcheck_fail	65.68	0.342	0	0	2.5694	low	
+1415	204	0	2	1	2.4650	1	confident	ok	68.54	0.241	0	0	2.6179	confident	0
+1415	204	0	3	1	2.6277	1	confident	ok	70.67	0.302	0	0	1.2863	low	
+1415	204	0	4	1	1.2928	0	low	edge_or_out_of_range	67.90	0.564	2	0	1.3123	low	
+1416	208	0	0	1	2.6449	0	confident	ok	68.82	0.528	0	0	2.6444	confident	1
+1416	208	0	1	1	2.6348	0	confident	ok	69.95	0.413	0	0	2.6451	confident	1
+1416	208	0	2	1	2.6515	0	confident	ok	67.85	0.386	0	0	2.6555	confident	1
+1416	208	0	3	1	2.6496	0	confident	ok	62.99	0.361	0	0	2.6514	confident	1
+1416	208	0	4	1	2.6608	0	confident	ok	55.60	0.372	0	0	2.6521	confident	1
+1417	210	0	0	1	2.6917	0	low	xcheck_fail	64.67	0.413	0	0	2.6615	confident	
+1417	210	0	1	1	2.6922	0	low	xcheck_fail	67.53	0.358	0	0	2.6664	low	
+1417	210	0	2	1	2.6142	0	confident	ok	72.13	0.325	0	0	2.6476	confident	1
+1417	210	0	3	1	1.2984	1	low	low_ac_r	72.74	0.182	2	0	2.6422	confident	
+1417	210	0	4	1	2.6261	0	confident	ok	73.22	0.344	0	0	2.6419	confident	1
+1418	212	0	0	1	2.7197	0	confident	ok	75.74	0.246	0	0	2.7141	confident	1
+1418	212	0	1	1	2.7175	0	confident	ok	70.65	0.330	0	0	2.7216	confident	1
+1418	212	0	2	1	2.7172	0	confident	ok	75.95	0.223	0	0	2.7210	confident	1
+1418	212	0	3	1	2.7175	0	confident	ok	77.98	0.211	0	0	2.7290	confident	1
+1418	212	0	4	1	2.7097	0	confident	ok	77.21	0.210	0	0	2.7241	confident	1
+1419	213	0	0	1	2.5882	0	low	low_ac_r	69.50	0.183	0	0	2.6037	low	
+1419	213	0	1	1	2.5785	0	low	low_ac_r	71.69	0.189	0	0	2.6238	low	
+1419	213	0	2	1	2.5941	0	low	low_ac_r	66.54	0.180	0	0	2.5830	low	
+1419	213	0	3	1	2.5905	0	low	xcheck_fail	70.88	0.203	0	0	2.5817	low	
+1419	213	0	4	1	2.5867	0	low	xcheck_fail	72.01	0.213	0	0	2.5843	low	
+1419	213	0	5	1	2.5935	0	confident	ok	73.11	0.215	0	0	2.5904	confident	1
+1419	213	0	6	1	2.6186	0	confident	ok	71.35	0.241	0	0	2.6183	confident	1
+1420	215	0	0	1	2.6302	0	low	low_ac_r	36.13	0.174	0	0	1.3092	low	
+1420	215	0	1	1	2.7593	0	confident	ok	67.37	0.245	0	0	2.7672	low	
+1420	215	0	2	1	2.8462	1	low	low_ac_r	67.68	0.169	0	0	2.8407	low	
+1420	215	0	3	1	2.7914	0	low	low_ac_r	57.49	0.131	0	0	2.8292	low	
+1420	215	0	4	1	2.8452	1	low	low_ac_r	68.56	0.153	0	0	2.8268	low	
+1420	215	0	5	1	2.0071	1	low	low_ac_r	55.69	0.147	0	0	2.8298	low	
+1420	215	0	6	1	2.0251	1	low	low_ac_r	69.25	0.160	0	0	2.8370	low	
+1420	215	0	7	1	8.7212	0	confident	ok	68.57	0.313	0	0	8.7424	confident	1
+1420	215	0	8	1	1.2303	1	low	low_ac_r	68.98	0.183	2	0	2.5224	low	
+1420	215	0	9	1	1.3828	1	low	low_ac_r	68.31	0.152	2	0	2.8006	low	
+1420	215	0	10	1	2.6393	0	confident	ok	67.24	0.214	0	0	2.6441	confident	1
+1421	217	0	0	1	2.5784	0	confident	ok	60.87	0.341	0	0	2.5834	confident	1
+1421	217	0	1	1	2.5521	0	confident	ok	65.49	0.422	0	0	2.5626	low	
+1421	217	0	2	1	2.5539	0	confident	ok	64.90	0.422	0	0	2.5601	confident	1
+1421	217	0	3	1	2.5616	0	confident	ok	63.43	0.378	0	0	1.3027	low	
+1421	217	0	4	1	2.5734	0	confident	ok	65.37	0.391	0	0	2.5502	confident	1
+1421	217	0	5	1	2.5837	0	confident	ok	65.31	0.372	0	0	2.5558	confident	1
+1422	219	0	0	1	3.6850	1	confident	ok	64.05	0.241	0	0	3.6939	confident	1
+1422	219	0	1	1	2.9620	1	confident	ok	59.42	0.211	0	0	2.9553	confident	1
+1422	219	0	2	1	1.1648	1	low	edge_or_out_of_range	60.96	0.549	2	0	1.1466	low	
+1422	219	0	3	1	1.1551	1	low	edge_or_out_of_range	61.83	0.536	2	0	2.6495	confident	
+1422	219	0	4	1	3.0930	1	confident	ok	60.35	0.412	0	0	3.0917	low	
