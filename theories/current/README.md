@@ -26,6 +26,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-4481 · Sequential bounded recipient forecast gain](listener-stream.md) · @hey-dmitri · [#4481](https://github.com/DenisSergeevitch/whales2human/pull/4481). Synthetic conditional-mean test for arriving independent groups; 95.54% versus 7.51% at 192 in a declared law, repeated-look false alarms and invalid shared-condition/selection counterexamples. Calibrate real whole-pipeline power and coverage before spending unseen groups.
+
 [T-3972 · Can two recorders rescue a seven-click test?](timing-curvature.md) Compare the two halves across independently picked recordings of the same call. The halves share one click.
 
 [T-3922 · A Gulf tag recorded a played coda](gulf-playback.md) 65 reported dives, 14 unbracketed runs. Two date codes fit only by extending beyond the listed clicks. No bracketed fit. Look for the dated stimulus and aligned audio, then compare ordinary surfacings.
