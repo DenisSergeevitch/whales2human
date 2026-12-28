@@ -1279,6 +1279,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 
 [T02 · Opening shape during a reply](recheck-s01-fresh-opening-shape/README.md) · [Plan](recheck-s01-fresh-opening-shape/plan.md). Replay with Python 3.11+, NumPy and the pinned S01 CSV using the score.py and check.py commands in the analysis. Expect 307 primary pairs and 49 distinguishable predictions.
 
+[T-3978 · Interior-click compactness after the longer gap](recheck-s07-click-compactness/README.md) · [Frozen plan](recheck-s07-click-compactness/plan.md). Run score.py and check.py with the pinned WAV directory, retag CSV and private case path. Expect 11 acoustic pairs and an inconclusive result. The post hoc annotation-only replay gives 28 greedy pairs and a maximum of 32. See the report for commands and input pins.
+
 [T-3967 · State age and next-minute labels](recheck-s23-state-dwell-hazard-baseline-and-sonar-interior/README.md) · [Plan](recheck-s23-state-dwell-hazard-baseline-and-sonar-interior/plan.md). Replay the scorer and independent checker with the pinned S23 CSV and a private case path as documented in the report. Age raised Baseline Brier loss; sonar support was insufficient.
 
 [T01 · Paired coda pitch phase](recheck-paired-coda-pitch-phase/README.md) · [Frozen plan](recheck-paired-coda-pitch-phase/plan.md) · [Pinned inputs](recheck-paired-coda-pitch-phase/inputs.sha256). Run the two replays on authorized inputs. Expect seven readable pairs in one group, zero held-group forecasts, and 78.53% planted recovery.
@@ -4390,6 +4392,10 @@ and .107280 for the rotation. The second command checks every test case.
 python3 -I experiments/regular-neighbour/score.py
 python3 -I experiments/regular-neighbour/score.py --cases | python3 -I experiments/regular-neighbour/check.py
 ```
+
+## T-3979 · Paired track relinking across a hidden minute
+
+[Result](../theories/current/adeon-paired-track-relink.md) · [Analysis](recheck-adeon-crossing-gap-paired-track-relink/README.md) · [Frozen plan](recheck-adeon-crossing-gap-paired-track-relink/plan.md). From the repository root run `python3 -I -X utf8 experiments/recheck-adeon-crossing-gap-paired-track-relink/score.py .` and `python3 -I -X utf8 experiments/recheck-adeon-crossing-gap-paired-track-relink/check.py .` on the pinned tables. Both should report 269 primary and 607 shorter-history pairs.
 
 ## ADEON 375–512 kHz dominant IPI, track counts, and site differences
 
@@ -8618,6 +8624,10 @@ python3.11 -m venv "$D/t42-env"
 ```
 
 Expect **114/132 versus 114.8333 expected** in S01, **558/612 versus 558.8333** in S05 and **15/19 versus 15.0000** in S04. The three committed primary manifests reproduce every matched focal row, outcome, expectation and control locator. The separate 1 ms S05 timing-tie rebuild expects **553/603 versus 552.3333**, advantage **+0.001106**; this sensitivity does not change the frozen negative conclusion. Add `--details` for all misses and abstentions. The [original plan](overlap-ending-plan.md) preserves the decision thresholds and checksum correction; the [May plan](overlap-ending-may-plan.md) froze the two-date transfer before scoring.
+
+## Double-credit recipient pace
+
+[T02 · Two wearer credits and one missing voice history](recheck-double-credit-recipient-pace/README.md) compares source assignments with the wearer and target fixed. See the [frozen plan](recheck-double-credit-recipient-pace/plan.md). With the pinned S01 and S19A CSVs, run the two Python standard-library commands in the audit README. The primary test issued 0/51 forecasts. A post hoc section inventory found that 43 disputed calls were in sections without locally labeled other voices. Ordinary-return calibration scored 39 returns.
 
 ## Recipient pace
 
@@ -19524,6 +19534,17 @@ O="$D/mark-out"
 Both calculators check input fingerprints. Expect three synthetic tests and the prefix checks to pass. Expect 360 decisions with 185 continuations, probability differences below 1e-7, and 37/37 matching endpoints. In summary.txt the two changes and gains are phase then pace. On S01 expect 296 decisions with history Brier .052710, phase .053684 and pace .050554. The log includes sheet exclusions, counts of failed positions, all dated scores, reversals, refits and controls. In pairs.txt cue1 is phase and cue2 is pace.
 
 Join the two headerless tables by excerpt and B row. Fields are excerpt, B row, k, A row, A click index, continued (1 if yes), phase sign, pace sign, then probabilities from position, history, phase and pace, then clean prefix (1 if yes). Rows include the header and click indices start at one. For an optional historical check, append the cases TSV from the [#231 replay](https://github.com/weals-theater/whales2human/blob/111a49ee840b5cb2b0aebac48421f835f0f44fe0/experiments/README.md#one-click-inside-a-completed-gap) as a third argument to mark_verify.py. The main replay has no dependency on that branch.
+
+## T01 · Pressure forecasts in shared sonar passes
+
+[#3980](https://github.com/DenisSergeevitch/whales2human/pull/3980) · [Plan](recheck-norway-paired-pass-pressure/plan.md) · [Analysis](recheck-norway-paired-pass-pressure/README.md) · [Score](recheck-norway-paired-pass-pressure/score.py) · [Check](recheck-norway-paired-pass-pressure/check.py)
+
+The donor mark raised error on 224 paired forecasts. Own-exposure calibration used 382 S148M and 325 S160W decisions. With the pinned inputs outside the tree, run
+
+```sh
+python -I -X utf8 experiments/recheck-norway-paired-pass-pressure/score.py /inputs/Manuscript_mtab_etab.Rd /inputs/Supplementary_data.Rdata /private/cases.json
+python -I -X utf8 experiments/recheck-norway-paired-pass-pressure/check.py /inputs/Manuscript_mtab_etab.Rd /inputs/Supplementary_data.Rdata /private/cases.json
+```
 
 ## T-342 · First buzz after sonar
 
@@ -37050,6 +37071,17 @@ python3 -I experiments/phase_response_check.py "$D" --sample confirm --skip sw14
 ```
 
 Expect 38 recordings, 168 late cues, Δ_late −.0678 [−.1327, −.0148], "failed". `--sample birth` is an annotation control only ([#159](https://github.com/DenisSergeevitch/whales2human/pull/159)). Its printed verdict line applies the date rule to a single date and has no meaning.
+
+## T-929 · One-beat interruption audit
+
+[Plan](recheck-wearer-clock-slot-skip/plan.md) · [Analysis](recheck-wearer-clock-slot-skip/README.md) · [#3976](https://github.com/DenisSergeevitch/whales2human/pull/3976). The post hoc check found timely first-beat marks in all three cue windows and 28 of 45 controls, including both arms of the sole matched pair. No pair had verified acoustic coverage.
+
+Use Python 3.11+ and the checksum-matched S19A CSV. Run the scorer and independent checker from the repository root.
+
+~~~sh
+python -I -X utf8 experiments/recheck-wearer-clock-slot-skip/score.py path/to/retag.csv
+python -I -X utf8 experiments/recheck-wearer-clock-slot-skip/check.py path/to/retag.csv
+~~~
 
 ## Catch-up
 
@@ -61166,6 +61198,10 @@ python3 -I experiments/next-collection/review_attack.py "$D"
 ```
 
 Expect `steps of all pairs that report together: 3469, of them within 20 km: 911`, `VERDICT UNDECIDED` and `outside the Gulf of Mexico, 6 seasons: average +0.90 (+0.71 to +0.97)`. Each output matches the committed file byte for byte. `nextsea.py` stops if an input has another hash. Fixed seeds, no manual step.
+
+## Earlier optical motion and the next S130 gap
+
+[T02 · Earlier optical motion](../theories/failed/s130-prior-optical-motion.md) · [Plan](recheck-s130-prior-optical-motion/plan.md) · [Analysis](recheck-s130-prior-optical-motion/README.md) · @SeiOkami with Codex · [#3981](https://github.com/DenisSergeevitch/whales2human/pull/3981). Replay score.py and check.py in recheck-s130-prior-optical-motion with the three pinned S130 tables in the order given in the report. Motion increased primary error on one reused encounter.
 
 ## Position in a sparring video
 

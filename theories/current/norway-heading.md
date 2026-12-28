@@ -32,7 +32,7 @@ Python reads it with `gzip` and `csv`, a spreadsheet after unpacking. [`table.py
 
 **The times of 2005** are two hours earlier than in the [paper on these whales](../../SOURCES.md#s95t-norway-deployment-clocks), a [known fault](../../tools/known-faults.csv).
 
-### Join-key and range audit
+### Join-key and range audit · T-4448 · [#4448](https://github.com/DenisSergeevitch/whales2human/pull/4448)
 
 An independent [frozen audit](../../experiments/tagged-course/norway/table-audit-plan.md)
 recounted all 37,301 rows and 42 tags. It found no duplicate exact or rounded
