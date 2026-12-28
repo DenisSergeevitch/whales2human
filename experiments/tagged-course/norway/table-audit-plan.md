@@ -29,9 +29,9 @@ report:
    `[-90, 90]`, and nonnumeric depth;
 4. distinct values and row counts for `usable`, `sonar`, and `session`, including
    blank categorical values;
-5. after rounding timestamps to whole minutes with Python's half-up rule used by
-   the study, duplicate `(tag, rounded_minute)` keys and collisions produced only
-   by rounding; and
+5. after rounding Unix timestamps divided by 60 to whole minutes with NumPy's
+   half-to-even rule used by the study, duplicate `(tag, rounded_minute)` keys and
+   collisions produced only by rounding; and
 6. an independent recount of the published 37,301 rows and 42 tags.
 
 The audit **fails** if the header or published row/tag totals disagree, any exact or
