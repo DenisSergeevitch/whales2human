@@ -1,10 +1,10 @@
 # Headings of tagged whales off Norway: table, programs and commands
 
-Page: [Which way did tagged whales off Norway point, minute by minute?](../../../theories/current/norway-heading.md) · [Plan of the test](plan.md) · Outputs: [before the score](blind.txt), [clocks](clocks.txt), [score](score.txt), [second program](second.txt), [after the score](after.txt)
+Page: [Which way did tagged whales off Norway point, minute by minute?](../../../theories/current/norway-heading.md) · [Plan of the test](plan.md) · Outputs: [before the score](blind.txt), [clocks](clocks.txt), [score](score.txt), [second program](second.txt), [after the score](after.txt) · [Table audit plan](table-audit-plan.md) and [results](table-audit-results.txt)
 
 **[headings.csv.gz](headings.csv.gz)** has 37,301 minutes of 42 tags. The [page](../../../theories/current/norway-heading.md#the-table) explains the columns and which tags can be used.
 
-It is made from `experiment_clean.RData` of Alec Burslem, Patrick Miller and Saana Isojunno, [Body condition predicts foraging strategy and response to sonar exposure in a deep-diving top predator, digital supplementary material](https://doi.org/10.17605/osf.io/g698z), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We took 42 tags and eight columns, changed radians to degrees (the heading from 0 to 360), rounded heading, pitch and depth to one decimal, wrote the times as text and left out the depth of `sw19_255d`. We joined the two columns with marks of a sonar and the names of the sonar trials into `sonar`, and added `usable`. Please credit them, and the field teams of Andenes 2005 and 3S. No places of whales are in it.
+It is made from `experiment_clean.RData` of Alec Burslem, Patrick Miller and Saana Isojunno, [Body condition predicts foraging strategy and response to sonar exposure in a deep-diving top predator, digital supplementary material](https://doi.org/10.17605/osf.io/g698z), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We took 42 tags and eight columns, changed radians to degrees (the heading from 0 inclusive to 360 exclusive), rounded heading, pitch and depth to one decimal, wrote the times as text and left out the depth of `sw19_255d`. We joined the two columns with marks of a sonar and the names of the sonar trials into `sonar`, and added `usable`. Please credit them, and the field teams of Andenes 2005 and 3S. No places of whales are in it.
 
 ## Commands
 
@@ -27,6 +27,7 @@ python3 norway.py known S06                   # the pairs off Dominica again, fr
 python3 norway.py size TABLE.npz              # minutes, chance and odds of the test
 python3 clocks.py RDATA                       # can the clocks of two tags differ by minutes?
 python3 second.py TABLE.npz --limits --whole  # minutes and limits by a second program, written from the plan alone
+python3 table_audit.py headings.csv.gz         # PASS; table shape, ranges and join keys
 ```
 
 The test, and what was counted after it. It can be counted from `headings.csv.gz` too, with one thing that is not in it: the 30 minutes after tagging run from the time when the last tag of the day went on (`tagstart_str` plus `tagon` in the source), 14:57:12 UTC on 18 July 2005, 08:34:18 on 12 September and 10:28:47 on 16 September 2019, and not from the first row of its record. Two whales are joined by the start of a row rounded to the whole minute, and the hour after a sonar is counted in these whole minutes.

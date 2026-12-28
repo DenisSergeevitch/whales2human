@@ -80,7 +80,8 @@ SILENT = ("Baseline", "NSF", "NSS")             # NSF, NSS: the ship passes with
 
 def small(m, path):
     """one row a minute, as csv"""
-    turn = np.degrees(m["head_mean"]) % 360
+    # Round first, then wrap: values just below 360 otherwise print as 360.0.
+    turn = np.round(np.degrees(m["head_mean"]) % 360, 1) % 360
     with io.StringIO(newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(("tag", "start_utc", "heading_deg", "pitch_deg", "least_depth_m", "sonar", "session", "usable"))
