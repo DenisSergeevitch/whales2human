@@ -65,7 +65,7 @@ Enumerate the Cartesian product in `A,C,D` order. Require both matches `r >= 0.6
 
 ### Shifted-channel decoys
 
-Repeat the complete reference choice, peak detection, seeding and continuation on every segment after each of these envelope shifts, with no wraparound:
+Repeat the complete reference choice, peak detection, seeding and continuation on every segment after each of these envelope shifts, with no wraparound. **Implementation note, 28 December before scoring:** a positive shift pads the vacated initial bins with that channel's first-20-second median; later bins contain the unmodified earlier envelope.
 
 1. C `+3 s` and D `+7 s` jointly;
 2. A `+5 s`, C `+5 s`, D `+5 s` separately.
@@ -131,9 +131,9 @@ Surface, speed, wide-error, reassignment and non-reused-row results are secondar
 From the repository root:
 
 ```sh
-python3 -I -B experiments/channel-blind-arrival DATA
+python3 -I -B experiments/channel-blind-arrival DATA > results.txt
 ```
 
-`DATA` contains the three packed `.acd.f64` arrays named in [navigation.sha256](navigation.sha256). The program reads only A,C,D tracks and fetches only those audio channels by HTTP byte ranges from the pinned public archive. It writes aggregate `results.txt`, decoded-audio SHA-256 receipts, per-date counts and a miss table outside the public input directory. No full HDF5 download, notebook, external pickle or credential is used.
+`DATA` contains the three packed `.acd.f64` arrays named in [navigation.sha256](navigation.sha256). The program reads only A,C,D tracks and fetches only those audio channels by HTTP byte ranges from the pinned public archive. Stdout is redirected to aggregate `results.txt`; the program also writes decoded-audio SHA-256 receipts, per-date counts and a private working miss table outside the public input directory. No full HDF5 download, notebook, external pickle or credential is used.
 
 A separately written checker must reconstruct at least one decisive field exclusion from the frozen inputs with exact rational arithmetic and verify every constructive causal example without importing the primary directional implementation. Any disagreement is reported and resolved before review. The independent calculation checks reproducibility, not biological independence; the three previously unscored segments supply the new observations.
