@@ -68430,9 +68430,10 @@ Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.
 - [Theory note](../theories/current/s02-7click-last-vs-first-ici-ratio.md) · [Frozen plan](s02-7click-last-vs-first-ici-ratio/plan.md) · [Score](s02-7click-last-vs-first-ici-ratio/score.py) · [Independent check](s02-7click-last-vs-first-ici-ratio/check.py) · [PR #4701](https://github.com/DenisSergeevitch/whales2human/pull/4701)
 
 ```bash
+D=$(mktemp -d)
 python3 experiments/s02-7click-last-vs-first-ici-ratio/score.py --self-test
-python3 experiments/s02-7click-last-vs-first-ici-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s02-7click-last-vs-first-ici-ratio.json
-python3 experiments/s02-7click-last-vs-first-ici-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s02-7click-last-vs-first-ici-ratio.json
+python3 experiments/s02-7click-last-vs-first-ici-ratio/score.py --data-dir "$DATA_DIR" --json-out "$D/s02-7click-last-vs-first-ici-ratio.json"
+python3 experiments/s02-7click-last-vs-first-ici-ratio/check.py --data-dir "$DATA_DIR" --json-in "$D/s02-7click-last-vs-first-ici-ratio.json"
 ```
 
-Expect: `SUPPORTED`, `P1=0.4912` (`p=0.0001`, `102` dates, `2093` codas), `CHECK_PASS max_diff=1.665e-16`.
+Expect: `SUPPORTED`, `P1=0.4912` (`p=0.0001`, `102` units, `2093` items), `CHECK_PASS max_diff=1.665e-16`.
