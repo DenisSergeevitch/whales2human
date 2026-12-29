@@ -1,0 +1,9 @@
+=== T-kalman-slow-click-3d (S-AEONL 2022+2024) ===
+Total pre-onset causal streams: 647 (active=265, prompt=259)
+Q1 (dV_el_kf, deg/min): NOT_HELD | diff=+0.1114 97.5% CI [-0.5365, +0.6563] p=0.6588 | BOUT=136 (+0.2796), CTRL=129 (+0.1683), wks=44
+  2022: diff=-0.1272 (nB=75, nC=77) | 2024: diff=+0.4150 (nB=61, nC=52)
+Q2 (Z_pr30, signed):    NOT_HELD | diff=+0.1632 97.5% CI [-0.0119, +0.3745] p=0.0410 | BOUT=133 (+0.1092), CTRL=126 (-0.0541), wks=43
+  2022: diff=+0.3091 (nB=73, nC=75) | 2024: diff=-0.0341 (nB=60, nC=51)
+S1 dV_el_ol: +0.4024 (p=0.3038) | dV_az_ol: +1.0528 | dV_az_kf: +0.5883
+S2 silence: +0.0458 (p=0.2249) | destruct: +0.0326 (p=0.3988)
+S3 Q1 clear bouts: +0.3336 (p=0.4648) | Q2 close 15-60 deg: -0.0132 (p=0.8486)

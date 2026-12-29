@@ -78,14 +78,14 @@ def verify_pins():
         got = sha256_file(os.path.join(REPO, rel))
         if got != expected:
             raise RuntimeError(f"SHA-256 mismatch for {rel}: got {got}, expected {expected}")
-    msha_path = os.path.join(HERE, "manifest.sha256")
+    msha_path = os.path.join(HERE, "manifest_pin.txt")
     if os.path.exists(msha_path):
         expected_m = open(msha_path, encoding="utf-8").read().strip().split()[0]
         got_m = sha256_file(os.path.join(HERE, "manifest.csv"))
         if got_m != expected_m:
             raise RuntimeError(f"SHA-256 mismatch for manifest.csv: got {got_m}, expected {expected_m}")
     else:
-        raise RuntimeError("Missing manifest.sha256")
+        raise RuntimeError("Missing manifest_pin.txt")
 
 
 def turn(x):

@@ -5,7 +5,7 @@ Pure Python standard library.
 STRICT CAUSALITY & ANTI-PEEKING:
 - Reads ONLY bouts.csv, recordings.csv, sha256.csv, and array.json.
 - NEVER reads listeners.csv or any 2022/2024 audio.
-- Verifies every pinned SHA-256 before writing manifest.csv and manifest.sha256.
+- Verifies every pinned SHA-256 before writing manifest.csv and manifest_pin.txt.
 """
 import csv
 import hashlib
@@ -176,7 +176,7 @@ def main():
         w.writerows(rows)
 
     m_sha = sha256_file(out_csv)
-    with open(os.path.join(HERE, "manifest.sha256"), "w", encoding="utf-8") as f:
+    with open(os.path.join(HERE, "manifest_pin.txt"), "w", encoding="utf-8") as f:
         f.write(f"{m_sha}  manifest.csv\n")
 
     n_bout = counts[("2022", "BOUT")] + counts[("2024", "BOUT")]
