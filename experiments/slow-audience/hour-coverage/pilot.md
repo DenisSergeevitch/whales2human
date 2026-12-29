@@ -38,7 +38,17 @@ The [sampling plan](pilot-plan.md#how-to-estimate-the-difference) weights each d
 | AMAR700, 2023–24 | 230 / 29 | 38 of 48 | −0.040 (−0.444 to +0.364) | −2.99% (−15.76 to +9.78) |
 | AMAR370, 2024–25 | 198 / 27 | 37 of 48 | −0.122 (−0.501 to +0.257) | −8.65% (−30.48 to +13.18) |
 
-Each recorder shows missed activity before and after. Neither resolves the sign. Both deployments are from the same site, with no new independent encounter split. To revisit the margin, score the **remaining 909 comparison hours** (2,727 files) with the same rule, keep the focal set fixed and then assess variation across all 56 weeks. Further subsampling would require accounting for both sources of variation.
+Each recorder shows missed activity before and after. Neither resolves the sign. Both deployments are from the same site, with no new independent encounter split.
+
+## Planned follow-up
+
+**Would the original 1–3 hour comparison still meet its ±25% rule with every skipped hour scored?** We plan to address this in a separate follow-up. The work below has not started.
+
+1. **Complete the coverage.** Retain the 96 pilot hours and score the remaining **909 distinct hours (2,727 recordings)** with the [same detector](pilot-audio.md). Keep lag and callers hidden from the scorer until the direction lists are frozen. Report any unresolved files separately and leave the full comparison open if coverage is incomplete.
+2. **Rebuild the comparison.** Keep all 428 original call hours and their caller bearings fixed. Reuse each hour’s measured directions for every linked comparison, applying the strict 60° exclusion separately each time. With all 1,005 skipped hours measured, the pilot expansion weights drop out.
+3. **Repeat the original week analysis.** Compare the zero-filled and completed counts with the same [10,000 whole-week bootstrap draws](../hours.py) across the 56 focal weeks. For each analysis, report the after-minus-before difference in directions per recording and as a percentage of the midpoint. Following the [original plan](../hours-plan.md#test), check whether the entire 95% interval for the percentage lies strictly inside ±25% and, separately, whether the 95% interval for the raw difference excludes zero.
+
+That comparison would isolate how the missing counts affected the decision. It would still leave whale identity, movement and receipt of a call unresolved.
 
 ## What was masked?
 
