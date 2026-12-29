@@ -1,6 +1,6 @@
 Norway heading table integrity audit, 2026-12-28
 
-Frozen input SHA-256: 40861bc52ad8806c68e23821bbb3bee837b227b464123b85f6d0d28b3433759b
+Original checksum-pinned input SHA-256: 40861bc52ad8806c68e23821bbb3bee837b227b464123b85f6d0d28b3433759b
 
 First run
 ---------
@@ -25,14 +25,15 @@ interoperability correction, not evidence that T-3847 used a wrong direction.
 Correction
 ----------
 The generator now rounds and then wraps heading to [0, 360). The four stored
-values are 0.0. No voting row of T-3847 changed: its tags are 199a/b/c, 255b/c and
+values are 0.0 in the versioned sibling; the checksum-pinned original remains at
+`headings.csv.gz` so existing replays are not broken. No voting row of T-3847 changed: its tags are 199a/b/c, 255b/c and
 259a/b. The 182a row belongs to a far, non-voting description and is inside HPAS;
 the 241a row belongs to the together control and is at -0.1 m in Post HPASS-D.
 Cosine and sine also treat 360 and 0 as the same direction.
 
-Corrected SHA-256: b6a4970ca46733c0087e1670bfc612cfcf4bad63bc28f5c19997c99e070494a5
+Versioned canonical sibling SHA-256: b6a4970ca46733c0087e1670bfc612cfcf4bad63bc28f5c19997c99e070494a5
 
-Corrected run
+Canonical sibling run
 -------------
 rows 37301, tags 42
 exact duplicate rows 0
@@ -46,6 +47,15 @@ usable: care 7563, no 6459, yes 23279
 sonar: no 33410, yes 3891
 blank categorical values 0, mixed usable tags 0
 VERDICT PASS
+
+Existing checksum-pinned consumers
+----------------------------------
+The original `headings.csv.gz` remains unchanged, so the three readers in
+`brief-chase` and `buzz-wait` still accept SHA-256 `40861bc…`. A field comparison
+of the original and canonical sibling found the same 37,301 tags, timestamps,
+depths, sonar, session and usable fields; only the four documented headings differ
+(360.0 versus 0.0). No affected replay was rerun because its required original
+archive is preserved and no external RData input was present in this checkout.
 
 Independent shell recount
 -------------------------

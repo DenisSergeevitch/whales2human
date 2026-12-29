@@ -2,9 +2,11 @@
 
 28 December 2026 · @sliday with Codex · correction audit of T-3847
 
-This plan is frozen before running the audit. It uses only the public derived table
+This plan is frozen before running the audit. It audits the checksum-pinned public derived table
 `headings.csv.gz` at SHA-256
-`40861bc52ad8806c68e23821bbb3bee837b227b464123b85f6d0d28b3433759b`.
+`40861bc52ad8806c68e23821bbb3bee837b227b464123b85f6d0d28b3433759b`, then a
+versioned sibling `headings-canonical.csv.gz` at SHA-256
+`b6a4970ca46733c0087e1670bfc612cfcf4bad63bc28f5c19997c99e070494a5`.
 It is a reanalysis of the same 42 tag records, not a new encounter, recipient test,
 or independent biological replication.
 

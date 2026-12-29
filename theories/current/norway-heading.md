@@ -41,12 +41,11 @@ change of `usable` within a tag. A separate shell recount agreed on the rows, ta
 eight header fields and zero raw-key duplicates.
 
 The first run found four headings printed as `360.0`, which this page already
-treated as north but which lie outside the usual half-open range. The generator and
-table now store those four as `0.0`; [both runs and hashes are preserved](../../experiments/tagged-course/norway/table-audit-results.txt).
+treated as north but which lie outside the usual half-open range. The generator now stores those four as `0.0` in a versioned [canonical sibling](../../experiments/tagged-course/norway/headings-canonical.csv.gz); the checksum-pinned `headings.csv.gz` remains unchanged for existing replays. [both runs and hashes are preserved](../../experiments/tagged-course/norway/table-audit-results.txt).
 None belongs to a voting tag in the three-day test, and 360 and 0 have the same
 sine and cosine, so its +.109 score and unclear verdict do not change. This is a
 public-table correction on reused records, not a new encounter or biological
-replication.
+replication.\nThe original archive remains the replay input; the canonical sibling is for the audit and future consumers that require a half-open compass range.\n
 
 ## Which tags can be used
 
