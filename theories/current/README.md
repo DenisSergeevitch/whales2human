@@ -37,6 +37,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-5005 · Sub-second empirical audit of 1-second clock bounds (`S08` Hawaii + `S19A` Dominica)](clock-bound-subsecond.md) · @kirill-developer · [#5005](https://github.com/DenisSergeevitch/whales2human/pull/5005). Follows `#4493` and `#4488`. Exact `#4493` forced-overlap precision `1.0000` on both oceans (`dt0` forced cross-bearing purity `0.9724` on `S08 Tier A`), recall `0.2425`/`0.3411`; unforced `#4488` lock fails transfer (`nf0` leak `0.1415`, `dt1` leak `0.3066`). Next: raw-audio check of the 4 `S08 Tier A` `same_dir` overlapping pairs (`2017-08-19-168` esp.).
+
 [T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01)](s01-113-opening-vs-closing-elasticity.md) · @kviz781 · [#4179](https://github.com/DenisSergeevitch/whales2human/pull/4179). Exploratory fixed-type pattern on reused `S01` (`P1 = 0.3328`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test opening-vs-closing elasticity within single known callers (`IDN`) on independent Caribbean encounters.
 
 [T-4161 · Permutation-referenced lag-1 opening interval (ICI1) persistence across four ocean catalogues](cross-ocean-seq-ici1-lag1-perm.md) · @kviz781 · [#4161](https://github.com/DenisSergeevitch/whales2human/pull/4161). Exploratory cross-ocean lag-1 persistence (`S02` `0.3416`, `S782M` `0.5250`, `S01` `0.5768`, `S03` `0.2181`, all `p < 0.01`). Next: Test lag-1 opening-interval persistence within fixed coda types and across distinct callers on new deployments.

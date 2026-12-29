@@ -1,0 +1,163 @@
+SUB-SECOND CLOCK-BOUND AUDIT (T-clock-bound-subsecond)
+All 5 repo SHA-256 pins verified + S19A retag.csv SHA-256 verified
+
+S19A load: raw_kept=3933, dedup_kept=3479, dup_dropped=454, invalid_dropped=0, |Duration - sum(ICI)| med=0.00000s max=6.95000s
+
+=== S08 HAWAII SUMMARY (100-phase avg; exact phi=0.00 in CSV) ===
+
+[tier_a_sharp12] rows=1150, field_enc=10
+  dt0_all      : n= 24.18 ov= 23.46 (0.9702) | same=  2.39 amb= 3.50 cross= 18.29 | cross_pur=0.8844 same_leak=0.1156 eq_fe=0.6885 (5 fe)
+  dt0_forced   : n=  5.69 ov=  5.69 (1.0000) | same=  0.13 amb= 0.98 cross=  4.58 | cross_pur=0.9724 same_leak=0.0276 eq_fe=0.6667 (3 fe)
+  dt0_nonforced: n= 18.49 ov= 17.77 (0.9611) | same=  2.26 amb= 2.52 cross= 13.71 | cross_pur=0.8585 same_leak=0.1415 eq_fe=0.6966 (5 fe)
+  dt1_all      : n= 57.01 ov= 22.98 (0.4031) | same= 14.77 amb= 8.83 cross= 33.41 | cross_pur=0.6934 same_leak=0.3066 eq_fe=0.3504 (8 fe)
+  dt1_forced   : n=  1.03 ov=  1.03 (1.0000) | same=  0.00 amb= 0.28 cross=  0.75 | cross_pur=1.0000 same_leak=0.0000 eq_fe=1.0000 (1 fe)
+  dt1_nonforced: n= 55.98 ov= 21.95 (0.3921) | same= 14.77 amb= 8.55 cross= 32.66 | cross_pur=0.6886 same_leak=0.3114 eq_fe=0.3498 (8 fe)
+  dt2          : n= 91.68 ov=  1.56 (0.0170) | same= 38.40 amb=10.75 cross= 42.53 | cross_pur=0.5255 same_leak=0.4745 eq_fe=0.2758 (7 fe)
+  dt3_10       : n=943.09 ov=  0.00 (0.0000) | same=546.79 amb=56.41 cross=339.89 | cross_pur=0.3833 same_leak=0.6167 eq_fe=0.1653 (8 fe)
+  #4493 dt0: prec=1.0000 rec=0.2425 | dt1 pair: prec=1.0000 rec=0.0448 | dt1 step: forced=1.03/52.39 (all_ov=1.03) | cont gap<0 same_leak=0.1000 (4/40)
+  voices(p100 med [n]): dt0 same=0.447[94] cross=0.058[1338] | dt1 same=0.232[807] cross=0.061[2457] | dt10_300 same=0.202[1494] cross=0.088[5304]
+  S4(CAVEAT coarse cross_dir): [0,1) n=35 dur_r=0.292 same_nc=0.171 | [1,2) n=37 dur_r=0.025 same_nc=0.162 | [10,300) n=10528 dur_r=0.049 same_nc=0.172
+
+[tier_a_no_1706_58] rows=778, field_enc=9
+  dt0_all      : n=  6.91 ov=  6.91 (1.0000) | same=  1.59 amb= 2.29 cross=  3.03 | cross_pur=0.6558 same_leak=0.3442 eq_fe=0.6230 (4 fe)
+  dt0_forced   : n=  1.96 ov=  1.96 (1.0000) | same=  0.13 amb= 0.98 cross=  0.85 | cross_pur=0.8673 same_leak=0.1327 eq_fe=0.5000 (2 fe)
+  dt0_nonforced: n=  4.95 ov=  4.95 (1.0000) | same=  1.46 amb= 1.31 cross=  2.18 | cross_pur=0.5989 same_leak=0.4011 eq_fe=0.6370 (4 fe)
+  dt1_all      : n= 18.57 ov=  7.09 (0.3818) | same=  7.43 amb= 5.53 cross=  5.61 | cross_pur=0.4302 same_leak=0.5698 eq_fe=0.2874 (7 fe)
+  dt1_forced   : n=  0.00 ov=  0.00 (nan) | same=  0.00 amb= 0.00 cross=  0.00 | cross_pur=nan same_leak=nan eq_fe=nan (0 fe)
+  dt1_nonforced: n= 18.57 ov=  7.09 (0.3818) | same=  7.43 amb= 5.53 cross=  5.61 | cross_pur=0.4302 same_leak=0.5698 eq_fe=0.2874 (7 fe)
+  dt2          : n= 32.98 ov=  0.00 (0.0000) | same= 21.20 amb= 5.18 cross=  6.60 | cross_pur=0.2374 same_leak=0.7626 eq_fe=0.2090 (6 fe)
+  dt3_10       : n=373.94 ov=  0.00 (0.0000) | same=285.77 amb=30.20 cross= 57.97 | cross_pur=0.1686 same_leak=0.8314 eq_fe=0.1147 (7 fe)
+  #4493 dt0: prec=1.0000 rec=0.2836 | dt1 pair: prec=nan rec=0.0000 | dt1 step: forced=0.00/18.57 (all_ov=0.00) | cont gap<0 same_leak=0.3333 (3/9)
+  voices(p100 med [n]): dt0 same=0.447[94] cross=-0.066[24] | dt1 same=0.295[280] cross=-0.030[176] | dt10_300 same=0.188[626] cross=0.104[1336]
+
+[tier_a_echo_proof_3p5] rows=1150, field_enc=10
+  dt0_all      : n= 24.18 ov= 23.46 (0.9702) | same=  2.39 amb=11.64 cross= 10.15 | cross_pur=0.8094 same_leak=0.1906 eq_fe=0.6810 (5 fe)
+  dt0_forced   : n=  5.69 ov=  5.69 (1.0000) | same=  0.13 amb= 2.72 cross=  2.84 | cross_pur=0.9562 same_leak=0.0438 eq_fe=0.5000 (2 fe)
+  dt0_nonforced: n= 18.49 ov= 17.77 (0.9611) | same=  2.26 amb= 8.92 cross=  7.31 | cross_pur=0.7638 same_leak=0.2362 eq_fe=0.6844 (5 fe)
+  dt1_all      : n= 57.01 ov= 22.98 (0.4031) | same= 14.77 amb=24.26 cross= 17.98 | cross_pur=0.5490 same_leak=0.4510 eq_fe=0.2558 (8 fe)
+  dt1_forced   : n=  1.03 ov=  1.03 (1.0000) | same=  0.00 amb= 0.28 cross=  0.75 | cross_pur=1.0000 same_leak=0.0000 eq_fe=1.0000 (1 fe)
+  dt1_nonforced: n= 55.98 ov= 21.95 (0.3921) | same= 14.77 amb=23.98 cross= 17.23 | cross_pur=0.5384 same_leak=0.4616 eq_fe=0.2544 (8 fe)
+  dt2          : n= 91.68 ov=  1.56 (0.0170) | same= 38.40 amb=24.68 cross= 28.60 | cross_pur=0.4269 same_leak=0.5731 eq_fe=0.2080 (7 fe)
+  dt3_10       : n=943.09 ov=  0.00 (0.0000) | same=546.79 amb=203.83 cross=192.47 | cross_pur=0.2604 same_leak=0.7396 eq_fe=0.1040 (8 fe)
+  #4493 dt0: prec=1.0000 rec=0.2425 | dt1 pair: prec=1.0000 rec=0.0448 | dt1 step: forced=1.03/52.39 (all_ov=1.03) | cont gap<0 same_leak=0.1739 (4/23)
+  voices(p100 med [n]): dt0 same=0.447[94] cross=0.066[697] | dt1 same=0.232[807] cross=0.071[1382] | dt10_300 same=0.202[1494] cross=0.076[3165]
+  S4(CAVEAT coarse cross_dir): [0,1) n=19 dur_r=0.548 same_nc=0.158 | [1,2) n=23 dur_r=0.113 same_nc=0.174 | [10,300) n=6820 dur_r=0.042 same_nc=0.162
+
+[tier_a_sw_only] rows=748, field_enc=5
+  dt0_all      : n=  8.31 ov=  7.91 (0.9519) | same=  0.65 amb= 2.29 cross=  5.37 | cross_pur=0.8920 same_leak=0.1080 eq_fe=0.8730 (4 fe)
+  dt0_forced   : n=  2.86 ov=  2.86 (1.0000) | same=  0.13 amb= 0.98 cross=  1.75 | cross_pur=0.9309 same_leak=0.0691 eq_fe=0.6667 (3 fe)
+  dt0_nonforced: n=  5.45 ov=  5.05 (0.9266) | same=  0.52 amb= 1.31 cross=  3.62 | cross_pur=0.8744 same_leak=0.1256 eq_fe=0.8870 (4 fe)
+  dt1_all      : n= 26.56 ov=  9.09 (0.3422) | same=  9.37 amb= 5.53 cross= 11.66 | cross_pur=0.5544 same_leak=0.4456 eq_fe=0.4617 (5 fe)
+  dt1_forced   : n=  0.00 ov=  0.00 (nan) | same=  0.00 amb= 0.00 cross=  0.00 | cross_pur=nan same_leak=nan eq_fe=nan (0 fe)
+  dt1_nonforced: n= 26.56 ov=  9.09 (0.3422) | same=  9.37 amb= 5.53 cross= 11.66 | cross_pur=0.5544 same_leak=0.4456 eq_fe=0.4617 (5 fe)
+  dt2          : n= 46.14 ov=  0.00 (0.0000) | same= 23.19 amb= 5.18 cross= 17.77 | cross_pur=0.4338 same_leak=0.5662 eq_fe=0.3609 (5 fe)
+  dt3_10       : n=477.80 ov=  0.00 (0.0000) | same=321.41 amb=34.20 cross=122.19 | cross_pur=0.2755 same_leak=0.7245 eq_fe=0.2459 (5 fe)
+  #4493 dt0: prec=1.0000 rec=0.3616 | dt1 pair: prec=nan rec=0.0000 | dt1 step: forced=0.00/26.00 (all_ov=0.00) | cont gap<0 same_leak=0.1667 (2/12)
+  voices(p100 med [n]): dt0 same=nan[0] cross=0.031[258] | dt1 same=0.207[540] cross=0.009[757] | dt10_300 same=0.205[833] cross=0.088[2486]
+
+[tier_b_all_clean] rows=2329, field_enc=15
+  dt0_all      : n= 74.10 ov= 67.76 (0.9144) | same=  8.39 amb=14.53 cross= 51.18 | cross_pur=0.8592 same_leak=0.1408 eq_fe=0.7808 (8 fe)
+  dt0_forced   : n=  9.52 ov=  9.52 (1.0000) | same=  0.13 amb= 2.17 cross=  7.22 | cross_pur=0.9823 same_leak=0.0177 eq_fe=0.9709 (3 fe)
+  dt0_nonforced: n= 64.58 ov= 58.24 (0.9018) | same=  8.26 amb=12.36 cross= 43.96 | cross_pur=0.8418 same_leak=0.1582 eq_fe=0.7750 (8 fe)
+  dt1_all      : n=183.48 ov= 65.19 (0.3553) | same= 49.02 amb=26.53 cross=107.93 | cross_pur=0.6877 same_leak=0.3123 eq_fe=0.4125 (10 fe)
+  dt1_forced   : n=  7.09 ov=  7.09 (1.0000) | same=  0.63 amb= 0.60 cross=  5.86 | cross_pur=0.9029 same_leak=0.0971 eq_fe=0.9084 (4 fe)
+  dt1_nonforced: n=176.39 ov= 58.10 (0.3294) | same= 48.39 amb=25.93 cross=102.07 | cross_pur=0.6784 same_leak=0.3216 eq_fe=0.4058 (10 fe)
+  dt2          : n=277.91 ov=  6.77 (0.0244) | same=123.91 amb=26.21 cross=127.79 | cross_pur=0.5077 same_leak=0.4923 eq_fe=0.2655 (9 fe)
+  dt3_10       : n=2458.49 ov=  0.28 (0.0001) | same=1255.50 amb=225.30 cross=977.69 | cross_pur=0.4378 same_leak=0.5622 eq_fe=0.1948 (11 fe)
+  #4493 dt0: prec=1.0000 rec=0.1405 | dt1 pair: prec=1.0000 rec=0.1088 | dt1 step: forced=6.67/166.79 (all_ov=6.67) | cont gap<0 same_leak=0.1043 (12/115)
+  voices(p100 med [n]): dt0 same=0.447[187] cross=0.066[2177] | dt1 same=0.075[1322] cross=0.072[4460] | dt10_300 same=0.159[2434] cross=0.082[9502]
+  S4(CAVEAT coarse cross_dir): [0,1) n=107 dur_r=0.124 same_nc=0.103 | [1,2) n=112 dur_r=-0.035 same_nc=0.161 | [10,300) n=33019 dur_r=0.013 same_nc=0.194
+
+[tier_b_no_1706_58] rows=1663, field_enc=14
+  dt0_all      : n= 30.33 ov= 27.94 (0.9212) | same=  5.86 amb= 8.00 cross= 16.47 | cross_pur=0.7376 same_leak=0.2624 eq_fe=0.7592 (7 fe)
+  dt0_forced   : n=  4.00 ov=  4.00 (1.0000) | same=  0.13 amb= 1.66 cross=  2.21 | cross_pur=0.9444 same_leak=0.0556 eq_fe=0.9564 (2 fe)
+  dt0_nonforced: n= 26.33 ov= 23.94 (0.9092) | same=  5.73 amb= 6.34 cross= 14.26 | cross_pur=0.7134 same_leak=0.2866 eq_fe=0.7541 (7 fe)
+  dt1_all      : n= 86.36 ov= 26.83 (0.3107) | same= 33.51 amb=15.15 cross= 37.70 | cross_pur=0.5294 same_leak=0.4706 eq_fe=0.3673 (9 fe)
+  dt1_forced   : n=  3.90 ov=  3.90 (1.0000) | same=  0.63 amb= 0.32 cross=  2.95 | cross_pur=0.8240 same_leak=0.1760 eq_fe=0.8779 (3 fe)
+  dt1_nonforced: n= 82.46 ov= 22.93 (0.2781) | same= 32.88 amb=14.83 cross= 34.75 | cross_pur=0.5138 same_leak=0.4862 eq_fe=0.3606 (9 fe)
+  dt2          : n=135.75 ov=  3.23 (0.0238) | same= 79.39 amb=13.89 cross= 42.47 | cross_pur=0.3485 same_leak=0.6515 eq_fe=0.2166 (8 fe)
+  dt3_10       : n=1116.24 ov=  0.00 (0.0000) | same=709.20 amb=129.77 cross=277.27 | cross_pur=0.2811 same_leak=0.7189 eq_fe=0.1581 (10 fe)
+  #4493 dt0: prec=1.0000 rec=0.1432 | dt1 pair: prec=1.0000 rec=0.1454 | dt1 step: forced=3.48/81.46 (all_ov=3.48) | cont gap<0 same_leak=0.1957 (9/46)
+  voices(p100 med [n]): dt0 same=0.447[94] cross=0.062[172] | dt1 same=0.254[531] cross=-0.030[672] | dt10_300 same=0.148[1155] cross=0.081[2288]
+
+[tier_b_echo_proof_3p5] rows=2329, field_enc=15
+  dt0_all      : n= 74.10 ov= 67.76 (0.9144) | same=  8.39 amb=35.75 cross= 29.96 | cross_pur=0.7812 same_leak=0.2188 eq_fe=0.5996 (7 fe)
+  dt0_forced   : n=  9.52 ov=  9.52 (1.0000) | same=  0.13 amb= 4.73 cross=  4.66 | cross_pur=0.9729 same_leak=0.0271 eq_fe=0.9156 (2 fe)
+  dt0_nonforced: n= 64.58 ov= 58.24 (0.9018) | same=  8.26 amb=31.02 cross= 25.30 | cross_pur=0.7539 same_leak=0.2461 eq_fe=0.5888 (7 fe)
+  dt1_all      : n=183.48 ov= 65.19 (0.3553) | same= 49.02 amb=66.11 cross= 68.35 | cross_pur=0.5823 same_leak=0.4177 eq_fe=0.2513 (10 fe)
+  dt1_forced   : n=  7.09 ov=  7.09 (1.0000) | same=  0.63 amb= 1.69 cross=  4.77 | cross_pur=0.8833 same_leak=0.1167 eq_fe=0.7500 (4 fe)
+  dt1_nonforced: n=176.39 ov= 58.10 (0.3294) | same= 48.39 amb=64.42 cross= 63.58 | cross_pur=0.5678 same_leak=0.4322 eq_fe=0.2423 (10 fe)
+  dt2          : n=277.91 ov=  6.77 (0.0244) | same=123.91 amb=73.46 cross= 80.54 | cross_pur=0.3939 same_leak=0.6061 eq_fe=0.1839 (9 fe)
+  dt3_10       : n=2458.49 ov=  0.28 (0.0001) | same=1255.50 amb=602.52 cross=600.47 | cross_pur=0.3235 same_leak=0.6765 eq_fe=0.1016 (11 fe)
+  #4493 dt0: prec=1.0000 rec=0.1405 | dt1 pair: prec=1.0000 rec=0.1088 | dt1 step: forced=6.67/166.79 (all_ov=6.67) | cont gap<0 same_leak=0.1667 (12/72)
+  voices(p100 med [n]): dt0 same=0.447[187] cross=0.066[1393] | dt1 same=0.075[1322] cross=0.078[2939] | dt10_300 same=0.159[2434] cross=0.076[6191]
+  S4(CAVEAT coarse cross_dir): [0,1) n=64 dur_r=0.112 same_nc=0.078 | [1,2) n=75 dur_r=-0.014 same_nc=0.147 | [10,300) n=21959 dur_r=0.005 same_nc=0.184
+
+[tier_c_likely05_lookahead] rows=764, field_enc=11
+  dt0_all      : n= 13.67 ov= 11.97 (0.8756) | same=  1.60 amb= 0.71 cross= 11.36 | cross_pur=0.8765 same_leak=0.1235 eq_fe=0.6480 (3 fe)
+  dt0_forced   : n=  2.58 ov=  2.58 (1.0000) | same=  0.00 amb= 0.00 cross=  2.58 | cross_pur=1.0000 same_leak=0.0000 eq_fe=1.0000 (1 fe)
+  dt0_nonforced: n= 11.09 ov=  9.39 (0.8467) | same=  1.60 amb= 0.71 cross=  8.78 | cross_pur=0.8459 same_leak=0.1541 eq_fe=0.6428 (3 fe)
+  dt1_all      : n= 31.06 ov= 13.71 (0.4414) | same=  5.67 amb= 2.30 cross= 23.09 | cross_pur=0.8029 same_leak=0.1971 eq_fe=0.3092 (6 fe)
+  dt1_forced   : n=  0.00 ov=  0.00 (nan) | same=  0.00 amb= 0.00 cross=  0.00 | cross_pur=nan same_leak=nan eq_fe=nan (0 fe)
+  dt1_nonforced: n= 31.06 ov= 13.71 (0.4414) | same=  5.67 amb= 2.30 cross= 23.09 | cross_pur=0.8029 same_leak=0.1971 eq_fe=0.3092 (6 fe)
+  dt2          : n= 41.76 ov=  1.32 (0.0316) | same= 15.44 amb= 2.29 cross= 24.03 | cross_pur=0.6088 same_leak=0.3912 eq_fe=0.2791 (7 fe)
+  dt3_10       : n=640.84 ov=  0.00 (0.0000) | same=411.09 amb=26.66 cross=203.09 | cross_pur=0.3307 same_leak=0.6693 eq_fe=0.1138 (8 fe)
+  #4493 dt0: prec=1.0000 rec=0.2155 | dt1 pair: prec=nan rec=0.0000 | dt1 step: forced=0.00/27.88 (all_ov=0.00) | cont gap<0 same_leak=0.0833 (2/24)
+  voices(p100 med [n]): dt0 same=0.447[94] cross=0.066[1128] | dt1 same=0.232[486] cross=0.084[2161] | dt10_300 same=0.228[1100] cross=0.097[4347]
+
+=== S19A DOMINICA SUMMARY (100-phase avg; exact phi=0.00 in CSV) ===
+
+[s19a_raw] rows=3933, recs=233
+  dt0_all      : n=625.12 ov=590.42 (0.9445) | same=  0.00 cross=625.12 | cross_pur=1.0000 same_leak=0.0000
+  dt0_forced   : n=210.46 ov=210.46 (1.0000) | same=  0.00 cross=210.46 | cross_pur=1.0000 same_leak=0.0000
+  dt0_nonforced: n=414.66 ov=379.96 (0.9163) | same=  0.00 cross=414.66 | cross_pur=1.0000 same_leak=0.0000
+  dt1_all      : n=575.66 ov=366.21 (0.6362) | same= 10.63 cross=565.03 | cross_pur=0.9815 same_leak=0.0185
+  dt1_forced   : n=  5.26 ov=  5.26 (1.0000) | same=  0.00 cross=  5.26 | cross_pur=1.0000 same_leak=0.0000
+  dt1_nonforced: n=570.40 ov=360.95 (0.6328) | same= 10.63 cross=559.77 | cross_pur=0.9814 same_leak=0.0186
+  dt2          : n=366.48 ov=  8.11 (0.0221) | same= 80.05 cross=286.43 | cross_pur=0.7816 same_leak=0.2184
+  dt3_10       : n=10481.50 ov=  0.26 (0.0000) | same=5425.99 cross=5055.51 | cross_pur=0.4823 same_leak=0.5177
+  #4493 dt0: prec=1.0000 rec=0.3565 | dt1 pair: prec=1.0000 rec=0.0144 | dt1 step: forced=3.79/523.65 (all_ov=3.79) | cont gap<0 same_leak=0.0000 (0/965)
+
+[s19a_dedup] rows=3479, recs=197
+  dt0_all      : n=565.41 ov=536.55 (0.9490) | same=  0.00 cross=565.41 | cross_pur=1.0000 same_leak=0.0000
+  dt0_forced   : n=183.00 ov=183.00 (1.0000) | same=  0.00 cross=183.00 | cross_pur=1.0000 same_leak=0.0000
+  dt0_nonforced: n=382.41 ov=353.55 (0.9245) | same=  0.00 cross=382.41 | cross_pur=1.0000 same_leak=0.0000
+  dt1_all      : n=532.93 ov=338.49 (0.6351) | same= 10.16 cross=522.77 | cross_pur=0.9809 same_leak=0.0191
+  dt1_forced   : n=  5.26 ov=  5.26 (1.0000) | same=  0.00 cross=  5.26 | cross_pur=1.0000 same_leak=0.0000
+  dt1_nonforced: n=527.67 ov=333.23 (0.6315) | same= 10.16 cross=517.51 | cross_pur=0.9807 same_leak=0.0193
+  dt2          : n=354.89 ov=  7.70 (0.0217) | same= 76.31 cross=278.58 | cross_pur=0.7850 same_leak=0.2150
+  dt3_10       : n=9477.56 ov=  0.26 (0.0000) | same=4803.82 cross=4673.74 | cross_pur=0.4931 same_leak=0.5069
+  #4493 dt0: prec=1.0000 rec=0.3411 | dt1 pair: prec=1.0000 rec=0.0155 | dt1 step: forced=3.79/481.61 (all_ov=3.79) | cont gap<0 same_leak=0.0000 (0/883)
+
+=== PRE-REGISTERED GATE VERDICTS (plan.md) ===
+H1.1 (S08 Tier A forced precision == 1.000): PASS (dt0=1.0000, dt1=1.0000)
+H1.2 (S08 Tier A dt0 ov>=0.70 & rec<0.50): PASS (ov=0.9702, rec=0.2425)
+H1.3 (S08 Tier A dt1 ov<0.25): FAIL (ov=0.4031)
+H1.1 (S19A dedup forced precision == 1.000): PASS (dt0=1.0000, dt1=1.0000)
+H1.2 (S19A dedup dt0 ov>=0.70 & rec<0.50): PASS (ov=0.9490, rec=0.3411)
+H1.3 (S19A dedup dt1 ov<0.25): FAIL (ov=0.6351)
+H2.1 (S08 Tier A monotonic purity dt0>dt1>dt2>dt3_10): PASS (0.8844 > 0.6934 > 0.5255 > 0.3833)
+H2.2 (S08 Tier A forced dt0 purity>=0.95): PASS (0.9724)
+H2.3 (#4488 transfer: nf0 leak<=0.10 & dt1 leak<=0.20): FAIL (nf0_leak=0.1415, dt1_leak=0.3066)
+
+=== PAUSE QUANTILES (gap = start_j - end_i, dt < 10 s) ===
+  S08_tier_a_sharp12             same_caller  n=  570 min=-0.798 p01=0.4224 p05=0.997 p10=1.6875 p25=3.0814 med=4.2118
+  S08_tier_a_sharp12             cross_caller n=  418 min=-1.4972 p01=-1.1114 p05=-0.415 p10=0.3321 p25=1.7731 med=4.3659
+  S08_tier_a_no_1706_58          same_caller  n=  300 min=-0.798 p01=0.0295 p05=0.9455 p10=1.5559 p25=3.035 med=4.0727
+  S08_tier_a_no_1706_58          cross_caller n=   69 min=-1.1216 p01=-1.0975 p05=-0.3225 p10=0.5471 p25=1.624 med=4.4349
+  S08_tier_a_echo_proof_3p5      same_caller  n=  570 min=-0.798 p01=0.4224 p05=0.997 p10=1.6875 p25=3.0814 med=4.2118
+  S08_tier_a_echo_proof_3p5      cross_caller n=  241 min=-1.4972 p01=-1.2307 p05=-0.1448 p10=0.3511 p25=1.5783 med=4.2358
+  S08_tier_a_sw_only             same_caller  n=  334 min=-0.7202 p01=0.3204 p05=0.9639 p10=1.5467 p25=3.2327 med=4.167
+  S08_tier_a_sw_only             cross_caller n=  151 min=-1.3271 p01=-1.1039 p05=-0.0435 p10=0.4722 p25=1.7648 med=4.3586
+  S08_tier_b_all_clean           same_caller  n= 1366 min=-1.5862 p01=0.2092 p05=0.6714 p10=1.1611 p25=2.5531 med=4.1024
+  S08_tier_b_all_clean           cross_caller n= 1206 min=-2.9885 p01=-1.1574 p05=-0.4163 p10=0.2063 p25=1.5657 med=4.177
+  S08_tier_b_no_1706_58          same_caller  n=  785 min=-1.5862 p01=-0.0879 p05=0.5816 p10=1.0079 p25=2.4456 med=3.8885
+  S08_tier_b_no_1706_58          cross_caller n=  353 min=-2.9885 p01=-1.2774 p05=-0.7396 p10=-0.0339 p25=1.2538 med=3.6893
+  S08_tier_b_echo_proof_3p5      same_caller  n= 1366 min=-1.5862 p01=0.2092 p05=0.6714 p10=1.1611 p25=2.5531 med=4.1024
+  S08_tier_b_echo_proof_3p5      cross_caller n=  745 min=-2.9885 p01=-1.358 p05=-0.3874 p10=0.2053 p25=1.525 med=4.153
+  S08_tier_c_likely05_lookahead  same_caller  n=  408 min=-0.798 p01=0.6211 p05=1.5962 p10=2.5721 p25=3.4324 med=4.3286
+  S08_tier_c_likely05_lookahead  cross_caller n=  251 min=-1.4907 p01=-1.0404 p05=-0.2495 p10=0.1982 p25=1.7144 med=4.3839
+  s19a_raw                       same_caller  n= 5286 min=0.8081 p01=1.3165 p05=2.2751 p10=2.5807 p25=3.1554 med=4.5853
+  s19a_raw                       cross_caller n= 6262 min=-2.3118 p01=-1.1501 p05=-0.7756 p10=-0.4512 p25=1.8341 med=3.7691
+  s19a_dedup                     same_caller  n= 4681 min=0.8081 p01=1.3022 p05=2.2474 p10=2.5593 p25=3.1281 med=4.6273
+  s19a_dedup                     cross_caller n= 5785 min=-2.3118 p01=-1.1423 p05=-0.7688 p10=-0.45 p25=1.8125 med=3.7637
