@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 
 EXPECTED_SHA = "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71"
-MED_DUPS = {str(k) for k in range(761, 1201)}
+MED_DUPS = {str(k) for k in (set(range(135, 149)) | {278, 279, 1029, 1030} | set(range(1032, 1039)) | {2976, 3090, 3091, 3092, 3095, 3096, 5917, 6101})}
 
 def sha256_file(p: Path) -> str:
     h = hashlib.sha256()
@@ -73,7 +73,9 @@ def main():
             if (r.get("codanum") or "").strip() in MED_DUPS:
                 continue
             dt = (r.get("date") or "").strip()
-            basin = (r.get("region") or r.get("basin") or "").strip().upper()
+            basin = (r.get("loc") or "").strip().upper()
+            if basin not in ("BAL", "HEL"):
+                continue
             if not dt:
                 continue
             nc = pfloat(r.get("nclicks"))

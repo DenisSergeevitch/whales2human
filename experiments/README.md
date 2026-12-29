@@ -68425,14 +68425,15 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
-### T-4713 · Third vs. second interval ratio ln(ICI3 / ICI2) in 4-click Mediterranean codas (S782M) (NOT_SUPPORTED)
+### T-4713 · Third vs. second interval ratio ln(ICI3 / ICI2) in 4-click Mediterranean codas (S782M) (SUPPORTED)
 
-- [Theory note](../theories/failed/s782m-4click-ici3-vs-ici2-ratio.md) · [Frozen plan](s782m-4click-ici3-vs-ici2-ratio/plan.md) · [Score](s782m-4click-ici3-vs-ici2-ratio/score.py) · [Independent check](s782m-4click-ici3-vs-ici2-ratio/check.py) · [PR #4713](https://github.com/DenisSergeevitch/whales2human/pull/4713)
+- [Theory note](../theories/current/s782m-4click-ici3-vs-ici2-ratio.md) · [Frozen plan](s782m-4click-ici3-vs-ici2-ratio/plan.md) · [Score](s782m-4click-ici3-vs-ici2-ratio/score.py) · [Independent check](s782m-4click-ici3-vs-ici2-ratio/check.py) · [PR #4713](https://github.com/DenisSergeevitch/whales2human/pull/4713)
 
 ```bash
+D=$(mktemp -d)
 python3 experiments/s782m-4click-ici3-vs-ici2-ratio/score.py --self-test
-python3 experiments/s782m-4click-ici3-vs-ici2-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s782m-4click-ici3-vs-ici2-ratio.json
-python3 experiments/s782m-4click-ici3-vs-ici2-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s782m-4click-ici3-vs-ici2-ratio.json
+python3 experiments/s782m-4click-ici3-vs-ici2-ratio/score.py --data-dir "$DATA_DIR" --json-out "$D/s782m-4click-ici3-vs-ici2-ratio.json"
+python3 experiments/s782m-4click-ici3-vs-ici2-ratio/check.py --data-dir "$DATA_DIR" --json-in "$D/s782m-4click-ici3-vs-ici2-ratio.json"
 ```
 
-Expect: `NOT_SUPPORTED`, `P1=0.9152` (`p=0.0001`, `77` dates, `2842` codas), `CHECK_PASS max_diff=2.220e-16`.
+Expect: `SUPPORTED`, `P1=0.9115` (`p=0.0001`, `78` units, `3181` items), `CHECK_PASS max_diff=2.220e-16`.
