@@ -68430,9 +68430,10 @@ Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.
 - [Theory note](../theories/current/s01-113-ici4-vs-ici1-ratio.md) · [Frozen plan](s01-113-ici4-vs-ici1-ratio/plan.md) · [Score](s01-113-ici4-vs-ici1-ratio/score.py) · [Independent check](s01-113-ici4-vs-ici1-ratio/check.py) · [PR #4825](https://github.com/DenisSergeevitch/whales2human/pull/4825)
 
 ```bash
+D=$(mktemp -d)
 python3 experiments/s01-113-ici4-vs-ici1-ratio/score.py --self-test
-python3 experiments/s01-113-ici4-vs-ici1-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s01-113-ici4-vs-ici1-ratio.json
-python3 experiments/s01-113-ici4-vs-ici1-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s01-113-ici4-vs-ici1-ratio.json
+python3 experiments/s01-113-ici4-vs-ici1-ratio/score.py --data-dir "$DATA_DIR" --json-out "$D/s01-113-ici4-vs-ici1-ratio.json"
+python3 experiments/s01-113-ici4-vs-ici1-ratio/check.py --data-dir "$DATA_DIR" --json-in "$D/s01-113-ici4-vs-ici1-ratio.json"
 ```
 
-Expect: `SUPPORTED`, `P1=-0.6795` (`p=0.0001`, `56` dates, `3312` codas), `CHECK_PASS max_diff=0.000e+00`.
+Expect: `SUPPORTED`, `P1=-0.6795` (`p=0.0001`, `56` units, `3312` items), `CHECK_PASS max_diff=0.000e+00`.
