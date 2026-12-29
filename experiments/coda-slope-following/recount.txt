@@ -1,0 +1,2 @@
+INDEPENDENT CHECK (stdlib-only): 97/97 checks passed, max_abs_diff=1.213e-12
+ALL CHECKS PASS
