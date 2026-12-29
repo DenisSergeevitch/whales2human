@@ -60,6 +60,8 @@ In plain numbers, per 100 windows after a coda and in like moments of the day:
 | Turns sharply, 30 s | 44 | 37 |
 | Swims harder, 30 s | 38 | 15 |
 
+*Added 28 December 2026 by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* do not read the second row as a rate. With the [drifting posture](../../discoveries/drifting-posture.md) put right it says 43 against 138, because one single second without a call, on 2 March 2015, stands for a whole class and brings 104 of the 138. If a class without a call needs 30 s or more, it is 28 as published and 26 put right. The limit for sharp turns goes from 3.5 to 3.2, and no verdict changes. [Second round of the posture audit](../../experiments/posture-audit/second-round.md)
+
 ## "Swims harder" passed as a rise. We withdraw it
 
 By the letter of the plan a rise is shown: both lower ends are above 1. **It does not mean an answer.**

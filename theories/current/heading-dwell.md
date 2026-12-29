@@ -4,6 +4,8 @@
 
 **Inconclusive.** The test found ten eligible ongoing turns on four reused Dominica dates. One settled into a stable heading. Only one of the seven earlier dates and none of the five later dates had enough cases, cue contrast and outcomes. The rule required three dates in each panel.
 
+*Added 28 December 2026 by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the [drifting posture](../../discoveries/drifting-posture.md) put right the test finds eleven eligible turns on three dates, one of them a dwell as before. The only case of 090b goes. Then 061b has no other earlier date to learn from, and the earlier dates have no score. Still inconclusive. [Second round of the posture audit](../../experiments/posture-audit/second-round.md)
+
 ## What was compared
 
 Compare a forecast from the wearer's turn history, posture, depth and marked activity with the same forecast given the first-to-third click span of a marked nonfocal coda on its recorder. Forecast 1 to less than 1.5 s after click one. The tag must still be turning in the same direction it had for at least three seconds before the first mark. A dwell requires at least three seconds of low absolute heading rate. A reversal, a new sweep and a posture or depth exit are separate outcomes. This endpoint differs from the earlier [reversal test](../failed/turn-reversal.md), [rotation lull](stillness.md), [roll speed](../failed/coda-roll.md) and [vertical speed](../failed/vertical-braking.md) tests.

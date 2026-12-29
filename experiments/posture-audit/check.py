@@ -4,11 +4,29 @@
   python3 -I check.py             prints them
   python3 -I check.py --studies   and the studies with a heading of 106b or 114b, those that come much closer to a limit, and every
                                   deciding number that the mixed run puts on another side than the whole posture
+  python3 -I check.py --later     the counts of second-round.md instead, from the four later-*.csv
 """
 import collections, csv, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 if "--help" in sys.argv or "-h" in sys.argv: sys.exit(print(__doc__))
+def later():
+    P, C, D, S = (list(csv.DictReader(open(HERE / f"later-{n}.csv", newline=""))) for n in ("programs", "commands", "decisions", "sentences"))
+    count = lambda rows, *keys: collections.Counter(tuple(r[k] for k in keys) for r in rows).most_common()
+    print(len(P), "programs"); [print(f"  {n:4d}  {k[0]}") for k, n in count(P, "result")]
+    print("not run, why"); [print(f"  {n:4d}  {k[0]}") for k, n in count([r for r in P if r["result"] == "not run"], "note")]
+    spans = (("until #2647 was merged", "", "2026-12-24 20:35"), ("until the fault list came", "2026-12-24 20:35", "2026-12-26 18:57"), ("after that", "2026-12-26 18:57", "9"))
+    print("written"); [print(f"  {name:26s}{sum(a <= r['written'] < b for r in P):4d}, another output {sum(a <= r['written'] < b and r['result'] == 'another output' for r in P):3d}") for name, a, b in spans]
+    on = [c for c in C if c["matched"] != "its numbers are not on a page"]
+    print(len(C), "commands,", len(on), "print numbers of a page with the angles as published")
+    [print(f"  {n:4d}  records {a}, {b}: {c} output") for (a, b, c), n in count(C, "records", "posture", "output")]
+    tests = {"at most": lambda x, y: x <= y, "at least": lambda x, y: x >= y, "more than": lambda x, y: x > y, "less than": lambda x, y: x < y}
+    def met(d, x): words, limit = d["asks"].rsplit(" ", 1); return tests[words](float(x), float(limit))
+    lim = [d for d in D if d["asks"]]; cross = [d for d in lim if met(d, d["published"]) != met(d, d["repaired"])]
+    print(len(D), "deciding numbers on", len({d["page"] for d in D}), "pages,", len(lim), "with a limit;", len(cross), "on the other side of it with the posture put right:")
+    [print(f"  {d['page'].split('/')[-1]}: {d['quantity']}, {d['asks']}: {d['published']} -> {d['repaired']}") for d in cross]
+    print(len(S), "sentences and lines on", len({s["page"] for s in S}), "pages"); [print(f"  {n:4d}  {k[0]}") for k, n in count(S, "kind")]
+if "--later" in sys.argv: sys.exit(later())
 C = list(csv.DictReader(open(HERE / "commands.csv", newline=""))); D = list(csv.DictReader(open(HERE / "decisions.csv", newline="")))
 LISTS, GROUPS = "12345678", ("12", "345", "678")
 count = collections.Counter
