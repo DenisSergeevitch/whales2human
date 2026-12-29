@@ -1,0 +1,19 @@
+recordings_kept 37608
+new_tracks_step3 7391
+new_tracks_step4 7053
+pairs_before_resident 11887
+pairs_step5 11078
+pairs_step6 5606
+pairs_step7 3762
+scored 3762
+recorder_days 356
+recorders 25
+mean_towards -0.144181
+mean_placebo -0.004818
+primary -0.139363
+day_p025 -1.868750
+day_p975 2.500000
+dropped_day BLE2018-508 20180910 pairs 628
+primary_without_dropped_day -0.139704
+shift_p 0.9980
+VERDICT failed

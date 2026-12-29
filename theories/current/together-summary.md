@@ -68,7 +68,7 @@ Scales differ from page to page, so compare numbers only within a row. A single 
 **Company: possible for close companions, not separated from food.**
 
 - Two groups in one sea differ by group more than by distance. Whales tagged together in March drift in depth together both under 3 km (+.57) and at 3 to 8 km (+.49, only 10 matches), whales of April at neither (+.09 and +.02). This split was chosen after the score ([far drift](far-drift.md)).
-- Close companions are a little more alike in the *same* dive than in the dives beside it ([T-1566](same-depth-again.md), and in other pairs +0.63 against +0.34, p = .013, [T-2003](day-pace.md)). A slow change that all share cannot make that. A patch of food that lasts for one dive can, or a slope under whales that travel together.
+- Close companions are a little more alike in the *same* dive than in the dives beside it ([T-1566](same-depth-again.md), and in other pairs +0.63 against +0.34, p = .013, [T-2003](day-pace.md)). A shared change lasting hours [can give both results](../../experiments/shared-drift/README.md) without following. Matching the correlations and each whale's persistence took a large shared fraction, at least 75% for T-2003 among the exponential models tried. A patch of food that lasts for one dive can, or a slope under whales that travel together.
 - Over half a day of travel companions are more alike than whales mostly apart in the month before, by +0.27 (+0.05 to +0.54), exploratory ([T-2496](passing-strangers.md)).
 
 **One whale follows the other: looked for on many pages, shown on none.**

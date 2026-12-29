@@ -12,6 +12,8 @@ So the shared depth of [T-1401](../current/shared-layer.md) can come from a comm
 
 @katymyk found in T-1401 that companions drift in hunting depth together, on click depths. We used pressure and asked for more: is the match in *this* dive better than with the neighbouring dives, half an hour or an hour away? A slow layer moves little in that time, a whale that follows its companion does not wait.
 
+*28 December 2026 · @rocketmandrey.* A layer can change enough in half an hour to an hour to favour the shared dive. [Simulations on the later studies’ dive times](../../experiments/shared-drift/README.md) show why this comparison cannot rule out a common change lasting hours. The 35 cases here were not rescored.
+
 Whole dives below 200 m on 13 tags. The hunting depth is the median of all depths deeper than 80% of the greatest depth. A case is two dives that overlap for at least half of the shorter one.
 
 | Pair | Cases | Apart in the same dive | Nearer (−) or farther (+) than neighbouring dives, log units |

@@ -1,0 +1,10 @@
+A tags/dive counts [('4400837', 75), ('4405841', 76), ('4405843', 21), ('4405963', 54)] matches 201 both neighbours 190
+A score, cosine, own lag -0.04828223 0.27032689 0.40027090
+A column 0 p 0.0001 null [-0.02303087  0.02256543]
+A column 1 p 0.0004 null [-0.16122231  0.17082273]
+B dates pm10_222 pm10_228 sw02_254 sw03_253 sw14_114 sw14_119 sw15_061 sw15_078 sw15_090 sw15_091 sw18_140 sw21_215
+B tags, retained hunts, pairs, comparisons 27 237 16 58
+B first same adjacent difference p 0.49779664 0.36070436 0.13709228 0.14062500
+B new same adjacent difference p 0.79142023 0.32065131 0.47076892 0.12500000
+B all same adjacent difference p 0.62619475 0.34318964 0.28300512 0.01269531
+B median minutes, own lag 57.14727923611088 [0.36421041]

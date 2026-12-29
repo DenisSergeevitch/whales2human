@@ -112,4 +112,6 @@ The method was put into words only after the score. Until then the search stood 
 
 **The same search at a second recorder.** If a faint train lies before about half of them there too, and as rarely before the loud ones, the rougher rule without the sound could be tried on all 32 deployments of the tables. It would not open the way to a test of turning: by this recorder's share all 31 other deployments together hold about half of what that test needs.
 
+A weaker question, on listed first appearances rather than clean beginnings, [failed in T-4566](../failed/resident-turn-newcomer.md): a whale already followed did not turn towards the bearing where a new track appeared, beyond its own previous minute. That does not replace the clean-beginning test left unrun here.
+
 Sound: [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO, kept by NOAA. Single clicks: @lemonleks, [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986). No sound is published here.
