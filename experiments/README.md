@@ -68425,14 +68425,15 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
-### T-4717 · Mean log adjacent-interval step ratio in Mediterranean codas (S782M) (NOT_SUPPORTED)
+### T-4717 · Mean log adjacent-interval step ratio in Mediterranean codas (S782M) (SUPPORTED)
 
-- [Theory note](../theories/failed/s782m-step-ratio-asymmetry.md) · [Frozen plan](s782m-step-ratio-asymmetry/plan.md) · [Score](s782m-step-ratio-asymmetry/score.py) · [Independent check](s782m-step-ratio-asymmetry/check.py) · [PR #4717](https://github.com/DenisSergeevitch/whales2human/pull/4717)
+- [Theory note](../theories/current/s782m-step-ratio-asymmetry.md) · [Frozen plan](s782m-step-ratio-asymmetry/plan.md) · [Score](s782m-step-ratio-asymmetry/score.py) · [Independent check](s782m-step-ratio-asymmetry/check.py) · [PR #4717](https://github.com/DenisSergeevitch/whales2human/pull/4717)
 
 ```bash
+D=$(mktemp -d)
 python3 experiments/s782m-step-ratio-asymmetry/score.py --self-test
-python3 experiments/s782m-step-ratio-asymmetry/score.py --data-dir "$DATA_DIR" --json-out /tmp/s782m-step-ratio-asymmetry.json
-python3 experiments/s782m-step-ratio-asymmetry/check.py --data-dir "$DATA_DIR" --json-in /tmp/s782m-step-ratio-asymmetry.json
+python3 experiments/s782m-step-ratio-asymmetry/score.py --data-dir "$DATA_DIR" --json-out "$D/s782m-step-ratio-asymmetry.json"
+python3 experiments/s782m-step-ratio-asymmetry/check.py --data-dir "$DATA_DIR" --json-in "$D/s782m-step-ratio-asymmetry.json"
 ```
 
-Expect: `NOT_SUPPORTED`, `P1=0.3920` (`p=0.0001`, `80` dates, `4007` codas), `CHECK_PASS max_diff=0.000e+00`.
+Expect: `SUPPORTED`, `P1=0.3912` (`p=0.0001`, `81` units, `4344` items), `CHECK_PASS max_diff=5.551e-17`.
