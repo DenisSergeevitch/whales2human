@@ -24,9 +24,10 @@ In one-copy `5R1` codas (`nClicks == 5`, `len(icis) == 4`, later-listed `tools/c
 - Next decisive test: test whether interval structure predicts an independently tagged listener's next behavioral change on new multi-tag recordings.
 
 ## Reproduction
-- `score.py` uses NumPy; `check.py` is pure Python standard library (`CHECK_PASS max_diff=2.776e-17`).
+- `score.py` uses NumPy; `check.py` is pure Python standard library (`CHECK_PASS max_diff=2.776e-17).
 ```bash
+D=$(mktemp -d)
 python3 experiments/s01-5r1-ici3-vs-ici2-ratio/score.py --self-test
-python3 experiments/s01-5r1-ici3-vs-ici2-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s01-5r1-ici3-vs-ici2-ratio.json
-python3 experiments/s01-5r1-ici3-vs-ici2-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s01-5r1-ici3-vs-ici2-ratio.json
+python3 experiments/s01-5r1-ici3-vs-ici2-ratio/score.py --data-dir "$DATA_DIR" --json-out "$D/s01-5r1-ici3-vs-ici2-ratio.json"
+python3 experiments/s01-5r1-ici3-vs-ici2-ratio/check.py --data-dir "$DATA_DIR" --json-in "$D/s01-5r1-ici3-vs-ici2-ratio.json"
 ```
