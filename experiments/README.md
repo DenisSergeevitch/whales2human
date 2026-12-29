@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4826 · Closing vs. opening interval ratio ln(ICI4 / ICI1) in one-copy Dominica 5R1 codas (S01) (SUPPORTED)
+
+- [Theory note](../theories/current/s01-5r1-ici4-vs-ici1-ratio.md) · [Frozen plan](s01-5r1-ici4-vs-ici1-ratio/plan.md) · [Score](s01-5r1-ici4-vs-ici1-ratio/score.py) · [Independent check](s01-5r1-ici4-vs-ici1-ratio/check.py) · [PR #4826](https://github.com/DenisSergeevitch/whales2human/pull/4826)
+
+```bash
+python3 experiments/s01-5r1-ici4-vs-ici1-ratio/score.py --self-test
+python3 experiments/s01-5r1-ici4-vs-ici1-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s01-5r1-ici4-vs-ici1-ratio.json
+python3 experiments/s01-5r1-ici4-vs-ici1-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s01-5r1-ici4-vs-ici1-ratio.json
+```
+
+Expect: `SUPPORTED`, `P1=-0.3034` (`p=0.0001`, `55` dates, `1358` codas), `CHECK_PASS max_diff=1.110e-16`.
