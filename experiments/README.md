@@ -4,6 +4,18 @@
 
 [T-4383 · Two Cabrera releases](paired-release-check/README.md) · [Plan](paired-release-check/plan.md). Run `python3 -I experiments/paired-release-check/check.py` with network access. Expect 6,147 FLAC fingerprint matches, no shared basenames and five flagged endpoint discrepancies.
 
+
+[T-4574 · Can a quiet control manufacture an apparent reply?](reply-background/README.md) · [Plan](reply-background/plan.md) · [Output](reply-background/result.txt) · [#4574](https://github.com/DenisSergeevitch/whales2human/pull/4574). From this directory run `python3 -I -B reply-background/check.py`. Standard library only. No recordings.
+
+[T-4578 · Resident closing after a listed appearance](../theories/current/resident-close-newcomer.md) · [Plan](resident-close-newcomer/plan.md) · [score](resident-close-newcomer/score.py) · [recount](resident-close-newcomer/recount.py) · [post hoc](resident-close-newcomer/posthoc.py). Inconclusive: 586 pairs, equal-day excess 5.883821 m, shift p 0.4050.
+
+```sh
+python3 -I experiments/resident-close-newcomer/score.py
+python3 -I experiments/resident-close-newcomer/recount.py
+python3 -I experiments/resident-close-newcomer/posthoc.py
+```
+
+Expect `scored_pairs 586`, `primary 5.883821`, `shift_p 0.4050` and `VERDICT inconclusive`.
 ## Faint trains before beginnings at Savannah Deep
 
 [Page](../theories/current/beginnings-savannah.md) · [#4565](https://github.com/DenisSergeevitch/whales2human/pull/4565) · [Plan](savannah-beginnings/plan.md) · [Replay](savannah-beginnings/README.md)
@@ -20,16 +32,6 @@ python3 -I experiments/savannah-beginnings/recount.py
 [T-4510 · Faint trains before beginnings at Virginia Canyons](second-recorder/README.md) · [#4510](https://github.com/DenisSergeevitch/whales2human/pull/4510) · [Plan](second-recorder/plan.md) · [Score](second-recorder/output.txt) · [Second count](second-recorder/recount.txt). `python3 experiments/second-recorder/score.py` expects 995 of 1,365 finds, a corrected share of 65.6% and the calibration failed at 21 of 150 with nothing planted. No vote.
 
 [T-4566 · Resident turn after a listed appearance](resident-turn-newcomer/README.md) · [plan](resident-turn-newcomer/plan.md) frozen in `979c54f103` · [score](resident-turn-newcomer/score.py) · [recount](resident-turn-newcomer/recount.py). Expect 3,762 scored pairs, primary −0.139363, shift p 0.9980 and `VERDICT failed`. Post hoc redraw of the day means: [posthoc_days.py](resident-turn-newcomer/posthoc_days.py), interval −0.542741 to 0.106086. The planned verdict stays.
-
-[T-4578 · Resident closing after a listed appearance](../theories/current/resident-close-newcomer.md) · [Plan](resident-close-newcomer/plan.md) · [score](resident-close-newcomer/score.py) · [recount](resident-close-newcomer/recount.py) · [post hoc](resident-close-newcomer/posthoc.py). Inconclusive: 586 pairs, equal-day excess 5.883821 m, shift p 0.4050.
-
-```sh
-python3 -I experiments/resident-close-newcomer/score.py
-python3 -I experiments/resident-close-newcomer/recount.py
-python3 -I experiments/resident-close-newcomer/posthoc.py
-```
-
-Expect `scored_pairs 586`, `primary 5.883821`, `shift_p 0.4050` and `VERDICT inconclusive`.
 
 [T-4019 · Unknown-count coda repair](../theories/failed/coda-unknown-corruption.md) · [Frozen plan](coda-unknown-corruption/plan.md) · [Replay and exact counts](coda-unknown-corruption/README.md) · [Review plan](coda-unknown-corruption/review-plan.md) · [120-panel mechanism audit](coda-unknown-corruption/mechanism-report.md). The primary gate fails; compare oracle restrictions, five template banks and independent checks.
 

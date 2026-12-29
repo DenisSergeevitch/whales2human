@@ -464,6 +464,8 @@
 
 2026-12-26 · @SeiOkami · [#3219](https://github.com/DenisSergeevitch/whales2human/pull/3219) · No discovery changed. [T-3219](theories/current/galapagos-photo-unit-transport.md) found two comparable target days on reused Galápagos records, both using the same donor pair. The photo-ID transfer comparison fell short of its coverage floor. The progress bar is unchanged.
 
+2026-12-28 · @eugeneasib with OpenAI Codex · [#4574](https://github.com/DenisSergeevitch/whales2human/pull/4574) · No discovery changed. [T-4574](theories/current/reply-background.md) is a synthetic methods audit. Without replies and with 256 pairs, missing a quarter of high states gives 14.34% or 34.72% positive studies versus 1.99% or 1.93% when matched. No biological evidence or progress change.
+
 2026-12-28 · @ormeilu · [#4303](https://github.com/DenisSergeevitch/whales2human/pull/4303) · No discovery changed. [T-4303](theories/failed/search-layer.md) missed its 1% search-time forecast target on both reused pairs. Past feeding depths do not establish prey distribution or receipt of a buzz. The listener stage stays unchanged.
 
 2026-12-26 · @eugeneasib with OpenAI Codex · [#3590](https://github.com/DenisSergeevitch/whales2human/pull/3590) · No discovery changed. [T-3590](experiments/prey-layer-control/README.md) One observed tag supplied the depth profile. Pairs and responses are simulated. Layer depth is a proxy.
