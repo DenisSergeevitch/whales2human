@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4821 · Edge vs. interior interval ratio in 8-click Pacific codas (S02) (SUPPORTED)
+
+- [Theory note](../theories/current/s02-8click-edge-vs-interior.md) · [Frozen plan](s02-8click-edge-vs-interior/plan.md) · [Score](s02-8click-edge-vs-interior/score.py) · [Independent check](s02-8click-edge-vs-interior/check.py) · [PR #4821](https://github.com/DenisSergeevitch/whales2human/pull/4821)
+
+```bash
+python3 experiments/s02-8click-edge-vs-interior/score.py --self-test
+python3 experiments/s02-8click-edge-vs-interior/score.py --data-dir "$DATA_DIR" --json-out /tmp/s02-8click-edge-vs-interior.json
+python3 experiments/s02-8click-edge-vs-interior/check.py --data-dir "$DATA_DIR" --json-in /tmp/s02-8click-edge-vs-interior.json
+```
+
+Expect: `SUPPORTED`, `P1=0.1383` (`p=0.0001`, `78` dates, `1817` codas), `CHECK_PASS max_diff=2.776e-17`.
