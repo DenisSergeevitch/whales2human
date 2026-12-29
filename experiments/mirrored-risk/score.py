@@ -142,7 +142,8 @@ def features(rows, flagged, mode, omit=()):
 def risks(rows, flagged, sign, mode, omit=()):
     groups = defaultdict(list)
     for r in rows:
-        groups[r.tag].append(r._replace(start=sign*r.start))
+        if r.role:  # Blank roles participate only in duplicate detection.
+            groups[r.tag].append(r._replace(start=sign*r.start))
     sets, counts = {}, Counter()
     for tag, seq in sorted(groups.items()):
         seq.sort(key=lambda r: (r.start,r.line))
