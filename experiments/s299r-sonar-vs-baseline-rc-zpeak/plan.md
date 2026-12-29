@@ -1,0 +1,23 @@
+    # Frozen Plan: Within-whale sonar exposure vs. baseline peak click level (zpeak0) in S299R
+
+    - **Dataset (reused):** `S299R` (`s299r_supplement.csv` / `Supplement_data.csv`, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`, 15 tagged whales off Norway; Isojunno et al. 2021, *Marine Mammal Science*).
+    - **Earlier looks on `S299R`:** T-299, T-3519–T-3634, T-4062–T-4076, T-4115–T-4119, T-4137–T-4141. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 3 (individual foraging response to sonar exposure); zero listener or social-call claim.
+    - **Question:** Within each tagged whale in reused `S299R`, does regular-click peak level (`zpeak0`) differ between exposure (`ExposureType != 'BP'`) and baseline (`ExposureType == 'BP'`) (`median_zpeak_exp - median_zpeak_base`)?
+    - **Closest prior result & distinction:** Isojunno et al. (2021) reported variation in echolocation tactics with depth/sea state but not naval sonar exposure; here we run a direct, pre-registered within-whale paired contrast across `P1` and `G1`–`G4` including active-sonar-only (`G4`).
+    - **Strongest competing explanation:** Tag drift/slippage over deployment time (exposure typically follows baseline) or depth differences.
+    - **Unit of comparison & inclusion rule:** Tagged whale (`ind`); a whale qualifies if it has `>= 3` exposure trains and `>= 3` baseline trains.
+    - **Statistic:** Per-whale `median(zpeak0_exp) - median(zpeak0_base)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All `RC` trains (`ExposureType != 'BP'` vs. `'BP'`, `>= 3` per group per whale).
+- **`G1`**: Restricted to foraging state `state == '3'` (`>= 3` per group per whale).
+- **`G2`**: Restricted to deep trains `depth_first >= 200` m (`>= 3` per group per whale).
+- **`G3`**: Restricted to `ClickN >= 20` (`>= 3` per group per whale).
+- **`G4`**: Active sonar only (`ExposureType in {'CAS', 'MPS', 'HPS'}` vs. `'BP'`, excluding `'NS'` no-sonar control; `>= 3` per group per whale).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying whales lexicographically by `ind`; compute per-whale statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws over the `U` whales (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612392` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

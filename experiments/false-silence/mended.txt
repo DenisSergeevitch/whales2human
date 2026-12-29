@@ -1,0 +1,6 @@
+   Hawaii 2, 2008-06-17 22:27:45 to 2008-06-18 21:29:15: labels in 15 hours, so there was sound that the archive does not have
+   Hawaii 3, 2008-07-08 05:31:15 to 2008-07-08 07:18:45: labels in 3 hours, so there was sound that the archive does not have
+   Hawaii 9, 2010-05-28 23:34:34 to 2010-05-29 14:44:51: labels in 14 hours, so there was sound that the archive does not have
+   Manawai 1, 2010-05-16 22:05:00 to 2010-05-17 00:42:30: labels in 2 hours, so there was sound that the archive does not have
+125092 rows. {('Hawaii', 'few labels'): 1701, ('Hawaii', 'no labels'): 4814, ('Hawaii', 'no recording'): 315, ('Hawaii', 'ok'): 58549, ('Kauai', 'no labels'): 357, ('Kauai', 'no recording'): 5, ('Kauai', 'ok'): 16203, ('Manawai', 'few labels'): 10455, ('Manawai', 'no recording'): 18, ('Manawai', 'ok'): 32675} {'good': 106264, 'compromised': 9531, 'not rated': 8478, 'unusable': 819}
+Empty cells: {'Hawaii Pc': [13, 18, 20, 23, 25, 26, 27], 'Hawaii Sb': [25], 'Hawaii Tt_Pe': [25], 'Hawaii Zc': [3, 25], 'Hawaii Ko': [25], 'Kauai Zc': [1, 2, 5], 'Manawai Pc': [8], 'Manawai Ko': [11]}

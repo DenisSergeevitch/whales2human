@@ -1,0 +1,93 @@
+input: tag rows NA other_nonfinite duplicates unique_pairs
+input sw02_235c 6278 0 0 1 6277
+input sw02_237a 7642 0 0 0 7642
+input sw02_238a 18138 0 0 14 18124
+input sw02_238b 8929 0 0 36 8893
+input sw02_239a 55641 1 0 46 55594
+input sw02_239b 3946 0 0 0 3946
+input sw02_240a 3092 0 0 0 3092
+input sw02_240c 21241 0 0 0 21241
+input sw02_248a 4436 0 0 0 4436
+input sw02_249a 7820 0 0 0 7820
+input sw02_253a 14507 0 0 2 14505
+input sw02_254a 48449 0 0 1 48448
+input sw02_254b 35533 0 0 24 35509
+input sw02_254c 44602 0 0 0 44602
+gate: threshold cap runs bracketed interior_fail edge_fail_after_interior valid
+matches: threshold cap lower upper mode runs tags dates omit_ranges(runs tags dates)
+gate 10 3 14 0 3 0 11
+matches 10 3 2400 2400 all 2 2 2 1-2 1-2 1-2
+matches 10 3 2400 2400 both 0 0 0 0-0 0-0 0-0
+matches 10 3 2400 2400 span 0 0 0 0-0 0-0 0-0
+matches 10 3 2400 2400 timestamps 0 0 0 0-0 0-0 0-0
+primary by date code, all both span timestamps
+sw02_235 0 0 0 0
+sw02_237 0 0 0 0
+sw02_238 0 0 0 0
+sw02_239 1 0 0 0
+sw02_240 1 0 0 0
+sw02_248 0 0 0 0
+sw02_249 0 0 0 0
+sw02_253 0 0 0 0
+sw02_254 0 0 0 0
+primary at least two date codes: True
+matches 10 3 2370 2430 all 2 2 2 1-2 1-2 1-2
+matches 10 3 2370 2430 both 0 0 0 0-0 0-0 0-0
+matches 10 3 2370 2430 span 0 0 0 0-0 0-0 0-0
+matches 10 3 2370 2430 timestamps 0 0 0 0-0 0-0 0-0
+matches 10 3 2100 2700 all 3 3 3 2-3 2-3 2-3
+matches 10 3 2100 2700 both 0 0 0 0-0 0-0 0-0
+matches 10 3 2100 2700 span 0 0 0 0-0 0-0 0-0
+matches 10 3 2100 2700 timestamps 0 0 0 0-0 0-0 0-0
+gate 10 2 14 0 9 0 5
+matches 10 2 2400 2400 all 2 2 2 1-2 1-2 1-2
+matches 10 2 2400 2400 both 0 0 0 0-0 0-0 0-0
+matches 10 2 2400 2400 span 0 0 0 0-0 0-0 0-0
+matches 10 2 2400 2400 timestamps 0 0 0 0-0 0-0 0-0
+matches 10 2 2370 2430 all 2 2 2 1-2 1-2 1-2
+matches 10 2 2370 2430 both 0 0 0 0-0 0-0 0-0
+matches 10 2 2370 2430 span 0 0 0 0-0 0-0 0-0
+matches 10 2 2370 2430 timestamps 0 0 0 0-0 0-0 0-0
+matches 10 2 2100 2700 all 3 3 3 2-3 2-3 2-3
+matches 10 2 2100 2700 both 0 0 0 0-0 0-0 0-0
+matches 10 2 2100 2700 span 0 0 0 0-0 0-0 0-0
+matches 10 2 2100 2700 timestamps 0 0 0 0-0 0-0 0-0
+gate 10 5 14 0 0 0 14
+matches 10 5 2400 2400 all 2 2 2 1-2 1-2 1-2
+matches 10 5 2400 2400 both 0 0 0 0-0 0-0 0-0
+matches 10 5 2400 2400 span 0 0 0 0-0 0-0 0-0
+matches 10 5 2400 2400 timestamps 0 0 0 0-0 0-0 0-0
+matches 10 5 2370 2430 all 2 2 2 1-2 1-2 1-2
+matches 10 5 2370 2430 both 0 0 0 0-0 0-0 0-0
+matches 10 5 2370 2430 span 0 0 0 0-0 0-0 0-0
+matches 10 5 2370 2430 timestamps 0 0 0 0-0 0-0 0-0
+matches 10 5 2100 2700 all 3 3 3 2-3 2-3 2-3
+matches 10 5 2100 2700 both 0 0 0 0-0 0-0 0-0
+matches 10 5 2100 2700 span 0 0 0 0-0 0-0 0-0
+matches 10 5 2100 2700 timestamps 0 0 0 0-0 0-0 0-0
+gate 5 3 14 0 3 0 11
+matches 5 3 2400 2400 all 2 2 2 1-2 1-2 1-2
+matches 5 3 2400 2400 both 0 0 0 0-0 0-0 0-0
+matches 5 3 2400 2400 span 0 0 0 0-0 0-0 0-0
+matches 5 3 2400 2400 timestamps 0 0 0 0-0 0-0 0-0
+matches 5 3 2370 2430 all 2 2 2 1-2 1-2 1-2
+matches 5 3 2370 2430 both 0 0 0 0-0 0-0 0-0
+matches 5 3 2370 2430 span 0 0 0 0-0 0-0 0-0
+matches 5 3 2370 2430 timestamps 0 0 0 0-0 0-0 0-0
+matches 5 3 2100 2700 all 3 3 3 2-3 2-3 2-3
+matches 5 3 2100 2700 both 0 0 0 0-0 0-0 0-0
+matches 5 3 2100 2700 span 0 0 0 0-0 0-0 0-0
+matches 5 3 2100 2700 timestamps 0 0 0 0-0 0-0 0-0
+gate 20 3 14 0 3 0 11
+matches 20 3 2400 2400 all 2 2 2 1-2 1-2 1-2
+matches 20 3 2400 2400 both 0 0 0 0-0 0-0 0-0
+matches 20 3 2400 2400 span 0 0 0 0-0 0-0 0-0
+matches 20 3 2400 2400 timestamps 0 0 0 0-0 0-0 0-0
+matches 20 3 2370 2430 all 2 2 2 1-2 1-2 1-2
+matches 20 3 2370 2430 both 0 0 0 0-0 0-0 0-0
+matches 20 3 2370 2430 span 0 0 0 0-0 0-0 0-0
+matches 20 3 2370 2430 timestamps 0 0 0 0-0 0-0 0-0
+matches 20 3 2100 2700 all 3 3 3 2-3 2-3 2-3
+matches 20 3 2100 2700 both 0 0 0 0-0 0-0 0-0
+matches 20 3 2100 2700 span 0 0 0 0-0 0-0 0-0
+matches 20 3 2100 2700 timestamps 0 0 0 0-0 0-0 0-0

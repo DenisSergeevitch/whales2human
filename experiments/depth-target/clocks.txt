@@ -1,0 +1,18 @@
+sweep states 11914
+eligible simultaneous extrema across dates 57 67
+dates possibly eligible 4
+dates ever reaching two cues 3
+measured support dates min max 0 1
+varying cues min max 8 14
+later largest advantage across clocks +1.957429 +6.394585
+less prior largest advantage across clocks +3.645701 +9.859525
+less own largest advantage across clocks +0.001136 +3.581059
+less shared largest advantage across clocks +1.548974 +5.936475
+minimum of first three largest advantage across clocks +0.001136 +3.581059
+ideal support dates min max 2 3
+varying cues min max 52 59
+later largest advantage across clocks +29.391316 +42.729937
+less prior largest advantage across clocks +29.846028 +45.769261
+less own largest advantage across clocks +27.432034 +42.880928
+less shared largest advantage across clocks +28.950246 +45.025873
+minimum of first three largest advantage across clocks +27.432034 +39.936071

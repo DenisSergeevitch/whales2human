@@ -1,0 +1,30 @@
+rows dates switches switch_dates 1350 13 112 13
+rows dates switches switch_dates 556 23 108 21
+links vertices components 461 906 450
+eligible per linked component [(0, 181), (1, 218), (2, 51)]
+multiple groups rows switch disagreement groups 51 102 8
+paired states by line order [((0, 0), 43), ((0, 1), 4), ((1, 0), 4)]
+first train switches dates 1299 108 13
+date means last nearest quadratic augmented
+primary 556 23 0.498456967 0.652023587 0.661687451 0.650662747
+fifth 380 23 0.533376978 0.656880725 0.671550104 0.660345415
+rival relative_gain difference low high min_drop_day fifth_difference passes
+last -0.305353902 -0.152205780 -0.199215566 -0.106285884 -0.162654498 -0.126968436 False
+nearest 0.002087103 0.001360841 -0.086639125 0.071378944 -0.015216371 -0.003464690 False
+quadratic 0.016661498 0.011024704 0.005441531 0.018225668 0.008398480 0.011204690 False
+last train switches dates 1299 108 13
+date means last nearest quadratic augmented
+primary 556 23 0.498456967 0.652071816 0.661695332 0.650825810
+fifth 380 23 0.533376978 0.656887739 0.671558038 0.660617034
+rival relative_gain difference low high min_drop_day fifth_difference passes
+last -0.305681038 -0.152368843 -0.199249656 -0.106453443 -0.162855550 -0.127240056 False
+nearest 0.001910843 0.001246007 -0.086568995 0.071298531 -0.015339701 -0.003729295 False
+quadratic 0.016426778 0.010869522 0.005309285 0.018160477 0.008163169 0.010941004 False
+remove train switches dates 1248 104 13
+date means last nearest quadratic augmented
+primary 556 23 0.498456967 0.652498351 0.662806931 0.651625732
+fifth 380 23 0.533376978 0.657038347 0.672383180 0.661127868
+rival relative_gain difference low high min_drop_day fifth_difference passes
+last -0.307285836 -0.153168766 -0.200726224 -0.106956151 -0.163614431 -0.127750890 False
+nearest 0.001337349 0.000872618 -0.088150400 0.071700454 -0.015717845 -0.004089521 False
+quadratic 0.016869465 0.011181198 0.005460506 0.018547754 0.008517972 0.011255312 False

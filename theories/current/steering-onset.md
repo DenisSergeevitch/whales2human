@@ -163,6 +163,14 @@ tracks, independent of fitted errors. The counts are **815 versus
 hold track detection fixed. They describe particular imposed movements.
 They cannot give the fraction of whales that responded.
 
+A turn can also reverse within a track. In [#4272](../../experiments/turn-return/README.md),
+@ivan-magda added half a degree toward the caller over one minute.
+Keeping that offset reduced fitted drift in 0 of 195 later fits.
+Returning to the old path over the next minute reduced it in 145.
+This concerns the slope before standardization. The initial movement
+was identical. To distinguish these paths, measure displacement from
+the earlier course at both times.
+
 On new recordings, specify the angular change and duration in advance,
 require coverage on both sides of a plausible arrival and follow the
 same individual even through silence. Compare its earlier motion and

@@ -9,7 +9,7 @@ import numpy as np
 
 maker_dir = Path(__file__).resolve().parents[1] / "click-maker"
 if not __debug__ or hashlib.sha256(
-    (maker_dir / "click_maker.py").read_bytes()
+    (maker_dir / "click_maker.py").read_bytes().replace(b"\r\n", b"\n")
 ).hexdigest() != ("1ff333b88ec549818d28f7851844977b204e38efd28d469a57858a02b2a2760c"):
     raise RuntimeError("Need the pinned #1338 code and assertions enabled")
 sys.path.insert(0, str(maker_dir))

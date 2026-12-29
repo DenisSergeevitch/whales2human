@@ -1,0 +1,166 @@
+{
+  "calibration": [
+    285,
+    60,
+    9
+  ],
+  "extension": {
+    "matched": {
+      "confirmed": 3,
+      "same_order": 5,
+      "shifted": 0,
+      "total": 24,
+      "unique": 10
+    },
+    "unmatched": {
+      "confirmed": 0,
+      "same_order": 0,
+      "shifted": 0,
+      "total": 20,
+      "unique": 5
+    }
+  },
+  "floors_ms": {
+    "D14": [
+      27,
+      null
+    ],
+    "D18": [
+      28,
+      36
+    ],
+    "D29": [
+      19,
+      22
+    ],
+    "D31": [
+      32,
+      38
+    ],
+    "D36": [
+      37,
+      37
+    ],
+    "close18": [
+      61,
+      62
+    ],
+    "close3": [
+      24,
+      24
+    ],
+    "close9": [
+      73,
+      91
+    ]
+  },
+  "layers": {
+    "D": {
+      "counts": {
+        "axis15": 0,
+        "joint": 0,
+        "late25": 0,
+        "layers": 0,
+        "short": 0,
+        "wide": 0
+      },
+      "eligible": 44,
+      "floors": {}
+    },
+    "E": {
+      "counts": {
+        "axis15": 0,
+        "joint": 0,
+        "late25": 0,
+        "layers": 0,
+        "short": 0,
+        "wide": 0
+      },
+      "eligible": 11,
+      "floors": {}
+    },
+    "close": {
+      "counts": {
+        "axis15": 1,
+        "joint": 0,
+        "late25": 0,
+        "layers": 2,
+        "short": 0,
+        "wide": 0
+      },
+      "eligible": 5,
+      "floors": {
+        "18": 26,
+        "9": 39
+      }
+    }
+  },
+  "panels": {
+    "D": {
+      "eligible": 55,
+      "first_extra": 0,
+      "initial": 67,
+      "same": 52,
+      "same_order_line10": 10,
+      "strict15": 5,
+      "strict_dates": 2,
+      "without_each_date": {
+        "20191028": 5,
+        "20191101": 1,
+        "20191102": 4,
+        "20191105": 5,
+        "20191111": 5
+      }
+    },
+    "E": {
+      "eligible": 57,
+      "first_extra": 0,
+      "initial": 67,
+      "same": 57,
+      "same_order_line10": 0,
+      "strict15": 0,
+      "strict_dates": 0,
+      "without_each_date": {
+        "20191028": 0,
+        "20191101": 0,
+        "20191102": 0,
+        "20191105": 0,
+        "20191111": 0
+      }
+    },
+    "close": {
+      "eligible": 8,
+      "first_extra": 0,
+      "initial": 24,
+      "same": 5,
+      "same_order_line10": 4,
+      "strict15": 3,
+      "strict_dates": 3,
+      "without_each_date": {
+        "20191030": 2,
+        "20191031": 2,
+        "20191101": 2,
+        "20191102": 3,
+        "20191105": 3,
+        "20191111": 3
+      }
+    }
+  },
+  "without_both": [
+    [
+      "close",
+      3,
+      "20191030"
+    ],
+    [
+      "D",
+      14,
+      "20191101"
+    ],
+    [
+      "D",
+      18,
+      "20191101"
+    ]
+  ]
+}

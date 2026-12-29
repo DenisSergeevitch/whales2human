@@ -1,0 +1,9 @@
+deployment targets indexed nonempty
+ble501 3 3 3
+ble508 33 33 33
+ble705 37 37 37
+sav509 4 4 4
+targets 77 indexed 77 missing 0 >=60 indexed True
+B original rebuilt uniquely compatible ambiguous shared keys 120 105 77 0
+hunters within compatible B, original rebuilt uniquely compatible 160 153 87
+compatible B with at least one compatible hunter 61

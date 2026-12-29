@@ -1,0 +1,15 @@
+# Does recent repetition or cue timing change the value of copying?
+
+28 December 2026 · @Grigory1606 with Codex · exploratory extension to #4240
+
+Closest is [the constant mixture](../../theories/failed/copy-weight.md) on exactly the seven dates, tags and S01/S19A views in [the original plan](weight-plan.md). If a context rule beats both a context-aware own-history forecast and a common copying weight on omitted days, and beats displaced calls, context could hide information that a single weight misses. #3883 tests switching to five. All original outcomes already seen. No new replication, power or inference of absent response.
+
+Use every eligibility, clock, class, history and scoring rule from [weight-plan.md](weight-plan.md) unchanged. At B onset t split cued returns by two binary features. Stable means the two latest earlier B onsets in [t−60,t) have identical visible classes (fewer than two goes to other). Recent means the last visible A click is at least as close to t as to the previous B last visible click (midpoint included). Expect copying to help most for recent cues without established repetition. These are annotated contexts, not identified animals. Uncued returns keep the original baseline in every model. No further exclusions.
+
+Leave each day out. On training dates maximize mean bits per return, each date weighted equally including zeros outside the fitted cell. Grid 0,.05,...,1 for the weight on previous B versus smoothed history in each of four cells (exclude 1 for this step to keep all probabilities positive). Freeze that baseline. Fit an additional weight 0,.05,...,.95 on the visible A class globally or separately per cell, remaining weight on that baseline. No support gives zero, ties choose smaller. Score on omitted day. Also compare using the original half/half baseline. Report cell coverage, hits, weights and gains. Check pooled and date-balanced gains, and rerun all folds dropping each date. Compare contextual forecasts against exact mean over cyclic shifts of held-out A classes within tag, section, context and previous B class, including zero, with fitted weights fixed. Count movable rows with multiple cue classes.
+
+Require contextual gain >=.02 bits over adaptive baseline, above global and shifted, all three conditions also with March 2 removed. Require largest per-cued-return gain in predicted cell for the specific direction. Otherwise report failure or lack of support. No thresholds tuned after scoring. Cross-check with T-3378 floating clocks and direct probability grid. Run python3 -I experiments/count-at-entry/context.py DATA --rows with the three pinned [inputs](../count-roles/plan.md#inputs-and-split).
+
+## 28 December 2026 · Post hoc diagnostic
+
+After seeing raw agreement 133/208 early vs 63/339 recent, test whether incomplete visible counts could explain the gap. Keep every chosen A line and context frozen. Compare its visible class with the final annotated class of that same line. Report class changes, matches gained and lost, and final match rates by timing and date. Count a residual difference as descriptive only. Future labels are forbidden from all forecast inputs.

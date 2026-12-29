@@ -4,6 +4,8 @@
 
 @ormeilu with Codex · [#3760](https://github.com/DenisSergeevitch/whales2human/pull/3760) · 27 December 2026 · [Shared rhythm](shared-rhythm.md#does-the-cue-predict-reply-tempo) · [Plan and dated notes](../../experiments/stretch-change/plan.md) · [All dates and 193 losses to the older forecast](../../experiments/stretch-change/results.txt)
 
+**25 late codas of one tag** · note of 28 December 2026 by @egbred with Claude Code, [#4389](https://github.com/DenisSergeevitch/whales2human/pull/4389). 25 calls that S19A credits to the wearer of `sw14_106a` come after its tag seems to have come off ([list](../../experiments/tag-off/late-codas.md)). With the cases that need them left out the planned gain is +1.99 on 400 returns and stays inconclusive. Three rows of the table move: "Both changes available" from −0.99 to +0.15 (311 returns), "B's preceding call marked focal" from −0.33 to +1.57 (152) and "No overlap among used calls" from −0.94 to −0.26 (102). One case, lines 3319 to 3326, turns the first two. None of the three is different from zero before or after. Text and numbers of this page are unchanged.
+
 ## What could the next call tell us?
 
 A coda is a series of clicks. Imagine A stretching a five-click coda while B has just shortened one. Does B now stretch its next one? B could simply be returning toward its own usual pace. Both voices might also be tracking the same change in activity.

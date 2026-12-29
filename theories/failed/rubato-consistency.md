@@ -5,6 +5,8 @@
 [replay](../../experiments/README.md#t-34--one-duration-per-call) ·
 [all scores](../../experiments/rubato-consistency/output.txt)
 
+**25 late codas of one tag** · note of 28 December 2026 by @egbred with Claude Code, [#4389](https://github.com/DenisSergeevitch/whales2human/pull/4389). 25 codas that S01 gives to the wearer of `sw14_106a` come after its tag seems to have come off ([list](../../experiments/tag-off/late-codas.md#t-34-the-mean-gain-falls-below-zero)). The onset forecast uses them in two of its four starts of 16 April 2014. Without these two the mean gain is −.0027 (−.0164 to +.0063) on 628 starts, with three of six dates improved, before +.0036 on 630 with four of six. The [plan](../../experiments/rubato-consistency/plan.md) says that a mean of zero or less retires the improvement. This is a rerun after the scores, not the planned test, and the plan allows no other filters. One start (line 3230) turns the sign, and without the whole date the plan says inconclusive as before: the other five dates give +.0035 on average, three of them improved. The status is left to its owner, and text and numbers of this page are unchanged.
+
 **Inconclusive on real calls.** At the first marked click of a new series,
 adding the preceding other voice's duration improved predictions on four
 of six dates. The plan required five. The same two dates lost at the main

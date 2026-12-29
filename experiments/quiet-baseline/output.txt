@@ -1,0 +1,55 @@
+2022 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2023 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2024 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+weeks shared across splits 0
+2022 cases 591 screen [('keep', 509), ('no-pair', 49), ('none', 33)] weeks 30 dates 97 onsets 224 targets 22259
+2023 cases 559 screen [('keep', 475), ('no-pair', 57), ('none', 27)] weeks 24 dates 63 onsets 172 targets 19820
+2024 cases 456 screen [('keep', 397), ('no-pair', 44), ('none', 15)] weeks 23 dates 63 onsets 150 targets 16993
+2022 ratios last / earlier (%) original, retained, quiet -6.556249 -5.699270 -5.636009 -8.029001 -4.507112 -6.097958
+2023 ratios last / earlier (%) original, retained, quiet -0.205341 -5.152256 -3.384503 -6.995870 -3.476919 -7.419603
+2024 ratios last / earlier (%) original, retained, quiet -14.412642 -1.900341 -12.253301 1.255656 -12.626821 0.307226
+test ratios last / earlier (%) original, retained, quiet -10.286065 -3.991450 -8.802516 -3.984069 -8.369836 -3.249356
+2023 coefficients L E 0.242362 0.094333
+order learned last earlier neither
+2022 509 weeks 30
+control MSE 241.681244 368.117632 481.472265 255.249347
+signed control residual -0.016707 0.013626 -0.026308 -0.026425
+onset ratio (%) -6.357373 -4.447679 -6.052778 -7.078781 per second -0.028096 -0.019264 -0.026663 -0.031527
+negative individual expectations 24 146 149 0
+2024-25 397 weeks 23
+control MSE 285.946886 411.491380 517.366385 305.129703
+signed control residual 0.028862 0.089186 0.050551 0.003736
+onset ratio (%) -4.059835 -12.655267 0.298046 -1.115273 per second -0.019266 -0.065966 0.001353 -0.005135
+negative individual expectations 22 103 118 0
+without another bout 866 weeks 53
+control MSE 264.883077 393.834122 507.795571 280.559454
+signed control residual 0.007618 0.054461 0.016249 -0.010726
+onset ratio (%) -5.065984 -8.151321 -2.597998 -4.235673 per second -0.023268 -0.038696 -0.011630 -0.019286
+negative individual expectations 43 237 258 0
+combined 906 weeks 53
+control MSE 261.077999 387.123568 497.200704 277.106413
+signed control residual 0.003261 0.046735 0.007371 -0.013209
+onset ratio (%) -5.310189 -8.421689 -3.222900 -4.416758 per second -0.024227 -0.039728 -0.014387 -0.019962
+negative individual expectations 46 249 267 0
+cue count outside own coordinate ranges / missing own state 176 93
+state / cues / control cases / MSE / signed residual
+both zero 328 752 190.842552 255.392673 276.910840 210.650032 / 0.998818 6.408899 6.384756 -1.743924
+low fall 214 827 223.819546 316.802061 465.736452 248.617136 / 0.086328 6.458413 -6.474033 -1.308946
+low equal 17 241 200.700729 222.193947 282.709311 239.506014 / 1.113168 4.963066 4.988204 -0.844629
+low rise 69 745 270.623032 332.672567 434.324078 286.851728 / 3.392043 6.731007 10.047762 1.225473
+high fall 85 591 293.920047 414.918586 1228.266186 293.945134 / -3.721485 -7.702287 -23.355695 0.525372
+high equal 1 158 336.357020 567.078387 551.495492 339.638650 / -2.616984 -8.625690 -8.509898 0.416590
+high rise 192 773 316.941116 709.077791 477.890460 332.495719 / -1.028960 -13.875955 3.677717 2.995784
+weighted by cue state 241.446906 386.616155 465.759234 259.741503 / 0.091124 0.778728 0.219900 -0.178432
+bootstrap attempted / full rank / finite 9999 9999 9999
+weights 95% lower / upper 0.185160 0.046808 0.308953 0.142235
+control MSE saving %, versus last, earlier, neither 32.559518 47.490421 5.784209
+absolute saving 95% lower / upper 111.035412 183.831684 5.965897 / 140.982031 305.238497 28.924968
+change in % 95% lower / upper -15.416593 -20.286878 -15.132947 -15.012200 / 4.330552 4.055449 7.953053 6.423800
+learned minus fixed 95% lower / upper -4.979906 -10.419595 -4.762937 / 10.210368 6.164038 2.370202
+clicks/s 95% lower / upper -0.069678 -0.104592 -0.070694 -0.066948 / 0.020110 0.017497 0.034142 0.029733
+learned minus fixed 95% lower / upper -0.021661 -0.045824 -0.023296 / 0.058486 0.031054 0.011349
+week deletion saving min / max 123.703232 211.330000 11.082494 / 128.693693 244.619536 16.875889
+week deletion onset % min / max -8.374193 -11.012903 -5.554911 -7.928828 / -4.210800 -6.352992 -1.607214 -2.870317
+week deletion clicks/s min / max -0.037583 -0.050891 -0.024910 -0.035412 / -0.019076 -0.029206 -0.007032 -0.012928
+primary decision supported for control times

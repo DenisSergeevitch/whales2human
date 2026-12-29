@@ -1,0 +1,10 @@
+Share with p <= .05 / with p >= .95 in 400 tables of each kind, %. Last column: p <= .05 in T-1674, 2,000 studies
+                                                            turned        family           all    T-1674
+turn calls inside an exchange, no shift under 30 s        2.8 /  4      1.2 / 35      2.0 / 30        15
+the same, all shifts                                      0.0 /  2      0.2 / 28      0.8 / 26         5
+turn calls inside a date                                  0.5 /  0      0.2 / 10      0.2 / 12         6
+turn lengths inside an exchange                           4.5 / 11     11.2 /  3     15.8 /  4        26
+shuffle lengths inside an exchange                       10.2 / 21     19.8 / 12     32.0 / 12        32
+one score for an exchange, signs flipped                  2.8 /  6      2.8 /  6      6.5 /  4         5
+shuffle lengths inside a date                           100.0 /  0     31.5 / 23     38.8 / 20        34
+shuffle means of exchanges inside a date                100.0 /  0      5.8 /  6      8.5 /  5         6

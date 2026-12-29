@@ -1,0 +1,3 @@
+paired lists 16 unique raw times 736072 ties 0
+Timing and outcomes match on 2047 opportunities
+Independent fit and Brier gain -0.00035463

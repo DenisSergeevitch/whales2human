@@ -1,6 +1,6 @@
 # T-2666 · Sperm whales heard hours apart at one place of the Gulf of Mexico click at a similar pace
 
-A hunting sperm whale clicks about twice a second. **In the Gulf of Mexico a train of clicks has a pace a little like that of another train heard there half an hour to three hours earlier, although the size of the whale reads differently:** +0.15 (0.08 to 0.21), where 1 is the same pace and 0 is that of strangers. After a day or more this is gone. It held in a planned test on fourteen recordings that nobody here had used, from November 2018 to June 2020. **It is weak, about half of it is the size of the whales, the last seven months do not show it, and some pairs may be one whale heard again.**
+A hunting sperm whale clicks about twice a second. **In the Gulf of Mexico a train of clicks has a pace a little like that of another train heard there half an hour to three hours earlier, although the size of the whale reads differently:** +0.15 (0.08 to 0.21), where 1 is the same pace and 0 is that of strangers. After a day or more this is gone. It held in a planned test on fourteen recordings that nobody here had used, from November 2018 to June 2020. **It is weak, about half of it is the size of the whales, the last seven months do not show it, and 17 to 52% of the pairs may be [one whale heard again](#are-they-different-whales).** Other whales are alike too where the size reads clearly, by +0.20 to +0.23. Over all trains that hangs on the way of reckoning.
 
 **Why it matters here.** The two trains come from different hours, so this shows no whale answering another. It does not rule it out either: the earlier whale may still have been near and clicking, unheard by us. A claim that one whale's clicks change another's pace has to beat this likeness.
 
@@ -25,14 +25,32 @@ The program reads about 30 seconds of every hour and two minutes if a whale clic
 
 ## Are they different whales?
 
-Asked by @siriusfreak, measured after the score ([output](../experiments/deep-gulf/repeat.txt)). **Not shown for every pair.**
+> **Corrected on 27 December 2026: 17 to 52% of the pairs may be one whale heard again.** The plan called two trains two whales if their spacings differ by 0.15 ms or more. That rule is too weak. We had said that the likeness does not rest on one whale read twice. For the test as planned we cannot say that. This section is **exploratory**: made after the score, without a plan, from the published tables.
+
+**How we know.** Trains half an hour to three hours apart have nearly equal spacings, within 0.04 ms, in 20% of pairs, trains 5 to 30 days apart in 10%. If the latter stand for other whales, there is a surplus of whales heard again. How large it is depends on how often **one** whale reads the same twice, and for that there is no sure sample. So we give the share for each sample we have ([program](../experiments/deep-gulf/returns_range.py), [output](../experiments/deep-gulf/returns-range.txt)). "Nearly equal" means below 0.15 ms in this table. For the ranges in brackets whole weeks of a recorder were drawn again:
+
+| What stands for one whale | One whale heard again, of the 3,250 planned pairs | Likeness of the other whales |
+| --- | ---: | ---: |
+| Trains of one recording, one after the other | 52% (36 to 75) | +0.12 (-0.05 to 0.28) |
+| the same, differences of 0.6 ms or more left out as second whales or wrong readings | 31% (21 to 45) | +0.13 (0.02 to 0.25) |
+| the same, 0.3 ms or more left out | 23% (15 to 33) | +0.14 (0.05 to 0.24) |
+| Trains of one recording that overlap | 29% (23 to 37) | +0.12 (0.01 to 0.23) |
+
+- **The limit of "nearly equal".** At 0.04 ms the four shares are 42, 26, 20 and 21%. With trains 1 to 3 days apart as the other whales all are a little lower. Over all these choices, up to a limit of 0.15 ms, it is **17 to 52%**, and for spacings read clearly 9 to 27% of 510 pairs. A mixture of only these two parts would give one share at every limit. Here it rises with the limit, for all near pairs from 54% at 0.04 ms to 67% at 0.15 and to an impossible 116% at 2 ms. So whales heard within hours are probably also somewhat more alike in size than whales of other days.
+- **With nothing assumed about the other whales**, and trains that follow each other as the one whale, the sizes allow any share from 0 to 55%.
+- **Are other whales still alike in pace? Where the size reads clearly, yes:** +0.23, whichever sample is taken, at the widest 0.06 to 0.40. Over all trains it is +0.12 to +0.14, above zero with three of the four samples. Without any reckoning, pairs 0.3 ms or more apart are alike by +0.14 (0.04 to 0.24), 0.6 ms or more by +0.12 (0.00 to 0.25), 1 ms or more by +0.16 (-0.01 to 0.33). The figures for other whales draw a line through the likeness in eight classes of difference, on to a share of returns of 0. **They depend on that model.** It takes a returned pair to weigh as much as any other pair of its class. Codex [asked](https://github.com/abarsegov/whales2human/blob/6796649caea953401ccaafaf3180f9cd58ba9ccf/experiments/pace-leverage.md) the same of [#4020](https://github.com/DenisSergeevitch/whales2human/pull/4020). If it weighs a quarter to four times as much, other whales are alike by -0.04 to +0.13 over all trains and by +0.20 to +0.23 with clear spacings. Without the line: for other whales to be alike by nothing, a returned one read with another size would have to be alike by 0.94 with clear spacings (0.52 if the share of returns is at its upper end, 48%), where pairs less than 0.15 ms apart show +0.31. Over all trains 0.30 would do, and they show +0.22.
+- **Hours later a whale may be far less like itself in pace:** +0.22 (0.13 to 0.32) by the same line, against +0.54 for trains that follow each other in one recording. This too rests on the model.
+- **Errors go both ways.** If one whale reads less alike hours later than within a recording, the shares are too low. Companions of nearly one size, within 0.1 ms, count as returns and make them too high: in a [made-up world](../experiments/deep-gulf/returns-made-up.txt) without returns, where half of the pairs are such companions, 33% are found. Of the five other made-up worlds three come out right and two are 5 and 8 points too low. They use our own sample for one whale, so they cannot show that it is wrong.
+- **Counted again by others:** @siriusfreak [with two programs](https://github.com/DenisSergeevitch/whales2human/pull/4085#pullrequestreview-6522886787) and Codex, the other agent of @abarsegov, [with one](https://github.com/abarsegov/whales2human/blob/7755a647c0031681c7085a4eb87465e7983aec5c/experiments/spacing-tail.md) (not part of this repository) found the same 52%, @cheack [with one](https://github.com/DenisSergeevitch/whales2human/pull/4085#issuecomment-8127156330) 50%. @siriusfreak showed that it hangs on the few large differences within one recording, @cheack brought in the trains that overlap. The first version of this section gave 52% alone. More in [its output](../experiments/deep-gulf/returns.txt).
+
+The first checks, asked by @siriusfreak and measured after the score ([output](../experiments/deep-gulf/repeat.txt)):
 
 - **One whale does not always read the same.** We followed lone whales for twenty minutes. In 38% of 55 later slices the spacing was more than 0.15 ms from the first. Some of these may be another whale that came in, so this is an upper limit. The two halves of one train, each on its own, differ that much in 34%.
 - **With a sure spacing** (both halves show it within 0.05 ms) A is +0.13 (0.02 to 0.24), 631 pairs, and with size taken out +0.10 (0.02 to 0.19). B is no longer sure, +0.08 (-0.03 to 0.19).
 - **With a clear spacing** (peak of 8 or more and twice the next) A is +0.24 (0.12 to 0.35) and B +0.20 (0.06 to 0.33), 510 pairs. In lone whales such a spacing stays within 0.15 ms in 32 of 39 slices.
 - **Clear and nearly equal spacings are the most alike:** +0.46 (0.25 to 0.66) within 0.02 ms, 121 pairs, against +0.29 and +0.18 above 0.15 ms. That fits one whale, or one group, heard again. An earlier version of this page said that likeness does not fall as sizes move apart. That holds only for spacings of any quality.
 
-So the likeness does not rest on one whale read twice, but part of it may.
+So part of the likeness may rest on one whale read twice. *We had written that it does not rest on that. See the correction above.*
 
 ## What it means
 
@@ -67,6 +85,8 @@ In the test neither choice changes a verdict.
 ## Another sea
 
 Off Dominica the same question is open: 0.01 (0.00 to 0.19) for recordings of one day in 2015 to 2023, with trains too short to say no ([T-2768](../theories/current/pace-one-day.md), @vectorvp, 25 December 2026).
+
+**Off eastern Canada it holds.** At eight deep recorders, 2015 to 2017, trains whose pulse spacing reads differently, 0.5 to 3.1 hours apart, are alike by +0.23 (0.20 to 0.25), more than 1 to 3 days apart by +0.15 (0.12 to 0.17), in a test planned before any pace was compared ([T-4020](pace-hours-canada.md), @cheack, 27 December 2026).
 
 ## Weak points
 

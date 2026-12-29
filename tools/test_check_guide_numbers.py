@@ -131,6 +131,78 @@ WORTH = {"short": {"wrong_page": [4, 12 * 6 + 2 * 5], "slip": [1, 14]},
          "long": {"wrong_page": [11, 12 * 6], "slip": [1, 12]}}
 
 
+# A list of sorted numbers for the made-up guide. Five of its eight missing numbers have a row.
+# The 7 of line 9, the 2 of line 26 and the 808 of line 37 have none. Three rows fit no number:
+# a second row for the one 909, a row for the 87 that is found, and a row for the 7 with other files.
+# The row for another guide is left alone when only this guide is checked.
+HEAD = "guide,number,looked_on,kind,reason\n"
+LISTED = HEAD + """guides/guide.md,34%,guides/pages/study.md,computed,34.25 rounded to a whole number.
+guides/guide.md,88,guides/pages/study.md,unsupported,The page says 87.
+guides/guide.md,41%,guides/pages/study.md,outside,From the run cited on the line.
+guides/guide.md,"87,254",guides/pages/cells.csv,label,Two cells written as one.
+guides/guide.md,909,guides/pages/other.md,elsewhere,On the four hint pages.
+guides/guide.md,909,guides/pages/other.md,elsewhere,The guide has one 909 only.
+guides/guide.md,87,guides/pages/study.md,computed,This number is found.
+guides/guide.md,7,guides/pages/other.md,own,The 7 was looked for on another file.
+guides/draft.md,7,guides/pages/study.md,own,A row of another guide.
+"""
+# A draft with two missing numbers, no broken link, and a number it holds twice.
+DRAFT = "[T-1](pages/study.md) found 87 of 254 pairs in 7 hours, 88 in all and 88 again.\n"
+DRAFT_ROWS = HEAD + """guides/draft.md,7,guides/pages/study.md,own,The draft's own count.
+guides/draft.md,88,guides/pages/study.md,unsupported,The page says 87.
+guides/draft.md,88,guides/pages/study.md,unsettled,The second 88 of the line.
+guides/draft.md,254,guides/pages/study.md,computed,This number is found.
+"""
+# Two rows that fit nothing, on lines 3 and 5 of the file, each after an empty line.
+SPACED_ROWS = HEAD + "\nguides/draft.md,254,guides/pages/study.md,own,Found.\n\nguides/draft.md,87,guides/pages/study.md,own,Found.\n"
+# A line with two linked files, a minus sign as guides write it, and five numbers that no file holds.
+TWO = "[a](pages/study.md) and [b](pages/other.md) say 5150 and \u22123.\n"
+MANY = "[a](pages/study.md) says 5150, 5151, 5152, 5153 and 5154.\n"
+TWO_FILES = "guides/pages/study.md, guides/pages/other.md"
+# Rows that fit the two numbers: the files in another order, the minus sign as the guide has it,
+# a byte order mark at the start and Windows line ends.
+TWO_ROWS = "\ufeff" + HEAD.replace("\n", "\r\n") + (
+    'guides/two.md,5150,"guides/pages/other.md, guides/pages/study.md",own,Its own count.\r\n'
+    f'guides/two.md,\u22123,"{TWO_FILES}",own,Its own count.\r\n')
+# Rows that must not fit: fewer files, more files, another sign, a percent sign, another guide.
+NEAR_ROWS = HEAD + f"""guides/two.md,5150,guides/pages/study.md,own,One file of the two.
+guides/two.md,5150,"{TWO_FILES}, guides/pages/h1.md",own,A third file.
+guides/two.md,+5150,"{TWO_FILES}",own,Another sign.
+guides/two.md,5150%,"{TWO_FILES}",own,A percent sign.
+guides/two.md,3,"{TWO_FILES}",own,No minus sign.
+guides/many.md,5150,"{TWO_FILES}",own,Another guide.
+guides/gone.md,5150,"{TWO_FILES}",own,A guide that is no file.
+"""
+# Every character at which str.splitlines(), and so the runner, begins a new line.
+BREAKS = "\n\r\v\f\x1c\x1d\x1e\x85\u2028\u2029"
+# Lists that cannot be read as one, each with a word of the message that names the fault.
+BAD_LISTS = {
+    **{f"break-{ord(mark):04x}.csv": (HEAD + f'guides/draft.md,7,guides/pages/study.md,unsupported,"A reason{mark}NOTE: on two lines."\n',
+                                      "row 2: a line break inside a cell") for mark in BREAKS},
+    "break-end.csv": (HEAD + 'guides/draft.md,7,guides/pages/study.md,own,"A reason.\u2028"\n', "row 2: a line break inside a cell"),
+    "latin.csv": ((HEAD + "guides/draft.md,7,guides/pages/study.md,own,The caf\u00e9 count.\n").encode("cp1252"), "cannot be read as a table"),
+    # An empty line is passed over and still counts, so that the row number is the line of the file.
+    "gap.csv": (HEAD + "\nguides/draft.md,7,guides/pages/study.md,own,Good.\n\nguides/draft.md,88,guides/pages/study.md,fine,No such kind.\n", "row 5: kind 'fine'"),
+    "empty.csv": ("", "the first row must be"),
+    "quote.csv": (HEAD + 'guides/draft.md,7,guides/pages/study.md,own,"A quote that is not closed.\nguides/draft.md,88,guides/pages/study.md,own,Lost.\n', "cannot be read as a table"),
+    "dot.csv": (HEAD + "./guides/draft.md,7,guides/pages/study.md,own,Another spelling.\n", "is not the plain path"),
+    "out.csv": (HEAD + "../outside.md,8,guides/pages/study.md,own,Outside the repository.\n", "is not the plain path"),
+    "picture.csv": (HEAD + "guides/pages/chart.png,8,guides/pages/study.md,own,No page.\n", "is not the plain path"),
+    "head.csv": ("guide,number,files,kind,reason\n", "the first row must be"),
+    "kind.csv": (HEAD + "guides/draft.md,7,guides/pages/study.md,fine,No such kind.\n", "row 2: kind 'fine'"),
+    "two.csv": (HEAD + "guides/draft.md,7 of 9,guides/pages/study.md,own,Two numbers.\n", "is not one number"),
+    "word.csv": (HEAD + "guides/draft.md,seven,guides/pages/study.md,own,No number.\n", "is not one number"),
+    "hours.csv": (HEAD + "guides/draft.md,7 hours,guides/pages/study.md,own,A number and a word.\n", "is not one number"),
+    "cells.csv": (HEAD + "guides/draft.md,7,guides/pages/study.md,own\n", "row 2: 4 cells, not 5"),
+    "reason.csv": (HEAD + "guides/draft.md,7,guides/pages/study.md,own,\n", "row 2: no reason"),
+}
+# A small repository whose index links one guide. The list names a second guide and one that is gone.
+MINI_ROWS = HEAD + """theories/current/one.md,5,theories/current/study.md,own,Its own count.
+theories/current/extra.md,9,theories/current/study.md,word,The page says nine.
+theories/current/gone.md,3,theories/current/study.md,own,This guide was removed.
+"""
+
+
 def build(root: Path) -> Path:
     pages = root / "guides" / "pages"
     pages.mkdir(parents=True)
@@ -229,6 +301,21 @@ def main() -> None:
         index(top / "no-heading", "# Index\n\n| [a](one-summary.md) |\n")
         elsewhere = top / "cwd"  # the commands run here, so a file written beside them would show
         elsewhere.mkdir()
+        (root / "guides" / "draft.md").write_text(DRAFT, encoding="utf-8")
+        (root / "guides" / "two.md").write_text(TWO, encoding="utf-8")
+        (root / "guides" / "many.md").write_text(MANY, encoding="utf-8")
+        lists = top / "lists"
+        lists.mkdir()
+        for name, text in {"listed.csv": LISTED, "draft.csv": DRAFT_ROWS, "none.csv": HEAD, "pair.csv": TWO_ROWS, "near.csv": NEAR_ROWS, "spaced.csv": SPACED_ROWS,
+                           **{name: text for name, (text, _) in BAD_LISTS.items()}}.items():
+            (lists / name).write_bytes(text if isinstance(text, bytes) else text.encode("utf-8"))
+        mini = top / "mini"
+        index(mini, f"# Index\n\n{cgn.INDEX_HEADING}\n\n| Question | Read first |\n| --- | --- |\n| One | [a](one.md) |\n")
+        (mini / "theories" / "current" / "study.md").write_text("# A study\n\n87 pairs, nine of them twice.\n", encoding="utf-8")
+        (mini / "theories" / "current" / "one.md").write_text("[s](study.md) found 87 and 5.\n", encoding="utf-8")
+        (mini / "theories" / "current" / "extra.md").write_text("[s](study.md) has 9.\n", encoding="utf-8")
+        (mini / cgn.ACCEPTED).parent.mkdir()
+        (mini / cgn.ACCEPTED).write_text(MINI_ROWS, encoding="utf-8")
         before = snapshot(top)
 
         sources = cgn.Sources(root)
@@ -315,7 +402,132 @@ def main() -> None:
             refused = run("--strict", at=top / name)
             assert refused.returncode == 2 and said in refused.stderr and "pages," not in refused.stdout, (name, refused)
 
-        # 9. Nothing was written, changed or removed: every file and folder is as before the runs.
+        # 9. The list of sorted numbers. A row fits a number of the same guide, written the same,
+        #    that was looked for on the same files. Each row is used once.
+        rows = cgn.load_accepted(lists / "listed.csv", "listed.csv")
+        assert [(r["row"], r["number"], r["kind"]) for r in rows[:4]] == [(2, "34%", "computed"), (3, "88", "unsupported"), (4, "41%", "outside"), (5, "87,254", "label")], rows[:4]
+        again = cgn.check_page(guide, cgn.Sources(root))
+        cgn.sort_missing([again], rows)
+        took = {(f["line"], f["text"]): f["row"] and f["row"]["row"] for f in again["findings"] if f["kind"] == "missing"}
+        assert took == {(8, "34%"): 2, (9, "88"): 3, (9, "7"): None, (20, "41%"): 4, (25, "87,254"): 5, (26, "2"): None,
+                        (37, "909"): 6, (37, "808"): None}, took
+        assert [r["row"] for r in rows if not r["used"]] == [7, 8, 9, 10]
+        # With the list a new number or a broken link gives exit 1. The guide has three of each.
+        listed = run(str(guide), "--accepted", "--list", str(lists / "listed.csv"))
+        assert listed.returncode == 1, listed.stdout + listed.stderr
+        assert "8 numbers not found: 5 on the list (1 computed, 1 elsewhere, 1 outside, 1 label, 1 unsupported), 3 not on it" in listed.stdout, listed.stdout
+        assert "24 links to files and folders here: 3 do not lead where they say" in listed.stdout, listed.stdout
+        assert "line 9: 7 not on guides/pages/study.md: not on the list" in listed.stdout, listed.stdout
+        assert "line 37: 808 not on guides/pages/other.md  (but on guides/pages/h1.md, linked on line 36; guides/pages/h4.md, linked on line 36): not on the list" in listed.stdout
+        assert "line 10: link pages/other.md#no-such-heading: no heading #no-such-heading" in listed.stdout, listed.stdout
+        # A number sorted as unsupported is on the list and is printed on every run, with its reason.
+        assert "line 9: 88 not on guides/pages/study.md: unsupported, row 3 of the list. The page says 87." in listed.stdout, listed.stdout
+        # The other sorted numbers are printed only with --all.
+        assert "34%" not in listed.stdout and "41%" not in listed.stdout, listed.stdout
+        everything = run(str(guide), "--accepted", "--all", "--list", str(lists / "listed.csv")).stdout
+        assert "line 8: 34% not on guides/pages/study.md: computed, row 2 of the list. 34.25 rounded to a whole number." in everything, everything
+        # Rows that fit no number are named, so that the list does not keep them. The row of another guide is left alone.
+        assert "listed.csv\n  8 rows for these pages: 5 fit a number that is not found, 3 fit none" in listed.stdout, listed.stdout
+        # Each says why: another row has the number, it is not missing, or it is missing on other files.
+        for said in ("row 7: guides/guide.md: 909 not on guides/pages/other.md (elsewhere): each such number that is missing there has another row",
+                     "row 8: guides/guide.md: 87 not on guides/pages/study.md (computed): no such number is missing there now",
+                     "row 9: guides/guide.md: 7 not on guides/pages/other.md (own): on line 9 it is missing on other files, guides/pages/study.md: correct looked_on"):
+            assert said in listed.stdout, listed.stdout
+        assert "row 10" not in listed.stdout, listed.stdout
+        assert ("1 pages: 3 links that do not lead where they say, 3 numbers not found and not on the list, "
+                "1 on the list as unsupported or unsettled, 3 rows of the list that fit no number.") in listed.stdout, listed.stdout
+        assert "NOTE" not in listed.stdout
+        # --note-numbers lets numbers pass, not a broken link.
+        assert run(str(guide), "--accepted", "--note-numbers", "--list", str(lists / "listed.csv")).returncode == 1
+        # The draft has no broken link. Without rows its three numbers are new: exit 1, or 0 and a note.
+        draft = str(root / "guides" / "draft.md")
+        fresh = run(draft, "--accepted", "--list", str(lists / "none.csv"))
+        assert fresh.returncode == 1 and "3 numbers not found: 0 on the list, 3 not on it" in fresh.stdout, fresh.stdout + fresh.stderr
+        noted = run(draft, "--accepted", "--note-numbers", "--list", str(lists / "none.csv"))
+        assert noted.returncode == 0, noted.stdout + noted.stderr
+        assert ("NOTE: 3 numbers of the question guides are not found on a linked file and not on none.csv: "
+                "guides/draft.md line 1: 7; guides/draft.md line 1: 88; guides/draft.md line 1: 88. No fault by itself") in noted.stdout, noted.stdout
+        # With its rows the draft passes. A number held twice takes two rows. Open kinds and a row
+        # that fits nothing do not fail the run: they are printed, and noted with --note-numbers.
+        sorted_ = run(draft, "--accepted", "--list", str(lists / "draft.csv"))
+        assert sorted_.returncode == 0, sorted_.stdout + sorted_.stderr
+        assert "3 numbers not found: 3 on the list (1 own, 1 unsupported, 1 unsettled), 0 not on it" in sorted_.stdout, sorted_.stdout
+        assert "line 1: 88 not on guides/pages/study.md: unsettled, row 4 of the list. The second 88 of the line." in sorted_.stdout, sorted_.stdout
+        assert "row 5: guides/draft.md: 254 not on guides/pages/study.md (computed): no such number is missing there now" in sorted_.stdout
+        assert "0 numbers not found and not on the list, 2 on the list as unsupported or unsettled, 1 rows of the list that fit no number." in sorted_.stdout
+        notes = [line for line in run(draft, "--accepted", "--note-numbers", "--list", str(lists / "draft.csv")).stdout.splitlines() if line.startswith("NOTE: ")]
+        assert len(notes) == 2, notes
+        assert ("2 numbers of the question guides are on draft.csv as unsupported or unsettled: "
+                "guides/draft.md line 1: 88; guides/draft.md line 1: 88. See ") in notes[0], notes
+        assert "1 rows of draft.csv fit no number that is missing now: row 5, 254 of guides/draft.md. See " in notes[1], notes
+        # Empty lines in a list that can be read: they are passed over, and the row number is the line of the file.
+        spaced = run(draft, "--accepted", "--list", str(lists / "spaced.csv"))
+        assert spaced.returncode == 1 and "row 3: guides/draft.md: 254 not on" in spaced.stdout and "row 5: guides/draft.md: 87 not on" in spaced.stdout, spaced.stdout + spaced.stderr
+        # A line with two files: their order in the row does not count, and a minus sign is read as the guide's.
+        # A byte order mark and Windows line ends are read. A page named twice is checked once.
+        two = str(root / "guides" / "two.md")
+        both = run(two, two, "--accepted", "--list", str(lists / "pair.csv"))
+        assert both.returncode == 0 and "2 numbers not found: 2 on the list (2 own), 0 not on it" in both.stdout, both.stdout + both.stderr
+        assert "1 pages: " in both.stdout and "2 rows for these pages: 2 fit a number that is not found, 0 fit none" in both.stdout, both.stdout
+        # A row fits only with the same files, the same sign and the same guide. Seven rows that are near fit nothing.
+        # The row of another guide is left alone. The row of a guide that is no file is named also when pages are given.
+        near = run(two, "--accepted", "--list", str(lists / "near.csv"))
+        assert near.returncode == 1 and "2 numbers not found: 0 on the list, 2 not on it" in near.stdout, near.stdout + near.stderr
+        assert "6 rows for these pages: 0 fit a number that is not found, 6 fit none" in near.stdout, near.stdout
+        assert "row 7:" not in near.stdout and "row 8: guides/gone.md: 5150 not on" in near.stdout and "the guide is no file here" in near.stdout, near.stdout
+        # More than three new numbers: the note names three and says how many are left out.
+        crowd = run(str(root / "guides" / "many.md"), "--accepted", "--note-numbers", "--list", str(lists / "none.csv"))
+        assert crowd.returncode == 0 and "guides/many.md line 1: 5152 and 2 more. No fault by itself" in crowd.stdout, crowd.stdout
+        # A page with nothing missing passes with any list.
+        assert run(str(root / "guides" / "clean.md"), "--accepted", "--list", str(lists / "listed.csv")).returncode == 0
+        # Without pages: the pages of the index and the guides that the list names. The list is found
+        # at its place under the root. The rows of a guide that is no file fit nothing.
+        whole = run("--accepted", at=mini)
+        assert whole.returncode == 0, whole.stdout + whole.stderr
+        assert whole.stdout.startswith("theories/current/one.md\n") and "\ntheories/current/extra.md\n" in whole.stdout, whole.stdout
+        assert f"{cgn.ACCEPTED}\n  3 rows for these pages: 2 fit a number that is not found, 1 fit none" in whole.stdout, whole.stdout
+        assert "row 4: theories/current/gone.md: 3 not on theories/current/study.md (own): the guide is no file here" in whole.stdout, whole.stdout
+        assert "2 pages: 0 links that do not lead where they say, 0 numbers not found and not on the list" in whole.stdout, whole.stdout
+        # A list that cannot be read as one stops the tool with exit 2, and so does a list that is no file.
+        for name, (_, said) in BAD_LISTS.items():
+            refused = run(draft, "--accepted", "--list", str(lists / name))
+            assert refused.returncode == 2 and said in refused.stderr and "pages" not in refused.stdout, (name, refused)
+        absent = run(draft, "--accepted", "--list", str(lists / "nothing.csv"))
+        assert absent.returncode == 2 and "no such list" in absent.stderr, absent
+        # --strict knows no list, and the two switches of the list need --accepted.
+        assert run(draft, "--accepted", "--strict", "--list", str(lists / "draft.csv")).returncode == 2
+        assert run(draft, "--note-numbers").returncode == 2 and run(draft, "--list", str(lists / "none.csv")).returncode == 2
+        # Without --accepted nothing changed: the draft is reported as before.
+        before_list = run(draft)
+        assert before_list.returncode == 0 and "1 pages, 3 numbers or links to look at by hand." in before_list.stdout, before_list.stdout
+
+        # A link is followed to its file, so the report names the file. A line break in that name stays
+        # inside the line: it cannot make a line of its own that passes for a note of the tool.
+        with tempfile.TemporaryDirectory() as odd, tempfile.TemporaryDirectory() as far:
+            place = Path(odd).resolve()
+            (place / "a\nNOTE: forged\u2028NOTE: too.md").write_text("Nothing here.\n", encoding="utf-8")
+            (place / "alias.md").symlink_to("a\nNOTE: forged\u2028NOTE: too.md")
+            (place / "guide.md").write_text("It was 5153 in [the study](alias.md).\n", encoding="utf-8")
+            forged = run(str(place / "guide.md"), "--root", str(place), "--accepted", "--note-numbers", "--list", str(lists / "none.csv"))
+            assert forged.returncode == 0 and "5153 not on a\\nNOTE: forged\\u2028NOTE: too.md: not on the list" in forged.stdout, forged.stdout + forged.stderr
+            assert [line[:15] for line in forged.stdout.splitlines() if line.startswith("NOTE: ")] == ["NOTE: 1 numbers"], forged.stdout
+            # The same for the list itself, read from its own place as the runner does it, inside the
+            # root and outside. The number is on the list, so a run without a forged name leaves no note.
+            row = "guide,number,looked_on,kind,reason\nguide.md,5153,note.md,own,Made up.\n"
+            (place / "note.md").write_text("Nothing here.\n", encoding="utf-8")
+            (place / "guide.md").write_text("It was 5153 in [the study](note.md).\n", encoding="utf-8")
+            (place / "tools").mkdir()
+            own = place / cgn.ACCEPTED
+            for target in (place / "tools" / "b\nNOTE: forged.csv", Path(far).resolve() / "c\nNOTE: forged.csv"):
+                target.write_text(row, encoding="utf-8")
+                own.unlink(missing_ok=True)
+                own.symlink_to(target)
+                listed = run(str(place / "guide.md"), "--root", str(place), "--accepted", "--note-numbers")
+                assert listed.returncode == 0 and "1 rows for these pages: 1 fit" in listed.stdout, listed.stdout + listed.stderr
+                assert f"{target.name[0]}\\nNOTE: forged.csv\n" in listed.stdout, listed.stdout
+                assert not [line for line in listed.stdout.splitlines() if line.startswith("NOTE: ")], listed.stdout
+
+        # 10. Nothing was written, changed or removed: every file and folder is as before the runs.
         assert snapshot(top) == before, sorted(set(snapshot(top)) ^ set(before))
 
     print("All check_guide_numbers tests passed.")

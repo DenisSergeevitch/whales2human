@@ -1,0 +1,30 @@
+4 errors in billionths <= 28307 467378102 separates all thresholds 1 to 1
+6 errors in billionths <= 11724 116488335 separates all thresholds 1 to 4
+7 errors in billionths <= 41320 17226973 separates all thresholds 1 to 22
+8 errors in billionths <= 109968 2173029 separates all thresholds 1 to 77
+9 errors in billionths <= 10355 3880875 separates all thresholds 1 to 121
+10 errors in billionths <= 25816 489451 separates all thresholds 1 to 905
+11 errors in billionths <= 56513 56513 separates all thresholds 1 to 3109
+k 9 constraints 9 unresolved thresholds 168 through 905
+k 7 constraints 7 unresolved thresholds 26 through 1602
+k 8 constraints 8 unresolved thresholds 80 through 80
+k 10 constraints 5 unresolved thresholds 1016 through 2094
+k 3 exact integer example, threshold 1
+k 5 constraints 5 unresolved thresholds 2 through 646
+k 6 constraints 6 unresolved thresholds 5 through 2084
+k 7 constraints 7 unresolved thresholds 23 through 27
+k 8 constraints 8 unresolved thresholds 78 through 87
+k 8 constraints 8 unresolved thresholds 86 through 130
+k 9 constraints 9 unresolved thresholds 122 through 171
+k 10 constraints 10 unresolved thresholds 906 through 906
+k 10 constraints 10 unresolved thresholds 907 through 920
+k 10 constraints 10 unresolved thresholds 921 through 1030
+lower bounds checked for 3109 thresholds
+threshold 218 perfect binary status, necessary independent draws 4175899
+reviews 10 necessary draws 4696239 necessary votes 46962390
+reviews 11 necessary draws 1356467 necessary votes 14921137
+reviews 20 necessary draws 9219 necessary votes 184380
+threshold 322 perfect binary status, necessary independent draws 5950640
+reviews 10 necessary draws 4696243 necessary votes 46962430
+reviews 11 necessary draws 1356475 necessary votes 14921225
+reviews 20 necessary draws 9225 necessary votes 184500

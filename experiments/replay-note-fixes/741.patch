@@ -1,0 +1,9 @@
+--- a/theories/failed/pace-separation.md
++++ b/theories/failed/pace-separation.md
+@@ -97,5 +97,5 @@
+ 
+ On independent pairs, preregister the close-pace subset, account for call
+ type and ignore changes within annotation precision. Related:
+-[T02 length](return-length.md) ([#422](https://github.com/DenisSergeevitch/whales2human/pull/422)),
++[T02 length](https://github.com/DenisSergeevitch/whales2human/blob/12fd7b04d732970d3a446376a7b28d9200ff64b2/theories/failed/return-length.md) ([#422](https://github.com/DenisSergeevitch/whales2human/pull/422)),
+ [#451](https://github.com/DenisSergeevitch/whales2human/pull/451).

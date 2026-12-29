@@ -1,0 +1,18 @@
+anchor calls 4 steps 24 pairs 12 design ranks [1, 2]
+010 voices 0 worlds 16 score -0.99983424 to -0.99983424
+010 voices 1 worlds 64 score -0.49991713 to -0.49991713
+010 voices 2 worlds 96 score -0.00000002 to -0.00000002
+010 voices 3 worlds 64 score +0.49991719 to +0.49991719
+010 voices 4 worlds 16 score +0.99998084 to +0.99998084
+nonzero rejected 16 of 256 tail at four 010 1/81 to 1/81
+all rejected 0 of 256 tail at four 010 1/16 to 1/16
+conditional rejected 0 of 256 tail at four 010 1 to 1
+anchor calls 6 steps 32 pairs 12 design ranks [4]
+010 voices 0 worlds 16 score -0.99797575 to -0.99797575
+010 voices 1 worlds 64 score -0.49911686 to -0.49911686
+010 voices 2 worlds 96 score -0.00213604 to -0.00213604
+010 voices 3 worlds 64 score +0.49461042 to +0.49461042
+010 voices 4 worlds 16 score +0.99899470 to +0.99899470
+nonzero rejected 16 of 256 tail at four 010 1/81 to 1/81
+all rejected 0 of 256 tail at four 010 1/16 to 1/16
+conditional rejected 0 of 256 tail at four 010 1 to 1

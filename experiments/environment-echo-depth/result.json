@@ -1,0 +1,41 @@
+{
+  "flow": {
+    "eligible_hours": 204,
+    "finite_acoustic_hour_bins": 211,
+    "finite_acoustic_rows": 333,
+    "hat_acoustic": 696,
+    "hat_instrument": 2246,
+    "input_acoustic": 1203,
+    "input_instrument": 3977
+  },
+  "season_counts": {
+    "hat17": 92,
+    "hat19": 112
+  },
+  "tests": {
+    "depth125": {
+      "acoustic_mae": 33.73338219320529,
+      "baseline_mae": 34.22068316573521,
+      "gain_ci": [
+        -0.5368946271180864,
+        1.528820164170987
+      ],
+      "gain_pct": 1.4239954537723878,
+      "sham_gain_pct": -0.5020899659624329,
+      "weeks_improved": 29
+    },
+    "depth38": {
+      "acoustic_mae": 19.801194131966902,
+      "baseline_mae": 19.526102318897504,
+      "gain_ci": [
+        -0.7720745049719407,
+        0.1614570793826602
+      ],
+      "gain_pct": -1.4088413989471287,
+      "sham_gain_pct": -1.6751163545709382,
+      "weeks_improved": 30
+    }
+  },
+  "verdict": "NOT_SUPPORTED",
+  "weeks": 56
+}

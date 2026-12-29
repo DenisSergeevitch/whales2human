@@ -1,0 +1,38 @@
+loading
+clocks
+  2014-04-29 sw14_119a->sw14_119b: estimated -1870.161 from 75 matches, published -1870.161
+  2015-03-19 sw15_078a->sw15_078c: estimated -2466.838 from 9 matches, published -2466.838
+  2015-03-31 sw15_090a->sw15_090b: estimated -1449.715 from 176 matches, published -1449.715
+  2015-04-01 sw15_091a->sw15_091b: estimated -2000.202 from 60 matches, published -2000.202
+eligibility
+  2014-04-29 sw14_119a->sw14_119b: focal=59 double=37 wear=0 cover=0 depthnan=0 shallow=3 gap=19 controls=0 scored=0
+  2014-04-29 sw14_119b->sw14_119a: focal=54 double=37 wear=0 cover=0 depthnan=0 shallow=1 gap=16 controls=0 scored=0
+  2015-03-19 sw15_078a->sw15_078c: focal=70 double=0 wear=19 cover=0 depthnan=0 shallow=51 gap=0 controls=0 scored=0
+  2015-03-19 sw15_078c->sw15_078a: focal=22 double=0 wear=0 cover=14 depthnan=0 shallow=5 gap=3 controls=0 scored=0
+  2015-03-31 sw15_090a->sw15_090b: focal=142 double=8 wear=49 cover=0 depthnan=0 shallow=10 gap=74 controls=1 scored=0
+  2015-03-31 sw15_090b->sw15_090a: focal=40 double=8 wear=0 cover=0 depthnan=0 shallow=13 gap=19 controls=0 scored=0
+  2015-04-01 sw15_091a->sw15_091b: focal=56 double=6 wear=5 cover=0 depthnan=0 shallow=15 gap=30 controls=0 scored=0
+  2015-04-01 sw15_091b->sw15_091a: focal=54 double=6 wear=0 cover=0 depthnan=0 shallow=5 gap=32 controls=11 scored=0
+scored cues 0 dates 0 gap>=20 0 floor missed
+primary +nan m
+  shifts 50/999
+  shifts 100/999
+  shifts 150/999
+  shifts 200/999
+  shifts 250/999
+  shifts 300/999
+  shifts 350/999
+  shifts 400/999
+  shifts 450/999
+  shifts 500/999
+  shifts 550/999
+  shifts 600/999
+  shifts 650/999
+  shifts 700/999
+  shifts 750/999
+  shifts 800/999
+  shifts 850/999
+  shifts 900/999
+  shifts 950/999
+shift p 1.0000 (999 of 999 at least as large)
+VERDICT: inconclusive

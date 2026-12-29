@@ -1,0 +1,75 @@
+
+THE COUNT: change of the click pace of the listeners, + is slower
+  after the calls: -0.6% (-1.4% to +0.1%), chance 0.9433; 168 calls in 67 encounters, spread 0.042
+  at the same places half a minute earlier: -0.2% (-0.9% to +0.5%), chance 0.6927; 170 calls in 64 encounters, spread 0.040
+  the first less the second: -0.4% (-1.7% to +0.8%), chance 0.7485
+  there with as many clicks missing as after the calls: -0.3% (-1.0% to +0.5%), chance 0.7680; 165 calls in 62 encounters
+  the first less this: -0.3% (-1.6% to +0.9%), chance 0.6990
+
+IN WORDS: no slowing shown.
+  A slowing by 1.5%, which this count reads as +0.9%, is ruled out here.
+  A slowing by 3%, which this count reads as +1.7%, is ruled out here.
+  Clicks from 1 to 16 s behind over those in the 15 s before, mean ln: -0.015 at the calls, +0.072 half a minute earlier, and +0.009 there with all clicks behind 0.5 dB fainter.
+
+WITHOUT A VOTE
+  listeners at the calls: 370, lost 28%, beyond the cut 38.6%: slower 15.9%, faster 22.7%
+  listeners half a minute earlier: 357, lost 24%, beyond the cut 33.9%: slower 17.6%, faster 16.2%
+  lost after the calls: 35% of 55 listeners below 22 dB, 27% of 315 louder ones
+  lost half a minute earlier: 37% of 49 listeners below 22 dB, 22% of 308 louder ones
+
+without rows: common stretch of the times between alike clicks
+  after the calls: -1.0% (-2.7% to +0.8%), chance 0.8657; 198 calls in 74 encounters, spread 0.105
+  at the same places half a minute earlier: +0.4% (-1.0% to +1.8%), chance 0.2829; 271 calls in 84 encounters, spread 0.118
+  the first less the second: -1.4% (-4.0% to +1.2%), chance 0.8559
+
+calls with fast clicks
+  after the calls: -0.9% (-1.8% to -0.0%), chance 0.9704; 97 calls in 53 encounters, spread 0.042
+  at the same places half a minute earlier: -0.1% (-1.0% to +0.8%), chance 0.6064; 102 calls in 53 encounters, spread 0.039
+  the first less the second: -0.7% (-2.3% to +0.7%), chance 0.8227
+
+slower calls
+  after the calls: -0.3% (-1.3% to +0.9%), chance 0.6933; 71 calls in 41 encounters, spread 0.044
+  at the same places half a minute earlier: -0.3% (-1.2% to +0.7%), chance 0.7075; 68 calls in 40 encounters, spread 0.041
+  the first less the second: -0.0% (-1.6% to +1.7%), chance 0.5059
+
+without encounter 110, the one with the largest sum
+  after the calls: -0.8% (-1.5% to -0.1%), chance 0.9870; 163 calls in 66 encounters, spread 0.042
+  at the same places half a minute earlier: -0.1% (-0.8% to +0.6%), chance 0.6240; 165 calls in 63 encounters, spread 0.040
+  the first less the second: -0.7% (-1.9% to +0.5%), chance 0.8662
+
+without the 5 calls at which T-2886 follows an echo line that is the caller's own
+  after the calls: -0.6% (-1.4% to +0.1%), chance 0.9385; 165 calls in 67 encounters, spread 0.043
+  at the same places half a minute earlier: -0.1% (-0.8% to +0.6%), chance 0.6298; 166 calls in 64 encounters, spread 0.040
+  the first less the second: -0.5% (-1.8% to +0.8%), chance 0.7694
+
+encounters less than 48 h apart at one recorder taken as one
+  after the calls: -0.6% (-1.3% to +0.1%), chance 0.9456; 168 calls in 61 encounters, spread 0.042
+  at the same places half a minute earlier: -0.2% (-0.9% to +0.6%), chance 0.6859; 170 calls in 59 encounters, spread 0.040
+  the first less the second: -0.4% (-1.7% to +0.8%), chance 0.7441
+
+with the cut of T-3198: changes beyond +-0.3 left out, smaller ones in full
+  after the calls: -1.9% (-3.4% to -0.4%), chance 0.9916; 163 calls in 65 encounters, spread 0.091
+  at the same places half a minute earlier: -0.4% (-1.8% to +1.1%), chance 0.7076; 166 calls in 64 encounters, spread 0.086
+  the first less the second: -1.5% (-3.9% to +0.9%), chance 0.8835
+
+only changes within the cut, so without most rows that pass to another whale
+  after the calls: +0.1% (-0.5% to +0.8%), chance 0.3555; 96 calls in 50 encounters, spread 0.031
+  at the same places half a minute earlier: -0.2% (-0.8% to +0.4%), chance 0.7404; 115 calls in 55 encounters, spread 0.028
+  the first less the second: +0.3% (-0.7% to +1.3%), chance 0.2673
+
+calls that follow leave no mark at the places without a call
+  after the calls: -0.6% (-1.4% to +0.1%), chance 0.9433; 168 calls in 67 encounters, spread 0.042
+  at the same places half a minute earlier: -0.2% (-0.8% to +0.6%), chance 0.6735; 170 calls in 64 encounters, spread 0.040
+  the first less the second: -0.5% (-1.7% to +0.8%), chance 0.7587
+  there with as many clicks missing as after the calls: -0.3% (-0.9% to +0.5%), chance 0.7469; 165 calls in 62 encounters
+  the first less this: -0.4% (-1.6% to +0.9%), chance 0.7131
+
+listeners of 22 dB or more only
+  after the calls: -0.4% (-1.2% to +0.4%), chance 0.8273; 148 calls in 64 encounters, spread 0.042
+  at the same places half a minute earlier: -0.1% (-0.8% to +0.6%), chance 0.6392; 154 calls in 61 encounters, spread 0.040
+  the first less the second: -0.3% (-1.6% to +1.0%), chance 0.6485
+
+only the 148 calls that somebody has looked at and kept
+  after the calls: -0.1% (-1.1% to +0.8%), chance 0.5717; 73 calls in 43 encounters, spread 0.044
+  at the same places half a minute earlier: -0.4% (-1.5% to +0.9%), chance 0.7223; 75 calls in 41 encounters, spread 0.042
+  the first less the second: +0.3% (-1.6% to +1.9%), chance 0.3835

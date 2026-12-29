@@ -38,3 +38,5 @@ The primary comparison passed the predeclared rule. Three dates per direction ha
 [Scores](../../experiments/lag-parity/score.txt) · [Independent calculation](../../experiments/lag-parity/check.txt) · [Replay and source terms](../../experiments/lag-parity/README.md) · [Chance guide](chance-summary.md).
 
 The retagged [S19A](../../SOURCES.md#s19a-retagged-deployment) rows of Assayag, Gero, Paradise and Diamant from DSWP and @lemonleks' [pair catalogue](../../tools/coda-pairs.md) concern spent encounters. Shared marks, partial links, changing paths, missed clicks and clock errors remain possible. To distinguish persistent delay levels from start annotation, freeze the models and score both delay definitions on new synchronized tags with independently identified direct arrivals.
+
+[Follow-up on the same targets](../failed/lag-runs.md). Reversing past delays inside recorded runs widened the margin to +.09471 and +.09812 nats while both models lost log density. Check each absolute score as well as the gap on new direct arrivals.

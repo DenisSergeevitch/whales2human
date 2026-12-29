@@ -1,0 +1,22 @@
+    # Frozen Plan: Within-coda final vs. opening IPI ratio ln(IPI_last / IPI_first) in S19A
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Safeguards (`SOURCES.md`):** Keep strictly **one tag view per `Date`** (tag with most rows, tie-broken lexicographically) to avoid `T-3074` dual-tag duplicates. Exclude `65535` IPI filler codes by retaining only finite `IPI1..IPI40` values in `[2.0, 9.0] ms`.
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3635, T-4077, T-4078, T-4114. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (reused `S19A` IPI analysis); does not establish causation or translation.
+    - **Question:** In one-view-per-date `S19A`, for codas with `>= 3` valid IPIs in `[2.0, 9.0] ms` (excluding `65535` filler), does the last valid IPI differ systematically from the first valid IPI (`ln(IPI_last / IPI_first)`) across recording dates?
+    - **Closest prior result & distinction:** Closest prior results are `T-4077` (IPI CV vs. duration), `T-4078` (IPI lag-1 persistence), and `T-4114` (partner IPI vs. response latency). Here we test a distinct IPI coupling on the same 18 `S19A` dates.
+    - **Strongest competing explanation:** Systematic head rotation during a coda shifting off-axis pulse-interval appearance, or reverberation buildup across consecutive clicks.
+    - **Statistic:** Per-date mean of `ln(IPI_last / IPI_first)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All codas with `>= 3` valid IPIs in `[2.0, 9.0] ms` (`>= 6` codas/date).
+- **`G1`**: Restricted to `nClicks == 5`.
+- **`G2`**: Exclude recording `sw061b00`.
+- **`G3`**: Restricted to focal tag wearer (`Focal == 1`).
+- **`G4`**: Require `>= 4` valid IPIs in `[2.0, 9.0] ms`.
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612474` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

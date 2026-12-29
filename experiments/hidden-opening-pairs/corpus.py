@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RATES = {"S04": 60000, "Remote": 96000}
 PINS = {
     "s04_biff.py": "0ed9c3354d0ddb6d7359bc5d4e776a798de44ea8281caf084a098401e3d459b0",
-    "inputs.sha256": "6669ad80142cec467dc2a51f1e66f4121cc177c2f696edfbd5130e50f9fabbbb",
+    "burst_input.py": "6d3024d4c1286accfd717e5d11deb7fa92abad295d91fa4a39c1dba7f4b06c26",
     "may-audio.sha256": "79b905ad4ea01a7eb9f2bc1d3777592b3ef12242848f2f08089458058c8f8a86",
     "paired-opening.sha256": "db6ff83fa584b64b95402599f35b02c0ce2da0d4b20e7f33dbc8251d7760fc7a",
 }
@@ -19,6 +19,9 @@ for name, pin in PINS.items():
     if hashlib.sha256((ROOT / name).read_bytes().replace(b"\r\n", b"\n")).hexdigest() != pin:
         raise ValueError(f"Changed input reader or manifest: {name}")
 read = runpy.run_path(str(ROOT / "s04_biff.py"))["read_first_sheet"]
+# Pin only the 27 May worksheet rows. Other studies can extend inputs.sha256.
+api = runpy.run_path(str(ROOT / "burst_input.py"))
+MAY = api["manifest"]("inputs.sha256", {f"S04/{f}.xls" for f in api["FILES"]}, api["BASE"])
 
 
 def sheets(data, panel):
@@ -26,7 +29,10 @@ def sheets(data, panel):
     names = []
     manifests = ("inputs.sha256", "may-audio.sha256") if panel == "S04" else ("paired-opening.sha256",)
     for file in manifests:
-        for line in (ROOT / file).read_text().splitlines():
+        lines = (ROOT / file).read_text().splitlines()
+        if file == "inputs.sha256":
+            lines = [f"{h}  {name}" for name, h in MAY.items()]
+        for line in lines:
             if not line.strip():
                 continue
             expected, location = line.split()

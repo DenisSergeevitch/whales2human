@@ -1,0 +1,3 @@
+one bin, every pair 0.5, joint sqrt(1/2), decision threshold 0.6
+shared, antipodal and unrestricted motion checked
+random triples 45 independent edge fits 135 all primary widths below 1e-5 1

@@ -1,0 +1,60 @@
+Early channel, phase in samples, peak/mean
+3 -1 13.95
+1 -1 22.79
+4 -1 13.03
+5 -1 17.86
+Block, channel, shift (samples), phase, peak/mean, error, zero-lag error
+31 3 0 -1 11.75 - -
+31 1 0 -1 19.90 0 0
+31 1 -288000 -1 17.42 0 0
+31 1 288000 -1 17.39 0 0
+31 1 288 -289 19.90 -288 -288
+31 4 0 0 11.06 1 1
+31 4 -288000 0 11.09 1 1
+31 4 288000 -1 12.06 0 0
+31 4 288 -288 11.06 -287 -287
+31 5 0 -1 16.16 0 0
+31 5 -288000 -1 13.79 0 0
+31 5 288000 0 13.17 1 1
+31 5 288 -289 16.16 -288 -288
+40 3 0 -1 8.88 - -
+40 1 0 -1 26.91 0 0
+40 1 -288000 0 32.73 1 1
+40 1 288000 -1 27.00 0 0
+40 1 288 -289 26.91 -288 -288
+40 4 0 0 16.16 1 1
+40 4 -288000 0 14.11 1 1
+40 4 288000 0 14.14 1 1
+40 4 288 -288 16.16 -287 -287
+40 5 0 -1 11.50 0 0
+40 5 -288000 0 16.30 1 1
+40 5 288000 -1 11.52 0 0
+40 5 288 -289 11.50 -288 -288
+49 3 0 -1 17.79 - -
+49 1 0 -1 31.21 0 0
+49 1 -288000 0 17.69 1 1
+49 1 288000 -1 32.83 0 0
+49 1 288 -289 31.21 -288 -288
+49 4 0 0 10.11 1 1
+49 4 -288000 0 14.18 1 1
+49 4 288000 -1 12.15 0 0
+49 4 288 -288 10.11 -287 -287
+49 5 0 -1 22.34 0 0
+49 5 -288000 -1 22.34 0 0
+49 5 288000 0 24.12 1 1
+49 5 288 -289 22.34 -288 -288
+Phase 0 by block 3 3 3 total 9 drop one 6 to 6
+Phase -288000 by block 3 3 3 total 9 drop one 6 to 6
+Phase 288000 by block 3 3 3 total 9 drop one 6 to 6
+Phase 288 by block 0 0 0 total 0 drop one 0 to 0
+Zero lag, released by block 3 3 3 total 9 drop one 6 to 6
+Hit both released and -288000 by block 3 3 3 total 9 drop one 6 to 6
+Hit both released and 288000 by block 3 3 3 total 9 drop one 6 to 6
+Misses: second, channel, best cosine for previous, released, next
+31 1 0.117782 0.760989 0.874917
+31 5 0.577441 0.907027 0.909142
+40 1 0.575371 0.407478 0.404033
+Sound ch1 by block 8 8 9 total 25 drop one 16 to 17
+Sound ch4 by block 9 9 9 total 27 drop one 18 to 18
+Sound ch5 by block 8 9 9 total 26 drop one 17 to 18
+Sound pooled by block 25 26 27 total 78 drop one 51 to 53

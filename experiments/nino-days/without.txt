@@ -1,0 +1,8 @@
+Hawaii Sb: 555 of 1869 days, bin 14, deviance 19.6%: enso <0.001 (2.78), sal 0.03 (2.59) | at ENSO -2 over +2: 1.70 (0.67 to 4.32)
+Hawaii St: 1840 of 1869 days, bin 96, deviance 0.0%: nothing
+Hawaii Tt_Pe: 416 of 1869 days, bin 8, deviance 5.4%: pdo 0.1452 (1.67), sal 0.0448 (1.00), ssh 0.0084 (1.00)
+Hawaii Gm: 1277 of 1869 days, bin 14, deviance 23.6%: enso <0.001 (2.72), temp 0.0013 (1.00) | at ENSO -2 over +2: 1.75 (1.00 to 3.08)
+Hawaii Md: 789 of 1869 days, bin 37, deviance 9.4%: enso 0.012 (1.00) | at ENSO -2 over +2: 4.39 (1.38 to 14.00)
+Hawaii Zc: 193 of 1869 days, bin 3, deviance 10.1%: enso <0.001 (2.72), pdo 0.038 (1.93), temp 0.025 (1.00) | at ENSO -2 over +2: 1.41 (0.53 to 3.76)
+Hawaii Ko: 723 of 1869 days, bin 15, deviance 27.1%: enso 0.022 (2.49), pdo <0.001 (2.71), sal 0.024 (1.00) | at ENSO -2 over +2: 0.55 (0.20 to 1.53)
+Hawaii Pc: fewer than 100 days

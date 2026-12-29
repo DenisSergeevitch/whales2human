@@ -1,0 +1,36 @@
+B invalid fit 10
+F cases 103
+F fit loss 1
+F hunters 198
+F outside Sep run 59
+F pair loss 1
+F slots 308
+H cases 105
+H hunters 206
+H outside Sep run 59
+H slots 322
+M cases 103
+M fit loss 1
+M hunters 198
+M outside Sep run 59
+M pair loss 1
+M slots 308
+R assignment loss 21
+R cases 81
+R fit loss 3
+R hunters 138
+R outside Sep run 48
+R slots 220
+detections 1002722
+echo loss 175
+initial tracks 1060
+no descent 305
+no eligible hunter 75
+pace loss 390
+recordings 77
+regular tracks 495
+H runs 18
+F runs 18
+M runs 18
+R runs 16
+Coverage passed

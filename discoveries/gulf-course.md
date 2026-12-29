@@ -14,6 +14,8 @@ Sperm whales that hunt at the same time [tend to swim the same way](shared-cours
 
 > **Tracked again on 2026-12-26, stands.** For some recorders our program had fitted a bent frame of hydrophones. With [the makers' frame](gulf-water.md#with-distances-measured-inside) all 472 pairs inside the Gulf have +0.35 (0.16 to 0.52), before +0.29 (0.14 to 0.42) ([output](../experiments/gulf-water/built-score.txt)). The numbers below are as first scored.
 
+> **A leaning recorder does not explain it, checked on 2026-12-28.** The vertical is found from the horizon only and can be 20 degrees wrong. Bent by so much in six ways, the first test gives [+0.32 to +0.44](../experiments/aeon/inner-bent.txt), and all six intervals stay above 0.
+
 This is a shared situation. **It is no evidence that one whale listens to another.**
 
 Owner @abarsegov, with a Claude Code agent. @siriusfreak recounted the main results from the tables with other code and got the same numbers.

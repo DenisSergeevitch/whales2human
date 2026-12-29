@@ -1,0 +1,121 @@
+W1 row22 flag 0 exact counts 2 1 spans_m 8473.87 719.96 within15 1
+  images -808 3392 range_depth_m 7549.863336 1622.524283
+  images 3392 -808 range_depth_m 8991.073095 902.564373
+  images 5008 -808 range_depth_m 16023.734041 1604.157269
+W1 row38 flag 0 exact counts 2 4 spans_m 11551.58 1089.78 within15 1
+  images -808 3392 range_depth_m 2612.149049 1701.110568
+  images 3392 -808 range_depth_m 3484.023040 794.983215
+  images -3392 3392 range_depth_m 9619.557382 769.275916
+  images -3392 5008 range_depth_m 14163.728380 1707.094613
+  images 5008 -808 range_depth_m 6552.938781 1468.871469
+  images 5008 3392 range_depth_m 10736.489153 617.315417
+W1 row51 flag 0 exact counts 2 3 spans_m 13662.42 1318.49 within15 1
+  images -808 3392 range_depth_m 7005.527246 535.762964
+  images 3392 -808 range_depth_m 5017.735649 1854.256168
+  images -808 5008 range_depth_m 13793.202825 1049.743890
+  images 3392 -3392 range_depth_m 18680.153115 1211.862965
+  images 3392 5008 range_depth_m 9104.634108 1663.838071
+W1 row52 flag 0 exact counts 2 3 spans_m 13483.45 1298.11 within15 1
+  images -808 3392 range_depth_m 6924.738064 548.925144
+  images 3392 -808 range_depth_m 4982.412076 1847.035150
+  images -808 5008 range_depth_m 13588.127966 1071.797204
+  images 3392 -3392 range_depth_m 18465.857866 1190.193037
+  images 3392 5008 range_depth_m 9257.049001 1640.618263
+W1 row54 flag 0 exact counts 2 3 spans_m 13304.17 1267.25 within15 1
+  images -808 3392 range_depth_m 6852.958303 568.747369
+  images 3392 -808 range_depth_m 4967.193555 1835.998609
+  images -808 5008 range_depth_m 13376.726329 1104.584229
+  images 3392 -3392 range_depth_m 18271.359086 1157.748247
+  images 3392 5008 range_depth_m 9571.049782 1603.194342
+W1 row56 flag 0 exact counts 2 4 spans_m 6765.76 1647.82 within15 1
+  images -808 3392 range_depth_m 1528.615522 826.902724
+  images 3392 -808 range_depth_m 729.984273 1688.557083
+  images -808 5008 range_depth_m 3091.692665 1551.822327
+  images 3392 -3392 range_depth_m 4891.658526 658.901483
+  images -3392 5008 range_depth_m 7495.747168 40.740414
+  images 5008 -3392 range_depth_m 7495.747168 1575.259586
+wave 1 all total windows files 6 4
+wave 1 all exact windows files 6 4
+wave 1 all within15 windows files 6 4
+wave 1 flagged total windows files 0 0
+wave 1 flagged exact windows files 0 0
+wave 1 flagged within15 windows files 0 0
+W2 row29 flag 0 exact counts 2 4 spans_m 14328.38 1443.61 within15 1
+  images -808 3392 range_depth_m 7257.743673 454.112986
+  images 3392 -808 range_depth_m 5044.676258 1897.723837
+  images -808 -3392 range_depth_m 17439.238146 1085.648082
+  images -808 5008 range_depth_m 14611.147950 910.002411
+  images 3392 -3392 range_depth_m 19373.053754 1345.783337
+  images 3392 5008 range_depth_m 8040.031171 1783.683689
+W2 row30 flag 0 exact counts 2 4 spans_m 14215.71 1427.82 within15 1
+  images -808 3392 range_depth_m 7210.483673 464.515443
+  images 3392 -808 range_depth_m 5030.023459 1892.333349
+  images -808 -3392 range_depth_m 17894.033387 1146.794771
+  images -808 5008 range_depth_m 14475.385623 928.196393
+  images 3392 -3392 range_depth_m 19245.731510 1328.645877
+  images 3392 5008 range_depth_m 8141.729432 1770.349925
+W2 row47 flag 0 exact counts 2 3 spans_m 12117.02 1682.93 within15 1
+  images -808 3392 range_depth_m 8411.321254 293.259483
+  images 3392 -808 range_depth_m 5558.204198 1976.194030
+  images -808 -3392 range_depth_m 13508.051269 469.637727
+  images -808 5008 range_depth_m 17675.228672 614.063738
+  images 3392 5008 range_depth_m 7206.301302 1941.158242
+W2 row51 flag 0 exact counts 2 3 spans_m 11720.55 1660.84 within15 1
+  images -808 3392 range_depth_m 8194.844110 308.373782
+  images 3392 -808 range_depth_m 5435.432393 1969.212858
+  images -808 -3392 range_depth_m 13590.586339 509.849676
+  images -808 5008 range_depth_m 17155.980048 643.183405
+  images 3392 5008 range_depth_m 7170.896243 1929.427458
+W2 row121 flag 0 exact counts 2 0 spans_m 3239.03 904.97 within15 0
+  images -808 3392 range_depth_m 16991.938557 792.728029
+  images 3392 -808 range_depth_m 13752.904420 1697.695747
+W2 row122 flag 0 exact counts 2 0 spans_m 3243.75 911.10 within15 0
+  images -808 3392 range_depth_m 16912.551860 789.032744
+  images 3392 -808 range_depth_m 13668.803696 1700.134318
+W2 row123 flag 0 exact counts 2 0 spans_m 3175.33 901.29 within15 0
+  images -808 3392 range_depth_m 16710.515216 794.949476
+  images 3392 -808 range_depth_m 13535.188130 1696.237078
+W2 row124 flag 0 exact counts 2 0 spans_m 3175.33 901.29 within15 0
+  images -808 3392 range_depth_m 16710.515216 794.949476
+  images 3392 -808 range_depth_m 13535.188130 1696.237078
+W2 row166 flag 1 exact counts 0 0 spans_m 0.00 0.00 within15 0
+W2 row239 flag 1 exact counts 1 3 spans_m 3674.55 1864.00 within15 1
+  images -808 3392 range_depth_m 742.244630 65.146388
+  images -808 -3392 range_depth_m 1026.248901 77.577002
+  images -808 5008 range_depth_m 3563.856791 217.168598
+  images 3392 -3392 range_depth_m 4416.798018 1929.146277
+W2 row279 flag 1 exact counts 1 3 spans_m 3794.49 1557.50 within15 1
+  images -808 3392 range_depth_m 107.185761 432.947611
+  images -808 5008 range_depth_m 1632.983491 1105.133521
+  images 3392 -3392 range_depth_m 2596.202848 1093.655023
+  images 5008 -3392 range_depth_m 3901.671037 1990.443312
+W2 row367 flag 0 exact counts 2 3 spans_m 13691.99 1272.16 within15 1
+  images -808 3392 range_depth_m 3910.273263 1326.293451
+  images 3392 -808 range_depth_m 3986.942992 1257.183533
+  images -3392 3392 range_depth_m 10796.740719 54.133490
+  images -3392 5008 range_depth_m 17602.266675 877.908621
+  images 5008 -3392 range_depth_m 17602.266675 738.091379
+W2 row374 flag 0 exact counts 2 4 spans_m 10801.81 1898.77 within15 1
+  images -808 3392 range_depth_m 4890.178444 144.828669
+  images 3392 -808 range_depth_m 2803.710224 2043.602875
+  images -808 -3392 range_depth_m 6112.065277 180.149433
+  images -808 5008 range_depth_m 11119.433979 325.770129
+  images 3392 -3392 range_depth_m 13605.521972 1850.318766
+  images 3392 5008 range_depth_m 3219.536764 2036.623362
+W2 row430 flag 0 exact counts 2 2 spans_m 6969.05 1824.97 within15 1
+  images -808 3392 range_depth_m 10141.147102 195.034061
+  images 3392 -808 range_depth_m 6546.424153 2020.007277
+  images -808 -3392 range_depth_m 13515.478754 259.570667
+  images 3392 5008 range_depth_m 7663.997311 2006.827100
+W2 row449 flag 0 exact counts 2 3 spans_m 12166.62 1508.62 within15 1
+  images -808 3392 range_depth_m 8605.159923 410.680923
+  images 3392 -808 range_depth_m 5946.446710 1919.299434
+  images -808 -3392 range_depth_m 18113.065250 861.522039
+  images -808 5008 range_depth_m 17463.434524 830.685646
+  images 3392 5008 range_depth_m 8846.024040 1834.526107
+wave 2 all total windows files 15 10
+wave 2 all exact windows files 10 8
+wave 2 all within15 windows files 10 8
+wave 2 flagged total windows files 3 3
+wave 2 flagged exact windows files 2 2
+wave 2 flagged within15 windows files 2 2

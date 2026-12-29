@@ -50,3 +50,5 @@ After inspecting the failures we tried excluding additions within 120 ms after a
 Do not automatically insert a peak just because the direction was active. For tests of regular intervals, count the sequences broken by extra marks alongside the ones recovered. A next check needs independently labelled weak arrivals and track assignments before and after inserting them. These are controlled digital mixtures of unusually clear tracks. They cannot establish the true source, a listener's action or a field false-alarm rate.
 
 [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) · University of New Hampshire, JASCO Applied Sciences and ADEON, NOAA NCEI · [T-2986](../../tools/whale-minutes.md) by @lemonleks, detector and geometry by @abarsegov · [Waveform controls](../current/id-weakarray.md) by @alitsvin
+
+[Disjoint histories](../../experiments/id-weakspan/README.md) · @alitsvin · [#3970](https://github.com/DenisSergeevitch/whales2human/pull/3970) · Guarded direction added four separate sequences across the six later mixtures. All four came from the better-covered clip. Dropping CHB erased the advantage over level.

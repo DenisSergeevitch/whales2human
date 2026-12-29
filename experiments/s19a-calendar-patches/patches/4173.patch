@@ -1,0 +1,22 @@
+--- a/experiments/s19a-same-vs-cross-caller-ici-last-lag1/check.py
++++ b/experiments/s19a-same-vs-cross-caller-ici-last-lag1/check.py
+@@ -58,6 +58,8 @@
+     with (args.data_dir / "S19A.csv").open("r", encoding="utf-8-sig", newline="") as f:
+         for r in csv.DictReader(f):
+             dt, tag = (r.get("Date") or "").strip(), (r.get("Tag") or "").strip()
++            # S19A uses two month formats on four days (T-2793).
++            dt = dt.replace("-מרץ-", "-03-").replace("-מאי-", "-05-")
+             if not dt or not tag:
+                 continue
+             dtc[dt][tag] += 1
+--- a/experiments/s19a-same-vs-cross-caller-ici-last-lag1/score.py
++++ b/experiments/s19a-same-vs-cross-caller-ici-last-lag1/score.py
+@@ -49,6 +49,8 @@
+     with p.open("r", encoding="utf-8-sig", newline="") as f:
+         for r in csv.DictReader(f):
+             dt, tag = (r.get("Date") or "").strip(), (r.get("Tag") or "").strip()
++            # S19A uses two month formats on four days (T-2793).
++            dt = dt.replace("-מרץ-", "-03-").replace("-מאי-", "-05-")
+             if not dt or not tag:
+                 continue
+             dtc[dt][tag] += 1

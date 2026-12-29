@@ -1,0 +1,6 @@
+Rows of T-3316, whole: W01 is right in 118 of 253, 47%; every tag alike 30% (39 tags)
+Rows of T-3316, as we lay them: W01 is right in 115 of 231, 50%; every tag alike 34% (38 tags)
+S243C, the clicks after the one that ends the wide gap against the nine before them: louder in 64% of 646 rows, 10 dB fainter or more in 6%
+400 made-up tests from practice.csv: THE DIFFERENCE STAYS 352, OPEN 48
+400 made-up tests from fading.csv: OPEN 221, THE DIFFERENCE STAYS 179
+400 made-up tests from drop.csv: THE MICROPHONE CAN MAKE IT 233, OPEN 167

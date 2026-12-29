@@ -1,0 +1,29 @@
+Published tables: 8277 files with directions, 22831 directions, 296.46 credits, factors [0.55243702 0.87442569 0.91705283]
+2022 donor pool dates 201 {'cuts': 8526, 'files': 3654, 'hosts': 36, 'initial': 6368, 'margin': 71, 'marks': 2073672, 'no_credit': 147, 'no_new_A_in_band': 1911, 'no_recent_mark': 1213, 'no_start_match': 55, 'not_isolated': 52, 'not_relisted': 2969, 'published_rows': 439}
+2023 donor pool dates 164 {'cuts': 7070, 'files': 3030, 'hosts': 42, 'initial': 6056, 'margin': 47, 'marks': 2016129, 'no_credit': 111, 'no_new_A_in_band': 1625, 'no_recent_mark': 1224, 'no_start_match': 42, 'not_isolated': 33, 'not_relisted': 2945, 'published_rows': 332}
+2024 donor pool dates 155 {'cuts': 6289, 'files': 2695, 'hosts': 20, 'initial': 4001, 'margin': 49, 'marks': 1479456, 'no_credit': 109, 'no_new_A_in_band': 1027, 'no_recent_mark': 787, 'no_start_match': 40, 'not_isolated': 36, 'not_relisted': 2061, 'published_rows': 298}
+shift |angle| attempts B-listed pair row credit joint
+0 8 196 154 35 105 72 21
+0 13 196 162 144 171 133 124
+0 21 196 196 190 196 196 190
+0 45 196 196 189 196 196 189
+-5 8 196 176 19 146 127 14
+-5 13 196 179 66 180 159 55
+-5 21 196 196 92 196 196 92
+-5 45 196 196 87 196 196 87
+all 80 days 98 hosts 329 196 0.8392857142857143 [0.80392157 0.87359628] undefined 0
+2022 33 days 36 hosts 120 72 0.8333333333333334 [0.78571429 0.87857143] undefined 0
+2023 31 days 42 hosts 140 84 0.8333333333333334 [0.77325581 0.88953488] undefined 0
+2024 16 days 20 hosts 69 40 0.8625 [0.77777778 0.92862103] undefined 0
+omit2023 49 days 56 hosts 189 112 0.84375 [0.80288462 0.88362069] undefined 0
+omit20230807 79 days 94 hosts 313 188 0.8324468085106383 [0.79846733 0.86363636] undefined 0
+all near, middle 319 344
+62 supported dates. Near, hits, controls, hits, expected [139.   0. 143.   0.   0.] omit 20220922 [127.   0. 130.   0.   0.]
+2022 Counter({'placements': 576, 'near': 120, 'middle': 72})
+2023 Counter({'placements': 672, 'near': 140, 'middle': 84})
+2024 Counter({'placements': 320, 'near': 69, 'middle': 40})
+Agreement 663 cases 0 hits, matched Counter({0: 143, 1: 139})
+Window checks Counter({'no_A': 4563, 'windows': 632, 'no_A_hits': 14, 'with_row': 12})
+Pairs [(13, 4466), (21, 2751), (45, 8090), (90, 14374)]
+All mix 0.801094637661078 required 0.8770441594558084
+Separated only mix 0.9140532384955276 required 1.744457758448195

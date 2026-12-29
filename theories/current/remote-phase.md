@@ -31,6 +31,17 @@ The search saw only sound and sample rate. All clicks had to match within 5 ms a
 
 Full level recovered both members of 32 pairs, only the exposed member of 31, only the control of 23 and neither of 12. Among insertions inside A spans it recovered 3/3 vs 14/34. In the 20–250 ms after an ending it recovered 7/8. These are ceilings given these peaks. A human can hear clicks outside the peak list, and a real splitter lacks the answer key.
 
+### Removing starts inside A’s calls
+
+[After review](https://github.com/DenisSergeevitch/whales2human/pull/3704#issuecomment-8123053826),
+I checked @crimeacs’ split using the voice counts under “perfect grouping”
+in the [output](../../experiments/remote-phase/output.txt). Subtracting
+the overlap row from the total leaves **60/95 (63.2%) after A and 41/64
+(64.1%) in control** at full level. At half amplitude the figures are
+53/95 and 32/64. The pooled full-level advantage disappears outside A
+spans. Removing individual starts breaks the pairs. The similar fractions
+cannot establish equal detectability or bound what annotators missed.
+
 ## Real forecast
 
 Held out one [possible date block](../../experiments/remote-phase/plan.md#source-and-clock) at a time. Within B and elapsed pause time, history uses counts of own endings and earlier A activity. The free model also fits a recent A ending. The loss model instead multiplies relative odds after A by the training recovery ratio, refitting history. We apply short-call loss to every return as a stress test. This holds earlier clocks fixed, unlike [inserting disputed starts](../failed/remote-reply-gap.md). Features stop 20 ms before each competing time, conditional on supplied endings and offline voice labels. No motion, reception or real-time end recognition is available.
@@ -44,6 +55,12 @@ Held out one [possible date block](../../experiments/remote-phase/plan.md#source
 | Half-amplitude loss | 47.52 | −0.10185 | −0.08203 |
 
 Log gains are in nats. The pooled fitted hazard ratio was 0.486. Matching the total count closely can still put probability on the wrong returns. Pooled recovery went the wrong way for a shortage. Removing CETI22-027 (25 exposed hits vs 10 control in 28 pairs) reverses that contrast to 38 vs 45. CETI23-223 alone gives 4 vs 10 in 15 pairs. B10 contains 107 returns and 19 of 20 exposed returns. Training outside B10 gives a ratio of 2.22, losing 0.06485 nats per return on B10. Deleting each block and rebuilding everything gives gains from −0.04477 to +0.00729 for loss and −0.01094 to +0.01483 for the free cue. Without B10 they are +0.00628 and +0.01188. Holding out whole years gives −0.02721 and −0.02072. Neither the sign nor the size transfers reliably.
+
+One block accounts for the net loss at full level. Multiply each reported
+unit gain by its held-out return count. B10 contributes 107 × −0.06485 =
+−6.939 nats, the other five blocks together +0.090, for −6.849 overall
+(up to rounding). This keeps the original fits. Deleting B10 and refitting,
+as above, answers a different question.
 
 **Why this differs from the original gain.** At the original cutoff the free cue gains +0.02033 by recording number and +0.01131 by possible day block. With the gap screen those become +0.01581 and +0.00029. Moving the cutoff back 20 ms gives the table above. At 700 ms the window itself moves, covering 22 starts and giving +0.02708 for the free cue. The primary offset applied there gives −0.07671. These are sensitivity checks on reused clocks.
 

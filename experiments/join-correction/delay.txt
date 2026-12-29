@@ -1,0 +1,33 @@
+delay 0 removed A rows 0 events 1308 entries 128542 groups 14 classes [128542] event classes [1308]
+columns [0, 1, 2, 3] coef range -0.13569892889915802 -0.050009722717605856 positive folds 0 of 14 mean log p [-3.9886917399]
+columns [0, 1, 2, 3, 4] coef range 1.0982352616708602 1.1581223268879364 positive folds 14 of 14 mean log p [-3.907434983]
+immediate R 0.08125675689723538
+columns [0, 1, 2, 3, 5] coef range 0.015023319874043022 0.14234570142271946 positive folds 14 of 14 mean log p [-3.9895116033]
+immediate shift -0.0008198634387191582
+columns [0, 1, 2, 3, 6] coef range 0.8778389458456181 0.955213793985369 positive folds 14 of 14 mean log p [-3.928376395]
+immediate any 0.06031534488942102
+columns [0, 1, 2, 3, 7] coef range 1.0866959783975785 1.1487361439282204 positive folds 14 of 14 mean log p [-3.9096341071]
+immediate pooled 0.07905763274373856
+delay 0 removed A rows 154 events 1308 entries 128542 groups 14 classes [128542] event classes [1308]
+columns [0, 1, 2, 3] coef range -0.20274619980076988 -0.09793329471831573 positive folds 0 of 14 mean log p [-3.9896898246]
+columns [0, 1, 2, 3, 4] coef range 0.8543770926806928 0.9053701308614768 positive folds 14 of 14 mean log p [-3.9457080058]
+no shared R 0.04398181889219305
+columns [0, 1, 2, 3, 5] coef range -0.02660195945443243 0.1060779225067187 positive folds 12 of 14 mean log p [-3.9904998195]
+no shared shift -0.0008099948817289899
+columns [0, 1, 2, 3, 6] coef range 0.6227253399830277 0.7060991981767641 positive folds 14 of 14 mean log p [-3.9603879609]
+no shared any 0.02930186373470976
+delay 1 removed A rows 0 events 1308 entries 188894 groups 12 classes [128534  50605   9755] event classes [1304    0    4]
+columns [0, 1, 2, 3] coef range -0.5405467253272385 -0.32882906194458417 positive folds 0 of 12 mean log p [-4.3357723983]
+columns [0, 1, 2, 3, 12] coef range -0.6262629394498751 -0.25252860041795205 positive folds 0 of 12 mean log p [-4.3335347045]
+delayed P versus H 0.002237693842567862
+columns [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] coef range -1.1391791761602357 0.006955451753424212 positive folds 1 of 12 mean log p [-4.3235769719]
+delayed K versus H 0.012195426406295224
+columns [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] coef range -0.19835700190380406 0.01465532008195364 positive folds 1 of 12 mean log p [-4.3236184128]
+delayed versus K P -4.144087202280663e-05
+columns [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13] coef range -0.1432377306012344 -0.04765571148503652 positive folds 0 of 12 mean log p [-4.3240555395]
+delayed versus K D -0.00047856757665957074
+restored rivals [127508  50595   5450]
+columns [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] coef range 0.6899906689382422 1.0149932270378303 positive folds 12 of 12 mean log p [-3.9210449832 -4.5158936854 -3.9286872018 -4.523410736 ]
+columns [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] coef range -1.3118872403706643 -0.767426906570393 positive folds 0 of 12 mean log p [-3.9274412459 -4.4892542596 -3.9365054778 -4.4981479085]
+fixed none, starts, continuations, both 1304 [ 0.0063962626 -0.0266394258  0.0078182761 -0.0252628275]
+omit March 2 scores [ 0.0076954213 -0.0307865923  0.0086943264 -0.0298163176]

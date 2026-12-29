@@ -1,0 +1,14 @@
+64 new pairs, 781300..781363. Each cell: successes/records with false alerts.
+method policy reply gap natural busy busy_null shared_busy quiet echo
+array original 64/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+array wide 64/0 64/0 0/64 63/1 0/0 0/64 0/0 0/0
+array masked 64/0 64/0 0/0 63/1 0/0 0/64 0/0 0/0
+  gap recovery lower=0.927925 natural false upper=0.072075 PASS
+stereo original 64/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+stereo wide 64/0 64/0 0/64 59/1 0/0 0/60 0/0 0/0
+stereo masked 64/0 64/0 0/0 59/1 0/0 0/60 0/0 0/0
+  gap recovery lower=0.927925 natural false upper=0.072075 PASS
+reference original 64/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+reference wide 64/0 64/0 0/64 63/1 0/0 0/64 0/0 0/0
+reference masked 64/0 64/0 0/0 63/1 0/0 0/64 0/0 0/0
+  gap recovery lower=0.927925 natural false upper=0.072075 PASS

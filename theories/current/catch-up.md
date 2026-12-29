@@ -149,6 +149,21 @@ These numbers are his; this PR did not recompute them.
   - the 2018 tags alone give C 0.70 with a wide interval.
 - **Reused data.** sw061b dominates the 2014–2016 tags. The band edges follow T-138's summary of overlapping recordings. Open PRs #901, #929, #949 and #959 score the same 1,193 starts; #888 and #1059 score the 2018 part (234 starts). This is a new test on old data, not a replication, and it moves no progress check: a timing correlation passes no check from the listener stage onward.
 
+## Sharing one start
+
+[Audit by @ormeilu](../../experiments/pause-budget/README.md) · [#4334](https://github.com/DenisSergeevitch/whales2human/pull/4334) · 28 December 2026
+
+Each comparison divides one marked start among eligible pauses. Reducing
+only the weight of early alternatives can give some probability to late
+ones even without changing their weight. Matching the observed early
+deficit this way gives at most **C = 0.419** against **1.248** observed.
+Within the same activity cluster it can pass the 0.5 gate (up to 0.698
+against 0.876 observed). Conversely a late boost alone can remove at
+most 19.75 of the 35.46 missing early starts in the pooled comparison.
+Neither accounts for both totals. This calculation holds the risk sets
+fixed, so it cannot tell a postponed start from an exit. New pairs need
+observed follow-up to a fixed horizon even if both stop calling.
+
 ## Next test
 
 - **Same rule, new encounters.** Freeze these bands, C and the verdict rule for new tag recordings, with the caller check (compared with count-matched random removal; [#1059](https://github.com/DenisSergeevitch/whales2human/pull/1059)) and the previous-gap baseline as co-primary. Give C an interval condition and a rotation p of its own.

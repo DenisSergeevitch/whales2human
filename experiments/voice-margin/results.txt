@@ -1,0 +1,160 @@
+python3 -I score.py S19A.csv
+Binary64
+Rows, all matched 3933 334
+Development microseconds matches no_signatures neither conflict single
+25 176 0 97 8 71
+50 176 0 46 26 104
+75 176 0 27 34 115
+100 176 0 16 34 126
+150 176 0 0 35 141
+200 176 0 0 35 141
+300 176 0 0 35 141
+Selected 25
+Held date matches no_signatures neither conflict single
+1 75 75 0 0 0
+2 13 4 2 0 7
+3 60 0 10 0 50
+Original agree disagree tie distinct nontie calls excerpts 73 4 2 38 4
+Exact decimal
+Rows, all matched 3933 334
+Development microseconds matches no_signatures neither conflict single
+25 176 0 89 8 79
+50 176 0 38 26 112
+75 176 0 21 34 121
+100 176 0 12 34 130
+150 176 0 0 35 141
+200 176 0 0 35 141
+300 176 0 0 35 141
+Selected 25
+Held date matches no_signatures neither conflict single
+1 75 75 0 0 0
+2 13 4 2 0 7
+3 60 0 10 0 50
+Original agree disagree tie distinct nontie calls excerpts 72 4 3 38 4
+All held decisions and times agree after binary64 conversion True
+Exact 100 us ties, classified as positive by binary64 2 1
+Exclude the 59 late marks and repeat exactly
+Rows, all matched 3874 334
+Development microseconds matches no_signatures neither conflict single
+25 176 0 89 8 79
+50 176 0 38 26 112
+75 176 0 21 34 121
+100 176 0 12 34 130
+150 176 0 0 35 141
+200 176 0 0 35 141
+300 176 0 0 35 141
+Selected 25
+Held date matches no_signatures neither conflict single
+1 75 75 0 0 0
+2 13 4 2 0 7
+3 60 0 10 0 50
+Original agree disagree tie distinct nontie calls excerpts 72 4 3 38 4
+All scored groups unchanged True
+
+All calls agrees ties opposes motion+ motion- 57 72 3 4 1 0
+fixed size range, score range, disjoint favorable range, worst fraction 13 13 9 13 13 13 11/13
+fixed free initial, after <=1, calls to erase, score before/at 68 57 8 (5, -3)
+fixed balanced initial, after <=1, calls to erase, score before/at 68 68 8 (13, -3)
+rates size range, score range, disjoint favorable range, worst fraction 13 13 5 13 13 13 9/13
+rates free initial, after <=1, calls to erase, score before/at 59 48 7 (3, -5)
+rates balanced initial, after <=1, calls to erase, score before/at 59 59 8 (5, -10)
+Time 0 us, score range 59 73
+Time 50 us, score range 43 73
+Time 500 us, score range -33 79
+First whole us, score before/at 176 1 0
+Date1 calls agrees ties opposes motion+ motion- 0 0 0 0 0 0
+No initial direction
+Date2 calls agrees ties opposes motion+ motion- 7 0 0 0 0 0
+No initial direction
+Date3 calls agrees ties opposes motion+ motion- 50 72 3 4 1 0
+fixed size range, score range, disjoint favorable range, worst fraction 13 13 9 13 13 13 11/13
+fixed free initial, after <=1, calls to erase, score before/at 68 57 8 (5, -3)
+fixed balanced initial, after <=1, calls to erase, score before/at 68 68 8 (13, -3)
+rates size range, score range, disjoint favorable range, worst fraction 13 13 5 13 13 13 9/13
+rates free initial, after <=1, calls to erase, score before/at 59 48 7 (3, -5)
+rates balanced initial, after <=1, calls to erase, score before/at 59 59 8 (5, -10)
+Time 0 us, score range 59 73
+Time 50 us, score range 43 73
+Time 500 us, score range -33 79
+First whole us, score before/at 176 1 0
+Excerpt1 calls agrees ties opposes motion+ motion- 11 17 1 0 0 0
+fixed size range, score range, disjoint favorable range, worst fraction 2 2 2 2 2 2 1
+fixed free initial, after <=1, calls to erase, score before/at 17 8 2 (8, -1)
+fixed balanced initial, after <=1, calls to erase, score before/at 17 17 2 (17, -1)
+rates size range, score range, disjoint favorable range, worst fraction 2 2 0 2 2 2 1/2
+rates free initial, after <=1, calls to erase, score before/at 12 3 2 (3, -5)
+rates balanced initial, after <=1, calls to erase, score before/at 12 12 2 (12, -3)
+Time 0 us, score range 12 18
+Time 50 us, score range 6 18
+Time 500 us, score range -18 18
+First whole us, score before/at 65 1 0
+Excerpt2 calls agrees ties opposes motion+ motion- 6 6 0 2 0 0
+fixed size range, score range, disjoint favorable range, worst fraction 2 2 0 2 2 2 1/2
+fixed free initial, after <=1, calls to erase, score before/at 4 0 1 (4, 0)
+fixed balanced initial, after <=1, calls to erase, score before/at 4 4 2 (4, -3)
+rates size range, score range, disjoint favorable range, worst fraction 2 2 0 2 2 2 1/2
+rates free initial, after <=1, calls to erase, score before/at 4 -1 1 (4, -1)
+rates balanced initial, after <=1, calls to erase, score before/at 4 4 2 (4, -4)
+Time 0 us, score range 4 4
+Time 50 us, score range 1 4
+Time 500 us, score range -8 8
+First whole us, score before/at 82 1 0
+Excerpt3 calls agrees ties opposes motion+ motion- 9 18 2 0 0 0
+fixed size range, score range, disjoint favorable range, worst fraction 4 4 4 4 4 4 1
+fixed free initial, after <=1, calls to erase, score before/at 18 10 3 (3, -3)
+fixed balanced initial, after <=1, calls to erase, score before/at 18 18 4 (3, -9)
+rates size range, score range, disjoint favorable range, worst fraction 4 4 2 4 4 4 3/4
+rates free initial, after <=1, calls to erase, score before/at 15 7 2 (7, 0)
+rates balanced initial, after <=1, calls to erase, score before/at 15 15 2 (15, 0)
+Time 0 us, score range 15 20
+Time 50 us, score range 10 20
+Time 500 us, score range -20 20
+First whole us, score before/at 111 1 0
+Excerpt4 calls agrees ties opposes motion+ motion- 12 31 0 2 1 0
+fixed size range, score range, disjoint favorable range, worst fraction 5 5 3 5 5 5 4/5
+fixed free initial, after <=1, calls to erase, score before/at 29 18 3 (9, 0)
+fixed balanced initial, after <=1, calls to erase, score before/at 29 29 4 (9, -8)
+rates size range, score range, disjoint favorable range, worst fraction 5 5 3 5 5 5 4/5
+rates free initial, after <=1, calls to erase, score before/at 28 17 3 (6, -3)
+rates balanced initial, after <=1, calls to erase, score before/at 28 28 4 (6, -11)
+Time 0 us, score range 28 31
+Time 50 us, score range 26 31
+Time 500 us, score range 13 33
+First whole us, score before/at 872 1 0
+OmitExcerpt4 calls agrees ties opposes motion+ motion- 45 41 3 2 0 0
+fixed size range, score range, disjoint favorable range, worst fraction 8 8 6 8 8 8 7/8
+fixed free initial, after <=1, calls to erase, score before/at 39 30 5 (5, -3)
+fixed balanced initial, after <=1, calls to erase, score before/at 39 39 6 (5, -10)
+rates size range, score range, disjoint favorable range, worst fraction 8 8 2 8 8 8 5/8
+rates free initial, after <=1, calls to erase, score before/at 31 22 4 (6, -1)
+rates balanced initial, after <=1, calls to erase, score before/at 31 31 6 (1, -13)
+Time 0 us, score range 31 42
+Time 50 us, score range 17 42
+Time 500 us, score range -46 46
+First whole us, score before/at 97 1 0
+OmitDate3 calls agrees ties opposes motion+ motion- 7 0 0 0 0 0
+No initial direction
+
+python3 -I verify.py
+Fixed calls and rates with all edit budgets and matchings 180
+Timing settings with all corners 168
+Insertion widths checked 0 to 2, two-excerpt totals checked
+
+python3 -I coverage.py S19A.csv
+Original exact
+Fixed initial, delete, delete guarded, insert 68 13 None 8
+Rates initial, delete, delete guarded, insert 59 13 13 7
+Joint decisions after screening {'clock': 7, 'retained': 41, 'shared': 4, 'both': 5}
+Screened calls agrees ties opposes motion+ motion- 41 62 3 2 1 0
+fixed size range, score range, disjoint favorable range, worst fraction 12 12 10 12 12 12 11/12
+fixed free initial, after <=1, calls to erase, score before/at 60 50 8 (3, -4)
+fixed balanced initial, after <=1, calls to erase, score before/at 60 60 8 (11, -4)
+rates size range, score range, disjoint favorable range, worst fraction 12 12 6 12 12 12 3/4
+rates free initial, after <=1, calls to erase, score before/at 53 43 7 (2, -5)
+rates balanced initial, after <=1, calls to erase, score before/at 53 53 8 (3, -11)
+Time 0 us, score range 53 65
+Time 50 us, score range 39 65
+Time 500 us, score range -27 67
+First whole us, score before/at 176 1 0
+Fixed initial, delete, delete guarded, insert 60 12 None 8
+Rates initial, delete, delete guarded, insert 53 11 15 7

@@ -46,6 +46,8 @@ A season, a recorder and a deployment are the same thing in these tables. A real
 The last of these has support now: the depths of the recorder of 2018-2019 are under correction, and with the proposed ones its season moves to −0.013 (−0.052 to +0.022). See the next section.
 Without that recorder the two other seasons together give +0.042 (−0.008 to +0.107), on 940 tracks. That interval was added after the score.
 
+**27 December 2026 · [T-3778](../current/track-numbers.md)** reproduced the planned estimate. Applying the later check to the newer releases, 96 of 769 AMAR384 joins have a bearing conflict over 45°. Of these, 25 have a different possible match. The pooled estimate changes little on a fixed subset. For a full update compute pace and depth on the same retracked clicks. The original numbers above refer to the earlier versions.
+
 ## Two corrections that were open at the time
 
 **Found after the score, on 2026-12-25, while this was prepared for publication. No vote.** Both are open pull requests of other contributors. Neither was merged then. Their tables are not copied here. [`after.py`](../../experiments/adeon-updown-pace/after.py) reads them from a folder outside the repository, checks their SHA-256 and runs the rules, constants and seeds of the plan. [Output](../../experiments/adeon-updown-pace/after.txt), [every number](../../experiments/adeon-updown-pace/after.json).

@@ -1,0 +1,11 @@
+{
+  "cases": {
+    "Pacific": 3868,
+    "cross": 276,
+    "same": 281
+  },
+  "count_mass_invariant": true,
+  "exact_case_match": true,
+  "future_target_mutation_context_unchanged": true,
+  "max_held_day_nll_abs_difference": 1.8207657603852567e-14
+}

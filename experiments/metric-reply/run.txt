@@ -1,0 +1,49 @@
+Input, incomplete, missing geometry, candidates 15301 1786 13 336
+Navigation files and matched snapshots 7 273
+Missing navigation 0
+all, direct examples, strict common examples, bearing exclusions 336 267 158 47
+delay thresholds in ms 0 1 5 10 20 40
+allowance 14691000 reverse 0 LP checks 336 witnesses 199
+all consistent 305 pass 199 199 182 173 120 13 strictly_tighter 1 changed 0 0 0 0 0 0
+direct consistent 267 pass 171 171 160 153 105 11 strictly_tighter 1 changed 0 0 0 0 0 0
+common consistent 158 pass 158 158 158 153 105 11 strictly_tighter 1 changed 0 0 0 0 0 0
+excluded consistent 47 pass 47 47 47 47 45 5 strictly_tighter 0 changed 0 0 0 0 0 0
+excluded_delay_0 pass 47 of 47 represented 4 by_date 25 14 7 1 0 0 omit_pass 22 47 omit_total 22 47
+excluded_delay_1 pass 47 of 47 represented 4 by_date 25 14 7 1 0 0 omit_pass 22 47 omit_total 22 47
+excluded_delay_5 pass 47 of 47 represented 4 by_date 25 14 7 1 0 0 omit_pass 22 47 omit_total 22 47
+excluded_delay_10 pass 47 of 47 represented 4 by_date 25 14 7 1 0 0 omit_pass 22 47 omit_total 22 47
+excluded_delay_20 pass 45 of 47 represented 4 by_date 24 14 6 1 0 0 omit_pass 21 45 omit_total 22 47
+excluded_delay_40 pass 5 of 47 represented 2 by_date 4 1 0 0 0 0 omit_pass 1 5 omit_total 22 47
+allowance 14691000 reverse 1 LP checks 336 witnesses 0
+all consistent 305 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+direct consistent 267 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+common consistent 158 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+excluded consistent 47 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+only forward, only reverse, neither, both 199 0 106 0
+allowance 34691000 reverse 0 LP checks 336 witnesses 216
+all consistent 324 pass 216 216 208 196 159 37 strictly_tighter 1 changed 0 0 0 0 1 0
+direct consistent 267 pass 171 171 165 158 128 30 strictly_tighter 1 changed 0 0 0 0 1 0
+common consistent 158 pass 158 158 158 158 128 30 strictly_tighter 1 changed 0 0 0 0 1 0
+excluded consistent 47 pass 47 47 47 47 46 16 strictly_tighter 0 changed 0 0 0 0 0 0
+allowance 34691000 reverse 1 LP checks 336 witnesses 0
+all consistent 324 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+direct consistent 267 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+common consistent 158 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+excluded consistent 47 pass 0 0 0 0 0 0 strictly_tighter 0 changed 0 0 0 0 0 0
+only forward, only reverse, neither, both 216 0 108 0
+caps in metres 500 1000 5000 25000
+free outward min and max in metres 567 568 1225 1226 widest_interval_ticks 1
+free 500 yes no unknown 0 47 0
+free 1000 yes no unknown 33 14 0
+free 5000 yes no unknown 47 0 0
+free 25000 yes no unknown 47 0 0
+reply outward min and max in metres 567 568 1262 1263 widest_interval_ticks 2
+reply 500 yes no unknown 0 47 0
+reply_500 pass 0 of 47 represented 0 by_date 0 0 0 0 0 0 omit_pass 0 0 omit_total 22 47
+reply 1000 yes no unknown 33 14 0
+reply_1000 pass 33 of 47 represented 3 by_date 25 7 1 0 0 0 omit_pass 8 33 omit_total 22 47
+reply 5000 yes no unknown 47 0 0
+reply_5000 pass 47 of 47 represented 4 by_date 25 14 7 1 0 0 omit_pass 22 47 omit_total 22 47
+reply 25000 yes no unknown 47 0 0
+reply_25000 pass 47 of 47 represented 4 by_date 25 14 7 1 0 0 omit_pass 22 47 omit_total 22 47
+strict radius increase 6 increase over 1 m 6 largest outward increase in metres 79 80

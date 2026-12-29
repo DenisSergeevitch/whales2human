@@ -1,5 +1,18 @@
 # T-426 · When a pitch crossing is late, is a stroke missing?
 
+**With repaired posture the majority rule passes by one case.** Both
+signals weaken in 3 of 5 stable late crossings. Line 741 was already
+overdue at the coda end. Leaving it out gives 3 of 4, below the planned
+minimum of five. Matched moments still give too little support to
+identify a missed stroke. See [the audit](../../experiments/posture-audit/)
+and [decision 0605](../../experiments/posture-audit/decisions.csv).
+
+This correction uses @sergey-nechaev’s [S06 reanalysis](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[updated in #3765](https://github.com/DenisSergeevitch/whales2human/pull/3765).
+It reuses the same recordings. The repaired angles are estimates.
+
+## Original analysis with published posture
+
 **The planned majority rule failed by one case. Both signals weakened
 in 4/8 stable late crossings, or 4/7 in a post hoc check excluding a
 crossing already overdue.** This rejection is fragile. On line 741 the

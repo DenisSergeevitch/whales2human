@@ -30,6 +30,15 @@ We wrote the [order test](../experiments/click-imprint/order-plan.md) **after** 
 - **After scoring**, we kept only the direction of the measured magnetic field. It gave 61.60% against 50.44% shifted. Field strength alone gave 50.67% against 50.44%. A rotation in a constant field would preserve strength. A movement of the tag relative to the animal could also rotate the sensor. Neither this check nor [the axis repair](compass-repair.md) can tell what moved.
 - **A much harder choice, also after scoring.** Reverse just two neighbouring gaps at a time, keeping every second click fixed. The typical displacement of the intervening marks was only 7–14 ms across tags. Acceleration gave **52.54% against 50.05%** shifted, 6/9 dates ahead, 47/512 sign flips as good. A gradual change of pace tied to swimming or aiming could help in the full reversal. We have little evidence here for resolving such small local changes at 10–12.5 samples per second.
 
+### Can a change of pace explain the reversal score?
+
+In a [direct comparison](matched-search-rhythm.md) on these same nine
+dates, another train supplied the inner click times. Both candidates
+had the same start, end and average pace in each third. Acceleration
+picked the listed times in 62.54% of choices against 51.71% shifted,
+with a gain on every date. Changes of pace within each third, tag
+motion and vibration remain possible explanations.
+
 ## Does the trace tell us when a train occurred?
 
 We gave the sensor the gap sequence and [341 possible placements](../experiments/click-imprint/README.md#finding-the-time-of-a-train), moving the entire train in steps of 0.1 s over ±17 s. We reused all 2,445 late blocks above. The two-choice score does not imply that we can locate most trains.
@@ -74,6 +83,22 @@ The 078 pair again lacks early calibration for 078b. The later patterns picked 2
 **The hard cases broke the method.** On the nine stretches where the two lists share the same train, [#1338](../theories/current/click-maker.md) assigned seven by the rhythm just outside the train. We agreed on **3/7**, short of six. Both March 2 trains got 061c here and 061b by rhythm. The two assignments have no independent truth labels. See [all nine votes](../experiments/click-imprint/README.md#shared-trains). We cannot use them to repair [the companion-stop test](../theories/current/silence-or-schedule.md).
 
 Finally, applying the order comparison back to those 3,069 blocks **after scoring** gave 66.84% against 49.86% shifted on the listing tag, but only 51.20% against 50.65% on its companion. This asks whether the companion shows the same kind of trace as at its own marks on these clocks. A different response or delay could escape it.
+
+### Matched rhythms on two tags
+
+A reversal can change how a train speeds up. What if both candidates
+have the same average pace in each third? In [#4269](https://github.com/DenisSergeevitch/whales2human/pull/4269)
+@ivanbaluta [exchanged rhythms](../experiments/paired-rhythm/README.md)
+between 1,407 pairs of trains on the same four dates. The listing
+tag picked the original 64.83% of the time against 49.45% shifted.
+The companion gave 50.92% against 50.98%. The difference in gains
+favoured the listing tag on all four dates.
+
+Would this help us pick the listing tag? Using the original train
+alone gave 67.91% on these same blocks. Subtracting the substitute's
+score gave **60.51%**. It fixed 304 mistakes and made 508 new ones.
+These are list entries. The [caller question](../theories/current/click-maker.md#can-a-sensor-trace-check-the-names)
+remains open.
 
 ## Can we tell which tag listed each click?
 

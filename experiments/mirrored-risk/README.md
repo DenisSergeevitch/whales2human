@@ -27,7 +27,7 @@ It imports [T-865's code](../lead_placebo.py) for the synthetic check.
 | Program | Saved output | What to compare |
 |---|---|---|
 | [score.py](score.py) | [result.txt](result.txt) | Original 1.565874, paired 1.539241, swapped 1.000000, full 1.553302 |
-| [check.py](check.py) | [check.txt](check.txt) | 842 pairs, 13 dates, derivative difference 81.552492 and all omission rows to six decimals |
+| [check.py](check.py) | [check.txt](check.txt) | 842 pairs, 13 dates, derivative difference 81.552492 and all omission rows to six decimals, including 78+91 (772 pairs, pooled 1.558995) |
 | [stress.py](stress.py) | [stress.txt](stress.txt) | Four ties. Screened ratios below. Both time orders say directional, both delayed say symmetric. |
 
 The first implementation uses integer ticks of 10⁻²² seconds and
@@ -38,6 +38,15 @@ It imports neither the first implementation nor T-865. A separate
 Codex agent also reconstructed the core from the plans alone,
 matching the paired and full ratios and constrained derivatives
 (+40.776246 and −40.776246). These checks reuse the observations.
+
+### What the second implementation adds
+
+The original result.txt already reports the joint omission of 078 and
+091. The second program now reproduces that row on the same data.
+All 157 blank roles occur on sw133b, which has no labelled rows.
+Removing those blanks after duplicate detection cannot change a risk
+set here. The filter could matter if a tag mixed blank and labelled
+rows. Neither change adds independent observations.
 
 ## Who enters
 

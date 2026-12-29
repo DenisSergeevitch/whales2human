@@ -1,0 +1,45 @@
+Timing errors in ms and substitution fractions, constant then line
+Atlantic pace pairs, tracks 11 20
+Atlantic 2011-10-22 blocks episodes tracks 7 3 20
+quality finite measured 20 rival queries 15
+constant intact correct wrong abstain 6 0 14 among rival queries correct wrong abstain substitute 4 0 11 5
+line intact correct wrong abstain 5 0 15 among rival queries correct wrong abstain substitute 3 0 12 4
+error 0.307917 0.680969
+substitution 0.403846 0.153846
+quality >=2 measured 6 rival queries 2
+constant intact correct wrong abstain 4 0 2 among rival queries correct wrong abstain substitute 0 0 2 1
+line intact correct wrong abstain 4 0 2 among rival queries correct wrong abstain substitute 0 0 2 0
+error 0.090000 0.146688
+substitution 0.500000 0.000000
+fixed measured 20 of 20
+control error 0.000000 0.000000
+moving measured 20 of 20
+control error 0.896273 1.796447
+Pacific pace pairs, tracks 10 12
+Pacific 2008-12-04 blocks episodes tracks 5 1 12
+quality finite measured 12 rival queries 2
+constant intact correct wrong abstain 4 0 8 among rival queries correct wrong abstain substitute 1 0 1 0
+line intact correct wrong abstain 4 0 8 among rival queries correct wrong abstain substitute 1 0 1 0
+error 1.149167 2.994812
+substitution 0.000000 0.000000
+quality >=2 measured 1 rival queries 0
+constant intact correct wrong abstain 1 0 0 among rival queries correct wrong abstain substitute 0 0 0 0
+line intact correct wrong abstain 1 0 0 among rival queries correct wrong abstain substitute 0 0 0 0
+error 0.040000 0.105306
+substitution nan nan
+fixed measured 12 of 12
+control error 0.000000 0.000000
+moving measured 12 of 12
+control error 0.756800 1.709240
+31M and 32M have no verified encounter intervals
+Atlantic other-day rule constant error 0.307917
+Pacific other-day rule constant error 1.149167
+held mean error 0.728542
+No Site M episodes entered. Full and M-overlap-excluded groups coincide.
+finite equal-day errors 0.728542 1.837890
+finite equal-day substitution 0.201923 0.076923
+quality >=2 equal-day errors 0.065000 0.125997
+quality >=2 equal-day substitution nan nan
+fixed equal-day errors 0.000000 0.000000
+moving equal-day errors 0.826537 1.752843
+joint advantage withheld

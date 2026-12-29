@@ -1,0 +1,16 @@
+25d6772626ae6e3a8283007f25af4a09278c174c78335723b3a59870e8ec2fa9  AllSites_HourlyBinaryData.csv
+c8f092fff7d2ae34e042fb5f736ad0e0b1488533e830ba123e054e69f3f61988  pdo.txt
+49721b715122bb81344df09874a755c953528d0eb4ecede91d7a4108720d6cf8  npgo.txt
+1d216454aa58a3c1cc00b94de772393b93fa3d27a1daaf561d98fb191c6d8feb  nino34.txt
+db7771fce626d6b2a32b5beaca5e051f27841b9d569ad069cc8ea2b2572dc624  s007
+e0bada1bababa38283903e4f4d9cdcdeb8aaa183fb71e3a74702a4a5678da765  s008
+68f79e775bc416162bf6ccaf8e300e8473312d42abdbeabf067f802c50aa9afa  s010
+# AllSites_HourlyBinaryData.csv: doi 10.5061/dryad.4tmpg4fg2
+# pdo.txt: https://web.archive.org/web/20230906171301id_/https://psl.noaa.gov/data/correlation/pdo.data
+# npgo.txt: https://web.archive.org/web/20221008034059id_/http://www.o3d.org/npgo/data/NPGO.txt
+# nino34.txt: https://web.archive.org/web/20241121162705id_/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/detrend.nino34.ascii.txt
+# s007, s008, s010: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0285068.s007 and so on, TIFF, CC BY 4.0. Only figures.py needs them
+# Only compared, as they were on 28 December 2026, not used in a count:
+# a1dc98de7132726d1957da3bee30fc4e144a225e0a9032071c26fb8e411198c6  http://www.o3d.org/npgo/data/NPGO.txt (July 2011 is 0.585, in our version 1.038)
+# be3b8c966b63b9c4527171b92ad425e9582914a14a4d62520ed3dc7a3ef35006  https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/detrend.nino34.ascii.txt
+# 41f295cd409a8e8497efdf6fb214ab38db76a9240b766961b59efed6474a583b  https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/index/ersst.v5.pdo.dat (July 2011 is -2.30, in our version -1.86)

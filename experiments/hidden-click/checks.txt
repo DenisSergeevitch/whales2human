@@ -1,0 +1,7 @@
+Boundary, motion, hidden time and endpoint examples passed.
+Date rates and overall 1.000000 1.000000 0.964623 0.989583 0.988551
+Shift, rate, motion, all masks 2096 2180 2298 2368
+Wrong offers, feasible, any, same recording, close, no rival success 271668 1636 899 899 0 1412
+Thresholds in ms 0.799041235 9.471487160
+Natural first, inside, last 2 3 3
+Natural thresholds in ms 0.476955641 2.529516053

@@ -1,0 +1,32 @@
+tag        from_s   to_s  noses apart  any place passes  passed  readings of a calm whale
+sw14_106b   16754  19904           69               55%     yes     -8   +2
+sw14_114b    3784   4309           15               25%     yes    +13   +5
+sw14_114b   21962  22396           57               48%     yes    +12  -44   neither is nearer to level than 10
+sw14_119b    9150   9644           15               26%     yes     -1  +11
+sw15_061b    7323   7972           22               29%     yes     +0   -4
+sw15_061b   13990  18783           54               47%     yes    -11  +12   neither is nearer to level than 10
+sw15_061c    3163   3682          150               97%     yes    +15   +3
+sw15_061c    6398   7249            7               21%     yes     +2   -5
+sw15_090a    4719   5765           18               27%     yes     +5   +9
+sw15_090a   28608  29779           23               30%     yes     +4   -5
+sw15_090a   33079  33596           43               41%      no    +40  +23
+sw15_090b   26886  28329           54               47%     yes     +4  +51
+sw15_090c   20805  21433           34               36%     yes     +6  +39
+sw15_090c   28283  28816           50               45%     yes    +10  -20   neither is nearer to level than 10
+sw15_091a    6994   7803           32               35%     yes     -3  +18
+sw15_091b   12407  13034           22               29%     yes     +4  +15
+sw15_100b    9372  19010           16               26%     yes     +3  +16
+sw16_103a    3616   4321           14               25%     yes    +12   +1
+sw16_115a    3329   7168           32               35%      no    +44  +24
+sw16_115a    9775  10794           31               34%     yes    -21   +8
+sw16_133b    2962   4615           27               32%     yes    +20   -4
+
+19 of 21 gaps passed, on 14 tags. If every gap counts by itself:
+tags lying anywhere would pass in 7.9, 4 to 12 in 95 of 100 such sets, and in 19 or more with p = 3e-07
+  noses less than 50 degrees apart: 14 of 16 passed, 5.0 would, p = 4e-06
+  noses 50 or more: 5 of 5 passed, 2.9 would, p = 0.06
+tags slipped by 10 degrees would pass in 21.0, and in 19 or more with p = 1
+tags slipped by 15 degrees would pass in 15.3, and in 19 or more with p = 0.05
+tags slipped by 20 degrees would pass in 13.3, and in 19 or more with p = 0.005
+tags slipped by 30 degrees would pass in 10.6, and in 19 or more with p = 8e-05
+tags slipped by 45 degrees would pass in 8.1, and in 19 or more with p = 3e-07

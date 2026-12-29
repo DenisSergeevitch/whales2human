@@ -1,0 +1,30 @@
+Hawaii: 2017 days, 105 of them 16 to 31 December
+   enso: 105 days differ from allClimate.mat, 0 of them outside 16 to 31 December
+      they have the value of the January a year before: 105 of 105
+      December 2009, 9 days: -1.01, right 0.93
+      December 2010, 16 days: 0.93, right -1.83
+      December 2013, 16 days: -0.05, right -0.51
+      December 2014, 16 days: -0.51, right 0.23
+      December 2015, 16 days: 0.23, right 1.94
+      December 2017, 16 days: -0.41, right -0.77
+      December 2018, 16 days: -0.77, right 0.08
+   pdo: 0 days differ from allClimate.mat, 0 of them outside 16 to 31 December
+   npgo: 0 days differ from allClimate.mat, 0 of them outside 16 to 31 December
+Manawai: 1370 days, 80 of them 16 to 31 December
+   enso: 0 days differ from allClimate.mat, 0 of them outside 16 to 31 December
+   pdo: 80 days differ from allClimate.mat, 0 of them outside 16 to 31 December
+      they have the value of the December a year after: 80 of 80
+      December 2009, 16 days: -2.04, right -0.51
+      December 2011, 16 days: -1.31, right -2.40
+      December 2014, 16 days: 0.28, right 1.86
+      December 2015, 16 days: 0.60, right 0.28
+      December 2016, 16 days: -0.03, right 0.60
+   npgo: 80 days differ from allClimate.mat, 0 of them outside 16 to 31 December
+      they have the value of the December a year after: 80 of 80
+      December 2009, 16 days: 0.77, right 1.07
+      December 2011, 16 days: 1.21, right 0.15
+      December 2014, 16 days: -1.11, right -0.37
+      December 2015, 16 days: -1.54, right -1.11
+      December 2016, 16 days: -2.69, right -1.54
+3387 days in days-mended.csv, without labels 148 and without an hour that was listened to 149
+Empty, because the release has no labels of the class: {'Hawaii class3': [18, 20, 23, 26, 27], 'Manawai class3': [8]}

@@ -8,7 +8,7 @@
 
 [Anticipated ending](anticipated-ending.md) showed that the opening of a call forecasts how long it will last. Among wearer starts that did follow, the forecast did not say **when**. Whether the wearer starts **at all** was left open, there and on every page of ours since.
 
-Others asked what draws a start by another voice: a slow last click ([T-240](final-slowdown.md)), tempo, rarity, regularity, a long first gap. All of those are properties of the call. None is the distance between the call and what its own opening led a listener to expect. [T-124](../current/reply-gap.md) found that wearers hold back for about two seconds after a call.
+Others asked what draws a start by another voice: a slow last click ([T-240](final-slowdown.md)), tempo, rarity, regularity, a long first gap. All of those are properties of the call. None is the distance between the call and what its own opening led a listener to expect. [T-124](../current/reply-gap.md) found fewer wearer starts in the two seconds after a call than in shuffled lists. The [wearer’s own pause](../current/own-cycle.md) accounts for most of the shortage in a separate comparison. Whether the other call delays a start remains open.
 
 ## What was done
 

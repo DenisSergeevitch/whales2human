@@ -1,0 +1,18 @@
+131 pairs of 76 whales with a current of the same hour. Likeness heard +0.25. Drift in the middle 0.135 degrees a minute, current across the line of sight 0.064 m/s in the middle
+speed through the water, distance that goes with it, likeness by the current alone (95% of 4,000 tries), as high as heard in
+  0.00 m/s    1.6 km   +0.78 (+0.69 to +0.86)   100.0%
+  0.10 m/s    1.9 km   +0.42 (+0.12 to +0.67)   87.0%
+  0.20 m/s    3.2 km   +0.11 (-0.21 to +0.44)   20.5%
+  0.30 m/s    5.0 km   +0.04 (-0.27 to +0.39)   12.5%
+  0.50 m/s    8.8 km   +0.02 (-0.29 to +0.34)   8.3%
+  0.75 m/s   13.4 km   +0.00 (-0.30 to +0.34)   7.0%
+  1.00 m/s   18.0 km   +0.00 (-0.31 to +0.33)   6.8%
+  1.50 m/s   26.9 km   -0.00 (-0.30 to +0.30)   6.1%
+a stronger current and whales that swim 1 m/s
+   2 times, 0.19 m/s in the middle: +0.01 (-0.28 to +0.34)   7.9%
+   3 times, 0.28 m/s in the middle: +0.04 (-0.26 to +0.36)   9.5%
+   4 times, 0.38 m/s in the middle: +0.07 (-0.24 to +0.40)   14.4%
+   5 times, 0.47 m/s in the middle: +0.10 (-0.22 to +0.44)   20.2%
+   6 times, 0.57 m/s in the middle: +0.15 (-0.18 to +0.47)   29.1%
+   8 times, 0.76 m/s in the middle: +0.28 (-0.04 to +0.57)   57.6%
+  10 times, 0.94 m/s in the middle: +0.42 (+0.12 to +0.67)   87.1%

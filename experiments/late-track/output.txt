@@ -1,0 +1,26 @@
+later marks 0 B missed 5 tracks 2
+  track 0 seconds 30 to 210 centres at 210, 240, 270, 300 0.000 - - -
+  track 1 seconds 300 to 510 centres at 210, 240, 270, 300 - - - 0.000
+later marks 6 B missed 5 tracks 1
+  track 0 seconds 30 to 510 centres at 210, 240, 270, 300 0.000 2.000 2.000 0.000
+  pre label 0 C marks in B pause 5 assigned to pre label 0
+  pre label 0 C marks in B pause 5 assigned to pre label 5
+B, C, later marks deleted by assigned-track planting 5 5 0
+B pause, no late marks central and earlier 110 000 000 000 retained 10
+B pause, late marks central and earlier 100 000 000 000 retained 00
+continuous central and earlier 000 000 000 000 retained 00
+B pause, true IDs central and earlier 110 000 000 000 retained 10
+assigned-track pause central and earlier 111 000 000 000 retained 11
+example passed
+n minus q / central flag triples / any earlier gap
+-7 110=21 earlier=0
+-6 110=42 earlier=0
+-5 110=63 earlier=0
+-4 110=84 earlier=0
+-3 110=84 earlier=0
+-2 110=84 earlier=0
+-1 110=84 earlier=0
+0 100=12 110=72 earlier=0
+1 100=49 110=35 earlier=0
+2 100=49 110=35 earlier=0
+zero to q+1 [(('110', '100'), 49), (('110', '110'), 35)]

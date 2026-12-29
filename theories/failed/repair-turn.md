@@ -9,3 +9,5 @@ Across 187 windows the gain against reassigned positions was .050 percentage poi
 Exploratory analysis of reused recordings. Related work [#97](https://github.com/DenisSergeevitch/whales2human/pull/97) · [#225](https://github.com/DenisSergeevitch/whales2human/pull/225) · [#328](https://github.com/DenisSergeevitch/whales2human/pull/328) · [#559](https://github.com/DenisSergeevitch/whales2human/pull/559).
 
 [Plan](../../experiments/repair-turn-plan.md) · [Evidence and replay](../../experiments/repair-turn.md)
+
+[Opening before entry](../../experiments/return-shape/README.md) · @alitsvin · [#4025](https://github.com/DenisSergeevitch/whales2human/pull/4025) · Four disjoint comparisons on three dates left the separate return-to-opening question unresolved. The earlier failed gap test stands.

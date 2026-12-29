@@ -1,0 +1,18 @@
+two ships: 54 stretches in 18 recordings on 10 days. Long enough: 36 stretches in 14 recordings
+adds more than 0.50, in 8 of 12 blocks or more
+   both ships in the same blocks: 8 of 36 (22.2%) stretches, 4 of 14 (28.6%) recordings
+   in 8 of these stretches one of the two is heard in all 12 blocks
+   each ship by itself, an upper bound: 8 of 36 (22.2%) stretches, 4 of 14 (28.6%) recordings
+   the nearer ship 16 of 36 (44.4%) stretches, the farther 11 of 36 (30.6%)
+adds more than 0.52, in 8 of 12 blocks or more
+   both ships in the same blocks: 4 of 36 (11.1%) stretches, 3 of 14 (21.4%) recordings
+   in 4 of these stretches one of the two is heard in all 12 blocks
+   each ship by itself, an upper bound: 4 of 36 (11.1%) stretches, 3 of 14 (21.4%) recordings
+   the nearer ship 14 of 36 (38.9%) stretches, the farther 7 of 36 (19.4%)
+without the stretches with a third ship: 26 stretches in 11 recordings, both ships in the same blocks at 0.50 in 8 stretches, 4 of 11 (36.4%) recordings, both ships in the same blocks at 0.52 in 4 stretches, 3 of 11 (27.3%) recordings
+beside it, fitted over three minutes: 6 stretches, 3 recordings
+one ship: 65 stretches in 14 recordings, 195 tries with a made-up way. Recordings that are in the trial too: 0
+adds more than 0.50, in 8 of 12 blocks or more: a way of no ship 10 of 195 (5.1%), the ship 168 of 195 (86.2%), both in the same blocks 10 of 195 (5.1%)
+   14 recordings times three made-up ways, with one such stretch or more: 7 of 42 (16.7%)
+adds more than 0.52, in 8 of 12 blocks or more: a way of no ship 5 of 195 (2.6%), the ship 166 of 195 (85.1%), both in the same blocks 5 of 195 (2.6%)
+   14 recordings times three made-up ways, with one such stretch or more: 3 of 42 (7.1%)

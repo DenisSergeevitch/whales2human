@@ -1,0 +1,8 @@
+$ python3 second.py score TABLES
+recordings that count: 16359 at any hour, 6396 by day, 3893 in the evening
+all: -0.00925 (-0.02442 to +0.00537) in the logarithm, -0.92% (-2.41 to +0.54), 6381 by day, 3893 in the evening, 239 weeks
+without 1.4 s or more: -0.01044 (-0.02554 to +0.00395) in the logarithm, -1.04% (-2.52 to +0.40), 6364 by day, 3888 in the evening, 239 weeks
+recordings with all peaks: 15276 at any hour, 5562 by day, 3994 in the evening
+a second whale noticed, by day less in the evening: -2.00 points (-3.96 to -0.06), 5556 by day, 3988 in the evening, 184 weeks
+answer: no, 5% excluded
+from the lower end, corrected, to the line for 5%: +0.00089. It would turn at -4.45 points of company
