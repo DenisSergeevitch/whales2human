@@ -1,0 +1,56 @@
+nominal and clock extremes
+eligible 69 68 78
+terminal samples pinned 7 7 7
+dates where endpoint choices incompatible at rate 1 1 1 1
+dates where endpoint choices incompatible at rate 2 1 1 1
+dates where endpoint choices incompatible at rate None 0 0 0
+history matched False
+observed score +2.743510 +4.353437 -0.532851 +15.562528
+smallest advantage +0.000000 -1.896000 -0.002447 -0.012264
+varying cues 9 8 14
+dates invariant at every offset by score 4 4 4 4
+scenario observed nominal largest advantages +3.620885 +5.829409 +1.278226 +3.146995
+support 3 1 0 1
+support 4 1 0 1
+range of mean largest advantages +1.957429..+6.394585 +3.645701..+9.859525 +0.001136..+3.581059 +1.548974..+5.936475
+scenario 1 nominal largest advantages +4.353658 +6.562182 +2.285666 +3.879768
+support 3 1 0 1
+support 4 1 0 1
+range of mean largest advantages +1.957429..+8.547026 +3.645701..+12.012172 +0.068352..+8.129058 +1.548974..+9.925422
+scenario 2 nominal largest advantages +5.192297 +7.415880 +3.417660 +4.718407
+support 3 1 0 3
+support 4 1 0 3
+range of mean largest advantages +2.120234..+11.735427 +3.828624..+15.357531 +0.571055..+12.576112 +1.716879..+14.087537
+scenario None nominal largest advantages +36.526689 +37.903323 +34.181583 +36.040535
+support 3 3 3 4
+support 4 3 3 4
+range of mean largest advantages +31.983834..+45.370753 +32.438546..+48.361779 +30.024552..+45.521744 +31.542764..+47.666689
+scenario ideal nominal largest advantages +38.458586 +39.835220 +36.113480 +37.972432
+support 3 3 3 4
+support 4 3 3 4
+range of mean largest advantages +33.915732..+47.254353 +34.370444..+50.293676 +31.956449..+47.405344 +33.474662..+49.550289
+history matched True
+observed score +2.743510 +4.353437 -0.532851 +15.562528
+smallest advantage +0.000000 +0.000000 +0.000000 +0.000000
+varying cues 8 7 9
+dates invariant at every offset by score 6 6 6 6
+scenario observed nominal largest advantages +0.000000 +0.000000 +0.000000 +0.000000
+support 3 0 0 0
+support 4 0 0 0
+range of mean largest advantages +0.000000..+0.000000 +0.000000..+0.000000 +0.000000..+0.004168 +0.000000..+0.000000
+scenario 1 nominal largest advantages +0.269736 +0.269736 +0.269736 +0.269736
+support 3 0 0 0
+support 4 0 0 0
+range of mean largest advantages +0.065985..+0.326733 +0.065985..+0.326733 +0.065985..+0.331582 +0.065985..+0.326733
+scenario 2 nominal largest advantages +0.362044 +0.362044 +0.362044 +0.362044
+support 3 0 0 0
+support 4 0 0 0
+range of mean largest advantages +0.330256..+0.384529 +0.330256..+0.384529 +0.330256..+0.391707 +0.330256..+0.384529
+scenario None nominal largest advantages +4.692499 +4.692499 +4.692499 +4.692499
+support 3 3 3 3
+support 4 3 3 3
+range of mean largest advantages +3.676491..+5.416247 +3.676491..+5.416247 +3.676491..+5.416247 +3.676491..+5.416247
+scenario ideal nominal largest advantages +4.764704 +4.764704 +4.764704 +4.764704
+support 3 3 3 3
+support 4 3 3 3
+range of mean largest advantages +3.744014..+5.488452 +3.744014..+5.488452 +3.744014..+5.488452 +3.744014..+5.488452

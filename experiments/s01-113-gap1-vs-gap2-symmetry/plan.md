@@ -1,0 +1,21 @@
+    # Frozen Plan: Second vs. first opening gap ratio ln(ICI2 / ICI1) in Dominica 1+1+3 codas (S01)
+
+    - **Dataset (reused):** `S01` (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`, 8,719 codas across 101 dates and 13 social units; Sharma et al. 2024, Project CETI / Dominica Sperm Whale Project). Note: `S01` contains 457 dual-tag rows (`T-3074`); clustering by `Date` (and `Unit` in `G2`) prevents dual-tag rows on the same date from inflating independent sample size.
+    - **Earlier looks on `S01`:** W01, W04, T-2631, T-3074, T-4080–T-4084, T-4126–T-4130, T-4158–T-4162. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (within-call fixed-coda-type rhythm structure); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within `1+1+3` codas (`nClicks == 5`) in reused `S01`, does `ln(ICI2 / ICI1)` differ systematically from zero across recording dates?
+    - **Closest prior result & distinction:** Closest prior results are `W04`, `T-2631`, and `T-4130`. Here we restrict strictly to a single coda type (`1+1+3`, `nClicks == 5`) to eliminate coda-type mixture confounding.
+    - **Strongest competing explanation:** Social-unit dialect differences (`Unit` clustering in `G2`) or automated coda-type classification boundaries.
+    - **Statistic:** Per-date mean of `ln(ICI2 / ICI1)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All `1+1+3` codas with 4 positive ICIs (`>= 6` codas/date).
+- **`G1`**: High-sample dates only (`>= 15` codas/date).
+- **`G2`**: Clustered by social `Unit` (excluding empty/`UNK`).
+- **`G3`**: Trimmed duration `0.5 <= Duration <= 2.0` s (`>= 6` codas/date).
+- **`G4`**: Known social units only (`Unit` non-empty and `!= 'UNK'`, by date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`Date`, or `Unit` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612442` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

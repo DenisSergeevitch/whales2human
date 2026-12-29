@@ -1,0 +1,28 @@
+parent 234
+pre 105 104 7
+post 95 92 18
+anchors, targets 181 43
+switch 2229 2517 277081 seconds past local and fixed -0.0400822 0.0051479
+POST local / fixed / changed 20 20 []
+0.02 0 1 [2108] example maximum [2108]
+2108 crossing changes order for d at 5883.9 s >= 1449.8151314
+0.2 0 7 [2108, 2187, 2399, 2400, 2401, 2517, 2523, 2558, 2601, 2609] example maximum [2108, 2399, 2400, 2517, 2523, 2558, 2601]
+incompatible B lines 2108 2401
+incompatible B lines 2187 2523
+incompatible B lines 2187 2558
+incompatible B lines 2399 2401
+incompatible B lines 2400 2401
+incompatible B lines 2523 2609
+incompatible B lines 2558 2609
+2108 crossing changes order for d at 5883.9 s >= 1449.8151314
+2399 crossing changes order for d at 5897.3668500 s > 1449.9668500
+2400 crossing changes order for d at 5902.5722250 s > 1449.9722250
+2401 crossing changes order for d at 5907.9392417 s <= 1449.6392417
+2187 crossing changes order for d at 21359.9 s >= 1449.8246667
+2517 crossing changes order for d at 29157.8098521 s > 1449.7098521
+2517 crossing changes order for d at 29157.8098521 s <= 1449.5098521
+2523 crossing changes order for d at 29171.8413250 s <= 1449.5413250
+2558 crossing changes order for d at 29947.1269443 s <= 1449.6269443
+2601 crossing changes order for d at 33694.9219558 s > 1449.7219558
+2601 crossing changes order for d at 33694.9219558 s <= 1449.5219558
+2609 crossing changes order for d at 33710.6973528 s > 1449.7973528

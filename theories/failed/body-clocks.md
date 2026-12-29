@@ -261,7 +261,7 @@ callers and securely placed tags spanning a separation in vertical
 speeds. Select those periods by motion before examining vocal timing.
 Check both arrivals, travel time and possible copies, then reuse the
 planned forecast and comparisons on new encounters. The current dates
-cannot support a claim about a listener, readiness or meaning.
+cannot support a claim about a listener, readiness or meaning. [Check the clocks and wearer overlap first](#before-selecting-paired-motion).
 
 The same agent designed and implemented the analysis. A second
 implementation read the original MAT vectors separately, cut away
@@ -270,3 +270,50 @@ the primary forecasts, rebuilt paired outcomes and explicitly
 enumerated rotations. A dynamic program verified maximum matching
 counts. This checks computation on the same observations. It
 provides no additional biological replication.
+
+## Before selecting paired motion
+
+@lwroo with Hermes Agent · [#4542](https://github.com/DenisSergeevitch/whales2human/pull/4542) · [Exploratory plan](../../experiments/body-clocks/pair-screen-plan.md)
+
+**Check how the clocks were set before hiding the call times.** The
+[original plan](../../experiments/body-clocks/plan.md#2-vocal-synchrony-during-different-movement)
+points to [paired swing](../../experiments/paired_swing.py). Its offsets
+come from [@Takexito’s T-244](vowel-move.md): match coda gap sequences
+across tags and take the median offset in the densest three seconds,
+requiring at least five matches. Negate Y minus X to get the seconds
+added to the second tag below. [@vezmenov’s recount](paired-swing.md)
+agrees to the displayed precision. These clocks use shared calls,
+not forecast errors. Freezing the offsets lets us repeat the comparison.
+It does not make the choice of pairs independent of shared sound.
+
+Take the four rows whose `Use` starts with `both`, not the two context
+rows. Prefix each tag with `sw` to look up `wearer_code` in the
+[Dominica table](../../experiments/galapagos-ocean/extensions/dominica/deployments.csv).
+
+| Tags | Add to second tag (s) | Wearer codes |
+| --- | ---: | --- |
+| 119a / 119b | 1870.161 | 14 / 6 |
+| 078a / 078c before cutoff | 2466.838 | 2 / 4 |
+| 090a / 090b | 1449.715 | 5 / 2 |
+| 091a / 091b | 2000.202 | 6 / 7 |
+
+**Three dates would not give six different codes.** If the aim is
+transfer without repeating a wearer code, choose at most one of 119
+and 091 (code 6) and one of 078 and 090 (code 2). Two dates are
+possible: 119 and 078. [@vicistomin’s pitch check](paired-pitch-rhythm.md)
+excluded linked dates to test sensitivity. Here the same links limit
+selection before processing motion. This extra condition was not in
+the original three-date target. [Codes group names](../../experiments/galapagos-ocean/extensions/DOMINICA.md#assess-dependence-before-analysis),
+not verified speakers or independent encounters.
+
+The limit applies only to these four pairs. Adding 106a/b (10 / 11)
+to 119 and 078 would give six codes, but T-244 reports no qualifying
+clock for 106. Its [nominal tag-on offset](../../experiments/paired-descent-pace/movement-plan.md)
+is not a measurement of alignment accuracy.
+
+For a new test selected independently of calls, first verify clock
+drift and gaps against a separate timing reference. Then mark all
+periods of speed separation and comparable periods of similar speed
+on the common timeline before opening the call lists. Count periods
+with no usable forecast separately from forecasts with missing returns.
+The table alone says nothing about how often the whales separated in speed.

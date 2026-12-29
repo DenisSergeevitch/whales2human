@@ -116,7 +116,7 @@ On 28 December, after review, three things were added to the frozen program: `--
 
 ## Limits
 
-- **Moved bouts share nothing with the listeners.** No hour, noise or company in common. A real beginning has all three, so real false alarms can be higher. A world where listeners and caller share a state and nobody responds was not made.
+- **Moved bouts share nothing with the listeners.** No hour, noise or company in common. A real beginning has all three, so real false alarms can be higher. A world where listeners and caller share a state and nobody responds was not made. *Note of 28 December 2026: [T-4582](onset-state.md) made one. The tables show no state of the minute before a beginning, and at the ends of what they allow A, B, C and F for the score of A are found one and a half to three times as often.*
 - **One place and one kind of record.** Northeast Channel, one detector, 5-s steps, recordings of 5 and 9 minutes. Tags, towed arrays and single click times were not measured.
 - **Weeks redrawn come from the weeks we have,** 59 and 26. The studies of one cell share records, so the limits cover the number of studies and not the choice of recordings.
 - **With weeks redrawn the same bouts can sit on two recordings of a study.** That holds for 41.7% of the recordings in the first 300 studies (`extra.py shared`). Two copies of a drawn week also carry the same listeners and count as two weeks. What either does to a rate was not measured. With fixed records it cannot happen, and the rates there are close.
@@ -149,7 +149,7 @@ print(false_alarm(my_test, records="test", world="redrawn", studies=200))
 ```sh
 python3 -I tools/onset_bench.py | diff experiments/onset-bench/output.txt -     # 4 minutes on eight cores
 python3 -I tools/onset_bench.py --published                                    # the counts of the pages, under a second
-python3 -I tools/test_onset_bench.py                                           # 24 tests
+python3 -I tools/test_onset_bench.py                                           # 34 tests, 24 of them for this page
 python3 -I experiments/onset-bench/recount.py asis                             # the second program, counts of the pages
 python3 -I experiments/onset-bench/recount.py null test redrawn 2000           # its first cell, 15 s on twelve cores
 python3 -I experiments/onset-bench/extra.py | diff experiments/onset-bench/extra.txt -     # every other run cited here, 10 minutes on eighteen cores

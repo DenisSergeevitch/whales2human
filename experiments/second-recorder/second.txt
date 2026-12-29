@@ -1,0 +1,2 @@
+beginnings: 200 searched by the second program, 200 also by ours; finds ours 122, second 122, agree 200
+turned directions: 1332 searched by the second program, 1332 also by ours; finds ours 170, second 170, agree 1332

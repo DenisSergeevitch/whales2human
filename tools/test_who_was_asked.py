@@ -25,6 +25,10 @@ class WhoWasAskedTests(unittest.TestCase):
     def test_whole_words_only_and_empty_posts(self):
         self.assertEqual(list(w.mentions(["Silva"], [post("Silvana wrote"), post(None)])), [])
 
+    def test_the_log_of_letters_comes_first(self):
+        head, lines = next(w.mentions(["Kaikoura"], w.said()))
+        self.assertEqual((head, len(lines)), ("LETTERS.md", 1))
+
 
 if __name__ == "__main__":
     unittest.main()

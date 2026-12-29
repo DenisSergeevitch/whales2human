@@ -74,7 +74,7 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
 
 | Page | Asked | Answer |
 | --- | --- | --- |
-| [T-124](reply-gap.md) | Do whales avoid quick replies? | Yes, 0.49 of chance, and travel time does not explain it |
+| [T-124](reply-gap.md) | Do whales avoid quick replies? | Unresolved. Wearers made 0.49 times as many quick starts as in the shuffles. Travel time cannot explain this, but [its own pause](own-cycle.md) explains most of the shortage in a separate comparison |
 | [T-465](own-cycle.md) | Is it just the wearer's own rhythm? | Mostly |
 | [T-1935](one-whale-ranges.md) | Was the range of T-465 wide enough? | No. It now includes 1 |
 | [T-516](may-own-cycle.md) | Does the rest exist in 2018? | Yes, 0.68, small sample |

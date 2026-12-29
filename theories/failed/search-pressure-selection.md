@@ -9,3 +9,7 @@ The screen retained 1,143 of 1,903 responses. A post hoc comparison found about 
 The screen measures annotation availability. It cannot establish a missing click, its source, arrival or hearing. New synchronized pairs with verified arrivals and continuous movement would allow the listener question to be tested.
 
 [Original plan](../../experiments/recheck-search-response-pressure-selection/plan.md) · [Analysis](../../experiments/recheck-search-response-pressure-selection/README.md) · [T-472](search-braking.md)
+
+[Reconstructing the rejected windows](../../experiments/search-mask-complement/README.md)
+shows opposite rankings inside and outside the screen on two dates,
+in different directions. The original prediction remains retired.

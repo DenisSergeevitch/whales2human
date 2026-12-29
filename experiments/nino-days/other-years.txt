@@ -1,0 +1,8 @@
+Hawaii, ENSO, as planned, the steps of the paper: the right years 4 of 7 models, 30 of 35 other years as many. AICc saved 62, others 44 in the middle, 12 of 35 as much
+   with the values of the release the right years 5, 21 of 35 other years as many
+Hawaii, ENSO, without the other index: the right years 6 of 7 models, 4 of 35 other years as many. AICc saved 72, others 35 in the middle, 6 of 35 as much
+Hawaii, ENSO, averaging that joins no two recorders, nothing screened out: the right years 5 of 7 models, 8 of 35 other years as many. AICc saved 48, others 27 in the middle, 7 of 35 as much
+Manawai, PDO, as planned, the steps of the paper: the right years 7 of 7 models, 7 of 67 other years as many. AICc saved 115, others 56 in the middle, 3 of 67 as much
+Manawai, PDO, without the other index: the right years 6 of 7 models, 23 of 67 other years as many. AICc saved 122, others 58 in the middle, 4 of 67 as much
+Manawai, PDO, averaging that joins no two recorders, nothing screened out: the right years 7 of 7 models, 1 of 67 other years as many. AICc saved 128, others 36 in the middle, 0 of 67 as much
+Manawai, PDO, the same, with a level of its own for each of the two places: the right years 4 of 7 models, 20 of 67 other years as many. AICc saved 38, others 20 in the middle, 13 of 67 as much

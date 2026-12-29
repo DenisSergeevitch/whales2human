@@ -1,0 +1,33 @@
+study,page,main number as published,without the 25,main verdict
+T-34,theories/failed/rubato-consistency.md,"mean gain +.0036, 4 of 6 dates, inconclusive","-.0027, 3 of 6 dates",the rule of the plan would retire the improvement on these rows. One start turns the sign
+T-3013,theories/failed/fresh-stale-opening-gap.md,"8 opposed forecasts of 10 needed, inconclusive. Error 57.1 ms, last gap repeated 26.1","10 opposed forecasts. 70.4 ms against 30.1","ten is the minimum of the plan, whose rule would then count it as failed. The count is not steady"
+T-80,theories/failed/recipient-latency.md,"mean gain +.046 on 7 dates, not supported, inconclusive","-.015 on 6 dates. All four pairs of 16 April go","stays not supported. The average no longer leans to the cue"
+T-2367,theories/failed/fifth-uncertainty.md,"development gain .59%, later -2.26%, retired","development 1.52% and better than one width for all, later -1.04%","stays retired, now by the later dates alone"
+T-51,theories/failed/thirdvoice.md,"error .1644 to .1664, failed",.1704 to .1774,stays
+T-152,theories/failed/dialogue-history.md,"development gain -.177, failed",-.321,stays
+T-178,theories/failed/phase-response.md,"late cues -.0356, failed",-.0353,stays
+T-219,theories/failed/reverse-pace.md,"gains near zero, failed",gains near zero,stays
+T-271,theories/failed/partner-shape.md,"error +2.04%, failed","+2.90%, on the page already",stays
+T-281,theories/failed/partner-bits.md,".797 to .917 bits, failed",".839 to .948, on the page already",stays
+T-284,theories/failed/count-order.md,".5754 to .5981 bits, failed",".5033 to .5196, on the page already",stays
+T-298,theories/failed/other-count.md,"gain +.0032 with the wrong sign, failed","-.0158, on the page already",stays
+T-314,theories/failed/sequence-heldout.md,"error +.0087 s, failed","+.0078. The table points to rows by number, so five pairs break",stays
+T-335,theories/failed/caller-acceleration.md,"mean gain -.0086, retired",-.0071,stays
+T-403,theories/failed/size-reply.md,"risk difference -.146, mean gain -.0026, retired","-.143, -.0074",stays
+T-463,theories/failed/w01-listener-start.md,"mean gain -.0056, retired",-.0044,stays
+T-819,theories/failed/coda-819.md,"development 20.7 against 24.8 and 12.6 against 12.2","19.0 against 21.6 and 11.9 against 11.5","stays, no lead"
+T-1055,theories/failed/reply-shortening.md,"-1.1%, p .61, not detected","-.9%, p .65",stays
+T-1290,theories/failed/final-gap-latency.md,"gain +.0045, .01 asked for, retired",+.0054,stays
+T-1404,theories/failed/ending-change.md,"with controls r +.092, p .12, not established","+.080, p .20",stays
+T-1607,theories/failed/last-word.md,"another type p .67, first caller p .24, not shown","p .79, p .21",stays
+T-2553,theories/failed/w01-focal-listener.md,"17 cases of 24 needed, evidence gap",13 cases,stays
+T-3282,theories/failed/entry-gap-length.md,"mean gain -.0120 nats, no gain",-.0144,stays
+T02 #1260,theories/failed/quiet-clock.md,"one beat 925 ms against 961 for separate clocks, a shared period 899. Retired","917 against 957, 890",stays
+T02 #1305,theories/failed/mismatch-risk.md,"error .0609 to .0621, retired",.0604 to .0608,stays
+T02 #1305 second,theories/failed/history-warning.md,"warnings from the whole history make it worse, retired",the same,stays
+T02 #1327,theories/failed/wait-count.md,"first test .11% worse, second 11.2% better against the foretold direction, no reliable gain",".08% worse, 7.2% better, the same direction",stays
+T02 #1330,theories/failed/three-click-acceleration.md,"gain +.00075, 7 of 12 dates, failed","+.00150, 7 of 12",stays
+T02 gap size,theories/failed/gap-size.md,"error 40.5 to 42.5 ms, rejected",40.3 to 41.5,stays
+T02 repeat dynamics,theories/failed/repeat-dynamics.md,"error .0756 to .0849, retired",.0483 to .0558,stays
+T02 second gap,theories/failed/second-gap-surprise.md,"1.16% worse, no",1.13% worse,stays
+T02 target clock,theories/failed/target-clock.md,"24 of 142 missed starts at the fifth click and 24 after half a second, 20 the same",24 of 139 and 24 and 20,stays

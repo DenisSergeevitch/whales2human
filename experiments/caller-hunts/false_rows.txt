@@ -1,0 +1,10 @@
+place, tags, hunts that begin out of silence, such rows, of these just before a hunt, just after one
+  Azores             30 745 20 0 1
+  Delaware           7 69 4 0 0
+  Dominica           32 299 11 3 1
+  GoM                26 351 11 2 0
+  Kaikoura           6 128 3 1 0
+  Mediterranean      8 124 17 0 2
+  Norway             9 360 65 14 12
+  all                118 2076 131 20 16
+Blake Escarpment: 2788 hunts begin out of silence in 1786 recordings without a call

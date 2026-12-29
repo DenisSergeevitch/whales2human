@@ -1,0 +1,19 @@
+# T-4571 · Partner Coda Duration and Type Match Do Not Predict Focal Bout Termination
+
+- **Verdict:** `NULL_OR_NO_ANSWER_ARTIFACT` (pre-registered retrospective association test between annotations on reused `S19A`; zero listener claim supported)
+- **Frozen plan:** [`experiments/partner-bout-termination/plan.md`](../../experiments/partner-bout-termination/plan.md) (`b3c72be59d`)
+- **Full report & code:** [`report.md`](../../experiments/partner-bout-termination/report.md) · [`score.py`](../../experiments/partner-bout-termination/score.py) · [`check.py`](../../experiments/partner-bout-termination/check.py) · [`results.json`](../../experiments/partner-bout-termination/results.json)
+- **Inputs:** Reused `S19A` (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, canonical ISO calendar dates, deduplicated via `tools/coda-pairs.csv` + single-tag duplicate check) and `S01` (`sperm-whale-dialogues.csv` `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`, `DominicaCodas.csv` `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45` for `tools/no_answer.py` null-world generation).
+
+## Summary
+
+In Dominica DTAG annotations (`S19A`), we tested the retrospective association between a non-focal partner coda annotated within `0 < lag <= 10 s` after a focal coda and whether the focal annotation series pauses (`stop = 1` if the next focal coda is `> 30 s` away or absent). Controlling for canonical ISO `(Date, Tag)` fixed effects and focal bout position (`ln(pos_in_bout)` and `(ln(pos_in_bout))^2`) across **`729`** deduplicated focal-with-partner events (`14` calendar dates, `19` `(Date, Tag)` strata, `51` stops, baseline rate `0.0700`):
+
+- **Partner duration (`ln_dur_partner`):** `beta = -0.00036`, date-cluster bootstrap 95% CI `[-0.04206, +0.08825]`, within-`(Date, Tag)` permutation `p = 0.9860`, LODO same sign `False` (`[-0.01641, +0.03766]`). Observed null-world false alarms: `0/20` `turned`, `0/20` `family`.
+- **Partner coda-type match (`type_match`, `guy_coda_type`):** `beta = -0.00390`, date-cluster bootstrap 95% CI `[-0.03715, +0.06142]`, within-`(Date, Tag)` permutation `p = 0.8242`, LODO same sign `False` (`[-0.01339, +0.01079]`). Observed null-world false alarms: `1/20` `turned`, `0/20` `family`.
+
+**Annotation-level scope & sensitivities:** These are retrospective associations between annotations, not causal listener responses: `170` of `729` next focal onsets precede the partner coda's end, `7/51` stops are final tag annotations with infinite gaps, and `10` events follow the `sw106a` attachment cutoff (`30625 s`, `tools/s06.py:31`). All pre-registered sensitivities (`T_stop = 15 s` and `60 s`, `decision_tree_coda_type`, `+ ln(Duration_focal) + lag` controls, ridge-stabilized logistic regression, pre-timeline cross-tag deduplication) and the post-hoc `sw106a < 30,625 s` attached-tag sensitivity (`n = 719`, `ln_dur_partner` `beta = -0.00384`, `p = 0.8671`; `type_match` `beta = -0.00994`, `p = 0.6434`) show no supported association.
+
+## Interpretation and Next Step
+
+In the 40 `tools/no_answer.py` null worlds, observed false alarms met the pre-registered threshold (`0/20` and `0/20` for `ln_dur_partner`; `1/20` and `0/20` for `type_match`); this records only false-alarm counts in those 40 null worlds and does not rule out bout-end, overlap, or truncation artifacts. On real `S19A`, both estimated annotation-level associations are near zero with wide confidence intervals spanning zero. Next: test whether partner-call acoustic features or overlap timing predict focal dive/movement transitions on independent multi-tag datasets with verified caller identities, verified tag attachment, and continuous posture/depth.

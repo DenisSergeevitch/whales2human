@@ -1,0 +1,21 @@
+    # Frozen Plan: Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01)
+
+    - **Dataset (reused):** `S01` (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`, 8,719 codas across 101 dates and 13 social units; Sharma et al. 2024, Project CETI / Dominica Sperm Whale Project). Note: `S01` contains 457 dual-tag rows (`T-3074`); clustering by `Date` (and `Unit` in `G2`) prevents dual-tag rows on the same date from inflating independent sample size.
+    - **Earlier looks on `S01`:** W01, W04, T-2631, T-3074, T-4080–T-4084, T-4126–T-4130, T-4158–T-4162. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (within-call fixed-coda-type rhythm structure); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within `1+1+3` codas (`nClicks == 5`, 4 positive intervals `ICI1..ICI4`) in reused `S01`, does total coda duration (`Duration`) predict the opening-to-closing interval ratio `ln((ICI1 + ICI2) / (ICI3 + ICI4))` within each recording date (testing whether tempo rubato stretches opening pauses proportionally to the closing burst)?
+    - **Closest prior result & distinction:** Closest prior results are `W04`, `T-2631`, and `T-4130`. Here we restrict strictly to a single coda type (`1+1+3`, `nClicks == 5`) to eliminate coda-type mixture confounding.
+    - **Strongest competing explanation:** Individual caller idiosyncrasies or social-unit dialects (`Unit` clustering tested in `G2`), or non-linear minimum-ICI floor in the fast closing burst.
+    - **Statistic:** Within-date tie-averaged Spearman `rho(Duration, ln((ICI1 + ICI2) / (ICI3 + ICI4)))` (in `G4`: `rho(Duration, ln(ICI1 / ICI4))`).
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All `1+1+3` codas with 4 positive ICIs (`>= 6` codas/date).
+- **`G1`**: High-sample dates only (`>= 15` codas/date).
+- **`G2`**: Clustered by social `Unit` (mean of date correlations per `Unit`, excluding empty/`UNK`).
+- **`G3`**: Trimmed duration `0.5 <= Duration <= 2.0` s (`>= 6` codas/date).
+- **`G4`**: Outcome replaced by `ln(ICI1 / ICI4)` (`>= 6` codas/date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`Date`, or `Unit` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612441` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

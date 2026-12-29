@@ -1,0 +1,28 @@
+Step 3 without help from the four microphones. After the count and after a check by @abarsegov (#4255), so it has no vote.
+
+new
+  with help, as in the plan: 155 whales, 58 recordings, 49 days: rank tie +0.67 (+0.49 to +0.77), middle of one over four 1.00 (0.84 to 1.24), within a factor of 1.5: 57 of 100
+  the same whales, delay taken from the four microphones and no line used: 155 whales, 58 recordings, 49 days: rank tie +0.67 (+0.49 to +0.77), middle of one over four 0.99 (0.83 to 1.22), within a factor of 1.5: 57 of 100
+  without help, one whale: 328 minutes, a line in 248 = 76 of 100, of these the right whale in 130 = 52 of 100
+  without help, one whale: 79 whales, 46 recordings, 39 days: rank tie +0.40 (+0.11 to +0.60), middle of one over four 1.08 (0.93 to 1.30), within a factor of 1.5: 52 of 100
+    BLE: 43 whales, +0.16, 1.16
+    SAV: 25 whales, +0.75, 1.01
+    WIL: 11 whales, +0.67, 1.14
+  without help, any number: 727 minutes, a line in 606 = 83 of 100, of these the right whale in 255 = 42 of 100
+  without help, any number: 159 whales, 64 recordings, 50 days: rank tie +0.55 (+0.32 to +0.66), middle of one over four 1.01 (0.85 to 1.20), within a factor of 1.5: 55 of 100
+    BLE: 100 whales, +0.48, 0.95
+    SAV: 31 whales, +0.67, 0.87
+    WIL: 28 whales, +0.66, 1.19
+
+known
+  with help, as in the plan: 149 whales, 33 recordings, 27 days: rank tie +0.52 (+0.34 to +0.69), middle of one over four 0.92 (0.77 to 1.08), within a factor of 1.5: 54 of 100
+  the same whales, delay taken from the four microphones and no line used: 149 whales, 33 recordings, 27 days: rank tie +0.53 (+0.35 to +0.69), middle of one over four 0.93 (0.77 to 1.09), within a factor of 1.5: 55 of 100
+  without help, one whale: 120 minutes, a line in 90 = 75 of 100, of these the right whale in 54 = 60 of 100
+  without help, one whale: 19 whales, 14 recordings, 13 days: rank tie +0.27 (-0.36 to +0.73), middle of one over four 1.06 (0.81 to 1.27), within a factor of 1.5: 53 of 100
+    SAV: 9 whales, +0.83, 1.00
+    WIL: 9 whales, -0.28, 1.06
+  without help, any number: 492 minutes, a line in 443 = 90 of 100, of these the right whale in 155 = 35 of 100
+  without help, any number: 100 whales, 35 recordings, 28 days: rank tie +0.26 (-0.03 to +0.50), middle of one over four 0.84 (0.69 to 1.01), within a factor of 1.5: 46 of 100
+    BLE: 47 whales, +0.08, 0.73
+    SAV: 33 whales, +0.75, 0.96
+    WIL: 20 whales, -0.12, 0.84

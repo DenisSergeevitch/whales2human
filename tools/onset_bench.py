@@ -18,8 +18,14 @@ Your own comparison:
         return p                        # one number
 
     print(false_alarm(my_test, records="test", world="redrawn", studies=200))
+
+A world where the caller shares a state with the listeners and nobody responds (T-4582, experiments/onset-shared-state):
+
+    false_alarm(my_test, state="day")               bouts moved between recordings of one day; also "noise", "company", "hour"
+    false_alarm(my_test, state=("minute", 1.0))     onsets put after a busy minute of the listeners; also "quarter", "around"
 """
 import argparse
+import bisect
 import csv
 import hashlib
 import math
@@ -60,6 +66,8 @@ SETS = 200         # sets of other moments
 PLANT = {"silence": 0.10, "exchange": 0.30}
 SPAN = 13          # steps of a planted response, from the step of the first slow click
 KEYS = ("A", "B", "C", "D", "E", "E2", "FA", "FE")
+PARTS = ("noise", "company", "hour", "day")            # states of the whole recording, T-4582
+WINDOWS = {"minute": (MINUTE, 0), "quarter": (3, 0), "around": (MINUTE, MINUTE)}     # steps before the onset step, steps from it on
 LATER = ("B+", "D+", "FA+", "FE+", "FE2", "FE2+")      # added after the first run, see tools/onset-bench.md
 
 
@@ -67,8 +75,8 @@ LATER = ("B+", "D+", "FA+", "FE+", "FE2", "FE2+")      # added after the first r
 class Recording:
     """One recording with a bout: its listeners and its own bouts"""
 
-    def __init__(self, name, season, seconds):
-        self.name, self.season, self.seconds = name, season, seconds
+    def __init__(self, name, season, seconds, noise=None):
+        self.name, self.season, self.seconds, self.noise = name, season, seconds, noise
         self.week = week(name)
         self.bouts, self.bearings, self.steps = [], [], []
         self.table = None
@@ -95,9 +103,11 @@ def read(records="test", folder=TABLES):
     """The recordings with a bout of one set of records, by name"""
     out = {}
     for season in RECORDS[records]:
-        seconds = {r["recording"]: int(r["seconds"]) for r in rows(f"{season}-recordings.csv", folder)}
+        seconds, noise = {}, {}
+        for r in rows(f"{season}-recordings.csv", folder):
+            seconds[r["recording"]], noise[r["recording"]] = int(r["seconds"]), float(r["noise"])
         for r in rows(f"{season}-bouts.csv", folder):
-            rec = out.setdefault(r["recording"], Recording(r["recording"], season, seconds[r["recording"]]))
+            rec = out.setdefault(r["recording"], Recording(r["recording"], season, seconds[r["recording"]], noise[r["recording"]]))
             rec.bouts.append((float(r["begin"]), float(r["end"]), float(r["gap"])))
         for r in rows(f"{season}-listeners.csv", folder):
             if r["who"] == "listener":
@@ -159,11 +169,16 @@ class Table:
         self.ways2 = [0] * (n + 1)       # E2: the same for listeners with enough clicks before
         self.enough = [0] * (n + 1)      # E2: their number
         self.four = [0] * max(n - 3, 0)  # C: clicks in steps k to k + 3, summed over listeners
+        self.seconds = seconds
+        self.pool = [0] * (n + 1)        # T-4582: active steps before step k, summed over listeners
+        self.tilts, self.alike = {}, None
         for s in steps:
             on, clicks = [0], [0]
             for c in s:
                 on.append(on[-1] + (c >= 2))
                 clicks.append(clicks[-1] + c)
+            for k in range(n + 1):
+                self.pool[k] += on[k]
             for i in range(MINUTE, n - MINUTE + 1):
                 self.change[i] += on[i + MINUTE] - 2 * on[i] + on[i - MINUTE]
             for i in range(3, n - 2):
@@ -181,6 +196,37 @@ class Table:
                 self.four[k] += clicks[k + 4] - clicks[k]
         self.before = self.mean_before(seconds) if steps else 0.0
         self.memo = {}
+
+    def onsets(self):
+        """The onset step of every whole second from EDGE to seconds - EDGE, as A, B and D take it"""
+        return [round(u / BIN) for u in range(EDGE, self.seconds - EDGE + 1)]
+
+    def busy(self, i, before=MINUTE, after=0):
+        """Active steps among steps i - before to i + after - 1, summed over listeners"""
+        return self.pool[i + after] - self.pool[i - before]
+
+    def state(self, window, i):
+        """T-4582: the share of active steps in a window at step i, over all listeners"""
+        before, after = WINDOWS[window]
+        return self.busy(i, before, after) / ((before + after) * self.cases)
+
+    def tilt(self, window, beta):
+        """T-4582: running sums of exp(beta x state) over the whole seconds from EDGE on"""
+        if (window, beta) not in self.tilts:
+            total, out = 0.0, []
+            for i in self.onsets():
+                total += math.exp(beta * self.state(window, i))
+                out.append(total)
+            self.tilts[window, beta] = out
+        return self.tilts[window, beta]
+
+    def equally_busy(self):
+        """T-4582, G: for every sum of active steps in the minute before, the onset steps of the seconds that have it"""
+        if self.alike is None:
+            self.alike = {}
+            for i in self.onsets():
+                self.alike.setdefault(self.busy(i), []).append(i)
+        return self.alike
 
     def mean_before(self, seconds):
         """C: the clicks of the four steps before, averaged over every start time from EDGE to seconds - EDGE"""
@@ -236,21 +282,36 @@ def marks(source, seconds):
     return MARKS[key]
 
 
-def groups(recs):
-    """Recordings with a bout by table and length, short before long, each sorted by name"""
+def groups(recs, part=None):
+    """Recordings with a bout by table and length, short before long, each sorted by name.
+    part (T-4582): every group is split again by a state of the whole recording, and a ring is made inside each part."""
     out = {}
     for name in sorted(recs):
         out.setdefault((recs[name].season, recs[name].seconds >= 400), []).append(name)
-    return [out[k] for k in sorted(out)]
+    if part is None:
+        return [out[k] for k in sorted(out)]
+    if part not in PARTS:
+        raise ValueError(part)
+    split = {}
+    for key, names in out.items():
+        by_noise = {name: 3 * k // len(names) for k, name in enumerate(sorted(names, key=lambda x: (recs[x].noise, x)))}
+        for name in names:
+            stamp = re.search(r"(\d{8})T(\d{2})", name)
+            which = {"noise": by_noise[name], "company": min(len(recs[name].steps), 3),
+                     "hour": int(stamp.group(2)) // 6, "day": stamp.group(1)}[part]
+            split.setdefault(key + (which,), []).append(name)
+    return [split[k] for k in sorted(split)]
 
 
 class Rings:
     """Every group of recordings in a shuffled ring. A recording gets the bouts of the next one, so nobody keeps its own.
-    In a week drawn for the m-th time it gets those of the recording m places on, so no two copies of a week carry the same bouts."""
+    In a week drawn for the m-th time it gets those of the recording m places on, so no two copies of a week carry the same bouts
+    while m is below the size of the ring. The rings of a part (T-4582) can be that small: there the same bouts come back after a
+    full turn, and a recording gets none when m is a multiple of the size."""
 
-    def __init__(self, recs, rng):
+    def __init__(self, recs, rng, part=None):
         self.recs, self.place = recs, {}
-        for names in groups(recs):
+        for names in groups(recs, part):
             ring = names[:]
             rng.shuffle(ring)
             for j, name in enumerate(ring):
@@ -272,9 +333,12 @@ def prepared(recs):
     return recs
 
 
-def make_study(recs, rng, world="redrawn", own=False):
-    """One study without an effect. own: every recording keeps its bouts, the tables as they are."""
-    rings = None if own else move(recs, rng)
+def make_study(recs, rng, world="redrawn", own=False, state=None):
+    """One study without an effect. own: every recording keeps its bouts, the tables as they are.
+    state (T-4582): one of PARTS, or (window, strength) with a window of WINDOWS."""
+    if state is not None and not (state in PARTS or (len(state) == 2 and state[0] in WINDOWS)):
+        raise ValueError(state)
+    rings = None if own else Rings(recs, rng, state if state in PARTS else None)
     heard = sorted(n for n in recs if recs[n].steps)
     weeks = sorted({recs[n].week for n in heard})
     if world == "redrawn":
@@ -290,7 +354,20 @@ def make_study(recs, rng, world="redrawn", own=False):
     for k, w in enumerate(pick):
         drawn[w] = drawn.get(w, 0) + 1
         units += [Unit(recs[n], k, recs[n] if own else rings.get(n, drawn[w]), drawn[w]) for n in by_week[w]]
-    return Study(recs, units, len(pick))
+    study = Study(recs, units, len(pick))
+    return study if state is None or state in PARTS else put(study, rng, *state)
+
+
+def put(study, rng, window, strength):
+    """T-4582: every beginning gets a new time in its recording, with a chance proportional to exp(strength x state).
+    The other bouts of the recording are left out. No click is changed."""
+    for u in study.units:
+        sums, new = u.table.tilt(window, strength), []
+        for begin, end, gap in beginnings(u.bouts, u.seconds):
+            at = EDGE + min(bisect.bisect_right(sums, rng.random() * sums[-1]), len(sums) - 1)
+            new.append((float(at), at + end - begin, gap))
+        u.bouts, u.marks = new, Marks(new, u.seconds)
+    return study
 
 
 def away(a, b):
@@ -441,8 +518,20 @@ def moved_again(study, rng):
     return a, an, e, en, e2, e2n
 
 
-def compare(study, rng, fair=True):
-    """Every comparison of the plan on one study: p values, scores, the two rules of the pages, and counts"""
+def equally_busy(study, rng):
+    """T-4582, G: one set with every beginning at a moment that the listeners of its recording left equally busy: A's sum"""
+    change = 0
+    for u in study.units:
+        t, alike = u.table, u.table.equally_busy()
+        for i in u.marks.at:
+            steps = alike[t.busy(i)]
+            change += t.change[steps[rng.randrange(len(steps))]]
+    return change
+
+
+def compare(study, rng, fair=True, matched=False):
+    """Every comparison of the plan on one study: p values, scores, the two rules of the pages, and counts.
+    matched (T-4582): G as well, drawn after everything else, so that no other number changes."""
     change, ratio, gate, ways, ways2 = scores(study)
     out = {}
     # A: after minus before against zero
@@ -486,6 +575,9 @@ def compare(study, rng, fair=True):
         out["FE+"] = band_one(e, [(s[2], s[3]) for s in sets])
         out["FE2"] = band_p(e2, [(s[4], s[5]) for s in sets])
         out["FE2+"] = band_one(e2, [(s[4], s[5]) for s in sets])
+    if matched:
+        sets = [(equally_busy(study, rng), cases) for _ in range(SETS)]
+        out["G"], out["G+"] = band_p((seen, cases), sets), band_one((seen, cases), sets)
     return out
 
 
@@ -526,12 +618,13 @@ def run(records, world, how, seeds, pool=None):
     return pool.map(one, jobs, chunksize=10) if pool else list(map(one, jobs))
 
 
-def false_alarm(test, records="test", world="redrawn", studies=200, seed=0, how=None):
-    """{level: (share of studies found, low, high)} for your own test(study, rng) -> p. how: "silence" or "exchange" plants a response."""
+def false_alarm(test, records="test", world="redrawn", studies=200, seed=0, how=None, state=None):
+    """{level: (share of studies found, low, high)} for your own test(study, rng) -> p. how: "silence" or "exchange" plants a response.
+    state: a world where caller and listeners share a state, see make_study."""
     recs, p = records_of(records), []
     for s in range(seed, seed + studies):
         rng = random.Random(s)
-        study = make_study(recs, rng, world)
+        study = make_study(recs, rng, world, state=state)
         if how:
             plant(study, how, rng)
         p.append(test(study, rng))

@@ -2,6 +2,8 @@
 
 **Inconclusive for the paired forecast.** Seven of 158 linked codas had readable pre- and post-coda waves on both tags after spacing. All seven fell within the single joint 31 March / 1 April group. The registered leave-group-out forecast could issue zero phase comparisons on that support. A separate assay on 2,795 readable windows recovered a planted last-click anchor in 78.53% of windows weighted equally by tag, below the required 80%. A gradual change in swimming frequency was classed as last-click locking in 5.77%, above the 5% ceiling.
 
+*Added 28 December 2026 by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the [drifting posture](../../discoveries/drifting-posture.md) put right four of the 158 have readable waves on both tags, not seven, where 30 are asked. Still inconclusive. [Second round of the posture audit](../../experiments/posture-audit/second-round.md)
+
 2026-12-26 · @SeiOkami with Codex · exploratory
 [Registered before local scoring](https://github.com/SeiOkami/whales2human/blob/653b9383c7b3a2a8909f2a037603fb09dad77738/experiments/recheck-paired-coda-pitch-phase/plan.md) · [Parent T01](../../theories/current/dive-intention.md)
 

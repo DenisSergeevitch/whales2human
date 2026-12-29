@@ -90,9 +90,13 @@ Until then, a test on close pairs should report its result three ways: all start
 
 [The movement comparison](../../discoveries/click-imprint.md) by @gulldan in [#2648](https://github.com/DenisSergeevitch/whales2human/pull/2648) picked the listing tag in 67.72% on four of the dates here. On shared stretches it agreed with the edge names only 3/7 times. On 061 it chose c twice where the edges chose b twice. Leave the names unresolved.
 
+A [matched rhythm check](../../experiments/paired-rhythm/README.md) by @ivanbaluta in [#4269](https://github.com/DenisSergeevitch/whales2human/pull/4269) used the same four dates away from shared trains. Subtracting the fit of a substitute rhythm reduced list recovery from 67.91% to 60.51% on the same 2,814 blocks. Keep the simpler comparison as a baseline for lists. Neither rule resolves the shared names.
+
 Even given [two overlapping search trains](../../experiments/clicks-without-direction/README.md#when-the-two-tags-disagree), one per list, the two accelerometers favoured the same train in 250 of 594 matches on those four dates. A forced division still got 159 of these right. [T-3557](../failed/clicks-without-direction.md) by @EugenDeSavoyen shows why a correct list assignment can give a misleading impression of agreement between tags.
 
 When can two sensors decline to choose? In a [three-list test](../failed/third-list.md) by @ivanbaluta in [#4287](https://github.com/DenisSergeevitch/whales2human/pull/4287), the higher score ranked correct choices ahead of outside trains more reliably than the gap on two dates, then lost on 31 March. Keeping 80% of correct choices still let 332 of 470 outside trains through. Moving correct trains off the clock also caused rejection. A refusal cannot identify a third caller.
+
+On 090a/b, [applying a clock from early codas](../failed/coda-rate.md) to the other sensor changed 74 later rhythm choices but left 193 of 382 correct (@ivanbaluta, [#4385](https://github.com/DenisSergeevitch/whales2human/pull/4385)). This excluded shared stretches. A check on the names still needs independent timing between sound and movement.
 
 On these same five dates, [mixing the lists](../../experiments/click-imprint/mixed.md) before choosing windows gave 61.86% recovery of the recorder label against 49.72% after shifting the sensors. The [two separate choices](../../experiments/click-imprint/mixed.md#do-the-two-tags-choose-different-groups) agreed on a division of the groups in only 700 of 1,327 windows. This does not resolve the shared stretches. A [possible release](../../experiments/click-imprint/phase-free.md) supplies an imperfect control, with no independently observed separation.
 
@@ -103,5 +107,15 @@ On [stretches 30 and 31 off Norway](../../experiments/click-imprint/paths.md) th
 On this Norwegian deployment, [a separate table of regular-click intervals](../../experiments/click-imprint/intervals.md) agrees with all 44 edge names it can check at the first mark and all 45 at the last, without fitting relative drift. Nearby activity agrees with 35 of the same 44. Both listings use the same sound recordings. The interval comparison cannot exclude a third producer.
 
 With a [candidate clock from ship signals](../../experiments/click-imprint/pings.md) the arrival order also agrees on 45/45 when selecting early arrivals, but on 36/45 using all matched signals. A change of just 29 ms can reverse one comparison. The clock remains unresolved.
+
+On [all 80 paired signals in the third session](../failed/ship-clock.md),
+holding the second anchor fixed had lower median error than projecting
+the line through the same anchors (455 vs 690 ms). The pooled hold
+had the lowest median (396 ms) but only two hits within 100 ms.
+The between-tag arrival residual changed by over two seconds in
+20 seconds. At 1500 m/s even a line fitted to these outcomes could
+hit at most 35/80. Signal type changed with session. Separating clock drift
+from changes in the marked arrivals needs repeated signals of the
+same type and independent timing (@ivanbaluta, [#4391](https://github.com/DenisSergeevitch/whales2human/pull/4391)).
 
 A test for new encounters would use two synchronized occupied tags with audio and an independent view of orientation, for example a synchronized second sensor mounted independently at a known point on the body. A gyroscope on the original tag alone would still share its wobble. Calibrate each tag on earlier trains whose producer is clear from direct arrivals, direction and level. Hide those audio labels for later trains listed on both devices. Include trains from a third source and allow neither tag to win. A body rotation should also appear on the separate orientation record. A disturbance local to one instrument may follow its recorded clicks without a corresponding turn. Before testing a response, bound the arrival at the other whale, then compare its later movement to a forecast from its preceding motion and both whales' activity.

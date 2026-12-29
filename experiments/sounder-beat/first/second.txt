@@ -1,0 +1,17 @@
+limit 4: beat by this way in 41, by both 41, only by this way 0, only by pings.py 0
+limit 6: beat by this way in 41, by both 41, only by this way 0, only by pings.py 0
+limit 8: beat by this way in 41, by both 41, only by this way 0, only by pings.py 0
+limit 10: beat by this way in 41, by both 41, only by this way 0, only by pings.py 0
+limit 15: beat by this way in 41, by both 41, only by this way 0, only by pings.py 0
+weakest with a beat by pings.py:
+  VAC2019-510_20200124T040101Z 15.5
+  HAT2018-501_20190329T230105Z 16.2
+  VAC2019-510_20200330T190211Z 17.2
+  VAC2019-510_20200321T200211Z 19.5
+strongest without:
+  JAX2020-495_20201211T040101Z 3.0
+  BLE2019-705_20200615T221956Z 2.7
+  JAX2020-495_20200606T200103Z 2.3
+  WIL2019-532_20200428T165729Z 1.8
+  WIL2020-371_20210517T050101Z 1.7
+  BLE2019-705_20200706T135956Z 1.5

@@ -1,0 +1,106 @@
+{
+    "data": {
+        "repository": {
+            "p4168": {
+                "number": 4168,
+                "state": "OPEN",
+                "headRefOid": "86a35a745a05a79898929547b4407cbc3856eeb7",
+                "headRefName": "research/s19a-same-vs-cross-caller-duration-lag1",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4168 · Same-caller vs. cross-caller lag-1 coda duration persistence in S19A (NOT_SUPPORTED)"
+            },
+            "p4169": {
+                "number": 4169,
+                "state": "OPEN",
+                "headRefOid": "3bb0ca19d13ae2d774b01a499611ca6b382bc79b",
+                "headRefName": "research/s19a-same-vs-cross-caller-nclicks-lag1",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4169 · Same-caller vs. cross-caller lag-1 click-count persistence in S19A (NOT_SUPPORTED)"
+            },
+            "p4170": {
+                "number": 4170,
+                "state": "OPEN",
+                "headRefOid": "3dc6f9a217fe268fa4e0b62018301c3dc7e9f0af",
+                "headRefName": "research/s19a-same-vs-cross-caller-mean-ici-lag1",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4170 · Same-caller vs. cross-caller lag-1 mean-ICI persistence in S19A (NOT_SUPPORTED)"
+            },
+            "p4171": {
+                "number": 4171,
+                "state": "OPEN",
+                "headRefOid": "06eaf6378f69510db47f444e72b0b5355dfe4372",
+                "headRefName": "research/s19a-same-vs-cross-caller-ici1-lag1",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4171 · Same-caller vs. cross-caller lag-1 opening-interval (ICI1) persistence in S19A (NOT_SUPPORTED)"
+            },
+            "p4173": {
+                "number": 4173,
+                "state": "OPEN",
+                "headRefOid": "f7f038cf97b450ecb2eae6dc7fbe21c6ec466ccf",
+                "headRefName": "research/s19a-same-vs-cross-caller-ici-last-lag1",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4173 · Same-caller vs. cross-caller lag-1 closing-interval (ICI_last) persistence in S19A (NOT_SUPPORTED)"
+            },
+            "p4195": {
+                "number": 4195,
+                "state": "OPEN",
+                "headRefOid": "485451ac984dd751af2be30545f56cbe3cd05c38",
+                "headRefName": "research/s19a-turn-partner-vs-recipient-ipi",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4195 · Partner vs. recipient median IPI (body-size proxy) coupling in S19A exchanges (NOT_SUPPORTED)"
+            },
+            "p4197": {
+                "number": 4197,
+                "state": "OPEN",
+                "headRefOid": "7fd9fa7515f6dcd00a4cf44e6e8415c24e22f2ef",
+                "headRefName": "research/s19a-ipi-vs-coda-duration",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4197 · Within-date median IPI (body-size proxy) vs. coda duration in S19A (NOT_SUPPORTED)"
+            },
+            "p4198": {
+                "number": 4198,
+                "state": "OPEN",
+                "headRefOid": "9eb1363e8cb4604a8b8fb204159a187e02a59696",
+                "headRefName": "research/s19a-ipi-vs-mean-ici",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4198 · Within-date median IPI (body-size proxy) vs. coda tempo (mean ICI) in S19A (NOT_SUPPORTED)"
+            },
+            "p4199": {
+                "number": 4199,
+                "state": "OPEN",
+                "headRefOid": "83a0a670810d9696201096d23e1c58fb4be128ec",
+                "headRefName": "research/s19a-within-coda-ipi-last-vs-first",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4199 · Within-coda final vs. opening IPI ratio ln(IPI_last / IPI_first) in S19A (NOT_SUPPORTED)"
+            },
+            "p4200": {
+                "number": 4200,
+                "state": "OPEN",
+                "headRefOid": "ac5eae75a85f99a75667fbf237bae15d893d0178",
+                "headRefName": "research/s19a-overlap-vs-nonoverlap-ipi",
+                "headRepositoryOwner": {
+                    "login": "kviz781"
+                },
+                "title": "T-4200 · Overlapping vs. non-overlapping exchange coda median IPI in S19A (NOT_SUPPORTED)"
+            }
+        }
+    }
+}

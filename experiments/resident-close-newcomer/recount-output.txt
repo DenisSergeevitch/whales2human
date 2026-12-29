@@ -1,0 +1,12 @@
+new_tracks 7053
+bearing_pairs 3762
+echo_pairs 857
+scored_pairs 586
+recorder_days 37
+recorders 4
+drop_echo 2905
+drop_no_comparison 271
+primary 5.883821
+day_spread -154.001545 182.307324
+shift_p 0.4050
+VERDICT inconclusive

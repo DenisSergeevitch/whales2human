@@ -1,0 +1,4 @@
+16000 samples a second, start 0.7: period 3.000000 s, gap 0.55001 s, last ping +0.0009 s from the truth, pulses drift by +0.17 ms over the train: right
+16000 samples a second, start 2.95: period 3.000000 s, gap 0.55005 s, last ping +0.5510 s from the truth, pulses drift by +0.00 ms over the train: right
+32000 samples a second, start 0.7: period 3.000000 s, gap 0.55000 s, last ping +0.0010 s from the truth, pulses drift by -0.00 ms over the train: right
+32000 samples a second, start 2.95: period 3.000000 s, gap 0.55000 s, last ping +0.5510 s from the truth, pulses drift by -0.00 ms over the train: right

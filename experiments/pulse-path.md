@@ -15,6 +15,10 @@ Neither this example nor the new test explains the 1.37 ms disagreement
 in the earlier tags. The [turn forecast](../theories/failed/pulse-turn-5s.md)
 remains retired.
 
+The [stereo decay follow-up](stereo-ringdown/README.md) used S07 and tested
+an early-only waveform forecast. It was inconclusive after poor recovery of
+planted late pulses.
+
 [WhaleSonic, Rychen et al.](../SOURCES.md#s09-whalesonic) recorded mixed
 sources in Norway. Logs mention sperm whales. No species or individual
 is assigned to these events. A single click can reach several buoys.

@@ -1,0 +1,23 @@
+S62R main 33 files verified; K, min, max: 41 -4 2
+S62R six 33 files verified; K, min, max: 41 -4 2
+S62R shift 33 files verified; K, min, max: 42 -7 1
+S62R w04 33 files verified; K, min, max: 47 -4 2
+any-size wins 2 must drop at least 1 attained by dropping ties: True
+refill after taking all possible wins: ties available 39 ties needed 38
+moves by first entry vs B6 (before, at, after); stricter moves: 3 2 2 2
+moves needed for positive: 12
+none raw pp; omit-file min max: -18.007 -19.442 -16.249 min without CETI23-203
+move raw pp; omit-file min max: -6.565 -9.106 -2.757 min without CETI23-190
+strict raw pp; omit-file min max: -14.463 -15.750 -12.086 min without CETI23-190
+after raw pp; omit-file min max: -14.463 -19.160 -12.086 min without CETI23-223
+S05 main 17 files verified; K, min, max: 313 -20 8
+S05 six 17 files verified; K, min, max: 313 -20 8
+S05 shift 17 files verified; K, min, max: 319 -22 11
+any-size wins 9 must drop at least 133 attained by dropping ties: False
+refill after taking all possible wins: ties available 302 ties needed 171
+moves by first entry vs B6 (before, at, after); stricter moves: 14 0 23 15
+moves needed for positive: 13
+none raw pp; omit-file min max: -3.668 -4.520 -2.810 min without CETI23-277
+move raw pp; omit-file min max: +6.445 +5.716 +7.554 min without CETI23-294
+strict raw pp; omit-file min max: +0.630 -0.058 +1.200 min without CETI23-277
+after raw pp; omit-file min max: +2.808 +1.649 +3.546 min without CETI23-292

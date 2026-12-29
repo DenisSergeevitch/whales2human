@@ -1,0 +1,4 @@
+149 of 577 hunting rows have their own loudness, 17 tags
+In 65 of them three clicks or more follow the wide gap. The next three clicks against the nine before them: louder in 60%, 6 dB louder or more in 5%, 6 dB fainter or more in 2%
+own: 596 rows laid, 0 without sound
+even: 596 rows laid, 0 without sound

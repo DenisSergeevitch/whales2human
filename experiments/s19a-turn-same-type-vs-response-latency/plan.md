@@ -1,0 +1,24 @@
+    # Frozen Plan: Same-type vs. different-type non-overlapping response latency in S19A
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Duplicate-row & overlap safeguards (`SOURCES.md`):** Keep strictly **one tag view per `Date`** (tag with most rows, tie-broken lexicographically) to avoid the 454 dual-tag duplicates (`T-3074`). Require strict causal non-overlap (`gap = TsTo_B - (TsTo_A + Duration_A) > 0`) within the same `(REC, Bout)` and distinct local whale roles (`Whale_A != Whale_B`).
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3388, T-3549, T-3572, T-3597, T-3635, T-4077, T-4078, T-4110–T-4114. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 4 (Listener / non-overlapping cross-whale turn-taking on reused `S19A`); does not establish causation or translation.
+    - **Question:** In one-view-per-date `S19A` non-overlapping turns (`0 < t_B_start - t_A_end <= 5.0 s`, same `REC` & `Bout`, `Whale_A != Whale_B`), does `ln(median_gap_same_type / median_gap_diff_type)` (comparing `guy_coda_type_B == guy_coda_type_A` vs. different) differ systematically from zero across recording dates?
+    - **Closest prior result & distinction:** Closest prior results are `T-3388`, `T-3549`, `T-3572`, `T-3597`, and `T-4110`–`T-4114`. Here we test a distinct turn-handover / type-matching / within-REC tempo-matching coupling on the same 18 `S19A` dates.
+    - **Strongest competing explanation:** Common coda types occurring in denser, faster-paced bouts regardless of active type matching.
+    - **Unit of comparison & inclusion rule:** Recording date (`Date`), one tag view per date; a date qualifies if it has `>= 3` same-type turns and `>= 3` different-type turns.
+    - **Statistic:** Within-date `ln(median_gap_same / median_gap_diff)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Non-overlapping turns (`0 < gap <= 5.0 s`, non-empty `guy_coda_type`, `>= 3` same & `>= 3` diff per date).
+- **`G1`**: Tighter response window `0 < gap <= 2.0 s` (`>= 3` same & `>= 3` diff per date).
+- **`G2`**: Exclude recording `sw061b00` (`>= 3` same & `>= 3` diff per date).
+- **`G3`**: Restricted to focal tag wearer as recipient (`Focal_B == 1`) (`>= 3` same & `>= 3` diff per date).
+- **`G4`**: Restricted to `nClicks_A >= 4` and `nClicks_B >= 4` (`>= 3` same & `>= 3` diff per date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; compute per-date statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws over the `U` dates (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612351` and `idx = 0..4` for `P1..G4` (and `SEED + 999 + date_idx` for 200 within-`REC` shuffles in `G4` when applicable).
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1, G1, G2, G3, G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

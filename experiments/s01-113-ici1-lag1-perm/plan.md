@@ -1,0 +1,21 @@
+    # Frozen Plan: Fixed-type lag-1 opening-gap (ICI1) persistence in Dominica 1+1+3 codas (S01)
+
+    - **Dataset (reused):** `S01` (`DominicaCodas.csv`, SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`, 8,719 codas; Sharma et al. 2024, Project CETI / Dominica Sperm Whale Project). Restricted strictly to coda type `1+1+3` (`nClicks == 5`, 4 positive ICIs) so coda-type repetition cannot drive lag-1 persistence.
+    - **Earlier looks on `S01`:** W01, W04, T-2631, T-3074, T-4158–T-4162, T-4179–T-4183. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (within-type sequential rubato/tempo persistence); zero listener, recipient, or causation claim.
+    - **Question:** Strictly within `1+1+3` codas ordered by `codaNUM2018` per `Date` in reused `S01`, does opening gap (`ICI1`) show positive lag-1 Spearman persistence above 200 within-date permutations?
+    - **Closest prior result & distinction:** Directly follows up `T-4158`–`T-4162` by holding coda type strictly constant (`1+1+3`) so coda-type bout clustering cannot explain lag-1 autocorrelation.
+    - **Strongest competing explanation:** Single-caller tempo drift or social-unit bout clustering.
+    - **Statistic:** Within each qualifying date (`>= 8` codas), `excess_rho = obs_rho(x[:-1], x[1:]) - mean(200 within-date shuffles)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All `1+1+3` codas (`nClicks == 5`, 4 positive ICIs), ordered by `codaNUM2018` within `Date` (`>= 8` codas/date).
+- **`G1`**: High-sample dates (`>= 15` codas/date).
+- **`G2`**: Clustered by social `Unit` (mean of per-date excess lag-1 Spearman per `Unit`, excluding empty/`UNK`).
+- **`G3`**: Trimmed duration `0.5 <= Duration <= 2.0` s (`>= 8` codas/date).
+- **`G4`**: Known social units only (`Unit` non-empty and `!= 'UNK'`, by `Date`).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`Date`, or `Unit` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612482` and `idx = 0..4` for `P1..G4` (and `SEED + 999 + date_idx` for 200 within-date shuffles).
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

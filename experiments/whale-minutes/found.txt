@@ -1,0 +1,72 @@
+66 fast whales, each with all and with half of its clicks, and 22 slow ones as they are. The middle click lay within 0.0 dB of the level
+
+found: 66 fast, 22 slow
+   dB | fast | the same whale half as fast | difference (95%) | slow by nature
+    6 |   3% |   0% | +3% (+0% to +8%) |   0%
+    8 |   8% |   2% | +6% (+2% to +12%) |   0%
+   10 |  27% |   5% | +22% (+12% to +33%) |   5%
+   12 |  59% |  21% | +38% (+26% to +50%) |  41%
+   14 |  89% |  39% | +51% (+39% to +62%) |  64%
+   16 |  94% |  67% | +27% (+17% to +36%) |  68%
+   18 |  97% |  77% | +20% (+11% to +28%) |  91%
+   20 |  97% |  84% | +13% (+6% to +20%) |  95%
+   10, 12, 14, 16, 18 dB together: +31% (+26% to +37%). By the plan: a slow whale is lost clearly more often
+   half of them at 11.4 dB if fast, at 14.8 if half as fast, +3.4 dB (+2.7 to +3.9), slow by nature at 12.8
+
+found, and good for questions of pace: 66 fast, 22 slow
+   dB | fast | the same whale half as fast | difference (95%) | slow by nature
+    6 |   2% |   0% | +2% (+0% to +5%) |   0%
+    8 |   5% |   0% | +5% (+0% to +11%) |   0%
+   10 |  24% |   2% | +22% (+13% to +32%) |   0%
+   12 |  55% |  14% | +40% (+28% to +52%) |  18%
+   14 |  86% |  30% | +57% (+45% to +68%) |  50%
+   16 |  91% |  55% | +36% (+26% to +46%) |  64%
+   18 |  97% |  67% | +30% (+20% to +41%) |  86%
+   20 |  97% |  71% | +26% (+16% to +36%) |  95%
+   10, 12, 14, 16, 18 dB together: +37% (+31% to +43%)
+   half of them at 11.7 dB if fast, at 15.6 if half as fast, +3.9 dB (+3.2 to +5.0), slow by nature at 14.0
+
+the same with the right pace: 66 fast, 22 slow
+   dB | fast | the same whale half as fast | difference (95%) | slow by nature
+    6 |   0% |   0% | +0% (+0% to +0%) |   0%
+    8 |   5% |   0% | +5% (+0% to +11%) |   0%
+   10 |  21% |   2% | +19% (+11% to +29%) |   0%
+   12 |  48% |  13% | +36% (+24% to +48%) |  18%
+   14 |  86% |  30% | +57% (+45% to +68%) |  50%
+   16 |  91% |  53% | +38% (+27% to +49%) |  64%
+   18 |  97% |  65% | +32% (+22% to +42%) |  82%
+   20 |  95% |  69% | +27% (+17% to +37%) |  95%
+   10, 12, 14, 16, 18 dB together: +36% (+31% to +42%)
+   half of them at 12.1 dB if fast, at 15.7 if half as fast, +3.7 dB (+3.0 to +4.9), slow by nature at 14.0
+
+the same with the right spacing of the pulses, of those that had one: 57 fast, 19 slow
+   dB | fast | the same whale half as fast | difference (95%) | slow by nature
+    6 |   0% |   0% | +0% (+0% to +0%) |   0%
+    8 |   5% |   0% | +5% (+0% to +12%) |   0%
+   10 |  16% |   3% | +13% (+5% to +22%) |   0%
+   12 |  37% |  11% | +25% (+14% to +38%) |  11%
+   14 |  68% |  25% | +44% (+31% to +56%) |  37%
+   16 |  77% |  37% | +40% (+29% to +52%) |  58%
+   18 |  81% |  50% | +31% (+20% to +42%) |  79%
+   20 |  82% |  53% | +30% (+18% to +42%) |  89%
+   10, 12, 14, 16, 18 dB together: +31% (+24% to +38%)
+   half of them at 12.8 dB if fast, at 18.0 if half as fast, +5.2 dB (+3.7 to +7.2), slow by nature at 15.2
+
+What the column `loud` says of a whale that is found, middle one (half of them):
+    6 dB | - | - | -
+    8 dB | 14.8 (13.2 to 16.2) | - | -
+   10 dB | 16.0 (15.1 to 17.3) | 17.8 (15.4 to 18.1) | -
+   12 dB | 15.9 (15.1 to 17.5) | 16.5 (15.8 to 17.5) | 16.4 (15.3 to 17.1)
+   14 dB | 16.8 (15.6 to 18.4) | 17.3 (15.8 to 18.4) | 17.2 (16.4 to 18.3)
+   16 dB | 17.8 (17.0 to 19.2) | 17.9 (17.1 to 19.2) | 18.1 (17.6 to 19.1)
+   18 dB | 19.6 (18.4 to 20.1) | 19.2 (18.6 to 20.2) | 19.8 (18.9 to 20.6)
+   20 dB | 20.8 (20.2 to 21.4) | 20.9 (20.4 to 21.6) | 20.9 (20.6 to 22.0)
+Good for questions of pace, but the pace is wrong by more than 10%: 19 of 686
+   0.656 for 0.591 at 12 dB, fast, all
+   0.618 for 0.548 at 12 dB, fast, all
+   0.798 for 0.894 at 20 dB, fast, other half
+   0.846 for 0.730 at 18 dB, slow, all
+   0.664 for 0.585 at 20 dB, fast, all
+   0.854 for 0.762 at 18 dB, fast, half
+   0.893 for 0.772 at 20 dB, fast, half
+   0.934 for 0.829 at 12 dB, fast, other half

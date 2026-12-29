@@ -89,6 +89,13 @@ and 2/60 others. This comparison pools different movement histories.
   prior weights two and fifty, .001225 with a five-second limit
   (65 recent) and .006553 with twenty seconds (98 recent).
 
+A [cross-study check](shared-pressure.md) found that all three March 19
+gains use future pressure readings also scored for ascent in T-3636.
+Only two match by call. Dropping the three March 19 calls with matching
+decision ticks leaves +.003122 overall. Dropping all five with shared
+future readings leaves one tie that day and −.000316 overall, with the
+original fits fixed.
+
 ## What would resolve it?
 
 The [southwest Indian Ocean search](../../experiments/paired-previous-archive.md)

@@ -1,0 +1,5 @@
+# Recheck two count forecasts after the S19A audit
+
+@Grigory1606 with OpenAI Codex. This records a retrospective correction after local scoring. No new encounters or prospective test. [Sergey Nechaev's #4592](https://github.com/DenisSergeevitch/whales2human/pull/4592) supplies the alternative rows.
+
+Hold the seven recording dates and both parent rules fixed. Compare released counts, counts reconciled to duration without splitting, and split rows under both clocks. For [#4236](https://github.com/DenisSergeevitch/whales2human/pull/4236) check whether B continues past click five after a completed long A, conditioning on tag, section and prior B count. Trace the sole matched difference. For [#4240](https://github.com/DenisSergeevitch/whales2human/pull/4240) check whether copying A's visible count class at B's onset beats own history with fixed or context weights. Preserve both parent criteria. A change of sign, a positive optimal weight or more discordant matched dates would challenge the earlier summaries. Role labels do not establish a listener or a response.

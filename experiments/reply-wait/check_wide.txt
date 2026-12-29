@@ -1,0 +1,16 @@
+margin 0.5 library 1043 median spacing 4.447 s
+cut False rows 1025 identical pairs and turns, 1000 shuffles
+ original [0.60028299 0.51778513] own [0.60385605 0.51316342]
+cut True rows 934 identical pairs and turns, 1000 shuffles
+ original [0.62577135 0.53637792] own [0.62486982 0.5388968 ]
+overlaps 115
+raw panels by number of eligible dates [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 200]
+cut panels by number of eligible dates [0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 189]
+margin 1.6 library 1026 median spacing 4.463 s
+cut False rows 1011 identical pairs and turns, 1000 shuffles
+ original [0.64207421 0.48538535] own [0.63647936 0.48632219]
+cut True rows 904 identical pairs and turns, 1000 shuffles
+ original [0.63963405 0.54133168] own [0.63826084 0.54198366]
+overlaps 0
+raw panels by number of eligible dates [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 200]
+cut panels by number of eligible dates [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 197]
