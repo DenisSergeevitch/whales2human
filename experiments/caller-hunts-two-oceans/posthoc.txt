@@ -1,0 +1,64 @@
+POST-HOC DIAGNOSTICS ONLY — frozen verdicts in summary.json are unchanged.
+========================================================================
+
+[GULF] Two-sided diagnostics & FWD/REV summary
+  Q1 FWD: 3/92 (3.26%) vs 7.3940 (8.04%) | p_ge=0.9987 p_le=0.0119 p_2s=0.0238 | enc 3+/16- p_sign_2s=0.0044
+  Q1 REV: 8/103 (7.77%) vs 8.9123 (8.65%) | diff=-0.9123
+  Q2 FWD: 6/130 (4.62%) vs 11.6402 (8.95%) | p_ge=0.9978 p_le=0.0113 p_2s=0.0226 | enc 5+/18- p_sign_2s=0.0106
+  Q2 REV: 12/135 (8.89%) vs 15.1621 (11.23%) | diff=-3.1621
+
+[PACIFIC] Two-sided diagnostics & FWD/REV summary
+  Q1 FWD: 3/21 (14.29%) vs 2.2625 (10.77%) | p_ge=0.3745 p_le=0.9195 p_2s=0.7490 | enc 2+/3- p_sign_2s=1.0000
+  Q1 REV: 2/18 (11.11%) vs 3.2086 (17.83%) | diff=-1.2086
+  Q2 FWD: 3/29 (10.34%) vs 3.5736 (12.32%) | p_ge=0.8574 p_le=0.4925 p_2s=0.9850 | enc 2+/6- p_sign_2s=0.2891
+  Q2 REV: 5/23 (21.74%) vs 3.8519 (16.75%) | diff=+1.1481
+
+[GULF] Post-coda [z+3, z+30] mechanism audit (real n=92 vs shifted n=2472):
+  mean clicks/s [z+3,z+30)              : real=11.7657 vs shifted=12.4237 (diff=-0.6580)
+  frac gaps <0.4s [z+3,z+30)            : real=0.9548 vs shifted=0.9574 (diff=-0.0027)
+  frac 15s win >=6 clicks (0.12s-coll.) : real=0.9267 vs shifted=0.8943 (diff=+0.0324)
+  frac 15s win >=6 reg 0.4-2.0s ivs     : real=0.0121 vs shifted=0.0136 (diff=-0.0015)
+
+[PACIFIC] Post-coda [z+3, z+30] mechanism audit (real n=21 vs shifted n=432):
+  mean clicks/s [z+3,z+30)              : real=8.5873 vs shifted=6.7362 (diff=+1.8511)
+  frac gaps <0.4s [z+3,z+30)            : real=0.8623 vs shifted=0.8729 (diff=-0.0106)
+  frac 15s win >=6 clicks (0.12s-coll.) : real=0.8677 vs shifted=0.7142 (diff=+0.1535)
+  frac 15s win >=6 reg 0.4-2.0s ivs     : real=0.0353 vs shifted=0.0083 (diff=+0.0270)
+
+[GULF] Deployment-level Q1 breakdown (18 deployments with >=1 silent call):
+  deployment     wins  sil  hit   usual    diff
+  dep01_s1          4    4    0   0.550  -0.550
+  dep01_s3          2    2    1   0.964  +0.036
+  dep01_s6          3    5    1   0.219  +0.781
+  dep01_s7          6    6    0   0.778  -0.778
+  dep02_s1          6    7    0   0.066  -0.066
+  dep02_s3          3    4    0   0.000  +0.000
+  dep02_s6          7    8    0   0.348  -0.348
+  dep02_s7          3    4    0   0.000  +0.000
+  dep02_s9_2        8    8    0   0.376  -0.376
+  dep03_s1          7    8    0   0.253  -0.253
+  dep03_s3          7    7    0   1.508  -1.508
+  dep03_s6          8    8    0   0.578  -0.578
+  dep03_s7          1    1    0   0.000  +0.000
+  dep03_s9          3    3    0   0.429  -0.429
+  dep04_s3          4    5    0   0.000  +0.000
+  dep04_s6          7    7    1   1.325  -0.325
+  dep04_s7          2    2    0   0.000  +0.000
+  dep04_s9          3    3    0   0.000  +0.000
+  Leave-one-deployment-out excess rate range: [-0.059480, -0.033949] (all negative? True)
+
+[GULF] Q1 by primary click-count quartiles ([47, 2057, 4142, 5625, 9496]):
+  Q1 [  47, 2057]: 21 wins, 1/22 vs 2.352 (diff=-1.352, rate=0.045 vs 0.107)
+  Q2 [2057, 4142]: 21 wins, 1/22 vs 4.385 (diff=-3.385, rate=0.045 vs 0.199)
+  Q3 [4142, 5625]: 21 wins, 0/22 vs 0.255 (diff=-0.255, rate=0.000 vs 0.012)
+  Q4 [5625, 9496]: 21 wins, 1/26 vs 0.402 (diff=+0.598, rate=0.038 vs 0.015)
+
+[ALL 6 Q1 HITS — IPI inspection (Q3 pooled MAD > 0.15 ms -> 0 pairs)]
+  gulf    G6_009 (G2_002, dep01_s3): ca=179.84 cz=180.16 s_first=206 (wait=25.84s) | coda n=6 med=2.865 mad=0.018 | hunt n=36 med=2.923 mad=0.200
+  gulf    G6_016 (G2_006, dep01_s6): ca=257.93 cz=280.47 s_first=284 (wait=3.53s) | coda n=232 med=2.954 mad=0.380 | hunt n=44 med=2.237 mad=0.236
+  gulf    G6_187 (G2_082, dep04_s6): ca=177.38 cz=182.62 s_first=186 (wait=3.38s) | coda n=16 med=3.471 mad=0.195 | hunt n=11 med=4.160 mad=0.005
+    G6_187 coda IPIs (ms): [2.7613, 2.0368, 2.2445, 3.1261, 3.4808, 3.4808, 3.4605, 2.0976, 4.1547, 4.1496, 3.4707, 3.4656, 3.4707, 3.4909, 3.5163, 6.5664]
+    G6_187 hunt IPIs (ms): [3.1464, 4.1547, 4.1597, 4.1648, 4.1597, 4.1597, 4.1648, 2.4371, 4.1547, 4.1648, 4.1597]
+  pacific P6_003 (P2_014, hawaii_k_33): ca=179.64 cz=180.36 s_first=194 (wait=13.64s) | coda n=7 med=4.290 mad=1.000 | hunt n=23 med=5.260 mad=2.155
+  pacific P6_036 (P2_012, phr_b_13): ca=179.77 cz=180.23 s_first=205 (wait=24.77s) | coda n=8 med=4.055 mad=0.688 | hunt n=35 med=3.645 mad=0.545
+  pacific P6_037 (P2_021, phr_b_15): ca=178.75 cz=181.25 s_first=210 (wait=28.75s) | coda n=22 med=2.998 mad=0.305 | hunt n=48 med=2.255 mad=0.215

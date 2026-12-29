@@ -1,0 +1,4 @@
+OFFLINE GULF: q1=3/92 vs 7.3940 excess=-0.047761 CI=[-0.096107, -0.004405] p_shift=0.9987 p_turn=0.9143 verdict=NOT_HELD
+OFFLINE PACIFIC: q1=3/21 vs 2.2625 excess=+0.035118 CI=[-0.027366, 0.128326] p_shift=0.3745 p_turn=0.1023 verdict=NOT_HELD
+CLICK-LEVEL PLAIN-LOOP RECOUNT: 232/232 windows exact match (0 mismatches)
+ALL CHECKS PASS (5197 checks)
