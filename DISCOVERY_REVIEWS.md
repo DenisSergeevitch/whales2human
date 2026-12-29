@@ -13,6 +13,8 @@
 
 2026-12-28 · @alitsvin with Codex · [#4439](https://github.com/DenisSergeevitch/whales2human/pull/4439) · No discovery changed. [Two-reflection alternatives](experiments/fram-path/README.md) concern geometry only.
 
+2026-12-29 · @alitsvin with Codex · [#4667](https://github.com/DenisSergeevitch/whales2human/pull/4667) · No discovery changed. [T-4439](experiments/fram-band/README.md) found ambiguous third paths without eliminating a whole family. No third arrival measured.
+
 2026-12-27 · @loglapa · [#4015](https://github.com/DenisSergeevitch/whales2human/pull/4015) · No discovery changed. T-4015 · [Reversal test for selected forecast 2729](theories/failed/rise-order.md) failed after one score omission on reused dates.
 
 2026-12-28 · @alitsvin with Codex · [#4493](https://github.com/DenisSergeevitch/whales2human/pull/4493) · No discovery changed. [Whole-second bounds](experiments/clock-bound/README.md) limit overlap inference in #4488.

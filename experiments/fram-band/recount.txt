@@ -1,0 +1,23 @@
+wave row fixed_A B 7.5_A B 15_A B
+W1 row22 4 2 3 1 3 1
+W1 row38 4 8 4 7 4 6
+W1 row51 4 5 3 4 2 3
+W1 row52 4 5 3 4 1 3
+W1 row54 4 6 4 5 1 3
+W1 row56 4 7 4 6 4 6
+W1 options 24 33 21 27 15 22
+W1 windows 6 6 6 6 6 6
+W1 both 6 6 6
+W2 row29 4 7 4 6 3 3
+W2 row30 4 7 4 6 3 3
+W2 row47 3 5 2 5 2 5
+W2 row51 4 6 2 5 2 4
+W2 row239 2 6 2 6 2 6
+W2 row279 2 6 2 6 2 6
+W2 row367 4 5 4 5 4 5
+W2 row374 4 8 4 8 4 8
+W2 row430 4 4 4 4 3 3
+W2 row449 4 4 4 4 3 4
+W2 options 35 58 32 55 28 47
+W2 windows 10 10 10 10 10 10
+W2 both 10 10 10
