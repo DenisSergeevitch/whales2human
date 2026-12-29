@@ -1,0 +1,15 @@
+sha256: 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 (MATCH)
+coda_pairs_remaining: 0
+qualifying_turns: 992
+P1        U=13 n=  987 mean_r=-0.07920065 (diff=0.00e+00) p=0.31347656 (diff=0.00e+00)
+G1        U=13 n=  987 mean_r=-0.04248313 (diff=0.00e+00) p=0.41577148 (diff=0.00e+00)
+G2        U=13 n=  987 mean_r=-0.16966841 (diff=0.00e+00) p=0.01025391 (diff=0.00e+00)
+G3        U=12 n=  526 mean_r=-0.08046772 (diff=0.00e+00) p=0.35693359 (diff=0.00e+00)
+G4        U= 9 n=  343 mean_r=-0.12154047 (diff=0.00e+00) p=0.28906250 (diff=0.00e+00)
+G5        U=13 n=  987 mean_r=-0.03653624 (diff=0.00e+00) p=0.69946289 (diff=0.00e+00)
+G6_past   U=13 n=  898 mean_r=-0.06494743 (diff=0.00e+00) p=0.44433594 (diff=0.00e+00)
+G6_future U=13 n=  898 mean_r=+0.01406539 (diff=0.00e+00) p=0.89160156 (diff=0.00e+00)
+G7        U=13 n=  987 mean_r=-0.04094668 (diff=0.00e+00) p=0.44116211 (diff=0.00e+00)
+max_abs_diff: 0.00e+00
+verdict: NOT_SUPPORTED
+CHECK_PASS
