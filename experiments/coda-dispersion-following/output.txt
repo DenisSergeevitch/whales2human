@@ -1,0 +1,26 @@
+=== Cross-Whale Within-Coda Rhythmic Dispersion Following ===
+VERDICT: NOT_SUPPORTED
+S01 rows=3840 (unused=1387, dev=2453), context=1593, retained=332, excl={'no_prev_B': 80, 'no_heard_cue': 444, 'duplicate': 3, 'short_or_invalid_T': 1}, dup_pairs=58
+S05 rows=5731, retained=2321, excl={'no_prev_B': 239, 'no_heard_cue': 3135, 'short_or_invalid_T': 36}
+Primary S01 LODO (7 dates, n=332): MSE0=0.00774053, MSE1=0.00795372, Gain=-0.00021319 (-2.754%), pos_dates=2/7, pos_betas=7/7
+  Shuffle null (1000): median=+0.00007391, q95=+0.00040871, ge=926/1000, p=0.9261
+  Rotation null (1000): median=+0.00005274, q95=+0.00036768, ge=899/1000, p=0.8991
+Per-date S01 breakdown:
+  2014-04-16: n= 17, MSE0=0.036384, MSE1=0.036315, Gain=+0.000069, beta_z=+0.009039
+  2014-04-24: n= 13, MSE0=0.000701, MSE1=0.000757, Gain=-0.000057, beta_z=+0.010612
+  2014-04-29: n=  1, MSE0=0.000545, MSE1=0.000962, Gain=-0.000417, beta_z=+0.010376
+  2015-03-02: n=178, MSE0=0.008523, MSE1=0.009334, Gain=-0.000810, beta_z=+0.018505
+  2015-03-19: n= 34, MSE0=0.003228, MSE1=0.002792, Gain=+0.000436, beta_z=+0.007085
+  2015-03-26: n= 83, MSE0=0.003377, MSE1=0.003685, Gain=-0.000309, beta_z=+0.013691
+  2015-03-31: n=  6, MSE0=0.001426, MSE1=0.001831, Gain=-0.000405, beta_z=+0.010897
+Drop dominant (2015-03-02) 6-date LODO: Gain=+0.00010284 (+1.619%), pos_dates=2/6
+Time-mirror placebo (n=253, 6 dates): Past H Gain=-0.00028765 (-2.873%), Unheard Future F Gain=-0.00021784 (-2.175%), Diff=-0.00006981
+Same-click-count subset (n=186, 6 dates): Gain=-0.00003507 (-1.739%), pos_dates=3/6
+5-click subset (n=186, 6 dates): Gain=-0.00003507 (-1.739%), pos_dates=3/6
+S05 independent transfer (n=2321, 17 recs>=10): MSE0=0.01980717, MSE1=0.01966957, Gain=+0.00013760 (+0.695%), pos_recs=13/17, pooled_gain=+0.00014763
+Planted-effect power check (y' = y + k*z):
+  k=0.10: Gain=+0.00035683 (+4.30%), pos_dates=2/7, pos_betas=7/7, p_shuf=0.0100, p_rot=0.0040, nodom=+0.00148816, pass_abcd=False
+  k=0.20: Gain=+0.00226951 (+22.21%), pos_dates=3/7, pos_betas=7/7, p_shuf=0.0010, p_rot=0.0010, nodom=+0.00416027, pass_abcd=False
+  k=0.25: Gain=+0.00372935 (+31.95%), pos_dates=4/7, pos_betas=7/7, p_shuf=0.0010, p_rot=0.0010, nodom=+0.00597887, pass_abcd=False
+  k=0.35: Gain=+0.00765602 (+49.09%), pos_dates=7/7, pos_betas=7/7, p_shuf=0.0010, p_rot=0.0010, nodom=+0.01058117, pass_abcd=True
+Criteria: {'a_perm_rot': False, 'b_pos_dates_ge5': False, 'c_pos_betas_ge5': True, 'd_drop_dominant_pos': True, 'e_past_gt_future': False, 's05_transfer_pos': True}
