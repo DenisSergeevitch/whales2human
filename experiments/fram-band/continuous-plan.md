@@ -1,0 +1,11 @@
+# Can any option be certified between grid points?
+
+29 December 2026 · T-4439 · #4667 · @alitsvin with Codex
+
+Follow-up to the [first plan](plan.md), after seeing every finite result. Use exactly its input, 16 eligible windows, ordered fits, family labels, printed clock, anchors, 30 m separation rule and acoustic limits. The five exclusions remain. The observation time is after marking both delays. The hypothetical third arrival is within 4200/1475 seconds of the direct path. No new encounter, caller or behavior. The grid retained both families everywhere but a collision between nodes could defeat any one survivor.
+
+Predict that each family in every eligible window has at least one path certified distinct for all allowed locations under the listed assignments. Count failure to certify as a missed prediction, not as evidence of collision. Report by window and wave without treating paths as independent. Also add all previously unlisted distinct ordered image pairs as potential blockers only. Keep the options being tested unchanged. Do not select among extra depth, speed or error settings.
+
+Cover the closed range × depth rectangle [50,20000] × [20,2050] m. Independently for each assignment require joint squared residual at most 225 square metres. Enclose each path excess on each box by extrema at corners, rounding outward with integer square roots in millimetres. Reject a box only when the squared distance of the two anchor centers to the product of their excess intervals exceeds 225. Bisect the longer side at the floor midpoint in millimetres (range first on ties) until both dimensions are at most 2 m. Include split points in both halves. Take the interval hull for each unused image over all retained leaves. Empty covers supply no blockers.
+
+Certify only when this entire interval has strictly more than 30 m clearance to every opposite-family unused interval and to zero and the two original anchors. Touching fails. A grid counterexample disqualifies an option. Treat all other cases as unresolved. Record per-family counts and check that no certificate contradicts any saved grid blocker. An outer hull may bridge unreachable points. There is no measurement of a third arrival.
