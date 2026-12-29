@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4726 · Second vs. third interval ratio ln(ICI2 / ICI3) in one-copy Dominica 1+1+3 codas (S01) (SUPPORTED)
+
+- [Theory note](../theories/current/s01-113-ici2-vs-ici3-ratio.md) · [Frozen plan](s01-113-ici2-vs-ici3-ratio/plan.md) · [Score](s01-113-ici2-vs-ici3-ratio/score.py) · [Independent check](s01-113-ici2-vs-ici3-ratio/check.py) · [PR #4726](https://github.com/DenisSergeevitch/whales2human/pull/4726)
+
+```bash
+python3 experiments/s01-113-ici2-vs-ici3-ratio/score.py --self-test
+python3 experiments/s01-113-ici2-vs-ici3-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s01-113-ici2-vs-ici3-ratio.json
+python3 experiments/s01-113-ici2-vs-ici3-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s01-113-ici2-vs-ici3-ratio.json
+```
+
+Expect: `SUPPORTED`, `P1=0.5656` (`p=0.0001`, `56` dates, `3312` codas), `CHECK_PASS max_diff=1.110e-16`.
