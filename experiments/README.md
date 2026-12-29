@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4706 · Closing step ratio ln(ICI5 / ICI4) in 6-click Pacific codas (S02) (SUPPORTED)
+
+- [Theory note](../theories/current/s02-6click-ici5-vs-ici4-ratio.md) · [Frozen plan](s02-6click-ici5-vs-ici4-ratio/plan.md) · [Score](s02-6click-ici5-vs-ici4-ratio/score.py) · [Independent check](s02-6click-ici5-vs-ici4-ratio/check.py) · [PR #4706](https://github.com/DenisSergeevitch/whales2human/pull/4706)
+
+```bash
+python3 experiments/s02-6click-ici5-vs-ici4-ratio/score.py --self-test
+python3 experiments/s02-6click-ici5-vs-ici4-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s02-6click-ici5-vs-ici4-ratio.json
+python3 experiments/s02-6click-ici5-vs-ici4-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s02-6click-ici5-vs-ici4-ratio.json
+```
+
+Expect: `SUPPORTED`, `P1=0.2547` (`p=0.0001`, `130` dates, `2909` codas), `CHECK_PASS max_diff=5.551e-17`.
