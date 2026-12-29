@@ -1,0 +1,5 @@
+=== Independent Stdlib Verification (check.py) ===
+Checks passed: 160/160
+Max absolute numeric diff: 2.542e-13 (tol=1.0e-10)
+Independent-seed (seed=20261230, N=200) shuffle p_upper: 0.0249 (ref=0.0120)
+STATUS: PASS

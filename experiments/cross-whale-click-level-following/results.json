@@ -1,0 +1,505 @@
+{
+  "slug": "cross-whale-click-level-following",
+  "seed": 20261229,
+  "verdict": "INCONCLUSIVE",
+  "floor_ok": true,
+  "counts": {
+    "recordings_total": 58609,
+    "recordings_kept": 37608,
+    "tracks_in_kept_recs": 15573,
+    "tracks_after_screens": 14887,
+    "ordered_pairs_checked": 30278,
+    "pair_minutes_active_both": 47255,
+    "pair_minutes_after_sep15": 33174,
+    "pair_minutes_scored": 30997
+  },
+  "coverage": {
+    "n_events": 30997,
+    "n_dates": 385,
+    "n_recorders": 26,
+    "n_places": 8,
+    "recorders": [
+      "2022",
+      "2023",
+      "2024",
+      "AE22023-705",
+      "BLE2017-501",
+      "BLE2018-384",
+      "BLE2018-508",
+      "BLE2019-705",
+      "HAT2017-509",
+      "HAT2018-381",
+      "HAT2018-501",
+      "HAT2019-378",
+      "JAX2017-504",
+      "JAX2018-511",
+      "JAX2020-495",
+      "SAV2017-510",
+      "SAV2018-505",
+      "SAV2018-509",
+      "SAV2019-679",
+      "VAC2018-510",
+      "VAC2019-510",
+      "WIL2017-511",
+      "WIL2018-379",
+      "WIL2018-504",
+      "WIL2019-532",
+      "WIL2020-371"
+    ],
+    "places": [
+      "Blake Escarpment",
+      "Cape Hatteras",
+      "Gulf of Maine, second site",
+      "Jacksonville",
+      "Northeast Channel",
+      "Savannah Deep",
+      "Virginia Canyons",
+      "Wilmington"
+    ]
+  },
+  "primary": {
+    "n_events": 30997,
+    "n_groups": 385,
+    "singular_folds": 0,
+    "eq_mse0": 8.589202303489786,
+    "eq_mse1": 8.578067088058454,
+    "eq_gain": 0.011135215431334626,
+    "eq_gain_pct": 0.1296420207358534,
+    "pooled_mse0": 7.880275600224884,
+    "pooled_mse1": 7.878732326335016,
+    "pooled_gain": 0.0015432738898679688,
+    "pooled_gain_pct": 0.019584009090036488,
+    "pos_groups": 198,
+    "beta_full": [
+      2.9443213045439705,
+      -0.14795771483145334,
+      -0.2925074384323454,
+      0.014483518024998714
+    ],
+    "bootstrap_ci": {
+      "gain_ci_lo": 0.00044996390737044224,
+      "gain_ci_hi": 0.02285512708643536,
+      "pct_ci_lo": 0.00537930452731754,
+      "pct_ci_hi": 0.25520150029620303
+    },
+    "null_within_date_shuffle": {
+      "n_perm": 500,
+      "mean_gain": 0.0006896665165827249,
+      "p_upper": 0.011976047904191617
+    },
+    "null_circular_shift": {
+      "n_perm": 500,
+      "mean_gain": -4.6650078835708505e-05,
+      "p_upper": 0.003992015968063872
+    }
+  },
+  "future_mirror": {
+    "n_events": 18169,
+    "n_dates": 315,
+    "past_eq_gain": 0.01658907949228482,
+    "past_eq_gain_pct": 0.1856491163393472,
+    "past_beta": 0.012208304284811327,
+    "future_eq_gain": 0.005535624527791711,
+    "future_eq_gain_pct": 0.06194941693111411,
+    "future_beta": 0.005465687825312334,
+    "past_beats_future": true
+  },
+  "sensitivities": {
+    "S1_sperm_only": {
+      "n_events": 23163,
+      "n_groups": 338,
+      "singular_folds": 0,
+      "eq_mse0": 8.693812359327435,
+      "eq_mse1": 8.68347347261341,
+      "eq_gain": 0.010338886714022538,
+      "eq_gain_pct": 0.11892235864660837,
+      "pooled_mse0": 7.761916176300115,
+      "pooled_mse1": 7.7611231959221385,
+      "pooled_gain": 0.0007929803779767042,
+      "pooled_gain_pct": 0.010216296594363575,
+      "pos_groups": 179,
+      "beta_full": [
+        3.3325574622787335,
+        -0.1722400171729431,
+        -0.28824426033233197,
+        0.01260295614404258
+      ]
+    },
+    "S2_no_blake": {
+      "n_events": 4910,
+      "n_groups": 306,
+      "singular_folds": 0,
+      "eq_mse0": 8.65792277886033,
+      "eq_mse1": 8.612753693019961,
+      "eq_gain": 0.04516908584037034,
+      "eq_gain_pct": 0.5217081163008027,
+      "pooled_mse0": 9.459105345431226,
+      "pooled_mse1": 9.436919665184883,
+      "pooled_gain": 0.022185680246343153,
+      "pooled_gain_pct": 0.23454311413350418,
+      "pos_groups": 166,
+      "beta_full": [
+        4.231083436139044,
+        -0.23014836542042244,
+        -0.2974109911445506,
+        0.046885709006152354
+      ]
+    },
+    "S3_no_dom_date": {
+      "dominant_date": "20180910",
+      "dominant_date_events": 4396,
+      "n_events": 26601,
+      "n_groups": 384,
+      "singular_folds": 0,
+      "eq_mse0": 8.54429331768277,
+      "eq_mse1": 8.534139061515438,
+      "eq_gain": 0.010154256167324698,
+      "eq_gain_pct": 0.11884255127700312,
+      "pooled_mse0": 7.664189125572163,
+      "pooled_mse1": 7.663106564482314,
+      "pooled_gain": 0.0010825610898486104,
+      "pooled_gain_pct": 0.014124926617958333,
+      "pos_groups": 202,
+      "beta_full": [
+        3.3100386916469913,
+        -0.16979743306887818,
+        -0.285773150993102,
+        0.013456628116608433
+      ]
+    },
+    "S4_leave_one_site_out": {
+      "n_events": 30997,
+      "n_groups": 8,
+      "singular_folds": 0,
+      "eq_mse0": 11.710795709333864,
+      "eq_mse1": 11.681721623296504,
+      "eq_gain": 0.02907408603735906,
+      "eq_gain_pct": 0.24826738301126813,
+      "pooled_mse0": 8.219803554322493,
+      "pooled_mse1": 8.233546572646032,
+      "pooled_gain": -0.013743018323539857,
+      "pooled_gain_pct": -0.16719399962196066,
+      "pos_groups": 6,
+      "beta_full": [
+        2.9443213045439705,
+        -0.14795771483145334,
+        -0.2925074384323454,
+        0.014483518024998714
+      ]
+    },
+    "S5a_angle_15_45": {
+      "n_events": 16808,
+      "n_groups": 303,
+      "singular_folds": 0,
+      "eq_mse0": 8.896303857264314,
+      "eq_mse1": 8.87568920035716,
+      "eq_gain": 0.020614656907163683,
+      "eq_gain_pct": 0.23172159177466378,
+      "pooled_mse0": 7.802590019325536,
+      "pooled_mse1": 7.799520972275111,
+      "pooled_gain": 0.003069047050424878,
+      "pooled_gain_pct": 0.03933369615503865,
+      "pos_groups": 156,
+      "beta_full": [
+        3.2214376375636258,
+        -0.16499945976889088,
+        -0.2862340494816723,
+        0.02015874036311219
+      ]
+    },
+    "S5b_angle_ge_45": {
+      "n_events": 14189,
+      "n_groups": 271,
+      "singular_folds": 0,
+      "eq_mse0": 8.888582025334182,
+      "eq_mse1": 8.893905968056533,
+      "eq_gain": -0.005323942722369635,
+      "eq_gain_pct": -0.059896423379965064,
+      "pooled_mse0": 7.946514109128146,
+      "pooled_mse1": 7.947018325279567,
+      "pooled_gain": -0.0005042161514206001,
+      "pooled_gain_pct": -0.0063451237170951205,
+      "pos_groups": 138,
+      "beta_full": [
+        2.719905654113088,
+        -0.13320472806298497,
+        -0.29752695134633445,
+        0.007389966428921886
+      ]
+    },
+    "S5c_with_3d_metres": {
+      "n_events": 10893,
+      "n_groups": 73,
+      "singular_folds": 0,
+      "eq_mse0": 9.216484301701742,
+      "eq_mse1": 9.217878556518553,
+      "eq_gain": -0.0013942548168076924,
+      "eq_gain_pct": -0.015127838025506705,
+      "pooled_mse0": 8.396606975934718,
+      "pooled_mse1": 8.397419977032552,
+      "pooled_gain": -0.0008130010978337765,
+      "pooled_gain_pct": -0.009682495562361039,
+      "pos_groups": 35,
+      "beta_full": [
+        3.0815283752267466,
+        -0.14668608667770622,
+        -0.2740230563516877,
+        -0.0027597003424253753
+      ]
+    },
+    "S6_pace_noise_ctrl": {
+      "n_events": 30673,
+      "n_groups": 384,
+      "singular_folds": 0,
+      "eq_mse0": 8.61496955706602,
+      "eq_mse1": 8.602581963431055,
+      "eq_gain": 0.012387593634972235,
+      "eq_gain_pct": 0.14379149633572297,
+      "pooled_mse0": 7.8572707821119225,
+      "pooled_mse1": 7.855476721076179,
+      "pooled_gain": 0.0017940610357438658,
+      "pooled_gain_pct": 0.02283313233684493,
+      "pos_groups": 198,
+      "beta_full": [
+        2.1615158733802162,
+        -0.14830119630964414,
+        -0.2861009544784937,
+        0.1225394318370029,
+        -0.009053429287903175,
+        0.015280818475957539
+      ]
+    }
+  },
+  "by_place": {
+    "Blake Escarpment": {
+      "n_events": 26087,
+      "n_dates": 88,
+      "eq_gain": -0.008903903345809523,
+      "eq_gain_pct": -0.11363473500552715,
+      "beta_dla": 0.006324970934301289
+    },
+    "Cape Hatteras": {
+      "n_events": 165,
+      "n_dates": 25,
+      "eq_gain": 0.09794559551811427,
+      "eq_gain_pct": 0.8339577424944312,
+      "beta_dla": 0.04624081999699266
+    },
+    "Gulf of Maine, second site": {
+      "n_events": 49,
+      "n_dates": 5,
+      "eq_gain": 0.30993330626194615,
+      "eq_gain_pct": 1.6742938192234127,
+      "beta_dla": 0.11007785665746088
+    },
+    "Jacksonville": {
+      "n_events": 164,
+      "n_dates": 8,
+      "eq_gain": -0.16505719282588896,
+      "eq_gain_pct": -2.1341563815871782,
+      "beta_dla": -0.04710166941755853
+    },
+    "Northeast Channel": {
+      "n_events": 3465,
+      "n_dates": 202,
+      "eq_gain": -0.0008894828671448169,
+      "eq_gain_pct": -0.013315532817980386,
+      "beta_dla": 0.022422830139026503
+    },
+    "Savannah Deep": {
+      "n_events": 483,
+      "n_dates": 18,
+      "eq_gain": 0.1240076295355746,
+      "eq_gain_pct": 1.0391000704869597,
+      "beta_dla": 0.08344968057203962
+    },
+    "Virginia Canyons": {
+      "n_events": 476,
+      "n_dates": 47,
+      "eq_gain": 0.11199054440061354,
+      "eq_gain_pct": 0.8541940754615466,
+      "beta_dla": 0.05595107524798242
+    },
+    "Wilmington": {
+      "n_events": 108,
+      "n_dates": 9,
+      "eq_gain": 0.19240351010163323,
+      "eq_gain_pct": 1.7587710246954251,
+      "beta_dla": 0.1752626936143911
+    }
+  },
+  "extreme_dates": {
+    "worst": [
+      {
+        "day": "20180117",
+        "gain": -0.5820873665723099,
+        "n_events": 2
+      },
+      {
+        "day": "20200324",
+        "gain": -0.3499659926828258,
+        "n_events": 6
+      },
+      {
+        "day": "20190326",
+        "gain": -0.34230756440204857,
+        "n_events": 8
+      }
+    ],
+    "best": [
+      {
+        "day": "20200329",
+        "gain": 0.8315472605885148,
+        "n_events": 6
+      },
+      {
+        "day": "20190210",
+        "gain": 0.8076971289241612,
+        "n_events": 3
+      },
+      {
+        "day": "20190609",
+        "gain": 0.5054164998290247,
+        "n_events": 1
+      }
+    ]
+  },
+  "planted_power": {
+    "beta_0.00": {
+      "beta_plant": 0.0,
+      "n_sim": 100,
+      "failed_draws": 0,
+      "hits": 0,
+      "rate": 0.0,
+      "mean_gain": -0.00020560651351833,
+      "mean_gain_pct": -0.002393778912796037
+    },
+    "beta_0.05": {
+      "beta_plant": 0.05,
+      "n_sim": 100,
+      "failed_draws": 0,
+      "hits": 5,
+      "rate": 0.05,
+      "mean_gain": 0.016885146515832207,
+      "mean_gain_pct": 0.1957361419096943
+    },
+    "beta_0.10": {
+      "beta_plant": 0.1,
+      "n_sim": 100,
+      "failed_draws": 0,
+      "hits": 59,
+      "rate": 0.59,
+      "mean_gain": 0.0950841154470572,
+      "mean_gain_pct": 1.0924316892952133
+    },
+    "beta_0.15": {
+      "beta_plant": 0.15,
+      "n_sim": 100,
+      "failed_draws": 0,
+      "hits": 93,
+      "rate": 0.93,
+      "mean_gain": 0.2291649089951795,
+      "mean_gain_pct": 2.5953705772907467
+    }
+  },
+  "input_hashes": {
+    "experiments/whale-minutes/days.csv": "9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308",
+    "experiments/whale-minutes/recorders.csv": "5c5d41b30872180a477bbbc8db9d0e9bf4c495c75f937faf2fc815b2bcb0b12e",
+    "experiments/whale-minutes/recordings/2022.csv.gz": "2babd9ff9420d8ef5a14a3d12b902ef641f4056e6a796b81c2409477056c14bf",
+    "experiments/whale-minutes/whales/2022.csv.gz": "f28967481fc7af154122cd56195a11c4021f7db333d653c1c93b7a1d7efeaffc",
+    "experiments/whale-minutes/minutes/2022.csv.gz": "da17bc6ce76faee02a86ae4198096d0bb5b8cddc64342a1852a9a1044734a95d",
+    "experiments/whale-minutes/recordings/2023.csv.gz": "fa271377246c60fa783e0fdff4b2eb4ec8f455230626383ccce8c1311fa7c201",
+    "experiments/whale-minutes/whales/2023.csv.gz": "f05fde275dacae84679b3152b375b8f1af04cb607593359b9bfdca5ec987f644",
+    "experiments/whale-minutes/minutes/2023.csv.gz": "a9b213b7d491c82a4a35931addaef401a38f00ded7b2cd4835495bf50b11cbad",
+    "experiments/whale-minutes/recordings/2024.csv.gz": "6d7df56c72851186bca5cb494dd69f4b5d56803f8bf1ebefbb9841840e2dbbd8",
+    "experiments/whale-minutes/whales/2024.csv.gz": "abbf5dbfde28740fdd55a174dd18904f01ce21f6ecbd8f8125a099bf7994078c",
+    "experiments/whale-minutes/minutes/2024.csv.gz": "fb10733a50988245bad8b4851922f9260e6f47c5e488e72ac296ab70f4e099b3",
+    "experiments/whale-minutes/recordings/AE22023-705.csv.gz": "f172500b46204f0919c9c47f133a1ef029edba0cba277c6ae51f1ebd0204556d",
+    "experiments/whale-minutes/whales/AE22023-705.csv.gz": "f908caba2122f03f4294aa8c0641ec720ab6007dc89e1cd43494a2474ae38329",
+    "experiments/whale-minutes/minutes/AE22023-705.csv.gz": "690558f6709f72e05b7b79968b159ec3a4ee8113c968d53f1604355138c23971",
+    "experiments/whale-minutes/recordings/BLE2017-501.csv.gz": "e31a3860b1fd020433289dcb82b773e83ca926cd85b7fec1ecc375a425f49949",
+    "experiments/whale-minutes/whales/BLE2017-501.csv.gz": "ca37da8e927a8fcaaabf2381826ab88ba423f7a8734eb6bc395ab9d1727870ba",
+    "experiments/whale-minutes/minutes/BLE2017-501.csv.gz": "e271a7b91bf7e43178fac221d545b9ebdf3e299eb40af7ef279419cce8c5d562",
+    "experiments/whale-minutes/recordings/BLE2018-384.csv.gz": "ed3d5357ed38a9100313ec22dde3f39a7c0fd5d3424cb21f1b5c4998a5c9052a",
+    "experiments/whale-minutes/whales/BLE2018-384.csv.gz": "f06cf36c66e800dc89687bea73bab281bc5138633b2089e8c46201f1222369a4",
+    "experiments/whale-minutes/minutes/BLE2018-384.csv.gz": "26b0f7f7fc9313a13c64df06d035a1c19152fd0970b50c1595fc77197136e377",
+    "experiments/whale-minutes/recordings/BLE2018-508.csv.gz": "74ac7bf7e8d43611ffc377dd409e904f3d1c1fd254fa5f58598e7584d653b518",
+    "experiments/whale-minutes/whales/BLE2018-508.csv.gz": "90c10e015e89ea0cf9e75825a10dff870635429542181ca4a3a0d66c3230f2b4",
+    "experiments/whale-minutes/minutes/BLE2018-508.csv.gz": "db63030e7626142b7cd56991885730403dd3489f09484ec1b463cae8ec1e37af",
+    "experiments/whale-minutes/recordings/BLE2019-705.csv.gz": "3639180914dc70eec823d85b09b988f617b3ec14ba8476a4aa2d50190af40627",
+    "experiments/whale-minutes/whales/BLE2019-705.csv.gz": "db316cbfee1c328bfce056ba338da943fc9de7219ef532c56378b2973bc53f6e",
+    "experiments/whale-minutes/minutes/BLE2019-705.csv.gz": "339a5c423cd4b62cc1b1994bff5b56557b8ac04645fafcd7621d64ed6b777367",
+    "experiments/whale-minutes/recordings/CHB2017-507.csv.gz": "c71b2ba74900a175a573716b69c721d599497076155023d8386f1e8e7fb0f15b",
+    "experiments/whale-minutes/whales/CHB2017-507.csv.gz": "305ac6fd6152875e6447fd7c8894b64b4aac5e6bcd99d40df95a6f3371c1b285",
+    "experiments/whale-minutes/minutes/CHB2017-507.csv.gz": "5db36dd81a3a426549610de832693882689321f7967a93a0da5eb324923cb379",
+    "experiments/whale-minutes/recordings/CHB2018-493.csv.gz": "21e727f48673cab546b018837f6abb5f87b8c40a808b508824b142c41ee2a401",
+    "experiments/whale-minutes/whales/CHB2018-493.csv.gz": "e29b56724457b13cf4264665e4952b4bb382bf9322783cf79f5bbc9cc6446d29",
+    "experiments/whale-minutes/minutes/CHB2018-493.csv.gz": "a09dc59f35bd2e94345149c266943c51708d6db19631ef0771f218ad0509a9be",
+    "experiments/whale-minutes/recordings/CHB2018-507.csv.gz": "b6439723b4e0af2035086b63583b03a58bf62d6e26a03af89e35616c01d09dfa",
+    "experiments/whale-minutes/whales/CHB2018-507.csv.gz": "f07baf1f0f8fb3156b95f3a0eb415e17d2864eb3fe03ff99823813fee25a0ef4",
+    "experiments/whale-minutes/minutes/CHB2018-507.csv.gz": "9bc46c42489b272b5a951d567cdd9d8e27b3aa9d93bc9167f8cef593bac760d7",
+    "experiments/whale-minutes/recordings/CHB2019-706.csv.gz": "f05e99c5e3c80eaba714f9c07d29b62c893d5a06df5bbacfe646ffb7a15d57f7",
+    "experiments/whale-minutes/whales/CHB2019-706.csv.gz": "28306465774f4af3930032e0d02b979d8b391332fc94cd34f5d1fe6ae17ca6c4",
+    "experiments/whale-minutes/minutes/CHB2019-706.csv.gz": "491589b66c933c49b32878694de0ec59182cbb00cfd4774ca1acf4412e14348a",
+    "experiments/whale-minutes/recordings/HAT2017-509.csv.gz": "da610053e16c8e96f768c9cfa31268c4046f8c47bb99f2f953eb725390724144",
+    "experiments/whale-minutes/whales/HAT2017-509.csv.gz": "0751496514a03089aeee87b02e0c24524cff6c8ed8ac060ea5a13c1acc489c1d",
+    "experiments/whale-minutes/minutes/HAT2017-509.csv.gz": "e866bd26bac90ccb7b125d90506503937d5001b8cdc6089b28340a91c44801fa",
+    "experiments/whale-minutes/recordings/HAT2018-381.csv.gz": "49921a6cb16e937805ba094170d674dbee7ad5e8efa6d985880e8e706e90fef8",
+    "experiments/whale-minutes/whales/HAT2018-381.csv.gz": "6f2ec08c16dd4bd7aa429686af91cf31778c83ddc276116384ce55494859b0e6",
+    "experiments/whale-minutes/minutes/HAT2018-381.csv.gz": "e7f237767d349f8496434bb363a846369cdbfb1aea11f8ce32f837d536743690",
+    "experiments/whale-minutes/recordings/HAT2018-501.csv.gz": "ff6e587853413648db771748a6904b1fce375f2ca6413f136bf2a8c783e99d82",
+    "experiments/whale-minutes/whales/HAT2018-501.csv.gz": "aede0fa88516a820216e7320afe9b4da544963369005088c8a5f470f5e501df2",
+    "experiments/whale-minutes/minutes/HAT2018-501.csv.gz": "4d9e24a2efbd41e29b974bdd974b6eac64edd3cc7a62f9ae0bea88a829322e6a",
+    "experiments/whale-minutes/recordings/HAT2019-378.csv.gz": "452633c7f55f126a3ca858238f7955c7660cfa4b4d7ca92ef7d1f47b9586a897",
+    "experiments/whale-minutes/whales/HAT2019-378.csv.gz": "34d1083141bbbffe3aaec9f6c2d71eaf6b3d31c0831727046dc20b77c20ca26e",
+    "experiments/whale-minutes/minutes/HAT2019-378.csv.gz": "bda203ab72ef67a068d72f90c212f83db2f862718e0434308f339ee22ffb1080",
+    "experiments/whale-minutes/recordings/JAX2017-504.csv.gz": "ce5027a4dffa5ad6acff9570caa07b671a8fc91627cc42946691a391b2b2b5d3",
+    "experiments/whale-minutes/whales/JAX2017-504.csv.gz": "4b45f4bf2f38c518b0a2941855d18241a8a677dc7db9b71632c0fafa3d90a33c",
+    "experiments/whale-minutes/minutes/JAX2017-504.csv.gz": "f62c97b7f47cec6828b41732e9462dfcc1def2d9ac3e20fdb8dad3f43f7d3ca0",
+    "experiments/whale-minutes/recordings/JAX2018-494.csv.gz": "20e4f48928a538d559c31cdd6fb1891d791880d43a8bf5d047300a830ab377ec",
+    "experiments/whale-minutes/whales/JAX2018-494.csv.gz": "20c107fb7bc5198a44fe80c557797f20986c1dc5d05bc9a36a24e842b7406d8e",
+    "experiments/whale-minutes/minutes/JAX2018-494.csv.gz": "0e67fe407357532aa91121d622e57b6ebf058d90afb70658704af23e80a60c67",
+    "experiments/whale-minutes/recordings/JAX2018-511.csv.gz": "987edc2374c5339231240f041a510b55b71506f87606cab0c4682a0c553b6fb4",
+    "experiments/whale-minutes/whales/JAX2018-511.csv.gz": "a7c30eb27e234f2a01cffdec56073fb7dff2d7c5863f86bfce1d65cef11d57b1",
+    "experiments/whale-minutes/minutes/JAX2018-511.csv.gz": "4914bd6428e0882fb8e155ef7a2a45c13403cb3a515cc403f52f6d07146425b9",
+    "experiments/whale-minutes/recordings/JAX2020-495.csv.gz": "07a4e88b6a86a09d52663fe35d9e900fb5a5d24725a95b219c1b3d29fe545633",
+    "experiments/whale-minutes/whales/JAX2020-495.csv.gz": "d391f17833762f2134953d7f7b39c58490e8c2061edf748103af8e8cc84f95d4",
+    "experiments/whale-minutes/minutes/JAX2020-495.csv.gz": "bdd756e37f9cacfdd87e34df0ea05c84ab423cde56cf631187da0afc628b55af",
+    "experiments/whale-minutes/recordings/SAV2017-510.csv.gz": "82cec82e3eb56d5750bb7ef2d60f1e1e572a3422ed36fd4906574df05db52add",
+    "experiments/whale-minutes/whales/SAV2017-510.csv.gz": "a0dfcfdd9b8d54fc896fd5fe0e85a888bd564b92d090c9bb051be7a2624a1751",
+    "experiments/whale-minutes/minutes/SAV2017-510.csv.gz": "20d74d2aee88821dfffcfd6ac67b0d6854b1354e4741101c4f21ed4823993db9",
+    "experiments/whale-minutes/recordings/SAV2018-505.csv.gz": "d27920da40b5673f636697f45536f9437d7ee7674c1952d4fee4b46e812d2dd7",
+    "experiments/whale-minutes/whales/SAV2018-505.csv.gz": "2027a8e16ab2f0a73f154c7546d2b93fb6491fbb00e9d279e10b112170b559c1",
+    "experiments/whale-minutes/minutes/SAV2018-505.csv.gz": "0eb1179d9afb3049cb57249e179a5c9c401d7b5ebfb4fada334bf9dcb5d86f13",
+    "experiments/whale-minutes/recordings/SAV2018-509.csv.gz": "d60a80d88a271aba925eaa0ba9907e95762e0508076185078e17c355b36df2af",
+    "experiments/whale-minutes/whales/SAV2018-509.csv.gz": "b6d4bee424e63963bf634969441f0b8d214932bab09ec1f2b853aa3cb6149144",
+    "experiments/whale-minutes/minutes/SAV2018-509.csv.gz": "8a80b6ab64b226e0f4d251f0f28231c547197ee1f12833b02a1b6a80e7b931d7",
+    "experiments/whale-minutes/recordings/SAV2019-679.csv.gz": "90ee3e79ca7832f3081e2a9ca98546f8182c810556c3d563b393c2886ae695e1",
+    "experiments/whale-minutes/whales/SAV2019-679.csv.gz": "f03ee1fbf3cd91da242baaaf7ecdb3f1f9a503c2ee84fb0314f4a7b1d349c943",
+    "experiments/whale-minutes/minutes/SAV2019-679.csv.gz": "75c1ee642612226deeae96be3d961af4a7d18070f9fa6d537b7f677a9cb8a0a7",
+    "experiments/whale-minutes/recordings/VAC2018-506.csv.gz": "9e5c90bfdddbe26aa26c4f9feb33174aa36b814493d8d44a2664584a2278a62d",
+    "experiments/whale-minutes/whales/VAC2018-506.csv.gz": "a574a779ca934228a50b415d0ca3f95b437bc0f4ecb8ef93fba909a4b4ddd7bf",
+    "experiments/whale-minutes/minutes/VAC2018-506.csv.gz": "08ffc674d201040e6f5136f80e9ac557bcd7ed551abe694a44120528cdda8e11",
+    "experiments/whale-minutes/recordings/VAC2018-510.csv.gz": "61bc71b71c3027447189720d205b6e7cfafe5d45650e7050c476a17c22e493f7",
+    "experiments/whale-minutes/whales/VAC2018-510.csv.gz": "ac5cba2e7f6eb325f0e575dac3292d7610b33b7f6fa24ccbc338931c74e87265",
+    "experiments/whale-minutes/minutes/VAC2018-510.csv.gz": "15bbdeaaabb80aae78844d4208a509d790cd11f71933fb9a11c0dfc7c5644a77",
+    "experiments/whale-minutes/recordings/VAC2019-510.csv.gz": "776fd29cf45dc421435c1fe1891c6a5cb44f764d95945569185fbae4706354c8",
+    "experiments/whale-minutes/whales/VAC2019-510.csv.gz": "cd95f24a0752de8038da8c0f8510142795dbfb87f378fc33aa6e4365a87ab0b0",
+    "experiments/whale-minutes/minutes/VAC2019-510.csv.gz": "ee605a3990d7b2b0fff8f8e50597c4e73a08cbd67b132b016723332df982816b",
+    "experiments/whale-minutes/recordings/WIL2017-511.csv.gz": "2d2d5dcca79c1649fbb694d36089216483ce0de9663ffdabf0a046573f261dbc",
+    "experiments/whale-minutes/whales/WIL2017-511.csv.gz": "e008e8f4f2081ad7dbbcc41403329e619074f25cf52943ca02bfcd20e7a380f5",
+    "experiments/whale-minutes/minutes/WIL2017-511.csv.gz": "2a10ca26b90a5c7e78b71ff5099e05d70a42afcfed26591fac064387179f9825",
+    "experiments/whale-minutes/recordings/WIL2018-379.csv.gz": "a265531aa930155820db32b4601181258e8d8f890999bb19e5a9e1afd4139686",
+    "experiments/whale-minutes/whales/WIL2018-379.csv.gz": "c0e24491df8634536e64f915d7a49224e7dd991e56e0c4edc39fff00784bff30",
+    "experiments/whale-minutes/minutes/WIL2018-379.csv.gz": "1fa981867c83750553134ebd5d5e96093d31f040979991a9001f2b2ddaef732a",
+    "experiments/whale-minutes/recordings/WIL2018-504.csv.gz": "712489168db2207ff3404985691393ad6fdbdd73afca49660ae28f2dc9d1ce8c",
+    "experiments/whale-minutes/whales/WIL2018-504.csv.gz": "2fd3e6686ee714caf626612f03eb74e6cd36145f9bf3ba56c386a9d6fd89e08e",
+    "experiments/whale-minutes/minutes/WIL2018-504.csv.gz": "e56fbde575e69c0e39bfac7cc1dac01848ad1b3c9d813f4432ba3f4d00a8f042",
+    "experiments/whale-minutes/recordings/WIL2019-532.csv.gz": "c0907055559c3d455d1f002e0a8da90027f2c5ff671f5bc413a714b23a81691d",
+    "experiments/whale-minutes/whales/WIL2019-532.csv.gz": "7a52e53d3f14c192936b191364545041124a1197c22518ef2f072fab2029d9be",
+    "experiments/whale-minutes/minutes/WIL2019-532.csv.gz": "9e7a787f337ec08f8b6342169130c1acd9e2d6c90a872502f53ab674fabb4bef",
+    "experiments/whale-minutes/recordings/WIL2020-371.csv.gz": "3a49a6bbc3ac35267e16bbccbca529d7cb3e6a814da18f03562a06a542811fcb",
+    "experiments/whale-minutes/whales/WIL2020-371.csv.gz": "2bac52dd9b00fea36c2a479043f4693a1933bffb236e2534a3cc53c037acab97",
+    "experiments/whale-minutes/minutes/WIL2020-371.csv.gz": "f466c59f0e6014ff2436578007665aefe311d90ee81e79a1520dab1db0c0a251"
+  }
+}

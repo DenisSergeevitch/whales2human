@@ -1,0 +1,36 @@
+=== Cross-Whale Click-Level Following (SADEON/S-AEON whale-minutes) ===
+VERDICT: INCONCLUSIVE
+Scored pair-minutes: 30997 across 385 UTC dates, 26 recorders, 8 sites
+Eligibility funnel: recs=37608/58609, tracks=14887/15573, active_pair_mins=47255, sep15=33174, scored=30997
+
+--- Primary LODO (calendar UTC day) ---
+Equal-date MSE0 (own history): 8.589202 dB^2
+Equal-date MSE1 (+ dLA):       8.578067 dB^2
+Equal-date MSE gain:           +0.011135 dB^2 (+0.1296%)
+95% date-bootstrap CI:         [+0.000450, +0.022855] dB^2 ([+0.0054%, +0.2552%])
+Pooled MSE gain:               +0.001543 dB^2 (+0.0196%)
+Dates with gain > 0:           198/385 (51.4%)
+Full-sample OLS beta_dLA:      +0.014484 (intercept=+2.944321, beta_LB=-0.147958, beta_dLB=-0.292507)
+
+--- Null Controls & Unheard Future Mirror ---
+Within-date shuffle (N=500): mean_gain=+0.000690, p_upper=0.0120
+Circular track shift (N=500): mean_gain=-0.000047, p_upper=0.0040
+Future mirror (N=18169, D=315): past=+0.016589 (+0.1856%, beta=+0.01221) vs future=+0.005536 (+0.0619%, beta=+0.00547) [past>future=True]
+
+--- Sensitivities ---
+S1 sperm-only:      N=23163, D=338, gain=+0.010339 (+0.1189%)
+S2 no-Blake:        N=4910, D=306, gain=+0.045169 (+0.5217%)
+S3 no-dom-date:     dropped 20180910 (4396 ev), N=26601, D=384, gain=+0.010154 (+0.1188%)
+S4 leave-1-site:    N=30997, sites=8, gain=+0.029074 (+0.2483%)
+S5a angle 15-45:    N=16808, D=303, gain=+0.020615 (+0.2317%)
+S5b angle >=45:     N=14189, D=271, gain=-0.005324 (-0.0599%)
+S5c with 3D metres: N=10893, D=73, gain=-0.001394 (-0.0151%)
+S6 pace+noise ctrl: N=30673, D=384, gain=+0.012388 (+0.1438%)
+
+--- Planted-Signal Power Calibration (N_SIM=100) ---
+beta_0.00: hits=0/100 (0.0%), failed=0, mean_gain=-0.000206 (-0.0024%)
+beta_0.05: hits=5/100 (5.0%), failed=0, mean_gain=+0.016885 (+0.1957%)
+beta_0.10: hits=59/100 (59.0%), failed=0, mean_gain=+0.095084 (+1.0924%)
+beta_0.15: hits=93/100 (93.0%), failed=0, mean_gain=+0.229165 (+2.5954%)
+
+Input SHA-256 files verified: 98
