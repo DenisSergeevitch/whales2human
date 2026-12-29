@@ -68,6 +68,8 @@ annotated on both tags at a depth gap of 15 m or more.
 
 ## Clocks (label-free, from codas)
 
+In a [follow-up on 090a/b](coda-clock-transfer.md) by @ivanbaluta ([#4365](https://github.com/DenisSergeevitch/whales2human/pull/4365)), a line fitted on two early groups predicted all 92 later matched differences within 100 ms. The largest error was 9.39 ms. Those pairs were selected by recording number and rhythm without a lag filter. This checks transfer within one date and leaves the source of the shared search clicks open.
+
 Matched codas have equal click counts (≥ 3), every interval within 2 ms, an
 offset within 5 s of the pair's mode, and are one-to-one. The offset is `TsTo`
 on the first tag minus `TsTo` on the second. A line is fitted when the

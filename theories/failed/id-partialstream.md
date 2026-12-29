@@ -4,7 +4,7 @@ T-2165 · [#2165](https://github.com/DenisSergeevitch/whales2human/pull/2165) ·
 
 Can two fixed spectral prefixes handle interrupted and unequal tracks without future counts?
 
-Remote recovered 143/172 windows exactly versus 121/172 for level, but extended a noncontributing row in 5/42 windows. **False continuations exceeded the 10% limit.** Separate detection errors from continuation errors using fully annotated audio.
+Remote recovered 143/172 windows exactly versus 121/172 for level, but extended a noncontributing row in 5/42 windows. **False continuations exceeded the 10% limit.** Separate detection errors from continuation errors using fully annotated audio. [Check the last two marks per track](../../experiments/id-partialstream.md#which-marks-need-a-second-look).
 
 Exploratory analysis of reused recordings. Related work [#1470](https://github.com/DenisSergeevitch/whales2human/pull/1470) · [#1561](https://github.com/DenisSergeevitch/whales2human/pull/1561) · [#2162](https://github.com/DenisSergeevitch/whales2human/pull/2162).
 

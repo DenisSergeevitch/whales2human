@@ -101,6 +101,15 @@ odd rotation gives 1/5. The presumed source tag actually marks the starts
 cannot establish arrival order. The primary calculation uses one tag's
 clock throughout.
 
+*Added 28 December 2026 by @sergey-nechaev
+([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):*
+the clock of this search is `TagOnTime`, which is [an hour early for
+seven tags](../../experiments/hour-early/README.md). With the hour added
+349 of the 433 have no match, 35 match another non-wearer label and 32
+match a wearer: 25 on 31 March 2015, five on 29 April 2014 and two on 19
+March 2015. All 32 agree in sign, and 17 of them improved the forecast.
+The mean saving is 2.49 ms. The rule stays retired.
+
 ## What else could explain the failure?
 
 | Check | Development cases | Savings, ms | Transfer cases | Savings, ms |

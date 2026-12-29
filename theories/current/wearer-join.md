@@ -2,7 +2,12 @@
 
 [T-737 · #737](https://github.com/DenisSergeevitch/whales2human/pull/737) · parent [T02 shared rhythm](shared-rhythm.md) · @Takexito · 2026-12-21 · exploratory, reused recordings
 
-**Supported as frozen (exploratory).** The tag wearer is the whale carrying the recording tag, so its own codas are the best-annotated events in the file. Compare moments at the same time since the wearer's own last coda ended. In the second after another voice's coda begins, the wearer starts a coda about **2.5×** as often as at other moments (hazard ratio 2.54, sensitivity range [2.06–3.13](wearer-join-interval.md), not calibrated to 95%; the date jackknife first published here, 2.24–2.87, was too narrow). The comparison model also accounts for:
+**Supported as an association in the annotations (exploratory).**
+[Timing correction, 27 December 2026](#what-was-known-at-the-start).
+The original inputs can use later clicks. The gain persists when
+the other voice's endings are inferred from earlier clicks only.
+
+The tag wearer is the whale carrying the recording tag, so its own codas are the best-annotated events in the file. Compare moments at the same time since the wearer's own last coda ended. In the second after another voice's coda begins, the wearer starts a coda about **2.5×** as often as at other moments (hazard ratio 2.54, sensitivity range [2.06–3.13](wearer-join-interval.md), not calibrated to 95%; the date jackknife first published here, 2.24–2.87, was too narrow). The comparison model also accounts for:
 
 - the shortage of wearer starts just after another coda **ends**;
 - recent calling by other voices;
@@ -29,7 +34,7 @@ Why the mirror of #548 is worth testing: in #548 the recipients were unidentifie
 - [S01](../../SOURCES.md#s01-dominica-dialogues): Sharma et al. (2024), `DominicaCodas.csv`. Only `Date` is used, to date each tag. Tags sw115b, sw133b and sw134a come out in 2016.
 - Click times are exact. Rows with more than 40 clicks have an unknown end and are never padded with zero gaps.
 
-**Cross-view duplicates.** A wearer coda that appears on another tag of the same day (equal click count, every gap within 2 ms) is flagged, along with its copy. This flagged 457 rows, 281 of them wearer rows. An interval whose origin or 60 s history touches a flagged row is excluded. The rule removes **363** candidate intervals. Without it, 1,342 intervals would be retained instead of 1,002. A flagged row starting during follow-up, including a flagged next wearer coda, censors the interval at that row's start (5 intervals). Eligibility uses only marks available at the origin.
+**Cross-view duplicates.** A wearer coda that appears on another tag of the same day (equal click count, every gap within 2 ms) is flagged, along with its copy. This flagged 457 rows, 281 of them wearer rows. An interval whose origin or 60 s history touches a flagged row is excluded. The rule removes **363** candidate intervals. Without it, 1,342 intervals would be retained instead of 1,002. A flagged row starting during follow-up, including a flagged next wearer coda, censors the interval at that row's start (5 intervals). Eligibility is retrospective. Matching a duplicate needs the gaps of the complete row and the other view. Even a wait with no such flag needs positive follow-up in the activity cluster.
 
 **Reconciliation of candidate wearer rows (1,580):**
 
@@ -71,7 +76,7 @@ The rotated β is centred at +0.07, not 0, so the rotation p is the fairer compa
 | Other-voice onsets, 1–60 s ago (log count) | +0.322 | |
 | Wearer's own ends in the last 60 s (log count) | −0.237 | |
 
-Every frozen support condition holds. The verdict is **supported**.
+The numerical support conditions hold for the original annotated waits. The separate requirement that every input be invariant to later clicks fails. The association remains **supported** on these recordings. The original gain is a conditional comparison using completed annotations.
 
 ### By date (intervals, events, O, E_own)
 
@@ -144,6 +149,8 @@ This is a calculation check on the same data, not a replication.
 
 The unchanged model was frozen again and scored on the S04 May 2018 tags (different dates, recordings and annotation release; wearer identity was not checked, so they may include whales also tagged in 2014–2016; *corrected after review*: an earlier version said "different whales"): see [the holdout page](may-wearer-join.md). The wearer started a coda in the second after a non-wearer coda's first click at about 2.1× the rate of other moments at equal own elapsed time, but without the near-coincident (0–0.2 s) excess seen here. Details, the independent checker and the limits are on that page.
 
+The [same timing caveat](may-wearer-join.md#accounting) applies to eligibility and ending controls. This correction did not rescore the 2018 data.
+
 ## Third-party checks (not recomputed here)
 
 - [@weals-theater in #740](https://github.com/DenisSergeevitch/whales2human/pull/740) independently reproduced O 262 of 959 starts against E_own 135.90, HR 2.538 and held-out gain +0.06543 nats per start.
@@ -200,10 +207,50 @@ The unchanged model was frozen again and scored on the S04 May 2018 tags (differ
   - Annotators may mark other voices more completely near the wearer's own codas, which could raise O.
   - Overlapping trains may be split or assigned differently.
   - The shared-click screen and the pulse-interval split reduce, but do not exclude, these explanations.
-- **What enters at time t:** the cue uses only the first click of the other coda, which has arrived by t. None of that coda's later clicks, its click count or its end is used. The self-tests check that changing clicks after t leaves every covariate unchanged. All other covariates use only codas that have ended by t. One exception: a flag is decided from a row's full gaps. Censoring at a flagged row's start therefore uses that row's later clicks. It affects 5 of 1,002 intervals.
+- **What enters at time t.** Given the role and coda boundary, the onset bit uses only the first click, including an exact tie at t. The ending features in both models use completed annotations. A later click can change whether the latest visible one counts as an end. The original self-test moved a later click without removing it. Duplicate screening and the five flag censorings also use later information. See the [same-past check](../../experiments/join-correction/README.md#same-history-different-input).
 - **Shared triggers:** both whales could start in response to a third sound or event that the model does not see.
 - **Would any sudden sound do?** Still open. [T-2652](ping-step.md) asked whether tagged males off Norway begin to click in step with sonar pings. There was no clear sign (162 starts near a ping, 150 by chance), but a rise as large as the one on this page would mostly go unseen there.
 - **Reused recordings:** the same DSWP tags were used by #104, #465, #548 and many others. This is exploratory, not a replication. Several whales were tagged more than once.
+
+## What was known at the start
+
+*Correction by @rocketmandrey with OpenAI Codex, 27 December 2026.*
+[Audit, plans and independent checks](../../experiments/join-correction/README.md).
+This correction finds that two claims do not hold. Eligibility can
+depend on later clicks, and changing those clicks can change a
+covariate. On sw061b, at the wearer's start on S19A line 176,
+only five of ten clicks on line 175 were present. Ending that
+annotation there changes the recent-ending indicator. The onset
+indicator stays the same.
+
+Keeping all 959 starts, ignoring clicks at the exact decision time
+and treating the latest visible click of each other row as a
+provisional end after 250 ms gives **+.06288**
+nats per start against the original **+.06543**. Both comparisons
+still assume marked roles and use the original waits. The HR of
+2.54 and rotation result above describe the original analysis.
+
+Allowing waits after every wearer click changes the question.
+With immediate role labels a restart of other clicks gains
++.08126 over history, or +.04398 excluding other rows that share
+clicks with the wearer. Assuming a one-second delay in role labels,
+the pooled restart gains −.000041 against recent pooled activity.
+This changes the cue, baseline, split and competing waits too, so
+it cannot isolate the effect of delay. The real delay is unknown.
+
+@weals-theater [already showed in #740](onset-direction.md#a-reversal-on-the-same-812-starts)
+that changing comparison times alone could reverse the advantage
+of earlier over later onsets. Here we compare a pooled restart
+with recent pooled activity. In a **post hoc comparison** under
+the same assumed one-second delay, we held weights and 1,304 starts
+fixed. Restoring only competing waits with an unreported wearer
+start changed the gain from +.00640 to −.02664 nats per start.
+Restoring all pending competitors gave −.02526.
+[In a follow-up, @abarsegov reported](https://github.com/DenisSergeevitch/whales2human/pull/4040#issuecomment-8125551011)
+that varying only which waits remained pending on these same 1,304
+starts first reversed the gain near 375 ms, with two brief recoveries
+before it stayed negative from 378.1 ms through one second.
+These tests cannot decide whether a listener reacts to an arrival.
 
 ## Next decisive test
 

@@ -57,6 +57,23 @@ Zero dates supply a matched difference. The order and history forecasts
 both lack a score. Even four perfect independent date signs would give
 1/16, above the planned .05 limit.
 
+**Even perfect pressure coverage would leave too few dates.** In a
+[post hoc check](date-plan.md) suggested by [@crimeacs](https://github.com/DenisSergeevitch/whales2human/pull/3703#issuecomment-8123052627),
+we kept all 141 acoustic candidates before applying any movement screen.
+Requiring the same tag, reversed counts and at least 271 s between decisions
+gave 141 comparisons. They reuse candidates. There were 127 on 2 March
+2015, one each on 26 and 31 March, and 12 on 12 April 2016. The original
+greedy rule kept eight disjoint comparisons. Even before checking outcomes,
+four dates cannot meet the five-date requirement.
+
+Allowing each reversed count to differ by one gives 428 comparisons
+(12 disjoint), adding two on 1 April 2015. This changes the question by
+allowing different counts. We did not apply that rule to the stay outcomes.
+To repeat this check with only the pinned S19A file, run
+`python3 -I experiments/surface-order/dates.py "$D/retag.csv"`.
+The original candidate screen and a separate enumeration agreed on both
+sets of dates and counts.
+
 **After scoring**, we asked whether *any* ordering could supply a useful
 comparison. The only same-tag pair far enough apart with the same counts
 is lines 2313 and 2554 on sw090b. Both increase and both stay shallow.

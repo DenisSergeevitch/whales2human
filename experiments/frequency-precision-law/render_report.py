@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Programmatically render experiments/frequency-precision-law/report.md and
 theories/failed/frequency-precision-law.md directly from results.json (planned
-analyses) and added.json (analyses added after scoring)."""
+analyses), added.json (analyses added after scoring) and knn_sim.json (check of
+the next step on made-up calls)."""
 
 from __future__ import annotations
 
@@ -36,6 +37,29 @@ def names(cids: list[str]) -> str:
 
 def positive(cohorts: list[dict], key: str) -> list[str]:
     return [c["cohort_id"] for c in cohorts if c["metrics"][key]["r_partial"] > 0]
+
+
+def span(values: list[float], fmt: str = "{:+.2f}") -> str:
+    lo, hi = (fmt.format(v) if fmt.format(v)[1:] != "0.00" else "0.00" for v in (min(values), max(values)))
+    return lo if lo == hi else f"{lo} to {hi}"
+
+
+def sim_lines(sim: dict) -> list[str]:
+    """One row for each measure over all spreads of the made-up calls."""
+    lines = [
+        "| Measure | Needs type labels | Same true spread: mean r | False alarms in 100 sets | Common types truly looser: mean r | Sets that see it | Works |",
+        "| --- | --- | ---: | ---: | ---: | ---: | --- |",
+    ]
+    for name, works in sim["works"].items():
+        equal = [r["equal"][name] for r in sim["results"].values()]
+        looser = [r["looser"][name] for r in sim["results"].values()]
+        label = f"Distance to the k-th nearest call, {name}" if name.startswith("k = ") else name[0].upper() + name[1:]
+        lines.append(
+            f"| {label} | {'yes' if 'type' in name else 'no'} | {span([r['mean_r'] for r in equal])} | "
+            f"{span([r['negative_p05'] + r['positive_p05'] for r in equal], '{}')} | {span([r['mean_r'] for r in looser])} | "
+            f"{span([r['positive_p05'] for r in looser], '{}')} | {'yes' if works else 'no'} |"
+        )
+    return lines
 
 
 def sign_p(n_neg: int, n: int) -> float:
@@ -86,7 +110,7 @@ def unadjusted_lines(cohorts: list[dict]) -> list[str]:
     return lines
 
 
-def build_experiment_report(data: dict, added: dict) -> str:
+def build_experiment_report(data: dict, added: dict, sim: dict) -> str:
     inputs = data["inputs"]
     cross = data["cross_cohort"]
     db_cross = data["date_balanced_cross_cohort"]
@@ -408,10 +432,74 @@ def build_experiment_report(data: dict, added: dict) -> str:
         f"The clans were also named from their codas ([T-2419](../../theories/current/clan-name-leak.md)). "
         f"So the sign test and `p_meta` look more certain than they are."
     )
+    k10 = "k = 10"
+    k10_equal = [r["equal"][k10] for r in sim["results"].values()]
+    k10_looser = [r["looser"][k10] for r in sim["results"].values()]
+    assert all(r["negative_p05"] == sim["sets"] for r in k10_equal + k10_looser)
+    whales = sim["single_callers_s01"]
     lines.append(
-        "6. **Next step:** Test cluster-free local acoustic-neighbourhood density (e.g., k-NN dispersion in relative-ICI "
-        "space without discrete coda-type labels) and individual-caller longitudinal recordings to separate "
-        "clustering-boundary artifacts from genuine within-caller motor precision."
+        "6. **Next step (corrected 2026-12-27):** no test without type labels that works is known to us, and single callers are weak in these tables. See the next section."
+    )
+    lines.append("")
+    lines.append("## Correction of the Next Step (2026-12-27)")
+    lines.append("")
+    lines.append(
+        "**Wrong text.** Until this correction, limit 6 said: \"Test cluster-free local acoustic-neighbourhood density (e.g., k-NN dispersion in relative-ICI "
+        "space without discrete coda-type labels) and individual-caller longitudinal recordings to separate clustering-boundary artifacts from genuine "
+        "within-caller motor precision.\" The first half does not work. The last sentence on the strongest competing explanation in [plan.md](plan.md) hints at the same test. That plan stays as frozen."
+    )
+    lines.append("")
+    lines.append(
+        "**Why.** Where there are more calls, the nearest ones are closer, even if the timing is equally loose. So the distance mostly measures the number of calls, "
+        f"and that is the usage itself. We made up calls with the real numbers of calls and clicks of the {sim['types']} types in the {sim['groups']} groups, "
+        f"and gave all types the same true spread. The right answer is then zero. The distance to the 10th nearest call gave a mean correlation of "
+        f"{span([r['mean_r'] for r in k10_equal])}, and all {sim['sets']} sets at each spread looked like clear proof that common types are tighter. "
+        f"When we made common types truly looser, about 1.4 times the spread for four times the calls, it still said tighter ({span([r['mean_r'] for r in k10_looser])}). "
+        "A much stronger effect can turn the sign: with twice the spread for four times the calls, k = 3 and k = 10 gave about +0.4, k = 30 stayed negative. "
+        "This was found in review and is not in the saved output."
+    )
+    lines.append("")
+    lines.extend(sim_lines(sim))
+    lines.append("")
+    lines.append(
+        f"Each cell gives the range over four true spreads ({', '.join(sim['results'])} of the call length), {sim['sets']} made-up sets each. "
+        "r is the mean over the groups after adjustment for click count, as in T-3550 but without call length, which was not made up. "
+        "A false alarm is p < 0.05 of either sign. \"Sets that see it\" have p < 0.05 with the right sign. "
+        "The usage of a made-up type is its true number of calls, also for the distances without labels. The rule for \"works\" was fixed in [knn_plan.md](knn_plan.md) before the run: mean r within 0.10 of zero, at most 10 false alarms, and at least 80 sets that see the looser types, at every spread."
+    )
+    lines.append("")
+    r05 = {s: r["equal"]["samples of 10 in regions, radius 0.05"]["mean_r"] for s, r in sim["results"].items()}
+    lines.append(
+        "- **Regions instead of types do not work either.** They err in the other direction, probably because a region with many calls more often holds parts of several types. "
+        f"Radius 0.05 gave {span([r05['0.035']])} at a true spread of 0.035, but {r05['0.02']:+.2f} and {r05['0.055']:+.2f} at the two spreads beside it. "
+        "One good value at a spread that nobody knows in advance is no working measure. "
+        "The program lets only calls that are still unused be the centre of a region, which the plan did not say. With any call as centre, radius 0.05 gave about -0.08 instead at 0.035, "
+        "and at every spread together -0.08 to +0.14 with 15 to 43 false alarms, so it fails there too (run in review, not in the saved output)."
+    )
+    lines.append(
+        "- **Only equal samples of 10 calls inside the true types worked.** This is the idea of the T-3550 score. It needs type borders that do not come from the timing itself. "
+        "The labels in these tables do come from it, so limit 2 stays."
+    )
+    lines.append(
+        "- **What this does not show.** It is a check of methods. It does not say whether common types are timed more tightly, and it does not change the T-3550 numbers. "
+        "The places of the made-up types are random. Real types may lie closer together or have other shapes. We tried only these measures, so another one may work."
+    )
+    both = whales["their_counts"]
+    lines.append(
+        f"- **Single callers are weak.** The `S01` table has {whales['named_whales']} whales with one clear number. "
+        f"{whales['with_10_of_both_1+1+3_and_5R1']} of them have 10 or more calls of both `1+1+3` and `5R1`, {sum(w['dates'] == 1 for w in both)} of these on one date only. "
+        f"{whales['with_5_types_of_15_calls'] or 'None'} has the 5 types of 15 calls that the T-3550 score needs. So these tables can compare two types in a few whales, but cannot test usage against tightness inside a whale."
+    )
+    lines.append(
+        "- **Checks with a known answer.** For points at random on a circle the mean distance to the k-th nearest is exactly k / (2n). The program gives "
+        + " and ".join(f"{v['program']} for {v['exact']}" for n, v in sim["known_answers"].items() if n.startswith("circle"))
+        + ". The pair distance of one made-up type is right within "
+        + f"{max(abs(v['program'] / v['exact'] - 1) for n, v in sim['known_answers'].items() if n.startswith('pair')):.1%}. There is no second program."
+    )
+    lines.append("")
+    lines.append(
+        "Program [knn_sim.py](knn_sim.py), output [knn_sim.json](knn_sim.json). Plan and program were committed before the scoring run. "
+        "What we had seen before is in the plan."
     )
     lines.append("")
     lines.append("## Reproduce & Verify")
@@ -451,14 +539,18 @@ def build_experiment_report(data: dict, added: dict) -> str:
     )
     lines.append("")
     lines.append(
-        "Regenerate this report and the short theory note from [results.json](results.json) and [added.json](added.json) with "
+        "The check of the next step needs NumPy. [Command](../README.md#t-3550-correction--can-the-distance-to-the-nearest-calls-replace-type-labels)."
+    )
+    lines.append("")
+    lines.append(
+        "Regenerate this report and the short theory note from [results.json](results.json), [added.json](added.json) and [knn_sim.json](knn_sim.json) with "
         "`python3 -I experiments/frequency-precision-law/render_report.py`."
     )
     lines.append("")
     return "\n".join(lines)
 
 
-def build_theory_note(data: dict, added: dict) -> str:
+def build_theory_note(data: dict, added: dict, sim: dict) -> str:
     inputs = data["inputs"]
     cross = data["cross_cohort"]
     db_cross = data["date_balanced_cross_cohort"]
@@ -551,8 +643,16 @@ def build_theory_note(data: dict, added: dict) -> str:
         "from ICI-clustering geometry (dense high-count canonical clusters vs. broad rare residual bins). "
         "See the [full report](../../experiments/frequency-precision-law/report.md) for per-cohort tables, hygiene counts, and replay instructions."
     )
+    k10 = [r["equal"]["k = 10"]["mean_r"] for r in sim["results"].values()]
+    whales = sim["single_callers_s01"]
     lines.append(
-        "- **Next:** Test cluster-free local k-NN acoustic dispersion in relative-ICI space and individual-caller longitudinal tracks."
+        "- **Next (corrected 2026-12-27):** we know of no working test without type labels. This page used to advise: \"Test cluster-free local k-NN acoustic dispersion "
+        "in relative-ICI space and individual-caller longitudinal tracks.\" The first half was wrong. The distance to the nearest calls gets smaller simply because there are more calls. "
+        f"On made-up calls with the same true spread for every type it gave a correlation of {span(k10)} (10th nearest call), where zero is right. "
+        "Two measures with regions instead of types failed too. Equal samples inside true types work, but need type borders that do not come from the timing. "
+        f"Single callers are weak: only {whales['with_10_of_both_1+1+3_and_5R1']} named whales in `S01` have 10 or more calls of both `1+1+3` and `5R1`. "
+        "This checks the method only and leaves the verdict as it is. "
+        "[Table and limits](../../experiments/frequency-precision-law/report.md#correction-of-the-next-step-2026-12-27)."
     )
     lines.append("")
     return "\n".join(lines)
@@ -564,12 +664,13 @@ def main() -> None:
     data = json.loads(res_path.read_text(encoding="utf-8"))
 
     added = json.loads((root / "experiments/frequency-precision-law/added.json").read_text(encoding="utf-8"))
+    sim = json.loads((root / "experiments/frequency-precision-law/knn_sim.json").read_text(encoding="utf-8"))
 
     report_path = root / "experiments/frequency-precision-law/report.md"
     theory_path = root / "theories/failed/frequency-precision-law.md"
 
-    report_path.write_text(build_experiment_report(data, added), encoding="utf-8")
-    theory_path.write_text(build_theory_note(data, added), encoding="utf-8")
+    report_path.write_text(build_experiment_report(data, added, sim), encoding="utf-8")
+    theory_path.write_text(build_theory_note(data, added, sim), encoding="utf-8")
     print(f"Wrote {report_path}")
     print(f"Wrote {theory_path}")
 

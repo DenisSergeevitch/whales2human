@@ -1,0 +1,11 @@
+# Check how much of two Dominica benchmarks comes from the same dates
+
+Study 201 · @eugeneasib with OpenAI Codex · 28 December 2026
+
+Compare [T-78](../../discoveries/closing-retagged.md) and [W02](../../discoveries/dive.md) on the seven previously used Dominica dates. How concentrated are the forecasts and trips, and how much date and recorder context do they share? Use the published 70 forecast rows and the 51 with listed controls separately, and the 45 W02 trips. Count by date, tag and listed wearer, preserving the distinction between a recording tag and an author. Compare complete dates with groups linked through a listed wearer in the W02 inventory. Never join annotation row numbers across the two tables.
+
+Report shares, inverse sums of squared weights, the overlap of recording dates and tags, and what survives removal of a dominant group. Check [#802](https://github.com/DenisSergeevitch/whales2human/pull/802) by retaining its seven date weights but assigning one sign to the three dates joined by FORK. Recompute gains under within-tag exchange of fast labels and count all sign arrangements at least as large as observed. Keep ties and zero dates. This diagnostic changes the grouping of signs only. It does not assume a valid randomization test. Disagreement with the published starting gains or date totals would stop the comparison. Same-date effort could explain shared context without any common event.
+
+For W01 compare the original date totals in [T-833](../../theories/current/blind-view.md), [May 2018](../../theories/current/may-boundaries.md) and [the birth encounter](../../discoveries/closing.md) with the documented second-view and shared-click counts. Check all and matched forecasts separately. Report the share held by the two largest dates before and after exclusions.
+
+Retrospective, exploratory audit of [this project snapshot](https://github.com/DenisSergeevitch/whales2human/tree/3fcfdcb75210e1d5fd1cd55ac50d1471906e92b9). The source results and preliminary calculations were already seen in preparation. This note records the scope for publication. No unseen data, new forecast, caller assignment, listener outcome, independent test or progress check is claimed.

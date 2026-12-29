@@ -1,0 +1,53 @@
+a samples 210494 click times 11118 {'focal': 25, 'raw_deep': 23, 'parent_deep': 23, 'fail_0_pressure': 0, 'fail_0_wear': 0, 'fail_0_fault_free': 0, 'fail_5_pressure': 0, 'fail_5_wear': 0, 'fail_5_fault_free': 0, 'stable': 23, 'raw_shallow': 2, 'parent_shallow': 2}
+b samples 382230 click times 28462 {'focal': 55, 'raw_deep': 18, 'parent_deep': 18, 'fail_0_pressure': 0, 'fail_0_wear': 0, 'fail_0_fault_free': 0, 'fail_5_pressure': 0, 'fail_5_wear': 0, 'fail_5_fault_free': 0, 'stable': 18, 'raw_shallow': 26, 'parent_shallow': 26, 'raw_outside': 11, 'parent_outside': 11}
+line bout gap<100 stable nominal all/partial/none grid -60 +60
+2872 a2872 1 1 0 none 0 0 0
+2874 a2872 1 1 0 none 0 0 0
+2875 a2872 1 1 0 none 0 0 0
+2877 a2872 1 1 0 none 0 0 0
+2879 a2872 1 1 0 none 0 0 0
+2881 a2872 1 1 0 none 0 0 0
+2883 a2872 1 1 0 none 0 0 0
+2885 a2872 1 1 0 none 0 0 0
+2887 a2872 1 1 0 none 0 0 0
+2889 a2872 1 1 0 none 0 0 0
+2899 a2899 0 1 1 all 1 1 1
+2900 a2899 0 1 1 all 1 1 1
+2901 a2899 0 1 1 all 1 1 1
+2902 a2899 0 1 1 all 1 1 1
+2903 a2899 0 1 1 all 1 1 1
+2904 a2899 0 1 0 partial 0 1 1
+2905 a2899 0 1 0 partial 0 1 0
+2906 a2899 0 1 1 partial 0 1 0
+2907 a2899 0 1 1 all 1 1 0
+2909 a2899 0 1 1 all 1 1 1
+2911 a2899 0 1 1 all 1 1 1
+2913 a2899 0 1 1 all 1 1 1
+2915 a2899 0 1 1 all 1 1 1
+2930 b2930 0 1 1 all 1 1 1
+2932 b2930 0 1 1 all 1 1 1
+2935 b2930 0 1 1 all 1 0 0
+2937 b2930 0 1 1 all 1 0 0
+2939 b2930 0 1 1 all 1 0 0
+2940 b2930 0 1 1 all 1 0 0
+2942 b2930 0 1 1 all 1 1 0
+2943 b2930 0 1 1 partial 1 1 0
+2944 b2930 0 1 1 partial 1 1 0
+2946 b2930 0 1 1 all 1 1 1
+2948 b2930 0 1 1 all 1 1 1
+2950 b2930 0 1 1 all 1 0 1
+2953 b2930 0 1 1 all 1 0 1
+2956 b2930 0 1 1 all 1 0 1
+2958 b2930 0 1 1 all 1 0 1
+2960 b2930 0 1 1 partial 1 0 1
+2963 b2930 0 1 1 all 1 0 0
+2965 b2930 0 1 1 all 1 0 1
+stable groups: n nominal all partial none grid -60 +60 common range
+total 41 29 25 6 10 28 20 20 (27, 30)
+('a', 2872) 10 0 0 0 10 0 0 0 (0, 0)
+near 10 0 0 0 10 0 0 0 (0, 0)
+without largest 23 11 10 3 10 10 13 10 (11, 12)
+('a', 2899) 13 11 10 3 0 10 13 10 (11, 12)
+far 31 29 25 6 0 28 20 20 (27, 30)
+('b', 2930) 18 18 15 3 0 18 7 10 (16, 18)
+largest 18 18 15 3 0 18 7 10 (16, 18)

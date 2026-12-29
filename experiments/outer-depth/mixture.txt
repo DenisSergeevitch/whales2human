@@ -1,0 +1,14 @@
+forward
+allow pace False loss, coefficients, pace derivative 1308.435266 0.228538 0.516038 0.219161 0.036263 0.000000 9.484675
+allow pace True loss, coefficients, pace derivative 1308.435266 0.228538 0.516038 0.219161 0.036263 0.000000 9.484675
+first per run
+allow pace False loss, coefficients, pace derivative 736.102945 0.530610 0.320975 0.148415 0.000000 0.000000 -41.094861
+allow pace True loss, coefficients, pace derivative 729.562800 0.539811 0.313518 0.146671 0.000000 0.318295 -0.000000
+fit training only
+allow pace False loss, coefficients, pace derivative 1119.473433 0.000000 0.000000 0.000000 1.000000 0.000000 -1.313069
+transferred closure loss 2186.838537
+allow pace True loss, coefficients, pace derivative 1119.451341 0.000000 0.000000 0.000000 1.000000 0.033651 0.000000
+transferred closure loss 2188.329570
+reverse
+allow pace False loss, coefficients, pace derivative 2284.040225 0.743978 0.252886 0.000000 0.003136 0.000000 -29.924204
+allow pace True loss, coefficients, pace derivative 2279.709041 0.732933 0.267067 0.000000 0.000000 0.280527 -0.000000

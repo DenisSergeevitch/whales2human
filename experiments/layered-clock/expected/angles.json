@@ -1,0 +1,401 @@
+{
+  "joint": {
+    "body": {
+      "by_date": [
+        0,
+        2,
+        5,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 7,
+      "largest": 1,
+      "n": 7,
+      "without_largest_date": 2
+    },
+    "delay": {
+      "by_date": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "earlier": {
+      "by_date": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 0
+    },
+    "horizon_ms_cap_2000": [
+      46,
+      51,
+      208,
+      209,
+      229,
+      507,
+      531
+    ],
+    "primary": {
+      "by_date": [
+        0,
+        2,
+        5,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 7,
+      "largest": 1,
+      "n": 7,
+      "without_largest_date": 2
+    },
+    "reassign": {
+      "by_date": [
+        0,
+        2,
+        5,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 7,
+      "largest": 1,
+      "n": 7,
+      "without_largest_date": 2
+    },
+    "robust": {
+      "by_date": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 0
+    },
+    "spread": {
+      "by_date": [
+        0,
+        2,
+        5,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 7,
+      "largest": 1,
+      "n": 7,
+      "without_largest_date": 2
+    },
+    "surface": {
+      "by_date": [
+        0,
+        2,
+        5,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 7,
+      "largest": 1,
+      "n": 7,
+      "without_largest_date": 2
+    },
+    "surface_wide": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "wide": {
+      "by_date": [
+        0,
+        2,
+        5,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 7,
+      "largest": 1,
+      "n": 7,
+      "without_largest_date": 2
+    }
+  },
+  "met": true,
+  "primary": {
+    "all": {
+      "all_incompatible": {
+        "by_date": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 4,
+        "largest": 1,
+        "n": 4,
+        "without_largest_date": 2
+      },
+      "counts": {
+        "buoys": 60,
+        "range_abstentions": 0,
+        "range_misses": 4,
+        "single_misses": 4,
+        "usable_0": 16,
+        "usable_1": 12,
+        "usable_2": 12,
+        "usable_3": 4,
+        "usable_4": 3,
+        "waves": 229
+      },
+      "fit_disagreement": {
+        "by_date": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 4,
+        "largest": 1,
+        "n": 4,
+        "without_largest_date": 2
+      },
+      "supported": {
+        "by_date": [
+          0,
+          7,
+          7,
+          3,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 15,
+        "largest": 2,
+        "n": 17,
+        "without_largest_date": 10
+      }
+    },
+    "seven": {
+      "all_incompatible": {
+        "by_date": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "days": 1,
+        "groups": 1,
+        "largest": 1,
+        "n": 1,
+        "without_largest_date": 0
+      },
+      "counts": {
+        "buoys": 21,
+        "range_abstentions": 0,
+        "range_misses": 1,
+        "single_misses": 1,
+        "usable_1": 1,
+        "usable_2": 1,
+        "usable_3": 2,
+        "usable_4": 3,
+        "waves": 48
+      },
+      "fit_disagreement": {
+        "by_date": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "days": 1,
+        "groups": 1,
+        "largest": 1,
+        "n": 1,
+        "without_largest_date": 0
+      },
+      "supported": {
+        "by_date": [
+          0,
+          2,
+          3,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 5,
+        "largest": 1,
+        "n": 5,
+        "without_largest_date": 2
+      }
+    }
+  },
+  "relaxed": {
+    "all": {
+      "all_incompatible": {
+        "by_date": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 4,
+        "largest": 1,
+        "n": 4,
+        "without_largest_date": 2
+      },
+      "counts": {
+        "buoys": 65,
+        "range_abstentions": 0,
+        "range_misses": 4,
+        "single_misses": 4,
+        "usable_0": 16,
+        "usable_1": 9,
+        "usable_2": 14,
+        "usable_3": 4,
+        "usable_4": 4,
+        "waves": 234
+      },
+      "fit_disagreement": {
+        "by_date": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 4,
+        "largest": 1,
+        "n": 4,
+        "without_largest_date": 2
+      },
+      "supported": {
+        "by_date": [
+          0,
+          8,
+          8,
+          4,
+          0,
+          0
+        ],
+        "days": 3,
+        "groups": 17,
+        "largest": 2,
+        "n": 20,
+        "without_largest_date": 12
+      }
+    },
+    "seven": {
+      "all_incompatible": {
+        "by_date": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "days": 1,
+        "groups": 1,
+        "largest": 1,
+        "n": 1,
+        "without_largest_date": 0
+      },
+      "counts": {
+        "buoys": 23,
+        "range_abstentions": 0,
+        "range_misses": 1,
+        "single_misses": 1,
+        "usable_2": 2,
+        "usable_3": 1,
+        "usable_4": 4,
+        "waves": 50
+      },
+      "fit_disagreement": {
+        "by_date": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "days": 1,
+        "groups": 1,
+        "largest": 1,
+        "n": 1,
+        "without_largest_date": 0
+      },
+      "supported": {
+        "by_date": [
+          0,
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        "days": 2,
+        "groups": 6,
+        "largest": 1,
+        "n": 6,
+        "without_largest_date": 2
+      }
+    }
+  }
+}

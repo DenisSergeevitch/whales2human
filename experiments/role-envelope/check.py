@@ -41,7 +41,7 @@ def choose(rows,ticks,mode):
     return result,len(candidates)
 
 
-def sweep(scene,pairs,base,counts,K):
+def sweep(scene,pairs,base,counts,K,*,per_map=False):
     # Track the last ten completions per role in parallel for every map.
     allrows=sorted(scene,key=lambda t:(t.end,t.start,t.line))
     m=1<<len(pairs)
@@ -101,6 +101,8 @@ def sweep(scene,pairs,base,counts,K):
         assert abs(v[0]-base[e.line])<1e-10
         total+=v
         stats+=[1,v[0],v.min(),v.max(),int(v.min()>0),int(v.max()<0)]
+    if per_map:
+        return int(stats[0]),total
     return np.r_[stats,total.min(),total.max()]
 
 
@@ -145,7 +147,7 @@ def analysis(events,ticks,panel,mode,parent,K):
         print("omit range",f"{omit[:,1].min():+.6f}",f"{omit[:,2].max():+.6f}")
 
 
-def main(table,pairs,code):
+def prepare(table,pairs,code):
     raw=code.read_bytes().replace(b"\r\n",b"\n")
     if sha256(raw).hexdigest()!="27df0383dd15160d1f19d6fe869823ea0448a6a9e7bf7095df989f712a72820e":
         raise ValueError("review the parent")
@@ -167,8 +169,13 @@ def main(table,pairs,code):
         except (ValueError,KeyError,AssertionError):
             ticks[e.line]=[]
     print("histories without complete ticks",sum(not x for x in ticks.values()))
+    return events,ticks,panel,parent,len({e.label for e in allrows})
+
+
+def main(table,pairs,code):
+    events,ticks,panel,parent,K=prepare(table,pairs,code)
     for mode in (.001,.002,.005,"first","last"):
-        analysis(events,ticks,panel,mode,parent,len({e.label for e in allrows}))
+        analysis(events,ticks,panel,mode,parent,K)
     s=[[.3,-.4],[-.2,.1,.5]]
     assert min(map(sum,product(*s)))==sum(map(min,s))
     assert max(map(sum,product(*s)))==sum(map(max,s))

@@ -1,0 +1,14 @@
+14 words checked with 1 or 2 extra items
+one unlimited slot, 526 omissions -0.35225098167999114
+q=1/4 extra 1 safe upper 0.04911167840789459 48 149 witness 0.04899826508574159 55 126 score upper -0.074953445298
+q=1/2 extra 1 unsafe upper 0.050830084735907506 67 87 witness 0.050830084735907506 67 87 score upper -0.014336628356
+q=1/4 extra 2 unsafe upper 0.05023007601660626 50 141 witness 0.05005265028876577 48 148 score upper -0.036838262567
+
+verified q=1/2 extra per packet 1 packets 1 edits 67 misses 87 score -0.014336628397361804 escape probability 0.050830084735907506 above .05 True
+verified q=1/4 extra per packet 2 packets 1 edits 48 misses 148 score -0.03683826259976113 escape probability 0.05005265028876577 above .05 True
+two-double upper 0.05013736411193396 50 141
+two-double witness 0.05000113505166231 54 128
+verified q=1/4 extra per packet 1 packets 2 edits 54 misses 128 score -0.07295813853922621 escape probability 0.05000113505166231 above .05 True
+
+2 31 21 1 risk bound 0.04873363371386147 maximizer 76 60 tails 0.03664346977377622 passes True cost 154.817
+4 32 14 2 risk bound 0.04654548397431569 maximizer 65 92 tails 0.033653387690574146 passes True cost 135.942

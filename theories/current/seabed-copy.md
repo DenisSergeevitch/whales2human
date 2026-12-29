@@ -100,6 +100,7 @@ At flat angles no place known as rock sends back anything near 0.9. They have on
 - **A program that finds what is not there.** Where nothing can come from the bottom it finds a line for 5% of 368 whales, before that for 40%.
 - **One program.** A [second one](../../experiments/seabed-copy/second_program_mended.txt) confirms the flat part in the Gulf, 105 of 139 upside down. It does not confirm the steep part, 19 the right way up and 12 upside down.
 - **Rules made while looking.** The way to measure was found on this same sound. So heights that lie near a curve prove nothing. Only the maps were a blind test.
+- **The island microphones hang higher than we took them** *(added on 27 December 2026)*. We took 10 m at every island but Pearl and Hermes B, as listed. The echoes say about 14.5 m everywhere ([T-3987](rocky-islands.md)). So the angles given here for the other islands are too steep, and echoes later than 13.3 ms were not looked for. This page has not been counted again with it.
 - **Ground that changes over a short way.** Samples and photos at the islands lie 2 to 12 km from the microphone. A slope can be lava here and sand a few hundred metres on. So a wrong word may be the fault of the sound or of the sample.
 
 [More on each](../../experiments/seabed-copy/details.md#what-else-could-explain-it), with how fast sound is in the mud and what comes back from [below the sea floor](../../experiments/seabed-copy/details.md#the-mud-in-numbers).

@@ -1,0 +1,10 @@
+1665 tracks in 1001 recordings with a whale, 362 with two or more
+18 runs of dates with pairs, 487 pairs of 145 whales. Pairs per run: [218, 175, 22, 16, 12, 10, 8, 6, 4, 4, 3, 3, 1, 1, 1, 1, 1, 1]
+all pairs: +0.16, turned whales reach it in 1.15%, 95% of them below +0.11. 487 pairs, 18 runs of dates
+without a vote: runs drawn again -0.01 to +0.26, whole runs turned reach it in 5.30%, 10 of 18 runs above 0
+without the heaviest run (44% of the weight): +0.10
+  less than 90 degrees apart  score +0.18, plain product +0.16, 438 pairs
+  more than 90 degrees apart  score -0.20, plain product +0.20, 49 pairs
+  less than 60                score +0.20, plain product +0.21, 367 pairs
+  60 to 120                   score +0.04, plain product +0.04, 104 pairs
+  more than 120               score -0.34, plain product +0.25, 16 pairs

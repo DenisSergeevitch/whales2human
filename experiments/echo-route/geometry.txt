@@ -1,0 +1,28 @@
+clock fraction 0 guard ms 0 common shallow depth False
+at 2 m/s -0.131515370
+speed boundary in m/s
+predecessor 3771450/22297399 remainder +0.000929668
+first erasure 10150/60007 remainder -0.000060565
+clock fraction 0 guard ms 1 common shallow depth False
+at 2 m/s -0.131515370
+clock fraction 1/2 guard ms 0 common shallow depth False
+at 2 m/s -0.131515370
+speed boundary in m/s
+predecessor 31291/185000 remainder +0.000929668
+first erasure 203/1200 remainder -0.001197937
+clock fraction 1/2 guard ms 1 common shallow depth False
+at 2 m/s -0.131515370
+clock fraction 1 guard ms 0 common shallow depth False
+at 2 m/s -0.131515370
+speed boundary in m/s
+predecessor 2063350/12198577 remainder +0.000929668
+first erasure 10150/60007 remainder -0.000207704
+clock fraction 1 guard ms 1 common shallow depth False
+at 2 m/s -0.131515370
+clock fraction 0 guard ms 0 common shallow depth True
+at 2 m/s -0.131087893
+selected only at direct arrivals, bound in tenths of a millisecond
+0 +0.050505140
+140 -0.059718090
+predecessor 10931/362 remainder +0.000474936
+first erasure 61/2 remainder -0.000208604

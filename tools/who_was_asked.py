@@ -2,18 +2,20 @@
 
     python3 -I tools/who_was_asked.py NAME NAME PLACE ...
 
-Give the family names of all authors, the place and the institute. Prints the lines with one of these words from the first
-posts and the comments of #1062 and #26, where we note our requests. PR reviews are not searched. Case, accents and
-letters such as ø, æ, ł and ß do not matter. A line may be a mere idea, so open the link. No line does not prove that nobody
+Give the family names of all authors, the place and the institute. Prints the lines with one of these words from LETTERS.md
+and from the first posts and the comments of #1062 and #26, where we note our requests. PR reviews are not searched. Case,
+accents and letters such as ø, æ, ł and ß do not matter. A line may be a mere idea, so open the link. No line does not prove that nobody
 asked. Optional, see tools/who-was-asked.md."""
 import json
 import re
 import sys
 import unicodedata
+from pathlib import Path
 from urllib.request import urlopen
 
 API = "https://api.github.com/repos/DenisSergeevitch/whales2human/issues"
 THREADS = (1062, 26)
+LOG = Path(__file__).resolve().parent.parent / "LETTERS.md"
 LETTERS = str.maketrans({"ø": "o", "æ": "ae", "œ": "oe", "ł": "l", "ß": "ss", "đ": "d", "ð": "d", "þ": "th", "ı": "i"})
 
 
@@ -23,7 +25,8 @@ def plain(text):
 
 
 def said():
-    """The first post and all comments of each thread."""
+    """The log of letters, then the first post and all comments of each thread."""
+    yield {"body": LOG.read_text(encoding="utf-8")}
     for number in THREADS:
         yield json.load(urlopen(f"{API}/{number}", timeout=30))
         page = 1
@@ -37,7 +40,7 @@ def mentions(words, posts):
     for post in posts:
         lines = [" ".join(line.split()) for line in (post["body"] or "").splitlines() if want.search(plain(line))]
         if lines:
-            yield f"{post['created_at'][:10]} @{post['user']['login']} {post['html_url']}", lines
+            yield f"{post['created_at'][:10]} @{post['user']['login']} {post['html_url']}" if "user" in post else LOG.name, lines
 
 
 if __name__ == "__main__":
@@ -46,4 +49,4 @@ if __name__ == "__main__":
     found = list(mentions(sys.argv[1:], said()))
     for head, lines in found:
         print(head, *("    " + line for line in lines), sep="\n")
-    print(f"{len(found)} posts name one of: {', '.join(sys.argv[1:])}" + ("" if found else ". That does not prove that nobody asked."))
+    print(f"{len(found)} places name one of: {', '.join(sys.argv[1:])}" + ("" if found else ". That does not prove that nobody asked."))

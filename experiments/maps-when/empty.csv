@@ -1,0 +1,8 @@
+column,place,first,last,kind,evidence
+JAX,Jacksonville,2017-06-25 00:00,2017-10-28 23:55,recorded in part,"40.43 days of good data in 125 days (MPL TM-649, page 6, and the picture on page 27). Its table 2 has the days of the low-frequency spectrogram, not of the search for clicks. The other release (10.6076/D1T59H) has something in 7 pieces of five minutes a day here, 62 and 47 in the two other deployments"
+WAT_OC,Oceanographer Canyon,2017-12-10 22:40,2018-01-04 10:55,not recorded,"MPL TM-640, page 6: a gap, a disk not fully imaged"
+WAT_BP,Blake Plateau,2018-06-13 10:40,2018-06-27 15:25,not recorded,"the other release ends one deployment here and begins the next. MPL TM-640 ends the first on 10 June"
+NFC,Norfolk Canyon,2017-06-10 16:45,2017-06-28 18:35,clicks missing,"the last label of this deployment in the other release is at 16:40. MPL TM-629 logs ships to the end of June (page 67) and marks the last weeks as without effort for sperm whale clicks (page 65)"
+WAT_BC,Babylon Canyon,2016-08-01 13:35,2016-08-12 00:40,clicks missing,"none of the 21 kinds of sound of the other release for 10.5 days, the next longest such time from 1 May 2016 to the end of this deployment is 0.7 days. MPL TM-632 logs ships in these days (page 113)"
+HAT,Cape Hatteras,2018-04-13 19:30,2018-04-17 08:20,clicks missing,"none of the 21 kinds of sound of the other release for 3.5 days, the longest such time in this deployment is else 1.4 days. MPL TM-635 shows clicks of its type 1 through these nights (page 60)"
+all,all eleven,2019-04-30 00:05,2019-04-30 23:55,clicks missing,"the other release has sperm whales in 517 pieces of five minutes of this day at nine places that read 0 here"

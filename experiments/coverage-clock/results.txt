@@ -1,0 +1,47 @@
+Synthetic clock checks 2592
+Reference reconstructed {'kept': 2888, 'blocks': 221, 'changes': 1278, 'anchors': 362, 'across': 32, 'records': 152, 'breaks': 4} direct closures 1
+Pairs with anchors 4
+min_p_stable in seconds, sorted 0.000992404 0.029620673 0.032314120 0.042997133
+min_p_free in seconds, sorted 0.000992404 0.005662614 0.032107246 0.042997133
+min_jump in seconds, sorted 0.000000000 0.000000000 0.000000000 0.000000000
+Anchors in target file run 0
+Bridge at p=0.2, anchors 16
+  min p continuous and free, min jump, maximum safe jump 0.029620673 0.005662614 0.000000000 4.038746552
+  jump 0 range width and closing margin in seconds 0.742865976 4.089915882
+  jump inf range width and closing margin in seconds inf -inf
+  drop one anchor, jump 0 {'closes': 16}
+  drop one anchor, jump inf {'can_fail': 16}
+Bridge at p=0.4, anchors 16
+  min p continuous and free, min jump, maximum safe jump 0.029620673 0.005662614 0.000000000 3.638746552
+  jump 0 range width and closing margin in seconds 1.542865976 3.689915882
+  jump inf range width and closing margin in seconds inf -inf
+  drop one anchor, jump 0 {'closes': 16}
+  drop one anchor, jump inf {'can_fail': 16}
+Synthetic signed-step grid 27
+Steps at p=0.2 least count 2 possible solely up False solely down False
+  early total infimum 8.124188240 steps for failure by 1 microsecond -4.089916882 +4.034273358
+  late total infimum 9.518782034 steps for failure by 1 microsecond +4.760319142 -4.758464892
+  drop one anchor, count and sign verdicts {(2, False, False): 16}
+  early infimum range 8.122638278 8.124188240
+  late infimum range 9.518438428 9.518782034
+Steps at p=0.4 least count 2 possible solely up False solely down False
+  early total infimum 7.324188240 steps for failure by 1 microsecond -3.689916882 +3.634273358
+  late total infimum 8.718782034 steps for failure by 1 microsecond +4.360319142 -4.358464892
+  drop one anchor, count and sign verdicts {(2, False, False): 16}
+  early infimum range 7.322638278 7.324188240
+  late infimum range 8.718438428 8.718782034
+Coda support, jump 0
+  {'dates_outside_unlisted': 1, 'inside': 40, 'inside_unlisted': 39, 'no_anchors': 338, 'no_span': 147, 'no_span_unlisted': 147, 'outside': 19, 'outside_unlisted': 19, 'unlisted': 205, 'usable': 206, 'valid_unlinked': 544}
+  leave one date out dates_outside_unlisted=0-1 inside=0-40 inside_unlisted=0-39 no_anchors=172-338 no_span=0-147 no_span_unlisted=0-147 outside=0-19 outside_unlisted=0-19 unlisted=58-205 usable=59-206 valid_unlinked=378-544
+Coda support, jump inf
+  {'dates_outside_unlisted': 1, 'inside': 12, 'inside_unlisted': 11, 'no_anchors': 338, 'outside': 2, 'outside_unlisted': 2, 'unbounded': 192, 'unlisted': 13, 'usable': 14, 'valid_unlinked': 544}
+  leave one date out dates_outside_unlisted=0-1 inside=0-12 inside_unlisted=0-11 no_anchors=172-338 outside=0-2 outside_unlisted=0-2 unbounded=45-192 unlisted=2-13 usable=2-14 valid_unlinked=378-544
+Search clicks, reversed False
+  local before/after 0 0
+  {'dates_hits': 7, 'dates_two_streams': 7, 'first_conflict': 397, 'first_ok': 117, 'joint_conflict': 3, 'kept': 816, 'matches': 3104, 'not_testable': 302, 'reciprocal': 2106, 'target_hits': 108, 'trains_A': 177273, 'trains_B': 160798}
+  leave one date out dates_hits=6-7 dates_two_streams=6-7 first_conflict=139-397 first_ok=57-117 joint_conflict=2-3 kept=498-816 matches=1381-3104 not_testable=181-302 reciprocal=1132-2106 target_hits=0-108 trains_A=144770-177273 trains_B=132086-160798
+Search clicks, reversed True
+  local before/after 0 0
+  {'dates_hits': 7, 'dates_two_streams': 7, 'first_conflict': 400, 'first_ok': 8, 'joint_conflict': 3, 'kept': 711, 'matches': 2186, 'not_testable': 303, 'reciprocal': 1229, 'target_hits': 84, 'trains_A': 177273, 'trains_B': 160798}
+  leave one date out dates_hits=6-7 dates_two_streams=6-7 first_conflict=124-400 first_ok=2-8 joint_conflict=2-3 kept=429-711 matches=935-2186 not_testable=185-303 reciprocal=688-1229 target_hits=0-84 trains_A=144770-177273 trains_B=132086-160798
+Local confirmation False

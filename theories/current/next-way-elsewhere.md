@@ -51,6 +51,8 @@ The forecast that weighs most, on 26 May 2020, has a double click for the whale 
 
 **The small gain as a forecast comes from them too.** With the numbers of Blake the neighbours take 4.7 off a squared error of 2,279. The 38 give +18.5, and the other 1,306 forecasts get worse by 13.8, or 0.6% ([output](../../experiments/next-way-elsewhere/results/after.txt)). @abarsegov, with OpenAI Codex, [found this first](https://github.com/DenisSergeevitch/whales2human/pull/3642#issuecomment-8104456340), with numbers fitted at the other places, and counted the same 38 forecasts again, from 26 recordings on 23 days.
 
+**Which track made the double click?** In [the role audit](../../experiments/virginia-roles/README.md) by @ormeilu ([#4369](https://github.com/DenisSergeevitch/whales2human/pull/4369)), all 12 flagged targets also had a flagged neighbour. Together these forecasts saved 15.819 in squared error. On the other five of the 17, the target clicked at an ordinary pace and the flagged neighbour increased total error by 1.012. Only one of 35 scored night forecasts of an established ordinary train after a new track appeared had a measured new double. A track can begin when an old source comes back into view.
+
 At Northeast Channel 47 of the 1,156 forecasts hold such a slow train. Without them the slope there is +0.08 (−0.14 to +0.31), as before.
 
 ## Looked at in other ways, no vote

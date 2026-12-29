@@ -1,0 +1,53 @@
+Nonfinite click rows {}
+sw19_248a dives, minutes, finite clicks, unique times 11 612 31985 31985
+max origin error s 0.000000 pressure check 316 median/p90 m 0.583849 1.320381
+sw19_248b dives, minutes, finite clicks, unique times 29 1466 261046 261046
+max origin error s 0.000000 pressure check 971 median/p90 m 0.391774 1.075138
+overlap s 32739.400006 midpoint UTC 1567681430.540630
+grid b = -60..60 s, step 1; k = -20..20 ppm, step 10
+complete A dive 3 supported changes 48
+complete A dive 4 supported changes 50
+complete A dive 5 supported changes 49
+complete A dive 6 supported changes 49
+complete A dive 8 supported changes 49
+complete A dive 9 supported changes 51
+complete A dive 10 supported changes 50
+complete A dive 11 supported changes 55
+order printed, shift, drift [(0, 0), (1, 0), (1, 10)]
+early mean m 1.522007 1.481853 1.477304
+early dive 3 m 1.687813 1.452453 1.455257
+early dive 4 m 1.569472 1.541005 1.532421
+early dive 5 m 1.538069 1.678998 1.668976
+early dive 6 m 1.292675 1.254957 1.252561
+within 0.1 m 12 drift ppm [-20, -10, 0, 10, 20]
+offset range s start -0.327394 1.836303
+offset range s mid 0.000000 2.000000
+offset range s end -0.327394 2.327394
+direct depth checks passed
+late dive 8 m 1.401284 1.315580 1.313586 wrong partner 9 changes 49 wrong m 16.721821
+late dive 9 m 1.633098 1.758978 1.775310 wrong partner 10 changes 50 wrong m 16.961285
+late dive 10 m 1.729717 2.248836 2.290880 wrong partner 11 changes 50 wrong m 50.483717
+late dive 11 m 1.816907 2.262178 2.292639 wrong partner 8 changes 49 wrong m 52.807174
+wrong-dive mean m 34.243500
+depth m omit None 1.645251 1.896393 1.918104
+depth m omit 8 1.726574 2.089997 2.119610
+depth m omit 9 1.649303 1.942198 1.965702
+depth m omit 10 1.617096 1.778912 1.793845
+depth m omit 11 1.588033 1.774465 1.793259
+maximal runs A B 437 1287
+dive 8 A B missing 42 46 0
+run start median s 1.040780 2.040780 2.071109 p95 s 1.049849 2.049849 2.087900
+dive 9 A B missing 42 51 0
+run start median s 1.081389 2.081389 2.148252 p95 s 1.092040 2.092040 2.168083
+dive 10 A B missing 41 41 0
+run start median s 1.124647 2.124647 2.230940 p95 s 1.971697 2.971697 3.074845
+dive 11 A B missing 43 43 0
+run start median s 1.169539 2.169539 2.316908 p95 s 1.181271 2.181271 2.337318
+pooled 168 median s 1.109651 2.109651 2.202348 p95 s 1.180265 2.180265 2.335402
+run s omit None 1.104089 2.104089 2.191802
+run s omit 8 1.125192 2.125192 2.232033
+run s omit 9 1.111655 2.111655 2.206319
+run s omit 10 1.097236 2.097236 2.178756
+run s omit 11 1.082272 2.082272 2.150101
+Direct nearest-start checks passed
+withhold drift advantage

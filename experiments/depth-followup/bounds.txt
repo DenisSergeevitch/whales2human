@@ -1,0 +1,57 @@
+R% 50 selective False lossCue lossControl complete +0.08300000 +0.11000000 +0.81629500
+                 D           G        swapped
+truth        +0.13500000 +0.00475000 -0.01662500
+seen         +0.11783424 +0.00345562 -0.01520147
+low          +0.01825000 -0.00428437 -0.00759063
+high         +0.21125000 +0.01057813 -0.02245313
+dropLow      -0.08751750 -0.01245216 +0.00057716
+dropHigh     +0.27989250 +0.01580684 -0.02768184
+halfWorst    +0.04178125 -0.00239297 -0.00948203
+cueOnly      +0.06000000 -0.00118750 -0.01068750
+controlOnly  +0.09325000 +0.00165313 -0.01352813
+rescue truth lower G at half +0.00023281 zero 1371/2891 +0.47423037
+rescue cueOnly lower G at half -0.00273594 zero 1371/991 outside [0,1]
+rescue controlOnly lower G at half -0.00131562 zero 1371/1900 +0.72157895
+R% 67 selective False lossCue lossControl complete +0.09218000 +0.11000000 +0.80817070
+                 D           G        swapped
+truth        +0.08910000 +0.00111625 -0.01299125
+seen         +0.07855240 +0.00035233 -0.01208513
+low          -0.02535500 -0.00773644 -0.00413856
+high         +0.17682500 +0.00785281 -0.01972781
+dropLow      -0.12834555 -0.01568227 +0.00380727
+dropHigh     +0.25531305 +0.01385887 -0.02573387
+halfWorst    -0.00389469 -0.00597592 -0.00589908
+cueOnly      +0.01410000 -0.00482125 -0.00705375
+controlOnly  +0.04964500 -0.00179894 -0.01007606
+rescue truth lower G at half -0.00331009 zero 123783/141643 +0.87390835
+rescue cueOnly lower G at half -0.00627884 zero 123783/46643 outside [0,1]
+rescue controlOnly lower G at half -0.00476769 zero 123783/95000 outside [0,1]
+R% 100 selective False lossCue lossControl complete +0.11000000 +0.11000000 +0.79240000
+                 D           G        swapped
+truth        +0.00000000 -0.00593750 -0.00593750
+seen         +0.00000000 -0.00585334 -0.00585334
+low          -0.11000000 -0.01443750 +0.00256250
+high         +0.11000000 +0.00256250 -0.01443750
+dropLow      -0.20760000 -0.02195250 +0.01007750
+dropHigh     +0.20760000 +0.01007750 -0.02195250
+halfWorst    -0.08937500 -0.01271875 +0.00084375
+cueOnly      -0.07500000 -0.01187500 +0.00000000
+controlOnly  -0.03500000 -0.00850000 -0.00337500
+rescue truth lower G at half -0.01018750 zero 231/136 outside [0,1]
+rescue cueOnly lower G at half -0.01315625 zero 231/41 outside [0,1]
+rescue controlOnly lower G at half -0.01146875 zero 231/95 outside [0,1]
+R% 100 selective True lossCue lossControl complete +0.21500000 +0.11000000 +0.69947500
+                 D           G        swapped
+truth        +0.00000000 -0.00593750 -0.00593750
+seen         +0.09625969 +0.00169271 -0.01322160
+low          -0.11000000 -0.01443750 +0.00256250
+high         +0.21500000 +0.01087500 -0.02275000
+dropLow      -0.23319375 -0.02406891 +0.01219391
+dropHigh     +0.36785625 +0.02262609 -0.03450109
+halfWorst    -0.08968750 -0.01273437 +0.00085938
+cueOnly      -0.07500000 -0.01187500 +0.00000000
+controlOnly  -0.03500000 -0.00850000 -0.00337500
+rescue truth lower G at half -0.01018750 zero 231/136 outside [0,1]
+rescue cueOnly lower G at half -0.01315625 zero 231/41 outside [0,1]
+rescue controlOnly lower G at half -0.01146875 zero 231/95 outside [0,1]
+Direct path enumeration matched all original and full one-arm scores.

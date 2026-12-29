@@ -1,0 +1,7 @@
+from date totals 0.64706 0.27058 1.54736
+from date totals 0.85185 0.34108 2.12750
+prompt onset 342 9444 4612
+prompt detector 10000 0 0
+diffuse onset 342 9444 4612
+diffuse detector 3174 6822 602
+Four distributions agree, 12 direct interval checks agree

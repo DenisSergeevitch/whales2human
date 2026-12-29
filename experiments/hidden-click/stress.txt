@@ -1,0 +1,32 @@
+Additional checks at 0.5 ms after the original score
+Directions with guaranteed interior uniqueness, shift rate motion 730 730 730
+Pairs correct at every interior mask and at every all-slot mask 354 354
+Internal masks with all slots eligible 2298 0 0 0 70
+End masks with all slots eligible 1420 0 0 0 40
+Internal masks largest required, smallest rival ms 0.799041235 9.471487160 strictly separated True
+Natural best and next, no known truth largest required, smallest rival ms 0.476955641 2.529516053 strictly separated True
+Natural unique, first inside last 2 3 3
+masks 2368
+rival 899
+same 899
+close 0
+no_rival 1469
+correct 1412
+tested 1417
+tested_correct 1360
+eligible_pairs 280
+No passing rival, success rates overall, tested only, equal dates 0.961198 0.959774 0.989620
+Only partial alignments
+Equal date 5 43 0.045522 0.048421 0.138220 0.331159
+  shift 16 0 0 0 250
+  rate 18 0 0 0 248
+  motion 62 0 0 0 204
+  Omit one date, minimum 0.029125 0.032748 0.083031 0.330616
+  Omit one date, maximum 0.056903 0.060526 0.172775 0.333333
+Only usual_rule from main, no second floor
+Equal date 4 318 1.000000 1.000000 1.000000 0.318354
+  shift 2062 0 0 0 0
+  rate 2062 0 0 0 0
+  motion 2062 0 0 0 0
+  Omit one date, minimum 1.000000 1.000000 1.000000 0.315583
+  Omit one date, maximum 1.000000 1.000000 1.000000 0.323083

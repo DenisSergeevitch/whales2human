@@ -56,7 +56,7 @@ A later review of the two `+0.500` listener ranks found that they also sit on un
 
 The 16 s before the start ranked −0.376 against earlier quiet moments, so the later rise was not already present in that window. Five own-coda starts gave listener rank +0.282, below the companion-coda `R_L`. Three future-cue seconds gave +0.237, and none had companion rank ≤ 0. These checks do not rescue the missed floor.
 
-The March 31 start is a counterexample to a listener-only reading of the two cases: both tags went about 11 m deeper in the next 10 s. That pair was already named by [T-1821](before-answer.md) as a shared-depth opening.
+The March 31 start is a counterexample to a listener-only reading of the two cases: both tags went about 11 m deeper in the next 10 s. This start corresponds to [S19A lines 2067 and 2352](../../tools/coda-pairs.csv#L71), distinct from the three openings named in [#1821](before-answer.md#three-openings-on-two-tags). It also appears in [W02](../../experiments/listener-evidence-overlap/README.md) and has a [possible caller mismatch](voice-marker.md).
 
 The restriction to companion rank ≤ 0 is depleted by the cue itself. A companion Focal coda opens a bout, and T-1493 already names click shake as a simple reading of an effort rise. Both companions here ranked above zero, and the five own-coda starts gave companion rank +0.421.
 

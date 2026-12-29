@@ -1,0 +1,49 @@
+total no_vote no_dive_photo eligible
+24 4 0 20
+model tag full hidden
+parent sw14_106a proxy open
+parent sw14_106b open open
+parent sw14_114a open open
+parent sw14_114b open open
+parent sw14_119a open open
+parent sw14_119b open other
+parent sw15_061b proxy open
+parent sw15_078a proxy open
+parent sw15_078b proxy open
+parent sw15_078c open open
+parent sw15_085a proxy open
+parent sw15_090a proxy open
+parent sw15_090b proxy open
+parent sw15_091a proxy open
+parent sw15_091b open open
+parent sw15_097a proxy open
+parent sw15_100a proxy open
+parent sw15_100b proxy open
+parent sw16_133a proxy open
+parent sw16_134a open open
+parent count open open 7
+parent count open other 1
+parent count proxy open 12
+single sw14_106a proxy open
+single sw14_106b open open
+single sw14_114a open open
+single sw14_114b open open
+single sw14_119a open open
+single sw14_119b open other
+single sw15_061b open open
+single sw15_078a proxy open
+single sw15_078b open open
+single sw15_078c open open
+single sw15_085a open open
+single sw15_090a proxy open
+single sw15_090b proxy open
+single sw15_091a proxy open
+single sw15_091b open open
+single sw15_097a proxy open
+single sw15_100a proxy open
+single sw15_100b proxy open
+single sw16_133a proxy open
+single sw16_134a open open
+single count open open 10
+single count open other 1
+single count proxy open 9

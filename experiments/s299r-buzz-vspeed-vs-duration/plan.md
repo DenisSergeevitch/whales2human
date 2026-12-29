@@ -1,0 +1,23 @@
+    # Frozen Plan: Within-whale vertical speed vs. buzz duration in S299R foraging buzzes
+
+    - **Dataset (reused):** `S299R` (`s299r_supplement.csv` / `Supplement_data.csv` from Isojunno et al. 2021, *Marine Mammal Science*, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`, 9,391 click-train rows across 15 tagged male sperm whales off Norway).
+    - **Earlier looks on `S299R`:** T-299, T-3519, T-3521, T-3526, T-3529, T-3621, T-3623, T-3624, T-3632, T-3634, T-4062–T-4076. Because `S299R` has been examined repeatedly in this repository, any positive result is strictly **exploratory on reused data** (not a confirmation) and requires independent encounters to confirm.
+    - **Stage & scope:** Stage 3 (individual foraging click-train kinematics/acoustics); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within baseline (`ExposureType == 'BP'`) `BUZZ` trains in reused `S299R`, does mean vertical speed (`vspeed_mean`) predict buzz duration (`duration`) within each whale?
+    - **Closest prior result & distinction:** Closest prior results are `T-4062`–`T-4076` (kinematics, ODBA, pitch, click level vs. depth on `S299R`). Here we test a distinct within-whale relationship on the same 15 `S299R` whales, explicitly naming shared deployments and requiring all four guards to hold.
+    - **Strongest competing explanation:** Prey depth layer or attack geometry (chase ascent/descent during prolonged prey pursuit).
+    - **Unit of comparison & inclusion rule:** Tagged whale (`ind`); a whale qualifies if it has `>= 6` qualifying `BUZZ` trains.
+    - **Statistic:** Within-whale tie-averaged Spearman `rho(vspeed_mean, duration)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Baseline `BUZZ` trains (`ExposureType == 'BP'`, finite `vspeed_mean` and `duration > 0`; `>= 6` buzzes/whale).
+- **`G1`**: Include all exposure types (`>= 6` buzzes/whale).
+- **`G2`**: Restricted to baseline `BUZZ` trains in `state == '3'` (`>= 6` buzzes/whale).
+- **`G3`**: Restricted to baseline `BUZZ` trains with `depth_first >= 200` m (`>= 6` buzzes/whale).
+- **`G4`**: Restricted to baseline `BUZZ` trains with `ClickN >= 30` (`>= 6` buzzes/whale).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying whales lexicographically by `ind`; compute per-whale statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` independent random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% confidence interval: `N_BOOT = 5000` percentile bootstrap draws with replacement over the `U` whales (`[2.5, 97.5]` percentiles).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612323` and `idx = 0, 1, 2, 3, 4` for `P1, G1, G2, G3, G4` respectively.
+      - Abstain / fail rule: if any of `P1, G1, G2, G3, G4` has `U < 6` qualifying whales, `p_val >= 0.01`, or opposite sign to `P1`, the hypothesis fails (`NOT_SUPPORTED`). If all five pass (`U >= 6`, `p_val < 0.01`, same sign), record as `EXPLORATORY_SIGNAL` (exploratory descriptive pattern on reused `S299R` data).

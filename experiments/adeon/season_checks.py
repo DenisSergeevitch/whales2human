@@ -2,8 +2,9 @@
 
     python3 season_checks.py tracks.pkl [tracks.pkl ...] [--draws 100] [--table recordings.csv]
 
-1  Is the present of the neighbours worth more than the past of the group? "Pooled" is one course from the older whales AND the present
-   neighbours, each whale counted once. If the group simply keeps its course, the neighbours say nothing beyond the pooled course.
+1  Is the present of the neighbours worth more than the past of the group? "Pooled" combines older and recent evidence.
+   A neighbour can contribute once per period, each part divided by its own count of usable minutes.
+   If the group simply keeps its course, the neighbours say nothing beyond the pooled course.
 2  What would test A give if whales ignored each other? Simulated speeds at the real bearings, times and errors, with one course per
    station-day, or a course that drifts away within hours.
 3  Shared course and shared depth by day, site, side and hours apart, and for whales at least 15 degrees apart."""

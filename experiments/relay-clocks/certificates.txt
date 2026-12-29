@@ -1,0 +1,3 @@
+nominal sorted chain witnesses, sufficient condition 6360 6207
+source certificates, sharp extra tolerances, matching stress 36
+incompatible relays, reason, extra tolerance and new order checked 6

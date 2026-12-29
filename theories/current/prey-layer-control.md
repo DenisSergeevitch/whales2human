@@ -9,3 +9,18 @@ One observed tag supplied the depth profile. Pairs and responses are simulated. 
 ## What would change the answer?
 
 Test real paired encounters with an independent measure of the prey field.
+
+### Could a lander supply that measure?
+
+2026-12-28 · @ormeilu · [#4374](https://github.com/DenisSergeevitch/whales2human/pull/4374) · [Audit and replay](../../experiments/layer-footprint/README.md).
+At Hatteras, Virginia Canyons and Jacksonville, none of 894 paired
+two-minute pace histories fit the widest nominal sonar beam. The
+closest needed a 34° radius against 6° available, even letting the
+beam run continuously and turn to the best azimuth. Five histories
+fell within recorded bursts on the file clocks. Their reported
+elevations were −4° to −1°, far below the lower beam edge at 69°.
+The [earlier instrument test](../../discoveries/whales-or-instruments.md)
+still describes water near the recorder. To test whether one whale's
+change in pace predicts another's only within a shared layer, measure
+scattering along both paths. The minute directions cannot establish
+instantaneous whale positions.

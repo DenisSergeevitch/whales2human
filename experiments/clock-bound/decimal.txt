@@ -1,0 +1,18 @@
+('main', 0) dates 75 with_pairs 64
+minimum 1 days 64 {'pairs': 1325, 'same': 445, 'forced': 377, 'positive': 948, 'gt100': 904, 'gt500': 288, 'same_forced': 106, 'units': 1325, 'forced_units': 377, 'zero': 1} incomplete 0
+minimum 5 days 43 {'pairs': 1264, 'same': 432, 'forced': 342, 'positive': 922, 'gt100': 883, 'gt500': 278, 'same_forced': 99, 'units': 1264, 'forced_units': 342, 'zero': 1} incomplete 0
+('main', 1) dates 75 with_pairs 64
+minimum 1 days 64 {'pairs': 2368, 'positive': 2318, 'gt100': 2298, 'gt500': 2183, 'units': 1724, 'same': 799, 'forced': 50, 'forced_units': 35, 'same_forced': 3} incomplete 0
+minimum 5 days 46 {'pairs': 2318, 'positive': 2272, 'gt100': 2254, 'gt500': 2150, 'units': 1681, 'forced': 46, 'forced_units': 31, 'same': 790, 'same_forced': 3} incomplete 0
+('drop_similar', 0) dates 75 with_pairs 64
+minimum 1 days 64 {'pairs': 1251, 'same': 377, 'forced': 367, 'positive': 884, 'gt100': 840, 'gt500': 269, 'same_forced': 96, 'units': 1251, 'forced_units': 367, 'zero': 1} incomplete 0
+minimum 5 days 43 {'pairs': 1191, 'same': 365, 'forced': 333, 'positive': 858, 'gt100': 819, 'gt500': 259, 'same_forced': 90, 'units': 1191, 'forced_units': 333, 'zero': 1} incomplete 0
+('drop_similar', 1) dates 75 with_pairs 63
+minimum 1 days 63 {'pairs': 2229, 'positive': 2179, 'gt100': 2159, 'gt500': 2044, 'units': 1635, 'same': 663, 'forced': 50, 'forced_units': 35, 'same_forced': 3} incomplete 0
+minimum 5 days 46 {'pairs': 2180, 'positive': 2134, 'gt100': 2116, 'gt500': 2012, 'units': 1593, 'forced': 46, 'forced_units': 31, 'same': 655, 'same_forced': 3} incomplete 0
+('complete', 0) dates 57 with_pairs 50
+minimum 1 days 50 {'pairs': 1035, 'same': 380, 'forced': 307, 'positive': 728, 'gt100': 691, 'gt500': 152, 'same_forced': 86, 'units': 1035, 'forced_units': 307, 'zero': 1} incomplete 0
+minimum 5 days 36 {'pairs': 991, 'same': 372, 'forced': 282, 'positive': 709, 'gt100': 676, 'gt500': 144, 'same_forced': 82, 'units': 991, 'forced_units': 282, 'zero': 1} incomplete 0
+('complete', 1) dates 57 with_pairs 50
+minimum 1 days 50 {'pairs': 1866, 'positive': 1827, 'gt100': 1813, 'gt500': 1730, 'units': 1352, 'same': 709, 'forced': 39, 'forced_units': 27, 'same_forced': 2} incomplete 0
+minimum 5 days 36 {'pairs': 1823, 'positive': 1788, 'gt100': 1776, 'gt500': 1704, 'units': 1316, 'forced': 35, 'forced_units': 23, 'same': 701, 'same_forced': 2} incomplete 0

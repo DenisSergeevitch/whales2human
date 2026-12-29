@@ -1,0 +1,5 @@
+A: 44857 pairs, likeness +0.225
+one whale sampled by trains in turn: lowest likeness left -0.077
+one whale sampled by trains in turn: highest likeness left +0.522
+one whale sampled by overlapping trains: lowest likeness left -0.184
+one whale sampled by overlapping trains: highest likeness left +0.618

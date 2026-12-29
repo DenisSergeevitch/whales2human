@@ -1,0 +1,5 @@
+primary rows groups pairs zeros hits 3383 3364 268 6 67 mean interval min_omitted max_omitted 48.60796079607961 [39. 59.] 16.926692669266924 19.31983198319832
+raw rows groups pairs zeros hits 3840 3820 316 6 79 mean interval min_omitted max_omitted 54.33183318331833 [44. 65.] 23.196819681968197 25.5959595959596
+one rows groups pairs zeros hits 3383 3383 268 6 67 mean interval min_omitted max_omitted 58.799579957995796 [49. 68.] 7.147114711471151 9.370537053705373
+four rows groups pairs zeros hits 3383 3225 268 6 67 mean interval min_omitted max_omitted 39.673367336733676 [30. 49.] 25.649764976497647 28.096109610961093
+trimmed rows groups pairs zeros hits 3000 2982 254 6 63 mean interval min_omitted max_omitted 45.894489448944896 [36. 55.] 15.635363536353633 18.034003400340033

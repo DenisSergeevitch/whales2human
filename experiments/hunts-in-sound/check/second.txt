@@ -1,0 +1,26 @@
+calls: 115 off Dominica on 5 days [('dominica 2015-03-02', 57), ('dominica 2015-03-31', 19), ('dominica 2014-04-16', 17), ('dominica 2015-03-26', 15), ('dominica 2015-03-19', 7)], 354 in the Pacific; sure forecasts 358
+hunting rows: 1154 laid, 900 count, 313 sure as read, 374 of the counting ones sure as laid, 454 of all laid ones
+   W01 right, as laid, rows that count: 37% (22% to 53%), 374 rows of 35 (arms x1.15)
+   W01 right, as read: 44% (29% to 59%), 313 rows of 35 (arms x1.15)
+   W01 right, as laid, every row laid: 35% (21% to 49%), 454 rows of 37 (arms x1.14)
+   four steps, as laid, rows that count: 42% (27% to 57%), 374 rows of 35 (arms x1.15)
+   four steps, as read: 35% (23% to 47%), 313 rows of 35 (arms x1.15)
+   four steps, as laid, every row laid: 43% (28% to 57%), 454 rows of 37 (arms x1.14)
+   three steps, as laid, rows that count: 52% (37% to 66%), 374 rows of 35 (arms x1.15)
+   three steps, as read: 44% (32% to 56%), 313 rows of 35 (arms x1.15)
+   three steps, as laid, every row laid: 50% (36% to 65%), 454 rows of 37 (arms x1.14)
+calls: 300 laid, 254 count, 149 sure as read, 174 of the counting ones sure as laid, 186 of all laid ones
+   W01 right, as laid, rows that count: 97% (92% to 100%), 174 rows of 52 (arms x1.10)
+   W01 right, as read: 96% (90% to 100%), 149 rows of 51 (arms x1.13)
+   W01 right, as laid, every row laid: 97% (92% to 100%), 186 rows of 53 (arms x1.08)
+   four steps, as laid, rows that count: 86% (76% to 94%), 174 rows of 52 (arms x1.10)
+   four steps, as read: 75% (63% to 86%), 149 rows of 51 (arms x1.13)
+   four steps, as laid, every row laid: 86% (77% to 94%), 186 rows of 53 (arms x1.08)
+   three steps, as laid, rows that count: 93% (85% to 99%), 174 rows of 52 (arms x1.10)
+   three steps, as read: 85% (75% to 93%), 149 rows of 51 (arms x1.13)
+   three steps, as laid, every row laid: 93% (86% to 99%), 186 rows of 53 (arms x1.08)
+1. 112 forecasts from 75 rows of 22 tags have a call beside them: right 50%, calls 95%, difference -45 (-65 to -25); every tag alike, 9 tags with three and more: -49 (-65 to -28), counts per tag [19, 17, 15, 13, 10, 6, 6, 4, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]
+      every forecast alike, arms made longer as in question 2 (x1.25 for 22 tags): -69 to -20
+      every tag alike, arms made longer as in question 2 (x1.68 for 9 tags): -76 to -14
+2. four steps: +40 (+23 to +56)
+2. three steps: +40 (+25 to +55)

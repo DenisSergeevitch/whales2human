@@ -1,0 +1,53 @@
+recordings.csv: 104063 recordings, SHA-256 of the unpacked text eb01b590b21ff9d88c2b2e760b4ce76d04924ff9eae32c0faf08904e47cdf2ed
+
+What the recordings count for
+  no: shots or gaps in the hour before       3886
+  no: shots, but no clear row of 20          5370
+  no: shots, whale in under 3 minutes       26922
+  no: under 5 neighbours                       36
+  no: unreadable                               11
+  no: whale in under 3 minutes              36239
+  pace                                      16339
+  second whale                              15260
+  as worked out here from the other columns: the same in every row
+
+All six stations, by day less in the evening
+  time between clicks   -0.9% (-2.5 to +0.5), logarithm -0.009256 (-0.024880 to +0.005054), 6381 recordings by day, 3893 in the evening, 239 weeks
+  second whale          -2.1 points (-4.0 to -0.2), share -0.021129 (-0.040242 to -0.001982), 5556 by day, 3988 in the evening, 184 weeks
+  lower end             -0.024880 -0.007244 for company -0.003200 for noise = -0.035323
+  line of 5%            -0.035627, room +0.000304 -> no
+
+Each station, both years and each
+  stn13                  +2.3% (-1.6 to +6.1)         878 by day,   343 in the evening,  42 weeks
+    first year, 386      +1.3% (-7.9 to +15.7)        164 by day,    66 in the evening,  17 weeks
+    second year, 507     +2.5% (-1.5 to +6.0)         714 by day,   277 in the evening,  25 weeks
+  stn14                  +15.2% (+4.3 to +26.8)       216 by day,    85 in the evening,  19 weeks
+    first year, 376      +24.2% (+11.7 to +50.7)       96 by day,    52 in the evening,   9 weeks
+    second year, 504     +3.8% (-14.1 to +17.8)       120 by day,    33 in the evening,  10 weeks
+  stn15                  +5.4% (+1.6 to +11.0)        478 by day,   302 in the evening,  39 weeks
+    first year, 377      +12.7% (+4.7 to +26.4)       129 by day,    76 in the evening,  13 weeks
+    second year, 506     +2.9% (-0.9 to +8.2)         349 by day,   226 in the evening,  26 weeks
+  stn16                  -9.9% (-12.7 to -6.8)       1365 by day,   711 in the evening,  49 weeks
+    first year, 384      -9.6% (-14.9 to -4.7)        507 by day,   195 in the evening,  22 weeks
+    second year, 510     -10.2% (-13.5 to -6.2)       858 by day,   516 in the evening,  27 weeks
+  stn17                  -1.5% (-3.6 to +0.3)        2300 by day,  1521 in the evening,  50 weeks
+    first year, 383      -2.0% (-5.9 to +1.0)         979 by day,   742 in the evening,  22 weeks
+    second year, 505     -1.0% (-3.2 to +1.1)        1321 by day,   779 in the evening,  28 weeks
+  stn19                  +3.1% (+0.4 to +5.5)        1144 by day,   931 in the evening,  40 weeks
+    first year, 385      +6.0% (+3.0 to +8.0)         430 by day,   393 in the evening,  16 weeks
+    second year, 509     +1.4% (-2.4 to +4.8)         714 by day,   538 in the evening,  24 weeks
+  the twelve together: 6381 by day, 3893 in the evening, 239 weeks
+
+Are the stations apart by more than chance? All hours of a week of a deployment turned by one random amount, 5000 times
+  six stations                                 apart by 0.056, by chance 0.015, 95% below 0.025, as far or farther 0
+  six stations, each day turned by itself      apart by 0.056, by chance 0.013, 95% below 0.022, as far or farther 0
+  six stations, names 2.5 hours behind         apart by 0.027, by chance 0.015, 95% below 0.025, as far or farther 147
+  six stations, names 3 hours behind           apart by 0.019, by chance 0.015, 95% below 0.025, as far or farther 1170
+  six stations, names 3.5 hours behind         apart by 0.011, by chance 0.015, 95% below 0.025, as far or farther 3920
+  six stations, names 4 hours behind           apart by 0.011, by chance 0.015, 95% below 0.025, as far or farther 3920
+  without station 16                           apart by 0.035, by chance 0.014, 95% below 0.025, as far or farther 10
+  without station 16, each day by itself       apart by 0.035, by chance 0.013, 95% below 0.023, as far or farther 0
+  without station 16, four weeks together      apart by 0.035, by chance 0.016, 95% below 0.030, as far or farther 88
+  without station 16, stations weighted alike  apart by 0.052, by chance 0.021, 95% below 0.048, as far or farther 158
+  without station 16, first year               apart by 0.061, by chance 0.024, 95% below 0.041, as far or farther 6
+  without station 16, second year              apart by 0.016, by chance 0.018, 95% below 0.033, as far or farther 2903

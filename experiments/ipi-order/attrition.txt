@@ -1,0 +1,7 @@
+primary 980
+disjoint 888
+ordered_count 723
+elapsed 37
+sensors 31
+depth 22
+pitch 10

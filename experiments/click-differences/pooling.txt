@@ -1,0 +1,39 @@
+date 1 links at -30 0 30 4 88 4
+size 5 usable 3 82 3
+size 6 usable 0 1 0
+size 7 usable 0 2 0
+date 2 links at -30 0 30 7 189 6
+size 5 usable 6 152 5
+size 6 usable 0 2 0
+size 7 usable 0 5 0
+date 3 links at -30 0 30 2 52 1
+size 5 usable 2 48 1
+size 6 usable 0 0 0
+size 7 usable 0 3 0
+selection primary
+encounter 1 all dates fit True separate then pooled +4.37297098 +5.42590037 +4.37297098 +5.42590037
+encounter 2 all dates fit True separate then pooled +0.10446801 +0.69715076 +0.00000000 +0.69715076
+pooled all dates fit True separate then pooled +2.23871949 +3.06152557 +0.28781912 +3.06152557
+local deletions 83 compatible 83
+local deletions 153 compatible 153
+local deletions 49 compatible 49
+encounter 1 all dates always fit True compatible min and max +0.20370072 +5.54523115
+encounter 2 all dates always fit True compatible min and max +0.00000000 +0.71378458
+pooled all dates always fit True compatible min and max +0.10185036 +3.12950787
+encounter 1 jointly compatible / total 83 83
+encounter 2 jointly compatible / total 7497 7497
+pooled jointly compatible / total 622251 622251
+selection intersection
+encounter 1 all dates fit True separate then pooled +4.37297098 +5.42590037 +4.37297098 +5.42590037
+encounter 2 all dates fit True separate then pooled +0.10446801 +0.62006705 +0.00000000 +0.62006705
+pooled all dates fit True separate then pooled +2.23871949 +3.02298371 +0.80598818 +3.02298371
+selection screened
+encounter 1 all dates fit True separate then pooled +4.37297098 +5.42590037 +4.37297098 +5.42590037
+encounter 2 all dates fit True separate then pooled +0.10446801 +0.69715076 +0.00000000 +0.69715076
+pooled all dates fit True separate then pooled +2.23871949 +3.06152557 +0.28781912 +3.06152557
+primary encounter 1 same cap for every date +0.26561062 +0.26561065
+primary encounter 2 same cap for every date +0.28589719 +0.28589722
+primary pooled same cap for every date +0.28589719 +0.28589722
+intersection encounter 1 same cap for every date +0.26561062 +0.26561065
+intersection encounter 2 same cap for every date +0.28589719 +0.28589722
+intersection pooled same cap for every date +0.28589719 +0.28589722

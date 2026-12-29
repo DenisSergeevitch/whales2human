@@ -1,0 +1,7 @@
+first reviewer off-diagonal sensitivity 808767/8924860
+lambda 1/50 switch probability 49/100 full fit passed
+lambda -35603/2680565 switch probability 1358084/2680565 full fit passed
+eight operator conjugacies exact
+ordinary and unlinked planted cells 32 all equal
+unrestricted primary triples all equal
+planted quiet cells differing when linked 16 of 16

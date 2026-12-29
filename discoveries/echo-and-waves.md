@@ -89,6 +89,8 @@ If something else than the sea surface made these echoes, the tail would not kno
 
 - **The sea floor.** The microphone hangs 10 m above it. So every click also comes once more off the bottom, up to 13 ms later. How strong that copy is should tell mud from sand. Its delay gives the angle to the whale, and with the echo off the surface the distance and the depth. Then the tail can be computed whale by whale. This gets its own plan before any map of the sea floor is opened.
 - **Finding faint whales.** Click, copy and echo with the right width make one shape. Does looking for that shape find more whales, at the same number of false finds?
+- **Asked since at islands of the Pacific** ([T-4244](echo-steps.md)): yes, in a second planned test the tail goes with the wind there, too, but more loosely, +.33 (chance .002, 86 recordings of 16 recorders; without Saipan .019), and with the height of the waves +.45. More wind also makes more noise. With the noise taken out +.21 is left for the wind and +.39 for the height.
+- **Asked once more off the United States** ([T-4255](one-against-four.md)): not shown. The plan asked for the height of the waves, +.24 (chance .042, .01 needed, 57 days). The wind, not asked, gave +.51, with the noise taken out +.23.
 
 ## Closest results, and thanks
 

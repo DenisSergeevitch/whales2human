@@ -1,5 +1,17 @@
 # Earlier movement did not halve the gain from other voices
 
+**The half-gain prediction still fails with repaired posture.** Adding
+movement alone now costs about .0025 nats per return where it had gained
+.000366. The share of the outside-call gain explained by the earlier state
+is −0.63%, far below 50%. See [the audit](../../experiments/posture-audit/)
+and [decision 0035](../../experiments/posture-audit/decisions.csv).
+
+This correction uses @sergey-nechaev’s [S06 reanalysis](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[updated in #3765](https://github.com/DenisSergeevitch/whales2human/pull/3765).
+It reuses the same recordings. The repaired angles are estimates.
+
+## Original analysis with published posture
+
 T02 · [#1810](https://github.com/DenisSergeevitch/whales2human/pull/1810) · @ormeilu with OpenAI Codex · 23 December 2026 · exploratory
 
 A tag records a second voice starting a coda. Was the wearer already preparing its own? On **860 marked returns**, the extra information from outside starts was practically unchanged when we added the wearer's recent activity, depth, posture and acceleration. In 43 neighboring pairs of pauses where the two forecasts disagreed, **30 favored the forecast with outside starts and 13 favored state alone**. One day supplied 26 of these disagreements.

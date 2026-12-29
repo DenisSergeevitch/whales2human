@@ -1,0 +1,13 @@
+tag marked controls gapsM gapsC | twice: pairs distinctControls gaps divesM divesC distinctStartsC
+119b 29 5286 0 0 19 13 0 0 0 0 19 13 0 0 0 0
+078b 4 9139 0 150 0 0 0 0 0 0 0 0 0 0 0 0
+078c 34 11433 0 150 31 16 0 0 0 0 31 16 0 0 0 0
+090a 135 12501 0 150 135 83 0 0 2 1 135 83 0 0 2 1
+090b 104 11103 0 0 68 45 0 0 24 2 68 45 0 0 24 2
+091a 21 7941 0 0 21 11 0 0 5 1 21 11 0 0 5 1
+091b 0 3975 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+all 327 61378 0 450 274 168 0 0 31 4 274 168 0 0 31 4
+worst half 50 False -0.00239297
+worst half 67 False -0.00597592
+worst half 100 False -0.01271875
+worst half 100 True -0.01273437

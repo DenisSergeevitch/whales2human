@@ -1,0 +1,134 @@
+{
+  "file": {
+    "by_day": {
+      "2023-12-24": -24.0,
+      "2023-12-29": -14.285714,
+      "2024-01-02": -50.0
+    },
+    "cell_signs": {
+      "lower": 3
+    },
+    "matched_cells": 3,
+    "overall": -29.428571,
+    "unsupported": [
+      1,
+      9
+    ],
+    "used": [
+      46,
+      102
+    ]
+  },
+  "marks": {
+    "original": {
+      "coherent_other": 260,
+      "coherent_pairs": 27,
+      "coherent_ref": 92,
+      "full_other": 209,
+      "full_pairs": 8,
+      "full_ref": 68,
+      "level_other": 212,
+      "level_pairs": 9,
+      "level_ref": 69
+    },
+    "other": {
+      "coherent_other": 654,
+      "coherent_pairs": 101,
+      "coherent_ref": 221,
+      "full_other": 580,
+      "full_pairs": 46,
+      "full_ref": 177,
+      "level_other": 581,
+      "level_pairs": 46,
+      "level_ref": 177
+    }
+  },
+  "nearby": {
+    "by_date": {
+      "2023-12-24": {
+        "neither": 7,
+        "only_other": 4
+      },
+      "2023-12-29": {
+        "both": 1,
+        "only_other": 1,
+        "only_parent": 2
+      },
+      "2024-01-02": {
+        "neither": 2,
+        "only_other": 4
+      }
+    },
+    "remaining": [
+      24,
+      86
+    ],
+    "total": 21
+  },
+  "segment": {
+    "by_day": {
+      "2023-12-24": -36.186594,
+      "2023-12-29": -9.166667,
+      "2024-01-02": -50.0
+    },
+    "cell_signs": {
+      "higher": 1,
+      "lower": 4
+    },
+    "matched_cells": 5,
+    "overall": -31.78442,
+    "unsupported": [
+      1,
+      9
+    ],
+    "used": [
+      46,
+      102
+    ]
+  },
+  "shifted": [
+    {
+      "counts": [
+        0,
+        0
+      ],
+      "delta_ms": 137,
+      "group": "other"
+    }
+  ],
+  "top_level": {
+    "by_day": {
+      "2023-12-24": -0.30303,
+      "2023-12-29": 0.0,
+      "2024-01-02": -57.575758
+    },
+    "cell_signs": {
+      "lower": 3,
+      "tie": 7
+    },
+    "matched_cells": 10,
+    "overall": -19.292929,
+    "unsupported": [
+      4,
+      25
+    ],
+    "used": [
+      43,
+      86
+    ]
+  },
+  "tracks": {
+    "by_day": {},
+    "cell_signs": {},
+    "matched_cells": 0,
+    "overall": null,
+    "unsupported": [
+      47,
+      111
+    ],
+    "used": [
+      0,
+      0
+    ]
+  }
+}

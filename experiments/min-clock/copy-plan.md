@@ -1,0 +1,5 @@
+# Does choosing the other copy change the timing comparison?
+
+28 December 2026. Post hoc sensitivity to [#4521](https://github.com/DenisSergeevitch/whales2human/pull/4521), after the original results. Their reversal used S19A. Apply the same restriction to the dialogues links in [#3074](../../tools/coda-pairs.md). Keep the original exclusion list except on isolated two-row links (each endpoint occurs exactly once in the dialogues links, part=0 and no click_twice flag). There remove the smaller line instead of the larger one. Preserve all complex cases. Do this for every eligible link at once, without using times or outcomes to choose.
+
+Use the original inputs, pair construction and rotation rules, with seed 4476 and 9,999 draws separately at 2 s and 1 s. Count changes in eligible REC and role-pair sets, hits, and transitions among retained pairs. Compare the observed hit count with the upper 97.5th percentile and check omission signs as before. If either decision differs, qualify that decision as copy-sensitive. This is one alternative, not a bound across all possible choices. No inference about correct labels, source or stimulus.

@@ -1,0 +1,48 @@
+own shuffle 10 dates, turns [144. 144.] expected [290.45  285.953] ratios [0.49578241 0.50357926]
+own shuffle 8 dates, turns [130. 133.] expected [192.163 188.832] ratios [0.67650901 0.70432977]
+margin 0.5 library 1043 median spacing 4.447 s
+q 1.00 close independent 0.16536 shared 1.00000 target 0.19197 f 0.03189 in range
+q 0.50 close independent 0.08253 shared 0.50142 target 0.19197 f 0.26127 in range
+independent q 1.00 f 0.00000 close 0.1445 to 0.1867 out
+ raw ratios 1.0021 1.0053 W 0.9265 to 1.0787 out N 0.9238 to 1.0871 out scored 200 log 200 A 0/200
+ cut ratios 1.1615 1.1666 W 1.0739 to 1.2420 out N 1.0900 to 1.2551 out scored 200 log 200 A 0/200
+ all five compatible: False
+half q 1.00 f 0.50000 close 0.5687 to 0.5977 out
+ raw ratios 0.5458 0.5430 W 0.4831 to 0.6009 in N 0.4809 to 0.6008 in scored 200 log 200 A 176/200
+ cut ratios 1.1662 1.1611 W 1.0444 to 1.2934 out N 1.0500 to 1.2865 out scored 200 log 200 A 0/200
+ all five compatible: False
+shared q 1.00 f 1.00000 close 1.0000 to 1.0000 out
+ raw ratios 0.0858 0.0832 W 0.0601 to 0.1139 out N 0.0587 to 0.1139 out scored 200 log 200 A 180/200
+ cut ratios nan nan W nan to nan out N nan to nan out scored 0 log 0 A 0/200
+ all five compatible: False
+calibrated q 1.00 f 0.03189 close 0.1492 to 0.2461 in
+ raw ratios 0.9674 0.9759 W 0.8560 to 1.0613 out N 0.8849 to 1.0712 out scored 200 log 200 A 0/200
+ cut ratios 1.1598 1.1700 W 1.0731 to 1.2608 out N 1.0788 to 1.2515 out scored 200 log 200 A 0/200
+ all five compatible: False
+calibrated q 0.50 f 0.26127 close 0.1360 to 0.2481 in
+ raw ratios 0.7764 0.7726 W 0.6220 to 0.9583 out N 0.5876 to 0.9430 out scored 200 log 200 A 74/200
+ cut ratios 0.9236 0.9211 W 0.7418 to 1.1214 out N 0.7213 to 1.1187 out scored 200 log 200 A 5/200
+ all five compatible: False
+margin 2.5 library 927 median spacing 4.583 s
+q 1.00 close independent 0.15725 shared 1.00000 target 0.19197 f 0.04120 in range
+q 0.50 close independent 0.07817 shared 0.49766 target 0.19197 f 0.27129 in range
+independent q 1.00 f 0.00000 close 0.1367 to 0.1820 out
+ raw ratios 0.9933 0.9930 W 0.9180 to 1.0707 out N 0.9068 to 1.0852 out scored 200 log 200 A 0/200
+ cut ratios 1.1502 1.1553 W 1.0653 to 1.2331 out N 1.0583 to 1.2500 out scored 200 log 200 A 0/200
+ all five compatible: False
+half q 1.00 f 0.50000 close 0.5625 to 0.5945 out
+ raw ratios 0.5309 0.5258 W 0.4628 to 0.5960 in N 0.4638 to 0.5852 in scored 200 log 200 A 183/200
+ cut ratios 1.1609 1.1544 W 1.0425 to 1.2898 out N 1.0268 to 1.2676 out scored 200 log 200 A 0/200
+ all five compatible: False
+shared q 1.00 f 1.00000 close 1.0000 to 1.0000 out
+ raw ratios 0.0442 0.0443 W 0.0251 to 0.0680 out N 0.0255 to 0.0651 out scored 200 log 200 A 179/200
+ cut ratios nan nan W nan to nan out N nan to nan out scored 0 log 0 A 0/200
+ all five compatible: False
+calibrated q 1.00 f 0.04120 close 0.1492 to 0.2578 in
+ raw ratios 0.9560 0.9611 W 0.8644 to 1.0707 out N 0.8602 to 1.0585 out scored 200 log 200 A 0/200
+ cut ratios 1.1521 1.1618 W 1.0517 to 1.2582 out N 1.0605 to 1.2550 out scored 200 log 200 A 0/200
+ all five compatible: False
+calibrated q 0.50 f 0.27129 close 0.1336 to 0.2440 in
+ raw ratios 0.7478 0.7488 W 0.5878 to 0.9240 out N 0.5684 to 0.9295 out scored 200 log 200 A 100/200
+ cut ratios 0.8873 0.8892 W 0.7147 to 1.0534 out N 0.6932 to 1.0912 in scored 200 log 200 A 12/200
+ all five compatible: False

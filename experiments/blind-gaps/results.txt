@@ -1,0 +1,23 @@
+python3 -IB construct.py
+s,p pairs 204
+equality checks 2040 zero-cost ties 275
+strict reversals within an extra 1/1000 2040
+s=3/5 e=1/5, shares of all retained gaps
+votes  tail      low both  high uncertain  high perfect
+    1 0.2000000 0.0000000 0.0020833 0.0625000
+    3 0.1040000 0.0000000 0.0054315 0.0736607
+    7 0.0333440 0.0000000 0.0126423 0.0804588
+   15 0.0042397 0.0143249 0.0161699 0.0829785
+  inf 0.0000000 0.0166667 0.0166667 0.0833333
+exact unlimited 1/60 1/60 1/12
+
+python3 -IB audit.py
+unlimited 3/4 nominal true shuffle 3,8 -0.03000000 -0.25432099
+unlimited 3/4 tie true shuffle 3,8 +0.00000000 +0.00000000
+unlimited 3/4 reversed true shuffle 3,8 +0.00040048 +0.00315108
+unlimited 11/12 nominal true shuffle 3,8 +0.03666667 +0.26942149
+unlimited 11/12 tie true shuffle 3,8 +0.00000000 +0.00000000
+unlimited 11/12 reversed true shuffle 3,8 -0.00023949 -0.00188761
+models including controls and repeated parameterizations 60
+strings with released answers, lengths 1 through 5 40920
+true blocks scored 15840

@@ -1,0 +1,15 @@
+Distinct words 886 | question patterns 141 | restricted schedules 69 | full schedules 7
+Six rows | prefix counts 1 5 10 37 18 1 0
+Level -1/2 | moment weight 2097152/5315625
+Level 1/2 | moment weight 2097152/52521875
+Mixed moments 2772434944/12762815625 -1131413504/12762815625 693108736/12762815625 -282853376/12762815625
+Schedules 69 | checks per batch 192
+  Direction -1 | margin -2097152/5315625 | sum L^2 31533900 | variance per batch 2687069.348589 | per-row target 7131308136
+  Direction 1 | margin 2097152/52521875 | sum L^2 10739164 | variance per batch 1008693.273007 | per-row target 237101206398
+  Sufficient total windows 16359983241462 | checks 45523431628416
+  Schedules ....C..R. ...C..R.. ..C..R... ..R..C.R. ..R..CR.. ..R..R.C. ..R..RC.. ..R.C.R.. ..R.CR... ..R.R.C.. ..R.RC... ..RC.R... ..RCR.... ..RR.C... ..RRC.... .C.....C. .C....C.. .C...C... .C..C.... .C..R..R. .C..R.R.. .C..RR... .C.C..... .C.R..R.. .C.R.R... .C.RR.... .CC...... .CR..R... .CR.R.... .CRR..... .R..C.R.. .R..CR... .R..R.C.. .R..RC... .R.C.R... .R.CR.... .R.R.C... .R.RC.... .RC.R.... .RCR..... .RR.C.... .RRC..... C.....C.. C....C... C...C.... C..C..... C..R..R.. C..R.R... C..RR.... C.C...... C.R..R... C.R.R.... C.RR..... CC....... CR..R.... CR.R..... CRR...... R..C.R... R..CR.... R..R.C... R..RC.... R.C.R.... R.CR..... R.R.C.... R.RC..... RC.R..... RCR...... RR.C..... RRC......
+Schedules 7 | checks per batch 63
+  Direction -1 | margin -2097152/5315625 | sum L^2 240898044 | variance per batch 2699928.754939 | per-row target 54478455919
+  Direction 1 | margin 2097152/52521875 | sum L^2 101205372 | variance per batch 965293.737698 | per-row target 2234430519467
+  Sufficient total windows 15641013636269 | checks 140769122726421
+  Schedules CCRCRRCRC CRCRCRRRC CRRRRCCRC RCCRRRRCC RCRRCCRRC RRCCRRCCC RRRCCRRCC

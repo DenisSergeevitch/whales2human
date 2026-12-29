@@ -1,0 +1,9 @@
+all within sampled files candidates 214 old losses 42
+retain to retain / to loss / loss to retained / to loss 163 9 2 40
+additional only candidates 166 old losses 34
+retain to retain / to loss / loss to retained / to loss 124 8 2 32
+added expanded count and largest contribution 60.8253 16.5539
+reversed expanded count and largest contribution 12.0326 8.2770
+expanded loss count 437.7927
+positive files, original draws there, upper K, remaining capacity 2 2 235 218
+upper reversal count using file exposure 170 conditional case bound 120

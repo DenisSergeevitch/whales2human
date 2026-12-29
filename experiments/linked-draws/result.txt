@@ -1,0 +1,22 @@
+Overlap | P(B last key): A-first B-first balanced
+0 1/10 1/10 1/10
+1 9/100 1/10 1/10
+2 2/25 1/10 1/10
+3 7/100 1/10 1/10
+4 3/50 1/10 1/10
+5 1/20 1/10 1/10
+6 1/25 1/10 1/10
+7 3/100 1/10 1/10
+8 1/50 1/10 1/10
+9 1/100 1/10 1/10
+  Observed = 1/14, equal-weight comparison = 1/140
+  Expected drawn score: A-first B-first balanced 1/1400 1/140 1/140
+  Upper-tail <= 0.025 for both gates: True False False
+10 1/10 1/10 1/10
+List-size and overlap settings 630
+Redirect changed second marginal 553
+Balanced margin, reversal or agreement failures 0
+Parent AB [4386, 1] upper 0.009650 passes True
+Parent AB [4386, 1, 1] upper 0.009840 passes True
+Parent BA [4386, 1] upper 0.099659 passes False
+Parent BA [4386, 1, 1] upper 0.101069 passes False

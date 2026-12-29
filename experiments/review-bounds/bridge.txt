@@ -1,0 +1,7 @@
+k 7 slots per side 3105 thresholds 23 through 27
+k 8 slots per side 3100 thresholds 78 through 87
+k 8 slots per side 3065 thresholds 86 through 130
+k 9 slots per side 3060 thresholds 122 through 171
+k 10 slots per side 3109 thresholds 906 through 906
+k 10 slots per side 3096 thresholds 907 through 920
+k 10 slots per side 3000 thresholds 921 through 1030

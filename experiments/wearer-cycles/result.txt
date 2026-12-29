@@ -1,0 +1,47 @@
+S19A 3933 rows, 23 tags, 21 named tags, {'focal role 1': 1423, 'named': 1376, 'not focal role 1': 2510, 'bad length or gaps': 2, 'invalid IPI': 6, 'gap twin': 109, 'unnamed': 47} 1259 pre-tag IPI
+S19A named names dates cells components contrasts checkable 14 13 21 6 0 0
+dates:cells 2014-04-16:2 2014-04-24:2 2014-04-29:2 2015-03-02:1 2015-03-19:3 2015-03-26:1 2015-03-31:2 2015-04-01:2 2015-04-07:1 2015-04-10:2 2016-04-24:1 2016-05-12:1 2016-05-13:1
+new date, all pairs / gain, co-observed / gain 91 13 9 9
+omit one name contrasts 0 0 minimum ms none
+omit one date contrasts 0 0 minimum ms none
+S19A IPI additional rows cut 0 short tags 1 losing 1 rows, 20 tracks, 1258 rows, triples [11, 0, 0] (win/tie/loss)
+S19A IPI names dates cells components contrasts checkable 14 13 20 7 0 0
+dates:cells 2014-04-16:2 2014-04-24:1 2014-04-29:2 2015-03-02:1 2015-03-19:3 2015-03-26:1 2015-03-31:2 2015-04-01:2 2015-04-07:1 2015-04-10:2 2016-04-24:1 2016-05-12:1 2016-05-13:1
+minimum ms (name, date, both) 0.02291668 0.48958325 0.00000000
+omit one name contrasts 0 0 minimum ms 0.00000000 to 0.00000000
+omit one date contrasts 0 0 minimum ms 0.00000000 to 0.00000000
+S19A IPI remove #3074 additional rows cut 216 short tags 2 losing 2 rows, 18 tracks, 1041 rows, triples [8, 0, 0] (win/tie/loss)
+S19A IPI remove #3074 names dates cells components contrasts checkable 13 12 18 7 0 0
+dates:cells 2014-04-16:2 2014-04-24:1 2015-03-02:1 2015-03-19:3 2015-03-26:1 2015-03-31:2 2015-04-01:2 2015-04-07:1 2015-04-10:2 2016-04-24:1 2016-05-12:1 2016-05-13:1
+minimum ms (name, date, both) 0.04166665 0.48958333 0.00000000
+omit one name contrasts 0 0 minimum ms 0.00000000 to 0.00000000
+omit one date contrasts 0 0 minimum ms 0.00000000 to 0.00000000
+S01 8719 rows, {'type, count or gaps': 1945, 'other years': 4331, 'ID or unit': 1604, 'repeated key': 4}
+S01 1+1+3 n>=1 587 calls
+S01 1+1+3 n>=1 names dates cells components contrasts checkable 13 28 50 4 13 31
+dates:cells 2005-01-23:3 2005-01-26:1 2005-02-01:2 2005-02-02:2 2005-02-03:3 2005-02-07:2 2005-02-17:2 2005-02-18:1 2005-03-06:1 2005-03-09:1 2007-02-15:2 2008-03-23:1 2008-03-27:1 2008-05-03:3 2008-05-04:4 2008-05-05:1 2009-01-31:3 2009-02-09:1 2009-02-18:1 2010-01-24:2 2010-02-01:1 2010-02-02:1 2010-02-06:1 2010-02-11:2 2010-02-12:3 2010-03-04:2 2010-03-30:2 2010-04-13:1
+minimum ms (name, date, both) 388.10833333 234.87342995 135.98317763
+witness 5981 2009-01-31 5979 2008-05-03 5978 2007-02-15 5981 alternating sum ms 815.89906579
+omit one name contrasts 8 13 minimum ms 96.81863027 to 135.98317763
+omit one date contrasts 11 13 minimum ms 108.41063919 to 135.98317763
+S01 1+1+3 n>=5 545 calls
+S01 1+1+3 n>=5 names dates cells components contrasts checkable 9 19 33 3 8 23
+dates:cells 2005-01-23:3 2005-01-26:1 2005-02-01:2 2005-02-02:2 2005-02-03:2 2005-02-17:1 2005-03-09:1 2007-02-15:2 2008-03-23:1 2008-05-03:3 2008-05-04:3 2009-01-31:3 2009-02-09:1 2010-02-06:1 2010-02-11:1 2010-02-12:2 2010-03-04:2 2010-03-30:1 2010-04-13:1
+minimum ms (name, date, both) 275.79761905 234.87342995 135.98317763
+witness 5981 2009-01-31 5979 2008-05-03 5978 2007-02-15 5981 alternating sum ms 815.89906579
+omit one name contrasts 5 8 minimum ms 96.81863027 to 135.98317763
+omit one date contrasts 6 8 minimum ms 92.98994720 to 135.98317763
+S01 5R1 n>=1 248 calls
+S01 5R1 n>=1 names dates cells components contrasts checkable 8 21 31 3 5 13
+dates:cells 2005-01-23:1 2005-02-07:1 2005-02-17:1 2005-03-02:1 2007-02-15:1 2008-02-13:1 2008-02-24:3 2008-03-23:1 2008-05-03:2 2009-01-31:1 2009-02-09:1 2009-02-18:2 2010-01-23:1 2010-01-24:2 2010-02-01:3 2010-02-02:1 2010-02-11:4 2010-02-12:1 2010-03-04:1 2010-03-30:1 2010-04-13:1
+minimum ms (name, date, both) 27.49166667 12.66166667 10.83384387
+witness 2010-02-01 6035 2010-02-11 5562 2010-02-01 alternating sum ms 43.33537549
+omit one name contrasts 2 5 minimum ms 6.09806548 to 10.83384387
+omit one date contrasts 3 5 minimum ms 6.09806548 to 10.83384387
+S01 5R1 n>=5 217 calls
+S01 5R1 n>=5 names dates cells components contrasts checkable 7 15 21 3 2 7
+dates:cells 2005-01-23:1 2005-02-07:1 2007-02-15:1 2008-02-13:1 2008-02-24:2 2008-03-23:1 2008-05-03:2 2009-01-31:1 2010-01-24:2 2010-02-01:2 2010-02-11:3 2010-02-12:1 2010-03-04:1 2010-03-30:1 2010-04-13:1
+minimum ms (name, date, both) 22.50681818 12.22500000 10.83384387
+witness 6035 2010-02-11 5562 2010-02-01 6035 alternating sum ms 43.33537549
+omit one name contrasts 0 2 minimum ms 0.00000000 to 10.83384387
+omit one date contrasts 0 2 minimum ms 0.00000000 to 10.83384387

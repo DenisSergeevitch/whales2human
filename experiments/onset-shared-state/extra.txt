@@ -1,0 +1,266 @@
+
+test set: 615 recordings with a bout in 288 parts of one day. By size: 135 of 1, 71 of 2, 44 of 3, 15 of 4, 8 of 5, 6 of 6, 4 of 7, 4 of 8, 1 of 10
+  recordings alone in their part, which lose their bouts: 135. In a part of two, which has one arrangement: 142
+  on average over whole groups, the reference: A -0.0023, E -0.0013, E2 -0.0195, cases of A 1069, of E 590
+  on average over the parts of one day:         A -0.0040, E -0.0180, E2 -0.0308, cases of A 928, of E 529
+  A  by day -0.0040. 2,000 dealings of the same recordings into parts of the same sizes: mean -0.0020, standard deviation 0.0058, middle 95% -0.0138 to +0.0092. At or below the pairing by day: 744, at or above: 1256
+  E  by day -0.0180. 2,000 dealings of the same recordings into parts of the same sizes: mean -0.0012, standard deviation 0.0071, middle 95% -0.0153 to +0.0122. At or below the pairing by day: 18, at or above: 1982
+  E2 by day -0.0308. 2,000 dealings of the same recordings into parts of the same sizes: mean -0.0191, standard deviation 0.0079, middle 95% -0.0349 to -0.0044. At or below the pairing by day: 148, at or above: 1852
+
+development set: 275 recordings with a bout in 114 parts of one day. By size: 49 of 1, 26 of 2, 19 of 3, 9 of 4, 4 of 5, 2 of 6, 2 of 8, 1 of 9, 1 of 10, 1 of 14
+  recordings alone in their part, which lose their bouts: 49. In a part of two, which has one arrangement: 52
+  on average over whole groups, the reference: A -0.0009, E -0.0020, E2 -0.0155, cases of A 555, of E 302
+  on average over the parts of one day:         A +0.0055, E -0.0010, E2 -0.0122, cases of A 506, of E 291
+  A  by day +0.0055. 2,000 dealings of the same recordings into parts of the same sizes: mean -0.0010, standard deviation 0.0073, middle 95% -0.0150 to +0.0132. At or below the pairing by day: 1625, at or above: 375
+  E  by day -0.0010. 2,000 dealings of the same recordings into parts of the same sizes: mean -0.0019, standard deviation 0.0091, middle 95% -0.0199 to +0.0159. At or below the pairing by day: 1079, at or above: 921
+  E2 by day -0.0122. 2,000 dealings of the same recordings into parts of the same sizes: mean -0.0159, standard deviation 0.0101, middle 95% -0.0355 to +0.0037. At or below the pairing by day: 1308, at or above: 692
+
+test set: excess of the quarter before +0.17 points (-1.53 to +1.68). Strength of `quarter` fitted to it, to the low end and to the high end: +0.044, -0.396, +0.411
+
+Every beginning at a second drawn evenly: test set, 2000 studies. Cases of A 1029, of E 607. Excess of the minute before +0.02 points, of the quarter before -0.01
+p <= .05: studies, per cent (95% limits)            |                        | mean score | against its reference
+A   after minus before, against zero                |  171   8.6 ( 7.4- 9.9) | -0.0025   | too generous.
+B   against random moments                          |  104   5.2 ( 4.3- 6.3) |           |
+C   clicks after over before, other start times     |  135   6.8 ( 5.7- 7.9) | +0.0002   | too generous.
+D   gate on the steps before, random moments        |   95   4.8 ( 3.9- 5.8) | +0.7643   |
+E   the same listener a minute earlier              |  124   6.2 ( 5.2- 7.3) | +0.0002   | too generous.
+E2  the same, 30 clicks before the onset            |  826  41.3 (39.2-43.5) | -0.0185   | too generous.
+F   score of A against moved bouts                  |  134   6.7 ( 5.7- 7.9) |           | too generous.
+F   score of E against moved bouts                  |   94   4.7 ( 3.9- 5.7) |           |
+F   score of E2 against moved bouts                 |   85   4.2 ( 3.5- 5.2) |           |
+G   score of A against equally busy moments         |  101   5.0 ( 4.2- 6.1) |           |
+    rule of T-2038, 'a reaction' (A and B)          |   90   4.5 ( 3.7- 5.5) |           |
+    rule of T-3274, 'a drop is seen', 2.5% meant    |   59   3.0 ( 2.3- 3.8) |           |
+B   as the plan of T-4217 counted a band            |  127   6.3 ( 5.4- 7.5) |           |
+D   as that plan counted                            |  112   5.6 ( 4.7- 6.7) |           |
+F   score of A, as that plan counted                |  154   7.7 ( 6.6- 9.0) |           |
+F   score of E, as that plan counted                |  116   5.8 ( 4.9- 6.9) |           |
+F   score of E2, as that plan counted               |  103   5.2 ( 4.3- 6.2) |           |
+G   as that plan counted                            |  126   6.3 ( 5.3- 7.5) |           |
+
+State of the quarter, fitted at the measured excess of the quarter, strength +0.044: test set, 2000 studies. Cases of A 1029, of E 607. Excess of the minute before +0.08 points, of the quarter before +0.17
+p <= .05: studies, per cent (95% limits)            |                        | mean score | against its reference
+A   after minus before, against zero                |  179   8.9 ( 7.8-10.3) | -0.0030   | too generous. not moved
+B   against random moments                          |  108   5.4 ( 4.5- 6.5) |           | not moved
+C   clicks after over before, other start times     |  140   7.0 ( 6.0- 8.2) | -0.0046   | too generous. not moved
+D   gate on the steps before, random moments        |   93   4.7 ( 3.8- 5.7) | +0.7641   | not moved
+E   the same listener a minute earlier              |  131   6.5 ( 5.5- 7.7) | +0.0003   | too generous. not moved
+E2  the same, 30 clicks before the onset            |  814  40.7 (38.6-42.9) | -0.0184   | too generous. not moved
+F   score of A against moved bouts                  |  132   6.6 ( 5.6- 7.8) |           | too generous. not moved
+F   score of E against moved bouts                  |   94   4.7 ( 3.9- 5.7) |           | not moved
+F   score of E2 against moved bouts                 |   84   4.2 ( 3.4- 5.2) |           | not moved
+G   score of A against equally busy moments         |  106   5.3 ( 4.4- 6.4) |           | not moved
+    rule of T-2038, 'a reaction' (A and B)          |   92   4.6 ( 3.8- 5.6) |           | not moved
+    rule of T-3274, 'a drop is seen', 2.5% meant    |   74   3.7 ( 3.0- 4.6) |           | too generous. not moved
+B   as the plan of T-4217 counted a band            |  126   6.3 ( 5.3- 7.5) |           |
+D   as that plan counted                            |  117   5.8 ( 4.9- 7.0) |           |
+F   score of A, as that plan counted                |  153   7.7 ( 6.6- 8.9) |           |
+F   score of E, as that plan counted                |  119   6.0 ( 5.0- 7.1) |           |
+F   score of E2, as that plan counted               |  103   5.2 ( 4.3- 6.2) |           |
+G   as that plan counted                            |  118   5.9 ( 4.9- 7.0) |           |
+
+State of the quarter, fitted at the low end of its range, strength -0.396: test set, 2000 studies. Cases of A 1029, of E 607. Excess of the minute before -0.53 points, of the quarter before -1.54
+p <= .05: studies, per cent (95% limits)            |                        | mean score | against its reference
+A   after minus before, against zero                |  149   7.5 ( 6.4- 8.7) | +0.0013   | too generous. not moved
+B   against random moments                          |  143   7.2 ( 6.1- 8.4) |           | too generous. not moved
+C   clicks after over before, other start times     |  261  13.1 (11.6-14.6) | +0.0445   | too generous. MOVED
+D   gate on the steps before, random moments        |   91   4.5 ( 3.7- 5.6) | +0.7665   | not moved
+E   the same listener a minute earlier              |  127   6.3 ( 5.4- 7.5) | -0.0001   | too generous. not moved
+E2  the same, 30 clicks before the onset            |  855  42.8 (40.6-44.9) | -0.0189   | too generous. not moved
+F   score of A against moved bouts                  |  167   8.3 ( 7.2- 9.6) |           | too generous. not moved
+F   score of E against moved bouts                  |  106   5.3 ( 4.4- 6.4) |           | not moved
+F   score of E2 against moved bouts                 |   85   4.2 ( 3.5- 5.2) |           | not moved
+G   score of A against equally busy moments         |  112   5.6 ( 4.7- 6.7) |           | not moved
+    rule of T-2038, 'a reaction' (A and B)          |  105   5.2 ( 4.4- 6.3) |           | not moved
+    rule of T-3274, 'a drop is seen', 2.5% meant    |    8   0.4 ( 0.2- 0.8) |           | MOVED
+B   as the plan of T-4217 counted a band            |  172   8.6 ( 7.4- 9.9) |           |
+D   as that plan counted                            |  119   6.0 ( 5.0- 7.1) |           |
+F   score of A, as that plan counted                |  194   9.7 ( 8.5-11.1) |           |
+F   score of E, as that plan counted                |  125   6.2 ( 5.3- 7.4) |           |
+F   score of E2, as that plan counted               |  105   5.2 ( 4.4- 6.3) |           |
+G   as that plan counted                            |  131   6.5 ( 5.5- 7.7) |           |
+
+State of the quarter, fitted at the high end of its range, strength +0.411: test set, 2000 studies. Cases of A 1029, of E 607. Excess of the minute before +0.61 points, of the quarter before +1.67
+p <= .05: studies, per cent (95% limits)            |                        | mean score | against its reference
+A   after minus before, against zero                |  300  15.0 (13.5-16.6) | -0.0067   | too generous. MOVED
+B   against random moments                          |  177   8.8 ( 7.7-10.2) |           | too generous. MOVED
+C   clicks after over before, other start times     |  304  15.2 (13.7-16.8) | -0.0436   | too generous. MOVED
+D   gate on the steps before, random moments        |   80   4.0 ( 3.2- 5.0) | +0.7621   | not moved
+E   the same listener a minute earlier              |  124   6.2 ( 5.2- 7.3) | +0.0005   | too generous. not moved
+E2  the same, 30 clicks before the onset            |  787  39.4 (37.2-41.5) | -0.0179   | too generous. not moved
+F   score of A against moved bouts                  |  204  10.2 ( 8.9-11.6) |           | too generous. MOVED
+F   score of E against moved bouts                  |  101   5.0 ( 4.2- 6.1) |           | not moved
+F   score of E2 against moved bouts                 |  105   5.2 ( 4.4- 6.3) |           | not moved
+G   score of A against equally busy moments         |  115   5.8 ( 4.8- 6.9) |           | not moved
+    rule of T-2038, 'a reaction' (A and B)          |  173   8.7 ( 7.5-10.0) |           | too generous. MOVED
+    rule of T-3274, 'a drop is seen', 2.5% meant    |  274  13.7 (12.3-15.3) |           | too generous. MOVED
+B   as the plan of T-4217 counted a band            |  204  10.2 ( 8.9-11.6) |           |
+D   as that plan counted                            |   99   5.0 ( 4.1- 6.0) |           |
+F   score of A, as that plan counted                |  237  11.8 (10.5-13.3) |           |
+F   score of E, as that plan counted                |  121   6.0 ( 5.1- 7.2) |           |
+F   score of E2, as that plan counted               |  133   6.7 ( 5.6- 7.8) |           |
+G   as that plan counted                            |  136   6.8 ( 5.8- 8.0) |           |
+
+20 cells in both outputs, 240 pairs of shares. Standard errors apart: above 2 in 15, above 2.5 in 4, above 3 in 2. Of 240 pairs of fair draws about 11, 3 and 0.6 are expected.
+  3.30  development day         A     here   134  second program   191
+  3.14  development day         2038  here    50  second program    86
+  2.93  test        company     F:E   here    65  second program   102
+  2.57  development day         F:A   here   153  second program   199
+  2.50  development day         B     here    70  second program   102
+  2.42  test        quarter +1  E2    here   737  second program   664
+  2.36  test        beta 0      E2    here   826  second program   753
+  2.25  test        beta 0      F:E2  here    85  second program   116
+  2.24  test        minute +1   E2    here   706  second program   639
+  2.19  development minute +1   F:A   here   441  second program   385
+  2.14  development company     E     here   145  second program   182
+  2.09  development company     F:E   here    68  second program    94
+  2.08  test        minute +1   E     here   110  second program   142
+  2.04  development minute -1   2038  here   339  second program   292
+  2.03  test        around +1   E     here   126  second program   159
+
+This program with the seeds of the second one. Studies at p <= .05 of 2,000, and the same from recount.txt
+  test        reference  A 143 B 79 C 117 D 107 E 137 E2 864 F:A 91 F:E 113 F:E2 100 G 97 2038 66 3274 73, mean A -0.0025, mean E -0.0015, mean E2 -0.0197
+              there      A 143 B 79 C 117 D 107 E 137 E2 864 F:A 91 F:E 113 F:E2 100 G 92 2038 66 3274 73   not the same: G
+  test        beta 0     A 154 B 103 C 136 D 94 E 133 E2 753 F:A 117 F:E 102 F:E2 116 G 96 2038 90 3274 69, mean A -0.0025, mean E +0.0009, mean E2 -0.0177
+              there      A 154 B 103 C 136 D 94 E 133 E2 753 F:A 117 F:E 102 F:E2 116 G 91 2038 90 3274 69   not the same: G
+  test        minute +1  A 1150 B 916 C 387 D 97 E 142 E2 639 F:A 954 F:E 129 F:E2 127 G 93 2038 931 3274 351, mean A -0.0177, mean E +0.0015, mean E2 -0.0162
+              there      A 1150 B 916 C 387 D 97 E 142 E2 639 F:A 954 F:E 129 F:E2 127 G 88 2038 931 3274 351   not the same: G
+  test        company    A 125 B 86 C 116 D 91 E 121 E2 877 F:A 87 F:E 102 F:E2 88 G 117 2038 63 3274 58, mean A -0.0016, mean E -0.0007, mean E2 -0.0192
+              there      A 125 B 86 C 116 D 91 E 121 E2 877 F:A 87 F:E 102 F:E2 88 G 100 2038 63 3274 58   not the same: G
+  test        hour       A 122 B 80 C 97 D 99 E 134 E2 964 F:A 76 F:E 86 F:E2 96 G 87 2038 64 3274 44, mean A -0.0017, mean E -0.0031, mean E2 -0.0209
+              there      A 122 B 80 C 97 D 99 E 134 E2 964 F:A 76 F:E 86 F:E2 96 G 102 2038 64 3274 44   not the same: G
+  test        day        A 128 B 66 C 99 D 25 E 790 E2 1623 F:A 128 F:E 702 F:E2 253 G 51 2038 62 3274 91, mean A -0.0044, mean E -0.0173, mean E2 -0.0303
+              there      A 128 B 66 C 99 D 25 E 790 E2 1623 F:A 128 F:E 702 F:E2 253 G 53 2038 62 3274 91   not the same: G
+  development company    A 152 B 91 C 143 D 90 E 182 E2 431 F:A 106 F:E 94 F:E2 106 G 90 2038 64 3274 60, mean A +0.0005, mean E -0.0029, mean E2 -0.0164
+              there      A 152 B 91 C 143 D 90 E 182 E2 431 F:A 106 F:E 94 F:E2 106 G 95 2038 64 3274 60   not the same: G
+  development day        A 191 B 102 C 200 D 71 E 133 E2 304 F:A 199 F:E 48 F:E2 57 G 57 2038 86 3274 7, mean A +0.0058, mean E -0.0014, mean E2 -0.0132
+              there      A 191 B 102 C 200 D 71 E 133 E2 304 F:A 199 F:E 48 F:E2 57 G 64 2038 86 3274 7   not the same: G
+
+A fitted cell against the beginnings placed evenly, study by study. gained: found in the cell and not in the reference
+  test set, minute fitted to its own excess at the measured excess, strength -0.054
+    A       171 ->   159   gained    8  lost   20    -2.3
+    B       104 ->   112   gained   18  lost   10    +1.5
+    C       135 ->   125   gained   15  lost   25    -1.6
+    D        95 ->    93   gained   24  lost   26    -0.3
+    E       124 ->   114   gained   16  lost   26    -1.5
+    E2      826 ->   827   gained   44  lost   43    +0.1
+    F:A     134 ->   130   gained    8  lost   12    -0.9
+    F:E      94 ->    89   gained   12  lost   17    -0.9
+    F:E2     85 ->    84   gained   13  lost   14    -0.2
+    G       101 ->   100   gained   26  lost   27    -0.1
+    2038     90 ->    89   gained    9  lost   10    -0.2
+    3274     59 ->    47   gained    4  lost   16    -2.7
+  test set, minute fitted to its own excess at the low end, strength -0.596
+    A       171 ->   281   gained  233  lost  123    +5.8   more than 3
+    B       104 ->   348   gained  289  lost   45   +13.4   more than 3
+    C       135 ->   209   gained  135  lost   61    +5.3   more than 3
+    D        95 ->    97   gained   81  lost   79    +0.2
+    E       124 ->   110   gained   42  lost   56    -1.4
+    E2      826 ->   885   gained  200  lost  141    +3.2   more than 3
+    F:A     134 ->   398   gained  323  lost   59   +13.5   more than 3
+    F:E      94 ->    91   gained   47  lost   50    -0.3
+    F:E2     85 ->    80   gained   39  lost   44    -0.5
+    G       101 ->   122   gained   67  lost   46    +2.0
+    2038     90 ->   251   gained  212  lost   51    +9.9   more than 3
+    3274     59 ->    15   gained    3  lost   47    -6.2   more than 3
+  test set, minute fitted to its own excess at the high end, strength +0.511
+    A       171 ->   495   gained  360  lost   36   +16.3   more than 3
+    B       104 ->   332   gained  274  lost   46   +12.7   more than 3
+    C       135 ->   207   gained  132  lost   60    +5.2   more than 3
+    D        95 ->   102   gained   77  lost   70    +0.6
+    E       124 ->   128   gained   50  lost   46    +0.4
+    E2      826 ->   746   gained  113  lost  193    -4.6   more than 3
+    F:A     134 ->   357   gained  285  lost   62   +12.0   more than 3
+    F:E      94 ->   109   gained   48  lost   33    +1.7
+    F:E2     85 ->   101   gained   51  lost   35    +1.7
+    G       101 ->   106   gained   56  lost   51    +0.5
+    2038     90 ->   328   gained  269  lost   31   +13.7   more than 3
+    3274     59 ->   176   gained  124  lost    7   +10.2   more than 3
+  test set, quarter fitted to its own excess at the measured excess, strength +0.044
+    A       171 ->   179   gained   13  lost    5    +1.9
+    B       104 ->   108   gained   12  lost    8    +0.9
+    C       135 ->   140   gained   22  lost   17    +0.8
+    D        95 ->    93   gained   26  lost   28    -0.3
+    E       124 ->   131   gained   16  lost    9    +1.4
+    E2      826 ->   814   gained   28  lost   40    -1.5
+    F:A     134 ->   132   gained   11  lost   13    -0.4
+    F:E      94 ->    94   gained   15  lost   15    +0.0
+    F:E2     85 ->    84   gained   12  lost   13    -0.2
+    G       101 ->   106   gained   26  lost   21    +0.7
+    2038     90 ->    92   gained    7  lost    5    +0.6
+    3274     59 ->    74   gained   18  lost    3    +3.3   more than 3
+  test set, quarter fitted to its own excess at the low end, strength -0.396
+    A       171 ->   149   gained   60  lost   82    -1.8
+    B       104 ->   143   gained   77  lost   38    +3.6   more than 3
+    C       135 ->   261   gained  192  lost   66    +7.8   more than 3
+    D        95 ->    91   gained   67  lost   71    -0.3
+    E       124 ->   127   gained   43  lost   40    +0.3
+    E2      826 ->   855   gained  151  lost  122    +1.8
+    F:A     134 ->   167   gained   78  lost   45    +3.0
+    F:E      94 ->   106   gained   44  lost   32    +1.4
+    F:E2     85 ->    85   gained   38  lost   38    +0.0
+    G       101 ->   112   gained   58  lost   47    +1.1
+    2038     90 ->   105   gained   58  lost   43    +1.5
+    3274     59 ->     8   gained    0  lost   51    -7.1   more than 3
+  test set, quarter fitted to its own excess at the high end, strength +0.411
+    A       171 ->   300   gained  158  lost   29    +9.4   more than 3
+    B       104 ->   177   gained  108  lost   35    +6.1   more than 3
+    C       135 ->   304   gained  227  lost   58   +10.0   more than 3
+    D        95 ->    80   gained   53  lost   68    -1.4
+    E       124 ->   124   gained   48  lost   48    +0.0
+    E2      826 ->   787   gained  114  lost  153    -2.4
+    F:A     134 ->   204   gained  118  lost   48    +5.4   more than 3
+    F:E      94 ->   101   gained   40  lost   33    +0.8
+    F:E2     85 ->   105   gained   48  lost   28    +2.3
+    G       101 ->   115   gained   60  lost   46    +1.4
+    2038     90 ->   173   gained  107  lost   24    +7.3   more than 3
+    3274     59 ->   274   gained  215  lost    0   +14.7   more than 3
+  development set, minute fitted to its own excess at the measured excess, strength +0.308
+    A       167 ->   216   gained   84  lost   35    +4.5   more than 3
+    B        95 ->   136   gained   65  lost   24    +4.3   more than 3
+    C       151 ->   158   gained   49  lost   42    +0.7
+    D        99 ->   103   gained   56  lost   52    +0.4
+    E       178 ->   158   gained   36  lost   56    -2.1
+    E2      441 ->   419   gained   74  lost   96    -1.7
+    F:A     114 ->   158   gained   72  lost   28    +4.4   more than 3
+    F:E      86 ->    98   gained   33  lost   21    +1.6
+    F:E2    100 ->   105   gained   39  lost   34    +0.6
+    G        88 ->   102   gained   51  lost   37    +1.5
+    2038     80 ->   118   gained   57  lost   19    +4.4   more than 3
+    3274     73 ->   101   gained   42  lost   14    +3.7   more than 3
+  development set, minute fitted to its own excess at the low end, strength -0.508
+    A       167 ->   242   gained  137  lost   62    +5.3   more than 3
+    B        95 ->   178   gained  118  lost   35    +6.7   more than 3
+    C       151 ->   170   gained   87  lost   68    +1.5
+    D        99 ->   104   gained   75  lost   70    +0.4
+    E       178 ->   172   gained   71  lost   77    -0.5
+    E2      441 ->   485   gained  142  lost   98    +2.8
+    F:A     114 ->   212   gained  136  lost   38    +7.4   more than 3
+    F:E      86 ->    87   gained   36  lost   35    +0.1
+    F:E2    100 ->   103   gained   34  lost   31    +0.4
+    G        88 ->   105   gained   64  lost   47    +1.6
+    2038     80 ->   148   gained   98  lost   30    +6.0   more than 3
+    3274     73 ->    38   gained    8  lost   43    -4.9   more than 3
+  development set, minute fitted to its own excess at the high end, strength +1.078
+    A       167 ->   584   gained  490  lost   73   +17.6   more than 3
+    B        95 ->   459   gained  415  lost   51   +16.9   more than 3
+    C       151 ->   258   gained  195  lost   88    +6.4   more than 3
+    D        99 ->    97   gained   83  lost   85    -0.2
+    E       178 ->   167   gained   98  lost  109    -0.8
+    E2      441 ->   368   gained  134  lost  207    -4.0   more than 3
+    F:A     114 ->   481   gained  431  lost   64   +16.5   more than 3
+    F:E      86 ->    98   gained   59  lost   47    +1.2
+    F:E2    100 ->   102   gained   61  lost   59    +0.2
+    G        88 ->   100   gained   65  lost   53    +1.1
+    2038     80 ->   404   gained  367  lost   43   +16.0   more than 3
+    3274     73 ->   237   gained  186  lost   22   +11.4   more than 3
+
+Clicks in the 20 s before a beginning over the same at every start time of the recording, minus one: the `before` of C
+  test set, the tables as they are: +4.3% (-3.5 to +13.7), 54 weeks
+  development set, the tables as they are: -2.9% (-13.7 to +7.2), 25 weeks
+  test set, 200 studies, placed evenly: -0.7%
+  test set, 200 studies, quarter -0.396: -5.3%
+  test set, 200 studies, quarter +0.411: +4.3%
+  test set, 200 studies, quarter +0.557: +6.2%
+  test set, 200 studies, quarter +1.000: +12.1%
+  test set, 200 studies, quarter +2.000: +25.8%

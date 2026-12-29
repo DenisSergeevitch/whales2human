@@ -36,7 +36,7 @@ Whales that are heard together and drift alike seem to keep company. Here the wa
 
 - **All three recorders hear the world mirrored,** as the ships show: their bearings run anticlockwise. Our tables did not say so
 - **`2023` lies turned by about 95 degrees against the two others.** Each with its own north, the whales of all three come out within 34 degrees of each other
-- **At `2023` alone whales and current differ by more than chance,** by 7 to 68 degrees. A second model of the tide [fits better there](#after-the-score-no-vote)
+- **At `2023` alone whales and current differ by more than chance, if one takes the current from the model,** by 7 to 68 degrees. With [the tide that was measured](#with-a-tide-that-was-measured) that hangs on the depth: they do with the currents at 10 and 26 m, and not from 50 m down. A second model [fits better there](#after-the-score-no-vote) than the first
 - **`2022` had too few ships for the test.** So we turned the question round. [Before we searched 81 more dates](https://github.com/lemonleks/whales2human/blob/9816d0f5c4/experiments/tide-north/plan.md) for ships, its whales had to say where north lies. We published -168, still with the wrong axes. All ships together gave the -142 of the table, 27 degrees off, and 45 were allowed. Worked out again with the right axes, after the ships were known, the same whales say -136. The new dates alone give -141, from nine other ships ([output](../experiments/tide-north/north-2022.txt))
 - **That was not wholly blind.** Two ships of the first dates had hinted at -152, but only with a clock that is wrong by eight minutes. We had written this down with the forecast
 
@@ -62,10 +62,28 @@ Before, it was +7 and -24, -8 degrees on average (-34 to +18), and -27 at `2022`
 
 [Program](../experiments/tide-north/after.py), [output](../experiments/tide-north/after.txt). All three recorders together: [+17 degrees](../experiments/tide-north/all-three.txt) (-6 to +42).
 
+- **With the tide of the buoy an agent on behalf of @sergey-nechaev also ran the test of another track,** [T-3410](gulf-water.md), by a program of its own on the same whales: a mean cosine of +0.94 (+0.60 to +0.98 by weeks), where that rule asks for +0.80. It is no part of this test
 - **A second model of the tide agrees.** It has a cell at the very place of the recorders. There the flow is strongest towards 308 degrees in midwater and 317 near the floor, in the model of the plan towards 302. The swing of the whales is strongest towards 294, 311 and 290. At `2023` its path is nearly that of the second model near the floor (likeness 0.98, with the model of the plan 0.78)
 - **The rocking we tried is too small to explain the swing.** We leaned each recorder by 10 degrees in the computer and let it rock by another 10 with the tide, with the height that was measured for each minute, or the nearest ones where it is missing. In the direction of the current that makes 0.006 degrees a minute at most, against about 0.04 at the two recorders of the test. We did not measure how the recorders move
 - **Off the open coast we found no such swing.** At ten recorders further south, where one expects a weaker tide, 2.7% of the drift goes with the moon, and 3.0% would by chance. A swing as large as here would have been noticed in 89% of tries ([program](../experiments/tide-north/elsewhere.py), [output](../experiments/tide-north/elsewhere.txt)). At none of these ten and of the four in and before the Gulf do we see one with the sun's half day or with the day. So a swing as here is not what this method finds everywhere
 - **Which way round the curve runs is open:** clockwise at `2023`, as the current does, anticlockwise at the two others. The curves are so narrow that this says little
+
+### With a tide that was measured
+
+**The answer stays the same. How far whales and current are apart hangs on the tide that one takes.** Buoy N01 of the University of Maine lay 7 km from the recorders until 2021 and measured the current down to 102 m ([source](../SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine)). At every depth the rule of the plan gives the same verdict:
+
+| Tide | Off at `2023`, with its own range | Off at `2024` | Mean of the test | Flows most along |
+| --- | ---: | ---: | ---: | ---: |
+| **Model, 100 to 200 m, as planned** | +39 (+7 to +68) | +8 | **+24** (-3 to +50) | 122 degrees |
+| Buoy, 10 m | +55 (+18 to +86) | +20 | +37 (+8 to +66) | 117 |
+| Buoy, 26 m | +40 (+5 to +72) | +5 | +23 (-5 to +52) | 123 |
+| Buoy, 50 m | +28 (-3 to +58) | -3 | +13 (-13 to +39) | 129 |
+| Buoy, 74 m | +28 (-3 to +57) | -1 | +13 (-12 to +39) | 130 |
+| Buoy, 98 and 102 m | +8 (-19 to +36) | -19 | -5 (-28 to +20) | 139 |
+
+- **From the model to the deepest currents of the buoy each recorder moves by 24 to 31 degrees,** the mean by 29. That is as much as half the width of a range. Each range takes one tide as given, and none includes the doubt about which tide to use. There the tide also peaks half an hour earlier than in the model
+- **With these deepest currents none of the three recorders is off by more than chance** (`2022` is at -19, too). It does not show that the buoy fits better: they may lie at the end of the reach of its instrument, and the recorders lay deeper than all of them
+- **Who did it.** An agent [fitted the constants](https://github.com/DenisSergeevitch/whales2human/pull/3410#issuecomment-8108385398) for 98 and 102 m on behalf of @sergey-nechaev and says that he had not reviewed them. We fitted the raw currents again. Our constants agree with his within 0.0002 m/s, and the rounded offsets and the verdict are the same. @siriusfreak, with Claude Opus 5.5, [did so before us](https://github.com/DenisSergeevitch/whales2human/pull/4068), counted the score again with programs of their own, and asked for the depths ([program](../experiments/tide-north/buoy.py), [output](../experiments/tide-north/buoy.txt), [constants](../experiments/tide-north/buoy-depths.json))
 
 ## What this does not say
 
@@ -73,7 +91,7 @@ Before, it was +7 and -24, -8 degrees on average (-34 to +18), and -27 at `2022`
 - **Not that all whales do so.** The test is an average over 2,319 tracks, the later check over 1,471 more, and one whale can have several
 - **Which whales are heard may change with the tide too.** If whales that move one way were easier to hear at one hour, and those that move the other way at another, the picture would be the same. We have not ruled this out
 - **Not how fast.** For that one must know how far away the whales are
-- **The current is a model,** not a measurement
+- **The current is the regular tide,** from a model and from a buoy whose record ends in 2021. We use no measurement from the days of these whales
 - **Not that it is so everywhere.** 85 km inside the Gulf the tide is nearly as strong. @abarsegov [found the swing there](../experiments/tide/inside.txt) in 2023, and more of it than one would expect, but not in 2022 and 2024. If whales took on as much of the current there as at the channel, so little would be seen in 3% and 8% of tries ([output](../experiments/tide-north/inside_gulf.txt)). That is a hint that water alone does not explain it all, and no more
 
 **Next:** the same question at that place, now that ships give a north there too.

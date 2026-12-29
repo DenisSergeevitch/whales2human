@@ -1,0 +1,50 @@
+20230601T074138Z before/after [12 10] rotated [0 0]
+20230601T080138Z before/after [12 12] rotated [0 0]
+20230601T230138Z before/after [5 5] rotated [2 1]
+20230601T232138Z before/after [0 0] rotated [0 0]
+slow bearing, north offset -1.8 [0 6]
+slow bearing, north offset 0 [0 6]
+slow bearing, north offset 1.8 [0 6]
+start, agreement, absolute error, pass
+  5 0.572   4.39 0
+ 10 0.591   8.00 0
+ 15 0.542  66.22 0
+ 20 0.541  60.51 0
+ 25 0.552  62.80 0
+ 30 0.526  68.56 0
+ 35 0.576  23.39 0
+ 40 0.557  23.14 0
+ 45 0.630  75.44 0
+ 50 0.606  72.78 0
+ 55 0.626  72.10 0
+ 60 0.624   6.26 0
+ 70 0.716  25.59 0
+ 75 0.660  40.23 0
+ 80 0.545  30.93 0
+ 85 0.725  34.39 0
+ 90 0.595  54.69 0
+ 95 0.758  28.66 0
+100 0.634  21.34 0
+105 0.574  15.08 0
+110 0.656  43.38 0
+115 0.542  56.74 0
+120 0.700  30.06 0
+125 0.563  50.30 0
+before/after [0 0] rotated [0 0] no lag or clock [0 0]
+grid min/max [0 0] [0 0] sustained 0
+20230613T064138Z before/after [12 12] rotated [0 0]
+20230722T002138Z before/after [0 0] rotated [0 0]
+20230722T034138Z before/after [0 0] rotated [0 0]
+20230722T040138Z before/after [0 0] rotated [0 0]
+20230803T082138Z before/after [0 0] rotated [0 0]
+20230812T164138Z before/after [0 0] rotated [0 0]
+20230812T170138Z before/after [0 0] rotated [0 0]
+20230905T160138Z before/after [5 5] rotated [0 0]
+20230929T040138Z before/after [12 12] rotated [0 0]
+20230929T042138Z before/after [10  9] rotated [0 0]
+20230929T204138Z before/after [0 0] rotated [0 0]
+pooled, channels 1-4, dB change [0.1299 0.1865 0.0892 0.1589 0.1147]
+within halves [[-0.0506  0.028  -0.1289  0.0218 -0.1798]
+ [ 1.0115  0.9571  0.9596  0.9687  0.9334]]
+injected 0 change 0.1299 pass False
+injected 3 change 3.1299 pass True

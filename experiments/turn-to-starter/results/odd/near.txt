@@ -1,0 +1,49 @@
+all, 431: a faint train before 56%
+   12 and 16 degrees to the side 14.8% (10 to 18) of 1394. Without as many others 48% (44 to 52)
+   12 degrees to the side 15.4% (11 to 19) of 695
+   16 degrees to the side 14.3% (10 to 18) of 699
+   20 degrees to the side 13.2% (9 to 16) of 712
+   30 degrees to the side 11.2% (7 to 14) of 776
+   by rhythm, all finds times the share that is the same whale: 45% (33 to 59)
+   of these finds alone, the same whale by rhythm: 81% (61 to 103), read in 198 of 240. Score +0.25, loud train moved -0.18, cut +0.35
+not after a noise, 337: a faint train before 59%
+   12 and 16 degrees to the side 15.5% (10 to 20) of 1038. Without as many others 52% (46 to 58)
+   12 degrees to the side 16.1% (11 to 20) of 515
+   16 degrees to the side 14.9% (10 to 19) of 523
+   20 degrees to the side 12.7% (9 to 16) of 537
+   30 degrees to the side 11.4% (6 to 16) of 594
+   by rhythm, all finds times the share that is the same whale: 42% (34 to 56)
+   of these finds alone, the same whale by rhythm: 71% (59 to 92), read in 169 of 199. Score +0.26, loud train moved -0.17, cut +0.43
+at most 5 clicks from all sides, 129: a faint train before 48%
+   12 and 16 degrees to the side 8.3% (4 to 13) of 509. Without as many others 43% (33 to 53)
+   12 degrees to the side 9.0% (5 to 13) of 255
+   16 degrees to the side 7.5% (2 to 13) of 254
+   20 degrees to the side 9.0% (4 to 14) of 256
+   30 degrees to the side 8.9% (5 to 12) of 258
+   by rhythm, all finds times the share that is the same whale: 61% (28 to 104)
+   of these finds alone, the same whale by rhythm: 127% (64 to 199), read in 46 of 62. Score +0.35, loud train moved -0.19, cut +0.23
+the same, not after a noise, 59: a faint train before 59%
+   12 and 16 degrees to the side 5.1% (2 to 10) of 234. Without as many others 57% (32 to 78)
+   12 degrees to the side 6.0% (3 to 10) of 117
+   16 degrees to the side 4.3% (1 to 10) of 117
+   20 degrees to the side 2.5% (0 to 7) of 118
+   30 degrees to the side 4.2% (1 to 8) of 118
+   by rhythm, all finds times the share that is the same whale: 59% (19 to 120)
+   of these finds alone, the same whale by rhythm: 99% (45 to 162), read in 29 of 35. Score +0.52, loud train moved -0.16, cut +0.52
+with another followed whale, 107: a faint train before 45%
+   12 and 16 degrees to the side 18.0% (11 to 25) of 284. Without as many others 33% (26 to 38)
+   12 degrees to the side 18.3% (13 to 25) of 142
+   16 degrees to the side 17.6% (9 to 24) of 142
+   20 degrees to the side 14.0% (10 to 28) of 150
+   30 degrees to the side 13.7% (7 to 24) of 168
+   by rhythm, all finds times the share that is the same whale: 44% (19 to 62)
+   of these finds alone, the same whale by rhythm: 98% (47 to 131), read in 43 of 48. Score +0.33, loud train moved -0.15, cut +0.33
+without one, 324: a faint train before 59%
+   12 and 16 degrees to the side 14.1% (9 to 19) of 1110. Without as many others 53% (46 to 58)
+   12 degrees to the side 14.6% (10 to 19) of 553
+   16 degrees to the side 13.5% (9 to 18) of 557
+   20 degrees to the side 13.0% (9 to 17) of 562
+   30 degrees to the side 10.5% (7 to 13) of 608
+   by rhythm, all finds times the share that is the same whale: 46% (33 to 64)
+   of these finds alone, the same whale by rhythm: 77% (58 to 105), read in 155 of 192. Score +0.23, loud train moved -0.18, cut +0.36
+With another followed whale less all, points: without as many others -15 (-23 to -9), by rhythm -1 (-29 to +13)

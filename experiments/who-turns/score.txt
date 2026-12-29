@@ -1,0 +1,78 @@
+
+1. the caller
+  net way 6 to 18 min after it, one moment from every cycle       17 calls, 10 days | seen +0.417, foretold +0.332, more by +0.085 (-0.028 to +0.182) | chance of as much 0.0887, of as little 0.9157
+  net way 6 to 18 min after it, every minute alike                17 calls, 10 days | seen +0.417, foretold +0.300, more by +0.117 (-0.004 to +0.222) | chance of as much 0.0414, of as little 0.9604
+  VERDICT: no difference shown
+  a call that sends every second whale down, +0.18, is not excluded: the higher of the two upper limits is +0.222
+  day by day (calls, seen, foretold, both as means of the day):
+    sw14_106   2  +0.58  +0.42
+    sw14_114   3  +0.42  +0.39
+    sw15_061   3  +0.47  +0.36
+    sw15_078   1  +0.67  +0.36
+    sw15_085   1  +0.00  +0.29
+    sw15_090   1  +0.50  +0.22
+    sw15_091   1  +0.33  +0.23
+    sw15_100   1  +0.58  +0.41
+    sw16_103   1  +0.08  +0.21
+    sw16_133   3  +0.53  +0.43
+  Without a vote
+  leaves the surface 6 to 12 min after the call                   17 calls, 10 days | seen +0.383, foretold +0.188, more by +0.196 (+0.028 to +0.398) | chance of as much 0.0198, of as little 0.9919
+  net way from 0 to 6 min                                         17 calls, 10 days | seen -0.136, foretold -0.055, more by -0.081 (-0.241 to +0.046) | chance of as much 0.8874, of as little 0.1201
+  net way from 6 to 12 min                                        17 calls, 10 days | seen +0.294, foretold +0.236, more by +0.058 (-0.093 to +0.188) | chance of as much 0.2319, of as little 0.7818
+  net way from 12 to 18 min                                       17 calls, 10 days | seen +0.539, foretold +0.428, more by +0.111 (-0.035 to +0.247) | chance of as much 0.1391, of as little 0.8678
+  only calls while the whale comes up or is at the surface        15 calls,  8 days | seen +0.417, foretold +0.359, more by +0.057 (-0.070 to +0.170) | chance of as much 0.2071, of as little 0.8004
+  only calls while the tag is 2 m deep or more                    16 calls, 10 days | seen +0.408, foretold +0.315, more by +0.093 (-0.023 to +0.193) | chance of as much 0.0706, of as little 0.9352
+  without sw14_106                                                15 calls,  9 days | seen +0.398, foretold +0.322, more by +0.076 (-0.049 to +0.186) | chance of as much 0.1296, of as little 0.8801
+  without sw14_114                                                14 calls,  9 days | seen +0.417, foretold +0.325, more by +0.092 (-0.034 to +0.198) | chance of as much 0.0911, of as little 0.9128
+  without sw15_061                                                14 calls,  9 days | seen +0.410, foretold +0.329, more by +0.082 (-0.043 to +0.192) | chance of as much 0.1143, of as little 0.8901
+  without sw15_078                                                16 calls,  9 days | seen +0.389, foretold +0.328, more by +0.060 (-0.047 to +0.156) | chance of as much 0.1797, of as little 0.8263
+  without sw15_085                                                16 calls,  9 days | seen +0.463, foretold +0.337, more by +0.126 (+0.044 to +0.204) | chance of as much 0.0162, of as little 0.9848
+  without sw15_090                                                16 calls,  9 days | seen +0.407, foretold +0.344, more by +0.063 (-0.053 to +0.161) | chance of as much 0.1701, of as little 0.8363
+  without sw15_091                                                16 calls,  9 days | seen +0.426, foretold +0.344, more by +0.082 (-0.041 to +0.191) | chance of as much 0.1065, of as little 0.8980
+  without sw15_100                                                16 calls,  9 days | seen +0.398, foretold +0.323, more by +0.075 (-0.048 to +0.183) | chance of as much 0.1265, of as little 0.8786
+  without sw16_103                                                16 calls,  9 days | seen +0.454, foretold +0.345, more by +0.108 (-0.007 to +0.202) | chance of as much 0.0488, of as little 0.9537
+  without sw16_133                                                14 calls,  9 days | seen +0.404, foretold +0.321, more by +0.083 (-0.040 to +0.194) | chance of as much 0.1116, of as little 0.8931
+  every whale that wore a tag the same weight, not every day      17 calls, 10 whales | seen +0.426, foretold +0.339, more by +0.087 (+0.003 to +0.169) | chance of as much 0.0822, of as little 0.9187
+  days in a row taken as one                                      17 calls,  9 days | seen +0.417, foretold +0.344, more by +0.073 (-0.047 to +0.174) | chance of as much 0.1288, of as little 0.8765
+  with the call's own cycle, as the rule was before 28 December   17 calls, 10 days | seen +0.417, foretold +0.330, more by +0.086 (-0.030 to +0.189) | chance of as much 0.0855, of as little 0.9185
+  only cycles between two deep dives                              17 calls, 10 days | seen +0.417, foretold +0.350, more by +0.067 (-0.050 to +0.170) | chance of as much 0.1363, of as little 0.8686
+  first calls after 10 min without one                            24 calls, 10 days | seen +0.417, foretold +0.299, more by +0.119 (+0.071 to +0.170) | chance of as much 0.0072, of as little 0.9929
+  as T-4386: against moments 15 to 54 min away, whatever they were  20 calls, 11 days | seen +0.359, foretold -0.092, more by +0.450 (+0.245 to +0.626) | chance of as much 0.0000, of as little 1.0000
+
+2. a whale whose tag recorded the call
+  net way 6 to 18 min after it, one moment from every cycle       21 calls,  7 days | seen +0.242, foretold +0.269, more by -0.027 (-0.091 to +0.039) | chance of as much 0.6239, of as little 0.3789
+  net way 6 to 18 min after it, every minute alike                21 calls,  7 days | seen +0.242, foretold +0.242, more by +0.000 (-0.069 to +0.063) | chance of as much 0.4691, of as little 0.5341
+  VERDICT: no difference shown
+  a call that sends every second whale down, +0.24, is unlikely: the higher of the two upper limits is +0.063
+  day by day (calls, seen, foretold, both as means of the day):
+    sw15_061   3  +0.22  +0.28
+    sw15_085   1  +0.17  +0.21
+    sw15_090   8  +0.38  +0.42
+    sw15_091   3  +0.56  +0.43
+    sw15_100   2  +0.29  +0.26
+    sw16_103   2  +0.04  +0.22
+    sw16_133   2  +0.04  +0.07
+  Without a vote
+  leaves the surface 6 to 12 min after the call                   21 calls,  7 days | seen +0.286, foretold +0.163, more by +0.122 (-0.019 to +0.272) | chance of as much 0.0748, of as little 0.9303
+  net way from 0 to 6 min                                         21 calls,  7 days | seen -0.195, foretold +0.176, more by -0.372 (-0.759 to -0.107) | chance of as much 1.0000, of as little 0.0000
+  net way from 6 to 12 min                                        21 calls,  7 days | seen +0.147, foretold +0.237, more by -0.091 (-0.194 to +0.011) | chance of as much 0.8299, of as little 0.1729
+  net way from 12 to 18 min                                       21 calls,  7 days | seen +0.337, foretold +0.301, more by +0.036 (-0.155 to +0.199) | chance of as much 0.3368, of as little 0.6670
+  only calls while the whale comes up or is at the surface        17 calls,  6 days | seen +0.281, foretold +0.328, more by -0.047 (-0.148 to +0.047) | chance of as much 0.6921, of as little 0.3092
+  only calls while the tag is 2 m deep or more                    18 calls,  7 days | seen +0.238, foretold +0.271, more by -0.033 (-0.097 to +0.035) | chance of as much 0.6516, of as little 0.3505
+  without sw15_061                                                18 calls,  6 days | seen +0.245, foretold +0.268, more by -0.022 (-0.097 to +0.052) | chance of as much 0.5760, of as little 0.4271
+  without sw15_085                                                20 calls,  6 days | seen +0.255, foretold +0.280, more by -0.025 (-0.100 to +0.050) | chance of as much 0.6563, of as little 0.3473
+  without sw15_090                                                13 calls,  6 days | seen +0.220, foretold +0.245, more by -0.025 (-0.098 to +0.052) | chance of as much 0.5968, of as little 0.4144
+  without sw15_091                                                18 calls,  6 days | seen +0.190, foretold +0.243, more by -0.053 (-0.111 to -0.007) | chance of as much 0.7263, of as little 0.2761
+  without sw15_100                                                19 calls,  6 days | seen +0.234, foretold +0.271, more by -0.037 (-0.111 to +0.043) | chance of as much 0.6622, of as little 0.3410
+  without sw16_103                                                19 calls,  6 days | seen +0.275, foretold +0.277, more by -0.002 (-0.045 to +0.056) | chance of as much 0.4799, of as little 0.5231
+  without sw16_133                                                19 calls,  6 days | seen +0.275, foretold +0.302, more by -0.027 (-0.102 to +0.051) | chance of as much 0.5999, of as little 0.4029
+  every whale that wore a tag the same weight, not every day      21 calls,  8 whales | seen +0.305, foretold +0.316, more by -0.011 (-0.090 to +0.065) | chance of as much 0.5845, of as little 0.4165
+  days in a row taken as one                                      21 calls,  6 days | seen +0.198, foretold +0.244, more by -0.046 (-0.104 to +0.001) | chance of as much 0.6900, of as little 0.3111
+  with the call's own cycle, as the rule was before 28 December   21 calls,  7 days | seen +0.242, foretold +0.265, more by -0.023 (-0.088 to +0.041) | chance of as much 0.6014, of as little 0.4014
+  only cycles between two deep dives                              21 calls,  7 days | seen +0.242, foretold +0.289, more by -0.047 (-0.109 to +0.014) | chance of as much 0.7213, of as little 0.2813
+  without 133b, whose list does not say which calls are its own   19 calls,  6 days | seen +0.275, foretold +0.302, more by -0.027 (-0.099 to +0.051) | chance of as much 0.6000, of as little 0.4027
+  first calls after 10 min without one                            28 calls,  7 days | seen +0.229, foretold +0.267, more by -0.039 (-0.097 to +0.022) | chance of as much 0.7037, of as little 0.2975
+  as T-4386: against moments 15 to 54 min away, whatever they were  25 calls,  8 days | seen +0.201, foretold -0.076, more by +0.277 (+0.108 to +0.452) | chance of as much 0.0000, of as little 1.0000
+
+both together, without a vote
+  net way from 6 to 18 min after the call                         38 calls, 10 days | seen +0.376, foretold +0.333, more by +0.043 (-0.041 to +0.128) | chance of as much 0.1868, of as little 0.8134

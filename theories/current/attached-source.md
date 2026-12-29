@@ -13,9 +13,24 @@ A shorter distance to the source can rule out such a fit. If the tags must
 stay four metres apart and all paths are direct, the least
 distance allowance needed for this model lies in a band **less
 than eight centimetres wide**. At 3.15244 m we can prove failure.
-At 3.231044 m we can construct the trajectories. **3.20 m stays
-open.** One possible surface reflection on an uncredited click
-allows even 3 m.
+At 3.231044 m we can construct the trajectories. This left 3.20 m open in the original search.
+One possible surface reflection on an uncredited click allows even 3 m.
+
+**Radius follow-up, 28 December 2026.** On those same 226 pairs,
+@wargoblin with OpenAI Codex and Sol [#4422](https://github.com/DenisSergeevitch/whales2human/pull/4422)
+[exclude 3.201700 m and construct a fit at 3.202075 m](../../experiments/translation-floor/README.md).
+The [lower bound](../../experiments/translation-floor/separation.md) uses
+four pairs, including the first mark of 2186/2473. Treat both start
+marks as one direct emission and keep the original clocks. Shifting
+the entire B clock by +5 µs or dropping that pair allows 3.20 m.
+The 0.375 mm interval describes the model. The recordings cannot
+locate a whale that precisely.
+
+Check A's waveform about 9.46 ms before its marked start and align
+the clocks independently. With a different assignment, even the first
+two modeled arrival times at each instrument can be [identical for
+eight or sixteen local emissions](../../experiments/translation-floor/doublets.md).
+Those doublets are hypothetical.
 
 These are bounds on a model chosen after seeing the lags. Their
 precision describes the computation under fixed assumptions. We
@@ -124,7 +139,7 @@ The first direct construction used one horizontal axis and took
 We predicted that adding the next credited start on 2189 would
 exclude 3.20 m. That prediction **failed**. The extra bound gave
 no improvement in our search. Better trajectories then reduced
-the sufficient distance to 3.231044 m. This leaves a gap of
+the sufficient distance to 3.231044 m. This left a gap of
 7.8604 cm, including 3.20 m. The smaller gap comes from the
 construction. No claim of optimality.
 

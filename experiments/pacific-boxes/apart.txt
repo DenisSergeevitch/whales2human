@@ -1,0 +1,50 @@
+first pass, 16 sets: lateness found [-82.  259.2  57.9] microseconds, hidden [-78.1 265.6  62.5]. 97.4% of the clicks fit
+second pass: clicks on the array 10255 in the files as they are, 10240 here, 9764 in both. Bearings differ by 0.24 degrees in the middle, nine tenths below 0.29, their middle by +0.15
+
+length, stretches with enough clicks: error of the bearing in degrees, middle over the stretches (nine tenths of them below, worst), its change between directions, error of the height, clicks that fit
+   8 h, 40: 0.19 (0.68, 2.05), 0.08 (0.38, 2.40), 0.67 (10.01, 18.73), 97.8% (least 78.5%)
+  24 h, 40: 0.16 (0.30, 1.62), 0.08 (0.32, 0.62), 0.35 (4.14, 8.23), 98.2% (least 85.2%)
+  72 h, 40: 0.10 (0.29, 0.86), 0.07 (0.23, 0.86), 0.45 (2.18, 4.16), 98.3% (least 92.6%)
+ 144 h, 40: 0.14 (0.29, 0.86), 0.08 (0.25, 0.86), 0.31 (1.79, 2.62), 97.6% (least 93.6%)
+
+# spoil and compare: the clocks of the whole year spoiled anew for every stretch
+clocks spoiled anew every 24 h, from hour 0 on: 83 stretches with 6466 sets set right, 235 sets left out for too few clicks
+1587 of 1655 tracks are found in the year as it is. Drift there 0.105 degrees a minute in the middle. It changes by 0.0023 in the middle, nine tenths below 0.0228. Correlation of the two 0.9845, slope 0.983
+the errors of two whales at once, by themselves, add +0.03106 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.156, 477 pairs in 18 runs of dates
+clocks spoiled anew every 24 h, from hour 12 on: 75 stretches with 6384 sets set right, 317 sets left out for too few clicks
+1589 of 1670 tracks are found in the year as it is. Drift there 0.104 degrees a minute in the middle. It changes by 0.0054 in the middle, nine tenths below 0.0343. Correlation of the two 0.9893, slope 0.996
+the errors of two whales at once, by themselves, add +0.00602 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.185, 484 pairs in 18 runs of dates
+clocks spoiled anew every 24 h, from hour 18 on: 82 stretches with 6353 sets set right, 348 sets left out for too few clicks
+1591 of 1655 tracks are found in the year as it is. Drift there 0.103 degrees a minute in the middle. It changes by 0.0027 in the middle, nine tenths below 0.0216. Correlation of the two 0.9854, slope 0.984
+the errors of two whales at once, by themselves, add +0.04373 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.154, 478 pairs in 18 runs of dates
+clocks spoiled anew every 24 h, from hour 6 on: 78 stretches with 6387 sets set right, 314 sets left out for too few clicks
+1587 of 1667 tracks are found in the year as it is. Drift there 0.105 degrees a minute in the middle. It changes by 0.0025 in the middle, nine tenths below 0.0230. Correlation of the two 0.9864, slope 0.985
+the errors of two whales at once, by themselves, add +0.03923 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.168, 485 pairs in 18 runs of dates
+clocks spoiled anew every 72 h, from hour 0 on: 47 stretches with 6541 sets set right, 160 sets left out for too few clicks
+1607 of 1662 tracks are found in the year as it is. Drift there 0.104 degrees a minute in the middle. It changes by 0.0036 in the middle, nine tenths below 0.0224. Correlation of the two 0.9863, slope 0.985
+the errors of two whales at once, by themselves, add +0.01283 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.170, 478 pairs in 18 runs of dates
+clocks spoiled anew every 72 h, from hour 18 on: 47 stretches with 6571 sets set right, 130 sets left out for too few clicks
+1584 of 1656 tracks are found in the year as it is. Drift there 0.103 degrees a minute in the middle. It changes by 0.0022 in the middle, nine tenths below 0.0202. Correlation of the two 0.9875, slope 0.985
+the errors of two whales at once, by themselves, add +0.04284 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.148, 477 pairs in 18 runs of dates
+clocks spoiled anew every 72 h, from hour 36 on: 45 stretches with 6553 sets set right, 148 sets left out for too few clicks
+1577 of 1661 tracks are found in the year as it is. Drift there 0.106 degrees a minute in the middle. It changes by 0.0052 in the middle, nine tenths below 0.0305. Correlation of the two 0.9849, slope 0.986
+the errors of two whales at once, by themselves, add +0.04388 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.187, 489 pairs in 18 runs of dates
+clocks spoiled anew every 72 h, from hour 54 on: 45 stretches with 6535 sets set right, 166 sets left out for too few clicks
+1597 of 1666 tracks are found in the year as it is. Drift there 0.107 degrees a minute in the middle. It changes by 0.0027 in the middle, nine tenths below 0.0225. Correlation of the two 0.9825, slope 0.983
+the errors of two whales at once, by themselves, add +0.01901 to the score
+score of the year as it is: +0.158, 487 pairs in 18 runs of dates
+score of the year spoiled and set right: +0.155, 484 pairs in 18 runs of dates

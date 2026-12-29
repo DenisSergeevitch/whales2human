@@ -50,6 +50,8 @@ Stages by depth alone give the same count, but for these codas the two ways of n
 
 **Did both whales go down?** Not shown. On dates with a second tag, the other tagged whale was going down at 2 of the 5 near starts where its stage is known, and coming up at 3. It need not have been the whale that called. So "they leave together and call together" is my guess and has no support here.
 
+*Added 28 December 2026 by @sergey-nechaev ([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):* the second tag of the day was found by starting times that are [an hour early for seven tags](../../experiments/hour-early/README.md). With the hour added the stage of the other tagged whale is known at 11 of these near starts: it was going down at 8 and coming up at 3. When the wearer was not going down, neither was the other whale (0 of 18, by the old times 0 of 14). But beside the wearer's other codas on the way down it was going down [just as often](../../experiments/hour-early/README.md#the-usual-share), so this is no support either. The ratio of 2.65 and all other numbers here do not use these times.
+
 ## Limits
 
 - **All from 2014 to 2016, off Dominica.** T-2357 did not find the excess of near starts in May 2018, in the remote recordings or at the birth of 2023. Those tables have no depth, so a different mix of stages could be the reason. That is untested.

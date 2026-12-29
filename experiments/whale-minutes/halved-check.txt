@@ -1,0 +1,18 @@
+66 fast whales, two halves each. Every second click taken out of the list, and silenced in the sound
+    6 dB: found whole   3% | found halved: list   0%, sound   0%, the same answer in 100% | counts as a slow whale: list   0%, sound   0%
+    8 dB: found whole   8% | found halved: list   2%, sound   2%, the same answer in 98% | counts as a slow whale: list   0%, sound   0%
+   10 dB: found whole  27% | found halved: list   2%, sound   5%, the same answer in 95% | counts as a slow whale: list   1%, sound   2%
+   12 dB: found whole  59% | found halved: list  20%, sound  21%, the same answer in 89% | counts as a slow whale: list  11%, sound  10%
+   14 dB: found whole  89% | found halved: list  42%, sound  39%, the same answer in 90% | counts as a slow whale: list  25%, sound  23%
+   16 dB: found whole  94% | found halved: list  65%, sound  67%, the same answer in 87% | counts as a slow whale: list  42%, sound  45%
+   18 dB: found whole  97% | found halved: list  78%, sound  77%, the same answer in 90% | counts as a slow whale: list  55%, sound  52%
+   20 dB: found whole  97% | found halved: list  86%, sound  84%, the same answer in 90% | counts as a slow whale: list  57%, sound  55%
+10, 12, 14, 16, 18 dB together
+   found: list 41.7%, sound 42.0%, difference -0.3% (-2.7% to +2.0%)
+   counts as a slow whale: list 26.7%, sound 26.4%, difference +0.3% (-2.1% to +2.7%)
+   counts as a slow whale with `loud` up to 18 dB: list 10.6%, sound 9.7%, difference +0.9% (-0.5% to +2.3%)
+   counts as a slow whale with `loud` 18 to 22 dB: list 14.7%, sound 15.0%, difference -0.3% (-2.3% to +1.8%)
+   counts as a slow whale with `loud` over 22 dB: list 1.4%, sound 1.7%, difference -0.3% (-0.9% to +0.3%)
+By the plan: the list does as the sound
+Counts as a slow whale in the sound though the whole one was not found: 1 of 247
+Other whales, slow by nature, a click every 0.80 to 1.20 s: 42 of 100 count at these levels, of the silenced halves 174 of 660

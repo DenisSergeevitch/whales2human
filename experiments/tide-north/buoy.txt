@@ -1,0 +1,20 @@
+buoy N01, the two recorders of the test, no vote: [1388, 931] tracks, off by 2023 +8, 2024 -19. Mean -5 degrees (-28 to +20), without the busiest weeks -4: THE SAME WAY AS THE CURRENT
+buoy N01, all three, no vote: [1471, 1388, 931] tracks, off by 2022 -19, 2023 +8, 2024 -19. Mean -10 degrees (-31 to +13), without the busiest weeks -7: THE SAME WAY AS THE CURRENT
+   no vote, 2022: the tide explains 2.17% of what is left, interval of its own direction -43 to +48 degrees
+   no vote, 2023: the tide explains 3.24% of what is left, interval of its own direction -27 to +28 degrees
+   no vote, 2024: the tide explains 3.02% of what is left, interval of its own direction -35 to +41 degrees
+buoy N01 at 10 m, our fit, the two of the test, no vote: [1388, 931] tracks, off by 2023 +55, 2024 +20. Mean +37 degrees (+8 to +66), without the busiest weeks +40: THE SAME WAY AS THE CURRENT
+   no vote, 2023: the tide explains 2.18% of what is left, interval of its own direction -37 to +31 degrees
+   no vote, 2024: the tide explains 2.31% of what is left, interval of its own direction -45 to +48 degrees
+buoy N01 at 26 m, our fit, the two of the test, no vote: [1388, 931] tracks, off by 2023 +40, 2024 +5. Mean +23 degrees (-5 to +52), without the busiest weeks +25: THE SAME WAY AS THE CURRENT
+   no vote, 2023: the tide explains 2.37% of what is left, interval of its own direction -35 to +32 degrees
+   no vote, 2024: the tide explains 2.60% of what is left, interval of its own direction -40 to +49 degrees
+buoy N01 at 50 m, our fit, the two of the test, no vote: [1388, 931] tracks, off by 2023 +28, 2024 -3. Mean +13 degrees (-13 to +39), without the busiest weeks +14: THE SAME WAY AS THE CURRENT
+   no vote, 2023: the tide explains 2.87% of what is left, interval of its own direction -31 to +30 degrees
+   no vote, 2024: the tide explains 2.89% of what is left, interval of its own direction -38 to +44 degrees
+buoy N01 at 74 m, our fit, the two of the test, no vote: [1388, 931] tracks, off by 2023 +28, 2024 -1. Mean +13 degrees (-12 to +39), without the busiest weeks +14: THE SAME WAY AS THE CURRENT
+   no vote, 2023: the tide explains 2.95% of what is left, interval of its own direction -31 to +29 degrees
+   no vote, 2024: the tide explains 2.84% of what is left, interval of its own direction -39 to +41 degrees
+buoy N01 at 98 and 102 m, our fit, the two of the test, no vote: [1388, 931] tracks, off by 2023 +8, 2024 -19. Mean -5 degrees (-28 to +20), without the busiest weeks -4: THE SAME WAY AS THE CURRENT
+   no vote, 2023: the tide explains 3.24% of what is left, interval of its own direction -27 to +28 degrees
+   no vote, 2024: the tide explains 3.02% of what is left, interval of its own direction -35 to +41 degrees
