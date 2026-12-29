@@ -1,0 +1,33 @@
+VERDICT: SUPPORTED
+S01 SHA-256 verified: 1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2
+S05 SHA-256 verified: a5be2fc8c5f35efd3b5f815de7c9fcd4791e1e1e1e7eda8c116e399372f1e5b7
+S01 events: 1415 across 13 dates (raw qualifying=1415, dropped tiny dates={})
+S01 full OLS: M0(a=-0.250124, g_SP=-0.427564); M1(a=-0.184796, g_SP=-0.474527, b_SO=0.156486)
+S01 LODO: MSE0=0.20890315, MSE1=0.20193370, dMSE=+0.00696945 (+3.3362%), pos_dates=11/13
+S01 Nulls: shuffle p=0.0010 (0/1000), rotation p=0.0010 (0/1000)
+S01 Future mirror (n=1227): past dMSE=+0.00753742 (+3.6894%) vs future dMSE=+0.00603184 (+2.9525%)
+S01 Sensitivity: LLDO(-sw061) n=834 gain=+3.1254% | arr>=0.5s n=1231 gain=+3.4893% | same_n n=1151 gain=+1.0828%
+S01 Per-date breakdown:
+  sw061: n= 581, MSE0=0.248916, MSE1=0.240489, dMSE=+0.008427 (+3.385%)
+  sw078: n=  88, MSE0=0.119194, MSE1=0.117657, dMSE=+0.001538 (+1.290%)
+  sw085: n= 173, MSE0=0.298844, MSE1=0.294482, dMSE=+0.004362 (+1.460%)
+  sw090: n= 189, MSE0=0.150462, MSE1=0.137334, dMSE=+0.013128 (+8.725%)
+  sw091: n=  94, MSE0=0.145130, MSE1=0.143508, dMSE=+0.001621 (+1.117%)
+  sw097: n=  15, MSE0=0.037873, MSE1=0.028405, dMSE=+0.009468 (+24.998%)
+  sw100: n=  97, MSE0=0.113953, MSE1=0.108306, dMSE=+0.005646 (+4.955%)
+  sw106: n=  54, MSE0=0.429014, MSE1=0.406167, dMSE=+0.022847 (+5.326%)
+  sw114: n=  17, MSE0=0.030127, MSE1=0.015487, dMSE=+0.014640 (+48.594%)
+  sw115: n=   8, MSE0=0.153397, MSE1=0.132448, dMSE=+0.020949 (+13.657%)
+  sw119: n=  14, MSE0=0.085672, MSE1=0.081651, dMSE=+0.004021 (+4.693%)
+  sw133: n=  68, MSE0=0.080922, MSE1=0.092204, dMSE=-0.011282 (-13.942%)
+  sw134: n=  17, MSE0=0.204660, MSE1=0.215658, dMSE=-0.010998 (-5.374%)
+Planted-effect power (500 draws):
+  k=0.00: power=0.018 (9/500), mean_gain=+0.002%
+  k=0.10: power=0.950 (475/500), mean_gain=+2.298%
+  k=0.20: power=1.000 (500/500), mean_gain=+7.024%
+  k=0.30: power=1.000 (500/500), mean_gain=+13.250%
+  k=0.40: power=1.000 (500/500), mean_gain=+20.194%
+  k=0.50: power=1.000 (500/500), mean_gain=+27.988%
+  LLDO(-sw061) k=0.30: power=1.000 (500/500)
+S05 Frozen Transfer: n=2217 across 17 recs, MSE0=0.20036954, MSE1=0.19513685, dMSE=+0.00523270 (+2.6115%), pos_recs=14/17, shuffle_p=0.2587
+Gates: {'gate1_gain_beta_dates': True, 'gate2_shuffle_p_lt_001': True, 'gate3_rotation_p_lt_001': True, 'gate4_past_beats_future': True, 'power_adequate': True}
