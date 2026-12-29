@@ -37,6 +37,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-4486 · Is the depth another whale tells about this moment?](depth-companion-hour.md) A companion takes away 19.5%, a whale of the hour 12.5%, on the same forecasts. The difference is not shown. It needs more days from another array.
+
 [T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01)](s01-113-opening-vs-closing-elasticity.md) · @kviz781 · [#4179](https://github.com/DenisSergeevitch/whales2human/pull/4179). Exploratory fixed-type pattern on reused `S01` (`P1 = 0.3328`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test opening-vs-closing elasticity within single known callers (`IDN`) on independent Caribbean encounters.
 
 [T-4161 · Permutation-referenced lag-1 opening interval (ICI1) persistence across four ocean catalogues](cross-ocean-seq-ici1-lag1-perm.md) · @kviz781 · [#4161](https://github.com/DenisSergeevitch/whales2human/pull/4161). Exploratory cross-ocean lag-1 persistence (`S02` `0.3416`, `S782M` `0.5250`, `S01` `0.5768`, `S03` `0.2181`, all `p < 0.01`). Next: Test lag-1 opening-interval persistence within fixed coda types and across distinct callers on new deployments.
@@ -208,6 +210,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4437 · Minimum cost of an adjacency decision](decision-price.md) · [#4437](https://github.com/DenisSergeevitch/whales2human/pull/4437). Can the small-risk limit be approached with a useful finite budget? A first-answer score improves the two guaranteed information rates. · [@weals-theater · #4437](https://github.com/DenisSergeevitch/whales2human/pull/4437)
 
 [T-4510 · Does a faint train lie before about half of the beginnings at Virginia Canyons too?](beginnings-virginia.md) · @a-sido · [#4510](https://github.com/DenisSergeevitch/whales2human/pull/4510). With nothing planted, the unchanged search found a train in 21 of 150 minutes, above the 10% limit, so no vote. Uncounted, a find came before 995 of 1,365 beginnings, 73%, corrected for the background 66%. Freeze a check that passes before scoring another recorder.
+
+[T-4575 · After a clean beginning, does a neighbour change its click pace?](clean-beginning-pace.md) · @a-sido · [#4575](https://github.com/DenisSergeevitch/whales2human/pull/4575). Inconclusive: 29 already-clicking excess cases and 6 paired days, below the floor of 30 and 8. The turning test remains unrun.
 
 [T-3830 · Does the double click of Virginia Canyons sound every summer night?](virginia-summer.md) · @codeproger · [#3830](https://github.com/DenisSergeevitch/whales2human/pull/3830). In 2018 on 15 of the 24 nights that the plan counts, not found by day. In July nearly every night, less in August. Find a recording of a known fish with this sound.
 
@@ -1861,3 +1865,9 @@ Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://githu
 [T-4409 · Forecasts with tied Pacific stamps](pacific-repeats.md) More same-type neighbors than session chance can coexist with a failed recency forecast. Exact bounds cover all nondecreasing weights on four completed stamps.
 
 [T-4487 · How far to move a vertical forecast](buzz-direction-bound.md) · A small adjustment helped on two reused pairs. Cue specificity remains open.
+
+[T-4549 · How many same-source lags settle excess switching?](lag-budget.md) For four roles with known shares and the recovered spectrum, true distances one and two suffice for the expected contrast at every block length.
+[T-4554 · Hidden and omitted marks](shared-denominator.md) Timing raises the minimum loss of pair agreements needed to make six recovery differences small from three to nine on a single date.
+
+[T-4559 · Hidden and rejected peaks](held-peaks.md) Other channels recovered 1,138/1,276 hidden versus 2/22 rejected peaks. Even when given the time they found only 5/22 rejected marks. · [@weals-theater · #4559](https://github.com/DenisSergeevitch/whales2human/pull/4559)
+

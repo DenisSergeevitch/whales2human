@@ -1,0 +1,54 @@
+member asv2015_readme f19a98b3b129952471b9ac58ae88d326834e1a8ff19d9174f1fa70f56d1a50a3
+member asv2015_manifest 68946d094a91bf199f56f2c3dbde0229b066ea492d8f8b1dc70b8303bb66f4d4
+member asv2015_hashes a7f0b9a9551bec646b00f4d29ab012e50e3c7d8742a876c804b705aac0d08654
+member asv2017_readme fefb21e6060dcc86920b7b5cd350f6aef81281016d4a0e3573b5f6f474f5b387
+member asv2017_manifest 663aad026c90eb08207dc0ba27a09b6e23eb4d10cac40f96c88bb462fd8d663e
+member asv2017_hashes 46917a14433bdecae960a73b1b8e3d47844c3ccd6c0a128d48c7238b066e37a0
+member vis2015_xlsx 76d7b8159e9832ae206720594e3af3629f901367fbc0517b6c8df7b12dd79782
+member vis2017_xlsx 657a26c26c7f729410233df6f3841f9c3715557fdeda1bc04e44ea3974e880fe
+member vis2017_ethogram 4a859e633c74e304fc798079284bea02bacadc61aefcca2fb694af50aaa17efe
+asv2015 wav files 1450
+asv2015 CE files 151 bytes 242033133636 hours_if_stereo 33.62 hours_if_mono 67.23 tiny_under_100000 0
+asv2015 CE consecutive_pairs 150 match_mono_1s 129 match_stereo_1s 0 match_neither 21 nonpositive_gap 0
+asv2015 CE 2015-06-24 13
+asv2015 CE 2015-06-25 51
+asv2015 CE 2015-06-26 52
+asv2015 CE 2015-06-27 35
+asv2015 CW files 1299 bytes 1137531901892 hours_if_stereo 157.99 hours_if_mono 315.98 tiny_under_100000 0
+asv2015 CW consecutive_pairs 1298 match_mono_1s 3 match_stereo_1s 1012 match_neither 283 nonpositive_gap 0
+asv2015 CW 2015-06-24 68
+asv2015 CW 2015-06-25 238
+asv2015 CW 2015-06-26 210
+asv2015 CW 2015-06-27 173
+asv2015 CW 2015-06-28 170
+asv2015 CW 2015-06-29 169
+asv2015 CW 2015-06-30 168
+asv2015 CW 2015-07-01 103
+asv2017 wav files 941
+asv2017 CW files 941 bytes 1214969887408 hours_if_stereo 168.75 hours_if_mono 337.49 tiny_under_100000 1
+asv2017 CW consecutive_pairs 940 match_mono_1s 0 match_stereo_1s 809 match_neither 131 nonpositive_gap 1
+asv2017 CW 2017-06-09 59
+asv2017 CW 2017-06-10 125
+asv2017 CW 2017-06-11 126
+asv2017 CW 2017-06-12 130
+asv2017 CW 2017-06-13 134
+asv2017 CW 2017-06-14 143
+asv2017 CW 2017-06-15 123
+asv2017 CW 2017-06-16 101
+vis2015 encounters 7 sperm_whale 4 sperm_with_fluke_out_dive 1 sperm_cue_vocal_or_hydrophone 1
+vis2015 species AS 1
+vis2015 species SP 4
+vis2015 species UD 1
+vis2015 species Unid 1
+vis2015 sperm_whale 2015-06-25 1
+vis2015 sperm_whale 2015-06-27 3
+vis2017 encounters 28 sperm_whale 12 sperm_with_fluke_out_dive 7 sperm_cue_vocal_or_hydrophone 0
+vis2017 species PD 2
+vis2017 species PD/BND 1
+vis2017 species SF 2
+vis2017 species SP 12
+vis2017 species UD 7
+vis2017 species UW 4
+vis2017 sperm_whale 2017-06-09 6
+vis2017 sperm_whale 2017-06-12 4
+vis2017 sperm_whale 2017-06-16 2
