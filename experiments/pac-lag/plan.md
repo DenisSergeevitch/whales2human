@@ -1,0 +1,29 @@
+# Does a short calendar gap predict closer rhythm inventories?
+
+29 December 2026 · @alitsvin with Codex · exploratory transfer
+
+[SeiOkami #4939](https://github.com/DenisSergeevitch/whales2human/pull/4939) found 12.73 percentage points more agreement between five-click types on nearby dates in S03. This test excludes 1992 and 1993 everywhere, including the coarse dates of [#3399](../pacific-steps/README.md). Historical S02 supplied templates there and has already been studied for [tempo transfer](../recheck-s02-local-tempo-scale/README.md) and [photo overlap](../../theories/current/galapagos-photo-unit-transport.md). No fresh population or independent label system is claimed. A metadata screen before the plan found at most 11 eligible strata and 65 anchors before cleanup. No agreements scored. Different samples of clans or campaigns may explain a pooled contrast. Even at fixed composition a recurring group, changing effort or recording channel could explain success.
+
+Use only [Hersh, Gero, Rendell, Cantor, Weilgart and colleagues S02](../../SOURCES.md#s02-pacific-codas), Pacific field and archive teams, OSF v2 pacific_coda_data.csv SHA-256 96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf. Separate terms unclear. Publish aggregates and code. No sensor join or clock assumption. This retrospective comparison is available after both dates are annotated. Caller, recipient, actual exposure and absence of sound are unknown. No prediction of individual behavior.
+
+## Roster
+
+Strip fields, treating blank, NA, #N/A and NaN as missing. Require ISO YYYY-MM-DD matching year, nonmissing location and grpvar. Exclude both years above, partial and conflicting dates. Connect place-year campaigns sharing a date or repertoire using all such rows before other filters, transitively. A block includes all clans within connected campaigns. Never split a block. No model fitting. Retain only FP PALI PO REG RI SH SI, five clicks, supplied type and textual coda_number, four finite decimal intervals at least 0.015 s. Ignore padding. Among these rows remove every repeated (date, grpvar, coda_number) and keep the first remaining copy of each (date, four intervals) in file order. Near duplicates can remain.
+
+Use dates with at least five retained calls per place-year-clan. Within each stratum an anchor needs both another date 1–7 calendar days away and one at least 14 days away, either direction. No shared-type requirement. Report every participating stratum, dates and anchors. Require eight contributing blocks before a verdict. If fewer, stop at coverage. No band tuning.
+
+## Score and falsification
+
+For each date pair the probability of equal archived types is the dot product of their empirical type proportions. Average partners separately per band per anchor. Average anchors within stratum, then contributing strata within block, then blocks, equally at each step. Predict near minus far at least +5 percentage points as in #4939. Report all block differences, leave out each block and also remove every block containing a scored GAL stratum. Sensitivity to effort uses the first five calls in source order per date. This may oversample one bout.
+
+Python random.Random(4939), 10000 draws resampling sorted block scores (ordered by smallest place-year tuple in component) with replacement using randrange, original number per draw. Use sorted ranks 250 and 9750 counting from one. Separately random.Random(4939), 5000 draws. In each draw shuffle entire daily profiles from chronological order independently in each sorted (place, year, clan) stratum including all eligible dates there. Keep anchors and lag sets fixed. Count differences >= observed minus 1e-12 in probability units, add one to numerator and denominator. This reference assumes exchangeable dates within strata. Calendar trends or correlated sampling can break it.
+
+Support requires the target, lower bound above zero, permutation tail at most .05 and positive differences under all omissions and first-five sensitivity. Retire this useful-size prediction on this catalogue if upper bound below five points. Otherwise inconclusive. Blocks can share animals. The interval describes campaign variability. Independent survey effort, caller labels and locations would be needed to distinguish group return from drift.
+
+## 29 December 2026 · post hoc audit of the first five
+
+After scoring, [@cheack independently reproduced the results](https://github.com/DenisSergeevitch/whales2human/pull/4952#issuecomment-8183938875) and reported that only 1.6% of 2,000 random five-call draws were as low as the first-five gap. Test how much that comparison depends on breaking up runs of adjacent rows. Preserve every band, anchor, block and denominator above. No new biological claim or gate.
+
+Compare two samples of size five per date, independently across dates. Draw five positions uniformly without replacement, or draw one uniform starting position and take five consecutive positions modulo the date's retained row count. The circular rule equalizes inclusion but joins the end to the beginning. Source order need not be time. Each design has exactly the full-score expectation by linearity and independence between dates. Predict a wider central range with contiguous rows. Also report the last five in source order.
+
+For each design restart Python 3.8 random.Random(4952). For each of 5,000 draws traverse sorted place-year-clan keys then chronological dates, including dates with exactly five calls. Use sample(range(n),5) or randrange(n) once per date. Report the mean, sorted ranks 125 and 4875 from one, counts at or below zero and at or below the observed first-five estimate allowing 1e-12 in proportions. These are sampling diagnostics conditional on observed rows. Do not select new lag bands, infer a bout or revise the primary verdict.
