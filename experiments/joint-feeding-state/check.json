@@ -1,0 +1,10 @@
+{
+  "alternate_case_keys": 585,
+  "marginal_probability_invariance": true,
+  "max_date_loss_delta": 2.220446049250313e-16,
+  "max_feature_delta": 0,
+  "note": "Independent timestamp/feature enumeration and scalar scoring; model fitting and source loader shared, not independent biological replication.",
+  "outer_group_disjointness": true,
+  "scalar_joint_loss_cases": 2925,
+  "target_and_later_flag_mutation": true
+}

@@ -18,6 +18,8 @@ Waiting longer itself gives another whale more chances to start. To avoid reward
 
 [Of 3,933 rows](../../experiments/coda-in-progress/results/funnel.tsv), 3,071 are on the chosen instruments. Of 1,183 wearer starts, 107 qualify, 102 have controls. The 102 span ten dates and nine groups that join nearby dates. Subtract the control mean per case, average within group, then average the groups equally.
 
+[Before rematching after a label change](../../experiments/coda-in-progress/evidence.md#what-to-keep-before-rematching), keep a way to reconstruct rejected candidates. In two cases the control list grew without changing the score.
+
 | Test on these labels | Observations | With entry | Comparison | Difference |
 | --- | ---: | ---: | ---: | ---: |
 | [Main waiting score](../../experiments/coda-in-progress/results/pending.tsv) | 102 | 44.34 ms | 44.86 ms | −0.52 ms |

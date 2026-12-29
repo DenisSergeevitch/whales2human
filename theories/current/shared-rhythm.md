@@ -357,6 +357,10 @@ A's actual ending worsened forecasts on all three later dates. Test
 a change of pace where the two schedules diverge. Splitting those
 cases where [the two clocks disagree](divergent-clock.md) was
 inconclusive on the same dates: 1.43 on development dates, 1.08 later.
+For quick first returns on six development dates, [removing shifts
+across the recording boundary](../failed/first-return-mask.md) raised
+the expected count from 175.42 to 208.51 against 75 observed. Compare
+only times that meet the original follow-up and history rules.
 
 The [order test](join-order.md) was inconclusive. A later timing check
 found 127 of 275 cued returns before click two against about 109 expected

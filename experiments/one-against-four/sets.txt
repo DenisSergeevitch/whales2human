@@ -1,0 +1,53 @@
+Of how many each percentage speaks. After the count and after the review of #4255 by @DenisSergeevitch, so it has no vote.
+
+new
+clicks on the list, first 375 s of 108 clean recordings: 156,420
+  an echo, the four say: 16,204 of 156,420 = 10.4 of 100, taken off 4,620 of 16,204 = 28.5 of 100
+  straight, the four say: 39,710 of 156,420 = 25.4 of 100, taken off 246 of 39,710 = 0.6 of 100
+  not known: 100,506 of 156,420 = 64.3 of 100, taken off 4,986 of 100,506 = 5.0 of 100
+  taken off in all: 9,852 of 156,420 = 6.3 of 100; of these an echo 4,620, straight 246, not known 4,986
+  straight clicks lost if every unknown click taken off had been straight and every unknown one left an echo: 5,232 of 44,696 = 11.7 of 100
+lines, clean recordings of Blake, Savannah, Wilmington: 1,158
+  cannot be asked (fewer than 8 pairs of sounds): 117; 100 ms later 381
+  from straight above: 725 of 1,041 = 69.6 of 100; 100 ms later 18 of 777 = 2.3 of 100
+  the lines that can be asked at both delays: 522 of 768 = 68.0 of 100; 100 ms later 18 of 768 = 2.3 of 100
+  if every line that cannot be asked were false: 725 of 1,158 = 62.6 of 100
+whale-minutes that the four know, all recordings: 2,384
+  delay under 26 ms, not counted: 197
+  found by one microphone: 789 of 2,187 = 36.1 of 100; of all 789 of 2,384 = 33.1 of 100
+minutes in which the four know one whale, clean recordings of the three places: 328
+  one microphone has a line: 248 of 328 = 75.6 of 100
+  it is that whale's: 130 of 248 = 52.4 of 100; of all these minutes 130 of 328 = 39.6 of 100
+minutes in which the four know one whale or more, clean recordings of the three places: 727
+  one microphone has a line: 606 of 727 = 83.4 of 100
+  it is that whale's: 255 of 606 = 42.1 of 100; of all these minutes 255 of 727 = 35.1 of 100
+whales that the four know there: 311, with a distance by one microphone, helped as in the plan: 155 of 311 = 49.8 of 100
+all four cleaned, 32 recordings, straight clicks at the start: 20,528
+  still heard: 20,081 of 20,528 = 97.8 of 100
+  of these from the same direction: 19,980 of 20,081 = 99.5 of 100; of all at the start 19,980 of 20,528 = 97.3 of 100
+
+known
+clicks on the list, first 375 s of 60 clean recordings: 137,995
+  an echo, the four say: 22,343 of 137,995 = 16.2 of 100, taken off 5,042 of 22,343 = 22.6 of 100
+  straight, the four say: 44,257 of 137,995 = 32.1 of 100, taken off 490 of 44,257 = 1.1 of 100
+  not known: 71,395 of 137,995 = 51.7 of 100, taken off 4,677 of 71,395 = 6.6 of 100
+  taken off in all: 10,209 of 137,995 = 7.4 of 100; of these an echo 5,042, straight 490, not known 4,677
+  straight clicks lost if every unknown click taken off had been straight and every unknown one left an echo: 5,167 of 48,934 = 10.6 of 100
+lines, clean recordings of Blake, Savannah, Wilmington: 978
+  cannot be asked (fewer than 8 pairs of sounds): 59; 100 ms later 187
+  from straight above: 675 of 919 = 73.4 of 100; 100 ms later 21 of 791 = 2.7 of 100
+  the lines that can be asked at both delays: 573 of 791 = 72.4 of 100; 100 ms later 21 of 791 = 2.7 of 100
+  if every line that cannot be asked were false: 675 of 978 = 69.0 of 100
+whale-minutes that the four know, all recordings: 2,079
+  delay under 26 ms, not counted: 171
+  found by one microphone: 733 of 1,908 = 38.4 of 100; of all 733 of 2,079 = 35.3 of 100
+minutes in which the four know one whale, clean recordings of the three places: 120
+  one microphone has a line: 90 of 120 = 75.0 of 100
+  it is that whale's: 54 of 90 = 60.0 of 100; of all these minutes 54 of 120 = 45.0 of 100
+minutes in which the four know one whale or more, clean recordings of the three places: 492
+  one microphone has a line: 443 of 492 = 90.0 of 100
+  it is that whale's: 155 of 443 = 35.0 of 100; of all these minutes 155 of 492 = 31.5 of 100
+whales that the four know there: 256, with a distance by one microphone, helped as in the plan: 149 of 256 = 58.2 of 100
+all four cleaned, 11 recordings, straight clicks at the start: 4,815
+  still heard: 4,693 of 4,815 = 97.5 of 100
+  of these from the same direction: 4,657 of 4,693 = 99.2 of 100; of all at the start 4,657 of 4,815 = 96.7 of 100

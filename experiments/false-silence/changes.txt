@@ -1,0 +1,12 @@
+4814 of 65379 rows left out, 7.4%. Hours that stand twice: 232 before, 0 after
+month                    1     2     3     4     5     6     7     8     9     10    11    12
+as published           52.4  50.8  41.6  41.1  39.4  38.5  33.5  36.8  33.3  32.9  44.8  46.8
+columns mended         52.1  50.6  41.3  40.7  37.8  37.3  33.2  37.5  33.3  32.4  44.8  46.5
+and the list left out  52.1  52.2  49.0  41.6  37.8  37.7  38.8  39.9  37.2  42.0  50.4  50.6
+year                   2008  2009  2010  2011  2012  2013  2014  2015  2016  2017  2018  2019
+as published           38.3  48.7  50.7  38.1  29.3  45.0  38.3  41.3  48.4  37.5  41.1  31.8
+columns mended         38.2  48.7  50.7  38.1  29.3  45.1  37.9  41.1  48.0  34.8  40.7  31.5
+and the list left out  38.2  48.7  50.7  38.1  50.1  45.1  44.7  50.4  57.5  34.8  46.8  31.5
+Hawaii rows with a count above 12: 1419 largest 22.0
+Kauai rows with a count above 12: 18 largest 14.0
+Manawai rows with a count above 12: 3 largest 13.0

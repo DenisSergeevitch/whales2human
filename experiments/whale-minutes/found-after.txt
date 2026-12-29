@@ -1,0 +1,22 @@
+Slow by nature against fast, other whales at other places: half of them found at 12.8 dB against 11.4, +1.4 dB (-0.1 to +4.6)
+What the column `loud` hides: the true level of the whales that were found, middle one and nine in ten
+   `loud` 0 to 16: 98 times, 12 dB (10 to 14)
+   `loud` 16 to 18: 184 times, 16 dB (10 to 18)
+   `loud` 18 to 20: 228 times, 18 dB (14 to 20)
+   `loud` 20 to 22: 221 times, 20 dB (16 to 20)
+   `loud` 22 to 99: 52 times, 20 dB (14 to 20)
+Whales with pulses 5 ms or more apart: 14 fast, 12 slow. Found and with such pulses again:
+    6 dB: fast 7%, the same half as fast 0%, slow by nature 0%
+    8 dB: fast 14%, the same half as fast 4%, slow by nature 0%
+   10 dB: fast 50%, the same half as fast 18%, slow by nature 8%
+   12 dB: fast 86%, the same half as fast 36%, slow by nature 25%
+   14 dB: fast 86%, the same half as fast 54%, slow by nature 42%
+   16 dB: fast 100%, the same half as fast 68%, slow by nature 50%
+   18 dB: fast 100%, the same half as fast 75%, slow by nature 83%
+   20 dB: fast 100%, the same half as fast 75%, slow by nature 83%
+If only tracks with `loud` of 20 or more are kept, of the whales at a true 20 dB there are left: fast 94%, the same half as fast 77%, slow by nature 86%
+   such tracks: 286, of them 40 from a true level under 18 dB, the lowest 10
+Good for questions of pace, but wrong by more than 10%: against the clicks of the part that was followed, against all clicks of the whale
+   all: 19 of 686, 58 of 686
+   the halved ones: 10 of 316, 38 of 316
+True time between clicks where found, middle one: fast 0.53 s, the same half as fast 1.02, slow by nature 0.96

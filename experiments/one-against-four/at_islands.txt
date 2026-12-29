@@ -1,0 +1,2 @@
+at_islands_known.csv: 62 recordings. Lines gone 1100 of 1120 = 98.2. Loud echoes left 6 of 100, where few clicks stand there by chance (27 recordings) 59. Clicks elsewhere lost 0.47 of 100. Strange clicks that stay: loud in 98.7, faint in 92.5, loud any 99.9, faint any 99.2
+at_islands_new.csv: 117 recordings. Lines gone 1205 of 1270 = 94.9. Loud echoes left 21 of 100, where few clicks stand there by chance (91 recordings) 49. Clicks elsewhere lost 0.39 of 100. Strange clicks that stay: loud in 99.0, faint in 93.0, loud any 99.9, faint any 99.6

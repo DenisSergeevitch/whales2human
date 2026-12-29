@@ -146,8 +146,10 @@ for group in (u,v):
                             + coordinates[group[:,0]].sum(axis=0)))
 print(f"constrained {value:.6f}, score difference {x-y:.6f}")
 print("omitted day n pooled forward reverse odd even")
-for k in [0]+sorted(set(labels)):
-    f, r = u[labels!=k],v[labels!=k]
+# The plan also excludes both dates with clock gaps together.
+for k in [0]+sorted(set(labels))+["78+91"]:
+    keep = ~np.isin(labels, [78, 91]) if k == "78+91" else labels != k
+    f, r = u[keep],v[keep]
     a,b = solve(f), solve(r)
     print(k,len(f),*(f"{exp(d):.6f}" for d in
           (solve(np.vstack((f,r)),.5),a,b,(a-b)/2,(a+b)/2)))

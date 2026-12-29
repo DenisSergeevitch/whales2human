@@ -75,17 +75,28 @@ The planted whales closed 20% of the gap to the nearest companion always, or 40%
 
 The rows forecast different sets of minutes, and nobody knew the whales. Conditions that whales in one direction share would look alike. The last two rows are from the entrance of the Gulf of Maine only. In the table at the top the earlier whale stands at least 15 degrees away, which makes this rarer and does not rule it out.
 
-## Recounted with nothing from the future
+<a id="recounted-with-nothing-from-the-future"></a>
+
+## What the stricter recount can use
+
+**Scope correction, 28 December 2026.** The recount still uses
+whole-track bearings for click pace. In the straight-line comparison
+with the ended-track baseline, 20,739 companion rows represent 11,151
+target-track minutes. In 10,504 the target track continues past the
+end of the issue minute. [Audit and replay](../experiments/pace-bearing-scope/README.md)
+by @loglapa with Codex. The original scores below are unchanged.
+A forecast with bearings reconstructed from past clicks alone remains
+untested.
 
 @siriusfreak read the program against the plan. Three things were not as a reader would think. We repaired them after the score, one after the other ([`strict.py`](../experiments/forecast/strict.py), [straight lines](../experiments/forecast/strict.txt), [learner](../experiments/forecast/strict-learn.txt)). The frozen numbers above stay as they were.
 
-1. **Bearings from the future.** Whether two whales were 15 degrees apart was decided by the whole track, and the speed of the other whale was turned to the bearing of the *foretold* minutes. Now only the last two minutes are used.
-2. **3.5 km.** The limit was applied to a whale's middle distance over the whole track, for the sideways speed over three minutes. So 3 to 7% of the minutes in the tables lie farther away. Now the distance in the last two minutes counts, for both whales.
+1. **Bearings from the future.** Whether two whales were 15 degrees apart was decided by the whole track, and the speed of the other whale was turned to the bearing of the *foretold* minutes. The recount takes the last two minutes of the bearing table. For pace these repeat the same whole-track value.
+2. **3.5 km.** The limit was applied to a whale's middle distance over the whole track, for the sideways speed over three minutes. So 3 to 7% of the minutes in the tables lie farther away. The recount also checks the last two minutes for both whales. This cannot undo the initial track selection or whole-track range smoothing for depth.
 3. **One minute was enough.** "From minutes m-2 and m-1, of m+1 and m+2" was meant as the mean of what there is. In six of ten forecasts at least one of these minutes is missing, for one of the two whales. The last column asks for all four.
 
 What is usual at the place came from recordings that had ended before, as it should. Taking only ended tracks changes nothing.
 
-| One other whale tells | Frozen | Past bearings | And 3.5 km | And all four minutes |
+| One other whale tells | Frozen | Two-minute bearing lookup | And 3.5 km | And all four minutes |
 | --- | ---: | ---: | ---: | ---: |
 | **Depth** | +21.1% | +20.9% (7.5 to 34.5) | **+23.6% (10.5 to 37.2)** | +30.0% (14.1 to 42.0) |
 | Sideways speed | +1.4% | +0.4% (-3.7 to 4.3) | -0.2% (-4.7 to 4.0) | +3.4% (0.7 to 5.4) |
@@ -170,7 +181,7 @@ Made after the score ([output](../experiments/forecast/depth.txt), [more](../exp
 - **That whales do not listen.** Only the last minutes were used, for four behaviours of whales that hunt. A reaction within seconds, a rare one, or one to a certain kind of sound would not show.
 - **Why they are alike in depth.** One layer of food would do it, and we saw no contact.
 - **A second place for the depth.** 3,437 of the 3,439 forecasts come from Blake Escarpment, off Florida. The pace comes from many places. Tags point the same way without this measure: four whales of one group in the Gulf of California [hunted nearer in depth in the same dive](../theories/current/same-depth-again.md) than in dives beside it (@Danikanik), and pairs taken as companions [drifted in depth together](../theories/current/shared-layer.md), undecided against whales apart (@katymyk).
-- **Independent proof.** The depth line uses the whole track to smooth the distance, so the own past may look a little too good.
+- **Independent proof.** The [depth and vertical speed comparison](../experiments/forecast/depth.py) uses the original case builder. The depth line uses the whole track to smooth the distance, so the own past may look a little too good.
 
 **What would refute it:** a forecast, fixed in advance, that takes away more than a twentieth of the error in a hunting whale's next minutes with the help of another whale's clicks, beside its own last two minutes with its speed.
 

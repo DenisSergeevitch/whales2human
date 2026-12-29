@@ -1,0 +1,51 @@
+Pacific Two-Whale Physical Overlap Lock (dt == 0 s vs dt == 1 s) Results
+Plan commit: ccfa838f60  |  S02 raw rows joined: 10566  |  After #4403 thin(): 10566  |  Doubled days dropped: 31
+dt==0 s duplicate guard counts: total=1325  dropped_10ms=59 (4.5%)  dropped_20ms=253 (19.1%)  diff_ncl_or_dur50=961
+PRE-REGISTERED VERDICT: FAIL
+
+--- PACIFIC S02 + #4403 CLOCK (equal weight per day, 10,000 day-boot seed=20261228) ---
+  dt == 0 s (all, min5)               days=43 pairs= 1264  same=0.240 c0=0.182  exc=+0.0579 [+0.0137, +0.1057]  LOYO=[+0.0410, +0.0805]  pos=26/43
+  dt == 0 s (all, min10)              days=31 pairs= 1177  same=0.254 c0=0.192  exc=+0.0612 [+0.0232, +0.0995]  LOYO=[+0.0415, +0.0788]  pos=21/31
+  dt == 0 s (drop <=10ms dup)         days=43 pairs= 1205  same=0.223 c0=0.182  exc=+0.0411 [-0.0028, +0.0892]  LOYO=[+0.0215, +0.0649]  pos=24/43
+  dt == 0 s (drop <=20ms dup)         days=42 pairs= 1012  same=0.158 c0=0.178  exc=-0.0194 [-0.0581, +0.0254]  LOYO=[-0.0396, -0.0026]  pos=12/42
+  dt == 0 s (diff ncl or >50ms)       days=42 pairs=  910  same=0.115 c0=0.178  exc=-0.0634 [-0.1029, -0.0169]  LOYO=[-0.0854, -0.0509]  pos=6/42
+  dt == 1 s (min5)                    days=46 pairs= 1681  same=0.220 c0=0.179  exc=+0.0420 [+0.0022, +0.0845]  LOYO=[+0.0213, +0.0581]  pos=28/46
+  dt == 2 s (min5)                    days=36 pairs= 1166  same=0.235 c0=0.181  exc=+0.0537 [+0.0144, +0.0952]  LOYO=[+0.0356, +0.0722]  pos=23/36
+  dt = 3-5 s (min5)                   days=68 pairs= 3444  same=0.294 c0=0.187  exc=+0.1072 [+0.0805, +0.1341]  LOYO=[+0.0830, +0.1232]  pos=58/68
+  dt = 6-10 s (min5)                  days=49 pairs= 1194  same=0.315 c0=0.191  exc=+0.1238 [+0.0852, +0.1633]  LOYO=[+0.1111, +0.1361]  pos=39/49
+  dt = 3-10 s (min5)                  days=69 pairs= 4684  same=0.291 c0=0.185  exc=+0.1055 [+0.0828, +0.1289]  LOYO=[+0.0845, +0.1149]  pos=60/69
+  dt = 1-10 s (#4403 check, min20)    days=58 pairs= 7476  same=0.282 c0=0.180  exc=+0.1026 [+0.0823, +0.1241]  LOYO=[+0.0858, +0.1126]  pos=54/58
+  all pairs 61-300 s (min20)          days=65 pairs=247160  same=0.146 c0=0.172  exc=-0.0258 [-0.0372, -0.0153]  LOYO=[-0.0292, -0.0201]  pos=11/65
+
+--- PAIRED SAME-DAY CAUSAL JUMP TESTS ---
+  paired dt1 - dt0 (min5 both)        days=40  diff=-0.0143 [-0.0701, +0.0392]  LOYO_min=-0.0280  pos=21/40
+  paired dt2 - dt0 (min5 both)        days=30  diff=-0.0180 [-0.0892, +0.0567]  LOYO_min=-0.0450  pos=11/30
+  paired dt1 - dt0_10ms (min5)        days=40  diff=-0.0006 [-0.0562, +0.0541]  LOYO_min=-0.0186  pos=23/40
+
+--- CLAN SPLITS (dt == 0 s, dt == 1 s, dt = 3-10 s; days with >=5 pairs) ---
+  clan FP    : s0=+0.1462 (3d)      s1=+0.1611 (3d)      s3_10=+0.2720 (4d)
+  clan PO    : s0=+0.0086 (2d)      s1=-0.0095 (4d)      s3_10=+0.1296 (4d)
+  clan REG   : s0=+0.0374 (22d)     s1=-0.0053 (22d)     s3_10=+0.0996 (33d)
+  clan RI    : s0=+0.0688 (2d)      s1=+0.0653 (2d)      s3_10=+0.0787 (2d)
+  clan SH    : s0=-0.0314 (3d)      s1=+0.0503 (4d)      s3_10=+0.1916 (7d)
+  clan SI    : s0=+0.1060 (11d)     s1=+0.1153 (11d)     s3_10=+0.0884 (12d)
+
+--- CONTINUOUS DURATION TEMPO CORRELATION (within-session demeaned) ---
+  s0    : pooled_r=+0.2923  |  day_mean_r=+0.2849 (43d)
+  s1    : pooled_r=+0.0978  |  day_mean_r=+0.1247 (33d)
+  s2    : pooled_r=+0.0585  |  day_mean_r=+0.0656 (25d)
+  s3_10 : pooled_r=+0.2012  |  day_mean_r=+0.1841 (68d)
+  far   : pooled_r=-0.0008  |  day_mean_r=-0.0327 (66d)
+
+--- DOMINICA S19A BENCHMARK vs 20 turned + 20 family no_answer.py worlds ---
+  all_s0        : real=-0.1264 (21t, 595p) dedup=-0.1264 | T20=-0.0917 [max -0.0389] | F20=-0.1135 [max -0.0789] | beat  2/20 T,  6/20 F
+  all_s1        : real=-0.1055 (20t, 531p) dedup=-0.1055 | T20=-0.1096 [max -0.0617] | F20=-0.1246 [max -0.0700] | beat 12/20 T, 17/20 F
+  all_s2        : real=-0.0435 (12t, 231p) dedup=-0.0435 | T20=-0.0886 [max -0.0020] | F20=-0.0942 [max -0.0310] | beat 17/20 T, 19/20 F
+  all_s3_10     : real=+0.0731 (22t,2177p) dedup=+0.0731 | T20=+0.0574 [max +0.0779] | F20=+0.0921 [max +0.1064] | beat 19/20 T,  0/20 F
+  x_s0          : real=-0.1264 (21t, 595p) dedup=-0.1264 | T20=-0.0917 [max -0.0389] | F20=-0.1144 [max -0.0851] | beat  2/20 T,  6/20 F
+  x_s1          : real=-0.1056 (20t, 523p) dedup=-0.1056 | T20=-0.1114 [max -0.0619] | F20=-0.1355 [max -0.0674] | beat 14/20 T, 17/20 F
+  x_s2          : real=-0.0874 (11t, 183p) dedup=-0.0874 | T20=-0.1047 [max -0.0053] | F20=-0.1562 [max -0.1067] | beat 14/20 T, 20/20 F
+  same_1_10     : real=+0.1706 (22t,1297p) dedup=+0.1706 | T20=+0.1675 [max +0.1858] | F20=+0.2248 [max +0.2537] | beat 11/20 T,  0/20 F
+  x_0_1_xcross  : real=-0.0232 (21t, 984p) dedup=-0.0232 | T20=-0.0060 [max +0.0230] | F20=+0.0084 [max +0.0476] | beat  6/20 T,  3/20 F
+  x_1_2_xcross  : real=+0.0291 (13t, 244p) dedup=+0.0291 | T20=-0.0141 [max +0.0830] | F20=+0.0059 [max +0.0404] | beat 18/20 T, 17/20 F
+  x_3_10_xcross : real=+0.0247 (21t, 814p) dedup=+0.0247 | T20=-0.0027 [max +0.0507] | F20=+0.0039 [max +0.0575] | beat 17/20 T, 18/20 F

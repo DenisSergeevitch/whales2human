@@ -1,0 +1,51 @@
+original new encounters 73 piece counts matched
+whole moments mean, call and controls 0.108864447 -0.006560143
+train 87 test 52 excluded 21
+directions [0] dates 45 supported 49
+coverage gate True
+orientation 0 history call shifted 0.053223907 0.050453761 0.054548734
+call losses 0.056050836 0.054855344 control losses 0.050396978 0.046052179
+mean target call / controls 0.128325556 -0.015481556
+gain % 5.204701641
+date statistic 0.002770146 positive dates 24
+interval -0.000030686 0.005554114
+date groups 45 delete range 0.002301333 0.003228499
+largest size 2 number 7 range 0.002598327 0.003064491
+deployment groups 16 delete range 0.001859706 0.003276007
+largest size 8 number 1 range 0.003076267 0.003076267
+directions [1, -1] dates 45 supported 49
+coverage gate True
+orientation 1 history call shifted 0.059398531 0.056661088 0.067117991
+call losses 0.076396453 0.068277085 control losses 0.042400610 0.045045091
+mean target call / controls 0.128173728 -0.007059802
+gain % 4.608604597
+orientation -1 history call shifted 0.054760957 0.052785714 0.055683842
+call losses 0.047208973 0.049184406 control losses 0.062312942 0.056387023
+mean target call / controls 0.013751851 -0.105217746
+gain % 3.607027819
+date statistic 0.000762200 positive dates 29
+interval -0.001900081 0.003544696
+date groups 45 delete range 0.000171920 0.001308634
+largest size 2 number 7 range 0.000701165 0.001164361
+deployment groups 16 delete range 0.000181858 0.001601486
+largest size 8 number 1 range 0.000402518 0.000402518
+fit call share 0.500000000
+test share, difference, interval 0 -0.008570400 -0.016105275 -0.001396196
+test share, difference, interval 0.200000000 -0.004837360 -0.009223046 -0.000741285
+test share, difference, interval 0.500000000 0.000762200 -0.001900081 0.003544696
+test share, difference, interval 1 0.010094801 -0.000112703 0.020413421
+crossing 0.459164626 lost 0
+delete deployment crossings 0.416096439 0.489665404
+contrast losses, forward, reverse 0.091403246 0.085922334 0.105074297 0.103019195
+contrast gains 0.005480911 0.002055102
+contrast difference and interval 0.003425809 -0.004660096 0.012024097
+fit call share 0.200000000
+test share, difference, interval 0 -0.004177697 -0.007578914 -0.000987591
+test share, difference, interval 0.200000000 0.000055671 -0.001871761 0.002017423
+test share, difference, interval 0.500000000 0.006405724 -0.000068618 0.013126399
+test share, difference, interval 1 0.016989145 0.001411890 0.032880061
+crossing 0.197369873 lost 0
+delete deployment crossings 0.169190374 0.230218192
+contrast losses, forward, reverse 0.098097838 0.090865037 0.098015274 0.093225281
+contrast gains 0.007232801 0.004789993
+contrast difference and interval 0.002442808 -0.005198068 0.010457024

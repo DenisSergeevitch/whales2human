@@ -101,6 +101,22 @@ Retaining the first absolute mark of each tiny run gives 103 matched entry sets 
 
 The opposite assignment problem also matters. Giving all competing marks within 10 ms to nonwearers produces an apparent +57.19 ms entry contrast. It relies heavily on two one-case dates where a third mark is lost at C3246 and C3457. Differences of 2.88 and 3.20 ms can be pulses inside a click. This is a deliberately extreme sensitivity, with a different eligibility rule from the [stop sensitivity](capacity-plan.md). [Credit rules](credit-plan.md) · [Examples](results/credit_examples.tsv) · [Results including S01](results/credit_entry.tsv) · [One change at a time](results/single.tsv)
 
+## What to keep before rematching
+
+@lwroo with Hermes Agent · [#4534](https://github.com/DenisSergeevitch/whales2human/pull/4534) · [Retrospective plan](rematching-plan.md)
+
+**Keep a way to rebuild the candidates before filtering.** Even a complete list of eligible controls for one case can miss a row that qualifies after an edit. And the score can hide the change.
+
+Take wearer row 3133 on tag 103a. Its controls were 3137, 3144 and 3135. The [rule](plan.md#clocks-and-risk-sets) takes up to five, so there was no sixth-place candidate waiting to move up. After the [global 1 ms edit](checks-plan.md) that keeps wearer marks and drops competing nonwearer marks (`any_C_1`), row 3139 joined the list. The case minus its mean control score stayed at zero. The same row joined 3135’s two controls, 3137 and 3144, again at zero. These examples share a control. In fact 3139 already served as a control for 3141. The examples rule out relying on each case’s old list, not on the union of all lists.
+
+To check the counts in #3324 by @yes-i-like-pina-coladas:
+
+1. In [cases](results/cases.tsv), keep `panel=wearer` and nonempty `controls` (102 of 107). For each `recipient`, read `row` in file order from [risk sets](results/risk_sets.tsv) where `case` equals that recipient and `kind=control`. The lists agree, with 404 control appearances.
+2. In [credit changes](results/credit_changes.tsv), filter to `any_C_1` (22 rows). Join on `tag`, `recipient`, `entry`, `k` and `elapsed_ms` exactly as printed. Keep the 13 unique matches. Check `prior_controls` and `prior_score` against the original `controls` and `difference`. The recipient’s `measure` also agrees.
+3. Compare sets of controls, ignoring order. Four differ. Besides the two short lists, recipients 610 and 1934 each started with five controls. For 610 the difference went from 24.18594 to 21.34760 ms. These are selected rows from a change table, not a population rate.
+
+For a new match, retain the source version, stable row and mark IDs, scene boundaries, roles, times and competing starts, or a way to reconstruct them. Compare membership before scores. For a check on the original pairs, keep those pairs fixed instead. The edit tests sensitivity, not which voice made a click. It does not revise the original delay test.
+
 ## Why May looks different
 
 [The transfer plan](transfer-plan.md) uses 17 May 2018 files with suitable role labels from [S04](sources.md#other-caribbean-recordings). Thirteen wearer cases qualify, twelve have controls, all twelve on one day. Row keys here are 10,000 times the one-based file index in the sorted list plus the spreadsheet row. The twelve differences include seven positive, five zero and none negative. The mean is **+24.83 ms**. There is only one date group, so there is no estimate of between-date uncertainty.

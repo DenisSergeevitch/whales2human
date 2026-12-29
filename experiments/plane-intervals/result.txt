@@ -1,0 +1,24 @@
+case panel | quick no extra lost unknown witness false_no
+primary side | 0 0 0 0 0 244 0
+primary surface | 0 0 0 0 0 244 0
+primary parallel | 172 176 4 0 0 68 0
+primary separate | 210 221 11 0 0 23 0
+reversed side | 0 0 0 0 0 244 0
+reversed surface | 0 0 0 0 0 244 0
+reversed parallel | 163 176 13 0 0 68 0
+reversed separate | 213 223 10 0 0 21 0
+equal side | 0 0 0 0 0 244 0
+equal surface | 0 0 0 0 0 244 0
+equal parallel | 126 133 7 0 0 111 0
+equal separate | 151 174 23 0 0 70 0
+review replicated True
+unequal side | 0 0 0 0 0 244 0
+unequal surface | 0 0 0 0 0 244 0
+unequal parallel | 116 131 15 0 0 113 0
+unequal separate | 145 169 24 0 0 75 0
+unsafe side | 244 244 0 0 0 0 244
+unsafe surface | 244 244 0 0 0 0 244
+unsafe parallel | 244 244 0 0 0 0 34
+unsafe separate | 244 244 0 0 0 0 0
+witnesses verified 2501
+primary passed True

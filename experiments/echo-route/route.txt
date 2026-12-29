@@ -1,0 +1,31 @@
+encounters 73 moments 1971 pieces 20882 selected-window pieces 1791
+raw +0.115424590 positive zero negative 46 3 24
+calendar 59 largest 3 delete range +0.104548221 +0.123634861
+deployment 16 largest 10 delete range +0.105158520 +0.130398638
+half duration s 30 band ms 14
+positive pieces 3664 in one maximizing selection 2499
+remainder -0.131515370 positive zero negative 8 4 61
+calendar 59 largest 3 delete range -0.136258881 -0.121037845
+deployment 16 largest 10 delete range -0.139683652 -0.115457544
+renormalized, selected window only -0.059718090 positive zero negative 28 3 42
+calendar 59 largest 3 delete range -0.071290886 -0.049942362
+deployment 16 largest 10 delete range -0.076032976 -0.040883831
+finite candidate bounds 138522
+predecessor ms/s 1079/4625 speed m/s 1564550/9251079 remainder +0.000929668
+first erasure ms/s 7/30 speed m/s 10150/60007 remainder -0.001197937
+half duration s 30 band ms 0
+positive pieces 3664 in one maximizing selection 1381
+remainder -0.013549582 positive zero negative 28 3 42
+calendar 59 largest 3 delete range -0.023061206 -0.003418153
+deployment 16 largest 10 delete range -0.023830599 +0.000533294
+renormalized, selected window only +0.050505140 positive zero negative 35 3 35
+calendar 59 largest 3 delete range +0.038975127 +0.060530780
+deployment 16 largest 10 delete range +0.037638040 +0.063945376
+half duration s 0 band ms 14
+positive pieces 3664 in one maximizing selection 2940
+remainder -0.164315412 positive zero negative 2 5 66
+calendar 59 largest 3 delete range -0.168153094 -0.153541137
+deployment 16 largest 10 delete range -0.171122264 -0.150227473
+renormalized, selected window only -0.109195142 positive zero negative 23 3 47
+calendar 59 largest 3 delete range -0.119371785 -0.098700457
+deployment 16 largest 10 delete range -0.126697066 -0.090398951

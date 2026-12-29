@@ -1,0 +1,5 @@
+all 11 dates agree 57 14 16 5 4 8 7 0 7 11 5 5
+fs and starts with full support [(10.0, 11)]
+published ratio 0.87879 [0.55422, 1.39343]
+ten seconds ratio 0.65217 [0.22396, 1.89916]
+sensor samples ratio 1.00000 [0.26614, 3.75747]

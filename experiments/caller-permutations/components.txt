@@ -1,0 +1,6 @@
+S19A components times 10^6 564544 668688
+training 551839 745056
+S19A shared 10 455 gain lower times 10^9 391186
+S01 components times 10^6 431117 637280
+training 403011 647863
+S01 shared 49 1979 gain lower times 10^9 -14553026

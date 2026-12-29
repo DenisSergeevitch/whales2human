@@ -84,6 +84,22 @@ The 078 pair again lacks early calibration for 078b. The later patterns picked 2
 
 Finally, applying the order comparison back to those 3,069 blocks **after scoring** gave 66.84% against 49.86% shifted on the listing tag, but only 51.20% against 50.65% on its companion. This asks whether the companion shows the same kind of trace as at its own marks on these clocks. A different response or delay could escape it.
 
+### Matched rhythms on two tags
+
+A reversal can change how a train speeds up. What if both candidates
+have the same average pace in each third? In [#4269](https://github.com/DenisSergeevitch/whales2human/pull/4269)
+@ivanbaluta [exchanged rhythms](../experiments/paired-rhythm/README.md)
+between 1,407 pairs of trains on the same four dates. The listing
+tag picked the original 64.83% of the time against 49.45% shifted.
+The companion gave 50.92% against 50.98%. The difference in gains
+favoured the listing tag on all four dates.
+
+Would this help us pick the listing tag? Using the original train
+alone gave 67.91% on these same blocks. Subtracting the substitute's
+score gave **60.51%**. It fixed 304 mistakes and made 508 new ones.
+These are list entries. The [caller question](../theories/current/click-maker.md#can-a-sensor-trace-check-the-names)
+remains open.
+
 ## Can we tell which tag listed each click?
 
 We mixed the two lists **before** choosing 30-second windows. Both accelerometers learned from the same mixture on the opposite half of the recording. The algorithm then split the marks into two streams using their rhythm and how closely each mark fitted each sensor. We hid the labels until scoring. On the [same five dates](../experiments/click-imprint/mixed.md), all with enough calibration for this test, it recovered the list with **61.86% accuracy against 49.72%** when we shifted both sensors. That is 85,867 points from 138,523 marks in 1,327 windows, with half credit for simultaneous marks and rates averaged over dates.

@@ -53,15 +53,17 @@ Our measure of likeness multiplies two scores. It grows when both whales are far
 
 Made after the score and before the review, 95% intervals, root n, all three seasons where nothing else is said ([output](../experiments/moves-together/company-after.txt)).
 
-- **One whale heard twice, for the depth?** A whale that turned back would count as a pair on opposite ways, and nine in ten of these pairs come from two recordings. Pairs that are two whales for certain are few ([output](../experiments/moves-together/company-depth.txt), test seasons, ranges as first scored):
+- **One whale heard twice, for the depth?** A whale that turned back would count as a pair on opposite ways, and nine in ten of these pairs come from two recordings. Few pairs passed our original checks for two whales ([output](../experiments/moves-together/company-depth.txt), test seasons, ranges as first scored):
 
   | Depth on opposite ways, 95% | All days | Without 10 and 11 September 2018 |
   | --- | --- | --- |
   | All pairs | +0.55 (+0.22 to +0.88), 512 pairs on 28 days | +0.33 (+0.10 to +0.63), 216 on 25 |
   | One recording | **+0.93 (+0.12 to +1.46)**, 49 on 8 | +0.33 (+0.03 to +1.01), 16 on 6 |
-  | Too far apart to be one | +1.37 (-0.11 to +2.25), 51 on 6 | +0.46 (-0.38 to +2.37), 10 on 4 |
+  | Old distance rule at 2 m/s | +1.37 (-0.11 to +2.25), 51 on 6 | +0.46 (-0.38 to +2.37), 10 on 4 |
 
-  So one whale that turned back does not make it, but the certain pairs are few and come mostly from two days. With the right range the numbers are nearly the same.
+  **Check at the two ends of the tracks, 28 December 2026 · @rocketmandrey · [#4491](https://github.com/DenisSergeevitch/whales2human/pull/4491).** The old rule used the time between file starts and could count a returning whale twice. Across three corrected seasons, [13 pairs on seven dates](../experiments/opposite-ends/) could be linked and passed [T-3834’s end-to-start check](../experiments/two-ends/README.md). Their depth score was +1.46 (+0.22 to +2.44). Eight pairs came from 10–11 September 2018. Leaving those days out gives +0.28 (+0.14 to +0.49) on just five pairs, too few to carry the result. In 810 of 977 pairs at least one track lacked a reliable match.
+
+  The main support comes from T-3834’s own list, which needs no matching across tables. Depth scores were +0.54 (+0.21 to +0.92) on 91 pairs and **+0.47 (+0.13 to +0.97) on 50 pairs across 14 dates** without those two days. This list includes the linked pairs. Even the new rule can mistake one whale for two.
 - **One whale heard twice, for the pace?** It would swim the same way and click the same. In one recording there are two whales for certain, and the difference in pace is as large, **+0.23 (+0.01 to +0.53)**, 238 and 82 pairs. Counting whales that move slowly too, it is +0.12 (-0.02 to +0.30).
 - **An error in depth that goes with the place?** Less the usual depth at the same bearing and range, opposite ways still give +0.44 (+0.16 to +0.72).
 - **One side of the recorder?** Whales on two sides that swim opposite ways share a depth, +0.73 (+0.19 to +1.35, test seasons).

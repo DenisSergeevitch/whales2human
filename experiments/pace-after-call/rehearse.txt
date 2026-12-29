@@ -1,0 +1,20 @@
+The count at the places without a call, 15 s against 15 s. A mean of nought is right for both lines.
+  as it was: -0.2% +- 0.3, 170 calls, spread 0.040; of 357 listeners lost 24%, beyond the cut 34% | without rows: +0.4% +- 0.7, 271 calls
+  time turned round: +0.4% +- 0.3, 157 calls, spread 0.039; of 351 listeners lost 24%, beyond the cut 35% | without rows: -0.6% +- 0.7, 271 calls
+  as it was, but calls that follow leave no mark there: -0.2% +- 0.3, 170 calls, spread 0.040; of 357 listeners lost 24%, beyond the cut 33% | without rows: +0.4% +- 0.7, 271 calls
+Every click moved by .1 s at random, so that nobody keeps a beat: 12% as many listeners are followed. So many may be false.
+1 strange call planted behind, 6 lots: the mean moves by -0.03 +- 0.02 | without rows -0.8 +- 0.1
+3 strange calls planted behind, 6 lots: the mean moves by +0.01 +- 0.03 | without rows -1.0 +- 0.1
+6 strange calls planted behind, 6 lots: the mean moves by -0.10 +- 0.05 | without rows -1.5 +- 0.3
+A whale planted at the 280 places, twice, one of 257 real rows of other encounters: found 81%, followed 75%
+  going on evenly: reads -0.00 +- 0.17
+  slower by 1% behind the place: reads +0.66 +- 0.11, and +0.58 in the count, if 12% of the rows are false
+  slower by 1.5% behind the place: reads +1.07 +- 0.11, and +0.94 in the count, if 12% of the rows are false
+  slower by 3% behind the place: reads +1.96 +- 0.13, and +1.72 in the count, if 12% of the rows are false
+  slower by 6% behind the place: reads +3.71 +- 0.16, and +3.27 in the count, if 12% of the rows are false
+Made-up studies, 4,000 each: the 198 calls with a listener, 15% of them without a change as here; changes drawn from the places without a call, that of a call and that of the place before it linked by -.5 as neighbours are; all three tests, the clicks struck as rule 8a says
+  no effect: "no slowing shown" 98.9%, "slower after a call, and more than before it" 1.0%, "slower after a call, but not shown to be more than before it" 0.1%; ruled out: 1.5% in 87%, 3% in 100%; clicks struck at the places in 22%
+  1% slower: "no slowing shown" 65.0%, "slower after a call, and more than before it" 24.2%, "slower after a call, but not shown to be more than before it" 10.8%; ruled out: 1.5% in 21%, 3% in 97%; clicks struck at the places in 23%
+  1.5% slower: "no slowing shown" 20.6%, "slower after a call, and more than before it" 56.9%, "slower after a call, but not shown to be more than before it" 22.5%; ruled out: 1.5% in 2%, 3% in 75%; clicks struck at the places in 24%
+  3% slower: "no slowing shown" 0.1%, "slower after a call, and more than before it" 96.6%, "slower after a call, but not shown to be more than before it" 3.4%; ruled out: 1.5% in 0%, 3% in 3%; clicks struck at the places in 24%
+  6% slower: "slower after a call, and more than before it" 100.0%; ruled out: 1.5% in 0%, 3% in 0%; clicks struck at the places in 24%

@@ -93,6 +93,8 @@ Our rule asked for all 24 of the right column, and 23 pass ([output](../experime
 
 **Recordings with one whale each, added together.** @GusevV1987 [asked](https://github.com/DenisSergeevitch/whales2human/pull/2564#issuecomment-8062801554) whether such false company looks fast. Joined alone they gave +0.25% (-0.03 to 0.53) there, and -0.3 to +0.2% in our own four draws with even tracks ([output](../experiments/crowd-pace/known/asked.txt)), so this alone does not make the slope. Their planned number, with single recordings mixed into real company, was -2.25%, but as they showed, it cannot tell the two apart.
 
+**Does a louder companion hide slow tracks?** In [the same mixtures at Blake Escarpment](../experiments/neighbour-level/README.md), @ormeilu ([#4367](https://github.com/DenisSergeevitch/whales2human/pull/4367)) found 20 quiet slow tracks 55.4% of the time with a louder companion and 64.4% with a fainter one. After the background comparison the difference was −16.8 percentage points (−64.3 to +30.6). No second recorder covered those 20 targets. This leaves the question open.
+
 **What the seas say about uneven tracks.** With 15% more clicks missed and most unheard whales close to a heard one, 8, 11, 16, 18, 19 and 19% of the tracks are not even when one to six whales are heard. The real shares are 8, 11, 15, 21, 18 and 27%. So close neighbours can explain most of them, and that sea has a slope of only -0.1%. We noticed this after the score.
 
 **What stays open:**

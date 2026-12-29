@@ -1,0 +1,56 @@
+   H14 label 2013-02-24 19 h, table 2013-01-01 16 h (H14): of 27 clicks 27 at the time of the label, 4 at that of the table
+   H30 label 2019-08-15 12 h, table 2016-07-20 15 h (H23): of 88 clicks 65 at the time of the label, 3 at that of the table
+   H29 label 2018-11-23 19 h, table 2018-07-30 18 h (H28): of 63 clicks 50 at the time of the label, 5 at that of the table
+   H16 label 2013-11-12 01 h, table 2013-09-15 02 h (H15): of 72 clicks 32 at the time of the label, 3 at that of the table
+   H30 label 2019-09-27 17 h, table 2016-09-01 20 h (H23): of 37 clicks 31 at the time of the label, 2 at that of the table
+   H30 label 2019-09-10 09 h, table 2016-08-15 12 h (H23): of 28 clicks 26 at the time of the label, 2 at that of the table
+   H30 label 2019-09-10 10 h, table 2016-08-15 13 h (H23): of 9 clicks 8 at the time of the label, 0 at that of the table
+   H30 label 2019-08-10 13 h, table 2016-07-15 16 h (H23): of 16 clicks 16 at the time of the label, 0 at that of the table
+   H29 label 2018-12-13 11 h, table 2018-08-19 10 h (H28): of 23 clicks 19 at the time of the label, 1 at that of the table
+   H22 label 2016-02-12 10 h, table 2018-06-24 08 h (H28): of 31 clicks 27 at the time of the label, 1 at that of the table
+false killer whale: of 394 clicks 301 (76%) at the time of the label, 21 (5%) at that of the table. More at the label in 10 of 10 hours
+   H26 label 2017-09-21 09 h, table 2017-07-12 12 h (H26): of 27 clicks 22 at the time of the label, 1 at that of the table
+   H29 label 2018-11-27 07 h, table 2018-02-17 13 h (H27): of 340 clicks 298 at the time of the label, 21 at that of the table
+   H30 label 2019-08-23 10 h, table 2019-06-13 13 h (H30): of 117 clicks 104 at the time of the label, 6 at that of the table
+   H30 label 2019-08-01 08 h, table 2019-05-22 11 h (H30): of 29 clicks 28 at the time of the label, 2 at that of the table
+   H26 label 2017-10-24 07 h, table 2017-08-14 10 h (H26): of 269 clicks 256 at the time of the label, 16 at that of the table
+   H30 label 2019-07-11 10 h, table 2019-05-01 13 h (H30): of 28 clicks 27 at the time of the label, 3 at that of the table
+   H30 label 2019-05-23 08 h, table 2019-03-10 11 h (H29): of 47 clicks 8 at the time of the label, 3 at that of the table
+   H30 label 2019-04-09 09 h, table 2019-01-25 12 h (H29): of 63 clicks 61 at the time of the label, 3 at that of the table
+   H30 label 2019-07-23 03 h, table 2019-05-13 06 h (H30): of 160 clicks 110 at the time of the label, 8 at that of the table
+   H30 label 2019-06-01 06 h, table 2019-03-19 09 h (H29): of 83 clicks 27 at the time of the label, 5 at that of the table
+rough-toothed dolphin: of 1163 clicks 941 (81%) at the time of the label, 68 (6%) at that of the table. More at the label in 10 of 10 hours
+   H30 label 2019-04-11 15 h, table 2019-01-27 18 h (H29): of 15 clicks 10 at the time of the label, 0 at that of the table
+   H30 label 2019-06-29 14 h, table 2019-04-19 17 h (H30): of 15 clicks 11 at the time of the label, 1 at that of the table
+   H30 label 2019-07-02 15 h, table 2019-04-22 18 h (H30): of 29 clicks 29 at the time of the label, 2 at that of the table
+   H27 label 2018-02-19 15 h, table 2017-12-10 18 h (H27): of 282 clicks 241 at the time of the label, 20 at that of the table
+   H30 label 2019-07-17 11 h, table 2019-05-07 14 h (H30): of 158 clicks 7 at the time of the label, 8 at that of the table
+   H30 label 2019-08-18 15 h, table 2019-06-08 18 h (H30): of 14 clicks 14 at the time of the label, 0 at that of the table
+   H30 label 2019-05-20 10 h, table 2019-03-07 13 h (H29): of 24 clicks 22 at the time of the label, 1 at that of the table
+   H30 label 2019-08-23 07 h, table 2019-06-13 10 h (H30): of 16 clicks 11 at the time of the label, 1 at that of the table
+   H27 label 2018-01-01 08 h, table 2017-10-21 13 h (H26): of 272 clicks 235 at the time of the label, 18 at that of the table
+   H30 label 2019-05-08 11 h, table 2019-02-23 14 h (H29): of 96 clicks 42 at the time of the label, 3 at that of the table
+bottlenose dolphin and melon-headed whale: of 921 clicks 622 (68%) at the time of the label, 54 (6%) at that of the table. More at the label in 9 of 10 hours
+   H22 label 2016-02-20 23 h, table 2015-11-13 02 h (H22): of 16 clicks 16 at the time of the label, 2 at that of the table
+   H26 label 2017-07-12 15 h, table 2016-02-20 06 h (H22): of 15 clicks 14 at the time of the label, 2 at that of the table
+   H13 label 2012-06-07 12 h, table 2008-07-21 12 h (H03): of 14 clicks 9 at the time of the label, 1 at that of the table
+   H15 label 2013-09-28 22 h, table 2013-06-21 01 h (H15): of 10 clicks 10 at the time of the label, 0 at that of the table
+   H22 label 2015-11-11 19 h, table 2018-08-16 17 h (H28): of 12 clicks 12 at the time of the label, 1 at that of the table
+   H22 label 2016-02-21 19 h, table 2015-11-13 22 h (H22): of 9 clicks 9 at the time of the label, 0 at that of the table
+   H23 label 2016-07-06 17 h, table 2015-12-12 21 h (H22): of 9 clicks 9 at the time of the label, 1 at that of the table
+   H29 label 2019-03-10 22 h, table 2018-02-21 07 h (H27): of 13 clicks 9 at the time of the label, 1 at that of the table
+   H26 label 2017-07-27 15 h, table 2016-03-06 06 h (H22): of 35 clicks 31 at the time of the label, 3 at that of the table
+   H29 label 2019-03-04 21 h, table 2018-02-15 06 h (H27): of 9 clicks 9 at the time of the label, 0 at that of the table
+goose-beaked whale: of 142 clicks 128 (90%) at the time of the label, 11 (8%) at that of the table. More at the label in 10 of 10 hours
+   H27 label 2018-03-20 08 h, table 2018-01-08 11 h (H27): of 57 clicks 54 at the time of the label, 3 at that of the table
+   H27 label 2017-11-16 15 h, table 2017-09-05 20 h (H26): of 149 clicks 82 at the time of the label, 5 at that of the table
+   H27 label 2018-03-20 03 h, table 2018-01-08 06 h (H27): of 14 clicks 13 at the time of the label, 0 at that of the table
+   H27 label 2018-04-13 16 h, table 2018-02-01 19 h (H27): of 19 clicks 19 at the time of the label, 0 at that of the table
+   H29 label 2018-12-01 14 h, table 2018-02-21 20 h (H27): of 19 clicks 19 at the time of the label, 1 at that of the table
+   H29 label 2018-12-26 18 h, table 2018-03-19 00 h (H27): of 70 clicks 66 at the time of the label, 3 at that of the table
+   H27 label 2018-03-21 20 h, table 2018-01-09 23 h (H27): of 13 clicks 13 at the time of the label, 0 at that of the table
+   H29 label 2018-12-26 02 h, table 2018-03-18 08 h (H27): of 103 clicks 88 at the time of the label, 6 at that of the table
+   H27 label 2017-12-07 06 h, table 2017-09-26 11 h (H26): of 28 clicks 28 at the time of the label, 2 at that of the table
+   H27 label 2018-03-09 04 h, table 2017-12-28 07 h (H27): of 91 clicks 63 at the time of the label, 6 at that of the table
+Kogia: of 563 clicks 445 (79%) at the time of the label, 26 (5%) at that of the table. More at the label in 10 of 10 hours
+all: of 3183 clicks 2437 (77%) at the time of the label, 180 (6%) at that of the table

@@ -1,0 +1,28 @@
+test_windows.csv rounded fits 6 maximum residual (m) 0.017742355
+all
+selected windows files 6 4
+parent windows files 6 4
+alternative windows files 6 4
+both windows files 6 4
+range span min max (m) 6765.762895 13662.417467
+depth span min max (m) 719.959910 1647.816669
+unique_bottom_zone
+selected windows files 0 0
+parent windows files 0 0
+alternative windows files 0 0
+both windows files 0 0
+test_windows_wave2.csv rounded fits 15 maximum residual (m) 0.133862947
+all
+selected windows files 15 10
+parent windows files 14 9
+alternative windows files 10 8
+both windows files 10 8
+range span min max (m) 3674.553388 14328.377496
+depth span min max (m) 1272.159961 1898.774206
+unique_bottom_zone
+selected windows files 3 3
+parent windows files 2 2
+alternative windows files 2 2
+both windows files 2 2
+range span min max (m) 3674.553388 3794.485277
+depth span min max (m) 1557.495701 1863.999890

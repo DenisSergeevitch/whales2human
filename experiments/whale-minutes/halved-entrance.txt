@@ -1,0 +1,32 @@
+Entrance of the Gulf of Maine, 103 weeks of three recorders. Fast: 0.40 to 0.60 s, slow: 0.80 to 1.20. Share of the fast ones among both
+Of 3996 fast tracks both halves count in 750, one in 302, none in 2944. 90 of the 1802 halves that count are in another class of loudness than the whole
+all
+   as found, `loud` up to 18 dB: 95% (93% to 96%), 2947 fast, 171 slow
+   as found, `loud` 18 to 22 dB: 80% (75% to 85%), 496 fast, 121 slow
+   as found, `loud` over 22 dB: 37% (25% to 51%), 39 fast, 66 slow
+   as found, faint less loud: +57% (+44% to +70%)
+   only what passes with half of its clicks, `loud` up to 18 dB: 79% (74% to 83%), 639 fast, 171 slow
+   only what passes with half of its clicks, `loud` 18 to 22 dB: 66% (59% to 73%), 237 fast, 121 slow
+   only what passes with half of its clicks, `loud` over 22 dB: 27% (17% to 41%), 25 fast, 66 slow
+   only what passes with half of its clicks, faint less loud: +51% (+38% to +61%). By the plan: the faint ones are still fast more often, and the difference that is left is NOT SHOWN to be small
+   so much smaller than as found: 6.0% (-0.1% to +13.3%)
+no other whale within 20 degrees, no vote
+   as found, `loud` up to 18 dB: 95% (93% to 96%), 2117 fast, 121 slow
+   as found, `loud` 18 to 22 dB: 78% (73% to 83%), 325 fast, 90 slow
+   as found, `loud` over 22 dB: 38% (26% to 53%), 28 fast, 45 slow
+   as found, faint less loud: +56% (+42% to +69%)
+   only what passes with half of its clicks, `loud` up to 18 dB: 78% (73% to 83%), 437.5 fast, 121 slow
+   only what passes with half of its clicks, `loud` 18 to 22 dB: 64% (57% to 71%), 158.5 fast, 90 slow
+   only what passes with half of its clicks, `loud` over 22 dB: 29% (18% to 43%), 18.5 fast, 45 slow
+   only what passes with half of its clicks, faint less loud: +49% (+35% to +61%)
+   so much smaller than as found: 7.0% (+0.2% to +14.4%)
+another whale within 20 degrees, no vote
+   as found, `loud` up to 18 dB: 94% (92% to 96%), 830 fast, 50 slow
+   as found, `loud` 18 to 22 dB: 85% (76% to 92%), 171 fast, 31 slow
+   as found, `loud` over 22 dB: 34% (13% to 64%), 11 fast, 21 slow
+   as found, faint less loud: +60% (+31% to +81%)
+   only what passes with half of its clicks, `loud` up to 18 dB: 80% (72% to 86%), 201.5 fast, 50 slow
+   only what passes with half of its clicks, `loud` 18 to 22 dB: 72% (59% to 84%), 78.5 fast, 31 slow
+   only what passes with half of its clicks, `loud` over 22 dB: 24% (9% to 53%), 6.5 fast, 21 slow
+   only what passes with half of its clicks, faint less loud: +56% (+28% to +70%)
+   so much smaller than as found: 3.5% (-10.1% to +21.0%)

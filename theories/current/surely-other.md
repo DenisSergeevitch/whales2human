@@ -1,6 +1,6 @@
 # T-2671 · Is the "other" whale only the same whale, read wrongly? Undecided, and the seasons disagree
 
-At the entrance of the Gulf of Maine an earlier whale foretells the pace of clicks of a later, different one a little: +0.30 (0.15 to 0.43), where 1 is a perfect forecast. We tried to explain this away: perhaps the two are one whale, read as two. **We can neither refute the link nor clear it of this doubt.**
+At the entrance of the Gulf of Maine an earlier whale foretells the pace of clicks of a later, different one a little: +0.30 (0.15 to 0.43). This slope leaves the size of prediction errors unknown. We tried to explain this away: perhaps the two are one whale, read as two. **We can neither refute the link nor clear it of this doubt.**
 
 - **By our plan the answer is "undecided".** How much of the +0.30 misread whales make we cannot say. The lower estimate of our plan has no footing, because our test and the way the whales were tracked get in each other's way ([below](#the-tracker-gets-in-the-way)). By the upper one it is +0.12, up to +0.17, and +0.14, up to +0.19, with a stricter anchor, which pushes it up by its own rule.
 - **Where the other whale was heard as well, the link is clear only in 2022,** the season in which the rule was developed: +0.42. In 2023 it is +0.02, in 2024 +0.49, both on too few pairs to be sure. Over all it is +0.37 (0.14 to 0.57), and two thirds of these pairs come from 2022.
@@ -8,9 +8,14 @@ At the entrance of the Gulf of Maine an earlier whale foretells the pace of clic
 
 Owner @solucas1, with Claude Code agents. [#2671](https://github.com/DenisSergeevitch/whales2human/pull/2671). This is an audit of [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310) and [#2311](https://github.com/DenisSergeevitch/whales2human/pull/2311) by @abarsegov, on their tables. Same recordings, no new whales. A separate agent (Fable 5.2) recounted the main numbers with its own program from the plan and corrected this page before it was published. [Plan](../../experiments/surely-other/plan.md), its second version in 7e2f7014b before the score. The commit with the results follows 1 min 48 s later and already holds this page, so the commits cannot prove the order. It is our statement. [Program](../../experiments/surely-other/other.py), [output](../../experiments/surely-other/score.txt).
 
+[Interpretation check, 28 December 2026](../../experiments/pace-slope-check/README.md).
+A slope of one would give a one-for-one change in fitted pace on
+the centred log scale. Individual predictions could still miss.
+The original estimates and identity caveat stand.
+
 ## The doubt
 
-A click of a sperm whale is a series of pulses. Their spacing grows with the body, so #2310 takes two spacings for two whales. By that rule another whale's pace 12 to 90 minutes earlier foretells a whale's pace by itself, +0.30 where 1 is a perfect forecast. Its own earlier pace gives +0.68, and beside it no gain from the other whale is seen (a share up to about 0.15 stays possible, says #2310). We do not question that.
+A click of a sperm whale is a series of pulses. Their spacing grows with the body, so #2310 takes two spacings for two whales. By that rule another whale's pace 12 to 90 minutes earlier foretells a whale's pace by itself, +0.30 as a fitted slope. Its own earlier pace gives +0.68, and beside it no gain from the other whale is seen (a share up to about 0.15 stays possible, says #2310). We do not question that.
 
 But a whale might show one spacing from the front and another from the side. Then one whale that turned would count as two, and its own steady pace would look like a link between whales. Both pages name this doubt and leave it open. Since then @abarsegov has tested it within one track ([below](#a-test-by-the-author-of-2310-one-track-cut-in-two)). The closest checks: reading a track from every other click gives the same spacing in 99.8% (#2310, which says that this does not test a turned whale), and inside the Gulf surely different whales of one recording share a course (#2311). That is about course and not pace.
 

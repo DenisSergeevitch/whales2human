@@ -1,0 +1,5 @@
+dive cycles laid on 118 tags. Summed difference in the numbers of clicks: 0.6% of all in the middle, 5.7% at most
+905 min of such moments on 12 of 23 tags
+now above 2 m 40%, above 15 m 78%, deeper than 50 m 7%
+came above 2 m at least once in the 30 min: 100%. Part of the 30 min above 2 m: middle 38%, one in ten under 25%. Above 15 m: middle 90%
+tag by tag, minutes of such moments and the middle part of the 30 min above 2 m: sw14_106b 122 (57%), sw14_114a 62 (50%), sw14_119b 9 (48%), sw15_061b 5 (56%), sw15_061c 3 (55%), sw15_085a 152 (43%), sw15_090a 129 (32%), sw15_090b 130 (33%), sw15_090c 109 (41%), sw15_091a 0 (52%), sw15_100a 40 (26%), sw15_100b 145 (26%)

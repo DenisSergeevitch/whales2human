@@ -93,7 +93,7 @@ Scales differ from page to page, so compare numbers only within a row. A single 
 ## What would settle it
 
 - **Two groups that meet and part, with positions every hour.** Alike from the first hour speaks for the place. A likeness that grows after they meet, and stays when they move on, speaks for company. So far there are 13 meetings of whales "mostly apart", and one meeting holds 38 of the 66 steps ([T-2496](passing-strangers.md)).
-- **The prey under both whales,** by echo sounder, on the same dives. I found no page that has it.
+- **The prey under both whales,** by echo sounder, on the same dives. At three ADEON sites [none of 894 paired pace histories](../../experiments/layer-footprint/README.md) fit the nominal beam by their minute directions, even with continuous sampling.
 - **Sound and position on both tags,** in the hour in which both turn ([T-1929](shared-turn.md)). By the next hour it is too late.
 - **Whales 5 to 30 km apart at the same hour.** For the click pace there is one test at 10 km in the Gulf of Mexico: +0.16, undecided by its plan ([ten km apart](ten-km.md)). It looks like less than at one place, clearly only within the first hour, but it rests on 9 runs of dates and two unlike recorders. A new season with recorders of one kind would help.
 

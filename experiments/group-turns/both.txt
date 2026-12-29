@@ -1,0 +1,38 @@
+net way, known: 87 encounters, +0.134 after the call, +0.007 after other moments, z = 5.9, p = 0
+net way, new: 73 encounters, +0.109 after the call, -0.007 after other moments, z = 4.7, p = 0
+net way, together: 160 encounters, +0.122 after the call, +0.001 after other moments, z = 7.5, p = 0
+  new less known: -0.011, 95% limits -0.093 to +0.072
+beyond what the past foretells, known: 87 encounters, +0.132 after the call, +0.000 after other moments, z = 6.7, p = 0
+beyond what the past foretells, new: 73 encounters, +0.100 after the call, -0.003 after other moments, z = 4.5, p = 0
+beyond what the past foretells, together: 160 encounters, +0.117 after the call, -0.002 after other moments, z = 7.9, p = 0
+  new less known: -0.029, 95% limits -0.110 to +0.053
+without the longest sinking line, known: 87 encounters, +0.034 after the call, -0.063 after other moments, z = 4.8, p = 0
+without the longest sinking line, new: 73 encounters, -0.030 after the call, -0.068 after other moments, z = 1.7, p = 0.048
+without the longest sinking line, together: 160 encounters, +0.005 after the call, -0.065 after other moments, z = 4.6, p = 0
+  new less known: -0.058, 95% limits -0.126 to +0.011
+only steep lines, known: 87 encounters, +0.116 after the call, +0.020 after other moments, z = 6.5, p = 0
+only steep lines, new: 73 encounters, +0.110 after the call, +0.018 after other moments, z = 5.5, p = 0
+only steep lines, together: 160 encounters, +0.113 after the call, +0.019 after other moments, z = 8.5, p = 0
+  new less known: -0.004, 95% limits -0.068 to +0.061
+whales that leave the surface, known: 87 encounters, +0.172 after the call, +0.063 after other moments, z = 4.0, p = 0.00047
+whales that leave the surface, new: 73 encounters, +0.205 after the call, +0.086 after other moments, z = 3.3, p = 0.0031
+whales that leave the surface, together: 160 encounters, +0.188 after the call, +0.074 after other moments, z = 5.1, p = 1e-05
+  new less known: +0.009, 95% limits -0.121 to +0.144
+
+whales that leave in the quarter hour after the moment, and those of them beyond the first, who may be the caller (T-2886 counted so)
+  25 seen, 13.7 at other moments | all, known: 87 encounters, +0.287 after the call, +0.157 after other moments, z = 3.1, p = 0.0026
+  33 seen, 15.7 at other moments | all, new: 73 encounters, +0.452 after the call, +0.215 after other moments, z = 4.1, p = 0.00011
+  58 seen, 29.3 at other moments | all, together: 160 encounters, +0.362 after the call, +0.183 after other moments, z = 5.2, p = 0
+  6 seen, 2.2 at other moments | beyond the first, known: 87 encounters, +0.069 after the call, +0.025 after other moments, z = 2.4, p = 0.029
+  11 seen, 3.2 at other moments | beyond the first, new: 73 encounters, +0.151 after the call, +0.044 after other moments, z = 3.6, p = 0.0023
+  17 seen, 5.3 at other moments | beyond the first, together: 160 encounters, +0.106 after the call, +0.033 after other moments, z = 4.3, p = 0.00014
+  19 seen, 11.5 at other moments | encounters with one or more, known: 87 encounters, +0.218 after the call, +0.132 after other moments, z = 2.7, p = 0.0087
+  22 seen, 12.5 at other moments | encounters with one or more, new: 73 encounters, +0.301 after the call, +0.171 after other moments, z = 3.3, p = 0.0011
+  41 seen, 24.0 at other moments | encounters with one or more, together: 160 encounters, +0.256 after the call, +0.150 after other moments, z = 4.3, p = 3e-05
+
+new encounters whose day no known encounter shares (net way)
+dates are UTC, of the call itself and not of its file; the window of an encounter runs from 68 minutes before the call to 72 after it
+no known call of any recorder on the date of the call: 59 encounters, +0.107 after the call, -0.008 after other moments, z = 4.3, p = 1e-05
+no date shared by the windows of the two: 52 encounters, +0.112 after the call, -0.014 after other moments, z = 4.5, p = 1e-05
+no known encounter at the same recorder within 24 hours: 62 encounters, +0.098 after the call, -0.014 after other moments, z = 4.3, p = 1e-05
+the same, 72 hours: 48 encounters, +0.117 after the call, -0.002 after other moments, z = 4.0, p = 2e-05
