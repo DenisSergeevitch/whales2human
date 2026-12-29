@@ -24698,6 +24698,8 @@ Expect 22,370 FLAC and 639 WAV files, two files with the value 192 throughout, a
 
 [T-3626 · Does the steering test see a turn after the first click?](steering-onset/README.md) · [Plan](steering-onset/plan.md) · [Result](../theories/current/steering-onset.md). Replay eight derived tables. At 20% assignment expect 253 vs 108 positive intervals in 300 trials, 1,580 vs 625 detections with both criteria in 2,000 trials and 56 pairs with opposite changes at the same score. [Later fits](steering-onset/after-plan.md) give −0.002 on 195 pairs. [Matched targets](steering-onset/cross-plan.md) test the dependence on units.
 
+[T-3626 · Return to the earlier path](turn-return/README.md) · [Plan](turn-return/plan.md). Run `python3 -I experiments/turn-return/audit.py`. An imposed temporary approach reduced later drift in 145/195 fits against 0/195 when the offset persisted.
+
 [T-2038 · Can a simulated pause remove its own evidence?](slow-silence-selection/README.md#replay) · [Plan](slow-silence-selection/plan.md). Recheck the 30-click minimum in the shift simulation. Expect 905 detections per 1,000 trials before selection and 897 after. [Post-review replay](slow-silence-selection/marks.md#reproduce-the-review-check) with T-2986 individual marks gives 893 for a minute and 779 for silence to file end.
 
 [T-3831 · Moving the listener grid](listener-grid/README.md#replay) · [Plan](listener-grid/plan.md). Rerun the one-minute test on both peak tables, then check six selected recordings from sound. Expect −1.25 to −1.07 points across grid origins and a local sign change with a shift of 0.040291°.
