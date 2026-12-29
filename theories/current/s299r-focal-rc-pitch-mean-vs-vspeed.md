@@ -17,16 +17,17 @@ In deduplicated focal (`Focal == 'TRUE'`) pre-sonar `RC` trains in `S299R`, does
 ## Interpretation & Scope
 - `S299R` (`s299r_supplement.csv`, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`) is deduplicated on `(ind, sfromtot)` and cut strictly before each tag's first active sonar (`CAS`/`HPS`/`MPS`), restricting `P1` and `G2`–`G4` to `Focal == 'TRUE'` (`G1` includes all `Focal` rows as a sensitivity check).
 - Deployment dates (`ind[:-1]`) are the sampling units with exact two-sided sign-flip `p`.
-- No discovery or translation check changed. This is a single-whale sensor/vocal coupling measurement on a reused dataset with no listener-response claim.
+- No discovery or translation check changed. This is a deployment-date-level measurement (noting `sw16_134a` and `sw16_134b` share a deployment date) on a reused dataset with no listener-response claim.
 
 ## Strongest Limitation & Next Decisive Test
-- Reused `S299R` contains only 12 pre-sonar deployment dates and no synchronous recipient movement tracks, so within-whale kinematic/acoustic correlation cannot test inter-whale communication.
+- Reused `S299R` contains only 12 pre-sonar deployment dates and no synchronous recipient movement tracks, so deployment-date-level correlation cannot test inter-whale communication.
 - Next decisive test: test whether vocal state predicts an independently tagged nearby listener's next behavioral change after controlling for the listener's own pre-call trajectory.
 
 ## Reproduction
-- `score.py` uses NumPy; `check.py` is pure Python standard library (`CHECK_PASS max_diff=1.110e-16`).
+- `score.py` uses NumPy; `check.py` is pure Python standard library (`CHECK_PASS max_diff=1.110e-16).
 ```bash
+D=$(mktemp -d)
 python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/score.py --self-test
-python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/score.py --data-dir "$DATA_DIR" --json-out /tmp/s299r-focal-rc-pitch-mean-vs-vspeed.json
-python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/check.py --data-dir "$DATA_DIR" --json-in /tmp/s299r-focal-rc-pitch-mean-vs-vspeed.json
+python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/score.py --data-dir "$DATA_DIR" --json-out "$D/s299r-focal-rc-pitch-mean-vs-vspeed.json"
+python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/check.py --data-dir "$DATA_DIR" --json-in "$D/s299r-focal-rc-pitch-mean-vs-vspeed.json"
 ```
