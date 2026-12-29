@@ -41,8 +41,9 @@ def is_hit(r, s_key="score", o_key="off", spot=SPOT):
 def make_week_draws(W, rng, n_draws=BOOT_DRAWS):
     weeks = np.unique(W)
     by = [np.flatnonzero(W == w) for w in weeks]
-    draws = [np.concatenate([by[i] for i in rng.integers(len(by), size=len(by))]) for _ in range(n_draws)]
-    return weeks, by, draws
+    week_picks = [rng.integers(len(by), size=len(by)) for _ in range(n_draws)]
+    draws = [np.concatenate([by[i] for i in wp]) for wp in week_picks]
+    return weeks, by, draws, week_picks
 
 
 def boot_ci(fn, draws):
@@ -121,7 +122,7 @@ def analyze_recorder(rec_dir, recorder, ble384_dates):
         fn_arr[i] += 1.0
 
     rng = np.random.default_rng(SEED)
-    weeks, by, draws = make_week_draws(W, rng)
+    weeks, by, draws, week_picks = make_week_draws(W, rng)
     every = np.arange(n)
 
     def subset_stats(mask):
@@ -350,7 +351,7 @@ def analyze_recorder(rec_dir, recorder, ble384_dates):
         W_m = np.array([host_meta[h][1] for h in host_ids], int)
         noisy_m = np.array([host_meta[h][2] for h in host_ids], bool)
         rng_m = np.random.default_rng(SEED)
-        _, _, m_draws = make_week_draws(W_m, rng_m)
+        _, _, m_draws, _ = make_week_draws(W_m, rng_m)
         m_every = np.arange(len(host_ids))
 
         # Curve by delta and level
@@ -414,36 +415,73 @@ def analyze_recorder(rec_dir, recorder, ble384_dates):
                     lowo_range=(min(lowo_p), max(lowo_p)) if lowo_p else (float("nan"), float("nan")),
                 )
 
-        # Masking-adjusted true pre-clicking rate p_comp vs p_solo using interpolated A(nearest) at 5.8 dB
+        # Masking-adjusted pre-clicking rate p_comp vs p_solo using interpolated A(nearest) at 5.8 dB.
+        # Refit both A(delta) (angular_masking.csv.gz) and A_solo (planted.csv.gz no_other) jointly
+        # inside every weekly bootstrap draw using the exact same sampled weeks.
         deltas_arr = np.array([15.0, 20.0, 30.0, 60.0, 90.0])
         a58_curve = np.array([curve["5.8"][str(int(d))]["found_rate"] for d in deltas_arr])
         b0_curve = np.array([curve["none"][str(int(d))]["found_rate"] for d in deltas_arr])
         a58_solo = cal["5.8"]["no_other_rate"] if np.isfinite(cal["5.8"]["no_other_rate"]) else cal["5.8"]["rate"]
         b0_solo = cal["none"]["no_other_rate"] if np.isfinite(cal["none"]["no_other_rate"]) else cal["none"]["rate"]
 
+        # Precompute per-week hit/trial counts for joint weekly resampling of calibration
+        wk_to_idx = {int(w): idx for idx, w in enumerate(weeks)}
+        n_wks = len(weeks)
+        m58_hits_wk = np.zeros((n_wks, len(deltas_arr)), float)
+        m58_cnt_wk = np.zeros((n_wks, len(deltas_arr)), float)
+        for h_id in host_ids:
+            wi = wk_to_idx.get(int(host_meta[h_id][1]))
+            if wi is None:
+                continue
+            for di, delta in enumerate(MASK_DELTAS):
+                rec_m = by_host[h_id].get((delta, "5.8"))
+                if rec_m is not None:
+                    m58_hits_wk[wi, di] += int(rec_m["found"])
+                    m58_cnt_wk[wi, di] += 1.0
+
+        p58_hits_wk = np.zeros(n_wks, float)
+        p58_cnt_wk = np.zeros(n_wks, float)
+        p58_solo_rows = [r for r in P if r["level"] == "5.8" and float(r["loudest"]) == 0.0]
+        if not p58_solo_rows:
+            p58_solo_rows = [r for r in P if r["level"] == "5.8"]
+        for r in p58_solo_rows:
+            wi = wk_to_idx.get(int(week(r["recording"])))
+            if wi is not None:
+                p58_hits_wk[wi] += is_hit(r)
+                p58_cnt_wk[wi] += 1.0
+
+        def refit_cal(wp):
+            h_m = m58_hits_wk[wp].sum(axis=0)
+            c_m = m58_cnt_wk[wp].sum(axis=0)
+            a_c = np.where(c_m > 0, h_m / np.maximum(c_m, 1.0), a58_curve)
+            h_p = p58_hits_wk[wp].sum()
+            c_p = p58_cnt_wk[wp].sum()
+            a_s = float(h_p / c_p) if c_p > 0 else float(a58_solo)
+            return a_c, a_s
+
         # Expected effective sensitivity weighted across real comp beginnings' nearest-whale angles
         eff_A_comp = np.interp(np.clip(nearest, 15.0, 90.0), deltas_arr, a58_curve)
         eff_B_comp = np.interp(np.clip(nearest, 15.0, 90.0), deltas_arr, b0_curve)
 
-        def p_comp_adj_fn(d):
+        def p_comp_adj_fn(d, a_c=a58_curve):
             sub = d[m_comp[d]]
             if not len(sub):
                 return float("nan")
             f = got[sub].mean()
             b = nc1216[sub].sum() / max(nn1216[sub].sum(), 1)
-            a_eff = eff_A_comp[sub].mean()
+            a_eff = np.interp(np.clip(nearest[sub], 15.0, 90.0), deltas_arr, a_c).mean()
             return float((f - b) / max(a_eff - b, 1e-6))
 
-        def p_solo_adj_fn(d):
+        def p_solo_adj_fn(d, a_s=a58_solo):
             sub = d[m_solo[d]]
             if not len(sub):
                 return float("nan")
             f = got[sub].mean()
             b = nc1216[sub].sum() / max(nn1216[sub].sum(), 1)
-            return float((f - b) / max(a58_solo - b, 1e-6))
+            return float((f - b) / max(a_s - b, 1e-6))
 
         # Loudness-standardized masking-adjusted residual p_comp - p_solo
-        def p_lstd_diff_fn(d):
+        def p_lstd_diff_fn(d, a_c=a58_curve, a_s=a58_solo):
             diffs, wts = [], []
             for lo, hi in LOUD_BINS:
                 k1 = d[m_comp[d] & (loud[d] >= lo) & (loud[d] < hi)]
@@ -451,11 +489,24 @@ def analyze_recorder(rec_dir, recorder, ble384_dates):
                 if len(k1) and len(k0):
                     b1 = nc1216[k1].sum() / max(nn1216[k1].sum(), 1)
                     b0 = nc1216[k0].sum() / max(nn1216[k0].sum(), 1)
-                    p1 = (got[k1].mean() - b1) / max(eff_A_comp[k1].mean() - b1, 0.05)
-                    p0 = (got[k0].mean() - b0) / max(a58_solo - b0, 0.05)
+                    a1 = np.interp(np.clip(nearest[k1], 15.0, 90.0), deltas_arr, a_c).mean()
+                    p1 = (got[k1].mean() - b1) / max(a1 - b1, 0.05)
+                    p0 = (got[k0].mean() - b0) / max(a_s - b0, 0.05)
                     diffs.append(p1 - p0)
                     wts.append(len(k1))
             return float(np.average(diffs, weights=wts)) if wts else float("nan")
+
+        def joint_boot_ci(fn):
+            vals = []
+            for d, wp in zip(draws, week_picks):
+                a_c, a_s = refit_cal(wp)
+                vals.append(fn(d, a_c, a_s))
+            vals = np.array(vals, float)
+            vals = vals[np.isfinite(vals)]
+            if not len(vals):
+                return float("nan"), float("nan")
+            lo, hi = np.percentile(vals, (2.5, 97.5))
+            return float(lo), float(hi)
 
         # Also check 5.8 dB angular recovery by clicks_all_sides (<150 vs >=150) at delta=90 and delta=15
         c_arr = np.array([host_meta[h][3] for h in host_ids])
@@ -477,13 +528,17 @@ def analyze_recorder(rec_dir, recorder, ble384_dates):
             eff_A_comp_mean=float(eff_A_comp[m_comp].mean()) if m_comp.sum() else float("nan"),
             a58_solo=float(a58_solo),
             p_comp=p_comp_adj_fn(every),
-            p_comp_ci=boot_ci(p_comp_adj_fn, draws),
+            p_comp_ci=joint_boot_ci(lambda d, ac, as_: p_comp_adj_fn(d, ac)),
+            p_comp_ci_fixed_cal=boot_ci(p_comp_adj_fn, draws),
             p_solo=p_solo_adj_fn(every),
-            p_solo_ci=boot_ci(p_solo_adj_fn, draws),
+            p_solo_ci=joint_boot_ci(lambda d, ac, as_: p_solo_adj_fn(d, as_)),
+            p_solo_ci_fixed_cal=boot_ci(p_solo_adj_fn, draws),
             p_diff=p_comp_adj_fn(every) - p_solo_adj_fn(every),
-            p_diff_ci=boot_ci(lambda d: p_comp_adj_fn(d) - p_solo_adj_fn(d), draws),
+            p_diff_ci=joint_boot_ci(lambda d, ac, as_: p_comp_adj_fn(d, ac) - p_solo_adj_fn(d, as_)),
+            p_diff_ci_fixed_cal=boot_ci(lambda d: p_comp_adj_fn(d) - p_solo_adj_fn(d), draws),
             p_lstd_diff=p_lstd_diff_fn(every),
-            p_lstd_diff_ci=boot_ci(p_lstd_diff_fn, draws),
+            p_lstd_diff_ci=joint_boot_ci(lambda d, ac, as_: p_lstd_diff_fn(d, ac, as_)),
+            p_lstd_diff_ci_fixed_cal=boot_ci(p_lstd_diff_fn, draws),
         )
 
     res = dict(
@@ -568,11 +623,11 @@ def format_report(summary):
         lines.append(f"  Clean-host 5.8dB split: no_other={100*c['5.8']['no_other_rate']:.1f}% (n={c['5.8']['no_other_n']}), other_active={100*c['5.8']['other_active_rate']:.1f}% (n={c['5.8']['other_active_n']})")
         lines.append(f"All beginnings: raw={fmt_pct(s_all['raw'], s_all['raw_ci'])}, near12-16={fmt_pct(s_all['bg1216'], s_all['bg1216_ci'])}, adj1216={fmt_pct(s_all['adj1216'], s_all['adj1216_ci'])}, far_adj={fmt_pct(s_all['far_adj'], s_all['far_adj_ci'])}")
         lines.append(f"  Spot sensitivity: <=3deg={100*d['spot3_raw']:.1f}%, <=5deg={100*s_all['raw']:.1f}%, <=8deg={100*d['spot8_raw']:.1f}%")
-        lines.append(f"  Rhythm same-whale (readable {s_all['rhy_read']}/{s_all['rhy_found']}): of_found={fmt_pct(s_all['rhy_only'], s_all['rhy_only_ci'])}, of_all={fmt_pct(s_all['rhy_all'], s_all['rhy_all_ci'])} (x={s_all['rhy_mean_x']:+.2f}, swap={s_all['rhy_mean_s']:+.2f}, cut={s_all['rhy_mean_l']:+.2f})")
-        lines.append(f"No-noise ({s_nn['n']}): raw={fmt_pct(s_nn['raw'], s_nn['raw_ci'])}, adj1216={fmt_pct(s_nn['adj1216'], s_nn['adj1216_ci'])}, rhythm_of_found={fmt_pct(s_nn['rhy_only'], s_nn['rhy_only_ci'])}")
+        lines.append(f"  Unbounded rhythm-continuity ratio (readable {s_all['rhy_read']}/{s_all['rhy_found']}): of_found={fmt_pct(s_all['rhy_only'], s_all['rhy_only_ci'])}, of_all={fmt_pct(s_all['rhy_all'], s_all['rhy_all_ci'])} (x={s_all['rhy_mean_x']:+.2f}, swap={s_all['rhy_mean_s']:+.2f}, cut={s_all['rhy_mean_l']:+.2f})")
+        lines.append(f"No-noise ({s_nn['n']}): raw={fmt_pct(s_nn['raw'], s_nn['raw_ci'])}, adj1216={fmt_pct(s_nn['adj1216'], s_nn['adj1216_ci'])}, rhythm_ratio_of_found={fmt_pct(s_nn['rhy_only'], s_nn['rhy_only_ci'])}")
         if d["subsets"]["non_overlapping_ble384"]["n"] != d["n_beginnings"]:
             sn = d["subsets"]["non_overlapping_ble384"]
-            lines.append(f"Non-overlapping dates with BLE2018-384 ({sn['n']}, {sn['n_weeks']} wks): raw={fmt_pct(sn['raw'], sn['raw_ci'])}, adj1216={fmt_pct(sn['adj1216'], sn['adj1216_ci'])}, rhythm_of_found={fmt_pct(sn['rhy_only'], sn['rhy_only_ci'])}")
+            lines.append(f"Non-overlapping dates with BLE2018-384 ({sn['n']}, {sn['n_weeks']} wks): raw={fmt_pct(sn['raw'], sn['raw_ci'])}, adj1216={fmt_pct(sn['adj1216'], sn['adj1216_ci'])}, rhythm_ratio_of_found={fmt_pct(sn['rhy_only'], sn['rhy_only_ci'])}")
         # P2
         sr = d["subsets"]["rule_all"]; snr = d["subsets"]["not_rule_all"]
         sr_nn = d["subsets"]["rule_no_noise"]; snr_nn = d["subsets"]["not_rule_no_noise"]
@@ -588,8 +643,8 @@ def format_report(summary):
         p5b = d["p5b"]
         sc = d["subsets"]["comp_no_noise"]; ss = d["subsets"]["solo_no_noise"]
         lines.append(f"P5b Companion vs Solo (no-noise):")
-        lines.append(f"  comp (n={sc['n']}, {sc['n_weeks']} wks, med_loud={p5b['comp_median_loud']:.1f}, med_nearest={p5b['comp_median_nearest']:.1f}deg, med_clicks={p5b['comp_median_clicks']:.0f}): raw={fmt_pct(sc['raw'], sc['raw_ci'])}, adj1216={fmt_pct(sc['adj1216'], sc['adj1216_ci'])}, rhythm_of_all={fmt_pct(sc['rhy_all'], sc['rhy_all_ci'])}")
-        lines.append(f"  solo (n={ss['n']}, {ss['n_weeks']} wks, med_loud={p5b['solo_median_loud']:.1f}, med_nearest={p5b['solo_median_nearest']:.1f}deg, med_clicks={p5b['solo_median_clicks']:.0f}): raw={fmt_pct(ss['raw'], ss['raw_ci'])}, adj1216={fmt_pct(ss['adj1216'], ss['adj1216_ci'])}, rhythm_of_all={fmt_pct(ss['rhy_all'], ss['rhy_all_ci'])}")
+        lines.append(f"  comp (n={sc['n']}, {sc['n_weeks']} wks, med_loud={p5b['comp_median_loud']:.1f}, med_nearest={p5b['comp_median_nearest']:.1f}deg, med_clicks={p5b['comp_median_clicks']:.0f}): raw={fmt_pct(sc['raw'], sc['raw_ci'])}, adj1216={fmt_pct(sc['adj1216'], sc['adj1216_ci'])}, rhythm_ratio_of_all={fmt_pct(sc['rhy_all'], sc['rhy_all_ci'])}")
+        lines.append(f"  solo (n={ss['n']}, {ss['n_weeks']} wks, med_loud={p5b['solo_median_loud']:.1f}, med_nearest={p5b['solo_median_nearest']:.1f}deg, med_clicks={p5b['solo_median_clicks']:.0f}): raw={fmt_pct(ss['raw'], ss['raw_ci'])}, adj1216={fmt_pct(ss['adj1216'], ss['adj1216_ci'])}, rhythm_ratio_of_all={fmt_pct(ss['rhy_all'], ss['rhy_all_ci'])}")
         lines.append(f"  Raw diff: {fmt_pp(p5b['raw_diff'], p5b['raw_diff_ci'])} | Adj1216 diff: {fmt_pp(p5b['adj_diff'], p5b['adj_diff_ci'])} | Loudness-standardized diff: {fmt_pp(p5b['loud_std_diff'], p5b['loud_std_ci'])}")
         lines.append(f"  Far companion (nearest>=45deg, n={p5b['far_comp_n']}, {p5b['far_comp_weeks']} wks) vs solo: raw={fmt_pp(p5b['far_comp_raw_diff'], p5b['far_comp_raw_ci'])}, loud-std={fmt_pp(p5b['far_comp_loud_std_diff'], p5b['far_comp_loud_std_ci'])}")
         lines.append("  Companion by nearest tracked whale angle:")
@@ -601,13 +656,13 @@ def format_report(summary):
         # P5a
         if d["p5a"]:
             m = d["p5a"]
-            lines.append(f"P5a Unconfounded Paired Angular Masking ({m['n_hosts']} hosts, {m['n_weeks']} weeks):")
+            lines.append(f"P5a Unconfounded Paired Angular Masking ({m['n_hosts']} total hosts, {m['n_weeks']} weeks):")
             for lvl in ("none", "5.8", "2.8"):
                 parts = []
                 for delta in MASK_DELTAS:
                     c_d = m["curve"][lvl].get(str(delta))
                     if c_d:
-                        extra = f" [off_pull={c_d['n_off_pulled']}, low={c_d['n_score_low']}, veto={100*c_d['rest_veto_of_fpass']:.1f}%]" if lvl != "none" else ""
+                        extra = f" [off>5deg={c_d['n_off_pulled']}, low={c_d['n_score_low']}, veto={100*c_d['rest_veto_of_fpass']:.1f}%]" if lvl != "none" else ""
                         parts.append(f"{delta}°={100*c_d['found_rate']:.1f}%({c_d['n']}){extra}")
                 lines.append(f"  lvl={lvl:>4s}: " + " | ".join(parts))
             for lvl in ("5.8", "2.8", "none"):
@@ -615,8 +670,9 @@ def format_report(summary):
                 for k_p in ("15_vs_90", "20_vs_90", "30_vs_90", "60_vs_90"):
                     pr = m["paired"][lvl][k_p]
                     lines.append(f"    {k_p}: n={pr['n_pairs']:3d} ({pr['n_weeks']:2d}w) {100*pr['rate_delta']:.1f}% vs {100*pr['rate_90']:.1f}% -> {fmt_pp(pr['diff'], pr['ci'])} [LOWO: {100*pr['lowo_range'][0]:+.1f} to {100*pr['lowo_range'][1]:+.1f} pp]")
-            lines.append(f"  Masking-corrected pre-clicking (eff_A_comp={100*m['eff_A_comp_mean']:.1f}%, A_solo={100*m['a58_solo']:.1f}%):")
+            lines.append(f"  Masking-corrected pre-clicking (eff_A_comp={100*m['eff_A_comp_mean']:.1f}%, A_solo={100*m['a58_solo']:.1f}%; calibration refitted in every weekly draw):")
             lines.append(f"    p_comp={fmt_pct(m['p_comp'], m['p_comp_ci'])}, p_solo={fmt_pct(m['p_solo'], m['p_solo_ci'])}, diff={fmt_pp(m['p_diff'], m['p_diff_ci'])}, loud-std diff={fmt_pp(m['p_lstd_diff'], m['p_lstd_diff_ci'])}")
+            lines.append(f"    (conditional on fixed calibration: diff={fmt_pp(m['p_diff'], m['p_diff_ci_fixed_cal'])}, loud-std diff={fmt_pp(m['p_lstd_diff'], m['p_lstd_diff_ci_fixed_cal'])})")
             lines.append(f"  Density split at 5.8dB: " + ", ".join(f"{k}°: <150={100*v['lt150_rate']:.1f}%({v['lt150_n']}) vs >=150={100*v['ge150_rate']:.1f}%({v['ge150_n']})" for k, v in m["by_density"].items()))
         lines.append("")
     return "\n".join(lines)

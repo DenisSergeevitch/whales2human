@@ -59,17 +59,17 @@ def main():
     ax.plot(deltas, y58, "o-", color="#2b6cb0", lw=2, label="Planted 5.8 dB found")
     ax.plot(deltas, y28, "s-", color="#38a169", lw=2, label="Planted 2.8 dB found")
     ax.plot(deltas, y00, "^--", color="#718096", lw=1.4, label="Nothing planted (ctrl)")
-    ax.bar(deltas, y58_pull, width=4.0, color="#e53e3e", alpha=0.35, label="5.8 dB SRP off-pulled")
-    ax.annotate("−30.4 pp\n(87% off-pulled)", xy=(15, y58[0]), xytext=(26, 46),
-                arrowprops=dict(arrowstyle="->", color="#c53030", lw=1.1), fontsize=8, color="#c53030", fontweight="bold")
+    ax.bar(deltas, y58_pull, width=4.0, color="#e53e3e", alpha=0.35, label="5.8 dB off > 5° (unsigned)")
+    ax.annotate("−30.4 pp (n=115: 68 vs 103)\n41/47 misses off > 5°", xy=(15, y58[0]), xytext=(26, 68),
+                arrowprops=dict(arrowstyle="->", color="#c53030", lw=1.1), fontsize=7.6, color="#c53030", fontweight="bold")
     ax.set_xticks(deltas)
     ax.set_xticklabels([f"{d}°" for d in deltas])
     ax.set_xlim(10, 96)
     ax.set_ylim(0, 102)
     ax.set_xlabel("Angle from active companion whale")
     ax.set_ylabel("Detection / failure rate (%)")
-    ax.set_title("B. Directional masking (BLE2019-705, n=125)", fontweight="bold", pad=8)
-    ax.legend(frameon=False, fontsize=7.6, loc="center right")
+    ax.set_title("B. Directional masking (BLE2019-705)", fontweight="bold", pad=8)
+    ax.legend(frameon=False, fontsize=7.5, loc="center right", bbox_to_anchor=(1.0, 0.50))
 
     # Panel C: Companion-minus-solo gap decomposition (BLE2019-705, no-noise)
     ax = axes[2]
