@@ -1,0 +1,3 @@
+Q1_dv_el_kf: diff=+0.111361 (eq_wk=+0.025778), recount 97.5% CI [-0.5527, +0.6575] p=0.6868 (summary [-0.5365, +0.6563] p=0.6588)
+Q2_z_pr30: diff=+0.163227 (eq_wk=+0.142217), recount 97.5% CI [-0.0093, +0.3828] p=0.0395 (summary [-0.0119, +0.3745] p=0.0410)
+ALL CHECKS PASS (122 independent checks verified)
