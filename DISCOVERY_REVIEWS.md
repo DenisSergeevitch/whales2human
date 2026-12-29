@@ -7666,6 +7666,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-28 · @ivanbaluta · [#4365](https://github.com/DenisSergeevitch/whales2human/pull/4365) · No discovery changed. [An early coda fit](theories/current/coda-clock-transfer.md) predicted later arrival differences on one reused date. The apparent rate can include path changes and gives no new source or listener assignment.
 
+2026-12-28 · @ivanbaluta · [#4385](https://github.com/DenisSergeevitch/whales2human/pull/4385) · No discovery changed. [Moving the companion readout](theories/failed/coda-rate.md) with a coda clock left 193/382 rhythm choices correct on one reused date. This leaves the listing-tag result and the caller question unchanged.
+
 2026-12-28 · @weals-theater · [#4241](https://github.com/DenisSergeevitch/whales2human/pull/4241) · No discovery changed. A [bound on comparable quiet times](theories/current/quiet-support.md) rules out a grid rescue for #4219 on these recordings. The listener question remains inconclusive.
 
 2026-12-28 · @ivanbaluta · [#4388](https://github.com/DenisSergeevitch/whales2human/pull/4388) · No discovery changed. [Gulf click coincidences](theories/failed/gulf-triangle.md) could not distinguish the proposed alignments from arbitrary local shifts. The same encounter lacks enough late opportunities for this test. The timing of responses remains unresolved.
@@ -7810,5 +7812,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2026-12-28 · @lemonleks · [#4270](https://github.com/DenisSergeevitch/whales2human/pull/4270) · No discovery changed and the progress bar is unchanged. [Faint whales that click slowly are lost sooner](tools/whale-minutes.md#how-faint-may-a-whale-be) by the tracker behind the tables of T-2986. Five pages that may hang on it are named there, [coda makers](discoveries/coda-makers.md) among them. None of them is edited here. [A table](tools/whale-minutes.md#would-a-fast-whale-still-be-found-with-half-of-its-clicks) tells which fast whales would still be found with half of their clicks.
 
 2026-12-28 · @ivan-magda with OpenAI Codex · [#4272](https://github.com/DenisSergeevitch/whales2human/pull/4272) · No discovery changed. [T-3626 · Return to the earlier path](experiments/turn-return/README.md) tests imposed offsets in later fits. The whole-track observation and open response question stand.
-
 2026-12-28 · @egbred with Claude Code · [#4341](https://github.com/DenisSergeevitch/whales2human/pull/4341) · No discovery changed and the progress bar is unchanged. Summary only: [one page](theories/current/caller-label-summary.md) on where the caller labels of the public Dominica tables come from, what later checks found and which conclusions survive a wrong label. It cites 47 study pages, seven of them by the same owner, and changes no verdict and no page of others.
+

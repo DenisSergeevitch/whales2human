@@ -10857,6 +10857,27 @@ python3 -I experiments/click_motion.py "$D/clall.txt" "$D/S06"
 
 Expect 3,078 blocks on four dates and 419 on the fifth. The first and fifth columns of `equal dates` are 0.58432661 and 0.55461409. On `transfer` they are 0.54417327 and 0.46358582. The eight agreement counts for seven named stretches are 3, 3, 4 then 4, 5, 5, 3, 2.
 
+## Coda timing and search rhythms
+
+[T-2648 follow-up](../theories/failed/coda-rate.md) · [Plan](coda-rate/plan.md).
+Use the [T-2648 downloads](click-imprint/README.md#inputs-and-commands)
+outside the checkout. Only clall.txt and sw15_090aprh10.mat and
+sw15_090bprh10.mat are needed. The plan gives the fixed coda line.
+Python 3.12, NumPy 2.2.6, SciPy 1.15.3.
+
+```sh
+export OPENBLAS_NUM_THREADS=1
+python -I experiments/coda-rate/test_method.py &&
+python -I experiments/coda-rate/run.py "$D/S429C/clall.txt" --control &&
+python -I experiments/coda-rate/run.py "$D/S429C/clall.txt" "$D/S06"
+```
+
+Expect eight tests and 94/97 late pairs. The line gains 12.2615
+points when planted and 0.0247 points on acceleration (`Decision fail`).
+The [95% pair bootstrap interval](../theories/failed/coda-rate.md#how-uncertain-is-the-difference)
+runs from -4.2142 to +4.2471 points. The four additional controls
+after review leave the original decision unchanged.
+
 ## Can mixed click lists recover a clock offset?
 
 [T-2648 follow-up](../theories/failed/mixed-offsets.md) · [Plan and file list](mixed-offsets/plan.md).
