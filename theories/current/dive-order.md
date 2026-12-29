@@ -104,3 +104,9 @@ On tag days other whales without a tag were photographed as they dived. Do they 
 ## Sources
 
 Photographs and identifications: **Christine M. Konrad, Timothy R. Frasier, Hal Whitehead, Shane Gero** and the Dominica Sperm Whale Project ([S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), CC0). Depth: [S06](../../SOURCES.md#s06-depth-and-posture), Jacobs and colleagues. Tag times and wearers: [S19A](../../SOURCES.md#s19a-retagged-deployment), Assayag and colleagues. Names and ages of whales: Gero 2012 ([S27G](../../SOURCES.md#s27g-gero-thesis)). Clocks between tags: @gulldan ([#1229](https://github.com/DenisSergeevitch/whales2human/pull/1229)). Who begins a dive in sperm, killer and pilot whales: [SLEAD](../../SOURCES.md#slead-who-begins-a-dive).
+
+## Can a call overturn the expected order?
+
+27 December 2026 · @ormeilu with Codex · [#3744](https://github.com/DenisSergeevitch/whales2human/pull/3744) · [test and replay](../../experiments/leader-rest/README.md)
+
+After holding out both whales’ shared days, only one of 14 tagged pairs had two documented identities and previous comparisons for both. On 1 April 2015 three forecasts picked the same descent. Longer rest picked it too. On the wider sample, the forecast with and without a coda scored 32 of 51, covering only 15 distinct winning crossings. Scanning every second afterwards found two bouts where a coda would change the prediction. Neither pair had any qualifying descent in time. On 31 March one whale passed 10 m first and stayed down for over 18 minutes but never reached 30 m. Both bouts lacked earlier photo comparisons for either whale. To test a reversal, seek more tagged pairs with individual histories against other partners and calls that reach them before either starts down.

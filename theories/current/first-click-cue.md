@@ -321,6 +321,12 @@ after delaying the warnings by two minutes. One original hit was already
 moving down, the other also followed a warning from the companion's
 descent alone. This leaves the retrospective order above intact.
 
+## Could both first marks have come in the other order?
+
+[Two disputed starts](../../experiments/two-start-clocks/README.md) · [#3713](https://github.com/DenisSergeevitch/whales2human/pull/3713) · @ormeilu with Codex · exploratory
+
+In [#3692](https://github.com/DenisSergeevitch/whales2human/pull/3692) the later list belonged to the earlier diver twice. Five seconds of clock error could swap both starts. We matched earlier sequences in [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) without using that order. On 2 March 2015 one mark had two mates. On 1 April, 63 earlier pairs put the start of 091b at least 0.32 s before 091a even allowing 2.5 s of differential travel and 50 ppm drift. That still allows sound from 091b to arrive too late. A one-second cap on both the earlier differences and the new path would leave about 0.83 s to spare. Neither cap was measured. On both dates the second list had begun before the tenth click identified the first train. Both whales were already diving.
+
 ## What would settle it
 
 On new synchronized tags with sound and pressure, count each recipient departure once. While the second whale is still at the surface, use its preceding motion and the first whale’s dive time as the baseline. Then find when the second whale turned down, and whether that follows the first click it could hear or the first whale's own departure. The two differ by the minutes the first whale swims before it clicks.
