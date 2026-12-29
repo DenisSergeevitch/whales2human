@@ -87,7 +87,7 @@ A named echo can be taken out of the recording. [clean.py](../experiments/distil
 ## How to use it
 
 - **You have a table of calls** from one microphone: `python3 who.py calls.csv pairs.csv` names every call that is the echo of another. It needs the start of each call and its gaps. Do this before you count overlapping calls.
-- **You have the recording as well:** `python3 clean.py IN.wav calls.csv OUT.wav` writes it again without these echoes.
+- **You have the recording as well:** `python3 clean.py IN.wav calls.csv OUT.wav` writes it again without these echoes. **Since 28 December there is a better one,** [use_steps.py](../experiments/echo-steps/use_steps.py). It measures where each echo begins and ends and listens up to three times. In a locked test at new recordings from the Pacific it took out 71 of 100 lines of echoes where this one takes 44, and 80 had been asked. Many of the loudest single echoes stay in. Since that test it listens to faint clicks, too ([T-4244](echo-steps.md)).
 - **You want its distance:** the delay of the surface echo is enough, `judge.distance(ms, water_depth)`.
 - **You want its depth:** `judge.both(surface_ms, ground_ms, water_depth, height)`. Use it for many whales, not for one, and only where the copy comes 1.7 ms or more after the click.
 - **You want its length:** we cannot promise a gain. `lengths.py` reads it without the copy off the ground.
@@ -111,7 +111,7 @@ A named echo can be taken out of the recording. [clean.py](../experiments/distil
 ## Next
 
 - **Read the copy of a far whale,** or leave it out by rule. That should take the 31 whales out of the picture of the depth, and it can be tested on new hours.
-- **A model for rough ground** beside islands, where the rock should smear a click as the waves do.
+- **A model for rough ground** beside islands, where the rock should smear a click as the waves do. The mud of the Gulf smears it, too: in the middle recording two thirds of what comes back come later than a copy of the click would ([T-3821](two-numbers.md)). This program takes only a plain copy out.
 - **Which whale called?** At one moment every whale near a microphone has its own delay of the echo. Whether that tells the caller is asked in [#3247](https://github.com/DenisSergeevitch/whales2human/pull/3247).
 
 ## Closest results, and thanks

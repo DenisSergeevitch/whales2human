@@ -1,0 +1,5 @@
+T-2233: 472 pairs inside the Gulf, likeness +0.295. A steady turn in every recording, rates normal, by root mean square in degrees a minute
+  whales at the entrance less than 90 degrees apart hide a turn of up to: 0.19 counted twice, our likeness in 0.4%, 0.18 one factor, our likeness in 0.4%, 0.17 whole spread, our likeness in 1.4%
+  whales at the entrance less than 30 degrees apart hide a turn of up to: 0.26 counted twice, our likeness in 4.5%, 0.24 one factor, our likeness in 5.4%, 0.22 whole spread, our likeness in 19.4%
+  our likeness inside reached in: at 0.1 0.0%, 0.0%, 0.0%; at 0.15 0.1%, 0.1%, 0.3%; at 0.175 0.2%, 0.3%, 1.6%; at 0.2 0.5%, 1.0%, 6.1%; at 0.225 1.6%, 2.7%, 20.3%; at 0.25 3.2%, 7.2%, 45.9%; at 0.3 11.2%, 26.9%, 90.2% (counted twice, one factor, whole spread)
+  smallest gap to the heard drifts, limits 0.051 entrance, 0.044 pairs inside, 0.025 strangers inside: at 0.1 0.011, 0.007, 0.005; at 0.15 0.013, 0.008, 0.007; at 0.175 0.014, 0.011, 0.009; at 0.2 0.015, 0.014, 0.013; at 0.225 0.024, 0.017, 0.016; at 0.25 0.033, 0.020, 0.019; at 0.3 0.054, 0.026, 0.033

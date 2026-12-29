@@ -1,0 +1,5 @@
+# Did both isolated sides offer recoverable histories?
+
+Post hoc after [the trace replay](trace-plan.md) found all 18 recent restorations on B. Preserve the six held mixtures and original clip order. Count eligible six-mark windows, those not clean at baseline, and those among them with no strong gap interruption. A window in the latter set contributes to an optimistic ceiling if each original mark missing from strong detections has some weak candidate within ±16 samples and 3° inclusive. Use the #3645 weak pool after standard separation and the same past-only exclusion, before recent selection or level ranking. Ignore conflicts, budget and new interruptions.
+
+Report actual restored windows for both methods against these ceilings per pair and side. Verify every restoration qualifies. If side A has no opportunities, B-only recovery cannot distinguish method preference. Even a positive ceiling may not be jointly attainable. This is diagnostic reuse, without audio redistribution or source claims.

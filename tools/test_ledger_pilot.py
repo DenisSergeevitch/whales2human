@@ -12,12 +12,19 @@ Verifies:
    (DISCOVERY_REVIEWS.md, LOG.md, SOURCES.md, theories/failed/README.md, experiments/README.md).
 5. `audit --pr <N>` passes on a valid PR (including real merged PR #1290) and
    catches broken local links, wrong column counts, and misplaced SOURCES.md rows.
+6. `resolve` combines both sides' added lines in conflicted shared ledgers and stages them.
+   With --edits, for merges of main into a PR branch only, it also takes over a row or paragraph
+   that one side changed, in any Markdown file. It refuses everything else without touching a file.
 
 Usage:
     python3 -I tools/test_ledger_pilot.py
 """
 from __future__ import annotations
 
+import contextlib
+import importlib.util
+import io
+import itertools
 import shutil
 import subprocess
 import sys
@@ -494,6 +501,585 @@ def test_check_tables_subcommand() -> None:
     print("PASS: check-tables verifies clean shared tables and flags malformed/detached/missing tables")
 
 
+def ledger_edit(pr_num: int, owner: str):
+    link = f"[#{pr_num}](https://example.com/pull/{pr_num})"
+
+    def edit(repo: Path) -> None:
+        with (repo / "DISCOVERY_REVIEWS.md").open("a", encoding="utf-8") as f:
+            f.write(f"\n2026-12-22 · {link} · No discovery changed. Entry {pr_num}.\n")
+        with (repo / "LOG.md").open("a", encoding="utf-8") as f:
+            f.write(f"| 2026-12-22 | T-{pr_num} | {owner} | {link} | Q | R | V | S01 |\n")
+        src = repo / "SOURCES.md"
+        src.write_text(src.read_text(encoding="utf-8").replace(
+            "\n\nFor a new entry", f"\n| 2026-12-22 | {owner} · {link} | T-{pr_num} | S01 |\n\nFor a new entry"
+        ), encoding="utf-8")
+        with (repo / "experiments" / "README.md").open("a", encoding="utf-8") as f:
+            f.write(f"\n## T-{pr_num} · Replay\n\n```sh\npython3 -I exp_{pr_num}.py\n```\n")
+    return edit
+
+
+LOG_TABLE_OF_SAME_WIDTH = "| A | B | C | D | E | F | G | H |\n" + "| --- " * 8 + "|\n" + "| x " * 8 + "|\n"
+PAGE = """# Page
+
+One.
+Two.
+
+- First
+  item.
+- Second
+  item.
+
+| Whale | Asks | Answer |
+| --- | --- | --- |
+| **calls** | turn? | Open. |
+| | leave? | No sign. |
+| **hunts** | follow? | Not shown. |
+
+```sh
+python3 -I a.py
+python3 -I b.py
+```
+
+Last.
+"""
+
+
+def start_merge(repo: Path, branch_edit, main_edit, base_edit=None, into_main=False) -> None:
+    """Leave repo with `git merge main` on a branch, or `git merge pr` on main, stopped on conflicts."""
+    init_repo(repo)
+    (repo / "theories" / "current").mkdir(parents=True, exist_ok=True)
+    (repo / "theories" / "current" / "page.md").write_text(PAGE, encoding="utf-8")
+    for rel, header, rule in (
+        ("discoveries/README.md", "| Record | Prediction | Status | Inspect |", "| --- | --- | --- | --- |"),
+        ("theories/current/README.md", "| Track | Status |", "| --- | --- |"),
+    ):
+        (repo / rel).parent.mkdir(parents=True, exist_ok=True)
+        (repo / rel).write_text(f"# Index\n\n{header}\n{rule}\n", encoding="utf-8")
+    replace_in(
+        "LOG.md", "## Contributions\n",
+        "## Open tracks\n\n| ID | Take this on | Evidence | Owner and PR |\n| --- | --- | --- | --- |\n\n## Contributions\n",
+    )(repo)
+    run(["git", "add", "."], cwd=repo)
+    run(["git", "commit", "-m", "Add the tables check-tables expects"], cwd=repo)
+    if base_edit:
+        base_edit(repo)
+        run(["git", "commit", "-am", "Base edit"], cwd=repo)
+    run(["git", "checkout", "-b", "pr"], cwd=repo)
+    branch_edit(repo)
+    run(["git", "commit", "-am", "Branch"], cwd=repo)
+    run(["git", "checkout", "main"], cwd=repo)
+    main_edit(repo)
+    run(["git", "commit", "-am", "Main"], cwd=repo)
+    ours, theirs = ("main", "pr") if into_main else ("pr", "main")
+    run(["git", "checkout", ours], cwd=repo)
+    assert run(["git", "merge", theirs], cwd=repo).returncode == 1
+
+
+def resolve(repo: Path, *flags: str) -> subprocess.CompletedProcess[str]:
+    return run([sys.executable, "-I", str(TOOL), "--root", str(repo), "resolve", *flags])
+
+
+def both(*edits):
+    return lambda repo: [edit(repo) for edit in edits]
+
+
+def replace_in(rel: str, old: str, new: str):
+    def edit(repo: Path) -> None:
+        text = (repo / rel).read_text(encoding="utf-8")
+        assert old in text
+        (repo / rel).write_text(text.replace(old, new), encoding="utf-8")
+    return edit
+
+
+def test_resolve_combines_added_lines() -> None:
+    for into_main in (False, True):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, ledger_edit(602, "@b"), ledger_edit(601, "@a"), into_main=into_main)
+            head = run(["git", "rev-parse", "HEAD"], cwd=repo).stdout
+            res = resolve(repo, *["--into-main"] * into_main)
+            assert res.returncode == 0, res.stderr
+            assert "TABLES PASS" in res.stdout
+            assert sorted(res.stdout.splitlines())[:-1] == [
+                f"RESOLVED: {rel}" for rel in ("DISCOVERY_REVIEWS.md", "LOG.md", "SOURCES.md", "experiments/README.md")
+            ], res.stdout
+            assert run(["git", "ls-files", "-u"], cwd=repo).stdout == ""
+            assert run(["git", "diff", "--name-only"], cwd=repo).stdout == ""
+            assert run(["git", "rev-parse", "HEAD"], cwd=repo).stdout == head
+            assert run(["git", "rev-parse", "--verify", "MERGE_HEAD"], cwd=repo).returncode == 0
+            for pr_num in ("601", "602"):
+                aud = run([sys.executable, "-I", str(TOOL), "--root", str(repo), "audit", "--pr", pr_num])
+                assert aud.returncode == 0, aud.stderr
+            assert (repo / "experiments" / "README.md").read_text(encoding="utf-8") == (
+                "# Reproduce the findings\n\n## Seed\n\nRun seed.\n"
+                "\n## T-601 · Replay\n\n```sh\npython3 -I exp_601.py\n```\n"
+                "\n## T-602 · Replay\n\n```sh\npython3 -I exp_602.py\n```\n"
+            )
+    print("PASS: resolve combines and stages both sides' entries in both merge directions without committing")
+
+
+def test_resolve_without_trailing_newline() -> None:
+    rel = "experiments/README.md"
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            replace_in(rel, "Run seed.", "Run seed.\n\n## B\n\nRun b."),
+            replace_in(rel, "Run seed.", "Run seed.\n\n## A\n\nRun a."),
+            base_edit=lambda r: (r / rel).write_text("# Reproduce\n\n## Seed\n\nRun seed.", encoding="utf-8"),
+        )
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        assert (repo / rel).read_text(encoding="utf-8") == (
+            "# Reproduce\n\n## Seed\n\nRun seed.\n\n## A\n\nRun a.\n\n## B\n\nRun b.\n"
+        )
+    print("PASS: resolve handles files that do not end in a newline")
+
+
+def test_resolve_joins_blocks_and_rows() -> None:
+    row = "| 2026-12-22 | T-{0} | @a | #{0} | Q | R | V | S01 |\n"
+    seed = "| 2026-12-20 | W01 | @init | #1 | Seed | Seed | Seed | S01 |\n"
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            both(replace_in("LOG.md", seed, seed + "\n" + row.format(602)),
+                 replace_in("experiments/README.md", "Run seed.\n", "Run seed.\n## B\n\nRun b.\n")),
+            both(replace_in("LOG.md", seed, seed + row.format(601)),
+                 replace_in("experiments/README.md", "Run seed.\n", "Run seed.\n## A\n\nRun a.\n")),
+        )
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        assert (repo / "LOG.md").read_text(encoding="utf-8").endswith(seed + row.format(601) + row.format(602))
+        assert "Run a.\n\n## B\n" in (repo / "experiments" / "README.md").read_text(encoding="utf-8")
+    print("PASS: resolve separates sections with a blank line and keeps table rows attached")
+
+
+def refuses(repo: Path, message: str, *flags: str) -> None:
+    """Check that resolve refuses with this message and leaves every file and the index as they were."""
+    before = snapshot(repo)
+    res = resolve(repo, *flags)
+    assert res.returncode == 1 and message in res.stderr, f"{message}: {res.stdout} {res.stderr}"
+    assert res.stdout == "" and snapshot(repo) == before, message
+
+
+def test_resolve_edits_keeps_an_edit_next_to_an_addition() -> None:
+    seed = "| 2026-12-20 | W01 | @init | #1 | Seed | Seed | Seed | S01 |\n"
+    fixed = seed.replace("| Seed | S01", "| Fixed | S01")
+    rows = {n: f"| 2026-12-22 | T-{n} | @a | [#{n}](https://example.com/pull/{n}) | Q | R | V | S01 |\n" for n in (601, 602)}
+    sections = "## Seed\n\nRun seed.\n", "## Seed\n\nRun seed twice.\n"
+    for main_edits, into_main in itertools.product((False, True), repeat=2):
+        editor = replace_in("LOG.md", seed, fixed + rows[601 if main_edits else 602])
+        adder = replace_in("LOG.md", seed, seed + rows[602 if main_edits else 601])
+        rewriter = replace_in("experiments/README.md", *sections)
+        section = append("experiments/README.md", "\n## T-603 · Replay\n\nRun it.\n" * main_edits + "\n## T-604 · Note\n\nRead it.\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            sides = both(editor, rewriter), both(adder, section)
+            start_merge(repo, *(reversed(sides) if main_edits else sides), into_main=into_main)
+            refuses(repo, f"LOG.md: a side changed or removed existing lines, starting at: '{seed[:60]}", *["--into-main"] * into_main)
+            if into_main:
+                continue
+            res = resolve(repo, "--edits")
+            assert res.returncode == 0 and "RESOLVED, read it before you commit: LOG.md" in res.stdout, res.stderr
+            assert (repo / "LOG.md").read_text(encoding="utf-8").endswith(fixed + rows[601] + rows[602])
+            text = (repo / "experiments" / "README.md").read_text(encoding="utf-8")
+            assert text.startswith("# Reproduce the findings\n\n" + sections[1]) and text.endswith("\n\n## T-604 · Note\n\nRead it.\n"), text
+    print("PASS: only resolve --edits keeps one side's edit of a line and what the other side added next to it")
+
+
+def test_resolve_refuses_a_one_sided_deletion() -> None:
+    seed = "| 2026-12-20 | W01 | @init | #1 | Seed | Seed | Seed | S01 |\n"
+    row = "| 2026-12-22 | T-{0} | @a | #{0} | Q | R | V | S01 |\n"
+    ledger = replace_in("LOG.md", seed, row.format(601)), replace_in("LOG.md", seed, seed + row.format(602))
+    page = "theories/current/page.md"
+    remover, adder = replace_in(page, "Last.\n", "Another end of the page.\n"), append(page, "\nMore.\n")
+    for main_removes, into_main in itertools.product((False, True), repeat=2):
+        order = reversed if main_removes else tuple
+        side = "main" if main_removes else "the branch"
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, *order(ledger), into_main=into_main)
+            refuses(repo, f"LOG.md: a side changed or removed existing lines, starting at: '{seed[:60]}", *["--into-main"] * into_main)
+            if not into_main:
+                refuses(repo, f"LOG.md: {side} removed or rewrote '{seed[:60]}", "--edits")
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, *order((remover, adder)), into_main=into_main)
+            refuses(repo, f"{page}: not a shared ledger", *["--into-main"] * into_main)
+            if not into_main:
+                refuses(repo, f"{page}: {side} removed or rewrote 'Last.'", "--edits")
+    print("PASS: resolve refuses to drop a row or paragraph that one side removed, with and without --edits")
+
+
+def test_resolve_into_main_takes_no_edits() -> None:
+    page = "theories/current/page.md"
+    edits = both(ledger_edit(602, "@b"), replace_in(page, "Last.\n", "Last, b.\n")), both(ledger_edit(601, "@a"), append(page, "\nMore.\n"))
+    for branch_edit, main_edit in (edits, (ledger_edit(602, "@b"), ledger_edit(601, "@a"))):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, branch_edit, main_edit, into_main=True)
+            refuses(repo, "--edits is for merging main into a PR branch", "--into-main", "--edits")
+            if branch_edit is edits[0]:
+                refuses(repo, f"{page}: not a shared ledger", "--into-main")
+            else:
+                assert resolve(repo, "--into-main").returncode == 0
+    print("PASS: resolve --into-main never stages a page and cannot be combined with --edits")
+
+
+def test_resolve_puts_rows_into_their_own_table() -> None:
+    row = "| 2026-12-22 | T-602 | @b | [#602](https://example.com/pull/602) | Q | R | V | S01 |\n"
+    main_row = row.replace("602", "601")
+    for below in ("\n", "\nA note.\n", "\n" + LOG_TABLE_OF_SAME_WIDTH, "\nA note.\n\n| Term | Meaning |\n| --- | --- |\n| a | b |\n"):
+        for rows in ("", main_row):
+            with tempfile.TemporaryDirectory() as tmp:
+                repo = Path(tmp)
+                start_merge(repo, append("LOG.md", row), append("LOG.md", rows + below))
+                before = run(["git", "show", ":1:LOG.md"], cwd=repo).stdout
+                res = resolve(repo)
+                assert "RESOLVED: LOG.md" in res.stdout, f"{below!r}: {res.stderr}"
+                text = (repo / "LOG.md").read_text(encoding="utf-8")
+                assert text.rstrip("\n") == (before + rows + row + below).rstrip("\n"), text
+    print("PASS: resolve puts a row into the table it was added to when the other side wrote more below that table")
+
+
+def test_replay_merges_compares_with_the_recorded_outcomes() -> None:
+    for by_hand, outcome in (("", "same"), ("Lost by hand.\n", "other")):
+        with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryDirectory() as tools:
+            repo = Path(tmp)
+            start_merge(repo, ledger_edit(602, "b"), ledger_edit(601, "a"), into_main=True)
+            assert resolve(repo, "--into-main").returncode == 0
+            append("LOG.md", by_hand)(repo)
+            run(["git", "commit", "-am", "Merge"], cwd=repo)
+            for name in ("ledger_pilot.py", "replay_merges.py"):
+                shutil.copy(TOOL.with_name(name), tools)
+            table = Path(tools) / "replay-merges.csv"
+            merge = run(["git", "rev-parse", "main"], cwd=repo).stdout.strip()
+            replay = [sys.executable, "-I", str(Path(tools) / "replay_merges.py"), "main", "--ref", "main", "--since", "2000-01-01"]
+            for recorded in ("same", "other"):
+                table.write_text(f"into,merge,tool_of_3499,added_lines,edits\nmain,{merge},same,{recorded},{recorded}\n", encoding="utf-8")
+                res = run(replay, cwd=repo)
+                assert f"added_lines: 1 {outcome}\nedits: 1 {outcome}\ntool_of_3499: 1 same\n" in res.stdout, res.stdout + res.stderr
+                assert ("- Lost by hand." in res.stdout) == bool(by_hand), res.stdout
+                assert (res.returncode, res.stdout.strip().endswith(merge)) == ((0, False) if recorded == outcome else (1, True)), res.stdout
+            assert run([*replay, "--write"], cwd=repo).returncode == 0
+            assert table.read_text(encoding="utf-8").splitlines()[1:] == [f"main,{merge},same,{outcome},{outcome}"]
+    print("PASS: replay_merges tells a merge the tool repeats from one it does not, and lists outcomes that differ from the recorded ones")
+
+
+def test_resolve_edits_in_pages() -> None:
+    rel = "theories/current/page.md"
+    row_a, row_b = "| | dive? | Open, a. |\n", "| | rest? | Open, b. |\n"
+    leave = "| | leave? | No sign. |\n"
+    combined = {
+        "rows next to each other": (
+            replace_in(rel, leave, row_b + leave), replace_in(rel, leave, "| | leave? | One case. |\n" + row_a),
+            PAGE.replace(leave, row_b + "| | leave? | One case. |\n" + row_a),
+        ),
+        "list items of two lines": (
+            replace_in(rel, "- Second\n", "- Second, b\n"), replace_in(rel, "  item.\n- Second\n", "  item, a.\n- Second\n"),
+            PAGE.replace("  item.\n- Second\n", "  item, a.\n- Second, b\n"),
+        ),
+        "nested list items": (
+            replace_in(rel, "- Second\n", "  - Below the first, b\n- Second\n"), replace_in(rel, "- Second\n", "  - Below the first, a\n- Second\n"),
+            PAGE.replace("- Second\n", "  - Below the first, a\n  - Below the first, b\n- Second\n"),
+        ),
+    }
+    for name, (branch_edit, main_edit, wanted) in combined.items():
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, branch_edit, main_edit)
+            res = resolve(repo, "--edits")
+            assert res.returncode == 0, f"{name}: {res.stderr}"
+            assert f"RESOLVED, read it before you commit: {rel}" in res.stdout, res.stdout
+            assert (repo / rel).read_text(encoding="utf-8") == wanted, f"{name}: {(repo / rel).read_text(encoding='utf-8')}"
+            assert run(["git", "ls-files", "-u"], cwd=repo).stdout == ""
+
+    hunts = "| **hunts** | follow? | Not shown. |\n"
+    refused = {
+        "both sides changed or removed the same text: 'One.'": (
+            replace_in(rel, "One.\n", "One, b.\n"), replace_in(rel, "Two.\n", "Two, a.\n"),
+        ),
+        "both sides changed or removed the same text: '- Second'": (
+            replace_in(rel, "- Second\n", "- Second, b\n"), replace_in(rel, "- Second\n  item.", "- Second\n  item, a."),
+        ),
+        "both sides changed or removed the same text: '```sh'": (
+            replace_in(rel, "a.py\n", "a.py --b\n"), replace_in(rel, "b.py\n", "b.py --a\n"),
+        ),
+        "combining would move the row '| | rest? | Open, b. |' into the group '**rests**'": (
+            replace_in(rel, hunts, row_b + hunts), replace_in(rel, hunts, "| **rests** | wake? | Open. |\n" + hunts),
+        ),
+        "combining would leave the row '| | rest? | Open, b. |' with too many or too few cells": (
+            replace_in(rel, hunts, row_b + hunts),
+            both(*(replace_in(rel, ln + "\n", ln + (" --- |\n" if "---" in ln else " new |\n")) for ln in PAGE.split("\n") if ln.startswith("|"))),
+        ),
+        "combining would part 'More on the first.' from the list item it belongs to": (
+            replace_in(rel, "- Second\n", "\n  More on the first.\n- Second\n"), replace_in(rel, "- Second\n", "- New\n- Second\n"),
+        ),
+        "both sides added 'A shared note.'": (
+            replace_in(rel, "Last.\n", "Last.\n\nA shared note.\n\nMore, b.\n"), replace_in(rel, "Last.\n", "Last.\n\nMore, a.\n\nA shared note.\n"),
+        ),
+        "analysis.py: not a shared ledger": (
+            replace_in("analysis.py", "base", "b"), replace_in("analysis.py", "base", "a"),
+        ),
+        "LOG.md: both sides changed or removed the same text: '| 2026-12-20 | W01 | @init": (
+            replace_in("LOG.md", "| Seed | S01 |\n", "| Next | S01 |\n"), replace_in("LOG.md", "| Seed | S01 |\n", "| Fixed | S01 |\n"),
+        ),
+    }
+    for message, (branch_edit, main_edit) in refused.items():
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, branch_edit, main_edit)
+            refuses(repo, message, "--edits")
+    print("PASS: resolve --edits combines different paragraphs and rows of a page and refuses the same one")
+
+
+def snapshot(repo: Path):
+    files = {p: p.read_bytes() for p in repo.rglob("*") if p.is_file() and ".git" not in p.parts}
+    return files, run(["git", "ls-files", "-s"], cwd=repo).stdout
+
+
+def append(rel: str, text: str):
+    def edit(repo: Path) -> None:
+        with (repo / rel).open("a", encoding="utf-8") as f:
+            f.write(text)
+    return edit
+
+
+def test_resolve_ignores_a_changed_blank_line() -> None:
+    rel = "experiments/README.md"
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            replace_in(rel, "Run seed.\n\n", "Run seed.\nBranch line.\n"),
+            replace_in(rel, "Run seed.\n\n", "Run seed.\nMain line.\n"),
+            base_edit=append(rel, "\n## Next\n"),
+        )
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        assert "Run seed.\nMain line.\n\nBranch line.\n## Next\n" in (repo / rel).read_text(encoding="utf-8")
+    print("PASS: resolve combines a region whose only existing line is blank")
+
+
+def test_resolve_keeps_text_that_looks_like_a_marker() -> None:
+    rel = "experiments/README.md"
+    for mark, into_main in itertools.product("=<|>", (False, True)):
+        suffix = f"Heading\n{mark * 99}\nFinal note.\n"
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(
+                repo,
+                replace_in(rel, suffix, "Branch line.\n" + suffix),
+                replace_in(rel, suffix, "Main line.\n" + suffix),
+                base_edit=append(rel, "\n" + suffix),
+                into_main=into_main,
+            )
+            res = resolve(repo, *["--into-main"] * into_main)
+            assert res.returncode == 0, res.stderr
+            text = (repo / rel).read_text(encoding="utf-8")
+            assert text.endswith("\nMain line.\n\nBranch line.\n" + suffix), text
+    print("PASS: resolve keeps all text after a line that looks like a conflict marker")
+
+
+def test_resolve_accepts_the_same_edit_and_a_new_heading() -> None:
+    rel = "theories/failed/README.md"
+    same_edit = replace_in(rel, "| F | f |", "| F | fixed |")
+    seed_row = "| Failed. | Keep seed. |\n"
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            both(same_edit, replace_in(rel, seed_row, seed_row + "| [T-602](b.md) | B | b |\n")),
+            both(same_edit, replace_in(rel, seed_row, seed_row + "| [T-601](a.md) | A | a |\n"),
+                 replace_in(rel, "# Failed theories\n", "# Failed theories\n\n## Closed\n")),
+            base_edit=replace_in(rel, "| [T-1 · Seed]", "| [T-0 · First](first.md) | F | f |\n| [T-9 · Other](other.md) | O | o |\n| [T-1 · Seed]"),
+        )
+        res = resolve(repo)
+        assert res.returncode == 0, res.stderr
+        text = (repo / rel).read_text(encoding="utf-8")
+        assert text.count("T-0 ·") == 1 and text.index("T-601") < text.index("T-602"), text
+    print("PASS: resolve accepts an identical edit on both sides and a heading main added above the table")
+
+
+def test_resolve_reports_malformed_rows_after_staging() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(
+            repo,
+            both(ledger_edit(602, "@b"), append("theories/current/README.md", "| one | two | three |\n")),
+            ledger_edit(601, "@a"),
+        )
+        res = resolve(repo)
+        assert res.returncode == 1 and "RESOLVED: LOG.md" in res.stdout, res.stdout
+        assert "TABLES FAIL: theories/current/README.md: line 5 has 3 columns (expected 2)" in res.stderr, res.stderr
+        assert run(["git", "ls-files", "-u"], cwd=repo).stdout == ""
+    print("PASS: resolve exits non-zero when a combined table is malformed")
+
+
+def test_resolve_refusals_change_nothing() -> None:
+    main_601, branch_602 = ledger_edit(601, "@a"), ledger_edit(602, "@b")
+    seed_row = "| Seed | Seed | Seed | S01 |\n"
+    seed_section = "## Seed\n\nRun seed.\n"
+
+    cases = {
+        "analysis.py: not a shared ledger": (
+            both(branch_602, replace_in("analysis.py", "base", "b")),
+            both(main_601, replace_in("analysis.py", "base", "a")),
+        ),
+        "LOG.md: a side changed or removed existing lines, starting at: '| 2026-12-20 | W01": (
+            both(branch_602, replace_in("LOG.md", seed_row, "| Seed | Seed | Next | S01 |\n")),
+            both(main_601, replace_in("LOG.md", seed_row, "| Seed | Fixed | Seed | S01 |\n")),
+        ),
+        "LOG.md: a side changed or removed existing lines, starting at: '| 2026-12-20 | W01 | @init": (
+            both(branch_602, replace_in("LOG.md", "| 2026-12-20 | W01 | @init | #1 | Seed | Seed | Seed | S01 |\n", "")),
+            both(main_601, replace_in("LOG.md", seed_row, "| Seed | Fixed | Seed | S01 |\n")),
+        ),
+        "theories/current/page.md: not a shared ledger": (
+            replace_in("theories/current/page.md", "Two.\n", "Two.\nThree b.\n"),
+            replace_in("theories/current/page.md", "Two.\n", "Two.\nThree a.\n"),
+        ),
+        "LOG.md: both sides added or edited the entry for PR #601": (ledger_edit(601, "@b"), main_601),
+        "experiments/README.md: combining would move 'More about the seed.' under '## T-601": (
+            append("experiments/README.md", "\nMore about the seed.\n"), main_601,
+        ),
+        "experiments/README.md: combining would move 'More on the seed again.' under '## T-602'": (
+            replace_in("experiments/README.md", seed_section, "## Seed\n\n## T-602\n\nRun 602.\n\nRun seed.\n"),
+            replace_in("experiments/README.md", seed_section, "## Seed\n\nMore on the seed.\n\nRun seed.\n\nMore on the seed again.\n"),
+        ),
+        "LOG.md: combining would join table rows of different widths": (
+            append("LOG.md", "| 2026-12-22 | T-602 | @b | #602 | Q | R | V | S01 |\n"), append("LOG.md", "| a | b |\n"),
+        ),
+        "theories/current/README.md: both sides added or edited the entry for w05.md": (
+            append("theories/current/README.md", "| [W05](w05.md) | One |\n"),
+            append("theories/current/README.md", "| [W05](w05.md) | Two |\n"),
+        ),
+        "LOG.md: both sides added or edited the entry for T-5": (
+            replace_in("LOG.md", "| --- | --- | --- | --- |\n", "| --- | --- | --- | --- |\n| T-5 | A | E | @b · #602 |\n"),
+            replace_in("LOG.md", "| --- | --- | --- | --- |\n", "| --- | --- | --- | --- |\n| T-5 | B | E | @a · #601 |\n"),
+        ),
+        "DISCOVERY_REVIEWS.md: added or deleted on one side": (
+            lambda repo: (repo / "DISCOVERY_REVIEWS.md").unlink(), main_601,
+        ),
+    }
+    for (message, (branch_edit, main_edit)), into_main in itertools.product(cases.items(), (False, True)):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, branch_edit, main_edit, into_main=into_main)
+            refuses(repo, message, *["--into-main"] * into_main)
+    with tempfile.TemporaryDirectory() as tmp:
+        init_repo(Path(tmp))
+        res = resolve(Path(tmp))
+        assert res.returncode == 1 and "no merge in progress" in res.stderr, res.stderr
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        start_merge(repo, branch_602, main_601)
+        before = snapshot(repo)
+        (repo / ".git" / "index.lock").touch()
+        res = resolve(repo)
+        assert res.returncode == 2 and "nothing resolved, files restored" in res.stderr, res.stderr
+        assert res.stdout == "" and snapshot(repo) == before
+    print("PASS: resolve refuses unsafe merges and leaves every file and the index unchanged")
+
+
+def test_resolve_stages_only_what_it_combined() -> None:
+    folder = "theories/current/"
+    rel = folder + "[ab].md"  # as a pattern it names a.md and b.md as well
+
+    def add_pages(repo: Path) -> None:
+        for page in (rel, folder + "a.md"):
+            (repo / page).write_text(PAGE, encoding="utf-8")
+        run(["git", "add", "."], cwd=repo)
+
+    def index(repo: Path) -> set[str]:
+        return set(run(["git", "ls-files", "-s", "-z"], cwd=repo).stdout.split("\0"))
+
+    spec = importlib.util.spec_from_file_location("ledger_pilot", TOOL)
+    pilot = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pilot)
+    run_git = pilot.run_git
+    for literal in (True, False):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(repo, append(rel, "\nFrom the branch.\n"), append(rel, "\nFrom main.\n"), base_edit=add_pages)
+            append(folder + "a.md", "\nNot for this commit.\n")(repo)
+            (repo / folder / "b.md").write_text("Not tracked.\n", encoding="utf-8")
+            before, files = index(repo), snapshot(repo)
+            if literal:
+                res = resolve(repo, "--edits")
+                assert res.returncode == 0, res.stderr
+                assert {entry.split("\t")[1] for entry in index(repo) ^ before} == {rel}
+                assert (repo / rel).read_text(encoding="utf-8") == PAGE + "\nFrom main.\n\nFrom the branch.\n"
+                status = run(["git", "status", "--porcelain", "-z"], cwd=repo).stdout.split("\0")
+                assert {f" M {folder}a.md", f"?? {folder}b.md"} < set(status), status
+            else:
+                # Without the option git stages all three. The check has to notice it and put everything back.
+                pilot.run_git = lambda root, args: run_git(root, [a for a in args if a != "--literal-pathspecs"])
+                with contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()) as err:
+                    assert pilot.cmd_resolve(repo.resolve(), into_main=False, edits=True) == 2
+                assert f"other paths: {folder}a.md, {folder}b.md" in err.getvalue(), err.getvalue()
+                assert out.getvalue() == "" and snapshot(repo) == files
+    print("PASS: resolve stages the files it combined by their exact names and nothing else")
+
+
+def test_resolve_keeps_an_entry_under_its_heading() -> None:
+    rel = "experiments/README.md"
+    entries = {
+        "[T-42](plan.md) is awaiting a first score.": "",
+        "- [T-42 · Plan](plan.md)": "",
+        "### T-42 · Plan": "\nNo score yet.\n",
+    }
+    for (entry, more), flags in itertools.product(entries.items(), ([], ["--into-main"], ["--edits"])):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            start_merge(
+                repo, append(rel, f"\n{entry}\n{more}"), append(rel, "\n## Failed tests\n"),
+                base_edit=append(rel, "\n## Awaiting results\n"), into_main="--into-main" in flags,
+            )
+            refuses(repo, f"{rel}: combining would move {entry!r} under '## Failed tests", *flags)
+    print("PASS: resolve puts no entry under a heading of the other side, also if it names its own track")
+
+
+def link_out(repo: Path, rel: str, outside: Path) -> None:
+    """Move a file or folder out of the repository and leave a link to it."""
+    (repo / rel).rename(outside / "target")
+    (repo / rel).symlink_to(outside / "target")
+
+
+def link_stages(repo: Path, rel: str, _outside: Path) -> None:
+    """Record rel as a link in the index."""
+    stages = run(["git", "ls-files", "-u", rel], cwd=repo).stdout
+    assert stages.count("100644 ") == 3, stages
+    subprocess.run(
+        ["git", "update-index", "--index-info"], cwd=repo, check=True, text=True,
+        input=f"0 {'0' * 40}\t{rel}\n" + stages.replace("100644 ", "120000 "),
+    )
+
+
+def test_resolve_refuses_links() -> None:
+    cases = (
+        (link_out, "LOG.md", "LOG.md"),
+        (link_out, "experiments", "experiments/README.md"),
+        (link_stages, "LOG.md", "LOG.md"),
+    )
+    for (make_link, linked, rel), into_main in itertools.product(cases, (False, True)):
+        with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryDirectory() as out:
+            repo, outside = Path(tmp), Path(out)
+            start_merge(repo, ledger_edit(602, "@b"), ledger_edit(601, "@a"), into_main=into_main)
+            make_link(repo, linked, outside)
+
+            def state():
+                target = {p: p.read_bytes() for p in outside.rglob("*") if p.is_file()}
+                return target, (repo / linked).is_symlink(), snapshot(repo)
+
+            before = state()
+            res = resolve(repo, *["--into-main"] * into_main)
+            message = f"RESOLVE REFUSED: {rel}: not a regular file, or in a linked folder"
+            assert res.returncode == 1 and message in res.stderr, f"{linked}: {res.stdout} {res.stderr}"
+            assert res.stdout == "" and state() == before, linked
+    print("PASS: resolve refuses linked ledgers and folders and leaves the target and the index unchanged")
+
+
 def main() -> None:
     test_two_branch_zero_conflict()
     test_validation_rejects_bad_fragments()
@@ -501,6 +1087,23 @@ def main() -> None:
     test_build_against_real_repo_ledgers()
     test_audit_subcommand()
     test_check_tables_subcommand()
+    test_resolve_combines_added_lines()
+    test_resolve_without_trailing_newline()
+    test_resolve_joins_blocks_and_rows()
+    test_resolve_edits_keeps_an_edit_next_to_an_addition()
+    test_resolve_refuses_a_one_sided_deletion()
+    test_resolve_into_main_takes_no_edits()
+    test_resolve_puts_rows_into_their_own_table()
+    test_replay_merges_compares_with_the_recorded_outcomes()
+    test_resolve_edits_in_pages()
+    test_resolve_ignores_a_changed_blank_line()
+    test_resolve_keeps_text_that_looks_like_a_marker()
+    test_resolve_accepts_the_same_edit_and_a_new_heading()
+    test_resolve_reports_malformed_rows_after_staging()
+    test_resolve_refusals_change_nothing()
+    test_resolve_stages_only_what_it_combined()
+    test_resolve_keeps_an_entry_under_its_heading()
+    test_resolve_refuses_links()
     print("All ledger_pilot tests passed.")
 
 

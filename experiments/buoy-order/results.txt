@@ -1,0 +1,43 @@
+Artificial causal examples retained 782 opposite and common order exclusions passed
+Input, incomplete, missing geometry, candidates 15301 1786 13 336
+Navigation files and matched snapshots 7 273
+Missing navigation 0
+direct receivers 4 {'both': 171, 'fit': 267, 'fit_forward_direction': 51, 'fit_forward_open': 120, 'fit_forward_order': 96, 'fit_reverse_order': 267, 'forward_direction': 64, 'forward_inconsistent': 13, 'forward_open': 152, 'forward_order': 107, 'opposite': 107, 'opposite_before_consistency_check': 109, 'pairs': 336, 'reverse_inconsistent': 13, 'reverse_order': 323, 'strict': 207, 'strict_fit': 158, 'strict_geometry': 57} strict geometry with baseline fit 47
+Dates and track groups, all pairs 6 152
+Primary counts across six dates in decreasing order [25, 14, 7, 1, 0, 0]
+Dates, groups, largest group in primary hits 4 33 7
+Primary hits after dropping one represented date 22 47
+Non-reused rows, pairs and hits 316 45
+Same track, pairs and hits 3 0
+Explicit baseline fits with possible causal ordering 48
+slow receivers 4 {'both': 173, 'fit': 267, 'forward_direction': 64, 'forward_inconsistent': 3, 'forward_open': 160, 'forward_order': 109, 'opposite': 109, 'opposite_before_consistency_check': 109, 'pairs': 336, 'reverse_inconsistent': 3, 'reverse_order': 333, 'strict': 207, 'strict_fit': 158, 'strict_geometry': 57} strict geometry with baseline fit 47
+  retained primary hits 47
+fast receivers 4 {'both': 94, 'fit': 267, 'forward_direction': 38, 'forward_inconsistent': 189, 'forward_open': 53, 'forward_order': 56, 'opposite': 56, 'opposite_before_consistency_check': 109, 'pairs': 336, 'reverse_inconsistent': 189, 'reverse_order': 147, 'strict': 207, 'strict_fit': 158, 'strict_geometry': 33} strict geometry with baseline fit 30
+  retained primary hits 29
+interval receivers 4 {'both': 168, 'fit': 267, 'forward_direction': 59, 'forward_inconsistent': 2, 'forward_open': 166, 'forward_order': 109, 'opposite': 109, 'opposite_before_consistency_check': 109, 'pairs': 336, 'reverse_inconsistent': 2, 'reverse_order': 334, 'strict': 207, 'strict_fit': 158, 'strict_geometry': 55} strict geometry with baseline fit 45
+  retained primary hits 45
+wide receivers 4 {'both': 163, 'fit': 267, 'forward_direction': 56, 'forward_open': 173, 'forward_order': 107, 'opposite': 107, 'opposite_before_consistency_check': 107, 'pairs': 336, 'reverse_order': 336, 'strict': 191, 'strict_fit': 144, 'strict_geometry': 53} strict geometry with baseline fit 43
+  retained primary hits 43
+surface receivers 4 {'both': 150, 'fit': 267, 'forward_direction': 54, 'forward_open': 181, 'forward_order': 101, 'opposite': 87, 'opposite_before_consistency_check': 87, 'pairs': 336, 'reverse_direction': 9, 'reverse_open': 22, 'reverse_order': 305, 'strict': 76, 'strict_fit': 63, 'strict_geometry': 39} strict geometry with baseline fit 33
+  retained primary hits 33
+single receivers 4 {'both': 159, 'fit': 267, 'forward_direction': 51, 'forward_inconsistent': 12, 'forward_open': 165, 'forward_order': 108, 'opposite': 108, 'opposite_before_consistency_check': 109, 'pairs': 336, 'reverse_inconsistent': 12, 'reverse_order': 324, 'strict': 207, 'strict_fit': 158, 'strict_geometry': 49} strict geometry with baseline fit 41
+  retained primary hits 41
+direct receivers 3 {'both': 161, 'fit': 267, 'forward_direction': 55, 'forward_inconsistent': 5, 'forward_open': 169, 'forward_order': 107, 'opposite': 103, 'opposite_before_consistency_check': 104, 'pairs': 336, 'reverse_direction': 3, 'reverse_inconsistent': 5, 'reverse_open': 1, 'reverse_order': 327, 'strict': 209, 'strict_fit': 160, 'strict_geometry': 53} strict geometry with baseline fit 43
+direct receivers 3 {'both': 134, 'fit': 267, 'forward_direction': 35, 'forward_inconsistent': 8, 'forward_open': 189, 'forward_order': 104, 'opposite': 99, 'opposite_before_consistency_check': 99, 'pairs': 336, 'reverse_inconsistent': 8, 'reverse_open': 5, 'reverse_order': 323, 'strict': 217, 'strict_fit': 167, 'strict_geometry': 32} strict geometry with baseline fit 28
+direct receivers 3 {'both': 155, 'fit': 267, 'forward_direction': 57, 'forward_inconsistent': 6, 'forward_open': 169, 'forward_order': 104, 'opposite': 78, 'opposite_before_consistency_check': 79, 'pairs': 336, 'reverse_direction': 20, 'reverse_inconsistent': 6, 'reverse_open': 6, 'reverse_order': 304, 'strict': 210, 'strict_fit': 160, 'strict_geometry': 54} strict geometry with baseline fit 44
+direct receivers 3 {'both': 108, 'fit': 267, 'forward_direction': 21, 'forward_inconsistent': 8, 'forward_open': 217, 'forward_order': 90, 'opposite': 78, 'opposite_before_consistency_check': 78, 'pairs': 336, 'reverse_direction': 9, 'reverse_inconsistent': 8, 'reverse_open': 3, 'reverse_order': 316, 'strict': 226, 'strict_fit': 175, 'strict_geometry': 20} strict geometry with baseline fit 16
+Primary hits surviving all receiver deletions 4
+  dates, groups, largest group, deletion range 1 4 1 0 4
+Artificial mixtures and permutations retained 28
+Original opposite orders with direct fits and verified causal reassignment 96 4
+Reassignment dates, groups, largest group, deletion range 2 4 1 1 4
+surface arbitrary associations {'direction': 69, 'fitted_direction': 58, 'fitted_inconsistent': 4, 'inconsistent': 4, 'open': 263, 'stations_0': 17, 'stations_1': 31, 'stations_2': 73, 'stations_3': 88, 'stations_4': 127}
+  with baseline fits 62 primary retained 41 opposite retained 21
+  dates, groups, largest group, deletion range 4 39 10 32 62
+  any receiver lost 1 among primary 1 among opposite 0
+  remaining dates, groups, largest group, deletion range 1 1 1 0 1
+combined arbitrary associations {'direction': 25, 'fitted_direction': 21, 'fitted_inconsistent': 1, 'inconsistent': 1, 'open': 310, 'stations_0': 80, 'stations_1': 27, 'stations_2': 59, 'stations_3': 127, 'stations_4': 43}
+  with baseline fits 22 primary retained 13 opposite retained 9
+  dates, groups, largest group, deletion range 3 16 3 10 22
+  any receiver lost 0 among primary 0 among opposite 0
+  remaining dates, groups, largest group, deletion range 0 0 0 0 0

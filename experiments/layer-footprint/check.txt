@@ -1,0 +1,11 @@
+pairs 1521 fit 0, relaxed 2 best radius 32.0
+repeated 1059 fit 0, relaxed 1 best radius 34.0
+pace 894 fit 0, relaxed 1 best radius 34.0
+good 572 fit 0, relaxed 1 best radius 34.0
+shift 0 5 of 790
+HAT2017-509 20171219T090256Z 1
+HAT2017-509 20171219T090256Z 2
+HAT2017-509 20180108T130556Z 2
+HAT2017-509 20180108T130556Z 3
+HAT2017-509 20180108T130556Z 4
+shift 30 297 of 790

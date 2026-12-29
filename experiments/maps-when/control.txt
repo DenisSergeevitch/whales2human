@@ -1,0 +1,32 @@
+THE CONTROL
+   RISSO'S DOLPHIN, CLICK GG1, 6 places                           map -0.15  itself +0.39  common calendar -0.11   15 of 15 years have a rank correlation: THRESHOLD NOT REACHED
+      north, Nantucket Canyon 9.0%, Babylon Canyon 6.0%, Wilmington Canyon 4.3%, Norfolk Canyon 1.4% map +0.09  itself +0.45  common calendar -0.18
+      middle, Cape Hatteras 0.3%, Gulf Stream 0.4%                map -0.38  itself +0.33  common calendar -0.05
+   strongest season by the other years: heard 1.52, map 0.69. Weakest: heard 0.60, map 1.10. The map later by 0 to 11 months: -0.15 -0.37 -0.37 -0.34 -0.28 -0.19 +0.06 +0.29 +0.45 +0.47 +0.33 +0.09, the true calendar is number 7
+   the cell of the recorder alone: -0.14
+   20 km: -0.15
+   SPERM WHALES AT THE SAME PLACES, 6 places                      map +0.08  itself +0.59  common calendar +0.28   15 of 15 years have a rank correlation: THRESHOLD NOT REACHED
+      north, Nantucket Canyon 19.1%, Babylon Canyon 10.2%, Wilmington Canyon 9.0%, Norfolk Canyon 9.9% map +0.02  itself +0.61  common calendar +0.31
+      middle, Cape Hatteras 15.2%, Gulf Stream 3.0%               map +0.14  itself +0.57  common calendar +0.24
+   strongest season by the other years: heard 1.66, map 0.93. Weakest: heard 0.53, map 0.98. The map later by 0 to 11 months: +0.08 -0.12 -0.13 -0.25 -0.21 -0.17 +0.08 +0.21 +0.13 +0.15 +0.15 +0.09, the true calendar is number 6
+BESIDE IT
+   RISSO'S DOLPHIN, GG1 OR GG2, 6 places                          map -0.17  itself +0.39  common calendar -0.16   15 of 15 years have a rank correlation: THRESHOLD NOT REACHED
+      north, Nantucket Canyon 11.8%, Babylon Canyon 8.8%, Wilmington Canyon 5.6%, Norfolk Canyon 2.2% map +0.05  itself +0.45  common calendar -0.24
+      middle, Cape Hatteras 0.3%, Gulf Stream 0.4%                map -0.40  itself +0.34  common calendar -0.08
+   strongest season by the other years: heard 1.63, map 0.67. Weakest: heard 0.63, map 1.11. The map later by 0 to 11 months: -0.17 -0.41 -0.39 -0.36 -0.26 -0.15 +0.09 +0.30 +0.46 +0.48 +0.34 +0.08, the true calendar is number 8
+   SPERM WHALES AT THE SAME PLACES, 6 places                      map +0.08  itself +0.59  common calendar +0.28   15 of 15 years have a rank correlation: THRESHOLD NOT REACHED
+      north, Nantucket Canyon 19.1%, Babylon Canyon 10.2%, Wilmington Canyon 9.0%, Norfolk Canyon 9.9% map +0.02  itself +0.61  common calendar +0.31
+      middle, Cape Hatteras 15.2%, Gulf Stream 3.0%               map +0.14  itself +0.57  common calendar +0.24
+   strongest season by the other years: heard 1.66, map 0.93. Weakest: heard 0.53, map 0.98. The map later by 0 to 11 months: +0.08 -0.12 -0.13 -0.25 -0.21 -0.17 +0.08 +0.21 +0.13 +0.15 +0.15 +0.09, the true calendar is number 6
+BESIDE IT
+   COMMON DOLPHIN, 8 places                                       map +0.65  itself +0.66  common calendar +0.71   21 of 21 years have a rank correlation: PASS
+      north, Nantucket Canyon 15.8%, Babylon Canyon 20.5%, Wilmington Canyon 24.8%, Norfolk Canyon 26.1% map +0.61  itself +0.79  common calendar +0.82
+      middle, Cape Hatteras 26.3%, Gulf Stream 1.3%               map +0.63  itself +0.47  common calendar +0.56
+      south, Blake Plateau 2.1%, Blake Spur 2.5%                  map +0.71  itself +0.73  common calendar +0.76
+   strongest season by the other years: heard 1.48, map 1.48. Weakest: heard 0.56, map 0.48. The map later by 0 to 11 months: +0.65 +0.57 +0.31 -0.03 -0.34 -0.57 -0.61 -0.53 -0.35 +0.01 +0.33 +0.55, the true calendar is number 1
+   SPERM WHALES AT THE SAME PLACES, 8 places                      map +0.14  itself +0.41  common calendar +0.32   21 of 21 years have a rank correlation: THRESHOLD NOT REACHED
+      north, Nantucket Canyon 19.1%, Babylon Canyon 10.2%, Wilmington Canyon 9.0%, Norfolk Canyon 9.9% map +0.02  itself +0.61  common calendar +0.39
+      middle, Cape Hatteras 15.2%, Gulf Stream 3.0%               map +0.14  itself +0.57  common calendar +0.28
+      south, Blake Plateau 0.5%, Blake Spur 1.7%                  map +0.25  itself +0.05  common calendar +0.29
+   strongest season by the other years: heard 1.39, map 0.97. Weakest: heard 0.62, map 0.93. The map later by 0 to 11 months: +0.14 +0.03 +0.04 -0.06 -0.13 -0.16 -0.06 +0.02 +0.01 +0.02 +0.06 +0.09, the true calendar is number 1
+ANSWER by the rule of control-plan.md: THRESHOLD NOT REACHED -0.14750318716050095

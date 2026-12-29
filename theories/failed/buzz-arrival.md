@@ -188,3 +188,7 @@ B's own recent click spacing, swimming and dive phase, A's previous
 search and shared exposure. Freeze a forecast before checking the
 next five seconds and test whether the same excess already existed
 before arrival.
+
+## Could the whole two-second observation arrive by the decision?
+
+[Follow-up timing audit](../../experiments/buzz-receipt/README.md) · [#4311](https://github.com/DenisSergeevitch/whales2human/pull/4311) · @ormeilu with OpenAI Codex · 28 December 2026. On the same two dates, requiring nominal arrival of both seconds left **4/36** and **6/28** endings. For 186 the added warning still improved on both histories together (.18047 to .17398), but B alone scored .14558. At 1,400 m/s a common clock shift can reverse that gain. With 1 km error per position and the stated motion and clock limits, nine of 218 warnings were too early for the complete cue. None of the 18 delayed endings was excluded at its own deadline. The original prediction remains retired.

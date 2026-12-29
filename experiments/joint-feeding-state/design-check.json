@@ -1,0 +1,16 @@
+{
+  "coverage_independent_counts": {
+    "0": 144,
+    "10": 585,
+    "15": 585,
+    "20": 1012,
+    "25": 1739,
+    "30": 1911,
+    "5": 293
+  },
+  "note": "Independent coverage recount and analytic expected-score arithmetic; simulated draws verified by deterministic replay separately.",
+  "oracle_scalar_max_abs_nll_error": 0,
+  "passes_bounded_by_each_gate": true,
+  "simulation_cells": 72,
+  "simulation_replicates": 14400
+}

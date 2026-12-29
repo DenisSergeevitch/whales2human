@@ -1,0 +1,6 @@
+S01 coupled slopes times 10^6
+full 406782 665884
+training 56 374841 681823
+S19A coupled slopes times 10^6
+full 552824 678498
+training 13 536469 761442

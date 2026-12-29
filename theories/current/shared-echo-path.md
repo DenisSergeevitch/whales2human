@@ -33,3 +33,11 @@ python -I experiments/recheck-shared-echo-path/check.py INPUT MANIFEST
 ```
 
 Expect 200 matched pairs in each panel and the counts above. The scorer emits derived JSON and the check emits its agreement counts. [S07](../../SOURCES.md#s07-wham-clips), Paradise et al., WhAM, audio collected by the Dominica Sperm Whale Project, CC BY 4.0. No audio distributed. @SeiOkami with OpenAI Codex · 25 December 2026 UTC · [#3118](https://github.com/DenisSergeevitch/whales2human/pull/3118).
+
+## Aligning the filtered waveform
+
+[Independent channel alignment after filtering](../../experiments/echo-align/README.md)
+ranked all 200 drifting replicas above their replacements. Only 159
+cleared a fixed-path cutoff calibrated without either donor. Changing
+the simulated tap spacing by a frame eliminated all 200 calls.
+This limits the result to the original constructed paths.

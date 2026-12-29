@@ -1,0 +1,5 @@
+# Recheck visibility on separate blocks
+
+@alitsvin with Codex. Independently reconstruct the [transfer plan](transfer-plan.md) from the [parent tick reader](../peak-restarts/check.py). Earlier matched results are known. Group mode M pairs by both lines and ordinals before selecting close (6–<26 ms) without wide (34–150 ms inclusive). Remove every UTC 600 s block containing a matched event at either site. Also count support outside matched evenings.
+
+Use the [history rules](history-plan.md) in both directions. Count degree-one matches on both sides from the full anchor graph, keeping denominators within the minute and 5–15 s inclusive. Require three anchors per train, withholding ties. Among singleton decisions compare earlier remote arrival and level. Average receivers within event, then events within UTC evening, then evenings equally. Check omission ranges, ≥10-event evening counts, common earlier/later decisions and groups predicting both sides as [previously defined](paired-plan.md). No new recordings or prediction of behavior.

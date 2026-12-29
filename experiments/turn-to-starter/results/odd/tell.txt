@@ -1,0 +1,15 @@
+80 hosts
+A. planted trains found: 8.8 dB 96%, 5.8 dB 85%, 2.8 dB 22% 
+B. found with nothing planted: 8%
+   at 5.8 dB by the loudest whale of that minute: none followed 83% of 48; under 20 dB 91% of 22; 20 dB or more 80% of 10
+
+431 beginnings in 243 recordings and 20 weeks. A faint train before: 56% (95% over weeks 52 to 59). With a listener, each listener one vote: 40% of 200
+   by the nearest followed whale, and the same in turned directions: 6 to 12 degrees 52% of 31, turned 0% of 9; 12 to 20 degrees 53% of 57, turned 9% of 53; 20 to 181 degrees 57% of 343, turned 11% of 2850
+   the trains found begin in the first 10 s of the minute in 82%, in its first half in 93%, middle one 54 clicks
+
+C. search down to 5.8 dB, clean beginners need 13.8 dB
+   13.8 to 16 dB: 199 beginnings, train before 62%, so 70% had clicked. 1071 listeners elsewhere, 409 clean, 60% of these still none
+   16.0 to 18 dB: 73 beginnings, train before 47%, so 50% had clicked. 492 listeners elsewhere, 263 clean, 26% of these still none
+   18.0 to 22 dB: 66 beginnings, train before 44%, so 47% had clicked. 462 listeners elsewhere, 259 clean, 21% of these still none
+   22.0 to 99 dB: 28 beginnings, train before 18%, so 13% had clicked. 412 listeners elsewhere, 338 clean, 7% of these still none
+   N = 1269 (1,000 needed), d = 0.31, N (1 - d)2 = 609 (910 needed), true ones left N (1 - d) = 879

@@ -1,0 +1,54 @@
+1. EACH PLACE, the angle taken out; in brackets the range of the middle if the recordings are drawn again
+
+place        recordings  days  whales   what comes back, dB          the stretch              recordings of T-2959: dB, stretch
+S1                  12     12      32    -22.8 (-26.7 to -16.4)        0.55 (0.33 to 0.77)      3:  -18.6, 0.66
+S1 moved            14     14      28    -22.4 (-27.2 to -20.5)        0.54 (0.46 to 0.65)      8:  -25.7, 0.50
+S3                   6      6       8    -28.5 (-36.5 to -21.9)        0.80 (0.20 to 0.96)      3:  -28.0, 0.88
+S3 moved            18     18      47    -18.1 (-19.7 to -17.1)        0.89 (0.88 to 0.92)     15:  -17.5, 0.95
+S6                   5      5      11    -23.6 (-33.1 to -21.8)        0.43 (0.31 to 0.71)      8:  -22.7, 0.87
+S7                   4      4       8    -26.4 (-29.7 to -18.0)        0.67 (0.34 to 0.86)      none
+S9                  16     16      38    -17.7 (-20.6 to -17.0)        0.86 (0.79 to 0.91)      7:  -17.6, 0.72
+S9 moved            22     22      77    -23.0 (-23.9 to -21.5)        0.68 (0.54 to 0.72)      4:  -21.9, 0.90
+
+2. PART OF THE SCATTER between recordings that goes with the place; range with the places drawn again
+what comes back, dB: 0.25 (0.03 to 0.58); two recordings of one place scatter by 4.93 about their middle
+the stretch: 0.25 (-0.00 to 0.57); two recordings of one place scatter by 0.21 about their middle
+
+3. TIME BETWEEN two recordings of one place: middle difference
+what comes back, dB: same place up to 10 days apart 2.90 (47 pairs), 10 to 60 days 2.87 (235 pairs), over 60 days 2.91 (410 pairs); other places 5.02 (3964 pairs)
+   chance with only one recording of a place in every 30 days: 0.0012 (53), 0.0022 (51)
+the stretch: same place up to 10 days apart 0.15 (47 pairs), 10 to 60 days 0.15 (235 pairs), over 60 days 0.14 (410 pairs); other places 0.24 (3964 pairs)
+   chance with only one recording of a place in every 30 days: 0.0017 (53), 0.0035 (51)
+
+4. THE TWO NUMBERS AGAINST EACH OTHER: rank correlation of the recordings +0.24, of the middles of the places +0.33
+
+5. HOW MANY RECORDINGS for the middle of a place: 95 of 100 middles of so many recordings lie within
+what comes back, dB: 1 recordings 11.15, 3 recordings 5.70, 5 recordings 3.73, 10 recordings 2.29, 20 recordings 1.37
+the stretch: 1 recordings 0.50, 3 recordings 0.24, 5 recordings 0.18, 10 recordings 0.12, 20 recordings 0.08
+
+6. OTHER LIMITS: chance that the places differ
+noise -34 dB or less, at most 2 of 100 clicks cut off, 3 minutes or more: 236 whales, 94 recordings: what comes back 0.0005, the stretch 0.0002
+noise -34 dB or less, at most 2 of 100 clicks cut off, 5 minutes or more: 175 whales, 78 recordings: what comes back 0.0002, the stretch 0.0002
+noise -34 dB or less, at most 5 of 100 clicks cut off, 3 minutes or more: 254 whales, 98 recordings: what comes back 0.0005, the stretch 0.0002
+noise -34 dB or less, at most 5 of 100 clicks cut off, 5 minutes or more: 185 whales, 80 recordings: what comes back 0.0002, the stretch 0.0002
+noise -34 dB or less, at most 100 of 100 clicks cut off, 3 minutes or more: 259 whales, 99 recordings: what comes back 0.0002, the stretch 0.0002
+noise -34 dB or less, at most 100 of 100 clicks cut off, 5 minutes or more: 187 whales, 80 recordings: what comes back 0.0002, the stretch 0.0002
+noise -36 dB or less, at most 2 of 100 clicks cut off, 3 minutes or more: 231 whales, 93 recordings: what comes back 0.0002, the stretch 0.0002
+noise -36 dB or less, at most 2 of 100 clicks cut off, 5 minutes or more: 171 whales, 77 recordings: what comes back 0.0002, the stretch 0.0002
+noise -36 dB or less, at most 5 of 100 clicks cut off, 3 minutes or more: 249 whales, 97 recordings: what comes back 0.0002, the stretch 0.0002   <- the plan
+noise -36 dB or less, at most 5 of 100 clicks cut off, 5 minutes or more: 181 whales, 79 recordings: what comes back 0.0002, the stretch 0.0002
+noise -36 dB or less, at most 100 of 100 clicks cut off, 3 minutes or more: 254 whales, 98 recordings: what comes back 0.0002, the stretch 0.0002
+noise -36 dB or less, at most 100 of 100 clicks cut off, 5 minutes or more: 183 whales, 79 recordings: what comes back 0.0002, the stretch 0.0002
+noise -38 dB or less, at most 2 of 100 clicks cut off, 3 minutes or more: 222 whales, 91 recordings: what comes back 0.0002, the stretch 0.0002
+noise -38 dB or less, at most 2 of 100 clicks cut off, 5 minutes or more: 166 whales, 76 recordings: what comes back 0.0002, the stretch 0.0002
+noise -38 dB or less, at most 5 of 100 clicks cut off, 3 minutes or more: 237 whales, 94 recordings: what comes back 0.0002, the stretch 0.0002
+noise -38 dB or less, at most 5 of 100 clicks cut off, 5 minutes or more: 175 whales, 78 recordings: what comes back 0.0002, the stretch 0.0002
+noise -38 dB or less, at most 100 of 100 clicks cut off, 3 minutes or more: 240 whales, 94 recordings: what comes back 0.0002, the stretch 0.0002
+noise -38 dB or less, at most 100 of 100 clicks cut off, 5 minutes or more: 177 whales, 78 recordings: what comes back 0.0002, the stretch 0.0002
+
+7. THE SAME HOURS READ TWICE: middle whale of an hour, first and second reading
+19 hours with whales that count in both. what comes back, dB: middle difference 1.09, rank correlation 0.86; the stretch: middle difference 0.11, rank correlation 0.71; the first return alone, dB: middle difference 2.55, rank correlation 0.56
+
+8. HOURS THAT T-2975 HAD OPENED for the length and the distance of the whales
+without them: 153 whales in 58 recordings; chance that the places differ: what comes back 0.0030, the stretch 0.0002
+with them alone: 96 whales in 39 recordings; chance that the places differ: what comes back 0.0074, the stretch 0.0237

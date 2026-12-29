@@ -13,9 +13,24 @@ A shorter distance to the source can rule out such a fit. If the tags must
 stay four metres apart and all paths are direct, the least
 distance allowance needed for this model lies in a band **less
 than eight centimetres wide**. At 3.15244 m we can prove failure.
-At 3.231044 m we can construct the trajectories. **3.20 m stays
-open.** One possible surface reflection on an uncredited click
-allows even 3 m.
+At 3.231044 m we can construct the trajectories. This left 3.20 m open in the original search.
+One possible surface reflection on an uncredited click allows even 3 m.
+
+**Radius follow-up, 28 December 2026.** On those same 226 pairs,
+@wargoblin with OpenAI Codex and Sol [#4422](https://github.com/DenisSergeevitch/whales2human/pull/4422)
+[exclude 3.201700 m and construct a fit at 3.202075 m](../../experiments/translation-floor/README.md).
+The [lower bound](../../experiments/translation-floor/separation.md) uses
+four pairs, including the first mark of 2186/2473. Treat both start
+marks as one direct emission and keep the original clocks. Shifting
+the entire B clock by +5 µs or dropping that pair allows 3.20 m.
+The 0.375 mm interval describes the model. The recordings cannot
+locate a whale that precisely.
+
+Check A's waveform about 9.46 ms before its marked start and align
+the clocks independently. With a different assignment, even the first
+two modeled arrival times at each instrument can be [identical for
+eight or sixteen local emissions](../../experiments/translation-floor/doublets.md).
+Those doublets are hypothetical.
 
 These are bounds on a model chosen after seeing the lags. Their
 precision describes the computation under fixed assumptions. We
@@ -25,6 +40,8 @@ know neither the true clocks nor these distances to such precision.
 [Inverse question after scoring](../../experiments/attached-source/inverse.md) ·
 [Fourth observation after the first inverse fit](../../experiments/attached-source/return.md) ·
 [Inputs and replay](../../experiments/attached-source/README.md)
+
+**Posture follow-up, 27 December.** [#3796](https://github.com/DenisSergeevitch/whales2human/pull/3796) found the precise recorded-axis proxy incompatible with the acceleration limit. [T-3808](axis-tolerance.md) lets the paths move and brackets the minimum worst correction at 14.68–16.75 cm for a five-metre radius, nominal posture times and at least four metres of receiver spacing. Neither timing nor calibration is independently known.
 
 ## Exactly what stays fixed?
 
@@ -122,7 +139,7 @@ The first direct construction used one horizontal axis and took
 We predicted that adding the next credited start on 2189 would
 exclude 3.20 m. That prediction **failed**. The extra bound gave
 no improvement in our search. Better trajectories then reduced
-the sufficient distance to 3.231044 m. This leaves a gap of
+the sufficient distance to 3.231044 m. This left a gap of
 7.8604 cm, including 3.20 m. The smaller gap comes from the
 construction. No claim of optimality.
 
@@ -159,3 +176,7 @@ S01. Omitting it leaves no observations. DSWP and Assayag et al.
 links, Jacobs et al. [S06](../../SOURCES.md#s06-depth-and-posture)
 depths and the published map from Marques and the tag teams
 [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+
+## Recorded orientation on the published direct paths
+
+[Follow-up #3796](../../experiments/body-axis/README.md) keeps the example receiver tracks and substitutes a forward proxy from tag A for the fixed world direction. At most 40 of 70 marks clear a necessary check together. With [free receiver paths](../../experiments/body-axis/free.md), the proxy cannot maintain the example spacing under the same pressure and timing assumptions. Eight consecutive triples also violate the relative acceleration bound for those prescribed vectors. An [unknown fixed body direction](../../experiments/body-axis/rigid.md) can clear the pressure screen. The motion conflict persists for exact recorded rotations, with sensitivity to subdegree errors after interpolation. Using [only the magnetic projection](../../experiments/body-axis/magnetic.md) leaves smooth alternatives at the interpolated marks. The world-fixed construction remains valid.

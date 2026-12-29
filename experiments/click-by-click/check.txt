@@ -1,0 +1,52 @@
+codas {'S19A': 3933, 'S04': 526, 'S62R': 797} left out {'S19A gap after a zero': 12, 'S04 under 4 clicks': 6, 'S04 no kind': 226, 'S62R under 4 clicks': 2, 'S62R repeated row': 78, 'S62R no kind': 307}
+pairs of rules 6 and 7, new days: {'S04': 26, 'S62R': 56} left out {'no slip': 3, 'echo': 5}
+pairs of rules 6 and 7, S19A: 277 left out {'no slip': 6}
+
+PART A
+S04 + S62R                                   pairs   69 gaps  202 units 11  raw -0.007  excess -0.103  95% -0.285 to +0.085  .3 EXCLUDED
+   rows by unit: {'sw140a': 33, 'sw140b': 39, 'CETI22-027': 37, 'CETI23-037': 6, 'CETI23-181': 6, 'CETI23-203': 30, 'CETI23-213': 3, 'CETI23-222': 9, 'CETI23-223': 15, 'CETI23-224': 12, 'CETI23-239': 12}
+S04 alone                                    pairs   24 gaps   72 units  2  raw -0.123  excess -0.394  95% -0.499 to -0.174  .3 EXCLUDED
+S62R alone                                   pairs   45 gaps  130 units  9  raw +0.034  excess -0.011  95% -0.265 to +0.168  .3 EXCLUDED
+S19A (seen before)                           pairs  244 gaps  709 units 17  raw +0.172  excess +0.014  95% -0.047 to +0.059  .3 EXCLUDED
+
+PART A, other readings (S04 + S62R)
+sw143a left out (unit not named in rule 4)   pairs   69 gaps  202 units 11  raw -0.007  excess -0.103  95% -0.285 to +0.085  .3 EXCLUDED
+100 ms counted to B's last click of the coda pairs   80 gaps  223 units 13  raw -0.035  excess -0.090  95% -0.245 to +0.076  .3 EXCLUDED
+echo test before the latest start is taken   pairs   69 gaps  202 units 11  raw -0.007  excess -0.103  95% -0.285 to +0.085  .3 EXCLUDED
+echo test by standard deviation              pairs   69 gaps  202 units 11  raw -0.007  excess -0.103  95% -0.285 to +0.085  .3 EXCLUDED
+A must have a slip before choosing           pairs   69 gaps  202 units 11  raw -0.007  excess -0.103  95% -0.285 to +0.085  .3 EXCLUDED
+known sides only (S04)                       pairs   12 gaps   36 units  2  raw -0.018  excess -0.008  95% -0.116 to -0.008  .3 EXCLUDED  (511 redraws void)
+200 draws of alternates in place of 20       pairs   69 gaps  202 units 11  raw -0.007  excess -0.074  95% -0.266 to +0.115  .3 EXCLUDED
+
+PART B
+tempo: pairs 240, dates 9
+  k0 +0.437 (+0.237 to +0.746)  k1 +0.385 (+0.028 to +0.728)  k1-k0/2 +0.167 (-0.026 to +0.385)  UNDECIDED
+  without 2014-04-24 (  9 pairs)  k0 +0.438  k1 +0.365
+  without 2014-04-29 (  3 pairs)  k0 +0.440  k1 +0.390
+  without 2015-03-02 (107 pairs)  k0 +0.517  k1 +0.555
+  without 2015-03-19 ( 18 pairs)  k0 +0.424  k1 +0.368
+  without 2015-03-26 ( 62 pairs)  k0 +0.347  k1 +0.299
+  without 2015-03-31 ( 30 pairs)  k0 +0.451  k1 +0.404
+  without 2015-04-01 (  2 pairs)  k0 +0.437  k1 +0.386
+  without 2015-04-10 (  8 pairs)  k0 +0.490  k1 +0.434
+  without 2016-05-13 (  1 pairs)  k0 +0.437  k1 +0.385
+
+first gap alone (no vote): pairs 240, dates 9
+  k0 +0.549 (+0.336 to +0.993)  k1 +0.478 (+0.099 to +0.980)  k1-k0/2 +0.204 (+0.015 to +0.509)  MOSTLY NOT THE DIVE
+  without 2014-04-24 (  9 pairs)  k0 +0.555  k1 +0.459
+  without 2014-04-29 (  3 pairs)  k0 +0.551  k1 +0.481
+  without 2015-03-02 (107 pairs)  k0 +0.677  k1 +0.729
+  without 2015-03-19 ( 18 pairs)  k0 +0.535  k1 +0.456
+  without 2015-03-26 ( 62 pairs)  k0 +0.433  k1 +0.362
+  without 2015-03-31 ( 30 pairs)  k0 +0.555  k1 +0.487
+  without 2015-04-01 (  2 pairs)  k0 +0.547  k1 +0.479
+  without 2015-04-10 (  8 pairs)  k0 +0.612  k1 +0.550
+  without 2016-05-13 (  1 pairs)  k0 +0.549  k1 +0.478
+
+PART B, other readings
+other side may be unknown: pairs 240, dates 9
+  k0 +0.437 (+0.237 to +0.746)  k1 +0.385 (+0.028 to +0.728)  k1-k0/2 +0.167 (-0.026 to +0.385)  UNDECIDED
+echo test first: pairs 240, dates 9
+  k0 +0.437 (+0.237 to +0.746)  k1 +0.385 (+0.028 to +0.728)  k1-k0/2 +0.167 (-0.026 to +0.385)  UNDECIDED
+echo by standard deviation: pairs 240, dates 9
+  k0 +0.437 (+0.237 to +0.746)  k1 +0.385 (+0.028 to +0.728)  k1-k0/2 +0.167 (-0.026 to +0.385)  UNDECIDED

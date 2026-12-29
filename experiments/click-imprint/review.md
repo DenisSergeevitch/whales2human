@@ -10,11 +10,11 @@ Use [the input commands](README.md#inputs-and-commands) through the download of 
 
 ```sh
 C=experiments/click-imprint
-uv run --no-project --python 3.12 --with numpy==2.2.6 python -I "$C/review.py" \
+uv run --no-project --python 3.12 --with numpy==2.2.6 python -I -X utf8 "$C/review.py" \
   "$D/S429C/clall.txt" --joined "$D/stretches-with-times.csv" > "$D/rebuilt.txt"
 head -n 4 "$D/rebuilt.txt"
 tail -n +5 "$D/rebuilt.txt" > "$D/check-clock.txt"
-tail -n +3 "$C/pings.txt" | cmp - "$D/check-clock.txt"
+tail -n +3 "$C/pings.txt" | git diff --no-index --ignore-cr-at-eol -- - "$D/check-clock.txt"
 ```
 
 The program verifies the [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) and [matching code](../click-maker/click_maker.py) hashes. Keep the joined table local. Tiago A. Marques and collaborators assembled the detections from multiple field teams, here 3S-2019-OPS. We found no separate redistribution terms for that file. The printed scores are agreements followed by comparisons. The last command should be silent. Only the two counts of rows in the full OSF audit are skipped in [pings.txt](pings.txt).
@@ -24,6 +24,29 @@ RC first aaa--abbbbbbbabaaaaabaaabaaabbaaaaaabbbbbbaaaaaaaa
 edge 44 44
 occupied 35 44
 generic 21 22
+```
+
+## Check line endings
+
+Git can write CRLF on checkout. For the matching code and the two CSVs,
+the replay converts CRLF to LF in memory before checking the original
+hashes. The external click file and OSF archive still require exact bytes.
+The commands use UTF-8 so the printed ± sign survives redirection.
+
+The [T-3707 ship check](../slow-owners/README.md) also reads
+`transmission_slots.csv`. Its [scorer](../slow-owners/score.py) applies
+the same conversion to that CSV only. Both replays pass the verified
+text straight to the CSV reader. The OSF byte range and the
+[S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) pressure file
+still require exact bytes. The [separate recount](../slow-owners/recount.py)
+already handles both line endings.
+
+Run the [five offline tests](test_review.py) from the repository root.
+They check LF, CRLF, edits to each file, disabled assertions, the
+T-3707 ship calculation on flat tracks and exact binary checks.
+
+```sh
+uv run --no-project --python 3.12 --with numpy==2.2.6 python -I experiments/click-imprint/test_review.py
 ```
 
 ## Read the intervals by hand
@@ -55,11 +78,11 @@ Both CSVs adapt [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals), Ale
 With the [pinned OSF download](intervals.md#replay) in D and a fresh output folder, regenerate both tables and compare
 
 ```sh
-uv run --no-project --python 3.12 --with numpy==2.2.6 python -I "$C/review.py" \
+uv run --no-project --python 3.12 --with numpy==2.2.6 python -I -X utf8 "$C/review.py" \
   "$D/S429C/clall.txt" --extract "$D/experiment_clean.RData" --out "$D/regenerated" \
   > "$D/from-archive.txt"
 cmp "$D/from-archive.txt" "$D/rebuilt.txt"
 for file in stretch_intervals.csv transmission_slots.csv; do
-  cmp "$C/$file" "$D/regenerated/$file"
+  git diff --no-index --ignore-cr-at-eol -- "$C/$file" "$D/regenerated/$file"
 done
 ```

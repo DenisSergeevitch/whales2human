@@ -1,0 +1,5 @@
+# Does non-overlap change the sign of the clean-history gain?
+
+Exploratory sensitivity using the six known [#3645 held mixtures](../weaker-arrivals/held-plan.md) and their unchanged clean flags. Within each isolated clip keep eligible six-mark starts whose zero-based original mark index has a specified remainder modulo six. Sweep all six remainders without choosing a winner. Compare recent_past against standard and against loud_past on identical windows. Report clean counts, net counts and signs for each mixture and pooled, plus the equal-mixture mean net fraction.
+
+For each contrast separately allow one phase per clip. Sum clip minima and maxima for sharp pooled count bounds. Enumerate the 36 phase combinations per mixture for sharp bounds on its net fraction, averaging these bounds for equal mixtures. Empty subsets add zero counts but exclude undefined fractions and disclose missing support. Require positive gain for every phase and every mixture for a stable positive sign. Compare to the published two-point mean gain target against standard. This only prevents index reuse within a phase. Mixtures and phases share signals, and worst choices use hindsight.

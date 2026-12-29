@@ -1,0 +1,13 @@
+sampled possible combinations 761 10 14
+matches dates 10 3
+2015-03-02 3
+2015-03-19 3
+2015-03-26 4
+variable adjacent control signed_standardized_difference
+elapsed_s 8.948410 9.494000 -0.142171
+depth_m 0.801660 0.937494 -0.203116
+pitch_deg 3.713784 4.434797 -0.259894
+valid_first 5.100000 5.100000 0.000000
+valid_second 5.000000 5.000000 0.000000
+passes count, dates, balance False False False
+Stop before matched outcomes

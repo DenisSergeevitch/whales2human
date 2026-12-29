@@ -1,0 +1,211 @@
+sound,track,s,east,north,depth,whale
+full sound,1,15,13704,6143,674,1
+full sound,1,35,13689,6149,675,1
+full sound,1,55,13659,6164,668,1
+full sound,1,75,13620,6146,867,1
+full sound,1,95,13628,6229,669,1
+full sound,1,115,13628,6231,662,1
+full sound,1,155,13658,6275,710,1
+full sound,1,175,13668,6313,648,1
+full sound,1,195,13675,6337,661,1
+full sound,1,215,13595,6162,69,1
+full sound,1,255,13651,6377,676,1
+full sound,1,275,13608,6386,691,1
+full sound,1,295,13583,6391,696,1
+full sound,1,315,13561,6389,685,1
+full sound,1,355,13520,6550,944,1
+full sound,1,395,13503,6521,1118,1
+full sound,1,435,13415,6498,670,1
+full sound,1,455,13414,6499,676,1
+full sound,1,475,13373,6533,664,1
+full sound,1,495,13363,6541,669,1
+full sound,1,535,13316,6619,603,1
+full sound,1,555,13312,6620,602,1
+full sound,1,575,13304,6610,699,1
+full sound,1,595,13326,6760,1035,1
+full sound,1,615,13305,6758,890,1
+full sound,1,635,13275,6721,648,1
+full sound,1,655,13231,6658,349,1
+full sound,1,695,13187,6730,649,1
+full sound,1,715,13186,6729,642,1
+full sound,1,775,13123,6677,630,1
+full sound,1,815,13053,6642,597,1
+full sound,1,835,13043,6622,633,1
+full sound,1,875,13021,6565,899,1
+full sound,1,995,12827,6507,630,1
+full sound,1,1015,12803,6507,608,1
+full sound,1,1055,12735,6510,575,1
+full sound,2,35,17485,6498,892,3
+full sound,2,55,17478,6501,898,3
+full sound,2,75,17435,6498,785,3
+full sound,2,95,17432,6497,744,3
+full sound,2,115,17406,6486,717,3
+full sound,2,335,17398,6053,1506,3
+full sound,2,435,17103,6286,523,3
+full sound,2,575,16802,6501,497,3
+full sound,2,735,16952,6866,852,3
+full sound,2,755,16947,6868,884,3
+full sound,2,775,16921,6911,664,3
+full sound,2,795,16910,6885,1580,3
+full sound,2,835,16901,7013,69,3
+full sound,2,855,16904,7021,37,3
+full sound,2,875,16894,7026,72,3
+full sound,2,915,16862,7032,130,3
+full sound,2,935,16805,6988,716,3
+full sound,2,955,16764,7011,595,3
+full sound,2,975,16757,7014,654,3
+full sound,3,315,11640,445,484,none
+full sound,3,335,11606,434,576,none
+full sound,3,375,11541,492,373,none
+full sound,3,415,11476,475,349,none
+full sound,3,475,11337,312,896,none
+full sound,3,515,11285,242,1600,none
+full sound,3,595,11191,283,633,none
+full sound,3,615,11155,252,621,none
+full sound,3,655,11116,237,664,none
+full sound,4,135,18334,7331,878,2
+full sound,4,155,18332,7345,963,2
+full sound,4,175,18342,7372,900,2
+full sound,4,195,18336,7390,1095,2
+full sound,4,215,18350,7469,957,2
+full sound,4,235,18351,7481,1029,2
+full sound,4,255,18375,7513,947,2
+full sound,4,295,18404,7622,809,2
+full sound,4,315,18359,7606,1048,2
+full sound,4,815,17862,7966,1146,2
+full sound,4,835,17769,7908,1528,2
+full sound,4,855,17787,7921,1237,2
+full sound,4,875,17738,7888,1342,2
+full sound,4,895,17688,7868,1228,2
+full sound,4,915,17692,7873,1215,2
+full sound,4,935,17694,7875,1224,2
+full sound,4,955,17706,7872,1139,2
+full sound,4,975,17704,7865,1188,2
+full sound,4,995,17701,7864,1212,2
+full sound,4,1035,17720,7889,964,2
+full sound,4,1095,17708,7867,1159,2
+full sound,4,1115,17708,7864,1182,2
+full sound,4,1135,17694,7852,1369,2
+full sound,4,1175,17681,7857,1508,2
+full sound,5,335,17387,6635,438,3
+full sound,5,355,17170,6557,1048,3
+full sound,5,375,17216,6575,1000,3
+full sound,5,395,17222,6582,946,3
+full sound,5,455,17191,6660,875,3
+full sound,5,475,17186,6662,901,3
+full sound,6,535,17186,8017,724,4
+full sound,6,555,17183,8014,764,4
+full sound,6,575,17174,8076,703,4
+full sound,6,595,17172,8075,723,4
+full sound,7,655,10635,9941,170,none
+full sound,7,675,10643,9876,268,none
+full sound,7,695,10640,9872,268,none
+echoes taken out,1,15,13705,6142,675,1
+echoes taken out,1,35,13689,6149,676,1
+echoes taken out,1,55,13659,6165,668,1
+echoes taken out,1,75,13621,6145,869,1
+echoes taken out,1,95,13628,6230,667,1
+echoes taken out,1,115,13628,6231,661,1
+echoes taken out,1,155,13658,6275,711,1
+echoes taken out,1,175,13664,6300,684,1
+echoes taken out,1,195,13672,6332,604,1
+echoes taken out,1,235,13636,6392,608,1
+echoes taken out,1,275,13608,6387,691,1
+echoes taken out,1,295,13583,6391,695,1
+echoes taken out,1,315,13562,6389,687,1
+echoes taken out,1,395,13504,6518,1129,1
+echoes taken out,1,435,13415,6498,668,1
+echoes taken out,1,455,13414,6499,677,1
+echoes taken out,1,475,13374,6532,665,1
+echoes taken out,1,495,13362,6541,671,1
+echoes taken out,1,515,13294,6415,235,1
+echoes taken out,1,555,13309,6613,624,1
+echoes taken out,1,575,13304,6613,687,1
+echoes taken out,1,595,13335,6774,1206,1
+echoes taken out,1,615,13315,6733,992,1
+echoes taken out,1,635,13275,6721,647,1
+echoes taken out,1,655,13242,6687,462,1
+echoes taken out,1,695,13189,6729,651,1
+echoes taken out,1,715,13186,6730,641,1
+echoes taken out,1,775,13123,6677,628,1
+echoes taken out,1,795,13071,6537,1056,1
+echoes taken out,1,815,13054,6642,598,1
+echoes taken out,1,835,13044,6622,634,1
+echoes taken out,1,875,13009,6562,658,1
+echoes taken out,1,995,12826,6508,627,1
+echoes taken out,1,1015,12803,6506,609,1
+echoes taken out,1,1035,12826,6564,970,1
+echoes taken out,1,1055,12735,6508,581,1
+echoes taken out,2,35,17485,6498,898,3
+echoes taken out,2,55,17478,6501,885,3
+echoes taken out,2,75,17425,6495,831,3
+echoes taken out,2,95,17407,6486,794,3
+echoes taken out,2,115,17407,6485,715,3
+echoes taken out,2,135,17350,6482,807,3
+echoes taken out,2,195,17285,6525,817,3
+echoes taken out,2,335,17410,6073,921,3
+echoes taken out,2,435,17115,6314,334,3
+echoes taken out,2,555,16792,6482,422,3
+echoes taken out,2,575,16803,6501,494,3
+echoes taken out,2,595,16807,6540,617,3
+echoes taken out,2,735,16952,6866,851,3
+echoes taken out,2,755,16947,6868,878,3
+echoes taken out,2,775,16926,6921,500,3
+echoes taken out,2,795,16910,6885,1588,3
+echoes taken out,2,815,16906,6999,20,3
+echoes taken out,2,835,16906,7006,20,3
+echoes taken out,2,855,16904,7021,34,3
+echoes taken out,2,875,16891,7025,89,3
+echoes taken out,2,915,16830,6993,667,3
+echoes taken out,2,935,16803,6988,709,3
+echoes taken out,2,955,16764,7012,592,3
+echoes taken out,2,975,16757,7014,659,3
+echoes taken out,3,175,11771,466,407,none
+echoes taken out,3,255,11721,437,368,none
+echoes taken out,3,315,11629,459,452,none
+echoes taken out,3,375,11541,491,376,none
+echoes taken out,3,415,11480,483,338,none
+echoes taken out,3,555,11268,428,301,none
+echoes taken out,3,595,11188,272,655,none
+echoes taken out,3,615,11156,243,640,none
+echoes taken out,3,655,11116,235,670,none
+echoes taken out,4,55,18352,7170,893,2
+echoes taken out,4,135,18333,7333,896,2
+echoes taken out,4,155,18333,7346,954,2
+echoes taken out,4,175,18344,7373,893,2
+echoes taken out,4,195,18338,7391,1075,2
+echoes taken out,4,215,18352,7472,1018,2
+echoes taken out,4,235,18347,7477,1065,2
+echoes taken out,4,295,18401,7619,825,2
+echoes taken out,4,315,18358,7606,1058,2
+echoes taken out,4,815,17866,7969,1289,2
+echoes taken out,4,835,17794,7926,1568,2
+echoes taken out,4,855,17788,7922,1235,2
+echoes taken out,4,875,17737,7887,1353,2
+echoes taken out,4,895,17688,7868,1226,2
+echoes taken out,4,915,17692,7873,1238,2
+echoes taken out,4,935,17694,7874,1230,2
+echoes taken out,4,955,17706,7872,1144,2
+echoes taken out,4,975,17704,7866,1184,2
+echoes taken out,4,995,17702,7865,1193,2
+echoes taken out,4,1035,17720,7888,972,2
+echoes taken out,4,1095,17709,7869,1130,2
+echoes taken out,4,1115,17709,7864,1181,2
+echoes taken out,4,1135,17694,7852,1369,2
+echoes taken out,4,1155,17694,7869,1243,2
+echoes taken out,5,675,10640,9879,273,none
+echoes taken out,5,695,10640,9872,270,none
+echoes taken out,6,535,17216,8045,473,4
+echoes taken out,6,555,17184,8014,760,4
+echoes taken out,6,575,17174,8076,703,4
+echoes taken out,6,595,17172,8075,722,4
+echoes taken out,7,335,17171,6560,977,3
+echoes taken out,7,355,17171,6557,1048,3
+echoes taken out,7,375,17217,6575,997,3
+echoes taken out,7,395,17223,6584,942,3
+echoes taken out,7,455,17190,6660,881,3
+echoes taken out,7,575,17078,6756,781,3
+echoes taken out,7,775,16810,6467,607,3
+echoes taken out,7,795,16789,6437,290,3
+echoes taken out,7,815,16784,6430,276,3
+echoes taken out,7,835,16893,6366,428,3

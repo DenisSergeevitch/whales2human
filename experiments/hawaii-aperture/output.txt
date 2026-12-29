@@ -1,0 +1,54 @@
+1706 [-348.07 -349.05 -350.05 -386.37 -387.33 -388.33]
+copies 2500 {'outside': 0, 'inside': 187} of 201
+copies 2800 {'outside': 14, 'inside': 187} of 201
+1706_20170716_035021_568.flac 1326
+old {'six': 19, 'rival': 10, 'geometry': 9, 'disagreement': 9, 'rear': 3, 'bounds': 3} gain/loss/changed 0 0 0
+{} MAE -
+wide {'six': 29, 'rival': 17, 'geometry': 12, 'disagreement': 8, 'rear': 2, 'bounds': 2, 'front': 4} gain/loss/changed 0 0 0
+{} MAE -
+shift {'six': 16, 'geometry': 10, 'rear': 3, 'disagreement': 8, 'bounds': 3, 'front': 3, 'rival': 6} gain/loss/changed 0 0 0
+{} MAE -
+1706_20170716_035121_568.flac 1664
+old {'six': 55, 'rival': 17, 'geometry': 38, 'disagreement': 38, 'front': 2, 'rear': 2, 'bounds': 1} gain/loss/changed 0 0 0
+{} MAE -
+wide {'six': 67, 'rival': 22, 'geometry': 45, 'disagreement': 43, 'front': 4, 'rear': 4, 'bounds': 2} gain/loss/changed 0 0 0
+{} MAE -
+shift {'six': 52, 'rival': 17, 'geometry': 35, 'disagreement': 34, 'rear': 4, 'bounds': 3, 'front': 1} gain/loss/changed 0 0 0
+{} MAE -
+1706_20170716_035221_568.flac 2458
+old {'six': 86, 'geometry': 44, 'disagreement': 41, 'rival': 42, 'rear': 6, 'front': 7, 'bounds': 3} gain/loss/changed 0 0 0
+{} MAE -
+wide {'six': 97, 'geometry': 45, 'disagreement': 42, 'rival': 52, 'front': 8, 'bounds': 3, 'rear': 5} gain/loss/changed 0 0 0
+{} MAE -
+shift {'six': 78, 'rival': 39, 'geometry': 39, 'disagreement': 38, 'rear': 6, 'bounds': 5, 'front': 3} gain/loss/changed 0 0 0
+{} MAE -
+1706 old 0 -
+1706 wide 0 -
+1706 shift 0 -
+1705 [-335.82 -336.8  -337.8  -364.97 -365.93 -366.92]
+copies 2500 {'inside': 201} of 201
+copies 2800 {'inside': 201} of 201
+1705_20171028_204027_033.flac 1052
+old {'six': 1016, 'accepted': 834, 'rival': 148, 'geometry': 34, 'rear': 28, 'disagreement': 20, 'bounds': 9, 'front': 5} gain/loss/changed 0 0 0
+{'no B history': 356, 'no A': 14, 'scored': 407, 'missing': 29, 'possible copy': 1, 'edge': 27} MAE 161.538514 160.249822 157.228133 159.889502
+wide {'six': 1017, 'accepted': 829, 'rival': 152, 'geometry': 36, 'rear': 28, 'disagreement': 22, 'bounds': 10, 'front': 5} gain/loss/changed 0 5 0
+{'no B history': 354, 'no A': 14, 'scored': 404, 'missing': 29, 'possible copy': 1, 'edge': 27} MAE 163.655928 162.173803 159.321337 161.839613
+shift {'six': 415, 'geometry': 154, 'disagreement': 150, 'rival': 236, 'accepted': 25, 'outside': 5, 'rear': 33, 'bounds': 16, 'front': 1} gain/loss/changed 1 810 24
+{'no B history': 24, 'edge': 1} MAE -
+1705_20171028_204127_033.flac 1159
+old {'six': 1100, 'rival': 170, 'accepted': 897, 'geometry': 33, 'rear': 28, 'disagreement': 17, 'bounds': 7, 'front': 2} gain/loss/changed 0 0 0
+{'no B history': 418, 'no A': 6, 'scored': 419, 'missing': 25, 'edge': 29} MAE 143.011838 143.262303 138.168902 142.244218
+wide {'six': 1101, 'rival': 177, 'accepted': 892, 'geometry': 32, 'rear': 27, 'disagreement': 17, 'bounds': 7, 'front': 2} gain/loss/changed 0 5 0
+{'no B history': 414, 'no A': 6, 'scored': 417, 'missing': 26, 'edge': 29} MAE 142.538981 143.037674 137.635396 142.014706
+shift {'six': 536, 'geometry': 177, 'disagreement': 175, 'rival': 292, 'rear': 33, 'accepted': 67, 'outside': 8, 'bounds': 15, 'front': 2} gain/loss/changed 5 835 62
+{'no B history': 63, 'edge': 4} MAE -
+1705_20171028_204227_033.flac 1126
+old {'six': 1063, 'geometry': 27, 'rear': 18, 'accepted': 860, 'rival': 176, 'front': 7, 'disagreement': 16, 'bounds': 9} gain/loss/changed 0 0 0
+{'no B history': 356, 'no A': 7, 'scored': 438, 'possible copy': 2, 'missing': 24, 'already started': 1, 'edge': 32} MAE 139.162797 142.722714 134.007032 140.414592
+wide {'six': 1066, 'geometry': 32, 'rear': 23, 'accepted': 857, 'rival': 177, 'front': 7, 'disagreement': 20, 'bounds': 13} gain/loss/changed 0 3 0
+{'no B history': 355, 'no A': 7, 'scored': 436, 'possible copy': 2, 'missing': 24, 'already started': 1, 'edge': 32} MAE 140.738704 144.471967 135.667913 142.012334
+shift {'six': 471, 'rival': 247, 'geometry': 167, 'rear': 35, 'disagreement': 161, 'accepted': 57, 'outside': 7, 'bounds': 18, 'front': 3} gain/loss/changed 13 816 44
+{'no B history': 48, 'edge': 9} MAE -
+1705 old 1264 147.643544 148.545199 142.863687 147.291888
+1705 wide 1257 148.701531 149.685524 143.922824 148.385612
+1705 shift 0 -

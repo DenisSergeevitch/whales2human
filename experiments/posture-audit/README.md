@@ -6,6 +6,8 @@
 
 This checks our records. It says nothing new about whales.
 
+**Corrected and widened on 27 December 2026,** [#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765). The first version read the number that decides first. For T-921 that was one of four measures, and for T-936 we gave the wrong one of its controls. Now a program has compared every line of both outputs. No further verdict changes. But 95 more statements on 62 pages turn round with the posture put right: [every line](#every-line-not-only-the-one-that-decides).
+
 ## The verdicts that change
 
 | Study | What its rule asks | As published | Posture put right | Verdict |
@@ -14,7 +16,7 @@ This checks our records. It says nothing new about whales.
 | [Stroke replay](../../theories/failed/stroke-replay.md) [#1800](https://github.com/DenisSergeevitch/whales2human/pull/1800), @ormeilu | both signals weaken in more than half of the stable late crossings, at least five of them | 4 of 8 | 3 of 5 | failed by one case → **the majority rule passes** |
 | [Stroke pause](../../theories/current/stroke-pause.md) T-426, @Takexito | mean gain from the coda above 0, else it fails | +.0000687 | −.0002027 | inconclusive → **fails** |
 | [Motion context](../../theories/current/motion-context.md) T-921, @weals-theater | the first gap beats the whale's own history on the alternate tags too | +.00027 | −.00240 | first gap "open" → **retired** |
-| [Which pause](../../theories/current/motion-transfer-test.md) T-936, @weals-theater | the same against every control: history; that of T-921 | +.00147; +.00027 | −.00039; −.00240 | first gap "open" → **retired** |
+| [Which pause](../../theories/current/motion-transfer-test.md) T-936, @weals-theater | the first gap beats each of its four controls on both sets of tags, least gain on the alternate ones | +.00140 | −.00202 | first gap "open" → **retired** |
 | [Expected turn](../../theories/current/expected-turn.md) T-642, @ormeilu | any saving on the three later dates | +0.119% | −0.057% | passed → **fails the later check** |
 
 - **T-588.** The other parts of its rule hold too: a gain on 3 of 3 later dates (2 before, 2 asked), and +1.110 over the mean of the reassigned labels (+1.197 before, 1.0 asked). The date that spoiled the average, 1 April 2015, goes from −1.015 to +1.334. Its tag 091a is one of the ten that drift. With labels made by hand the forecast still loses, −3.76.
@@ -34,14 +36,16 @@ A program that reads roll, `Aw` or `Mw` beside the pitch or the heading ran twic
 | [Lull timing](../../theories/failed/lull-timing.md) T-931, @Waland2 | at least .002 saved on the later dates too, else it is retired | +.0022 | −.0120 | +.0027 | inconclusive → **retired in the mixed run only** |
 | [Weighted dates](../../theories/current/date-weights.md) T-2251, ours | p above .05: not supported | .0215 | .0550 | .0120 | inconclusive → **not supported in the mixed run only** |
 | [Turn path](../../theories/current/turn-path.md#does-the-april-clock-matter) T-429, @weals-theater | a gain above 0 under the second clock of 091a | −.0000053 | −.0025 | +.0000031 | by the letter, and in the whole run only |
+| [Motion context](../../theories/current/motion-context.md) T-921, @weals-theater, Return and Cross | a gain above 0 over every control on both sets of tags, least gain of each | −.00085, −.00159 | −.00027, −.00100 | +.00006, +.00018 | retired → **open** by the letter, and in the whole run only |
 | [Coda clock](../../theories/current/coda-clock.md) [#488](https://github.com/DenisSergeevitch/whales2human/pull/488), @weals-theater | nothing: the best gain found after the score | −.0037 | +.0120 | −.0033 | none hangs on it |
 
-T-921, T-936 and T-642 change in both runs. The second program of T-429 agrees with the first, .0076, .0404 and .0076. The average of T-931 over all start points falls below .002 on the earlier dates in the mixed run only, +.0022, +.0017 and +.0022, and loses on the later ones in all three. The page of T-429 already calls that prediction inconclusive on files with the compass repaired, where p is .016, and .030 without the largest date. [decisions.csv](decisions.csv) has both runs for every deciding number that was read beside the roll. Programs that read roll, `Aw` or `Mw` and neither pitch nor heading get nothing new in the mixed run. We ran 45 such commands that way too, and each printed what it had printed before.
+The first gap of T-921, T-936 and T-642 change in both runs. The second program of T-429 agrees with the first, .0076, .0404 and .0076. The average of T-931 over all start points falls below .002 on the earlier dates in the mixed run only, +.0022, +.0017 and +.0022, and loses on the later ones in all three. The page of T-429 already calls that prediction inconclusive on files with the compass repaired, where p is .016, and .030 without the largest date. [decisions.csv](decisions.csv) has both runs for every deciding number that was read beside the roll. Programs that read roll, `Aw` or `Mw` and neither pitch nor heading get nothing new in the mixed run. We ran 45 such commands that way too, and each printed what it had printed before.
 
 ## By the letter only
 
-Five more numbers cross the limit of their own rule, by next to nothing, in a side question or in one condition of several.
+Six more claims cross the limit of their own rule, by next to nothing, in a side question or in one condition of several.
 
+- **Return and Cross** in [motion context](../../theories/current/motion-context.md) T-921, @weals-theater. The page retires three of its four measures. Two of them now beat every control on both sets of tags, by .00006 and .00018 at least, so by the letter of its rule they are open. They are retired again in the mixed run, and in the whole run without the windows that cross a jump of the repair (−.00012 and −.00023). We missed this in the first version.
 - [Later motion](../../theories/failed/later-motion.md) T-276, @TeaOwl, retires its transfer for a saving of zero or less. The saving goes from −.0099 to +.0000026.
 - The [clock check](../../theories/failed/listener-clock.md) [#169](https://github.com/DenisSergeevitch/whales2human/pull/169) (F05), @Waland2, goes from −.00002 to +.00029 in one release and stays below zero in the other. Still none of nine fast openings comes before a deeper move.
 - [Turn path](../../theories/current/turn-path.md#does-the-april-clock-matter) T-429, @weals-theater, asks for a gain above zero under both possible clocks of 091a. Under the second one it goes from −.0000053 to +.0000031.
@@ -71,9 +75,49 @@ Five more numbers cross the limit of their own rule, by next to nothing, in a si
 
 Some small gains turn round far from their limits. The [turn reversal](../../theories/failed/turn-reversal.md) of T-103 goes from +0.76% to −0.43% where 2% are asked, the [hydrocue](../../theories/failed/hydrocue.md) of T-756 from +0.61% to −0.78% and on later dates from +0.14% to −1.27%, also of 2%, and the [five-second pulse](../../theories/failed/pulse-turn-5s.md) from −0.04% to +0.30% of 5%. The extra turn after an [unanswered call](../../theories/failed/unanswered-turn.md), #1943, goes from +2.1° to −1.3°, and both intervals hold zero. All four had failed and still do.
 
+## Every line, not only the one that decides
+
+A command prints many numbers, and a page says more than its verdict. So on 27 December we ran 667 of the 668 tested commands once more, as published, with the posture put right, and as published again. [lines.py](lines.py) lists every line that then says something else: a *p* on the other side of .05, .025 or .01, an interval that begins or stops to hold zero, a number that changes its sign, a "k of n" on the other side of a half, or two numbers that change places. [lines.csv](lines.csv) has the 1,422 whose published number stands on the page of the study. We read them with the page beside us. [The rules](plan.md#added-on-27-december-2026-0304-utc-a-correction-and-what-it-looks-for) say what counts.
+
+**Eight criteria fall on the other side without a change of the verdict,** because another criterion decides it both times:
+
+| Study | Its criterion | As published | Posture put right |
+| --- | --- | ---: | ---: |
+| [Step radius](../../theories/current/step-radius.md) T-916, @weals-theater | gain over the same signal measured earlier, lower end of its 95% range above 0 | +.000016 | −.001048 |
+| [Stretch](../../theories/current/stretch.md) T-212, @Waland2 | a saving above 0 with any one date left out, least of three, degrees | −.0085 | +.0118 |
+| [Hydrocue](../../theories/failed/hydrocue.md) T-756, @weals-theater | H3 saves 2% on the first dates | 2.02% | .85% |
+| [Quorum descent](../../theories/current/quorum-descent.md) T-1416, @meowfield | second question B saves .01 | −.00123 | +.01150 |
+| [Pitch phase](../../theories/failed/pitch-phase.md) T-408, @9yocat-rgb | a gain of .01 on the first dates without the disputed calls | .0118 | .0002 |
+| [Second sensor](../../theories/failed/second-sensor.md) T-426, @vezmenov | the forecast of a joint delay gains on the later dates | −.00153 | +.00450 |
+| [Rare turn](../../theories/failed/rare-turn.md) T-369, @Takexito | two rows of the table made after the score save anything | +.00049 | −.01385, −.01397 |
+| [Rhythm disruption](../../theories/failed/rhythm-disruption.md) T-874, @felixjkee | a positive slope in 5 of 6 folds | 5 | 4 |
+
+**87 more sentences no longer hold.** With those above that makes 107 on 70 pages, all in [sentences.csv](sentences.csv) with both numbers. These matter most to somebody who builds on the page:
+
+| Study | On the page | Posture put right |
+| --- | --- | --- |
+| [Even step](../../theories/current/scan-step.md) T-1894, @boris-timofeenko | Sideways on three more tags "one whale of the three carries it", and "Where the nose swings back it is no weaker" | Two of the three do, −.88, −.88 and +.06. Swinging back it is weaker, −.82 against −1.04 |
+| [Own turn](../../theories/current/caller-own-turn.md) T-1938, @aklto | "randomly placed labels earn +1.02 of the +2.83", which is "why the rotation null centres above zero (+0.82)". And a coda made later "gained about as much as the real coda (+3.57 against +2.83)" | −.78 of +1.67, and the null lies at −1.29. The later coda gains more than twice as much, +3.82 |
+| [Stroke pause](../../theories/current/stroke-pause.md) T-426, @Takexito | Late strokes after a coda "+0.093, 95% +0.008 to +0.173" when whole dives are drawn | −.022 to +.147 |
+| [Swing](../../theories/current/swing.md) T-572, @Oyshoboy | "All three rising cases lost (mean gain −0.428°)" | Four cases, and they gain .844° |
+| [Paired turn](../../theories/current/paired-turn-cue.md) T-341, @ildarshidullin-png | "The .000188 gain rests entirely on 090" | It is a loss of .00105 |
+| [Motion context](../../theories/current/motion-context.md) T-921, @weals-theater | With one opening for each caller the first gap helps, .0966 to .0958, and "The other three cues still lost to history" | It hurts, .1100 to .1115. Return wins, .1286 against .1305 |
+| [Which pause](../../theories/current/motion-transfer-test.md) T-936, @weals-theater | "training still hurt the 13 May forecast" | It helps by .0002 |
+| [Coda 1547](../../theories/failed/coda-1547.md), [1536](../../theories/failed/coda-1536.md) and [1380](../../theories/current/coda-1380.md), @weals-theater | On how many dates the update loses to the shared history or to one whale's own | One date more or less each time |
+| [Turns and motion](../../theories/failed/turns-motion.md) [#1378](https://github.com/DenisSergeevitch/whales2human/pull/1378), @unomat20b | "The pair gain of 0.68% is below 2%, with two winning days" | A loss of 1.09%, one winning day |
+| [Turn reversal](../../theories/failed/turn-reversal.md) T-103, @SeiOkami | The extra gap "gave a 2.58% improvement" in one check | A loss of .41% |
+| [Recipient turn](../../theories/failed/recipient-turn.md) T-13, @KarimovDev | "That 0.075° saving" | A loss of .055° |
+| [Coda 1134](../../theories/failed/coda-1134.md) T-1134, @weals-theater | "Only 078 improved and that gain fell below 0.002" | Only 090 improves, by .0060 |
+| [Even pitch](../../theories/failed/even-pitch.md) T-1361, @SergeyRolich | With the clock a second later the forecast is "still above holding at 8.627°" | It falls below, 8.476° against 8.733° |
+| [Axis order](../../theories/failed/axis-order.md) T-670, @weals-theater | The interval of the loss was "[−0.000809, −0.000126]" | −.001045 to +.000263 |
+| [Belly up](../../theories/failed/belly-up.md) T-1908, @boris-timofeenko | "The closer the comparison is kept within one dive, the smaller the difference", 2.5%, 1.9% and 1.5% | 3.5%, 4.2% and 3.0%. It is about roll, so this is open |
+| [Spectral order](../../theories/failed/spectral-order-turn.md) [#1788](https://github.com/DenisSergeevitch/whales2human/pull/1788), @ormeilu | "Repeating B's last turn beat both forecasts overall" | Both beat it, .5090 and .5144 against .5545 |
+
+Most of these pages had failed before, and they still do. **A number that turns round is no evidence for the other side.** So this is a list of remarks not to build on, and no list of new findings. The program does not see everything. It knows a line by its words, so where one run prints a line more it can compare two lines that do not belong together. It does not look for two numbers that change places in different files or more than three lines apart. It leaves out what stands more than 12 times in an output and tables of more than 80 rows. We searched those once with a copy without that limit. They gave one sentence more, that on the even pitch. And a sentence without a number is out of its reach.
+
 ## How close the others are
 
-[decisions.csv](decisions.csv) gives 341 deciding numbers of 245 studies, before and after, with the limit where the study has one and the room left to it on both sides. We picked them by hand from the rule of each study, with both outputs in front of us. Of the 304 with a limit, 13 cross it, and all of them stand above. These come closer by more than half without crossing:
+[decisions.csv](decisions.csv) gives 347 deciding numbers of 245 studies, before and after, with the limit where the study has one and the room left to it on both sides. We picked them by hand from the rule of each study, with both outputs in front of us. Of the 310 with a limit, 16 cross it, in 13 studies, and all of them stand above. These come closer by more than half without crossing:
 
 | Study | Number | Limit | As published | Posture put right |
 | --- | --- | ---: | ---: | ---: |
@@ -87,6 +131,7 @@ Some small gains turn round far from their limits. The [turn reversal](../../the
 | [Quorum descent](../../theories/current/quorum-descent.md) T-1416 | log loss saved on the shallow cohort | at least 0.01 | −0.01106 | 0.00092 |
 | [Coda 1482](../../theories/failed/coda-1482.md) T-1482 | gain over the forecast from both whales' histories | at least 0.002 | −0.00475 | 0.001703 |
 | [Turn reversal placebo](../../theories/failed/turn-reversal-placebo.md) T-103 | reversals before the call | at least 10 | 16 | 12 |
+| [Motion context](../../theories/current/motion-context.md) T-921 | least gain of Cross over its controls: original tags | more than 0 | 0.000384 | 0.000181 |
 | [Belly up](../../theories/failed/belly-up.md) T-1908 | right side up against left side up, two-sided p | at most 0.025 | 0.4326 | 0.0629 |
 | [Date weights](../../theories/current/date-weights.md) T-2251 | by kind of coda, dates weighted, all 14 tags: largest of five measures, p | at most 0.01 | 0.0215 | 0.012 |
 | [Thirty checks](../../theories/failed/thirty-checks.md) T-429 | C6, largest p with one date left out | at most 0.05 | 0.0957 | 0.0518 |
@@ -133,7 +178,7 @@ All at `main` commit `bf37bffd4`. The [plan](plan.md) has the rules and every la
 
 53 more commands are listed twice. A program stands in the first row that fits one of its commands. 65 chosen programs have no published command and are not run. [chosen.csv](chosen.csv) names them. Two more short programs stand inside a page and in no file, in `experiments/README.md` from line 38847 and in `experiments/stay-witness.md` from line 314. We did not run them.
 
-**Lists 3 to 8 are a look after the fact.** The plan had each of the first two before its runs. Lists 3 to 5 were first pushed at 17:09 and 17:28 UTC, when we had read most results of the first two, and most commands of the third had run before its exact rule stood. Lists 6 to 8 came after we had read all the others. The eighth began with the [review](https://github.com/DenisSergeevitch/whales2human/pull/2669#pullrequestreview-6499776054), which found that we had skipped every command started with `python -m`. All six verdicts that change come from lists 1 and 2, where 279 of the 341 deciding numbers stand. The other 62 change none.
+**Lists 3 to 8 are a look after the fact.** The plan had each of the first two before its runs. Lists 3 to 5 were first pushed at 17:09 and 17:28 UTC, when we had read most results of the first two, and most commands of the third had run before its exact rule stood. Lists 6 to 8 came after we had read all the others. The eighth began with the [review](https://github.com/DenisSergeevitch/whales2human/pull/2669#pullrequestreview-6499776054), which found that we had skipped every command started with `python -m`. All six verdicts that change come from lists 1 and 2, where 285 of the 347 deciding numbers stand. The other 62 change none.
 
 - **Tested** means that both runs finish and the raw one gives the numbers on the page. A program compared them first, and where it found too few we compared by hand. The column `numbers` says how. `moved_1pct` and `moved_5pct` give the share of printed numbers that move by more than 1% and 5%, for the 461 commands of the other lists than the third whose two outputs have the same count of numbers. Two runs that stop with the same error do not count, as the review of the plan asked.
 - **375 of the 668 tested commands got the whole posture**: pitch, roll, heading, `Aw` and `Mw` from one turn of the tag. They read roll, `Aw` or `Mw` beside the angles, and a new nose with the old roll describes no body. The others got a new pitch and heading.
@@ -147,7 +192,7 @@ All at `main` commit `bf37bffd4`. The [plan](plan.md) has the rules and every la
 ## Limits
 
 - The repaired posture is a repair, not a second measurement. #2647 supports its nose well where the pressure sensor can check it and its heading weakly.
-- **The new posture jumps where a repaired stay begins or ends**, because the published values remain between the stays. That is 45 places on the 14 tags, with a turn of 26 degrees in the middle case and 83 at most. A program that measures a change across such a place sees a turn that no whale made. We noticed this after the third review and ran the six changed verdicts again without the windows that cross a jump. All six stand: T-588 prints the same, #1800 keeps 3 of 5, T-426 keeps −.00020, T-921 gives −.0029, T-936 −.0008 and −.0029, T-642 −0.22%. We did not repeat the other programs this way.
+- **The new posture jumps where a repaired stay begins or ends**, because the published values remain [between the stays](../../discoveries/drifting-posture.md#between-two-stays). That is 45 places on the 14 tags, with a turn of 26 degrees in the middle case and 83 at most. A program that measures a change across such a place sees a turn that no whale made. We noticed this after the third review and ran the six changed verdicts again without the windows that cross a jump. All six stand: T-588 prints the same, #1800 keeps 3 of 5, T-426 keeps −.00020, T-921 gives −.0029, T-936 −.0020, T-642 −0.22%. We did not repeat the other programs this way.
 - The same output does not show that a study is right. Other faults of S06 ([depth](../fault-audit/README.md), [hours off the whale](https://github.com/DenisSergeevitch/whales2human/blob/main/experiments/off-whale-audit/README.md), [compass](../compass-audit/README.md)) are left in on purpose, so that a change here has one cause.
 - Studies merged after `bf37bffd4` are not covered.
 

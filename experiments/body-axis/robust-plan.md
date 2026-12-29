@@ -1,0 +1,5 @@
+# Combine direction, sampling and angular error
+
+After seeing the nearest-frame sphere bound and the forward-only diagnostics, apply the [sphere method](rigid-plan.md) with 128 subdivisions to nearest frames and full rotation SLERP at A arrival and estimated emission (1/300 s earlier). Use rational sample indices at 10 Hz, ties even. SLERP uses the shorter rotation between bracketing frames. Retain the same uncertainty interval for the motion check. Use all triples, then omit each series without bridging.
+
+For each cap 4 and 12, subtract cap times the maximum gap product divided by two from each patch's lower chord residual in metres. Take the worst triple for each patch and then the smallest excess over patches, flooring at zero. Independent angular changes up to θ radians per mark can reduce a residual by at most 20 sin(θ/2) metres, including both endpoints. Invert this bound to report necessary angular slack. No calibrated error distribution is available. If zero, report an inconclusive screen.

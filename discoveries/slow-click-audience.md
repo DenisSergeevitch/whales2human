@@ -4,7 +4,7 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a 
 
 **The planned test says the same.** A recording with slow clicks was set against others one or two hours away. Each further whale in hearing changed the odds of slow clicks by x1.02 (0.87 to 1.21). Our rule for "no audience effect" was an upper end below 1.25.
 
-**Nor do slow clicks draw whales in or drive them away.** One to three hours later there are as many others as one to three hours before: -3% (-13% to +9%).
+**We heard similar numbers of other hunting whales before and after slow clicks.** For one to three hours on each side, the difference was −3% (−13% to +9%) of the two sides’ mean. [Missing hours](#hours-later) limit what this tells us about arrivals and departures.
 
 [Our first test](slow-click-listeners.md) found no reaction of hunting whales within a minute, no answer in kind and no strong steering to the caller. Together this speaks against a signal to the hunting whales nearby. It may be meant for whales far away or for silent ones.
 
@@ -45,6 +45,10 @@ Slow clicks carry far, and a whale 10 km away needs about two hours to come. A [
 | **2023 and 2024 to 2025** | **-3% (-13% to +9%)** | 428 in 56 weeks |
 
 The rule was: the whole interval within 25%. This was not a blind test. Our first page had already shown a similar count for these seasons, which we had forgotten when we wrote the plan.
+
+**What if an hour was skipped?** The first 45 seconds of the first recording determined which hours were read. The original score counted 1,376 of 2,568 comparisons as zero because the hour had no row in the table. A recording in the table with no detected direction still counts as an observation.
+
+In a [recount of the same seasons](../experiments/slow-audience/hour-coverage/README.md) by @valeriyischenko ([#3609](https://github.com/DenisSergeevitch/whales2human/pull/3609)), comparing the same lag on both sides when both hours had rows gave **−2.51%** (−8.87% to +3.65%, 216 call hours). Requiring all six hours gave **+4.21%** (−6.39% to +16.89%, only 26 call hours in nine weeks). Both intervals fit inside the planned margin. Both restrictions favor hours with clicks, so we still cannot tell what the skipped recordings would have shown.
 
 ## Tried to break it
 

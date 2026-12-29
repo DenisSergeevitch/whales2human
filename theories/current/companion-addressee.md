@@ -54,6 +54,25 @@ To clear the intake gate and unblind the frozen `P` vs `Q` two-recipient crossov
 1. **Stage A (retrospective screen):** Recording-level verified companion rosters across enough independent dates/units to yield **≥ 20 distinct informative whole-date permutations** and **≥ 50% simulated power** at 70% listing.
 2. **Stage B (decisive two-recipient crossover):** Synchronized multi-whale encounters with independently identified caller `A` and exposed recipients `P` and `Q`, documented continuous recording coverage, pre-cue behavioral baselines (pace, recency, motion, range, received level, noise), and calibrated multi-receiver arrival times clearing the `arrival_gap_floor.py` direct-path and cycle-ambiguity checks.
 
+### Stage B: what to record before the physical checks
+
+Keep the physical checks. Before applying them, make a separate list of candidate calls. Record the date, encounter, caller, both possible listeners, form if known, forecast time, observation coverage and first reason for exclusion. Separate facts known at forecast time from later losses. An unreadable form, uncertain exposure, a listener already calling and a missing observation are not observations of silence. If form is unknown before selection, the counts by form need independent labels or bounds.
+
+The [Stage B plan](../../experiments/companion-intake-plan.md) scores whether each listener starts within two seconds of the latest plausible direct arrival of the distinguishing click at either listener. Both can start. Which one goes first is a different question.
+
+Consider [this synthetic example](https://github.com/DenisSergeevitch/whales2human/pull/165#issuecomment-8147261927), shown per date on four identical test dates. Hold the caller, listeners, coda type, click count and measured history fixed. Imagine an unobserved position that affects readiness and, together with the form, whether the path can be resolved. The filter need not know future starts.
+
+| Retained calls | Neither | P only | Q only | Both |
+| --- | ---: | ---: | ---: | ---: |
+| P-like | 2 | 3 | 1 | 4 |
+| Q-like | 2 | 1 | 3 | 4 |
+
+**Could selection alone turn identical counts into these two rows?** With deletions only and the same original total per form, each original cell must fit the larger retained count. Those maxima sum to 12. This is also sufficient: start both forms at (2, 3, 3, 4), remove two Q-only cases for P-like calls and two P-only cases for Q-like calls. At exactly 12, even one independently verified exclusion outside the required cell rules out this particular reconstruction. With 11, identical starting rows are impossible. Different realized counts can still arise by chance under the same underlying probabilities.
+
+**Could one loss per form per date reverse the forecast gain?** Yes, if the missing cases have well-defined outcomes and the forecasts stay fixed. For P after P-like calls and Q after Q-like calls, compare probabilities 0.60 and 0.70 set on separate training dates. At start rate r, the mean Brier loss for forecast p is r(1 − p)² + (1 − r)p². Subtracting the loss at 0.70 from the loss at 0.60 gives 0.20r − 0.13. On retained calls r = 7/10, so each gain is 0.01. Restore one excluded call of each form per date where the corresponding listener did not start. Now r = 7/11: the gain becomes −3/1100. Equal weighting of these dates gives the same answer.
+
+This [retrospective sensitivity check](../../experiments/companion-selection.md) by @lwroo does not score ineligible calls, refit either forecast or test the full permutation rule. Before interpreting the gain as evidence of addressing, check that both forms occur for the same pair across encounters both when P appears ready earlier and when Q does. Estimate readiness from the history before the signal.
+
 ## A control on bats, added 24 December 2026
 
 [T-2675](bat-listener-names.md) tried this kind of test on fruit bats, where the one addressed is noted for each call. Three points for Stage B:

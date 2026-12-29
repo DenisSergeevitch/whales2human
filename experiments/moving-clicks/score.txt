@@ -1,0 +1,40 @@
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+pairs clip=2 eligible=25 overlap=1 retained=22 blocks 5
+outside role started first 19
+isolated clip=3 eligible=101 retained=98 blocks 5
+eligible references 59 89 reference blocks 4 4
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+thirds 15 blocks 4 excluded [('clip', 1), ('interleaved', 5), ('overlap', 1)]
+training triples 97 blocks 5 excluded [('other', 1)]
+timing restricted 97 stereo 19 constant pivot among stereo 1
+slope 0 essential 2 two crops 1 opening 1 thirds 1 including pivot 1
+slope 1/10 essential 3 two crops 1 opening 1 thirds 1 including pivot 1
+pivot eligible 1
+pseudo-openings 33 blocks 5
+order listed exchanged both neither unresolved
+controls microseconds 2.5
+training tolerance endpoints, rounded 0.07311 0.08563 joint fits 361 width over 1e-6 3 over 1e-5 0
+joint 19 0 10 4 0 stable 16 0 8 4 0
+pairs 19 0 10 4 0 to_joint []
+extra path exclusions 2 extra second exclusions 0
+primary control gate 0
+controls microseconds 0
+training tolerance endpoints, rounded 0.12031 0.12576 joint fits 361 width over 1e-6 0 over 1e-5 0
+joint 14 0 15 4 0 stable 12 0 11 4 0
+controls microseconds 5
+training tolerance endpoints, rounded 0.05617 0.06541 joint fits 361 width over 1e-6 12 over 1e-5 4
+joint 18 0 10 5 0 stable 17 0 8 4 0
+openings microseconds 2.5
+training tolerance endpoints, rounded 0.07311 0.07864 joint fits 217 width over 1e-6 3 over 1e-5 0
+joint 6 1 1 7 0 stable 5 0 0 7 0
+pivot neither calibration omissions [('neither', 4)]
+pairs 6 1 1 7 0 to_joint []
+extra path exclusions 0 extra second exclusions 0
+openings microseconds 0
+training tolerance endpoints, rounded 0.12031 0.12476 joint fits 217 width over 1e-6 0 over 1e-5 0
+joint 5 1 3 6 0 stable 4 1 2 6 0
+pivot neither calibration omissions [('neither', 4)]
+openings microseconds 5
+training tolerance endpoints, rounded 0.05617 0.05758 joint fits 217 width over 1e-6 6 over 1e-5 2
+joint 6 0 1 8 0 stable 5 0 0 7 0
+pivot neither calibration omissions [('neither', 4)]

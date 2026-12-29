@@ -1,0 +1,15 @@
+Dominica rows empty unknown 1375 0 0
+length:count 1:2 2:4 3:13 4:40 5:1163 6:60 7:18 8:28 9:36 10:11
+with letters at 1 through 6 1375 1373 1369 1356 1316 153
+Galapagos rows empty unknown 687 0 0
+length:count 2:2 3:122 4:178 5:178 6:74 7:48 8:28 9:24 10:7 11:10 12:6 13:5 14:2 15:1 19:1 26:1
+with letters at 1 through 6 687 687 685 563 385 207
+missing join, role mismatch, kept 6 0 1369
+training targets a i 2696 1328
+evaluation targets a i 675 940
+evaluation prefix absent / one label / both in training 52 378 1185
+days codas positions 23 679 1615
+pace prefix uniform repeat75 1.114255 0.633528 0.693147 0.501214
+prefix beats uniform on 16 dates
+prefix beats repeat75 on 2 dates
+gain 0.480727

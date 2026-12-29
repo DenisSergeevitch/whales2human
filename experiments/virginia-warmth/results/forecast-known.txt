@@ -1,0 +1,7 @@
+597 opened recordings. A row of 12 in 4 of 158 pieces of other places, in 18 of 117 of Virginia Canyons by day
+  both: -4.66% per degree (-5.28 to -4.03), 292 pieces with a row
+  VAC2018-510: -4.22% per degree (-4.86 to -3.58), 141 pieces with a row
+  VAC2019-510: -5.27% per degree (-6.32 to -4.22), 151 pieces with a row
+  VAC2018-510: 4.351 ms at 11 degrees with -4.7% per degree
+  VAC2019-510: 4.526 ms at 11 degrees with -4.7% per degree
+FORECAST for VAC2018-506: 4.351 ms at 11 degrees, -4.7% per degree. Without the temperature: 4.207 ms

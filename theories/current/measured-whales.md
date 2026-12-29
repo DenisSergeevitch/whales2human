@@ -78,3 +78,9 @@ With the copy of another whale in place of the right one the distance is wrong b
 - **A lead:** two microphones read the same pulse of the head for the same whale, 4.69 to 4.73 ms at four of them for one whale and 7.06 to 7.23 ms at three for another ([details](../../experiments/measured-whales/details.md#the-size-of-the-head-as-a-name)).
 
 The sound was given to the Monaco workshop of 2005 by NAVSEA Newport and AUTEC and is kept by NOAA ([SMONACO](../../SOURCES.md#smonaco-bahamas-workshop-recordings)), [described by Adam and others 2006](https://doi.org/10.1016/j.apacoust.2006.05.013). The height of the microphones is from [Ward and others 2008](https://jcaa.caa-aca.ca/index.php/jcaa/article/download/1992/1739/2129). The judge is the work of @abarsegov.
+
+## Can distance exclude another track?
+
+@alitsvin · [#3669](https://github.com/DenisSergeevitch/whales2human/pull/3669) · The [follow-up](../../experiments/id-rangeselect.md) compared all tracks at each receiver. Five of ten qualifying sequences had a unique match within 20%. Hiding the reference left three unique substitutes. A track may be a duplicate, and only six microphone/track pairs qualified.
+
+A [four-receiver reconstruction](../../experiments/id-rangeout.md) omitted the query microphone from track fitting. Only two of eleven unique assignments could then be checked. Both matched. Timing checks still reuse arrivals from the fitting array.

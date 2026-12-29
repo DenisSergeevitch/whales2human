@@ -1,0 +1,13 @@
+inside the Gulf: 472 pairs, likeness +0.295
+entrance, 354 pairs less than 90 degrees apart
+    counted twice             : 108 of 108 kinds small enough, 67 hidden at the entrance. At worst 0.8% (12.5% of recordings at 1 degrees a minute, own part there 1.00, here 1.00), hidden from the mean alone 0.8% (10.0% at 2.5)
+    counted once, mean square :  85 of 108 kinds small enough, 63 hidden at the entrance. At worst 0.9% (30.0% of recordings at 0.35 degrees a minute, own part there 0.91, here 0.96), hidden from the mean alone 0.9% (30.0% at 0.35)
+    counted once, middle      :  78 of 108 kinds small enough, 60 hidden at the entrance. At worst 1.1% (15.0% of recordings at 0.6 degrees a minute, own part there 0.79, here 0.87), hidden from the mean alone 2.0% (12.5% at 1)
+entrance, 180 pairs less than 30 degrees apart
+    counted twice             : 108 of 108 kinds small enough, 79 hidden at the entrance. At worst 4.1% (50.0% of recordings at 0.35 degrees a minute, own part there 1.00, here 1.00), hidden from the mean alone 6.4% (20.0% at 1)
+    counted once, mean square :  83 of 108 kinds small enough, 72 hidden at the entrance. At worst 4.6% (15.0% of recordings at 1 degrees a minute, own part there 0.31, here 0.82), hidden from the mean alone 4.6% (15.0% at 1)
+    counted once, middle      :  78 of 108 kinds small enough, 70 hidden at the entrance. At worst 8.1% (15.0% of recordings at 1.5 degrees a minute, own part there 0.83, here 0.80), hidden from the mean alone 10.1% (15.0% at 2.5)
+entrance, 354 pairs less than 90 degrees apart, half of the lone ones opposite
+    counted twice             : 108 of 108 kinds small enough, 77 hidden at the entrance. At worst 4.1% (50.0% of recordings at 0.35 degrees a minute, own part there 1.00, here 1.00), hidden from the mean alone 6.4% (20.0% at 1)
+    counted once, mean square :  85 of 108 kinds small enough, 70 hidden at the entrance. At worst 2.6% (50.0% of recordings at 0.3 degrees a minute, own part there 0.89, here 0.95), hidden from the mean alone 4.6% (15.0% at 1)
+    counted once, middle      :  78 of 108 kinds small enough, 66 hidden at the entrance. At worst 6.4% (30.0% of recordings at 0.4 degrees a minute, own part there 0.63, here 0.79), hidden from the mean alone 8.1% (15.0% at 1.5)

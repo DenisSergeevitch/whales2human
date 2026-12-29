@@ -1,0 +1,32 @@
+new whales: 83, likeness +0.411. Two whales of one recording: 472 pairs, likeness +0.295
+READING 1, new whales and those heard before them
+    180 s, 79 pairs in 47 passages                       +0.06 (-0.22 to +0.32), as high as the whales in 0.3%
+        passages drawn again: 95% below 1.5%
+        no vote, every passage alike                     +0.04 (-0.22 to +0.30), as high as the whales in 0.1%
+        no vote, without 2022, 9 pairs                   +0.06 (-0.22 to +0.32), as high as the whales in 0.5%
+        no vote, without 2023, 9 pairs                   +0.03 (-0.25 to +0.30), as high as the whales in 0.2%
+        no vote, without 2024, 22 pairs                  +0.05 (-0.22 to +0.33), as high as the whales in 0.2%
+        no vote, without AE22023-705, 2 pairs            +0.06 (-0.20 to +0.33), as high as the whales in 0.2%
+        no vote, without AEON4JOB-929, 4 pairs           +0.06 (-0.22 to +0.32), as high as the whales in 0.2%
+        no vote, without AEON5WIB-696, 33 pairs          +0.06 (-0.21 to +0.33), as high as the whales in 0.5%
+    360 s, 33 pairs in 33 passages                       +0.10 (-0.16 to +0.36), as high as the whales in 0.9%
+        passages drawn again: 95% below 3.5%
+        no vote, every passage alike                     +0.10 (-0.17 to +0.36), as high as the whales in 0.9%
+        no vote, without 2022, 3 pairs                   +0.09 (-0.18 to +0.35), as high as the whales in 0.7%
+        no vote, without 2023, 4 pairs                   +0.10 (-0.17 to +0.37), as high as the whales in 1.1%
+        no vote, without 2024, 11 pairs                  +0.07 (-0.19 to +0.33), as high as the whales in 0.4%
+        no vote, without AE22023-705, 1 pairs            +0.10 (-0.17 to +0.36), as high as the whales in 0.7%
+        no vote, without AEON4JOB-929, 2 pairs           +0.12 (-0.14 to +0.38), as high as the whales in 1.2%
+        no vote, without AEON5WIB-696, 12 pairs          +0.10 (-0.16 to +0.35), as high as the whales in 0.9%
+    BY THE RULE: A TURN ALONE DOES NOT MAKE IT
+READING 2, two whales heard at the same time
+        no vote, every passage alike                     +0.36 (+0.25 to +0.46), as high as the whales in 87.0%
+        no vote, without 2022, 24 stretches              +0.36 (+0.25 to +0.46), as high as the whales in 87.8%
+        no vote, without 2023, 18 stretches              +0.36 (+0.25 to +0.45), as high as the whales in 88.8%
+        no vote, without 2024, 41 stretches              +0.34 (+0.24 to +0.45), as high as the whales in 80.5%
+        no vote, without AE22023-705, 10 stretches       +0.36 (+0.26 to +0.45), as high as the whales in 89.4%
+        no vote, without AEON4JOB-929, 14 stretches      +0.36 (+0.25 to +0.46), as high as the whales in 86.9%
+        no vote, without AEON5WIB-696, 69 stretches      +0.35 (+0.25 to +0.45), as high as the whales in 85.4%
+    176 stretches in 96 passages, 0.70 degrees a minute  +0.35 (+0.25 to +0.45), as high as the whales in 84.9%
+        passages drawn again: 95% below 95.0%
+    BY THE RULE: A TURN STAYS POSSIBLE

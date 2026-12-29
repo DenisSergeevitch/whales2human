@@ -1,0 +1,122 @@
+sw14_106 trains [5, 8] clipped [0, 129] exclusions {'far': 3, 'edge': 1, 'same': 7}
+pair a>b keep after +29.7..+29.8 - at10th after shallow(click,dive) 1 1 - -
+timing {'links': 1, 'after': 1, 'possible': 1, 'later': 1, 'shallow_later': 1, 'stable_later': 0, 'shallow_on_A_dive': 1, 'clean': 1, 'clean_hit': 1}
+ opportunity a>b 1 vs 2 / 3
+ opportunity a>b 0 vs 0 / 4
+ opportunity a>b 0 vs 0 / 4
+ opportunity b>a 0 vs 0 / 5
+all exclusions {'no_unique_dive': 0, 'coverage': 5, 'prior': 4} n 4 hits 1 expected 0.6667
+ opportunity a>b 1 vs 2 / 3
+ opportunity a>b 0 vs 0 / 4
+ opportunity a>b 0 vs 0 / 4
+ opportunity b>a 0 vs 0 / 5
+screened exclusions {'no_unique_dive': 0, 'coverage': 5, 'prior': 4} n 4 hits 1 expected 0.6667
+sw14_114 trains [6, 7] clipped [0, 103] exclusions {'far': 11, 'same': 1}
+timing {}
+ opportunity b>a 0 vs 0 / 6
+all exclusions {'no_unique_dive': 0, 'coverage': 1, 'prior': 11} n 1 hits 0 expected 0
+ opportunity b>a 0 vs 0 / 6
+screened exclusions {'no_unique_dive': 0, 'coverage': 1, 'prior': 11} n 1 hits 0 expected 0
+sw15_100 trains [3, 8] clipped [0, 81] exclusions {'far': 5, 'same': 5}
+timing {}
+ opportunity b>a 0 vs 0 / 7
+all exclusions {'no_unique_dive': 0, 'coverage': 6, 'prior': 4} n 1 hits 0 expected 0
+ opportunity b>a 0 vs 0 / 7
+screened exclusions {'no_unique_dive': 0, 'coverage': 6, 'prior': 4} n 1 hits 0 expected 0
+D-new total {'links': 1, 'after': 1, 'possible': 1, 'later': 1, 'shallow_later': 1, 'stable_later': 0, 'shallow_on_A_dive': 1, 'clean': 1, 'clean_hit': 1}
+D-new all differences {'sw14_106': 0.08333, 'sw14_114': 0, 'sw15_100': 0} mean 0.02778 omit [0, 0.04167, 0.04167]
+D-new screened differences {'sw14_106': 0.08333, 'sw14_114': 0, 'sw15_100': 0} mean 0.02778 omit [0, 0.04167, 0.04167]
+sw19_255 trains [19, 1] clipped [2981, 149] exclusions {'far': 1, 'edge': 1, 'same': 17}
+timing {}
+all exclusions {'no_unique_dive': 20} n 0 hits 0 expected 0
+screened exclusions {'no_unique_dive': 20} n 0 hits 0 expected 0
+sw19_259 trains [2, 22] clipped [0, 8] exclusions {'same': 22, 'edge': 1}
+timing {}
+ opportunity b>a 0 vs 1 / 5
+all exclusions {'no_unique_dive': 16, 'coverage': 7} n 1 hits 0 expected 0.2
+ opportunity b>a 0 vs 1 / 4
+screened exclusions {'no_unique_dive': 16, 'coverage': 6, 'flag': 1} n 1 hits 0 expected 0.25
+N-new total {}
+N-new all differences {'sw19_259': -0.2} mean -0.2 omit []
+N-new screened differences {'sw19_259': -0.25} mean -0.25 omit []
+sw14_119 trains [9, 5] clipped [42, 0] exclusions {'edge': 1, 'same': 4, 'far': 7}
+pair b>a keep after +422.4..+422.5 stable at10th after shallow(click,dive) 1 0 - -
+timing {'links': 1, 'after': 1, 'possible': 1, 'later': 1, 'shallow_later': 1, 'stable_later': 1, 'shallow_on_A_dive': 0, 'clean': 1, 'clean_hit': 1}
+ opportunity a>b 0 vs 0 / 5
+ opportunity b>a 0 vs 0 / 1
+all exclusions {'no_unique_dive': 0, 'prior': 12} n 2 hits 0 expected 0
+ opportunity a>b 0 vs 0 / 5
+ opportunity b>a 0 vs 0 / 1
+screened exclusions {'no_unique_dive': 0, 'flag': 2, 'prior': 10} n 2 hits 0 expected 0
+sw15_061 trains [7, 6] clipped [10, 0] exclusions {'same': 4, 'edge': 1, 'far': 4}
+pair c>b keep before -147.5..-147.4 stable at10th before shallow(click,dive) 0 0 - -
+pair b>c early before -166.4..-166.3 stable at10th before shallow(click,dive) 0 0 - -
+pair c>b early before -122.1..-122.0 stable at10th before shallow(click,dive) 0 1 copy -
+timing {'links': 3, 'before': 3, 'possible': 1, 'later': 0, 'shallow_later': 0, 'stable_later': 0, 'shallow_on_A_dive': 0, 'clean': 1, 'clean_hit': 0}
+ opportunity c>b 0 vs 0 / 5
+all exclusions {'no_unique_dive': 0, 'coverage': 2, 'prior': 10} n 1 hits 0 expected 0
+ opportunity c>b 0 vs 0 / 3
+screened exclusions {'no_unique_dive': 0, 'coverage': 2, 'flag': 4, 'prior': 6} n 1 hits 0 expected 0
+sw15_078 trains [8, 3, 3] clipped [37, 0, 18219] exclusions {'far': 15, 'same': 8, 'edge': 1}
+pair a>c keep after +172.1..+172.2 stable at10th after shallow(click,dive) 1 1 - -
+timing {'links': 1, 'after': 1, 'possible': 1, 'later': 1, 'shallow_later': 1, 'stable_later': 1, 'shallow_on_A_dive': 1, 'clean': 1, 'clean_hit': 1}
+ opportunity a>c 1 vs 5 / 5
+ opportunity a>c 0 vs 1 / 7
+ opportunity a>c 0 vs 0 / 7
+all exclusions {'no_unique_dive': 0, 'prior': 15, 'coverage': 9, 'no_alternative': 1} n 3 hits 1 expected 1.1429
+ opportunity a>c 1 vs 5 / 5
+ opportunity a>c 0 vs 1 / 7
+ opportunity a>c 0 vs 0 / 7
+screened exclusions {'no_unique_dive': 0, 'prior': 15, 'coverage': 9, 'no_alternative': 1} n 3 hits 1 expected 1.1429
+sw15_090 trains [7, 7] clipped [0, 0] exclusions {'edge': 1, 'far': 6, 'same': 2}
+pair b>a early before -157.9..-157.8 stable at10th before shallow(click,dive) 0 1 copy -
+pair b>a early before -158.7..-158.6 stable at10th before shallow(click,dive) 0 1 copy -
+pair a>b early before -149.6..-149.5 stable at10th before shallow(click,dive) 0 0 copy -
+pair b>a early before -124.3..-124.2 stable at10th before shallow(click,dive) 0 0 - -
+timing {'links': 4, 'before': 4}
+ opportunity b>a 0 vs 0 / 6
+ opportunity b>a 0 vs 0 / 6
+ opportunity b>a 0 vs 0 / 6
+all exclusions {'no_unique_dive': 0, 'prior': 10, 'coverage': 1} n 3 hits 0 expected 0
+ opportunity b>a 0 vs 0 / 4
+ opportunity b>a 0 vs 0 / 4
+ opportunity b>a 0 vs 0 / 4
+screened exclusions {'no_unique_dive': 0, 'prior': 5, 'flag': 5, 'coverage': 1} n 3 hits 0 expected 0
+sw15_091 trains [9, 7] clipped [59, 9] exclusions {'far': 8, 'edge': 1, 'same': 2}
+pair b>a early before -277.0..-276.9 stable at10th before shallow(click,dive) 0 0 copy -
+pair a>b early before -175.7..-175.6 stable at10th before shallow(click,dive) 0 1 copy -
+pair b>a keep after +272.7..+272.8 stable at10th after shallow(click,dive) 1 1 - -
+pair a>b keep after +109.4..+109.5 stable at10th after shallow(click,dive) 1 1 - -
+timing {'links': 4, 'before': 2, 'after': 2, 'possible': 2, 'later': 2, 'shallow_later': 2, 'stable_later': 2, 'shallow_on_A_dive': 2, 'clean': 2, 'clean_hit': 2}
+ opportunity a>b 0 vs 0 / 8
+ opportunity a>b 0 vs 0 / 4
+ opportunity a>b 1 vs 3 / 3
+ opportunity b>a 0 vs 1 / 6
+all exclusions {'no_unique_dive': 0, 'prior': 12} n 4 hits 1 expected 1.1667
+ opportunity a>b 0 vs 0 / 5
+ opportunity a>b 0 vs 0 / 3
+ opportunity a>b 1 vs 1 / 1
+ opportunity b>a 0 vs 1 / 3
+screened exclusions {'no_unique_dive': 0, 'flag': 6, 'prior': 6} n 4 hits 1 expected 1.3333
+D-old total {'links': 13, 'after': 4, 'possible': 5, 'later': 4, 'shallow_later': 4, 'stable_later': 4, 'shallow_on_A_dive': 3, 'clean': 5, 'clean_hit': 4, 'before': 9}
+D-old all differences {'sw14_119': 0, 'sw15_061': 0, 'sw15_078': -0.04762, 'sw15_090': 0, 'sw15_091': -0.04167} mean -0.01786 omit [-0.02232, -0.02232, -0.01042, -0.02232, -0.0119]
+D-old screened differences {'sw14_119': 0, 'sw15_061': 0, 'sw15_078': -0.04762, 'sw15_090': 0, 'sw15_091': -0.08333} mean -0.02619 omit [-0.03274, -0.03274, -0.02083, -0.03274, -0.0119]
+sw19_241 trains [23, 23] clipped [0, 2272] exclusions {'far': 32, 'same': 4, 'prior': 3}
+pair a>b keep missing - - at10th missing shallow(click,dive) 1 1 fast pre
+pair b>a keep after +123.8..+183.8 stable at10th after shallow(click,dive) 1 ? copyfast pre
+pair b>a early before -60.5..-0.5 - at10th before shallow(click,dive) 0 1 copyfast -
+pair b>a keep missing - - at10th missing shallow(click,dive) 1 1 copyfast -
+pair b>a keep overlap -19.4..+40.6 - at10th overlap shallow(click,dive) 1 ? copyfast -
+pair a>b keep missing - - at10th missing shallow(click,dive) 1 1 copyfast -
+timing {'links': 6, 'missing': 3, 'possible': 5, 'later': 1, 'shallow_later': 1, 'stable_later': 1, 'shallow_on_A_dive': 3, 'after': 1, 'before': 1, 'overlap': 1}
+ opportunity a>b 0 vs 1 / 10
+ opportunity a>b 0 vs 0 / 10
+ opportunity a>b 1 vs 4 / 4
+ opportunity a>b 1 vs 9 / 9
+ opportunity b>a 0 vs 0 / 2
+all exclusions {'no_unique_dive': 32, 'prior': 9} n 5 hits 2 expected 2.1
+ opportunity a>b 0 vs 0 / 1
+screened exclusions {'no_unique_dive': 32, 'flag': 12, 'prior': 1} n 1 hits 0 expected 0
+N-old total {'links': 6, 'missing': 3, 'possible': 5, 'later': 1, 'shallow_later': 1, 'stable_later': 1, 'shallow_on_A_dive': 3, 'after': 1, 'before': 1, 'overlap': 1}
+N-old all differences {'sw19_241': -0.02} mean -0.02 omit []
+N-old screened differences {'sw19_241': 0} mean 0 omit []

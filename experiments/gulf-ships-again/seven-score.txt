@@ -1,0 +1,30 @@
+all 154 whales: likeness +0.328
+    own time  strangers +0.10, as high as the whales in 0.9%, days drawn again 95% below 2.6%
+    180 s     strangers +0.08, as high as the whales in 0.5%, days drawn again 95% below 1.6%
+    210 s     strangers +0.09, as high as the whales in 0.9%, days drawn again 95% below 2.4%
+    240 s     strangers +0.10, as high as the whales in 1.1%, days drawn again 95% below 3.2%
+    270 s     strangers +0.09, as high as the whales in 0.9%, days drawn again 95% below 3.0%
+    300 s     strangers +0.10, as high as the whales in 1.1%, days drawn again 95% below 3.1%
+    330 s     strangers +0.11, as high as the whales in 1.7%, days drawn again 95% below 4.1%
+    360 s     strangers +0.12, as high as the whales in 2.0%, days drawn again 95% below 5.3%
+    BY THE RULE: A TURN ALONE DOES NOT MAKE IT
+Gulf of Maine, 83: likeness +0.411
+    own time  strangers +0.15, as high as the whales in 2.9%, days drawn again 95% below 6.8%
+    180 s     strangers +0.12, as high as the whales in 1.4%, days drawn again 95% below 3.1%
+    210 s     strangers +0.14, as high as the whales in 2.3%, days drawn again 95% below 5.6%
+    240 s     strangers +0.16, as high as the whales in 3.1%, days drawn again 95% below 7.5%
+    270 s     strangers +0.16, as high as the whales in 3.0%, days drawn again 95% below 7.4%
+    300 s     strangers +0.16, as high as the whales in 3.0%, days drawn again 95% below 8.4%
+    330 s     strangers +0.18, as high as the whales in 4.3%, days drawn again 95% below 9.2%
+    360 s     strangers +0.17, as high as the whales in 3.8%, days drawn again 95% below 10.3%
+    BY THE RULE: A TURN ALONE DOES NOT MAKE IT
+south of it, 71: likeness +0.250
+    own time  strangers +0.02, as high as the whales in 6.8%, days drawn again 95% below 11.9%
+    180 s     strangers +0.02, as high as the whales in 7.1%, days drawn again 95% below 11.6%
+    210 s     strangers +0.02, as high as the whales in 6.7%, days drawn again 95% below 11.8%
+    240 s     strangers +0.02, as high as the whales in 6.4%, days drawn again 95% below 12.0%
+    270 s     strangers +0.01, as high as the whales in 5.6%, days drawn again 95% below 11.7%
+    300 s     strangers +0.02, as high as the whales in 6.2%, days drawn again 95% below 11.6%
+    330 s     strangers +0.03, as high as the whales in 7.7%, days drawn again 95% below 13.5%
+    360 s     strangers +0.05, as high as the whales in 9.6%, days drawn again 95% below 14.7%
+    BY THE RULE: NO VERDICT, too few whales: without any turn already above the limit

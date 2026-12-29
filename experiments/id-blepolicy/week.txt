@@ -1,0 +1,9 @@
+train panel n issued switches fallback policy gains losses
+early labelled 42 40 0 16 16 0 0
+early primary 38 36 0 13 13 0 0
+early short 4 4 0 3 3 0 0
+early unlabelled 20 17 2 NA NA NA NA
+late labelled 101 98 0 35 35 0 0
+late primary 88 85 0 29 29 0 0
+late short 13 13 0 6 6 0 0
+late unlabelled 65 63 0 NA NA NA NA

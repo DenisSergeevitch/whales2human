@@ -1,0 +1,5 @@
+# Does solver tolerance explain the small differences?
+
+Post hoc. The primary fits converged with small gradients, though some unscaled gradients exceeded the requested stopping tolerance for that criterion alone. The measured gains at the real clocks are tiny. The separate objective-bound check examines training performance. Check prediction sensitivity too. Preserve the initial scores and decision.
+
+With exactly the same eligible rows and penalty, fit all 80 models independently by Newton updates from zero and solve the penalized information system directly. Use a monotone step reduction if necessary, at most 100 iterations. Require maximum absolute unscaled gradient below 1e−8 for every model. Score the same real target rows and report the largest absolute change to a pair's mean score and each end advantage, in bits per 1,000. Check every real-clock mean, single-pair omission and sign against the originally fitted values. Changing the outcome of a sign check would require disclosing numerical sensitivity. Do not optimize the clocks, replace the prespecified method or select any cases. No additional offset or model search.

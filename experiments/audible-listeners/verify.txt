@@ -1,0 +1,9 @@
+km min_level max_level min_margin max_margin viable/36 low median high conclusion
+0.5 92.521 113.021 1.521 36.021 36 12 12 12 all
+1.0 86.000 107.000 -5.000 30.000 34 10 12 12 mixed
+2.0 78.979 100.979 -12.021 23.979 27 5 10 12 mixed
+4.0 70.959 94.959 -20.041 17.959 14 1 5 8 mixed
+8.0 60.938 88.938 -30.062 11.938 5 0 1 4 mixed
+day pairs minutes loose strict upper_directed_loose upper_directed_strict
+20191111 5 15 5 3 10 6
+20191112 3 9 0 0 0 0

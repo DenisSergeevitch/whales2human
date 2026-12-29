@@ -1,0 +1,92 @@
+Published N weeks points low high 1047 54 -0.994906 -2.712843 +0.481287
+active before after 3399 3274
+Most represented published week 2849 original cases 81
+Search primary
+2022 file dates/weeks, boundaries, open cells 111 31 127622 127622
+printed supported starts/files/dates/weeks 271 251 103 30
+zero supported starts/files/dates/weeks 270 250 103 30
+zero N active before after 584 1911 1769
+unrounded zero N active before after 584 1911 1769
+always matched and both signs in open cells, dates/weeks 3 3
+always=567 at_zero=572 both=5 both_always=4 both_open=5 both_open_always=4 cases=591 ever=573 files=284 flip_files=3 matched_raw=572 peaks=138026 roster_size_changes=8 start_flips=2 starts=310 zero_mismatches=0
+2024 file dates/weeks, boundaries, open cells 71 25 103439 103439
+printed supported starts/files/dates/weeks 178 166 65 24
+zero supported starts/files/dates/weeks 178 166 65 24
+zero N active before after 464 1441 1444
+unrounded zero N active before after 464 1441 1444
+always matched and both signs in open cells, dates/weeks 0 0
+always=439 at_zero=446 both=0 both_always=0 both_open=0 both_open_always=0 cases=456 ever=446 files=186 matched_raw=446 peaks=110133 roster_size_changes=10 start_flips=3 starts=202 zero_mismatches=0
+primary phase units 2000000 states 167 155
+zero N weeks points low high 1048 54 -1.105280 -2.826412 +0.376826
+common point range -1.244019 -1.089377
+cases min max weeks 1039 1051 54
+points min max and outer limits -1.251994 -1.073473 -3.062022 +0.478149
+fixed 850399 688788 : 1045 54 -1.251994 -2.995719 +0.192521
+fixed 1549707 1970784 : 1048 54 -1.073473 -2.852663 +0.413230
+every choice inside the margin by this bound True
+2022 phase units 2000000 states 167
+zero N weeks points low high 584 30 -2.026256 -4.329702 +0.097045
+common point range -2.205040 -1.997717
+cases min max weeks 580 585 30
+points min max and outer limits -2.205040 -1.997717 -4.611978 +0.295837
+fixed 850399 : 582 30 -2.205040 -4.542619 -0.054046
+fixed 1549707 : 584 30 -1.997717 -4.419205 +0.265876
+every choice inside the margin by this bound False
+2024 phase units 2000000 states 155
+zero N weeks points low high 464 24 +0.053879 -2.360000 +1.778863
+common point range -0.053996 +0.090777
+cases min max weeks 459 466 24
+points min max and outer limits -0.053996 +0.090777 -2.479398 +1.820400
+fixed 688788 : 463 24 -0.053996 -2.308320 +1.558640
+fixed 1300921 : 459 24 +0.090777 -2.165593 +1.723247
+every choice inside the margin by this bound True
+without busiest week phase units 2000000 states 167 155
+zero N weeks points low high 965 53 -1.424870 -3.147353 +0.110296
+common point range -1.550589 -1.407599
+cases min max weeks 957 968 53
+points min max and outer limits -1.567914 -1.383126 -3.372341 +0.241470
+fixed 850399 1525987 : 962 53 -1.567914 -3.303017 -0.038162
+fixed 1549707 289451 : 964 53 -1.383126 -3.148795 +0.177775
+every choice inside the margin by this bound True
+Search reverse
+2022 file dates/weeks, boundaries, open cells 111 31 127622 127622
+printed supported starts/files/dates/weeks 271 251 103 30
+zero supported starts/files/dates/weeks 270 250 103 30
+zero N active before after 586 1913 1771
+always matched and both signs in open cells, dates/weeks 3 3
+always=536 at_zero=557 both=5 both_always=4 both_open=5 both_open_always=4 cases=591 ever=557 files=284 flip_files=3 peaks=138026 roster_size_changes=6 start_flips=2 starts=310
+2024 file dates/weeks, boundaries, open cells 71 25 103439 103439
+printed supported starts/files/dates/weeks 178 166 65 24
+zero supported starts/files/dates/weeks 178 166 65 24
+zero N active before after 463 1441 1445
+always matched and both signs in open cells, dates/weeks 0 0
+always=409 at_zero=435 both=0 both_always=0 both_open=0 both_open_always=0 cases=456 ever=437 files=186 peaks=110133 roster_size_changes=13 start_flips=3 starts=202
+reverse phase units 2000000 states 166 154
+zero N weeks points low high 1049 54 -1.096282 -2.832619 +0.381694
+common point range -1.250797 -1.073473
+cases min max weeks 1041 1051 54
+points min max and outer limits -1.272265 -1.041667 -3.078704 +0.488661
+fixed 871295 1799899 : 1048 54 -1.272265 -3.040517 +0.205582
+fixed 65805 944833 : 1048 54 -1.041667 -2.750010 +0.407375
+every choice inside the margin by this bound True
+Search coarser
+2022 file dates/weeks, boundaries, open cells 111 31 10000 10000
+printed supported starts/files/dates/weeks 271 251 103 30
+zero supported starts/files/dates/weeks 270 250 103 30
+zero N active before after 584 1911 1769
+always matched and both signs in open cells, dates/weeks 3 3
+always=567 at_zero=572 both=5 both_always=4 both_open=5 both_open_always=4 cases=591 ever=573 files=284 flip_files=3 peaks=138026 roster_size_changes=8 start_flips=2 starts=310
+2024 file dates/weeks, boundaries, open cells 71 25 10000 10000
+printed supported starts/files/dates/weeks 178 166 65 24
+zero supported starts/files/dates/weeks 178 166 65 24
+zero N active before after 464 1441 1444
+always matched and both signs in open cells, dates/weeks 0 0
+always=439 at_zero=446 both=0 both_always=0 both_open=0 both_open_always=0 cases=456 ever=446 files=186 peaks=110133 roster_size_changes=10 start_flips=3 starts=202
+coarser phase units 20000 states 166 153
+zero N weeks points low high 1048 54 -1.105280 -2.826412 +0.376826
+common point range -1.244019 -1.089377
+cases min max weeks 1039 1051 54
+points min max and outer limits -1.251994 -1.073473 -3.062022 +0.478149
+fixed 8505 6888 : 1045 54 -1.251994 -2.995719 +0.192521
+fixed 15499 19708 : 1048 54 -1.073473 -2.852663 +0.413230
+every choice inside the margin by this bound True

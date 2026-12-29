@@ -1,0 +1,25 @@
+strict, inclusive removals 83 89
+rows, voices, A/B/unknown 906 22 Counter({'cue': 1102, 'unknown': 586, 'own': 318})
+origins Counter({'retained': 286, 'own overlap': 23, 'no follow-up': 9}) censors Counter({'unknown coda': 110, 'cluster end': 2, 'other': 1})
+parent timing: returns, O, E 173 20 31.161672
+pair selection Counter({'paired': 98, 'no contrast [0]': 56, 'donor overlap (slots)': 33, 'no contrast []': 8, 'no contrast [1]': 7, 'no donor': 4}) donors 15
+test block, training control and exposed hits
+01 0 0
+06 0 1
+08 0 1
+09 0 1
+10 0 1
+11 0 1
+free, unit gains [-0.00079665         nan]
+pairs, matches 0 98 0
+pairs, matches 1 98 1
+test block, training control and exposed hits
+01 45 38
+06 54 63
+08 55 63
+09 55 63
+10 11 25
+11 55 63
+free, unit gains [-0.00079665 -0.03958904]
+pairs, matches 0 98 55
+pairs, matches 1 98 63

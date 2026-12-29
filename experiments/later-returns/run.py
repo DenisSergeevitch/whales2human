@@ -5,6 +5,7 @@ from decimal import Decimal as D
 from hashlib import sha256
 from itertools import product
 from pathlib import Path
+import runpy
 from statistics import mean
 import sys
 
@@ -24,6 +25,11 @@ def prefix(t, x, y):
 
 
 def load(root):
+    # Pin only the 27 S04 rows. Other studies can extend the manifest.
+    helper = verified(Path("experiments/burst_input.py"),
+                      "6d3024d4c1286accfd717e5d11deb7fa92abad295d91fa4a39c1dba7f4b06c26")
+    api = runpy.run_path(str(helper))
+    books = api["manifest"]("inputs.sha256", {f"S04/{f}.xls" for f in api["FILES"]}, api["BASE"])
     streams = defaultdict(list)
     for name, digest, tags in [
         ("S01/sperm-whale-dialogues.csv",
@@ -44,12 +50,7 @@ def load(root):
                 if int(r["nClicks"]) >= 3:
                     feature = prefix(t, D(r["ICI1"] or "NaN"), D(r["ICI2"] or "NaN"))
                 streams[tag, r["REC"]].append((t, line, role, feature))
-    manifest = verified(Path("experiments/inputs.sha256"),
-                        "1ecde7c4472add1346e79068863b1a4c961bf191d8286b2cd1065d9872b94404")
-    books = [s.split() for s in manifest.read_text().splitlines() if s.endswith(".xls")
-             and "S04/" in s]
-    assert len(books) == 27
-    for digest, name in books:
+    for name, digest in books.items():
         label = Path(name).stem
         if label in {"sw140b_Coda_"+str(i) for i in (7, 8, 28, 30, 31, 33, 36, 38)}:
             continue

@@ -67,11 +67,13 @@ S06,41880584,c325460e2ad22bbdc32c7c736cf769d5f2fdedbf7959d04efdc71ea652349ed6,S0
 S120,61639,e51b2361abfebf0857cee7e579634df2d68068fe67d6e52c778bc6ec3283a664,S120/Unit_presence_absence.csv
 S160W,331837,aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8,Supplementary_data.Rdata S160W/Supplementary_data.Rdata
 S1663B,2362023,10b03068bc973250912de0b312e4845053d4be6cf3f2c62ac65d247fe7d1a30f,S1663B/Konrad_Sperm_Whale_PhotoID_Dominica_2005_2016.xlsx
+S174G,13850215,d63abe59950191c69c88b3d9500b35614ffcc755d3626155e0e7b362204ed8e3,swss.pdf
 S182C,18735011,f9a0c5589022eb77c8947ed0b7db4c271ab4d8caa739cacf15fd7b6517ab1c60,clickspec.csv S13/clickspec.csv S2B/clickspec.csv S182C/clickspec.csv
 S19,4009850,9386f61bfe74cee4165578c5e8eac72eacee59613f7d54581c1a7d4395e5e7c4,IDcallR_SpermWhaleCodas.csv S19/IDcallR_SpermWhaleCodas.csv
-S19A,2258170,17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856,s19a.csv codas.csv retag.csv roles.csv labels.csv retagged.csv dswp-2014-2016-retagged-maor-2025.csv S01/retag.csv S01/roles.csv S19A/codas.csv S19A/retag.csv S19A/roles.csv S19A/sw103a.csv Assayag/roles.csv S19A/retagged.csv retagged/codas.csv S19A/sw103a_all.csv S01/dswp-2014-2016-retagged-maor-2025.csv S14/dswp-2014-2016-retagged-maor-2025.csv S19A/dswp-2014-2016-retagged-maor-2025.csv vowel/dswp-2014-2016-retagged-maor-2025.csv retagged/dswp-2014-2016-retagged-maor-2025.csv
+S19A,2258170,17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856,s19a.csv s19.csv codas.csv retag.csv roles.csv labels.csv retagged.csv dswp-2014-2016-retagged-maor-2025.csv S01/retag.csv S01/roles.csv S19A/codas.csv S19A/retag.csv S19A/roles.csv S19A/sw103a.csv Assayag/roles.csv S19A/retagged.csv retagged/codas.csv S19A/sw103a_all.csv S01/dswp-2014-2016-retagged-maor-2025.csv S14/dswp-2014-2016-retagged-maor-2025.csv S19A/dswp-2014-2016-retagged-maor-2025.csv vowel/dswp-2014-2016-retagged-maor-2025.csv retagged/dswp-2014-2016-retagged-maor-2025.csv
 S28V,7789337,0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8,S28V.xlsx vachon.xlsx rsos211737_si_002.xlsx S28V/rsos211737_si_002.xlsx
 S299R,4323182,6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d,Supplement_data.csv
+S344L,49005711,764f42ccabc5e98badad5d228d0218704b97c6f7f75de16ca23ab0a7522da963,latte.pdf
 S429C,8029,4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6,ListOfTagsUsed.txt S429C/ListOfTagsUsed.txt
 S429C,417146705,266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2,clall.txt CUE/clall.txt S429C/clall.txt
 S429C,414654520,f0d0d15e0d76963f7a8a6f97a3ebbca477e4dc1d35f7bf6109d9b4e667d9eb23,clall_dominica.txt
@@ -82,6 +84,7 @@ S782M,909815,67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71,S7
 S81A,1574004,88f7651e170b5d067a11f1508b5aa2054669d64722a937ded53b099998f5918d,Shane_Annotations.xlsx S04/Shane_Annotations.xlsx S81A/Shane_Annotations.xlsx
 S82R,3005393,eafc86ec9aa42ecdfee20407cf0fd3b76e8719639d92e3a7e447365044d7bd29,S82R.xlsx Results.xlsx S82R/Results.xlsx
 S82R,100946,7da160c79c1ce76984fddc12e499163bdbf60920612a7372ff4cb4943219f55a,S82R/codasp_w_urn.csv
+S-T18,2301014,01387e071c0ba05f8888f8b0b9d69d581d850291fb56a184e8ef9ebfa49ea0cf,calves.pdf
 experiments/galapagos-ocean/extensions/dominica/retag_context.csv,296436,dbd6385981db117d575a95a392780383fd48b57b8f88bed53fe865ec57a45eda,retag_context.csv
 experiments/long-return.csv,1511,41887958a15f4ad5d79db778eba1742366233108252aee821841726f5647532e,T211/long-return.csv
 #1632,1429,a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee,deployments.csv

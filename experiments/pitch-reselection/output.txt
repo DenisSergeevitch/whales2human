@@ -1,0 +1,139 @@
+annotation rows, screens 3933 {'marks': 2955, 'other': 1900, 'anchor': 1393, 0: 1359, 30: 1360}
+actual early greedy [1048, 1032, 292]
+original date 61 423 449 110
+original date 78 67 60 20
+original date 85 110 100 38
+original date 90 177 168 45
+original date 91 50 45 16
+original date 97 20 17 4
+original date 100 77 71 20
+original date 103 62 62 20
+original date 106 12 12 4
+original date 114 15 11 3
+original date 119 23 25 6
+original date 133 12 12 6
+unchanged 0 0 greedy n / max deviation 292 2.3e-16
+  ideal fixed rerun gain % [-2.10156 -1.22111 -1.22111]
+  C ideal background cross sum total [ 0.0001632  0.0682254 -0.0012788  0.0683886  0.0671097]
+  n in out freq 1048 0 0 0
+  frozen refit reselect early gain % [-0.09258 -0.09258 -0.09258  0.34675]
+summary unchanged scored/attempted 1 1
+  invariant 1 margin greedy/all 0 0 strict greedy/all 0 0
+  gain % min max greedy/all [-1.22111 -1.22111 -0.09258 -0.09258]
+losses [2.11334516 2.11284171 2.16388767] worst line 301 losses [18.820701   20.50029654 19.50510991]
+omit gains [ 0.016611  -0.0012052 -0.0014974 -0.003119  -0.0189427 -0.0067993]
+date 61 110 [1.39080058 1.38903527 1.37469891]
+date 78 20 [18.69044671 18.55971212 18.66899763]
+date 85 38 [1.0965959  1.0507373  1.09266773]
+date 90 45 [1.23499522 1.19958998 1.23242097]
+date 91 16 [1.55346664 1.63495668 1.50217344]
+date 97 4 [1.07852887 1.007837   1.13774349]
+date 100 20 [1.46989964 1.44665902 1.52670266]
+date 103 20 [1.51289713 1.47432191 1.68206168]
+date 106 4 [0.70001291 0.82341554 0.79639787]
+date 114 3 [0.46480415 0.55510489 0.60730622]
+date 119 6 [0.76380368 0.73389802 0.73015093]
+date 133 6 [0.87654027 0.78233754 0.89233959]
+losses [1.32879211 1.3278035  1.33150572] worst line 2810 losses [23.61277891 24.32181967 23.66048232]
+omit gains [-8.2090e-04 -1.3009e-03  7.0308e-03 -1.1341e-03 -2.7071e-03 -2.6300e-05]
+date 61 429 [1.11810534 1.11679772 1.11939512]
+date 78 69 [5.94735231 5.93285779 5.96727721]
+date 85 110 [1.08432489 1.08721626 1.08971331]
+date 90 178 [1.03059932 1.0252002  1.03777178]
+date 91 50 [2.13999727 2.20420439 2.14103956]
+date 97 20 [0.78077195 0.78606178 0.77382181]
+date 100 76 [1.20872555 1.19993046 1.2004999 ]
+date 103 64 [1.15541063 1.156026   1.15508613]
+date 106 12 [0.94917218 0.93431188 0.95616587]
+date 114 14 [0.40479673 0.40924625 0.40732626]
+date 119 23 [0.60281355 0.62052787 0.60531771]
+date 133 12 [1.05081194 1.01381126 1.05239406]
+reset 0.5 0 greedy n / max deviation 292 1.1e-14
+  ideal fixed rerun gain % [8.956157e+01 2.382000e-02 2.382000e-02]
+  C ideal background cross sum total [-0.0156425  0.0682254 -0.0108194  0.0525829  0.0417634]
+  n in out freq 1057 21 12 192
+  frozen refit reselect early gain % [0.16393 0.00522 0.0744  0.07743]
+reset 0.5 1 greedy n / max deviation 292 1.4e-14
+  ideal fixed rerun gain % [88.85222  0.41769  0.41769]
+  C ideal background cross sum total [-0.0154062  0.0682254 -0.019243   0.0528192  0.0335762]
+  n in out freq 1048 21 21 185
+  frozen refit reselect early gain % [-0.18767 -0.24283 -0.14135 -0.0837 ]
+reset 0.5 2 greedy n / max deviation 292 1.3e-14
+  ideal fixed rerun gain % [89.49789 -0.96403 -0.96403]
+  C ideal background cross sum total [-0.0157022  0.0682254  0.009509   0.0525232  0.0620321]
+  n in out freq 1053 23 18 189
+  frozen refit reselect early gain % [-0.31139 -0.40587 -0.33134 -0.00425]
+reset 0.5 3 greedy n / max deviation 292 1.3e-14
+  ideal fixed rerun gain % [89.03884 -1.34192 -1.34192]
+  C ideal background cross sum total [-0.0159177  0.0682254  0.0173498  0.0523077  0.0696575]
+  n in out freq 1057 23 14 197
+  frozen refit reselect early gain % [ 0.06034 -0.2947  -0.32473  0.01948]
+reset 0.8 0 greedy n / max deviation 292 1.4e-14
+  ideal fixed rerun gain % [91.15831  0.76232  0.76232]
+  C ideal background cross sum total [-0.0280139  0.0682254 -0.0138123  0.0402115  0.0263992]
+  n in out freq 1067 36 17 247
+  frozen refit reselect early gain % [ 0.22572  0.11773  0.30423 -0.04646]
+reset 0.8 1 greedy n / max deviation 292 1.8e-14
+  ideal fixed rerun gain % [90.87444  1.28819  1.28819]
+  C ideal background cross sum total [-0.027595   0.0682254 -0.0253668  0.0406304  0.0152636]
+  n in out freq 1053 27 22 244
+  frozen refit reselect early gain % [-0.16416 -0.01658  0.04201 -0.26827]
+reset 0.8 2 greedy n / max deviation 292 9.7e-15
+  ideal fixed rerun gain % [90.97773 -0.55544 -0.55544]
+  C ideal background cross sum total [-0.0277196  0.0682254  0.0132923  0.0405058  0.053798 ]
+  n in out freq 1057 34 25 237
+  frozen refit reselect early gain % [-0.29299 -0.36938 -0.34966 -0.25144]
+reset 0.8 3 greedy n / max deviation 292 1.6e-14
+  ideal fixed rerun gain % [90.92134 -1.0344  -1.0344 ]
+  C ideal background cross sum total [-0.0281083  0.0682254  0.0234237  0.0401171  0.0635408]
+  n in out freq 1059 31 20 260
+  frozen refit reselect early gain % [ 0.14667 -0.39293 -0.42127 -0.13178]
+summary reset scored/attempted 8 8
+  invariant 8 margin greedy/all 0 0 strict greedy/all 0 0
+  gain % min max greedy/all [-1.34192  1.28819 -0.42127  0.30423]
+additive 0.5 0 greedy n / max deviation 292 1.6e-14
+  ideal fixed rerun gain % [-2.0267  -1.23388 -1.23388]
+  C ideal background cross sum total [ 7.13000e-05  6.82254e-02 -8.27700e-04  6.82967e-02  6.74689e-02]
+  n in out freq 1049 18 17 179
+  frozen refit reselect early gain % [-0.19524 -0.23415 -0.21804 -0.19171]
+additive 0.5 1 greedy n / max deviation 292 1.1e-14
+  ideal fixed rerun gain % [-2.1175  -1.23281 -1.23281]
+  C ideal background cross sum total [ 7.28000e-05  6.82254e-02 -8.50900e-04  6.82982e-02  6.74473e-02]
+  n in out freq 1048 19 19 183
+  frozen refit reselect early gain % [-0.18489 -0.24813 -0.15047 -0.00088]
+additive 0.5 2 greedy n / max deviation 292 1.5e-14
+  ideal fixed rerun gain % [-2.17575 -1.23179 -1.23179]
+  C ideal background cross sum total [ 7.40000e-05  6.82254e-02 -8.77400e-04  6.82994e-02  6.74220e-02]
+  n in out freq 1048 19 19 163
+  frozen refit reselect early gain % [-0.1636  -0.33246 -0.26827  0.24146]
+additive 0.5 3 greedy n / max deviation 292 1.1e-14
+  ideal fixed rerun gain % [-2.08509 -1.23286 -1.23286]
+  C ideal background cross sum total [ 7.24000e-05  6.82254e-02 -8.54200e-04  6.82979e-02  6.74437e-02]
+  n in out freq 1058 23 13 180
+  frozen refit reselect early gain % [-0.17734 -0.5324  -0.52627 -0.19671]
+additive 0.8 0 greedy n / max deviation 292 2.5e-14
+  ideal fixed rerun gain % [-1.98178 -1.23822 -1.23822]
+  C ideal background cross sum total [ 4.91000e-05  6.82254e-02 -6.77400e-04  6.82745e-02  6.75971e-02]
+  n in out freq 1057 26 17 229
+  frozen refit reselect early gain % [-0.22872 -0.29077 -0.19529 -0.42323]
+additive 0.8 1 greedy n / max deviation 292 1.5e-14
+  ideal fixed rerun gain % [-2.12675 -1.23679 -1.23679]
+  C ideal background cross sum total [ 5.08000e-05  6.82254e-02 -7.08300e-04  6.82762e-02  6.75679e-02]
+  n in out freq 1055 26 19 233
+  frozen refit reselect early gain % [-0.21335 -0.42775 -0.35635 -0.12107]
+additive 0.8 2 greedy n / max deviation 292 1.2e-14
+  ideal fixed rerun gain % [-2.21963 -1.23541 -1.23541]
+  C ideal background cross sum total [ 5.21000e-05  6.82254e-02 -7.43600e-04  6.82775e-02  6.75339e-02]
+  n in out freq 1054 27 21 218
+  frozen refit reselect early gain % [-0.18783 -0.39403 -0.37421  0.27981]
+additive 0.8 3 greedy n / max deviation 292 1.6e-14
+  ideal fixed rerun gain % [-2.07503 -1.23685 -1.23685]
+  C ideal background cross sum total [ 5.04000e-05  6.82254e-02 -7.12600e-04  6.82758e-02  6.75631e-02]
+  n in out freq 1068 37 17 219
+  frozen refit reselect early gain % [-0.20917 -0.49279 -0.48053 -0.19633]
+summary additive scored/attempted 8 8
+  invariant 8 margin greedy/all 0 0 strict greedy/all 0 0
+  gain % min max greedy/all [-1.23822 -1.23179 -0.52627 -0.15047]
+summary mixed scored/attempted 64 64
+  invariant 64 margin greedy/all 0 0 strict greedy/all 0 0
+  gain % min max greedy/all [-1.55185 -0.48072 -0.49512  0.02295]

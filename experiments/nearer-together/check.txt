@@ -1,0 +1,17 @@
+1. Speed known to 0-0.3 m/s, 167 whales: speeds are 1.03 m/s on the whole, expected 0.53; faster than 1.5 m/s 14%
+1. Speed known to 0.3-0.6 m/s, 252 whales: speeds are 1.07 m/s on the whole, expected 0.62; faster than 1.5 m/s 20%
+1. Speed known to 0.6-1 m/s, 456 whales: speeds are 0.99 m/s on the whole, expected 0.74; faster than 1.5 m/s 14%
+1. Speed known to 1-1.45 m/s, 1750 whales: speeds are 0.49 m/s on the whole, expected 0.47; faster than 1.5 m/s 1%
+2. The same whale 4 to 35 minutes later, distances called sure, 70 cases: distance changes by 0.34 (0.15 to 0.52) of what the speed says, correlation 0.33
+2. The same whale 4 to 35 minutes later, all distances, 152 cases: distance changes by 0.26 (0.08 to 0.43) of what the speed says, correlation 0.17
+3. entrance: mean speed away +0.34 (+0.17 to +0.50) m/s, 975 whales on 273 days. Of 152 known to 0.6 m/s 69% go away
+3. 85 km inside: mean speed away +0.39 (+0.24 to +0.53) m/s, 1034 whales on 165 days. Of 142 known to 0.6 m/s 66% go away
+3. Jordan Basin: mean speed away +0.37 (+0.24 to +0.50) m/s, 1083 whales on 111 days. Of 125 known to 0.6 m/s 72% go away
+   For comparison, other recorders, mostly Blake Escarpment, speeds of @lemonleks from ranges: +0.02 (-0.02 to +0.06) m/s, 1992 whales on 214 days
+4. Echoes draw closer to the click from minute to minute, as if whales went away at +0.29 (+0.17 to +0.40) m/s, 13886 cases
+   The same whale later is farther by +0.20 (+0.02 to +0.40) m/s, 159 cases, distances called sure
+   and its clicks are louder by -0.32 (-0.58 to -0.07) dB, 855 cases
+5. With 0.89 m/s of scatter more, as real speeds have. A, entrance: half of the tide is found in 36%
+   With 0.87 m/s of scatter more. B, inside: a common way of 0 m/s is found in 1%
+   With 0.87 m/s of scatter more. B, inside: a common way of 0.43 m/s is found in 21%
+   With 0.87 m/s of scatter more. B, inside: a common way of 0.6 m/s is found in 51%

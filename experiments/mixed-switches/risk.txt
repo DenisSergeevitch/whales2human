@@ -1,0 +1,25 @@
+exhaustive allocations 14670
+q 1/4 cap 1
+x y expected 0.032 0.021 157.705 risk and active pair 0.0497690227539 (41, 105)
+endpoints only 0.029 0.019 142.823 joint risk and active pair 0.0662980766586 (41, 105) safe False
+q 1/4 cap 3
+x y expected 0.034 0.045 238.097 risk and active pair 0.049829717066 (33, 123)
+endpoints only 0.029 0.043 217.439 joint risk and active pair 0.0658527761811 (41, 105) safe False
+q 1/4 cap none
+x y expected 0.029 0.951 3040.411 risk and active pair 0.049 (0, 211)
+endpoints only 0.029 0.951 3040.411 joint risk and active pair 0.049 (0, 211) safe True
+q 1/2 cap 1
+x y expected 0.034 0.03 191.462 risk and active pair 0.0498631015488 (36, 116)
+endpoints only 0.029 0.029 173.913 joint risk and active pair 0.0645556756458 (41, 105) safe False
+q 1/2 cap 3
+x y expected 0.036 0.049 256.309 risk and active pair 0.0498593547551 (28, 135)
+endpoints only 0.029 0.048 232.984 joint risk and active pair 0.0666470980315 (41, 105) safe False
+q 1/2 cap none
+x y expected 0.029 0.951 3040.411 risk and active pair 0.049 (0, 211)
+endpoints only 0.029 0.951 3040.411 joint risk and active pair 0.049 (0, 211) safe True
+q 1/1 cap 1
+infeasible
+q 1/1 cap 3
+infeasible
+q 1/1 cap none
+infeasible

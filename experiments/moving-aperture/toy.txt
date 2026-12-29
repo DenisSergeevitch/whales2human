@@ -1,0 +1,15 @@
+360 arrivals, minimum and maximum gap 0.499327 0.499894
+start / centre deg / pace / last in cone / gap starts / level counts before and after
+120 -1.86257 0.499479 +4.24580 +4.24580 20 5
+103 -5.74842 0.499436 +5.76161 - 20 8
+ 87 -9.01146 0.499402 +7.27755 - 20 11
+ 71 -11.93181 0.499373 +8.79446 - 20 14
+central then earlier (eligible, gap, level) [(1, 1, 1), (1, 0, 1), (1, 0, 1), (1, 0, 1)]
+stationary directions [(1, 0, 1), (1, 0, 1), (1, 0, 1), (1, 0, 1)]
+example passed
+phase 0.05 trials 401 all eligible 401 central only 56 any flag 184 stationary flags 0
+phase 0.15 trials 401 all eligible 401 central only 56 any flag 184 stationary flags 0
+phase 0.25 trials 401 all eligible 401 central only 56 any flag 184 stationary flags 0
+phase 0.35 trials 401 all eligible 401 central only 55 any flag 184 stationary flags 0
+phase 0.45 trials 401 all eligible 401 central only 56 any flag 185 stationary flags 0
+grid maximum gap 0.500151

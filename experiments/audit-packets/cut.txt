@@ -1,0 +1,122 @@
+S19A control sizes 2888, 221, 1278 | largest original date rank 4
+
+Advance 1/5 s | internal gap cap 1
+N 2829 | original switches 1258 | excess 261.454492559 | K 78 | through K-1 0.711759325 | at K -2.215743880
+  One witness {'wrong': 78, 'overtaking': 0, 'missing': 78, 'affected': 78, 'double': 78, 'triple': 0, 'switches': 1137, 'length': 2907}
+N 1563 | original switches 697 | excess 143.603051866 | K 45 | through K-1 2.422313487 | at K -0.423840359
+  One witness {'wrong': 45, 'overtaking': 0, 'missing': 45, 'affected': 45, 'double': 45, 'triple': 0, 'switches': 629, 'length': 1608}
+Date rank | rows | original excess | packets in witness | K omitting rank
+1 46 -2.500000000 0 79
+2 1 0.000000000 0 78
+3 95 2.380952381 4 78
+4 1266 117.851440694 44 45
+5 182 18.939285714 1 71
+6 427 58.426999295 10 59
+7 329 15.624352085 10 73
+8 119 21.543717152 1 71
+9 44 4.745341615 3 77
+10 47 10.335839599 0 74
+11 134 3.332334332 3 77
+12 45 4.666666667 1 76
+13 52 1.809523810 1 77
+14 42 4.298039216 0 76
+Reverse check | N 2829 | K 78 | minimum before +0.711759 | at crossing -2.215744
+Reverse check | N 1563 | K 45 | minimum before +2.422313 | at crossing -0.423840
+Direct exhaustive cases 222
+
+Conditional sensitivity | N 2829 | K 78 | alternative 19
+s 1/2 | repeated | worst 0.243325225 | first 0,1,2 flags 212 335 443
+s 1/2 | sequential | worst 0.049518703 | first 0,1,2 flags 235 466 593
+s 1 | repeated | worst 0.428162696 | first 0,1,2 flags 106 167 221
+s 1 | sequential | worst 0.049031812 | first 0,1,2 flags 117 232 295
+s 4/5 | repeated | worst 0.308086252 | first 0,1,2 flags 132 209 276
+s 4/5 | sequential | worst 0.049691549 | first 0,1,2 flags 146 290 369
+First passing integer ratio 20 | worst 0.049691549 | preceding worst 0.051862354
+  Probability certified by each deadline | bad 0 | 282=1.000000000 565=1.000000000 943=1.000000000 1414=1.000000000 2829=1.000000000
+  Probability certified by each deadline | bad 19 | 282=0.447907836 565=0.901195718 943=0.993602897 1414=0.999872646 2829=1.000000000
+  With independent 1% false positives under alternative | by 943 0.249341001
+  With independent 1% false positives under alternative | by 2829 0.280274447
+Preassigned marginal responses | N 2829 | K 78
+  Rule 0 | sharp risk 0.695009670 | flag totals 55 78 | shared outage 0.241645665
+  Rule 20 | sharp risk 0.299727680 | flag totals 25 78 | shared outage 0.213601718
+  Suppress all flags through 146 | average sensitivity 0.948391658 | worst risk 1
+  Two independent panels | zero by 128 | one by 943 | flag totals 1 78 | single risk 0.223060014 | joint risk 0.049755770 | at t-1 0.050027498
+
+Conditional sensitivity | N 1563 | K 45 | alternative 11
+s 1/2 | repeated | worst 0.202497962 | first 0,1,2 flags 201 315 416
+s 1/2 | sequential | worst 0.049895407 | first 0,1,2 flags 221 433 548
+s 1 | repeated | worst 0.375167827 | first 0,1,2 flags 100 157 207
+s 1 | sequential | worst 0.049299606 | first 0,1,2 flags 110 215 273
+s 4/5 | repeated | worst 0.266559045 | first 0,1,2 flags 125 196 259
+s 4/5 | sequential | worst 0.049282370 | first 0,1,2 flags 138 270 342
+First passing integer ratio 20 | worst 0.049282370 | preceding worst 0.051763080
+  Probability certified by each deadline | bad 0 | 156=1.000000000 312=1.000000000 521=1.000000000 781=1.000000000 1563=1.000000000
+  Probability certified by each deadline | bad 11 | 156=0.445802751 312=0.621628663 521=0.922123878 781=0.991511990 1563=1.000000000
+  With independent 1% false positives under alternative | by 521 0.223045218
+  With independent 1% false positives under alternative | by 1563 0.305387404
+Preassigned marginal responses | N 1563 | K 45
+  Rule 0 | sharp risk 0.619514343 | flag totals 30 45 | shared outage 0.239028685
+  Rule 20 | sharp risk 0.289379276 | flag totals 14 45 | shared outage 0.213118219
+  Suppress all flags through 138 | average sensitivity 0.911708253 | worst risk 1
+  Two independent panels | zero by 123 | one by 521 | flag totals 1 45 | single risk 0.223373370 | joint risk 0.049895663 | at t-1 0.050167168
+
+Numerical primary criteria held True
+Two-look family fits both rosters True
+Single panel | N 2829 | K 78 | original clean look 146
+given_history | risk at original 0.035956523 | first h 132 | worst 0.049767833 | preceding 0.050934264
+by_position | risk at original 0.037113753 | first h 133 | worst 0.049789363 | preceding 0.050928260
+pooled | risk at original 0.113158031 | first h 272 | worst 0.049761547 | preceding 0.050002434
+  First hit split at 106 | probability of hiding at split 0.697170011
+Paired panels | N 2829 | K 78 | H 943 | common miss cap 0.04
+  Original t 128 | risk 0.050260445 | first t 129 | risk 0.049987935 | preceding 0.050260445
+  Attained by (0,0)@0.640000000 (75,3)@0.318947368 (77,77)@0.041052632
+  At t=H maximal common miss cap 0.048717949 | risk 0.050000000
+  Attained by (0,0)@0.648717949 (39,39)@0.301282051 (77,77)@0.050000000
+Reviews | maximum flags | first certification probability
+N 2829 | K 78 | bad = 0, 19 or 78
+146 0 1 0.44790783613 0.035956523067
+290 1 0 0.16833926163 0.0042072878868
+369 2 0 0.13348818549 0.0033281363962
+449 3 0 0.091179986584 0.0022405353143
+528 4 0 0.060280448412 0.0015006731858
+608 5 0 0.038628091433 0.00096446642341
+689 6 0 0.024275474522 0.00060198478595
+770 7 0 0.015050289878 0.00037531603345
+852 8 0 0.0090966454632 0.00022654532768
+935 9 0 0.0053566773355 0.00013251355198
+1019 10 0 0.003059550357 7.4951939242e-05
+1103 11 0 0.0016894405036 4.201737596e-05
+1189 12 0 0.0008834547405 2.189887521e-05
+1277 13 0 0.0004361383629 1.062709618e-05
+1366 14 0 0.00020116468007 4.9234174922e-06
+1457 15 0 8.4246666453e-05 2.0916428868e-06
+1552 16 0 3.0981420707e-05 7.601387412e-07
+1651 17 0 9.5750512846e-06 2.3439528455e-07
+1757 18 0 2.2425376517e-06 5.4329205805e-08
+1875 19 0 3.0879688391e-07 7.6880356032e-09
+Unresolved 0 0 0.95030845113
+Single panel | N 1563 | K 45 | original clean look 138
+given_history | risk at original 0.035625003 | first h 125 | worst 0.049297568 | preceding 0.050540007
+by_position | risk at original 0.037660446 | first h 127 | worst 0.048940418 | preceding 0.050121593
+pooled | risk at original 0.112850088 | first h 254 | worst 0.049933425 | preceding 0.050195774
+  First hit split at 100 | probability of hiding at split 0.714499279
+Paired panels | N 1563 | K 45 | H 521 | common miss cap 0.04
+  Original t 123 | risk 0.050821523 | first t 127 | risk 0.049752917 | preceding 0.050007252
+  Attained by (0,0)@0.640000000 (42,3)@0.318139535 (44,44)@0.041860465
+  At t=H maximal common miss cap 0.047777319 | risk 0.050000000
+  Attained by (0,0)@0.647777319 (23,22)@0.302223160 (44,44)@0.049999520
+Reviews | maximum flags | first certification probability
+N 1563 | K 45 | bad = 0, 11 or 45
+138 0 1 0.44580275088 0.035625003381
+270 1 0 0.175825912 0.00433338105
+342 2 0 0.14189587093 0.0034752473088
+414 3 0 0.096988318382 0.0023946488429
+487 4 0 0.061611025825 0.0015277361025
+561 5 0 0.037126236779 0.00092479526268
+637 6 0 0.021066063536 0.00051716044773
+714 7 0 0.011195811937 0.0002751377828
+793 8 0 0.0053809890866 0.00013321355598
+876 9 0 0.0022277429539 5.4212629918e-05
+963 10 0 0.00073148756793 1.8160018197e-05
+1061 11 0 0.00014779012112 3.6731981037e-06
+Unresolved 0 0 0.95071763042

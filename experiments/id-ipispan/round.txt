@@ -1,0 +1,9 @@
+eligible boundary admitted_float 1365 0 0
+raw float decimal lost added 407 407 0 0
+fixed float decimal lost added 365 365 0 0
+fixed largest gap, possibly failing edges 0.094 0
+threshold components certain printed possible 0.100 150 3 3 3
+span 0.110 0.140
+shortest 2 3
+extreme 2 3
+threshold components certain printed possible 0.200 150 0 0 0

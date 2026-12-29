@@ -1,0 +1,81 @@
+run 100 R rows with matches, covers, kept 7 7 7
+kept R lines 176,293,860,1238,1340,1650,1882
+units, blocks, blocks excluded for incomplete wearer 13 114 2
+X, Y, intersection, one edit joint, units with witness 1 1 0 0 0
+joint joined (175, 410, 173, 150) -23.645842
+joint split (175, 411, 172, 150) -23.552668
+joint distinct tables 4
+extreme, points, edits (175, 411, 173, 149) -23.863227 1882
+extreme, points, edits (175, 410, 172, 151) -23.336244 860
+hold X joined (175, 410, 173, 150) -23.645842
+hold X split (175, 410, 172, 151) -23.336244
+hold X distinct tables 2
+extreme, points, edits (175, 410, 173, 150) -23.645842 -
+extreme, points, edits (175, 410, 172, 151) -23.336244 860
+omit 14_106 -23.259296 -22.705495
+omit 14_114 -24.859327 -24.313099
+omit 14_119 -24.778712 -24.244700
+omit 15_061 -23.734878 -23.389055
+omit 15_078 -24.859182 -24.284039
+omit 15_085 -24.966829 -24.577724
+omit 15_090 -21.160826 -20.545624
+omit 15_097 -24.149457 -23.617398
+omit 15_100 -24.799193 -24.232172
+omit 16_103 -22.774585 -22.227772
+omit 16_115 -23.754968 -23.226488
+omit 16_133 -23.188287 -22.652544
+omit 16_134 -23.476451 -22.943334
+run 20 R rows with matches, covers, kept 7 7 7
+kept R lines 176,293,860,1238,1340,1650,1882
+units, blocks, blocks excluded for incomplete wearer 13 114 2
+X, Y, intersection, one edit joint, units with witness 1 1 0 0 0
+joint joined (175, 410, 173, 150) -23.645842
+joint split (175, 411, 172, 150) -23.552668
+joint distinct tables 4
+extreme, points, edits (175, 411, 173, 149) -23.863227 1882
+extreme, points, edits (175, 410, 172, 151) -23.336244 860
+hold X joined (175, 410, 173, 150) -23.645842
+hold X split (175, 410, 172, 151) -23.336244
+hold X distinct tables 2
+extreme, points, edits (175, 410, 173, 150) -23.645842 -
+extreme, points, edits (175, 410, 172, 151) -23.336244 860
+omit 14_106 -23.259296 -22.705495
+omit 14_114 -24.859327 -24.313099
+omit 14_119 -24.778712 -24.244700
+omit 15_061 -23.734878 -23.389055
+omit 15_078 -24.859182 -24.284039
+omit 15_085 -24.966829 -24.577724
+omit 15_090 -21.160826 -20.545624
+omit 15_097 -24.149457 -23.617398
+omit 15_100 -24.799193 -24.232172
+omit 16_103 -22.774585 -22.227772
+omit 16_115 -23.754968 -23.226488
+omit 16_133 -23.188287 -22.652544
+omit 16_134 -23.476451 -22.943334
+run rec R rows with matches, covers, kept 5 5 5
+kept R lines 176,293,1340,1650,1882
+units, blocks, blocks excluded for incomplete wearer 13 114 2
+X, Y, intersection, one edit joint, units with witness 1 0 0 0 0
+joint joined (175, 410, 173, 150) -23.645842
+joint split (175, 411, 173, 149) -23.863227
+joint distinct tables 2
+extreme, points, edits (175, 411, 173, 149) -23.863227 1882
+extreme, points, edits (175, 410, 173, 150) -23.645842 -
+hold X joined (175, 410, 173, 150) -23.645842
+hold X split (175, 410, 173, 150) -23.645842
+hold X distinct tables 1
+extreme, points, edits (175, 410, 173, 150) -23.645842 -
+extreme, points, edits (175, 410, 173, 150) -23.645842 -
+omit 14_106 -23.259296 -23.033364
+omit 14_114 -24.859327 -24.632588
+omit 14_119 -24.778712 -24.557200
+omit 15_061 -23.734878 -23.389055
+omit 15_078 -24.859182 -24.620739
+omit 15_085 -24.966829 -24.966829
+omit 15_090 -21.160826 -20.911924
+omit 15_097 -24.149457 -23.928924
+omit 15_100 -24.799193 -24.563298
+omit 16_103 -22.774585 -22.552448
+omit 16_115 -23.754968 -23.537047
+omit 16_133 -23.188287 -22.968999
+omit 16_134 -23.476451 -23.256814

@@ -1,0 +1,18 @@
+NEW
+  1 net way: z 4.7 by the lot, 1.15 times too large, so 4.1; chance 0 by the lot, about 2e-05 put right; likeness of moments 15, 30, 45 min apart -0.25 -0.43 +0.05
+  2 beyond what the past foretells: z 4.5 by the lot, 1.19 times too large, so 3.8; chance 0 by the lot, about 7e-05 put right; likeness of moments 15, 30, 45 min apart -0.37 -0.29 -0.05
+  3 without the longest sinking line: z 1.7 by the lot, 1.14 times too large, so 1.5; chance 0.048 by the lot, about 0.07 put right; likeness of moments 15, 30, 45 min apart -0.14 -0.27 -0.09
+  4 only steep lines: z 5.5 by the lot, 1.13 times too large, so 4.8; chance 0 by the lot, about 7e-07 put right; likeness of moments 15, 30, 45 min apart -0.29 -0.41 +0.10
+  a whales that leave: z 3.3 by the lot, 0.91 times too large, so 3.6; chance 0.0031 by the lot, too few for a chance from z; likeness of moments 15, 30, 45 min apart -0.11 +0.07 +0.20
+KNOWN
+  1 net way: z 5.9 by the lot, 1.14 times too large, so 5.1; chance 0 by the lot, about 1e-07 put right; likeness of moments 15, 30, 45 min apart -0.14 -0.52 +0.01
+  2 beyond what the past foretells: z 6.7 by the lot, 1.20 times too large, so 5.6; chance 0 by the lot, about 1e-08 put right; likeness of moments 15, 30, 45 min apart -0.32 -0.32 -0.22
+  3 without the longest sinking line: z 4.8 by the lot, 1.15 times too large, so 4.2; chance 0 by the lot, about 1e-05 put right; likeness of moments 15, 30, 45 min apart -0.11 -0.48 +0.02
+  4 only steep lines: z 6.5 by the lot, 1.16 times too large, so 5.6; chance 0 by the lot, about 1e-08 put right; likeness of moments 15, 30, 45 min apart -0.11 -0.61 +0.01
+  a whales that leave: z 4.0 by the lot, 1.00 times too large, so 4.0; chance 0.00047 by the lot, too few for a chance from z; likeness of moments 15, 30, 45 min apart +0.01 -0.24 +0.14
+PACIFIC
+  1 net way: z 1.7 by the lot, 1.22 times too large, so 1.4; chance 0.044 by the lot, about 0.08 put right; likeness of moments 15, 30, 45 min apart -0.18 -0.38 -0.12
+  2 beyond what the past foretells: z 1.5 by the lot, 1.21 times too large, so 1.2; chance 0.076 by the lot, about 0.1 put right; likeness of moments 15, 30, 45 min apart -0.47 -0.18 -0.07
+  3 without the longest sinking line: z 0.1 by the lot, 1.19 times too large, so 0.1; chance 0.46 by the lot, about 0.5 put right; likeness of moments 15, 30, 45 min apart -0.20 -0.27 -0.13
+  4 only steep lines: z 2.3 by the lot, 1.19 times too large, so 1.9; chance 0.015 by the lot, about 0.03 put right; likeness of moments 15, 30, 45 min apart -0.18 -0.33 -0.04
+  a whales that leave: z 3.9 by the lot, 1.16 times too large, so 3.4; chance 0.0023 by the lot, too few for a chance from z; likeness of moments 15, 30, 45 min apart -0.04 -0.75 +0.34

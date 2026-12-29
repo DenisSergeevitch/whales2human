@@ -47,7 +47,7 @@ A day with n pairs has the weight root n in the frozen program. The plan did not
 | Every pair alike | +0.78 (+0.19 to +1.30) | +0.32 (+0.14 to +0.49) | **+0.04 (-0.05 to +0.28)** |
 | Every day alike | +0.49 (+0.07 to +0.96) | +0.32 (+0.15 to +0.50) | +0.30 (+0.04 to +0.60) |
 
-Our measure of likeness multiplies two scores. It grows when both whales are far from the usual pace, not only when they are close to each other. The mean gap between the two paces is 0.68 of the usual spread on the same way and 0.65 on opposite ways, difference +0.04 (-0.08 to +0.15). So depth and pace on opposite ways stand under every weight, and the difference in pace does not.
+Our measure of likeness multiplies two scores. It grows when both whales are far from the usual pace, not only when they are close to each other. The mean gap between the two paces is 0.68 of the usual spread on the same way and 0.65 on opposite ways, difference +0.04 (-0.08 to +0.15). So depth and pace on opposite ways stand under every weight, and the difference in pace does not. It also reaches 0 when our tracker takes [equal values in another order](../experiments/adeon/ties-scores.txt): +0.14 (-0.02 to +0.36) and +0.16 (-0.01 to +0.38).
 
 ## Tried to break it
 

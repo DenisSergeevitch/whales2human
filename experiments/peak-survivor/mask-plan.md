@@ -1,0 +1,5 @@
+# Does earlier arrival survive alternative matched panels?
+
+Sensitivity to the [singleton plan](plan.md) using the same four #2686 tables and [#3563 audit](../peak-restarts/plan.md). Mode M and local-level results are known. Repeat M, S, N, B, F exactly as in audit.py, rematching events with at least one close and one wide receiver per mode. Add BL using B and dropping early local site B triplets too (before 11 December 2023 10:00 UTC). F is the false cutoff diagnostic.
+
+Within each arm count zero, one and two represented trains. On singletons compare earlier projected remote and earlier first-local arrival at the corresponding ordinals. Average over receivers within event, events within evening and evenings equally. Show raw counts, all and ≥10 singleton-event evenings, and leave-one-evening ranges. Check whether close earlier remote exceeds half and local across omissions with at least three substantial evenings. Limited support or reversal precludes a robust preference. Reused events cannot establish replication or identify a source.

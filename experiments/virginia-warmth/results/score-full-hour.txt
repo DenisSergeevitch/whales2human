@@ -1,0 +1,23 @@
+VAC2018-510: 112 double trains on 67 nights, temperature 10/50/90% 10.9/11.8/12.5, spread left after season and hour 0.61, in the middle of the wrong dates 0.57
+VAC2019-510: 119 double trains on 59 nights, temperature 10/50/90% 9.8/11.0/13.1, spread left after season and hour 0.90, in the middle of the wrong dates 0.93
+
+gap: -3.98% per degree (-4.93 to -3.03)
+  a level for every 14 nights: -4.03% per degree (-4.94 to -3.13)
+  VAC2018-510 alone: -3.28% per degree (-4.37 to -2.19)
+  VAC2019-510 alone: -4.78% per degree (-6.36 to -3.21)
+  of 22770 pairs of wrong dates 0.0% give a correlation as low, 100.0% one as high
+  pairs from one direction, 1 to 7 nights apart, 372: -3.88% per degree, a correlation as low on 0.0% of the wrong dates
+  PLANNED TEST: IT FOLLOWS, CLOSER TOGETHER WHEN WARMER. The fish of the plan, -3.0 to -5.5%, touch the interval. ALSO AMONG CALLERS OF ONE PLACE
+  temperature 6 hours before the train: -3.24% per degree (-4.23 to -2.26)
+  temperature 12 hours before the train: -2.60% per degree (-3.73 to -1.48)
+  temperature 24 hours before the train: -2.76% per degree (-3.81 to -1.71)
+
+pace: -8.85% per degree (-11.02 to -6.67)
+  a level for every 14 nights: -7.88% per degree (-10.20 to -5.57)
+  VAC2018-510 alone: -7.50% per degree (-10.86 to -4.13)
+  VAC2019-510 alone: -9.73% per degree (-12.49 to -6.97)
+  of 22770 pairs of wrong dates 0.0% give a correlation as low, 100.0% one as high
+  pairs from one direction, 1 to 7 nights apart, 372: -9.93% per degree, a correlation as low on 0.0% of the wrong dates
+  temperature 6 hours before the train: -8.06% per degree (-10.31 to -5.81)
+  temperature 12 hours before the train: -7.28% per degree (-9.88 to -4.67)
+  temperature 24 hours before the train: -7.47% per degree (-9.48 to -5.45)

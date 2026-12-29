@@ -1,0 +1,8 @@
+1 find: false lines for each line, 201 of 3575 = 5.6 ; 117 of 296 recordings clean
+2 take out: lines gone new 906 of 1270 = 71.3; old 561 of 1270 = 44.2; three 814 of 1270 = 64.1; beside 92 of 1270 = 7.2
+  clicks laid into the echoes, still listed 5739 of 5779 = 99.3
+  calls, echo gone new 36 of 36 = 100.0; old 15 of 36 = 41.7; three 33 of 36 = 91.7; beside 4 of 36 = 11.1
+  calls listed the same 38 of 39 = 97.4
+  calls of strangers still listed 15 of 16 = 93.8
+3 distance: 157 whales, rank -0.600; up to 2 km -4.58 dB a km
+4 waves: 86 recordings of 16 recorders, rank +0.327, chance 0.0014

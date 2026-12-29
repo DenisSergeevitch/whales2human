@@ -1,0 +1,71 @@
+{
+  "cfg": {
+    "thr": 8.0,
+    "ref_ms": 14.0,
+    "high_max": 0.3,
+    "half_corr": 40,
+    "r_front": 0.6,
+    "r_rear": 0.5,
+    "agree_ms": 1.0,
+    "endfire_ms": 0.4,
+    "merge_delay_ms": 0.3,
+    "same_delay_ms": 0.2,
+    "rival_delay_ms": 0.5,
+    "max_gap_s": 0.6,
+    "horizon_s": 1.0,
+    "probe_ahead_s": 0.025,
+    "probe_delta": 0.12,
+    "probe_min_r": 0.35,
+    "r2_like": 0.75,
+    "r2_fainter_db": -10.0,
+    "r2_louder_db": 10.0,
+    "r2_floor": 30.0,
+    "r2_bank": 9,
+    "r2_votes": 3,
+    "r2_least_s": 0.018
+  },
+  "causal_selftest": {
+    "checked_raw": 6,
+    "matched_raw": 6,
+    "checked_prb": 6,
+    "matched_prb": 6,
+    "mismatches": []
+  },
+  "n_templates": 40,
+  "planted": {
+    "ending": {
+      "n_planted": 100,
+      "n_detected": 84,
+      "r1_raw_right_of_iss": "79/80",
+      "r1_prb_right_of_iss": "76/80",
+      "r2_right_of_iss": "74/83"
+    },
+    "continuing": {
+      "n_planted": 100,
+      "n_detected": 86,
+      "r1_raw_wrong_of_iss": "78/86",
+      "r1_prb_wrong_of_iss": "78/86",
+      "r2_wrong_of_iss": "85/85",
+      "post_click_recovery_r1": 0.916,
+      "post_click_recovery_r2": 0.9814
+    },
+    "shuffled_gap_null": {
+      "records_r1_prb": {
+        "n_matched": 73,
+        "excess": -0.0685,
+        "ci95": [
+          -0.1735,
+          0.0479
+        ]
+      },
+      "records_r2": {
+        "n_matched": 71,
+        "excess": -0.1643,
+        "ci95": [
+          -0.2676,
+          -0.0563
+        ]
+      }
+    }
+  }
+}

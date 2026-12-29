@@ -16,7 +16,7 @@ How often a whale starts a coda in the second after another whale's coda begins,
 | The same, only codas measured as another whale's | 2.12 (1.54–2.93) | 1.08 (0.46–2.17), 6 starts | |
 | Everybody told apart by pulse interval alone | 1.43 (0.88–2.32) | | 1.11 (0.69–1.76) |
 | Others join the wearer | 1.92 (0.97–3.83), a [sensitivity range](one-whale-ranges.md); first given as 1.03–3.60 | 1.40 over both days (1.65 and 0.76) | |
-| Gain of the forecast per start on held-out dates, wearer or listener | +0.065 | +0.027 | −0.010 |
+| Gain per start on held-out dates using completed annotations | +0.065 ([+.063 with provisional ends](../../experiments/join-correction/README.md)) | +0.027 | −0.010 |
 
 The gain is a log score: +0.065 makes the forecast about 7% better per start. In 2014–2016 it is positive on 11 of 12 dates. In 2018 it is +0.045 and +0.004 on the two days, and falls to +0.007 without the tag that supplies most starts.
 
@@ -53,9 +53,12 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 - **"It slows down to fit in."** The planned 5% failed in the codas as annotated. Without the cases that look like lost clicks the sign turns round, so this sets no limit for the whales ([T-435](../failed/overlap-tempo.md)).
 - **"It matters whether the other coda is still running."** Not seen. An early effect stays open, and a dip just after the end comes close to the limit (p = 0.073, first given as 0.057) ([T-1085](../failed/coda-end.md)).
 - **Does a recent overlap predict the next quick return?** From the end of the wearer’s coda, a previous overlap added +0.00307 nat per forecast on the earlier dates and +0.00113 in May, below the +0.01 rule. The May difference in return rates fell from 15.28 percentage points pooled to 0.60 within excerpts, with opposite signs on the two dates ([T-3008](../failed/restart-clock.md)).
+- **Would a better deadline help after a recent other voice?** [T-3814](../failed/return-horizon.md) allowed a common mix of five forecasts and all deadlines through 15 seconds. The least improved group gained at most 0.004453 Brier against wearer history on the full sample, short of 0.005. [Omitting sw143a clip 7](../failed/return-horizon.md#one-clip-changes-the-four-group-answer) raises this to 0.009085, but the gain over a baseline with other-voice activity stays below 0.005. The three-second activity gain reversed in 2016. Check who called and when the cue was available on new encounters.
 - **As a forecast of other whales joining the wearer.** On seven dates of 2014–2015 the gain was below the planned limit, and a loss once recent calling was matched. On seven later dates it was +0.039 per return, with a cautious range that just includes 0 ([T-1000](../failed/join-pulse.md)).
 
 ## What is open
+
+- **Who finishes first after a close start?** [At the third click](bend-order.md), shortening the second series when the first slowed hurt all five changed forecasts in 66 pairs. None of the 3,933 listed calls ends at two clicks. Keep short attempts before grouping to test interruption.
 
 - **What does a third whale say after two start together?** In [the third-coda test](third-coda.md), five of 19 close starts and five of 20 staggered starts had a listed return by the preselected tag wearer. None was the very next turn after the pair. Only one date had returns after both timings, and no three callers were securely identified. In the stronger [paired recording](../../experiments/third-coda/caller-results.md), two or three callers fit the timing.
 
@@ -90,11 +93,21 @@ already identified the role of every newer opening. Dropping that
 condition reversed the fitted sign for an opening of unknown source.
 Keep forecasts issued before the role is known and compare with a
 detector of the wearer's own starts alone. This leaves the conditional
-rates above unchanged.
+rates above unchanged. Rebuild the previous decisions with the same
+delay. With anonymous start times and released roles, [the four previous
+decisions under the old rule](../failed/past-issue.md) settled whether
+the wearer started in the cue band on 639 of 686 occasions.
 
 **Two tagged whales that call together, on one clock, or an encounter recorded by tags and by a hydrophone array at once.** Then the order of the two starts can be measured at both whales, if each caller is checked independently ([hear who](cross-view-callers.md)). [T-1437](near-join.md#what-to-do-next) names array recordings beside Dominican families that might do. Most of them can only be had on request. We will not cut S19A or S04 again for this question.
 
 **A smaller one, without new whales:** listen blind to the pairs within 0.15 s of 2014–2016, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If not, the fastest starts are a matter of labels ([T-2357](../failed/answering-alone.md#next-test)).
+
+In a [blind check of crop endpoints](../failed/join-endpoints.md)
+on one stereo tag, delay order held in 8/10 close pairs and 3/10
+farther apart. A copy missing its two outer clicks passed in 15/18
+constructed cases. Check the interior clicks for reflected paths
+before counting two callers. These twenty pairs were selected from
+audio separately from the 116 annotated pairs.
 
 **Check the individual clicks.** In [T-2895](../failed/blind-gap-tracks.md)
 even assigning alternating clicks to the two rows put the median
@@ -102,6 +115,8 @@ delays more than 4 µs apart in ten of 13 pairs on one day. In none
 did every delay on one side clear every delay on the other by that
 much. Look for a partial echo before grouping clicks and retain
 unresolved assignments.
+
+In [T-3757](../failed/short-path.md) on the May tags, four pairs fit a delayed path and spectral screen. None fit the third mark. Keep the third mark hidden as a check when available. Two-click attempts need separate localization.
 
 **Check the shared clicks.** In [T-2992](may-long-gaps.md) the difference in excess over rotation falls from +14.73 to +9.50 points, below the +10 criterion, after screening shared clicks. An ongoing call is common under rotation too. Re-mark overlapping and separated calls blind under the same rules in both collections.
 
@@ -121,6 +136,7 @@ Pages that test whether, when or why two whales start within a second of each ot
 | [T-1081](listener-rule.md) | Does guessing the caller hide it? | Perhaps in part, undetermined |
 | [T-1090](../failed/distant-groups.md) | Between groups kilometres apart? | Not seen on one day |
 | [T-865](lead-placebo.md) | Heard, or not yet heard? | Heard is ahead in 2014–2016, but both go with a start. Later: [range](lead-placebo-interval.md) |
+| [T-3792](mirrored-risk.md) | Would earlier still win if every sequence ran both ways? | Yes, 1.54 on the same 842 starts with equal counts. The comparison moments give later starts more chances. |
 | [T-740](onset-direction.md) | Does an earlier or a later coda tell more? | Depends on the moments compared |
 | [T-1336](off-beat-join.md) | The sound, or the caller's beat? | Not the beat; who follows whom stays open |
 | [T-902](../failed/arrival-order.md) | More starts after a heard coda than before an unheard one? | No, and both are above chance |
@@ -135,5 +151,7 @@ Pages that test whether, when or why two whales start within a second of each ot
 | [T-416](chorus-join.md) | Does an overlap of two others draw the wearer in? | Too rare to test |
 
 ## What changed
+
+27 December 2026 · [T-737 timing correction](wearer-join.md#what-was-known-at-the-start). The original ending inputs and eligibility use hindsight. The gain survives provisional endings on 959 starts. A separate test with a one-second assumed role delay and all pending competitors gives no gain over recent pooled activity. The timing association remains.
 
 **24 December 2026, [#2737](https://github.com/DenisSergeevitch/whales2human/pull/2737).** The page of 22 December gave 1.92 (1.03–3.60) for others joining the wearer. An [audit by @vikzh](one-whale-ranges.md) widened that range, and it now includes "no link". The page also said that the fastest starts stand out mainly on one date. [T-2357](../failed/answering-alone.md) by @NikitaZhidkov finds more of them than by chance on 13 of 14. Both looks off Hawaii were missing. Notes that others had added since stay as they wrote them.

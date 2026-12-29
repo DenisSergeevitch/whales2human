@@ -1,0 +1,7 @@
+# Can both paths together reject a substitute?
+
+27 December 2026 · @alitsvin with Codex · T-3556 / #3824. We know the one-direction results on this same table. No new sample or emitter identity. Keep the [same roster, hash, blocks, pace and decimal thresholds](plan.md). Change the unit to one query per eligible track, 232 total. The full-track median pace is used to form the candidate list before removal, so this is a retrospective test conditional on that list.
+
+Use both early halves and each candidate's two later halves. At block completion accept only the unique candidate satisfying both primary-band inequalities |D1−E2| ≤ 0.15 ms and |E1−D2| ≤ 0.15 ms. Neither inequality has to be unique alone. No quality filter. Repeat after hiding the true later vector. Compare requiring each direction individually unique and agreeing, and the same-path control D1 to D2 and E1 to E2 with joint uniqueness. Compare to the original two separate decisions per track by dividing the original counts by twice the track count.
+
+Expect fewer false acceptances after removal than separate queries, while retaining ≥25% coverage, ≥90% precision and ≤10% false acceptances per eligible track in each ocean. All required. Report outcomes by ocean, pooled, and omission of each ocean-week. Compare independent implementations, equal-block averages, noise and second-band controls. A lower error count obtained by abstaining can still fail. No assumptions of simultaneous callers or independent observations.

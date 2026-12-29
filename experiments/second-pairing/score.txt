@@ -1,0 +1,17 @@
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+pairs clip=2 eligible=25 overlap=1 retained=22 blocks 5
+outside role started first 19
+isolated clip=3 eligible=101 retained=98 blocks 5
+eligible references 59 89 reference blocks 4 4
+order credit 18.0 ties 0 mean 0.650000 omission 0.562500 0.812500
+level credit 21.0 ties 0 mean 0.933333 omission 0.916667 1.000000
+spectrum credit 18.0 ties 0 mean 0.825000 omission 0.781250 0.906250
+stereo credit 18.0 ties 0 mean 0.825000 omission 0.781250 0.906250
+stereo better / worse than order 4 4
+stereo better / worse than level 1 4
+stereo better / worse than spectrum 2 2
+duplicated first channel, all pair radii below tolerance
+calibration range 0.08386916 0.10076820
+calibrated listed=11 reversed=2 both=1 neither=8 edge=0 no_ref=0
+listed only mean 0.475000 omission 0.343750 0.593750
+decision failed

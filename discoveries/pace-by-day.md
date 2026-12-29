@@ -67,7 +67,7 @@ A [second frozen test](../experiments/daylight/depth-plan.md) at the two other p
 
 - **Why.** Food that rises at night, light, depth or other company would all look the same.
 - **That a whale changes its pace.** A recorder knows no individuals. Whales that change and others that take their place look alike.
-- **A rule for the species.** Four places off the coast show nothing, and in the Pacific the difference, if any, goes the other way.
+- **A rule for the species.** Four places off the coast show nothing, and in the Pacific the difference, if any, goes the other way. Added on 27 December 2026: off eastern Canada, at [six places together](../theories/failed/day-pace-canada.md), a frozen repeat by others only just excludes a difference of 5% (-0.9%, -2.5 to +0.5).
 - **Contact.** Nothing here speaks for or against listening.
 
 **What would refute it:** two more years at the entrance of the Gulf without a difference, or tagged whales that keep their pace through day and night.

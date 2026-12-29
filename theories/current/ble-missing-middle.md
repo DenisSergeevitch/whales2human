@@ -14,6 +14,8 @@ T-3326 · [#3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) ·
 
 On 31 October 2019, recorder 384 placed two clicks **50.56 ms apart**. The different travel delays of the two trains put their expected arrivals at recorder 705 only **6.625 ms apart**, in reverse order. There the catalogue showed a gap on track 4. In [case 7](../../experiments/ble-missing-middle/README.md#inspect-one-gain) the detector originally kept a peak at 106.6°. Shortening the exclusion kept that peak and added one 6.5 ms earlier at 131.3°. Each fell within one sample of its expected time. The two predicted bearings were 106.50° and 131.85°.
 
+**Did B pause after A?** In a [follow-up to case 7](../../experiments/ble-pause-clock/README.md) ([#3724](https://github.com/DenisSergeevitch/whales2human/pull/3724), @ormeilu), track 4’s recovered peak preceded the warning by 6.5 ms. On both recorders it matched its neighbouring clicks better than every false placement around other A clicks (0/98 and 0/105 as strong). Restoring it puts B too early in its next interval to issue the warning. The direct paths remain uncertain.
+
 ## Predict a gap from the other recorder
 
 We reused the two Blake Escarpment landers in [T-3063](https://github.com/DenisSergeevitch/whales2human/pull/3063), which linked two trains in 143 of 228 candidate minutes. [T-2986](../../tools/whale-minutes.md) dropped close clicks in simulated mixtures. Here the witness recorder had to show both middle clicks separately. The other recorder was the target. We used each in turn.
@@ -84,6 +86,8 @@ We then used those two deployments to develop [a cancellation rule](../../experi
 These are **160 pairs of clicks**, each tested 12 ways. Both deployments passed the planned overlap check. Cancellation gave zero positives on the four primary controls with one input, noise or a same-direction delayed copy. It requires the approximate midpoint and both pairs of flanks. The peak picker has to estimate two times and bearings. [Results by block and controls](../../experiments/ble-missing-middle/mixtures.md#second-test-with-cancellation) · [Commands and credits](../../experiments/ble-missing-middle/replay-mixtures.md).
 
 **Use the flag to review a proposed overlap.** Moving the window just 4 ms cut recovery to 22–27%. When we tried all eligible substitutes for B, at least one wrong template passed in about 35% of settings. A second path from the same emitter could also pass. On the original 11 Blake cases under 4 ms, cancellation flagged ten, including the three found by the 2 ms picker. Case 22 also passed with a deliberately altered template. [These checks](../../experiments/ble-missing-middle/mixtures.md#what-this-tells-us-about-blake) cannot tell which natural cases really included two clicks.
+
+A [separate fourth-channel test](../failed/ble-folded-returns.md) on constructed overlaps at Blake accepted 20/22 two-track mixtures and 12/22 possible returns. At most one of 44 one-input trials passed in any control. A delayed copy taking the original path misses an important alternative.
 
 **Check the ends of tracks separately.** [@abarsegov's matched challenge](../../experiments/ble-missing-middle/mixtures.md#what-if-there-is-no-following-mark) used earlier exemplars and a search for the midpoint. Recovery was lower before a gap than on continuing tracks at both Blake and Savannah. A missed overlap just before a gap offers weak evidence of a true pause.
 

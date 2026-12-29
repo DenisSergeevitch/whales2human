@@ -1,0 +1,8 @@
+synthetic: issue, both return limits, one ns, changed future marks and sensors passed
+Verified S429C, S1821W and 21 S06 files.
+rows, invalid, duplicates, unique 512475 0 0 512475
+ns differing if read as float first 155
+screen {'marks': 512475, 'short': 105, 'pace': 122337, 'terminal': 13, 'not_late': 385224, 'outside': 14, 'clock': 1}
+same opportunities, labels, cues, histories, leads 4781
+all five losses within 1e-5 per opportunity
+equal groups 0.3045085 0.2963381 0.2733528 0.2724010 0.2736462

@@ -1,0 +1,32 @@
+RANK CORRELATION OF THE TWELVE MONTHS OF A YEAR AT A RECORDER with the map there, with the other years there, with the mean calendar of the map in the other regions
+   ALL, regions the same                                          map +0.14  itself +0.41  common calendar +0.32   8 places, 21 of 21 years: MIXED
+      without the north                                           map +0.19  itself +0.31  common calendar +0.12
+      without the middle                                          map +0.14  itself +0.33  common calendar +0.21
+      without the south                                           map +0.08  itself +0.59  common calendar +0.28
+      north: Nantucket Canyon                                     map -0.16  itself +0.58  common calendar -0.16   years with the map: -0.08 -0.25
+      north: Babylon Canyon                                       map +0.23  itself +0.60  common calendar +0.51   years with the map: +0.29 +0.17
+      north: Wilmington Canyon                                    map +0.17  itself +0.55  common calendar +0.60   years with the map: -0.04 +0.41 +0.13
+      north: Norfolk Canyon                                       map -0.15  itself +0.72  common calendar +0.60   years with the map: -0.08 -0.06 -0.31
+      middle: Cape Hatteras                                       map +0.58  itself +0.85  common calendar +0.80   years with the map: +0.61 +0.55
+      middle: Gulf Stream                                         map -0.30  itself +0.28  common calendar -0.23   years with the map: -0.14 -0.34 -0.43
+      south: Blake Plateau                                        map +0.10  itself -0.35  common calendar +0.24   years with the map: -0.30 +0.07 +0.53
+      south: Blake Spur                                           map +0.40  itself +0.45  common calendar +0.33   years with the map: +0.36 +0.88 -0.03
+ANSWER by the rule of the plan: MIXED
+   the map later by 0 to 11 months, the same everywhere: +0.14 +0.03 +0.04 -0.06 -0.13 -0.16 -0.06 +0.02 +0.01 +0.02 +0.06 +0.09   the true calendar is number 1 of 12
+SEASONS: heard and (on the map), as multiples of the mean of the year at that place
+   Nantucket Canyon    winter 0.79 (0.86)  spring 1.22 (0.81)  summer 1.03 (1.28)  autumn 0.96 (1.05)   heard 19.1% of the time. On the map most in summer, fewest in spring. Heard most in spring, fewest in winter
+   Babylon Canyon      winter 0.48 (0.90)  spring 1.45 (0.84)  summer 1.38 (1.33)  autumn 0.70 (0.93)   heard 10.2% of the time. On the map most in summer, fewest in spring. Heard most in spring, fewest in winter
+   Wilmington Canyon   winter 0.83 (0.89)  spring 1.91 (0.85)  summer 0.92 (1.35)  autumn 0.34 (0.91)   heard 9.0% of the time. On the map most in summer, fewest in spring. Heard most in spring, fewest in autumn
+   Norfolk Canyon      winter 0.66 (0.97)  spring 2.31 (0.83)  summer 0.61 (1.31)  autumn 0.43 (0.89)   heard 9.9% of the time. On the map most in summer, fewest in spring. Heard most in spring, fewest in autumn
+   Cape Hatteras       winter 0.37 (0.88)  spring 1.15 (0.93)  summer 2.07 (1.21)  autumn 0.42 (0.99)   heard 15.2% of the time. On the map most in summer, fewest in winter. Heard most in summer, fewest in winter
+   Gulf Stream         winter 1.08 (1.05)  spring 0.66 (1.20)  summer 0.97 (1.01)  autumn 1.29 (0.73)   heard 3.0% of the time. On the map most in spring, fewest in autumn. Heard most in autumn, fewest in spring
+   Blake Plateau       winter 1.09 (1.02)  spring 1.04 (1.26)  summer 1.07 (0.92)  autumn 0.79 (0.80)   heard 0.5% of the time. On the map most in spring, fewest in autumn. Heard most in winter, fewest in autumn
+   Blake Spur          winter 0.87 (1.00)  spring 1.35 (1.32)  summer 1.41 (0.87)  autumn 0.37 (0.81)   heard 1.7% of the time. On the map most in spring, fewest in autumn. Heard most in summer, fewest in autumn
+   season with most on the map: heard 1.18 (map 1.27). With fewest: heard 1.04 (map 0.81)
+   season that was strongest in the other years of the place: heard 1.39 (map 0.97). Weakest: heard 0.62 (map 0.93)
+WHERE: rank correlation of yearly means between the 8 places +0.81
+OTHER READINGS
+   the cell of the recorder alone                                 map +0.13  itself +0.41  common calendar +0.30   8 places, 21 of 21 years: MIXED
+   20 km                                                          map +0.16  itself +0.41  common calendar +0.30   8 places, 21 of 21 years: MIXED
+   days with a whale                                              map +0.15  itself +0.37  common calendar +0.18   8 places, 21 of 21 years: MIXED
+   with the three places that have one whole year                 map +0.04  itself +0.41  common calendar +0.19   11 places, 24 of 24 years: MISSES a season that is there

@@ -1,0 +1,63 @@
+2023 recordings 3030 blanks 245 rows/hour {3: 1010} bouts 332 bout files 275 bouts/call hour {1: 164, 2: 45, 3: 14, 4: 4, 8: 1, 5: 1, 7: 1}
+2024 recordings 2695 blanks 493 rows/hour {3: 897, 4: 1} bouts 298 bout files 254 bouts/call hour {1: 136, 2: 37, 4: 7, 5: 3, 3: 15}
+original 2023 hours=230 weeks=29 pairs=690 before=1.0198068 after=0.9927536 mid=1.0062802 diff=-0.0270531 pct=-2.688430 pp=+0.000000
+original 2024 hours=198 weeks=27 pairs=594 before=0.6071829 after=0.5892256 mid=0.5982043 diff=-0.0179574 pct=-3.001876 pp=+0.000000
+original both hours=428 weeks=56 pairs=1284 before=0.8289200 after=0.8060748 mid=0.8174974 diff=-0.0228453 pct=-2.794538 pp=+0.000000
+original largest week 2023-08-03 hours 30 pct without it -4.483986
+Published seasonal and pooled counts, estimates, midpoints and six lags match.
+2023 lag, represented, absent, all blank, zero after filtering (incl. blank)
+-3 111 119 0 10
+-2 113 117 0 10
+-1 120 110 0 10
+1 123 107 0 14
+2 110 120 0 8
+3 111 119 0 9
+distinct 900 present 410 absent 490 all blank 0
+distinct represented rows 1230 blank rows 32
+absent inventory (listed, processed) Counter({(3, 0): 490})
+present inventory (listed, processed, T-2122 rows) Counter({((3, 3), 3): 410})
+matched lags Counter({1: 72, 2: 63, 3: 59}) pairs/call Counter({0: 107, 1: 70, 2: 35, 3: 18})
+any on each side 153
+2024 lag, represented, absent, all blank, zero after filtering (incl. blank)
+-3 83 115 0 7
+-2 83 115 0 9
+-1 87 111 0 14
+1 83 115 1 10
+2 86 112 2 13
+3 82 116 1 11
+distinct 843 present 328 absent 515 all blank 4
+distinct represented rows 984 blank rows 57
+absent inventory (listed, processed) Counter({(3, 0): 515})
+present inventory (listed, processed, T-2122 rows) Counter({((3, 3), 3): 328})
+matched lags Counter({2: 47, 1: 46, 3: 39}) pairs/call Counter({0: 105, 1: 62, 2: 23, 3: 8})
+any on each side 112
+both lag, represented, absent, all blank, zero after filtering (incl. blank)
+-3 194 234 0 17
+-2 196 232 0 19
+-1 207 221 0 24
+1 206 222 1 24
+2 196 232 2 21
+3 193 235 1 20
+distinct 1743 present 738 absent 1005 all blank 4
+distinct represented rows 2214 blank rows 89
+absent inventory (listed, processed) Counter({(3, 0): 1005})
+present inventory (listed, processed, T-2122 rows) Counter({((3, 3), 3): 738})
+matched lags Counter({1: 118, 2: 110, 3: 98}) pairs/call Counter({0: 212, 1: 132, 2: 58, 3: 26})
+any on each side 265
+six 2023 hours=18 weeks=4 pairs=54 before=2.7530864 after=2.8333333 mid=2.7932099 diff=+0.0802469 pct=+2.872928 pp=+5.561358
+six 2024 hours=8 weeks=5 pairs=24 before=2.2083333 after=2.3888889 mid=2.2986111 diff=+0.1805556 pct=+7.854985 pp=+10.856861
+six both hours=26 weeks=9 pairs=78 before=2.5854701 after=2.6965812 mid=2.6410256 diff=+0.1111111 pct=+4.207120 pp=+7.001658
+six largest week 2023-08-10 hours 6 pct without it +11.045828
+matched 2023 hours=123 weeks=20 pairs=194 before=2.1522132 after=2.1233062 mid=2.1377597 diff=-0.0289070 pct=-1.352208 pp=+1.336222
+matched 2024 hours=93 weeks=16 pairs=132 before=1.5322581 after=1.4617682 mid=1.4970131 diff=-0.0704898 pct=-4.708699 pp=-1.706823
+matched both hours=216 weeks=36 pairs=326 before=1.8852881 after=1.8384774 mid=1.8618827 diff=-0.0468107 pct=-2.514159 pp=+0.280379
+matched largest week 2023-08-03 hours 22 pct without it -2.756178
+original difference 95% [-0.109552, +0.066164]
+original percent 95% [-13.486268, +8.290361]
+original paired pp 95% [+0.000000, +0.000000]
+six difference 95% [-0.177778, +0.382716]
+six percent 95% [-6.391766, +16.894512]
+six paired pp 95% [-4.598396, +20.760314]
+matched difference 95% [-0.159601, +0.067078]
+matched percent 95% [-8.865556, +3.654620]
+matched paired pp 95% [-9.232072, +9.184758]

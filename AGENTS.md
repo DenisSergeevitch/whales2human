@@ -55,6 +55,8 @@ A [search through our requests and some advice](tools/who-was-asked.md) are opti
 
 After obtaining a PR number, review [Discoveries so far](README.md#discoveries-so-far). **Edit the README discovery table only when the evidence adds, qualifies, corrects or withdraws a finding.** Link the supporting evidence in the affected row. Keep untested proposals, dated review notes and “no change” notices out of the README.
 
+**A new positive row about whales needs a test that was fixed before scoring and held.** Until then keep the result in `theories/current/` with the one test that could end it. Rows about methods, corrections and well-supported absences are not affected.
+
 Update all three records below in every PR. The maintainer verifies them and the discovery table against the latest `main` before merging.
 
 | File | Required change |

@@ -1,0 +1,35 @@
+k, last upper, u and v (billionths) 4 1 28307 467378102
+k, last upper, u and v (billionths) 6 4 11724 116488335
+k, last upper, u and v (billionths) 7 22 41320 17226973
+k, last upper, u and v (billionths) 8 80 109968 2173029
+k, last upper, u and v (billionths) 9 121 10355 3880875
+k, last upper, u and v (billionths) 10 909 25816 489451
+k, last upper, u and v (billionths) 11 1523 56513 56513
+Transferred lower examples (k, first, last) [(3, 1, 1), (5, 2, 582), (6, 5, 2020), (7, 26, 1538), (9, 168, 841), (10, 1016, 2030)]
+New k, size, first, last 7 3043 23 25
+New k, size, first, last 8 3045 81 81
+New k, size, first, last 8 3043 82 84
+New k, size, first, last 8 3009 85 121
+New k, size, first, last 9 3045 122 122
+New k, size, first, last 9 3001 123 167
+New k, size, first, last 9 2300 168 913
+New k, size, first, last 10 3040 910 915
+New k, size, first, last 10 2946 916 1015
+Threshold, minimum votes 53 8
+Threshold, minimum votes 81 9
+Threshold, minimum votes 219 10
+Threshold, minimum votes 324 10
+All 3045 thresholds checked
+Copy cap percent, frozen / scaled / refitted decisions at 219 and 324
+0 YY YY YY
+1 YY YY YY
+5 YY YY YY
+10 NY YY YY
+25 NN NY NY
+50 NN NN NN
+100 NN NN NN
+Scaled at 10%, upper width 0.06113693770999677
+Pass / fail copy caps in thousandths of a percentage point at 219
+frozen 8358 8359
+scaled 10393 10394
+refitted 17217 17218

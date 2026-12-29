@@ -1,0 +1,46 @@
+constructed adjacent 0
+constructed unrestricted 2
+constructed minimum peak difference Hz 3 vs 4 3000
+1 adjacent total with4 with5 both unique 62 1 0 0 0
+1 unrestricted 4739 19 25 0 0
+1 unique after shifts 0 0 0 0 0
+1 17 groups distinct_marks queries distinct_query_marks different_donors 0 0 0 0 0
+1 13 groups distinct_marks queries distinct_query_marks different_donors 0 0 0 0 0
+5 adjacent total with4 with5 both unique 104 0 0 0 0
+5 unrestricted 12948 25 37 0 0
+5 unique after shifts 0 0 0 0 0
+5 17 groups distinct_marks queries distinct_query_marks different_donors 0 0 0 0 0
+5 13 groups distinct_marks queries distinct_query_marks different_donors 0 0 0 0 0
+9 adjacent total with4 with5 both unique 205 0 0 0 0
+9 unrestricted 20181 65 264 11 11
+9 unique after shifts 0 0 0 0 0
+9 17 groups distinct_marks queries distinct_query_marks different_donors 11 27 10 24 8
+9 13 groups distinct_marks queries distinct_query_marks different_donors 3 9 2 6 2
+13 adjacent total with4 with5 both unique 182 0 1 0 0
+13 unrestricted 20629 97 423 0 0
+13 unique after shifts 0 0 0 0 0
+13 17 groups distinct_marks queries distinct_query_marks different_donors 0 0 0 0 0
+13 13 groups distinct_marks queries distinct_query_marks different_donors 0 0 0 0 0
+17 adjacent total with4 with5 both unique 53 0 0 0 0
+17 unrestricted 32757 87 440 6 6
+17 unique after shifts 0 0 0 0 0
+17 17 groups distinct_marks queries distinct_query_marks different_donors 6 17 3 9 2
+17 13 groups distinct_marks queries distinct_query_marks different_donors 4 12 3 9 2
+gain 9 17 pulse5 10 106.667 1326.667 526.667
+gain 17 17 pulse5 3 533.333 -0.000 88.889
+equal-minute mean 17 pulse5 same donor 768.889 1088.889 601.111 1264.444 1003.333 1311.111
+gain 9 17 pulse10 10 546.667 1183.333 150.000
+gain 17 17 pulse10 3 133.333 211.111 100.000
+equal-minute mean 17 pulse10 same donor 683.889 1023.889 568.333 1265.556 946.667 1071.667
+gain 9 17 early5 10 0.000 66.667 186.667
+gain 17 17 early5 3 400.000 22.222 155.556
+equal-minute mean 17 early5 same donor 576.667 776.667 736.667 781.111 733.333 904.444
+gain 9 13 pulse5 2 133.333 1600.000 200.000
+gain 17 13 pulse5 3 533.333 -0.000 88.889
+equal-minute mean 13 pulse5 same donor 722.222 1055.556 1127.778 1927.778 1550.000 1694.444
+gain 9 13 pulse10 2 166.667 1200.000 -633.333
+gain 17 13 pulse10 3 133.333 211.111 100.000
+equal-minute mean 13 pulse10 same donor 755.556 905.556 1150.000 1855.556 1683.333 1416.667
+gain 9 13 early5 2 -66.667 200.000 200.000
+gain 17 13 early5 3 400.000 22.222 155.556
+equal-minute mean 13 early5 same donor 533.333 700.000 583.333 694.444 616.667 794.444

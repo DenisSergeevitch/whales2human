@@ -1,5 +1,7 @@
 # T-3245 · Can a whale across the recorder tell us which way B moves next?
 
+[Calibration follow-up](../../experiments/drift-confidence/README.md) (#3633). After accounting for the earlier speed of B, the opposite track lowered error in 29 of 53 blocks. The question remains open.
+
 **Inconclusive.** Giving the opposite track a small vote lowered
 average squared error by 2.3%. It helped in **32 of 53 blocks** of
 dates. The [plan published before scoring](https://github.com/levdikpavel/whales2human/blob/d164c302274de9b219b44edf04ff63073cee04d2/experiments/opposite-drift/plan.md)

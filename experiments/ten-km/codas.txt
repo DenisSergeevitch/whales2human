@@ -1,0 +1,15 @@
+82 codas accepted by both judges. Clicks of the codas that meet a click at the canyon at one common delay
+21 May 15:31: 2 codas, no recording or no click at the canyon
+15 June 13:43: 1 codas, 4 clicks. Within 11 s of the line at most 4 meet. Elsewhere, as wide: 4 in the middle, 95% up to 5
+28 June 10:49: 15 codas, no recording or no click at the canyon
+04 July 00:52: 11 codas, 55 clicks. Within 11 s of the line at most 10 meet. Elsewhere, as wide: 11 in the middle, 95% up to 17
+05 July 07:53: 1 codas, 8 clicks. Within 11 s of the line at most 3 meet. Elsewhere, as wide: 3 in the middle, 95% up to 6
+09 July 10:55: 35 codas, 149 clicks. Within 11 s of the line at most 12 meet. Elsewhere, as wide: 12 in the middle, 95% up to 17
+13 July 14:57: 1 codas, 9 clicks. Within 11 s of the line at most 1 meet. Elsewhere, as wide: 0 in the middle, 95% up to 2
+28 July 01:03: 1 codas, 8 clicks. Within 11 s of the line at most 1 meet. Elsewhere, as wide: 0 in the middle, 95% up to 2
+02 August 06:06: 4 codas, 18 clicks. Within 11 s of the line at most 5 meet. Elsewhere, as wide: 4 in the middle, 95% up to 8
+06 August 03:08: 1 codas, 7 clicks. Within 11 s of the line at most 1 meet. Elsewhere, as wide: 0 in the middle, 95% up to 2
+09 September 22:24: 3 codas, 18 clicks. Within 11 s of the line at most 3 meet. Elsewhere, as wide: 4 in the middle, 95% up to 6
+18 September 05:28: 1 codas, 5 clicks. Within 11 s of the line at most 5 meet. Elsewhere, as wide: 3 in the middle, 95% up to 5
+18 September 06:28: 3 codas, 19 clicks. Within 11 s of the line at most 2 meet. Elsewhere, as wide: 2 in the middle, 95% up to 7
+19 September 10:29: 3 codas, 12 clicks. Within 11 s of the line at most 3 meet. Elsewhere, as wide: 3 in the middle, 95% up to 5

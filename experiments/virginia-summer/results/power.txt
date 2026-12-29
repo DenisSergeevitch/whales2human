@@ -1,0 +1,5 @@
+chance that a night of 24 pieces counts, with a row in at least 4 of them
+  rows in 0.5% of pieces: 0.0%, rows in 1.0% of pieces: 0.0%, rows in 2.2% of pieces: 0.2%, rows in 3.5% of pieces: 0.9%, rows in 5.0% of pieces: 3.0%, rows in 10.0% of pieces: 21.4%, rows in 15.0% of pieces: 49.5%, rows in 20.0% of pieces: 73.6%, rows in 30.0% of pieces: 95.8%, rows in 40.0% of pieces: 99.6%, rows in 50.0% of pieces: 100.0%
+callers planted in 101 pieces without a row: found
+  24 clicks: 12 dB over the background 0%, 15 dB over the background 2%, 18 dB over the background 67%, 21 dB over the background 91%, 24 dB over the background 100%
+  60 clicks: 12 dB over the background 0%, 15 dB over the background 25%, 18 dB over the background 93%, 21 dB over the background 100%, 24 dB over the background 100%

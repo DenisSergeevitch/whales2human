@@ -1,0 +1,16 @@
+case excess_m residual_m width_needed_ms with20_m with100_m
+relaxed 117.910171 27.910170 39.303390 0.000000 0.000000
+zero 145.910171 55.910170 48.636723 25.910170 0.000000
+signed 144.823668 54.823667 48.274556 24.823667 0.000000
+edge change us 59998
+cap_us retained lost near_median near_max far_median far_max (ms)
+date minutes matched in_eligible_bins bins 20191111 5 651 590 26
+100000 19 7 0.2595 2.117 0.5615 5.257
+500000 26 0 0.31275 2.4595 0.65225 5.257
+1000000 26 0 0.31275 2.4595 0.65225 5.257
+inf 26 0 0.31275 2.4595 0.65225 5.257
+date minutes matched in_eligible_bins bins 20191112 0 0 0 0
+100000 0 0 - - - -
+500000 0 0 - - - -
+1000000 0 0 - - - -
+inf 0 0 - - - -

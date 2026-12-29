@@ -82,7 +82,7 @@ We measured time between consecutive detections with both depths at most 75% of 
 
 The records establish a difference in gaps between detections. In the [earlier fork report](https://github.com/sliday/whales2human/blob/d0ea43e86850bfa8df142256e8fbd002b6b8622a/theories/current/transit-pause-buzz-decomp.md), we called unmarked gaps “pure acoustic silence.” We withdraw that interpretation. Missing sound labels cannot establish silence. We have no direct evidence of a glide, a listener or a response.
 
-The next test needs continuous audio and motion records on separate encounters. Reviewers should mark clicks, buzzes and gaps in coverage without access to the dive phase. Compare verified quiet time and measured strokes within the same depth range on each leg.
+In [#3656](https://github.com/DenisSergeevitch/whales2human/pull/3656), we [subtracted marked sound time](transit-sound-overlap.md) on ascent alone. The excess fell to 17.00 points. The next test needs continuous audio and motion records on separate encounters. Reviewers should mark clicks, buzzes and gaps in coverage without access to the dive phase. Compare verified quiet time and measured strokes within the same depth range on each leg.
 
 ## Sources and replay
 

@@ -1,5 +1,10 @@
 # T-368 · Does one whale's next feeding buzz predict another whale starting?
 
+**Update, 26 December 2026.** [Restoring missing marks](../../experiments/buzz-marks/README.md)
+gave three winning pairs, enough for candidate status on these same
+recordings. [Moving repeats within consecutive forecasts](buzz-run-placement.md)
+left 91.5% of that saving. The original analysis below uses the unrepaired table.
+
 **The forecast improved on one of four pairs.** A feeding buzz is
 a burst of rapid clicks associated with a [prey capture attempt](../../SOURCES.md#s160w-norway-2019-paired-tags).
 Suppose whale A has been buzzing and whale B has gone three minutes

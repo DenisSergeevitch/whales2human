@@ -1,0 +1,13 @@
+140ba/54530/17 pre-start progress (-10,0,+10 s) 92.5806 93.8799 94.7695
+255cb/0/28 pre-start progress (-10,0,+10 s) 94.1668 84.7406 99.9767
+0 68 issues and outcomes agree to 0.0001 m
+-10 70 issues and outcomes agree to 0.0001 m
+10 73 issues and outcomes agree to 0.0001 m
+primary 26 date means pooled equally
+246.7631 50.5633 54.5071 188.1117 39.6388 31.9651
+omit none E weight 0.000000 saving 0.0000 trend weight 0.000000 saving 0.0000
+omit 140 E weight 0.000000 saving 0.0000 trend weight 0.000000 saving 0.0000
+omit 215 E weight 0.000000 saving 0.0000 trend weight 0.030549 saving 0.9424
+omit 241 E weight 0.000000 saving 0.0000 trend weight 0.012194 saving 0.1109
+omit 255 E weight 0.000000 saving 0.0000 trend weight 0.000000 saving 0.0000
+omit 259 E weight 0.000000 saving 0.0000 trend weight 0.000000 saving 0.0000

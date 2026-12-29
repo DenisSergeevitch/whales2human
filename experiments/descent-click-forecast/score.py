@@ -49,7 +49,7 @@ class Track:
 def inputs(data):
     blob(LABELS / "inputs.sha256", "ba75fa00ff52f33f84a180628845c864930b138c")
     blob(LABELS / "deployments.csv", "ae798904cb481f66eba65af4ebf4f6c482e9cdde")
-    blob(Path("tools/s06.py"), "38e501dc144dc17870d261506bb619ed9f178783")
+    blob(Path("tools/s06.py"), "0a6fc0e2dd61b680d58764960fd4912506855804")
     sys.path.insert(0, str(Path("tools").resolve()))
     from s06 import FAULTS
 

@@ -298,3 +298,23 @@ both tags at the same times. On these dates that would be 091a/b and 119a/b.
 The rule to beat there should use level or spectrum as well as timing (#3276,
 #3292). The dev setting τ 1.1 accepts any next gap from one third to three
 times the last one, and no setting in the grid did better on overlaps.
+
+## If the number of overlapping rows is given
+
+A [separate partition test](../../experiments/over-pulse/README.md)
+recovered eight of nine eligible held views from pulse spacing and
+nine from timing. These views cover six moments on two dates.
+Timing recovered only six of 45 development views. Both new rules
+require two overlapping rows in advance, so the original splitting
+question remains open.
+
+[Without the row count](../../experiments/over-pulse/blind.md), timing
+recovered 12 of 13 confirmed overlaps but split four singles incorrectly.
+A minimum-gap screen gave 10 exact decisions in 11 on confirmed views
+and 30 in 97 across all scorable held views. The larger comparison
+includes reference rows without cross-tag confirmation.
+
+[Checking the proposed split on a second tag](../../experiments/over-pulse/peer.md)
+left seven reciprocal pairs under the minimum-gap rule. In five the
+split matched both annotations. In two it matched only one. At every
+fixed peer in these seven pairs the timing test admitted all legal splits.

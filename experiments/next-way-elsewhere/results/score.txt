@@ -1,0 +1,41 @@
+
+seven other places: 1909 forecasts, 1344 with an outcome in 542 recordings
+  way of the neighbours, beside its own drift and a turn         +0.226 (-0.004 to +0.457)  p 0.0542  135 units worth 26.3
+  BY THE PLAN: TOO UNCERTAIN TO TELL
+  last and long alone [0.164 0.356] at Blake (0.113, 0.269)
+    a turn (spin), beside its own drift and the way              +0.050 (-0.116 to +0.216)  p 0.5400  135 units worth 24.1
+    way, beside its own drift only                               +0.263 (+0.089 to +0.437)  p 0.0039  135 units worth 41.6
+    way, beside whales of earlier recordings too                 +0.190 (-0.040 to +0.419)  p 0.1011  135 units worth 26.5
+    way, beside one pooled way too                               +0.024 (-0.221 to +0.270)  p 0.8400  135 units worth 29.4
+    less squared error than its own drift, numbers of Blake      +0.2% (-1.7 to +2.1)
+    only if all neighbours are on the other side (210), no turn  +0.380 (-0.230 to +0.989)  p 0.2023  48 units worth 14.6
+    runs of dates as units                                       +0.226 (-0.016 to +0.469)  p 0.0659  119 units worth 19.3
+    without the week Wilmington 2021-11                          +0.210 (-0.039 to +0.458)  p 0.0943  134 units worth 27.0
+    every week alike                                             +0.483 (-0.057 to +1.023)  p 0.0766  135 units worth 18.5
+    neighbours of other days instead                             mean -0.006, 1022 forecasts, middle 95% -0.152 to +0.144
+    neighbours of another recording of the day instead           mean +0.138, 950 forecasts, middle 95% -0.023 to +0.310
+    without Virginia Canyons (596)                               +0.091 (-0.292 to +0.474)  p 0.6034  95 units worth 9.6
+    without Cape Hatteras (1153)                                 +0.210 (-0.044 to +0.464)  p 0.1008  107 units worth 24.0
+    without HAT2018-381 and HAT2019-378 (1206)                   +0.211 (-0.036 to +0.457)  p 0.0909  117 units worth 24.5
+    only Virginia Canyons (748)                                  +0.304 (-0.047 to +0.654)  p 0.0844  40 units worth 15.9
+    only Savannah Deep (138)                                     -0.424 (-2.649 to +1.802)  p 0.6043  19 units worth 4.4
+    only Cape Hatteras (191)                                     +0.412 (-2.633 to +3.457)  p 0.3427  28 units worth 2.0
+    only Wilmington (124)                                        +0.315 (-0.172 to +0.801)  p 0.1606  25 units worth 6.4
+    only Jacksonville (107)                                      -0.412 (-2.645 to +1.821)  p 0.6064  13 units worth 4.2
+    only Gulf of Maine, second site (32)                         -0.848 (-13.618 to +11.922)  p 0.7675  8 units worth 2.7
+
+Northeast Channel: 2234 forecasts, 1156 with an outcome in 594 recordings
+  way of the neighbours, beside its own drift and a turn         +0.089 (-0.133 to +0.311)  p 0.4087  59 units worth 18.2
+  BY THE PLAN: TOO UNCERTAIN TO TELL
+  last and long alone [-0.14   0.216] at Blake (0.113, 0.269)
+    a turn (spin), beside its own drift and the way              +0.176 (+0.039 to +0.313)  p 0.0144  59 units worth 21.6
+    way, beside its own drift only                               +0.105 (-0.124 to +0.334)  p 0.3468  59 units worth 18.1
+    way, beside whales of earlier recordings too                 +0.080 (-0.144 to +0.305)  p 0.4606  59 units worth 18.0
+    way, beside one pooled way too                               +0.009 (-0.266 to +0.284)  p 0.9476  59 units worth 16.3
+    less squared error than its own drift, numbers of Blake      -0.5% (-2.5 to +1.7)
+    only if all neighbours are on the other side (499), no turn  -0.189 (-0.548 to +0.170)  p 0.2765  42 units worth 14.6
+    runs of dates as units                                       +0.089 (-0.275 to +0.453)  p 0.5844  50 units worth 8.5
+    without the week Northeast Channel 2023-32                   +0.108 (-0.148 to +0.363)  p 0.3898  58 units worth 20.7
+    every week alike                                             +0.022 (-0.289 to +0.334)  p 0.8850  59 units worth 31.3
+    neighbours of other days instead                             mean -0.005, 1009 forecasts, middle 95% -0.176 to +0.152
+    neighbours of another recording of the day instead           mean +0.070, 941 forecasts, middle 95% -0.071 to +0.246

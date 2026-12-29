@@ -1,0 +1,35 @@
+Observed pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.029951 -0.009301 +0.004131 +0.054170 +2.775813 -2.603811
+offset +0.0000000 s, drift +0.000000000, minimum 24.0000 m
+Trial pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- -0.000000 -0.000000 -0.000000 -0.000000 +2.775813 -2.603811
+offset +15.0000000 s, drift +0.000000000, minimum 26.0000 m
+Trial pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.013457 -0.000232 +0.012815 +0.014060 +2.775813 -2.603811
+offset +30.0000000 s, drift +0.000000000, minimum 26.0000 m
+Trial pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.026915 -0.000463 +0.025629 +0.028120 +2.775813 -2.603811
+offset +33.3838990 s, drift -0.008786162, minimum 26.0000 m
+Trial pairs +/- 226 179 dates 65 D G Y+ Y- T+ T- +0.029951 -0.009301 +0.004131 +0.054170 +2.775813 -2.603811
+Both order means reconstructed at summary level
+Max step on original spans 414.0
+Cap 150
+Observed pairs +/- 202 153 dates 63 D G Y+ Y- T+ T- +0.028706 -0.006667 +0.009988 +0.045667 +2.807285 -2.543999
+offset +0.0000000 s, drift +0.000000000, minimum 24.0000 m
+Trial pairs +/- 202 153 dates 63 D G Y+ Y- T+ T- -0.000000 -0.000000 -0.000000 -0.000000 +2.807285 -2.543999
+offset +15.0000000 s, drift +0.000000000, minimum 26.0000 m
+Trial pairs +/- 202 153 dates 63 D G Y+ Y- T+ T- +0.011101 -0.000013 +0.011064 +0.011135 +2.807285 -2.543999
+offset +30.0000000 s, drift +0.000000000, minimum 26.0000 m
+Trial pairs +/- 202 153 dates 63 D G Y+ Y- T+ T- +0.022203 -0.000026 +0.022129 +0.022270 +2.807285 -2.543999
+offset +38.7865563 s, drift -0.006633417, minimum 26.0000 m
+Trial pairs +/- 202 153 dates 63 D G Y+ Y- T+ T- +0.028706 -0.006667 +0.009988 +0.045667 +2.807285 -2.543999
+Both order means reconstructed at summary level
+Reselected pairs +/- 206 157 dates 63 D G Y+ Y- T+ T- +0.029670 -0.006897 +0.010330 +0.047081 +2.804079 -2.524329
+Cap 300
+Observed pairs +/- 222 177 dates 65 D G Y+ Y- T+ T- +0.029844 -0.009295 +0.003816 +0.053991 +2.800012 -2.597807
+offset +0.0000000 s, drift +0.000000000, minimum 24.0000 m
+Trial pairs +/- 222 177 dates 65 D G Y+ Y- T+ T- -0.000000 -0.000000 -0.000000 -0.000000 +2.800012 -2.597807
+offset +15.0000000 s, drift +0.000000000, minimum 26.0000 m
+Trial pairs +/- 222 177 dates 65 D G Y+ Y- T+ T- +0.013030 -0.000326 +0.012116 +0.013878 +2.800012 -2.597807
+offset +30.0000000 s, drift +0.000000000, minimum 26.0000 m
+Trial pairs +/- 222 177 dates 65 D G Y+ Y- T+ T- +0.026060 -0.000653 +0.024233 +0.027755 +2.800012 -2.597807
+offset +34.3554602 s, drift -0.008548015, minimum 26.0000 m
+Trial pairs +/- 222 177 dates 65 D G Y+ Y- T+ T- +0.029844 -0.009295 +0.003816 +0.053991 +2.800012 -2.597807
+Both order means reconstructed at summary level
+Reselected pairs +/- 222 178 dates 65 D G Y+ Y- T+ T- +0.029917 -0.009322 +0.003816 +0.054119 +2.800012 -2.596365

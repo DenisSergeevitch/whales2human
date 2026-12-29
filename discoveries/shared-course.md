@@ -65,6 +65,7 @@ In March 2002 six hydrophones on the floor of the Tongue of the Ocean, Bahamas, 
 Three whales, 1.3 to 4.9 km apart, swam at 1.03, 1.02 and 0.96 m/s on courses of 150, 137 and 146 degrees for 16 to 17 minutes. Three random courses agree that well with probability 0.004.
 Under the strictest rule for joining track pieces only two whales qualify and the test is void by its own plan. They agree too (p = 0.07).
 This is one encounter, and the rule that joins the pieces of a track was written after we had seen them.
+[T-3786](echo-ears.md#four-whales-and-five-microphones) placed the whales of this day again, by their echoes too. These three lie 12 to 22 m from its ways, and those 13 to 33 m from three of the tracks that a team in Toulon published. A fourth whale swam the same way.
 
 ## What could explain it without whales attending to each other
 

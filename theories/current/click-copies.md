@@ -1,5 +1,7 @@
 # Can a coda clock tell whose search clicks two tags both list?
 
+[Joint timing and pressure check](../../experiments/train-clock/README.md) (#3640). On 090 a single -4 ms correction to the coda line allows either maker on all three T-1338 stretches under a 20 m path allowance.
+
 @aklto with Claude Code · 2026-12-25, corrected 2026-12-26 · branch `hear-who-click-copies` · exploratory, reused recordings
 
 **Insufficient, by the frozen rule. The progress bar does not move.**
@@ -65,6 +67,8 @@ earlier at its maker's tag, far above the clock error.
 annotated on both tags at a depth gap of 15 m or more.
 
 ## Clocks (label-free, from codas)
+
+In a [follow-up on 090a/b](coda-clock-transfer.md) by @ivanbaluta ([#4365](https://github.com/DenisSergeevitch/whales2human/pull/4365)), a line fitted on two early groups predicted all 92 later matched differences within 100 ms. The largest error was 9.39 ms. Those pairs were selected by recording number and rhythm without a lag filter. This checks transfer within one date and leaves the source of the shared search clicks open.
 
 Matched codas have equal click counts (≥ 3), every interval within 2 ms, an
 offset within 5 s of the pair's mode, and are one-to-one. The offset is `TsTo`

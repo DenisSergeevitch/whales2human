@@ -1,0 +1,39 @@
+gate 3933 blank 157 flagged 457
+{'retained': 1002, 'no follow-up': 50, 'blocked': 6, 'unknown': 2, 'duplicate': 363}
+959 O=262/272 E=135.903/201.117 HRs 2.988672 1.908629 R=1.565874
+mirrored common 842 days 13 paired R=1.539241
+forward 959 {'retained': 1002, 'no follow-up': 50, 'blocked': 6, 'unknown': 2, 'duplicate': 363} O=239/249 E=121.901/179.039
+reverse 939 {'retained': 977, 'no follow-up': 55, 'blocked': 6, 'unknown': 2, 'overlap': 4, 'duplicate': 379} O=249/239 E=132.634/187.293
+all columns R=1.553302
+equal beta=0.824253 weighted reference=202.399501/283.951992 score difference=81.552492
+antithetic control R=1.000000000
+omit n R forward reverse odd even
+none 842 1.539241 1.507885 1.575733 0.978234 1.541435
+sw061 494 1.524842 1.259411 1.891825 0.815912 1.543563
+sw078 789 1.577503 1.523056 1.639183 0.963927 1.580053
+sw085 676 1.526749 1.682441 1.386920 1.101398 1.527550
+sw090 786 1.577789 1.562604 1.596139 0.989439 1.579283
+sw091 825 1.521320 1.462640 1.588022 0.959711 1.524042
+sw097 831 1.541014 1.500407 1.587499 0.972183 1.543338
+sw100 801 1.508751 1.491826 1.528882 0.987807 1.510240
+sw103 808 1.539622 1.514088 1.568554 0.982485 1.541080
+sw106 779 1.549017 1.568445 1.532350 1.011709 1.550292
+sw114 823 1.554607 1.531141 1.581710 0.983884 1.556220
+sw115 837 1.539314 1.510997 1.572280 0.980318 1.541334
+sw133 826 1.508389 1.479993 1.541948 0.979704 1.510653
+sw134 829 1.532929 1.472359 1.601063 0.958965 1.535363
+sw078+sw091 772 1.558995 1.476036 1.653243 0.944888 1.562129
+clean common 842 days 13 paired R=1.442886
+event cue mismatches after orientation-specific filter 91
+guard common 842 days 13 paired R=1.713430
+start common 842 days 13 paired R=1.537814
+toy common 2 days 1 paired R=1.333745
+toy sets 1 [[[1, 1], [0, 1], [0, 0]], [[1, 1]]]
+toy sets -1 [[[1, 1]], [[1, 1], [0, 1], [0, 0]]]
+toy common 20 days 1 paired R=3.440244
+toy common 200 days 1 paired R=13.767368
+toy-delay common 2 days 1 paired R=1.000000
+toy sets 1 [[[1, 1], [0, 0], [0, 0]], [[1, 1]]]
+toy sets -1 [[[1, 1]], [[1, 1], [0, 0], [0, 0]]]
+toy-delay common 20 days 1 paired R=1.000000
+toy-delay common 200 days 1 paired R=1.000000

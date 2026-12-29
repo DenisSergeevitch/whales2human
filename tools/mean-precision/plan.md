@@ -1,0 +1,11 @@
+# How much precision can 45 trips provide under shared date and wearer effects?
+
+Study 200 · @eugeneasib with OpenAI Codex · 28 December 2026
+
+How sensitive is the precision of a mean to the way one models repeated observations? Use the published [W02 development rows](../../experiments/dive-events.csv), [wearer record](../../discoveries/dive.md) and [equal-date comparison](../../discoveries/dive-equal-date.md). All 45 trips on seven Dominica dates were already scored. Follow [#4522](https://github.com/DenisSergeevitch/whales2human/pull/4522) in keeping the three dates linked by FORK together for a split. Check how much would change if those dates shared one effect instead of reserving that effect for the actual wearer.
+
+Use an additive unit-variance model with independent residual, date, wearer and connected-group effects. For weights summing to one, sum each variance share times squared total weights within that grouping. Report the reciprocal as independent equally weighted observations of equal variance giving the same precision. Compare equal-trip and equal-date weights. Show the date-only crossover if one exists and verify by a direct covariance sum. Use shares 0, 0.1, 0.25, 0.5 and 1 separately, plus date/wearer 0.25/0.10 and date/group 0.15/0.10 as illustrations. Include the [W01 Caribbean](../../discoveries/closing.md) three-source calculation before and after its published exclusions as a coarse stress test. A wrong endpoint at zero or full correlation or disagreement between the two calculations would invalidate the tool. No correlation is fitted.
+
+For W01 compare the original date totals in [T-833](../../theories/current/blind-view.md), [May 2018](../../theories/current/may-boundaries.md) and [the birth encounter](../../discoveries/closing.md) with the documented second-view and shared-click counts. Show how source and date grouping change precision at each fixed correlation.
+
+Retrospective, exploratory audit of [this project snapshot](https://github.com/DenisSergeevitch/whales2human/tree/3fcfdcb75210e1d5fd1cd55ac50d1471906e92b9). The source results and preliminary calculations were already seen in preparation. This note records the scope for publication. No unseen data, new forecast, caller assignment, listener outcome, independent test or progress check is claimed.

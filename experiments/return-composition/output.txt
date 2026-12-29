@@ -1,0 +1,82 @@
+disputed endpoints 102
+roster [('rows', 3933), ('blank', 157), ('other', 2353), ('no overlap', 1680), ('echo', 0), ('same type', 354), ('unknown', 0), ('eligible', 319), ('shared', 72), ('dispute', 2), ('any late mark', 0), ('late only', 0)]
+primary date clean N other match / exposed N other match
+2014-04-16 0 14 0 / 3 13 3 both
+2014-04-24 0 0 1 / 0 0 0 unsupported
+2014-04-29 1 2 1 / 0 1 0 both
+2015-03-02 6 57 4 / 8 46 6 both
+2015-03-19 1 7 0 / 3 8 2 both
+2015-03-26 2 4 0 / 3 16 3 both
+2015-03-31 1 3 1 / 1 17 0 both
+2015-04-01 0 3 0 / 2 8 2 both
+2015-04-07 1 0 0 / 0 1 1 both
+2015-04-10 0 2 1 / 1 18 3 both
+2016-04-12 2 10 0 / 0 4 1 both
+2016-04-24 1 1 0 / 0 0 0 unsupported
+2016-05-12 1 2 0 / 0 10 0 both
+2016-05-13 0 1 1 / 1 3 0 both
+pooled [[16, 106, 9], [22, 145, 21]] supported 12 of 14
+pooled Bmin=+0.005116128 Bmax=+0.239158681 Bzero=+0.080883547 minB_low=+0.043154487 minB_high=+0.048982424 low=-0.090297791 high=+0.146813961 zero denominator possible 0
+witness low net ratio -94/1041
+1 0 257/24628 21/188 / 11/94 8523/12314 0 / 0 9/131 0
+witness high net ratio 917/6246
+1 0 16/131 0 / 595/12314 15987/24628 21/188 / 9/131 0 0
+equal dates Bmin=+0.238415035 Bmax=+0.306160273 Bzero=+0.238415035 minB_low=-0.068127915 minB_high=+0.005420599 low=-0.097222565 high=+0.014269818 zero denominator possible 0
+witness low net ratio -53048661/545641445
+1 0 0 0 / 3/19 13/19 3/19 / 0 0 0
+2 0 1/4 0 / 0 1/2 0 / 0 1/4 0
+3 0 0 6/67 / 2/15 721/1005 0 / 0 33/670 7/670
+4 0 0 1/8 / 3/13 8/13 3/104 / 0 0 0
+5 0 13/66 3/22 / 3/22 35/66 0 / 0 0 0
+6 0 1/5 0 / 1/18 49/90 0 / 0 1/5 0
+7 0 0 0 / 1/6 2/3 1/6 / 0 0 0
+8 0 1/2 1/2 / 0 0 0 / 0 0 0
+9 0 0 0 / 1/22 41/66 0 / 0 13/66 3/22
+10 0 0 1/6 / 0 4/5 1/30 / 0 0 0
+11 0 1/3 0 / 0 2/3 0 / 0 0 0
+12 0 0 0 / 1/4 1/4 0 / 0 1/2 0
+witness high net ratio 7786204/545641445
+1 0 0 0 / 3/19 13/19 3/19 / 0 0 0
+2 0 1/4 0 / 0 1/2 0 / 0 1/4 0
+3 0 6/67 0 / 74/1005 1361/2010 1/10 / 4/67 0 0
+4 0 1/8 0 / 3/13 51/104 2/13 / 0 0 0
+5 0 1/3 0 / 3/22 13/33 3/22 / 0 0 0
+6 0 1/5 0 / 0 3/5 0 / 1/18 13/90 0
+7 0 0 0 / 1/6 2/3 1/6 / 0 0 0
+8 0 1/2 1/2 / 0 0 0 / 0 0 0
+9 0 0 0 / 0 2/3 0 / 1/22 5/33 3/22
+10 0 1/6 0 / 0 19/30 1/5 / 0 0 0
+11 0 1/3 0 / 0 2/3 0 / 0 0 0
+12 0 0 0 / 0 1/2 0 / 1/4 1/4 0
+omit 2014-04-16 Bmin=+0.245735062 Bmax=+0.319638958 Bzero=NA minB_low=-0.095409731 minB_high=-0.014011773 low=-0.129259883 high=-0.004998504 zero denominator possible 0
+omit 2014-04-29 Bmin=+0.237361856 Bmax=+0.311265752 Bzero=+0.237361856 minB_low=-0.043210550 minB_high=+0.037248212 low=-0.073848584 high=+0.048681080 zero denominator possible 0
+omit 2015-03-02 Bmin=+0.256109029 Bmax=+0.313730700 Bzero=+0.262789749 minB_low=-0.080757485 minB_high=-0.004671308 low=-0.100706399 high=+0.002491945 zero denominator possible 0
+omit 2015-03-19 Bmin=+0.250473744 Bmax=+0.301650368 Bzero=NA minB_low=-0.094028207 minB_high=-0.013375143 low=-0.109131151 high=-0.004439339 zero denominator possible 0
+omit 2015-03-26 Bmin=+0.242182793 Bmax=+0.291293301 Bzero=NA minB_low=-0.073758869 minB_high=-0.011037602 low=-0.103836074 high=-0.002195540 zero denominator possible 0
+omit 2015-03-31 Bmin=+0.246957816 Bmax=+0.310760702 Bzero=+0.246957816 minB_low=-0.049786058 minB_high=+0.031179848 low=-0.080389356 high=+0.034722871 zero denominator possible 0
+omit 2015-04-01 Bmin=+0.244937614 Bmax=+0.318841510 Bzero=NA minB_low=-0.096414262 minB_high=-0.015106694 low=-0.130279279 high=-0.006113524 zero denominator possible 0
+omit 2015-04-07 Bmin=+0.169180038 Bmax=+0.243083934 Bzero=+0.169180038 minB_low=-0.068127915 minB_high=+0.005420599 low=-0.097222565 high=+0.014269818 zero denominator possible 0
+omit 2015-04-10 Bmin=+0.255956897 Bmax=+0.329860794 Bzero=+0.255956897 minB_low=-0.051164883 minB_high=+0.025565792 low=-0.083091670 high=+0.036671723 zero denominator possible 0
+omit 2016-04-12 Bmin=+0.244937614 Bmax=+0.318841510 Bzero=NA minB_low=-0.079534947 minB_high=-0.019326523 low=-0.112484283 high=-0.010371884 zero denominator possible 0
+omit 2016-05-12 Bmin=+0.229786098 Bmax=+0.303689995 Bzero=+0.229786098 minB_low=-0.073758869 minB_high=+0.005868626 low=-0.105684711 high=+0.015511847 zero denominator possible 0
+omit 2016-05-13 Bmin=+0.237361856 Bmax=+0.311265752 Bzero=+0.237361856 minB_low=-0.011892230 minB_high=+0.037248212 low=-0.040849974 high=+0.048681080 zero denominator possible 0
+post hoc pooled supported Bmin=+0.000166223 Bmax=+0.234208777 Bzero=+0.098238032 minB_low=+0.055545095 minB_high=+0.055733384 low=-0.081614934 high=+0.145864988 zero denominator possible 0
+post hoc equal margins combined Bmin=+0.110153989 Bmax=+0.306160273 Bzero=+0.110153989 minB_low=-0.117210529 minB_high=+0.021900389 low=-0.161304642 high=+0.166241287 zero denominator possible 0
+screened date clean N other match / exposed N other match
+2014-04-16 0 14 0 / 1 10 3 both
+2014-04-24 0 0 1 / 0 0 0 unsupported
+2014-04-29 1 2 1 / 0 1 0 both
+2015-03-02 6 57 4 / 3 37 2 both
+2015-03-19 1 7 0 / 1 2 2 both
+2015-03-26 2 4 0 / 2 9 1 both
+2015-03-31 1 3 1 / 1 7 0 both
+2015-04-01 0 3 0 / 1 7 1 both
+2015-04-07 1 0 0 / 0 0 1 both
+2015-04-10 0 2 1 / 1 10 2 both
+2016-04-12 2 10 0 / 0 1 1 both
+2016-04-24 1 1 0 / 0 0 0 unsupported
+2016-05-12 1 2 0 / 0 7 0 both
+2016-05-13 0 1 1 / 1 1 0 both
+pooled [[16, 106, 9], [11, 92, 13]] supported 12 of 14
+pooled Bmin=+0.027309818 Bmax=+0.216964991 Bzero=+0.059423533 minB_low=+0.018290855 minB_high=+0.049400300 low=-0.087738465 high=+0.143121271 zero denominator possible 0
+equal dates Bmin=+0.237021091 Bmax=+0.318370297 Bzero=+0.237021091 minB_low=-0.011648268 minB_high=+0.085846045 low=-0.031231341 high=+0.113549569 zero denominator possible 0

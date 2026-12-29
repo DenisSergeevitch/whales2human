@@ -1,0 +1,20 @@
+  seven other places                                         planted 0.00: yes   2%, less than half of Blake  36%, too uncertain  63%. The interval holds the planted slope in 97%, no number in 0
+  seven other places                                         planted 0.10: yes  13%, less than half of Blake  12%, too uncertain  75%. The interval holds the planted slope in 97%, no number in 0
+  seven other places                                         planted 0.19: yes  39%, less than half of Blake   1%, too uncertain  60%. The interval holds the planted slope in 97%, no number in 0
+  seven other places                                         planted 0.25: yes  60%, less than half of Blake   1%, too uncertain  39%. The interval holds the planted slope in 97%, no number in 0
+  seven other places                                         planted 0.38: yes  92%, less than half of Blake   0%, too uncertain   8%. The interval holds the planted slope in 97%, no number in 0
+  seven other places, without the heaviest week              planted 0.00: yes   2%, less than half of Blake  32%, too uncertain  66%. The interval holds the planted slope in 97%, no number in 0
+  seven other places, without the heaviest week              planted 0.10: yes  11%, less than half of Blake  11%, too uncertain  78%. The interval holds the planted slope in 97%, no number in 0
+  seven other places, without the heaviest week              planted 0.19: yes  34%, less than half of Blake   1%, too uncertain  66%. The interval holds the planted slope in 97%, no number in 0
+  seven other places, without the heaviest week              planted 0.25: yes  54%, less than half of Blake   0%, too uncertain  46%. The interval holds the planted slope in 97%, no number in 0
+  seven other places, without the heaviest week              planted 0.38: yes  86%, less than half of Blake   0%, too uncertain  14%. The interval holds the planted slope in 97%, no number in 0
+  the same without Virginia Canyons                          planted 0.00: yes   4%, less than half of Blake  16%, too uncertain  80%. The interval holds the planted slope in 94%, no number in 0
+  the same without Virginia Canyons                          planted 0.10: yes   8%, less than half of Blake   8%, too uncertain  84%. The interval holds the planted slope in 94%, no number in 0
+  the same without Virginia Canyons                          planted 0.19: yes  16%, less than half of Blake   2%, too uncertain  83%. The interval holds the planted slope in 94%, no number in 0
+  the same without Virginia Canyons                          planted 0.25: yes  23%, less than half of Blake   1%, too uncertain  76%. The interval holds the planted slope in 94%, no number in 0
+  the same without Virginia Canyons                          planted 0.38: yes  57%, less than half of Blake   0%, too uncertain  43%. The interval holds the planted slope in 94%, no number in 0
+  Northeast Channel                                          planted 0.00: yes   3%, less than half of Blake  37%, too uncertain  60%. The interval holds the planted slope in 95%, no number in 0
+  Northeast Channel                                          planted 0.10: yes  13%, less than half of Blake  13%, too uncertain  74%. The interval holds the planted slope in 95%, no number in 0
+  Northeast Channel                                          planted 0.19: yes  38%, less than half of Blake   2%, too uncertain  60%. The interval holds the planted slope in 95%, no number in 0
+  Northeast Channel                                          planted 0.25: yes  64%, less than half of Blake   0%, too uncertain  36%. The interval holds the planted slope in 95%, no number in 0
+  Northeast Channel                                          planted 0.38: yes  98%, less than half of Blake   0%, too uncertain   2%. The interval holds the planted slope in 95%, no number in 0

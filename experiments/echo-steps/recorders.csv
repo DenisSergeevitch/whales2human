@@ -1,0 +1,2 @@
+deployment,place,lat,lon,depth_m,listed_m,slope,mic_m,listed_mic_m,hydrophone,sound_s,every_s,first_day,last_day
+ladd_d_03,Ladd,28.6275,-176.728,1170,1092,20,14.5,10,487,300,600,2009-05-18,2009-08-15

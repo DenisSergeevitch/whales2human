@@ -1,0 +1,15 @@
+k 3 rows 1104 partitions 10084 dominant single-or-intact states 1162
+k 3 pairs 3406 compatible 2244 incomparable among all 0
+k 3 unrestricted (175, 411, 150, 172) -15775/94346 -16.72036970 pp witness cuts 23
+k 3 uniform successes / nonempty rules 0 155
+k 3 uniform best at 570757/10000000 (175, 415, 151, 167) -1672/9381 -17.82325978 pp cuts 132
+k 3 uniform all eligible at 379999983/100000000000000 (175, 415, 151, 167) -1672/9381 -17.82325978 pp cuts 155
+k 2 rows 1104 partitions 84947 dominant single-or-intact states 1519
+k 2 pairs 6049 compatible 4192 incomparable among all 0
+k 2 unrestricted (175, 435, 4, 294) 4971/18178 +27.34624271 pp witness cuts 169
+k 2 >=g (175, 436, 85, 212) 40/181467 +0.02204258 pp witness cuts 88
+k 2 >g (175, 436, 86, 211) -571/181467 -0.31465776 pp witness cuts 87
+k 2 uniform successes / nonempty rules 339 1092
+k 2 uniform best at 383/5000 (175, 502, 35, 196) 2390/22341 +10.69782015 pp cuts 1069
+k 2 uniform all eligible at 475833/10000000 (175, 502, 35, 196) 2390/22341 +10.69782015 pp cuts 1095
+k 2 uniform strictest success at 4699/20000 (175, 476, 69, 188) 8/23901 +0.03347140 pp cuts 757

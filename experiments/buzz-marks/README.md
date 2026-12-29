@@ -93,7 +93,7 @@ With so many limits, a small push will send some numbers across. A number that c
 
 **The list sw19_243a belongs to another whale.** 91% of its 135,228 clicks stand on the list of sw19_241a, two days older, at the same time since the start of the recording, to 2 ms. By chance 7% would. Of the buzzes plotted for sw19_243a it holds 8%. We compared each list with every other, 22,350 times in all. Besides these two, both ways, five more share over 3%, sw03_249b with four others and pm10_227b with one, at most 4.5%. Chance alone gives them 2.3 to 4.0%. No other list shares more than one click in a hundred beyond chance.
 
-**Where a person marked the buzzes, many lists are short.** The lists hold 2,490 of 3,349 buzzes (74%) marked in [S101B](../../SOURCES.md#s101b-buzz-tables) at 100 m or deeper, and between 55% and 100% of the starts plotted for 2019, sw19_243a and sw19_248a aside. We call a list short below 80%. That is our own line. These are the 13: sw05_199a and b with none at all, sw05_199c, sw08_152a, sw09_141a, sw10_147a, sw10_149a, sw17_186a, sw19_241b, sw19_243a, sw19_245a, sw19_248a and, just below the line with 79.5%, sw19_259b. 27 lists are confirmed, all off Norway. [recordings.csv](recordings.csv) has the shares. For the other 110 lists we found no marks by a person, so nobody knows whether they are complete.
+**Where a person marked the buzzes, many lists are short.** The lists hold 2,490 of 3,349 buzzes (74%) marked in [S101B](../../SOURCES.md#s101b-buzz-tables) at 100 m or deeper, and between 55% and 100% of the starts plotted for 2019, sw19_243a and sw19_248a aside. We call a list short below 80%. That is our own line. These are the 13: sw05_199a and b with none at all, sw05_199c, sw08_152a, sw09_141a, sw10_147a, sw10_149a, sw17_186a, sw19_241b, sw19_243a, sw19_245a, sw19_248a and, just below the line with 79.5%, sw19_259b. 27 lists are confirmed, all off Norway. [recordings.csv](recordings.csv) has the shares. For the other 110 lists we found no marks by a person, so nobody knows whether they are complete. (Six of them were [checked since](#how-much-of-each-list-stands-in-rapid-runs) and lack most buzzes.)
 
 A list without a buzz also shows a gap in the clicks there, so a hunt can pass for a rest. We scored the 28 studies that read sw19_243a or take buzzes from these lists three times: without sw19_243a, which decides, without the 13 short lists, and, after the reviews, on the 27 confirmed lists alone.
 
@@ -116,6 +116,51 @@ A list without a buzz also shows a gap in the clicks there, so a hunt can pass f
 - **On the 27 confirmed lists 12 of the 28 can be scored.** Nine keep their word and three do not: T-1926, T-1833 and the forecast of T-1767. In one of the nine a headline number falls: in [T-1930](../../theories/current/strangers.md), @Danikanik, strangers whose hunts are scattered at random pass for partners in 18% of tries instead of 52%. It should be 5%. The other 16 name lists that are gone, need pairs that are gone, or study whales off Dominica, where no list could be compared. [decisions.csv](decisions.csv) has each.
 - **The forecast of T-1767 passes, and complete lists are not the reason.** It passes too on 39 of the 40 lists off Norway, short ones included and only sw19_243a left out: +.108 (+.091 to +.128), a gain in 87% of tags. So it seems to be the one sea. The alarm before a pause is right in 10% of cases, against 2.5% without lateness and 1% by chance. For 31 of these 39 its program knows no place, so a season can stand on both sides. With whole seasons held out it is +.132 (+.107 to +.150) on the 27 and +.116 (+.102 to +.127) on the 39. Its page had said that a model learned in one sea does not fit every other. We found this after the score, so it needs a test on whales that nobody has used yet. It is a forecast of the whale's own next pause and says nothing about listening.
 
+### How much of each list stands in rapid runs
+
+*Added on 27 December 2026 after two studies had stumbled over it, and corrected the same day after [two](https://github.com/DenisSergeevitch/whales2human/pull/3718#pullrequestreview-6520174575) [reviews](https://github.com/DenisSergeevitch/whales2human/pull/3718#pullrequestreview-6520376304): the groups are named by what was measured, what it means for buzzes is said only of lists that were checked, and a gap is called a gap in the listed clicks, not a silence. A description, no plan and no score.*
+
+**In 88 of the 118 listed tags less than 5% of the clicks stand in rapid runs, in 29 it is 10% or more.** A rapid run is five or more gaps in a row under 0.2 s, as in a buzz. The shares go up to 3% in the 88 and up to 77% in the 29. One list, sw21_209a, lies between with 9%. [holds.csv](holds.csv) has a row for each list, by [holds.py](holds.py).
+
+| Sea | Lists | Below 5% | 5% to under 10% | At least 10% |
+| --- | ---: | ---: | ---: | ---: |
+| Norway | 9 | 1 | 0 | 8 |
+| Mediterranean | 8 | 1 | 0 | 7 |
+| Kaikōura | 6 | 1 | 0 | 5 |
+| Dominica | 32 | 27 | 0 | 5 |
+| Azores | 30 | 25 | 1 | 4 |
+| Gulf of Mexico | 26 | 26 | 0 | 0 |
+| Delaware | 7 | 7 | 0 | 0 |
+| Tags that met sonar, not in the authors' list | 32 | 2 | 1 | 29 |
+
+**A low share alone does not say that a list leaves buzzes out.** 43 of the 88 hold rapid runs, sw10_149a as many as 79, and a whale that hunts little has few of them. Only buzzes that somebody else marked can tell. We have them for 14 of the 118:
+
+| Lists | Clicks in rapid runs | Checked against | What the list holds |
+| --- | ---: | --- | --- |
+| sw05_196a, sw09_153a, sw10_150a, sw16_131a, sw16_134a, sw19_253b | 50 to 77% | [S101B](../../SOURCES.md#s101b-buzz-tables), the plots of 2019 | 89 to 100% of the marked buzzes |
+| sw10_147a | 16% | S101B | 46 of 131 |
+| sw10_149a | 3% | S101B | 15 of 79 |
+| Six off the Azores: sw18_292a, sw19_088a, 137a, 158a, 160a, 163a | 0.1 to 2% | [S340A](../../SOURCES.md#s340a-azores-dive-segments), new | 82 rapid runs in all, where 845 buzzes were counted |
+
+So all seven of the 88 that could be checked lack most of the buzzes. For the other 81 nobody knows.
+
+**A gap in the listed clicks does not prove a buzz.** For the six Azores lists we laid the half minutes of S340A over the clicks by depth ([azores.py](azores.py), [output](azores.txt), [rows](azores.csv)). A gap of 5 s or more touches 376 of 534 half minutes with a counted buzz, and 912 of 2,609 others of the hunt. But of 990 gaps of 5 to 20 s only 298 (30%) lie in a half minute with a buzz, where chance gives 17%. If the half minutes are moved by 30 s or more, 24% or less are left, so they lie in the right place.
+
+**Nor does it prove that the whale was silent, on any list.** Three of the six lists that hold most of the marked buzzes miss some of them: sw10_150a 21 of 187, sw05_196a 7 of 139, sw16_131a 1 of 42 ([recordings.csv](recordings.csv)). And marked buzzes say nothing about single clicks that a list may lack.
+
+A comparison of two lists, and even more of two seas, can therefore be one of rapid runs. Two open studies show what that does:
+
+- **It turned the sign of a depth.** The clicks in rapid runs lie 71 m deeper than the others of their dive. So gaps in the clicks came out 27 m deeper than the mean of the dive in the lists below 10%, and 27 m shallower in the lists with 10% or more. Measured from the other clicks alone, the 27 m shallower become 3 m deeper ([#3619](https://github.com/DenisSergeevitch/whales2human/pull/3619#pullrequestreview-6519935944)).
+- **It hid a change of pace.** At equal length a deeper dive holds fewer clicks, −0.18 (p = .0006) without those in rapid runs and −0.03 (p = .67) with them ([#3629](https://github.com/DenisSergeevitch/whales2human/pull/3629#pullrequestreview-6519949601)).
+
+**What to do:** take the clicks in rapid runs out first, then give the result for each group. Call a gap a gap in the listed clicks, on every list. Whoever wants to say that the whale was silent in a given interval, or that it buzzed, needs evidence from that interval that does not come from the list, such as the sound itself or what a person marked there.
+
+The six lists off the Azores are short by our own line above, too, so it is 19 of 46. We did not score the 28 studies again without them. The runs on the 27 confirmed lists leave them out.
+
+## The minutes of two tags
+
+*Added on 27 December 2026.* Both tables cut every record into minutes counted from its own start. So the minutes of two whales that wore tags at the same time begin at different seconds in 12 of 16 pairs, 3 to 43 s apart ([program](minutes.py), [output](minutes.txt)). Whoever matches them by number (time // 60) and asks what the last minute of one whale says about the next of the other then reads up to 43 s of the answer, in one of the two directions. @kateryna-che found and mended this [in T-1655](../../theories/failed/buzz-next-move.md#corrected-on-23-december-the-clocks-of-2019), and @SeiOkami went by the seconds from the start in [#1914](https://github.com/DenisSergeevitch/whales2human/pull/1914), both for tags of 2019. The five pairs of 2005 and 2017 are looked up here. **Take the sender's last minute that is over when the listener's next one begins.**
+
 ## How close the others are
 
 The other 89 studies on S160W keep their word, and we found no sentence on their pages that falls: 87 with other numbers, two with the same. So do 18 of the 28 on S429C with other numbers, and three with the same output. [decisions.csv](decisions.csv) has a row for each: what its rule asks, the word on the page, the word now and what moved.
@@ -127,7 +172,7 @@ T-442 above now ends .00001 short of its limit. The one discovery that reads the
 - **1,371 minutes of 2019** that no page covers and no click list that we could confirm.
 - **The marks of 2005 to 2010,** which we could only set beside another table of the same group.
 - **Three columns cannot be repaired.** `state`, `NF_prob` and `LRS_prob` of S160W come from the authors' model, which used the marks. For studies that read them only the run without the dives is a fair check.
-- **110 of 150 click lists** have nothing to be compared with. Some look short, among them sw03_253a, b and c, sw21_215b, sw21_230a and pm10_228b. They stay in when we leave out the 13.
+- **104 of 150 click lists** have nothing to be compared with, 110 when this was scored. Some look short, among them sw03_253a, b and c, sw21_215b, sw21_230a and pm10_228b. They stay in when we leave out the 13.
 - We do not know how the marks were lost. That both whales lost whole dives in a row suggests a step of the file's making, not a slip of the ear.
 - All recordings are reused, and we had seen the fault before we wrote the plan. Everything here is exploratory.
 

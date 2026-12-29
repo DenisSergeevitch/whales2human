@@ -1,0 +1,131 @@
+141a labelled, min gap, below 2.2 33 2.128979 4
+a starts SC RC BUZZ SON 225 1522 448 297 pressure rows, max speed 1406 2.380362
+b starts SC RC BUZZ SON 140 1200 388 295 pressure rows, max speed 1254 2.293728
+nominal
+a {'control': 36732, 'recent target': 447, 'recent sender': 167, 'cue': 94, 'matched': 48, 'control hits': 2} misses 48
+b {'control': 36708, 'recent sender': 91, 'cue': 71, 'matched': 38, 'recent target': 570, 'hits': 8, 'control hits': 8} misses 30
+matched, hits, unique, control %, raw pp, screened pp 86 8 4 3.41224 5.89009 2.98311
+maybe nf [('a', 148)]
+events, forced 355 []
+blocks, max size 280 8
+b27 a17 forced listed False extra loss same 0
+b28 a17 forced listed False extra loss same 0
+b36 a23 forced listed False extra loss same 0
+b38 a23 forced listed False extra loss same 0
+b41 a26 forced listed False extra loss same 0
+b43 a26 forced listed False extra loss same 0
+b85 a54 forced listed False extra loss same 0
+b86 a54 forced listed False extra loss same 0
+joint pp -3.41224 7.05288
+fewest changes unresolved [] moved ['a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 8 control %, pp 3.41224 5.89009
+same unresolved [] moved ['b27', 'b28', 'b36', 'b38', 'b41', 'b43', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 2.90698 -2.90698
+b27 a17 a 8.970028
+b28 a17 a 5.360012
+b36 a23 a 11.7702
+b38 a23 a 5.64026
+b41 a26 a 11.2806
+b43 a26 a 4.770629
+b85 a54 b 12.814195
+b86 a54 b 3.434195
+same keep cue unresolved [] moved ['b29', 'a17', 'b39', 'a23', 'a26', 'b44', 'a27', 'b45', 'a28', 'b46', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 1.16279 -1.16279
+b27 a17 b 8.569999
+b28 a17 b 4.959999
+b36 a23 b 11.369678
+b38 a23 b 5.239678
+b41 a26 b 10.87937
+b43 a26 b 4.36937
+b85 a54 b 12.814195
+b86 a54 b 3.434195
+events, forced 355 ['a148']
+blocks, max size 280 8
+b27 a17 forced listed False extra loss same 0
+b28 a17 forced listed False extra loss same 0
+b36 a23 forced listed False extra loss same 0
+b38 a23 forced listed False extra loss same 0
+b41 a26 forced listed False extra loss same 0
+b43 a26 forced listed False extra loss same 0
+b85 a54 forced listed False extra loss same 0
+b86 a54 forced listed False extra loss same 0
+joint pp -3.41224 7.05288
+fewest changes unresolved ['a148'] moved ['a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 8 control %, pp 3.41224 5.89009
+same unresolved ['a148'] moved ['b27', 'b28', 'b36', 'b38', 'b41', 'b43', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 2.90698 -2.90698
+b27 a17 a 8.970028
+b28 a17 a 5.360012
+b36 a23 a 11.7702
+b38 a23 a 5.64026
+b41 a26 a 11.2806
+b43 a26 a 4.770629
+b85 a54 b 12.814195
+b86 a54 b 3.434195
+same keep cue unresolved ['a148'] moved ['b29', 'a17', 'b39', 'a23', 'a26', 'b44', 'a27', 'b45', 'a28', 'b46', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 1.16279 -1.16279
+b27 a17 b 8.569999
+b28 a17 b 4.959999
+b36 a23 b 11.369678
+b38 a23 b 5.239678
+b41 a26 b 10.87937
+b43 a26 b 4.36937
+b85 a54 b 12.814195
+b86 a54 b 3.434195
+early
+a {'control': 36731, 'recent target': 446, 'recent sender': 168, 'cue': 95, 'matched': 46, 'control hits': 2} misses 46
+b {'control': 36705, 'recent sender': 92, 'cue': 73, 'matched': 42, 'recent target': 570, 'hits': 7, 'control hits': 8} misses 35
+matched, hits, unique, control %, raw pp, screened pp 88 7 4 3.33469 4.61986 1.77895
+maybe nf [('a', 148)]
+events, forced 355 []
+blocks, max size 283 8
+b27 a17 forced listed False extra loss same 0
+b37 a23 forced listed False extra loss same 0
+b38 a23 forced listed False extra loss same 0
+b41 a26 forced listed False extra loss same 0
+b43 a26 forced listed False extra loss same 0
+b85 a54 forced listed False extra loss same 0
+b86 a54 forced listed False extra loss same 0
+joint pp -3.33469 5.75622
+fewest changes unresolved [] moved ['a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 7 control %, pp 3.33469 4.61986
+same unresolved [] moved ['b27', 'b37', 'b38', 'b41', 'b43', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 2.84091 -2.84091
+b27 a17 a 9.302495
+b37 a23 a 9.021737
+b38 a23 a 5.971707
+b41 a26 a 11.611538
+b43 a26 a 5.101445
+b85 a54 b 12.914567
+b86 a54 b 3.534385
+same keep cue unresolved [] moved ['b29', 'a17', 'b39', 'a23', 'b40', 'a26', 'b44', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 1.13636 -1.13636
+b27 a17 b 8.902465
+b37 a23 b 8.621189
+b38 a23 b 5.571129
+b41 a26 b 11.210313
+b43 a26 b 4.700186
+b85 a54 b 12.914567
+b86 a54 b 3.534385
+events, forced 355 ['a148']
+blocks, max size 283 8
+b27 a17 forced listed False extra loss same 0
+b37 a23 forced listed False extra loss same 0
+b38 a23 forced listed False extra loss same 0
+b41 a26 forced listed False extra loss same 0
+b43 a26 forced listed False extra loss same 0
+b85 a54 forced listed False extra loss same 0
+b86 a54 forced listed False extra loss same 0
+joint pp -3.33469 5.75622
+fewest changes unresolved ['a148'] moved ['a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 7 control %, pp 3.33469 4.61986
+same unresolved ['a148'] moved ['b27', 'b37', 'b38', 'b41', 'b43', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 2.84091 -2.84091
+b27 a17 a 9.302495
+b37 a23 a 9.021737
+b38 a23 a 5.971707
+b41 a26 a 11.611538
+b43 a26 a 5.101445
+b85 a54 b 12.914567
+b86 a54 b 3.534385
+same keep cue unresolved ['a148'] moved ['b29', 'a17', 'b39', 'a23', 'b40', 'a26', 'b44', 'a54', 'a64', 'a67', 'b98', 'a145', 'a168', 'a170', 'a182', 'a184', 'a186', 'a188', 'a202', 'a204'] hits 0 control %, pp 1.13636 -1.13636
+b27 a17 b 8.902465
+b37 a23 b 8.621189
+b38 a23 b 5.571129
+b41 a26 b 11.210313
+b43 a26 b 4.700186
+b85 a54 b 12.914567
+b86 a54 b 3.534385
+shift
+a {'control': 36700, 'recent target': 447, 'recent sender': 185, 'cue': 108, 'matched': 65, 'hits': 1, 'control hits': 8} misses 64
+b {'control': 36677, 'recent sender': 106, 'cue': 87, 'matched': 50, 'recent target': 570, 'hits': 11, 'control hits': 20} misses 39
+matched, hits, unique, control %, raw pp, screened pp 115 12 7 5.70531 4.72947 0.71014

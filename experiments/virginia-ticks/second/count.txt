@@ -1,0 +1,34 @@
+
+==== intervals up to 3 s count. Trains 4126 without copies 4122 recorder {'VAC2018-510': 2437, 'VAC2019-510': 1685}
+   1.5 3 876 trains 167 days {'VAC2018-510': 344, 'VAC2019-510': 532}
+   1.5 2.0 558 trains 130 days {'VAC2018-510': 317, 'VAC2019-510': 241}
+   2.0 3 318 trains 81 days {'VAC2018-510': 27, 'VAC2019-510': 291}
+   1.2 1.5 37 trains 28 days {'VAC2018-510': 24, 'VAC2019-510': 13}
+   1.6 2.25 672 trains 147 days {'VAC2018-510': 272, 'VAC2019-510': 400}
+   0.35 1.4 3187 trains 228 days {'VAC2018-510': 2054, 'VAC2019-510': 1133}
+   3.0001 6 0 trains 0 days {'VAC2018-510': 0, 'VAC2019-510': 0}
+   0.0:0 0.1:0 0.2:0 0.3:333 0.4:1204 0.5:868 0.6:388 0.7:216 0.8:100 0.9:53 1.0:34 1.1:13 1.2:9 1.3:6 1.4:22 1.5:89 1.6:131 1.7:121 1.8:129 1.9:88 2.0:94 2.1:81 2.2:51 2.3:41 2.4:25 2.5:16 2.6:8 2.7:1 2.8:1 2.9:0 3.0:0 3.1:0 3.2:0 3.3:0 3.4:0
+   uneven under 0.5%: 0 at []
+   slow hours 0-12: 0.93 12-21 0.03 height [-15.2  -9.7  -3.8] khz [2.39 2.51 2.71]
+
+==== intervals up to 6 s count. Trains 3743 without copies 3741 recorder {'VAC2018-510': 2195, 'VAC2019-510': 1546}
+   1.5 3 798 trains 169 days {'VAC2018-510': 297, 'VAC2019-510': 501}
+   1.5 2.0 460 trains 120 days {'VAC2018-510': 261, 'VAC2019-510': 199}
+   2.0 3 338 trains 90 days {'VAC2018-510': 36, 'VAC2019-510': 302}
+   1.2 1.5 29 trains 24 days {'VAC2018-510': 19, 'VAC2019-510': 10}
+   1.6 2.25 606 trains 142 days {'VAC2018-510': 240, 'VAC2019-510': 366}
+   0.35 1.4 2890 trains 212 days {'VAC2018-510': 1862, 'VAC2019-510': 1028}
+   3.0001 6 5 trains 5 days {'VAC2018-510': 4, 'VAC2019-510': 1}
+   0.0:0 0.1:0 0.2:0 0.3:306 0.4:1099 0.5:788 0.6:342 0.7:194 0.8:95 0.9:44 1.0:26 1.1:15 1.2:9 1.3:4 1.4:16 1.5:59 1.6:96 1.7:107 1.8:112 1.9:86 2.0:98 2.1:78 2.2:54 2.3:43 2.4:26 2.5:14 2.6:9 2.7:4 2.8:2 2.9:2 3.0:8 3.1:1 3.2:1 3.3:2 3.4:1
+   uneven under 0.5%: 10 at [3. 3. 3. 3. 3. 3. 3. 3. 3. 3.]
+   slow hours 0-12: 0.93 12-21 0.034 height [-15.5  -9.9  -4.3] khz [2.39 2.51 2.72]
+
+first program: all 3742 1.5-3: 798 1.5-2: 461
+all of first program 3742 {'same clicks': 3742, 'also even by the 3 s rule': 3727, 'same interval, 6 s': 3742, 'same interval, 3 s': 1195, '3 s interval within 2%': 3332, 'in the same class by 3 s': 3727, 'copy': 2} missing []
+virginia slow 120 {'same clicks': 120, 'also even by the 3 s rule': 118, 'same interval, 6 s': 120, 'same interval, 3 s': 15, '3 s interval within 2%': 105, 'in the same class by 3 s': 117, 'copy': 0} missing []
+virginia usual 221 {'same clicks': 221, 'also even by the 3 s rule': 221, 'same interval, 6 s': 221, 'same interval, 3 s': 85, '3 s interval within 2%': 206, 'in the same class by 3 s': 221, 'copy': 0} missing []
+listed listed 70 {'same clicks': 70, 'also even by the 3 s rule': 70, 'same interval, 6 s': 70, 'same interval, 3 s': 8, '3 s interval within 2%': 60, 'in the same class by 3 s': 70, 'copy': 0} missing []
+pilot pilot 87 {'same clicks': 87, 'also even by the 3 s rule': 87, 'same interval, 6 s': 87, 'same interval, 3 s': 38, '3 s interval within 2%': 82, 'in the same class by 3 s': 87, 'copy': 0} missing []
+north slow 25 {'same clicks': 25, 'also even by the 3 s rule': 25, 'same interval, 6 s': 25, 'same interval, 3 s': 5, '3 s interval within 2%': 20, 'in the same class by 3 s': 23, 'copy': 0} missing []
+north usual 25 {'same clicks': 25, 'also even by the 3 s rule': 25, 'same interval, 6 s': 25, 'same interval, 3 s': 10, '3 s interval within 2%': 23, 'in the same class by 3 s': 25, 'copy': 0} missing []
+sperm sperm 39 {'same clicks': 39, 'also even by the 3 s rule': 39, 'same interval, 6 s': 39, 'same interval, 3 s': 17, '3 s interval within 2%': 37, 'in the same class by 3 s': 39, 'copy': 0} missing []

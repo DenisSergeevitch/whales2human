@@ -1,0 +1,15 @@
+
+VAC2019-510: lifted from the floor before the first of these nights
+  BY THE PLAN, VAC2019-510: NO VERDICT, amendment 2
+
+VAC2018-506: 44 nights, 24 with 15 usable pieces or more. The double click sounds in 17 of them, 71%
+  a row in 27% of 585 pieces by night and in 0.0% of 224 by day. Nights without: 2018-08-14, 2018-08-16, 2018-08-21, 2018-08-22, 2018-08-23, 2018-08-28, 2018-08-30
+  BY THE PLAN, VAC2018-506: BETWEEN, NEITHER YES NOR NO
+  2018-07: 2 of 2 nights, a row in 42% of the pieces
+  2018-08: 15 of 22 nights, a row in 24% of the pieces
+  beside it: nights with a row in half of the pieces or more 2, in any piece 23
+  the rows by night: every 1.70/2.08/2.53 s, gap nan/nan/nan ms (10/50/90%)
+  by hour UTC: 00:0% 01:36% 02:43% 03:29% 04:29% 05:26% 06:26% 07:25% 08:18% 09:7%
+
+Beside it, no verdict: VAC2019-510 in June 2020 by night, one piece in two hours, by the same rule
+  1 to 5 June: 6 of 20, 6 to 10 June: 7 of 19, 11 to 15 June: 5 of 17, 16 to 20 June: 5 of 20, 21 to 25 June: 3 of 19, 26 to 30 June: 2 of 14

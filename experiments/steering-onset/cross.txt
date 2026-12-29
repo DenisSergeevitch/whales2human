@@ -1,0 +1,11 @@
+All later, partly earlier: 122 73
+target pairs full later invalid-full invalid-later later-only full-only gain low high
+full 195 507 468 0 0 72 111 -0.0390 -0.0654 -0.0126
+Median absolute change (deg/min), all, all later and partly earlier: 0.215313 0.261733 0.151896
+later 195 551 631 0 0 127 47 +0.0800 +0.0546 +0.1054
+Median absolute change (deg/min), all, all later and partly earlier: 0.252144 0.261733 0.235198
+Common increment, one random side flip per file, files: 133
+0 173 30 29 0 0 15 16 -0.0010 -0.0119 +0.0099
+0.25 173 470 457 0 0 93 106 -0.0130 -0.0407 +0.0147
+0.5 173 815 810 0 0 60 65 -0.0050 -0.0269 +0.0169
+Both regression calculations agree at every imposed change.

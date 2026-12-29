@@ -1,0 +1,6 @@
+potential words per gate 256 depth 8
+common False gate arbitrary flat increments 1253 sum lambda^(2j)/P_j in thousandths (floor) 4238
+common False gate sparse flat increments 1292 sum lambda^(2j)/P_j in thousandths (floor) 15364
+common False gate smooth flat increments 1046 sum lambda^(2j)/P_j in thousandths (floor) 7672
+common True gate sparse flat increments 512 sum lambda^(2j)/P_j in thousandths (floor) 7556
+common True gate smooth flat increments 0 sum lambda^(2j)/P_j in thousandths (floor) 5388

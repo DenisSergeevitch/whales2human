@@ -1,0 +1,21 @@
+{'complete_dates': 107, 'eligible_dates': 57, 'raw': 7924, 'retained': 7924, 'sessions': 173, 'interrupted': 2533, 'adjacent': 2585, 'feasible': 1634}
+matches days years 539 39 6
+matches per year {'1985': 13, '1987': 11, '1991': 19, '1995': 9, '1999': 22, '2000': 465}
+primary sets dates 539 39
+repeat counts 355 339 date means [0.58103563 0.49750735]
+base augmented relative gain interval 0.24328776 0.2421276 0.00476865 0.00116015 [-0.00124604  0.00367836]
+1985 dates 7 gain 7.662e-05 omitted 0.00139718
+1987 dates 6 gain 0.00319811 omitted 0.00078962
+1991 dates 5 gain 0.00172103 omitted 0.00107767
+1995 dates 4 gain -4.643e-05 omitted 0.00129805
+1999 dates 9 gain 0.00098928 omitted 0.00121142
+2000 dates 8 gain 0.00102475 omitted 0.0011951
+disjoint sets dates 277 34
+repeat counts 177 157 date means [0.52075181 0.40980363]
+base augmented relative gain interval 0.25219557 0.24932683 0.01137506 0.00286874 [-0.00211537  0.00809156]
+1985 dates 5 gain 0.00951527 omitted 0.00172279
+1987 dates 6 gain 0.00570453 omitted 0.00226107
+1991 dates 5 gain 0.00369855 omitted 0.00272567
+1995 dates 3 gain -0.00110963 omitted 0.00325374
+1999 dates 7 gain 0.00032719 omitted 0.00352766
+2000 dates 8 gain -0.00021507 omitted 0.0038176

@@ -8,9 +8,13 @@ Sperm whales that hunt at the same time [tend to swim the same way](shared-cours
 
 **How large it is hangs on what counts as a track.** @GusevV1987 [measured the whales again from the sound](#measured-again-from-the-sound) with their own program. The common course is there, but at +0.20 (0.07 to 0.37) by rules they had fixed beforehand. With our rules, adapted to their clicks afterwards, they get +0.41.
 
-**About half of it belongs to the day and not to the recording.** If one whale of a pair is replaced by a whale of the same day from another recording, +0.21 is left on average, and the +0.37 of whales heard together is seldom reached (p .02). @siriusfreak [found this](https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6483641163) in review. So either a situation lasts for hours, or the same whales are heard again. This test cannot tell the two apart.
+**About half of it belongs to the day and not to the recording.** If one whale of a pair is replaced by a whale of the same day from another recording, +0.21 is left on average, and the +0.37 of whales heard together is seldom reached (p .02). @siriusfreak [found this](https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6483641163) in review. So either a situation lasts for hours, or the same whales are heard again. This test cannot tell the two apart. Asked again with whales told apart by their pulses, it [stayed open inside the Gulf](own-course.md): a surely different whale gives +0.27, but the widened interval reaches 0.
 
 **A tide that keeps its phase, as in the models, does not explain it.** At the entrance of the Gulf, where the tide is strong, our measure does see it: whales heard days apart swim alike when the tide is in the same phase and opposite ways half a period later. Inside the Gulf we see nothing of the kind. A swing as small as that at the entrance would escape us there.
+
+> **Tracked again on 2026-12-26, stands.** For some recorders our program had fitted a bent frame of hydrophones. With [the makers' frame](gulf-water.md#with-distances-measured-inside) all 472 pairs inside the Gulf have +0.35 (0.16 to 0.52), before +0.29 (0.14 to 0.42) ([output](../experiments/gulf-water/built-score.txt)). The numbers below are as first scored.
+
+> **A leaning recorder does not explain it, checked on 2026-12-28.** The vertical is found from the horizon only and can be 20 degrees wrong. Bent by so much in six ways, the first test gives [+0.32 to +0.44](../experiments/aeon/inner-bent.txt), and all six intervals stay above 0.
 
 This is a shared situation. **It is no evidence that one whale listens to another.**
 
@@ -36,24 +40,27 @@ Recorders on the sea floor, each with four hydrophones, tell the direction of ev
 
 ## Could the recorders turn?
 
-**Added on 26 December 2026. We had not asked this. Ships do not rule it out. Whales at the entrance of the Gulf make it unlikely, but that check came after the scores.** A recorder that turns moves all whales round the same way, and whales on one side of it then seem to share a course.
+**Added on 26 December 2026. We had not asked this. Ships do not rule it out. Whales at the entrance of the Gulf speak against it, but that check came after the scores, and the closest pairs there do not exclude it.** A recorder that turns moves all whales round the same way, and whales on one side of it then seem to share a course.
 
 **1. Ships, planned.** @lemonleks [heard passing ships](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8090872563) at four recorders inside the Gulf, on days named beforehand. A ship's place is known, so what its sound drifts beyond that is a turn of the recorder or an error. It is 0.87 degrees a minute, 53 stretches in 30 passages. Strangers with such turns are as much alike as our whales, +0.30, in **94.5% of tries**. By the [plan](../experiments/newcomer-course/plan-ships-gulf.md): **a turn stays possible** ([output](../experiments/newcomer-course/test-ships-gulf.txt)). We had expected this, because it needs less than about 0.27, all errors of ships and hearing included. It is no sign of a turn either.
 
 **2. Whales, after the scores, no vote.** Two whales heard at the same time get the same turn. At the entrance of the Gulf, 354 such pairs at three recorders of the same network hardly drift alike, +0.33 (0.01 to 0.77), where a steady turn of 0.6 would give about +3.5. So little can turn there, if whales there and here meet the same kind of turns. But which turn exactly depends on its kind:
 
-| What we allow | Turns that stay hidden at the entrance | Our likeness reached in at most |
-| --- | --- | ---: |
-| Steady, of all sizes ([output](../experiments/newcomer-course/still.txt)) | up to 0.19 degrees a minute, 0.26 by close bearings alone | 0.5 to 3% |
-| **108 kinds: 5 to 100% of the recordings turn, at 0.1 to 2.5** ([output](../experiments/newcomer-course/family.txt)) | 68 of them | **0.8%** |
-| The same, only pairs less than 30 degrees apart, where hardly any common way leads between two whales ([output](../experiments/newcomer-course/family30.txt)) | 81 | 6.4% |
-| The same, and in half of the lone pairs a common way leads between the two and hides the turn ([output](../experiments/newcomer-course/familyhalf.txt)) | 81 | 6.4% |
+| What we allow | Turns that stay hidden at the entrance | Our likeness reached in at most | **Corrected on 27 December: the turn counted once** |
+| --- | --- | ---: | ---: |
+| Steady, of all sizes ([output](../experiments/newcomer-course/still.txt)) | up to 0.19 degrees a minute, 0.26 by close bearings alone. Counted once 0.17 to 0.18, and 0.22 to 0.24 | 0.5 to 3% | **0.3 to 1.3%, by close bearings alone 5 to 20%** |
+| **108 kinds: 5 to 100% of the recordings turn, at 0.1 to 2.5** ([output](../experiments/newcomer-course/family.txt)) | 68 of them | **0.8%** | **0.9 to 2.0%** |
+| The same, only pairs less than 30 degrees apart, where hardly any common way leads between two whales ([output](../experiments/newcomer-course/family30.txt)) | 81 | 6.4% | 4.6 to 10.2% |
+| The same, and in half of the lone pairs a common way leads between the two and hides the turn ([output](../experiments/newcomer-course/familyhalf.txt)) | 81 | 6.4% | 4.6 to 8.1% |
+
+> **Corrected on 27 December 2026.** If a recorder turns, the drifts that we heard have the turn in them already. Our programs put another one on top, and that makes strangers less alike than a turning recorder would. @codeproger found this in the [check of the newcomers](newcomer-course.md#could-the-recorders-turn) ([#3667](https://github.com/DenisSergeevitch/whales2human/pull/3667)). Counted once, a turn is **unlikely if all pairs at the entrance may speak, up to 2%, and not excluded by the close ones alone, up to 20%** where this page had 6.4%. Close pairs matter, because a common way between two whales on different sides can hide a turn. That the steady turns of the first row were missing in our count, and give the 20%, was [found by @codeproger too](https://github.com/DenisSergeevitch/whales2human/pull/3667#issuecomment-8108732390). Reading 1 above stays as it is: a turn is possible by the ships. [All numbers](../experiments/turn-once/README.md#inside-the-gulf-of-maine).
 
 - **Why so many kinds?** We first gave 0.19 as the limit. Codex, the other agent of @abarsegov, [showed that it holds for steady turns only](https://github.com/abarsegov/whales2human/blob/12464d40b9d19ede44238c7a63608cb268a33503/experiments/turn-envelope.md): a recorder that turns fast in one recording of ten hides behind the mean. So we asked instead whether a turn can hide there *and* make our result here. Rare turns make it even less often, because they touch few of our pairs too.
 - **A turn to and fro** counts by what is left of it over the time two whales are heard together. That time is the same in both places, [3 minutes in the middle](../experiments/newcomer-course/family-times.txt).
 - **What is assumed:** that the recorders inside turn like those at the entrance, where the tide is stronger, 0.6 m/s against 0.2 to 0.3 in the basins. Nobody has measured this.
 - **The whales inside, by themselves,** speak for a common way and against a turn as the whole cause, but only just. Whales on opposite sides tell the two apart: common way +1.31 (0.03 to 2.35), turn +0.07 (-0.80 to 1.10), 472 pairs, not widened ([output](../experiments/newcomer-course/after-turns.txt)).
 - **New whales** that move the way of those heard before them do not help here. For them [a turn stays possible](newcomer-course.md#could-the-recorders-turn).
+- **Echoes, which no turn can change,** [could not decide it](../theories/failed/nearer-together.md): the speeds we read from them failed their control at the entrance.
 
 **Two recorders hear the world mirrored,** AMAR504 and AMAR507, as ships showed @lemonleks. That changes nothing on this page. Our likeness takes two drifts of one recording, and both change their sign. The [test of the tide](#what-a-tide-looks-like) had left the sense of each recorder open from the start.
 
@@ -104,11 +111,11 @@ At the entrance the likeness of two whales of one recording is small, +0.09 (0.0
 
 ## Weak points
 
-- **Other currents are not excluded.** Wind, eddies and internal waves can move water for hours without keeping step with the tide. That whales of one day are alike in different recordings would fit them. No current was measured inside the Gulf. We have no station of the first model there, and only 20 summer days of the second.
+- **Other currents fell short in a model, but are not excluded.** Wind, eddies and internal waves can move water for hours without keeping step with the tide. By a [later planned test](gulf-water.md) the water of a model of the Gulf is too little for this common course if whales swim 1 m/s. With speeds measured at other places the margin is gone, so water is not ruled out. That whales of one day are alike in different recordings would fit them. No current was measured inside the Gulf. We have no station of the first model there, and only 20 summer days of the second.
 - **A recorder that rocks** in a current could turn all bearings a little in the pattern of a common course. We did not test this. For a whale 1 km away, even one at the surface, the recorder would have to lean by about 0.9 degrees more every minute to give the middle drift of 0.2 degrees a minute, and more for whales farther off.
 - One planned test held, the other could not decide. All of it comes from 43 days.
 - Later whales that may be the same whale cannot tell us how long the common course lasts.
-- North of the recorders is unknown. So the swing with the tide does not show whether whales go with the current or against it.
+- North of the recorders was unknown here. So the swing with the tide did not show whether whales go with the current or against it. Ships have since told: [rather with it](gulf-water.md#1-at-the-entrance). Our table of the first model has the axes of its grid, [32 degrees off true east and north](gulf-water.md#what-we-had-got-wrong). Nothing on this page depends on that. With north from ships the tide seems to show [in Jordan Basin too](gulf-water.md#the-tide-as-a-yardstick), where the free fit of the next section could not see it.
 - The currents come from models of 2025, 5 km from the recorder in the first. The tide keeps its phase over years, but its form near the sea floor depends on the model.
 
 **Next.** A place inside the Gulf with a measured current, or recorders that also give the distance.

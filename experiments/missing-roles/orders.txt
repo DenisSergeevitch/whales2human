@@ -1,0 +1,77 @@
+brute strings including flags 504
+listed 3933 groups [('061', '061'), ('078', '078'), ('085', '078'), ('090', '078'), ('091', '091'), ('097', '091'), ('100', '100'), ('103', '103'), ('106', '106'), ('114', '100'), ('115', '115'), ('119', '091'), ('133', '100'), ('134', '100')]
+tag 106a raw 105 tie 0 other 0 near 1
+tag 114a raw 1 tie 0 other 0 near 0
+tag 119a raw 95 tie 0 other 0 near 0
+tag 061b raw 1270 tie 4 other 0 near 12
+tag 078a raw 182 tie 0 other 0 near 3
+tag 085a raw 427 tie 0 other 0 near 4
+tag 090a raw 333 tie 4 other 0 near 0
+tag 091a raw 119 tie 0 other 0 near 0
+tag 097a raw 44 tie 0 other 0 near 0
+tag 100a raw 47 tie 0 other 0 near 0
+tag 103a raw 134 tie 0 other 0 near 1
+tag 115b raw 45 tie 0 other 0 near 1
+tag 133a raw 52 tie 0 other 0 near 3
+tag 134a raw 42 tie 0 other 0 near 1
+filter 10 last False swaps False [('blocks', 221), ('kept', 2888), ('near', 26), ('other', 0), ('raw', 2896), ('single', 30), ('tie', 8)]
+N blocks edges M0 cap used discarded M cost min_edits
+day 106 105 9 96 61 5 5 0 51 153 13
+day 114 1 1 0 0 0 0 0 0 0 0
+day 119 95 8 87 69 4 4 0 61 183 19
+day 061 1266 71 1195 634 63 63 0 508 1524 106
+day 078 182 14 168 77 9 9 0 59 177 9
+day 085 427 30 397 171 21 21 0 129 387 15
+day 090 329 29 300 170 16 16 0 138 414 31
+day 091 119 13 106 38 5 5 0 28 84 0
+day 097 44 3 41 18 2 2 0 14 42 2
+day 100 47 6 41 13 2 2 0 9 27 0
+day 103 134 21 113 67 6 6 0 55 165 12
+day 115 45 2 43 29 2 2 0 25 75 7
+day 133 52 9 43 25 2 2 0 21 63 4
+day 134 42 5 37 17 2 2 0 13 39 2
+main 2888 221 2667 1389 144 144 0 1101 3303 214 excluded
+omit_061 1622 150 1472 755 81 81 0 593 1779 108 excluded
+omit_078 2706 207 2499 1312 135 135 0 1042 3126 205 excluded
+omit_085 2461 191 2270 1218 123 123 0 972 2916 199 excluded
+omit_090 2559 192 2367 1219 127 127 0 965 2895 183 excluded
+omit_091 2769 208 2561 1351 138 138 0 1075 3225 214 excluded
+omit_097 2844 218 2626 1371 142 142 0 1087 3261 212 excluded
+omit_100 2841 215 2626 1376 142 142 0 1092 3276 215 excluded
+omit_103 2754 200 2554 1322 137 137 0 1048 3144 202 excluded
+omit_106 2783 212 2571 1328 139 139 0 1050 3150 201 excluded
+omit_114 2887 220 2667 1389 144 144 0 1101 3303 214 excluded
+omit_115 2843 219 2624 1360 142 142 0 1076 3228 207 excluded
+omit_119 2793 213 2580 1320 139 139 0 1042 3126 195 excluded
+omit_133 2836 212 2624 1364 141 141 0 1082 3246 210 excluded
+omit_134 2846 216 2630 1372 142 142 0 1088 3264 212 excluded
+without_group_061 1622 150 1472 755 81 81 0 593 1779 108 excluded
+without_group_078 1950 148 1802 971 97 97 0 777 2331 161 excluded
+without_group_091 2630 197 2433 1264 131 131 0 1002 3006 194 excluded
+without_group_100 2746 200 2546 1334 137 137 0 1060 3180 210 excluded
+without_group_103 2754 200 2554 1322 137 137 0 1048 3144 202 excluded
+without_group_106 2783 212 2571 1328 139 139 0 1050 3150 201 excluded
+without_group_115 2843 219 2624 1360 142 142 0 1076 3228 207 excluded
+flips_only 2888 221 2667 1389 144 144 0 1101 3303 214 excluded
+filter 2 last False swaps False [('blocks', 1901), ('kept', 2888), ('near', 26), ('other', 0), ('raw', 2896), ('single', 1106), ('tie', 8)]
+two 2888 1901 987 267 144 144 0 81 243 0 possible
+filter 30 last False swaps False [('blocks', 161), ('kept', 2888), ('near', 26), ('other', 0), ('raw', 2896), ('single', 14), ('tie', 8)]
+thirty 2888 161 2727 1435 144 144 0 1147 3441 237 excluded
+tag 106b raw 68 tie 0 other 0 near 1
+tag 114b raw 50 tie 0 other 0 near 0
+tag 119b raw 94 tie 0 other 0 near 0
+tag 061b raw 1270 tie 4 other 0 near 12
+tag 078c raw 58 tie 0 other 0 near 0
+tag 085a raw 427 tie 0 other 0 near 4
+tag 090b raw 295 tie 0 other 0 near 0
+tag 091b raw 128 tie 0 other 0 near 1
+tag 097a raw 44 tie 0 other 0 near 0
+tag 100b raw 173 tie 6 other 0 near 2
+tag 103a raw 134 tie 0 other 0 near 1
+tag 115b raw 45 tie 0 other 0 near 1
+tag 133a raw 52 tie 0 other 0 near 3
+tag 134a raw 42 tie 0 other 0 near 1
+filter 10 last True swaps False [('blocks', 220), ('kept', 2870), ('near', 26), ('other', 0), ('raw', 2880), ('single', 30), ('tie', 10)]
+other_view 2870 220 2650 1492 143 143 0 1206 3618 268 excluded
+filter 10 last False swaps True [('blocks', 221), ('kept', 2888), ('near', 26), ('other', 0), ('raw', 2896), ('single', 30), ('tie', 8)]
+near_swaps 2888 221 2667 1382 144 144 0 1094 3282 210 excluded

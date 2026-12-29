@@ -1,0 +1,15 @@
+first only, 6 ms later, transverse distance from plane > 6 m
+2186.1 delay ns 5270684 5270685 A,B late after early ns 9141514 9203524 third channel lead ns 2893987
+2187.1 delay ns 5264286 5264287 A,B late after early ns 9131673 9181696 third channel lead ns 2897894
+2187.2 delay ns 5226472 5226474 A,B late after early ns 9073410 9127822 third channel lead ns 2908164
+2186.4 delay ns 5241303 5241304 A,B late after early ns 9099555 9141717 third channel lead ns 2904625
+2186.5 delay ns 5231846 5231847 A,B late after early ns 9079721 9137767 third channel lead ns 2906751
+2187.3 delay ns 5227012 5227013 A,B late after early ns 9071156 9132965 third channel lead ns 2907963
+2187.4 delay ns 5168663 5168664 A,B late after early ns 8974273 9057207 third channel lead ns 2924112
+2187.5 delay ns 5069285 5069286 A,B late after early ns 8815760 8912044 third channel lead ns 2953152
+all direct and single surface paths isolated in eight 20 ms windows
+emissions 230 or 238, minimum gap in union ns 5069285
+local separation >= 238/29 m, alternative source depth m 2
+maximum second speed um/s 554486 acceleration um/s2 1385235
+third channel minimum advantage ns 2893987
+minimum in 0.5 m ball ns 2227320

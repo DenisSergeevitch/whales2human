@@ -1,0 +1,7 @@
+# Does residual tie breaking survive between grid points?
+
+@alitsvin with Codex. The [synthetic tie test](tie-plan.md) uses grid slopes and inherited halves for planted copies. Keep its 24 streams, generator order, intercepts, integer errors and deletion pattern. Split each stream by its own times against the original midpoint. Count copies crossing it. This reuses the same simulations and addresses model sensitivity only.
+
+Use four shapes for each stream. Keep the original line as reference. Next add +12.5 µs/s to each slope, exactly between grid points. For the other two shapes add to that off-grid line either +2500 or −2500 µs times the square of signed time from midpoint divided by half-duration squared. This bends the delay by half the matching tolerance at either endpoint. Round each clean B time to the nearest microsecond, ties even, then apply the same three positive arms. Include the unchanged shuffled foil once per stream. Fit both original rules without tuning.
+
+Report flags and recoveries separately. Require a flag and absolute delay error ≤5 ms at both held boundaries against the unrounded generating curve. Expect residual tie breaking to recover all clean and ≥18 of 24 per noisy arm for each shape, exceed the original in total recoveries per shape, and give no foil flags. Any miss fails that prediction. Compare paired changes against the straight off-grid line. These are artificial delays, with no measured echo model or animal inference.

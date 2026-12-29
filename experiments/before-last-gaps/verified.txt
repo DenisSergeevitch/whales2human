@@ -1,0 +1,18 @@
+Primary ratio and exact signs 1.0482626 802 2048
+True call and detected control buzz ratios 1.1834269 1.3219526
+Both-sides corners us 1200 1.001024 1.097819
+Both-sides corners us 2100 0.967039 1.136590
+Both-sides corners us 8000 0.771378 1.429743
+Both-sides corners us 12000 0.661549 1.674995
+Above 1 at 1226.664 us True
+Above 1 at 1226.666 us False
+0 no edit, add, drop, either 14 38 18 38
+1200 no edit, add, drop, either 16 38 22 40
+2100 no edit, add, drop, either 19 39 27 41
+8000 no edit, add, drop, either 33 41 37 42
+12000 no edit, add, drop, either 35 43 39 44
+Same rank, shifted, absent 30 47 7 all three times and ranks 21 4
+Snapped/original error 0.9995249
+Edits 0 up 3 11 8 4 2
+Edits 0 up 3 11 9 4 1
+Edits 0 up 3 11 9 4 1

@@ -1,0 +1,50 @@
+S01 original
+nonpositive, total, min, max 0 56 +0.039537112 +0.054144823
+pooled
+original, pooled gain on common 1979 +0.043421599 +0.042813731
+S01 fixed type counts True
+start ('y', True) 0.037654867
+proposals, accepted 30000 682 score 0.018812215
+changed, rows, dates, common 559 1979 49 1924
+slope +0.551866904 +0.488342991
+gain +0.043421599 +0.018812215
+on common rows +0.041465283 +0.019764436
+largest date removed +0.042705689 +0.018087838
+renamed, scored, dates, beta, gain 559 1979 49 0.488342991 0.018812215
+nonpositive, total, min, max 0 56 +0.014956217 +0.028316570
+S01 fixed type counts False
+start ('original', False) 0.043421599
+proposals, accepted 7217 976 score -0.001020218
+after pruning 836
+changed, rows, dates, common 790 1919 50 1813
+slope +0.551866904 +0.507893360
+gain +0.043421599 -0.001003833
+on common rows +0.043402256 +0.004996726
+largest date removed +0.042705689 -0.001673468
+renamed, scored, dates, beta, gain 790 1919 50 0.507893360 -0.001003833
+nonpositive, total, min, max 43 56 -0.004548622 +0.007505578
+S19A original
+nonpositive, total, min, max 0 13 +0.048882922 +0.132318055
+pooled
+original, pooled gain on common 455 +0.073754676 +0.088088124
+S19A fixed type counts True
+start ('difference', True) 0.037428023
+proposals, accepted 21481 174 score 0.012649667
+changed, rows, dates, common 194 455 10 380
+slope +0.605656865 +0.597519642
+gain +0.073754676 +0.012649667
+on common rows +0.041223190 +0.017364042
+largest date removed +0.079538161 -0.006107649
+renamed, scored, dates, beta, gain 194 455 10 0.597519642 0.012649667
+nonpositive, total, min, max 2 13 -0.006107649 +0.060119846
+S19A fixed type counts False
+start ('original', False) 0.073754676
+proposals, accepted 1223 246 score -0.00102773
+after pruning 217
+changed, rows, dates, common 215 439 10 355
+slope +0.605656865 +0.608250931
+gain +0.073754676 -0.001005708
+on common rows +0.036503899 +0.012351446
+largest date removed +0.079538161 -0.013656949
+renamed, scored, dates, beta, gain 215 439 10 0.608250931 -0.001005708
+nonpositive, total, min, max 8 13 -0.013656949 +0.008530728

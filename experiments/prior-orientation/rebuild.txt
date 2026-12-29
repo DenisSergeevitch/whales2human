@@ -1,0 +1,11 @@
+sw15_061b windows 24 last cut 2800
+zero vs stored [1.58890683e-04 8.18316305e-05 2.05163112e-04]
+sw15_090a windows 26 last cut 11600
+zero vs stored [1.01425196e-04 6.17139988e-05 6.19458866e-05]
+sw16_134a windows 2 last cut 744
+zero vs stored [8.63205641e-05 6.07720003e-05 1.10562075e-04]
+shared False 5 large [ 0 32 20] P,Y flips [7 0] max [ 4.93734 13.1407   4.98516]
+shared False 20 large [52 52 42] P,Y flips [26 11] max [19.7395  25.86006 20.10204]
+shared True 5 large [ 0 32 20] P,Y flips [7 0] max [ 4.93717 13.14071  4.98516]
+shared True 20 large [52 52 42] P,Y flips [26 11] max [19.73953 25.86006 20.10213]
+shared +20 y, mean >5 44
