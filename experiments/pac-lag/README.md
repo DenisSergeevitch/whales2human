@@ -25,3 +25,22 @@ The script prints each stratum's counts and both band scores, difference and lea
 | TON 2003 | 4 | 2 | 14.41 | 19.84 | −5.43 | +3.60 |
 
 Whole-date shuffles matched or exceeded +2.5944 points in 928 of 5,000 draws (corrected tail 0.18576). The block bootstrap interval spans −0.732 to +6.821 points. Shuffling assumes exchangeable dates within each stratum and cannot control a seasonal trend. A separate Codex agent independently implemented the frozen plan from S02 and reproduced the roster, block effects, sensitivity signs, interval and tail. The first implementation finished locally before the draft opened. No scoring rule changed.
+
+## Does keeping adjacent rows together matter?
+
+After [@cheack's independent recount and random sampling check](https://github.com/DenisSergeevitch/whales2human/pull/4952#issuecomment-8183938875), we compared two ways to select five calls per date. This is [post hoc](https://github.com/alitsvin/whales2human/blob/ebd04bb7f54dfd96c5f8e973fc9e7c8df9077d54/experiments/pac-lag/plan.md). Use Python 3.8.1 for the exact random sequence.
+
+```sh
+python3 -I experiments/pac-lag/sampling.py /path/to/pacific_coda_data.csv
+```
+
+| Five calls per date | Mean gap, points | Central 95% of draws | Nonpositive | At or below first five |
+| --- | ---: | ---: | ---: | ---: |
+| Uniform without replacement | +2.68 | −2.85 to +9.33 | 960/5,000 | 64/5,000 |
+| Consecutive from a random start, wrapping around | +2.66 | −4.36 to +11.27 | 1,279/5,000 | 242/5,000 |
+
+Both designs give every retained call on a date with n calls inclusion probability 5/n. Since the draws on two dates are independent, their expected type agreement equals the full-date agreement. Averaging over the same anchors and blocks preserves that expectation (+2.59 points). A single sample per date serves all pairs in each draw. These ranges describe subsampling variability on fixed dates. The block interval above answers a different question.
+
+Taking the last five gave −0.43 points. The first five (−3.50) were unusually low relative to scattered draws (1.28%), less so when keeping neighboring rows together (4.84%). The circular rule sometimes joins opposite ends of the list. Neither ordering nor adjacency establishes when a call occurred. The reviewer's additional lag bands used different anchors and blocks. We retained the original bands and made no inference about decay.
+
+A separate Codex implementation independently reproduced both ranges, all four counts and the last-five score.

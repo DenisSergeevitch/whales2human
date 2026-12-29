@@ -6,7 +6,9 @@ Two five-click codas drawn from dates 1–7 days apart had the same archived rhy
 
 [SeiOkami's #4939](https://github.com/DenisSergeevitch/whales2human/pull/4939) reported +12.73 points in Galápagos S03. Here we use [Hersh and colleagues' S02](../../SOURCES.md#s02-pacific-codas) catalogue types outside 1992–93 and compare both distances from common dates. The type assignment, dates and weighting all change. This comparison cannot say which change matters.
 
-Seven of nine blocks favored nearby dates. The 2014 Galápagos block contributed +17.19 points, while Tonga gave −5.43. Leaving out one block at a time kept the estimate positive (+0.77 to +3.60). Removing all five Galápagos blocks gave −0.23. Using only the first five calls per date gave −3.50. Early calls may come from one bout, so that last check changes both sample size and which bouts contribute.
+Seven of nine blocks favored nearby dates. The 2014 Galápagos block contributed +17.19 points, while Tonga gave −5.43. Leaving out one block at a time kept the estimate positive (+0.77 to +3.60). Removing all five Galápagos blocks gave −0.23. Using only the first five calls per date gave −3.50. Source order may cluster similar calls.
+
+In a [post hoc check following independent review](../../experiments/pac-lag/README.md#does-keeping-adjacent-rows-together-matter), 64 of 5,000 random samples of five calls per date gave a gap as low as the first five. Keeping five neighboring rows together with a random starting row raised that count to 242. The sampling rule affects how surprising the reversal looks. The file does not establish a sequence of bouts.
 
 [Replay and counts](../../experiments/pac-lag/README.md) · [Plan](../../experiments/pac-lag/plan.md)
 
