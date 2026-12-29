@@ -142,6 +142,8 @@ Added after [@siriusfreak](https://github.com/siriusfreak)'s recount. **Explorat
 
 So the result **cannot be separated from afternoon versus evening diving**. This does not show that time of day explains it.
 
+*Added 28 December 2026 by @sergey-nechaev ([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):* the clock is no longer uncertain. `TagOnTime` is [an hour early for seven tags](../../experiments/hour-early/README.md), 090b among them. With the hour added it puts 090a 1,450 s before 090b, as the duplicate codas do. The cue dives keep their hours. Non-cue dives lie +45.79 m above the baseline in their window (n = 29) and −155.84 m below it from 18 to 6 h (n = 16). With night from 17.5 h the cue-dive residual is +5.15 m and the word `inconclusive`. From 18 h it is −0.49 m and `refuted`, and with sw061b's dive at 18.48 h coded as day +3.64 m and `inconclusive`. So the reviewer was right that the 18:00 cutoff hinges on that dive. The later cutoffs, the frozen verdict and the sentence above stay.
+
 ## Post hoc: recovered coda ends
 
 This check was added after [@vezmenov](https://github.com/vezmenov)'s review on [#428](https://github.com/DenisSergeevitch/whales2human/pull/428). It is **post hoc**, not in the frozen plan, and not a verdict gate. The frozen rule above stays primary. Of the 14 S19A rows with an unknown end, 11 can be recovered. For those rows, the first n − 1 strictly positive values of `ICI1`–`ICI40` sum to the row's `Duration` within 1e−12 s. Rows 396 (54 clicks), 1637 and 1802 (too few positive gaps) stay unknown. Some recovered gaps are only microseconds long. This checks endpoint arithmetic, not which clicks belong to the coda.

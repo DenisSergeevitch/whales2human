@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-4594 · Single-click & coda-stacked dual-path IPI bridge to `T-2994`](coda-stack-ipi-bridge/README.md) (`@rskvazh`, [#4594](https://github.com/DenisSergeevitch/whales2human/pull/4594), follow-up to [T-2994](../theories/current/deep-callers.md) / [#2994](https://github.com/DenisSergeevitch/whales2human/pull/2994) and `T04` / [#4172](https://github.com/DenisSergeevitch/whales2human/pull/4172)) · [Report](../theories/current/single-click-ipi-bridge.md) · [v2 Plan](coda-stack-ipi-bridge/plan.md) · [v2 Check](coda-stack-ipi-bridge/check.py) · [v2 Results](coda-stack-ipi-bridge/results/t2994_summary.json) · [Post-hoc Audit](coda-stack-ipi-bridge/results/posthoc_summary.json) · [v1 Baseline](single-click-ipi-bridge/README.md) · [v1 Check](single-click-ipi-bridge/check.py). Instant stdlib verification (`python3 -I experiments/single-click-ipi-bridge/check.py && python3 -I experiments/coda-stack-ipi-bridge/check.py`): expect `CHECK PASS (0 mismatches)` on both; v1 `0/11`, frozen & edge-fixed v2 `0/23` `verified_dual` across `23` `PHR_B` calls in `8` files (`0/3` `level` + `0/1` `down` exchanges resolved, `0/23` dual noise hits; `19/23` `n_quiet >= 3`, `13/23` both-paths evaluated with `5/11` in `unopened_in_task`), and post-hoc pure interior echo cepstrum had median `2.03` vs `2.39` quiet null (`n = 17`, `9/17` paired signal > quiet, `18/23 <= 5.06` quiet max, `5/23` isolated calls exceeding `5.06` with `|Dcep - Ecep| <= 0.15 ms` and `<= 1` per exchange) despite `20/23 >= 15.8 dB` (`21/23 >= 15.77 dB`) valid echo SNR.
-
 [T-4515 · Strictly causal 6-channel S08 test of W01](../theories/current/s08-causal-6ch-w01.md) ([#4515](https://github.com/DenisSergeevitch/whales2human/pull/4515)) · [Plan](s08-causal-6ch-w01/plan.md) · [Replay](s08-causal-6ch-w01/README.md) · [Results](s08-causal-6ch-w01/results.txt). Run `python3 -I experiments/s08-causal-6ch-w01/recount.py` offline (`ALL CHECKS PASS`; `5` eligible trains in `Stratum A`, `0` in `Stratum B`, `0` matched peers, Gate 0 `UNDERPOWERED`).
 
 [T-4383 · Two Cabrera releases](paired-release-check/README.md) · [Plan](paired-release-check/plan.md). Run `python3 -I experiments/paired-release-check/check.py` with network access. Expect 6,147 FLAC fingerprint matches, no shared basenames and five flagged endpoint discrepancies.
@@ -11,6 +9,8 @@
 [T-4510 · Faint trains before beginnings at Virginia Canyons](second-recorder/README.md) · [#4510](https://github.com/DenisSergeevitch/whales2human/pull/4510) · [Plan](second-recorder/plan.md) · [Score](second-recorder/output.txt) · [Second count](second-recorder/recount.txt). `python3 experiments/second-recorder/score.py` expects 995 of 1,365 finds, a corrected share of 65.6% and the calibration failed at 21 of 150 with nothing planted. No vote.
 
 [T-4019 · Unknown-count coda repair](../theories/failed/coda-unknown-corruption.md) · [Frozen plan](coda-unknown-corruption/plan.md) · [Replay and exact counts](coda-unknown-corruption/README.md) · [Review plan](coda-unknown-corruption/review-plan.md) · [120-panel mechanism audit](coda-unknown-corruption/mechanism-report.md). The primary gate fails; compare oracle restrictions, five template banks and independent checks.
+
+[T-4594 · Single-click & coda-stacked dual-path IPI bridge to `T-2994`](coda-stack-ipi-bridge/README.md) (`@rskvazh`, [#4594](https://github.com/DenisSergeevitch/whales2human/pull/4594), follow-up to [T-2994](../theories/current/deep-callers.md) / [#2994](https://github.com/DenisSergeevitch/whales2human/pull/2994) and `T04` / [#4172](https://github.com/DenisSergeevitch/whales2human/pull/4172)) · [Report](../theories/current/single-click-ipi-bridge.md) · [v2 Plan](coda-stack-ipi-bridge/plan.md) · [v2 Check](coda-stack-ipi-bridge/check.py) · [v2 Results](coda-stack-ipi-bridge/results/t2994_summary.json) · [Post-hoc Audit](coda-stack-ipi-bridge/results/posthoc_summary.json) · [v1 Baseline](single-click-ipi-bridge/README.md) · [v1 Check](single-click-ipi-bridge/check.py). Instant stdlib verification (`python3 -I experiments/single-click-ipi-bridge/check.py && python3 -I experiments/coda-stack-ipi-bridge/check.py`): expect `CHECK PASS (0 mismatches)` on both; v1 `0/11`, frozen & edge-fixed v2 `0/23` `verified_dual` across `23` `PHR_B` calls in `8` files (`0/3` `level` + `0/1` `down` exchanges resolved, `0/23` dual noise hits; `19/23` `n_quiet >= 3`, `13/23` both-paths evaluated with `5/11` in `unopened_in_task`), and post-hoc pure interior echo cepstrum had median `2.03` vs `2.39` quiet null (`n = 17`, `9/17` paired signal > quiet, `18/23 <= 5.06` quiet max, `5/23` isolated calls exceeding `5.06` with `|Dcep - Ecep| <= 0.15 ms` and `<= 1` per exchange) despite `20/23 >= 15.8 dB` (`21/23 >= 15.77 dB`) valid echo SNR.
 
 [T-4252 · Long-window (`<= 300 s`) `< 3.74 ms` dual-path IPI on deep Pacific HARPs](long-window-maternal-ipi/README.md) (`@rskvazh`, [#4252](https://github.com/DenisSergeevitch/whales2human/pull/4252), follow-up to `T04` / [#4172](https://github.com/DenisSergeevitch/whales2human/pull/4172)) · [Report](../theories/current/long-window-maternal-ipi.md) · [Frozen plan](long-window-maternal-ipi/plan.md) · [Score](long-window-maternal-ipi/score.py) · [Independent check](long-window-maternal-ipi/check.py) · [Results](long-window-maternal-ipi/results/results.json). Instant stdlib replay on `127` blind `SPIPAN200` files (`66` untruncated tracks, `0` errors): expect `CHECK PASS (0 mismatches)`, `UNDERPOWERED` (`n_e_clear = 2`, `1/2` 4-half matched, `1/2` disagreed, `0` seabed shifts, `0/1` PR `#3794` at `h = 10 m`, `0/60` quiet noise; positive control `>= 3.74 ms`: `2/2` matched, `decoy = 0/2`).
 
@@ -1596,6 +1596,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-3540 · Role changes on the tempo roster](role-jump/README.md) · [Plan](role-jump/plan.md)
 
 [T-4014 · Timing on paired tags](earlier-tag/README.md) · [Result](../theories/failed/earlier-tag.md) · [#4014](https://github.com/DenisSergeevitch/whales2human/pull/4014). Test relative vibration on linked triples and bound the effect of choosing a different reference click per call. Python, S06 and S19A.
+[T-4544 · Discovery evidence cards](discovery-evidence-cards/README.md) · [Scope](discovery-evidence-cards/plan.md) · [#4544](https://github.com/DenisSergeevitch/whales2human/pull/4544). Review one claim, proposed grouping, caveat and next check per report. Export the cards and compare paired source flags.
+
 ## T-3412 · Dual-viewpoint sperm whale pulse spacing across two oceans (`S-MBARC-ONSLOW`, `S-MBARC-PS`, `S-MBARC-SOCAL`)
 
 [Discovery page](../discoveries/dual-viewpoint-ipi.md) · [Replay README](dual-viewpoint-ipi/README.md) · [Frozen plan](dual-viewpoint-ipi/plan.md) (`1728be289`) · [Wave 2 plan](dual-viewpoint-ipi/wave2/plan-wave2.md) (`f098f6032`) · [Wave 3 plan](dual-viewpoint-ipi/wave3/plan-wave3.md) (`f0a21c072`) · [Post-hoc audit](dual-viewpoint-ipi/posthoc.txt).
@@ -5651,6 +5653,7 @@ python3 -I experiments/export-runs/check.py "$S04" "$BIRTH"
 ## Body clocks
 
 [T02 result](../theories/failed/body-clocks.md) · [Plan](body-clocks/plan.md).
+[Check paired clocks and wearer overlap](../theories/failed/body-clocks.md#before-selecting-paired-motion) from the published tables before downloading sensors.
 Use Python 3.11+ (checked on 3.11.4), NumPy 2.3.5 and SciPy 1.16.3.
 Keep the source files in an external directory `D`. Get the two CSV
 files linked in [period change](../theories/failed/period-change.md#replay).
@@ -8118,6 +8121,8 @@ Expect 1,028 representatives and 312 anchored clips. Recovery should be **246/29
 Keep both arms of each comparison inside one recording window. Compare frozen pairs with rematching on the same tag clocks.
 
 ## Which recordings count
+
+[T-4545 · Check proposed recording splits](recording-split-check/README.md) · [Scope](recording-split-check/plan.md) · [#4545](https://github.com/DenisSergeevitch/whales2human/pull/4545). Screen training, discovery, tuning, testing and control roles against recorded uses, shared dates and wearer paths.
 
 The optional [encounter register](../tools/encounter-register.md) checks known overlaps and spent dates. Check the original records and open PRs for other views.
 
@@ -68518,4 +68523,20 @@ Expect `PRE-REGISTERED VERDICT RECOUNT: FAIL` and `ALL CHECKS PASS`. To regenera
 ```sh
 python3 experiments/pacific-overlap-lock/score.py --data-dir /path/to/s02_and_times --dom-dir /path/to/dom_and_worlds
 ```
+
+## Seven starting times that are an hour early
+
+[Result](hour-early/README.md) · [the programs that read them](hour-early/programs.csv) · [all lines that change](hour-early/changes.txt). `TagOnTime` in [S19A](../SOURCES.md#s19a-retagged-deployment), S82R and S58B is an hour early for 078a, 090b, 091a, 091b, 097a, 100a and 100b. [hour.py](hour-early/hour.py) runs a finished program as if they were right, without changing a file. `$D` holds `S19A/`, `S06/`, `S01/`, `S82R/Results.xlsx` and `S429C/clall.txt`. Needs NumPy, SciPy, pandas and openpyxl.
+
+```sh
+python3 -I experiments/hour-early/hour.py --help
+python3 -I experiments/hour-early/hour.py diff experiments/two_listeners.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S82R/Results.xlsx"
+bash experiments/hour-early/changes.sh "$D" > changes.txt
+cmp changes.txt experiments/hour-early/changes.txt
+python3 -I experiments/hour-early/beside.py "$D" count > beside.txt
+cmp beside.txt experiments/hour-early/beside.txt
+```
+
+`changes.sh` runs 17 programs twice, side by side, in about a minute. [beside.py](hour-early/beside.py) counts how often a second tagged whale goes down beside the wearer's codas on the way down ([rule and result](hour-early/README.md#the-usual-share)). Fixed seeds, no manual step.
+
 

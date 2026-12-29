@@ -1,0 +1,86 @@
+program,what it takes the time for,the hour
+experiments/joint-starts-by-stage/posthoc.py,finds the second tag of the day,numbers change
+experiments/labels-use/clock.py,second of each record at which the sun sets,numbers change
+experiments/offbeat.py,the same call on a second tag within 5 s,numbers change
+experiments/sleepers-face/sun.py,direction of the sun at each rest,numbers change
+experiments/two_listeners.py,"pairs of calls within 5 s, a list for inspection",numbers change
+experiments/identity_coda_turn_check.py,time of day of matched moments,numbers change
+experiments/identity_coda_turn.py,"time of day of matched moments, through unanswered_turn.py",numbers change
+experiments/identity_coda_turn_review.py,"time of day of matched moments, through unanswered_turn.py",numbers change
+experiments/playback-size/check.py,hours until 17:30,numbers change a little
+experiments/playback-size/plays.py,hours until 17:30,numbers change a little
+experiments/playback-size/review_check.py,hours until 17:30,numbers change a little
+experiments/recheck-named-hunt-pace/score.py,time of day as one input of a forecast,numbers change a little
+experiments/ship-noise-classifier/review_check.py,"tags of a day on one clock, from shared calls where there are three",numbers change a little
+experiments/dive_depth.py,"time of day of single dives, in one part without a vote",numbers change a little
+experiments/recheck-named-hunt-pace/check.py,"time of day as one input of a forecast, through score.py",numbers change a little
+experiments/unanswered_turn_latency.py,"time of day of matched moments, through unanswered_turn_check.py",numbers change a little
+experiments/playback-size/after.py,"hours until 17:30, through plays.py",numbers change a little
+experiments/one-date-out/check.py,cuts the calls of all tags of a day into conversations,"other random draws, not run again"
+experiments/one-date-out/less.py,cuts the calls of all tags of a day into conversations,"other random draws, not run again"
+experiments/caller-pause-resume/score.py,one coda credited to two wearers,corrected on its page
+experiments/caller-pause-resume/second_review_fixes.py,one coda credited to two wearers,corrected on its page
+experiments/caller_dive.py,the caller's dive after its call,corrected on its page
+experiments/caller_dive_recount.py,the caller's dive after its call,corrected on its page
+experiments/caller_dive_review.py,the caller's dive after its call,corrected on its page
+experiments/partner-coda-first-click/lib.py,time of day as one input of a forecast,corrected on its page
+experiments/partner-coda-first-click/posthoc.py,time of day as one input of a forecast,corrected on its page
+experiments/partner-coda-first-click/recount.py,time of day as one input of a forecast,corrected on its page
+experiments/third_voice_turn.py,time of day of matched moments,corrected on its page
+experiments/third_voice_turn_check.py,time of day of matched moments,corrected on its page
+experiments/third_voice_turn_corrected.py,time of day of matched moments,corrected on its page
+experiments/third_voice_turn_posthoc.py,time of day of matched moments,corrected on its page
+experiments/unanswered_turn.py,time of day of matched moments,corrected on its page
+experiments/unanswered_turn_check.py,time of day of matched moments,corrected on its page
+experiments/unanswered_turn_hour.py,time of day of matched moments,corrected on its page
+experiments/partner-coda-first-click/score.py,"time of day as one input of a forecast, through lib.py",corrected on its page
+experiments/partner-coda-first-click/diagnose.py,"time of day as one input of a forecast, through lib.py",corrected on its page
+experiments/date-weights/sensitivity.py,"offset of two tags, tried at whole hours too",allows for the hour
+experiments/dive-order/clocks.py,found the hour with photographs,allows for the hour
+experiments/dive-order/depth_check.py,found the hour with photographs,allows for the hour
+experiments/dive-order/two_cameras.py,found the hour with photographs,allows for the hour
+experiments/exchange-state/recount/attack2.py,says by how much the written time is off,allows for the hour
+experiments/moved-first/deaf_check.py,"offset of two tags, tried at whole hours too",allows for the hour
+experiments/own_tag_reply.py,"offset of two tags, tried at whole hours too",allows for the hour
+experiments/own_tag_reply_check.py,"offset of two tags, tried at whole hours too",allows for the hour
+experiments/ship_noise_vowel_audit.py,says by how much the written time is off,allows for the hour
+experiments/tagged-course/third/after.py,adds the hour,allows for the hour
+experiments/thirty/e2.py,says by how much the written time is off,allows for the hour
+experiments/course-sound/course_sound.py,"time of day of whales of different days, through course.py",allows for the hour
+experiments/calling-together/calling_together.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/cause-logged-listener/review.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/compass-audit/companions_check.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/compass-repair/companions.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/covered/around.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/day-pace/confirm.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/empty-draw/rational.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/lead-runs/sensors.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/nose-axis/heading.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/prefix-overlap/coverage_check.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/rest-clock-april/audit.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/runs/2026-12-20-spectral-selection/audit.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/runs/2026-12-20-spectral-selection/verify.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/tagged-course/course.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/vowel_match.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/vowel_match_check.py,offset of two tags,"no effect: both tags of a pair have the same error, or the offset comes from shared calls"
+experiments/coda_order.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/five-click-scaling.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/id-bandnull-pathwrong.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/id-masterpeak-pathlocal.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/id_offerlabels.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/id_sourceledger.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/id_sourcetime.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/noise_carry.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/noise_gaps.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/opening-vertical-speed.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/partner-step.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/pause-after-repeats.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/runs/2026-12-20-spectral-selection/source.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/small_caller_rise_posthoc.py,prints the difference of two tags beside the calls,no effect: checks or copies the time
+experiments/tail_views_posthoc.py,prints the difference of two tags beside the calls,no effect: checks or copies the time
+experiments/unfamiliar_blocks.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/vowel_move.py,"compares the time with the same time in S82R or S58B, or checks that it is there",no effect: checks or copies the time
+experiments/young_check.py,prints the difference of two tags beside the calls,no effect: checks or copies the time
+tools/no_answer.py,carries the column along,no effect: checks or copies the time
+experiments/coarticulation_depth_audit.py,compares the date with that of S06 and S81A,no effect: checks or copies the time
+experiments/march-trio-audio/paths.py,"seconds since the start of one tag, from two times of the same table",no effect: checks or copies the time
