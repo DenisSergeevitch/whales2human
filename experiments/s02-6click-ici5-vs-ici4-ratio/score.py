@@ -121,12 +121,15 @@ def evaluate_spec(rows, spec: str, seed: int) -> dict:
 def run_self_test():
     syn = []
     for d in range(8):
+        dt = f"2020-01-{d+1:02d}"
+        loc = f"L{d%6}"
         for i in range(10):
-            dt = f"2020-01-{d+1:02d}"
-            loc = f"L{d%6}"
             clan = "REG" if i % 2 == 0 else "SH"
-            syn.append({"date": dt, "loc": loc, "clan": clan, "icis": [0.10 + 0.02 * i, 0.15, 0.15, 0.15, 0.25 + 0.03 * i, 0.30]})
-    assert len(syn) == 80
+            for m in (3, 4, 5, 6, 7):
+                icis = [0.10 + 0.01 * i + 0.02 * k for k in range(m)]
+                syn.append({"date": dt, "loc": loc, "clan": clan, "icis": icis})
+    res = evaluate_spec(syn, "P1", 1)
+    assert res["units"] == 8 and res["mean_stat"] is not None
     print("SELF_TEST_PASS")
 
 def main():

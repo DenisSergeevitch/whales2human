@@ -6,7 +6,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 | What do you want to predict? | Read first |
 | --- | --- |
-| [T-4706 · Closing step ratio ln(ICI5 / ICI4) in 6-click Pacific codas (S02)](s02-6click-ici5-vs-ici4-ratio.md) | `S02` 7-clan `P1=0.2547` (`p=0.0001`, 130 dates); `G1`–`G4` replicate; Stage 3 descriptive |
+| [T-4706 · Closing step ratio ln(ICI5 / ICI4) in 6-click Pacific codas (S02)](s02-6click-ici5-vs-ici4-ratio.md) | `S02` `P1=0.2547` (`p=0.0001`, 130 units); `G1`–`G4` replicate; Stage 3 descriptive |
 | Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`) in `S299R`, does body acceleration (`odba_rms`) correlate with median inter-click interval (`ICI_med`) across deployment dates? | [T-4450 · Body acceleration (odba_rms) vs. median click interval (ICI_med) in pre-sonar S299R RC trains](s299r-rc-odba-vs-ici-med.md) |
 | Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`) in `S299R`, does click rate (`ClickN / duration`) correlate with `odba_rms` across deployment dates? | [T-4457 · Click rate (ClickN / duration) vs. body acceleration (odba_rms) in pre-sonar S299R RC trains](s299r-rc-click-rate-vs-odba.md) |
 | Across named-clan Pacific codas (`>= 4` clicks, complete `ICI1`–`ICI30` matching `nclicks`) in `S02`, does the opening interval's share `ICI1 / sum(ICIs)` correlate with total coda duration? | [T-4465 · Opening interval share (ICI1 / sum(ICIs)) vs. total coda duration in Pacific codas (S02)](s02-ici1-share-vs-duration.md) |
