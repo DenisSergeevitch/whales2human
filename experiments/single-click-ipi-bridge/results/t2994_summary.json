@@ -1,0 +1,30 @@
+{
+  "validation_status": "LIMITED_POWER",
+  "n_exchange_calls": 11,
+  "n_diag_calls": 1,
+  "n_verified_dual": 0,
+  "n_shifted_seabed": 0,
+  "n_disagreed_other": 0,
+  "n_direct_only_conf": 7,
+  "n_unclear": 4,
+  "n_bimodal_calls": 0,
+  "n_noise_tested": 75,
+  "n_noise_confident": 8,
+  "exchanges": {
+    "enc32_20200603_0558": {
+      "n_elig": 0,
+      "span_ms": null,
+      "verdict": "unresolved"
+    },
+    "enc33_20200607_2146": {
+      "n_elig": 0,
+      "span_ms": null,
+      "verdict": "unresolved"
+    },
+    "enc51_20240315_1517": {
+      "n_elig": 0,
+      "span_ms": null,
+      "verdict": "unresolved"
+    }
+  }
+}

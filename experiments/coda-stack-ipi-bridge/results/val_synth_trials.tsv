@@ -1,0 +1,481 @@
+cond	trial	z_h_m	h_bot_m	dt_ms	dt_nom1_ms	med_e_snr1_db	min_pair_e_snr_db	true_ipi1_ms	true_ipi2_ms	pair_feasible	status1	status2	est_ipi1_ms	est_ipi2_ms	err1_ms	err2_ms	seabed_shift1	d_jk_ok1	t3794_nom_excl1	ex_verdict
+single_clean	0	990.0	10.0	143.0	139.96	16.34	16.21	2.2319	2.2319	1	verified_dual	verified_dual	2.2400	2.2200	0.0081	0.0119	0	1	1	single_consistent
+single_clean	1	1163.0	10.0	155.0	157.81	14.29	9.11	6.2974	6.2974	1	direct_only_conf	direct_only_conf	6.3200	6.3000	0.0226	0.0026	0	1	1	unresolved
+single_clean	2	990.0	14.5	165.0	166.04	17.93	16.28	3.1536	3.1536	1	verified_dual	verified_dual	3.1400	3.1600	0.0136	0.0064	0	1	1	single_consistent
+single_clean	3	1163.0	14.5	226.0	224.81	12.65	12.32	2.7204	2.7204	1	direct_only_conf	direct_only_conf	2.7200	2.7000	0.0004	0.0204	0	1	1	unresolved
+single_clean	4	990.0	10.0	143.0	142.05	10.44	10.44	5.3847	5.3847	1	verified_dual	verified_dual	5.3600	5.3600	0.0247	0.0247	0	1	1	single_consistent
+single_clean	5	1163.0	10.0	155.0	155.77	13.99	9.63	3.4178	3.4178	0	direct_only_conf	direct_only_conf	3.4000	3.4600	0.0178	0.0422	0	1	1	unresolved
+single_clean	6	990.0	14.5	165.0	165.63	15.38	15.38	3.0778	3.0778	1	verified_dual	verified_dual	3.0800	3.0800	0.0022	0.0022	0	1	1	single_consistent
+single_clean	7	1163.0	14.5	226.0	223.18	21.25	19.37	2.215	2.215	1	verified_dual	verified_dual	2.2200	2.2200	0.0050	0.0050	0	1	1	single_consistent
+single_clean	8	990.0	10.0	143.0	142.74	18.52	14.39	3.6444	3.6444	1	verified_dual	verified_dual	3.6400	3.6400	0.0044	0.0044	0	1	1	single_consistent
+single_clean	9	1163.0	10.0	155.0	152.88	9.97	9.97	5.355	5.355	1	verified_dual	verified_dual	5.3600	5.3600	0.0050	0.0050	0	1	1	single_consistent
+single_clean	10	990.0	14.5	165.0	165.36	18.82	18.58	3.559	3.559	1	verified_dual	verified_dual	3.5600	3.5600	0.0010	0.0010	0	1	1	single_consistent
+single_clean	11	1163.0	14.5	226.0	225.63	11.68	10.32	4.8852	4.8852	1	direct_only_conf	direct_only_conf	4.8800	4.9000	0.0052	0.0148	0	1	1	unresolved
+single_clean	12	990.0	10.0	143.0	142.8	14.19	12.40	4.565	4.565	1	verified_dual	direct_only_conf	4.5600	4.5600	0.0050	0.0050	0	1	1	unresolved
+single_clean	13	1163.0	10.0	155.0	156.05	20.52	18.82	2.5563	2.5563	1	verified_dual	verified_dual	2.5600	2.5400	0.0037	0.0163	0	1	1	single_consistent
+single_clean	14	990.0	14.5	165.0	161.66	14.31	9.62	5.4988	5.4988	1	verified_dual	direct_only_conf	5.5000	5.5000	0.0012	0.0012	0	1	1	unresolved
+single_clean	15	1163.0	14.5	226.0	224.27	13.07	13.07	6.2719	6.2719	1	verified_dual	direct_only_conf	6.2800	6.2800	0.0081	0.0081	0	1	1	unresolved
+single_clean	16	990.0	10.0	143.0	140.7	11.48	11.48	2.2997	2.2997	1	direct_only_conf	direct_only_conf	2.3000	2.3000	0.0003	0.0003	0	1	1	unresolved
+single_clean	17	1163.0	10.0	155.0	157.69	21.00	18.55	4.8809	4.8809	1	verified_dual	verified_dual	4.8800	4.8800	0.0009	0.0009	0	1	1	single_consistent
+single_clean	18	990.0	14.5	165.0	161.54	12.74	10.23	4.7629	4.7629	1	verified_dual	verified_dual	4.7600	4.7600	0.0029	0.0029	0	1	1	single_consistent
+single_clean	19	1163.0	14.5	226.0	227.96	17.09	15.33	6.2581	6.2581	1	direct_only_conf	direct_only_conf	6.2600	6.2600	0.0019	0.0019	0	1	1	unresolved
+single_clean	20	990.0	10.0	143.0	141.17	13.13	13.13	6.5217	6.5217	1	verified_dual	direct_only_conf	6.5000	6.5200	0.0217	0.0017	0	1	1	unresolved
+single_clean	21	1163.0	10.0	155.0	153.44	15.90	14.54	4.2024	4.2024	1	verified_dual	verified_dual	4.2000	4.2000	0.0024	0.0024	0	1	1	single_consistent
+single_clean	22	990.0	14.5	165.0	166.19	9.38	9.38	7.3993	7.3993	1	direct_only_conf	direct_only_conf	7.4000	7.3800	0.0007	0.0193	0	1	1	unresolved
+single_clean	23	1163.0	14.5	226.0	223.83	22.43	19.00	6.6307	6.6307	1	verified_dual	verified_dual	6.6200	6.6200	0.0107	0.0107	0	1	1	single_consistent
+single_clean	24	990.0	10.0	143.0	143.89	18.02	18.02	4.3427	4.3427	1	verified_dual	verified_dual	4.3400	4.3400	0.0027	0.0027	0	1	1	single_consistent
+single_clean	25	1163.0	10.0	155.0	151.86	10.34	9.90	2.3238	2.3238	1	direct_only_conf	direct_only_conf	2.3000	2.3400	0.0238	0.0162	0	1	0	unresolved
+single_clean	26	990.0	14.5	165.0	165.1	16.01	15.03	3.3052	3.3052	1	verified_dual	direct_only_conf	3.3200	3.3000	0.0148	0.0052	0	1	1	unresolved
+single_clean	27	1163.0	14.5	226.0	225.72	16.48	16.48	2.3968	2.3968	1	verified_dual	verified_dual	2.4000	2.4000	0.0032	0.0032	0	1	1	single_consistent
+single_clean	28	990.0	10.0	143.0	142.31	13.04	13.04	3.8091	3.8091	1	verified_dual	verified_dual	3.8200	3.8200	0.0109	0.0109	0	1	1	single_consistent
+single_clean	29	1163.0	10.0	155.0	157.59	10.17	10.17	3.0824	3.0824	0	direct_only_conf	direct_only_conf	3.0600	3.1200	0.0224	0.0376	0	1	1	unresolved
+single_clean	30	990.0	14.5	165.0	166.16	14.21	14.21	3.3117	3.3117	1	verified_dual	verified_dual	3.3200	3.3200	0.0083	0.0083	0	1	1	single_consistent
+single_clean	31	1163.0	14.5	226.0	222.62	10.48	10.48	2.7387	2.7387	1	direct_only_conf	verified_dual	2.7000	2.7400	0.0387	0.0013	0	1	1	unresolved
+single_clean	32	990.0	10.0	143.0	144.18	13.35	13.35	5.929	5.929	1	direct_only_conf	verified_dual	5.9200	5.9200	0.0090	0.0090	0	1	1	unresolved
+single_clean	33	1163.0	10.0	155.0	157.8	22.91	15.61	6.2708	6.2708	1	verified_dual	verified_dual	6.2600	6.2800	0.0108	0.0092	0	1	1	single_consistent
+single_clean	34	990.0	14.5	165.0	165.43	9.97	9.97	7.22	7.22	1	direct_only_conf	direct_only_conf	7.2200	7.2000	0.0000	0.0200	0	1	1	unresolved
+single_clean	35	1163.0	14.5	226.0	225.57	18.99	13.33	6.4465	6.4465	1	verified_dual	verified_dual	6.4600	6.4400	0.0135	0.0065	0	1	1	single_consistent
+single_clean	36	990.0	10.0	143.0	145.0	12.63	11.01	2.7377	2.7377	1	verified_dual	direct_only_conf	2.7400	2.7400	0.0023	0.0023	0	1	1	unresolved
+single_clean	37	1163.0	10.0	155.0	157.41	12.50	9.92	5.4977	5.4977	1	verified_dual	direct_only_conf	5.5200	5.4800	0.0223	0.0177	0	1	1	unresolved
+single_clean	38	990.0	14.5	165.0	163.95	9.36	9.36	6.8256	6.8256	1	direct_only_conf	direct_only_conf	6.8400	6.8000	0.0144	0.0256	0	1	1	unresolved
+single_clean	39	1163.0	14.5	226.0	228.81	14.01	13.21	3.6109	3.6109	1	verified_dual	direct_only_conf	3.6000	3.6000	0.0109	0.0109	0	1	1	unresolved
+single_pulse_seabed	0	990.0	10.0	143.0	139.65	19.41				0	shifted_seabed		2.7200				1	1	0	
+single_pulse_seabed	1	1163.0	10.0	155.0	153.09	19.88				0	shifted_seabed		2.5200				1	1	0	
+single_pulse_seabed	2	990.0	14.5	165.0	163.34	12.21				0	shifted_seabed		5.7000				1	1	1	
+single_pulse_seabed	3	1163.0	14.5	226.0	228.3	12.90				0	shifted_seabed		3.6200				1	1	0	
+single_pulse_seabed	4	990.0	10.0	143.0	144.36	12.81				0	unclear						0	0	1	
+single_pulse_seabed	5	1163.0	10.0	155.0	154.93	14.56				0	direct_only_conf		5.5200				0	1	0	
+single_pulse_seabed	6	990.0	14.5	165.0	163.02	11.76				0	direct_only_conf		4.9400				0	1	0	
+single_pulse_seabed	7	1163.0	14.5	226.0	225.86	19.46				0	shifted_seabed		3.0800				1	1	0	
+single_pulse_seabed	8	990.0	10.0	143.0	146.43	11.80				0	direct_only_conf		6.4600				0	1	1	
+single_pulse_seabed	9	1163.0	10.0	155.0	153.65	12.69				0	shifted_seabed		4.4000				1	1	0	
+single_pulse_seabed	10	990.0	14.5	165.0	168.24	16.77				0	shifted_seabed		6.9600				1	1	1	
+single_pulse_seabed	11	1163.0	14.5	226.0	222.62	16.03				0	shifted_seabed		5.3800				1	1	0	
+single_pulse_seabed	12	990.0	10.0	143.0	145.52	10.42				0	unclear						0	0	1	
+single_pulse_seabed	13	1163.0	10.0	155.0	153.28	21.46				0	shifted_seabed		4.4600				1	1	0	
+single_pulse_seabed	14	990.0	14.5	165.0	162.72	19.93				0	shifted_seabed		4.6400				1	1	0	
+single_pulse_seabed	15	1163.0	14.5	226.0	226.07	9.74				0	direct_only_conf		3.8800				0	1	1	
+single_pulse_seabed	16	990.0	10.0	143.0	141.36	11.10				0	direct_only_conf		2.8400				0	1	1	
+single_pulse_seabed	17	1163.0	10.0	155.0	152.45	18.81				0	shifted_seabed		5.1200				1	1	0	
+single_pulse_seabed	18	990.0	14.5	165.0	164.7	17.86				0	shifted_seabed		4.1200				1	1	0	
+single_pulse_seabed	19	1163.0	14.5	226.0	222.92	11.65				0	direct_only_conf		2.6400				0	1	0	
+single_pulse_seabed	20	990.0	10.0	143.0	145.15	18.15				0	shifted_seabed		6.5200				1	1	0	
+single_pulse_seabed	21	1163.0	10.0	155.0	153.73	10.63				0	direct_only_conf		3.2800				0	1	1	
+single_pulse_seabed	22	990.0	14.5	165.0	163.98	14.87				0	shifted_seabed		6.5200				1	1	1	
+single_pulse_seabed	23	1163.0	14.5	226.0	228.25	21.81				0	shifted_seabed		2.6400				1	1	0	
+single_pulse_seabed	24	990.0	10.0	143.0	143.1	20.54				0	shifted_seabed		5.3200				1	1	0	
+single_pulse_seabed	25	1163.0	10.0	155.0	154.83	10.69				0	direct_only_conf		5.6200				0	1	1	
+single_pulse_seabed	26	990.0	14.5	165.0	162.44	16.95				0	shifted_seabed		4.1600				1	1	0	
+single_pulse_seabed	27	1163.0	14.5	226.0	226.41	14.52				0	shifted_seabed		6.3800				1	1	1	
+single_pulse_seabed	28	990.0	10.0	143.0	144.27	19.74				0	shifted_seabed		4.5600				1	1	0	
+single_pulse_seabed	29	1163.0	10.0	155.0	152.31	15.29				0	shifted_seabed		4.4000				1	1	0	
+single_pulse_seabed	30	990.0	14.5	165.0	161.94	16.36				0	shifted_seabed		3.8400				1	1	0	
+single_pulse_seabed	31	1163.0	14.5	226.0	225.12	13.22				0	shifted_seabed		6.5200				1	1	1	
+single_pulse_seabed	32	990.0	10.0	143.0	142.64	17.63				0	shifted_seabed		3.6200				1	1	0	
+single_pulse_seabed	33	1163.0	10.0	155.0	154.82	11.72				0	direct_only_conf		4.7200				0	1	1	
+single_pulse_seabed	34	990.0	14.5	165.0	161.57	16.31				0	unclear						0	0	0	
+single_pulse_seabed	35	1163.0	14.5	226.0	223.25	14.14				0	shifted_seabed		3.1200				1	1	1	
+single_pulse_seabed	36	990.0	10.0	143.0	144.87	11.84				0	direct_only_conf		2.5600				0	1	0	
+single_pulse_seabed	37	1163.0	10.0	155.0	155.86	16.93				0	shifted_seabed		3.7400				1	1	0	
+single_pulse_seabed	38	990.0	14.5	165.0	164.09	10.65				0	direct_only_conf		2.8800				0	1	1	
+single_pulse_seabed	39	1163.0	14.5	226.0	226.18	16.62				0	unclear						0	0	0	
+large_lag_seabed	0	990.0	14.5	226.0	225.33	15.86				0	shifted_seabed		6.1800				1	1	1	
+large_lag_seabed	1	1163.0	14.5	305.0	302.56	11.62				0	direct_only_conf		5.8200				0	1	1	
+large_lag_seabed	2	990.0	14.5	226.0	224.16	13.52				0	direct_only_conf		5.5400				0	1	1	
+large_lag_seabed	3	1163.0	14.5	305.0	302.01	12.37				0	direct_only_conf		6.1000				0	1	1	
+large_lag_seabed	4	990.0	14.5	226.0	225.79	14.97				0	direct_only_conf		5.5800				0	1	1	
+large_lag_seabed	5	1163.0	14.5	305.0	305.72	9.98				0	direct_only_conf		6.0800				0	1	1	
+large_lag_seabed	6	990.0	14.5	226.0	223.11	14.58				0	shifted_seabed		5.7000				1	1	1	
+large_lag_seabed	7	1163.0	14.5	305.0	304.27	12.43				0	direct_only_conf		5.9600				0	1	1	
+large_lag_seabed	8	990.0	14.5	226.0	225.43	13.70				0	shifted_seabed		6.2800				1	1	1	
+large_lag_seabed	9	1163.0	14.5	305.0	305.75	11.65				0	direct_only_conf		5.9600				0	1	1	
+large_lag_seabed	10	990.0	14.5	226.0	223.55	12.54				0	direct_only_conf		5.6200				0	1	1	
+large_lag_seabed	11	1163.0	14.5	305.0	304.05	16.36				0	shifted_seabed		6.2600				1	1	1	
+large_lag_seabed	12	990.0	14.5	226.0	226.75	14.78				0	direct_only_conf		5.5800				0	1	1	
+large_lag_seabed	13	1163.0	14.5	305.0	308.31	16.92				0	shifted_seabed		6.2600				1	1	1	
+large_lag_seabed	14	990.0	14.5	226.0	227.6	13.25				0	direct_only_conf		5.8000				0	1	1	
+large_lag_seabed	15	1163.0	14.5	305.0	306.59	11.76				0	direct_only_conf		5.6000				0	1	1	
+large_lag_seabed	16	990.0	14.5	226.0	228.16	11.86				0	shifted_seabed		6.0200				1	1	1	
+large_lag_seabed	17	1163.0	14.5	305.0	302.68	13.60				0	shifted_seabed		5.4600				1	1	0	
+large_lag_seabed	18	990.0	14.5	226.0	224.22	10.01				0	shifted_seabed		6.0800				1	1	1	
+large_lag_seabed	19	1163.0	14.5	305.0	304.73	13.09				0	direct_only_conf		6.0600				0	1	1	
+large_lag_seabed	20	990.0	14.5	226.0	226.0	18.68				0	shifted_seabed		6.2200				1	1	1	
+large_lag_seabed	21	1163.0	14.5	305.0	307.79	19.50				0	shifted_seabed		5.4600				1	1	1	
+large_lag_seabed	22	990.0	14.5	226.0	228.86	13.51				0	shifted_seabed		6.1800				1	1	1	
+large_lag_seabed	23	1163.0	14.5	305.0	307.12	17.23				0	shifted_seabed		5.4400				1	1	1	
+large_lag_seabed	24	990.0	14.5	226.0	222.97	15.91				0	shifted_seabed		6.1000				1	1	1	
+large_lag_seabed	25	1163.0	14.5	305.0	304.18	23.41				0	shifted_seabed		6.3200				1	1	1	
+large_lag_seabed	26	990.0	14.5	226.0	224.86	15.64				0	direct_only_conf		5.8600				0	1	1	
+large_lag_seabed	27	1163.0	14.5	305.0	307.18	21.57				0	shifted_seabed		6.2800				1	1	1	
+large_lag_seabed	28	990.0	14.5	226.0	228.12	13.31				0	direct_only_conf		5.9800				0	1	1	
+large_lag_seabed	29	1163.0	14.5	305.0	303.97	9.60				0	direct_only_conf		6.0200				0	1	1	
+large_lag_seabed	30	990.0	14.5	226.0	223.92	12.45				0	direct_only_conf		6.0400				0	1	1	
+large_lag_seabed	31	1163.0	14.5	305.0	306.97	13.27				0	direct_only_conf		5.7400				0	1	1	
+large_lag_seabed	32	990.0	14.5	226.0	226.21	23.55				0	shifted_seabed		5.6200				1	1	1	
+large_lag_seabed	33	1163.0	14.5	305.0	302.78	11.84				0	direct_only_conf		5.7400				0	1	1	
+large_lag_seabed	34	990.0	14.5	226.0	227.11	16.81				0	shifted_seabed		6.2400				1	1	1	
+large_lag_seabed	35	1163.0	14.5	305.0	306.07	14.29				0	shifted_seabed		6.4600				1	1	1	
+large_lag_seabed	36	990.0	14.5	226.0	229.17	17.66				0	shifted_seabed		6.2000				1	1	1	
+large_lag_seabed	37	1163.0	14.5	305.0	302.65	17.54				0	shifted_seabed		6.3000				1	1	1	
+large_lag_seabed	38	990.0	14.5	226.0	226.44	20.09				0	shifted_seabed		6.2800				1	1	1	
+large_lag_seabed	39	1163.0	14.5	305.0	303.36	11.05				0	direct_only_conf		6.2400				0	1	1	
+single_moving_bottom	0	990.0	14.5	143.0	145.4	15.06				0	direct_only_conf		6.1200				0	1	0	
+single_moving_bottom	1	1163.0	14.5	155.0	155.94	14.26				0	unclear						0	0	0	
+single_moving_bottom	2	990.0	14.5	165.0	164.58	16.04				0	shifted_seabed		3.7200				1	1	0	
+single_moving_bottom	3	1163.0	14.5	226.0	222.87	13.19				0	shifted_seabed		3.9600				1	1	0	
+single_moving_bottom	4	990.0	14.5	143.0	143.21	13.77				0	direct_only_conf		3.0200				0	1	0	
+single_moving_bottom	5	1163.0	14.5	155.0	155.3	13.62				0	shifted_seabed		3.6400				1	1	0	
+single_moving_bottom	6	990.0	14.5	165.0	167.17	15.88				0	shifted_seabed		4.8600				1	1	0	
+single_moving_bottom	7	1163.0	14.5	226.0	225.05	15.24				0	shifted_seabed		4.1200				1	1	0	
+single_moving_bottom	8	990.0	14.5	143.0	141.3	11.85				0	direct_only_conf		5.3600				0	1	1	
+single_moving_bottom	9	1163.0	14.5	155.0	155.28	11.17				0	direct_only_conf		5.8800				0	1	1	
+single_moving_bottom	10	990.0	14.5	165.0	166.7	19.11				0	shifted_seabed		6.5600				1	1	1	
+single_moving_bottom	11	1163.0	14.5	226.0	223.78	12.01				0	unclear						0	0	1	
+single_moving_bottom	12	990.0	14.5	143.0	144.33	13.88				0	shifted_seabed		2.6800				1	1	0	
+single_moving_bottom	13	1163.0	14.5	155.0	155.81	17.84				0	shifted_seabed		4.9200				1	1	0	
+single_moving_bottom	14	990.0	14.5	165.0	163.81	16.07				0	shifted_seabed		2.8000				1	1	0	
+single_moving_bottom	15	1163.0	14.5	226.0	222.64	11.83				0	direct_only_conf		4.3200				0	1	0	
+single_moving_bottom	16	990.0	14.5	143.0	144.61	20.06				0	shifted_seabed		5.5000				1	1	0	
+single_moving_bottom	17	1163.0	14.5	155.0	155.18	15.24				0	shifted_seabed		3.7000				1	1	0	
+single_moving_bottom	18	990.0	14.5	165.0	166.93	21.99				0	shifted_seabed		6.1600				1	1	0	
+single_moving_bottom	19	1163.0	14.5	226.0	228.94	19.40				0	shifted_seabed		5.3800				1	1	0	
+single_moving_bottom	20	990.0	14.5	143.0	144.42	11.25				0	direct_only_conf		6.6200				0	1	1	
+single_moving_bottom	21	1163.0	14.5	155.0	154.62	13.08				0	direct_only_conf		2.4400				0	1	0	
+single_moving_bottom	22	990.0	14.5	165.0	167.51	12.73				0	direct_only_conf		2.4800				0	1	0	
+single_moving_bottom	23	1163.0	14.5	226.0	223.39	18.43				0	unclear		3.1400				0	1	0	
+single_moving_bottom	24	990.0	14.5	143.0	140.24	22.31				0	shifted_seabed		5.5000				1	1	0	
+single_moving_bottom	25	1163.0	14.5	155.0	155.82	17.51				0	shifted_seabed		6.1200				1	1	0	
+single_moving_bottom	26	990.0	14.5	165.0	167.08	11.24				0	direct_only_conf		3.1800				0	1	1	
+single_moving_bottom	27	1163.0	14.5	226.0	225.5	21.22				0	shifted_seabed		2.8000				1	1	0	
+single_moving_bottom	28	990.0	14.5	143.0	144.56	15.83				0	shifted_seabed		4.9400				1	1	0	
+single_moving_bottom	29	1163.0	14.5	155.0	156.08	12.88				0	direct_only_conf		3.7200				0	1	1	
+single_moving_bottom	30	990.0	14.5	165.0	163.17	21.22				0	shifted_seabed		4.7200				1	1	0	
+single_moving_bottom	31	1163.0	14.5	226.0	225.22	24.29				0	shifted_seabed		5.2200				1	1	0	
+single_moving_bottom	32	990.0	14.5	143.0	144.43	16.97				0	shifted_seabed		5.5800				1	1	0	
+single_moving_bottom	33	1163.0	14.5	155.0	153.29	23.64				0	shifted_seabed		2.8000				1	1	0	
+single_moving_bottom	34	990.0	14.5	165.0	166.66	16.53				0	shifted_seabed		3.9800				1	1	0	
+single_moving_bottom	35	1163.0	14.5	226.0	229.17	23.99				0	shifted_seabed		4.1800				1	1	0	
+single_moving_bottom	36	990.0	14.5	143.0	144.12	12.37				0	shifted_seabed		6.8000				1	1	1	
+single_moving_bottom	37	1163.0	14.5	155.0	154.86	18.62				0	shifted_seabed		4.4600				1	1	0	
+single_moving_bottom	38	990.0	14.5	165.0	162.15	12.64				0	direct_only_conf		6.0800				0	1	1	
+single_moving_bottom	39	1163.0	14.5	226.0	229.38	14.09				0	direct_only_conf		4.5600				0	1	0	
+offaxis_weak_p1	0	990.0	10.0	143.0	139.76	21.53		4.6141		0	verified_dual		4.6200		0.0059		0	1	1	
+offaxis_weak_p1	1	1163.0	10.0	155.0	156.94	18.07		5.7025		0	direct_only_conf		5.7600		0.0575		0	1	1	
+offaxis_weak_p1	2	990.0	14.5	165.0	161.6	12.73		3.0469		0	unclear		3.0200		0.0269		0	1	1	
+offaxis_weak_p1	3	1163.0	14.5	226.0	222.93	17.77		2.9706		0	direct_only_conf		2.9600		0.0106		0	1	1	
+offaxis_weak_p1	4	990.0	10.0	143.0	145.03	26.20		5.6482		0	verified_dual		5.6400		0.0082		0	1	1	
+offaxis_weak_p1	5	1163.0	10.0	155.0	154.85	21.24		5.4790		0	direct_only_conf		5.4800		0.0010		0	1	1	
+offaxis_weak_p1	6	990.0	14.5	165.0	165.25	23.49		6.7935		0	direct_only_conf		6.8000		0.0065		0	1	1	
+offaxis_weak_p1	7	1163.0	14.5	226.0	222.95	24.49		3.4542		0	verified_dual		3.4400		0.0142		0	1	1	
+offaxis_weak_p1	8	990.0	10.0	143.0	143.34	18.67		4.9913		0	direct_only_conf		4.9800		0.0113		0	1	1	
+offaxis_weak_p1	9	1163.0	10.0	155.0	155.13	23.47		6.8448		0	verified_dual		6.8400		0.0048		0	1	1	
+offaxis_weak_p1	10	990.0	14.5	165.0	166.91	19.70		3.9853		0	direct_only_conf		3.9600		0.0253		0	1	1	
+offaxis_weak_p1	11	1163.0	14.5	226.0	224.05	21.33		3.4031		0	verified_dual		3.3600		0.0431		0	1	1	
+offaxis_weak_p1	12	990.0	10.0	143.0	141.03	15.99		6.1579		0	direct_only_conf		6.1800		0.0221		0	1	1	
+offaxis_weak_p1	13	1163.0	10.0	155.0	157.14	15.35		2.5978		0	unclear		2.6200		0.0222		0	0	1	
+offaxis_weak_p1	14	990.0	14.5	165.0	164.06	17.37		2.9213		0	direct_only_conf		2.9200		0.0013		0	1	1	
+offaxis_weak_p1	15	1163.0	14.5	226.0	225.62	19.43		4.5573		0	verified_dual		4.5600		0.0027		0	1	1	
+offaxis_weak_p1	16	990.0	10.0	143.0	141.15	23.83		3.1222		0	direct_only_conf		3.1400		0.0178		0	1	1	
+offaxis_weak_p1	17	1163.0	10.0	155.0	156.44	18.88		7.0302		0	unclear		7.0400		0.0098		0	1	1	
+offaxis_weak_p1	18	990.0	14.5	165.0	161.75	23.86		5.5912		0	verified_dual		5.6000		0.0088		0	1	1	
+offaxis_weak_p1	19	1163.0	14.5	226.0	225.12	22.83		3.0347		0	verified_dual		3.0400		0.0053		0	1	1	
+offaxis_weak_p1	20	990.0	10.0	143.0	141.08	18.51		2.6164		0	unclear						0	0	1	
+offaxis_weak_p1	21	1163.0	10.0	155.0	155.3	14.42		6.6366		0	unclear		6.6800		0.0434		0	0	1	
+offaxis_weak_p1	22	990.0	14.5	165.0	166.62	22.57		3.3355		0	unclear						0	0	1	
+offaxis_weak_p1	23	1163.0	14.5	226.0	226.16	26.54		3.9626		0	verified_dual		3.9800		0.0174		0	1	1	
+offaxis_weak_p1	24	990.0	10.0	143.0	143.55	16.28		5.5025		0	unclear		5.5600		0.0575		0	1	1	
+offaxis_weak_p1	25	1163.0	10.0	155.0	158.46	21.97		7.3620		0	direct_only_conf		7.3400		0.0220		0	1	1	
+offaxis_weak_p1	26	990.0	14.5	165.0	165.63	22.18		2.7211		0	verified_dual		2.7400		0.0189		0	1	1	
+offaxis_weak_p1	27	1163.0	14.5	226.0	228.37	20.67		7.0815		0	direct_only_conf		7.0600		0.0215		0	1	1	
+offaxis_weak_p1	28	990.0	10.0	143.0	140.68	23.49		6.2632		0	direct_only_conf		6.2800		0.0168		0	1	1	
+offaxis_weak_p1	29	1163.0	10.0	155.0	151.82	23.85		6.5461		0	unclear						0	0	1	
+offaxis_weak_p1	30	990.0	14.5	165.0	164.6	20.75		2.6013		0	unclear						0	0	1	
+offaxis_weak_p1	31	1163.0	14.5	226.0	223.62	14.81		6.0763		0	direct_only_conf		6.1000		0.0237		0	1	1	
+offaxis_weak_p1	32	990.0	10.0	143.0	143.97	23.62		4.0774		0	verified_dual		4.0600		0.0174		0	1	1	
+offaxis_weak_p1	33	1163.0	10.0	155.0	157.8	24.52		2.2903		0	verified_dual		2.3000		0.0097		0	1	1	
+offaxis_weak_p1	34	990.0	14.5	165.0	165.93	14.70		6.1058		0	direct_only_conf		6.1000		0.0058		0	1	1	
+offaxis_weak_p1	35	1163.0	14.5	226.0	228.45	18.58		3.0632		0	direct_only_conf		3.0600		0.0032		0	1	1	
+offaxis_weak_p1	36	990.0	10.0	143.0	142.83	16.74		5.8507		0	unclear		5.8800		0.0293		0	0	1	
+offaxis_weak_p1	37	1163.0	10.0	155.0	155.46	22.28		3.6007		0	unclear		3.6200		0.0193		0	1	1	
+offaxis_weak_p1	38	990.0	14.5	165.0	166.36	21.31		5.2904		0	direct_only_conf		5.3000		0.0096		0	1	1	
+offaxis_weak_p1	39	1163.0	14.5	226.0	223.25	25.19		3.1237		0	verified_dual		3.1000		0.0237		0	1	1	
+real_ipi_plus_seabed	0	990.0	10.0	143.0	146.09	16.50		5.9380		0	unclear		5.9400		0.0020		0	1	1	
+real_ipi_plus_seabed	1	1163.0	10.0	155.0	155.92	17.95		5.5740		0	verified_dual		5.5600		0.0140		0	1	1	
+real_ipi_plus_seabed	2	990.0	14.5	165.0	163.0	10.27		5.1743		0	verified_dual		5.1800		0.0057		0	1	1	
+real_ipi_plus_seabed	3	1163.0	14.5	226.0	225.36	10.12		6.4059		0	verified_dual		6.4000		0.0059		0	1	1	
+real_ipi_plus_seabed	4	990.0	10.0	143.0	146.44	13.54		6.9522		0	direct_only_conf		6.9400		0.0122		0	1	1	
+real_ipi_plus_seabed	5	1163.0	10.0	155.0	152.68	14.94		4.4569		0	unclear		4.4400		0.0169		0	1	1	
+real_ipi_plus_seabed	6	990.0	14.5	165.0	166.03	18.47		4.6912		0	verified_dual		4.6800		0.0112		0	1	1	
+real_ipi_plus_seabed	7	1163.0	14.5	226.0	225.61	20.55		4.9095		0	verified_dual		4.9200		0.0105		0	1	1	
+real_ipi_plus_seabed	8	990.0	10.0	143.0	141.74	10.30		7.2100		0	unclear		7.2200		0.0100		0	1	1	
+real_ipi_plus_seabed	9	1163.0	10.0	155.0	155.07	11.47		5.8819		0	direct_only_conf		5.9000		0.0181		0	1	1	
+real_ipi_plus_seabed	10	990.0	14.5	165.0	162.5	9.96		7.4409		0	unclear		7.4400		0.0009		0	1	1	
+real_ipi_plus_seabed	11	1163.0	14.5	226.0	226.49	16.23		5.4666		0	direct_only_conf		5.4600		0.0066		0	1	1	
+real_ipi_plus_seabed	12	990.0	10.0	143.0	144.26	15.81		7.0769		0	verified_dual		7.1000		0.0231		0	1	1	
+real_ipi_plus_seabed	13	1163.0	10.0	155.0	157.54	22.66		2.9186		0	verified_dual		2.9200		0.0014		0	1	1	
+real_ipi_plus_seabed	14	990.0	14.5	165.0	162.98	12.19		4.8135		0	verified_dual		4.8000		0.0135		0	1	1	
+real_ipi_plus_seabed	15	1163.0	14.5	226.0	223.45	12.50		4.0740		0	verified_dual		4.0800		0.0060		0	1	1	
+real_ipi_plus_seabed	16	990.0	10.0	143.0	141.95	14.70		6.0273		0	unclear		3.0000		3.0273		0	0	1	
+real_ipi_plus_seabed	17	1163.0	10.0	155.0	157.01	21.22		4.0894		0	direct_only_conf		4.0800		0.0094		0	1	1	
+real_ipi_plus_seabed	18	990.0	14.5	165.0	165.21	13.36		5.1192		0	verified_dual		5.1200		0.0008		0	1	1	
+real_ipi_plus_seabed	19	1163.0	14.5	226.0	228.89	12.46		6.1668		0	direct_only_conf		6.1800		0.0132		0	1	1	
+real_ipi_plus_seabed	20	990.0	10.0	143.0	145.06	10.99		2.2884		0	direct_only_conf		2.3000		0.0116		0	1	1	
+real_ipi_plus_seabed	21	1163.0	10.0	155.0	151.74	15.69		4.0151		0	verified_dual		4.0200		0.0049		0	1	1	
+real_ipi_plus_seabed	22	990.0	14.5	165.0	162.5	21.31		5.9521		0	unclear		5.9400		0.0121		0	1	1	
+real_ipi_plus_seabed	23	1163.0	14.5	226.0	224.85	16.59		7.2215		0	verified_dual		7.2200		0.0015		0	1	1	
+real_ipi_plus_seabed	24	990.0	10.0	143.0	139.75	16.84		3.8602		0	verified_dual		3.8600		0.0002		0	1	1	
+real_ipi_plus_seabed	25	1163.0	10.0	155.0	152.16	14.67		5.0507		0	unclear		5.0400		0.0107		0	1	1	
+real_ipi_plus_seabed	26	990.0	14.5	165.0	167.13	14.63		5.8818		0	direct_only_conf		5.8800		0.0018		0	1	1	
+real_ipi_plus_seabed	27	1163.0	14.5	226.0	225.31	20.63		2.2183		0	verified_dual		2.2200		0.0017		0	1	1	
+real_ipi_plus_seabed	28	990.0	10.0	143.0	140.53	10.59		5.9488		0	unclear		5.9600		0.0112		0	1	1	
+real_ipi_plus_seabed	29	1163.0	10.0	155.0	155.95	14.57		4.9489		0	unclear		4.9400		0.0089		0	0	1	
+real_ipi_plus_seabed	30	990.0	14.5	165.0	167.36	18.32		5.8373		0	verified_dual		5.8400		0.0027		0	1	1	
+real_ipi_plus_seabed	31	1163.0	14.5	226.0	225.23	18.32		5.9368		0	verified_dual		5.9400		0.0032		0	1	1	
+real_ipi_plus_seabed	32	990.0	10.0	143.0	142.25	16.16		2.2842		0	verified_dual		2.3200		0.0358		0	1	1	
+real_ipi_plus_seabed	33	1163.0	10.0	155.0	157.72	13.30		5.1753		0	verified_dual		5.2000		0.0247		0	1	1	
+real_ipi_plus_seabed	34	990.0	14.5	165.0	163.74	15.65		6.9772		0	unclear		6.9800		0.0028		0	1	1	
+real_ipi_plus_seabed	35	1163.0	14.5	226.0	225.61	17.86		4.7179		0	verified_dual		4.7200		0.0021		0	1	1	
+real_ipi_plus_seabed	36	990.0	10.0	143.0	142.6	11.09		5.1605		0	unclear		5.1600		0.0005		0	0	1	
+real_ipi_plus_seabed	37	1163.0	10.0	155.0	152.0	10.15		2.8373		0	direct_only_conf		2.8200		0.0173		0	1	1	
+real_ipi_plus_seabed	38	990.0	14.5	165.0	162.25	13.90		2.6041		0	direct_only_conf		2.6000		0.0041		0	1	1	
+real_ipi_plus_seabed	39	1163.0	14.5	226.0	226.39	10.70		5.9405		0	direct_only_conf		5.9400		0.0005		0	1	1	
+single_subpulse	0	990.0	10.0	143.0	143.71	12.44		3.0108		0	direct_only_conf		3.0200		0.0092		0	1	0	
+single_subpulse	1	1163.0	10.0	155.0	156.19	16.15		5.7487		0	verified_dual		5.7400		0.0087		0	1	1	
+single_subpulse	2	990.0	14.5	165.0	163.08	16.09		3.8843		0	verified_dual		3.8800		0.0043		0	1	1	
+single_subpulse	3	1163.0	14.5	226.0	225.21	18.56		3.5095		0	verified_dual		3.5000		0.0095		0	1	1	
+single_subpulse	4	990.0	10.0	143.0	143.55	20.28		3.3491		0	verified_dual		3.3400		0.0091		0	1	1	
+single_subpulse	5	1163.0	10.0	155.0	153.62	17.74		5.2643		0	verified_dual		5.2600		0.0043		0	1	1	
+single_subpulse	6	990.0	14.5	165.0	166.41	16.07		6.4370		0	direct_only_conf		6.4200		0.0170		0	1	1	
+single_subpulse	7	1163.0	14.5	226.0	223.42	10.29		7.3597		0	unclear		7.3200		0.0397		0	1	1	
+single_subpulse	8	990.0	10.0	143.0	143.31	14.23		7.4921		0	unclear		7.4600		0.0321		0	1	1	
+single_subpulse	9	1163.0	10.0	155.0	154.95	21.97		4.0192		0	verified_dual		4.0000		0.0192		0	1	1	
+single_subpulse	10	990.0	14.5	165.0	167.49	12.76		7.4529		0	direct_only_conf		7.4600		0.0071		0	1	1	
+single_subpulse	11	1163.0	14.5	226.0	227.66	14.11		4.0342		0	direct_only_conf		4.0000		0.0342		0	1	1	
+single_subpulse	12	990.0	10.0	143.0	145.05	20.58		4.0204		0	verified_dual		4.0200		0.0004		0	1	1	
+single_subpulse	13	1163.0	10.0	155.0	156.96	15.63		5.4211		0	unclear		5.4000		0.0211		0	1	1	
+single_subpulse	14	990.0	14.5	165.0	164.71	12.16		4.4357		0	unclear		4.4200		0.0157		0	1	1	
+single_subpulse	15	1163.0	14.5	226.0	225.53	17.46		5.4762		0	verified_dual		5.4800		0.0038		0	1	1	
+single_subpulse	16	990.0	10.0	143.0	144.21	18.89		4.6362		0	verified_dual		4.6400		0.0038		0	1	1	
+single_subpulse	17	1163.0	10.0	155.0	157.41	18.05		6.4432		0	unclear		6.4400		0.0032		0	1	1	
+single_subpulse	18	990.0	14.5	165.0	164.24	15.73		5.4955		0	verified_dual		5.4800		0.0155		0	1	1	
+single_subpulse	19	1163.0	14.5	226.0	223.06	20.23		2.8908		0	verified_dual		2.9000		0.0092		0	1	1	
+single_subpulse	20	990.0	10.0	143.0	140.37	10.43		4.6261		0	direct_only_conf		4.6200		0.0061		0	1	1	
+single_subpulse	21	1163.0	10.0	155.0	157.03	21.32		5.7922		0	direct_only_conf		5.8000		0.0078		0	1	1	
+single_subpulse	22	990.0	14.5	165.0	165.41	20.92		4.2763		0	verified_dual		4.2600		0.0163		0	1	1	
+single_subpulse	23	1163.0	14.5	226.0	227.2	12.93		3.5560		0	verified_dual		3.5600		0.0040		0	1	1	
+single_subpulse	24	990.0	10.0	143.0	141.39	17.01		4.8080		0	verified_dual		4.8200		0.0120		0	1	1	
+single_subpulse	25	1163.0	10.0	155.0	152.58	14.39		4.2929		0	verified_dual		4.3000		0.0071		0	1	1	
+single_subpulse	26	990.0	14.5	165.0	163.35	10.23		6.4979		0	direct_only_conf		6.5000		0.0021		0	1	1	
+single_subpulse	27	1163.0	14.5	226.0	228.13	14.00		4.6808		0	verified_dual		4.6800		0.0008		0	1	1	
+single_subpulse	28	990.0	10.0	143.0	145.96	11.88		3.0086		0	verified_dual		3.0200		0.0114		0	1	1	
+single_subpulse	29	1163.0	10.0	155.0	154.71	14.14		5.5987		0	verified_dual		5.6000		0.0013		0	1	1	
+single_subpulse	30	990.0	14.5	165.0	164.38	9.27		4.8603		0	direct_only_conf		4.8400		0.0203		0	1	1	
+single_subpulse	31	1163.0	14.5	226.0	226.42	20.15		2.2559		0	verified_dual		2.2600		0.0041		0	1	1	
+single_subpulse	32	990.0	10.0	143.0	141.31	13.34		6.2257		0	verified_dual		6.2200		0.0057		0	1	1	
+single_subpulse	33	1163.0	10.0	155.0	153.99	23.41		2.3184		0	verified_dual		2.3200		0.0016		0	1	1	
+single_subpulse	34	990.0	14.5	165.0	165.21	11.55		6.3957		0	direct_only_conf		6.4200		0.0243		0	1	1	
+single_subpulse	35	1163.0	14.5	226.0	228.32	15.88		4.8195		0	direct_only_conf		4.8200		0.0005		0	1	1	
+single_subpulse	36	990.0	10.0	143.0	144.25	18.88		7.3274		0	unclear		7.3200		0.0074		0	1	1	
+single_subpulse	37	1163.0	10.0	155.0	152.76	15.27		3.1465		0	verified_dual		3.1400		0.0065		0	1	1	
+single_subpulse	38	990.0	14.5	165.0	168.3	18.61		2.8568		0	verified_dual		2.8800		0.0232		0	1	1	
+single_subpulse	39	1163.0	14.5	226.0	225.93	13.29		6.8970		0	direct_only_conf		6.9000		0.0030		0	1	1	
+two_whales_sep	0	990.0	10.0	143.0	139.89	13.13	13.13	5.4525	5.9785	1	verified_dual	direct_only_conf	5.4600	5.9800	0.0075	0.0015	0	1	1	unresolved
+two_whales_sep	1	1163.0	10.0	155.0	154.28	12.35	9.67	3.7952	5.2783	1	direct_only_conf	direct_only_conf	3.7800	5.2800	0.0152	0.0017	0	1	1	unresolved
+two_whales_sep	2	990.0	14.5	165.0	162.55	9.94	9.94	4.6779	5.1086	1	verified_dual	verified_dual	4.6800	5.1200	0.0021	0.0114	0	1	1	multi_caller
+two_whales_sep	3	1163.0	14.5	226.0	223.31	10.89	10.89	5.8098	7.7722	1	direct_only_conf	direct_only_conf	5.8200	7.7600	0.0102	0.0122	0	1	1	unresolved
+two_whales_sep	4	990.0	10.0	143.0	145.76	12.75	12.43	3.2133	3.6591	0	unclear	direct_only_conf		3.6600		0.0009	0	0	1	unresolved
+two_whales_sep	5	1163.0	10.0	155.0	155.14	19.38	16.38	5.8684	6.9604	1	verified_dual	verified_dual	5.8600	6.9600	0.0084	0.0004	0	1	1	multi_caller
+two_whales_sep	6	990.0	14.5	165.0	167.9	16.49	11.44	3.6191	5.2227	1	verified_dual	verified_dual	3.6200	5.2200	0.0009	0.0027	0	1	1	multi_caller
+two_whales_sep	7	1163.0	14.5	226.0	225.04	16.97	16.97	3.2299	4.2636	1	verified_dual	verified_dual	3.2400	4.2600	0.0101	0.0036	0	1	1	multi_caller
+two_whales_sep	8	990.0	10.0	143.0	143.59	21.61	18.96	5.5953	7.095	1	verified_dual	verified_dual	5.5800	7.0800	0.0153	0.0150	0	1	1	multi_caller
+two_whales_sep	9	1163.0	10.0	155.0	156.22	17.60	11.47	4.4249	6.3609	1	verified_dual	direct_only_conf	4.4400	6.3600	0.0151	0.0009	0	1	1	unresolved
+two_whales_sep	10	990.0	14.5	165.0	162.73	10.24	10.24	5.9553	6.602	1	direct_only_conf	direct_only_conf	5.9600	6.6000	0.0047	0.0020	0	1	1	unresolved
+two_whales_sep	11	1163.0	14.5	226.0	229.48	22.04	16.44	5.5504	6.1117	1	verified_dual	verified_dual	5.5400	6.1200	0.0104	0.0083	0	1	1	multi_caller
+two_whales_sep	12	990.0	10.0	143.0	142.0	10.46	10.46	5.0978	7.0171	1	direct_only_conf	direct_only_conf	5.1000	7.0200	0.0022	0.0029	0	1	1	unresolved
+two_whales_sep	13	1163.0	10.0	155.0	155.39	14.50	10.92	4.9568	6.4545	1	verified_dual	verified_dual	4.9400	6.4400	0.0168	0.0145	0	1	1	multi_caller
+two_whales_sep	14	990.0	14.5	165.0	162.8	19.13	18.36	4.7087	5.4202	1	verified_dual	verified_dual	4.7000	5.4200	0.0087	0.0002	0	1	1	multi_caller
+two_whales_sep	15	1163.0	14.5	226.0	222.97	11.33	11.33	5.442	6.4544	1	verified_dual	verified_dual	5.4400	6.4400	0.0020	0.0144	0	1	1	multi_caller
+two_whales_sep	16	990.0	10.0	143.0	144.92	11.88	10.06	2.7267	4.6344	0	direct_only_conf	direct_only_conf	2.7200	4.6400	0.0067	0.0056	0	1	1	unresolved
+two_whales_sep	17	1163.0	10.0	155.0	156.17	20.14	13.50	5.0153	6.4758	1	verified_dual	verified_dual	5.0200	6.4800	0.0047	0.0042	0	1	1	multi_caller
+two_whales_sep	18	990.0	14.5	165.0	167.4	13.71	13.71	2.2612	3.3486	0	unclear	verified_dual		3.3400		0.0086	0	0	1	unresolved
+two_whales_sep	19	1163.0	14.5	226.0	226.04	16.74	12.94	3.5744	4.782	1	verified_dual	verified_dual	3.5800	4.8000	0.0056	0.0180	0	1	1	multi_caller
+two_whales_sep	20	990.0	10.0	143.0	144.63	16.84	16.84	4.6085	5.9689	1	verified_dual	verified_dual	4.6000	5.9600	0.0085	0.0089	0	1	1	multi_caller
+two_whales_sep	21	1163.0	10.0	155.0	153.74	23.27	22.92	3.4272	4.2307	1	verified_dual	verified_dual	3.4200	4.2200	0.0072	0.0107	0	1	1	multi_caller
+two_whales_sep	22	990.0	14.5	165.0	164.4	13.78	13.78	2.8715	3.996	1	verified_dual	verified_dual	2.8800	4.0200	0.0085	0.0240	0	1	1	multi_caller
+two_whales_sep	23	1163.0	14.5	226.0	224.63	20.60	20.60	2.4754	3.4747	1	verified_dual	verified_dual	2.4800	3.4600	0.0046	0.0147	0	1	1	multi_caller
+two_whales_sep	24	990.0	10.0	143.0	145.26	17.83	17.16	5.0131	6.8175	1	verified_dual	direct_only_conf	5.0200	6.8000	0.0069	0.0175	0	1	1	unresolved
+two_whales_sep	25	1163.0	10.0	155.0	155.55	23.94	18.59	5.453	6.1541	1	verified_dual	verified_dual	5.4600	6.1600	0.0070	0.0059	0	1	1	multi_caller
+two_whales_sep	26	990.0	14.5	165.0	164.21	14.91	14.91	2.7935	4.5608	1	verified_dual	verified_dual	2.8000	4.5600	0.0065	0.0008	0	1	1	multi_caller
+two_whales_sep	27	1163.0	14.5	226.0	224.47	17.70	17.70	4.2422	5.6475	1	verified_dual	verified_dual	4.2400	5.6400	0.0022	0.0075	0	1	1	multi_caller
+two_whales_sep	28	990.0	10.0	143.0	141.95	20.44	17.95	2.8254	4.5043	1	verified_dual	verified_dual	2.8200	4.5000	0.0054	0.0043	0	1	1	multi_caller
+two_whales_sep	29	1163.0	10.0	155.0	156.06	20.18	15.98	5.5301	6.1563	1	verified_dual	verified_dual	5.5400	6.1800	0.0099	0.0237	0	1	1	multi_caller
+two_whales_sep	30	990.0	14.5	165.0	165.93	16.52	16.52	5.6747	6.8141	1	verified_dual	direct_only_conf	5.6600	6.8200	0.0147	0.0059	0	1	1	unresolved
+two_whales_sep	31	1163.0	14.5	226.0	227.8	11.18	9.82	3.3459	3.8923	1	direct_only_conf	direct_only_conf	3.3400	3.8800	0.0059	0.0123	0	1	1	unresolved
+two_whales_sep	32	990.0	10.0	143.0	144.71	11.85	11.38	4.6231	5.33	1	verified_dual	direct_only_conf	4.6200	5.3200	0.0031	0.0100	0	1	1	unresolved
+two_whales_sep	33	1163.0	10.0	155.0	152.52	10.02	9.70	5.6425	6.7782	1	direct_only_conf	direct_only_conf	5.6600	6.8000	0.0175	0.0218	0	1	1	unresolved
+two_whales_sep	34	990.0	14.5	165.0	168.03	20.86	11.40	4.435	5.0637	1	verified_dual	verified_dual	4.4200	5.0600	0.0150	0.0037	0	1	1	multi_caller
+two_whales_sep	35	1163.0	14.5	226.0	226.5	16.64	13.43	3.5843	4.691	1	verified_dual	verified_dual	3.5800	4.6800	0.0043	0.0110	0	1	1	multi_caller
+two_whales_sep	36	990.0	10.0	143.0	142.91	12.97	12.97	2.5946	4.4466	1	verified_dual	verified_dual	2.6000	4.4600	0.0054	0.0134	0	1	1	multi_caller
+two_whales_sep	37	1163.0	10.0	155.0	158.14	21.70	17.17	5.9184	6.6216	1	verified_dual	verified_dual	5.9200	6.6200	0.0016	0.0016	0	1	1	multi_caller
+two_whales_sep	38	990.0	14.5	165.0	166.61	12.79	10.63	5.4832	6.0119	0	unclear	verified_dual		6.0200		0.0081	0	0	1	unresolved
+two_whales_sep	39	1163.0	14.5	226.0	223.27	12.52	12.52	5.1285	5.9371	1	verified_dual	verified_dual	5.1200	5.9400	0.0085	0.0029	0	1	1	multi_caller
+two_whales_tight	0	990.0	10.0	143.0	140.72	11.76	11.76	4.8547	5.2597	1	verified_dual	verified_dual	4.8400	5.2400	0.0147	0.0197	0	1	1	multi_caller
+two_whales_tight	1	1163.0	10.0	155.0	152.89	20.28	18.43	2.3999	2.7511	1	verified_dual	verified_dual	2.4000	2.7600	0.0001	0.0089	0	1	1	multi_caller
+two_whales_tight	2	990.0	14.5	165.0	165.18	16.99	13.95	2.9289	3.2762	0	unclear	direct_only_conf		3.2600		0.0162	0	0	1	unresolved
+two_whales_tight	3	1163.0	14.5	226.0	224.61	13.68	13.68	4.1126	4.5179	1	direct_only_conf	verified_dual	4.1000	4.5400	0.0126	0.0221	0	1	1	unresolved
+two_whales_tight	4	990.0	10.0	143.0	140.42	20.69	20.69	5.9084	6.2545	1	verified_dual	verified_dual	5.9000	6.2600	0.0084	0.0055	0	1	1	multi_caller
+two_whales_tight	5	1163.0	10.0	155.0	154.38	9.52	9.52	5.7984	6.1768	1	direct_only_conf	direct_only_conf	5.7600	6.1400	0.0384	0.0368	0	1	1	unresolved
+two_whales_tight	6	990.0	14.5	165.0	163.09	21.42	21.18	2.5343	2.8609	1	verified_dual	verified_dual	2.5400	2.8400	0.0057	0.0209	0	1	1	multi_caller
+two_whales_tight	7	1163.0	14.5	226.0	226.39	20.76	13.20	3.9417	4.2728	1	verified_dual	verified_dual	3.9400	4.2800	0.0017	0.0072	0	1	1	multi_caller
+two_whales_tight	8	990.0	10.0	143.0	141.32	13.65	12.86	4.3023	4.7203	1	verified_dual	direct_only_conf	4.3000	4.7000	0.0023	0.0203	0	1	1	unresolved
+two_whales_tight	9	1163.0	10.0	155.0	155.55	18.99	17.70	2.2762	2.6235	1	verified_dual	verified_dual	2.2800	2.6200	0.0038	0.0035	0	1	1	multi_caller
+two_whales_tight	10	990.0	14.5	165.0	165.45	16.97	16.97	2.5423	2.8735	1	verified_dual	verified_dual	2.5400	2.8800	0.0023	0.0065	0	1	1	multi_caller
+two_whales_tight	11	1163.0	14.5	226.0	222.99	10.58	10.58	5.3504	5.7555	1	verified_dual	verified_dual	5.3600	5.7600	0.0096	0.0045	0	1	1	multi_caller
+two_whales_tight	12	990.0	10.0	143.0	142.16	9.84	9.84	5.4496	5.8741	1	verified_dual	verified_dual	5.4600	5.8800	0.0104	0.0059	0	1	1	multi_caller
+two_whales_tight	13	1163.0	10.0	155.0	152.27	17.18	14.97	5.1798	5.5362	0	unclear	verified_dual		5.5400		0.0038	0	0	1	unresolved
+two_whales_tight	14	990.0	14.5	165.0	168.14	11.64	10.80	4.08	4.4627	1	direct_only_conf	direct_only_conf	4.1000	4.4600	0.0200	0.0027	0	1	1	unresolved
+two_whales_tight	15	1163.0	14.5	226.0	224.58	11.40	11.40	4.1684	4.5258	1	direct_only_conf	verified_dual	4.1800	4.5200	0.0116	0.0058	0	1	1	unresolved
+two_whales_tight	16	990.0	10.0	143.0	143.46	14.23	12.66	2.5616	2.942	1	verified_dual	direct_only_conf	2.5600	2.9400	0.0016	0.0020	0	1	1	unresolved
+two_whales_tight	17	1163.0	10.0	155.0	157.55	21.56	19.93	4.2733	4.7018	1	verified_dual	verified_dual	4.2800	4.7000	0.0067	0.0018	0	1	1	multi_caller
+two_whales_tight	18	990.0	14.5	165.0	164.03	12.56	9.57	4.2161	4.5773	1	direct_only_conf	direct_only_conf	4.2200	4.5800	0.0039	0.0027	0	1	1	unresolved
+two_whales_tight	19	1163.0	14.5	226.0	227.95	13.18	10.53	3.5923	3.9247	1	verified_dual	direct_only_conf	3.5800	3.9200	0.0123	0.0047	0	1	1	unresolved
+two_whales_tight	20	990.0	10.0	143.0	142.72	17.08	14.71	4.7165	5.0241	0	direct_only_conf	verified_dual	4.7000	5.0400	0.0165	0.0159	0	1	1	unresolved
+two_whales_tight	21	1163.0	10.0	155.0	155.21	14.70	14.70	2.9813	3.4096	0	direct_only_conf	verified_dual	3.0000	3.4200	0.0187	0.0104	0	1	1	unresolved
+two_whales_tight	22	990.0	14.5	165.0	167.54	19.08	14.97	4.4492	4.8699	0	verified_dual	unclear	4.4600		0.0108		0	1	1	unresolved
+two_whales_tight	23	1163.0	14.5	226.0	226.36	19.07	19.07	3.5495	3.8896	1	verified_dual	verified_dual	3.5600	3.9000	0.0105	0.0104	0	1	1	multi_caller
+two_whales_tight	24	990.0	10.0	143.0	145.1	14.89	14.89	4.7339	5.0443	1	verified_dual	verified_dual	4.7400	5.0400	0.0061	0.0043	0	1	1	multi_caller
+two_whales_tight	25	1163.0	10.0	155.0	152.59	13.35	13.35	2.3198	2.752	1	verified_dual	verified_dual	2.3200	2.7600	0.0002	0.0080	0	1	1	multi_caller
+two_whales_tight	26	990.0	14.5	165.0	165.45	19.57	19.57	3.7153	4.0867	1	verified_dual	verified_dual	3.7200	4.0800	0.0047	0.0067	0	1	1	multi_caller
+two_whales_tight	27	1163.0	14.5	226.0	225.43	14.36	11.61	3.8833	4.247	1	verified_dual	direct_only_conf	3.9000	4.2200	0.0167	0.0270	0	1	1	unresolved
+two_whales_tight	28	990.0	10.0	143.0	145.25	12.12	12.12	2.9838	3.3122	1	verified_dual	verified_dual	3.0000	3.3200	0.0162	0.0078	0	1	1	multi_caller
+two_whales_tight	29	1163.0	10.0	155.0	152.11	16.98	16.98	5.6557	5.972	1	verified_dual	verified_dual	5.6600	5.9600	0.0043	0.0120	0	1	1	multi_caller
+two_whales_tight	30	990.0	14.5	165.0	168.21	10.80	9.65	5.0288	5.4042	1	direct_only_conf	direct_only_conf	5.0200	5.4000	0.0088	0.0042	0	1	1	unresolved
+two_whales_tight	31	1163.0	14.5	226.0	224.17	19.14	19.14	5.0464	5.4316	1	verified_dual	verified_dual	5.0400	5.4400	0.0064	0.0084	0	1	1	multi_caller
+two_whales_tight	32	990.0	10.0	143.0	141.25	18.87	16.94	4.4914	4.9115	1	verified_dual	verified_dual	4.5000	4.9000	0.0086	0.0115	0	1	1	multi_caller
+two_whales_tight	33	1163.0	10.0	155.0	151.53	13.86	13.86	4.6804	4.9894	1	verified_dual	verified_dual	4.6800	5.0000	0.0004	0.0106	0	1	1	multi_caller
+two_whales_tight	34	990.0	14.5	165.0	161.98	14.93	14.93	3.3639	3.6683	1	verified_dual	verified_dual	3.3600	3.6600	0.0039	0.0083	0	1	1	multi_caller
+two_whales_tight	35	1163.0	14.5	226.0	228.6	16.32	16.32	2.3939	2.704	1	verified_dual	verified_dual	2.3800	2.7000	0.0139	0.0040	0	1	1	multi_caller
+two_whales_tight	36	990.0	10.0	143.0	145.32	16.62	13.66	5.6031	5.9859	0	verified_dual	unclear	5.5800		0.0231		0	1	1	unresolved
+two_whales_tight	37	1163.0	10.0	155.0	153.45	14.02	14.02	5.9909	6.3077	0	verified_dual	unclear	6.0000		0.0091		0	1	1	unresolved
+two_whales_tight	38	990.0	14.5	165.0	165.68	17.05	17.05	3.7593	4.1231	1	verified_dual	verified_dual	3.7600	4.1200	0.0007	0.0031	0	1	1	multi_caller
+two_whales_tight	39	1163.0	14.5	226.0	225.48	14.46	11.97	5.603	6.0316	1	verified_dual	verified_dual	5.6000	6.0400	0.0030	0.0084	0	1	1	multi_caller
+low_snr_two_whales	0	990.0	10.0	143.0	141.4	10.08	9.83	4.4107	5.9125	1	direct_only_conf	direct_only_conf	4.3600	5.9000	0.0507	0.0125	0	1	1	unresolved
+low_snr_two_whales	1	1163.0	10.0	155.0	157.86	9.49	9.49	4.8174	6.566	1	direct_only_conf	direct_only_conf	4.9000	6.5800	0.0826	0.0140	0	1	1	unresolved
+low_snr_two_whales	2	990.0	14.5	165.0	168.0	9.18	9.18	4.0515	5.444	0	unclear	unclear	4.0600	5.4800	0.0085	0.0360	0	0	1	unresolved
+low_snr_two_whales	3	1163.0	14.5	226.0	226.27	10.43	10.43	4.4206	5.5262	1	direct_only_conf	direct_only_conf	4.4200	5.6000	0.0006	0.0738	0	1	1	unresolved
+low_snr_two_whales	4	990.0	10.0	143.0	146.2	11.11	10.48	3.5355	4.2702	1	direct_only_conf	direct_only_conf	3.5600	4.2600	0.0245	0.0102	0	1	1	unresolved
+low_snr_two_whales	5	1163.0	10.0	155.0	154.3	11.73	9.65	4.3289	5.7527	1	direct_only_conf	direct_only_conf	4.3400	5.7400	0.0111	0.0127	0	1	1	unresolved
+low_snr_two_whales	6	990.0	14.5	165.0	165.75	10.31	10.13	4.0824	5.6767	1	direct_only_conf	direct_only_conf	4.0800	5.6600	0.0024	0.0167	0	1	0	unresolved
+low_snr_two_whales	7	1163.0	14.5	226.0	222.74	8.90	8.90	2.4657	4.3468	1	direct_only_conf	direct_only_conf	2.4600	4.3800	0.0057	0.0332	0	1	1	unresolved
+low_snr_two_whales	8	990.0	10.0	143.0	141.82	9.76	9.65	5.1686	6.3259	1	direct_only_conf	direct_only_conf	5.2000	6.3000	0.0314	0.0259	0	1	1	unresolved
+low_snr_two_whales	9	1163.0	10.0	155.0	158.39	10.01	10.01	3.3054	4.8115	1	direct_only_conf	direct_only_conf	3.2800	4.8000	0.0254	0.0115	0	1	1	unresolved
+low_snr_two_whales	10	990.0	14.5	165.0	167.07	10.29	10.27	3.786	5.1734	1	direct_only_conf	direct_only_conf	3.8400	5.1600	0.0540	0.0134	0	1	1	unresolved
+low_snr_two_whales	11	1163.0	14.5	226.0	225.84	10.32	10.32	5.3763	6.8219	1	direct_only_conf	direct_only_conf	5.3600	6.8200	0.0163	0.0019	0	1	1	unresolved
+low_snr_two_whales	12	990.0	10.0	143.0	141.4	9.83	9.06	5.9218	7.6	1	direct_only_conf	direct_only_conf	5.9800	7.5800	0.0582	0.0200	0	1	1	unresolved
+low_snr_two_whales	13	1163.0	10.0	155.0	153.08	10.50	10.25	5.8983	6.3554	1	direct_only_conf	direct_only_conf	5.9400	6.3800	0.0417	0.0246	0	1	1	unresolved
+low_snr_two_whales	14	990.0	14.5	165.0	165.22	9.22	9.22	3.2039	4.9137	1	direct_only_conf	direct_only_conf	3.2400	4.9200	0.0361	0.0063	0	1	0	unresolved
+low_snr_two_whales	15	1163.0	14.5	226.0	224.04	10.38	10.31	4.609	5.3226	1	direct_only_conf	direct_only_conf	4.6200	5.3200	0.0110	0.0026	0	1	1	unresolved
+low_snr_two_whales	16	990.0	10.0	143.0	143.72	10.72	9.59	4.9198	6.1549	1	direct_only_conf	direct_only_conf	4.9200	6.1400	0.0002	0.0149	0	1	1	unresolved
+low_snr_two_whales	17	1163.0	10.0	155.0	155.89	12.14	10.79	3.9207	5.3606	0	direct_only_conf	direct_only_conf	3.9200	5.3600	0.0007	0.0006	0	1	1	unresolved
+low_snr_two_whales	18	990.0	14.5	165.0	165.88	10.56	9.83	4.4785	6.3537	1	direct_only_conf	direct_only_conf	4.4800	6.3600	0.0015	0.0063	0	1	1	unresolved
+low_snr_two_whales	19	1163.0	14.5	226.0	223.07	10.51	9.61	4.5909	5.5509	1	direct_only_conf	direct_only_conf	4.6000	5.5200	0.0091	0.0309	0	1	1	unresolved
+low_snr_two_whales	20	990.0	10.0	143.0	139.6	9.89	9.89	3.8614	5.6874	0	direct_only_conf	direct_only_conf	3.8200	5.6800	0.0414	0.0074	0	1	1	unresolved
+low_snr_two_whales	21	1163.0	10.0	155.0	153.4	10.74	10.40	3.1439	3.553	1	unclear	direct_only_conf	3.1400	3.5600	0.0039	0.0070	0	1	1	unresolved
+low_snr_two_whales	22	990.0	14.5	165.0	167.73	10.08	9.53	4.8861	5.6538	1	direct_only_conf	unclear	4.9000	5.6600	0.0139	0.0062	0	1	1	unresolved
+low_snr_two_whales	23	1163.0	14.5	226.0	222.57	10.59	10.12	3.1278	4.7428	1	direct_only_conf	unclear	3.0800	4.7800	0.0478	0.0372	0	1	1	unresolved
+low_snr_two_whales	24	990.0	10.0	143.0	144.82	9.50	9.50	5.1222	5.6955	0	direct_only_conf	direct_only_conf	5.1200	5.6800	0.0022	0.0155	0	1	0	unresolved
+low_snr_two_whales	25	1163.0	10.0	155.0	157.45	10.62	9.86	5.2925	6.4998	0	unclear	unclear		6.5200		0.0202	0	0	1	unresolved
+low_snr_two_whales	26	990.0	14.5	165.0	167.24	12.17	8.40	5.0788	5.9265	1	direct_only_conf	direct_only_conf	5.0800	5.9000	0.0012	0.0265	0	1	1	unresolved
+low_snr_two_whales	27	1163.0	14.5	226.0	228.6	8.92	8.92	5.3215	6.955	1	direct_only_conf	direct_only_conf	5.3400	7.0200	0.0185	0.0650	0	1	1	unresolved
+low_snr_two_whales	28	990.0	10.0	143.0	142.14	11.33	11.33	3.3823	3.8168	1	direct_only_conf	direct_only_conf	3.3800	3.8200	0.0023	0.0032	0	1	1	unresolved
+low_snr_two_whales	29	1163.0	10.0	155.0	154.55	11.92	11.54	5.2599	5.7912	1	direct_only_conf	direct_only_conf	5.2600	5.8000	0.0001	0.0088	0	1	1	unresolved
+low_snr_two_whales	30	990.0	14.5	165.0	165.25	9.83	9.40	4.6968	6.2417	1	direct_only_conf	shifted_seabed	4.6800	6.2200	0.0168	0.0217	0	1	1	unresolved
+low_snr_two_whales	31	1163.0	14.5	226.0	228.12	9.60	9.60	4.6263	5.4917	1	unclear	unclear	4.6800	5.5000	0.0537	0.0083	0	0	1	unresolved
+low_snr_two_whales	32	990.0	10.0	143.0	141.47	10.09	9.76	5.4463	7.1366	1	direct_only_conf	direct_only_conf	5.4200	7.1400	0.0263	0.0034	0	1	1	unresolved
+low_snr_two_whales	33	1163.0	10.0	155.0	153.6	10.63	10.63	5.054	6.2828	1	direct_only_conf	direct_only_conf	5.0800	6.2400	0.0260	0.0428	0	1	1	unresolved
+low_snr_two_whales	34	990.0	14.5	165.0	163.95	10.91	10.73	3.8529	5.0766	1	shifted_seabed	direct_only_conf	3.9400	5.0400	0.0871	0.0366	1	1	1	unresolved
+low_snr_two_whales	35	1163.0	14.5	226.0	222.95	10.58	10.39	3.4199	4.0385	1	direct_only_conf	direct_only_conf	3.4200	4.0200	0.0001	0.0185	0	1	1	unresolved
+low_snr_two_whales	36	990.0	10.0	143.0	143.88	10.68	9.32	5.6639	7.6186	1	direct_only_conf	unclear	5.6800	7.6200	0.0161	0.0014	0	1	1	unresolved
+low_snr_two_whales	37	1163.0	10.0	155.0	158.21	10.60	10.60	5.6899	6.3518	1	direct_only_conf	direct_only_conf	5.6800	6.4200	0.0099	0.0682	0	1	1	unresolved
+low_snr_two_whales	38	990.0	14.5	165.0	166.88	9.93	9.65	5.9576	6.8497	1	direct_only_conf	direct_only_conf	5.9000	6.8400	0.0576	0.0097	0	1	1	unresolved
+low_snr_two_whales	39	1163.0	14.5	226.0	226.15	10.61	10.61	3.5901	5.5379	1	direct_only_conf	direct_only_conf	3.5800	5.5800	0.0101	0.0421	0	1	1	unresolved
+single_bystander	0	990.0	10.0	143.0	146.05	21.24		6.1615		0	unclear		6.1200		0.0415		0	0	0	
+single_bystander	1	1163.0	10.0	155.0	155.96	18.60		4.5523		0	verified_dual		4.5600		0.0077		0	1	1	
+single_bystander	2	990.0	14.5	165.0	162.25	11.04		5.2891		0	verified_dual		5.2600		0.0291		0	1	1	
+single_bystander	3	1163.0	14.5	226.0	226.94	12.73		2.5147		0	verified_dual		2.5200		0.0053		0	1	1	
+single_bystander	4	990.0	10.0	143.0	142.05	10.05		5.5542		0	unclear		5.5600		0.0058		0	1	1	
+single_bystander	5	1163.0	10.0	155.0	153.22	22.24		3.8973		0	verified_dual		3.9000		0.0027		0	1	1	
+single_bystander	6	990.0	14.5	165.0	163.92	11.78		7.3822		0	direct_only_conf		7.3800		0.0022		0	1	1	
+single_bystander	7	1163.0	14.5	226.0	229.13	15.94		4.0752		0	verified_dual		4.0600		0.0152		0	1	1	
+single_bystander	8	990.0	10.0	143.0	144.62	14.71		7.4901		0	direct_only_conf		7.4800		0.0101		0	1	1	
+single_bystander	9	1163.0	10.0	155.0	153.61	16.88		7.4768		0	verified_dual		7.5000		0.0232		0	1	1	
+single_bystander	10	990.0	14.5	165.0	164.45	17.30		7.2531		0	direct_only_conf		7.2600		0.0069		0	1	1	
+single_bystander	11	1163.0	14.5	226.0	228.08	13.57		3.3287		0	verified_dual		3.3200		0.0087		0	1	1	
+single_bystander	12	990.0	10.0	143.0	139.88	17.41		2.9644		0	verified_dual		2.9800		0.0156		0	1	1	
+single_bystander	13	1163.0	10.0	155.0	157.16	18.92		6.2702		0	verified_dual		6.2600		0.0102		0	1	1	
+single_bystander	14	990.0	14.5	165.0	167.33	15.21		2.7302		0	verified_dual		2.7400		0.0098		0	1	1	
+single_bystander	15	1163.0	14.5	226.0	222.69	23.20		7.0205		0	verified_dual		7.0200		0.0005		0	1	1	
+single_bystander	16	990.0	10.0	143.0	145.54	15.93		6.7824		0	unclear						0	0	1	
+single_bystander	17	1163.0	10.0	155.0	154.76	12.51		4.9233		0	unclear						0	0	1	
+single_bystander	18	990.0	14.5	165.0	163.99	17.88		4.6502		0	verified_dual		4.6600		0.0098		0	1	1	
+single_bystander	19	1163.0	14.5	226.0	226.27	12.05		3.1791		0	direct_only_conf		3.1800		0.0009		0	1	1	
+single_bystander	20	990.0	10.0	143.0	141.75	13.59		3.4513		0	verified_dual		3.4600		0.0087		0	1	1	
+single_bystander	21	1163.0	10.0	155.0	157.11	10.07		5.2964		0	direct_only_conf		5.2800		0.0164		0	1	1	
+single_bystander	22	990.0	14.5	165.0	165.3	16.62		2.3494		0	verified_dual		2.3800		0.0306		0	1	1	
+single_bystander	23	1163.0	14.5	226.0	225.05	14.03		3.0374		0	verified_dual		3.0400		0.0026		0	1	1	
+single_bystander	24	990.0	10.0	143.0	144.77	23.05		3.3700		0	verified_dual		3.3800		0.0100		0	1	1	
+single_bystander	25	1163.0	10.0	155.0	152.95	9.16		6.8180		0	direct_only_conf		6.8200		0.0020		0	1	1	
+single_bystander	26	990.0	14.5	165.0	162.26	19.12		2.3328		0	verified_dual		2.3200		0.0128		0	1	1	
+single_bystander	27	1163.0	14.5	226.0	227.85	19.55		3.1235		0	verified_dual		3.1200		0.0035		0	1	1	
+single_bystander	28	990.0	10.0	143.0	142.55	13.08		4.2499		0	direct_only_conf		4.2800		0.0301		0	1	1	
+single_bystander	29	1163.0	10.0	155.0	152.97	12.40		3.2894		0	direct_only_conf		3.2800		0.0094		0	1	1	
+single_bystander	30	990.0	14.5	165.0	167.91	18.88		3.3027		0	verified_dual		3.2800		0.0227		0	1	1	
+single_bystander	31	1163.0	14.5	226.0	228.03	11.50		6.9038		0	unclear		6.9400		0.0362		0	1	1	
+single_bystander	32	990.0	10.0	143.0	140.94	13.98		5.6469		0	verified_dual		5.6400		0.0069		0	1	1	
+single_bystander	33	1163.0	10.0	155.0	154.41	17.45		3.0975		0	verified_dual		3.1000		0.0025		0	1	1	
+single_bystander	34	990.0	14.5	165.0	164.06	11.01		7.3580		0	direct_only_conf		7.3400		0.0180		0	1	1	
+single_bystander	35	1163.0	14.5	226.0	226.65	12.04		4.4588		0	direct_only_conf		4.4800		0.0212		0	1	1	
+single_bystander	36	990.0	10.0	143.0	140.81	12.05		4.9896		0	verified_dual		5.0000		0.0104		0	1	1	
+single_bystander	37	1163.0	10.0	155.0	154.4	15.51		4.8746		0	unclear						0	0	1	
+single_bystander	38	990.0	14.5	165.0	165.91	12.54		3.1093		0	direct_only_conf		3.1400		0.0307		0	1	1	
+single_bystander	39	1163.0	14.5	226.0	225.98	12.15		3.7133		0	verified_dual		3.7400		0.0267		0	1	1	
+noise_only	0	990.0	10.0	143.0	144.02	9.47				0	unclear		4.3400				0	0	1	
+noise_only	1	1163.0	10.0	155.0	154.93	9.51				0	unclear		3.1000				0	0	1	
+noise_only	2	990.0	14.5	165.0	164.84	10.10				0	unclear		7.5800				0	0	1	
+noise_only	3	1163.0	14.5	226.0	228.42	10.28				0	unclear		4.0800				0	0	1	
+noise_only	4	990.0	10.0	143.0	141.81	9.22				0	unclear		4.2800				0	0	1	
+noise_only	5	1163.0	10.0	155.0	158.29	9.62				0	unclear		5.1000				0	0	1	
+noise_only	6	990.0	14.5	165.0	168.29	10.00				0	unclear		3.4400				0	0	1	
+noise_only	7	1163.0	14.5	226.0	224.36	9.83				0	unclear		1.8000				0	0	1	
+noise_only	8	990.0	10.0	143.0	143.47	10.37				0	unclear		6.1000				0	0	1	
+noise_only	9	1163.0	10.0	155.0	155.01	10.38				0	unclear		4.9800				0	0	1	
+noise_only	10	990.0	14.5	165.0	163.22	9.51				0	unclear		6.2600				0	0	1	
+noise_only	11	1163.0	14.5	226.0	224.93	9.34				0	unclear		8.5400				0	0	1	
+noise_only	12	990.0	10.0	143.0	146.17	9.71				0	unclear		5.5000				0	0	1	
+noise_only	13	1163.0	10.0	155.0	152.87	10.43				0	unclear						0	0	1	
+noise_only	14	990.0	14.5	165.0	162.79	10.13				0	unclear		6.1800				0	0	0	
+noise_only	15	1163.0	14.5	226.0	228.33	9.81				0	unclear		6.9000				0	0	1	
+noise_only	16	990.0	10.0	143.0	139.81	9.43				0	unclear		4.4800				0	0	1	
+noise_only	17	1163.0	10.0	155.0	153.09	9.80				0	unclear		3.8200				0	0	1	
+noise_only	18	990.0	14.5	165.0	163.53	9.46				0	unclear		4.4600				0	0	0	
+noise_only	19	1163.0	14.5	226.0	224.69	9.97				0	unclear		6.3400				0	0	1	
+noise_only	20	990.0	10.0	143.0	139.73	9.50				0	unclear		4.5800				0	0	1	
+noise_only	21	1163.0	10.0	155.0	156.43	10.21				0	unclear		2.0600				0	0	1	
+noise_only	22	990.0	14.5	165.0	165.68	9.02				0	unclear		6.3600				0	0	1	
+noise_only	23	1163.0	14.5	226.0	228.93	8.55				0	unclear		7.9200				0	0	1	
+noise_only	24	990.0	10.0	143.0	143.3	9.24				0	unclear		4.6800				0	0	1	
+noise_only	25	1163.0	10.0	155.0	152.13	9.28				0	unclear		6.0800				0	0	1	
+noise_only	26	990.0	14.5	165.0	164.52	10.80				0	unclear		2.9800				0	0	1	
+noise_only	27	1163.0	14.5	226.0	224.49	9.57				0	unclear		3.8600				0	0	1	
+noise_only	28	990.0	10.0	143.0	146.11	9.44				0	unclear		5.5400				0	0	1	
+noise_only	29	1163.0	10.0	155.0	156.56	8.92				0	unclear		4.7800				0	0	1	
+noise_only	30	990.0	14.5	165.0	166.05	9.29				0	unclear						0	0	1	
+noise_only	31	1163.0	14.5	226.0	228.88	8.79				0	unclear		6.2800				0	0	1	
+noise_only	32	990.0	10.0	143.0	140.47	9.89				0	unclear		4.9800				0	0	1	
+noise_only	33	1163.0	10.0	155.0	154.06	9.12				0	unclear		9.0800				0	0	1	
+noise_only	34	990.0	14.5	165.0	162.58	10.25				0	unclear		3.0600				0	0	1	
+noise_only	35	1163.0	14.5	226.0	222.79	9.50				0	unclear		4.5200				0	0	1	
+noise_only	36	990.0	10.0	143.0	142.92	9.69				0	unclear		2.6000				0	0	1	
+noise_only	37	1163.0	10.0	155.0	155.85	9.12				0	unclear		5.6000				0	0	1	
+noise_only	38	990.0	14.5	165.0	166.27	9.42				0	unclear		5.5600				0	0	1	
+noise_only	39	1163.0	14.5	226.0	223.36	9.64				0	unclear		2.5400				0	0	1	
