@@ -1,0 +1,7 @@
+Independent stdlib-only recount status: CHECK_PASS
+Input SHA-256 verified: 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+Counts exact: raw=3933, sw106a_tagoff=59, kept_one_view=3136, primary_turns=1014, overlap_incl=1731
+Cross-tag duplicates remaining (tools/coda-pairs.csv): 0 / 461
+Total scalar checks: 123
+max_abs_diff: 1.527e-16 (tolerance: 1.0e-10)
+Verdict in results.json: NOT_SUPPORTED
