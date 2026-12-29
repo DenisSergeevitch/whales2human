@@ -1,0 +1,41 @@
+VERDICT: NOT_SUPPORTED
+buzzes.csv sha256: ee00e89df32f2e7c9d0b55283554e42dba631b7f6ff8814b92b4fef2c78e0dc1
+days.csv sha256:   9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308
+wm manifest sha256:11c586a1d860cf9309c68ac59855ebcfac1dd2fab411b139e348cee314fb3bbe
+Active recorders (5): BLE2018-384, BLE2019-705, HAT2019-378, SAV2018-509, SAV2019-679
+Flagged sounds in whale-minutes: 635 (dedup caller-min events: 596)
+Exclusions: {'angle_lt_15': 184, 'missing_adj_min': 254, 'missing_bearing_height': 13, 'missing_interval': 36, 'missing_min_m': 528, 'recipient_buzzed_adj': 140, 'recipient_not_paced': 160}
+Dominant UTC date: 20191102 (50 buzz pair-minutes)
+
+=== PRIMARY (LODO baseline: 1 + ln(ICI_{m-1}) + minute) ===
+Buzz pair-minutes: 495 across 43 UTC dates
+Calm pair-minutes: 16486 across 87 UTC dates
+Paired UTC dates:  42 (pos=22, neg=20)
+P1 (recorder-stratified): -0.004549 (95% CI [-0.021962, +0.014412]), signflip p=0.6516
+P2 (equal-date contrast): +0.019930 (95% CI [-0.006783, +0.048638]), signflip p=0.1745
+
+=== PLACEBOS & SENSITIVITIES ===
+  PL1 pre-buzz (m-2 -> m-1): n_buzz=332 (36d), P1=-0.005118 [-0.021993, +0.013767] p=0.7218
+  PL2 rejected NN candidates: n_buzz=46 (12d), P1=+0.030320 [-0.019976, +0.076610] p=0.2424
+  S1 prior-step controlled: n_buzz=332 (36d), P1=-0.016616 [-0.037618, +0.006266] p=0.1792
+  S2 firm buzzes only: n_buzz=289 (34d), P1=-0.011242 [-0.030854, +0.009884] p=0.3314
+  S3 kind=='sperm' days only: n_buzz=495 (43d), P1=-0.004752 [-0.023252, +0.014004] p=0.6361
+  S4 loud_B >= 20 dB: n_buzz=273 (35d), P1=-0.004386 [-0.026177, +0.017840] p=0.7103
+  S5 near <= 1000 m: n_buzz=41 (15d), P1=+0.027208 [-0.006873, +0.066530] p=0.1555
+  S5 far > 1000 m: n_buzz=242 (30d), P1=-0.020149 [-0.041028, +0.002238] p=0.0820
+  S6 leave top date (20191102): n_buzz=445 (42d), P1=-0.005936 [-0.025335, +0.014778] p=0.5914
+  S6 leave Blake Escarpment: n_buzz=19 (5d), P1=-0.029963 [-0.197839, +0.026343] p=0.3074
+
+=== RECORDER BREAKDOWN ===
+  BLE2018-384: n_buzz=258, n_calm=8246, diff=-0.001591
+  BLE2019-705: n_buzz=218, n_calm=7837, diff=-0.005834
+  HAT2019-378: n_buzz=1, n_calm=55, diff=-0.182674
+  SAV2018-509: n_buzz=17, n_calm=243, diff=-0.033284
+  SAV2019-679: n_buzz=1, n_calm=105, diff=+0.179203
+
+=== PLANTED POWER CALIBRATION ===
+  delta=+0.00: 0/200 (0.0%), unsupported=0
+  delta=-0.03: 56/200 (28.0%), unsupported=0
+  delta=-0.05: 195/200 (97.5%), unsupported=0
+  delta=-0.08: 200/200 (100.0%), unsupported=0
+  delta=-0.10: 200/200 (100.0%), unsupported=0

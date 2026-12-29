@@ -1,0 +1,32 @@
+INDEPENDENT VERIFICATION: 31/31 checks passed (max_abs_diff = 1.253e-15)
+  [PASS] sha256_buzzes_csv: got=ee00e89df32f2e7c9d0b55283554e42dba631b7f6ff8814b92b4fef2c78e0dc1 exp=ee00e89df32f2e7c9d0b55283554e42dba631b7f6ff8814b92b4fef2c78e0dc1
+  [PASS] sha256_days_csv: got=9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308 exp=9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308
+  [PASS] n_flagged_sounds_in_wm: got=635 exp=635
+  [PASS] active_recorders: got=['BLE2018-384', 'BLE2019-705', 'HAT2019-378', 'SAV2018-509', 'SAV2019-679'] exp=['BLE2018-384', 'BLE2019-705', 'HAT2019-378', 'SAV2018-509', 'SAV2019-679']
+  [PASS] primary.n_buzz: got=495 exp=495
+  [PASS] primary.n_calm: got=16486 exp=16486
+  [PASS] primary.n_buzz_dates: got=43 exp=43
+  [PASS] primary.n_calm_dates: got=87 exp=87
+  [PASS] primary.n_paired_dates: got=42 exp=42
+  [PASS] primary.p1: got=-0.00454897071839 exp=-0.00454897071839 diff=3.409e-16
+  [PASS] primary.p2: got=0.0199295704567 exp=0.0199295704567 diff=1.076e-16
+  [PASS] pl1.n_buzz: got=332 exp=332
+  [PASS] pl1.p1: got=-0.00511831584848 exp=-0.00511831584848 diff=1.253e-15
+  [PASS] pl2.n_buzz: got=46 exp=46
+  [PASS] pl2.p1: got=0.0303196460226 exp=0.0303196460226 diff=1.700e-16
+  [PASS] s1.n_buzz: got=332 exp=332
+  [PASS] s1.p1: got=-0.0166156444374 exp=-0.0166156444374 diff=5.759e-16
+  [PASS] s2_firm.n_buzz: got=289 exp=289
+  [PASS] s2_firm.p1: got=-0.0112415281788 exp=-0.0112415281788 diff=3.123e-16
+  [PASS] s3_sperm.n_buzz: got=495 exp=495
+  [PASS] s3_sperm.p1: got=-0.00475242167279 exp=-0.00475242167279 diff=3.435e-16
+  [PASS] s4_loud.n_buzz: got=273 exp=273
+  [PASS] s4_loud.p1: got=-0.0043864970557 exp=-0.0043864970557 diff=3.374e-16
+  [PASS] s5_near.n_buzz: got=41 exp=41
+  [PASS] s5_near.p1: got=0.0272084578 exp=0.0272084578 diff=6.384e-16
+  [PASS] s5_far.n_buzz: got=242 exp=242
+  [PASS] s5_far.p1: got=-0.0201487492344 exp=-0.0201487492344 diff=1.457e-16
+  [PASS] s6_no_top_date.n_buzz: got=445 exp=445
+  [PASS] s6_no_top_date.p1: got=-0.00593582720437 exp=-0.00593582720437 diff=5.135e-16
+  [PASS] s6_no_blake.n_buzz: got=19 exp=19
+  [PASS] s6_no_blake.p1: got=-0.0299629699128 exp=-0.0299629699128 diff=1.596e-16
