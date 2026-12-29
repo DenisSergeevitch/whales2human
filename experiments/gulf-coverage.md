@@ -32,6 +32,12 @@ python3 -I experiments/gulf_capacity.py "$DATA/clall.txt"
 
 ## Are there independently usable pressure files?
 
+**Correction, 28 December 2026.** The two handles tried below belong
+to different 2002 days in the [WHOI metadata check](profile-wear/README.md).
+For June use [a](https://hdl.handle.net/1912/2410) and
+[b](https://hdl.handle.net/1912/2406). File contents remain unverified.
+The original search and the bound above stand.
+
 On 23 December 2026 we checked [the request tracker](https://github.com/DenisSergeevitch/whales2human/issues/1062),
 the [Woods Hole profile leads](../SOURCES.md#two-profiles-on-a-date)
 and public metadata for the two 14 June 2003 deployments. The

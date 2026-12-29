@@ -1,0 +1,40 @@
+historical omit largest n blocks E M 1597 157 15 79
+Adjacent <0.2 total, differing, old 0 then 1, old 1 then 0 117 94 42 52
+Split at gaps greater than 1 S-U +2.833333
+Split at gaps greater than 5 S-U +173.601357
+Split at gaps greater than 10 S-U +143.603052
+Both labels movable 0.2 worst pair and all three +14.46506 -21.34538
+E window 6 32 all three below and at +2.12582 -0.23779 limiting pair at and above +0.45867 -1.80799
+M window 49 100 all three below and at +0.33739 -0.39243 limiting pair at and above +0.19380 -0.46500
+listed 0.2 S-U +3.64547 first M 85 below and at +0.26103 -0.40723 0.3 S-U -6.35453
+corrected 0.2 S-U +3.64547 first M 85 below and at +0.26103 -0.40723 0.3 S-U -6.35453
+historical full n blocks E M 2863 228 28 143
+Adjacent <0.2 total, differing, old 0 then 1, old 1 then 0 222 174 85 89
+Split at gaps greater than 1 S-U +0.833333
+Split at gaps greater than 5 S-U +301.746583
+Split at gaps greater than 10 S-U +261.454493
+Both labels movable 0.2 worst pair and all three +37.79446 -30.63133
+E window 16 53 all three below and at +0.83478 -1.61101 limiting pair at and above +1.13403 -1.20215
+M window 102 195 all three below and at +0.64182 -0.12258 limiting pair at and above +0.11267 -0.58177
+listed 0.2 S-U +13.36686 first M 162 below and at +0.65270 -0.04296 0.3 S-U -9.63314
+corrected 0.2 S-U +13.36686 first M 162 below and at +0.65270 -0.04296 0.3 S-U -9.63314
+both cut omit largest n blocks E M 1563 145 15 78
+Adjacent <0.2 total, differing, old 0 then 1, old 1 then 0 117 94 42 52
+Split at gaps greater than 1 S-U +2.833333
+Split at gaps greater than 5 S-U +173.601357
+Split at gaps greater than 10 S-U +143.603052
+Both labels movable 0.2 worst pair and all three +15.16835 -20.66305
+E window 7 32 all three below and at +0.45686 -1.90193 limiting pair at and above +0.45867 -1.80799
+M window 49 100 all three below and at +0.33739 -0.39243 limiting pair at and above +0.19380 -0.46500
+listed 0.2 S-U +4.32855 first M 85 below and at +0.26103 -0.40723 0.3 S-U -5.67145
+corrected 0.2 S-U +4.32855 first M 85 below and at +0.26103 -0.40723 0.3 S-U -5.67145
+both cut full n blocks E M 2829 216 28 141
+Adjacent <0.2 total, differing, old 0 then 1, old 1 then 0 222 174 85 89
+Split at gaps greater than 1 S-U +0.833333
+Split at gaps greater than 5 S-U +301.746583
+Split at gaps greater than 10 S-U +261.454493
+Both labels movable 0.2 worst pair and all three +39.31827 -29.19227
+E window 16 54 all three below and at +2.33524 -0.11504 limiting pair at and above +0.16257 -2.17409
+M window 102 195 all three below and at +0.64182 -0.12258 limiting pair at and above +0.11267 -0.58177
+listed 0.2 S-U +14.80446 first M 162 below and at +0.65270 -0.04296 0.3 S-U -8.19554
+corrected 0.2 S-U +14.80446 first M 162 below and at +0.65270 -0.04296 0.3 S-U -8.19554

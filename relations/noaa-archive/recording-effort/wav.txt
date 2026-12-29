@@ -1,0 +1,5 @@
+folder, WAV files, one value in the middle
+aeon/audio/aeon1/aeon_aeon1_amar511.1.512000/, 57479, 0
+aeon/audio/aeon4/aeon_aeon4_amar504.1.512000/, 48239, 0
+aeon/audio/aeon5-wib/aeon_aeon5-wib_amar696.1.512000/, 53800, 0
+aeon/audio/aeon5/aeon_aeon5_amar510.1.512000/, 1015, 0

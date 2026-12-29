@@ -1,0 +1,85 @@
+pooled marks unique discarded-tail wear-blocks middle-blocks early late
+268425 268425 53145 18 17 2005 2445
+views 12 dates 9
+median, joint separate difference noise-0.1% noise-0.5% earlier-M later-M
+across views minimum 4.765088 3.501507 0.709046 0.000000 0.000000 4.847366 4.887833
+across views maximum 7.309972 5.236395 1.428290 4.869338 0.000000 8.420804 8.507499
+equal dates 5.581092 4.115563 0.943382 1.277158 0.000000 5.787061 5.823712
+gap order joint
+pooled n, credits, backward, forward 2445 1233.0 1201.0 1203.0
+pooled losses 1212 1244 1242
+pooled ties 0 0 0
+dates, original backward forward minimum 0.478028 0.415888 0.467153
+dates, original backward forward maximum 0.585586 0.549451 0.505415
+equal dates, displaced, difference 0.517459 0.490850 0.026609
+positive dates 7 sign flips at least as large 13 of 512
+omissions 9 passing both numerical thresholds 0
+omissions, score difference minimum 0.508943 0.019237
+omissions, score difference maximum 0.522387 0.031839
+adjacent dates merged, both numerical thresholds False
+criteria missed
+gap order separate
+pooled n, credits, backward, forward 2445 1228.0 1232.0 1228.0
+pooled losses 1217 1213 1217
+pooled ties 0 0 0
+dates, original backward forward minimum 0.467153 0.457944 0.447653
+dates, original backward forward maximum 0.603604 0.549550 0.630631
+equal dates, displaced, difference 0.509887 0.513424 -0.003537
+positive dates 5 sign flips at least as large 322 of 512
+omissions 9 passing both numerical thresholds 0
+omissions, score difference minimum 0.498172 -0.008153
+omissions, score difference maximum 0.515229 0.003092
+adjacent dates merged, both numerical thresholds False
+criteria missed
+gap order difference
+pooled n, credits, backward, forward 2445 1234.0 1202.0 1230.0
+pooled losses 1211 1243 1215
+pooled ties 0 0 0
+dates, original backward forward minimum 0.375000 0.437956 0.414414
+dates, original backward forward maximum 0.594595 0.525000 0.537906
+equal dates, displaced, difference 0.500837 0.493086 0.007751
+positive dates 5 sign flips at least as large 154 of 512
+omissions 9 passing both numerical thresholds 0
+omissions, score difference minimum 0.489117 -0.009861
+omissions, score difference maximum 0.516566 0.025907
+adjacent dates merged, both numerical thresholds False
+criteria missed
+gap order earlier M
+pooled n, credits, backward, forward 2445 1242.0 1210.0 1215.0
+pooled losses 1203 1235 1230
+pooled ties 0 0 0
+dates, original backward forward minimum 0.456044 0.462617 0.400000
+dates, original backward forward maximum 0.598131 0.541516 0.525980
+equal dates, displaced, difference 0.523594 0.482446 0.041148
+positive dates 5 sign flips at least as large 31 of 512
+omissions 9 passing both numerical thresholds 0
+omissions, score difference minimum 0.514277 0.029104
+omissions, score difference maximum 0.532038 0.049466
+adjacent dates merged, both numerical thresholds False
+criteria missed
+gap order later M
+pooled n, credits, backward, forward 2445 1264.0 1197.0 1239.0
+pooled losses 1181 1248 1206
+pooled ties 0 0 0
+dates, original backward forward minimum 0.425000 0.423423 0.428571
+dates, original backward forward maximum 0.585586 0.550000 0.625000
+equal dates, displaced, difference 0.514381 0.503479 0.010902
+positive dates 6 sign flips at least as large 182 of 512
+omissions 9 passing both numerical thresholds 0
+omissions, score difference minimum 0.505481 -0.001812
+omissions, score difference maximum 0.525554 0.032577
+adjacent dates merged, both numerical thresholds False
+criteria missed
+gap order original A
+pooled n, credits, backward, forward 2445 1610.0 1193.0 1232.0
+pooled losses 835 1252 1213
+pooled ties 0 0 0
+dates, original backward forward minimum 0.514599 0.450772 0.450000
+dates, original backward forward maximum 0.785714 0.525000 0.558394
+equal dates, displaced, difference 0.652583 0.498524 0.154059
+positive dates 8 sign flips at least as large 2 of 512
+omissions 9 passing both numerical thresholds 9
+omissions, score difference minimum 0.635942 0.140006
+omissions, score difference maximum 0.669831 0.173773
+adjacent dates merged, both numerical thresholds True
+criteria passed

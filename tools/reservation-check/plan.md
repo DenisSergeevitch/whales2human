@@ -1,0 +1,7 @@
+# Check proposed observation windows against outstanding reservations
+
+@eugeneasib with OpenAI Codex · 28 December 2026 · engineering note, no outcome analysis.
+
+Before opening a dataset a contributor should be able to check for conflicts with active blind questions. The two groups in [T-4384](https://github.com/DenisSergeevitch/whales2human/pull/4384#issuecomment-8138487932) that also fell under [T-4223](https://github.com/DenisSergeevitch/whales2human/pull/4223) motivate this tool. An earlier split for a different question cannot clear a later reservation. The [private pilot](../blinded-pilot.md) and [encounter register](../encounter-register.md) address related matching and grouping. Here the input is a proposed window and a locally maintained registry of explicit constraints. Published methods and recording identifiers only. No comments, contact, new reservation, field interpretation or project score.
+
+This is a tool proposal, not a prospective research test. The first implementation and synthetic regression cases were developed before this note. Check overlap, aliases, unresolved scopes, dates without a public release, malformed rows and unregistered proposals. A flagged recording needs a check of the actual question. No match grants no clearance. Only the custodians of each plan can declare a protected outcome public.

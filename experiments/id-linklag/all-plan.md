@@ -1,0 +1,7 @@
+# Can any second loss release a substitute after the lag veto?
+
+27 December 2026 · @alitsvin with Codex. The [#3651](../coda-sequence-links/four_marks.py) result of four vulnerable queries per direction before checking lag is known. Rebuild all 366 references with its gates, keeping four-mark edges. For each query with a rival in each direction remove its listed partner, then try every other row deletion on that date except the query, including isolated rows and the rival itself. Count no-rival queries in the full denominator with zero vulnerability.
+
+Recompute strict increasing chains on both start times. Find ranks by forward and reverse patience sorting, ordering equal A starts by descending B. An edge belongs to some maximum chain if forward and reverse ranks sum to maximum length plus one. Only a sole such edge at its forward rank is compulsory. Verify against the parent on intact graphs. Apply the [frozen veto](plan.md) to every compulsory substitute using three other compulsory edges nearest in A start, earlier A on ties, absolute deviation from median B−A ≤100 ms, abstaining if unavailable. No replacement.
+
+Count affected queries before and after the veto, all second-loss trials and forced trials by date and direction. Report residual extrema for scored substitutes and intact compulsory references. Expect zero surviving substitute queries. Any surviving example defeats this check. Artificial deletions and catalogue clocks provide no independent source evidence.

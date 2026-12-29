@@ -1,0 +1,40 @@
+DEPTH: 445 forecasts of 90 recordings to learn from
+  own past, straight line                  +95.6% (+94.0 to +96.7, 99%: +93.3 to +97.0), 445 forecasts, 20 days
+  own past, learner                        +95.7% (+94.3 to +96.8, 99%: +93.6 to +97.0), 445 forecasts, 20 days
+  COMPANIONS AGAINST STRANGERS              -0.4% (-0.7 to -0.2, 99%: -0.9 to -0.1), 445 forecasts, 20 days
+  companions against nobody                 -0.3% (-0.7 to -0.1, 99%: -0.8 to -0.1), 445 forecasts, 20 days
+  whales of the hour against strangers      -0.1% (-0.4 to +0.2, 99%: -0.6 to +0.4), 365 forecasts, 17 days
+  companions against whales of the hour     -0.3% (-0.6 to -0.0, 99%: -0.7 to +0.0), 365 forecasts, 17 days
+  planted 20% of the gap, always             +3.2% (+1.6 to +5.2, 99%: +1.2 to +6.0), 445 forecasts, 20 days
+  planted 40% of the gap, close              +2.7% (+0.2 to +5.7, 99%: -0.6 to +6.8), 445 forecasts, 20 days
+  planted 40% of the gap, above              +4.6% (+2.8 to +7.8, 99%: +2.5 to +9.1), 445 forecasts, 20 days
+SIDE: 510 forecasts of 110 recordings to learn from
+  own past, straight line                  +11.2% (-7.7 to +29.2, 99%: -14.1 to +34.5), 510 forecasts, 25 days
+  own past, learner                         +9.1% (-9.3 to +26.9, 99%: -16.8 to +32.3), 510 forecasts, 25 days
+  COMPANIONS AGAINST STRANGERS              +6.3% (+1.2 to +12.2, 99%: -0.1 to +13.8), 510 forecasts, 25 days
+  companions against nobody                 +4.4% (+0.4 to +9.5, 99%: -0.8 to +11.5), 510 forecasts, 25 days
+  whales of the hour against strangers      +0.9% (-5.2 to +6.6, 99%: -7.1 to +8.3), 432 forecasts, 19 days
+  companions against whales of the hour     +4.8% (-0.5 to +11.2, 99%: -2.1 to +14.0), 432 forecasts, 19 days
+  planted 20% of the gap, always            +11.7% (+5.4 to +19.2, 99%: +3.8 to +21.6), 510 forecasts, 25 days
+  planted 40% of the gap, close             +13.3% (+7.2 to +20.8, 99%: +5.7 to +23.4), 510 forecasts, 25 days
+  planted 40% of the gap, above             +11.5% (+5.0 to +19.9, 99%: +3.4 to +22.6), 510 forecasts, 25 days
+RATE: 477 forecasts of 94 recordings to learn from
+  own past, straight line                  +30.2% (+13.1 to +43.4, 99%: +6.7 to +46.5), 477 forecasts, 21 days
+  own past, learner                        +36.2% (+19.5 to +48.6, 99%: +13.5 to +51.4), 477 forecasts, 21 days
+  COMPANIONS AGAINST STRANGERS              -4.4% (-6.4 to -2.3, 99%: -7.1 to -1.6), 477 forecasts, 21 days
+  companions against nobody                 -6.1% (-9.8 to -3.2, 99%: -11.2 to -2.3), 477 forecasts, 21 days
+  whales of the hour against strangers      -3.1% (-9.3 to +2.6, 99%: -11.8 to +4.7), 409 forecasts, 18 days
+  companions against whales of the hour     -2.5% (-8.3 to +2.9, 99%: -10.2 to +4.7), 409 forecasts, 18 days
+  planted 20% of the gap, always             +0.7% (-3.0 to +4.6, 99%: -4.6 to +6.1), 477 forecasts, 21 days
+  planted 40% of the gap, close              +1.6% (-2.2 to +5.0, 99%: -3.8 to +6.1), 477 forecasts, 21 days
+  planted 40% of the gap, above              +2.3% (-0.9 to +6.4, 99%: -1.9 to +7.9), 477 forecasts, 21 days
+PACE: 10886 forecasts of 1146 recordings to learn from
+  own past, straight line                  +36.9% (+31.5 to +42.2, 99%: +29.5 to +44.0), 10886 forecasts, 200 days
+  own past, learner                        +37.2% (+31.8 to +42.6, 99%: +30.0 to +44.4), 10886 forecasts, 200 days
+  COMPANIONS AGAINST STRANGERS              +0.7% (-0.7 to +1.9, 99%: -1.0 to +2.3), 10886 forecasts, 200 days
+  companions against nobody                 +0.9% (-0.3 to +2.0, 99%: -0.6 to +2.3), 10886 forecasts, 200 days
+  whales of the hour against strangers      +1.3% (+0.2 to +2.4, 99%: -0.1 to +2.7), 9600 forecasts, 161 days
+  companions against whales of the hour     -1.1% (-2.2 to +0.1, 99%: -2.7 to +0.4), 9600 forecasts, 161 days
+  planted 20% of the gap, always             +9.2% (+6.5 to +11.8, 99%: +5.7 to +12.6), 10886 forecasts, 200 days
+  planted 40% of the gap, close             +15.5% (+12.5 to +18.4, 99%: +11.7 to +19.4), 10886 forecasts, 200 days
+  planted 40% of the gap, above             +12.4% (+9.8 to +15.2, 99%: +9.1 to +16.1), 10886 forecasts, 200 days

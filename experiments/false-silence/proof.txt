@@ -1,0 +1,38 @@
+284,661 labels of 38 deployments and 9 classes, 75,973 of class 11
+
+The eight runs
+Hawaii 13, 2012-06-28 07 h to 2012-07-18 02 h, 476 rows: 0 labels. The last before it 2012-06-28 06:50:00, class 7_8, none after it. 2,374 labels in the deployment
+Hawaii 14, 2012-11-29 06 h to 2012-12-20 16 h, 515 rows: 0 labels. The last before it 2012-11-29 05:20:00, class 7_8, the next 2012-12-20 17:20:00, class 11. 5,026 labels in the deployment
+Hawaii 16, 2014-03-23 19 h to 2014-04-03 15 h, 261 rows: 0 labels. The last before it 2014-03-23 18:00:00, class 10, none after it. 6,333 labels in the deployment
+Hawaii 18, 2014-09-08 11 h to 2014-10-12 16 h, 822 rows: 0 labels. The last before it 2014-09-08 10:00:00, class 7_8, none after it. 3,776 labels in the deployment
+Hawaii 20, 2015-07-05 22 h to 2015-08-18 00 h, 1035 rows: 0 labels. The last before it 2015-07-05 21:55:00, class 11, none after it. 7,201 labels in the deployment
+Hawaii 22, 2016-02-23 12 h to 2016-03-19 00 h, 589 rows: 0 labels. The last before it 2016-02-23 11:10:00, class 7_8, none after it. 13,761 labels in the deployment
+Hawaii 28, 2018-10-04 07 h to 2018-11-19 18 h, 1116 rows: 0 labels. The last before it 2018-10-04 06:40:00, class 7_8, none after it. 14,895 labels in the deployment
+Kauai 5, 2016-08-06 16 h to 2016-08-21 12 h, 357 rows: 0 labels. The last before it 2016-08-06 15:25:00, class 4, the next 2016-08-21 13:40:00, class 7_8. 28,853 labels in the deployment
+together 5,171 rows, 0 labels. 5,171 rows are marked so in the mended table
+
+Hours with a count, by column
+Hawaii Pc: as released 160 hours with a count, 110 of them without a label. Moved back 160, 0 without a label, and 0 hours with a label have no count
+Hawaii Sb: as released 1,395 hours with a count, 329 of them without a label. Moved back 1,395, 0 without a label, and 0 hours with a label have no count
+Hawaii Gm: as released 4,547 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Hawaii Tt_Pe: as released 796 hours with a count, 205 of them without a label. Moved back 796, 0 without a label, and 0 hours with a label have no count
+Hawaii Md: as released 1,993 hours with a count, 0 of them without a label, 1 hours with a label have no count
+Hawaii Zc: as released 244 hours with a count, 154 of them without a label. Moved back 244, 0 without a label, and 0 hours with a label have no count
+Hawaii St: as released 21,308 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Hawaii Ko: as released 2,043 hours with a count, 431 of them without a label. Moved back 2,043, 0 without a label, and 0 hours with a label have no count
+Kauai Pc: as released 480 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Kauai Sb: as released 4,038 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Kauai Gm: as released 546 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Kauai Tt_Pe: as released 436 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Kauai Md: as released 346 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Kauai Zc: as released 0 hours with a count, 0 of them without a label, 8 hours with a label have no count
+Kauai St: as released 2,049 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Kauai Ko: as released 170 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai Pc: as released 108 hours with a count, 54 of them without a label. Moved back 108, 0 without a label, and 0 hours with a label have no count
+Manawai Sb: as released 1,569 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai Gm: as released 377 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai Tt_Pe: as released 762 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai Md: as released 5,826 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai Zc: as released 1,192 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai St: as released 1,348 hours with a count, 0 of them without a label, 0 hours with a label have no count
+Manawai Ko: as released 165 hours with a count, 3 of them without a label. Moved back 165, 0 without a label, and 0 hours with a label have no count

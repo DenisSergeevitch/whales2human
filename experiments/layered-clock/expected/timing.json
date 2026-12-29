@@ -1,0 +1,397 @@
+{
+  "all_omissions": {
+    "by_date": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "days": 1,
+    "groups": 2,
+    "largest": 1,
+    "n": 2,
+    "without_largest_date": 0
+  },
+  "body": {
+    "extra": 0,
+    "fits": 131,
+    "incompatible": 0,
+    "non_reused": {
+      "by_date": [
+        0,
+        21,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 28,
+      "largest": 7,
+      "n": 42,
+      "without_largest_date": 21
+    },
+    "parent": {
+      "by_date": [
+        0,
+        23,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 30,
+      "largest": 7,
+      "n": 44,
+      "without_largest_date": 21
+    },
+    "retained": 44,
+    "skip": 0,
+    "strict": 44
+  },
+  "common": {
+    "by_date": [
+      2,
+      75,
+      22,
+      51,
+      7,
+      1
+    ],
+    "days": 6,
+    "groups": 71,
+    "largest": 21,
+    "n": 158,
+    "without_largest_date": 83
+  },
+  "controls": 48,
+  "dates": [
+    "2023-12-07",
+    "2023-12-24",
+    "2023-12-29",
+    "2024-01-02",
+    "2024-01-04",
+    "2024-01-11"
+  ],
+  "delay": {
+    "extra": 0,
+    "fits": 107,
+    "incompatible": 0,
+    "non_reused": {
+      "by_date": [
+        0,
+        11,
+        7,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 13,
+      "largest": 3,
+      "n": 18,
+      "without_largest_date": 7
+    },
+    "parent": {
+      "by_date": [
+        0,
+        13,
+        7,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 15,
+      "largest": 3,
+      "n": 20,
+      "without_largest_date": 7
+    },
+    "retained": 20,
+    "skip": 0,
+    "strict": 20
+  },
+  "earlier": {
+    "extra": 0,
+    "fits": 64,
+    "incompatible": 0,
+    "non_reused": {
+      "by_date": [
+        0,
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 9,
+      "largest": 7,
+      "n": 21,
+      "without_largest_date": 0
+    },
+    "parent": {
+      "by_date": [
+        0,
+        23,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 11,
+      "largest": 7,
+      "n": 23,
+      "without_largest_date": 0
+    },
+    "retained": 23,
+    "skip": 0,
+    "strict": 23
+  },
+  "fits": {
+    "by_date": [
+      3,
+      115,
+      50,
+      81,
+      13,
+      5
+    ],
+    "days": 6,
+    "groups": 137,
+    "largest": 21,
+    "n": 267,
+    "without_largest_date": 152
+  },
+  "forecast_met": true,
+  "omit_one_receiver": [
+    35,
+    9,
+    42,
+    9
+  ],
+  "parent": {
+    "by_date": [
+      0,
+      25,
+      14,
+      7,
+      0,
+      1
+    ],
+    "days": 4,
+    "groups": 33,
+    "largest": 7,
+    "n": 47,
+    "without_largest_date": 22
+  },
+  "primary": {
+    "extra": 0,
+    "fits": 142,
+    "incompatible": 0,
+    "non_reused": {
+      "by_date": [
+        0,
+        21,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 28,
+      "largest": 7,
+      "n": 42,
+      "without_largest_date": 21
+    },
+    "parent": {
+      "by_date": [
+        0,
+        23,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 30,
+      "largest": 7,
+      "n": 44,
+      "without_largest_date": 21
+    },
+    "retained": 44,
+    "skip": 0,
+    "strict": 44
+  },
+  "reassign": {
+    "extra": 0,
+    "fits": 75,
+    "incompatible": 8,
+    "non_reused": {
+      "by_date": [
+        0,
+        21,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 28,
+      "largest": 7,
+      "n": 42,
+      "without_largest_date": 21
+    },
+    "parent": {
+      "by_date": [
+        0,
+        23,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 30,
+      "largest": 7,
+      "n": 44,
+      "without_largest_date": 21
+    },
+    "retained": 44,
+    "skip": 0,
+    "strict": 44
+  },
+  "sample": {
+    "by_date": [
+      5,
+      158,
+      56,
+      98,
+      14,
+      5
+    ],
+    "days": 6,
+    "groups": 152,
+    "largest": 40,
+    "n": 336,
+    "without_largest_date": 178
+  },
+  "spread": {
+    "extra": 0,
+    "fits": 138,
+    "incompatible": 0,
+    "non_reused": {
+      "by_date": [
+        0,
+        21,
+        10,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 25,
+      "largest": 7,
+      "n": 38,
+      "without_largest_date": 17
+    },
+    "parent": {
+      "by_date": [
+        0,
+        23,
+        10,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 27,
+      "largest": 7,
+      "n": 40,
+      "without_largest_date": 17
+    },
+    "retained": 40,
+    "skip": 0,
+    "strict": 40
+  },
+  "surface": {
+    "extra": 0,
+    "fits": 45,
+    "incompatible": 2,
+    "non_reused": {
+      "by_date": [
+        0,
+        18,
+        11,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 19,
+      "largest": 5,
+      "n": 29,
+      "without_largest_date": 11
+    },
+    "parent": {
+      "by_date": [
+        0,
+        19,
+        11,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 20,
+      "largest": 5,
+      "n": 30,
+      "without_largest_date": 11
+    },
+    "retained": 30,
+    "skip": 32,
+    "strict": 30
+  },
+  "wide": {
+    "extra": 0,
+    "fits": 141,
+    "incompatible": 0,
+    "non_reused": {
+      "by_date": [
+        0,
+        21,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 28,
+      "largest": 7,
+      "n": 42,
+      "without_largest_date": 21
+    },
+    "parent": {
+      "by_date": [
+        0,
+        23,
+        14,
+        6,
+        0,
+        1
+      ],
+      "days": 4,
+      "groups": 30,
+      "largest": 7,
+      "n": 44,
+      "without_largest_date": 21
+    },
+    "retained": 44,
+    "skip": 0,
+    "strict": 44
+  }
+}

@@ -114,8 +114,24 @@ A verdict needs more listeners at clean beginnings: more seasons of the same rec
 
 [#3045](https://github.com/DenisSergeevitch/whales2human/pull/3045) audited when the retained directions could meet T-2038's 30-click and 20-gap thresholds. Of the 611 test cases, 185 pass both thresholds using only complete pre-onset bins, 96 cannot reach the click count by first arrival at the recorder, and 330 remain indeterminate. The certified subset's contrast is −0.0383 against −0.0124 pooled, a difference of −0.0259 (−0.0571 to +0.0087). These groups differ in prior activity. The [audit](../../experiments/recheck-slow-listener-prefix/README.md) documents a bound on prospective count eligibility. T-2748 had already reported a contrast of −0.0292 (−0.0521 to −0.0068) for 514 directions with at least 30 clicks before the onset step, and a rotated null mean of −0.0201. The follow-up adds explicit bounds under binning and rounding, a gap gate, and the three-way split. [Prior output](../../experiments/slow-two-ways/test.txt#L72-L73) · [Prior plan](../../experiments/slow-two-ways/plan.md#L255)
 
+[#4394](https://github.com/DenisSergeevitch/whales2human/pull/4394) by @ivan-magda [counts distinct preceding gaps](../../experiments/pace-certificates/README.md) already implied by those pace bins. At least 213 qualify, 96 still fail the count gate and 302 remain uncertain. The revised subset gives −0.0352. Whether those directions would have been selected before onset remains open.
+
 A [post hoc season- and duration-matched rotation](../../experiments/recheck-slow-listener-prefix/README.md#post-hoc-rotation-control) gives mean certified contrast −0.0178 (central 95% −0.0633 to +0.0223) beside observed −0.0383. Certified minus all averages −0.0156 (−0.0513 to +0.0161), with 98 of 400 draws at or below observed −0.0259. The below-gate share is 15.71% observed and 15.88% on average after rotation. The dependence of the activity contrast on eligibility selection remains open.
 
 ## Can we name both directions before the comparison?
 
 [Pair audit](../../experiments/clang-pair/) · @ormeilu · [#3762](https://github.com/DenisSergeevitch/whales2human/pull/3762). Rebuilding two hunting directions from individual marks before both control windows left three pairs in 899 files. One pair changed in the predicted directions against its earlier pace, versus none five or ten seconds earlier. The quieter side already had eight clicks just before the onset and eight after. The other fell from six detections to one. No pair had an exchangeable partner in its stratum. A new test needs recent histories on both sides, independent recording coverage and several comparable pairs per group.
+
+## Can the ship records distinguish a shared disturbance?
+
+[Ship audit](../../experiments/passage-onsets/README.md) · @ormeilu · [#4377](https://github.com/DenisSergeevitch/whales2human/pull/4377).
+A change in both hunters before the first slow click could follow the rise
+of vessel noise. None of the three pairs above shares a recording with
+a passage retained for [array orientation](../../tools/whale-north.md).
+Of 982 slow-click recordings in two overlapping lists, 104 share a passage
+date and one shares the file. In that file each of the six confident sound
+directions in the later minute was closer to the slow series than to the
+ship. The comparison to the slow series was added after the ship check.
+The table cannot establish when ship noise reached either hunter. Testing
+this explanation still needs two prior rhythms and a separate measure of
+vessel exposure at a time distinct from the first click.

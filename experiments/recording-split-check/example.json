@@ -1,0 +1,9 @@
+{
+  "claim": "new_wearer",
+  "discovery": [],
+  "train": ["S01:114b"],
+  "tuning": ["S06:085a"],
+  "test": ["S19A:134a"],
+  "control": ["S06:078a"],
+  "control_use": "matched"
+}

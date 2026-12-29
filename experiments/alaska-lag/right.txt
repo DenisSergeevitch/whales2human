@@ -1,0 +1,71 @@
+cells with a lag: 180 . Printed as significant: 62 . With the climate before the whales p < 0.05 in 25 , of the printed ones in 9 , of these with the printed sign 8 
+largest r among the printed with a lag: 0.57 , of the same cells with the climate before: 0.32 , mean of their size 0.37 and 0.14 
+
+    place         class index lag printed_r climate_after_r climate_after_p climate_after_months climate_before_r climate_before_p climate_before_months
+       CB     Inclusive   PDO   9        NA          -0.274         5.2e-02                   51           -0.287          2.6e-02                    60
+       CB     Inclusive   PDO  10        NA          -0.088         5.4e-01                   50           -0.323          1.2e-02                    60
+       CB     Inclusive   PDO  11        NA          -0.009         9.5e-01                   49           -0.282          2.9e-02                    60
+       CB Social Groups   PDO   8     -0.30          -0.301         3.0e-02                   52           -0.323          1.2e-02                    60
+       CB   Adult Males   PDO   9        NA          -0.216         1.3e-01                   51           -0.279          3.1e-02                    60
+       CB   Adult Males   PDO  10        NA          -0.106         4.6e-01                   50           -0.296          2.2e-02                    60
+       CB   Adult Males   PDO  11        NA           0.002         9.9e-01                   49           -0.286          2.7e-02                    60
+      GOA      Mid-Size   ONI  12        NA          -0.127         3.8e-01                   49           -0.314          1.4e-02                    61
+      GOA   Adult Males  NPGO   8      0.33           0.327         1.7e-02                   53           -0.266          3.8e-02                    61
+ All-Site     Inclusive   PDO   8     -0.55          -0.555         1.1e-06                   67           -0.309          7.0e-03                    75
+ All-Site     Inclusive   PDO   9     -0.57          -0.565         7.6e-07                   66           -0.278          1.6e-02                    75
+ All-Site     Inclusive   PDO  10     -0.50          -0.498         2.4e-05                   65           -0.260          2.4e-02                    75
+ All-Site     Inclusive   PDO  11     -0.47          -0.473         7.9e-05                   64           -0.230          4.7e-02                    75
+ All-Site     Inclusive   ONI   8        NA          -0.211         8.6e-02                   67           -0.332          3.6e-03                    75
+ All-Site     Inclusive   ONI   9        NA          -0.164         1.9e-01                   66           -0.357          1.7e-03                    75
+ All-Site     Inclusive   ONI  10        NA          -0.124         3.2e-01                   65           -0.359          1.6e-03                    75
+ All-Site     Inclusive   ONI  11        NA          -0.147         2.5e-01                   64           -0.347          2.3e-03                    75
+ All-Site     Inclusive   ONI  12        NA          -0.183         1.5e-01                   63           -0.342          2.7e-03                    75
+ All-Site Social Groups  NPGO   8      0.34           0.340         4.9e-03                   67            0.233          4.4e-02                    75
+ All-Site      Mid-Size   ONI   9        NA           0.042         7.4e-01                   66           -0.268          2.0e-02                    75
+ All-Site      Mid-Size   ONI  10        NA           0.072         5.7e-01                   65           -0.338          3.0e-03                    75
+ All-Site      Mid-Size   ONI  11        NA           0.015         9.0e-01                   64           -0.397          4.2e-04                    75
+ All-Site      Mid-Size   ONI  12        NA          -0.084         5.1e-01                   63           -0.449          5.2e-05                    75
+ All-Site   Adult Males   ONI   8     -0.28          -0.282         2.1e-02                   67           -0.274          1.7e-02                    75
+ All-Site   Adult Males   ONI   9     -0.25          -0.245         4.7e-02                   66           -0.241          3.7e-02                    75
+
+PDO, eight months, all classes
+    place         class index lag printed_r climate_after_r climate_after_p climate_after_months climate_before_r climate_before_p climate_before_months
+       CB     Inclusive   PDO   8     -0.33          -0.333         1.6e-02                   52           -0.223            0.086                    60
+       CB Social Groups   PDO   8     -0.30          -0.301         3.0e-02                   52           -0.323            0.012                    60
+       CB      Mid-Size   PDO   8        NA          -0.133         3.5e-01                   52           -0.054            0.680                    60
+       CB   Adult Males   PDO   8        NA          -0.200         1.6e-01                   52           -0.216            0.097                    60
+      GOA     Inclusive   PDO   8     -0.55          -0.549         2.1e-05                   53           -0.179            0.170                    61
+      GOA Social Groups   PDO   8        NA          -0.171         2.2e-01                   53           -0.118            0.370                    61
+      GOA      Mid-Size   PDO   8     -0.33          -0.329         1.6e-02                   53            0.030            0.820                    61
+      GOA   Adult Males   PDO   8     -0.52          -0.515         8.0e-05                   53           -0.198            0.130                    61
+ All-Site     Inclusive   PDO   8     -0.55          -0.555         1.1e-06                   67           -0.309            0.007                    75
+ All-Site Social Groups   PDO   8     -0.37          -0.367         2.2e-03                   67           -0.211            0.069                    75
+ All-Site      Mid-Size   PDO   8     -0.34          -0.343         4.5e-03                   67           -0.140            0.230                    75
+ All-Site   Adult Males   PDO   8     -0.51          -0.512         9.7e-06                   67           -0.199            0.087                    75
+
+ONI in the Gulf of Alaska
+ place         class index lag printed_r climate_after_r climate_after_p climate_after_months climate_before_r climate_before_p climate_before_months
+   GOA     Inclusive   ONI   0        NA          -0.076           0.560                   61           -0.076            0.560                    61
+   GOA     Inclusive   ONI   8        NA          -0.193           0.170                   53           -0.203            0.120                    61
+   GOA     Inclusive   ONI   9        NA          -0.173           0.220                   52           -0.201            0.120                    61
+   GOA     Inclusive   ONI  10        NA          -0.170           0.230                   51           -0.179            0.170                    61
+   GOA     Inclusive   ONI  11        NA          -0.190           0.190                   50           -0.146            0.260                    61
+   GOA     Inclusive   ONI  12        NA          -0.225           0.120                   49           -0.150            0.250                    61
+   GOA Social Groups   ONI   0        NA           0.158           0.220                   61            0.158            0.220                    61
+   GOA Social Groups   ONI   8        NA          -0.208           0.140                   53            0.111            0.390                    61
+   GOA Social Groups   ONI   9   -0.2900          -0.286           0.040                   52            0.064            0.630                    61
+   GOA Social Groups   ONI  10   -0.2800          -0.278           0.049                   51            0.023            0.860                    61
+   GOA Social Groups   ONI  11        NA          -0.251           0.079                   50           -0.024            0.850                    61
+   GOA Social Groups   ONI  12        NA          -0.246           0.089                   49           -0.077            0.560                    61
+   GOA      Mid-Size   ONI   0        NA          -0.178           0.170                   61           -0.178            0.170                    61
+   GOA      Mid-Size   ONI   8        NA          -0.011           0.940                   53           -0.058            0.660                    61
+   GOA      Mid-Size   ONI   9        NA           0.021           0.880                   52           -0.118            0.360                    61
+   GOA      Mid-Size   ONI  10        NA          -0.020           0.890                   51           -0.183            0.160                    61
+   GOA      Mid-Size   ONI  11        NA          -0.058           0.690                   50           -0.245            0.057                    61
+   GOA      Mid-Size   ONI  12        NA          -0.127           0.380                   49           -0.314            0.014                    61
+   GOA   Adult Males   ONI   0        NA          -0.040           0.760                   61           -0.040            0.760                    61
+   GOA   Adult Males   ONI   8        NA          -0.239           0.085                   53           -0.167            0.200                    61
+   GOA   Adult Males   ONI   9   -0.2863          -0.240           0.087                   52           -0.119            0.360                    61
+   GOA   Adult Males   ONI  10   -0.2821          -0.240           0.089                   51           -0.049            0.710                    61
+   GOA   Adult Males   ONI  11        NA          -0.241           0.092                   50            0.032            0.800                    61
+   GOA   Adult Males   ONI  12        NA          -0.240           0.097                   49            0.070            0.590                    61

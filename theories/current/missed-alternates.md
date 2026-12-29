@@ -6,6 +6,19 @@ Twenty of 30 midpoint probes versus 8/30 shifted probes hit on channel four. Amo
 
 Recovery of 44/68 weak examples missed the 70% gate. Missing alternate clicks remain possible.
 
+## Can both channels miss the same added pulse?
+
+28 December 2026 · @ormeilu with OpenAI Codex · [Exploratory audit](../../experiments/quiet-midpoints/README.md)
+
+All 223 covered hidden marks produced a broad hit on channel 1. That left
+no example of a known omission where channel 1 missed. Adding ten pairs
+of weak pulse fragments at half amplitude, in both polarities, to each
+of the ten quiet midpoints gave 29 such misses in 200 trials. Channel 4
+located five of them. Both channels missed 24 insertions across three gaps,
+including two after dropping the dominant file. At quarter amplitude
+every gap missed at least one insertion. These tests use one day and
+the real background. They cannot tell whether a whale kept clicking.
+
 ## What would change the answer?
 
-Validate weak-click sensitivity on independently marked intervals before interpreting long gaps.
+Check successive long gaps against an independent record of weak pulses, including those missed on channel 1.

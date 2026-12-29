@@ -1,0 +1,10 @@
+synthetic all optional 256
+synthetic fixed first two 64
+synthetic slope fixed all intermediate 1 5/11 0
+S01 reference 2732 0.551866904 0.043421599
+S01 primary 256 masks for lines 6904 6905 6906 6907 6908 7064 7065 7066
+S01 extended 256 masks for lines 6201 6211 6213 6217 6332 6333 6334 6875
+S19A reference 1294 0.605656865 0.073754676
+S19A primary 256 masks for lines 2059 2060 2063 2065 2066 2225 2227 2229
+S19A extended 256 masks for lines 1336 1350 1353 1356 1369 1394 1397 1474
+all bounds passed

@@ -1,0 +1,27 @@
+S02 {'raw': 24237, 'uncertain date': 37, 'coarse days': 21, 'coarse date rows': 2602, 'included': 21598}
+graded / date units / years / singleton date units 13900 188 18 4
+last / E / year-opt / date-opt / E minus date-opt 0.176516847 0.241460083 0.225316294 0.156155722 0.085304361
+A G C: 0.080906401497 -0.006763339482 0.061722641113
+common b interval: -1.277680045 1.110490815
+free date slopes at least 1, plus free date offsets: 0.155438406
+minimum slope 1 permits tie or better
+year b=1 oracle minus last after year omissions, range and losses 0.033662118 0.057047652 25 of 25
+date b=1 oracle minus last after year omissions, range and losses -0.039566722 -0.009335136 0 of 25
+S782M {'raw': 5291, 'other than clean': 412, 'copy': 30, 'coarse days': 0, 'coarse date rows': 0, 'included': 4849}
+graded / date units / years / singleton date units 1091 62 13 10
+last / E / year-opt / date-opt / E minus date-opt 0.205685504 0.748843985 0.105335494 0.068334262 0.680509723
+A G C: 0.051410578532 0.011523424678 0.039970532963
+common b interval: -1.585165430 2.033455452
+free date slopes at least 1, plus free date offsets: 0.067354529
+minimum slope 1 permits tie or better
+year b=1 oracle minus last after year omissions, range and losses -0.116441191 -0.074980791 0 of 16
+date b=1 oracle minus last after year omissions, range and losses -0.148198718 -0.115065459 0 of 16
+S01 {'raw': 8719, 'missing marks date': 1205, 'copy': 445, 'coarse days': 0, 'coarse date rows': 0, 'included': 7069}
+graded / date units / years / singleton date units 6009 79 9 0
+last / E / year-opt / date-opt / E minus date-opt 0.020763099 0.108223341 0.079478762 0.061517658 0.046705683
+A G C: 0.041800545746 -0.003022057440 0.013672997595
+common b interval: -0.490440962 0.345846800
+free date slopes at least 1, plus free date offsets: 0.061516292
+largest admissible minimum slope in [0,1]: 0.3471783204 to 0.3471783213
+year b=1 oracle minus last after year omissions, range and losses 0.049140536 0.067295620 10 of 10
+date b=1 oracle minus last after year omissions, range and losses 0.033584822 0.048192697 10 of 10

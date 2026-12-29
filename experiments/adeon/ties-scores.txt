@@ -1,0 +1,37 @@
+                                            as published                equals as they come         equals from behind          verdict
+Common sideways speed, planned              +0.20 (+0.08 to +0.31)      +0.21 (+0.09 to +0.32)      +0.21 (+0.08 to +0.31)      held
+Depth in the same minute, planned           +0.36 (+0.16 to +0.80)      +0.36 (+0.17 to +0.79)      +0.36 (+0.16 to +0.77)      held
+Side by side, planned                       -0.47 (-0.58 to -0.25)      -0.47 (-0.58 to -0.24)      -0.47 (-0.57 to -0.25)      held
+Up and down together, planned               +0.15 (+0.06 to +0.30)      +0.16 (+0.06 to +0.30)      +0.15 (+0.05 to +0.29)      held
+Same hour, course                           +0.30 (+0.18 to +0.42)      +0.28 (+0.15 to +0.41)      +0.31 (+0.18 to +0.44)      held
+Same hour, depth                            +0.25 (+0.12 to +0.39)      +0.25 (+0.12 to +0.39)      +0.23 (+0.10 to +0.37)      held
+Opposite ways, depth, planned               +0.59 (+0.20 to +0.98)      +0.57 (+0.18 to +0.98)      +0.59 (+0.20 to +1.02)      held
+The same, pace same less opposite           +0.16 (+0.01 to +0.39)      +0.14 (-0.02 to +0.36)      +0.16 (-0.01 to +0.38)      withdrawn before
+Depth of a later whale, planned             +0.29 (+0.23 to +0.42)      +0.29 (+0.22 to +0.40)      +0.28 (+0.18 to +0.40)      held
+The same, surely two whales                 +0.26 (+0.17 to +0.46)      +0.25 (+0.17 to +0.45)      +0.27 (+0.18 to +0.46)      held
+The same by the hardest rule                +0.41 (+0.33 to +0.51)      +0.41 (+0.34 to +0.51)      +0.40 (+0.32 to +0.51)      above 0
+Course by that rule                         +0.22 (-0.00 to +0.34)      +0.23 (-0.00 to +0.38)      +0.24 (+0.00 to +0.38)      open
+Pace by that rule                           +0.14 (-0.01 to +0.28)      +0.14 (-0.01 to +0.28)      +0.13 (-0.01 to +0.27)      not shown
+Depth by distance, planned                  +0.13 (-0.03 to +0.55)      +0.13 (-0.03 to +0.55)      +0.13 (-0.02 to +0.54)      not confirmed
+Newcomers, planned                          +0.17 (-0.11 to +0.51)      +0.18 (-0.15 to +0.54)      +0.14 (-0.00 to +0.54)      not confirmed
+Dives in step, planned, for 100 whales      -2.40 (-6.70 to +2.50)      -2.40 (-6.80 to +2.60)      -2.20 (-6.60 to +2.80)      not found
+Course 3 km apart or more, planned          +0.91 (+0.16 to +1.73)      +0.94 (+0.18 to +1.75)      +0.96 (+0.05 to +1.88)      held
+Neighbours beside older course, planned     +0.12 (+0.06 to +0.25)      +0.11 (+0.05 to +0.26)      +0.11 (+0.05 to +0.24)      held
+Tide and depth, planned, m                  +30.00 (+3.00 to +57.00)    +29.00 (+2.00 to +56.00)    +28.00 (+1.00 to +55.00)    above 0
+Next minutes, depth from another whale, %   +19.70 (+3.80 to +36.00)    +20.10 (+4.10 to +36.50)    +19.70 (+4.20 to +35.90)    held
+The same beside the own past, %             +1.50 (-0.00 to +3.10)      +1.50 (-0.00 to +3.20)      +1.50 (-0.10 to +3.10)      touches 0
+
+749 numbers with an interval in 37 outputs. In 90 of 100 the estimate moves by less than 0.08 of the width of its interval, at most by 0.44
+12 reach 0 in one order and not in another:
+  dive-step                      bearings 25 degrees apart or more 44 pairs within 3   -3.10 (-5.40 to -0.40) | -2.60 (-4.90 to +0.20) | -3.10 (-5.40 to -0.40)
+  next-minutes                   its own and another's +10.2% (+0.9 to +19.4), 3353 f  +10.20 (+0.90 to +19.40) | +10.20 (+0.80 to +19.70) | +9.20 (-0.70 to +19.10)
+  next-minutes                   a whale of the hour +2.9% (+0.7 to +5.1), 3284 forec  +2.90 (+0.70 to +5.10) | +4.70 (+2.20 to +6.90) | +2.10 (-0.60 to +5.00)
+  next-minutes                   what another whale adds to its own +1.2% (-0.4 to +3  +1.20 (-0.40 to +3.90) | +1.30 (-0.30 to +4.00) | +1.30 (+0.10 to +3.70)
+  opposite-ways-three-seasons    0.5 to 1 hours apart same way +0.37 (+0.25 to +0.51)  +0.14 (+0.01 to +0.30) | +0.14 (+0.00 to +0.29) | +0.14 (+0.01 to +0.30)
+  planned-forecast               depth weight 0.21 squared error -8.7% (-14.0% to -1.  -8.70 (-14.00 to -1.20) | -8.30 (-13.90 to -0.50) | -7.60 (-13.20 to +0.50)
+  planned-forecast               vertical_speed weight 0.10 squared error -1.4% (-4.2  -1.40 (-4.20 to -0.30) | -1.20 (-3.90 to -0.10) | -1.10 (-3.50 to +0.10)
+  planned-opposite-ways          pace at most 1.5 hours apart same way +0.47 (+0.30 t  +0.16 (+0.01 to +0.39) | +0.14 (-0.02 to +0.36) | +0.16 (-0.01 to +0.38)
+  planned-up-and-down            turn 4 min apart +0.092 (+0.009 to +0.223) 286 pairs  +0.09 (+0.01 to +0.22) | +0.09 (-0.00 to +0.24) | +0.10 (+0.01 to +0.23)
+  planned-up-and-down            vertical 5 min apart +0.101 (+0.002 to +0.273) 549 p  +0.10 (+0.00 to +0.27) | +0.11 (+0.01 to +0.28) | +0.10 (-0.00 to +0.27)
+  sure-course-pace               test, pace: +0.19 (+0.05 to +0.47), 630 pairs, 197 l  +5.10 (-0.90 to +16.20) | +5.90 (+0.60 to +20.30) | +4.70 (-1.40 to +16.00)
+  sure-course-pace               development, sideways: +0.50 (+0.38 to +0.63), 791 p  +10.00 (+2.10 to +18.50) | +9.60 (+1.50 to +18.20) | +6.80 (-2.30 to +15.80)

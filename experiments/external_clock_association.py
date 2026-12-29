@@ -14,7 +14,7 @@ from types import SimpleNamespace
 
 def _clock():
     src = Path(__file__).with_name("external_clock.py")
-    pin = "4c3bb23ac0563945b56c6561f967e76f977663d38cea92fb6f809ba1c26ab894"
+    pin = "d63e883df69eea321b63c6fe1ddd5506f1a3c5c793ce3af8ef611b741e313ea5"
     if (not __debug__ or src.is_symlink() or src.stat().st_size > 100_000
             or sha256(src.read_bytes()).hexdigest() != pin):
         raise ValueError("Check clock module and enable assertions")

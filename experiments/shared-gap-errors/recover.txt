@@ -1,0 +1,9 @@
+pooled masses 5/18 1/6 5/9 coefficients 2/135 -10/27 40/27
+joint all true 1/2 product of marginals 1/6
+seven smaller and duplicate supports OK
+K e 2 1/5 L 3 high separation 1/20 TV at L 0.0773968254 change in high mass 0.06927113703
+K e 2 1/100 L 3 high separation 1/400 TV at L 0.005614674603 change in high mass 0.002882364047
+K e 3 1/5 L 5 high separation 1/10240 TV at L 0.0003853820508 change in high mass 0.000296709794
+K e 3 1/100 L 5 high separation 1/104857600 TV at L 8.239517619e-08 change in high mass 2.166069857e-08
+K e 4 1/5 L 7 high separation 1/5242880 TV at L 2.049972071e-06 change in high mass 9.301967092e-07
+K e 4 1/100 L 7 high separation 1/27487790694400 TV at L 1.229317661e-12 change in high mass 1.23651556e-13

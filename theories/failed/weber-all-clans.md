@@ -4,6 +4,8 @@
 
 2026-12-23 · exploratory (reanalysis on reused S02; as-marked catalogue tolerance) · @lebedevilya · [#1843](https://github.com/DenisSergeevitch/whales2human/pull/1843) · [Plan](../../experiments/weber-all-clans/plan.md) frozen in `0484b25b4` before scoring · [Score](../../experiments/weber-all-clans/score.py) · [Check](../../experiments/weber-all-clans/check.py)
 
+**Added 2026-12-27:** this page covers codas of 5 to 10 clicks only. On four-click codas of the same six clans fixed ms is ahead: `+0.22996 [+0.12740, +0.35031]` against the tie of `+0.00201` here ([4-click audit](../current/weber-4click-audit.md), [#3184](https://github.com/DenisSergeevitch/whales2human/pull/3184)). Uneven rhythms carry it. Many of these codas are from the same days as here, so this is no independent test. No number on this page changes. See the [guide to all pages on this question](../current/timing-error-guide.md).
+
 ## Why this was tested
 
 [T-1427](../current/weber.md) tested even calls (`max/min < 1.3`) and found that as-marked scatter (~7–9 ms) is closer to fixed milliseconds than a fixed percentage in Dominica and the Pacific Regular clan, which supplied 6,147 of 6,391 Pacific calls. Excluding `REG`, `T-1427` had only 244 even calls (`beta_marked = +0.63 [+0.12, +1.17]`). Using leave-one-call-out rhythm templates (`p_{i,k} = s_i * G_{k,-i}`, `r_{i,k} = g_{i,k} - p_{i,k}` in ms, scaled by `m/(m-1)` for the duration constraint) avoids short-gap division bias and lets us test all 7 Pacific clans and both even and uneven rhythmic codas (`402` groups, `10,581` calls, `4,293` outside `REG`).

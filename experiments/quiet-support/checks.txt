@@ -1,0 +1,58 @@
+quiet.py
+S19A + S06 3 dates 6 directions
+Focal rows needing extra interval columns 0
+focal double mapped worn-finite deep gap
+194 0 126 99 59 57
+nominal control-count histogram [(0, 52), (1, 5)]
+quiet times per direction before matching 552 to 1405
+sampled cue-offset cases contained 5803
+distinct cues eligible at least once 61 61
+same eligible cues in the two searches True
+same maxima on each cue for first four schedules True
+ever matching at least once 9 9
+method max controls / cues with 8 / dates / gap >=20 m cues with 8
+sampled individual witnesses then continuous upper bounds
+regular
+  ticks 3 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 2), (2, 6), (3, 1)]
+  upper 3 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 2), (2, 6), (3, 1)]
+apart10
+  ticks 3 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 2), (2, 6), (3, 1)]
+  upper 3 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 2), (2, 6), (3, 1)]
+  panel impossible
+apart60
+  ticks 2 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 8), (2, 1)]
+  upper 2 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 8), (2, 1)]
+apart150
+  ticks 2 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 8), (2, 1)]
+  upper 2 0 0 0
+    best across clocks, histogram among allowed cues [(0, 52), (1, 8), (2, 1)]
+dense
+  ticks 255 9 3 9
+regular-without-speed
+  upper 6 0 0 0
+apart10-without-speed
+  upper 6 0 0 0
+
+check.py
+spacing versus exhaustive subsets 6144
+fractional offset and phase cases 25632
+wear and quiet boundary cases 17005
+scalar replay 194 0 126 99 59 57
+scalar nominal matches [(0, 52), (1, 5)]
+
+index_check.py
+sampled and outer, union sizes 61 61
+maxima from index-based search, grid and three spacings
+3 3 2 2
+3 3 2 2
+ever matchable 9 9
+best dense count 255
+apart10 upper without speed 6
+bounds coincide cue by cue on the four primary schedules

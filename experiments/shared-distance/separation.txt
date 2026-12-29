@@ -1,0 +1,10 @@
+ms, minimum free floor m, returns in free witnesses, blocks with returns 0.5 2.475 366 44
+floor m 1 [('any', 45), ('either', 38), ('mixed', 43), ('single', 40)]
+floor m 5 [('any', 40), ('either', 2), ('mixed', 2), ('single', 40)]
+floor m 10 [('any', 40), ('either', 0), ('mixed', 0), ('single', 40)]
+floor m 20 [('any', 40), ('either', 0), ('mixed', 0), ('single', 40)]
+ms, minimum free floor m, returns in free witnesses, blocks with returns 2.5 12.736425 392 44
+floor m 1 [('any', 45), ('either', 42), ('mixed', 43), ('single', 44)]
+floor m 5 [('any', 45), ('either', 42), ('mixed', 43), ('single', 44)]
+floor m 10 [('any', 45), ('either', 3), ('mixed', 4), ('single', 44)]
+floor m 20 [('any', 44), ('either', 0), ('mixed', 0), ('single', 44)]

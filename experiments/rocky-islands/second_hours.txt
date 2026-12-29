@@ -1,0 +1,23 @@
+Howland      hydrophone 675  with loud clicks and far from known sound  23, taken 20
+Kauai        hydrophone 593  with loud clicks and far from known sound   1, taken  1
+Kauai        hydrophone 736  with loud clicks and far from known sound  11, taken  8
+Kona         hydrophone 595  with loud clicks and far from known sound   4, taken  3
+Kona         hydrophone 691  with loud clicks and far from known sound  16, taken 12
+Kona         hydrophone 716  with loud clicks and far from known sound  32, taken 16
+Kona         hydrophone 730  with loud clicks and far from known sound   2, taken  1
+Kona         hydrophone 863  with loud clicks and far from known sound   6, taken  5
+PHR A        hydrophone 487  with loud clicks and far from known sound   4, taken  4
+PHR A        hydrophone 593  with loud clicks and far from known sound   1, taken  1
+PHR B north  hydrophone 675  with loud clicks and far from known sound  10, taken 10
+PHR B north  hydrophone 678  with loud clicks and far from known sound   6, taken  5
+PHR B north  hydrophone 716  with loud clicks and far from known sound  10, taken  9
+PHR B south  hydrophone 668  with loud clicks and far from known sound   5, taken  5
+PHR B south  hydrophone 695  with loud clicks and far from known sound   8, taken  7
+Saipan       hydrophone 583  with loud clicks and far from known sound  12, taken  7
+Saipan       hydrophone 668  with loud clicks and far from known sound  21, taken 13
+Saipan       hydrophone 691  with loud clicks and far from known sound  15, taken  9
+Saipan       hydrophone 695  with loud clicks and far from known sound  17, taken 12
+Wake east    hydrophone 599  with loud clicks and far from known sound  13, taken 13
+Wake east    hydrophone 730  with loud clicks and far from known sound   6, taken  5
+Wake west    hydrophone 593  with loud clicks and far from known sound   4, taken  4
+170 recordings, 51 GB, 22 hydrophones at 9 places

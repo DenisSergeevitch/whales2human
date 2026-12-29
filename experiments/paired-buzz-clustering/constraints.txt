@@ -1,0 +1,13 @@
+selection rows count_plus individually simultaneously
+primary 815 both 0 0
+primary 815 age 113 112
+primary 815 lag 13 13
+primary 815 count 551 499
+original 779 both 0 0
+original 779 age 103 102
+original 779 lag 13 13
+original 779 count 530 479
+omit_fault_windows 715 both 0 0
+omit_fault_windows 715 age 101 100
+omit_fault_windows 715 lag 13 13
+omit_fault_windows 715 count 474 429

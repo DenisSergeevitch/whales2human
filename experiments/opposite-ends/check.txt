@@ -1,0 +1,12 @@
+direct development 2302 sure pairs, 48 opposite
+direct test 1437 sure pairs, 43 opposite
+deployment [('ble384', 3), ('ble508', 9), ('ble705', 1)]
+13 on 7 dates, 21 tracks 1.458567 0.222840 2.436761
+5 on 5 dates, 10 tracks 0.276521 0.135008 0.485663
+deployment [('ble384', 28), ('ble508', 42), ('ble705', 20), ('wil379', 1)]
+20191030 shared instruments [('ble384', 4), ('ble705', 1)]
+20191031 shared instruments [('ble384', 5), ('ble705', 2)]
+20191105 shared instruments [('ble384', 4), ('ble705', 1)]
+91 on 16 dates, 129 tracks 0.540324 0.212974 0.917191
+50 on 14 dates, 80 tracks 0.468370 0.128814 0.968365
+All linked qualifying pairs also qualify directly.

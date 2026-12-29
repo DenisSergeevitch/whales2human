@@ -1,0 +1,5 @@
+155 whales. The guess: 2.31 km for every whale
+within a factor of 1.5: one microphone 89 = 57 of 100, the guess 103 = 66 of 100, difference -9 (-26 to +9)
+  four microphones say 0 to 1.5 km, 25 whales: one microphone 12, the guess 0
+  four microphones say 1.5 to 3 km, 76 whales: one microphone 44, the guess 76
+  four microphones say 3 to .. km, 54 whales: one microphone 33, the guess 27

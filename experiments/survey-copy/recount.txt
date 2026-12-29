@@ -1,0 +1,12 @@
+7478154 two fixed True joint affine False B then A oldest first (-66, -57) (-64, -60) (-63, -59) (-26, -22) (-27, -23) (-28, -23)
+8535102 two fixed True joint affine False B then A oldest first (-67, -58) (-68, -62) (-66, -60) (-31, -27) (-32, -27) (-33, -28)
+8564466 two fixed True joint affine False B then A oldest first (-68, -62) (-66, -60) (-69, -63) (-32, -27) (-33, -28) (-33, -29)
+8593734 two fixed True joint affine False B then A oldest first (-66, -60) (-69, -63) (-69, -63) (-32, -27) (-33, -28) (-33, -29)
+9444462 two fixed True joint affine False B then A oldest first (-70, -62) (-70, -64) (-72, -63) (-38, -34) (-37, -33) (-38, 101)
+10056366 two fixed True joint affine False B then A oldest first (-69, -63) (-69, -62) (-68, -61) (-39, -34) (-38, -34) (-37, -33)
+10087902 two fixed True joint affine False B then A oldest first (-69, -62) (-68, -61) (-69, -60) (-38, -34) (-37, -33) (-38, -31)
+8545722 two fixed True joint affine False B then A oldest first (-32, -27) (-33, -28) (-33, -29) (-67, -58) (-68, -62) (-66, -60)
+9431406 two fixed True joint affine False B then A oldest first (-38, -34) (-37, -33) (-38, 101) (-69, -62) (-70, -62) (-70, -64)
+10082778 two fixed True joint affine False B then A oldest first (-38, -34) (-37, -33) (-38, -31) (-69, -63) (-69, -62) (-68, -61)
+11594682 two fixed True joint affine False B then A oldest first (-30, 30) (-28, -24) (-27, 36) (-71, -65) (-71, -67) (-72, -68)
+splits 11 of 11

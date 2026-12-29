@@ -1,0 +1,9 @@
+python3 -IB center.py
+lattice denominator 17 K 18496 K,P 665856 [('abstain', 601340), ('excess', 25756), ('persistence', 38760)]
+ambiguous quoted None recentered None
+trace quoted 4732000 recentered 47320
+balanced quoted 25600000 recentered 2560000
+capped quoted 61440000000 recentered 61440000
+boundary quoted None recentered None
+stochastic quoted 16200000 recentered 1620000
+singular control and 90 panels checked

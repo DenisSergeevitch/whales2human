@@ -1,0 +1,134 @@
+A  ONE PLACE LEFT OUT. False lines and lines gone for 100, distance and waves as rank with its range (99 of 100 on either side) or chance
+   all                                false   5.6 (3.4 to 8.2) | gone  71.3 (65.7 to 76.4), 13 ms three times 64 | distance -0.60 (-0.76 to -0.38), 157 whales | waves +0.33, chance 0.0014, 86 recordings
+   without Kauai                      false   5.2 (3.0 to 7.9) | gone  71.5 (65.7 to 76.8), 13 ms three times 64 | distance -0.61 (-0.76 to -0.38), 152 whales | waves +0.32, chance 0.0029, 81 recordings
+   without PHR A                      false   5.8 (3.6 to 8.6) | gone  71.1 (65.4 to 76.4), 13 ms three times 64 | distance -0.59 (-0.75 to -0.37), 154 whales | waves +0.34, chance 0.0011, 81 recordings
+   without PHR B north                false   5.4 (3.2 to 8.1) | gone  71.7 (65.8 to 77.2), 13 ms three times 64 | distance -0.58 (-0.75 to -0.35), 146 whales | waves +0.34, chance 0.0020, 76 recordings
+   without PHR B south                false   4.0 (2.2 to 6.2) | gone  68.7 (62.3 to 74.5), 13 ms three times 61 | distance -0.58 (-0.79 to -0.30), 120 whales | waves +0.35, chance 0.0025, 70 recordings
+   without Kona                       false   5.7 (3.5 to 8.5) | gone  73.1 (67.8 to 78.0), 13 ms three times 65 | distance -0.60 (-0.76 to -0.38), 157 whales | waves +0.33, chance 0.0014, 86 recordings
+   without Saipan                     false   5.5 (3.2 to 8.4) | gone  73.0 (67.2 to 78.2), 13 ms three times 65 | distance -0.61 (-0.78 to -0.37), 144 whales | waves +0.26, chance 0.0192, 71 recordings
+   without Wake east                  false   6.1 (3.6 to 9.3) | gone  72.0 (65.6 to 77.7), 13 ms three times 67 | distance -0.63 (-0.79 to -0.39), 120 whales | waves +0.29, chance 0.0089, 70 recordings
+   without Wake west                  false   5.8 (3.6 to 8.5) | gone  70.5 (64.7 to 75.8), 13 ms three times 64 | distance -0.60 (-0.77 to -0.37), 153 whales | waves +0.32, chance 0.0015, 83 recordings
+   without Howland                    false   5.6 (3.4 to 8.2) | gone  71.3 (65.7 to 76.4), 13 ms three times 64 | distance -0.60 (-0.76 to -0.38), 157 whales | waves +0.33, chance 0.0014, 86 recordings
+   without Ladd                       false   7.0 (4.2 to 10.2) | gone  70.0 (63.6 to 75.7), 13 ms three times 62 | distance -0.61 (-0.78 to -0.35), 110 whales | waves +0.40, chance 0.0007, 70 recordings
+
+B  ONE RECORDER LEFT OUT: the least and the most that each number becomes
+   false lines for 100    +4.78 without phr_b_11 to +6.97 without ladd_d_03
+   lines gone of 100      +69.26 without phr_b_13 to +72.61 without phr_b_09
+   distance, rank         -0.62 without wake_s_04 to -0.58 without phr_b_13
+   waves, rank            +0.28 without saipan_a_03 to +0.40 without ladd_d_03
+
+C  OTHER LIMITS FOR A CLEAN RECORDING. Lines at least; turned round for each line at most (the plan: 5 and .20). Tighter ones for all four steps, looser ones for step 1 only
+    5 lines, 0.20: 117 clean | false   5.6 (3.4 to 8.2) | gone  71.3 (65.7 to 76.4), 13 ms three times 64 | distance -0.60 (-0.76 to -0.38), 157 whales | waves +0.33, chance 0.0014, 86 recordings
+    3 lines, 0.20: 134 clean | false   5.6 (3.4 to 8.1)
+    8 lines, 0.20: 101 clean | false   5.7 (3.5 to 8.5) | gone  73.6 (68.0 to 78.6), 13 ms three times 66 | distance -0.60 (-0.75 to -0.38), 156 whales | waves +0.32, chance 0.0024, 84 recordings
+   12 lines, 0.20:  84 clean | false   5.9 (3.5 to 8.7) | gone  75.8 (70.3 to 80.9), 13 ms three times 68 | distance -0.60 (-0.75 to -0.36), 155 whales | waves +0.30, chance 0.0079, 77 recordings
+   20 lines, 0.20:  68 clean | false   4.6 (2.8 to 6.8) | gone  77.1 (71.1 to 82.6), 13 ms three times 71 | distance -0.57 (-0.75 to -0.36), 150 whales | waves +0.27, chance 0.0223, 64 recordings
+    5 lines, 0.10: 108 clean | false   4.0 (2.2 to 6.7) | gone  68.9 (63.1 to 74.4), 13 ms three times 62 | distance -0.58 (-0.77 to -0.30), 137 whales | waves +0.39, chance 0.0003, 76 recordings
+    5 lines, 0.05:  96 clean | false   3.4 (1.5 to 6.3) | gone  68.7 (62.6 to 74.4), 13 ms three times 61 | distance -0.55 (-0.74 to -0.22), 115 whales | waves +0.37, chance 0.0022, 66 recordings
+    5 lines, 0.30: 120 clean | false   5.7 (3.5 to 8.2)
+    5 lines, 0.50: 125 clean | false   5.8 (3.6 to 8.3)
+   every recording, clean or not: 803 of 4599 = 17.5 of 100 (7.9 to 28.8), 296 recordings
+   only lines with a score of 7.0 or more: 201 of 3575 = 5.6 of 100 (3.4 to 8.2), 149 recordings
+   only lines with a score of 7.5 or more: 145 of 2717 = 5.3 of 100 (3.1 to 8.1), 140 recordings
+   only lines with a score of 8.0 or more: 70 of 1768 = 4.0 of 100 (2.3 to 6.0), 116 recordings
+   only lines with a score of 8.5 or more: 41 of 1113 = 3.7 of 100 (1.7 to 6.1), 93 recordings
+
+D  WHICH RECORDINGS ARE NOT CLEAN? lines/turned round
+   Kauai          5 of  13 clean; 5 have too few lines, 3 too many false ones: kauai_a_05_20160721_232300 4/27, kauai_a_05_20170323_045930 54/15, kauai_a_05_20170415_084030 24/8
+   PHR A          7 of  15 clean; 8 have too few lines, 0 too many false ones: 
+   PHR B north   16 of  31 clean; 12 have too few lines, 3 too many false ones: phr_b_09_20160209_130345 56/18, phr_b_10_20160928_013000 7/2, phr_b_10_20170124_063230 12/4
+   PHR B south   21 of  42 clean; 17 have too few lines, 4 too many false ones: phr_b_11_20180204_012959 40/29, phr_b_12_20181024_120114 18/18, phr_b_12_20190226_120000 135/108, phr_b_16_20240226_191230 2/22
+   Kona           7 of  50 clean; 40 have too few lines, 3 too many false ones: hawaii_k_14_20130205_104115 19/16, hawaii_k_17_20140523_013500 6/2, hawaii_k_23_20160730_025230 14/18
+   Saipan        21 of  80 clean; 54 have too few lines, 5 too many false ones: saipan_a_07_20160612_162145 4/3, saipan_a_07_20160721_112615 6/2, saipan_a_07_20161017_215715 2/5, saipan_a_07_20170309_215500 83/20, saipan_a_07_20170427_173945 0/2
+   Wake east     20 of  42 clean; 22 have too few lines, 0 too many false ones: 
+   Wake west      3 of   3 clean; 0 have too few lines, 0 too many false ones: 
+   Howland        0 of   2 clean; 0 have too few lines, 2 too many false ones: howland_a_01_20170710_234000 279/266, howland_a_01_20170712_124115 87/87
+   Ladd          17 of  18 clean; 1 have too few lines, 0 too many false ones: 
+
+E  EVERY RECORDER: recordings, clean ones, lines, false ones, lines gone, whales, rank of distance, tails, rank of waves
+   kauai_a_05      13   5   223   55     34 of   51     5 +0.60     5 +0.60
+   phr_a_01         9   7   140    0     46 of   61     3 +nan     5 -0.10
+   phr_a_06         6   0     9    0      0 of    0     0 +nan     0 +nan
+   phr_b_08         7   4    72    0     22 of   28     2 +nan     2 +nan
+   phr_b_09        17  10   225   25     39 of   76     5 -0.90     6 +0.66
+   phr_b_10         7   2   116   11     37 of   39     4 -0.80     2 +nan
+   phr_b_11         8   4   133   36     39 of   43     1 +nan     3 +nan
+   phr_b_12        16   8   395  142     68 of  104     9 -0.73     5 +0.30
+   phr_b_13        17   9   501   40    124 of  141    27 -0.73     8 +0.14
+   phr_b_16         1   0     2   22      0 of    0     0 +nan     0 +nan
+   hawaii_k_06      1   0     0    0      0 of    0     0 +nan     0 +nan
+   hawaii_k_10      2   0     0    0      0 of    0     0 +nan     0 +nan
+   hawaii_k_11      2   1     7    0      0 of    6     0 +nan     0 +nan
+   hawaii_k_14      1   0    19   16      0 of    0     0 +nan     0 +nan
+   hawaii_k_16      3   0     0    1      0 of    0     0 +nan     0 +nan
+   hawaii_k_17      4   0     8    2      0 of    0     0 +nan     0 +nan
+   hawaii_k_22      1   0     2    0      0 of    0     0 +nan     0 +nan
+   hawaii_k_23      2   0    14   18      0 of    0     0 +nan     0 +nan
+   hawaii_k_27     12   1    19    1      5 of    5     0 +nan     0 +nan
+   hawaii_k_28      7   3    21    0      7 of   14     0 +nan     0 +nan
+   hawaii_k_29      5   1    24    0      4 of   12     0 +nan     0 +nan
+   hawaii_k_30     10   1    31    0      5 of   22     0 +nan     0 +nan
+   saipan_a_03     24   7   170    7     38 of   51     5 -0.70     6 +0.60
+   saipan_a_05      9   4    88    4     16 of   32     2 +nan     4 +0.40
+   saipan_a_06     22   5   134    3     19 of   38     3 +nan     3 +nan
+   saipan_a_07     25   5   189   33     21 of   36     3 +nan     2 +nan
+   wake_s_03        5   1    73    7     15 of   23     3 +nan     0 +nan
+   wake_s_04       20  16   547   12    141 of  190    33 -0.43    13 +0.66
+   wake_s_05       17   3    56    0     10 of   29     1 +nan     3 +nan
+   wake_s_01        3   3   115    0     40 of   42     4 -0.80     3 +nan
+   howland_a_01     2   0   366  353      0 of    0     0 +nan     0 +nan
+   ladd_d_03       18  17   900   15    176 of  227    47 -0.55    16 +0.17
+
+F  LINES THAT ARE LEFT after the cleaning, by delay, score and drift
+   delay, ms: 25 to 50: 34 of 66 gone, three times 32, once 28, control 11; 50 to 80: 83 of 158 gone, three times 78, once 63, control 8; 80 to 120: 72 of 124 gone, three times 68, once 55, control 11; 120 to 200: 138 of 214 gone, three times 124, once 89, control 4; 200 to 9999: 579 of 708 gone, three times 512, once 326, control 58
+   score: 7 to 7.5: 179 of 247 gone, three times 168, once 128, control 47; 7.5 to 8: 181 of 288 gone, three times 156, once 111, control 16; 8 to 8.5: 156 of 234 gone, three times 140, once 81, control 7; 8.5 to 99: 390 of 501 gone, three times 350, once 241, control 22
+   drift, ms a second: 0 to 0.05: 180 of 292 gone, three times 172, once 128, control 18; 0.05 to 0.3: 357 of 502 gone, three times 318, once 221, control 28; 0.3 to 0.7: 218 of 284 gone, three times 189, once 120, control 19; 0.7 to 1.3: 121 of 159 gone, three times 105, once 69, control 20; 1.3 to 9: 30 of 33 gone, three times 30, once 23, control 7
+
+G  DISTANCE with other depths of the whales, other tones, and the loudness
+   whales  200 m deep, never below .8 of the microphone: rank -0.57, -8.4 dB a km up to 2 km
+   whales  300 m deep, never below .8 of the microphone: rank -0.59, -6.0 dB a km up to 2 km
+   whales  430 m deep, never below .8 of the microphone: rank -0.60, -4.6 dB a km up to 2 km
+   whales  600 m deep, never below .8 of the microphone: rank -0.60, -8.0 dB a km up to 2 km
+   whales  800 m deep, never below .8 of the microphone: rank -0.61, -7.2 dB a km up to 2 km
+   whales 1000 m deep, never below .8 of the microphone: rank -0.60, -10.5 dB a km up to 2 km
+   other tones, high less low, kHz: 6-10 less 3-6 +0.08, 10-16 less 3-6 -0.06, 16-25 less 3-6 -0.30, 25-40 less 3-6 -0.44, 40-60 less 3-6 -0.22, 10-16 less 6-10 -0.20, 16-25 less 6-10 -0.41, 25-40 less 6-10 -0.55, 40-60 less 6-10 -0.34, 16-25 less 10-16 -0.58, 25-40 less 10-16 -0.60, 40-60 less 10-16 -0.25, 25-40 less 16-25 -0.21, 40-60 less 16-25 +0.28, 40-60 less 25-40 +0.59
+   loudness alone +0.08
+   0 to 1 km:  13 whales, high tones +5.1 dB beside the middle of their place
+   1 to 2 km:  46 whales, high tones +1.3 dB beside the middle of their place
+   2 to 4 km:  52 whales, high tones -1.4 dB beside the middle of their place
+   4 to .. km:  46 whales, high tones -2.0 dB beside the middle of their place
+
+H  WAVES: every recorder with two recordings or more, tail (ln, 200 ms) against wind (m/s)
+   kauai_a_05     2.6:+2.36 4.4:+1.76 4.5:+1.98 5.0:+2.55 8.1:+2.51
+   ladd_d_03      1.7:+1.91 2.8:+2.43 3.0:+1.09 3.8:+1.74 3.9:+2.03 4.0:+1.72 4.8:+1.71 5.6:+1.87 5.8:+2.20 6.2:+1.81 6.5:+2.06 7.4:+2.09 9.8:+1.89 10.4:+1.77 10.7:+1.99 10.8:+1.94
+   phr_a_01       4.6:+2.03 8.1:+2.26 9.3:+2.51 9.7:+1.91 12.9:+2.20
+   phr_b_08       3.8:+1.05 7.8:+1.40
+   phr_b_09       4.3:+1.48 4.9:+2.45 6.0:+1.71 9.4:+1.98 9.8:+2.22 10.2:+2.75
+   phr_b_10       4.8:+2.69 7.8:+1.72
+   phr_b_11       2.3:+1.90 3.0:+2.31 3.6:+1.17
+   phr_b_12       5.7:+1.34 5.8:+2.37 6.8:+2.13 7.0:+2.02 9.8:+2.21
+   phr_b_13       3.9:+2.11 4.6:+1.44 5.0:+2.31 6.0:+1.59 6.6:+2.07 6.6:+2.00 9.2:+2.64 11.5:+2.04
+   saipan_a_03    4.0:+1.67 4.3:+1.04 4.4:+1.45 6.6:+1.60 7.3:+2.37 7.5:+2.30
+   saipan_a_05    4.5:+0.87 6.2:+2.33 6.2:+1.77 9.4:+2.27
+   saipan_a_06    7.6:+1.93 7.8:+2.53 8.6:+1.84
+   saipan_a_07    6.9:+1.42 9.6:+1.67
+   wake_s_01      7.9:+1.86 8.6:+1.69 11.1:+1.85
+   wake_s_04      3.0:+1.38 5.0:+1.47 5.3:+1.86 5.9:+1.70 6.1:+2.24 6.7:+1.71 6.8:+1.87 6.8:+1.76 7.2:+2.04 7.7:+1.91 7.7:+2.08 8.2:+1.97 8.7:+1.88
+   wake_s_05      3.1:+0.92 5.0:+1.68 8.0:+1.31
+    3 tails or more: 96 recordings of 16 recorders, wind +0.33, chance 0.0019; noise out +0.20; the click itself -0.42
+    5 tails or more: 86 recordings of 16 recorders, wind +0.33, chance 0.0014; noise out +0.21; the click itself -0.39
+    8 tails or more: 71 recordings of 16 recorders, wind +0.31, chance 0.0097; noise out +0.18; the click itself -0.40
+   12 tails or more: 58 recordings of 14 recorders, wind +0.22, chance 0.0705; noise out +0.13; the click itself -0.42
+
+I  TWO NUMBERS with fewer or more recordings of a hydrophone in both tables, and each hydrophone left out
+   1 recordings: 11 hydrophones; what comes back +0.45 (chance 0.0857; one left out +0.37 to +0.76; noise and loudness out +0.66), the stretch +0.10 (chance 0.3852; one left out -0.08 to +0.47; noise and loudness out +0.26)
+
+J  ARE THE FALSE LINES FALSE? If an echo is louder than its click, the search with time turned round starts at the echo and finds the click before it, at the same delay. Lines turned round that have a line in the right sense within 15 s and 3 ms, by chance: with the delays of the next recording
+   Kauai        clean recordings: 0 of 5 are such mirror images, by chance 0
+   PHR B north  clean recordings: 2 of 12 are such mirror images, by chance 0
+   PHR B south  clean recordings: 11 of 63 are such mirror images, by chance 0
+   Kona         clean recordings: 1 of 1 are such mirror images, by chance 0
+   Saipan       clean recordings: 5 of 15 are such mirror images, by chance 0
+   Wake east    clean recordings: 4 of 18 are such mirror images, by chance 0
+   Ladd         clean recordings: 2 of 15 are such mirror images, by chance 0
+   all          clean recordings: 25 of 129 are such mirror images, by chance 1

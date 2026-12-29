@@ -1,0 +1,18 @@
+Places without a call. All clicks behind the place fainter, and those below 18 dB struck. Changes in hundredths of the ln, + is slower.
+  0 dB less: clicks behind over before +0.074 (mean ln), of 357 listeners 24% lost, 18% slower and 16% faster than the cut; the count reads -0.18 +- 0.31 at 170 calls
+  3 dB less: clicks behind over before -0.404 (mean ln), of 357 listeners 40% lost, 17% slower and 11% faster than the cut; the count reads +0.42 +- 0.34 at 143 calls; at the 143 calls that stay it moves by +0.48 +- 0.17, without rows by -0.13 +- 0.47
+  6 dB less: clicks behind over before -0.974 (mean ln), of 357 listeners 57% lost, 12% slower and 8% faster than the cut; the count reads +0.34 +- 0.40 at 109 calls; at the 109 calls that stay it moves by +0.58 +- 0.28, without rows by -0.12 +- 0.70
+  9 dB less: clicks behind over before -1.627 (mean ln), of 357 listeners 76% lost, 7% slower and 3% faster than the cut; the count reads +0.99 +- 0.50 at 74 calls; at the 74 calls that stay it moves by +0.79 +- 0.40, without rows by -0.18 +- 0.83
+A whale planted at the 280 places, twice, one of 257 real rows of other encounters:
+  going on evenly, 0 dB less: 75% followed, reads -0.00 +- 0.17
+  going on evenly, 3 dB less: 65% followed, reads +0.15 +- 0.18
+  going on evenly, 6 dB less: 48% followed, reads +0.35 +- 0.22
+  going on evenly, 9 dB less: 25% followed, reads -0.00 +- 0.33
+  slower by 3%, 0 dB less: 75% followed, reads +1.89 +- 0.18
+  slower by 3%, 3 dB less: 65% followed, reads +2.03 +- 0.19
+  slower by 3%, 6 dB less: 47% followed, reads +2.18 +- 0.22
+  slower by 3%, 9 dB less: 25% followed, reads +1.98 +- 0.32
+Made-up studies, 4,000 each. Nobody changes its pace, but all clicks behind the calls are fainter:
+  3 dB less, 29% of the calls with a listener lose it: "slower" 30.8%, "and more than before it" 22.1% against the places as they are, 4.8% if the places with as many clicks missing count too (rule 8a takes 2.5 to 3.5 dB in 95% of the studies)
+  6 dB less, 45% of the calls with a listener lose it: "slower" 17.9%, "and more than before it" 14.4% against the places as they are, 4.0% if the places with as many clicks missing count too (rule 8a takes 5.5 to 6.5 dB in 95% of the studies)
+  9 dB less, 63% of the calls with a listener lose it: "slower" 59.1%, "and more than before it" 51.7% against the places as they are, 5.9% if the places with as many clicks missing count too (rule 8a takes 8.5 to 9.5 dB in 95% of the studies)

@@ -1,0 +1,45 @@
+all whales: 380 tracks of 168 whales on 68 dates, drift in the middle 0.109 degrees a minute
+  current of the hour  +0.10 (-0.13 to +0.29), turned whales reach it in 14.7%
+    slowly             +0.27 (+0.03 to +0.45), turned whales reach it in 0.6%
+    tide               -0.09 (-0.31 to +0.14), turned whales reach it in 81.6%
+  carried, own speed 0.00 m/s,  2.2 km away: +0.98 (+0.97 to +0.99), as low as heard in 0.0%
+  carried, own speed 0.10 m/s,  2.4 km away: +0.81 (+0.72 to +0.87), as low as heard in 0.0%
+  carried, own speed 0.15 m/s,  3.1 km away: +0.59 (+0.43 to +0.72), as low as heard in 0.0%
+  carried, own speed 0.20 m/s,  4.0 km away: +0.46 (+0.28 to +0.61), as low as heard in 0.0%
+  carried, own speed 0.30 m/s,  6.2 km away: +0.31 (+0.11 to +0.49), as low as heard in 1.8%
+  carried, own speed 0.50 m/s, 10.9 km away: +0.18 (-0.03 to +0.39), as low as heard in 21.1%
+  carried, own speed 1.00 m/s, 22.2 km away: +0.10 (-0.12 to +0.31), as low as heard in 50.0%
+whales in no pair of the score: 233 tracks of 139 whales on 66 dates, drift in the middle 0.105 degrees a minute
+  current of the hour  -0.10 (-0.35 to +0.15), turned whales reach it in 81.1%
+    slowly             +0.20 (-0.09 to +0.46), turned whales reach it in 6.9%
+    tide               -0.27 (-0.47 to -0.03), turned whales reach it in 99.0%
+  carried, own speed 0.00 m/s,  2.3 km away: +0.98 (+0.96 to +0.99), as low as heard in 0.0%
+  carried, own speed 0.10 m/s,  2.5 km away: +0.81 (+0.71 to +0.88), as low as heard in 0.0%
+  carried, own speed 0.15 m/s,  3.2 km away: +0.61 (+0.43 to +0.75), as low as heard in 0.0%
+  carried, own speed 0.20 m/s,  4.2 km away: +0.47 (+0.27 to +0.65), as low as heard in 0.0%
+  carried, own speed 0.30 m/s,  6.4 km away: +0.32 (+0.10 to +0.52), as low as heard in 0.0%
+  carried, own speed 0.50 m/s, 11.2 km away: +0.19 (-0.05 to +0.42), as low as heard in 1.0%
+  carried, own speed 1.00 m/s, 23.0 km away: +0.10 (-0.14 to +0.34), as low as heard in 4.9%
+whales in a pair of the score: 147 tracks of 72 whales on 23 dates, drift in the middle 0.119 degrees a minute
+  current of the hour  +0.38 (+0.09 to +0.57), turned whales reach it in 0.2%
+    slowly             +0.36 (+0.03 to +0.52), turned whales reach it in 0.7%
+    tide               +0.19 (-0.16 to +0.51), turned whales reach it in 7.1%
+  carried, own speed 0.00 m/s,  2.1 km away: +0.99 (+0.98 to +1.00), as low as heard in 0.0%
+  carried, own speed 0.10 m/s,  2.2 km away: +0.81 (+0.67 to +0.90), as low as heard in 0.0%
+  carried, own speed 0.15 m/s,  2.8 km away: +0.57 (+0.29 to +0.77), as low as heard in 8.3%
+  carried, own speed 0.20 m/s,  3.6 km away: +0.42 (+0.11 to +0.67), as low as heard in 40.8%
+  carried, own speed 0.30 m/s,  5.7 km away: +0.28 (-0.04 to +0.56), as low as heard in 73.8%
+  carried, own speed 0.50 m/s, 10.0 km away: +0.17 (-0.17 to +0.48), as low as heard in 90.6%
+  carried, own speed 1.00 m/s, 20.4 km away: +0.09 (-0.25 to +0.41), as low as heard in 96.2%
+the frame turned to where the score is highest, all whales
+  heard: +0.16 with 50 degrees more, +0.10 as written
+  carried, own speed 0.10 m/s: +0.81 (+0.72 to +0.88), as low as heard in 0.0%
+  carried, own speed 0.15 m/s: +0.60 (+0.45 to +0.73), as low as heard in 0.0%
+  carried, own speed 0.20 m/s: +0.47 (+0.29 to +0.63), as low as heard in 0.0%
+  carried, own speed 0.30 m/s: +0.33 (+0.13 to +0.51), as low as heard in 4.3%
+  carried, own speed 0.50 m/s: +0.22 (+0.06 to +0.41), as low as heard in 26.6%
+  carried, own speed 1.00 m/s: +0.16 (+0.03 to +0.35), as low as heard in 51.3%
+other layers, all whales, frame as written
+  620 to 800 m: +0.10, 380 tracks, middle speed 0.12 m/s
+  800 to 1000 m: +0.11, 380 tracks, middle speed 0.12 m/s
+  1000 to 1200 m: -0.01, 380 tracks, middle speed 0.08 m/s

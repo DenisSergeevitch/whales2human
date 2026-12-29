@@ -1,0 +1,18 @@
+bleAMAR384, 9 degrees      rough vertical +0.36 (+0.30 to +0.44), 2866 pairs, 49 days | echo vertical +0.37 (+0.29 to +0.44), 2393 pairs, 45 days | 20 degrees wrong +0.35 +0.33 +0.32 +0.36 +0.33 +0.37
+bleAMAR501, 10 degrees     rough vertical +0.33 (+0.22 to +0.56), 232 pairs, 21 days | echo vertical +0.42 (+0.25 to +0.56), 201 pairs, 18 days | 20 degrees wrong +0.44 +0.43 +0.44 +0.45 +0.38 +0.40
+bleAMAR508, 10 degrees     rough vertical +0.30 (+0.18 to +0.34), 2985 pairs, 14 days | echo vertical +0.29 (+0.21 to +0.33), 2241 pairs, 14 days | 20 degrees wrong +0.34 +0.34 +0.37 +0.36 +0.35 +0.33
+bleAMAR705, 7 degrees      rough vertical +0.33 (+0.21 to +0.44), 2281 pairs, 38 days | echo vertical +0.34 (+0.22 to +0.47), 2010 pairs, 37 days | 20 degrees wrong +0.38 +0.36 +0.36 +0.38 +0.37 +0.40
+chbAMAR706, 20 degrees     rough vertical +1.00 (+1.00 to +1.00), 4 pairs, 1 days | echo vertical +0.62 (-1.00 to +1.00), 5 pairs, 2 days | 20 degrees wrong +0.89 -0.56 +0.74 +1.00 -0.34 +0.53
+savAMAR505, 4 degrees      rough vertical +0.53 (-0.19 to +0.55), 13 pairs, 2 days | echo vertical +0.50 (-0.08 to +0.51), 12 pairs, 2 days | 20 degrees wrong +0.50 +0.48 +0.38 +0.45 +0.43 +0.90
+savAMAR509, 9 degrees      rough vertical +0.44 (+0.14 to +0.57), 147 pairs, 15 days | echo vertical +0.59 (+0.33 to +0.75), 129 pairs, 14 days | 20 degrees wrong +0.53 +0.38 +0.58 +0.56 +0.44 +0.62
+savAMAR510, 9 degrees      rough vertical +0.36 (-0.95 to +0.57), 16 pairs, 4 days | echo vertical +0.72 (+0.61 to +1.00), 18 pairs, 4 days | 20 degrees wrong +0.62 +0.30 +0.16 +0.81 +0.49 -0.04
+savAMAR679, 18 degrees     rough vertical +0.60 (+0.20 to +0.93), 65 pairs, 8 days | echo vertical +0.49 (+0.09 to +0.93), 44 pairs, 8 days | 20 degrees wrong +0.55 +0.51 +0.75 +0.66 +0.53 +0.72
+vacAMAR510, 2 degrees      rough vertical +0.64 (+0.45 to +0.81), 68 pairs, 27 days | echo vertical +0.68 (+0.48 to +0.83), 65 pairs, 28 days | 20 degrees wrong +0.66 +0.57 +0.72 +0.60 +0.61 +0.66
+wilAMAR379, 15 degrees     rough vertical +0.96 (+0.66 to +1.00), 14 pairs, 5 days | echo vertical +0.79 (+0.44 to +0.94), 9 pairs, 4 days | 20 degrees wrong +0.96 +0.52 +0.70 +0.74 +0.99 +0.98
+wilAMAR504, 9 degrees      rough vertical +0.44 (+0.19 to +1.00), 10 pairs, 3 days | echo vertical +0.61 (+0.49 to +1.00), 8 pairs, 3 days | 20 degrees wrong +0.74 +0.71 +0.82 +0.69 +0.79 +0.65
+wilAMAR511, 6 degrees      rough vertical +0.54 (-1.00 to +0.72), 19 pairs, 4 days | echo vertical +0.60 (-1.00 to +0.84), 19 pairs, 4 days | 20 degrees wrong +0.67 +0.42 +0.53 +0.55 +0.40 +0.75
+wilAMAR532, 12 degrees     rough vertical 2 pairs | echo vertical 2 pairs | 20 degrees wrong 
+all                        rough vertical +0.35 (+0.30 to +0.39), 8722 pairs, 184 days | echo vertical +0.35 (+0.30 to +0.42), 7156 pairs, 175 days | 20 degrees wrong +0.37 +0.35 +0.37 +0.38 +0.36 +0.38
+without bleAMAR384         rough vertical +0.34 (+0.28 to +0.39), 5856 pairs, 144 days | echo vertical +0.34 (+0.29 to +0.42), 4763 pairs, 140 days | 20 degrees wrong +0.38 +0.36 +0.39 +0.39 +0.37 +0.38
+without chbAMAR706         rough vertical +0.34 (+0.30 to +0.39), 8718 pairs, 183 days | echo vertical +0.35 (+0.30 to +0.41), 7151 pairs, 173 days | 20 degrees wrong +0.37 +0.35 +0.37 +0.38 +0.36 +0.38
+without both               rough vertical +0.33 (+0.28 to +0.40), 5852 pairs, 143 days | echo vertical +0.34 (+0.29 to +0.42), 4758 pairs, 138 days | 20 degrees wrong +0.38 +0.36 +0.39 +0.39 +0.37 +0.38

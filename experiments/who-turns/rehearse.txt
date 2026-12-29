@@ -1,0 +1,24 @@
+own: 17 calls on 10 days {'sw14_106': 2, 'sw14_114': 3, 'sw15_061': 3, 'sw15_078': 1, 'sw15_085': 1, 'sw15_090': 1, 'sw15_091': 1, 'sw15_100': 1, 'sw16_103': 1, 'sw16_133': 3}
+  the call makes a whale leave in   0% of the cases: more by +0.012 (spread 0.064, by lot 0.063) | "more" in   3%, "less" in   2% | the limits hold the truth in  88%
+       with every minute alike: more by +0.030, "more" in   6%, "less" in   1% | both ways, as rule 8 asks: "more" in   3%, "less" in   1%
+       the same stand-ins, no call among them, against the moments 15 to 54 min away: more by +0.449, "more" in 100%
+  the call makes a whale leave in  25% of the cases: more by +0.102 (spread 0.073, by lot 0.063) | "more" in  38%, "less" in   0% | the limits hold the truth in  89%
+       with every minute alike: more by +0.121, "more" in  46%, "less" in   0% | both ways, as rule 8 asks: "more" in  38%, "less" in   0%
+  the call makes a whale leave in  50% of the cases: more by +0.183 (spread 0.072, by lot 0.063) | "more" in  80%, "less" in   0% | the limits hold the truth in  89%
+       with every minute alike: more by +0.202, "more" in  84%, "less" in   0% | both ways, as rule 8 asks: "more" in  80%, "less" in   0%
+  the call makes a whale leave in 100% of the cases: more by +0.344 (spread 0.014, by lot 0.063) | "more" in 100%, "less" in   0% | the limits hold the truth in 100%
+       with every minute alike: more by +0.363, "more" in 100%, "less" in   0% | both ways, as rule 8 asks: "more" in 100%, "less" in   0%
+  the same without any effect, the stand-ins picked by the minute: more by +0.014 (spread 0.063, by lot 0.064) | "more" in   4%, "less" in   1% | the limits hold the truth in  91%
+       with every minute alike: more by +0.039, "more" in   8%, "less" in   0% | both ways, as rule 8 asks: "more" in   4%, "less" in   0%
+other: 21 calls on 7 days {'sw15_061': 3, 'sw15_085': 1, 'sw15_090': 8, 'sw15_091': 3, 'sw15_100': 2, 'sw16_103': 2, 'sw16_133': 2}
+  the call makes a whale leave in   0% of the cases: more by -0.002 (spread 0.074, by lot 0.072) | "more" in   2%, "less" in   3% | the limits hold the truth in  88%
+       with every minute alike: more by +0.026, "more" in   7%, "less" in   2% | both ways, as rule 8 asks: "more" in   2%, "less" in   2%
+       the same stand-ins, no call among them, against the moments 15 to 54 min away: more by +0.353, "more" in  98%
+  the call makes a whale leave in  25% of the cases: more by +0.113 (spread 0.095, by lot 0.072) | "more" in  35%, "less" in   0% | the limits hold the truth in  85%
+       with every minute alike: more by +0.141, "more" in  52%, "less" in   0% | both ways, as rule 8 asks: "more" in  35%, "less" in   0%
+  the call makes a whale leave in  50% of the cases: more by +0.239 (spread 0.090, by lot 0.072) | "more" in  84%, "less" in   0% | the limits hold the truth in  91%
+       with every minute alike: more by +0.267, "more" in  93%, "less" in   0% | both ways, as rule 8 asks: "more" in  84%, "less" in   0%
+  the call makes a whale leave in 100% of the cases: more by +0.484 (spread 0.014, by lot 0.072) | "more" in 100%, "less" in   0% | the limits hold the truth in 100%
+       with every minute alike: more by +0.511, "more" in 100%, "less" in   0% | both ways, as rule 8 asks: "more" in 100%, "less" in   0%
+  the same without any effect, the stand-ins picked by the minute: more by -0.016 (spread 0.068, by lot 0.072) | "more" in   0%, "less" in   3% | the limits hold the truth in  89%
+       with every minute alike: more by +0.010, "more" in   2%, "less" in   2% | both ways, as rule 8 asks: "more" in   0%, "less" in   2%

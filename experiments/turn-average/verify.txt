@@ -1,0 +1,9 @@
+compared block decisions 44010
+largest radius difference, degrees 1.4e-07
+date-balanced original, mean shifted
+joint 0.517459 0.490850
+separate 0.509887 0.513424
+difference 0.500837 0.493086
+earlier M 0.523594 0.482446
+later M 0.514381 0.503479
+original A 0.652583 0.498524

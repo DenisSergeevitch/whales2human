@@ -1,0 +1,14 @@
+131 pairs, likeness +0.25. Water taken out as for whales at 21.2 km: +0.24, the lowest of all distances
+  at  2 km +0.40
+  at  3 km +0.37
+  at  5 km +0.30
+  at 10 km +0.25
+  at 20 km +0.24
+made-up whales: own speed, likeness, what is left after the water is taken out (95%), as much left as in the real ones, and that among those as alike as the real ones
+  0.05 m/s  +0.67  -0.03 (-0.33 to +0.31)  5.6%  5.6% of 3000
+  0.10 m/s  +0.40  -0.04 (-0.33 to +0.28)  4.2%  4.9% of 2532
+  0.15 m/s  +0.18  -0.05 (-0.34 to +0.27)  3.5%  10.2% of 1041
+  0.20 m/s  +0.10  -0.05 (-0.34 to +0.27)  3.5%  18.6% of 566
+  0.30 m/s  +0.04  -0.04 (-0.33 to +0.26)  3.1%  27.4% of 343
+  0.50 m/s  +0.01  -0.05 (-0.33 to +0.28)  4.2%  51.7% of 238
+the current of another moment leaves +0.23 (+0.10 to +0.25), as little as the real one in 62.6%

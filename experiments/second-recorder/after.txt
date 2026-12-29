@@ -1,0 +1,26 @@
+VAC2018-510
+  score limit 3.6: planted 5.8 dB 136/150, nothing 21/150; 1365: raw 72.9%, beside 21.1%, corrected 65.6% (61.1 to 69.5); rule of use 53.5%, others 77.4%
+  score limit 5: planted 5.8 dB 129/150, nothing 19/150; 1365: raw 70.3%, beside 18.2%, corrected 63.8% (59.0 to 67.8); rule of use 50.4%, others 74.9%
+  score limit 7: planted 5.8 dB 116/150, nothing 13/150; 1365: raw 67.3%, beside 16.0%, corrected 61.0% (55.8 to 65.3); rule of use 46.9%, others 72.0%
+  score limit 10: planted 5.8 dB 98/150, nothing 11/150; 1365: raw 63.9%, beside 13.6%, corrected 58.2% (52.2 to 62.7); rule of use 41.8%, others 69.0%
+  score limit 20: planted 5.8 dB 68/150, nothing 6/150; 1365: raw 53.8%, beside 9.0%, corrected 49.2% (42.5 to 54.2); rule of use 32.0%, others 58.8%
+  pace 0 to 0.5 s, 601: raw 70.4%, beside 20.0%, corrected 63.0% (58.0 to 68.1)
+  pace 0.5 to 0.7 s, 537: raw 78.2%, beside 22.8%, corrected 71.8% (68.2 to 74.9)
+  pace 0.7 to 1.4 s, 227: raw 67.0%, beside 19.6%, corrected 58.9% (49.1 to 67.5)
+  rule of use, 256: raw 53.5%, beside 18.2%, corrected 43.1% (35.7 to 52.1)
+  others, 1109: raw 77.4%, beside 21.7%, corrected 71.1% (67.4 to 74.6)
+  finds before beginnings: median score 41.6, median clicks 50; beside: median score 16.1
+  finds with nothing planted: 21 on 15 days, most on one day 3; 12 with 20 clicks or more; 15 with no followed whale in that minute
+BLE2018-384
+  score limit 3.6: planted 5.8 dB 195/230, nothing 20/230; 1272: raw 55.7%, beside 14.3%, corrected 48.3% (43.9 to 52.1); rule of use 25.2%, others 61.7%
+  score limit 5: planted 5.8 dB 176/230, nothing 17/230; 1272: raw 54.5%, beside 13.2%, corrected 47.5% (42.5 to 51.8); rule of use 24.3%, others 60.5%
+  score limit 7: planted 5.8 dB 159/230, nothing 15/230; 1272: raw 52.8%, beside 12.3%, corrected 46.2% (41.1 to 50.7); rule of use 23.3%, others 58.7%
+  score limit 10: planted 5.8 dB 141/230, nothing 9/230; 1272: raw 50.6%, beside 10.4%, corrected 44.9% (39.8 to 49.4); rule of use 19.5%, others 56.8%
+  score limit 20: planted 5.8 dB 83/230, nothing 7/230; 1272: raw 44.8%, beside 7.3%, corrected 40.5% (35.3 to 45.1); rule of use 12.9%, others 51.1%
+  pace 0 to 0.5 s, 181: raw 56.9%, beside 12.7%, corrected 50.6% (38.5 to 61.9)
+  pace 0.5 to 0.7 s, 749: raw 57.0%, beside 15.5%, corrected 49.1% (43.2 to 54.7)
+  pace 0.7 to 1.4 s, 342: raw 52.0%, beside 12.7%, corrected 45.1% (38.9 to 51.0)
+  rule of use, 210: raw 25.2%, beside 13.9%, corrected 13.2% (4.0 to 19.2)
+  others, 1062: raw 61.7%, beside 14.4%, corrected 55.2% (50.1 to 60.0)
+  finds before beginnings: median score 57.3, median clicks 54; beside: median score 20.3
+  finds with nothing planted: 20 on 15 days, most on one day 4; 11 with 20 clicks or more; 6 with no followed whale in that minute

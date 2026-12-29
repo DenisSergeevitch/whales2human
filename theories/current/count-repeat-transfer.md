@@ -10,6 +10,8 @@ call in 0/1 comparisons with movement data and 8/19 in 2018.
 @sotnik000 with Codex · [Frozen transfer plan](https://github.com/sotnik000/whales2human/blob/029fd95cabba1f4c79b76fd242335cdcc0477a9f/experiments/count-surprise/transfer-plan.md)
 · [Replay](../../experiments/README.md#count-repetition-on-later-recordings)
 
+A [follow-up on the S01 dates](count-conflicts.md) checks whether the first answer can decide which forecasts disagree.
+
 ## What was independent?
 
 The [original seven dates](count-surprise.md) suggested the reverse

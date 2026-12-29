@@ -1,0 +1,22 @@
+annotation rows, screens 3933 {'marks': 2955, 'other': 1900, 'anchor': 1393, 0: 1359, 30: 1360}
+actual, disjoint 1048 292
+n in out freq 1057 21 12 192
+n in out freq 1048 21 21 185
+n in out freq 1053 23 18 189
+n in out freq 1057 23 14 197
+n in out freq 1067 36 17 247
+n in out freq 1053 27 22 244
+n in out freq 1057 34 25 237
+n in out freq 1059 31 20 260
+omit -1 n 292 margin, extra, min/max advantage [0.0418912 0.0263342 0.0154062 0.0281083] margin alone / combined above advantage 8 8
+fixed gains % [ 0.02382  0.41769 -0.96403 -1.34192  0.76232  1.28819 -0.55544 -1.0344 ]
+ideal contrasts [-0.0156425 -0.0154062 -0.0157022 -0.0159177 -0.0280139 -0.027595
+ -0.0277196 -0.0281083]
+cross [-0.0108194 -0.019243   0.009509   0.0173498 -0.0138123 -0.0253668
+  0.0132923  0.0234237]
+omit 0 n 288 margin, extra, min/max advantage [0.0467726 0.0001743 0.014395  0.027308 ] margin alone / combined above advantage 8 8
+omit 1 n 263 margin, extra, min/max advantage [0.0479975 0.0412008 0.0157691 0.0301104] margin alone / combined above advantage 8 8
+omit 2 n 266 margin, extra, min/max advantage [0.0471335 0.0247036 0.016213  0.0301606] margin alone / combined above advantage 8 8
+omit 3 n 182 margin, extra, min/max advantage [0.0468067 0.0385854 0.016496  0.0303423] margin alone / combined above advantage 8 8
+omit 4 n 189 margin, extra, min/max advantage [0.0222219 0.0290981 0.0162314 0.0299597] margin alone / combined above advantage 4 8
+omit 5 n 272 margin, extra, min/max advantage [0.0448802 0.0398537 0.0142516 0.0282239] margin alone / combined above advantage 8 8

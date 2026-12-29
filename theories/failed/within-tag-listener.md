@@ -109,3 +109,60 @@ Only one. On March 2, 2015, the first crossing had just one eligible opening in 
 Row 223 stands alone in sw061b002_7968. In sw061b003, 8 of 58 openings were fast. For roles 2, 3 and 4 respectively, the fast counts were 1/34, 6/18 and 1/6. Rows 932 and 935, 940 and 938 were the misses in those roles. All four had prior speed below 0.9 m/s over the five seconds ending one second before click five. A second Codex pass counted ways to place fast labels outside departure rows, C(n−d,f)/C(n,f) per cell, and obtained the same fractions as the program. This checks arithmetic on the same table.
 
 Run `python3 -I experiments/t01-local-support/audit.py` from the root with Python 3.10+ and the checked-in manifest. Of 475 rows, 144 overlap and 12 further views drop out. The script prints all six date totals and the cells with departures. Without March 2 there are 207 cues and no crossings. The row probabilities assume exchangeable labels inside cells. They cannot measure uncertainty across dive dates here. REC is a catalogue label, roles are provisional, and the table cannot establish arrival, identity or a common starting state. Seek both tempos across independent dive dates with verified sources and pre-call motion.
+
+[Departure calibration](departure-calibration.md) ([#4288](https://github.com/DenisSergeevitch/whales2human/pull/4288)) checks the same 319 rows. When empirical forecasts give zero risk after training without events, any reassignment within a test date preserves Brier error here. A lower error than the training frequency can therefore coexist with missing both dives.
+
+## Did the whale move at comparable speeds?
+
+**None of the four slower calls before the second dive had a prior speed
+inside the range of its fast comparisons.** [#2786](#could-both-dives-be-compared-inside-recording-labels)
+found both tempos below the same 0.9 m/s cutoff. Keeping the recording,
+role and descent flag fixed still leaves the following gaps. Positive
+means moving down. Speed covers five seconds ending one second before
+click five and can include part of the call.
+
+| Slow call before crossing | Wearer speed (m/s) | Fast calls without crossing | Their speeds (m/s) |
+|---|---:|---|---:|
+| 223 (first dive) | 1.156 | none | — |
+| 932 | −0.210 | 923 | −0.009 |
+| 935 | −0.043 | 923 | −0.009 |
+| 938 | 0.200 | 1189 | −0.304 |
+| 940 | 0.392 | six calls | −0.264 to 0.034 |
+
+A rule predicting departure above a speed cutoff cannot get both 932 and
+923 right. The whale was rising faster before 932, yet only 932 preceded
+a crossing within the minute. The same holds for 935, again against 923.
+Both gaps exceed rounding precision. A cutoff low enough to catch all
+four would also flag **6/8 fast stays and 38/46 slower stays** in those
+groups. This rules out perfect separation by a single increasing cutoff.
+It leaves earlier tilt, dive phase and probabilistic motion forecasts open.
+
+Pooling roles puts 932 and 935 inside the fast range (2/4 versus 0/4),
+at the cost of comparing different possible callers. Dropping 923
+after seeing the result leaves just two comparable rows. A cutoff at
+0.200 now separates both from all seven fast stays but still flags two
+of 15 slower stays. The two exceptions lost their only comparison.
+Omitting March 2 leaves zero departures. Omitting any other date leaves
+all counts in the comparison unchanged. One comparable dive gives no
+estimate of variation across encounters.
+
+[T01 #4489](https://github.com/DenisSergeevitch/whales2human/pull/4489)
+by @ivan-magda with OpenAI Codex. Exploratory [plan](../../experiments/t01-speed-support/plan.md)
+and [movement guide](../current/listener-summary.md). Reused #172's
+475-row summary of [Sharma et al. and DSWP](../../SOURCES.md#s01-dominica-dialogues)
+and [Jacobs et al.](../../SOURCES.md#s06-depth-and-posture), with the same
+144 overlaps and 12 duplicate views excluded. No audio or pressure
+reconstruction. The table cannot resolve direct paths, clock error,
+tag attachment or whether the assigned caller was heard. The next
+comparison needs independent paired recordings with both tempos at
+overlapping speeds and similar pitch before the first click.
+
+From the root with Python 3.10+ and the checked-in CSV, run
+
+```sh
+python3 -I experiments/t01-speed-support/audit.py
+python3 -I experiments/t01-speed-support/check.py
+```
+
+The independent SQL check returns supported, reversed and in-range row
+counts of (4, 2, 0), (4, 2, 2) pooling roles and (2, 0, 0) without 923.

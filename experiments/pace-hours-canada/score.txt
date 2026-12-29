@@ -1,0 +1,36 @@
+A  different whales, 0.5 to 3.1 h apart                          +0.23 (+0.20 to +0.25), 44857 pairs, 17192 trains, 566 weeks
+B  that less different whales 1 to 3 days apart                  +0.15 (+0.12 to +0.17), 44857 pairs, 17192 trains, 566 weeks
+C  A with size, crowd, noise, loudness and purity taken out      +0.14 (+0.12 to +0.17), 44857 pairs, 17192 trains, 566 weeks
+D  other stations within half an hour, any size                  +0.04 (+0.02 to +0.05), 72446 pairs, 29680 trains, 627 weeks
+   for comparison one deployment, 0.5 to 3.1 h apart, any size   +0.21 (+0.20 to +0.23), 283112 pairs, 42733 trains, 643 weeks
+A held | B held | C held | D held
+VERDICT: it holds here
+Without a vote
+  whales of like size (0.04 ms), 0.5 to 3.1 h apart              +0.26 (+0.22 to +0.30), 4078 pairs, 4948 trains, 442 weeks
+  whales that differ by 0.25 ms                                  +0.22 (+0.19 to +0.25), 40454 pairs, 16456 trains, 543 weeks
+  loud trains only                                               +0.28 (+0.24 to +0.31), 10919 pairs, 7167 trains, 465 weeks
+  spacing 2.6 to 3.6 ms only                                     +0.17 (+0.13 to +0.22), 6017 pairs, 4408 trains, 271 weeks
+  spacing 4.3 ms or more only                                    +0.25 (+0.21 to +0.29), 7945 pairs, 5418 trains, 421 weeks
+  different whales 0.5 to 1.6 h apart                            +0.25 (+0.22 to +0.28), 20040 pairs, 14835 trains, 539 weeks
+  different whales 1.6 to 3.1 h apart                            +0.18 (+0.16 to +0.21), 24817 pairs, 14110 trains, 483 weeks
+  different whales 3.1 to 6.1 h apart                            +0.11 (+0.09 to +0.14), 33223 pairs, 13128 trains, 418 weeks
+  different whales 6.1 to 12 h apart                             +0.05 (+0.03 to +0.08), 55311 pairs, 13999 trains, 406 weeks
+  different whales 12 to 24 h apart                              +0.08 (+0.06 to +0.10), 100178 pairs, 15783 trains, 428 weeks
+  different whales 24 to 72 h apart                              +0.08 (+0.06 to +0.10), 353371 pairs, 18774 trains, 516 weeks
+  different whales 72 to 240 h apart                             +0.05 (+0.04 to +0.07), 1027180 pairs, 19650 trains, 597 weeks
+  AMAR370_stn6                                                   +0.35 (+0.15 to +0.53), 327 pairs, 301 trains, 33 weeks
+  AMAR373_stn4                                                   +0.31 (+0.22 to +0.43), 1326 pairs, 678 trains, 31 weeks
+  AMAR374_stn5                                                   +0.25 (+0.14 to +0.38), 1394 pairs, 880 trains, 30 weeks
+  AMAR377_stn15                                                  +0.08 (-0.03 to +0.22), 936 pairs, 480 trains, 28 weeks
+  AMAR383_stn17                                                  +0.22 (+0.16 to +0.29), 8332 pairs, 2584 trains, 48 weeks
+  AMAR384_stn16                                                  +0.29 (+0.19 to +0.42), 402 pairs, 339 trains, 33 weeks
+  AMAR385_stn19                                                  +0.16 (+0.07 to +0.25), 1439 pairs, 676 trains, 22 weeks
+  AMAR386_stn13                                                  +0.16 (-0.18 to +0.46), 91 pairs, 97 trains, 18 weeks
+  AMAR501_stn5                                                   +0.27 (+0.20 to +0.33), 3476 pairs, 1534 trains, 32 weeks
+  AMAR505_stn17                                                  +0.25 (+0.19 to +0.32), 13661 pairs, 3692 trains, 54 weeks
+  AMAR506_stn15                                                  +0.19 (+0.12 to +0.26), 2784 pairs, 1121 trains, 46 weeks
+  AMAR507_stn13                                                  +0.22 (+0.10 to +0.37), 459 pairs, 381 trains, 30 weeks
+  AMAR508_stn6                                                   +0.39 (+0.20 to +0.55), 394 pairs, 336 trains, 34 weeks
+  AMAR509_stn19                                                  +0.10 (+0.05 to +0.16), 6251 pairs, 2200 trains, 36 weeks
+  AMAR510_stn16                                                  +0.19 (+0.10 to +0.29), 818 pairs, 574 trains, 43 weeks
+  AMAR511_stn4                                                   +0.36 (+0.27 to +0.44), 2767 pairs, 1319 trains, 48 weeks

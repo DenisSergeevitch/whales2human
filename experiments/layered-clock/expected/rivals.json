@@ -1,0 +1,711 @@
+{
+  "five": {
+    "body": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "delay": {
+      "by_date": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 1
+    },
+    "earlier": {
+      "by_date": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 0
+    },
+    "horizon_ms_cap_2000": [
+      51,
+      208,
+      209,
+      507,
+      531
+    ],
+    "primary": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "reassign": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "robust": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    },
+    "spread": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "surface": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "surface_wide": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "wide": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    }
+  },
+  "met": true,
+  "primary_both": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 2
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 2
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "primary_lag": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 2
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 2
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "primary_layer": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "primary_peak": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "relaxed_both": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "relaxed_lag": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "relaxed_layer": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "relaxed_peak": {
+    "all": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "five": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "overlap": {
+      "by_date": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "days": 3,
+      "groups": 4,
+      "largest": 1,
+      "n": 4,
+      "without_largest_date": 2
+    },
+    "seven": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    }
+  },
+  "side_time_five": {
+    "by_date": [
+      0,
+      2,
+      3,
+      0,
+      0,
+      0
+    ],
+    "days": 2,
+    "groups": 5,
+    "largest": 1,
+    "n": 5,
+    "without_largest_date": 2
+  },
+  "side_time_seven": {
+    "by_date": [
+      0,
+      2,
+      5,
+      0,
+      0,
+      0
+    ],
+    "days": 2,
+    "groups": 7,
+    "largest": 1,
+    "n": 7,
+    "without_largest_date": 2
+  },
+  "stats": {
+    "over_limit": 1,
+    "primary_both_buoys": 3,
+    "primary_both_multi": 60,
+    "primary_both_tested": 60,
+    "primary_lag_buoys": 3,
+    "primary_lag_multi": 60,
+    "primary_lag_tested": 60,
+    "primary_layer_buoys": 4,
+    "primary_layer_tested": 60,
+    "primary_peak_buoys": 4,
+    "primary_peak_tested": 60,
+    "relaxed_both_buoys": 2,
+    "relaxed_both_multi": 65,
+    "relaxed_both_tested": 65,
+    "relaxed_lag_buoys": 2,
+    "relaxed_lag_multi": 65,
+    "relaxed_lag_tested": 65,
+    "relaxed_layer_buoys": 4,
+    "relaxed_layer_tested": 65,
+    "relaxed_peak_buoys": 4,
+    "relaxed_peak_tested": 65
+  }
+}

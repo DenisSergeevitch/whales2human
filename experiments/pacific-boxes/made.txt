@@ -1,0 +1,12 @@
+$ python3 made.py 1 641 300 1
+late, us: made [   7.1  270.3 -213.5] found [   7.4  270.3 -213.1]  error of the norm 0.0013, before 0.4471
+made  1363 m, depth  237, 1.4 m/s to 264   found: 362 clicks, off by 6 m, range x1.00, depth 236, 1.4 m/s to 264
+made   901 m, depth  255, 1.0 m/s to 114   found: 251 clicks, off by 4 m, range x1.01, depth 256, 1.0 m/s to 114
+made   762 m, depth  357, 1.4 m/s to  68   found: 260 clicks, off by 4 m, range x1.00, depth 357, 1.4 m/s to 68
+0 trains that are nobody's
+$ python3 made.py 3 2657 300 0.3
+late, us: made [-248.6 -157.9  180.8] found [-248.5 -157.9  180.7]  error of the norm 0.0012, before 0.3168
+made  3921 m, depth 2175, 1.0 m/s to 339   found: 485 clicks, off by 5 m, range x1.00, depth 2174, 1.0 m/s to 340
+made  2686 m, depth 1100, 1.2 m/s to 167   found: 558 clicks, off by 4 m, range x1.00, depth 1100, 1.2 m/s to 167
+made  2493 m, depth 1963, 0.6 m/s to 319   found: 518 clicks, off by 3 m, range x1.00, depth 1965, 0.6 m/s to 319
+0 trains that are nobody's

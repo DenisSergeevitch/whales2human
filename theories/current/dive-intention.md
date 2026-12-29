@@ -12,6 +12,11 @@ The [five-second pitch check](../failed/recipient-pitch.md) used the same develo
 
 ## What two tags showed
 
+[Comparing Fork with herself on earlier days](../failed/fork-swap.md),
+the fast-opening rule beat the substitute in six of 55 cases, each time
+by leaving the speed forecast alone. Requiring a second tag to support
+the caller left just one comparison, with two slow openings.
+
 In the [paired descent check](paired-descent.md), all 28 windows with later
 downward movement came from four excursions on one date. The potential
 listener was already descending ten seconds before click one in each case.

@@ -1,0 +1,8 @@
+keep 1.0, largest week dropped False: repeats 278, lower 0, undecided 22 of 300; rule of use passes 274, failed draws 0
+keep 0.8, largest week dropped False: repeats 184, lower 6, undecided 110 of 300; rule of use passes 284, failed draws 0
+keep 0.6, largest week dropped False: repeats 15, lower 94, undecided 191 of 300; rule of use passes 267, failed draws 0
+keep 1.0, largest week dropped True: repeats 276, lower 0, undecided 24 of 300; rule of use passes 276, failed draws 0
+rule of use given at random, keep 1.0: passes 34 of 300
+rule of use given at random, keep 0.5: passes 58 of 300
+
+The simulation does not apply the floor of 50 beginnings. The published list has 46 beginnings of 18 dB or louder with no click within 6 degrees in the minute before, so vote 2 cannot carry over even if the simulated rule would pass.

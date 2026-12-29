@@ -1,0 +1,607 @@
+{
+ "copies": {
+  "S19A, rows before copies are removed": {
+   "rows": 1345,
+   "to_leave_out_by_the_list": 121,
+   "pairs_with_both_rows_here": 51,
+   "of_these_naming_two_whales": 51
+  },
+  "S01_NAMED_BY_IDN_TYPE": {
+   "rows": 2782,
+   "to_leave_out_by_the_list": 120,
+   "pairs_with_both_rows_here": 50,
+   "of_these_naming_two_whales": 50
+  },
+  "S01_EC1_BY_TYPE": {
+   "rows": 7175,
+   "to_leave_out_by_the_list": 424,
+   "pairs_with_both_rows_here": 420,
+   "of_these_naming_two_whales": 50
+  },
+  "S01_EC2_BY_TYPE": {
+   "rows": 849,
+   "to_leave_out_by_the_list": 0,
+   "pairs_with_both_rows_here": 0,
+   "of_these_naming_two_whales": 0
+  }
+ },
+ "one_body": {
+  "s19a_rows": 1288,
+  "same_coda_and_whale_in_s01_named": 1220,
+  "s01_named_rows_2005_2012": 1506,
+  "whales_s01_2005_2012": 24,
+  "whales_in_both": 7
+ },
+ "s19a_dates": {
+  "once": {
+   "2014-04-29": {
+    "rows": 74,
+    "scored": 17,
+    "gain": 0.091642
+   },
+   "2015-04-01": {
+    "rows": 96,
+    "scored": 48,
+    "gain": 0.002139
+   }
+  },
+  "whole_list": {
+   "2014-04-29": {
+    "rows": 57,
+    "scored": 0,
+    "gain": null
+   },
+   "2015-04-01": {
+    "rows": 65,
+    "scored": 48,
+    "gain": 0.051482
+   }
+  }
+ },
+ "readings": {
+  "published": {
+   "verdict": "REPLICATED_BOTH",
+   "subsets": {
+    "S19A_FOCAL_BY_IDN_TYPE": {
+     "rows": 1288,
+     "rows_scored": 455,
+     "dates": 13,
+     "dates_scored": 10,
+     "dates_won": 9,
+     "mae_0": 0.140246,
+     "mae_1": 0.066488,
+     "delta_mae": 0.073758,
+     "delta_mae_ci95": [
+      0.038083,
+      0.109814
+     ],
+     "beta": 0.605776,
+     "beta_ci95": [
+      0.578952,
+      0.710039
+     ],
+     "null_mean": 0.004664,
+     "p_null": 0.005,
+     "cells": 23,
+     "cells_positive": 18
+    },
+    "S19A_FOCAL_DROP_BOTH_DUPS": {
+     "rows": 1236,
+     "rows_scored": 447,
+     "dates": 13,
+     "dates_scored": 10,
+     "dates_won": 9,
+     "mae_0": 0.140618,
+     "mae_1": 0.066591,
+     "delta_mae": 0.074028,
+     "delta_mae_ci95": [
+      0.038688,
+      0.110084
+     ],
+     "beta": 0.606355,
+     "beta_ci95": [
+      0.579411,
+      0.716113
+     ],
+     "null_mean": 0.00446,
+     "p_null": 0.005,
+     "cells": 22,
+     "cells_positive": 18
+    },
+    "S19A_FOCAL_NO_SW133B": {
+     "rows": 1288,
+     "rows_scored": 455,
+     "dates": 13,
+     "dates_scored": 10,
+     "dates_won": 9,
+     "mae_0": 0.140246,
+     "mae_1": 0.066488,
+     "delta_mae": 0.073758,
+     "delta_mae_ci95": [
+      0.038083,
+      0.109814
+     ],
+     "beta": 0.605776,
+     "beta_ci95": [
+      0.578952,
+      0.710039
+     ],
+     "null_mean": 0.004664,
+     "p_null": 0.005,
+     "cells": 23,
+     "cells_positive": 18
+    },
+    "S01_NAMED_BY_IDN_TYPE": {
+     "rows": 2782,
+     "rows_scored": 2018,
+     "dates": 56,
+     "dates_scored": 49,
+     "dates_won": 40,
+     "mae_0": 0.123854,
+     "mae_1": 0.07985,
+     "delta_mae": 0.044005,
+     "delta_mae_ci95": [
+      0.030239,
+      0.059142
+     ],
+     "beta": 0.555126,
+     "beta_ci95": [
+      0.492934,
+      0.589455
+     ],
+     "null_mean": 0.015322,
+     "p_null": 0.005,
+     "cells": 47,
+     "cells_positive": 36
+    },
+    "S01_EC1_BY_TYPE": {
+     "rows": 7175,
+     "rows_scored": 7173,
+     "dates": 91,
+     "dates_scored": 91,
+     "dates_won": 64,
+     "mae_0": 0.142429,
+     "mae_1": 0.118811,
+     "delta_mae": 0.023618,
+     "delta_mae_ci95": [
+      0.014255,
+      0.032909
+     ],
+     "beta": 0.506167,
+     "beta_ci95": [
+      0.450217,
+      0.553548
+     ],
+     "null_mean": 0.009497,
+     "p_null": 0.005,
+     "cells": 21,
+     "cells_positive": 13
+    },
+    "S01_EC2_BY_TYPE": {
+     "rows": 849,
+     "rows_scored": 822,
+     "dates": 6,
+     "dates_scored": 6,
+     "dates_won": 6,
+     "mae_0": 0.108396,
+     "mae_1": 0.053929,
+     "delta_mae": 0.054467,
+     "delta_mae_ci95": [
+      0.041993,
+      0.06584
+     ],
+     "beta": 0.704223,
+     "beta_ci95": [
+      0.655277,
+      0.783105
+     ],
+     "null_mean": 0.002553,
+     "p_null": 0.005,
+     "cells": 8,
+     "cells_positive": 8
+    },
+    "S01_NAMED_2005_2012": {
+     "rows": 1506,
+     "rows_scored": 1289,
+     "dates": 43,
+     "dates_scored": 37,
+     "dates_won": 28,
+     "mae_0": 0.115941,
+     "mae_1": 0.081682,
+     "delta_mae": 0.034259,
+     "delta_mae_ci95": [
+      0.019654,
+      0.050036
+     ],
+     "beta": 0.484052,
+     "beta_ci95": [
+      0.404773,
+      0.531144
+     ],
+     "null_mean": 0.015252,
+     "p_null": 0.005,
+     "cells": 31,
+     "cells_positive": 23
+    }
+   }
+  },
+  "once": {
+   "verdict": "REPLICATED_BOTH",
+   "subsets": {
+    "S19A_FOCAL_BY_IDN_TYPE": {
+     "rows": 1294,
+     "rows_scored": 455,
+     "dates": 13,
+     "dates_scored": 10,
+     "dates_won": 9,
+     "mae_0": 0.140246,
+     "mae_1": 0.066491,
+     "delta_mae": 0.073755,
+     "delta_mae_ci95": [
+      0.038082,
+      0.10981
+     ],
+     "beta": 0.605657,
+     "beta_ci95": [
+      0.578621,
+      0.708654
+     ],
+     "null_mean": 0.004091,
+     "p_null": 0.005,
+     "cells": 23,
+     "cells_positive": 18
+    },
+    "S19A_FOCAL_DROP_BOTH_DUPS": {
+     "rows": 1243,
+     "rows_scored": 449,
+     "dates": 13,
+     "dates_scored": 10,
+     "dates_won": 9,
+     "mae_0": 0.139952,
+     "mae_1": 0.066299,
+     "delta_mae": 0.073653,
+     "delta_mae_ci95": [
+      0.037903,
+      0.109832
+     ],
+     "beta": 0.606251,
+     "beta_ci95": [
+      0.57924,
+      0.714752
+     ],
+     "null_mean": 0.00388,
+     "p_null": 0.005,
+     "cells": 22,
+     "cells_positive": 18
+    },
+    "S19A_FOCAL_NO_SW133B": {
+     "rows": 1294,
+     "rows_scored": 455,
+     "dates": 13,
+     "dates_scored": 10,
+     "dates_won": 9,
+     "mae_0": 0.140246,
+     "mae_1": 0.066491,
+     "delta_mae": 0.073755,
+     "delta_mae_ci95": [
+      0.038082,
+      0.10981
+     ],
+     "beta": 0.605657,
+     "beta_ci95": [
+      0.578621,
+      0.708654
+     ],
+     "null_mean": 0.004091,
+     "p_null": 0.005,
+     "cells": 23,
+     "cells_positive": 18
+    },
+    "S01_NAMED_BY_IDN_TYPE": {
+     "rows": 2732,
+     "rows_scored": 1979,
+     "dates": 56,
+     "dates_scored": 49,
+     "dates_won": 40,
+     "mae_0": 0.122554,
+     "mae_1": 0.079132,
+     "delta_mae": 0.043422,
+     "delta_mae_ci95": [
+      0.029646,
+      0.058878
+     ],
+     "beta": 0.551867,
+     "beta_ci95": [
+      0.491298,
+      0.58542
+     ],
+     "null_mean": 0.014832,
+     "p_null": 0.005,
+     "cells": 47,
+     "cells_positive": 36
+    },
+    "S01_EC1_BY_TYPE": {
+     "rows": 6758,
+     "rows_scored": 6756,
+     "dates": 91,
+     "dates_scored": 91,
+     "dates_won": 65,
+     "mae_0": 0.141472,
+     "mae_1": 0.118525,
+     "delta_mae": 0.022947,
+     "delta_mae_ci95": [
+      0.014006,
+      0.032063
+     ],
+     "beta": 0.493095,
+     "beta_ci95": [
+      0.445032,
+      0.536923
+     ],
+     "null_mean": 0.008725,
+     "p_null": 0.005,
+     "cells": 21,
+     "cells_positive": 13
+    },
+    "S01_EC2_BY_TYPE": {
+     "rows": 849,
+     "rows_scored": 822,
+     "dates": 6,
+     "dates_scored": 6,
+     "dates_won": 6,
+     "mae_0": 0.108396,
+     "mae_1": 0.053929,
+     "delta_mae": 0.054467,
+     "delta_mae_ci95": [
+      0.041993,
+      0.06584
+     ],
+     "beta": 0.704223,
+     "beta_ci95": [
+      0.655277,
+      0.783105
+     ],
+     "null_mean": 0.002553,
+     "p_null": 0.005,
+     "cells": 8,
+     "cells_positive": 8
+    },
+    "S01_NAMED_2005_2012": {
+     "rows": 1506,
+     "rows_scored": 1289,
+     "dates": 43,
+     "dates_scored": 37,
+     "dates_won": 28,
+     "mae_0": 0.115941,
+     "mae_1": 0.081682,
+     "delta_mae": 0.034259,
+     "delta_mae_ci95": [
+      0.019654,
+      0.050036
+     ],
+     "beta": 0.484052,
+     "beta_ci95": [
+      0.404773,
+      0.531144
+     ],
+     "null_mean": 0.015252,
+     "p_null": 0.005,
+     "cells": 31,
+     "cells_positive": 23
+    },
+    "S01_NAMED_DROP_BOTH": {
+     "rows": 2682,
+     "rows_scored": 1965,
+     "dates": 56,
+     "dates_scored": 49,
+     "dates_won": 40,
+     "mae_0": 0.122492,
+     "mae_1": 0.07905,
+     "delta_mae": 0.043442,
+     "delta_mae_ci95": [
+      0.029657,
+      0.058939
+     ],
+     "beta": 0.552166,
+     "beta_ci95": [
+      0.491866,
+      0.585854
+     ],
+     "null_mean": 0.014859,
+     "p_null": 0.005,
+     "cells": 46,
+     "cells_positive": 36
+    }
+   }
+  },
+  "whole_list": {
+   "verdict": "REPLICATED_BOTH",
+   "subsets": {
+    "S19A_FOCAL_BY_IDN_TYPE": {
+     "rows": 1224,
+     "rows_scored": 395,
+     "dates": 13,
+     "dates_scored": 9,
+     "dates_won": 8,
+     "mae_0": 0.147005,
+     "mae_1": 0.06653,
+     "delta_mae": 0.080475,
+     "delta_mae_ci95": [
+      0.043197,
+      0.117627
+     ],
+     "beta": 0.606978,
+     "beta_ci95": [
+      0.579073,
+      0.706081
+     ],
+     "null_mean": 0.004613,
+     "p_null": 0.005,
+     "cells": 21,
+     "cells_positive": 16
+    },
+    "S19A_FOCAL_DROP_BOTH_DUPS": {
+     "rows": 1025,
+     "rows_scored": 315,
+     "dates": 13,
+     "dates_scored": 9,
+     "dates_won": 8,
+     "mae_0": 0.197772,
+     "mae_1": 0.076275,
+     "delta_mae": 0.121497,
+     "delta_mae_ci95": [
+      0.076798,
+      0.165558
+     ],
+     "beta": 0.60216,
+     "beta_ci95": [
+      0.573698,
+      0.699528
+     ],
+     "null_mean": 0.009869,
+     "p_null": 0.005,
+     "cells": 18,
+     "cells_positive": 14
+    },
+    "S19A_FOCAL_NO_SW133B": {
+     "rows": 1224,
+     "rows_scored": 395,
+     "dates": 13,
+     "dates_scored": 9,
+     "dates_won": 8,
+     "mae_0": 0.147005,
+     "mae_1": 0.06653,
+     "delta_mae": 0.080475,
+     "delta_mae_ci95": [
+      0.043197,
+      0.117627
+     ],
+     "beta": 0.606978,
+     "beta_ci95": [
+      0.579073,
+      0.706081
+     ],
+     "null_mean": 0.004613,
+     "p_null": 0.005,
+     "cells": 21,
+     "cells_positive": 16
+    },
+    "S01_NAMED_BY_IDN_TYPE": {
+     "rows": 2662,
+     "rows_scored": 1943,
+     "dates": 56,
+     "dates_scored": 48,
+     "dates_won": 39,
+     "mae_0": 0.123075,
+     "mae_1": 0.079591,
+     "delta_mae": 0.043484,
+     "delta_mae_ci95": [
+      0.028879,
+      0.058094
+     ],
+     "beta": 0.550343,
+     "beta_ci95": [
+      0.49114,
+      0.584152
+     ],
+     "null_mean": 0.015449,
+     "p_null": 0.005,
+     "cells": 46,
+     "cells_positive": 35
+    },
+    "S01_EC1_BY_TYPE": {
+     "rows": 6751,
+     "rows_scored": 6749,
+     "dates": 91,
+     "dates_scored": 91,
+     "dates_won": 65,
+     "mae_0": 0.141334,
+     "mae_1": 0.118476,
+     "delta_mae": 0.022858,
+     "delta_mae_ci95": [
+      0.013947,
+      0.03191
+     ],
+     "beta": 0.491383,
+     "beta_ci95": [
+      0.443944,
+      0.534844
+     ],
+     "null_mean": 0.008631,
+     "p_null": 0.005,
+     "cells": 21,
+     "cells_positive": 13
+    },
+    "S01_EC2_BY_TYPE": {
+     "rows": 849,
+     "rows_scored": 822,
+     "dates": 6,
+     "dates_scored": 6,
+     "dates_won": 6,
+     "mae_0": 0.108396,
+     "mae_1": 0.053929,
+     "delta_mae": 0.054467,
+     "delta_mae_ci95": [
+      0.041993,
+      0.06584
+     ],
+     "beta": 0.704223,
+     "beta_ci95": [
+      0.655277,
+      0.783105
+     ],
+     "null_mean": 0.002553,
+     "p_null": 0.005,
+     "cells": 8,
+     "cells_positive": 8
+    },
+    "S01_NAMED_2005_2012": {
+     "rows": 1506,
+     "rows_scored": 1289,
+     "dates": 43,
+     "dates_scored": 37,
+     "dates_won": 28,
+     "mae_0": 0.115941,
+     "mae_1": 0.081682,
+     "delta_mae": 0.034259,
+     "delta_mae_ci95": [
+      0.019654,
+      0.050036
+     ],
+     "beta": 0.484052,
+     "beta_ci95": [
+      0.404773,
+      0.531144
+     ],
+     "null_mean": 0.015252,
+     "p_null": 0.005,
+     "cells": 31,
+     "cells_positive": 23
+    },
+    "S01_NAMED_DROP_BOTH": {
+     "rows": 2470,
+     "rows_scored": 1796,
+     "dates": 56,
+     "dates_scored": 48,
+     "dates_won": 38,
+     "mae_0": 0.130417,
+     "mae_1": 0.079281,
+     "delta_mae": 0.051135,
+     "delta_mae_ci95": [
+      0.032304,
+      0.068937
+     ],
+     "beta": 0.546633,
+     "beta_ci95": [
+      0.484758,
+      0.580203
+     ],
+     "null_mean": 0.018917,
+     "p_null": 0.005,
+     "cells": 43,
+     "cells_positive": 33
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+histories 11 interleaved 11 band-only rejects 11 with out-of-band alternatives 4
+original
+detector [('H', 119), ('L', 83), ('ambiguous', 130), ('clipped', 6), ('loud', 1753), ('near', 14), ('outside', 658), ('weak', 743)]
+histories [('A', 22), ('A_age', 40), ('B', 129), ('issued_longer', 10), ('issued_shorter', 1), ('missing_longer', 2), ('missing_shorter', 1)] issued 11
+centres matched 36 of 36 histories matched 11 missing 0 extra 0
+synchronous
+detector [('ambiguous', 4), ('clipped', 5), ('loud', 1753), ('outside', 1744)]
+histories [] issued 0
+centres matched 0 of 36 histories matched 0 missing 11 extra 0
+switched
+detector [('H', 17), ('L', 19), ('ambiguous', 4), ('clipped', 5), ('loud', 1753), ('outside', 1708)]
+histories [('A', 5), ('B', 20), ('issued_longer', 10), ('issued_shorter', 1), ('missing_longer', 7), ('missing_shorter', 1)] issued 11
+centres matched 36 of 36 histories matched 11 missing 0 extra 0

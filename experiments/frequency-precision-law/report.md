@@ -144,7 +144,34 @@ The planned `<= 2 ms` step drops a row when all its gaps are within 2 ms of an e
 3. **Substantial per-ocean and per-clan heterogeneity:** Even within `ln_count`, individual cohorts diverge sharply — `S01:EC1` (`+0.2950` tempo) and `S782M:BAL` (`+0.1115` tempo, `+0.1056` rhythm) trend positive, while `S01:EC2`, `S02:PALI`, `S02:PO`, `S02:REG`, `S02:SI`, and `S782M:HEL` drive the negative pooled average. A single universal cross-ocean law does not describe all cohorts.
 4. **Reanalysis of familiar catalogues:** This study reanalyzes existing catalogues (`S02`, `S782M`, `S01`) and therefore does not provide independent biological replication or advance the translation progress bar.
 5. **The 11 cohorts are not 11 independent groups:** 7 of them come from one catalogue (`S02`) with shared type definitions. Its 199 units are only 91 different types. For types that two clans share, the rhythm spread goes together between the clans (mean `r = 0.62` over 21 pairs of clans, each with at least 3 shared types; added after scoring). The clans were also named from their codas ([T-2419](../../theories/current/clan-name-leak.md)). So the sign test and `p_meta` look more certain than they are.
-6. **Next step:** Test cluster-free local acoustic-neighbourhood density (e.g., k-NN dispersion in relative-ICI space without discrete coda-type labels) and individual-caller longitudinal recordings to separate clustering-boundary artifacts from genuine within-caller motor precision.
+6. **Next step (corrected 2026-12-27):** no test without type labels that works is known to us, and single callers are weak in these tables. See the next section.
+
+## Correction of the Next Step (2026-12-27)
+
+**Wrong text.** Until this correction, limit 6 said: "Test cluster-free local acoustic-neighbourhood density (e.g., k-NN dispersion in relative-ICI space without discrete coda-type labels) and individual-caller longitudinal recordings to separate clustering-boundary artifacts from genuine within-caller motor precision." The first half does not work. The last sentence on the strongest competing explanation in [plan.md](plan.md) hints at the same test. That plan stays as frozen.
+
+**Why.** Where there are more calls, the nearest ones are closer, even if the timing is equally loose. So the distance mostly measures the number of calls, and that is the usage itself. We made up calls with the real numbers of calls and clicks of the 262 types in the 11 groups, and gave all types the same true spread. The right answer is then zero. The distance to the 10th nearest call gave a mean correlation of -0.85 to -0.76, and all 100 sets at each spread looked like clear proof that common types are tighter. When we made common types truly looser, about 1.4 times the spread for four times the calls, it still said tighter (-0.53 to -0.41). A much stronger effect can turn the sign: with twice the spread for four times the calls, k = 3 and k = 10 gave about +0.4, k = 30 stayed negative. This was found in review and is not in the saved output.
+
+| Measure | Needs type labels | Same true spread: mean r | False alarms in 100 sets | Common types truly looser: mean r | Sets that see it | Works |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| Distance to the k-th nearest call, k = 3 | no | -0.69 to -0.61 | 100 | -0.22 to -0.16 | 0 | no |
+| Distance to the k-th nearest call, k = 10 | no | -0.85 to -0.76 | 100 | -0.53 to -0.41 | 0 | no |
+| Distance to the k-th nearest call, k = 30 | no | -0.83 to -0.80 | 100 | -0.73 to -0.65 | 0 | no |
+| Distance to the k-th nearest call, k = 20% of the type | yes | +0.23 to +0.32 | 96 to 100 | +0.76 to +0.81 | 100 | no |
+| Distance to the k-th nearest call, k = 50% of the type | yes | +0.11 to +0.25 | 24 to 96 | +0.81 to +0.90 | 100 | no |
+| Samples of 10 in true types | yes | 0.00 to +0.03 | 3 to 6 | +0.95 | 100 | yes |
+| Samples of 10 in regions, radius 0.05 | no | 0.00 to +0.16 | 2 to 72 | +0.28 to +0.86 | 100 | no |
+| Samples of 10 in regions, radius 0.10 | no | +0.13 to +0.34 | 35 to 100 | +0.49 to +0.78 | 100 | no |
+
+Each cell gives the range over four true spreads (0.005, 0.02, 0.035, 0.055 of the call length), 100 made-up sets each. r is the mean over the groups after adjustment for click count, as in T-3550 but without call length, which was not made up. A false alarm is p < 0.05 of either sign. "Sets that see it" have p < 0.05 with the right sign. The usage of a made-up type is its true number of calls, also for the distances without labels. The rule for "works" was fixed in [knn_plan.md](knn_plan.md) before the run: mean r within 0.10 of zero, at most 10 false alarms, and at least 80 sets that see the looser types, at every spread.
+
+- **Regions instead of types do not work either.** They err in the other direction, probably because a region with many calls more often holds parts of several types. Radius 0.05 gave 0.00 at a true spread of 0.035, but +0.14 and +0.16 at the two spreads beside it. One good value at a spread that nobody knows in advance is no working measure. The program lets only calls that are still unused be the centre of a region, which the plan did not say. With any call as centre, radius 0.05 gave about -0.08 instead at 0.035, and at every spread together -0.08 to +0.14 with 15 to 43 false alarms, so it fails there too (run in review, not in the saved output).
+- **Only equal samples of 10 calls inside the true types worked.** This is the idea of the T-3550 score. It needs type borders that do not come from the timing itself. The labels in these tables do come from it, so limit 2 stays.
+- **What this does not show.** It is a check of methods. It does not say whether common types are timed more tightly, and it does not change the T-3550 numbers. The places of the made-up types are random. Real types may lie closer together or have other shapes. We tried only these measures, so another one may work.
+- **Single callers are weak.** The `S01` table has 31 whales with one clear number. 8 of them have 10 or more calls of both `1+1+3` and `5R1`, 2 of these on one date only. None has the 5 types of 15 calls that the T-3550 score needs. So these tables can compare two types in a few whales, but cannot test usage against tightness inside a whale.
+- **Checks with a known answer.** For points at random on a circle the mean distance to the k-th nearest is exactly k / (2n). The program gives 0.10019 for 0.1 and 0.00625 for 0.00625. The pair distance of one made-up type is right within 0.4%. There is no second program.
+
+Program [knn_sim.py](knn_sim.py), output [knn_sim.json](knn_sim.json). Plan and program were committed before the scoring run. What we had seen before is in the plan.
 
 ## Reproduce & Verify
 
@@ -175,4 +202,6 @@ Expected verifier output: `CHECK PASS`. [check.py](check.py) imports nothing fro
 
 The first version of `check.py` compared the verdict with a fixed text instead of deriving it. This was changed on 2026-12-27. The changed program was then run on all three files and gave `CHECK PASS`. Without the `S01` file, `--without-s01` takes the `S01` values from `results.json`, does not check the date-balanced `p_meta`, and gives `PARTIAL CHECK PASS`.
 
-Regenerate this report and the short theory note from [results.json](results.json) and [added.json](added.json) with `python3 -I experiments/frequency-precision-law/render_report.py`.
+The check of the next step needs NumPy. [Command](../README.md#t-3550-correction--can-the-distance-to-the-nearest-calls-replace-type-labels).
+
+Regenerate this report and the short theory note from [results.json](results.json), [added.json](added.json) and [knn_sim.json](knn_sim.json) with `python3 -I experiments/frequency-precision-law/render_report.py`.

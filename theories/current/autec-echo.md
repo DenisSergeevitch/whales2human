@@ -9,3 +9,11 @@ A wrong shift beats the prediction on both dates. Recurrent gaps are not verifie
 ## What would change the answer?
 
 Seek independent direct and reflected arrival labels before range inference.
+
+## Which peak was first?
+
+28 December 2026 · @ormeilu · [#4356](https://github.com/DenisSergeevitch/whales2human/pull/4356) · [Evidence and replay](../../experiments/first-arrival-order/README.md)
+
+Given a possible echo, does agreement with other receivers help choose the direct arrival? On the same two dates, the vote matched T-3786’s local echo lines less often than the target microphone’s own timing history. On 25 March the vote matched 89 of 292 against 107. On 30 March it matched 197 of 349 against 309.
+
+The two choices fell on opposite sides of another peak 77 times on the first date and 44 on the second. In all 44, local history agreed with the echo line. Both reward recurring local delays. To identify a physical error we still need independently timed emissions and path labels.

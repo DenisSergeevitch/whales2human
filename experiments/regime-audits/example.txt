@@ -1,0 +1,17 @@
+identical word and answer probabilities 4710
+all three consecutive gaps on four marks still agree 128
+three checks, synthetic marks and answers ((0, 0, 0, 0, 0, 0), (0, 0, 0))
+probabilities 125442169/419430400000 313608703/1048576000000 difference -6561/2097152000000
+lambda -1/32 k -9/400 expected n=9 score 0.097961943
+lambda 1/16 k -9/400 expected n=9 score -0.191234568
+lambda 1/64 k -9/400 expected n=9 score -0.048418647
+lambda 5/32 k -9/400 expected n=9 score -0.464201340
+A m0 6561/25600000000 normalized 1/32 3/1024 5/32768 normalized determinant -1/262144
+root sum and product 1/32 -1/512
+B m0 6561/25600000000 normalized 1/32 3/1024 7/16384 normalized determinant 5/1048576
+root sum and product 11/64 5/2048
+three values m0 6561/25600000000 normalized 499/16000 1499/512000 2797/6553600 normalized determinant 2484513/524288000000
+invisible regime contributes zero
+vanish at -1/32 form 9.3855858e-11, normalized half margin 1.7024196e-12
+vanish at 1/16 form -2.3463964e-11, normalized half margin 4.1696341e-13
+sufficient scale of independent windows per moment 5.51e+25

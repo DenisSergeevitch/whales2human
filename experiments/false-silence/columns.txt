@@ -1,0 +1,50 @@
+Hawaii   false killer whale                         160 hours in the table,   160 with a label,    50 the same. Only in the table 110, only labels 110. No file of deployments [13, 18, 20, 23, 25, 26, 27]. With the counts moved back 0 hours differ
+Hawaii   rough-toothed dolphin                     1395 hours in the table,  1395 with a label,  1066 the same. Only in the table 329, only labels 329. No file of deployments [25]. With the counts moved back 0 hours differ
+Hawaii   short-finned pilot whale                  4547 hours in the table,  4547 with a label,  4547 the same
+Hawaii   bottlenose dolphin and melon-headed whale   796 hours in the table,   796 with a label,   591 the same. Only in the table 205, only labels 205. No file of deployments [25]. With the counts moved back 0 hours differ
+Hawaii   Blainville's beaked whale                 1993 hours in the table,  1994 with a label,  1993 the same. Only in the table 0, only labels 1. No file of deployments []. With the counts moved back 1 hours differ
+Hawaii   goose-beaked whale                         244 hours in the table,   244 with a label,    90 the same. Only in the table 154, only labels 154. No file of deployments [3, 25]. With the counts moved back 0 hours differ
+Hawaii   stenellids                               21308 hours in the table, 21308 with a label, 21308 the same
+Hawaii   Kogia                                     2043 hours in the table,  2043 with a label,  1612 the same. Only in the table 431, only labels 431. No file of deployments [25]. With the counts moved back 0 hours differ
+Kauai    false killer whale                         480 hours in the table,   480 with a label,   480 the same
+Kauai    rough-toothed dolphin                     4038 hours in the table,  4038 with a label,  4038 the same
+Kauai    short-finned pilot whale                   546 hours in the table,   546 with a label,   546 the same
+Kauai    bottlenose dolphin and melon-headed whale   436 hours in the table,   436 with a label,   436 the same
+Kauai    Blainville's beaked whale                  346 hours in the table,   346 with a label,   346 the same
+Kauai    goose-beaked whale                           0 hours in the table,     8 with a label,     0 the same. Only in the table 0, only labels 8. No file of deployments []. With the counts moved back 8 hours differ
+Kauai    stenellids                                2049 hours in the table,  2049 with a label,  2049 the same
+Kauai    Kogia                                      170 hours in the table,   170 with a label,   170 the same
+Manawai  false killer whale                         108 hours in the table,   108 with a label,    54 the same. Only in the table 54, only labels 54. No file of deployments [8]. With the counts moved back 0 hours differ
+Manawai  rough-toothed dolphin                     1569 hours in the table,  1569 with a label,  1569 the same
+Manawai  short-finned pilot whale                   377 hours in the table,   377 with a label,   377 the same
+Manawai  bottlenose dolphin and melon-headed whale   762 hours in the table,   762 with a label,   762 the same
+Manawai  Blainville's beaked whale                 5826 hours in the table,  5826 with a label,  5826 the same
+Manawai  goose-beaked whale                        1192 hours in the table,  1192 with a label,  1192 the same
+Manawai  stenellids                                1348 hours in the table,  1348 with a label,  1348 the same
+Manawai  Kogia                                      165 hours in the table,   165 with a label,   162 the same. Only in the table 3, only labels 3. No file of deployments [11]. With the counts moved back 0 hours differ
+
+Hours in the deployments of the paper, of an hour that stands twice the first row
+Hawaii   false killer whale                       paper    141, labels    141, table    139
+Hawaii   rough-toothed dolphin                    paper   1036, labels   1036, table   1011
+Hawaii   short-finned pilot whale                 paper   3843, labels   3843, table   3843
+Hawaii   bottlenose dolphin and melon-headed whale paper    678, labels    678, table    649
+Hawaii   Blainville's beaked whale                paper   1836, labels   1836, table   1836
+Hawaii   goose-beaked whale                       paper    234, labels    234, table    224
+Hawaii   stenellids                               paper  17509, labels  17509, table  17509
+Hawaii   Kogia                                    paper   1612, labels   1612, table   1508
+Kauai    false killer whale                       paper    480, labels    480, table    480
+Kauai    rough-toothed dolphin                    paper   4038, labels   4038, table   4038
+Kauai    short-finned pilot whale                 paper    546, labels    546, table    546
+Kauai    bottlenose dolphin and melon-headed whale paper    436, labels    436, table    436
+Kauai    Blainville's beaked whale                paper    346, labels    346, table    346
+Kauai    goose-beaked whale                       paper   <100, labels      8, table      0
+Kauai    stenellids                               paper   2049, labels   2049, table   2049
+Kauai    Kogia                                    paper    170, labels    170, table    170
+Manawai  false killer whale                       paper   <100, labels     97, table    105
+Manawai  rough-toothed dolphin                    paper   1558, labels   1558, table   1558
+Manawai  short-finned pilot whale                 paper    358, labels    358, table    358
+Manawai  bottlenose dolphin and melon-headed whale paper    745, labels    745, table    745
+Manawai  Blainville's beaked whale                paper   5343, labels   5343, table   5343
+Manawai  goose-beaked whale                       paper   1095, labels   1095, table   1095
+Manawai  stenellids                               paper   1233, labels   1233, table   1233
+Manawai  Kogia                                    paper    162, labels    162, table    162

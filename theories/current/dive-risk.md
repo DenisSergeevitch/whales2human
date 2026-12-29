@@ -145,3 +145,6 @@ most of the tick-weighted gain. It refitted the forward recipe without
 133b pressure. The full-archive scores above still describe T-2863.
 
 [T01, #3188](../../experiments/recheck-surface-run-coda/README.md) held the same subset ticks fixed and checked each recent local coda against the start of the current uninterrupted shallow run. Seven of nine crossing ticks had a wholly current coda and two were unresolved. With the unresolved cases allowed, no crossing period lost support.
+
+[Paired pressure and sustained pitch](../../experiments/crossing-pressure/) · [#3735](https://github.com/DenisSergeevitch/whales2human/pull/3735).
+Of the nine recent-coda windows with crossings, only one had both a usable shallow reference and a stable pitch estimate. It passed both checks and included a wearer mark. Of four with only non-focal marks, three failed a check and one remains unresolved. The reference itself tilted down in all three readable pressure failures across both cue classes. A second swimming tag cannot isolate a wave. An independent pressure reference would help distinguish shallow motion from a shared disturbance.

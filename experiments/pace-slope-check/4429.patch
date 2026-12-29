@@ -1,0 +1,13 @@
+--- a/theories/current/own-other-adeon.md
++++ b/theories/current/own-other-adeon.md
+@@ -11,5 +11,9 @@
+ ## Result
+
+-A coefficient of 1 is a perfect forecast of the pace, 0 none. Intervals are 95%, whole weeks of a recorder drawn.
++A coefficient of 1 means a one-for-one change in fitted log pace,
++holding other predictors fixed. Zero means no fitted linear contribution
++from that predictor. Neither value measures forecast error. Centring
++uses tracks within 180 hours on both sides, so this is a retrospective
++association. Intervals are 95%, whole weeks of a recorder drawn.
+
+ | Rule of the plan | Result | Verdict |

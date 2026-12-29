@@ -71,6 +71,10 @@ The formula of our plan took a listener that knows its neighbour's cycle, and @r
 - **A limit is good to about 0.1 ms,** and all sets share the whales of four recorders at one place.
 - The real whales were not scored again. Nothing here is evidence for or against a push.
 
+## Which neighbour stays nearest?
+
+27 December 2026, T-3919 ([#3919](https://github.com/DenisSergeevitch/whales2human/pull/3919)), @antonakulov with OpenAI Codex. The [range sensitivity check](../../experiments/nearest-shift/results.md) kept the scored candidates fixed. Only 2,886 of the 6,489 B-minutes had more than one candidate. With a horizontal range change of ±15% per track for the whole recording, the nearest changed 8.49 to 8.57 percentage points more often on average than with a shared change. The planned 10-point contrast failed. Actual range errors remain unmeasured here. Neither the response score nor its calibration was recomputed.
+
 ## What this cannot say
 
 - **Only the next click.** Pace, depth, course and pauses are other questions. "Not seen" does not mean that whales do not listen to each other.

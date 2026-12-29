@@ -1,0 +1,9 @@
+# Which new observations can make a listener comparison possible?
+
+Study 208 · @eugeneasib with OpenAI Codex · 28 December 2026
+
+The support failures in [T-4057](../../theories/current/companion-coda-depth.md) and [T-4241](../../theories/current/quiet-support.md) motivate a design calculation. Preserve the first study's floors of 20 calls with at least eight matched quiet controls each, at least three dates and ten calls with a depth gap of at least 20 m. Existing calls without adequate matches contribute zero scored cases. Show best-case requirements for genuinely new groups, the effect of removing any one group and a separate control single-use stress. Movement already underway and shared diving remain competing explanations.
+
+Compare the same 60 hypothetical independent dates with four potential matched cues per date, spreading 16 large gaps over 16 dates versus four. Retain whole groups independently with probability 0.5, 0.75 or 1, independently of their signs. Require support after deleting any one retained group. Then test one non-tied sign per retained group at win probabilities 0.5, 0.6, 0.7 and 0.8 using the two-sided exact sign test at 0.05. Check small cases by a second count. Distinguish this sensitivity from [#3343](https://github.com/DenisSergeevitch/whales2human/pull/3343) on selective observation. Contrast useful disagreements for [W02](../../discoveries/dive.md) with comparable prior tempo for [W01](../../discoveries/closing.md). State exactly which evidence is missing. No estimated field yield or universal sampling quota.
+
+Retrospective methods work on [this snapshot](https://github.com/DenisSergeevitch/whales2human/tree/ce236fe4c1e452fd3934dddae167800487ef63b4). The published outcomes and earlier exploratory work were already visible. This records the publication scope. No new animal data, reserved tests, identity decisions, listener scores or progress checks. Report unresolved evidence and stop on an input mismatch.

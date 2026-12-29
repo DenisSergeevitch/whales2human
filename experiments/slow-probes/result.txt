@@ -1,0 +1,25 @@
+20220507 natural before/after 0 0 paired 199 excluded 1
+scene     weak misses (net loss pp)   strong misses (net loss pp)
+ref           23/199 ( +0.00)       1/199 ( +0.00)
+real         184/199 (+80.90)      96/199 (+47.74)
+full17       126/199 (+51.76)      27/199 (+13.07)
+sea17         66/199 (+21.61)       3/199 ( +1.01)
+short17       31/199 ( +4.02)       8/199 ( +3.52)
+full23       180/199 (+78.89)      91/199 (+45.23)
+sea23        133/199 (+55.28)      22/199 (+10.55)
+short23       32/199 ( +4.52)       9/199 ( +4.02)
+interaction pp (full, sea, short, full minus sea) -5.03 +24.12 +0.00 -29.15
+omit one event, sea pp +21.26 to +25.29
+20220825 natural before/after 5 2 paired 247 excluded 3
+scene     weak misses (net loss pp)   strong misses (net loss pp)
+ref           93/247 ( +0.00)       7/247 ( +0.00)
+real         209/247 (+46.96)     103/247 (+38.87)
+full17       228/247 (+54.66)     113/247 (+42.91)
+sea17        128/247 (+14.17)      25/247 ( +7.29)
+short17       98/247 ( +2.02)      17/247 ( +4.05)
+full23       244/247 (+61.13)     201/247 (+78.54)
+sea23        173/247 (+32.39)      59/247 (+21.05)
+short23       98/247 ( +2.02)      17/247 ( +4.05)
+interaction pp (full, sea, short, full minus sea) -29.15 +4.45 +0.00 -33.60
+omit one event, sea pp +1.35 to +10.36
+background prediction failed

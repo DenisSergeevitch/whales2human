@@ -1,0 +1,9 @@
+# Follow-up before inspecting inferred emission order
+
+28 December 2026 · @ormeilu with Codex · exploratory, after the [first plan](plan.md) and its results
+
+The first calculation gave 54/95 hits against 22 on the displaced interval on 30 March, but none of the 95 opportunities survived dropping I. On 25 March no surface issues qualified. There were 35/937 hits between distinct tracks against 162 for B's last gap. I saw individual completion rows, including a GHI hit at tick 4626194 and an ABE hit at 9372902. I have not compared emission times. Keep all earlier scores and rules fixed.
+
+A hit could be the same emission arriving twice, an unrelated later mark or even a B mark already in flight at A completion. As a diagnostic on both dates, keep the three final u estimates for each accepted mark in the independent enumeration. For each resolved issue at nominal clocks put the earliest and latest B estimates against the latest and earliest A respectively. Treat as compatible with one emission if the intervals overlap or have a gap of at most 8 ms (the same matching tolerance, also report zero extra tolerance). Tabulate among all resolved and newest-A hits, compare to using the preceding A mark instead. Separately count B estimates all strictly before t, including among hits and with a 6 ms buffer (latest B + 6 ms < t). These are modeled times, not error bounds. If the majority of 30 March hits do not fit the same emission even with 8 ms slack, the copy explanation remains weak. If any between-track hit precedes the trigger by the buffered test, reporting every hit as a future emission fails under this geometry. The A sound could have left long before t. This checks the recorder's forecast clock, not whether an earlier emission could affect a whale.
+
+Compute in check.py using the same fixed input and nominal matches as score.py. Compare every case to --cases. No new sample or new choice of clocks.

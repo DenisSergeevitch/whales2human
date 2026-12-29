@@ -1,0 +1,72 @@
+a b h L v w signed-ms nonnegative-limit-ms decisions at 0 0.5 1 5 10 ms
+5 30 5 50 1500 1500 9.281164368 2.320291092 separate separate separate overlap overlap
+5 30 25 50 1500 1500 1.797973381 0.449493345 separate overlap overlap overlap overlap
+5 30 5 50 1480 1520 8.610899665 2.152724916 separate separate separate overlap overlap
+5 30 25 50 1480 1520 1.063078283 0.265769571 separate overlap overlap overlap overlap
+5 30 5 50 1400 1600 5.948625050 1.487156263 separate separate separate overlap overlap
+5 30 25 50 1400 1600 -1.885828527 0.000000000 overlap overlap overlap overlap overlap
+5 30 5 100 1500 1500 12.696579556 3.174144889 separate separate separate overlap overlap
+5 30 50 100 1500 1500 3.131896836 0.782974209 separate separate overlap overlap overlap
+5 30 5 100 1480 1520 11.181189775 2.795297444 separate separate separate overlap overlap
+5 30 50 100 1480 1520 1.527774061 0.381943515 separate overlap overlap overlap overlap
+5 30 5 100 1400 1600 5.132502937 1.283125734 separate separate separate overlap overlap
+5 30 50 100 1400 1600 -4.911905754 0.000000000 overlap overlap overlap overlap overlap
+5 30 5 200 1500 1500 14.639772620 3.659943155 separate separate separate overlap overlap
+5 30 100 200 1500 1500 3.988922916 0.997230729 separate separate overlap overlap overlap
+5 30 5 200 1480 1520 11.371435795 2.842858949 separate separate separate overlap overlap
+5 30 100 200 1480 1520 0.619152624 0.154788156 separate overlap overlap overlap overlap
+5 30 5 200 1400 1600 -1.719662392 0.000000000 overlap overlap overlap overlap overlap
+5 30 100 200 1400 1600 -12.917891755 0.000000000 overlap overlap overlap overlap overlap
+5 30 5 500 1500 1500 15.850957286 3.962739322 separate separate separate overlap overlap
+5 30 250 500 1500 1500 4.575946993 1.143986748 separate separate separate overlap overlap
+5 30 5 500 1480 1520 7.264039224 1.816009806 separate separate separate overlap overlap
+5 30 250 500 1480 1520 -4.119663322 0.000000000 overlap overlap overlap overlap overlap
+5 30 5 500 1400 1600 -27.211027852 0.000000000 overlap overlap overlap overlap overlap
+5 30 250 500 1400 1600 -39.072096424 0.000000000 overlap overlap overlap overlap overlap
+5 30 5 1000 1500 1500 16.258453209 4.064613302 separate separate separate overlap overlap
+5 30 500 1000 1500 1500 4.784627056 1.196156764 separate separate separate overlap overlap
+5 30 5 1000 1480 1520 -1.213649840 0.000000000 overlap overlap overlap overlap overlap
+5 30 500 1000 1480 1520 -12.798464727 0.000000000 overlap overlap overlap overlap overlap
+5 30 5 1000 1400 1600 -71.418398340 0.000000000 overlap overlap overlap overlap overlap
+5 30 500 1000 1400 1600 -83.490524445 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 50 1500 1500 -1.918283448 0.000000000 overlap overlap overlap overlap overlap
+15 30 25 50 1500 1500 -7.039351942 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 50 1480 1520 -2.525588844 0.000000000 overlap overlap overlap overlap overlap
+15 30 25 50 1480 1520 -7.657966444 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 50 1400 1600 -4.974675129 0.000000000 overlap overlap overlap overlap overlap
+15 30 25 50 1400 1600 -10.170821017 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 100 1500 1500 3.493863170 0.873465792 separate separate overlap overlap overlap
+15 30 50 100 1500 1500 -6.327035176 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 100 1480 1520 2.049815096 0.512453774 separate separate overlap overlap overlap
+15 30 50 100 1480 1520 -7.806698320 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 100 1400 1600 -3.744843003 0.000000000 overlap overlap overlap overlap overlap
+15 30 50 100 1400 1600 -13.779654516 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 200 1500 1500 6.657482499 1.664370625 separate separate separate overlap overlap
+15 30 100 200 1500 1500 -5.750842974 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 200 1480 1520 3.467990678 0.866997669 separate separate overlap overlap overlap
+15 30 100 200 1480 1520 -8.992458452 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 200 1400 1600 -9.334546139 0.000000000 overlap overlap overlap overlap overlap
+15 30 100 200 1400 1600 -22.048922277 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 500 1500 1500 8.652118494 2.163029623 separate separate separate overlap overlap
+15 30 250 500 1500 1500 -5.322422243 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 500 1480 1520 0.149285291 0.037321323 separate overlap overlap overlap overlap
+15 30 250 500 1480 1520 -13.887790858 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 500 1400 1600 -34.013350663 0.000000000 overlap overlap overlap overlap overlap
+15 30 250 500 1400 1600 -48.351817583 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 1000 1500 1500 9.325265538 2.331316385 separate separate separate overlap overlap
+15 30 500 1000 1500 1500 -5.164965943 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 1000 1480 1520 -8.060941643 0.000000000 overlap overlap overlap overlap overlap
+15 30 500 1000 1480 1520 -22.617142029 0.000000000 overlap overlap overlap overlap overlap
+15 30 15 1000 1400 1600 -77.945027430 0.000000000 overlap overlap overlap overlap overlap
+15 30 500 1000 1400 1600 -92.818267881 0.000000000 overlap overlap overlap overlap overlap
+best or limiting h=a, a b v w L signed-ms nonnegative-limit-ms decisions
+5 30 1500 1500 Infinity 16.666666667 4.166666667 separate separate separate overlap overlap
+5 30 1480 1520 149.617289553 11.591235930 2.897808982 separate separate separate overlap overlap
+5 30 1400 1600 63.456021516 6.200498472 1.550124618 separate separate separate overlap overlap
+15 30 1500 1500 Infinity 10.000000000 2.500000000 separate separate separate overlap overlap
+15 30 1480 1520 192.841904160 3.472414088 0.868103522 separate separate overlap overlap overlap
+15 30 1400 1600 82.704292513 -3.507522373 0.000000000 overlap overlap overlap overlap overlap
+primary, known speed. d, sufficient margin after position cost, nonnegative clock limit in ms
+0.25 2.827196503 0.706799126
+1 0.827196503 0.206799126
+5 -9.839470164 0.000000000

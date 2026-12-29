@@ -1,0 +1,14 @@
+enumerations matched 512
+(0,) anchor 45 mean 0.002770146
+scale 10000 tail bounds 0.02080093 0.02476752
+(0,) connected 44 mean 0.002562217
+scale 10000 tail bounds 0.03099968 0.03644861
+(0,) connected, keeping anchor date weights 44
+scale 10000 tail bounds 0.02371485 0.02794647
+scale 100000 tail bounds 0.02569363 0.02611840
+(1, -1) anchor 45 mean 0.000762200
+scale 10000 tail bounds 0.28030889 0.30525317
+(1, -1) connected 44 mean 0.000677073
+scale 10000 tail bounds 0.30488094 0.33024149
+(1, -1) connected, keeping anchor date weights 44
+scale 10000 tail bounds 0.28075470 0.30509213

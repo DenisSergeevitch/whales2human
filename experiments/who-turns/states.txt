@@ -1,0 +1,23 @@
+23 tags on 14 days, 123 cycles, 159 h in which 18 minutes follow; 45 first calls after half an hour without one
+net way of a tagged whale 6 to 18 min after any full minute: +0.003, sd 0.41
+
+                                                   own calls             calls of others
+before its first deep dive                                 3                           4
+at the surface                             5, foretold +0.41           9, foretold +0.37
+under water, not yet deep                  2, foretold +0.22           2, foretold +0.16
+coming up from the deep                   10, foretold +0.36           8, foretold +0.38
+going down, deep                                           0           2, foretold +0.07
+level, deep                                                0                           0
+own: 17 calls on 10 days with at least 12 alike moments. From such moments without a call the net way is +0.332, and 19% leave the surface 6 to 12 min later
+    with the call's own cycle, as the rule was before 28 December: 17 calls, +0.330
+    only cycles between two deep dives: 17 calls, +0.350
+    every minute alike: 17 calls, +0.300
+other: 21 calls on 7 days with at least 11 alike moments. From such moments without a call the net way is +0.269, and 16% leave the surface 6 to 12 min later
+    with the call's own cycle, as the rule was before 28 December: 21 calls, +0.265
+    only cycles between two deep dives: 21 calls, +0.289
+    every minute alike: 21 calls, +0.242
+any full minute: 8% leave the surface 6 to 12 min later
+
+quiet seconds taken by the clock, every 97th, as if each were a call: what followed, less what is foretold
+  one moment from every cycle            -0.018 (-0.055 to +0.017) at 3792 moments, 14 days drawn anew
+  every minute alike                     -0.001 (-0.034 to +0.030) at 3792 moments, 14 days drawn anew

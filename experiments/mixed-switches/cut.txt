@@ -1,0 +1,57 @@
+Both late roles excluded False
+Rows, blocks, slots 2863 228 3091
+Pure E, M 103 211 | strictly below line 102 of 102
+  E, first destructive M 0 211
+  E, first destructive M 28 135
+  E M and minimum 0 0 +261.45449256
+  E M and minimum 0 210 +0.23685680
+  E M and minimum 0 211 -0.76425390
+  E M and minimum 28 134 +0.24186751
+  E M and minimum 28 135 -0.87335298
+  E M and minimum 28 143 -9.60559085
+  E M and minimum 28 144 -10.67701942
+Rows, blocks, slots 1597 157 1754
+Pure E, M 59 120 | strictly below line 58 of 58
+  E, first destructive M 0 120
+  E, first destructive M 15 79
+  E, first destructive M 16 77
+  E M and minimum 0 0 +143.60305187
+  E M and minimum 0 119 +0.14998172
+  E M and minimum 0 120 -0.85001828
+  E M and minimum 15 78 +0.95571221
+  E M and minimum 15 79 -0.10311132
+  E M and minimum 16 76 +0.54133312
+  E M and minimum 16 77 -0.51749041
+  E M and minimum 16 79 -2.65866688
+  E M and minimum 16 81 -4.79984335
+Both late roles excluded True
+Rows, blocks, slots 2829 216 3045
+Pure E, M 103 212 | strictly below line 102 of 102
+  E, first destructive M 0 212
+  E, first destructive M 28 135
+  E M and minimum 0 0 +261.45449256
+  E M and minimum 0 211 +0.29456963
+  E M and minimum 0 212 -0.70543037
+  E M and minimum 28 134 +0.83569742
+  E M and minimum 28 135 -0.25521167
+  E M and minimum 28 141 -6.74266307
+  E M and minimum 28 144 -9.94266307
+Rows, blocks, slots 1563 145 1708
+Pure E, M 59 121 | strictly below line 58 of 58
+  E, first destructive M 0 121
+  E, first destructive M 15 80
+  E, first destructive M 16 78
+  E M and minimum 0 0 +143.60305187
+  E M and minimum 0 120 +0.27081061
+  E M and minimum 0 121 -0.69888636
+  E M and minimum 15 78 +1.69688868
+  E M and minimum 15 79 +0.63898570
+  E M and minimum 15 80 -0.40811575
+  E M and minimum 16 77 +0.20015665
+  E M and minimum 16 78 -0.85866688
+  E M and minimum 16 81 -4.00213284
+At most one per original slot | E=0 and E=28 thresholds 324 219
+  q=1/4 old x y per 1000 32 13 | expected 130.113 | worst 0.0475473584 | E M 56 125 | within .05 True
+  q=1/4 best x y per 1000 32 13 | expected 130.113 | worst 0.0475473584 | E M 56 125 | within .05 True
+  q=1/2 old x y per 1000 31 20 | expected 148.599 | worst 0.0495043742 | E M 68 86 | within .05 True
+  q=1/2 best x y per 1000 32 19 | expected 148.383 | worst 0.0499434513 | E M 22 239 | within .05 True

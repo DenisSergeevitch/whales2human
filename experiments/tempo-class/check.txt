@@ -1,0 +1,149 @@
+class            study  table and contrast          step   t interval over days    own p  days  calls
+mean_middle      T-2068 S01 W_0_5              +0.05228 [+0.00738, +0.09719]  0.001  9/13  1963  agrees
+lower_middle     T-2068 S01 W_0_5              +0.00068 [-0.01504, +0.01641]  0.638  10/13  1963  agrees
+upper_middle     T-2068 S01 W_0_5              +0.05839 [+0.01048, +0.10631]  0.001  9/13  1963  agrees
+click_count      T-2068 S01 W_0_5              +0.05877 [+0.00129, +0.11626]  0.001  10/13  1963  agrees
+listed_type      T-2068 S01 W_0_5              +0.03381 [+0.01312, +0.05450]  0.001  11/13  1963  agrees
+listed_5R_as_one T-2068 S01 W_0_5              +0.02523 [-0.00692, +0.05738]  0.001  11/13  1963  agrees
+mean_middle      T-2068 S01 W_5_10             +0.04693 [+0.00215, +0.09170]  0.003  10/13  1844  agrees
+lower_middle     T-2068 S01 W_5_10             +0.00322 [-0.02167, +0.02811]  0.659  8/13  1844  agrees
+upper_middle     T-2068 S01 W_5_10             +0.04777 [+0.00145, +0.09410]  0.002  10/13  1844  agrees
+click_count      T-2068 S01 W_5_10             +0.04778 [-0.00647, +0.10203]  0.001  9/13  1844  agrees
+listed_type      T-2068 S01 W_5_10             +0.02330 [+0.00594, +0.04065]  0.001  10/13  1844  agrees
+listed_5R_as_one T-2068 S01 W_5_10             +0.01645 [-0.00892, +0.04182]  0.001  11/13  1844  agrees
+mean_middle      T-2068 S01 W_10_15            +0.03661 [+0.01153, +0.06169]  0.004  10/13  1765  agrees
+lower_middle     T-2068 S01 W_10_15            -0.00414 [-0.02162, +0.01334]  0.750  5/13  1765  agrees
+upper_middle     T-2068 S01 W_10_15            +0.03738 [+0.01068, +0.06408]  0.002  10/13  1765  agrees
+click_count      T-2068 S01 W_10_15            +0.03521 [+0.00340, +0.06701]  0.001  9/13  1765  agrees
+listed_type      T-2068 S01 W_10_15            +0.02665 [+0.00072, +0.05258]  0.001  10/13  1765  agrees
+listed_5R_as_one T-2068 S01 W_10_15            +0.02036 [-0.00582, +0.04654]  0.001  9/13  1765  agrees
+mean_middle      T-2068 S01 W_5_15             +0.04216 [+0.00708, +0.07724]  0.001  10/13  2180  agrees
+lower_middle     T-2068 S01 W_5_15             +0.00312 [-0.01761, +0.02384]  0.566  10/13  2180  agrees
+upper_middle     T-2068 S01 W_5_15             +0.04244 [+0.00558, +0.07931]  0.001  10/13  2180  agrees
+click_count      T-2068 S01 W_5_15             +0.03851 [-0.00556, +0.08257]  0.001  9/13  2180  agrees
+listed_type      T-2068 S01 W_5_15             +0.02395 [+0.00492, +0.04299]  0.002  11/13  2180  agrees
+listed_5R_as_one T-2068 S01 W_5_15             +0.01729 [-0.00588, +0.04046]  0.001  10/13  2180  agrees
+mean_middle      T-2068 S01 W_1_5              +0.04027 [-0.01931, +0.09986]  0.015  8/13  1672  agrees
+lower_middle     T-2068 S01 W_1_5              +0.00018 [-0.02063, +0.02099]  0.810  9/13  1672  agrees
+upper_middle     T-2068 S01 W_1_5              +0.04450 [-0.01952, +0.10852]  0.004  8/13  1672  agrees
+click_count      T-2068 S01 W_1_5              +0.05204 [-0.01883, +0.12291]  0.001  9/13  1672  agrees
+listed_type      T-2068 S01 W_1_5              +0.02964 [+0.00940, +0.04988]  0.001  9/13  1672  agrees
+listed_5R_as_one T-2068 S01 W_1_5              +0.02382 [-0.00482, +0.05246]  0.001  11/13  1672  agrees
+mean_middle      T-2068 S01 W_0_5_postend      +0.04715 [+0.00037, +0.09393]  0.003  9/13  1686  agrees
+lower_middle     T-2068 S01 W_0_5_postend      -0.00185 [-0.01792, +0.01422]  0.946  7/13  1686  agrees
+upper_middle     T-2068 S01 W_0_5_postend      +0.05099 [-0.00050, +0.10248]  0.001  9/13  1686  agrees
+click_count      T-2068 S01 W_0_5_postend      +0.05386 [-0.00810, +0.11582]  0.001  9/13  1686  agrees
+listed_type      T-2068 S01 W_0_5_postend      +0.03458 [+0.01346, +0.05570]  0.001  10/13  1686  agrees
+listed_5R_as_one T-2068 S01 W_0_5_postend      +0.02645 [-0.00268, +0.05559]  0.001  11/13  1686  agrees
+mean_middle      T-2068 S01 step_imm           +0.00998 [-0.00753, +0.02748]  0.456  9/13  1715  agrees
+lower_middle     T-2068 S01 step_imm           +0.00593 [-0.01565, +0.02752]  0.574  8/13  1715  agrees
+upper_middle     T-2068 S01 step_imm           +0.01771 [-0.00112, +0.03653]  0.228  11/13  1715  agrees
+click_count      T-2068 S01 step_imm           +0.02047 [+0.00333, +0.03761]  0.082  10/13  1715  agrees
+listed_type      T-2068 S01 step_imm           +0.01053 [-0.00490, +0.02596]  0.157  10/13  1715  agrees
+listed_5R_as_one T-2068 S01 step_imm           +0.01351 [-0.00215, +0.02918]  0.056  10/13  1715  agrees
+mean_middle      T-2068 S01 step_imm_1_5       -0.00316 [-0.03342, +0.02709]  0.770  9/13  1485  agrees
+lower_middle     T-2068 S01 step_imm_1_5       +0.00221 [-0.02423, +0.02865]  0.880  7/13  1485  agrees
+upper_middle     T-2068 S01 step_imm_1_5       +0.00511 [-0.02653, +0.03674]  0.799  9/13  1485  agrees
+click_count      T-2068 S01 step_imm_1_5       +0.01255 [-0.01831, +0.04342]  0.269  11/13  1485  agrees
+listed_type      T-2068 S01 step_imm_1_5       +0.01033 [-0.00746, +0.02812]  0.305  10/13  1485  agrees
+listed_5R_as_one T-2068 S01 step_imm_1_5       +0.01375 [-0.00463, +0.03213]  0.115  10/13  1485  agrees
+mean_middle      T-2068 S01 step_imm_postend   +0.00956 [-0.00699, +0.02611]  0.501  10/13  1496  agrees
+lower_middle     T-2068 S01 step_imm_postend   +0.00807 [-0.00837, +0.02451]  0.426  7/13  1496  agrees
+upper_middle     T-2068 S01 step_imm_postend   +0.01785 [+0.00159, +0.03410]  0.231  10/13  1496  agrees
+click_count      T-2068 S01 step_imm_postend   +0.01919 [+0.00242, +0.03595]  0.086  11/13  1496  agrees
+listed_type      T-2068 S01 step_imm_postend   +0.01146 [+0.00214, +0.02079]  0.205  10/13  1496  agrees
+listed_5R_as_one T-2068 S01 step_imm_postend   +0.01330 [+0.00132, +0.02528]  0.108  10/13  1496  agrees
+mean_middle      T-2068 S19A W_0_5             +0.04506 [+0.00453, +0.08559]  0.001  10/14  1920  agrees
+lower_middle     T-2068 S19A W_0_5             +0.00264 [-0.01402, +0.01929]  0.363  9/14  1920  agrees
+upper_middle     T-2068 S19A W_0_5             +0.04830 [+0.00470, +0.09190]  0.001  11/14  1920  agrees
+click_count      T-2068 S19A W_0_5             +0.04542 [-0.00497, +0.09581]  0.001  11/14  1920  agrees
+listed_type      T-2068 S19A W_0_5             +0.02398 [+0.00439, +0.04358]  0.001  12/14  1920  agrees
+listed_5R_as_one T-2068 S19A W_0_5             +0.01666 [-0.00480, +0.03813]  0.001  12/14  1920  agrees
+mean_middle      T-2068 S19A W_5_10            +0.03906 [-0.00859, +0.08670]  0.008  10/14  1798  agrees
+lower_middle     T-2068 S19A W_5_10            +0.00998 [-0.02481, +0.04476]  0.297  9/14  1798  agrees
+upper_middle     T-2068 S19A W_5_10            +0.03759 [-0.01142, +0.08660]  0.011  10/14  1798  agrees
+click_count      T-2068 S19A W_5_10            +0.03620 [-0.01381, +0.08621]  0.003  10/14  1798  agrees
+listed_type      T-2068 S19A W_5_10            +0.01891 [+0.00360, +0.03422]  0.002  11/14  1798  agrees
+listed_5R_as_one T-2068 S19A W_5_10            +0.01777 [-0.00323, +0.03876]  0.001  11/14  1798  agrees
+mean_middle      T-2068 S19A W_10_15           +0.02753 [-0.00148, +0.05655]  0.034  11/14  1714  agrees
+lower_middle     T-2068 S19A W_10_15           +0.00590 [-0.02478, +0.03657]  0.512  8/14  1714  agrees
+upper_middle     T-2068 S19A W_10_15           +0.02614 [-0.00435, +0.05664]  0.041  11/14  1714  agrees
+click_count      T-2068 S19A W_10_15           +0.02633 [-0.00018, +0.05284]  0.005  11/14  1714  agrees
+listed_type      T-2068 S19A W_10_15           +0.02578 [+0.00411, +0.04745]  0.001  13/14  1714  agrees
+listed_5R_as_one T-2068 S19A W_10_15           +0.02360 [-0.00113, +0.04833]  0.001  12/14  1714  agrees
+mean_middle      T-2068 S19A W_5_15            +0.03503 [-0.00206, +0.07211]  0.003  11/14  2144  agrees
+lower_middle     T-2068 S19A W_5_15            +0.01074 [-0.01945, +0.04092]  0.215  10/14  2144  agrees
+upper_middle     T-2068 S19A W_5_15            +0.03362 [-0.00505, +0.07229]  0.003  11/14  2144  agrees
+click_count      T-2068 S19A W_5_15            +0.02897 [-0.00959, +0.06752]  0.001  11/14  2144  agrees
+listed_type      T-2068 S19A W_5_15            +0.02049 [+0.00358, +0.03739]  0.001  12/14  2144  agrees
+listed_5R_as_one T-2068 S19A W_5_15            +0.01732 [-0.00196, +0.03659]  0.001  11/14  2144  agrees
+mean_middle      T-2068 S19A W_1_5             +0.03100 [-0.02444, +0.08645]  0.065  9/14  1619  agrees
+lower_middle     T-2068 S19A W_1_5             -0.00141 [-0.02412, +0.02130]  0.771  8/14  1619  agrees
+upper_middle     T-2068 S19A W_1_5             +0.03223 [-0.02725, +0.09171]  0.056  9/14  1619  agrees
+click_count      T-2068 S19A W_1_5             +0.03531 [-0.02965, +0.10027]  0.002  10/14  1619  agrees
+listed_type      T-2068 S19A W_1_5             +0.01490 [-0.00767, +0.03746]  0.008  7/14  1619  agrees
+listed_5R_as_one T-2068 S19A W_1_5             +0.01495 [-0.00582, +0.03571]  0.001  10/14  1619  agrees
+mean_middle      T-2068 S19A W_0_5_postend     +0.03990 [-0.00232, +0.08213]  0.008  11/14  1623  agrees
+lower_middle     T-2068 S19A W_0_5_postend     -0.00298 [-0.01738, +0.01142]  0.840  6/14  1623  agrees
+upper_middle     T-2068 S19A W_0_5_postend     +0.04106 [-0.00548, +0.08760]  0.004  10/14  1623  agrees
+click_count      T-2068 S19A W_0_5_postend     +0.03884 [-0.01470, +0.09238]  0.001  10/14  1623  agrees
+listed_type      T-2068 S19A W_0_5_postend     +0.02195 [+0.00254, +0.04136]  0.001  10/14  1623  agrees
+listed_5R_as_one T-2068 S19A W_0_5_postend     +0.01531 [-0.00461, +0.03523]  0.002  10/14  1623  agrees
+mean_middle      T-2068 S19A step_imm          +0.01302 [-0.00089, +0.02693]  0.307  11/14  1665  agrees
+lower_middle     T-2068 S19A step_imm          +0.00159 [-0.02002, +0.02320]  0.900  7/14  1665  agrees
+upper_middle     T-2068 S19A step_imm          +0.01724 [+0.00125, +0.03323]  0.227  12/14  1665  agrees
+click_count      T-2068 S19A step_imm          +0.02050 [+0.00145, +0.03956]  0.059  10/14  1665  agrees
+listed_type      T-2068 S19A step_imm          +0.01043 [+0.00094, +0.01992]  0.135  10/14  1665  agrees
+listed_5R_as_one T-2068 S19A step_imm          +0.00399 [-0.01794, +0.02591]  0.515  9/14  1665  agrees
+mean_middle      T-2068 S19A step_imm_1_5      -0.00131 [-0.03001, +0.02740]  0.953  10/14  1432  agrees
+lower_middle     T-2068 S19A step_imm_1_5      -0.00485 [-0.03191, +0.02221]  0.659  7/14  1432  agrees
+upper_middle     T-2068 S19A step_imm_1_5      +0.00464 [-0.02542, +0.03470]  0.780  11/14  1432  agrees
+click_count      T-2068 S19A step_imm_1_5      +0.01139 [-0.02059, +0.04338]  0.352  11/14  1432  agrees
+listed_type      T-2068 S19A step_imm_1_5      +0.00715 [-0.01235, +0.02665]  0.416  9/14  1432  agrees
+listed_5R_as_one T-2068 S19A step_imm_1_5      +0.00598 [-0.01573, +0.02769]  0.425  10/14  1432  agrees
+mean_middle      T-2068 S19A step_imm_postend  +0.01258 [+0.00071, +0.02446]  0.457  11/14  1434  agrees
+lower_middle     T-2068 S19A step_imm_postend  +0.00141 [-0.01627, +0.01909]  0.944  7/14  1434  agrees
+upper_middle     T-2068 S19A step_imm_postend  +0.01842 [+0.00575, +0.03109]  0.233  12/14  1434  agrees
+click_count      T-2068 S19A step_imm_postend  +0.01836 [+0.00053, +0.03619]  0.117  11/14  1434  agrees
+listed_type      T-2068 S19A step_imm_postend  +0.01216 [+0.00225, +0.02208]  0.150  10/14  1434  agrees
+listed_5R_as_one T-2068 S19A step_imm_postend  +0.00616 [-0.01404, +0.02636]  0.364  11/14  1434  agrees
+mean_middle      T-1866 S01                    +0.04781 [+0.00972, +0.08590]  0.001  10/13  2124  episode +0.12857 share 0.203  agrees
+lower_middle     T-1866 S01                    +0.00123 [-0.01581, +0.01827]  0.877  10/13  2124  episode +0.03139 share 0.025  agrees
+upper_middle     T-1866 S01                    +0.05566 [+0.01229, +0.09903]  0.001  10/13  2124  episode +0.15396 share 0.202  agrees
+click_count      T-1866 S01                    +0.05530 [+0.00069, +0.10990]  0.001  10/13  2124  episode +0.18132 share 0.181  agrees
+listed_type      T-1866 S01                    +0.03470 [+0.01442, +0.05498]  0.001  12/13  2124  episode +0.02310 share 0.465  agrees
+listed_5R_as_one T-1866 S01                    +0.02917 [+0.00276, +0.05558]  0.001  11/13  2124  episode +0.03356 share 0.303  agrees
+mean_middle      T-1866 S01 no tag copies      +0.05228 [+0.00738, +0.09719]  0.001  9/13  1963  episode +0.13534 share 0.235  agrees
+lower_middle     T-1866 S01 no tag copies      +0.00068 [-0.01504, +0.01641]  0.914  10/13  1963  episode +0.03984 share 0.013  agrees
+upper_middle     T-1866 S01 no tag copies      +0.05839 [+0.01048, +0.10631]  0.001  9/13  1963  episode +0.15899 share 0.227  agrees
+click_count      T-1866 S01 no tag copies      +0.05877 [+0.00129, +0.11626]  0.001  10/13  1963  episode +0.18625 share 0.203  agrees
+listed_type      T-1866 S01 no tag copies      +0.03381 [+0.01312, +0.05450]  0.001  11/13  1963  episode +0.02752 share 0.435  agrees
+listed_5R_as_one T-1866 S01 no tag copies      +0.02523 [-0.00692, +0.05738]  0.005  11/13  1963  episode +0.03957 share 0.258  agrees
+mean_middle      T-1866 S19A                   +0.06869 [-0.01151, +0.14888]  0.001  10/14  1799  episode +0.12017 share 0.311  agrees
+lower_middle     T-1866 S19A                   +0.00301 [-0.01012, +0.01614]  0.704  10/14  1799  episode +0.05249 share 0.029  agrees
+upper_middle     T-1866 S19A                   +0.07025 [-0.00992, +0.15043]  0.001  10/14  1799  episode +0.14193 share 0.287  agrees
+click_count      T-1866 S19A                   +0.06977 [-0.01315, +0.15269]  0.001  12/14  1799  episode +0.16562 share 0.250  agrees
+listed_type      T-1866 S19A                   +0.02789 [+0.00991, +0.04587]  0.001  13/14  1799  episode +0.03888 share 0.348  agrees
+listed_5R_as_one T-1866 S19A                   +0.01218 [-0.00962, +0.03399]  0.458  11/14  1799  episode +0.08275 share 0.075  agrees
+mean_middle      T-1866 S01 pairs of one class +0.06285 [+0.00059, +0.12512]  0.001  9/13  1125  episode +0.17043 share 0.167  agrees
+lower_middle     T-1866 S01 pairs of one class +0.03445 [-0.01192, +0.08083]  0.001  9/12  1132  episode +0.02687 share 0.294  agrees
+upper_middle     T-1866 S01 pairs of one class +0.05881 [+0.00051, +0.11711]  0.001  9/13  1401  episode +0.17804 share 0.154  agrees
+click_count      T-1866 S01 pairs of one class +0.05712 [+0.00025, +0.11399]  0.001  9/13  1414  episode +0.17852 share 0.150  agrees
+listed_type      T-1866 S01 pairs of one class +0.06165 [+0.01582, +0.10749]  0.001  10/13  1138  episode +0.03969 share 0.562  agrees
+listed_5R_as_one T-1866 S01 pairs of one class +0.06162 [+0.01576, +0.10749]  0.001  10/13  1187  episode +0.03783 share 0.462  agrees
+
+1+1+3 and 5R rows in the class with most 5R rows, then in the class with most 1+1+3 rows
+mean_middle      S01   1718 and 534, 1718 and 534  agrees
+lower_middle     S01   144 and 505, 1680 and 1  agrees
+upper_middle     S01   1978 and 540, 1978 and 540  agrees
+click_count      S01   1987 and 543, 1987 and 543  agrees
+listed_type      S01   0 and 398, 1987 and 0  agrees
+listed_5R_as_one S01   0 and 543, 1987 and 0  agrees
+mean_middle      S19A  1720 and 600, 1720 and 600  agrees
+lower_middle     S19A  144 and 571, 1682 and 1  agrees
+upper_middle     S19A  1980 and 606, 1980 and 606  agrees
+click_count      S19A  1989 and 609, 1989 and 609  agrees
+listed_type      S19A  0 and 388, 1989 and 0  agrees
+listed_5R_as_one S19A  0 and 609, 1989 and 0  agrees
+
+ALL AGREE

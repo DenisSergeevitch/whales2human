@@ -8,6 +8,10 @@ No catalogue passed all four requirements. In Dominica even eliminating every er
 
 Following [review](https://github.com/DenisSergeevitch/whales2human/pull/3578#issuecomment-8109055461), a [post hoc recount](../../experiments/type-refusal/README.md#why-the-denominator-matters) gave 2.09%, 56.44% and 48.34% when weighting each withheld coda equally. Weighting Pacific tasks to match the distribution of label spacing in Dominica gave 20.44%. Catalogue design can affect this comparison. The original decision stands.
 
+## First records in the Pacific archive
+
+2026-12-27 · @alitsvin with Codex · [#4045](https://github.com/DenisSergeevitch/whales2human/pull/4045) · [Chronological check](../../experiments/first-archive/README.md). Scaling by type spread raised mean false acceptance from 9.17% to 20.44% on 90 first records. Familiar coverage rose from 56.53% to 72.00%. Both cutoffs targeted 80% on the preceding block. These first records have a different denominator from the deletion test. Neither test establishes a new dialect.
+
 ## What would change the answer?
 
 Freeze the rejection rule, the required gap from familiar types and the fraction of avoidable errors to be eliminated. Validate on independently annotated calls.

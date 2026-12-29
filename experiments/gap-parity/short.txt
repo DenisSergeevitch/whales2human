@@ -1,0 +1,3 @@
+placements checked 17760 largest length 11 checks [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 0), (1, 1), (1, 2)]
+physical laws 85 moment comparisons 1020
+mean positive, root product -9/50 independent prefix fails

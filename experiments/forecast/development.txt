@@ -1,0 +1,64 @@
+SIDEWAYS SPEED coefficients {'another whale': [0.315], 'all the others': [0.366], 'its own': [0.452], "its own and another's": [0.422, 0.195], 'a whale of the hour': [0.301], 'a whale of another day': [0.039]}
+  spread of what came: 0.905
+  -- every recording alike
+  another whale                                 +4.9% (+1.5 to +9.1), 1565 forecasts, 26 days
+  all the others                                +5.7% (+2.1 to +10.5), 1565 forecasts, 26 days
+  its own                                      +19.4% (+7.6 to +32.1), 1565 forecasts, 26 days
+  its own and another's                        +21.4% (+9.5 to +34.1), 1565 forecasts, 26 days
+  a whale of the hour                           +3.1% (-2.9 to +7.1), 1396 forecasts, 18 days
+  a whale of another day                        -0.2% (-0.9 to +0.3), 1565 forecasts, 26 days
+  what another whale adds to its own            +2.0% (+0.1 to +4.2), 1565 forecasts, 26 days
+  -- every forecast alike
+  another whale                                 +2.5% (-1.8 to +6.4), 1565 forecasts, 26 days
+  what another whale adds to its own            +1.5% (+0.4 to +2.5), 1565 forecasts, 26 days
+  -- every day alike
+  another whale                                +11.0% (+2.7 to +17.8), 1565 forecasts, 26 days
+  what another whale adds to its own            +2.5% (+0.3 to +4.1), 1565 forecasts, 26 days
+DEPTH coefficients {'another whale': [0.478], 'all the others': [0.537], 'its own': [0.875], "its own and another's": [0.837, 0.09], 'a whale of the hour': [0.241], 'a whale of another day': [-0.005]}
+  spread of what came: 227.515
+  -- every recording alike
+  another whale                                +22.2% (+3.5 to +35.7), 1449 forecasts, 23 days
+  all the others                               +24.9% (+4.0 to +39.8), 1449 forecasts, 23 days
+  its own                                      +86.5% (+80.1 to +90.3), 1449 forecasts, 23 days
+  its own and another's                        +87.2% (+80.6 to +91.1), 1449 forecasts, 23 days
+  a whale of the hour                           +2.5% (-9.1 to +10.2), 1167 forecasts, 17 days
+  a whale of another day                        -0.3% (-0.9 to +0.1), 1449 forecasts, 23 days
+  what another whale adds to its own            +0.7% (-0.3 to +1.5), 1449 forecasts, 23 days
+  -- every forecast alike
+  another whale                                +15.6% (-10.4 to +34.7), 1449 forecasts, 23 days
+  what another whale adds to its own            +0.6% (-0.0 to +1.1), 1449 forecasts, 23 days
+  -- every day alike
+  another whale                                 +8.6% (-18.0 to +35.1), 1449 forecasts, 23 days
+  what another whale adds to its own            -0.5% (-2.8 to +1.6), 1449 forecasts, 23 days
+SPEED UP OR DOWN coefficients {'another whale': [0.143], 'all the others': [0.168], 'its own': [0.479], "its own and another's": [0.476, 0.014], 'a whale of the hour': [0.143], 'a whale of another day': [0.118]}
+  spread of what came: 0.643
+  -- every recording alike
+  another whale                                 +1.5% (-3.9 to +6.8), 1468 forecasts, 25 days
+  all the others                                +1.9% (-4.5 to +8.0), 1468 forecasts, 25 days
+  its own                                      +27.6% (+12.1 to +39.5), 1468 forecasts, 25 days
+  its own and another's                        +27.0% (+11.6 to +38.9), 1468 forecasts, 25 days
+  a whale of the hour                           +1.4% (-2.8 to +5.1), 1299 forecasts, 18 days
+  a whale of another day                        +0.8% (-2.0 to +3.0), 1468 forecasts, 25 days
+  what another whale adds to its own            -0.6% (-1.2 to +0.0), 1468 forecasts, 25 days
+  -- every forecast alike
+  another whale                                 +0.2% (-3.4 to +4.4), 1468 forecasts, 25 days
+  what another whale adds to its own            -0.3% (-0.7 to +0.1), 1468 forecasts, 25 days
+  -- every day alike
+  another whale                                 +7.8% (-0.2 to +14.2), 1468 forecasts, 25 days
+  what another whale adds to its own            -0.4% (-1.5 to +0.2), 1468 forecasts, 25 days
+CLICK PACE coefficients {'another whale': [0.211], 'all the others': [0.243], 'its own': [0.566], "its own and another's": [0.546, 0.104], 'a whale of the hour': [0.271], 'a whale of another day': [-0.011]}
+  spread of what came: 0.201
+  -- every recording alike
+  another whale                                 +4.6% (+2.1 to +7.1), 25777 forecasts, 203 days
+  all the others                                +5.3% (+2.6 to +8.1), 25777 forecasts, 203 days
+  its own                                      +35.2% (+30.4 to +39.7), 25777 forecasts, 203 days
+  its own and another's                        +36.3% (+31.3 to +40.9), 25777 forecasts, 203 days
+  a whale of the hour                           +5.7% (+2.5 to +9.2), 24253 forecasts, 164 days
+  a whale of another day                        -0.0% (-0.1 to +0.0), 25777 forecasts, 203 days
+  what another whale adds to its own            +1.1% (+0.3 to +1.8), 25777 forecasts, 203 days
+  -- every forecast alike
+  another whale                                 +3.3% (+1.2 to +5.7), 25777 forecasts, 203 days
+  what another whale adds to its own            +0.7% (+0.1 to +1.3), 25777 forecasts, 203 days
+  -- every day alike
+  another whale                                 +7.5% (+3.2 to +11.7), 25777 forecasts, 203 days
+  what another whale adds to its own            +1.1% (-0.3 to +2.5), 25777 forecasts, 203 days

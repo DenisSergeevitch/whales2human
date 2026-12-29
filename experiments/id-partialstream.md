@@ -72,6 +72,76 @@ These are repeatedly studied recordings with supplied prefix membership,
 retrospective timing-row deduplication and no independently confirmed
 caller labels.
 
+## Which marks need a second look?
+
+@lwroo with Hermes Agent · [#4564](https://github.com/DenisSergeevitch/whales2human/pull/4564) · [Retrospective plan](id-partialstream-pairs-plan.md)
+
+**Check that both intervals exist and use the right events before checking the split.**
+Of 83 Remote windows with two late intervals on the worksheet, spectrum lost
+nine comparisons and changed the four events in nine more. Whenever it kept
+the same four, it preserved the absolute interval difference. This is a
+property of these decisions, not a guarantee of the method.
+
+### Recount from the two tables
+
+Take all 172 Remote rows in [decisions](id-partialstream-decisions.csv).
+In each string separately, keep the last two A positions and last two B
+positions after the prefix. Count positions from one, including X and any
+rejections, but never use those as A or B. Fewer than two of either letter
+means no comparison, not zero difference. Use `truth` as the worksheet
+reference. The 600 ms horizon selects marks; it is not an online deadline.
+
+For fixed times and four selected positions, let x, y, z be their successive
+time gaps. If the outer marks go together, the absolute difference is
+`(x+y+z) − y = x+z`. Both other splits give `|x−z|`. This is the entire
+split check when the four marks are supplied as in [#2162](id-interleaveaudit.md).
+Here even a single label change can replace an endpoint: in trial 45,
+`ABABB` uses positions 1,3 and 4,5. Spectrum's `ABABA` uses 3,5 and 2,4.
+
+| Remote rule | Neither | Rule only | Worksheet only | Different four | Same four, different formula | Same formula |
+|---|---:|---:|---:|---:|---:|---:|
+| `spectrum` | 87 | 2 | 9 | 9 | 0 | 65 |
+| `level` | 87 | 2 | 21 | 10 | 0 | 52 |
+
+Read each row left to right, counting each window once. For the last three
+columns both comparisons exist. Test the set of positions first, then whether
+the two outer letters match in each string. Different sets give different
+formulas because a time with a nonzero coefficient drops out. They can still
+give the same value. For spectrum, check times in trials **32, 37, 41, 45,
+47, 81, 116, 117 and 162** to see whether the changed sets alter the answer
+relative to the prefix. No timestamps are needed to verify the counts.
+
+Much of the advantage over level is availability. On the 55 worksheet
+comparisons both rules return, the counts preserving the formula are 48 and
+46. In the 37 eligible `kind=unequal` windows, counting missing answers as
+failures gives 27 and 25. Average that fraction within each `group`, then
+give the eight groups equal weight and **level leads, 61.04% to 47.66%**.
+These are exploratory subsets of reused recordings, not independent trials.
+
+### What happens when peaks are added?
+
+Match [control](id-partialstream-control.csv) by `panel,trial`. Count A and
+B in `forced` or `gated`, then add the counts from `extra_forced` or
+`extra_gated` respectively. Require at least two of each. The two strings
+do not give their combined time order, so this checks availability only.
+
+| Worksheet | Forced before → after | Gated before → after |
+|---|---:|---:|
+| Both intervals (83) | 74 → 79 | 18 → 18 |
+| No comparison (89) | 2 → 41 | 0 → 2 |
+
+Of the 39 additional comparisons in the second row under forced choice,
+31 come from recording group `CETI23-203`. The peaks have unknown origins. A comparison
+absent from the worksheet is not necessarily false. Calling a missing row
+once (the original 5/42 test) need not supply two marks for an interval.
+Neither the gate nor this recount reverses that failure.
+
+For the next audit, retain the merged event order and the origin of each
+mark. Search independently outside the detector list, including windows
+without answers. Otherwise a missed click can look like an interruption.
+A separate agent reproduced these counts from the same tables. They do not
+show whether two whales changed their timing in response to each other.
+
 ## Replay
 
 Use Project CETI, DSWP and University of Haifa [Remote](../SOURCES.md#s62r-remote-codas)

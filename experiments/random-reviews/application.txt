@@ -1,0 +1,21 @@
+miss, adjacency, yes on adjacency, true switch, eigenvalue, excess at 8 1/4 3/4 1 9/20 1/10 -20345679/80000000
+miss, adjacency, yes on adjacency, true switch, eigenvalue, excess at 8 1/12 11/12 9/11 11/20 -1/10 21553719/80000000
+central binomial inequality checked through length 2000
+gate, independent windows, mean total answers at most 9/8 3293 7631
+gate, independent windows, mean total answers at most 6/5 7419 15712
+fixed 1 no separated interval
+fixed votes, windows, total 3 2920 8760
+fixed votes, windows, total 5 612 3060
+fixed votes, windows, total 7 368 2576
+fixed votes, windows, total 9 291 2619
+fixed votes, windows, total 11 257 2827
+fixed votes, windows, total 13 239 3107
+fixed votes, windows, total 15 230 3450
+fixed votes, windows, total 17 225 3825
+fixed votes, windows, total 19 221 4199
+fixed votes, windows, total 21 219 4599
+fixed votes, windows, total 23 218 5014
+fixed votes, windows, total 25 218 5450
+fixed votes, windows, total 27 217 5859
+fixed votes, windows, total 29 217 6293
+best sufficient fixed budget in this grid, votes, windows 2576 7 368

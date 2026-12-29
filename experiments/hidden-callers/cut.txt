@@ -1,0 +1,15 @@
+Late zero assignments, screened already, additional exclusions 34 1 33
+Omit largest False | N, pieces, dates, zeros 2335 329 13 1443 | S, U, excess 935 +741.634988 +193.365012
+Ordinary | first H, crossing H 109 280 | initial, before, minimum, paired high +185.623269 +0.488421 -0.211579 +356.788421
+  Same counts | two S 1057 1414 | U +1057.211579 | opposite signs True
+Matched | first H, crossing H 109 117 | initial, before, minimum, paired high +18.084303 +1.025718 -0.919040 +89.080960
+  Same counts | two S 1054 1144 | U +1054.919040 | opposite signs True
+  Strict links False | dates forcing a feasible partner 2 | unresolved True
+  Strict links True | dates forcing a feasible partner 2 | unresolved True
+Omit largest True | N, pieces, dates, zeros 1232 185 12 704 | S, U, excess 484 +391.020480 +92.979520
+Ordinary | first H, crossing H 46 130 | initial, before, minimum, paired high +87.958834 +0.649410 -0.017257 +169.982743
+  Same counts | two S 535 705 | U +535.017257 | opposite signs True
+Matched | first H, crossing H 46 48 | initial, before, minimum, paired high +3.274618 +0.638254 -1.861746 +38.138254
+  Same counts | two S 535 575 | U +536.861746 | opposite signs True
+  Strict links False | dates forcing a feasible partner 2 | unresolved True
+  Strict links True | dates forcing a feasible partner 2 | unresolved True
