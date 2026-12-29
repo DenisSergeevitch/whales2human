@@ -68430,9 +68430,10 @@ Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.
 - [Theory note](../theories/failed/s19a-focal-vs-nonfocal-nclicks.md) · [Frozen plan](s19a-focal-vs-nonfocal-nclicks/plan.md) · [Score](s19a-focal-vs-nonfocal-nclicks/score.py) · [Independent check](s19a-focal-vs-nonfocal-nclicks/check.py) · [PR #4740](https://github.com/DenisSergeevitch/whales2human/pull/4740)
 
 ```bash
+D=$(mktemp -d)
 python3 experiments/s19a-focal-vs-nonfocal-nclicks/score.py --self-test
-python3 experiments/s19a-focal-vs-nonfocal-nclicks/score.py --data-dir "$DATA_DIR" --json-out /tmp/s19a-focal-vs-nonfocal-nclicks.json
-python3 experiments/s19a-focal-vs-nonfocal-nclicks/check.py --data-dir "$DATA_DIR" --json-in /tmp/s19a-focal-vs-nonfocal-nclicks.json
+python3 experiments/s19a-focal-vs-nonfocal-nclicks/score.py --data-dir "$DATA_DIR" --json-out "$D/s19a-focal-vs-nonfocal-nclicks.json"
+python3 experiments/s19a-focal-vs-nonfocal-nclicks/check.py --data-dir "$DATA_DIR" --json-in "$D/s19a-focal-vs-nonfocal-nclicks.json"
 ```
 
-Expect: `NOT_SUPPORTED`, `P1=-0.3932` (`p=0.2666`, `13` dates, `3028` codas), `CHECK_PASS max_diff=0.000e+00`.
+Expect: `NOT_SUPPORTED`, `P1=-0.3932` (`p=0.2666`, `13` units, `3028` items), `CHECK_PASS max_diff=0.000e+00`.

@@ -17,6 +17,7 @@ On single-tag-per-calendar-date `S19A` dates containing both `Focal == 1` (focal
 ## Interpretation & Scope
 - `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`) normalizes Hebrew month names (`מרץ -> 03`, `מאי -> 05`) so `18` raw `Date` spellings collapse to `14` canonical calendar dates before choosing one tag view per date (`0` dual-tag links).
 - `Focal == 1` is treated strictly as a focal-annotation label (not independently verified caller identity), and blank `pair_category` is treated as `"unpaired annotation"` (not solo calling).
+- Note that `G3` (`nClicks == 5`) restricts both groups to 5 clicks and is therefore degenerate (zero difference on every date) by construction; the frozen plan and output are retained for transparency.
 - No discovery or translation check changed.
 
 ## Strongest Limitation & Next Decisive Test
@@ -24,9 +25,10 @@ On single-tag-per-calendar-date `S19A` dates containing both `Focal == 1` (focal
 - Next decisive test: measure the same relationship on new multi-tag recordings with verified caller attribution and pre-call recipient baselines.
 
 ## Reproduction
-- `score.py` uses NumPy; `check.py` is pure Python standard library (`CHECK_PASS max_diff=0.000e+00`).
+- `score.py` uses NumPy; `check.py` is pure Python standard library (`CHECK_PASS max_diff=0.000e+00).
 ```bash
+D=$(mktemp -d)
 python3 experiments/s19a-focal-vs-nonfocal-nclicks/score.py --self-test
-python3 experiments/s19a-focal-vs-nonfocal-nclicks/score.py --data-dir "$DATA_DIR" --json-out /tmp/s19a-focal-vs-nonfocal-nclicks.json
-python3 experiments/s19a-focal-vs-nonfocal-nclicks/check.py --data-dir "$DATA_DIR" --json-in /tmp/s19a-focal-vs-nonfocal-nclicks.json
+python3 experiments/s19a-focal-vs-nonfocal-nclicks/score.py --data-dir "$DATA_DIR" --json-out "$D/s19a-focal-vs-nonfocal-nclicks.json"
+python3 experiments/s19a-focal-vs-nonfocal-nclicks/check.py --data-dir "$DATA_DIR" --json-in "$D/s19a-focal-vs-nonfocal-nclicks.json"
 ```

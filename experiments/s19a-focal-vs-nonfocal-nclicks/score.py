@@ -165,9 +165,14 @@ def evaluate_spec(rows, spec: str, seed: int) -> dict:
 def run_self_test():
     syn = []
     for d in range(8):
+        dt = f"2015-03-{d+1:02d}"
         for i in range(12):
-            syn.append({"date": f"2015-03-{d+1:02d}", "year": 2015, "tag": "t1", "nclicks": 5, "dur": 1.0 + 0.1 * i, "focal": i % 2, "pair_cat": "", "icis": [0.2 + 0.01 * i, 0.2, 0.2, 0.2 + 0.02 * i], "ipis": [3.0, 3.1 + 0.05 * i, 3.2 + 0.1 * i]})
-    assert len(syn) == 96
+            nc = 4 + (i % 3)
+            icis = [0.15 + 0.01 * i + 0.02 * k for k in range(nc - 1)]
+            ipis = [3.0 + 0.05 * i + 0.02 * k for k in range(nc)]
+            syn.append({"date": dt, "year": 2015, "tag": "t1", "nclicks": nc, "dur": sum(icis), "focal": i % 2, "pair_cat": "", "icis": icis, "ipis": ipis})
+    res = evaluate_spec(syn, "P1", 1)
+    assert res["units"] == 8 and res["mean_stat"] is not None
     print("SELF_TEST_PASS")
 
 def main():
