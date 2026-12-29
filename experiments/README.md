@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4701 · Closing vs. opening interval ratio ln(ICI6 / ICI1) in 7-click Pacific codas (S02) (SUPPORTED)
+
+- [Theory note](../theories/current/s02-7click-last-vs-first-ici-ratio.md) · [Frozen plan](s02-7click-last-vs-first-ici-ratio/plan.md) · [Score](s02-7click-last-vs-first-ici-ratio/score.py) · [Independent check](s02-7click-last-vs-first-ici-ratio/check.py) · [PR #4701](https://github.com/DenisSergeevitch/whales2human/pull/4701)
+
+```bash
+python3 experiments/s02-7click-last-vs-first-ici-ratio/score.py --self-test
+python3 experiments/s02-7click-last-vs-first-ici-ratio/score.py --data-dir "$DATA_DIR" --json-out /tmp/s02-7click-last-vs-first-ici-ratio.json
+python3 experiments/s02-7click-last-vs-first-ici-ratio/check.py --data-dir "$DATA_DIR" --json-in /tmp/s02-7click-last-vs-first-ici-ratio.json
+```
+
+Expect: `SUPPORTED`, `P1=0.4912` (`p=0.0001`, `102` dates, `2093` codas), `CHECK_PASS max_diff=1.665e-16`.
