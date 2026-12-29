@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4715 · Log max-to-min interval ratio vs. duration in Mediterranean codas (S782M) (NOT_SUPPORTED)
+
+- [Theory note](../theories/failed/s782m-max-min-ratio-vs-duration.md) · [Frozen plan](s782m-max-min-ratio-vs-duration/plan.md) · [Score](s782m-max-min-ratio-vs-duration/score.py) · [Independent check](s782m-max-min-ratio-vs-duration/check.py) · [PR #4715](https://github.com/DenisSergeevitch/whales2human/pull/4715)
+
+```bash
+python3 experiments/s782m-max-min-ratio-vs-duration/score.py --self-test
+python3 experiments/s782m-max-min-ratio-vs-duration/score.py --data-dir "$DATA_DIR" --json-out /tmp/s782m-max-min-ratio-vs-duration.json
+python3 experiments/s782m-max-min-ratio-vs-duration/check.py --data-dir "$DATA_DIR" --json-in /tmp/s782m-max-min-ratio-vs-duration.json
+```
+
+Expect: `NOT_SUPPORTED`, `P1=-0.2292` (`p=0.0001`, `80` dates, `4007` codas), `CHECK_PASS max_diff=0.000e+00`.
