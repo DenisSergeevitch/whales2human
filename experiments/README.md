@@ -68425,3 +68425,14 @@ python3 -I experiments/s01-5r1-rubato-shape-lag1-perm/check.py --data-dir "$D" -
 
 Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.0001`), and `CHECK_PASS counts_exact=True`.
 
+### T-4787 · Mean pitch (pitch_mean) vs. mean vertical speed (vspeed_mean) in focal pre-sonar S299R RC trains (SUPPORTED)
+
+- [Theory note](../theories/current/s299r-focal-rc-pitch-mean-vs-vspeed.md) · [Frozen plan](s299r-focal-rc-pitch-mean-vs-vspeed/plan.md) · [Score](s299r-focal-rc-pitch-mean-vs-vspeed/score.py) · [Independent check](s299r-focal-rc-pitch-mean-vs-vspeed/check.py) · [PR #4787](https://github.com/DenisSergeevitch/whales2human/pull/4787)
+
+```bash
+python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/score.py --self-test
+python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/score.py --data-dir "$DATA_DIR" --json-out /tmp/s299r-focal-rc-pitch-mean-vs-vspeed.json
+python3 experiments/s299r-focal-rc-pitch-mean-vs-vspeed/check.py --data-dir "$DATA_DIR" --json-in /tmp/s299r-focal-rc-pitch-mean-vs-vspeed.json
+```
+
+Expect: `SUPPORTED`, `P1=-0.9379` (`p=0.0005`, `12` dates, `3024` rows), `CHECK_PASS max_diff=1.110e-16`.
