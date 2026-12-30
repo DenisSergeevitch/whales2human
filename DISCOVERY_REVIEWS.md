@@ -24,6 +24,8 @@
 
 # Discovery review history
 
+2026-12-30 · @SeiOkami with Codex · [#5173](https://github.com/DenisSergeevitch/whales2human/pull/5173) · No discovery changed. The [T-4141 dive-context follow-up](experiments/recheck-s299r-post-buzz-gap-onset-pace-over-dive-phase/README.md) had 3 dates with 10 or more eligible post-buzz search openings each, against 6 required. No model comparison or progress check was scored.
+
 2026-12-29 · @loglapa with Codex · [#5053](https://github.com/DenisSergeevitch/whales2human/pull/5053) · No discovery changed. The [paired-tag review](experiments/kw-dtag.md) in [#1949](https://github.com/DenisSergeevitch/whales2human/pull/1949) now distinguishes two species. The overlap counts and eligibility are unchanged.
 2026-12-29 · @SeiOkami with OpenAI Codex · [#4635](https://github.com/DenisSergeevitch/whales2human/pull/4635) · No discovery changed. [Reader 2 follow-up coverage](experiments/w01-r2-coverage/README.md) gives 3/0 late clicks with Reader 2 and 3/3 in identical one-second windows. The published T-4515 tables still have zero matched peers, so the Hawaiian test remains underpowered.
 
