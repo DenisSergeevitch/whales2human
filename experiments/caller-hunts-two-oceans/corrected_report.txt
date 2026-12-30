@@ -1,0 +1,46 @@
+=== T-5029 CORRECTED & WAVEFORM SENSITIVITY REPORT ===
+Frozen Commit 1 (plan.md, score.py, test_known.py, manifest.csv) and Commit 2
+outputs (results.csv, shift_profiles.json.gz, summary.json, recount.txt) preserved.
+
+1. Circular-shift fixes (score.py:581-647):
+   max_shift_exceeds_obs_silent = 0
+   G6_025: q1_fwd_sil=1, max_shift_hit=1, valid_shifts=112
+   G6_187: win_len_raw=359.9999999999999, n_shifts_used=360, q1_fwd_n_valid=168
+
+2. HARP block-boundary audit (harp_coverage.csv):
+   Gulf spot-check (3 Rockhopper headers): 0/3 contain harp chunk.
+   Pacific (51 headers): 51/51 contain harp chunk; 12/51 (P6_001..P6_012, all hawaii_k_33)
+   have 13-288 s rests every 75.0 s inside [ws, we]; 39/51 (P6_013..P6_051) have 0 rests.
+   Split-at-rest surviving bouts: 0 (no 75.0 s block reaches >=93 s continuous span).
+
+3. Corrected primary results (identical shift eligibility, cutoff truncation, HARP-clean Pacific):
+   [gulf_continuous] n_win=181 verdict=NOT_HELD eye_gate=FAIL
+     Q1 fwd: 3/92 vs 5.9039, ex=-0.031564 [-0.065865, +0.001526], p_shift=0.9790, p_turn=0.9246
+     Q1 rev: 8/103 vs 7.4838, ex=+0.005011, p_shift=0.4730, p_turn=0.0771
+     Eye:    1/30 vs 2.0781, gate=FAIL
+     Q2 fwd: 6/130 vs 9.1126, ex=-0.023943 [-0.050162, +0.001772], p_shift=0.9553, p_turn=0.9393
+     Q2 rev: 12/135 vs 10.2261, ex=+0.013140, p_shift=0.2812, p_turn=0.0586
+   [pacific_harp_clean] n_win=39 verdict=NOT_HELD eye_gate=NOT_POWERED
+     Q1 fwd: 2/19 vs 1.6878, ex=+0.016430 [-0.032354, +0.078317], p_shift=0.5861, p_turn=0.1809
+     Q1 rev: 2/15 vs 2.3305, ex=-0.022033, p_shift=0.9002, p_turn=0.8095
+     Eye:    0/2 vs 0.0973, gate=NOT_POWERED
+     Q2 fwd: 2/26 vs 2.6320, ex=-0.024308 [-0.089520, +0.019430], p_shift=0.8686, p_turn=0.9864
+     Q2 rev: 4/20 vs 2.9478, ex=+0.052612, p_shift=0.2603, p_turn=0.0123
+   [pacific_all_unexcluded] n_win=51 verdict=NOT_HELD eye_gate=NOT_POWERED
+     Q1 fwd: 3/21 vs 1.8863, ex=+0.053033 [-0.021777, +0.152533], p_shift=0.2391, p_turn=0.0726
+     Q1 rev: 2/18 vs 2.6834, ex=-0.037966, p_shift=0.9303, p_turn=0.9286
+     Eye:    0/2 vs 0.0973, gate=NOT_POWERED
+     Q2 fwd: 3/29 vs 3.1218, ex=-0.004200 [-0.073218, +0.048196], p_shift=0.6979, p_turn=0.9066
+     Q2 rev: 5/23 vs 3.3162, ex=+0.073210, p_shift=0.1270, p_turn=0.0886
+
+4. Waveform spec-vs-code sensitivities (220/220 continuous windows streamed, 0 failed):
+   P6_025 colour FFT: frozen (-128) = 2055 vs centered (-256) = 2044 primary clicks.
+   P6_025 causal prefix (<120.0 s): full=414, prefix=414, exact_equal=True.
+   [gulf] centered (-256): Q1 3/93 vs 5.5178 (ex=-0.027073 [-0.053755, -0.003252], p_sh=0.9668, p_turn=0.7119, rev p_sh=0.8444, eye_gate=FAIL, verdict=NOT_HELD)
+     centered Q2 fwd: 8/131 vs 8.5496 (ex=-0.004195, p_sh=0.6783, p_turn=0.4716)
+     causal-prefix Q2 fwd: 12/87 vs 11.7073 (ex=+0.003365 [-0.043049, +0.053118], p_sh=0.5271, p_turn=0.3512; rev 7/88 vs 7.6552, p_sh=0.7236)
+     Q3 uncollapsed coda IPI pairs: 0
+   [pacific] centered (-256): Q1 2/19 vs 1.5692 (ex=+0.022675 [-0.029325, +0.088643], p_sh=0.5244, p_turn=0.1384, rev p_sh=0.9259, eye_gate=NOT_POWERED, verdict=NOT_HELD)
+     centered Q2 fwd: 2/26 vs 2.4825 (ex=-0.018560, p_sh=0.8334, p_turn=0.9676)
+     causal-prefix Q2 fwd: 3/19 vs 1.5682 (ex=+0.075359 [-0.080357, +0.257221], p_sh=0.1860, p_turn=0.3262; rev 3/22 vs 2.6146, p_sh=0.5458)
+     Q3 uncollapsed coda IPI pairs: 0

@@ -1,83 +1,74 @@
-# T-5029 · Two-ocean test of coda-to-hunt onset (`SRHGOM` Gulf and `SPIPAN200` Pacific): NOT_HELD
+# T-5029 · Two-ocean test of pooled regular-click detections after coda bouts (`SRHGOM` Gulf and `SPIPAN200` Pacific): NOT_HELD
 
-**Verdict: `NOT_HELD` in both oceans** (frozen pre-registration Commit 1 [`d8f76414af`](https://github.com/DenisSergeevitch/whales2human/commit/d8f76414af56ba050d6b46dda5f0242a76568902), [Draft PR #5029](https://github.com/DenisSergeevitch/whales2human/pull/5029), zero rules changed, `232/232` windows streamed with `0` failures). `assets/progress.json` is **unchanged** (`7/28 = 25%`).
+**Verdict: `NOT_HELD` in both oceans** — both in the original frozen run (`ef2af08e71`, preserved unchanged) and after fixing circular-shift eligibility/truncation/lookahead bugs, excluding `12` duty-cycled Pacific HARP recordings, and testing centered-FFT / causal-prefix / uncollapsed-IPI sensitivities (see [plan_addendum.md](../../experiments/caller-hunts-two-oceans/plan_addendum.md) linking frozen `T-5020` [plan.md](../../experiments/caller-hunts-two-oceans/plan.md) to PR `#5029`). `assets/progress.json` is **unchanged** (`7/28 = 25%`).
 
-- **Gulf of Mexico ([SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings), `181` 6-h windows, `52` `<= 2`-day encs):** **`NOT_HELD` — and strongly opposite sign.** In the `3–30 s` after a silent coda bout, a solitary steady hunting train began in **`3 of 92` (`3.3%`)** cases versus **`7.39` (`8.0%`)** usual at shifted silent places (excess **`-4.8 pp`**, 95% CI **`[-9.6, -0.4] pp`**, frozen 1-sided `p_shift = 0.9987`, `p_turn = 0.9143`, **`3/16`** encounters pos/neg, eye-verified **`1/30`** vs `2.08`). The upper bound of the 95% CI (`-0.44 pp`) cleanly excludes both Dominica's tag-transferred `+5.0 pp` benchmark and Blake Escarpment's `+4.2 pp` point estimate.
-- **Pacific Islands ([SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality), `51` 6-h windows, `19` `<= 2`-day encs):** **`NOT_HELD` (underpowered: `21 < 40` silent calls).** Steady hunting trains began in **`3 of 21` (`14.3%`)** cases versus **`2.26` (`10.8%`)** usual (excess **`+3.5 pp`**, 95% CI **`[-2.7, +12.8] pp`**, `p_shift = 0.3745`, `p_turn = 0.1023`, `2/3` encounters pos/neg).
-- **Important single-hydrophone caveat:** Without directional separation, `SRHGOM` and `SPIPAN200` pool all nearby whales (`median 2,212` and `1,485` primary clicks per `360 s` window; `95.5%` and `86.2%` of inter-click gaps `< 0.4 s`), so single-hydrophone steady-train detection saturates in the busiest half of windows (Gulf Q3+Q4: `1/48` vs `0.66` expected) and `Q3` pooled IPI yielded `0` pairs. Post-hoc checks confirm the Gulf deficit is **not** confined to busy windows or one deployment (`18/18` leave-one-deployment-out estimates negative, `Q1+Q2` quiet half: `2/44` vs `6.74` expected).
+- **Strict measurement scope:** Single-hydrophone `SRHGOM` and `SPIPAN200` recordings **pool all nearby whales** without bearing separation (`median 2,212` and `1,485` primary clicks per `360 s` window; `95.5%` and `86.2%` of inter-click gaps `< 0.4 s`). Consequently, every result below describes **pooled single-hydrophone regular-click detections** only. It **cannot** identify a solitary hunting whale, reject caller-specific hypotheses or benchmarks (such as Dominica's tagged caller rate), or resolve individual behavior.
+- **Gulf of Mexico ([SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings), `181` continuous `360 s` windows, `52` `<= 2`-day encs):**
+  - **Corrected primary (`Q1` fwd, identical shift eligibility & cutoff truncation):** `3 / 92` (`3.3%`) vs **`5.9039`** (`6.4%`) usual (excess **`-3.16 pp`**, 95% CI **`[-6.59, +0.15] pp`**, `p_shift = 0.9790`, `p_turn = 0.9246`, `3/16` encs pos/neg, eye `1/30` vs `2.08` `FAIL`). **Reverse `Q1`:** `8 / 103` vs `7.4838` (`+0.50 pp`, `p_shift = 0.4730`, `p_turn = 0.0771`). **`NOT_HELD`.**
+  - **Centered 512-sample FFT (`-256`):** `3 / 93` vs `5.5178` (`-2.71 pp`, 95% CI `[-5.38, -0.33] pp`, `p_shift = 0.9668`, `p_turn = 0.7119`). **Strictly causal prefix `Q2`:** `12 / 87` vs `11.7073` (`+0.34 pp`, `p_shift = 0.5271`, `p_turn = 0.3512`).
+- **Pacific Islands ([SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality), `39` HARP-continuous windows after excluding `12` duty-cycled `hawaii_k_33` windows, `17` `<= 2`-day encs):**
+  - **Corrected primary (`Q1` fwd, HARP-clean):** **`2 / 19`** (`10.5%`) vs **`1.6878`** (`8.9%`) usual (excess **`+1.64 pp`**, 95% CI **`[-3.24, +7.83] pp`**, `p_shift = 0.5861`, `p_turn = 0.1809`, `2/3` encs pos/neg). **Reverse `Q1`:** `2 / 15` vs `2.3305` (`-2.20 pp`, `p_shift = 0.9002`, `p_turn = 0.8095`). **Eye gate:** `0 / 2` — **`NOT_POWERED`** (unpowered, `< 10` silent calls; never `PASS`). **`NOT_HELD` (underpowered: `19 < 40`).**
+  - **Centered 512-sample FFT (`-256`):** `2 / 19` vs `1.5692` (`+2.27 pp`, 95% CI `[-2.93, +8.86] pp`, `p_shift = 0.5244`, `p_turn = 0.1384`). **Strictly causal prefix `Q2`:** `3 / 19` vs `1.5682` (`+7.54 pp`, `p_shift = 0.1860`, `p_turn = 0.3262`).
+- **Forward/reverse symmetry remains unresolved:** In the corrected Gulf analysis, reversing test direction gives `Q1 p_turn = 0.0771` and `Q2 p_turn = 0.0586` (and in the original frozen Gulf run `p ≈ 0.086`); in HARP-clean Pacific, reversed `Q2` gives `p_turn = 0.0123` (`p_shift = 0.2603`). Neither symmetry nor individual caller behavior is resolved by pooled single-hydrophone detections.
 
 **Owner:** `@kirill-developer` with Antigravity · **PR:** [#5029](https://github.com/DenisSergeevitch/whales2human/pull/5029) · **Stage:** 3 (`CALLER`, unchanged at `1/4`) · **Data:** zero raw audio saved or committed; derived tables only in [experiments/caller-hunts-two-oceans/](../../experiments/caller-hunts-two-oceans/README.md).
 
 ---
 
-## Frozen primary results
+## Corrected primary results vs preserved frozen run & sensitivities
 
-Closest prior tests: [T-4223](caller-hunts.md) (`11/64 = 17.2%` vs `8.3 = 13.0%`, `+4.2 pp`, `p = 0.098`, `p_turn = 0.043` on Blake Escarpment `SADEON`; `19/106 = 17.9%` vs `2.5` exploratory on Dominica `S19A`/`S429C`), [T-2152](coda-then-hunt.md) (Azores `13` vs `8.49`, `p = 0.074`), and [T-4386](../../discoveries/down-after-a-call.md) (`6–18 min` echo slopes on `SRHGOM`).
+Closest prior tests: [T-4223](caller-hunts.md) (`11/64 = 17.2%` vs `8.3 = 13.0%`, `+4.2 pp`, `p = 0.098`, `p_turn = 0.043` on directional Blake Escarpment `SADEON`; `19/106` vs `2.5` exploratory on Dominica `S19A`/`S429C`), [T-2152](coda-then-hunt.md) (Azores `13` vs `8.49`, `p = 0.074`), and [T-4386](../../discoveries/down-after-a-call.md) (`6–18 min` echo slopes on `SRHGOM`).
 
-| Ocean | Test | Silent calls | `<= 2`-day encs | Hits | Usual | Excess rate | 95% CI | `p_shift` (1-sided) | `p_turn` | Encs (`+/-`) | Verdict |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| **Gulf** (`SRHGOM`) | **`Q1` bout** | `92` | `52` | **`3`** | **`7.3940`** | **`-0.0478`** | **`[-0.0961, -0.0044]`** | `0.9987` | `0.9143` | `3 / 16` | **`NOT_HELD`** |
-| **Gulf** (`SRHGOM`) | `eye` subset | `30` | `23` | `1` | `2.0805` | `-0.0360` | `[-0.0806, +0.0067]` | `0.9234` | `0.8801` | `1 / 9` | `FAIL` |
-| **Gulf** (`SRHGOM`) | `Q2` causal | `130` | `57` | `6` | `11.6402` | `-0.0434` | `[-0.0838, -0.0103]` | `0.9978` | `0.7693` | `5 / 18` | `NO_READING` |
-| **Pacific** (`SPIPAN200`) | **`Q1` bout** | `21` | `19` | **`3`** | **`2.2625`** | **`+0.0351`** | **`[-0.0274, +0.1283]`** | `0.3745` | `0.1023` | `2 / 3` | **`NOT_HELD`** |
-| **Pacific** (`SPIPAN200`) | `eye` subset | `2` | `2` | `0` | `0.0969` | `-0.0485` | `[-0.0969, +0.0000]` | `1.0000` | `0.3133` | `0 / 1` | `< 10` (n/a) |
-| **Pacific** (`SPIPAN200`) | `Q2` causal | `29` | `22` | `3` | `3.5736` | `-0.0198` | `[-0.0780, +0.0329]` | `0.8574` | `0.9038` | `2 / 6` | `NO_READING` |
+| Analysis | Ocean (`n_win`) | `Q1` fwd (`hits/sil` vs usual) | Excess (95% CI) | `p_shift` / `p_turn` | `Q1` rev (`p_shift` / `p_turn`) | Eye gate | `Q2` fwd (`hits/sil` vs usual) | Verdict |
+| --- | --- | ---: | --- | --- | --- | --- | --- | --- |
+| **Corrected (primary)** | Gulf (`181`) | `3/92` vs `5.90` | `-3.16 pp` (`[-6.59, +0.15]`) | `0.9790` / `0.9246` | `8/103` vs `7.48` (`0.4730` / `0.0771`) | `FAIL` (`1/30`) | `6/130` vs `9.11` (`p_sh=0.9553`) | **`NOT_HELD`** |
+| Centered FFT (`-256`) | Gulf (`181`) | `3/93` vs `5.52` | `-2.71 pp` (`[-5.38, -0.33]`) | `0.9668` / `0.7119` | `6/99` vs `7.38` (`0.8444` / `0.2951`) | `FAIL` (`1/29`) | `8/131` vs `8.55` (`p_sh=0.6783`) | **`NOT_HELD`** |
+| Strictly causal prefix `Q2` | Gulf (`181`) | — | — | — | — | — | `12/87` vs `11.71` (`+0.34 pp`, `p_sh=0.5271`) | `NO_READING` |
+| Frozen (retained) | Gulf (`181`) | `3/92` vs `7.39` | `-4.78 pp` (`[-9.61, -0.44]`) | `0.9987` / `0.9143` | — | `FAIL` (`1/30`) | `6/130` vs `11.64` (`p_sh=0.9978`) | **`NOT_HELD`** |
+| **Corrected HARP-clean (primary)** | Pacific (`39`) | `2/19` vs `1.69` | `+1.64 pp` (`[-3.24, +7.83]`) | `0.5861` / `0.1809` | `2/15` vs `2.33` (`0.9002` / `0.8095`) | **`NOT_POWERED`** (`0/2`) | `2/26` vs `2.63` (`p_sh=0.8686`) | **`NOT_HELD`** |
+| Centered FFT (`-256`) | Pacific (`39`) | `2/19` vs `1.57` | `+2.27 pp` (`[-2.93, +8.86]`) | `0.5244` / `0.1384` | `2/15` vs `2.38` (`0.9259` / `0.8520`) | **`NOT_POWERED`** (`0/2`) | `2/26` vs `2.48` (`p_sh=0.8334`) | **`NOT_HELD`** |
+| Strictly causal prefix `Q2` | Pacific (`39`) | — | — | — | — | — | `3/19` vs `1.57` (`+7.54 pp`, `p_sh=0.1860`) | `NO_READING` |
+| Corrected unexcluded | Pacific (`51`) | `3/21` vs `1.89` | `+5.30 pp` (`[-2.18, +15.25]`) | `0.2391` / `0.0726` | `2/18` vs `2.68` (`0.9303` / `0.9286`) | **`NOT_POWERED`** (`0/2`) | `3/29` vs `3.12` (`p_sh=0.6979`) | **`NOT_HELD`** |
+| Frozen (retained) | Pacific (`51`) | `3/21` vs `2.26` | `+3.51 pp` (`[-2.74, +12.83]`) | `0.3745` / `0.1023` | — | `PASS` *(mislabeled, `<10`)* | `3/29` vs `3.57` (`p_sh=0.8574`) | **`NOT_HELD`** |
 
-- **`Q3` IPI caller-identity lock:** `0` paired bouts in both oceans (all `6` `Q1` hits had pooled single-hydrophone `MAD > 0.15 ms` on either the coda or the hunting window).
-- **`Q4` faint prior-train audit (`12 dB`):** **`0 / 3`** Gulf hits and **`0 / 3`** Pacific hits had a `12 dB` faint regular train present in `[a - 45, z + 3]`.
-- **Gate details:** Gulf LOO min remaining share `0.6978` (of the negative total), `p_enc_sign = 0.999636` (1-sided `>`), `obs_D = -3.4817`. Pacific LOO min share `0.1606`, `p_enc_sign = 0.8125`, `obs_D = +1.9461`.
+- **`Q3` IPI caller-identity lock:** **`0` paired bouts** in both oceans — both in the frozen run (`20 ms` coda collapse) and in the centered-FFT **uncollapsed coda** sensitivity (`spec_sensitivity.py`). Neither ocean yields a paired IPI.
+- **`Q4` faint prior-train audit (`12 dB`, frozen run):** `0 / 3` Gulf hits and `0 / 3` Pacific hits had a `12 dB` faint regular train present in `[a - 45, z + 3]`.
 
 ---
 
-## Mirror-image reversal & post-hoc mechanism audit
+## Key review corrections documented in [plan_addendum.md](../../experiments/caller-hunts-two-oceans/plan_addendum.md)
 
-Full output in [posthoc.txt](../../experiments/caller-hunts-two-oceans/posthoc.txt) (**post-hoc diagnostic only; frozen verdicts above are unchanged**).
-
-### 1. Forward vs. reverse (`3–30 s` after vs. `3–30 s` before)
-| Ocean | Test | FWD (`3–30 s` after) | REV (`3–30 s` before) |
-| --- | --- | --- | --- |
-| **Gulf** | `Q1` bout | `3/92 (3.26%)` vs `7.39 (8.04%)`, diff **`-4.39`** (`p_shift_2s = 0.0238`, `enc 3+/16-` `p_sign_2s = 0.0044`) | `8/103 (7.77%)` vs `8.91 (8.65%)`, diff **`-0.91`** |
-| **Gulf** | `Q2` causal | `6/130 (4.62%)` vs `11.64 (8.95%)`, diff **`-5.64`** (`p_shift_2s = 0.0226`, `enc 5+/18-` `p_sign_2s = 0.0106`) | `12/135 (8.89%)` vs `15.16 (11.23%)`, diff **`-3.16`** |
-| **Pacific** | `Q1` bout | `3/21 (14.29%)` vs `2.26 (10.77%)`, diff **`+0.74`** (`p_shift_2s = 0.7490`) | `2/18 (11.11%)` vs `3.21 (17.83%)`, diff **`-1.21`** |
-| **Pacific** | `Q2` causal | `3/29 (10.34%)` vs `3.57 (12.32%)`, diff **`-0.57`** (`p_shift_2s = 0.9850`) | `5/23 (21.74%)` vs `3.85 (16.75%)`, diff **`+1.15`** |
-
-In the Gulf, the deficit is **much stronger forward (`-4.39`) than reverse (`-0.91`)**, ruling out a purely symmetric `ALONE = 0.60 s` coda-finder artifact around the call.
-
-### 2. Gulf crowding vs. genuine post-coda pause (`[z + 3, z + 30]`)
-Comparing the `92` real silent Gulf bouts against `2,472` valid circularly shifted silent places:
-- Mean primary click rate: **`11.77` vs `12.42` clicks/s** (`-0.66`, slightly *quieter* after real codas).
-- Share of inter-click gaps `< 0.4 s`: **`0.9548` vs `0.9574`** (`-0.0027`, essentially identical).
-- Share of `15 s` windows with `>= 6` collapsed clicks: **`0.9267` vs `0.8943`** (`+0.0324`).
-- Share of `15 s` windows with `>= 6` regular `0.4–2.0 s` intervals: **`0.0121` vs `0.0136`** (`-0.0015`).
-
-### 3. Gulf deployment stability & click-density quartiles
-- **Leave-one-deployment-out (`18` deployments):** excess rate stays inside **`[-0.0595, -0.0339]`** (**`18/18` negative**). Only `dep01_s3` (`1/2` vs `0.964`) and `dep01_s6` (`1/5` vs `0.219`) were positive.
-- **Click-count quartiles (`n_clicks_prim` per `360 s` window):**
-  - `Q1 [47, 2,057]`: **`1/22 (4.5%)` vs `2.352 (10.7%)`** (diff `-1.352`)
-  - `Q2 [2,057, 4,142]`: **`1/22 (4.5%)` vs `4.385 (19.9%)`** (diff **`-3.385`**)
-  - `Q3 [4,142, 5,625]`: `0/22` vs `0.255` (diff `-0.255`, saturated)
-  - `Q4 [5,625, 9,496]`: `1/26` vs `0.402` (diff `+0.598`, saturated)
-
-Thus the Gulf negative result is carried by the **quieter half** (`Q1+Q2`: `2/44` vs `6.74`, `p` much stronger there than in saturated `Q3+Q4`), and is consistent with [T-4386](../../discoveries/down-after-a-call.md) (`SRHGOM` codas happen during surface rests, `6–18 min` before diving) and [T-2139](coda-then-stays.md) (surface codas predict *"not yet"* over the next 2 minutes). Because a single hydrophone cannot isolate the caller from companions or surface-active groups, this does **not** prove the caller suppresses its own hunting; it cleanly shows that **pooled whole-hydrophone `SRHGOM` recordings reject `T-4223`'s `+4–5 pp` / Dominica's `+15.6 pp` `3–30 s` post-coda hunting-onset prediction**.
-
-### 4. Dual-IPI example (`G6_187`)
-On `G6_187` (`dep04_s6`, `G2_082`, `wait = 3.38 s`), the `16` retained coda-bout clicks contained two distinct pulse-spacing modes (`~3.47 ms` × 8 and `~4.15 ms` × 2), and the subsequent hunting train (`11` clicks) locked tightly onto **`4.160 ms` (`MAD = 0.005 ms`, `9/11` clicks)**. Our frozen single-mode `MAD <= 0.15 ms` rule rightly abstained (`0` pairs). Future caller-lock work should use **per-click multi-modal IPI clustering** rather than a single bout-wide median.
+1. **Circular-shift bugs (`score.py:581–647` → `corrected_rescore.py`):**
+   - Frozen shifts evaluated *all* calls instead of only observed silent bouts (e.g., `G6_025` had `1` silent bout yet shifted profile hit `2`), truncated `23` windows (incl. `G6_187`) to `359` shifts via `int(win_len)`, and leaked future neighbors across `cutoff = cz + 3.0 s` in shifted `Q1` steady flags.
+   - Corrected rescoring freezes the exact observed eligible subset per direction, uses `n_shifts = int(round(win_len)) = 360`, and invokes the exact same `eval_call_forward()` (truncated at `cutoff`) for shift `0` and all `359` alternatives (`max_shift_exceeds_obs_silent == 0`; `G6_025` max hit `== 1`; `G6_187` `360` shifts).
+   - Removing the inflated shifted denominator lowered Gulf's usual baseline from `7.3940` to **`5.9039`**, moving the corrected 95% CI from `[-9.6, -0.4] pp` to **`[-6.6, +0.2] pp`** (now spanning zero).
+2. **HARP block-boundary coverage (`fetch_harp_bounds.py` → `harp_coverage.csv`):**
+   - All `51/51` Pacific `.x.flac` headers contain a `harp` chunk (`0/3` spot-checked Gulf headers do). **`12/51` Pacific windows (`P6_001`–`P6_012`, all `hawaii_k_33`)** contain **`13–288 s` recorder rests every `75.0 s`** inside `[ws, we]`, including `P6_003` (`20201011_045806`, one of the three frozen Pacific `Q1` hits, with `13–14 s` rests at local `17.717, 92.717, 167.717, 242.717, 317.717 s`).
+   - Because each `hawaii_k_33` continuous block is `75.0 s`, `0` sub-segments meet the `>= 93 s` continuous span needed for `45 s` pre + `3–30 s` post + `15 s` steady. Primary Pacific excludes those `12` windows, leaving **`39` fully continuous windows (`P6_013`–`P6_051`, `0` rests)**.
+3. **Waveform spec-vs-code sensitivities (`spec_sensitivity.py`, `220/220` ok, `0` failed):**
+   - Centered 512-sample colour FFT (`-256` vs frozen `-128`): confirmed `P6_025` yields **`2,044` primary clicks vs `2,055` as coded**.
+   - Strictly causal prefix `Q2` (causal `mode="full"[:N]` FIR, trailing energy, backward-only noise blocks, left-to-right refractory picker, causal FFT ending at peak): verified bit-identical prefix invariance on `P6_025` (`< 120.0 s`: `full=414, prefix=414, exact_equal=True`).
+   - Uncollapsed coda `Q3` IPI: still `0` paired bouts in both oceans.
+4. **Row-count reconciliation (`559/100` vs `579/101`):**
+   - `manifest.csv` `n_rows_in_win` (`559` Gulf, `100` Pacific) counts rows inside **whole merged bouts** (`bouts_in`) within `[ws + 45, we - 45]` (`201` / `58` bouts, identical to `results.csv`). `results.csv` `n_rows_in` (`579` Gulf, `101` Pacific) counts **all individual rows** (`rows_in` for `Q2`) inside `[ws + 45, we - 45]`, adding `20` Gulf rows across `8` windows and `1` Pacific row (`P6_041`) belonging to margin-straddling bouts (`0` mismatches).
+5. **Pacific eye gate & output directory:**
+   - The `2`-call Pacific eye subset (`0/2` vs `0.0973`) is explicitly labeled **`NOT_POWERED`** (unpowered), and `corrected_rescore.py` / `spec_sensitivity.py` default to fresh `tempfile.mkdtemp()` directories.
 
 ---
 
 ## Independent verification
 
-- [recount.py](../../experiments/caller-hunts-two-oceans/recount.py) (zero imports from `score.py`, plain Python loops) verified both offline (`results.csv` + `shift_profiles.json.gz` → `summary.json`) and click-to-window (`window_clicks.jsonl` → all `232` windows' `Q1`/`eye`/`Q2`/`Q4` counts); output recorded in [recount.txt](../../experiments/caller-hunts-two-oceans/recount.txt).
-- [test_known.py](../../experiments/caller-hunts-two-oceans/test_known.py) passed all `5` synthetic tests in `20.09 s` prior to streaming any real audio (zero-lookahead `Q2`, `3.5%` null FP rate across `200` studies, planted recovery, `3.50/5.20 ms` IPI accuracy, and fast-coda/multipath collapse).
-- Frozen Commit 1 files (`plan.md`, `score.py`, `test_known.py`, `manifest.csv`) are unchanged from [`d8f76414af`](https://github.com/DenisSergeevitch/whales2human/commit/d8f76414af56ba050d6b46dda5f0242a76568902).
+- **Frozen Commit 1 (`d8f76414af`) & Commit 2 outputs (`ef2af08e71`):** completely unchanged; `python3 -I experiments/caller-hunts-two-oceans/recount.py` still passes.
+- **Corrected outputs:** `python3 -I experiments/caller-hunts-two-oceans/corrected_recount.py` (pure stdlib, zero imports from `score.py` or `corrected_rescore.py`) → **`ALL CHECKS PASS (3325 independent checks verified)`** ([corrected_recount.txt](../../experiments/caller-hunts-two-oceans/corrected_recount.txt), [corrected_report.txt](../../experiments/caller-hunts-two-oceans/corrected_report.txt)).
+- **Dual-IPI crowding note (`G6_187`):** retained `G6_187` coda clicks contained two pulse-spacing modes (`~3.47 ms` × 8, `~4.15 ms` × 2) alongside a `4.160 ms` regular train (`MAD = 0.005 ms`, `9/11` clicks); future caller-lock work should use per-click multi-modal IPI clustering rather than a single bout-wide median.
 
 ## What would settle it
 
-1. **Test the negative (`-4.8 pp`) Gulf finding as a new pre-registered hypothesis** on an **independent directional array** (where multi-whale click crowding does not saturate `0.4–2.0 s` tracking — e.g., Ocean Networks Canada 4-phone boxes or future `SADEON`/`S-AEON` pulse-verified codas), explicitly asking whether codas predict a **transient pause / delayed hunt onset** (`3–30 s` and `30–120 s`) beyond shared dive-cycle phase.
-2. **Use multi-modal IPI clustering** (not a single bout-wide median) when linking a coda bout containing multiple whales (like `G6_187`) to a single subsequent hunting whale.
+1. **Directional multi-hydrophone arrays or synchronized multi-tags** (separating individual callers from pooled click crowding) with verified continuous-clock block boundaries and multi-modal IPI clustering.
+2. **Do not treat pooled single-hydrophone negatives as rejecting caller-specific hunting behavior**, and leave forward/reverse symmetry unresolved until directional caller-separated tracks are tested.
 
 ## Credits & sources
 
 - **Gulf of Mexico:** [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings) — BOEM, Cornell University, and WHOI (2023), `doi:10.25921/5zsb-7z22`. Call manifests reused from `T-2871` (`experiments/gulf-fast-start/`) and `T-4386` (`experiments/group-turns/`).
-- **Pacific Islands:** [SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality) — NOAA PIFSC, `doi:10.25921/69ge-bc95`. Call manifest and exact durations reused from `T-2994` (`experiments/deep-callers/`).
+- **Pacific Islands:** [SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality) — NOAA PIFSC, `doi:10.25921/69ge-bc95`. Call manifest, exact durations, and HARP header format reused from `T-2994` (`experiments/deep-callers/`).
 - **Comparison benchmark:** [T-4223](caller-hunts.md) (`@sergey-nechaev`), [T-2152](coda-then-hunt.md) (`@ponikarovskii`), [T-4386](../../discoveries/down-after-a-call.md) (`@Tenischev`).

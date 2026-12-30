@@ -1,36 +1,35 @@
-# T-5029 · Two-ocean coda-to-hunt onset (`SRHGOM` + `SPIPAN200`)
+# T-5029 · Two-ocean pooled coda-to-hunt onset (`SRHGOM` + `SPIPAN200`)
 
-Pre-registered replication of [T-4223](../../theories/failed/caller-hunts.md) (`3–30 s` coda-to-hunt onset) across `181` Gulf of Mexico (`SRHGOM`) and `51` Pacific Islands (`SPIPAN200`) 6-hour encounter windows (`123` `<= 2`-day UTC encounters), with zero raw audio saved or committed.
+Pre-registered replication of [T-4223](../../theories/failed/caller-hunts.md) on two single-hydrophone archives (`181` `SRHGOM` Gulf + `51` `SPIPAN200` Pacific `360 s` windows, `0` raw audio saved).
 
-- **Full report:** [theories/failed/caller-hunts-two-oceans.md](../../theories/failed/caller-hunts-two-oceans.md)
+- **Verdict:** **`NOT_HELD`** in both oceans (frozen and corrected). Conclusions apply strictly to **pooled single-hydrophone regular-click detections**; forward/reverse symmetry and individual caller behavior remain **unresolved**.
 - **PR:** [#5029](https://github.com/DenisSergeevitch/whales2human/pull/5029) · **Owner:** `@kirill-developer` with Antigravity
-- **Frozen Commit 1:** `d8f76414af` (`plan.md`, `score.py`, `test_known.py`, `manifest.csv` — unchanged in Commit 2)
-- **Verdict:** **`NOT_HELD`** in both oceans (`Gulf`: `3/92` vs `7.39`, `-4.8 pp`, 95% CI `[-9.6, -0.4] pp`, `p_shift = 0.9987`; `Pacific`: `3/21` vs `2.26`, `+3.5 pp`, CI `[-2.7, +12.8] pp`, underpowered). `assets/progress.json` unchanged (`7/28`).
+- **Frozen Commit 1 (`T-5020` working ID in `plan.md`):** `d8f76414af` — [plan.md](plan.md), [manifest.csv](manifest.csv), [score.py](score.py), [test_known.py](test_known.py) (preserved unchanged).
+- **Frozen Commit 2 outputs:** `ef2af08e71` — [results.csv](results.csv), `shift_profiles.json.gz`, [summary.json](summary.json), [recount.py](recount.py), [recount.txt](recount.txt) (preserved unchanged).
+- **Review corrections & addendum:** [plan_addendum.md](plan_addendum.md) · [corrected_report.txt](corrected_report.txt) · [corrected_summary.json](corrected_summary.json) · [corrected_results.csv](corrected_results.csv) · `corrected_shift_profiles.json.gz` · [harp_coverage.csv](harp_coverage.csv) · [corrected_recount.txt](corrected_recount.txt).
+- **Full report:** [theories/failed/caller-hunts-two-oceans.md](../../theories/failed/caller-hunts-two-oceans.md).
 
-## Files
+## Headline corrected results
 
-| File | Purpose |
-| --- | --- |
-| `plan.md` | Frozen pre-registration plan (Commit 1 `d8f76414af`) |
-| `manifest.csv` | Zero-bias chronological first-bout `360 s` encounter windows (`232` rows, SHA-256 `ebc9611a...`) |
-| `score.py` | Frozen HTTP Range + FLAC + `ffmpeg` streamer, 64-bit detector, `Q1`–`Q4` scorer |
-| `test_known.py` | Synthetic 5-test verification suite (causality, null FP, planted recovery, IPI, fast-coda/echo collapse) |
-| `recount.py` | Independent zero-shared-code plain-loop verifier (`--offline` and `--clicks-jsonl`) |
-| `results.csv` | Per-window derived aggregate counts (`232` rows, zero raw audio or click timestamps) |
-| `shift_profiles.json.gz` | Compact integer per-shift hit counts + `ipi_pairs` + `q4` counts for offline replay |
-| `summary.json` | Exact frozen output from `score.py` |
-| `recount.txt` | Verified output from `recount.py` |
-| `posthoc.txt` | Post-hoc diagnostics only (two-sided `p`, `FWD`/`REV`, crowding audit, LODO, quartiles, `G6_187` dual-IPI) |
+| Subset | `n_win` | `Q1` fwd (`hits/sil` vs usual) | Excess (95% CI) | `p_shift` / `p_turn` | `Q1` rev (`p_shift` / `p_turn`) | Eye gate | Verdict |
+| --- | ---: | ---: | --- | --- | --- | --- | --- |
+| Gulf continuous | `181` | `3/92` vs `5.90` | `-3.16 pp` (`[-6.59, +0.15]`) | `0.9790` / `0.9246` | `8/103` vs `7.48` (`0.4730` / `0.0771`) | `FAIL` (`1/30`) | **`NOT_HELD`** |
+| Pacific HARP-clean | `39` | `2/19` vs `1.69` | `+1.64 pp` (`[-3.24, +7.83]`) | `0.5861` / `0.1809` | `2/15` vs `2.33` (`0.9002` / `0.8095`) | `NOT_POWERED` (`0/2`) | **`NOT_HELD`** |
+| Pacific unexcluded | `51` | `3/21` vs `1.89` | `+5.30 pp` (`[-2.18, +15.25]`) | `0.2391` / `0.0726` | `2/18` vs `2.68` (`0.9303` / `0.9286`) | `NOT_POWERED` (`0/2`) | **`NOT_HELD`** |
+
+`Q3` IPI yielded `0` paired bouts in both oceans (frozen and uncollapsed-coda sensitivity).
 
 ## Replay
 
-```bash
-# 1. Synthetic unit tests (offline, ~20 s)
-python3 -I experiments/caller-hunts-two-oceans/test_known.py
+```sh
+# Offline independent recounts (pure stdlib)
+python3 -I experiments/caller-hunts-two-oceans/recount.py
+python3 -I experiments/caller-hunts-two-oceans/corrected_recount.py
 
-# 2. Offline exact verification of summary.json from derived artifacts (<1 s)
-python3 -I experiments/caller-hunts-two-oceans/recount.py --offline
+# HARP 8-kB header audit (51 Pacific + 3 Gulf spot-checks)
+python3 experiments/caller-hunts-two-oceans/fetch_harp_bounds.py
 
-# 3. Full two-ocean NOAA stream (~25 GB streamed in RAM, ~21 min at 4 workers; requires ffmpeg)
-python3 -I experiments/caller-hunts-two-oceans/score.py --ocean both --workers 4 --out-dir /tmp/caller_hunts_run
+# Waveform spec-vs-code sensitivities (defaults to fresh mkdtemp output dir)
+python3 experiments/caller-hunts-two-oceans/spec_sensitivity.py --check-p6025
+python3 experiments/caller-hunts-two-oceans/spec_sensitivity.py --run --workers 8
 ```

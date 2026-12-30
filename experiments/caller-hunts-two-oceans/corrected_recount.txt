@@ -1,0 +1,4 @@
+gulf_continuous (n=181): Q1 3/92 vs 5.90 (ex=-0.0316, p_sh=0.9790, p_turn=0.9246, rev_p_sh=0.4730, eye_gate=FAIL, verdict=NOT_HELD)
+pacific_harp_clean (n=39): Q1 2/19 vs 1.69 (ex=+0.0164, p_sh=0.5861, p_turn=0.1809, rev_p_sh=0.9002, eye_gate=NOT_POWERED, verdict=NOT_HELD)
+pacific_all_unexcluded (n=51): Q1 3/21 vs 1.89 (ex=+0.0530, p_sh=0.2391, p_turn=0.0726, rev_p_sh=0.9303, eye_gate=NOT_POWERED, verdict=NOT_HELD)
+ALL CHECKS PASS (3325 independent checks verified)
