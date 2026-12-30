@@ -617,13 +617,13 @@ python3 -I experiments/search-after-chase/score.py ../Supplement_data.csv --rows
 
 [T-3775 · The sign of a dive response](../theories/current/dive-sign.md) · [Plan](dive-sign/plan.md) · [Results](dive-sign/result.txt). Run `python3 -I experiments/dive-sign/paths.py` and `python3 -I experiments/dive-sign/check.py` with no inputs. The forward tree and separate risk calculation agree on both horizons. Four mechanisms share all 23,700 recorded probabilities.
 
-## T-5040 Clicks that fit large male sperm whales off Oregon, in three of five more summers, four were asked
-
-[Page](oregon-summers/README.md), [plan](oregon-summers/plan.md), [files.csv](oregon-summers/files.csv), [trains.csv](oregon-summers/trains.csv), output [told.txt](oregon-summers/told.txt). In `experiments/oregon-summers`: `python3 summers.py again` gives the verdict from the two tables in seconds, expect 3 of 5 summers. numpy, scipy, pandas, numba. With the sound: `summers.py measure` and `tell`, 18 GB, with obspy. Nothing is written into the repository.
-
 ## T-5038 Packet headers in OOI's hydrophone files, and how to take them out
 
 [Page](ooi-false-samples/README.md), [days.csv](ooi-false-samples/days.csv), [weeks.csv](ooi-false-samples/weeks.csv). In `experiments/ooi-false-samples`: `python3 mend.py FILE.mseed OUT` writes a mended copy (numpy, obspy, a few seconds and 0.7 GB of memory for a file). `python3 mend.py try GOOD.mseed` says how well it does. `python3 survey.py days OUT.csv` asks OOI's server again, 1 GB. Expect 158 of 195 files with headers at each of five hydrophones. Nothing is written into the repository.
+
+## T-5040 Clicks that fit large male sperm whales off Oregon, in three of five more summers, four were asked
+
+[Page](oregon-summers/README.md), [plan](oregon-summers/plan.md), [files.csv](oregon-summers/files.csv), [trains.csv](oregon-summers/trains.csv), output [told.txt](oregon-summers/told.txt). In `experiments/oregon-summers`: `python3 summers.py again` gives the verdict from the two tables in seconds, expect 3 of 5 summers. numpy, scipy, pandas, numba. With the sound: `summers.py measure` and `tell`, 18 GB, with obspy. Nothing is written into the repository.
 
 ## T-5004 Marks of a program off Oregon and sperm whale detections off Monterey, from autumn to spring
 
@@ -1687,6 +1687,8 @@ Expect `SELF_TEST PASS` and `PASS 8193 calls 124 groups ORD_SHARE=0.182892 RAW_S
 [T-3318 · BLE recorder offsets from ship bearings](ble-ship-offsets/README.md) · [Plan](ble-ship-offsets/plan.md). At B the median gain was 0.174° against 0.25° required. Omitting a ship changed the estimated position by up to 47.4 m against a 25 m limit.
 
 [T-3325 · Can any displacement fit all BLE contrasts?](ble-common-vector/README.md) · [Plan](ble-common-vector/plan.md). No single deletion works across 60 file pairs or nine dates. After removing the known pair, the 139 remaining contrasts still require 121.59 m more tolerance on each side.
+
+[T-5041 · Forecasting again after a new wearer start](race-update/README.md) · Two independent readers, a support argument, grid bounds, mixture limits and an overlap check on 11 dates.
 
 [T-3493 · Can shared activity fit both roles given the next occupied interval?](occupied-roles/README.md) · [Result](../theories/current/occupied-roles.md). After joining, at least one total misses by 15.75 out of 262 even with edge allowances at .25 s. The gap closes at one second or with within-slot changes plus a small rate floor.
 
