@@ -1,0 +1,20 @@
+September 2015 to July 2016, 2016-01-17 15:40: 2.1500 s in 74% of the cycles
+September 2015 to July 2016, 2016-01-22 04:30: 2.1500 s in 66% of the cycles
+September 2015 to July 2016, 2016-03-12 13:10: 2.1500 s in 77% of the cycles
+September 2015 to July 2016, 2016-03-23 08:25: 2.1500 s in 71% of the cycles
+September 2015 to July 2016, 2016-05-30 06:40: 2.1500 s in 72% of the cycles
+September 2015 to July 2016, 2016-05-16 21:00: 2.1500 s in 63% of the cycles
+September 2015 to July 2016, 2016-06-02 23:15: 2.1500 s in 65% of the cycles
+September 2015 to July 2016, 2016-06-19 01:50: 2.1500 s in 67% of the cycles
+August 2017, 2017-08-24 21:25: 2.1500 s in 80% of the cycles
+August 2017, 2017-08-31 04:15: 2.1500 s in 82% of the cycles
+August 2017, 2017-08-28 05:25: 2.1500 s in 67% of the cycles
+August 2017, 2017-08-30 06:40: 2.1500 s in 82% of the cycles
+June 2018 to June 2019, 2018-07-03 10:40: 1.8808 s in 100% of the cycles
+June 2018 to June 2019, 2018-07-27 04:30: 1.8809 s in 80% of the cycles
+June 2018 to June 2019, 2018-09-20 23:55: 1.8809 s in 100% of the cycles
+June 2018 to June 2019, 2018-09-28 00:10: 1.8807 s in 100% of the cycles
+June 2018 to June 2019, 2018-12-21 14:40: 1.8808 s in 100% of the cycles
+June 2018 to June 2019, 2018-12-31 01:45: 1.8809 s in 90% of the cycles
+June 2018 to June 2019, 2019-02-07 15:45: 1.8808 s in 100% of the cycles
+June 2018 to June 2019, 2019-02-05 03:30: 1.8809 s in 87% of the cycles

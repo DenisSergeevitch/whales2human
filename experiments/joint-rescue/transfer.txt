@@ -1,0 +1,31 @@
+CUT Track 0.90751379613013472
+CUT Refit 0.54209488996467947
+CUT Wide 0.73593730873758989
+CUT Last82 0.74030844625424308
+Post hoc return to jitter.py with fixed cuts 0.90751379613013472 0.54209488996467947 0.73593730873758989 0.74030844625424308
+OLD panel arm rule FP weak_FP weak_hits strong_hits caps negative_21st minus_fixed min_cut_for_both_caps
+OLD N common Track 20 13 319 1510 True 0.90567513 -0.00183866 0.86691380
+OLD N common Refit 26 7 70 655 True 0.55471885 0.01262396 0.51878596
+OLD N common Wide 14 3 91 238 True 0.70208674 -0.03385057 0.65428765
+OLD N common Last82 15 3 79 387 True 0.71710759 -0.02320085 0.65194063
+OLD N independent Track 16 9 164 1403 True 0.88740846 -0.02010534 0.85453220
+OLD N independent Refit 30 12 78 696 True 0.56294349 0.02084860 0.51803367
+OLD N independent Wide 10 4 60 254 True 0.69473962 -0.04119769 0.65344403
+OLD N independent Last82 13 2 58 379 True 0.69812295 -0.04218549 0.65012660
+WEAK N Track common_only independent_only gap_pp 209 54 7.750
+WEAK N Refit common_only independent_only gap_pp 34 42 -0.400
+WEAK N Wide common_only independent_only gap_pp 51 20 1.550
+WEAK N Last82 common_only independent_only gap_pp 41 20 1.050
+OLD V common Track 16 6 182 1146 True 0.89596842 -0.01154537 0.83911082
+OLD V common Refit 22 4 26 311 True 0.54598379 0.00388890 0.50923822
+OLD V common Wide 5 0 19 96 True 0.68564167 -0.05029564 0.63198545
+OLD V common Last82 7 1 20 143 True 0.67720077 -0.06310768 0.63799271
+OLD V independent Track 18 6 107 1024 True 0.89737033 -0.01014346 0.85619232
+OLD V independent Refit 24 6 32 315 True 0.54921916 0.00712427 0.51181119
+OLD V independent Wide 9 2 22 92 True 0.68260220 -0.05333511 0.63944282
+OLD V independent Last82 5 0 18 152 True 0.69163187 -0.04867658 0.64154083
+WEAK V Track common_only independent_only gap_pp 116 41 3.750
+WEAK V Refit common_only independent_only gap_pp 13 19 -0.300
+WEAK V Wide common_only independent_only gap_pp 12 15 -0.150
+WEAK V Last82 common_only independent_only gap_pp 11 9 0.100
+Track counts and weak discordances reproduced on both old panels.

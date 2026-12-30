@@ -1,0 +1,22 @@
+# Vocal Type Matching Does Not Reliably Shorten Gaps Between Annotated Roles in Dominica DTAG Exchanges
+
+- **Verdict:** `NULL_OR_NO_ANSWER_ARTIFACT` (exploratory reanalysis of familiar Dominica DTAG exchanges, [S19A](../../SOURCES.md#s19a-retagged-deployment); no discovery or progress-bar check changed).
+- **Pre-registered plan:** [`experiments/match-response-latency/plan.md`](../../experiments/match-response-latency/plan.md) (frozen at `6d44f4b2e0`).
+- **Full report & verifier:** [`report.md`](../../experiments/match-response-latency/report.md) · [`score.py`](../../experiments/match-response-latency/score.py) · [`check.py`](../../experiments/match-response-latency/check.py).
+
+## Summary
+
+Across **837** two-tag-deduplicated (`454` duplicate rows excluded via [`tools/coda-pairs.csv`](../../tools/coda-pairs.csv)) non-overlapping **gaps between annotated focal and non-focal roles** (`0 < onset_B - offset_A <= 10 s`, `14` canonical ISO calendar dates after normalizing `17` mixed numeric/Hebrew raw `Date` strings in the pair set and `18` across all `23` tags, `19` tags, `435` matches / `402` switches; neither listener identity nor acoustic arrival is verified), vocal type matching does **not** reliably reduce inter-role gap (`ln lag`) once calendar date and coda-type marginals are controlled:
+
+- **Primary `(Date, type_A, type_B)` fixed-effects OLS (`E3b`, canonical `14` calendar dates):** `-0.1664` (`0.847x`), 95% date-cluster bootstrap CI `[-0.4023, +0.1972]`, within-date permutation `p = 0.3013`, LODO range `[-0.2339, +0.0180]` (`same_sign = False`). *(Original pre-normalization `17`-raw-string run retained for comparison: `E3b = -0.1816`, CI `[-0.4161, +0.2107]`, `p = 0.2609`, LODO `[-0.2470, +0.0053]`.)*
+- **Within-`(Date, Tag)` contrasts:** pooled `E1 = -0.0960` (CI `[-0.3083, +0.0810]`, `p = 0.3133`; raw-date `-0.0380`); equal-date `E2 = +0.0337` (CI `[-0.2594, +0.3590]`, `p = 0.8446`; raw-date `+0.0973`).
+- **Within-`(Date, type_B)` contrast (`E3a`):** `+0.0101` (CI `[-0.3354, +0.3060]`, `p = 0.9315`; raw-date `+0.0026`).
+- **Controlling for the second role's causally prior inter-call pace (`E4`, `N = 690`):** `-0.1675` (CI `[-0.4804, +0.2398]`), while prior pace positively predicts gap (`beta_pace = +0.1714`; raw-date `E4 = -0.1850`).
+- **`tools/no_answer.py` pre-calibration (20 worlds each, canonical calendar dates):** false-alarm gate passes with `0/20` triggers in `turned` (`E3b` mean `-0.0195`, SD `0.0900`) and `2/20` triggers in `family` (`E3b` mean `-0.0032`, SD `0.1330`). Real `E3b` is more negative than `20/20` `turned` worlds and `18/20` `family` worlds (below the pre-registered `>= 19/20` `family` threshold; identical counts `20/20` and `18/20` in the original raw-date run).
+- **Sensitivities (canonical calendar dates):** All non-overlapping sensitivities remain null (`win_5s` `E3b = -0.2331`, `p = 0.1639`; `win_20s` `E3b = -0.1837`, `p = 0.2584`; `onset_lag_nonoverlap` `E3b = -0.1119`, `p = 0.1839`; `dt_type` `E3b = -0.1918`, `p = 0.1979`; `all_diff_whale` `E3b = -0.0147`, `p = 0.9000`; `pre_dedup` `E3b = -0.1631`, `p = 0.3053`; `no_single_tag_dup` `E3b = -0.2047`, `p = 0.2349`). Including overlapping pairs (`onset_lag_all`, `N = 1463`) reverses the point estimate to `+0.2150` (`p = 0.1224`).
+
+## Why This Fails
+
+After normalizing mixed numeric/Hebrew `Date` strings to `14` canonical calendar dates and adjusting for date and both coda-type marginals, the slight negative point estimate (`-0.1664`) has a wide date-cluster bootstrap interval crossing zero (`[-0.4023, +0.1972]`), fails within-date permutation (`p = 0.3013`), flips sign under leave-one-date-out (`[-0.2339, +0.0180]`), disappears in the within-`(Date, type_B)` contrast (`+0.0101`, `p = 0.9315`) and when non-focal exchanges are included (`-0.0147`, `p = 0.9000`), and does not cleanly separate from `family` no-answer null worlds (`18/20`). Moreover, these S19A pairs measure gaps between annotated roles rather than verified listener responses with known acoustic arrival.
+
+**Next:** Test response latency on independent multi-whale exchange datasets with verified caller/listener identities and acoustic propagation delays rather than further re-slicing Dominica `S19A`.

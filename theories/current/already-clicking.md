@@ -114,4 +114,6 @@ The method was put into words only after the score. Until then the search stood 
 
 A weaker question, on listed first appearances rather than clean beginnings, [failed in T-4566](../failed/resident-turn-newcomer.md): a whale already followed did not turn towards the bearing where a new track appeared, beyond its own previous minute. That does not replace the clean-beginning test left unrun here.
 
+A later count asked a smaller listener question on the published clean list: whether a neighbour changes click pace after a clean beginning. That count, [T-4575](clean-beginning-pace.md), missed its floor and does not replace the turning test.
+
 Sound: [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO, kept by NOAA. Single clicks: @lemonleks, [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986). No sound is published here.

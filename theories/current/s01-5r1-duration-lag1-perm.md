@@ -29,6 +29,8 @@ Strictly within `5R1` codas in `S01`, does total duration (`Duration`) show posi
 
 **Date normalization, `G2` unit-date grouping, one-copy sensitivity, and catalogue-order scope:** Both `score.py` and `check.py` normalize `/` and `-` date separators (`48` calendar dates, `1364` pairs, `P1 = 0.2779`) and compute `G2` within each `(unit, calendar_date)` before averaging across dates within unit (`10` units, `1360` pairs, `G2 = 0.2869`, `p = 0.0017`). Keeping one copy per linked call in `tools/coda-pairs.csv` (`100` later-listed duplicate rows dropped) yields `P1 = 0.2809` across `1264` pairs (`48` calendar dates, `p = 0.0001`). Because `codaNUM2018` need not follow acoustic onset order, all lag-1 findings are strictly bounded to adjacency in the filtered catalogue.
 
+**By the clock (added 29 December 2026, [#4716](https://github.com/DenisSergeevitch/whales2human/pull/4716)).** `S01` is not in time order. Its rows of 2005 to 2010 are sorted by number of clicks ([T-1459](../failed/session-trend.md)), those of 2014 to 2016 by whale inside a bout ([#4681](https://github.com/DenisSergeevitch/whales2human/pull/4681)). On 353 matched `5R1` calls of 2014 to 2016 (10 dates, one tag per date) the date-level score `P1` is **`0.267` by the clock of `S19A`** and `0.380` in list order. It stays above zero by the clock (exact sign flips, p = 0.0059). On 10 dates the difference between the two orders is less sure (p = 0.1816). We have no clock for the earlier years. `G2` was not repeated. [Check](../../experiments/s01-clock-neighbors/README.md)
+
 ## Reproduction
 
 ```bash

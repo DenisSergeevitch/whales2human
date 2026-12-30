@@ -1,0 +1,5 @@
+64 {'whale': 13, 'machine': 8, 'neither': 43}
+   1n         {'whale': 2, 'machine': 3, 'neither': 18}
+   2e         {'whale': 6, 'machine': 1, 'neither': 9}
+   3s         {'whale': 3, 'machine': 3, 'neither': 11}
+   4w         {'whale': 2, 'machine': 1, 'neither': 5}

@@ -1,0 +1,79 @@
+{
+  "cameras": {
+    "25": {
+      "D": {
+        "contrast_negative": 6,
+        "contrast_positive": 9,
+        "contrast_zero": 1,
+        "earlier_rate_difference": 1.1875,
+        "final_rate_difference": 0.9375,
+        "matched_nonoverlap": 2,
+        "matched_overlap": 16,
+        "pairs": 16,
+        "rate_contrast": -0.25
+      },
+      "M": {
+        "contrast_negative": 1,
+        "contrast_positive": 0,
+        "contrast_zero": 0,
+        "earlier_rate_difference": -4.5,
+        "final_rate_difference": -9.0,
+        "matched_nonoverlap": 1,
+        "matched_overlap": 1,
+        "pairs": 1,
+        "rate_contrast": -4.5
+      }
+    },
+    "80": {
+      "D": {
+        "contrast_negative": 8,
+        "contrast_positive": 7,
+        "contrast_zero": 1,
+        "earlier_rate_difference": 0.3125,
+        "final_rate_difference": 0.0,
+        "matched_nonoverlap": 2,
+        "matched_overlap": 16,
+        "pairs": 16,
+        "rate_contrast": -0.3125
+      },
+      "M": {
+        "contrast_negative": 1,
+        "contrast_positive": 0,
+        "contrast_zero": 0,
+        "earlier_rate_difference": -2.0,
+        "final_rate_difference": -5.0,
+        "matched_nonoverlap": 1,
+        "matched_overlap": 1,
+        "pairs": 1,
+        "rate_contrast": -3.0
+      }
+    }
+  },
+  "criterion_met": false,
+  "eligible_anchors": 29,
+  "eligible_by_label": {
+    "0": 3,
+    "1": 26
+  },
+  "equal_group_rate_contrast": {
+    "25": -2.375,
+    "80": -1.65625
+  },
+  "leave_one_control_out": {
+    "lost_group_support": 1,
+    "passing_deletions": 0,
+    "supported_contrast_range": {
+      "25": [
+        -3.15625,
+        -1.59375
+      ],
+      "80": [
+        -2.3125,
+        -1.0
+      ]
+    },
+    "with_both_groups": 2
+  },
+  "raw_anchors": 35,
+  "unmatched_anchors": 9
+}

@@ -1,0 +1,50 @@
+2016 autumn, 2016-10-15 05:40: 2.1901 s in 61% of the cycles
+2016 autumn, 2016-11-07 08:40: 2.1900 s in 83% of the cycles
+2016 autumn, 2016-11-28 01:20: 2.1900 s in 69% of the cycles
+2016 autumn, 2016-12-16 06:50: 2.1900 s in 85% of the cycles
+2017 spring, 2017-04-03 09:25: 2.1900 s in 91% of the cycles
+2017 spring, 2017-04-28 23:05: 2.1900 s in 83% of the cycles
+2017 spring, 2017-05-07 21:50: 2.1900 s in 91% of the cycles
+2017 spring, 2017-05-24 08:35: 2.1900 s in 88% of the cycles
+2021 autumn, 2021-10-10 19:35: 1.8808 s in 76% of the cycles
+2021 autumn, 2021-10-31 09:50: 1.8809 s in 82% of the cycles
+2021 autumn, 2021-11-18 23:50: 1.8808 s in 100% of the cycles
+2021 autumn, 2021-12-13 20:45: 1.8807 s in 80% of the cycles
+2022 spring, 2022-04-01 10:45: 1.8809 s in 81% of the cycles
+2022 spring, 2022-04-30 11:30: 1.8808 s in 93% of the cycles
+2022 spring, 2022-05-20 13:00: 1.8808 s in 83% of the cycles
+2022 spring, 2022-06-19 12:55: 1.8809 s in 98% of the cycles
+2022 autumn, 2022-10-01 06:40: 1.8807 s in 81% of the cycles
+2022 autumn, 2022-11-01 22:20: 1.8808 s in 81% of the cycles
+2022 autumn, 2022-11-13 13:40: 1.8808 s in 85% of the cycles
+2022 autumn, 2022-12-03 23:35: 1.8807 s in 91% of the cycles
+2023 spring, 2023-04-01 23:15: 1.8807 s in 100% of the cycles
+2023 spring, 2023-04-21 10:15: 1.8808 s in 98% of the cycles
+2023 spring, 2023-05-23 06:50: 1.8807 s in 98% of the cycles
+2023 spring, 2023-06-14 23:00: 1.8808 s in 80% of the cycles
+winter 2022, 2022-01-30 02:15: 1.0000 s in 100% of the cycles
+winter 2022, 2022-01-11 12:50: 1.8808 s in 92% of the cycles
+summers 2021 and 2022, 2022-08-11 01:05: 1.8808 s in 95% of the cycles
+summers 2021 and 2022, 2021-09-08 06:55: 1.8808 s in 64% of the cycles
+summers 2021 and 2022, 2021-08-29 21:35: 1.8809 s in 97% of the cycles
+summers 2021 and 2022, 2022-08-02 17:50: 1.8809 s in 98% of the cycles
+summers 2022 and 2023, 2023-08-01 17:00: 1.8808 s in 94% of the cycles
+summers 2022 and 2023, 2023-07-17 03:35: 1.8810 s in 78% of the cycles
+summers 2022 and 2023, 2022-09-13 13:15: 1.8809 s in 94% of the cycles
+summers 2022 and 2023, 2022-08-27 10:05: 1.8808 s in 90% of the cycles
+winter 2017, 2017-03-20 06:45: 2.1900 s in 80% of the cycles
+winter 2017, 2017-03-29 13:25: 2.1900 s in 86% of the cycles
+winter 2023, 2023-03-01 11:40: 1.8808 s in 92% of the cycles
+winter 2023, 2023-02-03 01:55: 1.8807 s in 68% of the cycles
+summers 2016 and 2017, 2016-09-13 07:05: 2.1900 s in 64% of the cycles
+summers 2016 and 2017, 2016-09-20 00:15: 2.1900 s in 83% of the cycles
+summers 2016 and 2017, 2017-08-07 00:45: 2.1900 s in 16% of the cycles
+summers 2016 and 2017, 2017-08-06 12:20: 2.1900 s in 78% of the cycles
+February to June 2018, 2018-02-27 12:20: 2.1500 s in 82% of the cycles
+February to June 2018, 2018-02-22 04:55: 2.1500 s in 61% of the cycles
+February to June 2018, 2018-03-21 01:45: 2.1500 s in 68% of the cycles
+February to June 2018, 2018-03-10 03:50: 2.1500 s in 70% of the cycles
+February to June 2018, 2018-05-11 14:15: 2.1500 s in 67% of the cycles
+February to June 2018, 2018-05-20 05:45: 2.1500 s in 86% of the cycles
+February to June 2018, 2018-06-03 20:20: 2.1500 s in 72% of the cycles
+February to June 2018, 2018-06-11 16:20: 2.1500 s in 79% of the cycles

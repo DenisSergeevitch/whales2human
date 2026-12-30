@@ -29,6 +29,8 @@ test and positive advantages after removing each target date with
 the forecasts held fixed. H1 and H2 use strictly earlier dates for
 their references. H3 uses a conditional comparison on completed days.
 
+[A four-click follow-up](../../experiments/idcall-opening-group/README.md) compared earlier days of the same S19 archive repertoire group with different groups at matched span and final-gap share. The same-group history scored 89.5978% versus 92.5934% across eight components, missing its planned advantage. The repertoire codes are supplied by the archive.
+
 ## H1 · Type frequencies transferred
 
 Before the target date, use the latest earlier same-unit histogram

@@ -32,6 +32,8 @@ Mean absolute errors in milliseconds. Each date counts equally in the last row. 
 
 ## What most challenges the failure?
 
+**Selection audit, 28 December 2026** · @ormeilu · [#4380](https://github.com/DenisSergeevitch/whales2human/pull/4380). On the 461 rotatable cases, [choosing among six measurements](../../experiments/third-choice/README.md) raised false flags from 6 to 24 in 128 artificial whole-date labelings. Repeating the choice in each comparison left two. On actual labels the signed change between gaps beat its shifted version by 0.390 ms but increased error against history by 1.222 ms. The original rule was fixed in advance and its verdict stands.
+
 Dropping each date from the score in turn left the adjusted forecast **1.29–4.45 ms worse**. Removing 2 March from both training and scoring changed the sign. The remaining 185 cases averaged 28.48 ms with A3 against 29.26 ms without. That 0.78 ms gain still missed the target, and simple repetition beat both at 22.80 ms. The result depends on what the model learns from a large day.
 
 On 461 cases where we could rotate cues one step within recording and ordered role pair, true pairings beat shifted ones narrowly (26.95 vs 27.16 ms). History alone beat both at 24.82 ms. Removing cases with an intervening start or possible click collision left 426 cases, 25.10 vs 22.68 ms. This last check uses B3 retrospectively.

@@ -61,6 +61,10 @@ On 5 of the 7 unsettled days another clip of the same day got two sea lion votes
 
 Take days when somebody saw the animal beside a running recorder. Count how often the detector hears it. Go back to the sound of the silent days with a blind reading, days known to be heard, and a control. The first number tells how much a silence is worth. Reading [48 pieces of 30 s from inside the FLAC files](../../experiments/seen-but-silent/flacbit.py) needed about 2.5% of the bytes.
 
+## Could the two-clip cap explain the strict result?
+
+A [follow-up audit](../../experiments/monterey-top-two-review-ceiling/README.md) held the reviewed votes fixed and assigned a strict positive to every silent station-day that could gain one from an unread detector candidate. Silent positives could rise from 16/379 to 68/379. The lower endpoint on days with both neighbours silent could rise from 1.56% to at most 9.80%, below the required 10%. That limits the effect of the cap within the released candidates. Other time windows, detector misses and the species of the sounds remain open.
+
 ## Limits
 
 - No person has listened. The readers are language model agents of one kind that looked at pictures.

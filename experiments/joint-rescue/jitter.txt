@@ -1,0 +1,35 @@
+original and zero shifts matched 1390157a1688ff5a248b8b49d3373b8ef4ea1b122129c93881e8251aa8c44749
+N calibration M 20 12 188 1426
+N calibration Track 20 12 382 1589
+N calibration Local 20 14 239 1492
+V calibration M 19 5 84 1013
+V calibration Track 15 8 198 1227
+V calibration Local 13 6 106 1062
+strict boundaries 0.9054079778996575 0.9075137961301347 0.9203194417531696
+N max perturbation mismatch 9.53674316e-07
+N common FP weak_FP weak_hits strong_hits caps_met
+M 31 22 171 1415 False
+Track 20 13 319 1510 True
+Local 24 16 198 1455 True
+N independent FP weak_FP weak_hits strong_hits caps_met
+M 19 10 180 1440 True
+Track 16 9 164 1403 True
+Local 14 7 229 1496 True
+M weak common_only independent_only difference_pp 56 65 -0.450
+Track weak common_only independent_only difference_pp 209 54 7.750
+Track lower_pp 5.33643
+Local weak common_only independent_only difference_pp 64 95 -1.550
+V max perturbation mismatch 9.53674316e-07
+V common FP weak_FP weak_hits strong_hits caps_met
+M 23 7 94 1010 True
+Track 16 6 182 1146 True
+Local 12 5 105 1058 True
+V independent FP weak_FP weak_hits strong_hits caps_met
+M 25 8 98 1027 True
+Track 18 6 107 1024 True
+Local 16 7 115 1101 True
+M weak common_only independent_only difference_pp 42 46 -0.200
+Track weak common_only independent_only difference_pp 116 41 3.750
+Track lower_pp 1.80634
+Local weak common_only independent_only difference_pp 41 51 -0.500
+positive lower bound on both panels True

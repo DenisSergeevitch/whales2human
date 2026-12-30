@@ -1,0 +1,3 @@
+# 2026-12-29 · Replay input clarification
+
+The decisions export supplies the deployment census, including rows with empty galleries. The distance export has no rows for an empty gallery. For the registered label-5720 exclusion, take the label for every date and tag from the full-mode original row of `id-sourcebalance-sessions.csv`, another public #3470 derivative. Read it from the same pinned commit as the two files in the plan. Its SHA-256 is `fe711e12eefca3b232ce5afd952b56a7653aeffa2a69d11f668e6fa33fd93a4b`. Check these labels against all original distance rows. The distance rule, exclusions and decision criteria in the frozen plan do not change.

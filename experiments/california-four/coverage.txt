@@ -1,0 +1,35 @@
+With a whale's rhythm (they vote): 103 recordings, 2005-10-23 to 2009-04-02, 19 recorders at 8 places
+   81 recorder-days on 73 different dates; 61 recorder-weeks in 40 different weeks
+   dates with more than one place: 7
+      2008-10-25  SOCAL A2, SOCAL E
+      2008-11-02  SOCAL A2, SOCAL H
+      2008-11-17  SOCAL E, SOCAL H
+      2009-01-15  SOCAL E, SOCAL G2, SOCAL N
+      2009-02-07  SOCAL E, SOCAL M
+      2009-02-11  SOCAL E, SOCAL N
+      2009-02-23  SOCAL G2, SOCAL H
+Quiet control: 40 recordings, 2005-12-30 to 2009-04-28, 16 recorders at 8 places
+   39 recorder-days on 36 different dates; 33 recorder-weeks in 27 different weeks
+   dates with more than one place: 3
+      2009-01-13  SOCAL E, SOCAL N
+      2009-01-21  SOCAL M, SOCAL N
+      2009-02-09  SOCAL E, SOCAL H
+All: 143 recordings, 2005-10-23 to 2009-04-28, 19 recorders at 8 places
+   120 recorder-days on 104 different dates; 84 recorder-weeks in 54 different weeks
+   dates with more than one place: 13
+      2008-10-25  SOCAL A2, SOCAL E
+      2008-11-02  SOCAL A2, SOCAL H
+      2008-11-17  SOCAL E, SOCAL H
+      2009-01-13  SOCAL E, SOCAL N
+      2009-01-15  SOCAL E, SOCAL G2, SOCAL N
+      2009-01-21  SOCAL E, SOCAL M, SOCAL N
+      2009-02-07  SOCAL E, SOCAL M
+      2009-02-09  SOCAL E, SOCAL H
+      2009-02-11  SOCAL E, SOCAL H, SOCAL N
+      2009-02-14  SOCAL H, SOCAL N
+      2009-02-17  SOCAL G2, SOCAL N
+      2009-02-21  SOCAL E, SOCAL G2
+      2009-02-23  SOCAL G2, SOCAL H
+Step 4, waves, all lines:
+   old: 40 recorder-days of 10 recorders on 38 different dates
+   new: 34 recorder-days of 10 recorders on 33 different dates

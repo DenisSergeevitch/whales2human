@@ -1,0 +1,69 @@
+page,study,pull_request,owner,kind,commands,words,published,repaired
+theories/failed/course-map.md,T-1931,#1931,Danikanik,limit,b005,"with corrected records the map passes that limit, p = .014","p 0.0140 for the map, limit .03","p 0.0530 for the map, limit .03"
+theories/failed/course-map.md,T-1931,#1931,Danikanik,sentence,b001,The whole map gives p = .045. That passes .05 but misses the limit of .03 fixed beforehand.,p 0.0450,p 0.3440
+theories/failed/course-map.md,T-1931,#1931,Danikanik,sentence,b001,"the listener's course moved **away** from the companion's by 11 degrees (z = -3.1, needed 3.0 at .05)","-11.4 degrees, z -3.10, needed 3.03","-8.3 degrees, z -2.27, needed 3.05"
+theories/failed/course-map.md,T-1931,#1931,Danikanik,sentence,b005,"While a companion clicks, the listener keeps nearer to its course, and after it falls silent the listener moves away from it.","records cut and mended: +7.8 degrees, z +3.18, and -12.1 degrees, z -3.44, needed 3.01","records cut and mended: +7.2 degrees, z +3.03, and -7.3 degrees, z -2.10, needed 3.04"
+theories/failed/course-map.md,T-1931,#1931,Danikanik,limit,b004,999 fresh seas give p = .040 for the map.,p 0.0399,p 0.3516
+theories/failed/course-map.md,T-1931,#1931,Danikanik,limit,b009,**.014** (.020 with fresh seas),0.02 with fresh seas,0.0424 with fresh seas
+theories/failed/course-map.md,T-1931,#1931,Danikanik,limit,b005,".01, .07, **.54**, .02, .01, .01 |","without 119, 061, 078, 090, 091, 133: 0.013, 0.065, 0.542, 0.021, 0.006, 0.014","without 119, 061, 078, 090, 091, 133: 0.056, 0.051, 0.567, 0.082, 0.044, 0.053"
+theories/failed/course-map.md,T-1931,#1931,Danikanik,number,b003,"In 56 events the difference has the same sign (-10 degrees), with p = .17.","56 events, -7.4 against +3.1, p 0.169","56 events, -2.5 against +2.6, p 0.455; without pm13_061b 57 events, -7.7, p 0.150 as published and -0.9, p 0.664 put right"
+theories/failed/course-map.md,T-1931,#1931,Danikanik,number,b007,"| Second program, companion falls silent | -7.4 against +3.1, p .17 | -8.0 against +3.0, **p .14** |","records cut and mended: 55 events, -8.0 against +3.0, p 0.136","records cut and mended: 55 events, -3.0 against +2.5, p 0.385; without pm13_061b 56 events, -8.3, p 0.130 as published and -1.4, p 0.591 put right"
+theories/current/two-companions.md,T-1931,#1931,Danikanik,repeat,b005,"nine sounds before a turn, passes its limit (p = .014) but neither of the two checks its plan asks for","p 0.0140, limit .03","p 0.0530, limit .03"
+theories/current/two-companions.md,T-1931,#1931,Danikanik,repeat,b005 b007,"**.014** | Passes the limit, but not without one date (.54) nor in the second program (.14). **Not claimed, a lead**","p 0.0140, without 19 March 0.542, second program 0.136","p 0.0530, without 19 March 0.567, second program 0.385; without pm13_061b the second program 0.130 as published and 0.591 put right"
+theories/failed/README.md,T-1931,#1931,Danikanik,repeat,b001 b005,"nothing shown (p = .045, limit .03; with corrected records .014, but not without one date nor in the second program)","p 0.0450, with corrected records 0.0140","p 0.3440, with corrected records 0.0530"
+theories/current/course-minutes.md,T-1931,#1931,Danikanik,limit,b014,"agreed at +0.09 on a scale from -1 to 1, against +0.01 by chance (658 moments, 8 pairs, six dates, p = .005, planned limit .01)","+0.093, p 0.0049","+0.080, p 0.0170"
+theories/current/course-minutes.md,T-1931,#1931,Danikanik,sentence,b022,"over two it is weak (+0.10, p = .002)","+0.096, p 0.0020","+0.071, p 0.0266"
+theories/current/course-minutes.md,T-1931,#1931,Danikanik,limit,b022,"two minutes +0.10 (p = .002, at most .027 without any one date), three minutes +0.08 (p = .017)","two minutes +0.096, p 0.0020, at most 0.0270 without any one date, three minutes +0.077, p 0.0170","two minutes +0.071, p 0.0266, at most 0.0882 without any one date, three minutes +0.066, p 0.0514"
+theories/current/course-minutes.md,T-1931,#1931,Danikanik,sentence,b022,31 March +0.19 (p = .07),"+0.191, p 0.068","+0.257, p 0.019"
+theories/current/README.md,T-1931,#1931,Danikanik,repeat,b014 b021,"loosely (+0.09, p = .005; +0.19 on whole compasses, p = .0001)","+0.093, p 0.0049, on whole compasses +0.193, p 0.0001","+0.080, p 0.0170, on whole compasses +0.178, p 0.0001"
+theories/failed/coda-turn.md,T-1931,#1931,Danikanik,sign,b032,"| Before, both whales deeper than 200 m | -0.001 |",-0.001,+0.042
+theories/failed/fork-onsets.md,T01,#3406,TeaOwl,sentence,b037,One of three crossings led into three alternating peaks,1 of 3,0 of 2
+theories/failed/fork-onsets.md,T01,#3406,TeaOwl,sentence,b037,The three original threshold crossings reproduce. Only one passes the planned three-peak check.,"3 crossings, 1 with three peaks","2 crossings, 0 with three peaks"
+theories/failed/fork-onsets.md,T01,#3406,TeaOwl,sentence,b037,"| 2422 / 2137 | 13.5 | 14.2, 16.2, 22.2 |","a crossing at 13.5 s, peaks at 14.2, 16.2, 22.2 s",no crossing within 30 s
+theories/failed/fork-onsets.md,T01,#3406,TeaOwl,sentence,b037,| Third 2545 / 2258 | 9.7 | none |,peaks: none,"peaks: 14.2, 18.5, 21.6 s"
+theories/current/partner-fluke.md,T01,#3406,TeaOwl,repeat,b037,All three led into two alternating peaks and only one into three at the original height threshold.,"3 crossings, 1 with three peaks","2 crossings, 0 with three peaks"
+theories/failed/README.md,T01,#3406,TeaOwl,repeat,b037,One of the three reported crossings passes a three-peak check.,1 of 3,0 of 2
+theories/current/README.md,T01,#3406,TeaOwl,repeat,b037,[One of three crossings](../failed/fork-onsets.md) passed a three-peak check.,1 of 3,0 of 2
+theories/failed/pitch-neighbour.md,T-2536,#2536,Shalimov04,sentence,b038,"The largest extra error against context was on 090b at 30,960 s. B's nose rose by 46.14° by our measure.","worst case 090b at 30960 s, 46.14 degrees","worst case 090b at 1280 s, 5.65 degrees"
+theories/failed/pitch-neighbour.md,T-2536,#2536,Shalimov04,order,b038,"With −1 s added to A's clock, context and rhythm scored 42.995 and 42.895 over 749 cases.","context, rhythm 42.995, 42.895","context, rhythm 40.727, 40.754"
+theories/failed/pitch-neighbour.md,T-2536,#2536,Shalimov04,order,b038,| 19 March | 81 | 47.043 | 47.203 | 46.858 |,"B's history, context, rhythm 47.043, 47.203, 46.858","B's history, context, rhythm 46.144, 46.585, 46.234"
+theories/failed/pitch-neighbour.md,T-2536,#2536,Shalimov04,order,b038,| 3 | 217 | 45.819 | 48.086 | 48.651 | 48.307 |,"B's history, context, rhythm, rotated 45.819, 48.086, 48.651, 48.307","B's history, context, rhythm, rotated 32.838, 34.207, 34.761, 34.075"
+theories/failed/pitch-neighbour.md,T-2536,#2536,Shalimov04,order,b038,| 4 | 26 | 35.698 | 35.636 | 34.728 | 37.074 |,"B's history, context, rhythm, rotated 35.698, 35.636, 34.728, 37.074","B's history, context, rhythm, rotated 34.122, 34.918, 34.206, 36.056"
+theories/failed/pitch-neighbour.md,T-2536,#2536,Shalimov04,number,b038,"the mean squared error was 41.64 using B alone, 42.78 with both animals' histories and 42.55 after adding the rhythm of A's clicks","41.642, 42.779, 42.547","39.172, 40.135, 39.999"
+theories/failed/README.md,T-2536,#2536,Shalimov04,number,b038,"lost to B alone, 42.55 vs 41.64 degrees squared","42.547, 41.642","39.999, 39.172"
+theories/current/scan-neighbour.md,T-2532,#2532,Shalimov04,"limit, already on the page",b039,the cue reduced context error by 1.19%,"+1.19%, 1% asked","+0.85%, 1% asked"
+theories/current/scan-neighbour.md,T-2532,#2532,Shalimov04,order,b039,| Without 10 April | 236 | .46082 | .44950 | .45332 |,"B's history, both movements, with the pace .46082, .44950, .45332","B's history, both movements, with the pace .42279, .42625, .43054"
+theories/current/scan-neighbour.md,T-2532,#2532,Shalimov04,"sentence, already on the page",b039,Only that date benefited from the cue.,"19 March without and with the cue .36873, .36946","19 March without and with the cue .42820, .42812"
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b040,**Frozen score:** −1.77° over 30 s beyond the rival (episode bootstrap 95% −7.55 to +3.22).,-1.77 (-7.55 to +3.22),+1.33 (-7.01 to +4.32)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b041,**With the clock hour corrected (post hoc):** −1.44° (−7.31 to +3.55).,-1.44 (-7.31 to +3.55),+0.88 (-8.30 to +5.89)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,limit,b041,**+6.23 (+0.98 to +22.01)**,+6.23 (+0.98 to +22.01),+2.56 (-0.73 to +10.03)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,order,b041,| Raw mean heading change in 30 s | 14.14° (90) | 15.15° (50) |,"after a third whale 14.14, after the partner 15.15","after a third whale 14.01, after the partner 11.94"
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,limit,b041,`P` is +8.43° (+3.76 to +23.74) and `D` −10.03° (−29.16 to −0.57).,P +8.43 (+3.76 to +23.74) and D -10.03 (-29.16 to -0.57),P +4.63 (-2.58 to +7.35) and D -4.33 (-13.81 to +7.04)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,"limit, already withdrawn there",b040,the 60 s horizon −8.19 (−22.61 to −1.26),-8.19 (-22.61 to -1.26),-9.69 (-13.75 to +0.87)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,"limit, already withdrawn there",b040,`D` −6.71 (−9.94 to −0.33),-6.71 (-9.94 to -0.33),-3.08 (-7.41 to +2.08)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b041,`F` is −0.68° (−1.79 to +2.98),-0.68 (-1.79 to +2.98),+0.87 (-1.66 to +7.48)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b041,−0.73° (−2.25 to +1.93) with the hour as written,-0.73 (-2.25 to +1.93),+1.15 (-1.71 to +8.74)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b041,`F` −0.74° (−2.13 to +1.79),-0.74 (-2.13 to +1.79),+1.13 (-1.78 to +8.49)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b041,`F` is −1.60° (−7.19 to +4.22),-1.60 (-7.19 to +4.22),+0.30 (-9.72 to +8.10)
+theories/failed/third-voice-turn.md,T-3480,#3480,aklto,sign,b041,`F` is −0.57° (−52.18 to +17.55),-0.57 (-52.18 to +17.55),+3.64 (-36.78 to +42.85)
+theories/failed/README.md,T-3480,#3480,aklto,repeat,b040 b041,"−1.77° in 30 s beyond the rival (95% −7.55 to +3.22), or −1.44° (−7.31 to +3.55) with a one-hour clock error corrected post hoc",-1.77 (-7.55 to +3.22) or -1.44 (-7.31 to +3.55),+1.33 (-7.01 to +4.32) or +0.88 (-8.30 to +5.89)
+theories/current/heading-dwell.md,T01,#2274,SeiOkami,sentence,b044,The test found ten eligible ongoing turns on four reused Dominica dates.,"10 on 4 dates (061b 7, 090b 1, 100b 1, 115b 1)","11 on 3 dates (061b 9, 100b 1, 115b 1)"
+theories/current/heading-dwell.md,T01,#2274,SeiOkami,sentence,b044,"| **Earlier, equal date weights** | **1 / 8** | **1** | | | | | **.070100** | **.070100** |",0.070100 and 0.070100,"no score: 090b's only case goes, and 061b is left without another early date to learn from"
+theories/current/README.md,T01,#2274,SeiOkami,repeat,b044,"One dwell in ten eligible sweeps, with one earlier and zero later supported dates against three required in each.",one in 10,one in 11
+experiments/which-sensor/README.md,T-2654,#2654,Danikanik,number,b045,"says 896 to 1, 54 to 1 and 1.4 to 1.","114b 896, 119b 53.7, 106b 1.42 to 1","114b 926, 119b 62.4, 106b 16.5 to 1"
+theories/current/largest-hidden-effect.md,T-2642,#2642,NikitaZhidkov,order,b053 b049,"| Turns sharply, 30 s | 44 | 37 |","44.3 against 36.9, by the main program 27.9","42.8 against 137.8, by the main program 26.8"
+theories/failed/listener-shift.md,T-2399,#2399,ormeilu,sign,b057,group and refitting gave −3.48% to +0.83% development gain,-3.48% to +0.8305%,-3.98% to +0.0008%
+theories/failed/listener-shift.md,T-2399,#2399,ormeilu,sign,b057,| Predict earlier motion with the future sign | −2.34% | +0.11% |,later +0.1057%,later -0.1093%
+theories/failed/listener-shift.md,T-2399,#2399,ormeilu,sign,b057,114b it was −0.25%.,-0.2510%,+0.0008%
+theories/failed/listener-shift.md,T-2399,#2399,ormeilu,sign,b057,left 81 and 14 cases with gains −5.23% and +0.51%,later +0.5148%,later -0.5665%
+theories/failed/listener-shift.md,T-2399,#2399,ormeilu,order,b057,| 2014-04-16 | 106a | 4 / 2 | 2 | 7.46 | 4.41 | 9.89 |,"zero 7.46, history 4.41","zero 7.46, history 9.29"
+theories/failed/caller-own-climb.md,T-3270,#3270,aklto,sentence,b061,"positive on 3 of 7 dates, rotation p = .344","3 of 7, p 0.344","4 of 7, p 0.357"
+theories/failed/caller-own-climb.md,T-3270,#3270,aklto,order,b061,"C1 −0.000089, 2/7; C2 −0.000067, 3/7. Neither positive, C1 frozen by default.","C1 -0.000089, C2 -0.000067","C1 -0.000084, C2 -0.000086"
+theories/failed/caller-own-climb.md,T-3270,#3270,aklto,sign,b062,2015-04-01 −0.000004 (82 cue points),-0.000004,+0.000011
+theories/failed/caller-own-climb.md,T-3270,#3270,aklto,sign,b063,"| 1,336 (244) | 690 (100) | +0.000003 | 2/4 | .276 |",+0.000003,-0.000009
+theories/failed/caller-own-climb.md,T-3270,#3270,aklto,sign,b064,| 680 (90) | +0.000006 | 2/4 | .290 |,+0.000006,-0.000008
+theories/failed/return-clock-profile.md,T-2399,#3131,SeiOkami,sign,b071,| 2015-03-19 | 078a | 9 / 13 | 10 | .137790 | .137485 | .135613 | +0.22% |,+0.22%,-0.11%
+experiments/precall-roll-frame/README.md,T-536,#2350,SeiOkami,sign,b065,by **0.30%** for earlier Euler returning roll and **12.87%** for earlier body-axis returning roll,"saved: Euler +0.30%, body axis +12.87%","saved: Euler -1.43%, body axis +12.42%"
+experiments/recheck-paired-coda-pitch-phase/README.md,T01,#3962,SeiOkami,number,b068,Seven of 158 linked codas had readable pre- and post-coda waves on both tags after spacing.,7 of 158,4 of 158
+experiments/recheck-paired-rest-gap/README.md,T-2461,#3024,SeiOkami,sentence,b075,Neither panel had a movement exclusion,0,1
+experiments/recheck-stroke-period/README.md,T-426,#2998,SeiOkami,number,b070,crossings occurred at 13/82 cue ends,13/82,12/86

@@ -1,0 +1,19 @@
+all windows 64 no rival 22
+impossible controls 0
+80 78 B 1 diff 181 189 189 180 strongest rival [(188, 0.3402407996)] image/other/half/extra 174.29445343 151.30936037 87.95132686 259.11449900
+80 78 C 1 diff 146 153 strongest rival [(152, 0.3195587207)] image/other/half/extra 151.30936037 174.29445343 76.17265075 225.45127939
+80 78 C 2 diff 155 154 155 154 strongest rival [(160, -0.3830822714)] image/other/half/extra 151.30936037 174.29445343 76.17265075 225.45127939
+81 79 A 1 diff 134 134 133 strongest rival [(133, -0.4321085956)] image/other/half/extra 127.23098146 130.93453204 64.20118561 189.15125792
+81 79 C 1 diff 364 370 strongest rival [(390, -0.2706966119)] image/other/half/extra 368.52511803 342.71249519 191.73417734 533.40244217
+129 129 C 1 diff 630 624 630 strongest rival [(630, -0.2828597533)] image/other/half/extra 36.79911634 22.03302007 18.40700961 55.17635633
+129 129 C 2 diff 629 624 629 strongest rival [(629, -0.2885172491)] image/other/half/extra 36.79911634 22.03302007 18.40700961 55.17635633
+144 144 C 2 diff 798 798 strongest rival [(799, -0.3023757841)] image/other/half/extra 31.40018543 14.03845556 15.70472211 47.08640630
+conflict cases/number of windows {(80, 'B'): 1, (80, 'C'): 2, (81, 'A'): 1, (81, 'C'): 1, (129, 'C'): 2, (144, 'C'): 1}
+strongest {80: [1, 0.5, 0, 0], 81: [0.5, 0.5, 0, 0], 129: [0, 0, 0, 0], 144: [0, 0, 0, 0]}
+strongest November [0.75, 0.5, 0, 0] meets thresholds True
+closest {80: [1, 1, 0, 0], 81: [1, 1, 0, 0], 129: [0, 0, 0, 0], 144: [0, 0, 0, 0]}
+closest November [1, 1, 0, 0] meets thresholds False
+any {80: [1, 1, 0, 0], 81: [1, 1, 0, 0], 129: [0, 0, 0, 0], 144: [0, 0, 0, 0]}
+any November [1, 1, 0, 0] meets thresholds False
+any_opposite {80: [1, 1, 0, 0], 81: [1, 1, 0, 0], 129: [0, 0, 0, 0], 144: [0, 0, 0, 0]}
+any_opposite November [1, 1, 0, 0] meets thresholds False

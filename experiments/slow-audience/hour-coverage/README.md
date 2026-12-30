@@ -43,6 +43,8 @@ The small shift with matching is specific to the **percentage**. The raw differe
 
 Both restrictions select on click activity. Six represented neighbors favor sustained activity. Matching can drop a change visible on just one side. Either can hide a difference or shift it in either direction. They also change the denominator. The unobserved counts remain unknown. The next check would be to score a prespecified sample of skipped recordings on both sides without knowing their lag.
 
+[Follow-up to the review](sensitivity.md) · One direction in one recording per skipped hour can move the interval outside ±25% while the point must stay inside. The result depends on which directions qualify for each call.
+
 ## Replay
 
 From the repository root with Python 3.9 or later, standard library only. No audio, downloads or manual steps.

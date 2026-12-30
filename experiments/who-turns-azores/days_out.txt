@@ -1,0 +1,7 @@
+note: not the page68.svg of T-2139, another version of the file or of poppler
+all days          30 codas on 4 days | one moment from every cycle +0.0918, chance 0.0365 | every minute alike +0.1297, chance 0.0090
+without pm10_211  23 codas on 3 days | one moment from every cycle +0.1119, chance 0.0290 | every minute alike +0.1602, chance 0.0061
+without pm10_222  17 codas on 3 days | one moment from every cycle +0.0597, chance 0.1967 | every minute alike +0.1078, chance 0.0753
+without pm10_226  25 codas on 3 days | one moment from every cycle +0.0954, chance 0.0539 | every minute alike +0.1157, chance 0.0260
+without pm10_228  25 codas on 3 days | one moment from every cycle +0.0684, chance 0.1339 | every minute alike +0.1246, chance 0.0363
+without pm10_230  30 codas on 4 days | one moment from every cycle +0.1155, chance 0.0081 | every minute alike +0.1404, chance 0.0024

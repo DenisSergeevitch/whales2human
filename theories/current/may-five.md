@@ -133,6 +133,11 @@ separately. A behavioral test still needs independently assigned
 callers, comparable B histories, movement and continuous coverage on
 several separate dates.
 
+**Follow-up, 28 December.** [Testing the proposed search](../failed/missing-prior.md)
+showed that neither one nor many missing prior B calls can suffice.
+Rows 47 and 48 each start inside 49. Independently recheck those
+three overlapping rows together before searching farther back.
+
 Codex wrote the plan (`4f9aba017`), audit (`76a992392`), post hoc
 timing plan (`6cca1ebb8`), reverse enumeration and tie specification
 (`82f3c08b9`) and report. Both implementations use the same files,

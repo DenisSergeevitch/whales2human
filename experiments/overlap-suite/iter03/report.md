@@ -108,7 +108,7 @@ Using the 7 non-angular features (`depth`, `vspeed_5s`, `abs_pitch`, `b_clicks_1
 | Finer `0.2 s` step arc — dev LODO | 427 (121) | 0.272591 | 0.278122 | -0.005531 | +0.00363 |
 | Finer `0.2 s` step arc — later transfer | 93 (28) | 0.122578 | 0.122580 | -0.000001 | — |
 | Settled wearers (`arc_pre_5s <= 20 deg`) | 290 (92) | 0.144943 | 0.130247 | +0.014696 | -0.17229 |
-| IPI-verified distinct callers (`|dIPI| >= 0.15 ms`) | 363 (57) | 0.137375 | 0.137985 | -0.000610 | +0.05200 |
+| IPI-verified distinct callers (`\|dIPI\| >= 0.15 ms`) | 363 (57) | 0.137375 | 0.137985 | -0.000610 | +0.05200 |
 | Unspaced dev anchors | 686 (217) | 0.124533 | 0.123694 | +0.000839 | -0.11113 |
 | Ridge `lambda = 1.0` | 427 (121) | 0.142450 | 0.143019 | -0.000569 | -0.08331 |
 | Ridge `lambda = 10.0` (primary) | 427 (121) | 0.139931 | 0.140411 | -0.000481 | -0.07638 |

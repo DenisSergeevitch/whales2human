@@ -1,0 +1,63 @@
+read once at 2026-12-29 14:12:12 UTC, Monterey at 14:15:12
+2016 autumn: 105 of 192 trains found. 2017 spring: 100 of 192. Of the loudest 79% and 85%. passes
+2021 autumn: 94 of 192 trains found. 2022 spring: 91 of 192. Of the loudest 77% and 79%. passes
+2022 autumn: 89 of 192 trains found. 2023 spring: 97 of 192. Of the loudest 83% and 81%. passes
+             days  files  under_290_s  days_short_off_monterey  with_a_train  dropped_for_knocking  knocking  many_clicks_but_no  days_that_count  files_that_count  with_a_whale
+season                                                                                                                                                                           
+2016 autumn    52    129            0                        0             9                     0         5                   8               52               129             9
+2017 spring    61    162            0                        0            51                     1        10                  17               61               162            50
+2021 autumn    60    154            0                        0            11                     1         1                   9               60               154            10
+2022 autumn    62    161            0                        0            32                     0         2                  30               62               161            32
+2022 spring    45    118            0                        0            59                     3         3                  12               45               118            56
+2023 spring    57    146            0                        4            52                     4         5                  12               53               135            44
+as counted
+2016 autumn 7.1%, 2017 spring 31.1%, +24.1 points
+2021 autumn 6.7%, 2022 spring 47.0%, +40.4 points
+2022 autumn 19.4%, 2023 spring 32.7%, +13.3 points
+mean +25.9 points: holds
+spring with the ears of autumn
+2016 autumn and 2017 spring: percent of the trains found at 50, 54, 58, 62 dB [25, 46, 69, 79] and [21, 38, 65, 85]. The shares of 2017 spring are taken times 0.93
+2021 autumn and 2022 spring: percent of the trains found at 50, 54, 58, 62 dB [31, 33, 54, 77] and [25, 33, 52, 79]. The shares of 2022 spring are taken times 0.97
+2022 autumn and 2023 spring: percent of the trains found at 50, 54, 58, 62 dB [15, 27, 60, 83] and [25, 40, 56, 81]. The shares of 2023 spring are taken times 0.92
+2016 autumn 7.1%, 2017 spring 28.9%, +21.8 points
+2021 autumn 6.7%, 2022 spring 45.8%, +39.1 points
+2022 autumn 19.4%, 2023 spring 30.0%, +10.7 points
+mean +23.9 points: holds
+THE RULE, all three pairs pass the test of hearing, spring above autumn in all three and by more than 15 points in the mean, with the ears of autumn: held, if it does after the judges too
+
+Beside it, no verdict
+                   percent  days
+season      month               
+2016 autumn 10         0.0     6
+            11         7.6    24
+            12         8.3    22
+2017 spring 04        24.7    25
+            05        22.7    22
+            06        56.0    14
+2021 autumn 10         2.6    19
+            11        14.0    19
+            12         3.8    22
+2022 autumn 10        34.2    19
+            11        13.9    24
+            12        11.4    19
+2022 spring 04        59.5    14
+            05        44.1    17
+            06        38.1    14
+2023 spring 04        27.0    21
+            05        59.0    13
+            06        21.1    19
+every month with the same weight: +29.1, +40.4, +15.8
+no level at which 90% of the trains are found in every season, and at all louder ones
+only files from 03:00 to 12:59 UTC: +24.7, +36.3, +13.3
+only files at other hours: +20.8, +41.8, +11.5
+without the longest stay of each season: +23.1, +40.0, +10.7
+without the days of the first test: +22.4 (28 and 37 days), +45.8 (36 and 21 days), +10.1 (38 and 31 days)
+within three classes of the same noise: +22.0, +37.2, +13.6
+all files and days counted, the short ones too: +24.1, +40.4, +13.7
+share of days with a whale in any file: 17 to 52, 15 to 78, 35 to 53
+
+Monterey, the same days: 2016 autumn 59.6%, 2017 spring 39.3%, -20.3 points
+Monterey, the same days: 2021 autumn 55.0%, 2022 spring 20.0%, -35.0 points
+Monterey, the same days: 2022 autumn 56.5%, 2023 spring 47.2%, -9.3 points
+mean -21.5. Monterey by itself, spring below autumn in the mean and in two of three: yes (opposite seasons need the rule for Oregon too)
+without June 2017, when the hydrophone was replaced: -14.9 points

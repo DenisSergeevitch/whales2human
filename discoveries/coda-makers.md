@@ -26,6 +26,8 @@ Of the hunting sperm whales in the same recordings 32% of 63 sets of clicks are 
 
 **The hypothesis held, and it was close.** The first group had to lie above 24% with its whole interval, the last one below. With 8 encounters every way to draw them again can be listed. In 2.3% of them the first group falls to 24% or less, and 2.5% would have been too many. Without its largest encounter, 14 April 2020, 9 of 17 rows are left, fewer than the 20 the plan asks for. Set against each other the two groups lie far apart: if their encounters are shuffled, a difference as large comes up in 1 of 400 tries. We did not plan that comparison ([output](../experiments/coda-makers/results/after.txt)).
 
+**On stricter tables of whales it is as close.** @lemonleks [left out every fast clicker that would not be found with half of its clicks](../experiments/whale-minutes/strict.md) ([#4680](https://github.com/DenisSergeevitch/whales2human/pull/4680)). Two rows go, 13 of 22 (59%) show pulses, and 2.3% of all draws fall to 24% or less. With whales of 20 dB or more alone 15 rows are left, too few to tell.
+
 **Does the spacing belong to the caller?** The test has too few pairs to tell, 6 where the plan asks for 10. In all rows two clear ones from one direction in one recording have the same spacing within 0.1 ms in 64% of 11 pairs, rows of two encounters in 20%. In the development part it was 68% of 113 pairs.
 
 **It is no echo off the surface.** Such an echo would come later the higher the whale stands over the recorder (slope 1). In all rows the slope is +0.01 (−0.10 to +0.11), with 32 callers 12 to 80 degrees high. The test alone has 10 callers, none seen higher than 38 degrees, and cannot tell: +0.09 (−0.04 to +1.80).

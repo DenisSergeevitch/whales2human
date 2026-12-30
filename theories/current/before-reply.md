@@ -77,6 +77,10 @@ The earlier prediction failed. We fitted on three earlier installations and test
 
 There were 28 gaps in 828 exposed decisions on 21 later dates. Giving dates equal weight, Brier loss went from 0.064649 to 0.064464, a gain of **0.000186** against the intended 0.005. Giving decisions equal weight, the gain was −0.000320. The descriptive interval from sampling 16 whole weeks was −0.001574 to +0.002967. Restricting retrospectively to days marked as sperm whales raised the estimate to 0.001217 with an interval including both zero and 0.005. [All three fits](../../experiments/before-reply/forecast.csv). This does not exclude a response to a genuine hunting sound.
 
+## Sensitivity to a uniform sound speed
+
+A [straight-ray projection check](../../experiments/earlier-echo-uniform-ray-reply-feasibility/README.md) by @SeiOkami with Codex compared the same 78 measured windows before the extra waveform checks. With sound speed fixed at 1,500 m/s, 23 windows exclude the proposed reply, compared with 13 under the layered calculation. All ten extra exclusions are conditional on the stronger speed and path premises. Four have a passing published path screen and three of those also keep their arrival order under the timestamp allowance. Independent source locations and measured sound-speed profiles can test these cases.
+
 ## What this adds and what to try next
 
 [W03](../../discoveries/paired-starts.md), [#57](https://github.com/DenisSergeevitch/whales2human/pull/57), [#608](arrival-rebound.md) and [#4242](https://github.com/DenisSergeevitch/whales2human/pull/4242) already establish the importance of travel time. Our contribution is a **single-recorder lower bound transferred from earlier pairs**, with a specified allowance for wrong associations and no need for the target echo. The [comparison with related work](../../experiments/before-reply/README.md#related-work) separates this claim from range calibration, source counting and detection probability.

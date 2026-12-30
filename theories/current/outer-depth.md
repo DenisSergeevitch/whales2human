@@ -28,3 +28,13 @@ recover later depth even if a track stops clicking. Control
 local prey structure and regression of selected extremes. As in
 the [Listener guide](listener-summary.md), the direction of a
 prediction alone cannot identify a response to sound.
+
+## Depth signs and spatial approach
+
+[The #4654 audit](../../experiments/outer-depth-spatial/README.md)
+held the middle position at the cue minute. Both estimated straight-line
+distances shrank in 2 of 9 earlier and 7 of 13 later cases with two inward
+depth signs. At least one grew in all remaining cases. None met the
+sufficient guard for localization error. A new test should distinguish
+movement toward a depth layer from movement toward the caller's location
+and localize the trajectories independently.

@@ -1,0 +1,14 @@
+changed cues (pass, donor, slot) [('244/1', '244a', 5), ('244/2', '244a', 6)]
+affected histories [('244/1', '244a', 5), ('244/1', '244a', 6), ('244/1', '245a', 5), ('244/1', '245a', 6), ('244/2', '244a', 6), ('244/2', '245a', 5), ('244/2', '245a', 6)]
+original 244-245 eligible, marked 49 6
+MAE at 0.1 (m) buzz=18.328386 repeat=18.175715 brake=18.071893 always=18.005269 always-brake=17.333840 early=18.294930 late=17.726481
+beats repeat (0.000000000,0.002695660) beats always-brake (0.360565282,1.000000000]
+beats all empty both encounters empty
+listed 244-245 eligible, marked 49 8
+MAE at 0.1 (m) buzz=18.588383 repeat=18.175715 brake=18.117614 always=18.005269 always-brake=17.333840 early=18.137942 late=17.961804
+beats repeat (0.000000000,0.028458634) beats always-brake (0.626785297,1.000000000]
+beats all empty both encounters empty
+exclude 244-245 eligible, marked 42 6
+MAE at 0.1 (m) buzz=16.309863 repeat=16.126954 brake=16.005251 always=15.928068 always-brake=15.164486 early=16.262321 late=15.680238
+beats repeat (0.000000000,0.002660089) beats always-brake (0.665154695,1.000000000]
+beats all empty both encounters empty

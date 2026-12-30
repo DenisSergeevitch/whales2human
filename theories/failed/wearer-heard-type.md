@@ -1,6 +1,6 @@
 # T-1443 · Does the coda type a tagged whale just heard predict its own next type?
 
-**Retire this cue, with a power limit.** Holding out whole groups of connected wearers and dates, adding the heard coda's type to the wearer's own last type made the forecast of the wearer's next type slightly **worse**: **−0.0286 bits** per opportunity pooled (−0.0522 averaged over groups), against a shuffle that matched or beat it in **62%** of 2,000 tries (p = 0.619). The frozen verdict is `FAIL`. With only 155 opportunities and the full frozen rule, the test finds a planted 20% copy rate 49% of the time and a 10% one 7% of the time. Only post hoc rates of 30% and 40% are found 88% and 98% of the time. The later [limit on copying](#when-the-decision-lasts) depends on how long the decision lasts.
+**Retire this cue, with a power limit.** Holding out groups of wearers and dates [linked after tag exclusions](#a-tag-with-one-call), adding the heard coda's type to the wearer's own last type made the forecast of the wearer's next type slightly **worse**: **−0.0286 bits** per opportunity pooled (−0.0522 averaged over groups), against a shuffle that matched or beat it in **62%** of 2,000 tries (p = 0.619). The frozen verdict is `FAIL`. With only 155 opportunities and the full frozen rule, the test finds a planted 20% copy rate 49% of the time and a 10% one 7% of the time. Only post hoc rates of 30% and 40% are found 88% and 98% of the time. The later [limit on copying](#when-the-decision-lasts) depends on how long the decision lasts.
 
 **Checked again on 24 December 2026:** with faulty input removed the verdict is still `FAIL`, at −0.002 bits. The 30% above came from a power figure. A [direct limit](#corrected-input-and-a-limit-on-copying) supports it for independent decisions at each call, with a limit of about 22%, or about 30% if the wearer’s own habit is left in.
 
@@ -10,7 +10,7 @@
 
 If a wearer follows what it hears, the type of the last other-voice coda should help forecast the wearer's next type. **Rival:** the wearer continues its own repertoire, and both whales share one bout state. The wearer's own last type already matches its next type in **123 of 155** opportunities. The heard type matches it in 81 of 155. That raw 52% is no evidence by itself, because heard and wearer types are both drawn from the same bout.
 
-Earlier forecasts of this kind ([T-257](matched-repeats.md), [T-135](type-switch.md)) split by date. [SOURCES](../../SOURCES.md#which-recordings-overlap) says several wearers were tagged on more than one date, so a date split leaves the same whale on both sides. This test unites tags that share a wearer `IDN` or a date and leaves one such group out at a time.
+Earlier forecasts of this kind ([T-257](matched-repeats.md), [T-135](type-switch.md)) split by date. [SOURCES](../../SOURCES.md#which-recordings-overlap) says several wearers were tagged on more than one date, so a date split leaves the same whale on both sides. After excluding sw114a and sw133b, this test unites the remaining tags that share a wearer `IDN` or a date and leaves one such group out at a time.
 
 ## What was scored
 
@@ -73,6 +73,14 @@ Two things were wrong or weak on this page. Faults of the table became known aft
 - In 16 cases the heard caller is itself a tagged whale, so its identity is known. They come from two dates, 13 of them from one. That is too few to score.
 
 A second program that shares no code gives the same 145 cases, 79 matches and excess (+4.30 against +4.29, by random shuffles instead of the exact mean).
+
+## A tag with one call
+
+28 December 2026 · @ormeilu with OpenAI Codex · [#4381](https://github.com/DenisSergeevitch/whales2human/pull/4381) · [Split audit and replay](../../experiments/wearer-bridge/README.md)
+
+On the 145 corrected returns, holding out one date leaves the same named wearer in training on 37 returns. The split in #2709 already reduces that count to zero. But sw114a, excluded for having one call, links two dates through SOPH on sw100b. Keeping its identity in the inventory joins two groups with 13 returns. Ten forecasts change.
+
+The gain is +.002535 bits per return by date, −.002071 in the eight published groups and −.001852 in the seven groups linked before exclusions (shuffle p = .2914). The later cue still does better on 133 common returns. Placing the unknown wearer of sw103a in each known group in turn gives gains from −.004446 to +.008981. The forecast still fails. This audit leaves the separate copying limits above untested.
 
 ## When the decision lasts
 

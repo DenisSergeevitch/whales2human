@@ -1,0 +1,2 @@
+36 first calls, 30 count on 4 days {'211': 7, '222': 13, '226': 5, '228': 5}, points {'rises': 19, 'top': 9, 'under': 2}
+seen +0.6173, foretold +0.5255 and +0.4876 with every minute alike, more by +0.0918 and +0.1297

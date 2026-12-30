@@ -1,0 +1,2 @@
+steady noise             5042 clicks, 16 days | kept, days alike 0.867 | all clicks in one pot 0.964 | worst day 0.40
+moving noise (default)   5042 clicks, 16 days | kept, days alike 0.835 | all clicks in one pot 0.956 | worst day 0.40

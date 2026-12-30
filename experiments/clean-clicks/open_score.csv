@@ -1,0 +1,15 @@
+sea_sound_added,cleaner,clicks,days,kept,low,high,worst_day,best_day,one_pot,moved_over_1ms,in_loudest,verdict
+0,as it is,1606,5,1.000,1.000,1.000,1.000,1.000,1.000,0.000,1.000,safe
+0,"as it is, 16 kHz",1605,5,1.000,1.000,1.000,1.000,1.000,1.000,0.000,1.000,safe
+0,"noisereduce, default",1606,5,0.823,0.647,1.000,0.632,1.000,0.890,0.000,0.995,not shown safe
+0,"noisereduce, steady noise",1606,5,0.672,0.352,0.994,0.281,1.000,0.807,0.000,0.993,not shown safe
+0,"network, 16 kHz (default)",1605,5,0.181,0.010,0.639,0.000,0.791,0.436,0.040,0.723,unsafe
+0,"network, full rate",1606,5,0.488,0.156,0.854,0.105,0.926,0.585,0.031,0.683,unsafe
+0,click remover (control),1606,5,0.694,0.408,0.947,0.386,1.000,0.757,0.001,0.871,unsafe
+1,as it is,1447,5,1.000,1.000,1.000,1.000,1.000,1.000,0.000,1.000,safe
+1,"as it is, 16 kHz",1439,5,1.000,1.000,1.000,1.000,1.000,1.000,0.000,1.000,safe
+1,"noisereduce, default",1447,5,0.182,0.088,0.303,0.077,0.342,0.234,0.000,0.979,unsafe
+1,"noisereduce, steady noise",1447,5,0.019,0.000,0.039,0.000,0.044,0.033,0.000,0.976,unsafe
+1,"network, 16 kHz (default)",1439,5,0.060,0.027,0.104,0.019,0.116,0.067,0.006,0.608,unsafe
+1,"network, full rate",1447,5,0.163,0.056,0.339,0.038,0.392,0.131,0.008,0.555,unsafe
+1,click remover (control),1447,5,0.946,0.910,0.976,0.902,0.981,0.952,0.000,0.954,not shown safe

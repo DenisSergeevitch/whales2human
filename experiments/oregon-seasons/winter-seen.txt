@@ -1,0 +1,19 @@
+> read once at 2026-12-29 17:55:14 UTC
+files without a ping that do not have the fault, they stay as they are: [('2016-08-07', '04:00:00')]
+winter 2017 and summers 2016 and 2017: percent of the trains found at 50, 54, 58, 62 dB [21, 42, 67, 94] and [31, 44, 71, 79]. The shares of summers 2016 and 2017 are taken times 0.94
+winter 2022 and summers 2021 and 2022: percent of the trains found at 50, 54, 58, 62 dB [29, 50, 65, 83] and [27, 40, 65, 77]. The shares of summers 2021 and 2022 are taken times 1.00
+winter 2023 and summers 2022 and 2023: percent of the trains found at 50, 54, 58, 62 dB [27, 33, 52, 71] and [23, 35, 60, 81]. The shares of summers 2022 and 2023 are taken times 0.86
+of 88 recordings without a whale both call 2 sperm whale
+of 5 mended recordings without a whale both call 0 sperm whale
+both call sperm whale: summers 2016 and 2017 28 of 39, summers 2021 and 2022 26 of 53, summers 2022 and 2023 18 of 31, winter 2017 14 of 25, winter 2022 20 of 42, winter 2023 17 of 55
+only what both call sperm whale, as counted
+winter 2017 8.0%, summers 2016 and 2017 11.8% (0.0 before the winter, 32.2 after it), +3.8 points
+winter 2022 14.8%, summers 2021 and 2022 16.1% (2.1 before the winter, 25.0 after it), +1.3 points
+winter 2023 8.0%, summers 2022 and 2023 11.0% (6.9 before the winter, 15.2 after it), +3.0 points
+mean +2.7 points, the summers before -7.3, after +13.9
+with the ears of the winter
+winter 2017 8.0%, summers 2016 and 2017 11.1% (0.0 before the winter, 30.3 after it), +3.1 points
+winter 2022 14.8%, summers 2021 and 2022 16.1% (2.1 before the winter, 25.0 after it), +1.3 points
+winter 2023 8.0%, summers 2022 and 2023 9.5% (5.9 before the winter, 13.1 after it), +1.5 points
+mean +2.0 points, the summers before -7.6, after +12.6
+the days redrawn: mean -5.1 to 9.5 in 95% of the draws, above 15 in 0%, all three pairs above 0 in 23%, the mean above 0 in 70.68%

@@ -1,0 +1,29 @@
+Late check: pass and support. Contradictions listed by cycle number.
+sw15_061b False wide 919.75270833337 s
+sw15_061c False wide 869.869 s
+sw14_119a False wide 1164.64139166674 s
+sw14_119b False wide 1106.74938333336 s
+sw15_090a False wide 758.39812500006 s
+sw15_090b False wide 593.813233333367 s
+Plants. True phase in outer set, marks removed, late rule pass and support
+sw15_061b phase 3600 True 123 False wide 919.75270833337 s
+sw15_061b phase 3599.82 True 119 False wide 919.75270833337 s
+sw15_061b phase 3600.18 True 122 False wide 919.75270833337 s
+sw15_061b W9 3600 True 124 False wide 919.75270833337 s
+sw15_061b W9 3599.82 True 124 False wide 919.75270833337 s
+sw15_061b W9 3600.18 True 123 False wide 919.75270833337 s
+sw15_061c phase 3600 True 119 False wide 869.869 s
+sw15_061c phase 3599.82 True 121 False wide 869.869 s
+sw15_061c phase 3600.18 True 118 False wide 869.869 s
+sw14_119a phase 3600 True 128 False wide 1164.64139166674 s
+sw14_119a phase 3599.82 True 131 False wide 1164.64139166674 s
+sw14_119a phase 3600.18 True 129 False wide 1164.64139166674 s
+sw14_119b phase 3600 True 30 False wide 1106.74938333336 s
+sw14_119b phase 3599.82 True 29 False wide 1106.74938333336 s
+sw14_119b phase 3600.18 True 29 False wide 1106.74938333336 s
+sw15_090a phase 3600 True 67 False wide 758.39812500006 s
+sw15_090a phase 3599.82 True 69 False wide 758.39812500006 s
+sw15_090a phase 3600.18 True 69 False wide 758.39812500006 s
+sw15_090b phase 3600 True 87 False wide 593.813233333367 s
+sw15_090b phase 3599.82 True 88 False wide 593.813233333367 s
+sw15_090b phase 3600.18 True 89 False wide 593.813233333367 s

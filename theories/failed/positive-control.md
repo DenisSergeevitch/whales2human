@@ -55,6 +55,8 @@ These checks were added after the planned result. They are not a test.
 
 [T-2672](killer-whale-visits.md) looked for a natural control: sperm whale clicks at a recorder off Alaska after real killer whale calls. No clear silence was seen, and the test could not decide. It gives no known reaction to calibrate a listener test.
 
+[The matched active and silent pass audit](../../experiments/norway-pass-pretrend/README.md) revisited the timing of vertical movement in T-89. Matching early depth and slope retained seven pairs across five recording groups. The active–silent upward contrast was +20.542 m after the scheduled boundary and +11.020 m before it. The lead exceeded half the post contrast, and dropping the July 2017 group reversed the sign of the post contrast. The timing benchmark is inconclusive. Use counterbalanced approaches with verified acoustic arrivals and continuous pressure to resolve the timing.
+
 ## Rate-model follow-up in #449
 
 The [past-only rate plan](../../experiments/positive-rate-plan.md) was

@@ -1,0 +1,2 @@
+9 36/36 base lags agree, 2/2 gap pairs agree, signed ms before / after / reverse 22.485119 22.609608 185.461309 pass True
+18 36/36 base lags agree, 2/2 gap pairs agree, signed ms before / after / reverse -15.220518 -11.120409 156.362670 pass False

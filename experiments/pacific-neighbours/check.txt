@@ -1,0 +1,28 @@
+outside actual plain 46 +0.130947 -0.060372 +0.191318
+outside actual cos 46 +0.116078 +0.015175 +0.100903
+outside mirror plain 376 -0.009320 +0.000000 -0.009320
+outside mirror cos 376 -0.010441 +0.000048 -0.010489
+outside exchange plain 282 +0.107292 +0.122462 -0.015170
+outside exchange cos 282 +0.098352 +0.132361 -0.034009
+outside except Apr 19-20 actual 30 -0.374209
+outside except Apr 19-20 mirror 248 -0.015996
+outside except Apr 19-20 exchange 186 -0.118874
+CBCH.20240420T044000Z 6 near negative and far positive before weighting 1
+CQSH.20240305T103000Z 2 near negative and far positive before weighting 1
+CQSH.20240326T185000Z 16 near negative and far positive before weighting 2
+CQSH.20240326T190000Z 10 near negative and far positive before weighting 2
+CQSH.20240419T014000Z 2 near negative and far positive before weighting 0
+CQSH.20240419T020000Z 2 near negative and far positive before weighting 0
+CQSH.20240419T024000Z 4 near negative and far positive before weighting 1
+CQSH.20240419T030000Z 2 near negative and far positive before weighting 0
+CQSH.20240621T233000Z 2 near negative and far positive before weighting 0
+all actual plain 106 +0.254635 -0.305408 +0.560043
+all actual cos 106 +0.242656 -0.136941 +0.379597
+all mirror plain 872 -0.020334 +0.000000 -0.020334
+all mirror cos 872 -0.022541 +0.000048 -0.022589
+all exchange plain 654 -0.021678 +0.030792 -0.052469
+all exchange cos 654 -0.029044 +0.030773 -0.059817
+outside pairs mirror 365 231 +0.008808
+outside pairs actual 94 57 +0.417904
+all pairs mirror 947 681 -0.003014
+all pairs actual 238 170 +0.307754

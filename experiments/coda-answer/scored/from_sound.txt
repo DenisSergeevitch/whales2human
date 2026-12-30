@@ -1,0 +1,4 @@
+18 recordings with 84 codas. 46,412 clicks in the table of T-3099, 46,412 of them the same from NOAA's sound in all 12 columns: second, whale, echo, bearing, height, loud, low, khz, alike, x, y, up
+From NOAA's sound: 77 listeners, 23 silent
+From the table of T-3099: 77 listeners, 23 silent
+Every listener has the same direction, pace and silence

@@ -1,0 +1,21 @@
+T-4255, known sound, look 1: 1572 lines, 58 at the gap of a beat that was heard in the recording (3.7 of 100), in 8 recordings
+  all lines between 540 and 556 ms: 66, without a heard beat 4
+  backed by the four microphones: 0, not backed 15, cannot be asked 43
+T-4255, known sound, look 2: 1495 lines, 60 at the gap of a beat that was heard in the recording (4.0 of 100), in 9 recordings
+  all lines between 540 and 556 ms: 65, without a heard beat 4
+  backed by the four microphones: 0, not backed 17, cannot be asked 43
+T-4255, new sound, look 1: 2502 lines, 155 at the gap of a beat that was heard in the recording (6.2 of 100), in 30 recordings
+  all lines between 540 and 556 ms: 178, without a heard beat 23
+  backed by the four microphones: 0, not backed 32, cannot be asked 123
+T-4255, new sound, look 2: 2386 lines, 156 at the gap of a beat that was heard in the recording (6.5 of 100), in 30 recordings
+  all lines between 540 and 556 ms: 178, without a heard beat 22
+  backed by the four microphones: 0, not backed 33, cannot be asked 123
+version 4 test, US Atlantic, finder "first": 1967 lines, 111 at the gap of a beat that was heard in the recording (5.6 of 100), in 19 recordings
+  all lines between 540 and 556 ms: 120, without a heard beat 1
+  backed by the four microphones: 0, not backed 8, cannot be asked 103
+version 4 test, US Atlantic, finder "new": 3240 lines, 137 at the gap of a beat that was heard in the recording (4.2 of 100), in 19 recordings
+  all lines between 540 and 556 ms: 145, without a heard beat 1
+  backed by the four microphones: 0, not backed 22, cannot be asked 115
+version 4 test, US Atlantic, finder "old": 1819 lines, 112 at the gap of a beat that was heard in the recording (6.2 of 100), in 19 recordings
+  all lines between 540 and 556 ms: 117, without a heard beat 1
+  backed by the four microphones: 0, not backed 13, cannot be asked 99

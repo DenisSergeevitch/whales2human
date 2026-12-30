@@ -1,0 +1,8 @@
+input sizes 32 22812 1230
+search excluded gaps [1, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25, 26, 27, 28, 29, 30]
+codas excluded gaps [3, 5, 6, 7, 24, 30, 32]
+width offset 9/50 5 witness False viable omissions []
+width offset 9/50 30 witness False viable omissions []
+width offset 60 5 witness False viable omissions []
+width offset 60 30 witness False viable omissions []
+first allowance 19 relative phase -11.73755 period 3599.82

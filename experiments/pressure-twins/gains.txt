@@ -1,0 +1,7 @@
+Integer lengths 3..17, all interior integer depths, gains 1..4
+receivers 135
+pairs 150950
+triples 7951064
+splits 5980
+exceptional 40
+No missing or additional matches.

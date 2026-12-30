@@ -1,0 +1,11 @@
+T-748 join 177 contained in 218
+SHA-256 of 38 S07 case links b571999be5e1ced6c2af471771cc182982c0e859e7259bfb28285b5cddb0c0bd
+## Census of S07 non-focal views with |d| > 0.25 ms (first-sample cases included)
+  large stratum: 29 views; table wrong 11, audio wrong 6, both wrong 9, both right 0, ambiguous 3
+    confident audio: right among decisive 5/6; error kinds {'audio half': 5, 'audio other': 10, 'table half': 5, 'table other': 14, 'table small': 1}
+  small stratum (first sample): 4 views; table wrong 0, audio wrong 0, both wrong 0, both right 3, ambiguous 1
+    confident audio: right among decisive 0/0; error kinds {}
+
+## S07 non-focal error rates on this join (99 views with both values: {'large': 29, 'agree': 64, 'small': 6})
+  table: 22.5% (stratum Wilson bounds 17.0%-29.5%)
+  audio: 16.9% (stratum Wilson bounds 11.4%-25.2%)

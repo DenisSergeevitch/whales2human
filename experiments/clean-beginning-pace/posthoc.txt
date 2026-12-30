@@ -1,0 +1,14 @@
+planned paired days 6
+planned excess contrast 0.153141
+posthoc change contrast on those days 0.036376
+posthoc earlier-change contrast on those days -0.116765
+posthoc change minus earlier 0.153141
+beginner not required recovered clean 60 faint 54
+beginner not required excess clean 106 faint 39
+beginner not required paired days 10
+beginner not required contrast 0.048708
+beginner not required bootstrap -0.062892 0.153856
+beginner not required shift p 0.2194 draws 2000
+beginner not required floor met
+beginner not required VERDICT inconclusive
+planned VERDICT inconclusive

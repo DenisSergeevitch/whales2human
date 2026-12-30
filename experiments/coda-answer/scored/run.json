@@ -1,0 +1,20 @@
+[
+ {
+  "step": "answer",
+  "begun": "2026-12-28T00:00:53Z",
+  "seconds": 682,
+  "exit": 0
+ },
+ {
+  "step": "second",
+  "begun": "2026-12-28T00:12:15Z",
+  "seconds": 176,
+  "exit": 0
+ },
+ {
+  "step": "split",
+  "begun": "2026-12-28T00:15:11Z",
+  "seconds": 61,
+  "exit": 0
+ }
+]

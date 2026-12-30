@@ -1,0 +1,7 @@
+sea_sound_added,cleaner,clicks,days,kept,low,high,worst_day,moved_over_1ms,in_loudest,level_db,likeness,others_before,others_after,safe
+0,as it is,4155,16,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,3.03,3.03,True
+0,"as it is, 16 kHz",4155,16,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,3.094,3.094,True
+0,click remover (control),4155,16,0.747,0.62,0.863,0.372,0.0,0.809,-35.7,0.914,3.03,2.538,False
+1,as it is,3337,15,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,14.676,14.676,True
+1,"as it is, 16 kHz",3470,15,1.0,1.0,1.0,1.0,0.001,1.0,0.0,1.0,15.282,15.282,True
+1,click remover (control),3337,15,0.581,0.48,0.695,0.324,0.0,0.67,-7.0,0.97,14.676,11.694,False

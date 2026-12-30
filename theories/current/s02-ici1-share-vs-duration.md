@@ -40,6 +40,8 @@ The frozen `CLANS` list above (`REG`, `SH`, `FP`, `P1`, `P2`, `SL`, `SP`) matche
 
 **Shared-denominator & click-count explanation:** Because duration (`sum(ICIs)`) is the denominator of `ICI1 / sum(ICIs)`, a negative correlation arises mechanically when `ICI1` varies less than click count/total duration. Restricting the frozen 3-clan subset to 5-click codas alone yields only `-0.0727` across `99` dates.
 
+In the [matched five-click follow-up](../../experiments/pacific-opening-share-pairing/README.md), the date-average correlation was −0.0991 observed versus −0.2617 when recombining openings and remaining spans within date, location, catalogue group, clan and type. The difference was +0.1626 [0.1090, 0.2160] across 4,681 codas and 74 reused dates. Actual interval pairing attenuated the negative relationship under this control. The next comparison needs independently identified callers.
+
 
 ## Reproduction
 

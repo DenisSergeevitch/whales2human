@@ -1,0 +1,381 @@
+{
+  "cases": {
+    "equal": 3,
+    "history": 52,
+    "overlap": 4,
+    "roster": 2,
+    "scored": 38,
+    "stability": 0,
+    "target_agreement": 0
+  },
+  "catalogue_focal_dates": 99,
+  "dates": {
+    "2005-02-15": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 1,
+      "gains": [
+        -0.006282124056328442,
+        -0.008362859006636914
+      ],
+      "targets": 1,
+      "unseen": 0
+    },
+    "2005-02-17": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 2,
+      "gains": [
+        0.01113501526113847,
+        0.015088314168195449
+      ],
+      "targets": 4,
+      "unseen": 0
+    },
+    "2005-02-18": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 2,
+      "gains": [
+        -0.01630666337594544,
+        -0.021292072052222277
+      ],
+      "targets": 5,
+      "unseen": 0
+    },
+    "2005-03-02": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 1,
+      "gains": [
+        -0.005886461827515177,
+        -0.007329206125350485
+      ],
+      "targets": 1,
+      "unseen": 0
+    },
+    "2005-03-06": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 1,
+      "gains": [
+        0.04542132760833306,
+        0.05852937807266234
+      ],
+      "targets": 2,
+      "unseen": 0
+    },
+    "2005-03-09": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 1,
+      "gains": [
+        0.03528867050938511,
+        0.04513546185598161
+      ],
+      "targets": 1,
+      "unseen": 0
+    },
+    "2008-02-23": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 1,
+      "gains": [
+        0.09290225661808904,
+        0.11804082998211385
+      ],
+      "targets": 3,
+      "unseen": 0
+    },
+    "2008-02-24": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 1,
+      "gains": [
+        -0.0019020589021683243,
+        -0.002361150168564752
+      ],
+      "targets": 1,
+      "unseen": 0
+    },
+    "2008-03-23": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 2,
+      "gains": [
+        -0.0012672881618907006,
+        -0.0001669226413394398
+      ],
+      "targets": 3,
+      "unseen": 0
+    },
+    "2008-05-05": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 1,
+      "gains": [
+        0.06210353580246131,
+        0.08037601882603651
+      ],
+      "targets": 1,
+      "unseen": 0
+    },
+    "2009-01-31": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 1,
+      "gains": [
+        -0.01971339536001049,
+        -0.039045673768972944
+      ],
+      "targets": 1,
+      "unseen": 0
+    },
+    "2009-02-09": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 2,
+      "gains": [
+        0.005459187272871091,
+        0.007009507104912327
+      ],
+      "targets": 2,
+      "unseen": 0
+    },
+    "2009-02-18": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 2,
+      "gains": [
+        0.01379638848110698,
+        0.017676270920091053
+      ],
+      "targets": 2,
+      "unseen": 0
+    },
+    "2010-01-23": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 2,
+      "gains": [
+        0.014379623372594574,
+        0.018427026202834096
+      ],
+      "targets": 3,
+      "unseen": 0
+    },
+    "2010-02-02": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 1,
+      "gains": [
+        0.012243349687547145,
+        0.015528691977775289
+      ],
+      "targets": 2,
+      "unseen": 1
+    },
+    "2010-02-06": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 1,
+      "gains": [
+        0.006277240085601488,
+        0.009464241468834622
+      ],
+      "targets": 3,
+      "unseen": 1
+    },
+    "2010-02-11": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 3,
+      "gains": [
+        0.03193219629325128,
+        0.06203838402219164
+      ],
+      "targets": 7,
+      "unseen": 1
+    },
+    "2010-02-12": {
+      "adverse_or_tied_focal_dates": [
+        0,
+        0
+      ],
+      "focal_dates": 3,
+      "gains": [
+        0.02750845319241435,
+        0.03579158511333125
+      ],
+      "targets": 13,
+      "unseen": 3
+    },
+    "2010-03-03": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 1,
+      "gains": [
+        -0.1002995458323066,
+        -0.12295162024444473
+      ],
+      "targets": 3,
+      "unseen": 0
+    },
+    "2010-03-04": {
+      "adverse_or_tied_focal_dates": [
+        1,
+        1
+      ],
+      "focal_dates": 4,
+      "gains": [
+        0.006962685336084906,
+        0.009315964997143489
+      ],
+      "targets": 16,
+      "unseen": 3
+    },
+    "2010-03-30": {
+      "adverse_or_tied_focal_dates": [
+        2,
+        2
+      ],
+      "focal_dates": 3,
+      "gains": [
+        0.0015222726638008943,
+        0.0023257202220303697
+      ],
+      "targets": 5,
+      "unseen": 0
+    },
+    "2010-04-13": {
+      "adverse_or_tied_focal_dates": [
+        2,
+        2
+      ],
+      "focal_dates": 2,
+      "gains": [
+        -0.0025244792476686317,
+        -0.0037641374876502542
+      ],
+      "targets": 2,
+      "unseen": 0
+    }
+  },
+  "focal_ids": 11,
+  "gain_order": [
+    "unit_minus_named",
+    "decoy_minus_named"
+  ],
+  "gains": [
+    0.009670462973674798,
+    0.013157897883588898
+  ],
+  "largest_unit": "EC1 / F",
+  "largest_year": 2010,
+  "loss_order": [
+    "focal",
+    "unit",
+    "named",
+    "decoy"
+  ],
+  "losses": [
+    1.7784711122724455,
+    1.9605446796097539,
+    1.950874216636079,
+    1.964032114519668
+  ],
+  "rows": {
+    "count": 0,
+    "date": 0,
+    "gaps": 8,
+    "id": 3311,
+    "key": 3789,
+    "labels": 107,
+    "linked": 0,
+    "retained": 1504
+  },
+  "scoring_dates": 22,
+  "targets": 81,
+  "units": 3,
+  "unseen": 9,
+  "verdict": "FAILS_BENCHMARK",
+  "without_unit": {
+    "EC1 / F": [
+      0.005238519120059459,
+      0.010564693270979975
+    ],
+    "EC1 / J": [
+      0.012621585959951442,
+      0.017805200166928437
+    ],
+    "EC1 / U": [
+      0.00887966650409977,
+      0.011175631347364323
+    ]
+  },
+  "without_year": {
+    "2005": [
+      0.009336276331361137,
+      0.012981546032895253
+    ],
+    "2008": [
+      0.003384096670242087,
+      0.0051991654133725085
+    ],
+    "2009": [
+      0.011221473948783256,
+      0.01599124469383817
+    ],
+    "2010": [
+      0.016519106913040593,
+      0.020253684397454563
+    ]
+  },
+  "year_bootstrap": [
+    [
+      -0.00020466867122603816,
+      0.028826616677141148
+    ],
+    [
+      0.0009846633773396007,
+      0.03719085249485388
+    ]
+  ],
+  "years": 4
+}

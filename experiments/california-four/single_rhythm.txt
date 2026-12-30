@@ -1,0 +1,24 @@
+231 {'whale': 121, 'machine': 1, 'neither': 109}
+   flip07-h   {'whale': 0, 'machine': 0, 'neither': 2}
+   socal02-c  {'whale': 7, 'machine': 0, 'neither': 13}
+   socal05-e  {'whale': 3, 'machine': 0, 'neither': 2}
+   socal14-e  {'whale': 1, 'machine': 0, 'neither': 1}
+   socal18-d  {'whale': 1, 'machine': 0, 'neither': 1}
+   socal18-h  {'whale': 1, 'machine': 0, 'neither': 2}
+   socal19-e  {'whale': 0, 'machine': 0, 'neither': 1}
+   socal24-a2 {'whale': 3, 'machine': 0, 'neither': 9}
+   socal25-a2 {'whale': 1, 'machine': 0, 'neither': 5}
+   socal26-a2 {'whale': 4, 'machine': 1, 'neither': 10}
+   socal27-a2 {'whale': 10, 'machine': 0, 'neither': 14}
+   socal27-e  {'whale': 3, 'machine': 0, 'neither': 0}
+   socal29-a2 {'whale': 9, 'machine': 0, 'neither': 12}
+   socal29-e  {'whale': 27, 'machine': 0, 'neither': 9}
+   socal29-h  {'whale': 6, 'machine': 0, 'neither': 4}
+   socal30-h  {'whale': 0, 'machine': 0, 'neither': 1}
+   socal31-e  {'whale': 16, 'machine': 0, 'neither': 2}
+   socal31-g2 {'whale': 5, 'machine': 0, 'neither': 4}
+   socal31-h  {'whale': 6, 'machine': 0, 'neither': 1}
+   socal31-m  {'whale': 3, 'machine': 0, 'neither': 3}
+   socal31-n  {'whale': 13, 'machine': 0, 'neither': 9}
+   socal32-a2 {'whale': 0, 'machine': 0, 'neither': 2}
+   socal32-e  {'whale': 2, 'machine': 0, 'neither': 2}

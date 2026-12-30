@@ -1,0 +1,16 @@
+Positive groups | layouts | gain above cutoff | all five pass
+20 21 21 21
+19 210 210 210
+18 1330 1330 1330
+17 5985 5985 5985
+16 20349 20256 20256
+15 54264 0 0
+Layouts enumerated: 82159
+Pass at boundary: 45513900767394/476837158203125 (9.54495680%)
+Ideal percentile: 9128401561818/95367431640625 (9.57182280%)
+Extra exact test: require at least 17 positive groups
+With extra test: 17611360588962/476837158203125 (3.69337001%)
+Spread gain 13/320 lower 7/320 each upper -3/160 pass True
+Concentrated gain 13/320 lower -1/320 each upper 1/160 pass False
+Both designs per truth, correct/wrong/abstain: [[522, 2, 80], [28, 8, 0], [80, 0, 80]]
+Errors A,B in 1280 decisions each: 72 20

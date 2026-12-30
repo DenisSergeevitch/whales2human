@@ -1,0 +1,21 @@
+    # Frozen Plan: Edge vs. interior interval ratio in Pacific 5-click codas across REG and SH clans (S02)
+
+    - **Dataset (reused):** `S02` (`pacific_coda_data.csv`, SHA-256 `96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf`, 24,237 codas across 257 dates, 23 locations, and 7 named Pacific vocal clans; Hersh et al. 2022, *PNAS*).
+    - **Earlier looks on `S02`:** W01, W04, T-2631, T-4080–T-4084, T-4126–T-4130, T-4158–T-4162. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (within-call coda rhythm structure); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Following up `T-4130`, within 5-click codas (`nclicks == 5`, 4 positive ICIs) in reused `S02`, does `ln((ICI1 + ICI4) / (ICI2 + ICI3))` differ systematically from zero across dates, geographic locations (`loc`), and independently within both the `REG` and `SH` vocal clans?
+    - **Closest prior result & distinction:** Closest prior results are `W01`, `T-4080`–`T-4084`, and `T-4126`–`T-4130`. Here we test whether the rhythm relationship holds independently across geographic locations (`G2`) and both major Pacific clans (`REG` in `G3`, `SH` in `G4`).
+    - **Strongest competing explanation:** Asymmetric 5-click coda types (`4+1`, `1+4`) dominating specific dates or clans.
+    - **Statistic:** Per-date mean of `ln((ICI1 + ICI4) / (ICI2 + ICI3))`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All named-clan codas (`clan_name in {REG, SH, FP, PALI, PO, RI, SI}`), by `date` (`>= 6` codas/date).
+- **`G1`**: High-sample dates (`>= 20` codas/date).
+- **`G2`**: Geographic clustering by `loc` (mean of per-date stats per `loc`).
+- **`G3`**: Restricted to `REG` vocal clan only, by `date` (`>= 6` codas/date).
+- **`G4`**: Restricted to `SH` vocal clan only, by `date` (`>= 6` codas/date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`date`, or `loc` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612451` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

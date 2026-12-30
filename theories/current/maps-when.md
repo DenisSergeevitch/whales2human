@@ -106,6 +106,10 @@ For everybody who uses [the table](https://doi.org/10.6076/D1WS32), also behind 
 
 Its readme also gives the old places of two recorders. Off Cape Hatteras the recorder stood 34 km farther north from May 2017 on, and the one off Jacksonville 46 km farther east and south. [Every deployment with its source](../../experiments/maps-when/places.csv).
 
+## Where the spring detection increase comes from
+
+In seven reused June–May windows at the six northern sites, spring had **1.761 times** the fraction of positive bins within positive days and **1.113 times** the fraction of positive days compared with the other months. The first multiplier was larger in all seven windows and still led without Norfolk Canyon. The [decomposition and source limits](../../experiments/north-atlantic-spring-detection-day-vs-within-day/README.md) describe catalogue detections and leave the cause open. New recorder-years with measured noise and checked detection losses during dolphin clicks could distinguish changes in audibility from changes in calling or local presence. @SeiOkami with Codex · [#4675](https://github.com/DenisSergeevitch/whales2human/pull/4675).
+
 ## What would settle it
 
 New years of the same recorders, with spring in the north named before. And the makers could let the open months of the recorders weigh the season of the next version, as they have [tested their map of right whales](https://doi.org/10.3354/meps14547) on 492 recorders.

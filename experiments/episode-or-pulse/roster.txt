@@ -1,0 +1,9 @@
+Roster 524 panels 92 files
+label catalogue no_unique_peak overlap edge_or_clip ok
+E 341 39 21 0 281
+D 183 32 15 0 136
+Previous file pairs excluded 5
+E possibilities 2004 pairs 55 files 16 days 7
+D possibilities 684 pairs 10 files 5 days 2
+37cdcc2b30f6b6886d22bd6536c3dbf1198a15208dfb1a2cb02aea8dbc24c1cb key.tsv
+7a681a485a324d239e035a0e8cee84e13f1ed9f2a9d18689611af14c2d34d0ae packets.npy

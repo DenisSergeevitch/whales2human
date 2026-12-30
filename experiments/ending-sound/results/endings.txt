@@ -41,3 +41,7 @@ last four gaps each longer than the one before: by the marks 15 of 16, with the 
 
 clip 1219, row 28, the control of #1450: 5 marks, in place 5, 25 ms earlier 0, 25 ms later 0, 50 ms earlier 0, 50 ms later 0, gaps reversed 2
 clip 1399, row 212, where the likeness does not tell two whales apart: marks 0.99 or more, marks of others 0.82, 0.84, 0.85
+
+Clicks that a row of another whale marks as well: 0 of 326 in the 20 calls above. Two calls that have some (@vivogf):
+clip 1315, row 91: click 3 is click 3 of row 90. Unmarked clicks 3, 1 of them after the last mark. Without the shared clicks as a pattern 0 of them reach 0.80, the likeness falls from 0.99 or more to 0.58 or less
+clip 1278, row 69: click 4 is click 2 of row 70, click 6 is click 5 of row 70. Unmarked clicks 8, 1 of them after the last mark. Without the shared clicks as a pattern 0 of them reach 0.80, the likeness falls from 0.85 or more to 0.37 or less

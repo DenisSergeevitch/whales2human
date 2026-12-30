@@ -1,0 +1,143 @@
+{
+  "repository": "https://github.com/DenisSergeevitch/whales2human",
+  "author_sources": [
+    {
+      "number": 4890,
+      "version": "e2ba211c20a5729179918aba1a5b4288e9633a84",
+      "fork": "weals-theater/whales2human"
+    },
+    {
+      "number": 4890,
+      "version": "ad2626e19ab372f4eb8dee39b3fdea319666c71b",
+      "fork": "weals-theater/whales2human"
+    },
+    {
+      "number": 4535,
+      "version": "268f1a2ff60a5277a4dba05213d3f18bf8a6b1d4",
+      "fork": "astandrik/whales2human"
+    },
+    {
+      "number": 4581,
+      "version": "f109cd57f067c9c992070343f5ac7a2fe94396ad",
+      "fork": "astandrik/whales2human"
+    }
+  ],
+  "added_files_4890": [
+    {
+      "path": "experiments/turning-ray/README.md",
+      "git_blob_sha": "fbcf914a4f6f34b717dad34f9bec85a4dbe834a5"
+    },
+    {
+      "path": "experiments/turning-ray/alias-plan.md",
+      "git_blob_sha": "5dd10912f8b6f1d23bde1ae7dae03e8b7d561592"
+    },
+    {
+      "path": "experiments/turning-ray/aliases.py",
+      "git_blob_sha": "42caa8228a1b31741fbb87eb72e32cc14cf724c0"
+    },
+    {
+      "path": "experiments/turning-ray/bands-plan.md",
+      "git_blob_sha": "5092fe5ff1c1725d00db4bdcc77d32f26b4bc315"
+    },
+    {
+      "path": "experiments/turning-ray/bands-verify.py",
+      "git_blob_sha": "43d34e5272f9e5b99e5e06935584482409365f28"
+    },
+    {
+      "path": "experiments/turning-ray/bands.md",
+      "git_blob_sha": "5aeb75ab6ecc4a60c0f4000865a1b801d1b13262"
+    },
+    {
+      "path": "experiments/turning-ray/bands.py",
+      "git_blob_sha": "21943cfc2db1ba8d9bc6c608505a7fb3f947b43a"
+    },
+    {
+      "path": "experiments/turning-ray/bands.txt",
+      "git_blob_sha": "c13ed9e959fdaededc4a89ff0573789db7de7b0f"
+    },
+    {
+      "path": "experiments/turning-ray/physics.py",
+      "git_blob_sha": "9dbfd63f0f8e21dbc75501dfae317a4d608e393f"
+    },
+    {
+      "path": "experiments/turning-ray/plan.md",
+      "git_blob_sha": "2a267e8c164963f28957cd54298413d22ac35c1f"
+    },
+    {
+      "path": "experiments/turning-ray/proof.md",
+      "git_blob_sha": "8b7aa4938035e4be04a32b5e11ca7eac8b859940"
+    },
+    {
+      "path": "experiments/turning-ray/results.txt",
+      "git_blob_sha": "f49bf08a65e188db941086bdd016a09554e8d2fa"
+    },
+    {
+      "path": "experiments/turning-ray/transfer.py",
+      "git_blob_sha": "eef4aed883ac8e6e334450878067a78337cd1678"
+    },
+    {
+      "path": "experiments/turning-ray/verify.py",
+      "git_blob_sha": "2c87d32cee222746214b65b1f61ea67d277a2ff1"
+    },
+    {
+      "path": "theories/current/turning-ray.md",
+      "git_blob_sha": "1e8cb13e7cf386ce5e9a1c86f57ba22f1524bd75"
+    }
+  ],
+  "prior_version_4581_referenced_in_4890": "ba81d717d7cf7430d7615e17b1657f4a7a7af9c7",
+  "hum": [
+    9,
+    18
+  ],
+  "overlap_3198": [
+    18
+  ],
+  "source": "UNH / JASCO Applied Sciences, ADEON / NOAA NCEI (2020) https://doi.org/10.25921/0ysj-0c90",
+  "related_pr_versions": [
+    {
+      "number": 3326,
+      "version": "f9dad75a5c09bd11036efaf64bfe8dd38ef846fc",
+      "fork": "wargoblin/whales2human"
+    },
+    {
+      "number": 3512,
+      "version": "d75f7da61995a1aaedac71558215f44af7270152",
+      "fork": "abarsegov/whales2human"
+    },
+    {
+      "number": 3063,
+      "version": "aad7c0e963ba495f75a5ce96811a78a0f0cf6a41",
+      "fork": "eugeneasib/whales2human"
+    },
+    {
+      "number": 2986,
+      "version": "f1408bd8deba6b2ce4b24e27963b7b4e0e3514f1",
+      "fork": "lemonleks/whales2human"
+    },
+    {
+      "number": 3414,
+      "version": "401a1e44ff1dbd5ffe465c4d4d074b1e8ab2b53f",
+      "fork": "eugeneasib/whales2human"
+    },
+    {
+      "number": 3612,
+      "version": "397ee139effe33786912a176ccdaf86491dbd20a",
+      "fork": "eugeneasib/whales2human"
+    },
+    {
+      "number": 4935,
+      "version": "751d31257edbd9a04a4619f76a41a14906b6df37",
+      "fork": "weals-theater/whales2human"
+    },
+    {
+      "number": 4935,
+      "version": "c37c354030185e375a4981bd4ae99c6ba4e7ba9b",
+      "fork": "weals-theater/whales2human",
+      "path": "experiments/three-sensors/result.txt",
+      "sha256": "8b5ee6d04dceb78bf4a1c58ba7a0a8a53579765fc69983eda085820c02530357"
+    }
+  ],
+  "calibration_version": "268f1a2ff60a5277a4dba05213d3f18bf8a6b1d4",
+  "readme_overlap_table_version": "268f1a2ff60a5277a4dba05213d3f18bf8a6b1d4",
+  "paired_sources": "SADEON, S4535. No new encounters."
+}

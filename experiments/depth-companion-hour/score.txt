@@ -1,0 +1,14 @@
+A. depth as published
+  2018-2019: 698 forecasts, 96 recordings, 18 days
+  test: 1551 forecasts, 138 recordings, 26 days
+  coefficients of 2018-2019: companion 0.493, earlier whale 0.275
+  companion, same minutes            +19.5% (+4.3 to +34.8)
+  whale heard 20 to 90 min earlier   +12.5% (+5.4 to +19.1)
+  companion more than earlier         +7.0% (-2.5 to +16.8)
+B. usual depth at the distance taken out
+  2018-2019: 698 forecasts, 96 recordings, 18 days
+  test: 1551 forecasts, 138 recordings, 26 days
+  coefficients of 2018-2019: companion 0.447, earlier whale 0.249
+  companion, same minutes            +15.5% (+1.6 to +28.6)
+  whale heard 20 to 90 min earlier   +11.0% (+4.1 to +18.0)
+  companion more than earlier         +4.4% (-4.7 to +13.0)

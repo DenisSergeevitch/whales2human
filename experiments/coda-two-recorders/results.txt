@@ -1,0 +1,106 @@
+Controls in order time_p time_m side_p side_m refit_p refit_m
+
+coda echoes removed
+windows / no direction 24 9 file pairs / dates 11 6
+decisions ('few', 4) ('linked', 7) ('rival', 8)
+eligible / linked / continued / controls 19 7 5 0 0 0 0 0 0
+linked file pairs / dates 3 3 rotated fits 0 0
+early / covered 5 7
+gaps / linked gaps / triplets / time and sector controls 4 2 0 0 0 2 0
+row, slot, fit, earlier, after, span, hit, gap 593 1 12 20 17 14.18494 1 0
+row, slot, fit, earlier, after, span, hit, gap 595 1 18 10 10 13.85013 1 0
+row, slot, fit, earlier, after, span, hit, gap 615 1 12 4 7 7.80566 1 0
+row, slot, fit, earlier, after, span, hit, gap 616 1 10 4 5 3.96231 0 0
+row, slot, fit, earlier, after, span, hit, gap 617 1 16 10 6 12.79651 1 1
+row, slot, fit, earlier, after, span, hit, gap 636 1 15 6 20 14.44302 1 0
+row, slot, fit, earlier, after, span, hit, gap 637 1 20 25 2 0.50607 0 1
+persistence %, yield %, excess points 71.429 26.316 26.316
+first eligible per pair, including all its directions 10 2 2 0 0 0 0 0 0
+date 20191028 3 2 2 0 0 0 0 0 0 drop advantage 18.7500
+date 20191030 1 0 0 0 0 0 0 0 0 drop advantage 27.7778
+date 20191031 7 3 2 0 0 0 0 0 0 drop advantage 25.0000
+date 20191102 5 2 1 0 0 0 0 0 0 drop advantage 28.5714
+date 20191103 no direction
+date 20191105 3 0 0 0 0 0 0 0 0 drop advantage 31.2500
+date omission range, points 18.7500 31.2500
+pair omission range, points 18.7500 31.2500
+decision insufficient support
+
+coda including echoes
+windows / no direction 24 9 file pairs / dates 11 6
+decisions ('few', 3) ('linked', 4) ('rival', 7) ('several', 5)
+eligible / linked / continued / controls 19 4 2 0 0 0 0 0 0
+linked file pairs / dates 4 3 rotated fits 0 0
+early / covered 3 4
+gaps / linked gaps / triplets / time and sector controls 4 1 0 0 0 1 0
+row, slot, fit, earlier, after, span, hit, gap 595 1 18 10 10 13.85013 1 0
+row, slot, fit, earlier, after, span, hit, gap 613 1 12 17 11 13.47873 1 0
+row, slot, fit, earlier, after, span, hit, gap 616 1 10 4 5 3.96231 0 0
+row, slot, fit, earlier, after, span, hit, gap 637 1 20 25 2 0.50607 0 1
+persistence %, yield %, excess points 50.000 10.526 10.526
+first eligible per pair, including all its directions 10 1 1 0 0 0 0 0 0
+date 20191028 3 1 1 0 0 0 0 0 0 drop advantage 6.2500
+date 20191030 1 0 0 0 0 0 0 0 0 drop advantage 11.1111
+date 20191031 7 2 1 0 0 0 0 0 0 drop advantage 8.3333
+date 20191102 5 1 0 0 0 0 0 0 0 drop advantage 14.2857
+date 20191103 no direction
+date 20191105 3 0 0 0 0 0 0 0 0 drop advantage 12.5000
+date omission range, points 6.2500 14.2857
+pair omission range, points 6.2500 13.3333
+decision insufficient support
+
+minute echoes removed
+windows / no direction 522 185 file pairs / dates 174 15
+decisions ('few', 123) ('linked', 223) ('no_axis', 7) ('rival', 171) ('several', 17) ('short', 2) ('span', 2)
+eligible / linked / continued / controls 545 223 178 2 2 0 0 0 0
+linked file pairs / dates 106 11 rotated fits 0 1
+early / covered 163 223
+gaps / linked gaps / triplets / time and sector controls 98 38 5 6 5 1 1
+persistence %, yield %, excess points 79.821 32.661 32.294
+first eligible per pair, including all its directions 212 87 66 1 1 0 0 0 0
+date 20191028 17 8 7 1 1 0 0 0 0 drop advantage 32.1970
+date 20191029 24 6 2 0 0 0 0 0 0 drop advantage 33.3973
+date 20191030 73 40 35 0 0 0 0 0 0 drop advantage 29.8729
+date 20191031 67 26 24 0 0 0 0 0 0 drop advantage 31.7992
+date 20191101 45 18 15 0 0 0 0 0 0 drop advantage 32.2000
+date 20191102 150 63 43 1 1 0 0 0 0 drop advantage 33.9241
+date 20191103 no direction
+date 20191104 21 10 9 0 0 0 0 0 0 drop advantage 31.8702
+date 20191105 67 24 21 0 0 0 0 0 0 drop advantage 32.4268
+date 20191106 57 21 16 0 0 0 0 0 0 drop advantage 32.7869
+date 20191108 no direction
+date 20191109 no direction
+date 20191110 13 2 2 0 0 0 0 0 0 drop advantage 32.7068
+date 20191111 11 5 4 0 0 0 0 0 0 drop advantage 32.2097
+date 20191112 no direction
+date omission range, points 29.8729 33.9241
+pair omission range, points 31.5985 32.8358
+decision passed
+
+minute including echoes
+windows / no direction 522 183 file pairs / dates 174 15
+decisions ('few', 122) ('linked', 166) ('no_axis', 7) ('rival', 179) ('several', 94) ('short', 1) ('span', 3)
+eligible / linked / continued / controls 572 166 119 1 2 0 0 0 0
+linked file pairs / dates 97 11 rotated fits 0 0
+early / covered 109 166
+gaps / linked gaps / triplets / time and sector controls 96 30 5 6 5 1 0
+persistence %, yield %, excess points 71.687 20.804 20.455
+first eligible per pair, including all its directions 220 65 46 1 1 0 0 0 0
+date 20191028 17 7 6 0 0 0 0 0 0 drop advantage 20.0000
+date 20191029 24 6 2 0 0 0 0 0 0 drop advantage 20.9854
+date 20191030 74 21 17 0 0 0 0 0 0 drop advantage 20.0803
+date 20191031 75 21 18 0 0 0 0 0 0 drop advantage 19.9195
+date 20191101 48 17 10 0 0 0 0 0 0 drop advantage 20.4198
+date 20191102 160 50 32 0 1 0 0 0 0 drop advantage 20.8738
+date 20191103 no direction
+date 20191104 22 8 7 0 0 0 0 0 0 drop advantage 20.0000
+date 20191105 71 20 16 1 1 0 0 0 0 drop advantage 20.3593
+date 20191106 57 13 9 0 0 0 0 0 0 drop advantage 20.9709
+date 20191108 no direction
+date 20191109 no direction
+date 20191110 13 1 1 0 0 0 0 0 0 drop advantage 20.7513
+date 20191111 11 2 1 0 0 0 0 0 0 drop advantage 20.6774
+date 20191112 no direction
+date omission range, points 19.9195 20.9854
+pair omission range, points 19.7880 20.8185
+decision passed

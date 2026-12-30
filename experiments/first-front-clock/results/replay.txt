@@ -1,0 +1,41 @@
+D28 A counts 0 0 0 verified fields 24
+D28 B counts 1 0 0 verified fields 68
+D28 C counts 0 0 0 verified fields 24
+D28 D counts 0 0 0 verified fields 24
+D15 A counts 5 0 1 verified fields 300
+D15 B counts 346 42 37 verified fields 27024
+D15 C counts 384 51 50 verified fields 28384
+D15 D counts 196 9 9 verified fields 13456
+J11 A counts 1 0 0 verified fields 68
+J11 B counts 177 27 33 verified fields 9668
+J11 C counts 307 39 34 verified fields 19180
+J11 D counts 218 9 9 verified fields 11968
+D29 A counts 1 0 1 verified fields 84
+D29 B counts 33 9 12 verified fields 2108
+D29 C counts 8 5 5 verified fields 472
+D29 D counts 46 3 3 verified fields 2512
+J01 A counts 0 0 0 verified fields 24
+J01 B counts 1 0 0 verified fields 76
+J01 C counts 0 0 0 verified fields 24
+J01 D counts 0 0 0 verified fields 24
+verified fields 115587
+D28 all issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 development
+D28 next-only issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 development
+D28 disjoint issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 development
+D28 isolated issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 development
+D15 all issues=931 center=102 left=34 right=32 same=74 constant=97 continuous_constant=97 development
+D15 next-only issues=931 center=15 left=14 right=4 same=17 constant=22 continuous_constant=22 development
+D15 disjoint issues=334 center=50 left=9 right=9 same=43 constant=55 continuous_constant=55 development
+D15 isolated issues=168 center=26 left=5 right=2 same=28 constant=24 continuous_constant=25 development
+J11 all issues=703 center=75 left=9 right=18 same=17 constant=76 continuous_constant=76 development
+J11 next-only issues=703 center=29 left=2 right=2 same=3 constant=32 continuous_constant=32 development
+J11 disjoint issues=393 center=45 left=3 right=11 same=14 constant=53 continuous_constant=54 development
+J11 isolated issues=310 center=39 left=1 right=6 same=13 constant=43 continuous_constant=43 development
+D29 all issues=88 center=17 left=3 right=3 same=10 constant=21 continuous_constant=21 fixed=7 online=6 mid=0
+D29 next-only issues=88 center=7 left=2 right=1 same=3 constant=10 continuous_constant=10 fixed=3 online=3 mid=0
+D29 disjoint issues=64 center=13 left=1 right=3 same=9 constant=19 continuous_constant=19 fixed=6 online=5 mid=0
+D29 isolated issues=38 center=7 left=0 right=0 same=4 constant=8 continuous_constant=8 fixed=2 online=1 mid=0
+J01 all issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 fixed=0 online=0 mid=0
+J01 next-only issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 fixed=0 online=0 mid=0
+J01 disjoint issues=1 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 fixed=0 online=0 mid=0
+J01 isolated issues=0 center=0 left=0 right=0 same=0 constant=0 continuous_constant=0 fixed=0 online=0 mid=0

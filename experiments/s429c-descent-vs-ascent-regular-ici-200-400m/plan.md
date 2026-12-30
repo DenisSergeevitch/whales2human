@@ -1,0 +1,22 @@
+    # Frozen Plan: Depth-matched [200, 400] m ascent vs. descent regular click pace (>0.50 s) in S429C
+
+    - **Dataset (reused):** `S429C` (`clall.txt` SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, `ListOfTagsUsed.txt` SHA-256 `4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6`, 118 listed tags across 7 regions; excludes 32 unlisted sonar-exposed tags). No separate license identified. Local analysis only.
+    - **Earlier looks on `S429C`:** T-2463, T-2465, T-2630, T-3524, T-3619–T-3630, T-4086–T-4090, T-4121–T-4125, T-4163–T-4167. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 3 (individual foraging click-segment dynamics with explicit depth & buzz-approach controls); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Following up `T-2463` with buzz-approach intervals (`<= 0.50 s`) strictly excluded, within deep `> 120 s` segments (`max_seg_z >= 450 m`) having `>= 10` intervals in `(0.50, 2.50] s` inside `[200, 400] m` during descent (`idx < idx_max_z`) and `>= 10` inside `[200, 400] m` during ascent (`idx > idx_max_z`), does `ln(med_ICI_ascent / med_ICI_descent)` differ systematically from zero?
+    - **Closest prior result & distinction:** Directly extends `T-2463`, `T-4089`, `T-4090`, and `T-4121`–`T-4122` by combining explicit depth matching and `> 0.50 s` buzz-approach exclusion, with every rule written verbatim before scoring.
+    - **Strongest competing explanation:** Residual depth difference within the 200–400 m band (`|dz| < 25 m` tested in `G1`) or different search vs. transit behavior during ascent.
+    - **Exact segment definition:** Listed tags from column 2 of `ListOfTagsUsed.txt`; finite `(time_s, depth_m)` from columns 2 & 4 of `clall.txt`, sorted ascending by `time_s`; split at gaps `> 120.0 s`; keep iff `>= 30` clicks, `t[-1] - t[0] >= 300.0 s`, and `max(z) >= 200.0 m` (or spec threshold).
+    - **Statistic:** Per-tag mean of `ln(med_ICI_ascent / med_ICI_descent)` over `(0.50, 2.50] s` intervals inside `[200, 400] m`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Segments `max_seg_z >= 450 m`, `[200, 400] m` window, `>= 10` intervals in `(0.50, 2.50] s` in both descent & ascent (`>= 3` segs/tag).
+- **`G1`**: Tighter depth match `|mean_z_asc - mean_z_des| < 25 m` (`>= 3` segs/tag).
+- **`G2`**: Recording-day clustering (`tag[:-1]`) on `P1` tag means.
+- **`G3`**: Deeper band `[300, 500] m` on `max_seg_z >= 550 m` (`>= 3` segs/tag).
+- **`G4`**: Require `>= 20` intervals in `(0.50, 2.50] s` in both descent & ascent (`>= 3` segs/tag).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`tag`, or `tag[:-1]` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612494` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

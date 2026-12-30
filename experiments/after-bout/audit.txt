@@ -1,0 +1,16 @@
+dates weeks directions actual paired possible 130 47 318 466 447 1908
+chronological totals 426 487
+earlier comparison 247 207
+prefix 32
+p 0.707197973452 0.913230602878 0.984451336554
+lead p 0.954709999570
+tilt 0 margins -29.468202 +15.209006 +59.728209 first tail bp 660 earlier control threshold 0.125256674
+tilt 1 margins -33.205840 +11.721929 +56.486525 first tail bp 739 earlier control threshold 0.129949352
+tilt -1 margins -25.730564 +18.696082 +62.969893 first tail bp 579 earlier control threshold 0.120343557
+2023 diagnostic
+dates weeks directions actual paired possible 54 23 131 215 225 786
+chronological totals 225 215
+earlier comparison 151 161
+prefix 13
+p 0.350730606807 0.571322031485 0.764736206350
+lead p 0.826939908073

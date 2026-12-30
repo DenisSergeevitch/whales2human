@@ -1,0 +1,40 @@
+Stop counts. Unit = both settings at the same buoy in both windows.
+variant            assigned    other     assigned wins      other wins
+primary             0/4       0/8      -                  -
+  assigned successes out of 3 after omitting 09=0  12=0  15=0  20=0
+shift_1             0/4       0/8      -                  -
+  assigned successes out of 3 after omitting 09=0  12=0  15=0  20=0
+shift_2             0/4       0/8      -                  -
+shift_3             0/4       0/8      -                  -
+direct              0/4       0/8      -                  -
+repeat              0/4       0/8      -                  -
+mean                0/4       0/8      -                  -
+last                0/4       0/8      -                  -
+cross_reference     0/4       0/8      -                  -
+side_x0.8           0/4       0/8      -                  -
+side_x1.2           0/4       0/8      -                  -
+speed_1420          0/4       0/8      -                  -
+speed_1430          0/4       0/8      -                  -
+zero_delay          0/4       0/8      -                  -
+ten_percent         0/4       0/8      -                  -
+no_check            0/4       0/8      -                  -
+
+Assigned links. ! = front failed. - = no observation.
+unit z   range_m  middle_m   high_m  reserve_m    angles(M,H,R) deg
+09B  2    20.09   25.944!   20.542!   25.867!    30.84  34.21  30.95
+09B  4    15.51    0.788    69.448!   67.916!     2.14  81.20 139.18
+12A  2    40.13    3.916!    3.399!   14.398!    17.16  15.10  35.15
+12A  4    42.14    2.363     1.966    56.600!     5.55   2.61  65.32
+15C  2    16.97    1.138    25.837!   25.066!     5.75  85.36  84.84
+15C  4    17.79   89.037!   91.404!   89.116!    42.89  44.01  43.63
+20B  2    65.49    4.079     8.781!   11.360!     7.02   4.44  26.08
+20B  4    63.22   46.297!   49.874!    5.521     41.32  85.46  10.77
+
+Last vs second changes a proposed front in 16/16 assigned and 29/32 other windows.
+strongest {'ineligible': 8} late on 0/4 stops
+high {'ineligible': 8} late on 0/4 stops
+low {'ineligible': 8} late on 0/4 stops
+09 C minus B northing (m): 45.036, 44.725
+12 C minus B northing (m): 41.724, 42.166
+15 C minus B northing (m): 36.907, 37.531
+20 C minus B northing (m): 28.731, 28.737

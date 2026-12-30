@@ -1,0 +1,14 @@
+S different bin assignments 2
+X different bin assignments 2
+row 4576 column 3, change -2.384185791015625e-07 neighbor 4577
+row 26719 column 3, change -4.76837158203125e-07 neighbor 26718
+A to B [4576] S and union flips vs AA 0 0
+A to B [26719] S and union flips vs AA 384 158
+A to B [4576, 26719] S and union flips vs AA 384 158
+B to A [4576] S and union flips vs AA 384 158
+B to A [26719] S and union flips vs AA 0 0
+B to A [4576, 26719] S and union flips vs AA 0 0
+S scale 16 training code differences 0
+S scale 1 training code differences 0
+X scale 16 training code differences 0
+X scale 1 training code differences 0

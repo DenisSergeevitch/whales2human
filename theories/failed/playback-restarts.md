@@ -118,3 +118,15 @@ For the [listener question](../current/listener-summary.md), the
 both stimuli in comparable pre-playback states within each group,
 balanced exemplar and bout length, recorded exposure and a control
 without the coda. Use new groups and fix that design before playback.
+
+## Does the match help forecast an omitted group?
+
+The [transfer audit](../../experiments/restart-transfer/README.md)
+([#5037](https://github.com/DenisSergeevitch/whales2human/pull/5037))
+used all 31 quiet Short or Regular bouts. Adding clan match to recent
+group activity raised mean squared error from .124349 to .162297,
+with higher error in all four groups. The stimulus type scored .084013
+with history, but lost its advantage when the group with five of six
+restarts was removed. The forecast failed on these reused groups.
+New groups need both stimuli in both prior states and independent
+recipient tracking to distinguish type, match and prior behavior.

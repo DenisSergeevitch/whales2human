@@ -1,0 +1,8 @@
+A: 698 and 1551 forecasts, 26 days, coefficients 0.493 0.275
+  companion   +19.5% (+4.3 to +34.8)
+  earlier     +12.5% (+5.4 to +19.1)
+  difference   +7.0% (-2.5 to +16.8)
+B: 698 and 1551 forecasts, 26 days, coefficients 0.447 0.249
+  companion   +15.5% (+1.6 to +28.6)
+  earlier     +11.0% (+4.1 to +18.0)
+  difference   +4.4% (-4.7 to +13.0)

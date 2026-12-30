@@ -46,6 +46,8 @@ The first row is a span, because the 4 open starts were tried both ways. The two
 
 On the 36 dives that T-1284 did not have, both lists give +9% (−31 to +59): too few to say anything alone.
 
+**Without the faults found since (29 December 2026, [#4990](https://github.com/DenisSergeevitch/whales2human/pull/4990)).** Still open. One clock is mended, the dives of `078c` after a break in its clock are left out, and so are two dives of `119a` beside a dive of `119b` whose clicks the table lacks. That leaves 95 dives, 50 with a companion clicking and 45 with it silent: +13% (−5 to +36), p .20, and −10% (−27 to +10), p .31. The second program gives +11% and −7%. The chance to find a start a quarter sooner falls from 58% to 44%. In two more dives the silence of the companion is not known, because it was on a deep dive after the end of its click list. Without them, a check chosen after the score, it is +7% (p .48) and −17% (−30 to 0, p .054), still open. The numbers above are those of the merged study. [Page](../../experiments/faults-since/README.md), [output](../../experiments/faults-since/output.txt).
+
 ## Limits
 
 - **The plan promised too much.** It gave an 84% chance to find a start a quarter sooner. With the split between the lists that we then saw, it is 58%, and a no could not be reached.

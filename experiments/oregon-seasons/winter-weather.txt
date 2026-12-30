@@ -1,0 +1,34 @@
+recordings, and percent of them with a whale
+band                  5 m/s or less to 10 m/s over 10 m/s no wind known
+season                                                                 
+winter 2017                 51  18%  103  15%      23  4%         6  0%
+summers 2016 and 2017       37  49%   38  53%       3  0%       126  1%
+winter 2022                 54  37%   74  27%      5  40%           0  
+summers 2021 and 2022       74  45%   56  34%       1  0%        36  3%
+winter 2023                 50  52%  102  25%      26  4%        4  75%
+summers 2022 and 2023       86  24%   82  12%       1  0%         6  0%
+
+trains that were laid in, and percent of them found
+band                  5 m/s or less to 10 m/s over 10 m/s no wind known
+season                                                                 
+winter 2017                 64  56%  112  56%     16  50%           0  
+summers 2016 and 2017       24  71%    8  75%         0        160  53%
+winter 2022                 72  64%  120  52%         0             0  
+summers 2021 and 2022       72  44%   72  54%         0         48  60%
+winter 2023                 56  73%   96  42%     40  18%           0  
+summers 2022 and 2023       88  62%   96  43%       8  0%           0  
+
+how loud is the sea itself, and does the instrument hear better with its age? The floor at 3 to 8 kHz, dB of a count, median
+band                   5 m/s or less  to 10 m/s  over 10 m/s  no wind known
+season                                                                     
+winter 2017                     42.7       53.4         58.7           47.8
+summers 2016 and 2017           43.1       50.8         56.2           47.8
+winter 2022                     43.4       53.0         61.5            NaN
+summers 2021 and 2022           44.7       52.6         56.7           44.4
+winter 2023                     46.3       54.8         59.4           50.0
+summers 2022 and 2023           43.0       53.0         57.1           42.9
+
+in points, the recordings of both seasons weighted to the same winds (the winds of both together):
+summers 2016 and 2017 less winter 2017: +31.3, not weighted +34.6
+summers 2021 and 2022 less winter 2022: +6.2, not weighted +8.1
+summers 2022 and 2023 less winter 2023: -17.6, not weighted -10.9

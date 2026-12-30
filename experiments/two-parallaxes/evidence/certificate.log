@@ -1,0 +1,44 @@
+9 parent B24 AB BA 26.470735@705 238.698775@384
+9 parent B48 AB BA 34.101713@705 233.509413@384
+9 parent P AB BA 40.671646@705 232.444578@384
+  minimum 26.470735 Dcrit 36.628952
+  legacy 0/25 39.007273 14.347409
+9 simple B24 AB BA 34.781350@705 245.884730@384
+9 simple B48 AB BA 43.499994@705 240.158689@384
+9 simple P AB BA 50.899441@705 238.979903@384
+  minimum 34.781350 Dcrit 45.054197
+9 project B24 AB BA 35.246479@705 246.330488@384
+9 project B48 AB BA 43.923440@705 240.550773@384
+9 project P AB BA 51.471636@705 239.401896@384
+  minimum 35.246479 Dcrit 45.525741
+9 enlarged parent primary 27 19.287272 181.700680 extremes B48 B48 B24
+9 enlarged parent all 294 14.807529 181.700680 extremes L48 L48 L24
+9 enlarged parent rival 343 14.807529 181.700680 extremes L48 L48 L24
+9 enlarged simple primary 27 27.228974 181.700680 extremes B48 B48 B24
+9 enlarged simple all 294 22.249747 181.700680 extremes L48 L48 L24
+9 enlarged simple rival 343 22.249747 181.700680 extremes L48 L48 L24
+9 enlarged project primary 27 27.627616 181.700680 extremes B48 B48 B24
+9 enlarged project all 294 22.592321 181.700680 extremes L48 L48 L24
+9 enlarged project rival 343 22.592321 181.700680 extremes L48 L48 L24
+18 parent B24 AB BA 15.229470@384 204.531175@705
+18 parent B48 AB BA 17.389313@384 202.197349@705
+18 parent P AB BA 15.932437@384 205.999219@705
+  minimum 15.229470 Dcrit 25.232635
+  legacy 0/25 26.579387 1.919523
+18 simple B24 AB BA 23.470259@384 210.953086@705
+18 simple B48 AB BA 25.894049@384 208.306701@705
+18 simple P AB BA 24.331294@384 212.618524@705
+  minimum 23.470259 Dcrit 33.587090
+18 project B24 AB BA 24.195376@384 211.426327@705
+18 project B48 AB BA 26.652109@384 208.782979@705
+18 project P AB BA 25.089266@384 213.113418@705
+  minimum 24.195376 Dcrit 34.322209
+18 enlarged parent primary 27 9.666042 152.417091 extremes P B24 P
+18 enlarged parent all 150 8.982885 152.417091 extremes P L24 P
+18 enlarged parent rival 150 8.982885 152.417091 extremes P L24 P
+18 enlarged simple primary 27 17.722563 152.417091 extremes P B24 P
+18 enlarged simple all 150 16.944573 152.417091 extremes P L24 P
+18 enlarged simple rival 150 16.944573 152.417091 extremes P L24 P
+18 enlarged project primary 27 18.434499 152.417091 extremes P B24 P
+18 enlarged project all 150 17.639733 152.417091 extremes P L24 P
+18 enlarged project rival 150 17.639733 152.417091 extremes P L24 P

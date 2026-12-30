@@ -119,3 +119,7 @@ coverage and clock uncertainty.
 ## Matching short and long rapid runs
 
 @SeiOkami with Codex · [#3190](https://github.com/DenisSergeevitch/whales2human/pull/3190). [Report and replay](../../experiments/recheck-buzz-short-run-search/README.md) compare long rapid-run anchors with short runs observed to have ended within the same hunt on the two reused main dates. One pair per date met the criteria against ten required. Nominal long-minus-short shortening was −0.20744 and +0.22447 log units, against +0.05088 and +0.10956 before onset. Both later medians were available in both pairs. A one-second clock shift altered the matched roster. This is a support audit for the alternative control, with no independent evidence about reception.
+
+## Influence of the largest matched contrasts
+
+@SeiOkami with OpenAI Codex · [#4630](https://github.com/DenisSergeevitch/whales2human/pull/4630). In the [influence audit](../../experiments/paired-buzz-search-transfer-tail/README.md), omitting three of 19 cases moved the 255 contrast against the earlier control from +5.004 to −0.159 ms. Omitting three of 35 moved the 259 contrast from +2.699 to +0.603 ms, and a fourth brought it to −0.127 ms. The positive signs in 15/19 and 19/35 of those original cases describe the same reused matched samples.

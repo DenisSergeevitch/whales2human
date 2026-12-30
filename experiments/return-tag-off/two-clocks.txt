@@ -1,0 +1,53 @@
+aligned missing [] new or different []
+S01 / S19A / unique onset links / same four flags 100 100 100 100
+(3133, 3134, 3136) age / span / lead / lag / early / near 0.8973 0.2203634 0.7107833 2.8562 True False
+eligible, at A5, 500 ms, both 139 24 24 20
+group n early movable informative history adjusted gain shuffle tail decimal minimum
+REC 100 34 45 45 +0.2048028 +0.1850972 +0.0197056 +0.0074575 626/145775 (0.0042943) 2/5831
+Bout 100 34 24 22 +0.2048028 +0.1850972 +0.0197056 +0.0076275 6/1225 (0.0048980) 3/1225
+rotation 100 34 24 22 +0.2048028 +0.1850972 +0.0197056 +0.0076275 3/70 (0.0428571) 3/140
+p00 p01 p10 p11 and elapsed cutoff 12/17 3/7 21/71 2/13 0.8857802
+test n, tempo wins, H / tempo / progress / down / elapsed, progress minus tempo
+82 7 0.1208537 0.1492991 0.1105430 0.0925967 0.0963293 -82357633/2125022900
+33 7 0.1120835 0.1649688 0.0791981 0.0912130 0.0806022 -370103/4315025
+split missing [] new or different [(3133, 3134, 3136)]
+S01 / S19A / unique onset links / same four flags 100 100 100 100
+(3133, 3134, 3136) age / span / lead / lag / early / near 0.249324 0.2203634 0.0628073 3.504176 False False
+eligible, at A5, 500 ms, both 139 24 24 20
+group n early movable informative history adjusted gain shuffle tail decimal minimum
+REC 100 33 45 45 +0.1885689 +0.1779270 +0.0106418 -0.0016063 626/145775 (0.0042943) 2/5831
+Bout 100 33 24 22 +0.1885689 +0.1779270 +0.0106418 -0.0014363 6/1225 (0.0048980) 3/1225
+rotation 100 33 24 22 +0.1885689 +0.1779270 +0.0106418 -0.0014363 3/70 (0.0428571) 3/140
+p00 p01 p10 p11 and elapsed cutoff 12/17 3/7 20/71 2/13 0.8857802
+test n, tempo wins, H / tempo / progress / down / elapsed, progress minus tempo
+82 7 0.1166468 0.1444368 0.1070293 0.0902861 0.0934388 -158983631/4250045800
+33 7 0.1084024 0.1601653 0.0766395 0.0892947 0.0780266 -432499/5178030
+gain change vs S01, from 106a / all other dates -1/125 -1499/1409100
+omit missing [(3133, 3134, 3136)] new or different []
+eligible, at A5, 500 ms, both 138 24 24 20
+group n early movable informative history adjusted gain shuffle tail decimal minimum
+REC 99 33 45 45 +0.1874116 +0.1760262 +0.0113855 -0.0008627 626/145775 (0.0042943) 2/5831
+Bout 99 33 24 22 +0.1874116 +0.1760262 +0.0113855 -0.0006926 6/1225 (0.0048980) 3/1225
+rotation 99 33 24 22 +0.1874116 +0.1760262 +0.0113855 -0.0006926 3/70 (0.0428571) 3/140
+p00 p01 p10 p11 and elapsed cutoff 12/17 3/7 2/7 2/13 0.8912604
+test n, tempo wins, H / tempo / progress / down / elapsed, progress minus tempo
+82 7 0.1178215 0.1457988 0.1080060 0.0909190 0.0942374 -205661/5441800
+33 7 0.1094288 0.1615124 0.0773452 0.0898175 0.0787372 -19531/232050
+gain change vs S01, from 106a / all other dates -353/46750 -57821/75152000
+clock fraction from split to aligned, breakpoints and probes 18 35
+varying (3131, 3132, 3133) close [False, True]
+ close 111887/3239880 18841/462840
+ close 26401/647976 4343/92568
+ close 27879/431984 689/9744
+ close 262781/2159920 43597/341040
+ close 952177/6479760 34213/223440
+ close 5159/22040 40967/170520
+varying (3133, 3134, 3136) flags [(True, False, True, False), (True, False, True, True)]
+varying (3133, 3134, 3136) close [False, True]
+ close 111887/3239880 18841/462840
+ close 26401/647976 4343/92568
+ close 27879/431984 689/9744
+ close 262781/2159920 43597/341040
+ close 952177/6479760 34213/223440
+ close 5159/22040 40967/170520
+first early at 63022/80997 = 0.7780782004271763

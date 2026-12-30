@@ -1,0 +1,18 @@
+# Inner members of the public GRIIDC zips, checked 28 December 2026.
+# GRIIDC packs each zip anew, so the wrapper digest changes between downloads.
+# Compare these members. Source files stay outside the repository.
+f19a98b3b129952471b9ac58ae88d326834e1a8ff19d9174f1fa70f56d1a50a3  R4.x261.233.0001-ReadMe.txt
+68946d094a91bf199f56f2c3dbde0229b066ea492d8f8b1dc70b8303bb66f4d4  R4.x261.233.0001-file-manifest.txt
+a7f0b9a9551bec646b00f4d29ab012e50e3c7d8742a876c804b705aac0d08654  R4.x261.233.0001.hashes.txt
+fefb21e6060dcc86920b7b5cd350f6aef81281016d4a0e3573b5f6f474f5b387  R4.x261.233.0002-ReadMe.txt
+663aad026c90eb08207dc0ba27a09b6e23eb4d10cac40f96c88bb462fd8d663e  R4.x261.233.0002-file-manifest.txt
+46917a14433bdecae960a73b1b8e3d47844c3ccd6c0a128d48c7238b066e37a0  R4.x261.233.0002.hashes.txt
+76d7b8159e9832ae206720594e3af3629f901367fbc0517b6c8df7b12dd79782  LADC-GEMM Observation Data (GMT).xlsx
+657a26c26c7f729410233df6f3841f9c3715557fdeda1bc04e44ea3974e880fe  LADC-GEMM Observation Data_2017.xlsx
+4a859e633c74e304fc798079284bea02bacadc61aefcca2fb694af50aaa17efe  Ethogram codes.pdf
+# Earlier wrapper digests from the first download of this intake, kept for the record.
+# A later download of the same URLs gave different wrappers and the same members.
+# a7d521302c818f3fd8ddbb8161e76fbfc7681b545f09408506210670797011b5  R4.x261.233.0001.zip
+# e88a7b29f069b47d82272c648e3b04d9977b91c0c175ae5fc9c74ef70a6616a5  R4.x261.233.0002.zip
+# 9f6dd7584a96a6b673f194a8f0d42023787fc43a8dcd76d3112bb93dd2304453  R4.x261.231.0001.zip
+# b2a5d733140699f1195c7c5feab3c06435aa3c04cb28527e3daac14ece325cad  R4.x261.231.0002.zip

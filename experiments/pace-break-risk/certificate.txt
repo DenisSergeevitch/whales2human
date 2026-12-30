@@ -1,0 +1,6 @@
+population 1848 recovery {'unknown': 170, 'present_numeric': 1156, 'present_blank': 518, 'next2_pace': 4} events 912 unknown 170
+population 1848 unknown 170 switches 69 dimension 240
+certificate 0.9 -0.4258083 1.0513e-06
+DIRECT_CHECKS 0.9 102 passed
+certificate 1.0 0.6027296 1.0489e-06
+DIRECT_CHECKS 1.0 102 passed

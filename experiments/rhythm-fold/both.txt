@@ -1,0 +1,6 @@
+components 2268 max size 10
+cutoff 108.10409483 FP 52
+W2 forward-only reverse-only both neither 0 0 1681 2319
+both by mode 598 259 210 614
+P5 forward-only reverse-only both neither 0 0 1578 2422
+both by mode 572 247 178 581

@@ -1,0 +1,113 @@
+49 E B 0 error -1199 pass True recovered False centered True
+49 E B 1 error 623 pass True recovered False centered True
+49 E B 2 error -1298 pass False recovered False centered False
+Verified channel 3: 536 triplets, 43 complete comparisons in 67
+
+additional unique 136 nonpositive scales 0
+(recovered, trigger, centered, within 2 ms, 4 ms, 5 ms, n) on passes then failures
+all                (123, 124, 129, 123, 125, 127, 129) (2, 2, 2, 5, 5, 7, 7) D +0.667774
+lander one         (62, 63, 65, 62, 63, 64, 65) (1, 1, 1, 2, 2, 3, 3) D +0.620513
+lander two         (61, 61, 64, 61, 62, 63, 64) (1, 1, 1, 3, 3, 4, 4) D +0.703125
+E                  (53, 53, 58, 52, 54, 56, 58) (1, 1, 1, 4, 4, 6, 6) D +0.747126
+D                  (70, 71, 71, 71, 71, 71, 71) (1, 1, 1, 1, 1, 1, 1) D -0.014085
+first path         (67, 67, 67, 67, 67, 67, 67) (1, 1, 1, 1, 1, 1, 1) D +0.000000
+second path        (56, 57, 62, 56, 58, 60, 62) (1, 1, 1, 4, 4, 6, 6) D +0.736559
+E second           (21, 21, 26, 20, 22, 24, 26) (1, 1, 1, 4, 4, 6, 6) D +0.641026
+middle             (39, 40, 41, 39, 41, 41, 41) (1, 1, 1, 3, 3, 3, 3) D +0.617886
+end                (84, 84, 88, 84, 84, 86, 88) (1, 1, 1, 2, 2, 4, 4) D +0.704545
+all paired dates 2 equal-date mean D 20807/34580 +0.601706
+E second paired dates 2 equal-date mean D 61/120 +0.508333
+20191102           (87, 88, 91, 87, 89, 91, 91) (1, 1, 1, 3, 3, 5, 5) D +0.756044
+omit 20191102 paired dates 1 mean D +0.447368
+20191111           (36, 36, 38, 36, 36, 36, 38) (1, 1, 1, 2, 2, 2, 2) D +0.447368
+omit 20191111 paired dates 1 mean D +0.756044
+shifted eligible, triggered, on a retained flank, surviving mask: (136, 19, 0, 19)
+alias eligible, triggered, on a retained flank, surviving mask: (136, 45, 32, 13)
+primary with flank mask, triggers, hits: (126, 125)
+all in reach       (123, 124, 125, 123, 125, 125, 125) (2, 2, 2, 5, 5, 5, 5) D +0.584000
+all outside        (0, 0, 4, 0, 0, 2, 4) (0, 0, 0, 0, 0, 2, 2) D +0.000000
+all dates with both in reach 20191102 20191111
+E second in reach  (21, 21, 22, 20, 22, 22, 22) (1, 1, 1, 4, 4, 4, 4) D +0.704545
+E second outside   (0, 0, 4, 0, 0, 2, 4) (0, 0, 0, 0, 0, 2, 2) D +0.000000
+E second dates with both in reach 20191102 20191111
+
+Combined panel
+
+unique 1434 nonpositive scales 0
+(recovered, trigger, centered, within 2 ms, 4 ms, 5 ms, n) on passes then failures
+all                (1261, 1323, 1395, 1232, 1320, 1345, 1405) (4, 9, 7, 16, 22, 25, 29) D +0.759578
+lander one         (632, 661, 697, 614, 658, 671, 702) (1, 2, 2, 10, 13, 14, 15) D +0.833618
+lander two         (629, 662, 698, 618, 662, 674, 703) (3, 7, 5, 6, 9, 11, 14) D +0.680451
+E                  (541, 600, 670, 511, 597, 620, 680) (3, 8, 6, 15, 21, 24, 28) D +0.688445
+D                  (720, 723, 725, 721, 723, 725, 725) (1, 1, 1, 1, 1, 1, 1) D -0.006897
+first path         (703, 705, 707, 701, 705, 707, 707) (1, 1, 1, 1, 1, 1, 1) D -0.005658
+second path        (558, 618, 688, 531, 615, 638, 698) (3, 8, 6, 15, 21, 24, 28) D +0.692284
+E second           (191, 250, 320, 163, 247, 270, 330) (3, 8, 6, 15, 21, 24, 28) D +0.471645
+middle             (428, 444, 451, 420, 442, 444, 454) (2, 3, 3, 8, 10, 10, 10) D +0.742731
+end                (833, 879, 944, 812, 878, 901, 951) (2, 6, 4, 8, 12, 15, 19) D +0.770657
+all paired dates 4 equal-date mean D 32527667/43406012 +0.749382
+E second paired dates 4 equal-date mean D 5642799/13293280 +0.424485
+20191028           (24, 24, 24, 24, 24, 24, 24) (0, 0, 0, 0, 0, 0, 0) D undefined
+omit 20191028 paired dates 4 mean D +0.749382
+20191101           (614, 643, 673, 605, 643, 653, 678) (2, 3, 3, 11, 15, 15, 16) D +0.780605
+omit 20191101 paired dates 3 mean D +0.738974
+20191102           (303, 316, 332, 295, 319, 323, 332) (1, 2, 1, 3, 3, 5, 6) D +0.745984
+omit 20191102 paired dates 3 mean D +0.750514
+20191105           (231, 247, 262, 222, 245, 249, 267) (0, 2, 0, 0, 1, 1, 3) D +0.865169
+omit 20191105 paired dates 3 mean D +0.710786
+20191111           (89, 93, 104, 86, 89, 96, 104) (1, 2, 3, 2, 3, 4, 4) D +0.605769
+omit 20191111 paired dates 3 mean D +0.797252
+shifted eligible, triggered, on a retained flank, surviving mask: (1434, 142, 0, 142)
+alias eligible, triggered, on a retained flank, surviving mask: (1434, 383, 264, 116)
+primary with flank mask, triggers, hits: (1332, 1265)
+all in reach       (1261, 1294, 1312, 1232, 1320, 1320, 1320) (4, 5, 6, 16, 22, 22, 22) D +0.773485
+all outside        (0, 29, 83, 0, 0, 25, 85) (0, 4, 1, 0, 0, 3, 7) D +0.000000
+all dates with both in reach 20191101 20191102 20191105 20191111
+E second in reach  (191, 222, 239, 163, 247, 247, 247) (3, 4, 5, 15, 21, 21, 21) D +0.630422
+E second outside   (0, 28, 81, 0, 0, 23, 83) (0, 4, 1, 0, 0, 3, 7) D +0.000000
+E second dates with both in reach 20191101 20191102 20191105 20191111
+
+all occurrences 1608 nonpositive scales 0
+(recovered, trigger, centered, within 2 ms, 4 ms, 5 ms, n) on passes then failures
+all                (1424, 1489, 1564, 1391, 1487, 1513, 1575) (4, 10, 9, 17, 23, 27, 33) D +0.782915
+lander one         (714, 744, 783, 693, 741, 755, 788) (1, 2, 2, 11, 14, 15, 16) D +0.843591
+lander two         (710, 745, 781, 698, 746, 758, 787) (3, 8, 7, 6, 9, 12, 17) D +0.725690
+E                  (626, 688, 761, 592, 686, 710, 772) (3, 9, 8, 16, 22, 26, 32) D +0.717131
+D                  (798, 801, 803, 799, 801, 803, 803) (1, 1, 1, 1, 1, 1, 1) D -0.006227
+first path         (799, 801, 803, 795, 801, 803, 803) (1, 1, 1, 1, 1, 1, 1) D -0.004981
+second path        (625, 688, 761, 596, 686, 710, 772) (3, 9, 8, 16, 22, 26, 32) D +0.715835
+E second           (224, 286, 359, 194, 284, 308, 370) (3, 9, 8, 16, 22, 26, 32) D +0.511655
+middle             (495, 513, 521, 490, 512, 514, 525) (2, 4, 4, 8, 10, 10, 11) D +0.761039
+end                (929, 976, 1043, 901, 975, 999, 1050) (2, 6, 5, 9, 13, 17, 22) D +0.793853
+all paired dates 4 equal-date mean D 800549/1029420 +0.777670
+E second paired dates 4 equal-date mean D 463321/1004640 +0.461181
+20191028           (24, 24, 24, 24, 24, 24, 24) (0, 0, 0, 0, 0, 0, 0) D undefined
+omit 20191028 paired dates 4 mean D +0.777670
+20191101           (707, 738, 769, 698, 738, 749, 774) (2, 3, 4, 12, 16, 17, 18) D +0.802326
+omit 20191101 paired dates 3 mean D +0.769451
+20191102           (348, 361, 378, 339, 365, 369, 378) (1, 2, 1, 3, 3, 5, 6) D +0.753968
+omit 20191102 paired dates 3 mean D +0.785571
+20191105           (248, 265, 279, 236, 263, 267, 285) (0, 2, 0, 0, 1, 1, 3) D +0.870175
+omit 20191105 paired dates 3 mean D +0.746835
+20191111           (97, 101, 114, 94, 97, 104, 114) (1, 3, 4, 2, 3, 4, 6) D +0.684211
+omit 20191111 paired dates 3 mean D +0.808823
+shifted eligible, triggered, on a retained flank, surviving mask: (1608, 162, 0, 162)
+alias eligible, triggered, on a retained flank, surviving mask: (1608, 424, 294, 127)
+primary with flank mask, triggers, hits: (1499, 1428)
+all in reach       (1424, 1459, 1478, 1391, 1487, 1487, 1487) (4, 5, 6, 17, 23, 23, 23) D +0.783720
+all outside        (0, 30, 86, 0, 0, 26, 88) (0, 5, 3, 0, 0, 4, 10) D +0.000000
+all dates with both in reach 20191101 20191102 20191105 20191111
+E second in reach  (224, 257, 275, 194, 284, 284, 284) (3, 4, 5, 16, 22, 22, 22) D +0.652369
+E second outside   (0, 29, 84, 0, 0, 24, 86) (0, 5, 3, 0, 0, 4, 10) D +0.000000
+E second dates with both in reach 20191101 20191102 20191105 20191111
+
+Affine-map tests including exact aliases: 5292
+Reconstructed pass hits / misses, fail hits / misses: 1261 144 4 25
+Centered hits, shifted, alias, retained flank, masked alias, masked correct: 1395 7 142 383 264 116 1265
+n / in reach / recovered / centered / centered outside reach, pass then fail
+20191028 (24, 24, 24, 24, 0) (0, 0, 0, 0, 0)
+20191101 (678, 643, 614, 673, 34) (16, 15, 2, 3, 0)
+20191102 (332, 319, 303, 332, 13) (6, 3, 1, 1, 0)
+20191105 (267, 245, 231, 262, 21) (3, 1, 0, 0, 0)
+20191111 (104, 89, 89, 104, 15) (4, 3, 1, 3, 1)
+Dates 4 mean gap 0.749382

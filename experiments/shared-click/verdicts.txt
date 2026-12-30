@@ -1,0 +1,158 @@
+T-747 pair_voice.py
+  whole   two voices +0.1458
+  first   inconclusive +0.1479
+  second  two voices +0.1437
+  drop    inconclusive +0.1458
+  wearer  two voices +0.1479
+  apart   9 of 20 differ: {'inconclusive': 9, 'two voices': 11} +0.1437 to +0.1479 
+  one     10 of 20 differ: {'inconclusive': 10, 'two voices': 10} +0.1437 to +0.1458 
+  nudge   6 of 20 differ: {'two voices': 14, 'inconclusive': 5, 'mixed': 1} +0.1417 to +0.1521 
+  clicks  5 of 20 differ: {'inconclusive': 5, 'two voices': 15} +0.1417 to +0.15 
+  rows    4 of 20 differ: {'two voices': 16, 'inconclusive': 4} +0.1458 to +0.1521 
+
+T-284 count_order.py
+  whole   failed -0.02271
+  first   failed -0.03696
+  second  inconclusive +0.00748
+  drop    failed -0.02224
+  wearer  failed -0.02271
+  apart   0 of 20 differ: {'failed': 20} -0.02271 to -0.02271 
+  one     0 of 20 differ: {'failed': 20} -0.02271 to -0.02271 
+  clicks  5 of 20 differ: {'failed': 15, 'inconclusive': 5} -0.04807 to +0.04125 
+  rows    0 of 20 differ: {'failed': 20} -0.0327 to -0.01008 
+
+#1086 returning_partner.py
+  whole   retired +3.162
+  first   retired +2.413
+  second  retired +3.257
+  drop    useful +12.33
+  wearer  retired +1.032
+  apart   0 of 20 differ: {'retired': 20} +3.257 to +3.257 
+  one     0 of 20 differ: {'retired': 20} +3.257 to +3.257 
+  clicks  0 of 20 differ: {'retired': 20} -4.706 to +4.239 
+  rows    11 of 20 differ: {'useful': 2, 'inconclusive': 9, 'retired': 9} -5.469 to +8.122 
+
+T-770 repeat_transfer.py
+  whole   fails +0.03095
+  first   passes +0.01601
+  second  fails +0.01743
+  drop    passes +0.04322
+  wearer  passes +0.01618
+  apart   0 of 20 differ: {'fails': 20} +0.03095 to +0.03095 
+  one     0 of 20 differ: {'fails': 20} +0.03095 to +0.03095 
+  clicks  14 of 20 differ: {'passes': 14, 'fails': 6} -0.01036 to +0.06517 
+  rows    4 of 20 differ: {'fails': 16, 'passes': 4} -0.03984 to +0.04563 
+
+T-1278 listener-power.py
+  whole   2 blind, 4 of 4 see .5 +2
+  first   0 blind, 4 of 4 see .5 +0
+  second  0 blind, 3 of 4 see .5 +0
+  drop    2 blind, 4 of 4 see .5 +2
+  wearer  0 blind, 4 of 4 see .5 +0
+  apart   18 of 20 differ: {'1 blind, 4 of 4 see .5': 11, '0 blind, 4 of 4 see .5': 7, '2 blind, 4 of 4 see .5': 2} +0 to +2 
+  one     20 of 20 differ: {'0 blind, 4 of 4 see .5': 13, '1 blind, 4 of 4 see .5': 7} +0 to +1 
+  nudge   12 of 20 differ: {'0 blind, 4 of 4 see .5': 5, '1 blind, 4 of 4 see .5': 7, '2 blind, 4 of 4 see .5': 8} +0 to +2 
+  clicks  19 of 20 differ: {'0 blind, 4 of 4 see .5': 9, '0 blind, 3 of 4 see .5': 4, '1 blind, 3 of 4 see .5': 4, '1 blind, 4 of 4 see .5': 2, '2 blind, 4 of 4 see .5': 1} +0 to +2 
+  rows    20 of 20 differ: {'0 blind, 3 of 4 see .5': 7, '0 blind, 4 of 4 see .5': 1, '1 blind, 4 of 4 see .5': 4, '1 blind, 3 of 4 see .5': 6, '2 blind, 3 of 4 see .5': 2} +0 to +2 
+
+T-1028 half-second/score.py
+  whole   inconclusive +0.0125
+  first   inconclusive +0.01163
+  second  inconclusive +0.01211
+  drop    retired -0.01144
+  wearer  inconclusive +0.01122
+  apart   0 of 20 differ: {'inconclusive': 20} +0.009467 to +0.01322 
+  one     0 of 20 differ: {'inconclusive': 20} +0.009466 to +0.01324 
+  clicks  0 of 20 differ: {'inconclusive': 20} +0.01047 to +0.01717 
+  rows    5 of 20 differ: {'retired': 5, 'inconclusive': 15} -0.01988 to +0.01727 
+
+T-39 bend.py
+  whole   inconclusive +0.03104
+  first   retired -0.01904
+  second  inconclusive +0.01095
+  drop    inconclusive +0.04068
+  wearer  inconclusive +0.004278
+  apart   17 of 20 differ: {'retired': 17, 'inconclusive': 3} -0.03648 to +0.0482 
+  one     17 of 20 differ: {'retired': 17, 'inconclusive': 3} -0.06791 to +0.05881 
+  nudge   0 of 20 differ: {'inconclusive': 20} +0.02253 to +0.06063 
+  clicks  3 of 20 differ: {'inconclusive': 17, 'retired': 3} -0.02135 to +0.1036 
+  rows    7 of 20 differ: {'retired': 7, 'inconclusive': 13} -0.07169 to +0.09279 
+
+T-271 partner_shape_release.py
+  whole   failed -0.02901
+  first   failed -0.02927
+  second  inconclusive +0.00447
+  drop    failed -0.02952
+  wearer  failed -0.0305
+  apart   0 of 20 differ: {'failed': 20} -0.03312 to -0.02194 
+  one     0 of 20 differ: {'failed': 20} -0.03611 to -0.02051 
+  clicks  9 of 20 differ: {'failed': 11, 'inconclusive': 9} -0.05712 to +0.03063 
+  rows    5 of 20 differ: {'inconclusive': 5, 'failed': 15} -0.04607 to +0.04569 
+
+T-310 reciprocity.py
+  whole   inconclusive, failed, inconclusive +3.086
+  first   inconclusive, failed, inconclusive +5.632
+  second  inconclusive, failed, inconclusive +6.912
+  drop    inconclusive, inconclusive, failed +3.526
+  wearer  inconclusive, failed, inconclusive +5.632
+  apart   4 of 20 differ: {'inconclusive, failed, inconclusive': 16, 'failed, failed, inconclusive': 3, 'inconclusive, inconclusive, inconclusive': 1} -0.2616 to +5.569 
+  one     3 of 20 differ: {'inconclusive, failed, inconclusive': 17, 'inconclusive, inconclusive, inconclusive': 3} +0.2869 to +6.613 
+  nudge   0 of 20 differ: {'inconclusive, failed, inconclusive': 20} +0.9547 to +4.44 
+  clicks  8 of 20 differ: {'inconclusive, failed, inconclusive': 12, 'inconclusive, inconclusive, inconclusive': 7, 'inconclusive, inconclusive, failed': 1} +0.8022 to +6.53 
+  rows    16 of 20 differ: {'inconclusive, inconclusive, inconclusive': 12, 'inconclusive, failed, inconclusive': 4, 'failed, inconclusive, inconclusive': 2, 'inconclusive, inconclusive, failed': 2} -1.841 to +6.82 
+
+T-319 interference.py
+  whole   inconclusive +1.636
+  first   inconclusive +4.027
+  second  inconclusive +4.068
+  drop    inconclusive +4.066
+  wearer  inconclusive +4.01
+  apart   0 of 20 differ: {'inconclusive': 20} +1.176 to +1.722 
+  one     0 of 20 differ: {'inconclusive': 20} +1.494 to +3.269 
+  clicks  4 of 20 differ: {'inconclusive': 16, 'failed': 4} -0.5032 to +1.613 
+  rows    18 of 20 differ: {'failed': 18, 'inconclusive': 2} -3.538 to +0.2867 
+  shortfall past both limits of the plan: {'first': 1, 'second': 1, 'drop': 1, 'wearer': 1, 'one': 9}
+
+T-451 click_avoid.py
+  whole   inconclusive +0.032
+  first   inconclusive +0.1
+  second  inconclusive +0.0078
+  drop    inconclusive +0.0015
+  wearer  inconclusive +0.0331
+  apart   0 of 20 differ: {'inconclusive': 20} +0.0013 to +0.1111 
+  one     0 of 20 differ: {'inconclusive': 20} +0.001 to +0.0827 
+  clicks  0 of 20 differ: {'inconclusive': 20} +0.0122 to +0.3076 
+  rows    0 of 20 differ: {'inconclusive': 20} +0.0833 to +0.731 
+
+T-631 calling_listener.py
+  whole   inconclusive +0.1811
+  first   inconclusive +0.1172
+  second  inconclusive +0.5017
+  drop    inconclusive +0.843
+  apart   4 of 20 differ: {'retired': 4, 'inconclusive': 16} -0.02712 to +0.3188 
+  one     2 of 20 differ: {'inconclusive': 18, 'retired': 2} -0.03044 to +0.3172 
+  nudge   0 of 20 differ: {'inconclusive': 20} +0.05028 to +0.2236 
+  clicks  6 of 20 differ: {'inconclusive': 14, 'retired': 6} -1.276 to +1.439 
+  rows    15 of 20 differ: {'retired': 15, 'inconclusive': 5} -3.13 to +1.312 
+
+T-3277 tag-position-voice/score.py
+  whole   undecided +20
+  first   undecided +23
+  second  undecided +18
+  drop    undecided +20
+  apart   1 of 20 differ: {'undecided': 19, 'settled': 1} +15 to +30 
+  one     0 of 20 differ: {'undecided': 20} +17 to +23 
+  nudge   1 of 20 differ: {'undecided': 19, 'settled': 1} +14 to +30 
+  clicks  0 of 20 differ: {'undecided': 20} +14 to +24 
+  rows    0 of 20 differ: {'undecided': 20} +12 to +19 
+
+#4365 coda-clock-transfer/run.py
+  whole   pass +5.256
+  first   pass +5.424
+  second  pass +5.285
+  drop    stops 
+  apart   1 of 20 differ: {'pass': 19, 'retire': 1} +5.234 to +427.1 
+  one     0 of 20 differ: {'pass': 20} +5.108 to +5.612 
+  nudge   1 of 20 differ: {'pass': 19, 'retire': 1} +4.824 to +3.036e+05 
+  clicks  0 of 20 differ: {'pass': 20} +4.719 to +5.508 
+  rows    0 of 0 differ: {}  20 stop

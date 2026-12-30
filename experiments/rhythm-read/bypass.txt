@@ -1,0 +1,42 @@
+gate and floor 9.53699493 3.92338523
+Direct control labels bg sham either 0 0 0 upper 0.025478 True
+family case policy | label +only -only both neither | correct same | wrong
+W2 zero Guard 39 33 2233 1695 39 33 2233 1695 0
+W2 zero Direct 206 209 2882 703 206 209 2882 703 0
+W2 random Guard 21 32 2253 1694 21 32 2253 1694 0
+W2 random Direct 194 199 2891 716 194 199 2891 716 0
+W2 early gate +only -only both neither 0 0 2343 1657
+subset n correct Guard Direct new_correct new_single lost_single Direct_mixed Direct_omitted Guard_mixed Guard_omitted
+all 4000 2253 2891 638 340 0 2 40 0 26
+0 1000 761 913 152 48 0 0 9 0 7
+omit0 3000 1492 1978 486 292 0 2 31 0 19
+1 1000 398 561 163 129 0 1 9 0 4
+omit1 3000 1855 2330 475 211 0 1 31 0 22
+2 1000 313 493 180 117 0 0 11 0 8
+omit2 3000 1940 2398 458 223 0 2 29 0 18
+3 1000 781 924 143 46 0 1 11 0 7
+omit3 3000 1472 1967 495 294 0 1 29 0 19
+W2 gain 0.159500 lower 0.134022 True
+W2 new_single 0.085000 upper 0.110478 False
+W2 mixed 0.000083 upper 0.025561 True
+W2 missing 0.001667 upper 0.027144 True
+P5 zero Guard 14 24 2015 1947 14 24 2015 1947 0
+P5 zero Direct 189 240 2857 714 189 240 2857 714 0
+P5 random Guard 19 18 2044 1919 19 18 2044 1919 0
+P5 random Direct 214 192 2858 736 214 192 2858 736 0
+P5 early gate +only -only both neither 0 0 2105 1895
+subset n correct Guard Direct new_correct new_single lost_single Direct_mixed Direct_omitted Guard_mixed Guard_omitted
+all 4000 2044 2858 814 369 0 2 36 0 17
+0 1000 701 911 210 55 0 0 11 0 7
+omit0 3000 1343 1947 604 314 0 2 25 0 10
+1 1000 373 565 192 123 0 0 6 0 5
+omit1 3000 1671 2293 622 246 0 2 30 0 12
+2 1000 267 463 196 135 0 1 11 0 0
+omit2 3000 1777 2395 618 234 0 1 25 0 17
+3 1000 703 919 216 56 0 1 8 0 5
+omit3 3000 1341 1939 598 313 0 1 28 0 12
+P5 gain 0.203500 lower 0.178022 True
+P5 new_single 0.092250 upper 0.117728 False
+P5 mixed 0.000083 upper 0.025561 True
+P5 missing 0.001500 upper 0.026978 True
+all bypass conditions False

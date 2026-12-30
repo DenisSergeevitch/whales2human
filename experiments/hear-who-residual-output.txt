@@ -1,0 +1,93 @@
+Input SHA-256 OK; rows 3933
+== Matches per tag pair (X, Y), excerpt pairs, credits ==
+01-04-2015 sw091a sw091b matched 60 excerpt pairs 7 credits {'X': 27, 'Y': 25, 'double': 6, 'neither': 2}
+10-04-2015 sw100a sw100b matched 1 excerpt pairs 1 credits {'Y': 1}
+12-05-2016 sw133a sw133b matched 9 excerpt pairs 2 credits {'unknown': 9}
+19-03-2015 sw078a sw078c matched 9 excerpt pairs 4 credits {'Y': 3, 'X': 5, 'neither': 1}
+19-03-2015 sw078b sw078c matched 4 excerpt pairs 1 credits {'neither': 4}
+29-04-2014 sw119a sw119b matched 75 excerpt pairs 8 credits {'double': 37, 'X': 8, 'Y': 16, 'neither': 14}
+31-03-2015 sw090a sw090b matched 176 excerpt pairs 20 credits {'X': 64, 'neither': 90, 'double': 8, 'Y': 14}
+== Development 090a/b: tau grid (agreement with single credits) ==
+tau 0.5: decided 69 agree 32 rate 0.464
+tau 1.0: decided 53 agree 27 rate 0.509
+tau 1.5: decided 33 agree 22 rate 0.667
+tau 2.0: decided 22 agree 19 rate 0.864
+tau 3.0: decided 5 agree 4 rate 0.800
+tau 4.0: decided 1 agree 1 rate 1.000
+tau 6.0: decided 0 agree 0 rate nan
+FROZEN tau = 2.0 ms (no tau reached 0.90; highest agreement among >=20 decided)
+DEV 090a/b: tau 2.0 ms, decided single-credited 22, agree 19 (0.864), Wilson 0.667-0.953, excerpts 5 (majority agree 4, disagree 1, tie 0), dates {'31-03-2015': 22}
+== Held-out pairs (>=3 excerpt pairs): [('sw091a', 'sw091b'), ('sw078a', 'sw078c'), ('sw119a', 'sw119b')] ==
+('sw091a', 'sw091b') codas without a clock (abstain): 0
+  pair sw091a/sw091b: tau 2.0 ms, decided single-credited 16, agree 16 (1.000), Wilson 0.806-1.000, excerpts 3 (majority agree 3, disagree 0, tie 0), dates {'01-04-2015': 16}
+('sw078a', 'sw078c') codas without a clock (abstain): 0
+  pair sw078a/sw078c: tau 2.0 ms, decided single-credited 8, agree 7 (0.875), Wilson 0.529-0.978, excerpts 4 (majority agree 3, disagree 1, tie 0), dates {'19-03-2015': 8}
+('sw119a', 'sw119b') codas without a clock (abstain): 0
+  pair sw119a/sw119b: tau 2.0 ms, decided single-credited 5, agree 4 (0.800), Wilson 0.376-0.964, excerpts 2 (majority agree 1, disagree 1, tie 0), dates {'29-04-2014': 5}
+HELD-OUT pooled: tau 2.0 ms, decided single-credited 29, agree 27 (0.931), Wilson 0.780-0.981, excerpts 9 (majority agree 7, disagree 2, tie 0), dates {'01-04-2015': 16, '19-03-2015': 8, '29-04-2014': 5}
+excerpt bootstrap 95%: 0.750-1.000
+C1 constant rule 'always X' on the same decided codas: 19/29 = 0.655
+C1b per-pair majority credit on the same decided codas: 19/29 = 0.655
+C3 excerpt sign-flip null: observed 0.931, one-sided p = 0.0215 (2000 draws, seed 2)
+C2 sw090a/sw090b: within-excerpt residual SD 0.65 ms (n 176), SD of excerpt mean residuals 1.64 ms (20 excerpts)
+C2 sw091a/sw091b: within-excerpt residual SD 1.22 ms (n 60), SD of excerpt mean residuals 1.41 ms (7 excerpts)
+C2 sw078a/sw078c: within-excerpt residual SD 0.54 ms (n 9), SD of excerpt mean residuals 27.52 ms (4 excerpts)
+C2 sw119a/sw119b: within-excerpt residual SD 1.29 ms (n 75), SD of excerpt mean residuals 9.29 ms (8 excerpts)
+H1 gates: decided 29 (>=30), excerpts 9 (>=6), dates with >=5 3 (>=2), agreement 0.931 (>=0.85), boot lower 0.750 (>=0.60), excerpt-majority share 0.778 (>=0.75)
+VERDICT H1: INCONCLUSIVE
+== Sensitivities (not gates) ==
+S1 interpolation clock, held-out: tau 2.0 ms, decided single-credited 34, agree 30 (0.882), Wilson 0.734-0.953, excerpts 8 (majority agree 6, disagree 0, tie 2), dates {'01-04-2015': 17, '19-03-2015': 5, '29-04-2014': 12}
+S1 interpolation clock, dev: tau 2.0 ms, decided single-credited 21, agree 15 (0.714), Wilson 0.500-0.862, excerpts 6 (majority agree 5, disagree 1, tie 0), dates {'31-03-2015': 21}
+S2 held-out without 1 Apr 2015: tau 2.0 ms, decided single-credited 13, agree 11 (0.846), Wilson 0.578-0.957, excerpts 6 (majority agree 4, disagree 2, tie 0), dates {'19-03-2015': 8, '29-04-2014': 5}
+S2 excerpt bootstrap 95%: 0.500-1.000
+S3 tau 1.5 held-out: tau 1.5 ms, decided single-credited 31, agree 29 (0.935), Wilson 0.793-0.982, excerpts 9 (majority agree 7, disagree 2, tie 0), dates {'01-04-2015': 18, '19-03-2015': 8, '29-04-2014': 5}
+S3 tau 3.0 held-out: tau 3.0 ms, decided single-credited 25, agree 23 (0.920), Wilson 0.750-0.978, excerpts 8 (majority agree 6, disagree 2, tie 0), dates {'01-04-2015': 12, '19-03-2015': 8, '29-04-2014': 5}
+== D1: R on double- and neither-credited codas (tau 2.0) ==
+sw090a sw090b double {'abstain': 8}
+sw090a sw090b neither {'abstain': 68, 'X': 15, 'Y': 7}
+sw091a sw091b double {'abstain': 6}
+sw091a sw091b neither {'abstain': 2}
+sw078a sw078c double {}
+sw078a sw078c neither {'X': 1}
+sw119a sw119b double {'Y': 35, 'abstain': 2}
+sw119a sw119b neither {'X': 14}
+== Held-out excerpt pairs: n, median residual ms, credits (X/Y/double/neither), R calls on singles ==
+sw090a sw090b sw090a001_5117 sw090b001_3663 n 20 t 5161 medr -2.55 cred {'X': 7, 'neither': 13} calls {'X->X': 7}
+sw090a sw090b sw090a001_5294 sw090b001_3840 n 8 t 5308 medr 0.31 cred {'neither': 3, 'double': 5} calls {}
+sw090a sw090b sw090a001_5835 sw090b001_4383 n 1 t 5839 medr -0.88 cred {'X': 1} calls {'X->abstain': 1}
+sw090a sw090b sw090a001_5869 sw090b001_4418 n 6 t 5900 medr -0.31 cred {'Y': 1, 'X': 5} calls {'Y->abstain': 1, 'X->abstain': 5}
+sw090a sw090b sw090a002_12388 sw090b002_10922 n 23 t 12455 medr 1.27 cred {'neither': 23} calls {}
+sw090a sw090b sw090a002_13031 sw090b002_11577 n 6 t 13046 medr 1.49 cred {'X': 6} calls {'X->abstain': 6}
+sw090a sw090b sw090a002_13069 sw090b002_11617 n 7 t 13089 medr 1.45 cred {'neither': 2, 'X': 5} calls {'X->abstain': 5}
+sw090a sw090b sw090a002_13169 sw090b002_11715 n 6 t 13178 medr 1.33 cred {'neither': 3, 'X': 3} calls {'X->abstain': 3}
+sw090a sw090b sw090a002_14644 sw090b002_13178 n 6 t 14666 medr 1.67 cred {'neither': 3, 'X': 3} calls {'X->abstain': 3}
+sw090a sw090b sw090a003_21341 sw090b003_19887 n 5 t 21354 medr -1.00 cred {'Y': 5} calls {'Y->abstain': 5}
+sw090a sw090b sw090a003_21380 sw090b003_19929 n 7 t 21396 medr 1.64 cred {'Y': 7} calls {'Y->abstain': 6, 'Y->Y': 1}
+sw090a sw090b sw090a004_29065 sw090b004_27614 n 27 t 29138 medr -1.76 cred {'neither': 14, 'X': 13} calls {'X->X': 8, 'X->abstain': 5}
+sw090a sw090b sw090a004_29203 sw090b004_27750 n 7 t 29216 medr -1.24 cred {'neither': 7} calls {}
+sw090a sw090b sw090a004_29331 sw090b004_27879 n 7 t 29344 medr 0.09 cred {'neither': 3, 'X': 4} calls {'X->abstain': 4}
+sw090a sw090b sw090a004_29878 sw090b004_28424 n 5 t 29888 medr -0.96 cred {'neither': 2, 'double': 3} calls {}
+sw090a sw090b sw090a004_29912 sw090b004_28460 n 4 t 29930 medr -3.53 cred {'Y': 1, 'X': 3} calls {'Y->X': 1, 'X->X': 3}
+sw090a sw090b sw090a005_32985 sw090b005_31535 n 13 t 33026 medr 1.19 cred {'X': 8, 'neither': 5} calls {'X->abstain': 6, 'X->Y': 2}
+sw090a sw090b sw090a005_32985 sw090b005_31618 n 1 t 33074 medr 1.46 cred {'neither': 1} calls {}
+sw090a sw090b sw090a005_33616 sw090b005_32163 n 3 t 33628 medr 3.42 cred {'neither': 3} calls {}
+sw090a sw090b sw090a005_33673 sw090b005_32219 n 14 t 33710 medr 1.28 cred {'X': 6, 'neither': 8} calls {'X->abstain': 6}
+sw091a sw091b sw091a002_7862 sw091b001_5849 n 11 t 7882 medr -1.19 cred {'X': 9, 'Y': 2} calls {'X->X': 1, 'X->abstain': 8, 'Y->abstain': 2}
+sw091a sw091b sw091a002_7923 sw091b001_5919 n 6 t 7939 medr 0.89 cred {'double': 6} calls {}
+sw091a sw091b sw091a002_7973 sw091b001_5967 n 7 t 7987 medr 0.59 cred {'Y': 3, 'X': 4} calls {'Y->abstain': 3, 'X->abstain': 4}
+sw091a sw091b sw091a002_8038 sw091b001_6034 n 2 t 8045 medr 0.45 cred {'neither': 2} calls {}
+sw091a sw091b sw091a003_15060 sw091b002_13056 n 6 t 15075 medr 3.03 cred {'Y': 6} calls {'Y->Y': 6}
+sw091a sw091b sw091a003_15105 sw091b002_13101 n 11 t 15126 medr -0.27 cred {'Y': 6, 'X': 5} calls {'Y->abstain': 6, 'X->abstain': 5}
+sw091a sw091b sw091a003_15145 sw091b002_13142 n 17 t 15179 medr -2.71 cred {'Y': 8, 'X': 9} calls {'Y->abstain': 8, 'X->X': 9}
+sw078a sw078c sw078a001_3161 sw078c001_695 n 3 t 3191 medr 42.24 cred {'Y': 3} calls {'Y->Y': 3}
+sw078a sw078c sw078a001_3209 sw078c001_780 n 3 t 3263 medr -12.23 cred {'X': 2, 'neither': 1} calls {'X->X': 2}
+sw078a sw078c sw078a001_3209 sw078c001_799 n 2 t 3274 medr -12.35 cred {'X': 2} calls {'X->X': 2}
+sw078a sw078c sw078a001_3209 sw078c001_872 n 1 t 3341 medr 43.56 cred {'X': 1} calls {'X->Y': 1}
+sw119a sw119b sw119a001_1974 sw119b001_104 n 7 t 1989 medr 3.37 cred {'double': 7} calls {}
+sw119a sw119b sw119a001_2046 sw119b001_175 n 5 t 2057 medr 3.30 cred {'double': 5} calls {}
+sw119a sw119b sw119a001_2890 sw119b001_1020 n 18 t 2915 medr 0.61 cred {'X': 3, 'Y': 15} calls {'X->abstain': 3, 'Y->abstain': 15}
+sw119a sw119b sw119a001_2962 sw119b001_1091 n 6 t 2973 medr 2.49 cred {'double': 6} calls {}
+sw119a sw119b sw119a001_3055 sw119b001_1185 n 2 t 3059 medr 1.01 cred {'double': 2} calls {}
+sw119a sw119b sw119a001_3559 sw119b001_1690 n 16 t 3608 medr -4.82 cred {'Y': 1, 'neither': 14, 'X': 1} calls {'Y->X': 1, 'X->abstain': 1}
+sw119a sw119b sw119a001_3844 sw119b001_1974 n 4 t 3889 medr -19.17 cred {'X': 4} calls {'X->X': 4}
+sw119a sw119b sw119a001_4441 sw119b001_2570 n 17 t 4473 medr 16.39 cred {'double': 17} calls {}
