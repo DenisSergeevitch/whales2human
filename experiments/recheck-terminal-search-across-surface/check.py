@@ -106,7 +106,7 @@ def assess(data, groups, shift):
     second, recount = cohort(data, groups, shift, backward_scan, sweep, labels)
     if counts != recount or first != second:
         raise AssertionError(f"Roster, acoustic cue or label differs at shift {shift} ms")
-    return first
+    return first, counts
 
 
 def compare_scores(cases, analog=False):
@@ -140,11 +140,11 @@ def cutoff(data, groups, cases):
 
 def main():
     data, groups, _ = load()
-    nominal = assess(data, groups, 0)
+    nominal, counts = assess(data, groups, 0)
     fits = int(compare_scores(nominal))
     fits += int(compare_scores([case for case in nominal if case.analog is not None], analog=True))
     for shift in (-1000, 1000):
-        fits += int(compare_scores(assess(data, groups, shift)))
+        fits += int(compare_scores(assess(data, groups, shift)[0]))
     counts = Counter(case.group for case in nominal if case.label is not None)
     if counts:
         dominant = min(counts, key=lambda group: (-counts[group], group))
@@ -152,6 +152,10 @@ def main():
     cutoff(data, groups, nominal)
     print(f"independent recount: {len(nominal)} issued, {support(nominal)[0]} complete, "
           f"{support(nominal)[1]} components")
+    print(f"independent eligibility: {counts['pressure transitions']} pressure transitions, "
+          f"{counts['already restarted']} already restarted "
+          f"({counts['prior RC in shallow bins']} in shallow bins, "
+          f"{counts['first RC in first submerged bin']} in the first submerged bin)")
     print(f"independent scores compared={fits}; cutoff replay unchanged={len(nominal)}")
 
 

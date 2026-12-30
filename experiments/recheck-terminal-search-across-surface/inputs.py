@@ -108,7 +108,15 @@ def align(events, minutes, headings):
     used, joined, covered = set(), set(), {}
     for start, mean, session, nf in sorted(minutes, key=lambda row: row[0]):
         counts["minute rows"] += 1
-        counts[f"NF Active={nf}"] += 1
+        nf_number = number(nf)
+        if nf in MISSING:
+            counts["NF Active missing"] += 1
+        elif nf == "false" or nf_number == 0:
+            counts["NF Active inactive"] += 1
+        elif nf_number is not None and 0 < nf_number <= 1:
+            counts["NF Active fraction above zero"] += 1
+        else:
+            counts["NF Active other encoding"] += 1
         if duplicates[start] != 1:
             counts["duplicate elapsed minute"] += 1
             continue
@@ -127,7 +135,7 @@ def align(events, minutes, headings):
             counts["sonar or unsupported flag"] += 1
         elif session != "Baseline" or heading_session != "Baseline":
             counts["non-baseline session"] += 1
-        elif nf not in MISSING | {"false"} and number(nf) != 0:
+        elif nf not in MISSING | {"false"} and nf_number != 0:
             counts["NF Active or unsupported level"] += 1
         else:
             covered[start] = Minute(least, mean)

@@ -102,8 +102,14 @@ def cohort(deployments, groups, shift=0, offer=proposals, union=occupancy, guard
         for start, stay, deep, complete in offer(minutes):
             issue = start + MINUTE
             counts["pressure transitions"] += 1
-            if not complete or len(deep) < 5 or max(minutes[t].mean for t in deep) < 200:
-                counts["incomplete or insufficient prior deep run"] += 1
+            if not complete:
+                counts["prior dive lacks two covered shallow edges"] += 1
+                continue
+            if len(deep) < 5:
+                counts["prior dive shorter than five minutes"] += 1
+                continue
+            if max(minutes[t].mean for t in deep) < 200:
+                counts["prior dive stays below 200 m mean depth"] += 1
                 continue
             if not 2 <= len(stay) <= 30 or min(minutes[t].mean for t in stay) > 10:
                 counts["insufficient shallow stay"] += 1
@@ -114,7 +120,14 @@ def cohort(deployments, groups, shift=0, offer=proposals, union=occupancy, guard
             reason, label = guard(events, stay[0], issue + HORIZON, issue,
                                   dep.bad_rc, dep.conflict, minutes, dep.joined)
             counts[reason] += 1
-            if reason in {"invalid preceding RC", "already restarted"}:
+            if reason == "already restarted":
+                if union(events, stay[0], start):
+                    counts["prior RC in shallow bins"] += 1
+                else:
+                    counts["first RC in first submerged bin"] += 1
+                counts[f"early RC on {group_day(groups[tag])}"] += 1
+                continue
+            if reason == "invalid preceding RC":
                 continue
             cue = union(events, deep[-2], deep[-1] + MINUTE) / HORIZON
             maximum = float(max(minutes[time].mean for time in deep))
