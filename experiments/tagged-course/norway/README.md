@@ -15,8 +15,8 @@ Python 3.11 or later with NumPy and SciPy. `drawn.py` and `north.py` also need P
 - `S06` is the folder with the `prh` files of [S06](../../../SOURCES.md#s06-depth-and-posture), version 2.
 
 ```sh
-python3 table.py RDATA NEW.csv.gz             # makes headings.csv.gz again beside it, and its counts
-cmp NEW.csv.gz headings.csv.gz                # no difference
+python3 table.py RDATA NEW.csv.gz             # makes the canonical table and prints its counts
+cmp NEW.csv.gz headings-canonical.csv.gz      # no difference; legacy headings.csv.gz is preserved for old replays
 python3 table.py RDATA fine                   # how the mean of a minute is made
 python3 table.py RDATA minutes.npz            # the columns that the next programs need
 python3 drawn.py PDF minutes.npz TABLE.npz    # adds sw19_241b and sw19_250a from the drawings
