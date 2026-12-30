@@ -1,0 +1,191 @@
+number,season,date,time,yes,odd,a,b
+1,2022 autumn,2022-11-05,00:40:00,1,0.0,cannot tell,cannot tell
+2,2022 autumn,2022-12-26,07:20:00,1,0.0,not,not
+3,2022 autumn,2022-10-10,00:40:00,0,0.0,not,not
+4,2022 spring,2022-04-12,04:40:00,1,0.0,sperm whale,sperm whale
+5,2022 spring,2022-06-25,22:40:00,1,0.0,not,cannot tell
+6,2023 spring,2023-04-23,00:40:00,1,0.0,sperm whale,sperm whale
+7,2017 spring,2017-04-15,19:20:00,1,0.0,not,not
+8,2022 spring,2022-05-03,03:20:00,1,0.0,cannot tell,cannot tell
+9,2022 autumn,2022-10-25,13:20:00,1,0.0,sperm whale,sperm whale
+10,2022 spring,2022-04-16,21:20:00,1,0.0,sperm whale,sperm whale
+11,2017 spring,2017-06-27,00:40:00,1,0.0,cannot tell,not
+12,2023 spring,2023-06-07,12:40:00,1,0.0,not,not
+13,2016 autumn,2016-11-16,22:40:00,0,1.0,not,not
+14,2022 spring,2022-04-04,14:40:00,1,0.0,not,cannot tell
+15,2022 spring,2022-04-05,08:00:00,1,0.0,sperm whale,sperm whale
+16,2021 autumn,2021-11-29,05:20:00,0,0.0,not,not
+17,2023 spring,2023-04-21,14:00:00,0,1.0,sperm whale,sperm whale
+18,2022 spring,2022-05-23,00:00:00,1,0.0,not,not
+19,2017 spring,2017-06-25,14:00:00,1,0.0,sperm whale,sperm whale
+20,2017 spring,2017-04-17,23:20:00,1,0.0,sperm whale,sperm whale
+21,2017 spring,2017-05-20,20:00:00,1,0.0,cannot tell,sperm whale
+22,2017 spring,2017-06-22,16:40:00,1,0.0,cannot tell,sperm whale
+23,2022 spring,2022-04-06,18:40:00,1,0.0,sperm whale,sperm whale
+24,2022 spring,2022-06-01,09:20:00,1,0.0,sperm whale,sperm whale
+25,2022 autumn,2022-12-29,13:20:00,1,0.0,sperm whale,sperm whale
+26,2022 autumn,2022-11-09,17:20:00,0,1.0,not,not
+27,2023 spring,2023-05-12,04:00:00,1,0.0,not,not
+28,2023 spring,2023-04-03,04:00:00,1,0.0,not,not
+29,2023 spring,2023-05-13,23:20:00,1,0.0,sperm whale,sperm whale
+30,2023 spring,2023-06-12,22:40:00,1,0.0,not,cannot tell
+31,2023 spring,2023-04-24,11:20:00,1,0.0,sperm whale,sperm whale
+32,2017 spring,2017-04-21,22:40:00,0,1.0,not,not
+33,2023 spring,2023-05-17,14:00:00,1,0.0,sperm whale,sperm whale
+34,2017 spring,2017-06-11,20:40:00,1,0.0,cannot tell,cannot tell
+35,2017 spring,2017-05-07,11:20:00,1,0.0,sperm whale,sperm whale
+36,2022 autumn,2022-11-10,02:00:00,1,0.0,not,not
+37,2022 autumn,2022-10-21,14:00:00,1,0.0,cannot tell,cannot tell
+38,2017 spring,2017-06-23,01:20:00,1,0.0,not,cannot tell
+39,2022 autumn,2022-10-23,18:00:00,1,0.0,sperm whale,sperm whale
+40,2022 spring,2022-06-06,10:40:00,0,1.0,not,not
+41,2023 spring,2023-05-01,08:00:00,1,0.0,sperm whale,sperm whale
+42,2023 spring,2023-04-30,23:20:00,1,0.0,sperm whale,sperm whale
+43,2023 spring,2023-05-18,16:00:00,1,0.0,cannot tell,cannot tell
+44,2023 spring,2023-05-21,13:20:00,1,0.0,cannot tell,cannot tell
+45,2022 autumn,2022-10-25,22:00:00,1,0.0,sperm whale,sperm whale
+46,2021 autumn,2021-10-14,08:40:00,0,0.0,not,not
+47,2022 spring,2022-06-02,20:00:00,1,0.0,sperm whale,sperm whale
+48,2017 spring,2017-05-30,05:20:00,0,0.0,not,not
+49,2022 spring,2022-04-07,03:20:00,1,0.0,not,cannot tell
+50,2017 spring,2017-05-19,09:20:00,0,1.0,not,not
+51,2022 autumn,2022-12-27,09:20:00,0,0.0,not,not
+52,2022 autumn,2022-10-18,16:40:00,1,0.0,cannot tell,cannot tell
+53,2022 autumn,2022-12-20,12:40:00,0,0.0,not,not
+54,2022 autumn,2022-12-19,02:00:00,0,1.0,not,not
+55,2023 spring,2023-06-21,23:20:00,1,0.0,cannot tell,cannot tell
+56,2022 autumn,2022-12-04,06:40:00,0,1.0,not,not
+57,2022 spring,2022-06-01,00:40:00,1,0.0,not,sperm whale
+58,2017 spring,2017-06-15,02:40:00,1,0.0,sperm whale,sperm whale
+59,2023 spring,2023-06-27,00:40:00,1,0.0,cannot tell,sperm whale
+60,2022 spring,2022-04-05,16:40:00,1,0.0,sperm whale,sperm whale
+61,2017 spring,2017-04-12,04:40:00,1,0.0,cannot tell,sperm whale
+62,2023 spring,2023-06-27,09:20:00,0,1.0,not,not
+63,2022 spring,2022-04-27,00:00:00,1,0.0,sperm whale,cannot tell
+64,2022 spring,2022-05-22,15:20:00,1,0.0,sperm whale,sperm whale
+65,2022 spring,2022-06-06,19:20:00,1,0.0,cannot tell,cannot tell
+66,2017 spring,2017-05-06,09:20:00,1,0.0,not,cannot tell
+67,2022 spring,2022-05-16,12:00:00,1,0.0,cannot tell,cannot tell
+68,2016 autumn,2016-11-03,14:00:00,0,0.0,not,not
+69,2017 spring,2017-06-18,17:20:00,1,0.0,sperm whale,cannot tell
+70,2022 autumn,2022-11-15,03:20:00,1,0.0,sperm whale,sperm whale
+71,2017 spring,2017-04-03,21:20:00,1,0.0,not,cannot tell
+72,2017 spring,2017-05-01,08:00:00,1,0.0,not,not
+73,2023 spring,2023-05-12,21:20:00,0,1.0,cannot tell,sperm whale
+74,2022 spring,2022-04-29,04:00:00,1,0.0,sperm whale,sperm whale
+75,2017 spring,2017-04-01,17:20:00,1,0.0,sperm whale,sperm whale
+76,2017 spring,2017-06-16,22:00:00,1,0.0,cannot tell,cannot tell
+77,2017 spring,2017-06-17,15:20:00,1,0.0,cannot tell,cannot tell
+78,2022 spring,2022-05-19,00:40:00,1,0.0,not,sperm whale
+79,2022 spring,2022-04-27,08:40:00,1,0.0,sperm whale,sperm whale
+80,2023 spring,2023-05-20,11:20:00,1,0.0,cannot tell,cannot tell
+81,2022 autumn,2022-11-11,04:00:00,1,0.0,sperm whale,sperm whale
+82,2017 spring,2017-05-12,21:20:00,0,0.0,not,not
+83,2022 spring,2022-04-29,12:40:00,1,0.0,sperm whale,cannot tell
+84,2022 autumn,2022-10-20,20:40:00,1,0.0,cannot tell,cannot tell
+85,2022 autumn,2022-10-19,01:20:00,1,0.0,cannot tell,cannot tell
+86,2022 autumn,2022-10-12,04:40:00,0,0.0,not,not
+87,2017 spring,2017-06-23,18:40:00,1,0.0,sperm whale,sperm whale
+88,2022 autumn,2022-12-19,10:40:00,0,1.0,not,not
+89,2022 autumn,2022-10-24,02:40:00,1,0.0,not,sperm whale
+90,2017 spring,2017-06-28,20:00:00,1,0.0,cannot tell,sperm whale
+91,2017 spring,2017-04-02,19:20:00,1,0.0,not,not
+92,2023 spring,2023-05-19,00:40:00,1,0.0,sperm whale,cannot tell
+93,2017 spring,2017-06-10,18:40:00,1,0.0,cannot tell,cannot tell
+94,2023 spring,2023-05-12,12:40:00,1,0.0,cannot tell,sperm whale
+95,2022 spring,2022-06-25,14:00:00,0,0.0,not,not
+96,2023 spring,2023-05-19,09:20:00,1,0.0,sperm whale,sperm whale
+97,2017 spring,2017-04-01,08:40:00,1,0.0,sperm whale,cannot tell
+98,2022 autumn,2022-12-08,23:20:00,1,0.0,cannot tell,not
+99,2017 spring,2017-04-18,08:00:00,1,0.0,sperm whale,not
+100,2022 spring,2022-06-29,13:20:00,1,0.0,not,not
+101,2017 spring,2017-06-18,08:40:00,1,0.0,sperm whale,sperm whale
+102,2017 spring,2017-05-06,18:00:00,1,0.0,not,not
+103,2022 autumn,2022-11-21,15:20:00,0,1.0,not,not
+104,2022 spring,2022-06-01,18:00:00,1,0.0,sperm whale,cannot tell
+105,2023 spring,2023-04-22,16:00:00,1,0.0,sperm whale,sperm whale
+106,2023 spring,2023-04-01,17:20:00,1,0.0,not,not
+107,2017 spring,2017-06-10,10:00:00,0,0.0,not,not
+108,2022 spring,2022-05-04,22:40:00,1,0.0,sperm whale,sperm whale
+109,2022 autumn,2022-10-20,12:00:00,1,0.0,not,not
+110,2017 spring,2017-06-20,04:00:00,1,0.0,sperm whale,sperm whale
+111,2023 spring,2023-05-14,16:40:00,1,0.0,cannot tell,cannot tell
+112,2022 spring,2022-05-04,05:20:00,1,0.0,sperm whale,sperm whale
+113,2017 spring,2017-05-10,08:40:00,0,1.0,cannot tell,not
+114,2023 spring,2023-04-23,18:00:00,1,0.0,sperm whale,not
+115,2022 spring,2022-05-20,20:00:00,1,0.0,cannot tell,not
+116,2022 autumn,2022-10-18,08:00:00,1,0.0,cannot tell,sperm whale
+117,2022 autumn,2022-12-25,22:40:00,1,0.0,not,not
+118,2017 spring,2017-04-06,18:40:00,1,0.0,sperm whale,sperm whale
+119,2023 spring,2023-04-24,20:00:00,1,0.0,sperm whale,sperm whale
+120,2022 spring,2022-05-23,08:40:00,1,0.0,not,not
+121,2022 autumn,2022-10-10,09:20:00,0,0.0,not,not
+122,2016 autumn,2016-12-24,20:40:00,0,1.0,not,not
+123,2017 spring,2017-06-25,22:40:00,1,0.0,sperm whale,sperm whale
+124,2022 autumn,2022-11-01,10:00:00,1,0.0,cannot tell,sperm whale
+125,2022 spring,2022-05-31,16:00:00,1,0.0,not,not
+126,2022 autumn,2022-11-21,06:40:00,0,0.0,not,not
+127,2022 spring,2022-05-16,03:20:00,1,0.0,not,not
+128,2017 spring,2017-04-04,06:00:00,1,0.0,not,not
+129,2022 spring,2022-06-23,01:20:00,1,0.0,cannot tell,cannot tell
+130,2022 spring,2022-05-19,09:20:00,0,0.0,not,not
+131,2022 spring,2022-04-26,15:20:00,1,0.0,sperm whale,sperm whale
+132,2016 autumn,2016-12-07,12:40:00,0,0.0,not,not
+133,2022 spring,2022-06-30,06:40:00,1,0.0,sperm whale,sperm whale
+134,2022 autumn,2022-12-27,00:40:00,0,0.0,not,not
+135,2017 spring,2017-05-02,10:00:00,1,0.0,not,not
+136,2022 autumn,2022-12-25,14:00:00,1,0.0,not,not
+137,2017 spring,2017-06-29,04:40:00,1,0.0,sperm whale,sperm whale
+138,2022 spring,2022-05-23,17:20:00,1,0.0,sperm whale,sperm whale
+139,2017 spring,2017-06-23,10:00:00,1,0.0,sperm whale,sperm whale
+140,2023 spring,2023-04-07,12:00:00,1,0.0,not,not
+141,2022 spring,2022-04-30,23:20:00,1,0.0,sperm whale,sperm whale
+142,2017 spring,2017-04-01,00:00:00,1,0.0,not,not
+143,2023 spring,2023-06-03,22:00:00,1,0.0,sperm whale,sperm whale
+144,2022 spring,2022-05-30,22:40:00,1,0.0,sperm whale,sperm whale
+145,2017 spring,2017-06-27,09:20:00,1,0.0,sperm whale,sperm whale
+146,2022 spring,2022-05-15,10:00:00,1,0.0,sperm whale,cannot tell
+147,2023 spring,2023-06-08,23:20:00,1,0.0,sperm whale,sperm whale
+148,2022 autumn,2022-12-07,12:40:00,0,1.0,not,not
+149,2023 spring,2023-06-08,06:00:00,0,1.0,sperm whale,sperm whale
+150,2022 autumn,2022-12-08,14:40:00,1,0.0,sperm whale,sperm whale
+151,2023 spring,2023-05-15,18:40:00,1,0.0,not,cannot tell
+152,2023 spring,2023-05-21,04:40:00,1,0.0,not,not
+153,2022 spring,2022-05-25,21:20:00,1,0.0,sperm whale,sperm whale
+154,2017 spring,2017-05-03,12:00:00,1,0.0,sperm whale,sperm whale
+155,2022 spring,2022-06-30,15:20:00,0,0.0,not,not
+156,2023 spring,2023-05-17,22:40:00,1,0.0,sperm whale,sperm whale
+157,2022 spring,2022-05-24,19:20:00,1,0.0,sperm whale,sperm whale
+158,2022 autumn,2022-11-06,20:00:00,1,0.0,sperm whale,sperm whale
+159,2022 autumn,2022-12-20,04:00:00,0,1.0,not,not
+160,2023 spring,2023-06-11,12:00:00,1,0.0,not,not
+161,2016 autumn,2016-11-09,17:20:00,0,0.0,not,not
+162,2016 autumn,2016-12-12,22:40:00,0,1.0,not,not
+163,2023 spring,2023-06-21,06:00:00,1,0.0,cannot tell,not
+164,2022 spring,2022-06-03,04:40:00,1,0.0,sperm whale,cannot tell
+165,2022 autumn,2022-12-05,17:20:00,0,1.0,not,not
+166,2017 spring,2017-06-20,12:40:00,1,0.0,sperm whale,sperm whale
+167,2023 spring,2023-04-21,05:20:00,1,0.0,sperm whale,sperm whale
+168,2022 spring,2022-04-04,23:20:00,1,0.0,not,not
+169,2022 autumn,2022-10-11,20:00:00,0,0.0,cannot tell,not
+170,2023 spring,2023-05-20,02:40:00,1,0.0,sperm whale,sperm whale
+171,2023 spring,2023-04-28,10:40:00,1,0.0,sperm whale,cannot tell
+172,2017 spring,2017-04-03,04:00:00,1,0.0,sperm whale,sperm whale
+173,2022 autumn,2022-12-06,10:40:00,0,1.0,not,not
+174,2022 spring,2022-05-03,20:40:00,1,0.0,sperm whale,sperm whale
+175,2016 autumn,2016-11-15,03:20:00,0,0.0,not,not
+176,2017 spring,2017-04-14,17:20:00,1,0.0,sperm whale,cannot tell
+177,2022 autumn,2022-11-22,00:00:00,0,1.0,not,not
+178,2017 spring,2017-05-07,02:40:00,1,0.0,sperm whale,sperm whale
+179,2022 spring,2022-04-26,06:40:00,1,0.0,sperm whale,sperm whale
+180,2022 autumn,2022-12-29,04:40:00,0,0.0,not,not
+181,2022 spring,2022-05-17,22:40:00,0,1.0,not,not
+182,2022 autumn,2022-11-12,23:20:00,0,0.0,not,not
+183,2022 spring,2022-04-16,04:00:00,1,0.0,cannot tell,cannot tell
+184,2022 spring,2022-05-25,12:40:00,1,0.0,sperm whale,cannot tell
+185,2016 autumn,2016-12-03,13:20:00,0,0.0,not,not
+186,2017 spring,2017-04-21,14:00:00,0,1.0,not,not
+187,2022 spring,2022-04-06,10:00:00,1,0.0,sperm whale,sperm whale
+188,2021 autumn,2021-10-31,16:40:00,0,0.0,not,not
+189,2022 spring,2022-06-24,20:40:00,1,0.0,not,not
+190,2023 spring,2023-06-28,02:40:00,0,1.0,cannot tell,sperm whale

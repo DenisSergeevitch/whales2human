@@ -1,0 +1,23 @@
+    # Frozen Plan: Same-caller vs. cross-caller lag-1 mean-ICI persistence in S19A
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Duplicate-row & overlap safeguards (`SOURCES.md`):** Keep strictly **one tag view per `Date`** (tag with most rows, tie-broken lexicographically) to avoid `T-3074` dual-tag duplicates. Require strict causal non-overlap (`0 < TsTo_cur - (TsTo_prev + Duration_prev) <= 5.0 s`) within the same `(REC, Bout)` and non-empty `Whale` role labels.
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3388, T-4077, T-4078, T-4110–T-4114, T-4131–T-4135, T-4143–T-4147, T-4158–T-4162. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 4 (directly follows up `T-4160` by decomposing lag-1 persistence into same-caller vs. cross-caller transitions on `S19A`); does not establish causation or translation.
+    - **Question:** In one-view-per-date `S19A` non-overlapping consecutive coda pairs (`0 < gap <= 5.0 s`), does same-caller lag-1 Spearman persistence of mean click interval (`Duration / (nClicks - 1)`) (`rho_same`) differ systematically from cross-caller lag-1 persistence (`rho_cross`), measured by within-date `rho_same - rho_cross`?
+    - **Closest prior result & distinction:** Directly follows up `T-4160` (cross-ocean lag-1 persistence in unseparated coda streams) by separating `Whale_cur == Whale_prev` from `Whale_cur != Whale_prev` on `S19A`.
+    - **Strongest competing explanation:** Misassigned local whale role numbers (`T-2524`), or bout-level coda-type uniformity shared equally by all callers in a bout.
+    - **Unit of comparison & inclusion rule:** Recording date (`Date`), one tag view per date; a date qualifies if it has `>= 6` same-caller pairs and `>= 6` cross-caller pairs with non-constant mean click interval (`Duration / (nClicks - 1)`).
+    - **Statistic:** Within-date `rho_same - rho_cross` (tie-averaged Spearman).
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Non-overlapping consecutive pairs (`0 < gap <= 5.0 s`, same `REC` & `Bout`, `>= 6` same-caller & `>= 6` cross-caller pairs per date).
+- **`G1`**: Tighter inter-coda window `0 < gap <= 2.0 s`.
+- **`G2`**: Exclude recording `sw061b00` (`T-2524`).
+- **`G3`**: Restricted to focal tag wearer as second caller (`Focal_cur == 1`).
+- **`G4`**: Restricted to `nClicks >= 4` on both calls.
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; `mean_stat = mean(rho_same - rho_cross)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612423` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

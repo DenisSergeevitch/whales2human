@@ -13,6 +13,12 @@ python3 -I experiments/session-trend/ordered.py "$D/S02.csv" "$D/S782M.csv" "$D/
 python3 -I experiments/session-trend/blocks.py "$D/S01.csv" "$D/S82R.xlsx"
 ```
 
+`by_whale.py` was added on 29 December 2026. It shows that inside a bout S28V, S01 and S82R list their 2014 to 2016 calls whale by whale. Expect 92.9% against 39.4%, 93.0% against 39.5% and 93.3% against 38.1%. It also needs the workbook of [S82R](../../SOURCES.md#s82r-recording-identifiers).
+
+```sh
+python3 -I experiments/session-trend/by_whale.py "$D/S28V.xlsx" "$D/S19A.csv" "$D/S01.csv" "$D/S82R.xlsx"
+```
+
 `blocks.py` was added after review and also needs the workbook of [S82R](../../SOURCES.md#s82r-recording-identifiers). It gives 48.1 against 62.9 ms.
 
 `results/first/` holds the superseded output, without 3,077 Pacific calls on 55 days numbered like `TON0001` and with four Dominica dates counted twice.

@@ -1,0 +1,8 @@
+margin held {'correct': 50, 'bad': 0, 'false': 12} 0.21442830 0.00000000 0.08994709
+margin cap 0.28321137 0.01587302 0.09722222
+margin last 0.28321137 0.01587302 0.09722222
+margin need50 unattainable unattainable unattainable
+best held {'correct': 39, 'bad': 10, 'false': 20} 0.10018553 0.01705834 0.06173985
+best cap 0.25742974 0.03562839 0.09925788
+best last 0.25742974 0.03562839 0.09997939
+best need50 unattainable unattainable unattainable

@@ -28,6 +28,8 @@ Along the sequential coda order within each recording date across four ocean cat
 
 **Interval range, ordering fallback, complete-date, and `S01` one-copy sensitivities:** Both `score.py` and `check.py` read all recorded intervals (`ICI1`–`ICI30`) and normalize `/` and `-` date separators in `S01` (`91` calendar dates, `8583` pairs, `S01 = 0.4976`, `p = 0.0001`). In `S02`, nonnumeric `coda_number` entries (e.g., `WatGal001`) fall back to file order, and the year-only date key `1992` groups `36` rows; restricting `S02` to complete dates gives `225` dates and `0.2633` (`p = 0.0001`). Keeping one copy per linked `S01` call in `tools/coda-pairs.csv` (`445` later-listed duplicate rows dropped) yields `S01 = 0.4989` across `8138` pairs (`91` dates, `p = 0.0001`). Because catalogue IDs and file order do not independently verify acoustic onset sequence, all findings are strictly bounded to catalogue adjacency.
 
+**By the clock (added 29 December 2026, [#4716](https://github.com/DenisSergeevitch/whales2human/pull/4716)).** `S01` is not in time order. Its rows of 2005 to 2010 are sorted by number of clicks ([T-1459](../failed/session-trend.md)), those of 2014 to 2016 by whale inside a bout ([#4681](https://github.com/DenisSergeevitch/whales2human/pull/4681)). On 3,071 matched calls of 2014 to 2016 (14 dates, one tag per date) the score is **`0.485` by the clock of `S19A`** and `0.672` in list order. It stays above zero by the clock (exact sign flips, p = 0.0004). We have no clock for the earlier years. [Check](../../experiments/s01-clock-neighbors/README.md)
+
 ## Reproduction
 
 ```bash

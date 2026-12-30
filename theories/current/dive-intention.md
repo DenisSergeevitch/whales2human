@@ -6,6 +6,8 @@ A within-tag test was inconclusive: the fast opening did not predict the recipie
 
 [W02](../../discoveries/dive.md) tested the caller after it was already submerged. [F02](../failed/descent-command.md) shows why even a listener whose depth is nearly constant might already be turning. A useful next test needs observations before departure.
 
+The [motion-window audit](../../experiments/w02-click-five-movement-clock/README.md) found that updating depth and speed just before click one or five did not improve W02's caller forecast on 44 reused trips. Adding tempo gave gains below its practical threshold. On new paired deployments, record recent motion through the same prediction time and verify which animal called.
+
 [F05](../failed/fast-listener.md) asked whether the listener would be at least 3 m deeper 20 seconds after click five. That happened in 0/9 fast and 2/28 slower cases. Both movements came from one date. The fast opening added no forecast benefit. [#2](one-minute-departure.md) asked whether a wearer in the top 10 m reaches 30 m within 60 s of another voice's fifth click and found 0 departures in 154 screened openings, including 0/26 on these seven dates. A [stricter 60 s crossing check](../../discoveries/t01-deeper-endpoint.md) (T-239, [PR #239](https://github.com/DenisSergeevitch/whales2human/pull/239)) finds zero outcomes on 37 F05 windows: the maximum depth at 60 s is 27.2 m. 32 of those 37 windows are among #2's screened openings; the other five come from 078a, where #2 used 078c. Four later 30 m reaches are one shared sw061b crossing. The onset question on this page stays open; [#14](paired-descent.md) already scored an onset rule.
 
 The [five-second pitch check](../failed/recipient-pitch.md) used the same development archive. One second after the first arrival it predicted the signed change in body angle over the next five seconds. Its 0.239° gain over history was below the planned 0.25° minimum. Holding the current angle constant did better. None of the lower endpoints began at or above horizontal and finished below it. A sustained departure test on independent paired tags remains open.
@@ -96,6 +98,16 @@ The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded
 We found fast calls in the minute before [1 of 87 departures](../failed/fast-departure.md), even with all roles. The two tables share recordings. New encounters need continuous audio before the wearer leaves the surface.
 
 [Prefix shape and surfacing](external-prefix-surfacing.md) compares two shapes on already marked openings for the reverse endpoint. Only two dates support contrasting the shapes, and the source-confirmed estimate remains unavailable.
+
+## Can we compare tilts toward a particular caller?
+
+An [outcome-free check](../../experiments/pitch-order.md) asks whether
+the other animal's pitch change differs between two spectral labels
+in opposite depth orders. At a one-metre pressure margin, all four
+combinations occur in a fixed direction and rhythm on just one of
+four recording dates. The nearest complete set spans over four hours.
+A test within a common dive phase needs more paired observations.
+The opening-speed question remains open.
 
 ## Proposed test
 

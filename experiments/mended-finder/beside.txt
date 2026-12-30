@@ -1,0 +1,175 @@
+1 FIND, US Atlantic: minutes of a known whale with a line. Version 3 differs between the two readings in 0 minutes
+  places that voted                                    of    739: version 3 239 = 32.3, version 4 336 = 45.5, mended 357 = 48.3 | mended less version 4 +2.8 (+0.5 to +6.7), less version 3 +16.0 (+9.6 to +24.6)
+    faint, middle under 21 dB                          of    339: version 3 51 = 15.0, version 4 131 = 38.6, mended 138 = 40.7 | mended less version 4 +2.1 (+0.3 to +5.1), less version 3 +25.7 (+17.5 to +36.0)
+    several whales at once                             of    450: version 3 128 = 28.4, version 4 152 = 33.8, mended 158 = 35.1 | mended less version 4 +1.3 (+0.0 to +4.8), less version 3 +6.7 (+0.9 to +14.1)
+  Gulf of Maine                                        of     78: version 3 29 = 37.2, version 4 47 = 60.3, mended 47 = 60.3 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +23.1 (+3.8 to +65.5)
+  2022                                                 of      2: version 3 1 = 50.0, version 4 1 = 50.0, mended 1 = 50.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +0.0 (+0.0 to +0.0)
+  AE22023-705                                          of     76: version 3 28 = 36.8, version 4 46 = 60.5, mended 46 = 60.5 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +23.7 (+3.8 to +71.1)
+  BLE2018-384                                          of    459: version 3 140 = 30.5, version 4 191 = 41.6, mended 200 = 43.6 | mended less version 4 +2.0 (+0.0 to +5.3), less version 3 +13.1 (+5.8 to +22.8)
+  BLE2019-705                                          of     74: version 3 27 = 36.5, version 4 51 = 68.9, mended 52 = 70.3 | mended less version 4 +1.4 (+0.0 to +5.7), less version 3 +33.8 (+8.6 to +56.2)
+  HAT2018-501                                          of      9: version 3 3 = 33.3, version 4 6 = 66.7, mended 7 = 77.8 | mended less version 4 +11.1 (+0.0 to +14.3), less version 3 +44.4 (+28.6 to +100.0)
+  HAT2019-378                                          of      5: version 3 0 = 0.0, version 4 5 = 100.0, mended 5 = 100.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +100.0 (+100.0 to +100.0)
+  SAV2018-509                                          of     66: version 3 14 = 21.2, version 4 5 = 7.6, mended 14 = 21.2 | mended less version 4 +13.6 (+0.0 to +100.0), less version 3 +0.0 (-25.0 to +33.3)
+  VAC2018-510                                          of     35: version 3 23 = 65.7, version 4 30 = 85.7, mended 30 = 85.7 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +20.0 (+8.3 to +33.3)
+  VAC2019-510                                          of     16: version 3 12 = 75.0, version 4 15 = 93.8, mended 16 = 100.0 | mended less version 4 +6.2 (+0.0 to +50.0), less version 3 +25.0 (+0.0 to +50.0)
+  WIL2018-504                                          of     75: version 3 20 = 26.7, version 4 33 = 44.0, mended 33 = 44.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +17.3 (+2.0 to +66.7)
+  a line 40 ms later (chance), places that voted       of    739: version 3 27 = 3.7, version 4 35 = 4.7, mended 35 = 4.7 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +1.1 (+0.0 to +2.1)
+
+  lines that four microphones back, of those that can be asked
+  places that voted, version 3: 771 of 1141 = 67.6 (62.8 to 74.8); 290 cannot be asked
+  places that voted, version 4: 1187 of 1774 = 66.9 (60.3 to 74.7); 801 cannot be asked
+  places that voted, mended: 1480 of 2158 = 68.6 (62.6 to 76.5); 712 cannot be asked
+  Gulf of Maine, version 3: 82 of 271 = 30.3 (16.0 to 44.4); 117 cannot be asked
+  Gulf of Maine, version 4: 226 of 505 = 44.8 (34.0 to 56.6); 160 cannot be asked
+  Gulf of Maine, mended: 242 of 497 = 48.7 (35.9 to 61.7); 121 cannot be asked
+
+  made as reliable as version 3 (count4.py)
+  version 4:   the new one made as reliable as the old one, minutes found: old 32.3 (24.9 to 39.4), new 45.1 (25.1 to 55.8), difference +12.7 (-7.6 to +21.4); both at 70 of 100 lines backed: old 27.5, new 39.1; 75 of 100 lines backed: old 21.2, new 31.9; 80 of 100 lines backed: old 20.2, new 10.0
+  mended:   the new one made as reliable as the old one, minutes found: old 32.3 (25.1 to 39.7), new 48.3 (35.6 to 59.7), difference +16.0 (+4.6 to +25.0); both at 70 of 100 lines backed: old 27.5, new 46.3; 75 of 100 lines backed: old 21.2, new 34.4; 80 of 100 lines backed: old 20.2, new 13.3
+
+1 FIND, both regions: lines, and lines in shaken sound, all false. The first reading shook by 20 ms, the second by 40 ms, also for version 3
+  atlantic     205 recordings: version 3 1819 lines, false 81 by 20 ms, 19 by 40; version 4 3240, false 65 by 20 ms; mended 3488, false 8 by 40 ms; pieces switched off 6, 3
+  islands      187 recordings: version 3 4069 lines, false 404 by 20 ms, 173 by 40; version 4 8756, false 116 by 20 ms; mended 8999, false 103 by 40 ms; pieces switched off 24, 13
+  Howland        2 recordings: version 3 4 lines, false 0 by 20 ms, 0 by 40; version 4 6, false 0 by 20 ms; mended 6, false 0 by 40 ms; pieces switched off 0, 0
+  Kauai          9 recordings: version 3 176 lines, false 16 by 20 ms, 11 by 40; version 4 237, false 7 by 20 ms; mended 222, false 5 by 40 ms; pieces switched off 0, 1
+  Kona          25 recordings: version 3 244 lines, false 15 by 20 ms, 7 by 40; version 4 630, false 19 by 20 ms; mended 609, false 9 by 40 ms; pieces switched off 0, 0
+  Ladd          10 recordings: version 3 612 lines, false 88 by 20 ms, 30 by 40; version 4 895, false 15 by 20 ms; mended 911, false 20 by 40 ms; pieces switched off 4, 2
+  PHR A         15 recordings: version 3 215 lines, false 46 by 20 ms, 21 by 40; version 4 477, false 1 by 20 ms; mended 557, false 18 by 40 ms; pieces switched off 5, 1
+  PHR B north   23 recordings: version 3 400 lines, false 18 by 20 ms, 12 by 40; version 4 749, false 3 by 20 ms; mended 777, false 3 by 40 ms; pieces switched off 3, 2
+  PHR B south   37 recordings: version 3 998 lines, false 88 by 20 ms, 69 by 40; version 4 1455, false 17 by 20 ms; mended 1658, false 20 by 40 ms; pieces switched off 11, 5
+  Saipan        40 recordings: version 3 900 lines, false 115 by 20 ms, 19 by 40; version 4 3204, false 40 by 20 ms; mended 3156, false 25 by 40 ms; pieces switched off 1, 2
+  Wake east     20 recordings: version 3 369 lines, false 12 by 20 ms, 3 by 40; version 4 847, false 2 by 20 ms; mended 847, false 2 by 40 ms; pieces switched off 0, 0
+  Wake west      6 recordings: version 3 151 lines, false 6 by 20 ms, 1 by 40; version 4 256, false 12 by 20 ms; mended 256, false 1 by 40 ms; pieces switched off 0, 0
+
+  islands: recordings on which the mends were chosen, and the others. More lines less false ones, mended against version 4 would mix two ways of shaking, so against version 3 by 40 ms
+  chosen on these, 73 recordings: version 3 1636 lines, version 4 4251, mended 4509, false 61 = 1.4 (0.6 to 2.7) of 100, of version 3 7.6 (3.5 to 12.8); mended against version 4, of 100 lines: +6.1 (-1.1 to +20.8)
+  never looked at, 114 recordings: version 3 2433 lines, version 4 4505, mended 4490, false 42 = 0.9 (0.4 to 1.6) of 100, of version 3 2.0 (1.3 to 2.9); mended against version 4, of 100 lines: -0.3 (-1.4 to +0.5)
+  only in the first reading: ('VAC2019-510_20200526T070211Z',)
+  only in the second reading: ('BLE2019-705_20200404T225956Z',)
+  only in the second reading: ('BLE2019-705_20200522T015956Z',)
+  only in the second reading: ('WIL2018-504_20190913T093454Z',)
+  only in the first reading: ('p_hawaii_k_28_20180513_151000', '1')
+  only in the first reading: ('p_ladd_d_03_20090629_211115', '3')
+  only in the first reading: ('p_phr_b_08_20150605_144230', '4')
+  only in the first reading: ('p_phr_b_09_20160222_233345', '7')
+  only in the first reading: ('p_phr_b_13_20191116_151615', '5')
+  only in the second reading: ('p_ladd_d_03_20090629_211115', '5')
+  only in the second reading: ('p_phr_b_08_20150605_144230', '2')
+  only in the second reading: ('p_phr_b_09_20160222_233345', '5')
+  only in the second reading: ('p_phr_b_13_20191116_151615', '3')
+
+2 TAKE OUT, US Atlantic, 132 recordings
+  echoes gone, 18 dB up                                of   4736 /   4736: version 3 1407 = 29.7, version 4 2052 = 43.3, mended 2147 = 45.3 | mended less version 4 +2.0 (+0.3 to +4.4), less version 3 +15.6 (+11.2 to +21.6)
+  echoes gone, 14 to 18 dB                             of   4143 /   4143: version 3 1386 = 33.5, version 4 1340 = 32.3, mended 1367 = 33.0 | mended less version 4 +0.7 (+0.1 to +1.5), less version 3 -0.5 (-7.4 to +8.4)
+  echoes gone, 10 to 14 dB                             of   1138 /   1138: version 3 310 = 27.2, version 4 254 = 22.3, mended 257 = 22.6 | mended less version 4 +0.3 (+0.0 to +0.7), less version 3 -4.7 (-10.1 to +1.8)
+  straight clicks lost, 18 dB up                       of  13970 /  13970: version 3 191 = 1.4, version 4 203 = 1.5, mended 226 = 1.6 | mended less version 4 +0.2 (+0.0 to +0.5), less version 3 +0.3 (-0.2 to +0.9)
+  straight clicks lost, 14 to 18 dB                    of   3593 /   3593: version 3 132 = 3.7, version 4 56 = 1.6, mended 59 = 1.6 | mended less version 4 +0.1 (+0.0 to +0.3), less version 3 -2.0 (-3.5 to -0.6)
+  straight clicks lost, 10 to 14 dB                    of    782 /    782: version 3 28 = 3.6, version 4 23 = 2.9, mended 24 = 3.1 | mended less version 4 +0.1 (+0.0 to +0.5), less version 3 -0.5 (-1.6 to +0.4)
+  sounds 31 ms behind an echo lost, 18 dB up           of    170 /    170: version 3 7 = 4.1, version 4 16 = 9.4, mended 16 = 9.4 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +5.3 (+0.0 to +16.3)
+  sounds 31 ms behind an echo lost, 14 to 18 dB        of    250 /    250: version 3 52 = 20.8, version 4 15 = 6.0, mended 16 = 6.4 | mended less version 4 +0.4 (+0.0 to +1.6), less version 3 -14.4 (-22.2 to -6.0)
+  sounds 31 ms behind an echo lost, 10 to 14 dB        of    546 /    546: version 3 92 = 16.8, version 4 24 = 4.4, mended 28 = 5.1 | mended less version 4 +0.7 (+0.0 to +1.9), less version 3 -11.7 (-18.1 to -3.3)
+  sounds the judge does not know lost, 18 dB up        of  74409 /  74409: version 3 3618 = 4.9, version 4 7551 = 10.1, mended 7374 = 9.9 | mended less version 4 -0.2 (-0.8 to +0.3), less version 3 +5.0 (+3.0 to +7.5)
+  sounds the judge does not know lost, 14 to 18 dB     of  97598 /  97598: version 3 9491 = 9.7, version 4 7495 = 7.7, mended 7620 = 7.8 | mended less version 4 +0.1 (+0.0 to +0.3), less version 3 -1.9 (-3.8 to -0.0)
+  sounds the judge does not know lost, 10 to 14 dB     of 221274 / 221274: version 3 16132 = 7.3, version 4 11411 = 5.2, mended 11727 = 5.3 | mended less version 4 +0.1 (-0.0 to +0.4), less version 3 -2.0 (-3.0 to -1.1)
+  strange loud clicks laid at echoes, lost             of   1966 /   1930: version 3 34 = 1.7, version 4 65 = 3.3, mended 52 = 2.7 | mended less version 4 -0.6 (-2.0 to +0.7), less version 3 +1.0 (+0.3 to +1.8)
+  strange faint clicks laid at echoes, lost            of   1709 /   1731: version 3 404 = 23.6, version 4 277 = 16.2, mended 288 = 16.6 | mended less version 4 +0.4 (-0.9 to +1.8), less version 3 -7.0 (-10.6 to -3.5)
+  strange loud clicks laid anywhere, lost              of   2202 /   2200: version 3 3 = 0.1, version 4 5 = 0.2, mended 2 = 0.1 | mended less version 4 -0.1 (-0.4 to +0.0), less version 3 -0.0 (-0.3 to +0.1)
+  strange faint clicks laid anywhere, lost             of   1961 /   1965: version 3 27 = 1.4, version 4 23 = 1.2, mended 24 = 1.2 | mended less version 4 +0.0 (-0.4 to +0.6), less version 3 -0.2 (-0.9 to +0.6)
+  2022: echoes, 18 dB up, gone                         of     12 /     12: version 3 2 = 16.7, version 4 2 = 16.7, mended 2 = 16.7 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +0.0 (+0.0 to +0.0)
+  2023: echoes, 18 dB up, gone                         of      0 /      0: version 3 0 = 0.0, version 4 0 = 0.0, mended 0 = 0.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +0.0 (+0.0 to +0.0)
+  2024: echoes, 18 dB up, gone                         of      0 /      0: version 3 0 = 0.0, version 4 0 = 0.0, mended 0 = 0.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +0.0 (+0.0 to +0.0)
+  AE22023-705: echoes, 18 dB up, gone                  of    808 /    808: version 3 260 = 32.2, version 4 282 = 34.9, mended 282 = 34.9 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +2.7 (-2.4 to +23.1)
+  BLE2018-384: echoes, 18 dB up, gone                  of   2704 /   2704: version 3 741 = 27.4, version 4 1090 = 40.3, mended 1134 = 41.9 | mended less version 4 +1.6 (+0.0 to +4.8), less version 3 +14.5 (+8.7 to +22.4)
+  BLE2019-705: echoes, 18 dB up, gone                  of    284 /    284: version 3 73 = 25.7, version 4 158 = 55.6, mended 160 = 56.3 | mended less version 4 +0.7 (+0.0 to +2.5), less version 3 +30.6 (+12.3 to +45.7)
+  HAT2018-501: echoes, 18 dB up, gone                  of    274 /    274: version 3 97 = 35.4, version 4 163 = 59.5, mended 175 = 63.9 | mended less version 4 +4.4 (+0.0 to +7.2), less version 3 +28.5 (+0.0 to +35.2)
+  HAT2019-378: echoes, 18 dB up, gone                  of     59 /     59: version 3 8 = 13.6, version 4 18 = 30.5, mended 18 = 30.5 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +16.9 (+0.0 to +33.3)
+  SAV2018-509: echoes, 18 dB up, gone                  of    348 /    348: version 3 43 = 12.4, version 4 50 = 14.4, mended 87 = 25.0 | mended less version 4 +10.6 (+0.0 to +40.5), less version 3 +12.6 (+0.0 to +40.5)
+  VAC2018-510: echoes, 18 dB up, gone                  of    273 /    273: version 3 92 = 33.7, version 4 170 = 62.3, mended 170 = 62.3 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +28.6 (+7.4 to +38.3)
+  VAC2019-510: echoes, 18 dB up, gone                  of     69 /     69: version 3 46 = 66.7, version 4 60 = 87.0, mended 60 = 87.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +20.3 (+0.0 to +20.3)
+  WIL2018-504: echoes, 18 dB up, gone                  of    725 /    725: version 3 307 = 42.3, version 4 343 = 47.3, mended 343 = 47.3 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +5.0 (+0.0 to +19.7)
+
+2 TAKE OUT, islands, 145 recordings
+  at a line of version 3 or the new one, gone, 18 dB up of  23280 /  23122: version 3 4172 = 17.9, version 4 5170 = 22.2, mended 5182 = 22.4 | mended less version 4 +0.2 (-0.2 to +0.7), less version 3 +4.5 (+0.3 to +8.1)
+  at a line 40 ms later (chance), 18 dB up             of   8952 /   8933: version 3 20 = 0.2, version 4 48 = 0.5, mended 48 = 0.5 | mended less version 4 +0.0 (-0.0 to +0.0), less version 3 +0.3 (+0.2 to +0.5)
+  at neither, lost, 18 dB up                           of 106107 / 106284: version 3 107 = 0.1, version 4 222 = 0.2, mended 215 = 0.2 | mended less version 4 -0.0 (-0.0 to -0.0), less version 3 +0.1 (+0.0 to +0.2)
+  all sounds, gone, 14 to 18 dB                        of 118583 / 118583: version 3 17956 = 15.1, version 4 13390 = 11.3, mended 13355 = 11.3 | mended less version 4 -0.0 (-0.3 to +0.1), less version 3 -3.9 (-5.2 to -2.6)
+  all sounds, gone, 10 to 14 dB                        of 206348 / 206348: version 3 27543 = 13.3, version 4 18966 = 9.2, mended 18814 = 9.1 | mended less version 4 -0.1 (-0.3 to +0.1), less version 3 -4.2 (-5.5 to -3.0)
+  strange loud clicks laid at echoes, lost             of   2566 /   2582: version 3 15 = 0.6, version 4 19 = 0.7, mended 19 = 0.7 | mended less version 4 -0.0 (-0.1 to +0.1), less version 3 +0.2 (-0.1 to +0.4)
+  strange faint clicks laid at echoes, lost            of   2370 /   2369: version 3 718 = 30.3, version 4 379 = 16.0, mended 381 = 16.1 | mended less version 4 +0.1 (-0.3 to +0.5), less version 3 -14.2 (-17.0 to -11.4)
+  strange loud clicks laid anywhere, lost              of   2889 /   2888: version 3 0 = 0.0, version 4 0 = 0.0, mended 2 = 0.1 | mended less version 4 +0.1 (+0.0 to +0.2), less version 3 +0.1 (+0.0 to +0.2)
+  strange faint clicks laid anywhere, lost             of   2754 /   2755: version 3 74 = 2.7, version 4 38 = 1.4, mended 38 = 1.4 | mended less version 4 -0.0 (-0.2 to +0.3), less version 3 -1.3 (-2.0 to -0.6)
+  Howland: at a line, 18 dB up, gone                   of     28 /     28: version 3 1 = 3.6, version 4 1 = 3.6, mended 1 = 3.6 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +0.0 (+0.0 to +0.0)
+  Kauai: at a line, 18 dB up, gone                     of    427 /    427: version 3 134 = 31.4, version 4 175 = 41.0, mended 175 = 41.0 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +9.6 (+0.0 to +13.9)
+  Kona: at a line, 18 dB up, gone                      of   1148 /    940: version 3 172 = 15.0, version 4 262 = 22.8, mended 261 = 27.8 | mended less version 4 +4.9 (+0.0 to +8.5), less version 3 +12.8 (+5.8 to +19.9)
+  Ladd: at a line, 18 dB up, gone                      of   2979 /   2979: version 3 481 = 16.1, version 4 649 = 21.8, mended 649 = 21.8 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +5.6 (+0.6 to +8.1)
+  PHR A: at a line, 18 dB up, gone                     of    583 /    620: version 3 113 = 19.4, version 4 200 = 34.3, mended 216 = 34.8 | mended less version 4 +0.5 (-2.5 to +4.8), less version 3 +15.5 (+4.5 to +34.8)
+  PHR B north: at a line, 18 dB up, gone               of   2236 /   2238: version 3 200 = 8.9, version 4 260 = 11.6, mended 260 = 11.6 | mended less version 4 -0.0 (-0.0 to +0.0), less version 3 +2.7 (+0.2 to +4.6)
+  PHR B south: at a line, 18 dB up, gone               of   9206 /   9217: version 3 1517 = 16.5, version 4 2054 = 22.3, mended 2074 = 22.5 | mended less version 4 +0.2 (-0.1 to +0.7), less version 3 +6.0 (+2.9 to +9.9)
+  Saipan: at a line, 18 dB up, gone                    of   4641 /   4641: version 3 1347 = 29.0, version 4 1198 = 25.8, mended 1175 = 25.3 | mended less version 4 -0.5 (-1.1 to +0.9), less version 3 -3.7 (-11.0 to +11.0)
+  Wake east: at a line, 18 dB up, gone                 of   1923 /   1923: version 3 207 = 10.8, version 4 369 = 19.2, mended 369 = 19.2 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +8.4 (+1.7 to +25.3)
+  Wake west: at a line, 18 dB up, gone                 of    109 /    109: version 3 0 = 0.0, version 4 2 = 1.8, mended 2 = 1.8 | mended less version 4 +0.0 (+0.0 to +0.0), less version 3 +1.8 (+0.0 to +5.3)
+  (version 3 in the second reading)                    of  23280 /  23122: version 3 4172 = 17.9, version 4 5170 = 22.2, mended 4179 = 18.1 | mended less version 4 -4.1 (-7.5 to -0.2), less version 3 +0.2 (-0.0 to +0.4)
+
+3 DISTANCE, 4 WAVES, 5 GROUND: count4.py on each reading. 'old lines' are version 3, 'lines of version 1' the same in both
+
+VERSION 4
+
+3 DISTANCE, against four microphones. Learned: 1.53 km x (distance with the assumed depth, km) ^ 0.48
+  old lines, Blake, Savannah, Wilmington: 66 of 161 whales have a distance, 27 days; rank tie +0.68 (+0.39 to +0.87); within a factor of 1.5, of 100: assumed depth 43.9 (30.3 to 58.7), learned 74.2 (60.3 to 85.1), always 2.31 km 68.2 (50.0 to 81.4); learned less assumed +30.3 (+10.4 to +47.8), learned less always 2.31 km +6.1 (-5.9 to +21.4)
+  old lines, the shallow places: 13 of 18 whales have a distance, 8 days; rank tie +1.00 (+1.00 to +1.00); within a factor of 1.5, of 100: assumed depth 92.3 (72.7 to 100.0), learned 53.8 (20.0 to 85.7), always 2.31 km 7.7 (0.0 to 23.1); learned less assumed -38.5 (-71.4 to -7.7), learned less always 2.31 km +46.2 (+18.2 to +76.9)
+  new lines, Blake, Savannah, Wilmington (they vote): 89 of 161 whales have a distance, 36 days; rank tie +0.71 (+0.47 to +0.84); within a factor of 1.5, of 100: assumed depth 42.7 (28.4 to 55.7), learned 69.7 (55.4 to 80.6), always 2.31 km 68.5 (52.4 to 81.0); learned less assumed +27.0 (+10.7 to +42.4), learned less always 2.31 km +1.1 (-13.8 to +17.3)
+  new lines, the shallow places: 17 of 18 whales have a distance, 11 days; rank tie +1.00 (+1.00 to +1.00); within a factor of 1.5, of 100: assumed depth 88.2 (66.7 to 100.0), learned 58.8 (35.7 to 86.7), always 2.31 km 17.6 (0.0 to 33.3); learned less assumed -29.4 (-52.4 to +0.0), learned less always 2.31 km +41.2 (+16.7 to +71.4)
+
+4 WAVES: the tail of the echo against the height of the waves (ERA5), days of one recorder against each other
+  atlantic, old lines: 57 days of 10 recorders, 704 echoes; height +0.02, chance 0.44147; wind +0.32; noise +0.17; height with the noise taken out -0.02, chance 0.54576
+  atlantic, new lines: 67 days of 10 recorders, 892 echoes; height +0.05, chance 0.35130; wind +0.18; noise +0.19; height with the noise taken out -0.01, chance 0.51857
+  atlantic, the same 53 days: height, old +0.02, new -0.09
+  islands, old lines: 102 days of 21 recorders, 2326 echoes; height +0.39, chance 0.00012; wind +0.42; noise +0.37; height with the noise taken out +0.30, chance 0.00447
+  islands, new lines: 101 days of 20 recorders, 2907 echoes; height +0.19, chance 0.04395; wind +0.44; noise +0.42; height with the noise taken out +0.03, chance 0.40423
+  islands, the same 93 days: height, old +0.42, new +0.21
+
+5 GROUND at the islands, no vote
+  lines of version 1: 45 whales that count, 23 recordings, 11 hydrophones
+    what comes back, dB: two recordings of one hydrophone differ 0.60 times as much as any two, chance 0.0053; against T-3987 at 10 hydrophones, middle difference 2.56
+    stretch: two recordings of one hydrophone differ 0.78 times as much as any two, chance 0.0742; against T-3987 at 10 hydrophones, middle difference 0.12
+  lines of version 4: 57 whales that count, 32 recordings, 13 hydrophones
+    what comes back, dB: two recordings of one hydrophone differ 0.81 times as much as any two, chance 0.0470; against T-3987 at 12 hydrophones, middle difference 3.49
+    stretch: two recordings of one hydrophone differ 1.00 times as much as any two, chance 0.4798; against T-3987 at 12 hydrophones, middle difference 0.17
+
+MENDED (its program writes 'new' and 'version 4' for it)
+
+3 DISTANCE, against four microphones. Learned: 1.53 km x (distance with the assumed depth, km) ^ 0.48
+  old lines, Blake, Savannah, Wilmington: 66 of 161 whales have a distance, 27 days; rank tie +0.68 (+0.39 to +0.87); within a factor of 1.5, of 100: assumed depth 43.9 (30.3 to 58.7), learned 74.2 (60.3 to 85.1), always 2.31 km 68.2 (50.0 to 81.4); learned less assumed +30.3 (+10.4 to +47.8), learned less always 2.31 km +6.1 (-5.9 to +21.4)
+  old lines, the shallow places: 13 of 18 whales have a distance, 8 days; rank tie +1.00 (+1.00 to +1.00); within a factor of 1.5, of 100: assumed depth 92.3 (72.7 to 100.0), learned 53.8 (20.0 to 85.7), always 2.31 km 7.7 (0.0 to 23.1); learned less assumed -38.5 (-71.4 to -7.7), learned less always 2.31 km +46.2 (+18.2 to +76.9)
+  new lines, Blake, Savannah, Wilmington (they vote): 94 of 161 whales have a distance, 38 days; rank tie +0.74 (+0.51 to +0.86); within a factor of 1.5, of 100: assumed depth 41.5 (27.6 to 53.9), learned 71.3 (58.2 to 81.9), always 2.31 km 66.0 (50.0 to 79.0); learned less assumed +29.8 (+14.1 to +45.5), learned less always 2.31 km +5.3 (-10.3 to +22.7)
+  new lines, the shallow places: 17 of 18 whales have a distance, 11 days; rank tie +1.00 (+1.00 to +1.00); within a factor of 1.5, of 100: assumed depth 88.2 (66.7 to 100.0), learned 58.8 (35.7 to 86.7), always 2.31 km 17.6 (0.0 to 33.3); learned less assumed -29.4 (-52.4 to +0.0), learned less always 2.31 km +41.2 (+16.7 to +71.4)
+
+4 WAVES: the tail of the echo against the height of the waves (ERA5), days of one recorder against each other
+  atlantic, old lines: 57 days of 10 recorders, 704 echoes; height +0.02, chance 0.44147; wind +0.32; noise +0.17; height with the noise taken out -0.02, chance 0.54576
+  atlantic, new lines: 55 days of 9 recorders, 848 echoes; height +0.13, chance 0.18482; wind +0.43; noise +0.56; height with the noise taken out -0.03, chance 0.59421
+  atlantic, the same 43 days: height, old +0.16, new +0.07
+  islands, old lines: 102 days of 21 recorders, 2326 echoes; height +0.39, chance 0.00012; wind +0.42; noise +0.37; height with the noise taken out +0.30, chance 0.00447
+  islands, new lines: 103 days of 20 recorders, 3108 echoes; height +0.22, chance 0.02396; wind +0.39; noise +0.35; height with the noise taken out +0.10, chance 0.18410
+  islands, the same 95 days: height, old +0.43, new +0.23
+
+5 GROUND at the islands, no vote
+  lines of version 1: 45 whales that count, 23 recordings, 11 hydrophones
+    what comes back, dB: two recordings of one hydrophone differ 0.60 times as much as any two, chance 0.0053; against T-3987 at 10 hydrophones, middle difference 2.56
+    stretch: two recordings of one hydrophone differ 0.78 times as much as any two, chance 0.0742; against T-3987 at 10 hydrophones, middle difference 0.12
+  lines of version 4: 58 whales that count, 33 recordings, 13 hydrophones
+    what comes back, dB: two recordings of one hydrophone differ 0.76 times as much as any two, chance 0.0235; against T-3987 at 12 hydrophones, middle difference 3.49
+    stretch: two recordings of one hydrophone differ 1.00 times as much as any two, chance 0.4913; against T-3987 at 12 hydrophones, middle difference 0.15
+
+WAVES, asked afterwards: the tail against the steepness of the waves (height over period squared), days of a recorder against each other; Atlantic without lines at 540 to 556 ms, where the sounder beats
+  atlantic, version 3, height: +0.06, chance 0.36572, 46 days
+  atlantic, version 3, steepness: +0.44, chance 0.00289, 46 days
+  atlantic, version 4, height: +0.05, chance 0.36829, 54 days
+  atlantic, version 4, steepness: +0.41, chance 0.00237, 54 days
+  atlantic, mended, height: +0.13, chance 0.18482, 55 days
+  atlantic, mended, steepness: +0.45, chance 0.00113, 55 days
+  islands, version 3, height: +0.39, chance 0.00012, 102 days
+  islands, version 3, steepness: +0.41, chance 0.00009, 102 days
+  islands, version 4, height: +0.19, chance 0.04395, 101 days
+  islands, version 4, steepness: +0.44, chance 0.00003, 101 days
+  islands, mended, height: +0.22, chance 0.02396, 103 days
+  islands, mended, steepness: +0.35, chance 0.00066, 103 days

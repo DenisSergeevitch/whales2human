@@ -1,0 +1,5 @@
+file,sha256,from,what
+BLE2018-384.parquet,25e5e0070b5186a761e2e917a7b77800d824b531a34e4dfaf346671e39d05fd4,https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2018-384.parquet,"clicks, T-2986"
+BLE2018-508.parquet,85b678e7cf53485e5ae762612dd8cd792e5ae351fb4079a4af18bf26c3cd1d8b,https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2018-508.parquet,"clicks, T-2986"
+BLE2019-705.parquet,52991c7b17f5306b5c2b410b2bf3e795e2d6cd0e6f0ef7e3a60a7ad6afec94e8,https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2019-705.parquet,"clicks, T-2986"
+blake-codas-clicks.parquet,4e2c3fa7792784182948fd8977171f9cc84c3de634b2e8c2e3783493bb7dec61,https://github.com/lemonleks/whales2human/releases/download/coda-clicks-2/blake-codas-clicks.parquet,"clicks of the recordings that are not in T-2986, T-3099"

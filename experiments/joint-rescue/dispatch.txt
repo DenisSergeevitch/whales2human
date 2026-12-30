@@ -1,0 +1,13 @@
+T changed cells 29876 max abs 5.7220459e-06
+N changed cells 11381 max abs 2.38418579e-06
+N AA S X union changes 0 0 0 union FP misses 2640 2117
+N AB S X union changes 0 0 0 union FP misses 2640 2117
+N BA S X union changes 176 0 112 union FP misses 2673 2082
+N BB S X union changes 176 0 112 union FP misses 2673 2082
+V changed cells 11375 max abs 2.38418579e-06
+V AA S X union changes 0 0 0 union FP misses 3975 960
+V AB S X union changes 0 0 0 union FP misses 3975 960
+V BA S X union changes 208 0 46 union FP misses 3988 955
+V BB S X union changes 208 0 46 union FP misses 3988 955
+union changes over both panels {'AA': 0, 'AB': 0, 'BA': 158, 'BB': 158}
+more after refit than after changing scoring inputs True

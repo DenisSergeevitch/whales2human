@@ -1,0 +1,41 @@
+number,date,time,label,yes,a,b
+1,2018-04-16,15:50:00,sperm whale,1,sperm whale,sperm whale
+2,2018-04-12,02:30:00,sperm whale,1,sperm whale,sperm whale
+3,2018-04-03,13:15:00,nothing,0,not,cannot tell
+4,2018-04-18,21:15:00,humpback or fin whale,1,sperm whale,sperm whale
+5,2018-04-23,13:50:00,nothing,0,not,not
+6,2018-04-27,15:50:00,nothing,0,not,not
+7,2018-04-13,20:05:00,nothing,1,sperm whale,sperm whale
+8,2018-04-01,18:40:00,nothing,0,not,not
+9,2018-04-16,17:55:00,sperm whale,1,sperm whale,sperm whale
+10,2018-04-20,14:20:00,nothing,1,not,not
+11,2018-04-25,04:15:00,nothing,1,not,not
+12,2018-04-01,04:20:00,nothing,1,sperm whale,sperm whale
+13,2018-04-25,23:55:00,nothing,1,sperm whale,sperm whale
+14,2018-04-02,16:50:00,nothing,1,cannot tell,cannot tell
+15,2018-04-14,14:20:00,nothing,0,not,not
+16,2018-04-16,03:35:00,sperm whale,1,sperm whale,sperm whale
+17,2018-04-09,17:40:00,nothing,1,sperm whale,cannot tell
+18,2018-04-04,14:00:00,nothing,0,not,not
+19,2018-04-22,15:10:00,nothing,1,cannot tell,cannot tell
+20,2018-04-13,05:00:00,sperm whale,1,sperm whale,sperm whale
+21,2018-04-06,08:30:00,sperm whale,1,sperm whale,sperm whale
+22,2018-04-20,18:15:00,dolphins,1,sperm whale,cannot tell
+23,2018-04-03,07:10:00,nothing,0,not,not
+24,2018-04-13,05:55:00,nothing,1,sperm whale,sperm whale
+25,2018-04-06,04:00:00,nothing,0,not,cannot tell
+26,2018-04-27,16:05:00,nothing,1,cannot tell,cannot tell
+27,2018-04-08,23:00:00,nothing,1,sperm whale,sperm whale
+28,2018-04-16,16:15:00,sperm whale,1,sperm whale,sperm whale
+29,2018-04-20,18:20:00,dolphins,1,sperm whale,not
+30,2018-04-07,19:25:00,nothing,1,sperm whale,sperm whale
+31,2018-04-09,16:10:00,nothing,1,sperm whale,cannot tell
+32,2018-04-06,22:25:00,sperm whale,1,sperm whale,sperm whale
+33,2018-04-10,01:10:00,ship,1,cannot tell,cannot tell
+34,2018-04-02,11:30:00,nothing,0,not,not
+35,2018-04-15,23:10:00,nothing,1,sperm whale,sperm whale
+36,2018-04-17,09:50:00,humpback or fin whale,1,not,cannot tell
+37,2018-04-30,04:55:00,nothing,0,not,not
+38,2018-04-18,21:05:00,sperm whale,1,sperm whale,sperm whale
+39,2018-04-16,18:00:00,sperm whale,1,sperm whale,sperm whale
+40,2018-04-09,20:05:00,nothing,1,sperm whale,cannot tell

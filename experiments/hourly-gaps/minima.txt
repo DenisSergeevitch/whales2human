@@ -1,0 +1,16 @@
+cycle minimum displaced_centre_minus_midpoint_minus_k_hours_s
+-4 7 -269151/20000
+-3 19 -265551/20000
+-2 11 -1251378333333/100000000000
+-1 16 -258351/20000
+1 0 -258351/20000
+2 16 -126391833333/10000000000
+3 15 -66870499999/10000000000
+all 19 19
+drop -4 largest separate 19 joint 19
+drop -3 largest separate 16 joint 17
+drop -2 largest separate 19 joint 19
+drop -1 largest separate 19 joint 19
+drop 1 largest separate 19 joint 19
+drop 2 largest separate 19 joint 19
+drop 3 largest separate 19 joint 19

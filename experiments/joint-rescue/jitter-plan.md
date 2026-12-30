@@ -1,0 +1,18 @@
+# P3.3 · Does sharing a time pattern with the interference help Track?
+
+29 December 2026 · @eugeneasib with OpenAI Codex · [T-4992](https://github.com/DenisSergeevitch/whales2human/pull/4992) · [Track plan](https://github.com/eugeneasib/whales2human/blob/ba582c18a21b32d2101bcbb642f1090fa07236ef/experiments/joint-rescue/track-plan.md)
+
+This additional synthetic test was designed from the Track development results, while the first new run was in progress. We have checked calibration on the reused strict panels. We are testing one dependency of this simulator. No recording, source identity, listener outcome or discovery claim.
+
+**Question.** Does a common offset on all five pulses of the strong competitor preserve more detections of weak targets than offsets drawn independently per pulse? An adaptation to the relative timing assumed in training could make a nominal improvement fragile. The [first plan](track-plan.md) fixes all three models, cutoffs, target, 256 ms decision time, mixed conditions and angle test. Use those settings unchanged. Use only the default competitor bearing here. No refit on the new pairs and no changes to the target, reflection, replacement train, erasure, background noise or model inputs other than the resulting waveform.
+
+**Paired construction.** In each of N and V use mix indices 170000 through 173999, including all 4,000 pairs and their 2,000 weak targets. These are disjoint from training, development and the previous new test. For each draw create a separate PCG64 stream with `np.random.default_rng([STATES[tag], 92503, 8, i])`. Draw five integers uniformly and independently from −60 through 60 inclusive. Add only to the centers of the five pulses of the common competitor in [instrument.py](instrument.py), before the existing erasure.
+
+- **Common.** Repeat the first of these offsets five times. This preserves relative timing apart from the simulator's existing linear change of lag by pulse rank.
+- **Independent.** Use the five offsets in draw order. The first is identical to Common. Marginal shifts have the same distribution at each rank. Only their joint distribution changes.
+
+Both versions retain the same nominal pulse shape, time order, nearly opposing bearings and shared base offset. They can differ in pulse overlap, interference removed by the mask and which peaks anchor the detector. This test perturbs time structure within the model and does not isolate a particular feature or fully decorrelate sources.
+
+**Decision.** For each model report total and weak-pair background alarms, weak hits and strong hits. Flag any violation of the 40 overall or 20 weak-pair background caps. For each panel estimate the paired difference in Track weak hit rate, Common minus Independent. Use the same one-sided exact binomial limits and 0.05/4 tail as in the Track plan for the four gain/loss components in this comparison. Both lower bounds must be strictly positive to support a consistent decrease. Otherwise leave that prediction unsupported. Check counts again by marginal subtraction and limits by binomial tails. Report the paired differences for M and Local descriptively. A hit-rate contrast at a fixed cutoff does not imply the same false alarm rate.
+
+**Integrity checks.** Fail on invalid array indices, nonfinite results, changed metadata or changed original strict calibration. Compare waveform fingerprints for unchanged generation versus the original simulator and an explicit all-zero offset. Check that the added waveform difference for each pair agrees on target and paired background up to floating-point rounding. Do not select or exclude scenes according to these outcomes. A failed implementation check requires a documented correction and rerun before interpreting the test.

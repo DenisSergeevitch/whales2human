@@ -1,0 +1,26 @@
+061b to 061c
+earlier unique windows/reversed 56 0 pairs/A/B 126 125 126
+ click 1 U=1 one gap [0.4971,4.0265] after travel [-0.5029,4.0265] constant gap [1.2594,3.2630]
+ click 1 U=2.5 one gap [-1.0029,5.5265] after travel [-3.5029,5.5265] constant gap [-0.2406,4.7630]
+ click 10 U=1 one gap [-9.5327,-6.0033] after travel [-10.5327,-6.0033] constant gap [-8.7704,-6.7668]
+ click 10 U=2.5 one gap [-11.0327,-4.5033] after travel [-13.5327,-4.5033] constant gap [-10.2704,-5.2668]
+later unique windows/reversed 20 0 pairs/A/B 58 58 58
+ click 1 U=1 all gap [1.1472,3.5568]
+ click 1 U=2.5 all gap [-0.3528,5.0568]
+ click 10 U=1 all gap [-8.8826,-6.4730]
+ click 10 U=2.5 all gap [-10.3826,-4.9730]
+091b to 091a
+earlier unique windows/reversed 21 0 pairs/A/B 63 63 63
+ click 1 U=1 all gap [1.8297,4.2621]
+ click 1 U=1 one gap [1.8180,4.2702] after travel [0.8180,4.2702] constant gap [2.0438,4.0462]
+ click 1 U=2.5 all gap [0.3297,5.7621]
+ click 1 U=2.5 one gap [0.3180,5.7702] after travel [-2.1820,5.7702] constant gap [0.5438,5.5462]
+ click 10 U=1 all gap [-9.7824,-7.3500]
+ click 10 U=1 one gap [-9.7941,-7.3419] after travel [-10.7941,-7.3419] constant gap [-9.5683,-7.5659]
+ click 10 U=2.5 all gap [-11.2824,-5.8500]
+ click 10 U=2.5 one gap [-11.2941,-5.8419] after travel [-13.7941,-5.8419] constant gap [-11.0683,-6.0659]
+later unique windows/reversed 30 0 pairs/A/B 69 69 69
+ click 1 U=1 all gap [1.8774,4.3006]
+ click 1 U=2.5 all gap [0.3774,5.8006]
+ click 10 U=1 all gap [-9.7347,-7.3115]
+ click 10 U=2.5 all gap [-11.2347,-5.8115]

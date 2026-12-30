@@ -1,0 +1,89 @@
+=== untagged-listeners/after.py, late+two+skip. < as published, > mended
+4,6c4,6
+<   0.280 times as often: 0.039
+<   0.457 times as often: 0.153
+<   0.700 times as often: 0.375
+---
+>   0.280 times as often: 0.038
+>   0.457 times as often: 0.151
+>   0.700 times as often: 0.370
+9,14c9,14
+<   calls -90 s                                     52 departures, with a call   3.0, expected   4.6, p 0.230 (more: 0.870)
+<   calls -60 s                                     52 departures, with a call   4.0, expected   4.8, p 0.399 (more: 0.732)
+<   calls -30 s                                     52 departures, with a call   4.0, expected   5.0, p 0.350 (more: 0.778)
+<   calls +30 s                                     52 departures, with a call   5.0, expected   5.4, p 0.492 (more: 0.645)
+<   calls +60 s                                     52 departures, with a call   5.0, expected   5.4, p 0.474 (more: 0.655)
+<   calls +90 s                                     52 departures, with a call   5.0, expected   5.4, p 0.488 (more: 0.638)
+---
+>   calls -90 s                                     52 departures, with a call   3.0, expected   4.6, p 0.230 (more: 0.869)
+>   calls -60 s                                     52 departures, with a call   4.0, expected   4.8, p 0.400 (more: 0.731)
+>   calls -30 s                                     52 departures, with a call   4.0, expected   5.0, p 0.351 (more: 0.777)
+>   calls +30 s                                     52 departures, with a call   5.0, expected   5.4, p 0.498 (more: 0.639)
+>   calls +60 s                                     52 departures, with a call   5.0, expected   5.4, p 0.481 (more: 0.649)
+>   calls +90 s                                     52 departures, with a call   5.0, expected   5.3, p 0.495 (more: 0.631)
+21,24c21,24
+<   5 min, any whale's calls                        52 departures, with a call   1.5, expected   4.8, p 0.033 (more: 0.982)
+<   5 min, state not alike                          52 departures, with a call   0.5, expected   3.3, p 0.035 (more: 0.983)
+<   5 min, one known time                           37 departures, with a call   0.0, expected   2.5, p 0.059 (more: 1.000)
+<   5 min, without any one day: p 0.023 to 0.071, largest without 2015-03-31
+---
+>   5 min, any whale's calls                        52 departures, with a call   1.5, expected   4.8, p 0.034 (more: 0.981)
+>   5 min, state not alike                          52 departures, with a call   0.5, expected   3.3, p 0.036 (more: 0.982)
+>   5 min, one known time                           37 departures, with a call   0.0, expected   2.5, p 0.060 (more: 1.000)
+>   5 min, without any one day: p 0.023 to 0.072, largest without 2015-03-31
+
+=== leaving-along/after.py, late+two+skip. < as published, > mended
+6c6
+<   within 75 s                                    67 departures, 13 joint, 18 with a call: both  7, expected  4.5, p 0.052 (fewer: 0.993)
+---
+>   within 75 s                                    67 departures, 14 joint, 18 with a call: both  7, expected  5.0, p 0.115 (fewer: 0.977)
+17c17
+<   a call in the 10 min before leaving            67 departures, 12 joint, 13 with a call: both  7, expected  3.5, p 0.006 (fewer: 1.000)
+---
+>   a call in the 10 min before leaving            67 departures, 12 joint, 12 with a call: both  7, expected  3.4, p 0.004 (fewer: 1.000)
+
+=== start-clicking/after.py, clicks+dives. < as published, > mended
+2c2
+< dives begun together: 24, all silent: True, in 12 departures; so the silent dives are 39 departures
+---
+> dives begun together: 24, all silent: True, in 12 departures; so the silent dives are 33 departures
+12,14c12,14
+< silent dives in which a companion begins steady clicking more than 5 s before this whale: 4 of 51
+< whole days as the unit: each day left out by turns, by the list as it is and without shared clicks: +5% to +14%; -15% to -6%
+< change of the delay by the hour of the day, inside a whale: -5%, -8%
+---
+> silent dives in which a companion begins steady clicking more than 5 s before this whale: 4 of 45
+> whole days as the unit: each day left out by turns, by the list as it is and without shared clicks: +7% to +19%; -17% to -7%
+> change of the delay by the hour of the day, inside a whale: -5%, -9%
+17,19c17,19
+<   planted -18%: YES 16%, NO 0%, OPEN 84%
+<   planted -26%: YES 58%, NO 0%, OPEN 42%
+<   planted -33%: YES 92%, NO 0%, OPEN 8%
+---
+>   planted -18%: YES 10%, NO 0%, OPEN 90%
+>   planted -26%: YES 44%, NO 0%, OPEN 56%
+>   planted -33%: YES 80%, NO 0%, OPEN 20%
+
+=== start-clicking/by_animal.py, clicks+dives. < as published, > mended
+2,4c2,4
+<   by tag, as planned: 19 groups                               55 and  51   +10% (-6 to +29) p 0.284 |   -9% (-24 to +8) p 0.294
+<   by animal, names of S19A: 16 groups                         55 and  51    +7% (-9 to +26) p 0.432 |  -12% (-26 to +6) p 0.180
+<   by animal, with the likely wearer of 061a: 15 groups        55 and  51    +9% (-7 to +27) p 0.330 |  -10% (-23 to +5) p 0.242
+---
+>   by tag, as planned: 19 groups                               50 and  45   +13% (-5 to +36) p 0.197 |  -10% (-27 to +10) p 0.317
+>   by animal, names of S19A: 16 groups                         50 and  45    +9% (-9 to +31) p 0.354 |  -13% (-29 to +6) p 0.179
+>   by animal, with the likely wearer of 061a: 15 groups        50 and  45   +11% (-7 to +30) p 0.268 |  -11% (-26 to +6) p 0.240
+
+=== tail-slaps/after.py, clusters+night. < as published, > mended
+
+
+=== leaving-along/along.py, late+two+skip9 to late+two+skip17: how long did the clock of 078c skip? It is known only to lie between 9 and 17 s
+9 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+10 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+11 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+12 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+13 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+14 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+15 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+16 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996) | VERDICT NOT SHOWN
+17 s   planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836) |  together within 1 min 67 departures, 13 joint, 18 with a call: both 7, expected 4.9, p 0.088 (fewer: 0.985) | VERDICT NOT SHOWN

@@ -1,0 +1,2 @@
+single-fold checks 1070 signed phase-pair cases 105976 max offsets {1: 4, -1: 6}
+exact integer sample checks {'nonzero': 6000, 'classified': 15}

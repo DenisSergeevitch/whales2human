@@ -1,0 +1,4 @@
+400 studies without any effect: one moment from every cycle +0.006 (spread 0.078), every minute alike +0.049 (spread 0.077)
+as high as seen: 13.2% and 15.2%, both together 13.2%
+middle 95% of them: -0.167 to +0.138 and -0.120 to +0.180
+rough 95% limits for the first way, seen less the mean of these studies and their spread: +0.086 (-0.046 to +0.259)

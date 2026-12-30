@@ -1,0 +1,168 @@
+program,angle,fields,result,commands,note,written
+experiments/ascent-loss/run.py,reads it,roll,not run,,reads no angle of these tags: its roll() shifts a table,2026-12-27 00:18
+experiments/ascent-loss/test_loss.py,from its folder,,not run,,reads no angle of these tags: its roll() shifts a table,2026-12-27 00:18
+experiments/axis-tolerance/axis_audit.py,reads it,head pitch,same output,b127,,2026-12-27 06:51
+experiments/axis-tolerance/axis_dense.py,reads it,head pitch,same output,b130,,2026-12-27 06:51
+experiments/axis-tolerance/inputs.py,reads it,head pitch,read in by one that ran,,experiments/axis-tolerance/axis_audit.py,2026-12-27 06:51
+experiments/axis-tolerance/lower.py,from its folder,,same output,b129,,2026-12-27 06:51
+experiments/axis-tolerance/search.py,from its folder,,not run,,a long search on the excerpt of 090a on which its four neighbours print the same both ways,2026-12-27 06:51
+experiments/axis-tolerance/verify.py,reads it,head pitch,same output,b128,,2026-12-27 06:51
+experiments/bank-zero/check.py,reads it,Aw pitch roll,no repaired tag among its tags,b144,,2026-12-28 01:08
+experiments/bank-zero/score.py,reads it,Aw pitch roll,no repaired tag among its tags,b143,,2026-12-28 01:08
+experiments/body-axis/clock.py,reads it,Aw Mw head pitch,same output,b132,,2026-12-27 05:59
+experiments/body-axis/dip.py,reads it,Aw Mw,same output,b135,,2026-12-27 06:58
+experiments/body-axis/gram.py,reads it,Aw head pitch roll,same output,b131,,2026-12-27 06:38
+experiments/body-axis/magarc.py,from its folder,,same output,b138,,2026-12-27 06:59
+experiments/body-axis/magcheck.py,reads it,Mw,same output,b137,,2026-12-27 06:58
+experiments/body-axis/maggram.py,reads it,Mw,same output,b136,,2026-12-27 06:57
+experiments/body-axis/magnetic.py,reads it,Mw,same output,b133,,2026-12-27 06:57
+experiments/body-axis/magspline.py,from its folder,,same output,b139,,2026-12-27 06:58
+experiments/body-axis/paired.py,reads it,Aw Mw head pitch roll,not run,,reads no angle of these tags: names the fields only,2026-12-27 06:58
+experiments/body-axis/proof.py,reads it,head pitch,same output,b140,,2026-12-27 05:58
+experiments/body-axis/rigid.py,reads it,Aw Mw,same output,b134,,2026-12-27 06:37
+experiments/body-axis/robust.py,reads it,Aw Mw,same output,b141,,2026-12-27 06:37
+experiments/body-axis/strip.py,reads it,Aw,same output,b142,,2026-12-27 06:37
+experiments/body-clocks/run.py,from its folder,pitch,another output,b116,,2026-12-23 10:58
+experiments/body-clocks/sensors.py,reads it,pitch,read in by one that ran,,experiments/body-clocks/run.py,2026-12-23 10:58
+experiments/caller-click-ascent/climb_checks.py,reads it,pitch,same output,b126,,2026-12-26 13:27
+experiments/caller-own-climb/check.py,reads it,pitch roll,another output,b062,,2026-12-25 18:50
+experiments/caller-own-climb/posthoc.py,reads it,pitch,another output,b063,,2026-12-25 18:56
+experiments/caller-own-climb/posthoc2.py,reads it,roll,another output,b064,,2026-12-26 06:39
+experiments/caller-own-climb/score.py,reads it,pitch roll,another output,b061,,2026-12-25 18:46
+experiments/coda-turn/coda_turn.py,from its folder,,another output,b031 b032 b036,,2026-12-22 20:04
+experiments/coda-turn/heading_turn.py,reads it,head pitch,read in by one that ran,,experiments/coda-turn/coda_turn.py,2026-12-22 20:04
+experiments/coda-turn/recount.py,reads it,head pitch,another output,b033 b035,,2026-12-22 20:05
+experiments/coda-turn/review.py,from its folder,,another output,b034,,2026-12-22 20:59
+experiments/course-map/course_map.py,reads it,head pitch,another output,b001 b005 b008 b010 b011,,2026-12-22 20:08
+experiments/course-map/recount.py,reads it,head pitch,another output,b002 b003 b006 b007 b012,,2026-12-22 20:10
+experiments/course-map/review.py,from its folder,,another output,b004 b009,,2026-12-22 20:59
+experiments/course-minutes/course.py,from its folder,,another output,b015 b024,,2026-12-22 19:50
+experiments/course-minutes/heading_turn.py,reads it,head pitch,another output,b013 b014 b023 b029 b030,,2026-12-22 19:47
+experiments/course-minutes/lags.py,from its folder,,another output,b016,,2026-12-22 19:50
+experiments/course-minutes/recount.py,reads it,head pitch,another output,b017 b019 b026,,2026-12-22 19:50
+experiments/course-minutes/recount_same.py,reads it,head pitch,another output,b018 b020 b025 b027,,2026-12-22 19:50
+experiments/course-minutes/repaired.py,reads it,Aw Mw,another output,b021 b028,,2026-12-22 19:50
+experiments/course-minutes/review.py,from its folder,,another output,b022,,2026-12-22 20:30
+experiments/course-sound/check.py,reads it,Aw Mw,another output,b100,,2026-12-24 13:18
+experiments/descent-coordination/context.py,reads it,Aw,another output,b119,,2026-12-26 09:10
+experiments/descent-coordination/paths.py,from its folder,,same output,b120,,2026-12-26 09:10
+experiments/dreams/held.py,reads it,Aw pitch,another output,b117,,2026-12-23 00:49
+experiments/exchange-state/own.py,reads it,pitch,another output,b118,,2026-12-24 07:37
+experiments/fast-call-surface/after.py,from its folder,,not run,,reads no angle of these tags: annotation tables only,2026-12-24 08:52
+experiments/fast-call-surface/birth.py,from its folder,,not run,,reads no angle of these tags: annotation tables only,2026-12-24 08:45
+experiments/fast-call-surface/by_type.py,from its folder,,another output,b105,,2026-12-24 09:01
+experiments/fast-call-surface/check.py,reads it,pitch,another output,b106,,2026-12-24 08:57
+experiments/fast-call-surface/common.py,from its folder,,read in by one that ran,,experiments/fast-call-surface/tags.py,2026-12-24 08:45
+experiments/fast-call-surface/made_up.py,from its folder,,not run,,reads no angle of these tags: annotation tables only,2026-12-24 08:45
+experiments/fast-call-surface/pairs.py,from its folder,,same output,b104,,2026-12-24 08:52
+experiments/fast-call-surface/tags.py,reads it,pitch,another output,b103,,2026-12-24 08:45
+experiments/flank-clock/check.py,reads it,head pitch roll,not run,,needs the sound of S07 or only tests its programs,2026-12-27 02:17
+experiments/forecast-peeks/adapters/116.py,reads it,pitch,not run,,a tool,2026-12-24 09:52
+experiments/forecast-peeks/adapters/121.py,reads it,head pitch roll,not run,,a tool,2026-12-24 09:52
+experiments/forecast-peeks/adapters/21.py,reads it,pitch,not run,,a tool,2026-12-24 09:52
+experiments/forecast-peeks/adapters/59.py,reads it,pitch,not run,,a tool,2026-12-24 09:52
+experiments/forecast-peeks/adapters/67.py,reads it,head pitch,not run,,a tool,2026-12-24 09:52
+experiments/forecast-peeks/checks/repair_59.py,reads it,pitch,not run,,a tool,2026-12-24 09:52
+experiments/fork-onsets.py,reads it,Aw,another output,b037,,2026-12-26 13:19
+experiments/gap-listener/check.py,reads it,pitch,another output,b121,,2026-12-24 07:23
+experiments/heading-dwell/check.py,reads it,head pitch roll,another output,b044,,2026-12-23 17:16
+experiments/heading-dwell/score.py,reads it,Aw Mw head pitch roll,another output,b044,,2026-12-23 17:13
+experiments/identity_coda_turn.py,reads it,pitch roll,another output,b112,,2026-12-23 07:55
+experiments/identity_coda_turn_check.py,reads it,head pitch roll,another output,b113,,2026-12-25 18:46
+experiments/largest-hidden-effect/after.py,from its folder,,another output,b053,,2026-12-24 12:39
+experiments/largest-hidden-effect/after_review.py,from its folder,,another output,b051,,2026-12-24 13:07
+experiments/largest-hidden-effect/check.py,reads it,Aw head pitch,another output,b050,,2026-12-24 12:31
+experiments/largest-hidden-effect/from_note.py,reads it,Aw head pitch,another output,b052,,2026-12-24 15:26
+experiments/largest-hidden-effect/limit.py,reads it,Aw head pitch,another output,b049,,2026-12-24 12:31
+experiments/largest-hidden-effect/review_artefact.py,from its folder,,another output,b054,,2026-12-24 12:55
+experiments/largest-hidden-effect/review_check.py,reads it,Aw head pitch,another output,b055,,2026-12-24 12:55
+experiments/listener-shift/check.py,reads it,head pitch roll,another output,b058,,2026-12-23 18:36
+experiments/listener-shift/review.py,from its folder,,another output,b059,,2026-12-25 17:16
+experiments/listener-shift/run.py,reads it,head pitch roll,another output,b056 b057,,2026-12-23 18:33
+experiments/listener-shift/test_shift.py,from its folder,,another output,b060,,2026-12-23 18:39
+experiments/lunge-together/check.py,reads it,roll,not run,,reads no angle of these tags: humpback whales,2026-12-24 00:42
+experiments/lunge-together/look.py,reads it,pitch roll,not run,,reads no angle of these tags: humpback whales,2026-12-24 00:42
+experiments/marked-cadence/check.py,reads it,head pitch roll,another output,b078,,2026-12-22 13:48
+experiments/marked-cadence/events.py,reads it,head pitch roll,read in by one that ran,,experiments/marked-cadence/score.py,2026-12-22 13:48
+experiments/marked-cadence/score.py,from its folder,,another output,b076 b077 b079 b080,,2026-12-22 13:48
+experiments/marked-cadence/support.py,from its folder,,another output,b079 b080,,2026-12-22 13:54
+experiments/marked-cadence/test.py,from its folder,,same output,b081,,2026-12-22 13:48
+experiments/next-type/after.py,from its folder,,another output,b089,,2026-12-24 22:02
+experiments/next-type/check.py,reads it,pitch,another output,b088,,2026-12-24 22:02
+experiments/next-type/score.py,reads it,pitch,another output,b087,,2026-12-24 21:59
+experiments/next-type/supply.py,from its folder,,another output,b090,,2026-12-24 22:08
+experiments/null-sensitivity/a1.py,from its folder,pitch,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a124_common.py,reads it,pitch roll,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a2.py,from its folder,pitch roll,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a35_common.py,reads it,head pitch roll,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a35_gates.py,from its folder,head pitch roll,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a5.py,from its folder,pitch,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a6.py,from its folder,,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/a8.py,from its folder,,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/check.py,reads it,pitch roll,not run,,a simulation of hours,2026-12-25 02:06
+experiments/null-sensitivity/real_s.py,from its folder,pitch roll,not run,,a simulation of hours,2026-12-24 17:51
+experiments/null-sensitivity/w678.py,reads it,Aw pitch,not run,,a simulation of hours,2026-12-24 17:51
+experiments/off-whale-audit/offtimes.py,reads it,pitch roll,same output,b124,,2026-12-23 23:27
+experiments/paired-effort/check.py,reads it,Aw,same output,b122,,2026-12-23 23:36
+experiments/paired-effort/score.py,reads it,Aw,read in by one that ran,,experiments/paired-effort/check.py,2026-12-23 23:36
+experiments/path-check/run.py,reads it,roll,not run,,reads no angle of these tags: its roll() shifts a table,2026-12-27 01:11
+experiments/path-check/test_path.py,from its folder,,not run,,reads no angle of these tags: its roll() shifts a table,2026-12-27 01:11
+experiments/pitch-clock/verify.py,reads it,pitch,same output,b125,,2026-12-27 06:14
+experiments/pitch_neighbour.py,reads it,Aw,another output,b038,,2026-12-24 03:10
+experiments/playback-size/after.py,from its folder,,another output,b110,,2026-12-24 13:33
+experiments/playback-size/check.py,reads it,head pitch,another output,b109,,2026-12-24 13:33
+experiments/playback-size/plays.py,reads it,head pitch,another output,b107 b108,,2026-12-24 13:27
+experiments/playback-size/review_check.py,reads it,head pitch,another output,b111,,2026-12-24 13:39
+experiments/precall-roll-frame/score.py,reads it,head pitch roll,another output,b065,,2026-12-23 19:59
+experiments/recheck-belly-projection/check.py,reads it,pitch roll,not run,,needs a pinned Git base; its page names the drift,2026-12-25 15:58
+experiments/recheck-blue-partner-motion-vs-local-phase-decoy/check.py,reads it,pitch roll,not run,,reads no angle of these tags: blue whales,2026-12-26 09:09
+experiments/recheck-nonfocal-turn-concentration/check.py,from its folder,,another output,b074,,2026-12-26 08:47
+experiments/recheck-nonfocal-turn-concentration/score.py,reads it,head pitch,another output,b073 b074,,2026-12-26 08:47
+experiments/recheck-paired-coda-pitch-phase/check.py,from its folder,,another output,b069,,2026-12-26 09:13
+experiments/recheck-paired-coda-pitch-phase/phase.py,reads it,pitch,read in by one that ran,,experiments/recheck-paired-coda-pitch-phase/score.py,2026-12-26 09:13
+experiments/recheck-paired-coda-pitch-phase/score.py,from its folder,,another output,b068,,2026-12-26 09:13
+experiments/recheck-paired-rest-gap/check.py,reads it,pitch,another output,b075,,2026-12-25 17:12
+experiments/recheck-paired-rest-gap/score.py,reads it,pitch,another output,b075,,2026-12-25 17:12
+experiments/recheck-return-clock-profile/check.py,from its folder,,another output,b072,,2026-12-25 21:59
+experiments/recheck-return-clock-profile/score.py,reads it,Aw Mw head pitch roll,another output,b071,,2026-12-25 21:59
+experiments/recheck-stroke-period/check.py,reads it,pitch,another output,b070,,2026-12-25 16:01
+experiments/recheck-stroke-period/replay.py,reads it,pitch,another output,b070,,2026-12-25 15:59
+experiments/rest-compass/score.py,reads it,Aw Mw,not run,,reads no angle of these tags: humpback whales,2026-12-23 23:56
+experiments/rest-compass/without.py,reads it,Aw,not run,,reads no angle of these tags: humpback whales,2026-12-24 19:21
+experiments/scan_neighbour.py,reads it,Aw Mw,another output,b039,,2026-12-24 02:44
+experiments/setting-dive/after.py,from its folder,,another output,b086,,2026-12-24 21:21
+experiments/setting-dive/check.py,reads it,pitch,another output,b084,,2026-12-24 21:21
+experiments/setting-dive/setting.py,reads it,pitch,another output,b082,,2026-12-24 21:19
+experiments/setting-dive/tempo.py,from its folder,,another output,b083,,2026-12-24 21:26
+experiments/setting-dive/tempo_check.py,reads it,pitch,another output,b085,,2026-12-24 21:29
+experiments/shared-rerun/corrected.py,reads it,Mw head,not run,,a tool,2026-12-24 10:11
+experiments/signed_bearing_overlap.py,reads it,Aw Mw head pitch roll,not run,,needs the sound of S07 or only tests its programs,2026-12-22 11:55
+experiments/signed_bearing_overlap_check.py,reads it,Aw Mw head pitch,not run,,needs the sound of S07 or only tests its programs,2026-12-22 11:55
+experiments/silent-sleep/check.py,reads it,Aw,same output,b123,,2026-12-23 23:16
+experiments/tagged-course/norway/after.py,from its folder,,not run,,reads no angle of these tags: whales off Norway,2026-12-27 10:10
+experiments/tagged-course/norway/norway.py,reads it,head pitch,another output,b101,,2026-12-27 08:30
+experiments/tagged-course/third/second.py,reads it,head pitch,another output,b102,,2026-12-25 06:18
+experiments/text-after-rule/readers/10/calc.py,reads it,pitch,another output,b114 b115,,2026-12-24 08:57
+experiments/third-listener/audit.py,from its folder,,not run,,needs the sound of S07 or only tests its programs,2026-12-26 09:10
+experiments/third-listener/social.py,reads it,pitch,not run,,needs the sound of S07 or only tests its programs,2026-12-26 09:10
+experiments/third-listener/social_checks.py,from its folder,,not run,,needs the sound of S07 or only tests its programs,2026-12-26 09:10
+experiments/third-listener/sources.py,from its folder,,not run,,needs the sound of S07 or only tests its programs,2026-12-26 09:10
+experiments/third-listener/test_methods.py,from its folder,,not run,,needs the sound of S07 or only tests its programs,2026-12-26 09:10
+experiments/third_voice_turn.py,reads it,head pitch roll,another output,b040,,2026-12-26 08:34
+experiments/third_voice_turn_check.py,reads it,head pitch roll,another output,b043,,2026-12-26 08:37
+experiments/third_voice_turn_corrected.py,reads it,head pitch roll,another output,b041,,2026-12-26 13:27
+experiments/third_voice_turn_posthoc.py,reads it,head pitch roll,another output,b042,,2026-12-26 08:43
+experiments/tilt-or-travel/check.py,reads it,pitch,another output,b094,,2026-12-23 06:37
+experiments/tilt-or-travel/earlier_check.py,from its folder,,another output,b097,,2026-12-23 12:13
+experiments/tilt-or-travel/magnitude_check.py,from its folder,,another output,b098,,2026-12-24 09:32
+experiments/tilt-or-travel/rise.py,from its folder,,another output,b095,,2026-12-23 11:39
+experiments/tilt-or-travel/rise_check.py,reads it,pitch,another output,b096,,2026-12-23 11:39
+experiments/tilt-or-travel/score.py,reads it,pitch,another output,b093,,2026-12-23 06:37
+experiments/tilt-or-travel/third.py,from its folder,,another output,b099,,2026-12-23 06:48
+experiments/two-forms-apart/one_whale.py,reads it,pitch,another output,b091,,2026-12-24 20:53
+experiments/two-forms-apart/one_whale_check.py,reads it,pitch,another output,b092,,2026-12-24 20:55
+experiments/wearer-rotation-match/check.py,reads it,Aw Mw,not run,,needs the sound of S07 or only tests its programs,2026-12-25 11:10
+experiments/which-sensor/attack.py,from its folder,,another output,b046,,2026-12-24 12:59
+experiments/which-sensor/drift.py,reads it,head pitch,another output,b048,,2026-12-24 13:03
+experiments/which-sensor/models.py,from its folder,,another output,b047,,2026-12-24 16:42
+experiments/which-sensor/which_sensor.py,reads it,pitch roll,another output,b045,,2026-12-24 12:41

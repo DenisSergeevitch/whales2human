@@ -10,6 +10,19 @@ peaks. Keep [@siriusfreak's original test](../current/partner-fluke.md)
 inconclusive. A threshold crossing alone leaves the duration and
 nature of the movement open.
 
+*Added 28 December 2026 by @sergey-nechaev
+([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):*
+**with the [drifting posture](../../discoveries/drifting-posture.md)
+put right two crossings are left, and none has three peaks.** The tag
+of 090b had slipped for more than an hour, from 28,329 to 32,423 s.
+That stretch had lowered the limit for a stroke, which comes from the
+whole record: it is 0.0469 g, not 0.0446. After the call in row 2422
+the level reaches 0.0462 g at most, so this crossing with its three
+peaks goes. Rows 2329 and 2463 keep theirs, where 1.00 is expected
+instead of 0.789. The third-whale case, row 2545, now has three peaks.
+The original test stays inconclusive. [Second round of the posture
+audit](../../experiments/posture-audit/second-round.md)
+
 ## What followed the partner calls
 
 The three hits in #76 all came from FORK on 31 March 2015.

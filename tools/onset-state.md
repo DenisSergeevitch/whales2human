@@ -149,7 +149,7 @@ A third agent then read the page against the outputs. [Its findings and what was
 - **Three windows and one curve.** A real state can have another shape.
 - **The fitted strengths come from the same tables,** one number for each set. The ends of a range are not what the tables show. They are what the tables do not exclude, and for C they understate it.
 - **"Moved" by the plan's rule compares two cells as if they were apart.** Study by study it was counted only for the fitted cells of `minute` and of `quarter` fitted to the 15 s. Every other "not moved" on this page is by the plan's rule.
-- **No response was put in.** What each comparison finds of a planted response is in T-4217, for moved bouts only. G has no such number.
+- **No response was put in.** What each comparison finds of a planted response is in T-4217, for moved bouts only. G has no such number. *Note of 29 December 2026: [T-5027](onset-planted.md) put the responses of T-4217 into the worlds of this page. At the ends of what the tables allow, a state of the minute before takes a silence of one listener in twenty from 46% of studies found by A to 16 and 78%. By the plan's rule none of the five that kept their rate here kept its sight: D moves by up to 4 points as a page would call it, G by 6 against a state of the 15 s and not at all against a state of the minute, where it is fair by construction, and E sees little of a silence in any world.*
 - **One place and one kind of record.** Northeast Channel, one detector, 5-s steps, recordings of 5 and 9 minutes.
 - **Weeks redrawn come from the weeks we have,** 59 and 26. Fixed records were not run.
 - **Exploratory.** I had every output of T-4217 and T-2748 before the plan.
@@ -171,7 +171,7 @@ print(false_alarm(my_test, state="noise", studies=200))             # also "comp
 ```sh
 python3 -I experiments/onset-shared-state/state.py | diff experiments/onset-shared-state/output.txt -     # 18 minutes on twelve cores
 python3 -I experiments/onset-shared-state/state.py --measure                                              # what the tables show, seconds
-python3 -I tools/test_onset_bench.py                                                                      # 34 tests
+python3 -I tools/test_onset_bench.py                                                                      # 37 tests
 python3 -I experiments/onset-shared-state/extra.py | diff experiments/onset-shared-state/extra.txt -      # the six runs after the first, 7 minutes on fourteen cores
 python3 -I experiments/onset-shared-state/recount.py measure                                              # the second program
 python3 -I tools/onset_bench.py | diff experiments/onset-bench/output.txt -                               # the table of T-4217, unchanged

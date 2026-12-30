@@ -1,0 +1,46 @@
+Dominates 39 270 changes in A +0.188275 +0.073865 +0.006808 +0.018913
+Dominates 140 315 changes in A +0.076520 +0.024252 +0.015886 +0.015351
+Witness 168 0 min A-B 0.222306 rescan shifts 0 0 0 0 strict True
+Witness 168 45 min A-B 0.182208 rescan shifts 0 0 0 0 strict True
+Witness 168 90 min A-B 0.210773 rescan shifts 0 0 0 0 strict True
+Witness 168 315 min A-B 0.232969 rescan shifts 0 0 0 0 strict True
+Dominates 169 45 changes in A +0.044371 +0.013952 +0.001241 +0.040968
+Witness 220 45 min A-B 0.400747 rescan shifts 2 0 0 0 strict True
+Witness 220 180 min A-B 0.460965 rescan shifts 0 0 0 0 strict True
+Witness 220 225 min A-B 0.455026 rescan shifts 0 0 0 0 strict True
+Angle order 0 45 90 135 180 225 270 315
+visible total, any fixed, both, fixed A at least original on all faces 249 249 249 2
+fixed 203 222 189 194 217 206 157 148
+both 197 218 188 190 213 204 154 146
+20191028 3 3 3 0
+20191029 6 6 6 0
+20191030 37 37 37 0
+20191031 12 12 12 0
+20191101 34 34 34 2
+20191102 75 75 75 0
+20191104 6 6 6 0
+20191105 35 35 35 0
+20191106 24 24 24 0
+20191111 17 17 17 0
+gap total, any fixed, both, fixed A at least original on all faces 48 45 45 1
+fixed 28 44 36 31 30 31 26 23
+both 28 44 35 30 30 31 26 23
+20191028 6 6 6 1
+20191030 12 12 12 0
+20191031 2 2 2 0
+20191101 3 3 3 0
+20191102 17 15 15 0
+20191104 2 2 2 0
+20191105 6 5 5 0
+Omit day fixed 0.916667 0.967742
+Omit day both 0.916667 0.967742
+unlisted total, any fixed, both, fixed A at least original on all faces 13 13 13 0
+fixed 9 13 10 8 8 9 7 7
+both 9 13 10 8 8 9 7 7
+20191030 3 3 3 0
+20191101 2 2 2 0
+20191102 4 4 4 0
+20191104 2 2 2 0
+20191105 2 2 2 0
+Probe 168 fixed [0, 45, 90, 315] both [0, 45, 90, 315] dominates []
+Probe 220 fixed [45, 180, 225] both [45, 180, 225] dominates []

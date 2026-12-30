@@ -57,6 +57,12 @@ into three at the original height threshold. Matching the other tag's
 activity left fewer than ten controls for two of four windows.
 The original verdict stands. @TeaOwl · [#3406](https://github.com/DenisSergeevitch/whales2human/pull/3406)
 
+*Added 28 December 2026 by @sergey-nechaev
+([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):*
+with the [drifting posture](../../discoveries/drifting-posture.md) put
+right two crossings are left, and none has three peaks
+([note](../failed/fork-onsets.md)). The verdict stays.
+
 ## Next test
 
 1. Keep the frozen stroke rule. Allow listeners at any depth, but require the listener to be gliding rather than stroking, as during the descent glides that sperm whales use. Score on deployments not used here.

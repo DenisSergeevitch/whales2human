@@ -1,0 +1,21 @@
+106a {'rows': 105, 'type': 62, 'overlap': 8, 'role': 22, 'edge': 61, 'attachment': 5, 'cells': 1, 'T': 3, 'C': 3, 'unsupported': 2, 'bouts': 1}
+061b {'rows': 1270, 'type': 436, 'role': 318, 'overlap': 253, 'unsupported': 193, 'cells': 11, 'T': 53, 'C': 17, 'bouts': 9}
+078a {'rows': 182, 'type': 38, 'overlap': 44, 'role': 52, 'cells': 3, 'T': 15, 'C': 8, 'unsupported': 25, 'bouts': 3}
+085a {'rows': 427, 'role': 172, 'overlap': 136, 'type': 54, 'unsupported': 55, 'cells': 3, 'T': 6, 'C': 4, 'bouts': 2}
+090b {'rows': 295, 'type': 52, 'overlap': 103, 'role': 34, 'unsupported': 99, 'cells': 1, 'T': 6, 'C': 1, 'bouts': 1}
+100b {'rows': 173, 'type': 30, 'role': 46, 'overlap': 49, 'unsupported': 46, 'cells': 1, 'T': 1, 'C': 1, 'bouts': 1}
+total {'rows': 2452, 'type': 672, 'overlap': 593, 'role': 644, 'edge': 61, 'attachment': 5, 'cells': 20, 'T': 84, 'C': 34, 'unsupported': 420, 'bouts': 17}
+106a original gain shared -0.2919265 isolated +0.0000789 shared /60 0
+061b original gain shared -0.3018947 isolated +0.0000789 shared /60 0
+078a original gain shared -0.0309142 isolated +0.0000789 shared /60 0
+085a original gain shared -0.2922874 isolated +0.0000789 shared /60 0
+090b original gain shared -0.2551639 isolated +0.0000789 shared /60 0
+100b original gain shared -0.1951836 isolated +0.0000789 shared /60 0
+original 0 [0.0000,0.0004] 1 [0.0000,0.0006] 1 [0.0000,0.0006] difference -0.0001 ±0.0002
+106a matched gain shared +1.0000000 isolated +1.0000000 shared /60 42
+061b matched gain shared +1.0000000 isolated +1.0000000 shared /60 60
+078a matched gain shared +1.0000000 isolated +1.0000000 shared /60 60
+085a matched gain shared +1.0000000 isolated +1.0000000 shared /60 60
+090b matched gain shared +1.0000000 isolated +1.0000000 shared /60 59
+100b matched gain shared +1.0000000 isolated +1.0000000 shared /60 59
+matched 10000 [0.9996,1.0000] 10000 [0.9996,1.0000] 10000 [0.9996,1.0000] difference +0.0000 ±0.0000

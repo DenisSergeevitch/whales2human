@@ -1,0 +1,58 @@
+opposite 33 equal dates
+omit none fixed -49/4400 common 0 step 0 only zero True free 12/1925
+  signed early/late weights (-31/660, 0) (1/55, -23/660) (-1/20, -74/165) (0, -11/60)
+  fixed p 00=1 01=1/10 10=0 11=0
+  common p 00=1 01=0 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,12/35) 10=(0,0) 11=(0,0)
+omit 091b fixed -1/88 common 0 step 0 only zero True free 72/9625
+  free (low, high) 00=(1,1) 01=(0,12/35) 10=(0,0) 11=(0,0)
+omit 097a fixed -1/88 common 0 step 0 only zero True free 72/9625
+  free (low, high) 00=(1,1) 01=(0,12/35) 10=(0,0) 11=(0,0)
+omit 100b fixed -7/1000 common 1/2750 step 1/55 only zero False free 2/125
+  common p 00=1 01=1/55 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,2/5) 10=(0,0) 11=(0,0)
+omit 115b fixed -519/27500 common 0 step 0 only zero True free 0
+omit 134a fixed -1/88 common 0 step 0 only zero True free 72/9625
+  free (low, high) 00=(1,1) 01=(0,12/35) 10=(0,0) 11=(0,0)
+omit 140b fixed -21/27500 common 16/7975 step 4/87 only zero False free 3/275
+  common p 00=1 01=4/87 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,1/2) 10=(0,0) 11=(0,0)
+opposite equal cases
+omit none fixed -73/3300 common 0 step 0 only zero True free 0
+  signed early/late weights (-1/11, 0) (0, -1/33) (-1/11, -8/33) (0, -4/33)
+  fixed p 00=1 01=0 10=0 11=0
+  common p 00=1 01=0 10=0 11=0
+all 82 equal dates
+omit none fixed -5289/26312000 common 165997/155353385 step 5876/122809 only zero False free 6647/784960
+  signed early/late weights (-17/1012, 0) (17/880, -501/20240) (-3/184, -45/176) (0, -41/1196)
+  fixed p 00=1 01=1/10 10=0 11=0
+  common p 00=1 01=5876/122809 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,391/892) 10=(0,0) 11=(0,0)
+omit 091b fixed 177/1771000 common 102152/78481865 step 452/8863 only zero False free 6647/686840
+  common p 00=1 01=452/8863 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,391/892) 10=(0,0) 11=(0,0)
+omit 097a fixed 7867/23023000 common 1327976/970977315 step 5876/109653 only zero False free 6647/686840
+  common p 00=1 01=5876/109653 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,391/892) 10=(0,0) 11=(0,0)
+omit 100b fixed 1069/523250 common 12493/4767210 step 403/5922 only zero False free 23/1785
+  common p 00=1 01=403/5922 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,23/51) 10=(0,0) 11=(0,0)
+omit 115b fixed -20393/3289000 common 0 step 0 only zero True free 1/85008
+  free (low, high) 00=(1,1) 01=(23/24,1) 10=(0,0) 11=(0,0)
+omit 133a fixed -5289/23023000 common 1327976/1087473695 step 5876/122809 only zero False free 6647/686840
+  common p 00=1 01=5876/122809 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,391/892) 10=(0,0) 11=(0,0)
+omit 134a fixed 3943/3289000 common 1327976/796232745 step 5876/89919 only zero False free 6647/686840
+  common p 00=1 01=5876/89919 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,391/892) 10=(0,0) 11=(0,0)
+omit 140b fixed 3687/1001000 common 7514/1983905 step 442/5153 only zero False free 17/1540
+  common p 00=1 01=442/5153 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,1/2) 10=(0,0) 11=(0,0)
+omit 143a fixed -5289/23023000 common 1327976/1087473695 step 5876/122809 only zero False free 6647/686840
+  common p 00=1 01=5876/122809 10=0 11=0
+  free (low, high) 00=(1,1) 01=(0,391/892) 10=(0,0) 11=(0,0)
+all equal cases
+omit none fixed -73/8200 common 0 step 0 only zero True free 0
+  signed early/late weights (-3/82, 0) (0, -1/82) (-3/82, -4/41) (0, -2/41)
+  fixed p 00=1 01=0 10=0 11=0
+  common p 00=1 01=0 10=0 11=0

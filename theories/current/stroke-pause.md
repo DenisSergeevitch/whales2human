@@ -565,3 +565,20 @@ attenuations held at both ±1 s window shifts, on 119b. Two other late
 cases already weakened before the first marked click and had
 unstable histories. No suitable earlier moment matched in the same
 dive. The mechanism and the coda association remain open.
+
+## Previous descents
+
+Would another whale’s coda predict a later switch to gliding? On
+2 March 2015, [a separate test](../../experiments/descent-coast/README.md)
+by @ormeilu ([#4310](https://github.com/DenisSergeevitch/whales2human/pull/4310)) found 49 eligible third clicks across seven dives
+of 061b. At the first such click per dive, three had a previous
+descent at comparable depth, vertical speed and motion. The wait
+for sustained weak movement was 2.67 s shorter on average, with
+unresolved waits scored at 25 s. Only two pairs also matched recent
+calling. Both comparison windows contained subsequent calls credited
+to the wearer. Neither pair had an observed transition on both sides.
+
+This single date cannot distinguish a delay from ordinary changes
+in swimming with depth. A new test needs several earlier descents
+per wearer, verified arrivals, independently timed fluke strokes
+and continuous records of the wearer’s own calls.

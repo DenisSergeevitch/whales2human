@@ -1,0 +1,4 @@
+rectangle correct 0.34643716 (122/330) bad 0.04724112 (16/330) false 0.10023706 (43/330)
+Passed three requirements False
+step correct 0.46386140 (153/330) bad 0.02664399 (14/330) false 0.21395245 (58/330)
+Passed three requirements False

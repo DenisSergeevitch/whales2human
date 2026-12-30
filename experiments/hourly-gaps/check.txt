@@ -1,0 +1,74 @@
+Whole-period screen on all search lists. Examples relative to first mark.
+sw15_061b marks, coda starts, cycles, verdict, lose one 22812 1230 7 F F
+example sw15_061b-0 c_rel 2512.141425 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=0 5=0 6=0
+example sw15_061b-1 c_rel 3012.084425 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=0 5=0 6=0
+sw15_061c marks, coda starts, cycles, verdict, lose one 24058 0 5 F F
+example sw15_061c-0 c_rel 2700.041616666667 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=0
+example sw15_061c-1 c_rel 2251.836616666667 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=skip
+sw14_119a marks, coda starts, cycles, verdict, lose one 34648 93 8 E F
+example sw14_119a-1 c_rel 2754.261875 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=0 5=0 6=skip 7=-0.353
+sw14_119b marks, coda starts, cycles, verdict, lose one 23139 91 7 F F
+example sw14_119b-0 c_rel 825.05514166667 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=0 5=0 6=0
+example sw14_119b-1 c_rel 309.91314166667 P 3599.825 jitter 0=skip 1=0 2=0 3=0 4=0 5=0 6=0
+sw15_090a marks, coda starts, cycles, verdict, lose one 28071 331 9 E ?
+sw15_090b marks, coda starts, cycles, verdict, lose one 25531 295 8 E F
+example sw15_090b-1 c_rel 369.797933333333 P 3599.825 jitter 0=0 1=0 2=0 3=0 4=0 5=0 6=0 7=skip
+9 other cycles, each alone. Lower bounds on marks forced into interruption
+all -4=7 -3=15 -2=8 -1=13 1=0 2=13 3=11
+inner -4=6 -3=15 -2=8 -1=13 1=0 2=13 3=11
+Window statuses. E excluded, F example, ? unresolved, A abstain
+rank needed k_search k_codas primary lose_one inner codas period3540 period3660 minus3600 plus3600 minus60 plus60
+1 0 7 6 E E E F E E E E E E
+2 1 6 5 F F F F F F F F F F
+3 0 6 5 F F F E F F F F F F
+4 0 6 6 F F F F F E F F F E
+5 1 6 6 F F F E F F F F F F
+6 0 6 6 F F F E F F F F F F
+7 0 6 6 F F F E F E F F F F
+8 1 7 6 E E E F E E E E E E
+9 1 7 6 E E E F E E E E E E
+10 0 7 6 E E E F E E E E E E
+11 0 7 6 E E E F E E E E E E
+12 1 6 6 E E E F E E E E E E
+13 1 6 6 E E E F E E E E E E
+14 0 6 6 E E E F E E E E E E
+15 0 6 6 E E E F E E E E E E
+16 1 6 6 E E E F E E E E E E
+17 0 6 6 E E E F E E E E E E
+18 1 6 6 E E E F E E E E E E
+19 1 6 6 E E E F E E E E E E
+20 1 6 6 F F F F F E F F E ?
+21 1 6 6 E F E F F F E E E F
+22 1 6 6 F F F F F F F F E F
+23 1 6 5 F F F F F F F F F F
+24 1 6 5 F F F E F F F F F F
+25 0 7 6 E E E F E E E E E E
+26 0 7 6 E E E F E E E E E E
+27 0 7 6 E E E F E E E E E E
+28 0 7 6 E E E F E E E E E E
+29 1 6 6 E F E F E E E F F E
+30 1 6 6 E F E E E E E F E E
+31 0 6 6 F F F F F E F F F F
+32 0 6 6 F F F E F E F F F F
+Each group in E F ? A order
+primary 10/6/0/0 10/6/0/0
+lose_one 7/9/0/0 10/6/0/0
+inner 10/6/0/0 10/6/0/0
+codas 3/13/0/0 4/12/0/0
+period3540 9/7/0/0 10/6/0/0
+period3660 10/6/0/0 14/2/0/0
+minus3600 10/6/0/0 10/6/0/0
+plus3600 8/8/0/0 10/6/0/0
+minus60 11/5/0/0 10/6/0/0
+plus60 9/6/1/0 11/5/0/0
+Target examples relative to midpoint, in seconds, one per surviving column
+example codas-9 c_rel 0.00035 P 3599.825 table_shift 0 target_also True jitter -4=0 -3=0 -2=0 -1=0 0=0 1=0 2=0
+example primary-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0
+example lose_one-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0
+example inner-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0
+example period3540-2 c_rel -0.0001 P 3539.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0
+example period3660-2 c_rel -0.0001 P 3659.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0
+example minus3600-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter 0=0 1=0 2=0 3=0 4=0 5=0 6=0
+example plus3600-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter -2=0 -1=0 0=0 1=0 2=0 3=0 4=0
+example minus60-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0
+example plus60-2 c_rel -0.0001 P 3599.825 table_shift 0 target_also True jitter -1=0 0=0 1=0 2=0 3=0 4=0 5=0

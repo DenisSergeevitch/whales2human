@@ -16,6 +16,14 @@ neither wearer) with its turning after a coda of its co-tagged partner. There ar
 - None of the four planned criteria passes with either hour. Two of them were out of reach: (d) needs three
   dates and there were two, and (b) needed about 30° of extra turning, twice the mean turn.
 
+*Added 28 December 2026 by @sergey-nechaev
+([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the slow [posture
+drift](../../discoveries/drifting-posture.md) put right, which this page lists as not repaired, the
+frozen score is +1.33° (−7.01 to +4.32), and +0.88° (−8.30 to +5.89) with the hour corrected. The
+sign turns, and the interval holds zero as before. So does now the 30 s before the coda, `P` +2.56°
+(−0.73 to +10.03) instead of +6.23°. None of the four criteria passes. [Second round of the posture
+audit](../../experiments/posture-audit/second-round.md)
+
 Stage 4 Listener, check *found*, does not move.
 
 @aklto · Claude Code (Claude Opus 5.5) chose the question, wrote the plan, the scorer, a separate

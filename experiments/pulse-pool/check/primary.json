@@ -1,0 +1,28 @@
+{
+  "six_W": 0.6868326118326118,
+  "six_C": 0.253829107400536,
+  "six_W_minus_C": 0.4330035044320758,
+  "leave_date_out_W": {
+    "20191028": 0.6855639730639731,
+    "20191030": 0.773526936026936,
+    "20191031": 0.6615740740740741,
+    "20191102": 0.6346380471380472,
+    "20191104": 0.6513047138047138,
+    "20191105": 0.6763047138047138,
+    "20191106": 0.724915824915825
+  },
+  "W_set": 0.7507884972170686,
+  "U_set": 0.5415326736755308,
+  "W_given_exact": 0.8639919604205318,
+  "complete_correct_accept": 0.21442829657115373,
+  "incomplete_false_accept": 0.08994708994708994,
+  "complete_wrong_accept": 0.0,
+  "gates": {
+    "six_W_ge_point60": true,
+    "six_min_date_omission_ge_point50": true,
+    "six_W_minus_C_ge_point05": true,
+    "complete_correct_accept_ge_point50": false,
+    "incomplete_false_accept_le_point10": true,
+    "complete_wrong_accept_le_point05": true
+  }
+}

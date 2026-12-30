@@ -1,0 +1,12 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Blake.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blake.delayPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CheckBlake
+replaying Blake
+Negative signature control (42 instead of 41) rejected by type mismatch.

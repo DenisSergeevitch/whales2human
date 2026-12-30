@@ -1,0 +1,22 @@
+type: 7526 rows, 97 days, one view of each call
+  exact       0.993 (0.986 to 1.001) | loss +0.0000 (+0.0000 to +0.0000) | keeps
+  count only  0.437 (0.410 to 0.465) | loss +0.5558 (+0.5286 to +0.5829) | loses
+  400.0       0.164 (0.131 to 0.197) | loss +0.8293 (+0.7941 to +0.8645) | loses
+  31.25       0.964 (0.949 to 0.978) | loss +0.0296 (+0.0155 to +0.0437) | undecided
+  10          0.991 (0.983 to 0.999) | loss +0.0021 (-0.0000 to +0.0042) | keeps
+  5           0.991 (0.984 to 0.998) | loss +0.0023 (+0.0005 to +0.0041) | keeps
+  2           0.993 (0.985 to 1.000) | loss +0.0006 (-0.0003 to +0.0014) | keeps
+  gaps 31.25  0.990 (0.983 to 0.997) | loss +0.0034 (-0.0009 to +0.0076) | keeps
+  gaps 10     0.993 (0.987 to 0.999) | loss +0.0000 (-0.0019 to +0.0020) | keeps
+sinking: 1088 rows, 12 days, one view of each call
+  exact       0.843 (0.657 to 1.030) | loss +0.0000 (+0.0000 to +0.0000) | keeps
+  count only  0.401 (0.281 to 0.521) | loss +0.4424 (+0.1884 to +0.6964) | loses
+  400.0       0.863 (0.725 to 1.001) | loss -0.0197 (-0.0722 to +0.0328) | keeps
+  31.25       0.845 (0.660 to 1.030) | loss -0.0016 (-0.0108 to +0.0076) | keeps
+  10          0.853 (0.674 to 1.032) | loss -0.0098 (-0.0181 to -0.0015) | keeps
+  5           0.851 (0.670 to 1.032) | loss -0.0076 (-0.0147 to -0.0004) | keeps
+  2           0.848 (0.670 to 1.026) | loss -0.0047 (-0.0135 to +0.0040) | keeps
+  gaps 31.25  0.839 (0.642 to 1.036) | loss +0.0046 (-0.0084 to +0.0177) | keeps
+  gaps 10     0.851 (0.674 to 1.029) | loss -0.0081 (-0.0188 to +0.0026) | keeps
+types that lose most on 31.25 ms: 10i 100.0% to 81.0%, 9i 100.0% to 87.3%, 7i 98.6% to 91.5%, 8i 100.0% to 94.0%, 6i 100.0% to 94.8% | 5R1 100.0% to 99.7%
+sinking, call length alone, shorter = sinking, no training: AUC 0.895, calls of five clicks only 0.882

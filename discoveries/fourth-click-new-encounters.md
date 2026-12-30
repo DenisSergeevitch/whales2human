@@ -182,6 +182,10 @@ date**. The full-list comparison still favors W04 across all dates.
 Its apparent robustness to disjoint assignment and date deletion
 depends on the published top-three restriction.
 
+## Independent rebuild of the peer list
+
+A later [from-scratch audit](fourth-click-peer-ceiling.md) ([#4590](https://github.com/DenisSergeevitch/whales2human/pull/4590)) reopened the pinned S28V workbook, rebuilt the frozen T-28 screen, and recovered **7/19 versus 0.33**. Comparing each matched sharp case with every eligible mild peer, not only the nearest three, gives **7/19 versus 0.84**. That full-list mean still meets T-28's original hold gates. Among openings that already have six clicks, sharp calls reached seven in 8/14 and mild calls in 11/40. The 2019–2020 survey files remain underpowered and still show no sharp seven. The original verdict on this table is unchanged. The same spent encounters are reused.
+
 ## How this could change
 
 A corrected S28V table, or a re-annotation that splits any of the seven hits into shorter codas, would reopen the verdict. A test on a population that actually uses the W04 shape (for example the Pacific, where W04 was weak at 5/19 vs 4) is the next transfer. A blind re-annotation of the seven hits, checking whether any "seven-click" coda is really two overlapping shorter ones, would address the strongest rival; it needs the source audio, which is not public (see [#63](https://github.com/DenisSergeevitch/whales2human/pull/63)). Better unit identification for the 1981–1990 rows would show how many groups of whales the hits come from.

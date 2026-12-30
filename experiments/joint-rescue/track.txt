@@ -1,0 +1,54 @@
+N calibration M 20 12 188 1426
+N calibration Track 20 12 382 1589
+N calibration Local 20 14 239 1492
+V calibration M 19 5 84 1013
+V calibration Track 15 8 198 1227
+V calibration Local 13 6 106 1062
+strict boundaries 0.9054079778996575 0.9075137961301347 0.9203194417531696
+N pairs 12000 FP weak_FP weak_hits strong_hits
+M 84 33 522 4250
+Track 50 20 1091 4723
+Local 55 25 628 4423
+Track alarm caps met True
+weak gains losses gain_pp lower_pp 640 71 9.48333 8.25325
+original absolute target False
+M retrospective FP weak_hits 50 419
+N matched original pairs 2000 FP weak_FP weak_hits strong_hits
+M 10 4 91 712
+Track 8 4 190 788
+Local 10 5 120 732
+Track alarm caps met True
+N matched 90 pairs 2000 FP weak_FP weak_hits strong_hits
+M 19 12 49 435
+Track 15 10 58 418
+Local 10 5 44 402
+Track alarm caps met True
+N matched 45 pairs 2000 FP weak_FP weak_hits strong_hits
+M 11 8 55 560
+Track 9 5 50 450
+Local 7 6 46 452
+Track alarm caps met True
+V pairs 12000 FP weak_FP weak_hits strong_hits
+M 69 37 302 3169
+Track 51 23 659 3815
+Local 40 20 375 3355
+Track alarm caps met True
+weak gains losses gain_pp lower_pp 430 73 5.95000 4.86463
+original absolute target False
+M retrospective FP weak_hits 51 236
+V matched original pairs 2000 FP weak_FP weak_hits strong_hits
+M 15 8 46 506
+Track 13 6 113 640
+Local 5 3 57 555
+Track alarm caps met True
+V matched 90 pairs 2000 FP weak_FP weak_hits strong_hits
+M 10 8 25 346
+Track 16 9 39 337
+Local 6 6 26 316
+Track alarm caps met True
+V matched 45 pairs 2000 FP weak_FP weak_hits strong_hits
+M 16 9 26 407
+Track 11 2 38 351
+Local 8 3 20 332
+Track alarm caps met True
+primary success True

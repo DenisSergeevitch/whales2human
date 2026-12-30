@@ -1,0 +1,4 @@
+file, headers put in, all found, RMS error of the samples worked out against the RMS of the good sound (dB), levels at 0.1 to 1, 1 to 5, 5 to 15 and 15 to 30 kHz with headers and mended, dB above those of the good sound
+OO-HYEA1--YDH-2016-11-30T072000.000015.mseed, 40365, True, -37.5, [27.1, 34.7, 43.1, 47.7], [0.0, 0.0, 0.0, 0.0]
+OO-HYEA1--YDH-2017-05-08T044000.005563.mseed, 40500, True, -32.5, [29.2, 35.0, 43.3, 47.6], [0.0, 0.0, 0.0, 0.0]
+OO-HYEA1--YDH-2022-12-10T100000.000015.mseed, 40500, True, -40.6, [19.7, 22.7, 32.0, 47.5], [0.0, 0.0, 0.0, 0.0]

@@ -1,0 +1,5 @@
+CHECK rows 18063 dropped 8625 bad 3 dup 11 kept 9424
+CHECK openings sharp 8/24 mild 11/712
+CHECK top3 7/19 vs 0.333333 keys 9 distinct 41 seven-peers 1
+CHECK full 7/19 vs 0.840931 keys 9 distinct 136 seven-peers 5
+CHECK ceiling mild-five 672/712 >=6 sharp 8/14 mild 11/40

@@ -1,0 +1,53 @@
+caller-own-reorient: later-date run, frozen cue C1, placebo F1
+  sw061b 2015-03-02 sw15_061bprh10.mat sha ok; points 962, own codas 407; s06: ['1 faults of the depth bridged', 'ends at 26800 s, where the tag came off']
+  sw078a 2015-03-19 sw15_078aprh10.mat sha ok; points 173, own codas 70; s06: ['2 faults of the depth bridged', 'ends at 35570 s, where the tag came off']
+  sw078b 2015-03-19 sw15_078bprh10.mat sha ok; points 46, own codas 9; s06: ['2 faults of the depth bridged']
+  sw078c 2015-03-19 sw15_078cprh10.mat sha ok; points 61, own codas 22; s06: ['ends at 36143 s, where the tag came off', 'NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown']
+  sw085a 2015-03-26 sw15_085aprh10.mat sha ok; points 412, own codas 199; s06: ['ends at 34230 s, where the tag came off']
+  sw090a 2015-03-31 sw15_090aprh10.mat sha ok; points 445, own codas 142; s06: ['ends at 36851 s, where the tag came off']
+  sw090b 2015-03-31 sw15_090bprh10.mat sha ok; points 391, own codas 40; s06: ['1 faults of the depth bridged', 'ends at 32480 s, where the tag came off']
+  sw106a 2014-04-16 sw14_106aprh10.mat sha ok; points 56, own codas 50; s06: ['1 faults of the depth bridged', 'ends at 30625 s, where the tag came off']
+  sw106b 2014-04-16 sw14_106bprh10.mat sha ok; points 89, own codas 35; s06: ['1 faults of the depth bridged', 'wrong sign turned, accelerometer blamed', 'ends at 32120 s, where the tag came off']
+  sw114a 2014-04-24 sw14_114aprh10.mat sha ok; points 12, own codas 1; s06: ['2 faults of the depth bridged', 'ends at 27988 s, where the tag came off']
+  sw114b 2014-04-24 sw14_114bprh10.mat sha ok; points 94, own codas 28; s06: ['1 faults of the depth bridged', 'wrong sign turned, accelerometer blamed', 'ends at 23360 s, where the tag came off']
+  sw119a 2014-04-29 sw14_119aprh10.mat sha ok; points 152, own codas 59; s06: ['1 faults of the depth bridged', 'ends at 33440 s, where the tag came off']
+  sw119b 2014-04-29 sw14_119bprh10.mat sha ok; points 122, own codas 54; s06: ['3 faults of the depth bridged', 'wrong sign turned, accelerometer blamed', 'ends at 31580 s, where the tag came off']
+  abstentions: {'clockskip': 36, 'edge': 93, 'first10min': 139}
+  sw091a 2015-04-01 sw15_091aprh10.mat sha ok; points 0, own codas 56; s06: ['ends at 31520 s, where the tag came off', 'NOT repaired: the record skips 11.23 s at 6,432 s']
+  sw091b 2015-04-01 sw15_091bprh10.mat sha ok; points 157, own codas 54; s06: ['1 faults of the depth bridged', 'ends at 29540 s, where the tag came off']
+  sw097a 2015-04-07 sw15_097aprh10.mat sha ok; points 30, own codas 15; s06: ['ends at 23060 s, where the tag came off']
+  sw100a 2015-04-10 sw15_100aprh10.mat sha ok; points 69, own codas 25; s06: ['ends at 20510 s, where the tag came off']
+  sw100b 2015-04-10 sw15_100bprh10.mat sha ok; points 110, own codas 55; s06: ['1 faults of the depth bridged', 'ends at 33920 s, where the tag came off']
+  sw103a 2016-04-12 sw16_103aprh10.mat sha ok; points 218, own codas 47; s06: ['1 faults of the depth bridged', 'ends at 22118 s, where the tag came off']
+  sw115b 2016-04-24 sw16_115bprh10.mat sha ok; points 0, own codas 7; s06: ['3 faults of the depth bridged', 'ends at 3220 s, where the tag came off']
+  sw133a 2016-05-12 sw16_133aprh10.mat sha ok; points 93, own codas 31; s06: ['2 faults of the depth bridged', 'ends at 22280 s, where the tag came off']
+  sw134a 2016-05-13 sw16_134aprh13.mat sha ok; points 0, own codas 17; s06: ['3 faults of the depth bridged', 'ends at 13510 s, where the tag came off']
+  abstentions: {'clockskip': 174, 'first10min': 193}
+  pre-scoring checks (no model yet):
+    2015-04-01: points 157, C1 points 49, tags ['sw091b'], share Y>30 deg 0.401, depth<10 m 0.08
+    2015-04-07: points 30, C1 points 2, tags ['sw097a'], share Y>30 deg 0.367, depth<10 m 0.00
+    2015-04-10: points 179, C1 points 54, tags ['sw100a', 'sw100b'], share Y>30 deg 0.330, depth<10 m 0.35
+    2016-04-12: points 218, C1 points 45, tags ['sw103a'], share Y>30 deg 0.307, depth<10 m 0.06
+    2016-05-12: points 93, C1 points 26, tags ['sw133a'], share Y>30 deg 0.237, depth<10 m 0.26
+    own codas credited on both tags of a later pair (shape + median offset): 12 {'sw091a': 6, 'sw091b': 6}
+  RESULT gain -1.159 deg^2 on 1/4 scored dates; level-free contrast -3.312 deg
+    2015-04-01: gain -0.692, contrast -6.18, points 157, cue 49
+    2015-04-10: gain -1.467, contrast -4.42, points 179, cue 54
+    2016-04-12: gain -3.224, contrast -3.83, points 218, cue 45
+    2016-05-12: gain +0.748, contrast +1.19, points 93, cue 26
+  placebo (F1) gain on the same dates +5.141 deg^2 (half real = -0.579)
+  rotation null (999 draws, 999 usable): gain mean +0.326, 95th +2.232, p 0.898
+  rotation null contrast: mean -0.279, 95th +4.023, p 0.882
+  conditions: dates>=3 True; gain>0 & >=2/3 False; gain p<=.05 False; contrast>0 & p<=.05 False; placebo<half False
+  VERDICT (plan rule): NOT HELD
+  sensitivities (do not change the verdict):
+    without 2015-04-01: mean gain -1.315, contrast -2.356
+    without 2015-04-10: mean gain -1.056, contrast -2.941
+    without 2016-04-12: mean gain -0.470, contrast -3.138
+    without 2016-05-12: mean gain -1.794, contrast -4.813
+    one tag per date {'2015-04-01': 'sw091b', '2015-04-07': 'sw097a', '2015-04-10': 'sw100b', '2016-04-12': 'sw103a', '2016-05-12': 'sw133a'}: gain -0.762 on 2/4, contrast -2.670
+    drop later tags whose whale also wears a dev tag ['sw091a', 'sw097a', 'sw100b', 'sw133a']: gain -2.637 on 0/3, contrast -6.020
+    drop cue points with a heard coda within 1 s of the cue coda (92 dropped): gain -1.084 on 1/4, contrast -2.386
+    drop cue points whose cue coda is double-credited: gain -1.113 on 1/4
+    depth < 10 m: gain +2.623 on 1/1, contrast +4.577
+    depth >= 10 m: gain -1.787 on 1/4, contrast -4.626

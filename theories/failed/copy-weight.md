@@ -1,5 +1,7 @@
 # T-4240 · Can a smaller copying weight help?
 
+> [Row repair sensitivity](../../experiments/count-repair/README.md) · [#4604](https://github.com/DenisSergeevitch/whales2human/pull/4604) · With the proposed #4592 repair and S01 starts, zero remains optimal. Context costs .002287 bits per return and now beats the shared weight. The released-row analysis follows.
+
 @Grigory1606 with OpenAI Codex · [#4240](https://github.com/DenisSergeevitch/whales2human/pull/4240) · 28 December 2026 · [Plan](../../experiments/count-at-entry/weight-plan.md) 2268754cdc · [Coda choice](../current/coda-choice-summary.md)
 
 **Every positive constant copying weight lost on these seven dates.** In [T-3378](count-at-entry.md), @ormeilu gave 10% of the forecast to the other role's latest visible click count and lost .017202 bits per return. Could that just be too much copying? Even choosing the weight after seeing every answer gives a maximum gain of zero, short of the .02 target.

@@ -1,0 +1,579 @@
+page,study,found_by,read,mark,level,state_or_reason
+experiments/id-pairhistory.md,,cites,full,used,whale,no unit but U can repeat the 5R1 test
+theories/current/caller-by-type.md,T-1275,near+often+cites,full,used,whale,"exploratory; 5R1 above guessing on new days, gone within unit and age class"
+theories/current/contact-calls.md,T-486,cites,full,used,whale,"same unit, day and type: 5R1 shape beats length on five dates, mostly one unit"
+theories/current/two-whales.md,T-2635,near+often+cites,full,used,whale,"published pair holds on new days; an easy pair, weaker across years"
+theories/current/vocal-preferences.md,T-2736,kin+cites,full,used,whale,a whale's mix of types over years; self uniquely closest in 13 of 23
+theories/current/way-down.md,T-1947,near+cites,full,used,whale,exploratory; 5R1 goes with the steep way down
+theories/failed/name-or-abstain.md,T-1200,near+sorted,full,used,whale,retired; false names when the right one is missing
+theories/failed/profile-direction.md,#2400,reader,full,used,whale,follow-up of T-486 with earlier dates only; at chance without one whale
+theories/failed/whale-accent.md,T-2468,near+cites,full,used,whale,published test also separates one whale from itself on another day
+discoveries/published.md,,cites,in part,used,whale,"notes on published work, cited for one figure"
+experiments/id-calfcomposition.md,,near+cites,full,used,unit,planned no-extra-errors rule failed; unit from one coda above the commonest unit
+experiments/id-calfcontext.md,,near+often+cites,full,used,unit,planned batch comparison passed; gives the two simple baselines
+theories/current/encounter-gap.md,T-1663,often,full,used,unit,method note; later dates often hold the same units
+theories/current/unit-pairs.md,T-1016,near+often+cites,full,used,unit,"exploratory; timing above count, no pair passes the correction"
+theories/failed/catalogue-unit-fingerprint.md,T-1982,often,full,used,unit,13 names; no sure advantage over the commonest label
+experiments/clan-openings/README.md,#1504,near+kin+often,full,used,clan,"full-data prediction passed, two masking criteria failed"
+experiments/pacific-steps/README.md,T-3399,link,full,used,clan,recount without 21 coarsely timed days
+theories/current/accent.md,T-1709,near+kin,full,used,clan,"exploratory in the Pacific, second test held among groups; names doubted later"
+theories/current/clan-name-leak.md,T-2419,near+kin,full,used,clan,undecided whether the accent stands without names made from calls
+theories/current/donorpairs.md,T-690,kin+often,full,used,clan,same clan ahead with place and year matched; labels from repertoire
+theories/failed/unit-order.md,T-1047,near+kin+often+sorted,full,used,clan,"12 of 12 whole units, clan names from repertoire"
+discoveries/galapagos-clan-mixture.md,T-203,kin,full,used,sea,seven older clans do not mix to the codas of 2023; annotation is the leading rival
+experiments/table-overlap.md,T-1662,link,full,used,sea,counts of shared codas between tables
+theories/current/blake-calls.md,T-3213,near+kin,full,used,sea,"planned; late last gap at Blake Escarpment, rarity of 1+1+3 cannot be told"
+theories/current/grid-trace.md,T-626,near,full,used,sea,inconclusive; decimal places separate two tables
+theories/current/mediterranean-regional-rhythm.md,T-3956,link,full,used,sea,"coverage too small, three pairs scored"
+theories/failed/dialect-turn.md,T-329,kin,full,used,sea,"score fitted on older codas, later Caribbean +.16, Galapagos -.11; first left out by title"
+discoveries/who-clicks.md,T-2686,near+often,full,"read, not cited",whale,planned test passed for hunting males; codas off Hawaii tie with the last caller
+experiments/id-verification.md,#1195,link,full,"read, not cited",whale,evidence of id-verification
+theories/current/fixed-code-budget.md,T-842,near,full,"read, not cited",whale,how many dates to sample
+theories/current/id-block.md,T-1411,link,full,"read, not cited",whale,"clip labels, spectra and pulses"
+theories/current/id-calfset.md,T-2500,near,full,"read, not cited",whale,callers missing from the list; same finding as T-1200
+theories/current/id-cepstrum.md,T-1544,link,full,"read, not cited",whale,"sound inside clicks, two whales"
+theories/current/id-ipilink.md,T-2225,link,full,"read, not cited",whale,pulses inside clicks
+theories/current/id-pulse.md,T-1399,link,full,"read, not cited",whale,pulses inside clicks
+theories/current/id-sharedmarks.md,T-2144,link,full,"read, not cited",whale,shared click windows
+theories/current/individual-repeat.md,T-1195,link,full,"read, not cited",whale,"fragile gain, hangs on one whale"
+theories/current/one-whale-gaps.md,T-4043,near+often,full,"read, not cited",whale,"spread of gaps inside one whale, undecided"
+theories/current/role-from-voice.md,T-27,near+often+cites,full,"read, not cited",whale,"age from variety, inconclusive"
+theories/current/slow-ending-caller.md,T-1388,often,full,"read, not cited",whale,no eligible comparison
+theories/current/voice-at-equal-age.md,T-2934,link,full,"read, not cited",whale,pulses inside clicks
+theories/current/voice-marker.md,T-71,near+often,full,"read, not cited",whale,"pulses inside clicks, see the caller label guide"
+theories/current/wearer-cycles.md,T-3890,link,full,"read, not cited",whale,which designs can check a day shift; useful for planning
+theories/failed/acoustic-id.md,T-182,near+sorted,full,"read, not cited",whale,spectrum and pulses; all names issued on later dates were wrong
+theories/failed/ambient-context.md,T-2051,link,full,"read, not cited",whale,background sound and a caller label
+theories/failed/caller-transfer.md,T-71,near+sorted+cites,full,"read, not cited",whale,"pulses and spectra, unfamiliar callers"
+theories/failed/caller-variability.md,#1501,cites,full,"read, not cited",whale,"same design as T-486 and, by a second reader's replay, the same five 5R1 dates, 81.74%; 1+1+3 55.97%"
+theories/failed/dive-to-coda-name.md,T-2945,near,full,"read, not cited",whale,pulses inside clicks against photographs
+theories/failed/duet.md,#785,near+cites,full,"read, not cited",whale,"pairs over days, unresolved for 5R1; T-2635 cited for pairs"
+theories/failed/duration-shape.md,#1360,link,full,"read, not cited",whale,"follow-up of T-1275; length alone beats full timing within unit and age, planned check failed"
+theories/failed/id-adaptday.md,T-2111,link,full,"read, not cited",whale,updating profiles
+theories/failed/id-candidates.md,T-1441,link,full,"read, not cited",whale,lists of names from pulses
+theories/failed/id-daycontext.md,T-2131,link,full,"read, not cited",whale,photo rosters changed no prediction
+theories/failed/id-fourblind.md,T-2333,link,full,"read, not cited",whale,"returning and new labels, no better than frequency"
+theories/failed/id-many.md,T-1584,link,full,"read, not cited",whale,tracks on recorders
+theories/failed/id-nameceiling.md,T-2301,link,full,"read, not cited",whale,joint naming from peaks
+theories/failed/id-offerage.md,T-2527,link,full,"read, not cited",whale,"old templates, one late date"
+theories/failed/id-outsiders.md,T-1535,link,full,"read, not cited",whale,"pulses inside clicks, absent names"
+theories/failed/id-pair.md,T-1414,link,full,"read, not cited",whale,"two adults, unstable gain"
+theories/failed/id-paircoverage.md,T-2522,near,full,"read, not cited",whale,"shape below duration, one unit"
+theories/failed/id-selective.md,T-1204,link,full,"read, not cited",whale,precision and rejection failed
+theories/failed/id-sequence.md,T-1814,near,full,"read, not cited",whale,"pooling calls, eight targets"
+theories/failed/id-tournament.md,T-2224,link,full,"read, not cited",whale,names given to hidden callers
+theories/failed/id-typehold.md,T-2200,link,full,"read, not cited",whale,one label on one date
+theories/failed/id-unknown.md,T-1407,link,full,"read, not cited",whale,false names for omitted callers
+theories/failed/id-verification.md,T-1201,sorted,full,"read, not cited",whale,"two names over days, reversed without one unit"
+theories/failed/id-verifier.md,T-1538,link,full,"read, not cited",whale,"absent callers, cap missed by one trial"
+theories/failed/id-waveform.md,T-1395,link,full,"read, not cited",whale,spectra added nothing to timing
+theories/failed/id-window.md,T-1486,link,full,"read, not cited",whale,detected windows
+theories/failed/individual-sound.md,,often,full,"read, not cited",whale,spectrum over deployments
+theories/failed/length-and-voice.md,,near,full,"read, not cited",whale,"same table and names as T-1275, no clearer answer"
+theories/failed/named-spread.md,T-1883,link,full,"read, not cited",whale,"spread of named calls, no level is told"
+theories/failed/personal-cycle.md,#1759,link,full,"read, not cited",whale,pace between codas
+theories/failed/remote-voice.md,T-166,often+sorted,full,"read, not cited",whale,"pulses inside clicks, see the caller label guide"
+theories/failed/timing-links.md,T-592,sorted,full,"read, not cited",whale,"seven pairs, all accepted"
+theories/failed/unfamiliar.md,T-785,near,full,"read, not cited",whale,strangers and next turns; T-1200 cited for strangers
+theories/failed/voice-stability.md,T-1041,sorted,full,"read, not cited",whale,spectral category over dates
+experiments/disjoint-roster-repertoire/README.md,T-767,near,full,"read, not cited",unit,"unit repertoire with other named callers, seven date groups"
+experiments/id-unitfirst.md,,near,full,"read, not cited",unit,"prediction failed; ten whales supported, coda length above guessing by whale, hardly by coda"
+experiments/unit-split-annotations/README.md,T-1662,link,full,"read, not cited",unit,unit labels of two tables agree on single units
+theories/current/background-unit.md,T-3898,link,full,"read, not cited",unit,no fold qualified
+theories/current/coda-808.md,T-808,often,full,"read, not cited",unit,older unit history names the leading type; close to T-767
+theories/current/galapagos-photo-unit-transport.md,T-3219,kin,full,"read, not cited",unit,two target dates
+theories/current/hellenic-budget.md,T-845,near+kin+often,full,"read, not cited",unit,how many dates to sample
+theories/current/type-budget.md,T-828,near,full,"read, not cited",unit,how many dates to sample
+theories/current/unit-convergence.md,T-1194,link,full,"read, not cited",unit,one date at each end
+theories/current/unit-drift.md,T-1645,link,full,"read, not cited",unit,"change over years, the tables cannot answer"
+theories/current/unit-memory.md,T-767,near+often,full,"read, not cited",unit,"mix of types carries to the next day, timing inside a type does not"
+theories/failed/coda-1107.md,T-1107,kin+sorted,full,"read, not cited",unit,nesting of repertoires
+theories/failed/coda-1151.md,T-1151,sorted,full,"read, not cited",unit,share of a mixture not recovered
+theories/failed/fusion-across-years.md,T-1054,often+sorted,full,"read, not cited",unit,units not found again after nine years
+theories/failed/hellenic-substitute.md,T-856,sorted,full,"read, not cited",unit,"coverage of types, small same-unit gain"
+theories/failed/id-unitfirst.md,T-2530,near,full,"read, not cited",unit,"first-day codas, 10 of 30 whales supported"
+theories/failed/later-repertoire.md,T-82,near+often,full,"read, not cited",unit,"forecast from companions, transfer failed"
+theories/failed/nearby-units.md,T-862,near+kin+sorted,full,"read, not cited",unit,"choice of a donor unit, not telling it"
+theories/failed/two-recordings.md,T-848,near+sorted,full,"read, not cited",unit,two-day gain not shown; the page links the rows of S01 and S82R
+theories/failed/unit-date-transfer.md,T-1663,kin,full,"read, not cited",unit,"tells types, not units"
+theories/failed/unit-overlap.md,T-2076,often,full,"read, not cited",unit,"likeness of units, nine dates could change"
+theories/failed/unit-transfer.md,T-656,kin+often,full,"read, not cited",unit,"forecast of a gap, not of the unit"
+experiments/clan-opening-swap/README.md,T-1125,near+kin,full,"read, not cited",clan,swaps of codas in #1504
+experiments/hear-new-survey/README.md,#1386,link,full,"read, not cited",clan,cover of older types; clans there named from the same codas
+theories/current/accent-one-clan.md,T-2657,near+kin,full,"read, not cited",clan,"second test of T-1709 speaks for groups, not clans"
+theories/current/clan-pairs.md,T-659,kin+often,full,"read, not cited",clan,"labels beat swapping, lose to a shared pattern across areas"
+theories/current/coda-1125.md,T-1125,kin,full,"read, not cited",clan,what replacing distinctive types does; parent of #1504
+theories/current/coda-1135.md,T-1135,kin,full,"read, not cited",clan,"return of a type after a gap, no matched comparison"
+theories/current/coda-profile-transfer.md,#2018,kin,full,"read, not cited",clan,types made from the gaps that are scored
+theories/current/crossclan.md,T-680,kin+often,full,"read, not cited",clan,"parent of T-690, which matches place and year"
+theories/current/five-six-elsewhere.md,T-2603,near,full,"read, not cited",clan,link between lengths inside groups
+theories/current/foreign-accent.md,T-1730,kin,full,"read, not cited",clan,"borrowing between clans, undetermined"
+theories/current/identity-near.md,#1334,kin,full,"read, not cited",clan,do clans avoid each other's codas; unresolved
+theories/current/near-strangers.md,T-1742,near+kin,full,"read, not cited",clan,"manner near strangers, not telling the clan"
+theories/current/neighbour-style.md,#1314,kin,full,"read, not cited",clan,"copying between clans, cannot tell"
+theories/current/pacific-character-displacement.md,T-3545,link,full,"read, not cited",clan,"likeness of clans at one place, not shown"
+theories/current/pacific-clan-area-tempo.md,T-1298,kin+often,full,"read, not cited",clan,"tempo of one form, 204 of 2,198 cells"
+theories/current/pacific-form-tempo.md,#1460,kin+often,full,"read, not cited",clan,"tempo of pairs of forms, not telling the clan"
+theories/current/t2018-circularity.md,T-2018,kin,full,"read, not cited",clan,labels from random codas pass a test of coda types
+theories/current/type-refusal.md,T-3578,link,full,"read, not cited",clan,"unknown coda types, not levels"
+theories/current/typeexpiry.md,T-782,kin,full,"read, not cited",clan,"return of types, one clan-year short"
+theories/failed/clan-depth.md,T-358,near+kin,full,"read, not cited",clan,units held out fall on the side of their clan; its forecast failed; T-1047 cited
+theories/failed/clan-pause.md,#1026,near+kin+often+cites,full,"read, not cited",clan,"fourth click helps in all 11 units left out; same units as T-1047, names from repertoires"
+theories/failed/coda-1149.md,T-1149,kin+sorted,full,"read, not cited",clan,no transfer of clan differences at matched tempo
+theories/failed/coda-1192.md,T-1192,kin+sorted,full,"read, not cited",clan,recovery of a hidden repertoire failed
+theories/failed/dialect-map.md,T-1699,near+kin,full,"read, not cited",clan,"distance inside a clan, not shown"
+theories/failed/sixth-abroad.md,#1048,near+kin+often,full,"read, not cited",clan,"forecast of a sixth click, pooling won"
+theories/failed/sonar-prefix.md,,near+kin+cites,full,"read, not cited",clan,hunting clicks can look like the start of 1+1+3
+theories/failed/tempo-decades-confounds.md,T-1421,kin,full,"read, not cited",clan,tempo over decades
+discoveries/galapagos-cross-era.md,T-201,kin+often,full,"read, not cited",sea,"length summaries, parent of T-203"
+discoveries/s03-misfit-diagnosis.md,T-229,near+kin+often,full,"read, not cited",sea,follow-up of T-203
+theories/current/coda-1118.md,T-1118,near+kin,full,"read, not cited",sea,two types in one file
+theories/current/coda-profile-transfer-cross-ocean.md,T-2018,link,full,"read, not cited",sea,"cannot tell, random labels pass too"
+theories/current/med-asymmetry.md,T-2168,near+kin+often,full,"read, not cited",sea,"shared codas of two dialects, borderline"
+theories/current/near-collision-cross-ocean.md,T-2020,often,full,"read, not cited",sea,near-equal codas of one day
+theories/current/rhythm-universals.md,T-1762,near+kin,full,"read, not cited",sea,"what three seas share, not how to tell them"
+theories/failed/coda-1386.md,T-1386,link,full,"read, not cited",sea,transfer of shapes between surveys
+theories/failed/island.md,T-623,sorted,full,"read, not cited",sea,local templates did not help a forecast
+theories/failed/regional-rhythm.md,T-204,near,full,"read, not cited",sea,rhythm share described for two regions; its forecast retired
+theories/current/slow-units.md,T-3451,link,full,"read, not cited",other,"slow clicks, arithmetic only"
+theories/failed/dialogue-unit.md,,link,full,"read, not cited",other,forecast of the next turn; unit means unit of meaning
+experiments/id-contextpairs.md,,cites,in part,left out,whale,the parent of id-pairblind; hangs on one whale
+experiments/id-pairblind.md,,cites,in part,left out,whale,"same recordings as T-486, 88.87% for 5R1 of unit U"
+theories/current/coda-1251.md,T-1251,often,in part,left out,whale,order of preferences in eleven pairs
+theories/current/coda-806.md,T-806,near,in part,left out,whale,own history of types against peers; close to vocal-preferences
+theories/failed/coda-1131.md,T-1131,sorted,in part,left out,whale,variety and spread
+theories/failed/coda-814.md,T-814,sorted,in part,left out,whale,tag motion and caller labels
+theories/failed/duet-recent.md,#785,near,in part,left out,whale,pulses in hunting clicks
+theories/failed/first-handoff.md,T-589,sorted,in part,left out,whale,change of voice at one click
+theories/failed/focal-band.md,T-787,sorted,in part,left out,whale,whose rhythm to follow
+theories/failed/juvenile-voice.md,T-249,sorted,in part,left out,whale,growth and pulses
+theories/failed/level-delay.md,#389,sorted,in part,left out,whale,loudness and time on two tags
+theories/failed/opening-voice.md,T-684,near+sorted,in part,left out,whale,callers of two calls
+theories/failed/overlap-pulse.md,#283,sorted,in part,left out,whale,pulses during overlap
+theories/failed/photo-names.md,T-2547,often+cites,in part,left out,whale,pulses in hunting clicks against photographs
+theories/failed/pulse-passport.md,T-609,near+sorted,in part,left out,whale,pulses inside clicks
+theories/failed/pulse-rival.md,T-634,sorted,in part,left out,whale,"pulses inside clicks, strangers"
+theories/failed/seven-ending.md,#1304,near,in part,left out,whale,"37 calls, two windows; same names as T-1275"
+theories/failed/shortlist.md,#609,sorted,in part,left out,whale,"pulses inside clicks, similar rivals"
+theories/failed/two-view-pulses.md,T-479,sorted,in part,left out,whale,pulses on two tags
+theories/current/dayvoice.md,T-769,near,first 15 lines and table,left out,whale,"letters inside clicks follow whale and date together; sound, not timing"
+theories/failed/id-partialnames.md,T-2136,near,first 15 lines and table,left out,whale,names from pulses inside clicks
+theories/failed/spectral-change.md,T-215,near+sorted,first 15 lines and table,left out,whale,"20 names from sound inside clicks, one right"
+experiments/contact-bout.md,,near,first 15 lines,left out,whale,planned check of T-486
+experiments/contact-guards.md,,kin,first 15 lines,left out,whale,planned checks of T-486
+experiments/contact-transfer.md,,near,first 15 lines,left out,whale,planned check of T-486
+experiments/id-calfarrival.md,#2333,cites,first 15 lines,left out,whale,"first appearances, 11 wrong of 35"
+experiments/id-calfbounds.md,,near+cites,first 15 lines,left out,whale,bounds on names
+experiments/id-calfconsensus.md,,cites,first 15 lines,left out,whale,"agreement of two rules, hangs on one whale"
+experiments/id-calfset.md,,link,first 15 lines,left out,whale,two whales under one pooled name
+experiments/id-calfshadow.md,,cites,first 15 lines,left out,whale,cutoff for newcomers
+experiments/id-calftransfer.md,,cites,first 15 lines,left out,whale,types of another table
+experiments/id-calfupdate.md,,near+cites,first 15 lines,left out,whale,updating templates
+experiments/id-contextperm.md,,cites,first 15 lines,left out,whale,"labels of whole days dealt anew, too few to decide"
+experiments/id-crosspace.md,,link,first 15 lines,left out,whale,pace as a guard against wrong names
+experiments/id-daycontext.md,T-2131,cites,first 15 lines,left out,whale,photo rosters
+experiments/id-independentset.md,T-2129,cites,first 15 lines,left out,whale,photo rosters
+experiments/id-labelselection.md,T-2133,near+often,first 15 lines,left out,whale,which codas receive a name
+experiments/id-nameref.md,,near,first 15 lines,left out,whale,sound inside clicks
+experiments/id-offerexternal.md,,cites,first 15 lines,left out,whale,the second workbook holds the same codas
+experiments/id-offerprior.md,,near,first 15 lines,left out,whale,past frequency does as well as shape
+experiments/id-pacerevisit.md,,link,first 15 lines,left out,whale,pace of two whales did not persist over days and types
+experiments/id-pair.md,T-1414,near,first 15 lines,left out,whale,evidence of id-pair
+experiments/id-pairaxis.md,,cites,first 15 lines,left out,whale,"which gap carries it, no new whales"
+experiments/id-paircenter.md,,near,first 15 lines,left out,whale,"two overlapping codas, complete assignments"
+experiments/id-paircoverage-test.md,,link,first 15 lines,left out,whale,four late 1+1+3 names: duration alone beats the shape
+experiments/id-paircoverage.md,,near,first 15 lines,left out,whale,evidence of id-paircoverage
+experiments/id-paircross.md,,cites,first 15 lines,left out,whale,the same test on a second copy of the table
+experiments/id-pairday.md,,near,first 15 lines,left out,whale,no late day compares two whales on one recorder
+experiments/id-pairjlabels.md,,cites,first 15 lines,left out,whale,who made 67 codas cannot be verified
+experiments/id-pairmodal.md,,cites,first 15 lines,left out,whale,sound inside clicks against shape
+experiments/id-pairnovel.md,,near+cites,first 15 lines,left out,whale,names missing from the list
+experiments/id-pairprecision.md,,cites,first 15 lines,left out,whale,how much marking error the test can bear
+experiments/id-pairroster.md,,near,first 15 lines,left out,whale,"four names in place of two, none complete"
+experiments/id-pairthird.md,,cites,first 15 lines,left out,whale,"three candidates in place of two, one pair of dates"
+experiments/id-remotetransfer.md,T-2132,near,first 15 lines,left out,whale,pulses inside clicks
+experiments/id-selective.md,#1200,near+often,first 15 lines,left out,whale,evidence of id-selective
+experiments/id-sequence.md,#1802,near,first 15 lines,left out,whale,evidence of id-sequence
+experiments/id-sightcalendar.md,,near,first 15 lines,left out,whale,photo rosters
+experiments/id-sightfilter.md,,near,first 15 lines,left out,whale,photo rosters
+experiments/id-sightpastveto.md,,kin,first 15 lines,left out,whale,photo rosters
+experiments/id-sightveto.md,,kin,first 15 lines,left out,whale,photo rosters
+experiments/individual-followup.md,,near,first 15 lines,left out,whale,plan of sound profiles over dates
+experiments/name-or-abstain.md,#1195,near,first 15 lines,left out,whale,evidence of T-1200
+experiments/recheck-returning-caller-company/README.md,T-2736,near,first 15 lines,left out,whale,"follow-up of T-2736, no complete comparison"
+experiments/recheck-returning-caller-recordings/README.md,T-2736,near,first 15 lines,left out,whale,"follow-up of T-2736 on shared recordings, few margins change"
+experiments/id-sourceunitcue.md,,near+often,in part,left out,unit,"unit from a first coda, right for 3 of 12 tags"
+theories/current/cultural-catalogue.md,T-4531,link,in part,left out,unit,first use of types
+theories/current/quick-slow-recordings.md,T-2733,link,in part,left out,unit,quick and slow kinds in different recordings
+theories/failed/coda-1122.md,T-1122,near+kin+sorted,in part,left out,unit,"tempo rank of units, hangs on two of them"
+theories/failed/coda-1169.md,T-1169,sorted,in part,left out,unit,first records of types
+theories/failed/company-signals.md,T-1115,sorted,in part,left out,unit,calls when another unit is logged
+theories/failed/recording-mix.md,T-857,near+sorted,in part,left out,unit,types inside one recording
+theories/failed/shared-occasion.md,T-2106,near,in part,left out,unit,do two whales change on the same days
+theories/failed/unit-arrival.md,T-1093,near+kin+often+sorted+cites,in part,left out,unit,forecast of another unit's arrival
+theories/failed/yield-diversity.md,T-858,sorted,in part,left out,unit,variety of a file
+experiments/id-calfcontextnull.md,,near+cites,first 15 lines,left out,unit,"other codas of the day against an earlier day, 38.89% against 30.24%"
+experiments/id-calfdisjoint.md,,near+cites,first 15 lines,left out,unit,other codas of the day with another click count
+experiments/id-calfexternal.md,,near+often+cites,first 15 lines,left out,unit,names missing from the list
+experiments/id-calfseason.md,,cites,first 15 lines,left out,unit,models frozen for a season
+experiments/id-calfunit.md,#2500,near+cites,first 15 lines,left out,unit,what hiding the unit costs in naming
+experiments/id-contextheld.md,,near+often+cites,first 15 lines,left out,unit,"unit right, name wrong when the caller is hidden"
+experiments/id-contextroster.md,,often+cites,first 15 lines,left out,unit,fewer candidate units explain a gain
+experiments/id-contextstress.md,,near+cites,first 15 lines,left out,unit,bounds if units are wrong
+experiments/id-contextunit.md,,near+cites,first 15 lines,left out,unit,the unit of unnamed codas is an assumption
+experiments/id-sourceunitnull.md,,near+often,first 15 lines,left out,unit,chance level of id-sourceunitcue
+experiments/id-unitbag.md,,near,first 15 lines,left out,unit,"all codas of a first day, 2 of 11 units"
+experiments/id-unitcost.md,,near,first 15 lines,left out,unit,what new units cost
+experiments/id-unitunlabeled.md,,often,first 15 lines,left out,unit,unnamed codas added to the training
+theories/current/audience-identity.md,T-446,near+kin+cites,in part,left out,clan,number of voices and the identity coda
+theories/current/contrast.md,T-1685,near+kin+often,in part,left out,clan,are types of a clan far apart
+theories/current/typed-long-tempo.md,T-1980,near+kin+often,in part,left out,clan,"tempo of long codas, not telling the clan"
+theories/failed/coda-1101.md,T-1101,kin+sorted,in part,left out,clan,forms of seven clicks
+theories/failed/coda-1124.md,T-1124,kin+sorted,in part,left out,clan,distance over time
+theories/failed/coda-1139.md,T-1139,sorted,in part,left out,clan,which gap is steady
+theories/failed/coda-1198.md,T-1198,kin+sorted,in part,left out,clan,tempo of a day
+theories/failed/day-style.md,T-2617,near,in part,left out,clan,"a style of the day, not found by its plan"
+theories/failed/galapagos-sst.md,GAL-SST,near+kin+often+sorted,in part,left out,clan,sea temperature
+theories/failed/same-company.md,T-1813,kin,in part,left out,clan,neighbours of types
+theories/failed/local-turn.md,#366,near+kin,first claim,left out,clan,turning gap described in nine units of one clan and two of the other
+experiments/clan-pairs-checks.md,,near+kin,first 15 lines,left out,clan,plan of the checks of T-659
+experiments/first-archive/README.md,#4045,near+kin,first 15 lines,left out,clan,"unknown types, not levels"
+experiments/pacific-character-displacement/report.md,T-3545,kin,first 15 lines,left out,clan,tables of T-3545
+experiments/recheck-pacific-disjoint-tempo/README.md,T-2419,near+kin+often,first 15 lines,left out,clan,"follow-up of T-2419, one area only"
+theories/current/dive-call-islands.md,T-3049,near+kin+cites,in part,left out,sea,where the diving call is found
+theories/current/footprint.md,T-797,near,in part,left out,sea,tempo at one site within a day
+theories/failed/crossed-fives.md,T-871,sorted,in part,left out,sea,"ends of six-click codas, hangs on the reference area"
+theories/failed/shoreline.md,T-788,kin+sorted,in part,left out,sea,"nearest site, no advantage"
+experiments/caribbean-terminal-transport/README.md,T-1762,often,first 15 lines,left out,sea,"last gaps on three islands, inconclusive; clan is the leading rival"
+experiments/clan-mixture-gate.md,T-203,kin,first 15 lines,left out,sea,the later check of T-203
+experiments/shape-affinity-transfer/README.md,T-4511,near,first 15 lines,left out,sea,forecast of the next coda between oceans
+experiments/spectrum-export/README.md,#597,near,first 15 lines,left out,sea,letters inside a coda between oceans
+experiments/t1421-clock-contrast/README.md,T-1421,near,first 15 lines,left out,sea,length over decades
+discoveries/closing-clan-ceiling.md,T-193,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+discoveries/fourth-click-pacific-repertoire.md,T-86,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+discoveries/own-clicks.md,T-3250,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/birth-endings.md,T-993,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/borrowed-rhythm.md,,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/call-entropy.md,T-1805,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/coda-1121.md,T-1121,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/coda-1128.md,T-1128,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/coda-1142.md,T-1142,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/coda-1261.md,T-1261,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/coda-817.md,T-817,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/coda-order.md,T-540,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/coda-recurrence-photo-coverage.md,T-1645,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/coda-transfer.md,T-3562,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/companion-addressee.md,,often,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/count-rhythm.md,T-1650,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/coverage-risk.md,T-844,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/cross-ocean-coda-duration-cv.md,T-2931,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/edge-budget.md,T-870,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/extra-click.md,T-392,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/four-gap-order.md,T-1996,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/hellenic-files.md,T-855,near+kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/historical-count-clock.md,T-3160,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/hunt-weber.md,T-1842,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/interior-gap-covariance.md,T-3207,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/lag-parity.md,T-3816,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/last-gap.md,T-1388,often,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/local-echo.md,#1049,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/long-hello.md,T-1985,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/longer-faster.md,#1298,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/may-boundaries.md,,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/older-coda.md,T-3571,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/opening-tempo-within-whale.md,#4027,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/order-cost.md,T-952,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/pace-stability.md,#1723,near+often,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/pacific-campaign-measurement.md,T-2077,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/pacific-identity-placement.md,T-3202,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/record-match.md,#3705,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/repeat-bounds.md,T-225,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/role-holdout.md,T-1004,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/s02-ici1-share-vs-duration.md,T-4465,near+kin+often,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/shared-rhythm.md,,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/skipped-turns.md,#398,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/tempo-merge.md,T-3540,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/topic-words.md,T-1756,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/variety-next.md,T-546,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/vowel-match.md,T-168,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/weber-4click-audit.md,T-2124,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/weber-mediterranean.md,T-1427,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/week-apart.md,T-854,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/current/who-calls-next.md,T-3086,near+often,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/current/within-rhythm.md,T-338,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/adjacent-distortion.md,T-827,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/alternation-runs.md,T-872,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/bit-rate.md,T-1796,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/choice-information.md,T-3315,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/clan-shared-ending.md,T-46,near+kin+often,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/coda-delay.md,T-2626,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/coda-rate.md,T-2648,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/code-spread.md,T-846,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/count-roles.md,T-3092,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/dialect-clock.md,#611,near+kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/duet-history.md,#272,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/ending-following.md,T-253,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/extra-mark.md,#1308,near+kin+often,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/fourth-click-universal.md,,often,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/fourth-return.md,T-209,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/frequency-precision-law.md,T-3550,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/gap-position.md,T-524,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/greeting.md,T-1479,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/grid-or-reset.md,#3432,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/heard-count.md,T-896,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/late-flanks.md,#3686,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/next-type-stage.md,T-2756,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/opening-tempo-closing.md,T-1291,near+kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/order-arrow.md,T-1751,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/overlap-gap-repair.md,T-328,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/pace-triangles.md,,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/paired-spacing.md,T-2913,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/peak-runner.md,T-880,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/phrase-return.md,T-2358,kin,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/prefix-code.md,T-1815,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/rapid-invitation.md,,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/raw-final-gap-within-type.md,T-1377,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/reply-window.md,#200,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/return-disagreements.md,#3504,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/s02-date-resolution.md,T-1709,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/s02-final-step-ratio-vs-duration.md,T-4188,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/s02-ici-cv-vs-nclicks.md,T-4187,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/s02-nclicks-vs-mean-ici.md,T-4185,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/same-call-again.md,T-2637,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/sex-pairs.md,T-196,near+cites,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/sex-turn.md,T-535,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/six-edges.md,T-859,near,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/slips.md,T-1794,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/third-click.md,T-88,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/turn-length.md,T-161,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/two-before.md,#1824,near,first claim,left out,,"what comes next: a call, a gap or an ending"
+theories/failed/weber-all-clans.md,T-1427,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/weber-galapagos.md,T-2841,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/within-type-tempo-bimodality.md,T-3594,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/worn-words.md,T-1605,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+theories/failed/zipf-brevity.md,T-1750,kin,first claim,left out,,"how codas are built, marked or sampled; no level is told"
+discoveries/coda-makers.md,T-3170,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+discoveries/distil-echoes.md,T-2975,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+discoveries/dive-measurement.md,,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+discoveries/dive.md,#224,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+discoveries/echo-steps.md,T-4244,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/adriatic-labels.md,T-3864,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/adult-coda-approach.md,,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/birth-listeners.md,T-64,near+often,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/bryde-wait.md,T-2751,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/buzz-neighbours.md,T-3802,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/calf-listener-depth.md,T-4231,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/caller-audio.md,T-748,often,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/caller-depth.md,T-1572,near,first 15 lines and table,left out,,"one coda tells the depth of the caller, a rival like T-1947"
+theories/current/caller-pause-resume.md,#3469,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/caller-permutations.md,T-4410,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/click-restart.md,#3159,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/closing-voice.md,#348,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/coda-1381.md,T-1381,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/cross-view-callers.md,T-1940,near+often,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/echo-forensics.md,T-3791,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/exchange-state.md,T-1895,near,first 15 lines and table,left out,,"exchanges tell going down, a rival like T-1947"
+theories/current/expected-turn.md,#2669,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/fourth-turn.md,T-39,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/goose-answer.md,T-2755,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/hawaii-coda-effect.md,T-1415,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/heard-coda.md,T-12,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/id-driftvoice.md,T-1668,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/inward-heading.md,T-297,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/known-callers.md,T-2627,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/listener-rule.md,T-1081,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/matched-join-witness.md,#1138,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/missing-neighbour.md,T-3854,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/moving-aperture.md,T-3823,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/near-join.md,T-1437,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/next-approach.md,T-1711,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/next-move.md,T-1577,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/nursery-mew.md,,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/one-name.md,T-2595,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/one-sided-range.md,T-606,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/own-other-adeon.md,T-4429,often,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/pair-voice.md,T-297,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/paired-descent-sources.md,#14,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/paired-recipient-map.md,#3005,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/partner-coda-first-click.md,#3279,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/recorder-paths.md,T-3528,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/remote-shortage.md,T-1056,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/right-whale-places.md,T-2831,often,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/right-whale-replies.md,T-2761,near+often,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/role-arrival.md,T-395,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/role-intervals.md,T-4275,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/roll-separation.md,T-3973,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/seabed-copy.md,T-2959,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/current/second-voice.md,T-2524,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/shared-search.md,#610,often,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/stereo-caller-label.md,T-914,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/switch-flag.md,T-497,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/tag-position-voice.md,T-3277,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/third-coda.md,,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/current/third-pulse.md,T-187,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/turn-mirror.md,T-1474,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/virginia-ticks.md,T-3654,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/current/who-calls.md,T-2555,often,first 15 lines and table,left out,,"another species, or not about whales"
+theories/failed/burst-timing.md,#794,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/caller-descent-hunt-length.md,T-3269,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/click-order.md,#383,sorted,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/coda-1236.md,T-1236,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/coda-then-slower.md,T-2177,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/credit-check.md,T-650,sorted,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/cumulative-turn.md,T-59,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/delayed-motion.md,T-391,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/depth-gauge.md,T-1963,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/depth-target.md,T-4419,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/dive-call-search.md,T-2847,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/earlier-tag.md,T-4014,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/echo-tells-who.md,T-3247,near+often,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/fast-departure.md,,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/gulf-fast-start.md,T-2871,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/gulf-listener-convergence.md,T-2923,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/hidden-turns.md,T-248,sorted,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/id-audiochannel.md,T-2535,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/id-echotail.md,T-3508,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/id-labelselection.md,T-2133,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/identified-floor.md,T-255,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/identity-coda-turn.md,T-3260,near+cites,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/ipi-stereo-return.md,T-748,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/killer-whale-visits.md,T-2672,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/leaving-along.md,T-2966,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/marmoset-call-again.md,T-2843,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/failed/moon.md,T-1365,kin,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/overlap-packing.md,T-1416,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/paired-boundary.md,T-3505,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/paired-coast.md,T-2932,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/paired-departures.md,T-3501,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/pitch-cycles.md,#96,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/pitch-labels.md,T-244,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/playback-restarts.md,T-3914,kin,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/role-one.md,T-21,near+sorted,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/role-permutation.md,T-714,sorted,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/same-call.md,T-1079,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/seen-but-silent.md,T-4329,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/failed/sensor-shape.md,T-202,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/ship-followers.md,T-2692,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/sonar-wait.md,T-1623,near+often,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/spectral-mirror.md,T-2387,near+often,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/steering.md,#103,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/surface-activity-type.md,T-3281,near+kin,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/third-voice-turn.md,T-3480,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/two-dialects.md,T-2790,kin,first 15 lines and table,left out,,"another species, or not about whales"
+theories/failed/two-tags.md,T-95,sorted,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/untagged-listeners.md,T-2892,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/voice-or-mover.md,T-2629,near,first 15 lines and table,left out,,"another species, or not about whales"
+theories/failed/voice-quorum.md,#71,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/wearer-rotation-match.md,T-2946,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+theories/failed/who-goes-down.md,T-4413,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/who-is-missing.md,#2021,near,first 15 lines and table,left out,,"movement, hunting, depth or a listener"
+theories/failed/window-recovery.md,T-4548,near,first 15 lines and table,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/accent/README.md,T-1709,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/accent/date-resolution-result.md,T-1709,kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/adeon/from-sound/README.md,,often,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/adult-contact-r04/CREDITS.md,#785,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/adult-contact-r04/FIGURE.md,,near+often,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/balearic/LOCK.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/borrow-replay.md,#104,cites,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/buzz-marks/README.md,T-2964,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/calf-listener-depth/README.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/call-entropy-local/README.md,T-1805,kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/caller-located-papers-searches.md,#1950,near+often,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/caller-loss/README.md,T-3465,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/caller-loss/direct.md,,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/caller-permutations/README.md,T-4410,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/caller-permutations/hull-proof.md,T-4410,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/caller-truth-screen.md,,often+cites,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/click-imprint/illustration.md,T-2648,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/click-letters/README.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/co-onset-limits.md,#1002,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/coda-interiors/proof.md,T-4101,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/coda-transfer/README.md,,near,first 15 lines,left out,,"how codas are built, marked or sampled; no level is told"
+experiments/contrast/README.md,T-1685,kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/count-repair/README.md,T-4604,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/course-sound/README.md,T-2659,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/coverage-clock/README.md,T-4234,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/depth-target/README.md,T-4419,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/descent-coordination/archives.md,,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/descent-coordination/timing.md,#2357,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/dialect-map/README.md,T-1699,near+kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/ending-without-listener/next.md,,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/exchange-state/README.md,T-1895,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/exchange-state/recount/METHOD.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/from-words/packets/W02.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/galapagos-ocean/README.md,#686,near+kin+often,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/galapagos-ocean/context/README.md,T-686,near+kin+often,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/galapagos-ocean/context/SOURCES.md,T-686,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/galapagos-ocean/extensions/PACIFIC.md,,near+kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/galapagos-ocean/extensions/README.md,,near+kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/galapagos-ocean/extensions/SOURCES.md,T-686,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/greeting/g4-label-bound/README.md,T-1479,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/gulf-mended/README.md,T-2871,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/hawaii-codas-card.md,#1539,kin,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/hidden-callers/README.md,T-4407,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/hidden-callers/signatures.md,T-4407,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-audioguardreject-original.md,,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-audiorhythmtransfer-original.md,,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-audiotimebias.md,,cites,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-bandcopy-centre.md,#2848,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-calfblind.md,#2333,cites,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-calffull.md,,link,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-intruder.md,T-2190,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-masterpeak-pathlocal.md,#3342,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-sourceledger.md,,cites,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/id-sourceunit.md,#2129,link,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/ipi-stereo-return/results.md,T-3828,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/lag-triangles/README.md,T-3510,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/lead-runs/search.md,,near,first 15 lines,left out,,search for data
+experiments/med-asymmetry/REPLAY.md,,kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/mediterranean-repeats/README.md,T-3340,kin,first 15 lines,left out,,"how codas are built, marked or sampled; no level is told"
+experiments/number-scope/README.md,T-267,often,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/number-two/rule.md,T-2595,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/nursery-mew/README.md,,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/onset-order/shape.md,#1224,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/over-pulse/README.md,T-3479,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/paired-coincidence-archive.md,#2033,near,first 15 lines,left out,,search for data
+experiments/paired-delay-archive.md,T-2665,near,first 15 lines,left out,,search for data
+experiments/paired-novelty-archive.md,,near,first 15 lines,left out,,search for data
+experiments/paired-replacement-archive.md,,near,first 15 lines,left out,,search for data
+experiments/paired-response-archive.md,,near,first 15 lines,left out,,search for data
+experiments/pooled-runs/README.md,T-4508,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/recheck-belly-projection/README.md,T-2251,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/recheck-paired-terminal-clock/README.md,#3004,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/recheck-role-rank-attribution/README.md,T-1969,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/reply-source/challenge.md,,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/return-identity-results.md,#1170,cites,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/reunion/README.md,#17,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/rhythm-universals/README.md,T-1762,kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/role-jump/README.md,T-3540,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/role-jump/context.md,,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/role-jump/null.md,,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/role-jump/transfer.md,T-3540,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/roll-context/README.md,T-2251,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/shared-arrivals/README.md,T-4441,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/shared-distance/README.md,T-4509,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/shared-review/README.md,T-4446,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/slow-click-hunt-over/next.md,T-2258,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/source-replay.md,#139,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/stamp-runs/README.md,T-4494,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/surface-order/README.md,T-2642,near,first 15 lines,left out,,"movement, hunting, depth or a listener"
+experiments/target-clock-bouts/README.md,#3491,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/tempo-decades/README.md,T-1421,kin,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/text-after-rule/readers/07/choices.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/text-after-rule/readers/16/choices.md,,near,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/third-coda/choice-results.md,,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/third-coda/three-way-results.md,,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/train-clock/README.md,T-3278,near,first 15 lines,left out,,"caller labels, tags, tracks or echoes: see the caller label guide"
+experiments/typed-long-tempo-transfer/README.md,T-1980,near+kin+often,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+experiments/vowel-pairs/README.md,#1312,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/w01-watkins-gap/README.md,#1680,near,first 15 lines,left out,,"what comes next: a call, a gap or an ending"
+experiments/who-calls-next/details.md,#3086,near+often,first 15 lines,left out,,"replay, plan, proof or output of a page that is listed or lies outside the question"
+theories/current/contact-split.md,T-550,cites,first 15 lines,left out,,"touch at a birth, not a level"
+theories/current/setting-dive.md,T-2742,link,first 15 lines,left out,,"kinds of coda go with the stage of the dive, a rival like T-1947"
+theories/current/third-fingerprint.md,#3874,cites,first 15 lines,left out,,pulses of overlapping codas; see the caller label guide
+theories/failed/galapagos-archive-rhythm.md,T-201,link,first 15 lines,left out,,"eras of one place, rhythm rule failed"
+theories/failed/identity-reply.md,T-189,cites,first 15 lines,left out,,when the next coda comes
+theories/failed/ipi-clarity.md,T-685,cites,first 15 lines,left out,,when the next coda comes
+theories/failed/s02-5click-edge-vs-interior-ratio.md,T-4184,kin,first 15 lines,left out,,a gap ratio inside two Pacific clans; no level is told
+theories/failed/s02-5click-last-vs-first-ici-ratio.md,T-4186,kin,first 15 lines,left out,,a gap ratio inside two Pacific clans; no level is told
+theories/failed/two-back.md,T-284,cites,first 15 lines,left out,,"what comes next: a call, a gap or an ending"

@@ -1,0 +1,110 @@
+$ python3 -I experiments/join-starts-s01/chance.py sperm-whale-dialogues.csv
+316 pairs, 79 under 100 ms
+one whale moved: 34.6 on average, 25 to 46 in 95 of 100
+943 pairs of overlapping codas, 220 of them hold one and the same click
+closest codas of the pairs under 100 ms: 25 hold one and the same click, 8 of them the first one
+
+$ python3 -I experiments/join-starts-s01/busy-control.py sperm-whale-dialogues.csv
+observed: 79
+uniform-within-2s-bin: 54.5 mean, 44 to 65 in 95 of 400
+
+$ sha256sum sperm-whale-dialogues.csv
+1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2
+
+Extra counts by @stghoul (inline scripts, not the two programs above):
+median closest-start delay over all 316 pairs: 689.6 ms (average of the two middle values, 688.9 and 690.4 ms)
+REC files holding at least one close pair: 68 of 219; most: sw061b003 (5), sw061b002_14375 (4), sw100b003 (2), sw078a001_3209 (2), sw085a002_9376 (2)
+unique label-pair combinations behind the 79: 9; of them 5 appear in more than one REC file
+closest starts at exactly 0.0 ms: 6; within 0.2 ms: 8
+$ python3 -I experiments/join-starts-s01/both-sides.py sperm-whale-dialogues.csv
+the table as it is, blocks of 2 s: 79 pairs, by chance 54.5 (44 to 66), as many or more in 0 of 1000
+3621 of 3840 codas are left without the double entries
+without them, blocks of 1 s: 60 pairs, by chance 54.3 (44 to 65), as many or more in 155 of 1000
+without them, blocks of 3 s: 60 pairs, by chance 39.8 (30 to 49), as many or more in 0 of 1000
+without them, blocks of 2 s: 60 pairs, by chance 45.0 (35 to 55), as many or more in 2 of 1000
+    sw061 alone: 14 pairs, by chance 13.3 (9 to 18), as many or more in 462 of 1000
+    without sw061: 46 pairs, by chance 31.7 (23 to 41), as many or more in 1 of 1000
+    sw078 alone: 4 pairs, by chance 3.7 (1 to 7), as many or more in 523 of 1000
+    without sw078: 56 pairs, by chance 41.3 (32 to 51), as many or more in 2 of 1000
+    sw085 alone: 5 pairs, by chance 6.5 (3 to 10), as many or more in 840 of 1000
+    without sw085: 55 pairs, by chance 38.5 (30 to 48), as many or more in 1 of 1000
+    sw090 alone: 12 pairs, by chance 6.8 (3 to 12), as many or more in 27 of 1000
+    without sw090: 48 pairs, by chance 38.2 (29 to 47), as many or more in 16 of 1000
+    sw091 alone: 7 pairs, by chance 2.8 (0 to 6), as many or more in 6 of 1000
+    without sw091: 53 pairs, by chance 42.2 (33 to 52), as many or more in 21 of 1000
+    sw097 alone: 1 pairs, by chance 0.4 (0 to 2), as many or more in 408 of 1000
+    without sw097: 59 pairs, by chance 44.6 (35 to 54), as many or more in 2 of 1000
+    sw100 alone: 4 pairs, by chance 2.7 (0 to 5), as many or more in 241 of 1000
+    without sw100: 56 pairs, by chance 42.3 (33 to 52), as many or more in 7 of 1000
+    sw106 alone: 4 pairs, by chance 3.1 (1 to 6), as many or more in 364 of 1000
+    without sw106: 56 pairs, by chance 41.9 (33 to 52), as many or more in 5 of 1000
+    sw114 alone: 0 pairs, by chance 0.7 (0 to 2), as many or more in 1000 of 1000
+    without sw114: 60 pairs, by chance 44.3 (35 to 54), as many or more in 1 of 1000
+    sw115 alone: 0 pairs, by chance 0.6 (0 to 2), as many or more in 1000 of 1000
+    without sw115: 60 pairs, by chance 44.4 (35 to 54), as many or more in 1 of 1000
+    sw119 alone: 2 pairs, by chance 1.1 (0 to 3), as many or more in 318 of 1000
+    without sw119: 58 pairs, by chance 43.9 (34 to 54), as many or more in 3 of 1000
+    sw133 alone: 6 pairs, by chance 2.6 (1 to 5), as many or more in 8 of 1000
+    without sw133: 54 pairs, by chance 42.4 (33 to 52), as many or more in 12 of 1000
+    sw134 alone: 1 pairs, by chance 0.5 (0 to 2), as many or more in 437 of 1000
+    without sw134: 59 pairs, by chance 44.5 (35 to 55), as many or more in 3 of 1000
+
+$ python3 -I experiments/join-starts-s01/single-view.py sperm-whale-dialogues.csv
+day  kept tag  kept rows / all tags of the day
+sw078 sw078a 264 / {'sw078a': 185, 'sw078b': 20, 'sw078c': 59}
+sw085 sw085a 436 / {'sw085a': 436}
+sw090 sw090a 631 / {'sw090a': 334, 'sw090b': 297}
+sw091 sw091b 249 / {'sw091a': 119, 'sw091b': 130}
+sw097 sw097a 44 / {'sw097a': 44}
+sw100 sw100b 220 / {'sw100a': 47, 'sw100b': 173}
+sw106 sw106a 175 / {'sw106a': 107, 'sw106b': 68}
+sw114 sw114b 51 / {'sw114a': 1, 'sw114b': 50}
+sw115 sw115b 45 / {'sw115b': 45}
+sw119 sw119a 189 / {'sw119a': 95, 'sw119b': 94}
+sw133 sw133b 210 / {'sw133a': 52, 'sw133b': 158}
+sw134 sw134a 42 / {'sw134a': 42}
+observed (single view per day, cleaned): 43
+by chance: 37.081 (29 to 46), as many or more in 118 of 1000
+
+$ python3 -I experiments/join-starts-s01/single-view.py sperm-whale-dialogues.csv
+day  kept tag  rows(kept/total tags)
+sw061 sw061b 1284 / {'sw061b': 1284}
+sw078 sw078a 264 / {'sw078a': 185, 'sw078b': 20, 'sw078c': 59}
+sw085 sw085a 436 / {'sw085a': 436}
+sw090 sw090a 631 / {'sw090a': 334, 'sw090b': 297}
+sw091 sw091b 249 / {'sw091a': 119, 'sw091b': 130}
+sw097 sw097a 44 / {'sw097a': 44}
+sw100 sw100b 220 / {'sw100a': 47, 'sw100b': 173}
+sw106 sw106a 175 / {'sw106a': 107, 'sw106b': 68}
+sw114 sw114b 51 / {'sw114a': 1, 'sw114b': 50}
+sw115 sw115b 45 / {'sw115b': 45}
+sw119 sw119a 189 / {'sw119a': 95, 'sw119b': 94}
+sw133 sw133b 210 / {'sw133a': 52, 'sw133b': 158}
+sw134 sw134a 42 / {'sw134a': 42}
+observed (single view per day, cleaned): 43
+by chance: 37.081 (29 to 46), as many or more in 118 of 1000
+
+$ python3 -I experiments/join-starts-s01/once.py sperm-whale-dialogues.csv tools/coda-pairs.csv
+462 pairs of rows stand on two tags: {'sw078a sw078b': 5, 'sw078a sw078c': 21, 'sw078b sw078c': 6, 'sw090a sw090b': 256, 'sw091a sw091b': 70, 'sw119a sw119b': 94, 'sw133a sw133b': 10}
+every row: 60 pairs, by chance 45.0 (35 to 55), as many or more in 2 of 1000
+a shared coda leaves the tag with fewer rows: 52 pairs, by chance 41.1 (32 to 51), as many or more in 17 of 1000
+    without sw061: 38 pairs, by chance 27.8 (20 to 36), as many or more in 14 of 1000
+    without sw078: 48 pairs, by chance 37.7 (29 to 46), as many or more in 16 of 1000
+    without sw085: 47 pairs, by chance 34.4 (26 to 43), as many or more in 6 of 1000
+    without sw090: 45 pairs, by chance 36.8 (28 to 46), as many or more in 44 of 1000
+    without sw091: 47 pairs, by chance 39.1 (30 to 48), as many or more in 49 of 1000
+    without sw097: 51 pairs, by chance 40.6 (32 to 50), as many or more in 22 of 1000
+    without sw100: 48 pairs, by chance 38.3 (29 to 48), as many or more in 27 of 1000
+    without sw106: 48 pairs, by chance 37.9 (29 to 47), as many or more in 19 of 1000
+    without sw114: 52 pairs, by chance 40.4 (31 to 50), as many or more in 11 of 1000
+    without sw115: 52 pairs, by chance 40.4 (31 to 50), as many or more in 10 of 1000
+    without sw119: 51 pairs, by chance 40.4 (31 to 50), as many or more in 19 of 1000
+    without sw133: 46 pairs, by chance 38.5 (30 to 48), as many or more in 58 of 1000
+    without sw134: 51 pairs, by chance 40.5 (31 to 50), as many or more in 20 of 1000
+a shared coda leaves the tag with more rows: 50 pairs, by chance 40.3 (31 to 49), as many or more in 21 of 1000
+
+$ python3 -I experiments/join-starts-s01/kept-rows.py sperm-whale-dialogues.csv tools/coda-pairs.csv
+pooled after within-REC exclusions: 3621
+shared-once, shared coda leaves the tag with fewer rows: 3193
+shared-once, shared coda leaves the tag with more rows: 3192
+single-view after within-REC cleaning: 2916

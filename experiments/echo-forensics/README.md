@@ -10,7 +10,7 @@ python3 -I experiments/echo-forensics/replay.py experiments/echo-forensics/tool/
 
 | File | What it is |
 | --- | --- |
-| [tool/](tool/README.md) | the program in Rust, and `water.py`, which asks NOAA for the speed of sound of a place and month |
+| [tool/](tool/README.md) | the program in Rust, with `water.py` and `seabed_map.py`, which ask NOAA for the speed of sound and the seabed of a place. Version 0.4 is that of the [echo toolbox](../../theories/current/echo-toolbox.md) |
 | [replay.py](replay.py), [inputs/](inputs/) | the scores of the checks, and the tables they are made from |
 | [calls-with-echo.csv](calls-with-echo.csv) | the hits. `standing` says by which rule. `delay_as_recorder_depth_m` is the depth of the **recorder** that the delay would mean, not of the caller |
 | [collections.csv](collections.csv) | every collection: calls, controls, both rules |

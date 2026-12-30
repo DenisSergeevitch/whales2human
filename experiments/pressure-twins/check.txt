@@ -1,0 +1,53 @@
+Independent mathematical countercheck, 29 Dec 2026
+
+Verdict: the one/two-emitter construction in the frozen half-space plan is valid. An important adversarial extension with two pressure-release boundaries defeats even arbitrary observation time for the very same one and two physical source locations. No field geometry or material inference follows.
+
+1. In the half-space, each real monopole at z0 has exactly one image of opposite sign at -z0. A plane ray after one reflection cannot return to that same plane in homogeneous water without another reflection/refraction mechanism. Mirroring the image again would duplicate the real source, not create another path. The image construction satisfies the pressure-release boundary and the outgoing causal solution.
+
+At z=H write g(v) for the delayed, inverse-distance scaled real pulse, an even function of v. Setting p=H-d and q=H+d, E=g(p)-g(q), whereas P=g(p)-g(q)-g(3H-d)+g(3H+d). Thus the first two terms are identical as continuous pressure waveforms at every coplanar receiver, not merely equal peak times. In the specified numerical geometry the two extra returns are separated by more than 8 ms; pressure differs during their nonzero support. For the tapered pulse s(0)=0, equality includes the exact first-extra onset; immediately thereafter there are nonzero differences arbitrarily close to it. Generic onset convention with s(0) nonzero gives equality strictly before that boundary. The late returns in the two-source world cannot be silently removed.
+
+Solving R(q)-R(p)=2a gives R(q)+R(p)=2Hd/a, so r^2=(H^2-a^2)(d^2-a^2)/a^2 for 0<a<d<H. The 60-digit direct 3D calculation uses algebraic pi/8 coordinates for the 16 receivers. Their desired two pulses are disjoint (minimum gap 6.34027 ms > 2 ms), and the latest desired end across all receivers is 96.29837 ms. The earliest extra onset is 203.35593 ms. The full common 160 ms window therefore contains both complete pulses and no extra onset. In general the common window must end after max_j(R_j(q)/c+T) and at or before min_j R_j(3H-d)/c, where T is pulse duration; for non-overlap each desired gap must be >=T. Numerical [0,160) ms equality is exact; [0,250) ms has maximum difference 0.4118511 of the global peak. A causal identical instrument response preserves the equality up to the extra onset; noncausal filtering can leak later differences backward.
+
+2. Off-plane z=H+h, 0<=h<=5, E-P synchronized first-arrival differences are [R(p+h)-R(p-h)]/c. E-P within-receiver gap contrast is {[R(q+h)-R(q-h)]-[R(p+h)-R(p-h)]}/c. Both vanish at zero and are strictly increasing: R'(v)=v/R(v)>0 here and R''(v)=r^2/R(v)^3>0. The respective derivatives are [R'(p+h)+R'(p-h)]/c and [R'(q+h)+R'(q-h)-R'(p+h)-R'(p-h)]/c. The latter derivative is positive because q>p for both signs; the strict result requires r>0 (at r=0 the gap contrast is zero over this h domain). The exact displacement cutoffs for disjoint observed intervals with ±1 sample per pick are below. At four-sample contrast the two ±2-sample intervals touch; strict separation needs larger h.
+
+The synchronized first-arrival comparison loses its force when an independently unbounded recorder offset can absorb the difference. The within-channel gap cancels a constant offset but needs a common calibrated rate and the assumed emission timing. Independently fitted arbitrary rates can make a single displaced gap agree; the required E/P rate ratio is G_P/G_E (examples below). If center and displaced channels share an unknown rate and the center gap is trusted, their gap ratio removes that shared rate. Uncertain geometry, propagation speed/path, relative emission times or source/filter response also require additional allowances. The threshold rejects only the two fixed hypotheses under the specified uncertainty model.
+
+3. Strong adversarial extension (a different ocean model). Add a second ideal pressure-release plane at depth L=3H. The slab image sum of a monopole at z_s, seen at H, is
+  I(z_s)=sum_n [g(H-z_s-6nH)-g(H+z_s-6nH)], n integer.
+Causal compact support makes the sum locally finite. The first pair terms of I(2H-d)-I(2H+d) equal I(d) by evenness of g and reindexing n->-n. The remainder is -sum_n g((3-6n)H-d)+sum_n g((3-6n)H+d), exactly zero by n->1-n and evenness. These are the returns of the same two physical sources, including the entire surface/bottom reflection cascade, with all three physical source depths strictly inside the slab. The first surface return of either P source is cancelled by the first bottom return of the other. Thus E and P pressures agree on the whole receiver plane for ALL times, even though P still uses only two sources. Independent exact signed path-coefficient checks cover all 17 receivers and horizons through 10 s. This is a separate boundary condition, not a contradiction of the frozen half-space long-window result. A pressure-release bottom is an ideal mathematical alternative, not a validated sea-floor model.
+
+Even in the original half-space, adding another two synchronized monopoles at 4H-d (+s) and 4H+d (-s) cancels both extra images of the two-source world on z=H. More generally n synchronized opposite-phase pairs at depths 2jH±d, j=1..n, telescope to E-g((2n+1)H-d)+g((2n+1)H+d) on the receiver plane. This iterates real sources rather than reflections of the original pair. For any finite window and unbounded depth a finite ladder can move its final image beyond that window. The four-source example below equals E through 250 ms and has its first remaining extra arrival near 333.63 ms. Unknown source count plus unknown reflection geometry therefore prevents interpreting either a short equality or a long discrepancy as a universal source-count test. Opposite-phase coherent monopoles are a restrictive mathematical possibility, not assigned equal physical priors. Synchronized noncoplanar sensors and measured propagation paths can constrain these particular examples; they do not prove identifiability under arbitrary re-fitted alternatives.
+
+Numerical replay (`python3 -B check.py`, standard library only):
+H,d,r (m): 100 6.5 88.0868514749947103464840792222068887340982780438290441644176
+Center E arrivals (ms): 85.6388888888888888888888888888888888888888888888888888888887 92.1388888888888888888888888888888888888888888888888888888887
+Center pair extra-image arrivals (ms): 204.289058175232323895235469372027612777394596322711989884755 212.604529483240604491705446282570098757534979795719657811349
+First-pair gap range across receivers (ms): 6.34027166884196854487366966275645671081820697431977651064740 6.66258649438621873086298253383649161882676115452654430213060
+Center gap error (ns): 0E-61
+Latest desired end, earliest extra onset, latest extra end (ms): 96.2983725970749010247343974275446048697094009604283246007167 203.355927584046403041473392115608821672425700392764065342913 215.549278119987747536659102648718235750444631517613702282998
+Extra-image gap min/max (ms): 8.27719643594282476313152213586612977634609863440998396796300 8.35212599501466384079119182190345407458771972308278528099000
+Pressure [0,160) ms: peak=0.00794238043589, max difference=0, ratio=0
+Pressure [0,250) ms: peak=0.00794238043589, max difference=0.003271078125, ratio=0.411851100738
+h_m first_contrast_us gap_contrast_us first_samples_16k first_samples_256k gap_samples_16k gap_samples_256k E_gap_us P_gap_us
+0 0.000000000000 0.000000000000 0.000000000000 0.000000000000 0.000000000000 0.000000000000 6500.000000000000 6500.000000000000
+0.01 9.704832941087 0.569511334995 0.155277327057 2.484437232918 0.009112181360 0.145794901759 6500.284731623415 6499.715220288420
+0.05 48.524163046183 2.847557023262 0.776386608739 12.422185739823 0.045560912372 0.728974597955 6501.423177409541 6498.575620386279
+0.1 97.048315722039 5.695116223327 1.552773051553 24.844368824842 0.091121859573 1.457949753172 6502.845153702912 6497.150037479585
+0.5 485.239919353536 28.475929404572 7.763838709657 124.221419354505 0.455614870473 7.289837927570 6514.177854169430 6485.701924764858
+1 970.469468242771 56.954035596177 15.527511491884 248.440183870149 0.911264569539 14.580233112621 6528.236571741116 6471.282536144939
+2 1940.855969433022 113.925485106654 31.053695510928 496.859128174854 1.822807761706 29.164924187303 6556.000895531252 6442.075410424598
+5 4850.687626940744 285.118413116526 77.611002031052 1241.776032496830 4.561894609864 72.990313757831 6636.544919506589 6351.426506390063
+Critical displacement: strict greater-than on h, equality only touches intervals
+first 16000 m 0.257603853182558667849324037978 us 250
+first 256000 m 0.016100225661066199287789565110 us 15.625
+gap 16000 m 4.385430510369036193793414866461 us 250
+gap 256000 m 0.274356965016483927400960796361 us 15.625
+Positive derivative lower bounds (microseconds/m): 957.747789156264933057108060898282775758752803541330691980867 46.8759397984654592272227387730965425582742592071502551721968
+h 1 independent E/P sample-rate ratio to match the displaced within-channel gap: 0.991275739631937568657264917977943891962908170427942447644277
+h 5 independent E/P sample-rate ratio to match the displaced within-channel gap: 0.957038125022180326716669571807702347159934097622852283186835
+Two-pressure-release-plane exact coefficient check (s horizon, min/max noncancelled rays): 0.16 2 2
+Two-pressure-release-plane exact coefficient check (s horizon, min/max noncancelled rays): 0.25 2 2
+Two-pressure-release-plane exact coefficient check (s horizon, min/max noncancelled rays): 1 10 10
+Two-pressure-release-plane exact coefficient check (s horizon, min/max noncancelled rays): 2 20 20
+Two-pressure-release-plane exact coefficient check (s horizon, min/max noncancelled rays): 10 100 100
+Four-source half-space ladder first remaining extra arrival (ms): 333.630317625846887451793405404385387203943155699743117904564

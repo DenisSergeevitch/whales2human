@@ -1,0 +1,4 @@
+633 pairs 60 exchanges
+closing +0.0156
+beyond own +0.0135
+beyond moved partner +0.0078

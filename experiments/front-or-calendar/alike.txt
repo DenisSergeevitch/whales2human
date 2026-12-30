@@ -1,0 +1,5 @@
+California, 2016 counted like the other years: 89 months, r as they are -0.44, without the usual season -0.30. As far below 0: 0 of 67 other years (0%), moved by -66 to 3
+California, trend taken out: 89 months, r as they are -0.44, without the usual season -0.14. As far below 0: 10 of 67 other years (15%), moved by -66 to 3
+California, trend and a step at the new hydrophone taken out: 88 months, r as they are -0.45, without the usual season -0.11. As far below 0: 13 of 67 other years (19%), moved by -66 to 3
+California, HadISST: 89 months, r as they are -0.46, without the usual season -0.34. As far below 0: 0 of 67 other years (0%), moved by -66 to 3
+California, forecast: error with the calendar alone 16.3, with the front 15.8 points. By year: 2015 7/6, 2016 23/21, 2017 15/17, 2018 15/14, 2019 16/16, 2020 14/14, 2021 16/14, 2022 17/16

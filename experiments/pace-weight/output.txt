@@ -1,0 +1,526 @@
+Tracks 6691 {'unclear': 3582, 'no_distinct': 2279, 'issued': 386, 'bearing': 151, 'collision': 243, 'overlap': 50, 'no_rows': 45, 'no_match': 134, 'unique': 165, 'no_clear': 35, 'ambiguous': 7}
+Changed follow-ups by shift (seconds) {-60: 0, 60: 0}
+Later MAE history=13.02418585 fitted=13.74846800 fifth=13.78233718
+Frozen w=0.19402919 gain=-0.72428214 better=45 worse=56
+Common 96 current=-0.71464684 displaced=-0.95128648
+Without 2023-06-23 (32 checks) gain=-1.02521901
+Equal-date gain=-0.70381341
+Weeks 31 checked=17 empty draws=0 95% [-2.09392392, +0.08622879]
+Training
+per forecast  n=64 dates=21 slope=+5.89783108 best_w=0.19402919 gain=+0.50063784 gain20=+0.49314507
+omit one date slope +2.26172621 to +8.43299048
+per date  n=64 dates=21 slope=+10.77862922 best_w=0.20000000 gain=+1.81772394 gain20=+1.81772394
+omit one date slope +8.64029763 to +12.55354255
+slope min +3.30687136 changed B->target 2022/358->366
+slope max +6.40767361 changed B->target 2022/602->609
+Evaluation
+per forecast  n=101 dates=25 slope=-1.30720349 best_w=0.00000000 gain=+0.00000000 gain20=-0.75815133
+Sign flips without 2023-08-13: +0.44902788
+omit one date slope -4.81567154 to +0.44902788
+per date  n=101 dates=25 slope=-2.73036780 best_w=0.00000000 gain=+0.00000000 gain20=-0.73468633
+omit one date slope -4.90500019 to -1.10894107
+slope min -2.38552638 changed B->target 2023/186->192 jordan2023/285->295 jordan2023/293->297 jordan2023/448->454
+slope max +0.18180828 changed B->target georges2023/1983->1987 georges2023/1985->1989 jordan2023/437->446
+All
+per forecast  n=165 dates=46 slope=+1.48747659 best_w=0.05865366 gain=+0.06470049 gain20=-0.27280000
+Sign flips without 2022-11-13: -0.06383443
+omit one date slope -0.06383443 to +2.64225684
+per date  n=165 dates=46 slope=+3.43678301 best_w=0.19402919 gain=+0.43410951 gain20=+0.43054445
+omit one date slope +2.32326128 to +4.43859173
+slope min -0.17756605 changed B->target 2022/358->366 2023/186->192 jordan2023/285->295 jordan2023/293->297 jordan2023/448->454
+slope max +2.59668938 changed B->target 2022/602->609 georges2023/1983->1987 georges2023/1985->1989 jordan2023/437->446
+Max gain w=0.1940291925 gain=-0.4353703925 changes=5 2023/687->694 georges2023/1983->1987 georges2023/1985->1989 jordan2023/293->297 jordan2023/437->446
+Max gain w=0.0478682903 gain=+0.0087028514 changes=6 2023/1516->1520 georges2023/1983->1987 georges2023/1985->1989 jordan2023/264->270 jordan2023/275->284 jordan2023/437->446
+Changes=0 max slope=-1.30720349
+Changes=1 max slope=-0.72363095
+Changes=2 max slope=-0.07365014
+Extreme 2023 938 gain=-16.32009450
+Extreme georges2024 697 gain=+9.59684095
+omit-2023-recorder 77/170 gain=-0.56221426 slope=-0.10630613
+loud-at-issue 25/32 gain=-0.51627334 slope=+1.74437213
+also-loud-at-match 18/32 gain=-0.73616418 slope=+2.32420814
+Date issued checked gain_at_frozen_weight (2022 in sample)
+2022-05-01 3 0 -
+2022-05-02 2 1 +9.71471354
+2022-06-24 2 2 +4.74712205
+2022-06-29 2 0 -
+2022-07-05 3 0 -
+2022-07-08 2 0 -
+2022-07-09 4 2 +9.96166507
+2022-07-16 2 0 -
+2022-07-17 12 6 +1.19611859
+2022-07-18 2 1 -4.79633126
+2022-07-20 2 0 -
+2022-07-21 6 2 +1.16674325
+2022-07-22 2 1 +10.38934375
+2022-07-23 4 3 -1.11627824
+2022-07-27 7 5 -3.55947940
+2022-07-28 2 0 -
+2022-07-30 4 0 -
+2022-08-11 2 0 -
+2022-08-13 1 0 -
+2022-08-20 2 0 -
+2022-08-21 1 0 -
+2022-08-25 2 1 +1.06175860
+2022-08-30 2 0 -
+2022-08-31 1 0 -
+2022-09-01 2 1 +4.41724762
+2022-09-03 2 0 -
+2022-09-04 2 1 +1.42541298
+2022-09-08 2 0 -
+2022-09-18 4 1 -1.93497073
+2022-09-19 2 0 -
+2022-09-20 2 1 +2.59905010
+2022-09-22 8 6 -2.45005127
+2022-09-27 7 6 -1.00103326
+2022-09-28 4 1 +6.64167223
+2022-10-01 2 1 +1.18142204
+2022-10-17 9 6 -5.74237388
+2022-11-13 12 10 +4.18624664
+2022-11-29 2 0 -
+2022-11-30 10 6 -0.52362557
+2022-12-03 2 0 -
+2022-12-12 2 0 -
+2023-04-11 2 0 -
+2023-04-13 9 8 -0.38519170
+2023-06-13 4 3 +2.49628498
+2023-06-20 2 2 +1.00864943
+2023-06-22 12 6 -2.12456631
+2023-06-23 41 32 -0.07538703
+2023-07-04 2 0 -
+2023-07-14 4 3 -2.37139865
+2023-07-20 2 0 -
+2023-07-21 2 0 -
+2023-07-22 18 12 +0.45762272
+2023-07-23 1 0 -
+2023-07-29 4 2 +0.11992260
+2023-08-03 2 2 +0.31405403
+2023-08-05 2 0 -
+2023-08-06 4 2 -1.25387200
+2023-08-07 6 3 -2.38559568
+2023-08-08 2 1 -3.57287768
+2023-08-13 11 6 -5.64900473
+2023-08-17 2 0 -
+2023-08-24 2 0 -
+2023-08-30 2 0 -
+2023-08-31 2 1 +2.82131282
+2023-09-06 2 0 -
+2023-09-10 2 0 -
+2023-09-11 2 1 +3.09547907
+2023-09-12 6 0 -
+2023-09-17 2 1 -2.14518965
+2023-09-21 2 0 -
+2023-09-22 4 1 -0.79412000
+2023-10-04 2 0 -
+2023-10-05 2 0 -
+2024-01-16 6 4 -0.17005908
+2024-06-04 4 2 -8.08026992
+2024-06-12 7 0 -
+2024-06-13 3 1 +0.75487355
+2024-06-16 4 0 -
+2024-06-17 2 0 -
+2024-06-21 2 0 -
+2024-06-28 2 0 -
+2024-07-26 4 0 -
+2024-07-27 2 0 -
+2024-08-03 2 0 -
+2024-08-06 2 0 -
+2024-08-11 2 0 -
+2024-08-12 3 1 +9.59684095
+2024-08-14 4 2 -4.01312722
+2024-08-15 2 0 -
+2024-08-17 4 1 +0.26153946
+2024-09-04 4 0 -
+2024-09-06 2 0 -
+2024-09-19 2 0 -
+2024-09-29 2 1 -5.62446681
+2024-09-30 2 0 -
+2024-10-08 2 0 -
+2024-11-28 9 3 +0.12321147
+Deployment B-line status target-line gain_at_frozen_weight (2022 in sample)
+2022 11 no_rows - -
+2022 12 no_rows - -
+2022 10 no_rows - -
+2022 27 no_match - -
+2022 28 unique 34 +9.71471354
+2022 209 unique 213 +4.31184749
+2022 213 unique 216 +5.18239661
+2022 289 no_rows - -
+2022 288 no_rows - -
+2022 290 no_rows - -
+2022 305 no_match - -
+2022 306 no_match - -
+2022 358 unique 360 +16.08709833
+2022 359 unique 362 +3.83623182
+2022 364 no_match - -
+2022 365 no_match - -
+2022 464 no_clear - -
+2022 463 no_clear - -
+2022 473 no_clear - -
+2022 472 no_clear - -
+2022 476 no_rows - -
+2022 477 no_rows - -
+2022 489 unique 492 -4.79633126
+2022 491 no_match - -
+2022 521 no_match - -
+2022 522 no_match - -
+2022 540 no_match - -
+2022 541 no_match - -
+2022 600 no_match - -
+2022 601 unique 603 -3.16557873
+2022 602 unique 604 -3.16557873
+2022 626 unique 632 -3.68343645
+2022 627 unique 628 +1.82863484
+2022 635 no_match - -
+2022 636 no_match - -
+2022 676 no_match - -
+2022 679 no_match - -
+2022 677 no_match - -
+2022 680 no_match - -
+2022 810 no_match - -
+2022 809 no_match - -
+2022 878 no_rows - -
+2022 926 no_match - -
+2022 927 no_match - -
+2022 947 no_match - -
+2022 1002 no_match - -
+2022 1003 unique 1007 +1.06175860
+2022 1071 ambiguous - -
+2022 1072 no_match - -
+2022 1074 no_match - -
+2022 1116 unique 1120 +4.41724762
+2022 1117 no_match - -
+2022 1153 no_match - -
+2022 1154 no_match - -
+2022 1163 no_match - -
+2022 1164 unique 1167 +1.42541298
+2022 1221 no_clear - -
+2022 1222 no_clear - -
+2022 1318 no_match - -
+2022 1317 unique 1321 -1.93497073
+2022 1323 no_rows - -
+2022 1321 no_rows - -
+2022 1340 no_match - -
+2022 1341 no_match - -
+2022 1366 unique 1368 +2.59905010
+2022 1367 no_match - -
+2022 1414 unique 1418 -3.14058864
+2022 1418 unique 1423 -5.70099976
+2022 1423 unique 1427 +1.45625007
+2022 1426 ambiguous - -
+2022 1428 ambiguous - -
+2022 1427 unique 1432 +1.97217885
+2022 1432 unique 1443 -4.97128744
+2022 1443 unique 1444 -4.31586071
+2022 1462 no_match - -
+2022 1463 unique 1468 -2.41519140
+2022 1484 unique 1488 -1.55332140
+2022 1485 unique 1493 +1.04420298
+2022 1489 unique 1494 +2.69503945
+2022 1488 unique 1496 -3.08188974
+2022 1490 unique 1503 -2.69503945
+2022 1502 ambiguous - -
+2022 1503 no_match - -
+2022 1504 unique 1511 +6.64167223
+2022 1529 no_rows - -
+2022 1567 unique 1570 +1.18142204
+2022 1569 no_match - -
+2022 1675 unique 1679 -4.68629695
+2022 1676 unique 1677 -17.81534314
+2022 1679 unique 1682 +0.74603002
+2022 1680 no_match - -
+2022 1692 unique 1695 -4.55416120
+2022 1693 unique 1696 -5.35701228
+2022 1695 unique 1698 -2.78745973
+2022 1696 no_match - -
+2022 1697 no_match - -
+2022 1756 unique 1761 +6.84014517
+2022 1755 unique 1762 +6.84014517
+2022 1757 unique 1764 +9.78255968
+2022 1759 unique 1770 +9.78255968
+2022 1761 unique 1765 +3.81825781
+2022 1760 unique 1769 -7.40830679
+2022 1764 no_match - -
+2022 1763 unique 1768 +7.84289024
+2022 1765 unique 1767 -0.60080917
+2022 1768 unique 1772 +2.48251230
+2022 1769 no_match - -
+2022 1770 unique 1771 +2.48251230
+2022 1807 no_match - -
+2022 1810 no_match - -
+2022 1825 unique 1828 +5.72896057
+2022 1826 unique 1829 -3.48767335
+2022 1829 unique 1832 -6.74890765
+2022 1830 no_match - -
+2022 1834 no_match - -
+2022 1836 no_match - -
+2022 1839 unique 1850 +3.14947557
+2022 1840 unique 1841 -3.33424712
+2022 1841 no_match - -
+2022 1843 unique 1845 +1.55063857
+2022 1890 no_rows - -
+2022 1891 no_rows - -
+2022 1900 no_match - -
+2022 1901 no_match - -
+2023 186 unique 190 +2.56336784
+2023 189 unique 196 -0.54606897
+2023 215 no_clear - -
+2023 214 no_clear - -
+2023 287 no_rows - -
+2023 289 no_rows - -
+2023 298 no_clear - -
+2023 299 no_clear - -
+2023 432 no_match - -
+2023 433 unique 436 +1.96039985
+2023 445 unique 449 -1.72055465
+2023 447 no_match - -
+2023 588 unique 603 -0.73100321
+2023 589 unique 593 +1.35911128
+2023 633 no_rows - -
+2023 634 no_rows - -
+2023 645 unique 649 +3.61562939
+2023 647 no_match - -
+2023 649 unique 652 -6.12337338
+2023 650 no_match - -
+2023 687 unique 689 -4.23289567
+2023 688 no_match - -
+2023 690 no_match - -
+2023 691 no_match - -
+2023 694 unique 697 -0.15988052
+2023 696 unique 703 -2.76401084
+2023 755 unique 757 -3.57287768
+2023 756 no_match - -
+2023 938 unique 944 -16.32009450
+2023 937 unique 940 -3.36487606
+2023 942 no_match - -
+2023 943 unique 946 -1.06105860
+2023 944 unique 948 -1.06105860
+2023 960 no_clear - -
+2023 961 no_clear - -
+2023 1081 no_match - -
+2023 1082 no_match - -
+2023 1229 no_match - -
+2023 1230 no_match - -
+2023 1349 no_rows - -
+2023 1350 no_rows - -
+2023 1393 no_match - -
+2023 1394 unique 1395 +2.82131282
+2023 1449 no_rows - -
+2023 1450 no_rows - -
+2023 1482 no_clear - -
+2023 1483 no_clear - -
+2023 1517 no_match - -
+2023 1516 unique 1518 +3.09547907
+2023 1533 no_match - -
+2023 1532 no_match - -
+2023 1531 no_match - -
+2023 1576 no_match - -
+2023 1577 unique 1579 -2.14518965
+2023 1611 no_rows - -
+2023 1610 no_rows - -
+2023 1637 unique 1639 -0.79412000
+2023 1636 no_match - -
+2023 1648 no_rows - -
+2023 1649 no_rows - -
+2023 1748 no_rows - -
+2023 1749 no_rows - -
+2023 1754 no_match - -
+2023 1753 no_match - -
+2023 1894 unique 1896 +2.75212856
+2023 1895 unique 1897 +0.68036179
+2023 1897 unique 1899 -0.71680307
+2023 1896 unique 1898 -3.39592362
+2023 1898 no_rows - -
+2023 1899 no_rows - -
+2024 14 unique 16 -7.01367634
+2024 15 no_match - -
+2024 17 unique 19 -9.14686349
+2024 16 no_match - -
+2024 82 no_clear - -
+2024 81 no_clear - -
+2024 91 no_match - -
+2024 93 no_match - -
+2024 109 no_match - -
+2024 121 no_match - -
+2024 122 no_match - -
+2024 129 no_match - -
+2024 130 no_match - -
+2024 131 unique 132 +0.75487355
+2024 206 no_match - -
+2024 205 no_match - -
+2024 209 no_match - -
+2024 208 no_match - -
+2024 251 no_rows - -
+2024 250 no_rows - -
+2024 302 no_clear - -
+2024 301 no_clear - -
+2024 335 no_clear - -
+2024 336 no_clear - -
+2024 531 no_clear - -
+2024 530 no_clear - -
+2024 538 no_match - -
+2024 539 no_match - -
+2024 622 no_clear - -
+2024 624 no_clear - -
+2024 655 no_clear - -
+2024 654 no_clear - -
+2024 836 no_match - -
+2024 837 unique 839 -3.64579282
+2024 844 no_match - -
+2024 843 unique 846 -4.38046162
+2024 852 no_match - -
+2024 853 no_match - -
+2024 942 unique 944 +0.26153946
+2024 943 no_match - -
+2024 944 no_match - -
+2024 945 no_match - -
+2024 1078 no_clear - -
+2024 1077 no_clear - -
+2024 1087 no_rows - -
+2024 1088 no_rows - -
+2024 1097 no_clear - -
+2024 1096 no_clear - -
+2024 1197 unique 1201 -6.43005453
+2024 1198 no_match - -
+2024 1205 unique 1210 +3.21304912
+2024 1206 no_match - -
+2024 1210 no_rows - -
+2024 1209 no_rows - -
+2024 1211 unique 1214 +3.58663982
+2024 1212 no_match - -
+2024 1215 no_rows - -
+georges2022 1166 no_clear - -
+georges2022 1165 no_clear - -
+georges2022 1293 unique 1298 +4.25677057
+georges2022 1294 unique 1297 +0.01732686
+georges2022 1298 unique 1303 +3.24984810
+georges2022 1297 unique 1302 -11.63469786
+georges2022 1302 unique 1306 +8.72479636
+georges2022 1303 unique 1305 +2.56266750
+georges2022 1305 no_rows - -
+georges2022 1306 no_rows - -
+georges2022 1313 no_match - -
+georges2022 1314 unique 1315 -5.48458404
+georges2022 1318 unique 1320 +7.81807054
+georges2022 1319 no_match - -
+georges2022 1334 no_match - -
+georges2022 1333 unique 1338 +10.38934375
+georges2022 1340 unique 1342 -2.44956985
+georges2022 1341 unique 1344 +4.59315449
+georges2022 1343 unique 1347 -5.49241936
+georges2022 1344 no_match - -
+georges2022 1393 unique 1395 -9.61143793
+georges2022 1392 no_match - -
+georges2023 1942 no_match - -
+georges2023 1982 no_match - -
+georges2023 1983 unique 1985 -6.36882021
+georges2023 1985 unique 1987 -5.71812041
+georges2023 1984 no_match - -
+georges2024 657 no_clear - -
+georges2024 656 no_clear - -
+georges2024 696 no_match - -
+georges2024 697 unique 700 +9.59684095
+georges2024 700 no_match - -
+georges2024 851 no_match - -
+georges2024 852 no_match - -
+georges2024 885 unique 888 -5.62446681
+georges2024 886 no_match - -
+georges2024 908 no_match - -
+georges2024 909 no_match - -
+georges2024 1020 no_rows - -
+georges2024 1019 no_rows - -
+jordan2023 145 no_rows - -
+jordan2023 146 no_rows - -
+jordan2023 153 unique 155 -1.27527658
+jordan2023 154 unique 156 +0.85467660
+jordan2023 158 no_match - -
+jordan2023 160 unique 163 -0.64249877
+jordan2023 159 unique 162 -4.12834438
+jordan2023 164 unique 167 +0.58238146
+jordan2023 165 unique 166 -0.14590193
+jordan2023 166 unique 169 +4.84959663
+jordan2023 167 unique 168 -3.17616666
+jordan2023 202 unique 206 +9.23432287
+jordan2023 203 unique 207 +0.87409818
+jordan2023 206 no_match - -
+jordan2023 207 unique 209 -2.61956610
+jordan2023 239 no_match - -
+jordan2023 240 unique 242 +6.09093204
+jordan2023 248 unique 250 -1.66621288
+jordan2023 249 no_match - -
+jordan2023 258 unique 261 -2.95700360
+jordan2023 259 no_match - -
+jordan2023 262 no_match - -
+jordan2023 263 unique 265 -1.89193031
+jordan2023 265 unique 268 -5.65300343
+jordan2023 264 unique 267 -6.67017969
+jordan2023 270 no_rows - -
+jordan2023 271 no_rows - -
+jordan2023 274 unique 280 -1.35853603
+jordan2023 275 unique 278 -3.88954598
+jordan2023 276 unique 277 +1.22281285
+jordan2023 278 unique 283 +1.30732697
+jordan2023 279 unique 282 +3.94958773
+jordan2023 280 no_match - -
+jordan2023 285 unique 289 +2.12651517
+jordan2023 284 unique 286 +0.87365372
+jordan2023 286 unique 292 +2.03235625
+jordan2023 288 no_match - -
+jordan2023 287 unique 299 +0.10015482
+jordan2023 293 unique 295 -2.43487180
+jordan2023 292 unique 298 +0.34561856
+jordan2023 294 unique 300 +2.43487180
+jordan2023 298 unique 306 +2.46648055
+jordan2023 297 unique 308 +2.46648055
+jordan2023 299 unique 301 +0.31009357
+jordan2023 300 no_match - -
+jordan2023 309 no_match - -
+jordan2023 308 unique 312 -1.03733525
+jordan2023 310 unique 313 -0.49922043
+jordan2023 313 unique 321 +0.43113885
+jordan2023 312 unique 315 +4.91829684
+jordan2023 316 no_match - -
+jordan2023 315 unique 318 -3.29014240
+jordan2023 317 unique 324 +0.82661555
+jordan2023 318 unique 319 +0.91412681
+jordan2023 322 no_match - -
+jordan2023 319 unique 323 +0.07313690
+jordan2023 320 no_match - -
+jordan2023 321 unique 325 -2.08107643
+jordan2023 323 unique 328 -0.89621025
+jordan2023 324 unique 331 -0.81451675
+jordan2023 325 ambiguous - -
+jordan2023 331 unique 333 -3.45412522
+jordan2023 332 unique 340 +3.89458919
+jordan2023 333 no_match - -
+jordan2023 335 unique 337 -2.48006631
+jordan2023 334 unique 336 -2.52067288
+jordan2023 336 unique 338 -6.99259557
+jordan2023 337 unique 341 -1.35732618
+jordan2023 387 unique 389 -6.42163283
+jordan2023 388 unique 390 +1.70398544
+jordan2023 389 no_match - -
+jordan2023 390 unique 391 -2.39654857
+jordan2023 416 unique 419 +4.93030514
+jordan2023 417 no_match - -
+jordan2023 424 unique 426 -1.92563297
+jordan2023 427 unique 430 +0.48141362
+jordan2023 428 unique 432 +3.96247814
+jordan2023 429 no_match - -
+jordan2023 433 unique 437 -1.69465106
+jordan2023 432 unique 441 +1.69465106
+jordan2023 437 unique 440 -2.50310276
+jordan2023 441 unique 449 -3.45263515
+jordan2023 448 unique 451 +0.04299704
+jordan2023 449 unique 453 +3.84203629
+jordan2023 450 unique 455 -3.84203629
+jordan2023 451 ambiguous - -
+jordan2023 453 no_match - -
+jordan2023 455 unique 462 +3.95564960
+jordan2023 461 no_match - -
+jordan2023 462 no_match - -
+jordan2023 504 no_clear - -
+jordan2023 523 no_match - -
+jordan2023 524 no_match - -
+wilkinson2024 66 no_match - -
+wilkinson2024 65 ambiguous - -

@@ -3,7 +3,7 @@
     python3 -I tools/test_onset_bench.py
 
 The windows of every comparison are counted a second time, step by step, on made-up listeners and on the tables.
-The class SharedState covers the worlds of T-4582."""
+The class SharedState covers the worlds of T-4582, the class PlantedInAState a response put into them (T-5027)."""
 import contextlib
 import io
 import math
@@ -443,6 +443,63 @@ class SharedState(unittest.TestCase):
                 plain = ob.make_study(self.recs, random.Random(seed), "redrawn")
                 self.assertEqual([(u.rec.name, u.bouts) for u in study.units], [(u.rec.name, u.bouts) for u in want.units])
                 self.assertNotEqual([(u.rec.name, u.bouts) for u in study.units], [(u.rec.name, u.bouts) for u in plain.units])
+
+
+class PlantedInAState(unittest.TestCase):
+    """T-5027: a response put into a world where the onsets have a new time. Counted on the development tables. No score is read."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.recs = ob.records_of("development")
+
+    def test_the_place_does_not_know_the_response(self):
+        for state in (("minute", 1.0), ("quarter", -0.5)):
+            for how in ob.PLANT:
+                plain = ob.make_study(self.recs, random.Random(21), "redrawn", state=state)
+                study = ob.make_study(self.recs, random.Random(21), "redrawn", state=state)
+                before = [[s[:] for s in u.steps] for u in study.units]
+                ob.plant(study, how, random.Random(22), share=1.0)
+                self.assertEqual([(u.rec.name, u.bouts) for u in study.units], [(u.rec.name, u.bouts) for u in plain.units])
+                changed = 0
+                for u, old in zip(study.units, before):
+                    self.assertEqual(u.marks.floor, [math.floor(b[0] / 5) for b in ob.beginnings(u.bouts, u.seconds)])
+                    allowed = {j for f in u.marks.floor for j in range(f, f + ob.SPAN)}     # the response starts at the new time
+                    for was, now in zip(old, u.steps):
+                        changed += was != now
+                        self.assertTrue(all(x == y or j in allowed for j, (x, y) in enumerate(zip(was, now))))
+                    if how == "silence":
+                        for s in u.steps:
+                            self.assertTrue(all(s[j] == 0 for j in allowed if j < len(s)))
+                    if u.steps is not u.rec.steps:                                          # the comparisons read the planted records
+                        self.assertEqual(u.table.pool[-1], sum(active(s, 0, len(s)) for s in u.steps))
+                self.assertGreater(changed, 0)
+
+    def test_the_order_is_place_then_response_then_moments(self):
+        state, seed = ("minute", 0.5), 31
+        rng = random.Random(seed)
+        study = ob.plant(ob.make_study(self.recs, rng, "redrawn", state=state), "silence", rng, 0.05)
+        after = rng.random()
+        again = random.Random(seed)
+        ob.make_study(self.recs, again, "redrawn", state=state)
+        cases = sum(len(u.steps) * len(u.marks.floor) for u in study.units)                 # one number for each case, and no other
+        for _ in range(cases):
+            again.random()
+        self.assertEqual(again.random(), after)
+
+    def test_own_test_with_a_response_and_a_share(self):
+        seen = []
+        ob.false_alarm(lambda study, rng: seen.append(study) or 1.0, records="development", studies=2, state=("minute", 1.0), how="silence", share=1.0)
+        none = []
+        ob.false_alarm(lambda study, rng: none.append(study) or 1.0, records="development", studies=2, state=("minute", 1.0), how="silence", share=0.0)
+        for study, same in zip(seen, none):
+            self.assertEqual([(u.rec.name, u.bouts) for u in study.units], [(u.rec.name, u.bouts) for u in same.units])
+            self.assertTrue(all(u.steps is u.rec.steps for u in same.units))                # a chance of zero changes nothing
+            for u in study.units:
+                for f in u.marks.floor:
+                    self.assertTrue(all(s[j] == 0 for s in u.steps for j in range(f, min(f + ob.SPAN, len(s)))))
+        for share in (0.05, 0.0):                                                           # a chance without a response is refused, before any study
+            with self.assertRaises(ValueError):
+                ob.false_alarm(lambda study, rng: self.fail("a study was made"), records="development", studies=1, share=share)
 
 
 if __name__ == "__main__":

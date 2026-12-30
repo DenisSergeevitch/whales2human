@@ -11,8 +11,9 @@
 - **Likeness** of two pieces: their product summed over time and both microphones, divided by the root of the product of their energies. A moment has the likeness of the clicks of the call it is most like. For a mark we take the best moment within 1 ms.
 - **A click of the caller** has a likeness of 0.80 or more and an energy less than 20 dB below the median click of the call. A mark meets one if there is one within 1 ms.
 - **The long gap** is the first of 100 ms or more from click nine on.
-- **Unmarked clicks** are searched from the first mark to 3 ms before the end of the clip, leaving out 12 ms on both sides of every mark of the call.
+- **Unmarked clicks** are searched from the first mark to 3 ms before the end of the clip, leaving out 12 ms on both sides of every mark of the call. The place most like the call comes first. Then 12 ms on both sides of it are left out as well, and the search goes on.
 - **Marks of other whales** are those of rows with another `Whale` in the same recording.
+- **Shared clicks.** If a row of another whale marks the same click, to 1 ms, the program names it. It also shows how much likeness the unmarked clicks keep without the shared one as a pattern. They stay in the count, because a shared click can still be the caller's. Of the 326 marked clicks of the 20 calls above none is shared. @vivogf [found](https://github.com/DenisSergeevitch/whales2human/pull/2698#issuecomment-8181183293) the two examples, clips 1315 and 1278, S01 rows 91 and 69. But without a shared click a find can still be another whale's. In 213 clips of that day @YevgeniyMovsesov [counted](https://github.com/DenisSergeevitch/whales2human/pull/4913#pullrequestreview-6544584011) 141 unmarked clicks. 116 of them are in calls without a shared click, and 16 of these stand on a mark of another whale.
 - **Copies.** The last marked click with the 12 ms after it is added to the sound, one copy at a time, and left out of the comparison. After the last mark there are 120 even steps, from 12.5 ms after it to 17 ms before the end of the clip. Between the marks there is one every 2 ms, at least 12.6 ms from a mark. A copy is found if there is a click of the caller within 0.33 ms.
 - **Moved marks.** All marks of a call are moved by 25 or 50 ms either way, or its gaps are put in reverse order, with the first and the last mark in place.
 - **Delay.** The shift of the second microphone, up to 8 samples, that fits a click best, with a parabola through the best three values.
@@ -21,13 +22,13 @@ Nothing was planned in public before. The 0.80, the 20 dB and the 12 ms were set
 
 ## Replay
 
-Python 3.10 or newer with NumPy, about 20 seconds. Keep the inputs outside the checkout. The 20 clips are 20 MB.
+Python 3.10 or newer with NumPy, about 25 seconds. Keep the inputs outside the checkout. The 22 clips are 21 MB.
 
 ```sh
 H=https://huggingface.co/datasets/orrp/DSWP/resolve/a2e5d6dd02fc60343e1288c33314e14e8b7aa5be
 mkdir -p "$D/S01" "$D/S07"
 curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv -o "$D/S01/sperm-whale-dialogues.csv"
-for i in 1204 1205 1219 $(seq 1223 1230) 1257 1258 $(seq 1305 1308) 1335 1357 1399; do
+for i in 1204 1205 1219 $(seq 1223 1230) 1257 1258 1278 $(seq 1305 1308) 1315 1335 1357 1399; do
   curl -fLsS "$H/$i.wav" -o "$D/S07/$i.wav"
   grep "S07/$i.wav" experiments/lead-runs/clips.sha256
 done > "$D/clips.sha256"

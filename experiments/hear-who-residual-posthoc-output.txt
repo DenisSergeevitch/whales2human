@@ -1,0 +1,23 @@
+POST HOC (after the frozen score). tau fixed at the frozen 2.0 ms.
+P1 Theil-Sen one-point-per-excerpt clock, dev: tau 2.0 ms, decided single-credited 19, agree 18 (0.947), Wilson 0.754-0.991, excerpts 3 (majority agree 3, disagree 0, tie 0), dates {'31-03-2015': 19}
+P1 Theil-Sen one-point-per-excerpt clock, held-out: tau 2.0 ms, decided single-credited 30, agree 28 (0.933), Wilson 0.787-0.982, excerpts 10 (majority agree 8, disagree 2, tie 0), dates {'01-04-2015': 16, '19-03-2015': 8, '29-04-2014': 6}
+  P1 pair sw091a/sw091b: tau 2.0 ms, decided single-credited 16, agree 16 (1.000), Wilson 0.806-1.000, excerpts 3 (majority agree 3, disagree 0, tie 0), dates {'01-04-2015': 16}
+  P1 pair sw078a/sw078c: tau 2.0 ms, decided single-credited 8, agree 7 (0.875), Wilson 0.529-0.978, excerpts 4 (majority agree 3, disagree 1, tie 0), dates {'19-03-2015': 8}
+  P1 pair sw119a/sw119b: tau 2.0 ms, decided single-credited 6, agree 5 (0.833), Wilson 0.436-0.970, excerpts 3 (majority agree 2, disagree 1, tie 0), dates {'29-04-2014': 6}
+P1 sw090a sw090b double {'abstain': 7, 'X': 1}
+P1 sw090a sw090b neither {'abstain': 64, 'X': 22, 'Y': 4}
+P1 sw091a sw091b double {'abstain': 6}
+P1 sw091a sw091b neither {'abstain': 2}
+P1 sw078a sw078c double {}
+P1 sw078a sw078c neither {'X': 1}
+P1 sw119a sw119b double {'abstain': 19, 'Y': 18}
+P1 sw119a sw119b neither {'X': 14}
+P2 119a/b excerpt pairs: median t, OLS LOO median residual, Theil-Sen LOO median residual, credits, position
+  sw119a001_1974 sw119b001_104 t 1989 OLS 3.37 TS -0.57 {'double': 7} extrapolated
+  sw119a001_2046 sw119b001_175 t 2057 OLS 3.30 TS 0.48 {'double': 5} interpolated
+  sw119a001_2890 sw119b001_1020 t 2915 OLS 0.61 TS -0.73 {'X': 3, 'Y': 15} interpolated
+  sw119a001_2962 sw119b001_1091 t 2973 OLS 2.49 TS 1.90 {'double': 6} interpolated
+  sw119a001_3055 sw119b001_1185 t 3059 OLS 1.01 TS 0.79 {'double': 2} interpolated
+  sw119a001_3559 sw119b001_1690 t 3608 OLS -4.82 TS -5.03 {'Y': 1, 'neither': 14, 'X': 1} interpolated
+  sw119a001_3844 sw119b001_1974 t 3889 OLS -19.17 TS -19.15 {'X': 4} interpolated
+  sw119a001_4441 sw119b001_2570 t 4473 OLS 16.39 TS 12.19 {'double': 17} extrapolated

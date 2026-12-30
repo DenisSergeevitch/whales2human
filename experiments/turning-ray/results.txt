@@ -1,0 +1,20 @@
+initial, eligible, same order, strict, layered, old late25 24 8 5 3 2 0
+case 9 20191031 gaps 231 27/4 hum? 1
+parent 39 ms. New lower limits in ms, rounded down
+both original windows late0 43.682 late25 forward/reverse 19.022 185.646 two-way >15 True critical allowance 29.077
+alternative late0 43.485 late25 forward/reverse 18.825 181.700 two-way >15 True critical allowance 28.878
+case 18 20191101 gaps 41/8 3221/16 hum? 1
+parent 26 ms. New lower limits in ms, rounded down
+both original windows late0 29.600 late25 forward/reverse 4.940 156.362 two-way >15 False critical allowance 14.801
+alternative late0 29.522 late25 forward/reverse 4.862 152.417 two-way >15 False critical allowance 14.723
+20191031 old 39 gaps in samples (3696, 108)
+original 1 directed ms 50333/2646 27290/147 19.0222978 185.6462585 pass True
+repick, radius only 16641 directed ms 148679/7938 26710/147 18.7300328 181.7006803 pass True
+repick, eligibility 13932 directed ms 597761/31752 26710/147 18.8259322 181.7006803 pass True
+20191101 old 26 gaps in samples (82, 3221)
+original 1 directed ms 78437/15876 367765/2352 4.9406022 156.3626701 pass False
+repick, radius only 16641 directed ms 24599/5292 119495/784 4.6483371 152.4170918 pass False
+repick, eligibility 10578 directed ms 154409/31752 119495/784 4.8629693 152.4170918 pass False
+uniform checks 125 limiting excess below 1e-08
+two speeds, AX BX AB via X-rotated bound check 398.929406 280.645161 679.574567
+broken symmetry, strict squared-bound violation: positive difference of times squared added to equality

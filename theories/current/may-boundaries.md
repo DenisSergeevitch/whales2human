@@ -74,6 +74,13 @@ also fails the fixed 2 ms check. Multiple paths, pulse choice within a
 click and overlapping trains could all affect timing. No manual reassignment
 was made. A detector miss does not establish an annotation error.
 
+A [follow-up](../../experiments/may-control/README.md) found that neither
+miss has a solution just by choosing different peaks. At click 17 the
+missing target is two samples from the first mark in row 58. Both select
+the same filtered maximum. In a separate search from click five, only
+one of twelve misses could be recovered by reordering. That row had no eligible
+prefix link to the second recorder, so the paired check remains unscored.
+
 **Next test.** On new multichannel recordings, have a second annotator
 mark the whole train without seeing the rule or first boundary. Require
 independent source tracks and enough known continuations on each date

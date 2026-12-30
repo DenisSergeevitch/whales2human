@@ -1,0 +1,97 @@
+1. WHAT IS COUNTED
+usable wearer calls 1288, diving 506, on 22 tags and 14 dates; in the 12 whales of the score 1247 and 475
+stretches of calling 131; with a call of another whale 107; the other 24 hold 80 usable wearer calls, 43 of them diving
+calls of others on these tags 2353: left out 6 with the start of a wearer call, 17 with its clicks and gaps, 2 second rows of one start
+diving calls here 506, in T-3036 462, in both 462; labels of T-3036: {'not diving': 694, 'diving': 462}
+the 44 diving calls that only we count, by tag: {'sw061b': 2, 'sw078b': 1, 'sw090a': 2, 'sw091b': 1, 'sw100b': 1, 'sw103a': 32, 'sw119a': 5}
+wait from a diving call to the wearer's next call, where it comes within 60 s: middle 4.6 s, middle half 4.2 to 5.3 s, 463 calls
+weights, root of n1*n2/(n1+n2): ATWOOD 0.20, FORK 0.13, JOCASTA 0.08, LAIUS 0.07, PINCHY 0.11, SALLY 0.04, SAM 0.04, SOPH 0.08, SOURSOP 0.06, TBB 0.09, TWEAK 0.05, UNID 0.06
+
+2. BOTH READINGS OF THE CIRCLE. The programs added 4 s after the last call of a stretch; the plan did not say so
+ circle with 4 s added (as scored)
+  4 s after (gate 1)                     -0.024 (whales drawn -0.094 to +0.052) p 0.705 two-sided 0.592, above 0 in 5 of 12 whales, without each whale -0.049 to -0.007
+  10 s after minus 10 s before (gate 2)  +0.173 (whales drawn +0.005 to +0.393) p 0.019 two-sided 0.038, above 0 in 8 of 12 whales, without each whale +0.129 to +0.232
+  4 s before                             -0.065 (whales drawn -0.123 to -0.008) p 0.943 two-sided 0.118, above 0 in 5 of 12 whales, without each whale -0.077 to -0.050
+  4 to 10 s after                        +0.184 (whales drawn +0.065 to +0.347) p 0.002 two-sided 0.004, above 0 in 10 of 12 whales, without each whale +0.147 to +0.227
+  4 to 10 s before                       +0.052 (whales drawn -0.070 to +0.160) p 0.199 two-sided 0.403, above 0 in 6 of 12 whales, without each whale +0.018 to +0.082
+ circle from the first to the last call
+  4 s after (gate 1)                     -0.024 (whales drawn -0.098 to +0.057) p 0.709 two-sided 0.579, above 0 in 5 of 12 whales, without each whale -0.050 to -0.007
+  10 s after minus 10 s before (gate 2)  +0.130 (whales drawn -0.036 to +0.348) p 0.058 two-sided 0.117, above 0 in 7 of 12 whales, without each whale +0.090 to +0.188
+  4 s before                             -0.052 (whales drawn -0.113 to +0.009) p 0.881 two-sided 0.238, above 0 in 5 of 12 whales, without each whale -0.066 to -0.036
+  4 to 10 s after                        +0.175 (whales drawn +0.052 to +0.344) p 0.004 two-sided 0.006, above 0 in 9 of 12 whales, without each whale +0.136 to +0.218
+  4 to 10 s before                       +0.073 (whales drawn -0.051 to +0.184) p 0.126 two-sided 0.251, above 0 in 7 of 12 whales, without each whale +0.039 to +0.103
+
+3. OTHER WEIGHTS, 4 s added
+ root of all usable calls, as the plan reads
+  4 s after (gate 1)                     -0.020 (whales drawn -0.090 to +0.052) p 0.678 two-sided 0.648, above 0 in 5 of 12 whales, without each whale -0.045 to -0.005
+  10 s after minus 10 s before (gate 2)  +0.172 (whales drawn +0.004 to +0.391) p 0.022 two-sided 0.043, above 0 in 8 of 12 whales, without each whale +0.131 to +0.226
+ every whale alike
+  4 s after (gate 1)                     -0.035 (whales drawn -0.110 to +0.043) p 0.751 two-sided 0.502, above 0 in 5 of 12 whales, without each whale -0.057 to -0.018
+  10 s after minus 10 s before (gate 2)  +0.229 (whales drawn +0.034 to +0.416) p 0.023 two-sided 0.045, above 0 in 8 of 12 whales, without each whale +0.192 to +0.279
+
+4. SHARED DATES
+ whole dates drawn, 4 s added: 4 s after (gate 1) -0.075 to +0.060; 10 s after minus 10 s before (gate 2) +0.036 to +0.376; 4 s before -0.105 to -0.012; 4 to 10 s after +0.070 to +0.326; 4 to 10 s before -0.051 to +0.145; whales in a draw 6 to 12
+ whole dates drawn, nothing added: 4 s after (gate 1) -0.079 to +0.063; 10 s after minus 10 s before (gate 2) +0.002 to +0.323; 4 s before -0.092 to +0.001; 4 to 10 s after +0.061 to +0.319; 4 to 10 s before -0.029 to +0.167; whales in a draw 6 to 12
+ one view, the tag with most usable calls on each date
+  4 s added
+   4 s after (gate 1)                     +0.005 (whales drawn -0.082 to +0.104) p 0.447 two-sided 0.909, above 0 in 5 of 10 whales, without each whale -0.021 to +0.031
+   10 s after minus 10 s before (gate 2)  +0.201 (whales drawn -0.014 to +0.502) p 0.006 two-sided 0.015, above 0 in 6 of 10 whales, without each whale +0.132 to +0.281
+   4 s before                             -0.088 (whales drawn -0.144 to -0.035) p 0.976 two-sided 0.053, above 0 in 2 of 10 whales, without each whale -0.104 to -0.072
+  nothing added
+   4 s after (gate 1)                     -0.001 (whales drawn -0.092 to +0.100) p 0.509 two-sided 0.980, above 0 in 5 of 10 whales, without each whale -0.029 to +0.025
+   10 s after minus 10 s before (gate 2)  +0.156 (whales drawn -0.044 to +0.439) p 0.033 two-sided 0.065, above 0 in 6 of 10 whales, without each whale +0.103 to +0.236
+   4 s before                             -0.076 (whales drawn -0.131 to -0.026) p 0.949 two-sided 0.107, above 0 in 2 of 10 whales, without each whale -0.092 to -0.059
+ 4 s after (gate 1) without each date -0.044 to -0.004; without 2015-04-01 -0.036 p 0.783
+ 10 s after minus 10 s before (gate 2) without each date +0.119 to +0.232; without 2015-04-01 +0.119 p 0.078
+ 4 s before without each date -0.084 to -0.053; without 2015-04-01 -0.069 p 0.940
+ gate 2, nothing added, without 2015-04-01 +0.085 p 0.162
+
+5. 4 TO 10 s AFTER: OVERLAP AND DUPLICATES (exploratory, looked at after the score)
+ calls of others that start within 0.3 s of any wearer call left out: 314 of 2328
+  left out before turning
+   4 s after (gate 1)                     -0.056 (whales drawn -0.111 to +0.002) p 0.901 two-sided 0.199, above 0 in 5 of 12 whales, without each whale -0.072 to -0.043
+   10 s after minus 10 s before (gate 2)  +0.111 (whales drawn -0.043 to +0.299) p 0.079 two-sided 0.157, above 0 in 7 of 12 whales, without each whale +0.063 to +0.153
+   4 to 10 s after                        +0.056 (whales drawn -0.031 to +0.169) p 0.189 two-sided 0.368, above 0 in 6 of 12 whales, without each whale +0.031 to +0.074
+   4 to 10 s before                       -0.054 (whales drawn -0.143 to +0.035) p 0.814 two-sided 0.368, above 0 in 4 of 12 whales, without each whale -0.074 to -0.035
+  left out as recorded and again after every turn
+   4 s after (gate 1)                     -0.093 (whales drawn -0.174 to -0.027) p 0.986 two-sided 0.027, above 0 in 3 of 12 whales, without each whale -0.111 to -0.069
+   10 s after minus 10 s before (gate 2)  +0.093 (whales drawn -0.076 to +0.291) p 0.112 two-sided 0.223, above 0 in 6 of 12 whales, without each whale +0.039 to +0.137
+   4 to 10 s after                        +0.022 (whales drawn -0.111 to +0.153) p 0.353 two-sided 0.704, above 0 in 6 of 12 whales, without each whale -0.005 to +0.064
+   4 to 10 s before                       -0.072 (whales drawn -0.174 to +0.014) p 0.892 two-sided 0.219, above 0 in 4 of 12 whales, without each whale -0.101 to -0.049
+ calls of others that start within 0.6 s of any wearer call left out: 536 of 2328
+  left out before turning
+   4 s after (gate 1)                     -0.027 (whales drawn -0.072 to +0.029) p 0.728 two-sided 0.532, above 0 in 4 of 12 whales, without each whale -0.041 to -0.012
+   10 s after minus 10 s before (gate 2)  +0.132 (whales drawn +0.010 to +0.300) p 0.048 two-sided 0.092, above 0 in 7 of 12 whales, without each whale +0.107 to +0.183
+   4 to 10 s after                        +0.016 (whales drawn -0.043 to +0.087) p 0.395 two-sided 0.798, above 0 in 7 of 12 whales, without each whale -0.000 to +0.036
+   4 to 10 s before                       -0.101 (whales drawn -0.178 to -0.035) p 0.965 two-sided 0.081, above 0 in 3 of 12 whales, without each whale -0.126 to -0.088
+  left out as recorded and again after every turn
+   4 s after (gate 1)                     -0.040 (whales drawn -0.110 to +0.021) p 0.836 two-sided 0.341, above 0 in 4 of 12 whales, without each whale -0.059 to -0.024
+   10 s after minus 10 s before (gate 2)  +0.116 (whales drawn -0.006 to +0.281) p 0.055 two-sided 0.109, above 0 in 7 of 12 whales, without each whale +0.093 to +0.166
+   4 to 10 s after                        +0.037 (whales drawn -0.070 to +0.134) p 0.258 two-sided 0.518, above 0 in 8 of 12 whales, without each whale +0.018 to +0.063
+   4 to 10 s before                       -0.069 (whales drawn -0.188 to +0.019) p 0.896 two-sided 0.211, above 0 in 4 of 12 whales, without each whale -0.106 to -0.040
+ calls of others that start within 1.0 s of any wearer call left out: 699 of 2328
+  left out before turning
+   4 s after (gate 1)                     -0.056 (whales drawn -0.110 to +0.010) p 0.911 two-sided 0.179, above 0 in 3 of 12 whales, without each whale -0.077 to -0.032
+   10 s after minus 10 s before (gate 2)  +0.126 (whales drawn +0.032 to +0.263) p 0.044 two-sided 0.094, above 0 in 9 of 12 whales, without each whale +0.099 to +0.164
+   4 to 10 s after                        -0.029 (whales drawn -0.096 to +0.058) p 0.664 two-sided 0.661, above 0 in 6 of 12 whales, without each whale -0.047 to -0.000
+   4 to 10 s before                       -0.154 (whales drawn -0.233 to -0.072) p 0.997 two-sided 0.008, above 0 in 3 of 12 whales, without each whale -0.182 to -0.138
+  left out as recorded and again after every turn
+   4 s after (gate 1)                     -0.060 (whales drawn -0.126 to +0.008) p 0.942 two-sided 0.128, above 0 in 3 of 12 whales, without each whale -0.087 to -0.046
+   10 s after minus 10 s before (gate 2)  +0.117 (whales drawn +0.029 to +0.244) p 0.039 two-sided 0.081, above 0 in 9 of 12 whales, without each whale +0.095 to +0.157
+   4 to 10 s after                        +0.009 (whales drawn -0.089 to +0.102) p 0.434 two-sided 0.866, above 0 in 7 of 12 whales, without each whale -0.011 to +0.033
+   4 to 10 s before                       -0.110 (whales drawn -0.228 to -0.014) p 0.988 two-sided 0.026, above 0 in 3 of 12 whales, without each whale -0.144 to -0.079
+ possible duplicates left out, as many clicks as a wearer call within 2 s, every gap within 20 ms: 49
+   4 s after (gate 1)                     -0.035 (whales drawn -0.108 to +0.043) p 0.782 two-sided 0.440, above 0 in 4 of 12 whales, without each whale -0.062 to -0.020
+   10 s after minus 10 s before (gate 2)  +0.173 (whales drawn +0.005 to +0.388) p 0.020 two-sided 0.040, above 0 in 8 of 12 whales, without each whale +0.124 to +0.231
+   4 to 10 s after                        +0.156 (whales drawn +0.056 to +0.290) p 0.008 two-sided 0.014, above 0 in 9 of 12 whales, without each whale +0.127 to +0.193
+   4 to 10 s before                       +0.023 (whales drawn -0.119 to +0.149) p 0.344 two-sided 0.708, above 0 in 5 of 12 whales, without each whale -0.014 to +0.056
+ possible duplicates left out, as many clicks as a wearer call within 2 s, every gap within 50 ms: 240
+   4 s after (gate 1)                     -0.014 (whales drawn -0.073 to +0.050) p 0.638 two-sided 0.724, above 0 in 4 of 12 whales, without each whale -0.029 to +0.003
+   10 s after minus 10 s before (gate 2)  +0.178 (whales drawn +0.016 to +0.364) p 0.008 two-sided 0.021, above 0 in 9 of 12 whales, without each whale +0.138 to +0.224
+   4 to 10 s after                        +0.128 (whales drawn +0.042 to +0.237) p 0.019 two-sided 0.037, above 0 in 9 of 12 whales, without each whale +0.100 to +0.153
+   4 to 10 s before                       +0.008 (whales drawn -0.122 to +0.131) p 0.444 two-sided 0.886, above 0 in 5 of 12 whales, without each whale -0.026 to +0.043
+ possible duplicates left out, as many clicks as a wearer call that starts within 0.3 s: 193
+   4 s after (gate 1)                     -0.051 (whales drawn -0.107 to +0.006) p 0.872 two-sided 0.262, above 0 in 4 of 12 whales, without each whale -0.066 to -0.041
+   10 s after minus 10 s before (gate 2)  +0.181 (whales drawn +0.024 to +0.370) p 0.013 two-sided 0.026, above 0 in 9 of 12 whales, without each whale +0.136 to +0.227
+   4 to 10 s after                        +0.115 (whales drawn +0.008 to +0.244) p 0.041 two-sided 0.077, above 0 in 8 of 12 whales, without each whale +0.089 to +0.145
+   4 to 10 s before                       -0.035 (whales drawn -0.143 to +0.065) p 0.710 two-sided 0.571, above 0 in 4 of 12 whales, without each whale -0.069 to -0.011

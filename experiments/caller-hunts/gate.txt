@@ -1,0 +1,56 @@
+How often does a whale that hunts all the time pass as silent, because no slow click comes from there in 3 s?
+  BLE2018-384: 3.0% of 78284 seconds, by the version of 28 December, 02:53 UTC, 3.3%, by the one of 00:12 UTC 37.2%
+  BLE2018-508: 1.9% of 264552 seconds, by the version of 28 December, 02:53 UTC, 2.3%, by the one of 00:12 UTC 66.1%
+  BLE2019-705: 2.9% of 69647 seconds, by the version of 28 December, 02:53 UTC, 3.1%, by the one of 00:12 UTC 34.5%
+
+1. Does a hunt begin where a call ends?
+138 calls from 98 recordings, laid into recordings without a call (1786 there are), each up to 24 times:
+  a hunt begins within 30 s after 10 of 2994 out of silence (0.3%), had ended within 30 s before 20 of 2995 (0.7%)
+  laid beside a hunt that begins: 938, silent on the other side 66%, and then the hunt is found 97%
+  laid beside a hunt that ends: 1212, silent on the other side 64%, and then the hunt is found 97%
+400 made-up studies each. Begins, ends: share that is laid just before a hunt that begins, or just after one that ends
+  begins 0% ends 0%: 125 out of silence, seen 0.3%, usual 0.5% | less than off Dominica if all are heard 98.5%, cannot tell 0.8%, it hangs on one encounter 0.8%
+  begins 5% ends 0%: 123 out of silence, seen 3.8%, usual 1.9% | holds 30.2%, cannot tell 27.3%, calls stand beside hunts, before or after we cannot tell 18.8%, less than off Dominica if all are heard 15.8%, it hangs on one encounter 5.0%, not shown for callers with pulses alone 3.0%
+  begins 10% ends 0%: 122 out of silence, seen 7.7%, usual 3.4% | holds 74.5%, calls stand beside hunts, before or after we cannot tell 15.8%, cannot tell 4.0%, it hangs on one encounter 3.0%, not shown for callers with pulses alone 1.8%, less than off Dominica if all are heard 1.0%
+  begins 15% ends 0%: 120 out of silence, seen 11.5%, usual 4.9% | holds 92.0%, calls stand beside hunts, before or after we cannot tell 5.8%, it hangs on one encounter 1.5%, not shown for callers with pulses alone 0.5%, cannot tell 0.2%
+  begins 19% ends 2%: 116 out of silence, seen 14.4%, usual 6.1% | holds 92.8%, calls stand beside hunts, before or after we cannot tell 6.8%, not shown for callers with pulses alone 0.5%
+  begins 10% ends 10%: 109 out of silence, seen 8.3%, usual 3.7% | calls stand beside hunts, before or after we cannot tell 81.5%, cannot tell 8.0%, holds 6.0%, it hangs on one encounter 3.2%, not shown for callers with pulses alone 1.2%
+  begins 19% ends 19%: 95 out of silence, seen 17.7%, usual 7.5% | calls stand beside hunts, before or after we cannot tell 92.8%, holds 7.0%, it hangs on one encounter 0.2%
+  half of the recordings, begins 0% ends 0%: 62 out of silence, seen 0.3%, usual 0.5% | cannot tell 85.2%, less than off Dominica if all are heard 14.5%, it hangs on one encounter 0.2%
+  half of the recordings, begins 10% ends 0%: 60 out of silence, seen 7.5%, usual 3.4% | cannot tell 36.5%, holds 30.2%, calls stand beside hunts, before or after we cannot tell 24.8%, it hangs on one encounter 6.5%, not shown for callers with pulses alone 2.0%
+  half of the recordings, begins 19% ends 0%: 59 out of silence, seen 14.3%, usual 6.2% | holds 77.5%, calls stand beside hunts, before or after we cannot tell 10.8%, cannot tell 7.2%, it hangs on one encounter 3.0%, not shown for callers with pulses alone 1.5%
+The caller is simply there: a whale that hunts at another time of the recording, and its call says nothing
+ it calls at any moment at which it does not hunt. 1626 such calls: a hunt begins within 30 s after 12.6% of those out of silence, had ended within 30 s before 13.3%
+  25% of the calls: 114 out of silence, seen 2.7%, usual 3.6% | less than off Dominica if all are heard 72.8%, cannot tell 27.0%, calls stand beside hunts, before or after we cannot tell 0.2%
+  50% of the calls: 105 out of silence, seen 5.3%, usual 7.1% | less than off Dominica if all are heard 61.8%, cannot tell 38.2%
+  100% of the calls: 85 out of silence, seen 12.5%, usual 16.4% | less than off Dominica if all are heard 52.0%, cannot tell 48.0%
+ it calls at any moment before its first hunt of the recording. 521 such calls: a hunt begins within 30 s after 16.6% of those out of silence, had ended within 30 s before 0.6%
+  25% of the calls: 122 out of silence, seen 4.1%, usual 5.5% | less than off Dominica if all are heard 73.5%, cannot tell 26.2%, calls stand beside hunts, before or after we cannot tell 0.2%
+  50% of the calls: 120 out of silence, seen 8.0%, usual 10.6% | less than off Dominica if all are heard 67.0%, cannot tell 32.8%, holds 0.2%
+  100% of the calls: 115 out of silence, seen 16.6%, usual 21.6% | less than off Dominica if all are heard 71.0%, cannot tell 29.0%
+
+2. Can it be foretold after any row?
+285 rows, 203 with a forecast and 202 of the mirror image, from 107 recordings, laid into recordings without a call (1786 there are), each up to 24 times:
+  a hunt begins within 30 s after 18 of 4368 out of silence (0.4%), had ended within 30 s before 27 of 4300 (0.6%)
+  laid beside a hunt that begins: 986, silent on the other side 65%, and then the hunt is found 95%
+  laid beside a hunt that ends: 1341, silent on the other side 67%, and then the hunt is found 95%
+400 made-up studies each. Begins, ends: share that is laid just before a hunt that begins, or just after one that ends
+  begins 0% ends 0%: 182 out of silence, seen 0.4%, usual 0.4% | cannot tell 99.2%, holds 0.2%, calls stand beside hunts, before or after we cannot tell 0.2%, it hangs on one encounter 0.2%
+  begins 4% ends 0%: 180 out of silence, seen 3.2%, usual 1.6% | holds 38.5%, cannot tell 35.2%, calls stand beside hunts, before or after we cannot tell 19.5%, it hangs on one encounter 5.0%, not shown for callers with pulses alone 1.8%
+  begins 8% ends 1%: 176 out of silence, seen 6.1%, usual 2.6% | holds 66.0%, calls stand beside hunts, before or after we cannot tell 26.2%, cannot tell 4.5%, it hangs on one encounter 2.0%, not shown for callers with pulses alone 1.2%
+  begins 12% ends 0%: 176 out of silence, seen 8.7%, usual 3.8% | holds 94.0%, calls stand beside hunts, before or after we cannot tell 4.8%, cannot tell 0.8%, not shown for callers with pulses alone 0.2%, it hangs on one encounter 0.2%
+  begins 8% ends 8%: 165 out of silence, seen 6.5%, usual 2.9% | calls stand beside hunts, before or after we cannot tell 85.5%, holds 6.8%, cannot tell 5.0%, not shown for callers with pulses alone 2.0%, it hangs on one encounter 0.8%
+  begins 12% ends 12%: 155 out of silence, seen 10.3%, usual 4.4% | calls stand beside hunts, before or after we cannot tell 89.2%, holds 9.8%, cannot tell 0.5%, it hangs on one encounter 0.2%, not shown for callers with pulses alone 0.2%
+  half of the recordings, begins 0% ends 0%: 91 out of silence, seen 0.4%, usual 0.4% | cannot tell 99.8%, it hangs on one encounter 0.2%
+  half of the recordings, begins 8% ends 0%: 88 out of silence, seen 5.9%, usual 2.6% | holds 38.8%, cannot tell 29.5%, calls stand beside hunts, before or after we cannot tell 24.0%, it hangs on one encounter 6.2%, not shown for callers with pulses alone 1.5%
+  half of the recordings, begins 12% ends 0%: 87 out of silence, seen 9.1%, usual 3.8% | holds 68.8%, calls stand beside hunts, before or after we cannot tell 17.8%, cannot tell 8.8%, it hangs on one encounter 2.8%, not shown for callers with pulses alone 2.0%
+The caller is simply there: a whale that hunts at another time of the recording, and its call says nothing
+ it calls at any moment at which it does not hunt. 1937 such calls: a hunt begins within 30 s after 15.2% of those out of silence, had ended within 30 s before 18.6%
+  25% of the calls: 166 out of silence, seen 2.8%, usual 3.5% | cannot tell 99.8%, calls stand beside hunts, before or after we cannot tell 0.2%
+  50% of the calls: 151 out of silence, seen 6.4%, usual 7.5% | cannot tell 99.8%, calls stand beside hunts, before or after we cannot tell 0.2%
+  100% of the calls: 119 out of silence, seen 15.2%, usual 18.1% | cannot tell 99.8%, calls stand beside hunts, before or after we cannot tell 0.2%
+ it calls at any moment before its first hunt of the recording. 578 such calls: a hunt begins within 30 s after 17.5% of those out of silence, had ended within 30 s before 0.2%
+  25% of the calls: 177 out of silence, seen 4.5%, usual 5.6% | cannot tell 99.8%, holds 0.2%
+  50% of the calls: 173 out of silence, seen 8.5%, usual 10.8% | cannot tell 100.0%
+  100% of the calls: 165 out of silence, seen 17.6%, usual 22.1% | cannot tell 100.0%
+

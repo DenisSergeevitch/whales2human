@@ -66,6 +66,8 @@ The scores are not independent. Eleven use the same whales of the Gulf of Califo
 
 With the corrected p in the count below, the common course within ten minutes joins the four that stand, and the nine sounds do not (Holm .20): `holm.py --corrected`. The correction came after all scores were known.
 
+*Added 28 December 2026 by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* seven of these tags also have a [posture that drifts during dives](../../discoveries/drifting-posture.md). With that put right on the corrected records the nine sounds miss their limit (p = .053) and are no lead any more. The common course within ten minutes stays at .0001 and the common turns after codas at .77. On the records as scored the common course goes from .005 to .017 and misses its limit. [Second round of the posture audit](../../experiments/posture-audit/second-round.md)
+
 ## Together with what was accepted before
 
 | What | Holds | Does not hold |

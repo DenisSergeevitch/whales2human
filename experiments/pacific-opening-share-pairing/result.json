@@ -1,0 +1,1561 @@
+{
+  "sha256": "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
+  "flow": {
+    "not_panel": 18712,
+    "bad_date": 0,
+    "bad_key": 0,
+    "bad_gaps": 1,
+    "coarse": 243,
+    "eligible": 5281
+  },
+  "primary": {
+    "flow": {
+      "removed_duplicates": 0,
+      "sparse_strata": 310,
+      "sparse_marks": 600,
+      "degenerate_strata": 0,
+      "degenerate_marks": 0
+    },
+    "dates": {
+      "1985-02-15": {
+        "marks": 36,
+        "strata": 1,
+        "observed": 0.1837837837837838,
+        "control": -0.26493512457274987,
+        "contrast": 0.44871890835653366,
+        "disjoint": 0.5482625482625483,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-02-23": {
+        "marks": 22,
+        "strata": 3,
+        "observed": 0.2590000411531203,
+        "control": -0.03531509887323807,
+        "contrast": 0.2943151400263584,
+        "disjoint": 0.5847402597402597,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-02-24": {
+        "marks": 10,
+        "strata": 1,
+        "observed": -0.6686960980480711,
+        "control": -0.5632693512357451,
+        "contrast": -0.105426746812326,
+        "disjoint": 0.6165760205845598,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-08": {
+        "marks": 8,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": -0.4055316437924718,
+        "contrast": 0.619817358078186,
+        "disjoint": 0.9761904761904762,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-09": {
+        "marks": 17,
+        "strata": 1,
+        "observed": -0.5808823529411765,
+        "control": -0.6246904515943476,
+        "contrast": 0.043808098653171035,
+        "disjoint": 0.7195577398925003,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-10": {
+        "marks": 10,
+        "strata": 1,
+        "observed": 0.12766016417281356,
+        "control": -0.0583013749529002,
+        "contrast": 0.18596153912571375,
+        "disjoint": 0.296969696969697,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-11": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": 0.08530612244897959,
+        "contrast": 0.12897959183673469,
+        "disjoint": 0.07142857142857142,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-21": {
+        "marks": 25,
+        "strata": 1,
+        "observed": 0.1262023948745788,
+        "control": -0.3916158597860171,
+        "contrast": 0.5178182546605958,
+        "disjoint": 0.8205968644495549,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-23": {
+        "marks": 26,
+        "strata": 2,
+        "observed": -0.3043241588133229,
+        "control": -0.4239600594269743,
+        "contrast": 0.11963590061365137,
+        "disjoint": 0.8164634770847291,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-24": {
+        "marks": 19,
+        "strata": 1,
+        "observed": -0.05528741207975126,
+        "control": -0.4034241039757229,
+        "contrast": 0.3481366918959717,
+        "disjoint": 0.7726485128419857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-29": {
+        "marks": 27,
+        "strata": 3,
+        "observed": -0.13382173382173382,
+        "control": -0.3888062734772,
+        "contrast": 0.2549845396554662,
+        "disjoint": 0.9236202220167085,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-30": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.5523060897787772,
+        "control": -0.37998599784660964,
+        "contrast": -0.17232009193216752,
+        "disjoint": 0.55,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-31": {
+        "marks": 18,
+        "strata": 2,
+        "observed": 0.13206793206793205,
+        "control": -0.22175976218043247,
+        "contrast": 0.3538276942483645,
+        "disjoint": 0.6287887985874439,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-04-14": {
+        "marks": 48,
+        "strata": 2,
+        "observed": -0.49586607650222075,
+        "control": -0.5120497684185877,
+        "contrast": 0.016183691916366982,
+        "disjoint": 0.7222618997795665,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-06": {
+        "marks": 56,
+        "strata": 2,
+        "observed": -0.27087429641011346,
+        "control": -0.41804591787692563,
+        "contrast": 0.14717162146681217,
+        "disjoint": 0.7644199283641971,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-07": {
+        "marks": 19,
+        "strata": 1,
+        "observed": -0.5491228070175439,
+        "control": -0.6085491856960836,
+        "contrast": 0.059426378678539726,
+        "disjoint": 0.5151515648312177,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-09": {
+        "marks": 41,
+        "strata": 2,
+        "observed": -0.25180077064558365,
+        "control": -0.447282011630464,
+        "contrast": 0.19548124098488034,
+        "disjoint": 0.645457184339373,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-24": {
+        "marks": 6,
+        "strata": 1,
+        "observed": -0.3142857142857143,
+        "control": -0.3004247675807493,
+        "contrast": -0.01386094670496496,
+        "disjoint": 0.9428571428571427,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-02-07": {
+        "marks": 15,
+        "strata": 1,
+        "observed": 0.010752688172043012,
+        "control": -0.38886380594205183,
+        "contrast": 0.39961649411409483,
+        "disjoint": 0.8489263555787855,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-02-11": {
+        "marks": 25,
+        "strata": 2,
+        "observed": 0.034993782456628326,
+        "control": -0.3412054523350493,
+        "contrast": 0.3761992347916776,
+        "disjoint": 0.8742275636879251,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-02-13": {
+        "marks": 15,
+        "strata": 2,
+        "observed": -0.5314285714285714,
+        "control": -0.5424166102690329,
+        "contrast": 0.010988038840461511,
+        "disjoint": 0.6641162206425001,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-03-22": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": -0.20101580011052578,
+        "contrast": 0.4153015143962401,
+        "disjoint": 0.900937462695559,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-04-26": {
+        "marks": 6,
+        "strata": 1,
+        "observed": -0.0857142857142857,
+        "control": -0.2625482625482625,
+        "contrast": 0.17683397683397684,
+        "disjoint": 0.4857142857142857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-05-02": {
+        "marks": 13,
+        "strata": 1,
+        "observed": -0.5371921210343109,
+        "control": -0.4769748474635992,
+        "contrast": -0.060217273570711716,
+        "disjoint": -0.17246325368455145,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-05-12": {
+        "marks": 11,
+        "strata": 1,
+        "observed": -0.7471545580282566,
+        "control": -0.6908818696378929,
+        "contrast": -0.0562726883903637,
+        "disjoint": 0.8838291723017181,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-05-13": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.8928571428571429,
+        "control": -0.1634767519011892,
+        "contrast": 1.056333894758332,
+        "disjoint": 0.9369749612033813,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-21": {
+        "marks": 17,
+        "strata": 2,
+        "observed": 0.23193277310924368,
+        "control": 0.1757414586247759,
+        "contrast": 0.05619131448446779,
+        "disjoint": 0.5218487394957982,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-27": {
+        "marks": 50,
+        "strata": 3,
+        "observed": -0.05530650154798763,
+        "control": -0.31545193133193034,
+        "contrast": 0.2601454297839427,
+        "disjoint": 0.7759999999999999,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-29": {
+        "marks": 35,
+        "strata": 2,
+        "observed": -0.01266352694924124,
+        "control": -0.3911715399190937,
+        "contrast": 0.3785080129698525,
+        "disjoint": 0.9151229722658294,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-30": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.6333333333333333,
+        "control": -0.46750225835591697,
+        "contrast": -0.16583107497741634,
+        "disjoint": 0.8999999999999999,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-01": {
+        "marks": 62,
+        "strata": 2,
+        "observed": -0.1455414746543779,
+        "control": -0.39773560871180846,
+        "contrast": 0.2521941340574306,
+        "disjoint": 0.6963133640552995,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-02": {
+        "marks": 18,
+        "strata": 2,
+        "observed": -0.10149110149110149,
+        "control": -0.2445838173560946,
+        "contrast": 0.14309271586499311,
+        "disjoint": 0.6430976430976431,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-04": {
+        "marks": 25,
+        "strata": 2,
+        "observed": -0.6582857142857144,
+        "control": -0.5388882030370835,
+        "contrast": -0.11939751124863085,
+        "disjoint": 0.651809523809524,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-05": {
+        "marks": 14,
+        "strata": 1,
+        "observed": -0.6219780219780221,
+        "control": -0.6032190308771277,
+        "contrast": -0.018758991100894407,
+        "disjoint": 0.8303984901693643,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1991-04-05": {
+        "marks": 76,
+        "strata": 2,
+        "observed": -0.3283409965263853,
+        "control": -0.5035098525974292,
+        "contrast": 0.17516885607104388,
+        "disjoint": 0.7339218519108544,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1991-04-13": {
+        "marks": 16,
+        "strata": 1,
+        "observed": 0.7352941176470589,
+        "control": 0.5319960231174182,
+        "contrast": 0.20329809452964065,
+        "disjoint": 0.31176470588235294,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1993-04-13": {
+        "marks": 10,
+        "strata": 1,
+        "observed": 0.3333333333333333,
+        "control": -0.1113111311131113,
+        "contrast": 0.4446444644464446,
+        "disjoint": 0.5393939393939394,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1993-04-15": {
+        "marks": 71,
+        "strata": 3,
+        "observed": 0.5543855214055362,
+        "control": 0.3499101680388648,
+        "contrast": 0.2044753533666714,
+        "disjoint": 0.3990659023868809,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-04-27": {
+        "marks": 29,
+        "strata": 2,
+        "observed": -0.1169745589011265,
+        "control": -0.2624627200097466,
+        "contrast": 0.14548816110862006,
+        "disjoint": 0.49636828733248484,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-04-28": {
+        "marks": 17,
+        "strata": 1,
+        "observed": -0.16441730168042723,
+        "control": -0.45682786091221594,
+        "contrast": 0.2924105592317887,
+        "disjoint": 0.6718026146019106,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-05-28": {
+        "marks": 32,
+        "strata": 2,
+        "observed": -0.18354534098512976,
+        "control": -0.42677846459742874,
+        "contrast": 0.24323312361229898,
+        "disjoint": 0.8465027367836124,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-05-30": {
+        "marks": 21,
+        "strata": 2,
+        "observed": -0.0022675736961451165,
+        "control": -0.41094174345595536,
+        "contrast": 0.40867416975981025,
+        "disjoint": 0.9193064380789554,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-06-02": {
+        "marks": 20,
+        "strata": 1,
+        "observed": -0.07669172932330827,
+        "control": -0.41726744389192316,
+        "contrast": 0.3405757145686149,
+        "disjoint": 0.8730712280634595,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-04-09": {
+        "marks": 1825,
+        "strata": 6,
+        "observed": -0.39654443283171975,
+        "control": -0.5088851477125905,
+        "contrast": 0.11234071488087077,
+        "disjoint": 0.8198436712602388,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-04-10": {
+        "marks": 535,
+        "strata": 5,
+        "observed": -0.4074291947844671,
+        "control": -0.529789462626029,
+        "contrast": 0.1223602678415619,
+        "disjoint": 0.8200071474804665,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-06-26": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.9666666666666666,
+        "control": -0.7782721626696164,
+        "contrast": -0.18839450399705016,
+        "disjoint": -0.5355695416036628,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-07-21": {
+        "marks": 640,
+        "strata": 4,
+        "observed": -0.30900374879582093,
+        "control": -0.5156442657825525,
+        "contrast": 0.20664051698673158,
+        "disjoint": 0.8220993566088518,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-08-24": {
+        "marks": 18,
+        "strata": 1,
+        "observed": -0.11977286056639441,
+        "control": -0.138202749402368,
+        "contrast": 0.0184298888359736,
+        "disjoint": 0.21568627450980393,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-10-03": {
+        "marks": 19,
+        "strata": 2,
+        "observed": -0.15693943615561867,
+        "control": -0.10612913593265494,
+        "contrast": -0.050810300222963733,
+        "disjoint": 0.16052631578947368,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-11-07": {
+        "marks": 12,
+        "strata": 1,
+        "observed": -0.46853146853146854,
+        "control": -0.484797149690176,
+        "contrast": 0.016265681158707468,
+        "disjoint": 0.4623474691033085,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-11-28": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.7333333333333333,
+        "control": -0.6395475740687986,
+        "contrast": -0.0937857592645347,
+        "disjoint": 0.02553769592276246,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-03-15": {
+        "marks": 73,
+        "strata": 2,
+        "observed": -0.056663953733379915,
+        "control": -0.35861914344518486,
+        "contrast": 0.30195518971180496,
+        "disjoint": 0.9154763082834672,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-05-04": {
+        "marks": 53,
+        "strata": 2,
+        "observed": 0.5814617963720587,
+        "control": 0.06863229893931799,
+        "contrast": 0.5128294974327408,
+        "disjoint": 0.6464527189331607,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-05-05": {
+        "marks": 76,
+        "strata": 2,
+        "observed": 0.11359464838567006,
+        "control": -0.2705593194124278,
+        "contrast": 0.38415396779809785,
+        "disjoint": 0.8267746572313136,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-05-20": {
+        "marks": 17,
+        "strata": 1,
+        "observed": 0.22303921568627452,
+        "control": 0.029310841983852365,
+        "contrast": 0.19372837370242216,
+        "disjoint": 0.35049019607843135,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-07-01": {
+        "marks": 16,
+        "strata": 1,
+        "observed": -0.9088235294117647,
+        "control": -0.4799489299610895,
+        "contrast": -0.4288745994506752,
+        "disjoint": -0.7735294117647059,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-07-02": {
+        "marks": 48,
+        "strata": 2,
+        "observed": 0.028686028686028684,
+        "control": -0.06403522641647563,
+        "contrast": 0.09272125510250431,
+        "disjoint": 0.08615258615258614,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-07-29": {
+        "marks": 29,
+        "strata": 2,
+        "observed": -0.36714291455670767,
+        "control": 0.06631223309110278,
+        "contrast": -0.43345514764781046,
+        "disjoint": -0.5101780403504541,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-08-09": {
+        "marks": 43,
+        "strata": 1,
+        "observed": -0.13334340078526125,
+        "control": -0.23290153548236542,
+        "contrast": 0.09955813469710417,
+        "disjoint": 0.3488372093023256,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-08-23": {
+        "marks": 8,
+        "strata": 1,
+        "observed": -0.47619047619047616,
+        "control": -0.33086080586080585,
+        "contrast": -0.1453296703296703,
+        "disjoint": -0.19047619047619047,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-09-03": {
+        "marks": 42,
+        "strata": 4,
+        "observed": -0.07437641723356009,
+        "control": -0.16301772393604516,
+        "contrast": 0.08864130670248507,
+        "disjoint": 0.3035611214182643,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2006-09-08": {
+        "marks": 13,
+        "strata": 1,
+        "observed": 0.5054945054945055,
+        "control": -0.05122660156797786,
+        "contrast": 0.5567211070624833,
+        "disjoint": 0.8296703296703297,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-02-09": {
+        "marks": 9,
+        "strata": 1,
+        "observed": 0.18333333333333332,
+        "control": -0.012037037037037037,
+        "contrast": 0.19537037037037036,
+        "disjoint": 0.18333333333333332,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-02-17": {
+        "marks": 14,
+        "strata": 1,
+        "observed": 0.6307692307692309,
+        "control": 0.535444540955781,
+        "contrast": 0.09532468981344988,
+        "disjoint": 0.019780219780219783,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-10-11": {
+        "marks": 29,
+        "strata": 3,
+        "observed": -0.15746786198317916,
+        "control": -0.27507365280285057,
+        "contrast": 0.1176057908196714,
+        "disjoint": 0.24808140184044866,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-10-15": {
+        "marks": 17,
+        "strata": 1,
+        "observed": 0.21227009843816352,
+        "control": 0.05489830222303077,
+        "contrast": 0.15737179621513275,
+        "disjoint": 0.22944802547940218,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2013-04-05": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.08333333333333333,
+        "control": -0.3697380307136405,
+        "contrast": 0.28640469738030716,
+        "disjoint": 0.6666666666666666,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2013-04-09": {
+        "marks": 6,
+        "strata": 1,
+        "observed": 0.0857142857142857,
+        "control": 0.08906048906048906,
+        "contrast": -0.0033462033462033636,
+        "disjoint": -0.02857142857142857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2013-04-11": {
+        "marks": 20,
+        "strata": 2,
+        "observed": 0.02857142857142856,
+        "control": 0.2176436471782915,
+        "contrast": -0.18907221860686294,
+        "disjoint": -0.46428571428571425,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-01-18": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": 0.04295918367346939,
+        "contrast": 0.1713265306122449,
+        "disjoint": 0.6428571428571429,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-12": {
+        "marks": 6,
+        "strata": 1,
+        "observed": 0.5428571428571428,
+        "control": 0.5395109395109395,
+        "contrast": 0.0033462033462032803,
+        "disjoint": -0.02857142857142857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-14": {
+        "marks": 10,
+        "strata": 1,
+        "observed": -0.6484848484848484,
+        "control": -0.6657065706570657,
+        "contrast": 0.01722172217221729,
+        "disjoint": 0.6,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-16": {
+        "marks": 33,
+        "strata": 2,
+        "observed": -0.021538918597742103,
+        "control": -0.23565019163804288,
+        "contrast": 0.21411127304030078,
+        "disjoint": 0.5673499702911469,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-18": {
+        "marks": 11,
+        "strata": 1,
+        "observed": 0.7181818181818181,
+        "control": 0.12217856658989296,
+        "contrast": 0.5960032515919251,
+        "disjoint": 0.7909090909090909,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      }
+    },
+    "n_dates": 74,
+    "n_marks": 4681,
+    "n_strata": 123,
+    "observed": -0.09907839125961436,
+    "control": -0.2616853967658281,
+    "contrast": 0.1626070055062137,
+    "interval": [
+      0.10900482865770666,
+      0.21600674775673145
+    ],
+    "leave_one_out": [
+      0.1503641714068696,
+      0.17077224048092637
+    ],
+    "largest_date": "2000-04-09",
+    "without_largest": 0.16329558482984854,
+    "positive_dates": 58,
+    "negative_dates": 16,
+    "zero_dates": 0,
+    "disjoint": 0.5150641792833337,
+    "disjoint_missing_dates": 0,
+    "disjoint_missing_strata": 0,
+    "disjoint_missing_marks": 0,
+    "decision": "attenuation"
+  },
+  "deduplicate": {
+    "flow": {
+      "removed_duplicates": 400,
+      "sparse_strata": 310,
+      "sparse_marks": 600,
+      "degenerate_strata": 0,
+      "degenerate_marks": 0
+    },
+    "dates": {
+      "1985-02-15": {
+        "marks": 36,
+        "strata": 1,
+        "observed": 0.1837837837837838,
+        "control": -0.26493512457274987,
+        "contrast": 0.44871890835653366,
+        "disjoint": 0.5482625482625483,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-02-23": {
+        "marks": 21,
+        "strata": 3,
+        "observed": 0.18119732202435732,
+        "control": -0.03758112835722483,
+        "contrast": 0.21877845038158214,
+        "disjoint": 0.5591836734693878,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-02-24": {
+        "marks": 10,
+        "strata": 1,
+        "observed": -0.6686960980480711,
+        "control": -0.5632693512357451,
+        "contrast": -0.105426746812326,
+        "disjoint": 0.6165760205845598,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-08": {
+        "marks": 8,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": -0.4055316437924718,
+        "contrast": 0.619817358078186,
+        "disjoint": 0.9761904761904762,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-09": {
+        "marks": 17,
+        "strata": 1,
+        "observed": -0.5808823529411765,
+        "control": -0.6246904515943476,
+        "contrast": 0.043808098653171035,
+        "disjoint": 0.7195577398925003,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-10": {
+        "marks": 10,
+        "strata": 1,
+        "observed": 0.12766016417281356,
+        "control": -0.0583013749529002,
+        "contrast": 0.18596153912571375,
+        "disjoint": 0.296969696969697,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-11": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": 0.08530612244897959,
+        "contrast": 0.12897959183673469,
+        "disjoint": 0.07142857142857142,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-21": {
+        "marks": 23,
+        "strata": 1,
+        "observed": 0.10084034845450755,
+        "control": -0.38604767713114896,
+        "contrast": 0.4868880255856565,
+        "disjoint": 0.7937177549927439,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-23": {
+        "marks": 25,
+        "strata": 2,
+        "observed": -0.28792569659442724,
+        "control": -0.39791061243570447,
+        "contrast": 0.10998491584127723,
+        "disjoint": 0.8086972890802017,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-24": {
+        "marks": 19,
+        "strata": 1,
+        "observed": -0.05528741207975126,
+        "control": -0.4034241039757229,
+        "contrast": 0.3481366918959717,
+        "disjoint": 0.7726485128419857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-29": {
+        "marks": 27,
+        "strata": 3,
+        "observed": -0.13382173382173382,
+        "control": -0.3888062734772,
+        "contrast": 0.2549845396554662,
+        "disjoint": 0.9236202220167085,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-30": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.5523060897787772,
+        "control": -0.37998599784660964,
+        "contrast": -0.17232009193216752,
+        "disjoint": 0.55,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-03-31": {
+        "marks": 18,
+        "strata": 2,
+        "observed": 0.13206793206793205,
+        "control": -0.22175976218043247,
+        "contrast": 0.3538276942483645,
+        "disjoint": 0.6287887985874439,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1985-04-14": {
+        "marks": 48,
+        "strata": 2,
+        "observed": -0.49586607650222075,
+        "control": -0.5120497684185877,
+        "contrast": 0.016183691916366982,
+        "disjoint": 0.7222618997795665,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-06": {
+        "marks": 56,
+        "strata": 2,
+        "observed": -0.27087429641011346,
+        "control": -0.41804591787692563,
+        "contrast": 0.14717162146681217,
+        "disjoint": 0.7644199283641971,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-07": {
+        "marks": 19,
+        "strata": 1,
+        "observed": -0.5491228070175439,
+        "control": -0.6085491856960836,
+        "contrast": 0.059426378678539726,
+        "disjoint": 0.5151515648312177,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-09": {
+        "marks": 41,
+        "strata": 2,
+        "observed": -0.25180077064558365,
+        "control": -0.447282011630464,
+        "contrast": 0.19548124098488034,
+        "disjoint": 0.645457184339373,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-01-24": {
+        "marks": 6,
+        "strata": 1,
+        "observed": -0.3142857142857143,
+        "control": -0.3004247675807493,
+        "contrast": -0.01386094670496496,
+        "disjoint": 0.9428571428571427,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-02-07": {
+        "marks": 13,
+        "strata": 1,
+        "observed": -0.04945054945054945,
+        "control": -0.4162068356153111,
+        "contrast": 0.36675628616476164,
+        "disjoint": 0.8595073936548976,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-02-11": {
+        "marks": 25,
+        "strata": 2,
+        "observed": 0.034993782456628326,
+        "control": -0.3412054523350493,
+        "contrast": 0.3761992347916776,
+        "disjoint": 0.8742275636879251,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-02-13": {
+        "marks": 15,
+        "strata": 2,
+        "observed": -0.5314285714285714,
+        "control": -0.5424166102690329,
+        "contrast": 0.010988038840461511,
+        "disjoint": 0.6641162206425001,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-03-22": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": -0.20101580011052578,
+        "contrast": 0.4153015143962401,
+        "disjoint": 0.900937462695559,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-04-26": {
+        "marks": 6,
+        "strata": 1,
+        "observed": -0.0857142857142857,
+        "control": -0.2625482625482625,
+        "contrast": 0.17683397683397684,
+        "disjoint": 0.4857142857142857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-05-02": {
+        "marks": 12,
+        "strata": 1,
+        "observed": -0.4448343073948499,
+        "control": -0.44612736374629924,
+        "contrast": 0.0012930563514493287,
+        "disjoint": -0.04618182793806629,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-05-12": {
+        "marks": 11,
+        "strata": 1,
+        "observed": -0.7471545580282566,
+        "control": -0.6908818696378929,
+        "contrast": -0.0562726883903637,
+        "disjoint": 0.8838291723017181,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1987-05-13": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.8928571428571429,
+        "control": -0.1634767519011892,
+        "contrast": 1.056333894758332,
+        "disjoint": 0.9369749612033813,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-21": {
+        "marks": 17,
+        "strata": 2,
+        "observed": 0.23193277310924368,
+        "control": 0.1757414586247759,
+        "contrast": 0.05619131448446779,
+        "disjoint": 0.5218487394957982,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-27": {
+        "marks": 49,
+        "strata": 3,
+        "observed": -0.028841310960474417,
+        "control": -0.3064927888393922,
+        "contrast": 0.27765147787891775,
+        "disjoint": 0.7767192591322243,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-29": {
+        "marks": 35,
+        "strata": 2,
+        "observed": -0.01266352694924124,
+        "control": -0.3911715399190937,
+        "contrast": 0.3785080129698525,
+        "disjoint": 0.9151229722658294,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-04-30": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.6333333333333333,
+        "control": -0.46750225835591697,
+        "contrast": -0.16583107497741634,
+        "disjoint": 0.8999999999999999,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-01": {
+        "marks": 62,
+        "strata": 2,
+        "observed": -0.1455414746543779,
+        "control": -0.39773560871180846,
+        "contrast": 0.2521941340574306,
+        "disjoint": 0.6963133640552995,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-02": {
+        "marks": 18,
+        "strata": 2,
+        "observed": -0.10149110149110149,
+        "control": -0.2445838173560946,
+        "contrast": 0.14309271586499311,
+        "disjoint": 0.6430976430976431,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-04": {
+        "marks": 25,
+        "strata": 2,
+        "observed": -0.6582857142857144,
+        "control": -0.5388882030370835,
+        "contrast": -0.11939751124863085,
+        "disjoint": 0.651809523809524,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1989-05-05": {
+        "marks": 14,
+        "strata": 1,
+        "observed": -0.6219780219780221,
+        "control": -0.6032190308771277,
+        "contrast": -0.018758991100894407,
+        "disjoint": 0.8303984901693643,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1991-04-05": {
+        "marks": 72,
+        "strata": 2,
+        "observed": -0.3466733870967742,
+        "control": -0.5074833797631199,
+        "contrast": 0.16080999266634566,
+        "disjoint": 0.7246051747311828,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1991-04-13": {
+        "marks": 16,
+        "strata": 1,
+        "observed": 0.7352941176470589,
+        "control": 0.5319960231174182,
+        "contrast": 0.20329809452964065,
+        "disjoint": 0.31176470588235294,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1993-04-13": {
+        "marks": 10,
+        "strata": 1,
+        "observed": 0.3333333333333333,
+        "control": -0.1113111311131113,
+        "contrast": 0.4446444644464446,
+        "disjoint": 0.5393939393939394,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1993-04-15": {
+        "marks": 71,
+        "strata": 3,
+        "observed": 0.5543855214055362,
+        "control": 0.3499101680388648,
+        "contrast": 0.2044753533666714,
+        "disjoint": 0.3990659023868809,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-04-27": {
+        "marks": 29,
+        "strata": 2,
+        "observed": -0.1169745589011265,
+        "control": -0.2624627200097466,
+        "contrast": 0.14548816110862006,
+        "disjoint": 0.49636828733248484,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-04-28": {
+        "marks": 17,
+        "strata": 1,
+        "observed": -0.16441730168042723,
+        "control": -0.45682786091221594,
+        "contrast": 0.2924105592317887,
+        "disjoint": 0.6718026146019106,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-05-28": {
+        "marks": 32,
+        "strata": 2,
+        "observed": -0.18354534098512976,
+        "control": -0.42677846459742874,
+        "contrast": 0.24323312361229898,
+        "disjoint": 0.8465027367836124,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-05-30": {
+        "marks": 21,
+        "strata": 2,
+        "observed": -0.0022675736961451165,
+        "control": -0.41094174345595536,
+        "contrast": 0.40867416975981025,
+        "disjoint": 0.9193064380789554,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "1995-06-02": {
+        "marks": 20,
+        "strata": 1,
+        "observed": -0.07669172932330827,
+        "control": -0.41726744389192316,
+        "contrast": 0.3405757145686149,
+        "disjoint": 0.8730712280634595,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-04-09": {
+        "marks": 1523,
+        "strata": 6,
+        "observed": -0.3909022120649715,
+        "control": -0.5134057606276902,
+        "contrast": 0.12250354856271867,
+        "disjoint": 0.8254979758536396,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-04-10": {
+        "marks": 495,
+        "strata": 5,
+        "observed": -0.3984232428034454,
+        "control": -0.5263313394407102,
+        "contrast": 0.12790809663726482,
+        "disjoint": 0.8146244340451609,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-06-26": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.9666666666666666,
+        "control": -0.7782721626696164,
+        "contrast": -0.18839450399705016,
+        "disjoint": -0.5355695416036628,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-07-21": {
+        "marks": 602,
+        "strata": 4,
+        "observed": -0.31546376925558256,
+        "control": -0.5176527492181853,
+        "contrast": 0.2021889799626027,
+        "disjoint": 0.8195253212524224,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-08-24": {
+        "marks": 18,
+        "strata": 1,
+        "observed": -0.11977286056639441,
+        "control": -0.138202749402368,
+        "contrast": 0.0184298888359736,
+        "disjoint": 0.21568627450980393,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-10-03": {
+        "marks": 16,
+        "strata": 2,
+        "observed": -0.19921523078444753,
+        "control": -0.15700250097130625,
+        "contrast": -0.04221272981314128,
+        "disjoint": 0.05798938756825847,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-11-07": {
+        "marks": 12,
+        "strata": 1,
+        "observed": -0.46853146853146854,
+        "control": -0.484797149690176,
+        "contrast": 0.016265681158707468,
+        "disjoint": 0.4623474691033085,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2000-11-28": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.7333333333333333,
+        "control": -0.6395475740687986,
+        "contrast": -0.0937857592645347,
+        "disjoint": 0.02553769592276246,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-03-15": {
+        "marks": 73,
+        "strata": 2,
+        "observed": -0.056663953733379915,
+        "control": -0.35861914344518486,
+        "contrast": 0.30195518971180496,
+        "disjoint": 0.9154763082834672,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-05-04": {
+        "marks": 53,
+        "strata": 2,
+        "observed": 0.5814617963720587,
+        "control": 0.06863229893931799,
+        "contrast": 0.5128294974327408,
+        "disjoint": 0.6464527189331607,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-05-05": {
+        "marks": 74,
+        "strata": 2,
+        "observed": 0.10335669894493424,
+        "control": -0.2678943735937728,
+        "contrast": 0.37125107253870704,
+        "disjoint": 0.8206568868333574,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2001-05-20": {
+        "marks": 17,
+        "strata": 1,
+        "observed": 0.22303921568627452,
+        "control": 0.029310841983852365,
+        "contrast": 0.19372837370242216,
+        "disjoint": 0.35049019607843135,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-07-01": {
+        "marks": 16,
+        "strata": 1,
+        "observed": -0.9088235294117647,
+        "control": -0.4799489299610895,
+        "contrast": -0.4288745994506752,
+        "disjoint": -0.7735294117647059,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-07-02": {
+        "marks": 48,
+        "strata": 2,
+        "observed": 0.028686028686028684,
+        "control": -0.06403522641647563,
+        "contrast": 0.09272125510250431,
+        "disjoint": 0.08615258615258614,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-07-29": {
+        "marks": 29,
+        "strata": 2,
+        "observed": -0.36714291455670767,
+        "control": 0.06631223309110278,
+        "contrast": -0.43345514764781046,
+        "disjoint": -0.5101780403504541,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-08-09": {
+        "marks": 43,
+        "strata": 1,
+        "observed": -0.13334340078526125,
+        "control": -0.23290153548236542,
+        "contrast": 0.09955813469710417,
+        "disjoint": 0.3488372093023256,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-08-23": {
+        "marks": 8,
+        "strata": 1,
+        "observed": -0.47619047619047616,
+        "control": -0.33086080586080585,
+        "contrast": -0.1453296703296703,
+        "disjoint": -0.19047619047619047,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2003-09-03": {
+        "marks": 42,
+        "strata": 4,
+        "observed": -0.07437641723356009,
+        "control": -0.16301772393604516,
+        "contrast": 0.08864130670248507,
+        "disjoint": 0.3035611214182643,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2006-09-08": {
+        "marks": 13,
+        "strata": 1,
+        "observed": 0.5054945054945055,
+        "control": -0.05122660156797786,
+        "contrast": 0.5567211070624833,
+        "disjoint": 0.8296703296703297,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-02-09": {
+        "marks": 9,
+        "strata": 1,
+        "observed": 0.18333333333333332,
+        "control": -0.012037037037037037,
+        "contrast": 0.19537037037037036,
+        "disjoint": 0.18333333333333332,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-02-17": {
+        "marks": 14,
+        "strata": 1,
+        "observed": 0.6307692307692309,
+        "control": 0.535444540955781,
+        "contrast": 0.09532468981344988,
+        "disjoint": 0.019780219780219783,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-10-11": {
+        "marks": 27,
+        "strata": 3,
+        "observed": -0.18457343019770647,
+        "control": -0.28105336655257507,
+        "contrast": 0.0964799363548686,
+        "disjoint": 0.24241195254411116,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2007-10-15": {
+        "marks": 17,
+        "strata": 1,
+        "observed": 0.21227009843816352,
+        "control": 0.05489830222303077,
+        "contrast": 0.15737179621513275,
+        "disjoint": 0.22944802547940218,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2013-04-05": {
+        "marks": 9,
+        "strata": 1,
+        "observed": -0.08333333333333333,
+        "control": -0.3697380307136405,
+        "contrast": 0.28640469738030716,
+        "disjoint": 0.6666666666666666,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2013-04-09": {
+        "marks": 6,
+        "strata": 1,
+        "observed": 0.0857142857142857,
+        "control": 0.08906048906048906,
+        "contrast": -0.0033462033462033636,
+        "disjoint": -0.02857142857142857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2013-04-11": {
+        "marks": 20,
+        "strata": 2,
+        "observed": 0.02857142857142856,
+        "control": 0.2176436471782915,
+        "contrast": -0.18907221860686294,
+        "disjoint": -0.46428571428571425,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-01-18": {
+        "marks": 7,
+        "strata": 1,
+        "observed": 0.21428571428571427,
+        "control": 0.04295918367346939,
+        "contrast": 0.1713265306122449,
+        "disjoint": 0.6428571428571429,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-12": {
+        "marks": 6,
+        "strata": 1,
+        "observed": 0.5428571428571428,
+        "control": 0.5395109395109395,
+        "contrast": 0.0033462033462032803,
+        "disjoint": -0.02857142857142857,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-14": {
+        "marks": 10,
+        "strata": 1,
+        "observed": -0.6484848484848484,
+        "control": -0.6657065706570657,
+        "contrast": 0.01722172217221729,
+        "disjoint": 0.6,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-16": {
+        "marks": 32,
+        "strata": 2,
+        "observed": -0.013235294117647067,
+        "control": -0.2360492812262758,
+        "contrast": 0.22281398710862874,
+        "disjoint": 0.5647058823529412,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      },
+      "2014-05-18": {
+        "marks": 11,
+        "strata": 1,
+        "observed": 0.7181818181818181,
+        "control": 0.12217856658989296,
+        "contrast": 0.5960032515919251,
+        "disjoint": 0.7909090909090909,
+        "disjoint_missing_strata": 0,
+        "disjoint_missing_marks": 0
+      }
+    },
+    "n_dates": 74,
+    "n_marks": 4281,
+    "n_strata": 123,
+    "observed": -0.10055955967599187,
+    "control": -0.26195318766029196,
+    "contrast": 0.1613936279843001,
+    "interval": [
+      0.10781743335754476,
+      0.21464583892951342
+    ],
+    "leave_one_out": [
+      0.14913417227506678,
+      0.16954224134912355
+    ],
+    "largest_date": "2000-04-09",
+    "without_largest": 0.16192636879829436,
+    "positive_dates": 59,
+    "negative_dates": 15,
+    "zero_dates": 0,
+    "disjoint": 0.5143721857967241,
+    "disjoint_missing_dates": 0,
+    "disjoint_missing_strata": 0,
+    "disjoint_missing_marks": 0,
+    "decision": "attenuation"
+  }
+}

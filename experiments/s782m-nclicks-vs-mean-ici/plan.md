@@ -1,0 +1,21 @@
+    # Frozen Plan: Within-date click count vs. mean click interval across Mediterranean BAL and HEL (S782M)
+
+    - **Dataset (reused):** `S782M` (`med.csv`, SHA-256 `67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71`, Mediterranean dialects; Hersh et al. 2026, Balearic and Hellenic survey teams). Strictly restricted to `codacontam == "clean"` and excluding the 33 `T-3340` duplicate `codanum` rows (`135–148, 278, 279, 1029, 1030, 1032–1038, 2976, 3090–3092, 3095, 3096, 5917, 6101`), yielding 4,849 codas across 110 dates (`BAL` and `HEL`).
+    - **Earlier looks on `S782M`:** T-782, T-2631, T-3340, T-4080–T-4084, T-4126–T-4130, T-4158–T-4162. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (within-call Mediterranean coda rhythm structure); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Across all clean, deduplicated `S782M` codas (`nclicks >= 4`), does click count (`nclicks`) predict mean click interval (`sum(ICIs) / (nclicks - 1)`) consistently across dates, years (`G2`), `BAL` (`G3`), and `HEL` (`G4`)?
+    - **Closest prior result & distinction:** Closest prior results are `T-3340`, `T-4080`–`T-4084`, and `T-4126`–`T-4130`. Here we test whether the rhythm pattern holds across survey years (`G2`) and independently in both Balearic (`BAL`) and Hellenic (`HEL`) sub-basins.
+    - **Strongest competing explanation:** Coda-type repertoire structure (e.g., slow 4-click `3+1` codas vs. faster longer codas).
+    - **Statistic:** Within-date tie-averaged Spearman `rho(nclicks, mean_ICI)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All clean, `T-3340`-deduplicated `S782M` codas, by `date` (`>= 6` codas/date).
+- **`G1`**: High-sample dates (`>= 15` codas/date).
+- **`G2`**: Clustered by survey `year` (mean of per-date stats per `year`).
+- **`G3`**: Balearic sub-basin only (`loc == 'BAL'`), by `date` (`>= 6` codas/date).
+- **`G4`**: Hellenic sub-basin only (`loc == 'HEL'`), by `date` (`>= 6` codas/date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`date`, or `year` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612464` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

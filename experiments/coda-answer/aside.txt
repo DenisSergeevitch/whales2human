@@ -1,0 +1,28 @@
+What each way takes for a silence, at 200 moves of each recording, 67277 listeners, 26% of them without a whale in the tables
+
+  within 3 degrees, as in the plan
+    17.00% as it is, +7.86 points if 10% fall silent for 4 to 30 s, +7.61 if 10% click on from 4 to 9 degrees aside
+  and all later clicks of its own track, from wherever
+    15.69% as it is, +7.96 points if 10% fall silent for 4 to 30 s, +1.98 if 10% click on from 4 to 9 degrees aside
+  and all later clicks within 10 degrees
+    9.61% as it is, +3.69 points if 10% fall silent for 4 to 30 s, +0.02 if 10% click on from 4 to 9 degrees aside
+
+If each move were the score: does a change as large as 2.5 SD of the moves stay in the other two ways?
+  10% fall silent: seen at 170 of 200 moves. It stays in both ways at 151, in one at 19, in neither at 0
+  10% click on from aside: seen at 168 of 200 moves. It stays in both ways at 9, in one at 20, in neither at 139
+
+----
+
+REHEARSAL: one of the moves in place of the true moments. Nothing here is about codas
+
+within 3 degrees, as in the plan
+  silent: 42 of 317 listeners in 16 encounters, usually 16.74% of 335584
+  -0.0349 (95% -0.1003 to +0.0305) beside the usual +0.1674, p 0.095
+and all later clicks of its own track, from wherever
+  silent: 41 of 317 listeners in 16 encounters, usually 15.45% of 335584
+  -0.0248 (95% -0.0944 to +0.0449) beside the usual +0.1541, p 0.215
+  same sign as in the plan and at least 0.50 of its size: yes
+and all later clicks within 10 degrees
+  silent: 20 of 317 listeners in 16 encounters, usually 9.40% of 335584
+  -0.0300 (95% -0.0644 to +0.0045) beside the usual +0.0931, p 0.069
+  same sign as in the plan and at least 0.25 of its size: yes

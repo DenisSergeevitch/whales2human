@@ -1,0 +1,21 @@
+# T-201 · Does the latest Galápagos date predict the next date's rhythm?
+
+2026-12-29 · @SeiOkami with OpenAI Codex · Exploratory reuse
+
+Before a target recording date, does the latest eligible earlier date predict four- and five-click rhythm better than a randomly chosen eligible earlier date, with both forecasts using the same number of donor codas? Local repertoire continuity predicts an advantage even after collapsing gap positions. Unequal annotation totals or isolated rare position matches should not suffice. The forecast concerns annotated codas from the target day, evaluated at each coda's final marked click. Recording dates stand in for encounters. The whales, their group sizes, the recipient, what it heard, and any response are unknown.
+
+[T-201](https://github.com/DenisSergeevitch/whales2human/pull/201) and [#2516](https://github.com/DenisSergeevitch/whales2human/pull/2516) studied Galápagos length distributions. [#2521](https://github.com/DenisSergeevitch/whales2human/pull/2521) used gap positions to separate historical eras. [T-767](https://github.com/DenisSergeevitch/whales2human/pull/767) predicted five-click names across Dominica dates with unit labels. Here a chronological Galápagos comparison fixes length and donor sample size without using unit labels. All 23 S03 dates were used by #201 and #2516. Prior exposure covers catalogue size, published rhythm methods, and the data-quality inventory, with no score for this contrast.
+
+## Input and comparison
+
+Use [S03](../../SOURCES.md#s03-galapagos-codas), Gašper Beguš's [OSF deposit](https://osf.io/xbaur/) from 2023, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`. No separate dataset license was identified. Publish code and aggregates. Stop on digest mismatch. Parse ISO calendar dates (including basic ISO), require year 2023 and nonnegative integer `codanum`. Remove every row with a repeated valid (date, codanum) key. Read contiguous nonblank ICI1–25 as decimal seconds, treating trailing blanks or zeros as empty. Require exactly three or four intervals, all finite and ≥0.015 s. Count exclusions in that order. Use each remaining row once.
+
+At fixed length, code even if the maximum gap is less than 1.5 times the median. Otherwise label the longest as first, last or interior. For exact maxima spanning position classes, use a fifth category, tied. In the binary check all four noneven labels become dominant.
+
+A date needs at least three usable codas of each length. Sources precede the target by at least two calendar days. Require at least two eligible donors. Predict with the latest donor, and compare with choosing one eligible donor date uniformly, including the latest. Each forecaster uses three uniformly sampled codas without replacement per length. Given donor category shares q, donor total n and target category y, expected multiclass Brier loss is `sum((q[c] - 1[c=y])² + q[c](1-q[c])(n-3)/(3(n-1)))`. Average loss by target codas within length, then equally over lengths and target dates. Gain equals reference loss minus latest loss. No sampling randomness is needed.
+
+## Decision and replay
+
+Require at least 8 target dates and 4 distinct latest donors. Gain ≥0.02, positive binary gain, and a positive main gain in every one-date deletion are needed for support. Delete each date in all roles and rematch, requiring each omission to retain ≥6 targets and ≥3 latest donors. Report each miss, donor reuse and omission range, without treating dates as independent trials. Also rematch at four days minimum and repeat the primary comparison with exact same-date gap vectors counted once (keep lowest codanum). Require positive gains with at least six targets in both checks. Adequate primary support with gain below 0.02 fails the stated threshold. Otherwise a failed robustness or support gate leaves continuity unresolved. No outcome can distinguish shared callers, physical group size and recorder context.
+
+Run `python -I experiments/s03-prior-date-rhythm/score.py S03.csv` and `python -I experiments/s03-prior-date-rhythm/check.py S03.csv`. The second calculation independently enumerates donor category count patterns and checks the decisive losses and contribution counts.

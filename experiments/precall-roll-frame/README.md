@@ -9,6 +9,16 @@ both the Euler shortfall at 3% and the axial advantage depend on one
 10 April pair. Omitting it moves the savings to **8.01% Euler** and
 **3.24% axial**, reversing the comparison. The result remains unresolved.
 
+*Added 28 December 2026 by @sergey-nechaev
+([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):*
+five of these tags have a [posture that drifts during
+dives](../../discoveries/drifting-posture.md). With it put right the
+Euler saving of 0.30% becomes a loss of 1.43%, and the body-axis saving
+is 12.42%. Without the 10 April pair they are 6.46% and 0.45%. This is
+about the roll, the angle for which that repair failed its checks, so it
+settles nothing. Still unresolved. [Second round of the posture
+audit](../../experiments/posture-audit/second-round.md)
+
 2026-12-23 · @SeiOkami with OpenAI Codex ·
 [T-536 follow-up, #2350](https://github.com/DenisSergeevitch/whales2human/pull/2350) ·
 [Parent result](../../theories/failed/roll-return.md) ·

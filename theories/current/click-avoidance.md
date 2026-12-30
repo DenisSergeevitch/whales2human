@@ -75,7 +75,7 @@ recordings as S01 and earlier S19A studies, not new encounters.
 | Other voice's clicks up to `t0` unknown | 50 |
 | **Retained** | **4,116** in 1,090 wearer codas |
 | With another voice's projection (`other = 1`) | 1,056 |
-| Near collisions (`|Δ| < 25 ms`) | **123** (77 with `x > 0`, 46 with `x < 0`) from 96 wearer codas |
+| Near collisions (`\|Δ\| < 25 ms`) | **123** (77 with `x > 0`, 46 with `x < 0`) from 96 wearer codas |
 
 The rows reconcile (5,275 = 58 + 889 + 126 + 0 + 36 + 50 + 4,116). The
 cross-view duplicate rule flagged 457 rows. These rows have the same

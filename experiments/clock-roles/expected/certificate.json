@@ -1,0 +1,156 @@
+{
+  "30": {
+    "deficit_mm_rounded_down": 237,
+    "infeasible_through": -8,
+    "necessary_b_then_b": true,
+    "sharp_3d_minimum": -6
+  },
+  "31": {
+    "deficit_mm_rounded_down": 66420,
+    "infeasible_through": -6,
+    "necessary_b_then_b": true,
+    "sharp_3d_minimum": -4
+  },
+  "omit_28_29_30_31_32": {
+    "drop_both": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        -6,
+        22
+      ]
+    },
+    "keep_times": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        2,
+        22
+      ]
+    }
+  },
+  "omit_30": {
+    "drop_both": {
+      "example": [
+        false,
+        true
+      ],
+      "relaxed": [
+        -10,
+        26
+      ]
+    },
+    "keep_times": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        6,
+        26
+      ]
+    }
+  },
+  "omit_30_31": {
+    "drop_both": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        -8,
+        24
+      ]
+    },
+    "keep_times": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        4,
+        24
+      ]
+    }
+  },
+  "omit_31": {
+    "drop_both": {
+      "example": [
+        false,
+        true
+      ],
+      "relaxed": [
+        -8,
+        24
+      ]
+    },
+    "keep_times": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        4,
+        24
+      ]
+    }
+  },
+  "omit_none": {
+    "drop_both": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        6,
+        26
+      ]
+    },
+    "keep_times": {
+      "example": [
+        true,
+        true
+      ],
+      "relaxed": [
+        6,
+        26
+      ]
+    }
+  },
+  "rate": {
+    "R": {
+      "nonpositive_attained": 0,
+      "positive_lower": 2,
+      "ppm_bounds": [
+        "37297875/524288",
+        "9324475/131072"
+      ],
+      "search_speed": 2,
+      "track_speed_limit": 3
+    },
+    "R-S": {
+      "nonpositive_attained": -2,
+      "positive_lower": 2,
+      "ppm_bounds": [
+        "37297875/524288",
+        "9324475/131072"
+      ],
+      "search_speed": 2,
+      "track_speed_limit": 3
+    },
+    "difference_in_differences": {
+      "nonpositive_attained": -2,
+      "positive_lower": 2,
+      "ppm_bounds": [
+        "41585475/524288",
+        "10396375/131072"
+      ],
+      "search_speed": 3,
+      "track_speed_limit": 3
+    }
+  }
+}

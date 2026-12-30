@@ -1,0 +1,24 @@
+> read once at 2026-12-29 17:18:45 UTC
+                       files  days  gaps  noise  floor  clicks  dense  knocks    ping  without_ping  dropped_strict
+season                                                                                                             
+summers 2016 and 2017     24    22     0  50.45  47.35   243.5      5       2  2.1900             0              91
+summers 2021 and 2022     24    22     0  49.00  47.85   112.5      5       2  1.8808             0             154
+summers 2022 and 2023     24    19     0  50.90  49.90    57.0      4       0  1.8808             0             468
+winter 2017               24    23     0  52.70  51.70    34.5      3       2  2.1900             0              68
+winter 2022               24    21     0  51.75  50.30    48.0      3       1  1.8808             0               0
+winter 2023               24    23     0  55.55  54.65    52.0      2       0  1.8807             0               0
+percent of the trains found, by level:
+level                    50    54    58    62   all  file_turned
+season                                                          
+summers 2016 and 2017  31.0  44.0  71.0  79.0  56.2         57.3
+summers 2021 and 2022  27.0  40.0  65.0  77.0  52.1         53.6
+summers 2022 and 2023  23.0  35.0  60.0  81.0  50.0         52.1
+winter 2017            21.0  42.0  67.0  94.0  55.7         55.7
+winter 2022            29.0  50.0  65.0  83.0  56.8         60.4
+winter 2023            27.0  33.0  52.0  71.0  45.8         45.8
+in knocking files: summers 2016 and 2017 0 of 16, summers 2021 and 2022 2 of 16, winter 2017 5 of 16, winter 2022 0 of 8
+in files with 1,500 clicks or more: summers 2016 and 2017 24 of 40, summers 2021 and 2022 12 of 40, summers 2022 and 2023 12 of 32, winter 2017 8 of 24, winter 2022 13 of 24, winter 2023 12 of 16
+in the others: summers 2016 and 2017 84 of 136, summers 2021 and 2022 86 of 144, summers 2022 and 2023 84 of 160, winter 2017 99 of 168, winter 2022 96 of 168, winter 2023 76 of 176
+winter 2017 and summers 2016 and 2017: percent of the trains found at 50, 54, 58, 62 dB [21, 42, 67, 94] and [31, 44, 71, 79]. The shares of summers 2016 and 2017 are taken times 0.94
+winter 2022 and summers 2021 and 2022: percent of the trains found at 50, 54, 58, 62 dB [29, 50, 65, 83] and [27, 40, 65, 77]. The shares of summers 2021 and 2022 are taken times 1.00
+winter 2023 and summers 2022 and 2023: percent of the trains found at 50, 54, 58, 62 dB [27, 33, 52, 71] and [23, 35, 60, 81]. The shares of summers 2022 and 2023 are taken times 0.86
