@@ -1,0 +1,38 @@
+=== T-5054 LIMIT & SENSITIVITY AUDIT (frozen tracks.csv unchanged) ===
+
+--- LIMIT 1: Disjointness & skipped-bout spacing ---
+What build_manifest.py:137-142 enforces:
+  CTRL core [tc-60, tc+60] vs any bout [b0-5, b1+60] overlaps: 0
+  Full 125-s fetched slice [t_anchor-60, t_anchor+65] BOUT-CTRL overlaps: 99 pairs (99/402 CTRL rows)
+  Example manifest.csv:320 (2022_AMAR511.20220812T180110Z_BOUT_00) & :322 (2022_AMAR511.20220812T180110Z_CTRL_00) slice overlap: 37.72 s
+  NOTE: slice_start = t_anchor - 60.0, slice_dur = 125.0 -> slice covers [t_anchor-60, t_anchor+65].
+
+Skipped-bout spacing violations (build_manifest.py:100-106 never updates last_t on skipped bouts):
+  BOUTs < 90 s from every preceding bout onset: 2/493
+    manifest.csv:321 2022_AMAR511.20220812T180110Z_BOUT_01: t0=275.19, prev_onset=228.55 (dt=46.64 s), prev_end=302.75 (dt_end=-27.56 s), tracks_lines=[199], active_lines=[199]
+    manifest.csv:508 2022_AMAR511.20221017T062110Z_BOUT_01: t0=316.78, prev_onset=267.57 (dt=49.21 s), prev_end=292.22 (dt_end=+24.56 s), tracks_lines=[], active_lines=[]
+  BOUTs < 90 s of silence after preceding bout end: 35/493
+    Affected active tracks: Q1=8, Q2=8
+  CTRL rows whose 125-s slice overlaps a retained (>=90 s post-end) BOUT slice: 99/402
+
+Recounts for Q1 (dv_el_kf, deg/min) [4,000 ISO-week bootstrap resamples, 97.5% Bonf. CI]:
+  Frozen baseline                        nB=136 nC=129 wk=44 BOUT=+0.2796 CTRL=+0.1683 diff=+0.1114 (eq_wk=+0.0258) 97.5% CI [-0.5148, +0.6648] p=0.6738 (2022=-0.1272, 2024=+0.4150)
+  1a: >=90 s from preceding onset        nB=135 nC=129 wk=44 BOUT=+0.2630 CTRL=+0.1683 diff=+0.0947 (eq_wk=+0.0190) 97.5% CI [-0.5314, +0.6358] p=0.7253 (2022=-0.1602, 2024=+0.4150)
+  1b: >=90 s silence after last end      nB=128 nC=129 wk=44 BOUT=+0.1627 CTRL=+0.1683 diff=-0.0055 (eq_wk=-0.0448) 97.5% CI [-0.6027, +0.5391] p=0.9758 (2022=-0.3135, 2024=+0.3675)
+  1c: 1b + disjoint 125-s slices         nB=128 nC= 92 wk=42 BOUT=+0.1627 CTRL=+0.0778 diff=+0.0849 (eq_wk=-0.0472) 97.5% CI [-0.5445, +0.6228] p=0.7143 (2022=-0.1751, 2024=+0.3853)
+
+Recounts for Q2 (z_pr30, signed) [4,000 ISO-week bootstrap resamples, 97.5% Bonf. CI]:
+  Frozen baseline                        nB=133 nC=126 wk=43 BOUT=+0.1092 CTRL=-0.0541 diff=+0.1632 (eq_wk=+0.1422) 97.5% CI [-0.0170, +0.3730] p=0.0455 (2022=+0.3091, 2024=-0.0341)
+  1a: >=90 s from preceding onset        nB=132 nC=126 wk=43 BOUT=+0.1132 CTRL=-0.0541 diff=+0.1672 (eq_wk=+0.1456) 97.5% CI [-0.0166, +0.3787] p=0.0440 (2022=+0.3174, 2024=-0.0341)
+  1b: >=90 s silence after last end      nB=125 nC=126 wk=43 BOUT=+0.1005 CTRL=-0.0541 diff=+0.1546 (eq_wk=+0.1413) 97.5% CI [-0.0244, +0.3575] p=0.0540 (2022=+0.3068, 2024=-0.0457)
+  1c: 1b + disjoint 125-s slices         nB=125 nC= 90 wk=41 BOUT=+0.1005 CTRL=-0.0897 diff=+0.1903 (eq_wk=+0.1666) 97.5% CI [-0.0322, +0.4368] p=0.0510 (2022=+0.3269, 2024=-0.0033)
+
+--- LIMIT 2: Retrospective caller_az & track survival ---
+  BOUTs with last slow-click mark > t_anchor + 32 s: 394/493 (<= +32 s: 99/493)
+  CTRLs preceding their reference bout (first elig bout): 269/402 (following: 133/402)
+  2a: Q1 (bouts<=+32s, ctrls after ref)  nB= 36 nC= 38 wk=32 BOUT=+0.2866 CTRL=+0.1780 diff=+0.1086 (eq_wk=+0.1377) 97.5% CI [-1.2536, +1.2360] p=0.8518 (2022=+0.2007, 2024=+0.0181)
+  2b: Q2 (bouts<=+32s, ctrls after ref)  nB= 35 nC= 38 wk=31 BOUT=+0.0591 CTRL=-0.1416 diff=+0.2007 (eq_wk=+0.1662) 97.5% CI [-0.1372, +0.5929] p=0.2234 (2022=+0.3568, 2024=-0.0725)
+
+--- LIMIT 3: Equal-weighted paired-recording sensitivity ---
+  Q1 paired active recs=51: eq-weighted diff=+0.4641 deg/min 97.5% CI [-0.3899, +1.2783] p=0.2249 (2022: n=26 +0.7186, 2024: n=25 +0.1994)
+  Q2 paired prompt recs=51: eq-weighted diff=+0.2152 97.5% CI [-0.0083, +0.4803] p=0.0385 (2022: n=26 +0.4074, 2024: n=25 +0.0154)

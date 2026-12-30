@@ -4,7 +4,7 @@
 
 - **Track / PR:** `T-5054` · @kirill-developer · [#5054](https://github.com/DenisSergeevitch/whales2human/pull/5054) (scripted execution and independent verification with Antigravity).
 - **Frozen Commit 1 (before reading any `2022`/`2024` audio):** [plan.md](../../experiments/kalman-slow-click-3d/plan.md) (`4d378c0ab3`) · [manifest.csv](../../experiments/kalman-slow-click-3d/manifest.csv) (`SHA-256 = b2f546e3...`, `493 BOUT + 402 CTRL`, `55` ISO weeks, zero `listeners.csv` peeking).
-- **Artifacts & replay:** [experiments/kalman-slow-click-3d/README.md](../../experiments/kalman-slow-click-3d/README.md) · [results.txt](../../experiments/kalman-slow-click-3d/results.txt) · [summary.json](../../experiments/kalman-slow-click-3d/summary.json) · [tracks.csv](../../experiments/kalman-slow-click-3d/tracks.csv) · [recount.py](../../experiments/kalman-slow-click-3d/recount.py) · [recount.txt](../../experiments/kalman-slow-click-3d/recount.txt).
+- **Artifacts & replay:** [experiments/kalman-slow-click-3d/README.md](../../experiments/kalman-slow-click-3d/README.md) · [results.txt](../../experiments/kalman-slow-click-3d/results.txt) · [summary.json](../../experiments/kalman-slow-click-3d/summary.json) · [tracks.csv](../../experiments/kalman-slow-click-3d/tracks.csv) · [recount.py](../../experiments/kalman-slow-click-3d/recount.py) · [recount.txt](../../experiments/kalman-slow-click-3d/recount.txt) · [audit_limits.py](../../experiments/kalman-slow-click-3d/audit_limits.py) · [audit_limits.txt](../../experiments/kalman-slow-click-3d/audit_limits.txt).
 - **Sources:** [S-AEONL](../../SOURCES.md#s-aeonl-aeon-slow-clicks) & [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings) (University of New Hampshire, JASCO Applied Sciences, NOAA NCEI, pinned tables from [T-2038](../../discoveries/slow-click-listeners.md)).
 - **Progress bar:** No change (`assets/progress.json` and `README.md` untouched). `LISTENER` remains `0/4`.
 
@@ -15,7 +15,7 @@
 - **What this test added (`TRIZ P26 + P27 + P34`):**
   1. **First 3D elevation (`[el, v_el]`) test on `S-AEONL`** — free vertical-motion copy from the existing 4-ch click TDOAs (`array.json`), `3.2×` quieter than azimuth in quarantined `2023` DEV (`SD(v_el) = 1.64°/min` vs `SD(v_az) = 5.21°/min`).
   2. **Disposable, strictly causal micro-Kalman trackers** discovered from raw pre-onset 3D clicks only (`[t_anchor - 55.0, t_anchor - 0.5]`, `0.15 s` multipath collapse, modal elevation anchoring, auto self-destruct on gaps `> 20.0 s`, zero backward smoothing, zero `listeners.csv` peeking).
-  3. **Quadratic dive-curvature cancellation:** comparing `BOUT` against strictly disjoint within-recording bout-free `CTRL` windows cancels concave dive-bottom curvature identically (`test_known.py` Test 2: naive 1-sample `+1.301°/m` → `BOUT − CTRL` bias `+0.0001°/m`).
+  3. **Quadratic dive-curvature cancellation (in simulation):** in the simulated equal-curvature case (`test_known.py` Test 2), comparing `BOUT` against within-recording bout-free `CTRL` windows cancels identical concave dive-bottom curvature (naive 1-sample `+1.301°/m` → `BOUT − CTRL` bias `+0.0001°/m`). In real recordings, `CTRL` drift is not restricted to dive curvature and does not exclude reactions or correlated motion among neighbors.
 
 ## Pre-registered co-primary verdicts (Bonferroni `α = 0.025` each, `4,000` ISO-week bootstrap resamples)
 
@@ -27,7 +27,7 @@
 Both supply gates passed (`>= 120` `BOUT`, `>= 100` `CTRL`, `>= 25` ISO weeks; `44` / `43` weeks achieved).
 
 ### Why `BOUT − CTRL` mattered on `Q1`
-A naive 1-sample test of `BOUT` elevation shift (`+0.2796°/min`) against `0` would have cleared our `0.25°/min` magnitude floor — **but the bout-free `CTRL` windows show `+0.1683°/min`** (`2022: +0.2096`, `2024: +0.1072`) purely from natural foraging dive-bottom curvature. Subtracting `CTRL` leaves `+0.1114°/min` (equal-week `+0.0258°/min`), with opposite signs across seasons (`2022: -0.1272`, `2024: +0.4150`).
+A naive 1-sample test of `BOUT` elevation shift (`+0.2796°/min`) against `0` would have cleared our `0.25°/min` magnitude floor — **but the bout-free `CTRL` windows also show `+0.1683°/min`** (`2022: +0.2096`, `2024: +0.1072`). That baseline drift cannot be attributed purely to dive-bottom curvature (nor does it rule out neighbor interactions outside bouts); subtracting `CTRL` leaves `+0.1114°/min` (equal-week `+0.0258°/min`), with opposite signs across seasons (`2022: -0.1272`, `2024: +0.4150`). In the `51` recordings with active tracks in both arms, equal-weighted within-recording differences give a larger but still non-significant point estimate (`+0.4641°/min`, `97.5%` CI `[-0.3899, +1.2783]`, `p = 0.2249`; see [Review sensitivities & limits](#review-sensitivities--limits)).
 
 ### Why `Q2` is an honest near-miss (`NOT_HELD`, NOT a discovery)
 Although `Q2` reached `p = 0.0410` (independent stdlib recount `p = 0.0395`), it fails **all three** robustness checks:
@@ -54,13 +54,42 @@ Although `Q2` reached `p = 0.0410` (independent stdlib recount `p = 0.0395`), it
 - **Equal-week means:** `Q1 = +0.0258°/min`, `Q2 = +0.1422`.
 - **Leave-one-week-out range:** `Q1` `[+0.0283 (drop 2024-W24), +0.2165 (drop 2022-W38)]`; `Q2` `[+0.1046 (drop 2022-W28), +0.1897 (drop 2024-W33)]`.
 - **Empirical spread higher than `2023` DEV:** Held-out `dV_el_kf` SD was `2.55°/min` (`BOUT`) / `2.24°/min` (`CTRL`) vs `1.59°/min` in the `25`-date `2023` DEV pilot; `Z_pr30` SD matched (`0.56` / `0.51` vs `0.59`).
-- **What is excluded:** Sustained net vertical climb or dive reactions outside **`[-0.54, +0.66]°/min`** (`97.5%` CI) across foraging neighbors within `55 s` of slow-click onset, and large prompt 30-s horizontal turns toward the caller (`> +0.37` innovation units).
+- **Scope of intervals (selected surviving angular tracks only):** On the selected, surviving pre-onset angular tracks analyzed here (conditional on retrospective `caller_az` and post-onset track survival), the primary `97.5%` Bonferroni week-cluster intervals span **`[-0.54, +0.66]°/min`** (`Q1`) and **`[-0.01, +0.37]`** innovation units (`Q2`). These intervals cannot exclude individual whale movements, reactions among neighbors, or establish whether any whale heard the bout.
+
+## Review sensitivities & limits
+
+All frozen Commit 1 files and primary outputs (`tracks.csv`, `summary.json`, `results.txt`, `recount.txt`) are preserved unchanged. Standalone pure-stdlib verification: [audit_limits.py](../../experiments/kalman-slow-click-3d/audit_limits.py) → [audit_limits.txt](../../experiments/kalman-slow-click-3d/audit_limits.txt).
+
+### 1. What is disjoint & skipped-bout spacing (`build_manifest.py:100–106, 137–142`)
+- **Disjointness scope:** `build_manifest.py:137–142` enforces that each `CTRL` **core** `[tc − 60, tc + 60]` has `0` overlap with every bout's `[b0 − 5, b1 + 60]`. It does **not** make the full `125 s` fetched audio slices (`[t_anchor − 60, t_anchor + 65]`) disjoint: **`99` `BOUT`–`CTRL` slice pairs overlap** (e.g., `manifest.csv:320` and `:322` overlap by `37.72 s`).
+- **Skipped-bout bug:** `build_manifest.py:100–106` never updates `last_t` when a bout is skipped, leaving:
+  - **`2 / 493` bouts `< 90 s` from every preceding bout onset:** `manifest.csv:321` (`2022_AMAR511.20220812T180110Z_BOUT_01` at `275.19 s`, while `2022-bouts.csv:257` `228.55–302.75 s` is still running; contributes to `tracks.csv:199` on both `Q1` and `Q2`) and `manifest.csv:508` (`2022_AMAR511.20221017T062110Z_BOUT_01`, `316.78 s`, `49.21 s` after preceding onset; `0` tracks).
+  - **`35 / 493` bouts `< 90 s` of silence after the preceding bout end** (`8` active tracks on both `Q1` and `Q2`).
+
+| Subset (`4,000` ISO-week bootstrap resamples) | `Q1` `nB / nC` (wk) | `Q1` `Δv_el_kf` (`97.5%` CI, `p`) | `Q2` `nB / nC` (wk) | `Q2` `Z_pr30` (`97.5%` CI, `p`) |
+| --- | ---: | --- | ---: | --- |
+| Frozen baseline | `136 / 129` (`44`) | `+0.1114` (`[-0.5148, +0.6648]`, `0.6738`) | `133 / 126` (`43`) | `+0.1632` (`[-0.0170, +0.3730]`, `0.0455`) |
+| `1a`: `>= 90 s` from every preceding onset | `135 / 129` (`44`) | `+0.0947` (`[-0.5314, +0.6358]`, `0.7253`) | `132 / 126` (`43`) | `+0.1672` (`[-0.0166, +0.3787]`, `0.0440`) |
+| `1b`: `>= 90 s` silence after last end | `128 / 129` (`44`) | `-0.0055` (`[-0.6027, +0.5391]`, `0.9758`) | `125 / 126` (`43`) | `+0.1546` (`[-0.0244, +0.3575]`, `0.0540`) |
+| `1c`: `1b` + disjoint full `125 s` slices | `128 / 92` (`42`) | `+0.0849` (`[-0.5445, +0.6228]`, `0.7143`) | `125 / 90` (`41`) | `+0.1903` (`[-0.0322, +0.4368]`, `0.0510`) |
+
+All three spacing/disjointness recounts remain `NOT_HELD` on both `Q1` and `Q2` (with `Q2` `2024` remaining flat/negative across all subsets: `-0.0341`, `-0.0457`, `-0.0033`).
+
+### 2. Retrospective `caller_az` & track survival (`score.py:265`)
+- The forward filter is **conditional on retrospective `caller_az` direction and post-onset track survival** (not strictly causal in stream selection): `slow-listeners/slow.py:64` defines `caller_az` as the **whole-bout median**, **`394 / 493`** manifest bouts have their last slow-click mark beyond `t_anchor + 32 s`, and **`269 / 402`** controls precede their reference bout (`133 / 402` follow it). `test_known.py:43–55` holds that bearing fixed.
+- Timing subset where `caller_az` was already realized before `+32 s` / `tc` (`99` bouts `<= +32 s`, `133` controls after ref): `Q1` (`36 / 38`, `32` wk) = `+0.1086°/min` (`97.5%` CI `[-1.2536, +1.2360]`, `p = 0.8518`); `Q2` (`35 / 38`, `31` wk) = `+0.2007` (`97.5%` CI `[-0.1372, +0.5929]`, `p = 0.2234`; `2022: +0.3568`, `2024: -0.0725`).
+
+### 3. Equal-weighted paired-recording sensitivity (`51` recordings)
+- Restricting to the **`51` recordings contributing active tracks to both arms** and weighting each recording's within-recording difference (`mean(BOUT) − mean(CTRL)`) equally (`4,000` paired-recording bootstrap resamples):
+  - **`Q1` (`Δv_el_kf`):** **`+0.4641°/min`**, `97.5%` CI **`[-0.3899, +1.2783]`**, `p = 0.2249` (`2022`: `n=26`, `+0.7186`; `2024`: `n=25`, `+0.1994`).
+  - **`Q2` (`Z_pr30`):** **`+0.2152`**, `97.5%` CI **`[-0.0083, +0.4803]`**, `p = 0.0385` (`2022`: `n=26`, `+0.4074`; `2024`: `n=25`, `+0.0154`).
+- Neither sensitivity clears the pre-registered Bonferroni gate (`α = 0.025`), and the wider paired-recording `Q1` interval illustrates why pooled angular track summaries cannot exclude individual movements or sub-degree reactions.
 
 ## Limits & what would move this forward
 
 1. **No range or hearing confirmation:** As in `T-2038`, single-site seafloor landers measure angular bearing and elevation only — not whale range, 3D heading, or whether the neighbor heard the bout.
 2. **High silence/self-destruct rate (~59%):** Consistent with `2023` DEV, roughly half of causal pre-onset streams drop silent or hit a `> 20 s` gap within `55 s` of `t_anchor`, trimming `647` pre-onset streams to `265` active tracks.
-3. **One population & reused archive:** `2022` and `2024` Northeast Channel recordings are reused from `T-2038` (though `listeners.csv` and raw audio were untouched for `Q1`/`Q2` prior to `4d378c0ab3`). Resolving subtler (`< 0.5°/min`) vertical or prompt horizontal reactions requires **synchronized multi-tag or multi-array deployments** with known range, heading, and caller identity.
+3. **One population & reused archive:** `2022` and `2024` Northeast Channel recordings are reused from `T-2038` (though `listeners.csv` and raw audio were untouched for `Q1`/`Q2` prior to `4d378c0ab3`). Resolving subtler vertical or prompt horizontal reactions requires **synchronized multi-tag or multi-array deployments** with known range, heading, and caller identity.
 
 ## Verification
 
