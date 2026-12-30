@@ -145,9 +145,9 @@ def main():
     fits += int(compare_scores([case for case in nominal if case.analog is not None], analog=True))
     for shift in (-1000, 1000):
         fits += int(compare_scores(assess(data, groups, shift)[0]))
-    counts = Counter(case.group for case in nominal if case.label is not None)
-    if counts:
-        dominant = min(counts, key=lambda group: (-counts[group], group))
+    groups_with_labels = Counter(case.group for case in nominal if case.label is not None)
+    if groups_with_labels:
+        dominant = min(groups_with_labels, key=lambda group: (-groups_with_labels[group], group))
         fits += int(compare_scores([case for case in nominal if case.group != dominant]))
     cutoff(data, groups, nominal)
     print(f"independent recount: {len(nominal)} issued, {support(nominal)[0]} complete, "
