@@ -113,3 +113,11 @@ Test new trios with independently timed arrivals and continuous pressure.
 Before looking at outcomes, count how often the earlier arrival is
 shallower and actually changes the forecast. Measure prey layers and
 track B before either arrival.
+
+**Follow-up, 28 December 2026 · [#4316](https://github.com/DenisSergeevitch/whales2human/pull/4316).** [Actual travel](../../experiments/buzz-sides/README.md)
+toward two opposing depths separates a smaller prediction error from
+ending closer. Of the three wins over pooling, only one ended closer
+to the first depth. The other two passed it and finished farther from
+both. On ten opposing choices the first got five hits against three
+for pre-train travel. Both disagreements favored the deeper target.
+Moving b one second earlier and c one second either way tied the rules.

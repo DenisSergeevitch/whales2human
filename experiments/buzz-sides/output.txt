@@ -1,0 +1,71 @@
+clock 0 0 issued 30
+unique clicks, marks [('a', 35132, 121), ('b', 55756, 190), ('c', 30184, 159)]
+{'no earlier': 41, ('time', 'deeper'): 189, ('copy', 'shallower'): 57, ('history', 'deeper'): 38, ('history', 'shallower'): 55, ('time', 'shallower'): 401, ('layer', 'deeper'): 40, ('issued', 'deeper'): 21, ('issued', 'shallower'): 9, ('reused', 'shallower'): 25, ('reused', 'deeper'): 14, ('layer', 'shallower'): 27, ('copy', 'deeper'): 23}
+key order pre-bracket A/C/P/near/deep/now/H motion nearest closed-A closed-C
+b-c11-a17 deeper outside ACAAACC down A -7.2768 -38.5309
+c-b27-a20 deeper inside ACCCACA down C +3.5320 -3.5320
+b-a50-c46 shallower inside ACACCAC up C +2.1143 -2.1143
+a-c48-b58 shallower outside ACAACCA up A +3.2924 -3.2924
+c-b61-a53 deeper outside ACACACC up C -15.0705 +2.2839
+b-c86-a68 deeper inside ACCAAAC down A +3.1953 -3.1953
+b-c108-a81 deeper outside ACAAACC down A -18.9835 -35.6130
+a-c117-b81 deeper outside ACAAAAA up C -63.4252 +63.4252
+b-a95-c141 deeper outside ACACACC down A +24.3718 -24.3718
+b-c147-a97 deeper inside ACACACC up C -30.9900 +30.9900
+screens {'score': 10, 'outside': 19, 'missing': 1, 'missing-any': 1} parent wins {'b-c11-a17': 'score', 'b-c108-a81': 'score', 'b-a95-c141': 'score'}
+base 10 A 5/10 -9.924 C 3/10 -1.395 P 3/10 -11.269 near 4/10 -7.994 deep 3/10 -11.005 now 4/10 -13.018 H 4/10 -12.715
+order=deeper 8 A 3/8 -13.081 C 3/8 -1.068 P 1/8 -14.763 near 3/8 -10.140 deep 3/8 -13.081 now 3/8 -16.125 H 3/8 -16.041
+order=shallower 2 A 2/2 +2.703 C 0/2 -2.703 P 2/2 +2.703 near 1/2 +0.589 deep 0/2 -2.703 now 1/2 -0.589 H 1/2 +0.589
+own=False 3 A 1/3 -19.346 C 1/3 +1.147 P 1/3 -19.346 near 0/3 -35.593 deep 1/3 -19.346 now 0/3 -41.137 H 0/3 -41.137
+own=True 7 A 4/7 -5.886 C 2/7 -2.484 P 2/7 -7.808 near 4/7 +3.834 deep 2/7 -7.431 now 4/7 -0.967 H 4/7 -0.535
+conflict=False 8 A 3/8 -13.246 C 3/8 -0.903 P 3/8 -13.246 near 3/8 -9.951 deep 1/8 -14.598 now 3/8 -16.231 H 3/8 -15.936
+conflict=True 2 A 2/2 +3.364 C 0/2 -3.364 P 0/2 -3.364 near 1/2 -0.168 deep 2/2 +3.364 now 1/2 -0.168 H 1/2 +0.168
+inside=False 6 A 2/6 -12.849 C 2/6 -6.016 P 2/6 -12.849 near 2/6 -18.080 deep 1/6 -13.946 now 1/6 -27.158 H 2/6 -26.061
+inside=True 4 A 3/4 -5.537 C 1/4 +5.537 P 1/4 -8.901 near 2/4 +7.135 deep 2/4 -6.594 now 3/4 +8.192 H 2/4 +7.303
+switch=False 3 A 2/3 -19.260 C 1/3 +19.260 P 1/3 -21.614 near 0/3 -23.024 deep 1/3 -20.669 now 1/3 -21.614 H 1/3 -20.669
+switch=True 7 A 3/7 -5.923 C 2/7 -10.247 P 2/7 -6.836 near 4/7 -1.553 deep 2/7 -6.864 now 3/7 -9.334 H 3/7 -9.306
+omit-hour=1 8 A 4/8 -11.937 C 3/8 +3.514 P 3/8 -12.736 near 4/8 -8.642 deep 2/8 -13.289 now 4/8 -11.015 H 3/8 -11.519
+omit-hour=2 7 A 3/7 -12.797 C 2/7 -1.547 P 1/7 -14.719 near 2/7 -11.915 deep 3/7 -12.797 now 2/7 -18.755 H 2/7 -18.659
+omit-hour=3 9 A 4/9 -11.382 C 3/9 -1.195 P 3/9 -12.167 near 3/9 -9.237 deep 2/9 -12.583 now 3/9 -14.820 H 4/9 -13.773
+omit-hour=4 8 A 5/8 -2.104 C 2/8 -5.220 P 3/8 -3.786 near 4/8 +0.308 deep 3/8 -3.456 now 4/8 -3.893 H 4/8 -3.514
+omit-hour=5 8 A 4/8 -11.578 C 2/8 -2.571 P 2/8 -13.260 near 3/8 -10.820 deep 2/8 -12.929 now 3/8 -17.100 H 3/8 -16.721
+a 2 A 1/2 -30.066 C 1/2 +30.066 P 1/2 -30.066 near 1/2 -30.066 deep 0/2 -33.359 now 0/2 -33.359 H 1/2 -30.066
+omit-a 8 A 4/8 -4.888 C 2/8 -9.260 P 2/8 -6.570 near 3/8 -2.476 deep 3/8 -5.417 now 4/8 -7.933 H 3/8 -8.377
+b 6 A 3/6 -4.595 C 1/6 -12.139 P 2/6 -5.660 near 2/6 -3.094 deep 2/6 -5.300 now 3/6 -10.369 H 1/6 -12.139
+omit-b 4 A 2/4 -17.918 C 2/4 +14.721 P 1/4 -19.684 near 2/4 -15.345 deep 1/4 -19.564 now 1/4 -16.991 H 3/4 -13.579
+c 2 A 1/2 -5.769 C 1/2 -0.624 P 0/2 -9.301 near 1/2 -0.624 deep 1/2 -5.769 now 1/2 -0.624 H 2/2 +2.908
+omit-c 8 A 4/8 -10.963 C 2/8 -1.588 P 3/8 -11.762 near 3/8 -9.837 deep 2/8 -12.314 now 3/8 -16.117 H 2/8 -16.621
+b-c11-a17 deeper outside ACAAACC down A -7.2768 -38.5309
+c-b27-a20 deeper inside ACCCACA down C +3.5320 -3.5320
+b-a50-c46 shallower inside ACACCAC up C +2.1143 -2.1143
+c-b61-a53 deeper outside ACACACC up C -15.0705 +2.2839
+b-c108-a81 deeper outside ACAAACC down A -20.6511 -33.9455
+a-c117-b81 deeper outside ACAAAAA up C -63.4252 +63.4252
+b-a95-c141 deeper outside ACACACC down A +24.3718 -24.3718
+b-c147-a97 deeper inside ACACACC up C -30.9900 +30.9900
+screens {'score': 8, 'outside': 18, 'history': 3, 'missing': 1, 'missing-any': 1}  {}
+clean 8 A 3/8 -13.424 C 3/8 -0.724 P 2/8 -14.307 near 2/8 -11.012 deep 2/8 -13.953 now 3/8 -16.052 H 3/8 -15.698
+clock -1 -1 issued 31
+screens {'score': 12, 'outside': 18, 'missing': 1, 'missing-any': 1} parent wins {'b-c11-a17': 'score', 'b-c108-a81': 'score', 'b-a95-c141': 'score'}
+stress 12 A 4/12 -15.400 C 5/12 +3.994 P 4/12 -5.570 near 5/12 -11.470 deep 4/12 -4.283 now 5/12 -7.117 H 4/12 -7.568
+lost ['c-b27-a20'] new ['a-b80-c114', 'b-a71-c94', 'c-a71-b73'] changed []
+clock -1 1 issued 29
+screens {'pre': 1, 'outside': 18, 'score': 9, 'missing': 1, 'missing-any': 1} parent wins {'b-c11-a17': 'pre', 'b-c108-a81': 'score', 'b-a95-c141': 'score'}
+stress 9 A 4/9 -16.669 C 4/9 +9.269 P 4/9 -4.510 near 4/9 -14.221 deep 3/9 -4.839 now 5/9 -3.502 H 4/9 -4.091
+lost ['b-c11-a17', 'c-b27-a20'] new ['a-b80-c114'] changed []
+clock 1 -1 issued 30
+screens {'score': 12, 'outside': 18} parent wins {'b-c11-a17': 'score', 'b-c108-a81': 'score', 'b-a95-c141': 'score'}
+stress 12 A 5/12 -10.323 C 4/12 -0.819 P 3/12 -10.681 near 5/12 -6.086 deep 4/12 -9.163 now 4/12 -12.203 H 4/12 -12.157
+lost [] new ['b-a71-c94', 'c-a71-b73'] changed []
+clock 1 1 issued 29
+screens {'score': 10, 'outside': 19} parent wins {'b-c11-a17': 'score', 'b-c108-a81': 'score', 'b-a95-c141': 'score'}
+stress 10 A 5/10 -9.684 C 3/10 -1.412 P 3/10 -11.283 near 4/10 -7.732 deep 3/10 -10.803 now 4/10 -13.162 H 4/10 -12.534
+lost [] new [] changed []
+clock 0 -20 issued 39
+screens {'outside': 24, 'score': 15, 'missing-any': 2} parent wins {'c-b56-a44': 'outside', 'b-c94-a69': 'score', 'b-c121-a85': 'score'}
+stress 15 A 7/15 -6.949 C 5/15 -2.035 P 6/15 -3.032 near 8/15 +1.566 deep 5/15 -8.576 now 8/15 -1.748 H 6/15 -2.485
+lost ['a-c117-b81', 'b-c108-a81', 'b-c11-a17'] new ['a-b62-c49', 'a-b90-c133', 'b-c110-a82', 'b-c121-a85', 'b-c94-a69', 'c-a52-b58', 'c-a71-b73', 'c-a93-b90'] changed ['a-c48-b58', 'b-a95-c141', 'c-b27-a20', 'c-b61-a53']
+clock 0 20 issued 38
+screens {'score': 17, 'outside': 21} parent wins {'b-c11-a17': 'score', 'a-b26-c12': 'outside', 'b-c92-a69': 'score', 'c-a71-b74': 'score', 'b-c108-a81': 'score', 'a-b77-c110': 'outside', 'b-c120-a85': 'score', 'c-a93-b90': 'score'}
+stress 17 A 5/17 -9.174 C 8/17 +1.971 P 7/17 -3.630 near 5/17 -10.731 deep 5/17 -1.951 now 6/17 -5.380 H 7/17 -3.861
+lost ['b-a95-c141', 'b-c86-a68', 'c-b27-a20'] new ['b-c120-a85', 'b-c121-a86', 'b-c92-a69', 'c-a20-b28', 'c-a45-b57', 'c-a52-b58', 'c-a71-b74', 'c-a93-b90', 'c-b56-a44', 'c-b82-a84'] changed ['b-c108-a81', 'b-c147-a97', 'c-b61-a53']

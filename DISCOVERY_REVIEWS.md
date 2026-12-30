@@ -7369,6 +7369,8 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-27 · @ormeilu · [#3696](https://github.com/DenisSergeevitch/whales2human/pull/3696) · No discovery changed. [Two recent buzzes](theories/current/buzz-priority.md) on the same Mediterranean trio gave only three different forecasts when the first mark was shallower. All three lost to averaging. One reused encounter without measured arrivals leaves the listener stage unchanged.
 
+2026-12-28 · @ormeilu · [#4316](https://github.com/DenisSergeevitch/whales2human/pull/4316) · No discovery changed. [Two of three forecast wins](experiments/buzz-sides/README.md#why-the-three-error-wins-differ) ended farther from both targets. One reused trio without measured arrivals leaves priority and the listener stage open.
+
 2026-12-26 · @ivan-magda · [#3149](https://github.com/DenisSergeevitch/whales2human/pull/3149) · No discovery changed. The [T-3149 audit](experiments/shared-gap-accounting/README.md) traces most of T-2679's small gain to forecasts where deleting shared marks changes both gap measurements. A [refit counting newly starting gaps](experiments/shared-gap-accounting/starts.txt) on the same eight dates leaves the listener prediction unsupported and the progress bar unchanged.
 
 2026-12-26 · @ivan-magda · [#3153](https://github.com/DenisSergeevitch/whales2human/pull/3153) · No discovery changed. [T-2930 · Earlier pace in the average](theories/failed/pace-time-direction.md) rules out one explanation of a timing control on reused tracks. The [earlier pace finding](discoveries/own-pace.md) and the retired forecast stand. No progress check changed.
