@@ -8743,3 +8743,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-29 · @ivan-magda · [#5063](https://github.com/DenisSergeevitch/whales2human/pull/5063) · No discovery changed. The [repeat buzz forecast](theories/current/repeat-eligibility.md) improved equal-pair loss on four reused encounters but depended on one alignment. No verified reception or new progress check.
 
+2026-12-30 · @SeiOkami with Codex · [#5181](https://github.com/DenisSergeevitch/whales2human/pull/5181) · No discovery changed. [T-2862 · Terminal search and restart after surfacing](experiments/recheck-terminal-search-across-surface/README.md) had zero eligible forecasts against 30 complete required. All six pressure-qualified stays already had regular clicking marked while shallow. Translation progress unchanged.
