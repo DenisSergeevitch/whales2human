@@ -1,0 +1,14 @@
+note: not the page68.svg of T-2139, another version of the file or of poppler
+own: 30 calls on 4 days {'pm10_211': 7, 'pm10_222': 13, 'pm10_226': 5, 'pm10_228': 5}
+  the call makes a whale leave in   0% of the cases: more by +0.006 (spread 0.078, by lot 0.057) | "more" in  10%, "less" in   8% | the limits hold the truth in  80%
+       with every minute alike: more by +0.049, "more" in  20%, "less" in   1% | both ways, as rule 8 asks: "more" in  10%, "less" in   1%
+       the same stand-ins, no call among them, against the moments 15 to 54 min away: more by +0.622, "more" in 100%
+  the call makes a whale leave in  25% of the cases: more by +0.054 (spread 0.070, by lot 0.057) | "more" in  28%, "less" in   2% | the limits hold the truth in  79%
+       with every minute alike: more by +0.096, "more" in  43%, "less" in   0% | both ways, as rule 8 asks: "more" in  28%, "less" in   0%
+  the call makes a whale leave in  50% of the cases: more by +0.111 (spread 0.056, by lot 0.057) | "more" in  59%, "less" in   0% | the limits hold the truth in  78%
+       with every minute alike: more by +0.153, "more" in  76%, "less" in   0% | both ways, as rule 8 asks: "more" in  59%, "less" in   0%
+  the call makes a whale leave in 100% of the cases: more by +0.212 (spread 0.018, by lot 0.057) | "more" in 100%, "less" in   0% | the limits hold the truth in  88%
+       with every minute alike: more by +0.253, "more" in 100%, "less" in   0% | both ways, as rule 8 asks: "more" in 100%, "less" in   0%
+  the same without any effect, the stand-ins picked by the minute: more by -0.023 (spread 0.087, by lot 0.056) | "more" in   6%, "less" in  13% | the limits hold the truth in  78%
+       with every minute alike: more by +0.020, "more" in  12%, "less" in   5% | both ways, as rule 8 asks: "more" in   6%, "less" in   5%
+other: 0 calls on 0 days {}

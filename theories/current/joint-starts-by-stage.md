@@ -70,6 +70,8 @@ Two tags on two whales that call to each other, with depth on both: are the near
 
 Data: Assayag, Gero, Paradise and Diamant, [S19A](../../SOURCES.md#s19a-retagged-deployment); Sharma et al., [S01](../../SOURCES.md#s01-dominica-dialogues); depth and posture by Jacobs et al., [S06](../../SOURCES.md#s06-depth-and-posture). Field recordings by the Dominica Sperm Whale Project. Stages of the dive: @yesetsissenov, [#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632). Count and planted whales: @NikitaZhidkov, [#2357](https://github.com/DenisSergeevitch/whales2human/pull/2357).
 
+<a id="follow-up-hold-each-seconds-coda-counts"></a>
+
 ## Follow-up: hold each second's coda counts fixed
 
 2026-12-25 · @SeiOkami with OpenAI Codex · [#3082](https://github.com/DenisSergeevitch/whales2human/pull/3082) · [Frozen plan](../../experiments/recheck-joint-start-stage-local-density/plan.md) · [Replay](../../experiments/README.md#stage-contrast-at-fixed-local-coda-counts)

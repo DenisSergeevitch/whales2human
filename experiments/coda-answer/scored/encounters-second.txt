@@ -1,0 +1,4 @@
+silent: 18,245 lines, cases differ in 0, largest difference of a sum 0.0e+00
+pace: 15,192 lines, cases differ in 0, largest difference of a sum 8.9e-16
+head: 17,831 lines, cases differ in 0, largest difference of a sum 0.0e+00
+course: 16,982 lines, cases differ in 0, largest difference of a sum 3.8e-12

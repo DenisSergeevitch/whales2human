@@ -1,0 +1,12 @@
+sw19_241a 3 77 27
+strict wins at cuts / inside cells 0 0
+0.1 rival minus buzz (m) -0.200414 +0.119127 +0.430429 -0.347458 -0.057500 +0.278398
+exact regions and six contrasts per encounter agree
+sw19_244a 2 49 6
+strict wins at cuts / inside cells 0 0
+0.1 rival minus buzz (m) -0.152671 -0.256493 -0.323118 -0.994547 -0.033457 -0.601905
+exact regions and six contrasts per encounter agree
+both
+strict wins at cuts / inside cells 0 0
+0.1 rival minus buzz (m) -0.200414 +0.119127 +0.430429 -0.347458 -0.057500 +0.278398 -0.152671 -0.256493 -0.323118 -0.994547 -0.033457 -0.601905
+exact regions and six contrasts per encounter agree

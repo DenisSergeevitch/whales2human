@@ -32,3 +32,11 @@ produced that mark. If calibration remains uncertain, measure
 the full confusion table and check for dependence on the preceding
 role. Disagreement among reviewers and unresolved sources need
 their own controls. No part of this procedure assigns a recipient.
+
+In the [finite-budget follow-up](../../experiments/three-role-cell-audit/README.md),
+the tied true-role-2 and true-role-0 cells require 466 and 2,026
+independent adjudications to distinguish the specified alternatives
+at 5% average error. With independent symmetric 1% verdict error,
+those budgets become 5,577 and 6,676. Before using either cell in
+the field, estimate directional error and unresolved rates with
+blinded repeat reviews. [#4657](https://github.com/DenisSergeevitch/whales2human/pull/4657)

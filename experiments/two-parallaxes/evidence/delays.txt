@@ -1,0 +1,18 @@
+Conditional on fastest-path geometry. All times in ms. Delta = delay A minus delay B.
+case 9 P=705 Q=384 gP=43/4 gQ=227 Wmin=438213/4000 m
+  strict: delta705 < 184463/5800 and delta384 > -194
+  Original adverse corner (A,B) at P=(25,0), Q=(0,25)
+  delta705=25 delta384=-25 AB=21.711394 BA=181.700680 both>15=True
+  Hypothetical equal delays at P=(40,40), Q=(60,60)
+  delta705=0 delta384=0 AB=46.371258 BA=206.360544 both>15=True
+  Hypothetical unequal delays at P=(40,0), Q=(60,60)
+  delta705=40 delta384=0 AB=6.915476 BA=206.360544 both>15=False
+case 18 P=384 Q=705 gP=73/8 gQ=3157/16 Wmin=26431/250 m
+  strict: delta384 < 178571/5800 and delta705 > -2629/16
+  Original adverse corner (A,B) at P=(25,0), Q=(0,25)
+  delta384=25 delta705=-25 AB=20.709353 BA=152.417091 both>15=True
+  Hypothetical equal delays at P=(40,40), Q=(60,60)
+  delta384=0 delta705=0 AB=45.369217 BA=177.076955 both>15=True
+  Hypothetical unequal delays at P=(40,0), Q=(60,60)
+  delta384=40 delta705=0 AB=5.913435 BA=177.076955 both>15=False
+Scores rounded down. Equality or a failed inequality leaves this test inconclusive.

@@ -1,0 +1,3 @@
+other whales' calls that repeat a wearer call, left out: 23 | usable wearer calls 1288 diving 506
+4 s after                     -0.023 (-0.093 to +0.052), 12 whales, 5 above 0, without each whale -0.048 to -0.007
+10 s after minus 10 s before  +0.173 (+0.005 to +0.391), 12 whales, 8 above 0, without each whale +0.129 to +0.231

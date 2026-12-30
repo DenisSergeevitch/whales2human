@@ -1,0 +1,1 @@
+All submitted scores agree with direct convolution and full-grid search within 1e-10.

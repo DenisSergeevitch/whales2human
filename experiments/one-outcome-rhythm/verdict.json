@@ -1,0 +1,80 @@
+{
+  "passive": [
+    {
+      "predictive": false,
+      "finding": "insufficient",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": false,
+      "finding": "insufficient",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": false,
+      "finding": "insufficient",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    },
+    {
+      "predictive": true,
+      "finding": "prediction_only",
+      "rival": "common_cause_compatible",
+      "cause": "unresolved"
+    }
+  ],
+  "gates": [
+    {
+      "stress": 0,
+      "passed": true,
+      "min_correct": 2000,
+      "max_null": 20,
+      "largest_union_bound": 0.01746738399428128
+    },
+    {
+      "stress": 1,
+      "passed": true,
+      "min_correct": 2000,
+      "max_null": 20,
+      "largest_union_bound": 0.01746738399428128
+    }
+  ]
+}

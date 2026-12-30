@@ -1,0 +1,124 @@
+1 FIND, version 3 (old) against the mended version 4 (new)
+  103 recordings, 61 weeks of a recorder
+   half-minutes with a confirmed line: old 874, new 1311; the same at a delay 73 ms later: old 88, new 62; more, less those: +58.9 (+18.6 to +135.7) of 100
+   lines confirmed: old 953 of 2680 = 35.6 (22.8 to 49.9), new 2130 of 5294 = 40.2 (25.8 to 56.2), difference +4.7 (-13.1 to +22.6)
+   all sounds shaken by up to 40 ms (the mended one): old 179 of 2680, new 83 of 5294 = 1.6 (0.8 to 2.9)
+   recordings with a confirmed line: old 61, new 80
+   the new one made as reliable as the old one (limit -1.80): half-minutes with a confirmed line old 874, new 1311, more: +50.0 (+7.9 to +101.8) of 100
+ version 3 (old) against version 4 as it was (new), no vote
+  103 recordings, 61 weeks of a recorder
+   half-minutes with a confirmed line: old 874, new 961; the same at a delay 73 ms later: old 88, new 139; more, less those: +4.6 (-32.3 to +64.5) of 100
+   lines confirmed: old 953 of 2680 = 35.6 (22.8 to 49.9), new 1519 of 9846 = 15.4 (9.1 to 25.3), difference -20.1 (-33.5 to -7.7)
+   all sounds shaken by up to 40 ms (version 4: 20 ms): old 524 of 2680, new 286 of 9846 = 2.9 (1.5 to 5.4)
+   recordings with a confirmed line: old 61, new 74
+   the new one made as reliable as the old one (limit 5.23): half-minutes with a confirmed line old 874, new 326, more: -62.7 (-89.7 to +16.7) of 100
+ the quiet recordings: old against the mended one, no vote
+  40 recordings, 33 weeks of a recorder
+   half-minutes with a confirmed line: old 0, new 0; the same at a delay 73 ms later: old 0, new 0; more, less those: -100.0 (-100.0 to -100.0) of 100
+   lines confirmed: old 0 of 0 = 0.0 (0.0 to 0.0), new 0 of 11 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0)
+   all sounds shaken by up to 40 ms (the mended one): old 0 of 0, new 0 of 11 = 0.0 (0.0 to 0.0)
+   recordings with a confirmed line: old 0, new 0
+   too few old lines for a look at the same reliability
+ old against the mended one, a beat may be confirmed, too, no vote
+  103 recordings, 61 weeks of a recorder
+   half-minutes with a confirmed line: old 1864, new 1353; the same at a delay 73 ms later: old 145, new 103; more, less those: -27.3 (-45.9 to -4.0) of 100
+   lines confirmed: old 2371 of 2680 = 88.5 (81.2 to 93.6), new 2364 of 5294 = 44.7 (28.6 to 60.8), difference -43.8 (-59.6 to -28.9)
+   all sounds shaken by up to 40 ms (the mended one): old 179 of 2680, new 83 of 5294 = 1.6 (0.8 to 2.9)
+   recordings with a confirmed line: old 75, new 82
+   the new one made as reliable as the old one (limit 4.87): half-minutes with a confirmed line old 1864, new 567, more: -69.6 (-88.0 to -49.9) of 100
+ SOCAL A2, old against the mended one
+  27 recordings, 16 weeks of a recorder
+   half-minutes with a confirmed line: old 79, new 241; the same at a delay 73 ms later: old 56, new 15; more, less those: +882.6 (+120.8 to +28802499999900.0) of 100
+   lines confirmed: old 85 of 839 = 10.1 (6.1 to 17.6), new 535 of 2454 = 21.8 (6.7 to 47.7), difference +11.7 (-5.8 to +37.5)
+   all sounds shaken by up to 40 ms (the mended one): old 7 of 839, new 1 of 2454 = 0.0 (0.0 to 0.2)
+   recordings with a confirmed line: old 11, new 18
+   the new one made as reliable as the old one (limit -1.80): half-minutes with a confirmed line old 79, new 241, more: +205.1 (+55.0 to +536.6) of 100
+ SOCAL C, old against the mended one
+  7 recordings, 6 weeks of a recorder
+   half-minutes with a confirmed line: old 79, new 89; the same at a delay 73 ms later: old 3, new 5; more, less those: +10.5 (-9.9 to +1399999999900.0) of 100
+   lines confirmed: old 92 of 208 = 44.2 (0.0 to 61.7), new 138 of 255 = 54.1 (26.5 to 66.3), difference +9.9 (-7.1 to +55.8)
+   all sounds shaken by up to 40 ms (the mended one): old 21 of 208, new 5 of 255 = 2.0 (0.0 to 2.4)
+   recordings with a confirmed line: old 3, new 6
+   the new one made as reliable as the old one (limit -1.80): half-minutes with a confirmed line old 79, new 89, more: +12.7 (-9.5 to +1399999999900.0) of 100
+ SOCAL D, old against the mended one
+  1 recordings, 1 weeks of a recorder
+   half-minutes with a confirmed line: old 33, new 30; the same at a delay 73 ms later: old 0, new 0; more, less those: -9.1 (-9.1 to -9.1) of 100
+   lines confirmed: old 33 of 78 = 42.3 (42.3 to 42.3), new 37 of 110 = 33.6 (33.6 to 33.6), difference -8.7 (-8.7 to -8.7)
+   all sounds shaken by up to 40 ms (the mended one): old 0 of 78, new 0 of 110 = 0.0 (0.0 to 0.0)
+   recordings with a confirmed line: old 1, new 1
+   the new one made as reliable as the old one (limit 0.07): half-minutes with a confirmed line old 33, new 27, more: -18.2 (-18.2 to -18.2) of 100
+ SOCAL E, old against the mended one
+  40 recordings, 18 weeks of a recorder
+   half-minutes with a confirmed line: old 417, new 699; the same at a delay 73 ms later: old 3, new 24; more, less those: +63.0 (+18.2 to +139.2) of 100
+   lines confirmed: old 424 of 661 = 64.1 (38.2 to 86.4), new 984 of 1585 = 62.1 (53.9 to 67.7), difference -2.1 (-22.0 to +19.2)
+   all sounds shaken by up to 40 ms (the mended one): old 51 of 661, new 33 of 1585 = 2.1 (1.0 to 3.4)
+   recordings with a confirmed line: old 25, new 34
+   the new one made as reliable as the old one (limit -1.32): half-minutes with a confirmed line old 417, new 676, more: +62.1 (+0.2 to +144.5) of 100
+ SOCAL G2, old against the mended one
+  5 recordings, 3 weeks of a recorder
+   half-minutes with a confirmed line: old 49, new 60; the same at a delay 73 ms later: old 2, new 2; more, less those: +23.4 (-100.0 to +51.4) of 100
+   lines confirmed: old 50 of 99 = 50.5 (20.0 to 100.0), new 124 of 148 = 83.8 (0.0 to 90.0), difference +33.3 (-20.0 to +67.6)
+   all sounds shaken by up to 40 ms (the mended one): old 12 of 99, new 15 of 148 = 10.1 (0.0 to 10.9)
+   recordings with a confirmed line: old 5, new 2
+   the new one made as reliable as the old one (limit -1.78): half-minutes with a confirmed line old 49, new 60, more: +22.4 (-100.0 to +45.9) of 100
+ SOCAL H, old against the mended one
+  10 recordings, 8 weeks of a recorder
+   half-minutes with a confirmed line: old 65, new 64; the same at a delay 73 ms later: old 4, new 5; more, less those: -3.3 (-53.2 to +940.0) of 100
+   lines confirmed: old 74 of 266 = 27.8 (1.6 to 59.2), new 84 of 187 = 44.9 (36.7 to 57.1), difference +17.1 (-15.2 to +52.8)
+   all sounds shaken by up to 40 ms (the mended one): old 7 of 266, new 15 of 187 = 8.0 (1.9 to 26.9)
+   recordings with a confirmed line: old 6, new 8
+   the new one made as reliable as the old one (limit -1.80): half-minutes with a confirmed line old 65, new 64, more: -1.5 (-64.0 to +900.0) of 100
+ SOCAL M, old against the mended one
+  3 recordings, 2 weeks of a recorder
+   half-minutes with a confirmed line: old 136, new 62; the same at a delay 73 ms later: old 3, new 0; more, less those: -53.4 (-75.0 to -30.8) of 100
+   lines confirmed: old 179 of 188 = 95.2 (93.1 to 97.7), new 104 of 136 = 76.5 (71.8 to 84.3), difference -18.7 (-25.9 to -8.8)
+   all sounds shaken by up to 40 ms (the mended one): old 63 of 188, new 8 of 136 = 5.9 (2.0 to 8.2)
+   recordings with a confirmed line: old 3, new 3
+   the new one made as reliable as the old one (limit 5.02): half-minutes with a confirmed line old 136, new 26, more: -80.9 (-80.9 to -77.5) of 100
+ SOCAL N, old against the mended one
+  10 recordings, 7 weeks of a recorder
+   half-minutes with a confirmed line: old 16, new 66; the same at a delay 73 ms later: old 17, new 11; more, less those: +5499999999900.0 (+164.3 to +7299999999900.0) of 100
+   lines confirmed: old 16 of 341 = 4.7 (3.5 to 7.3), new 124 of 419 = 29.6 (25.2 to 52.5), difference +24.9 (+21.1 to +46.0)
+   all sounds shaken by up to 40 ms (the mended one): old 18 of 341, new 6 of 419 = 1.4 (0.0 to 12.5)
+   recordings with a confirmed line: old 7, new 8
+   the new one made as reliable as the old one (limit -1.80): half-minutes with a confirmed line old 16, new 66, more: +312.5 (+160.0 to +541.7) of 100
+
+2 TAKE OUT, version 3 (old) against the mended version 4 (new)
+  82 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of   7719: old 31.4 (20.5 to 42.5), new 43.4 (28.6 to 57.4), difference +12.0 (+4.3 to +20.4)
+   gone 40 ms later, 18 dB or more                of    893: old 0.8 (0.2 to 1.6), new 0.8 (0.2 to 1.8), difference +0.0 (-0.7 to +1.0)
+   gone at a line not confirmed, 18 dB or more    of  19531: old 19.2 (12.5 to 24.4), new 13.2 (9.1 to 16.4), difference -6.1 (-9.5 to -1.9)
+   lost at no line, 18 dB or more                 of  54154: old 0.7 (0.2 to 1.2), new 0.7 (0.4 to 1.1), difference +0.0 (-0.2 to +0.4)
+   all sounds of 10 to 18 dB                      of 298610: old 12.7 (9.2 to 16.6), new 9.0 (6.4 to 11.9), difference -3.8 (-6.2 to -1.4)
+   strange loud clicks laid in the places of echoes, lost of   1492: old 1.3 (0.6 to 2.1), new 2.1 (1.2 to 3.0), difference +0.8 (-0.1 to +1.7)
+   strange faint clicks laid in the places of echoes, lost of   1251: old 22.5 (18.6 to 26.8), new 15.2 (12.7 to 18.1), difference -7.4 (-11.1 to -3.6)
+   strange loud clicks laid anywhere, lost        of   1603: old 0.1 (0.0 to 0.3), new 0.1 (0.0 to 0.3), difference +0.0 (-0.2 to +0.2)
+   strange faint clicks laid anywhere, lost       of   1541: old 3.7 (2.2 to 5.7), new 2.3 (1.3 to 3.5), difference -1.4 (-2.8 to -0.4)
+   more gone at a confirmed line, less what is more gone 40 ms later: +12.0 (+4.4 to +20.4)
+ version 3 (old) against version 4 as it was (new), no vote
+  86 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of   9686: old 28.8 (18.3 to 41.8), new 37.9 (26.7 to 52.0), difference +9.1 (+3.3 to +16.4)
+   gone 40 ms later, 18 dB or more                of    816: old 0.9 (0.0 to 2.3), new 1.1 (0.1 to 2.9), difference +0.2 (+0.0 to +0.8)
+   gone at a line not confirmed, 18 dB or more    of  23552: old 12.7 (6.7 to 18.9), new 11.2 (7.0 to 14.9), difference -1.5 (-5.6 to +2.6)
+   lost at no line, 18 dB or more                 of  50609: old 0.6 (0.2 to 1.0), new 0.6 (0.4 to 1.0), difference +0.1 (-0.2 to +0.3)
+   all sounds of 10 to 18 dB                      of 297090: old 11.1 (8.0 to 14.6), new 9.5 (6.7 to 12.5), difference -1.6 (-4.7 to +1.3)
+   strange loud clicks laid in the places of echoes, lost of   1545: old 0.8 (0.3 to 1.3), new 1.4 (0.8 to 2.2), difference +0.6 (+0.2 to +1.1)
+   strange faint clicks laid in the places of echoes, lost of   1297: old 21.7 (16.3 to 27.7), new 17.2 (13.9 to 20.8), difference -4.5 (-9.6 to +0.5)
+   strange loud clicks laid anywhere, lost        of   1691: old 0.2 (0.0 to 0.4), new 0.2 (0.0 to 0.5), difference +0.0 (-0.2 to +0.2)
+   strange faint clicks laid anywhere, lost       of   1580: old 2.7 (1.5 to 4.4), new 1.5 (0.8 to 2.3), difference -1.2 (-2.4 to -0.3)
+   more gone at a confirmed line, less what is more gone 40 ms later: +8.8 (+2.9 to +16.3)
+
+3 DISTANCE, no vote: nothing here can judge it
+   old: 953 confirmed lines, distance 3.1 km in the middle, 80 of 100 between 1.6 and 5.2 km; 51 of 100 over 3 km
+   new: 2130 confirmed lines, distance 3.5 km in the middle, 80 of 100 between 1.7 and 6.1 km; 61 of 100 over 3 km
+
+4 WAVES, the tail of the echo against the steepness of the waves (ERA5), days of one recorder against each other
+   all lines, old: 40 days of 10 recorders; steepness +0.28, chance 0.06490; height +0.22, chance 0.11755; wind +0.06
+   all lines, new: 34 days of 10 recorders; steepness +0.33, chance 0.05123; height +0.60, chance 0.00128; wind +0.27
+   confirmed lines only, old: 17 days of 7 recorders; steepness +0.65, chance 0.02150; height +0.31, chance 0.17418; wind +0.44
+   confirmed lines only, new: 25 days of 9 recorders; steepness +0.25, chance 0.16862; height +0.66, chance 0.00283; wind +0.19
+
+VERDICTS
+1 find: no
+2 take out: yes
+4 waves: no

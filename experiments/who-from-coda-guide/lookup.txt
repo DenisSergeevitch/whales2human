@@ -1,0 +1,20 @@
+theories/current/who-from-coda-summary.md
+  83 numbers on 20 lines with a linked file: 81 found, 2 found rounded, 0 not found
+  not looked up: 3 years or days of a date, 8 numbers on lines without a linked file
+  40 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 1 lead to a file with more than 1000 different numbers, which is not used
+  line 3: 80% has no linked file on its line
+  line 3: 50% has no linked file on its line
+  line 3: 51% has no linked file on its line
+  line 3: 45% has no linked file on its line
+  line 3: 14% has no linked file on its line
+  line 5: 26 has no linked file on its line
+  line 11: 4 has no linked file on its line
+  line 11: 7 has no linked file on its line
+  line 22: +.16 found only as a longer number that rounds to it
+  line 22: -.11 found only as a longer number that rounds to it
+
+What a found number is worth
+  numbers of one or two digits: on a file linked on another line of the guide 481 of 1371 (35%); still found with the last digit raised by one 26 of 47 (55%)
+  numbers of three digits or more: on a file linked on another line of the guide 36 of 1065 (3%); still found with the last digit raised by one 2 of 36 (6%)
+
+1 pages, 0 numbers or links to look at by hand.

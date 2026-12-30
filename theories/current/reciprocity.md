@@ -9,6 +9,8 @@ just five observations reversed the difference. Direct copying of
 rhythm changes failed its prediction. A time-mirrored change was
 inconclusive. A later test of exchanging rhythms also failed.
 
+**One mark for two whales** · note of 29 December 2026 by @egbred with Claude Code, [#5019](https://github.com/DenisSergeevitch/whales2human/pull/5019). S01 gives some marks to two whales at once, mostly for two clicks that came close together ([list and scenarios](../../experiments/shared-click/README.md)). Without those codas direct copying goes from failed to inconclusive and the mirrored change from inconclusive to failed. The main question stays inconclusive, except in 3 of 20 draws with two clicks a little apart.
+
 [Original plan](../../experiments/reciprocity-plan.md) ·
 [Analysis](../../experiments/reciprocity.py) ·
 [Follow-up plan](../../experiments/exchange-plan.md) ·

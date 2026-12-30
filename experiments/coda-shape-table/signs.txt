@@ -1,0 +1,74 @@
+Duration against each measure, at one number of clicks. Sets above 0 / sets, then the mean, smallest and largest over the sets
+
+gap 2 / gap 1: 19 sets, S01 6, S02 8, S782M 5
+  as it is                      3/19   -0.09  (-0.29 to +0.09)
+  beyond a common pace          4/19   -0.05  (-0.22 to +0.12)
+  beyond ties by distance       2/19   -0.07  (-0.25 to +0.09)
+  beyond pace and neighbours    3/19   -0.08  (-0.23 to +0.12)
+  the last, inside a type       3/17   -0.03  (-0.14 to +0.14)
+gap 3 / gap 2: 17 sets, S01 6, S02 7, S782M 4
+  as it is                      3/17   -0.14  (-0.43 to +0.03)
+  beyond a common pace          4/17   -0.09  (-0.31 to +0.04)
+  beyond ties by distance      11/17   +0.01  (-0.07 to +0.10)
+  beyond pace and neighbours    7/17   -0.04  (-0.20 to +0.10)
+  the last, inside a type       9/15   +0.02  (-0.11 to +0.13)
+last gap / first gap: 17 sets, S01 6, S02 7, S782M 4
+  as it is                      2/17   -0.23  (-0.45 to +0.01)
+  beyond a common pace          0/17   -0.17  (-0.25 to -0.02)
+  beyond ties by distance       2/17   -0.07  (-0.18 to +0.01)
+  beyond pace and neighbours    0/17   -0.14  (-0.23 to -0.00)
+  the last, inside a type       0/15   -0.11  (-0.29 to -0.01)
+edge gaps / inner gaps: 17 sets, S01 6, S02 7, S782M 4
+  as it is                      6/17   -0.01  (-0.20 to +0.24)
+  beyond a common pace          4/17   -0.08  (-0.22 to +0.17)
+  beyond ties by distance       9/17   +0.01  (-0.05 to +0.09)
+  beyond pace and neighbours    7/17   -0.02  (-0.17 to +0.18)
+  the last, inside a type       3/15   -0.04  (-0.14 to +0.06)
+share of first gap: 17 sets, S01 6, S02 7, S782M 4
+  as it is                     15/17   +0.18  (-0.05 to +0.41)
+  beyond a common pace         17/17   +0.18  (+0.02 to +0.28)
+  beyond ties by distance      16/17   +0.11  (-0.05 to +0.24)
+  beyond pace and neighbours   17/17   +0.17  (+0.04 to +0.27)
+  the last, inside a type      15/15   +0.13  (+0.03 to +0.36)
+share of last gap: 17 sets, S01 6, S02 7, S782M 4
+  as it is                      0/17   -0.26  (-0.44 to -0.04)
+  beyond a common pace          0/17   -0.13  (-0.24 to -0.01)
+  beyond ties by distance       6/17   -0.02  (-0.11 to +0.06)
+  beyond pace and neighbours    3/17   -0.08  (-0.18 to +0.03)
+  the last, inside a type       1/15   -0.07  (-0.20 to +0.01)
+unevenness: 19 sets, S01 6, S02 8, S782M 5
+  as it is                      9/19   -0.04  (-0.41 to +0.37)
+  beyond a common pace          8/19   -0.05  (-0.25 to +0.19)
+  beyond ties by distance      13/19   +0.02  (-0.10 to +0.16)
+  beyond pace and neighbours   10/19   -0.02  (-0.21 to +0.14)
+  the last, inside a type       4/17   -0.05  (-0.32 to +0.11)
+longest gap / shortest gap: 17 sets, S01 6, S02 7, S782M 4
+  as it is                      7/17   -0.03  (-0.43 to +0.36)
+  beyond a common pace          6/17   -0.07  (-0.28 to +0.17)
+  beyond ties by distance       8/17   -0.00  (-0.10 to +0.17)
+  beyond pace and neighbours    6/17   -0.04  (-0.19 to +0.16)
+  the last, inside a type       2/15   -0.07  (-0.30 to +0.03)
+gap 4 / gap 3: 14 sets, S01 5, S02 6, S782M 3
+  as it is                      2/14   -0.12  (-0.33 to +0.05)
+  beyond a common pace          2/14   -0.11  (-0.28 to +0.07)
+  beyond ties by distance       6/14   +0.00  (-0.15 to +0.15)
+  beyond pace and neighbours    2/14   -0.07  (-0.21 to +0.07)
+  the last, inside a type       3/12   -0.04  (-0.25 to +0.08)
+second half / first half: 14 sets, S01 5, S02 6, S782M 3
+  as it is                      1/14   -0.27  (-0.49 to +0.01)
+  beyond a common pace          0/14   -0.15  (-0.25 to -0.01)
+  beyond ties by distance       4/14   -0.03  (-0.13 to +0.05)
+  beyond pace and neighbours    2/14   -0.11  (-0.22 to +0.07)
+  the last, inside a type       1/12   -0.09  (-0.27 to +0.01)
+unevenness of inner gaps: 14 sets, S01 5, S02 6, S782M 3
+  as it is                      5/14   -0.06  (-0.41 to +0.39)
+  beyond a common pace          4/14   -0.08  (-0.32 to +0.19)
+  beyond ties by distance       5/14   -0.02  (-0.08 to +0.06)
+  beyond pace and neighbours    4/14   -0.04  (-0.23 to +0.12)
+  the last, inside a type       2/12   -0.06  (-0.25 to +0.12)
+gap 5 / gap 4: 11 sets, S01 4, S02 5, S782M 2
+  as it is                      3/11   -0.05  (-0.39 to +0.23)
+  beyond a common pace          3/11   -0.05  (-0.35 to +0.25)
+  beyond ties by distance       6/11   +0.01  (-0.17 to +0.17)
+  beyond pace and neighbours    4/11   -0.02  (-0.22 to +0.26)
+  the last, inside a type       3/9    -0.01  (-0.11 to +0.14)

@@ -207,3 +207,18 @@ prior course and shared surroundings.
 and JASCO Applied Sciences. Reused
 [S-AEONL](../../SOURCES.md#s-aeonl-aeon-slow-clicks) and
 [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings) summaries only.
+
+## Identical bearings can hide opposite range changes
+
+29 December 2026 · [#4637](https://github.com/DenisSergeevitch/whales2human/pull/4637)
+· @SeiOkami with OpenAI Codex
+
+In [a geometry audit](../../experiments/slow-bearing-range-witness/README.md),
+both a closing path and an opening path fit the same first four complete
+later bearings in **169 of 175** cases, or **130** under a tighter speed
+ceiling. Each pair of paths shares the same first position and stationary
+caller. Unlike the angular mirror above, the paths here share the same
+published angular samples. Their separation from the caller can change in
+opposite directions as the hunter's distance from the recorder changes.
+These are possible motions under the specified bounds. A field result
+needs synchronized positions and measured arrival at the recipient.

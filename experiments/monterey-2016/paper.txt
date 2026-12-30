@@ -1,0 +1,9 @@
+published.csv: 89 months. Deviance explained 45.4%, season p 4.1e-07, years p 0.001. Highest month 1.1, lowest 7.3, 25.2 points between them
+  years, points above or below the mean: 2015 -1.0, 2016 +12.6, 2017 +0.7, 2018 +2.4, 2019 +0.3, 2020 -3.8, 2021 -4.9, 2022 -6.3 
+  front: r -0.44, p 1.6e-05, -1.89 points for a degree
+alike.csv: 89 months. Deviance explained 40.8%, season p 0.0e+00, years p 0.075. Highest month 1.1, lowest 7.2, 26.5 points between them
+  years, points above or below the mean: 2015 -0.2, 2016 +4.6, 2017 +1.0, 2018 +2.1, 2019 +0.7, 2020 -2.0, 2021 -2.7, 2022 -3.6 
+  front: r -0.46, p 4.7e-06, -1.91 points for a degree
+without-2016.csv: 77 months. Deviance explained 45.9%, season p 0.0e+00, years p 0.220. Highest month 12.0, lowest 7.5, 28.6 points between them
+  years, points above or below the mean: 2015 +0.2, 2017 +1.0, 2018 +1.7, 2019 +0.9, 2020 -0.8, 2021 -1.2, 2022 -1.8 
+  front: r -0.51, p 2.6e-06, -2.04 points for a degree

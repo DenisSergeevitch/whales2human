@@ -1,0 +1,299 @@
+{
+  "input_hashes": {
+    "references": "1dc5a4f16e45d902ba7b19eaecdc14f69b1e41d5d46982689cb278a7fd2dd09b",
+    "blind": "f57d36d269f66cd6ba9d4fc2741bf4c6d04beeda2c12b7e1e98255defb882147",
+    "witness": "d9b782b0e9242fa78e7aaf3351d66f71edaa259515ea83091f51f450701652c8",
+    "corners": "e1e1fc562e6340d3eab3f4a33bc09d4799ba10a0c272fcf33c3da0e002de8f18"
+  },
+  "trials": 660,
+  "unambiguous": 660,
+  "witness": {
+    "edges": 191,
+    "sources": 120,
+    "errors": 101,
+    "f": "143/102",
+    "b": "0",
+    "scale": 59376240,
+    "matched": "9151927/29688120",
+    "unmatched": "952933/2120580",
+    "upper": "125023/212058"
+  },
+  "mixture_rules": {
+    "high": {
+      "weight": "4843/7140",
+      "corners": 16,
+      "accepted": 229,
+      "correct": "38849/64680",
+      "missing": "31403/291060",
+      "wrong": "115/2156"
+    },
+    "low": {
+      "weight": "2297/7140",
+      "corners": 17,
+      "accepted": 214,
+      "correct": "329621/582120",
+      "missing": "24263/291060",
+      "wrong": "25/588"
+    }
+  },
+  "mixture_expectation": {
+    "correct": "125023/212058",
+    "missing": "1/10",
+    "wrong": "4699/94248"
+  },
+  "score": {
+    "best": {
+      "correct": "29971/116424",
+      "missing": "107/1078",
+      "wrong": "1037/29106",
+      "accepted_count": 188,
+      "groups": 92,
+      "last_value_ticks": 951952646210
+    },
+    "largest_feasible_prefix": {
+      "correct": "29971/116424",
+      "missing": "485/4851",
+      "wrong": "1037/29106",
+      "accepted_count": 189,
+      "groups": 93,
+      "last_value_ticks": 951935010380
+    },
+    "minimum_missing_at_half_correct": null,
+    "prefixes": 364,
+    "held_date": {
+      "thresholds": [
+        [
+          "20191028",
+          955266810501
+        ],
+        [
+          "20191030",
+          972198969181
+        ],
+        [
+          "20191031",
+          972198969181
+        ],
+        [
+          "20191102",
+          972198969181
+        ],
+        [
+          "20191104",
+          972198969181
+        ],
+        [
+          "20191105",
+          972198969181
+        ],
+        [
+          "20191106",
+          972198969181
+        ]
+      ],
+      "correct": "54/539",
+      "missing": "599/9702",
+      "wrong": "331/19404",
+      "raw_counts": {
+        "correct": 39,
+        "missing": 20,
+        "wrong": 10
+      }
+    },
+    "leave_date_out": {
+      "20191028": {
+        "correct": "150863/498960",
+        "missing": "377/4536",
+        "wrong": "239/5544",
+        "accepted_count": 192,
+        "groups": 94,
+        "last_value_ticks": 943860686101
+      },
+      "20191030": {
+        "correct": "4429/14256",
+        "missing": "13/132",
+        "wrong": "101/3564",
+        "accepted_count": 158,
+        "groups": 77,
+        "last_value_ticks": 949016607925
+      },
+      "20191031": {
+        "correct": "2213/9072",
+        "missing": "71/756",
+        "wrong": "79/2268",
+        "accepted_count": 111,
+        "groups": 53,
+        "last_value_ticks": 951952646210
+      },
+      "20191102": {
+        "correct": "14851/99792",
+        "missing": "151/1512",
+        "wrong": "995/24948",
+        "accepted_count": 148,
+        "groups": 74,
+        "last_value_ticks": 958900543376
+      },
+      "20191104": {
+        "correct": "20395/99792",
+        "missing": "151/1512",
+        "wrong": "995/24948",
+        "accepted_count": 154,
+        "groups": 76,
+        "last_value_ticks": 958900543376
+      },
+      "20191105": {
+        "correct": "20395/99792",
+        "missing": "151/1512",
+        "wrong": "995/24948",
+        "accepted_count": 154,
+        "groups": 76,
+        "last_value_ticks": 958900543376
+      },
+      "20191106": {
+        "correct": "2273/8316",
+        "missing": "79/792",
+        "wrong": "563/16632",
+        "accepted_count": 156,
+        "groups": 74,
+        "last_value_ticks": 953820344700
+      }
+    }
+  },
+  "margin": {
+    "best": {
+      "correct": "164863/582120",
+      "missing": "7/72",
+      "wrong": "1/63",
+      "accepted_count": 78,
+      "groups": 52,
+      "last_value_ticks": 22375323483
+    },
+    "largest_feasible_prefix": {
+      "correct": "164863/582120",
+      "missing": "7/72",
+      "wrong": "1/63",
+      "accepted_count": 78,
+      "groups": 52,
+      "last_value_ticks": 22375323483
+    },
+    "minimum_missing_at_half_correct": null,
+    "prefixes": 426,
+    "held_date": {
+      "thresholds": [
+        [
+          "20191028",
+          30519730044
+        ],
+        [
+          "20191030",
+          30201470019
+        ],
+        [
+          "20191031",
+          30519730044
+        ],
+        [
+          "20191102",
+          22136955538
+        ],
+        [
+          "20191104",
+          30519730044
+        ],
+        [
+          "20191105",
+          28494841732
+        ],
+        [
+          "20191106",
+          30519730044
+        ]
+      ],
+      "correct": "124823/582120",
+      "missing": "17/189",
+      "wrong": "0",
+      "raw_counts": {
+        "correct": 50,
+        "missing": 12,
+        "wrong": 0
+      }
+    },
+    "leave_date_out": {
+      "20191028": {
+        "correct": "141763/498960",
+        "missing": "59/648",
+        "wrong": "0",
+        "accepted_count": 57,
+        "groups": 39,
+        "last_value_ticks": 26326368818
+      },
+      "20191030": {
+        "correct": "22609/71280",
+        "missing": "59/648",
+        "wrong": "0",
+        "accepted_count": 65,
+        "groups": 43,
+        "last_value_ticks": 24108955343
+      },
+      "20191031": {
+        "correct": "13613/45360",
+        "missing": "7/72",
+        "wrong": "1/108",
+        "accepted_count": 60,
+        "groups": 40,
+        "last_value_ticks": 24108955343
+      },
+      "20191102": {
+        "correct": "7811/22680",
+        "missing": "127/1320",
+        "wrong": "7/324",
+        "accepted_count": 105,
+        "groups": 67,
+        "last_value_ticks": 14761998002
+      },
+      "20191104": {
+        "correct": "26135/99792",
+        "missing": "59/648",
+        "wrong": "0",
+        "accepted_count": 61,
+        "groups": 40,
+        "last_value_ticks": 26597257241
+      },
+      "20191105": {
+        "correct": "123283/498960",
+        "missing": "37/432",
+        "wrong": "1/54",
+        "accepted_count": 70,
+        "groups": 45,
+        "last_value_ticks": 22375323483
+      },
+      "20191106": {
+        "correct": "118/385",
+        "missing": "31/324",
+        "wrong": "1/108",
+        "accepted_count": 58,
+        "groups": 36,
+        "last_value_ticks": 24108955343
+      }
+    }
+  },
+  "rectangle": {
+    "best": {
+      "correct": "128239/291060",
+      "missing": "2671/29106",
+      "wrong": "4/99",
+      "accepted_count": 220,
+      "score_ticks": 901882672276,
+      "margin_ticks": 5004977282
+    },
+    "minimum_missing_at_half_correct": {
+      "correct": "8831/17640",
+      "missing": "43787/291060",
+      "wrong": "131/8820",
+      "accepted_count": 211,
+      "score_ticks": 830408177721,
+      "margin_ticks": 7967428198
+    },
+    "rectangles": 154276
+  }
+}

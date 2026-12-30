@@ -1,0 +1,22 @@
+EARLY CLOCK: a whole minute kept free
+  weights of T-4475: 29 codas, 15 days, more by +0.17185 early, +0.10329 late
+  weights and lots of plan.md, matched early                              29 calls, 15 days | seen +0.375, foretold +0.222, more by +0.153 (-0.025 to +0.334) | chance of as much 0.0231, of as little 0.9772
+  weights and lots of plan.md, matched late                               29 calls, 15 days | seen +0.375, foretold +0.293, more by +0.082 (-0.098 to +0.265) | chance of as much 0.1415, of as little 0.8601
+  matched early, wearers up or coming up when the coda had ended          25 calls, 13 days | seen +0.330, foretold +0.264, more by +0.065 (-0.096 to +0.215) | chance of as much 0.2036, of as little 0.7986
+  matched early, without one day at a time: chance 0.0052 to 0.1130 (without sw17_186, more by +0.093)
+EARLY CLOCK: last full minute before the coda
+  weights of T-4475: 29 codas, 15 days, more by +0.12667 early, +0.10550 late
+  weights and lots of plan.md, matched early                              29 calls, 15 days | seen +0.375, foretold +0.269, more by +0.105 (-0.081 to +0.294) | chance of as much 0.0818, of as little 0.9191
+  weights and lots of plan.md, matched late                               29 calls, 15 days | seen +0.375, foretold +0.292, more by +0.082 (-0.097 to +0.265) | chance of as much 0.1389, of as little 0.8625
+  matched early, wearers up or coming up when the coda had ended          25 calls, 13 days | seen +0.330, foretold +0.313, more by +0.016 (-0.154 to +0.172) | chance of as much 0.4136, of as little 0.5894
+  matched early, without one day at a time: chance 0.0191 to 0.2769 (without sw17_186, more by +0.044)
+WHERE THE WEARER WAS, a whole minute before the coda -> when it had ended
+   8  at the surface -> at the surface
+   6  under water, not yet deep -> at the surface
+   5  coming up from the deep -> at the surface
+   4  coming up from the deep -> coming up from the deep
+   2  under water, not yet deep -> under water, not yet deep
+   1  going down, deep -> coming up from the deep
+   1  level, deep -> coming up from the deep
+   1  going down, deep -> going down, deep
+   1  under water, not yet deep -> going down, deep

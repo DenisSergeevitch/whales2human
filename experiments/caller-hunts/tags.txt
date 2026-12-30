@@ -1,0 +1,26 @@
+1423 codas of the wearers of 22 tags: 115 calls, 287 codas with a forecast and 287 of the mirror image
+                                                    a hunt begins within 30 s after          | a hunt had ended within 30 s before
+1. calls of the wearer, their end known afterwards    19 of 106 = 17.9%  usual  2.5 = 2.3% |    1 of  87 =  1.1%  usual  1.3 = 1.4%
+   no coda of another whale within a minute            7 of  22 = 31.8%  usual  0.4 = 1.8% |    1 of  15 =  6.7%  usual  0.5 = 3.0%
+   calls of other whales                               9 of  94 =  9.6%  usual  1.5 = 1.6% |    1 of  86 =  1.2%  usual  1.1 = 1.3%
+   no coda of the wearer within a minute               1 of  21 =  4.8%  usual  0.3 = 1.4% |    1 of  21 =  4.8%  usual  0.3 = 1.5%
+2. codas of the wearer with a forecast                20 of 278 =  7.2%  usual  6.8 = 2.4% |    2 of 255 =  0.8%  usual  3.6 = 1.4%
+   no coda of another whale in the minute before       8 of  60 = 13.3%  usual  1.7 = 2.8% |    2 of  61 =  3.3%  usual  1.1 = 1.9%
+   codas of other whales with a forecast              19 of 365 =  5.2%  usual  7.1 = 2.0% |    1 of 340 =  0.3%  usual  4.4 = 1.3%
+   no coda of the wearer in the minute before          4 of 130 =  3.1%  usual  1.9 = 1.5% |    1 of 121 =  0.8%  usual  1.4 = 1.2%
+
+dates with a hunt right after a call: 10 of 14, at most 4 on one. Seconds from its end to the first steady 15 s, quartiles: [4. 5. 7.]
+
+dates with a hunt right after a coda with a forecast: 10 of 14, at most 4 on one. Seconds from its end to the first steady 15 s, quartiles: [ 6. 13. 18.]
+
+104 calls out of silence with a depth, 27532 silent moments
+  above 100 m       sinking faster than 0.5 m/s   a hunt begins after   1 of   5, at silent moments   1.9%
+  above 100 m       not                           a hunt begins after   0 of  57, at silent moments   0.0%
+  100 to 200 m      sinking faster than 0.5 m/s   a hunt begins after  11 of  20, at silent moments  10.7%
+  100 to 200 m      not                           a hunt begins after   0 of   5, at silent moments   0.0%
+  200 m and deeper  sinking faster than 0.5 m/s   a hunt begins after   7 of  11, at silent moments  34.7%
+  200 m and deeper  not                           a hunt begins after   0 of   6, at silent moments   2.5%
+beside silent moments of the same depth within 15 m and the same sinking within 0.3 m/s: 98 calls, a hunt begins after 19, expected 4.3
+
+270 codas with a forecast out of silence with a depth, 27532 silent moments
+beside silent moments of the same depth within 15 m and the same sinking within 0.3 m/s: 250 codas with a forecast, a hunt begins after 18, expected 5.9

@@ -47,3 +47,20 @@ This keeps the common starts and how regular each whale is.
 ## What would settle it
 
 The five-minute set is the lead: freeze it and test it on new pairs with pressure. [T-2405](../current/up-together.md) did so in the Gulf of California: 102 pairs ended 7.7 min apart, 9.2 by chance, p = .0498 against a limit of .05. With other random seeds it is .038 to .058, so this is on the line and no clear repeat. A weak pull needs many more pairs than twelve.
+
+## Paired bottom exits at comparable dive ages
+
+2026-12-29 · @SeiOkami with Codex · [#4945](https://github.com/DenisSergeevitch/whales2human/pull/4945) · Exploratory. [frozen plan](https://github.com/SeiOkami/whales2human/blob/3c4c6cc640d67d57c2fbf7bf4bccaa5adb4f688f/experiments/paired-bottom-exit-risk-set/plan.md) · [replay](../../experiments/README.md#paired-bottom-exits) · [full tally](../../experiments/paired-bottom-exit-risk-set/output.txt).
+
+A recipient still at the bottom of a dive began ascent in the next three minutes in **3 of 8** windows indexed one minute after its companion began ascent. It did so in **4 of 8** comparison windows with both whales still at bottom and similar time already spent there. Eight of 20 eligible exposures could be matched across four reused date groups. No matched follow-up was censored.
+
+| Date group | Exposed hits | Comparison hits |
+| --- | ---: | ---: |
+| 29 April 2014 | 0/1 | 0/1 |
+| 2 March 2015 | 3/4 | 4/4 |
+| 19 March 2015 | 0/2 | 0/2 |
+| 31 March to 1 April 2015 | 0/1 | 0/1 |
+
+Giving each group equal weight, the difference was **-6.25 percentage points**, below the planned +10-point target. The only discordant match was on 2 March. Omitting that group gave 0 points; omitting any other group gave -8.33 points. The +15 s clock shift gave -12.50 points on eight matches. The -15 s shift left seven matches, below planned support. An independent calculation using expanded second labels reproduced all eligibility counts, matches, outcomes and score bounds. The bounds account for censoring. Sampling uncertainty remains large.
+
+This extends the earlier close-start comparison to overlapping bottom phases at matched ages. All seven exits across the two conditions came from one date. The phase label uses the completed dive, so it gives retrospective timing and cannot establish that a movement was detectable at the index. Shared conditions could still drive the timing. A stronger test needs new pairs with synchronized continuous pressure and audio, prior motion measured without the later dive, and verified arrivals.

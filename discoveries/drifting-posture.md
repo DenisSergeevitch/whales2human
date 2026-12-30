@@ -122,6 +122,8 @@ We take the nose from dives. So a stay after the first begins only where its fir
 
 [The rules](../experiments/nose-axis/plan.md#ninth-part-27-december-2026-0304-utc-between-two-stays-written-before-its-check) were written before the run, but we had seen a third of these gaps before. [Every gap](../experiments/nose-axis/gaps.csv) · [Output](../experiments/nose-axis/gaps.txt)
 
+**Using the two readings as an interval.** If the nose can lie anywhere on the shorter great-circle arc between the two fitted directions, an interior pitch can exceed both endpoint readings in magnitude. A [geometry audit](../experiments/between-stay-pitch-envelope/README.md) constructed such a crossing of the ±5° gate in 7 of 18 retained gaps using synthetic gravity directions. When both endpoint readings pass the same directional gate, the whole arc passes it. To rule out a gate from intermediate positions, use the arc extremum or leave it open.
+
 ## Limits
 
 - All 27 files have been used here before. The first run was planned before we looked at 23 of them. Each later step was decided after the one before it and made public before its own run. Only the second program came after all results. [The plan](../experiments/nose-axis/plan.md) has them all, with the repair that failed and the two checks made after the review.

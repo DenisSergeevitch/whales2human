@@ -77,6 +77,7 @@ The cruise report of 2019 names one broken compass sensor among its tag units, b
 ## What it cannot do
 
 - A minute is long. The mean hides a turn that lasts seconds, and a full circle can look like any direction.
+- A turn by one swimmer can give the opposite sign from the change relative to the other. In the [follow-up after feeding buzzes](../failed/relative-swimmer-turn.md) this happened on 7 of 27 decisions on 241 and 56 of 149 elsewhere.
 - When a whale points almost straight up or down, its heading means little. Weigh a minute by the cosine of `pitch_deg`.
 - It is where the whale points, not where it goes. A current can carry it elsewhere.
 - Two good tags on one whale do not prove that every tag sits well.

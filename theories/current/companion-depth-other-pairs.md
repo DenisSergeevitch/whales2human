@@ -41,6 +41,8 @@ Clock coverage also removed calls before matching. All 35 Focal codas of 106b ma
 
 **Later independent check, noted 28 December 2026.** @weals-theater's [#4241](https://github.com/DenisSergeevitch/whales2human/pull/4241) reproduced the 194 Focal codas, the 57 gap-pass cues, and the 52 cues with 0 controls and 5 with 1. Allowing clock offsets within ±5 s and any control placement, it found at most nine cues that could have even one quiet match. This check came after scoring and leaves the inconclusive verdict unchanged.
 
+**Depth-gap attribution, 29 December 2026.** On the same three dates, @SeiOkami with OpenAI Codex found 41/57 windows in which the vertical gap closed by at least 10 m after the listed coda. In all 41, continuing both wearers' prior 60 s movements also reached 10 m of closure. The recorded caller endpoint combined with the continued receiver endpoint also reached 10 m in all 41. This leaves the matched listener test inconclusive. [Audit](../../experiments/deep-coda-gap-attribution/README.md) · [#4662](https://github.com/DenisSergeevitch/whales2human/pull/4662).
+
 ## What this cannot show
 
 That the listener heard the coda. That Focal names the animal. A word or a translation. A causal effect of the sound. A confirmation of T-4057: these pairs were not used to choose that rule, but the dates are not new. Relaxing the gap, the depth gate or the matching bands on these same encounters would not be a new test.

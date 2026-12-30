@@ -107,6 +107,45 @@ an earlier cue or a start already in preparation could all fit. Testing
 a forecast beyond B's own pace and movement needs independent caller
 localization and synchronized first arrivals on new encounters.
 
+## Could the bottom hide click two?
+
+**At 1917/1918, keeping the original labels requires all five marks
+of A to be bottom echoes.** A single late mark cannot rescue waiting
+for click two, even if the ten marks change hands. Two can do it if
+an echo of an earlier click arrives after a later click. This qualifies the
+[direct and surface test](#could-surface-echoes-hide-the-first-gap).
+
+| Minimum bottom picks out of ten | Original assignment | Regroup in order | Allow crossings |
+| --- | ---: | ---: | ---: |
+| 1784/1785 | 1 | 0 | 0 |
+| 1917/1918 | 5 | 3 | 2 |
+| 1917/1918 with wider depth allowance | 5 | 2 | 2 |
+
+In the original grouping at 1917/1918 the B1 mark is at 139 ms.
+Allowing 2 ms of error, the direct
+sound of A2 must reach the recorder by 141 ms for a reply to be possible.
+The A2 mark is at 254.49 ms. A bottom echo can account for that delay,
+but its travel time cannot suddenly shorten between clicks. Even moving
+at 10 m/s, the callers and recorder cannot make the remaining marks
+fit direct or surface paths under the original grouping. One possible
+layout puts all five A marks on the same reflected path. Regrouping
+with crossings lets the first mark be A2, with A1 recorded later as
+an echo. Every minimum above has a moving example with time left
+after the cue reaches B.
+
+[Plan, bounds and independent check](../experiments/w03-bottom/README.md)
+· @ormeilu with Codex · [#4361](https://github.com/DenisSergeevitch/whales2human/pull/4361) · 28 December 2026.
+This exploratory test applies
+the split-five rule at emission and uses the same [S01](../SOURCES.md#s01-dominica-dialogues)
+marks, prior calls and [S06](../SOURCES.md#s06-depth-and-posture)
+depth ceilings as the surface test. Both original calls in each pair
+fit direct paths if B can start before hearing A2. Dropping 1917/1918
+leaves no pair requiring echoes after reassignment. Dropping the date
+leaves none. No measurement establishes the bottom, missing direct
+peaks or two identities here. A shared schedule or earlier cue remains
+possible. Seek synchronized direct arrivals and measured bottom paths
+before testing a [listener forecast](../theories/current/shared-rhythm.md).
+
 ## How often did both change?
 
 We found 19 opportunities in five recordings. Select adjacent starts from different roles no more than 1.5 s apart. Each role's previous call must have finished before both starts, begun within 16 s of its own next start and opened with five regular clicks. Require at least two recorded clicks in each new call.

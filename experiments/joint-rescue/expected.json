@@ -1,0 +1,368 @@
+{
+  "N": {
+    "add": {
+      "weak": {
+        "each": 2500,
+        "old_fp": 1203,
+        "old_tp": 1220,
+        "fp": 1206,
+        "tp": 1271,
+        "gained": 51,
+        "lost": 0,
+        "lower_gain": 0.014007489660685147,
+        "upper_added_fp": 0.004265458010510646
+      },
+      "strong": {
+        "each": 2500,
+        "old_fp": 1437,
+        "old_tp": 1663,
+        "fp": 1438,
+        "tp": 2199,
+        "gained": 536,
+        "lost": 0,
+        "lower_gain": 0.19422975074790547,
+        "upper_added_fp": 0.002867028370682547
+      },
+      "total": {
+        "each": 5000,
+        "old_fp": 2640,
+        "old_tp": 2883,
+        "fp": 2644,
+        "tp": 3470,
+        "gained": 587,
+        "lost": 0,
+        "lower_gain": 0.10411862020429531,
+        "upper_added_fp": 0.0035662431905965964,
+        "extra_recall": 0.1174,
+        "extra_false": 0.0008,
+        "extra_precision_1pct": 0.5971515768056969
+      },
+      "passes": true
+    },
+    "strict": {
+      "weak": {
+        "each": 2000,
+        "old_fp": 989,
+        "old_tp": 979,
+        "fp": 9,
+        "tp": 154,
+        "gained": 73,
+        "lost": 898,
+        "lower_tp": 0.06282837535718162,
+        "upper_fp": 0.00978034273367531
+      },
+      "strong": {
+        "each": 2000,
+        "old_fp": 1157,
+        "old_tp": 1359,
+        "fp": 4,
+        "tp": 1375,
+        "gained": 393,
+        "lost": 377,
+        "lower_tp": 0.6609583942682222,
+        "upper_fp": 0.006126729389429661
+      },
+      "total": {
+        "each": 4000,
+        "old_fp": 2146,
+        "old_tp": 2338,
+        "fp": 13,
+        "tp": 1529,
+        "gained": 466,
+        "lost": 1275,
+        "lower_tp": 0.36189338481270195,
+        "upper_fp": 0.007953536061552486
+      },
+      "passes": false
+    },
+    "frontier": {
+      "threshold_options": 7954,
+      "weak_total": 2000,
+      "background_total": 4000,
+      "max_weak_with_at_most_40_fp": 226,
+      "minimum_fp_at_1000_or_more_weak": 746,
+      "possible": false
+    },
+    "angle": {
+      "opposite": {
+        "each": 1000,
+        "old_fp": 543,
+        "old_tp": 595,
+        "fp": 544,
+        "tp": 706,
+        "gained": 111,
+        "lost": 0,
+        "added_fp": 1,
+        "fp_increment_below_one_point": true
+      },
+      "90": {
+        "each": 1000,
+        "old_fp": 536,
+        "old_tp": 580,
+        "fp": 538,
+        "tp": 647,
+        "gained": 67,
+        "lost": 0,
+        "added_fp": 2,
+        "fp_increment_below_one_point": true
+      },
+      "45": {
+        "each": 1000,
+        "old_fp": 531,
+        "old_tp": 589,
+        "fp": 532,
+        "tp": 652,
+        "gained": 63,
+        "lost": 0,
+        "added_fp": 1,
+        "fp_increment_below_one_point": true
+      }
+    },
+    "neighbor": {
+      "R": {
+        "weak": {
+          "each": 1500,
+          "old_fp": 759,
+          "old_tp": 764,
+          "fp": 691,
+          "tp": 750,
+          "gained": 144,
+          "lost": 158
+        },
+        "strong": {
+          "each": 1500,
+          "old_fp": 878,
+          "old_tp": 1021,
+          "fp": 745,
+          "tp": 1236,
+          "gained": 319,
+          "lost": 104
+        },
+        "total": {
+          "each": 3000,
+          "old_fp": 1637,
+          "old_tp": 1785,
+          "fp": 1436,
+          "tp": 1986,
+          "gained": 463,
+          "lost": 262
+        }
+      },
+      "M": {
+        "weak": {
+          "each": 1500,
+          "old_fp": 759,
+          "old_tp": 764,
+          "fp": 626,
+          "tp": 773,
+          "gained": 157,
+          "lost": 148
+        },
+        "strong": {
+          "each": 1500,
+          "old_fp": 878,
+          "old_tp": 1021,
+          "fp": 658,
+          "tp": 1365,
+          "gained": 391,
+          "lost": 47
+        },
+        "total": {
+          "each": 3000,
+          "old_fp": 1637,
+          "old_tp": 1785,
+          "fp": 1284,
+          "tp": 2138,
+          "gained": 548,
+          "lost": 195
+        }
+      },
+      "lower_all": 0.10733333333333334,
+      "lower_weak": -0.014,
+      "passes": false
+    }
+  },
+  "V": {
+    "add": {
+      "weak": {
+        "each": 2500,
+        "old_fp": 1959,
+        "old_tp": 1976,
+        "fp": 1960,
+        "tp": 1988,
+        "gained": 12,
+        "lost": 0,
+        "lower_gain": 0.0020390239537689957,
+        "upper_added_fp": 0.002867028370682547
+      },
+      "strong": {
+        "each": 2500,
+        "old_fp": 2016,
+        "old_tp": 2064,
+        "fp": 2018,
+        "tp": 2209,
+        "gained": 145,
+        "lost": 0,
+        "lower_gain": 0.046929070322484175,
+        "upper_added_fp": 0.003593545373187788
+      },
+      "total": {
+        "each": 5000,
+        "old_fp": 3975,
+        "old_tp": 4040,
+        "fp": 3978,
+        "tp": 4197,
+        "gained": 157,
+        "lost": 0,
+        "lower_gain": 0.024484047138126585,
+        "upper_added_fp": 0.0032302868719351675,
+        "extra_recall": 0.0314,
+        "extra_false": 0.0006,
+        "extra_precision_1pct": 0.3458149779735683
+      },
+      "passes": true
+    },
+    "strict": {
+      "weak": {
+        "each": 2000,
+        "old_fp": 1561,
+        "old_tp": 1583,
+        "fp": 3,
+        "tp": 69,
+        "gained": 8,
+        "lost": 1522,
+        "lower_tp": 0.025114980304298037,
+        "upper_fp": 0.005329775393306754
+      },
+      "strong": {
+        "each": 2000,
+        "old_fp": 1616,
+        "old_tp": 1694,
+        "fp": 8,
+        "tp": 940,
+        "gained": 107,
+        "lost": 861,
+        "lower_tp": 0.4419689763060976,
+        "upper_fp": 0.00907924432848818
+      },
+      "total": {
+        "each": 4000,
+        "old_fp": 3177,
+        "old_tp": 3277,
+        "fp": 11,
+        "tp": 1009,
+        "gained": 115,
+        "lost": 2383,
+        "lower_tp": 0.23354197830519782,
+        "upper_fp": 0.007204509860897467
+      },
+      "passes": false
+    },
+    "frontier": {
+      "threshold_options": 7935,
+      "weak_total": 2000,
+      "background_total": 4000,
+      "max_weak_with_at_most_40_fp": 119,
+      "minimum_fp_at_1000_or_more_weak": 1055,
+      "possible": false
+    },
+    "angle": {
+      "opposite": {
+        "each": 1000,
+        "old_fp": 775,
+        "old_tp": 800,
+        "fp": 776,
+        "tp": 843,
+        "gained": 43,
+        "lost": 0,
+        "added_fp": 1,
+        "fp_increment_below_one_point": true
+      },
+      "90": {
+        "each": 1000,
+        "old_fp": 792,
+        "old_tp": 818,
+        "fp": 794,
+        "tp": 838,
+        "gained": 20,
+        "lost": 0,
+        "added_fp": 2,
+        "fp_increment_below_one_point": true
+      },
+      "45": {
+        "each": 1000,
+        "old_fp": 791,
+        "old_tp": 809,
+        "fp": 792,
+        "tp": 836,
+        "gained": 27,
+        "lost": 0,
+        "added_fp": 1,
+        "fp_increment_below_one_point": true
+      }
+    },
+    "neighbor": {
+      "R": {
+        "weak": {
+          "each": 1500,
+          "old_fp": 1178,
+          "old_tp": 1174,
+          "fp": 1122,
+          "tp": 1168,
+          "gained": 197,
+          "lost": 203
+        },
+        "strong": {
+          "each": 1500,
+          "old_fp": 1196,
+          "old_tp": 1248,
+          "fp": 1131,
+          "tp": 1375,
+          "gained": 204,
+          "lost": 77
+        },
+        "total": {
+          "each": 3000,
+          "old_fp": 2374,
+          "old_tp": 2422,
+          "fp": 2253,
+          "tp": 2543,
+          "gained": 401,
+          "lost": 280
+        }
+      },
+      "M": {
+        "weak": {
+          "each": 1500,
+          "old_fp": 1178,
+          "old_tp": 1174,
+          "fp": 1087,
+          "tp": 1251,
+          "gained": 238,
+          "lost": 161
+        },
+        "strong": {
+          "each": 1500,
+          "old_fp": 1196,
+          "old_tp": 1248,
+          "fp": 1011,
+          "tp": 1447,
+          "gained": 231,
+          "lost": 32
+        },
+        "total": {
+          "each": 3000,
+          "old_fp": 2374,
+          "old_tp": 2422,
+          "fp": 2098,
+          "tp": 2698,
+          "gained": 469,
+          "lost": 193
+        }
+      },
+      "lower_all": 0.08133333333333333,
+      "lower_weak": 0.029333333333333333,
+      "passes": true
+    }
+  }
+}

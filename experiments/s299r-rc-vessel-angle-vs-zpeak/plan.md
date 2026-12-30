@@ -1,0 +1,22 @@
+    # Frozen Plan: Within-whale 3D whale-to-vessel angle (Angle) vs. peak click level (zpeak0) in S299R
+
+    - **Dataset (reused):** `S299R` (`s299r_supplement.csv` / `Supplement_data.csv`, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`, 15 tagged whales off Norway; Isojunno et al. 2021, *Marine Mammal Science*).
+    - **Earlier looks on `S299R`:** T-299, T-3519–T-3634, T-4062–T-4076, T-4115–T-4119, T-4137–T-4141, T-4153–T-4157. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 3 (individual foraging posture/orientation/environment vs. click acoustics); zero listener or social-call claim.
+    - **Question:** Within baseline (`ExposureType == 'BP'`) regular click (`RC`) trains in reused `S299R`, does 3D whale-to-vessel orientation angle (`Angle`) predict peak click level (`zpeak0`) within each whale?
+    - **Closest prior result & distinction:** Closest prior results are `T-4116` (`vspeed_mean` vs. `ICI_med`) and `T-4137` (`SeaState` vs. `ICI_med`). Here we test `angle` vs. `zpeak0` on the same 15 `S299R` whales.
+    - **Strongest competing explanation:** On-animal tag received level being insensitive to vessel angle, or dive-phase confounding.
+    - **Unit of comparison & inclusion rule:** Tagged whale (`ind`); a whale qualifies if it has `>= 6` qualifying `RC` trains with non-constant predictor and outcome.
+    - **Statistic:** Within-whale tie-averaged Spearman `rho(angle, zpeak0)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Baseline `RC` trains (`ExposureType == 'BP'`, finite predictor and outcome; `>= 6` trains/whale).
+- **`G1`**: Include all exposure types (`>= 6` trains/whale).
+- **`G2`**: Restricted to baseline `RC` trains in foraging state `state == '3'` (`>= 6` trains/whale).
+- **`G3`**: Restricted to baseline deep `RC` trains with `depth_first >= 200` m (`>= 6` trains/whale).
+- **`G4`**: Restricted to baseline `RC` trains with `ClickN >= 20` (`>= 6` trains/whale).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying whales lexicographically by `ind`; `mean_stat = mean(rho)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612434` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

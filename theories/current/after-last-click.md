@@ -31,6 +31,8 @@ In what share of the watches does a tagged whale give no sign?
 
 > **These are overlapping windows on tags, no trials of a watch.** Neither quiet hydrophones nor an empty picture shows that a zone is clear. Do not shorten or replace a watch that a rule asks for.
 
+In a [prospective forecast on reused Norwegian tags](../../experiments/s148m-quiet-before-surface/README.md) ([#4658](https://github.com/DenisSergeevitch/whales2human/pull/4658)), a ten-minute gap in marked regular clicks gave Brier loss 0.07859898 for the next five-minute surface visit, compared with 0.07802040 from earlier movement and depth alone. The exploratory replay corrected the units of the click field. Four of 16 groups had sufficient landmarks in both cue arms, leaving the test inconclusive.
+
 We had forecast that the two signs fill each other's gaps at 10, 20 and 30 minutes in both seas. **They do.** One expects it of an animal that clicks when it is down and rests when it is up. New is how much. A [review of ways to watch for whales in the dark](https://doi.org/10.1016/j.marpolbul.2017.10.034) (Verfuss and others 2018, p. 15) asks for this pattern of clicks and blows of a sperm whale, because without it nobody can say what two systems do together. In a long rest a sperm whale breathes some 1.4 times a minute ([Silva and others 2026](https://doi.org/10.1093/conphys/coag024)). What poor eyes and fog leave of the gain is [worked out here](../../experiments/after-last-click/plan-cues.md#poor-eyes).
 
 ## What the reports of real ships say

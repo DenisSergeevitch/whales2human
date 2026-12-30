@@ -1,0 +1,73 @@
+source rows, disputed, tag/REC views 3933 109 235
+issue decisions {'ambiguous history': 7, 'competing prefix': 36, 'insufficient history': 1340, 'issued': 486, 'prefix': 2, 'source': 157, 'start by issue': 482}
+unknown {'next mark ambiguous': 2, 'next mark tied': 1, 'no next mark in episode and horizon': 134}
+replay n 349 dates 14 groups 100
+  Brier history=0.14868001 current=0.14826318
+  gains current=+0.00041683
+circular comparison n 188 dates 10 groups 37
+  Brier history=0.19195099 current=0.18461940 earlier=0.18021581 following=0.19131717
+  gains current=+0.00733159 earlier=+0.01173518 following=+0.00063382
+  first changed 17 -0.00099094
+  first same 15 +0.00110586
+  later changed 57 +0.00506235
+  later same 99 -0.00077369
+issues with prior 370 scored after unknown 36
+prior repeat x B next (None = unknown) {(1, 0): 106, (1, 1): 98, (1, None): 89, (0, 1): 24, (0, 0): 35, (0, None): 18}
+primary tags, episode views 17 59
+current repeat x B among scored pairs {(1, 0): 110, (1, 1): 105, (0, 1): 17, (0, 0): 31}
+no wrap, varying groups n 156 dates 9 groups 33
+  Brier history=0.19376825 current=0.18662722 earlier=0.18343944
+  gains current=+0.00714103 earlier=+0.01032881
+no wrap, all groups n 263 dates 12 groups 72
+  Brier history=0.13789114 current=0.13373419 earlier=0.13599044
+  gains current=+0.00415695 earlier=+0.00190070
+primary, both histories n 263 dates 12 groups 72
+  Brier history=0.14016028 current=0.13639231 earlier=0.13788227 both=0.13101767
+  gains current=+0.00376798 earlier=+0.00227801 both=+0.00914261
+  mixed dates 8 misses {'history': 70, 'current': 70, 'earlier': 71, 'both': 67}
+primary: earlier ranking fails
+date n Brier(history current earlier both) | gains after deleting date (earlier vs history, earlier vs current)
+2014-04-16 11 0.1830261 0.1669260 0.1742293 0.1516173 | +0.0007603 -0.0009865
+2014-04-24 5 0.0755771 0.0757664 0.0684540 0.0665834 | +0.0012177 -0.0028778
+2014-04-29 15 0.0715569 0.0720200 0.0711573 0.0714523 | +0.0022539 -0.0021105
+2015-03-02 130 0.1905429 0.1954158 0.1990995 0.2040375 | +0.0036773 -0.0018660
+2015-03-19 21 0.1495650 0.1467942 0.1428297 0.1335107 | +0.0016053 -0.0039847
+2015-03-26 23 0.2510104 0.2505507 0.2581683 0.2610524 | +0.0036427 +0.0000141
+2015-03-31 16 0.2478730 0.2464313 0.2510442 0.2495263 | +0.0032174 -0.0006451
+2015-04-01 19 0.0981161 0.0921734 0.1078606 0.1001774 | +0.0038907 +0.0006976
+2015-04-07 11 0.1549857 0.1505067 0.1538987 0.1457684 | +0.0025864 +0.0009994
+2015-04-10 5 0.1326273 0.1191374 0.1223403 0.1026409 | +0.0003555 -0.0020602
+2016-04-12 4 0.0900526 0.0741800 0.0731307 0.0469441 | +0.0005946 -0.0015469
+2016-04-24 3 0.0369902 0.0468059 0.0323746 0.0389014 | +0.0015776 -0.0034172
+earlier vs history mean, positive dates, fixed-fold 95% interval +0.00227801 8 -0.00214353 +0.00677981
+earlier vs current mean, positive dates, fixed-fold 95% interval -0.00148996 5 -0.00564195 +0.00286213
+pulse screen n 170 dates 11 groups 56
+  Brier history=0.13624301 current=0.13531109 earlier=0.14003100 both=0.13808528
+  gains current=+0.00093192 earlier=-0.00378799 both=-0.00184227
+  mixed dates 4 misses {'history': 42, 'current': 43, 'earlier': 43, 'both': 42}
+interior issues n 222 dates 12 groups 66
+  Brier history=0.13262910 current=0.12914687 earlier=0.13374583 following=0.12857195
+  gains current=+0.00348223 earlier=-0.00111673 following=+0.00405715
+release screen n 261 dates 12 groups 71
+  Brier history=0.14379241 current=0.13963538 earlier=0.14149128 both=0.13380280
+  gains current=+0.00415703 earlier=+0.00230113 both=+0.00998961
+  mixed dates 8 misses {'history': 70, 'current': 70, 'earlier': 68, 'both': 65}
+release and duplicate screens n 218 dates 11 groups 60
+  Brier history=0.17203603 current=0.17053588 earlier=0.16763815 both=0.16312525
+  gains current=+0.00150015 earlier=+0.00439788 both=+0.00891078
+  mixed dates 8 misses {'history': 59, 'current': 58, 'earlier': 57, 'both': 61}
+After scoring: earlier advantage with step 3 fits
+  shared date, varying n, all n, change from refitting / shared dates
+  2014-04-16 8 11 -0.00196397
+  2015-03-02 103 130 +0.00253806
+  2015-03-19 9 21 +0.00180128
+  2015-03-26 14 23 -0.00141358
+  2015-03-31 3 16 -0.00125459
+  2015-04-01 3 19 +0.00199228
+  2015-04-07 10 11 -0.00748100
+  2015-04-10 2 5 -0.00071063
+  2016-04-12 4 4 +0.00139124
+  dates 9 n 156 -0.00191312
+  dates 9 n 240 -0.00514394
+  dates 12 n 263 -0.00225625
+primary row-weighted Brier history=0.17421498 current=0.17462854 earlier=0.17835237 both=0.17765107

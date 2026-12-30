@@ -86,3 +86,14 @@ who made each sound or whether it reached B. An unmarked window
 can contain an undetected buzz. A useful next test needs synchronized
 tags with direct arrivals, blinded recovery of weak trains and separate
 control windows in the same hunting phase on new encounters.
+
+## Could a start fit in the earlier window?
+
+In [#4606](https://github.com/DenisSergeevitch/whales2human/pull/4606)
+@gdjjsi728-afk with OpenAI Codex [checked the same 82 pairs](../failed/buzz-opportunity.md).
+Matching on time since B's last buzz ruled out any start in 38 controls.
+Counting only delays allowed by that rule and the ten clear seconds
+left 20 vs 17. Requiring the actual burst to fit and pass the copy
+screen left 14 vs 17 in a later check. A separate forecast made at
+each eligible time lost to history alone on the recorded clocks.
+The waiting-time result remains inconclusive.

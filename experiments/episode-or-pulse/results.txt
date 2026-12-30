@@ -1,0 +1,25 @@
+full E raw n primary best mean ch3_mean true switched then balanced primary true switched
+AC 55 54 54 46 54 96 16 0.988095 0.863992 0.172676
+planned diagnostic True lead 0.082148 worst omit 0.986111
+BD 55 27 36 38 46 25 24 0.522851 0.201412 0.266038
+AB 55 25 37 35 41 28 17 0.564348 0.340461 0.120810
+CD 55 33 39 38 43 33 15 0.651278 0.287477 0.116074
+AC and BD, AC only, BD only, neither 27 27 0 1
+full D raw n primary best mean ch3_mean true switched then balanced primary true switched
+AC 10 9 10 9 10 18 8 0.966667 0.966667 0.616667
+BD 10 10 10 10 10 18 5 1.000000 0.900000 0.150000
+AB 10 4 5 5 3 5 7 0.233333 0.216667 0.358333
+CD 10 8 4 3 2 5 3 0.800000 0.216667 0.158333
+AC and BD, AC only, BD only, neither 9 0 1 0
+near E raw n primary best mean ch3_mean true switched then balanced primary true switched
+AC 19 18 18 16 18 35 5 0.928571 0.883929 0.133929
+BD 19 5 12 13 15 10 8 0.309524 0.220238 0.175595
+AB 19 9 13 13 13 12 6 0.428571 0.372024 0.160714
+CD 19 14 15 14 16 13 5 0.755952 0.366071 0.154762
+AC and BD, AC only, BD only, neither 5 13 0 1
+near D raw n primary best mean ch3_mean true switched then balanced primary true switched
+AC 2 1 2 1 2 2 2 0.500000 0.500000 0.500000
+BD 2 2 2 2 2 4 2 1.000000 1.000000 0.500000
+AB 2 1 1 2 2 2 2 0.500000 0.500000 0.500000
+CD 2 2 1 0 1 1 0 1.000000 0.250000 0.000000
+AC and BD, AC only, BD only, neither 1 0 1 0

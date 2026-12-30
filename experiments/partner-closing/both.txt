@@ -1,0 +1,7 @@
+633 pairs 60 exchanges 12 days
+tempo  closing to the partner   +0.0156  p 0.122  one sign for each date 0.1780
+tempo  beyond own               +0.0135  p 0.152  one sign for each date 0.2349
+tempo  beyond moved partner     +0.0078  p 0.322  one sign for each date 0.2542
+shape  closing to the partner   +0.0180  p 0.038  one sign for each date 0.0532
+shape  beyond own               +0.0241  p 0.009  one sign for each date 0.0054
+shape  beyond moved partner     +0.0136  p 0.119  one sign for each date 0.0630

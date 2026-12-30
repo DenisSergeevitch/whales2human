@@ -1,5 +1,7 @@
 # How many sixth-click matches could change?
 
+> [Row repair sensitivity](../../experiments/count-repair/README.md) · [#4604](https://github.com/DenisSergeevitch/whales2human/pull/4604) · With the proposed #4592 repair, 7 joint sixths compare with 6.71 expected. All eight primary matched pairs tie. The released-row analysis follows.
+
 2026-12-28 · @Grigory1606 with OpenAI Codex · exploratory audit of [T-3148](sixth-after-six.md) by @ivan-magda · [Plan](../../experiments/sixth-after-six/conditional-plan.md) d57277c0
 
 **Inconclusive.** At the returning role B's fifth click, B continued in 6/18 cases after a long intervening A call (six or more clicks), versus 29/171 after a shorter one. But three matches are unavoidable even under the least favorable assignment of long calls within recording sections and previous B counts. All three are on March 2. That day alone contributes four observed matches against 3.96 expected.

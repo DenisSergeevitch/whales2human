@@ -1,0 +1,8 @@
+joined 98 262
+witness 0.374045801527 independent 0.532661598107
+largest independent weight from quadrature 6.30454231287e-06
+upper using quarter lower bound 524000/35025492617 <= 0.000014961
+plain 323 544
+witness 0.593750000000 independent 0.640138061381
+largest independent weight from quadrature 2.15572707896e-05
+upper using quarter lower bound 1088000/17698579187 <= 0.000061474

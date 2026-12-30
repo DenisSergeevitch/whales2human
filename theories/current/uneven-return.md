@@ -49,6 +49,8 @@ python3 -I experiments/uneven-return/extra.py "$D/S01/sperm-whale-dialogues.csv"
 
 The [later-date test](https://github.com/DenisSergeevitch/whales2human/pull/1898) missed the threshold against recent B. The [Hawaii direction test](https://github.com/DenisSergeevitch/whales2human/pull/1905) had too few stable returns. Keep the present result specific to its seven dates and original baselines.
 
+The [signed-order follow-up](../failed/uneven-opening-order.md) preserves A’s span and unevenness and reverses the order of its two gaps. On 65 scored returns from these same dates, B’s earlier order with A’s unevenness had lower error than A’s observed order (.04396 vs .04691). The unsigned forecast above is invariant to this reversal.
+
 ## Replay
 
 [S01](../../SOURCES.md#s01-dominica-dialogues) · Sharma, Gero, Payne, Gruber, Rus, Torralba and Andreas (2024), Project CETI and Dominica Sperm Whale Project, revision 7228c8eed2cc27ddd23b74c51aeccec9d762389e. Article CC BY 4.0, no separate table licence identified. Save the linked CSV outside the checkout as `$D/S01/sperm-whale-dialogues.csv`. Both programs verify the [planned](../../experiments/uneven-return/plan.md) SHA-256 before parsing. Python 3.11 or newer from the repository root.

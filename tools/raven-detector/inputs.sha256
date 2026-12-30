@@ -1,0 +1,20 @@
+# SHA-256 of what check.py fetches: hash, first and last byte, address. Sound: MBARI, Pacific Ocean Sound Recordings, CC BY 4.0, the first 20 minutes and 5 seconds of a day
+33eff9848a63e92c3898b03ea4147d83fe71b4926d569c407dc1268c1e40f8f1  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2015/12/MARS-20151201T000000Z-16kHz.wav
+dd18310f247ff09c0276b0e2b14bd8b616ee2f94be61a8e3eea93286bc9c2a1b  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2017/11/MARS-20171106T000000Z-16kHz.wav
+0e43db72d01303f1e58e35c6789a31ca11a83c2f290818f68ec3b9a85ab8265a  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2019/02/MARS-20190224T000000Z-16kHz.wav
+52f2a69d90c978aedd87c97fe1407eb2c3c0d7bc5f728220da4d6928e3639a6a  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2021/11/MARS-20211103T000000Z-16kHz.wav
+4d4b7896c338d78a763e4baa3a92b0b3ab8b4765ba6a3cd56cc38eaba7fdbf1a  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2022/02/MARS-20220227T000000Z-16kHz.wav
+2c09313724a2edd00b0d16547acd486caf04e8d9d7f471fd5e348343b5b85855  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/09/MARS-20160926T000000Z-16kHz.wav
+2e3c07491c95bf82f34b396480ba6ebda1c2c4cc27f0441a77ba857abdc2f4de  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/11/MARS-20161118T000000Z-16kHz.wav
+e1994ef00b83266a6573e1305b7d32bf564a25223d0e0b5cc96b7dae960227d6  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/12/MARS-20161211T000000Z-16kHz.wav
+bdc9699193690bb17a90eb305170d2e6fd26f16a6a8ce5929f03dc889b1d1207  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/12/MARS-20161231T000000Z-16kHz.wav
+ff74c523692eb8de67657e0f9d9057f4ea0d9a959215e0fe6e8ccf410656772b  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/01/MARS-20160130T000000Z-16kHz.wav
+570a05b3d23a9371a4173963b278205152bf67ab02038f1bb32c841b27538ed5  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/02/MARS-20160216T000000Z-16kHz.wav
+b69a5d6795870928deb9ba27cd3334ccaa9d75ca08516fc9e6c9d20b6ef6ef87  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/05/MARS-20160519T000000Z-16kHz.wav
+bd2562155bbdea32702a9178379b168e86ce169af6857015000403ecc1511e16  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/06/MARS-20160613T000000Z-16kHz.wav
+fc6f9fb169f328113707df078c899f0cc4da28dba4f1c8855fe0991e82ed0119  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/08/MARS-20160825T000000Z-16kHz.wav
+efe00351115469d33c6d85823dc25875b0f8de781a4f971730ff94bd1c690c1e  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/10/MARS-20161004T000000Z-16kHz.wav
+2b8e7873983ca22b63b74c539bacb50fed11159a287021cc473a959f22254ff5  0-57840331  https://pacific-sound-16khz.s3.us-west-2.amazonaws.com/2016/11/MARS-20161111T000000Z-16kHz.wav
+31eb7713058a549aa2cc4b8a0ec096ad1e88902c74ed6fccd65767a832fabd36  0-120000331  https://pacific-sound-2khz.s3.us-west-2.amazonaws.com/2017/11/MARS-20171101T000000Z-2kHz.wav
+# not fetched by check.py, the source of the settings for blue whales
+28ec14d42939e89e66ba38bb609ee007b8a8729554866e694ebd91c763ea457c  0-938422  https://www.mbari.org/wp-content/uploads/2021/11/Perillo_Mackenzie.pdf

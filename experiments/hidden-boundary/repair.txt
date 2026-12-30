@@ -1,0 +1,38 @@
+chosen tags: flagged, split, new parts 62 19 22
+gap sums {'chosen rows': 2918, 'cut deployments': 1, 'original blocks': 221, 'original starts': 2910, 'original changes': 1286, 'tied or invalid': 8}
+starts per date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+starts, blocks, possible joins 2851 216 54
+fixed H at zero 259.923001 threshold 337
+  used, joins, blocks, changes, reference, H 336 0 216 1266 1265.825196 0.174804
+  used, joins, blocks, changes, reference, H 337 0 216 1266 1266.396624 -0.396624
+rejoin H at zero 259.923001 threshold 237
+  used, joins, blocks, changes, reference, H 236 26 190 1270 1269.948829 0.051171
+  used, joins, blocks, changes, reference, H 237 26 190 1270 1270.721301 -0.721301
+reduction percent 29.673591 passes True
+starts, blocks, possible joins 1573 145 22
+fixed H at zero 143.284466 threshold 206
+  used, joins, blocks, changes, reference, H 205 0 145 701 700.948961 0.051039
+  used, joins, blocks, changes, reference, H 206 0 145 701 701.475277 -0.475277
+rejoin H at zero 143.284466 threshold 193
+  used, joins, blocks, changes, reference, H 192 9 136 703 702.517030 0.482970
+  used, joins, blocks, changes, reference, H 193 9 136 703 703.055492 -0.055492
+reduction percent 6.310680 passes False
+S01 {'chosen rows': 2918, 'cut deployments': 1, 'original blocks': 221, 'original starts': 2910, 'original changes': 1286, 'tied or invalid': 8}
+starts per date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+starts, blocks, possible joins 2851 216 54
+fixed H at zero 259.923001 threshold 337
+  used, joins, blocks, changes, reference, H 336 0 216 1266 1265.825196 0.174804
+  used, joins, blocks, changes, reference, H 337 0 216 1266 1266.396624 -0.396624
+rejoin H at zero 259.923001 threshold 237
+  used, joins, blocks, changes, reference, H 236 26 190 1270 1269.948829 0.051171
+  used, joins, blocks, changes, reference, H 237 26 190 1270 1270.721301 -0.721301
+reduction percent 29.673591 passes True
+starts, blocks, possible joins 1573 145 22
+fixed H at zero 143.284466 threshold 206
+  used, joins, blocks, changes, reference, H 205 0 145 701 700.948961 0.051039
+  used, joins, blocks, changes, reference, H 206 0 145 701 701.475277 -0.475277
+rejoin H at zero 143.284466 threshold 193
+  used, joins, blocks, changes, reference, H 192 9 136 703 702.517030 0.482970
+  used, joins, blocks, changes, reference, H 193 9 136 703 703.055492 -0.055492
+reduction percent 6.310680 passes False
+same ordered roles and gap categories True

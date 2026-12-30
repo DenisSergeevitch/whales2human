@@ -1,0 +1,11 @@
+grid L=3: 6 pair signatures, 12 possible triples, 0 equalities; both methods match
+grid L=6: 75 pair signatures, 375 possible triples, 1 equalities; both methods match
+grid L=12: 726 pair signatures, 7986 possible triples, 3 equalities; both methods match
+grid L=24: 6348 pair signatures, 146004 possible triples, 7 equalities; both methods match
+grid L=30: 12615 pair signatures, 365835 possible triples, 9 equalities; both methods match
+grid L=60: 104430 pair signatures, 6161370 possible triples, 19 equalities; both methods match
+grid L=61: 109800 pair signatures, 6588000 possible triples, 0 equalities; both methods match
+Formal d=0 and d=L/3 boundary identities verified (excluded).
+zero range grid L=4: 513 depth/onset pair signatures; 0 equalities, all at common onset
+zero range grid L=6: 6890 depth/onset pair signatures; 1 equalities, all at common onset
+zero range grid L=9: 71288 depth/onset pair signatures; 2 equalities, all at common onset

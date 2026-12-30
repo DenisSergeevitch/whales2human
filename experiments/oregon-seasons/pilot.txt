@@ -1,0 +1,33 @@
+             files  whole  gaps  clipped  noise  floor  clicks  ping  without_ping  knocks
+season                                                                                    
+2016 autumn     24     24     0        0  53.80  52.65   297.0   NaN            24       1
+2017 spring     24     24     0        0  51.45  50.45   734.5   NaN            24       0
+2021 autumn     24     24     0        0  53.15  51.80   340.0   NaN            24       0
+2022 autumn     24     24     0        0  51.65  50.75   336.0   NaN            24       0
+2022 spring     24     24     0        0  49.15  47.90  1695.5   NaN            24       1
+2023 spring     24     24     0        0  51.95  51.00   619.5   NaN            24       1
+what became of the trains:
+why          no train  unlike a whale  weak  whale  whale, but the station knocks
+season                                                                           
+2016 autumn        81               8    13     83                              7
+2017 spring        94               1    20     76                              1
+2021 autumn        72               3    21     96                              0
+2022 autumn        77               3    18     94                              0
+2022 spring       144               4    17     27                              0
+2023 spring       108               2     8     74                              0
+where the station knocks before anything is laid in, files: {'2016 autumn': 1, '2022 spring': 1, '2023 spring': 1} ; knocking only with the train, trains: {'2016 autumn': 4, '2017 spring': 2}
+percent of the trains found, by level:
+level          50    54    58    62   all
+season                                   
+2016 autumn  23.0  29.0  50.0  71.0  43.2
+2017 spring  27.0  31.0  48.0  52.0  39.6
+2021 autumn  33.0  42.0  58.0  67.0  50.0
+2022 autumn  27.0  38.0  56.0  75.0  49.0
+2022 spring   8.0   8.0  15.0  25.0  14.1
+2023 spring  15.0  38.0  46.0  56.0  38.5
+2016 autumn: 83 of 192 trains found in 24 whole files. 2017 spring: 76 of 192 in 24. Of the loudest 71% and 52%. passes
+2021 autumn: 96 of 192 trains found in 24 whole files. 2022 spring: 27 of 192 in 24. Of the loudest 67% and 25%. DOES NOT PASS
+2022 autumn: 94 of 192 trains found in 24 whole files. 2023 spring: 74 of 192 in 24. Of the loudest 75% and 56%. passes
+2016 autumn / 2017 spring: 1.09 (0.68 to 1.85)
+2021 autumn / 2022 spring: 3.56 (1.80 to 10.64)
+2022 autumn / 2023 spring: 1.27 (0.83 to 2.05)

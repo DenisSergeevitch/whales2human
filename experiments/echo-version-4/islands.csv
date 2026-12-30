@@ -1,0 +1,188 @@
+place,hydrophone,deployment,file,bytes,md5,by,score
+Howland,675,howland_a_01,howland_a/pipan_howland_a_01_200/audio/Howland_A_01_171103_051115.x.flac,295500587,rzbgLpAIYyonF29wthVVSA==,echo line,22.04
+Howland,675,howland_a_01,howland_a/pipan_howland_a_01_200/audio/Howland_A_01_171109_120615.x.flac,318834410,c0f4M5dZJmG/0a76VV99rA==,echo line,6.38
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_160912_085945.x.flac,287096950,TArB+7KMu2jjYCUi+tnY3g==,echo line,16.56
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_161226_121315.x.flac,282954226,hhcD8n6z43xZzXyfTMwv2w==,echo line,10.09
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170101_232900.x.flac,274203105,ToE2DDSlLihmpV2W3qfQAA==,echo line,18.44
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170202_223400.x.flac,290375498,4uj7dA5LbN4sLchjIgZd3g==,echo line,11.97
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170222_205630.x.flac,284890960,drgSvbBHDVXsfFuggp+7/Q==,echo line,16.31
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170310_081500.x.flac,282663822,o5CNYxf7ucvHooISCExcOA==,echo line,11.59
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170323_092300.x.flac,281846276,HtzjEhYqbftogjQ+nzgVMQ==,echo line,10.84
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170415_111900.x.flac,285085734,F2UQcGiwK0QwGr6MqcSGDg==,echo line,11.81
+Kauai,736,kauai_a_05,kauai_a/pipan_kauai_a_05_200/audio/Kauai_A_05_170521_163830.x.flac,283212160,6pswrPHfuL6sAjeK80ky2g==,echo line,9.73
+Kona,453,hawaii_k_07,hawaii_k/pipan_hawaii_k_07_200/audio/Hawaii_K_07_091206_115000.x.flac,497174088,yPdaWKKOZ6uZv63DeYJaHA==,echo line,10.71
+Kona,691,hawaii_k_27,hawaii_k/pipan_hawaii_k_27_200/audio/Hawaii_K_27_180207_123349.x.flac,232819996,tSm6i/fU3uDWd0enJ3tfew==,echo line,16.04
+Kona,691,hawaii_k_27,hawaii_k/pipan_hawaii_k_27_200/audio/Hawaii_K_27_180212_184850.x.flac,250413793,nw7PWQaVO5BbTwzyRJjfqA==,echo line,11.74
+Kona,691,hawaii_k_28,hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180513_151000.x.flac,275538908,SyaFIVq5L5d7OCbSuyCyhQ==,echo line,11.2
+Kona,691,hawaii_k_28,hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180806_122730.x.flac,283643542,soTiFdLHKNktobBSSCF2Ig==,echo line,13.88
+Kona,691,hawaii_k_28,hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180810_074230.x.flac,270918468,bZeNJrGJS9bLXwc9RmlHZA==,echo line,11.36
+Kona,691,hawaii_k_28,hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180824_035115.x.flac,275357297,oG6U8zE4jz5QxBl8Pwq43Q==,echo line,12.1
+Kona,691,hawaii_k_28,hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_181021_220615.x.flac,281266812,23KqufFj44kYZPeuh0iHwg==,echo line,12.07
+Kona,691,hawaii_k_29,hawaii_k/pipan_hawaii_k_29_200/audio/Hawaii_K_29_200_190203_121615.x.flac,277000460,5FuDSt6uVJ6WOWYJVcObpA==,echo line,11.07
+Kona,691,hawaii_k_29,hawaii_k/pipan_hawaii_k_29_200/audio/Hawaii_K_29_200_190221_132345.x.flac,284755568,o9m/wid6qoEE4hA9BB2J0g==,echo line,12.26
+Kona,691,hawaii_k_29,hawaii_k/pipan_hawaii_k_29_200/audio/Hawaii_K_29_200_190307_130115.x.flac,280308900,hUd8HlAQ2DWfT675MAIZ3g==,echo line,12.67
+Kona,716,hawaii_k_16,hawaii_k/pipan_hawaii_k_16_200/audio/Hawaii_K_16_140228_073115.x.flac,292630869,WUYz39Wf3YLzmXhfpav8fA==,echo line,16.47
+Kona,716,hawaii_k_17,hawaii_k/pipan_hawaii_k_17_200/audio/Hawaii_K_17_140330_095730.x.flac,315198085,j/0Tspdjqvf/mKjNOw23OQ==,echo line,13.1
+Kona,716,hawaii_k_26,hawaii_k/pipan_hawaii_k_26_200/audio/Hawaii_K_26_170801_061345.x.flac,311663374,Zyioq6To2LLG/i/g8TieHw==,echo line,16.35
+Kona,716,hawaii_k_26,hawaii_k/pipan_hawaii_k_26_200/audio/Hawaii_K_26_170804_141345.x.flac,247615253,t1x8AEcpD3nJeZ+MdyWIGQ==,echo line,11.77
+Kona,716,hawaii_k_26,hawaii_k/pipan_hawaii_k_26_200/audio/Hawaii_K_26_170811_153615.x.flac,253871593,Vs/il5UbmudU0X6llUHF+A==,echo line,14.75
+Kona,716,hawaii_k_26,hawaii_k/pipan_hawaii_k_26_200/audio/Hawaii_K_26_170827_190615.x.flac,246829364,6o3QJvLOMLlPZMTSxfT9mA==,echo line,14.93
+Kona,716,hawaii_k_26,hawaii_k/pipan_hawaii_k_26_200/audio/Hawaii_K_26_170901_132846.x.flac,249306170,97hFDr+iwpMGJBmmwesBVA==,echo line,11.1
+Kona,730,hawaii_k_22,hawaii_k/pipan_hawaii_k_22_200/audio/Hawaii_K_22_151125_084500.x.flac,286362419,FoNlWDNEG+4VknAQVRjI0w==,echo line,11.08
+Kona,730,hawaii_k_22,hawaii_k/pipan_hawaii_k_22_200/audio/Hawaii_K_22_160201_101500.x.flac,276524460,LTp2G2yityTY8PbgZyYoNw==,echo line,12.46
+Kona,730,hawaii_k_22,hawaii_k/pipan_hawaii_k_22_200/audio/Hawaii_K_22_160223_060845.x.flac,305488168,o7j9nYfW6EJL75ctrSvaVg==,echo line,11.52
+Kona,863,hawaii_k_30,hawaii_k/pipan_hawaii_k_30_200/audio/Hawaii_K_30_200_190602_085000.x.flac,285611266,PO+Xm5fR/WZZlTtmMX8FLw==,echo line,10.66
+Kona,863,hawaii_k_30,hawaii_k/pipan_hawaii_k_30_200/audio/Hawaii_K_30_200_190726_083845.x.flac,298264567,fvwAp4hgRL2zdpzPlW/e1w==,echo line,10.35
+Kona,863,hawaii_k_30,hawaii_k/pipan_hawaii_k_30_200/audio/Hawaii_K_30_200_190804_100845.x.flac,296390573,Rl1vLanj8iDKtjuw/aWNhA==,echo line,13.91
+Kona,863,hawaii_k_30,hawaii_k/pipan_hawaii_k_30_200/audio/Hawaii_K_30_200_190806_101615.x.flac,292610700,FQwGF5eXtlGIe89COThs6g==,echo line,19.15
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090518_122345.x.flac,530070605,M2WDzZ4V9cqELwzY5YqTSQ==,echo line,7.94
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090521_164115.x.flac,509123671,7Do0QlaEP2jJQVbW7hn8OQ==,echo line,13.49
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090526_054230.x.flac,500122493,cu95KkQEB/xk1KWm8oxbLQ==,echo line,10.45
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090529_061230.x.flac,497685255,7GNLdWghsPN5rEvu/ECUeQ==,echo line,21.22
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090530_110000.x.flac,498798038,qtsPVVo0/Om8SaeYD99aoQ==,echo line,10.24
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090604_111345.x.flac,500129215,EApIsi00YoLl8cw6lIs2bg==,echo line,7.22
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090608_192000.x.flac,490085320,pD2OCF7A0KYzk5eRlphafw==,echo line,12.63
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090617_222115.x.flac,498002592,Fr7r3QPhmDo/3BQRRXc3aw==,echo line,10.91
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090629_211115.x.flac,507972334,ONu17Ecl1kKX81h/fWgGSQ==,echo line,13.06
+Ladd,487,ladd_d_03,ladd_d/pipan_ladd_d_03_200/audio/Ladd_D_03_090801_104000.x.flac,503432641,GzQYZq5QbGv1j52g3aV5Tg==,echo line,11.46
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_091109_052115.x.flac,504321962,MlBi+vSfiRrcDQD0RClr2A==,echo line,20.76
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_091119_082230.x.flac,493249507,fwIKLC+fKHqlaMHVgxqn+g==,echo line,10.06
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_091205_222345.x.flac,507848568,Zt1dwdoIJ6SZyZlShJQ9FA==,echo line,8.22
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100117_024230.x.flac,496645908,pqlrKwLh0Oq6tpwBcyBCRg==,echo line,13.35
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100211_012230.x.flac,500791981,P1+8wG2jHc1bVVKaEQK9pQ==,echo line,13.23
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100226_120115.x.flac,526658753,uj30DlquvyyQSkrm2cHPNQ==,echo line,10.47
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100323_060000.x.flac,505638677,0IStsu7PseKn2Vdm6oH8LQ==,echo line,11.36
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100408_072345.x.flac,502486991,45TaGeljiAOpOeXdIc4zaw==,echo line,14.62
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100421_184000.x.flac,491288728,5AxKjBU3pB/ppaC8+UnFow==,echo line,10.1
+PHR A,487,phr_a_01,phr_a/pipan_phr_a_01_200/audio/PHR_A_01_100522_054230.x.flac,496061475,QI8xJ6KajWfWhD6CATg8fQ==,echo line,16.79
+PHR A,593,phr_a_06,phr_a/pipan_phr_a_06_200/audio/PHR_A_06_130511_150730.x.flac,262485360,DRD/Wuh9TN5Ms5ebupQ3jA==,echo line,8.69
+PHR A,595,phr_a_02,phr_a/pipan_phr_a_02_200/audio/PHR_A_02_100602_082615.x.flac,295568380,tVWCs/x5OOYrSsGc2Om+gw==,echo line,11.15
+PHR A,595,phr_a_02,phr_a/pipan_phr_a_02_200/audio/PHR_A_02_100611_120500.x.flac,327558107,glJFBmGAyauMA6NNtZ2Rfw==,echo line,13.01
+PHR A,595,phr_a_02,phr_a/pipan_phr_a_02_200/audio/PHR_A_02_100623_201500.x.flac,309829232,aQWA7F5HWmJ3H4EaTr8Ucw==,echo line,11.52
+PHR A,595,phr_a_02,phr_a/pipan_phr_a_02_200/audio/PHR_A_02_100707_160115.x.flac,288050477,K4vAUtn5aZrsKlr/T25EfA==,echo line,12.2
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_151104_183115.x.flac,304334995,jllU+9EikGMRC+c3ZK9SXA==,echo line,8.81
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_151110_170115.x.flac,310429586,Kb5qpYs2xjmPZMyibHbByw==,echo line,11.54
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_151119_183115.x.flac,315195233,pk4a1Mx1K9+iMliTEudBpw==,echo line,9.92
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160105_040344.x.flac,282401986,rzgY9TqAdQhoclmt/r667Q==,echo line,7.82
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160222_233345.x.flac,305230259,U2jfexXleafR245JCHod4g==,echo line,7.27
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160228_033115.x.flac,304508908,OAWSP36VQ/fX5D2rv+AR1g==,echo line,7.43
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160421_140115.x.flac,288991152,Ba6ZJeKfvUepSFenx/sZwQ==,echo line,7.73
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160426_100345.x.flac,286828158,erpDgv0S/e+aYyCp1/JHHA==,echo line,8.39
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160612_233345.x.flac,295676705,Pha/eZzsW3OEeWz9zcYhNQ==,echo line,8.21
+PHR B north,675,phr_b_09,phr_b/pipan_phr_b_09_200/audio/PHR_B_09_160804_013000.x.flac,299911892,M1OnNGE/1vhcST9OUBSENg==,echo line,12.3
+PHR B north,678,phr_b_10,phr_b/pipan_phr_b_10_200/audio/PHR_B_10_161205_010230.x.flac,310370138,9n+wYpUI1ghe9iLNFUR/EA==,echo line,9.11
+PHR B north,678,phr_b_10,phr_b/pipan_phr_b_10_200/audio/PHR_B_10_161218_020230.x.flac,299309761,7AbWlxLT9WyiVUq0LPF8gg==,echo line,7.17
+PHR B north,678,phr_b_10,phr_b/pipan_phr_b_10_200/audio/PHR_B_10_170114_180000.x.flac,308915186,gYhl63JQzu8QpXIiy7dkjA==,echo line,8.78
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_141029_014230.x.flac,300637109,5qDm4zfEDJ4DMsSDkRCIFg==,echo line,13.93
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150226_220000.x.flac,274526615,kg7gZ7einhBvWVVZt/ljKQ==,echo line,10.58
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150313_020000.x.flac,285719257,wbtOTsEzJfs0GPl/cAkquw==,echo line,9.46
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150321_200000.x.flac,286446521,u0cvxhRPHqLRer2aYPQcwQ==,echo line,8.53
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150427_104230.x.flac,307461393,BTxJWZMCCKnTmbr12yzM0A==,echo line,10.93
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150503_092000.x.flac,274564166,IUFJmC7fBwjqf0G1Abmmdg==,echo line,13.39
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150521_172000.x.flac,282956448,2Ovxp1BCjRvz/XndmRBQ+w==,echo line,11.96
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150605_144230.x.flac,290478228,O7lJV9vo41gwuWAAqDnmcw==,echo line,15.58
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150619_084230.x.flac,289387096,zxI0LI+9wn/SJsYh0l9JzA==,echo line,8.23
+PHR B north,716,phr_b_08,phr_b/pipan_phr_b_08_200/audio/PHR_B_08_150707_030115.x.flac,282443464,JU/CfBW3vXJfcgCD87xb9Q==,echo line,18.57
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_181023_190230.x.flac,272990376,b1qFj11P5tWKw/cCM+Jn8w==,echo line,9.09
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_181214_030000.x.flac,268383464,Zzj/73WhFpU4iIfEL55hhA==,echo line,6.29
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_190118_170345.x.flac,272928422,o+9+UMwHuEqWfcUjwFydng==,echo line,7.95
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_190211_100345.x.flac,284567417,LC468+1Tg8+5vZTjBtkNsA==,echo line,6.46
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_190326_093230.x.flac,295835195,7t0/rCbzo78IfUl8kxdrcg==,echo line,6.63
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_190504_123345.x.flac,278025731,hb3kmP9IgUT5EAeJ6MKDPA==,echo line,6.05
+PHR B south,668,phr_b_12,phr_b/pipan_phr_b_12_200/audio/PHR_B_12_190608_063230.x.flac,276987344,w+tewvhQLGoViEGnv0XHTg==,echo line,13.36
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_220915_082845.x.flac,280451536,xnw2bDPwAUAOGD+JyPZhEQ==,loud clicks a minute,40.0
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_220928_231615.x.flac,300887253,V34ZpVqepds6tHlWLha0Yw==,loud clicks a minute,100.0
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_221222_150230.x.flac,316940501,oh/alLP593k2lSXuvcKGnQ==,loud clicks a minute,160.0
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230225_125615.x.flac,306977457,1kLjwWKlTzblrMM4G3JGZA==,loud clicks a minute,73.33
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230305_082230.x.flac,294390204,NyjrB8X8tOhrz1f4sYusdQ==,loud clicks a minute,46.67
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230319_153000.x.flac,307479555,V3wMURccg4mp36gEjKwPcw==,loud clicks a minute,193.33
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230429_213115.x.flac,282519230,CfWYQCSWGa8EAFI7oZCgxg==,loud clicks a minute,26.67
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230521_124730.x.flac,296013373,Q705G4r88XENfxCQ7uBpeA==,loud clicks a minute,20.0
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230528_152500.x.flac,295062205,XhpeBdvL4/MtsahYdi8T7A==,loud clicks a minute,33.33
+PHR B south,678,phr_b_15,phr_b/pipan_phr_b_15_200/audio/PHR_B_15_230602_210230.x.flac,283417552,1Wx8FOLVi2k1UsfKRpndUw==,loud clicks a minute,86.67
+PHR B south,695,phr_b_11,phr_b/pipan_phr_b_11_200/audio/PHR_B_11_170914_230000.x.flac,277190086,3OsarAlROkUIMLmVZHMDmg==,echo line,14.53
+PHR B south,695,phr_b_11,phr_b/pipan_phr_b_11_200/audio/PHR_B_11_170920_170000.x.flac,273346710,nVXR0wm8yNH7BjfquFmOew==,echo line,6.37
+PHR B south,695,phr_b_11,phr_b/pipan_phr_b_11_200/audio/PHR_B_11_180122_040000.x.flac,269869190,0zgjIvq3nyGDmTj8XryMGQ==,echo line,6.2
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_191116_151615.x.flac,284616625,bkQrb6Z/eO6WudZyFbFZWg==,loud clicks a minute,46.67
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_191117_153845.x.flac,283060786,yxIkaSKK6f+2oi0tx1NMvQ==,loud clicks a minute,53.33
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_200304_155000.x.flac,300780574,Ayk2RwC0ZnVpaeRJOZYPww==,loud clicks a minute,46.67
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_200519_004500.x.flac,300528262,7zO0w6QXFfnoMTGJNB+80w==,loud clicks a minute,173.33
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_200607_072345.x.flac,283117827,vt4429OVjEWxM1tBKAAEAg==,loud clicks a minute,53.33
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_200608_113115.x.flac,278911153,otWKqp+4afG3F0W90zxjlg==,loud clicks a minute,253.33
+PHR B south,695,phr_b_13,phr_b/pipan_phr_b_13_200/audio/PHR_B_13_200623_001615.x.flac,308552568,a476GRDMqiLtG5/J4FlPeg==,loud clicks a minute,240.0
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240227_005000.x.flac,307273278,dcBf2o+Se0id3+SLKKrVKg==,loud clicks a minute,13.33
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240309_180500.x.flac,326989423,E3I62Iis0HckE0Zobla8kQ==,loud clicks a minute,186.67
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240315_052000.x.flac,317522088,zmw4AZX228JxIcpFIKHcwA==,loud clicks a minute,93.33
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240320_142845.x.flac,326563591,Y4oAsC7AMz+BdjEF4xiuDA==,loud clicks a minute,13.33
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240417_190845.x.flac,326839010,u9b39HlyZAowfhvzfSO1WA==,loud clicks a minute,80.0
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240526_071730.x.flac,347331043,bnCP55BLzrtphDQ9dj1SgA==,loud clicks a minute,186.67
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240616_053500.x.flac,321422517,xBdxxgvgdRVPC5fZotoEGw==,loud clicks a minute,133.33
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240619_122000.x.flac,314565284,HtSWcDSWzfP71Qn8rvmLzg==,loud clicks a minute,60.0
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240626_184230.x.flac,326902817,0VvclfgubNjRkDLpc7mQrA==,loud clicks a minute,80.0
+PHR B south,993,phr_b_16,phr_b/pipan_phr_b_16_200/audio/PHR_B_16_240810_013730.x.flac,307233262,qD+Vmxw/JDINInozK0JuDw==,loud clicks a minute,33.33
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_120710_141315.x.flac,287441541,7rIhch75vk+YyGHa0g4stg==,echo line,13.44
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_120820_205515.x.flac,328964416,Mn4zxtVAkR1I5duonVMRLQ==,echo line,11.52
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_120914_001430.x.flac,296291212,NQISK/IKfDWUB0kCW7FAhw==,echo line,12.87
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_121010_040345.x.flac,305087117,upk+pzXogHAGu1EAhg9JxQ==,echo line,12.14
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_121112_051200.x.flac,299278220,3YJ/99EeEgbEZOL60Q7cyg==,echo line,10.13
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_130126_141800.x.flac,299953295,A2gk/boCgW4zgY7L6sCxcw==,echo line,9.92
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_130210_081800.x.flac,299764308,X9BHHRGUPMqPBzY1HDIOFA==,echo line,14.92
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_130220_100715.x.flac,302899664,3ypumt+I6BMC8F+y/pweJA==,echo line,13.28
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_130223_143715.x.flac,302702477,W6a8beACM2OAWR55wVe8LA==,echo line,13.39
+Saipan,583,saipan_a_03,saipan_a/pipan_saipan_a_03_200/audio/Saipan_A_03_130304_160715.x.flac,289435728,pe6VFMDQbJo92ov8r9dbOg==,echo line,10.1
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150710_181945.x.flac,294408295,juF/blFi8kdiVBVDQ85nDQ==,echo line,11.21
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150714_150445.x.flac,282104818,DU2IFmrW/CPFyriIfBEGIw==,echo line,10.58
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150720_211345.x.flac,276102062,7wQ3Um7SmjrJgR23MjAVvw==,echo line,11.17
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150726_013545.x.flac,279889010,YCvahWaipl9ckr1jS2KHHA==,echo line,13.82
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150727_054245.x.flac,279052623,SCr7nT8oz4cjKW6V1fpM/g==,echo line,10.67
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150826_063200.x.flac,276841722,h1E1Mg2Z6EclWnFOtd8BoQ==,echo line,10.62
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150830_224715.x.flac,279363721,aSu8cUVCoERRcOs/xQWqFA==,echo line,12.01
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_150906_000215.x.flac,278001205,5NK6xUadut8ihyPv6Qlxdg==,echo line,15.47
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_160411_222000.x.flac,288124261,iipD9kjJWDheLNqr7vfpqg==,echo line,10.7
+Saipan,668,saipan_a_06,saipan_a/pipan_saipan_a_06_200/audio/Saipan_A_06_160430_014630.x.flac,293343805,Ph54pwL5w3k+pl+4KFmwmg==,echo line,11.29
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_160531_073700.x.flac,271939121,oocAqoLmh0zwN3LwlLPKMg==,echo line,14.46
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_160617_124515.x.flac,285381992,lnBPrkqXtessnnApZSUmVQ==,echo line,12.34
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_160909_175200.x.flac,285181714,knTH2yZuyXieVgh1ASc3SQ==,echo line,11.42
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170126_145030.x.flac,306948540,H1drtygC4d2AdpLR7+6SKg==,echo line,11.11
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170301_172700.x.flac,293396796,EMrD6AvoTPl6YaGD2fmM7w==,echo line,13.7
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170307_074630.x.flac,287980959,4QtV33CPEoYtfvGm6LZSew==,echo line,14.29
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170311_183130.x.flac,274507430,Yu7U9Q+vo0krpLGgwTzoDw==,echo line,13.65
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170418_054145.x.flac,295896599,spIqfcMj0PATxYOpeZA6YQ==,echo line,15.92
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170426_122015.x.flac,289339523,GZMdnk8PN/phoYSSSj077g==,echo line,15.09
+Saipan,691,saipan_a_07,saipan_a/pipan_saipan_a_07_200/audio/Saipan_A_07_170508_142445.x.flac,283944558,PzuK9jZ3xNSNJtHiHQ0y5w==,echo line,12.8
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_140720_130030.x.flac,299156380,DhvWQ21+FDOyCZQoiOamIQ==,echo line,10.87
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_140721_170030.x.flac,303620770,D4Kd/xfaLYf3GB8XknyRvw==,echo line,13.96
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_140924_132730.x.flac,304175389,Mi4lZleCEwhcCyMa2+WsRg==,echo line,10.04
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150116_102930.x.flac,314080498,B0HYcpQQAt8cDqnOy/uVpA==,echo line,19.97
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150205_191115.x.flac,301968517,iyLk4GGVV7PBURd3WEtM2Q==,echo line,8.5
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150207_145615.x.flac,308584037,qKpui+aVz6ckywjjThut6w==,echo line,9.11
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150216_104115.x.flac,307367407,8wD2f0l4TxkGTd1HhFQt2g==,echo line,26.46
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150317_132300.x.flac,288740298,rqOnxQ3vn5citNbnG05iUg==,echo line,8.32
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150319_132930.x.flac,287403107,vS9RNOWjjMmGynP1/5k+mg==,echo line,9.16
+Saipan,695,saipan_a_05,saipan_a/pipan_saipan_a_05_200/audio/Saipan_A_05_150416_041745.x.flac,299120539,RymiyfUU/qP/W7bMJ/LhLQ==,echo line,8.32
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_120524_040345.x.flac,303051895,4XZCA3RiqhyGe69MTKbClA==,echo line,6.57
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_120603_040345.x.flac,296131720,q8AhjD0PEuOHAeile8hkLQ==,echo line,6.46
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_120722_033230.x.flac,299524490,t4ZGvvaB62QW0OcjCfJMyQ==,echo line,7.26
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_120813_060115.x.flac,292997852,mK+L08zpgabJuu20oArcig==,echo line,6.67
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_121104_043345.x.flac,300539800,1UgZbQZZd9LQ7J0qfyRIcw==,echo line,6.75
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_121115_103345.x.flac,300111810,9psMzFhmhmwVGcQwj8MdEw==,echo line,12.87
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_121119_233115.x.flac,297281277,vPP9L+iM5BkeM+GJoJ41tg==,echo line,6.41
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_121121_053115.x.flac,297212991,bwZSf8xtjXbQzrp8ww06Lw==,echo line,6.08
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_121128_023115.x.flac,287386615,dZwtcL0xEWDwRguFya3/+w==,echo line,6.51
+Wake east,599,wake_s_04,wake_s/pipan_wake_s_04_200/audio/Wake_S_04_121130_143115.x.flac,296344115,mnTpoR9tH0dzVJbiYbFsVg==,echo line,8.42
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_140629_200000.x.flac,341182505,j0Es4YSLZfxBzqmW0Akpyw==,echo line,6.29
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_140727_153000.x.flac,331092435,TyNXA3FnHkOtq3K4IHF2SQ==,echo line,8.8
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_141014_200230.x.flac,330795919,c+OxsUCWPEK68Yv8gcH4AQ==,echo line,11.03
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_141019_050230.x.flac,330793025,JvjKpVEzWIeGoFQ/37Kwbw==,echo line,11.48
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_141028_043000.x.flac,330393783,LE4QNmkBjsKnEeebwx1DQg==,echo line,11.95
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_141029_063230.x.flac,330765385,PZKamPoRYIzkGcoZVQCBZg==,echo line,6.85
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_141111_060000.x.flac,332701686,QPEyvJxIDG/CIOOPwQaCaA==,echo line,7.16
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_141121_020230.x.flac,330564184,xso/up7guh2vnez/5MypVA==,echo line,9.04
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_150302_033345.x.flac,332652575,6c804Wgfbhe1LFLitpiENA==,echo line,9.61
+Wake east,730,wake_s_05,wake_s/pipan_wake_s_05_200/audio/Wake_S_05_150323_060115.x.flac,332157021,iojzlSXdP31Zrgdgd9/dzA==,echo line,6.75
+Wake west,593,wake_s_01,wake_s/pipan_wake_s_01_200/audio/Wake_S_01_100307_235229.x.flac,313037982,j05ls/h0qjowSlvVPGEk7A==,echo line,7.68
+Wake west,593,wake_s_01,wake_s/pipan_wake_s_01_200/audio/Wake_S_01_100328_023230.x.flac,308584954,yCvgEAAd6aDjkyvLGu/j+g==,echo line,9.56
+Wake west,593,wake_s_01,wake_s/pipan_wake_s_01_200/audio/Wake_S_01_100330_005000.x.flac,311785572,nuxdPTEdENsVL/fgOhYhtw==,echo line,6.63
+Wake west,593,wake_s_01,wake_s/pipan_wake_s_01_200/audio/Wake_S_01_100331_064959.x.flac,296544468,T8mzcPgTjSD5Ag+9dzEtcQ==,echo line,6.96
+Wake west,593,wake_s_01,wake_s/pipan_wake_s_01_200/audio/Wake_S_01_100407_213345.x.flac,304306435,tGC3CVXtNmBTOAbRgKqpxA==,echo line,6.24
+Wake west,593,wake_s_01,wake_s/pipan_wake_s_01_200/audio/Wake_S_01_100420_101114.x.flac,311051486,7WBejFJFL52qSVJhbJnJUQ==,echo line,6.95

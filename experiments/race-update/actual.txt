@@ -1,0 +1,61 @@
+constant clocks, independent and correlated ranks, changed rates passed
+original date candidates rejected changed end observed resolved long quiet control
+061 0 0 0 0 0 0 0 0 0
+078 0 0 0 0 0 0 0 0 0
+085 0 0 0 0 0 0 0 0 0
+090 0 0 0 0 0 0 0 0 0
+091 0 0 0 0 0 0 0 0 0
+097 0 0 0 0 0 0 0 0 0
+100 0 0 0 0 0 0 0 0 0
+103 0 0 0 0 0 0 0 0 0
+106 0 0 0 0 0 0 0 0 0
+114 0 0 0 0 0 0 0 0 0
+115 0 0 0 0 0 0 0 0 0
+119 0 0 0 0 0 0 0 0 0
+134 0 0 0 0 0 0 0 0 0
+all 0 0 0 0 0 0 0 0 0
+date lines delta cues resolved long quiet W_A C_A W_B C_B hazard_error independence
+all 0 0 n/a
+resolved 0 0 n/a
+long 0 0 n/a
+quiet 0 0 n/a
+both date candidates rejected changed end observed resolved long quiet control
+061 0 0 0 0 0 0 0 0 0
+078 0 0 0 0 0 0 0 0 0
+085 0 0 0 0 0 0 0 0 0
+090 0 0 0 0 0 0 0 0 0
+091 0 0 0 0 0 0 0 0 0
+097 0 0 0 0 0 0 0 0 0
+100 0 0 0 0 0 0 0 0 0
+103 0 0 0 0 0 0 0 0 0
+106 0 0 0 0 0 0 0 0 0
+114 0 0 0 0 0 0 0 0 0
+115 0 0 0 0 0 0 0 0 0
+119 0 0 0 0 0 0 0 0 0
+134 0 0 0 0 0 0 0 0 0
+all 0 0 0 0 0 0 0 0 0
+date lines delta cues resolved long quiet W_A C_A W_B C_B hazard_error independence
+all 0 0 n/a
+resolved 0 0 n/a
+long 0 0 n/a
+quiet 0 0 n/a
+s01-time date candidates rejected changed end observed resolved long quiet control
+061 0 0 0 0 0 0 0 0 0
+078 0 0 0 0 0 0 0 0 0
+085 0 0 0 0 0 0 0 0 0
+090 0 0 0 0 0 0 0 0 0
+091 0 0 0 0 0 0 0 0 0
+097 0 0 0 0 0 0 0 0 0
+100 0 0 0 0 0 0 0 0 0
+103 0 0 0 0 0 0 0 0 0
+106 0 0 0 0 0 0 0 0 0
+114 0 0 0 0 0 0 0 0 0
+115 0 0 0 0 0 0 0 0 0
+119 0 0 0 0 0 0 0 0 0
+134 0 0 0 0 0 0 0 0 0
+all 0 0 0 0 0 0 0 0 0
+date lines delta cues resolved long quiet W_A C_A W_B C_B hazard_error independence
+all 0 0 n/a
+resolved 0 0 n/a
+long 0 0 n/a
+quiet 0 0 n/a

@@ -1,0 +1,41 @@
+24 exact R,H,gap,legacy,transferred terms match T-4535 replay
+case 9
+  main original readings / coupled enlarged 26.47073 21.71139
+  short original readings / coupled enlarged -22.04809 -26.28337
+  yaw15 original readings / coupled enlarged 8.21118 5.99302
+  ray10 original readings / coupled enlarged -12.77338 -20.60715
+  combined original readings / coupled enlarged -20.61661 -26.78113
+  minus 20191028 2892 1724 direct projected joint-primary joint-enlarged 25.5742 34.2278 35.4238 20.9292
+  minus 20191030 2893 1724 direct projected joint-primary joint-enlarged 25.2777 33.8911 35.1188 20.6693
+  minus 20191101 2892 1724 direct projected joint-primary joint-enlarged 25.5742 34.2278 35.4238 20.9292
+  minus 20191102 2895 1724 direct projected joint-primary joint-enlarged 24.6882 33.2220 34.5107 20.1506
+  minus 20191104 2881 1723 direct projected joint-primary joint-enlarged 28.7555 37.8374 38.6942 23.7187
+  minus 20191105 2889 1724 direct projected joint-primary joint-enlarged 26.4707 35.2464 36.3418 21.7113
+  minus 20191106 2889 1724 direct projected joint-primary joint-enlarged 26.4707 35.2464 36.3418 21.7113
+  minus 20191111 2889 1724 direct projected joint-primary joint-enlarged 26.4707 35.2464 36.3418 21.7113
+direct range 24.688289 28.755590 passed 8
+project range 33.222067 37.837479 passed 8
+joint-primary range 34.510714 38.694217 passed 8
+joint-enlarged range 20.150680 23.718707 passed 8
+without T3198, case 9 only {384: 2889, 705: 1724} 26.470 21.711
+without hum files this case is absent
+case 18
+  main original readings / coupled enlarged 15.22947 20.70935
+  short original readings / coupled enlarged -25.01772 -25.60783
+  yaw15 original readings / coupled enlarged -1.69271 3.01802
+  ray10 original readings / coupled enlarged -21.08599 -25.76803
+  combined original readings / coupled enlarged -27.34039 -30.98980
+  minus 20191028 2892 1719 direct projected joint-primary joint-enlarged 14.8007 23.6840 28.0697 20.2989
+  minus 20191030 2894 1719 direct projected joint-primary joint-enlarged 14.5029 23.3179 27.8161 20.0659
+  minus 20191031 2892 1724 direct projected joint-primary joint-enlarged 16.2005 25.3263 29.6418 21.7685
+  minus 20191102 2907 1718 direct projected joint-primary joint-enlarged 12.3934 20.7459 25.9200 18.3187
+  minus 20191104 2884 1714 direct projected joint-primary joint-enlarged 14.6134 23.5336 27.5251 19.7719
+  minus 20191105 2891 1723 direct projected joint-primary joint-enlarged 16.0730 25.1854 29.4566 21.5930
+  minus 20191106 2891 1724 direct projected joint-primary joint-enlarged 16.3570 25.5189 29.7734 21.8891
+  minus 20191111 2891 1723 direct projected joint-primary joint-enlarged 16.0730 25.1854 29.4566 21.5930
+direct range 12.393463 16.357073 passed 4
+project range 20.745905 25.518970 passed 8
+joint-primary range 25.920068 29.773469 passed 8
+joint-enlarged range 18.318707 21.889115 passed 8
+without T3198 this case is absent
+without hum files this case is absent

@@ -122,6 +122,6 @@ T-4386's own recordings can be asked who goes down. If the echo of the call itse
 
 ## What would settle it
 
-- **Whales off the Azores.** The drawing of seven tags of August 2010 marks depth and own codas. The test is [fixed as a program](../../experiments/who-turns/azores.py) and has not been run: we do not have the thesis, and its archive does not let programs in. Whoever has it can run it.
+- **Whales off the Azores.** The drawing of seven tags of August 2010 marks depth and own codas. The test was [fixed as a program](../../experiments/who-turns/azores.py) and @sergekzhr has run it once, on 29 December 2026: [no difference shown](azores-coda-dives.md), +.092, chance .037 where .025 was asked.
 - **One question for new tags,** found after this count: does a whale that is at the surface when another one calls stay for six minutes and leave in the next six?
 - **More tags with codas and depth.** With twice the days the test would find a call that sends down every fourth whale in about six studies of ten, by a rough calculation.

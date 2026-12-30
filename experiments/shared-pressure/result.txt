@@ -1,0 +1,42 @@
+078 uncertain 0 wrong -/+60 0 0 tight lost R/U 0 0
+090 uncertain 0 wrong -/+60 0 0 tight lost R/U 0 0
+091 uncertain 0 wrong -/+60 0 0 tight lost R/U 0 0
+{'count': 11, 'dispute': 4, 'edges': 245, 'flags': 1, 'kept': 123, 'no reference': 21, 'role': 107, 'spacing': 33}
+scores, unique targets 314 191
+date subset R same future span full dateOnly -60 +60 commonAlwaysEver independentAlwaysEver
+078 all 6 3 5 5 5 1 0 0 5 5 5 5
+078 recent 3 2 3 3 3 0 0 0 3 3 3 3
+078 other 3 1 2 2 2 1 0 0 2 2 2 2
+090 all 72 41 58 58 68 4 10 7 51 63 44 68
+090 recent 53 35 45 45 53 0 7 7 41 49 36 53
+090 other 19 6 13 13 15 4 3 0 10 14 8 15
+091 all 45 24 39 39 42 3 9 10 38 40 26 42
+091 recent 34 19 31 31 34 0 5 9 31 32 20 34
+091 other 11 5 8 8 8 3 4 1 7 8 6 8
+sum all 123 68 102 102 115 8 19 17 94 108 75 115
+sum recent 90 56 79 79 90 0 12 16 75 84 59 90
+sum other 33 12 23 23 25 8 7 1 19 24 16 25
+March R line, recent, U line and U minus R ticks for future hits
+1333 0 [(1334, 26)]
+1334 1 [(1334, 0)]
+1335 1 [(1334, -21)]
+1478 0 []
+1482 1 [(1482, 0)]
+1484 0 [(1484, 0)]
+omitting each date, micro-Brier -474.0 7515.0 7480.0
+comparison removed recent gain in micro-Brier and rounding bound
+original 0 0 4840.333 +/- 1.000
+anchor 3 2 3121.556 +/- 0.889
+shift -600 0 0 4840.333 +/- 1.000
+shift -5 5 3 -316.000 +/- 0.667
+shift -4 5 3 -316.000 +/- 0.667
+shift -3 5 3 -316.000 +/- 0.667
+shift -2 5 3 -316.000 +/- 0.667
+shift -1 5 3 -316.000 +/- 0.667
+shift 0 5 3 -316.000 +/- 0.667
+shift 1 5 3 -316.000 +/- 0.667
+shift 2 5 3 -316.000 +/- 0.667
+shift 3 5 3 -316.000 +/- 0.667
+shift 4 5 3 -316.000 +/- 0.667
+shift 5 5 3 -316.000 +/- 0.667
+shift 600 0 0 4840.333 +/- 1.000

@@ -1,0 +1,63 @@
+tags 2014-16 rows 3880 rejected {'alone': 363, 'collision': 6, 'crowded': 34, 'echo': 1, 'margin': 20, 'not_five': 910, 'not_target': 2112, 'outside': 359, 'tiny': 1} eligible 74
+file group k2 k3 ceiling edges pairs
+sw061b 2015-03-02 16 3 3 1 1
+sw078a 2015-03-19 1 1 1 0 0
+sw078b 2015-03-19 0 0 0 0 0
+sw078c 2015-03-19 1 1 1 0 0
+sw085a 2015-03-26 16 9 9 18 6
+sw090a 2015-03-31 0 1 0 0 0
+sw090b 2015-03-31 0 0 0 0 0
+sw091a 2015-04-01 0 0 0 0 0
+sw091b 2015-04-01 1 1 1 0 0
+sw097a 2015-04-07 0 0 0 0 0
+sw100a 2015-04-10 2 1 1 2 1
+sw100b 2015-04-10 3 1 1 0 0
+sw103a 2016-04-12 4 0 0 0 0
+sw106a 2014-04-16 0 0 0 0 0
+sw106b 2014-04-16 2 3 2 2 2
+sw114a 2014-04-24 0 0 0 0 0
+sw114b 2014-04-24 2 2 2 3 2
+sw115b 2016-04-24 0 0 0 0 0
+sw119a 2014-04-29 0 0 0 0 0
+sw119b 2014-04-29 0 0 0 0 0
+sw133a 2016-05-12 1 2 1 1 1
+sw133b 2016-05-12 0 0 0 0 0
+sw134a 2016-05-13 0 0 0 0 0
+supported groups 6 pairs 13 best two-sided tail 0.03125 gate False
+omit 2014-04-16 remaining 11 pairs 5 groups
+omit 2014-04-24 remaining 11 pairs 5 groups
+omit 2014-04-29 remaining 13 pairs 6 groups
+omit 2015-03-02 remaining 12 pairs 5 groups
+omit 2015-03-19 remaining 13 pairs 6 groups
+omit 2015-03-26 remaining 7 pairs 5 groups
+omit 2015-03-31 remaining 13 pairs 6 groups
+omit 2015-04-01 remaining 13 pairs 6 groups
+omit 2015-04-07 remaining 13 pairs 6 groups
+omit 2015-04-10 remaining 12 pairs 5 groups
+omit 2016-04-12 remaining 13 pairs 6 groups
+omit 2016-04-24 remaining 13 pairs 6 groups
+omit 2016-05-12 remaining 12 pairs 5 groups
+omit 2016-05-13 remaining 13 pairs 6 groups
+REHEARSAL: support only
+birth 2023 rows 5728 rejected {'alone': 1782, 'collision': 1, 'crowded': 1025, 'echo': 3, 'margin': 41, 'not_five': 1095, 'outside': 1505, 'tiny': 12} eligible 264
+file group k2 k3 ceiling edges pairs
+CETI23-277 birth 16 5 5 1 1
+CETI23-278 birth 20 10 10 12 5
+CETI23-279 birth 14 4 4 6 3
+CETI23-280 birth 3 0 0 0 0
+CETI23-281 birth 4 4 4 0 0
+CETI23-282 birth 9 4 4 3 2
+CETI23-283 birth 6 0 0 0 0
+CETI23-285 birth 12 10 10 6 5
+CETI23-286 birth 4 3 3 4 3
+CETI23-287 birth 17 6 6 2 2
+CETI23-288 birth 3 4 3 1 1
+CETI23-289 birth 3 3 3 1 1
+CETI23-290 birth 6 3 3 2 2
+CETI23-291 birth 1 2 1 0 0
+CETI23-292 birth 28 19 19 34 13
+CETI23-293 birth 20 12 12 17 6
+CETI23-294 birth 6 3 3 6 3
+supported groups 1 pairs 47 best two-sided tail 1 gate False
+omit birth remaining 0 pairs 0 groups
+REHEARSAL: support only

@@ -58,3 +58,7 @@ naturally slow. We have no field estimate of missed whales, groups,
 communication or behavior. A stronger test would vary level within
 each of a new set of verified fast and slow sources in matched
 backgrounds and keep independent timing and level references.
+
+## Does the tracker also shorten retained trains?
+
+On the same 66 calibration donors, [T-2986](../../experiments/lander-faint-span/README.md) compared the intact train at planted 14 and 20 dB. Among 57 donors with usable pace tracks at both levels, 32 spans contracted by at least 10% and two extended by the reverse ratio. The detector can shorten the visible span even when its pace screen still passes. Before interpreting a track boundary as a change in behavior, compare both edge errors against independent first and last click times across receiver levels.

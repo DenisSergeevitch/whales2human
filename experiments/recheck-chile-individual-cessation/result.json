@@ -1,0 +1,35 @@
+{
+  "after": {
+    "active": 31,
+    "ambiguous": 21,
+    "quiet": 10,
+    "range": [
+      "10/31",
+      "1"
+    ]
+  },
+  "before": {
+    "active": 32,
+    "ambiguous": 24,
+    "quiet": 8,
+    "range": [
+      "1/4",
+      "1"
+    ]
+  },
+  "bouts": 66,
+  "days": 5,
+  "direction": "UNRESOLVED",
+  "group_proxy": "9/124",
+  "groups": 4,
+  "individual_contrast_range": [
+    "-21/31",
+    "3/4"
+  ],
+  "turnover_tipping_point": {
+    "after_turnovers": 0,
+    "before_turnovers": 3,
+    "contrast": "-21/992",
+    "previous_contrast": "5/496"
+  }
+}

@@ -34,7 +34,7 @@ value enters the prediction. Overlapping annotation, propagation delay
 and actual reception remain unresolved. Negative flags allow ongoing buzzes.
 
 | Experiment and B tags | Rows | B coverage | Depth | <6 strokes | A unavailable | A invalid | Eligible | Previous A positive | Cue / control |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 · 241a/b |2660|604|713|490|36|2|815|295|107 / 413|
 | 3 · 244a,245a |2848|514|725|1036|394|25|154|30|15 / 109|
 | 8 · 255b/c |1551|234|380|566|22|0|349|86|17 / 246|

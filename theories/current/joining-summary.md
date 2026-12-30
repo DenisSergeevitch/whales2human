@@ -133,6 +133,7 @@ Pages that test whether, when or why two whales start within a second of each ot
 | [T-1068](remote-join.md) | In remote recordings? | Not seen, undecided |
 | [T-1437](near-join.md) | Off Hawaii, four encounters? | Not seen, undecided |
 | [T-1475](../failed/hawaii-within-group-join.md) | Off Hawaii, inside a group? | Not seen, undecided |
+| [T-1090 follow-up](hawaii-ipi-split-witness.md) | Can the front phone confirm close-bearing pulse-spacing splits? | 114/229 transferred against 34.99% shuffled on the same encounter. Caller identity remains open. |
 | [T-1081](listener-rule.md) | Does guessing the caller hide it? | Perhaps in part, undetermined |
 | [T-1090](../failed/distant-groups.md) | Between groups kilometres apart? | Not seen on one day |
 | [T-865](lead-placebo.md) | Heard, or not yet heard? | Heard is ahead in 2014–2016, but both go with a start. Later: [range](lead-placebo-interval.md) |

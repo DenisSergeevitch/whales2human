@@ -1,0 +1,8 @@
+67277 listeners at 200 moves of each recording. 35.8% have clicks of their own track farther than 3 degrees off after the coda
+
+10% of the listeners fall silent, all clicks of the track go, as in aside.py
+  points more: +7.86 within 3 degrees, +7.96 with the track, +3.69 within 10 degrees
+  a change is seen at 170 of 200 moves. It stays in both ways at 151, with the track only at 19, within 10 degrees only at 0, in neither at 0
+10% of the listeners fall silent, only those within 3 degrees go
+  points more: +7.86 within 3 degrees, +7.15 with the track, +3.48 within 10 degrees
+  a change is seen at 170 of 200 moves. It stays in both ways at 149, with the track only at 21, within 10 degrees only at 0, in neither at 0

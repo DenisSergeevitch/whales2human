@@ -1,0 +1,65 @@
+Output of rule.py, 29 December 2026, evening, with the repaired programs. CUT is .05 / 2,102 = 2.38e-5
+
+== power ==
+Our test asks for p <= 2.4e-05. Columns: how often of 200 tables 'supported' by main test and four guards; there as it is; there beyond a common pace
+S02, 5 clicks: 133 dates; units in the guards [68, 13, 48, 21] ; correlation with nothing there -0.003
+   risen by 0.00: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.05: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.10: rule  0.5%   ours, as it is  3.5%   ours, beyond a common pace  0.0%
+   risen by 0.20: rule 13.0%   ours, as it is 100.0%   ours, beyond a common pace 52.5%
+   risen by 0.30: rule 47.0%   ours, as it is 100.0%   ours, beyond a common pace 100.0%
+   risen by 0.40: rule 92.5%   ours, as it is 100.0%   ours, beyond a common pace 100.0%
+S02, 8 clicks: 74 dates; units in the guards [26, 11, 35, 11] ; correlation with nothing there +0.001
+   risen by 0.00: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.05: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.10: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.20: rule  0.0%   ours, as it is 10.0%   ours, beyond a common pace  1.0%
+   risen by 0.30: rule  0.0%   ours, as it is 93.0%   ours, beyond a common pace 54.5%
+   risen by 0.40: rule  2.5%   ours, as it is 100.0%   ours, beyond a common pace 99.5%
+S01, 5 clicks: 87 dates; units in the guards [57, 13, 76, 11] ; correlation with nothing there -0.219
+   risen by 0.00: rule 100.0%   ours, as it is 100.0%   ours, beyond a common pace  0.0%
+   risen by 0.05: rule 96.0%   ours, as it is 97.5%   ours, beyond a common pace  0.0%
+   risen by 0.10: rule 32.5%   ours, as it is 29.0%   ours, beyond a common pace  0.0%
+   risen by 0.20: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  9.0%
+   risen by 0.30: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace 95.5%
+   risen by 0.40: rule 54.5%   ours, as it is 98.0%   ours, beyond a common pace 100.0%
+S01, 6 clicks: 20 dates; units in the guards [5, 8, 17, 3] ; correlation with nothing there -0.088
+   risen by 0.00: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.05: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.10: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.20: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.5%
+   risen by 0.30: rule  0.0%   ours, as it is  0.5%   ours, beyond a common pace  0.5%
+   risen by 0.40: rule  0.0%   ours, as it is  3.0%   ours, beyond a common pace  4.5%
+S782M, 4 clicks: 78 dates; units in the guards [60, 80, 40, 40] ; correlation with nothing there +0.007
+   risen by 0.00: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.05: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.10: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.20: rule 89.5%   ours, as it is 90.5%   ours, beyond a common pace  0.0%
+   risen by 0.30: rule 100.0%   ours, as it is 100.0%   ours, beyond a common pace 20.0%
+   risen by 0.40: rule 100.0%   ours, as it is 100.0%   ours, beyond a common pace 87.5%
+S782M, 6 clicks: 18 dates; units in the guards [3, 18, 2, 16] ; correlation with nothing there -0.074
+   risen by 0.00: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.05: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.10: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.20: rule  0.0%   ours, as it is  0.0%   ours, beyond a common pace  0.0%
+   risen by 0.30: rule  0.0%   ours, as it is  0.5%   ours, beyond a common pace  0.5%
+   risen by 0.40: rule  0.0%   ours, as it is  5.0%   ours, beyond a common pace  2.5%
+S02, 5 clicks, absent in SH: 133 dates; units in the guards [68, 13, 48, 21] ; correlation with nothing there -0.011
+   risen by 0.20: rule  0.5%   ours, as it is 99.0%   ours, beyond a common pace 45.0%
+   risen by 0.30: rule  1.5%   ours, as it is 100.0%   ours, beyond a common pace 100.0%
+
+== types ==
+Planted inside every type with 6 codas or more. 100 tables, p <= 2.4e-05
+S02, 5 clicks, 102 dates: +0.2: 42%   +0.3: 99%   +0.4: 100%
+S02, 8 clicks, 57 dates: +0.2: 7%   +0.3: 64%   +0.4: 96%
+S01, 5 clicks, 84 dates: +0.2: 12%   +0.3: 96%   +0.4: 100%
+S782M, 4 clicks, 70 dates: +0.2: 0%   +0.3: 0%   +0.4: 28%
+
+== family == (one pace and nothing else; without S19A, and without reading 1 of the levels that are not 0 in random order; the means of the model are held fixed)
+2019 tests, p <= 2.4e-05. Of 1000 tables without any relation, anything passes in 2.8%; as it is 1.3%, reading 2 1.1%, in a type 0.4%
+
+== again == dealt tables of S01, S02 and S782M read from the start, duration with 295 ratios, shares and unevenness (stopped after an hour, 16 tables were planned)
+one pace, whole dates: 10 tables. Pairs found, first model 0, 0, 0, 0, 0, 0, 0, 0, 0, 0; third model 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+one pace, in a type: 9 tables. Pairs found, first model 0, 0, 0, 0, 0, 0, 0, 0, 0; third model 0, 0, 0, 0, 0, 0, 0, 0, 0
+one pace and tied neighbours, whole dates: 8 tables. Pairs found, first model 4, 3, 5, 7, 4, 6, 3, 8; third model 0, 0, 0, 0, 0, 0, 0, 0
+one pace and tied neighbours, in a type: 8 tables. Pairs found, first model 2, 0, 1, 0, 0, 4, 0, 0; third model 0, 0, 0, 0, 0, 0, 0, 0

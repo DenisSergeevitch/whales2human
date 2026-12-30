@@ -1,0 +1,7 @@
+sounds of 6 to 12 dB in 50 s: how many a second, and how well they stand on 50 a second (0 to 1; by chance about 1 / root of their number)
+   p_phr_a_06_20130511_150730: from 100 s: 28.4 a second, 0.57 (chance 0.03); from 900 s: 28.3 a second, 0.53 (chance 0.03)
+   p_phr_b_09_20160105_040344: from 100 s: 3.5 a second, 0.87 (chance 0.08); from 900 s: 0.4 a second, 0.32 (chance 0.23)
+   p_phr_b_12_20181214_030000: from 100 s: 0.2 a second, 0.37 (chance 0.30); from 900 s: 0.2 a second, 0.22 (chance 0.29)
+   p_saipan_a_03_20120710_141315: from 100 s: 25.9 a second, 0.34 (chance 0.03); from 900 s: 22.3 a second, 0.54 (chance 0.03)
+   p_saipan_a_03_20130304_160715: from 100 s: 26.2 a second, 0.72 (chance 0.03); from 900 s: 19.4 a second, 0.64 (chance 0.03)
+   p_wake_s_05_20140629_200000: from 100 s: 9.8 a second, 0.16 (chance 0.05); from 900 s: 14.6 a second, 0.11 (chance 0.04)

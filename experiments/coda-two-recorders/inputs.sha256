@@ -1,0 +1,11 @@
+# Relative to this repository
+9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308  experiments/whale-minutes/days.csv
+ed3d5357ed38a9100313ec22dde3f39a7c0fd5d3424cb21f1b5c4998a5c9052a  experiments/whale-minutes/recordings/BLE2018-384.csv.gz
+3639180914dc70eec823d85b09b988f617b3ec14ba8476a4aa2d50190af40627  experiments/whale-minutes/recordings/BLE2019-705.csv.gz
+945ae98bf5473196c2e7701ad8860bdb595e0c23f73b66832f7a7c6133488c01  experiments/adeon-coupling-files.csv
+# Relative to the external table folder
+25e5e0070b5186a761e2e917a7b77800d824b531a34e4dfaf346671e39d05fd4  BLE2018-384.parquet
+52991c7b17f5306b5c2b410b2bf3e795e2d6cd0e6f0ef7e3a60a7ad6afec94e8  BLE2019-705.parquet
+# Relative to the pinned T-3198 coda-answer folder
+73699435c8c9e41d2d7f9330e4709eb124294129b98022800c95f878b8f7a15b  rows.csv
+b890b90e45cf36e7bdf3ad743a3f09eba97e7eee18fea428c908198e4adcd54a  scored/score-listeners.csv

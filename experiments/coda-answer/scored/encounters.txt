@@ -1,0 +1,21 @@
+silent: 402 cases, 17 encounters: +0.0122 (95% -0.0775 to +0.1018) beside the usual +0.1669, p 0.523, corrected 0.523
+  READING: cannot tell
+  without 20191003, the encounter that carries most of it: -0.0084
+  spread of the shifts 0.01862, error by encounters 0.04230, the larger one makes the interval. It reaches 0.1018, the limit is 0.1000
+  522 of 999 shifts lie as far out, so p = 523 / 1000
+pace: 69 cases, 15 encounters: +0.0310 (95% +0.0018 to +0.0602) beside the usual -0.0092, p 0.016, corrected 0.064
+  READING: cannot tell
+  without 20181129, the encounter that carries most of it: +0.0240
+  spread of the shifts 0.01223, error by encounters 0.01360, the larger one makes the interval. It reaches 0.0602, the limit is 0.0600
+  15 of 999 shifts lie as far out, so p = 16 / 1000
+head: 364 cases, 17 encounters: -0.1527 (95% -0.4242 to +0.1187) beside the usual +2.4405, p 0.234, corrected 0.468
+  READING: no change larger than 15 in 100 listeners by 10 dB, all rows together
+  without 20190826, the encounter that carries most of it: -0.1298
+  spread of the shifts 0.12807, error by encounters 0.06500, the larger one makes the interval. It reaches 0.4242, the limit is 0.7000
+  233 of 999 shifts lie as far out, so p = 234 / 1000
+course: 127 cases, 18 encounters: +0.0695 (95% -0.0328 to +0.1717) beside the usual +0.0097, p 0.148, corrected 0.444
+  READING: no change larger than 40 in 100 whales, all rows together
+  without 20191003, the encounter that carries most of it: +0.0404
+  spread of the shifts 0.04848, error by encounters 0.04274, the larger one makes the interval. It reaches 0.1717, the limit is 0.2357
+  147 of 999 shifts lie as far out, so p = 148 / 1000
+12 of these 12 lines stand in scored/answer.txt

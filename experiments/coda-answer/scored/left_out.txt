@@ -1,0 +1,25 @@
+seed 20261226 limits {'silent': 0.1, 'pace': 0.06, 'head': 0.7, 'course': np.float64(0.23574870487789365)}
+silent: +0.0122 (-0.0775 to +0.1018) p 0.523
+   lowest without 20191003: -0.0084 (-0.0970 to +0.0802) p 0.675
+   highest without 20181129: +0.0445 (-0.0193 to +0.1082) p 0.043
+   smallest p without 20181129: +0.0445 (-0.0193 to +0.1082) p 0.043
+   largest p without 20190416: -0.0048 (-0.1059 to +0.0964) p 0.816
+   within the limit of 'no change' in 1 of 17; p <= .05 in 1; not within without: ['20180625', '20180710', '20180910', '20181125', '20181129', '20181218', '20190416', '20190616', '20190826', '20191015', '20191028', '20200126', '20200414', '20200609', '20200626', '20200706']
+pace: +0.0310 (+0.0018 to +0.0602) p 0.016
+   lowest without 20181129: +0.0240 (-0.0071 to +0.0551) p 0.079
+   highest without 20190416: +0.0368 (+0.0084 to +0.0652) p 0.007
+   smallest p without 20191003: +0.0368 (+0.0098 to +0.0638) p 0.001
+   largest p without 20181129: +0.0240 (-0.0071 to +0.0551) p 0.079
+   within the limit of 'no change' in 4 of 15; p <= .05 in 14; not within without: ['20180625', '20180910', '20181125', '20190416', '20191003', '20191015', '20191028', '20200126', '20200414', '20200609', '20200706']
+head: -0.1527 (-0.4242 to +0.1187) p 0.234
+   lowest without 20200609: -0.1937 (-0.4756 to +0.0882) p 0.150
+   highest without 20190826: -0.1298 (-0.4203 to +0.1607) p 0.328
+   smallest p without 20200609: -0.1937 (-0.4756 to +0.0882) p 0.150
+   largest p without 20190826: -0.1298 (-0.4203 to +0.1607) p 0.328
+   within the limit of 'no change' in 17 of 17; p <= .05 in 0; not within without: []
+course: +0.0695 (-0.0328 to +0.1717) p 0.148
+   lowest without 20191003: +0.0404 (-0.0651 to +0.1459) p 0.428
+   highest without 20181129: +0.0850 (-0.0343 to +0.2043) p 0.132
+   smallest p without 20190416: +0.0849 (-0.0250 to +0.1948) p 0.111
+   largest p without 20191003: +0.0404 (-0.0651 to +0.1459) p 0.428
+   within the limit of 'no change' in 18 of 18; p <= .05 in 0; not within without: []

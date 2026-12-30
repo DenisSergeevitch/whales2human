@@ -52,6 +52,10 @@ Swimming level also changes the delay. We placed the same dives .5 to 15 km from
 
 **The trap: by the seabed first and then the surface, the sign is wrong every time.** This agrees with [T-2639](pacific-fast-start.md#one-counted-dive-was-probably-a-rise), where one whale's two echoes drift in opposite directions. So a line can be read only if it comes too early for that route. A faint copy half a second late cannot be read in water of 700 m.
 
+## Level swimming at any range
+
+The [T-4386 audit](../../experiments/gulf-level-swim/README.md) retained a +0.105339 call–control contrast across 73 known Gulf encounters when signed slopes had to exceed what a fixed-depth source moving at 2 m/s could produce. The range was free. This requires a single surface return and direct arrival to be followed throughout each minute. Check both paths and vertical motion on the same source with an array and pressure tag.
+
 ## In the Gulf
 
 Of 184 echo lines 100 are too early for a seabed route, and 95 of these drift steadily: 45 growing, 50 shrinking, on 36 days. These are **predicted** directions. No one saw the animals or identified them, and we know no true direction to compare with.

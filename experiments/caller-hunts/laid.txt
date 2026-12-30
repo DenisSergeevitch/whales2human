@@ -1,0 +1,46 @@
+How much of the time between its first and its last click is a whale steady, and how often does the next steady window begin within 10 s?
+  whales followed on BLE2018-384:  550, 81% and 92%
+  whales followed on BLE2018-508:  845, 85% and 96%
+  whales followed on BLE2019-705:  464, 80% and 91%
+  tagged whales, 100% of their clicks kept at random:  260 pieces of 300 s, 95% and 98%
+  tagged whales, 90% of their clicks kept at random:  250 pieces of 300 s, 96% and 99%
+  tagged whales, 80% of their clicks kept at random:  273 pieces of 300 s, 92% and 98%
+  tagged whales, 70% of their clicks kept at random:  266 pieces of 300 s, 85% and 95%
+  tagged whales, 60% of their clicks kept at random:  253 pieces of 300 s, 69% and 89%
+  tagged whales, 50% of their clicks kept at random:  254 pieces of 300 s, 44% and 71%
+1. as they did, every caller's hunting is heard
+  question 1: 10.2 hunts of 104 =  9.8%, usual 4.4%, more by +5.4 points, in 9 of 10 studies +1.6 to +9.5 | holds 64%, cannot tell 18%, calls stand beside hunts, before or after we cannot tell 14%, not shown for callers with pulses alone 2%, it hangs on one encounter 2%, less than off Dominica if all are heard 0%
+  question 2:  9.7 hunts of 221 =  4.4%, usual 2.8%, more by +1.6 points, in 9 of 10 studies -0.1 to +3.5 | cannot tell 52%, holds 28%, calls stand beside hunts, before or after we cannot tell 16%, not shown for callers with pulses alone 2%, it hangs on one encounter 2%
+  both hold 26%
+2. as they did, half of the callers are heard hunting
+  question 1:  5.1 hunts of 107 =  4.8%, usual 2.3%, more by +2.5 points, in 9 of 10 studies -0.2 to +5.1 | cannot tell 38%, holds 30%, calls stand beside hunts, before or after we cannot tell 14%, less than off Dominica if all are heard 9%, it hangs on one encounter 6%, not shown for callers with pulses alone 3%
+  question 2:  5.2 hunts of 224 =  2.3%, usual 1.6%, more by +0.7 points, in 9 of 10 studies -0.5 to +2.1 | cannot tell 78%, calls stand beside hunts, before or after we cannot tell 8%, holds 8%, not shown for callers with pulses alone 4%, it hangs on one encounter 2%
+  both hold 6%
+3. as they did, a quarter of the callers are heard hunting
+  question 1:  2.7 hunts of 107 =  2.6%, usual 1.4%, more by +1.2 points, in 9 of 10 studies -0.6 to +3.8 | cannot tell 46%, less than off Dominica if all are heard 28%, holds 12%, calls stand beside hunts, before or after we cannot tell 6%, it hangs on one encounter 4%, not shown for callers with pulses alone 2%
+  question 2:  3.4 hunts of 221 =  1.5%, usual 1.1%, more by +0.4 points, in 9 of 10 studies -0.4 to +1.4 | cannot tell 88%, holds 6%, calls stand beside hunts, before or after we cannot tell 2%, it hangs on one encounter 2%, not shown for callers with pulses alone 2%
+  both hold 4%
+4. as they did, every caller is heard and no click lost
+  question 1: 12.0 hunts of 103 = 11.6%, usual 5.1%, more by +6.5 points, in 9 of 10 studies +2.6 to +10.8 | holds 79%, cannot tell 8%, calls stand beside hunts, before or after we cannot tell 8%, it hangs on one encounter 3%, not shown for callers with pulses alone 2%
+  question 2: 11.8 hunts of 220 =  5.4%, usual 3.2%, more by +2.1 points, in 9 of 10 studies +0.2 to +3.9 | holds 46%, cannot tell 36%, calls stand beside hunts, before or after we cannot tell 10%, not shown for callers with pulses alone 4%, it hangs on one encounter 4%
+  both hold 45%
+5. as they did, but the calls are those of companions
+  question 1:  5.2 hunts of  83 =  6.3%, usual 3.1%, more by +3.1 points, in 9 of 10 studies -0.3 to +7.5 | cannot tell 54%, holds 26%, calls stand beside hunts, before or after we cannot tell 12%, less than off Dominica if all are heard 4%, not shown for callers with pulses alone 3%, it hangs on one encounter 2%
+  question 2:  6.3 hunts of 230 =  2.8%, usual 1.8%, more by +0.9 points, in 9 of 10 studies -0.4 to +2.4 | cannot tell 69%, holds 17%, calls stand beside hunts, before or after we cannot tell 8%, it hangs on one encounter 4%, not shown for callers with pulses alone 2%
+  both hold 13%
+6. nothing but the depth: the hunts of other silent moments of the same depth and sinking, and a hunt ends the calls
+  question 1:  2.8 hunts of 105 =  2.7%, usual 3.2%, more by -0.5 points, in 9 of 10 studies -2.4 to +1.7 | less than off Dominica if all are heard 60%, cannot tell 38%, calls stand beside hunts, before or after we cannot tell 0%, not shown for callers with pulses alone 0%, holds 0%
+  question 2:  3.1 hunts of 214 =  1.5%, usual 2.1%, more by -0.6 points, in 9 of 10 studies -1.5 to +0.6 | cannot tell 100%
+  both hold 0%
+7. nothing at all: the hunts of any other silent moments, and a hunt ends the calls
+  question 1:  1.9 hunts of 104 =  1.8%, usual 1.8%, more by +0.0 points, in 9 of 10 studies -1.5 to +1.9 | less than off Dominica if all are heard 62%, cannot tell 36%, it hangs on one encounter 1%, calls stand beside hunts, before or after we cannot tell 0%, holds 0%
+  question 2:  2.6 hunts of 216 =  1.2%, usual 1.4%, more by -0.2 points, in 9 of 10 studies -1.0 to +0.7 | cannot tell 100%
+  both hold 0%
+8. as 6, and every coda becomes a row
+  question 1:  4.4 hunts of  91 =  4.9%, usual 3.7%, more by +1.1 points, in 9 of 10 studies -1.9 to +4.4 | cannot tell 75%, less than off Dominica if all are heard 16%, holds 5%, calls stand beside hunts, before or after we cannot tell 2%, it hangs on one encounter 2%, not shown for callers with pulses alone 0%
+  question 2:  5.1 hunts of 313 =  1.6%, usual 1.8%, more by -0.2 points, in 9 of 10 studies -1.0 to +0.8 | cannot tell 98%, calls stand beside hunts, before or after we cannot tell 1%, holds 0%
+  both hold 0%
+9. as 7, and every coda becomes a row
+  question 1:  2.5 hunts of  87 =  2.9%, usual 2.0%, more by +0.9 points, in 9 of 10 studies -1.3 to +3.6 | cannot tell 66%, less than off Dominica if all are heard 21%, calls stand beside hunts, before or after we cannot tell 8%, holds 4%, it hangs on one encounter 1%, not shown for callers with pulses alone 0%
+  question 2:  3.8 hunts of 313 =  1.2%, usual 1.3%, more by -0.0 points, in 9 of 10 studies -0.7 to +0.8 | cannot tell 98%, holds 1%, calls stand beside hunts, before or after we cannot tell 1%, not shown for callers with pulses alone 0%
+  both hold 0%

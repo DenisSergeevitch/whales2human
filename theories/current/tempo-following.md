@@ -2,6 +2,8 @@
 
 **Not established.** The shared tempo of the moment accounts for the gain on S01. Corrected after review: equal-date gain **+0.01282** on seven development dates (positive on 7/7), p = 0.0070 for a shuffled cue and 0.0310 for a rotated one, against the series threshold 0.0024. Six later dates: +0.00670 (4/6).
 
+[Equal weight per marked reply](../../experiments/recheck-reply-target-weighting/README.md) retained a gain of +0.01114 versus +0.01282 per cue in development and +0.00530 versus +0.00670 on later spent dates. Including recent shared tempo turned the later gains into small losses at both weights. The test concerns marked replies under the original pairing rule.
+
 [@yesetsissenov](https://github.com/yesetsissenov) · [PR #269](https://github.com/DenisSergeevitch/whales2human/pull/269) · [Frozen plan](../../experiments/tempo-following-plan.md) · [Replay](../../experiments/README.md#t-269) · Series of 21 tests after [T-240](https://github.com/DenisSergeevitch/whales2human/pull/240)
 
 ## The idea

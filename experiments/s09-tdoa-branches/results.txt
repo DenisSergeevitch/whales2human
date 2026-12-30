@@ -1,0 +1,40 @@
+speed=1469.1 m/s max_depth=600 m
+  straddles: 2023-12-24 2023-12-24--23-05-40--01-02-52.hdf5 820 s tracks 19/212, [0.655557938, 12.936795468] s
+  straddles: 2023-12-24 2023-12-24--23-05-40--01-02-52.hdf5 1660 s tracks 450/853, [1.249722495, 11.003967349] s
+  straddles: 2023-12-29 2023-12-29--17-12-53--01-55-12.hdf5 1780 s tracks 2264/2143, [1.389883361, 4.535261352] s
+  total: {'all below': 82, 'no exact pair': 55, 'straddles': 3}
+  source-window root counts: {'0': 66, '1': 208, '2': 6}
+  unique track pairs: 68 by label (can overlap): {'all below': 42, 'no exact pair': 34, 'straddles': 3}
+  2023-12-24: {'all below': 16, 'no exact pair': 5, 'straddles': 2} omission: {'all below': 66, 'no exact pair': 50, 'straddles': 1}
+  2023-12-29: {'all below': 63, 'no exact pair': 32, 'straddles': 1} omission: {'all below': 19, 'no exact pair': 23, 'straddles': 2}
+  2024-01-04: {'all below': 1, 'no exact pair': 16} omission: {'all below': 81, 'no exact pair': 39, 'straddles': 3}
+  2024-01-11: {'all below': 2, 'no exact pair': 2} omission: {'all below': 80, 'no exact pair': 53, 'straddles': 3}
+speed=1450 m/s max_depth=600 m
+  all above: 2023-12-29 2023-12-29--17-12-53--01-55-12.hdf5 1620 s tracks 2140/2146, [11.622108326, 11.622108326] s
+  total: {'all above': 1, 'all below': 52, 'no exact pair': 87}
+  source-window root counts: {'0': 124, '1': 156}
+  unique track pairs: 68 by label (can overlap): {'all above': 1, 'all below': 25, 'no exact pair': 46}
+  2023-12-24: {'all below': 3, 'no exact pair': 20} omission: {'all above': 1, 'all below': 49, 'no exact pair': 67}
+  2023-12-29: {'all above': 1, 'all below': 45, 'no exact pair': 50} omission: {'all below': 7, 'no exact pair': 37}
+  2024-01-04: {'no exact pair': 17} omission: {'all above': 1, 'all below': 52, 'no exact pair': 70}
+  2024-01-11: {'all below': 4} omission: {'all above': 1, 'all below': 48, 'no exact pair': 87}
+speed=1500 m/s max_depth=600 m
+  total: {'all below': 1, 'no exact pair': 139}
+  source-window root counts: {'0': 276, '1': 4}
+  unique track pairs: 68 by label (can overlap): {'all below': 1, 'no exact pair': 67}
+  2023-12-24: {'no exact pair': 23} omission: {'all below': 1, 'no exact pair': 116}
+  2023-12-29: {'no exact pair': 96} omission: {'all below': 1, 'no exact pair': 43}
+  2024-01-04: {'no exact pair': 17} omission: {'all below': 1, 'no exact pair': 122}
+  2024-01-11: {'all below': 1, 'no exact pair': 3} omission: {'no exact pair': 136}
+speed=1469.1 m/s max_depth=1000 m
+  straddles: 2023-12-24 2023-12-24--23-05-40--01-02-52.hdf5 820 s tracks 19/212, [0.655557938, 12.936795468] s
+  straddles: 2023-12-24 2023-12-24--23-05-40--01-02-52.hdf5 1530 s tracks 800/698, [0.199638947, 6.056099662] s
+  straddles: 2023-12-24 2023-12-24--23-05-40--01-02-52.hdf5 1660 s tracks 450/853, [1.249722495, 11.003967349] s
+  straddles: 2023-12-29 2023-12-29--17-12-53--01-55-12.hdf5 1780 s tracks 2264/2143, [1.389883361, 4.535261352] s
+  total: {'all below': 84, 'no exact pair': 52, 'straddles': 4}
+  source-window root counts: {'0': 63, '1': 210, '2': 7}
+  unique track pairs: 68 by label (can overlap): {'all below': 44, 'no exact pair': 31, 'straddles': 4}
+  2023-12-24: {'all below': 17, 'no exact pair': 3, 'straddles': 3} omission: {'all below': 67, 'no exact pair': 49, 'straddles': 1}
+  2023-12-29: {'all below': 64, 'no exact pair': 31, 'straddles': 1} omission: {'all below': 20, 'no exact pair': 21, 'straddles': 3}
+  2024-01-04: {'all below': 1, 'no exact pair': 16} omission: {'all below': 83, 'no exact pair': 36, 'straddles': 4}
+  2024-01-11: {'all below': 2, 'no exact pair': 2} omission: {'all below': 82, 'no exact pair': 50, 'straddles': 4}

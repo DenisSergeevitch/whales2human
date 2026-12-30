@@ -1,0 +1,9 @@
+The true moments
+
+No vote. The same rows at the coda and in the closest look before it that counts for each
+  silent: 355 cases at the coda +0.0048, 377 before it -0.0134, 17 encounters. At the coda more by +0.0182 (95% -0.0935 to +0.1299), p 0.552
+    all rows with another one close before, at the coda: 282 cases +0.0115 (95% -0.0857 to +0.1088)
+    all rows without, at the coda: 120 cases +0.0134 (95% -0.0826 to +0.1094)
+  head: 279 cases at the coda -0.2097, 304 before it -0.0446, 17 encounters. At the coda more by -0.1651 (95% -0.6571 to +0.3269), p 0.464
+    all rows with another one close before, at the coda: 256 cases -0.1363 (95% -0.4837 to +0.2112)
+    all rows without, at the coda: 108 cases -0.1967 (95% -0.6374 to +0.2441)

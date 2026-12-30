@@ -1,0 +1,10 @@
+FIXED 0.70195362548203055 0.71574856522715535
+OLD panel arm fit FP weak_FP weak_hits strong_hits caps
+OLD N common Mix82 11 4 84 280 True
+OLD N common Variable 12 5 76 175 True
+OLD N independent Mix82 7 1 62 231 True
+OLD N independent Variable 8 2 61 160 True
+OLD V common Mix82 2 0 18 49 True
+OLD V common Variable 3 2 20 35 True
+OLD V independent Mix82 5 2 19 50 True
+OLD V independent Variable 7 5 21 40 True

@@ -195,6 +195,8 @@ Each run was the same single scoring.
 
 The [cross-sensor jerk audit](../../experiments/coda-jerk-corroboration/README.md) compared the same tag’s acceleration and magnetometer around wearer and non-wearer marks. Recovery of known implanted events fell below its planned calibration gate. The original forecast result remains in force.
 
+The [two-tag clock audit](../../experiments/jerk-order/README.md) in [#4298](https://github.com/DenisSergeevitch/whales2human/pull/4298) tested a shortcut on 31 March 2015. Replacing local endings with a fixed offset changed the order of one threshold crossing in 43 pairs. The 100 ms difference interval straddled the projected mark. Both clocks gave the same 20 positive POST windows. The original analysis uses local endings.
+
 ## Next test
 
 Use tags with synchronized audio at a higher accelerometer rate (≥ 50 Hz) so

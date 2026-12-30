@@ -1,0 +1,32 @@
+VERSION 4
+ all lines in recordings flagged for a comb of 20 ms (not each one a tick): version 3 0, version 4 1906
+   p_phr_a_06_20130511_150730: 62 lines of the new one, together on the comb 0.99
+   p_phr_b_09_20160105_040344: 11 lines of the new one, together on the comb 0.99
+   p_phr_b_12_20181214_030000: 55 lines of the new one, together on the comb 0.92
+   p_saipan_a_03_20120710_141315: 1184 lines of the new one, together on the comb 0.92
+   p_saipan_a_03_20130304_160715: 463 lines of the new one, together on the comb 0.95
+   p_wake_s_05_20140629_200000: 131 lines of the new one, together on the comb 1.00
+ all recordings, 187
+   lines 4069 and 8756, left when shaken 404 and 116, more lines less those left: +135.7 (+83.2 to +218.6) of 100
+   half-minutes with a line 3600 and 4158, more: +15.5 (+3.7 to +30.0) of 100; lines in such a half-minute 1.13 and 2.11
+   taken out, 150 recordings: loud clicks at a line gone 4207 and 5299 of 24930, more gone less what is more gone 40 ms later: +4.0 (+0.2 to +7.2)
+ without the flagged ones, 181
+   lines 4017 and 6850, left when shaken 393 and 116, more lines less those left: +85.8 (+69.4 to +106.6) of 100
+   half-minutes with a line 3559 and 4011, more: +12.7 (+1.5 to +26.3) of 100; lines in such a half-minute 1.13 and 1.71
+   taken out, 144 recordings: loud clicks at a line gone 4207 and 5299 of 24902, more gone less what is more gone 40 ms later: +4.0 (+0.4 to +7.2)
+MENDED
+ all lines in recordings flagged for a comb of 20 ms (not each one a tick): version 3 0, mended 1909
+   p_phr_a_06_20130511_150730: 62 lines of the new one, together on the comb 0.99
+   p_phr_b_09_20160105_040344: 11 lines of the new one, together on the comb 0.99
+   p_phr_b_12_20181214_030000: 55 lines of the new one, together on the comb 0.92
+   p_saipan_a_03_20120710_141315: 1187 lines of the new one, together on the comb 0.92
+   p_saipan_a_03_20130304_160715: 463 lines of the new one, together on the comb 0.95
+   p_wake_s_05_20140629_200000: 131 lines of the new one, together on the comb 1.00
+ all recordings, 187
+   lines 4069 and 8999, left when shaken 173 and 103, more lines less those left: +128.3 (+78.8 to +204.9) of 100
+   half-minutes with a line 3600 and 4264, more: +18.4 (+6.9 to +32.7) of 100; lines in such a half-minute 1.13 and 2.11
+   taken out, 149 recordings: loud clicks at a line gone 4307 and 5424 of 24252, more gone less what is more gone 40 ms later: +4.3 (+0.0 to +7.7)
+ without the flagged ones, 181
+   lines 4017 and 7090, left when shaken 171 and 103, more lines less those left: +81.7 (+65.8 to +102.1) of 100
+   half-minutes with a line 3559 and 4117, more: +15.7 (+4.5 to +29.0) of 100; lines in such a half-minute 1.13 and 1.72
+   taken out, 143 recordings: loud clicks at a line gone 4307 and 5424 of 24224, more gone less what is more gone 40 ms later: +4.3 (+0.1 to +7.8)
