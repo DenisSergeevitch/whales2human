@@ -25,7 +25,30 @@ The primary comparison concerns the missing slots alone (SE 0.1414). For all slo
 - **75 hours had eligible directions.** In 13 of the 88, no direction cleared the 60° exclusion for any linked call. After reuse, the 484 directions supplied 772 possible counts. The caller rule kept 224 before and 188 after, spread across 108 of the 142 sampled comparisons. The raw counts give disproportionate weight to frequently reused hours.
 - Reconstructing the first 45 seconds of each first file gave 83 with fewer than 30 usable clicks and 13 with enough clicks but a median centroid of at least 4.4 kHz. None passed. Activity later in a recording can escape this [entry screen](README.md#what-was-observed). This check cannot establish why each hour was originally skipped.
 
-The detector separately flagged 48 candidate slow-click bouts in 39 files across 29 hours. These were unverified diagnostics and changed no caller assignments. A direction can recur across files. The counts cannot identify whales, show who heard a call or separate a response from changes in hunting conditions, noise or detectability.
+A direction can recur across files. The counts cannot identify whales, show who heard a call or separate a response from changes in hunting conditions, noise or detectability.
+
+## What happened to the 48 candidate slow-click bouts?
+
+**Seven of 48 candidate sequences met the clear rule in both detectors, across seven recordings in five hours.** These are the strongest candidates for acoustic review. Their biological source remains unconfirmed.
+
+The pilot also searched for slow clicks in the same 288 recordings. A bout is a sequence of clicks. We reprocessed all 39 files with a candidate, using a second click detector that received no original detections. The following checks overlap. Each row counts the original candidates that met that condition.
+
+| Check | Bouts | Recordings | Distinct hours |
+|---|---:|---:|---:|
+| Original candidate counts reproduced | 48 | 39 | 29 |
+| Clear by the original rule | 15 | 14 | 11 |
+| Matched by the second detector | 26 | 23 | 17 |
+| Passed the separate direction check | 41 | 34 | 27 |
+| Clear in the original detector and matched by the second | 9 | 9 | 7 |
+| **Matched and clear in both detectors** | **7** | **7** | **5** |
+
+“Clear” requires at least seven events and timing scatter below 0.050. Of the 15 clear bouts, nine had a matching sequence in the second detector. All nine passed the direction check. Seven also met the clear rule in the second detector. A missed match can reflect different pulse choices or sequence boundaries.
+
+**Timing check.** The original detector found 15 clear bouts. After randomly shifting event times by up to two seconds, it found a mean of 0.34 per trial across the same 39 files (range 0–2 in 100 trials). We selected the files because they had detections, so this cannot estimate the pilot-wide false-positive rate. Both methods share the audio, calibration and similar sequence rules. A periodic mechanical sound could also pass.
+
+The 75 eligible hours above concern hunting directions. These 48 bouts concern possible slow-click calls. We selected hours near known calls, so adding the candidates as new focal calls would introduce selection bias. The 428 original call hours, caller exclusions and pilot estimates are unchanged.
+
+[Methods and limits](pilot-audio.md#checking-the-slow-click-candidates) · [Aggregate counts](candidate_counts.csv) · [Recount](check_candidates.py)
 
 ## Estimation and additional checks
 
@@ -65,13 +88,14 @@ From the repository root with Python 3.9+ and the standard library, run the foll
 ```sh
 python3 -IB experiments/slow-audience/hour-coverage/pilot.py
 python3 -IB experiments/slow-audience/hour-coverage/test_pilot.py
+python3 -IB experiments/slow-audience/hour-coverage/check_candidates.py
 ```
 
 [The program](pilot.py) verifies the [six inputs](inputs.sha256), rebuilds the selection, and computes the estimates from [ten aggregate rows](pilot.csv). Expect 117 linked call hours, 69 before and 73 after slots, 75 eligible hours, a missing difference of −0.08161 and a full percentage of −4.98023. [Seven tests](test_pilot.py) cover reuse, the angular boundary, valid blanks, incomplete hours and the sampling calculation. This route takes the measured counts as input.
 
 Each CSV row gives population and sample sizes N and n. `nonblank` counts recordings. `directions` counts their listed bearings. `first`, `listed` and `multiple` count hours with a direction in the first file, any file and more than one direction across files, respectively. `reused` counts directions over all uses, `positive` counts uses with an eligible direction and `eligible` counts distinct hours with any such use. The last five columns sum b, a, b², ba and a² over hours.
 
-[Checking from sound](pilot-audio.md) requires the original FLACs. The routine replay uses no audio, key or individual scores.
+The third command recomputes the candidate table and timing summaries from aggregate counts. Expect 48 candidate bouts, nine clear and matched, and seven clear in both detectors. [Checking from sound](pilot-audio.md) requires the original FLACs. The routine replay uses no audio, key or individual scores.
 
 ## Sources
 
