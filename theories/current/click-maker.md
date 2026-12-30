@@ -86,12 +86,24 @@ After minus before has p = .071, and that rule still says "unclear". Scored with
 - It names the maker of a shared stretch. It does not recover when the other whale really began its dive.
 - A sensor check can depend on the rule for a win. On [784 matched pairs](../../experiments/score-pairs/README.md), a one-click shift changed 191 trained decisions and 193 untrained ones, only 53 in common (@ivanbaluta, [#4640](https://github.com/DenisSergeevitch/whales2human/pull/4640)). The trained score switched more often on just two of seven dates. Hold the projection formula fixed to test calibration itself.
 
+## Can a different day match a dive?
+
+[The boat timing test](../../experiments/other-days/README.md) by @ivanbaluta in [#4619](https://github.com/DenisSergeevitch/whales2human/pull/4619) repeated [#4616](https://github.com/DenisSergeevitch/whales2human/pull/4616) on ten other dates before checking the clocks. Ten of 45 recordings matched at least 60% of their marks, all in series shorter than 48. None led both the next dive and the best reversal by the required 20 percentage points.
+
+One 16 May recording passed with a shift alone against a 13 May dive. With scale free it gained one hit but each rival gained two. In a [post hoc check](../../experiments/other-days/README.md#a-different-year-passes-the-main-test), a 2015 file cleared both main margins against a 2016 dive (24/28 against 17 and 18). Two of 115 short blocks passed too. All three failed at 15 ms. Below 48 retained marks, treat a main match as unresolved unless the same dive also passes at 15 ms. Keep both comparisons and the date and clock checks. An independently identified source recorded on the same day is still needed to tell the caller from a neighbour.
+
 ## What would settle it
 
 [A whole artificial pulse on the nearest sample](../../experiments/nearest-pulse/README.md) reproduced the alignment pattern of [#4653](https://github.com/ivanbaluta/whales2human/blob/db39198c2784397807eb0f2b5a2c1a85a48fa8e1/experiments/pulse-grid/README.md) at two amplitudes (@ivanbaluta, [#4665](https://github.com/DenisSergeevitch/whales2human/pull/4665)). At 10 Hz the alignment advantage rose from 45.85 to 61.00 points at the same pulse total. Test whether the pattern survives when the scorer also reads only the nearest sample. The pattern alone cannot establish timing precision within a sample or identify a caller.
 
 Sound from one close pair, 090 or 091 of April 2015. On the maker's own tag its clicks should be far louder and arrive from a fixed direction. Score the named stretches blind to the cue.
 Until then, a test on close pairs should report its result three ways: all starts, own starts only, and none of the doubtful ones.
+
+[Which five dives?](../../experiments/five-dives/README.md) by @ivanbaluta in [#4616](https://github.com/DenisSergeevitch/whales2human/pull/4616) compares boat and tag click times in May 2016. On 12 May, two boat files fit dives 3 and 6 on 133a. Dive 5 has a supporting photograph but fails the timing test. Two more matches belong to 13 May on 134a.
+
+The [corrected reading of Table I](../../experiments/five-dives/README.md#which-dives-does-table-i-count) separates the earlier Dtag comparison from the May 2016 synchronized recordings. A count of seven dives cannot identify the deployment. S19A connects 114b and 133a through 5987, but the focal coda counts differ from the accepted counts in the paper.
+
+A key linking whale 4 in [Bøttcher et al.](../../SOURCES.md#s785p-pulse-intervals-across-receivers) to its tag and five selected dive starts would let us check the two leads. Until then, keep the caller open. A shared click time can also come from a nearby animal.
 
 ## Can a sensor trace check the names?
 
@@ -136,3 +148,5 @@ from changes in the marked arrivals needs repeated signals of the
 same type and independent timing (@ivanbaluta, [#4391](https://github.com/DenisSergeevitch/whales2human/pull/4391)).
 
 A test for new encounters would use two synchronized occupied tags with audio and an independent view of orientation, for example a synchronized second sensor mounted independently at a known point on the body. A gyroscope on the original tag alone would still share its wobble. Calibrate each tag on earlier trains whose producer is clear from direct arrivals, direction and level. Hide those audio labels for later trains listed on both devices. Include trains from a third source and allow neither tag to win. A body rotation should also appear on the separate orientation record. A disturbance local to one instrument may follow its recorded clicks without a corresponding turn. Before testing a response, bound the arrival at the other whale, then compare its later movement to a forecast from its preceding motion and both whales' activity.
+
+[Which records could supply those labels?](../../experiments/caller-evidence/README.md) In May 2016 a tag and an external hydrophone recorded 460 of the same clicks off Dominica. At most eight blocks of 48 could fit, all on paper whale 4. The first step is to recover that deployment key, click times and alternatives. Do not use the four long cuts from 1991 as an array without a channel log. [#4615](https://github.com/DenisSergeevitch/whales2human/pull/4615) · @ivanbaluta

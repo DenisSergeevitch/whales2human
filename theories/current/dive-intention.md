@@ -99,6 +99,16 @@ We found fast calls in the minute before [1 of 87 departures](../failed/fast-dep
 
 [Prefix shape and surfacing](external-prefix-surfacing.md) compares two shapes on already marked openings for the reverse endpoint. Only two dates support contrasting the shapes, and the source-confirmed estimate remains unavailable.
 
+## Can we compare tilts toward a particular caller?
+
+An [outcome-free check](../../experiments/pitch-order.md) asks whether
+the other animal's pitch change differs between two spectral labels
+in opposite depth orders. At a one-metre pressure margin, all four
+combinations occur in a fixed direction and rhythm on just one of
+four recording dates. The nearest complete set spans over four hours.
+A test within a common dive phase needs more paired observations.
+The opening-speed question remains open.
+
 ## Proposed test
 
 [Brief slowing and recovery](descent-pause-resumption.md) used an earlier matched time on the same excursion. Thirteen pairs and six common placebos fell short of the required coverage. Both arms yielded zero joint pressure dips and recoveries.

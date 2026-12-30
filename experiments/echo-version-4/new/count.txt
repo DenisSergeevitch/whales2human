@@ -1,0 +1,271 @@
+1 FIND
+ Atlantic, four microphones are the judge. Minutes of a known whale with a line of the finder; 40 ms later, where none should be
+  places like those of the practice (they vote): 739 minutes of a known whale
+   found                                                      of     739: old    239 = 32.3 (24.8 to 39.4), new    336 = 45.5 (35.1 to 56.5), difference +13.1 (+6.3 to +21.8); 51 days
+   a line 40 ms later                                         of     739: old     27 = 3.7 (1.4 to 5.6), new     35 = 4.7 (2.1 to 7.2), difference +1.1 (+0.0 to +2.1); 51 days
+   found, faint clicks (middle under 21 dB)                   of     339: old     51 = 15.0 (9.1 to 20.8), new    131 = 38.6 (27.9 to 50.2), difference +23.6 (+15.7 to +33.2); 41 days
+   found, several whales at once                              of     450: old    128 = 28.4 (17.8 to 37.7), new    152 = 33.8 (19.4 to 46.1), difference +5.3 (-1.8 to +13.5); 22 days
+   more found, less those 40 ms later: +12.0 (+5.3 to +20.8)
+   lines that four microphones back: old 771 of 1141 = 67.6 (62.8 to 74.7), new 1187 of 1774 = 66.9 (60.3 to 74.8), difference -0.7 (-6.3 to +5.9); the same lines 100 ms later: old 12.3, new 5.2; cannot be asked: old 290, new 801
+   by the stricter question alone (above the click): old 45.9, new 46.5
+   the new one made as reliable as the old one, minutes found: old 32.3 (24.9 to 39.4), new 45.1 (25.1 to 55.8), difference +12.7 (-7.6 to +21.4); both at 70 of 100 lines backed: old 27.5, new 39.1; 75 of 100 lines backed: old 21.2, new 31.9; 80 of 100 lines backed: old 20.2, new 10.0
+  Gulf of Maine, never tried before (no vote): 78 minutes of a known whale
+   found                                                      of      78: old     29 = 37.2 (20.9 to 51.2), new     47 = 60.3 (43.5 to 95.0), difference +23.1 (+3.8 to +65.5); 7 days
+   a line 40 ms later                                         of      78: old      4 = 5.1 (0.0 to 7.8), new      7 = 9.0 (0.0 to 15.0), difference +3.8 (+0.0 to +7.4); 7 days
+   found, faint clicks (middle under 21 dB)                   of      15: old      4 = 26.7 (0.0 to 66.7), new     11 = 73.3 (42.9 to 100.0), difference +46.7 (+0.0 to +100.0); 4 days
+   found, several whales at once                              of      51: old     20 = 39.2 (20.8 to 60.0), new     24 = 47.1 (37.8 to 100.0), difference +7.8 (-2.9 to +66.7); 4 days
+   more found, less those 40 ms later: +19.2 (-3.3 to +65.5)
+   lines that four microphones back: old 82 of 271 = 30.3 (15.8 to 44.4), new 226 of 505 = 44.8 (33.6 to 56.4), difference +14.5 (+3.6 to +30.3); the same lines 100 ms later: old 1.6, new 7.5; cannot be asked: old 117, new 160
+   by the stricter question alone (above the click): old 20.0, new 18.7
+   the new one made as reliable as the old one, minutes found: old 37.2 (18.9 to 52.4), new 60.3 (42.0 to 95.8), difference +23.1 (+1.4 to +69.8); both at 70 of 100 lines backed: old 16.7, new 2.6; 75 of 100 lines backed: old 16.7, new 0.0; 80 of 100 lines backed: old 16.7, new 0.0
+  2022: 2 minutes of a known whale
+   found                                                      of       2: old      1 = 50.0 (50.0 to 50.0), new      1 = 50.0 (50.0 to 50.0), difference +0.0 (+0.0 to +0.0); 1 days
+   a line 40 ms later                                         of       2: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 1 days
+   more found, less those 40 ms later: +0.0 (+0.0 to +0.0)
+   lines that four microphones back: old 8 of 37 = 21.6 (0.0 to 31.2), new 18 of 60 = 30.0 (0.0 to 43.8), difference +8.4 (-0.6 to +43.8); the same lines 100 ms later: old 0.0, new 4.3; cannot be asked: old 25, new 42
+   by the stricter question alone (above the click): old 15.4, new 15.8
+   the new one made as reliable as the old one, minutes found: old 50.0 (0.0 to 50.0), new 50.0 (0.0 to 50.0), difference +0.0 (+0.0 to +0.0); both at 70 of 100 lines backed: old 0.0, new 0.0; 75 of 100 lines backed: old 0.0, new 0.0; 80 of 100 lines backed: old 0.0, new 0.0
+  AE22023-705: 76 minutes of a known whale
+   found                                                      of      76: old     28 = 36.8 (19.5 to 50.0), new     46 = 60.5 (43.7 to 97.4), difference +23.7 (+3.8 to +71.1); 6 days
+   a line 40 ms later                                         of      76: old      4 = 5.3 (0.0 to 7.9), new      7 = 9.2 (0.0 to 15.4), difference +3.9 (+0.0 to +7.6); 6 days
+   found, faint clicks (middle under 21 dB)                   of      15: old      4 = 26.7 (0.0 to 66.7), new     11 = 73.3 (42.9 to 100.0), difference +46.7 (+0.0 to +100.0); 4 days
+   found, several whales at once                              of      51: old     20 = 39.2 (20.8 to 60.0), new     24 = 47.1 (37.8 to 100.0), difference +7.8 (-2.9 to +66.7); 4 days
+   more found, less those 40 ms later: +19.7 (-3.1 to +71.1)
+   lines that four microphones back: old 66 of 187 = 35.3 (15.6 to 55.5), new 157 of 355 = 44.2 (30.3 to 61.4), difference +8.9 (-3.5 to +28.8); the same lines 100 ms later: old 2.0, new 6.5; cannot be asked: old 46, new 66
+   by the stricter question alone (above the click): old 24.0, new 23.0
+   the new one made as reliable as the old one, minutes found: old 36.8 (17.9 to 52.5), new 60.5 (26.5 to 98.0), difference +23.7 (-7.9 to +72.4); both at 70 of 100 lines backed: old 15.8, new 2.6; 75 of 100 lines backed: old 15.8, new 0.0; 80 of 100 lines backed: old 15.8, new 0.0
+  BLE2018-384: 459 minutes of a known whale
+   found                                                      of     459: old    140 = 30.5 (19.9 to 38.4), new    191 = 41.6 (29.6 to 51.6), difference +11.1 (+2.9 to +21.2); 25 days
+   a line 40 ms later                                         of     459: old     23 = 5.0 (1.8 to 7.5), new     27 = 5.9 (1.6 to 9.0), difference +0.9 (-0.8 to +2.0); 25 days
+   found, faint clicks (middle under 21 dB)                   of     253: old     34 = 13.4 (6.5 to 19.5), new     89 = 35.2 (23.5 to 46.6), difference +21.7 (+13.9 to +31.8); 24 days
+   found, several whales at once                              of     318: old    100 = 31.4 (16.9 to 40.1), new    123 = 38.7 (19.6 to 49.7), difference +7.2 (-2.4 to +17.9); 14 days
+   more found, less those 40 ms later: +10.2 (+2.3 to +21.0)
+   lines that four microphones back: old 236 of 302 = 78.1 (70.3 to 86.7), new 408 of 524 = 77.9 (72.4 to 84.3), difference -0.3 (-5.7 to +5.7); the same lines 100 ms later: old 8.5, new 6.1; cannot be asked: old 20, new 95
+   by the stricter question alone (above the click): old 71.6, new 60.6
+   the new one made as reliable as the old one, minutes found: old 30.5 (19.8 to 38.5), new 41.6 (27.5 to 51.5), difference +11.1 (-0.8 to +21.5); both at 70 of 100 lines backed: old 30.5, new 41.6; 75 of 100 lines backed: old 30.5, new 41.6; 80 of 100 lines backed: old 27.7, new 40.3
+  BLE2019-705: 74 minutes of a known whale
+   found                                                      of      74: old     27 = 36.5 (22.2 to 48.9), new     51 = 68.9 (38.7 to 92.8), difference +32.4 (+7.2 to +54.8); 8 days
+   a line 40 ms later                                         of      74: old      0 = 0.0 (0.0 to 0.0), new      2 = 2.7 (0.0 to 4.8), difference +2.7 (+0.0 to +4.8); 8 days
+   found, faint clicks (middle under 21 dB)                   of      34: old      9 = 26.5 (0.0 to 46.4), new     25 = 73.5 (45.8 to 92.5), difference +47.1 (+13.0 to +69.8); 8 days
+   found, several whales at once                              of      23: old      7 = 30.4 (0.0 to 66.7), new      7 = 30.4 (18.8 to 66.7), difference +0.0 (-12.5 to +50.0); 3 days
+   more found, less those 40 ms later: +29.7 (+3.4 to +53.4)
+   lines that four microphones back: old 63 of 80 = 78.8 (51.2 to 100.0), new 190 of 246 = 77.2 (65.4 to 91.2), difference -1.5 (-14.6 to +17.4); the same lines 100 ms later: old 8.9, new 6.9; cannot be asked: old 16, new 47
+   by the stricter question alone (above the click): old 74.7, new 52.3
+   the new one made as reliable as the old one, minutes found: old 36.5 (21.9 to 49.3), new 64.9 (20.9 to 91.9), difference +28.4 (-14.8 to +54.8); both at 70 of 100 lines backed: old 36.5, new 68.9; 75 of 100 lines backed: old 36.5, new 68.9; 80 of 100 lines backed: old 32.4, new 60.8
+  HAT2018-501: 9 minutes of a known whale
+   found                                                      of       9: old      3 = 33.3 (0.0 to 42.9), new      6 = 66.7 (57.1 to 100.0), difference +33.3 (+14.3 to +100.0); 2 days
+   a line 40 ms later                                         of       9: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 2 days
+   more found, less those 40 ms later: +33.3 (+14.3 to +100.0)
+   lines that four microphones back: old 52 of 95 = 54.7 (44.7 to 71.9), new 65 of 120 = 54.2 (46.7 to 64.1), difference -0.6 (-17.0 to +12.6); the same lines 100 ms later: old 3.4, new 11.4; cannot be asked: old 73, new 99
+   by the stricter question alone (above the click): old 38.6, new 33.3
+   the new one made as reliable as the old one, minutes found: old 33.3 (0.0 to 42.9), new 66.7 (0.0 to 100.0), difference +33.3 (+0.0 to +100.0); both at 70 of 100 lines backed: old 0.0, new 0.0; 75 of 100 lines backed: old 0.0, new 0.0; 80 of 100 lines backed: old 0.0, new 0.0
+  HAT2019-378: 5 minutes of a known whale
+   found                                                      of       5: old      0 = 0.0 (0.0 to 0.0), new      5 = 100.0 (100.0 to 100.0), difference +100.0 (+100.0 to +100.0); 2 days
+   a line 40 ms later                                         of       5: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 2 days
+   found, faint clicks (middle under 21 dB)                   of       3: old      0 = 0.0 (0.0 to 0.0), new      3 = 100.0 (100.0 to 100.0), difference +100.0 (+100.0 to +100.0); 1 days
+   more found, less those 40 ms later: +100.0 (+100.0 to +100.0)
+   lines that four microphones back: old 14 of 16 = 87.5 (75.0 to 100.0), new 49 of 65 = 75.4 (51.2 to 87.5), difference -12.1 (-35.9 to -1.6); the same lines 100 ms later: old 20.0, new 0.0; cannot be asked: old 63, new 121
+   by the stricter question alone (above the click): old 71.4, new 51.9
+  SAV2018-509: 66 minutes of a known whale
+   found                                                      of      66: old     14 = 21.2 (11.3 to 66.7), new      5 = 7.6 (0.0 to 25.0), difference -13.6 (-66.7 to -3.8); 3 days
+   a line 40 ms later                                         of      66: old      2 = 3.0 (0.0 to 3.8), new      2 = 3.0 (0.0 to 3.8), difference +0.0 (+0.0 to +0.0); 3 days
+   found, faint clicks (middle under 21 dB)                   of      27: old      2 = 7.4 (0.0 to 50.0), new      1 = 3.7 (0.0 to 25.0), difference -3.7 (-25.0 to +0.0); 3 days
+   found, several whales at once                              of      53: old      6 = 11.3 (11.3 to 11.3), new      4 = 7.5 (7.5 to 7.5), difference -3.8 (-3.8 to -3.8); 1 days
+   more found, less those 40 ms later: -13.6 (-66.7 to -3.8)
+   lines that four microphones back: old 84 of 119 = 70.6 (56.9 to 93.0), new 76 of 131 = 58.0 (49.0 to 75.7), difference -12.6 (-28.3 to +2.0); the same lines 100 ms later: old 29.2, new 2.0; cannot be asked: old 17, new 195
+   by the stricter question alone (above the click): old 38.4, new 32.2
+   the new one made as reliable as the old one, minutes found: old 21.2 (0.0 to 66.7), new 1.5 (0.0 to 25.0), difference -19.7 (-66.7 to +0.0); both at 70 of 100 lines backed: old 21.2, new 1.5; 75 of 100 lines backed: old 19.7, new 1.5; 80 of 100 lines backed: old 18.2, new 1.5
+  VAC2018-510: 35 minutes of a known whale
+   found                                                      of      35: old     23 = 65.7 (58.8 to 77.8), new     30 = 85.7 (75.0 to 100.0), difference +20.0 (+8.3 to +33.3); 4 days
+   a line 40 ms later                                         of      35: old      2 = 5.7 (0.0 to 12.5), new      3 = 8.6 (0.0 to 22.2), difference +2.9 (-9.4 to +20.8); 4 days
+   found, faint clicks (middle under 21 dB)                   of       7: old      3 = 42.9 (40.0 to 50.0), new      6 = 85.7 (50.0 to 100.0), difference +42.9 (+0.0 to +60.0); 2 days
+   found, several whales at once                              of      11: old      9 = 81.8 (71.4 to 100.0), new     10 = 90.9 (85.7 to 100.0), difference +9.1 (+0.0 to +14.3); 2 days
+   more found, less those 40 ms later: +17.1 (-12.5 to +40.0)
+   lines that four microphones back: old 64 of 124 = 51.6 (42.9 to 65.2), new 123 of 222 = 55.4 (42.1 to 72.6), difference +3.8 (-5.9 to +13.1); the same lines 100 ms later: old 3.8, new 2.3; cannot be asked: old 67, new 107
+   by the stricter question alone (above the click): old 40.2, new 45.2
+   the new one made as reliable as the old one, minutes found: old 65.7 (57.1 to 83.3), new 85.7 (71.4 to 100.0), difference +20.0 (+0.0 to +33.3); both at 70 of 100 lines backed: old 34.3, new 82.9; 75 of 100 lines backed: old 34.3, new 65.7; 80 of 100 lines backed: old 34.3, new 48.6
+  VAC2019-510: 16 minutes of a known whale
+   found                                                      of      16: old     12 = 75.0 (50.0 to 100.0), new     15 = 93.8 (50.0 to 100.0), difference +18.8 (+0.0 to +27.3); 3 days
+   a line 40 ms later                                         of      16: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 3 days
+   found, faint clicks (middle under 21 dB)                   of       3: old      3 = 100.0 (100.0 to 100.0), new      3 = 100.0 (100.0 to 100.0), difference +0.0 (+0.0 to +0.0); 1 days
+   more found, less those 40 ms later: +18.8 (+0.0 to +27.3)
+   lines that four microphones back: old 219 of 360 = 60.8 (58.6 to 84.2), new 205 of 380 = 53.9 (48.6 to 89.7), difference -6.9 (-10.9 to +26.5); the same lines 100 ms later: old 18.9, new 5.5; cannot be asked: old 32, new 132
+   by the stricter question alone (above the click): old 19.5, new 27.6
+   the new one made as reliable as the old one, minutes found: old 75.0 (0.0 to 100.0), new 93.8 (0.0 to 100.0), difference +18.8 (+0.0 to +27.3); both at 70 of 100 lines backed: old 75.0, new 87.5; 75 of 100 lines backed: old 75.0, new 81.2; 80 of 100 lines backed: old 75.0, new 81.2
+  WIL2018-504: 75 minutes of a known whale
+   found                                                      of      75: old     20 = 26.7 (8.1 to 70.0), new     33 = 44.0 (18.9 to 91.3), difference +17.3 (+2.0 to +66.7); 4 days
+   a line 40 ms later                                         of      75: old      0 = 0.0 (0.0 to 0.0), new      1 = 1.3 (0.0 to 2.1), difference +1.3 (+0.0 to +2.1); 4 days
+   found, faint clicks (middle under 21 dB)                   of      12: old      0 = 0.0 (0.0 to 0.0), new      4 = 33.3 (0.0 to 80.0), difference +33.3 (+0.0 to +80.0); 2 days
+   found, several whales at once                              of      45: old      6 = 13.3 (0.0 to 14.0), new      8 = 17.8 (14.0 to 100.0), difference +4.4 (+0.0 to +100.0); 2 days
+   more found, less those 40 ms later: +16.0 (+0.0 to +66.7)
+   lines that four microphones back: old 39 of 45 = 86.7 (76.9 to 100.0), new 71 of 86 = 82.6 (71.4 to 100.0), difference -4.1 (-8.8 to +2.8); the same lines 100 ms later: old 0.0, new 0.0; cannot be asked: old 2, new 5
+   by the stricter question alone (above the click): old 71.1, new 60.2
+   the new one made as reliable as the old one, minutes found: old 26.7 (8.1 to 70.5), new 41.3 (14.1 to 88.2), difference +14.7 (-2.2 to +70.7); both at 70 of 100 lines backed: old 26.7, new 44.0; 75 of 100 lines backed: old 26.7, new 44.0; 80 of 100 lines backed: old 26.7, new 44.0
+ Both regions, all sounds shaken by up to 20 ms, so every line that is left is false
+  Atlantic: 205 recordings; old 1819 lines, shaken 81 = 4.5 (2.6 to 6.9) of 100; new 3240, shaken 65 = 2.0 (0.3 to 3.8); lines less shaken ones, new against old, of 100: +82.7 (+37.8 to +126.4)
+    beside, the old one with the self-test of the new one: 1767, shaken 61 = 3.5 (1.9 to 5.5) of 100; new against that +86.1 (+40.1 to +131.9); the new one gave none in 6 pieces
+  islands: 187 recordings; old 4069 lines, shaken 404 = 9.9 (7.1 to 13.0) of 100; new 8756, shaken 116 = 1.3 (0.8 to 2.0); lines less shaken ones, new against old, of 100: +135.7 (+83.2 to +218.6)
+    beside, the old one with the self-test of the new one: 3413, shaken 168 = 4.9 (3.7 to 6.3) of 100; new against that +166.3 (+105.6 to +261.3); the new one gave none in 24 pieces
+   Howland        2 recordings: old    4, shaken   0; new    6, shaken   0
+   Kauai          9 recordings: old  176, shaken  16; new  237, shaken   7
+   Kona          25 recordings: old  244, shaken  15; new  630, shaken  19
+   Ladd          10 recordings: old  612, shaken  88; new  895, shaken  15
+   PHR A         15 recordings: old  215, shaken  46; new  477, shaken   1
+   PHR B north   23 recordings: old  400, shaken  18; new  749, shaken   3
+   PHR B south   37 recordings: old  998, shaken  88; new 1455, shaken  17
+   Saipan        40 recordings: old  900, shaken 115; new 3204, shaken  40
+   Wake east     20 recordings: old  369, shaken  12; new  847, shaken   2
+   Wake west      6 recordings: old  151, shaken   6; new  256, shaken  12
+
+2 TAKE OUT. Sounds that are off the list after the cleaning
+ Atlantic, places like those of the practice (they vote): 108 recordings
+   echoes gone, 18 dB or more                                 of    4736: old   1407 = 29.7 (19.1 to 41.3), new   2052 = 43.3 (33.1 to 54.0), difference +13.6 (+9.1 to +19.3); 108 days
+   echoes gone, 14 to 18 dB                                   of    4143: old   1386 = 33.5 (23.2 to 42.4), new   1340 = 32.3 (25.8 to 38.1), difference -1.1 (-7.8 to +7.4); 108 days
+   echoes gone, 10 to 14 dB                                   of    1138: old    310 = 27.2 (17.3 to 36.5), new    254 = 22.3 (15.7 to 27.8), difference -4.9 (-10.4 to +1.3); 108 days
+   echoes gone, 8 to 10 dB                                    of      35: old      6 = 17.1 (3.1 to 33.3), new      8 = 22.9 (7.4 to 40.6), difference +5.7 (+0.0 to +16.7); 108 days
+   straight clicks lost, 18 dB or more                        of   13970: old    191 = 1.4 (0.2 to 3.2), new    203 = 1.5 (0.4 to 3.0), difference +0.1 (-0.4 to +0.6); 108 days
+   straight clicks lost, 14 to 18 dB                          of    3593: old    132 = 3.7 (1.6 to 6.2), new     56 = 1.6 (0.7 to 2.8), difference -2.1 (-3.7 to -0.7); 108 days
+   straight clicks lost, 10 to 14 dB                          of     782: old     28 = 3.6 (1.2 to 6.5), new     23 = 2.9 (0.8 to 5.7), difference -0.6 (-1.8 to +0.2); 108 days
+   straight clicks lost, 8 to 10 dB                           of      21: old      0 = 0.0 (0.0 to 0.0), new      1 = 4.8 (0.0 to 11.1), difference +4.8 (+0.0 to +11.1); 108 days
+   sounds 31 ms behind an echo lost, 18 dB or more            of     170: old      7 = 4.1 (0.0 to 9.8), new     16 = 9.4 (0.7 to 25.7), difference +5.3 (+0.0 to +16.3); 108 days
+   sounds 31 ms behind an echo lost, 14 to 18 dB              of     250: old     52 = 20.8 (10.3 to 32.7), new     15 = 6.0 (1.5 to 12.8), difference -14.8 (-22.8 to -6.7); 108 days
+   sounds 31 ms behind an echo lost, 10 to 14 dB              of     546: old     92 = 16.8 (7.9 to 24.2), new     24 = 4.4 (2.2 to 7.4), difference -12.5 (-19.9 to -3.2); 108 days
+   sounds 31 ms behind an echo lost, 8 to 10 dB               of     639: old     55 = 8.6 (3.2 to 13.9), new     57 = 8.9 (5.2 to 12.7), difference +0.3 (-3.0 to +3.8); 108 days
+   sounds that the judge does not know lost, 18 dB or more    of   75416: old   3678 = 4.9 (3.2 to 7.0), new   7668 = 10.2 (7.3 to 13.4), difference +5.3 (+3.4 to +7.5); 108 days
+   sounds that the judge does not know lost, 14 to 18 dB      of   98156: old   9494 = 9.7 (7.3 to 12.3), new   7497 = 7.6 (5.9 to 9.8), difference -2.0 (-3.9 to -0.1); 108 days
+   sounds that the judge does not know lost, 10 to 14 dB      of  223924: old  16135 = 7.2 (5.5 to 9.2), new  11411 = 5.1 (3.9 to 6.5), difference -2.1 (-3.2 to -1.1); 108 days
+   sounds that the judge does not know lost, 8 to 10 dB       of  299191: old   9651 = 3.2 (2.4 to 4.1), new  12247 = 4.1 (3.2 to 5.0), difference +0.9 (+0.7 to +1.1); 108 days
+   lines gone                                                 of    2250: old   2219 = 98.6 (97.6 to 99.3), new   2215 = 98.4 (97.2 to 99.3), difference -0.2 (-1.3 to +0.7); 108 days
+   strange loud clicks laid in the places of echoes, lost     of    1984: old     35 = 1.8 (1.0 to 2.7), new     67 = 3.4 (1.8 to 5.4), difference +1.6 (+0.6 to +2.9); 108 days
+   strange faint clicks laid in the places of echoes, lost    of    1730: old    409 = 23.6 (20.1 to 27.3), new    277 = 16.0 (14.0 to 18.1), difference -7.6 (-11.0 to -4.2); 108 days
+   strange loud clicks laid anywhere, lost                    of    2220: old      3 = 0.1 (0.0 to 0.4), new      5 = 0.2 (0.0 to 0.5), difference +0.1 (+0.0 to +0.2); 108 days
+   strange faint clicks laid anywhere, lost                   of    1981: old     28 = 1.4 (0.8 to 2.1), new     23 = 1.2 (0.7 to 1.7), difference -0.3 (-0.8 to +0.3); 108 days
+ Atlantic, Gulf of Maine (no vote): 25 recordings
+   echoes gone, 18 dB or more                                 of     820: old    262 = 32.0 (4.5 to 67.3), new    284 = 34.6 (13.2 to 74.4), difference +2.7 (-2.6 to +22.6); 25 days
+   echoes gone, 14 to 18 dB                                   of     445: old    142 = 31.9 (5.0 to 48.1), new    150 = 33.7 (17.9 to 49.6), difference +1.8 (-19.2 to +32.7); 25 days
+   echoes gone, 10 to 14 dB                                   of     194: old     49 = 25.3 (2.2 to 46.6), new     36 = 18.6 (7.9 to 33.8), difference -6.7 (-23.7 to +13.9); 25 days
+   echoes gone, 8 to 10 dB                                    of      24: old      3 = 12.5 (0.0 to 17.4), new      3 = 12.5 (0.0 to 28.1), difference +0.0 (-17.4 to +18.8); 25 days
+   straight clicks lost, 18 dB or more                        of    1920: old     41 = 2.1 (1.1 to 2.9), new     57 = 3.0 (0.9 to 3.4), difference +0.8 (-0.2 to +1.7); 25 days
+   straight clicks lost, 14 to 18 dB                          of     717: old     63 = 8.8 (0.7 to 16.9), new     46 = 6.4 (1.5 to 11.2), difference -2.4 (-6.2 to +1.0); 25 days
+   straight clicks lost, 10 to 14 dB                          of     255: old     19 = 7.5 (1.3 to 14.8), new     23 = 9.0 (3.8 to 16.7), difference +1.6 (-1.0 to +6.5); 25 days
+   straight clicks lost, 8 to 10 dB                           of       2: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 25 days
+   sounds 31 ms behind an echo lost, 18 dB or more            of      59: old     15 = 25.4 (0.0 to 47.8), new     12 = 20.3 (0.0 to 43.5), difference -5.1 (-5.9 to +0.0); 25 days
+   sounds 31 ms behind an echo lost, 14 to 18 dB              of      71: old     48 = 67.6 (0.0 to 73.7), new     17 = 23.9 (0.0 to 28.1), difference -43.7 (-52.6 to +16.7); 25 days
+   sounds 31 ms behind an echo lost, 10 to 14 dB              of     135: old     39 = 28.9 (0.0 to 43.2), new     17 = 12.6 (3.2 to 16.7), difference -16.3 (-29.9 to +8.3); 25 days
+   sounds 31 ms behind an echo lost, 8 to 10 dB               of     111: old      9 = 8.1 (0.0 to 13.5), new     12 = 10.8 (0.0 to 17.1), difference +2.7 (+0.0 to +6.1); 25 days
+   sounds that the judge does not know lost, 18 dB or more    of   15744: old    823 = 5.2 (2.8 to 7.7), new   1355 = 8.6 (5.1 to 12.8), difference +3.4 (+1.4 to +5.9); 25 days
+   sounds that the judge does not know lost, 14 to 18 dB      of   22792: old   3042 = 13.3 (6.0 to 20.7), new   2113 = 9.3 (5.7 to 12.9), difference -4.1 (-8.4 to +0.4); 25 days
+   sounds that the judge does not know lost, 10 to 14 dB      of   64460: old   5529 = 8.6 (4.2 to 13.4), new   3606 = 5.6 (3.5 to 7.8), difference -3.0 (-6.1 to -0.2); 25 days
+   sounds that the judge does not know lost, 8 to 10 dB       of   85399: old   2892 = 3.4 (1.6 to 5.5), new   3567 = 4.2 (2.2 to 6.5), difference +0.8 (+0.5 to +1.1); 25 days
+   lines gone                                                 of     556: old    552 = 99.3 (97.8 to 100.0), new    543 = 97.7 (95.7 to 99.3), difference -1.6 (-3.4 to -0.3); 25 days
+   strange loud clicks laid in the places of echoes, lost     of     449: old     13 = 2.9 (0.8 to 5.8), new     17 = 3.8 (1.0 to 7.6), difference +0.9 (+0.0 to +2.1); 25 days
+   strange faint clicks laid in the places of echoes, lost    of     405: old     86 = 21.2 (14.4 to 28.7), new     58 = 14.3 (10.1 to 19.2), difference -6.9 (-14.3 to +0.8); 25 days
+   strange loud clicks laid anywhere, lost                    of     507: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 25 days
+   strange faint clicks laid anywhere, lost                   of     470: old      5 = 1.1 (0.2 to 2.3), new      2 = 0.4 (0.0 to 1.1), difference -0.6 (-1.6 to +0.2); 25 days
+  2022, 5 recordings
+   echoes gone, 18 dB or more                                 of      12: old      2 = 16.7 (0.0 to 16.7), new      2 = 16.7 (0.0 to 16.7), difference +0.0 (+0.0 to +0.0); 5 days
+   straight clicks lost, 18 dB or more                        of      45: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 5 days
+  2023, 4 recordings
+   echoes gone, 18 dB or more                                 of       0: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 4 days
+   straight clicks lost, 18 dB or more                        of       0: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 4 days
+  2024, 5 recordings
+   echoes gone, 18 dB or more                                 of       0: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 5 days
+   straight clicks lost, 18 dB or more                        of       0: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 5 days
+  AE22023-705, 11 recordings
+   echoes gone, 18 dB or more                                 of     808: old    260 = 32.2 (3.3 to 67.3), new    282 = 34.9 (13.6 to 75.0), difference +2.7 (-2.4 to +23.1); 11 days
+   straight clicks lost, 18 dB or more                        of    1875: old     41 = 2.2 (1.2 to 2.9), new     57 = 3.0 (1.3 to 3.4), difference +0.9 (-0.1 to +1.7); 11 days
+  BLE2018-384, 31 recordings
+   echoes gone, 18 dB or more                                 of    2704: old    741 = 27.4 (15.8 to 36.2), new   1090 = 40.3 (29.0 to 49.3), difference +12.9 (+6.8 to +21.0); 31 days
+   straight clicks lost, 18 dB or more                        of    7667: old    178 = 2.3 (0.1 to 5.6), new    186 = 2.4 (0.5 to 5.3), difference +0.1 (-0.7 to +1.1); 31 days
+  BLE2019-705, 11 recordings
+   echoes gone, 18 dB or more                                 of     284: old     73 = 25.7 (16.5 to 31.9), new    158 = 55.6 (34.3 to 70.6), difference +29.9 (+12.3 to +43.9); 11 days
+   straight clicks lost, 18 dB or more                        of     890: old      2 = 0.2 (0.0 to 0.4), new      3 = 0.3 (0.0 to 0.6), difference +0.1 (+0.0 to +0.3); 11 days
+  HAT2018-501, 13 recordings
+   echoes gone, 18 dB or more                                 of     274: old     97 = 35.4 (0.0 to 57.8), new    163 = 59.5 (0.0 to 74.7), difference +24.1 (+0.0 to +35.2); 13 days
+   straight clicks lost, 18 dB or more                        of     691: old      3 = 0.4 (0.0 to 0.8), new      2 = 0.3 (0.0 to 0.6), difference -0.1 (-0.3 to +0.0); 13 days
+  HAT2019-378, 10 recordings
+   echoes gone, 18 dB or more                                 of      59: old      8 = 13.6 (0.0 to 14.3), new     18 = 30.5 (0.0 to 33.3), difference +16.9 (+0.0 to +33.3); 10 days
+   straight clicks lost, 18 dB or more                        of     178: old      1 = 0.6 (0.0 to 1.9), new      2 = 1.1 (0.0 to 3.8), difference +0.6 (+0.0 to +1.9); 10 days
+  SAV2018-509, 11 recordings
+   echoes gone, 18 dB or more                                 of     348: old     43 = 12.4 (0.0 to 18.2), new     50 = 14.4 (0.0 to 16.9), difference +2.0 (-7.6 to +6.5); 11 days
+   straight clicks lost, 18 dB or more                        of    1446: old      5 = 0.3 (0.0 to 0.4), new      7 = 0.5 (0.0 to 0.6), difference +0.1 (+0.0 to +0.2); 11 days
+  VAC2018-510, 14 recordings
+   echoes gone, 18 dB or more                                 of     273: old     92 = 33.7 (23.2 to 39.1), new    170 = 62.3 (40.3 to 72.5), difference +28.6 (+7.4 to +38.3); 14 days
+   straight clicks lost, 18 dB or more                        of     684: old      0 = 0.0 (0.0 to 0.0), new      2 = 0.3 (0.0 to 0.7), difference +0.3 (+0.0 to +0.7); 14 days
+  VAC2019-510, 13 recordings
+   echoes gone, 18 dB or more                                 of      69: old     46 = 66.7 (0.0 to 66.7), new     60 = 87.0 (0.0 to 87.0), difference +20.3 (+0.0 to +20.3); 13 days
+   straight clicks lost, 18 dB or more                        of     358: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 13 days
+  WIL2018-504, 5 recordings
+   echoes gone, 18 dB or more                                 of     725: old    307 = 42.3 (0.0 to 85.2), new    343 = 47.3 (5.3 to 86.4), difference +5.0 (+0.0 to +19.7); 5 days
+   straight clicks lost, 18 dB or more                        of    2056: old      2 = 0.1 (0.0 to 0.2), new      1 = 0.0 (0.0 to 0.1), difference -0.0 (-0.1 to +0.0); 5 days
+ Islands: 150 recordings
+   at a line of either finder, 18 dB or more                  of   24930: old   4207 = 16.9 (12.1 to 21.6), new   5299 = 21.3 (17.2 to 25.4), difference +4.4 (+0.6 to +7.6); 150 days
+   at a line 40 ms later, so by chance                        of    9621: old     20 = 0.2 (0.1 to 0.4), new     54 = 0.6 (0.3 to 0.8), difference +0.4 (+0.2 to +0.5); 150 days
+   at neither                                                 of  112173: old    119 = 0.1 (0.1 to 0.2), new    234 = 0.2 (0.1 to 0.3), difference +0.1 (+0.1 to +0.2); 150 days
+   all sounds of 10 to 18 dB                                  of  343600: old  47034 = 13.7 (10.9 to 16.7), new  33762 = 9.8 (7.6 to 12.8), difference -3.9 (-5.2 to -2.6); 150 days
+   lines gone                                                 of    3204: old   3164 = 98.8 (98.0 to 99.3), new   3149 = 98.3 (97.3 to 99.0), difference -0.5 (-1.1 to +0.1); 150 days
+   strange loud clicks laid in the places of echoes, lost     of    2658: old     16 = 0.6 (0.3 to 1.0), new     21 = 0.8 (0.4 to 1.2), difference +0.2 (-0.0 to +0.4); 150 days
+   strange faint clicks laid in the places of echoes, lost    of    2453: old    747 = 30.5 (26.9 to 33.9), new    391 = 15.9 (13.9 to 18.0), difference -14.5 (-17.4 to -11.5); 150 days
+   strange loud clicks laid anywhere, lost                    of    2987: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 150 days
+   strange faint clicks laid anywhere, lost                   of    2848: old     76 = 2.7 (2.0 to 3.4), new     39 = 1.4 (0.9 to 2.0), difference -1.3 (-1.9 to -0.7); 150 days
+   more gone at a line, less what is more gone 40 ms later: +4.0 (+0.2 to +7.2)
+  Howland, 1 recordings
+   at a line of either finder, 18 dB or more                  of      28: old      1 = 3.6 (3.6 to 3.6), new      1 = 3.6 (3.6 to 3.6), difference +0.0 (+0.0 to +0.0); 1 days
+   at neither                                                 of     248: old      0 = 0.0 (0.0 to 0.0), new      0 = 0.0 (0.0 to 0.0), difference +0.0 (+0.0 to +0.0); 1 days
+  Kauai, 6 recordings
+   at a line of either finder, 18 dB or more                  of     427: old    134 = 31.4 (0.8 to 43.5), new    175 = 41.0 (1.7 to 57.5), difference +9.6 (+0.0 to +13.9); 6 days
+   at neither                                                 of    3372: old      1 = 0.0 (0.0 to 0.1), new      1 = 0.0 (0.0 to 0.1), difference +0.0 (+0.0 to +0.0); 6 days
+  Kona, 15 recordings
+   at a line of either finder, 18 dB or more                  of    1301: old    172 = 13.2 (0.6 to 26.6), new    262 = 20.1 (4.4 to 34.2), difference +6.9 (+2.8 to +12.2); 15 days
+   at neither                                                 of    7864: old     11 = 0.1 (0.0 to 0.4), new     17 = 0.2 (0.0 to 0.5), difference +0.1 (-0.0 to +0.3); 15 days
+  Ladd, 10 recordings
+   at a line of either finder, 18 dB or more                  of    3388: old    509 = 15.0 (2.8 to 19.9), new    692 = 20.4 (4.0 to 26.9), difference +5.4 (+1.1 to +7.4); 10 days
+   at neither                                                 of   10104: old     16 = 0.2 (0.0 to 0.4), new     22 = 0.2 (0.0 to 0.4), difference +0.1 (-0.1 to +0.2); 10 days
+  PHR A, 14 recordings
+   at a line of either finder, 18 dB or more                  of     583: old    113 = 19.4 (5.3 to 29.1), new    200 = 34.3 (25.8 to 45.1), difference +14.9 (+3.4 to +34.7); 14 days
+   at neither                                                 of    5432: old      5 = 0.1 (0.0 to 0.2), new      3 = 0.1 (0.0 to 0.2), difference -0.0 (-0.2 to +0.1); 14 days
+  PHR B north, 22 recordings
+   at a line of either finder, 18 dB or more                  of    2288: old    200 = 8.7 (1.7 to 13.4), new    262 = 11.5 (2.2 to 17.7), difference +2.7 (+0.3 to +4.6); 22 days
+   at neither                                                 of   16393: old      1 = 0.0 (0.0 to 0.0), new      9 = 0.1 (0.0 to 0.2), difference +0.0 (+0.0 to +0.1); 22 days
+  PHR B south, 28 recordings
+   at a line of either finder, 18 dB or more                  of   10242: old   1524 = 14.9 (7.2 to 22.8), new   2138 = 20.9 (12.5 to 29.3), difference +6.0 (+3.1 to +9.4); 28 days
+   at neither                                                 of   38777: old     43 = 0.1 (0.0 to 0.2), new    120 = 0.3 (0.1 to 0.5), difference +0.2 (+0.1 to +0.3); 28 days
+  Saipan, 31 recordings
+   at a line of either finder, 18 dB or more                  of    4641: old   1347 = 29.0 (15.4 to 33.8), new   1198 = 25.8 (21.1 to 34.3), difference -3.2 (-10.0 to +10.6); 31 days
+   at neither                                                 of   17984: old     29 = 0.2 (0.0 to 0.3), new     39 = 0.2 (0.1 to 0.4), difference +0.1 (-0.0 to +0.1); 31 days
+  Wake east, 17 recordings
+   at a line of either finder, 18 dB or more                  of    1923: old    207 = 10.8 (3.1 to 25.7), new    369 = 19.2 (8.0 to 40.5), difference +8.4 (+1.7 to +25.3); 17 days
+   at neither                                                 of    9877: old     13 = 0.1 (0.0 to 0.3), new     21 = 0.2 (0.1 to 0.4), difference +0.1 (+0.0 to +0.2); 17 days
+  Wake west, 6 recordings
+   at a line of either finder, 18 dB or more                  of     109: old      0 = 0.0 (0.0 to 0.0), new      2 = 1.8 (0.0 to 5.3), difference +1.8 (+0.0 to +5.3); 6 days
+   at neither                                                 of    2122: old      0 = 0.0 (0.0 to 0.0), new      2 = 0.1 (0.0 to 0.3), difference +0.1 (+0.0 to +0.3); 6 days
+
+3 DISTANCE, against four microphones. Learned: 1.53 km x (distance with the assumed depth, km) ^ 0.48
+  old lines, Blake, Savannah, Wilmington: 66 of 161 whales have a distance, 27 days; rank tie +0.68 (+0.39 to +0.87); within a factor of 1.5, of 100: assumed depth 43.9 (30.3 to 58.7), learned 74.2 (60.3 to 85.1), always 2.31 km 68.2 (50.0 to 81.4); learned less assumed +30.3 (+10.4 to +47.8), learned less always 2.31 km +6.1 (-5.9 to +21.4)
+  old lines, the shallow places: 13 of 18 whales have a distance, 8 days; rank tie +1.00 (+1.00 to +1.00); within a factor of 1.5, of 100: assumed depth 92.3 (72.7 to 100.0), learned 53.8 (20.0 to 85.7), always 2.31 km 7.7 (0.0 to 23.1); learned less assumed -38.5 (-71.4 to -7.7), learned less always 2.31 km +46.2 (+18.2 to +76.9)
+  new lines, Blake, Savannah, Wilmington (they vote): 89 of 161 whales have a distance, 36 days; rank tie +0.71 (+0.47 to +0.84); within a factor of 1.5, of 100: assumed depth 42.7 (28.4 to 55.7), learned 69.7 (55.4 to 80.6), always 2.31 km 68.5 (52.4 to 81.0); learned less assumed +27.0 (+10.7 to +42.4), learned less always 2.31 km +1.1 (-13.8 to +17.3)
+  new lines, the shallow places: 17 of 18 whales have a distance, 11 days; rank tie +1.00 (+1.00 to +1.00); within a factor of 1.5, of 100: assumed depth 88.2 (66.7 to 100.0), learned 58.8 (35.7 to 86.7), always 2.31 km 17.6 (0.0 to 33.3); learned less assumed -29.4 (-52.4 to +0.0), learned less always 2.31 km +41.2 (+16.7 to +71.4)
+
+4 WAVES: the tail of the echo against the height of the waves (ERA5), days of one recorder against each other
+  atlantic, old lines: 57 days of 10 recorders, 704 echoes; height +0.02, chance 0.44147; wind +0.32; noise +0.17; height with the noise taken out -0.02, chance 0.54576
+  atlantic, new lines: 67 days of 10 recorders, 892 echoes; height +0.05, chance 0.35130; wind +0.18; noise +0.19; height with the noise taken out -0.01, chance 0.51857
+  atlantic, the same 53 days: height, old +0.02, new -0.09
+  islands, old lines: 102 days of 21 recorders, 2326 echoes; height +0.39, chance 0.00012; wind +0.42; noise +0.37; height with the noise taken out +0.30, chance 0.00447
+  islands, new lines: 101 days of 20 recorders, 2907 echoes; height +0.19, chance 0.04395; wind +0.44; noise +0.42; height with the noise taken out +0.03, chance 0.40423
+  islands, the same 93 days: height, old +0.42, new +0.21
+
+5 GROUND at the islands, no vote
+  lines of version 1: 45 whales that count, 23 recordings, 11 hydrophones
+    what comes back, dB: two recordings of one hydrophone differ 0.60 times as much as any two, chance 0.0053; against T-3987 at 10 hydrophones, middle difference 2.56
+    stretch: two recordings of one hydrophone differ 0.78 times as much as any two, chance 0.0742; against T-3987 at 10 hydrophones, middle difference 0.12
+  lines of version 4: 57 whales that count, 32 recordings, 13 hydrophones
+    what comes back, dB: two recordings of one hydrophone differ 0.81 times as much as any two, chance 0.0470; against T-3987 at 12 hydrophones, middle difference 3.49
+    stretch: two recordings of one hydrophone differ 1.00 times as much as any two, chance 0.4798; against T-3987 at 12 hydrophones, middle difference 0.17
+
+VERDICTS
+1 find, Atlantic: no
+1 find, islands: yes
+2 take out, Atlantic: yes
+2 take out, islands: yes
+3 distance: no
+4 waves: no

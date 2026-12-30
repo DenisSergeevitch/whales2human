@@ -103,6 +103,8 @@ On 93 cases with both earlier and later matches, the other track helped estimate
 
 **Which clicks are audible matters.** [T-3901](collision-coverage.md) shows why the [T-2655](../failed/near-collision.md) delay test needs exposure at near-collisions. In all 22 directions, the listener could have access to 70% of nearby partner marks yet none of the potential triggers. Independent losses give a different comparison.
 
+**Check the first path before ruling out a reply.** In [T-4953](two-parallaxes.md), two source parallaxes put both Blake pairs beyond 15 ms even with 25 ms of extra delay. This needs a horizontal bearing for the second pulse at the recorder with the larger gap. Removing it admits a counterexample on each date. An earlier cue remains possible.
+
 **A close pair at a recorder can be far apart at the animals.** In [T-4535](two-clocks.md) two arrays recorded gaps of 6.75 and 231 ms. Both sources would have received the other click at least 73 ms after their own under the direct-path and calibration assumptions, or 39 ms in the layered check. Keep the clicks in the history and check exposure separately.
 
 [T-4890](turning-ray.md) tightens that layered limit. With a 25 ms allowance the 31 October pair still gives at least 18.825 ms both ways if the bearings bound the shortest paths. The other pair gives only 4.862 ms in one direction. At one of the October peaks two accepted directions differ by 31.3862°. Peak selection remains unresolved. Removing files with possible hum leaves neither example.

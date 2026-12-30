@@ -1,0 +1,17 @@
+diving against other calls: [('ATWOOD', 162, 244), ('FORK', 53, 248), ('JOCASTA', 27, 32), ('LAIUS', 20, 22), ('PINCHY', 39, 95), ('SALLY', 5, 17), ('SAM', 38, 5), ('SOPH', 29, 27), ('SOURSOP', 11, 24), ('TBB', 45, 35), ('TWEAK', 14, 8), ('UNID', 32, 15)]
+fast against slow on the way down: ['ATWOOD', 'FORK', 'FRUIT', 'PINCHY', 'SOPH'] | stretches of calling 107
+                   passed  passed_fast   mean  mean_fast
+kind    q    fade                                       
+nothing 0.00 0      0.030        0.048 -0.025      0.020
+             1      0.028        0.068 -0.033      0.024
+perfect 1.00 0      0.835        0.000  0.305     -0.057
+real    0.10 0      0.073        0.043 -0.000     -0.007
+             1      0.050        0.050 -0.013      0.015
+        0.25 0      0.117        0.053  0.041     -0.022
+             1      0.087        0.037  0.020     -0.001
+        0.50 0      0.217        0.037  0.098     -0.022
+             1      0.143        0.043  0.060     -0.003
+spread of the mean between worlds with nothing        mean  mean_fast
+fade                  
+0     0.119      0.223
+1     0.111      0.168

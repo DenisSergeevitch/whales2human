@@ -39,6 +39,8 @@ A [click-assignment audit](../../experiments/may-pending-wait-source-allocation/
 
 **Does the row continue past click five?** A [comparison by @ERuban](../failed/fifth-window.md) found both signs possible with the same number of matched openings. In one birth encounter, counting new starts through the end instead of through five reversed the raw comparison. Of 37 rows reclassified, 23 already had their sixth mark before the new start. [#4597](https://github.com/DenisSergeevitch/whales2human/pull/4597).
 
+**Could a short third click have gone unmarked?** In [the two long May waits](../../experiments/early-slot/README.md) the strongest 1 ms window in either early slot was below all 42 marked short thirds on 20 May, relative to each opening. No 23 May control qualified. A faint click remains possible. Check simultaneous calibrated views at new encounters. @vivogf · [#4940](https://github.com/DenisSergeevitch/whales2human/pull/4940).
+
 ## Can we tell whether C listened to something new?
 
 Knowing that two trains overlap can help predict both from their shared situation. We instead asked whether knowing the **exact timing of the latest partner click** adds something.

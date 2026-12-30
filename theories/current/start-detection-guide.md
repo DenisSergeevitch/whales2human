@@ -22,6 +22,8 @@ The May checks share recordings. In particular [#296, #2071 and #1602](https://g
 
 **Could the forecast have used both clicks?** In [#1602](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/warning-deadlines.md#L3-L7) the detector found both clicks within the published three-second windows on all ten warned returns. Only two of the ten had both detections available by the return. Check the end of the processing window, including lookahead. A stored timestamp alone can overstate readiness.
 
+[T-4598's deadline test](../../experiments/raven-future-noise-deadline/README.md) gave one click selection versus zero on synthetic files with identical prefixes through 1.50 s. Changing the background after the shared prefix changed the noise threshold for a burst that had ended 1.237 s earlier. An exact streaming replay must wait past the nominal click time on this pair. Record both the marked time and the time at which the decision is available.
+
 [T-3911, first two clicks before the third](../../experiments/s04-s62r-causal-first-click/results.md) tested irreversible assignments without supplied times. Level found 76/172 starts versus 1/172 for Gap on May 23, but 38 of those 76 involved saturation. Vetoing these pairs still left more unmatched alerts than Gap. On Remote the same settings found 13/217 versus 26/217. Check saturation on the calibration day as well as the test day.
 
 ## What the newer Watkins analyses add

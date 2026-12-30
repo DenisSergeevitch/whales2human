@@ -1,0 +1,36 @@
+Clock shift +0 s: 8 matches across 4 groups
+  2014-04-29: 6 eligible exposures, 1 matched, 5 unmatched, 300 control windows
+  2015-03-02: 4 eligible exposures, 4 matched, 0 unmatched, 504 control windows
+  2015-03-19: 6 eligible exposures, 2 matched, 4 unmatched, 250 control windows
+  2015-03-31: 0 eligible exposures, 0 matched, 0 unmatched, 0 control windows
+  2015-04-01: 4 eligible exposures, 1 matched, 3 unmatched, 222 control windows
+  by group (matched, exposed hits, control hits, exposed censored, control censored): {'2014-04-29': (1, 0, 0, 0, 0), '2015-03-02': (4, 3, 4, 0, 0), '2015-03-19': (2, 0, 0, 0, 0), '2015-03-31/2015-04-01': (1, 0, 0, 0, 0)}
+  group-equal bounds (pp): -6.25 -6.25
+  omit-one lower bounds (pp): {'2014-04-29': -8.33, '2015-03-02': 0.0, '2015-03-19': -8.33, '2015-03-31/2015-04-01': -8.33}
+  matched indices in aligned seconds (donor, recipient, exposed, control, exposed hit, control hit):
+  2014-04-29 sw14_119a sw14_119b 17097.00 6210.00 0 0
+  2015-03-02 sw15_061c sw15_061b 6680.84 13350.00 0 1
+  2015-03-02 sw15_061b sw15_061c 13507.00 6600.00 1 1
+  2015-03-02 sw15_061b sw15_061c 20880.00 24330.00 1 1
+  2015-03-02 sw15_061c sw15_061b 24391.84 9840.00 1 1
+  2015-03-19 sw15_078b sw15_078a 13501.22 16650.00 0 0
+  2015-03-19 sw15_078a sw15_078c 15051.00 18420.00 0 0
+  2015-04-01 sw15_091a sw15_091b 28696.23 13410.00 0 0
+Clock shift -15 s: 7 matches across 4 groups
+  2014-04-29: 6 eligible exposures, 1 matched, 5 unmatched, 300 control windows
+  2015-03-02: 3 eligible exposures, 3 matched, 0 unmatched, 500 control windows
+  2015-03-19: 6 eligible exposures, 2 matched, 4 unmatched, 250 control windows
+  2015-03-31: 0 eligible exposures, 0 matched, 0 unmatched, 0 control windows
+  2015-04-01: 4 eligible exposures, 1 matched, 3 unmatched, 222 control windows
+  by group (matched, exposed hits, control hits, exposed censored, control censored): {'2014-04-29': (1, 0, 0, 0, 0), '2015-03-02': (3, 2, 2, 0, 0), '2015-03-19': (2, 0, 0, 0, 0), '2015-03-31/2015-04-01': (1, 0, 0, 0, 0)}
+Clock shift +15 s: 8 matches across 4 groups
+  2014-04-29: 6 eligible exposures, 1 matched, 5 unmatched, 298 control windows
+  2015-03-02: 4 eligible exposures, 4 matched, 0 unmatched, 504 control windows
+  2015-03-19: 6 eligible exposures, 2 matched, 4 unmatched, 248 control windows
+  2015-03-31: 0 eligible exposures, 0 matched, 0 unmatched, 0 control windows
+  2015-04-01: 4 eligible exposures, 1 matched, 3 unmatched, 222 control windows
+  by group (matched, exposed hits, control hits, exposed censored, control censored): {'2014-04-29': (1, 0, 0, 0, 0), '2015-03-02': (4, 2, 4, 0, 0), '2015-03-19': (2, 0, 0, 0, 0), '2015-03-31/2015-04-01': (1, 0, 0, 0, 0)}
+  group-equal bounds (pp): -12.50 -12.50
+  omit-one lower bounds (pp): {'2014-04-29': -16.67, '2015-03-02': 0.0, '2015-03-19': -16.67, '2015-03-31/2015-04-01': -16.67}
+Decision: below target
+Independent expanded-label recount agrees

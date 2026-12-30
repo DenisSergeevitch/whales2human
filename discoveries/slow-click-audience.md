@@ -52,6 +52,8 @@ In a [recount of the same seasons](../experiments/slow-audience/hour-coverage/RE
 
 In a [pilot with the scorer masked to lag](../experiments/slow-audience/hour-coverage/pilot.md), **75 of 96 skipped hours** contained at least one hunting direction more than 60° from every caller direction for a nearby call hour. Among the missing comparisons, the estimated difference was −0.082 directions per recording after minus before (−0.359 to +0.195). Including these estimates moves the overall difference from −2.79% to −4.98%. The pilot interval covers only sampling of skipped hours. The original ±25% decision also depends on variation across weeks.
 
+**How much could the skipped hours hide?** In a [sensitivity check](../experiments/slow-audience/hour-coverage/sensitivity.md) following [review](https://github.com/DenisSergeevitch/whales2human/pull/3609#issuecomment-8107777284), 169 of 1,005 missing hours served both sides for different calls. Reusing the same recordings, one direction in just one recording per skipped hour can put the 95% interval outside ±25% if the bearings systematically favor one side. Under that cap the point cannot reach ±25%. A [different detector](../experiments/aeon-season/README.md#count) found trains in 32 of 46 skipped hours it sampled. It cannot supply the missing counts.
+
 ## Tried to break it
 
 - **Are slow clicks lost in a crowd?** We put 16,200 real rows of them into recordings that had none. 89% were found, and 84 to 92% with one to six other whales. This was done on the clicks we had picked, not on the sound.
