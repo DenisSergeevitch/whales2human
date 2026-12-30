@@ -1,0 +1,86 @@
+# Which rhythm score changes when the original positions return?
+
+T-2648 · @ivanbaluta · 29 December 2026 · paired synthetic sensitivity analysis
+
+[In #4818](https://github.com/ivanbaluta/whales2human/blob/2c410bf02a641cef04b6692aaf928c5e21148a0d/theories/current/group-stages.md) restoring the original group positions during testing added 1.038 percentage points of accuracy at 10 Hz after second differences. The two candidate scores were generated and checked together in those simulations. We know the decisions and reuse the same records for replay. No field encounters are shared. On new simulated records we predict that replacing only the score of the listed rhythm will help more than replacing only the score of the reversed rhythm. The alternative is that the reversed gaps score worse or that both scores move together.
+
+This is a check of a fixed scoring rule, offline after both windows. The listed rhythm is the one used to plant artificial pulses. No recordings, caller identification, listener behavior, forecast, clock estimate or playback. The old results are exploratory. Record this plan before decomposing the scores or computing any new records.
+
+## Generate the records
+
+Use Python 3.12.10, NumPy 2.2.6, SciPy 1.15.3 and binary64 with one BLAS thread. Use NumPy default_rng (PCG64), independent seeds by replicate. Run the entire design once, no search over parameters or seeds.
+
+- Use r = 0 through 31 only for replay and exploratory decomposition. Use r = 32 through 63 for the primary test. Replace r in **every** seed below, including both schedules, noise and group placements. Each record has its own fits. Run at 10 Hz and repeat at 12.5 Hz on the same schedules. Never pool batches or rates.
+- Each schedule uses its own generator default_rng([4652,r,c]), c = 0 for the list, 1 for an unrelated pulse train. First draw 80 independent uniform [0,1) offsets, then an 80 by 48 array of independent uniform [0.3,0.8) gaps in seconds in row order, following the [#4652 test range](https://github.com/ivanbaluta/whales2human/blob/d24aacb3fffcd060c46cd63251a8ed1863322e44/experiments/sample-shift/test_sample.py). For row j = 0 through 79 begin at 120 times (j + 1 if j >= 32, else j) plus 30 seconds plus the offset. Add the cumulative sums of the gaps to that start. Use the first 48 marks for rows 0-31 (discard the last gap and mark), all 49 for rows 32-79. No other selection. The empty slot separates training from test. With this spacing all blocks fit with the 17 s controls, sample shifts and interpolation.
+- For rate f, independently draw a raw array of shape (81 times 120 times f, 3) in row order from standard_normal with default_rng([28122026,r,int(2*f)]). Sample zero is second zero. Compare this noise alone, the same noise plus pulses at all listed marks, and the same noise plus pulses at all unrelated marks. Always fit and test against the **list**. Unrelated pulses share block timing, count and gap law, with independent starts and gaps.
+
+## Choose which pulses to leave unchanged
+
+Follow the [#4699 placement](https://github.com/ivanbaluta/whales2human/blob/ba6432bbc5e310c93911c788fe2afc42ccfa8dfc/experiments/pulse-swap/plan.md). At mark t let i = floor(f*t), u = f*t - i and Q(f*t) = i+1 when u >= 0.5 and i otherwise. Put x = 0.5 times (1-u) at i and y = 0.5 times u at i+1 if unchanged. Otherwise put y then x, even at integer marks. Include every pulse, including the 49th late mark. Add just these contributions to raw axis one. Never change noise, times, reads, backgrounds or reversed alternatives. Refit separately on each record. Never replant when scoring.
+
+Consecutive i and consecutive Q must be at least three apart. The only possible D2 overlap between marks is one sample shared when consecutive i differ by three. Call both marks in any such pair protected, even if a shared term vanishes. Count a mark in two pairs once. Let m be the number of protected marks in the complete block of n = 48 or 49 pulses. Compute separately for each rate, run, block and schedule, before adding noise. A mask is the set of marks left unchanged. Apply these rules in early and late blocks alike.
+
+- **F, free.** Keep the m protected marks unchanged and swap the rest, as in #4699.
+- **G, grouped.** Split the free mask into maximal runs of consecutive unchanged mark indices within this block. Two neighboring protected pairs form one run even when the gap between the pairs does not give D2 overlap. Keep all k run lengths in their original order. Put down n-m positions for swapped pulses. They define n-m+1 slots before, between and after them, numbered from zero. For draw d = 0 through 15 and row j = 0 through 79 (do not count the empty slot), take the first k entries of default_rng([4731,r,int(2*f),c,d,j]).permutation(n-m+1), sorted in ascending order. Place one run in each selected slot in order. Its zero-based start is its slot number plus the total length of earlier runs. This gives every placement with those ordered lengths equal probability. Runs have at least one swapped position between them. Allow both boundaries, with no wrapping, splitting or merging. Keep the unique choice for k = 0 or m = n and retain repeats and matches to free. Only the decisions to swap amplitudes move. Marks, individual amplitudes before swapping and background data stay at their own positions.
+
+No scale adjustment. Use a single placement across the two late starts, both operators, all four reads and all nine shifts. No later block enters an early fit. The mask uses the injected schedule, including on unrelated pulses. The classifier always reads the listed times. For each draw keep exactly the [#4776 choices](https://github.com/ivanbaluta/whales2human/blob/79b9f11f9eee375f6a5e1d092a4620e18d9ed5ed/experiments/pulse-groups/plan.md) for F and G. No other masks enter scoring.
+
+For each actual ordered pair of amplitudes a,b, isolated D2 energy is B = 6(a squared + b squared) - 8ab. The complete energy is the sum of B plus 2 times the earlier b times the following a for each floor gap of three. Include mixed orientations. Check clean energy by differencing each padded raw block twice. Use relative and absolute tolerance 1e-12. Require exact unchanged counts per block and identical ordered run lengths for grouped and free. Stop on any mismatch, bad spacing or insufficient padding.
+
+## Fit and compare the same windows
+
+Follow the [T-2648 estimator](../click-imprint/score.py) and [#4652 rules](https://github.com/ivanbaluta/whales2human/blob/453447371fc3d8a87da3ad236d4fdaaee0f088a9/experiments/sample-shift/plan.md). Use every record under two operators. Primary D2 at raw sample i is raw[i+1] - 2 raw[i] + raw[i-1], computed by two successive differences. Diagnostic I reads raw[i] with the same center and no differences. No additional preprocessing. Fit separately per replicate, rate, arm, operator and training step. Use the identical raw array for both operators within an arm.
+
+1. Read five three-axis positions centered on each mark, j = -2 through +2, with training step k = 0, -1 or +1. The baseline reads at f*t + j + k, using i = floor(f*t), u = f*t - i and linear weights 1-u and u at i+j+k and i+j+k+1. In the nearest test read just Q(f*t)+j+k. The processed array index for raw position n is n-1 for both D2 and I. Flatten in time then axis order, normalize each 15-vector to unit length (zero stays zero), then average the 48 vectors. Stop on a nonfinite value, invalid index or singular fit.
+2. For each of the 32 early blocks subtract from its vector the average of the vectors with marks moved by -17 and +17 seconds before sampling, using the same k. Let C be the population covariance of those 32 contrasts. Add 0.1 times trace(C)/15 on the diagonal. Solve this regularized system against their mean. Divide the solution by its standard deviation under the regularized covariance. Freeze that weight vector.
+3. In each of the 48 late blocks take marks 1-48 and 2-49. For each start reflect interior times around the midpoint and reverse their order to reverse gaps while retaining both endpoints. For late step l = 0, -1 or +1 compute each alternative's vector as above, both using l. Compare dot products against each fixed early weight. Give the list 1 for a higher score, 0.5 on exact equality, 0 otherwise. No late background requirement. No sign reversal or replanting. Average the 96 decisions in a replicate, then weight replicates equally. Call this matrix P(k,l). Pool no individual choices for inference.
+
+## Cross the two choices
+
+Write the training method first, then late scoring. L uses linear weights. N reads the nearest sample. Train L and N separately, including both backgrounds in the chosen method. In both cases translate each early time by 0, -17 or +17 seconds before sampling, including at 12.5 Hz where the offsets span 212.5 samples. Reverse late gaps **in seconds** using first + last - corresponding reversed time for each interior mark, then sample both candidates with L or both with N. No reversal on indices or adjustment of the 17 seconds. Apply integer steps after computing indices and fractions.
+
+Keep each fitted template fixed across the two late methods and use exactly the same late vectors across the two fits. Compute all nine step combinations for LL, NL (only training direct), LN (only late direct), NN. No selection, tuning or refitting on late data.
+
+Define D = P(0,0) minus the mean of P(-1,0) and P(+1,0). Use unrounded scores, subtract vote counts before dividing by 96. The read methods follow [#4682](https://github.com/ivanbaluta/whales2human/blob/3bb763b91d2cdc11514d600f5ed9086f154972c7/experiments/readout-stages/plan.md).
+
+## Cross the two placements
+
+Placement codes use the early training rule first and the late test rule second. These are distinct from the four L/N read combinations.
+
+- FF leaves groups at original positions throughout. GG relocates them throughout. These reproduce free and grouped in #4776.
+- FG leaves groups at original positions only for training. GF leaves them there only for testing. For each schedule (listed or unrelated), reuse exactly the G training blocks of GG in GF and the G test blocks of GG in FG, with the same draw index. Reuse the F training blocks of FF in FG and its F test blocks in GF. No crossing different draws or schedules.
+- Compute the F and G early weights separately. Score both F and G late windows against each fixed set of weights. No information crosses the empty slot. As a check, compare the mixed projections on run 0 and draw 0 with a direct replay that joins the raw early and late records at the start of the empty slot before filtering. Check both rates, schedules, operators, read methods, shifts and all alternatives to absolute tolerance 1e-12. Require the same decisions. Stop on disagreement.
+
+## Replay gates for the first 32 records
+
+Require the [#4818 real choices](https://github.com/ivanbaluta/whales2human/blob/2c410bf02a641cef04b6692aaf928c5e21148a0d/experiments/group-stages/results.txt) before interpreting the decomposition. For FF and GG require no ties, neutral controls, alignment passing and the following listed unshifted accuracies within 0.00001 percentage points. Require the average late accuracy gain V = ((FF - FG) + (GF - GG))/2 averaged over the four reads at zero shift to match +1.03836 points for 10 Hz D2, +0.05773 for 10 Hz raw, -0.04781 for 12.5 Hz D2 and -0.04069 for 12.5 Hz raw within the same tolerance. Stop on mismatch. Do not impose any of these numerical targets on the new records.
+
+| Hz | Operator | Rule | LL | NL | LN | NN |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 10 | D2 | FF | 76.69271 | 74.12109 | 70.24740 | 69.01042 |
+| 10 | D2 | GG | 75.15869 | 72.78239 | 68.86800 | 67.56592 |
+| 10 | I | FF | 79.42708 | 78.05990 | 74.05599 | 73.20964 |
+| 10 | I | GG | 79.14225 | 77.60010 | 73.48429 | 73.14860 |
+| 12.5 | D2 | FF | 76.95312 | 75.09766 | 70.37760 | 70.50781 |
+| 12.5 | D2 | GG | 77.03857 | 75.01628 | 70.33285 | 70.81706 |
+| 12.5 | I | FF | 80.30599 | 79.29688 | 76.52995 | 77.05078 |
+| 12.5 | I | GG | 80.31209 | 79.41081 | 76.53809 | 77.00806 |
+
+## Separate the two scores
+
+Use zero shift for attribution. Keep the same early template for both late placements. Within each run, method, training placement, draw, block and start write Lx and Rx for the unrounded projections of the listed and reversed rhythm on late placement x. Change G to F at test time. For F training compare FF with FG. For G training compare GF with GG of the same draw. Use the fixed scale of the fitted template without separate standardization of either candidate.
+
+1. Report both levels and the paired changes dL = LF - LG and dR = RF - RG. The contribution of a lower reversed score to the gap is -dR. Check that dL - dR equals the change in the listed minus reversed margin. Also show the change in the midpoint (dL + dR)/2. Use absolute and relative tolerance 1e-12 for floating point identities. Positive dL means a higher listed score. Negative dR means a lower reversed score. Neither proves a change in choices.
+2. Write C(x,y) for the credit from comparing Lx with Ry, using 1 for larger, 0.5 for an exact tie and 0 for smaller. The first argument now selects the source of the **listed score**, the second the **reversed score**. C(F,F) and C(G,G) are actual decisions, while C(F,G) and C(G,F) mix scores from different signals and are diagnostic only.
+3. The listed contribution U is the mean of C(F,G)-C(G,G) and C(F,F)-C(G,F). The reversed contribution W is the mean of C(G,F)-C(G,G) and C(F,F)-C(F,G). Show both orders, U, W, their difference and sum, and interaction J = C(F,F)-C(F,G)-C(G,F)+C(G,G). Check U-W = C(F,G)-C(G,F) and U+W = C(F,F)-C(G,G) before division. Averaging U+W over both early placements must reproduce V in every record. Attribute no physical meaning to the two mixed decisions.
+4. A shared offset can move both scores without changing a real decision. Repeat the decomposition after subtracting the common endpoint contribution from both scores of each late placement. That contribution is the projection of the sum of the first and last unit vectors of the window divided by 48, using exactly the same weights and samples. Do not renormalize or remove pulses from the signal. Check unchanged real decisions and margins. Also note that centering each pair on its own midpoint makes both mixed decisions identical algebraically. No scale-independent attribution is possible.
+
+## Decisions before scoring
+
+- **Primary.** Predict U-W above zero at 10 Hz, D2, listed pulses, on r = 32 through 63 using the native scores. Compute credits and differences before averaging. Give equal weight to 96 windows, 16 matched draws, four read methods and two early placements within a record. Use the same F-only scores across draws. Neither windows nor draws nor methods nor the two early fits are independent trials.
+- Use paired, two-sided 95% Monte Carlo t intervals over the 32 records within each batch, mean plus or minus t(0.975,31) times sample standard deviation (ddof 1) divided by sqrt(32). Require the entire interval above zero for a larger listed contribution, below zero for a larger reversed contribution, otherwise unresolved. To credit either candidate with the larger share of an actual gain require positive lower bounds for its own contribution and their sum as well. Require neutral controls below or call attribution inconclusive. An interval spanning zero cannot establish equivalence. Use intervals for individual contrasts only, without multiplicity claims.
+- Report the signs and intervals of both conditional changes. If signs disagree limit the claim to the mean across orders. State if endpoint subtraction changes the conclusion or the primary direction differs by early placement. Report the raw score and credit breakdown on both scales for the two early placements and their average. Show native U, W, U-W and the real gain per read method. Repeat on raw samples and at 12.5 Hz. No diagnostic can replace the primary result.
+- **Controls.** As in #4818, require all nine natural noise and unrelated pulse mean choices in [45%,55%] and each absolute D below 5 percentage points separately for all four placements and methods. At zero shift also require the unrelated mixed credits to average in [45%,55%] separately for each early placement, method and order on the scale being interpreted. Show the unrelated U-W and listed minus unrelated U-W. Noise is the same in both placements, so its difference must be zero. Report ties. Only apply numerical replay gates to the old records.
+- For native U-W show each run, positive, zero and negative counts, first positive and negative and range of means omitting each run in turn. Count actual gained and lost decisions at zero shift per early placement, including first examples in zero-based run, method (LL NL LN NN), draw, late block and start order. These repeat shared windows. Show counterexamples and any changes to the analysis.
+
+Run `OPENBLAS_NUM_THREADS=1 python3 -I experiments/rhythm-scores/scores.py`. Independently regenerate both batches, recompute projections, endpoint contributions and contrasts without importing the experiment programs. No downloads.

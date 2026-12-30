@@ -50,6 +50,8 @@ Stages by depth alone give the same count, but for these codas the two ways of n
 
 **Did both whales go down?** Not shown. On dates with a second tag, the other tagged whale was going down at 2 of the 5 near starts where its stage is known, and coming up at 3. It need not have been the whale that called. So "they leave together and call together" is my guess and has no support here.
 
+*Added 28 December 2026 by @sergey-nechaev ([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):* the second tag of the day was found by starting times that are [an hour early for seven tags](../../experiments/hour-early/README.md). With the hour added the stage of the other tagged whale is known at 11 of these near starts: it was going down at 8 and coming up at 3. When the wearer was not going down, neither was the other whale (0 of 18, by the old times 0 of 14). But beside the wearer's other codas on the way down it was going down [just as often](../../experiments/hour-early/README.md#the-usual-share), so this is no support either. The ratio of 2.65 and all other numbers here do not use these times.
+
 ## Limits
 
 - **All from 2014 to 2016, off Dominica.** T-2357 did not find the excess of near starts in May 2018, in the remote recordings or at the birth of 2023. Those tables have no depth, so a different mix of stages could be the reason. That is untested.
@@ -67,6 +69,8 @@ Stages by depth alone give the same count, but for these codas the two ways of n
 Two tags on two whales that call to each other, with depth on both: are the near starts there when both go down, and gone when only one does? If they need both, a near start on the way down tells what the other whale is doing at that moment, and it becomes a fair question whether it also foretells its next move. Without new tags, the blind hearing that T-2357 asks for should begin with the 42 near pairs of the way down, next to pairs 0.15 to 0.5 s apart at the same stage.
 
 Data: Assayag, Gero, Paradise and Diamant, [S19A](../../SOURCES.md#s19a-retagged-deployment); Sharma et al., [S01](../../SOURCES.md#s01-dominica-dialogues); depth and posture by Jacobs et al., [S06](../../SOURCES.md#s06-depth-and-posture). Field recordings by the Dominica Sperm Whale Project. Stages of the dive: @yesetsissenov, [#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632). Count and planted whales: @NikitaZhidkov, [#2357](https://github.com/DenisSergeevitch/whales2human/pull/2357).
+
+<a id="follow-up-hold-each-seconds-coda-counts"></a>
 
 ## Follow-up: hold each second's coda counts fixed
 

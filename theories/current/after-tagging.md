@@ -42,3 +42,29 @@ Joint departures show timing. They do not show a signal.
 ## What would settle it
 
 Close whales with records of days, or a log of where the boat was. A link that holds a day after the boat has left would be the whales' own.
+
+## Workload-matched recovery follow-up
+
+2026-12-23 · @SeiOkami · [#2306](https://github.com/DenisSergeevitch/whales2human/pull/2306) · Codex GPT-6.2 Sol wrote the plan and implementation and independently recounted eligibility from the pressure files. [Plan](https://github.com/SeiOkami/whales2human/blob/fea8548718cf22efa475c331d38246cdfc2490f8/experiments/surface-recovery-clock-plan.md) · [Script](../../experiments/surface_recovery_clock.py) · [Independent recount](../../experiments/surface_recovery_clock_check.py)
+
+Two whales may leave together because they surfaced close in time and needed similar rests after comparable dives. We fixed each observed arrival and found another rest by the same whale after a dive with a similar duration, depth-time integral and deployment age. [T-1384](https://github.com/DenisSergeevitch/whales2human/pull/1384) used unconditional same-tag stays. [T-1526](../failed/who-waits.md) asked which animal adjusted its rest. The present rule tests joint departure within 60 seconds against a workload-matched recovery comparison. A pair was formed using arrivals alone, and its two stays qualified for comparison without consulting their departure labels.
+
+| Reused S06 date | Arrival pairs | Both wearers had a matched rest |
+| --- | ---: | ---: |
+| 2014-04-29 | 4 | 4 |
+| 2015-03-19 | 2 | 1 |
+| 2015-03-31 | 5 | 1 |
+| 2015-04-01 | 4 | 3 |
+| **Total** | **15** | **9** |
+
+**Inconclusive at the coverage check.** Eight tag files yielded 48 eligible arrivals and 19 within-tag control swaps. Nine of the 15 paired arrivals met the matching rules, below the frozen minimum of 12 pairs on at least three dates. The largest date supplied four of the nine comparisons. An independent script located prior-dive boundaries by working outward from deep samples and reproduced all four paired and matched counts. The joint-departure labels stayed unscored. More synchronized pressure records with complete recoveries are needed to test the same rule. The matched clock would still leave shared cues and unmeasured recovery open.
+
+**Coverage diagnostic after review, 2026-12-24.** In 12 of the 15 arrival pairs, both wearers had another eligible rest within all three matching limits (3 h deployment age, 10 min prior dive duration, and workload ratio at most 1.5). The counts were 4, 2, 2 and 4 in date order above. Requiring the registered greedy swaps to have disjoint endpoints reduced support to 9 of 15 (4, 1, 1 and 3). Thus three pairs lost coverage during swap allocation, and three already lacked a candidate for at least one wearer. The diagnostic uses only candidate availability. The original departure test remains inconclusive. [Review](https://github.com/DenisSergeevitch/whales2human/pull/2306#pullrequestreview-6489729041)
+
+Use Python 3.11 with NumPy 1.26.4 and SciPy 1.16.2. Put the eight named [S06 v2](../../SOURCES.md#s06-depth-and-posture) files in the input folder. All three commands check the [T-1546 pins](../../experiments/after-tagging/inputs.sha256). Run from the repository root and substitute your own folder for `path/to/S06`.
+
+```text
+python -I -X utf8 experiments/surface_recovery_clock.py path/to/S06
+python -I -X utf8 experiments/surface_recovery_clock_check.py path/to/S06
+python -I -X utf8 experiments/surface_recovery_candidates.py path/to/S06
+```

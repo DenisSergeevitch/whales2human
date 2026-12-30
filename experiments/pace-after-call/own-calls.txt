@@ -1,0 +1,1 @@
+69 own calls on 16 tags after 120 s without one; 7 listed clicks or more in the 15 s before: 1; of these with a click in the last 2 s: 0

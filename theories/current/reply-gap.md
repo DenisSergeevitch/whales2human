@@ -1,12 +1,12 @@
-# T-124 · Whales avoid replying within two seconds, and travel time does not explain it
+# T-124 · Fewer codas start within two seconds of another whale’s last click
 
 **Question.** Sharma et al. (2024) call a coda that another whale starts within 2 s of the previous one a "turn". Under a within-whale null, such quick replies are *rarer* than chance (Cordivari 2026). Is that a real timing rule, or an artefact of sound travel time?
 
-**Answer from tags.** It is real in the direction that carries no travel time. When the tagged whale itself replies, the tag records its true gap after hearing the other call. Those quick replies occur at **0.49 times the chance rate** (95 % date interval 0.36–0.61). When another whale replies, the rate is the same (0.50). Whales wait more than about 2 s. Overlaps look 1.7 times more common than chance, but that part depends on codas that start almost together with the wearer's (see the addendum below). The gap is in the timing, not in the recording.
+**Answer from tags.** In 2014–2016 the wearer started a coda within two seconds of another voice’s last click **0.49 times as often as in the shuffles** (95% date interval 0.36–0.61). In the other direction the ratio was 0.50. Sound travel time cannot explain the shortage on the wearer’s side. Whether the wearer holds back in response to the other voice remains open. Overlaps look 1.7 times more common than chance, but that part depends on codas that start almost together with the wearer’s (see the addendum below).
 
 ## Why a tag can tell
 
-A tag records its wearer's codas as they are made, and another whale's codas as they reach the wearer, which is when the wearer hears them. In direction **W** (the wearer replies), the measured gap is the wearer's own gap after hearing. In direction **N** (another whale replies), the measurement adds the round trip of the sound.
+A tag records its wearer’s codas as they are made and other calls as they arrive. In direction **W** (wearer next), the gap from arrival to the wearer’s start has no added round trip. In direction **N** (other voice next), the measured gap includes the round trip. “Reply” here names the next listed onset. The tag cannot tell us whether its wearer heard the call.
 
 ## Result
 
@@ -66,10 +66,12 @@ The [adjacency audit](../failed/reply-adjacency.md) on the same ten S19A dates f
 
 ## What this means
 
-- "Turn-taking within 2 s" should not be used as evidence that whales answer each other promptly. In these data they do the opposite.
-- The robust part is "wait": quick replies at 0.25–2 s are depleted, including for the tagged whale's own replies. The "overlap" excess is not robust (see the addendum). This is a timing rule about *when* to call, not evidence about meaning.
-- The same recordings as S01 are re-used here. This is a reproduction and a new control, not a replication. A replication needs new encounters.
+**Interpretation updated 28 December 2026 by @rocketmandrey.** The robust result is a shortage of adjacent starts at 0.25–2 s, including the wearer's own starts. The overlap excess depends on how nearly simultaneous calls are assigned. The label “avoidance” in the planned verdict above names the two low ratios. It does not establish that one whale heard the other and waited. "Turn-taking within 2 s" should not be used as evidence that whales answer each other promptly.
 
-**Next test.** The 2018 S04 tags are already scored above. Score the same frozen split on deployments outside both S19A and S04, for example later DSWP or Project CETI tag records with coda annotations. Where two tags overlap, bin reply pairs by caller–listener distance (under 100 m, 100–500 m, over 500 m) from the arrival-time offset of shared codas. Binning by distance follows a meerkat study, which used GPS collars and bins up to 50 m; these limits are ours (Demartsev et al. 2024, *Phil Trans R Soc B*, [doi:10.1098/rstb.2023.0188](https://doi.org/10.1098/rstb.2023.0188)). Travel time predicts direction N turns rising with distance; a waiting rule predicts no change.
+In a different comparison on the same 2014–2016 tags, [T-465](own-cycle.md) found that the wearer’s own pause accounted for 86% of the missing starts. The remaining hazard ratio was 0.78, with a [sensitivity range of 0.60–1.02](one-whale-ranges.md). Later [alternative models](own-cycle.md#post-hoc-diagnostics-after-the-second-review) gave 0.89–0.95, with intervals including 1. The two studies count different starts, so the 86% cannot be applied directly to the 144 turns here.
+
+[Two simulated whales](../../experiments/reply-wait/README.md) that shared some starting times but never heard each other also met rule A. The result depends on how tightly their starts line up. With a spread of ±0.25 s our first example produced too many close starts. [With ±0.8 s](../../experiments/reply-wait/README.md#a-wider-spread), chosen after seeing the results, each of five recorded numbers fell inside its own range in simulations with about 500 pairs. [With about 1,380 pairs](../../experiments/reply-wait/README.md#more-pairs), close to the 1,398 recorded, N after deletion was just outside its range when a whale could not overlap itself. Rule A still passed in 908 of 1,000 such simulations. The five numbers together were unusual at both sizes. The example shows how the rule can pass without a response. It does not establish what happened on the tags. The 2014–2016 comparison reuses recordings from S01. The 2018 tags above provide the new encounters.
+
+**Next test.** The 2018 S04 tags are already scored above. Score the same frozen split on deployments outside both S19A and S04, for example later DSWP or Project CETI tag records with coda annotations. Match the wearer’s own time since calling and whether another coda is still in progress. Where two tags overlap, check [whether the callers can be identified](own-tag-reply.md) and bin reply pairs by caller–listener distance (under 100 m, 100–500 m, over 500 m) from the arrival-time offset of shared codas. Binning by distance follows a meerkat study, which used GPS collars and bins up to 50 m; these limits are ours (Demartsev et al. 2024, *Phil Trans R Soc B*, [doi:10.1098/rstb.2023.0188](https://doi.org/10.1098/rstb.2023.0188)). Travel time predicts direction N turns rising with distance; a waiting rule predicts no change.
 
 [Plan](../../experiments/reply-direction-plan.md) · [Replay](../../experiments/README.md#reply-direction) · [Log](../../LOG.md)

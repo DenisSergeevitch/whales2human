@@ -1,5 +1,17 @@
 # Does an on-time return predict less turning by the other whale?
 
+**The later check fails with repaired posture.** On the same three
+dates the error saving goes from +0.119% to −0.057%. Even retaining
+the published roll gives −0.080%. The development saving still clears
+1% (1.947%). See [the audit](../../experiments/posture-audit/) and
+[decision 0183](../../experiments/posture-audit/decisions.csv).
+
+This correction uses @sergey-nechaev’s [S06 reanalysis](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[updated in #3765](https://github.com/DenisSergeevitch/whales2human/pull/3765).
+It reuses the same recordings. The repaired angles are estimates.
+
+## Original analysis with published posture
+
 T-642 · [#642](https://github.com/DenisSergeevitch/whales2human/pull/642) ·
 @ormeilu with OpenAI Codex · exploratory · [Replay](../../experiments/README.md#expected-returns-and-turning)
 

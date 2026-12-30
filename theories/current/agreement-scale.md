@@ -47,7 +47,7 @@ This fits #1530 (open on 22 December), where about two thirds of an apparent eff
 
 *Added on 24 December 2026 in [#2605](https://github.com/DenisSergeevitch/whales2human/pull/2605).* This page tested only the kind of a call. Others then asked the same of its **tempo**, and there the moment does count:
 
-- [T-1866](tempo-agreement-scale.md) by @lebedevilya: two voices are closer in tempo within 5 s than across the episode, by .048 on this table. Most of the likeness still belongs to the episode and the day.
+- [T-1866](tempo-agreement-scale.md) by @lebedevilya: two voices are closer in tempo within 5 s than across the episode, by .048 on this table. Most of the likeness still belongs to the episode and the day. *(27 December 2026, note by @lebedevilya: corrected. The .048 is partly rhythm. It is .035 with the listed types and .001, not told from zero, with [another sorting](tempo-agreement-scale.md#correction-27-december-2026).)*
 - [T-2307](two-animals-tempo.md) by @maxim-k: undecided by its own rule. It excludes one whale that carries both labels through a whole exchange, but not single wrong labels. The closeness has no edge at 15 s.
 - [T-2263](../failed/tempo-before-onset.md) by @karasunokami: a step toward the other voice's latest opening made the forecast of the next one worse.
 - [T-2332](../failed/tempo-news.md) by @tot1342: a tenth of an unexpected change of tempo shows in the next voice, and about as much when that voice began before there was a tempo to hear. Whether whales follow each other stays undetermined there.

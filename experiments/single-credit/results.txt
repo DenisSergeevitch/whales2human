@@ -1,0 +1,93 @@
+python3 -IB audit.py S19A.csv CONTEXT_FOLDER
+Source dates, deployments 14 23
+Screen {'raw': 3933, 'wearer marks': 1423, 'copies': 23, 'collapsed': 2, 'outside': 2328, 'centers': 1288, 'sinking': 506, 'stretches': 140, 'with candidates': 96, 'with candidates and outside': 78, 'missing role': 157}
+All pairs -0.022924887 +0.173398794 +0.028932926 +0.038910109
+Columns original A, B and fixed ends A, B
+Main groups D C active dates and stretches 12 475 772 13 75
+A credited starts / credits / shared starts 697 752 55
+B credited starts / credits / shared starts 1163 3909 1028
+all -0.022924887 +0.173398794 +0.028932926 +0.038910109
+earliest -0.004639246 +0.127395075 +0.037185398 +0.103522128
+latest -0.001474565 +0.055775485 +0.039564809 -0.044600429
+uniform -0.003056906 +0.083528362 +0.038375103 +0.021900513
+min A -0.007358384 +0.122721772 +0.035992085 +0.103063096
+max A +0.001244573 +0.130226654 +0.040758121 +0.100819634
+min B -0.002026943 -0.764910494 +0.037126643 -0.556775710
+max B -0.001042229 +0.916557765 +0.039504452 +0.594487557
+Omit date rank, groups, D, C, active dates, stretches, min/max A and B per law
+1 11 464 748 12 73 -0.001820 +0.007291 -0.759362 +0.924979 +0.045355 +0.050402 -0.539154 +0.583609
+2 12 468 750 12 73 -0.004057 +0.004761 -0.763324 +0.929093 +0.040158 +0.045043 -0.553597 +0.598729
+3 11 468 740 12 71 +0.001456 +0.010097 -0.758206 +0.939675 +0.040470 +0.043522 -0.547403 +0.587891
+4 11 313 528 12 60 +0.008309 +0.011456 -0.662915 +0.863489 +0.045534 +0.048742 -0.479796 +0.536201
+5 11 455 700 12 70 +0.004829 +0.012594 -0.755493 +0.902633 +0.034446 +0.039551 -0.579566 +0.616449
+6 12 447 601 12 65 -0.021400 -0.012440 -0.754104 +0.933196 +0.029453 +0.033733 -0.523998 +0.570167
+7 11 417 664 12 61 -0.019748 -0.009348 -0.797723 +0.928980 +0.036791 +0.042438 -0.595443 +0.629451
+8 11 409 747 12 66 -0.024070 -0.014635 -0.791885 +0.885425 +0.034028 +0.039891 -0.551678 +0.605722
+9 12 460 772 12 74 -0.005858 +0.002841 -0.772368 +0.912037 +0.037114 +0.042041 -0.563873 +0.586370
+10 11 433 733 12 69 +0.007640 +0.017204 -0.769777 +0.907802 +0.036296 +0.041594 -0.556011 +0.594768
+11 11 443 757 12 71 -0.010858 -0.001658 -0.781742 +0.915267 +0.033572 +0.038668 -0.581266 +0.605569
+12 12 475 772 13 75 -0.007358 +0.001245 -0.764910 +0.916558 +0.035992 +0.040758 -0.556776 +0.594488
+13 12 455 761 12 74 -0.003033 +0.005847 -0.757878 +0.923515 +0.037434 +0.042353 -0.573150 +0.612593
+14 12 468 762 12 73 -0.016379 -0.007645 -0.774445 +0.909583 +0.027068 +0.031907 -0.561105 +0.581159
+min -0.024070 -0.014635 -0.797723 +0.863489 +0.027068 +0.031907 -0.595443 +0.536201
+max +0.008309 +0.017204 -0.662915 +0.939675 +0.045534 +0.050402 -0.479796 +0.629451
+One view groups D C active dates and stretches 10 389 718 13 61
+A credited starts / credits / shared starts 640 691 51
+B credited starts / credits / shared starts 1056 3596 941
+all +0.005826272 +0.200805982 +0.046011909 +0.092874975
+min A +0.009461795 +0.133548641 +0.053078384 +0.122416145
+max A +0.019885275 +0.145617492 +0.057522456 +0.122811791
+min B +0.016160969 -0.775738435 +0.054473978 -0.587390219
+max B +0.016990523 +0.928427339 +0.055986337 +0.659337145
+Screen {'raw': 3874, 'wearer marks': 1398, 'copies': 23, 'collapsed': 2, 'outside': 2294, 'centers': 1288, 'sinking': 506, 'stretches': 138, 'with candidates': 96, 'with candidates and outside': 77, 'late rows': 59, 'missing role': 157}
+Restricted groups D C active dates and stretches 12 475 772 13 75
+A credited starts / credits / shared starts 697 752 55
+B credited starts / credits / shared starts 1163 3909 1028
+all -0.022924887 +0.173398794 +0.028932926 +0.038910109
+min A -0.007358384 +0.122721772 +0.035992085 +0.103063096
+max A +0.001244573 +0.130226654 +0.040758121 +0.100819634
+min B -0.002026943 -0.764910494 +0.037126643 -0.556775710
+max B -0.001042229 +0.916557765 +0.039504452 +0.594487557
+Screen {'raw': 3432, 'wearer marks': 1212, 'copies': 16, 'collapsed': 2, 'outside': 2045, 'centers': 1096, 'sinking': 418, 'stretches': 119, 'with candidates': 79, 'with candidates and outside': 64, 'clock rows': 501, 'missing role': 157}
+Restricted groups D C active dates and stretches 10 389 675 11 61
+A credited starts / credits / shared starts 596 642 46
+B credited starts / credits / shared starts 987 3335 870
+all -0.020749564 +0.103524658 +0.023908255 +0.050030882
+min A -0.011896217 +0.113664318 +0.032221445 +0.107050534
+max A -0.003318614 +0.119250826 +0.038523506 +0.103087662
+min B -0.007263440 -0.783380261 +0.033548360 -0.576120252
+max B -0.004565338 +0.868292278 +0.037059486 +0.630313057
+Screen {'raw': 3373, 'wearer marks': 1187, 'copies': 16, 'collapsed': 2, 'outside': 2011, 'centers': 1096, 'sinking': 418, 'stretches': 117, 'with candidates': 79, 'with candidates and outside': 63, 'clock rows': 501, 'late rows': 59, 'missing role': 157}
+Restricted groups D C active dates and stretches 10 389 675 11 61
+A credited starts / credits / shared starts 596 642 46
+B credited starts / credits / shared starts 987 3335 870
+all -0.020749564 +0.103524658 +0.023908255 +0.050030882
+min A -0.011896217 +0.113664318 +0.032221445 +0.107050534
+max A -0.003318614 +0.119250826 +0.038523506 +0.103087662
+min B -0.007263440 -0.783380261 +0.033548360 -0.576120252
+max B -0.004565338 +0.868292278 +0.037059486 +0.630313057
+
+python3 -IB check.py
+All shift sets and prefix counts 5214
+Joint-order components scored directly 15784
+
+python3 -IB missing.py S19A.csv CONTEXT_FOLDER
+60 s bridge check passed
+Main
+Original minimum, active stretches +0.035992085 75
+Unassigned edits on active stretches, reversals, unresolved, min 1778 0 0 +0.022113291
+Budget, before, after 4 +0.002967704 -0.005857553
+Missing edits on active stretches, reversals, unresolved, min 1778 0 0 +0.024976912
+Budget, before, after 4 +0.007154012 -0.000427339
+Both exclusions
+Original minimum, active stretches +0.032221445 61
+Unassigned edits on active stretches, reversals, unresolved, min 1521 0 0 +0.016246078
+Budget, before, after 3 +0.005873127 -0.004285300
+Missing edits on active stretches, reversals, unresolved, min 1521 0 0 +0.017626667
+Budget, before, after 3 +0.007253715 -0.002888614
+One view
+Original minimum, active stretches +0.053078384 61
+Unassigned edits on active stretches, reversals, unresolved, min 1585 0 0 +0.036865232
+Budget, before, after 5 +0.006877498 -0.000074604
+Missing edits on active stretches, reversals, unresolved, min 1585 0 0 +0.042446713
+Budget, before, after 7 +0.001929431 -0.004023968

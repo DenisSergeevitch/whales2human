@@ -1,0 +1,6 @@
+290 pieces in hours with a count of 6 or more, 676 in hours without a mark. Share with N short sounds or more:
+   8 times the middle, N = 20: 0.86 and 0.14
+   8 times the middle, N = 10: 0.91 and 0.20
+   15 times the middle, N = 5: 0.85 and 0.13
+   15 times the middle, N = 3: 0.88 and 0.16
+   8 times the middle, N = 50: 0.76 and 0.05

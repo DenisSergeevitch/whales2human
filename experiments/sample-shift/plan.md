@@ -1,0 +1,62 @@
+# Does the early template need to line up with the late samples?
+
+T-2648 · @ivanbaluta · 29 December 2026 · exploratory measurement audit
+
+[Training 30 seconds away, #4645](https://github.com/ivanbaluta/whales2human/blob/5f2b8c5b649af563ac53dcd77ab8b95bc44a3a22/experiments/training-time/README.md) reduced the preference for listed over reversed gaps by 12.78 percentage points on acceleration across seven dates. That move changed the surrounding motion as well as the timing. Here a one-sample move keeps four of five interpolated positions. If the timing of a short trace matters even inside the same sensor window, moving only training should hurt, and moving the late windows with it should restore preference. A broad local state might work almost as well at adjacent samples. A second difference can also change sign across one sample even for a perfect impulse.
+
+The [location scan](../click-imprint/locate-plan.md) searched many joint placements for a high mean projection. [#4282](../within-sample/method.md) shuffled fractions within samples with training fixed. Here we cross three fixed training placements with three fixed evaluation placements, testing choices between two rhythms, with no search. We know those results, [#4268](../matched-search-rhythm/plan.md), [#4639](https://github.com/ivanbaluta/whales2human/blob/77e3d09c7a0b401d383be208dceeb7d285a6a3b4/experiments/trained-shift/README.md), [#4640](https://github.com/ivanbaluta/whales2human/blob/247fcd0d0e8c35b92c04d4815fdbb795b0b83b7f/experiments/score-pairs/README.md) and #4645. No new training-only choices inspected. All [encounters](../../SOURCES.md#which-recordings-overlap), including other devices and annotations, are reused. No reserved sample or progress change. Offline after both windows and controls. No assignment of clicks to a producer, prediction of listener behavior or estimate of physical clock error.
+
+## Inputs and dates
+
+Use Python 3.12.10, NumPy 2.2.6 and SciPy 1.15.3, one BLAS thread. Follow [order.inputs and record](../click-imprint/order.py) and their original pins. [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt via Marques and field teams f35af43, [S06](../../SOURCES.md#s06-depth-and-posture) Jacobs et al. v2 A, M and fs with sample zero at tag second zero, [S1821W](../../SOURCES.md#s1821w-wear-estimates) wear and [bout labels](../behaviour-labels/README.md) by @yesetsissenov. Check deployments.csv and bouts.csv with LF line endings, the latter against bouts.sha256. Native axes and times. No depth correction. All prh10 at 10 Hz except 134a, S429C sw16_134ad and prh13 at 12.5 Hz.
+
+| Date | Tag, inclusive wear seconds, wearer ID |
+| --- | --- |
+| 2014-04-16 | 106a 9925-30598 5720, 106b 0-32117 5719 |
+| 2014-04-24 | 114a 3050-27988 5979, 114b 0-23339 5987 |
+| 2015-03-26 | 085a 0-34153 5151 |
+| 2015-04-07 | 097a 0-23060 5759 |
+| 2015-04-10 | 100a 0-20510 5981, 100b 0-33917 5979 (parent and broad audit only) |
+| 2016-04-12 | 103a 0-22118 unknown |
+| 2016-04-24 | 115b 0-2908 5712 |
+| 2016-05-12 | 133a 0-22222 5987 |
+| 2016-05-13 | 134a 0-13194 5981 |
+
+Verify identities independently of sensor scores with Assayag, Gero, Paradise and Diamant [S19A](../../SOURCES.md#s19a-retagged-deployment) aab40e2, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`. Tag swDDDx, one nonempty Name and exactly the listed IDN after dropping 0 and 9999, except 103a with UNID and no usable ID. The two 10 April wearers are 5981 and 5979. Exclude both IDs on every date and 103a from the **other wearers** comparison. Combine both tags of 5987. Separately restrict to the four other wearers with [T-2858 NAMED agreement](../tag-names/names.txt) on those deployments, 106a, 085a, 097a and 133a.
+
+## Original training and checks
+
+Use binary64 and the [original code](../click-imprint/order.py). Split each full sorted unique sss list at gaps outside [0.25, 1.5] s. Take nonoverlapping 48-mark blocks starting with the first in each stretch. Discard tails, then blocks outside [on+48, off-48]. For mid = (on+off)/2, use only blocks ending strictly before mid-60 for training and only blocks starting strictly after mid+60 for evaluation. Discard the rest. Require at least 20 early and 20 late blocks per tag, else abstain for that tag. Retain all early training blocks under that rule regardless of position labels.
+
+Fit each tag and each sensor separately, A for acceleration and M for magnetic comparison. Use [score.vector and template](../click-imprint/score.py). Take second differences on each axis. With i = floor(fs*t) and f = fs*t - i, interpolate (1-f)d[i+j-1] + f*d[i+j] for j = -2 through 2. Normalize each 15-vector to unit length, leaving zeros. Average over 48 marks. Per early block subtract the mean of the vectors for the same block at -17 and +17 s from the actual block vector to obtain x. Add 0.1 times trace(C)/15 to each diagonal of population covariance C of x. Solve the regularized system against mean x and normalize the weights to unit variance under the regularized matrix. Freeze for both starts and all controls. Stop for bad pins, rates or IDs, singular calibration, missing or nonfinite samples in the used windows.
+
+For original X and reversed R take the dot product of each block vector with the weights. Give X one point if strictly higher, half on an exact tie, else zero. Reverse the gaps keeping endpoints by reflecting each interior time around their midpoint. Repeat at -17 and +17 seconds, shifting **both** X and R. These are separate background comparisons. No requirement to beat the two shifts in a single window. Average within tag, then equally over eligible tags on a date, then equally over dates.
+
+Require the published 2,445 late blocks on nine dates and pooled credits at 0, -17, +17 s of A [1610,1193,1232] and M [1431,1246,1209]. Equal-date means must agree within 1e-8 with A [0.65258311,0.49369676,0.50335085] and M [0.63505153,0.52291161,0.49303170]. Stop on disagreement.
+
+## Match the opportunities
+
+Use the [#4639 selection](https://github.com/ivanbaluta/whales2human/blob/77e3d09c7a0b401d383be208dceeb7d285a6a3b4/experiments/trained-shift/plan.md) unchanged.
+
+- Broad audit - all nine dates. Append the immediate next mark on the full list to each original late block only if the gap is within [0.25, 1.5] s and that mark <= off-48. No position filter. Adjacent pairs can share a mark. Match on full tag and one-based starting rank, once per pair. Verify padded early and late ranges (17.4 s on each side) are disjoint on each tag, and each trained first vote against the parent on both sensors and all shifts.
+- Primary - among those pairs exclude both 10 April tags. Keep only ranks that start a maximal regular stretch (first mark of the list or preceding gap outside [0.25, 1.5] s). No sliding to become eligible. Require tag_position=ok throughout [first-17.4, mark49+17.4] s inclusive. Bouts are half-open [start_s,end_s), adjacent clear bouts allowed. Also repeat without this position screen. The 115b positions are all unknown. Require 2,426 broad, 940 outside April 10 at stretch starts before the screen, 784 primary and 545 primary on the other wearers.
+- Compare the first 48 with the last 48 of each 49-mark pair. For separate reversals R use each window's own reversed gaps as above. For the common reversal F reverse all 49 once, taking the last 48 reflected times for start 1 and the first 48 for start 2. Require the #4639 zero-calibration primary A win counts of 506 and 509 under R, 191 R and 79 F strict switches. Also require 515 R and 220 F switches in the broad audit. Stop on any mismatch.
+
+## A single sample in either direction
+
+- Apply the [known faults](../../tools/known-faults.md) as in the parent. Use file fs, the 134ad alias, tag-off limits and native A and M only. No angles, depth, coda rows, camera times or silence labels. A fixed sign change on an axis acts on training and test together and leaves the projection invariant. Simultaneous lists may share marks. Treat them as views of the same date.
+- For each tag and sensor start with the original fit. Refit on the identical early membership twice, reading one native sample earlier and one later. More precisely add k = 0, -1, +1 to the integer index i above while keeping f unchanged, including the two training views at -17 and +17 seconds. No rounding the click times or wrapping, no sign choice. This is 100 ms at 10 Hz and 80 ms at 12.5 Hz. The views at 17 s use the same fractional interpolation as the parent, even at 12.5 Hz. Require 17.5 s padding inside wear on both sides of early and late pairs and disjoint padded halves. Keep the position screen at 17.4 s for all comparisons to freeze the cohort. Stop on a coverage failure or nonfinite input used.
+- Primary test indices stay at zero. As a diagnostic repeat every fit with **all** late indices (both starts, all alternatives and backgrounds) moved together by l = -1 and +1 sample in the same manner. Thus a grid of nine placements for every pair. Fitting never uses a late window. Require all original late scores at k = l = 0 to agree with [the parent replay](https://github.com/ivanbaluta/whales2human/blob/77e3d09c7a0b401d383be208dceeb7d285a6a3b4/experiments/trained-shift/replay.py) within 1e-10 and all decisions to match exactly. Verify the synthetic impulse example below.
+- Average credits for the two starts of each pair after making each decision. Average pairs within tag, then tags equally within a group and groups equally. Empty groups abstain. Use dates and separately the other wearers defined above. Define P(k,l) as the resulting percentage for X versus R at the listed times. Keep both training directions separate and take the equal mean of their credits, never of their weights or projections.
+
+## Decision before scoring
+
+Primary A versus R, primary pairs, l = 0. Test P(0,0) minus the mean of P(-1,0) and P(+1,0). Use [the five-point rule](https://github.com/ivanbaluta/whales2human/blob/814e53e3c9aec31ad4f5cf592afe98ddde1643b3/experiments/training-time/plan.md) unchanged. Require at least five dates and four other wearers, a strictly positive lead on a strict majority of each, mean lead >=5 percentage points overall and after every single omission in each grouping, and zero ahead of each individual offset on average in both groupings. Otherwise unsupported or insufficient. Report group values, omission ranges and the fraction of all group sign assignments reaching the observed mean (1e-12 slack in fractions). This checks sensitivity to signs only. Groupings overlap.
+
+Diagnostics cannot rescue a miss.
+
+1. Show the 3 by 3 grid for both groupings and sensors. For each s = -1, +1 look for P(s,s) above both P(s,0) and P(0,s), and within five points of P(0,0) in absolute value. Call recovery consistent for A only if all three conditions hold for both directions in both groupings. A gain on the diagonal would implicate relative placement. It cannot validate an absolute clock.
+2. Distinguish a change in sign from a loss of useful ordering. For each tag and shifted training direction let p be its mean credit at l = 0. Replace p by max(p,1-p) before averaging tags and directions. Report the original lead against this optimistic bound that allows a separate sign per tag and direction chosen with late answers. This is descriptive only. Also test a single isolated unit impulse on one axis at an integer sample. Its second difference (1,-2,1) inside five positions should have normalized inner product -2/3 with either neighbor, +1 at matched placement.
+3. Give pooled counts for original only, shifted fit only, both, neither and ties by training direction and start. At start 1 report the first original-only win against both offsets and the first loss to both, in table and rank order, if present. Count strict switches between starts per fit. Compare listed lead to the lead on the mean of the two 17 s background tests. Repeat the main contrast with M, F, no position screen and broad pairs. Join 12 and 13 May as one date, show the four photo agreements separately and show 10 Hz alone. Only one tag supplies 80 ms. Do not compare rates as independent treatments.
+
+Run `python3 -I experiments/sample-shift/sample.py "$D"`. Independently reconstruct selections, scores, credits and contrasts from the pinned inputs. Document contrary cases and changes. No recordings, source rows, contact or playback.

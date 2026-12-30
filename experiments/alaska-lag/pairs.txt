@@ -1,0 +1,81 @@
+    place         class index lag       r        p  later p_later earlier p_earlier calendar p_calendar
+       CB     Inclusive   PDO   0 -0.3300 1.00e-02 -0.329 1.0e-02  -0.329   0.01000   -0.329    0.01000
+       CB     Inclusive   PDO   8 -0.3300 1.60e-03 -0.333 1.6e-02  -0.146   0.30000   -0.223    0.08600
+       CB Social Groups   PDO   0 -0.2600 4.50e-02 -0.260 4.5e-02  -0.260   0.04500   -0.260    0.04500
+       CB Social Groups   PDO   8 -0.3000 3.00e-02 -0.301 3.0e-02  -0.027   0.85000   -0.323    0.01200
+       CB Social Groups   PDO   9 -0.3500 1.20e-02 -0.349 1.2e-02   0.039   0.78000   -0.224    0.08500
+       CB Social Groups   PDO  10 -0.2800 4.70e-02 -0.282 4.7e-02   0.260   0.06800   -0.186    0.16000
+       CB Social Groups  NPGO   0  0.2700 3.80e-02  0.269 3.8e-02   0.269   0.03800    0.269    0.03800
+      GOA     Inclusive   PDO   0 -0.3400 7.00e-03 -0.342 7.0e-03  -0.342   0.00700   -0.342    0.00700
+      GOA     Inclusive   PDO   8 -0.5500 2.10e-05 -0.549 2.1e-05  -0.054   0.70000   -0.179    0.17000
+      GOA     Inclusive   PDO   9 -0.4900 2.30e-04 -0.489 2.3e-04   0.012   0.93000   -0.148    0.25000
+      GOA     Inclusive   PDO  10 -0.3600 1.00e-02 -0.356 1.0e-02   0.117   0.42000   -0.103    0.43000
+      GOA     Inclusive  NPGO   8  0.2800 3.90e-02  0.285 3.9e-02  -0.346   0.01100   -0.248    0.05400
+      GOA Social Groups   ONI   9 -0.2900 4.00e-02 -0.286 4.0e-02  -0.226   0.11000    0.064    0.63000
+      GOA Social Groups   ONI  10 -0.2800 4.90e-02 -0.278 4.9e-02  -0.196   0.17000    0.023    0.86000
+      GOA      Mid-Size   PDO   8 -0.3300 1.60e-02 -0.329 1.6e-02   0.177   0.21000    0.030    0.82000
+      GOA   Adult Males   PDO   0 -0.2900 2.50e-02 -0.288 2.5e-02  -0.288   0.02500   -0.288    0.02500
+      GOA   Adult Males   PDO   8 -0.5200 8.00e-05 -0.515 8.0e-05  -0.067   0.63000   -0.198    0.13000
+      GOA   Adult Males   PDO   9 -0.5500 2.30e-05 -0.551 2.3e-05  -0.009   0.95000   -0.165    0.20000
+      GOA   Adult Males   PDO  10 -0.4700 5.10e-04 -0.470 5.1e-04   0.092   0.52000   -0.095    0.47000
+      GOA   Adult Males   PDO  11 -0.4100 3.40e-03 -0.407 3.4e-03   0.212   0.14000   -0.025    0.85000
+      GOA   Adult Males   PDO  12 -0.3000 3.50e-02 -0.303 3.5e-02   0.263   0.06800    0.011    0.94000
+      GOA   Adult Males   ONI   9 -0.2863 3.96e-02 -0.240 8.7e-02  -0.191   0.17000   -0.119    0.36000
+      GOA   Adult Males   ONI  10 -0.2821 4.49e-02 -0.240 8.9e-02  -0.145   0.31000   -0.049    0.71000
+      GOA   Adult Males  NPGO   8  0.3300 1.70e-02  0.327 1.7e-02  -0.305   0.02700   -0.266    0.03800
+      GOA   Adult Males  NPGO   9  0.3700 7.70e-03  0.366 7.7e-03  -0.268   0.05500   -0.192    0.14000
+      GOA   Adult Males  NPGO  10  0.3400 1.40e-02  0.342 1.4e-02  -0.310   0.02700   -0.161    0.22000
+ All-Site     Inclusive   PDO   0 -0.4600 3.00e-05 -0.462 3.0e-05  -0.462   0.00003   -0.462    0.00003
+ All-Site     Inclusive   PDO   8 -0.5500 1.10e-06 -0.555 1.1e-06  -0.231   0.06000   -0.309    0.00700
+ All-Site     Inclusive   PDO   9 -0.5700 7.60e-07 -0.565 7.6e-07  -0.229   0.06400   -0.278    0.01600
+ All-Site     Inclusive   PDO  10 -0.5000 2.40e-05 -0.498 2.4e-05  -0.224   0.07300   -0.260    0.02400
+ All-Site     Inclusive   PDO  11 -0.4700 7.90e-05 -0.473 7.9e-05  -0.165   0.19000   -0.230    0.04700
+ All-Site     Inclusive   PDO  12 -0.4100 8.00e-04 -0.412 8.0e-04  -0.031   0.81000   -0.188    0.11000
+ All-Site     Inclusive  NPGO   8  0.5000 1.60e-05  0.500 1.6e-05  -0.067   0.59000   -0.055    0.64000
+ All-Site     Inclusive  NPGO   9  0.4800 4.00e-05  0.483 4.0e-05  -0.037   0.77000    0.022    0.85000
+ All-Site     Inclusive  NPGO  10  0.4600 1.20e-04  0.459 1.2e-04   0.009   0.95000    0.049    0.68000
+ All-Site     Inclusive  NPGO  11  0.3900 1.40e-03  0.390 1.4e-03   0.062   0.63000    0.033    0.78000
+ All-Site     Inclusive  NPGO  12  0.3600 3.80e-03  0.360 3.8e-03   0.032   0.80000    0.003    0.98000
+ All-Site Social Groups   PDO   0 -0.2600 2.30e-02 -0.263 2.3e-02  -0.263   0.02300   -0.263    0.02300
+ All-Site Social Groups   PDO   8 -0.3700 2.20e-03 -0.367 2.2e-03  -0.131   0.29000   -0.211    0.06900
+ All-Site Social Groups   PDO   9 -0.3100 1.20e-02 -0.309 1.2e-02  -0.121   0.33000   -0.123    0.29000
+ All-Site Social Groups   PDO  10 -0.3000 1.50e-02 -0.301 1.5e-02  -0.150   0.23000   -0.087    0.46000
+ All-Site Social Groups   PDO  11 -0.2500 4.70e-02 -0.249 4.7e-02  -0.148   0.24000   -0.063    0.59000
+ All-Site Social Groups   PDO  12 -0.3000 1.50e-02 -0.304 1.5e-02  -0.115   0.37000   -0.089    0.45000
+ All-Site Social Groups   ONI   9 -0.2700 2.70e-02 -0.272 2.7e-02  -0.219   0.07800   -0.022    0.85000
+ All-Site Social Groups   ONI  10 -0.3300 7.00e-03 -0.331 7.0e-03  -0.252   0.04300   -0.029    0.80000
+ All-Site Social Groups   ONI  11 -0.3100 1.20e-02 -0.313 1.2e-02  -0.292   0.01900   -0.039    0.74000
+ All-Site Social Groups   ONI  12 -0.3000 1.60e-02 -0.303 1.6e-02  -0.162   0.20000   -0.052    0.66000
+ All-Site Social Groups  NPGO   8  0.3400 4.90e-03  0.340 4.9e-03   0.167   0.18000    0.233    0.04400
+ All-Site Social Groups  NPGO   9  0.2600 3.70e-02  0.257 3.7e-02   0.126   0.31000    0.196    0.09300
+ All-Site Social Groups  NPGO  10  0.3200 9.50e-03  0.319 9.5e-03   0.127   0.31000    0.168    0.15000
+ All-Site Social Groups  NPGO  11  0.3100 1.30e-02  0.310 1.3e-02   0.125   0.33000    0.179    0.12000
+ All-Site Social Groups  NPGO  12  0.3200 1.00e-02  0.322 1.0e-02  -0.016   0.90000    0.119    0.31000
+ All-Site      Mid-Size   PDO   0 -0.2800 1.40e-02 -0.284 1.4e-02  -0.284   0.01400   -0.284    0.01400
+ All-Site      Mid-Size   PDO   8 -0.3400 4.50e-03 -0.343 4.5e-03  -0.066   0.60000   -0.140    0.23000
+ All-Site      Mid-Size   PDO   9 -0.3300 7.00e-03 -0.329 7.0e-03  -0.059   0.64000   -0.135    0.25000
+ All-Site      Mid-Size   PDO  10 -0.2600 3.80e-02 -0.258 3.8e-02  -0.093   0.46000   -0.125    0.29000
+ All-Site      Mid-Size   PDO  12 -0.2500 4.70e-02 -0.251 4.7e-02   0.027   0.83000   -0.104    0.37000
+ All-Site      Mid-Size  NPGO   8  0.2700 3.00e-02  0.265 3.0e-02  -0.198   0.11000   -0.156    0.18000
+ All-Site   Adult Males   PDO   0 -0.3200 5.30e-03 -0.319 5.3e-03  -0.319   0.00530   -0.319    0.00530
+ All-Site   Adult Males   PDO   8 -0.5100 9.70e-06 -0.512 9.7e-06  -0.169   0.17000   -0.199    0.08700
+ All-Site   Adult Males   PDO   9 -0.5600 8.10e-07 -0.564 8.1e-07  -0.155   0.21000   -0.185    0.11000
+ All-Site   Adult Males   PDO  10 -0.5200 1.00e-05 -0.517 1.0e-05  -0.098   0.44000   -0.157    0.18000
+ All-Site   Adult Males   PDO  11 -0.4500 2.10e-04 -0.447 2.1e-04  -0.026   0.84000   -0.107    0.36000
+ All-Site   Adult Males   PDO  12 -0.2900 2.00e-02 -0.293 2.0e-02   0.099   0.44000   -0.023    0.85000
+ All-Site   Adult Males   ONI   8 -0.2800 2.10e-02 -0.282 2.1e-02  -0.388   0.00120   -0.274    0.01700
+ All-Site   Adult Males   ONI   9 -0.2500 4.70e-02 -0.245 4.7e-02  -0.357   0.00330   -0.241    0.03700
+ All-Site   Adult Males  NPGO   8  0.3800 1.80e-03  0.375 1.8e-03  -0.205   0.09600   -0.204    0.07900
+ All-Site   Adult Males  NPGO   9  0.4300 3.00e-04  0.431 3.0e-04  -0.150   0.23000   -0.138    0.24000
+ All-Site   Adult Males  NPGO  10  0.3600 2.80e-03  0.365 2.8e-03  -0.108   0.39000   -0.053    0.65000
+ All-Site   Adult Males  NPGO  11  0.3300 7.60e-03  0.331 7.6e-03  -0.079   0.53000   -0.066    0.58000
+ All-Site   Adult Males  NPGO  12  0.2700 3.20e-02  0.270 3.2e-02  -0.031   0.81000   -0.082    0.48000
+
+9 cells without a lag: r within 0.005 of the printed in 9, largest difference 0.004
+r and p to the last printed digit with the climate later: 9 of 9 without a lag, 59 of 62 with one. Not: CB Inclusive PDO 8, GOA Adult Males ONI 9, GOA Adult Males ONI 10
+later    of 62 cells with a lag r within 0.02 of the printed in 60 (97%), mean difference 0.004
+earlier  of 62 cells with a lag r within 0.02 of the printed in 1 (2%), mean difference 0.339
+calendar of 62 cells with a lag r within 0.02 of the printed in 2 (3%), mean difference 0.288
+69 of 216 cells have p < 0.05 with the climate later, the paper prints 71 
+   not printed:  
+   printed, and p is not below 0.05 here: GOA Adult Males ONI 9, GOA Adult Males ONI 10 

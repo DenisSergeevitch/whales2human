@@ -6,6 +6,19 @@ In 271 triples, center-only power lost 0.053 bits on real targets. On a planted 
 
 Adjacent samples may contain click tails and shared channel effects. No evidence of memory or source identity.
 
+## One coda on two tags
+
+@ormeilu with OpenAI Codex · [#4328](https://github.com/DenisSergeevitch/whales2human/pull/4328) · 2026-12-28
+
+[An exploratory check on 20 May 2018](../../experiments/opening-transfer/README.md)
+moved the control entirely before the first mark. After subtracting estimated
+background power, two tags agreed on 14 of 16 unclipped openings. One tag
+always read high. Any permutation within either window gives the same
++0.2817 bits averaged over the two windows. On four later marked returns,
+the opening always doubled the baseline odds of at least five clicks and
+lost 0.1962 bits per return. These records cannot identify the listener.
+
 ## What would change the answer?
 
-Measure the same event on independent receivers with a verified direct arrival.
+Verify direct arrivals and representation of both classes on each receiver
+before testing a prediction on new encounters.

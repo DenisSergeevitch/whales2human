@@ -1,0 +1,12 @@
+Places without a call. A whale planted at the 280 places, 3 times, one of 257 real rows of other encounters. Changes in hundredths of the ln, + is slower; limits: encounters drawn anew.
+  goes on evenly: 672 found, 93% of them followed; 10% slower and 12% faster than the cut; the count reads -0.05 (-0.30 to +0.19); without the changes beyond the cut +0.12 (-0.08 to +0.32)
+  slows down by 1.5%: 672 found, 93% of them followed; 12% slower and 11% faster than the cut; the count reads +0.99 (+0.68 to +1.28); without the changes beyond the cut +1.18 (+0.93 to +1.41)
+  slows down by 3%: 672 found, 94% of them followed; 15% slower and 10% faster than the cut; the count reads +1.94 (+1.63 to +2.24); without the changes beyond the cut +2.19 (+1.96 to +2.41)
+  slows down by 6%: 672 found, 93% of them followed; 41% slower and 9% faster than the cut; the count reads +3.62 (+3.29 to +3.94); without the changes beyond the cut +3.42 (+3.10 to +3.73)
+  falls silent: 672 found, 40% of them followed; 37% slower and 33% faster than the cut; the count reads +0.19 (-0.60 to +0.93); without the changes beyond the cut -0.05 (-0.70 to +0.61)
+Before the calls. 353 rows with two halves, and 516 pairs of halves of two rows heard at once.
+  shape: median likeness 0.50 in one row, 0.42 in two; one row is more alike in 66% of all comparisons, 50% is chance
+  echo: 17% of the rows have a line in both halves, 3.7% if their clicks are shaken; the delays agree within 10 ms in 60% of these, and in 11% of the 100 pairs of two rows with a line in each
+Places without a call once more, with the clicks of another year and another site from the place on.
+  their own clicks: 270 of 357 rows go on; 87 slower by 3% or more (24 of them within the cut), 94 faster (36); mean of the 170 windows -0.18
+  those of another, 3 lots: 499 of 1071 rows go on; 213 slower by 3% or more (43 of them within the cut), 209 faster (28); mean of the 372 windows -0.01

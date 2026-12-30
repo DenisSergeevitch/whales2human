@@ -1,0 +1,3 @@
+# Independent feasibility check
+
+27 December 2026 · @alitsvin with Codex. Before counting, use every roster and exposure rule in the [return plan](plan.md), including the exact S19A checksum. Within each valid tag and REC enumerate exposed triples in order of final focal row. Take the earliest finishing one and skip all triples sharing any selected focal row. Sum by retained date and tag, including zeroes. Ignore controls and matching entirely. Each pair needs one disjoint exposed triple in either direction. Fewer than 30 available or fewer than four dates with any excludes the planned analysis. No scores.

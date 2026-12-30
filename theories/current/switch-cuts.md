@@ -91,3 +91,8 @@ On new continuous recordings, identify callers independently and
 choose in advance whether the first voice has a reason to stay
 fixed. Compare changes with shared activity and with each caller's
 own recent timing.
+
+
+## Can a shared clock make independent voices look coordinated?
+
+[An exact synthetic check](../../experiments/switch-cut-shared-clock-phase-control/README.md) fixed the first voice and placed both voices' changes inside a known activity window. The global count-preserving comparison rejected 15 of 81 equally likely independent worlds at p < .05. The same reference restricted to the activity state rejected 1 of 81, and detected the planted alignment with tail 1/81. The fitted score already included the state indicator in this example. On new continuous records, select a state marker independently of the calls and verify that the conditional cuts can still vary. The check gives no empirical error rate for the 13 Dominica dates.

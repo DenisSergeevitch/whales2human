@@ -1,0 +1,8 @@
+RoleAudit.budget (X Y : Type) (panels : List X) (faults : List Y) (w : X → Rat) (v : Y → Rat) (miss : X → Y → Rat)
+  (charge k r : Rat) (mass : total panels w = 1) (hw : ∀ (p : X), p ∈ panels → 0 ≤ w p)
+  (hv : ∀ (e : Y), e ∈ faults → 0 ≤ v e)
+  (pointwise : ∀ (p : X), p ∈ panels → charge ≤ k + total faults fun e => v e * miss p e)
+  (risk : ∀ (e : Y), e ∈ faults → (total panels fun p => w p * miss p e) ≤ r) : charge ≤ k + total faults v * r
+RoleAudit.fivePercent (k r : Rat) (risk : 20 * r ≤ 1) : (51 ≤ k + 53 * r → 48 < k) ∧ (54 ≤ k + 56 * r → 51 < k)
+'RoleAudit.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoleAudit.fivePercent' depends on axioms: [propext, Classical.choice, Quot.sound]

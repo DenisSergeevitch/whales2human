@@ -1,0 +1,12 @@
+made-up whales, clicks for 40 min, silent for 20. Put in and read: one, neither
+   the same rhythm      one [25.  16.7  0.   0.   0.   0. ] [24.7 16.5  0.   0.   0.   0. ]   neither [25.  16.7  0.   0.   0.   0. ] [24.7 16.5  0.   0.   0.   0. ]
+   ten minutes later    one [25.  16.7  0.   0.   0.   0. ] [24.8 16.5  0.   0.   0.   0. ]   neither [8.3 0.  0.  0.  0.  0. ] [8.3 0.  0.  0.  0.  0. ]
+   half a cycle later   one [25.  16.7  0.   0.   0.   0. ] [24.9 16.6  0.   0.   0.   0. ]   neither [0. 0. 0. 0. 0. 0.] [0. 0. 0. 0. 0. 0.]
+   independent timing   neither [6.6 3.9 1.4 0.5 0.1 0. ] by the product [6.7 4.  1.4 0.5 0.1 0. ]
+   silent together            LESS THAN HALF, +3.7 points (+3.4 to +4.1), any one block left out +3.6 to +3.8
+   one after the other        MORE THAN HALF, -1.4 points (-1.5 to -1.3), any one block left out -1.5 to -1.4
+   all silence in one block   CANNOT TELL, +0.3 points (+0.0 to +1.0), any one block left out +0.0 to +0.3
+   one silence of 20 min called a hole: 89 moments fewer, 90 put in, strict 149, 150 put in
+   100 clicks and a buzz put on both lists: 100 and 100 clicks taken out, 0 of the 100 left, buzz of 10 left
+   dives without listed clicks: [(np.float64(1179.0), np.float64(1900.0))]
+   tag on 30 min before the first click and off 30 min after the last: 15.4% of the watches of 10 min silent, 15.4 put in

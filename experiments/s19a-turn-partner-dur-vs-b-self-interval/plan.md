@@ -1,0 +1,24 @@
+    # Frozen Plan: Intervening partner coda duration vs. recipient self-to-self interval in S19A
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Duplicate-row & overlap safeguards (`SOURCES.md`):** Keep strictly **one tag view per `Date`** (tag with most rows, tie-broken lexicographically) to avoid the 454 dual-tag duplicates (`T-3074`). Require strict causal non-overlap (`gap = TsTo_B - (TsTo_A + Duration_A) > 0`) within the same `(REC, Bout)` and distinct local whale roles (`Whale_A != Whale_B`).
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3388, T-3549, T-3572, T-3597, T-3635, T-4077, T-4078, T-4110–T-4114. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 4 (Listener / non-overlapping cross-whale turn-taking on reused `S19A`); does not establish causation or translation.
+    - **Question:** When recipient `B` has a prior coda in the same `(REC, Bout)` and an intervening non-overlapping partner call `A` (`0 < t_B_next - t_A_end <= 5.0 s` and `t_A_start > t_B_prev_end`), does `dur_A` predict `B`'s self-to-self inter-coda interval (`t_B_next - t_B_prev_end`)?
+    - **Closest prior result & distinction:** Closest prior results are `T-3388`, `T-3549`, `T-3572`, `T-3597`, and `T-4110`–`T-4114`. Here we test a distinct turn-handover / type-matching / within-REC tempo-matching coupling on the same 18 `S19A` dates.
+    - **Strongest competing explanation:** Mechanical lower-bound truncation (`t_B_next - t_B_prev_end > dur_A` whenever `A` fits strictly between `B_prev` and `B_next`).
+    - **Unit of comparison & inclusion rule:** Recording date (`Date`), one tag view per date; a date qualifies if it has `>= 6` qualifying turns.
+    - **Statistic:** Within-date tie-averaged Spearman `rho(dur_A, t_B_next - t_B_prev_end)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Intervening non-overlapping `A` (`t_A_start > t_B_prev_end` and `0 < t_B_next - t_A_end <= 5.0 s`, `>= 6` turns/date).
+- **`G1`**: Tighter response window `0 < t_B_next - t_A_end <= 2.0 s` (`>= 6` turns/date).
+- **`G2`**: Exclude recording `sw061b00` (`>= 6` turns/date).
+- **`G3`**: Restricted to `Focal_B == 1` (`>= 6` turns/date).
+- **`G4`**: Restricted to `nClicks_A >= 5` (`>= 6` turns/date).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; compute per-date statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws over the `U` dates (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612353` and `idx = 0..4` for `P1..G4` (and `SEED + 999 + date_idx` for 200 within-`REC` shuffles in `G4` when applicable).
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1, G1, G2, G3, G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

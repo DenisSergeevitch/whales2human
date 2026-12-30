@@ -1,0 +1,13 @@
+--- a/experiments/README.md
++++ b/experiments/README.md
+@@ -66853,4 +66853,7 @@
+ rises with the click run still continuing. Keep `$D` private.
++
+ ### T-4192 · Within-date click count vs. mean click interval across Mediterranean BAL and HEL (S782M) (NOT_SUPPORTED)
+ [Result](../theories/failed/s782m-nclicks-vs-mean-ici.md) · [plan](s782m-nclicks-vs-mean-ici/plan.md) · [scorer](s782m-nclicks-vs-mean-ici/score.py) · [stdlib verifier](s782m-nclicks-vs-mean-ici/check.py). Reuses pinned `S782M` (`med.csv`, SHA-256 `67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71`, `clean`, 33 `T-3340` duplicates excluded) outside the repository.
++
++```bash
+ python3 -I experiments/s782m-nclicks-vs-mean-ici/score.py --self-test
+@@ -66858 +66861,2 @@
+ python3 -I experiments/s782m-nclicks-vs-mean-ici/check.py --data-dir "$D" --score-json "$D/t4192.json"
++```

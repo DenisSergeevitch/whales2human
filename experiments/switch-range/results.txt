@@ -1,0 +1,58 @@
+python3 -IB check.py
+example 1 floor None range 4/27 3/8
+  R 1 0 2/3 1/3 rate 4/27 accuracies 3/4 1
+  R 5/8 3/8 1/4 3/4 rate 3/8 accuracies 5/6 1/2
+example 1 floor 3/5 range 4/27 3/8
+example 1 floor 3/4 range 4/27 10/27
+  R 1 0 2/3 1/3 rate 4/27 accuracies 3/4 1
+  R 5/6 1/6 0 1 rate 10/27 accuracies 1 3/4
+example 1 floor 9/10 range 70/243 85/243
+example 1 floor 1 range 1/3 1/3
+example 2 floor None range 2/5 9/20
+  R 3/5 2/5 2/5 3/5 rate 2/5 accuracies 3/5 3/5
+  R 9/10 1/10 3/5 2/5 rate 9/20 accuracies 3/5 4/5
+example 2 floor 3/5 range 2/5 9/20
+example 2 floor 3/4 range empty
+example 2 floor 9/10 range empty
+example 2 floor 1 range empty
+floor none
+  both endpoints on grid 538
+  candidates 4156
+  direct grid tables 904
+  direct grid witnesses 4676
+  insufficient accuracy corners 330
+  irrational endpoints 26
+  negative determinant 98
+  nontrivial 662
+  pass 920
+  repeated root 56
+  singular miss 332
+  tested 3750
+floor 3/4
+  both endpoints on grid 442
+  candidates 3566
+  direct grid tables 788
+  direct grid witnesses 3226
+  irrational endpoints 22
+  narrower 172
+  negative determinant 98
+  newly empty 112
+  nontrivial 578
+  pass 808
+  repeated root 48
+  singular miss 276
+  tested 3750
+all comparisons exact
+
+python3 -IB stress.py
+strict pair at center 2002991/6000000 499499/1500000 gap 333/400000
+sharp interval at 99% retained-class floors 9700/29403 9850/29403
+additional closed-form checks from 75% to 100% 26
+simultaneous accuracy corners without floors 1/3 1/3
+center and 64 signed corners, radius 1/1000
+ smallest gap 48099374619533875471221551/58804452516150000000000000000 0.0008179546371309878
+ smallest transition-specific accuracy 16313621051997/16412670552278 0.9939650588875525
+ smallest miss/mark matrix entry 5443317001/32901000000000 0.0001654453360384183
+tables needing more than corners and any attainable half share 4
+curved example 0.3558372882265332 corner minimum 5/14 maximum 425/1008
+sole zero in minimizing mechanism is F[1,1]

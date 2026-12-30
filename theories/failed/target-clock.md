@@ -1,5 +1,7 @@
 # T02 · The same number of missed starts can hide different calls
 
+> **Correction, 29 December 2026 · [#4686](https://github.com/DenisSergeevitch/whales2human/pull/4686).** [Ending 106a at 30,625 s](../../experiments/return-tag-off/README.md) leaves 139 triples and 100 forecasts. Each clock still missed 24, with 20 shared misses. On the corrected training dates the equal-date losses are .20480 for history and .18510 with tempo. Both May scores still worsen. The original results follow for comparison.
+
 By the fifth click of A, the original next B start had already arrived
 in **24 of 142** eligible [Dominica](../../SOURCES.md#s01-dominica-dialogues)
 annotated B–A–B triples. Waiting exactly half a second also missed 24. Only **20**

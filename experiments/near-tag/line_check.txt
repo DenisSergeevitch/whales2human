@@ -1,0 +1,19 @@
+boundary, both axial rays, zero lags, receiver sites and azimuth checks passed
+0 radius 1000.0 speed ratio 1.0000000 time residual 0
+1 radius 4000.0 speed ratio 0.0187434 time residual 1.62e-14
+45 radius 1000.0 speed ratio 0.0745828 time residual 4.44e-16
+90 radius 1000.0 speed ratio 0.0745828 time residual 8.88e-16
+179 radius 1000.0 speed ratio 0.0745828 time residual 4.44e-16
+180 radius 1000.0 speed ratio 0.0745828 time residual 5.69e-16
+repeat radius 1000.0 speed ratio 1.0000000 time residual 0
+zero radius 1000.0 speed ratio 1.0000000 time residual 0
+radius, cases, near or far errors over 17 perturbations, largest scalar and linear recovery errors in range
+0 10003 0 3.654e-13 3.775e-13
+15 10003 0 5.969e-13 6.04e-13
+30 10003 0 7.034e-13 7.034e-13
+49.999 10003 0 1.683e-10 6.072e-10
+50 10003 0
+50.001 10003 0
+100 10003 0
+200 10003 0
+2000 10003 0

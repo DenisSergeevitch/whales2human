@@ -1,0 +1,57 @@
+python3 -IB gates.py S19A.csv PROJECT
+original screening
+collapsed 2 | copies 23 | eligible cues 1288 | sinking cues 506 | stretches 140 | zero times 2328
+cue tags and dates 22 14
+active stretches, singleton phase stretches, cues there 78 24 296
+phase fraction min median mean max 3.365370539e-09 9.239207803e-08 0.1450320368 0.868524654
+columns (0,4] (4,10] (-4,0] (-10,-4] asymmetry groups cues sinking
+continuous -0.022924887 +0.184923988 -0.065089859 +0.053690167 +0.173398794 12 1247 475
+full grid -0.022924890 +0.184923984 -0.065089862 +0.053690168 +0.173398788 12 1247 475
+kept phases +0.028932926 +0.106280014 -0.015400099 +0.111702930 +0.038910109 12 1247 475
+prediction (False, True)
+equal full -0.034596582 +0.236030423 -0.062151874 +0.034469671 +0.229116044 12 1247 475
+equal kept +0.022222405 +0.135522349 -0.011222827 +0.111028967 +0.057938614 12 1247 475
+dates, defined deletions, retaining first, second, both 14 14 0 14 0
+deletion range 0 +0.01942674 +0.04207744
+deletion range 1 +0.08805431 +0.12774102
+deletion range 4 +0.00604706 +0.07497779
+one view full +0.005826272 +0.200186461 -0.087110693 +0.092317443 +0.200805982 10 1107 389
+one view kept +0.046011909 +0.136140404 -0.030334148 +0.119611486 +0.092874975 10 1107 389
+one view prediction (False, True)
+guarded
+collapsed 2 | copies 15 | eligible cues 900 | incomplete stretches 16 | late rows 65 | pressure 2 | rows therein 974 | shared click 99 | sinking cues 373 | skipped rows 177 | stretches 130 | zero times 1447
+cue tags and dates 18 12
+active stretches, singleton phase stretches, cues there 57 16 159
+phase fraction min median mean max 5.292058103e-09 9.391998162e-08 0.1653024279 0.8975523282
+columns (0,4] (4,10] (-4,0] (-10,-4] asymmetry groups cues sinking
+continuous -0.018967755 +0.192587489 -0.018194631 +0.062490291 +0.129324074 9 842 338
+full grid -0.018967757 +0.192587486 -0.018194634 +0.062490292 +0.129324071 9 842 338
+kept phases +0.023874755 +0.103942589 -0.002735275 +0.090206595 +0.040346024 9 842 338
+prediction (False, True)
+
+python3 -IB check.py S19A.csv PROJECT
+exhaustive circles 23136
+primary stretches 96 kept score +0.028932926 +0.106280014 -0.015400099 +0.111702930 +0.038910109
+guarded stretches 76 kept score +0.023874755 +0.103942589 -0.002735275 +0.090206595 +0.040346024
+
+python3 -IB padding.py S19A.csv PROJECT
+left padding in seconds 0
+rule or ms, median fraction, quick, signed late, total, kept half
+free 1 -0.0229249 +0.1312338 +0.1733988 True
+gaps 0.9999983 -0.0199687 +0.1320351 +0.1743942 True
+0 9.239208e-08 +0.0289329 -0.0054229 +0.0389101 False
+1 0.0001263064 +0.0296521 -0.0039220 +0.0417983 False
+10 0.001264027 +0.0131616 +0.0185751 +0.0629173 False
+100 0.01271007 +0.0036834 +0.0480763 +0.0942700 True
+1000 0.155262 -0.0050443 +0.1400933 +0.1847532 True
+2000 0.3346903 -0.0133481 +0.1428608 +0.1811920 True
+left padding in seconds 2
+rule or ms, median fraction, quick, signed late, total, kept half
+free 1 -0.0290426 +0.1168239 +0.1587682 True
+gaps 0.9999983 -0.0261498 +0.1175499 +0.1596148 True
+0 9.239208e-08 +0.0289329 -0.0054229 +0.0389101 False
+1 0.0001848765 +0.0298003 -0.0037169 +0.0425160 False
+10 0.001893928 +0.0159544 +0.0186399 +0.0644814 False
+100 0.01955331 +0.0028587 +0.0482285 +0.1035065 True
+1000 0.2665225 -0.0113047 +0.1235965 +0.1669288 True
+2000 0.6193321 -0.0175543 +0.1256804 +0.1667505 True

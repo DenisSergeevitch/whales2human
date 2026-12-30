@@ -1,0 +1,13 @@
+links reversed 462 444
+eligible REC old new lost gained 107 111 20 24
+pairs old new lost gained 268 261 55 48
+hits old new lost gained 67 65 14 12
+shared pairs 213
+hit before after count 0 0 159
+hit before after count 0 1 0
+hit before after count 1 0 1
+hit before after count 1 1 53
+reversed_2 REC pairs hits zero expected
+summary reversed_2 REC pairs hits zeros 111 261 65 5 null 47.47525 [38.000 57.000] excess 17.52475 omissions 16.47065 18.45255 pass True
+reversed_1 REC pairs hits zero expected
+summary reversed_1 REC pairs hits zeros 111 261 65 5 null 57.26853 [48.000 67.000] excess 7.73147 omissions 6.74537 9.18152 pass False

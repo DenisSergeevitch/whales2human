@@ -1,0 +1,15 @@
+Probe 168 fixed [0, 45, 90, 315] both [0, 45, 90, 315]
+Probe 220 fixed [45, 180, 225] both [45, 180, 225]
+visible total, fixed, both, dominates 249 249 249 2
+Strict counts by angle 197 218 188 190 213 204 154 146
+gap total, fixed, both, dominates 48 45 45 1
+Strict counts by angle 28 44 35 30 30 31 26 23
+unlisted total, fixed, both, dominates 13 13 13 0
+Strict counts by angle 9 13 10 8 8 9 7 7
+Withheld 1 (earlier, mirror, tie), visible, gap, early, late (276, 0, 31) (53, 1, 11) (5, 3, 57) (5, 9, 51)
+Withheld 2 (earlier, mirror, tie), visible, gap, early, late (290, 1, 16) (56, 1, 8) (4, 0, 61) (1, 0, 64)
+Withheld 3 (earlier, mirror, tie), visible, gap, early, late (299, 0, 8) (53, 2, 10) (5, 1, 59) (1, 2, 62)
+Withheld 4 (earlier, mirror, tie), visible, gap, early, late (298, 0, 9) (55, 0, 10) (1, 3, 61) (0, 0, 65)
+Mast rows 502 SHA-256 a9720dd6cda4d08f6010cf5e0a0242c8d210768b6547a66a5f2b0ae138cb1210
+All rows 2008 SHA-256 14a7e5f11cb84a7e74233a8a0cb33cda1d60939e391263289ab60ee003fcbd7f
+Mast margin 0.66341991

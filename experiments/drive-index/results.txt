@@ -1,0 +1,87 @@
+slot | useful inputs | good near matches (including duplicate channels)
+78 - 0
+79 - 0
+80 hyd1,hyd2,hyd3,hyd4 4
+81 hyd1,hyd2,hyd3,hyd4 4
+129 hyd1,hyd2,hyd3 3
+144 hyd1,hyd2,hyd3 3
+145 - 0
+146 hyd1,hyd2,hyd3 3
+161 hyd1,hyd2,hyd3 3
+162 - 0
+163 hyd1,hyd2,hyd3 3
+178 hyd1,hyd2,hyd3 3
+179 - 0
+slot start | raw ADC | raw DAC | range ADC | range DAC | joint | shifted joint
+78 78 - - - - - -
+78 79 - - - - - -
+78 80 - - - - - -
+78 81 - - - - - -
+79 78 - - - - - -
+79 79 - - - - - -
+79 80 - - - - - -
+79 81 - - - - - -
+80 78 ABCD ABCD ABCD ABCD AD -
+80 79 - - - - - -
+80 80 - - - - - -
+80 81 - - - - - -
+81 78 - - - - - -
+81 79 ABCD ABCD ABCD ABCD BC -
+81 80 - - - - - -
+81 81 - - - - - -
+129 129 ABCD ABCD ABCD ABCD ABD -
+144 144 ABCD ABCD ABD ABCD ABD -
+145 145 - - - - - -
+146 146 ABCD ABCD ABCD ABCD ABCD -
+161 161 ABCD ABCD ABCD ABCD ABCD -
+162 162 - - - - - -
+163 163 ABCD ABCD ABCD ABCD ABCD -
+178 178 ABCD ABCD BCD BCD BCD -
+179 179 - - - - - -
+raw aligned [(80, 78), (81, 79), (129, 129), (144, 144), (146, 146), (161, 161), (163, 163), (178, 178)] shifted [(129, 129), (144, 144), (161, 161), (178, 178)]
+rawdrive aligned [(80, 78), (81, 79), (129, 129), (144, 144), (146, 146), (161, 161), (163, 163), (178, 178)] shifted [(129, 129), (144, 144), (161, 161), (178, 178)]
+raw shifted drive windows reusing aligned sample 30 of 30
+80 78 all input pair votes {'12': 'AD', '13': 'AD', '14': 'AD', '23': 'AD', '24': 'AD', '34': 'AD'}
+81 79 all input pair votes {'12': 'BC', '13': 'BD', '14': 'BD', '23': 'B', '24': 'B', '34': 'BD'}
+inputs aligned [(80, 78), (81, 79), (129, 129), (144, 144), (146, 146), (161, 161), (163, 163), (178, 178)] shifted []
+drive aligned [(80, 78), (81, 79), (129, 129), (144, 144), (146, 146), (161, 161), (163, 163), (178, 178)] shifted []
+joint aligned [(129, 129), (144, 144), (146, 146), (161, 161), (163, 163), (178, 178)] shifted []
+one input [(81, 79), (129, 129), (144, 144), (146, 146), (161, 161), (163, 163), (178, 178)]
+omit A [(146, 146), (161, 161), (163, 163), (178, 178)]
+omit B [(146, 146), (161, 161), (163, 163)]
+omit C [(129, 129), (144, 144), (146, 146), (161, 161), (163, 163)]
+omit D [(146, 146), (161, 161), (163, 163)]
+grid [2, 2, 2] bucket 0 local shifted 0 Nov []
+FAILED: different November pattern
+early drive windows 64 largest absolute score 0.08069726
+displaced drive windows 384 largest absolute score 0.08971729
+duplicates drive windows 24 largest absolute score 0.07891571
+drive duplicates []
+slot start | aligned | with shared inputs | earlier | later
+78 E0 - - - -
+78 E1 - - - -
+78 78 - - - -
+78 79 - - - -
+78 80 - - - -
+78 81 - - - -
+79 E0 - - - -
+79 E1 - - - -
+79 78 - - - -
+79 79 - - - -
+79 80 - - - -
+79 81 - - - -
+80 E0 - - - -
+80 E1 - - - -
+80 78 ACD AD - -
+80 79 - - - -
+80 80 - - - -
+80 81 - - - -
+81 E0 - - - -
+81 E1 - - - -
+81 78 - - - -
+81 79 BD BD - -
+81 80 - - - -
+81 81 - - - -
+aligned [(80, '78')] shifted []
+omit {'A': [], 'B': [(80, '78')], 'C': [], 'D': []}
+UNRESOLVED: earlier test control or coverage failure

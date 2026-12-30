@@ -63,6 +63,13 @@ The separate inspection list based on tag clock time and a nearby
 match contained 14 pairs on 29 April. That match can occur later, so
 we never use this list to predict behavior.
 
+*Added 28 December 2026 by @sergey-nechaev
+([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):*
+by this clock seven tags are [an hour
+early](../../experiments/hour-early/README.md). With the hour added the
+list holds 103 of the 111 pairs, 89 on 31 March 2015 and 14 on 29 April
+2014. Nothing else on this page uses it.
+
 We excluded 19 windows where a wearer series overlapped the cue or
 started before 0.3 s past its local end. The remaining 73 cover 13 pairs
 of excerpts on eight tags. Of these, 67 cues have five clicks.

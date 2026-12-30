@@ -1,0 +1,52 @@
+1. TIES OF EXACTLY 1 ms
+as scored, binary subtraction                  same 0.2830 chance 0.1799 excess +0.1030 (+0.083 to +0.125), 58 days, 7401 steps, above 0 on 54
+whole microseconds, used from here on          same 0.2830 chance 0.1799 excess +0.1030 (+0.083 to +0.125), 58 days, 7400 steps, above 0 on 54
+calls kept: 10566 by binary subtraction, 10563 by whole microseconds
+
+2. DAYS THAT FOLLOW EACH OTHER DRAWN TOGETHER
+58 days are 41 runs of days in a row: +0.1030 (+0.082 to +0.127)
+
+3. LOCAL COMPARISON: two typed calls drawn without replacement from the same session, at most w s from the middle of the step
+whole session (planned)                        same 0.2830 chance 0.1799 excess +0.1030 (+0.083 to +0.125), 58 days, 7400 steps, above 0 on 54
+within 300 s                                   same 0.2830 chance 0.1860 excess +0.0970 (+0.078 to +0.117), 58 days, 7400 steps, above 0 on 54
+within 120 s                                   same 0.2830 chance 0.1986 excess +0.0844 (+0.067 to +0.102), 58 days, 7400 steps, above 0 on 55
+within 60 s                                    same 0.2830 chance 0.2137 excess +0.0693 (+0.054 to +0.085), 58 days, 7400 steps, above 0 on 54
+within 30 s                                    same 0.2830 chance 0.2445 excess +0.0385 (+0.027 to +0.050), 58 days, 7400 steps, above 0 on 44
+within 20 s                                    same 0.2830 chance 0.2588 excess +0.0242 (+0.014 to +0.035), 58 days, 7400 steps, above 0 on 41
+
+4. BY WAIT, with the least number of steps a day needs. The plan names 20 for the main score only; score.txt used 5 for this table
+  at least  5 steps, 1-2 s                     same 0.2157 chance 0.1683 excess +0.0474 (+0.018 to +0.080), 56 days, 2915 steps, above 0 on 35
+  at least  5 steps, 3-5 s                     same 0.2942 chance 0.1869 excess +0.1073 (+0.081 to +0.135), 68 days, 3424 steps, above 0 on 58
+  at least  5 steps, 6-10 s                    same 0.3175 chance 0.1869 excess +0.1306 (+0.091 to +0.172), 47 days, 1139 steps, above 0 on 39
+  at least  5 steps, 11-20 s                   same 0.2355 chance 0.1873 excess +0.0482 (-0.001 to +0.102), 31 days, 537 steps, above 0 on 18
+  at least  5 steps, 21-60 s                   same 0.1984 chance 0.1951 excess +0.0033 (-0.036 to +0.043), 25 days, 324 steps, above 0 on 14
+  at least  5 steps, 61-300 s                  same 0.2166 chance 0.2526 excess -0.0360 (-0.100 to +0.025), 10 days, 90 steps, above 0 on 4
+  at least 20 steps, 1-2 s                     same 0.2382 chance 0.1906 excess +0.0476 (+0.016 to +0.080), 27 days, 2625 steps, above 0 on 19
+  at least 20 steps, 3-5 s                     same 0.3260 chance 0.1921 excess +0.1340 (+0.105 to +0.163), 46 days, 3135 steps, above 0 on 44
+  at least 20 steps, 6-10 s                    same 0.3271 chance 0.2337 excess +0.0933 (+0.056 to +0.129), 16 days, 838 steps, above 0 on 13
+  at least 20 steps, 11-20 s                   same 0.3413 chance 0.3139 excess +0.0275 (-0.069 to +0.132), 7 days, 326 steps, above 0 on 3
+  at least 20 steps, 21-60 s                   same 0.3322 chance 0.3751 excess -0.0429 (-0.090 to +0.005), 5 days, 164 steps, above 0 on 2
+   at least 20 steps, 61-300 s: 0 days, too few
+
+5. DOMINICA, ALL CALLERS: tags of one date are views of the same calls
+21 tags, 14 dates, 7 dates with more than one tag
+each tag alone (as scored, wrong unit)         same 0.6597 chance 0.5543 excess +0.1053 (+0.085 to +0.125), 21 days, 3023 steps, above 0 on 21
+    part of the possible excess: Pacific 0.126, Dominica 0.236, difference -0.111 (-0.171 to -0.055)
+tags averaged inside each date                 same 0.6515 chance 0.5447 excess +0.1067 (+0.086 to +0.127), 14 days, 3023 steps, above 0 on 14
+    part of the possible excess: Pacific 0.126, Dominica 0.234, difference -0.109 (-0.176 to -0.050)
+one view: the tag with most steps on each date same 0.6528 chance 0.5514 excess +0.1014 (+0.078 to +0.124), 14 days, 2472 steps, above 0 on 14
+    part of the possible excess: Pacific 0.126, Dominica 0.226, difference -0.100 (-0.164 to -0.043)
+
+6. TIME RUNNING BACK, two orders of rows. A pair counts when both rows stand next to each other in the order named and carry the same date in the time stamp
+S20, all 16995 rows in its own order: 1782 times on 66 days, of 16815 pairs on 150 days
+S02, the 16219 matched rows in the order of S02 (times.csv), rows without a time skipped: 1719 times on 57 days, of 16012 pairs on 137 days
+  the same, only rows with neighbouring numbers in S02: 1718 times on 57 days, of 16010 pairs
+
+7. ROWS OF S02 WITHOUT A TIME
+8018 of 24237 rows; on 119 of 257 days no row has a time (6853 rows), on 30 some have (1165 rows without), on 108 all have
+year: rows without a time / rows 1978 54/54, 1985 477/1923, 1986 0/1, 1987 555/2710, 1989 1131/1232, 1991 370/783, 1992 36/1168, 1993 321/1500, 1994 7/7, 1995 118/777, 1996 9/9, 1999 225/1104, 2000 378/5718, 2001 539/539, 2003 1097/1097, 2004 3/3, 2006 106/106, 2007 1348/1348, 2008 627/627, 2009 4/4, 2010 60/60, 2011 40/40, 2012 34/34, 2013 445/2431, 2014 0/928, 2015 1/1, 2017 33/33
+time stamps between 6 and 18 h: 0.935
+
+8. ANOTHER JOIN, coda numbers not used: same date, clicks and all gaps to 1.5 ms (or twice them, to 5.5 ms), only where unique on both sides
+14013 rows found, 14011 of them with the time given in times.csv, 2 not in times.csv, 0 with another time
+the others: [(2460, '1987-04-20 12:01:14', 'None'), (3940, '1987-04-28 05:01:51', 'None')]

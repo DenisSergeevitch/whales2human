@@ -1,0 +1,2 @@
+S01 shared means 49 1979 gain lower times 10^9 -18003035
+S19A shared means 10 455 gain lower times 10^9 -764712

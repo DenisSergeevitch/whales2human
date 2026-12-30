@@ -1,0 +1,30 @@
+fine
+offset um 3215990 B clock shift us 0 omit139 False
+pairs 226 same point 70 error us 499
+minimum gap ns 11068262 min residuals nm free and attached 20104 9646
+maxima speed um/s, acceleration um/s2, spacing um 3827833 1999119 18764943
+spacing >= 4 m, depths 2298 maximum depth error um 999979
+independent
+offset um 3204591 B clock shift us 0 omit139 False
+pairs 226 same point 70 error us 499999/1000
+minimum gap ns 11068224 min residuals nm free and attached 20167 9807
+maxima speed um/s, acceleration um/s2, spacing um 4998527 1999157 18766861
+spacing >= 4 m, depths 2298 maximum depth error um 999981
+narrow
+offset um 3202075 B clock shift us 0 omit139 False
+pairs 226 same point 70 error us 4999999/10000
+minimum gap ns 11068203 min residuals nm free and attached 4005 2135
+maxima speed um/s, acceleration um/s2, spacing um 4999992 1999995 18767134
+spacing >= 4 m, depths 2298 maximum depth error um 999980
+delete
+offset um 3200000 B clock shift us 0 omit139 True
+pairs 225 same point 70 error us 499999/1000
+minimum gap ns 11068154 min residuals nm free and attached 70365896 113984492
+maxima speed um/s, acceleration um/s2, spacing um 3581290 1997458 18822284
+spacing >= 4 m, depths 2298 maximum depth error um 642638
+shift
+offset um 3200000 B clock shift us 5 omit139 False
+pairs 226 same point 70 error us 499999/1000
+minimum gap ns 11068298 min residuals nm free and attached 623512 337997
+maxima speed um/s, acceleration um/s2, spacing um 4998112 1999495 18785503
+spacing >= 4 m, depths 2298 maximum depth error um 999787

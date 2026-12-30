@@ -1,0 +1,6 @@
+reference kept optional 269 gain 0.073754676
+opposite kept optional 269 gain 0.076889476
+fixed kept optional 0 gain 0.121496652
+after fixed kept optional 134 gain 0.053951262
+all kept optional 320 gain 0.076615997
+after all kept optional 177 gain 0.055017580

@@ -37,6 +37,8 @@ These are individual 95% intervals. With one common limit for all 27 cells, @aba
 
 The open cells are the caller's own coda (deeper; towards) and another whale's coda (towards). For "clicking now", "began to click within 5 min", "a pause" and "faster clicks", all three measures stay within 8 m without any one date. For the other five cues the limit reaches 10–37 m in at least one measure (widest for codas), so those lean on single dates. A second program gives p = .38 for these 27 cells and 25 of 27 within 10 m.
 
+**Note, 27 December 2026.** [T-4219](companion-depth-other-pairs.md) took the frozen matched test of another whale's coda towards the caller's depth to 106a/b, 114a/b and 100a/b. 57 cues passed the 10 m gap, and none had 8 matched quiet controls. The cell stays open.
+
 ## The verdict that failed
 
 The largest cell said that a whale at the surface stays there in the five minutes after a companion begins to click: 3 departures against 15.8 forecast. **13.1 of those 15.8 come from two rests on 2 March 2015.** Without that date it is 3 against 2.7 (p = .13).
@@ -71,3 +73,7 @@ Dates like these six (two or three tagged whales, 5–12 h) needed to see a chan
 Do not test departures or turns against these cues again on these six dates. Two ways forward: many more paired dates with sound and depth, or a test that needs fewer events, such as playback. For the size of such an answer in another species, and why to time its length, see [T-2555](who-calls.md).
 
 **Note, 24 December 2026.** [T-2642](largest-hidden-effect.md) tried leaving and coming up again on 14 dates, these six included. The day comparison gives an upper departure rate ratio of 0.72 after another whale's coda. [Matching on the wearer's own recent calls](../../experiments/departure-own-history/) on 25 December gives 4.75. For a silent listener (up to 4.7 times) and for coming up (no limit) "mostly untestable" stands.
+
+**Note, 27 December 2026.** [T-4231](calf-listener-depth.md) asked whether the tagged calf moved towards a companion coda on 12 May 2016. The planned count was zero because the match step removed all four cues during joint wear. Those matches are the same codas recorded on the calf's tag, which has no Focal marks. A coverage count made after the score found that three of the four would otherwise qualify, below the floor of 20. The open “towards” cell still needs new synchronized pairs.
+**Note, 27 December 2026.** [T-4229](../failed/third-listener-depth.md) asked whether the leftover third tagged whale moved towards a companion coda on 2, 19 and 31 March 2015. The date-mean excess was −12.4 m (p = 0.85). The open “towards” cell still needs new synchronized pairs.
+

@@ -1,0 +1,7 @@
+recorder, recordings, days from first to last, seconds a day (95 of 100), day on which the line meets the end of the ping burst less the first file of the sounder (days),
+  largest distance from the line (s), gap between the pulses (ms), what the sounder listens per pitch (ms), difference, period (s)
+HAT2018-501, 12, 138 to 320, 1.612 (1.604 to 1.659), +0.3, within 6 s of the line: 12 of 12, others none, gap 550.1 (549.3 to 551.3), listens 536.8, +13.3, period 2.99989
+VAC2018-510, 6, 136 to 193, 1.584 (1.570 to 2.360), +3.4, within 6 s of the line: 5 of 6, others +24, gap 543.3 (542.9 to 543.5), listens 529.5, +13.8, period 2.99991
+JAX2018-511, 4, 166 to 241, 1.965 (1.940 to 1.981), +4.2, within 6 s of the line: 4 of 4, others none, gap 549.1 (548.6 to 549.5), listens 535.5, +13.6, period 2.99988
+HAT2019-378, 16, 183 to 397, 1.620 (1.588 to 1.654), +9.3, within 6 s of the line: 13 of 16, others -113 -9 -391, gap 549.9 (549.0 to 550.6), listens 536.2, +13.7, period 2.99989
+VAC2019-510, 27, 95 to 218, 1.656 (1.615 to 1.678), -4.4, within 6 s of the line: 24 of 27, others +7 -7 +6, gap 548.9 (548.3 to 549.3), listens 532.5, +16.4, period 2.99990

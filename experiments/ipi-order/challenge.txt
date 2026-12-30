@@ -1,0 +1,12 @@
+extra constraints False edges donors dates 980 1101 13
+observed draw_mean <=observed 0.040626815 0.050205129 0 of 4999
+extra constraints True edges donors dates 957 1055 13
+observed draw_mean <=observed 0.038386482 0.045747949 0 of 4999
+disjoint edges dates tags bins donors endpoints 540 13 19 176 1099 1080
+variable differences 540
+observed local whole relative 0.044011713 0.054398889 0.077950551 0.190945
+omission range 0.005791172 0.011319716
+drop two largest edges dates tags bins donors endpoints 894 11 15 159 1001 1062
+variable differences 894
+observed local whole relative 0.031561937 0.035994581 0.049397732 0.123148
+omission range 0.003863357 0.004984988

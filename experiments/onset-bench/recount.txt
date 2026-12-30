@@ -1,0 +1,182 @@
+== as is, test
+   A_cases                          1047
+   A_score                          -0.009949060808659663
+   A_sum                            -125
+   A_weeks                          54
+   C_cases                          1047
+   C_float_vs_exact_steps_differ    0
+   C_rule                           True
+   C_score                          -0.1028606498850011
+   D_n                              275
+   D_score                          0.7127272727272728
+   E2_cases                         514
+   E2_score                         -0.029182879377431907
+   E2_weeks                         47
+   E_beginnings_all                 275
+   E_beginnings_with_case           246
+   E_cases                          611
+   E_score                          -0.012411347517730497
+   E_sum                            -91
+   E_weeks                          47
+   beginnings_all                   512
+   beginnings_with_listener         449
+   groups                           [80, 281, 60, 194]
+   pA                               0.208
+   pC                               0.048
+   pE                               0.212
+   pE2                              0.008
+   weeks_with_listener              59
+== as is, dev
+   A_cases                          559
+   A_score                          -0.011329755515802028
+   A_sum                            -76
+   A_weeks                          25
+   C_cases                          559
+   C_float_vs_exact_steps_differ    0
+   C_rule                           False
+   C_score                          -0.002053414513936147
+   D_n                              150
+   D_score                          0.7866666666666666
+   E2_cases                         257
+   E2_score                         -0.005836575875486381
+   E2_weeks                         21
+   E_beginnings_all                 123
+   E_beginnings_with_case           117
+   E_cases                          311
+   E_score                          0.0037513397642015005
+   E_sum                            14
+   E_weeks                          21
+   beginnings_all                   229
+   beginnings_with_listener         210
+   groups                           [69, 206]
+   pA                               0.286
+   pC                               0.956
+   pE                               0.81
+   pE2                              0.716
+   weeks_with_listener              26
+== test-redrawn-null-2000: 2000 studies in 15 s
+   mean cases A 1067.5, weeks A 55.5, cases E 588.7, cases E2 491.4, D listeners 281.8
+   recordings that kept their own bouts: 0; largest m: 8
+   A          p<=.05:  140/2000 =   7.0% (6.0 to 8.2)   p<=.10:  13.1% (11.6 to 14.6)
+   B          p<=.05:  114/2000 =   5.7% (4.8 to 6.8)   p<=.10:  10.9% (9.6 to 12.3)
+   C          p<=.05:  115/2000 =   5.8% (4.8 to 6.9)   p<=.10:  11.4% (10.1 to 12.9)
+   D          p<=.05:  123/2000 =   6.2% (5.2 to 7.3)   p<=.10:  10.6% (9.3 to 12.0)
+   E          p<=.05:  121/2000 =   6.0% (5.1 to 7.2)   p<=.10:  10.9% (9.7 to 12.4)
+   E2         p<=.05:  854/2000 =  42.7% (40.5 to 44.9)   p<=.10:  55.8% (53.6 to 57.9)
+   F score A  p<=.05:  128/2000 =   6.4% (5.4 to 7.6)   p<=.10:  11.2% (9.9 to 12.7)
+   F score E  p<=.05:  126/2000 =   6.3% (5.3 to 7.5)   p<=.10:  10.7% (9.4 to 12.1)
+   rule "a reaction" (A and B)    76/2000 =   3.8% (3.0 to 4.7)
+   rule "a drop is seen" (C)      52/2000 =   2.6% (2.0 to 3.4)
+   mean score A   -0.0023 (n=2000)
+   mean score C   -0.0050 (n=2000)
+   mean score D   +0.7631 (n=2000)
+   mean score E   -0.0013 (n=2000)
+   mean score E2  -0.0195 (n=2000)
+== test-fixed-null-2000: 2000 studies in 16 s
+   mean cases A 1069.2, weeks A 55.4, cases E 590.3, cases E2 492.4, D listeners 282.4
+   recordings that kept their own bouts: 0; largest m: 1
+   A          p<=.05:  116/2000 =   5.8% (4.9 to 6.9)   p<=.10:  11.3% (10.0 to 12.8)
+   B          p<=.05:  107/2000 =   5.3% (4.4 to 6.4)   p<=.10:   9.9% (8.7 to 11.3)
+   C          p<=.05:  144/2000 =   7.2% (6.1 to 8.4)   p<=.10:  10.9% (9.6 to 12.3)
+   D          p<=.05:  115/2000 =   5.8% (4.8 to 6.9)   p<=.10:  11.1% (9.7 to 12.5)
+   E          p<=.05:   93/2000 =   4.7% (3.8 to 5.7)   p<=.10:  10.0% (8.8 to 11.4)
+   E2         p<=.05:  890/2000 =  44.5% (42.3 to 46.7)   p<=.10:  55.7% (53.5 to 57.9)
+   F score A  p<=.05:  114/2000 =   5.7% (4.8 to 6.8)   p<=.10:  10.6% (9.3 to 12.0)
+   F score E  p<=.05:   92/2000 =   4.6% (3.8 to 5.6)   p<=.10:   9.7% (8.4 to 11.0)
+   rule "a reaction" (A and B)    61/2000 =   3.0% (2.4 to 3.9)
+   rule "a drop is seen" (C)      79/2000 =   4.0% (3.2 to 4.9)
+   mean score A   -0.0023 (n=2000)
+   mean score C   -0.0036 (n=2000)
+   mean score D   +0.7633 (n=2000)
+   mean score E   -0.0013 (n=2000)
+   mean score E2  -0.0195 (n=2000)
+== dev-redrawn-null-2000: 2000 studies in 7 s
+   mean cases A 558.2, weeks A 24.8, cases E 303.8, cases E2 257.4, D listeners 157.1
+   recordings that kept their own bouts: 0; largest m: 7
+   A          p<=.05:  144/2000 =   7.2% (6.1 to 8.4)   p<=.10:  13.1% (11.7 to 14.6)
+   B          p<=.05:  103/2000 =   5.2% (4.3 to 6.2)   p<=.10:   9.5% (8.3 to 10.9)
+   C          p<=.05:  148/2000 =   7.4% (6.3 to 8.6)   p<=.10:  12.8% (11.5 to 14.4)
+   D          p<=.05:  126/2000 =   6.3% (5.3 to 7.5)   p<=.10:  10.5% (9.2 to 11.9)
+   E          p<=.05:  179/2000 =   8.9% (7.8 to 10.3)   p<=.10:  14.5% (13.0 to 16.1)
+   E2         p<=.05:  429/2000 =  21.4% (19.7 to 23.3)   p<=.10:  30.4% (28.4 to 32.4)
+   F score A  p<=.05:  107/2000 =   5.3% (4.4 to 6.4)   p<=.10:   9.9% (8.7 to 11.3)
+   F score E  p<=.05:  125/2000 =   6.2% (5.3 to 7.4)   p<=.10:  11.2% (9.9 to 12.7)
+   rule "a reaction" (A and B)    67/2000 =   3.4% (2.6 to 4.2)
+   rule "a drop is seen" (C)      75/2000 =   3.8% (3.0 to 4.7)
+   mean score A   -0.0013 (n=2000)
+   mean score C   -0.0035 (n=2000)
+   mean score D   +0.7628 (n=2000)
+   mean score E   -0.0024 (n=2000)
+   mean score E2  -0.0158 (n=2000)
+== dev-fixed-null-2000: 2000 studies in 7 s
+   mean cases A 555.1, weeks A 24.8, cases E 302.4, cases E2 256.3, D listeners 156.5
+   recordings that kept their own bouts: 0; largest m: 1
+   A          p<=.05:  141/2000 =   7.0% (6.0 to 8.3)   p<=.10:  13.8% (12.3 to 15.3)
+   B          p<=.05:  114/2000 =   5.7% (4.8 to 6.8)   p<=.10:   9.7% (8.5 to 11.1)
+   C          p<=.05:  150/2000 =   7.5% (6.4 to 8.7)   p<=.10:  12.8% (11.4 to 14.3)
+   D          p<=.05:  129/2000 =   6.5% (5.5 to 7.6)   p<=.10:  10.4% (9.2 to 11.9)
+   E          p<=.05:  164/2000 =   8.2% (7.1 to 9.5)   p<=.10:  14.1% (12.6 to 15.6)
+   E2         p<=.05:  387/2000 =  19.4% (17.7 to 21.1)   p<=.10:  29.6% (27.7 to 31.7)
+   F score A  p<=.05:  105/2000 =   5.2% (4.4 to 6.3)   p<=.10:  10.7% (9.4 to 12.1)
+   F score E  p<=.05:  116/2000 =   5.8% (4.9 to 6.9)   p<=.10:  10.7% (9.4 to 12.1)
+   rule "a reaction" (A and B)    70/2000 =   3.5% (2.8 to 4.4)
+   rule "a drop is seen" (C)      91/2000 =   4.5% (3.7 to 5.6)
+   mean score A   -0.0010 (n=2000)
+   mean score C   -0.0017 (n=2000)
+   mean score D   +0.7628 (n=2000)
+   mean score E   -0.0024 (n=2000)
+   mean score E2  -0.0157 (n=2000)
+== test-redrawn-silence-500: 500 studies in 6 s
+   mean cases A 1076.9, weeks A 55.7, cases E 594.4, cases E2 497.1, D listeners 281.5
+   recordings that kept their own bouts: 0; largest m: 7
+   A          p<=.05:  458/500 =  91.6% (88.8 to 93.7)   p<=.10:  96.2% (94.1 to 97.6)
+   B          p<=.05:  434/500 =  86.8% (83.6 to 89.5)   p<=.10:  93.6% (91.1 to 95.4)
+   C          p<=.05:  246/500 =  49.2% (44.8 to 53.6)   p<=.10:  62.2% (57.9 to 66.3)
+   D          p<=.05:  391/500 =  78.2% (74.4 to 81.6)   p<=.10:  84.6% (81.2 to 87.5)
+   E          p<=.05:   39/500 =   7.8% (5.8 to 10.5)   p<=.10:  14.4% (11.6 to 17.7)
+   E2         p<=.05:   67/500 =  13.4% (10.7 to 16.7)   p<=.10:  22.0% (18.6 to 25.8)
+   F score A  p<=.05:  439/500 =  87.8% (84.6 to 90.4)   p<=.10:  93.4% (90.9 to 95.3)
+   F score E  p<=.05:   64/500 =  12.8% (10.2 to 16.0)   p<=.10:  19.2% (16.0 to 22.9)
+   rule "a reaction" (A and B)   427/500 =  85.4% (82.0 to 88.2)
+   rule "a drop is seen" (C)     242/500 =  48.4% (44.0 to 52.8)
+   mean score A   -0.0285 (n=500)
+   mean score C   -0.1065 (n=500)
+   mean score D   +0.6967 (n=500)
+   mean score E   +0.0054 (n=500)
+   mean score E2  -0.0092 (n=500)
+== held to a true 5% (cut-off from the null studies of the same world)
+   A          cut-off p<=0.032:  440/500 =  88.0%
+   B          cut-off p<=0.040:  430/500 =  86.0%
+   C          cut-off p<=0.040:  226/500 =  45.2%
+   D          cut-off p<=0.030:  349/500 =  69.8%
+   E          cut-off p<=0.036:   29/500 =   5.8%
+   E2         no cut-off (the smallest p already holds more than 5%)
+   F score A  cut-off p<=0.030:  416/500 =  83.2%
+   F score E  cut-off p<=0.030:   44/500 =   8.8%
+== test-redrawn-exchange-500: 500 studies in 6 s
+   mean cases A 1072.4, weeks A 55.5, cases E 593.7, cases E2 495.3, D listeners 280.8
+   recordings that kept their own bouts: 0; largest m: 7
+   A          p<=.05:   39/500 =   7.8% (5.8 to 10.5)   p<=.10:  14.4% (11.6 to 17.7)
+   B          p<=.05:   28/500 =   5.6% (3.9 to 8.0)   p<=.10:  11.4% (8.9 to 14.5)
+   C          p<=.05:   25/500 =   5.0% (3.4 to 7.3)   p<=.10:  11.2% (8.7 to 14.3)
+   D          p<=.05:  249/500 =  49.8% (45.4 to 54.2)   p<=.10:  63.4% (59.1 to 67.5)
+   E          p<=.05:  157/500 =  31.4% (27.5 to 35.6)   p<=.10:  42.6% (38.3 to 47.0)
+   E2         p<=.05:   32/500 =   6.4% (4.6 to 8.9)   p<=.10:  10.4% (8.0 to 13.4)
+   F score A  p<=.05:   29/500 =   5.8% (4.1 to 8.2)   p<=.10:  12.0% (9.4 to 15.1)
+   F score E  p<=.05:  208/500 =  41.6% (37.4 to 46.0)   p<=.10:  51.8% (47.4 to 56.1)
+   rule "a reaction" (A and B)    18/500 =   3.6% (2.3 to 5.6)
+   rule "a drop is seen" (C)      15/500 =   3.0% (1.8 to 4.9)
+   mean score A   -0.0018 (n=500)
+   mean score C   -0.0037 (n=500)
+   mean score D   +0.7151 (n=500)
+   mean score E   +0.0155 (n=500)
+   mean score E2  -0.0027 (n=500)
+== held to a true 5% (cut-off from the null studies of the same world)
+   A          cut-off p<=0.032:   29/500 =   5.8%
+   B          cut-off p<=0.040:   23/500 =   4.6%
+   C          cut-off p<=0.040:   21/500 =   4.2%
+   D          cut-off p<=0.030:  195/500 =  39.0%
+   E          cut-off p<=0.036:  138/500 =  27.6%
+   E2         no cut-off (the smallest p already holds more than 5%)
+   F score A  cut-off p<=0.030:   20/500 =   4.0%
+   F score E  cut-off p<=0.030:  170/500 =  34.0%

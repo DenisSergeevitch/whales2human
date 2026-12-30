@@ -66,6 +66,17 @@ may even share an encounter. Neither contributes a nonzero deep contrast.
   the decision. A was already shallower than 200 m at the last minute start
   before its stop. These coarse samples cannot time the turn precisely.
 
+### A rise below the flag on 2 March 2015
+
+[#4301](https://github.com/DenisSergeevitch/whales2human/pull/4301) [revisited](../../experiments/between-climbs/README.md) the two pairs on that day.
+For c2 → b3, B gained 10.72 m by the rule above, short of the 30 m flag.
+Yet a sustained climb to water shallower than 100 m began 34–38 s before A's last
+listed usual click. For c3 → b4 the flag caught a rise of 58.25 m and the
+climb began 96–100 s before the mark. The first pair shows why a missing
+flag cannot establish that the ascent started later. The follow-up uses
+future pressure to time a climb retrospectively and leaves the original
+counts in place.
+
 ## Could ordinary schedules do as well?
 
 For each of the 24 links leave B's entire trajectory in place. At A's

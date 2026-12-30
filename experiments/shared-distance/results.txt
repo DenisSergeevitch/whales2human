@@ -1,0 +1,36 @@
+registered dates, original links 14 461
+screen and openings [('ambiguous', 1), ('changed opening', 13), ('loose ambiguity', 428), ('parts or reused', 6), ('retained', 440), ('screened marks', 14)]
+blocks, groups, skip groups 45 5 2
+main maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 0 0 0 0 0 0
+R, blocks, groups, links, groups without skips, links without skips 1 0 0 0 0 0
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+R, blocks, groups, links, groups without skips, links without skips 10 0 0 0 0 0
+at 5 m (conflict, two colors feasible) [((False, True), 45)]
+no drift maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+compression maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+fast maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+peaks maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+paths maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+listed maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 1.058331
+omitted-group maximum range 0.000000 1.058331
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+loose maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+joint maximum radius by group (m) 0.000000 0.000000 0.000000 0.000000 0.000000
+omitted-group maximum range 0.000000 0.000000
+R, blocks, groups, links, groups without skips, links without skips 5 0 0 0 0 0
+
+OK openings. Radius boundaries, deletion/color cells, small cells 405 540 432

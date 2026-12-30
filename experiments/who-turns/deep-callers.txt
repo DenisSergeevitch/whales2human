@@ -1,0 +1,13 @@
+160 encounters. Calls with a readable echo at 60 ms or more: 165, and with time turned round, where no echo can be, 44
+
+                                                        n    after the call, other moments, more by (95%), chance of as much
+net way, 6 to 18 minutes later
+  every encounter, the chosen call (T-4386, count 1)   160   +0.122   +0.001   +0.122 (+0.081 to +0.164)   1e-05
+  the chosen call is a deep one, without its own line   15   +0.201   -0.005   +0.205 (+0.079 to +0.337)   0.00015
+  another call is a deep one, without its own line      28   +0.016   +0.021   -0.004 (-0.100 to +0.087)   0.55
+  both                                                  43   +0.081   +0.012   +0.069 (-0.013 to +0.151)   0.01
+
+whales that leave the surface, 6 to 12 minutes later
+  the chosen call is a deep one, without its own line   15   +0.400   +0.118   +0.282 (+0.046 to +0.528)   0.0097
+  another call is a deep one, without its own line      28   +0.107   +0.102   +0.005 (-0.090 to +0.118)   0.57
+  both                                                  43   +0.209   +0.108   +0.102 (-0.009 to +0.223)   0.039

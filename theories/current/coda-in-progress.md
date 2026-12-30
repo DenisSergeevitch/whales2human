@@ -18,6 +18,8 @@ Waiting longer itself gives another whale more chances to start. To avoid reward
 
 [Of 3,933 rows](../../experiments/coda-in-progress/results/funnel.tsv), 3,071 are on the chosen instruments. Of 1,183 wearer starts, 107 qualify, 102 have controls. The 102 span ten dates and nine groups that join nearby dates. Subtract the control mean per case, average within group, then average the groups equally.
 
+[Before rematching after a label change](../../experiments/coda-in-progress/evidence.md#what-to-keep-before-rematching), keep a way to reconstruct rejected candidates. In two cases the control list grew without changing the score.
+
 | Test on these labels | Observations | With entry | Comparison | Difference |
 | --- | ---: | ---: | ---: | ---: |
 | [Main waiting score](../../experiments/coda-in-progress/results/pending.tsv) | 102 | 44.34 ms | 44.86 ms | −0.52 ms |
@@ -29,7 +31,15 @@ The main 95% Student interval across groups is **−5.02 to +3.99 ms**. The exac
 
 **The May difference deserves a check on new data.** All matches were on 20 May. Two long second intervals among short and long alternatives account for most of it. Removing those two leaves +8.26 ms. Taking the closest earlier opening interval among the original controls leaves nine sets and +4.64 ms. Selecting up to five controls anew from earlier rows gives +45.27 ms in ten sets. Closely similar long sequences already existed. In the two cases B's first click could be early enough to matter, but B's second came too late to choose between the proposed short and long beats. One case has a clipped third click. Neither has a second tag verifying the critical assignment. [May evidence and alternatives](../../experiments/coda-in-progress/evidence.md#why-may-looks-different)
 
+A [click-assignment audit](../../experiments/may-pending-wait-source-allocation/README.md) kept the 12 May matches fixed and allowed the cue and continuation to trade trains or share one. Under its waveform screen, the original credits still support +11.55 to +24.83 ms. Omitting the most influential sheet leaves +0.51 to +15.00 ms. The dominant cue changes preference under another filter. Independently assigned arrivals remain necessary.
+
+**What if faster and slower changes cancel?** In the [#3506 sample](../../experiments/foreign-click/README.md), we compared the first full gap after another annotated series began with the last full gap before it. Across those positions, the change in absolute timing error beyond similar non-overlapping calls was +3.35 log points on tags but +0.08 at birth. Setting aside the closest match and pretending a second call began there gave +2.472 versus +2.997 for actual entries on tags. The difference reversed with equal weight per case. This retrospective comparison does not isolate an effect of entry. [Methods and counterexample](../../experiments/remote-flanks/README.md) · [#4605](https://github.com/DenisSergeevitch/whales2human/pull/4605).
+
 **The gap after that one** does not clearly change either: +0.7% on 78 tag cases (−2.9 to +5.3) and +1.2% on 291 of the 2023 birth recording (−0.6 to +3.0). The tag cases overlap with those above. Two stronger effects fell once codas in company were compared with codas in company, and calls with calls of the same minutes. [Follow-up by @ERuban](../../experiments/foreign-click/README.md) · [#3506](https://github.com/DenisSergeevitch/whales2human/pull/3506).
+
+**Does the row continue past click five?** A [comparison by @ERuban](../failed/fifth-window.md) found both signs possible with the same number of matched openings. In one birth encounter, counting new starts through the end instead of through five reversed the raw comparison. Of 37 rows reclassified, 23 already had their sixth mark before the new start. [#4597](https://github.com/DenisSergeevitch/whales2human/pull/4597).
+
+**Could a short third click have gone unmarked?** In [the two long May waits](../../experiments/early-slot/README.md) the strongest 1 ms window in either early slot was below all 42 marked short thirds on 20 May, relative to each opening. No 23 May control qualified. A faint click remains possible. Check simultaneous calibrated views at new encounters. @vivogf · [#4940](https://github.com/DenisSergeevitch/whales2human/pull/4940).
 
 ## Can we tell whether C listened to something new?
 
@@ -71,6 +81,14 @@ Assume that a click planned less than r ms after cue arrival cannot change, whil
 At r = 100 ms there are 41 listed continuations definitely late enough for an effect, and just one absent next mark. In a model with no created clicks, no resumption and correct assignment, **at most 1 of 42** actionable planned waits could therefore have been completely suppressed in this matched sample. That is a ceiling, not an estimate. The one ending closely resembles a previous four-click call. Four lost stopped cases would already let the ceiling reach 10%.
 
 **The biggest limitation is what never became a coda row.** Of the 41 clear continuations, 38 follow just two clicks. An interruption could erase such a case from the list. After three or four clicks the corresponding ceiling is 1 of 4. Across all eligible cases after three or more clicks including ordinary endings, it is 36 of 40. [Calculations and assumptions](../../experiments/coda-in-progress/capacity-plan.md) · [Counts and missingness](../../experiments/coda-in-progress/results/capacity_errors.tsv) · [Interruption simulations](../../experiments/coda-in-progress/replay-plan.md)
+
+## Did the only apparent stop differ from an ordinary ending?
+
+**Not once we also matched recent movement and activity.** On 12 April 2016, another role began 124.881 ms after the fourth click in C3100. That was the last mark in the row. At the same wait in two similar calls, C3096 continued and C3099 ended. Only C3099 also matched recent movement and activity. [The earlier forecast audit](../failed/pending-stop.md) found too few earlier calls for a warning by that rule.
+
+**Correction, 28 December 2026.** C3099 began 4.2016 seconds earlier. The [original comparison](../../experiments/coda-in-progress/results/familiar.tsv#L518-L519) gives **46.5383 ms** for the largest difference between corresponding gaps. The text had reported 4.20 ms. The second gaps alone differ by 46.54 ms after rounding. Neither the waiting score nor the 1 in 4 upper bound uses that descriptive number. The bound assumes correct assignment of the clicks. None of its four cases has both trains linked to another tag in the [pair list](../../tools/coda-pairs.md).
+
+@ormeilu with OpenAI Codex · [#4338](https://github.com/DenisSergeevitch/whales2human/pull/4338) · [Matched comparisons, timing checks and replay](../../experiments/stop-witness/README.md)
 
 ## What would settle more?
 

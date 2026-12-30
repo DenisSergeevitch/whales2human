@@ -1,0 +1,5 @@
+30 rehearsals in recordings without a call. Calls out of silence, and hunts that would begin after them by chance, on average:
+  all         as it is: 126.4, 0.56 | at most 0 slow clicks before: 116.9, 0.12 | at most 3 slow clicks before: 123.4, 0.25 | at most 10 slow clicks before: 125.8, 0.44 | none, and hunts of 18 dB or more: 116.9, 0.05
+  BLE2018-384 as it is:  62.7, 0.32 | at most 0 slow clicks before:  58.8, 0.09 | at most 3 slow clicks before:  61.6, 0.16 | at most 10 slow clicks before:  62.5, 0.27 | none, and hunts of 18 dB or more:  58.8, 0.02
+  BLE2018-508 as it is:  28.7, 0.12 | at most 0 slow clicks before:  25.5, 0.01 | at most 3 slow clicks before:  27.6, 0.03 | at most 10 slow clicks before:  28.4, 0.07 | none, and hunts of 18 dB or more:  25.5, 0.00
+  BLE2019-705 as it is:  35.0, 0.13 | at most 0 slow clicks before:  32.6, 0.02 | at most 3 slow clicks before:  34.2, 0.06 | at most 10 slow clicks before:  34.9, 0.09 | none, and hunts of 18 dB or more:  32.6, 0.02

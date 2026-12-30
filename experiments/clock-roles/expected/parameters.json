@@ -1,0 +1,478 @@
+{
+  "fast_affine": {
+    "all_R": [
+      10,
+      12
+    ],
+    "all_R-S": [
+      18,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "fast_free": {
+    "all_R": [
+      4,
+      14
+    ],
+    "all_R-S": [
+      6,
+      26
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      false,
+      false
+    ],
+    "all_difference_in_differences": [
+      10,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      false,
+      false
+    ],
+    "retained": [
+      21,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "joint_affine": {
+    "all_R": [
+      8,
+      12
+    ],
+    "all_R-S": [
+      14,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "joint_free": {
+    "all_R": [
+      -2,
+      16
+    ],
+    "all_R-S": [
+      -6,
+      30
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      -6,
+      42
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      17,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "motion5_affine": {
+    "all_R": [
+      10,
+      12
+    ],
+    "all_R-S": [
+      18,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "motion5_free": {
+    "all_R": [
+      4,
+      14
+    ],
+    "all_R-S": [
+      6,
+      26
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      false,
+      true
+    ],
+    "all_difference_in_differences": [
+      10,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      21,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "rate100_affine": {
+    "all_R": [
+      10,
+      12
+    ],
+    "all_R-S": [
+      18,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "rate100_free": {
+    "all_R": [
+      -2,
+      16
+    ],
+    "all_R-S": [
+      -6,
+      30
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      -2,
+      42
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      18,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "slack60_affine": {
+    "all_R": [
+      8,
+      12
+    ],
+    "all_R-S": [
+      14,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "slack60_free": {
+    "all_R": [
+      4,
+      16
+    ],
+    "all_R-S": [
+      6,
+      30
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      10,
+      42
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      21,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "slow_affine": {
+    "all_R": [
+      10,
+      12
+    ],
+    "all_R-S": [
+      18,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "slow_free": {
+    "all_R": [
+      4,
+      14
+    ],
+    "all_R-S": [
+      6,
+      26
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      10,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      21,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "variable_affine": {
+    "all_R": [
+      10,
+      12
+    ],
+    "all_R-S": [
+      18,
+      22
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      26,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      24,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  },
+  "variable_free": {
+    "all_R": [
+      4,
+      14
+    ],
+    "all_R-S": [
+      6,
+      26
+    ],
+    "all_R-S_tracks": [
+      true,
+      true
+    ],
+    "all_R_tracks": [
+      true,
+      true
+    ],
+    "all_difference_in_differences": [
+      10,
+      38
+    ],
+    "all_difference_in_differences_tracks": [
+      true,
+      true
+    ],
+    "retained": [
+      21,
+      26
+    ],
+    "retained_tracks": [
+      true,
+      true
+    ]
+  }
+}

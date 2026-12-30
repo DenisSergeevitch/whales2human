@@ -37,6 +37,10 @@ All 13 pairs tied on the binary measure. The group-balanced difference was zero 
 
 The 12 dates and all alternate views are reused. Pressure is from the wearer. An outside label leaves source identity, echo assignment, arrival at the animal and the actual addressee uncertain. A shifted comparison preserves the nominal excursion and local history. The absence of a listed mark cannot establish acoustic silence. Shared activity remains a plausible explanation for any association. Seek independently assigned calls with direct arrival times and continuous attached pressure in multiple comparable descending excursions. Check that earlier comparison windows and placebo windows can be found before scoring.
 
+## Pressure-window audit
+
+A synthetic follow-up found that 403 of 576 idealized two-second interruptions were missed and 50 of 72 paths with renewed slowing were scored as recoveries. This qualifies the use of the fixed slopes as a general pause-and-recovery measure. The field sample still has too few comparisons to decide whether these events concentrate after a coda. [Methods and exact checks](../../experiments/recheck-descent-pause-phase/README.md) · [#4629](https://github.com/DenisSergeevitch/whales2human/pull/4629)
+
 ## Replay
 
 Use Python 3.11 or later with NumPy and SciPy. The [implementation note](../../experiments/recheck-descent-pause-resumption/implementation.md) records the pre-score clarifications. Both commands verify the S19A digest and 12 S06 digests. The independent check uses literal time cutoffs and scalar least squares to reconstruct the pair identifiers, event flags and group contrasts. It agreed at all three offsets. The optional detail output lists exclusion reasons and every pair, including ties. Keep it local.

@@ -1,0 +1,16 @@
+H22, 2016-02-24 to 2016-03-18: 96 pieces on 24 days, with short sounds 96%; 435 pieces on 108 other days, 84%; ratio 1.14 (1.05 to 1.21): short sounds go on
+     background against the 31 days on either side, dB: 1-5 kHz +1.3, 5-10 kHz -1.6, 10-20 kHz -0.5, 20-40 kHz +0.0, 40-80 kHz -0.1 | spread from day to day (10 to 90%), in the stretch and beside: 1-5 10.6 and 7.1, 5-10 12.1 and 5.5, 10-20 8.6 and 3.0, 20-40 4.2 and 1.9, 40-80 3.6 and 1.1
+H13, 2012-06-28 to 2012-07-17: 80 pieces on 20 days, with short sounds 41%; 136 pieces on 33 other days, 42%; ratio 0.98 (0.69 to 1.33): short sounds go on
+     background against the 31 days on either side, dB: 1-5 kHz +1.7, 5-10 kHz +0.1, 10-20 kHz +0.0, 20-40 kHz +0.3, 40-80 kHz +0.1 | spread from day to day (10 to 90%), in the stretch and beside: 1-5 3.7 and 5.1, 5-10 1.0 and 1.3, 10-20 1.4 and 1.7, 20-40 1.6 and 1.9, 40-80 1.5 and 1.9
+H14, 2012-11-29 to 2012-12-20: 88 pieces on 22 days, with short sounds 40%; 322 pieces on 80 other days, 33%; ratio 1.20 (0.81 to 1.66): short sounds go on
+     background against the 31 days on either side, dB: 1-5 kHz +0.8, 5-10 kHz +0.2, 10-20 kHz -0.0, 20-40 kHz +0.0, 40-80 kHz +0.2 | spread from day to day (10 to 90%), in the stretch and beside: 1-5 3.1 and 4.0, 5-10 1.5 and 1.1, 10-20 1.6 and 1.3, 20-40 1.5 and 0.9, 40-80 1.9 and 1.1
+H28, 2018-10-04 to 2018-11-18: 184 pieces on 46 days, with short sounds 24%; 565 pieces on 140 other days, 42%; ratio 0.58 (0.42 to 0.75): cannot tell
+     background against the 31 days on either side, dB: 1-5 kHz -2.8, 5-10 kHz -2.3, 10-20 kHz -1.0, 20-40 kHz -0.3, 40-80 kHz -0.3 | spread from day to day (10 to 90%), in the stretch and beside: 1-5 7.3 and 10.7, 5-10 7.5 and 8.1, 10-20 4.1 and 6.6, 20-40 1.8 and 3.3, 40-80 1.0 and 1.5
+A05, 2016-08-07 to 2016-08-20: 56 pieces on 14 days, with short sounds 66%; 415 pieces on 104 other days, 63%; ratio 1.04 (0.84 to 1.26): short sounds go on
+     background against the 31 days on either side, dB: 1-5 kHz +1.3, 5-10 kHz +0.9, 10-20 kHz +0.3, 20-40 kHz -0.2, 40-80 kHz -0.1 | spread from day to day (10 to 90%), in the stretch and beside: 1-5 6.5 and 8.7, 5-10 6.2 and 8.2, 10-20 4.2 and 5.6, 20-40 1.3 and 2.1, 40-80 0.5 and 0.8
+CONTROL FAILS: we withhold what we would say of the others
+windows of 14 days in H27 and H29, where nothing is missing: 42, ratio 0.72 to 1.37
+windows of 20 days in H27 and H29, where nothing is missing: 40, ratio 0.73 to 1.33
+windows of 22 days in H27 and H29, where nothing is missing: 39, ratio 0.74 to 1.34
+windows of 24 days in H27 and H29, where nothing is missing: 39, ratio 0.70 to 1.35
+windows of 46 days in H27 and H29, where nothing is missing: 32, ratio 0.78 to 1.22

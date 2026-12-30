@@ -1,0 +1,13 @@
+caps in percent, each column tests 28 bad / none at 218 / 322
+cap frozen scaled ordinary optimized
+0 YY YY NY YY
+1 YY YY NY YY
+5 YY YY NY YY
+10 NY NY NN YY
+25 NN NY NN NY
+50 NN NN NN NN
+100 NN NN NN NN
+218 threshold: passing and failing caps in units of 0.001 percentage points
+frozen 7897 7898
+scaled 9487 9488
+optimized 16395 16396

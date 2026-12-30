@@ -1,0 +1,23 @@
+    # Frozen Plan: Opening vs. median click interval ln(ICI_first / ICI_med) in S299R regular click trains
+
+    - **Dataset (reused):** `S299R` (`s299r_supplement.csv` / `Supplement_data.csv` from Isojunno et al. 2021, *Marine Mammal Science*, SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`, 9,391 click-train rows across 15 tagged male sperm whales off Norway).
+    - **Earlier looks on `S299R`:** T-299, T-3519, T-3521, T-3526, T-3529, T-3621, T-3623, T-3624, T-3632, T-3634, T-4062–T-4076. Because `S299R` has been examined repeatedly in this repository, any positive result is strictly **exploratory on reused data** (not a confirmation) and requires independent encounters to confirm.
+    - **Stage & scope:** Stage 3 (individual foraging click-train kinematics/acoustics); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within baseline (`ExposureType == 'BP'`) regular click (`RC`) trains in reused `S299R`, does `ln(ICI_first / ICI_med)` differ systematically from zero across tagged individuals (`ind`)?
+    - **Closest prior result & distinction:** Closest prior results are `T-4062`–`T-4076` (kinematics, ODBA, pitch, click level vs. depth on `S299R`). Here we test a distinct within-whale relationship on the same 15 `S299R` whales, explicitly naming shared deployments and requiring all four guards to hold.
+    - **Strongest competing explanation:** Train-start segmentation rule (first interval after a pause or buzz reflecting pause recovery or dive-phase onset rather than a stable train-internal pace ramp).
+    - **Unit of comparison & inclusion rule:** Tagged whale (`ind`, 15 individuals); a whale qualifies if it has `>= 6` qualifying `RC` trains.
+    - **Statistic:** Per-whale mean of `ln(ICI_first / ICI_med)` across qualifying `RC` trains.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Baseline `RC` trains (`ExposureType == 'BP'`, finite positive `ICI_first`, `ICI_med`; `>= 6` trains/whale).
+- **`G1`**: Include all exposure types (`RC` trains regardless of `ExposureType`; `>= 6` trains/whale).
+- **`G2`**: Restricted to baseline `RC` trains in foraging state `state == '3'` (`>= 6` trains/whale).
+- **`G3`**: Restricted to baseline deep `RC` trains with `depth_first >= 200` m (`>= 6` trains/whale).
+- **`G4`**: Restricted to baseline `RC` trains with `ClickN >= 20` (`>= 6` trains/whale).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying whales lexicographically by `ind`; compute per-whale statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` independent random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% confidence interval: `N_BOOT = 5000` percentile bootstrap draws with replacement over the `U` whales (`[2.5, 97.5]` percentiles).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612321` and `idx = 0, 1, 2, 3, 4` for `P1, G1, G2, G3, G4` respectively.
+      - Abstain / fail rule: if any of `P1, G1, G2, G3, G4` has `U < 6` qualifying whales, `p_val >= 0.01`, or opposite sign to `P1`, the hypothesis fails (`NOT_SUPPORTED`). If all five pass (`U >= 6`, `p_val < 0.01`, same sign), record as `EXPLORATORY_SIGNAL` (exploratory descriptive pattern on reused `S299R` data).

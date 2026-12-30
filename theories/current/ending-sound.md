@@ -53,6 +53,7 @@ A place counts as a click of the caller if its likeness is 0.80 or more and it i
 - **More than half a second.** The clips end there.
 - **Clicks next to a mark.** We skip the 12 ms around each mark, where a click's own later pulses are.
 - **A voice for each whale.** The limit separates the whales in these 16 clips and not in general. In clip 1399 of the same day the clicks of another whale, from almost the same side, reach 0.85. Other recordings need limits of their own.
+- **Clicks that two rows mark.** Now and then a row of another whale marks the same click. Then the pattern may be the other whale's click, and the program finds that whale's clicks, too. @vivogf [showed this](https://github.com/DenisSergeevitch/whales2human/pull/2698#issuecomment-8181183293) in clips 1315 and 1278. None of the 326 marked clicks of our 20 calls is shared in this way, so nothing changes here. The program now names such clicks. Without one a find can still be another whale's, as @YevgeniyMovsesov [counted](https://github.com/DenisSergeevitch/whales2human/pull/4913#pullrequestreview-6544584011) in the clips of that day.
 - **An independent sign for the caller.** The people who marked the calls had the direction of each click before them ([Sharma and colleagues 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11076547/), Methods), and our likeness contains it. So it is partly built in that the marked clicks agree. For the two unmarked ones it is not.
 
 ## How it was checked
@@ -82,4 +83,4 @@ The offsets repeat the same waveforms. The slots are annotations from one encoun
 
 ## Credit
 
-The questions are from T03, from #1941 by @aklto and from #348 by @Anarh2404. [#619](post-ending-audio.md) by @sgordeychuk had searched the half second after 18 endings, 12 of them among these, and found no further click of the caller, two endings short of a verdict. The join of clips to rows is from [#748](caller-audio.md) by @egbred. Sound: Paradise and colleagues with the Dominica Sperm Whale Project, S07, CC BY 4.0. Marks: Sharma, Gero and colleagues, S01.
+The questions are from T03, from #1941 by @aklto and from #348 by @Anarh2404. [#619](post-ending-audio.md) by @sgordeychuk had searched the half second after 18 endings, 12 of them among these, and found no further click of the caller, two endings short of a verdict. The join of clips to rows is from [#748](caller-audio.md) by @egbred. @vivogf found that a click which two rows mark can mislead the program. Sound: Paradise and colleagues with the Dominica Sperm Whale Project, S07, CC BY 4.0. Marks: Sharma, Gero and colleagues, S01.

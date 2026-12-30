@@ -1,0 +1,27 @@
+tags 22 non-wearer ends 2319
+turns sharply
+only after  1.79 (0.77 to 4.17), 33 seen, 21.3 expected, 14 dates drop 1.550..2.466
+only before  5.06 (2.41 to 10.61), 51 seen, 17.0 expected, 13 dates drop 4.567..6.698
+ten  4.22 (1.85 to 9.58), 29 seen, 10.6 expected, 13 dates drop 3.594..5.576
+full  4.17 (1.67 to 10.40), 27 seen, 9.9 expected, 13 dates drop 3.490..5.694
+  events 2014-04-16=0 2014-04-24=0 2014-04-29=3 2015-03-02=6 2015-03-19=4 2015-03-26=1 2015-03-31=3 2015-04-01=4 2015-04-07=0 2015-04-10=2 2016-04-12=2 2016-05-12=1 2016-05-13=1
+onset  3.96 (1.61 to 9.70), 27 seen, 10.2 expected, 13 dates drop 3.322..5.368
+  extra seconds 82
+  previously matched 81
+  extra marks 0
+  previously matched marks 0
+swims harder
+only after  2.06 (1.29 to 3.27), 29 seen, 15.9 expected, 14 dates drop 1.761..2.279
+only before  3.59 (1.90 to 6.75), 24 seen, 8.1 expected, 12 dates drop 2.802..4.124
+ten  3.01 (1.22 to 7.42), 13 seen, 5.0 expected, 11 dates drop 2.163..3.602
+full  2.14 (0.86 to 4.60), 8 seen, 4.1 expected, 9 dates drop 1.632..2.559
+  events 2014-04-24=1 2014-04-29=0 2015-03-02=2 2015-03-19=0 2015-03-26=0 2015-03-31=3 2015-04-01=2 2015-04-10=0 2016-04-12=0
+onset  3.02 (1.19 to 7.66), 11 seen, 4.3 expected, 9 dates drop 2.214..3.697
+  added 2015-03-02 first and last lag 29.754 30.802 matched before False
+  added 2015-03-31 first and last lag 29.535 31.089 matched before True
+  added 2016-04-12 first and last lag 29.303 30.172 matched before False
+  extra seconds 79
+  previously matched 76
+  extra marks 3
+  previously matched marks 1
+  final sample at or after first click 5 of 5

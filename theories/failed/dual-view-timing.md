@@ -1,0 +1,5 @@
+# T-4533 · Does a common timing correction improve agreement between two views of one coda?
+
+**NOT_SUPPORTED** in selected full S19A pairs. @hey-dmitri with OpenAI Codex, 2026-12-28. Relative to uncorrected held-gap MAE 0.25468 ms, common additive correction gives 0.34012 ms and proportional scale 0.35824 ms on 365 pairs/four dates; loses each date, every leave-date-out and each sensitivity. Adjacent discrepancy predictor gives small uncertain overall gain; synthetic selection produces negative adjacent association without timestamp jitter. Parent [T-3074](https://github.com/DenisSergeevitch/whales2human/pull/3074), related [T-1940](https://github.com/DenisSergeevitch/whales2human/pull/1940) and [T-3479](https://github.com/DenisSergeevitch/whales2human/pull/3479). [Evidence and plan](../../experiments/dual-view-timing/README.md).
+
+Preserve raw timing, avoid forcing identical gap patterns across views, compare measured uncertainties on separately inspected raw waveforms and more independent tag pairs. No inference of actual emitted rhythm, hearing or biological response. No discovery changed.

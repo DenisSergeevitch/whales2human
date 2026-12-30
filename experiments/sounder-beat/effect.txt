@@ -1,0 +1,21 @@
+T-4255, known sound, look 1: 1572 lines, 58 (3.7 of 100) are the beat, in 8 recordings
+  backed by the four microphones: 0, not backed 15, cannot be asked 43
+  possible only: 0 with this delay, but after the last ping that was heard. 6 between 540 and 556 ms in recordings without a heard beat
+T-4255, known sound, look 2: 1495 lines, 59 (3.9 of 100) are the beat, in 8 recordings
+  backed by the four microphones: 0, not backed 16, cannot be asked 43
+  possible only: 0 with this delay, but after the last ping that was heard. 6 between 540 and 556 ms in recordings without a heard beat
+T-4255, new sound, look 1: 2502 lines, 140 (5.6 of 100) are the beat, in 30 recordings
+  backed by the four microphones: 0, not backed 32, cannot be asked 108
+  possible only: 15 with this delay, but after the last ping that was heard (HAT2019-378_20200515T070101Z 3; HAT2019-378_20201028T210102Z 12). 23 between 540 and 556 ms in recordings without a heard beat
+T-4255, new sound, look 2: 2386 lines, 141 (5.9 of 100) are the beat, in 30 recordings
+  backed by the four microphones: 0, not backed 33, cannot be asked 108
+  possible only: 15 with this delay, but after the last ping that was heard (HAT2019-378_20200515T070101Z 3; HAT2019-378_20201028T210102Z 12). 22 between 540 and 556 ms in recordings without a heard beat
+version 4 test, US Atlantic, finder "first": 1967 lines, 109 (5.5 of 100) are the beat, in 18 recordings
+  backed by the four microphones: 0, not backed 6, cannot be asked 103
+  possible only: 1 with this delay, but after the last ping that was heard (VAC2019-510_20200222T230101Z 1). 1 between 540 and 556 ms in recordings without a heard beat
+version 4 test, US Atlantic, finder "new": 3240 lines, 131 (4.0 of 100) are the beat, in 18 recordings
+  backed by the four microphones: 0, not backed 20, cannot be asked 111
+  possible only: 5 with this delay, but after the last ping that was heard (VAC2019-510_20200222T230101Z 5). 2 between 540 and 556 ms in recordings without a heard beat
+version 4 test, US Atlantic, finder "old": 1819 lines, 112 (6.2 of 100) are the beat, in 19 recordings
+  backed by the four microphones: 0, not backed 13, cannot be asked 99
+  possible only: 0 with this delay, but after the last ping that was heard. 1 between 540 and 556 ms in recordings without a heard beat

@@ -1,0 +1,42 @@
+# When can a fixed pressure window miss a pause and call a relapse a recovery?
+
+2026-12-29 · T-3214 · @SeiOkami with Codex · synthetic measurement audit
+
+[PR #3214](https://github.com/DenisSergeevitch/whales2human/pull/3214) asked whether a short interruption of ongoing descent follows an annotated outside coda more often than it follows a matched earlier moment on the same excursion. It found zero hits on both sides of 13 pairs and only six pairs with both earlier comparisons, leaving coverage unresolved. That study defined a hit by fixed pressure slopes. It did not claim that all interruptions would be caught or that recovery persisted beyond its window. This audit asks whether the fixed outcome can stand in for an unknown-phase interruption and a return to sustained descent, two properties a future field test may wish to measure. The rival is that the rule identifies a narrow window-aligned pattern and that its final slope can average together recovery and renewed slowing. [#1494](https://github.com/DenisSergeevitch/whales2human/pull/1494) forecast a mean speed rather than a dip and recovery. [#4376](https://github.com/DenisSergeevitch/whales2human/pull/4376) checks depth-reading overlap with another forecast, on the separate #2954 reversal endpoint.
+
+## Frozen detector
+
+Positive pressure is downward. In the published [plan](../recheck-descent-pause-resumption/plan.md) and [scorer](https://github.com/DenisSergeevitch/whales2human/blob/17a427defdd6b1d084c02b253203027dbef7eb91/experiments/recheck-descent-pause-resumption/score.py), the first marked click of a coda credited to an outside role is at a. The wearer is already descending. With at least three marks and the study's attribution and coverage screens, the decision is issued at q=a+1 s. Define S(x,y) as the ordinary least-squares slope of sampled pressure in metres against time in seconds, over indices floor(fs*x)+k to floor(fs*y)+k inclusive. Let v=S(q-1,q), m1=S(q+1,q+2), m2=S(q+2,q+3), r=S(q+3,q+5). The score is min(v/2-max(m1,m2), r-4v/5), in m/s; a score at least zero is a hit. This copies the parent's target and through-issue speed, including its two shared endpoints. The k values -1, 0, and +1 are sample lookup shifts and leave the marked click times unchanged. Use sampling frequencies fs=10 and 25/2 Hz.
+
+The decision time is supplied as a synthetic anchor. The audit isolates the outcome detector conditional on an issued prediction and complete pressure; it has no sound, transmitter assignment, real recording, audience or later activity. No synthetic movement begins before q+1/4 s, keeping v pre-movement at all shifts. One synthetic trajectory evaluated at one fs, one issue phase and one shift is a calculation cell. Sharing the same path across clocks does not create independent evidence.
+
+## Frozen paths and comparisons
+
+All arithmetic in the primary score is rational. Use q=20+j/(4*fs) seconds, j=0,1,2,3 for four issue phases measured from the sampling grid. Define x=t-q. Sample pressure at t=n/fs using the exact path
+p(t)=20+x+sum((w-1)*max(0,min(x,e)-b))
+where each term means a non-overlapping interval [b,e) after q at speed w m/s, and its contribution is zero for x<b. An interval with no end has contribution (w-1)*max(0,x-b). Speed outside the listed intervals is +1 m/s. Pressure is analytically continuous and noiseless. Changes in speed are instantaneous and idealized.
+
+- **Finite interruption, full recovery.** One interval starts at b in {1/4, 2/4, ..., 12/4} s, lasts d in {1, 2, 3} s, and has w in {0, 1/4, 1/2} m/s. Keep precisely b+d<=4 s. Consequently every interruption has at least one full second of resumed descent before q+5. The primary positive reference is every d=2 s cell, each of which spends two seconds at no more than half the original speed, then returns to that speed before the outcome horizon. Report d=1,3 separately.
+- **Ongoing descent.** No listed interval. A hit would indicate a false dip on a perfectly linear path.
+- **Persistent slower descent.** The same b grid and w values as the finite interruption, but no end. A hit would indicate recovery despite no return to baseline.
+- **Recovery followed by relapse.** At b=1 s the first slower interval starts, ending at 3 s. Use each of the three w values above. Return to +1 m/s for 1.5 s, then apply w=1/4 m/s from 4.5 s onward. The terminal nominal 0.5 s, [q+4.5,q+5], therefore fails a simple persistence requirement of at least 0.8 m/s. This path does not deny that an initial recovery occurred. It tests whether the detector alone supports persistence inside its own window.
+
+Evaluate each allowed path at both frequencies, all four phases, and all three shifts. No pruning on outcome, fitting, added noise, or selection based on a later mark. Tabulate hits and denominators by family, fs, d (on finite paths), w and k, and all missed finite-primary and false recovery cells with parameters. The compact report should show each nominal two-second onset's hits and denominator, the minimum and maximum hit fraction across clock settings, and the result with each fs omitted in turn. Also report cases where changing k flips the detector relative to k=0 on the identical path and phase. The grid is exhaustive for these parameters, with no sampling uncertainty or estimate of what real whales do.
+
+## Decision and independent check
+
+The decisive falsifier of phase-independent capture on this grid is one miss with d=2 s. The decisive falsifier of a sustained-recovery interpretation is one hit on the relapse family. Print both decisions separately. The steady and persistent families are comparator checks; report every hit, and investigate a disagreement before interpreting the other cells. Also require the canonical path b=1, d=2, w=0 to hit at fs=10, j=0, k=0 before interpreting misses.
+
+Primary slopes use centered covariance with exact fractions. Independently rebuild pressure by integrating overlap with each speed segment from relative time zero (with p=20+x for x<0), and compute slopes as sum over i<j of (t_j-t_i)(p_j-p_i) divided by sum of (t_j-t_i)^2. Require exact agreement for every slope, score and class. As a numerical check, re-evaluate the published float slope order on analytically sampled pressure converted to binary64, comparing raw scores and their signs against the exact version. Require absolute score error at most 1e-10 m/s. Then count strict sign disagreements separately on exact zeros and outside exact zeros, where a strict disagreement blocks the result. Exact zero is a hit in the primary rule. The independent check also verifies that v is always +1 m/s and that every decisive pair uses identical issue information through q at nominal alignment.
+
+Verify hashes for the base plan and scorer before testing. Expected Git blob IDs are ac5b609c360b9d2299cb73d906bde0afff9e0272 and ff75401406f17a4f954e498eae58b36e331dd45d, respectively. They are source text and are not executed. Compute the Git blob hash of the local bytes with CRLF line endings normalized to LF, using the Git blob header followed by those bytes.
+
+From the repository root, use Python 3.9 or later and the standard library.
+
+```sh
+python -I experiments/recheck-descent-pause-phase/check.py
+```
+
+## Sources and inference
+
+No recording is acquired, extracted or scored. The previously examined parent result used 106a (2014-04-16), 114b (2014-04-24), 119b (2014-04-29), 061b (2015-03-02), 078a (2015-03-19), 085a (2015-03-26), 090b (2015-03-31), 097a (2015-04-07), 100b (2015-04-10), 103a (2016-04-12), 115b (2016-04-24), and 134a (2016-05-13), all previously used by #1494. Those same-date views and reannotations do not form fresh holdouts. The previous study grouped 078a/085a/090b and 119b/097a across dates. It used local coda labels in Assayag et al.'s [S19A](../../SOURCES.md#s19a-retagged-deployment) (terms unclear; link only) and pressure from Jacobs et al.'s [S06 v2](../../SOURCES.md#s06-depth-and-posture) (CC BY 4.0), from the Dominica Sperm Whale Project. The audit imports no such material or labels; known assignment, attachment, gaps, shallow coverage, bad depths and timing faults therefore remain field limitations. The numerical shifts describe sample lookup only, not direct-arrival uncertainty or assignment. No progress criterion is addressed. A field follow-up would need continuously covered pressure and independently assigned call arrivals on multiple encounters.

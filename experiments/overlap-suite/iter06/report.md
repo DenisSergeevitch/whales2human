@@ -119,7 +119,7 @@ Transfer is mildly positive on primary later tags (heavily aided by `N = 4` on `
 | 1b. Alternate later tags (`LATER_ALT`) | 85 (25) | 0.126428 | 0.127188 | -0.000760 | — | Frozen primary dev model fails on alternate later tags |
 | 2. Whale-frame `Aw` | 427 (121) | 0.106124 | 0.109141 | -0.003017 | -0.07980 | `p_rot = 0.9341`, later `+0.001175` |
 | 3. Low-effort/gliding (`ODBA_pre <= 0.0891 g`) | 214 (73) | 0.101528 | 0.097272 | +0.004256 | -0.11184 | Positive gain, still `< 0.005`, opposite primary direction |
-| 4. IPI-verified distinct (`|dIPI| >= 0.15 ms`) | 363 (57) | 0.095685 | 0.099112 | -0.003427 | +0.00027 | **Negative `beta_cue` collapses completely to zero** |
+| 4. IPI-verified distinct (`\|dIPI\| >= 0.15 ms`) | 363 (57) | 0.095685 | 0.099112 | -0.003427 | +0.00027 | **Negative `beta_cue` collapses completely to zero** |
 | 5. Unspaced dev anchors | 686 (217) | 0.123802 | 0.126892 | -0.003090 | -0.11687 | Remains negative |
 | 6a. Ridge `lambda = 1.0` | 427 (121) | 0.109459 | 0.112403 | -0.002944 | -0.08879 | Stable negative gain |
 | 6b. Ridge `lambda = 50.0` | 427 (121) | 0.110418 | 0.112311 | -0.001892 | -0.08663 | Stable negative gain |

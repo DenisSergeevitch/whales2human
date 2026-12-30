@@ -1,0 +1,31 @@
+2023 recordings 3030 blanks 245 rows/hour {3: 1010} bouts 332 bout files 275 bouts/call hour {1: 164, 2: 45, 3: 14, 4: 4, 8: 1, 5: 1, 7: 1}
+2024 recordings 2695 blanks 493 rows/hour {3: 897, 4: 1} bouts 298 bout files 254 bouts/call hour {1: 136, 2: 37, 4: 7, 5: 3, 3: 15}
+2023 230 calls 29 weeks -2.6884% missing before/after/both 200 209 81
+2024 198 calls 27 weeks -3.0019% missing before/after/both 211 216 88
+hours represented/missing 738 1005 missing across call weeks 1
+largest week starts 2023-08-03 calls 30
+assignment          B    A   point      95% percent    rule    95% raw       drop largest %
+zero             3193 3105  -2.7945 [-13.2044, +8.5107] in  [-0.10699,+0.06571]  -4.4840
+all k=1          3623 3541  -2.2892 [-10.7614, +7.0174] in  [-0.10066,+0.06254]  -3.8145
+all k=2          4053 3977  -1.8929 [ -9.0403, +5.9975] in  [-0.09585,+0.06089]  -3.2976
+all k=3          4483 4413  -1.5737 [ -7.9412, +5.4320] in  [-0.09260,+0.06098]  -2.8864
+before k=1       3474 3105 -11.2175 [-22.4263, -1.0636] in  [-0.18056,-0.00901] -13.4782
+before k=2       3755 3105 -18.9504 [-31.6290, -8.8218] out [-0.25608,-0.08167] -21.6813
+before k=3       4036 3105 -26.0748 [-40.3956,-15.5960] out [-0.33373,-0.15192] -29.1932
+after k=1        3193 3415  +6.7191 [ -2.4965,+18.6290] in  [-0.02259,+0.14494]  +5.8456
+after k=2        3193 3725 +15.3802 [ +5.9341,+28.3256] out [+0.05874,+0.22765] +15.1817
+after k=3        3193 4035 +23.2983 [+13.0071,+37.8442] out [+0.13710,+0.31338] +23.6612
+aim before k=1   3862 3125 -21.0963 [-33.6037,-11.1550] out [-0.27659,-0.10483] -23.9567
+only before 563h 3848 3105 -21.3721 [-34.0066,-11.3544] out [-0.27846,-0.10643] -24.2482
+aim after k=1    3215 3774 +15.9966 [ +6.5789,+28.4796] out [+0.06434,+0.23194] +15.8447
+only after 573h  3193 3765 +16.4415 [ +7.0330,+29.0778] out [+0.06835,+0.23528] +16.3043
+calls, weeks, missing slots B/A 428 56 687 689
+before floor=0.0000 interval=0.178856 point=0.387745
+before floor=0.3333 interval=0.287248 point=0.484231
+before blocked among both 17 gap 5594 max k=1 4617 minimum hours k=1,2,3 [None, 307, 174]
+after floor=0.0000 interval=0.252150 point=0.483931
+after floor=0.3333 interval=0.365743 point=0.577925
+after blocked among both 21 gap 7002 max k=1 4630 minimum hours k=1,2,3 [None, 414, 247]
+missing files/hours 46 dates 34 train 32 clear/likely 6 ungraded 39
+represented files/hours 37 dates 26 train 33 clear/likely 14 ungraded 23
+represented: train yes/no x eligible yes/no [[21, 12], [2, 2]]

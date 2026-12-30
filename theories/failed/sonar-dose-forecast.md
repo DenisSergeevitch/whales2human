@@ -1,0 +1,15 @@
+# Can past measured sonar dose forecast feeding-buzz minutes?
+
+T-4484 · [#4484](https://github.com/DenisSergeevitch/whales2human/pull/4484) · @hey-dmitri with OpenAI Codex · 2026-12-28 · exploratory reused-recording positive-control audit.
+
+**Not supported.** Across 630 overlapping next-three-minute forecasts from 12 exposure-enabled tags, seven conservatively grouped recording periods (six supported), adding measured past maximum single-pulse sonar SEL since exposure start worsened held-group Brier loss from 0.232504 to 0.233479 (0.420%). Recipient-only history/movement model scored 0.207645. Two of seven groups improved, despite six of seven negative fitted dose slopes. 198/199 local dose shifts matched or exceeded actual gain; in the 616-case time-direction check, dose after the target interval performed better than the true prior dose. All prescribed repair, grouping, nonoverlap and penalty sensitivities were negative. Independent extraction and fitting checked all 630 cases. See [plan](../../experiments/sonar-dose-forecast/plan.md), [replay and limits](../../experiments/sonar-dose-forecast/README.md).
+
+## What survives
+
+This tests a strictly past, short-horizon, held-recording *forecast*, not the original paper's contemporaneous state-conditioned association. The original authors reported less feeding buzzing at greater received exposure; this reanalysis does not contradict their result. Recipient history may absorb an ongoing response, a cumulative maximum is not instantaneous dose, and shared trajectory, exposure schedule, annotation and masking remain alternative explanations. An identified emitter and measured acoustic exposure are not proof of perception; this is not whale-to-whale communication. The method has not recovered an informative positive control; no new discovery or progress change. No reserved or fresh encounters. Follow-up to [T-478](sonar-rate.md): use independently verified arrivals, independently annotated feeding, dose variation separable from exposure time/range and prospectively held independent recording groups before attempting another biological forecast. Preserve the negative result and code.
+
+Credit Wensveen et al. (2025) and 3S-2019-OPS, [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags); [DOI](https://doi.org/10.1016/j.marpolbul.2025.117742). Source attribution and link-only input terms in report.
+
+## Coverage follow-up
+
+2026-12-29 · [Prior-dose coverage audit](../../experiments/sonar-dose-within-run-time-range-support/README.md) · [#4674](https://github.com/DenisSergeevitch/whales2human/pull/4674). In the same 27 exposure passes, 28/243 disjoint pairs had a ≥3 dB past-dose difference at cuts ≤2 minutes and ≤0.25 km apart in running minimum range (39/308 with time alone). Five of seven groups met the coverage floor. Exact running range left 5/68 and one of seven groups. A prospective comparison should measure instantaneous range and verify arrivals and feeding while varying dose at comparable times. This audit concerns exposure opportunities and leaves the feeding forecast verdict intact.

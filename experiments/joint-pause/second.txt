@@ -1,0 +1,24 @@
+RC positive, union spans 1465 1459
+BUZZ positive, union spans 448 448
+RC positive, union spans 1197 1195
+BUZZ positive, union spans 388 388
+paired lists 16 unique raw times 736072 ties 0
+Shift 0
+A any/full/duration 13 0 6.0056
+B any/full/duration 39 0 4.9260
+B outcome any/full/duration 10 0 7.5270
+both uncovered, Y, both full 6 0 0
+BUZZ overlap fast-no/yes (absent present) 43 3 1 47 pairs 39
+Shift -0.25
+A any/full/duration 16 0 5.2408
+B any/full/duration 11 0 1.6302
+B outcome any/full/duration 12 0 9.2174
+both uncovered, Y, both full 22 5 0
+BUZZ overlap fast-no/yes (absent present) 42 4 1 47 pairs 39
+Shift 0.25
+A any/full/duration 13 0 6.9725
+B any/full/duration 39 0 14.4260
+B outcome any/full/duration 7 0 6.2976
+both uncovered, Y, both full 6 0 0
+BUZZ overlap fast-no/yes (absent present) 43 3 1 47 pairs 39
+either list overlaps the common 2.3 seconds 41

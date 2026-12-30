@@ -7,6 +7,8 @@ The model learned a *smaller* turn with sharper acceleration, contrary
 to the prediction. On the separate date, scrambling which opening went
 with which turn often worked just as well.
 
+**One mark for two whales** · note of 29 December 2026 by @egbred with Claude Code, [#5019](https://github.com/DenisSergeevitch/whales2human/pull/5019). The main verdict depends on marks that S19A gives to two whales at once, perhaps for two clicks that came too close together ([list and scenarios](../../experiments/shared-click/README.md)). The gain on the separate date is zero or less, which retires the rule by its plan, in 17 of 20 draws with two clicks a little apart (−0.036° to +0.048°, published +0.031°) and if the coda that starts first keeps the mark.
+
 [W04](../../discoveries/fourth-click.md) asks how long the caller
 continues. Here we ask what happens to the animal carrying the recorder.
 The two tests share some recordings but have different outcomes and

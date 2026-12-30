@@ -9,3 +9,5 @@ On 3,479 Baseline minutes with 445 changes, adding age raised Brier loss from 0.
 The labels were decoded retrospectively and may contain future information. The reused campaigns and nominal sonar regimes cannot establish an online behavioral response. A future test needs forward-only states and measured received exposure on new campaigns.
 
 [Plan](../../experiments/recheck-s23-state-dwell-hazard-baseline-and-sonar-interior/plan.md) · [Analysis and replay](../../experiments/recheck-s23-state-dwell-hazard-baseline-and-sonar-interior/README.md)
+
+[Follow-up #4696](s23-preceding-state-return.md) tested duration of the previous state for a return to it. The registered improvement was unsupported on 1,036 reused transitions.

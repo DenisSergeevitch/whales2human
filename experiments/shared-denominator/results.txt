@@ -1,0 +1,135 @@
+four visible cells 0 0 1 1 1 1 0 minimum 1/6 total 5 separate 0
+signed 1/6 -1/6 1/6 -1/6 -1/6 -1/6
+all patterns cells 1 1 1 1 1 2 2 minimum 1/6 total 9 separate 0
+signed -3/20 -3/20 -1/6 0 -1/6 0
+even parity cells 0 0 1 0 1 1 0 minimum 0 total 4 separate 0
+signed 0 0 0 0 0 0
+complete overlap given a miss cells 0 0 0 0 0 0 3 minimum 1 total 4 separate 1
+signed 1 1 1 1 1 1
+disjoint cells 1 1 0 1 0 0 0 minimum 0 total None separate 0
+source rows 3933 linked rows 906 links 461
+component sizes [(2, 445), (3, 4), (4, 1)] eligible groups 1 triples 3 ending before 078c skip 3
+sigma ms 1/2 pair maxima sum 39 joint 39 least union 18
+pairs slack 0
+tables 1 observed miss on each 1 range 1 1
+least discrepancy cells 3 0 0 0 0 3 12 minimum 1 total 18 separate 1
+signed -1/5 -1/5 -1/5 1 -1/5 1
+Decision: all optimal tables exceed 10 pp
+union slack 0
+tables 1 observed miss on each 1 range 1 1
+least discrepancy cells 3 0 0 0 0 3 12 minimum 1 total 18 separate 1
+signed -1/5 -1/5 -1/5 1 -1/5 1
+pairs slack 1
+tables 2 observed miss on each 2 range 41/60 1
+least discrepancy cells 3 1 0 1 0 2 12 minimum 41/60 total 19 separate 41/60
+signed 1/20 1/20 1/20 41/60 1/20 41/60
+greatest discrepancy cells 3 0 0 0 0 3 12 minimum 1 total 18 separate 1
+signed -1/5 -1/5 -1/5 1 -1/5 1
+omit each, primary objective
+tables 1 observed miss on each 1 range 1 1
+tables 1 observed miss on each 1 range 1 1
+tables 1 observed miss on each 1 range 1 1
+Each omission leaves 2 triples. Withhold.
+Drop the sole date or group: zero triples. Withhold.
+sigma ms 5/2 pair maxima sum 45 joint 45 least union 15
+pairs slack 0
+tables 1 observed miss on each 0 range 1 1
+least discrepancy cells 0 0 0 0 0 0 15 minimum 1 total 16 separate 1
+signed 1 1 1 1 1 1
+Decision: withhold
+union slack 0
+tables 1 observed miss on each 0 range 1 1
+least discrepancy cells 0 0 0 0 0 0 15 minimum 1 total 16 separate 1
+signed 1 1 1 1 1 1
+pairs slack 1
+tables 1 observed miss on each 0 range 1 1
+least discrepancy cells 0 0 0 0 0 0 15 minimum 1 total 16 separate 1
+signed 1 1 1 1 1 1
+omit each, primary objective
+tables 1 observed miss on each 0 range 1 1
+tables 1 observed miss on each 0 range 1 1
+tables 1 observed miss on each 0 range 1 1
+Each omission leaves 2 triples. Withhold.
+Drop the sole date or group: zero triples. Withhold.
+triangles 3
+sigma ms 1/2 separate 39 joint 39 union 18
+slack 0 tables 1 best (Fraction(1, 1), 18)
+slack 1 tables 2 best (Fraction(41, 60), 19)
+sigma ms 5/2 separate 45 joint 45 union 15
+slack 0 tables 1 best (Fraction(1, 1), 16)
+slack 1 tables 1 best (Fraction(1, 1), 16)
+small-table checks 2114
+Hawaii cells 4 8 7 23 0 1 7 minimum 50/99 total 51 separate 143/288
+signed 50/99 -67/198 75/161 -305/644 -201/620 -61/124
+catalogue first 37/1674 N 85 invisible 35
+conditional on B then A 49/120 4/11
+C-only retained, N range and best discrepancy within .10 [(3, (30, 30), Fraction(13, 161))]
+Hawaii cells 4 8 7 21 0 1 7 minimum 136/279 total 49 separate 43/90
+signed 136/279 -179/558 136/299 -275/598 -179/580 -55/116
+catalogue first 7/290 N 79 invisible 31
+conditional on B then A 49/120 4/11
+C-only retained, N range and best discrepancy within .10 [(3, (30, 30), Fraction(13, 161))]
+source rows 3933 linked rows 906 links 461
+component sizes [(2, 445), (3, 4), (4, 1)] eligible groups 1 triples 3 ending before 078c skip 3
+sigma ms 1/2
+Cross-check passed for all 3 trains
+pair floor 0 with timing
+tables 4262 eligible 4262 max score 39
+loss 0 discrepancy 1 cells 3 0 0 0 0 3 12 invisible 0
+loss 1 discrepancy 41/60 cells 3 1 0 1 0 2 12 invisible 0
+loss 2 discrepancy 7/15 cells 3 2 0 2 0 1 12 invisible 0
+loss 3 discrepancy 3/10 cells 3 3 0 3 0 0 12 invisible 0
+loss 6 discrepancy 17/105 cells 3 3 1 3 1 1 10 invisible 0
+loss 9 discrepancy 1/24 cells 2 2 3 2 3 3 7 invisible 1
+loss 12 discrepancy 0 cells 3 3 3 3 3 3 6 invisible 1
+threshold 1/10 first loss 9 discrepancy 1/24 cells 2 2 3 2 3 3 7 N 23 invisible 1
+threshold 0 first loss 12 discrepancy 0 cells 3 3 3 3 3 3 6 N 25 invisible 1
+pair floor 0 counts only
+tables 4848 eligible 4848 max score 39
+threshold 1/10 first loss 3 discrepancy 1/20 cells 0 0 3 0 3 3 9 N 19 invisible 1
+threshold 0 first loss 12 discrepancy 0 cells 0 0 6 0 6 6 3 N 25 invisible 4
+pair floor 3 with timing
+tables 125 eligible 125 max score 39
+loss 0 discrepancy 1 cells 3 0 0 0 0 3 12 invisible 0
+loss 1 discrepancy 41/60 cells 3 1 0 1 0 2 12 invisible 0
+loss 2 discrepancy 7/15 cells 3 2 0 2 0 1 12 invisible 0
+loss 3 discrepancy 3/10 cells 3 3 0 3 0 0 12 invisible 0
+loss 6 discrepancy 17/105 cells 3 3 1 3 1 1 10 invisible 0
+loss 9 discrepancy 1/24 cells 3 3 2 3 2 2 8 invisible 0
+loss 12 discrepancy 0 cells 3 3 3 3 3 3 6 invisible 1
+threshold 1/10 first loss 9 discrepancy 1/24 cells 3 3 2 3 2 2 8 N 23 invisible 0
+threshold 0 first loss 12 discrepancy 0 cells 3 3 3 3 3 3 6 N 25 invisible 1
+pair floor 3 counts only
+tables 278 eligible 278 max score 39
+threshold 1/10 first loss 3 discrepancy 1/20 cells 0 0 3 0 3 3 9 N 19 invisible 1
+threshold 0 first loss 12 discrepancy 0 cells 0 0 6 0 6 6 3 N 25 invisible 4
+sigma ms 5/2
+Cross-check passed for all 3 trains
+pair floor 0 with timing
+tables 5126 eligible 5125 max score 45
+loss 2 discrepancy 1 cells 0 0 1 1 0 0 14 invisible 0
+loss 3 discrepancy 13/30 cells 1 1 0 1 0 0 14 invisible 0
+loss 6 discrepancy 1/5 cells 1 1 1 1 1 1 12 invisible 0
+loss 9 discrepancy 1/20 cells 1 1 2 1 2 2 10 invisible 0
+loss 15 discrepancy 1/24 cells 2 2 3 2 3 3 7 invisible 1
+loss 18 discrepancy 0 cells 1 1 5 1 5 5 4 invisible 3
+threshold 1/10 first loss 9 discrepancy 1/20 cells 1 1 2 1 2 2 10 N 19 invisible 0
+threshold 0 first loss 18 discrepancy 0 cells 1 1 5 1 5 5 4 N 25 invisible 3
+pair floor 0 counts only
+tables 5216 eligible 5215 max score 45
+threshold 1/10 first loss 3 discrepancy 1/15 cells 0 0 1 0 1 1 13 N 16 invisible 0
+threshold 0 first loss 18 discrepancy 0 cells 0 0 6 0 6 6 3 N 25 invisible 4
+pair floor 3 with timing
+tables 256 eligible 255 max score 45
+loss 2 discrepancy 1 cells 0 0 1 1 0 0 14 invisible 0
+loss 3 discrepancy 13/30 cells 1 1 0 1 0 0 14 invisible 0
+loss 6 discrepancy 1/5 cells 1 1 1 1 1 1 12 invisible 0
+loss 12 discrepancy 1/15 cells 2 2 2 2 2 2 9 invisible 0
+loss 15 discrepancy 1/24 cells 3 3 2 3 2 2 8 invisible 0
+loss 18 discrepancy 0 cells 3 3 3 3 3 3 6 invisible 1
+threshold 1/10 first loss 12 discrepancy 1/15 cells 2 2 2 2 2 2 9 N 21 invisible 0
+threshold 0 first loss 18 discrepancy 0 cells 3 3 3 3 3 3 6 N 25 invisible 1
+pair floor 3 counts only
+tables 406 eligible 405 max score 45
+threshold 1/10 first loss 3 discrepancy 1/15 cells 0 0 1 0 1 1 13 N 16 invisible 0
+threshold 0 first loss 18 discrepancy 0 cells 0 0 6 0 6 6 3 N 25 invisible 4

@@ -1,0 +1,18 @@
+sha256 35f7cbb642a9599dcdc477662bdf78b1dfed2eaec1ef71fcca9b1eca1c835686 matches #1869
+whales 11 dives 2169
+  A100  2020-08-20 11:26 .. 2020-08-20 15:03  dives 159
+  A113  2020-08-22 08:15 .. 2020-08-22 15:39  dives 242
+  I107  2020-08-25 10:20 .. 2020-08-25 22:31  dives 186
+  R48   2020-08-28 12:02 .. 2020-08-28 16:36  dives 69
+  R58   2020-08-28 13:05 .. 2020-08-28 14:21  dives 24
+  I145  2020-08-30 10:49 .. 2020-08-30 15:49  dives 84
+  I129  2020-08-30 16:26 .. 2020-08-30 22:40  dives 200
+  D26   2020-08-31 12:16 .. 2020-08-31 18:41  dives 134
+  D21   2020-08-31 14:07 .. 2020-09-01 10:02  dives 727
+  L87   2020-09-10 17:13 .. 2020-09-11 01:59  dives 153
+  L88   2020-09-10 18:16 .. 2020-09-11 02:33  dives 191
+pairs of whales whose dive starts overlap, or start on the same day:
+  D21-D26: dive starts overlap for 274 min
+  I129-I145: same day, no overlap (gap 37 min)
+  L87-L88: dive starts overlap for 463 min
+  R48-R58: dive starts overlap for 76 min

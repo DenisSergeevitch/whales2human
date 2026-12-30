@@ -49,7 +49,7 @@ The frozen `v2` scorer (`dclde15_pace_coupling_v2.py`, preserved unmodified) ave
 | Concurrency `>= 0.60` (`v1` gate) | 1 / 0 (134 raw) | n/a | n/a | Only `2012-12-12` qualifies (`conc_frac = 0.9321`); cannot run LODO on 1 date |
 | No echo veto | 5 / 346 | `-0.001138` | `-3.42%` | Includes `2013-02-06` and `2013-02-09` |
 | Strict echo veto (`z > 4.0`, `frac >= 0.15`) | 3 / 184 | `-0.004131` | `-8.58%` | Identical qualifying dates to primary veto |
-| `|ΔIPI| >= 0.3 ms` | 1 / 0 | n/a | n/a | Only `2012-12-12` (`0.650 ms`) clears `0.3 ms` |
+| `\|ΔIPI\| >= 0.3 ms` | 1 / 0 | n/a | n/a | Only `2012-12-12` (`0.650 ms`) clears `0.3 ms` |
 | Reverse direction (`B -> A`) | 2 / 162 | `-0.000022` | `-0.20%` | Same segments with cue/target swapped |
 | **Post-hoc: `DCPP-C hf_dev` line 32 corrected** (same files, unmodified `v2` rerun) | 3 / 178 | `-0.005000` | `-9.74%` | `2012-12-11` (`0–1264 s`, `35` rows, `conc = 0.6200`; `1972–2250 s` `echo_vetoed`), `2012-12-12` (`605–2250 s`, `130` rows), `2012-12-14` (`13` rows); `MSE_base = 0.051319` → `0.056319`; `p_shift = 0.9172` (`470/500`); future placebo `+0.001562` vs forward `-0.014646` (`138` rows); true dom-date refit `+0.000346` (`+4.02%`, `48` rows, `β_A < 0` on 2/2); `conc >= 0.40` (and `>= 0.60`) `-0.006613` (`-8.73%`, `165` rows). Maintainer's slice of full-file clicks gave `178` rows, `-0.005175` (`-10.6%`); offline masking of `bins.tsv` gives `183` rows, `-0.004706` (`-9.57%`) |
 

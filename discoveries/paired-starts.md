@@ -107,6 +107,45 @@ an earlier cue or a start already in preparation could all fit. Testing
 a forecast beyond B's own pace and movement needs independent caller
 localization and synchronized first arrivals on new encounters.
 
+## Could the bottom hide click two?
+
+**At 1917/1918, keeping the original labels requires all five marks
+of A to be bottom echoes.** A single late mark cannot rescue waiting
+for click two, even if the ten marks change hands. Two can do it if
+an echo of an earlier click arrives after a later click. This qualifies the
+[direct and surface test](#could-surface-echoes-hide-the-first-gap).
+
+| Minimum bottom picks out of ten | Original assignment | Regroup in order | Allow crossings |
+| --- | ---: | ---: | ---: |
+| 1784/1785 | 1 | 0 | 0 |
+| 1917/1918 | 5 | 3 | 2 |
+| 1917/1918 with wider depth allowance | 5 | 2 | 2 |
+
+In the original grouping at 1917/1918 the B1 mark is at 139 ms.
+Allowing 2 ms of error, the direct
+sound of A2 must reach the recorder by 141 ms for a reply to be possible.
+The A2 mark is at 254.49 ms. A bottom echo can account for that delay,
+but its travel time cannot suddenly shorten between clicks. Even moving
+at 10 m/s, the callers and recorder cannot make the remaining marks
+fit direct or surface paths under the original grouping. One possible
+layout puts all five A marks on the same reflected path. Regrouping
+with crossings lets the first mark be A2, with A1 recorded later as
+an echo. Every minimum above has a moving example with time left
+after the cue reaches B.
+
+[Plan, bounds and independent check](../experiments/w03-bottom/README.md)
+· @ormeilu with Codex · [#4361](https://github.com/DenisSergeevitch/whales2human/pull/4361) · 28 December 2026.
+This exploratory test applies
+the split-five rule at emission and uses the same [S01](../SOURCES.md#s01-dominica-dialogues)
+marks, prior calls and [S06](../SOURCES.md#s06-depth-and-posture)
+depth ceilings as the surface test. Both original calls in each pair
+fit direct paths if B can start before hearing A2. Dropping 1917/1918
+leaves no pair requiring echoes after reassignment. Dropping the date
+leaves none. No measurement establishes the bottom, missing direct
+peaks or two identities here. A shared schedule or earlier cue remains
+possible. Seek synchronized direct arrivals and measured bottom paths
+before testing a [listener forecast](../theories/current/shared-rhythm.md).
+
 ## How often did both change?
 
 We found 19 opportunities in five recordings. Select adjacent starts from different roles no more than 1.5 s apart. Each role's previous call must have finished before both starts, begun within 16 s of its own next start and opened with five regular clicks. Require at least two recorded clicks in each new call.
@@ -278,4 +317,47 @@ A [separate April array test](../theories/failed/vertical-order.md) found a stro
 
 Exploratory recount, not a held test ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258)). On the public [S01](../SOURCES.md#s01-dominica-dialogues) dialogue table W03's rule admits 14 opportunities, including all 13 S01 rows of [paired-starts.csv](../experiments/paired-starts.csv), with 2/3 close and 0/11 farther joint switches. Dropping the regular-opening gate on the previous calls gives 907 pairs. Split by date, with 40 copies of the same exchange on a second tag removed, close pairs hold more joint switches on development dates (24/232 vs 17/463, one-sided Fisher p=0.0006) but not on the dates from 2015-04-01 that were already scored (5/80 vs 4/92, p=0.41). 31 of the 50 joint switches come from one tag on 2015-03-02; without it the development dates give 7/121 vs 3/212 (p=0.03). Joint switches have shorter lags (AUC 0.358). 84.3% of all close pairs start before the earlier call's second click could arrive, and a negative margin follows from a short lag, so the margin adds no evidence beyond the lag ([#778](https://github.com/DenisSergeevitch/whales2human/pull/778)). `Whale` labels have no voice check. [Notes](../experiments/w03-public-labels-funnels-part1.md) · [date split output](../experiments/w03-part5-date-split-output.txt).
 
+**Correction of 27 December 2026: more copies taken out, and no joint switch is among them.** @lebedevilya with an AI agent · [#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038) · added after the result was known. The 40 pairs removed above are all copies, but 32 more were still in. They are in the list of codas that two tags recorded, [T-3074](../tools/coda-pairs.md) by @lemonleks, which came out three days later. None of the 72 is a joint switch, so only the totals shrink. The main row is the list. Leaving out every pair that holds a repeated call gives nearly the same (24/212 vs 17/449). The counts above are kept as published. "But not" above means "not shown": on the dates already scored the close share is higher too. By the rules of our plan the reading stays, but see [how far the p can be trusted](#how-far-the-p-can-be-trusted).
+
+The 0.358 and 84.3% above are values before any copy was removed, as @DenisSergeevitch and @sergey-nechaev pointed out in the review. Over all dates:
+
+| Taken out | AUC of the lag | Close pairs that start before the second click |
+| --- | ---: | ---: |
+| Nothing | 0.358 | 273/324 (84.3%) |
+| 40 copies, as published | 0.360 | 264/312 (84.6%) |
+| **72 copies, by the list** | **0.352** | **247/290 (85.2%)** |
+
+The joint switches by dates:
+
+| Taken out | Development dates: close / farther joint | Without 2 March 2015 | Dates scored before |
+| --- | ---: | ---: | ---: |
+| Nothing | 24/240 vs 17/480 (p=.0006) | 7/129 vs 3/229 (p=.029) | 5/84 vs 4/103 (p=.37) |
+| 40 copies, as published | 24/232 vs 17/463 (p=.0006) | 7/121 vs 3/212 (p=.030) | 5/80 vs 4/92 (p=.41) |
+| **72 copies, by the list** | **24/213 vs 17/454 (p=.0003)** | **7/102 vs 3/203 (p=.018)** | **5/77 vs 4/91 (p=.40)** |
+| Also 9 pairs with one click pattern in both calls | 23/211 vs 17/452 (p=.0005) | 7/102 vs 3/202 (p=.019) | 5/74 vs 4/89 (p=.39) |
+| Also 148 pairs that share a click | 19/166 vs 13/390 (p=.0003) | 5/77 vs 2/173 (p=.030) | 4/51 vs 3/71 (p=.32) |
+
+- **The last two rows are sensitivity checks, not better counts.** They answer two faults inside one tag: one coda listed for two whales, and one click entered for both. @NikitaZhidkov counted both in [T-2524](../theories/current/second-voice.md). The shared click was found first by @eugeneasib in [T-319](../theories/current/interference.md). Calls that start close together overlap more, so they share a click more often even when both are real. That row took out 68 of 285 close pairs and 80 of 541 farther ones.
+- **One of the 24 close joint switches is probably one coda counted as two, listed twice or an echo.** Lines 915/916 of the dialogue table (2 March 2015) have the same five clicks 7 ms apart. Three more pairs look alike in the same way, 6 to 59 ms apart, and are not joint: 913/914, 3692/3693 and 3694/3695. T-2524 had named all four, by their rows in S19A counted from 0: 899/900, 901/902, 3783/3784 and 3785/3786 (901/902 is the joint one). The other five pairs of that row start 0.2 to 1 s apart and may be two whales with one rhythm.
+- **Two dates carry the excess.** By the list it is 17/111 vs 14/251 on 2 March and 6/40 vs 0/84 on 26 March 2015. The five other development dates have 1/62 vs 3/119. @SeiOkami had already shown these two dates in [T-2041](../theories/failed/close-start-precision.md), with nearly the same means over the development dates. Ours are in [the output](../experiments/paired-starts-copies/output.txt).
+- **What this cannot say.** Pairs of one conversation are not independent, so the p of the development dates are too small ([see below](#how-far-the-p-can-be-trusted)). On the dates scored before the close share is higher too, 6.5% against 4.4%. An excess is not shown there, and not excluded either. The [follow-up at 250 ms](#does-b-help-when-the-earlier-rhythm-can-vary), T-2041 and the control below still use the old removal and were not counted again. T-2041 also reads "previous call" more strictly (17/457 farther). We did not combine that rule with the list.
+
+The [plan](../experiments/paired-starts-copies/plan.md) was committed before our own count. It was not blind: an earlier look had already given 24/213 vs 17/454 and 5/77 vs 4/91.
+
+[Plan](../experiments/paired-starts-copies/plan.md) · [all counts](../experiments/paired-starts-copies/output.txt) · [replay](../experiments/README.md#w03-public-paired-starts-without-copies)
+
 A proposed regular-opening control in [#1322](https://github.com/DenisSergeevitch/whales2human/pull/1322) **does not discriminate between the explanations**. Its initial shape-specific claim is withdrawn: after cross-tag deduplication its 14 static regular pairs comprise 10 persistent and 4 one-change pairs, but **zero genuine two-voice regular transitions**. Static co-occurrence is 2/312 close versus 12/555 farther, with 2 close observed against 4.164 expected under the exact within-REC null (lower tail .089), and eight pairs come from one REC. This correction leaves W03 unchanged and still requires new independently assigned two-voice transitions. [Correction, counts and replay](../experiments/w03-public-labels-funnels-part4-regular-control.md).
+
+### How far the p can be trusted
+
+**Added on 28 December 2026, after the review.** @sergey-nechaev, with Claude Code, noticed that the 24 close joint switches of the development dates lie in only 7 exchanges, and the 7 without 2 March 2015 in 3. An exchange ends when nobody has called for 60 s. They drew whole exchanges again instead of trusting single pairs. We repeated this with our own programs and added the same for whole days. The excess is the close share minus the farther share, for the 72 copies removed by the list.
+
+| Dates | Excess in points | 95% range, exchanges drawn | 95% range, days drawn |
+| --- | ---: | ---: | ---: |
+| Development | +7.5 | +0.6 to +14.7 | −1.1 to +11.4 |
+| Without 2 March 2015 | +5.4 | −1.4 to +14.8 | −1.3 to +12.8 |
+| Scored before | +2.1 | −3.7 to +9.3 | −4.5 to +5.5 |
+
+- **Without 2 March 2015 the excess is not shown.** The p of .018 to .030 in that column of the table count every pair as independent. With exchanges as the unit the range includes zero.
+- **On all development dates it holds by exchanges, not by days.** It leans on 2 March, one tag on one day.
+- All these ranges are rough. They rest on 3 to 7 exchanges, or 2 to 3 days, with a close joint switch.

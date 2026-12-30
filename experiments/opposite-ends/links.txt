@@ -1,0 +1,10 @@
+table site anchors speed-factor finite-course bearing-only speed-checked
+dev ble 191 0.7423360 788 319 270
+dev sav 17 0.8583078 86 31 21
+dev wil 5 nan 33 9 0
+test ble 267 0.7136678 991 445 312
+test chb 0 nan 0 0 0
+test sav 8 nan 52 12 0
+test wil 14 0.7948631 105 24 2
+links 605 including unique by angle 318
+eligible 31685 sure dev 2302 test 1437

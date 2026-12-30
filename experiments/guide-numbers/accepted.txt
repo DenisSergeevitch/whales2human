@@ -1,0 +1,140 @@
+theories/current/start-detection-guide.md
+  3 numbers not found: 3 on the list (1 computed, 1 outside, 1 word), 0 not on it
+  8 links to files and folders here: 0 do not lead where they say
+  line 27: 36 not on experiments/watkins-masters/clicks.csv, experiments/watkins-masters/README.md: outside, row 2 of the list. Page of #2823 at the fixed commit that the line cites by address, opened on 27 December: tape 83031 has 36 marks, 17 placed and 14 kept. The copy here, experiments/watkins-starts/README.md, has the same.
+  line 27: 1.1% not on experiments/watkins-masters/clicks.csv, experiments/watkins-masters/README.md: computed, row 3 of the list. 0.011 x 100: given_to_a_source in row 83031_34 of clicks.csv.
+  line 42: 0.25 not on theories/current/bin-origin.md: word, row 4 of the list. bin-origin.md writes it as a word, in its title: a quarter millisecond.
+theories/current/pause-summary.md
+  8 numbers not found: 8 on the list (3 elsewhere, 5 outside), 0 not on it
+  68 links to files and folders here: 0 do not lead where they say
+  line 16: 0.68 not on theories/current/one-whale-ranges.md: elsewhere, row 5 of the list. Table cell for the 2018 tags without a link of its own. theories/current/own-cycle-2018.md, row Frozen: 0.676.
+  line 16: 0.43 not on theories/current/one-whale-ranges.md: elsewhere, row 6 of the list. Same cell. theories/current/own-cycle-2018.md, row Frozen: 0.430 to 1.064.
+  line 16: 1.06 not on theories/current/one-whale-ranges.md: elsewhere, row 7 of the list. Same cell. theories/current/own-cycle-2018.md, row Frozen: 0.430 to 1.064.
+  line 47: 7 not on theories/failed/who-adjusts.md: outside, row 8 of the list. Log of the Actions run that the line cites by address (lemonleks/whales2human, run 51072524696), opened on 27 December: 0.07 to 0.36 for 'only a companion that keeps time fits'.
+  line 47: 36% not on theories/failed/who-adjusts.md: outside, row 9 of the list. Log of the Actions run that the line cites by address (lemonleks/whales2human, run 51072524696), opened on 27 December: 0.07 to 0.36 for 'only a companion that keeps time fits'.
+  line 47: 58 not on theories/failed/who-adjusts.md: outside, row 10 of the list. Log of the Actions run that the line cites by address (lemonleks/whales2human, run 51072524696), opened on 27 December: 0.58 to 0.92 for 'not separable'.
+  line 47: 92% not on theories/failed/who-adjusts.md: outside, row 11 of the list. Log of the Actions run that the line cites by address (lemonleks/whales2human, run 51072524696), opened on 27 December: 0.58 to 0.92 for 'not separable'.
+  line 47: 76% not on theories/failed/who-adjusts.md: outside, row 12 of the list. Log of the Actions run that the line cites by address (lemonleks/whales2human, run 51072524696), opened on 27 December: 0.76 for 'only a wearer that waits fits' with 4% wrong labels.
+theories/current/joining-summary.md
+  6 numbers not found: 6 on the list (6 elsewhere), 0 not on it
+  98 links to files and folders here: 0 do not lead where they say
+  line 15: 2.10 not on theories/current/wearer-join-interval.md: elsewhere, row 13 of the list. Table cell for 2018 without a link of its own. theories/current/may-wearer-join.md: hazard ratio 2.10, profile interval 1.51 to 2.89.
+  line 15: 1.51 not on theories/current/wearer-join-interval.md: elsewhere, row 14 of the list. Same cell. theories/current/may-wearer-join.md: profile interval 1.51 to 2.89.
+  line 15: 2.89 not on theories/current/wearer-join-interval.md: elsewhere, row 15 of the list. Same cell. theories/current/may-wearer-join.md: profile interval 1.51 to 2.89.
+  line 18: 1.40 not on theories/current/one-whale-ranges.md: elsewhere, row 16 of the list. Table cell without a link of its own. theories/current/may-join.md: pooled 1.40.
+  line 18: 1.65 not on theories/current/one-whale-ranges.md: elsewhere, row 17 of the list. Same cell. theories/current/may-join.md: 20 May 2018 1.65.
+  line 18: 0.76 not on theories/current/one-whale-ranges.md: elsewhere, row 18 of the list. Same cell. theories/current/may-join.md: 23 May 2018 0.76.
+theories/current/ending-guide.md
+  13 numbers not found: 13 on the list (1 computed, 4 elsewhere, 5 outside, 1 word, 2 label), 0 not on it
+  181 links to files and folders here: 0 do not lead where they say
+  line 3: 5.5 not on discoveries/closing.md: label, row 19 of the list. Version of a model in the byline (Claude Opus 5.5). No result.
+  line 3: 5.6 not on discoveries/closing.md: label, row 20 of the list. Version of a model in the byline (Claude Opus 5.6). No result.
+  line 61: 19 not on theories/current/endings.md: word, row 21 of the list. endings.md writes it as a word, in the heading 'One click left or nineteen?'. It is the 1 + 18 clicks of that section. discoveries/closing-retagged.md, linked on another line, has '1347 (19)'.
+  line 68: 46% not on theories/current/ending-without-listener.md: outside, row 22 of the list. PR #3316, cited by address on the line. Its body has 83 hunting rows, 46%, 93% and -47 (-73 to -25). Merged since: theories/current/hunting-rows.md has the same.
+  line 68: 83 not on theories/current/ending-without-listener.md: outside, row 23 of the list. PR #3316, cited by address on the line. Its body has 83 hunting rows, 46%, 93% and -47 (-73 to -25). Merged since: theories/current/hunting-rows.md has the same.
+  line 68: 93% not on theories/current/ending-without-listener.md: outside, row 24 of the list. PR #3316, cited by address on the line. Its body has 83 hunting rows, 46%, 93% and -47 (-73 to -25). Merged since: theories/current/hunting-rows.md has the same.
+  line 68: 47 not on theories/current/ending-without-listener.md: outside, row 25 of the list. PR #3316, cited by address on the line. Its body has 83 hunting rows, 46%, 93% and -47 (-73 to -25). Merged since: theories/current/hunting-rows.md has the same.
+  line 68: 73 not on theories/current/ending-without-listener.md: outside, row 26 of the list. PR #3316, cited by address on the line. Its body has 83 hunting rows, 46%, 93% and -47 (-73 to -25). Merged since: theories/current/hunting-rows.md has the same.
+  line 82: 54 not on theories/failed/w01-count-clock.md, theories/current/w01-rhythm-template.md: elsewhere, row 27 of the list. experiments/w01-peer-model-output.txt, linked above the calculation: 54 matched forecasts in 5 day groups.
+  line 103: +27.50 not on experiments/w01-peer-model-posthoc-output.txt: elsewhere, row 28 of the list. experiments/w01-peer-model-output.txt: R2 model excess E = +27.50.
+  line 107: 95% not on experiments/w01-peer-model-posthoc2-output.txt: elsewhere, row 29 of the list. experiments/w01-peer-model-output.txt prints its ranges as 95%. The plan and w01_peer_model_posthoc2.py take the 2.5 and 97.5 percentiles.
+  line 119: 52 not on experiments/w01-peer-model-posthoc2-output.txt: elsewhere, row 30 of the list. experiments/w01-peer-model-output.txt: 52 draws with O <= 0 left out.
+  line 146: 85 not on experiments/w01-peer-model-posthoc2-output.txt, experiments/w01-watkins-gap/README.md: computed, row 31 of the list. 20 x 115 / 27 = 85.2: the 20 matched forecasts asked for, at 27 of 115 Dominica openings.
+theories/current/coda-choice-summary.md
+  0 numbers not found: 0 on the list, 0 not on it
+  45 links to files and folders here: 0 do not lead where they say
+theories/current/listener-summary.md
+  6 numbers not found: 6 on the list (5 computed, 1 own), 0 not on it
+  148 links to files and folders here: 0 do not lead where they say
+  line 111: 38 not on theories/current/gaps-before-climb.md: computed, row 32 of the list. 12 + 1 + 13 + 12 ten-second intervals in the table of gaps-before-climb.md. experiments/gaps-before-climb/README.md, which the guide does not link, says 38/38.
+  line 115: 69% not on theories/failed/s429c-paired-pause-synchrony.md, experiments/shared-gap-accounting/README.md: computed, row 33 of the list. 69.4% on experiments/shared-gap-accounting/README.md, rounded to a whole number. It is 0.214 / 0.309.
+  line 129: 35% not on theories/current/arrival-budget.md: computed, row 34 of the list. 1,447 and 1,439 of 4,096 panels are 35.3% and 35.1%: column 'No change, selective loss' of arrival-budget.md.
+  line 135: 318 not on theories/failure-map.md: computed, row 35 of the list. 208 + 110, the two numbers that follow it on the line. experiments/listener-summary/pages.csv, which the guide does not link, has 318 rows. SOURCES.md, a ledger that is no source here, has it too.
+  line 135: 208 not on theories/failure-map.md: computed, row 36 of the list. 162 + 46: the pages on movement and on hunting in theories/failure-map.md.
+  line 135: 110 not on theories/failure-map.md: own, row 37 of the list. The guide's own count of later pages. No file gives it as a number.
+theories/current/listener-map.md
+  0 numbers not found: 0 on the list, 0 not on it
+  12 links to files and folders here: 0 do not lead where they say
+theories/current/chance-summary.md
+  1 numbers not found: 1 on the list (1 computed), 0 not on it
+  102 links to files and folders here: 0 do not lead where they say
+  line 78: 54 not on discoveries/six-in-mixtures.md: computed, row 38 of the list. 36 + 18: discoveries/six-in-mixtures.md has 36 clips in 18 pairs and nine further pairs. Its scatter of the observed losses is on the 36. SOURCES.md, a ledger that is no source here, has 54.
+theories/current/slow-click-summary.md
+  24 numbers not found: 24 on the list (17 computed, 6 elsewhere, 1 further), 0 not on it
+  97 links to files and folders here: 0 do not lead where they say
+  line 17: 512 not on discoveries/slow-click-listeners.md: elsewhere, row 39 of the list. experiments/slow-listeners/test.txt: 1047 listeners at 512 beginnings.
+  line 22: 4.10 not on experiments/slow-phase/README.md, theories/current/slow-click-beat.md: computed, row 40 of the list. 87.05 - 82.95 ms on experiments/slow-phase/README.md. experiments/slow-phase/output.txt, which the guide does not link, has -4.0983.
+  line 22: 2.78 not on experiments/slow-phase/README.md, theories/current/slow-click-beat.md: computed, row 41 of the list. 86.45 - 83.67 ms on experiments/slow-phase/README.md. experiments/slow-phase/output.txt, which the guide does not link, has -2.7772.
+  line 34: 1.56 not on discoveries/slow-click-audience.md: further, row 42 of the list. experiments/slow-audience/in-sound.txt, which the linked page links and the guide does not: 2024 to 2025 corrected x1.18 (0.87 to 1.56).
+  line 69: 30% not on experiments/slow-click-beat/after_score.txt: computed, row 43 of the list. 1 - 0.697: row +0.00 to +0.25 of after_score.txt, all 804 cases.
+  line 69: 13% not on experiments/slow-click-beat/after_score.txt: computed, row 44 of the list. 1 - 0.869: row +0.25 to +0.50 of after_score.txt, all 804 cases. SOURCES.md, a ledger that is no source here, has 13%.
+  line 95: 200 not on experiments/slow-click-guide/chance.txt: elsewhere, row 45 of the list. experiments/slow-click-guide/plan.md: 200 random times for each case.
+  line 95: -10.6% not on experiments/slow-click-guide/chance.txt: computed, row 46 of the list. -0.106 x 100: E of all listeners in experiments/slow-click-guide/rate.txt, linked elsewhere in the guide.
+  line 107: 20 not on experiments/slow-click-guide/seeds.txt: elsewhere, row 47 of the list. experiments/slow-click-guide/chance.txt, linked elsewhere in the guide: bootstrap seeds 0 to 19, -0.5 to +0.6%, below 0 with 9 of 20.
+  line 107: -0.5 not on experiments/slow-click-guide/seeds.txt: elsewhere, row 48 of the list. experiments/slow-click-guide/chance.txt, linked elsewhere in the guide: bootstrap seeds 0 to 19, -0.5 to +0.6%, below 0 with 9 of 20.
+  line 107: +0.6% not on experiments/slow-click-guide/seeds.txt: elsewhere, row 49 of the list. experiments/slow-click-guide/chance.txt, linked elsewhere in the guide: bootstrap seeds 0 to 19, -0.5 to +0.6%, below 0 with 9 of 20.
+  line 107: 20 not on experiments/slow-click-guide/seeds.txt: elsewhere, row 50 of the list. experiments/slow-click-guide/chance.txt, linked elsewhere in the guide: bootstrap seeds 0 to 19, -0.5 to +0.6%, below 0 with 9 of 20.
+  line 108: 1% not on theories/current/slow-two-ways.md: computed, row 51 of the list. A bound: the three means of the moved bouts in part 2 of experiments/slow-click-guide/chance.txt are -0.3%, +0.4% and +0.9%.
+  line 110: -22% not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 52 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.220 [-0.692, +0.165] at +20 s.
+  line 110: -69 not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 53 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.220 [-0.692, +0.165] at +20 s.
+  line 110: +17 not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 54 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.220 [-0.692, +0.165] at +20 s.
+  line 110: -17% not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 55 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.165 [-0.490, +0.171] at +40 s.
+  line 110: +17 not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 56 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.165 [-0.490, +0.171] at +40 s.
+  line 110: -50% not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 57 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.497 [-0.761, -0.165] at +60 s.
+  line 110: -76 not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 58 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.497 [-0.761, -0.165] at +60 s.
+  line 110: -17 not on experiments/slow-click-guide/review.txt, experiments/slow-click-guide/after.txt: computed, row 59 of the list. x 100 and rounded, from experiments/slow-click-guide/review.txt: difference -0.497 [-0.761, -0.165] at +60 s.
+  line 122: 9 not on theories/current/slow-groups.md: computed, row 60 of the list. 8 + 1: theories/current/male-slow-clicks.md and its plan have 8 holdout dates and one development date, 2023-12-15.
+  line 145: 400 not on experiments/slow-click-guide/supply.txt, theories/current/near-quiet.md: computed, row 61 of the list. 397 in supply.txt, rounded. The guide says 'very roughly'.
+  line 145: 150 not on experiments/slow-click-guide/supply.txt, theories/current/near-quiet.md: computed, row 62 of the list. 148 in supply.txt, rounded.
+theories/current/own-move-summary.md
+  32 numbers not found: 32 on the list (17 computed, 14 elsewhere, 1 own), 0 not on it
+  92 links to files and folders here: 0 do not lead where they say
+  line 11: 28 not on experiments/own-move-summary/as_now.csv: computed, row 63 of the list. 11 + 13 + 4: the rows of as_now.csv with a fair match, of its 29.
+  line 11: 11 not on experiments/own-move-summary/as_now.csv: computed, row 64 of the list. Rows of as_now.csv with lower_error 'as now'.
+  line 11: 13 not on experiments/own-move-summary/as_now.csv: computed, row 65 of the list. Rows of as_now.csv with lower_error 'fitted'.
+  line 11: 4 not on experiments/own-move-summary/as_now.csv: computed, row 66 of the list. Rows of as_now.csv with lower_error 'mixed'.
+  line 14: 224 not on theories/current/dive-memory.md, experiments/dive-memory/output.txt, theories/current/dive-memory-again.md: computed, row 67 of the list. 224.42 in experiments/dive-memory/output.txt, rounded to a whole number.
+  line 14: 161 not on theories/current/dive-memory.md, experiments/dive-memory/output.txt, theories/current/dive-memory-again.md: computed, row 68 of the list. 160.66 in experiments/dive-memory/output.txt, rounded to a whole number.
+  line 20: 28 not on experiments/own-move-summary/as_now.csv: computed, row 69 of the list. 11 + 13 + 4: the rows of as_now.csv with a fair match, of its 29.
+  line 40: 53% not on theories/failed/shared-foraging.md, theories/current/buzz-within.md, theories/current/buzz-dive-swap.md, theories/failed/buzz-direction.md, theories/failed/restart-repeat.md, theories/current/s299r-search-to-buzz.md, theories/failed/s744a-search-to-buzz-transfer.md: elsewhere, row 70 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/shared-foraging.md, +53%.
+  line 42: 33% not on theories/failed/final-buzz.md, theories/failed/last-buzz.md, theories/current/last-tactic.md: elsewhere, row 71 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/final-buzz.md, +33%.
+  line 44: 80% not on discoveries/slow-click-hunt-over.md, theories/failed/slow-click-surfacing.md: computed, row 72 of the list. 100 - 20: on theories/failed/slow-click-surfacing.md 20% of the whales silent as long stayed away from hunting.
+  line 49: 224 not on theories/current/dive-memory.md, experiments/dive-memory/output.txt, theories/current/dive-memory-again.md, theories/failed/descent-beat.md, theories/current/tide-depth.md, theories/current/tide-by-pressure.md: computed, row 73 of the list. 224.42 in experiments/dive-memory/output.txt, rounded to a whole number.
+  line 49: 161 not on theories/current/dive-memory.md, experiments/dive-memory/output.txt, theories/current/dive-memory-again.md, theories/failed/descent-beat.md, theories/current/tide-depth.md, theories/current/tide-by-pressure.md: computed, row 74 of the list. 160.66 in experiments/dive-memory/output.txt, rounded to a whole number.
+  line 49: 112 not on theories/current/dive-memory.md, experiments/dive-memory/output.txt, theories/current/dive-memory-again.md, theories/failed/descent-beat.md, theories/current/tide-depth.md, theories/current/tide-by-pressure.md: computed, row 75 of the list. 112.1 on theories/failed/descent-beat.md, rounded to a whole number.
+  line 61: 53% not on theories/failed/shared-foraging.md: elsewhere, row 76 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/shared-foraging.md, +53%.
+  line 62: 546 not on theories/failed/companion-gain.md, experiments/companion-gain/output.txt: elsewhere, row 77 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/companion-gain.md, 546/1183.
+  line 62: 57% not on theories/failed/companion-gain.md, experiments/companion-gain/output.txt: elsewhere, row 78 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/companion-gain.md, own clock +57%.
+  line 63: 33% not on theories/failed/final-buzz.md: elsewhere, row 79 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/final-buzz.md, +33%.
+  line 64: 1,174 not on theories/current/buzz-within.md: elsewhere, row 80 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: current/buzz-within.md, 1174/2874.
+  line 64: 30% not on theories/current/buzz-within.md: elsewhere, row 81 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: current/buzz-within.md, +30%.
+  line 65: 51 not on theories/failed/buzz-direction.md: elsewhere, row 82 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/buzz-direction.md, 51/411.
+  line 65: 411 not on theories/failed/buzz-direction.md: elsewhere, row 83 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/buzz-direction.md, 51/411.
+  line 67: -8% not on theories/current/buzz-gap.md: elsewhere, row 84 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: current/buzz-gap.md, -8%.
+  line 70: 268 not on theories/failed/ascent-start.md: elsewhere, row 85 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/ascent-start.md, 20/268.
+  line 72: -31% not on theories/failed/caller-ascent.md: elsewhere, row 86 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/caller-ascent.md, five seas, -31%.
+  line 72: -133% not on theories/failed/caller-ascent.md: elsewhere, row 87 of the list. experiments/own-move-summary/yardstick.txt, which the guide links above its table: failed/caller-ascent.md, Norway, -133%.
+  line 94: 148 not on experiments/own-move-summary/pages.csv: computed, row 88 of the list. 161 - 13: the rows of pages.csv, less those of which only the table of scores was read.
+  line 94: 48 not on experiments/own-move-summary/pages.csv: computed, row 89 of the list. Rows of pages.csv with scope 'in'.
+  line 94: 58 not on experiments/own-move-summary/pages.csv: computed, row 90 of the list. 71 - 13: rows of pages.csv with scope 'part', less those of which only the table of scores was read.
+  line 94: 42 not on experiments/own-move-summary/pages.csv: computed, row 91 of the list. Rows of pages.csv with scope 'out'.
+  line 94: 13 not on experiments/own-move-summary/pages.csv: computed, row 92 of the list. Rows of pages.csv found as 'named by the second reader, only its table of scores read'.
+  line 94: 161 not on experiments/own-move-summary/pages.csv: computed, row 93 of the list. All rows of pages.csv.
+  line 95: 50 not on experiments/own-move-summary/check.py: own, row 94 of the list. The guide's own count of the points its readers named. It stands nowhere else.
+theories/current/together-summary.md
+  9 numbers not found: 9 on the list (6 outside, 3 own), 0 not on it
+  106 links to files and folders here: 0 do not lead where they say
+  line 63: 18.4% not on experiments/adeon/lander-moved.md, discoveries/shared-hour.md: outside, row 95 of the list. discoveries/accepted-again.md of this repository, which the line cites by its web address: 8.9% is left of 18.4%.
+  line 63: 22.7% not on experiments/adeon/lander-moved.md, discoveries/shared-hour.md: outside, row 96 of the list. discoveries/accepted-again.md of this repository, which the line cites by its web address: depth, widened -1.9 to 22.7%.
+  line 63: 11.1% not on experiments/adeon/lander-moved.md, discoveries/shared-hour.md: outside, row 97 of the list. discoveries/accepted-again.md of this repository, which the line cites by its web address: course, only whales too far away, 11.1% (5.7 to 14.7).
+  line 63: 5.7 not on experiments/adeon/lander-moved.md, discoveries/shared-hour.md: outside, row 98 of the list. discoveries/accepted-again.md of this repository, which the line cites by its web address: course, only whales too far away, 11.1% (5.7 to 14.7).
+  line 63: 14.7 not on experiments/adeon/lander-moved.md, discoveries/shared-hour.md: outside, row 99 of the list. discoveries/accepted-again.md of this repository, which the line cites by its web address: course, only whales too far away, 11.1% (5.7 to 14.7).
+  line 63: 7.6% not on experiments/adeon/lander-moved.md, discoveries/shared-hour.md: outside, row 100 of the list. discoveries/accepted-again.md of this repository, which the line cites by its web address: pace, the same, 7.6% (-0.1 to 18.0).
+  line 97: 30 not on theories/current/ten-km.md: own, row 101 of the list. The guide's own range for a new test. ten-km.md says that nobody had looked between one place and 31 km.
+  line 116: 40 not on experiments/together-summary/check.py: own, row 102 of the list. The guide's own count of the points its readers named. It stands nowhere else.
+  line 116: 25 not on experiments/together-summary/check.py: own, row 103 of the list. The guide's own count of the points a third reader named. It stands nowhere else.
+
+tools/guide-numbers-accepted.csv
+  102 rows for these pages: 102 fit a number that is not found, 0 fit none
+
+11 pages: 0 links that do not lead where they say, 0 numbers not found and not on the list, 0 on the list as unsupported or unsettled, 0 rows of the list that fit no number.

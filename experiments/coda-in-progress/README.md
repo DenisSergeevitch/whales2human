@@ -73,6 +73,7 @@ python3 -B run.py "$D" "$(mktemp -d)" --stage "$STAGE" --jobs 2
 | --- | --- | --- |
 | Does entry prolong a wait? | [Rule](plan.md), [ties and boundaries](scoring-note.md), [matching](pending.py), [scores](score.py) | [Flow](results/funnel.tsv), [sets](results/cases.tsv), [dates](results/days.tsv), [mean and alternatives](results/pending.tsv) |
 | Could prior activity or assignment explain it? | [Controls](checks-plan.md), [credit](credit-plan.md), [context.py](context.py) | [Matching](results/entry_checks.tsv), [single changes](results/single.tsv), [previous examples](results/familiar.tsv) |
+| What should I save before changing the labels? | [Rematching plan](rematching-plan.md) | [Two short lists](evidence.md#what-to-keep-before-rematching) |
 | Could we see an interruption? | [Shift and implant](replay-plan.md), [bounds](capacity-plan.md), [common rule](continuum-plan.md) | [Counts, power and missed attempts](evidence.md#can-we-see-an-interruption) |
 | What if A and B start together? | [Entry](two-starts.md), [all orders](receiving-both.md), [reaction budget](time-budget.md), [next clicks](after-two.md), [last click](tail-time.md), [design screen](opportunity-plan.md) | [Seven candidates](evidence.md#the-third-whale) |
 | Does a new interval help? | [First](news-plan.md), [interior](inside-plan.md), [joint histories](inside-parts.md), [earliest arrivals](early-plan.md) | [Forecast comparisons](evidence.md#what-did-a-new-interval-add) |

@@ -1,0 +1,14 @@
+python3 -IB support.py DATA
+common rule codas days baseline adjusted gain
+trend 28 14 +0.2061370 +0.2072467 -0.0011097
+plain 28 14 +0.1980335 +0.1917635 +0.0062700
+late 28 14 +0.1964434 +0.2085141 -0.0120707
+same-tag codas days favoring-onset onset control difference
+23 13 9 +0.0255732 -0.0270019 +0.0525751
+day omissions, common and paired checks 33 33 33
+trend gain range -0.0098876 +0.0138761
+plain gain range -0.0031690 +0.0226412
+late gain range -0.0182391 +0.0040121
+same-tag onset range +0.0072450 +0.0485394
+same-tag control range -0.0409325 -0.0131628
+same-tag difference range +0.0204079 +0.0759804

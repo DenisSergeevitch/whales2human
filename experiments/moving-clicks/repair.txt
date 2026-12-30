@@ -1,0 +1,30 @@
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+pairs clip=2 eligible=25 overlap=1 retained=22 blocks 5
+outside role started first 19
+isolated clip=3 eligible=101 retained=98 blocks 5
+eligible references 59 89 reference blocks 4 4
+verified clips 219 mapped 218 exact intersections 71 maximum offset discrepancy in frames 1
+thirds 15 blocks 4 excluded [('clip', 1), ('interleaved', 5), ('overlap', 1)]
+training triples 97 blocks 5 excluded [('other', 1)]
+timing restricted 97 stereo 19 constant pivot among stereo 1
+slope 0 essential 2 two crops 1 opening 1 thirds 1 including pivot 1
+slope 1/10 essential 3 two crops 1 opening 1 thirds 1 including pivot 1
+pivot eligible 1
+pseudo-openings 33 blocks 5
+order listed exchanged both neither unresolved
+controls
+minimum wildcards for any fit, lower and upper [((0, 0), 29), ((1, 1), 3), ((2, 2), 1)]
+budget 0 19 0 10 4 0
+budget 1 21 0 11 1 0
+openings
+minimum wildcards for any fit, lower and upper [((0, 0), 8), ((1, 1), 6), ((2, 2), 1)]
+budget 0 6 1 1 7 0
+budget 1 9 1 4 1 0
+pivot listed wildcards sufficient 1 omissions [(1, 4)]
+pivot exchanged wildcards sufficient 1 omissions [(1, 4)]
+pivot budget 0 neither omissions [('neither', 4)]
+pivot budget 1 both omissions [('both', 4)]
+max uniquely correct with <=1 wrong, unrestricted then stable pivot listed, exchanged
+-1 means no eligible scale
+budget 0 lower 20 -1 -1 upper 20 -1 -1
+budget 1 lower 23 23 -1 upper 23 23 -1

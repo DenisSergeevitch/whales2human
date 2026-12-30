@@ -8,6 +8,8 @@ This checks our records. It says nothing new about whales.
 
 **Corrected and widened on 27 December 2026,** [#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765). The first version read the number that decides first. For T-921 that was one of four measures, and for T-936 we gave the wrong one of its controls. Now a program has compared every line of both outputs. No further verdict changes. But 95 more statements on 62 pages turn round with the posture put right: [every line](#every-line-not-only-the-one-that-decides).
 
+**Continued on 28 December 2026,** [#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587). The [second round](second-round.md) looks at 167 programs that came to `main` later. No verdict that their pages hold today changes, but one lead and one example go.
+
 ## The verdicts that change
 
 | Study | What its rule asks | As published | Posture put right | Verdict |
@@ -194,6 +196,6 @@ All at `main` commit `bf37bffd4`. The [plan](plan.md) has the rules and every la
 - The repaired posture is a repair, not a second measurement. #2647 supports its nose well where the pressure sensor can check it and its heading weakly.
 - **The new posture jumps where a repaired stay begins or ends**, because the published values remain [between the stays](../../discoveries/drifting-posture.md#between-two-stays). That is 45 places on the 14 tags, with a turn of 26 degrees in the middle case and 83 at most. A program that measures a change across such a place sees a turn that no whale made. We noticed this after the third review and ran the six changed verdicts again without the windows that cross a jump. All six stand: T-588 prints the same, #1800 keeps 3 of 5, T-426 keeps −.00020, T-921 gives −.0029, T-936 −.0020, T-642 −0.22%. We did not repeat the other programs this way.
 - The same output does not show that a study is right. Other faults of S06 ([depth](../fault-audit/README.md), [hours off the whale](https://github.com/DenisSergeevitch/whales2human/blob/main/experiments/off-whale-audit/README.md), [compass](../compass-audit/README.md)) are left in on purpose, so that a change here has one cause.
-- Studies merged after `bf37bffd4` are not covered.
+- Studies merged after `bf37bffd4` are not covered here. The [second round](second-round.md) has those that read an angle themselves and came until 28 December.
 
 **Next step.** New work on the pitch or heading of S06 can take them from `put_right` of [frame.py](../nose-axis/frame.py). [turned.py](turned.py) runs any program that way without a change to it. How to repeat: [Posture audit](../README.md#posture-audit).

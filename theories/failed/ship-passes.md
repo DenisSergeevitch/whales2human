@@ -8,6 +8,8 @@
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2706](https://github.com/DenisSergeevitch/whales2human/pull/2706) · 24 December 2026 · [plan, public before the score](../../experiments/ship-passes/plan.md) · [score](../../experiments/ship-passes/results/score.txt) · [checks after the score](../../experiments/ship-passes/results/after.txt) · [reviewer's count](../../experiments/ship-passes/results/check.txt) · [one row per passage](../../experiments/ship-passes/results/rows.csv) · [commands](../../experiments/README.md#t-2706-ship-passes)
 
+**29 December follow-up.** A [passage membership audit](../../experiments/gulf-ship-passes-mirror/README.md) finds 689 passages with both directions among 843 in the exported rows. Restriction to those passages changes the after-minus-before contrast from −1.84 to +3.69 percentage points. The week interval for the membership contribution spans −12.57 to +0.93 points. The shared sample requires clicking after closest approach.
+
 ## The question
 
 Ships report their position by radio, so their passage is dated to a few minutes. If whales go quiet after it, we would know how much a known disturbance changes what one recorder hears.

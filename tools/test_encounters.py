@@ -5,6 +5,10 @@ Usage:
 """
 from __future__ import annotations
 
+from collections import Counter
+import csv
+import re
+import runpy
 import subprocess
 import sys
 import tempfile
@@ -17,15 +21,55 @@ def run(args: list[str]) -> subprocess.CompletedProcess[str]:
     return subprocess.run([sys.executable, "-I", str(TOOL), *args], capture_output=True, text=True, check=False)
 
 
+def check_register() -> None:
+    """Check the packaged register only. Synthetic inventories need no manifest."""
+    live = run(["--self-test"])
+    if live.returncode != 0 or "Inventory check only." not in live.stdout:
+        raise AssertionError(live.stderr or live.stdout)
+
+    # Use the same validation as the CLI. The self-test already checks S06 set
+    # equality. Also keep the year, which short view keys cannot distinguish.
+    index = runpy.run_path(str(TOOL))["index"]
+    with TOOL.with_name("encounters.csv").open(encoding="utf-8", newline="") as stream:
+        views = index(csv.DictReader(stream, strict=True))
+    pins = TOOL.parents[1] / "experiments" / "inputs.sha256"
+    seen = set()
+    for line in pins.read_text(encoding="utf-8").splitlines():
+        if not re.search(r"\sS06/", line):
+            continue
+        match = re.fullmatch(r"[0-9a-fA-F]{64}\s+S06/sw(\d\d)_(\d{3}[a-z])prh\d+\.mat", line)
+        if not match:
+            raise AssertionError(f"Malformed S06 pin: {line}")
+        year, tag = match.groups()
+        key = "S06:" + tag
+        if key in seen:
+            raise AssertionError(f"Multiple pins for {key}, review the short key")
+        seen.add(key)
+        if views[key][0].strftime("%y%j") != year + tag[:3]:
+            raise AssertionError(f"Date mismatch for {key}")
+
+    # Repeated short labels in these three launch views must stay together.
+    places = {}
+    for key, (day, group, _, _) in views.items():
+        source, label = key.split(":")
+        if source in {"S01", "S19A", "S06"}:
+            if places.setdefault(label, (day, group)) != (day, group):
+                raise AssertionError(f"Split label {label} across register rows")
+
+    by_source = Counter(key.split(":")[0] for key in views)
+    groups = {row[1] for row in views.values()}
+    dates = {row[0] for row in views.values()}
+    counts = ", ".join(f"{key} {n}" for key, n in sorted(by_source.items()))
+    summary = f"{len(views)} views, {len(groups)} groups, {len(dates)} dates. {counts}."
+    doc = TOOL.with_name("encounter-register.md").read_text(encoding="utf-8")
+    if doc.splitlines().count(summary) != 1:
+        raise AssertionError(f"Check the register summary in encounter-register.md. Expected {summary}")
+    print(summary)
+
+
 def main() -> None:
-    # 1. Live tools/encounters.csv parses cleanly via CLI.
-    # Note: `tools/encounters.py --self-test` is intentionally not called here
-    # because it currently fails on `main` with:
-    #   S06 inventory mismatch: ['S06:061a', 'S06:061c', 'S06:090c', 'S06:115a', 'S06:134a']
-    # (left for a separate inventory-sync PR).
-    r_live = run([])
-    assert r_live.returncode == 0, r_live.stderr
-    assert "Inventory check only." in r_live.stdout
+    # 1. Live tools/encounters.csv, S06 manifest and documented counts.
+    check_register()
 
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
@@ -95,11 +139,7 @@ def main() -> None:
         r_em = run(["--inventory", str(empty_inv)])
         assert r_em.returncode != 0 and "Empty inventory" in r_em.stderr, r_em.stderr
 
-    print(
-        "All encounters tests passed "
-        "(note: tools/encounters.py --self-test is intentionally not called here "
-        "due to pre-existing S06 inventory mismatch on main)."
-    )
+    print("All encounters tests passed.")
 
 
 if __name__ == "__main__":

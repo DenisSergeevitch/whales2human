@@ -1,0 +1,1864 @@
+{
+  "delayed": {
+    "no_bad": {
+      "counts": {
+        "ambiguous": 56,
+        "emitter": 16,
+        "recipient": 16
+      },
+      "multiple": 0,
+      "n": 2503,
+      "no_trigger": 2415,
+      "paired": 16,
+      "predictions": {
+        "activity": {
+          "baseline_all": 0.2158612936,
+          "emitter": {
+            "all_gain": 0.000300329,
+            "baseline": 0.2260886859,
+            "boosted": 0.1791059716,
+            "boosted_all": 0.2155609647,
+            "by_tag": {
+              "a": {
+                "all_gain": 9.25975e-05,
+                "baseline": 0.186689074,
+                "boosted": 0.1480604865,
+                "events": 3,
+                "gain": 0.0386285875,
+                "n": 6,
+                "oracle_all": 0.0004475168,
+                "positive_oracle_all": 0.0003857548,
+                "sum": 0.2317715252,
+                "win_tie_loss": [
+                  3,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": 0.0002077315,
+                "baseline": 0.249728453,
+                "boosted": 0.1977332627,
+                "events": 7,
+                "gain": 0.0519951903,
+                "n": 10,
+                "oracle_all": 0.0009977166,
+                "positive_oracle_all": 0.0007345831,
+                "sum": 0.5199519027,
+                "win_tie_loss": [
+                  7,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 10,
+            "gain": 0.0469827142,
+            "n": 16,
+            "oracle_all": 0.0014452333,
+            "paired": {
+              "all_gain": 0.000300329,
+              "baseline": 0.2260886859,
+              "boosted": 0.1791059716,
+              "events": 10,
+              "gain": 0.0469827142,
+              "n": 16,
+              "oracle_all": 0.0014452333,
+              "positive_oracle_all": 0.0011203379,
+              "sum": 0.7517234279,
+              "win_tie_loss": [
+                10,
+                0,
+                6
+              ]
+            },
+            "positive_oracle_all": 0.0011203379,
+            "sum": 0.7517234279,
+            "win_tie_loss": [
+              10,
+              0,
+              6
+            ]
+          },
+          "recipient": {
+            "all_gain": -8.53246e-05,
+            "baseline": 0.1310806528,
+            "blocks": 10,
+            "boosted": 0.144428622,
+            "boosted_all": 0.2159466183,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.000125457,
+                "baseline": 0.1015391528,
+                "boosted": 0.0701372606,
+                "events": 6,
+                "gain": 0.0314018922,
+                "n": 10,
+                "oracle_all": 0.0004056698,
+                "positive_oracle_all": 0.0003692179,
+                "sum": 0.3140189224,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -0.0002107816,
+                "baseline": 0.1803164862,
+                "boosted": 0.2682475576,
+                "events": 2,
+                "gain": -0.0879310714,
+                "n": 6,
+                "oracle_all": 0.0004322409,
+                "positive_oracle_all": 0.0001199862,
+                "sum": -0.5275864284,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  4
+                ]
+              }
+            },
+            "events": 8,
+            "gain": -0.0133479691,
+            "leave_block_gain": [
+              -0.0197182547,
+              -0.0164003822,
+              -0.0131298365,
+              -0.0009946765,
+              0.0093931607,
+              -0.007224129,
+              -0.0219299313,
+              -0.0157770032,
+              -0.0158249044,
+              -0.0276438734
+            ],
+            "n": 16,
+            "oracle_all": 0.0008379107,
+            "paired": {
+              "all_gain": -8.53246e-05,
+              "baseline": 0.1310806528,
+              "boosted": 0.144428622,
+              "events": 8,
+              "gain": -0.0133479691,
+              "n": 16,
+              "oracle_all": 0.0008379107,
+              "positive_oracle_all": 0.0004892041,
+              "sum": -0.2135675059,
+              "win_tie_loss": [
+                8,
+                0,
+                8
+              ]
+            },
+            "positive_oracle_all": 0.0004892041,
+            "sum": -0.2135675059,
+            "win_tie_loss": [
+              8,
+              0,
+              8
+            ]
+          }
+        },
+        "own": {
+          "baseline_all": 0.2108117556,
+          "emitter": {
+            "all_gain": 0.0003014516,
+            "baseline": 0.2497093688,
+            "boosted": 0.2025510319,
+            "boosted_all": 0.210510304,
+            "by_tag": {
+              "a": {
+                "all_gain": 9.89782e-05,
+                "baseline": 0.226571271,
+                "boosted": 0.1852808631,
+                "events": 3,
+                "gain": 0.0412904079,
+                "n": 6,
+                "oracle_all": 0.0005431193,
+                "positive_oracle_all": 0.0004774792,
+                "sum": 0.2477424473,
+                "win_tie_loss": [
+                  3,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": 0.0002024734,
+                "baseline": 0.2635922276,
+                "boosted": 0.2129131333,
+                "events": 7,
+                "gain": 0.0506790943,
+                "n": 10,
+                "oracle_all": 0.0010531052,
+                "positive_oracle_all": 0.0007661752,
+                "sum": 0.5067909432,
+                "win_tie_loss": [
+                  7,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 10,
+            "gain": 0.0471583369,
+            "n": 16,
+            "oracle_all": 0.0015962245,
+            "paired": {
+              "all_gain": 0.0003014516,
+              "baseline": 0.2497093688,
+              "boosted": 0.2025510319,
+              "events": 10,
+              "gain": 0.0471583369,
+              "n": 16,
+              "oracle_all": 0.0015962245,
+              "positive_oracle_all": 0.0012436544,
+              "sum": 0.7545333905,
+              "win_tie_loss": [
+                10,
+                0,
+                6
+              ]
+            },
+            "positive_oracle_all": 0.0012436544,
+            "sum": 0.7545333905,
+            "win_tie_loss": [
+              10,
+              0,
+              6
+            ]
+          },
+          "recipient": {
+            "all_gain": -4.50604e-05,
+            "baseline": 0.1251487105,
+            "blocks": 10,
+            "boosted": 0.1321978495,
+            "boosted_all": 0.210856816,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001119867,
+                "baseline": 0.1083576764,
+                "boosted": 0.0803274133,
+                "events": 6,
+                "gain": 0.0280302632,
+                "n": 10,
+                "oracle_all": 0.0004329112,
+                "positive_oracle_all": 0.0003719993,
+                "sum": 0.2803026316,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -0.0001570471,
+                "baseline": 0.1531337672,
+                "boosted": 0.2186485766,
+                "events": 2,
+                "gain": -0.0655148094,
+                "n": 6,
+                "oracle_all": 0.0003670805,
+                "positive_oracle_all": 0.0001498474,
+                "sum": -0.3930888566,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  4
+                ]
+              }
+            },
+            "events": 8,
+            "gain": -0.0070491391,
+            "leave_block_gain": [
+              -0.0142613097,
+              -0.0103947594,
+              -0.004306092,
+              0.0050865835,
+              0.0151492387,
+              -0.0035139243,
+              -0.0178641663,
+              -0.0085130871,
+              -0.0082310764,
+              -0.0195788759
+            ],
+            "n": 16,
+            "oracle_all": 0.0007999918,
+            "paired": {
+              "all_gain": -4.50604e-05,
+              "baseline": 0.1251487105,
+              "boosted": 0.1321978495,
+              "events": 8,
+              "gain": -0.0070491391,
+              "n": 16,
+              "oracle_all": 0.0007999918,
+              "positive_oracle_all": 0.0005218467,
+              "sum": -0.1127862249,
+              "win_tie_loss": [
+                8,
+                0,
+                8
+              ]
+            },
+            "positive_oracle_all": 0.0005218467,
+            "sum": -0.1127862249,
+            "win_tie_loss": [
+              8,
+              0,
+              8
+            ]
+          }
+        },
+        "pair": {
+          "baseline_all": 0.2120425732,
+          "emitter": {
+            "all_gain": 0.0003314363,
+            "baseline": 0.2313031302,
+            "boosted": 0.1794540614,
+            "boosted_all": 0.2117111369,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001125788,
+                "baseline": 0.1961991451,
+                "boosted": 0.1492350267,
+                "events": 3,
+                "gain": 0.0469641185,
+                "n": 6,
+                "oracle_all": 0.0004703136,
+                "positive_oracle_all": 0.0004189999,
+                "sum": 0.2817847107,
+                "win_tie_loss": [
+                  3,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": 0.0002188575,
+                "baseline": 0.2523655212,
+                "boosted": 0.1975854823,
+                "events": 7,
+                "gain": 0.054780039,
+                "n": 10,
+                "oracle_all": 0.0010082522,
+                "positive_oracle_all": 0.0007650887,
+                "sum": 0.5478003898,
+                "win_tie_loss": [
+                  7,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 10,
+            "gain": 0.0518490688,
+            "n": 16,
+            "oracle_all": 0.0014785658,
+            "paired": {
+              "all_gain": 0.0003314363,
+              "baseline": 0.2313031302,
+              "boosted": 0.1794540614,
+              "events": 10,
+              "gain": 0.0518490688,
+              "n": 16,
+              "oracle_all": 0.0014785658,
+              "positive_oracle_all": 0.0011840886,
+              "sum": 0.8295851005,
+              "win_tie_loss": [
+                10,
+                0,
+                6
+              ]
+            },
+            "positive_oracle_all": 0.0011840886,
+            "sum": 0.8295851005,
+            "win_tie_loss": [
+              10,
+              0,
+              6
+            ]
+          },
+          "recipient": {
+            "all_gain": -4.82523e-05,
+            "baseline": 0.1270614164,
+            "blocks": 10,
+            "boosted": 0.1346098919,
+            "boosted_all": 0.2120908255,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001371556,
+                "baseline": 0.1091201156,
+                "boosted": 0.0747900613,
+                "events": 6,
+                "gain": 0.0343300543,
+                "n": 10,
+                "oracle_all": 0.0004359573,
+                "positive_oracle_all": 0.0003984769,
+                "sum": 0.3433005426,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -0.000185408,
+                "baseline": 0.1569635846,
+                "boosted": 0.2343096096,
+                "events": 2,
+                "gain": -0.077346025,
+                "n": 6,
+                "oracle_all": 0.0003762611,
+                "positive_oracle_all": 0.0001276734,
+                "sum": -0.4640761503,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  4
+                ]
+              }
+            },
+            "events": 8,
+            "gain": -0.0075484755,
+            "leave_block_gain": [
+              -0.0135742638,
+              -0.0102560646,
+              -0.0071179359,
+              0.0037923783,
+              0.0153232957,
+              -0.0017717512,
+              -0.0175959007,
+              -0.0095128716,
+              -0.0092117347,
+              -0.0214927199
+            ],
+            "n": 16,
+            "oracle_all": 0.0008122184,
+            "paired": {
+              "all_gain": -4.82523e-05,
+              "baseline": 0.1270614164,
+              "boosted": 0.1346098919,
+              "events": 8,
+              "gain": -0.0075484755,
+              "n": 16,
+              "oracle_all": 0.0008122184,
+              "positive_oracle_all": 0.0005261503,
+              "sum": -0.1207756077,
+              "win_tie_loss": [
+                8,
+                0,
+                8
+              ]
+            },
+            "positive_oracle_all": 0.0005261503,
+            "sum": -0.1207756077,
+            "win_tie_loss": [
+              8,
+              0,
+              8
+            ]
+          }
+        }
+      }
+    },
+    "one_bad": {
+      "counts": {
+        "ambiguous": 62,
+        "emitter": 13,
+        "recipient": 13
+      },
+      "multiple": 0,
+      "n": 2503,
+      "no_trigger": 2415,
+      "paired": 13,
+      "predictions": {
+        "activity": {
+          "baseline_all": 0.2158612936,
+          "emitter": {
+            "all_gain": 0.0002599382,
+            "baseline": 0.2600710097,
+            "boosted": 0.2100229155,
+            "boosted_all": 0.2156013555,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001076962,
+                "baseline": 0.2204476666,
+                "boosted": 0.1665349261,
+                "events": 3,
+                "gain": 0.0539127405,
+                "n": 5,
+                "oracle_all": 0.0004403669,
+                "positive_oracle_all": 0.0003857548,
+                "sum": 0.2695637025,
+                "win_tie_loss": [
+                  3,
+                  0,
+                  2
+                ]
+              },
+              "b": {
+                "all_gain": 0.0001522419,
+                "baseline": 0.2848355991,
+                "boosted": 0.2372029089,
+                "events": 5,
+                "gain": 0.0476326902,
+                "n": 8,
+                "oracle_all": 0.0009103815,
+                "positive_oracle_all": 0.000647248,
+                "sum": 0.3810615219,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 8,
+            "gain": 0.0500480942,
+            "n": 13,
+            "oracle_all": 0.0013507484,
+            "paired": {
+              "all_gain": 0.0002599382,
+              "baseline": 0.2600710097,
+              "boosted": 0.2100229155,
+              "events": 8,
+              "gain": 0.0500480942,
+              "n": 13,
+              "oracle_all": 0.0013507484,
+              "positive_oracle_all": 0.0010330029,
+              "sum": 0.6506252244,
+              "win_tie_loss": [
+                8,
+                0,
+                5
+              ]
+            },
+            "positive_oracle_all": 0.0010330029,
+            "sum": 0.6506252244,
+            "win_tie_loss": [
+              8,
+              0,
+              5
+            ]
+          },
+          "recipient": {
+            "all_gain": 4.10102e-05,
+            "baseline": 0.1388222373,
+            "blocks": 10,
+            "boosted": 0.1309261972,
+            "boosted_all": 0.2158202834,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001780125,
+                "baseline": 0.1164518021,
+                "boosted": 0.0607561348,
+                "events": 6,
+                "gain": 0.0556956673,
+                "n": 8,
+                "oracle_all": 0.0003721991,
+                "positive_oracle_all": 0.0003692179,
+                "sum": 0.4455653385,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  2
+                ]
+              },
+              "b": {
+                "all_gain": -0.0001370023,
+                "baseline": 0.1746149337,
+                "boosted": 0.2431982972,
+                "events": 2,
+                "gain": -0.0685833635,
+                "n": 5,
+                "oracle_all": 0.0003488113,
+                "positive_oracle_all": 0.0001199862,
+                "sum": -0.3429168173,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 8,
+            "gain": 0.0078960401,
+            "leave_block_gain": [
+              0.0017035172,
+              0.0058508578,
+              0.00993904,
+              0.0157030448,
+              0.0219208888,
+              0.0195525656,
+              -0.0010610785,
+              0.0066300816,
+              0.0086061242,
+              -0.0082035061
+            ],
+            "n": 13,
+            "oracle_all": 0.0007210104,
+            "paired": {
+              "all_gain": 4.10102e-05,
+              "baseline": 0.1388222373,
+              "boosted": 0.1309261972,
+              "events": 8,
+              "gain": 0.0078960401,
+              "n": 13,
+              "oracle_all": 0.0007210104,
+              "positive_oracle_all": 0.0004892041,
+              "sum": 0.1026485211,
+              "win_tie_loss": [
+                8,
+                0,
+                5
+              ]
+            },
+            "positive_oracle_all": 0.0004892041,
+            "sum": 0.1026485211,
+            "win_tie_loss": [
+              8,
+              0,
+              5
+            ]
+          }
+        },
+        "own": {
+          "baseline_all": 0.2108117556,
+          "emitter": {
+            "all_gain": 0.0002424971,
+            "baseline": 0.2815689691,
+            "boosted": 0.234878958,
+            "boosted_all": 0.2105692585,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001156951,
+                "baseline": 0.2678335607,
+                "boosted": 0.2099165914,
+                "events": 3,
+                "gain": 0.0579169693,
+                "n": 5,
+                "oracle_all": 0.0005350251,
+                "positive_oracle_all": 0.0004774792,
+                "sum": 0.2895848463,
+                "win_tie_loss": [
+                  3,
+                  0,
+                  2
+                ]
+              },
+              "b": {
+                "all_gain": 0.000126802,
+                "baseline": 0.2901535993,
+                "boosted": 0.2504804372,
+                "events": 5,
+                "gain": 0.0396731621,
+                "n": 8,
+                "oracle_all": 0.0009273787,
+                "positive_oracle_all": 0.0006404487,
+                "sum": 0.3173852971,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 8,
+            "gain": 0.046690011,
+            "n": 13,
+            "oracle_all": 0.0014624038,
+            "paired": {
+              "all_gain": 0.0002424971,
+              "baseline": 0.2815689691,
+              "boosted": 0.234878958,
+              "events": 8,
+              "gain": 0.046690011,
+              "n": 13,
+              "oracle_all": 0.0014624038,
+              "positive_oracle_all": 0.0011179278,
+              "sum": 0.6069701434,
+              "win_tie_loss": [
+                8,
+                0,
+                5
+              ]
+            },
+            "positive_oracle_all": 0.0011179278,
+            "sum": 0.6069701434,
+            "win_tie_loss": [
+              8,
+              0,
+              5
+            ]
+          },
+          "recipient": {
+            "all_gain": 8.94436e-05,
+            "baseline": 0.1317982477,
+            "blocks": 10,
+            "boosted": 0.1145769071,
+            "boosted_all": 0.2107223119,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001795868,
+                "baseline": 0.1195779796,
+                "boosted": 0.0633897481,
+                "events": 6,
+                "gain": 0.0561882316,
+                "n": 8,
+                "oracle_all": 0.0003821909,
+                "positive_oracle_all": 0.0003719993,
+                "sum": 0.4495058526,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  2
+                ]
+              },
+              "b": {
+                "all_gain": -9.01432e-05,
+                "baseline": 0.1513506766,
+                "boosted": 0.1964763615,
+                "events": 2,
+                "gain": -0.0451256849,
+                "n": 5,
+                "oracle_all": 0.0003023385,
+                "positive_oracle_all": 0.0001498474,
+                "sum": -0.2256284243,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 8,
+            "gain": 0.0172213406,
+            "leave_block_gain": [
+              0.0102286673,
+              0.0150618551,
+              0.0226726895,
+              0.0207726758,
+              0.0317743802,
+              0.0261335193,
+              0.0057250965,
+              0.0174139455,
+              0.0201298712,
+              0.0035817096
+            ],
+            "n": 13,
+            "oracle_all": 0.0006845295,
+            "paired": {
+              "all_gain": 8.94436e-05,
+              "baseline": 0.1317982477,
+              "boosted": 0.1145769071,
+              "events": 8,
+              "gain": 0.0172213406,
+              "n": 13,
+              "oracle_all": 0.0006845295,
+              "positive_oracle_all": 0.0005218467,
+              "sum": 0.2238774283,
+              "win_tie_loss": [
+                8,
+                0,
+                5
+              ]
+            },
+            "positive_oracle_all": 0.0005218467,
+            "sum": 0.2238774283,
+            "win_tie_loss": [
+              8,
+              0,
+              5
+            ]
+          }
+        },
+        "pair": {
+          "baseline_all": 0.2120425732,
+          "emitter": {
+            "all_gain": 0.0002833574,
+            "baseline": 0.2642826779,
+            "boosted": 0.2097254832,
+            "boosted_all": 0.2117592158,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001265216,
+                "baseline": 0.2321871807,
+                "boosted": 0.1688504772,
+                "events": 3,
+                "gain": 0.0633367035,
+                "n": 5,
+                "oracle_all": 0.0004638178,
+                "positive_oracle_all": 0.0004189999,
+                "sum": 0.3166835176,
+                "win_tie_loss": [
+                  3,
+                  0,
+                  2
+                ]
+              },
+              "b": {
+                "all_gain": 0.0001568358,
+                "baseline": 0.2843423637,
+                "boosted": 0.2352723619,
+                "events": 5,
+                "gain": 0.0490700018,
+                "n": 8,
+                "oracle_all": 0.000908805,
+                "positive_oracle_all": 0.0006656416,
+                "sum": 0.3925600141,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 8,
+            "gain": 0.0545571947,
+            "n": 13,
+            "oracle_all": 0.0013726228,
+            "paired": {
+              "all_gain": 0.0002833574,
+              "baseline": 0.2642826779,
+              "boosted": 0.2097254832,
+              "events": 8,
+              "gain": 0.0545571947,
+              "n": 13,
+              "oracle_all": 0.0013726228,
+              "positive_oracle_all": 0.0010846415,
+              "sum": 0.7092435317,
+              "win_tie_loss": [
+                8,
+                0,
+                5
+              ]
+            },
+            "positive_oracle_all": 0.0010846415,
+            "sum": 0.7092435317,
+            "win_tie_loss": [
+              8,
+              0,
+              5
+            ]
+          },
+          "recipient": {
+            "all_gain": 7.57812e-05,
+            "baseline": 0.1353871397,
+            "blocks": 10,
+            "boosted": 0.1207963453,
+            "boosted_all": 0.211966792,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.000190484,
+                "baseline": 0.1254602681,
+                "boosted": 0.0658625957,
+                "events": 6,
+                "gain": 0.0595976724,
+                "n": 8,
+                "oracle_all": 0.0004009917,
+                "positive_oracle_all": 0.0003984769,
+                "sum": 0.4767813791,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  2
+                ]
+              },
+              "b": {
+                "all_gain": -0.0001147028,
+                "baseline": 0.1512701342,
+                "boosted": 0.2086903446,
+                "events": 2,
+                "gain": -0.0574202103,
+                "n": 5,
+                "oracle_all": 0.0003021777,
+                "positive_oracle_all": 0.0001276734,
+                "sum": -0.2871010516,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  3
+                ]
+              }
+            },
+            "events": 8,
+            "gain": 0.0145907944,
+            "leave_block_gain": [
+              0.0089034982,
+              0.0130512472,
+              0.0169739081,
+              0.0202257853,
+              0.0290005814,
+              0.0259683108,
+              0.003876452,
+              0.0139802384,
+              0.0164992409,
+              -0.0009945719
+            ],
+            "n": 13,
+            "oracle_all": 0.0007031693,
+            "paired": {
+              "all_gain": 7.57812e-05,
+              "baseline": 0.1353871397,
+              "boosted": 0.1207963453,
+              "events": 8,
+              "gain": 0.0145907944,
+              "n": 13,
+              "oracle_all": 0.0007031693,
+              "positive_oracle_all": 0.0005261503,
+              "sum": 0.1896803275,
+              "win_tie_loss": [
+                8,
+                0,
+                5
+              ]
+            },
+            "positive_oracle_all": 0.0005261503,
+            "sum": 0.1896803275,
+            "win_tie_loss": [
+              8,
+              0,
+              5
+            ]
+          }
+        }
+      }
+    },
+    "prefix_checked": 88
+  },
+  "nominal": {
+    "no_bad": {
+      "counts": {
+        "ambiguous": 56,
+        "emitter": 16,
+        "recipient": 16
+      },
+      "multiple": 0,
+      "n": 2503,
+      "no_trigger": 2415,
+      "paired": 16,
+      "predictions": {
+        "activity": {
+          "baseline_all": 0.2158612936,
+          "emitter": {
+            "all_gain": -9.19539e-05,
+            "baseline": 0.1937252014,
+            "boosted": 0.2081102474,
+            "boosted_all": 0.2159532476,
+            "by_tag": {
+              "a": {
+                "all_gain": -4.09502e-05,
+                "baseline": 0.1817482072,
+                "boosted": 0.1988312704,
+                "events": 2,
+                "gain": -0.0170830632,
+                "n": 6,
+                "oracle_all": 0.0004356729,
+                "positive_oracle_all": 0.0002921164,
+                "sum": -0.1024983791,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -5.10037e-05,
+                "baseline": 0.2009113979,
+                "boosted": 0.2136776337,
+                "events": 5,
+                "gain": -0.0127662358,
+                "n": 10,
+                "oracle_all": 0.0008026824,
+                "positive_oracle_all": 0.0004905712,
+                "sum": -0.1276623576,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  5
+                ]
+              }
+            },
+            "events": 7,
+            "gain": -0.014385046,
+            "n": 16,
+            "oracle_all": 0.0012383553,
+            "paired": {
+              "all_gain": -9.19539e-05,
+              "baseline": 0.1937252014,
+              "boosted": 0.2081102474,
+              "events": 7,
+              "gain": -0.014385046,
+              "n": 16,
+              "oracle_all": 0.0012383553,
+              "positive_oracle_all": 0.0007826876,
+              "sum": -0.2301607368,
+              "win_tie_loss": [
+                7,
+                0,
+                9
+              ]
+            },
+            "positive_oracle_all": 0.0007826876,
+            "sum": -0.2301607368,
+            "win_tie_loss": [
+              7,
+              0,
+              9
+            ]
+          },
+          "recipient": {
+            "all_gain": 0.0001108143,
+            "baseline": 0.224356456,
+            "blocks": 10,
+            "boosted": 0.2070209517,
+            "boosted_all": 0.2157504794,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001561481,
+                "baseline": 0.2777345721,
+                "boosted": 0.238650705,
+                "events": 6,
+                "gain": 0.0390838671,
+                "n": 10,
+                "oracle_all": 0.0011096068,
+                "positive_oracle_all": 0.0008526879,
+                "sum": 0.3908386712,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -4.53338e-05,
+                "baseline": 0.1353929292,
+                "boosted": 0.1543046963,
+                "events": 4,
+                "gain": -0.0189117671,
+                "n": 6,
+                "oracle_all": 0.0003245536,
+                "positive_oracle_all": 0.0001581294,
+                "sum": -0.1134706024,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  2
+                ]
+              }
+            },
+            "events": 10,
+            "gain": 0.0173355043,
+            "leave_block_gain": [
+              0.0267798565,
+              0.0105398742,
+              0.0108809229,
+              -0.0040971749,
+              0.0264398671,
+              0.0321522035,
+              0.0304738256,
+              0.0129903084,
+              0.0159875791,
+              0.0084261205
+            ],
+            "n": 16,
+            "oracle_all": 0.0014341603,
+            "paired": {
+              "all_gain": 0.0001108143,
+              "baseline": 0.224356456,
+              "boosted": 0.2070209517,
+              "events": 10,
+              "gain": 0.0173355043,
+              "n": 16,
+              "oracle_all": 0.0014341603,
+              "positive_oracle_all": 0.0010108173,
+              "sum": 0.2773680688,
+              "win_tie_loss": [
+                10,
+                0,
+                6
+              ]
+            },
+            "positive_oracle_all": 0.0010108173,
+            "sum": 0.2773680688,
+            "win_tie_loss": [
+              10,
+              0,
+              6
+            ]
+          }
+        },
+        "own": {
+          "baseline_all": 0.2108117556,
+          "emitter": {
+            "all_gain": -0.0001078432,
+            "baseline": 0.1972611564,
+            "boosted": 0.214131874,
+            "boosted_all": 0.2109195988,
+            "by_tag": {
+              "a": {
+                "all_gain": -4.16062e-05,
+                "baseline": 0.1626370117,
+                "boosted": 0.1799937236,
+                "events": 2,
+                "gain": -0.0173567118,
+                "n": 6,
+                "oracle_all": 0.000389861,
+                "positive_oracle_all": 0.0002561871,
+                "sum": -0.104140271,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -6.6237e-05,
+                "baseline": 0.2180356432,
+                "boosted": 0.2346147642,
+                "events": 5,
+                "gain": -0.016579121,
+                "n": 10,
+                "oracle_all": 0.0008710973,
+                "positive_oracle_all": 0.0004884975,
+                "sum": -0.1657912103,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  5
+                ]
+              }
+            },
+            "events": 7,
+            "gain": -0.0168707176,
+            "n": 16,
+            "oracle_all": 0.0012609583,
+            "paired": {
+              "all_gain": -0.0001078432,
+              "baseline": 0.1972611564,
+              "boosted": 0.214131874,
+              "events": 7,
+              "gain": -0.0168707176,
+              "n": 16,
+              "oracle_all": 0.0012609583,
+              "positive_oracle_all": 0.0007446846,
+              "sum": -0.2699314813,
+              "win_tie_loss": [
+                7,
+                0,
+                9
+              ]
+            },
+            "positive_oracle_all": 0.0007446846,
+            "sum": -0.2699314813,
+            "win_tie_loss": [
+              7,
+              0,
+              9
+            ]
+          },
+          "recipient": {
+            "all_gain": 0.0001362354,
+            "baseline": 0.2089753427,
+            "blocks": 10,
+            "boosted": 0.1876630205,
+            "boosted_all": 0.2106755202,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001270228,
+                "baseline": 0.243233002,
+                "boosted": 0.2114391862,
+                "events": 6,
+                "gain": 0.0317938159,
+                "n": 10,
+                "oracle_all": 0.0009717659,
+                "positive_oracle_all": 0.0007314681,
+                "sum": 0.3179381587,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": 9.2125e-06,
+                "baseline": 0.1518792439,
+                "boosted": 0.1480360776,
+                "events": 4,
+                "gain": 0.0038431662,
+                "n": 6,
+                "oracle_all": 0.0003640733,
+                "positive_oracle_all": 0.0002352806,
+                "sum": 0.0230589974,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  2
+                ]
+              }
+            },
+            "events": 10,
+            "gain": 0.0213123223,
+            "leave_block_gain": [
+              0.0303982246,
+              0.0158956568,
+              0.0177195451,
+              -0.0053921019,
+              0.0269852092,
+              0.0359120295,
+              0.0353605886,
+              0.0176456993,
+              0.0231870311,
+              0.0115469422
+            ],
+            "n": 16,
+            "oracle_all": 0.0013358392,
+            "paired": {
+              "all_gain": 0.0001362354,
+              "baseline": 0.2089753427,
+              "boosted": 0.1876630205,
+              "events": 10,
+              "gain": 0.0213123223,
+              "n": 16,
+              "oracle_all": 0.0013358392,
+              "positive_oracle_all": 0.0009667487,
+              "sum": 0.3409971561,
+              "win_tie_loss": [
+                10,
+                0,
+                6
+              ]
+            },
+            "positive_oracle_all": 0.0009667487,
+            "sum": 0.3409971561,
+            "win_tie_loss": [
+              10,
+              0,
+              6
+            ]
+          }
+        },
+        "pair": {
+          "baseline_all": 0.2120425732,
+          "emitter": {
+            "all_gain": -6.03688e-05,
+            "baseline": 0.1886776075,
+            "boosted": 0.1981215573,
+            "boosted_all": 0.212102942,
+            "by_tag": {
+              "a": {
+                "all_gain": -1.97193e-05,
+                "baseline": 0.1679558989,
+                "boosted": 0.1761821536,
+                "events": 2,
+                "gain": -0.0082262547,
+                "n": 6,
+                "oracle_all": 0.000402611,
+                "positive_oracle_all": 0.0002881529,
+                "sum": -0.0493575281,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -4.06495e-05,
+                "baseline": 0.2011106327,
+                "boosted": 0.2112851996,
+                "events": 5,
+                "gain": -0.0101745669,
+                "n": 10,
+                "oracle_all": 0.0008034784,
+                "positive_oracle_all": 0.0005011719,
+                "sum": -0.101745669,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  5
+                ]
+              }
+            },
+            "events": 7,
+            "gain": -0.0094439498,
+            "n": 16,
+            "oracle_all": 0.0012060894,
+            "paired": {
+              "all_gain": -6.03688e-05,
+              "baseline": 0.1886776075,
+              "boosted": 0.1981215573,
+              "events": 7,
+              "gain": -0.0094439498,
+              "n": 16,
+              "oracle_all": 0.0012060894,
+              "positive_oracle_all": 0.0007893248,
+              "sum": -0.1511031971,
+              "win_tie_loss": [
+                7,
+                0,
+                9
+              ]
+            },
+            "positive_oracle_all": 0.0007893248,
+            "sum": -0.1511031971,
+            "win_tie_loss": [
+              7,
+              0,
+              9
+            ]
+          },
+          "recipient": {
+            "all_gain": 0.0001377001,
+            "baseline": 0.2247574004,
+            "blocks": 10,
+            "boosted": 0.2032159483,
+            "boosted_all": 0.2119048731,
+            "by_tag": {
+              "a": {
+                "all_gain": 0.0001515344,
+                "baseline": 0.2717328022,
+                "boosted": 0.2338037315,
+                "events": 6,
+                "gain": 0.0379290707,
+                "n": 10,
+                "oracle_all": 0.0010856285,
+                "positive_oracle_all": 0.0008461558,
+                "sum": 0.3792907068,
+                "win_tie_loss": [
+                  6,
+                  0,
+                  4
+                ]
+              },
+              "b": {
+                "all_gain": -1.38344e-05,
+                "baseline": 0.1464650641,
+                "boosted": 0.1522363098,
+                "events": 4,
+                "gain": -0.0057712457,
+                "n": 6,
+                "oracle_all": 0.0003510948,
+                "positive_oracle_all": 0.000206533,
+                "sum": -0.0346274742,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  2
+                ]
+              }
+            },
+            "events": 10,
+            "gain": 0.021541452,
+            "leave_block_gain": [
+              0.0310275015,
+              0.0151674629,
+              0.0155296218,
+              -0.0016598267,
+              0.0288588222,
+              0.0366002824,
+              0.0355292696,
+              0.0172880389,
+              0.0211814842,
+              0.0127193567
+            ],
+            "n": 16,
+            "oracle_all": 0.0014367233,
+            "paired": {
+              "all_gain": 0.0001377001,
+              "baseline": 0.2247574004,
+              "boosted": 0.2032159483,
+              "events": 10,
+              "gain": 0.021541452,
+              "n": 16,
+              "oracle_all": 0.0014367233,
+              "positive_oracle_all": 0.0010526888,
+              "sum": 0.3446632326,
+              "win_tie_loss": [
+                10,
+                0,
+                6
+              ]
+            },
+            "positive_oracle_all": 0.0010526888,
+            "sum": 0.3446632326,
+            "win_tie_loss": [
+              10,
+              0,
+              6
+            ]
+          }
+        }
+      }
+    },
+    "one_bad": {
+      "counts": {
+        "ambiguous": 62,
+        "emitter": 13,
+        "recipient": 13
+      },
+      "multiple": 0,
+      "n": 2503,
+      "no_trigger": 2415,
+      "paired": 13,
+      "predictions": {
+        "activity": {
+          "baseline_all": 0.2158612936,
+          "emitter": {
+            "all_gain": -5.46753e-05,
+            "baseline": 0.2171471247,
+            "boosted": 0.2276742324,
+            "boosted_all": 0.215915969,
+            "by_tag": {
+              "a": {
+                "all_gain": -2.50841e-05,
+                "baseline": 0.2142965357,
+                "boosted": 0.2268536155,
+                "events": 2,
+                "gain": -0.0125570798,
+                "n": 5,
+                "oracle_all": 0.0004280794,
+                "positive_oracle_all": 0.0002921164,
+                "sum": -0.0627853991,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": -2.95913e-05,
+                "baseline": 0.2189287429,
+                "boosted": 0.228187118,
+                "events": 4,
+                "gain": -0.0092583751,
+                "n": 8,
+                "oracle_all": 0.0006997323,
+                "positive_oracle_all": 0.0004337473,
+                "sum": -0.0740670011,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  4
+                ]
+              }
+            },
+            "events": 6,
+            "gain": -0.0105271077,
+            "n": 13,
+            "oracle_all": 0.0011278117,
+            "paired": {
+              "all_gain": -5.46753e-05,
+              "baseline": 0.2171471247,
+              "boosted": 0.2276742324,
+              "events": 6,
+              "gain": -0.0105271077,
+              "n": 13,
+              "oracle_all": 0.0011278117,
+              "positive_oracle_all": 0.0007258637,
+              "sum": -0.1368524002,
+              "win_tie_loss": [
+                6,
+                0,
+                7
+              ]
+            },
+            "positive_oracle_all": 0.0007258637,
+            "sum": -0.1368524002,
+            "win_tie_loss": [
+              6,
+              0,
+              7
+            ]
+          },
+          "recipient": {
+            "all_gain": 0.0001087212,
+            "baseline": 0.2107725439,
+            "blocks": 10,
+            "boosted": 0.1898395358,
+            "boosted_all": 0.2157525725,
+            "by_tag": {
+              "a": {
+                "all_gain": 8.6451e-05,
+                "baseline": 0.2617122238,
+                "boosted": 0.2346638797,
+                "events": 5,
+                "gain": 0.0270483441,
+                "n": 8,
+                "oracle_all": 0.0008364753,
+                "positive_oracle_all": 0.0005817926,
+                "sum": 0.2163867527,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": 2.22702e-05,
+                "baseline": 0.129269056,
+                "boosted": 0.1181205855,
+                "events": 4,
+                "gain": 0.0111484705,
+                "n": 5,
+                "oracle_all": 0.0002582282,
+                "positive_oracle_all": 0.0001581294,
+                "sum": 0.0557423525,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  1
+                ]
+              }
+            },
+            "events": 9,
+            "gain": 0.0209330081,
+            "leave_block_gain": [
+              0.0330382404,
+              0.0127382624,
+              0.0131645733,
+              0.0109133506,
+              0.0163088518,
+              0.0404447169,
+              0.0376557017,
+              0.0158013052,
+              0.0198715585,
+              0.0100960704
+            ],
+            "n": 13,
+            "oracle_all": 0.0010947036,
+            "paired": {
+              "all_gain": 0.0001087212,
+              "baseline": 0.2107725439,
+              "boosted": 0.1898395358,
+              "events": 9,
+              "gain": 0.0209330081,
+              "n": 13,
+              "oracle_all": 0.0010947036,
+              "positive_oracle_all": 0.000739922,
+              "sum": 0.2721291052,
+              "win_tie_loss": [
+                9,
+                0,
+                4
+              ]
+            },
+            "positive_oracle_all": 0.000739922,
+            "sum": 0.2721291052,
+            "win_tie_loss": [
+              9,
+              0,
+              4
+            ]
+          }
+        },
+        "own": {
+          "baseline_all": 0.2108117556,
+          "emitter": {
+            "all_gain": -9.18889e-05,
+            "baseline": 0.2189039749,
+            "boosted": 0.2365961158,
+            "boosted_all": 0.2109036444,
+            "by_tag": {
+              "a": {
+                "all_gain": -2.35117e-05,
+                "baseline": 0.1906965646,
+                "boosted": 0.2024664995,
+                "events": 2,
+                "gain": -0.0117699349,
+                "n": 5,
+                "oracle_all": 0.000380936,
+                "positive_oracle_all": 0.0002561871,
+                "sum": -0.0588496744,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": -6.83772e-05,
+                "baseline": 0.2365336064,
+                "boosted": 0.2579271259,
+                "events": 4,
+                "gain": -0.0213935196,
+                "n": 8,
+                "oracle_all": 0.0007560003,
+                "positive_oracle_all": 0.0004056515,
+                "sum": -0.1711481565,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  4
+                ]
+              }
+            },
+            "events": 6,
+            "gain": -0.0176921408,
+            "n": 13,
+            "oracle_all": 0.0011369363,
+            "paired": {
+              "all_gain": -9.18889e-05,
+              "baseline": 0.2189039749,
+              "boosted": 0.2365961158,
+              "events": 6,
+              "gain": -0.0176921408,
+              "n": 13,
+              "oracle_all": 0.0011369363,
+              "positive_oracle_all": 0.0006618386,
+              "sum": -0.2299978309,
+              "win_tie_loss": [
+                6,
+                0,
+                7
+              ]
+            },
+            "positive_oracle_all": 0.0006618386,
+            "sum": -0.2299978309,
+            "win_tie_loss": [
+              6,
+              0,
+              7
+            ]
+          },
+          "recipient": {
+            "all_gain": 0.0001161442,
+            "baseline": 0.2055181168,
+            "blocks": 10,
+            "boosted": 0.183155892,
+            "boosted_all": 0.2106956114,
+            "by_tag": {
+              "a": {
+                "all_gain": 5.34805e-05,
+                "baseline": 0.2330464192,
+                "boosted": 0.2163136933,
+                "events": 5,
+                "gain": 0.0167327259,
+                "n": 8,
+                "oracle_all": 0.0007448547,
+                "positive_oracle_all": 0.0005076605,
+                "sum": 0.1338618075,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": 6.26636e-05,
+                "baseline": 0.1614728329,
+                "boosted": 0.13010341,
+                "events": 4,
+                "gain": 0.031369423,
+                "n": 5,
+                "oracle_all": 0.0003225586,
+                "positive_oracle_all": 0.0002352806,
+                "sum": 0.1568471148,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  1
+                ]
+              }
+            },
+            "events": 9,
+            "gain": 0.0223622248,
+            "leave_block_gain": [
+              0.0338070946,
+              0.0156788849,
+              0.0179587452,
+              0.0062802631,
+              0.0161430482,
+              0.0411345618,
+              0.0400100496,
+              0.017866438,
+              0.0249391092,
+              0.0102429916
+            ],
+            "n": 13,
+            "oracle_all": 0.0010674133,
+            "paired": {
+              "all_gain": 0.0001161442,
+              "baseline": 0.2055181168,
+              "boosted": 0.183155892,
+              "events": 9,
+              "gain": 0.0223622248,
+              "n": 13,
+              "oracle_all": 0.0010674133,
+              "positive_oracle_all": 0.0007429411,
+              "sum": 0.2907089223,
+              "win_tie_loss": [
+                9,
+                0,
+                4
+              ]
+            },
+            "positive_oracle_all": 0.0007429411,
+            "sum": 0.2907089223,
+            "win_tie_loss": [
+              9,
+              0,
+              4
+            ]
+          }
+        },
+        "pair": {
+          "baseline_all": 0.2120425732,
+          "emitter": {
+            "all_gain": -3.1839e-05,
+            "baseline": 0.2100677352,
+            "boosted": 0.2161979626,
+            "boosted_all": 0.2120744122,
+            "by_tag": {
+              "a": {
+                "all_gain": -4.9875e-06,
+                "baseline": 0.1980727199,
+                "boosted": 0.2005694856,
+                "events": 2,
+                "gain": -0.0024967656,
+                "n": 5,
+                "oracle_all": 0.0003956706,
+                "positive_oracle_all": 0.0002881529,
+                "sum": -0.0124838282,
+                "win_tie_loss": [
+                  2,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": -2.68514e-05,
+                "baseline": 0.2175646198,
+                "boosted": 0.2259657607,
+                "events": 4,
+                "gain": -0.008401141,
+                "n": 8,
+                "oracle_all": 0.0006953723,
+                "positive_oracle_all": 0.000435113,
+                "sum": -0.0672091278,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  4
+                ]
+              }
+            },
+            "events": 6,
+            "gain": -0.0061302274,
+            "n": 13,
+            "oracle_all": 0.001091043,
+            "paired": {
+              "all_gain": -3.1839e-05,
+              "baseline": 0.2100677352,
+              "boosted": 0.2161979626,
+              "events": 6,
+              "gain": -0.0061302274,
+              "n": 13,
+              "oracle_all": 0.001091043,
+              "positive_oracle_all": 0.000723266,
+              "sum": -0.079692956,
+              "win_tie_loss": [
+                6,
+                0,
+                7
+              ]
+            },
+            "positive_oracle_all": 0.000723266,
+            "sum": -0.079692956,
+            "win_tie_loss": [
+              6,
+              0,
+              7
+            ]
+          },
+          "recipient": {
+            "all_gain": 0.0001309258,
+            "baseline": 0.2133272008,
+            "blocks": 10,
+            "boosted": 0.1881189408,
+            "boosted_all": 0.2119116473,
+            "by_tag": {
+              "a": {
+                "all_gain": 8.27739e-05,
+                "baseline": 0.2539867133,
+                "boosted": 0.2280888284,
+                "events": 5,
+                "gain": 0.0258978849,
+                "n": 8,
+                "oracle_all": 0.0008117833,
+                "positive_oracle_all": 0.0005749406,
+                "sum": 0.2071830793,
+                "win_tie_loss": [
+                  5,
+                  0,
+                  3
+                ]
+              },
+              "b": {
+                "all_gain": 4.81519e-05,
+                "baseline": 0.1482719808,
+                "boosted": 0.1241671207,
+                "events": 4,
+                "gain": 0.02410486,
+                "n": 5,
+                "oracle_all": 0.0002961885,
+                "positive_oracle_all": 0.000206533,
+                "sum": 0.1205243002,
+                "win_tie_loss": [
+                  4,
+                  0,
+                  1
+                ]
+              }
+            },
+            "events": 9,
+            "gain": 0.02520826,
+            "leave_block_gain": [
+              0.0373713891,
+              0.0175463408,
+              0.0179990395,
+              0.0122939867,
+              0.0193263236,
+              0.0450407364,
+              0.0429985992,
+              0.0201970608,
+              0.0254168114,
+              0.0144862081
+            ],
+            "n": 13,
+            "oracle_all": 0.0011079719,
+            "paired": {
+              "all_gain": 0.0001309258,
+              "baseline": 0.2133272008,
+              "boosted": 0.1881189408,
+              "events": 9,
+              "gain": 0.02520826,
+              "n": 13,
+              "oracle_all": 0.0011079719,
+              "positive_oracle_all": 0.0007814735,
+              "sum": 0.3277073795,
+              "win_tie_loss": [
+                9,
+                0,
+                4
+              ]
+            },
+            "positive_oracle_all": 0.0007814735,
+            "sum": 0.3277073795,
+            "win_tie_loss": [
+              9,
+              0,
+              4
+            ]
+          }
+        }
+      }
+    },
+    "prefix_checked": 88
+  },
+  "per_wearer": [
+    1252,
+    1251
+  ]
+}

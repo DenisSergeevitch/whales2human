@@ -1,0 +1,59 @@
+dive cycles laid on 118 tags. Summed difference in the numbers of clicks: 0.6% of all in the middle, 5.7% at most
+TWO WHALES WITH TAGS AT THE SAME TIME, moments inside both lists of clicks. Share of them, %, without a click in the last so many minutes. In brackets where 95% lie when blocks are drawn anew
+   minutes                                                      5               10               20               30               45               60
+THE TEN ENCOUNTERS NOT COUNTED FOR JOINT SILENCE BEFORE: 9 blocks, 52.7 h, 5 blocks with a silence of 30 min
+   no click of one, mean of the two              34.9 (26.6-43.8) 27.4 (18.4-37.3) 16.6 ( 6.2-28.9) 14.4 ( 4.7-26.2) 12.0 ( 3.5-22.7) 10.3 ( 2.7-19.9)
+   no click of either                            17.2 ( 8.2-27.8) 12.7 ( 4.0-23.8)  8.3 ( 0.0-19.9)  7.6 ( 0.0-18.4)  6.7 ( 0.0-16.2)  5.8 ( 0.0-13.9)
+      if the timing of the two were independent  13.0 ( 6.8-19.7)  8.5 ( 3.2-14.8)  4.5 ( 0.0-10.3)  3.7 ( 0.0- 8.8)  2.8 ( 0.0- 6.7)  2.1 ( 0.0- 5.2)
+   left by the second whale                        49%               46%               50%               53%               56%               56%            
+ANSWER. How many of the quiet watches of 30 minutes of one whale does the list of the second remove? CANNOT TELL. No click of either less half of no click of one: +0.4 points (-4.1 to +6.0), any one block left out -1.7 to +2.1
+WATCHES OF 5 MINUTES, no rule. P: a click of one whale. Q: of at least one of the two. 1.23 P: what the formula with an overlap of .77 makes of P
+   the ten                                    P 0.65 (0.56-0.73)  Q 0.83 (0.72-0.92)  1.23 P 0.80 (0.69-0.90)  independent 0.87 (0.80-0.93)  overlap 0.73 (0.67-0.79)  1.23 P less Q -0.03 (-0.07-0.02)
+   all fifteen                                P 0.66 (0.59-0.72)  Q 0.81 (0.74-0.89)  1.23 P 0.81 (0.73-0.88)  independent 0.87 (0.82-0.92)  overlap 0.76 (0.70-0.82)  1.23 P less Q -0.00 (-0.05-0.03)
+   Gulf of Mexico alone, where .77 comes from P 0.45  Q 0.56  1.23 P 0.55  independent 0.70  overlap 0.74  1.23 P less Q -0.01
+   all without it                             P 0.68 (0.62-0.73)  Q 0.84 (0.77-0.91)  1.23 P 0.83 (0.76-0.90)  independent 0.89 (0.85-0.93)  overlap 0.76 (0.70-0.82)  1.23 P less Q -0.00 (-0.05-0.04)
+ALL FIFTEEN, no verdict: 11 blocks, 77.0 h, 7 blocks with a silence of 30 min
+   no click of one, mean of the two              34.1 (28.2-40.8) 26.7 (20.3-34.1) 15.4 ( 8.0-24.7) 12.9 ( 5.9-21.9) 10.7 ( 4.5-18.8)  9.2 ( 3.7-16.4)
+   no click of either                            18.5 (11.3-25.9) 13.9 ( 6.7-21.6)  9.1 ( 0.8-17.2)  8.0 ( 0.2-15.5)  7.0 ( 0.0-13.6)  6.0 ( 0.0-11.7)
+      if the timing of the two were independent  12.5 ( 8.1-17.5)  8.3 ( 4.3-12.9)  4.2 ( 0.6- 8.4)  3.3 ( 0.2- 7.1)  2.5 ( 0.0- 5.4)  1.9 ( 0.0- 4.2)
+   left by the second whale                        54%               52%               59%               62%               65%               65%            
+ENCOUNTERS
+   2002-09-11 Gulf of Mexico, block 1, 5.8 h                             30 min: one 42.3%, neither 30.1%, left  71%   5 min: P 0.45 Q 0.56 overlap 0.74
+   2003-07-25 US Atlantic, block 3, 1.3 h                                30 min: one  0.0%, neither  0.0%, left nan%   5 min: P 0.77 Q 1.00 overlap 0.71
+   2003-09-10 Mediterranean, block 4, 4.3 h                              30 min: one  0.0%, neither  0.0%, left nan%   5 min: P 0.81 Q 0.94 overlap 0.84
+   2010-08-10 Azores, block 5, 4.4 h                                     30 min: one  0.0%, neither  0.0%, left nan%   5 min: P 0.76 Q 0.94 overlap 0.76
+   2010-08-16 Azores, block 6, 13.4 h                                    30 min: one  8.7%, neither  0.0%, left   0%   5 min: P 0.66 Q 0.87 overlap 0.68
+   2014-04-16 Dominica, block 7, 2.9 h                                   30 min: one 31.5%, neither  0.0%, left   0%   5 min: P 0.53 Q 0.85 overlap 0.39
+   2014-04-24 Dominica, block 8, 5.4 h                                   30 min: one  7.0%, neither  0.0%, left   0%   5 min: P 0.72 Q 0.96 overlap 0.66
+   2014-04-29 Dominica, block 9, 3.7 h                                   30 min: one  2.0%, neither  0.0%, left   0%   5 min: P 0.78 Q 0.98 overlap 0.75
+   2015-03-02 Dominica, block 10, 3.7 h                                  30 min: one  1.7%, neither  1.1%, left  62%   5 min: P 0.72 Q 0.75 overlap 0.96
+   2015-03-19 Dominica, block 9, 3.6 h                                   30 min: one  0.0%, neither  0.0%, left nan%   5 min: P 0.78 Q 0.94 overlap 0.81
+   2015-03-31 Dominica, block 9, 7.7 h                                   30 min: one 27.8%, neither 27.2%, left  98%   5 min: P 0.52 Q 0.57 overlap 0.90
+   2015-04-01 Dominica, block 9, 5.5 h                                   30 min: one  0.1%, neither  0.0%, left   0%   5 min: P 0.73 Q 0.88 overlap 0.79
+   2015-04-10 Dominica, block 8, 1.5 h                                   30 min: one  3.7%, neither  0.0%, left   0%   5 min: P 0.77 Q 0.97 overlap 0.75
+   2018-05-20 Dominica, block 11, 6.4 h                                  30 min: one  0.0%, neither  0.0%, left nan%   5 min: P 0.78 Q 0.88 overlap 0.87
+   2021-08-03 Azores, block 12, 7.4 h                                    30 min: one 35.8%, neither 31.1%, left  87%   5 min: P 0.48 Q 0.62 overlap 0.71
+LOOKS BESIDE IT, no verdict
+   the ten                                                               30 min: one 14.4%, neither  7.6%, left  53%   5 min: P 0.65 Q 0.83 overlap 0.73
+      without the Mediterranean, where there may have been sonar         30 min: one 15.7%, neither  8.3%, left  53%   5 min: P 0.64 Q 0.82 overlap 0.71
+      each watch asked as soon as it fits after the start                30 min: one 13.8%, neither  7.0%, left  50%   5 min: P 0.66 Q 0.84 overlap 0.72
+      no hole at all in a watch                                          30 min: one 14.4%, neither  7.6%, left  53%   5 min: P 0.65 Q 0.83 overlap 0.73
+      clicks that stand on two lists taken out of both                   30 min: one 14.4%, neither  7.6%, left  53%   5 min: P 0.65 Q 0.83 overlap 0.73
+   the ten, one clock at a time a minute off, 44 times: left 53% to 53%, Q 0.83 to 0.83, overlap 0.73 to 0.73
+   all fifteen, one clock at a time a minute off, 68 times: left 62% to 63%, Q 0.81 to 0.82, overlap 0.76 to 0.76
+   the eight dates off Dominica of which we know how long the tags sat   30 min: one 11.0%, neither  6.4%, left  59%   5 min: P 0.67 Q 0.82 overlap 0.77
+      the same, while both tags sat on the whales                        30 min: one 18.1%, neither 12.6%, left  70%   5 min: P 0.59 Q 0.74 overlap 0.75
+   both whales of one social unit, five dates                            30 min: one  7.5%, neither  0.0%, left   0%   5 min: P 0.71 Q 0.92 overlap 0.70
+   2002-09-11, all 3 on common moments, 5.8 h, 5 min: P 0.45, a click of at least one of two 0.56, of all 0.63, overlap 0.74
+   2003-09-10, all 3 on common moments, 3.9 h, 5 min: P 0.79, a click of at least one of two 0.93, of all 0.99, overlap 0.83
+   2015-03-19, all 4 on common moments, 1.5 h, 5 min: P 0.76, a click of at least one of two 0.94, of all 1.00, overlap 0.76
+ONE WHALE, all tags of the page: watches of 5 and of 10 minutes with a click, %
+   Azores, 28 tags, 24 blocks, 309 h                          64 ( 59- 69)  73 ( 67- 78)
+   Kaikoura, 6 tags, 3 blocks, 19 h                           76            82          
+   GoM, 20 tags, 10 blocks, 112 h                             67 ( 62- 77)  74 ( 69- 84)
+   Mediterranean, 7 tags, 4 blocks, 33 h                      81            90          
+   Delaware, 6 tags, 3 blocks, 9 h                            81            88          
+   Norway, 9 tags, 8 blocks, 98 h                             80 ( 72- 87)  90 ( 81- 97)
+   Dominica, 31 tags, 16 blocks, 192 h                        68 ( 62- 74)  75 ( 69- 82)
+   the three, groups of females, 79 tags, 50 blocks, 613 h    66 ( 63- 69)  74 ( 70- 77)
+   the three, grown males, 21 tags, 14 blocks, 125 h          79 ( 73- 85)  89 ( 82- 94)

@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Does the tag wearer pause for two seconds after another whale finishes a coda? | S19A and S04 | [#1402 · Pause](pause-summary.md#where-we-stop) | Two calling whales wearing synchronized tags in a new encounter, so we can identify each caller and account for the wearer's own rhythm. |
 | Does one whale start within a second because it heard the other begin? | S19A and S04 | [#1408 · Joining](joining-summary.md#next-test) | Synchronized tags, or tags and a hydrophone array in the same new encounter, to tell whether the sound reached each whale before it started. |
-| Does a new arrival change an ongoing coda? | S19A and S04 | [A click still pending](coda-in-progress.md) | New synchronized encounters with direct arrival times and one- and two-click attempts retained. Check whether new timing helps beyond the earlier rhythms. |
+| Does a new arrival change an ongoing coda? | S19A and S04 | [A click still pending](coda-in-progress.md) · [The one stop also occurred in its matched control](coda-in-progress.md#did-the-only-apparent-stop-differ-from-an-ordinary-ending) | New synchronized encounters with direct arrival times and one- and two-click attempts retained. Check whether new timing helps beyond the earlier rhythms. |
 | Does an outsider interrupt more often than a usual partner? | Seven S19A development dates | [Next click after entry](third-stop.md) | Count disagreements after the shortest listed length. All three repeat matches were at two clicks, where this export already implies continuation. |
 
 Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [#1402](pause-summary.md#where-we-stop). A suspected timestamp error still merits an audit. A [ten-second count](ten-second-total.md) asked a different question on familiar recordings. Did a whale add a call or move one forward? That test was inconclusive. Check any new pair with the [data audit](../../.agents/skills/whale-data-audit/SKILL.md) before treating it as independent.
@@ -17,19 +17,27 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 
 ## Evidence on shared rhythm
 
+In [two overlapping rhythms](clock-order.md), a shared change of speed fits all 74 blocks when each call also gets its own stretch. With fixed rhythms and a twofold speed range, nine blocks fail. Next, constrain each tempo from earlier calls by localized emitters.
+
 [An unusually close match](record-match.md) changed eight of 64 choices between two personal clocks. Both changes with a candidate next came on 2 March. Even selecting from the caller's available shapes after seeing the answer could only tie recency, 18/64. Compare against recency as well as pace in independent localized trios.
 
 [Ordered coda prefixes](paired-ordered-prefix.md) gave four jointly credited next-wearer marks in seven issued opportunities, all from one reused encounter. The ordered and sorted rules agreed on all seven. Check independent pairing and cue disagreement before scoring the forecast. @SeiOkami [#3194](https://github.com/DenisSergeevitch/whales2human/pull/3194).
 
+[Switching recorders for pace](../../experiments/paired-cue-credit-pace/README.md) changed 23 of 74 opening forecasts through click spacing. Credit agreed in all 74 scored cases. Both credit-based forecasts had higher error than own repeat and borrowing from every intervening mark. Score disputed cues with independently established callers and next openings. @SeiOkami with OpenAI Codex · [#4692](https://github.com/DenisSergeevitch/whales2human/pull/4692).
+
 [Double-turn rhythm](double-turn-rhythm.md) compared retaining the earlier opening with the same forecast using both recent openings. Three strict and seven wider returns could distinguish the two. Earlier weighting increased loss, and both comparisons missed the sample floor. @SeiOkami with Codex · [#3244](https://github.com/DenisSergeevitch/whales2human/pull/3244).
 
 [Time to the next marked start](../failed/next-marked-start.md) tested 182 waits on seven reused dates. With both opening shapes included, the original gap order (123) ranked first of six, 13.5 ms ahead of 213. With only timing, activity and the order cost, 213 beat 123. Timing and activity alone missed by 2.389 s versus 2.449 s for the training median and 2.630 s for the full model. The clock lost its small edge over the median when cases had equal weight. These marks do not establish replies. @ivanbaluta [#3783](https://github.com/DenisSergeevitch/whales2human/pull/3783).
+
+[Interlocking calls](../failed/arrival-overlap.md) compares each observed overlap with shifts of the same two intact rhythms. A placement gain on later tag dates failed to transfer to May. The next-click check conditions on continuation and leaves interruptions open.
 
 [Paired recipient map](paired-recipient-map.md) found no cue with two mapped prior companions among 497 focal marks. The next-caller endpoint remains unresolved. Bring independent source localizations in continuously covered bouts with repeated pre-cue calls from both candidates. @SeiOkami [#3005](https://github.com/DenisSergeevitch/whales2human/pull/3005).
 
 [The third voice after two openings draw closer](pair-narrowing.md) returned on one of 13 resolved changes to a forecast based on recent starts and group pace. All 13 came from one day. Seek localized trios where reversing B's two gaps changes the forecast. @ormeilu [#3756](https://github.com/DenisSergeevitch/whales2human/pull/3756).
 
 [Coverage of marked openings](../../experiments/s07-grid-cue-coverage/README.md) improved on two earlier-cue clocks after joining exact stereo overlaps on one spent date. The audit fell short of its coverage breadth requirement. @SeiOkami [#2366](https://github.com/DenisSergeevitch/whales2human/pull/2366).
+
+The [AMI addressee pace control](../../experiments/ami-addressed-opening/README.md) applied the five-mark pace forecast to people with an annotated addressee and a same-cue bystander. After excluding punctuation tokens in the [post-scoring correction](../../experiments/ami-addressed-opening/README.md#post-scoring-punctuation-correction), 30 of 366 issues supplied two measurable openings against 80 required (originally 12 of 294). The human positive control remains inconclusive. @SeiOkami [#2486](https://github.com/DenisSergeevitch/whales2human/pull/2486).
 
 [Four-call alternation under ambiguous caller credits](../../experiments/credit-consistent-alternation/results.md) had a positive lower bound across 67 windows when dates were weighted equally. On omitting 1 April 2015 or combining it with 31 March, an admissible caller assignment erased the excess. @SeiOkami [#2517](https://github.com/DenisSergeevitch/whales2human/pull/2517).
 
@@ -49,7 +57,7 @@ In [#2117](https://github.com/DenisSergeevitch/whales2human/pull/2117), @ERuban 
 
 In [#2188](https://github.com/DenisSergeevitch/whales2human/pull/2188), @ERuban [tested entry](../failed/entry-clock.md) before the second role started. The old duration difference did worse than its reverse. After both starts are known, [101 lag changes](../../experiments/entry-clock/README.md#what-the-old-score-cannot-identify) can leave every binary classification intact. To distinguish early entry from alignment, seek new localized pairs where the two predict different lag bins.
 
-In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations. A narrow exploratory test of whether a split-five opening predicts which role starts next [failed on reused development recordings](../failed/next-role.md); it does not close this broader joint-change question.
+In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete under direct propagation. At 1917/1918 [bottom reflections](../../discoveries/paired-starts.md#could-the-bottom-hide-click-two) could restore the order for a reply if all five marks of the first role were echoes, or fewer with reassignment. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations. A narrow exploratory test of whether a split-five opening predicts which role starts next [failed on reused development recordings](../failed/next-role.md); it does not close this broader joint-change question.
 
 In [#2125](https://github.com/DenisSergeevitch/whales2human/pull/2125), @ERuban [tested a shared finish](../failed/end-lock.md) across two rounds of the same local roles. Correcting the later duration for half the change in onset lag did worse than repeating it. Projecting both prior durations predicted whether endings would be closer in 148/181 cases, but [only 13 decisions](../../experiments/end-lock/README.md) differed from using duration rank alone. Can the lag itself be predicted before the second start?
 
@@ -147,6 +155,8 @@ The [gap-magnitude forecast](../failed/gap-size-checks.md) ([#1270](https://gith
 
 ## Does the cue predict reply tempo?
 
+The [interleaved third-click forecast](../failed/two-offsets.md) lost to repeating the second caller’s opening interval on all three later dates. Only eight pairs qualified. Two separate timing effects could closely mimic the rhythm adjustment on these openings, so the comparison cannot establish a response.
+
 At the marked reply start, adding the cue's tempo reduced error
 in the predicted log mean gap on all seven development dates in
 [@yesetsissenov's #269](https://github.com/DenisSergeevitch/whales2human/pull/269).
@@ -171,6 +181,14 @@ In the [one-second forecast](../../experiments/shared-tempo-audit/field-result.m
 raised log RMSE 10.71% on 161 marked returns. Screening sub-ms openings
 after scoring gave a 1.36% gain. An older opening still beat the current
 one on the comparable cases. Verify very short intervals against audio.
+
+At A's third click, @maximlafe ([#4009](https://github.com/DenisSergeevitch/whales2human/pull/4009))
+[forecast B's opening pace](../failed/return-opening-pace.md) conditional
+on a start within one second. Adding A's direction reduced mean absolute
+error from 53.13 to 50.46 ms across ten blocks. Repeating B's last pace
+gave 32.06 ms. The 2.67 ms gain reversed after omitting one case.
+With absolute instead of squared training loss, the two fits gave
+31.705 and 31.716 ms. The direction did not reliably improve prediction.
 
 At those same deadlines, [the middle click](../failed/second-click-forecast.md)
 ([#2914](https://github.com/DenisSergeevitch/whales2human/pull/2914), @weals-theater)
@@ -198,6 +216,8 @@ Both labels returned within eight seconds in 120 of 154 later windows. Their sta
 This cannot tell us whether a whale will answer. Compare the two clocks on fresh staggered openings with both animals localized, their earlier motion measured and continuous coverage of possible nonreturns.
 
 Which voice starts next? In [#2102](https://github.com/DenisSergeevitch/whales2human/pull/2102), @ERuban tested [the order of the first two gaps](../failed/next-gap-order.md) against the history of two recent alternatives. A match picked the next role 40/87 times versus 57/87 for recency. If both consecutive choices were unambiguous, the first was correct 22/22 times [by construction](../../experiments/who-next/README.md#the-selection-identity). Keep the last choices and verify all three sources independently. [Moving click two by up to 1 ms](../../experiments/trio-middle/README.md) could not beat history even with the answers known. Keep each mark consistent when it becomes a reference for the next choice.
+
+[Who joins before the caller starts again?](../failed/before-repeat.md) In 13 of 83 resolved intervals both candidates started. History still beat matching gap order no matter which candidate got credit in those 13. The 224 unresolved intervals could change that ranking. Keep shared turns and verify caller continuity between starts. @ormeilu [#4337](https://github.com/DenisSergeevitch/whales2human/pull/4337).
 
 After a staggered start, do the voices close the gap? In [this follow-up](../failed/stagger.md) (@ERuban, [#3430](https://github.com/DenisSergeevitch/whales2human/pull/3430)) the next gap was narrower in 31 of 44 later pairs that both returned. The planned forecast, half the gap, still lost to an unchanged gap on the development and May dates. Other gaps from the same excerpt predicted almost as well as the real one, so the usual local spacing explains most of the gain. The narrowing is stronger than a shared pace alone would give, but it is not clearly stronger after the late start than before it. That fits voices that usually start close together, and does not show that anyone catches up.
 
@@ -290,6 +310,8 @@ A [two-buoy test](array-pace.md) on longer sonar trains found little verified co
 
 A [six-receiver check](../failed/hawaii-witness.md) found two regular runs separated by 6.73 s. Four scattered pulses in the other direction did interleave.
 
+In [a different six-channel timing test](hawaii-array.md), a surface echo and a synchronous second point give the same predicted times for both arrivals of three pulses. A further receiver on the same straight line preserves this ambiguity. The [vertical test](../../experiments/hawaii-array/design.md) needs the same late wavefront on independently calibrated receivers away from the line.
+
 A [test of recovering a quieter pulse](../failed/array-shadow.md) failed on digital overlaps. Changing only the near reference created 216 alarms and removed 217 with the target and distant receiver fixed. Require an independent check of recovered arrivals before scoring the next interval.
 
 <a id="one-cut-without-its-counterpart"></a>
@@ -311,6 +333,8 @@ The [bottom pressure test](bottom-pressure.md) found two apparent breaks that de
 <a id="key-search"></a>
 
 [None of the 180 stored signals](../../experiments/key-search/README.md) matches the last two broadcasts of Nov 27 at second 7, on any of four buoys. Starts 78 and 79 match only keys 80 and 81 on all four. The speaker was not silent: at each start the four buoys share one sound, different from the other starts. So reordering the stored signals cannot repair the labels. Either they slipped by two and the last two signals were never stored, or other signals were played than the ones saved. **Which signals did the transmitter play that evening?** Only an independent log can tell. Keep these four starts out of tests that rely on the stored voltage. @ERuban · [#3142](https://github.com/DenisSergeevitch/whales2human/pull/3142).
+
+[T-4581](layered-clock.md#a-moving-speaker-exposed-a-failure) recovered the November key discrepancy. The last scheduled entries of three January files also lacked a matching key. This time the cross-buoy test did not find a shared sound. The reason remains open. Picking an earlier supported peak improved January ranging but worsened it on four other dates.
 
 <a id="drive-contrast"></a>
 
@@ -345,6 +369,10 @@ A's actual ending worsened forecasts on all three later dates. Test
 a change of pace where the two schedules diverge. Splitting those
 cases where [the two clocks disagree](divergent-clock.md) was
 inconclusive on the same dates: 1.43 on development dates, 1.08 later.
+For quick first returns on six development dates, [removing shifts
+across the recording boundary](../failed/first-return-mask.md) raised
+the expected count from 175.42 to 208.51 against 75 observed. Compare
+only times that meet the original follow-up and history rules.
 
 The [order test](join-order.md) was inconclusive. A later timing check
 found 127 of 275 cued returns before click two against about 109 expected
@@ -400,7 +428,11 @@ every click requires a delay of at least 57 ms for B to start after
 receiving A’s second click. This assumes a first interval of at least
 200 ms at the recorder. Hearing an overdue beat remains a separate question.
 
+A [missing-click audit](w03-missed-and-double-mark.md) also allows one entire click to be omitted. A surplus surface return paired with a retained direct mark still cannot restore the order at 1917/1918. An unrelated surplus can under the wider 30.010 ms allowance, with a minimum of about 20.84 ms.
+
 The [side-by-side test](side-by-side.md) followed up to 16 foraging whales at once by direction off Hawaii. Their search clicks show no clear response to each other. Others follow less than about 5% of a change of pace, and one click moves another's by less than about 4 ms, if every whale heard pushes at once and the sound takes almost no extra travel time ([correction](side-by-side.md#for-which-pushes-does-the-4-ms-limit-hold)). The question about codas remains open.
+
+On six reused Norwegian encounters, the [pace centering audit](../../experiments/recheck-norway-pace-centering/README.md) found that later labels changed all 2,772 earlier predictions under full-encounter centering. With a training-only intercept, none changed. A new forecast needs tracks and eligibility fixed when each prediction is issued.
 
 A [forecast from earlier marks](past-phase.md) asked whether that beat persisted into the next half minute. Restarting tracking per file raised forecast error on all three dates. Cutting previously tracked sequences gave a small overall gain. Both approaches had too few minutes to decide.
 
@@ -428,7 +460,11 @@ The [delayed reply forecast](../failed/reply-window.md) lost on three dates. Pen
 
 [Avoiding a projected overlap](../failed/hawaii-phase.md) raised error on all three October minutes of [Hawaii pace](hawaii-pace.md). Nine more dates yielded no eligible pairs.
 
-On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md).
+On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258), exploratory), joint split-five switches cluster in close two-voice starts on development dates (24/232 vs 17/463 after removing two-tag copies; 31 of the 50 joint switches from 2015-03-02) but not on the already scored dates (5/80 vs 4/92). The earlier call's split-five shape does not rank the later switch beyond a within-recording shuffle (AUC 0.577, p≈0.25) and is mostly not complete before the later start, so it is a co-occurrence check, not a forecast. New paired tags with independently assigned voices remain needed. [Notes](../../experiments/w03-public-labels-funnels-part1.md). *Corrected 27 December 2026 in [#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038):* 32 more two-tag copies had stayed in. Without them it is 24/213 vs 17/454 and 5/77 vs 4/91. On the already scored dates the close share is higher too, but [an excess is not shown](../../discoveries/paired-starts.md#public-label-population-check). Without 2015-03-02 it is [not shown on the development dates either](../../discoveries/paired-starts.md#how-far-the-p-can-be-trusted), once whole exchanges are the unit.
 
 [T02 · Cross-call pace change](../failed/third-pull.md) lost to shifted cues without the busiest date.
 The regular-opening control in [#1322](https://github.com/DenisSergeevitch/whales2human/pull/1322) is **inconclusive after correction**, not evidence that the association is split-five-specific. None of its 867 deduplicated F2 pairs is a genuine joint transition into regular-opening: ten static pairs are persistent and four have only one changing voice. Its static close count is compatible with the within-REC null (2 versus 4.164 expected; lower tail .089). A discriminating test still needs several independently localized encounters in which both voices actually change into the control rhythm. [Correction and replay](../../experiments/w03-regular-transition-plan.md).
+
+## Which lag contrasts survive a change of callers?
+
+On the fixed S01 selection of [#1027](https://github.com/DenisSergeevitch/whales2human/pull/1027), [a bound over assignments](../../experiments/lag-deficit.md) shows that enough close pairs across labels force a shortage at one to three seconds relative to the short shifts. A reassignment keeping every close pair's same/different status can reverse the rebound at three to four seconds. Fixing label 1 as well as the number of labels and overlap statuses prevents that reversal. This limits what the lag pattern tells us about caller-specific responses. Try prediction given each caller's own timing and joint activity on independent recordings.

@@ -1,6 +1,15 @@
 //! Sound in, sharp peaks out.
 use rustfft::{num_complex::Complex, FftPlanner};
 
+/// A stretch of a longer sound: `from` = its first sample, `n` = samples of the whole. Long recordings are never held whole.
+#[derive(Clone, Debug)]
+pub struct Part { pub x: Vec<f32>, pub from: usize, pub n: usize }
+impl Part {
+    pub fn whole(x: Vec<f32>) -> Self { Part { n: x.len(), x, from: 0 } }
+    /// Samples `a`..`b` of the whole sound.
+    pub fn cut(&self, a: usize, b: usize) -> &[f32] { assert!(a >= self.from && b <= self.from + self.x.len(), "asked for {a}..{b}, have {}..{}", self.from, self.from + self.x.len()); &self.x[a - self.from..b - self.from] }
+}
+
 /// Second-order section, run forwards and backwards so that nothing shifts in time.
 struct Biquad { b: [f64; 3], a: [f64; 2] }
 impl Biquad {
@@ -38,6 +47,40 @@ pub fn band(x: &[f32], fs: f64, lo: f64, hi: f64) -> Vec<f64> {
     for f in &s { f.run(&mut y); }
     y.reverse();
     y
+}
+
+/// Butterworth band-pass of order 4 (8 poles), forward only: the same filter as scipy `butter(4, [lo, hi], "band")` with `sosfilt`.
+/// A high-pass followed by a low-pass is not the same when the band is narrow (2 to 4.5 kHz at 10 kHz).
+pub fn band_butter(x: &[f32], fs: f64, lo: f64, hi: f64) -> Vec<f64> {
+    let c = |re: f64, im: f64| Complex::new(re, im);
+    let (w1, w2) = (2.0 * fs * (std::f64::consts::PI * lo / fs).tan(), 2.0 * fs * (std::f64::consts::PI * hi / fs).tan());
+    let (bw, w0) = (w2 - w1, (w1 * w2).sqrt());
+    let mid = 2.0 * (w0 / (2.0 * fs)).atan();
+    let mut y: Vec<f64> = x.iter().map(|&v| v as f64).collect();
+    for k in [5.0, 7.0] {
+        let p = Complex::from_polar(1.0, std::f64::consts::PI * k / 8.0) * (bw / 2.0);
+        let r = (p * p - c(w0 * w0, 0.0)).sqrt();
+        for s in [p + r, p - r] {
+            let z = (c(2.0 * fs, 0.0) + s) / (c(2.0 * fs, 0.0) - s);
+            let (a1, a2) = (-2.0 * z.re, z.norm_sqr());
+            let e = Complex::from_polar(1.0, -mid);
+            let g = (c(1.0, 0.0) + e * a1 + e * e * a2).norm() / (c(1.0, 0.0) - e * e).norm();
+            let (mut u1, mut u2) = (0.0, 0.0);
+            for v in &mut y { let i = *v * g; let o = i + u1; u1 = u2 - a1 * o; u2 = -i - a2 * o; *v = o; }
+        }
+    }
+    y
+}
+
+/// Squared envelope (analytic signal).
+pub fn power(y: &[f64]) -> Vec<f64> {
+    let n = y.len();
+    let mut p = FftPlanner::new();
+    let mut z: Vec<Complex<f64>> = y.iter().map(|&v| Complex::new(v, 0.0)).collect();
+    p.plan_fft_forward(n).process(&mut z);
+    for (i, v) in z.iter_mut().enumerate() { *v *= if i == 0 || 2 * i == n { 1.0 } else if 2 * i < n { 2.0 } else { 0.0 }; }
+    p.plan_fft_inverse(n).process(&mut z);
+    z.iter().map(|v| v.norm_sqr() / (n * n) as f64).collect()
 }
 
 pub fn median(v: &mut [f64]) -> f64 {
@@ -139,4 +182,19 @@ pub fn flat(fs: f64, lo: f64, hi: f64) -> Vec<f64> {
     let x: Vec<f32> = (0..n).map(|_| ((-2.0 * (r() + 1e-12).ln()).sqrt() * (6.283185307179586 * r()).cos()) as f32).collect();
     let at: Vec<f64> = (0..1500).map(|i| 0.5 + i as f64 * 0.039).collect();
     pulse(&x, fs, &at, lo, hi)
+}
+
+#[cfg(test)]
+mod tests {
+    /// Impulse response against scipy.signal.butter + sosfilt, samples 0, 1, 5, 20 and 60.
+    #[test]
+    fn band_as_scipy() {
+        let mut x = vec![0f32; 64];
+        x[0] = 1.0;
+        for (fs, lo, hi, want) in [(10000.0,2000.0,4500.0, [9.398085143379e-02, -2.413576836968e-01, -1.369018124603e-01, -2.622786325296e-02, -6.475926146012e-04]),
+            (48000.0,2000.0,20000.0, [3.468218078469e-01, 2.403237377601e-01, -1.909969050236e-01, -3.339886333238e-02, 8.443253201407e-04])] {
+            let y = super::band_butter(&x, fs, lo, hi);
+            for (k, w) in [0usize, 1, 5, 20, 60].iter().zip(want) { assert!((y[*k] - w).abs() < 1e-9, "{fs} {k}: {} {w}", y[*k]); }
+        }
+    }
 }

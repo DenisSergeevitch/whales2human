@@ -1,0 +1,13 @@
+primary quartics on both sides, exact recoveries 12 abstentions 0
+double quartics on both sides, exact recoveries 12 abstentions 0
+boundary quartics on both sides, exact recoveries 18 abstentions 0
+constant common factor degree -1
+copies common factor degree -1
+independent flux and first-step checks 42
+one search, identical hidden-label operators through length three 30
+B, difference in planted silence under transport -0.01852195321063495
+B, planted minus natural sensitivities when transport fails
+-5625/61771 0 0 -350000/48998319
+A and B, failed transport gives same data and opposite truth
+det P 81/28000 excess for n=3..6 -0.000961494 -0.002165447 -0.003466389 -0.004815825
+det P -81/28000 excess for n=3..6 +0.000967073 +0.002173816 +0.003476431 +0.004826983

@@ -1,0 +1,40 @@
+PDO of the same month
+  seasons by the list of months, stl    months lost after that step   CB -0.33, 2 of 63  GOA -0.34, 8 of 63  All-Site -0.46, 3 of 62
+  seasons by the list of months, stl    months lost before it         CB -0.31, 5 of 63  GOA -0.36, 8 of 63  All-Site -0.43, 3 of 62
+  seasons by the list of months, stl    months kept                   CB -0.35, 1 of 63  GOA -0.34, 10 of 63  All-Site -0.44, 5 of 62
+  seasons by calendar month, logarithm  months lost after that step   CB -0.29, 6 of 63  GOA -0.33, 7 of 63  All-Site -0.46, 2 of 62
+  seasons by calendar month, logarithm  months lost before it         CB -0.28, 5 of 63  GOA -0.38, 2 of 63  All-Site -0.47, 1 of 62
+  seasons by calendar month, logarithm  months kept                   CB -0.30, 3 of 63  GOA -0.31, 11 of 63  All-Site -0.45, 2 of 62
+  seasons by calendar month, plain      months lost after that step   CB -0.37, 4 of 63  GOA -0.38, 8 of 63  All-Site -0.49, 3 of 62
+  seasons by calendar month, plain      months lost before it         CB -0.37, 2 of 63  GOA -0.41, 5 of 63  All-Site -0.50, 2 of 62
+  seasons by calendar month, plain      months kept                   CB -0.40, 2 of 63  GOA -0.38, 10 of 63  All-Site -0.49, 3 of 62
+  seasons left in                       months lost after that step   CB -0.29, 4 of 63  GOA -0.36, 7 of 63  All-Site -0.48, 2 of 62
+  seasons left in                       months lost before it         CB -0.29, 4 of 63  GOA -0.36, 7 of 63  All-Site -0.48, 2 of 62
+  seasons left in                       months kept                   CB -0.34, 1 of 63  GOA -0.36, 10 of 63  All-Site -0.47, 2 of 62
+
+PDO eight months before the whales
+  seasons by the list of months, stl    months lost after that step   CB -0.22, 9 of 63  GOA -0.18, 25 of 63  All-Site -0.31, 10 of 62
+  seasons by the list of months, stl    months lost before it         CB -0.24, 10 of 63  GOA -0.21, 23 of 63  All-Site -0.26, 12 of 62
+  seasons by the list of months, stl    months kept                   CB -0.19, 15 of 63  GOA -0.09, 45 of 63  All-Site -0.20, 21 of 62
+  seasons by calendar month, logarithm  months lost after that step   CB -0.30, 2 of 63  GOA -0.19, 23 of 63  All-Site -0.29, 18 of 62
+  seasons by calendar month, logarithm  months lost before it         CB -0.30, 3 of 63  GOA -0.22, 21 of 63  All-Site -0.25, 22 of 62
+  seasons by calendar month, logarithm  months kept                   CB -0.27, 6 of 63  GOA -0.08, 52 of 63  All-Site -0.19, 30 of 62
+  seasons by calendar month, plain      months lost after that step   CB -0.31, 7 of 63  GOA -0.20, 30 of 63  All-Site -0.34, 8 of 62
+  seasons by calendar month, plain      months lost before it         CB -0.30, 8 of 63  GOA -0.20, 29 of 63  All-Site -0.32, 11 of 62
+  seasons by calendar month, plain      months kept                   CB -0.29, 7 of 63  GOA -0.10, 47 of 63  All-Site -0.26, 20 of 62
+  seasons left in                       months lost after that step   CB -0.23, 9 of 63  GOA -0.20, 28 of 63  All-Site -0.33, 12 of 62
+  seasons left in                       months lost before it         CB -0.23, 9 of 63  GOA -0.20, 28 of 63  All-Site -0.33, 12 of 62
+  seasons left in                       months kept                   CB -0.21, 10 of 63  GOA -0.09, 46 of 63  All-Site -0.22, 20 of 62
+
+from to, r and the number of other years as far from zero
+  CB       0 months before: -0.28 to -0.40, 1 to 6 of 63
+  GOA      0 months before: -0.31 to -0.41, 2 to 11 of 63
+  All-Site 0 months before: -0.43 to -0.50, 1 to 5 of 62
+  CB       8 months before: -0.19 to -0.31, 2 to 15 of 63
+  GOA      8 months before: -0.08 to -0.22, 21 to 52 of 63
+  All-Site 8 months before: -0.19 to -0.34, 8 to 30 of 62
+CB : in the list of months 59 of 67 are out of step with the calendar
+GOA : in the list of months 62 of 70 are out of step with the calendar
+All-Site : in the list of months 21 of 85 are out of step with the calendar
+GOA, Adult Males, ONI 9 rows later, seasons left in: r squared 0.08196 p 0.0396 , r -0.286 . The same 9 months before the whales: r -0.179 p 0.17 
+GOA, Adult Males, ONI 10 rows later, seasons left in: r squared 0.0796 p 0.0449 , r -0.282 . The same 10 months before the whales: r -0.069 p 0.6 

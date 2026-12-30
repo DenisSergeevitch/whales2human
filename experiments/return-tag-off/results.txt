@@ -1,0 +1,335 @@
+S01 views with ordinal 106: ['106a', '106b']
+Late calls credited to B / other, S01 and S19A: 25 34
+Late B rows disputed by another view: []
+Retained windows spanning tag-off: []
+Rejected triples present only under one of the two rules: []
+removed sw106a004_30827 (3212, 3213, 3214) A start 30913.077 scored True early False
+removed sw106a004_31356 (3232, 3233, 3234) A start 31389.5844 scored True early False
+removed sw106a004_31356 (3234, 3235, 3236) A start 31393.6866 scored True early False
+Test days and counts unchanged: [('091b', 13), ('097a', 5), ('100b', 22), ('115b', 5), ('133a', 5), ('134a', 2), ('140b', 23), ('143a', 7)]
+
+published earlier
+triples, at A5, half second, both 142 24 24 20
+group n early movable informative history updated gain mean_shuffle tail decimal minimum
+REC 103 34 45 45 +0.1968641 +0.1803956 +0.0164685 +0.0042203 626/145775 (0.0042943) 2/5831
+Bout 103 34 24 22 +0.1968641 +0.1803956 +0.0164685 +0.0043904 6/1225 (0.0048980) 3/1225
+rotation 103 34 24 22 +0.1968641 +0.1803956 +0.0164685 +0.0043904 3/70 (0.0428571) 3/140
+omit 061b 47 15 20 20 +0.1541126 +0.1421743 +0.0119383 -0.0040522 6/1225 (0.0048980) 6/1225
+omit 078a 91 28 16 14 +0.1870228 +0.1725381 +0.0144848 +0.0077205 4/175 (0.0228571) 2/175
+omit 085a 78 27 12 10 +0.2212924 +0.2047596 +0.0165328 +0.0090923 3/14 (0.2142857) 3/28
+omit 090b 101 33 24 22 +0.1891816 +0.1866495 +0.0025321 -0.0125655 6/1225 (0.0048980) 3/1225
+omit 106a 95 33 24 22 +0.2208426 +0.1907853 +0.0300573 +0.0149596 6/1225 (0.0048980) 3/1225
+B under five marks, B5 tied with A, B5 before A: 3 0 43
+fix-seven 103 34 17 15 +0.1968641 +0.1803956 +0.0164685 +0.0098761 6/35 (0.1714286) 3/35
+fix-seven-rotate 103 34 17 15 +0.1968641 +0.1803956 +0.0164685 +0.0098761 3/10 (0.3000000) 3/20
+B5 103 34 19 19 +0.1968641 +0.1803956 +0.0164685 +0.0074761 3/70 (0.0428571) 3/140
+B5-rotate 103 34 19 19 +0.1968641 +0.1803956 +0.0164685 +0.0074761 3/40 (0.0750000) 3/80
+role 103 34 17 17 +0.1968641 +0.1803956 +0.0164685 +0.0066126 4/525 (0.0076190) 2/525
+role-rotate 103 34 17 17 +0.1968641 +0.1803956 +0.0164685 +0.0066126 4/105 (0.0380952) 2/105
+both 103 34 14 14 +0.1968641 +0.1803956 +0.0164685 +0.0096983 1/15 (0.0666667) 1/30
+both-rotate 103 34 14 14 +0.1968641 +0.1803956 +0.0164685 +0.0096983 1/15 (0.0666667) 1/30
+scope n agree A-wrong-direction B-wrong-direction A-loss B-loss (equal dates)
+all 103 61 41 27 0.1803956 0.1800365
+061b 56 32 23 13 0.2315019 0.2128745
+078a 12 8 3 5 0.2142885 0.2607043
+085a 25 14 8 5 0.1508680 0.1485569
+090b 2 2 0 0 0.1614739 0.1614739
+106a 8 5 7 4 0.1438457 0.1165730
+seven 7 6 0 1 0.1731295 0.1911189
+A row, fast, B5 before A, early, lead of B5 (ms)
+1905 False True False 3.2814000
+1907 True True True 25.1499000
+1910 True True True 88.0500000
+1916 True True True 263.9033000
+1918 False False False -666.7833000
+1920 False False False -649.5834000
+1922 False False False -612.2666000
+ambiguous A rows under ±2 ms per mark: [175, 1905]
+best B loss 0.1780207
+worst B loss 0.1800365
+
+published transfer
+training cells: age <2, count <3, early, n, p
+(False, False) 11 15 12/17
+(False, True) 2 5 3/7
+(True, False) 20 70 7/24
+(True, True) 1 13 2/15
+tempo / progress wins / ties 7 26 49
+091b n, early, A wins, ties, H/A/B loss: 13 0 0 10 0.0719492 0.1236709 0.1113632
+097a n, early, A wins, ties, H/A/B loss: 5 0 0 3 0.0716111 0.1336111 0.0869444
+100b n, early, A wins, ties, H/A/B loss: 22 4 4 11 0.1231792 0.1252368 0.1066412
+115b n, early, A wins, ties, H/A/B loss: 5 1 1 0 0.1530825 0.1923682 0.1337968
+133a n, early, A wins, ties, H/A/B loss: 5 0 0 5 0.0716111 0.0296111 0.0296111
+134a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0850694 0.1534028 0.0367361
+140b n, early, A wins, ties, H/A/B loss: 23 6 2 13 0.1755087 0.1876211 0.1357772
+143a n, early, A wins, ties, H/A/B loss: 7 2 0 7 0.1986871 0.2284110 0.2284110
+all n/dates 82 8 H/A/B 0.1188373 0.1467416 0.1086601 B-A -4208401/110510400 -0.0380815 pooled 0.1307860 0.1507543 0.1200099
+tempo / progress wins / ties 7 26 0
+091b n, early, A wins, ties, H/A/B loss: 3 0 0 0 0.0177778 0.0544444 0.0011111
+097a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0850694 0.1534028 0.0367361
+100b n, early, A wins, ties, H/A/B loss: 11 3 4 0 0.1040107 0.1326063 0.0954150
+115b n, early, A wins, ties, H/A/B loss: 5 1 1 0 0.1530825 0.1923682 0.1337968
+134a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0850694 0.1534028 0.0367361
+140b n, early, A wins, ties, H/A/B loss: 10 4 2 0 0.2133443 0.2829647 0.1637238
+disagreements n/dates 33 6 H/A/B 0.1097257 0.1615315 0.0779198 B-A -281437/3366000 -0.0836117 pooled 0.1344419 0.1826394 0.1062444
+  swap tail 1 minimum 1/64
+  omit 091b B-A -0.0896674
+  omit 097a B-A -0.0770007
+  omit 100b B-A -0.0928958
+  omit 115b B-A -0.0886198
+  omit 134a B-A -0.0770007
+  omit 140b B-A -0.0764859
+S01 n/dates 23 5 H/A/B 0.0890020 0.1372449 0.0607590 B-A -2503/32725 -0.0764859 pooled 0.1001366 0.1390198 0.0812533
+  swap tail 1 minimum 1/32
+S04 n/dates 10 1 H/A/B 0.2133443 0.2829647 0.1637238 B-A -42569/357000 -0.1192409 pooled 0.2133443 0.2829647 0.1637238
+  swap tail 1 minimum 1/2
+no near marks n/dates 22 4 H/A/B 0.1188259 0.1597647 0.0978871 B-A -23563/380800 -0.0618776 pooled 0.1463062 0.1888297 0.1237826
+  swap tail 1 minimum 1/16
+clear order n/dates 25 5 H/A/B 0.1111547 0.1656973 0.0766120 B-A -174919/1963500 -0.0890853 pooled 0.1353860 0.1831210 0.1076510
+  swap tail 1 minimum 1/32
+unsplit n/dates 33 6 H/A/B 0.1097257 0.1615315 0.0779198 B-A -281437/3366000 -0.0836117 pooled 0.1344419 0.1826394 0.1062444
+  swap tail 1 minimum 1/64
+without April 1 n/dates 30 5 H/A/B 0.1281153 0.1829489 0.0932816 B-A -83839/935000 -0.0896674 pooled 0.1461083 0.1954589 0.1167577
+  swap tail 1 minimum 1/32
+all-case rotations: movable 20 variable 15 tail 1/3 minimum 1/15
+training anchors with B5 100 median seconds 0.8801000
+loss order: tempo / progress / down / elapsed
+091b 13 early/raised 0/12 0/9 0/0 0/2 progress vs elapsed differ 7 loss 0.1236709 0.1113632 0.0312533 0.0534144
+097a 5 early/raised 0/5 0/3 0/0 0/1 progress vs elapsed differ 2 loss 0.1336111 0.0869444 0.0296111 0.0402778
+100b 22 early/raised 1/8 4/11 0/0 4/7 progress vs elapsed differ 4 loss 0.1252368 0.1066412 0.1071416 0.0883078
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1923682 0.1337968 0.1337968 0.1457015
+133a 5 early/raised 0/0 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0296111 0.0296111 0.0296111 0.0296111
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1534028 0.0367361 0.0367361 0.0367361
+140b 23 early/raised 2/9 6/11 0/0 5/11 progress vs elapsed differ 6 loss 0.1876211 0.1357772 0.1774969 0.1527958
+143a 7 early/raised 2/7 2/7 0/0 2/5 progress vs elapsed differ 2 loss 0.2284110 0.2284110 0.1889632 0.2131729
+all equal dates 0.1467416 0.1086601 0.0918262 0.0950022 pooled 0.1507543 0.1200099 0.1122822 0.1072573
+  omit one date, tempo minus down 0.0460938 0.0627604
+  omit one date, progress minus down 0.0077944 0.0251987
+  omit one date, elapsed minus down 0.0001711 0.0071584
+091b 3 early/raised 0/3 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0544444 0.0011111 0.0011111 0.0011111
+097a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1534028 0.0367361 0.0367361 0.0367361
+100b 11 early/raised 0/4 3/7 0/0 3/4 progress vs elapsed differ 3 loss 0.1326063 0.0954150 0.0959396 0.0693544
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1923682 0.1337968 0.1337968 0.1457015
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1534028 0.0367361 0.0367361 0.0367361
+140b 10 early/raised 0/4 4/6 0/0 4/8 progress vs elapsed differ 4 loss 0.2829647 0.1637238 0.2371552 0.1862000
+opposite equal dates 0.1615315 0.0779198 0.0902458 0.0793065 pooled 0.1826394 0.1062444 0.1286712 0.1061722
+  omit one date, tempo minus down 0.0622095 0.0782095
+  omit one date, progress minus down -0.0147912 -0.0001049
+  omit one date, elapsed minus down -0.0155081 -0.0029361
+
+cut earlier
+triples, at A5, half second, both 139 24 24 20
+group n early movable informative history updated gain mean_shuffle tail decimal minimum
+REC 100 34 45 45 +0.2048028 +0.1850972 +0.0197056 +0.0074575 626/145775 (0.0042943) 2/5831
+Bout 100 34 24 22 +0.2048028 +0.1850972 +0.0197056 +0.0076275 6/1225 (0.0048980) 3/1225
+rotation 100 34 24 22 +0.2048028 +0.1850972 +0.0197056 +0.0076275 3/70 (0.0428571) 3/140
+omit 061b 44 15 20 20 +0.1650102 +0.1486329 +0.0163773 +0.0003868 6/1225 (0.0048980) 6/1225
+omit 078a 88 28 16 14 +0.1974343 +0.1788648 +0.0185695 +0.0118052 4/175 (0.0228571) 2/175
+omit 085a 75 27 12 10 +0.2317202 +0.2104287 +0.0212915 +0.0138510 3/14 (0.2142857) 3/28
+omit 090b 98 33 24 22 +0.1980521 +0.1920120 +0.0060400 -0.0090576 6/1225 (0.0048980) 3/1225
+omit 106a 95 33 24 22 +0.2208426 +0.1907853 +0.0300573 +0.0149596 6/1225 (0.0048980) 3/1225
+B under five marks, B5 tied with A, B5 before A: 2 0 41
+fix-seven 100 34 17 15 +0.2048028 +0.1850972 +0.0197056 +0.0131133 6/35 (0.1714286) 3/35
+fix-seven-rotate 100 34 17 15 +0.2048028 +0.1850972 +0.0197056 +0.0131133 3/10 (0.3000000) 3/20
+B5 100 34 19 19 +0.2048028 +0.1850972 +0.0197056 +0.0107133 3/70 (0.0428571) 3/140
+B5-rotate 100 34 19 19 +0.2048028 +0.1850972 +0.0197056 +0.0107133 3/40 (0.0750000) 3/80
+role 100 34 17 17 +0.2048028 +0.1850972 +0.0197056 +0.0098498 4/525 (0.0076190) 2/525
+role-rotate 100 34 17 17 +0.2048028 +0.1850972 +0.0197056 +0.0098498 4/105 (0.0380952) 2/105
+both 100 34 14 14 +0.2048028 +0.1850972 +0.0197056 +0.0129355 1/15 (0.0666667) 1/30
+both-rotate 100 34 14 14 +0.2048028 +0.1850972 +0.0197056 +0.0129355 1/15 (0.0666667) 1/30
+scope n agree A-wrong-direction B-wrong-direction A-loss B-loss (equal dates)
+all 100 59 38 25 0.1850972 0.1841689
+061b 56 32 23 13 0.2310655 0.2126456
+078a 12 8 3 5 0.2129134 0.2591793
+085a 25 14 8 5 0.1514104 0.1480141
+090b 2 2 0 0 0.1627778 0.1627778
+106a 5 3 4 2 0.1673188 0.1382279
+seven 7 6 0 1 0.1716437 0.1899725
+A row, fast, B5 before A, early, lead of B5 (ms)
+1905 False True False 3.2814000
+1907 True True True 25.1499000
+1910 True True True 88.0500000
+1916 True True True 263.9033000
+1918 False False False -666.7833000
+1920 False False False -649.5834000
+1922 False False False -612.2666000
+ambiguous A rows under ±2 ms per mark: [175, 1905]
+best B loss 0.1821469
+worst B loss 0.1841689
+
+cut transfer
+training cells: age <2, count <3, early, n, p
+(False, False) 11 15 12/17
+(False, True) 2 5 3/7
+(True, False) 20 69 21/71
+(True, True) 1 11 2/13
+tempo / progress wins / ties 7 26 49
+091b n, early, A wins, ties, H/A/B loss: 13 0 0 10 0.0752469 0.1286100 0.1144088
+097a n, early, A wins, ties, H/A/B loss: 5 0 0 3 0.0747198 0.1381976 0.0908737
+100b n, early, A wins, ties, H/A/B loss: 22 4 4 11 0.1239696 0.1260642 0.1073939
+115b n, early, A wins, ties, H/A/B loss: 5 1 1 0 0.1545304 0.1943091 0.1347517
+133a n, early, A wins, ties, H/A/B loss: 5 0 0 5 0.0747198 0.0312421 0.0312421
+134a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0874826 0.1566376 0.0383277
+140b n, early, A wins, ties, H/A/B loss: 23 6 2 13 0.1762746 0.1883154 0.1363291
+143a n, early, A wins, ties, H/A/B loss: 7 2 0 7 0.1998860 0.2310168 0.2310168
+all n/dates 82 8 H/A/B 0.1208537 0.1492991 0.1105430 B-A -82357633/2125022900 -0.0387561 pooled 0.1323643 0.1527528 0.1215080
+tempo / progress wins / ties 7 26 0
+091b n, early, A wins, ties, H/A/B loss: 3 0 0 0 0.0236686 0.0644379 0.0028994
+097a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0874826 0.1566376 0.0383277
+100b n, early, A wins, ties, H/A/B loss: 11 3 4 0 0.1061786 0.1348489 0.0975083
+115b n, early, A wins, ties, H/A/B loss: 5 1 1 0 0.1545304 0.1943091 0.1347517
+134a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0874826 0.1566376 0.0383277
+140b n, early, A wins, ties, H/A/B loss: 10 4 2 0 0.2131578 0.2829420 0.1633736
+disagreements n/dates 33 6 H/A/B 0.1120835 0.1649688 0.0791981 B-A -370103/4315025 -0.0857708 pooled 0.1361555 0.1849748 0.1073362
+  swap tail 1 minimum 1/64
+  omit 091b B-A -0.0906172
+  omit 097a B-A -0.0792629
+  omit 100b B-A -0.0954568
+  omit 115b B-A -0.0910135
+  omit 134a B-A -0.0792629
+  omit 140b B-A -0.0790112
+S01 n/dates 23 5 H/A/B 0.0918686 0.1413742 0.0623630 B-A -2386548/30205175 -0.0790112 pooled 0.1026762 0.1423803 0.0829721
+  swap tail 1 minimum 1/32
+S04 n/dates 10 1 H/A/B 0.2131578 0.2829420 0.1633736 B-A -328326/2745925 -0.1195685 pooled 0.2131578 0.2829420 0.1633736
+  swap tail 1 minimum 1/2
+no near marks n/dates 22 4 H/A/B 0.1212272 0.1633661 0.0990884 B-A -282403/4393480 -0.0642777 pooled 0.1477273 0.1906238 0.1248307
+  swap tail 1 minimum 1/16
+clear order n/dates 25 5 H/A/B 0.1134412 0.1690540 0.0778283 B-A -2755488/30205175 -0.0912257 pooled 0.1370262 0.1852864 0.1087660
+  swap tail 1 minimum 1/32
+unsplit n/dates 33 6 H/A/B 0.1120835 0.1649688 0.0791981 B-A -370103/4315025 -0.0857708 pooled 0.1361555 0.1849748 0.1073362
+  swap tail 1 minimum 1/64
+without April 1 n/dates 30 5 H/A/B 0.1297664 0.1850750 0.0944578 B-A -1955078/21575125 -0.0906172 pooled 0.1474042 0.1970285 0.1177799
+  swap tail 1 minimum 1/32
+all-case rotations: movable 20 variable 15 tail 1/3 minimum 1/15
+training anchors with B5 98 median seconds 0.8857802
+loss order: tempo / progress / down / elapsed
+091b 13 early/raised 0/12 0/9 0/0 0/2 progress vs elapsed differ 7 loss 0.1286100 0.1144088 0.0327830 0.0550705
+097a 5 early/raised 0/5 0/3 0/0 0/1 progress vs elapsed differ 2 loss 0.1381976 0.0908737 0.0312421 0.0435497
+100b 22 early/raised 1/8 4/11 0/0 4/7 progress vs elapsed differ 4 loss 0.1260642 0.1073939 0.1065513 0.0884635
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1943091 0.1347517 0.1347517 0.1469851
+133a 5 early/raised 0/0 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0312421 0.0312421 0.0312421 0.0312421
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1566376 0.0383277 0.0383277 0.0383277
+140b 23 early/raised 2/9 6/11 0/0 5/11 progress vs elapsed differ 6 loss 0.1883154 0.1363291 0.1771204 0.1535616
+143a 7 early/raised 2/7 2/7 0/0 2/5 progress vs elapsed differ 2 loss 0.2310168 0.2310168 0.1887552 0.2134343
+all equal dates 0.1492991 0.1105430 0.0925967 0.0963293 pooled 0.1527528 0.1215080 0.1125390 0.1082148
+  omit one date, tempo minus down 0.0479013 0.0648027
+  omit one date, progress minus down 0.0088492 0.0263374
+  omit one date, elapsed minus down 0.0007403 0.0076314
+091b 3 early/raised 0/3 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0644379 0.0028994 0.0028994 0.0028994
+097a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1566376 0.0383277 0.0383277 0.0383277
+100b 11 early/raised 0/4 3/7 0/0 3/4 progress vs elapsed differ 3 loss 0.1348489 0.0975083 0.0969882 0.0704030
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1943091 0.1347517 0.1347517 0.1469851
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1566376 0.0383277 0.0383277 0.0383277
+140b 10 early/raised 0/4 4/6 0/0 4/8 progress vs elapsed differ 4 loss 0.2829420 0.1633736 0.2359833 0.1866703
+opposite equal dates 0.1649688 0.0791981 0.0912130 0.0806022 pooled 0.1849748 0.1073362 0.1291658 0.1072143
+  omit one date, tempo minus down 0.0648450 0.0809348
+  omit one date, progress minus down -0.0145220 0.0001040
+  omit one date, elapsed minus down -0.0151797 -0.0028704
+veto25 same earlier and training rows as cut
+
+omit106a earlier
+triples, at A5, half second, both 133 24 24 20
+group n early movable informative history updated gain mean_shuffle tail decimal minimum
+REC 95 33 45 45 +0.2208426 +0.1907853 +0.0300573 +0.0147471 626/145775 (0.0042943) 2/5831
+Bout 95 33 24 22 +0.2208426 +0.1907853 +0.0300573 +0.0149596 6/1225 (0.0048980) 3/1225
+rotation 95 33 24 22 +0.2208426 +0.1907853 +0.0300573 +0.0149596 3/70 (0.0428571) 3/140
+omit 061b 39 14 20 20 +0.1759357 +0.1447452 +0.0311905 +0.0098698 6/1225 (0.0048980) 6/1225
+omit 078a 83 27 16 14 +0.2159502 +0.1849105 +0.0310397 +0.0220206 4/175 (0.0228571) 2/175
+omit 085a 70 26 12 10 +0.2663355 +0.2280419 +0.0382937 +0.0283730 3/14 (0.2142857) 3/28
+omit 090b 93 32 24 22 +0.2144829 +0.1999299 +0.0145530 -0.0055772 6/1225 (0.0048980) 3/1225
+B under five marks, B5 tied with A, B5 before A: 0 0 38
+fix-seven 95 33 17 15 +0.2208426 +0.1907853 +0.0300573 +0.0218168 6/35 (0.1714286) 3/35
+fix-seven-rotate 95 33 17 15 +0.2208426 +0.1907853 +0.0300573 +0.0218168 3/10 (0.3000000) 3/20
+B5 95 33 19 19 +0.2208426 +0.1907853 +0.0300573 +0.0188168 3/70 (0.0428571) 3/140
+B5-rotate 95 33 19 19 +0.2208426 +0.1907853 +0.0300573 +0.0188168 3/40 (0.0750000) 3/80
+role 95 33 17 17 +0.2208426 +0.1907853 +0.0300573 +0.0177374 4/525 (0.0076190) 2/525
+role-rotate 95 33 17 17 +0.2208426 +0.1907853 +0.0300573 +0.0177374 4/105 (0.0380952) 2/105
+both 95 33 14 14 +0.2208426 +0.1907853 +0.0300573 +0.0215946 1/15 (0.0666667) 1/30
+both-rotate 95 33 14 14 +0.2208426 +0.1907853 +0.0300573 +0.0215946 1/15 (0.0666667) 1/30
+scope n agree A-wrong-direction B-wrong-direction A-loss B-loss (equal dates)
+all 95 56 34 23 0.1907853 0.1964699
+061b 56 32 23 13 0.2324107 0.2134821
+078a 12 8 3 5 0.2137742 0.2601343
+085a 25 14 8 5 0.1514009 0.1467076
+090b 2 2 0 0 0.1655556 0.1655556
+seven 7 6 0 1 0.1718286 0.1901143
+A row, fast, B5 before A, early, lead of B5 (ms)
+1905 False True False 3.2814000
+1907 True True True 25.1499000
+1910 True True True 88.0500000
+1916 True True True 263.9033000
+1918 False False False -666.7833000
+1920 False False False -649.5834000
+1922 False False False -612.2666000
+ambiguous A rows under ±2 ms per mark: [175, 1905]
+best B loss 0.1939399
+worst B loss 0.1964699
+
+omit106a transfer
+training cells: age <2, count <3, early, n, p
+(False, False) 11 15 12/17
+(False, True) 2 5 3/7
+(True, False) 19 66 5/17
+(True, True) 1 9 2/11
+tempo / progress wins / ties 7 26 49
+091b n, early, A wins, ties, H/A/B loss: 13 0 0 10 0.0775343 0.1324659 0.1156827
+097a n, early, A wins, ties, H/A/B loss: 5 0 0 3 0.0758157 0.1401473 0.0930884
+100b n, early, A wins, ties, H/A/B loss: 22 4 4 11 0.1230274 0.1254366 0.1067964
+115b n, early, A wins, ties, H/A/B loss: 5 1 1 0 0.1539439 0.1935238 0.1343641
+133a n, early, A wins, ties, H/A/B loss: 5 0 0 5 0.0758157 0.0314842 0.0314842
+134a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0865052 0.1553287 0.0376817
+140b n, early, A wins, ties, H/A/B loss: 23 6 2 13 0.1774973 0.1898821 0.1373229
+143a n, early, A wins, ties, H/A/B loss: 7 2 0 7 0.2027628 0.2353973 0.2353973
+all n/dates 82 8 H/A/B 0.1216128 0.1504582 0.1114772 B-A -1951/50050 -0.0389810 pooled 0.1331368 0.1540630 0.1223128
+tempo / progress wins / ties 7 26 0
+091b n, early, A wins, ties, H/A/B loss: 3 0 0 0 0.0330579 0.0794215 0.0066942
+097a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0865052 0.1553287 0.0376817
+100b n, early, A wins, ties, H/A/B loss: 11 3 4 0 0.1074415 0.1360816 0.0988013
+115b n, early, A wins, ties, H/A/B loss: 5 1 1 0 0.1539439 0.1935238 0.1343641
+134a n, early, A wins, ties, H/A/B loss: 2 0 0 0 0.0865052 0.1553287 0.0376817
+140b n, early, A wins, ties, H/A/B loss: 10 4 2 0 0.2144067 0.2848498 0.1639636
+disagreements n/dates 33 6 H/A/B 0.1136434 0.1674224 0.0798644 B-A -1228/14025 -0.0875579 pooled 0.1376011 0.1870483 0.1081539
+  swap tail 1 minimum 1/64
+  omit 091b B-A -0.0905241
+  omit 097a B-A -0.0815401
+  omit 100b B-A -0.0976134
+  omit 115b B-A -0.0932376
+  omit 134a B-A -0.0815401
+  omit 140b B-A -0.0808923
+S01 n/dates 23 5 H/A/B 0.0934907 0.1439369 0.0630446 B-A -13236/163625 -0.0808923 pooled 0.1042074 0.1445259 0.0838889
+  swap tail 1 minimum 1/32
+S04 n/dates 10 1 H/A/B 0.2144067 0.2848498 0.1639636 B-A -3956/32725 -0.1208862 pooled 0.2144067 0.2848498 0.1639636
+  swap tail 1 minimum 1/2
+no near marks n/dates 22 4 H/A/B 0.1243015 0.1679951 0.1006078 B-A -8821/130900 -0.0673873 pooled 0.1492914 0.1926965 0.1258863
+  swap tail 1 minimum 1/16
+clear order n/dates 25 5 H/A/B 0.1152971 0.1719281 0.0786661 B-A -436/4675 -0.0932620 pooled 0.1387152 0.1876335 0.1097970
+  swap tail 1 minimum 1/32
+unsplit n/dates 33 6 H/A/B 0.1136434 0.1674224 0.0798644 B-A -1228/14025 -0.0875579 pooled 0.1376011 0.1870483 0.1081539
+  swap tail 1 minimum 1/64
+without April 1 n/dates 30 5 H/A/B 0.1297605 0.1850225 0.0944985 B-A -2116/23375 -0.0905241 pooled 0.1480554 0.1978110 0.1182999
+  swap tail 1 minimum 1/32
+all-case rotations: movable 20 variable 15 tail 1/3 minimum 1/15
+training anchors with B5 95 median seconds 0.8975000
+loss order: tempo / progress / down / elapsed
+091b 13 early/raised 0/12 0/9 0/0 0/2 progress vs elapsed differ 7 loss 0.1324659 0.1156827 0.0335530 0.0557896
+097a 5 early/raised 0/5 0/3 0/0 0/1 progress vs elapsed differ 2 loss 0.1401473 0.0930884 0.0314842 0.0460296
+100b 22 early/raised 1/8 4/11 0/0 4/7 progress vs elapsed differ 4 loss 0.1254366 0.1067964 0.1045185 0.0874479
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1935238 0.1343641 0.1343641 0.1464649
+133a 5 early/raised 0/0 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0314842 0.0314842 0.0314842 0.0314842
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1553287 0.0376817 0.0376817 0.0376817
+140b 23 early/raised 2/9 6/11 0/0 5/11 progress vs elapsed differ 6 loss 0.1898821 0.1373229 0.1778583 0.1550995
+143a 7 early/raised 2/7 2/7 0/0 2/5 progress vs elapsed differ 2 loss 0.2353973 0.2353973 0.1901283 0.2146181
+all equal dates 0.1504582 0.1114772 0.0926340 0.0968269 pooled 0.1540630 0.1223128 0.1124300 0.1087072
+  omit one date, tempo minus down 0.0492781 0.0660848
+  omit one date, progress minus down 0.0098023 0.0273258
+  omit one date, elapsed minus down 0.0012933 0.0080431
+091b 3 early/raised 0/3 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.0794215 0.0066942 0.0066942 0.0066942
+097a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1553287 0.0376817 0.0376817 0.0376817
+100b 11 early/raised 0/4 3/7 0/0 3/4 progress vs elapsed differ 3 loss 0.1360816 0.0988013 0.0973845 0.0707993
+115b 5 early/raised 1/5 0/0 0/0 1/3 progress vs elapsed differ 3 loss 0.1935238 0.1343641 0.1343641 0.1464649
+134a 2 early/raised 0/2 0/0 0/0 0/0 progress vs elapsed differ 0 loss 0.1553287 0.0376817 0.0376817 0.0376817
+140b 10 early/raised 0/4 4/6 0/0 4/8 progress vs elapsed differ 4 loss 0.2848498 0.1639636 0.2369048 0.1883792
+opposite equal dates 0.1674224 0.0798644 0.0917852 0.0812835 pooled 0.1870483 0.1081539 0.1297851 0.1080521
+  omit one date, tempo minus down 0.0672352 0.0830252
+  omit one date, progress minus down -0.0145882 0.0002834
+  omit one date, elapsed minus down -0.0150222 -0.0028969

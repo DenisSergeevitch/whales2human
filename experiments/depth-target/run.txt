@@ -1,0 +1,35 @@
+camera Focal 194 [('caller coverage', 27), ('eligible', 57), ('gap', 2), ('listener coverage', 68), ('shallow', 40)]
+sound Focal 497 [('caller coverage', 64), ('double credit', 102), ('eligible', 1), ('gap', 131), ('listener coverage', 116), ('shallow', 83)]
+eligibility by date, sorted [0, 0, 0, 1, 1, 17, 39]
+disjoint windows within direction 10
+projection differences prior and later 0 8
+primary varying 9 dates meeting first three, all four 1 1
+later observed +10.584354 +4.030746 +12.542491 smallest +0.000000 +0.000000 +0.000000 largest +3.620885 +1.487588 +4.224366
+less prior observed +2.960489 +0.232756 +4.397647 smallest -1.896000 -2.212000 +0.000000 largest +5.829409 +2.261821 +6.800977
+less own observed -1.254085 -4.256962 +3.255568 smallest -0.002447 -0.002855 +0.000000 largest +1.278226 +0.003675 +1.491263
+less shared observed +14.094359 +8.158585 +16.452085 smallest -0.012264 -0.014308 +0.000000 largest +3.146995 +1.487588 +3.671494
+history varying 8 dates meeting first three, all four 0 0
+later observed +10.584354 +4.030746 +12.542491 smallest +0.000000 +0.000000 +0.000000 largest +0.000000 +0.000000 +0.000000
+less prior observed +2.960489 +0.232756 +4.397647 smallest +0.000000 +0.000000 +0.000000 largest +0.000000 +0.000000 +0.000000
+less own observed -1.254085 -4.256962 +3.255568 smallest +0.000000 +0.000000 +0.000000 largest +0.000000 +0.000000 +0.000000
+less shared observed +14.094359 +8.158585 +16.452085 smallest +0.000000 +0.000000 +0.000000 largest +0.000000 +0.000000 +0.000000
+ideal varying 54 dates meeting first three, all four 2 2
+later observed +244.509115 +199.482468 +285.260634 smallest +0.000000 +0.000000 +0.000000 largest +33.934171 +15.114846 +39.589866
+less prior observed +236.885250 +196.846125 +276.366125 smallest +0.000000 +0.000000 +0.000000 largest +35.310805 +13.669350 +41.195939
+less own observed +232.670677 +197.856123 +271.449123 smallest +0.000000 +0.000000 +0.000000 largest +31.589064 +12.378889 +36.853908
+less shared observed +248.019120 +203.610307 +289.355640 smallest +0.000000 +0.000000 +0.000000 largest +33.448017 +14.547667 +39.022686
+ideal history varying 41 dates meeting first three, all four 2 2
+later observed +244.509115 +199.482468 +285.260634 smallest +0.000000 +0.000000 +0.000000 largest +3.670496 +1.554980 +4.282245
+less prior observed +236.885250 +196.846125 +276.366125 smallest +0.000000 +0.000000 +0.000000 largest +3.670496 +1.554980 +4.282245
+less own observed +232.670677 +197.856123 +271.449123 smallest +0.000000 +0.000000 +0.000000 largest +3.670496 +1.554980 +4.282245
+less shared observed +248.019120 +203.610307 +289.355640 smallest +0.000000 +0.000000 +0.000000 largest +3.670496 +1.554980 +4.282245
+projection varying 8 dates meeting first three, all four 0 0
+later observed +13.130237 +7.000943 +15.512688 smallest +0.000000 +0.000000 +0.000000 largest +4.891692 +0.000000 +5.706974
+less prior observed +5.506371 +3.202953 +7.307100 smallest +0.000000 +0.000000 +0.000000 largest +11.913558 +5.706974 +13.899151
+less own observed -1.217293 -4.214038 +3.298491 smallest +0.000000 +0.000000 +0.000000 largest +0.037495 +0.000000 +0.043744
+less shared observed +16.640242 +8.982833 +19.422282 smallest +0.000000 +0.000000 +0.000000 largest +4.405538 +0.000000 +5.139795
+zero guard varying 9 dates meeting first three, all four 1 1
+later observed +11.139865 +4.625342 +13.107038 smallest -0.014388 -0.016786 +0.000000 largest +3.956421 +1.330294 +4.615824
+less prior observed +1.196332 -1.712231 +2.374887 smallest -1.854469 -2.163547 +0.000000 largest +5.143831 +2.247077 +6.001136
+less own observed -1.166501 -4.238329 +3.304249 smallest -0.000220 -0.000256 +0.000000 largest +1.143856 +0.004205 +1.334499
+less shared observed +15.428466 +9.661544 +17.999878 smallest -0.014388 -0.016786 +0.000000 largest +3.470267 +1.330294 +4.048645

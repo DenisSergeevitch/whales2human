@@ -1,0 +1,47 @@
+$ python3 clock.py REPORT.pdf SOUND TABLES
+1. Pulses drawn in the report, whose axis says UTC, looked for in the recording of the same time
+  figure 44, station 16, 3 November 2015: 16 pulses, 18.8 dB at +0.04 s from the time in the name, best more than 1.5 s away 6.1, usual 2.1
+  figure 40, station 19, 22 December 2015: 21 pulses, 21.6 dB at +0.05 s from the time in the name, best more than 1.5 s away 9.1, usual 3.0
+  figure 37, station 15, 17 July 2016: 18 pulses, 28.8 dB at +0.25 s from the time in the name, best more than 1.5 s away 29.1, usual 10.2
+2. Hours with sperm whales in figure 70 against the hours in the file names. Shift of the figure, and correlation within days
+  stn13 2015 to 2016: -4.0 h (0.15), without a shift 0.03
+  stn13 2016 to 2017: -4.5 h (0.54), without a shift 0.09
+  stn14 2015 to 2016: -4.5 h (0.40), without a shift 0.13
+  stn14 2016 to 2017: -6.0 h (0.14), without a shift -0.00
+  stn15 2015 to 2016: -4.5 h (0.22), without a shift 0.03
+  stn15 2016 to 2017: -3.5 h (0.44), without a shift 0.13
+  stn16 2015 to 2016: -3.0 h (0.44), without a shift 0.13
+  stn16 2016 to 2017: -4.0 h (0.42), without a shift 0.08
+  stn17 2015 to 2016: -3.5 h (0.39), without a shift 0.05
+  stn17 2016 to 2017: -3.5 h (0.36), without a shift 0.10
+  stn19 2015 to 2016: -4.5 h (0.41), without a shift 0.07
+  stn19 2016 to 2017: -3.5 h (0.35), without a shift 0.05
+  mean of all: -7.0h 0.13 -6.5h 0.18 -6.0h 0.22 -5.5h 0.26 -5.0h 0.29 -4.5h 0.33 -4.0h 0.34 -3.5h 0.34 -3.0h 0.31 -2.5h 0.28 -2.0h 0.23 -1.5h 0.20 -1.0h 0.15 -0.5h 0.12 +0.0h 0.07 +0.5h 0.06 +1.0h 0.03 +1.5h 0.02 +2.0h -0.01 +2.5h -0.01 +3.0h -0.03
+3. Dolphins, which click by night there: 12 hours from the middle of their clicks in figure 61, October to December
+  stn14 2015: 11.6 h on the axis of the figure (54% of days by night, 13% around noon). Noon by the sun: 15.4 h UTC
+  stn14 2016: 12.4 h on the axis of the figure (80% of days by night, 22% around noon). Noon by the sun: 15.4 h UTC
+  stn19 2015: 11.1 h on the axis of the figure (66% of days by night, 10% around noon). Noon by the sun: 15.0 h UTC
+  stn19 2016: 11.9 h on the axis of the figure (65% of days by night, 27% around noon). Noon by the sun: 15.0 h UTC
+  stn20 2015: 9.6 h on the axis of the figure (9% of days by night, 1% around noon). Noon by the sun: 15.1 h UTC
+  stn20 2016: 9.2 h on the axis of the figure (14% of days by night, 1% around noon). Noon by the sun: 15.1 h UTC
+4. The same shots heard at two stations: changes of their number within an hour, one deployment moved against the other
+  stn13 386 and stn15 377: best at +0.0 h (0.05), at 0 h 0.05, best more than 2 h away 0.04
+  stn13 386 and stn16 384: best at -7.0 h (0.04), at 0 h -0.01, best more than 2 h away 0.04
+  stn13 386 and stn17 383: best at +3.0 h (0.03), at 0 h 0.00, best more than 2 h away 0.03
+  stn13 386 and stn19 385: best at -3.3 h (0.05), at 0 h -0.01, best more than 2 h away 0.04
+  stn13 507 and stn15 506: best at +0.0 h (0.08), at 0 h 0.08, best more than 2 h away 0.03
+  stn13 507 and stn16 510: best at +5.3 h (0.05), at 0 h 0.00, best more than 2 h away 0.04
+  stn13 507 and stn17 505: best at -4.3 h (0.03), at 0 h -0.01, best more than 2 h away 0.03
+  stn13 507 and stn19 509: best at +0.3 h (0.09), at 0 h 0.08, best more than 2 h away 0.03
+  stn15 377 and stn16 384: best at +0.0 h (0.04), at 0 h 0.04, best more than 2 h away 0.03
+  stn15 377 and stn17 383: best at -4.0 h (0.04), at 0 h 0.03, best more than 2 h away 0.03
+  stn15 377 and stn19 385: best at +0.0 h (0.46), at 0 h 0.46, best more than 2 h away 0.03
+  stn15 506 and stn16 510: best at -1.7 h (0.03), at 0 h -0.03, best more than 2 h away 0.03
+  stn15 506 and stn17 505: best at -7.3 h (0.03), at 0 h 0.01, best more than 2 h away 0.02
+  stn15 506 and stn19 509: best at +0.0 h (0.38), at 0 h 0.38, best more than 2 h away 0.01
+  stn16 384 and stn17 383: best at +6.0 h (0.02), at 0 h 0.01, best more than 2 h away 0.02
+  stn16 384 and stn19 385: best at +0.0 h (0.04), at 0 h 0.04, best more than 2 h away 0.03
+  stn16 510 and stn17 505: best at -2.0 h (0.02), at 0 h -0.01, best more than 2 h away 0.02
+  stn16 510 and stn19 509: best at -4.7 h (0.03), at 0 h -0.02, best more than 2 h away 0.03
+  stn17 383 and stn19 385: best at +0.0 h (0.04), at 0 h 0.04, best more than 2 h away 0.02
+  stn17 505 and stn19 509: best at -0.7 h (0.03), at 0 h 0.03, best more than 2 h away 0.02

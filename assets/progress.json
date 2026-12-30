@@ -29,8 +29,8 @@
       "name": "CALLER",
       "goal": "Tie a call to what the caller itself does next.",
       "level": 1,
-      "note": "FAST CLICKS, THEN A LONG DIVE: 19 OF 20. EXPLORATORY",
-      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory, and earlier swimming speed predicted the dive just as well. On [six later dates](discoveries/dive.md#later-dates-sensitivity-check) the unchanged rule was weakened: 9 of 9 fast openings against 4 of 9 slower ones, 14 of 18 right against 16 of 18 for speed. A [planned replication](theories/failed/dive-state.md) of coda type against dive state missed its threshold."
+      "note": "EXPLORATORY: BELOW 10 M, 98% OF FAST CALLS ON WAY DOWN",
+      "status": "[W02](discoveries/dive.md) links a fast opening to a long dive on 19 of 20 trips. It is exploratory. One possible reason, not tested: off Dominica 98% of 281 fast calls below 10 m are made [on the way down](theories/current/way-down.md), against 17% of 574 slower ones, on the same tags. [Nearer the surface](discoveries/dive.md) another 66 fast calls came from whales that were not going down. Earlier swimming speed predicted the dive just as well. On [six later dates](discoveries/dive.md#later-dates-sensitivity-check) the unchanged rule was weakened: 9 of 9 fast openings against 4 of 9 slower ones, 14 of 18 right against 16 of 18 for speed. No planned test has passed the check *held* yet: [one on two dates of 2018](theories/current/fast-call-deeper.md) was inconclusive, [another, of call type against dive state,](theories/failed/dive-state.md) missed its threshold, and [in the Gulf of Mexico](theories/failed/gulf-fast-start.md), where echoes and not tags told who was going down, the link was not found. One five-click shape, `5R1`, is also made on [other Caribbean islands and is on tapes of 1990 and 1994](theories/current/dive-call-islands.md), where no depth is known. Neither repeats the forecast of a long dive."
     },
     {
       "name": "LISTENER",

@@ -1,0 +1,70 @@
+the March group, under 3 km: 12 pairs and dates, 3 dates, 182 matches, 10 whales and dates, 226 hunts
+1 tide later, 12.42 h                      27 pairs of a whale and date, 281 matches: 27>28 82, 28>28 71, 28>29 62, 29>29 66
+2 tides later, 24.84 h                     15 pairs of a whale and date, 198 matches: 27>28 69, 28>29 129
+3 tides later, 37.26 h                     15 pairs of a whale and date, 132 matches: 27>29 60, 28>29 72
+4 tides later, 49.68 h                      9 pairs of a whale and date,  86 matches: 27>29 86
+5 tides later, 62.10 h                      0 pairs of a whale and date,   0 matches: 
+6 tides later, 74.52 h                      0 pairs of a whale and date,   0 matches: 
+1 to 4 tides later, together               36 pairs of a whale and date, 699 matches: 27>28 151, 27>29 148, 28>28 71, 28>29 263, 29>29 66
+half a tide off: 0.5 to 3.5 tides later    46 pairs of a whale and date, 810 matches: 27>27 34, 27>28 151, 27>29 133, 28>28 132, 28>29 254, 29>29 106
+24 and 48 h later                          24 pairs of a whale and date, 316 matches: 27>28 79, 27>29 105, 28>29 132
+a whale and itself, 1 to 4 tides later     15 pairs of a whale and date, 292 matches
+
+THE SCORE
+agreement at the same time +0.57, p 0.0001 by turning the depths round
+1 to 4 tides later                                 36 pairs  699 matches  -0.07 (chance -0.00) p 0.9538
+half a tide off (0.5 to 3.5 tides later)           46 pairs  810 matches  -0.08 (chance -0.00) p 0.9807
+the tide brings back -13% of the agreement (share -0.13)
+By the plan: LESS THAN HALF IS THE TIDE
+less than a quarter by the made-up seas: no
+
+WHERE THE MADE-UP SEAS LIE, 2,000 of each kind
+tide 0%   of the common part, memory 1 h                   share: 5% -0.23, middle -0.03, 95% +0.26 | as low as ours in  24.7%, as high as ours in  75.3%
+tide 0%   of the common part, memory 3 h                   share: 5% -0.28, middle -0.08, 95% +0.28 | as low as ours in  38.1%, as high as ours in  61.9%
+tide 0%   of the common part, memory 6 h                   share: 5% -0.30, middle -0.13, 95% +0.30 | as low as ours in  48.6%, as high as ours in  51.4%
+tide 10%  of the common part, memory 1 h                   share: 5% -0.18, middle +0.08, 95% +0.41 | as low as ours in  10.5%, as high as ours in  89.5%
+tide 10%  of the common part, memory 3 h                   share: 5% -0.24, middle +0.04, 95% +0.49 | as low as ours in  18.4%, as high as ours in  81.6%
+tide 25%  of the common part, memory 1 h                   share: 5% -0.08, middle +0.26, 95% +0.59 | as low as ours in   2.6%, as high as ours in  97.4%
+tide 25%  of the common part, memory 3 h                   share: 5% -0.13, middle +0.26, 95% +0.65 | as low as ours in   4.8%, as high as ours in  95.2%
+tide 25%  of the common part, memory 1 h, moment off by up to 1.5 h share: 5% -0.10, middle +0.21, 95% +0.56 | as low as ours in   3.5%, as high as ours in  96.5%
+tide 25%  of the common part, memory 3 h, moment off by up to 1.5 h share: 5% -0.16, middle +0.21, 95% +0.62 | as low as ours in   6.8%, as high as ours in  93.2%
+tide 50%  of the common part, memory 1 h                   share: 5% +0.21, middle +0.53, 95% +0.78 | as low as ours in   0.1%, as high as ours in 100.0%
+tide 50%  of the common part, memory 3 h                   share: 5% +0.17, middle +0.55, 95% +0.87 | as low as ours in   0.1%, as high as ours in  99.9%
+tide 50%  of the common part, memory 1 h, moment off by up to 1.5 h share: 5% +0.11, middle +0.46, 95% +0.75 | as low as ours in   0.4%, as high as ours in  99.6%
+tide 50%  of the common part, memory 3 h, moment off by up to 1.5 h share: 5% +0.06, middle +0.47, 95% +0.81 | as low as ours in   0.7%, as high as ours in  99.3%
+tide 100% of the common part, memory 1 h                   share: 5% +0.84, middle +0.97, 95% +1.12 | as low as ours in   0.0%, as high as ours in 100.0%
+tide 100% of the common part, memory 3 h                   share: 5% +0.82, middle +0.97, 95% +1.15 | as low as ours in   0.0%, as high as ours in 100.0%
+tide 100% of the common part, memory 1 h, moment off by up to 1.5 h share: 5% +0.57, middle +0.85, 95% +1.05 | as low as ours in   0.0%, as high as ours in 100.0%
+
+PLANNED ROWS
+1 tide later, 12.42 h                              27 pairs  281 matches  -0.16 (chance +0.00) p 0.9795
+2 tides later, 24.84 h                             15 pairs  198 matches  -0.15 (chance -0.00) p 0.9565
+3 tides later, 37.26 h                             15 pairs  132 matches  +0.20 (chance -0.00) p 0.0300
+4 tides later, 49.68 h                              9 pairs   86 matches  +0.18 (chance -0.00) p 0.0760
+odd tides, 12.42 and 37.26 h                       36 pairs  413 matches  -0.07 (chance -0.00) p 0.8770
+even tides, 24.84 and 49.68 h                      24 pairs  286 matches  -0.08 (chance -0.00) p 0.8485
+the same clock hour, 24 and 48 h later             24 pairs  316 matches  -0.12 (chance +0.00) p 0.9700
+1 to 4 tides later, hunts of 03-27 and of 03-28     9 pairs  151 matches  -0.02 (chance -0.00) p 0.5700
+1 to 4 tides later, hunts of 03-27 and of 03-29     9 pairs  148 matches  +0.29 (chance +0.00) p 0.0020
+1 to 4 tides later, hunts of 03-28 and of 03-28     6 pairs   71 matches  -0.42 (chance -0.01) p 0.9955
+1 to 4 tides later, hunts of 03-28 and of 03-29     6 pairs  263 matches  -0.06 (chance +0.00) p 0.8445
+1 to 4 tides later, hunts of 03-29 and of 03-29     6 pairs   66 matches  -0.28 (chance +0.00) p 0.9845
+1 to 4 tides later, without 2007-03-27             18 pairs  400 matches  -0.15 (chance -0.00) p 0.9990 | at the same time +0.56, share -0.27
+1 to 4 tides later, without 2007-03-28             15 pairs  214 matches  +0.01 (chance -0.00) p 0.4510 | at the same time +0.52, share +0.02
+1 to 4 tides later, without 2007-03-29             15 pairs  222 matches  -0.23 (chance -0.00) p 0.9875 | at the same time +0.64, share -0.36
+1 to 4 tides later, without whale 4400837          14 pairs  293 matches  -0.07 (chance -0.00) p 0.8405 | at the same time +0.57, share -0.13
+1 to 4 tides later, without whale 4405841          14 pairs  263 matches  -0.03 (chance +0.00) p 0.6725 | at the same time +0.51, share -0.05
+1 to 4 tides later, without whale 4405843          30 pairs  597 matches  -0.09 (chance +0.00) p 0.9775 | at the same time +0.57, share -0.16
+1 to 4 tides later, without whale 4405963          14 pairs  245 matches  -0.08 (chance +0.00) p 0.8720 | at the same time +0.68, share -0.12
+a whale and itself, 1 to 4 tides later             15 pairs  292 matches  -0.16 (chance -0.05) p 0.9810
+a whale and itself, half a tide off                18 pairs  355 matches  -0.08 (chance -0.03) p 0.8325
+4405963 alone, 11 dates to 2007-04-06, the whale in which T-2620 found a swing of 51 m:
+  itself 1 to 19 tides later                       53 pairs 1432 matches  -0.01 (chance -0.01) p 0.4600
+  itself half a tide off, 0.5 to 18.5              54 pairs 1552 matches  +0.02 (chance -0.01) p 0.1020
+
+EVERY HOUR. Agreement of two whales with the second one taken so many hours later, no test
+ 1 h +0.28   2 h +0.21   3 h -0.01   4 h +0.04   5 h -0.02   6 h -0.00   7 h -0.02   8 h -0.08   9 h -0.25  10 h -0.04
+11 h -0.06  12 h -0.12  13 h -0.04  14 h +0.09  15 h +0.13  16 h -0.01  17 h -0.01  18 h -0.08  19 h -0.11  20 h +0.06
+21 h +0.18  22 h +0.02  23 h -0.20  24 h -0.13  25 h -0.18  26 h -0.17  27 h -0.24  28 h -0.02  29 h -0.11  30 h +0.04
+31 h -0.08  32 h -0.14  33 h -0.23  34 h +0.04  35 h +0.18  36 h +0.38  37 h +0.18  38 h +0.10  39 h +0.02  40 h +0.14
+41 h +0.22  42 h +0.27  43 h -0.10  44 h -0.12  45 h +0.17  46 h -0.01  47 h -0.08  48 h -0.11  49 h -0.44  50 h +0.01

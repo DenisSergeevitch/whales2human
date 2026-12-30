@@ -1,0 +1,31 @@
+T-2966, together within 1 minute: p if the clock of 078c skipped so many seconds (across) and all of it has to be moved by so many (down)
+           9     10     11     12     13     14     15     16     17
+   -5  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037
+   -4  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037
+   -3  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037
+   -2  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037
+   -1  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037
+   +0  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.088
+   +1  0.037  0.037  0.037  0.037  0.037  0.037  0.037  0.088  0.088
+   +2  0.037  0.037  0.037  0.037  0.037  0.037  0.088  0.088  0.088
+   +3  0.037  0.037  0.037  0.037  0.037  0.088  0.088  0.088  0.088
+   +4  0.037  0.037  0.037  0.037  0.088  0.088  0.088  0.088  0.088
+   +5  0.037  0.037  0.037  0.088  0.088  0.088  0.088  0.088  0.088
+the clock of one of the 20 other tags 5 s back or on, skip 13 s: p 0.037 in 39 of 40; 078a +5 s p 0.073
+
+T-2862, dives with the companion clicking and silent, by the list as it is | without clicks that both tags have
+all mends
+    PLANNED 50 and 45 +13% (-5 to +36) p 0.201 | -10% (-27 to +10) p 0.312 VERDICT OPEN
+    second program: as planned 50/45 whales 14 as it is: +11% (p 0.318, -10% to +35%) | without shared: -7% (p 0.488, -25% to +14%)
+and the dive of 078c that begins before the break kept
+    PLANNED 51 and 45 +13% (-5 to +36) p 0.205 | -10% (-27 to +10) p 0.311 VERDICT OPEN
+    second program: as planned 51/45 whales 14 as it is: +11% (p 0.318, -10% to +35%) | without shared: -7% (p 0.488, -25% to +14%)
+without the dive of 106b at 17,197 s
+    PLANNED 50 and 44 +10% (-8 to +32) p 0.322 | -13% (-29 to +6) p 0.168 VERDICT OPEN
+    second program: as planned 50/44 whales 14 as it is: +8% (p 0.448, -11% to +30%) | without shared: -10% (p 0.322, -27% to +10%)
+without the dive of 119a at 31,202 s
+    PLANNED 50 and 44 +10% (-8 to +32) p 0.303 | -14% (-28 to +3) p 0.139 VERDICT OPEN
+    second program: as planned 50/44 whales 14 as it is: +8% (p 0.425, -11% to +31%) | without shared: -10% (p 0.314, -27% to +10%)
+without both
+    PLANNED 50 and 43 +7% (-9 to +25) p 0.476 | -17% (-30 to -0) p 0.054 VERDICT OPEN
+    second program: as planned 50/43 whales 14 as it is: +5% (p 0.584, -13% to +26%) | without shared: -12% (p 0.173, -29% to +6%)

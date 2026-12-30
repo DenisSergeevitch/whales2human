@@ -41,8 +41,9 @@ rotation_null_ge3_joint_close: hits=37/2000=0.018 (paper reports 4 of 252 reach 
 4. **What remains of W03.** The count (3/4 vs 0/15) and a public close excess
    of joint switches on development dates
    ([part 5](w03-part5-date-split-output.txt): 24/232 vs 17/463 after removing
-   two-tag copies), most of it from 2015-03-02, with none on the already
-   scored dates (5/80 vs 4/92). A held T02 test still needs new paired tags
+   two-tag copies, later 24/213 vs 17/454,
+   [#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038)), most of it from 2015-03-02, with none shown on the already
+   scored dates (5/80 vs 4/92, later 5/77 vs 4/91; the close share is higher there too). A held T02 test still needs new paired tags
    with independently assigned voices.
 
 ## Limits

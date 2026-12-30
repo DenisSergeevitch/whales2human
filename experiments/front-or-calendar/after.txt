@@ -1,0 +1,18 @@
+45565 rows, 3 hours stand there twice, 7812 rows with less than an hour recorded
+Gulf of Alaska, slope, as counted: 67 months, r as they are +0.32, without the usual season +0.32. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, months with 80% of the time recorded: 59 months, r as they are +0.35, without the usual season +0.33. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, percent of days with 12 hours recorded: 67 months, r as they are +0.42, without the usual season +0.19. As far above 0: 5 of 67 other years (7%), moved by -62 to 7
+Gulf of Alaska, slope, each hour once: 67 months, r as they are +0.32, without the usual season +0.32. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, share of rows: 67 months, r as they are +0.31, without the usual season +0.30. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, share of rows, months with 80% of the time recorded: 59 months, r as they are +0.34, without the usual season +0.32. As far above 0: 3 of 67 other years (4%), moved by -62 to 7
+Gulf of Alaska, slope, without 2011: 61 months, r as they are +0.32, without the usual season +0.24. As far above 0: 10 of 68 other years (15%), moved by -63 to 7
+Gulf of Alaska, slope, without 2012: 57 months, r as they are +0.27, without the usual season +0.34. As far above 0: 4 of 67 other years (6%), moved by -62 to 7
+Gulf of Alaska, slope, without 2013: 58 months, r as they are +0.28, without the usual season +0.29. As far above 0: 5 of 67 other years (7%), moved by -62 to 7
+Gulf of Alaska, slope, without 2014: 55 months, r as they are +0.32, without the usual season +0.31. As far above 0: 2 of 67 other years (3%), moved by -62 to 7
+Gulf of Alaska, slope, without 2015: 58 months, r as they are +0.32, without the usual season +0.34. As far above 0: 2 of 67 other years (3%), moved by -62 to 7
+Gulf of Alaska, slope, without 2017: 58 months, r as they are +0.36, without the usual season +0.38. As far above 0: 3 of 67 other years (4%), moved by -62 to 7
+Gulf of Alaska, slope, without 2018: 61 months, r as they are +0.34, without the usual season +0.31. As far above 0: 5 of 67 other years (7%), moved by -62 to 7
+Gulf of Alaska, slope, without 2019: 61 months, r as they are +0.30, without the usual season +0.37. As far above 0: 2 of 68 other years (3%), moved by -62 to 8
+Gulf of Alaska, slope, without May 2012 to February 2013, when 10 minutes of every 12 were recorded: 57 months, r as they are +0.28, without the usual season +0.32. As far above 0: 3 of 67 other years (4%), moved by -62 to 7
+Gulf of Alaska, slope, without the mean of each year too: 67 months, r as they are +0.32, without the usual season +0.11. As far above 0: 21 of 67 other years (31%), moved by -62 to 7
+California, without the mean of each year too: 89 months, r as they are -0.42, without the usual season -0.04. As far below 0: 27 of 67 other years (40%), moved by -66 to 3

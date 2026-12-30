@@ -1,0 +1,2 @@
+table as committed   +0.03553 (+0.02170 to +0.04929), 72446 pairs, 627 weeks, 0 of the same hour
+table reversed       +0.03553 (+0.02170 to +0.04929), 72446 pairs, 627 weeks, 0 of the same hour

@@ -1,0 +1,127 @@
+Assigned
+16 windows MM HH
+early available 16 passed 13 inferred side in m, min/median/max 0.4482 0.6131 0.7420
+late available 16 passed 6 inferred side in m, min/median/max 0.4357 0.7878 6.1351
+both passed 5 depth within 0.75 m 0
+8 windows RR
+early available 8 passed 7 inferred side in m, min/median/max 0.5432 0.6218 0.6540
+late available 8 passed 1 inferred side in m, min/median/max 0.2036 1.8506 6.0189
+both passed 1 depth within 0.75 m 0
+16 windows MH HM
+early available 0 passed 0 inferred side in m, min/median/max -
+late available 0 passed 0 inferred side in m, min/median/max -
+both passed 0 depth within 0.75 m 0
+Primary windows by variant: available, within 0.75 m
+primary 5 0
+shift_1 5 0
+shift_2 5 0
+shift_3 5 0
+direct 13 8
+repeat 13 0
+mean 5 1
+last 7 2
+cross_reference 0 0
+side_x0.8 4 1
+side_x1.2 1 0
+speed_1420 5 0
+speed_1430 5 0
+zero_delay 5 0
+ten_percent 2 0
+no_check 16 0
+Post hoc integer converter delay: available, within 0.75 m, unit successes 5 0 0
+Post hoc primary-window span check in samples, nominal and generous sizes
+link window span_D span_S e_D_min e_S_min (generous)
+09B/2 MM 20.495 67.390 0.000 18.906
+09B/2 HH 20.630 64.689 0.000 17.556
+09B/4 MM 22.890 24.691 0.000 0.000
+09B/4 HH 21.128 170.157 0.000 70.290
+12A/2 MM 14.351 15.192 0.000 0.000
+12A/2 HH 14.406 14.883 0.000 0.000
+12A/4 MM 20.314 21.877 0.000 0.000
+12A/4 HH 19.967 21.837 0.000 0.000
+15C/2 MM 19.859 21.191 0.000 0.000
+15C/2 HH 19.770 55.727 0.000 13.075
+15C/4 MM 22.315 159.081 0.000 64.752
+15C/4 HH 22.100 158.253 0.000 64.338
+20B/2 MM 21.606 21.088 0.000 0.000
+20B/2 HH 15.562 21.300 0.000 0.000
+20B/4 MM 20.896 48.398 0.000 9.410
+20B/4 HH 23.969 28.729 0.000 0.000
+D 16 available, span too large 0 nominal, 0 generous
+S 16 available, span too large 9 nominal, 7 generous
+Other
+32 windows MM HH
+early available 32 passed 28 inferred side in m, min/median/max 0.4610 0.6444 0.6690
+late available 29 passed 22 inferred side in m, min/median/max 0.5681 0.6726 5.3961
+both passed 18 depth within 0.75 m 2
+16 windows RR
+early available 12 passed 10 inferred side in m, min/median/max 0.5332 0.6506 90.1264
+late available 9 passed 4 inferred side in m, min/median/max 0.4856 0.6349 2.1851
+both passed 4 depth within 0.75 m 0
+32 windows MH HM
+early available 0 passed 0 inferred side in m, min/median/max -
+late available 0 passed 0 inferred side in m, min/median/max -
+both passed 0 depth within 0.75 m 0
+Primary windows by variant: available, within 0.75 m
+primary 18 2
+shift_1 18 0
+shift_2 18 0
+shift_3 18 0
+direct 28 14
+repeat 25 0
+mean 18 1
+last 5 0
+cross_reference 0 0
+side_x0.8 14 1
+side_x1.2 0 0
+speed_1420 18 2
+speed_1430 18 2
+zero_delay 18 2
+ten_percent 13 1
+no_check 29 2
+Post hoc integer converter delay: available, within 0.75 m, unit successes 18 2 0
+Post hoc primary-window span check in samples, nominal and generous sizes
+link window span_D span_S e_D_min e_S_min (generous)
+09A/2 MM 22.167 173.300 0.000 71.861
+09A/2 HH 21.551 101.588 0.000 36.005
+09C/2 MM 14.997 23.595 0.000 0.000
+09C/2 HH 15.052 23.804 0.000 0.000
+09A/4 MM 23.142 22.864 0.000 0.000
+09A/4 HH 23.390 23.479 0.000 0.000
+09C/4 MM 22.526 22.361 0.000 0.000
+09C/4 HH 22.249 22.488 0.000 0.000
+12B/2 MM 22.717 22.989 0.000 0.000
+12B/2 HH 23.150 74.758 0.000 22.590
+12C/2 MM 20.625 - 0.000 -
+12C/2 HH 20.453 - 0.000 -
+12B/4 MM 23.146 23.319 0.000 0.000
+12B/4 HH 22.308 23.979 0.000 0.000
+12C/4 MM 20.539 20.547 0.000 0.000
+12C/4 HH 16.713 20.404 0.000 0.000
+15A/2 MM 21.664 58.302 0.000 14.362
+15A/2 HH 20.731 50.158 0.000 10.290
+15B/2 MM 20.057 - 0.000 -
+15B/2 HH 20.230 27.071 0.000 0.000
+15A/4 MM 20.579 20.751 0.000 0.000
+15A/4 HH 20.393 20.639 0.000 0.000
+15B/4 MM 20.275 19.789 0.000 0.000
+15B/4 HH 20.340 19.673 0.000 0.000
+20A/2 MM 21.561 70.219 0.000 20.321
+20A/2 HH 21.674 105.304 0.000 37.863
+20C/2 MM 17.553 20.526 0.000 0.000
+20C/2 HH 21.080 20.625 0.000 0.000
+20A/4 MM 21.884 21.506 0.000 0.000
+20A/4 HH 21.773 21.793 0.000 0.000
+20C/4 MM 21.759 24.825 0.000 0.000
+20C/4 HH 21.734 23.153 0.000 0.000
+D 32 available, span too large 0 nominal, 0 generous
+S 29 available, span too large 9 nominal, 7 generous
+Assigned range and nearest alternative from file positions
+09B 2 20.085 162.808
+09B 4 15.514 160.559
+12A 2 40.125 151.452
+12A 4 42.140 152.931
+15C 2 16.967 196.270
+15C 4 17.793 196.409
+20B 2 65.492 195.792
+20B 4 63.221 193.111

@@ -1,0 +1,11 @@
+screens {'ticks': 3276, 'A': 1014, 'missing': 208, 'B': 944, 'copies': 42, 'depth': 230, 'short other': 34, 'short +': 27}
+pairs, issues, runs, positives, distinct endings 777 708 71 194 49
+own rival recent older
+loss [0.09669381 0.10813903 0.10722862 0.10813033] misses [139 144 143 144]
+Independent E/R cells 00 01 10 11 198 37 1 104
+Distinct B runs with end, with rise 29 34
+Rise without end, marks in both halves 37 windows in 15 runs
+All nominal end and pressure forecasts agree within 5e-7
+end 0.0956280 0.1036768 0.1029451 0.1036984
+transfer 0.1357060 0.1422377 0.1417320 0.1422919
+refit 0.1175120 0.1372418 0.1383815 0.1365604 0.1175891 0.1178002

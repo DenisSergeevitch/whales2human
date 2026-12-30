@@ -1,0 +1,17 @@
+verified XLS 33 rows 1184 marks 6221 dated files 13 dates 9
+raw optimistic dated files with both slots 2 known days 2 ceiling 2
+dated files with both slots CETI22-027 CETI23-225
+raw optimistic all files with both slots 10 known days 2 ceiling 23
+primary kept 1099 all retained keys, episodes, edges and per-file maxima agree
+scope k2 k3 within-file-ceiling combinations within-120s admissible disjoint global-ceiling
+dated 12 1 1 10 8 1 1 1
+all 36 13 11 49 36 4 4 13
+files contributing pairs CETI22-027 CETI23-203 CETI23-222 CETI23-223
+dates contributing pairs 2022-07-09
+exact-only kept 1106 all retained keys, episodes, edges and per-file maxima agree
+scope k2 k3 within-file-ceiling combinations within-120s admissible disjoint global-ceiling
+dated 12 1 1 10 8 1 1 1
+all 36 13 11 49 36 4 4 13
+files contributing pairs CETI22-027 CETI23-203 CETI23-222 CETI23-223
+dates contributing pairs 2022-07-09
+Counts only. No timing contrast.

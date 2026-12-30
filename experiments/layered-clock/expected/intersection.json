@@ -1,0 +1,407 @@
+{
+  "all47": [
+    {
+      "angle": "sparse",
+      "count": 1,
+      "receivers": 1,
+      "timing": false
+    },
+    {
+      "angle": "contradiction",
+      "count": 1,
+      "receivers": 3,
+      "timing": false
+    },
+    {
+      "angle": "compatible",
+      "count": 1,
+      "receivers": 4,
+      "timing": false
+    },
+    {
+      "angle": "sparse",
+      "count": 9,
+      "receivers": 0,
+      "timing": true
+    },
+    {
+      "angle": "contradiction",
+      "count": 1,
+      "receivers": 1,
+      "timing": true
+    },
+    {
+      "angle": "sparse",
+      "count": 5,
+      "receivers": 1,
+      "timing": true
+    },
+    {
+      "angle": "compatible",
+      "count": 3,
+      "receivers": 2,
+      "timing": true
+    },
+    {
+      "angle": "sparse",
+      "count": 6,
+      "receivers": 2,
+      "timing": true
+    },
+    {
+      "angle": "compatible",
+      "count": 8,
+      "receivers": 3,
+      "timing": true
+    },
+    {
+      "angle": "contradiction",
+      "count": 1,
+      "receivers": 3,
+      "timing": true
+    },
+    {
+      "angle": "sparse",
+      "count": 4,
+      "receivers": 3,
+      "timing": true
+    },
+    {
+      "angle": "compatible",
+      "count": 5,
+      "receivers": 4,
+      "timing": true
+    },
+    {
+      "angle": "contradiction",
+      "count": 1,
+      "receivers": 4,
+      "timing": true
+    },
+    {
+      "angle": "sparse",
+      "count": 1,
+      "receivers": 4,
+      "timing": true
+    }
+  ],
+  "five": [
+    {
+      "all_sides": true,
+      "body": true,
+      "delay": false,
+      "earlier": false,
+      "every_drop": false,
+      "high_level": true,
+      "joint": false,
+      "joint_every_drop": false,
+      "last_ms": 51,
+      "primary": true,
+      "reassign": true,
+      "side_time": true,
+      "spread": true,
+      "surface": true,
+      "surface_wide": false,
+      "wide": true
+    },
+    {
+      "all_sides": true,
+      "body": true,
+      "delay": false,
+      "earlier": false,
+      "every_drop": false,
+      "high_level": true,
+      "joint": false,
+      "joint_every_drop": false,
+      "last_ms": 208,
+      "primary": true,
+      "reassign": true,
+      "side_time": true,
+      "spread": true,
+      "surface": true,
+      "surface_wide": false,
+      "wide": true
+    },
+    {
+      "all_sides": false,
+      "body": true,
+      "delay": true,
+      "earlier": false,
+      "every_drop": true,
+      "high_level": false,
+      "joint": true,
+      "joint_every_drop": false,
+      "last_ms": 209,
+      "primary": true,
+      "reassign": true,
+      "side_time": true,
+      "spread": true,
+      "surface": true,
+      "surface_wide": true,
+      "wide": true
+    },
+    {
+      "all_sides": false,
+      "body": true,
+      "delay": true,
+      "earlier": true,
+      "every_drop": false,
+      "high_level": true,
+      "joint": true,
+      "joint_every_drop": false,
+      "last_ms": 507,
+      "primary": true,
+      "reassign": true,
+      "side_time": true,
+      "spread": true,
+      "surface": true,
+      "surface_wide": true,
+      "wide": true
+    },
+    {
+      "all_sides": false,
+      "body": true,
+      "delay": true,
+      "earlier": true,
+      "every_drop": false,
+      "high_level": false,
+      "joint": false,
+      "joint_every_drop": false,
+      "last_ms": 531,
+      "primary": true,
+      "reassign": true,
+      "side_time": true,
+      "spread": true,
+      "surface": true,
+      "surface_wide": false,
+      "wide": true
+    }
+  ],
+  "summary": {
+    "all_sides": {
+      "by_date": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 0
+    },
+    "body": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "delay": {
+      "by_date": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 1
+    },
+    "earlier": {
+      "by_date": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 0
+    },
+    "every_drop": {
+      "by_date": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 1,
+      "groups": 1,
+      "largest": 1,
+      "n": 1,
+      "without_largest_date": 0
+    },
+    "high_level": {
+      "by_date": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 3,
+      "largest": 1,
+      "n": 3,
+      "without_largest_date": 1
+    },
+    "joint": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "joint_every_drop": {
+      "by_date": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "days": 0,
+      "groups": 0,
+      "largest": 0,
+      "n": 0,
+      "without_largest_date": 0
+    },
+    "primary": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "reassign": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "side_time": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "spread": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "surface": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    },
+    "surface_wide": {
+      "by_date": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 2,
+      "largest": 1,
+      "n": 2,
+      "without_largest_date": 1
+    },
+    "wide": {
+      "by_date": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "days": 2,
+      "groups": 5,
+      "largest": 1,
+      "n": 5,
+      "without_largest_date": 2
+    }
+  }
+}

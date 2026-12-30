@@ -1,0 +1,10 @@
+Linked, break, ambiguous, incompatible: 201 18406 6838 130 total 25575
+d=1 missed ambiguity, all ambiguous, all cases: 1353 2558 5115
+d<T resolved 1142/7511 compatible initially ambiguous cases
+d=T resolved 2089/2558 compatible initially ambiguous cases
+d>T resolved 2697/2697 compatible initially ambiguous cases
+d<=T resolved 3231/10069 compatible initially ambiguous cases
+all resolved 5928/12766 compatible initially ambiguous cases
+One loss: linked 31 break 22 of 53
+Backward checks passed: 5000
+All checks passed.

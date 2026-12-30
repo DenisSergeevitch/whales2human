@@ -219,3 +219,9 @@ prior turning. Score it on recordings not yet used, with a pre-declared future
 placebo and a level-free score, and leave out the first minutes after tagging.
 No public collection now pairs caller-credited codas with heading on new
 encounters (see [SOURCES](../../SOURCES.md)). This stays open until one does.
+
+*Added 26 December 2026.* [caller-own-reorient](../failed/caller-own-reorient.md) repeated
+this study's split and cue with the turn of the whole body from `A` and `M` in place of
+heading: not held and weakly powered. It tried own-call onsets after 60 s of the wearer's
+silence on the seven development dates only, without matched quiet moments: no gain (78 cue
+points, −0.623 deg², 3/7 dates). So this next test is still to be done.

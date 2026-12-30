@@ -1,0 +1,266 @@
+{
+  "first": {
+    "joint": [
+      {
+        "combinations": 1,
+        "j": 0,
+        "line_witness": true,
+        "lower": 6,
+        "n": 44,
+        "omitted": []
+      },
+      {
+        "combinations": 50,
+        "j": 1,
+        "line_witness": false,
+        "lower": -10,
+        "n": 43,
+        "omitted": [
+          30
+        ]
+      },
+      {
+        "combinations": 1225,
+        "j": 2,
+        "line_witness": false,
+        "lower": -12,
+        "n": 42,
+        "omitted": [
+          5,
+          30
+        ]
+      },
+      {
+        "combinations": 19600,
+        "j": 3,
+        "line_witness": false,
+        "lower": -14,
+        "n": 41,
+        "omitted": [
+          5,
+          6,
+          30
+        ]
+      }
+    ],
+    "scores": [
+      {
+        "combinations": 1,
+        "j": 0,
+        "line_witness": true,
+        "lower": 6,
+        "n": 44,
+        "omitted": []
+      },
+      {
+        "combinations": 50,
+        "j": 1,
+        "line_witness": true,
+        "lower": 4,
+        "n": 43,
+        "omitted": [
+          5
+        ]
+      },
+      {
+        "combinations": 1225,
+        "j": 2,
+        "line_witness": true,
+        "lower": 2,
+        "n": 42,
+        "omitted": [
+          5,
+          6
+        ]
+      },
+      {
+        "combinations": 19600,
+        "j": 3,
+        "line_witness": true,
+        "lower": 0,
+        "n": 41,
+        "omitted": [
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "twelve": {
+    "joint": [
+      {
+        "combinations": 1,
+        "j": 0,
+        "line_witness": true,
+        "lower": 6,
+        "n": 44,
+        "omitted": []
+      },
+      {
+        "combinations": 50,
+        "j": 1,
+        "line_witness": true,
+        "lower": 4,
+        "n": 43,
+        "omitted": [
+          5
+        ]
+      },
+      {
+        "combinations": 1225,
+        "j": 2,
+        "line_witness": true,
+        "lower": -10,
+        "n": 42,
+        "omitted": [
+          29,
+          30
+        ]
+      },
+      {
+        "combinations": 19600,
+        "j": 3,
+        "line_witness": true,
+        "lower": -12,
+        "n": 41,
+        "omitted": [
+          5,
+          29,
+          30
+        ]
+      }
+    ],
+    "scores": [
+      {
+        "combinations": 1,
+        "j": 0,
+        "line_witness": true,
+        "lower": 6,
+        "n": 44,
+        "omitted": []
+      },
+      {
+        "combinations": 50,
+        "j": 1,
+        "line_witness": true,
+        "lower": 4,
+        "n": 43,
+        "omitted": [
+          5
+        ]
+      },
+      {
+        "combinations": 1225,
+        "j": 2,
+        "line_witness": true,
+        "lower": 2,
+        "n": 42,
+        "omitted": [
+          5,
+          6
+        ]
+      },
+      {
+        "combinations": 19600,
+        "j": 3,
+        "line_witness": true,
+        "lower": 0,
+        "n": 41,
+        "omitted": [
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "whole": {
+    "joint": [
+      {
+        "combinations": 1,
+        "j": 0,
+        "line_witness": true,
+        "lower": 6,
+        "n": 44,
+        "omitted": []
+      },
+      {
+        "combinations": 50,
+        "j": 1,
+        "line_witness": true,
+        "lower": 4,
+        "n": 43,
+        "omitted": [
+          5
+        ]
+      },
+      {
+        "combinations": 1225,
+        "j": 2,
+        "line_witness": false,
+        "lower": -10,
+        "n": 42,
+        "omitted": [
+          29,
+          30
+        ]
+      },
+      {
+        "combinations": 19600,
+        "j": 3,
+        "line_witness": false,
+        "lower": -12,
+        "n": 41,
+        "omitted": [
+          5,
+          29,
+          30
+        ]
+      }
+    ],
+    "scores": [
+      {
+        "combinations": 1,
+        "j": 0,
+        "line_witness": true,
+        "lower": 6,
+        "n": 44,
+        "omitted": []
+      },
+      {
+        "combinations": 50,
+        "j": 1,
+        "line_witness": true,
+        "lower": 4,
+        "n": 43,
+        "omitted": [
+          5
+        ]
+      },
+      {
+        "combinations": 1225,
+        "j": 2,
+        "line_witness": true,
+        "lower": 2,
+        "n": 42,
+        "omitted": [
+          5,
+          6
+        ]
+      },
+      {
+        "combinations": 19600,
+        "j": 3,
+        "line_witness": true,
+        "lower": 0,
+        "n": 41,
+        "omitted": [
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  }
+}

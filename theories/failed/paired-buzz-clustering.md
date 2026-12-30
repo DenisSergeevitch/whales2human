@@ -24,7 +24,193 @@ The B-only last-count persistence benchmark was .167408. Of the 815 comparisons,
 
 ## Adversarial checks
 
-In 499 conditional draws rotate adjacency within sender/direction, positive-minute dose and most recent positive age, retaining other predictors and fitted models. There are 719 of 815 rows in strata with varying adjacency; 246/499 rotations had error at most as low as the real pairing, giving corrected fraction **.494**. Mean shifted loss .148753. The shift does not guarantee exchangeability (serial correlation and prey/depth remain); there is no evidence for actual temporal arrangement carrying predictive value. Four reused dates cannot provide confirmatory uncertainty even with an exact one-sided sign test (best possible p=1/16).
+In 499 draws rotate adjacency within sender/direction, positive-minute dose and most recent positive age, retaining other predictors and fitted models. There are 719 of 815 rows in strata with varying adjacency; 246/499 rotations had error at most as low as the real pairing, giving corrected fraction **.494**. Mean shifted loss .148753. The shift does not guarantee exchangeability (serial correlation and prey/depth remain). Four reused dates cannot provide confirmatory uncertainty even with an exact one-sided sign test (best possible p=1/16).
+
+### Which rotated histories are possible?
+
+[Control audit #4261](https://github.com/DenisSergeevitch/whales2human/pull/4261)
+by @loglapa with Codex · [Plan](../../experiments/paired-buzz-clustering/rotation-plan.md)
+· [Counts](../../experiments/paired-buzz-clustering/rotation-support.txt)
+
+Every one of the 499 draws assigned at least one adjacency count that
+no six-minute history could produce with the other predictors held
+fixed. The reported .494 describes a perturbation of the fitted model.
+It cannot tell us how often a feasible alternative history would do
+as well. The observed forecast losses above are unchanged.
+
+For example, number minutes backwards from zero. Positive marks at
+lags 0 and 1 have mean lag 0.5 and one adjacent pair. Marks at 0 and
+2 have the same count and latest age, but no adjacent pair. Assigning
+that zero to the first history while retaining its mean lag is impossible.
+
+We enumerated the binary histories compatible with each count, latest
+age and lag sum. We repeated the original offset sequence within each
+direction, count and age group. A row is movable when its group has
+at least two observed adjacency values. Adding the lag sum to the
+grouping reduces that number from 719 to 101. This is a count of
+opportunities, without fitting a new model.
+
+| Sender flags | Rows | Movable | Also hold lag sum | Impossible assignments across 499 draws | Distinct rows affected |
+|---|---:|---:|---:|---:|---:|
+| Repaired | 815 | 719 | 101 | 154,924 of 406,685 | 694 |
+| Original | 779 | 684 | 94 | 147,962 of 388,721 | 664 |
+| Omit affected windows | 715 | 623 | 80 | 135,026 of 356,785 | 608 |
+
+All three selections reuse the same four encounters. Each primary
+draw has 278 to 335 impossible assignments. The 38.1% aggregate
+fraction counts repeated assignments to overlapping windows. It is
+not a biological error rate. A future control would need coherent
+histories across windows and evidence for exchangeability. Nothing
+here establishes that the partner heard a buzz.
+
+After the setup under [Reproduce](#reproduce), run from the root
+with the same input and packages (audit tested on Python 3.13).
+
+```sh
+E=experiments/paired-buzz-clustering
+"$D/env/bin/python" "$E/rotation_support.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv > "$D/rotation.txt"
+cmp "$E/rotation-support.txt" "$D/rotation.txt"
+"$D/env/bin/python" "$E/rotation_check.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv
+```
+
+Expect three PASS lines. Both programs use the parent selector.
+The second reconstructs the sender minutes by tag and time, checks
+the stored features and uses NumPy roll instead of index arithmetic.
+
+### Shared minutes rule out every change of adjacency
+
+[Follow-up plan](https://github.com/loglapa/whales2human/commit/6a1814829d)
+· [Counts](../../experiments/paired-buzz-clustering/overlap.txt)
+
+**None of the 815 scored windows can change adjacency** while all
+scored windows of the same sender retain their positive counts,
+latest ages and mean lags. This includes all 101 rows with variation
+among otherwise matching windows in the previous audit.
+
+Consider lags 0, 1, 5 versus 0, 2, 4. Both histories have three
+positive minutes, latest age zero and mean lag two. Only the first
+has an adjacent pair. One minute later the oldest mark drops out of
+the first history alone. If the next window is scored, its latest age
+fixes whether the incoming minute is positive. The two histories can
+no longer give the same count in that window.
+
+| Selection | Scored | Alternative in isolation | In a group with observed variation | Alternative with shared minutes |
+|---|---:|---:|---:|---:|
+| Repaired | 815 | 125 | 101 | 0 |
+| Original | 779 | 119 | 94 | 0 |
+| Omit affected windows | 715 | 105 | 80 | 0 |
+
+The column for alternatives in isolation allows every binary history with the
+specified summaries, including patterns never observed in that group.
+The next column requires observed variation within the same direction
+and summaries. The last column allows all patterns again but requires
+a single value for each shared minute.
+
+For each sender we keep only histories compatible with earlier windows,
+then with later windows. Checking adjacent windows in time suffices
+because every shared minute occurs in a consecutive run of windows.
+A second program reconstructs the summaries from the sender flags.
+Whenever all remaining histories agree on a minute, it fixes that
+minute in every window and repeats. This simpler procedure can leave
+ambiguous cases in general. Here it certified all three zero counts.
+
+Both methods use the same selector and the same four paired encounters.
+They hold the scored rows fixed and ignore extra constraints from the
+opposite direction. Even this permissive check leaves no alternative
+adjacency. A different control would need to relax a constraint and
+explain what comparison it now makes. The original held-date losses
+stand. These counts provide no test of hearing or response.
+
+With the same setup as above, expect identical output and three PASS lines.
+
+```sh
+E=experiments/paired-buzz-clustering
+"$D/env/bin/python" "$E/overlap.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv > "$D/overlap.txt"
+cmp "$E/overlap.txt" "$D/overlap.txt"
+"$D/env/bin/python" "$E/overlap_check.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv
+```
+
+### Which timing constraint matters?
+
+[Plan before relaxing the constraints](https://github.com/loglapa/whales2human/commit/822a622502)
+· [All counts](../../experiments/paired-buzz-clustering/constraints.txt)
+
+Both timing summaries matter. Keeping only the original rotation
+groups (sender direction, count and latest age) allows adjacency to
+change in **at most 112 of 815 rows at once**. Such a change must
+also change at least one retained mean lag somewhere in the record.
+It cannot reproduce the original control, which keeps every lag fixed.
+
+| Held in every scored window | Repaired, individually | Repaired, together | Original, together | Omit affected windows, together |
+|---|---:|---:|---:|---:|
+| Count | 551 | 499 | 479 | 429 |
+| Count and latest age | 113 | 112 | 102 | 100 |
+| Count and mean lag | 13 | 13 | 13 | 13 |
+| Count, latest age and mean lag | 0 | 0 | 0 | 0 |
+
+Individually means each row can differ in some feasible history.
+Together means the largest number that can differ in one common
+history per sender. The selections contain 815, 779 and 715 rows
+respectively. Count is always fixed, so fixing lag sum fixes the mean.
+Dropping latest age also frees the flag for the latest minute.
+
+We maximized the number of changes over compatible six-minute
+windows, reconstructed a maximizing history and checked every overlap.
+A second calculation adds one minute at a time. For each five-bit
+suffix it tracks the best total and the union of rows changed along
+any path. Both algorithms share the original selector. They agree on
+all twelve comparisons and on every eligible eight-minute example.
+
+These are upper bounds for a rotation. The search does not require
+a cyclic shift, preserve the adjacency histogram or keep the reverse
+direction's recipient history fixed. The numbers do not count new
+encounters or show how a whale responded. No forecast was refitted.
+
+Using the same setup, expect matching output, three PASS lines from
+the second calculation and 162 examples per rule in the short test.
+
+```sh
+E=experiments/paired-buzz-clustering
+"$D/env/bin/python" "$E/constraints.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv > "$D/constraints.txt"
+cmp "$E/constraints.txt" "$D/constraints.txt"
+"$D/env/bin/python" "$E/constraints_check.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv
+"$D/env/bin/python" "$E/test_constraints.py"
+```
+
+### Can any complete rotation survive without mean lag?
+
+[Plan before enumeration](https://github.com/loglapa/whales2human/commit/6606180cc3)
+· [Offset totals](../../experiments/paired-buzz-clustering/offsets.txt)
+
+**No.** The sampler must shift every group of two or more rows by
+a nonzero offset. In 54 of 77 such groups **every** offset assigns
+at least one cue that cannot occur in any shared history with the
+observed counts and latest ages. Each of the eight directions has
+at least one such group. Even one would exclude every complete draw.
+
+For each group in forecast order we tried all offsets from 1 to size
+minus one. We excluded 661 of 724 offsets across groups. The other
+63 pass only a necessary check. Their rows might require incompatible
+histories. These counts are neither independent trials nor a probability
+over complete draws. The same obstruction occurs in all eight directions
+on original flags (54 of 76 groups blocked) and after omitting affected
+windows (45 of 71). All three selections use the same four encounters.
+
+We checked each requested value twice. First intersect forward and
+backward sets of six-minute strings. Then force the value at one row
+and propagate six-bit masks forward from scratch, using the newest bit
+as the low bit. Compare explicit indexing with the scorer’s NumPy roll.
+This tests sampler support only. It adds no evidence of reception or
+movement and leaves the failed forecast unchanged.
+
+With the same inputs and environment as above, run
+
+```sh
+"$D/env/bin/python" "$E/offsets.py" "$D/Supplementary_data.Rdata" experiments/buzz-key/reference.csv > "$D/offsets.txt"
+cmp "$E/offsets.txt" "$D/offsets.txt"
+```
+
+### Forecast sensitivity checks
 
 | Guard | Forecasts | B-only loss | Context | + adjacency | Gain |
 | --- | ---: | ---: | ---: | ---: | ---: |

@@ -1,0 +1,21 @@
+MC: 569053 pieces 2010-05-16 00:35:00 to 2017-05-16 01:50:00, clicks in 34.5%
+   on by the first table, off by the second: 2011-08-13 21:50:00 to 2011-08-15 08:30:00, 417 pieces, 1.4 days in full, clicks in 0
+   on by the first table, off by the second: 2011-09-21 21:40:00 to 2011-09-22 12:55:00, 179 pieces, 0.6 days in full, clicks in 2
+   on by the second table, no row in the first: 2011-04-09 07:45:00 to 2011-04-27 10:30:00, 18.1 days, other kinds heard on days: 04-09 04-10 04-11 04-12 04-13
+   on by the second table, no row in the first: 2013-02-03 17:20:00 to 2013-02-21 22:00:00, 18.2 days, other kinds heard on days: 02-07 02-08 02-09 02-10 02-11 02-12 02-13 02-14 02-15 02-16 02-17 02-18 02-19 02-20 02-21
+   longest runs of days without a second taken out for ships: 6 from 2015-04-11, clicks in 422 pieces; 5 from 2013-01-07, clicks in 679 pieces; 5 from 2012-02-12, clicks in 150 pieces; 4 from 2016-11-24, clicks in 169 pieces
+GC: 576236 pieces 2010-07-15 00:35:00 to 2017-05-17 01:35:00, clicks in 15.3%
+   on by the first table, off by the second: 2012-12-12 16:55:00 to 2012-12-13 11:55:00, 229 pieces, 0.8 days in full, clicks in 0
+   on by the first table, off by the second: 2013-08-05 14:30:00 to 2013-09-10 18:35:00, 9653 pieces, 32.5 days in full, clicks in 2286
+   on by the first table, off by the second: 2015-05-06 08:55:00 to 2015-05-30 04:25:00, 6858 pieces, 23.8 days in full, clicks in 12
+   on by the first table, off by the second: 2015-08-07 18:35:00 to 2015-08-08 23:55:00, 338 pieces, 1.1 days in full, clicks in 2
+   longest runs of days without a second taken out for ships: 23 from 2015-05-07, clicks in 4 pieces; 7 from 2016-12-03, clicks in 874 pieces; 7 from 2016-07-26, clicks in 326 pieces; 7 from 2011-01-16, clicks in 219 pieces
+DT: 493974 pieces 2010-08-09 00:35:00 to 2016-12-08 12:35:00, clicks in 5.3%
+   on by the first table, off by the second: 2012-01-08 23:40:00 to 2012-01-09 08:05:00, 102 pieces, 0.4 days in full, clicks in 0
+   on by the first table, off by the second: 2012-05-27 05:55:00 to 2012-05-27 23:50:00, 214 pieces, 0.7 days in full, clicks in 0
+   on by the first table, off by the second: 2012-12-07 14:40:00 to 2012-12-07 22:30:00, 95 pieces, 0.3 days in full, clicks in 2
+   longest runs of days without a second taken out for ships: 21 from 2014-01-20, clicks in 134 pieces; 17 from 2014-02-20, clicks in 270 pieces; 15 from 2016-10-17, clicks in 4 pieces; 13 from 2013-12-04, clicks in 53 pieces
+GC, whole pieces with clicks, May 2015: 5.5% as it stands, 31.3% without the rows of silences.csv
+GC, whole pieces with clicks, the year 2015: 11.4% as it stands, 12.5% without the rows of silences.csv
+GC, whole pieces with clicks, all years: 15.5% as it stands, 15.7% without the rows of silences.csv
+GC, May of each year: 2011 20.9 2012 18.6 2013 11.4 2014 21.1 2015 5.5 2016 6.8 2017 25.6 | 2015 without the rows of silences.csv 31.3 | mean of the years 15.7 and 19.4

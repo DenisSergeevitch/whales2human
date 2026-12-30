@@ -1,0 +1,38 @@
+recording,start_s,clicks,echo_delay_ms,clicks_measured,elevation_click,elevation_echo,bearing_change,verdict,moved_m45,moved_m30,moved_30,moved_45,before_click,full_10s_before,same_direction_10s_before,mirrored_10s_before,same_direction_10s_after,mirrored_10s_after
+AMAR384.20181126T092618Z,111.8,26,140,9,80.44,82.22,-5.08,miss,miss,not measured,miss,not measured,miss,yes,26,0,34,0
+AMAR384.20181126T092618Z,119.4,9,380,9,3.25,41.22,6.28,right,not measured,not measured,not measured,not measured,not measured,yes,16,0,14,0
+AMAR384.20181126T092618Z,137.9,8,169,5,80.39,82.66,-8.09,miss,not measured,not measured,not measured,not measured,not measured,yes,38,0,33,0
+AMAR384.20181126T092618Z,154.7,33,206,18,80.89,83.02,-8.58,miss,miss,miss,miss,not measured,miss,yes,57,0,55,0
+AMAR384.20181126T092618Z,174.9,14,221,9,81.07,83.36,-12.86,miss,not measured,not measured,not measured,not measured,not measured,yes,44,0,42,0
+AMAR384.20181126T092618Z,180.7,42,239,20,81.21,83.27,-11.96,miss,not measured,not measured,miss,miss,miss,yes,56,0,41,0
+AMAR384.20181126T092618Z,194.9,8,249,8,81.13,83.53,-15.95,miss,not measured,not measured,not measured,not measured,not measured,yes,38,0,38,0
+AMAR384.20181126T092618Z,198.1,17,258,9,81.47,83.52,-6.65,miss,not measured,not measured,not measured,not measured,not measured,yes,47,0,37,0
+AMAR384.20181126T092618Z,252.4,13,361,9,81.55,84.58,-3.93,miss,not measured,not measured,not measured,not measured,not measured,yes,28,0,42,0
+AMAR384.20181126T094618Z,294.8,7,539,5,10.07,57.0,-2.06,right,not measured,not measured,not measured,not measured,not measured,yes,10,0,13,0
+AMAR384.20181129T094618Z,192.6,27,681,14,22.14,70.67,-7.9,right,miss,miss,miss,miss,miss,yes,15,0,14,0
+AMAR384.20181129T100618Z,171.4,14,350,9,16.01,46.71,-1.31,right,not measured,miss,miss,miss,not measured,yes,21,0,17,0
+AMAR384.20181129T102618Z,177.2,12,565,7,28.23,28.0,-0.22,miss,miss,not measured,not measured,miss,not measured,yes,3,1,10,6
+AMAR384.20181129T110618Z,193.8,28,103,5,44.58,50.31,-0.13,right,miss,miss,miss,not measured,not measured,yes,11,0,32,0
+AMAR384.20181129T110618Z,406.8,13,171,2,,,,not measured,not measured,not measured,not measured,not measured,not measured,yes,32,0,10,0
+AMAR384.20181129T114618Z,161.5,29,1001,11,28.26,79.76,-10.62,right,miss,miss,miss,not measured,miss,yes,3,0,0,0
+AMAR384.20181129T114618Z,184.5,21,616,11,15.0,65.2,2.34,right,not measured,not measured,not measured,not measured,not measured,yes,12,0,11,0
+AMAR384.20181129T114618Z,207.0,15,1044,6,-2.18,79.94,-1.81,right,not measured,not measured,not measured,not measured,not measured,yes,28,0,14,0
+AMAR384.20181129T114618Z,209.9,18,602,15,16.27,63.87,6.51,right,miss,not measured,not measured,miss,not measured,yes,0,0,11,0
+AMAR384.20181129T114618Z,250.8,9,580,8,16.64,64.03,8.88,right,not measured,not measured,not measured,not measured,not measured,yes,11,0,13,0
+AMAR384.20181129T114618Z,450.6,24,752,11,16.83,70.06,-2.44,right,not measured,miss,not measured,not measured,not measured,yes,15,0,19,0
+AMAR384.20181129T120618Z,372.2,38,58,1,,,,not measured,not measured,not measured,not measured,not measured,not measured,yes,9,0,25,0
+AMAR384.20190616T232618Z,40.3,20,616,14,24.13,65.2,-0.84,right,not measured,not measured,not measured,not measured,not measured,yes,10,0,9,0
+AMAR384.20190616T232618Z,189.8,17,702,13,-2.62,61.7,-5.0,right,miss,miss,not measured,not measured,not measured,yes,16,0,11,0
+AMAR384.20191004T000618Z,456.4,17,686,11,19.48,69.34,1.22,right,not measured,not measured,not measured,not measured,not measured,yes,12,0,8,3
+AMAR384.20191004T010618Z,110.9,30,371,21,51.8,70.77,-2.39,right,miss,not measured,miss,miss,miss,yes,16,0,7,0
+AMAR384.20191016T004618Z,225.3,7,283,2,,,,not measured,not measured,not measured,not measured,not measured,not measured,yes,12,0,27,0
+AMAR705.20200607T065956Z,2.4,10,817,8,20.62,79.25,-21.37,miss,not measured,not measured,not measured,not measured,not measured,no,0,0,12,0
+AMAR705.20200607T065956Z,169.6,26,797,19,18.6,78.61,-10.2,right,miss,not measured,miss,not measured,miss,yes,11,0,18,0
+AMAR705.20200607T065956Z,180.3,45,801,32,17.23,78.15,-13.56,right,not measured,miss,miss,miss,miss,yes,14,0,10,0
+AMAR705.20200607T065956Z,202.1,7,805,5,15.87,79.09,-13.87,right,not measured,not measured,not measured,not measured,not measured,yes,13,0,13,0
+AMAR705.20200607T065956Z,341.7,37,734,19,1.04,61.74,-11.07,right,not measured,right,not measured,not measured,not measured,yes,13,0,7,0
+AMAR705.20200607T065956Z,365.3,44,710,34,22.92,76.52,-0.69,right,not measured,miss,miss,miss,miss,yes,13,0,7,0
+AMAR705.20200607T065956Z,495.1,13,679,12,17.81,72.38,-2.14,right,not measured,not measured,not measured,not measured,not measured,yes,4,0,16,0
+AMAR705.20200607T073956Z,517.4,13,500,4,10.49,51.22,5.75,right,not measured,not measured,not measured,not measured,not measured,yes,8,0,18,0
+AMAR705.20200609T013956Z,314.5,45,309,19,16.62,25.68,-0.18,miss,miss,miss,miss,miss,miss,yes,10,0,28,0
+AMAR705.20201024T123958Z,221.9,8,146,5,2.17,16.24,0.56,right,not measured,not measured,not measured,not measured,not measured,yes,25,0,27,0

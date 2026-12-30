@@ -1,0 +1,5 @@
+affected 361 groups 12
+gain at factor 1343/1000 exceeds 0.0000926
+up to 1 intervals 19 upper in billionths 79571
+1 and above intervals 940 upper in billionths 93000
+all omissions upper in billionths 559959

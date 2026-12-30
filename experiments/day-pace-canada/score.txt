@@ -1,0 +1,33 @@
+$ python3 day_pace.py score TABLES
+a second whale noticed, share of minutes by day less evening -2.1 points (-4.0 to -0.2), 5556 and 3988 recordings. It can make +0.4% (+0.0 to +0.7)
+MAIN  six stations                             interval by day against evening -1% (-2% to +1%), log -0.009 (-0.025 to +0.005), 6381 whales by day, 3893 in the evening, 239 weeks
+  without intervals of 1.4 s or more           interval by day against evening -1% (-3% to +0%), log -0.010 (-0.026 to +0.004), 6364 whales by day, 3888 in the evening, 239 weeks
+  -> NO
+  it would turn at -4.2 points of company by day less evening. Measured: -4.0 to -0.2
+
+Without a vote
+stn13 alone                                    interval by day against evening +2% (-2% to +6%), log +0.023 (-0.016 to +0.059), 878 whales by day, 343 in the evening, 42 weeks
+stn14 alone                                    interval by day against evening +15% (+4% to +27%), log +0.141 (+0.042 to +0.238), 216 whales by day, 85 in the evening, 19 weeks
+stn15 alone                                    interval by day against evening +5% (+2% to +11%), log +0.053 (+0.015 to +0.104), 478 whales by day, 302 in the evening, 39 weeks
+stn16 alone                                    interval by day against evening -10% (-13% to -7%), log -0.105 (-0.136 to -0.070), 1365 whales by day, 711 in the evening, 49 weeks
+stn17 alone                                    interval by day against evening -2% (-4% to +0%), log -0.015 (-0.037 to +0.003), 2300 whales by day, 1521 in the evening, 50 weeks
+stn19 alone                                    interval by day against evening +3% (+0% to +6%), log +0.031 (+0.004 to +0.054), 1144 whales by day, 931 in the evening, 40 weeks
+without stn13                                  interval by day against evening -1% (-3% to +0%), log -0.013 (-0.030 to +0.002), 5503 whales by day, 3550 in the evening, 197 weeks
+without stn14                                  interval by day against evening -1% (-3% to +0%), log -0.014 (-0.030 to +0.001), 6165 whales by day, 3808 in the evening, 220 weeks
+without stn15                                  interval by day against evening -1% (-3% to +0%), log -0.014 (-0.031 to +0.001), 5903 whales by day, 3591 in the evening, 200 weeks
+without stn16                                  interval by day against evening +1% (+0% to +3%), log +0.014 (+0.000 to +0.028), 5016 whales by day, 3182 in the evening, 190 weeks
+without stn17                                  interval by day against evening -1% (-3% to +1%), log -0.006 (-0.027 to +0.014), 4081 whales by day, 2372 in the evening, 189 weeks
+without stn19                                  interval by day against evening -2% (-4% to -0%), log -0.020 (-0.037 to -0.004), 5237 whales by day, 2962 in the evening, 199 weeks
+without the fullest week (stn17 383 -17, 227)  interval by day against evening -1% (-3% to +1%), log -0.010 (-0.026 to +0.005), 6236 whales by day, 3811 in the evening, 238 weeks
+without the fullest calendar week, all stations interval by day against evening -1% (-2% to +1%), log -0.009 (-0.025 to +0.006), 6125 whales by day, 3732 in the evening, 234 weeks
+calendar weeks drawn, all stations at once     interval by day against evening -1% (-2% to +1%), log -0.009 (-0.025 to +0.005), 6381 whales by day, 3893 in the evening, 50 weeks
+every day once                                 interval by day against evening -2% (-4% to +0%), log -0.017 (-0.036 to +0.001), 6381 whales by day, 3893 in the evening, 239 weeks
+only intervals below 0.8 s                     interval by day against evening -1% (-2% to +0%), log -0.010 (-0.023 to +0.002), 6082 whales by day, 3732 in the evening, 235 weeks
+loudness, lowest third                         interval by day against evening -2% (-3% to +0%), log -0.015 (-0.035 to +0.004), 2060 whales by day, 1339 in the evening, 228 weeks
+loudness, middle                               interval by day against evening -1% (-2% to +1%), log -0.006 (-0.023 to +0.011), 2210 whales by day, 1288 in the evening, 219 weeks
+loudness, highest third                        interval by day against evening -0% (-2% to +1%), log -0.002 (-0.021 to +0.015), 2111 whales by day, 1266 in the evening, 201 weeks
+2015                                           interval by day against evening +3% (-0% to +5%), log +0.025 (-0.002 to +0.050), 1576 whales by day, 1080 in the evening, 68 weeks
+2016                                           interval by day against evening -3% (-5% to -1%), log -0.026 (-0.048 to -0.007), 3479 whales by day, 2063 in the evening, 121 weeks
+2017                                           interval by day against evening -1% (-4% to +3%), log -0.007 (-0.045 to +0.026), 1326 whales by day, 750 in the evening, 50 weeks
+shots in the hour before allowed               interval by day against evening -1% (-2% to +0%), log -0.010 (-0.025 to +0.004), 7822 whales by day, 4897 in the evening, 259 weeks
+mean by solar hour, log: 0-3h -0.000 (2068) 3-6h +0.012 (2035) 6-9h +0.001 (2173) 9-12h -0.007 (2113) 12-15h -0.006 (2095) 15-18h -0.006 (1962) 18-21h +0.010 (1895) 21-24h +0.001 (1998)

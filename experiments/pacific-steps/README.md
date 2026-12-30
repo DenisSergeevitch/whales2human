@@ -52,6 +52,8 @@ Coarse rows of all rows of that day and place. S19 holds most of the same calls,
 
 A row is coarse if its date lies from June 1992 to April 1993 and every gap of it is a multiple of 5 ms. Of the 7,354 gaps in these rows of S02 97.7% are a multiple of 12.5 ms, written down to the next 5. On seven of the days other rows are finer, so these days were measured in more than one way. **We do not know where the step comes from.** The tables do not say. We had seen the days before we wrote the rule. It marks data, it is no test.
 
+**Added 28 December 2026 by @crimeacs. Where the steps come from:** in the supplement of S20 these rows have gaps exactly twice as long, on a 25 ms grid. See [T-4403](../pacific-clock/README.md).
+
 **Parts of this were known.** @yesetsissenov counted in [an attack on T-1650](../count-rhythm-audit/attacks.txt) that nearly half of the gaps of 1992 are whole 10 ms, and tried the result without these years. The link of T-1650 stands on our copies, too: +.616 as published, +.616 and +.617. [T-2077](../../theories/current/pacific-campaign-measurement.md) by @SeiOkami found that the precision differs by place and year, on grids of 1 ms and finer. The notes at the sources, where a new study looks first, said nothing. They do now, and [the pre-screen of T-1844](../../tools/corpus-hygiene.md) counts the rows.
 
 ## What depends on them

@@ -1,14 +1,16 @@
-"""The forecasts of forecast.py and learn.py with nothing that was not known at the minute of the forecast. After the score and after review.
+"""The forecasts of forecast.py and learn.py with stricter time windows. Some inputs still use full tracks. After the score and after review.
 
     python3 strict.py line       straight lines, strict step by step
     python3 strict.py learn      the learner, strict
 
 @siriusfreak found that the frozen programs use three things a forecaster would not have:
 1. The bearing. Whether two whales are 15 degrees apart was decided by the whole track, and the speed of another whale was turned to the bearing of the
-   foretold minutes. Here every bearing is that of the last two minutes.
+   foretold minutes. Here the lookup uses the last two minutes. For pace, both cells repeat the track mean.
 2. What is usual came from whales of recordings that began before. Here their tracks must also have ended before.
 3. The distance. minutes.py leaves out whales whose whole track is on average more than 3.5 km away, and for the sideways speed whales more than 3.5 km away
    in three minutes around. Here the distance in the last two minutes counts, for both whales.
+The historical pace output label "bearings of the last two minutes" describes the lookup only.
+See ../pace-bearing-scope/README.md for the coverage audit.
 What stays: the depth uses a straight line through the distances of the whole track, see depth_checks.py of ../adeon."""
 import csv
 import gzip
@@ -93,7 +95,7 @@ def learner():
 
     window, table, plain = F.window, F.table, F.usual
     F.usual = usual
-    # learn.py takes one bearing per whale from the whole track. Here it is run minute by minute with the bearing of the last two minutes
+    # The minute lookup still returns the whole-track bearing for pace.
     def of(kind, names, plant=None):
         rows = []
         for name in names:

@@ -1,0 +1,21 @@
+beginnings clean 104 faint 89
+cases clean 69 faint 44
+excess cases clean 62 faint 29
+excess days clean 15 faint 8 paired 6
+exclusions lost listener minutes 79, no beginner 114, no scored listener 28, not in either arm 1079
+floor missed
+clean change equal-day -0.023994 cases 69 days 15
+faint change equal-day -0.089309 cases 44 days 13
+clean excess equal-day 0.004226 cases 62 days 15
+faint excess equal-day -0.123813 cases 29 days 8
+primary contrast 0.153141
+bootstrap 0.027481 0.320934
+day spread -0.049251 0.491467
+raw contrast 0.083073 paired days 10
+clean excess alone 0.004226
+without busiest day 20181218 0.170833
+without empty kind 0.153141 paired days 6
+week odd 0.236500 paired days 2
+week even 0.111462 paired days 4
+shift p 0.0785 draws 2000
+VERDICT inconclusive

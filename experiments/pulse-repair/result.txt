@@ -1,0 +1,292 @@
+Duration options none / several / unique rows / confirmed 1 29 189 177
+Mapped clips / components / largest component 218 148 3
+T-3608 overloaded clicks / affected clips / Focal 0 clips 62 15 0
+Original, channel 1
+parts / marks / distinct anchors within parts / clipped marks / duration misses 218 1321 1305 18 0
+confident / low / abstain 153 50 15
+Focal 0 n / confident / low / abstain / paired / small / large 110 59 40 11 99 6 29
+Focal 1 n / confident / low / abstain / paired / small / large 108 94 10 4 104 1 0
+Possible sampler states after S04 33
+States matching the published S07 positions 4 distinct maps 3
+Cases with different keys 28
+Counts per stratum: paired / archived / decided / table errors / audio errors / halves
+Weighted rates: table / audio / table halves
+original map A
+N 99 large 29 29 26 21 17 4 small 6 4 3 0 0 0 weighted 23.660% 19.153% 4.507% warning True
+original map B
+N 99 large 29 29 26 20 15 5 small 6 4 3 0 0 0 weighted 22.533% 16.900% 5.633% warning True
+original map C
+N 99 large 29 29 26 19 17 3 small 6 4 3 0 0 0 weighted 21.406% 19.153% 3.380% warning True
+All maps reproduce original scores False
+S04 worksheets / views / labelled files / views / paired 30 847 22 604 538
+Closest S04 |gap minus threshold| at .03, .10, .25 ms 0.00001180 0.00028443 0.00151876
+S04 Focal 0,1 pool sizes, each control / large / small 61 90 33 121 17 39
+Map selected by S04 B
+without sw140a_Coda_15 59 90 32 118 17 39 same
+without sw140a_Coda_16 57 88 32 118 17 38 same
+without sw140a_Coda_2 50 87 32 118 16 39 positions differ
+without sw140a_Coda_3 58 87 31 119 17 39 same
+without sw140b_Coda_11 58 84 33 111 17 38 same
+without sw140b_Coda_12 57 88 32 108 16 38 positions differ
+without sw140b_Coda_13 60 87 32 114 16 39 positions differ
+without sw140b_Coda_14 61 90 33 112 17 39 same
+without sw140b_Coda_19 59 89 32 119 17 36 same
+without sw140b_Coda_21 59 89 32 114 17 38 same
+without sw140b_Coda_25 54 78 29 114 14 32 positions differ
+without sw140b_Coda_26 58 86 29 111 14 36 same
+without sw140b_Coda_27 51 65 23 114 17 33 positions differ
+without sw143a_Coda_1 61 90 33 121 15 37 A
+without sw143a_Coda_2 61 88 33 114 14 37 A
+without sw143a_Coda_3 60 89 33 112 17 39 same
+without sw143a_Coda_4 61 88 33 119 17 37 same
+without sw143a_Coda_5 59 88 33 118 17 39 same
+without sw143a_Coda_6 61 90 33 119 17 39 same
+without sw143a_Coda_7 60 75 28 115 16 34 C
+without sw143a_Coda_8 56 84 32 116 15 34 positions differ
+without sw143a_Coda_9 61 90 33 117 17 39 same
+Omissions {'A': 2, 'C': 1, 'positions differ': 6, 'same': 13}
+Confirmed-only first sample, before the census N 79 large 25 6 4 4 2 2 small 4 4 3 0 0 0 weighted 31.646% 15.823% 15.823% warning True
+
+original channel 1
+parts / marks / distinct anchors within parts / clipped marks / duration misses 218 1321 1305 18 0
+confident / low / abstain 153 50 15
+Focal 0 n / confident / low / abstain / paired / small / large 110 59 40 11 99 6 29
+Focal 1 n / confident / low / abstain / paired / small / large 108 94 10 4 104 1 0
+N 99 large 29 29 26 20 15 5 small 6 4 3 0 0 0 weighted 22.533% 16.900% 5.633% warning True
+large table only / audio only / both / neither / ambiguous / unread 11 6 9 0 3 0
+table 290/1287 22.5330% Wilson 16.9747% to 29.4639%
+audio 145/858 16.8998% Wilson 11.4091% to 25.2134%
+half 145/2574 5.6333% Wilson 2.4919% to 14.4982%
+Half Wilson with zero outside large: 2.4919% to 11.0952%
+agreements with decisions 2 errors 0 0 0
+possible errors given agreement convention, then all undetermined
+table 20..26/99 20..88/99
+audio 15..21/99 15..83/99
+half 5..11/99 5..73/99
+Table error if every unresolved disagreement is correct: 20/99 20.2020% Wilson lower 14.8719%
+Unresolved disagreements / extra errors to reach 20%: 6 0
+component omissions / warning holds 99 99
+table defined 99 range 21.7143%..22.8571%
+audio defined 99 range 16.0000%..17.1429%
+half defined 99 range 4.5714%..5.7143%
+Unmapped large parts (line,part) []
+Half stable True table warning True
+Other maps, conditional only
+A N 99 large 29 29 26 21 17 4 small 6 4 3 0 0 0 weighted 23.660% 19.153% 4.507% warning True
+C N 99 large 29 29 26 19 17 3 small 6 4 3 0 0 0 weighted 21.406% 19.153% 3.380% warning True
+
+original channel 2
+parts / marks / distinct anchors within parts / clipped marks / duration misses 218 1321 1305 16 0
+confident / low / abstain 151 54 13
+Focal 0 n / confident / low / abstain / paired / small / large 110 57 42 11 99 8 30
+Focal 1 n / confident / low / abstain / paired / small / large 108 94 12 2 106 1 0
+Channel 2 sensitivity only. Sampling weights from channel 1 do not transfer.
+Paired / archived / decided / errors vs archived channel 1 and table halves
+99 34 30 19 13 4
+Agreement decisions / only table wrong / only audio wrong / both wrong 8 1 1 1
+Agreements with any error (clip, case) [(1322, 113), (1388, 103), (1408, 33)]
+Large disagreements 30 23 20 17 11 3
+channel comparison paired only 1 / both / only 2 1 98 1
+channel comparison large only 1 / both / only 2 6 23 7
+
+clicks channel 1
+parts / marks / distinct anchors within parts / clipped marks / duration misses 218 1311 1311 14 0
+confident / low / abstain 152 52 14
+Focal 0 n / confident / low / abstain / paired / small / large 110 58 42 10 100 6 30
+Focal 1 n / confident / low / abstain / paired / small / large 108 94 10 4 104 1 0
+identical negative controls 211
+line part role / before and after n, distinct peaks, confidence, stratum / same anchor set, table, audio to .0001 ms
+106 1 0 5 4 low agree -> 4 4 low large True False False
+110 1 0 12 9 confident agree -> 10 10 low agree False False False
+156 1 0 7 3 abstain absent -> 7 7 low agree False True False
+161 1 0 7 5 abstain absent -> 5 5 abstain absent True True True
+166 1 0 6 5 abstain absent -> 5 5 abstain absent True True True
+169 1 0 6 5 confident small -> 5 5 confident small True True False
+182 1 1 8 4 confident agree -> 5 5 confident agree False True False
+N 100 large 30 29 26 20 15 5 small 6 4 3 0 0 0 weighted 23.077% 17.308% 5.769% warning True
+large table only / audio only / both / neither / ambiguous / unread 11 6 9 0 3 1
+table 3/13 23.0769% Wilson 17.3844% to 30.0589%
+audio 9/52 17.3077% Wilson 11.6845% to 25.7058%
+half 3/52 5.7692% Wilson 2.5521% to 14.7320%
+Half Wilson with zero outside large: 2.5521% to 11.3630%
+agreements with decisions 2 errors 0 0 0
+possible errors given agreement convention, then all undetermined
+table 20..27/100 20..89/100
+audio 15..22/100 15..84/100
+half 5..12/100 5..74/100
+Table error if every unresolved disagreement is correct: 20/100 20.0000% Wilson lower 14.6339%
+Unresolved disagreements / extra errors to reach 20%: 7 0
+component omissions / warning holds 100 100
+table defined 100 range 22.2626%..23.4343%
+audio defined 100 range 16.4040%..17.5758%
+half defined 100 range 4.6869%..5.8586%
+Unmapped large parts (line,part) [(106, 1)]
+Half stable False table warning True
+Discard all affected readings as a stress test
+N 100 large 30 29 26 20 15 5 small 6 3 2 0 0 0 weighted 23.077% 17.308% 5.769% warning True
+Other maps, conditional only
+A N 100 large 30 29 26 21 17 4 small 6 4 3 0 0 0 weighted 24.231% 19.615% 4.615% warning True
+C N 100 large 30 29 26 19 17 3 small 6 4 3 0 0 0 weighted 21.923% 19.615% 3.462% warning True
+
+clicks channel 2
+parts / marks / distinct anchors within parts / clipped marks / duration misses 218 1311 1311 12 0
+confident / low / abstain 150 55 13
+Focal 0 n / confident / low / abstain / paired / small / large 110 56 43 11 99 8 29
+Focal 1 n / confident / low / abstain / paired / small / large 108 94 12 2 106 1 0
+identical negative controls 211
+line part role / before and after n, distinct peaks, confidence, stratum / same anchor set, table, audio to .0001 ms
+106 1 0 5 4 low agree -> 4 4 low agree True False False
+110 1 0 12 9 confident agree -> 10 10 low agree False False False
+156 1 0 7 3 low large -> 7 7 low agree False True False
+161 1 0 7 5 abstain absent -> 5 5 abstain absent True True True
+166 1 0 6 5 abstain absent -> 5 5 abstain absent True True True
+169 1 0 6 5 confident small -> 5 5 confident small True True True
+182 1 1 8 4 confident agree -> 5 5 confident agree False True True
+Channel 2 sensitivity only. Sampling weights from channel 1 do not transfer.
+Paired / archived / decided / errors vs archived channel 1 and table halves
+99 34 30 19 13 4
+Agreement decisions / only table wrong / only audio wrong / both wrong 8 1 1 1
+Agreements with any error (clip, case) [(1322, 113), (1388, 103), (1408, 33)]
+Large disagreements 29 23 20 17 11 3
+channel comparison paired only 1 / both / only 2 1 99 0
+channel comparison large only 1 / both / only 2 7 23 6
+
+both channel 1
+parts / marks / distinct anchors within parts / clipped marks / duration misses 220 1311 1311 14 4
+confident / low / abstain 153 53 14
+Focal 0 n / confident / low / abstain / paired / small / large 111 58 43 10 101 5 32
+Focal 1 n / confident / low / abstain / paired / small / large 109 95 10 4 105 1 0
+identical negative controls 209
+line part role / before and after n, distinct peaks, confidence, stratum / same anchor set, table, audio to .0001 ms
+106 1 0 5 4 low agree -> 4 4 low large True False False
+110 1 0 12 9 confident agree -> 10 10 low agree False False False
+156 1 0 7 3 abstain absent -> 7 7 low agree False True False
+161 1 0 7 5 abstain absent -> 5 5 abstain absent True True True
+166 1 0 6 5 abstain absent -> 5 5 abstain absent True True True
+169 1 0 6 5 confident small -> 5 5 confident small True True False
+175 1 0 10 10 low small -> 5 5 low large False False False
+175 2 0 10 10 low small -> 5 5 low large False False False
+176 1 1 10 10 confident agree -> 5 5 confident agree False False False
+176 2 1 10 10 confident agree -> 5 5 confident agree False True False
+182 1 1 8 4 confident agree -> 5 5 confident agree False True False
+N 101 large 32 29 26 20 15 5 small 5 3 3 0 0 0 weighted 24.372% 18.279% 6.093% warning True
+large table only / audio only / both / neither / ambiguous / unread 11 6 9 0 3 3
+table 320/1313 24.3717% Wilson 18.3598% to 30.9671%
+audio 240/1313 18.2788% Wilson 12.3401% to 26.3697%
+half 80/1313 6.0929% Wilson 2.6953% to 14.7803%
+Half Wilson with zero outside large: 2.6953% to 12.0005%
+agreements with decisions 2 errors 0 0 0
+possible errors given agreement convention, then all undetermined
+table 20..28/101 20..90/101
+audio 15..23/101 15..85/101
+half 5..13/101 5..75/101
+Table error if every unresolved disagreement is correct: 20/101 19.8020% Wilson lower 14.3379%
+Unresolved disagreements / extra errors to reach 20%: 8 1
+component omissions / warning holds 100 100
+table defined 100 range 23.3100%..24.8000%
+audio defined 100 range 17.3600%..18.6000%
+half defined 100 range 4.9600%..6.2000%
+Unmapped large parts (line,part) [(106, 1), (175, 1), (175, 2)]
+Half stable False table warning True
+Discard all affected readings as a stress test
+N 101 large 32 29 26 20 15 5 small 5 2 2 0 0 0 weighted 24.372% 18.279% 6.093% warning True
+Other maps, conditional only
+A N 101 large 32 29 26 21 17 4 small 5 3 3 0 0 0 weighted 25.590% 20.716% 4.874% warning True
+C N 101 large 32 29 26 19 17 3 small 5 3 3 0 0 0 weighted 23.153% 20.716% 3.656% warning True
+
+both channel 2
+parts / marks / distinct anchors within parts / clipped marks / duration misses 220 1311 1311 12 4
+confident / low / abstain 151 56 13
+Focal 0 n / confident / low / abstain / paired / small / large 111 56 44 11 100 7 31
+Focal 1 n / confident / low / abstain / paired / small / large 109 95 12 2 107 1 0
+identical negative controls 209
+line part role / before and after n, distinct peaks, confidence, stratum / same anchor set, table, audio to .0001 ms
+106 1 0 5 4 low agree -> 4 4 low agree True False False
+110 1 0 12 9 confident agree -> 10 10 low agree False False False
+156 1 0 7 3 low large -> 7 7 low agree False True False
+161 1 0 7 5 abstain absent -> 5 5 abstain absent True True True
+166 1 0 6 5 abstain absent -> 5 5 abstain absent True True True
+169 1 0 6 5 confident small -> 5 5 confident small True True True
+175 1 0 10 10 low small -> 5 5 low large False False False
+175 2 0 10 10 low small -> 5 5 low large False False False
+176 1 1 10 10 confident agree -> 5 5 confident agree False False False
+176 2 1 10 10 confident agree -> 5 5 confident agree False True False
+182 1 1 8 4 confident agree -> 5 5 confident agree False True True
+Channel 2 sensitivity only. Sampling weights from channel 1 do not transfer.
+Paired / archived / decided / errors vs archived channel 1 and table halves
+100 33 30 19 13 4
+Agreement decisions / only table wrong / only audio wrong / both wrong 8 1 1 1
+Agreements with any error (clip, case) [(1322, 113), (1388, 103), (1408, 33)]
+Large disagreements 31 23 20 17 11 3
+channel comparison paired only 1 / both / only 2 1 100 0
+channel comparison large only 1 / both / only 2 7 25 6
+
+s01-time channel 1
+parts / marks / distinct anchors within parts / clipped marks / duration misses 220 1311 1311 14 4
+confident / low / abstain 153 53 14
+Focal 0 n / confident / low / abstain / paired / small / large 111 58 43 10 101 5 32
+Focal 1 n / confident / low / abstain / paired / small / large 109 95 10 4 105 1 0
+identical negative controls 209
+line part role / before and after n, distinct peaks, confidence, stratum / same anchor set, table, audio to .0001 ms
+106 1 0 5 4 low agree -> 4 4 low large True False False
+110 1 0 12 9 confident agree -> 10 10 low agree False False False
+156 1 0 7 3 abstain absent -> 7 7 low agree False True False
+161 1 0 7 5 abstain absent -> 5 5 abstain absent True True True
+166 1 0 6 5 abstain absent -> 5 5 abstain absent True True True
+169 1 0 6 5 confident small -> 5 5 confident small True True False
+175 1 0 10 10 low small -> 5 5 low large False False False
+175 2 0 10 10 low small -> 5 5 low large False False False
+176 1 1 10 10 confident agree -> 5 5 confident agree False False False
+176 2 1 10 10 confident agree -> 5 5 confident agree False True False
+182 1 1 8 4 confident agree -> 5 5 confident agree False True False
+N 101 large 32 29 26 20 15 5 small 5 3 3 0 0 0 weighted 24.372% 18.279% 6.093% warning True
+large table only / audio only / both / neither / ambiguous / unread 11 6 9 0 3 3
+table 320/1313 24.3717% Wilson 18.3598% to 30.9671%
+audio 240/1313 18.2788% Wilson 12.3401% to 26.3697%
+half 80/1313 6.0929% Wilson 2.6953% to 14.7803%
+Half Wilson with zero outside large: 2.6953% to 12.0005%
+agreements with decisions 2 errors 0 0 0
+possible errors given agreement convention, then all undetermined
+table 20..28/101 20..90/101
+audio 15..23/101 15..85/101
+half 5..13/101 5..75/101
+Table error if every unresolved disagreement is correct: 20/101 19.8020% Wilson lower 14.3379%
+Unresolved disagreements / extra errors to reach 20%: 8 1
+component omissions / warning holds 100 100
+table defined 100 range 23.3100%..24.8000%
+audio defined 100 range 17.3600%..18.6000%
+half defined 100 range 4.9600%..6.2000%
+Unmapped large parts (line,part) [(106, 1), (175, 1), (175, 2)]
+Half stable False table warning True
+Discard all affected readings as a stress test
+N 101 large 32 29 26 20 15 5 small 5 2 2 0 0 0 weighted 24.372% 18.279% 6.093% warning True
+Other maps, conditional only
+A N 101 large 32 29 26 21 17 4 small 5 3 3 0 0 0 weighted 25.590% 20.716% 4.874% warning True
+C N 101 large 32 29 26 19 17 3 small 5 3 3 0 0 0 weighted 23.153% 20.716% 3.656% warning True
+
+s01-time channel 2
+parts / marks / distinct anchors within parts / clipped marks / duration misses 220 1311 1311 12 4
+confident / low / abstain 151 56 13
+Focal 0 n / confident / low / abstain / paired / small / large 111 56 44 11 100 7 31
+Focal 1 n / confident / low / abstain / paired / small / large 109 95 12 2 107 1 0
+identical negative controls 209
+line part role / before and after n, distinct peaks, confidence, stratum / same anchor set, table, audio to .0001 ms
+106 1 0 5 4 low agree -> 4 4 low agree True False False
+110 1 0 12 9 confident agree -> 10 10 low agree False False False
+156 1 0 7 3 low large -> 7 7 low agree False True False
+161 1 0 7 5 abstain absent -> 5 5 abstain absent True True True
+166 1 0 6 5 abstain absent -> 5 5 abstain absent True True True
+169 1 0 6 5 confident small -> 5 5 confident small True True True
+175 1 0 10 10 low small -> 5 5 low large False False False
+175 2 0 10 10 low small -> 5 5 low large False False False
+176 1 1 10 10 confident agree -> 5 5 confident agree False False False
+176 2 1 10 10 confident agree -> 5 5 confident agree False True False
+182 1 1 8 4 confident agree -> 5 5 confident agree False True True
+Channel 2 sensitivity only. Sampling weights from channel 1 do not transfer.
+Paired / archived / decided / errors vs archived channel 1 and table halves
+100 33 30 19 13 4
+Agreement decisions / only table wrong / only audio wrong / both wrong 8 1 1 1
+Agreements with any error (clip, case) [(1322, 113), (1388, 103), (1408, 33)]
+Large disagreements 31 23 20 17 11 3
+channel comparison paired only 1 / both / only 2 1 100 0
+channel comparison large only 1 / both / only 2 7 25 6

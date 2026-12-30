@@ -108,11 +108,21 @@ We take the nose from dives. So a stay after the first begins only where its fir
 
 **Was the tag in one of these two places?** A calm whale at the surface lies level. In 19 of the 21 gaps the two readings, 10° wider on each side, hold the level for 85% of the calm time or more. In the other two the tag sat in a third place, and `tilt` gives nothing: 090a from 33,079 to 33,596 s (0%) and 115a from 3,329 to 7,168 s (41%). Three seconds before the dive both readings point 5° down or more in 18 of the 19, so these dives can be used. The other is 061c before 3,682 s, where the two noses lie 150° apart.
 
+**How much does this check prove?** *Exploratory: added on 27 December 2026, after @crimeacs [had counted it](https://github.com/DenisSergeevitch/whales2human/pull/3765#issuecomment-8123095450), and made clearer after [a recount](https://github.com/DenisSergeevitch/whales2human/pull/4215#pullrequestreview-6524261359) by @siriusfreak.* Two noses far apart hold the level easily. So how often would a gap pass if the whale lay level and the tag sat **anywhere** on it, every direction as likely as any other? In 7.9 of the 21 gaps, or 4 to 12 in 95 of 100 such sets. 19 passed. So the tags did not just lie anywhere.
+
+- **The proof comes from noses that lie close together.** Of the 16 gaps with less than 50° between them 14 passed, where 5.0 would. All five wider ones passed, where 2.9 would (p = .06).
+- **It does not rule out a small slip.** The check allows 10° on purpose. A tag that had slipped from one of its two places so that straight up moved by 10° would always pass, by 15° in 15 of the 21 gaps, by 20° in 13 and by 45° in 8. If all had slipped by 15°, 19 or more would pass with p = .05, by 20° with p = .005. So the angles that `tilt` gives may be off by 10 to 15°.
+- **For four of the 19 it says little by itself.** On **061c from 3,163 s** the noses lie 150° apart, and 97% of all places would pass. Do not use `tilt` there. On **114b from 21,962 s, 061b from 13,990 s and 090c from 28,283 s** neither reading is nearer to level than 10° (+12° and −44°, −11° and +12°, +10° and −20°). They lie on opposite sides of level, so the tag may just as well have sat between its two places. What `tilt` says about the dive holds for such a tag as well: three seconds before it both noses point down, by 32° or more, and so does every nose on the short way between them.
+
+[Program](../experiments/nose-axis/chance.py), which needs no recordings · [Output](../experiments/nose-axis/chance.txt)
+
 **The new stay cannot simply begin earlier.** In the last three minutes of a gap the nose of the stay after lies nearer to level in 11, and that of the stay before in 10.
 
 **The surface also speaks for the noses,** which come from dives alone: in 37 of 41 stays with calm time at the surface the middle of it lies within 10° of level. The other four are 106b from 19,904 s (−20°), 078b from 642 s (−10°), and 133b from 2,343 s (−34°) and from 4,615 s (+11°). **Do not use the pitch of these noses at the surface.** On 078b and in the later part of 133b `put_right` leaves the published pitch.
 
 [The rules](../experiments/nose-axis/plan.md#ninth-part-27-december-2026-0304-utc-between-two-stays-written-before-its-check) were written before the run, but we had seen a third of these gaps before. [Every gap](../experiments/nose-axis/gaps.csv) · [Output](../experiments/nose-axis/gaps.txt)
+
+**Using the two readings as an interval.** If the nose can lie anywhere on the shorter great-circle arc between the two fitted directions, an interior pitch can exceed both endpoint readings in magnitude. A [geometry audit](../experiments/between-stay-pitch-envelope/README.md) constructed such a crossing of the ±5° gate in 7 of 18 retained gaps using synthetic gravity directions. When both endpoint readings pass the same directional gate, the whole arc passes it. To rule out a gate from intermediate positions, use the arc extremum or leave it open.
 
 ## Limits
 

@@ -1,0 +1,59 @@
+python3 -IB audit.py
+panel                A    four all extra lost unknown passes-all
+primary              0.00 221 244 23 0 0 0
+primary threshold met: True
+primary              0.01 221 244 23 0 0 0
+A=0 exclusions now passing 0
+primary              0.02 220 244 24 0 0 0
+A=0 exclusions now passing 0
+primary              0.05 217 241 24 0 0 3
+A=0 exclusions now passing 3
+primary              0.10 203 238 35 0 0 6
+A=0 exclusions now passing 6
+primary              0.20 195 221 26 0 0 23
+A=0 exclusions now passing 23
+primary              0.50 153 164 11 0 0 80
+A=0 exclusions now passing 80
+primary              1.00 74 74 0 0 0 170
+A=0 exclusions now passing 170
+primary-side         0.00 0 0 0 0 0 244
+primary-surface      0.00 0 0 0 0 0 244
+primary-parallel     0.00 0 0 0 0 0 34
+reverse              0.00 223 244 21 0 0 0
+reverse-side         0.00 0 0 0 0 0 244
+reverse-surface      0.00 0 0 0 0 0 244
+reverse-parallel     0.00 0 0 0 0 0 34
+equal                0.00 174 215 41 0 0 29
+equal-side           0.00 0 0 0 0 0 244
+equal-surface        0.00 0 0 0 0 0 244
+equal-parallel       0.00 0 0 0 0 0 34
+curve-understated    0.00 0 123 123 0 0 121
+curve-accounted      0.05 0 0 0 0 0 244
+shift-understated    0.00 0 95 95 0 0 149
+shift-accounted      0.00 0 0 0 0 0 244
+
+python3 -IB check.py
+quadratic side controls with raw perturbations: 244
+100 arbitrary planes, 100 impossible pairs and abstention passed
+
+python3 -IB motion.py
+A     analytic exclusions / abstentions / minimum margin (m/s)
+0.00 244 0 +0.204466
+0.01 244 0 +0.148613
+0.02 244 0 +0.092760
+0.05 241 0 -0.074799
+0.10 237 0 -0.354063
+0.20 227 0 -0.912591
+0.50 158 0 -2.588176
+1.00 46 0 -5.380817
+known mirrors / exclusions / abstentions 1010 0 0
+A (0.001 m/s^2) / number excluded / unknown / number passing at changes
+20 3 0 0
+33 0 0 3
+post hoc A / analytic / triples / either / minimum velocity margin (m/s)
+0.032 244 244 244 +0.025737
+0.033 244 241 244 +0.020151
+0.036 244 241 244 +0.003395
+0.037 243 241 243 -0.002190
+0.100 237 238 239 -0.354063
+0.200 227 221 228 -0.912591

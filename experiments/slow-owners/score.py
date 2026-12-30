@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 from fractions import Fraction
 from functools import lru_cache
 from hashlib import sha256
+from io import StringIO
 from itertools import pairwise, product
 from math import hypot, isfinite
 from pathlib import Path
@@ -20,8 +21,10 @@ CODES = ("SC", "RC", "BUZZ", "SON")
 GAP = 2.2
 
 
-def checked(path, expected):
+def checked(path, expected, *, normalize_crlf=False):
     data = path.read_bytes()
+    if normalize_crlf:
+        data = data.replace(b"\r\n", b"\n")
     if sha256(data).hexdigest() != expected:
         raise ValueError(f"Wrong SHA-256 for {path.name}")
     return data
@@ -231,10 +234,11 @@ def envelope(tracks):
     data = checked(
         Path(__file__).resolve().parents[1] / "click-imprint/transmission_slots.csv",
         "f07091cb027cd3d114674fb862f94c8215ad8f5728871b9dbfb7e0d25f28816f",
+        normalize_crlf=True,
     )
     slots = [
         (float(row["t_s"]), float(row["range_a_m"]), float(row["range_b_m"]))
-        for row in csv.DictReader(data.decode().splitlines())
+        for row in csv.DictReader(StringIO(data.decode("ascii"), newline=""))
     ]
     assert len(slots) == 363
 

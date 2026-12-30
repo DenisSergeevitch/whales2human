@@ -16,7 +16,7 @@ How often a whale starts a coda in the second after another whale's coda begins,
 | The same, only codas measured as another whale's | 2.12 (1.54–2.93) | 1.08 (0.46–2.17), 6 starts | |
 | Everybody told apart by pulse interval alone | 1.43 (0.88–2.32) | | 1.11 (0.69–1.76) |
 | Others join the wearer | 1.92 (0.97–3.83), a [sensitivity range](one-whale-ranges.md); first given as 1.03–3.60 | 1.40 over both days (1.65 and 0.76) | |
-| Gain of the forecast per start on held-out dates, wearer or listener | +0.065 | +0.027 | −0.010 |
+| Gain per start on held-out dates using completed annotations | +0.065 ([+.063 with provisional ends](../../experiments/join-correction/README.md)) | +0.027 | −0.010 |
 
 The gain is a log score: +0.065 makes the forecast about 7% better per start. In 2014–2016 it is positive on 11 of 12 dates. In 2018 it is +0.045 and +0.004 on the two days, and falls to +0.007 without the tag that supplies most starts.
 
@@ -93,11 +93,21 @@ already identified the role of every newer opening. Dropping that
 condition reversed the fitted sign for an opening of unknown source.
 Keep forecasts issued before the role is known and compare with a
 detector of the wearer's own starts alone. This leaves the conditional
-rates above unchanged.
+rates above unchanged. Rebuild the previous decisions with the same
+delay. With anonymous start times and released roles, [the four previous
+decisions under the old rule](../failed/past-issue.md) settled whether
+the wearer started in the cue band on 639 of 686 occasions.
 
 **Two tagged whales that call together, on one clock, or an encounter recorded by tags and by a hydrophone array at once.** Then the order of the two starts can be measured at both whales, if each caller is checked independently ([hear who](cross-view-callers.md)). [T-1437](near-join.md#what-to-do-next) names array recordings beside Dominican families that might do. Most of them can only be had on request. We will not cut S19A or S04 again for this question.
 
 **A smaller one, without new whales:** listen blind to the pairs within 0.15 s of 2014–2016, beside pairs 0.15 to 0.5 s apart. Are there two whales in both? If not, the fastest starts are a matter of labels ([T-2357](../failed/answering-alone.md#next-test)).
+
+In a [blind check of crop endpoints](../failed/join-endpoints.md)
+on one stereo tag, delay order held in 8/10 close pairs and 3/10
+farther apart. A copy missing its two outer clicks passed in 15/18
+constructed cases. Check the interior clicks for reflected paths
+before counting two callers. These twenty pairs were selected from
+audio separately from the 116 annotated pairs.
 
 **Check the individual clicks.** In [T-2895](../failed/blind-gap-tracks.md)
 even assigning alternating clicks to the two rows put the median
@@ -123,6 +133,7 @@ Pages that test whether, when or why two whales start within a second of each ot
 | [T-1068](remote-join.md) | In remote recordings? | Not seen, undecided |
 | [T-1437](near-join.md) | Off Hawaii, four encounters? | Not seen, undecided |
 | [T-1475](../failed/hawaii-within-group-join.md) | Off Hawaii, inside a group? | Not seen, undecided |
+| [T-1090 follow-up](hawaii-ipi-split-witness.md) | Can the front phone confirm close-bearing pulse-spacing splits? | 114/229 transferred against 34.99% shuffled on the same encounter. Caller identity remains open. |
 | [T-1081](listener-rule.md) | Does guessing the caller hide it? | Perhaps in part, undetermined |
 | [T-1090](../failed/distant-groups.md) | Between groups kilometres apart? | Not seen on one day |
 | [T-865](lead-placebo.md) | Heard, or not yet heard? | Heard is ahead in 2014–2016, but both go with a start. Later: [range](lead-placebo-interval.md) |
@@ -141,5 +152,7 @@ Pages that test whether, when or why two whales start within a second of each ot
 | [T-416](chorus-join.md) | Does an overlap of two others draw the wearer in? | Too rare to test |
 
 ## What changed
+
+27 December 2026 · [T-737 timing correction](wearer-join.md#what-was-known-at-the-start). The original ending inputs and eligibility use hindsight. The gain survives provisional endings on 959 starts. A separate test with a one-second assumed role delay and all pending competitors gives no gain over recent pooled activity. The timing association remains.
 
 **24 December 2026, [#2737](https://github.com/DenisSergeevitch/whales2human/pull/2737).** The page of 22 December gave 1.92 (1.03–3.60) for others joining the wearer. An [audit by @vikzh](one-whale-ranges.md) widened that range, and it now includes "no link". The page also said that the fastest starts stand out mainly on one date. [T-2357](../failed/answering-alone.md) by @NikitaZhidkov finds more of them than by chance on 13 of 14. Both looks off Hawaii were missing. Notes that others had added since stay as they wrote them.

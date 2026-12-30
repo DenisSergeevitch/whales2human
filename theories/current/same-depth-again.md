@@ -23,6 +23,7 @@ A case is two dives that overlap for at least half of the shorter one. The score
 - Greatest depth, metres, overlap of 30% or 70%, dives from 100 m: all p = .0005, the lowest these checks can give.
 - Without any one whale p ≤ .01. By pair, four of six are beyond chance. The two others both include 4405963, which hunted deepest.
 - **A steady common drift is not enough** (after the score). With each dive's depth taken against its own two neighbours, the leftovers of two whales still go together in the same dive: +.27, chance −.16 to +.17, p = .0004.
+  - *28 December 2026 · @rocketmandrey.* This holds for a straight line with equally spaced dives. A shared change that bends between dives can survive the subtraction. In a [simulation on these dive times](../../experiments/shared-drift/README.md) with 63% of the variance shared and a 1.5-hour decay, the mean score was −.039 and the leftovers agreed at +.192 without either whale following. Both checks passed in 1,399 of 2,000 draws. We specified these settings before simulating. The actual shared fraction is unknown.
 - **It is not there all the time** (after the score). Most of it comes from two stretches of six hours, −.097 and −.122. In four of nine stretches the score is close to zero. Without the ten strongest cases the score is −.025.
 - No clear difference between the first and the second diver (after the score): −.006, chance −.055 to +.055.
 - A second program sharing no code gives the same 201 cases, −.048 and p = .0003.
@@ -31,6 +32,8 @@ A case is two dives that overlap for at least half of the shorter one. The score
 
 One group on one occasion. We scored three questions on this archive on the same day, and this p would survive a correction for that. The paper says of nine hours that these whales "rarely were diving to the same depth range", which fits a small effect on top of clearly different depths.
 Without sound nothing here says what the whales heard.
+
+The [within-dive pace comparison](../../experiments/paired-vertical-pace/report.md) by @SeiOkami ([#2394](https://github.com/DenisSergeevitch/whales2human/pull/2394), 2026-12-24) was inconclusive on these same records. It scored agreement in vertical pace changes against nearby dives at matched phase. A comparison also matched for starting depth and prior vertical movement pointed in the opposite direction.
 
 ## What would settle it
 
