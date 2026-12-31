@@ -40,7 +40,7 @@ def read_rows(path):
         if not headers:
             headers = {col: value for col, (_, value) in cells.items()}
             required = {"Date", "TrueTime", "Encounter", "Cluster", "Organization", "Class", "IDN", "Part"}
-            if not required <= headers.values():
+            if not required.issubset(headers.values()):
                 raise ValueError(f"missing Pix fields: {required - headers.values()}")
         else:
             yield int(row.get("r")), {headers[col]: value for col, value in cells.items() if col in headers}
