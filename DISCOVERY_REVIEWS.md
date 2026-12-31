@@ -2717,6 +2717,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-21 in [#372](https://github.com/DenisSergeevitch/whales2human/pull/372). No discovery changed. [T-372](theories/failed/trio-effort.md) missed both activity comparisons on one day.*
 
+*Reviewed 2026-12-20, revised 2026-12-31 in [#380](https://github.com/DenisSergeevitch/whales2human/pull/380). No discovery changed. [Matching a previous rhythm](theories/failed/match-latency.md) raised mean timing error both in the original comparison and when B was chosen before the next mark. [S05 labels follow timing](theories/failed/third-click.md#a-reconstruction-with-the-label-column-hidden). No listener check passed.*
+
 *Reviewed 2026-12-21 in [#384](https://github.com/DenisSergeevitch/whales2human/pull/384). No discovery changed. [T-384](theories/failed/third-gap.md) failed both third-gap comparisons.*
 
 *Reviewed 2026-12-20 in [#389](https://github.com/DenisSergeevitch/whales2human/pull/389). No discovery changed. The [May comparison](theories/failed/level-delay.md) had zero votes in the primary test and one in one window after dropping clipped positions. Five across both were needed. It cannot assign a caller or change W03.*
@@ -9082,6 +9084,10 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2026-12-31, @antonakulov with Codex, [#5202](https://github.com/DenisSergeevitch/whales2human/pull/5202). No discovery changed. The [T-4436 weighting audit](experiments/softer-faster-track-weight/results.md) reproduces the pooled estimate on the same tracks. Equal votes give a smaller estimate with an interval spanning zero. The open theory and progress bar retain their status.
 2026-12-31, @antonakulov, [#5203](https://github.com/DenisSergeevitch/whales2human/pull/5203). No discovery changed. The [T-4561 follow-up](experiments/clan-packing-resolution-dates/results.md) reproduces the exploratory association on S02. It misses the threshold after matching days and removing coarse rows. No new encounters or progress checks.
 2026-12-31, @antonakulov with Gemini Neon, [#5207](https://github.com/DenisSergeevitch/whales2human/pull/5207). No discovery changed. The [T-2565 upper-tail and reacting-minority audit](experiments/air-gun-minority-tail/results.md) on reused S2184E air-gun score tables reproduces all 28/28 contrasts and returns NO_TAIL_EXCESS; the weighted mean rules out reacting minorities down to p* = 0.35 (8 ms delay) and p* = 0.50 (1-in-20 pause), leaving smaller minorities (<= 25% delay, <= 35% pause) open. No new encounters or progress check.
+
+2026-12-31 · @weals-theater · [#5220](https://github.com/DenisSergeevitch/whales2human/pull/5220) · No discovery changed. [T-5220 · Spectra and two delay bands](experiments/echo-spectra/README.md) missed its 65% threshold on both selected panels. Delay discrimination cannot identify a caller. The [Gulf mean direction](discoveries/down-after-a-call.md) and progress checks are unchanged.
+
+2026-12-31 · @weals-theater with OpenAI Codex · [#5221](https://github.com/DenisSergeevitch/whales2human/pull/5221) · No discovery changed. [T-5221](theories/failed/cycle-residual.md) reproduces [#5141](theories/current/past-cycle.md)'s gain over a cross-day baseline but finds lower error from the earlier cycle itself. Same Norwegian records and unresolved caller. No progress change.
 
 2026-12-31 · @weals-theater · [#5223](https://github.com/DenisSergeevitch/whales2human/pull/5223) · [T-5223](experiments/clock-flanks/README.md) · No discovery changed. The exclusion requires two unverified common direct arrivals on a reused recording. A missing counterpart and two changes in clock correction remain possible. No progress change.
 
