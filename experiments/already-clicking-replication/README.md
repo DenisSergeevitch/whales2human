@@ -42,20 +42,34 @@ python3 -I experiments/already-clicking-replication/plot.py experiments/already-
 ### Commands (Python 3.12 with `numpy`, `scipy`, `numba`, `pyarrow`, `soundfile`, `matplotlib`)
 
 ```sh
-WORK=/tmp/already_clicking_replay
-mkdir -p "$WORK/clicks"
+WORK=$(mktemp -d)
+export WHALES_CKPT_DIR="$WORK/ckpt"
+OUT="$WORK/results"
+mkdir -p "$WORK/clicks" "$OUT"
 curl -sSL https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2019-705.parquet -o "$WORK/clicks/BLE2019-705.parquet"
 curl -sSL https://github.com/lemonleks/whales2human/releases/download/whale-minutes/SAV2018-509.parquet -o "$WORK/clicks/SAV2018-509.parquet"
 
 for REC in BLE2019-705 SAV2018-509; do
   python3 -I experiments/already-clicking-replication/run_recorder.py pick "$REC" "$WORK/clicks" "$WORK/$REC.json"
   python3 -I experiments/already-clicking-replication/run_recorder.py cut  "$REC" "$WORK/$REC.json" "$WORK/audio/$REC" 12
-  python3 -I experiments/already-clicking-replication/run_recorder.py run  "$REC" "$WORK/clicks" "$WORK/$REC.json" "$WORK/audio/$REC" "experiments/already-clicking-replication/results/$REC" 4 all
-  python3 -I experiments/already-clicking-replication/second_check.py "$REC" "$WORK/$REC.json" "$WORK/audio/$REC" "experiments/already-clicking-replication/results/$REC"
+  python3 -I experiments/already-clicking-replication/run_recorder.py run  "$REC" "$WORK/clicks" "$WORK/$REC.json" "$WORK/audio/$REC" "$OUT/$REC" 4 all
+  python3 -I experiments/already-clicking-replication/second_check.py "$REC" "$WORK/$REC.json" "$WORK/audio/$REC" "$OUT/$REC"
 done
 
-python3 -I experiments/already-clicking-replication/analyze.py experiments/already-clicking-replication/results
-python3 -I experiments/already-clicking-replication/recount.py experiments/already-clicking-replication/results
+python3 -I experiments/already-clicking-replication/analyze.py "$OUT"
+python3 -I experiments/already-clicking-replication/recount.py "$OUT"
+
+# Compare freshly rebuilt outputs against tracked results
+diff -u experiments/already-clicking-replication/results/summary.txt "$OUT/summary.txt"
+diff -u experiments/already-clicking-replication/results/summary.json "$OUT/summary.json"
+for REC in BLE2019-705 SAV2018-509; do
+  diff -u "experiments/already-clicking-replication/results/$REC/second_check.txt" "$OUT/$REC/second_check.txt"
+  for f in beginnings.csv.gz near.csv.gz beside.csv.gz rhythm.csv.gz planted.csv.gz angular_masking.csv.gz; do
+    gzip -dc "experiments/already-clicking-replication/results/$REC/$f" > "$WORK/tracked.csv"
+    gzip -dc "$OUT/$REC/$f" > "$WORK/rebuilt.csv"
+    diff -u "$WORK/tracked.csv" "$WORK/rebuilt.csv"
+  done
+done
 ```
 
 ## Expected key numbers
