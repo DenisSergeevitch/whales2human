@@ -51076,6 +51076,8 @@ and outcomes including misses.
 
 [T-3092 · Which role offered five?](../theories/failed/count-roles.md#scope-and-replay) replays the 156 disagreements below. Save [three pinned tables](count-roles/plan.md#inputs-and-split) in `DATA`. With Python 3.10+ run `python -I experiments/count-roles/audit.py DATA` and `python -I experiments/count-roles/check.py DATA`. Expect 101 repeats, 21 copies and 34 neither. After restoring sections the mean lead under shifts is 1093/15 versus 80 observed. The strict comparison gives 27 versus 29.
 
+[T-3092 · Shared answers](../theories/current/shared-answers.md) uses the same files. Run `python3 -I experiments/shared-answers/check.py DATA --cases` to reproduce the bounds and all misses.
+
 [#3463](https://github.com/DenisSergeevitch/whales2human/pull/3463) - [T-3092 follow-up - Does a new count recur?](../theories/current/retained-count.md) - [Plan](retained-count/plan.md) - [Three input tables](count-roles/plan.md#inputs-and-split). Run `python -I experiments/retained-count/run.py DATA --cases` to recover 86 changes with follow-up, including one comparable pair.
 
 [T-896](../theories/failed/heard-count.md) · [frozen plan](omnibus-form-plan.md) · [PR #896](https://github.com/DenisSergeevitch/whales2human/pull/896). Input: [S19A](../SOURCES.md#s19a-retagged-deployment) `dswp-2014-2016-retagged-maor-2025.csv` saved as `$D/S19A/retag.csv` (SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, checked by both scripts). Both need NumPy and SciPy. We used Python 3.9.6, NumPy 2.0.2 and SciPy 1.13.1 in an isolated environment.
@@ -73032,4 +73034,7 @@ The opposite array gave 1,009 matches in three blocks.
 [T-5231 · Pulse order within a coda](pulse-order/README.md) · [#5231](https://github.com/DenisSergeevitch/whales2human/pull/5231) · [Plan](pulse-order/plan.md) · [Independent replay](pulse-order/verify.py). Two channels scored 55.11% and 57.17% against adjacent swaps on one reused day.
 
 [T-5232 · The same 79 matches admit zero or 43 in a gap](boat-clock/README.md) · [#5232](https://github.com/DenisSergeevitch/whales2human/pull/5232) · [Plan](boat-clock/plan.md) · [Sharp bounds](boat-clock/continuous.txt). A free search in twelve boat files cannot reach 66 of 110 withheld marks.
+
+
+[T-5235 · Two lengths fit but the clicks do not verify the rows](duration-traps/README.md) · [#5235](https://github.com/DenisSergeevitch/whales2human/pull/5235) · [Plan](duration-traps/plan.md) · [Replay](duration-traps/replay.md). Two different dates can pass on the same clip. A peak test gained 48.44 points over displaced marks but failed its transfer threshold.
 
