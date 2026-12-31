@@ -281,6 +281,8 @@ Expect: `CHECK PASS (0 mismatches)`, `stratum_a_verdict = UNDERPOWERED`, `stratu
 
 **T02 · Who breaks a pause in May?** [Replay and independent recount](pause-race/README.md) · [Retired forecast](../theories/failed/pause-race.md). On 147 audio-covered windows race loss fell .007631 but any-B loss fell only .001697 against .003710 with displaced endings.
 
+**T02 · Alternating coda history.** [Replay and independent recount](recheck-pause-after-role-history/README.md). The history screen and mirror calibration leave 0 of 75 candidates versus the minimum of three dates with both histories.
+
 
 [T-3774 · The day at the start of a recording](day-at-start/README.md) · [Plan](day-at-start/plan.md) · [Clock note](day-at-start/clock-note.md) · [Counts](day-at-start/result.txt). The earlier files lose 324 of 6,080 whole-day marks for sperm whales despite available history. Run `python3 -I experiments/day-at-start/screen.py --history` to get the earlier evidence for each recorded file with tracks.
 
