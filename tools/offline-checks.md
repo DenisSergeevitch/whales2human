@@ -33,6 +33,7 @@ Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout ru
 - `tools/test_known_faults.py`
 - `tools/test_ledger_pilot.py`
 - `tools/test_listener_family.py`
+- `tools/test_no_answer.py`
 - `tools/test_onset_bench.py`
 - `tools/test_originals.py`
 - `tools/test_pair_inventory.py`
@@ -41,6 +42,7 @@ Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout ru
 - `tools/test_prior_work_scan.py`
 - `tools/test_recheck.py`
 - `tools/test_relations.py`
+- `tools/test_replay_merges.py`
 - `tools/test_replays.py`
 - `tools/test_shared_clicks.py`
 - `tools/test_source_wear.py`
