@@ -314,6 +314,11 @@ A minimum-gap screen gave 10 exact decisions in 11 on confirmed views
 and 30 in 97 across all scorable held views. The larger comparison
 includes reference rows without cross-tag confirmation.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with
+[every click listed once](../../experiments/s19a-rows/README.md) the minimum
+gap gives 10 of 13 and timing 12 of 19.
+
 [Checking the proposed split on a second tag](../../experiments/over-pulse/peer.md)
 left seven reciprocal pairs under the minimum-gap rule. In five the
 split matched both annotations. In two it matched only one. At every
