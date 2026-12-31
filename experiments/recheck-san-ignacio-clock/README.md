@@ -33,3 +33,29 @@ figure do not verify three dates for a pair, that pair needs more
 dated calibration batches before it can be compared.
 
 [Check script](check.py) · [Source S5182I](../../SOURCES.md#s5182i-san-ignacio-recorder-clocks) · [Related tag timing check #4613](https://github.com/DenisSergeevitch/whales2human/pull/4613)
+
+## Replay the provisional support count
+
+Use the publisher's indexed [Table 3.2](https://escholarship.org/content/qt7dx302j2/qt7dx302j2_noSplash_1f27aa64390c9b849c0b56068dbc06d9.pdf#page=85)
+(printed page 66). In the worktree's sibling private directory,
+create `san-ignacio-indexed-support.tsv` as UTF-8. The two
+tab-separated column names are `array` and `indexed_datetime`.
+Copy only the array label and date/time for each indexed table row.
+Use the deployment year 2018 and format the printed time as
+`YYYY-MM-DDTHH:MM:SS` without a time-zone conversion. Keep distinct
+batches on the same date as separate rows. Do not enter delays,
+fill in missing dates from the figure description, or commit the TSV.
+
+From the repository root (the assigned `wt`), run
+
+```sh
+python -I -B experiments/recheck-san-ignacio-clock/support.py ../private/san-ignacio-indexed-support.tsv
+```
+
+Expect these lines for the indexed rendering used here.
+
+```text
+RO: 4 indexed batches across 2 indexed dates
+GB: 4 indexed batches across 2 indexed dates
+No affine or ambient error estimated
+```
