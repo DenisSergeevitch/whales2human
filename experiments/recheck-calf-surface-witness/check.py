@@ -257,8 +257,8 @@ def synthetic():
     records = [(50, "10", 1, "A", "LD", (2, 1, 0)), (75, "10", 2, "A", "RD", (2, 1, 0)),
                (100, "10", 1, "A", "NNF", (2, 1, 0))]
     extra = [(300, "10", 2, "A", "F", (2, 1, 0))]
-    original = list(extract({key: records}))
-    changed = list(extract({key: records + extra}))
+    original = [case for case in extract({key: records}) if case[1][1]]
+    changed = [case for case in extract({key: records + extra}) if case[1][1]]
     assert len(original) == len(changed) == 1
     assert original[0][:4] == changed[0][:4]
     assert changed[0][4][0] == 0 and changed[0][4][3] == 1

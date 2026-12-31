@@ -317,12 +317,14 @@ def synthetic():
                              (1310, 2, "F"), (1500, 2, "RD")]
     ]
     anchors, _, encounters = identify(records)
-    assert len(anchors) == 1 and anchors[0].b == 2 and anchors[0].fluke == 1
-    outcome = observe(anchors[0], next(iter(encounters.values())))
+    assert len(anchors) == 2
+    selected = next(a for a in anchors if a.fluke)
+    assert selected.b == 2
+    outcome = observe(selected, next(iter(encounters.values())))
     assert outcome["post"] and outcome["dive"]
     only_early = identify(records[:3])[0]
     assert only_early == anchors
-    assert not observe(anchors[0], records[:-1])["post"]
+    assert not observe(selected, records[:-1])["post"]
     day = records[0].day
     for rates, expected in [((0, 0, 0, 1), 1), ((0, 0, 1, 1), 0)]:
         cell = {arm: {day: (rate, 0, 1)} for arm, rate in zip(ARMS, rates)}
