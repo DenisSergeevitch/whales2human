@@ -32930,6 +32930,8 @@ beyond the workbook above.
 
 ## Version 4 of the echo tools
 
+[T-4607 Atlantic cutoff audit](recheck-atlantic-finder-cutoff/README.md) · [#5251](https://github.com/DenisSergeevitch/whales2human/pull/5251). The propeller-screened, date-held recheck matches 333/736 whale-minutes with v4 and 236/736 with v3. Four-microphone backing does not settle the joint comparison. Replay uses pinned Git tables and Python only.
+
 [Page](../discoveries/version-4.md) · [Plan](echo-version-4/plan.md) · [Details](mended-finder/details.md) · Output of the test: [the count](echo-version-4/new/count.txt), [a second program](echo-version-4/new/recount.txt) · Second reading, with three mends: [plan](mended-finder/plan.md), [all three versions side by side](mended-finder/beside.txt), [a second program](mended-finder/recount.txt) · [The comparison at equal reliability, corrected after the review](mended-finder/whole_scores.txt) · [One microphone against four, without the sounder](mended-finder/without_beat.txt)
 
 **The counts need no sound,** only Python 3.12, NumPy and SciPy, and Matplotlib for the picture (about two minutes):

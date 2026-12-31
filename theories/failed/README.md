@@ -6,6 +6,8 @@
 
 [T-5072 follow-up · A fixed step deeper lost on 36 of 38 still-wearer forecasts](still-bouts.md) · [#5159](https://github.com/DenisSergeevitch/whales2human/pull/5159)
 
+[T-2736 · Within-caller repertoire shift did not dominate](named-repertoire-shift.md) · [#5256](https://github.com/DenisSergeevitch/whales2human/pull/5256). Across eight unit-year pairs the within-caller component was .1052 versus .1660 for shares and coverage.
+
 [W03 · The fourth-click delay missed the fifth](w03-delay.md) · [#4991](https://github.com/DenisSergeevitch/whales2human/pull/4991)
 
 [T-1171 · Norway pace gain changes sign under date removal](norway-centering.md)

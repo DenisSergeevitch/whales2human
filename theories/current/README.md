@@ -61,6 +61,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4486 · Pair membership and timing](same-pair-clock.md) · Any weight-preserving reassignment within a pair leaves 18.51–20.15% saved against 19.47% observed. The lead over the hour remains uncertain. On independently localized tracks, test new departures from both prior motions at another array.
 
+[T-4259 · Pacific companion bearing bend](pacific-bearing-bend.md) · Five opposite-side groups, one below the floor. Test the geometric contrast on independently ranged paths. @SeiOkami · [#5254](https://github.com/DenisSergeevitch/whales2human/pull/5254)
+
 [T-4994 · Slope quarter-delay check](slope-quarter.md) · Can independently ranged pulses stay inside the geometric limits?
 
 [T-368 · Can a repeat buzz predict the other tag’s next start?](repeat-eligibility.md) The 1.36% saving depended on a small pair and its clock. Test stability on fresh pairs with measured arrivals. @ivan-magda · [#5063](https://github.com/DenisSergeevitch/whales2human/pull/5063) The [earlier-search comparison](repeat-search-history.md) still gains on published clocks, including without 259 in the average, and loses at +15 s. @SeiOkami · [#5164](https://github.com/DenisSergeevitch/whales2human/pull/5164)
@@ -614,6 +616,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4935 · Two arrays hear A first](three-sensors.md) · [#4935](https://github.com/DenisSergeevitch/whales2human/pull/4935) · Opposite emission orders fit the same clocks and three base sensors on five pairs individually. A separate layered timing limit remains for one.
 
 [T-4404 · One continuous echo path](echo-route.md) · [#4404](https://github.com/DenisSergeevitch/whales2human/pull/4404). One physically possible path per encounter can carry more than the mean Gulf difference at ±14 ms in a simple reflection model.
+
+[T-5195 · Joint geometry of two Gulf echo fits](gulf-two-image-motion.md) · @SeiOkami · [#5252](https://github.com/DenisSergeevitch/whales2human/pull/5252). The tested one-source model fails 260/260 call and 213/213 matched-control appearances. Verify direct arrivals, bearings and pressure.
 
 [T-4386 · Level swimming at any range](echo-direction.md#level-swimming-at-any-range) keeps a +0.105339 contrast under the fixed-depth bound and its endpoint allowance. Which surface returns track one animal remains open.
 
