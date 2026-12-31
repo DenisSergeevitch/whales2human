@@ -70,6 +70,62 @@ def recount_selection(entries, grid, inspect):
         yield mark, first, last, history, reason, result
 
 
+def direct_history(trace, first, counts):
+    """Check the few unmatched primary histories by regression on raw indexes."""
+    values = []
+    for a, b in ((first - 42, first - 22), (first - 22, first - 2)):
+        inside = (a <= trace.time) & (trace.time < b)
+        sample = trace.time[inside]
+        raw = trace.acc[inside]
+        depth = trace.p[inside]
+        trend = np.column_stack((np.ones(len(sample)), sample - sample[0]))
+        baseline = raw - trend @ np.linalg.lstsq(trend, raw, rcond=None)[0]
+        power = np.sum(baseline ** 2)
+        alternatives = []
+        for f in score.FREQUENCIES:
+            phase = (sample - sample[0]) * f * 2 * np.pi
+            design = np.column_stack((trend, np.sin(phase), np.cos(phase)))
+            error = raw - design @ np.linalg.lstsq(design, raw, rcond=None)[0]
+            alternatives.append(1 - np.sum(error ** 2) / power)
+        peak = int(np.argmax(alternatives))
+        p0, p1 = float(np.median(depth[sample < a + 1])), float(np.median(depth[sample >= b - 1]))
+        values.append((p1, (p1 - p0) / 19, float(np.sqrt(power / len(raw))),
+                       alternatives[peak], score.FREQUENCIES[peak]))
+        assert np.min(depth) >= 20
+    earlier, latest = values
+    assert min(earlier[2], latest[2]) >= .03 and min(earlier[3], latest[3]) >= .30
+    assert min(abs(earlier[1]), abs(latest[1])) >= .20 and earlier[1] * latest[1] > 0
+    below = [int(second) for second in trace.shallow if second <= first - 2]
+    return np.array((latest[0], latest[1], latest[1] - earlier[1], np.log(latest[2]),
+                     np.log(latest[2] / earlier[2]), latest[4], latest[3], first - 2 - max(below),
+                     *counts))
+
+
+def audit_unmatched(trace, annotation, grid, first, last, history):
+    counts = tuple(min(3, sum(first - 42 <= time < first - 2 for time in annotation.times[code]))
+                   for code in (1, 0))
+    direct = direct_history(trace, first, counts)
+    assert np.allclose(direct, history.values, rtol=0, atol=1e-9)
+    comparison = Counter()
+    duration = last - first
+    for pseudo in grid:
+        if abs(pseudo - last) < 70:
+            comparison["exchange_too_near"] += 1
+            continue
+        control, reason = score.inspect(trace, annotation, pseudo - duration, pseudo, grid=True)
+        if control is None:
+            comparison[reason] += 1
+            continue
+        if control.depth_sign != history.depth_sign:
+            comparison["other_travel_sign"] += 1
+            continue
+        if any(abs(a - b) > limit * (1 + 1e-10)
+               for a, b, limit in zip(direct, control.values, score.CALIPERS)):
+            comparison["outside_calipers"] += 1
+            continue
+        comparison["within_calipers"] += 1
+    return comparison
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("retag", type=Path)
@@ -87,6 +143,8 @@ def main():
     counts = Counter()
     date_counts = defaultdict(Counter)
     peak_counts = defaultdict(Counter)
+    coverage_audit = defaultdict(Counter)
+    checked_primary = Counter()
     for tag in score.TAGS:
         fs, pressure, acc = score.load_tag(args.directory, manifest, tag)
         for mode in score.MODES:
@@ -101,6 +159,9 @@ def main():
                 row = cases.pop((tag, mode, mark.line))
                 assert row["status"] == reason and row["date"] == dates[tag]
                 if match is None:
+                    if mode in ("forward", "reverse") and reason == "no_control":
+                        coverage_audit[mode].update(audit_unmatched(trace, annotation, grid, first, last, cue))
+                        checked_primary[mode] += 1
                     counts["refusals"] += 1
                     continue
                 control, history = match
@@ -122,6 +183,9 @@ def main():
     assert not cases, sorted(cases)[:5]
     print(f"Independent recount agrees: {counts['pairs']} pairs, {counts['movement windows']} direct outcomes, "
           f"{counts['refusals']} refusals.")
+    for mode in ("forward", "reverse"):
+        print(f"{mode} direct unmatched-history check: {checked_primary[mode]}; "
+              + ", ".join(f"{key}={value}" for key, value in sorted(coverage_audit[mode].items())))
     for mode in score.MODES:
         n = date_counts[mode]
         print(f"{mode}: {n['cue']}/{n['pairs']} cue vs {n['control']}/{n['pairs']} control; "

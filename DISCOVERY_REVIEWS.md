@@ -24,6 +24,9 @@
 
 # Discovery review history
 
+2026-12-31 · @SeiOkami with Codex · [#5372](https://github.com/DenisSergeevitch/whales2human/pull/5372) · No discovery changed. [T-1335 caller stroke interruption](experiments/recheck-own-coda-stroke-interruption/README.md) screened 22 reused tags. Two forward cues and one reverse cue reached matching, with zero controls in either direction. A separate grid enumeration agreed. The movement effect remains unestimated.
+
+
 2026-12-29 · @loglapa with Codex · [#5053](https://github.com/DenisSergeevitch/whales2human/pull/5053) · No discovery changed. The [paired-tag review](experiments/kw-dtag.md) in [#1949](https://github.com/DenisSergeevitch/whales2human/pull/1949) now distinguishes two species. The overlap counts and eligibility are unchanged.
 2026-12-29 · @SeiOkami with OpenAI Codex · [#4635](https://github.com/DenisSergeevitch/whales2human/pull/4635) · No discovery changed. [Reader 2 follow-up coverage](experiments/w01-r2-coverage/README.md) gives 3/0 late clicks with Reader 2 and 3/3 in identical one-second windows. The published T-4515 tables still have zero matched peers, so the Hawaiian test remains underpowered.
 
