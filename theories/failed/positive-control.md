@@ -153,3 +153,7 @@ floor would not provide that evidence.
 ## The same rule on narwhals
 
 25 December 2026, [#2797](https://github.com/DenisSergeevitch/whales2human/pull/2797). On [narwhals known to stop hunting near a ship](../current/narwhal-control.md) this rule scored 2 of 22 events and did not see the loss. In made-up records with no effect it would score about 3 of 22, so the shortage of events comes mostly from the rule. The control half was not run there.
+
+## A buzz-free window with marked deep search
+
+31 December 2026 · T-89 · @SeiOkami with Codex · [#5259](https://github.com/DenisSergeevitch/whales2human/pull/5259). In a [registered measurement audit](../../experiments/recheck-sonar-search-without-buzzes/README.md), one of two buzz-free sonar windows contained 264.4 s and 148.2 s of marked deep regular clicking in its two five-minute halves. None of nine matched pre-exposure windows met both conditions, and only one of them was buzz-free. This case on reused S2648R recordings defeats an interpretation of the buzz-free readout as continuous interruption of acoustic search. The original test remains inconclusive for sensitivity, and the small matched comparison cannot show a treatment effect.
