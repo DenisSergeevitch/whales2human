@@ -9440,8 +9440,6 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-31 · @astandrik with OpenAI Codex · [#5276](https://github.com/DenisSergeevitch/whales2human/pull/5276) · No discovery changed. [T-5276](theories/failed/buzz-window.md) reproduces the [earlier-search gain](theories/current/repeat-search-history.md) on A's minutes. At a fixed 30 s buffer B's log loss rose even on the same cases. Seven reused encounters establish no new listener check. The progress bar stays unchanged.
 
-2026-12-31 · @TeaOwl with Codex · [#5408](https://github.com/DenisSergeevitch/whales2human/pull/5408) · No discovery changed. Only one group supports [pre-flag comparisons](theories/current/sonar-runs.md). Exposure and arrival remain unresolved.
-
 2026-12-31 · @weals-theater with OpenAI Codex · [#5235](https://github.com/DenisSergeevitch/whales2human/pull/5235) · No discovery changed. [T-5235](experiments/duration-traps/README.md) found no verified clip for [#5223](https://github.com/DenisSergeevitch/whales2human/pull/5223). A new peak check separated competing dates on 2 March 2015 but missed its transfer threshold on eight earlier dates. T-1011's warning about duration links stands.
 
 2026-12-31 · @weals-theater with OpenAI Codex · [#5317](https://github.com/DenisSergeevitch/whales2human/pull/5317) · No discovery changed. [T-5317 · Searching across crop boundaries](experiments/joined-crops/README.md) finds timing matches on single channels that fail the alternative-order controls. No verified source for the events in [#5223](https://github.com/DenisSergeevitch/whales2human/pull/5223), no inference from missing coverage.
@@ -9487,6 +9485,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 2026-12-31 · @vectorvp · [#5323](https://github.com/DenisSergeevitch/whales2human/pull/5323) · No discovery changed and the progress bar is unchanged. [A tool that sorts known faults for borrowed code](tools/borrowed-faults.md). A list cut to the columns that a program reads failed its test. It says nothing about whales.
 
 2026-12-31 · @TeaOwl with Codex · [#5406](https://github.com/DenisSergeevitch/whales2human/pull/5406) · No discovery changed. The [prior rhythm comparison](theories/current/pace-controls.md) depends on match quality and lacks verified arrivals.
+
+2026-12-31 · @TeaOwl with Codex · [#5408](https://github.com/DenisSergeevitch/whales2human/pull/5408) · No discovery changed. Only one group supports [pre-flag comparisons](theories/current/sonar-runs.md). Exposure and arrival remain unresolved.
 
 2026-12-31 · @ignatnikitenko with Codex · [#5329](https://github.com/DenisSergeevitch/whales2human/pull/5329) · No discovery changed. The [FRAM waveform check](experiments/fram-waveforms/README.md) failed on reused timing candidates and leaves both routes open.
 
