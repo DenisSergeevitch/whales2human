@@ -70379,6 +70379,9 @@ python3 $W/azores.py grid $T $D | diff - $W/grid.txt && echo the same           
 
 [Result](../theories/failed/clicks-and-rise.md) ·
 [Plan](clicks-and-rise/plan.md) · [Inputs, versions and full replay](clicks-and-rise/README.md).
+
+[T-3849 Gulf transfer](gulf-rise/README.md) grades held-out click forecasts against plotted depth on one Gulf date.
+
 Set `DATA` to a private directory with S429C `clall.txt` and the ten S06
 files in the [manifest](clicks-and-rise/inputs.sha256).
 
