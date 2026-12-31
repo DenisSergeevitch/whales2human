@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T02 · Missing fifth marks cannot rescue the issued forecasts](fifth-coverage.md) · [#5204](https://github.com/DenisSergeevitch/whales2human/pull/5204)
+
 [W03 · The fourth-click delay missed the fifth](w03-delay.md) · [#4991](https://github.com/DenisSergeevitch/whales2human/pull/4991)
 
 [T-1171 · Norway pace gain changes sign under date removal](norway-centering.md)
