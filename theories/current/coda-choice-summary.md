@@ -6,7 +6,7 @@
 
 **Does B switch to five after A reaches five?** [T-3883](../failed/visible-five.md) saw 10 switches in 24 returns after five and 10 in 29 after other visible counts. At the same prior count in the same section, all eight comparisons tied. Restoring section names left five ties.
 
-**How much can those 156 disagreements tell us?** [T-3092](../failed/count-roles.md) found that always guessing five got 104 right. When the same two counts traded places between A and B within recording sections, only 18 returns belonged to groups where the lead could change. In a stricter comparison just four did, all on one day. A common local count can favour whichever role usually offers it.
+**How much can those 156 disagreements tell us?** [T-3092](../failed/count-roles.md) found that always guessing five got 104 right. When the same two counts traded places between A and B within recording sections, only 18 returns belonged to groups where the lead could change. When [each reused call keeps one count](../failed/count-roles.md#one-count-per-call), that drops to eight. The stricter screen leaves four either way, all on one day. A common local count can favour whichever role usually offers it.
 
 **Which count was available?** On the same dates [T-3378](../failed/count-at-entry.md) hid clicks from B’s first return click onward. The other role’s count class changed on 82 returns, appeared on 142 and disappeared on one. Giving the visible class 10% weight cost 0.0172 bits per return against B’s own recent calls.
 
