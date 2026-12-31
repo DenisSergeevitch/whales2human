@@ -89,11 +89,11 @@ def load_marks(path):
     fault_rows = csv.DictReader(io.StringIO(pinned(FAULTS, "experiments/s19a-rows/rows.csv")))
     bad.update(int(row["line"]) for row in fault_rows)
     by_tag = defaultdict(list)
-    tags = {tag for pair in PAIRS.values() for tag in pair}
+    tags = {"sw" + tag[5:]: tag for pair in PAIRS.values() for tag in pair}
     with path.open(encoding="utf-8-sig", newline="") as source:
         for line, row in enumerate(csv.DictReader(source), 2):
-            tag = row["Tag"]
-            if tag not in tags:
+            tag = tags.get(row["Tag"])
+            if tag is None:
                 continue
             start, duration = number(row["TsTo"]), number(row["Duration"])
             count = integer(row["nClicks"])
