@@ -195,6 +195,8 @@ def interaction(four_rates, column):
 
 
 def intervals(scored, selected, consecutive):
+    if not selected:
+        return 0, ()
     daily = {}
     for s, arm, day, _, (post, pre, effort, *_), _, _ in scored:
         counts = daily.setdefault((s, arm), {}).setdefault(day, [0, 0, 0, 0])

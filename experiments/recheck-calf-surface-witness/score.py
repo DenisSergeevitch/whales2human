@@ -151,7 +151,9 @@ def normalize(rows):
                              row["Class"].upper(), " ".join(row["Part"].upper().split()),
                              tuple(whole(row[field]) for field in ("Adults", "Calves", "Males"))))
     # Multiple census triples attached to one mark are kept as census evidence.
-    return list(set(records)), excluded
+    unique = set(records)
+    excluded["duplicate normalized records"] = len(records) - len(unique)
+    return list(unique), excluded
 
 
 def partition(items, key):
@@ -187,7 +189,7 @@ def identify(records, strict=False):
                         if flag in issued:
                             reason = "earlier anchor in class"
                         elif len(b_names) != 1:
-                            reason = "B not unique in prefix"
+                            reason = "no named B in prefix" if not b_names else "multiple named B in prefix"
                         elif len(tallies) != 1:
                             reason = "missing or conflicting census"
                         else:
