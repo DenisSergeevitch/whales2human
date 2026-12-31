@@ -73,3 +73,31 @@ Replace `DATA` with the directory. Add `--cases` to the first command for a tag 
 [The independent implementation](../../experiments/count-roles/check.py) searches by sorted end times. It gets the same date counts and mean lead from frequencies alone. In each group multiply the difference in how often P offered the smaller versus larger class by the difference in how often Q matched the smaller versus larger, then divide by group size. Sum to obtain **1093/15**, or **27** on the strict sample.
 
 The table cannot establish hearing, verify attachment and caller identity throughout, or rule out [shared clicks and echoes](../current/second-voice.md). Missing annotations do not establish silence. The next test needs new, independently localized pairs, with both directions of the same choices common within encounters. Record arrivals and both whales' prior calls continuously. Compare the other whale's contribution against each returning whale's recent count frequencies on held-out dates.
+
+## One count per call
+
+[Follow-up #5237](https://github.com/DenisSergeevitch/whales2human/pull/5237) · @ivan-magda with OpenAI Codex · 31 December 2026 · [Plan](../../experiments/count-roles/linked-plan.md)
+
+**A coda can be the answer on one row and the prediction on another.** This happened 70 times among the 156 disagreements above (398 distinct annotated calls). If every answer keeps its observed count class, those 70 predictions must keep it too. This extra condition cuts the number of groups where swapping the two offers can change the score from five to three. Those groups contain eight returns, down from 18. The original calculation remains valid for separate rows.
+
+On 19 March, for example, line 1392 in the [S19A](../../SOURCES.md#s19a-retagged-deployment) file was both a return in the eight-or-more class and the only previous call offering that class against five in its group. Moving that offer elsewhere would assign two classes to line 1392. On 26 March the two previous calls at lines 1800 and 1805 were both free. Exchanging the roles of five and six turns one copy into one repeat while the seven-click return still misses both.
+
+We kept the same unordered choices per row and the same number of times each role gave each choice within tag and restored section. We tried every arrangement consistent with the fixed answers. Each P and each A occurs only once in its own column. A belongs to a different role from every answer. Thus fixing reused P calls suffices for consistency of count classes within the selected rows. The range below spans all permitted assignments, with equal weight per arrangement for the mean. Restricting to circular shifts that respect the fixed answers gave the same ranges and means.
+
+| Sample | Repeat / copy / neither | Observed lead | Range | Mean | Groups with varying lead / returns in them |
+|---|---|---:|---:|---:|---:|
+| Original separate rows | 101 / 21 / 34 | 80 | 64–82 | 72.87 | 5 / 18 |
+| One count per call | 101 / 21 / 34 | 80 | 72–82 | 77 | 3 / 8 |
+| Without 2 March | 37 / 12 / 13 | 25 | 21–27 | 24 | 2 / 5 |
+| Strict, one count per call | 38 / 9 / 15 | 29 | 25–29 | 27.67 | 1 / 4 |
+| Strict without 2 March | 4 / 1 / 3 | 3 | 3–3 | 3 | 0 / 0 |
+
+The observed lead exceeds the linked mean by **three hits**. The contributions are +2 on 16 April 2014, +2 on 2 March 2015, −1 on 26 March 2015 and zero on the other four dates. In the strict sample the same exclusions listed above leave 24 reused predictions among 62 returns. Removing rows can free previously fixed predictions. Only 2 March still permits a change there.
+
+This is a bound on a table comparison. Holding answers fixed can preserve genuine persistence too. Changing a class need not preserve coda duration, timing or eligibility. The range gives no confidence interval for whale behavior. As [T-3378](count-at-entry.md) showed, even knowing which other call was complete at the return can require later clicks. Neither independent speakers nor hearing are established. To test copying, seek fresh localized exchanges with disjoint calls and both orientations in the same sections, then compare the returning animal’s recent repertoire with and without the other animal’s audible clicks.
+
+### Replay the linked comparison
+
+Use Python 3.10+ and the [three checked files](../../experiments/count-roles/plan.md#inputs-and-split) in an external DATA directory. The Dominica Sperm Whale Project recorded the encounters. We reused Assayag, Gero, Paradise and Diamant’s S19A labels, Sharma and colleagues’ [S01](../../SOURCES.md#s01-dominica-dialogues) section names and @lemonleks’s [S3092L](../../SOURCES.md#s3092l-cross-tag-links) links. No independent encounters or new recordings.
+
+Run `python3 -I experiments/count-roles/linked.py DATA`. From 991 eligible gaps, 585 lacked a cue and 250 had agreeing guesses. The program prints the exclusions, variable groups by source line, daily breakdown and both sensitivities. It checks enumeration by ranking the gains from assigning the smaller choice to P. A separate check using the binary search reconstruction in [check.py](../../experiments/count-roles/check.py) also gave 70 and 24 reused calls and means 77 and 83/3. For that check sum fixed margins, then add, per group of free rows, the sum of role signs (+1 for P smaller, −1 otherwise) times the sum of answer signs (+1 smaller, −1 larger, 0 neither) divided by the number of free rows. Skip empty groups.
