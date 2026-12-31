@@ -1,0 +1,21 @@
+Independent raw-audio check (BLE2019-705, n=20): decision agreement 20/20, max |dscore|=0.00, max |doff|=0.0 deg
+20200607T083956Z 216.45  primary=(105.15,  2.0, 1)  second=(105.15,  2.0, 1)  match=True
+20200706T193956Z 238.16  primary=(64.67,  0.0, 1)  second=(64.67,  0.0, 1)  match=True
+20200625T145958Z 234.64  primary=(62.40,  1.0, 1)  second=(62.40,  1.0, 1)  match=True
+20201021T113958Z 419.54  primary=(73.00,  1.0, 1)  second=(73.00,  1.0, 1)  match=True
+20200609T115958Z  81.24  primary=(32.24,  2.2, 1)  second=(32.24,  2.2, 1)  match=True
+20200129T155958Z 278.10  primary=(34.41,  3.6, 1)  second=(34.41,  3.6, 1)  match=True
+20200129T141956Z 213.24  primary=( 5.87,  2.8, 1)  second=( 5.87,  2.8, 1)  match=True
+20200703T213956Z 269.90  primary=(24.80,  1.4, 1)  second=(24.80,  1.4, 1)  match=True
+20200706T061956Z  62.97  primary=( 6.61,  0.0, 1)  second=( 6.61,  0.0, 1)  match=True
+20200428T055958Z 508.69  primary=(36.34,  1.0, 1)  second=(36.34,  1.0, 1)  match=True
+20200607T053958Z 293.53  primary=(14.34,  8.9, 0)  second=(14.34,  8.9, 0)  match=True
+20200706T061956Z  66.42  primary=( 3.38,  3.2, 0)  second=( 3.38,  3.2, 0)  match=True
+20200415T053956Z 479.56  primary=(19.52,  6.3, 0)  second=(19.52,  6.3, 0)  match=True
+20200626T135958Z 360.52  primary=(47.02,  7.3, 0)  second=(47.02,  7.3, 0)  match=True
+20200415T035958Z 110.38  primary=( 1.12, 15.1, 0)  second=( 1.12, 15.1, 0)  match=True
+20200703T223957Z 344.08  primary=(86.87,  7.2, 0)  second=(86.87,  7.2, 0)  match=True
+20200607T063958Z 324.59  primary=(-0.14,  4.2, 0)  second=(-0.14,  4.2, 0)  match=True
+20200113T195956Z 502.91  primary=( 1.18,  3.2, 0)  second=( 1.18,  3.2, 0)  match=True
+20200528T051958Z 223.01  primary=( 0.69,  5.8, 0)  second=( 0.69,  5.8, 0)  match=True
+20200415T043956Z 110.76  primary=( 1.80, 15.6, 0)  second=( 1.80, 15.6, 0)  match=True

@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-3944 follow-up · Faint trains on BLE2019-705 and SAV2018-509 and directional masking](../theories/current/already-clicking-second-recorders.md) · `@angryarabianman` ([#4579](https://github.com/DenisSergeevitch/whales2human/pull/4579)) · [Frozen plan](already-clicking-replication/plan.md) (`3c897ff4`) · [Replay](already-clicking-replication/README.md). Offline stdlib recount (`python3 -I experiments/already-clicking-replication/recount.py experiments/already-clicking-replication/results`): exact pass (`tol=1e-9`) on `BLE2019-705` (502 beginnings, adj1216 `57.4%`, `15° vs 90°` `5.8 dB` masking `−30.4 pp` across `n=115` paired hosts [`68` vs `103`], loud+masking-adjusted companion gap `−4.6 pp`, `−24.8 to +17.1 pp`, behavioral contribution unresolved) and `SAV2018-509` (241 beginnings, adj1216 `59.2%`, `51/241` `:41` hum). Independent raw-audio check: `40/40` agreement (`max |Δscore|=0.00`, `max |Δoff|=0.0°`).
+
 [T-5072 · Tempo at fixed count](still-tempo/README.md) · [#5292](https://github.com/DenisSergeevitch/whales2human/pull/5292) · [Plan](still-tempo/plan.md) · [Pairs](still-tempo/result.txt)
 
 [T-5278 · PIPAN sample timing](pipan-align/README.md) · [#5278](https://github.com/DenisSergeevitch/whales2human/pull/5278) · [Plan](pipan-align/plan.md) · [Scores](pipan-align/scores.csv)
