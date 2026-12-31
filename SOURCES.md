@@ -4811,10 +4811,11 @@ measurements of relative clock drift between independent acoustic
 recorders](https://doi.org/10.1121/10.0004996). Credit the Laguna San
 Ignacio Ecosystem Science Program and field team for the February 2018
 deployment. Use Tenorio-Hallé's UC San Diego [dissertation](https://escholarship.org/uc/item/7dx302j2),
-Chapter 3, eScholarship item `7dx302j2`, content locator
-`1f27aa64390c9b849c0b56068dbc06d9`, accessed 30 December 2026.
-The indexed Table 3.2 date and array fields provided a provisional
-support count. Direct PDF bytes and page images were unavailable.
+Chapter 3, eScholarship item `7dx302j2`, [publisher PDF](https://escholarship.org/content/qt7dx302j2/qt7dx302j2_noSplash_1f27aa64390c9b849c0b56068dbc06d9.pdf),
+accessed 30 December 2026. The indexed Table 3.2 date and array
+fields provided a provisional support count. The direct download
+returned zero bytes on retry and the renderer could not show the
+pages. No PDF or page render was available for a SHA-256 digest.
 Fig. 3.7 and 3.8 are required for a timing measurement.
 No separate redistribution license was verified. No figures, rows
 or sound are included. @SeiOkami · T-5182 · [#5182](https://github.com/DenisSergeevitch/whales2human/pull/5182).

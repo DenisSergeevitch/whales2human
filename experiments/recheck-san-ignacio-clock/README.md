@@ -7,20 +7,26 @@ shows four batches on two dates per array, below the planned minimum
 of three dates per array. The study describes four activation
 occasions, and the indexed description of Fig. 3.8 places both arrays
 on four dates. We could not check whether the indexed table preserved
-the printed row assignments. All eight candidate batches are withheld
-from the comparison.
+the printed row assignments. The [frozen plan](plan.md) requires a
+direct reading of the table and curves. The audit stopped at that
+rule, before estimating timing errors.
 
-| Recorder pair | Batches in the indexed table | Dates in the indexed table | Required dates |
-| --- | ---: | ---: | ---: |
-| RO | 4 | 2 | 3 |
-| GB | 4 | 2 | 3 |
+| Recorder pair | Indexed batches | Indexed dates | Required dates | Eligible batches | Omitted batches |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| RO | 4 | 2 | 3 | 0 | 4 |
+| GB | 4 | 2 | 3 | 0 | 4 |
 
 Python and PowerShell independently counted the same date keys from
-the index, which is one publication. The publisher's download
-endpoint returned HTTP 202 and zero bytes. The page renderer could
-read indexed text but could not display the PDF at its source. No
-graph values came from summaries, and no clock fit or relative-error
-estimate was run. The 1 ms target remains untested.
+the indexed publication. The [publisher's PDF](https://escholarship.org/content/qt7dx302j2/qt7dx302j2_noSplash_1f27aa64390c9b849c0b56068dbc06d9.pdf)
+returned HTTP 202 and zero bytes on retry, and the page renderer
+could not display its pages. No PDF or page render was available
+to hash. The URL identifies the publisher document. Its 32-character
+locator does not supply a verified SHA-256.
+
+The plan records the [axis and pixel allowances](plan.md#reading-uncertainty)
+and the [lag-sign checks](plan.md#comparison). With no eligible inputs,
+we made no axis readings, assigned no lag sign and calculated no
+error against the 1 ms gate.
 
 The study estimated the nonlinear correction from continuous ambient
 cross-correlation and evaluated it with separate pings. Its initial
