@@ -7678,6 +7678,8 @@ python3 -I -B experiments/rest-clock-april/audit.py INPUT_DIR PATH_TO_CLALL_TXT
 
 [T-1805 follow-up · Local repertoire control](call-entropy-local/README.md)
 
+[T-1805 follow-up · Clocked lag-two form return](recheck-pacific-lag-two-form/README.md) · [#5395](https://github.com/DenisSergeevitch/whales2human/pull/5395). The gain was +0.000936 nats across 34 dates and six blocks, below the 0.01-nat criterion.
+
 [T-1793 · Hunting click gaps and the phase of the stroke](click-stroke/README.md)
 [T-1793 follow-up · Bottom-return timing](bottom-return-wait/README.md)
 [T-1793 follow-up · Earlier marked bottom returns](recheck-azores-prior-emission-bottom-arrival/README.md) · [Frozen plan](recheck-azores-prior-emission-bottom-arrival/plan.md). Replay the arrival queue and independent rotation check with the three pinned MAT views.
