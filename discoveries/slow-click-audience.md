@@ -4,7 +4,7 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a 
 
 **The planned test says the same.** A recording with slow clicks was set against others one or two hours away. Each further whale in hearing changed the odds of slow clicks by x1.02 (0.87 to 1.21). Our rule for "no audience effect" was an upper end below 1.25.
 
-**We heard similar numbers of other hunting whales before and after slow clicks.** For one to three hours on each side, the difference was −3% (−13% to +9%) of the two sides’ mean. [Missing hours](#hours-later) limit what this tells us about arrivals and departures.
+For one to three hours on each side, the count of other hunting directions changed by −3% (−13% to +9%) of the two sides’ mean **with skipped hours counted as zero**. A [sample of those hours](#hours-later) showed missed detections on both sides. Arrivals and departures remain unresolved.
 
 [Our first test](slow-click-listeners.md) found no reaction of hunting whales within a minute, no answer in kind and no strong steering to the caller. Together this speaks against a signal to the hunting whales nearby. It may be meant for whales far away or for silent ones.
 
@@ -48,7 +48,9 @@ The rule was: the whole interval within 25%. This was not a blind test. Our firs
 
 **What if an hour was skipped?** The first 45 seconds of the first recording determined which hours were read. The original score counted 1,376 of 2,568 comparisons as zero because the hour had no row in the table. A recording in the table with no detected direction still counts as an observation.
 
-In a [recount of the same seasons](../experiments/slow-audience/hour-coverage/README.md) by @valeriyischenko ([#3609](https://github.com/DenisSergeevitch/whales2human/pull/3609)), comparing the same lag on both sides when both hours had rows gave **−2.51%** (−8.87% to +3.65%, 216 call hours). Requiring all six hours gave **+4.21%** (−6.39% to +16.89%, only 26 call hours in nine weeks). Both intervals fit inside the planned margin. Both restrictions favor hours with clicks, so we still cannot tell what the skipped recordings would have shown.
+In a [recount of the same seasons](../experiments/slow-audience/hour-coverage/README.md) by @valeriyischenko ([#3609](https://github.com/DenisSergeevitch/whales2human/pull/3609)), comparing the same lag on both sides when both hours had rows gave **−2.51%** (−8.87% to +3.65%, 216 call hours). Requiring all six hours gave **+4.21%** (−6.39% to +16.89%, only 26 call hours in nine weeks). Both intervals fit inside the planned margin. Both restrictions favor hours with clicks.
+
+In a [pilot with the scorer masked to lag](../experiments/slow-audience/hour-coverage/pilot.md), **75 of 96 skipped hours** contained at least one hunting direction more than 60° from every caller direction for a nearby call hour. Among the missing comparisons, the estimated difference was −0.082 directions per recording after minus before (−0.359 to +0.195). Including these estimates moves the overall difference from −2.79% to −4.98%. The pilot interval covers only sampling of skipped hours. The original ±25% decision also depends on variation across weeks.
 
 **How much could the skipped hours hide?** In a [sensitivity check](../experiments/slow-audience/hour-coverage/sensitivity.md) following [review](https://github.com/DenisSergeevitch/whales2human/pull/3609#issuecomment-8107777284), 169 of 1,005 missing hours served both sides for different calls. Reusing the same recordings, one direction in just one recording per skipped hour can put the 95% interval outside ±25% if the bearings systematically favor one side. Under that cap the point cannot reach ±25%. A [different detector](../experiments/aeon-season/README.md#count) found trains in 32 of 46 skipped hours it sampled. It cannot supply the missing counts.
 

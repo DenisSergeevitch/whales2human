@@ -1,0 +1,10 @@
+primary_clear,matched,clear_and_matched,clear_in_both,direction_ok,bouts,recordings,hours
+0,0,0,0,0,5,4,2
+0,0,0,0,1,11,8,7
+1,0,0,0,0,1,1,0
+1,0,0,0,1,5,3,3
+1,1,0,0,1,0,1,1
+1,1,1,0,1,2,2,2
+1,1,1,1,1,7,7,5
+0,1,0,0,0,1,0,0
+0,1,0,0,1,16,13,9
