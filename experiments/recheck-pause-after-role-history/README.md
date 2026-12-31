@@ -19,6 +19,12 @@ The independent checker rebuilds the candidate histories and the clock gate from
 
 The frozen scoring implementation was [committed](https://github.com/SeiOkami/whales2human/blob/fc100173d3783c0558eb1e74b4180801646aef2d/experiments/recheck-pause-after-role-history/score.py) before opening the recordings. The first replay stopped at a lookup because the S19A tag names are shorter than the S06 filenames. The [parser correction](https://github.com/SeiOkami/whales2human/commit/4da9893a23) maps those names and leaves the rules and plan untouched.
 
+## What an order coefficient would measure
+
+Following [@abarsegov’s check](https://github.com/DenisSergeevitch/whales2human/pull/5383#issuecomment-8259888711), we checked the inputs in `features` against both possible histories. Let the starts be t₁ through t₄, S = t₄ − t₁ and I the interval between the two wearer starts. For ABBA the wearer starts at t₁ and t₄, so S − I = 0. For BABA it starts at t₂ and t₄, so S − I = t₂ − t₁. Strict nonoverlap and at least one 15 ms click interval make this gap greater than 0.015 s. At issue one second after t₄ the 30 s lookback gives S ≤ 29 s. Hence log(1 + S) − log(1 + I) exceeds 0.015 / 30 = 0.0005 for BABA and equals zero for ABBA.
+
+The raw baseline vector therefore identifies the order before any constant training columns are dropped. A future score gain could reflect how easily the penalized model can use an explicit indicator. It would give no evidence of additional information beyond those inputs. To test a distinct information claim, first design and freeze inputs that can take the same values for both orders, then check their overlap in independent recordings. The present plan and zero-score result are unchanged.
+
 ## Replay
 
 Use Python with NumPy and SciPy. Stage the pinned S19A CSV and the nine required S06 MAT files in the paths below, and retain the base and fault commits named in the plan. The checker can run with the standard library.
