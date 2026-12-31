@@ -5,6 +5,7 @@ Python 3.9+ standard library only; never writes to disk or executes external pro
 Usage:
     python3 -I tools/prior_work_scan.py --query theories/current/dive-intention.md --top 8
     python3 -I tools/prior_work_scan.py --query "coda tempo matching within 5 seconds" --top 8
+    python3 -I tools/prior_work_scan.py --query my-plan.md --plans --prs open-prs.json
     python3 -I tools/prior_work_scan.py --clones experiments/my_script.py --against experiments/
 """
 from __future__ import annotations
@@ -12,11 +13,14 @@ from __future__ import annotations
 import argparse
 import math
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
 WORD_RE = re.compile(r"[a-z0-9_]+")
 CORPUS_DIRS = ("discoveries", "theories/current", "theories/failed")
+SHORT_MODE = "0.5*3-gram containment + 0.5*IDF-weighted token containment"
+LONG_MODE = "0.7*3-gram Jaccard + 0.3*token Jaccard"
 STOPWORDS = frozenset({
     "the", "and", "for", "that", "with", "this", "from", "are", "not", "was",
     "were", "have", "has", "had", "but", "all", "can", "one", "two", "more",
@@ -123,7 +127,7 @@ def query_prior_work(root: Path, query_arg: str, top_k: int = 8) -> tuple[list[d
 
     n_docs = len(docs)
     short_query = (exclude_resolved is None) and (len(q_toks) < 30)
-    mode = "0.5*3-gram containment + 0.5*IDF-weighted token containment" if short_query else "0.7*3-gram Jaccard + 0.3*token Jaccard"
+    mode = SHORT_MODE if short_query else LONG_MODE
 
     idf = {w: math.log((n_docs + 1.0) / (df[w] + 1.0)) + 1.0 for w in q_uni}
     q_idf_sum = sum(idf.values()) or 1.0
@@ -175,11 +179,15 @@ def stdlib_clone_scan(target: Path, against: Path, threshold: float = 0.5, top_k
     t_sh = shingles(t_lines, 5)
     if not t_sh:
         return []
-    t_res = target.resolve()
+    t_res, top = target.resolve(), against.resolve()
     candidates = [against] if against.is_file() else sorted(against.rglob("*.py"))
     hits: list[dict] = []
     for p in candidates:
-        if p.resolve() == t_res:
+        try:
+            real = p.resolve()
+        except (OSError, RuntimeError):     # links in a ring
+            continue
+        if real == t_res or not real.is_relative_to(top):       # before reading: a link that leads out is not opened
             continue
         sh = shingles(_norm_lines(p), 5)
         sim = jaccard(t_sh, sh)
@@ -194,13 +202,22 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--root", type=Path, default=Path("."), help="Repository root (default: .)")
     ap.add_argument("--query", help="Draft markdown path or free-text query to match against discoveries/ and theories/")
     ap.add_argument("--top", type=int, default=8, help="Number of closest prior studies to display (default: 8)")
+    ap.add_argument("--plans", action="store_true", help="With --query: also search the plans under experiments/ and show each study once")
+    ap.add_argument("--prs", type=Path, metavar="FILE", help="With --query: also search a snapshot of open pull requests made by tools/pr_snapshot.py")
     ap.add_argument("--clones", type=Path, help="Python file to check for 5-line shingle overlap")
     ap.add_argument("--against", type=Path, default=None, help="Reference file or directory for --clones (default: <root>/experiments)")
     ap.add_argument("--threshold", type=float, default=0.5, help="Similarity threshold for --clones (default: 0.5)")
     args = ap.parse_args(argv)
 
+    if (args.plans or args.prs) and not args.query:
+        ap.error("--plans and --prs need --query")
     did_work = False
-    if args.query:
+    if args.query and (args.plans or args.prs):
+        did_work = True
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import prior_studies
+        print("\n".join(prior_studies.report(args.root, args.query, args.top, args.plans, args.prs)))
+    elif args.query:
         did_work = True
         hits, mode, ties = query_prior_work(args.root, args.query, top_k=args.top)
         print(f"Top {len(hits)} closest prior studies ({mode}):")
