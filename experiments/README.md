@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T02 · Missing fifth marks](../theories/failed/fifth-coverage.md#reproduce) · [Plan](fifth-coverage/plan.md) · [Audit](fifth-coverage/audit.py) · [#5204](https://github.com/DenisSergeevitch/whales2human/pull/5204)
+
 [T-4994 · Slope quarter-delay bound](../theories/current/slope-quarter.md) · [Plan](slope-quarter/plan.md). Run `python3 -I experiments/slope-quarter/check.py` with standard Python 3.8 or newer.
 
 [T-5035 · Pace or loudness across two minutes](../theories/failed/track-ranks.md#replay) · [Plan](track-ranks/plan.md) · Run `python3 -I experiments/track-ranks/score.py` for [150 and 12 matches attempted](track-ranks/score.txt). Add `--cases` for the decisions.
