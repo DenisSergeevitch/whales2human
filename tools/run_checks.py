@@ -26,6 +26,7 @@ CURATED_CHECKS = (
     "tools/test_check_guide_numbers.py",
     "tools/test_check_skill_sources.py",
     "tools/test_coda_pairs.py",
+    "tools/test_contrast_check.py",
     "tools/test_corpus_hygiene.py",
     "tools/test_cutoff_check.py",
     "tools/test_encounters.py",
