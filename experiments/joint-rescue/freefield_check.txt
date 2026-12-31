@@ -1,0 +1,5 @@
+old alt 0 n angle-change timing-change 162 0 0
+old alt 1 n angle-change timing-change 94 94 0
+N n alt echo replacement-near rival-near 1001 395 504 10 12
+V n alt echo replacement-near rival-near 1001 409 503 6 14
+PASS 12012 pairs, including replacements. Absolute tolerance 1e-05

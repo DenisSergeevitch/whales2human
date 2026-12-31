@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 TOOL = Path(__file__).resolve().with_name("prior_work_scan.py")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -83,6 +84,26 @@ class PriorWorkScanTests(unittest.TestCase):
             self.assertTrue(hits[0]["file"].endswith("b.py"))
             with self.assertRaises(SystemExit):
                 pws.stdlib_clone_scan(root / "experiments/a.py", root / "does-not-exist", threshold=0.2)
+
+    def test_stdlib_clone_scan_opens_no_link_that_leads_out(self):
+        with tempfile.TemporaryDirectory() as td, tempfile.TemporaryDirectory() as far:
+            root = self._make_repo(Path(td))
+            text = (root / "experiments/b.py").read_text(encoding="utf-8")
+            Path(far, "secret.py").write_text(text, encoding="utf-8")
+            (root / "aside.py").write_text(text, encoding="utf-8")
+            try:
+                (root / "experiments/link.py").symlink_to(Path(far, "secret.py"))
+                (root / "experiments/up.py").symlink_to(root / "aside.py")
+                (root / "experiments/ring.py").symlink_to(root / "experiments/ring.py")
+                (root / "experiments/same.py").symlink_to(root / "experiments/b.py")
+            except OSError:
+                self.skipTest("no links here")
+            with mock.patch.object(pws, "_norm_lines", wraps=pws._norm_lines) as read:
+                hits = pws.stdlib_clone_scan(root / "experiments/a.py", root / "experiments", threshold=0.2)
+            self.assertEqual(sorted(Path(c.args[0]).name for c in read.call_args_list), ["a.py", "b.py", "same.py"])
+            self.assertEqual([Path(h["file"]).name for h in hits], ["b.py", "same.py"])
+            named = pws.stdlib_clone_scan(root / "experiments/a.py", root / "experiments/link.py", threshold=0.2)
+            self.assertEqual(len(named), 1)         # a link that the user names is meant
 
     def test_cli_query_relative_path_out_of_tree(self):
         with tempfile.TemporaryDirectory() as td_repo, tempfile.TemporaryDirectory() as td_other:

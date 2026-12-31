@@ -4,6 +4,8 @@
 
 This is a good first project for someone who has access to a new, independently annotated collection. The [fourth-click result](../../discoveries/fourth-click.md) is vulnerable to the same problem when two voices overlap.
 
+A [forecast after three clicks](../failed/hearing-the-middle.md) tested later sound directly. In 243 of 936 hits the marked fourth fell outside the window or was missing. The two gaps fell short of the planned gain over total duration (@wargoblin with OpenAI Codex · [#5039](https://github.com/DenisSergeevitch/whales2human/pull/5039)).
+
 The [May waveform audit](may-boundaries.md) found no clear contradiction but missed one of three marked continuations in matched windows. The boundary question remains open.
 
 The [W01 advance-warning sensitivity](w01-tail-omission.md) finds that at least 41 of 354 targeted Pacific endpoint corrections would erase its difference from Dominica. The calculation uses spent date summaries. Continuous audio is needed to measure omitted marks.

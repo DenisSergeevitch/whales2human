@@ -10,6 +10,8 @@ annotated episode and role, gave a larger gain on the same movable cases.
 The result leaves shared activity and the wearer's existing rhythm as
 plausible explanations.
 
+**29 December 2026 · [#5030](https://github.com/DenisSergeevitch/whales2human/pull/5030).** The [audit of this control](../failed/earlier-opening.md) reproduced the rotation. Requiring an actual earlier forecast left it ahead on 156 starts. Including groups whose indicator stayed constant reversed the ranking, even on those same test cases after refitting. The original forecast remains inconclusive.
+
 ## Test and sample
 
 The prediction was issued on the wearer's tag clock, 100 ms after the third

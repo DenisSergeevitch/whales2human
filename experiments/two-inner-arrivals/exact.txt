@@ -1,0 +1,17 @@
+w 0.5 grid 50515 guard survivors 23280
+impossible 3421 known sign 2937 other 484
+possible 19859 boundary only 12 strict 19847
+n=0 impossible/boundary/strict 0 0 22
+controls kept 8040 unresolved 0
+excluded beyond sign (0, -1, 0, -1)
+boundary (0, -7, -6, -1)
+strict (0, -7, -7, 0)
+post-plan common deterministic rounding 19847
+w 0.6 grid 57746 guard survivors 25166
+impossible 221 known sign 0 other 221
+possible 24945 boundary only 0 strict 24945
+n=0 impossible/boundary/strict 0 0 25
+controls kept 8040 unresolved 0
+excluded beyond sign (0, -6, -8, -1)
+strict (0, -7, -7, 0)
+new possibilities at larger tolerance 5086

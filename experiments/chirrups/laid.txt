@@ -1,0 +1,3 @@
+200 hunting rows of 44 clicks and more laid into practice sound, 151 read as rows that count
+   as laid: 138 rows of 36 clicks and more, even 20%, quicker 46%, slower 35%
+   as the program reads them: 139 rows of 36 clicks and more, even 15%, quicker 48%, slower 37%

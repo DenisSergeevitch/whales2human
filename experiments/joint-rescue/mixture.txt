@@ -1,0 +1,4 @@
+N deterministic 226, support (19, 188) and (59, 280), weight on second 21/40
+H <= 1443/10 + (23/10) F. At E[F] <= 40, max E[H] = 2363/10 (11.81500% of 2000). Reaches 1000? False
+V deterministic 119, support (29, 111) and (77, 175), weight on second 11/48
+H <= 217/3 + (4/3) F. At E[F] <= 40, max E[H] = 377/3 (6.28333% of 2000). Reaches 1000? False

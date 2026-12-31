@@ -67,4 +67,4 @@ The [plan](https://github.com/sergekzhr/whales2human/blob/31669994177adc585a0b16
 
 ## Next
 
-To speak on the caller we need tags whose lists say which codas are the wearer's own. [T-4413](../failed/who-goes-down.md) has such lists off Dominica and has now counted 17 own codas by the same rules: +.085 (−.028 to +.182, chance .089), no difference shown there either. The seven tags of the Azores that it names could come next. Our 15 days can be put beside its days only as wearers after a recorded coda. A test that can see one more dive in four codas needs both and more.
+To speak on the caller we need tags whose lists say which codas are the wearer's own. [T-4413](../failed/who-goes-down.md) has such lists off Dominica and has now counted 17 own codas by the same rules: +.085 (−.028 to +.182, chance .089), no difference shown there either. The seven tags of the Azores that it names have been [counted since](../failed/azores-coda-dives.md): +.092, chance .037 where .025 was asked, so no difference shown there either. Our 15 days can be put beside its days only as wearers after a recorded coda. A test that can see one more dive in four codas needs both and more.

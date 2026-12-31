@@ -1,0 +1,24 @@
+    # Frozen Plan: Overlapping vs. non-overlapping exchange coda click count in S19A
+
+    - **Dataset (reused):** `S19A` (`S19A.csv`, SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`, 3,933 rows across 18 dates / 23 tags; Dominica Sperm Whale Project retagged deployments).
+    - **Duplicate-row safeguard (`SOURCES.md`):** Keep strictly **one tag view per `Date`** (tag with most rows on that date, tie-broken lexicographically) to avoid the 454 dual-tag duplicate rows (`T-3074`).
+    - **Earlier looks on `S19A`:** T-1487, T-2524, T-3074, T-3388, T-3549, T-3572, T-3597, T-3635, T-4077, T-4078, T-4110–T-4114, T-4131–T-4135. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 4 (social exchange vs. overlap/solo context on reused `S19A`); does not establish causation or translation.
+    - **Question:** In one-view-per-date `S19A`, do codas in overlapping pairs differ systematically in click count (`mean_nClicks_overlap - mean_nClicks_nonoverlap`) from codas in non-overlapping pairs?
+    - **Closest prior result & distinction:** Closest prior results are `T-2524` (overlapping clicks/echoes) and `T-4110`–`T-4114`, `T-4131`–`T-4135` (non-overlapping turns). Here we compare exchange-context categories (`pair_category`) within each recording date on one-view-per-date `S19A`.
+    - **Strongest competing explanation:** Longer codas (more clicks) mechanically overlapping neighbors more often, or shared-click annotation artifacts (`T-2524`).
+    - **Unit of comparison & inclusion rule:** Recording date (`Date`), one tag view per date; a date qualifies if it has `>= 3` overlap and `>= 3` non-overlap codas.
+    - **Statistic:** Within-date `mean(nClicks_overlap) - mean(nClicks_nonoverlap)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All paired codas (`nClicks >= 3`; `>= 3` per group per date).
+- **`G1`**: Restricted to `nClicks >= 4`.
+- **`G2`**: Exclude recording `sw061b00`.
+- **`G3`**: Restricted to focal tag wearer (`Focal == 1`).
+- **`G4`**: Initiator-only categories (`overlap_pair` vs. `non_overlap_pair`, excluding `reverse_*`).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; compute per-date statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws over the `U` dates (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612372` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

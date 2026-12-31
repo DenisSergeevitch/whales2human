@@ -13,6 +13,16 @@ points but preceding activity separated the arms. Here both start in
 regular trains. The control keeps the same train going. The prediction
 clock also changes, so we cannot attribute the difference to a single adjustment.
 
+**Could the buzz have arrived in time?** The [timing audit](../../experiments/joint-search-arrival/README.md)
+by @ivan-magda with OpenAI Codex ([#5025](https://github.com/DenisSergeevitch/whales2human/pull/5025), 29 December 2026)
+reproduced both scores. On 5 July, even a sound made at the start of
+the observation window would arrive after the deadline in all 2,894
+eligible windows on the estimated tracks. That includes all 14 endings
+after a switch and all matched controls. On 1 July, two of five endings
+still allow arrival of the buzz itself. These bounds depend on reconstructed
+positions and clock allowances. Earlier sounds and shared hunting conditions
+remain possible explanations.
+
 ## What could be predicted?
 
 Use Isojunno and colleagues' [S299R](../../SOURCES.md#s299r-regular-search-trains)

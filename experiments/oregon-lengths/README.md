@@ -2,7 +2,7 @@
 
 29 December 2026, @lemonleks, [#4927](https://github.com/DenisSergeevitch/whales2human/pull/4927). [The plan](plan.md) was public before any train of clicks of the summer and the autumn was measured. Counted once.
 
-**On 25 of the 30 days with whales in our files of July and August 2024, and on 4 of 22 of October to December 2023, we measured at least one train of clicks with 7 ms or more from pulse to pulse. With one such train a day that makes whales of 15.3 to 17.1 m in both seasons. Females reach at most 12 m. So our first rule held. The second stays open: two to five days later the time from pulse to pulse was not more often the same than ten days later.**
+**On 25 of the 30 days that the rule of T-1778 for two hydrophones marks in our files of July and August 2024, and on 4 of 22 of October to December 2023, we measured at least one train of clicks with 7 ms or more from pulse to pulse. With one such train a day these times fit lengths of 15.3 to 17.1 m in both seasons. Females are hardly ever longer than 12.5 m: of 5,680 that the Soviet fleet took in the North Pacific in 1969 two were ([Ivashchenko and Clapham 2015](https://doi.org/10.1098/rsos.150177)). So our first rule held. The second stays open: two to five days later the time from pulse to pulse was not more often the same than ten days later.**
 
 ![Length of each measured train of clicks by its date, in autumn 2023, spring 2024 and summer 2024. The estimated lengths are 14.6 to 17.4 m for trains with 7 ms or more from pulse to pulse, and 8.2 to 14.2 m for the rest](lengths.png)
 

@@ -13,3 +13,8 @@ also shows a pass omission where the direction-only check fails.
 Generic shrinkage and shared exposure remain explanations. The next
 test needs a fixed weight, displaced and unmarked controls and independent
 pairs with verified arrivals. See [the earlier pressure comparison](paired-pass-pressure.md).
+
+[The follow-up on these same pairs](../failed/buzz-weight-controls.md)
+recovered the improvement over repetition. No weight that helped
+also beat reducing the predicted step every time. Test a new
+rule on independent close pairs with verified arrivals.

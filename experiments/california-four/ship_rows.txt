@@ -1,0 +1,52 @@
+0 MADE UP, 30 s with 1,500 sounds by lot, strength and step:
+  an engine every 16.9 ms, its beat wanders by 0 of 100: 16.7, 16.90 ms
+  an engine every 16.9 ms, its beat wanders by 1 of 100: 16.2, 16.90 ms
+  an engine every 13.7 ms, its beat wanders by 1 of 100: 19.0, 13.60 ms
+  an engine every 30.0 ms, its beat wanders by 1 of 100: 9.7, 29.85 ms
+  nothing but lot: 2.8
+  a whale, every click with a second pulse and two echoes: 2.9
+1 HALF-MINUTES with a line, without the two ticking recordings: 3681; a row from strength 4.41 on: 1152 = 31 of 100, by lot 1; in 64 of 95 recordings
+  3696 half-minutes have a line. 15 of them have under 30 sounds in 30 s, so they could not be asked and count as without a row; 0 have a line of version 3, 10 a confirmed one of the mended version
+  the step is 10 or 20 ms (within .1) in 208 of the 1152 with a row = 18 of 100, by the 50 ticks a second of a recorder; in p_socal29_a2_20081025_025730: 46 of 77
+2 LINES in half-minutes with a row: on the row, and half a step aside
+  version 3, confirmed: 953 lines, 175 with a row, on it 61, aside 23; more on it than aside 38 = 4 of 100 of all
+  version 3, not confirmed: 1727 lines, 853 with a row, on it 277, aside 26; more on it than aside 251 = 15 of 100 of all
+  mended, confirmed: 2123 lines, 742 with a row, on it 337, aside 53; more on it than aside 284 = 13 of 100 of all
+  mended, not confirmed: 2143 lines, 1247 with a row, on it 598, aside 69; more on it than aside 529 = 25 of 100 of all
+3 THE FIND STEP, old and mended, drawn by weeks as in the plan
+  as counted: half-minutes 874 and 1304, more +58.0 (+17.9 to +134.1) of 100; lines confirmed 953 of 2680 and 2123 of 4266 = 49.8 (41.2 to 58.3); as reliable +49.2 (+14.5 to +100.9)
+  without lines on a row: half-minutes 819 and 1215, more +56.3 (+15.5 to +133.5) of 100; lines confirmed 892 of 2342 and 1786 of 3331 = 53.6 (45.3 to 61.1); as reliable +48.4 (+13.0 to +103.3)
+  without every half-minute with a row: half-minutes 715 and 975, more +35.7 (+1.5 to +89.7) of 100; lines confirmed 778 of 1652 and 1381 of 2277 = 60.6 (53.3 to 66.3); as reliable +36.4 (+1.5 to +89.7)
+  the same without those that could not be asked, too: half-minutes 715 and 965, more +34.4 (+0.5 to +87.8) of 100; lines confirmed 778 of 1652 and 1368 of 2258 = 60.6 (53.3 to 66.3); as reliable +35.0 (+0.4 to +87.7)
+4 RECORDINGS with the most confirmed lines of the mended version on a row
+  p_socal29_a2_20081102_000002: 238 confirmed, 238 with a row, on it 156, aside 1; step in the middle 12.8 ms
+  p_socal29_a2_20081025_025730: 52 confirmed, 50 with a row, on it 26, aside 1; step in the middle 10.0 ms
+  p_socal27_a2_20080811_123116: 33 confirmed, 33 with a row, on it 25, aside 0; step in the middle 36.8 ms
+  p_socal02_c_20060106_143211: 101 confirmed, 60 with a row, on it 18, aside 19; step in the middle 8.7 ms
+  p_socal31_n_20090227_224509: 74 confirmed, 72 with a row, on it 18, aside 0; step in the middle 24.6 ms
+  p_socal31_e_20090121_100116: 112 confirmed, 42 with a row, on it 17, aside 7; step in the middle 9.5 ms
+  p_socal27_a2_20080823_000618: 25 confirmed, 25 with a row, on it 11, aside 0; step in the middle 16.9 ms
+  p_socal29_a2_20081106_133118: 40 confirmed, 26 with a row, on it 11, aside 7; step in the middle 10.6 ms
+  p_socal25_a2_20080525_221345: 61 confirmed, 18 with a row, on it 6, aside 0; step in the middle 22.6 ms
+  p_socal27_a2_20080916_204508: 7 confirmed, 7 with a row, on it 6, aside 0; step in the middle 8.2 ms
+5 THE STEP OF TAKING OUT, confirmed lines of both versions, one piece of each recording
+  as counted, without the two ticking ones: 0 out
+    80 recordings with three lines or more, one piece of each
+     gone at a confirmed line, 18 dB or more        of   7711: old 31.4 (20.6 to 42.4), new 43.4 (28.8 to 57.6), difference +12.0 (+4.7 to +20.3)
+     lost at no line, 18 dB or more                 of  53865: old 0.7 (0.3 to 1.2), new 0.7 (0.4 to 1.1), difference +0.0 (-0.2 to +0.4)
+     more gone at a confirmed line, less what is more gone 40 ms later: +12.0 (+4.7 to +20.2)
+  without recordings with three confirmed lines or more on a row and at most half as many aside: 16 out
+    64 recordings with three lines or more, one piece of each
+     gone at a confirmed line, 18 dB or more        of   5033: old 35.3 (18.6 to 49.5), new 45.3 (25.1 to 61.9), difference +10.0 (+3.3 to +16.8)
+     lost at no line, 18 dB or more                 of  46405: old 0.7 (0.2 to 1.3), new 0.7 (0.3 to 1.1), difference -0.0 (-0.3 to +0.3)
+     more gone at a confirmed line, less what is more gone 40 ms later: +10.3 (+3.4 to +17.1)
+  without recordings in which more than half of the confirmed lines have a row in their half-minute: 15 out
+    66 recordings with three lines or more, one piece of each
+     gone at a confirmed line, 18 dB or more        of   5003: old 31.0 (20.4 to 42.7), new 47.2 (31.6 to 61.4), difference +16.2 (+6.4 to +27.2)
+     lost at no line, 18 dB or more                 of  45084: old 0.7 (0.2 to 1.3), new 0.7 (0.3 to 1.2), difference +0.1 (-0.3 to +0.5)
+     more gone at a confirmed line, less what is more gone 40 ms later: +16.3 (+6.5 to +27.4)
+  without every recording with even one confirmed line on a row, by chance or not: 33 out
+    48 recordings with three lines or more, one piece of each
+     gone at a confirmed line, 18 dB or more        of   2051: old 29.1 (12.2 to 46.2), new 29.3 (10.4 to 49.8), difference +0.2 (-3.8 to +4.3)
+     lost at no line, 18 dB or more                 of  32443: old 0.6 (0.1 to 1.3), new 0.5 (0.1 to 1.0), difference -0.2 (-0.4 to +0.0)
+     more gone at a confirmed line, less what is more gone 40 ms later: +0.6 (-3.3 to +4.5)

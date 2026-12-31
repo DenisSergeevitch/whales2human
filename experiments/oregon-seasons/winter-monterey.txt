@@ -1,0 +1,32 @@
+files without a ping that do not have the fault, they stay as they are: [('2016-08-07', '04:00:00')]
+winter 2017 and summers 2016 and 2017: percent of the trains found at 50, 54, 58, 62 dB [21, 42, 67, 94] and [31, 44, 71, 79]. The shares of summers 2016 and 2017 are taken times 0.94
+winter 2022 and summers 2021 and 2022: percent of the trains found at 50, 54, 58, 62 dB [29, 50, 65, 83] and [27, 40, 65, 77]. The shares of summers 2021 and 2022 are taken times 1.00
+winter 2023 and summers 2022 and 2023: percent of the trains found at 50, 54, 58, 62 dB [27, 33, 52, 71] and [23, 35, 60, 81]. The shares of summers 2022 and 2023 are taken times 0.86
+the days with an answer for Monterey, the faulty files mended: days, percent of the files off Oregon, percent of the days off Monterey
+                                          days  oregon  monterey
+summers 2016 and 2017                       80    16.9      36.2
+summers 2016 and 2017, after the winter     30    45.0      13.3
+summers 2016 and 2017, before the winter    50     0.0      50.0
+summers 2021 and 2022                       57    31.9      35.1
+summers 2021 and 2022, after the winter     33    52.5      39.4
+summers 2021 and 2022, before the winter    24     3.5      29.2
+summers 2022 and 2023                       66    18.7      27.3
+summers 2022 and 2023, after the winter     33    22.2      33.3
+summers 2022 and 2023, before the winter    33    15.2      21.2
+winter 2017                                 70    13.6      50.0
+winter 2022                                 53    30.2      35.8
+winter 2023                                 73    29.2      47.9
+those of them with 23 recorded hours or more there, the faulty files mended: days, percent of the files off Oregon, percent of the days off Monterey
+                                          days  oregon  monterey
+summers 2016 and 2017                       76    17.8      36.8
+summers 2016 and 2017, after the winter     30    45.0      13.3
+summers 2016 and 2017, before the winter    46     0.0      52.2
+summers 2021 and 2022                       54    31.8      37.0
+summers 2021 and 2022, after the winter     31    52.7      41.9
+summers 2021 and 2022, before the winter    23     3.6      30.4
+summers 2022 and 2023                       64    19.3      26.6
+summers 2022 and 2023, after the winter     31    23.7      32.3
+summers 2022 and 2023, before the winter    33    15.2      21.2
+winter 2017                                 68    14.0      48.5
+winter 2022                                 52    28.8      36.5
+winter 2023                                 72    29.6      47.2

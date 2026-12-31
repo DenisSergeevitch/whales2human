@@ -63,6 +63,10 @@ The program had put backed lines first among lines of one score and could stop i
 
 *How to read it: the first two rows count every line, less those left in shaken sound for the last column. One whale can get several lines at once, so the rows with half-minutes say better how much more is heard.* The rules of the plan hold in every row, so no verdict changes. But "twice the lines" said too much. The mended version has the same fault: 1,909 of its 8,999 lines stand in the same six flagged recordings.
 
+## Atlantic cutoff calibrated on other dates
+
+[The T-4607 reanalysis](../experiments/recheck-atlantic-finder-cutoff/README.md) screened propeller recordings and set each v4 cutoff using other UTC date groups. V4 matched 333 of 736 reference whale-minutes and v3 matched 236 (gain +13.18 points, 95% date interval +6.19 to +22.24). Four-microphone backing among issued lines that could be judged changed by +0.21 points (−4.02 to +4.37), leaving a loss beyond the planned three-point margin possible. The joint verdict remains inconclusive on these reused recordings. [#5251](https://github.com/DenisSergeevitch/whales2human/pull/5251)
+
 ## Better and worse, both
 
 **Better.** Faint whales (middle under 21 dB): 131 of 339 minutes instead of 51. Faint strange clicks that we laid into the places of echoes are lost in 16 of 100 cases instead of 24, at the islands in 16 instead of 30. The Gulf of Maine, where no echo tool of ours had been and which had no vote: 47 of 78 minutes instead of 29.
@@ -138,4 +142,4 @@ Plan, programs, weights and lists were public at 18:14:03 UTC on 28 December ([v
 
 - **The judge** stands on @abarsegov's [four-microphone tracks](../experiments/adeon) and on @lemonleks' [tables and shapes of the recorders](../tools/whale-minutes.md) (T-2986). It is the one of [T-4255](one-against-four.md).
 - **The sound:** ADEON and AEON, University of New Hampshire and partners, and the Pacific Islands recorders of NOAA, from NOAA's archive. Weather: ERA5 ([Hersbach and colleagues 2020](https://doi.org/10.1002/qj.3803)).
-- **Next:** version 3, version 4 and the mended one side by side at a place where none of them has been, with a plan before the sound is opened.
+- **Next:** version 3, version 4 and the mended one side by side at a place where none of them has been, with a plan before the sound is opened. **Done on 29 December off California** ([T-5021](california-test.md)): taking out passes, finding misses one of its four marks, the steepness of the waves does not pass.
