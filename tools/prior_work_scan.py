@@ -1,6 +1,7 @@
 """Strictly read-only prior-work and Python-clone finder for whales2human.
 
-Python 3.9+ standard library only; never writes to disk or executes external programs.
+Python 3.9+ standard library only; never writes to disk. The only other program it starts is `git ls-files`,
+to say which files a partial checkout keeps from the search.
 
 Usage:
     python3 -I tools/prior_work_scan.py --query theories/current/dive-intention.md --top 8
@@ -12,7 +13,9 @@ from __future__ import annotations
 
 import argparse
 import math
+import os
 import re
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -41,6 +44,27 @@ def iter_corpus_files(root: Path) -> list[Path]:
                 continue
             files.append(p)
     return files
+
+
+def absent(folder: Path, wanted) -> int:
+    """How many files git lists below a folder that are not there, as in a partial checkout. 0 also if git cannot tell."""
+    try:
+        done = subprocess.run(["git", "-c", "core.fsmonitor=false", "-C", str(folder), "ls-files", "-z"], capture_output=True, check=False, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return 0
+    names = {os.fsdecode(n) for n in done.stdout.split(b"\0") if n} if done.returncode == 0 else set()
+    return sum(1 for n in names if wanted(n) and not os.path.lexists(folder / n))
+
+
+def not_here(counts: dict[str, int]) -> list[str]:
+    """One line for the reader if files are missing, otherwise none."""
+    some = " and ".join(f"{n} {what}" for what, n in counts.items() if n)
+    return [f"NOT searched: {some}. Git lists them, but they are not in this checkout. See git sparse-checkout list."] if some else []
+
+
+def is_page(name: str) -> bool:
+    folder, _, file = name.rpartition("/")
+    return folder in CORPUS_DIRS and file.endswith(".md") and file.lower() != "readme.md"
 
 
 def extract_title(text: str, fallback: str) -> str:
@@ -220,6 +244,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.query:
         did_work = True
         hits, mode, ties = query_prior_work(args.root, args.query, top_k=args.top)
+        print("".join(f"{x}\n" for x in not_here({"pages": absent(args.root, is_page)})), end="")
         print(f"Top {len(hits)} closest prior studies ({mode}):")
         for h in hits:
             print(f"  {h['score']:.4f} (3g={h['shingle3']:.4f}, tok={h['token_score']:.4f})  {h['path']}  |  {h['title']}")
@@ -235,6 +260,8 @@ def main(argv: list[str] | None = None) -> int:
             else _resolve_path(args.against, args.root, require_file=False)
         )
         hits = stdlib_clone_scan(clones_path, against_path, threshold=args.threshold)
+        if against_path.is_dir():
+            print("".join(f"{x}\n" for x in not_here({"programs": absent(against_path, lambda n: n.endswith(".py"))})), end="")
         print(f"5-line shingle matches >= {args.threshold} ({len(hits)} shown):")
         for h in hits:
             print(f"  {h['line5_jaccard']:.4f}  {h['file']}")

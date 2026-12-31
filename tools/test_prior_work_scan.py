@@ -105,6 +105,36 @@ class PriorWorkScanTests(unittest.TestCase):
             named = pws.stdlib_clone_scan(root / "experiments/a.py", root / "experiments/link.py", threshold=0.2)
             self.assertEqual(len(named), 1)         # a link that the user names is meant
 
+    def test_a_partial_checkout_is_named(self):
+        def git(*args):
+            subprocess.run(["git", "-C", str(root), "-c", "user.name=x", "-c", "user.email=x", "-c", "commit.gpgsign=false", *args], check=True, capture_output=True)
+
+        def ask(*args):
+            return subprocess.run([sys.executable, "-I", str(TOOL), "--root", str(root), *args], capture_output=True, text=True, check=True).stdout
+        with tempfile.TemporaryDirectory() as td:
+            root = self._make_repo(Path(td))
+            (root / "experiments/deep").mkdir()
+            (root / "experiments/deep/c.py").write_text("x = 1\n", encoding="utf-8")
+            query, clones = ("--query", "dive intentions of a listening whale"), ("--clones", str(root / "experiments/a.py"))
+            before = ask(*query), ask(*clones)                       # no git here: as it was
+            git("init", "-q")
+            git("add", ".")
+            git("commit", "-q", "-m", "all")
+            self.assertEqual((ask(*query), ask(*clones)), before)    # nothing is missing: as it was
+            self.assertNotIn("NOT searched", "".join(before))
+            git("config", "core.sparseCheckout", "true")
+            (root / ".git/info").mkdir(exist_ok=True)
+            (root / ".git/info/sparse-checkout").write_text("/*\n!/theories/failed/\n!/experiments/deep/\n", encoding="utf-8")
+            git("read-tree", "-mu", "HEAD")
+            self.assertFalse((root / "theories/failed/tempo-mismatch.md").exists())
+            line = "NOT searched: {}. Git lists them, but they are not in this checkout. See git sparse-checkout list.\n"
+            self.assertTrue(ask(*query).startswith(line.format("2 pages")))
+            self.assertTrue(ask(*clones).startswith(line.format("1 programs")))
+            (root / "experiments/b.py").unlink()                     # removed by hand counts too
+            self.assertTrue(ask(*clones).startswith(line.format("2 programs")))
+            with mock.patch.object(pws.subprocess, "run", side_effect=FileNotFoundError):
+                self.assertEqual(pws.absent(root, pws.is_page), 0)
+
     def test_cli_query_relative_path_out_of_tree(self):
         with tempfile.TemporaryDirectory() as td_repo, tempfile.TemporaryDirectory() as td_other:
             root = self._make_repo(Path(td_repo))

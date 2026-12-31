@@ -54,12 +54,12 @@ To see what a fault does to your numbers, try invented rows, for example one dat
 
 **The search for a parent found a lead for 3 of the 40 programs,** and a table for 37. Nobody recorded what these programs were started from, so this does not say how many parents it overlooked. Name the parent if you know it.
 
-The five fixtures of the plan came out as written there, together with others in [22 tests](test_borrowed_faults.py). On the faulty variants of [T-4989](answer-faults.md#the-trial) both planted faults are asked, the two spellings of a day at a borrowed line.
+The five fixtures of the plan came out as written there, together with others in [23 tests](test_borrowed_faults.py). On the faulty variants of [T-4989](answer-faults.md#the-trial) both planted faults are asked, the two spellings of a day at a borrowed line.
 
 ## What it cannot see
 
 - **A fault that nobody has listed,** and tables that are not on inputs.sha256.
-- **A module outside the repository** that you did not allow. The search for a parent looks through `experiments/`, or where `--against` points.
+- **A module outside the repository** that you did not allow. The search for a parent looks through `experiments/`, or where `--against` points, and says how many programs a partial checkout lacks there.
 - **A column reached by its number,** or under a name that is put together or comes from a file.
 - **Whether an answer is true.** It never says that a program is right.
 - **Whether it helps.** No agent has worked with it. The trial of T-4989 compared the full list with none.

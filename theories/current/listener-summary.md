@@ -87,6 +87,8 @@
 
 **Buzz depth, 26 December 2026.** In the [within-hunt audit of T-2061](../../experiments/buzz-hunt-control/README.md), the three directions selected for apparent approaches kept +3.86 to +6.99 m at the same depth order. Matching hunt phase reduced all three. They share two recipients on two reused dates. The next test needs measured arrivals and the recipient's pursuit history.
 
+[Slowing an approach](partner-buzz-braking.md) gave 22.018 m error with and without the partner’s buzz mark. Only three of seven reused Norwegian date groups supported the one-minute comparison. Seek measured buzz arrivals during approaches already under way.
+
 [Distance to the fixed buzz depth](../../experiments/buzz-distance/README.md) gives a narrower result on these cases. Two directions retained over half the advantage against shifted buzzes. For 253c → a, one swim 12.06 m past the target brought the margin below half by 0.094 m.
 
 ## What does recur: companions hunt at the same times

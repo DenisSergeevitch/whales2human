@@ -1,6 +1,7 @@
 """Studies for prior_work_scan.py --plans and --prs: pages, plans and open pull requests, each study once.
 
 Python 3.9+ standard library only. Reads local files, writes nothing, opens no connection, runs nothing it reads.
+Asks git which plans and pages are missing from a partial checkout, and says so.
 Three lists: the pages as prior_work_scan.py ranks them without these options, studies that have only plans,
 and open pull requests whose study is in neither list above them. The scores are those of prior_work_scan.py.
 The text of a plan that belongs to a page is not scored: such a plan is only named under its page.
@@ -35,9 +36,7 @@ def is_plan(path: str) -> bool:
     return path.startswith("experiments/") and PLAN.fullmatch(posixpath.basename(path)) is not None
 
 
-def is_page(path: str) -> bool:
-    folder, name = posixpath.split(path)
-    return folder in pws.CORPUS_DIRS and name.endswith(".md") and name.lower() != "readme.md"
+is_page = pws.is_page
 
 
 def links(path: str, text: str) -> list[str]:
@@ -220,6 +219,7 @@ def report(root: Path, query_arg: str, top: int, plans: bool, prs: Path | None, 
         out.append(f"Text NOT searched: {under} plans that belong to a page. They are only named under it.")
     else:
         out.append("Plans: not searched (--plans).")
+    out += pws.not_here({"plans": pws.absent(root, is_plan) if plans else 0, "pages": pws.absent(root, is_page)})
     if prs is None:
         out.append("Open pull requests: NOT searched, no snapshot given (--prs FILE, made by tools/pr_snapshot.py).")
     elif snapshot is None:
