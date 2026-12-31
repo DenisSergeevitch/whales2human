@@ -8,6 +8,8 @@
 
 [T-2736 · Within-caller repertoire shift did not dominate](named-repertoire-shift.md) · [#5256](https://github.com/DenisSergeevitch/whales2human/pull/5256). Across eight unit-year pairs the within-caller component was .1052 versus .1660 for shares and coverage.
 
+[T-2405 · The last companion dive did not improve the maximum-depth forecast](companion-dive-maximum.md) · @SeiOkami · [#5260](https://github.com/DenisSergeevitch/whales2human/pull/5260)
+
 [W03 · The fourth-click delay missed the fifth](w03-delay.md) · [#4991](https://github.com/DenisSergeevitch/whales2human/pull/4991)
 
 [T-1171 · Norway pace gain changes sign under date removal](norway-centering.md)
@@ -1064,6 +1066,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-478 follow-up · Scheduled sonar stop](sonar-offset.md) | Ten dates. First and repeat paired changes −10.63 [−53.40, +32.01] and −24.17 [−67.76, +21.07] marked s/min versus the interior and no-sonar controls. | The rebound was unsupported. Seek measured cue arrivals and independent evidence on acoustic masking and dive phase. |
 | [Positive control · Our listener design detects a known response](positive-control.md) | The frozen onset test scored only 1 of 31 exposures. The exploratory past-only rate follow-up scored 14 of 31 on six tags and met its effect and precision checks, but its required 20 periods were structurally unreachable (at most 15 of 31), so sensitivity remains inconclusive. | Report scorable cues and structural coverage ceilings beside every null. Freeze an adequately covered design before testing codas. |
 | [T-89 follow-up · Early fluking](sonar-fluke-onset.md) | Active versus silent onset was −0.217 strokes/minute across six encounter groups, versus −0.270 before onset. The registered reduction was unsupported. | Use counterbalanced passes with timed arrivals and movement measurements. |
+| [T-89 follow-up · Deep search in a buzz-free sonar window](positive-control.md#a-buzz-free-window-with-marked-deep-search) | One of two buzz-free active windows contained sustained marked RC in both halves at depth. The sole buzz-free matched baseline window did not meet that criterion. | Use continuous tag audio and received exposure timing to measure interrupted search separately from unmarked buzzes. |
 | [F04 · Coda type and dive state replicate](dive-state.md) | The six later dates missed the prespecified significance threshold. | Keep the failed test visible and seek independent encounters. |
 | [T-80 · Fast opening as a recipient next-start forecast](recipient-latency.md) | Retrospective original: 44/128 sign arrangements, rotation p = 0.4388, 80/127 misses. Filtered disputed-wearer sensitivity: 43/128, p = 0.4418, 77/126 misses. | Preserve both replays and seek independent synchronized encounters with a real-time frozen forecast. |
 | [T02 · More clicks, longer wait](wait-count.md) | Error rose on 10 of 13 dates. At 600 ms all 11 slopes pointed to a shorter wait. | Test on new localized pairs, with multiple counts per date. |
