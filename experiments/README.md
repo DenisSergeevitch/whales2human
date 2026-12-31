@@ -52169,6 +52169,8 @@ python3 merge_slices.py . part-* && python3 second.py score
 
 ## Killer whales and sperm whales off Monterey
 
+The [T-2734 gap recovery follow-up](../theories/current/monterey-gap-recovery.md) uses these minute tables without importing the model or reading sound. See its [frozen plan](recheck-monterey-gap-recovery/plan.md) and replay with `python -I -B experiments/recheck-monterey-gap-recovery/score.py` and `python -I -B experiments/recheck-monterey-gap-recovery/check.py` from the root.
+
 [Plan](killer-whales-monterey/plan.md), public before the test · [score](killer-whales-monterey/score.txt) of 26 December 2026 · [second program](killer-whales-monterey/second/score.txt) · [encounters](killer-whales-monterey/encounters.csv) · [readers of the pictures](killer-whales-monterey/pictures) · [result](../theories/failed/killer-whales-monterey.md). Python 3.13, numpy 2.5.5, scipy 1.18.1, torch 2.10.0, openvino 2026.5.1. [Checksums](killer-whales-monterey/inputs.sha256) of the click table and the detector.
 
 **Made-up worlds**, from the public table of sperm whale clicks ([S470O](../SOURCES.md#s470o-monterey-catalogue)):
