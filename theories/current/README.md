@@ -83,6 +83,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4161 · Permutation-referenced lag-1 opening interval (ICI1) persistence across four ocean catalogues](cross-ocean-seq-ici1-lag1-perm.md) · @kviz781 · [#4161](https://github.com/DenisSergeevitch/whales2human/pull/4161). Exploratory cross-ocean lag-1 persistence (`S02` `0.3416`, `S782M` `0.5250`, `S01` `0.5768`, `S03` `0.2181`, all `p < 0.01`). Next: Test lag-1 opening-interval persistence within fixed coda types and across distinct callers on new deployments.
 
+[T-4161 · Pacific opening-gap order follow-up](../../experiments/recheck-pacific-opening-gap-order/README.md) · @SeiOkami · [#5271](https://github.com/DenisSergeevitch/whales2human/pull/5271). Inconclusive coverage with exact-type control, four blocks and one adequately covered clan.
+
 [T-4141 · Within-whale post-buzz pause duration vs. next RC opening interval in S299R](s299r-buzz-pause-vs-next-rc-ici-first.md) · @kviz781 · [#4141](https://github.com/DenisSergeevitch/whales2human/pull/4141). Exploratory descriptive pattern on reused `S299R` (`P1 = 0.3262`, `p = 0.0038`, `G1`–`G4` all `tag-level p < 0.01 (date-grouped p = 0.0156)`). Next: Test post-buzz recovery pause vs. resumption pace on independent DTAG deployments with prey-capture acceleration markers.
 
 [T-3751 · Surface codas and deep search](surface-to-search.md) All 29 projections fell on one dive without receiver annotations. Check arrival and earlier search on new pairs.
