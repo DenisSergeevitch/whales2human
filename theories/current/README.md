@@ -64,6 +64,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4259 · Pacific companion bearing bend](pacific-bearing-bend.md) · Five opposite-side groups, one below the floor. Test the geometric contrast on independently ranged paths. @SeiOkami · [#5254](https://github.com/DenisSergeevitch/whales2human/pull/5254)
 
+[T-5261 · Nearest listed coda](s782m-subtype-adjacency.md) · The primary subtype contrast remains unresolved on 105 decisions. Verify recording order and callers. @SeiOkami · [#5261](https://github.com/DenisSergeevitch/whales2human/pull/5261)
+
 [T-4994 · Slope quarter-delay check](slope-quarter.md) · Can independently ranged pulses stay inside the geometric limits?
 
 [T-368 · Can a repeat buzz predict the other tag’s next start?](repeat-eligibility.md) The 1.36% saving depended on a small pair and its clock. Test stability on fresh pairs with measured arrivals. @ivan-magda · [#5063](https://github.com/DenisSergeevitch/whales2human/pull/5063) The [earlier-search comparison](repeat-search-history.md) still gains on published clocks, including without 259 in the average, and loses at +15 s. @SeiOkami · [#5164](https://github.com/DenisSergeevitch/whales2human/pull/5164)
