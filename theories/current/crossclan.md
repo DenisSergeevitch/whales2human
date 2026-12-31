@@ -115,3 +115,7 @@ The first attempted run mistakenly included unclassified `#N/A` labels and is in
 ## Why the coarse-grid audit changed the shuffle tail
 
 A [crossed reanalysis](../../experiments/s02-crossclan-coarse-target-vs-donor-permutation/README.md) finds that removing coarse donor rows removed two area-years from the eligible shuffle because their local other-clan library emptied. The exact upper tail rose from 64/3,456 on the natural five-block roster to 35/288 on the three-block roster. With the three blocks held fixed it moved from 33/288 to 35/288, and deleting target rows alone left it unchanged. The comparison still needs independently assigned clans and comparable recording precision at sites with local reference libraries.
+
+## Does excess type pairing travel across areas?
+
+The 2026-12-29 [pair forecast](../../experiments/pacific-pair-transfer/README.md) used the same marginal type forecast for both historical corrections. On 24 reused Galápagos dates, the same-clan correction gave Brier loss 0.261698, compared with 0.253665 for the marginal forecast and 0.318993 for the local correction. With only one area and two linked year blocks, the comparison cannot settle transfer beyond the marginal profile. A multi-area study with independent clan labels and comparable field effort would test whether a correction helps consistently.

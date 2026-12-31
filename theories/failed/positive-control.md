@@ -6,7 +6,7 @@ The lesson we can support is about attrition. Prior-state eligibility and local 
 
 ## The test
 
-[Isojunno et al. (2016)](../../SOURCES.md#s23-norway-sonar-states) tagged 12 sperm whales off Norway. They exposed them to 1–2 kHz and 6–7 kHz sonar and to killer-whale sound playbacks. As controls they used a ship approach without sonar and a noise playback. Their models showed that whales buzz (feed) less during sonar and killer-whale sounds. The per-minute series is public, CC0.
+[Isojunno et al. (2016)](../../SOURCES.md#s23-norway-sonar-states) tagged 12 sperm whales off Norway. Four of them met 1–2 kHz and 6–7 kHz sonar in experiments, five met playbacks of killer-whale sounds, three both. As controls they used a ship approach without sonar and a noise playback. Their models showed less time foraging with 1–2 kHz sonar and killer-whale sounds, and clearly less buzzing with the sonar only. The per-minute series is public, CC0.
 
 The [plan](../../experiments/positive-control-plan.md) was frozen before any outcome was computed. Its design mirrors our listener tests:
 
@@ -52,6 +52,8 @@ These checks were added after the planned result. They are not a test.
 [T-891](../current/injected-response.md) takes the synthetic route: it injects responses of known size into the development records and reruns three listener designs' rules, keeping every cue.
 
 [T-1417](continuous-pos-control.md) tests a non-eligibility-gated 1-step autoregressive and depth-kinematic model across three disjoint collections (S23, S148M 2016–2017, S160W): coverage reaches **98/99 active runs (97/97 observable starts)** and quiet-period placebo bias is removed (FPR **0/1000** pooled), yet flat-pass detection misses the frozen gate (`O/E 0.9316`, −6.8% vs `1.00`, ~12.0% propagated buzz deletion; boot95 `0.8155–1.0229`, `ΔLL −0.00195`) against `N = 28` propagated `MDE80` of **25.3% buzz deletion (`O/E 0.831`, −16.9%)** on shorter 51.25-min/cluster power windows (vs 122.21 min/cluster in real exposures). **No positive control has passed yet**; dose dilution is a post hoc hypothesis, and these three datasets cannot be fresh evidence for a dose-gated test.
+
+[T-5074](../../experiments/papers-again/README.md#a-known-reaction-to-try-a-test-on) read the paper again. Twenty of the 31 starts above belong to two kinds of sound for which it found no reduction in foraging: 16 of an unknown sonar in 2005 and four of 6–7 kHz sonar. These are not the 20 without a buzz before. The other eleven, six of 1–2 kHz sonar and five of killer whale sounds, belong to the two kinds after which the whales spent more time active without foraging.
 
 [T-2672](killer-whale-visits.md) looked for a natural control: sperm whale clicks at a recorder off Alaska after real killer whale calls. No clear silence was seen, and the test could not decide. It gives no known reaction to calibrate a listener test.
 
