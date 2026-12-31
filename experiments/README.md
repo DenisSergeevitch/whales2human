@@ -11,6 +11,8 @@
 
 [T-5205 · Do hunting sperm whales off western Canada follow or forecast a companion's click pace?](../theories/failed/pacific-pace-follow.md) · [#5205](https://github.com/DenisSergeevitch/whales2human/pull/5205) · [Plan](pacific-pace-follow/plan.md) (`e9d8c8f0f6`) · [Replay](pacific-pace-follow/README.md) · [Score](pacific-pace-follow/score.txt) · [Check](pacific-pace-follow/check.txt) · [Review checks](pacific-pace-follow/review_checks.txt). Run `python3 -I experiments/pacific-pace-follow/check.py` and `python3 -I experiments/pacific-pace-follow/review_checks.py` offline with standard library only (`CHECK_PASS`, `102` scalar metrics matched to `8.904e-13`, `VERDICT: NOT_SUPPORTED`, `2,089` 10 s rows / `2,826` 60 s rows across `31` pinned `S-ONC-BOX` click tables; pre-cutoff simultaneous-pair features against retrospective hour-mate/shift controls, `T4` stored-error JK `SE 0.174%` vs refit-CV JK `SE 0.264%`).
 
+[T-680 · Area-only form prediction on shared earlier years](recheck-pacific-clan-blind-local-history/README.md) · [#5174](https://github.com/DenisSergeevitch/whales2human/pull/5174) · [Plan](recheck-pacific-clan-blind-local-history/plan.md). The pinned S02 replay expects +1.926029 nats/coda for area-only loss minus oracle loss on 54 dates. [Independent check](recheck-pacific-clan-blind-local-history/check.py).
+
 [T-4994 · Slope quarter-delay bound](../theories/current/slope-quarter.md) · [Plan](slope-quarter/plan.md). Run `python3 -I experiments/slope-quarter/check.py` with standard Python 3.8 or newer.
 
 [T-5122 · PM05 file boundaries](../theories/failed/pm05-joins.md#replay) · [Plan](pm05-joins/plan.md). Archive replay and independent recount, 12,126 gaps over one second.
@@ -190,6 +192,8 @@ python3 -I experiments/savannah-beginnings/recount.py
 [T-4503 · Pacific local composition and directional order](pacific-local-order/README.md) · [#4503](https://github.com/DenisSergeevitch/whales2human/pull/4503) · [Frozen plan](pacific-local-order/plan.md) · [Results](pacific-local-order/result.json) · [Independent check](pacific-local-order/check.json) · [Conditional clock guard](pacific-local-order/guard.json). A: 7,401 steps/58 dates, 10.304 pp session excess falls to 2.172 pp with 30s mixture; B: 5,409 cases/51 dates/7 held years, symmetric loss 2.985962 vs directed 2.995335; conditional clock guard 3,874 cases, 0/7 years favor direction. Both frozen gates fail; no biological or discovery claim.
 
 [T-4465 follow-up · Matched interval pairing](pacific-opening-share-pairing/README.md) · [#4650](https://github.com/DenisSergeevitch/whales2human/pull/4650) · [Plan](pacific-opening-share-pairing/plan.md) · [Scores by date](pacific-opening-share-pairing/result.json) · [Independent check](pacific-opening-share-pairing/check.py). Observed −0.0991 vs locally recombined −0.2617 on 4,681 previously used S02 five-click codas, 123 strata and 74 dates. Replay against the pinned S02 v2 CSV.
+
+[T-4503 · Pacific repeats with within-window type drift](pacific-repeat-type-drift/README.md) · [Plan](pacific-repeat-type-drift/plan.md) · [Exact results](pacific-repeat-type-drift/result.json) · [Independent checker](pacific-repeat-type-drift/check.py). Only 18 of 510 windows on eight reused dates could vary the repeat count after conditioning on when each type appeared. Coverage fell below the frozen rule.
 
 [T-4511 · Count-controlled shape transport and role specificity](shape-affinity-transfer/README.md) · [#4511](https://github.com/DenisSergeevitch/whales2human/pull/4511) · [Frozen plan](shape-affinity-transfer/plan.md) · [Aggregate results](shape-affinity-transfer/result.json) · [Independent replay](shape-affinity-transfer/check.py). A: 3,868 Pacific cases, +0.03446 nats within count; 276 Dominica cross-role cases, +0.01114 over local baseline, 5/9 days improve vs transferred count. B: +0.01698 vs own-role factor, +0.00869 vs count baseline; only 1/199 shape decoys worse. Both frozen gates failed.
 
@@ -1908,6 +1912,8 @@ python3 -ISB experiments/two-parallaxes/run.py
 [T-3967 · Five-minute returns](s23-preceding-state-return/README.md) · [Plan](s23-preceding-state-return/plan.md). Rebuild 1,036 eligible transitions from the pinned S23 CSV and check the two forecasts independently.
 
 [T-3967 follow-up · State destinations during sonar](s23-transition-destinations/README.md) · [Plan](s23-transition-destinations/plan.md). Replay the score and independent window check with the same pinned S23 CSV. The destination surprise was +1.003 bits across two supported campaigns.
+
+[T-3967 follow-up · Unusual state changes per sonar minute](recheck-s23-destination-opportunities/README.md) · [Plan](recheck-s23-destination-opportunities/plan.md). Replay both implementations on the pinned S23 CSV. Including unchanged minutes, the contrast was +0.119604 bits/minute overall and −0.026269 in 2009.
 
 [T01 · Paired coda pitch phase](recheck-paired-coda-pitch-phase/README.md) · [Frozen plan](recheck-paired-coda-pitch-phase/plan.md) · [Pinned inputs](recheck-paired-coda-pitch-phase/inputs.sha256). Run the two replays on authorized inputs. Expect seven readable pairs in one group, zero held-group forecasts, and 78.53% planted recovery.
 
@@ -7605,6 +7611,8 @@ See the [T-1869 matched-dive buzz follow-up](../theories/current/orca-buzz-catch
 [T-4389 · Codas that one tag logged after it came off](tag-off/late-codas.md)
 
 [One mark for two whales: which results depend on it?](shared-click/README.md) · [Plan](shared-click/plan.md) · [Every program](shared-click/results.csv)
+
+[T-5019 · Shared coda boundary marks on paired tags](recheck-cross-tag-endpoint-overlap/README.md) · [#5169](https://github.com/DenisSergeevitch/whales2human/pull/5169) · Of 94 shared-mark pairs on five paired dates, zero were within 25 ms of the overlap boundary.
 
 [T-1894 · An even step from click to click](scan-step/README.md)
 
