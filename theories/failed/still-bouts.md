@@ -27,3 +27,7 @@ A wearer-labelled coda gives an active comparison. On 15 nonoverlapping same-tag
 This is an exploratory loss on reused data. A [caller label](../current/caller-label-summary.md) may reflect loudness. No independent acoustic source assignment or arrival at a listener was verified. The result cannot establish an absent response. A decisive test needs new synchronized tags with known callers, documented attachment and coverage, and comparable active windows across independent encounters. See the [movement guide](../current/listener-summary.md).
 
 [Plan](../../experiments/still-bouts/plan.md) · [Data, credit and exact commands](../../experiments/still-bouts/README.md) · [Independent computation](../../experiments/still-bouts/verify.py)
+
+## Could a learned correction help?
+
+[On these same six dates](../../experiments/still-median/README.md), [#5242](https://github.com/DenisSergeevitch/whales2human/pull/5242) allowed a shift either way. For 38 other-labelled calls, median corrections learned from other dates reduced error from 2.495 m to 2.321 m using other-labelled examples alone and to 2.287 m pooling both labels. The label failed to beat pooling. The ordering reversed on 23 stricter cases.

@@ -10,6 +10,8 @@
 
 **How much can those 156 disagreements tell us?** [T-3092](../failed/count-roles.md) found that always guessing five got 104 right. When the same two counts traded places between A and B within recording sections, only 18 returns belonged to groups where the lead could change. In a stricter comparison just four did, all on one day. A common local count can favour whichever role usually offers it.
 
+**Which side matches?** [Including agreements](../failed/count-sides.md) and keeping one intervening call gave 42 matches to the following call and 43 to the previous one in 72 exchanges. All 18 focal calls shared by adjacent exchanges had the same count class on either side, so those comparisons could not distinguish direction.
+
 [Keeping each shared call at one count](shared-answers.md) still lets the strict repeat lead vary from 25 to 29 hits. Also hold fixed the answers to the excluded disagreements and the lead can only be 29. The one comparison that changes it depends on treating an excluded answer as free to change later. Keeping every focal call fixed and shifting only the other counts within the same section and previous class gave nine matches on average, exactly the observed nine.
 
 **Which count was available?** On the same dates [T-3378](../failed/count-at-entry.md) hid clicks from B’s first return click onward. The other role’s count class changed on 82 returns, appeared on 142 and disappeared on one. Giving the visible class 10% weight cost 0.0172 bits per return against B’s own recent calls.

@@ -6,10 +6,14 @@
   python3 audit.py read WORK [part of a name] [cut]  for commands that differ: numbers that change sign or cross .01, .05 or .1, and words
 
 Start it in the root of a checkout. WHOLE holds the inputs under the names that the commands use, CUT is the copy that cut.py makes of
-it, WORK is a new folder outside the checkout. The numbers in commands.csv are those of main at 9973cf3e2. On macOS the programs have
-no network, write only to their own folder and cannot read keys. On other systems nothing stops them: use a container. About six hours
-of run time for everything, spread over half of the cores, and 2 GB of disk for the copies of the repository in WORK. The rules for
-commands and blocks are those of the audit of sensor faults (#2032).
+it, WORK is a new folder outside the checkout. The numbers in commands.csv are those of main at 9973cf3e2. About six hours of
+run time for everything, spread over half of the cores, and 2 GB of disk for the copies of the repository in WORK. The rules for commands
+and blocks are those of the audit of sensor faults (#2032).
+
+CAUTION: this runs programs of many authors. On macOS they have no network and write only to their own folder, but they can open every file
+that you can open, except in six folders of your home (.ssh, .aws, .config, .claude, Library/Keychains, Documents), and the keychain can
+give them passwords. On other systems nothing stops them. Run only commands that you trust, on a machine or in a container without
+credentials. For a new audit take tools/rerun.py.
 """
 import csv
 import json
@@ -272,6 +276,17 @@ def run_block(work, roots, names, all_steps, before=None):
             for k, s in enumerate(todo)]
 
 
+MARK, MADE = "made-by.txt", "experiments/off-whale-audit/audit.py of whales2human made this folder. It writes and removes files in it.\n"
+
+
+def ours(work):
+    """Did this audit make the folder? Then MARK says so. A WORK from before 30 December 2026 has no MARK and is refused like any other folder."""
+    try:
+        return (work / MARK).read_text() == MADE
+    except (OSError, ValueError):
+        return False
+
+
 def run(whole, cut, work, part=""):
     direct, reading, programs = readers()
     all_blocks, number = blocks(reading, programs)
@@ -281,7 +296,11 @@ def run(whole, cut, work, part=""):
         for f in sorted(root.rglob("*")):
             found.setdefault(f.name, f)
     wanted = {n for k, n in number.items() if part in k[0]}
-    (work / "runs").mkdir(parents=True, exist_ok=True)
+    if work.is_dir() and any(work.iterdir()) and not ours(work):
+        sys.exit("WORK is not empty and was not made by this audit. Take a new folder.")      # the audit writes and removes files in it
+    work.mkdir(parents=True, exist_ok=True)
+    (work / MARK).write_text(MADE)
+    (work / "runs").mkdir(exist_ok=True)
     if not (work / "repo").exists():
         (work / "repo").mkdir()
         tar = subprocess.run(["git", "archive", "HEAD"], capture_output=True, check=True).stdout
@@ -375,6 +394,8 @@ def results(work, how="cut"):
 
 def table(work):
     """records: only the records end where the tag came off. both: later rows of S01, S19A and S429C are left out too."""
+    if not ours(Path(work)):
+        sys.exit("WORK was not made by this audit. Nothing was written.")                     # it can hold a commands.csv of its own
     both, records, old = results(work), results(work, "inside"), {}
     if (HERE / "commands.csv").exists():
         old = {(r["program"], r["arguments"]): (r["records"], r["both"]) for r in csv.DictReader(open(HERE / "commands.csv"))}

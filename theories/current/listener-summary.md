@@ -80,6 +80,8 @@
 
 **Companion coda and vertical gap, 29 December 2026.** The gap closed by at least 10 m in 41 of 57 deep, separated windows on three reused Dominica dates. Continuing both animals' pre-coda movements also crossed 10 m in every one. Measure each wearer's own movement against its preceding trajectory and verify sound arrival on new synchronized tags. [T-4219 attribution audit](../../experiments/deep-coda-gap-attribution/README.md)
 
+**Thirty seconds before the first click, 31 December 2026.** On those same three dates, [Advance forecasts](../../experiments/pre-coda-closure/README.md) using both previous trajectories classified 41 closures and 16 non-closures at nominal alignment. The average absolute error in the amount was 26.61 m. A different allowed camera offset can produce a false alarm. The windows are selected retrospectively. See [the two clock exceptions](../../experiments/pre-coda-closure/audit.txt) and [#5245](https://github.com/DenisSergeevitch/whales2human/pull/5245).
+
 **Buzz depth, 26 December 2026.** In the [within-hunt audit of T-2061](../../experiments/buzz-hunt-control/README.md), the three directions selected for apparent approaches kept +3.86 to +6.99 m at the same depth order. Matching hunt phase reduced all three. They share two recipients on two reused dates. The next test needs measured arrivals and the recipient's pursuit history.
 
 [Distance to the fixed buzz depth](../../experiments/buzz-distance/README.md) gives a narrower result on these cases. Two directions retained over half the advantage against shifted buzzes. For 253c → a, one swim 12.06 m past the target brought the margin below half by 0.094 m.
