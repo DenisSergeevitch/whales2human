@@ -53,6 +53,7 @@ CURATED_CHECKS = (
     "tools/test_replays.py",
     "tools/test_shared_clicks.py",
     "tools/test_source_wear.py",
+    "tools/test_try_faults.py",
     "tools/test_who_was_asked.py",
     "experiments/test_inputs.py",
     "experiments/test_dive_equal_date.py",

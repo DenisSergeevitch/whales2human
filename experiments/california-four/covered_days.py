@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """How many recordings, days and dates the test covers. Written after the review of 30 December 2026, it changes no result.
 
-    python3 coverage.py test.csv new > coverage.txt
+    python3 covered_days.py test.csv new > coverage.txt
 
 A recorder-day is one recorder on one date. A date is one day of the calendar (UTC, by the start of the recording), at however many places. A recorder-week is one recorder in one week of the calendar.
 """

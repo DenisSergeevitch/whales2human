@@ -97,6 +97,12 @@ A [paired test on new artificial scenes](../../experiments/joint-rescue/noise-bu
 
 On 30 December we followed up on [@abarsegov’s question](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8200640496). The [three-bit count](../../experiments/joint-rescue/strict-bits.md) uses the two original strict panels. Let an oracle pick any deterministic decision for each S/X/M pattern at 0.5, 0.5 and 0.93. At most 40 alarms per 4,000 backgrounds permit at most 154 and 69 hits per 2,000 weak targets. Keeping S and X separate makes a small difference in V if only the expected cost is limited. Full scores retain more information.
 
+## Does the opposite bearing expose false peaks?
+
+31 December 2026 · @eugeneasib with OpenAI Codex · [#5361](https://github.com/DenisSergeevitch/whales2human/pull/5361) · [S4992M](../../SOURCES.md#s4992m).
+
+The commanded sum can hide how residual energy is distributed across other directions. In a [paired synthetic comparison](../../experiments/joint-rescue/bearing-contrast.md) we penalized a coherent response at opposite delays before searching for a pulse train. At 100 alarms per 32,000 backgrounds the bearing penalty found 50 weak targets versus 60 for the sum per 16,000. All 12 weak hits lost were also alerts without the target. The two additions came from one replacement group. Reversing the second detector tied it at 50 hits at 101 alarms. Test whether a peak selected on two channels predicts a pulse on held-out channels in fresh paired groups.
+
 ## Does every peak need to stand above its local background?
 
 31 December 2026 · @eugeneasib with OpenAI Codex · [#5264](https://github.com/DenisSergeevitch/whales2human/pull/5264) · [S4992M](../../SOURCES.md#s4992m).
