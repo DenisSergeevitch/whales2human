@@ -92,6 +92,8 @@ In the season before, the two last rows give +.27 and +.26, and both ranges reac
 
 **It reaches to about 3 km.** In the review of our page about the islands @sergey-nechaev [showed](https://github.com/DenisSergeevitch/whales2human/pull/4244#pullrequestreview-6525608706) that the distance is borne out only that far, and advised to ask both ranges here, too. We did so after the count ([output](../experiments/one-against-four/near_far.txt)). With help the agreement is +.72 (+.44 to +.86) for the 85 whales that one microphone puts within 3 km, and +.22 (−.05 to +.52) for the 70 beyond. Without help it is +.51 and +.16 for any number of whales. Of the whales that one microphone puts beyond 3 km the four put only about half there. So a short delay does not mean "far".
 
+**Correction, 31 December: at `VAC2019-510`, Virginia Canyons, the water is 257 m deep, not 212 m.** @lemonleks found it ([#5198](https://github.com/DenisSergeevitch/whales2human/pull/5198)). We reckoned with 212 m, so the distances and heights at this recorder in our tables are too small. The distance test above took its whales from Blake, Savannah and Wilmington and does not change.
+
 ## What it does not show
 
 - **That three in ten lines are wrong.** The judge misses some, too. @abarsegov found that [one echo in five](../experiments/adeon/echo-check.md) of four-microphone tracks does not come from where flat geometry puts it. Why is open, layered water can bend sound.

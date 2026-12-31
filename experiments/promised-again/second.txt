@@ -1,0 +1,9 @@
+all        77 tests,  64.9 promised,  31 passed, part 0.42 (0.28 to 0.59)
+elsewhere  41 tests,  32.8 promised,   8 passed, part 0.28 (0.11 to 0.43)
+same       29 tests,  26.9 promised,  19 passed, part 0.57 (0.38 to 0.75)
+both        7 tests,   5.3 promised,   4 passed, part 0.80 (0.00 to 1.00)
+same less elsewhere, 95%: +0.09 to +0.52
+promise       0.409, nearer than the flat rate in 9.0% of the draws
+cut .368      0.212, nearer than the flat rate in 94.2% of the draws
+flat .29      0.253
+cut by place  0.181, nearer than the flat rate in 98.0% of the draws

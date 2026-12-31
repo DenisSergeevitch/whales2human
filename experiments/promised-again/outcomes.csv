@@ -1,0 +1,89 @@
+id,passed,where,quote,second,printed,note,for,against
+A01,no,theories/failed/adeon-updown-pace.md,**+0.2% (−3.1% to +4.5%)**,experiments/adeon-updown-pace/output.txt,"ln pace, up less down, same day and depth: +0.0022 (-0.0315 to +0.0438)",,,
+A02,no,theories/current/ape-call-forecast.md,"**+10 points, with a 95% range from −1 to +21**",experiments/ape-call-forecast/score.txt,VERDICT UNDECIDED,without one of the planned steps of the comparison it would be a yes,yes,
+A03,no,theories/failed/azores-afternoon.md,Our planned answer is NO.,experiments/azores-afternoon/output.txt,ANSWER: NO,,,
+A04,no,theories/failed/before-gale.md,The planned vote failed,experiments/before-gale/results/vote.txt,"REAL -5.1% (2811 hours with whales, usual 2963), one-sided p 0.1958",,,
+A05,yes,theories/current/bryde-wait.md,"**The planned test met its rule for ""wait"".**",experiments/bryde-wait/output.txt,VERDICT: wait,the page leaves open whether the whales wait or calls are lost,,no
+A06,yes,theories/current/buzz-ends-in-sound.md,"Both times they came out less steady than the calls (""uneven"" in the plans)",experiments/buzz-ends-in-sound/read.txt,READING: UNEVEN,,,
+A07,yes,theories/current/buzz-ends-in-sound.md,"""like the buzzes"" fits 28 times better than ""like the calls"", and the plan asked for 10",experiments/buzz-ends-in-sound/second/read.txt,ANSWER: UNEVEN,with one more click in one end it would be open,,no
+A08,no,theories/current/tagged-buzz-ends.md,"less steady, but two of four possible mistakes of the click lists are not ruled out",experiments/buzz-ends-on-tags/read.txt,"Answer: LESS STEADY, not excluded: clicks lost in a row, extra clicks","less steady, but not ""probably the whales""",yes,
+A09,no,theories/failed/calf-step.md,"**No, by the rule we fixed before the score.**",experiments/calf-step/output.txt,NO THE VOTE,,,
+A10,no,theories/failed/caller-hunts.md,**cannot tell** |,experiments/caller-hunts/scored/score.txt,READING: cannot tell,,,
+A11,no,theories/failed/caller-hunts.md,"The forecast has no reading, because the first question does not hold.",experiments/caller-hunts/scored/score.txt,"READING: none, because question 1 does not hold (it would be: cannot tell)",,,out
+A12,no,theories/failed/click-by-click.md,**a share of .3 excluded**,experiments/click-by-click/results.txt,"A new recordings: 82 pairs, 202 gaps, 11 units; slope -0.007, excess -0.080 (-0.232 to +0.074) share of .3 excluded",,,
+A13,yes,experiments/click-pitch/README.md,All five parts of the plan's rule hold.,experiments/click-pitch/told.txt,"both ways together: r = +0.45, p = 0.00425",,,
+A14,yes,experiments/crowd-deep-gulf/README.md,**It held: -1.6% (-2.3 to -0.9) for each doubling of the whales around.**,experiments/crowd-deep-gulf/score.txt,-> HELD,"made-up whales gave a part of it later, and the page calls the question undecided",,no
+A15,yes,discoveries/crowd-pace.md,"| **-3.2% (-4.5 to -2.1)** | 1,010 on 99 | held | **held** |",experiments/crowd-pace/test.txt,"MAIN Gulf of Mexico, each doubling -3.2% (-4.5 to -2.1), 1010 whales, 99 days",without chance rhythms of dolphins one of its two checks no longer holds,,no
+A16,no,theories/failed/day-pace-canada.md,and that only just excludes a difference of 5%.**,experiments/day-pace-canada/score.txt,"calendar weeks drawn, all stations at once interval by day against evening -1% (-2% to +1%), log -0.009 (-0.025 to +0.005)",,,
+A17,no,discoveries/pace-by-day.md,gave +2 m (-93 to +50) and is **not confirmed**,experiments/daylight/depth-test.txt,-> not confirmed,,,
+A18,no,theories/current/deep-callers.md,- **By the plan: undecided.** 4 of 9 votes are on the move,experiments/deep-callers/move.txt,UNDECIDED,"9 votes, the plan asked for 8",,
+A19,yes,discoveries/pace-hours-apart.md,It held in a planned test on fourteen recordings,experiments/deep-gulf/first-score.txt,A HELD | B HELD | C HELD,,,
+A20,no,theories/failed/depth-by-distance.md,**In two seasons it faded clearly. In the planned test on all other seasons that was not confirmed.**,experiments/depth-by-distance/test.txt,NOT CONFIRMED,,,
+A21,yes,discoveries/shared-depth-elsewhere.md,two whales of one recording correlate at +0.43 (0.27 to 0.58) in depth.**,experiments/depth-elsewhere/test.txt,-> HELD,,,
+A22,no,experiments/depth-hour-elsewhere/README.md,**UNDECIDED.** Before the score we found,experiments/depth-hour-elsewhere/score.txt,-> UNDECIDED,,,
+A23,,discoveries/dual-viewpoint-ipi.md,| Wave 1 (`1728be289`) | Atlantic | 432 | 40 | 43 | 14 | 5 / 2 | 11 / 14 (78.6%) | 60.0% | 8.2% (0.0%) | +70.4 pp | 0.00020 | 50.0% / 66.7% | Below support |,experiments/dual-viewpoint-ipi/plan.md,`< 40` clear tracks OR `< 12` active ISO weeks.,"the plan asked for 40 tracks in 12 weeks, 14 in 5 came. With two more samples, added after the first was read, it passes",yes,no
+A24,yes,discoveries/echo-steps.md,"| **1 Find** | at most 10 false lines for 100, upper end 15 | 201 for 3,575 = 5.6 (3.4 to 8.2) | **held** |",experiments/echo-steps/count.txt,VERDICT 1: the lines are real,,,
+A25,no,discoveries/echo-steps.md,"71 of 100 lines of hunting whales go, and we had asked for 80.",experiments/echo-steps/count.txt,VERDICT 2: not shown in full,,,
+A26,yes,discoveries/echo-steps.md,"| **3 Distance** | 99 of 100 draws below 0 | -.60 (-.76 to -.37) | **held,** up to 3 km (below) |",experiments/echo-steps/count.txt,VERDICT 3: the distance is real,,,
+A27,yes,discoveries/echo-steps.md,"| **4 Waves** | chance .01 or less | +.33, chance .002 | **held** |",experiments/echo-steps/count.txt,VERDICT 4: the echo tells the wind,,,
+A28,,discoveries/echo-steps.md,"Two hydrophones could be compared, and we had asked for five.",experiments/echo-steps/count.txt,"VERDICT 5: what comes back, dB: undecided","the plan asked for five hydrophones, two came",,no
+A29,,discoveries/echo-steps.md,"Two hydrophones could be compared, and we had asked for five.",experiments/echo-steps/count.txt,stretch: undecided,"the plan asked for five hydrophones, two came",,no
+A30,yes,discoveries/down-after-a-call.md,| **First: do the lines go down 6 to 18 minutes after the call?** | both at most .01 | | | | **held** |,experiments/group-turns/recount.txt,"held, a whale. Too steep for swimming nearer",,,
+A31,yes,discoveries/down-after-a-call.md,| **Second: do more echo lines leave the surface 6 to 12 minutes after it?** | both at most .025 | | | | **held** |,experiments/group-turns/recount.txt,"second question: 15 whales leave, a p = 0.003, b p = 0.0036. held",the second question of the plan,,
+A32,no,theories/failed/gulf-fast-start.md,**In the Gulf of Mexico a fast call does not tell that the caller is on its way down.**,experiments/gulf-fast-start/score.txt,VERDICT on fast calls and diving: undecided,,,
+A33,no,discoveries/pace-of-the-hour.md,"**Not confirmed:** -2% (-5 to 0), 305 whales by day and 558 in the evening.",experiments/gulf-pace/day.txt,-> not confirmed,,,
+A34,,discoveries/pace-of-the-hour.md,"**They gave no verdict:** two whales at once on 5 days in 2019, on 12 with the free days of 2018, and both plans ask for 15.",experiments/gulf-pace/test.txt,TOO FEW DAYS,"the plan asked for 15 days, 5 came. By a second plan, which gives no chance of passing, it held on new hours of the known season",yes,no
+A35,no,experiments/gulf-sizes/README.md,"in the mean of the three seasons, ""not shown""",experiments/gulf-sizes/count-inside.txt,BY THE PLAN: not shown,,,
+A36,yes,experiments/gulf-sizes/README.md,by 0.5 ms in the mean of the two seasons,experiments/gulf-sizes/count.txt,BY THE PLAN: shorter from August to October,,,
+A37,no,theories/failed/heard-click.md,"In 10,981 pair-minutes of 41 encounters we do not see it (p = .10).",experiments/heard-click/results/score.txt,"reading: not found, and a push of 2.2 ms is excluded",,,
+A38,no,theories/failed/ladc-sunrise.md,"+6% (−8 to +22), where about −25% was foretold.**",experiments/ladc-sunrise/results/score.txt,"PLANNED, minutes with 3 clicks or more: not as foretold.",,,
+A39,no,theories/failed/lemur-next.md,"It was right in 61.3% of 305 cases, p .07, where the plan asked for .05.",experiments/lemur-next/output.txt,VERDICT: a lasting order is not shown,,,
+A40,,experiments/monterey-sizes/README.md,**It is not a test yet.**,experiments/monterey-sizes/plan-pace.md,,waits for its score,,
+A41,yes,theories/current/near-quiet.md,By the rule fixed in advance it held:,experiments/near-quiet/test.txt,-> HELD,two checks after the score leave it undecided,,no
+A42,no,theories/current/near-starts.md,"- **By the plan the reading is ""undetermined"".**",experiments/near-starts/score.txt,READING: undetermined,"scored, though one of its gates was not met, as the page found later",,out
+A43,no,theories/failed/newborn-company.md,**No large loss was seen in five families,experiments/newborn-company/output.txt,"mean +0.047, 90% range -0.058 to +0.151: NOT AS IN F",,,
+A44,yes,discoveries/newcomer-course.md,with a slope of **+0.94 (0.76 to 1.28)**,experiments/newcomer-course/test.txt,VERDICT: 1. HOLDS · 2. HOLDS,,,
+A45,yes,discoveries/newcomer-course.md,"| **2. The test, hunters 200 m deeper and more** | **+0.85 (0.73 to 1.12)** | **0.64 to 1.30** | **.0001** |",experiments/newcomer-course/test.txt,VERDICT: 1. HOLDS · 2. HOLDS,,,
+A46,no,theories/current/next-collection.md,"**By our own rule the answer is ""undecided"".**",experiments/next-collection/output.txt,VERDICT UNDECIDED,"20 of 64 readings of open rules say ""general""",yes,
+A47,no,theories/current/next-way-elsewhere.md,**The planned test cannot tell.**,experiments/next-way-elsewhere/results/score.txt,BY THE PLAN: TOO UNCERTAIN TO TELL,,,
+A48,yes,theories/current/gap-choice.md,# A switch at 0.580 beat both constant weights in simulated noise,experiments/noise-borrow/choice.txt,Beats_both supported,,,
+A49,no,theories/failed/tuned-weight.md,**The switch failed against a tuned constant.**,experiments/noise-borrow/tuned.txt,winner constant,,,
+A50,yes,theories/current/two-weights.md,using two fitted weights reduced error by 0.0164% relative to one fitted constant.**,experiments/noise-borrow/two.txt,winner adaptive,,,
+A51,yes,discoveries/one-against-four.md,"| **1 Find,** both: | | | **held** |",experiments/one-against-four/recount.txt,1 false lines: 58 of 1416 = 4.1 of 100,,,
+A52,yes,discoveries/one-against-four.md,"| **2 Take out,** all five: | | | **held** |",experiments/one-against-four/recount.txt,2 lines gone: 1246 of 1275 = 97.7 of 100,,,
+A53,yes,discoveries/one-against-four.md,"**held, but the rule was too easy** (below) |",experiments/one-against-four/recount.txt,"3 distance: 155 whales, rank tie +0.672, middle of one over four 1.003",the page says the rule was too easy,,no
+A54,no,discoveries/one-against-four.md,"| **4 Waves** | tail against height, chance .01 | +.24, chance .042, 57 days | **not shown** |",experiments/one-against-four/recount.txt,"4 waves: 57 days, rank tie +0.244, chance 0.0414",,,
+A55,no,theories/current/oregon-ends.md,"That is 1.1 more in 100 pairs (-0.9 to +3.2, p = .16).",experiments/oregon-ends/output.txt,"planned, over stays: +1.1 in 100 (-0.9 to +3.2), p 0.1610",,,
+A56,,experiments/oregon-seasons/winter.md,**By the plan the question stays open.**,experiments/oregon-seasons/winter-judged.txt,"THE RULE, before the judges and after them: open","its test of hearing, fixed beforehand, failed for one winter",,no
+A57,yes,experiments/oregon-seasons/README.md,"So by the plan the rule held, by half a point.",experiments/oregon-seasons/judged.txt,"THE RULE, before the judges and after them: held",with all marked recordings looked at it would fail,,no
+A58,no,experiments/oregon-summers/README.md,**So by the plan the answer stays open.**,experiments/oregon-summers/told.txt,"3 of 5, open",,,
+A59,no,theories/failed/pace-after-a-call.md,"The change is −0.6%, 95% limits −1.4 to +0.1",experiments/pace-after-call/second.txt,"after the calls: 370 listeners; mean change -0.621 in 100 (ln) at 168 calls, chance 0.9435",,,
+A60,no,theories/current/pace-one-day.md,"likeness 0.01, 95% range 0.00 to 0.19, p .44",experiments/pace-dominica/score.txt,VERDICT OPEN,my own test,,
+A61,yes,discoveries/pace-hours-canada.md,"+0.23 (0.20 to 0.25), where 1 is the same pace",experiments/pace-hours-canada/score.txt,VERDICT: it holds here,,,
+A62,yes,discoveries/shared-course-pacific.md,**The planned test held.** Over all of 2024 the likeness is **+0.21**,experiments/pacific-boxes/evaluation.txt,"all pairs: +0.21, turned whales reach it in 0.16%",,,
+A63,no,theories/current/pacific-fast-start.md,By the plan that means the clue does not carry over.,experiments/pacific-fast-start/score.txt,"VERDICT, which must be the same for all calls that vote and for the clear ones alone: DOES NOT CARRY OVER",,,
+A64,no,theories/failed/pacific-pace-hour.md,So a day pace 4% or more faster is excluded there.,experiments/pacific-pace-hour/score.txt,VERDICT: 4% or more faster by day is excluded,,,
+A65,no,theories/current/panama-quiet.md,"**The planned verdicts are ""undecided"" for the list and ""unclear"" for the sound.**",experiments/panama-quiet/output-list.txt,VERDICT of the list: undecided,,,
+A66,yes,theories/current/penguin-answer.md,"**Yes, by the planned test.**",experiments/penguin-answer/output.txt,VERDICT yes,,,
+A67,no,theories/failed/pilot-whales-atlantic.md,**−2.8% missing (range −11.3 to +5.6%)**,experiments/pilot-whales-atlantic/results/score.txt,rule of T-2752: no. Against the Gulf's 12%: does not repeat,,,
+A68,no,theories/current/ping-step.md,**Undecided. We saw no clear sign of it,experiments/ping-step/score.txt,VERDICT: undecided,,,
+A69,,theories/current/postcoda-departures.md,undecided (`N = 16 < 40`,experiments/postcoda-departures/score.txt,Observed 6-12 min departures at call : 2,"the plan asked for 40 encounters, 16 came",,no
+A70,no,theories/failed/rank-elsewhere.md,"By our planned rule this is ""not as at the lander"".",experiments/rank-elsewhere/output.txt,verdict: NOT AS AT THE LANDER,,,
+A71,no,theories/current/right-whale-control.md,**Undecided by our planned test.**,experiments/right-whale-control/output.txt,VERDICT: undecided,,,
+A72,,theories/current/rocky-islands.md,"because only three places had enough hydrophones, not four.",experiments/rocky-islands/verdict.txt,"VERDICT 1: undecided, fewer than 10 hydrophones or 4 places","the plan asked for four places, three came",,no
+A73,no,theories/failed/s2760c-multisite-pilot-silence.md,**Pre-registered verdict: `FAILED` (`Arm 1: NO SILENCE >= 25%`; `Arm 2: NO SILENCE >= 15%`,experiments/s2760c-multisite-pilot-silence/results/recount.txt,verdict=NO SILENCE >= 25% [MATCH],,,
+A74,no,theories/failed/s2760c-multisite-pilot-silence.md,**Pre-registered verdict: `FAILED` (`Arm 1: NO SILENCE >= 25%`; `Arm 2: NO SILENCE >= 15%`,experiments/s2760c-multisite-pilot-silence/results/recount.txt,d_ab_pilot=-0.0593 (reported -0.0593),,,
+A75,no,theories/failed/ship-passes.md,By the rule fixed before the score this is a **no** to a loss of a fifth or more.,experiments/ship-passes/results/score.txt,"PLANNED clicks, 45 to 105 min after: no.",,,
+A76,no,theories/failed/slow-click-next-dive.md,"Whale sign test p .125, rolled marks p .26. Not held.**",experiments/slow-click-rest/score.txt,NOT HELD,,,
+A77,,theories/current/slow-groups.md,"T-1681 · open, plan frozen, not scored",experiments/slow-groups-plan.md,,waits for its score,,
+A78,no,theories/failed/slow-or-silent.md,That is 0.86 times as often (0.67 to 1.04).,experiments/slow-or-silent/score.txt,-> IT DOES NOT ADD WHAT THE FINDING HAS,,,
+A79,yes,discoveries/swim-or-drift.md,A planned test on 44 days rules out that water alone makes the common course,experiments/swim-or-drift/test.txt,VERDICT: WATER ALONE IS RULED OUT,,,
+A80,no,theories/current/norway-heading.md,"Data check, and one planned test: unclear",experiments/tagged-course/norway/score.txt,-> UNCLEAR,,,
+A81,yes,discoveries/two-numbers.md,- **Both rules of the plan held.**,experiments/two-numbers/rules.txt,what comes back: chance 0.00005; two recordings of one place differ by 2.90,,,
+A82,yes,discoveries/two-numbers.md,- **Both rules of the plan held.**,experiments/two-numbers/rules.txt,the stretch: chance 0.00005; two recordings of one place differ by 0.14,,,
+A83,no,theories/failed/untagged-listeners.md,Without any link it would be 5.2 (p = .53).**,experiments/untagged-listeners/score.txt,VERDICT NOT SHOWN,my own test,,
+A84,yes,theories/current/virginia-warmth.md,"**The change holds:** −4.3% per degree (−5.6 to −3.0), foretold −4.7%.",experiments/virginia-warmth/results/forecast-score.txt,BY THE PLAN: THE FORECAST HOLDS.,,,
+A85,yes,theories/current/virginia-warmth.md,**Verdict by the plan: it follows.,experiments/virginia-warmth/results/score.txt,"PLANNED TEST: IT FOLLOWS, CLOSER TOGETHER WHEN WARMER.",,,
+A86,no,theories/failed/who-goes-down.md,"| **1. The caller,** after its own call: **no difference shown** |",experiments/who-turns/score.txt,VERDICT: no difference shown,,,
+A87,no,theories/failed/who-goes-down.md,"| **2. A whale whose tag recorded it,** after another's call: **no difference shown** |",experiments/who-turns/score.txt,VERDICT: no difference shown,,,
+A88,no,theories/current/whole-velocity.md,**Not shown. The planned test does not meet its rule.**,experiments/whole-velocity/test.txt,-> NOT SHOWN,"passed as first scored, by a program that broke the plan in two places",yes,
