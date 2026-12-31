@@ -16,7 +16,7 @@ import pandas as pd
 DATA = Path(__file__).resolve().parents[1] / "experiments" / "whale-minutes"
 RECORDING = ["recorder", "recording"]
 DAY = ["recorder", "day"]
-FLAGS = ["likely", "paced", "double", "up_doubt", "pulses_doubt"]
+FLAGS = ["likely", "paced", "double", "propeller", "up_doubt", "pulses_doubt"]
 
 DEEPER = "VAC2019-510"  # its sea floor is deeper than the tables were made with
 
@@ -88,14 +88,22 @@ def whales():
     w.loc[here, ["depth", "range"]] = again.reindex(pd.MultiIndex.from_frame(w.loc[here, ["recording", "whale"]])).to_numpy()
 
     # The double click of Virginia Canyons is no hunting whale. 19 days were `sperm` by these clicks alone
-    w["double"] = w.recorder.isin(["VAC2018-510", "VAC2019-510"]) & w.interval.ge(1.4) & w.low.ge(0.9)
-    share = w.pulses.notna().where(~w.double).groupby([w.recorder, w.day]).transform("mean")
+    w["double"] = w.place.eq("Virginia Canyons") & w.interval.ge(1.4) & w.low.ge(0.9)
+
+    # The propeller of a ship: uneven clicks whose times favour one fast beat. tools/whale-minutes.md#some-are-the-propeller-of-a-ship
+    beats = pd.read_csv(DATA / "beats.csv.gz", usecols=[*RECORDING, "whale", "power"], dtype={"recorder": str})
+    w = w.merge(beats, on=[*RECORDING, "whale"], how="left", validate="one_to_one")
+    whole(w.power, "beats.csv.gz")
+    w["propeller"] = w.uneven.ge(8) & w.pop("power").ge(6)
+    share = w.pulses.notna().where(~w.double & ~w.propeller).groupby([w.recorder, w.day]).transform("mean")
     w.loc[w.kind.eq("sperm") & ~share.ge(0.15), "kind"] = ""
 
     # The first screens of the page, no proof of a sperm whale
-    w["likely"] = w.kind.ne("other") & w.fit.ge(70) & ~w.double
+    w["likely"] = w.kind.ne("other") & w.fit.ge(70) & ~w.double & ~w.propeller
     w["paced"] = w.likely & w.uneven.between(0.5, 10, inclusive="left") & w.steady.ge(60)
-    w["pulses_doubt"] = w.kind.ne("sperm") | w.double
+    # experiments/whale-minutes/spacings.md: such short ones do not clearly repeat in the next hours at the entrance of the Gulf of Maine
+    short = w.recorder.isin(["2022", "2023", "2024"]) & w.pulses.lt(3.3)
+    w["pulses_doubt"] = w.kind.ne("sperm") | w.double | w.propeller | short
     w["up_doubt"] = w.recorder.isin(UP_DOUBT) | (w.recorder.eq("BLE2018-384") & w.day.between("20191028", "20191104"))
     w["compass"] = _compass(w)
     return w
@@ -148,8 +156,8 @@ def main():
     w, p = whales(), pairs()
     for name, rows, expected in (
         ("whales", len(w), 15832),
-        ("  likely", w.likely.sum(), 15527),
-        ("  paced", w.paced.sum(), 13341),
+        ("  likely", w.likely.sum(), 15420),
+        ("  paced", w.paced.sum(), 13339),
         ("minutes", len(minutes()), 77699),
         ("pairs", len(p), 48633),
         ("hours", len(hours()), 216901),
