@@ -1,8 +1,9 @@
 """Made after the score: four ways to break it. Reads the tables again with pandas, none of screen.py or own.py.
 
-    python3 after.py PEAKS.csv.gz
+    python3 after.py PEAKS.csv.gz  # requires NumPy and pandas >= 2.2
 """
 import glob
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -10,9 +11,22 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+PINNED = "4e36137fca4b698637db1eeb54fa2427499036663cdb5123cb511bef5c3b499b"
+
+
+def check_peaks(stream):
+    digest = hashlib.sha256()
+    for block in iter(lambda: stream.read(1024 * 1024), b""):
+        digest.update(block)
+    if digest.hexdigest() != PINNED:
+        raise SystemExit("not the pinned peaks.csv.gz, see plan.md")
+
+
 W = Path(__file__).resolve().parent.parent / "whale-minutes"
 key = ["recorder", "recording", "whale"]
 text = {"recorder": str, "recording": str}
+with open(sys.argv[1], "rb") as stream:
+    check_peaks(stream)
 days = pd.read_csv(W / "days.csv", dtype=str, keep_default_na=False)
 P = pd.read_csv(sys.argv[1], dtype=text, keep_default_na=False)
 P = P[P.by_2310.astype(str) != ""].set_index(key)

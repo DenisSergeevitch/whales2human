@@ -50,7 +50,11 @@ The first run compared differences of pulse spacings without rounding, so that a
 
 **So an earlier track of the same spacing tells much more than a track of another spacing, without using direction to pick it.** Whether another whale adds a little is still open: the upper end is above the 0.2 of the plan. In [made-up worlds](../../experiments/own-other-screen/power.txt) with an own share of 0.5 and nothing from others, rule 3 said "little or nothing" in only 43%.
 
-**It still does not show that "own" is the same whale.** Made after the score ([output](../../experiments/own-other-screen/after.txt)): a track of the same spacing from days earlier often foretells the pace too, and these tables do not say which whale made either track. All four ranges of the check:
+The post-score analysis centers each log interval on observations within 180 hours on either side. Later observations can therefore enter an earlier track's reference mean. These slopes describe retrospective associations.
+
+In the [non-voting 12 to 30 minute check](../../experiments/own-other-screen/score.txt), the directional comparison has just one target in one recorder-week. A single row cannot identify two slopes. Disregard the printed −32.00 and +32.29 and their zero-width intervals. This does not affect the primary verdicts.
+
+**It still does not show that "own" is the same whale.** Made after the score ([output](../../experiments/own-other-screen/after.txt)): a track of the same spacing from days earlier often has a pace associated with the target pace too, and these tables do not say which whale made either track. All four ranges of the check:
 
 | "Own" taken from | Targets | "Own" |
 | --- | ---: | ---: |

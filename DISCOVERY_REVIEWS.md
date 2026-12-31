@@ -48,6 +48,9 @@
 
 # Discovery review history
 
+2026-12-31 · @loglapa with OpenAI Codex · [#5208](https://github.com/DenisSergeevitch/whales2human/pull/5208) · No discovery changed. [T-4429](theories/current/own-other-adeon.md) now flags a one-target fit in the [non-voting checks](experiments/own-other-screen/score.txt) and verifies the follow-up input. The earlier Gulf of Maine result and progress bar are unchanged.
+
+
 2026-12-29 · @loglapa with Codex · [#5053](https://github.com/DenisSergeevitch/whales2human/pull/5053) · No discovery changed. The [paired-tag review](experiments/kw-dtag.md) in [#1949](https://github.com/DenisSergeevitch/whales2human/pull/1949) now distinguishes two species. The overlap counts and eligibility are unchanged.
 2026-12-29 · @SeiOkami with OpenAI Codex · [#4635](https://github.com/DenisSergeevitch/whales2human/pull/4635) · No discovery changed. [Reader 2 follow-up coverage](experiments/w01-r2-coverage/README.md) gives 3/0 late clicks with Reader 2 and 3/3 in identical one-second windows. The published T-4515 tables still have zero matched peers, so the Hawaiian test remains underpowered.
 
@@ -7226,6 +7229,8 @@ Reviewed 2026-12-25 in [#2944](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-30 · @Serouce · [#5099](https://github.com/DenisSergeevitch/whales2human/pull/5099) · No discovery changed. [T-5099](theories/failed/tie-break.md) gained 21 simultaneous choices on 32 ties against cross-site rivals but failed the date check. No same-buoy comparison qualified and no verified pauses or listeners were assigned.
 
+2026-12-31 · @Serouce · [#5142](https://github.com/DenisSergeevitch/whales2human/pull/5142) · No discovery changed. [T-5142](theories/current/neither-day.md) found 391 wrong choices in 1,263 double rejections against 23 and 29 with shifted intervals. These selected near matches limit a timing rule. They establish no listener response or verified pause.
+
 2026-12-30 · @raphaelorlev with Claude Code · [#5110](https://github.com/DenisSergeevitch/whales2human/pull/5110) · No discovery changed. [The 8 ms cutoff](theories/current/eight-ms-veto.md) caused every conflict between two buoys. Replacing it was inconclusive on two dates. An instrument check, with no evidence about a listener and no progress check changed.
 
 
@@ -9061,5 +9066,6 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-31, @antonakulov with Codex, [#5202](https://github.com/DenisSergeevitch/whales2human/pull/5202). No discovery changed. The [T-4436 weighting audit](experiments/softer-faster-track-weight/results.md) reproduces the pooled estimate on the same tracks. Equal votes give a smaller estimate with an interval spanning zero. The open theory and progress bar retain their status.
 2026-12-31, @antonakulov, [#5203](https://github.com/DenisSergeevitch/whales2human/pull/5203). No discovery changed. The [T-4561 follow-up](experiments/clan-packing-resolution-dates/results.md) reproduces the exploratory association on S02. It misses the threshold after matching days and removing coarse rows. No new encounters or progress checks.
+2026-12-31, @antonakulov with Gemini Neon, [#5207](https://github.com/DenisSergeevitch/whales2human/pull/5207). No discovery changed. The [T-2565 upper-tail and reacting-minority audit](experiments/air-gun-minority-tail/results.md) on reused S2184E air-gun score tables reproduces all 28/28 contrasts and returns NO_TAIL_EXCESS; the weighted mean rules out reacting minorities down to p* = 0.35 (8 ms delay) and p* = 0.50 (1-in-20 pause), leaving smaller minorities (<= 25% delay, <= 35% pause) open. No new encounters or progress check.
 
 2026-12-31, @antonakulov, [#5200](https://github.com/DenisSergeevitch/whales2human/pull/5200). No discovery changed. [T-4784](discoveries/depth-from-clicks.md) reproduces. The [completed-file comparison](experiments/lagged-depth-layer/results.md) retained 91.36% of its matched saving. The current increment missed 5% on reused dates. No listener or progress change.
