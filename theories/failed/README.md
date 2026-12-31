@@ -14,6 +14,8 @@
 
 [T-5034 · Bearing scatter](bearing-scatter.md) · [#5034](https://github.com/DenisSergeevitch/whales2human/pull/5034). Extra deviations of 0.082° and 0.034° fell short of 0.2° at two arrays.
 
+[T-2648 · One fixed weight below the cutoff](fixed-weight.md) · [#5227](https://github.com/DenisSergeevitch/whales2human/pull/5227) · @ivanbaluta. The linear taper lost to a fixed weight of 0.24691 despite almost identical mean weights. The last quarter below the cutoff accounted for 98% of the net difference in squared error. Compare that weight with zero on either side of the cutoff.
+
 [T-4956 · Matching the first two peaks by order](lake-depth.md) · [#4956](https://github.com/DenisSergeevitch/whales2human/pull/4956). No stop recovered both speaker settings on both windows. Keep the [span bound](../../experiments/lake-depth/bounds.md).
 
 [T-2648 · Matching the RMS gap to the earlier false switch rate](rms-window.md) · [#5222](https://github.com/DenisSergeevitch/whales2human/pull/5222) · @ivanbaluta. The RMS gap lowered RMSE by 2.08% against the signed mean gap but lost by 0.134% to ten seconds. The paired stable switch difference met the planned one percentage point margin.
@@ -2237,3 +2239,5 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 - [T-4568 · Coda-type novelty timing across oceans](coda-type-novelty-timing.md) · @lebedevilya · [#4568](https://github.com/DenisSergeevitch/whales2human/pull/4568) (`HETEROGENEOUS_OR_NULL`, exploratory reanalysis of `S19A` provisional focal labels and `S782M`; A1 tempo `-0.02467` `p=0.1664` vs `+0.00100` `p=0.8691`; A1 rhythm deviation contrast-specific `+0.00803` `p=0.0010` vs `+0.00206` `p=0.0855`, post-hoc full-stratum `+0.00879` vs `+0.00195`, S19A 51-pair drop-both `+0.00788`).
 
 [T-5221 · Previous dive cycles beat the coda correction on 28 Norwegian onset minutes](cycle-residual.md) · [#5221](https://github.com/DenisSergeevitch/whales2human/pull/5221)
+
+[T-5231 · Printed pulse order missed the two-channel test against adjacent swaps](adjacent-pulse-swap.md) · [#5231](https://github.com/DenisSergeevitch/whales2human/pull/5231)

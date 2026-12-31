@@ -362,6 +362,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5142 · When neither recording belongs](neither-day.md) · @Serouce · [#5142](https://github.com/DenisSergeevitch/whales2human/pull/5142). When both recordings came from a different year, another interval still picked one after 391 of 1,263 double rejections. Shifting the intervals gave 23 and 29 choices. Test independently identified arrivals with and without the true candidate.
 
+[T-5229 · Unmarked windows at Blake](unmarked-blake.md) · @Serouce · [#5229](https://github.com/DenisSergeevitch/whales2human/pull/5229). The other recording located 87/90 pulses vs 24 by local pace. In unmarked windows it was 10/12 vs 5 on fresh files and 86/109 vs 25 on reused files. Check isolated arrivals independently before filling detector gaps.
+
 [T-3971 · Is the second peak a surface return?](echo-spacing.md) · @weals-theater · [#3971](https://github.com/DenisSergeevitch/whales2human/pull/3971). Two local gaps exclude one image for 56 of 67 two-track cases at 281 m and no matched echo candidates. Test against known paths on surveyed arrays.
 
 [T-4535 · Close at a recorder, late at both sources](two-clocks.md) · @astandrik · [#4535](https://github.com/DenisSergeevitch/whales2human/pull/4535). Without the baseline direction all eight measured close pairs admit opposite answers. With calibration, three cases exclude arrival within 15 ms in either direction under direct-path assumptions. Test on independently located sources.
@@ -539,6 +541,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Borrowing a noise mean](noise-borrow.md) · [#5155](https://github.com/DenisSergeevitch/whales2human/pull/5155) · @ivanbaluta. At 0.7 with a stable mean, borrowing reduced correlation RMSE from 0.08041 to 0.06109 on 1,024 synthetic records. Retention was 98.2% but the 90% target remains unresolved. Can the same test resolve that target with 4,096 new records?
 
 [T-2648 · Shifting only the oldest thirty seconds](stale-mean.md) · [#5211](https://github.com/DenisSergeevitch/whales2human/pull/5211) · @ivanbaluta. At both 0.3 and 0.5, ten seconds beat forty at every tested shift from 0.25 to 0.50 SD per axis. At 0.20 the direct comparisons were unresolved. Can the difference between observed means guide window choice without access to the true shift?
+
+[T-2648 · Older noise on both sides of the RMS cutoff](cutoff-bands.md) · [#5230](https://github.com/DenisSergeevitch/whales2human/pull/5230) · @ivanbaluta. Keeping 24.691% weight reduced synthetic RMSE by 0.271% just below the cutoff and 0.437% just above it. The largest imposed shifts favored dropping the older segment. Test those shifts on new histories.
 
 [T-3599 · In all 45 events the tag was deeper than 5 m by click one. The detector flagged 18 early](surface-lead.md). Start with independently timed shallow states and identified participants on new encounters.
 
@@ -1257,6 +1261,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-2912 · Can rejecting delayed replicas rescue both labelled edges on masked mixtures?](blind-replica-test.md) | Micro F1 rises from 0.180 to 0.451 on 273 constructed scenes. Both spans are right in only 36/182 two-file scenes. Compare one versus two sources explicitly before assigning peaks, with an independent field key for real turns. |
 | [T-4490 · Estimating noise from the past](past-noise.md) | A half-second shift nearly removed the benefit of a three-second median on unchanged mixtures. Test continuously varied offsets against independent annotations. |
 | [T-4624 · A pulse inside a detector gap](across-the-gap.md) | In 1,439 Blake gaps, the other recorder located 1,172 pulse matches vs 534 from local pace. Check false insertions against an independent third view. |
+| [T-5233 · A second fit for rejected peaks](second-look.md) | A stricter fit recovered 53/541 misses on weakened pulses. Do echoes or nearby sources inflate additions on untouched recordings? |
 | [T-4683 · A waveform in a four-second gap](gap-sound.md) | Earlier timing located 56 pulses at 65 predictions. Four passed the 3° check, two one sample later, neither unlisted. Can a moving sector distinguish the earlier source from a nearby one? |
 | [T-5110 · When two buoys disagree](eight-ms-veto.md) | All 23 conflicts came from an 8 ms cutoff, none from physical limits. Which buoy is off? Needs ten separate odd clicks on three new dates. |
 | [T-1671 · The pulse interval of one whale, depth and the last dive](cold-head.md) | The interval is not shown to change with depth or after a deep dive, ±1%. A wearer stays within about 2% on 14 of 17 tags. sw106a seems to hold two whales under one label. |
