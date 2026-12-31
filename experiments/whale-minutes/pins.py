@@ -1,10 +1,11 @@
-"""Four statements of tools/whale-minutes.md again, from sealed inputs. pins.csv has the address, the exact bytes and the SHA-256 of each, and nothing is read before its hash is right
+"""Five statements of tools/whale-minutes.md again, from sealed inputs. pins.csv has the address, the exact bytes and the SHA-256 of each, and nothing is read before its hash is right
 
   python3 pins.py sea       3 MB from NOAA. Between which two recordings did the recorder `2024` leave the water, by the levels of water.py? And how deep did VAC2019-510 lie, by the archive's record?
   python3 pins.py depths    48 MB from NOAA and GitHub, a minute. The depths and ranges at VAC2019-510 with 212 m of water, as in the tables, and with 257, as in depths-VAC2019-510.csv, from the
                             clicks that listen.py had kept. For one recording also the way before that, from the sound to the clicks
   python3 pins.py june      124 MB from NOAA and GitHub, two minutes. On 7 June 2020 a hydrophone of VAC2019-510 came nearer to the others. Where does its arm end since then, and which whales are there
                             with this arm? From the clicks that listen.py had kept, and for two recordings from the sound. Two others have the noise of a ship before and after it, without any clicks
+  python3 pins.py slow      6 MB from NOAA. Is the one slow whale of VAC2018-506 the double click of Virginia Canyons, by the program of T-3830?
   python3 pins.py ship      nothing is fetched. How high above the straight line does the ship that passed close to VAC2019-510 seem to be, with both depths?
 
 It needs numpy, scipy, numba and soundfile, and stops at the first number that is not the one in the files here."""
@@ -116,8 +117,10 @@ def depths():
 
 def ship_noise(raw, arms):
     """Along each arm the share of the way that the noise of one far source takes, every 20 seconds: by the delay at which the phases of the end and of the corner agree best"""
-    import listen
     import soundfile
+
+    # isort: split
+    import listen
 
     row = listen.recorders()[RECORDER]
     x, rate = soundfile.read(io.BytesIO(raw), dtype="float32", always_2d=True)
@@ -199,6 +202,20 @@ def june():
         print("    in no piece the new arm alone fits" if not len(only) else f"    from second {20 * only[0]} on the new arm alone fits, in {len(only)} of the {len(p) - only[0]} pieces that are left")
 
 
+def slow():
+    sys.path.insert(0, str(HERE.parent / "virginia-summer"))
+    import summer
+
+    (whale,) = [r for r in rows("whales/VAC2018-506.csv.gz") if float(r["interval"]) >= 1.4]
+    ((name, raw),) = sealed("slow")
+    same("the recording", name.split(".")[-2], whale["recording"])
+    x, rate, _ = summer.first_piece(io.BytesIO(raw))
+    said = summer.listen(x, rate)
+    print(
+        f"  {whale['recording']}: a whale with {whale['clicks']} clicks, one every {whale['interval']} s. In the first {len(x) / rate:.0f} s of the sound the program of T-3830 has a row of {said['row']} double clicks, one every {said['interval']:.2f} s, with {said['gap']:.2f} ms between the two. It asks for {summer.ROW}"
+    )
+
+
 def ship():
     import listen
     import ships
@@ -213,7 +230,7 @@ def ship():
 
 
 if __name__ == "__main__":
-    steps = {"sea": sea, "depths": depths, "june": june, "ship": ship}
+    steps = {"sea": sea, "depths": depths, "june": june, "slow": slow, "ship": ship}
     if len(sys.argv) != 2 or sys.argv[1] not in steps:
         raise SystemExit(__doc__)
     steps[sys.argv[1]]()
