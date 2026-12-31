@@ -293,11 +293,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--private", type=Path)
     args = parser.parse_args()
-    deployments, groups, exclusions = load()
+    deployments, groups, exclusions, inventory = load()
     cases, counts = cohort(deployments, groups)
     minute_counts = Counter()
     for dep in deployments.values():
         minute_counts.update(dep.issues)
+    print("exact tag overlap:", dict(sorted(inventory.items())))
     print(f"deployments accepted={len(deployments)} excluded={len(exclusions)}")
     print("deployment exclusions:", dict(sorted(exclusions.items())))
     print("minute support:", dict(sorted(minute_counts.items())))
@@ -309,7 +310,11 @@ def main():
           f"censored_positive_cue={missing[True]}")
     matched = [case for case in cases if case.analog is not None]
     analog_counts = support(matched)
-    print("analog complete, components, no_start, start:", *analog_counts)
+    print(f"censored={sum(missing.values())}; already_restarted={counts['already restarted']}")
+    print("primary support (complete, components, no_start, start):", *nominal_counts,
+          "required: 30 6 8 8")
+    print("analog support (complete, components, no_start, start):", *analog_counts,
+          "required: 15 4 4 4")
     nominal, analog = evaluate(cases), evaluate(matched, analog=True)
     metrics("primary", nominal)
     metrics("analog subset", analog)

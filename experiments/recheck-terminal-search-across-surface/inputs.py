@@ -113,8 +113,10 @@ def align(events, minutes, headings):
             counts["NF Active missing"] += 1
         elif nf == "false" or nf_number == 0:
             counts["NF Active inactive"] += 1
-        elif nf_number is not None and 0 < nf_number <= 1:
-            counts["NF Active fraction above zero"] += 1
+        elif nf_number is not None and 0 < nf_number < 1:
+            counts["NF Active positive fraction"] += 1
+        elif nf_number == 1:
+            counts["NF Active unit value"] += 1
         else:
             counts["NF Active other encoding"] += 1
         if duplicates[start] != 1:
@@ -137,6 +139,12 @@ def align(events, minutes, headings):
             counts["non-baseline session"] += 1
         elif nf not in MISSING | {"false"} and nf_number != 0:
             counts["NF Active or unsupported level"] += 1
+            if nf_number is not None and 0 < nf_number < 1:
+                counts["NF Active excluded positive fraction"] += 1
+            elif nf_number == 1:
+                counts["NF Active excluded unit value"] += 1
+            else:
+                counts["NF Active excluded other encoding"] += 1
         else:
             covered[start] = Minute(least, mean)
             counts["covered minute"] += 1
@@ -145,16 +153,20 @@ def align(events, minutes, headings):
 
 def load():
     events, minutes, headings = (defaultdict(list) for _ in range(3))
+    audit_ids, elapsed_ids, heading_ids = set(), set(), set()
     for row in rows(FILES[0]):
+        audit_ids.add(row["ind"])
         if row["ind"] in TAGS:
             events[row["ind"]].append((row["label"], millis(row["sfromtot"]), millis(row["GMTtime"]),
                                        millis(row["duration"])))
     for row in rows(FILES[1]):
+        elapsed_ids.add(row["ind"])
         start = millis(row["sfromtot"])
         if row["ind"] in TAGS and start is not None and start >= 0:
             minutes[row["ind"]].append((start, number(row["depth_mean"]), row["Session"],
                                         row["NF Active"].strip().lower()))
     for row in rows(FILES[2]):
+        heading_ids.add(row["tag"])
         utc = utc_millis(row["start_utc"])
         if row["tag"] in TAGS and utc is not None:
             headings[row["tag"]].append((utc, number(row["least_depth_m"]), row["sonar"], row["session"]))
@@ -188,4 +200,9 @@ def load():
         key = (min(days), min(group))
         groups.update((tag, key) for tag in group)
         remaining -= group
-    return deployments, groups, exclusions
+    common = (audit_ids & elapsed_ids & heading_ids) - {""}
+    inventory = {"all_exact_shared": len(common), "planned_candidates": len(TAGS),
+                 "inside_cohort": len(common.intersection(TAGS)),
+                 "outside_cohort": len(common.difference(TAGS)),
+                 "cohort_missing_view": len(set(TAGS) - common)}
+    return deployments, groups, exclusions, inventory

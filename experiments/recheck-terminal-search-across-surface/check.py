@@ -139,7 +139,7 @@ def cutoff(data, groups, cases):
 
 
 def main():
-    data, groups, _ = load()
+    data, groups, _, _ = load()
     nominal, counts = assess(data, groups, 0)
     fits = int(compare_scores(nominal))
     fits += int(compare_scores([case for case in nominal if case.analog is not None], analog=True))
@@ -156,6 +156,8 @@ def main():
           f"{counts['already restarted']} already restarted "
           f"({counts['prior RC in shallow bins']} in shallow bins, "
           f"{counts['first RC in first submerged bin']} in the first submerged bin)")
+    print(f"independent censored={sum(case.label is None for case in nominal)}; "
+          f"analog complete={sum(case.label is not None and case.analog is not None for case in nominal)}")
     print(f"independent scores compared={fits}; cutoff replay unchanged={len(nominal)}")
 
 
