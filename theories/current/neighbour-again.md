@@ -179,6 +179,8 @@ The [#3031 follow-up](https://github.com/DenisSergeevitch/whales2human/pull/3031
 
 The [#3231 follow-up](../../experiments/recheck-dominica-company-marker-trios/result.md) compared earlier company with independently measured nuclear-marker similarity. On 246 disagreements the equal-date hit rates were 47.5% and 30.0% (+17.4 points, −10.1 to +40.1). The one-hour subset gave +4.0 points. Direction remains unresolved on these reused photographs.
 
+The [#5180 follow-up](../../experiments/recheck-stale-trio-transitions/README.md) held current trio membership equal and compared the order of older observations with pooled partner frequencies. Only three exclusive returns had enough historical support, all from one unit. The comparison leaves the effect of order unresolved.
+
 The [#5401](https://github.com/DenisSergeevitch/whales2human/pull/5401) follow-up asked whether documenting an established alternative companion early predicts less later shared-cluster documentation for the same pair. Of 59 familiar and 28 weaker alternative opportunities, only 20 versus 4 had eligible later photos of both focal whales. The two arms did not overlap within any directed dyad and season after this filter. The forecast remains open. [Coverage and replay](../../experiments/recheck-alternative-companion/result.md)
 
 ## Credit
