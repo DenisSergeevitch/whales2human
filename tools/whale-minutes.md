@@ -419,6 +419,7 @@ A pattern that you find in the tables is a lead. It is no confirmation, whatever
 
 | Question | Where |
 | --- | --- |
+| Does the Atlantic v4 echo finder match more whale-minutes with its cutoff chosen on other dates after screening propellers? | [T-4607 cutoff audit](../experiments/recheck-atlantic-finder-cutoff/README.md) |
 | Can a gap appear when two clicks reach one recorder less than 8 ms apart? | [#3326 · Two recorders](../theories/current/ble-missing-middle.md), [controlled mixtures](../experiments/ble-missing-middle/mixtures.md) and [the echo alternative on field recordings](../experiments/ble-missing-middle/echoes.md), including [a failed waveform score](../experiments/ble-missing-middle/isolated.md#does-the-reflected-waveform-recognise-its-own-partner) |
 | How stable is the nearest neighbour under shared and separate range errors? | [T-3919, nearest hunting track](../experiments/nearest-shift/results.md) on the [T-3145](../theories/failed/heard-click.md) roster |
 | Do whales heard together click at a like pace? | [#1978](../discoveries/shared-pace.md), [#2022](../discoveries/shared-pace-north.md), [#2097](../discoveries/shared-hour.md), [#2150](../discoveries/shared-reach.md), [#2310](../discoveries/own-pace.md), [#2564](../discoveries/crowd-pace.md), [#2671](../theories/current/surely-other.md) |

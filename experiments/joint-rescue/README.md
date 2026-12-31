@@ -104,3 +104,5 @@ Both sources enter only the aggregate recount. No raw files, individual observat
 [Track and timing stress](track.md) give the tests, limits and commands for a competing-train detector. Run `python3 -IB track_bounds.py` here to check the published synthetic count bounds without the simulation libraries.
 
 [Crossed numerical replay](dispatch.md) separates training and scoring changes in S and X. With just the original synthetic T.npy in a work directory, `python3 -IB probe.py --work "$work"` prints nine diagnostic lines. Compare the [Linux reference](probe.txt). Please keep the original assertions intact and all arrays local.
+
+[Noise scaling and paired alarms](noise-budget.md) compares four pairs and the individual detectors at all four sampling offsets. The noise-scaled pair lost 58 weak hits and gained seven at the same realized cost of 25 alarms. [Plan](noise-budget-plan.md) · [#5148](https://github.com/DenisSergeevitch/whales2human/pull/5148).

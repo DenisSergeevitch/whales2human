@@ -14,7 +14,8 @@ zero. The residual did not clear both planned checks.
 
 One animal with several propagation paths, several unrelated animals
 and changes in detectability remain possible. The equal-count calculation
-also removes any real effect carried by the number of detectable fits.
+can also attenuate effects carried by the number of detectable fits.
+The retained count still depends on how many fits each window supplies.
 It neither replaces the [mean direction finding](../../discoveries/down-after-a-call.md)
 nor resolves the [listener question](listener-summary.md).
 

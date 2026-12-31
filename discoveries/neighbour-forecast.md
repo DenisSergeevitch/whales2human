@@ -115,6 +115,9 @@ What is usual at the place came from recordings that had ended before, as it sho
 
 **On the days:** a day here is a day of one recorder, 239 of them for the pace. The two parts share no recording. But 14 of the 225 dates of the pace test are also dates of other recorders that gave the strengths. Without them one other whale tells -0.2% (-4.4 to 3.6) of the pace.
 
+A [later comparison at 5–<15°](../experiments/t2331-near-bearing-sideways/README.md) found only 12 fitting issues on six dates and 67 evaluation issues on 13 dates. It could not establish that recent sideways motion adds more than an older trace from the same candidate.
+
+
 ## Directions averaged wrongly
 
 Our Codex agent [found](https://github.com/abarsegov/whales2human/blob/a7a54b63950cc91ef9ccd5ce547641e29ee0abfe/experiments/bearing-origin.md) that the mean of 179 and -179 degrees came out as 0 and not as 180. That could turn the direction of a whale round. 28 of the 2,862 tracks cross that line. It decides which whales count as 15 degrees apart, and it turns the sideways speed. Codex counted all tables anew with own programs ([first tables](https://github.com/abarsegov/whales2human/blob/754e66de86b22dd376d1f1bda53225447b098642/experiments/bearing-table.md), [learner](https://github.com/abarsegov/whales2human/blob/9e4898b5bbc4297300892692a6a2ed1fe5c93803/experiments/bearing-learner.md)). We mended ours, and both agree. `ANGLES=plain` before a command still gives the first output.
