@@ -6,6 +6,8 @@
 
 **The corrected reading was chosen after the score.** It is a lead for a new planned test and no confirmed result.
 
+[Follow-up on direct surface photographs](../current/calf-surface-witness.md) found no calf-present dorsal controls in the same archive.
+
 ## Why ask
 
 Sperm whales hunt far below the surface, where young calves cannot follow. The usual account is babysitting: adults of a family dive in turns, so that one is always up with the calf. It goes back to [Whitehead 1996](https://doi.org/10.1007/s002650050238). Off the Galápagos, groups with calves spread their dives more evenly over the hour.

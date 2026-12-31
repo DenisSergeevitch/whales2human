@@ -62629,6 +62629,10 @@ P=(uv run -q --no-project --python 3.12 --with numpy==2.2.6 python -I)
 Expect 94 rows, 89 of them from 25 whales with at least two, on 12 dates. Slope +0.012, p .6918 and .6840, 95% range −0.033 to +0.087.
 Corrected: forecast error 24.41 to 24.75 on 64 hunts and 24.12 to 24.53 on 94. If three quarters of the listeners stopped with their companion, 7.2% (only sooner) and 1.4% (sooner or later) of made-up worlds give a slope as high as the one seen.
 
+## T-2511 follow-up · Positive surface witness
+
+[Plan and replay](recheck-calf-surface-witness/README.md) · [#5347](https://github.com/DenisSergeevitch/whales2human/pull/5347). The pinned S1645B workbook gives eight eligible anchors and no matched strata. The independent recount agrees.
+
 ## T-2511 · Calves and the second dive
 
 [Result](../theories/failed/calf-guard.md) · [plan](calf-guard/plan.md) · [planned rule](calf-guard/calf_guard.py), [output](calf-guard/output.txt) · [wider photo codes, after the score](calf-guard/codes.py), [output](calf-guard/codes-output.txt) · [independent check and rows added after review](calf-guard/check.py), [output](calf-guard/check.txt) · [without the days of two camera clocks](calf-guard/clocks.py), [output](calf-guard/clocks.txt)
