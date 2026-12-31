@@ -20,8 +20,14 @@ These are the same [Dominica annotations](../../SOURCES.md#s19a-retagged-deploym
 
 A wearer-labelled coda gives an active comparison. On 15 nonoverlapping same-tag pairs within 20 m of initial depth, the correction did **less badly** for nonwearer labels by 0.494 m on average (date interval −0.150 to +1.404 m). Removing 2 March leaves only +0.047 m. The paired residual was 2.677 m deeper for nonwearer labels (−0.120 to +6.226 m). This relative difference is worth distinguishing from a useful forecast. Controls may come later, with different activity or dive phase.
 
+[Directional audit](../../experiments/depth-components/README.md) · [#5240](https://github.com/DenisSergeevitch/whales2human/pull/5240) · Of the 2.677 m difference, 2.054 m came from greater upward deviations after wearer-labelled calls and 0.623 m from greater downward deviations after other-labelled calls. The prediction that the downward contribution would dominate failed.
+
 **The active comparison cannot reach the planned 20 pairs.** On each tag, earliest eligible end first maximizes the number of equal-length windows, since replacing a later first choice by an earlier one leaves room for every subsequent choice. A pair needs one end of each label and two slots in the pooled schedule. Taking the smallest of these three capacities per tag gives at most 16 pairs in total. Only 061b has one unused slot under that bound. None of its 85,320 triples of candidate pairs meets the joint spacing rule. The [15 observed pairs](../../experiments/still-bouts/verify.txt) therefore attain the [exact maximum](../../experiments/still-bouts/challenge.txt) for the stated matching constraints.
 
 This is an exploratory loss on reused data. A [caller label](../current/caller-label-summary.md) may reflect loudness. No independent acoustic source assignment or arrival at a listener was verified. The result cannot establish an absent response. A decisive test needs new synchronized tags with known callers, documented attachment and coverage, and comparable active windows across independent encounters. See the [movement guide](../current/listener-summary.md).
 
 [Plan](../../experiments/still-bouts/plan.md) · [Data, credit and exact commands](../../experiments/still-bouts/README.md) · [Independent computation](../../experiments/still-bouts/verify.py)
+
+## Could a learned correction help?
+
+[On these same six dates](../../experiments/still-median/README.md), [#5242](https://github.com/DenisSergeevitch/whales2human/pull/5242) allowed a shift either way. For 38 other-labelled calls, median corrections learned from other dates reduced error from 2.495 m to 2.321 m using other-labelled examples alone and to 2.287 m pooling both labels. The label failed to beat pooling. The ordering reversed on 23 stricter cases.
