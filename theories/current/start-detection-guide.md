@@ -38,6 +38,8 @@ The [source-table audit #2762](https://github.com/DenisSergeevitch/whales2human/
 
 **Do both recorders start on the same click?** In [T-3790](alternation-cost.md), 15 of 454 scored S19A links never pair the two first marks under any longest ordered alignment with at most 5 ms delay spread. One more link is unscored. Replacing five lags admits regular alternation in all 45 blocks with one delay per series. At the same 1 ms allowance, 46 links fail on individual clicks alone. Check the measurement error within a series before interpreting switches between series.
 
+[T-4932](../failed/window-clocks.md) checks where to search a second tag for a hypothetical start. In the shortest required window from [T-4557](https://github.com/DenisSergeevitch/whales2human/pull/4557) on 2 March 2015, the same pressure records allow about 190 or 370 ms of extra travel under two local geometries. A 200 ms margin around a clock projection can miss an arrival even with the right clock.
+
 [T-4954](hourly-gaps.md) checks a recurring recorder interruption without using the target hour. For window 9 on 2 March 2015, other hours exclude ten-second breaks at a fixed period of 59 to 61 minutes under the stated clock and mark tolerances. An isolated dropout remains possible. Check raw block times and hydrophone bypass flags before interpreting an empty interval.
 
 ## Checks that answer adjacent questions

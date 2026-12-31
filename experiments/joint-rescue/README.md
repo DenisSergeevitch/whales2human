@@ -31,6 +31,7 @@ The first analysis runs the stages `train`, `trial`, `evaluate` and `check`, als
 
 ## Additional experiments
 
+- [Variable cutoff across platforms](cutoff.md) · [Plan](cutoff-plan.md) · [Crossed replay](cutoff_cross.py) · [Recount](cutoff_recount.py). The cutoff followed the training feature source in eight local combinations. Neither local endpoint reproduced the original Linux value. A [Linux dispatch check](cutoff.md#linux-dispatch-follow-up) changed 37 of 32,000 decisions.
 - [Sampling grid](phase.md) · [Code](phase_probe.py) · [Counts](phase.txt). From this directory run `python3 -IB phase_probe.py --jobs 4`. The diagnostic reuses the [Variable](variable.md) panels, holding the fit fixed over four grid offsets.
 - [Three alert bits](strict-bits.md) · [Code](strict_bits.py) · [Counts](strict_bits.txt). After the main run, `python3 -IB strict_bits.py "$work"` checks the two strict digests and reports the eight pattern counts requested in [#4995](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8200640496).
 
@@ -84,6 +85,10 @@ If the original run failed its count check after writing the scores, keep the fa
 3. **Fixed cutoffs.** Carry the common overall cutoffs from strict, max(S,X) ≥ 0.9950054070386335 and M ≥ 0.8762359465326037, to mix indices 80000–83999 inclusive. Both are forced decisions on 4,000 target-background pairs per panel, 2,000 of them weak. Check at most 40 background alarms and at least 1,000 weak hits in each. S never fires there. The S/X joint counts in [review.txt](review.txt) give neither, X only, S only and both. All cutoff comparisons use known outcomes or previously inspected repeats.
 4. **Level.** On new indices follow the [separate plan](level-plan.md). Count each scene once for the difference between double and original amplitude. Each panel's lower bound subtracts sqrt(2 log(40)/n) from the mean paired difference. The two one-sided bounds cover both gains together with at least 95% confidence under independent synthetic draws conditional on the fitted model and eligibility. A second calculation using separate batches for each amplitude agreed on all counts and the median ratios.
 5. **Portability.** Following [the independent check](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8188534097), take the first 16 hex digits of SHA-256 on each add alert vector in row order as unsigned bytes at cutoffs 0.5, 0.5 and 0.93. Matching prefixes do not establish equal scores. As a sensitivity check, change one selected training value of T to the next larger representable value. For S use zero-based row 4576, column 3 in float32. For X use row 25020, column 8 in float64. With the original fit, both edits left training alerts unchanged. Refitting on the altered input and scoring the original T changed 93 and 75 of 27,000 decisions at 0.5. We selected these examples after searching. They show a possible mechanism, without estimating its frequency. To isolate the actual mismatch compare T, the fitted splits and test features across systems separately.
+
+## Peak polarity under interference
+
+[Plan](pulse-sign-plan.md) · [Results and replay](pulse-sign.md) · [#5171](https://github.com/DenisSergeevitch/whales2human/pull/5171). On 16,000 weak views, misses fell from 15,974 to 15,945 as alarms rose from 39 to 98 per 32,000. At 39 alarms both rules found the same 26 targets. With the same background, 17 of 19 extra alerts persisted without the target. The unsigned path saturated. See the [control](pulse-check-control.txt) and [paired counts](pulse-check.txt) before interpreting the sign.
 
 ## Sources and credit
 
