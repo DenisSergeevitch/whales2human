@@ -107,6 +107,19 @@ from each list of temporal overlaps. It gives long series with shared
 fits more opportunities than a draw of just two fits. These comparisons
 do not vote. The pre-window overlaps some matching history. The closest
 post-call controls can straddle the coda, motivating the distant check.
+
+Even the distant check can use post-call information to select controls.
+A fit centered at time t seconds after the coda contributes to the outcome
+if it qualifies and 360 < t ≤ 1080. Its end enters the slope history of a
+control at m if m − 900 < t + 30 ≤ m. For example, at m = 1260 the
+history covers the entire outcome interval. To count possible overlaps,
+take each of the three control offsets per encounter in [summary.txt](summary.txt)
+and check whether max(360, m − 930) < min(1080, m − 30).
+This holds for 51 of 219 and 48 of 207 slots in panel order. Restricting
+to absolute offsets of at least 1260 seconds leaves 24 of 163 and 26 of
+172. These are window intersections. They do not count shared fits or
+establish the size or direction of any selection bias.
+
 Omitting S6 produced the smallest site result in the first panel.
 Omitting date group 37 or deployment dep03_s1 reversed the older result.
 

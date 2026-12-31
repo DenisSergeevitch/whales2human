@@ -53,7 +53,7 @@ CURATED_CHECKS = (
     "experiments/test_dive_equal_date.py",
 )
 EXCLUDED_TOOL_TESTS: dict[str, str] = {
-    "tools/test_rerun.py": "exercises tools/rerun.py, whose --unfenced flag bypasses the fence check (rerun.py:584) and requires external isolation",
+    "tools/test_rerun.py": "exercises tools/rerun.py, whose --unfenced flag bypasses the fence check (in its main()) and requires external isolation",
     "tools/test_run_checks.py": "tests tools/run_checks.py itself (excluded to avoid self-recursion)",
     "tools/test_s06.py": "requires third-party packages (numpy, scipy)",
     "tools/test_whale_minutes.py": "requires a third-party package (pandas)",

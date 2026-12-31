@@ -2,6 +2,8 @@
 
 **Unclear. A lead from one group of whales, and no finding.**
 
+The [maximum-depth follow-up](../failed/companion-dive-maximum.md) tested a different endpoint on the same listed dives. The recent companion update lost to the target's own depth history. [#5260](https://github.com/DenisSergeevitch/whales2human/pull/5260)
+
 Four sperm whales that hunted close together often came back to the surface within two minutes of each other. That was [known](gulf-clocks.md). It could be left over from the start: they leave together, dive for about as long, and return together. So we counted the returns after dives begun **more than five minutes apart**. There were 30.
 
 - By the chance we fixed beforehand 19 are expected (p = .010, limit .025). By that rule the whales "meet".

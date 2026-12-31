@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coda_rows import PAIRS, audit, day, load, mark_copies, overlapping, shared_click, usable  # noqa: E402
+from coda_rows import MENDED, PAIRS, audit, day, load, mark_copies, mark_joined, overlapping, shared_click, usable  # noqa: E402
 
 FIELDS = ["Tag", "TsTo", "guy_coda_type", "Focal", "nClicks", "Unit", "Date", "Bout", "Whale"] + [f"ICI{k}" for k in range(1, 41)]
 
@@ -35,6 +35,22 @@ class Rows(unittest.TestCase):
     def test_a_zero_between_gaps_is_marked(self):
         a, b, c = table(("t", 1, "1.0", 1, .2, 0, .2), ("t", 5, "1.0", 1, .2, .002), ("t", 9, "1.0", 1, .2, .2))
         self.assertEqual([("zero gap" in r["faults"]) for r in (a, b, c)], [True, True, False])
+
+    def test_a_row_with_two_codas_is_left_out(self):
+        rows = table(*[("t", 10 * k, "1.0", 1, .2, .2) for k in range(3)])
+        mark_joined(rows, [{"line": "3", "clicks": "6 7"}, {"line": "4", "clicks": "3"}])
+        self.assertEqual([("joined codas" in r["faults"]) for r in rows], [False, True, False])
+        self.assertEqual([r["line"] for r in usable(rows)], [2, 4])
+        self.assertEqual([r["line"] for r in usable(rows, once=False, roles=False)], [2, 4])
+
+    def test_the_list_of_joined_codas_is_where_the_loader_looks(self):
+        with open(MENDED, encoding="utf-8", newline="") as f:
+            self.assertEqual(sum(len(m["clicks"].split()) > 1 for m in csv.DictReader(f)), 24)
+
+    def test_after_the_tag_came_off_the_caller_is_not_known(self):
+        rows = table(("sw106a", 30600, "1.0", 1, .2, .2), ("sw106a", 30700, "1.0", 1, .2, .2), ("sw106b", 30700, "1.0", 1, .2, .2))
+        self.assertEqual([r["line"] for r in usable(rows)], [2, 4])
+        self.assertEqual(len(usable(rows, roles=False)), 3)
 
     def test_a_shared_click_needs_one_tag_and_one_ms(self):
         a, b, c, d = table(("t", 1, "1.0", 1, .2, .2), ("t", 1.1, "0.0", 2, .1005, .3), ("t", 1.1, "0.0", 2, .12, .3), ("u", 1.1, "0.0", 2, .1005, .3))
