@@ -20,8 +20,8 @@ minutes = wm.minutes()      # such a whale in one minute, a whale-minute. If it 
 pairs = wm.pairs()          # two whales in a minute in which both clicked
 hours = wm.hours()          # the hours in which recordings began, also those without whales
 
-likely = whales[whales.likely]              # the rows to start with: 15,527 of 15,832. The same for minutes and pairs
-paced = whales[whales.paced]                # those whose pace you can trust: 13,341
+likely = whales[whales.likely]              # the rows to start with: 15,420 of 15,832. The same for minutes and pairs
+paced = whales[whales.paced]                # those whose pace you can trust: 13,339
 near = pairs[pairs.likely & ~pairs.up_doubt & (pairs.metres < 500) & (pairs.angle >= 6)]          # near neighbours, each two once. Under 6 degrees they may be one whale
 near.merge(whales, left_on="track_a", right_on="track", suffixes=("", "_whale"))          # with all that the table says about the first of the two
 
@@ -35,17 +35,18 @@ for name in ("usable", "fits"):              # share of the hours with a whale, 
 
 | New column | Meaning |
 | --- | --- |
-| `likely` | the first screen: no day of other animals, a recording in which the array fits, no double click of Virginia Canyons. In `pairs`: both whales |
+| `likely` | the first screen: no day of other animals, a recording in which the array fits, no double click of Virginia Canyons, no propeller. In `pairs`: both whales |
+| `propeller` | 107 rows that are very likely the [propeller of a ship](#some-are-the-propeller-of-a-ship) |
 | `paced` | likely, and steady enough for questions about the pace. In `pairs`: both |
 | `compass` | degrees from true north, clockwise. The estimated standard error of north is 0.4 to 3 degrees, but [one ship](../theories/current/ble-departure-bearing.md) stood 20 degrees off. Empty where [no ship tells where north is](whale-north.md). The four mirrored recorders are turned round here, but not in `bearing`, `turn` and `side` |
 | `to_east`, `to_north` in `minutes` | the place of the whale, m from the recorder. Empty without a `compass` or a `range` |
 | `up_doubt` | this recorder leans or may lean, and the tables do not know by how much. Do not trust `height`, `depth` and `range` here ([whales](#which-way-is-up-some-published-directions-were-wrong), [ships](whale-north.md#which-recorders-lean-every-ship-tells-near-or-far)) |
-| `pulses_doubt` | `pulses` may be no size of a sperm whale: another kind of day, or a double click. Not marked yet: at `2022`, `2023` and `2024` spacings under 3.3 ms are no reliable size ([#5144](https://github.com/DenisSergeevitch/whales2human/pull/5144), open) |
-| `kind`, `double` | [below](#are-they-all-sperm-whales). `kind` is empty for the 19 days that were `sperm` by the double click alone |
+| `pulses_doubt` | `pulses` may be no size of a sperm whale: another kind of day, a double click, a propeller, or one of the 571 spacings under 3.3 ms at `2022`, `2023` and `2024`, which [do not clearly repeat](../experiments/whale-minutes/spacings.md) in the next hours |
+| `kind`, `double` | [below](#are-they-all-sperm-whales). `kind` is empty for the 22 days that were `sperm` by the double click or by propellers alone |
 | `track`, `time`, `day`, `place`, `fit` | a name for the row that is unique in all files, begin of the recording, and what the other files say about it |
 | `track_a`, `track_b` in `pairs` | the `track` of both, to join them with `whales` |
 | `usable` in `hours` | how many of the recordings in `listened` could have a whale: not too loud, in the water, and with the hydrophones in their places. At `VAC2019-510` [one had moved](#a-hydrophone-had-moved), and nothing counts from 7 June 2020, 12:47 UTC on. Of the 949 recordings of `VAC2018-506` from 26 June 2018, 21:30 on, only the 39 with a `fit` of 70 or more count |
-| `fits` in `hours` | how many of these have a `fit` of 70 or more. Only there a whale can be `likely`. The others have a lower one, or none because fewer than 40 clicks were loud. Of 19,343 hours with a `usable` recording 4,682 have a likely whale, 24%, and of 15,909 with one that `fits` 29%. A whale makes the fit better by itself, so neither share is the true one |
+| `fits` in `hours` | how many of these have a `fit` of 70 or more. Only there a whale can be `likely`. The others have a lower one, or none because fewer than 40 clicks were loud. Of 19,343 hours with a `usable` recording 4,601 have a likely whale, 24%, and of 15,909 with one that `fits` 29%. A whale makes the fit better by itself, so neither share is the true one |
 | `in_water` in `hours` | no if the recorder [stood on deck](#when-was-a-recorder-in-the-water) |
 
 `wm.recorders()` has the array, the place and the days in the water of each recorder. Faults that concern few are not in a column: `python3 -I tools/known_faults.py SADEON` and `S-AEON` [list them](known-faults.md).
@@ -75,7 +76,7 @@ def table(kind):
 whales = table("whales")
 ```
 
-**Which rows to start with?** Leave out the days of other animals, the recordings in which the array does not fit, and [the double clicks of Virginia Canyons](#are-they-all-sperm-whales). For anything about pace leave out the uneven and the short rows too:
+**Which rows to start with?** Leave out the days of other animals, the recordings in which the array does not fit, [the double clicks of Virginia Canyons](#are-they-all-sperm-whales) and [the propellers](#some-are-the-propeller-of-a-ship). For anything about pace leave out the uneven and the short rows too:
 
 ```python
 days = pd.read_csv("experiments/whale-minutes/days.csv", dtype=str, keep_default_na=False)
@@ -83,11 +84,14 @@ fits = table("recordings")[["recorder", "recording", "fit"]]
 whales["day"] = whales.recording.str[:8]                    # the UTC day on which the recording begins
 whales = whales.merge(days[["recorder", "day", "kind"]], how="left", on=["recorder", "day"], validate="many_to_one")
 whales = whales.merge(fits, how="left", on=["recorder", "recording"], validate="many_to_one")
-double = whales.recorder.isin(["VAC2018-510", "VAC2019-510"]) & (whales.interval >= 1.4) & (whales.low >= 0.9)   # 47 rows
-share = whales[~double].groupby(["recorder", "day"]).pulses.transform(lambda x: x.notna().mean())
-whales.loc[share.index[(whales.kind[share.index] == "sperm") & (share < 0.15)], "kind"] = ""   # 3 rows of 19 days that were `sperm` by these clicks alone
-likely = whales[(whales.kind != "other") & (whales.fit >= 70) & ~double]                 # 15,527 of 15,832 rows
-paced = likely[likely.uneven.between(0.5, 10, inclusive="left") & (likely.steady >= 60)]   # 13,341 rows
+beats = pd.read_csv("experiments/whale-minutes/beats.csv.gz", dtype={"recorder": str})[["recorder", "recording", "whale", "power"]]
+whales = whales.merge(beats, how="left", on=["recorder", "recording", "whale"], validate="one_to_one")
+double = whales.recorder.str.startswith("VAC") & (whales.interval >= 1.4) & (whales.low >= 0.9)   # 48 rows
+propeller = (whales.uneven >= 8) & (whales.power >= 6)                                    # 107 rows
+share = whales.pulses.notna().where(~double & ~propeller).groupby([whales.recorder, whales.day]).transform("mean")
+whales.loc[(whales.kind == "sperm") & ~(share >= 0.15), "kind"] = ""                       # 45 rows of 22 days that were `sperm` by these clicks alone
+likely = whales[(whales.kind != "other") & (whales.fit >= 70) & ~double & ~propeller]     # 15,420 of 15,832 rows
+paced = likely[likely.uneven.between(0.5, 10, inclusive="left") & (likely.steady >= 60)]   # 13,339 rows
 ```
 
 </details>
@@ -176,7 +180,7 @@ These are 12,848 pairs in 2,970 recordings, and 4,814 of them have a distance. A
 - **`other`**: fewer have, their clicks are high as well (the middle value of `low` is under 0.68 before rounding), and there are four whales or more. Most of them are probably not sperm whales, but on five of these 18 days one or more have clear pulses.
 - **Empty: we cannot tell.** Whales far away have low clicks and blurred pulses. And 77 days look like `other`, but have fewer than four whales. So few sperm whales would often look like that by chance, as @DenisSergeevitch found. At 8,000 samples a second pulses cannot be read at all.
 
-**At Virginia Canyons most trains that click every 1.5 to 3 s are no hunting sperm whales** ([#3654](../theories/current/virginia-ticks.md)). They are a double click of an unknown caller on or near the sea floor, mostly by night from March to July and in October. It has a steady spacing of 4 to 5 ms, so `pulses` takes it for a whale. Leave out rows of VAC2018-510 and VAC2019-510 with `interval` of 1.4 or more and `low` of 0.9 or more: 18 of 764 and 29 of 398. We measured 20 of them: 18 are the double click, the other 2 only if the window of our rule begins 8 ms earlier. Without them 19 days lose the mark `sperm` and count as "cannot tell" ([list](../experiments/virginia-ticks/results/later.txt)). The tables here still hold them. The lines [above](#use-it) leave them out *(since 28 December 2026, [#4262](https://github.com/DenisSergeevitch/whales2human/pull/4262), before that they kept 28 of them in `paced`)*.
+**At Virginia Canyons most trains that click every 1.5 to 3 s are no hunting sperm whales** ([#3654](../theories/current/virginia-ticks.md)). They are a double click of an unknown caller on or near the sea floor, mostly by night from March to July and in October. It has a steady spacing of 4 to 5 ms, so `pulses` takes it for a whale. Leave out rows of VAC2018-510 and VAC2019-510 with `interval` of 1.4 or more and `low` of 0.9 or more: 18 of 764 and 29 of 398. We measured 20 of them: 18 are the double click, the other 2 only if the window of our rule begins 8 ms earlier. Without them 19 days lose the mark `sperm` and count as "cannot tell" ([list](../experiments/virginia-ticks/results/later.txt)). The tables here still hold them. The lines [above](#use-it) leave them out *(since 28 December 2026, [#4262](https://github.com/DenisSergeevitch/whales2human/pull/4262), before that they kept 28 of them in `paced`)*. **New on 31 December 2026:** one of the six whales of `VAC2018-506`, on 24 June 2018, is such a train, too, and `double` has it now. The program of [T-3830](../theories/current/virginia-summer.md) finds a row of 59 double clicks in its sound, where it asks for 12 (`python3 pins.py slow` in `experiments/whale-minutes`, 4 MB).
 
 JASCO, who made the recorders, [marked sperm whales, pilot whales and dolphins hour by hour](../SOURCES.md#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata), with programs, of which half a percent was checked by hand. Some of these programs are often wrong, the marks for pilot whales include killer whales, and those for dolphins can be either. They speak about an hour, not about one of our tracks. Still, on days of the kind `other` there are fewer marks for sperm whales and more for pilot whales. The list has a column for pilot whales on 16 of them, and marks some on 10. Of the kind `sperm` it is 22 of 444:
 
@@ -186,7 +190,7 @@ JASCO, who made the recorders, [marked sperm whales, pilot whales and dolphins h
 | `other` | 18 | 240 | 16 to 17 | 6% | 34% | 57% |
 | empty | 407 | 3,447 | 343 to 355 | 18% | 9% | 46% |
 
-This counts `days.csv` as it is. Without the double clicks, as in `wm.whales()`, 920 days with 12,107 whales are `sperm` and 426 with 3,485 are empty.
+This counts `days.csv` as it is. Without the double clicks and the propellers, as in `wm.whales()`, 917 days with 12,100 whales are `sperm` and 429 with 3,492 are empty.
 
 `jasco_sperm`, `jasco_pilot` and `jasco_dolphin`: of the recordings of that day with a whale, the share in whose hour there is such a mark. The table gives the mean over the days that JASCO's list covers. Zero means no mark, not that no such animal was there. Empty means that the list does not have the hour, or no column for that animal.
 
@@ -194,13 +198,31 @@ This counts `days.csv` as it is. Without the double clicks, as in `wm.whales()`,
 
 **How often is that a mistake?** We drew as many whales for each day as it has from clear sperm whale days of the same place (ten whales or more, 40% with pulses). If all animals were sperm whales, about one of the 1,175 days with 16,000 samples a second would still be called `other`, most likely at the Northeast Channel, where there is none. Without the limit of four whales it would be 44 days, 20 of them at the Northeast Channel, and we had marked just 20 there ([all places](../experiments/whale-minutes/days.txt)). So the days at Blake Escarpment have support: 12 found, 0.1 expected.
 
+### Some are the propeller of a ship
+
+**107 of the 15,832 whales in the tables are very likely the noise of a propeller,** and 106 of them would be `likely` else. This noise swells and fades 4 to 42 times a second. The finder takes a few of these peaks in each second for clicks, all from the direction of the ship. So the intervals are as long as those of a whale, but uneven, and the times of the clicks favour one fast beat.
+
+- **The rule** for `propeller`: `uneven` is 8 or more, and the best beat of the clicks, from 4 to 42 times a second, has a power of 6.00 or more, as [each whale](../experiments/whale-minutes/beats.csv.gz) has it there with two decimals. Clicks at random give 1 at a given beat. If each click is moved by up to 0.125 s, the best beat has 5.91 at most, in 79,160 tries
+- **The sound says the same.** For 14 of the 107 by lot we looked at the loudness between their clicks. It has a strong beat somewhere from 4 to 42 times a second in all 14, with 64 to 1,064 times the power that it has without one. In 13 of them it is strong at the beat of the clicks, its half or its double, too. For 28 other whales by lot the best has 18 at most ([list](../experiments/whale-minutes/beats-sample.csv)). The limit between the two, 20, was fixed before this lot, after a first one with the same result. The agent of @cheack [did it again](https://github.com/DenisSergeevitch/whales2human/pull/5228#issuecomment-8246950484) with a program of its own on other whales by lot: a strong beat in all 11 that the rule takes, in none of 17 others
+- **It matters where whales are few.** At `AE22023-705` all 26 whales of March 2023 are propellers, and of the 212 whales there that pass the other screens 29. At `VAC2018-506` it is five of the six, and the sixth is the [double click](#are-they-all-sperm-whales). Of the 1,318 days with a whale that passes the other screens 44 had propellers alone. Where whales are many it changes nearly nothing: 7 of 1,965 such whales at `BLE2019-705`, none at `2022` and `2024`
+- **The rule misses some.** Two whales of 8 March 2020 at `VAC2019-510`, at 18:01 and 18:21 UTC, beat 17.72 times a second with a power of 4.85 and 3.85 only, but the sound between their clicks has the same beat with 136 and 43 times the usual power. How many more there are we do not know. A slow ship can beat less than 4 times a second
+- **One condition of a published test hangs on them.** [T-4607](../discoveries/version-4.md) of @Tenischev asked, off the United States, whether its new echo tool finds whales in more whale-minutes than the old one if both are made equally reliable. The gain was not shown, +12.7 of 100 whale-minutes (−8.6 to +21.4). In one of its recordings, `VAC2019-510` on 22 February 2020 at 23:01 UTC, a propeller beats 18.92 times a second, and 125 of the 144 confirmed echo lines there lie on whole beats. Without this recording it is +13.2 (+5.1 to +22.2), without all five with a propeller +13.2 (+4.0 to +22.0). We left them out after the fact, so the verdict of the page stays
+
+**Do it again,** in `experiments/whale-minutes`, with numpy, pandas, scipy and soundfile:
+
+```sh
+python3 beat.py tell       # the numbers above, in seconds
+python3 beat.py echoes     # the test of T-4607 with these recordings and without, in seconds
+python3 beat.py sound 2    # two whales of each side from the sound at NOAA, each file held against its SHA-256 first, 200 MB. Without the 2 all 44, 1.2 GB
+```
+
 ## What the tables cannot say
 
 **Losing marks at random can break too many histories.** With two isolated recordings added together, [six-click runs survived more often](../discoveries/six-in-mixtures.md) than the same number of random losses predicted. Click level helped on nine further pairs. These mixtures do not estimate the wild loss rate.
 
 - **A whale is a direction.** Whales closer than about 6 degrees can run into one row or swap clicks. A high `uneven` can be a sign of that, but nobody knows how many such rows it shows. A whale that is silent for more than a minute or two, or comes back in the next recording, gets a new number. So never add up whales over recordings.
 - **No row does not mean no whale.** A row needs about three minutes of steady clicks from one direction that moves by less than 3 degrees in 30 seconds. [A faint whale that clicks slowly is lost sooner](#how-faint-may-a-whale-be). A whale that is heard more briefly, or swims past close by, can have none. At Wilmington most are missing, as @GusevV1987 pointed out: of 188 recordings in which [#2559](../discoveries/shared-depth-elsewhere.md) gives a whale a depth, 128 have no row here. At Savannah Deep it is 35 of 138, at Blake Escarpment 163 of 1,197. Clicks are beamed forward as well, so a whale that turns away disappears, and noise hides faint ones: compare hours with a like background at one recorder.
-- **Some recordings cannot be used.** In 379 of them `noise` is above -40, and no whale could be followed: 234 at `WIL2020-371` between 9 January and 21 July 2021, 143 at `VAC2019-510` between 26 October 2019 and 14 July 2020. And at `VAC2018-506` the delays stop fitting the array at about 21:30 on 26 June 2018. Before that day the middle `fit` is 94, from then on 26. Do not count these as hours without whales. `usable` keeps 39 of the 949, in 31 hours, because their `fit` is still 70 or more. One of them has a likely whale, on 30 June.
+- **Some recordings cannot be used.** In 379 of them `noise` is above -40, and no whale could be followed: 234 at `WIL2020-371` between 9 January and 21 July 2021, 143 at `VAC2019-510` between 26 October 2019 and 14 July 2020. And at `VAC2018-506` the delays stop fitting the array at about 21:30 on 26 June 2018. Before that day the middle `fit` is 94, from then on 26. Do not count these as hours without whales. `usable` keeps 39 of the 949, in 31 hours, because their `fit` is still 70 or more. One of them has a whale, on 30 June, but that is [a propeller](#some-are-the-propeller-of-a-ship).
 - **At `VAC2019-510` June 2020 is no silence.** [A hydrophone had moved](#a-hydrophone-had-moved) on the 7th, and since then the tables miss nearly every whale. None of the last 810 recordings is `usable`
 - **The recordings are chosen.** They are those of [#2069](../theories/failed/start-stop.md): @abarsegov's program listened to the first 45 seconds of the first recording of every hour and took the hours with enough clicks. The folder `hours` shows what was left out. In 702 hours only some of the recordings are here. Without this folder you cannot count whales by hour of the day.
 - **Not every open recorder is here.** AEON has 15 more deployments inside the Gulf of Maine, 2021 to 2025, in the same archive (`aeon/audio/aeon2` to `aeon5-wib`). [#2233](../discoveries/gulf-course.md) used some.
