@@ -1,6 +1,6 @@
 """Independently recount the frozen support decision with exact rational clocks."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import csv
 from fractions import Fraction
 from itertools import groupby
@@ -12,6 +12,7 @@ from pathlib import Path
 
 SHA = "6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d"
 ACTIVE = ("CAS", "HPS", "MPS")
+COPY_FIELDS = ("depth_first", "pitch_first", "pausedur", "ICI_first", "ICI_med")
 
 
 def number(raw):
@@ -153,10 +154,108 @@ def recount(source):
     return events, counters, gap_splits
 
 
+def repeated_starts(source, private_path, scorer_audit):
+    """Reconcile surplus raw rows with the frozen timeline and keep locators off-tree."""
+    with source.open(encoding="utf-8-sig", newline="") as raw:
+        rows = list(enumerate(csv.DictReader(raw), start=2))
+    by_tag = defaultdict(list)
+    for record, row in rows:
+        by_tag[row["ind"]].append((record, row))
+
+    totals = Counter()
+    reasons = Counter()
+    locators = []
+    for tag, entries in sorted(by_tag.items()):
+        tag_rows = [row for _, row in entries]
+        cutoff = min((number(row["sfromtot"]) for row in tag_rows
+                      if row["ExposureType"] in ACTIVE), default=None)
+        blocks = {mark[0]: len(block) for block in partitions(tag_rows) for mark in block}
+        survives = {mark[0] for segment in across_segments(tag_rows) for mark in segment}
+        groups = defaultdict(list)
+        for record, row in entries:
+            groups[number(row["sfromtot"])].append((record, row))
+        for start, group in sorted(groups.items()):
+            if len(group) == 1:
+                continue
+            surplus = len(group) - 1
+            totals["groups"] += 1
+            totals["surplus"] += surplus
+            nonempty = defaultdict(list)
+            empty = []
+            for record, row in group:
+                duration = number(row["duration"])
+                count = number(row["ClickN"])
+                if duration is not None and 0 <= duration <= Fraction(1, 10**9) and count == 0:
+                    empty.append(record)
+                else:
+                    nonempty[duration, row["label"], row["ExposureType"], count].append((record, row))
+
+            record_groups = [[record for record, _ in copies] for copies in nonempty.values()]
+            disagreed = sorted({
+                field
+                for copies in nonempty.values() if len(copies) > 1
+                for field in (*COPY_FIELDS, "nextLabel")
+                if len({row[field] if field == "nextLabel" else number(row[field])
+                        for _, row in copies}) > 1
+            })
+            if cutoff is not None and start >= cutoff:
+                totals["cutoff_surplus"] += surplus
+                reason = "at_or_after_first_active_sonar"
+            else:
+                remaining = sum(map(len, nonempty.values()))
+                totals["empty_surplus"] += surplus - max(0, remaining - 1)
+                totals["copy_surplus"] += remaining - len(nonempty)
+                totals["collision_surplus"] += max(0, len(nonempty) - 1)
+                if not nonempty:
+                    reason = "all_rows_empty"
+                elif len(nonempty) > 1:
+                    reason = "same_start_collision"
+                elif blocks.get(start, 0) > 1:
+                    reason = "overlap_barrier"
+                elif start in survives:
+                    reason = "retained_mark"
+                elif next(iter(nonempty))[2] != "BP":
+                    reason = "non_bp_barrier"
+                else:
+                    reason = "outside_usable_timeline"
+                if remaining > len(nonempty):
+                    reasons[f"copy_{reason}"] += 1
+                    reasons["copy_next_label_disagreement"] += "nextLabel" in disagreed
+            reasons[reason] += 1
+            locators.append({
+                "tag": tag,
+                "start_seconds": str(start),
+                "source_records": [record for record, _ in group],
+                "empty_records": empty,
+                "same_signature_record_groups": record_groups,
+                "disagreed_fields": disagreed,
+                "timeline_disposition": reason,
+            })
+    assert totals["surplus"] == sum(totals[key] for key in (
+        "cutoff_surplus", "empty_surplus", "copy_surplus", "collision_surplus"
+    ))
+    assert totals["copy_surplus"] == scorer_audit["duplicate_surplus"]
+    assert reasons["same_start_collision"] == scorer_audit["collision"]
+    private_path.write_text(json.dumps({
+        "locator_convention": "One-based CSV record number, including the header as record 1",
+        "input_sha256": SHA,
+        "starts": locators,
+    }, indent=2) + "\n", encoding="utf-8")
+    print("REPEATED_STARTS " + " ".join(f"{key}={totals[key]}" for key in (
+        "groups", "surplus", "copy_surplus", "empty_surplus", "cutoff_surplus", "collision_surplus"
+    )))
+    print("REPEAT_DISPOSITIONS " + " ".join(f"{key}={reasons[key]}" for key in (
+        "retained_mark", "overlap_barrier", "all_rows_empty", "at_or_after_first_active_sonar",
+        "non_bp_barrier", "outside_usable_timeline", "copy_retained_mark", "copy_overlap_barrier",
+        "copy_non_bp_barrier", "copy_next_label_disagreement"
+    )))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("predictions", type=Path)
+    parser.add_argument("--repeated-starts", type=Path, metavar="PRIVATE_JSON")
     args = parser.parse_args()
     events, counts, gap_splits = recount(args.source)
     original = json.loads(args.predictions.read_text(encoding="utf-8"))
@@ -183,6 +282,8 @@ def main():
           f"dates_at_least_10={len(supported)} anchors_on_those_dates={sum(supported)}")
     print("GAP_REFUSALS " + " ".join(f"{key}={value}" for key, value in sorted(gap_splits.items())))
     print("DATE_COUNTS " + json.dumps(dict(sorted(per_date.items()))))
+    if args.repeated_starts:
+        repeated_starts(args.source, args.repeated_starts, source_counts)
 
 
 if __name__ == "__main__":
