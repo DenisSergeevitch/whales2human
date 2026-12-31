@@ -179,6 +179,8 @@ The [#3031 follow-up](https://github.com/DenisSergeevitch/whales2human/pull/3031
 
 The [#3231 follow-up](../../experiments/recheck-dominica-company-marker-trios/result.md) compared earlier company with independently measured nuclear-marker similarity. On 246 disagreements the equal-date hit rates were 47.5% and 30.0% (+17.4 points, −10.1 to +40.1). The one-hour subset gave +4.0 points. Direction remains unresolved on these reused photographs.
 
+The [#5401](https://github.com/DenisSergeevitch/whales2human/pull/5401) follow-up asked whether documenting an established alternative companion early predicts less later shared-cluster documentation for the same pair. Of 59 familiar and 28 weaker alternative opportunities, only 20 versus 4 had eligible later photos of both focal whales. The two arms did not overlap within any directed dyad and season after this filter. The forecast remains open. [Coverage and replay](../../experiments/recheck-alternative-companion/result.md)
+
 ## Credit
 
 Photographs, clusters and families: Christine Konrad, Timothy Frasier, Hal Whitehead, Shane Gero and the Dominica Sperm Whale Project ([photographs](https://zenodo.org/records/4937636), [families](https://zenodo.org/records/4932377), both CC0; [S1645B](../../SOURCES.md#s1645b-dominica-sighting-records), [S2511G](../../SOURCES.md#s2511g-dominica-family-table)).
