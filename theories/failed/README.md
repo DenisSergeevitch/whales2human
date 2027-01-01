@@ -18,6 +18,8 @@
 
 [T02 · A late fifth click did not justify delaying the next forecast](fifth-direction.md) · [#5130](https://github.com/DenisSergeevitch/whales2human/pull/5130)
 
+[T-5072 · Earlier calls and depth](still-carryover.md) · [#5563](https://github.com/DenisSergeevitch/whales2human/pull/5563) · Accounting for overlapping descents raised error from 2.495 to 6.074 m on 38 forecasts.
+
 [T-5072 follow-up · A fixed step deeper lost on 36 of 38 still-wearer forecasts](still-bouts.md) · [#5159](https://github.com/DenisSergeevitch/whales2human/pull/5159)
 
 [T-2736 · Within-caller repertoire shift did not dominate](named-repertoire-shift.md) · [#5256](https://github.com/DenisSergeevitch/whales2human/pull/5256). Across eight unit-year pairs the within-caller component was .1052 versus .1660 for shares and coverage.

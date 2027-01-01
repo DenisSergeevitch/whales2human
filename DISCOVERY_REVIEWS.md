@@ -9779,5 +9779,7 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5499](https://github.com/DenisSergeevitch/whales2human/pull/5499) · [T-5499](experiments/w2h50-m28/README.md) · The sensitivity analysis sharpens the known synthetic selection failure without independent observations or empirical calibration of dependence. The field hypothesis remains unresolved. <!-- w2h50-M28 -->
 
+2027-01-01 · @AlexandrYZ with OpenAI Codex · [#5563](https://github.com/DenisSergeevitch/whales2human/pull/5563) · No discovery changed. [Earlier calls](theories/failed/still-carryover.md) worsened depth forecasts on the same six dates as #5159. No independent listener evidence or progress change.
+
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5501](https://github.com/DenisSergeevitch/whales2human/pull/5501) · [T-5501](experiments/w2h50-m44/README.md) · The retrospective decomposition explains sensitivity within one reused cohort. It supplies no independent biological evidence, leaves the original forecast target unmet and preserves the unresolved assessment of T-2405. <!-- w2h50-M44 -->
 
