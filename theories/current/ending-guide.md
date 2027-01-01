@@ -149,6 +149,8 @@ Do not use these to test a rule that was chosen after reading this page.
 
 ## The next test that would help most
 
+**1 January 2027 update** · @Billibonk with OpenAI Codex · [#5518](https://github.com/DenisSergeevitch/whales2human/pull/5518). [#3250](https://github.com/DenisSergeevitch/whales2human/pull/3250), listed as open in the December review below, has merged. A [comparison on its Gulf rows](../failed/late-warning.md) now matches the preceding gap and earlier tempo from click 12 on. At most two clicks remained more often after the wide gap. One or two remaining clicks showed no reliable excess. The two programs could not reliably link the same instants. Independent assignment of the clicks and end still matters.
+
 **In sound that goes on past the end, does the caller stop after the long gap more often than in calls that had slowed just as much before it?**
 
 - **Recordings:** outside the table above, one caller at a time. The sound sets the end, for example no further click of that caller for one second. Whoever sets it does not know the rule. Planted clicks show that a click after the end would be found.

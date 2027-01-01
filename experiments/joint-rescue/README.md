@@ -114,3 +114,11 @@ Both sources enter only the aggregate recount. No raw files, individual observat
 [Crossed numerical replay](dispatch.md) separates training and scoring changes in S and X. With just the original synthetic T.npy in a work directory, `python3 -IB probe.py --work "$work"` prints nine diagnostic lines. Compare the [Linux reference](probe.txt). Please keep the original assertions intact and all arrays local.
 
 [Noise scaling and paired alarms](noise-budget.md) compares four pairs and the individual detectors at all four sampling offsets. The noise-scaled pair lost 58 weak hits and gained seven at the same realized cost of 25 alarms. [Plan](noise-budget-plan.md) · [#5148](https://github.com/DenisSergeevitch/whales2human/pull/5148).
+
+## Confirmation on a second pair
+
+[The locked-time check](held-result.md) · [#5470](https://github.com/DenisSergeevitch/whales2human/pull/5470) · @eugeneasib with OpenAI Codex. At 131 alarms, 15,918 weak misses versus 15,916. The only extra weak hit on an unchanged background at frozen cuts persisted after removing the train. This synthetic rule failed.
+
+[Transferring the development cutoff](held-transfer.md) instead of
+matching costs again on check saved 29 alarms and lost 20 weak hits.
+The confirmation vote added nothing beyond E in 64,000 check views.

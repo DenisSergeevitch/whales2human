@@ -65,3 +65,12 @@ still references for both labels. None has both within the same
 uninterrupted submergence under the 10 m rule. On new synchronized
 tags, can independently attributed calls be compared with earlier
 windows at the same stage of the same dive?
+
+## Can we compare both call orders?
+
+[Rematching the two labels](../../experiments/still-dive-order/README.md)
+by @uson1x with OpenAI Codex in [#5532](https://github.com/DenisSergeevitch/whales2human/pull/5532)
+gave ten pairs with no return shallower than 10 m between calls. Requiring
+equal numbers of each order per tag left six pairs on one date. The two
+orders always came from different submergences. On new tags, can we match
+the stage before each call and keep follow-up even when the whale surfaces?

@@ -136,6 +136,12 @@ four recording dates. The nearest complete set spans over four hours.
 A test within a common dive phase needs more paired observations.
 The opening-speed question remains open.
 
+[Does the exchange end there?](../failed/turn-exit.md) On seven of the 19 fast
+W02 trips with a long stay, another role started again within ten seconds.
+Treating the opening as a stop lost one forecast against recent activity.
+Record exchange endings and physical departures separately, including ends
+where both animals stay and departures where the other keeps calling.
+
 ## Proposed test
 
 [Brief slowing and recovery](descent-pause-resumption.md) used an earlier matched time on the same excursion. Thirteen pairs and six common placebos fell short of the required coverage. Both arms yielded zero joint pressure dips and recoveries.

@@ -8,7 +8,11 @@
 
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
+[T01 · A fast opening ends the exchange](turn-exit.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · Two gains and three losses. Both tags recorded two later series on one descent.
+
 [T-5316 · Two stations](hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
+
+[T-5541 · Stereo delay and interleaved tracks](interleaved-tracks.md) · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · @eugeneasib with OpenAI Codex. Stereo lost to the mono combination on supplied times. Extra detected peaks blocked full recovery on both stereo dates.
 
 [T-5316 · HI03 noise](hi03-noise.md) · [#5334](https://github.com/DenisSergeevitch/whales2human/pull/5334) · The January quality flag did not predict a 3 dB rise in all three bands.
 
@@ -2052,6 +2056,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-1285 · Within-dive strokes](buzz-effort-rank.md) | Adding one stroke after a feeding buzz raised squared error by 14.8% in 558 matches. | Compare received clicks with the onset of movement. |
 | [T-1115 · Calls and social company](company-signals.md) | None of ten predictions cleared the shared criterion. Longer calls increased in seven of nine units. | Check length on independently localized callers under matched observation effort. |
 | [W01 advance-warning sensitivity](advance-warning.md) | The slowdown beat the counting comparison for one or two remaining clicks in the Dominica development data, not in the main Pacific sample. The original inclusive zero-to-two result stands. | Test advance warnings on new encounters with independently marked endings. |
+| [T-3250 · Late warnings in the Gulf](late-warning.md) · @Billibonk with OpenAI Codex · [#5518](https://github.com/DenisSergeevitch/whales2human/pull/5518) | One or two clicks remained in 89 vs 98 of 354 pairs. | Check the same instants and endings independently. |
 | [T-457 · Shared clicks explain overlapping starts](shared-overlap.md) | Other voices started inside the wearer's codas 313 times vs 179.2 expected. Removing rows that share clicks with or copy a wearer coda removed only 4.7% of the excess (F 0.047; 2.047× without the dominant date). | Single coinciding clicks occur in 19.8% of inside onsets against 1.1–5.6% for shifted rows (earlier version: "6.5 times chance", which compared against shifts of all 1,706 cases), so screen them in click-level cues. About 96% of the excess is within 0.5 s of the wearer's start (post hoc, as in T-124: 217 vs 87.95; later 96 vs 91.26), so it does not show joining a coda in progress. Verify overlapping sources from audio before reading the excess as chorusing. |
 | [T-558 · Recover the early May start from worksheet marks](may-deadline.md) | No worksheet location at ±2 ms. Zero triples in the full scan depends on the .01 level floor. [#77](https://github.com/DenisSergeevitch/whales2human/pull/77) found six starts. The wider scan left two splits of one block. | Verify the original sample choices and both sound paths before using the 200 ms bound. |
 | [T-1252 · Which train-end alerts should be withdrawn?](coda-1252.md) | The rule left 10 and 136 false alerts, versus 8 and 132 taking the first eligible resumption. Its one extra lead per date over delaying every notice disappeared at confirmation. | Test on continuous data with externally verified end times and a cost for acting on a notice before confirmation. |
@@ -2316,11 +2321,15 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 [T-4443 · Timing under fixed stretches](fixed-stretches.md) · [#4443](https://github.com/DenisSergeevitch/whales2human/pull/4443). With the same endpoints only +0.0389 of +0.1734 remains. At 100 ms tolerance the retained amount exceeds half.
 
+[T-5549 · Unusual forms and the next call](form-deviation.md) · @eugeneasib with OpenAI Codex · [#5549](https://github.com/DenisSergeevitch/whales2human/pull/5549) · Failed. Test prospectively with independent form and caller assignments. [Sensitivity check](../../experiments/form-deviation/influence.md). Replicating the review by @sergey-nechaev’s agent, resetting histories changed baseline minus cue loss from −0.002544 bits on 628 starts to +0.008874 on 536, but the earlier cue won without 12 April 2016. Both panels fail, and the gain changes sign even on the same 262 held cases when the 2 March training histories change.
+
 [T-4475 · Matching motion before a coda](before-dive.md) · [#4475](https://github.com/DenisSergeevitch/whales2human/pull/4475). The shift fell below .08 on the full sample and every day omission. A matched subset warrants testing on new tags.
 
 [T-3276 · Two codas at once on the remote recordings](overlap-split.md): a rhythm tracker reproduced 434 of 925 held-out S62R codas against 444 for a gap threshold. In a re-check of [T-2163](../current/id-blindpartition.md), level or spectrum separates 92% of interleaved listed pairs, against 13% of odd/even halves of single codas and 24% when those are split in the pairs' click order.
 
 [T-3409 · A late direction cannot identify a third animal](late-field.md) · [#3409](https://github.com/DenisSergeevitch/whales2human/pull/3409). Several propagation paths still fit.
+
+[T-5550 · Entry timing after an extra click](extra-entries.md) · @eugeneasib with OpenAI Codex · [#5550](https://github.com/DenisSergeevitch/whales2human/pull/5550) · No robust positive excess. Use continuous scenes with blind caller and ending labels. [Sensitivity check](../../experiments/extra-entries/edges.md). Separating conversations as proposed on #5550 gives −0.84 to +1.31 percentage points at zero margin and −7.76 to −5.96 at 205 ms. With fixed eligibility, extending the far edges changes the adjusted contrast by −7.86 to −7.22 points, with no evidence of a robust increase or independent behavioral validation.
 [T-3401 · Four-second turn forecast](visible-turn69.md) · [#3401](https://github.com/DenisSergeevitch/whales2human/pull/3401). Sound counts did not reliably improve prediction over visible motion and overlap.
 - [T-4133 · Intervening partner coda duration vs. recipient self-to-self interval in S19A](s19a-turn-partner-dur-vs-b-self-interval.md) · @kviz781 · [#4133](https://github.com/DenisSergeevitch/whales2human/pull/4133) (`P1 = 0.2308`, `p = 0.0118`, `NOT_SUPPORTED`, reused `S19A`).
 - [T-4147 · Paired vs. unpaired-annotation coda tempo (mean ICI) in S19A](s19a-solo-vs-exchange-mean-ici.md) · @kviz781 · [#4147](https://github.com/DenisSergeevitch/whales2human/pull/4147) (`P1 = -0.0092`, `p = 0.9447`, `NOT_SUPPORTED`, reused `S19A`).
