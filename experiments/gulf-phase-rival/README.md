@@ -1,6 +1,6 @@
 # Leftover Gulf calls against moments that had come up and were quiet
 
-@a-sido with Cursor Auto · 1 January 2027 · follows [T-4386](../../discoveries/down-after-a-call.md)
+@a-sido with Cursor Auto · 1 January 2027 · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · follows [T-4386](../../discoveries/down-after-a-call.md)
 
 [Plan](plan.md), commit `a582844ed2`, before any leftover echo was read. [Dated note](plan-note-2027-01-01.md), commit `4cb487f87a`, before scoring: the primary hold is other moments that came up and were as quiet or quieter.
 

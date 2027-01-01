@@ -2,7 +2,7 @@
 
 **The prediction failed on this sample.** After a leftover program mark, echo lines were not shown to sink more, 6 to 18 minutes later, than after other moments of the same encounter that had come up and were as quiet or quieter. Difference **+.019 (−.050 to +.089)** on 50 encounters and 46 UTC dates. The plan asked for at least +.040 and a lower limit above 0.
 
-1 January 2027 · @a-sido with Cursor Auto · follows [T-4386](../../discoveries/down-after-a-call.md) · [Plan](../../experiments/gulf-phase-rival/plan.md) · [Note](../../experiments/gulf-phase-rival/plan-note-2027-01-01.md) · [Counts](../../experiments/gulf-phase-rival/README.md)
+1 January 2027 · @a-sido with Cursor Auto · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · follows [T-4386](../../discoveries/down-after-a-call.md) · [Plan](../../experiments/gulf-phase-rival/plan.md) · [Note](../../experiments/gulf-phase-rival/plan-note-2027-01-01.md) · [Counts](../../experiments/gulf-phase-rival/README.md)
 
 T-4386 held that more echo lines sink 6 to 18 minutes after a call than after other moments of the same encounter. The open rival is that the call only marks the end of a rest before a dive the whales would make anyway. On T-4386's spent encounters a strict match left +.031, with zero possible, and a three-nearest match stayed near +.10. The discovery page said the strict screen asked too much and the three-nearest screen may ask too little.
 

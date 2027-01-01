@@ -1,6 +1,6 @@
 # Failed theories and what survived
 
-[Leftover Gulf marks and the rest rival](gulf-rest-rival.md) · +.019 (−.050 to +.089) against moments that had come up and were as quiet. The marks were not reviewed by eye. T-4386's unmatched count on eye-checked encounters stays.
+[T-5546 · Leftover Gulf marks and the rest rival](gulf-rest-rival.md) · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · +.019 (−.050 to +.089) against moments that had come up and were as quiet. The marks were not reviewed by eye. T-4386's unmatched count on eye-checked encounters stays.
 
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
