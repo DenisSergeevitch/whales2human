@@ -120,3 +120,26 @@ views, including S01 and S14, out of the count.
 Recount independently, including artificial streams spanning the
 60 s boundary and exact ties. Keep all data outside Git. Only
 coverage and annotation times enter these checks.
+
+## 2027-01-01 · Check against the published version
+
+The original plan (`1eb517413`) and counts (`899750282`) preceded
+the [T-1816 result](https://github.com/DenisSergeevitch/whales2human/blob/514c8e6ad1e19ebe778febd87eb4511f0358f6b7/theories/failed/heard-codas-next-move.md).
+We have now seen that result and the counts by date above. This
+replay asks whether the selection issue applies to the published
+calendar. Keep the 13 dates, original S19A, tag limits and all rules
+fixed. Check the final plan's steps 1, 3, 4 and 7, and reproduce the
+counts. Leave the movement scores alone.
+
+One additional check on the existing date table, specified after
+seeing it: is there still a wait of at least a minute outside the
+tags touched by the following corrections? Omit a date if **any**
+line in [T-4592's list](https://github.com/DenisSergeevitch/whales2human/blob/78e117a12fc76c663f2fe64a19130b7ba9284e06/experiments/s19a-rows/rows.csv)
+maps to its scoring tag in the original S19A (header is line 1),
+even if that row would be filtered out. Also omit 115b and 134a,
+the two scoring tags with proposed later cutoffs in
+[#2572](https://github.com/DenisSergeevitch/whales2human/pull/2572),
+and 2 March 2015, where [#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)
+questions the conversation boundaries. Sum the first three count
+columns over the remaining dates. If none remain, this check is
+unresolved. It cannot give counts for a corrected 13-date sample.
