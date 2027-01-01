@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-2331 · Same-day depth exchange](../theories/failed/depth-other-file.md#replay) · [#5575](https://github.com/DenisSergeevitch/whales2human/pull/5575) · [Plan](depth-other-file/plan.md) · [Scores](depth-other-file/results.txt) · [Independent enumeration](depth-other-file/verification.txt)
+
 [T-5356 · SB02 coverage](stellwagen-flanks/README.md) · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · All 56 extended windows cross a file boundary.
 
 [T-5356 · Whole train loss](train-loss/README.md) · [Plan](train-loss/plan.md) · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · Run `python3 -I experiments/train-loss/replay.py` with NumPy. Expect INCONCLUSIVE.

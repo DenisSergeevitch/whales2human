@@ -1,0 +1,12 @@
+Synthetic agreement, reversal, cutoffs and recorder separation passed
+strict False history False 7200 absolute False 2975 18.28212 -35.51075 53.79287 -44.65181
+strict False history False 1800 absolute False 3378 15.67252 -15.00778 30.68030 -22.84404
+strict False history False 7200 absolute True 2975 18.28212 -33.03767 51.31978 -42.17873
+strict False history True 7200 absolute False 2975 1.21243 -0.55100 1.76343 -1.15721
+strict False history True 1800 absolute False 3378 0.96857 0.00718 0.96139 -0.47710
+strict False history True 7200 absolute True 2975 1.21243 -0.42165 1.63408 -1.02786
+strict True history False 7200 absolute False 881 14.93139 2.54448 12.38691 -4.92122
+strict True history True 7200 absolute False 881 3.27427 2.29143 0.98284 0.65430
+Strict file pool: 63 files before requiring another file
+original rows on strict files 2428 2.97506 -8.11714 11.09220 -9.60467
+strict rows with original slope 881 13.95599 -0.16244 14.11843 -7.14043
