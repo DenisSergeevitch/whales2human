@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5480 · Ranking rises](rise-ranking.md) · [#5587](https://github.com/DenisSergeevitch/whales2human/pull/5587) · Showing the model the recent coda flag fixed 13 rankings and spoiled 14.
+
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
 [T-5316 · Two stations](hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.
