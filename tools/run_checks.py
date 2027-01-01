@@ -25,6 +25,7 @@ CURATED_CHECKS = (
     "tools/test_answer_faults.py",
     "tools/test_as_published.py",
     "tools/test_audio_overlap.py",
+    "tools/test_audio_coverage.py",
     "tools/test_blinded_pilot.py",
     "tools/test_borrowed_faults.py",
     "tools/test_cards.py",

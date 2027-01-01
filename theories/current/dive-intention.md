@@ -31,6 +31,27 @@ listener was already descending ten seconds before click one in each case.
 Only six openings qualified for the onset test. No date had both speeds,
 so there were **zero matched pairs**. The test still needs new encounters.
 
+[With 180 s of follow-up on five paired dates](../../experiments/t01-onset/README.md),
+one fast opening and three slower ones still give no comparison within a
+pair of animals in the same direction. Even allowing any role on B, none
+of 331 distinct eligible fifth-click times on the tag grid preceded the
+specified descent. This last check was added after the score. Checking
+A alone cannot fix that gap if B's listed arrivals stay fixed.
+
+[Repeating the screen with a second annotation table](../../experiments/t01-onset/recovery.md)
+kept the same four decisions. With A fixed, allowing any arrival on B
+within the observed offsets expanded by one second gives no eligible
+start either. [Searching both recordings independently](../../experiments/t01-onset/both.md)
+found 23 nonoverlapping five-peak matches on 20 May 2018. Only two
+of 12 reference sequences survived intact under that rule. Neither
+file pair passed the timing check against the click-depth list. Seek
+paired sound with continuous pressure, pitch and verified clocks.
+
+[Checking all 27 S06 records](../../experiments/t01-onset/bundle.md)
+identified a partial case on 2 March 2015. The 061b clips project onto
+both movement tracks for 84 candidate prefixes. No 061c recording
+could verify the arrivals. Stereo channels belong to one recorder.
+
 A [20-minute stay check](calf-stay.md) found the potential recipients
 already 589 and 890 m deep in both cases where tempo beat their speed.
 The 12 outcomes also matched a forecast from prior depth and speed.

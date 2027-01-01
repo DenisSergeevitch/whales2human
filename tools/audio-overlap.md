@@ -8,6 +8,8 @@ A tool with one example. It says nothing about whales, opens no sound and no res
 
 ## Use it before you score
 
+If the producer can document complete logging periods, [check the search export for missing rows](audio-coverage.md) before interpreting an empty intersection.
+
 ```sh
 python3 -I tools/audio_overlap.py used.csv windows.csv --exclude target:search --exclude any:score
 ```

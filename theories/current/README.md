@@ -408,6 +408,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-2648 · Repeating the 90% test](borrow-repeat.md) · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · @ivanbaluta. At 0.7 with a stable mean, using the previous ten seconds reduced four-second correlation RMSE from 0.08117 to 0.06157 on 4,096 new synthetic records. It retained at least 90% of the known-mean gain in this setting. Does it retain 90% of the known-mean gain at 0.3 and 0.5?
 
+[T-5527 · Mistimed links with a stationary fit](shifted-point.md) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · @ivanbaluta · Of 45 mistimed links with four separate solutions, 42 passed the common fit. Can waveform agreement help on the seven shared B trains?
+
 [T-2648 · Ten or forty seconds of noise](longer-mean.md) · [#5210](https://github.com/DenisSergeevitch/whales2human/pull/5210) · @ivanbaluta. Forty seconds retained at least 90% of the known-mean gain at 0.3 and 0.5 in stable synthetic noise. Only at 0.3 did it clearly beat the last ten seconds. Does it still help when only the oldest thirty seconds have a different mean?
 
 [T-4957 · Donor whales in the calibration](beginnings-savannah-later.md#sensitivity-to-the-donor-whales) · @a-sido · [#5123](https://github.com/DenisSergeevitch/whales2human/pull/5123). Sensitivity analysis. The gap between odd and even weeks follows the donors (+30.8 points) more than the hosts (+2.7). Recovery is 88.0% with each donor once and 78.6% without 17 August 2020, so the calibration is fragile.
@@ -925,6 +927,8 @@ The [click-to-click check](../../experiments/recheck-mauritius-displacement/READ
 [T-3110 · Can we recover every emitter in a crowded mixture?](multi-split.md)
 
 For T01, check the [blinded inventory proposal](paired-data.md) before requesting new paired records. The [six paired-descent cases](paired-descent-sources.md) agree within the broader agreement between overlapping annotation exports.
+
+[Testing a new descent within 60 s](../../experiments/t01-onset/README.md) left one fast and three slower openings on different dates, with no within-direction contrast.
 
 The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md) retained support for all seven crossing periods when boundary uncertainty was allowed. Synchronized audio on new identified pairs would distinguish a direct cue from ongoing activity.
 
