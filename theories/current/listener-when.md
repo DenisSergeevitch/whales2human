@@ -19,6 +19,17 @@ The [separate observation about raw sensor inputs](https://github.com/DenisSerge
 by @lwroo concerns the movement baseline. Here we held sensor
 coverage fixed and removed coda ends.
 
+**2027-01-01 · What this changes for the next test.** The
+[movement guide](https://github.com/DenisSergeevitch/whales2human/blob/326a6b6de2795409a7784374fadbf33122c19166/theories/current/listener-summary.md#what-was-tried)
+reports the [negative result](https://github.com/DenisSergeevitch/whales2human/blob/514c8e6ad1e19ebe778febd87eb4511f0358f6b7/theories/failed/heard-codas-next-move.md)
+of T-1816. The real stream ranked 618th of 1,000, short of the
+required top 50. The maintainer's separate fit ranked it 645th.
+Those scores stand. They describe forecasts within exchanges
+selected after the fact. For a live test, log the decision to
+forecast **before** the next call or movement can affect inclusion.
+Count usable moments again under that rule before deciding how much
+new recording time to reserve.
+
 ## What makes a moment count?
 
 Take second **10,715 on sw103a, 2016-04-12**. Another whale's
@@ -117,6 +128,36 @@ Missing marks, particularly [near the surface](deaf-surface.md),
 do not establish silence. The marks do not identify the intended
 listener or establish when it heard a direct arrival. The on-tag
 limits are estimates from [#1632](https://github.com/DenisSergeevitch/whales2human/pull/1632).
+
+## Does this still apply to the published test?
+
+Yes, for the calendar as scored. The [final plan](https://github.com/DenisSergeevitch/whales2human/blob/01040dacd5abd343a8c0baf0f147d841617c1fd9/experiments/listener-plan/plan.md)
+kept the same 13 rows, the end times, the 16-step minimum and the
+displacement rule for the real stream. The [published program](https://github.com/DenisSergeevitch/whales2human/blob/514c8e6ad1e19ebe778febd87eb4511f0358f6b7/experiments/listener-plan/listener.py#L87-L134)
+applies the extra distance check only when moving an already
+displaced stream. The real comparison starts with `moved=None`.
+The change to how the movement model reads the sensors left the
+coverage screens used here intact.
+
+The counts reproduce the **original annotations**. The corrections
+in [T-4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)
+touch 10 of our 13 tags, including the longest-wait example. The
+later cutoffs proposed in [#2572](https://github.com/DenisSergeevitch/whales2human/pull/2572)
+touch 115b and 134a. Separate conversation boundaries on 2 March
+2015 are under review in [#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313).
+Omitting that date alone leaves 859 of 1,130 moments waiting,
+150 for at least a minute.
+
+After seeing the counts we [specified a check](../../experiments/listener-when-plan.md#2027-01-01--check-against-the-published-version)
+excluding all those tags. Match each of the 76 line numbers to
+its tag as in the plan. Only 2015-04-10 and 2016-05-12 remain.
+Add their rows above: **93 of 123** moments need a later end
+(68 + 25), **14** by at least a minute (9 + 5). Thus the wait
+also occurs outside the flagged tags. Its frequency under corrected
+annotations on all 13 dates remains unknown. All times here are
+relative to one tag, so shifting its absolute clock by an hour
+does not change the comparison. We used no heading angles or
+phase labels as forecasts.
 
 ## Replay
 
