@@ -63,7 +63,9 @@ An effect that was picked by luck mostly shrinks when it is asked again. This on
 
 *How to read it: "difference" is the net way after the call less that after the moments it is held against, with 95% limits.*
 
-The last row asks rather too much: its moments came up more and are quieter than the calls themselves. The third may ask too little, for whales that rest are silent. So a call goes along with the turn, and we cannot say that it tells more than the turn itself. The starts of lines at the surface say the same: 15 after 100 calls and 14 after 100 moments of the last row. Tags point the same way: by the plan of [#4413](https://github.com/DenisSergeevitch/whales2human/pull/4413) whales go down (+.33) from the points of a dive at which they call, even when nobody calls.
+The last row asks rather too much: its moments came up more and are quieter than the calls themselves. The third may ask too little, for whales that rest are silent. So a call goes along with the turn, and we cannot say that it tells more than the turn itself.
+
+On 1 January 2027 leftover program marks, at least 6 hours from every encounter scored here and on UTC dates those encounters did not use, were held against other moments that had come up and were as quiet or quieter ([plan](../experiments/gulf-phase-rival/plan.md), [counts](../experiments/gulf-phase-rival/README.md)). The difference was +.019 (−.050 to +.089) on 50 encounters. None of those marks had been reviewed by eye, and their unmatched difference was only +.028. The held unmatched count on the 73 eye-checked encounters is unchanged. Whether eye-checked calls beat a like moment of rest stays open. The starts of lines at the surface say the same: 15 after 100 calls and 14 after 100 moments of the last row. Tags point the same way: by the plan of [#4413](https://github.com/DenisSergeevitch/whales2human/pull/4413) whales go down (+.33) from the points of a dive at which they call, even when nobody calls.
 
 ## Is it the caller?
 
