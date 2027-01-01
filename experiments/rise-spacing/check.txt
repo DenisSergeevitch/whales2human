@@ -1,0 +1,11 @@
+seconds capacity schedules best_B-C largest_omission_B-C
+30 84 483729408000 -0.005350199 -0.002276359
+40 67 125320745189376000 -0.003666882 +0.002219526
+C minus B decisions by mark, minimum and maximum
+hit all 0 1
+hit 0 0 1
+hit 1 0 0
+false_alarm all 1 4
+false_alarm 0 2 4
+false_alarm 1 -1 0
+Synthetic spacing, ties, agreement and competing gains passed

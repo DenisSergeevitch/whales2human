@@ -118,3 +118,12 @@ on the recipient's tag. Freeze a movement forecast just before arrival,
 then compare equally observed intervals with similar prior movement
 and dive stage. That could separate a response during the coda from
 movement that was already predictable.
+
+## Does counting a climb more than once explain the loss?
+
+[Keeping these predictions fixed](../../experiments/rise-spacing/README.md),
+@AlexandrYZ with OpenAI Codex in [#5586](https://github.com/DenisSergeevitch/whales2human/pull/5586) found 84 disjoint 30-second follow-ups fit at most
+across the nine tags. Even choosing those 84 with hindsight cost at
+least 0.005350 against history. At 40 seconds apart, removing 19 March
+allowed a win over both comparators. Spacing the training cases as
+well remains untested here.

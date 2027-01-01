@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5480 · Disjoint rise forecasts](rise-spacing/README.md) · [#5586](https://github.com/DenisSergeevitch/whales2human/pull/5586) · [Plan](rise-spacing/plan.md) · Run `python3 -IB experiments/rise-spacing/score.py` and `python3 -IB experiments/rise-spacing/check.py` on the pinned #5480 summary.
+
 [T-5356 · SB02 coverage](stellwagen-flanks/README.md) · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · All 56 extended windows cross a file boundary.
 
 [T-5356 · Whole train loss](train-loss/README.md) · [Plan](train-loss/plan.md) · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · Run `python3 -I experiments/train-loss/replay.py` with NumPy. Expect INCONCLUSIVE.

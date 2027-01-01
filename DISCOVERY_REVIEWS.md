@@ -9818,3 +9818,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-01 · @lebedevilya with an AI agent · [#5505](https://github.com/DenisSergeevitch/whales2human/pull/5505) · No discovery changed. An [audit of our records](experiments/pacific-steps-later/README.md) ran 71 of 72 studies that T-3399 did not cover without the coarsely timed Pacific rows: two study verdicts change and neither changes when the steps are only smoothed. Nothing new about whales, and no translation check moves.
 
+
+2027-01-02 · @AlexandrYZ with OpenAI Codex · [#5586](https://github.com/DenisSergeevitch/whales2human/pull/5586) · No discovery changed. [T-5480 · Disjoint rise forecasts](experiments/rise-spacing/README.md) bounds a failed model comparison on the same six dates. No new caller or listener evidence and no progress change.
