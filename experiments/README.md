@@ -69063,3 +69063,14 @@ for w in 0 1 2 3 4 5 6 7 8 9; do python3 -I $E/tags.py CODAS.csv clall.txt S06 $
 for w in 1 2 3 6 7 8 9; do python3 -I $E/quieter.py laid $D CODAS.csv clall.txt S06 $w 200 8; done | diff - $E/quieter-laid.txt && echo the same     # a quarter of an hour with 8 processes: question 1 with a stricter silence
 ```
 
+### T-5692 · Male slow-click onset steering across 6 Atlantic sites (`experiments/sadeon-slow-click-onset-steering/`)
+
+- **PR:** [#5692](https://github.com/DenisSergeevitch/whales2human/pull/5692) (@kviz781, 2027-01-02)
+- **Verdict:** `NOT_SUPPORTED` ([theories/failed/sadeon-slow-click-onset-steering.md](../theories/failed/sadeon-slow-click-onset-steering.md))
+- **Replay:**
+  ```bash
+  D=$(mktemp -d)
+  python3 experiments/sadeon-slow-click-onset-steering/score.py --self-test
+  python3 experiments/sadeon-slow-click-onset-steering/score.py --json-out "$D/out.json"
+  python3 experiments/sadeon-slow-click-onset-steering/check.py --json-in "$D/out.json"
+  ```
