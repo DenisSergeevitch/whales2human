@@ -1,0 +1,189 @@
+meta.plan_sha256 be9665424cb1386832a4af0d2249c2a9a5f34648c0025f5193b47e3384f7a0ed
+meta.manifest_sha256 b03a9f936854b82755501a5cf69f731c9dd0f940acfb19225c576fd6b2f52d93
+meta.gero2016_sha256 c7061951c06aefeb19e14c55660b0dc12a76739fb524f06d7fbbb0d51feae61c
+meta.s01_dc_sha256 53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45
+meta.s01_dlg_sha256 1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2
+meta.s28v_sha256 0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8
+modA.gero_rows 4930
+modA.max_ici_columns 9
+modA.structural_max_clicks 10
+modA.max_min_filter_applied false
+modA.anomaly.negative_ici_rows 0
+modA.anomaly.interior_zero_rows 0
+modA.anomaly.sub_15ms_rows 13
+modA.anomaly.nclicks_typename_mismatch_rows 0
+modA.anomaly.native_date_missing_rows 4930
+modA.anomaly.cv_pop_lt_5pct_rows 721
+modA.anomaly.cv_pop_lt_5pct_EC1 138
+modA.anomaly.cv_pop_lt_5pct_EC2 583
+modA.anomaly.cv_pop_lt_5pct_regular_type 631
+modA.anomaly.cv_pop_lt_5pct_nonregular_type 90
+modA.anomaly.max_ge_2p6_min_rows 575
+modA.anomaly.internal_exact_dup_within_unit 2
+modA.anomaly.internal_exact_dup_across_units 2
+modA.anomaly.internal_exact_dup_cross_unit_only 0
+modA.anomaly.internal_near_copy_2ms_within_unit 115
+modA.anomaly.internal_exact_dup_pairs 1112/1125:U3,3381/3386:U8
+modA.direct_id_vs_s01 present=4930 n_match=4930 unit_bijection=4930 le_1e9=4930 le_1e6=4930 le_1e4=4930 max_abs_diff=0.000000000
+modA.match_exact.s01_2005_2012 multiset=4930 set=4930
+modA.match_exact.s01_2014_2016 multiset=0 set=0
+modA.match_exact.s01_all multiset=4930 set=4930
+modA.match_exact.s01_dialogues multiset=0 set=0
+modA.match_exact.s28v_full multiset=4534 set=4534
+modA.match_exact.s28v_less25 multiset=337 set=337
+modA.match_exact.s28v_all multiset=4871 set=4871
+modA.match_exact.union_s01_s28v multiset=4930 set=4930
+modA.match_residual.s01_all tol_1e4=0 tol_2e3=0
+modA.match_residual.s01_dialogues tol_1e4=0 tol_2e3=149
+modA.match_residual.s28v_all tol_1e4=0 tol_2e3=13
+modA.match_residual.union_s01_s28v tol_1e4=0 tol_2e3=0
+modA.s28v_matched_loc.CAR 61
+modA.s28v_matched_loc.DOM 4810
+modA.s28v_matched_year.2005 401
+modA.s28v_matched_year.2007 40
+modA.s28v_matched_year.2008 1029
+modA.s28v_matched_year.2009 285
+modA.s28v_matched_year.2010 2574
+modA.s28v_matched_year.2011 116
+modA.s28v_matched_year.2012 426
+modA.unit.1 rows=273 s01_clan=EC1 s01_unit=A s01_matched=273 frac=1.000000 verified_dominica=true
+modA.unit.2 rows=336 s01_clan=EC1 s01_unit=D s01_matched=336 frac=1.000000 verified_dominica=true
+modA.unit.3 rows=1207 s01_clan=EC1 s01_unit=F s01_matched=1207 frac=1.000000 verified_dominica=true
+modA.unit.4 rows=511 s01_clan=EC1 s01_unit=J s01_matched=511 frac=1.000000 verified_dominica=true
+modA.unit.5 rows=296 s01_clan=EC1 s01_unit=N s01_matched=296 frac=1.000000 verified_dominica=true
+modA.unit.6 rows=302 s01_clan=EC1 s01_unit=R s01_matched=302 frac=1.000000 verified_dominica=true
+modA.unit.7 rows=382 s01_clan=EC1 s01_unit=T s01_matched=382 frac=1.000000 verified_dominica=true
+modA.unit.8 rows=279 s01_clan=EC1 s01_unit=U s01_matched=279 frac=1.000000 verified_dominica=true
+modA.unit.9 rows=530 s01_clan=EC1 s01_unit=V s01_matched=530 frac=1.000000 verified_dominica=true
+modA.unit.10 rows=388 s01_clan=EC2 s01_unit=P s01_matched=388 frac=1.000000 verified_dominica=true
+modA.unit.11 rows=426 s01_clan=EC2 s01_unit=K s01_matched=426 frac=1.000000 verified_dominica=true
+modA.partition.DOMINICA_OVERLAP 4930
+modA.partition.DOMINICA_NEW_OR_UNMATCHED 0
+modA.partition.NON_DOMINICA_NOVEL 0
+modA.ambiguous_date_matches 0
+modA.inherited_s01_dates 83
+modA.verdict COMPLETE_OVERLAP_WITH_S01_2005_2012
+modA.type_drift paired=4930 exact_ci_match=3790 total_diff=1140 exact_ci_rate=0.768763 both_noise=248 both_noise_diff_string=248 gero_noise_to_s01_named=76 gero_named_to_s01_noise=92 named_to_other_named=724
+modA.type_drift_top.1 gero=4:1+3D s01=4D count=217
+modA.type_drift_top.2 gero=7:7D s01=7D1 count=152
+modA.type_drift_top.3 gero=6:61 s01=6i count=144
+modA.type_drift_top.4 gero=5:NOISE s01=5-NOISE count=114
+modA.type_drift_top.5 gero=6:699 s01=6-NOISE count=83
+modA.type_drift_top.6 gero=4:1+31 s01=1+32 count=72
+modA.type_drift_top.7 gero=5:1+1+3 s01=5-NOISE count=65
+modA.type_drift_top.8 gero=6:62 s01=6R count=63
+modA.type_drift_top.9 gero=8:NOISE s01=8R count=42
+modA.type_drift_top.10 gero=4:1+32 s01=1+31 count=37
+modA.type_drift_top.11 gero=3:1+2 s01=3D count=23
+modA.type_drift_top.12 gero=4:Noise s01=4-NOISE count=17
+modB.NON_DOMINICA_NOVEL.intake raw=0 drop_inelig=0 drop_dup=0 kept=0 clusters_total=0 usable_clusters=0 codas_usable=0
+modB.NON_DOMINICA_NOVEL.primary r=NA r_ci95=NA,NA r_boot_valid=0 beta=NA p_perm=NA r2_lodo=NA r2_ci95=NA,NA r2_boot_valid=0 lodo_scored=0 lodo_skipped_zero_var=0
+modB.NON_DOMINICA_NOVEL.uncond r_uncond=NA r_uncond_ci95=NA,NA ru_boot_valid=0 r2_uncond=NA u_skipped_zero_var=0 r_x_ln_nminus1=NA
+modB.NON_DOMINICA_NOVEL.drop_largest cluster=NA dropped=0 r=NA r2_lodo=NA status=CANNOT_TELL
+modB.NON_DOMINICA_NOVEL.verdict NO_NOVEL_DATA
+modC1.NON_DOMINICA_NOVEL.counts total5=0 left=0 middle=0 right=0 outside=0 near2ms_total5=0 near2ms_left=0 near2ms_middle=0 near2ms_right=0
+modC1.NON_DOMINICA_NOVEL.band_alone band_mean=NA first_gap=NA band_mean_plus_first_gap=NA first_gap_over_band_mean=NA
+modC1.NON_DOMINICA_NOVEL.left.status NO_DATA total_clusters=0 usable_clusters=0 codas_usable=0
+modC1.NON_DOMINICA_NOVEL.middle.status NO_DATA total_clusters=0 usable_clusters=0 codas_usable=0
+modC1.NON_DOMINICA_NOVEL.right.status NO_DATA total_clusters=0 usable_clusters=0 codas_usable=0
+modB.DOMINICA_NEW_OR_UNMATCHED.intake raw=0 drop_inelig=0 drop_dup=0 kept=0 clusters_total=0 usable_clusters=0 codas_usable=0
+modB.DOMINICA_NEW_OR_UNMATCHED.primary r=NA r_ci95=NA,NA r_boot_valid=0 beta=NA p_perm=NA r2_lodo=NA r2_ci95=NA,NA r2_boot_valid=0 lodo_scored=0 lodo_skipped_zero_var=0
+modB.DOMINICA_NEW_OR_UNMATCHED.uncond r_uncond=NA r_uncond_ci95=NA,NA ru_boot_valid=0 r2_uncond=NA u_skipped_zero_var=0 r_x_ln_nminus1=NA
+modB.DOMINICA_NEW_OR_UNMATCHED.drop_largest cluster=NA dropped=0 r=NA r2_lodo=NA status=CANNOT_TELL
+modB.DOMINICA_NEW_OR_UNMATCHED.verdict NO_NOVEL_DATA
+modB.DOMINICA_OVERLAP_ALL.intake raw=4930 drop_inelig=59 drop_dup=2 kept=4869 clusters_total=83 usable_clusters=82 codas_usable=4798
+modB.DOMINICA_OVERLAP_ALL.primary r=0.857743 r_ci95=0.798776,0.909675 r_boot_valid=2000 beta=0.599594 p_perm=0.000500 r2_lodo=0.730080 r2_ci95=0.685205,0.780156 r2_boot_valid=2000 lodo_scored=4869 lodo_skipped_zero_var=0
+modB.DOMINICA_OVERLAP_ALL.uncond r_uncond=0.679517 r_uncond_ci95=0.593011,0.743634 ru_boot_valid=2000 r2_uncond=0.511056 u_skipped_zero_var=0 r_x_ln_nminus1=-0.379672
+modB.DOMINICA_OVERLAP_ALL.drop_largest cluster=2012-06-03 dropped=363 r=0.853871 r2_lodo=0.742509 status=PASS
+modB.DOMINICA_OVERLAP_ALL.verdict DESCRIPTIVE_CONTROL_SPENT_S01_PASS
+modB.DOMINICA_OVERLAP_EC1.intake raw=4116 drop_inelig=58 drop_dup=2 kept=4056 clusters_total=78 usable_clusters=77 codas_usable=3987
+modB.DOMINICA_OVERLAP_EC1.primary r=0.853658 r_ci95=0.785505,0.907328 r_boot_valid=2000 beta=0.591944 p_perm=0.000500 r2_lodo=0.757633 r2_ci95=0.676916,0.823128 r2_boot_valid=2000 lodo_scored=4056 lodo_skipped_zero_var=0
+modB.DOMINICA_OVERLAP_EC1.uncond r_uncond=0.684667 r_uncond_ci95=0.594994,0.752733 ru_boot_valid=2000 r2_uncond=0.537661 u_skipped_zero_var=0 r_x_ln_nminus1=-0.391012
+modB.DOMINICA_OVERLAP_EC1.drop_largest cluster=2010-03-04 dropped=314 r=0.851452 r2_lodo=0.755474 status=PASS
+modB.DOMINICA_OVERLAP_EC1.verdict DESCRIPTIVE_CONTROL_SPENT_S01_PASS
+modB.DOMINICA_OVERLAP_EC2.intake raw=814 drop_inelig=1 drop_dup=0 kept=813 clusters_total=5 usable_clusters=5 codas_usable=811
+modB.DOMINICA_OVERLAP_EC2.primary r=0.914120 r_ci95=0.880752,0.944120 r_boot_valid=2000 beta=0.707390 p_perm=0.000500 r2_lodo=0.783770 r2_ci95=0.713937,0.863488 r2_boot_valid=2000 lodo_scored=813 lodo_skipped_zero_var=0
+modB.DOMINICA_OVERLAP_EC2.uncond r_uncond=0.623524 r_uncond_ci95=0.328048,0.704640 ru_boot_valid=2000 r2_uncond=0.383370 u_skipped_zero_var=0 r_x_ln_nminus1=-0.342202
+modB.DOMINICA_OVERLAP_EC2.drop_largest cluster=2012-06-03 dropped=363 r=0.887354 r2_lodo=0.768739 status=CANNOT_TELL
+modB.DOMINICA_OVERLAP_EC2.verdict DESCRIPTIVE_CONTROL_SPENT_S01_CANNOT_TELL
+modB.DOMINICA_OVERLAP_NATIVE_UNIT.intake raw=4930 drop_inelig=59 drop_dup=2 kept=4869 clusters_total=11 usable_clusters=11 codas_usable=4865
+modB.DOMINICA_OVERLAP_NATIVE_UNIT.primary r=0.875844 r_ci95=0.814522,0.915509 r_boot_valid=2000 beta=0.595322 p_perm=0.000500 r2_lodo=0.713427 r2_ci95=0.652806,0.776690 r2_boot_valid=2000 lodo_scored=4869 lodo_skipped_zero_var=0
+modB.DOMINICA_OVERLAP_NATIVE_UNIT.uncond r_uncond=0.700773 r_uncond_ci95=0.588178,0.772321 ru_boot_valid=2000 r2_uncond=0.517627 u_skipped_zero_var=0 r_x_ln_nminus1=-0.356590
+modB.DOMINICA_OVERLAP_NATIVE_UNIT.drop_largest cluster=U3 dropped=1181 r=0.863013 r2_lodo=0.722626 status=PASS
+modB.DOMINICA_OVERLAP_NATIVE_UNIT.verdict DESCRIPTIVE_CONTROL_SPENT_S01_PASS
+modC1.DOMINICA_OVERLAP_ALL.counts total5=3388 left=786 middle=865 right=789 outside=948 near2ms_total5=3345 near2ms_left=779 near2ms_middle=843 near2ms_right=789
+modC1.DOMINICA_OVERLAP_ALL.band_alone band_mean=0.362788 first_gap=0.750232 band_mean_plus_first_gap=0.829467 first_gap_over_band_mean=0.732376
+modC1.DOMINICA_OVERLAP_ALL.left.main rows=786 total_clusters=44 usable_clusters=35 codas_usable=777 lodo_scored=786 lodo_skipped_zero_var=0 r2=0.961150 r2_ci95=0.953173,0.967039 null_r2_med=0.871297 null_r2_p95=0.882500 r2_excess=0.089853 excess_ci95=0.077755,0.099031 r=0.906981 null_r_med=0.728287 p_bc=0.001000 swaps_made=6216502 swaps_offered=9541667 swap_rate=0.651511 pass_5649=true pass_excess=true status=DESCRIPTIVE_CONTROL_SPENT_S01
+modC1.DOMINICA_OVERLAP_ALL.left.sens200 null_r2_med=0.870353 r2_excess=0.090797 p_bc=0.002000 swaps_made=12407217 swaps_offered=19063541 swap_rate=0.650835
+modC1.DOMINICA_OVERLAP_ALL.left.drop_largest cluster=2012-06-03 dropped=280 r2=0.952967 null_r2_med=0.886735 r2_excess=0.066232 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.left.near2ms rows=779 r2=0.960969 null_r2_med=0.870312 r2_excess=0.090656 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.left.lower_half med_dur=1.081250 rows=393 total_clusters=43 usable_clusters=34 r2=0.939545 null_r2_med=0.928051 r2_excess=0.011494 r=0.841513 p_bc=0.004000
+modC1.DOMINICA_OVERLAP_ALL.left.upper_half med_dur=1.081250 rows=393 total_clusters=6 usable_clusters=6 r2=0.905646 null_r2_med=0.278353 r2_excess=0.627292 r=0.950740 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.left.upper_half.composition EC2:5R3:369,EC2:NOISE:14,EC1:5R3:10
+modC1.DOMINICA_OVERLAP_ALL.middle.main rows=865 total_clusters=66 usable_clusters=62 codas_usable=861 lodo_scored=865 lodo_skipped_zero_var=0 r2=0.900114 r2_ci95=0.870993,0.922514 null_r2_med=0.890175 null_r2_p95=0.894717 r2_excess=0.009939 excess_ci95=0.003690,0.016700 r=0.925755 null_r_med=0.915511 p_bc=0.001000 swaps_made=6016387 swaps_offered=10413209 swap_rate=0.577765 pass_5649=true pass_excess=false status=DESCRIPTIVE_CONTROL_SPENT_S01
+modC1.DOMINICA_OVERLAP_ALL.middle.sens200 null_r2_med=0.889820 r2_excess=0.010294 p_bc=0.002000 swaps_made=12018574 swaps_offered=20806182 swap_rate=0.577644
+modC1.DOMINICA_OVERLAP_ALL.middle.drop_largest cluster=2010-02-03 dropped=71 r2=0.903077 null_r2_med=0.894145 r2_excess=0.008932 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.middle.near2ms rows=843 r2=0.899716 null_r2_med=0.889596 r2_excess=0.010120 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.middle.lower_half med_dur=0.338200 rows=433 total_clusters=48 usable_clusters=44 r2=0.057963 null_r2_med=0.051751 r2_excess=0.006213 r=-0.304258 p_bc=0.416000
+modC1.DOMINICA_OVERLAP_ALL.middle.upper_half med_dur=0.338200 rows=432 total_clusters=60 usable_clusters=53 r2=0.908200 null_r2_med=0.890000 r2_excess=0.018201 r=0.916173 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.right.main rows=789 total_clusters=53 usable_clusters=49 codas_usable=785 lodo_scored=789 lodo_skipped_zero_var=0 r2=0.867281 r2_ci95=0.742892,0.928243 null_r2_med=0.724514 null_r2_p95=0.740195 r2_excess=0.142768 excess_ci95=0.090011,0.204747 r=0.909331 null_r_med=0.786629 p_bc=0.001000 swaps_made=5105032 swaps_offered=9539265 swap_rate=0.535160 pass_5649=true pass_excess=true status=DESCRIPTIVE_CONTROL_SPENT_S01
+modC1.DOMINICA_OVERLAP_ALL.right.sens200 null_r2_med=0.724028 r2_excess=0.143253 p_bc=0.002000 swaps_made=10194792 swaps_offered=19060550 swap_rate=0.534863
+modC1.DOMINICA_OVERLAP_ALL.right.drop_largest cluster=2008-04-19 dropped=76 r2=0.867478 null_r2_med=0.737992 r2_excess=0.129486 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.right.near2ms rows=789 r2=0.867281 null_r2_med=0.724374 r2_excess=0.142908 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.right.lower_half med_dur=1.004500 rows=395 total_clusters=43 usable_clusters=36 r2=0.768838 null_r2_med=0.700572 r2_excess=0.068266 r=0.845900 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_ALL.right.upper_half med_dur=1.004500 rows=394 total_clusters=36 usable_clusters=33 r2=0.698181 null_r2_med=0.417332 r2_excess=0.280848 r=0.771266 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.counts total5=2775 left=232 middle=863 right=778 outside=902 near2ms_total5=2742 near2ms_left=230 near2ms_middle=841 near2ms_right=778
+modC1.DOMINICA_OVERLAP_EC1.band_alone band_mean=0.409848 first_gap=0.790132 band_mean_plus_first_gap=0.820066 first_gap_over_band_mean=0.695105
+modC1.DOMINICA_OVERLAP_EC1.left.main rows=232 total_clusters=39 usable_clusters=30 codas_usable=223 lodo_scored=232 lodo_skipped_zero_var=0 r2=0.840251 r2_ci95=0.733249,0.908927 null_r2_med=0.828687 null_r2_p95=0.840801 r2_excess=0.011564 excess_ci95=-0.002474,0.032362 r=0.850198 null_r_med=0.834993 p_bc=0.057000 swaps_made=1501043 swaps_offered=2648030 swap_rate=0.566853 pass_5649=false pass_excess=false status=DESCRIPTIVE_CONTROL_SPENT_S01
+modC1.DOMINICA_OVERLAP_EC1.left.sens200 null_r2_med=0.829038 r2_excess=0.011213 p_bc=0.070000 swaps_made=2995881 swaps_offered=5289570 swap_rate=0.566375
+modC1.DOMINICA_OVERLAP_EC1.left.drop_largest cluster=2010-04-02 dropped=23 r2=0.861913 null_r2_med=0.849321 r2_excess=0.012591 p_bc=0.049000
+modC1.DOMINICA_OVERLAP_EC1.left.near2ms rows=230 r2=0.839479 null_r2_med=0.827753 r2_excess=0.011725 p_bc=0.060000
+modC1.DOMINICA_OVERLAP_EC1.left.lower_half med_dur=0.494650 rows=116 total_clusters=34 usable_clusters=24 r2=0.555041 null_r2_med=0.581770 r2_excess=-0.026729 r=0.730500 p_bc=0.949000
+modC1.DOMINICA_OVERLAP_EC1.left.upper_half med_dur=0.494650 rows=116 total_clusters=18 usable_clusters=15 r2=0.757276 null_r2_med=0.752794 r2_excess=0.004482 r=0.763294 p_bc=0.389000
+modC1.DOMINICA_OVERLAP_EC1.middle.main rows=863 total_clusters=65 usable_clusters=61 codas_usable=859 lodo_scored=863 lodo_skipped_zero_var=0 r2=0.899917 r2_ci95=0.872016,0.922992 null_r2_med=0.889623 null_r2_p95=0.894271 r2_excess=0.010295 excess_ci95=0.004025,0.017113 r=0.926029 null_r_med=0.915486 p_bc=0.001000 swaps_made=5994076 swaps_offered=10390747 swap_rate=0.576867 pass_5649=true pass_excess=false status=DESCRIPTIVE_CONTROL_SPENT_S01
+modC1.DOMINICA_OVERLAP_EC1.middle.sens200 null_r2_med=0.889873 r2_excess=0.010044 p_bc=0.002000 swaps_made=11969815 swaps_offered=20757696 swap_rate=0.576645
+modC1.DOMINICA_OVERLAP_EC1.middle.drop_largest cluster=2010-02-03 dropped=71 r2=0.902885 null_r2_med=0.894132 r2_excess=0.008753 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.middle.near2ms rows=841 r2=0.899520 null_r2_med=0.889067 r2_excess=0.010452 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.middle.lower_half med_dur=0.338000 rows=432 total_clusters=48 usable_clusters=44 r2=0.059013 null_r2_med=0.046302 r2_excess=0.012710 r=-0.304335 p_bc=0.345000
+modC1.DOMINICA_OVERLAP_EC1.middle.upper_half med_dur=0.338000 rows=431 total_clusters=59 usable_clusters=52 r2=0.909436 null_r2_med=0.891303 r2_excess=0.018132 r=0.918662 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.right.main rows=778 total_clusters=52 usable_clusters=48 codas_usable=774 lodo_scored=778 lodo_skipped_zero_var=0 r2=0.866800 r2_ci95=0.737716,0.929216 null_r2_med=0.722098 null_r2_p95=0.737215 r2_excess=0.144702 excess_ci95=0.093899,0.209050 r=0.910191 null_r_med=0.787009 p_bc=0.001000 swaps_made=5016345 swaps_offered=9413319 swap_rate=0.532899 pass_5649=true pass_excess=true status=DESCRIPTIVE_CONTROL_SPENT_S01
+modC1.DOMINICA_OVERLAP_EC1.right.sens200 null_r2_med=0.722077 r2_excess=0.144723 p_bc=0.002000 swaps_made=10009693 swaps_offered=18808002 swap_rate=0.532204
+modC1.DOMINICA_OVERLAP_EC1.right.drop_largest cluster=2008-04-19 dropped=76 r2=0.867069 null_r2_med=0.737466 r2_excess=0.129603 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.right.near2ms rows=778 r2=0.866800 null_r2_med=0.720816 r2_excess=0.145983 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.right.lower_half med_dur=1.007250 rows=389 total_clusters=42 usable_clusters=35 r2=0.771638 null_r2_med=0.696838 r2_excess=0.074800 r=0.848448 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC1.right.upper_half med_dur=1.007250 rows=389 total_clusters=36 usable_clusters=33 r2=0.694890 null_r2_med=0.414848 r2_excess=0.280042 r=0.769629 p_bc=0.001000
+modC1.DOMINICA_OVERLAP_EC2.counts total5=613 left=554 middle=2 right=11 outside=46 near2ms_total5=603 near2ms_left=549 near2ms_middle=2 near2ms_right=11
+modC1.DOMINICA_OVERLAP_EC2.band_alone band_mean=0.238561 first_gap=0.807332 band_mean_plus_first_gap=0.913036 first_gap_over_band_mean=0.885790
+modC1.DOMINICA_OVERLAP_EC2.left.status TOO_FEW rows=554 total_clusters=5 usable_clusters=5 codas_usable=554 lodo_skipped_zero_var=0
+modC1.DOMINICA_OVERLAP_EC2.left.composition 5R3:536,NOISE:18
+modC1.DOMINICA_OVERLAP_EC2.middle.status TOO_FEW rows=2 total_clusters=1 usable_clusters=1 codas_usable=2 lodo_skipped_zero_var=1
+modC1.DOMINICA_OVERLAP_EC2.right.status TOO_FEW rows=11 total_clusters=1 usable_clusters=1 codas_usable=11 lodo_skipped_zero_var=1
+modC2.NON_DOMINICA_NOVEL.type_label.pooled rows=0 drop_noise=0 total_clusters=0 usable_clusters=0 codas_usable=0 r=NA r_ci95=NA,NA beta=NA p_perm=NA r2_lodo=NA lodo_scored=0 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_ALL.type_label.pooled rows=4554 drop_noise=315 total_clusters=83 usable_clusters=82 codas_usable=4442 r=0.744342 r_ci95=0.685021,0.791691 beta=0.484917 p_perm=0.000500 r2_lodo=0.604787 lodo_scored=4554 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.4:1+3d rows=217 total_clusters=22 usable_clusters=18 codas_usable=213 r=-0.242985 r_ci95=-0.387101,-0.109793 p_perm=0.003000 r2_lodo=-0.122315
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.5:1+1+3 rows=1503 total_clusters=58 usable_clusters=53 codas_usable=1498 r=0.879689 r_ci95=0.840245,0.907380 p_perm=0.000500 r2_lodo=0.831465
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.5:5r1 rows=1007 total_clusters=57 usable_clusters=54 codas_usable=1004 r=0.170017 r_ci95=0.049077,0.274451 p_perm=0.000500 r2_lodo=0.039568
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.5:5r2 rows=133 total_clusters=18 usable_clusters=15 codas_usable=130 r=0.240841 r_ci95=-0.047148,0.515939 p_perm=0.017000 r2_lodo=-0.044556
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.6:61 rows=146 total_clusters=43 usable_clusters=29 codas_usable=131 r=0.804879 r_ci95=0.634106,0.887257 p_perm=0.000500 r2_lodo=0.712512
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.7:7i rows=118 total_clusters=36 usable_clusters=22 codas_usable=104 r=0.599381 r_ci95=0.388063,0.769688 p_perm=0.000500 r2_lodo=0.475240
+modC2.DOMINICA_OVERLAP_ALL.type_label.type.8:8i rows=125 total_clusters=35 usable_clusters=23 codas_usable=113 r=0.609387 r_ci95=0.414244,0.747367 p_perm=0.000500 r2_lodo=0.532547
+modC2.DOMINICA_OVERLAP_ALL.s01_coda_type.pooled rows=4539 drop_noise=330 total_clusters=83 usable_clusters=82 codas_usable=4417 r=0.723792 r_ci95=0.657129,0.777574 beta=0.456746 p_perm=0.000500 r2_lodo=0.544091 lodo_scored=4535 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_ALL.common_named rows=4463 gero_scored=4463 gero_r=0.730429 gero_r2=0.593578 s01_scored=4461 s01_r=0.727113 s01_r2=0.571687
+modC2.DOMINICA_OVERLAP_ALL.common_lodo_scored rows=4461 excl_count=2 excl_ids=1474,1738 total_clusters=83 usable_clusters=82 gero_r=0.729823 gero_r2=0.587351 s01_r=0.727113 s01_r2=0.571687 delta_r=-0.002710 delta_r2=-0.015664
+modC2.DOMINICA_OVERLAP_EC1.type_label.pooled rows=3825 drop_noise=231 total_clusters=78 usable_clusters=77 codas_usable=3723 r=0.731739 r_ci95=0.662956,0.784091 beta=0.465426 p_perm=0.000500 r2_lodo=0.606720 lodo_scored=3820 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_EC1.s01_coda_type.pooled rows=3795 drop_noise=261 total_clusters=78 usable_clusters=77 codas_usable=3688 r=0.707586 r_ci95=0.634025,0.771017 beta=0.433946 p_perm=0.000500 r2_lodo=0.568922 lodo_scored=3786 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_EC1.common_named rows=3743 gero_scored=3738 gero_r=0.714373 gero_r2=0.599474 s01_scored=3736 s01_r=0.710423 s01_r2=0.587651
+modC2.DOMINICA_OVERLAP_EC1.common_lodo_scored rows=3734 excl_count=9 excl_ids=1187,1474,1594,1738,2013,2027,3661,3850,3852 total_clusters=78 usable_clusters=77 gero_r=0.713627 gero_r2=0.592833 s01_r=0.710399 s01_r2=0.587725 delta_r=-0.003228 delta_r2=-0.005109
+modC2.DOMINICA_OVERLAP_EC2.type_label.pooled rows=729 drop_noise=84 total_clusters=5 usable_clusters=5 codas_usable=719 r=0.864308 r_ci95=0.841108,0.895375 beta=0.685060 p_perm=0.000500 r2_lodo=0.772645 lodo_scored=702 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_EC2.s01_coda_type.pooled rows=744 drop_noise=69 total_clusters=5 usable_clusters=5 codas_usable=729 r=0.862744 r_ci95=0.842375,0.894319 beta=0.672318 p_perm=0.000500 r2_lodo=0.742784 lodo_scored=713 lodo_skipped_zero_var=0
+modC2.DOMINICA_OVERLAP_EC2.common_named rows=720 gero_scored=691 gero_r=0.865684 gero_r2=0.750149 s01_scored=691 s01_r=0.868281 s01_r2=0.752637
+modC2.DOMINICA_OVERLAP_EC2.common_lodo_scored rows=688 excl_count=32 excl_ids=4130,4269,4271,4272,4273,4274,4275,4277,4278,4279,+22_more total_clusters=5 usable_clusters=5 gero_r=0.893302 gero_r2=0.806510 s01_r=0.896151 s01_r2=0.810178 delta_r=0.002849 delta_r2=0.003669
+modD.schema max_ici_columns=9 structural_max_clicks=10 rows_ge12_clicks=0 miss_algebraically_possible=false
+modD.NON_DOMINICA_NOVEL rows=0 ge9=0 ge9_valid15=0 mean_pace_le60ms=0 w01_eligible=0 triggers=0 hits=0 misses=0 matched_forecasts=0 matched_hits=0 matched_peer_exp=0.000000 matched_dates=0 matched_excess=NA matched_excess_ci95=NA,NA matched_excess_rate=NA matched_excess_rate_ci95=NA,NA
+modD.DOMINICA_NEW_OR_UNMATCHED rows=0 ge9=0 ge9_valid15=0 mean_pace_le60ms=0 w01_eligible=0 triggers=0 hits=0 misses=0 matched_forecasts=0 matched_hits=0 matched_peer_exp=0.000000 matched_dates=0 matched_excess=NA matched_excess_ci95=NA,NA matched_excess_rate=NA matched_excess_rate_ci95=NA,NA
+modD.DOMINICA_OVERLAP rows=4930 ge9=194 ge9_valid15=190 mean_pace_le60ms=116 w01_eligible=110 triggers=6 hits=6 misses=0 matched_forecasts=3 matched_hits=3 matched_peer_exp=3.000000 matched_dates=3 matched_excess=0.000000 matched_excess_ci95=0.000000,0.000000 matched_excess_rate=0.000000 matched_excess_rate_ci95=0.000000,0.000000
+modD.verdict STRUCTURALLY_INELIGIBLE_10_CLICK_CAP
+overall.modA_verdict COMPLETE_OVERLAP_WITH_S01_2005_2012
+overall.clean_transfer_verdict NO_NOVEL_TRANSFER_SAMPLE
+overall.clean_transfer_c1_band_verdicts NONE
+overall.modD_w01_verdict STRUCTURALLY_INELIGIBLE_10_CLICK_CAP
