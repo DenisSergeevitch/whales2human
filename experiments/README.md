@@ -119,6 +119,8 @@
 
 [T-5522 · Channel Islands clocks](../theories/failed/channel-clocks.md) · [#5522](https://github.com/DenisSergeevitch/whales2human/pull/5522) · Every day fits separately. Three CI01 starts require 4.43 ms beyond one second. [#5619](https://github.com/DenisSergeevitch/whales2human/pull/5619) · The jump screen caught 64 of 1,188 artificial gaps.
 
+[T-5874 · Place the call from earlier activity](../theories/current/hide-the-call.md) · [#5874](https://github.com/DenisSergeevitch/whales2human/pull/5874) · [Plan](hide-the-call/plan.md) · [Program](hide-the-call/analysis.py) · [Output](hide-the-call/result.txt). 12/73 first ranks vs 2.70 expected. Weighted excess +.02518 vs +.11115 actual. The upper limit for the half contrast was +.000245.
+
 [T-4060 · Week starts](day-pace-weeks/README.md) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · [Plan](day-pace-weeks/plan.md) · Run `python3 -I experiments/day-pace-weeks/weeks.py` with numpy. Expect `VERDICT ROBUST`.
 
 [T01 · Two-tag coverage](tag-coverage/README.md) · [Plan](tag-coverage/plan.md) · [Gaps](tag-coverage/gaps.txt) · Seven same-day flight pairs. Common recording time remains unknown.

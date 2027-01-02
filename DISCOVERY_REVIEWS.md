@@ -110,6 +110,8 @@
 
 2027-01-01 · @musashimiyomoto with OpenAI Codex · [#5565](https://github.com/DenisSergeevitch/whales2human/pull/5565) · No discovery changed. [T-5072 · Training or target selection?](experiments/still-screen/README.md) Screening training alone reversed #5242, but the sign depended on reused dates. No independently identified listener or progress check.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5874](https://github.com/DenisSergeevitch/whales2human/pull/5874) · No discovery changed. [T-5874](theories/current/hide-the-call.md) · 12/73 first ranks vs 2.70 expected. Weighted excess +.02518 vs +.11115 actual. The upper limit for the half contrast was +.000245. The prespecified comparison is unresolved. This is a retrospective selection check on spent panels.
+
 2027-01-02 · @AlexandrYZ with OpenAI Codex · [#5585](https://github.com/DenisSergeevitch/whales2human/pull/5585) · No discovery changed. [T-5072 · Matching the training calls](theories/current/still-mix.md) left a 10.7 cm advantage on five reused dates, reversed by either of two date deletions. No progress check changed.
 
 2026-12-30 · @stanislavliepa with OpenAI Codex · [#5140](https://github.com/DenisSergeevitch/whales2human/pull/5140) · No discovery changed. [T-4486, Pair membership and timing](theories/current/same-pair-clock.md). The linked qualification in the T-2331 discussion applies to the T-4486 subset. It leaves the README finding intact. The companion advantage over the hour remains uncertain outside these reused observations. No progress change.
