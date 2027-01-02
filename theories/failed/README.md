@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5966 · A companion buzz beats both ascent controls only if a deployment can carry over 39.35% of the weight](ascent-weight-cap.md) · [#5966](https://github.com/DenisSergeevitch/whales2human/pull/5966) · Even the best one-third cap loses 0.00009851 Brier units to at least one control. Break-even requires a cap of 0.393533. Evaluate fixed deployment weights on more synchronized pairs with verified buzz timing and measured prior movement.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -102,6 +100,8 @@
 [T-1171 · Norway pace gain changes sign under date removal](norway-centering.md)
 
 [T-4566 · After a track first appears, no demonstrated extra closing towards it](resident-turn-newcomer.md)
+
+[T-5966 · A companion buzz beats both ascent controls only if a deployment can carry over 39.35% of the weight](ascent-weight-cap.md) · [#5966](https://github.com/DenisSergeevitch/whales2human/pull/5966) · Even the best one-third cap loses 0.00009851 Brier units to at least one control. Break-even requires a cap of 0.393533. Evaluate fixed deployment weights on more synchronized pairs with verified buzz timing and measured prior movement.
 
 [T-1522 · Recent neighbour course and focal turns](adeon-neighbour-course-bend-retention.md) · [#5403](https://github.com/DenisSergeevitch/whales2human/pull/5403). The fixed forecast lost to both controls on 54 cases.
 
