@@ -69063,3 +69063,14 @@ for w in 0 1 2 3 4 5 6 7 8 9; do python3 -I $E/tags.py CODAS.csv clall.txt S06 $
 for w in 1 2 3 6 7 8 9; do python3 -I $E/quieter.py laid $D CODAS.csv clall.txt S06 $w 200 8; done | diff - $E/quieter-laid.txt && echo the same     # a quarter of an hour with 8 processes: question 1 with a stricter silence
 ```
 
+### T-5698 · 8-site cross-channel pace-to-approach steering (`experiments/sadeon-causal-vs-future-pace-to-approach/`)
+
+- **PR:** [#5698](https://github.com/DenisSergeevitch/whales2human/pull/5698) (@kviz781, 2027-01-02)
+- **Verdict:** `NOT_SUPPORTED` ([theories/failed/sadeon-causal-vs-future-pace-to-approach.md](../theories/failed/sadeon-causal-vs-future-pace-to-approach.md))
+- **Replay:**
+  ```bash
+  D=$(mktemp -d)
+  python3 experiments/sadeon-causal-vs-future-pace-to-approach/score.py --self-test
+  python3 experiments/sadeon-causal-vs-future-pace-to-approach/score.py --json-out "$D/out.json"
+  python3 experiments/sadeon-causal-vs-future-pace-to-approach/check.py --json-in "$D/out.json"
+  ```
