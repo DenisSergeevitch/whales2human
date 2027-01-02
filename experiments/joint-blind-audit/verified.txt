@@ -1,0 +1,3 @@
+dev cell counts, votes, products, sample sizes verified. Weak excess 0.16446447
+check cell counts, votes, products, sample sizes verified. Weak excess 0.17741777
+cluster check 0.13787578 0.21554708

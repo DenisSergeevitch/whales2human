@@ -520,6 +520,10 @@ def render_theory(data: dict[str, Any]) -> str:
         f"- Assayag et al. (2026) [S19A](../../SOURCES.md#s19a-retagged-deployment) (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `{shas['S19A']}`).",
         "- No raw CSV rows or coordinates are redistributed; only scripts, pinned SHA-256 manifest, and aggregate summary JSON are published.",
         "",
+        "## Added 2 January 2027: inside one rhythm",
+        "",
+        "Could the first gap only tell which rhythm a coda has? [We looked](../../experiments/opening-gap-one-rhythm/README.md) inside two rhythm bands of five-click Watkins codas of 1981 to 1995, against shuffles that carry the same band selection. Exploratory, on recordings already used. By the plan the relation **holds** in both bands: held-date R² 0.259 against 0.158 from selection alone in the left band (229 codas), 0.900 against 0.462 in the right (604 codas). Found after scoring, only the right band stands: in the left the forecast rests on slow codas, nearly all of one date, and on the 194 ordinary-speed codas it is worse than the mean (R² −0.22). A coda simply faster or slower as a whole would give the right-band result. The within-type correlation above has no comparison for selection. [#5649](https://github.com/DenisSergeevitch/whales2human/pull/5649).",
+        "",
     ]
     return "\n".join(lines)
 

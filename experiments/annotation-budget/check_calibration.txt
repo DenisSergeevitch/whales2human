@@ -1,0 +1,1 @@
+120 raw counts, 480 decisions and 20 primary rows agree, minimum hits 4720
