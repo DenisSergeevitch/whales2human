@@ -90,7 +90,22 @@ def ticks(text: str, where: str) -> int:
 def table(path: Path, need: tuple[str, ...]) -> list[dict]:
     with path.open(encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
-        missing = [c for c in need if c not in (reader.fieldnames or [])]
+        header = reader.fieldnames or []
+        # DictReader otherwise silently keeps the last value for a repeated key.
+        recognized = set(need)
+        if "start" in need:
+            recognized.add("clock_s")
+        seen = set()
+        for field in header:
+            key = field.strip().lower()
+            if key not in recognized:
+                continue
+            if key != field:
+                raise Fault(f"{path.name}: use {key!r} instead of {field!r}")
+            if field in seen:
+                raise Fault(f"{path.name}: repeated column {field}")
+            seen.add(field)
+        missing = [c for c in need if c not in header]
         if missing:
             raise Fault(f"{path.name}: no column {', '.join(missing)}")
         rows = []
@@ -101,10 +116,17 @@ def table(path: Path, need: tuple[str, ...]) -> list[dict]:
             r = {k: v.strip() for k, v in r.items()}
             if not r["stream"]:
                 raise Fault(f"{where}: no stream")
+            if need == WINDOWS:
+                for key in ("encounter", "date", "block", "role"):
+                    if not r[key]:
+                        raise Fault(f"{where}: no {key}")
             r["where"] = where
             rows.append(r)
             if "start" not in need:
                 continue
+            # Only parsed times may supply the internal interval keys.
+            r.pop("a", None)
+            r.pop("b", None)
             # A clock error is a duration. Check its sign before rounding to ticks.
             try:
                 error = Decimal(r.get("clock_s") or "0")

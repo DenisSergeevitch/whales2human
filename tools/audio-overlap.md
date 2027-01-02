@@ -18,6 +18,19 @@ The optional `clock_s` column gives a duration in seconds. Use a finite nonnegat
 
 ## Use it before you score
 
+Use each documented column name once, in lowercase with no surrounding
+spaces. The optional `clock_s` is especially easy to miss. For a search
+from 2 to 3 seconds and a target from 0 to 10 seconds, a five-second
+clock error makes the overlap uncertain. An extra space after
+`clock_s` used to discard that uncertainty. A repeated `purpose`
+could also hide a search under a later value. The reader now reports
+the file and offending header before making any counts.
+
+Fill in `encounter`, `date`, `block` and `role` on every planned row.
+Two blank identifiers could merge unrelated encounters. Other metadata
+columns may remain. They cannot supply missing start or end times.
+See [#5816](https://github.com/DenisSergeevitch/whales2human/pull/5816).
+
 If the producer can document complete logging periods, [check the search export for missing rows](audio-coverage.md) before interpreting an empty intersection.
 
 ```sh
@@ -85,7 +98,7 @@ Both counts take the planned reads as done. Longer reads around a promising soun
 Python 3.9 or later, no other packages.
 
 ```sh
-python3 -I tools/test_audio_overlap.py        # 12 tests on invented rows
+python3 -I tools/test_audio_overlap.py        # 19 tests on invented rows
 python3 -I tools/test_target_search.py        # 15 tests on invented rows
 ```
 
