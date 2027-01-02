@@ -1,0 +1,25 @@
+SIDE: in the test seasons the companion added at most 3.9%
+  published way, 0%                                     +2.0% (+0.1 to +4.2)  1565
+  published way, 10%                                    +4.9% (+1.9 to +8.6)  1565
+  published way, 20%                                    +9.0% (+4.7 to +14.3)  1565
+  steady, 0%                                            +2.0% (+0.1 to +4.2)  1565
+  test seasons, as recorded                             +1.4% (-0.8 to +3.9)  3353
+DEPTH: in the test seasons the companion added at most 2.4%
+  published way, 0%                                     +0.7% (-0.3 to +1.5)  1449
+  published way, 10%                                    +3.5% (+1.2 to +5.7)  1449
+  published way, 20%                                    +8.8% (+4.5 to +13.1)  1449
+  steady, 0%                                            +0.7% (-0.3 to +1.5)  1449
+  test seasons, as recorded                             +1.4% (+0.5 to +2.4)  3439
+  test seasons, beside the own speed                   +0.061% (+0.025 to +0.101)  3439
+RATE: in the test seasons the companion added at most 0.1%
+  published way, 0%                                     -0.6% (-1.2 to +0.0)  1468
+  published way, 10%                                    +0.9% (-1.6 to +3.5)  1468
+  published way, 20%                                    +5.1% (+0.1 to +10.4)  1468
+  steady, 0%                                            -0.6% (-1.2 to +0.0)  1468
+  test seasons, as recorded                             -0.2% (-0.6 to +0.1)  3451
+PACE: in the test seasons the companion added at most 0.7%
+  published way, 0%                                     +1.1% (+0.3 to +1.8)  25777
+  published way, 10%                                    +4.6% (+3.0 to +6.1)  25777
+  published way, 20%                                   +10.5% (+8.2 to +12.8)  25777
+  steady, 0%                                            +1.1% (+0.3 to +1.8)  25777
+  test seasons, as recorded                             -0.4% (-1.5 to +0.7)  20739

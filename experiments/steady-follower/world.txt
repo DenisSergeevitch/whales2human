@@ -1,0 +1,5 @@
+checks passed
+made-up whales that close   0% of the gap in 3 minutes, always: the companion adds +0.01% (-0.01 to +0.02) beside the own depth, +0.01% (+0.00 to +0.01) beside own depth and speed
+made-up whales that close  10% of the gap in 3 minutes, always: the companion adds +0.31% (+0.23 to +0.39) beside the own depth, +0.07% (+0.05 to +0.09) beside own depth and speed
+made-up whales that close  20% of the gap in 3 minutes, always: the companion adds +0.55% (+0.46 to +0.64) beside the own depth, +0.07% (+0.05 to +0.09) beside own depth and speed
+made-up whales that close  40% of the gap in 3 minutes, always: the companion adds +0.98% (+0.85 to +1.13) beside the own depth, +0.17% (+0.14 to +0.21) beside own depth and speed
