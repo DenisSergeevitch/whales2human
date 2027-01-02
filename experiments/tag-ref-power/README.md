@@ -1,4 +1,4 @@
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](power.py) · [Tests](test_power.py) · [Table program](table.py) · [Table tests](test_table.py) · [Output](power.txt) · [Checks](checks.txt) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
+@lari4 · [#5741](https://github.com/DenisSergeevitch/whales2human/pull/5741) · T-5741 · 2 January 2027 · Exploratory · [Plan](plan.md) · [Program](power.py) · [Tests](test_power.py) · [Table program](table.py) · [Table tests](test_table.py) · [Output](power.txt) · [Checks](checks.txt) · [Tables](tables.md) · [Recount program](recount.py) · [Recount](recount.txt)
 
 # At 7 encounters, Rf with strangers placed by hunt number finds fewer planted silences than the matched reference in three of four made-up worlds (these Norwegian tag records, a silence after one cue in five)
 
@@ -304,7 +304,7 @@ Sound: Alec Burslem, Patrick Miller and Saana Isojunno, and the Norwegian field 
 
 Parents: [T-5605](../../tools/tag-onset-bench.md), the bench and its planted silence; [T-5632](../tag-bench-runs/README.md), the nearer-side count; [T-5690](../tag-world-between/README.md), the worlds between; [T-5734](../tag-ref-mismatch/README.md), the three references and their null counts. This work sits on the open pull request #5734, which sits on #5690. The published matched counts of W0 and W1 on planted studies are those of #5655 and #5645, which are not on this branch.
 
-Claude Code (Opus 5.6) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. The supervisor, Claude Code (Fable 5.2), wrote the briefs and the recount, and ran the full command and the recount between the two sessions. The page was written from the outputs, and no study was run for it.
+Claude Code (Opus 5.6) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. The supervisor, Claude Code (Fable 5.2), wrote the briefs and the recount (committed before the run), checked from the history that the plan was committed before the program, and ran the full command and the recount between the two sessions. The page was written from the outputs, and no study was run for it. Afterwards the supervisor reran both test files and the table check and held every number in the prose against the output files. No person recounted anything.
 
 ## Next steps
 
