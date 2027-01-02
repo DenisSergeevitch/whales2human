@@ -1,5 +1,6 @@
 # Failed theories and what survived
 
+[T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
 [T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
 
 [T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.

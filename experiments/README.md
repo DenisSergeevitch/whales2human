@@ -960,6 +960,26 @@ python3 -I experiments/search-after-chase/score.py ../Supplement_data.csv --rows
 
 [T-3775 · The sign of a dive response](../theories/current/dive-sign.md) · [Plan](dive-sign/plan.md) · [Results](dive-sign/result.txt). Run `python3 -I experiments/dive-sign/paths.py` and `python3 -I experiments/dive-sign/check.py` with no inputs. The forward tree and separate risk calculation agree on both horizons. Four mechanisms share all 23,700 recorded probabilities.
 
+## T-5543 Does another whale's call tell the type of the next call beyond the caller's own last call?
+
+[Page](../theories/failed/own-last-type.md), [plan](own-last-type/plan.md), [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). `$D` holds `sperm-whale-dialogues.csv` and `DominicaCodas.csv` of [S01](../SOURCES.md#s01-dominica-dialogues) and the table of [S19A](../SOURCES.md#s19a-retagged-deployment) as `retag.csv`. Needs numpy 2.5.3 and scikit-learn 1.9.1, `check.py` only numpy. Run from the root of the repository.
+
+```bash
+python3 -IB experiments/own-last-type/score.py coverage "$D"
+python3 -IB experiments/own-last-type/score.py worlds "$D"
+python3 -IB experiments/own-last-type/score.py score "$D"
+python3 -IB experiments/own-last-type/after.py worlds "$D"
+python3 -IB experiments/own-last-type/after.py score "$D"
+python3 -IB experiments/own-last-type/after.py cases "$D"
+python3 -IB experiments/own-last-type/review.py coverage "$D"
+python3 -IB experiments/own-last-type/review.py worlds "$D"
+python3 -IB experiments/own-last-type/review.py score "$D"
+python3 -IB experiments/own-last-type/review.py more "$D"
+python3 -IB experiments/own-last-type/review.py exact "$D"
+python3 -IB experiments/own-last-type/check.py "$D"
+```
+
+The result is in `review.py exact`: p .04927 by every way to deal the types, with each whale kept apart ([output](own-last-type/review-exact.txt), 10 seconds), undecided. `review.py score` has p .0511 by 9,999 shuffles ([output](own-last-type/review.txt), about 15 minutes, [counts](own-last-type/review-coverage.txt), [worlds](own-last-type/review-worlds.txt), [two more counts](own-last-type/review-more.txt)). Before it, expect 1,224 pairs and the planned reading `more` with p .0006 from a shuffle that mixes whales ([output](own-last-type/output.txt)), the [worlds before the score](own-last-type/worlds.txt) (about 20 minutes), the [checks chosen after it](own-last-type/after.txt) with [their worlds](own-last-type/after-worlds.txt), [26 single cases](own-last-type/cases.csv), and 1,223 pairs in the [second count](own-last-type/check.txt).
 ## T-5612 Four counts off Monterey on 2023 to 2026, and a calendar since 2015
 
 [Page](monterey-2026/README.md), [rules](monterey-2026/plan.md), [every date](monterey-2026/every-day.csv), [every train](monterey-2026/trains.csv.gz). In `experiments/monterey-2026`, with numpy, pandas, scipy and numba, without sound: `python3 replay.py days`, `pace`, `lengths` and `stay` give the lines of `days.txt`, `pace.txt`, `lengths.txt` and `stay.txt`. The last takes four minutes, the others seconds. `python3 months.py` draws the picture and gives `months.txt`, with matplotlib.
