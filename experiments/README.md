@@ -75963,3 +75963,15 @@ python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ON
 
 Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
+## Within-coda log-ICI quadratic curvature across click positions (`5 <= n <= 10`)
+
+[Theory note](../theories/failed/coda-interval-curvature.md) · [Plan](coda-interval-curvature/plan.md) · [Report](coda-interval-curvature/report.md) · [Results](coda-interval-curvature/results.json) · [Checksums](coda-interval-curvature/inputs.sha256) · [Scorer](coda-interval-curvature/score.py) · [Independent verifier](coda-interval-curvature/check.py) · [Renderer](coda-interval-curvature/render_docs.py). Reuses pinned `S02` (7 Pacific clans), `S782M` (`BAL`/`HEL`, excluding all 33 `T-3340` second copies in the primary clean cohort; **Hersh et al. 2026 & Balearic/Hellenic teams, CC BY-SA 4.0**), `S01` (`EC1`/`EC2`, `tools/coda-pairs.csv`), `S03`, and separate `S19A_FOCAL` (**Assayag et al. 2026 & DSWP**, `sw106a < 30,625 s`, `tools/coda-pairs.csv`) outside the repository (`$D` holding `S01`, `S02`, `S03`, `S19A`, `S782M`). Standard library only (Python 3.11+).
+
+```sh
+python3 -I experiments/coda-interval-curvature/score.py --self-test
+python3 -I experiments/coda-interval-curvature/score.py --data-dir "$D"
+python3 -I experiments/coda-interval-curvature/check.py --data-dir "$D"
+python3 -I experiments/coda-interval-curvature/render_docs.py --check
+```
+
+Expect `SELF_TEST PASS`, `VERDICT: HETEROGENEOUS_OR_TERMINAL_ONLY_OR_NULL -> theories/failed/coda-interval-curvature.md`, `FULL_12: mu_RE=+0.07694 RE_CI=[+0.01066, +0.14323] HK_CI=[-0.03557, +0.18946] p_HK=0.1605 I2=99.3%`, `INT_12 : mu_RE=+0.01526 RE_CI=[-0.02618, +0.05671] HK_CI=[-0.05923, +0.08975] p_HK=0.6608 I2=97.4%`, `CHECK PASS`, and `RENDER CHECK PASS`.
