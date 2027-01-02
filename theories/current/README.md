@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5989 · Slow and earlier donor cuts hide the very same distant peak in 205 of 207 earlier-sound rescues](shared-erasures.md) · [#5989](https://github.com/DenisSergeevitch/whales2human/pull/5989) · Of 207 rescues under earlier donor sound, 205 also occur with slow clicks in the same placement. On common support, 71 overlaps remain at the actual phase against at most 43 under rotation. Cross multiple unrelated background donors at the same edit centers, match received energy and keep the original detector and a past-only comparator.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

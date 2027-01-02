@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5989 · Slow and earlier donor cuts hide the very same distant peak in 205 of 207 earlier-sound rescues](../theories/current/shared-erasures.md) · [#5989](https://github.com/DenisSergeevitch/whales2human/pull/5989) · [Plan](shared-erasures/plan.md) · [Code](shared-erasures/analysis.py) · [Output](shared-erasures/result.txt) · Of 207 rescues under earlier donor sound, 205 also occur with slow clicks in the same placement. On common support, 71 overlaps remain at the actual phase against at most 43 under rotation.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
