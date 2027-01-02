@@ -1,0 +1,10 @@
+threshold 2 weeks 42 files 240 pairs 766
+D +0.003449683 MSE gain -0.000198476
+joint rotation max +0.015908694 any order upper +0.016940100
+active fractions H Y H_control Y_control +0.281549881 +0.270935867 +0.263384107 +0.259824367
+shared rotations >= observed 99 of 2000, p 0.049975
+threshold 3 weeks 42 files 240 pairs 766
+D +0.009877672 MSE gain -0.000160367
+joint rotation max +0.020088028 any order upper +0.020821205
+active fractions H Y H_control Y_control +0.249683237 +0.232930990 +0.228602496 +0.225464027
+shared rotations >= observed 9 of 2000, p 0.004998
