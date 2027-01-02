@@ -1,7 +1,9 @@
 """Rebuild rows by scanning each clock. Check fits by augmented least squares."""
 from collections import defaultdict
+from contextlib import redirect_stdout
+from io import StringIO
 from decimal import Decimal as D
-from itertools import product
+from itertools import accumulate, product
 from math import log
 from pathlib import Path
 import runpy
@@ -104,6 +106,24 @@ def check_rows(panel, guard, inside):
             (y.gaps[0],) + (D(".25") if t.answer < .6 else D(".05"),)*3)
         vec, changed = rebuild(y._replace(gaps=new), a, earlier, guard, inside)
         np.testing.assert_allclose(vec, t.features, atol=1e-12, rtol=0)
+        # Exercise the original selector too. Truncate earlier rows at
+        # their actual cutoffs and rebuild the entrant's future marks.
+        short = {}
+        for call in [*earlier, a, y]:
+            if call == y:
+                gs = new
+            else:
+                at = y.onset
+                if call == a:
+                    at += (D(".15") if inside else y.gaps[0]) - D(guard)/1000
+                gs = tuple(gaps(call, at))
+            short[call.line] = call._replace(
+                gaps=gs, times=tuple(accumulate(gs, initial=call.onset)))
+        with redirect_stdout(StringIO()):
+            found = select(short, flags, reader, guard)
+        entry, = [r for r in found if r.line == y.line]
+        if entry.features != t.features or entry.answer != changed:
+            raise ValueError("unseen marks affected an issued forecast")
         if changed == t.answer:
             raise ValueError("future intervention")
     print("verified features, targets and altered targets", "early" if inside else "fifth", guard, len(panel))
@@ -202,3 +222,20 @@ for inside, guards in ((False, [0, 25, 100]), (True, [25, 100])):
         elif guard == 100 and inside:
             ordered(panel)
 print("matched held-date fits", count)
+
+# Compare every selected timing reading by subtracting the lag to each
+# deadline, independently of the stored arrays of click times.
+cases = [r for r in f["rows"](f["ROOT"] / "experiments/own-last-type/cases.csv")
+         if r["took_or_left"] == "took"]
+for guard in [0, 25, 100]:
+    hits = np.zeros(4, int)
+    for r in cases:
+        h, a, y = [calls[int(r[k])] for k in ("own_last", "first", "second")]
+        if not (a.file == h.file == y.file and h.role == y.role and h.onset < a.onset):
+            raise ValueError(r["second"])
+        for j in range(3):
+            cutoff = y.onset+sum(y.gaps[:j])-D(guard)/1000
+            k = sum(sum(a.gaps[:n]) < cutoff-a.onset for n in range(1, 5))
+            hits[j] += encode(a.gaps[:k])[1][types.index(r["first_type"])]
+        hits[3] += encode(y.gaps[:1])[1][types.index(r["second_type"])]
+    print("selected", guard, *hits)

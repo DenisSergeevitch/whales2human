@@ -16,3 +16,6 @@ Y line, prediction change ms, gain ms 3613 -46.72977 46.72977
 Y line, prediction change ms, gain ms 3722 -18.39923 18.39923
 direct gain, equal dates 1.302580
 matched held-date fits 1008
+selected 0 11 14 14 14
+selected 25 11 14 14 14
+selected 100 10 14 14 14
