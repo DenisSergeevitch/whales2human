@@ -25,6 +25,8 @@
 
 [T-5627 · OC02 spectral step](oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
+[T-5899 · Four calls for a joint change](four-calls.md) · [#5899](https://github.com/DenisSergeevitch/whales2human/pull/5899) · Yes on 347 development pairs (+0.30 to +3.41 points), but the only later joint change can be lost on 96 pairs. Later joint shape ranges from −1.87 to +6.93 points.
+
 [T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
 
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
