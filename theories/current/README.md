@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5965 · Every choice of paired view keeps the terminal-gap slope between 1.484 and 1.509](last-gap-choices.md) · [#5965](https://github.com/DenisSergeevitch/whales2human/pull/5965) · On 425 paired calls the within-date slope ranges from 1.4838 to 1.5094 over every choice of one tag per call, compared with 1.4932 and 1.4999 using one side throughout. Repeat on a continuous independently cut catalogue with broad length support on each date and explicitly model count disagreements.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
