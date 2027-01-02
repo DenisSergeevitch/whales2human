@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5945 · Course agreement at the same Blake coda loses its advantage without 16 April](course-together.md) · [#5945](https://github.com/DenisSergeevitch/whales2human/pull/5945) · On 29 codas simultaneous course scores differed by 0.773 against 0.802 across codas. Without 16 April the advantage was −0.022. Measure synchronized, independently located tracks across new calls and equally spaced uncued intervals.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
