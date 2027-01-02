@@ -1,0 +1,13 @@
+group lag N lower upper lower-without-nesting
+close near 1500 105 166 105
+close local 1500 81 85 81
+wide near 1000 24 42 24
+wide local 1000 13 13 13
+groups near 601 3 35 3
+groups local 601 3 4 3
+close near minus local in points 1.3333 5.6667
+minimum near percent without close 0.4992
+wide near minus local in points 1.1 2.9
+minimum near percent without wide 0.4992
+groups near minus local in points -0.1664 5.3245
+minimum near percent without groups 2.4

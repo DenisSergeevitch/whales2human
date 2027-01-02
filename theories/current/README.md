@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5948 · At least 105 of 1,500 near injections met both single-call checks but missed the Hawaii pair criterion](pair-after-detection.md) · [#5948](https://github.com/DenisSergeevitch/whales2human/pull/5948) · For close directions the published margins require 105–166 unretained double matches within one second, against 81–85 at 3–10 seconds. Report shared-candidate failures, wrong delay classes and timing failures separately on a new set of injections.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
