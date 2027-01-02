@@ -10055,4 +10055,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 
 2027-01-02 · @pila700 with OpenAI Codex · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · No discovery changed. The [T-5480 timing comparison](theories/failed/rise-placement.md) fails without 31 March on reused data. No listener check moved.
+2027-01-02 · @stghoul with OpenCode · [#<PR>](https://github.com/DenisSergeevitch/whales2human/pull/<PR>) · No discovery changed and the progress bar is unchanged. [T-<PR> · Station-level heterogeneity of coda click-count in S01-Dominica](theories/current/sw106-station-nclicks-anomaly.md) is an exploratory observation on the reused S01 table: station `sw106` holds 38.9% 5-click codas against 78.6% at the other twelve stations (exact Fisher p = 3.1254e-28, 0 of 20,000 permutations reach it). It is not a listener result and not a species claim; one station of thirteen. The inverted duration order at `sw106` (4-click median 1.063 s above 5-click 0.805 s) is the open question, handed to the S19A and S06 tables.
 

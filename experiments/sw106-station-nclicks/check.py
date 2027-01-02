@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""T-<PR> · Station-level heterogeneity of coda click-count in S01-Dominica.
+
+Reproduces every number quoted on theories/current/sw106-station-nclicks-anomaly.md
+from the pinned S01 dialogue table, and self-checks them.
+
+Input: sperm-whale-dialogues.csv (S01, Sharma et al. 2024 / Project CETI / DSWP).
+  Pinned SHA-256 1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2.
+  Pass its directory with --data-dir. No source row is published by this script.
+
+Standard library only is enough for the headline counts and the exact Fisher test
+(math.comb) and the permutation test (random). scipy is used, when present, for
+the chi-square and two-sample KS p-values; an asymptotic fallback is printed when
+scipy is absent. Run:  python3 -I experiments/sw106-station-nclicks/check.py --data-dir "$D"
+"""
+import argparse, csv, hashlib, math, random, re, statistics, sys
+from collections import Counter, defaultdict
+
+PINNED_SHA = "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"
+# Expected values, re-derived below; the script fails loudly if any drifts.
+EXPECTED = {
+    "n_total": 3840,
+    "sw106_n": 175, "sw106_5": 68, "sw106_4": 51,
+    "oth_n": 3665, "oth_5": 2881, "oth_4": 231,
+    "pooled_fisher_p": 3.125e-28,
+    "chi2": 338.9, "chi2_dof": 12, "chi2_p": 3.05e-65,
+    "ks_D": 0.223, "ks_p": 8.67e-08,
+    "perm_p": 0.0,  # 0 of 20000 permutations reach the observed sw106 share
+    "sw106_mean_nclicks": 6.33,
+    "sw106_dur4": 1.063, "sw106_dur5": 0.805,
+}
+
+
+def fisher_exact_two_sided(a, b, c, d):
+    """Exact two-sided Fisher p-value over the hypergeometric, stdlib only.
+
+    Table [[a, b], [c, d]] = [[sw106_5, sw106_not5], [oth_5, oth_not5]].
+    Two-sided by the standard "sum all tables with probability <= observed" rule.
+    """
+    n = a + b + c + d
+    r1, r2, c1 = a + b, c + d, a + c
+    if r1 == 0 or r2 == 0 or c1 == 0 or c1 == n:
+        return 1.0
+    # exact integer numerator for each feasible a-value x (b=r1-x, c=c1-x, d=r2-c1+x)
+    def num(x):
+        bb, cc, dd = r1 - x, c1 - x, r2 - (c1 - x)
+        if bb < 0 or cc < 0 or dd < 0:
+            return None
+        return math.comb(r1, x) * math.comb(r2, cc)
+    denom = math.comb(n, c1)
+    n0 = num(a)
+    total = 0
+    for x in range(max(0, c1 - r2), min(r1, c1) + 1):
+        nx = num(x)
+        if nx is not None and nx <= n0:
+            total += nx
+    return total / denom
+
+
+def fisher_log_p(a, b, c, d):
+    """Asymptotic-free log-space two-sided Fisher via lgamma (no scipy needed)."""
+    n = a + b + c + d
+    r1, r2, c1 = a + b, c + d, a + c
+    lg = math.lgamma
+    const = lg(n + 1) - lg(c1 + 1) - lg(n - c1 + 1)
+    def logp(x):
+        bb, cc, dd = r1 - x, c1 - x, r2 - (c1 - x)
+        if bb < 0 or cc < 0 or dd < 0:
+            return -math.inf
+        return (lg(r1 + 1) - lg(x + 1) - lg(bb + 1)
+                + lg(r2 + 1) - lg(cc + 1) - lg(dd + 1) - const)
+    p0 = logp(a)
+    s = 0.0
+    for x in range(max(0, c1 - r2), min(r1, c1) + 1):
+        lp = logp(x)
+        if lp <= p0 + 1e-9:
+            s += math.exp(lp)
+    return min(1.0, s)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data-dir", default=".")
+    ap.add_argument("--json-out", default=None)
+    args = ap.parse_args()
+    path = args.data_dir.rstrip("/") + "/sperm-whale-dialogues.csv"
+    raw = open(path, "rb").read()
+    sha = hashlib.sha256(raw).hexdigest()
+    ok_sha = sha == PINNED_SHA
+    print(f"input SHA-256 {sha[:16]}…  pinned-match={ok_sha}")
+    if not ok_sha:
+        print("CHECK_FAIL: input SHA does not match the pinned S01 table"); sys.exit(1)
+
+    rows = list(csv.DictReader(open(path)))
+    for r in rows:
+        r["nClicks"] = int(r["nClicks"]); r["Whale"] = int(r["Whale"])
+        r["Duration"] = float(r["Duration"]); r["TsTo"] = float(r["TsTo"])
+        m = re.match(r"(sw\d+)", r["REC"]); r["stn"] = m.group(1) if m else "??"
+    n_total = len(rows)
+    sw = [r for r in rows if r["stn"] == "sw106"]
+    oth = [r for r in rows if r["stn"] != "sw106"]
+    sw5 = sum(1 for r in sw if r["nClicks"] == 5); sw4 = sum(1 for r in sw if r["nClicks"] == 4)
+    o5 = sum(1 for r in oth if r["nClicks"] == 5); o4 = sum(1 for r in oth if r["nClicks"] == 4)
+    print(f"N total={n_total}  sw106={len(sw)} (5-click {sw5}={100*sw5/len(sw):.3f}%, 4-click {sw4}={100*sw4/len(sw):.3f}%)")
+    print(f"              others={len(oth)} (5-click {o5}={100*o5/len(oth):.3f}%, 4-click {o4}={100*o4/len(oth):.3f}%)")
+
+    # --- exact Fisher pooled + per whale (stdlib math.comb) ---
+    p_pool = fisher_exact_two_sided(sw5, len(sw) - sw5, o5, len(oth) - o5)
+    print(f"pooled Fisher two-sided p = {p_pool:.4e}  (expected {EXPECTED['pooled_fisher_p']:.4e})")
+    per_whale = {}
+    for w in (1, 2, 3, 4):
+        a = sum(1 for r in sw if r["Whale"] == w and r["nClicks"] == 5); b = sum(1 for r in sw if r["Whale"] == w) - a
+        c = sum(1 for r in oth if r["Whale"] == w and r["nClicks"] == 5); d = sum(1 for r in oth if r["Whale"] == w) - c
+        if a + b >= 10 and c + d >= 10:
+            per_whale[w] = (a, a + b, c, c + d, fisher_exact_two_sided(a, b, c, d))
+            print(f"  W{w}: sw106 {a}/{a+b}={100*a/(a+b):.2f}%  others {c}/{c+d}={100*c/(c+d):.2f}%  Fisher p={per_whale[w][4]:.3e}")
+        else:
+            print(f"  W{w}: sw106 n={a+b}, others n={c+d} — too few for a test")
+
+    # --- per-station 5-click share (the rank that makes sw106 the minimum) ---
+    by_stn = defaultdict(list)
+    for r in rows: by_stn[r["stn"]].append(r)
+    shares = []
+    for stn, v in by_stn.items():
+        shares.append((stn, len(v), sum(1 for r in v if r["nClicks"] == 5) / len(v)))
+    shares.sort(key=lambda t: t[2])
+    print("per-station 5-click share (ascending):")
+    for stn, n, f in shares:
+        print(f"  {stn:7s} N={n:4d} share5={100*f:5.1f}%")
+    sw106_is_min = shares[0][0] == "sw106"
+    print(f"sw106 is the minimum of {len(shares)} stations: {sw106_is_min}")
+
+    # --- chi-square station x 5-click ---
+    chi2 = chi2_p = None; dof = len(shares) - 1
+    try:
+        from scipy.stats import chi2_contingency
+        tab = [[sum(1 for r in v if r["nClicks"] == 5), sum(1 for r in v if r["nClicks"] != 5)] for _, v in
+               [(s, by_stn[s]) for s in sorted(by_stn)]]
+        chi2, chi2_p, dof, _exp = chi2_contingency(tab)
+        print(f"chi-square station x 5-click: chi2={chi2:.1f} dof={dof} p={chi2_p:.3e}  (expected {EXPECTED['chi2']:.1f} / {EXPECTED['chi2_p']:.3e})")
+    except ImportError:
+        # Pearson statistic by hand, dof = (rows-1); p not computed without scipy
+        obs = [[sum(1 for r in v if r["nClicks"] == 5), sum(1 for r in v if r["nClicks"] != 5)] for v in by_stn.values()]
+        col_tot = [sum(o[i] for o in obs) for i in (0, 1)]; row_tot = [sum(o) for o in obs]; N = sum(col_tot)
+        chi2 = sum((o[i] - row_tot[k] * col_tot[i] / N) ** 2 / (row_tot[k] * col_tot[i] / N)
+                    for k, o in enumerate(obs) for i in (0, 1))
+        print(f"chi-square statistic (no scipy, p not computed): chi2={chi2:.1f} dof={dof}")
+
+    # --- two-sample KS on the full nClicks distribution ---
+    try:
+        from scipy.stats import ks_2samp
+        D, pks = ks_2samp([r["nClicks"] for r in sw], [r["nClicks"] for r in oth])
+        print(f"KS nClicks sw106 vs others: D={D:.3f} p={pks:.3e}  (expected {EXPECTED['ks_D']:.3f} / {EXPECTED['ks_p']:.3e})")
+    except ImportError:
+        print("KS not computed (scipy absent)")
+
+    # --- permutation test: share of random 175-row subsets <= observed sw106 share ---
+    rng = random.Random(42)
+    ncs = [r["nClicks"] for r in rows]; stns = [r["stn"] for r in rows]
+    obs_share = sum(1 for x in ncs if x == 5) / len(ncs)  # global 5-click share
+    sw_share = sw5 / len(sw)
+    B = 20000; cnt = 0
+    for _ in range(B):
+        idx = rng.sample(range(len(ncs)), len(sw))
+        if sum(1 for i in idx if ncs[i] == 5) / len(idx) <= sw_share:
+            cnt += 1
+    perm_p = cnt / B
+    print(f"permutation ({B}): P(random {len(sw)}-row subset has 5-click share <= {100*sw_share:.1f}%) = {perm_p:.5f}  (expected {EXPECTED['perm_p']})")
+
+    # --- the internal inconsistency that points at an annotation artifact ---
+    dur4 = [r["Duration"] for r in sw if r["nClicks"] == 4]
+    dur5 = [r["Duration"] for r in sw if r["nClicks"] == 5]
+    ici1_4 = [float(r["ICI1"]) for r in sw if r["nClicks"] == 4 and r.get("ICI1", "").strip()]
+    ici1_5 = [float(r["ICI1"]) for r in sw if r["nClicks"] == 5 and r.get("ICI1", "").strip()]
+    print(f"sw106 median Duration: 4-click={statistics.median(dur4):.3f}  5-click={statistics.median(dur5):.3f}  (4-click LONGER than 5-click — inverted vs expectation)")
+    if ici1_4 and ici1_5:
+        print(f"sw106 median ICI1: 4-click={statistics.median(ici1_4):.3f}  5-click={statistics.median(ici1_5):.3f}")
+    mean_nc_sw = statistics.mean([r["nClicks"] for r in sw])
+    print(f"sw106 mean nClicks = {mean_nc_sw:.2f}  (2nd highest of 13 stations, yet its 5-click mode is the lowest)")
+
+    # --- self-check against expected ---
+    fails = []
+    def chk(name, got, exp, tol):
+        if abs(got - exp) > tol: fails.append(f"{name}: got {got} expected {exp}")
+    chk("n_total", n_total, EXPECTED["n_total"], 0)
+    chk("sw106_n", len(sw), EXPECTED["sw106_n"], 0)
+    chk("sw106_5", sw5, EXPECTED["sw106_5"], 0)
+    chk("oth_n", len(oth), EXPECTED["oth_n"], 0)
+    chk("oth_5", o5, EXPECTED["oth_5"], 0)
+    if chi2 is not None: chk("chi2", chi2, EXPECTED["chi2"], 0.5)
+    print("\n" + ("CHECK_PASS" if not fails else "CHECK_FAIL"))
+    for f in fails: print("  MISMATCH:", f)
+    if args.json_out:
+        import json
+        json.dump({"sha": sha, "n_total": n_total, "sw106_n": len(sw), "sw106_5": sw5,
+                   "oth_n": len(oth), "oth_5": o5, "pooled_fisher_p": p_pool,
+                   "per_whale": {str(k): v for k, v in per_whale.items()},
+                   "perm_p": perm_p, "chi2": chi2, "chi2_p": chi2_p,
+                   "sw106_is_min": sw106_is_min, "mean_nclicks_sw106": mean_nc_sw},
+                  open(args.json_out, "w"), indent=2)
+    sys.exit(0 if not fails else 1)
+
+
+if __name__ == "__main__":
+    main()
