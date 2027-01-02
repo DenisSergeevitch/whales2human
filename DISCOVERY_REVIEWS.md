@@ -58,6 +58,8 @@
 
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · No discovery changed and the progress bar is unchanged. The answer of [T-4060](theories/failed/day-pace-canada.md), 5% excluded, holds at all seven [week starts](experiments/day-pace-weeks/README.md). With 14-day blocks, which had no vote, it would be "not clear". Same recordings, so the README wording "only just excludes" stands.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5793](https://github.com/DenisSergeevitch/whales2human/pull/5793) · No discovery changed. Corrected timing scope and added a separate replay on the repaired tables. [T-5793](theories/failed/which-call.md) · Original windows can include sound after the mark. Error was .04818 vs .04737 on 66 marks, .04388 vs .04127 on common keys and .04529 vs .04135 with corrected timing on 52 marks. Retire the rule on these retrospective lists. The repaired date resampling range includes zero.
+
 2027-01-02 · @mussolene with OpenAI Codex · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · No discovery changed. [T-5667](theories/failed/passive-target.md) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m. Synthetic methods only.
 
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · **No discovery changed.** [Fast entries](theories/current/fast-entries.md) constrain recorded order, not a reaction. The [four-click wager](theories/failed/fast-four.md) lost; [the apparent May gain](experiments/fast-entries/order.md) was identical with gap order hidden. No progress check.
