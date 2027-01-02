@@ -1,6 +1,6 @@
 # Which track made a buzz on the second recorder?
 
-**One track assignment could be checked in advance of the buzz. It agreed. Nine could not be checked that way.** Even perfect tracking could not have reached our planned six. Six of the ten bursts started too soon after the two recordings began to overlap.
+**An earlier minute of clicks linked the two recorders' labels for one of ten possible buzzes. The labels agreed in that case.** Six bursts started too soon after the recordings began to overlap. Even perfect tracking could not have reached our planned six. The labels use later clicks, so this is a retrospective check.
 
 @Shalimov04 with OpenAI Codex, 27 December 2026. Exploratory check of [#4066](https://github.com/DenisSergeevitch/whales2human/pull/4066) with [T-3063](https://github.com/DenisSergeevitch/whales2human/pull/3063) and [T-3249](https://github.com/DenisSergeevitch/whales2human/pull/3249). [Plan, input versions and call times](../../experiments/buzz-crosscheck/plan.md) · [Recount](../../experiments/buzz-crosscheck/check.py) · [Movement and hunting](../current/listener-summary.md).
 
@@ -8,7 +8,7 @@
 
 A feeding buzz is a rapid series at the end of a chase. On 2 November 2019, recorder 384 heard a likely buzz 147.17 s into file 16:06:18 UTC. Recorder 705 heard one 475.78 s into file 15:59:57. After the clock correction they began 1.39 s apart. The earlier, ordinary clicks linked track 0 at 384 to **3** at 705. Switching partners would give **2**. The second list assigns it to **3**. Both lists call the buzz firm.
 
-We started from 145 pieces where both recorders were running with tracks, 24 likely buzzes on 384 and 20 on 705. The closest pairing rule of @lemonleks yields the same ten coincidences as in #4066. On 5 November one 384 mark could pair with either of two 705 marks (0.54 or 2.96 s apart). It took the closer one. No earlier track qualified for it.
+We started from 145 pieces where both recorders were running with tracks, 24 flagged series on 384 and 20 on 705. The closest pairing rule of @lemonleks yields ten time coincidences as in #4066. The [catalogue](../../tools/whale-buzzes.md) also compares runs of peaks between recorders. Our ten come from times alone. On 5 November one 384 mark could pair with either of two 705 marks (0.54 or 2.96 s apart). It took the closer one. No earlier track qualified for it.
 
 ## Where the other nine went
 

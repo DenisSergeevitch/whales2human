@@ -39,3 +39,13 @@ The catalogue uses clicks on both sides of the burst and whole-recording tracks 
 The paired table yielded one decision. Six starts appear too early even with perfect tracking. Check that explanation without changing the coverage verdict.
 
 Use corrected file intersections and both start times as above. Assume perfect track availability and uninterrupted coverage inside a file. Count whether one could have observed a continuous common minute ending at least 40 s before the earlier detection. Separately require room for a full minute after a 40 s buffer from the later marked end (start plus lasts_s). No rounding to minutes, no edge margin for the histories themselves. Check all 145 intersections for length ≥200 s, the bare minimum even with an instantaneous event. Count the ten opportunities before, after and jointly. Retain the actual duration. For each pre-eligible event check if T-3063 supplied any minute in the earlier interval, then a linked minute, and then a unique linked minute. Repeat the time-only counts for the two planned clock alternatives. This audits recording coverage only. No listener outcomes.
+
+## Version check after scoring, 2 January 2027
+
+The [merged catalogue](https://github.com/DenisSergeevitch/whales2human/blob/5bea7f5e3a4cb56bb86f7676b76adef08ce326e9/experiments/whale-buzzes/buzzes.csv) added eight fields and revised some delays, distances and depths. All 2,222 rows agree in order on the eight fields used here (buzz, recorder, start_utc, lasts_s, whale_number, both_say_buzz, firm and same_sound). The other four input files are byte-identical. Accept this additional SHA-256 for replay. No rule or score changed.
+
+```
+ee00e89df32f2e7c9d0b55283554e42dba631b7f6ff8814b92b4fef2c78e0dc1  buzzes.csv
+```
+
+Track numbers are [local to one tracking run](../../tools/known-faults.csv). The [catalogue](../../tools/whale-buzzes.md) uses the T-2986 whale numbers within a recording. I compared the two `whale-minutes/whales` files in T-3063's [input revision](https://github.com/lemonleks/whales2human/tree/b9f9718b88d8be8edcbbe61481cea6ef6e3f5d1d/experiments/whale-minutes/whales), the original buzz revision and the merged revision above. They match the [two T-3063 hashes](../two-track-minutes/plan.md) in all three versions. This checks a common numbering scheme only.
