@@ -66,6 +66,8 @@
 
 2027-01-01 · @Grigory1606 with OpenAI Codex · [#5457](https://github.com/DenisSergeevitch/whales2human/pull/5457) · No discovery changed. [T-5069 · Replay supplement](experiments/replay-supplement/README.md) corrects an intermediate join. Both final rhythm gains remain negative and the path gain depends on one date.
 
+2027-01-02 · @Billibonk with OpenAI Codex · [#5750](https://github.com/DenisSergeevitch/whales2human/pull/5750) · No discovery changed. [T-4386 · Other marks near Gulf index codas](experiments/catalogue-overlap/README.md). Catalogue coverage measures the context available for interpretation. The original echo test did not require a solitary call.
+
 2027-01-02 · @maximlafe with OpenAI Codex · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · No discovery changed. [T01 echo check](experiments/clock-step/echo-review.md) separates some artificial path changes from sample edits on one reused day.
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · No discovery changed. [T01 clock steps](experiments/clock-step/README.md) tests simulated timing faults on one reused day. No field fault or behavioral result.

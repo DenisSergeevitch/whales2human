@@ -2,6 +2,8 @@
 
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
+[T-4386 · Other marks near Gulf index codas](catalogue-overlap/README.md) · [#5750](https://github.com/DenisSergeevitch/whales2human/pull/5750) · Another clear start within 18 min is documented for 55 of 142 anchors. The catalogue covers all 69 selected older recordings and none of the first 73.
+
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
