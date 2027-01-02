@@ -53874,6 +53874,10 @@ Expect `ANSWER: no loss of a fifth` from the first and `by the rule of the count
 
 **All of it from the sound at NOAA,** streamed and not kept: `starts.py scan` (212 GB), `starts.py table`, `loud.py read` (35 GB), `loud.py table`, `wide.py read` (36 GB), `wide.py table`. The head of each program says what goes in, and [sources.txt](air-gun-starts/sources.txt) seals the files. We ran the three long ones on GitHub's runners, with public logs: [23,331 recordings](https://github.com/lemonleks/whales2human/actions/runs/52852849949), [355 starts](https://github.com/lemonleks/whales2human/actions/runs/52868835487), [the 64 s after them](https://github.com/lemonleks/whales2human/actions/runs/52875774863). A PC read 2,436 of the first and 17 of the second again, with the same result to the last digit.
 
+## T-5835 · A Mediterranean trio near the end of a dive
+
+[Replay](trio-clock/README.md) · [#5835](https://github.com/DenisSergeevitch/whales2human/pull/5835) · [Result](../theories/current/trio-clock.md). A printed waveform shows continued activity. The two predictable group surface minutes cannot be linked to an individual response.
+
 ## A pause after a coda
 
 [T-3823 · A moving source leaves a fixed listening direction](moving-aperture/README.md) · [Plan](moving-aperture/plan.md) · [Result](../theories/current/moving-aperture.md). Run `python3 -I experiments/moving-aperture/toy.py` with NumPy. Only the central time flags on 279/2,005 paths with every click present.

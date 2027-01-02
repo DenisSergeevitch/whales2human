@@ -1,0 +1,7 @@
+submerged min 42.0 42.0 42.0
+surface period min 54.0 54.0 53.0
+departure signed errors min 0.0 0.0 MAE min 0.0
+surface signed errors min 0.0 1.0 MAE min 0.5
+label range +/- s 0 max possible MAE saving min 0.0
+label range +/- s 30 max possible MAE saving min 2.0
+label range +/- s 60 max possible MAE saving min 4.0
