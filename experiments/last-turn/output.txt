@@ -1,0 +1,43 @@
+published: 1957 pairs, gain +0.0574, after the local move +0.0374 (+0.0246 to +0.0503), height +3.04, p by the moves 0.0012 · as high in worlds without an answer 0.0050
+  of the gain +0.0088 comes from the 44 pairs whose own coda before lies in another conversation, +0.0486 from the rest
+quick published: 394 pairs, gain +0.1254, after the local move +0.0416 (-0.0285 to +0.1117), height +2.32, p by the moves 0.0112 · as high in worlds without an answer 0.0566
+renamed: 1890 pairs, gain +0.0580, after the local move +0.0393 (+0.0253 to +0.0531), height +2.61, p by the moves 0.0042 · as high in worlds without an answer 0.0050
+repaired: 1736 pairs, gain +0.0561, after the local move +0.0384 (+0.0216 to +0.0544), height +2.11, p by the moves 0.0153 · as high in worlds without an answer 0.0266
+without: 992 pairs, gain +0.0394, after the local move +0.0347 (+0.0044 to +0.0644), height +0.31, p by the moves 0.3786 · as high in worlds without an answer 0.4359
+quick repaired: 337 pairs, gain +0.1758, after the local move +0.2608 (-0.3230 to +0.4596), height -0.42, p by the moves 0.8034 · as high in worlds without an answer 0.6722
+READING: undecided · no quick excess detected
+  height falls by +0.43 with the numbers read inside a conversation, as much or more in 0.7841 of worlds with 20 to 50% copies
+nearness, cap 0.2: mean distance 0.1175, after the local move 0.1187, height +1.64 · LIMIT: excluded are copies from a share of 0.1 on, pulls from 0.5 on
+nearness, cap 0.1: mean distance 0.0762, after the local move 0.0764, height +0.56
+nearness, cap inf: mean distance 0.2134, after the local move 0.2208, height +3.52
+No vote
+gain without 2014-04-16: 1664 pairs, gain +0.0607, after the local move +0.0495 (+0.0271 to +0.0705), height +1.03, p by the moves 0.1480
+  nearness without 2014-04-16: height +1.70
+gain without 2014-04-24: 1712 pairs, gain +0.0561, after the local move +0.0381 (+0.0215 to +0.0544), height +2.17, p by the moves 0.0170
+  nearness without 2014-04-24: height +1.60
+gain without 2014-04-29: 1721 pairs, gain +0.0498, after the local move +0.0312 (+0.0138 to +0.0474), height +2.13, p by the moves 0.0105
+  nearness without 2014-04-29: height +1.58
+  nearness without 2015-03-02: height +1.03
+gain without 2015-03-19: 1634 pairs, gain +0.0453, after the local move +0.0322 (+0.0112 to +0.0500), height +1.35, p by the moves 0.0775
+  nearness without 2015-03-19: height +1.65
+gain without 2015-03-26: 1490 pairs, gain +0.0504, after the local move +0.0365 (+0.0178 to +0.0533), height +1.50, p by the moves 0.0635
+  nearness without 2015-03-26: height +1.51
+gain without 2015-03-31: 1573 pairs, gain +0.0453, after the local move +0.0340 (+0.0173 to +0.0504), height +1.31, p by the moves 0.0935
+  nearness without 2015-03-31: height +1.17
+gain without 2015-04-01: 1654 pairs, gain +0.0539, after the local move +0.0346 (+0.0173 to +0.0509), height +2.24, p by the moves 0.0080
+  nearness without 2015-04-01: height +1.38
+gain without 2015-04-07: 1716 pairs, gain +0.0577, after the local move +0.0388 (+0.0211 to +0.0550), height +2.19, p by the moves 0.0105
+  nearness without 2015-04-07: height +1.62
+gain without 2015-04-10: 1607 pairs, gain +0.0759, after the local move +0.0465 (+0.0262 to +0.0657), height +2.89, p by the moves 0.0010
+  nearness without 2015-04-10: height +1.51
+gain without 2016-04-24: 1714 pairs, gain +0.0165, after the local move +0.0331 (+0.0091 to +0.0553), height -1.39, p by the moves 0.9215
+  nearness without 2016-04-24: height +1.69
+gain without 2016-05-12: 1641 pairs, gain +0.0690, after the local move +0.0449 (+0.0285 to +0.0604), height +2.94, p by the moves 0.0015
+  nearness without 2016-05-12: height +2.42
+gain without 2016-05-13: 1714 pairs, gain +0.0632, after the local move +0.0420 (+0.0247 to +0.0603), height +2.29, p by the moves 0.0135
+  nearness without 2016-05-13: height +1.65
+only the kind of the other whale's coda: 1736 pairs, gain +0.0262, after the local move +0.0111 (-0.0039 to +0.0258), height +2.01, p by the moves 0.0223
+only its length, pace and turn: 1736 pairs, gain +0.0562, after the local move +0.0458 (+0.0332 to +0.0590), height +1.59, p by the moves 0.0610
+the other whale's coda had ended: 1017 pairs, gain +0.0496, after the local move +0.0343 (-0.0333 to +0.0782), height +0.51, p by the moves 0.3745
+they overlap: 719 pairs, gain -0.0161, after the local move -0.0198 (-0.0421 to +0.0024), height +0.31, p by the moves 0.3827
+the second whale keeps its own kind: 1353 pairs, gain +0.0157, after the local move -0.0139 (-0.0422 to +0.0104), height +2.10, p by the moves 0.0057
