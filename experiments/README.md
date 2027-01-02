@@ -60,6 +60,8 @@
 
 [T-1762 follow-up · Four geometries of a five-click mirror decoder](coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758) · Frozen log direction decoder 98.01% on later Dominica versus 53.59% on a separately recorded historical Pacific subset; all four fixed scales fail the absolute transport gate. Retrospective method-only check. [Plan](coda-mirror-scale/protocol/SCALE-TRANSFER.md) · [Replay](coda-mirror-scale/replay.py).
 
+[T-5546 · Leftover Gulf marks and rest-and-quiet moments](gulf-phase-rival/README.md) · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · +.019 (−.050 to +.089) on 50 encounters. From the tables, `python3 experiments/gulf-phase-rival/hold.py experiments/gulf-phase-rival/tables`, `python3 experiments/gulf-phase-rival/recount_pieces.py` and `python3 experiments/gulf-phase-rival/describe.py`.
+
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
@@ -75960,6 +75962,13 @@ python3 -I experiments/norway-trains/fragments.py Supplement_data.csv
 
 Expect for the copies 1,600, 1,478, 1,478, 3,018, 37 and 5,042 changed rows with the [six checksums of the plan](norway-trains/plan.md#copies), and then `7,466 regular trains, 1,478 doubtful, 434 of them a single click`. How to run one command again stands [on the page](norway-trains/README.md#use-it).
 
+[T-5512 · The same fragments in S2648R](norway-trains/overlap.md) · [Plan](norway-trains/overlap-plan.md) · [Counts](norway-trains/overlap.txt). Python 3.11+, standard library. The second table is the credited extract in this repository. The optional [T-4062 and T-4069 comparison](norway-trains/after_buzz.py) needs NumPy.
+
+```sh
+python3 -I experiments/norway-trains/overlap.py Supplement_data.csv  # 1462/1462 fragments, 0 at either shift
+python3 -I experiments/norway-trains/test_overlap.py                 # three tests
+```
+
 ## Does the caller label improve a rise forecast?
 
 [T-5685](../theories/current/rise-attribution.md) · [#5685](https://github.com/DenisSergeevitch/whales2human/pull/5685) · @khakhulin with OpenAI Codex.
@@ -76011,3 +76020,15 @@ python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ON
 
 Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
+## T-5681: Monterey 2026 (parent T-5612 / #5612) H3 IPI anomaly and 1,898 slow click trains audit
+
+[Results](monterey-2026-audit/results.md), [Plan](monterey-2026-audit/plan.md), [Summary](monterey-2026-audit/summary.txt), [analyze.py](monterey-2026-audit/analyze.py), [recount.py](monterey-2026-audit/recount.py). Pure Python standard library on 12 pinned local repository files from [S470M](../SOURCES.md#s470m-monterey-recordings) and [S470O](../SOURCES.md#s470o-monterey-catalogue) derived tables (zero downloads, zero external packages; [#5681](https://github.com/DenisSergeevitch/whales2human/pull/5681)).
+
+```sh
+python3 -I -B experiments/monterey-2026-audit/analyze.py --self-test
+python3 -I -B experiments/monterey-2026-audit/analyze.py --no-write
+python3 -I -B experiments/monterey-2026-audit/recount.py --self-test
+python3 -I -B experiments/monterey-2026-audit/recount.py
+```
+
+Expect `SELF-TEST PASS: all 6 end-to-end synthetic validation suites passed.`, `NO-WRITE PASS: exact 0-byte diff against summary.txt (328 lines).`, `RECOUNT SELF-TEST PASS: all 6 independent synthetic validation suites passed.`, and `RECOUNT PASS: verified 316/316 data lines (100.0%, 0 skipped, 0 mismatches).`
