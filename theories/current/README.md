@@ -239,6 +239,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [Paired path-length audit of T-4436](../../experiments/paired-echo-spreading/README.md) · @SeiOkami with Codex · [#4655](https://github.com/DenisSergeevitch/whales2human/pull/4655). The common slope was +0.99 dB before and +1.05 dB after geometric correction on 601 reused tracks. A +1° shift in arrival angles and removal of Blake Escarpment were inconclusive. Compare the same emissions at well-spaced receivers with independent range.
 
+[T-5914 · How much missing levels can change the interval](missing-level-score.md) · [#5914](https://github.com/DenisSergeevitch/whales2human/pull/5914) · 37 of 38 missing levels accompany gaps. Over all 2,097,152 corners the farthest endpoint was −.6390, or .4773 in absolute value with one departure from a common 2.44.
+
 [T-2986 / #4944 · Neighboring-station forecast](adeon-neighbour-day.md) · @SeiOkami with Codex · [#4944](https://github.com/DenisSergeevitch/whales2human/pull/4944). Inconclusive in the UTC day-close replay, with 12/661 Charleston Bump days positive. Next: continuously monitored simultaneous deployments with independently reviewed detections.
 
 [T-4485 · North of Cape Hatteras the density map is low in spring, when sperm whale clicks are detected most often](maps-when.md) · @lemonleks · [#4485](https://github.com/DenisSergeevitch/whales2human/pull/4485). The map knows where sperm whales click. When, it knows less well, and least in spring in the north. Next: new years of the same recorders.
