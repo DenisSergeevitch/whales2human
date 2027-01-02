@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5947 · Using the previous block’s winner lowers average echo-delay loss from 204.75 to 169.08 ms](echo-handover.md) · [#5947](https://github.com/DenisSergeevitch/whales2human/pull/5947) · The switching rule scored 120.20 and 217.97 ms on two dates. Always using the path gave 204.09 and 205.42 ms. History alone gave 120.20 and 301.95 ms. Log when both scores become available on a third synchronized deployment and compare a delayed switch to a fixed rule selected before deployment.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -199,6 +197,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4205 · Fixed-type lag-1 duration persistence in Dominica 5R1 regular codas (S01)](s01-5r1-duration-lag1-perm.md) · @kviz781 · [#4205](https://github.com/DenisSergeevitch/whales2human/pull/4205). Exploratory fixed-type lag-1 persistence on reused `S01` (`P1 = 0.2779`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Separate same-caller vs. cross-caller `5R1` duration persistence on independent multi-tag encounters.
 
 [T-4204 · Fixed-type lag-1 rhythm-proportion persistence in Dominica 1+1+3 codas (S01)](s01-113-rhythm-ratio-lag1-perm.md) · @kviz781 · [#4204](https://github.com/DenisSergeevitch/whales2human/pull/4204). Exploratory fixed-type lag-1 persistence on reused `S01` (`P1 = 0.4210`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test tempo-invariant rhythm-proportion persistence strictly across different callers on new dual-tag encounters.
+
+[T-5947 · Using the previous block’s winner lowers average echo-delay loss from 204.75 to 169.08 ms](echo-handover.md) · [#5947](https://github.com/DenisSergeevitch/whales2human/pull/5947) · The switching rule scored 120.20 and 217.97 ms on two dates. Always using the path gave 204.09 and 205.42 ms. History alone gave 120.20 and 301.95 ms. Log when both scores become available on a third synchronized deployment and compare a delayed switch to a fixed rule selected before deployment.
 
 [T-5548 · Partner weights in a fixed ten-call history](fixed-role-history.md) · @eugeneasib with OpenAI Codex · [#5548](https://github.com/DenisSergeevitch/whales2human/pull/5548) · Inconclusive. Collect independent blocks with stable roles assigned before forecasting. [Sensitivity check](../../experiments/role-history/specificity.md). Eleven of 123 paired starts had multiple non-target roles in both histories, but only eight starts on a and two on b distinguished the weighting rules. These sets were disjoint and confined to 31 March 2015, so the role-specific comparison still abstains.
 
