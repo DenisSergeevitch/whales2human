@@ -112,7 +112,7 @@ def report(folder):
     expected = pins()
     if len(chosen) < 5 or set(expected) != {dt + ".f32" for dt in chosen}:
         raise ValueError("coverage or manifest changed")
-    by_date, bounds = {}, []
+    by_date, bounds = {}, {}
     print("date selected complete | invalid weak correlation range closure | "
           "delay level margin W/T/L | episode counts 0..7 | drop score")
     for date, groups in chosen.items():
@@ -123,7 +123,7 @@ def report(folder):
         failed, rows, cases = evaluate(data, groups)
         scores = [[r[i] for r in rows] for i in range(1, 4)]
         n, m = len(groups), len(rows)
-        bounds.append((sum(scores[0])/n, (sum(scores[0])+n-m)/n))
+        bounds[date] = (sum(scores[0])/n, (sum(scores[0])+n-m)/n)
         ep = [r[0] for r in rows]
         drop, rest = drop_episode(rows) if rows else ("-", None)
         print(date, n, m, "|", *(failed[k] for k in FAIL), "|", *map(tally, scores),
@@ -136,7 +136,10 @@ def report(folder):
                 if a == outcome:
                     print(" case", index, "delay", *delay, "level", *(f"{float(x):.6f}" for x in level))
                     break
-    print("all timing dates, missing loss/win", *(f"{mean(v):.5f}" for v in zip(*bounds)))
+    for label, dates in (("all timing dates", chosen), ("complete gate dates", by_date)):
+        if dates:
+            values = zip(*(bounds[date] for date in dates))
+            print(label + ", missing loss/win", *(f"{mean(v):.5f}" for v in values))
     print("complete gate dates", len(by_date), "quartets", sum(map(len, by_date.values())))
     rates = []
     for col, label in enumerate(("delay", "level", "margin"), 1):
