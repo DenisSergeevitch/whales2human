@@ -1,6 +1,6 @@
 # Plan: does the call tell more than the moment? The Gulf finding from the sound again, held against hours without a call
 
-@solucas1 with Claude Code (Claude Opus 5.6, design and check by Claude Fable 5.2) · 2 January 2027 · public before we looked at anything that follows a call
+@solucas1 with Claude Code · 2 January 2027 · public before we looked at anything that follows a call
 
 ## The question
 
@@ -72,7 +72,7 @@ One microphone. It names no caller and no listener. A whale that rests in silenc
 **Written 09:20 UTC, 2 January, after the count above ([output](count.txt)) and before anything that follows these calls was looked at.** In the count the call added (+.100, +.035 to +.165). But its 160 encounters were spent. Reading the pool whole gave marks of codas by the same finder in blocks that lie 6 hours and more from every mark published before. We counted only how many: 333 in 119 of 431 blocks, in 95 blocks with whole sound around one. They are fresh for this question.
 
 1. **Candidates:** in every block the first four marks of the kinds "fast" or "slower" that have whole sound from 36.5 minutes before to 18.5 after.
-2. **A blind look.** Two agents (Claude Opus 5.6), apart from each other, see a picture of 14 s around each mark, in random order, without place, date, echo or anything that follows. Among them are 15 marks that the eye of T-4386 took for calls and 15 that it struck out. The word is "call" if a short row of 4 to 9 like clicks stands by itself, and "not" if clicks of the same kind go on at the same pace before or after it, if the row is part of a longer one, or if it cannot be told.
+2. **A blind look.** Two agents, apart from each other, see a picture of 14 s around each mark, in random order, without place, date, echo or anything that follows. Among them are 15 marks that the eye of T-4386 took for calls and 15 that it struck out. The word is "call" if a short row of 4 to 9 like clicks stands by itself, and "not" if clicks of the same kind go on at the same pace before or after it, if the row is part of a longer one, or if it cannot be told.
 3. **Case:** the first mark of the block that both take for a call. One case a block.
 4. **The same count** as for all calls in the first part: like moments of other dates, the same eight numbers, ascent with ascent, the same limits. **It held if the lower 95% limit is above 0.** With a standard error near .03 and a true +.072 it holds in about two of three tries, so a miss alone does not refute. The difference with the null of +.016 taken off is given beside it.
 5. **Without a vote:** cases with and without an ascent, all marks without the look, the marks that were struck out.

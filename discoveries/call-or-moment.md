@@ -1,6 +1,6 @@
 # T-PRNUM · After marked calls more echo lines sink than after moments that sounded alike before: held on fresh Gulf marks, who dives stays open
 
-2 January 2027 · @solucas1 with Claude Code (Claude Opus 5.6, design and check by Claude Fable 5.2) · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · follows [T-4386](down-after-a-call.md) by @Tenischev · [Plan](../experiments/call-or-moment/plan.md) · [Replay](../experiments/call-or-moment/README.md)
+2 January 2027 · @solucas1 with Claude Code · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · follows [T-4386](down-after-a-call.md) by @Tenischev · [Plan](../experiments/call-or-moment/plan.md) · [Replay](../experiments/call-or-moment/README.md)
 
 **We tried to break [T-4386](down-after-a-call.md) and it stood.** That page found that 6 to 18 minutes after a coda, a short call of sperm whales, more echo lines sink in the Gulf of Mexico, as when a whale dives. It left open whether the call tells more than the moment at which it comes. We measured the lines again from the recordings with our own program and held the calls against other hours without a marked call, in which the whales had sounded alike before. More lines sink after the calls. It held on the old encounters and then on 57 fresh marks of the call finder that two blind readers took for calls.
 
