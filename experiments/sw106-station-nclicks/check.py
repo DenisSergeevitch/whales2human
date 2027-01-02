@@ -15,8 +15,9 @@ scipy is absent. Run:  python3 -I experiments/sw106-station-nclicks/check.py --d
 
 Review-response checks (2027-01-02, @DenisSergeevitch): the tag-level split of sw106
 (FRUIt vs SOURSOP, same-call/output.txt:4,20), the known-faults coda-after-tag-off counts
-at 30,625 s (tools/known-faults.csv line 18), equal-count TsTo deciles, and the
-station-rank structure-preserving null are printed and self-checked below.
+at 30,625 s (tools/known-faults.csv line 18), equal-count TsTo deciles, the station rank
+(descriptive 1/13) and the permutation exceedance count (not p-values) are printed and
+self-checked below.
 """
 import argparse, csv, hashlib, math, random, re, statistics, sys
 from collections import Counter, defaultdict
@@ -176,7 +177,7 @@ def main():
         if sum(1 for i in idx if ncs[i] == 5) / len(idx) <= sw_share:
             cnt += 1
     perm_p = cnt / B
-    print(f"permutation ({B}): P(random {len(sw)}-row subset has 5-click share <= {100*sw_share:.1f}%) = {perm_p:.5f}  (expected {EXPECTED['perm_p']})")
+    print(f"permutation exceedance count: {cnt} of {B} i.i.d.-row draws at or below the observed sw106 share {100*sw_share:.1f}%  (exceedance count under the stated i.i.d.-row null, not a p-value; the null severs date/tag clustering — expected count {EXPECTED['perm_p']})")
 
     # --- review 2027-01-02 @DenisSergeevitch, points 1 & 6: tag-level split of sw106 ---
     tagA = [r for r in sw if r["REC"].strip()[5:6] == "a"]
@@ -202,8 +203,8 @@ def main():
 
     # --- review points 6-7: structure-preserving station-rank null ---
     rank_one = sum(1 for _, _, f in shares if f <= sw_share + 1e-12) / len(shares)
-    print(f"station-rank null (structure-preserving): P(random station share <= {100*sw_share:.1f}%) one-sided = {rank_one:.4f}, two-sided = {min(1.0, 2*rank_one):.4f}")
-    print("  NOTE: the row-level permutation above assumes i.i.d. rows and severs date/tag clustering; 0 of 20000 draws does not imply p = 0. The rank p is the structure-preserving headline.")
+    print(f"station rank of sw106: 1 of {len(shares)} (descriptive — the minimum of any unique 13 shares always ranks 1/13; not a p-value). Next lowest: {shares[1][0]} at {100*shares[1][2]:.1f}%, gap {100*(shares[1][2]-shares[0][2]):.1f} points")
+    print("  NOTE per @DenisSergeevitch review: 0 of 20,000 draws does not imply p = 0, and a post-hoc unique minimum always ranks 1/13. Both statistics are reported as counts/ranks; the row-level permutation above assumes i.i.d. rows and severs date/tag clustering.")
 
     # --- the internal inconsistency that points at an annotation artifact ---
     dur4 = [r["Duration"] for r in sw if r["nClicks"] == 4]
