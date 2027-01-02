@@ -14,6 +14,8 @@
 
 [T-5785 · Five-click share at matched pressure](pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · 10/44 supported on sw106a, 50/62 on sw106b. Allowing any unmatched reference gives −52.27 to +25.00 and −37.87 to −18.51 points.
 
+[T-5790 · How much do the other five marks add?](weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · Among 1,944 comparisons with one survivor, 982 wins, 170 ties and 792 losses. Equal mixtures 54.9% against 50%, 53.3–59.6% after omitting one mixture.
+
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).

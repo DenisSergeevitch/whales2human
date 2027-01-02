@@ -10266,3 +10266,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [T-5789 · Two pairs of gaps](theories/current/two-pairs.md). No discovery changed. The exact rank expectation applies to the same selected calls. No claim of production, perception or progress.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [T-5790 · How much do the other five marks add?](theories/failed/weakest-mark.md). No discovery changed. Replayed all 18 commitments and reproduced the T-3615 product and constant Brier scores. The stronger matched ordering prediction failed. README and progress unchanged.
+
