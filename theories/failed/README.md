@@ -2,6 +2,8 @@
 
 [T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
 
+[T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.
+
 [T-5630 · Florida Keys file boundaries](fk-file-phase.md) · [#5630](https://github.com/DenisSergeevitch/whales2human/pull/5630) · The difference between stations hides two joins with over six hours unexplained.
 
 [T-5626 · FK01 background](fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions.
@@ -10,6 +12,8 @@
 
 [T-5627 · OC02 spectral step](oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
+[T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
+
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
 [T02 · Relative tightening and vertical movement](relative-close.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · The change in two pauses lost to history on 13 of 14 dates. Even two separately chosen multipliers could not save 1% on these forecasts.
@@ -17,6 +21,8 @@
 [T-5480 · Smaller rise corrections](rise-blend.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
 
 [T-5531 · Final click brightness](final-brightness.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · A within-file association did not improve forecasts on other days.
+
+[T-5667 · Passive echo localization](passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m.
 
 [T-5521 · PM01 and PM02 starts](pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
@@ -784,6 +790,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-2011 · A sperm whale listens farther with its nose down](look-down.md) | Off Norway the gap is 6.6% longer with the nose up (−0.4 to +13.5), where Dominica had 9% shorter. | The tie of tilt and click gap differs by place. Test patterns of Dominica elsewhere. |
 | [T-2530 · A first-day coda does not reliably identify a new label’s social unit](id-unitfirst.md) | Only 10 of 30 names have a represented unit and a rival. Shape scores 38.2% by name versus 47.0% for duration on 503 calls. | Test first encounters with independently documented membership across more units. |
 | [T-2013 · A long first call announces a long conversation](first-word.md) | Each click more goes with an exchange 1.7% longer, chance gives −12 to +14% (p .81). No link detected, one of 11% a click would mostly be missed. | Compare exchanges only within one place of the wearer. On the way down they open long and are short. |
+| [T-2061 · Counting each swim once](buzz-once.md) · [#3659](https://github.com/DenisSergeevitch/whales2human/pull/3659) | In Dominica 72 disjoint minutes kept at least +2.65 m. Omitting one hunt allowed +1.14 m against +2.19 m required. | The two-metre adjustment beat history and a delayed cue for 5/7 recipients. Test fresh pairs with measured arrivals. |
 | [T-3405 · Near-copy test](buzz-twins.md) | Two overlapping buzz pairs on 259 cannot share 80% of both lists under the tested direct path. | Check raw waveforms for partial copies. |
 | [T01 · FORK crossings](fork-onsets.md) | One of the three reported crossings passes a three-peak check, and none of two [with the posture put right](../../experiments/posture-audit/second-round.md). | Two peaks keep all three. The [original question](../current/partner-fluke.md) remains open. |
 | [T-2061 · First buzz outside B’s range](buzz-frontier.md) · [#3750](https://github.com/DenisSergeevitch/whales2human/pull/3750) | The visited edge beat A’s depth 24 times in 26. Both exceptions had earlier movement toward A’s depth. | Measure arrivals and prey where B is moving away. |
@@ -2378,6 +2385,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 - [T-4150 · Within-date opening interval (ICI1) vs. primary spectral peak (mean_pk1) in S03](s03-pk1-vs-opening-ici1.md) · @kviz781 · [#4150](https://github.com/DenisSergeevitch/whales2human/pull/4150) (`P1 = -0.0873`, `p = 0.0964`, `NOT_SUPPORTED`, reused `S03`).
 - [T-4151 · Within-date closing interval (ICI_last) vs. primary spectral peak (mean_pk1) in S03](s03-pk1-vs-closing-ici-last.md) · @kviz781 · [#4151](https://github.com/DenisSergeevitch/whales2human/pull/4151) (`P1 = 0.0250`, `p = 0.5539`, `NOT_SUPPORTED`, reused `S03`).
 - [T-4152 · Within-date first-peak dispersion ratio of 'a'-vowel vs. 'i'-vowel codas in S03](s03-a-vs-i-pk1-dispersion.md) · @kviz781 · [#4152](https://github.com/DenisSergeevitch/whales2human/pull/4152) (`P1 = -1.3456`, `p = 0.0006`, `NOT_SUPPORTED`, reused `S03`).
+- [T-4106 · Within-date coda click count vs. primary spectral peak frequency (mean_pk1) in S03](s03-pk1-vs-click-count.md) · @kviz781 · [#4106](https://github.com/DenisSergeevitch/whales2human/pull/4106) (`P1 = -0.0058`, `p = 0.9210`, `NOT_SUPPORTED`, reused `S03`).
 
 [T-3401 · Unresolved projected-turn ratings](../../experiments/visual-turn-outcome-bounds/README.md) · [#4631](https://github.com/DenisSergeevitch/whales2human/pull/4631). Mauritius loses at both minimum peak spacings across all completions. Dominica is sensitive to the ratings.
 [T-3401 · Turn ranking bounds](../../experiments/turn-rank-bounds/README.md) · The descriptive lead in #5161 fails in 24 of 128 assignments. The parent forecast remains retired.
@@ -2394,7 +2402,6 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 [T-4282 · How fine is the click timing carried by a tag?](within-sample.md) · [#4282](https://github.com/DenisSergeevitch/whales2human/pull/4282). Keeping every sample interval fixed gave acceleration 54.977% against 50.007% shifted. A rounded pulse can pass this test.
 [T-4397 · A Gulf call in reversed time](echo-mirror.md) · [#4397](https://github.com/DenisSergeevitch/whales2human/pull/4397). The forward improvement of 4.61% and reverse improvement of 3.61% did not separate under paired date resampling.
 [T-4411 · Triples on unsynchronized buoys](relay-clocks.md) · [#4411](https://github.com/DenisSergeevitch/whales2human/pull/4411). Of 6,360 triples, 36 require three sources under primary assumptions and six permit the two links only separately. None meet both conditions.
-
 [T-5553 · Power after improving a clock](instrument-power.md) · @eugeneasib with OpenAI Codex · [#5553](https://github.com/DenisSergeevitch/whales2human/pull/5553) · Failed in simulation. Calibrate timing, identity, coverage and dependence jointly on independently measured errors. [Sensitivity check](../../experiments/instrument-power/stability.md). Only click count with combined aids passed in the pooled simulation (16,455/20,000), with nine passes in ten batches. Click timing reached 15,965/20,000 with a Wilson interval spanning .80, conditional on simulated errors.
 [T-4482 · Borrowing the other vertical step](buzz-step-alignment.md) increased error on both reused encounters. Check independent arrivals on new pairs.
 [T01 · How much to borrow after a buzz](buzz-weight-controls.md) · No weight beat both repeating and slowing the last movement in either Norway encounter, including after two marks were restored.
