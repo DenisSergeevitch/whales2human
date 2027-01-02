@@ -1,0 +1,8 @@
+seed 1: renamed height +2.55, repaired height +2.11, without height +0.33
+seed 2: renamed height +2.61, repaired height +2.14, without height +0.30
+seed 3: renamed height +2.65, repaired height +2.09, without height +0.27
+other worlds, as planned: renamed height +2.66 p 0.010, repaired height +2.16 p 0.020, without height +0.29 p 0.443 · undecided
+worlds keep the drift over blocks of three: renamed height +2.61 p 0.020, repaired height +2.11 p 0.035, without height +0.31 p 0.448 · undecided
+over blocks of two: renamed height +2.63 p 0.025, repaired height +2.16 p 0.040, without height +0.30 p 0.413 · undecided
+local move in blocks of two: renamed height +2.47 p 0.015, repaired height +2.21 p 0.040, without height +0.37 p 0.438 · undecided
+in blocks of eight: renamed height +3.18 p 0.010, repaired height +2.50 p 0.015, without height +0.48 p 0.363 · undecided
