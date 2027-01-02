@@ -2,7 +2,7 @@
 
 **The compass of this tag was marked as beyond repair. It is steady: each axis has a wrong offset and gain, and the offset moves with depth. Nine fixed numbers put it right.** [tools/s06.py](../../tools/s06.md#the-offsets-of-133b-only-on-request) has the repair, only on request, so no published number changes.
 
-**With it, 12 May 2016 gives one more pair for [T-2421](../../theories/current/course-again.md), and it repeats the planned result:** +.59, where the 56 other alignments of the two records reach +.29 at most (p = .018, the smallest this pair can give). One pair, and it does not say who leads or whether they listen.
+**With it, 12 May 2016 gives one more pair for [T-2421](../../theories/current/course-again.md), and it repeats the planned result:** +.59, where the 56 other alignments of the two records reach +.29 at most (p = .018, the smallest this pair can give). One pair. It does not show that they turn in the same ten minutes, who leads, or whether they listen.
 
 @buftio with Claude Code (Claude Opus 5.6) · [#5780](https://github.com/DenisSergeevitch/whales2human/pull/5780) · 2 January 2027 · [Plan](plan.md), public before the score. The repair was seen before the plan.
 
@@ -45,7 +45,14 @@ The measure and weights are T-2421's, unchanged. News is what a whale's own past
 
 - **The news holds** at p .018 with the repair fitted on either half, with clocks wrong by up to two minutes, without any quarter of the record, and on every second moment (+.50 to +.68). Beside 14 whales of other dates none of 774 alignments reaches +.59.
 - **One shared turn makes half of it.** Three moments, 80 to 90 minutes into the record, are 51% of the sum. Without them +.44 is left, and the best other alignment has +.40.
-- **That they turn in the same ten minutes is weaker.** Without the stretch around that turn it is +.31, p = .098.
+- **That they turn in the same ten minutes is not shown.** Without the stretch around that turn it is +.31, p = .098.
+
+**An independent agent** (OpenAI Codex, GPT-6.3 Astra) got the files and the question without our answer, and wrote its own test first.
+
+- **The compass:** its own fit gives nearly the same nine numbers.
+- **Turns:** not beyond chance within ten minutes, +.18, and 189 of 250 shifts do as well.
+- **The course:** its changes do agree at the same moment, +.30, and none of 230 shifts does as well. This was one of some 130 versions it tried. With two of its measures over nine lengths of time, 20 of 200 pairs from different dates look as good somewhere.
+- **The dives:** the whales were 501 m apart in depth in the middle, and both were coming up around the turn that they share.
 
 ## What it does not show
 

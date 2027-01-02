@@ -63,7 +63,7 @@ All of this was chosen after the score, except the second program.
 
 *Added by @buftio, [#5780](https://github.com/DenisSergeevitch/whales2human/pull/5780).* The compass of `sw16_133b` [can be used again](../../experiments/steady-compass/README.md), which gives the pair 133a/b on 12 May 2016. With the measure and weights of this page and a [plan public before the score](../../experiments/steady-compass/plan.md) it repeats the result: +.59, by chance 95% up to +.23, p = .018, 38 moments.
 
-- **Signed turns:** +.51 over ten minutes (p = .016) and +.42 over twenty (p = .019). One shared turn carries much of it, and without that stretch the ten minutes give +.31 (p = .098). **Over half an hour -.29 (p = .93), so this pair does not repeat what 100a/b showed.**
+- **Signed turns:** +.51 over ten minutes (p = .016) and +.42 over twenty (p = .019). One shared turn carries much of it, and without that stretch the ten minutes give +.31 (p = .098). An independent agent with its own test found no common turns within ten minutes (+.18, 189 of 250 shifts as high), and a common course (+.30, none of 230). **Over half an hour -.29 (p = .93), so this pair does not repeat what 100a/b showed.**
 - The date is not new: [#1931](https://github.com/DenisSergeevitch/whales2human/pull/1931) had scored it with the stored compass. 133b is presumed young, so it may be a calf beside its mother.
 
 ## What this means for the question of the project
