@@ -1244,6 +1244,8 @@
 
 2026-12-29 · @SeiOkami with OpenAI Codex · [#4840](https://github.com/DenisSergeevitch/whales2human/pull/4840) · No discovery changed. [T-2564 within-track comparison](theories/current/crowd-pace-switches.md) found opposite estimates at companion gain and loss, −0.86 and +6.81 log points after a stable-company comparison on 72 of 95 switches. No new encounters or progress check.
 
+2027-01-02 · @maximlafe with Codex · [#5854](https://github.com/DenisSergeevitch/whales2human/pull/5854). No discovery changed. [T-1635 · Turns at ten gaps](theories/failed/gap-turn.md) lost on three of four reused dates. A reversal after selecting both groups by tag position uses later observations.
+
 2026-12-27 · @ormeilu · [#3699](https://github.com/DenisSergeevitch/whales2human/pull/3699) · No discovery changed. [Only one of two rises](theories/failed/pause-follow-through.md) persisted for three minutes. Neither late warning had a previous full dive on B. Reused dates and uncertain sources leave the Listener stage unchanged.
 2026-12-27 · @ormeilu · [#3720](https://github.com/DenisSergeevitch/whales2human/pull/3720) · No discovery changed. [The stroke forecast](theories/failed/trio-rise.md) failed transfer and only one of 96 marked minutes had two rises, with unresolved order. No Listener check passed.
 

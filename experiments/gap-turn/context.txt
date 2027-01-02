@@ -1,0 +1,18 @@
+B issue A-position B-position ascent >=20 m in 60s
+119b 10260 ok ok 0
+119b 24180 ok moved 0
+119a 6690 ok ok 1
+061c 11760 ok ok 0
+078b 11790 moved ok 0
+078b 12870 ok ok 1
+078b 18690 ok unknown 0
+078a 13530 ok ok 0
+090b 30060 ok moved 0
+090a 30120 moved ok 0
+position counts (gap, A, B) [((False, 'moved', 'ok'), 290), ((False, 'ok', 'moved'), 233), ((False, 'ok', 'ok'), 701), ((False, 'ok', 'unknown'), 22), ((False, 'unknown', 'ok'), 19), ((True, 'moved', 'ok'), 2), ((True, 'ok', 'moved'), 2), ((True, 'ok', 'ok'), 5), ((True, 'ok', 'unknown'), 1)]
+gap rise n reach20 e0 e5
+False False 1066 296 133
+False True 197 116 65
+True False 8 1 0
+True True 2 2 1
+both positions ok scored abstain ungraded dates controls maxreuse 5 0 0 3 22 2 obs base MSE_base MSE_new saved_pct 63.90374 53.00677 1027.62016 909.68071 11.47695

@@ -1,0 +1,46 @@
+B issue retrospective earlier_A earlier_B stability_A stability_B
+119b 10260 1 tilted tilted stable stable
+119b 24180 0 tilted tilted stable stable
+119a 6690 1 tilted tilted unknown unknown
+061c 11760 1 level tilted stable stable
+078b 11790 0 level tilted unknown unknown
+078b 12870 1 tilted tilted changed unknown
+078b 18690 0 tilted tilted stable stable
+078a 13530 1 tilted tilted unknown changed
+090b 30060 0 tilted tilted stable changed
+090a 30120 0 tilted tilted changed stable
+primary and all exclusions use the same gap update
+retrospective
+filter warnings controls 0 0 counts 10 1265
+subset scored abstain ungraded dates controls maxreuse 10 0 0 4 47 2 obs base MSE_base MSE_new saved_pct 58.31288 66.73810 1124.16431 1392.66874 -23.88480
+filter warnings controls 1 0 counts 5 1265
+subset scored abstain ungraded dates controls maxreuse 5 0 0 3 24 2 obs base MSE_base MSE_new saved_pct 63.90374 64.10329 1304.73090 1408.72187 -7.97030
+filter warnings controls 0 1 counts 10 701
+subset scored abstain ungraded dates controls maxreuse 10 0 0 4 41 3 obs base MSE_base MSE_new saved_pct 58.31288 60.95727 966.33305 1119.22076 -15.82143
+filter warnings controls 1 1 counts 5 701
+subset scored abstain ungraded dates controls maxreuse 5 0 0 3 22 2 obs base MSE_base MSE_new saved_pct 63.90374 53.00677 1027.62016 909.68071 11.47695
+omit 061 scored abstain ungraded dates controls maxreuse 2 2 0 1 10 1 obs base MSE_base MSE_new saved_pct 63.54990 46.97434 720.40220 488.89097 32.13639
+omit 078 scored abstain ungraded dates controls maxreuse 3 0 0 2 13 2 obs base MSE_base MSE_new saved_pct 64.08067 62.19489 1216.07321 1278.35769 -5.12177
+omit 119 scored abstain ungraded dates controls maxreuse 2 1 0 1 10 1 obs base MSE_base MSE_new saved_pct 63.54990 54.78344 1313.82125 1238.49219 5.73358
+earlier
+filter warnings controls 0 0 counts 10 1265
+subset scored abstain ungraded dates controls maxreuse 10 0 0 4 47 2 obs base MSE_base MSE_new saved_pct 58.31288 66.73810 1124.16431 1392.66874 -23.88480
+filter warnings controls 1 0 counts 0 1265
+subset no scores {}
+filter warnings controls 0 1 counts 10 0
+subset no scores {'abstain': 10}
+filter warnings controls 1 1 counts 0 0
+subset no scores {}
+stability
+filter warnings controls 0 0 counts 10 1265
+subset scored abstain ungraded dates controls maxreuse 10 0 0 4 47 2 obs base MSE_base MSE_new saved_pct 58.31288 66.73810 1124.16431 1392.66874 -23.88480
+filter warnings controls 1 0 counts 4 1265
+subset scored abstain ungraded dates controls maxreuse 4 0 0 3 19 2 obs base MSE_base MSE_new saved_pct 52.21427 66.56924 1075.00796 1462.10722 -36.00897
+filter warnings controls 0 1 counts 10 684
+subset scored abstain ungraded dates controls maxreuse 10 0 0 4 45 2 obs base MSE_base MSE_new saved_pct 58.31288 63.50770 1046.55334 1250.44973 -19.48266
+filter warnings controls 1 1 counts 4 684
+subset scored abstain ungraded dates controls maxreuse 4 0 0 3 16 2 obs base MSE_base MSE_new saved_pct 52.21427 66.17114 1220.64787 1599.78526 -31.06034
+omit 061 scored abstain ungraded dates controls maxreuse 3 0 0 2 12 2 obs base MSE_base MSE_new saved_pct 63.66354 74.92605 1642.87796 1968.12814 -19.79759
+omit 078 scored abstain ungraded dates controls maxreuse 3 0 0 2 13 2 obs base MSE_base MSE_new saved_pct 60.24324 58.38643 744.09215 806.95602 -8.44840
+omit 090 scored abstain ungraded dates controls maxreuse 4 0 0 3 15 3 obs base MSE_base MSE_new saved_pct 52.21427 69.45874 872.11241 1317.00182 -51.01285
+omit 119 scored abstain ungraded dates controls maxreuse 2 0 0 2 10 1 obs base MSE_base MSE_new saved_pct 32.73604 73.39831 1653.63421 2566.87965 -55.22657
