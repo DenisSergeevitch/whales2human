@@ -127,6 +127,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5599 · Does the coda finder hide whales that start calling together off Hawaii?](overlap-loss.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) · No, not enough to matter: for callers less than 4 degrees apart it finds planted joint starts 0.93 times as often (0.87 to 0.99) as planted starts 3 to 10 s apart. Below 0.75 it could hide joining of the tags' size. A check of an instrument, no claim about whales.
 
+[T-5858 · One hydrophone choice per minute](one-microphone.md) · [#5858](https://github.com/DenisSergeevitch/whales2human/pull/5858) · The minimum is 1,899/2,473 with pooled fallback versus 2,078 pooled. Unconstrained choices per comparison give 1,864.
+
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.
 
 [T-5356 · Missing five clicks together](train-loss.md) · @AlexandrYZ · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · A loud control failed in Hawaii. Test natural templates with independent arrival labels. [SB02 joins](../../experiments/sb02-pcm/README.md) · @ignatnikitenko · No exact repeat at 56 boundaries. [Smooth joins](../../experiments/sb02-jump/README.md) can hide gaps.

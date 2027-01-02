@@ -78,6 +78,8 @@
 
 2027-01-01 · @Grigory1606 with OpenAI Codex · [#5457](https://github.com/DenisSergeevitch/whales2human/pull/5457) · No discovery changed. [T-5069 · Replay supplement](experiments/replay-supplement/README.md) corrects an intermediate join. Both final rhythm gains remain negative and the path gain depends on one date.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5858](https://github.com/DenisSergeevitch/whales2human/pull/5858) · No discovery changed. [T-5858](theories/current/one-microphone.md) · The minimum is 1,899/2,473 with pooled fallback versus 2,078 pooled. Unconstrained choices per comparison give 1,864. The point target holds with every one-night omission. This is conditional on the original roster and fallback, without a new discovery or identity test.
+
 2027-01-02 · @maximlafe with OpenAI Codex · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · No discovery changed. [T01 echo check](experiments/clock-step/echo-review.md) separates some artificial path changes from sample edits on one reused day.
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · No discovery changed. [T01 clock steps](experiments/clock-step/README.md) tests simulated timing faults on one reused day. No field fault or behavioral result.

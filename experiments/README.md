@@ -81,6 +81,8 @@
 
 [T-5499 / T-2695 · Can the earlier quiet-listener opportunity stay enrolled?](prospective-quiet/README.md) · [#5624](https://github.com/DenisSergeevitch/whales2human/pull/5624) · Exact synthetic histories, encounter-level decisions and an independent arithmetic check.
 
+[T-5858 · One hydrophone choice per minute](../theories/current/one-microphone.md) · [#5858](https://github.com/DenisSergeevitch/whales2human/pull/5858) · [Plan](one-microphone/plan.md) · [Program](one-microphone/analysis.py) · [Output](one-microphone/result.txt). The minimum is 1,899/2,473 with pooled fallback versus 2,078 pooled. Unconstrained choices per comparison give 1,864.
+
 [T-5662 · Two waveform scores on the same path changes](../theories/failed/path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · [Plan](path-scores/plan.md) · [Replay](../theories/failed/path-scores.md#replay).
 
 [T-4060 · Clock of station 16](quake-clock/README.md) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · [Plan](quake-clock/plan.md) · Run `python3 -I experiments/quake-clock/clock.py LEVELS score` with numpy and twelve files of sound levels. Expect `-> UTC` six times.
