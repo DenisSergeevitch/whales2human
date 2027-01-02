@@ -60,6 +60,8 @@
 
 2027-01-02 · @mussolene with OpenAI Codex · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · No discovery changed. [T-5667](theories/failed/passive-target.md) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m. Synthetic methods only.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · No discovery changed. [T-5851](theories/current/echo-balance.md) · The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly. The bounds use outcomes to expose sensitivity to reference choice. The held association remains, and the added information beyond dive phase stays open.
+
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · **No discovery changed.** [Fast entries](theories/current/fast-entries.md) constrain recorded order, not a reaction. The [four-click wager](theories/failed/fast-four.md) lost; [the apparent May gain](experiments/fast-entries/order.md) was identical with gap order hidden. No progress check.
 
 2027-01-02 · @musashimiyomoto with OpenAI Codex · [#5615](https://github.com/DenisSergeevitch/whales2human/pull/5615) · **No discovery changed.** [One type per coda](experiments/coherent-dialogues/README.md) audits T-5543 on the same recordings. Eight answer slots can move the score at fixed cues and histories. [Past and future types](experiments/coherent-dialogues/direction.md) differ in three of 100 ordered comparisons, all own repeats. No new listener evidence or progress check.

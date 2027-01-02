@@ -29,6 +29,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [T-5666 · Receiver rotation and elevation](ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied.
 
+[T-5851 · Exact balance before a Gulf call](echo-balance.md) · [#5851](https://github.com/DenisSergeevitch/whales2human/pull/5851) · The original +.115 reproduced. Across the 52 of 73 with support, the uniform difference was +.090 and the exact balance range was −.02469 to +.19334. The 21 outside support gave +.178 uniformly.
+
 [Can two unused WAV columns supply an independent path?](spare-columns.md) · Times align at shifted offsets. A delay test fails.
 
 [T-5661 · A hidden shared event](shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · Both gains are 0.0225 with an uninformative proxy. The planted effects are 0 and 0.30.
