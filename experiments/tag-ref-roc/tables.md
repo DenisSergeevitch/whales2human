@@ -180,7 +180,7 @@ Printed by `table.py` from `roc.txt`, `checks.txt` and `recount.txt`.
 
 ## The centre of the chance scores and the sign of D
 
-| Cue world | Reference | Mean score, cue world | Mean score, reference | The reference lies | D (share, size) | fewer where below, more where above |
+| Cue world | Reference | Mean score, cue world | Mean score, reference | The reference lies | D (share, size) | D below 0 where the reference lies below, above 0 where above |
 | --- | --- | --- | --- | --- | --- | --- |
 | W0 | hunt number | −0.000155 | +0.002772 | above | -28.27 (0.2, 7), +13.01 (0.5, 7), +22.49 (0.2, 29) | 2 of 3 |
 | L50a | hunt number | +0.004220 | +0.002772 | below | -46.87 (0.2, 7), -9.29 (0.5, 7) | 2 of 2 |

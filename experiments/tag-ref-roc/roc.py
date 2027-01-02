@@ -1,8 +1,11 @@
 """Rf with its strangers placed three ways, held to the same false-alarm rate.
 
 The rules are in experiments/tag-ref-roc/plan.md. This file imports the bench and the
-programs of T-5632, T-5690, T-5734 and T-5741 and calls their functions. It does not copy
-their bodies and does not change them.
+programs of T-5632, T-5690, T-5734 and T-5741 and calls their functions. It does not
+change them. Three bodies here are close copies of power.py (T-5741): `null_study` is
+`power.one_study` for a study with nothing planted, the null branch of `run_group` is its
+swap of the builder, and `main` is the same. A change to the scoring loop of power.py
+reaches the planted studies here and not the null ones.
 
     python3 -I experiments/tag-ref-roc/test_roc.py
     python3 -I experiments/tag-ref-roc/roc.py --smoke N DIR [--jobs K]

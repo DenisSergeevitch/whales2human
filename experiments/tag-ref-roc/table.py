@@ -582,7 +582,7 @@ def render(curves, pairs, compared, recounted):
     add("Null counts and where D lies", ("Reference", "Null count at step 5 against the matched one", "Pairs", "D below the nominal difference", "D above it"),
         direction_rows(pairs))
     add("The centre of the chance scores and the sign of D", (
-        "Cue world", "Reference", "Mean score, cue world", "Mean score, reference", "The reference lies", "D (share, size)", "fewer where below, more where above"),
+        "Cue world", "Reference", "Mean score, cue world", "Mean score, reference", "The reference lies", "D (share, size)", "D below 0 where the reference lies below, above 0 where above"),
         centre_rows(pairs))
     add("D at 80, 100 and 120 null studies", ("Cue world", "Share", "Size", "Reference", "D at 80", "D at 100", "D at 120", "Same sign", "Word at 100"), [
         (k[0], k[1], k[2], NAMES[k[3]]) + tuple(f"{pairs[k]['D'][t]:+.2f}" for t in TARGETS)
