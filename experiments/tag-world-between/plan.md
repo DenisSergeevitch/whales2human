@@ -233,3 +233,5 @@ The full command is not part of the session that writes this plan. Check A can f
 The supervisor ran `python3 -I experiments/tag-world-between/between.py --jobs 12` and the same command with `--jobs 7` at commit `9143fab3e9`. Both exited 0. `checks.txt` and `between.txt` were the same bytes either way. Check A passed, 90 of 90. The supervisor also ran `worlds` and `recount.py`. The recount matched all 2,296 cue lists of each of the six worlds, all 174 positions were the printed ones, and the locks are nested. `table.py` and the result page were written afterwards from those outputs. No study was run again.
 
 Note of 2 January 2027, by the supervisor, after the results were seen. `draws.py` and the section "Are two draws enough?" of the page are not in this plan. They compare the two draws of each level with the spread two samples of one rate would have. The reading rule above is unchanged, and the page keeps the words it gives.
+
+Note of 2 January 2027, by the supervisor. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5690 and T-5690; the header of this plan keeps its placeholders.

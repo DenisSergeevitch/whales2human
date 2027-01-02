@@ -61076,6 +61076,22 @@ python3 -I experiments/tag-onset-bench/recount.py | diff experiments/tag-onset-b
 
 No output of `diff` means that every cell came out again. Seeds are fixed and stdout does not depend on the number of processes: the committed output was written on 8 threads and a run on 18 processes gave the same lines. `--quick` does not decide a stopping check. Grok wrote the plan, the program and the page from a brief. Claude Code supervised, added `rank.py` and `recount.py` after the run, and corrected three sentences of the page. `recount.py` was written from the plan alone and recounts the census and the readings against zero for studies of all 29 encounters. No band is recounted and no person recounted.
 
+## Tag bench between the clock and locked hunts
+
+[T-5690](tag-world-between/README.md) · [Plan](tag-world-between/plan.md), public in `0eaee60544` before any program · [Output](tag-world-between/between.txt) · [Checks](tag-world-between/checks.txt) · [Worlds](tag-world-between/worlds.txt) · [Tables](tag-world-between/tables.md) · [Recount](tag-world-between/recount.txt) · [The two draws](tag-world-between/draws.txt) · Programs [between.py](tag-world-between/between.py), [table.py](tag-world-between/table.py), [recount.py](tag-world-between/recount.py), [draws.py](tag-world-between/draws.py) and tests [of the program](tag-world-between/test_between.py) and [of the tables](tag-world-between/test_table.py) · @lari4 · [#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690). `between.py` and `recount.py` need numpy and read the committed extract through the bench of T-5605; the tables and `draws.py` are the standard library.
+
+~~~sh
+python3 -I experiments/tag-world-between/test_between.py                                          # made-up records, no extract
+python3 -I experiments/tag-world-between/between.py worlds                                        # the check of the endpoints; writes worlds.txt again
+python3 -I experiments/tag-world-between/between.py --jobs 12                                     # the published cells again, then the 12 new ones; about 5 minutes
+python3 -I experiments/tag-world-between/test_table.py
+python3 -I experiments/tag-world-between/table.py                                                 # writes tables.md again
+python3 -I -B experiments/tag-world-between/recount.py | diff experiments/tag-world-between/recount.txt -
+python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-world-between/draws.txt -
+~~~
+
+The two last commands print nothing. No manual step.
+
 ## Onset bench with a shared state
 
 [T-4582](../tools/onset-state.md) · [Plan](onset-shared-state/plan.md), public in `149f433331` before any run, with twelve notes in `8226a93e1f` before the first. Standard library only, tested with Python 3.13. It reads the same tables as the [Onset bench](#onset-bench), checks their SHA-256 and stops on any other file. The worlds are in `tools/onset_bench.py`. From the repository root:
