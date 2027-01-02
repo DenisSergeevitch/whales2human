@@ -2,12 +2,13 @@
 """Independent verifier for experiments/monterey-2026-audit/summary.txt.
 
 Zero imports from analyze.py (enforced in --self-test via AST + sys.modules check).
-Independently reads all 12 pinned repository inputs using raw csv.reader and index-checked
-headers, verifies all 12 SHA-256 digests before parsing any CSV, recomputes every single
-module (A, B1-B4, C1-C6, and Verdicts) using distinct implementations (brute-force 101-grid
-stay MLE, direct mirrored convolution, sorted bisect timeline adjacency, independent rank
-and solar calculations), and checks 100% of every data line in summary.txt with 0 skips
-and 0 mismatches.
+Independently reads all 12 pinned repository inputs using raw csv.reader and exact header
+checks, verifies all 12 SHA-256 digests before parsing any CSV, enforces full non-disableable
+fail-closed Gate A baseline checks strictly before Module B, recomputes every single module
+(A, B1-B4, C1-C6, Verdicts, and Post-Hoc Sensitivity) using distinct implementations
+(brute-force 101-grid stay MLE, direct mirrored convolution, sorted bisect timeline index,
+exact Rademacher DP, independent rank and solar calculations), and checks 100% of every data
+line in summary.txt with 0 skips and 0 mismatches.
 
 Usage:
     python3 -I -B experiments/monterey-2026-audit/recount.py
@@ -58,6 +59,16 @@ WIN_M = {11, 12, 1, 2, 3, 4}
 LAGS_WK = (-28, -21, -14, -7, 7, 14, 21, 28)
 
 
+def fail_unless(ok: bool, msg: str) -> None:
+    """Non-disableable fail-closed gate (unaffected by python3 -O)."""
+    if not ok:
+        raise RuntimeError(f"RECOUNT GATE FAIL: {msg}")
+
+
+def is_num(v: float | None) -> bool:
+    return v is not None and not math.isnan(v) and not math.isinf(v)
+
+
 def file_digest(p: pathlib.Path) -> str:
     d = hashlib.sha256()
     with p.open("rb") as f:
@@ -73,10 +84,10 @@ def check_all_digests(root: pathlib.Path, pairs: tuple[tuple[str, str], ...]) ->
     for rel, exp in pairs:
         fp = root / rel
         if not fp.exists():
-            raise SystemExit(f"DIGEST ERROR: missing {rel}")
+            raise RuntimeError(f"DIGEST ERROR: missing {rel}")
         got = file_digest(fp)
         if got != exp:
-            raise SystemExit(f"DIGEST ERROR: {rel} got {got}, expected {exp}")
+            raise RuntimeError(f"DIGEST ERROR: {rel} got {got}, expected {exp}")
     return len(pairs)
 
 
@@ -164,6 +175,22 @@ def fmt(v: float, d: int = 6, sgn: bool = False) -> str:
     return f"{v:+.{d}f}" if sgn else f"{v:.{d}f}"
 
 
+def fmt_pe(v: float) -> str:
+    if v is None or math.isnan(v) or math.isinf(v):
+        return "NA"
+    return f"{v:.6f}" if v >= 1e-5 else f"{v:.3e}"
+
+
+def qstr(seq: list[float], d: int = 4) -> str:
+    if not seq:
+        return "min=NA q10=NA q25=NA med=NA q75=NA q90=NA max=NA mean=NA"
+    return (
+        f"min={fmt(min(seq), d)} q10={fmt(q7(seq, 0.10), d)} q25={fmt(q7(seq, 0.25), d)} "
+        f"med={fmt(med(seq), d)} q75={fmt(q7(seq, 0.75), d)} q90={fmt(q7(seq, 0.90), d)} "
+        f"max={fmt(max(seq), d)} mean={fmt(avg(seq), d)}"
+    )
+
+
 def rank_vec(xs: list[float]) -> list[float]:
     pairs = sorted((v, i) for i, v in enumerate(xs))
     out = [0.0] * len(xs)
@@ -224,6 +251,34 @@ def pst_q(uh: float) -> int:
     return int(((uh - 8.0) % 24.0) // 6.0) % 4
 
 
+def rademacher_exact_p(vals: list[int]) -> float:
+    """Independent exact two-sided Rademacher sign-flip p-value via offset integer array convolution."""
+    mags = [abs(int(x)) for x in vals if int(x) != 0]
+    if not mags:
+        return 1.0
+    obs = abs(sum(int(x) for x in vals))
+    lim = sum(mags)
+    # Offset-shifted convolution array on [-lim, +lim]
+    cur = [0] * (2 * lim + 1)
+    cur[lim] = 1
+    span = 0
+    for m in mags:
+        nxt = [0] * (2 * lim + 1)
+        lo_i = lim - span
+        hi_i = lim + span
+        for idx in range(lo_i, hi_i + 1):
+            c = cur[idx]
+            if c:
+                nxt[idx + m] += c
+                nxt[idx - m] += c
+        cur = nxt
+        span += m
+    tail = sum(cur[lim + s] for s in range(obs, lim + 1)) + sum(cur[lim - s] for s in range(obs, lim + 1))
+    if obs == 0:
+        tail = sum(cur)
+    return tail / (1 << len(mags))
+
+
 # ---------------------------------------------------------------------------
 # Independent raw csv.reader loaders (checking exact headers)
 # ---------------------------------------------------------------------------
@@ -233,8 +288,7 @@ def read_csv_raw(path: pathlib.Path, want_cols: list[str], gzipped: bool = False
     with opener(path) as fh:
         rdr = csv.reader(fh)
         hdr = next(rdr)
-        if hdr != want_cols:
-            raise SystemExit(f"HEADER ERROR in {path}: got {hdr}, want {want_cols}")
+        fail_unless(hdr == want_cols, f"HEADER ERROR in {path}: got {hdr}, want {want_cols}")
         return list(rdr)
 
 
@@ -265,7 +319,7 @@ def load_inputs(root: pathlib.Path) -> dict:
         txt = fp.read_text(encoding="utf-8")
         a = re.search(r"(\d+)\s+trains\s+on\s+(\d+)\s+days", txt)
         b = re.search(r"2\s+spacings\s+after\s+the\s+loudest:\s+([0-9.]+)\..*?(\d+)\s+of\s+1,000", txt)
-        assert a and b
+        fail_unless(bool(a and b), f"cannot parse {fp}")
         return int(a.group(1)), int(a.group(2)), float(b.group(1)), int(b.group(2))
 
     return {
@@ -402,6 +456,66 @@ def two_blk_perm_fn(ba: dict[str, list], bb: dict[str, list], fn, obs: float, rn
     return (exc + 1) / (reps + 1), exc
 
 
+def diel_eval(srs: list, rrs: list, rng: random.Random) -> dict:
+    ns_s = sum(1 for x in srs if x[11] < 0.0) / len(srs)
+    ns_r = sum(1 for x in rrs if x[11] < 0.0) / len(rrs)
+    df = ns_s - ns_r
+    bw = collections.defaultdict(list)
+    for x in srs:
+        bw[x[9]].append((True, x[11] < 0.0))
+    for x in rrs:
+        bw[x[9]].append((False, x[11] < 0.0))
+    ci = blk_boot_fn(
+        bw,
+        lambda rs: (sum(1 for a, b in rs if a and b) / sum(1 for a, _ in rs if a))
+        - (sum(1 for a, b in rs if (not a) and b) / sum(1 for a, _ in rs if not a))
+        if any(a for a, _ in rs) and any(not a for a, _ in rs) else math.nan,
+        rng,
+    )
+    # 1. Within-week conditional permutation
+    wki = [(sum(1 for a, _ in bw[w] if a), [1 if b else 0 for _, b in bw[w]]) for w in sorted(bw)]
+    t_ng = sum(sum(v[1]) for v in wki)
+    ts_n, tr_n = len(srs), len(rrs)
+    ex_w = 0
+    for _ in range(2000):
+        sng = 0
+        for ns_w, ngs in wki:
+            if ns_w == 0:
+                continue
+            if ns_w == len(ngs):
+                sng += sum(ngs)
+            else:
+                pw = list(ngs)
+                rng.shuffle(pw)
+                sng += sum(pw[:ns_w])
+        if abs(sng / ts_n - (t_ng - sng) / tr_n) >= abs(df) - 1e-12:
+            ex_w += 1
+    p_within = (ex_w + 1) / 2001
+
+    # 2. Whole-ISO-week block clustered exchangeability sign-flip (weighted and equal-week)
+    d_wt, d_eq = [], []
+    for w in sorted(bw):
+        sw = [1.0 if b else 0.0 for a, b in bw[w] if a]
+        rw = [1.0 if b else 0.0 for a, b in bw[w] if not a]
+        if sw and rw:
+            dw = avg(sw) - avg(rw)
+            d_wt.append((len(sw) * len(rw) / (len(sw) + len(rw))) * dw)
+            d_eq.append(dw)
+    ow = math.fsum(d_wt)
+    oe = math.fsum(d_eq)
+    ewt = sum(1 for _ in range(2000) if abs(math.fsum(v if rng.randrange(2) else -v for v in d_wt)) >= abs(ow) - 1e-12)
+    eeq = sum(1 for _ in range(2000) if abs(math.fsum(v if rng.randrange(2) else -v for v in d_eq)) >= abs(oe) - 1e-12)
+    return {
+        "ts_n": ts_n, "ns_s": ns_s, "rs": circ_r([x[10] for x in srs]),
+        "tr_n": tr_n, "ns_r": ns_r, "rr": circ_r([x[10] for x in rrs]),
+        "df": df, "ci": ci,
+        "p_wk_blk": (ewt + 1) / 2001, "p_wk_eq": (eeq + 1) / 2001, "p_within_wk": p_within,
+        "mixed_wks": len(d_eq),
+        "qs": [sum(1 for x in srs if pst_q(x[10]) == q) for q in range(4)],
+        "qr": [sum(1 for x in rrs if pst_q(x[10]) == q) for q in range(4)],
+    }
+
+
 # ---------------------------------------------------------------------------
 # Independent brute-force 101-grid stay MLE & direct mirrored convolution
 # ---------------------------------------------------------------------------
@@ -459,7 +573,6 @@ def stay_bruteforce(rows_large: list[tuple[str, float, float, int]], rng: random
     if dpfar == 0:
         return {"n": n, "days": n_d, "clusters": n_cl, "ok": False}
 
-    # Direct mirrored Gaussian smoothing of FAR histogram on 0.005 ms grid
     fine = 0.005
     size = int(round(max_d / fine)) + 2
     hbin = [0.0] * size
@@ -479,7 +592,6 @@ def stay_bruteforce(rows_large: list[tuple[str, float, float, int]], rng: random
     norm = math.fsum(smooth) * fine
     two = [v / norm for v in smooth]
 
-    # Brute-force 101-grid scan over p in {0.00..1.00} and sigma in {0.02..0.15}
     sigmas = [round(0.02 + 0.01 * k, 2) for k in range(14)]
     c0 = math.sqrt(2.0 / math.pi)
 
@@ -514,7 +626,7 @@ def stay_bruteforce(rows_large: list[tuple[str, float, float, int]], rng: random
     p_48, s_48, al_48 = mle_bf(w48)
     al_f = math.fsum(w for d, w in wfar if d < 0.15) / math.fsum(w for _, w in wfar)
 
-    ex6_d, ex48_d, far_d = [], [], []
+    al6_d, al48_d, ex6_d, ex48_d, far_d = [], [], [], [], []
     for _ in range(b_draws):
         cnts = [0] * n_cl
         for _k in range(n_cl):
@@ -537,18 +649,22 @@ def stay_bruteforce(rows_large: list[tuple[str, float, float, int]], rng: random
         b48 = ratio_cp(cp48)
         if not math.isnan(bf):
             far_d.append(bf)
-        if not math.isnan(b6) and not math.isnan(bf):
-            ex6_d.append(b6 - bf)
-        if not math.isnan(b48) and not math.isnan(bf):
-            ex48_d.append(b48 - bf)
+        if not math.isnan(b6):
+            al6_d.append(b6)
+            if not math.isnan(bf):
+                ex6_d.append(b6 - bf)
+        if not math.isnan(b48):
+            al48_d.append(b48)
+            if not math.isnan(bf):
+                ex48_d.append(b48 - bf)
 
     def ci95(arr):
         return (q7(arr, 0.025), q7(arr, 0.975)) if len(arr) >= int(0.95 * b_draws) else (math.nan, math.nan)
 
     return {
         "ok": True, "n": n, "days": n_d, "clusters": n_cl,
-        "dp6": dp6, "p6": p_6, "s6": s_6, "al6": al_6, "ex6": al_6 - al_f, "ci_ex6": ci95(ex6_d),
-        "dp48": dp48, "p48": p_48, "s48": s_48, "al48": al_48, "ex48": al_48 - al_f, "ci_ex48": ci95(ex48_d),
+        "dp6": dp6, "p6": p_6, "s6": s_6, "al6": al_6, "ci_al6": ci95(al6_d), "ex6": al_6 - al_f, "ci_ex6": ci95(ex6_d),
+        "dp48": dp48, "p48": p_48, "s48": s_48, "al48": al_48, "ci_al48": ci95(al48_d), "ex48": al_48 - al_f, "ci_ex48": ci95(ex48_d),
         "dpfar": dpfar, "alfar": al_f, "ci_far": ci95(far_d),
     }
 
@@ -561,7 +677,6 @@ class DayTimelineIndex:
     """Sorted start/end arrays per day for O(log M) binary-search adjacency lookups."""
 
     def __init__(self, reg_tuples: list[tuple[int, float, float, float, float | None]]):
-        # Each tuple: (dn23, t_start, t_end, pace_s, spacing_ms)
         by_day = collections.defaultdict(list)
         for item in reg_tuples:
             by_day[item[0]].append(item)
@@ -601,7 +716,6 @@ class DayTimelineIndex:
             if eb is None:
                 continue
             ends, erows = eb
-            # Last train ending at or before ts
             pos_e = bisect.bisect_right(ends, ts) - 1
             if pos_e >= 0:
                 gap = ts - ends[pos_e]
@@ -609,19 +723,37 @@ class DayTimelineIndex:
                     best_p = gap
                     pace_p = erows[pos_e][3]
             starts, srows = self.by_start[d]
-            # First train starting at or after te
             pos_s = bisect.bisect_left(starts, te)
             if pos_s < len(starts):
                 gap = starts[pos_s] - te
                 if gap < best_n:
                     best_n = gap
                     pace_n = srows[pos_s][3]
-            # Count strict overlaps: r_start < te and r_end > ts
             i_lim = bisect.bisect_left(starts, te)
             for k in range(i_lim):
                 if srows[k][2] > ts:
                     ov += 1
         return best_p, best_n, pace_p, pace_n, ov
+
+    def count_cross_pairs(
+        self,
+        ts: float,
+        te: float,
+        dn: int,
+        allowed: set[int],
+        hyd_map: dict[int, int],
+        horizon: float,
+    ) -> int:
+        sh = hyd_map[dn]
+        cnt = 0
+        for cd in (dn - 1, dn + 1):
+            if cd not in allowed or hyd_map.get(cd) != sh:
+                continue
+            for item in self.raw.get(cd, ()):
+                g = (ts - item[2]) if item[2] <= ts else ((item[1] - te) if item[1] >= te else 0.0)
+                if g <= horizon:
+                    cnt += 1
+        return cnt
 
 
 def circ_dist_day(sb: float, se: float, rb: float, re_: float, u: float) -> float:
@@ -636,6 +768,87 @@ def circ_dist_day(sb: float, se: float, rb: float, re_: float, u: float) -> floa
 
 
 # ---------------------------------------------------------------------------
+# Independent strict verdict evaluators (with NaN rejection & ex_circ > 0)
+# ---------------------------------------------------------------------------
+
+def eval_verdict_b(
+    ca_dtw, ca_ci, ca_p, ca_ddw,
+    sh_oth, sh_anom, co2_dtw, co2_ci,
+    q3_ar, p3_e,
+    co23_dmed, co23_mci, cpre_dmed, cpost_dmed,
+    h3_rho, h3_rho_ci, h3a_clk0, h3a_all,
+) -> tuple[str, tuple[str, str, str, str]]:
+    d1_loc = (
+        is_num(ca_dtw) and is_num(ca_ddw) and is_num(ca_ci[0]) and is_num(ca_p)
+        and ca_dtw >= 0.15 and ca_ddw > 0.0 and ca_ci[0] > 0.0 and ca_p < 0.05
+    )
+    d1_per = (
+        (not d1_loc) and is_num(sh_oth) and is_num(co2_dtw) and is_num(co2_ci[0])
+        and sh_oth >= 0.40 and co2_dtw >= 0.15 and co2_ci[0] > 0.0
+    )
+    d1 = "LOCALIZED" if d1_loc else ("PERSISTENT_H3" if d1_per else "NEITHER")
+    d2 = "PASS" if (is_num(q3_ar) and q3_ar <= 0.05 and p3_e <= 5) else "FAIL"
+    d3_ns = (
+        is_num(co23_dmed) and is_num(co23_mci[0]) and is_num(co23_mci[1]) and is_num(sh_anom)
+        and (abs(co23_dmed) < 0.30 or (co23_mci[0] <= 0.0 <= co23_mci[1])) and sh_anom < 0.90
+    )
+    d3_gl = (
+        is_num(co23_dmed) and is_num(co23_mci[0]) and is_num(cpre_dmed) and is_num(cpost_dmed)
+        and co23_dmed >= 0.30 and co23_mci[0] > 0.0 and cpre_dmed >= 0.30 and cpost_dmed >= 0.30
+    )
+    d3 = "NO_GLOBAL_SHIFT" if d3_ns else ("GLOBAL_SHIFT" if d3_gl else "PARTIAL_OR_UNRESOLVED")
+    # Strict NaN rejection: D4 cannot pass as CLEAN when noise rho or its CI is NaN
+    noise_ok = (
+        is_num(h3_rho) and is_num(h3_rho_ci[0]) and is_num(h3_rho_ci[1])
+        and (abs(h3_rho) < 0.30 or (h3_rho_ci[0] <= 0.0 <= h3_rho_ci[1]))
+    )
+    clk_ok = is_num(h3a_clk0) and is_num(h3a_all) and abs(h3a_clk0 - h3a_all) <= 0.05
+    d4 = "CLEAN" if (noise_ok and clk_ok) else "CONFOUNDED"
+    vb = (
+        "BIOLOGICAL_CONCENTRATION_CONSISTENT"
+        if (d1 == "LOCALIZED" and d2 == "PASS" and d3 == "NO_GLOBAL_SHIFT" and d4 == "CLEAN")
+        else ("HARDWARE_OR_PERSISTENT_SHIFT_CONSISTENT" if (d1 == "PERSISTENT_H3" or d2 == "FAIL" or d3 == "GLOBAL_SHIFT") else "MIXED_OR_INCONCLUSIVE")
+    )
+    return vb, (d1, d2, d3, d4)
+
+
+def eval_verdicts_c(
+    miss_rate, bmeds, rh, rhci, rt, rtci,
+    sa_d, sa_ci, sa_p, s2_d, s3_d,
+    dd, dci, dp,
+    sfd, sfci, sre, srp,
+    exs, exs_ci, pwp, exc, pc, exs24, exc24,
+    atw, atw_ci, psf, atw24,
+) -> tuple[str, str, str, str, str, str]:
+    b_ok = bool(bmeds) and all(is_num(a) and is_num(b) and a <= 0.05 and b <= 0.05 for a, b in bmeds)
+    c_ok = is_num(rh) and is_num(rhci[0]) and is_num(rt) and is_num(rtci[0])
+    cv1 = "GENUINE_SLOW_TRAINS" if (is_num(miss_rate) and miss_rate < 0.02 and b_ok and c_ok and not ((rh > 0.25 and rhci[0] > 0.0) or (rt > 0.25 and rtci[0] > 0.0))) else "PARTIALLY_CONTAMINATED"
+
+    if is_num(sa_d) and is_num(sa_ci[0]) and is_num(sa_p) and is_num(s2_d) and is_num(s3_d) and sa_d > 0 and sa_ci[0] > 0 and sa_p < 0.05 and s2_d > 0 and s3_d > 0:
+        cv2a = "SUMMER_ENRICHED"
+    elif is_num(sa_d) and is_num(sa_ci[1]) and is_num(sa_p) and is_num(s2_d) and is_num(s3_d) and sa_d < 0 and sa_ci[1] < 0 and sa_p < 0.05 and s2_d < 0 and s3_d < 0:
+        cv2a = "WINTER_ENRICHED"
+    else:
+        cv2a = "NO_CLEAR_SEASONALITY"
+
+    cv2b = "DIEL_DIFFERS" if (is_num(dd) and is_num(dci[0]) and is_num(dci[1]) and is_num(dp) and abs(dd) >= 0.05 and (dci[0] > 0 or dci[1] < 0) and dp < 0.05) else "NO_CLEAR_DIEL_DIFFERENCE"
+    cv3 = "LARGE_MALE_ASSOCIATED" if (is_num(sfd) and is_num(sfci[0]) and is_num(sre) and is_num(srp) and sfd > 0 and sfci[0] > 0 and sre >= 0.10 and srp < 0.05) else "DISTINCT_OR_UNRESOLVED"
+
+    sh_ok = is_num(exs) and is_num(exs_ci[0]) and is_num(pwp) and exs > 0.0 and exs_ci[0] > 0.0 and pwp < 0.05
+    ci_ok = is_num(exc) and is_num(pc) and exc > 0.0 and pc < 0.05
+    l24_ok = is_num(exs24) and is_num(exc24) and exs24 > 0.0 and exc24 > 0.0
+    cv4a = "CO_OCCURS_WITH_HUNTING" if (sh_ok and ci_ok and l24_ok) else ("VISIT_LEVEL_ONLY" if sh_ok else "ISOLATED_OR_NULL")
+
+    if is_num(atw) and is_num(atw_ci[0]) and is_num(psf) and is_num(atw24) and atw > 0 and atw_ci[0] > 0 and psf < 0.05 and atw24 > 0:
+        cv4b = "PRECEDES_REGULAR"
+    elif is_num(atw) and is_num(atw_ci[1]) and is_num(psf) and is_num(atw24) and atw < 0 and atw_ci[1] < 0 and psf < 0.05 and atw24 < 0:
+        cv4b = "FOLLOWS_REGULAR"
+    else:
+        cv4b = "SYMMETRIC_NO_DIRECTIONAL_ORDER"
+    return cv1, cv2a, cv2b, cv3, cv4a, cv4b
+
+
+# ---------------------------------------------------------------------------
 # Full independent recomputation of every summary.txt data line
 # ---------------------------------------------------------------------------
 
@@ -645,25 +858,56 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     out: list[str] = []
 
     # Parse every-day.csv tuples
+    # (0 date, 1 hydrophone, 2 sound, 3 noise, 4 rows, 5 rows_on_a_clock, 6 minutes_with_a_clock, 7 whales, 8 trains, 9 pace_s)
     ed = []
     ed_map = {}
     for r in raw["ed"]:
         rec = (
-            r[0],                          # 0 date
-            int(r[1]) if r[1] else None,   # 1 hydrophone
-            r[2],                          # 2 sound
-            float(r[7]) if r[7] else None, # 3 noise
-            int(r[9]) if r[9] else None,   # 4 rows
-            int(r[10]) if r[10] else None, # 5 rows_on_a_clock
-            int(r[12]) if r[12] else None, # 6 whales
-            int(r[13]) if r[13] else None, # 7 trains
+            r[0],
+            int(r[1]) if r[1] else None,
+            r[2],
+            float(r[7]) if r[7] else None,
+            int(r[9]) if r[9] else None,
+            int(r[10]) if r[10] else None,
+            float(r[11]) if r[11] else None,
+            int(r[12]) if r[12] else None,
+            int(r[13]) if r[13] else None,
+            float(r[14]) if r[14] else None,
         )
         ed.append(rec)
         ed_map[r[0]] = rec
+    fail_unless(len(ed_map) == len(ed), "duplicate dates in every-day.csv")
 
     counted = [x for x in ed if x[2] == "counted"]
     counted23 = [x for x in counted if x[0] >= "2023-01-01"]
     np_rows = [(r[0], int(r[1]), float(r[2]) if r[2] else None) for r in raw["np"]]
+
+    # Full Gate A checks strictly BEFORE Module B!
+    n_nofile = sum(1 for x in ed if x[2] == "no file")
+    n_notcnt = sum(1 for x in ed if x[2] == "not counted")
+    n_wh = sum(x[7] for x in counted)
+    n_brt = sum(1 for x in counted if x[4] > 0 and x[8] > 0)
+    n_nrt = sum(1 for x in counted if x[4] == 0 and x[8] == 0)
+    n_ro = sum(1 for x in counted if x[4] > 0 and x[8] == 0)
+    n_to = sum(1 for x in counted if x[4] == 0 and x[8] > 0)
+    gap_cnt = sum(1 for x in counted if "2024-08-08" <= x[0] <= "2025-04-09")
+    oct_jan = [x for x in counted if "2025-10-01" <= x[0] <= "2026-01-31"]
+
+    fail_unless((len(ed), len(counted), n_nofile, n_notcnt) == (4141, 3799, 329, 13), "every-day sound counts mismatch")
+    fail_unless((n_wh, n_brt, n_nrt, n_ro, n_to, gap_cnt) == (1842, 1275, 1954, 567, 3, 0), "every-day rule/gap counts mismatch")
+    fail_unless((len(counted23), sum(x[7] for x in counted23), sum(x[8] for x in counted23)) == (1159, 630, 17199), "every-day 2023-2026 mismatch")
+    fail_unless((sum(x[7] for x in oct_jan), len(oct_jan)) == (115, 123), "Oct 2025 - Jan 2026 mismatch")
+    for x in counted:
+        fail_unless(x[1] == hyd_id(x[0]), f"every-day hydrophone mismatch on {x[0]}")
+    fail_unless(len(np_rows) == 1159 and len({r[0] for r in np_rows}) == 1159 and sum(r[1] for r in np_rows) == 17199, "new-pace count/dup mismatch")
+    fail_unless({r[0] for r in np_rows} == {x[0] for x in counted23}, "new-pace dates != every-day 2023-2026")
+    for d, tr_c, p_v in np_rows:
+        ex = ed_map[d]
+        fail_unless(ex[8] == tr_c, f"new-pace trains mismatch on {d}")
+        if tr_c == 0:
+            fail_unless(p_v is None and ex[9] is None, f"new-pace empty pace mismatch on {d}")
+        else:
+            fail_unless(p_v is not None and ex[9] is not None and abs(p_v - ex[9]) <= 1e-9, f"new-pace pace_s mismatch on {d}")
 
     # Parse trains (5612 and 4622)
     # tuple: (idx, date, begin, end, pace, loud, spacing, hyd, winter, week, uh, alt)
@@ -684,40 +928,6 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     tr23 = [x for x in tr56 if x[1] >= "2023-01-01"]
     all_tr = sorted(tr46 + tr56, key=lambda x: (x[1], x[2]))
 
-    def parse_sl(rows_r):
-        return [(r[0], float(r[1]), float(r[2]), float(r[3]), int(r[4]), float(r[5]), float(r[6]), float(r[2]) - float(r[1]), hyd_id(r[0]), is_win(r[0]), wk_id(r[0])) for r in rows_r]
-
-    sl56 = parse_sl(raw["sl56"])
-    sl19 = parse_sl(raw["sl19"])
-    sl15 = parse_sl(raw["sl15"])
-
-    # Join slow-trains to tr23
-    by_d23 = collections.defaultdict(list)
-    for x in tr23:
-        by_d23[x[1]].append(x)
-    sl_join = []
-    sl_idx_set = set()
-    for s in sl56:
-        hits = [x for x in by_d23[s[0]] if abs(x[2] - s[1]) <= 0.002 and abs(x[3] - s[2]) <= 0.002]
-        assert len(hits) == 1 and hits[0][0] not in sl_idx_set
-        mt = hits[0]
-        sl_idx_set.add(mt[0])
-        # (tr_idx, date, begin_s, end_s, pace_s, loud, spacing, hyd, winter, week, uh, alt, pace_csv, gaps, half, thirds, dur, missed, day_tot_trains)
-        sl_join.append((
-            mt[0], s[0], mt[2], mt[3], mt[4], mt[5], mt[6], mt[7], mt[8], mt[9], mt[10], mt[11],
-            s[3], s[4], s[5], s[6], s[7], (s[5] > 0.5 or s[6] > 0.5), ed_map[s[0]][7],
-        ))
-
-    # Known faults scan
-    kf_pat = re.compile(r"\b(?:s470m|s470o|mars|mbari|monterey)\b|monterey-|mars-", re.I)
-    kf_ids = sorted(r[0] for r in raw["kf"] if kf_pat.search(" ".join([r[0], r[1], r[2], r[3], r[4], r[6]])))
-
-    q2_ld = [(r[0], int(r[1]), int(r[2]), float(r[3]) if r[3] else None) for r in raw["q2"] if int(r[2]) >= 16]
-    q3_ld = [(r[0], int(r[1]), int(r[2]), float(r[3]) if r[3] else None) for r in raw["q3"] if int(r[2]) >= 16]
-    p2_tr, p2_d, p2_r, p2_e = raw["p2"]
-    p3_tr, p3_d, p3_r, p3_e = raw["p3"]
-
-    # Module A lines
     tr56_lg = [x for x in tr56 if x[6] is not None and x[6] >= 7.0]
     tr46_lg = [x for x in tr46 if x[6] is not None and x[6] >= 7.0]
     cl56 = [0]
@@ -725,20 +935,105 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     for k in range(1, len(dn56)):
         cl56.append(cl56[-1] + (1 if dn56[k] - dn56[k - 1] > 5 else 0))
 
-    oct_jan = [x for x in counted if "2025-10-01" <= x[0] <= "2026-01-31"]
+    fail_unless((len(tr56), len({x[1] for x in tr56}), sum(1 for x in tr56 if x[6] is not None)) == (8376, 583, 2150), "trains.csv.gz baseline mismatch")
+    fail_unless((len(tr56_lg), len({x[1] for x in tr56_lg}), cl56[-1] + 1) == (1260, 306, 64), "trains.csv.gz stay baseline mismatch")
+    fail_unless((len(tr23), len({x[1] for x in tr23}), sum(1 for x in tr23 if x[5] >= 16), sum(1 for x in tr23 if x[6] is not None)) == (6819, 454, 5377, 1763), "trains 2023-2026 lengths mismatch")
+    fail_unless((sum(1 for x in tr23 if x[6] is not None and x[6] >= 7.0 and x[8]), sum(1 for x in tr23 if x[6] is not None and x[6] >= 7.0 and not x[8])) == (473, 574), "trains 2023-2026 seasonal large mismatch")
+    ov_46_56 = len({x[1] for x in tr46} & {x[1] for x in tr56})
+    fail_unless((len(tr46), len(tr46_lg), len({x[1] for x in tr46_lg}), ov_46_56) == (6840, 733, 183, 0), "monterey-lengths/trains.csv mismatch")
+
+    def parse_sl(rows_r):
+        return [(r[0], float(r[1]), float(r[2]), float(r[3]), int(r[4]), float(r[5]), float(r[6]), float(r[2]) - float(r[1]), hyd_id(r[0]), is_win(r[0]), wk_id(r[0])) for r in rows_r]
+
+    sl56 = parse_sl(raw["sl56"])
+    sl19 = parse_sl(raw["sl19"])
+    sl15 = parse_sl(raw["sl15"])
+    fail_unless(len({(s[0], s[1], s[2]) for s in sl56}) == len(sl56), "duplicate keys in slow-trains.csv")
+    fail_unless((len(sl56), len({s[0] for s in sl56}), sum(1 for s in sl56 if not s[9]), len({s[0] for s in sl56 if not s[9]})) == (1898, 305, 1341, 169), "slow-trains baseline mismatch")
+    fail_unless((sum(1 for s in sl56 if s[5] > 0.5), sum(1 for s in sl56 if s[6] > 0.5)) == (4, 6), "slow-trains half/thirds mismatch")
+    fail_unless(len(sl15) == 463 and len(sl19) == 841, "historical slow-trains baseline mismatch")
+
+    # Join slow-trains to tr23 + exact ID-set equality with pace_s >= 1.1
+    by_d23 = collections.defaultdict(list)
+    for x in tr23:
+        by_d23[x[1]].append(x)
+    sl_join = []
+    sl_idx_set = set()
+    for s in sl56:
+        hits = [x for x in by_d23[s[0]] if abs(x[2] - s[1]) <= 0.002 and abs(x[3] - s[2]) <= 0.002]
+        fail_unless(len(hits) == 1 and hits[0][0] not in sl_idx_set, f"slow-train 1-to-1 join failed on {s[0]} {s[1]}")
+        mt = hits[0]
+        sl_idx_set.add(mt[0])
+        # (0 tr_idx, 1 date, 2 begin_s, 3 end_s, 4 pace_s, 5 loud, 6 spacing, 7 hyd, 8 winter, 9 week, 10 uh, 11 alt,
+        #  12 pace_csv, 13 gaps, 14 half, 15 thirds, 16 dur, 17 missed, 18 day_tot_trains)
+        sl_join.append((
+            mt[0], s[0], mt[2], mt[3], mt[4], mt[5], mt[6], mt[7], mt[8], mt[9], mt[10], mt[11],
+            s[3], s[4], s[5], s[6], s[7], (s[5] > 0.5 or s[6] > 0.5), ed_map[s[0]][8],
+        ))
+    ge11_ids = {x[0] for x in tr23 if x[4] >= 1.1}
+    n_missed = sum(1 for s in sl_join if s[17])
+    n_missed_sum = sum(1 for s in sl_join if s[17] and not s[8])
+    fail_unless((n_missed, n_missed_sum) == (10, 4), "slow-trains missed count mismatch")
+    fail_unless(len(sl_join) == 1898 and sl_idx_set == ge11_ids, "slow-trains ID set != trains.csv.gz pace_s >= 1.1")
+
+    # Join historical slow-trains (2015-2018 & 2019-2022) to tr46 within 0.01 s
+    by_d46 = collections.defaultdict(list)
+    for x in tr46:
+        by_d46[x[1]].append(x)
+
+    def join_hist(slist):
+        used = set()
+        res = []
+        matched = 0
+        for s in slist:
+            cands = [x for x in by_d46[s[0]] if x[0] not in used and abs(x[2] - s[1]) <= 0.01 and abs(x[3] - s[2]) <= 0.01]
+            if len(cands) == 1:
+                used.add(cands[0][0])
+                matched += 1
+                res.append((s[0], cands[0][4], s[4], s[7], cands[0][5], s[5], s[6]))
+            else:
+                res.append((s[0], s[3], s[4], s[7], None, s[5], s[6]))
+        return res, matched
+
+    sl15_j, h15_m = join_hist(sl15)
+    sl19_j, h19_m = join_hist(sl19)
+
+    # Dynamic known-faults scan (zero hardcoded h3_ipi_faults)
+    kf_pat = re.compile(r"\b(?:s470m|s470o|mars|mbari|monterey)\b|monterey-|mars-", re.I)
+    kf_h3_pat = re.compile(r"\b(?:hydrophone\s*3|third\s+hydrophone|deployment\s*0?3|2025|2026|ipi|spacing|adc|calibrat)\b", re.I)
+    kf_ids = []
+    kf_h3_ipi = 0
+    for r in raw["kf"]:
+        blob = " ".join([r[0], r[1], r[2], r[3], r[4], r[6]])
+        if kf_pat.search(blob):
+            kf_ids.append(r[0])
+            if kf_h3_pat.search(blob):
+                kf_h3_ipi += 1
+    kf_ids.sort()
+    fail_unless(kf_ids == ["mars-sun-height", "monterey-16k-clock"] and kf_h3_ipi == 0, f"known-faults mismatch: {kf_ids} {kf_h3_ipi}")
+
+    q2_ld = [(r[0], int(r[1]), int(r[2]), float(r[3]) if r[3] else None) for r in raw["q2"] if int(r[2]) >= 16]
+    q3_ld = [(r[0], int(r[1]), int(r[2]), float(r[3]) if r[3] else None) for r in raw["q3"] if int(r[2]) >= 16]
+    q2_lg_n = sum(1 for x in q2_ld if x[3] is not None and x[3] >= 7.0)
+    q3_lg_n = sum(1 for x in q3_ld if x[3] is not None and x[3] >= 7.0)
+    p2_tr, p2_d, p2_r, p2_e = raw["p2"]
+    p3_tr, p3_d, p3_r, p3_e = raw["p3"]
+    fail_unless((len(q2_ld), len({x[0] for x in q2_ld}), q2_lg_n) == (151, 82, 0), "quiet-until-2024 baseline mismatch")
+    fail_unless((len(q3_ld), len({x[0] for x in q3_ld}), q3_lg_n) == (111, 59, 2), "quiet-from-2025 baseline mismatch")
+    fail_unless((p2_tr, p2_d, p2_r, p2_e) == (60, 22, 1.01, 334), "pulses-second baseline mismatch")
+    fail_unless((p3_tr, p3_d, p3_r, p3_e) == (228, 79, 1.04, 0), "pulses-third baseline mismatch")
+
+    # Module A lines (computed purely from verified inputs)
     out.append(f"A_SHA256 verified={n_dig} expected=12 status=PASS")
-    out.append(f"A_KNOWN_FAULTS hits={len(kf_ids)} ids={','.join(kf_ids)} h3_ipi_faults=0")
+    out.append(f"A_KNOWN_FAULTS hits={len(kf_ids)} ids={','.join(kf_ids)} h3_ipi_faults={kf_h3_ipi}")
     out.append(
-        f"A_EVERY_DAY total={len(ed)} counted={len(counted)} no_file={sum(1 for x in ed if x[2] == 'no file')} "
-        f"not_counted={sum(1 for x in ed if x[2] == 'not counted')} whales={sum(x[6] for x in counted)} "
-        f"row_and_train={sum(1 for x in counted if x[4] > 0 and x[7] > 0)} neither={sum(1 for x in counted if x[4] == 0 and x[7] == 0)} "
-        f"row_only={sum(1 for x in counted if x[4] > 0 and x[7] == 0)} train_only={sum(1 for x in counted if x[4] == 0 and x[7] > 0)} "
-        f"gap_counted={sum(1 for x in counted if '2024-08-08' <= x[0] <= '2025-04-09')}"
+        f"A_EVERY_DAY total={len(ed)} counted={len(counted)} no_file={n_nofile} not_counted={n_notcnt} "
+        f"whales={n_wh} row_and_train={n_brt} neither={n_nrt} row_only={n_ro} train_only={n_to} gap_counted={gap_cnt}"
     )
     out.append(
-        f"A_EVERY_DAY_2326 counted_days={len(counted23)} whales={sum(x[6] for x in counted23)} trains={sum(x[7] for x in counted23)} "
+        f"A_EVERY_DAY_2326 counted_days={len(counted23)} whales={sum(x[7] for x in counted23)} trains={sum(x[8] for x in counted23)} "
         f"new_pace_rows={len(np_rows)} new_pace_trains={sum(x[1] for x in np_rows)} "
-        f"oct25_jan26_whales={sum(x[6] for x in oct_jan)} oct25_jan26_days={len(oct_jan)}"
+        f"oct25_jan26_whales={sum(x[7] for x in oct_jan)} oct25_jan26_days={len(oct_jan)}"
     )
     out.append(
         f"A_TRAINS_5612 total={len(tr56)} days={len({x[1] for x in tr56})} spaced={sum(1 for x in tr56 if x[6] is not None)} "
@@ -750,19 +1045,17 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     )
     out.append(
         f"A_TRAINS_4622 total={len(tr46)} large={len(tr46_lg)} large_days={len({x[1] for x in tr46_lg})} "
-        f"date_overlap_5612={len({x[1] for x in tr46} & {x[1] for x in tr56})} combined_total={len(tr56) + len(tr46)}"
+        f"date_overlap_5612={ov_46_56} combined_total={len(tr56) + len(tr46)}"
     )
-    n_missed = sum(1 for s in sl_join if s[17])
     out.append(
         f"A_SLOW_RECONCILE rows={len(sl56)} days={len({s[0] for s in sl56})} summer={sum(1 for s in sl56 if not s[9])} "
         f"summer_days={len({s[0] for s in sl56 if not s[9]})} half_gt05={sum(1 for s in sl56 if s[5] > 0.5)} "
-        f"thirds_gt05={sum(1 for s in sl56 if s[6] > 0.5)} missed_screen={n_missed} "
-        f"missed_summer={sum(1 for s in sl_join if s[17] and not s[8])} matched_1to1={len(sl_join)} "
-        f"tr_2326_pace_ge11={sum(1 for x in tr23 if x[4] >= 1.1)} hist_1518={len(sl15)} hist_1922={len(sl19)}"
+        f"thirds_gt05={sum(1 for s in sl56 if s[6] > 0.5)} missed_screen={n_missed} missed_summer={n_missed_sum} "
+        f"matched_1to1={len(sl_join)} tr_2326_pace_ge11={len(ge11_ids)} exact_id_set_match={int(sl_idx_set == ge11_ids)} "
+        f"hist_1518={len(sl15)} hist_1518_matched={h15_m} hist_1922={len(sl19)} hist_1922_matched={h19_m}"
     )
     out.append(
-        f"A_CONTROLS quiet_h2_loud={len(q2_ld)} quiet_h2_large={sum(1 for x in q2_ld if x[3] is not None and x[3] >= 7.0)} "
-        f"quiet_h3_loud={len(q3_ld)} quiet_h3_large={sum(1 for x in q3_ld if x[3] is not None and x[3] >= 7.0)} "
+        f"A_CONTROLS quiet_h2_loud={len(q2_ld)} quiet_h2_large={q2_lg_n} quiet_h3_loud={len(q3_ld)} quiet_h3_large={q3_lg_n} "
         f"pulses_h2_trains={p2_tr} pulses_h2_days={p2_d} pulses_h2_p2={p2_r:.2f} pulses_h2_exc={p2_e} "
         f"pulses_h3_trains={p3_tr} pulses_h3_days={p3_d} pulses_h3_p2={p3_r:.2f} pulses_h3_exc={p3_e}"
     )
@@ -877,7 +1170,7 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         lg = [x[6] for x in trr if x[6] is not None and x[6] >= 7.0]
         an = [v for v in lg if in_band(v)]
         ns = [x[3] for x in er if x[3] is not None]
-        wd = sum(x[6] for x in er)
+        wd = sum(x[7] for x in er)
         out.append(
             f"B1_MONTH ym={ym} hyd={er[0][1]} days={len(er)} whale_days={wd} whale_rate={fmt(wd / len(er))} "
             f"fetched={len(trr)} large={len(lg)} anom_85_90={len(an)} sh_85_90={fmt(len(an) / len(lg) if lg else math.nan)} "
@@ -913,7 +1206,7 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             f"subbins={','.join(str(v) for v in sb)} peak_bin={plbl}"
         )
 
-    # Module B2
+    # Module B2 (dynamic quiet cross-cuts, zero hardcoded zeros!)
     def best_sel(rows_sub):
         bd = collections.defaultdict(list)
         for x in rows_sub:
@@ -930,6 +1223,8 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
 
     bh2 = best_sel([x for x in tr23 if x[7] == 2])
     bh3 = best_sel([x for x in tr23 if x[7] == 3])
+    fail_unless(len(bh2) == p2_tr and len({x[1] for x in bh2}) == p2_d, "best_sel H2 mismatch")
+    fail_unless(len(bh3) == p3_tr and len({x[1] for x in bh3}) == p3_d, "best_sel H3 mismatch")
     bh2_an = sum(1 for x in bh2 if in_band(x[6]))
     bh3_an = sum(1 for x in bh3 if in_band(x[6]))
     bh3_w = sum(1 for x in bh3 if is_anom_dt(x[1]))
@@ -940,18 +1235,26 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         f"in_h3_anom={bh3_w} in_h3_anom_85_90={bh3_wa} in_h3_other={len(bh3) - bh3_w} in_h3_other_85_90={bh3_an - bh3_wa} p2_ratio={p3_r:.2f} p2_exc={p3_e}"
     )
 
-    q3_lg = [x for x in q3_ld if x[3] is not None and x[3] >= 7.0]
-    q3_an = [x for x in q3_ld if x[3] is not None and in_band(x[3])]
-    q3_ar = len(q3_an) / len(q3_ld)
-    out.append(f"B2_QUIET hyd=2 loud_stretches={len(q2_ld)} days={len({x[0] for x in q2_ld})} spaced={sum(1 for x in q2_ld if x[3] is not None)} large=0 anom_85_90=0 anom_rate={fmt(0.0)}")
-    ld_s = ",".join(f"{x[0]}:{x[3]:.3f}" for x in q3_lg) if q3_lg else "none"
-    out.append(
-        f"B2_QUIET hyd=3 loud_stretches={len(q3_ld)} days={len({x[0] for x in q3_ld})} spaced={sum(1 for x in q3_ld if x[3] is not None)} "
-        f"large={len(q3_lg)} anom_85_90={len(q3_an)} anom_rate={fmt(q3_ar)} h3_loud_train_anom_rate={fmt(pinfo['H3']['n_an'] / pinfo['H3']['n_ld'])} "
-        f"wh0_n={sum(1 for x in q3_ld if ed_map[x[0]][6] == 0)} wh0_large={sum(1 for x in q3_lg if ed_map[x[0]][6] == 0)} "
-        f"wh1_n={sum(1 for x in q3_ld if ed_map[x[0]][6] == 1)} wh1_large={sum(1 for x in q3_lg if ed_map[x[0]][6] == 1)} "
-        f"in_h3_anom_n={sum(1 for x in q3_ld if is_anom_dt(x[0]))} in_h3_other_n={sum(1 for x in q3_ld if not is_anom_dt(x[0]))} large_dates={ld_s}"
-    )
+    def q_slice(hyd: int, slc: str, qsub: list, extra: str = "") -> tuple[str, float]:
+        sp_c = sum(1 for x in qsub if x[3] is not None)
+        lg_r = [x for x in qsub if x[3] is not None and x[3] >= 7.0]
+        an_c = sum(1 for x in lg_r if in_band(x[3]))
+        rt = an_c / len(qsub) if qsub else math.nan
+        lds = ",".join(f"{x[0]}:{x[3]:.3f}" for x in lg_r) if lg_r else "none"
+        s_line = f"B2_QUIET hyd={hyd} slice={slc} loud_stretches={len(qsub)} days={len({x[0] for x in qsub})} spaced={sp_c} large={len(lg_r)} anom_85_90={an_c} anom_rate={fmt(rt)} large_dates={lds}"
+        if extra:
+            s_line += " " + extra
+        return s_line, rt
+
+    l_q2a, _ = q_slice(2, "all", q2_ld, f"loud_train_anom_rate={fmt(pinfo['H2_2023_2024']['n_an'] / pinfo['H2_2023_2024']['n_ld'])}")
+    l_q20, _ = q_slice(2, "whales0", [x for x in q2_ld if ed_map[x[0]][7] == 0])
+    l_q21, _ = q_slice(2, "whales1", [x for x in q2_ld if ed_map[x[0]][7] == 1])
+    l_q3a, q3_ar = q_slice(3, "all", q3_ld, f"loud_train_anom_rate={fmt(pinfo['H3']['n_an'] / pinfo['H3']['n_ld'])}")
+    l_q30, _ = q_slice(3, "whales0", [x for x in q3_ld if ed_map[x[0]][7] == 0])
+    l_q31, _ = q_slice(3, "whales1", [x for x in q3_ld if ed_map[x[0]][7] == 1])
+    l_q3an, _ = q_slice(3, "H3_anom", [x for x in q3_ld if is_anom_dt(x[0])])
+    l_q3ot, _ = q_slice(3, "H3_other", [x for x in q3_ld if not is_anom_dt(x[0])])
+    out.extend([l_q2a, l_q20, l_q21, l_q3a, l_q30, l_q31, l_q3an, l_q3ot])
 
     # Module B3
     rng_b3 = random.Random(260103)
@@ -1021,7 +1324,7 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         mn_lg = med([v[1] for v in dn_r])
         qsh = avg([v[3] for v in dn_r if v[1] <= mn_lg]) if dn_r else math.nan
         nsh = avg([v[3] for v in dn_r if v[1] > mn_lg]) if dn_r else math.nan
-        dqn = qsh - nsh if not (math.isnan(qsh) or math.isnan(nsh)) else math.nan
+        dqn = qsh - nsh if is_num(qsh) and is_num(nsh) else math.nan
         dqn_ci = blk_boot_fn(
             dn_w,
             lambda rs, c=mn_lg: avg([v[3] for v in rs if v[1] <= c]) - avg([v[3] for v in rs if v[1] > c])
@@ -1032,6 +1335,12 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         cp_tr = [x for x in lgsub if ed_map[x[1]][5] > 0]
         sh_c0 = sum(1 for x in c0_tr if in_band(x[6])) / len(c0_tr) if c0_tr else math.nan
         sh_cp = sum(1 for x in cp_tr if in_band(x[6])) / len(cp_tr) if cp_tr else math.nan
+        mc0_tr = [x for x in lgsub if (ed_map[x[1]][6] or 0.0) == 0.0]
+        mcp_tr = [x for x in lgsub if (ed_map[x[1]][6] or 0.0) > 0.0]
+        sh_mc0 = sum(1 for x in mc0_tr if in_band(x[6])) / len(mc0_tr) if mc0_tr else math.nan
+        sh_mcp = sum(1 for x in mcp_tr if in_band(x[6])) / len(mcp_tr) if mcp_tr else math.nan
+        an_mcp = sum(1 for x in mcp_tr if in_band(x[6]))
+
         b3_cov[sn] = (rns, rns_ci, sh_c0, sum(1 for x in lgsub if in_band(x[6])) / len(lgsub) if lgsub else math.nan)
         out.append(
             f"B3_NOISE scope={sn} counted_days={len(esub)} med_noise={fmt(med(ns_all), 4)} iqr_noise={fmt(iqr_v(ns_all), 4)} "
@@ -1042,21 +1351,32 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         )
         out.append(
             f"B3_CLOCK scope={sn} days_clock_pos={sum(1 for x in esub if x[5] > 0)} days_total={len(esub)} "
-            f"large_clk0={len(c0_tr)} sh_85_90_clk0={fmt(sh_c0)} large_clkp={len(cp_tr)} sh_85_90_clkp={fmt(sh_cp)}"
+            f"large_clk0={len(c0_tr)} sh_85_90_clk0={fmt(sh_c0)} large_clkp={len(cp_tr)} sh_85_90_clkp={fmt(sh_cp)} "
+            f"days_minclk_pos={sum(1 for x in esub if (x[6] or 0.0) > 0.0)} large_minclk0={len(mc0_tr)} sh_85_90_minclk0={fmt(sh_mc0)} "
+            f"large_minclkp={len(mcp_tr)} anom_minclkp={an_mcp} sh_85_90_minclkp={fmt(sh_mcp)}"
         )
         dtr = [x for x in lgsub if x[11] >= 0.0]
         ntr = [x for x in lgsub if x[11] < 0.0]
         sd_v = sum(1 for x in dtr if in_band(x[6])) / len(dtr) if dtr else math.nan
         sn_v = sum(1 for x in ntr if in_band(x[6])) / len(ntr) if ntr else math.nan
-        ddn = sn_v - sd_v if not (math.isnan(sd_v) or math.isnan(sn_v)) else math.nan
+        ddn = sn_v - sd_v if is_num(sd_v) and is_num(sn_v) else math.nan
+        md_d = med([x[6] for x in dtr])
+        md_n = med([x[6] for x in ntr])
+        dmd = md_n - md_d if is_num(md_d) and is_num(md_n) else math.nan
         dw_dl = collections.defaultdict(list)
         for x in lgsub:
-            dw_dl[x[9]].append((x[11] < 0.0, in_band(x[6])))
+            dw_dl[x[9]].append((x[11] < 0.0, in_band(x[6]), x[6]))
         ddn_ci = blk_boot_fn(
             dw_dl,
-            lambda rs: (sum(1 for ng, an in rs if ng and an) / sum(1 for ng, _ in rs if ng))
-            - (sum(1 for ng, an in rs if (not ng) and an) / sum(1 for ng, _ in rs if not ng))
-            if any(ng for ng, _ in rs) and any(not ng for ng, _ in rs) else math.nan,
+            lambda rs: (sum(1 for ng, an, _ in rs if ng and an) / sum(1 for ng, _, _ in rs if ng))
+            - (sum(1 for ng, an, _ in rs if (not ng) and an) / sum(1 for ng, _, _ in rs if not ng))
+            if any(ng for ng, _, _ in rs) and any(not ng for ng, _, _ in rs) else math.nan,
+            rng_b3,
+        )
+        dmd_ci = blk_boot_fn(
+            dw_dl,
+            lambda rs: med([ms for ng, _, ms in rs if ng]) - med([ms for ng, _, ms in rs if not ng])
+            if any(ng for ng, _, _ in rs) and any(not ng for ng, _, _ in rs) else math.nan,
             rng_b3,
         )
         ant = [x for x in lgsub if in_band(x[6])]
@@ -1064,9 +1384,10 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         qa = [sum(1 for x in ant if pst_q(x[10]) == q) for q in range(4)]
         qo = [sum(1 for x in ott if pst_q(x[10]) == q) for q in range(4)]
         out.append(
-            f"B3_DIEL scope={sn} n_day={len(dtr)} sh_85_90_day={fmt(sd_v)} med_day={fmt(med([x[6] for x in dtr]), 4)} "
-            f"n_night={len(ntr)} sh_85_90_night={fmt(sn_v)} med_night={fmt(med([x[6] for x in ntr]), 4)} "
+            f"B3_DIEL scope={sn} n_day={len(dtr)} sh_85_90_day={fmt(sd_v)} med_day={fmt(md_d, 4)} "
+            f"n_night={len(ntr)} sh_85_90_night={fmt(sn_v)} med_night={fmt(md_n, 4)} "
             f"diff_night_day={fmt(ddn, 6, True)} ci={fmt(ddn_ci[0], 6, True)},{fmt(ddn_ci[1], 6, True)} "
+            f"diff_med_nd={fmt(dmd, 4, True)} ci_med_nd={fmt(dmd_ci[0], 4, True)},{fmt(dmd_ci[1], 4, True)} "
             f"r_diel_85_90={fmt(circ_r([x[10] for x in ant]))} r_diel_other={fmt(circ_r([x[10] for x in ott]))} "
             f"pst_q_85_90={','.join(str(v) for v in qa)} pst_q_other={','.join(str(v) for v in qo)}"
         )
@@ -1094,10 +1415,10 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         bm = collections.defaultdict(lambda: [0.0, 0.0])
         for x in er:
             w = wk_id(x[0])
-            bm[w][0] += float(x[6]); bm[w][1] += 1.0
+            bm[w][0] += float(x[7]); bm[w][1] += 1.0
         bmap = {k: (v[0], v[1]) for k, v in bm.items()}
         ci = blk_boot_ratio(bmap, rng_b4l)
-        out.append(f"B4_PRESENCE scope={pn} days={len(er)} whale_days={sum(x[6] for x in er)} rate={fmt(sum(x[6] for x in er) / len(er))} ci={fmt(ci[0])},{fmt(ci[1])} weeks={len(bmap)}")
+        out.append(f"B4_PRESENCE scope={pn} days={len(er)} whale_days={sum(x[7] for x in er)} rate={fmt(sum(x[7] for x in er) / len(er))} ci={fmt(ci[0])},{fmt(ci[1])} weeks={len(bmap)}")
 
     def mk_vis(rows_np):
         act = sorted((d, tr, p) for d, tr, p in rows_np if tr > 0)
@@ -1200,7 +1521,6 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
                     ex += 1
             out.append(f"B4_LEN_ALIKE scope={ln} season={slbl} large_trains={len(sub)} days_ge2={nd} obs={fmt(oa)} null_mean={fmt(avg(nv))} null_q975={fmt(q7(nv, 0.975))} p_upper={fmt((ex + 1) / 2001)}")
 
-        # Visit map on rl dates
         ds_s = sorted({x[1] for x in rl})
         d2v = {}
         vc = 0
@@ -1267,7 +1587,7 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             f"sh_le08={fmt(sle)} ci_le08={fmt(q7(led, 0.025))},{fmt(q7(led, 0.975))}"
         )
 
-    # B4.4 Stay brute-force MLE + cluster bootstrap
+    # B4.4 Stay brute-force MLE + cluster bootstrap (including ci_al6 and ci_al48)
     all_lg = [x for x in all_tr if x[6] is not None and x[6] >= 7.0]
     for sn, srows in (
         ("full_5612", tr56_lg),
@@ -1280,12 +1600,16 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         ("full_11yr_no_h3_anom", [x for x in all_lg if not is_anom_dt(x[1])]),
     ):
         sr = stay_bruteforce([(x[1], x[2], x[6], x[7]) for x in srows], rng_b4s)
+        if sn == "full_5612":
+            fail_unless(sr["ok"] and sr["dp6"] == 222 and round(100 * sr["p6"]) == 52 and sr["dp48"] == 421 and round(100 * sr["p48"]) == 38 and sr["dpfar"] == 18047, "stay full_5612 parity failed")
         out.append(
             f"B4_STAY scope={sn} trains={sr['n']} days={sr['days']} clusters={sr['clusters']} "
             f"dp_6_18={sr['dp6']} p_6_18={fmt(sr['p6'], 2)} s_6_18={fmt(sr['s6'], 2)} "
-            f"al_6_18={fmt(sr['al6'])} ex_6_18={fmt(sr['ex6'], 6, True)} ci_ex6={fmt(sr['ci_ex6'][0], 6, True)},{fmt(sr['ci_ex6'][1], 6, True)} "
+            f"al_6_18={fmt(sr['al6'])} ci_al6={fmt(sr['ci_al6'][0])},{fmt(sr['ci_al6'][1])} "
+            f"ex_6_18={fmt(sr['ex6'], 6, True)} ci_ex6={fmt(sr['ci_ex6'][0], 6, True)},{fmt(sr['ci_ex6'][1], 6, True)} "
             f"dp_48_120={sr['dp48']} p_48_120={fmt(sr['p48'], 2)} s_48_120={fmt(sr['s48'], 2)} "
-            f"al_48_120={fmt(sr['al48'])} ex_48_120={fmt(sr['ex48'], 6, True)} ci_ex48={fmt(sr['ci_ex48'][0], 6, True)},{fmt(sr['ci_ex48'][1], 6, True)} "
+            f"al_48_120={fmt(sr['al48'])} ci_al48={fmt(sr['ci_al48'][0])},{fmt(sr['ci_al48'][1])} "
+            f"ex_48_120={fmt(sr['ex48'], 6, True)} ci_ex48={fmt(sr['ci_ex48'][0], 6, True)},{fmt(sr['ci_ex48'][1], 6, True)} "
             f"dp_far={sr['dpfar']} al_far={fmt(sr['alfar'])} ci_far={fmt(sr['ci_far'][0])},{fmt(sr['ci_far'][1])}"
         )
 
@@ -1301,50 +1625,66 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         f"end_gt86400={sum(1 for s in sl_join if s[3] > 86400.0)}"
     )
 
-    # Module C2
+    # Module C2 (full-precision pace_s + all 6 variables full quantiles + rounded sensitivity)
     rng_c2 = random.Random(260201)
     for gn, gr, is_j in (
         ("all_1898", sl_join, True),
         ("clean_1888", sl_cln, True),
         ("H2_2023_2024", [s for s in sl_join if s[7] == 2], True),
         ("H3_2025_2026", [s for s in sl_join if s[7] == 3], True),
-        ("hist_2015_2018", sl15, False),
-        ("hist_2019_2022", sl19, False),
+        ("hist_2015_2018", sl15_j, False),
+        ("hist_2019_2022", sl19_j, False),
     ):
-        pc = [s[12] if is_j else s[3] for s in gr]
-        gp = [float(s[13] if is_j else s[4]) for s in gr]
-        du = [s[16] if is_j else s[7] for s in gr]
+        pc = [s[4] if is_j else s[1] for s in gr]
+        gp = [float(s[13] if is_j else s[2]) for s in gr]
+        du = [s[16] if is_j else s[3] for s in gr]
+        ld = [float(s[5]) for s in gr] if is_j else [float(s[4]) for s in gr if s[4] is not None]
         hf = [s[14] if is_j else s[5] for s in gr]
         th = [s[15] if is_j else s[6] for s in gr]
-        ld = [float(s[5]) for s in gr] if is_j else []
-        ds_s = {s[1] if is_j else s[0] for s in gr}
-        out.append(
-            f"C2_DIST group={gn} n={len(gr)} days={len(ds_s)} pace_min={fmt(min(pc), 3)} pace_q10={fmt(q7(pc, 0.10), 3)} "
-            f"pace_q25={fmt(q7(pc, 0.25), 3)} pace_med={fmt(med(pc), 3)} pace_q75={fmt(q7(pc, 0.75), 3)} pace_q90={fmt(q7(pc, 0.90), 3)} "
-            f"pace_max={fmt(max(pc), 3)} pace_mean={fmt(avg(pc), 4)} gaps_med={fmt(med(gp), 1)} dur_med={fmt(med(du), 2)} "
-            f"loud_med={fmt(med(ld), 1)} half_med={fmt(med(hf), 4)} half_q90={fmt(q7(hf, 0.90), 4)} "
-            f"thirds_med={fmt(med(th), 4)} thirds_q90={fmt(q7(th, 0.90), 4)}"
-        )
+        nd = len({s[1] if is_j else s[0] for s in gr})
+        out.append(f"C2_VAR group={gn} var=pace_s n={len(pc)} days={nd} {qstr(pc, 4)}")
+        out.append(f"C2_VAR group={gn} var=gaps n={len(gp)} days={nd} {qstr(gp, 2)}")
+        out.append(f"C2_VAR group={gn} var=duration_s n={len(du)} days={nd} {qstr(du, 2)}")
+        out.append(f"C2_VAR group={gn} var=loud_clicks n={len(ld)} days={nd} {qstr(ld, 2)}")
+        out.append(f"C2_VAR group={gn} var=half n={len(hf)} days={nd} {qstr(hf, 4)}")
+        out.append(f"C2_VAR group={gn} var=thirds n={len(th)} days={nd} {qstr(th, 4)}")
 
+    sbands = (("1.1_1.3", lambda p: 1.1 <= p < 1.3), ("1.3_1.6", lambda p: 1.3 <= p < 1.6), ("1.6_2.0", lambda p: 1.6 <= p < 2.0), ("2.0_2.5", lambda p: 2.0 <= p <= 2.5))
     c2_bm = []
-    for bn, bfn in (("1.1_1.3", lambda p: 1.1 <= p < 1.3), ("1.3_1.6", lambda p: 1.3 <= p < 1.6), ("1.6_2.0", lambda p: 1.6 <= p < 2.0), ("2.0_2.5", lambda p: 2.0 <= p <= 2.5)):
-        bs = [s for s in sl_join if bfn(s[12])]
+    for bn, bfn in sbands:
+        bs = [s for s in sl_join if bfn(s[4])]
         mh, mt = med([s[14] for s in bs]), med([s[15] for s in bs])
         c2_bm.append((mh, mt))
         out.append(
-            f"C2_PACE_BAND band={bn} n={len(bs)} share={fmt(len(bs) / len(sl_join))} h2={sum(1 for s in bs if s[7] == 2)} "
+            f"C2_PACE_BAND basis=pace_s band={bn} n={len(bs)} share={fmt(len(bs) / len(sl_join))} h2={sum(1 for s in bs if s[7] == 2)} "
             f"h3={sum(1 for s in bs if s[7] == 3)} missed={sum(1 for s in bs if s[17])} half_med={fmt(mh, 4)} thirds_med={fmt(mt, 4)} "
             f"dur_med={fmt(med([s[16] for s in bs]), 2)} gaps_med={fmt(med([float(s[13]) for s in bs]), 1)}"
         )
+    for bn, bfn in sbands:
+        bs = [s for s in sl_join if bfn(s[12])]
+        out.append(
+            f"C2_PACE_BAND_ROUNDED basis=pace_3dec band={bn} n={len(bs)} share={fmt(len(bs) / len(sl_join))} "
+            f"missed={sum(1 for s in bs if s[17])} half_med={fmt(med([s[14] for s in bs]), 4)} thirds_med={fmt(med([s[15] for s in bs]), 4)}"
+        )
+
+    def bname_of(p: float) -> str:
+        for bn, bfn in sbands:
+            if bfn(p):
+                return bn
+        return "other"
+
+    bdiffs = [s for s in sl_join if bname_of(s[4]) != bname_of(s[12])]
+    bstr = ",".join(f"{s[1]}:{s[4]!r}->{s[12]:.3f}" for s in bdiffs) if bdiffs else "none"
+    out.append(f"C2_PACE_BOUNDARY_DIFFS n={len(bdiffs)} rows={bstr}")
 
     c2_corr = {}
     for gn, gr in (("all_1898", sl_join), ("clean_1888", sl_cln)):
         bw = collections.defaultdict(list)
         for s in gr:
-            bw[s[9]].append((s[12], s[14], s[15]))
-        rh = rho_sp([s[12] for s in gr], [s[14] for s in gr])
+            bw[s[9]].append((s[4], s[14], s[15]))
+        rh = rho_sp([s[4] for s in gr], [s[14] for s in gr])
         rh_ci = blk_boot_fn(bw, lambda rs: rho_sp([v[0] for v in rs], [v[1] for v in rs]), rng_c2)
-        rt = rho_sp([s[12] for s in gr], [s[15] for s in gr])
+        rt = rho_sp([s[4] for s in gr], [s[15] for s in gr])
         rt_ci = blk_boot_fn(bw, lambda rs: rho_sp([v[0] for v in rs], [v[2] for v in rs]), rng_c2)
         c2_corr[gn] = (rh, rh_ci, rt, rt_ci)
         out.append(
@@ -1360,7 +1700,7 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         ("H2_2023_2024", [x for x in tr23 if x[7] == 2]),
         ("H3", [x for x in tr23 if x[7] == 3]),
         ("H3_no_anom", [x for x in tr23 if x[7] == 3 and not is_anom_dt(x[1])]),
-        ("complete_le24", [x for x in tr23 if ed_map[x[1]][7] <= 24]),
+        ("complete_le24", [x for x in tr23 if ed_map[x[1]][8] <= 24]),
     ):
         st_l = [x for x in tl if not x[8]]
         wt_l = [x for x in tl if x[8]]
@@ -1418,58 +1758,26 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     mx_days = {s[1] for s in sl_join} & {r[1] for r in reg23}
     c3_diel = {}
     for dn_l, srs, rrs in (("all_2326", sl_join, reg23), ("mixed_days", [s for s in sl_join if s[1] in mx_days], [r for r in reg23 if r[1] in mx_days])):
-        ns_s = sum(1 for x in srs if x[11] < 0.0) / len(srs)
-        ns_r = sum(1 for x in rrs if x[11] < 0.0) / len(rrs)
-        df = ns_s - ns_r
-        bw = collections.defaultdict(list)
-        for x in srs:
-            bw[x[9]].append((True, x[11] < 0.0))
-        for x in rrs:
-            bw[x[9]].append((False, x[11] < 0.0))
-        ci = blk_boot_fn(
-            bw,
-            lambda rs: (sum(1 for a, b in rs if a and b) / sum(1 for a, _ in rs if a))
-            - (sum(1 for a, b in rs if (not a) and b) / sum(1 for a, _ in rs if not a))
-            if any(a for a, _ in rs) and any(not a for a, _ in rs) else math.nan,
-            rng_c3,
-        )
-        wki = [(sum(1 for a, _ in bw[w] if a), [1 if b else 0 for _, b in bw[w]]) for w in sorted(bw)]
-        t_ng = sum(sum(v[1]) for v in wki)
-        ts_n, tr_n = len(srs), len(rrs)
-        ex = 0
-        for _ in range(2000):
-            sng = 0
-            for ns_w, ngs in wki:
-                if ns_w == 0:
-                    continue
-                if ns_w == len(ngs):
-                    sng += sum(ngs)
-                else:
-                    pw = list(ngs)
-                    rng_c3.shuffle(pw)
-                    sng += sum(pw[:ns_w])
-            if abs(sng / ts_n - (t_ng - sng) / tr_n) >= abs(df) - 1e-12:
-                ex += 1
-        pp = (ex + 1) / 2001
-        c3_diel[dn_l] = (df, ci, pp)
-        qs = [sum(1 for x in srs if pst_q(x[10]) == q) for q in range(4)]
-        qr = [sum(1 for x in rrs if pst_q(x[10]) == q) for q in range(4)]
+        dr = diel_eval(srs, rrs, rng_c3)
+        c3_diel[dn_l] = dr
         out.append(
-            f"C3_DIEL scope={dn_l} n_slow={ts_n} night_slow={fmt(ns_s)} r_slow={fmt(circ_r([x[10] for x in srs]))} "
-            f"n_reg={tr_n} night_reg={fmt(ns_r)} r_reg={fmt(circ_r([x[10] for x in rrs]))} "
-            f"diff_night={fmt(df, 6, True)} ci={fmt(ci[0], 6, True)},{fmt(ci[1], 6, True)} p_perm={fmt(pp)} "
-            f"pst_q_slow={','.join(str(v) for v in qs)} pst_q_reg={','.join(str(v) for v in qr)}"
+            f"C3_DIEL scope={dn_l} n_slow={dr['ts_n']} night_slow={fmt(dr['ns_s'])} r_slow={fmt(dr['rs'])} "
+            f"n_reg={dr['tr_n']} night_reg={fmt(dr['ns_r'])} r_reg={fmt(dr['rr'])} "
+            f"diff_night={fmt(dr['df'], 6, True)} ci={fmt(dr['ci'][0], 6, True)},{fmt(dr['ci'][1], 6, True)} "
+            f"p_wk_blk={fmt(dr['p_wk_blk'])} p_wk_eq={fmt(dr['p_wk_eq'])} p_within_wk={fmt(dr['p_within_wk'])} mixed_wks={dr['mixed_wks']} "
+            f"pst_q_slow={','.join(str(v) for v in dr['qs'])} pst_q_reg={','.join(str(v) for v in dr['qr'])}"
         )
 
     # Module C4
     rng_c4 = random.Random(260203)
-    for sn, tl in (
+    c4_sc = (
         ("all_2326", tr23),
         ("H2_2023_2024", [x for x in tr23 if x[7] == 2]),
         ("H3", [x for x in tr23 if x[7] == 3]),
         ("H3_anom", [x for x in tr23 if is_anom_dt(x[1])]),
         ("H3_other", [x for x in tr23 if x[7] == 3 and not is_anom_dt(x[1])]),
-    ):
+    )
+    for sn, tl in c4_sc:
         for bn, bfn in pbands:
             sub = [x for x in tl if bfn(x[4])]
             ld = [x for x in sub if x[5] >= 16]
@@ -1488,23 +1796,27 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     cl_an = [s for s in cl_lg if in_band(s[6])]
     out.append(f"C4_IPI_CLEAN_SLOW n={len(sl_cln)} loud={len(cl_ld)} spaced={len(cl_sp)} large={len(cl_lg)} anom_85_90={len(cl_an)} large_of_loud={fmt(len(cl_lg) / len(cl_ld))} med_large={fmt(med([s[6] for s in cl_lg]), 4)}")
 
+    cl_ids = {s[0] for s in sl_cln}
+    tr23_cl = [x for x in tr23 if (x[0] not in sl_idx_set) or (x[0] in cl_ids)]
     c4_dc = {}
-    for cn, bname in (("slow_vs_fast", "fast"), ("slow_vs_reg_slow", "reg_slow")):
-        pfn = dict(pbands)[bname]
-        bw = collections.defaultdict(list)
-        for x in tr23:
-            if x[5] < 16:
-                continue
-            il = 1.0 if (x[6] is not None and x[6] >= 7.0) else 0.0
-            if x[4] >= 1.1:
-                bw[x[9]].append((1, il))
-            elif pfn(x[4]):
-                bw[x[9]].append((0, il))
-        sr = avg([v for rs in bw.values() for k, v in rs if k == 1])
-        br = avg([v for rs in bw.values() for k, v in rs if k == 0])
-        ci = blk_boot_fn(bw, lambda rs: avg([v for k, v in rs if k == 1]) - avg([v for k, v in rs if k == 0]) if any(k == 1 for k, _ in rs) and any(k == 0 for k, _ in rs) else math.nan, rng_c4)
-        c4_dc[cn] = (sr - br, ci)
-        out.append(f"C4_LARGE_CONTRAST name={cn} slow_rate={fmt(sr)} other_rate={fmt(br)} diff={fmt(sr - br, 6, True)} ci={fmt(ci[0], 6, True)},{fmt(ci[1], 6, True)}")
+    for sn, tl in c4_sc + (("clean_1888", tr23_cl),):
+        for cn, bname in (("slow_vs_fast", "fast"), ("slow_vs_reg_slow", "reg_slow")):
+            pfn = dict(pbands)[bname]
+            bw = collections.defaultdict(list)
+            for x in tl:
+                if x[5] < 16:
+                    continue
+                il = 1.0 if (x[6] is not None and x[6] >= 7.0) else 0.0
+                if x[4] >= 1.1:
+                    bw[x[9]].append((1, il))
+                elif pfn(x[4]):
+                    bw[x[9]].append((0, il))
+            sr = avg([v for rs in bw.values() for k, v in rs if k == 1])
+            br = avg([v for rs in bw.values() for k, v in rs if k == 0])
+            ci = blk_boot_fn(bw, lambda rs: avg([v for k, v in rs if k == 1]) - avg([v for k, v in rs if k == 0]) if any(k == 1 for k, _ in rs) and any(k == 0 for k, _ in rs) else math.nan, rng_c4)
+            if sn == "all_2326":
+                c4_dc[cn] = (sr - br, ci)
+            out.append(f"C4_LARGE_CONTRAST scope={sn} name={cn} slow_rate={fmt(sr)} other_rate={fmt(br)} diff={fmt(sr - br, 6, True)} ci={fmt(ci[0], 6, True)},{fmt(ci[1], 6, True)}")
 
     for gn, srs in (
         ("all_2326", sl_join), ("clean_1888", sl_cln),
@@ -1572,10 +1884,10 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     for mn, mv in (("all_2326", sr_all), ("no_h3_anom", sr_na), ("H2_2023_2024", sr_h2), ("H3", sr_h3)):
         out.append(f"C4_SAMEDAY_SR_IPI scope={mn} days={mv[0]} obs={fmt(mv[1])} null_mean={fmt(mv[2])} excess={fmt(mv[3], 6, True)} p_upper={fmt(mv[4])}")
 
-    # Module C5 (using independent DayTimelineIndex binary-search engine)
+    # Module C5 (using independent DayTimelineIndex binary-search engine + period-clipped Null 1b)
     rng_c5 = random.Random(260204)
     cnt_set = {dn23(x[0]) for x in counted23}
-    cmp_set = {dn23(x[0]) for x in counted23 if x[7] <= 24}
+    cmp_set = {dn23(x[0]) for x in counted23 if x[8] <= 24}
     h_map = {dn23(x[0]): x[1] for x in counted23}
     dt_map = {dn23(x[0]): x[0] for x in counted23}
 
@@ -1589,9 +1901,9 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         f"slow_trains_on_mixed={len(sl_join) - n_s_only} slow_trains_on_slow_only={n_s_only} share_on_mixed={fmt((len(sl_join) - n_s_only) / len(sl_join))}"
     )
 
-    def run_c5(lbl, srows, tl_idx: DayTimelineIndex, allowed: set[int], W: float, cross: bool = True, nulls: bool = True):
+    def run_c5(prefix: str, lbl: str, srows, tl_idx: DayTimelineIndex, allowed: set[int], W: float, rng_u: random.Random, cross: bool = True, nulls: bool = True):
         recs = []
-        tot_ov = 0; c_only = 0
+        tot_ov = 0; c_pairs = 0; c_trains = 0; c_only = 0
         for s in srows:
             dn = dn23(s[1])
             ts, te = dn * 86400.0 + s[2], dn * 86400.0 + s[3]
@@ -1599,6 +1911,11 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             tot_ov += ov
             hp, hn = dp <= W, dnxt <= W
             aa = hp or hn
+            if cross:
+                cp_i = tl_idx.count_cross_pairs(ts, te, dn, allowed, h_map, W)
+                c_pairs += cp_i
+                if cp_i > 0:
+                    c_trains += 1
             dp0, dn0, _, _, _ = tl_idx.nearest_gaps(ts, te, dn, allowed, h_map, cross=False)
             if aa and not (dp0 <= W or dn0 <= W):
                 c_only += 1
@@ -1613,10 +1930,22 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         hnr = sum(1 for r in recs if r[9]) / ns
         hpr = sum(1 for r in recs if r[8]) / ns
         atw = hnr - hpr
-        bd = collections.defaultdict(list)
+
+        bd_any = collections.defaultdict(list)
+        bd_hn = collections.defaultdict(list)
+        bd_hp = collections.defaultdict(list)
+        bd_as = collections.defaultdict(list)
         for r in recs:
-            bd[r[0][1]].append(int(r[9]) - int(r[8]))
-        adw = avg([avg(v) for v in bd.values()])
+            d = r[0][1]
+            bd_any[d].append(1.0 if r[10] else 0.0)
+            bd_hn[d].append(1.0 if r[9] else 0.0)
+            bd_hp[d].append(1.0 if r[8] else 0.0)
+            bd_as[d].append(float(int(r[9]) - int(r[8])))
+        adw_any = avg([avg(v) for v in bd_any.values()])
+        adw_hn = avg([avg(v) for v in bd_hn.values()])
+        adw_hp = avg([avg(v) for v in bd_hp.values()])
+        adw = avg([avg(v) for v in bd_as.values()])
+
         snx = sum(1 for r in recs if r[10] and r[5] < r[4])
         spr = sum(1 for r in recs if r[10] and r[4] < r[5])
         nsh = snx / (snx + spr) if (snx + spr) else math.nan
@@ -1630,27 +1959,30 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
             wa[w][0] += 1.0 if r[10] else 0.0; wa[w][1] += 1.0
             df = float(int(r[9]) - int(r[8]))
             was[w][0] += df; was[w][1] += 1.0; wsum[w] += df
-        for d, vs in bd.items():
+        for d, vs in bd_as.items():
             w = wk_id(d)
             wda[w][0] += avg(vs); wda[w][1] += 1.0
-        ca = blk_boot_ratio({k: (v[0], v[1]) for k, v in wa.items()}, rng_c5)
-        cas = blk_boot_ratio({k: (v[0], v[1]) for k, v in was.items()}, rng_c5)
-        cad = blk_boot_ratio({k: (v[0], v[1]) for k, v in wda.items()}, rng_c5)
+        ca = blk_boot_ratio({k: (v[0], v[1]) for k, v in wa.items()}, rng_u)
+        cas = blk_boot_ratio({k: (v[0], v[1]) for k, v in was.items()}, rng_u)
+        cad = blk_boot_ratio({k: (v[0], v[1]) for k, v in wda.items()}, rng_u)
 
         wv = [wsum[w] for w in sorted(wsum)]
         so = math.fsum(wv)
-        ex_sf = sum(1 for _ in range(2000) if abs(math.fsum(v if rng_c5.randrange(2) else -v for v in wv)) >= abs(so) - 1e-12)
+        ex_sf = sum(1 for _ in range(2000) if abs(math.fsum(v if rng_u.randrange(2) else -v for v in wv)) >= abs(so) - 1e-12)
         p_sf = (ex_sf + 1) / 2001
+        p_sf_ex = rademacher_exact_p([int(round(v)) for v in wv])
 
         wdv = [wda[w][0] for w in sorted(wda)]
         sdo = math.fsum(wdv)
-        ex_sfd = sum(1 for _ in range(2000) if abs(math.fsum(v if rng_c5.randrange(2) else -v for v in wdv)) >= abs(sdo) - 1e-12)
+        ex_sfd = sum(1 for _ in range(2000) if abs(math.fsum(v if rng_u.randrange(2) else -v for v in wdv)) >= abs(sdo) - 1e-12)
         p_sfd = (ex_sfd + 1) / 2001
 
         out.append(
-            f"C5_ADJ label={lbl} W={int(W)} n={ns} overlaps={tot_ov} cross_only={c_only} br={br} fo={fo} po={po} iso={iso} "
-            f"any={fmt(ar)} ci_any={fmt(ca[0])},{fmt(ca[1])} has_next={fmt(hnr)} has_prev={fmt(hpr)} nearest_next_sh={fmt(nsh)} "
-            f"asym_tw={fmt(atw, 6, True)} ci_asym={fmt(cas[0], 6, True)},{fmt(cas[1], 6, True)} p_sf={fmt(p_sf)} "
+            f"{prefix}_ADJ label={lbl} W={int(W)} n={ns} overlaps={tot_ov} "
+            f"cross_pairs={c_pairs} cross_trains={c_trains} cross_only={c_only} br={br} fo={fo} po={po} iso={iso} "
+            f"any={fmt(ar)} ci_any={fmt(ca[0])},{fmt(ca[1])} has_next={fmt(hnr)} has_prev={fmt(hpr)} "
+            f"any_dw={fmt(adw_any)} has_next_dw={fmt(adw_hn)} has_prev_dw={fmt(adw_hp)} nearest_next_sh={fmt(nsh)} "
+            f"asym_tw={fmt(atw, 6, True)} ci_asym={fmt(cas[0], 6, True)},{fmt(cas[1], 6, True)} p_sf={fmt(p_sf)} p_sf_exact={fmt_pe(p_sf_ex)} "
             f"asym_dw={fmt(adw, 6, True)} ci_asym_dw={fmt(cad[0], 6, True)},{fmt(cad[1], 6, True)} p_sf_dw={fmt(p_sfd)}"
         )
         res = {"recs": recs, "atw": atw, "cas": cas, "p_sf": p_sf}
@@ -1674,33 +2006,34 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
                 w = r[0][9]
                 wex[w][0] += (ov_f - nv_f); wex[w][1] += 1.0
         exs = avg(om) - avg(nm)
-        cex = blk_boot_ratio({k: (v[0], v[1]) for k, v in wex.items()}, rng_c5)
+        cex = blk_boot_ratio({k: (v[0], v[1]) for k, v in wex.items()}, rng_u)
 
-        wk_d = collections.defaultdict(dict)
-        wk_h = {}
-        wk_wv = collections.defaultdict(list)
+        # Period-clipped (hydrophone, winter, iso_week) blocks so boundary-week slow trains keep true season
+        blk_d = collections.defaultdict(dict)
+        wk_ss = collections.defaultdict(set)
         for dn in sorted(allowed):
-            ds = dt_map[dn]; w = wk_id(ds)
-            wk_d[w][datetime.date.fromisoformat(ds).weekday()] = dn
-            wk_h[w] = h_map[dn]
-            wk_wv[w].append(1 if is_win(ds) else 0)
-        st_w = collections.defaultdict(list)
-        for w in sorted(wk_d):
-            st_w[(wk_h[w], sum(wk_wv[w]) > len(wk_wv[w]) / 2.0)].append(w)
-        meta_s = [(wk_id(r[0][1]), datetime.date.fromisoformat(r[0][1]).weekday(), r[0][2], r[0][3], 1.0 if r[10] else 0.0) for r in recs]
+            ds = dt_map[dn]; h_d = h_map[dn]; w_f = is_win(ds); wk = wk_id(ds)
+            blk_d[(h_d, w_f, wk)][datetime.date.fromisoformat(ds).weekday()] = dn
+            wk_ss[(h_d, wk)].add(w_f)
+        split_sw = sum(1 for ss in wk_ss.values() if len(ss) > 1)
+        st_b = collections.defaultdict(list)
+        for blk in sorted(blk_d):
+            st_b[(blk[0], blk[1])].append(blk)
+
+        meta_s = [((h_map[r[1]], is_win(r[0][1]), wk_id(r[0][1])), datetime.date.fromisoformat(r[0][1]).weekday(), r[0][2], r[0][3], 1.0 if r[10] else 0.0) for r in recs]
         ewp = 0; wpm = []
         for _ in range(1000):
-            wm = {}
-            for wks in st_w.values():
-                sh = list(wks); rng_c5.shuffle(sh)
-                for a, b in zip(wks, sh):
-                    wm[a] = b
+            bm_p = {}
+            for blks in st_b.values():
+                sh = list(blks); rng_u.shuffle(sh)
+                for a, b in zip(blks, sh):
+                    bm_p[a] = b
             ph = oh = 0.0; mc = 0
-            for wk, wd, sb, se, oa in meta_s:
-                dw = wm.get(wk)
-                if dw is None:
+            for blk, wd, sb, se, oa in meta_s:
+                db = bm_p.get(blk)
+                if db is None:
                     continue
-                dt = wk_d[dw].get(wd)
+                dt = blk_d[db].get(wd)
                 if dt is None:
                     continue
                 dpp, dnp, _, _, _ = tl_idx.nearest_gaps(dt * 86400.0 + sb, dt * 86400.0 + se, dt, allowed, h_map, cross=cross)
@@ -1736,24 +2069,24 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         oc = ev_c({d: 0.0 for d in mdd})
         cvs = []; ec = 0
         for _ in range(1000):
-            sm_u = {d: rng_c5.random() * 86400.0 for d in mdd}
+            sm_u = {d: rng_u.random() * 86400.0 for d in mdd}
             v = ev_c(sm_u); cvs.append(v)
             if v >= oc - 1e-12:
                 ec += 1
         pc = (ec + 1) / 1001
         cm = avg(cvs)
         out.append(
-            f"C5_NULLS label={lbl} W={int(W)} matched_n={len(om)} obs_matched={fmt(avg(om))} shift_mean={fmt(avg(nm))} "
+            f"{prefix}_NULLS label={lbl} W={int(W)} matched_n={len(om)} obs_matched={fmt(avg(om))} shift_mean={fmt(avg(nm))} "
             f"ex_shift={fmt(exs, 6, True)} ci_shift={fmt(cex[0], 6, True)},{fmt(cex[1], 6, True)} "
-            f"wk_perm_mean={fmt(avg(wpm))} p_wk_perm={fmt(pwp)} mixed_n={nmd} obs_circ={fmt(oc)} "
+            f"split_season_wks={split_sw} wk_perm_mean={fmt(avg(wpm))} p_wk_perm={fmt(pwp)} mixed_n={nmd} obs_circ={fmt(oc)} "
             f"circ_mean={fmt(cm)} ex_circ={fmt(oc - cm, 6, True)} p_circ={fmt(pc)}"
         )
         res.update({"exs": exs, "cex": cex, "pwp": pwp, "exc": oc - cm, "pc": pc})
         return res
 
-    c5_18 = run_c5("all_1898", sl_join, idx_all, cnt_set, 1800.0)
-    run_c5("all_1898", sl_join, idx_all, cnt_set, 600.0)
-    run_c5("all_1898", sl_join, idx_all, cnt_set, 3600.0)
+    c5_18 = run_c5("C5", "all_1898", sl_join, idx_all, cnt_set, 1800.0, rng_c5)
+    run_c5("C5", "all_1898", sl_join, idx_all, cnt_set, 600.0, rng_c5)
+    run_c5("C5", "all_1898", sl_join, idx_all, cnt_set, 3600.0, rng_c5)
 
     sl_24 = [s for s in sl_join if s[18] <= 24]
     ncap = sum(
@@ -1762,68 +2095,90 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
         or (86400.0 - s[3] <= 1800.0 and (dn23(s[1]) + 1) in cnt_set and (dn23(s[1]) + 1) not in cmp_set)
     )
     out.append(f"C5_COMPLETE_BOUNDARY le24_slow={len(sl_24)} near_capped_neighbor_day={ncap}")
-    c5_24 = run_c5("complete_le24", sl_24, idx_all, cmp_set, 1800.0)
-    run_c5("clean_1888", sl_cln, idx_all, cnt_set, 1800.0)
-    run_c5("reg_lt08", sl_join, idx_fm, cnt_set, 1800.0)
-    run_c5("no_cross_midnight", sl_join, idx_all, cnt_set, 1800.0, cross=False, nulls=False)
-    run_c5("H2_2023_2024", [s for s in sl_join if s[7] == 2], idx_all, cnt_set, 1800.0)
-    run_c5("H3", [s for s in sl_join if s[7] == 3], idx_all, cnt_set, 1800.0)
-    run_c5("summer", [s for s in sl_join if not s[8]], idx_all, cnt_set, 1800.0)
-    run_c5("winter", [s for s in sl_join if s[8]], idx_all, cnt_set, 1800.0)
+    c5_24 = run_c5("C5", "complete_le24", sl_24, idx_all, cmp_set, 1800.0, rng_c5)
+    run_c5("C5", "clean_1888", sl_cln, idx_all, cnt_set, 1800.0, rng_c5)
+    run_c5("C5", "reg_lt08", sl_join, idx_fm, cnt_set, 1800.0, rng_c5)
+    run_c5("C5", "no_cross_midnight", sl_join, idx_all, cnt_set, 1800.0, rng_c5, cross=False, nulls=True)
+    run_c5("C5", "H2_2023_2024", [s for s in sl_join if s[7] == 2], idx_all, cnt_set, 1800.0, rng_c5)
+    run_c5("C5", "H3", [s for s in sl_join if s[7] == 3], idx_all, cnt_set, 1800.0, rng_c5)
+    run_c5("C5", "summer", [s for s in sl_join if not s[8]], idx_all, cnt_set, 1800.0, rng_c5)
+    run_c5("C5", "winter", [s for s in sl_join if s[8]], idx_all, cnt_set, 1800.0, rng_c5)
 
-    # Module C6
-    rng_c6 = random.Random(260205)
-    pp_l = [r[6] for r in c5_18["recs"] if r[8] and r[6] is not None]
-    np_l = [r[7] for r in c5_18["recs"] if r[9] and r[7] is not None]
-    adjp, nadjp = [], []
-    for r in c5_18["recs"]:
-        s = r[0]
-        if s[6] is None or s[6] < 7.0:
-            continue
-        dn, ts, te = r[1], r[2], r[3]
-        for rt in idx_all.raw.get(dn, ()):
-            if rt[4] is None or rt[4] < 7.0:
+    # Module C6 (including cross-midnight adjacent large-IPI pairs; nonadj strictly same-day)
+    def run_c6(recs_in, rng_u: random.Random, cross_adj: bool = True) -> dict:
+        pp_l = [r[6] for r in recs_in if r[8] and r[6] is not None]
+        np_l = [r[7] for r in recs_in if r[9] and r[7] is not None]
+        adjp, nadjp = [], []
+        for r in recs_in:
+            s = r[0]
+            if s[6] is None or s[6] < 7.0:
                 continue
-            g = (ts - rt[2]) if rt[2] <= ts else ((rt[1] - te) if rt[1] >= te else 0.0)
-            (adjp if g <= 1800.0 else nadjp).append((s[9], s[1], s[6], rt[4]))
+            dn, ts, te = r[1], r[2], r[3]
+            sh = h_map[dn]
+            cds = [dn]
+            if cross_adj:
+                if (dn - 1) in cnt_set and h_map.get(dn - 1) == sh:
+                    cds.append(dn - 1)
+                if (dn + 1) in cnt_set and h_map.get(dn + 1) == sh:
+                    cds.append(dn + 1)
+            for cd in cds:
+                for rt in idx_all.raw.get(cd, ()):
+                    if rt[4] is None or rt[4] < 7.0:
+                        continue
+                    g = (ts - rt[2]) if rt[2] <= ts else ((rt[1] - te) if rt[1] >= te else 0.0)
+                    if g <= 1800.0:
+                        adjp.append((s[9], s[1], s[6], rt[4], cd != dn))
+                    elif cd == dn:
+                        nadjp.append((s[9], s[1], s[6], rt[4], False))
 
-    def pl_boot(pl):
-        obs = sum(1 for _, _, a, b in pl if abs(a - b) < 0.15) / len(pl)
-        bm = collections.defaultdict(lambda: [0.0, 0.0])
-        for w, _, a, b in pl:
-            bm[w][0] += 1.0 if abs(a - b) < 0.15 else 0.0; bm[w][1] += 1.0
-        ci = blk_boot_ratio({k: (v[0], v[1]) for k, v in bm.items()}, rng_c6)
-        return obs, ci, len({d for _, d, _, _ in pl})
+        def pl_boot(pl):
+            obs = sum(1 for _, _, a, b, _ in pl if abs(a - b) < 0.15) / len(pl)
+            bm = collections.defaultdict(lambda: [0.0, 0.0])
+            for w, _, a, b, _ in pl:
+                bm[w][0] += 1.0 if abs(a - b) < 0.15 else 0.0; bm[w][1] += 1.0
+            ci = blk_boot_ratio({k: (v[0], v[1]) for k, v in bm.items()}, rng_u)
+            return obs, ci, len({d for _, d, _, _, _ in pl})
 
-    aa_v, aa_ci, aa_d = pl_boot(adjp)
-    na_v, na_ci, na_d = pl_boot(nadjp)
-    wb = collections.defaultdict(list)
-    for w, _, a, b in adjp:
-        wb[w].append((1, 1.0 if abs(a - b) < 0.15 else 0.0))
-    for w, _, a, b in nadjp:
-        wb[w].append((0, 1.0 if abs(a - b) < 0.15 else 0.0))
-    dci = blk_boot_fn(wb, lambda rs: avg([v for k, v in rs if k == 1]) - avg([v for k, v in rs if k == 0]) if any(k == 1 for k, _ in rs) and any(k == 0 for k, _ in rs) else math.nan, rng_c6)
-    ast_g = collections.defaultdict(list)
-    for _, d, a, b in adjp:
-        ast_g[(hyd_id(d), is_win(d))].append((a, b))
-    nc6 = []; exc6 = 0
-    for _ in range(2000):
-        h = t = 0
-        for ps in ast_g.values():
-            bs = [b for _, b in ps]; rng_c6.shuffle(bs)
-            for (a, _), b2 in zip(ps, bs):
-                if abs(a - b2) < 0.15:
-                    h += 1
-                t += 1
-        v = h / t; nc6.append(v)
-        if v >= aa_v - 1e-12:
-            exc6 += 1
+        aa_v, aa_ci, aa_d = pl_boot(adjp)
+        na_v, na_ci, na_d = pl_boot(nadjp)
+        wb = collections.defaultdict(list)
+        for w, _, a, b, _ in adjp:
+            wb[w].append((1, 1.0 if abs(a - b) < 0.15 else 0.0))
+        for w, _, a, b, _ in nadjp:
+            wb[w].append((0, 1.0 if abs(a - b) < 0.15 else 0.0))
+        dci = blk_boot_fn(wb, lambda rs: avg([v for k, v in rs if k == 1]) - avg([v for k, v in rs if k == 0]) if any(k == 1 for k, _ in rs) and any(k == 0 for k, _ in rs) else math.nan, rng_u)
+        ast_g = collections.defaultdict(list)
+        for _, d, a, b, _ in adjp:
+            ast_g[(hyd_id(d), is_win(d))].append((a, b))
+        nc6 = []; exc6 = 0
+        for _ in range(2000):
+            h = t = 0
+            for ps in ast_g.values():
+                bs = [b for _, b in ps]; rng_u.shuffle(bs)
+                for (a, _), b2 in zip(ps, bs):
+                    if abs(a - b2) < 0.15:
+                        h += 1
+                    t += 1
+            v = h / t; nc6.append(v)
+            if v >= aa_v - 1e-12:
+                exc6 += 1
+        return {
+            "pn": len(pp_l), "pmed": med(pp_l), "nn": len(np_l), "nmed": med(np_l),
+            "an": len(adjp), "ah": sum(1 for _, _, a, b, _ in adjp if abs(a - b) < 0.15),
+            "ac": sum(1 for x in adjp if x[4]), "ad": aa_d, "aa": aa_v, "aci": aa_ci,
+            "non_n": len(nadjp), "non_d": na_d, "na": na_v, "nci": na_ci,
+            "df": aa_v - na_v, "dci": dci, "nm": avg(nc6), "pu": (exc6 + 1) / 2001,
+        }
+
+    rng_c6 = random.Random(260205)
+    c6m = run_c6(c5_18["recs"], rng_c6, cross_adj=True)
     out.append(
-        f"C6_TRANSITION prev_n={len(pp_l)} prev_med_pace={fmt(med(pp_l), 4)} next_n={len(np_l)} next_med_pace={fmt(med(np_l), 4)} "
-        f"adj_lg_pairs={len(adjp)} adj_days={aa_d} adj_alike={fmt(aa_v)} ci_adj={fmt(aa_ci[0])},{fmt(aa_ci[1])} "
-        f"nonadj_lg_pairs={len(nadjp)} nonadj_days={na_d} nonadj_alike={fmt(na_v)} ci_nonadj={fmt(na_ci[0])},{fmt(na_ci[1])} "
-        f"diff_adj_nonadj={fmt(aa_v - na_v, 6, True)} ci_diff={fmt(dci[0], 6, True)},{fmt(dci[1], 6, True)} "
-        f"adj_null_mean={fmt(avg(nc6))} p_adj_upper={fmt((exc6 + 1) / 2001)}"
+        f"C6_TRANSITION prev_n={c6m['pn']} prev_med_pace={fmt(c6m['pmed'], 4)} next_n={c6m['nn']} next_med_pace={fmt(c6m['nmed'], 4)} "
+        f"adj_lg_pairs={c6m['an']} adj_hits={c6m['ah']} adj_cross_midnight={c6m['ac']} adj_days={c6m['ad']} "
+        f"adj_alike={fmt(c6m['aa'])} ci_adj={fmt(c6m['aci'][0])},{fmt(c6m['aci'][1])} "
+        f"nonadj_lg_pairs={c6m['non_n']} nonadj_days={c6m['non_d']} nonadj_alike={fmt(c6m['na'])} ci_nonadj={fmt(c6m['nci'][0])},{fmt(c6m['nci'][1])} "
+        f"diff_adj_nonadj={fmt(c6m['df'], 6, True)} ci_diff={fmt(c6m['dci'][0], 6, True)},{fmt(c6m['dci'][1], 6, True)} "
+        f"adj_null_mean={fmt(c6m['nm'])} p_adj_upper={fmt(c6m['pu'])}"
     )
 
     # Independent verdict evaluation
@@ -1832,32 +2187,92 @@ def recompute_all_lines(root: pathlib.Path) -> list[str]:
     co23 = b1_c["H3_other_vs_H2_2023_2024"]
     cpre = b1_c["H3_pre_vs_H2_2023_2024"]
     cpost = b1_c["H3_post_vs_H2_2023_2024"]
-
-    d1_loc = ca[0] >= 0.15 and ca[3] > 0.0 and ca[1][0] > 0.0 and ca[2] < 0.05
-    d1_per = (not d1_loc) and pinfo["H3_other"]["sh_tw"] >= 0.40 and co2[0] >= 0.15 and co2[1][0] > 0.0
-    d1 = "LOCALIZED" if d1_loc else ("PERSISTENT_H3" if d1_per else "NEITHER")
-    d2 = "PASS" if (q3_ar <= 0.05 and p3_e <= 5) else "FAIL"
-    d3_ns = (abs(co23[4]) < 0.30 or (co23[5][0] <= 0.0 <= co23[5][1])) and pinfo["H3_anom"]["sh_tw"] < 0.90
-    d3_gl = co23[4] >= 0.30 and co23[5][0] > 0.0 and cpre[4] >= 0.30 and cpost[4] >= 0.30
-    d3 = "NO_GLOBAL_SHIFT" if d3_ns else ("GLOBAL_SHIFT" if d3_gl else "PARTIAL_OR_UNRESOLVED")
     h3c, h3ac = b3_cov["H3"], b3_cov["H3_anom"]
-    d4 = "CLEAN" if ((math.isnan(h3c[0]) or abs(h3c[0]) < 0.30 or (h3c[1][0] <= 0.0 <= h3c[1][1])) and (not math.isnan(h3ac[2])) and abs(h3ac[2] - h3ac[3]) <= 0.05) else "CONFOUNDED"
-    vb = "BIOLOGICAL_CONCENTRATION_CONSISTENT" if (d1 == "LOCALIZED" and d2 == "PASS" and d3 == "NO_GLOBAL_SHIFT" and d4 == "CLEAN") else ("HARDWARE_OR_PERSISTENT_SHIFT_CONSISTENT" if (d1 == "PERSISTENT_H3" or d2 == "FAIL" or d3 == "GLOBAL_SHIFT") else "MIXED_OR_INCONCLUSIVE")
-
+    vb, (d1, d2, d3, d4) = eval_verdict_b(
+        ca[0], ca[1], ca[2], ca[3],
+        pinfo["H3_other"]["sh_tw"], pinfo["H3_anom"]["sh_tw"], co2[0], co2[1],
+        q3_ar, p3_e,
+        co23[4], co23[5], cpre[4], cpost[4],
+        h3c[0], h3c[1], h3ac[2], h3ac[3],
+    )
     rh, rhci, rt, rtci = c2_corr["all_1898"]
-    cv1 = "GENUINE_SLOW_TRAINS" if ((n_missed / len(sl_join)) < 0.02 and all(a <= 0.05 and b <= 0.05 for a, b in c2_bm) and not ((rh > 0.25 and rhci[0] > 0.0) or (rt > 0.25 and rtci[0] > 0.0))) else "PARTIALLY_CONTAMINATED"
     sa_, s2_, s3_ = c3_sres["all_2326"], c3_sres["H2_2023_2024"], c3_sres["H3"]
-    cv2a = "SUMMER_ENRICHED" if (sa_[0] > 0 and sa_[1][0] > 0 and sa_[2] < 0.05 and s2_[0] > 0 and s3_[0] > 0) else ("WINTER_ENRICHED" if (sa_[0] < 0 and sa_[1][1] < 0 and sa_[2] < 0.05 and s2_[0] < 0 and s3_[0] < 0) else "NO_CLEAR_SEASONALITY")
-    da_, dci_, dp_ = c3_diel["all_2326"]
-    cv2b = "DIEL_DIFFERS" if (abs(da_) >= 0.05 and (dci_[0] > 0 or dci_[1] < 0) and dp_ < 0.05) else "NO_CLEAR_DIEL_DIFFERENCE"
+    da_ = c3_diel["all_2326"]
     sfd, sfci = c4_dc["slow_vs_fast"]
-    cv3 = "LARGE_MALE_ASSOCIATED" if (sfd > 0 and sfci[0] > 0 and sr_all[3] >= 0.10 and sr_all[4] < 0.05) else "DISTINCT_OR_UNRESOLVED"
-    cv4a = "CO_OCCURS_WITH_HUNTING" if (c5_18["cex"][0] > 0 and c5_18["pwp"] < 0.05 and c5_18["pc"] < 0.05 and c5_24["exs"] > 0 and c5_24["exc"] > 0) else ("VISIT_LEVEL_ONLY" if (c5_18["cex"][0] > 0 and c5_18["pwp"] < 0.05) else "ISOLATED_OR_NULL")
-    cv4b = "PRECEDES_REGULAR" if (c5_18["atw"] > 0 and c5_18["cas"][0] > 0 and c5_18["p_sf"] < 0.05 and c5_24["atw"] > 0) else ("FOLLOWS_REGULAR" if (c5_18["atw"] < 0 and c5_18["cas"][1] < 0 and c5_18["p_sf"] < 0.05 and c5_24["atw"] < 0) else "SYMMETRIC_NO_DIRECTIONAL_ORDER")
-
+    cv1, cv2a, cv2b, cv3, cv4a, cv4b = eval_verdicts_c(
+        n_missed / len(sl_join), c2_bm, rh, rhci, rt, rtci,
+        sa_[0], sa_[1], sa_[2], s2_[0], s3_[0],
+        da_["df"], da_["ci"], da_["p_wk_blk"],
+        sfd, sfci, sr_all[3], sr_all[4],
+        c5_18["exs"], c5_18["cex"], c5_18["pwp"], c5_18["exc"], c5_18["pc"], c5_24["exs"], c5_24["exc"],
+        c5_18["atw"], c5_18["cas"], c5_18["p_sf"], c5_24["atw"],
+    )
     out.append(f"V_TRACK1_GATES D1={d1} D2={d2} D3={d3} D4={d4}")
     out.append(f"V_TRACK1_VERDICT={vb}")
     out.append(f"V_TRACK2_VERDICTS C_V1={cv1} C_V2a={cv2a} C_V2b={cv2b} C_V3={cv3} C_V4a={cv4a} C_V4b={cv4b}")
+
+    # Post-hoc sensitivity checks (seed 260999)
+    rng_ph = random.Random(260999)
+    for ws in (1795.0, 1799.0, 1800.0, 1801.0, 1805.0):
+        an_c = hn_c = hp_c = 0
+        for r in c5_18["recs"]:
+            hp = r[4] <= ws; hn = r[5] <= ws
+            if hp or hn:
+                an_c += 1
+            if hn:
+                hn_c += 1
+            if hp:
+                hp_c += 1
+        out.append(f"PH_CLOCK_W W={int(ws)} n={len(sl_join)} any_n={an_c} has_next_n={hn_c} has_prev_n={hp_c} asym_tw={fmt((hn_c - hp_c) / len(sl_join), 6, True)}")
+
+    for lbl, ssub, aset in (
+        ("H3_complete_le24", [s for s in sl_24 if s[7] == 3], cmp_set),
+        ("H2_complete_le24", [s for s in sl_24 if s[7] == 2], cmp_set),
+        ("H3_no_anom", [s for s in sl_join if s[7] == 3 and not is_anom_dt(s[1])], cnt_set),
+        ("H3_anom", [s for s in sl_join if is_anom_dt(s[1])], cnt_set),
+    ):
+        run_c5("PH_C5", lbl, ssub, idx_all, aset, 1800.0, rng_ph, cross=True, nulls=False)
+
+    c6sd = run_c6(c5_18["recs"], rng_ph, cross_adj=False)
+    out.append(
+        f"PH_C6_SAMEDAY adj_lg_pairs={c6sd['an']} adj_hits={c6sd['ah']} adj_days={c6sd['ad']} "
+        f"adj_alike={fmt(c6sd['aa'])} ci_adj={fmt(c6sd['aci'][0])},{fmt(c6sd['aci'][1])} "
+        f"diff_adj_nonadj={fmt(c6sd['df'], 6, True)} ci_diff={fmt(c6sd['dci'][0], 6, True)},{fmt(c6sd['dci'][1], 6, True)} "
+        f"adj_null_mean={fmt(c6sd['nm'])} p_adj_upper={fmt(c6sd['pu'])}"
+    )
+
+    s_cl = [x for x in tr23_cl if not x[8]]
+    w_cl = [x for x in tr23_cl if x[8]]
+    ss_c = sum(1 for x in s_cl if x[0] in cl_ids) / len(s_cl)
+    ws_c = sum(1 for x in w_cl if x[0] in cl_ids) / len(w_cl)
+    d_cl = ss_c - ws_c
+    sb_c = collections.defaultdict(lambda: [0.0, 0.0])
+    wb_c = collections.defaultdict(lambda: [0.0, 0.0])
+    for x in s_cl:
+        sb_c[x[9]][0] += 1.0 if x[0] in cl_ids else 0.0; sb_c[x[9]][1] += 1.0
+    for x in w_cl:
+        wb_c[x[9]][0] += 1.0 if x[0] in cl_ids else 0.0; wb_c[x[9]][1] += 1.0
+    sbm = {k: (v[0], v[1]) for k, v in sb_c.items()}
+    wbm = {k: (v[0], v[1]) for k, v in wb_c.items()}
+    c_cl = two_blk_boot_ratio(sbm, wbm, rng_ph)
+    p_cl, _ = two_blk_perm_ratio(sbm, wbm, d_cl, rng_ph)
+    out.append(
+        f"PH_C3_SEASON_CLEAN sum_n={len(s_cl)} sum_slow={sum(1 for x in s_cl if x[0] in cl_ids)} sum_sh={fmt(ss_c)} "
+        f"win_n={len(w_cl)} win_slow={sum(1 for x in w_cl if x[0] in cl_ids)} win_sh={fmt(ws_c)} "
+        f"diff_tw={fmt(d_cl, 6, True)} ci_tw={fmt(c_cl[0], 6, True)},{fmt(c_cl[1], 6, True)} p_tw={fmt(p_cl)}"
+    )
+    dr_c = diel_eval(sl_cln, reg23, rng_ph)
+    out.append(
+        f"PH_C3_DIEL_CLEAN n_slow={dr_c['ts_n']} night_slow={fmt(dr_c['ns_s'])} n_reg={dr_c['tr_n']} night_reg={fmt(dr_c['ns_r'])} "
+        f"diff_night={fmt(dr_c['df'], 6, True)} ci={fmt(dr_c['ci'][0], 6, True)},{fmt(dr_c['ci'][1], 6, True)} "
+        f"p_wk_blk={fmt(dr_c['p_wk_blk'])} p_within_wk={fmt(dr_c['p_within_wk'])}"
+    )
+    c6cl = run_c6([r for r in c5_18["recs"] if not r[0][17]], rng_ph, cross_adj=True)
+    out.append(
+        f"PH_C6_CLEAN prev_n={c6cl['pn']} prev_med_pace={fmt(c6cl['pmed'], 4)} next_n={c6cl['nn']} next_med_pace={fmt(c6cl['nmed'], 4)} "
+        f"adj_lg_pairs={c6cl['an']} adj_hits={c6cl['ah']} adj_alike={fmt(c6cl['aa'])} ci_adj={fmt(c6cl['aci'][0])},{fmt(c6cl['aci'][1])} p_adj_upper={fmt(c6cl['pu'])}"
+    )
+
     return out
 
 
@@ -1877,46 +2292,52 @@ def verify_summary_lines(actual_text: str, expected_lines: list[str]) -> tuple[i
 
 
 # ---------------------------------------------------------------------------
-# Genuine independent synthetic self-test
+# Genuine independent synthetic self-test (6 suites, zero assert)
 # ---------------------------------------------------------------------------
 
 def run_self_test() -> int:
-    # 1. Verify zero imports from analyze.py (AST inspection + sys.modules)
-    assert "analyze" not in sys.modules
+    # 1. Verify zero imports from analyze.py (AST + sys.modules) and fail_unless RuntimeError
+    fail_unless("analyze" not in sys.modules, "analyze imported in sys.modules")
     tree = ast.parse(pathlib.Path(__file__).read_text(encoding="utf-8"))
     for node in ast.walk(tree):
         if isinstance(node, ast.Import):
             for al in node.names:
-                assert al.name != "analyze", "recount.py must not import analyze"
+                fail_unless(al.name != "analyze", "recount.py must not import analyze")
         elif isinstance(node, ast.ImportFrom):
-            assert node.module != "analyze", "recount.py must not import from analyze"
+            fail_unless(node.module != "analyze", "recount.py must not import from analyze")
+    got_re = False
+    try:
+        fail_unless(False, "synthetic gate test")
+    except RuntimeError:
+        got_re = True
+    fail_unless(got_re, "fail_unless did not raise RuntimeError")
 
-    # 2. Tampered SHA-256 rejection + summary mismatch detection
+    # 2. Tampered SHA-256 rejection (RuntimeError) + summary single-digit tamper detection
     with tempfile.TemporaryDirectory() as td:
         p = pathlib.Path(td)
         fp = p / "a.csv"
         fp.write_text("x\n1\n", encoding="utf-8")
         dg = file_digest(fp)
-        assert check_all_digests(p, (("a.csv", dg),)) == 1
+        fail_unless(check_all_digests(p, (("a.csv", dg),)) == 1, "digest pass failed")
         fp.write_text("x\n2\n", encoding="utf-8")
         threw = False
         try:
             check_all_digests(p, (("a.csv", dg),))
-        except SystemExit:
+        except RuntimeError:
             threw = True
-        assert threw, "check_all_digests failed to reject tampered file"
+        fail_unless(threw, "check_all_digests failed to reject tampered file")
 
     n_ok, errs_ok = verify_summary_lines("# hdr\n[S]\nK a=1 b=2\n", ["K a=1 b=2"])
-    assert n_ok == 1 and not errs_ok
+    fail_unless(n_ok == 1 and not errs_ok, "verify_summary_lines pass check failed")
     _, errs_bad = verify_summary_lines("# hdr\n[S]\nK a=1 b=3\n", ["K a=1 b=2"])
-    assert len(errs_bad) == 1, "verify_summary_lines failed to catch single-digit tamper"
+    fail_unless(len(errs_bad) == 1, "verify_summary_lines failed to catch single-digit tamper")
 
-    # 3. DayTimelineIndex binary-search vs naive O(N) brute-force parity on random multi-day events
+    # 3. DayTimelineIndex parity vs naive scan (gaps + cross_pairs) + exact Rademacher DP vs brute 2^K
     rng = random.Random(909)
     regs = []
     for d in range(6):
         if d == 3:
-            continue  # gap day
+            continue
         t = 100.0
         for _ in range(15):
             t += rng.uniform(500.0, 5000.0)
@@ -1930,13 +2351,16 @@ def run_self_test() -> int:
         sb = rng.uniform(0.0, 86300.0)
         ts, te = d * 86400.0 + sb, d * 86400.0 + sb + 50.0
         bp, bn, pp, pn, ov = tl.nearest_gaps(ts, te, d, allowed, hmap, cross=True)
-        # Naive scan
+        cp = tl.count_cross_pairs(ts, te, d, allowed, hmap, 1800.0)
         nbp = nbn = math.inf
         npp = npn = None
-        nov = 0
+        nov = ncp = 0
         for rd, rs, re_, rp, _ in regs:
             if rd not in {d - 1, d, d + 1} or rd not in allowed:
                 continue
+            g = (ts - re_) if re_ <= ts else ((rs - te) if rs >= te else 0.0)
+            if rd != d and g <= 1800.0:
+                ncp += 1
             if re_ <= ts:
                 if ts - re_ < nbp:
                     nbp = ts - re_; npp = rp
@@ -1945,9 +2369,20 @@ def run_self_test() -> int:
                     nbn = rs - te; npn = rp
             else:
                 nov += 1
-        assert bp == nbp and bn == nbn and pp == npp and pn == npn and ov == nov
+        fail_unless(bp == nbp and bn == nbn and pp == npp and pn == npn and ov == nov and cp == ncp, "DayTimelineIndex mismatch")
 
-    # 4. Brute-force stay MLE synthetic separation (same whale at 6-18h, new whale at 48-120h)
+    sample_w = [3, -1, 2, 4, -2, 1, 0, 5]
+    dp_p = rademacher_exact_p(sample_w)
+    nz = [x for x in sample_w if x != 0]
+    obs_s = abs(sum(nz))
+    brute_exc = 0
+    for mask in range(1 << len(nz)):
+        s_val = sum(nz[i] if ((mask >> i) & 1) else -nz[i] for i in range(len(nz)))
+        if abs(s_val) >= obs_s:
+            brute_exc += 1
+    fail_unless(abs(dp_p - brute_exc / (1 << len(nz))) < 1e-12, "rademacher_exact_p mismatch vs 2^K brute force")
+
+    # 4. Brute-force stay MLE synthetic separation
     syn = []
     d0 = datetime.date(2024, 1, 1)
     for k in range(16):
@@ -1958,15 +2393,26 @@ def run_self_test() -> int:
             dd = dt0 + datetime.timedelta(days=int(hr // 24))
             syn.append((dd.isoformat(), (hr % 24.0) * 3600.0, max(7.0, mv), 3))
     sr = stay_bruteforce(syn, random.Random(17), b_draws=100)
-    assert sr["ok"] and sr["p6"] >= 0.85 and sr["p48"] <= 0.15
+    fail_unless(sr["ok"] and sr["p6"] >= 0.85 and sr["p48"] <= 0.15, "stay_bruteforce recovery failed")
 
     # 5. Solar elevation & circular wrap gap checks
-    assert sun_alt_deg("2025-07-01", 20.0 * 3600.0) > 65.0
-    assert sun_alt_deg("2025-01-01", 8.0 * 3600.0) < -65.0
-    assert abs(circ_dist_day(86300.0, 86350.0, 50.0, 100.0, 0.0) - 100.0) < 1e-9
-    assert abs(circ_dist_day(100.0, 150.0, 120.0, 170.0, 0.0) - 0.0) < 1e-9
+    fail_unless(sun_alt_deg("2025-07-01", 20.0 * 3600.0) > 65.0 and sun_alt_deg("2025-01-01", 8.0 * 3600.0) < -65.0, "solar altitude check failed")
+    fail_unless(abs(circ_dist_day(86300.0, 86350.0, 50.0, 100.0, 0.0) - 100.0) < 1e-9, "circular wrap gap failed")
+    fail_unless(abs(circ_dist_day(100.0, 150.0, 120.0, 170.0, 0.0) - 0.0) < 1e-9, "circular overlap gap failed")
 
-    print("RECOUNT SELF-TEST PASS: all 5 independent synthetic validation suites passed.")
+    # 6. Verdict strictness guards (NaN D4 rejection + ex_circ <= 0 downgrade)
+    v_ok, g_ok = eval_verdict_b(0.40, (0.25, 0.55), 0.001, 0.38, 0.42, 0.82, 0.02, (-0.1, 0.15), 0.01, 0, -0.1, (-0.4, 0.2), -0.1, -0.1, -0.05, (-0.2, 0.1), 0.82, 0.82)
+    fail_unless(v_ok == "BIOLOGICAL_CONCENTRATION_CONSISTENT" and g_ok == ("LOCALIZED", "PASS", "NO_GLOBAL_SHIFT", "CLEAN"), f"verdict_b pass failed: {v_ok} {g_ok}")
+    v_nan, g_nan = eval_verdict_b(0.40, (0.25, 0.55), 0.001, 0.38, 0.42, 0.82, 0.02, (-0.1, 0.15), 0.01, 0, -0.1, (-0.4, 0.2), -0.1, -0.1, math.nan, (math.nan, math.nan), 0.82, 0.82)
+    fail_unless(g_nan[3] == "CONFOUNDED" and v_nan == "MIXED_OR_INCONCLUSIVE", f"verdict_b NaN D4 guard failed: {v_nan} {g_nan}")
+    vc_neg = eval_verdicts_c(
+        0.005, [(0.0, 0.0)] * 4, 0.02, (-0.02, 0.06), 0.05, (0.0, 0.10),
+        0.20, (0.10, 0.30), 0.001, 0.25, 0.15, -0.01, (-0.05, 0.03), 0.80,
+        0.10, (0.05, 0.15), 0.20, 0.001, 0.35, (0.25, 0.45), 0.001, -0.03, 0.001, 0.30, 0.20, 0.05, (0.01, 0.09), 0.01, 0.04,
+    )
+    fail_unless(vc_neg[4] == "VISIT_LEVEL_ONLY", f"verdict_c ex_circ<=0 guard failed: {vc_neg[4]}")
+
+    print("RECOUNT SELF-TEST PASS: all 6 independent synthetic validation suites passed.")
     return 0
 
 
