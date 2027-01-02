@@ -1,0 +1,6 @@
+W0 share 0.1: 7=141/1000 10=195/1000 14=248/1000 20=344/1000 29=452/1000 | smallest not by 29 | program's ladder agrees | 29 452/1000, 29r 466/1000, intervals overlap
+W1 share 0.1: 7=291/1000 10=408/1000 14=540/1000 20=686/1000 29=815/1000 enough | smallest 29 | program's ladder agrees | 29 815/1000, 29r 819/1000, intervals overlap
+W0 share 0.2: 7=384/1000 10=479/1000 14=662/1000 20=822/1000 enough 29=944/1000 enough | smallest 20 | program's ladder agrees | 29 944/1000, 29r 920/1000, intervals overlap
+W1 share 0.2: 7=683/1000 10=830/1000 enough 14=940/1000 enough 20=980/1000 enough 29=1000/1000 enough | smallest 10 | program's ladder agrees | 29 1000/1000, 29r 999/1000, intervals overlap
+W0 share 0.5: 7=839/1000 enough 10=956/1000 enough 14=991/1000 enough 20=1000/1000 enough 29=1000/1000 enough | smallest 7 | program's ladder agrees | 29 1000/1000, 29r 1000/1000, intervals overlap
+W1 share 0.5: 7=994/1000 enough 10=999/1000 enough 14=1000/1000 enough 20=1000/1000 enough 29=1000/1000 enough | smallest 7 | program's ladder agrees | 29 1000/1000, 29r 1000/1000, intervals overlap
