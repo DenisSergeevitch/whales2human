@@ -263,3 +263,13 @@ python3 -I experiments/tag-ref-locks/reflocks.py --jobs K
 `--smoke N` runs the first N studies of each of the 32 cells and writes only `DIR/smoke.txt`. Checks W and S apply to it. Checks A and M cannot, because the published counts are of 2,000. The last command makes the checks and the cells and writes `checks.txt` and `reflocks.txt`. Those two files hold no time and no job count, and are the same bytes for any K. A call with neither `--smoke` nor `--jobs` is refused, so that the long run is not started by accident. One thread is set for the numeric libraries before they are loaded.
 
 The full command is not part of the session that writes this plan.
+
+## Note, 2 January 2027, with the program, before the full command was run
+
+Only the tests and the first 10 studies of each cell had been run. No rule, line or prediction above changed. Settled while writing the program:
+
+- The full command removes an older `checks.txt` as well as an older `reflocks.txt` at its start, so a run that dies cannot leave an old pass beside it.
+- The words are printed with hyphens: `the-locks-move-this-count`, `the-locks-move-this-excess`, `not-shown`, `the-lock-draw`, `the-seeds`, `both`, `not-separated`.
+- When the differences have no spread, F and the limit on the lock spread are `undefined`, and the share of orders is worked out by cross-multiplication, so that it needs no division. When neither the sums nor the differences have a spread, the share is 1.
+- The two-sample spread is printed for the counts (`RULER`) and not for the excess, because the two counts behind an excess are of the same studies.
+- The readings that the smoke prints from 10 studies are there to exercise the format. Their words mean nothing.
