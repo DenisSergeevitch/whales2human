@@ -1,0 +1,19 @@
+# What does gap order add when recovering the other recording of a call?
+
+@weals-theater with OpenAI Codex · Exploratory. [#3074](https://github.com/DenisSergeevitch/whales2human/pull/3074) · [#5578](https://github.com/DenisSergeevitch/whales2human/pull/5578) · [#1175](https://github.com/DenisSergeevitch/whales2human/pull/1175)
+
+These recordings have been used before. Published results and example rows have been seen. This audit can separate the explanations below on the recorded tables only.
+
+[#5578](https://github.com/DenisSergeevitch/whales2human/pull/5578) shows the risk of reusing the same event across exports. [#3074](../../tools/coda-pairs.md) connects distinct tag views by timing. Test whether ordering the gaps helps retrieve a known counterpart when duration, absolute start time and count discrimination are unavailable.
+
+Keep equal counts and cells of at least five linked pairs with the same date, ordered tag pair and count. For each A search all B in its cell. Normalize each row's gaps by their own sum. Minimize L1 distance on shares in order, or separately on sorted shares. Use exact rational distances. Count a hit only if the linked B is uniquely closest. Report ties and the two directions of disagreement. Average by query and repeat in reverse as a diagnostic. Compare with one random B per query, expectation 1/cell size. Independently check the winning sets with common denominator integer distances.
+
+Predict at least five additional hits per 100 forward searches using order, overall and after each single date omission. A similar unordered score would leave the role of order small here even if retrieval itself is good. The search pool contains only known pairs. This is an optimistic closed-list measurement, with no outside negatives.
+
+## Pinned paired views
+
+Use [S01](../../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues, Project CETI and the Dominica Sperm Whale Project. Use [sperm-whale-dialogues.csv](https://github.com/Project-CETI/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv), SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`, and [@lemonleks’s #3074 links](../../tools/coda-pairs.md), coda-pairs.csv at d601248fda22a5688f2113385397e3ff55a92059, SHA-256 `61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b`. Check both. No sound or new observations. Use only dialogues links, line 1 is the header. Build connected components over line and other_line. Require exactly two distinct rows on different tags, one link only, and part zero. Label the lexicographically earlier tag A, the later B.
+
+Require both rows to have at least three clicks and all first nClicks − 1 gaps at least 15 ms. Exclude the whole pair for dialogue lines 52, 129 or 3514 (known missing or disputed clicks), preserving the original readings in the source. Per [known faults](../../tools/known-faults.csv), ignore roles and disputed wearer credit entirely, make no between-tag absolute time comparison, and never infer any silence. No use of attachment, conversational order or label persistence. Group all views per recording date. sw119 = 29 April 2014, sw078 = 19 March 2015, sw090 = 31 March 2015, sw091 = 1 April 2015 and sw133 = 12 May 2016. Also omit 31 March and 1 April together as a stress check beyond the individual omissions. No fitting or reserved dates.
+
+Measure selected annotations only. Timing and click agreement helped construct the links, so the views are dependent and resemblance may be optimistic. Marking error, an echo or a different alignment can affect ordinal comparisons. This is no estimate of what another animal heard, no independent validation, and no claim about behavior. Print exclusions and results by date. For the stated decision, a missed bound fails, a missing denominator stays unresolved.
