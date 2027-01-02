@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5957 · Sorting the gaps still retrieves 355 of 410 second views against 365 in order](../theories/failed/ordered-retrieval.md) · [#5957](https://github.com/DenisSergeevitch/whales2human/pull/5957) · [Plan](ordered-retrieval/plan.md) · [Code](ordered-retrieval/analysis.py) · [Output](ordered-retrieval/result.txt) · Keeping interval order gains 14 correct links and loses four. The net gain of 2.44 percentage points misses the planned five.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -96,6 +94,8 @@
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
+
+[T-5957 · Sorting the gaps still retrieves 355 of 410 second views against 365 in order](../theories/failed/ordered-retrieval.md) · [#5957](https://github.com/DenisSergeevitch/whales2human/pull/5957) · [Plan](ordered-retrieval/plan.md) · [Code](ordered-retrieval/analysis.py) · [Output](ordered-retrieval/result.txt) · Keeping interval order gains 14 correct links and loses four. The net gain of 2.44 percentage points misses the planned five.
 
 [T-2666 · Third S1 of the Gulf](gulf-recorder/README.md) · [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709) · The place of one recorder put right by 98 km. [Distances and speed](gulf-recorder/where.py) · [The crew's sheets](gulf-recorder/sheets.py) · [Echo and wind again](gulf-recorder/waves.py) · [Before a gale again](gulf-recorder/gale.py) · [Output](gulf-recorder/result.txt). Expect 19.9 against 10.1 knots, +0.67 (+0.49 to +0.79), and +17.4% before a gale.
 
