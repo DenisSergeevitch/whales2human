@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5974 · A steady clock with missed ticks fits 33 of 91 Gulf pauses at 10% tolerance](../theories/failed/pause-multiples.md) · [#5974](https://github.com/DenisSergeevitch/whales2human/pull/5974) · [Plan](pause-multiples/plan.md) · [Code](pause-multiples/analysis.py) · [Output](pause-multiples/result.txt) · A regular grid can fit 33 of 91 Gulf rows at ±10%, below the proposed half. In 47 the earlier gaps alone defeat this account.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
