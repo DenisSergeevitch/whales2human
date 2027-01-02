@@ -1,0 +1,27 @@
+Records 5442 excluded {'grade or click count': 2181} blocks 111
+Day joins {'20180520': '20180519', '20190117': '20190116', '20190324': '20190323', '20190622': '20190621', '20190723': '20190722', '20190725': '20190724', '20200405': '20200404', '20200407': '20200406'}
+Originally supported G0043 new support False witness IDs eligible other blocks 3 far deployments 0
+Originally supported G0045 new support False witness IDs eligible other blocks 4 far deployments 2
+Originally supported G1248 new support True witness IDs G2746 G3987 G4846 eligible other blocks 4 far deployments 3
+Originally supported G1817 new support True witness IDs G0922 G2058 G2883 eligible other blocks 8 far deployments 5
+Group, total, original, blocks, distance, +instrument, +name
+clear 2740 1097 1092 239 224 117
+doubtful 1006 208 208 60 49 22
+likely 1236 357 357 97 93 43
+piece of a row 460 40 40 15 13 9
+unsure 2242 565 565 157 142 65
+5 clicks among 565 466 466 466 126 116 57
+6 clicks among 565 80 80 80 21 17 5
+7 clicks among 565 15 15 15 7 6 1
+8 clicks among 565 4 4 4 3 3 2
+9 clicks among 565 0 0 0 0 0 0
+10 clicks among 565 0 0 0 0 0 0
+Original, new, picture judgement
+[((False, False, 'call'), 8), ((False, False, 'not a call'), 12), ((False, False, 'undecided'), 16), ((True, False, 'call'), 24), ((True, False, 'undecided'), 8), ((True, True, 'call'), 2), ((True, True, 'undecided'), 2)]
+Common support original 2238 unsure 0.252458 weighted pieces 0.165349
+Common support new 2238 unsure 0.06345 weighted pieces 0.058341
+Target blocks 51 equal weight 0.240081
+Drop block: fraction, day, retained, eligible, dependent survivors lost
+Min (0.15225563909774437, '20190726', 81, 532, 36) max (0.28688524590163933, '20181223', 140, 488, 2)
+Full 142 565 0.2513274336283186
+Half retained? False

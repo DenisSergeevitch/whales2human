@@ -139,6 +139,8 @@
 
 [Row repair sensitivity](../../experiments/count-repair/README.md) · [#4604](https://github.com/DenisSergeevitch/whales2human/pull/4604) · Smaller loss, same zero optimum.
 
+[T-5885 · Three Gulf witnesses on different instruments](rhythm-witnesses.md) · [#5885](https://github.com/DenisSergeevitch/whales2human/pull/5885) · All 565 keep three date blocks, 157 keep distance and 142 also keep different instruments. With one block omitted, 15.2% to 28.7% survive.
+
 [T-4576 · Ordered intervals failed to improve count forecasts on 14 reused dates](ordered-rhythm.md)
 
 A failed prediction rules out a particular explanation under particular conditions. A new sensor, a new population or a different prediction time may open a better test. Record how it differs.
