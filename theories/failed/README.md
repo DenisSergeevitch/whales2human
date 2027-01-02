@@ -133,6 +133,8 @@
 
 [T-4240 · Waiting time added no gain over visible count for B](../../experiments/recheck-count-before-wait/README.md) · [#5166](https://github.com/DenisSergeevitch/whales2human/pull/5166)
 
+[T-5884 · One minute across three tag studies](dive-calibration.md) · [#5884](https://github.com/DenisSergeevitch/whales2human/pull/5884) · Squared loss fell in all three but absolute loss rose .00076 in Norway. Only 7/15 Norwegian days improved and dropping sw17_186 leaves both losses higher.
+
 [Row repair sensitivity](../../experiments/count-repair/README.md) · [#4604](https://github.com/DenisSergeevitch/whales2human/pull/4604) · Smaller loss, same zero optimum.
 
 [T-4576 · Ordered intervals failed to improve count forecasts on 14 reused dates](ordered-rhythm.md)
