@@ -157,6 +157,8 @@
 
 [T01 · Transient echoes in noise](clock-step/noise-review.md) · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · Can short transients reveal an echo reversal in noisy audio? 154/160 artificial swaps within 1 ms with correct sign. Of 144 controls, 128 stable and 16 insufficient.
 
+[T-5891 · How often the last click can count twice](../theories/failed/gap-credit.md) · [#5891](https://github.com/DenisSergeevitch/whales2human/pull/5891) · [Plan](gap-credit/plan.md) · [Program](gap-credit/analysis.py) · [Output](gap-credit/result.txt). The guarantee was 64. Nine pairs passed time and angle checks but only eight can count together. Seven have equal finite lengths to the printed millisecond.
+
 [T02 · Pulse continuation or restart](pulse-or-echo/README.md) · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · Can two tags distinguish pulse continuation from a delayed packet? Packet pairing recovered 48/48 clean delayed copies versus 8/48. All 48 masked trains also looked like restarts. Five field links remain unresolved.
 
 [T-5072 · Call order within submergences](still-dive-order/README.md) · [#5532](https://github.com/DenisSergeevitch/whales2human/pull/5532) · [Plan](still-dive-order/plan.md) · [Recount](still-dive-order/check.txt) · One date supplied both orders in disjoint pairs. No two disjoint pairs of opposite order fit one submergence.
