@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5933 · The printed cut favors quickening then slowing by 11.79 and 4.57 extra points over longer trains](../theories/current/rhythm-seam.md) · [#5933](https://github.com/DenisSergeevitch/whales2human/pull/5933) · [Plan](rhythm-seam/plan.md) · [Code](rhythm-seam/analysis.py) · [Output](rhythm-seam/result.txt) · After preserving the circular order of every gap sequence, the excess of turns over the control rows is 11.79 percentage points in the Gulf and 4.57 at the Pacific Islands.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -15,6 +13,8 @@
 [T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
 
 [T-5783 · Missing next depths](../theories/current/missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · [Plan](missing-minute/plan.md) · [Bounds](missing-minute/bounds.py) · [Recount](missing-minute/check.py). Two independent constructions give −4.87 to +9.50 m for the corrected point coefficient at a 30 m cap.
+
+[T-5933 · The printed cut favors quickening then slowing by 11.79 and 4.57 extra points over longer trains](../theories/current/rhythm-seam.md) · [#5933](https://github.com/DenisSergeevitch/whales2human/pull/5933) · [Plan](rhythm-seam/plan.md) · [Code](rhythm-seam/analysis.py) · [Output](rhythm-seam/result.txt) · After preserving the circular order of every gap sequence, the excess of turns over the control rows is 11.79 percentage points in the Gulf and 4.57 at the Pacific Islands.
 
 [T-5782 · Higher waves in lighter wind](../theories/failed/wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · [Plan](wind-or-waves/plan.md) · [Code](wind-or-waves/check.py). Run `python3 -IB experiments/wind-or-waves/check.py`. On 59 Gulf, 85 Pacific and 146 Atlantic disagreements the longer echo had no consistent advantage. With #5709 the Gulf pooled order flips, still dependent on one recorder.
 
