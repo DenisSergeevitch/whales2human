@@ -2,12 +2,29 @@
 
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
+[T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
+
+[T-5760 · Which type orders fit the duration?](type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · 65 of 107 pairs can still move, 19 if each role reuses its own profiles once. On 463 stricter pairs, none under the latter rule.
+
+[T-5763 · Early energy at the disputed B arrivals](late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · 15/15 early crossings on B survived deletion vs 0/15 with only later samples. A and earlier controls both gave zero. Whole-file clustering selected 14/15 early.
+
+[T-5768 · One clock origin at a time](clock-origin.md) · [#5768](https://github.com/DenisSergeevitch/whales2human/pull/5768) · 458/471 grid hits, seven of eight distinct resolved pairs. A common offset gives 80–100%, below 95% over 12.48% of origins.
+
+[T-5769 · Choosing a later pulse](pulse-choice.md) · [#5769](https://github.com/DenisSergeevitch/whales2human/pull/5769) · 21/59 converted vs 23 fixed and 22.39 rotated. Even independent advances anywhere in 0–10 ms leave four conflicts across three dates.
+
+[T-5770 · Same halves across frequency bands](path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · 115 tracks match under both selections. Of 172 primary matches, 100 keep the same halves clear, and four readings on 97 span ≤0.15 ms. Similar neighbours also often fit.
+
+[T-5772 · Can stranger similarity settle the Gulf test?](one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · No, for either original draw matrix or 44 date groups. At the half crossing (0.33863), 2,764 of 10,000 draws are undefined in the first matrix.
+
+[T-5777 · Calibrating the third hydrophone](third-clock.md) · [#5777](https://github.com/DenisSergeevitch/whales2human/pull/5777) · Direct hits at zero shift 16/2183, 86/1524, 144/1114. Tuning gives 417, 466 and 215. An earlier offset misses the target on I and G. A known recording gap blocks H controls.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
 
+[T-5595 · Does the form of a coda tell who calls next?](next-caller-form.md) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · A published score of .607 comes back at .600, and at .602 with the other whales' calls moved. Inside one caller and recording .542 is left, undecided.
 [How much of a rapid series could precede the next voice?](fast-entries.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Two of three remaining starts predate the ending. [Short gaps and their order lost as forecasts](../failed/fast-four.md); no near-reversal at comparable wearer timing.
 
 [T-5598 · Would our widest listener test have shown a whale that answers?](own-minute.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598) · About half of an answer of 10 m a minute. Of the 21 limits of T-1667, 8 hold for it, 11 fall and 2 could not be tried. Planned verdict undecided. An audit, no claim about whales.
@@ -101,6 +118,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Can a coda tell the whale, the family, the clan or the sea? | [Whale, unit, clan or sea](who-from-coda-summary.md) |
 | Are the coda vowels *a* and *i* there, and does anything depend on them? | [Coda vowels](vowels-summary.md) |
 | Does a male's slow click tell anything about other whales, or about his own next move? | [Male slow clicks](slow-click-summary.md) |
+| Does one whale follow another's tempo or rhythm? | [Tempo and rhythm between voices](tempo-summary.md) |
 | Is the timing error in a repeated coda fixed in milliseconds or in percent? | [Timing error](timing-error-guide.md) · [#4032](https://github.com/DenisSergeevitch/whales2human/pull/4032) |
 | Can short records and isolated gaps hide pace following off western Canada? | [T-5217 · Gaps in hunting pace](pace-holes.md) · [#5217](https://github.com/DenisSergeevitch/whales2human/pull/5217). The maximum slope was −0.00904 with 131 gaps bounded by neighbouring paces. Another 312 targets remain unresolved. |
 | Does the caller label improve a rise forecast beyond knowing when any coda was listed? | [T-5685 · Timing and attribution](rise-attribution.md) · [#5685](https://github.com/DenisSergeevitch/whales2human/pull/5685) · Only 11 of 194 predictions differ. The advantage reverses without 31 March. |
@@ -108,6 +126,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 These pages cover selected studies. Follow the links to the original comparisons and check [later work](../../LOG.md). For other questions, try the [map of failed predictions](../failure-map.md). Coordinate new guides in [#2704](https://github.com/DenisSergeevitch/whales2human/issues/2704). Before you send one, [look up its numbers](../../tools/guide-numbers.md) on the pages it links.
 
 ## Open tracks
+
+[T-5599 · Does the coda finder hide whales that start calling together off Hawaii?](overlap-loss.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) · No, not enough to matter: for callers less than 4 degrees apart it finds planted joint starts 0.93 times as often (0.87 to 0.99) as planted starts 3 to 10 s apart. Below 0.75 it could hide joining of the tags' size. A check of an instrument, no claim about whales.
 
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.
 
@@ -468,6 +488,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Repeating the 90% test](borrow-repeat.md) · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · @ivanbaluta. At 0.7 with a stable mean, using the previous ten seconds reduced four-second correlation RMSE from 0.08117 to 0.06157 on 4,096 new synthetic records. It retained at least 90% of the known-mean gain in this setting. Does it retain 90% of the known-mean gain at 0.3 and 0.5?
 
 [T-5527 · Mistimed links with a stationary fit](shifted-point.md) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · @ivanbaluta · Of 45 mistimed links with four separate solutions, 42 passed the common fit. Can waveform agreement help on the seven shared B trains?
+
+[T-5744 · Shape and pulse order on seven trains](wave-match.md) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · @ivanbaluta · Shape favored six original trains. Correct order improved two of seven margins at 24 ms and seven at 12 ms. Does that difference hold on independently paired clicks?
 
 [T-2648 · Ten or forty seconds of noise](longer-mean.md) · [#5210](https://github.com/DenisSergeevitch/whales2human/pull/5210) · @ivanbaluta. Forty seconds retained at least 90% of the known-mean gain at 0.3 and 0.5 in stable synthetic noise. Only at 0.3 did it clearly beat the last ten seconds. Does it still help when only the oldest thirty seconds have a different mean?
 
@@ -1843,7 +1865,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-71 · Voice marker](voice-marker.md) | Pulse intervals measured from raw tag audio of new deployments, to check who made each call before any listener test. |
 | [T-2589 · One click met the threshold on 12 files but missed it on 32 with valid phase](one-pulse-photo.md) · @eugeneasib [#2589](https://github.com/DenisSergeevitch/whales2human/pull/2589) | The planned one-click gain met the 10-point threshold on 12 files (58.33% vs 36.11% guessing) but missed it on 32 scored files with valid phase (34.90% vs 29.48%). The gain falls to 5.42 points when the unused feature filters are removed. Test unfiltered first clicks with unknown callers allowed. |
 | [T-362 · Deep rise](deep-rise.md) | Coda marks from continuous tag audio while the wearer is level at depth. On the 13 frozen tags, annotated codas at 50 m or deeper fell only in descents and ascents, so 0/384 cases rose. Post hoc, 061b adds 40 cued level times and 12 rises in three 40 s runs on one tag and one date, with no uncued comparison. [Two distinct shallow crossings](../../experiments/deep-rise-return/README.md) followed those runs. On all 19 tags (755 retained, 12/346 vs 0/409, 1 scorable date) still an evidence gap. |
-| [T-416 · Chorus join](chorus-join.md) | New tags annotated for all voices, with five or more overlaps between other whales on each of two dates. Here only one date qualified: 8/24 wearer starts after overlaps vs 93/296 after single codas (post hoc fixes 1–6; 3/13 vs 61/180 after fixes 1–5; first scored 9/26 vs 111/345). |
+| [T-416 · Chorus join](chorus-join.md) | New tags annotated for all voices, with five or more overlaps between other whales on each of two dates. Here only one date qualified: 8/24 wearer starts after overlaps vs 93/296 after single codas (post hoc fixes 1–6; 3/13 vs 61/180 after fixes 1–5; first scored 9/26 vs 111/345). [Sequential sources](sequential-sources.md) found zero pace-matched contrasts on 14 spent dates. |
 | [T-175 · Breaks in feeding buzzes](buzz-gap.md) | Test the two-minute forecast on new pairs with measured arrivals. Two deployments had too few decisions and B’s own history beat the full forecast. |
 | [T-2633 · First clicks and the wearer label](opening-pulse-pair.md) | With order hidden, earlier calls gave 91.89% against 58.74% for the larger reading by date. Test independently localized sources at similar levels on new dates. |
 | [T-914 · Stereo caller label](stereo-caller-label.md) | Longer continuous stereo tag audio (with the wearer's usual clicks) to score #548 and #737 under a direction label on more than one date. On the 2-hour stereo subset of sw061b, 31 of 36 #737 key pairs (mostly overlapping codas) are two sources, so at most 6 of 37 key events could be one source; #548, #465 and #516/#738 lack coverage. |

@@ -1,0 +1,6 @@
+pace     16531 cases, 294 places and dates, 481 changes on 12 days: slope +0.006, real part +0.759, copied +0.007 (-0.014 to +0.031), same error +0.007 (-0.012 to +0.027)  stands
+bearing  19569 cases, 336 places and dates, 490 changes on 12 days: slope +0.026, real part +0.576, copied +0.045 (+0.012 to +0.086), same error +0.035 (+0.011 to +0.070)  stands
+height   19117 cases, 329 places and dates, 490 changes on 12 days: slope +0.019, real part +0.399, copied +0.048 (-0.006 to +0.127), same error +0.057 (-0.009 to +0.160)  falls
+loud     19117 cases, 329 places and dates, 490 changes on 12 days: slope +0.015, real part +0.454, copied +0.034 (+0.001 to +0.082), same error +0.025 (+0.001 to +0.059)  stands
+count    19569 cases, 336 places and dates, 492 changes on 12 days: slope +0.009, real part +0.308, copied +0.028 (-0.010 to +0.075), same error +0.012 (-0.004 to +0.027)  stands
+falls 1 stands 4 cannot tell 0

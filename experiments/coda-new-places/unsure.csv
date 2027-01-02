@@ -1,0 +1,117 @@
+coda,place,recorder,recording,start_s,date,nClicks,Duration,ICI1,ICI2,ICI3,ICI4,ICI5,ICI6,ICI7,ICI8,ICI9,level_db,copy,goes_on,louder,grade,look,why
+NU0001,Blake Escarpment,BLE2018-384,AMAR384.20181126T000618Z,265.6500,2018-11-26,10,0.6930,0.0385,0.0409,0.0361,0.0928,0.0582,0.0791,0.0898,0.0999,0.1577,32,0,0,0,clear,undecided,undecided by eye
+NU0002,Blake Escarpment,BLE2018-384,AMAR384.20181129T122618Z,89.9506,2018-11-29,7,2.0001,0.5990,0.1574,0.1961,0.6204,0.1914,0.2358,0,0,0,31,0,0,0,clear,undecided,undecided by eye
+NU0003,Blake Escarpment,BLE2018-384,AMAR384.20190117T140618Z,421.4884,2019-01-17,5,0.3187,0.0777,0.0760,0.0866,0.0784,0,0,0,0,0,15,0,0,0,clear,undecided,undecided by eye
+NU0004,Blake Escarpment,BLE2018-384,AMAR384.20190206T222618Z,160.7485,2019-02-06,5,0.2480,0.0635,0.0572,0.0633,0.0641,0,0,0,0,0,15,0,0,0,clear,undecided,undecided by eye
+NU0005,Blake Escarpment,BLE2018-384,AMAR384.20190209T044618Z,416.7354,2019-02-09,10,2.0397,0.2459,0.2575,0.2438,0.2218,0.2155,0.2063,0.2012,0.2104,0.2373,16,0,0,0,clear,undecided,undecided by eye
+NU0006,Blake Escarpment,BLE2018-384,AMAR384.20190302T180618Z,320.5323,2019-03-02,6,0.9386,0.1762,0.1902,0.1649,0.1909,0.2164,0,0,0,0,16,0,0,0,clear,undecided,undecided by eye
+NU0007,Blake Escarpment,BLE2018-384,AMAR384.20190407T200618Z,44.9347,2019-04-07,6,0.8095,0.1649,0.1461,0.1766,0.1677,0.1540,0,0,0,0,15,0,0,0,clear,undecided,undecided by eye
+NU0008,Blake Escarpment,BLE2018-384,AMAR384.20190410T174618Z,149.6239,2019-04-10,6,0.8386,0.1511,0.1512,0.1541,0.1651,0.2171,0,0,0,0,23,0,1,3,likely,undecided,undecided by eye
+NU0009,Blake Escarpment,BLE2018-384,AMAR384.20190416T200618Z,28.0891,2019-04-16,5,0.3436,0.0832,0.0834,0.0863,0.0907,0,0,0,0,0,28,0,2,0,likely,undecided,undecided by eye
+NU0010,Blake Escarpment,BLE2018-384,AMAR384.20190416T202618Z,87.2667,2019-04-16,9,2.4501,0.2735,0.3120,0.3080,0.3222,0.3204,0.3225,0.3020,0.2894,0,17,0,0,2,likely,undecided,undecided by eye
+NU0011,Blake Escarpment,BLE2018-384,AMAR384.20190507T140618Z,423.7259,2019-05-07,6,0.7001,0.1458,0.1312,0.1272,0.1391,0.1567,0,0,0,0,24,0,0,1,likely,undecided,undecided by eye
+NU0012,Blake Escarpment,BLE2018-384,AMAR384.20190517T032618Z,3.2878,2019-05-17,5,0.4134,0.1060,0.0995,0.1037,0.1043,0,0,0,0,0,15,0,0,2,likely,undecided,undecided by eye
+NU0013,Blake Escarpment,BLE2018-384,AMAR384.20190518T100618Z,12.1147,2019-05-18,5,0.3975,0.0913,0.0943,0.1024,0.1094,0,0,0,0,0,16,0,2,0,likely,undecided,undecided by eye
+NU0014,Blake Escarpment,BLE2018-384,AMAR384.20190522T070618Z,297.1484,2019-05-22,7,1.3054,0.2201,0.2134,0.2087,0.2227,0.2154,0.2251,0,0,0,16,0,0,0,clear,undecided,undecided by eye
+NU0015,Blake Escarpment,BLE2018-384,AMAR384.20190526T082618Z,234.5696,2019-05-26,7,0.6468,0.1045,0.1010,0.1108,0.1137,0.1068,0.1100,0,0,0,15,0,0,0,clear,undecided,undecided by eye
+NU0016,Blake Escarpment,BLE2018-384,AMAR384.20190715T014618Z,163.5752,2019-07-15,8,1.9749,0.2091,0.1956,0.3789,0.2043,0.3982,0.3989,0.1900,0,0,15,0,0,0,clear,undecided,undecided by eye
+NU0017,Blake Escarpment,BLE2018-384,AMAR384.20190826T062618Z,62.3807,2019-08-26,8,0.9580,0.1117,0.2268,0.1120,0.1116,0.1133,0.1259,0.1566,0,0,28,0,0,2,likely,undecided,undecided by eye
+NU0018,Blake Escarpment,BLE2018-384,AMAR384.20190826T080618Z,24.6859,2019-08-26,9,1.3689,0.1493,0.1343,0.1364,0.1282,0.1466,0.2060,0.2916,0.1766,0,30,0,1,0,likely,undecided,undecided by eye
+NU0019,Blake Escarpment,BLE2018-384,AMAR384.20190826T080618Z,529.9610,2019-08-26,10,1.0757,0.0850,0.0848,0.0815,0.2343,0.0805,0.2527,0.0809,0.0838,0.0923,32,0,0,2,likely,undecided,undecided by eye
+NU0020,Blake Escarpment,BLE2018-384,AMAR384.20191023T094618Z,303.8643,2019-10-23,6,0.8712,0.1645,0.1740,0.2147,0.1796,0.1382,0,0,0,0,30,0,0,0,clear,undecided,undecided by eye
+NU0021,Blake Escarpment,BLE2018-384,AMAR384.20191023T100618Z,71.6681,2019-10-23,7,0.8634,0.1381,0.1477,0.1436,0.1435,0.1412,0.1493,0,0,0,23,0,1,0,likely,undecided,undecided by eye
+NU0022,Blake Escarpment,BLE2018-384,AMAR384.20191023T100618Z,278.1982,2019-10-23,7,1.1421,0.1541,0.1572,0.1503,0.1380,0.1395,0.4031,0,0,0,21,0,1,0,likely,undecided,undecided by eye
+NU0023,Blake Escarpment,BLE2018-384,AMAR384.20191023T100618Z,283.0241,2019-10-23,7,0.9661,0.1612,0.1643,0.1482,0.1387,0.1394,0.2143,0,0,0,24,0,0,0,clear,undecided,undecided by eye
+NU0024,Blake Escarpment,BLE2018-384,AMAR384.20191023T100618Z,445.4987,2019-10-23,7,1.0206,0.1605,0.1560,0.1431,0.1470,0.1866,0.2274,0,0,0,20,0,0,0,clear,undecided,undecided by eye
+NU0025,Blake Escarpment,BLE2018-384,AMAR384.20191023T100618Z,451.2056,2019-10-23,6,0.7929,0.1651,0.1564,0.1569,0.1496,0.1650,0,0,0,0,21,0,1,0,likely,undecided,undecided by eye
+NU0026,Blake Escarpment,BLE2019-705,AMAR705.20191029T005956Z,104.6391,2019-10-29,6,0.4013,0.0863,0.0853,0.0856,0.0727,0.0715,0,0,0,0,15,0,0,0,clear,undecided,undecided by eye
+NU0027,Blake Escarpment,BLE2019-705,AMAR705.20191029T095956Z,305.8239,2019-10-29,8,0.6943,0.0550,0.1555,0.0838,0.0877,0.0994,0.1097,0.1032,0,0,15,0,0,3,likely,undecided,undecided by eye
+NU0028,Blake Escarpment,BLE2019-705,AMAR705.20191030T055956Z,190.0417,2019-10-30,10,0.8722,0.0825,0.0904,0.0892,0.0895,0.0895,0.0931,0.0961,0.1253,0.1164,25,0,0,0,clear,undecided,undecided by eye
+NU0029,Blake Escarpment,BLE2019-705,AMAR705.20191102T163958Z,172.9393,2019-11-02,8,0.6510,0.0632,0.0578,0.0687,0.0995,0.1210,0.1110,0.1298,0,0,36,0,0,0,clear,undecided,undecided by eye
+NU0030,Blake Escarpment,BLE2019-705,AMAR705.20191105T145956Z,423.1912,2019-11-05,9,1.5391,0.1550,0.1073,0.1139,0.1207,0.1331,0.1503,0.2679,0.4910,0,18,0,0,0,clear,undecided,undecided by eye
+NU0031,Blake Escarpment,BLE2019-705,AMAR705.20200226T083958Z,445.9507,2020-02-26,9,3.1287,0.3045,0.2997,0.5488,0.2688,0.2960,0.2587,0.3341,0.8181,0,15,0,0,0,clear,undecided,undecided by eye
+NU0032,Blake Escarpment,BLE2019-705,AMAR705.20200314T233956Z,351.2375,2020-03-14,8,1.7526,0.2891,0.2393,0.2455,0.2547,0.2365,0.2547,0.2327,0,0,18,0,0,0,clear,undecided,undecided by eye
+NU0033,Blake Escarpment,BLE2019-705,AMAR705.20200607T035956Z,474.4736,2020-06-07,8,0.9133,0.2773,0.0717,0.0793,0.0880,0.1033,0.1224,0.1714,0,0,23,0,0,1,likely,undecided,undecided by eye
+NU0034,Blake Escarpment,BLE2019-705,AMAR705.20200706T133956Z,215.4993,2020-07-06,9,0.4891,0.1150,0.0326,0.0532,0.0787,0.0288,0.0868,0.0349,0.0590,0,32,0,0,1,likely,undecided,undecided by eye
+NU0035,Blake Escarpment,BLE2019-705,AMAR705.20200807T083958Z,252.5760,2020-08-07,7,0.4432,0.0719,0.0752,0.0741,0.0732,0.0757,0.0729,0,0,0,16,0,1,1,likely,undecided,undecided by eye
+NU0036,Blake Escarpment,BLE2019-705,AMAR705.20200910T195958Z,67.3014,2020-09-10,6,1.1006,0.2305,0.2057,0.2081,0.2187,0.2377,0,0,0,0,23,0,1,0,likely,undecided,undecided by eye
+NU0037,Blake Escarpment,BLE2019-705,AMAR705.20200915T091958Z,294.3094,2020-09-15,5,0.2498,0.0622,0.0617,0.0638,0.0621,0,0,0,0,0,16,0,1,0,likely,undecided,undecided by eye
+NU0038,Blake Plateau,wat_bp_02,WAT_BP_02_170903_215115,1615.8545,2017-09-03,10,1.7542,0.2028,0.1758,0.1657,0.1673,0.1875,0.3639,0.1400,0.1717,0.1795,26,0,0,1,likely,undecided,undecided by eye
+NU0039,Blake Plateau,wat_bp_02,WAT_BP_02_180513_084231,2175.9378,2018-05-13,10,1.6862,0.2080,0.2072,0.2139,0.1820,0.1921,0.1799,0.1625,0.1683,0.1723,18,0,1,0,likely,undecided,undecided by eye
+NU0040,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,761.2730,2018-06-04,10,1.0877,0.2867,0.0963,0.0963,0.0963,0.0984,0.0999,0.1004,0.1025,0.1109,38,0,0,0,clear,undecided,undecided by eye
+NU0041,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,776.3169,2018-06-04,7,0.7709,0.1181,0.1214,0.1298,0.1360,0.1307,0.1350,0,0,0,26,0,0,2,likely,undecided,undecided by eye
+NU0042,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,863.6562,2018-06-04,7,0.5790,0.1056,0.0985,0.0953,0.0915,0.0925,0.0957,0,0,0,33,0,1,0,likely,undecided,undecided by eye
+NU0043,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,863.6844,2018-06-04,7,1.0409,0.1472,0.2508,0.1299,0.1343,0.1599,0.2188,0,0,0,32,0,1,0,likely,undecided,undecided by eye
+NU0044,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,904.1961,2018-06-04,9,0.9572,0.1385,0.1199,0.1151,0.1177,0.1148,0.1100,0.1152,0.1259,0,30,0,1,1,likely,undecided,undecided by eye
+NU0045,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,1403.0014,2018-06-04,7,1.0276,0.1340,0.1308,0.1361,0.1529,0.1869,0.2869,0,0,0,43,0,0,2,likely,undecided,undecided by eye
+NU0046,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,1922.0110,2018-06-04,6,0.5555,0.1099,0.1056,0.1067,0.1056,0.1276,0,0,0,0,31,0,0,0,clear,undecided,undecided by eye
+NU0047,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,1933.3799,2018-06-04,5,0.4294,0.1044,0.1016,0.1025,0.1209,0,0,0,0,0,22,0,2,2,likely,undecided,undecided by eye
+NU0048,Blake Plateau,wat_bp_02,WAT_BP_02_180604_145617,2011.5379,2018-06-04,6,0.6348,0.1291,0.1238,0.1244,0.1273,0.1302,0,0,0,0,31,0,0,0,clear,undecided,undecided by eye
+NU0049,Cross Seamount,cross_a_02,Cross_A_02_060228_221813,1068.2756,2006-02-28,7,1.3047,0.2351,0.1856,0.1900,0.2264,0.2447,0.2229,0,0,0,22,0,0,0,clear,undecided,undecided by eye
+NU0050,Ladd Seamount,ladd_d_03,Ladd_D_03_090518_111115,2050.7514,2009-05-18,10,1.7163,0.2015,0.1917,0.1835,0.1952,0.1872,0.1902,0.1895,0.1915,0.1860,34,0,2,0,likely,call,even row among hunting clicks or unclear sound
+NU0051,Ladd Seamount,ladd_d_03,Ladd_D_03_090519_121115,1176.0011,2009-05-19,7,0.3933,0.0585,0.0633,0.0651,0.0652,0.0695,0.0718,0,0,0,18,0,2,1,likely,undecided,undecided by eye
+NU0052,Ladd Seamount,ladd_d_03,Ladd_D_03_090528_224230,543.6767,2009-05-28,6,1.3055,0.3323,0.3519,0.2376,0.1944,0.1892,0,0,0,0,22,0,0,1,likely,undecided,undecided by eye
+NU0053,Ladd Seamount,ladd_d_03,Ladd_D_03_090528_224230,1725.2392,2009-05-28,7,0.6485,0.1289,0.1228,0.1074,0.0907,0.0933,0.1054,0,0,0,17,0,0,0,clear,undecided,undecided by eye
+NU0054,Ladd Seamount,ladd_d_03,Ladd_D_03_090528_224230,1854.9224,2009-05-28,6,0.5279,0.1052,0.0960,0.0967,0.1064,0.1236,0,0,0,0,21,0,0,0,clear,undecided,undecided by eye
+NU0055,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_084230,987.5186,2009-05-29,6,0.5640,0.1120,0.1085,0.1077,0.1113,0.1246,0,0,0,0,27,0,1,2,likely,undecided,undecided by eye
+NU0056,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_084230,1072.7560,2009-05-29,7,0.6231,0.1318,0.1367,0.1386,0.0380,0.1164,0.0616,0,0,0,32,0,0,0,clear,undecided,undecided by eye
+NU0057,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_084230,1533.2568,2009-05-29,5,0.6012,0.1487,0.1392,0.1420,0.1713,0,0,0,0,0,26,0,1,2,likely,undecided,undecided by eye
+NU0058,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_084230,1753.3254,2009-05-29,9,1.1353,0.1375,0.1325,0.1236,0.1179,0.1201,0.2380,0.1247,0.1410,0,37,0,0,0,clear,undecided,undecided by eye
+NU0059,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_100000,1858.6990,2009-05-29,6,0.9724,0.1957,0.1869,0.1959,0.1816,0.2123,0,0,0,0,40,0,0,1,likely,undecided,undecided by eye
+NU0060,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_100000,1892.5228,2009-05-29,8,1.2490,0.1744,0.1638,0.1693,0.1703,0.1881,0.1844,0.1988,0,0,30,0,0,2,likely,undecided,undecided by eye
+NU0061,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_100000,1976.2086,2009-05-29,5,0.4357,0.0895,0.1013,0.1099,0.1351,0,0,0,0,0,27,0,1,1,likely,undecided,undecided by eye
+NU0062,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_100000,2039.9880,2009-05-29,6,0.6159,0.0643,0.0984,0.1341,0.1483,0.1707,0,0,0,0,29,0,2,1,likely,undecided,undecided by eye
+NU0063,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_100000,2052.9515,2009-05-29,8,2.1389,0.1519,0.1595,0.3708,0.7963,0.1400,0.1538,0.3666,0,0,42,0,0,0,clear,undecided,undecided by eye
+NU0064,Ladd Seamount,ladd_d_03,Ladd_D_03_090529_100000,2079.8729,2009-05-29,10,1.4944,0.3466,0.1641,0.1499,0.1071,0.0871,0.1114,0.1486,0.1768,0.2027,37,0,0,0,clear,undecided,undecided by eye
+NU0065,Ladd Seamount,ladd_d_03,Ladd_D_03_090530_083000,637.0327,2009-05-30,7,1.1704,0.5372,0.1528,0.1227,0.1117,0.1165,0.1296,0,0,0,40,0,0,0,clear,undecided,undecided by eye
+NU0066,Ladd Seamount,ladd_d_03,Ladd_D_03_090530_094230,445.4316,2009-05-30,6,1.4942,0.2154,0.1965,0.2463,0.3583,0.4777,0,0,0,0,35,0,0,0,clear,undecided,undecided by eye
+NU0067,Ladd Seamount,ladd_d_03,Ladd_D_03_090530_094230,1355.5555,2009-05-30,8,0.7774,0.0520,0.0647,0.0761,0.0844,0.0959,0.1159,0.2884,0,0,20,0,0,3,likely,undecided,undecided by eye
+NU0068,Ladd Seamount,ladd_d_03,Ladd_D_03_090603_213115,1823.4623,2009-06-03,6,0.7664,0.3680,0.1149,0.0894,0.0902,0.1039,0,0,0,0,17,0,1,0,likely,undecided,undecided by eye
+NU0069,Ladd Seamount,ladd_d_03,Ladd_D_03_090603_213115,1899.9633,2009-06-03,5,0.4844,0.1299,0.1225,0.1145,0.1176,0,0,0,0,0,27,0,1,0,likely,undecided,undecided by eye
+NU0070,Ladd Seamount,ladd_d_03,Ladd_D_03_090604_134345,1213.7767,2009-06-04,10,1.4962,0.1660,0.1699,0.1618,0.1621,0.1706,0.1630,0.1689,0.1699,0.1640,24,0,0,0,clear,undecided,undecided by eye
+NU0071,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_120230,30.5966,2009-06-12,7,1.1097,0.2246,0.1986,0.1607,0.1565,0.1619,0.2075,0,0,0,21,0,0,0,clear,undecided,undecided by eye
+NU0072,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_120230,541.6463,2009-06-12,7,1.2243,0.2468,0.2279,0.1738,0.1545,0.1704,0.2509,0,0,0,24,0,1,1,likely,undecided,undecided by eye
+NU0073,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_120230,578.6113,2009-06-12,6,1.0471,0.0749,0.0789,0.0817,0.3254,0.4862,0,0,0,0,24,0,0,0,clear,undecided,undecided by eye
+NU0074,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_120230,596.9228,2009-06-12,7,1.1691,0.2340,0.2222,0.1519,0.1396,0.1580,0.2633,0,0,0,21,0,1,0,likely,undecided,undecided by eye
+NU0075,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_120230,790.8077,2009-06-12,7,1.2077,0.2284,0.1880,0.1665,0.1786,0.1936,0.2525,0,0,0,23,0,1,0,likely,undecided,undecided by eye
+NU0076,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_120230,844.4221,2009-06-12,8,0.5868,0.0635,0.0725,0.0821,0.0841,0.0851,0.0953,0.1041,0,0,19,0,1,1,likely,undecided,undecided by eye
+NU0077,Ladd Seamount,ladd_d_03,Ladd_D_03_090612_132000,427.9834,2009-06-12,10,0.7002,0.0557,0.0721,0.0688,0.0735,0.0763,0.0737,0.0791,0.0836,0.1174,26,0,0,0,clear,undecided,undecided by eye
+NU0078,Ladd Seamount,ladd_d_03,Ladd_D_03_090617_160345,1268.3670,2009-06-17,5,0.4645,0.1138,0.1153,0.1118,0.1236,0,0,0,0,0,23,0,0,0,clear,undecided,undecided by eye
+NU0079,Ladd Seamount,ladd_d_03,Ladd_D_03_090629_145345,1289.5125,2009-06-29,9,1.7057,0.1850,0.1897,0.1871,0.1862,0.1884,0.1936,0.3873,0.1883,0,20,0,0,0,clear,undecided,undecided by eye
+NU0080,Ladd Seamount,ladd_d_03,Ladd_D_03_090629_145345,1761.9778,2009-06-29,5,0.3886,0.0714,0.0802,0.1123,0.1247,0,0,0,0,0,20,0,0,1,likely,undecided,undecided by eye
+NU0081,Ladd Seamount,ladd_d_03,Ladd_D_03_090730_005115,1725.2518,2009-07-30,5,1.2731,0.3192,0.0996,0.3333,0.5210,0,0,0,0,0,21,0,0,0,clear,undecided,undecided by eye
+NU0082,Ladd Seamount,ladd_d_03,Ladd_D_03_090730_005115,1731.5267,2009-07-30,5,1.0507,0.1805,0.4661,0.2015,0.2026,0,0,0,0,0,18,0,0,0,clear,undecided,undecided by eye
+NU0083,Ladd Seamount,ladd_d_03,Ladd_D_03_090730_020345,314.2831,2009-07-30,5,0.5336,0.0564,0.1316,0.1578,0.1879,0,0,0,0,0,22,0,0,0,clear,undecided,undecided by eye
+NU0084,Ladd Seamount,ladd_d_03,Ladd_D_03_090730_020345,1268.5556,2009-07-30,10,1.4789,0.0685,0.1715,0.1463,0.1381,0.1424,0.1610,0.1772,0.2002,0.2737,25,0,0,0,clear,undecided,undecided by eye
+NU0085,Point Sur,ps02,PtSur_02_stPS_070306_141845,1228.3398,2007-03-06,6,0.4966,0.0631,0.0545,0.0590,0.2610,0.0590,0,0,0,0,28,0,0,0,clear,undecided,undecided by eye
+NU0086,Point Sur,ps02,PtSur_02_stPS_070306_141845,1365.3325,2007-03-06,8,2.3931,0.3200,0.5191,0.3200,0.0946,0.3200,0.4105,0.4088,0,0,39,0,0,0,clear,undecided,undecided by eye
+NU0087,Point Sur,ps09,PS09_DL12_100427_150345,1502.5219,2010-04-27,7,0.5578,0.0800,0.0836,0.0800,0.0876,0.1019,0.1247,0,0,0,32,0,1,0,likely,undecided,undecided by eye
+NU0088,Point Sur,ps12,PS12_120128_003230,1902.1295,2012-01-28,7,0.6087,0.0890,0.0938,0.0963,0.1006,0.1080,0.1211,0,0,0,18,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0089,Point Sur,ps12,PS12_120223_061500,42.5153,2012-02-23,7,1.1879,0.1893,0.2019,0.2020,0.2021,0.1997,0.1929,0,0,0,36,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0090,Saipan,saipan_a_03,Saipan_A_03_130126_180230,887.2300,2013-01-26,7,0.9614,0.1294,0.1014,0.1244,0.4297,0.0853,0.0911,0,0,0,37,0,0,1,likely,undecided,undecided by eye
+NU0091,Saipan,saipan_a_03,Saipan_A_03_130126_184800,93.3096,2013-01-26,6,0.8659,0.0982,0.1401,0.4556,0.0813,0.0907,0,0,0,0,20,0,0,1,likely,undecided,undecided by eye
+NU0092,Saipan,saipan_a_03,Saipan_A_03_130126_184800,1115.9827,2013-01-26,5,0.3216,0.0534,0.0754,0.0895,0.1034,0,0,0,0,0,28,0,1,0,likely,undecided,undecided by eye
+NU0093,Saipan,saipan_a_05,Saipan_A_05_140720_111530,210.7874,2014-07-20,6,0.3306,0.0651,0.0697,0.0655,0.0629,0.0673,0,0,0,0,18,0,0,0,clear,undecided,undecided by eye
+NU0094,Saipan,saipan_a_05,Saipan_A_05_140720_111530,454.8673,2014-07-20,6,0.7115,0.0559,0.1533,0.1379,0.1615,0.2027,0,0,0,0,27,0,0,0,clear,undecided,undecided by eye
+NU0095,Saipan,saipan_a_07,Saipan_A_07_160812_165245,25.3894,2016-08-12,6,1.5212,0.1778,0.1791,0.1588,0.4060,0.5995,0,0,0,0,18,0,0,2,likely,undecided,undecided by eye
+NU0096,Saipan,saipan_a_07,Saipan_A_07_160812_165245,377.5027,2016-08-12,7,1.3349,0.2128,0.2370,0.1995,0.1786,0.1864,0.3206,0,0,0,22,0,1,2,likely,undecided,undecided by eye
+NU0097,Saipan,saipan_a_07,Saipan_A_07_160812_165245,410.2024,2016-08-12,5,0.7715,0.1677,0.1193,0.1285,0.3560,0,0,0,0,0,29,0,0,0,clear,undecided,undecided by eye
+NU0098,Southern California,socal29-e,SOCAL29E_sitE_081122_161115,122.8817,2008-11-22,7,1.2697,0.2024,0.2066,0.2139,0.2104,0.2093,0.2272,0,0,0,22,0,1,0,likely,call,even row among hunting clicks or unclear sound
+NU0099,Southern California,socal29-e,SOCAL29E_sitE_081122_161115,1134.7304,2008-11-22,7,0.5577,0.0676,0.0636,0.0699,0.0901,0.1190,0.1475,0,0,0,20,0,0,0,clear,undecided,undecided by eye
+NU0100,Southern California,socal29-e,SOCAL29E_sitE_081130_131345,2138.3706,2008-11-30,5,1.0188,0.2503,0.2523,0.2562,0.2599,0,0,0,0,0,32,0,0,1,likely,call,even row among hunting clicks or unclear sound
+NU0101,Southern California,socal29-e,SOCAL29E_sitE_081130_154345,1942.6602,2008-11-30,8,1.6114,0.2301,0.2391,0.2231,0.2324,0.2292,0.2267,0.2307,0,0,31,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0102,Southern California,socal29-e,SOCAL29E_sitE_081130_154345,2016.5518,2008-11-30,7,1.3224,0.2168,0.2237,0.2206,0.2326,0.2181,0.2106,0,0,0,28,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0103,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,525.7713,2008-11-30,5,1.0643,0.2602,0.2605,0.2679,0.2758,0,0,0,0,0,20,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0104,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,537.3420,2008-11-30,8,2.0429,0.3016,0.2890,0.2883,0.2826,0.2902,0.2837,0.3075,0,0,17,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0105,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,674.9023,2008-11-30,8,1.4358,0.2059,0.2057,0.2044,0.2022,0.2008,0.2061,0.2107,0,0,18,0,1,0,likely,call,even row among hunting clicks or unclear sound
+NU0106,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,826.7349,2008-11-30,8,1.3440,0.1947,0.1949,0.1929,0.1892,0.1898,0.1909,0.1917,0,0,20,0,2,0,likely,call,even row among hunting clicks or unclear sound
+NU0107,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,908.4939,2008-11-30,6,0.8571,0.1656,0.1717,0.1730,0.1700,0.1768,0,0,0,0,20,0,1,0,likely,call,even row among hunting clicks or unclear sound
+NU0108,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,944.4563,2008-11-30,5,0.7493,0.1891,0.1884,0.1883,0.1835,0,0,0,0,0,18,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0109,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1231.5285,2008-11-30,10,1.8514,0.1982,0.1991,0.2035,0.2036,0.2158,0.2073,0.2052,0.2108,0.2080,18,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0110,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1278.8187,2008-11-30,10,1.1270,0.1270,0.1230,0.1274,0.1252,0.1246,0.1246,0.1255,0.1252,0.1245,19,0,0,2,likely,call,even row among hunting clicks or unclear sound
+NU0111,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1326.5341,2008-11-30,9,1.5788,0.2043,0.2050,0.1977,0.1991,0.1998,0.1955,0.1894,0.1881,0,24,0,0,0,clear,undecided,undecided by eye
+NU0112,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1331.2368,2008-11-30,7,1.1805,0.1968,0.1956,0.1963,0.1954,0.1964,0.2001,0,0,0,20,0,0,1,likely,undecided,undecided by eye
+NU0113,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1341.8645,2008-11-30,7,1.1293,0.1944,0.1929,0.1923,0.1870,0.1819,0.1808,0,0,0,21,0,0,0,clear,call,even row among hunting clicks or unclear sound
+NU0114,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1345.9078,2008-11-30,7,1.0856,0.1851,0.1910,0.1798,0.1716,0.1752,0.1829,0,0,0,21,0,0,0,clear,undecided,undecided by eye
+NU0115,Southern California,socal29-e,SOCAL29E_sitE_081130_181345,1623.1431,2008-11-30,10,1.9397,0.0797,0.0730,0.1415,0.2194,0.8664,0.0876,0.0729,0.1483,0.2509,23,0,0,0,clear,undecided,undecided by eye
+NU0116,Wake Island,wake_s_01,Wake_S_01_100328_011959,1702.0579,2010-03-28,8,1.5567,0.2094,0.2182,0.2206,0.2178,0.2339,0.2250,0.2318,0,0,28,0,0,1,likely,call,even row among hunting clicks or unclear sound

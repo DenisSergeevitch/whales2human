@@ -1,0 +1,8 @@
+codas with a successor in their recording 3621 · recordings 203 · days 13 · callers in a recording 472
+long codas 563 from 1.2741 s · front-heavy 282 · others 281
+share followed by another caller 0.6183
+R only: AUC 0.5332, printed 0.527 · same caller and recording 0.5169 (0.4863 to 0.5476) · CALLER AND RECORDING
+R + duration/density: AUC 0.5884, printed 0.589 · same caller and recording 0.5227 (0.4969 to 0.5484) · CALLER AND RECORDING
+timing without R: AUC 0.6003, printed 0.607 · same caller and recording 0.5422 (0.5197 to 0.5647) · FORM
+full timing + R: AUC 0.6090, printed 0.612 · same caller and recording 0.5402 (0.5119 to 0.5685) · FORM
+front-heavy 0.5709, others 0.3843 · same caller and recording +0.0302 (-0.2313 to +0.2917) · UNDECIDED
