@@ -1,6 +1,6 @@
 # One monitored speaker can yield two repeatable patterns of arrival delays
 
-2 January 2027 · @ivanbaluta · exploratory instrument control · [Plan before extraction](https://github.com/ivanbaluta/whales2human/blob/d737be7686b53444e9f622c91704b87272f7a4f7/experiments/single-broadcast/plan.md) · [Counts and all reversals](../../experiments/single-broadcast/results.txt)
+2 January 2027 · @ivanbaluta · T-5828 · [#5828](https://github.com/DenisSergeevitch/whales2human/pull/5828) · exploratory instrument control · [Plan before extraction](https://github.com/ivanbaluta/whales2human/blob/d737be7686b53444e9f622c91704b87272f7a4f7/experiments/single-broadcast/plan.md) · [Counts and all reversals](../../experiments/single-broadcast/results.txt)
 
 **The early peak in one piece of a broadcast tended to resemble the early peak in another piece, and likewise for the late peaks.** The original grouping scored **69.44%** against 50% for random pairing, with one vote per transmission and half credit for ties. Only 27 of 51 scheduled transmissions qualified. Both negative controls had zero complete pairs in 190 attempts each.
 
