@@ -384,6 +384,8 @@ def render_theory(res: Dict[str, Any]) -> str:
         "",
         headline,
         "",
+        "> **Note, 2027-01-02.** The pooled mean below no longer excludes 0 with a Hartung-Knapp interval: beta -0.09 to +0.57 on 12 groups, and -0.57 to +0.85 with the seven Pacific clans counted as one. That the mean is above 0 is **no longer shown**. The verdict does not change. The old numbers stay below. [Recount](../../experiments/few-group-intervals/README.md) ([#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650)), exploratory.",
+        "",
         f"- **Owner:** @lebedevilya with Antigravity · **Date:** 2026-12-29 · **PR:** [#5003](https://github.com/DenisSergeevitch/whales2human/pull/5003) · "
         f"**Frozen plan:** [`plan.md`](../../experiments/terminal-gap-ratio-scaling/plan.md) (`{plan_short}` / `{plan_sha}`)",
         "- **Report & code:** [`report.md`](../../experiments/terminal-gap-ratio-scaling/report.md) · "

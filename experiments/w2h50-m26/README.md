@@ -28,3 +28,5 @@ Known beforehand were 484 decisions, 230 marked pursuits within 120 seconds, 10/
 * `contrasts.csv` gives onset and other pursuit counts a and c over n1 and n0. The full row uses `none`. Signs use exact fractions before decimal export.
 
 Expect D −4.2441 pp, M −2.1411 pp and composition −2.1030 pp. Omitting 2019-09-01 reverses both, omitting 2019-09-16 reverses M alone. Four of six encounter differences are positive. Sparse onsets and repeated search trains limit interpretation. These contrasts neither estimate predictive gain nor establish communication, causality or independent replication.
+
+[Clock sensitivity](clocks.md) · [#5684](https://github.com/DenisSergeevitch/whales2human/pull/5684) · @691354-sudo with OpenAI Codex. Rebuilding the six tables from the underlying marks reproduces both estimates. Applying offsets suggested by later ship pings changes the pooled sign even on the same 484 decisions.

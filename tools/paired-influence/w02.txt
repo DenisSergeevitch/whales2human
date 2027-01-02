@@ -1,0 +1,14 @@
+mode hits margin 0
+cases 45 groups 7 better 3 worse 2 tied 40
+per_case reference 14/15 candidate 43/45 gain 1/45
+  minimum removals 1 witness ['2015-03-02']
+per_group reference 241/252 candidate 35/36 gain 1/63
+  minimum removals 1 witness ['2015-03-02']
+group | n | better | worse | tied | mean gain | case gain without | group gain without
+'2014-04-16' | 2 | 0 | 0 | 2 | 0 | 1/43 | 1/54
+'2014-04-24' | 3 | 0 | 0 | 3 | 0 | 1/42 | 1/54
+'2014-04-29' | 2 | 0 | 0 | 2 | 0 | 1/43 | 1/54
+'2015-03-02' | 9 | 2 | 1 | 6 | 1/9 | 0 | 0
+'2015-03-19' | 7 | 0 | 0 | 7 | 0 | 1/38 | 1/54
+'2015-03-26' | 10 | 0 | 0 | 10 | 0 | 1/35 | 1/54
+'2015-03-31' | 12 | 1 | 1 | 10 | 0 | 1/33 | 1/54

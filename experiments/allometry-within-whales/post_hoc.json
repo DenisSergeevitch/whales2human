@@ -1,0 +1,144 @@
+{
+ "whales": [
+  "5151",
+  "5560",
+  "5722",
+  "5727",
+  "5979",
+  "6035",
+  "6058"
+ ],
+ "codas_used": 1098,
+ "duration_by_kind": {
+  "1+1+3": {
+   "codas": 532,
+   "median_s": 1.194672
+  },
+  "other_5_clicks": {
+   "codas": 243,
+   "median_s": 0.3417
+  },
+  "6_or_more_clicks": {
+   "codas": 263,
+   "median_s": 0.7003
+  }
+ },
+ "without_113": {
+  "entering": [
+   "5151",
+   "5560",
+   "5722",
+   "5727",
+   "5979",
+   "6035",
+   "6058"
+  ],
+  "re": [
+   0.386535,
+   -0.199413,
+   0.972483
+  ],
+  "tau2": 0.363492,
+  "date_boot": [
+   0.443163,
+   0.137536,
+   0.718224
+  ],
+  "loo": {
+   "5151": 0.466462,
+   "5560": 0.416719,
+   "5722": 0.165351,
+   "5727": 0.350787,
+   "5979": 0.380793,
+   "6035": 0.399539,
+   "6058": 0.450752
+  },
+  "plain_mean": [
+   0.390367,
+   -0.000216,
+   0.780951
+  ],
+  "dates": 21,
+  "codas": 565,
+  "small": false,
+  "verdict": "HOLDS",
+  "groups": {
+   "5151": {
+    "codas": 100,
+    "dates": 6,
+    "eff_dates": 6,
+    "eff_codas": 100,
+    "off_mode": 39,
+    "alpha": -0.093556,
+    "se": 0.197064,
+    "enters": true
+   },
+   "5560": {
+    "codas": 80,
+    "dates": 5,
+    "eff_dates": 5,
+    "eff_codas": 80,
+    "off_mode": 29,
+    "alpha": 0.220563,
+    "se": 0.103123,
+    "enters": true
+   },
+   "5722": {
+    "codas": 158,
+    "dates": 3,
+    "eff_dates": 3,
+    "eff_codas": 158,
+    "off_mode": 29,
+    "alpha": 1.170865,
+    "se": 0.065018,
+    "enters": true
+   },
+   "5727": {
+    "codas": 73,
+    "dates": 4,
+    "eff_dates": 3,
+    "eff_codas": 72,
+    "off_mode": 32,
+    "alpha": 0.653041,
+    "se": 0.350039,
+    "enters": true
+   },
+   "5979": {
+    "codas": 60,
+    "dates": 4,
+    "eff_dates": 4,
+    "eff_codas": 60,
+    "off_mode": 17,
+    "alpha": 0.426953,
+    "se": 0.306758,
+    "enters": true
+   },
+   "6035": {
+    "codas": 43,
+    "dates": 3,
+    "eff_dates": 3,
+    "eff_codas": 43,
+    "off_mode": 22,
+    "alpha": 0.313114,
+    "se": 0.153125,
+    "enters": true
+   },
+   "6058": {
+    "codas": 52,
+    "dates": 4,
+    "eff_dates": 4,
+    "eff_codas": 52,
+    "off_mode": 16,
+    "alpha": 0.041592,
+    "se": 0.048105,
+    "enters": true
+   }
+  }
+ },
+ "ec1_regular_codas": 1627,
+ "ec1_regular_labels": {
+  "5R1": 788,
+  "4R2": 298,
+  "5R2": 238
+ }
+}

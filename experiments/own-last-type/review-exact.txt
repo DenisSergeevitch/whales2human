@@ -1,0 +1,13 @@
+calls without a row in S19A 106 · of these with the conversation of their neighbours 94 · without one 12
+both-copies rule: pairs 1095 · of one type 955
+  own, as planned   seen 0.1536 · shuffled 0.1322 · p 0.0002
+  own, one whale    seen 0.1536 · shuffled 0.1446 · p 0.0538 by 9999 shuffles · can change 61 in 13 groups · EXACT p 0.04927 (140 tables)
+  exact p without one date: 0.0062 (2016-05-12) to 0.2915 (2015-03-26), .05 or less in 8 of 12
+  second whale wears the tag: exact p 0.0417
+  second whale is another: exact p 0.2863
+stricter, either copy: pairs 1093 · of one type 953
+  own, as planned   seen 0.1536 · shuffled 0.1323 · p 0.0002
+  own, one whale    seen 0.1536 · shuffled 0.1446 · p 0.0485 by 9999 shuffles · can change 61 in 13 groups · EXACT p 0.04927 (140 tables)
+  exact p without one date: 0.0062 (2016-05-12) to 0.2915 (2015-03-26), .05 or less in 8 of 12
+  second whale wears the tag: exact p 0.0417
+  second whale is another: exact p 0.2863

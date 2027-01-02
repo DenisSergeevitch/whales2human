@@ -1,0 +1,7 @@
+300 made-up worlds each, 499 shuffles. Share with p <= .05 for every shuffle, then the three readings of the plan
+nobody minds a call    mix 0.283 own 0.090 own+down 0.060 own+talk 0.040 | explained 0.927 undecided 0.053 more 0.020
+nobody, shared mood    mix 1.000 own 1.000 own+down 1.000 own+talk 1.000 | explained 0.000 undecided 0.000 more 1.000
+3% copies              mix 0.617 own 0.477 own+down 0.437 own+talk 0.317 | explained 0.510 undecided 0.330 more 0.160
+5% copies              mix 0.813 own 0.707 own+down 0.677 own+talk 0.567 | explained 0.283 undecided 0.327 more 0.390
+10% copies             mix 0.983 own 0.980 own+down 0.963 own+talk 0.913 | explained 0.020 undecided 0.137 more 0.843
+15% copies             mix 1.000 own 0.997 own+down 0.997 own+talk 0.990 | explained 0.003 undecided 0.007 more 0.990

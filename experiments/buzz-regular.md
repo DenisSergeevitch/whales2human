@@ -109,6 +109,8 @@ model. Different comparisons may use different completions.
 | C−F | −.032481 to +.017262 | −.007359 to +.030495 |
 | H−F | −.016808 to +.024985 | −.017483 to +.014898 |
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* This test counts a case as unknown if the next train is a doubtful one (at most 5 clicks, or more than 5 a second; the table's authors leave these out). If such trains are left out *before* the next one is looked for, 4 and 10 remain unknown in place of 24 and 31. C−F then lies between −.0056 and −.0007 on July 1 and between +.0001 and +.0131 on July 5: C does better than F on one date and worse on the other, whatever the unknown ones were. In none of 20 copies that lack as many trains drawn by lot, and in none of 20 more that keep the doubtful ones, do these bounds leave out zero. R−F stays below zero on both dates ([T-5512](../experiments/norway-trains/README.md)).
+
 R's probability is always at least F's. Assigning every unknown late
 maximizes R−F. Only 15 and 9 of the unknowns affect this contrast.
 The largest individual changes are .005263 on `182b` (e.g. row 28)
