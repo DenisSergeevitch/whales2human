@@ -12470,6 +12470,8 @@ Expect `primary 714 0.03755979 0.03910743 0.03933636 0.03926387` for B alone, co
 
 [T-5527 · Mistimed links with a stationary fit](../theories/current/shifted-point.md) · [Plan](shifted-point/plan.md) · [Replay](../theories/current/shifted-point.md#replay) · [Results](shifted-point/results.txt) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527)
 
+[T-5855 · Timing and pulse disagreement](../theories/failed/local-pulse.md) · [#5855](https://github.com/DenisSergeevitch/whales2human/pull/5855) · [Plan](local-pulse/plan.md) · [Replay](../theories/failed/local-pulse.md#replay) · [Results](local-pulse/results.json). Expect 138 matched units and +3.54 points over exchange.
+
 [T-5744 · Shape and pulse order on seven trains](../theories/current/wave-match.md) · [Plan](wave-match/plan.md) · [Replay](../theories/current/wave-match.md#replay) · [Results](wave-match/results.txt) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744)
 
 ## Changing the older mean while holding recent noise fixed

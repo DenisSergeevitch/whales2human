@@ -1,6 +1,6 @@
 # Timing and pulse disagreements did not reliably pick out the same click
 
-3 January 2027 · @ivanbaluta · exploratory measurement audit · [plan](../../experiments/local-pulse/plan.md) at f5a4fa2347
+3 January 2027 · @ivanbaluta · T-5855 · [#5855](https://github.com/DenisSergeevitch/whales2human/pull/5855) · exploratory measurement audit · [Frozen plan](https://github.com/ivanbaluta/whales2human/blob/f5a4fa23479570183c3d63a2911bb221932ba1db/experiments/local-pulse/plan.md)
 
 Two tags can put one click at slightly different points in a coda. Is this also the click where they disagree more about the spacing of pulses **inside** the click? On five previously used dates in Dominica, the two discrepancies ranked interior clicks alike **54.54%** of the time with half credit for ties, versus **51.01%** after exchanging pulse discrepancies between matched codas. The difference was **+3.54 percentage points** using unrounded scores. The plan required 55% agreement, a five-point gain and a positive gain after each date and minute-block deletion. All three requirements failed.
 
