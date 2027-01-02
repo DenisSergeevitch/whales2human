@@ -5,6 +5,8 @@
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
 [T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
 
+[T01 · Which search restarts helped?](restart-specificity.md) · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · Matching both movement signs leaves only 12 schedules on the close encounter.
+
 [T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.
 
 [T02 · Frequency balance and the next click](sparring-spectrum-gap.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · Adding the other track’s spectral balance raised timing error from 40.11 to 43.03 ms off Mauritius.
@@ -82,6 +84,8 @@
 [T-4566 · After a track first appears, no demonstrated extra closing towards it](resident-turn-newcomer.md)
 
 [T-1522 · Recent neighbour course and focal turns](adeon-neighbour-course-bend-retention.md) · [#5403](https://github.com/DenisSergeevitch/whales2human/pull/5403). The fixed forecast lost to both controls on 54 cases.
+
+[T-2748 · Overlap after a slow series](slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · Among 766 pairs only 133 could change overlap by rotating one train. The fixed increase worsened the forecast.
 
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
 
@@ -450,6 +454,8 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-3839 · Partner buzz clustering and stroke effort](paired-buzz-clustering.md) | 815 forecasts: adding adjacency to dose and recency worsened held-date loss; wearer-only beat both. All four fitted signs opposite expectation. [All 499 rotations include impossible histories. Shared minutes fix adjacency in 815/815 windows](paired-buzz-clustering.md#which-rotated-histories-are-possible). [Single-dive moves](buzz-dive-control.md) left every cue fixed even after freeing timing. | New nearby synchronized pairs, verified arrivals and matched prey/prior stroke timing. |
 | [T-3851 · Group pace agreement](group-pace-agreement.md) | Three live-trio rules under-supported, and two live-peer surprises lose to earlier-group context and historical decoy on 284 forecasts over 97 dates. | Fresh, verified trio tracks and receiver coverage; do not infer no response from missing marks. |
 | [T-297 · Which side adds inward speed?](which-side.md) | Listener 3/9, motion history 6/9, listener eight seconds earlier 3/9. | Two separate pressure records and the missing horizontal speed bounds. |
+| [T-297 · Paired onset](paired-onset.md) | 0/3 listener wins retain a post-click break. B, A and earlier B pass once each over nine links. | Adding half a second of prior pressure reverses two comparisons with smooth acceleration. |
+| [T01 · Restarts from click lists](restart-bridge.md) | Recovered 1/7 annotated restarts and 1/4 pauses after screening. Brier .13450 to .13557 on four other dates. | One opening appeared on both lists while only B had a regular-click annotation. |
 | [T-1362 · Gulf departure warnings](gulf-warning.md) | Two hits in eleven warnings, two in ten after a two-minute delay. | Check prior descent and arrival times on new pairs. [#3746](https://github.com/DenisSergeevitch/whales2human/pull/3746) |
 | [T-293 · A rise travels across tags](tilt-transfer.md) | 13/39 opposite signs. Stable posture under clock shifts left every matched comparison tied with swaps. | Measure both bearings and direct paths through each call. |
 | [T02 · A larger two-band change during overlap](band-matching.md) | On the same 59 calls, rematching one case flips the date mean. | Fix the controls before scoring new direct arrivals. |
