@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5947 · Using the previous block’s winner lowers average echo-delay loss from 204.75 to 169.08 ms](../theories/current/echo-handover.md) · [#5947](https://github.com/DenisSergeevitch/whales2human/pull/5947) · [Plan](echo-handover/plan.md) · [Code](echo-handover/analysis.py) · [Output](echo-handover/result.txt) · The switching rule scored 120.20 and 217.97 ms on two dates. Always using the path gave 204.09 and 205.42 ms. History alone gave 120.20 and 301.95 ms.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.

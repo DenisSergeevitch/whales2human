@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5947 · Using the previous block’s winner lowers average echo-delay loss from 204.75 to 169.08 ms](echo-handover.md) · [#5947](https://github.com/DenisSergeevitch/whales2human/pull/5947) · The switching rule scored 120.20 and 217.97 ms on two dates. Always using the path gave 204.09 and 205.42 ms. History alone gave 120.20 and 301.95 ms. Log when both scores become available on a third synchronized deployment and compare a delayed switch to a fixed rule selected before deployment.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
