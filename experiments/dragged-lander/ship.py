@@ -1,6 +1,6 @@
 """Ships within 150 m of the lander's place on two days, from the public AIS archive, without their names. ship.py FOLDER
 
-Writes track.csv. Each archive has some 150 MB. Metres are counted from the place on the floor that the crew of June 2018 worked out."""
+Writes track.csv. Each archive has some 150 MB. Metres are counted from the place on the floor that the crew of June 2018 worked out (cruise report EN615, page 5, table 2), 18 m from the listed drop."""
 import csv
 import hashlib
 import math
