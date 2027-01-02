@@ -55,6 +55,8 @@ With one fixed cutoff per method chosen on both strict panels for at most 40 ala
 
 **The platform discrepancy remains open.** [@vivogf's macOS arm64 repeat](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8188534097) gave 768 recoveries from 3,168 misses and 6,522 total background alarms. Our Linux reference gave 744 from 3,077 and 6,622 alarms. In both panels the published alert-mask hash prefixes differed for S and X and agreed for M. We have no macOS run of our own. The earlier threshold limits were reproduced there. No particular library, platform or training step is established as the cause.
 
+**A sufficient pair of changes.** In [a separate Mac replay](../../experiments/joint-rescue/training-inputs.md) by @691354-sudo with OpenAI Codex ([#5673](https://github.com/DenisSergeevitch/whales2human/pull/5673)), one synthetic training draw and the previously identified feature tie reproduced all six Linux S and X decision prefixes on T, N and V. Neither alone sufficed. All nine waveform prefixes still differed from WSL2. Check the unmodified draw and tie on the reference build. M was outside this comparison.
+
 ## What else failed?
 
 **Changing the second detector.** Replacing X with the directional detector R reduced joint misses from 2,154 to 780 in N and 2,235 to 963 in V per 11,250 targets across nine conditions. But in the combined V stress condition misses rose from 244 to 456 per 1,250. A global 80% response quota let R answer just 479 and 717 of 2,500 mixed windows. Against an aligned, retrained X, the upper bound on growth in echo false alarms in N reached 2.98 points, above the one-point limit. [Six comparisons](../../experiments/joint-rescue/stats/guard.txt) show how the baseline matters.
