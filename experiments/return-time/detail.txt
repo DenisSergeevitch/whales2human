@@ -1,0 +1,26 @@
+tags 17 marks 430644 in wear 411212 valid seconds 462279
+cut -5 lost 0 added 0
+cut 5 lost 0 added 0
+constant 900 MAE 50.54819 B features only 43.93376
+condition count dates spells returns weight conditional saving contribution seconds
+returned 121 7 44 121 0.236049 -0.32277 -0.07619
+capped 530 7 56 0 0.763951 0.31412 0.23997
+under10 617 7 59 115 0.951419 0.67103 0.63843
+10to30 17 5 15 4 0.021342 -15.61734 -0.33331
+30plus 17 6 15 2 0.027239 -5.18871 -0.14133
+gap >=30 by date, rows, returns, contribution
+sw14_106 1 0 -0.01941
+sw14_114 9 0 -0.07767
+sw14_119 2 1 0.02107
+sw15_061 1 0 -0.02984
+sw15_078 3 0 -0.02255
+sw15_090 1 1 -0.01294
+sw15_100 0 0 0.00000
+with terminal climb in same spell 16 by decision 0 by last mark 0 next 120s 0
+A rising >=5m before last mark 13 A resumed by decision 0
+earliest crossing s 313
+unique last marks 15 A rising, A classified, A already on final rise, B classified, B starts within 120s 11 15 12 14 0
+RMSE base and fresh 85.66409 85.30722
+B features only, MAE history and fresh 43.93376 44.17812
+cap 600 MAE base and fresh 12.02489 12.03905
+cap 300 MAE base and fresh 0.00000 0.00000

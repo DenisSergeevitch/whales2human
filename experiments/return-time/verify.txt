@@ -1,0 +1,4 @@
+tags 17 marks 430644 in wear 411212 valid seconds 462279
+verified features and targets 651
+verified ridge fits 21 tolerance 1e-7 s
+distinct long gaps, A already on final rise, B later than 120s 15 12 14
