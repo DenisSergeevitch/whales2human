@@ -140,6 +140,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-5948 · At least 105 of 1,500 near injections met both single-call checks but missed the Hawaii pair criterion](pair-after-detection.md) · [#5948](https://github.com/DenisSergeevitch/whales2human/pull/5948) · For close directions the published margins require 105–166 unretained double matches within one second, against 81–85 at 3–10 seconds. Report shared-candidate failures, wrong delay classes and timing failures separately on a new set of injections.
+
 [T-5599 · Does the coda finder hide whales that start calling together off Hawaii?](overlap-loss.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) · No, not enough to matter: for callers less than 4 degrees apart it finds planted joint starts 0.93 times as often (0.87 to 0.99) as planted starts 3 to 10 s apart. Below 0.75 it could hide joining of the tags' size. A check of an instrument, no claim about whales.
 
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.

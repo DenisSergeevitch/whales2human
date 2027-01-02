@@ -91,6 +91,8 @@
 
 [T-4060 · Station 16 in winter](winter-pace/README.md) · [#5633](https://github.com/DenisSergeevitch/whales2human/pull/5633) · [Plan](winter-pace/plan.md) · Run `python3 winter.py score` in `experiments/winter-pace` with numpy. Expect `NOT THERE AT THE SIZE OF SUMMER`.
 
+[T-5948 · At least 105 of 1,500 near injections met both single-call checks but missed the Hawaii pair criterion](../theories/current/pair-after-detection.md) · [#5948](https://github.com/DenisSergeevitch/whales2human/pull/5948) · [Plan](pair-after-detection/plan.md) · [Code](pair-after-detection/analysis.py) · [Output](pair-after-detection/result.txt) · For close directions the published margins require 105–166 unretained double matches within one second, against 81–85 at 3–10 seconds.
+
 [T-5626 · FK01 background](../theories/failed/fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions. [Replay](fk01-turnover/check.py) · [Plan](fk01-turnover/plan.md)
 
 [F04 and W02 · Tag 133a on the right clock](dive-state-clock/README.md) · [#5693](https://github.com/DenisSergeevitch/whales2human/pull/5693) · Two finished tests with a known clock fault put right. [Rebuild](dive-state-clock/rebuild.py) · [Output](dive-state-clock/result.txt). Expect .395 against .084 bits for F04 and 16 of 20 for W02.
