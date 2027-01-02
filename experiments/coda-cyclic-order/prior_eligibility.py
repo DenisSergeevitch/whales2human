@@ -100,4 +100,3 @@ def pac(path,map_path):
  wb.close();qc['days_doubled']=len(invalid_days);qc['days_small']=len(below)
  assert sum(v for k,v in qc.items() if not k.startswith('days_'))+sum(map(len,kept.values()))==len(all_rows)
  return kept,{'excluded':dict(qc),'bad_dates':invalid_days,'small_dates':len(below)}
-

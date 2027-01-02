@@ -7,7 +7,7 @@ from scipy.special import logsumexp
 import prior_eligibility as old
 PLAN='1899fafeeea0d1961f550f3619b5d91a5920a312cefcf41c5201c4e9be03a601'
 PRIOR='a1de77683a7683248a9296ac1e709d5ce81bc91530a7b328c5cb5b9e184f83ef'
-ELIGIBILITY='0ac3c99aac5d646e964853dc9effa0272388185acc50fd736e8eaf32b4581769'
+ELIGIBILITY='c49144ba4bf3ed229db6dbe687ba3e5893d780d4b4c302b07f5d7943b489f15c'
 P=list(itertools.permutations(range(4)));PI=np.array(P);idx={p:i for i,p in enumerate(P)}
 rot=[tuple(np.roll(np.arange(4),-i)) for i in range(4)]
 revrot=[tuple(3-np.array(r)) for r in rot]

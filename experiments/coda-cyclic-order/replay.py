@@ -9,8 +9,8 @@ def run():
  assert repo not in (d,*d.parents),'Input directory must be outside repository.'
  check(H/'protocol/CYCLIC-ORDER.md','1899fafeeea0d1961f550f3619b5d91a5920a312cefcf41c5201c4e9be03a601')
  check(H/'protocol/PRE-SCORE-NOTE.md','09644f50f05c1ba337b5c65e003fc570a4d69e0a5dbf2f3632b5e150f196b86c')
- check(H/'cyclic.py','e05b006d3fbf83a9d21933894ab6e2029d5afab87a1fe4df787a06b524a33ec2')
- check(H/'prior_eligibility.py','0ac3c99aac5d646e964853dc9effa0272388185acc50fd736e8eaf32b4581769')
+ check(H/'cyclic.py','080eebf9207e79f6e974856cb325bc4cce6d050270c8a7ef86e98e1735fd8075')
+ check(H/'prior_eligibility.py','c49144ba4bf3ed229db6dbe687ba3e5893d780d4b4c302b07f5d7943b489f15c')
  env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1'}
  def sub(script,argv):
   raw=subprocess.check_output([sys.executable,'-B',str(H/script),*map(str,argv)],cwd=H,env=env)
