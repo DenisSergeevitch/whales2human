@@ -1,0 +1,70 @@
+rows, flags, no direct link: 3840 3840 41
+successors, rhythm 2, long, cuts: 3621 2250 563 1.27406955 0.6801075494
+high {'calls': 282, 'next different': 161, 'next by end': 96, 'next different by end': 96}
+low {'calls': 281, 'next different': 108, 'next by end': 65, 'next different by end': 65}
+removed, in stages: {'bout boundary': 6, 'no previous': 60, 'overlap both': 1, 'overlap next': 147, 'overlap previous': 48, 'start tie': 2, 'suspect triple': 119}
+
+ available n/groups, mixed n/groups: 495 114 275 41
+cells (P,F) 00 01 10 11 high then low: 66 39 33 116 122 39 26 54
+cells (P,F) 00 01 10 11 high then low: 40 16 16 60 43 33 20 47
+pooled w=123.6646 F=+22.4344 P=+25.4664 F-P=-3.0320
+within w=49.1271 F=+4.3033 P=+19.5831 F-P=-15.2799
+061 55 w=1.5897 F=-19.3548 P=+33.8710 F-P=-53.2258
+078 42 w=4.1708 F=+24.9750 P=+22.6773 F-P=+2.2977
+085 66 w=7.3124 F=+11.2935 P=+27.3359 F-P=-16.0424
+090 159 w=25.2774 F=-8.1730 P=+10.9295 F-P=-19.1025
+091 3 no weight
+100 43 w=8.6768 F=+29.0454 P=+45.8091 F-P=-16.7637
+106 6 no weight
+114 23 w=0.5000 F=+100.0000 P=+0.0000 F-P=+100.0000
+119 62 no weight
+133 36 w=1.6000 F=-25.0000 P=-37.5000 F-P=+12.5000
+omit 114 w=48.6271 F=+3.3193 P=+19.7845 F-P=-16.4652
+omit 061 w=47.5374 F=+5.0944 P=+19.1053 F-P=-14.0109
+omit 078 w=44.9563 F=+2.3854 P=+19.2961 F-P=-16.9107
+omit 085 w=41.8148 F=+3.0808 P=+18.2274 F-P=-15.1466
+omit 090+091 w=23.8497 F=+17.5264 P=+28.7548 F-P=-11.2284
+omit 097+100 w=40.4504 F=-1.0040 P=+13.9576 F-P=-14.9616
+omit 133+134 w=47.5271 F=+5.2897 P=+21.5048 F-P=-16.2151
+
+ primary n/groups, mixed n/groups: 299 90 105 18
+cells (P,F) 00 01 10 11 high then low: 66 15 23 23 122 21 20 9
+cells (P,F) 00 01 10 11 high then low: 33 4 8 6 34 10 7 3
+pooled w=73.0569 F=+12.4794 P=+19.3600 F-P=-6.8806
+within w=19.1192 F=-4.6742 P=+13.0810 F-P=-17.7552
+061 21 no weight
+078 22 w=1.6667 F=+10.0000 P=+30.0000 F-P=-20.0000
+085 35 w=2.0500 F=+2.4390 P=+4.8780 F-P=-2.4390
+090 91 w=9.6564 F=-21.2958 P=+8.1121 F-P=-29.4079
+100 24 w=4.9461 F=+19.1278 P=+22.5966 F-P=-3.4688
+106 6 no weight
+114 11 no weight
+119 62 no weight
+133 27 w=0.8000 F=+0.0000 P=+0.0000 F-P=+0.0000
+omit 078 w=17.4525 F=-6.0755 P=+11.4653 F-P=-17.5408
+omit 085 w=17.0692 F=-5.5285 P=+14.0662 F-P=-19.5947
+omit 090+091 w=9.4627 F=+12.2876 P=+18.1517 F-P=-5.8641
+omit 097+100 w=14.1731 F=-12.9806 P=+9.7603 F-P=-22.7408
+omit 133+134 w=18.3192 F=-4.8783 P=+13.6523 F-P=-18.5306
+example P F and [left,center,right,high] 0 0 [(1423, 1424, 1425, 0)]
+example P F and [left,center,right,high] 0 1 [(1424, 1425, 1426, 0)]
+example P F and [left,center,right,high] 1 0 [(1432, 1433, 1434, 0)]
+example P F and [left,center,right,high] 1 1 [(1449, 1450, 1451, 1)]
+
+ guard n/groups, mixed n/groups: 180 58 55 8
+cells (P,F) 00 01 10 11 high then low: 39 10 13 17 66 15 15 5
+cells (P,F) 00 01 10 11 high then low: 20 2 3 1 21 6 2 0
+pooled w=44.3278 F=+14.3752 P=+18.1727 F-P=-3.7975
+within w=9.6833 F=-2.5818 P=+24.7849 F-P=-27.3666
+061 17 no weight
+078 19 w=0.8333 F=-40.0000 P=-20.0000 F-P=-20.0000
+085 31 w=1.3000 F=-15.3846 P=+46.1538 F-P=-61.5385
+090 45 w=4.6167 F=-19.8556 P=+10.8303 F-P=-30.6859
+100 17 w=2.9333 F=+40.9091 P=+50.0000 F-P=-9.0909
+114 11 no weight
+119 19 no weight
+133 21 no weight
+omit 078 w=8.8500 F=+0.9416 P=+29.0019 F-P=-28.0603
+omit 085 w=8.3833 F=-0.5964 P=+21.4712 F-P=-22.0676
+omit 090+091 w=5.0667 F=+13.1579 P=+37.5000 F-P=-24.3421
+omit 097+100 w=6.7500 F=-21.4815 P=+13.8272 F-P=-35.3086

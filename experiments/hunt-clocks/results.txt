@@ -1,0 +1,170 @@
+As printed, including row 4922
+Records, hunts, starts 44 686 10057
+sw05_199c tags in offset order sw05_199a sw05_199b sw05_199c
+  2005-07-18 sw05_199a W0 0.88163181 W1 1.00000000 donors 38 skipped 0/0
+  2005-07-18 sw05_199b W0 0.66746328 W1 1.00000000 donors 38 skipped 1/0
+  2005-07-18 sw05_199c W0 0.44213335 W1 1.00000000 donors 38 skipped 1/0
+  sw05_199a -> sw05_199b 63/93 kept 91..96 valid 601/601
+  sw05_199b -> sw05_199a 167/201 kept 201..201 valid 601/601
+  sw05_199a -> sw05_199c 47/87 kept 87..88 valid 601/601
+  sw05_199c -> sw05_199a 227/243 kept 243..243 valid 601/601
+  sw05_199b -> sw05_199c 38/173 kept 173..173 valid 601/601
+  sw05_199c -> sw05_199b 171/240 kept 240..240 valid 601/601
+  directions 6, assignments 270901, min (0, 285, 299), max (300, 0, 62)
+sw17_182a tags in offset order sw17_182a sw17_182b
+  2017-07-01 sw17_182a W0 0.60753864 W1 1.00000000 donors 39 skipped 0/0
+  2017-07-01 sw17_182b W0 0.97776519 W1 1.00000000 donors 39 skipped 2/0
+  sw17_182a -> sw17_182b 78/79 kept 78..80 valid 0/601
+  sw17_182b -> sw17_182a 52/88 kept 88..88 valid 601/601
+  directions 1, assignments 601, min (0, 183), max (300, 0)
+sw17_186b tags in offset order sw17_186a sw17_186b
+  2017-07-05 sw17_186a W0 0.75645317 W1 1.00000000 donors 39 skipped 0/0
+  2017-07-05 sw17_186b W0 0.58178721 W1 1.00000000 donors 39 skipped 0/0
+  sw17_186a -> sw17_186b 82/150 kept 150..152 valid 601/601
+  sw17_186b -> sw17_186a 185/250 kept 248..250 valid 601/601
+  directions 2, assignments 601, min (300, 0), max (0, 291)
+sw19_241a tags in offset order sw19_241a sw19_241b
+  2019-08-29 sw19_241a W0 0.61463058 W1 1.00000000 donors 39 skipped 0/0
+  2019-08-29 sw19_241b W0 0.60797129 W1 1.00000000 donors 39 skipped 0/0
+  sw19_241a -> sw19_241b 334/399 kept 394..401 valid 601/601
+  sw19_241b -> sw19_241a 320/387 kept 387..387 valid 601/601
+  directions 2, assignments 601, min (294, 0), max (0, 159)
+sw19_244a tags in offset order sw19_244a sw19_245a
+  2019-09-01 sw19_244a W0 0.49960454 W1 1.00000000 donors 39 skipped 0/0
+  2019-09-02 sw19_245a W0 0.79971808 W1 1.00000000 donors 39 skipped 3/0
+  sw19_244a -> sw19_245a 163/208 kept 208..208 valid 601/601
+  sw19_245a -> sw19_244a 65/80 kept 79..82 valid 601/601
+  directions 2, assignments 601, min (275, 0), max (0, 300)
+sw19_253c tags in offset order sw19_253a sw19_253b
+  2019-09-10 sw19_253a W0 0.83308794 W1 1.00000000 donors 38 skipped 9/0
+  2019-09-10 sw19_253b W0 0.65594374 W1 1.00000000 donors 38 skipped 3/0
+  sw19_253a -> sw19_253b 35/35 kept 33..35 valid 0/601
+  sw19_253b -> sw19_253a 35/35 kept 33..35 valid 0/601
+  abstain, same whale and short
+sw19_254a tags in offset order sw19_254a sw19_255b sw19_255c sw19_255d
+  2019-09-11 sw19_254a W0 0.65183196 W1 1.00000000 donors 37 skipped 0/0
+  2019-09-12 sw19_255b W0 0.56439828 W1 1.00000000 donors 37 skipped 0/0
+  2019-09-12 sw19_255c W0 0.61957253 W1 1.00000000 donors 37 skipped 3/0
+  2019-09-12 sw19_255d W0 0.60138733 W1 1.00000000 donors 37 skipped 0/0
+  sw19_254a -> sw19_255b 58/182 kept 175..188 valid 601/601
+  sw19_255b -> sw19_254a 52/219 kept 219..219 valid 601/601
+  sw19_254a -> sw19_255c 87/159 kept 153..162 valid 601/601
+  sw19_255c -> sw19_254a 83/207 kept 207..210 valid 601/601
+  sw19_255b -> sw19_255c 91/246 kept 245..249 valid 601/601
+  sw19_255c -> sw19_255b 165/296 kept 296..296 valid 601/601
+  sw19_254a -> sw19_255d 84/146 kept 146..146 valid 601/601
+  sw19_255d -> sw19_254a 86/190 kept 185..190 valid 601/601
+  sw19_255b -> sw19_255d 214/308 kept 301..315 valid 601/601
+  sw19_255d -> sw19_255b 216/404 kept 404..404 valid 601/601
+  sw19_255c -> sw19_255d 174/275 kept 275..277 valid 601/601
+  sw19_255d -> sw19_255c 118/261 kept 261..261 valid 601/601
+  directions 12, assignments 108541201, min (10, 146, 0, 48), max (297, 2, 259, 0)
+sw19_259b tags in offset order sw19_259a sw19_259b
+  2019-09-16 sw19_259a W0 0.65917215 W1 1.00000000 donors 39 skipped 5/0
+  2019-09-16 sw19_259b W0 0.68184824 W1 1.00000000 donors 39 skipped 0/0
+  sw19_259a -> sw19_259b 105/111 kept 107..112 valid 601/601
+  sw19_259b -> sw19_259a 111/117 kept 115..117 valid 601/601
+  directions 2, assignments 601, min (291, 0), max (0, 138)
+Parent checks passed: 19 references, 30 direction counts
+Encounter  original independent-low joint-low joint-high independent-high
+sw05_199c  -0.0071503 -0.1654489 -0.1609109 +0.1270120 +0.1325542
+sw17_182a  -0.0423725 -0.1581916 -0.1581916 +0.1024015 +0.1024015
+sw17_186b  -0.0757671 -0.2862018 -0.2862018 +0.1486401 +0.1486401
+sw19_241a  +0.5676011 +0.5084322 +0.5084322 +0.6075315 +0.6075315
+sw19_244a  +0.2725441 +0.0354189 +0.0354189 +0.5753977 +0.5753977
+sw19_254a  -0.3475297 -0.5609230 -0.3764532 -0.2534071 -0.0390481
+sw19_259b  +0.8398183 +0.6220391 +0.6220391 +0.8708549 +0.8708549
+Omit       original independent-low joint-low joint-high independent-high
+all        -0.0071503 -0.1581916 -0.1581916 +0.1486401 +0.1486401
+sw05_199c  +0.1150858 -0.0613864 -0.0613864 +0.3620189 +0.3620189
+sw17_182a  +0.1326969 -0.0650150 -0.0627460 +0.3620189 +0.3620189
+sw17_186b  +0.1326969 -0.0613864 -0.0613864 +0.3512049 +0.3539759
+sw19_241a  -0.0247614 -0.1618203 -0.1595512 +0.1378261 +0.1405971
+sw19_244a  -0.0247614 -0.1618203 -0.1595512 +0.1378261 +0.1405971
+sw19_254a  +0.1326969 -0.0613864 -0.0613864 +0.3620189 +0.3620189
+sw19_259b  -0.0247614 -0.1618203 -0.1595512 +0.1378261 +0.1405971
+Without row 4922
+Records, hunts, starts 44 686 10057
+sw05_199c tags in offset order sw05_199a sw05_199b sw05_199c
+  2005-07-18 sw05_199a W0 0.88163181 W1 1.00000000 donors 38 skipped 0/0
+  2005-07-18 sw05_199b W0 0.66746328 W1 1.00000000 donors 38 skipped 1/0
+  2005-07-18 sw05_199c W0 0.44213335 W1 1.00000000 donors 38 skipped 1/0
+  sw05_199a -> sw05_199b 63/93 kept 91..96 valid 601/601
+  sw05_199b -> sw05_199a 167/201 kept 201..201 valid 601/601
+  sw05_199a -> sw05_199c 47/87 kept 87..88 valid 601/601
+  sw05_199c -> sw05_199a 227/243 kept 243..243 valid 601/601
+  sw05_199b -> sw05_199c 38/173 kept 173..173 valid 601/601
+  sw05_199c -> sw05_199b 171/240 kept 240..240 valid 601/601
+  directions 6, assignments 270901, min (0, 285, 299), max (300, 0, 62)
+sw17_182a tags in offset order sw17_182a sw17_182b
+  2017-07-01 sw17_182a W0 0.60753864 W1 1.00000000 donors 39 skipped 0/0
+  2017-07-01 sw17_182b W0 0.97776519 W1 1.00000000 donors 39 skipped 2/0
+  sw17_182a -> sw17_182b 78/79 kept 78..80 valid 0/601
+  sw17_182b -> sw17_182a 52/88 kept 88..88 valid 601/601
+  directions 1, assignments 601, min (0, 183), max (300, 0)
+sw17_186b tags in offset order sw17_186a sw17_186b
+  2017-07-05 sw17_186a W0 0.75645317 W1 1.00000000 donors 39 skipped 0/0
+  2017-07-05 sw17_186b W0 0.58178721 W1 1.00000000 donors 39 skipped 0/0
+  sw17_186a -> sw17_186b 82/150 kept 150..152 valid 601/601
+  sw17_186b -> sw17_186a 185/250 kept 248..250 valid 601/601
+  directions 2, assignments 601, min (300, 0), max (0, 291)
+sw19_241a tags in offset order sw19_241a sw19_241b
+  2019-08-29 sw19_241a W0 0.61463058 W1 1.00000000 donors 39 skipped 0/0
+  2019-08-29 sw19_241b W0 0.60797129 W1 1.00000000 donors 39 skipped 0/0
+  sw19_241a -> sw19_241b 334/399 kept 394..401 valid 601/601
+  sw19_241b -> sw19_241a 320/387 kept 387..387 valid 601/601
+  directions 2, assignments 601, min (294, 0), max (0, 159)
+sw19_244a tags in offset order sw19_244a sw19_245a
+  2019-09-01 sw19_244a W0 0.49960454 W1 1.00000000 donors 39 skipped 0/0
+  2019-09-02 sw19_245a W0 0.79971808 W1 1.00000000 donors 39 skipped 3/0
+  sw19_244a -> sw19_245a 163/208 kept 208..208 valid 601/601
+  sw19_245a -> sw19_244a 65/80 kept 79..82 valid 601/601
+  directions 2, assignments 601, min (275, 0), max (0, 300)
+sw19_253c tags in offset order sw19_253a sw19_253b
+  2019-09-10 sw19_253a W0 0.83308794 W1 1.00000000 donors 38 skipped 9/0
+  2019-09-10 sw19_253b W0 0.65594374 W1 1.00000000 donors 38 skipped 3/0
+  sw19_253a -> sw19_253b 35/35 kept 33..35 valid 0/601
+  sw19_253b -> sw19_253a 35/35 kept 33..35 valid 0/601
+  abstain, same whale and short
+sw19_254a tags in offset order sw19_254a sw19_255b sw19_255c sw19_255d
+  2019-09-11 sw19_254a W0 0.65183196 W1 1.00000000 donors 37 skipped 0/0
+  2019-09-12 sw19_255b W0 0.56439828 W1 1.00000000 donors 37 skipped 0/0
+  2019-09-12 sw19_255c W0 0.61957253 W1 1.00000000 donors 37 skipped 3/0
+  2019-09-12 sw19_255d W0 0.60138733 W1 1.00000000 donors 37 skipped 0/0
+  sw19_254a -> sw19_255b 58/182 kept 175..188 valid 601/601
+  sw19_255b -> sw19_254a 52/219 kept 219..219 valid 601/601
+  sw19_254a -> sw19_255c 87/159 kept 153..162 valid 601/601
+  sw19_255c -> sw19_254a 83/207 kept 207..210 valid 601/601
+  sw19_255b -> sw19_255c 91/246 kept 245..249 valid 601/601
+  sw19_255c -> sw19_255b 165/296 kept 296..296 valid 601/601
+  sw19_254a -> sw19_255d 84/146 kept 146..146 valid 601/601
+  sw19_255d -> sw19_254a 86/190 kept 185..190 valid 601/601
+  sw19_255b -> sw19_255d 214/308 kept 301..315 valid 601/601
+  sw19_255d -> sw19_255b 216/404 kept 404..404 valid 601/601
+  sw19_255c -> sw19_255d 174/275 kept 275..277 valid 601/601
+  sw19_255d -> sw19_255c 118/261 kept 261..261 valid 601/601
+  directions 12, assignments 108541201, min (10, 146, 0, 48), max (297, 2, 259, 0)
+sw19_259b tags in offset order sw19_259a sw19_259b
+  2019-09-16 sw19_259a W0 0.65917215 W1 1.00000000 donors 39 skipped 5/0
+  2019-09-16 sw19_259b W0 0.68184824 W1 1.00000000 donors 39 skipped 0/0
+  sw19_259a -> sw19_259b 105/111 kept 107..112 valid 601/601
+  sw19_259b -> sw19_259a 111/117 kept 115..117 valid 601/601
+  directions 2, assignments 601, min (291, 0), max (0, 138)
+Encounter  original independent-low joint-low joint-high independent-high
+sw05_199c  -0.0071503 -0.1654489 -0.1609109 +0.1270120 +0.1325542
+sw17_182a  -0.0423725 -0.1581916 -0.1581916 +0.1024015 +0.1024015
+sw17_186b  -0.0757671 -0.2862018 -0.2862018 +0.1486401 +0.1486401
+sw19_241a  +0.5676011 +0.5084322 +0.5084322 +0.6075315 +0.6075315
+sw19_244a  +0.2725441 +0.0354189 +0.0354189 +0.5753977 +0.5753977
+sw19_254a  -0.3475297 -0.5609230 -0.3764532 -0.2534071 -0.0390481
+sw19_259b  +0.8398183 +0.6220391 +0.6220391 +0.8708549 +0.8708549
+Omit       original independent-low joint-low joint-high independent-high
+all        -0.0071503 -0.1581916 -0.1581916 +0.1486401 +0.1486401
+sw05_199c  +0.1150858 -0.0613864 -0.0613864 +0.3620189 +0.3620189
+sw17_182a  +0.1326969 -0.0650150 -0.0627460 +0.3620189 +0.3620189
+sw17_186b  +0.1326969 -0.0613864 -0.0613864 +0.3512049 +0.3539759
+sw19_241a  -0.0247614 -0.1618203 -0.1595512 +0.1378261 +0.1405971
+sw19_244a  -0.0247614 -0.1618203 -0.1595512 +0.1378261 +0.1405971
+sw19_254a  +0.1326969 -0.0613864 -0.0613864 +0.3620189 +0.3620189
+sw19_259b  -0.0247614 -0.1618203 -0.1595512 +0.1378261 +0.1405971
+Changed references: []
