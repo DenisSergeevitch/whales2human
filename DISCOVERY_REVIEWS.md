@@ -82,6 +82,8 @@
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · No discovery changed. [T01 clock steps](experiments/clock-step/README.md) tests simulated timing faults on one reused day. No field fault or behavioral result.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5860](https://github.com/DenisSergeevitch/whales2human/pull/5860) · No discovery changed. [T-5860](theories/current/pace-halves.md) · The standardized difference fell from .1826 to .0612 on 26 dates, but from .2455 to .1609 in 2005–2012. Majority across periods unresolved. An exploratory split of the same 1,233 calls cannot identify the cause or establish another caller.
+
 2027-01-02 · @maximlafe with OpenAI Codex · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · No discovery changed. [Transient echoes in noise](experiments/clock-step/noise-review.md) checks artificial copies on one reused day. No field rate.
 
 2027-01-02 · @maximlafe with OpenAI Codex · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · No discovery changed. [Pulse continuation or restart](experiments/pulse-or-echo/README.md) shows how missing pulses can mimic a delayed copy. The field links do not establish an echo or a second caller.
