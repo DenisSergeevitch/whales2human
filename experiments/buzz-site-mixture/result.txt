@@ -1,0 +1,12 @@
+group, points, two gains
+listed-Azores 2285 2201 -0.02694 -0.02216
+listed-Dominica 1037 971 -0.00409 0.00326
+listed-Norway 1607 1526 -0.00423 -0.00655
+sonar-Norway 25903 24785 1e-05 -0.00096
+observed weights -0.0023461925921120915 -0.002692995963775735
+equal weights -0.0088125 -0.0066025
+omit None -0.0004680048076923077 listed-Dominica 97/832 sonar-Norway 735/832 dual 211/416 optimistic -0.0004630048076923077
+omit listed-Azores -0.0004680048076923077 listed-Dominica 97/832 sonar-Norway 735/832 dual 211/416 optimistic -0.0004630048076923077
+omit listed-Dominica -0.00096 sonar-Norway 1 sonar-Norway 0 dual 0 optimistic -0.000955
+omit listed-Norway -0.0004680048076923077 listed-Dominica 97/832 sonar-Norway 735/832 dual 211/416 optimistic -0.0004630048076923077
+omit sonar-Norway -0.00409 listed-Dominica 1 listed-Dominica 0 dual 1 optimistic -0.004085

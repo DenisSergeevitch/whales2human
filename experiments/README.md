@@ -34,6 +34,8 @@
 
 [T-5772 · Can stranger similarity settle the Gulf test?](../theories/current/one-low-mark.md) · [#5772](https://github.com/DenisSergeevitch/whales2human/pull/5772) · [Plan](one-low-mark/plan.md) · [Continuous bounds and verification](one-low-mark/README.md). No common calibration between the T-5611 marks gives a 10 s upper limit below one with either draw matrix.
 
+[T-5964 · No weighting of four tag groups makes click pace help at both first-buzz lead times](../theories/failed/buzz-site-mixture.md) · [#5964](https://github.com/DenisSergeevitch/whales2human/pull/5964) · [Plan](buzz-site-mixture/plan.md) · [Code](buzz-site-mixture/analysis.py) · [Output](buzz-site-mixture/result.txt) · The best common mix still loses at least 0.000468 nats per point at one lead, versus losses of 0.00235 and 0.00269 at observed weights.
+
 [T-5771 · First surface departure mark in the Gulf](../experiments/gulf-first-start/README.md) · [#5771](https://github.com/DenisSergeevitch/whales2human/pull/5771) · [Plan](gulf-first-start/plan.md) · Run `python3 -I experiments/gulf-first-start/count.py` with NumPy. Ten of 15 middle starts were first, with an excess over the next six minutes of 1.20 percentage points (−10.15 to +12.15).
 
 [T-5770 · Same halves across frequency bands](../theories/current/path-band.md) · [#5770](https://github.com/DenisSergeevitch/whales2human/pull/5770) · [Plan](path-band/plan.md) · [Replay](path-band/check.py). Run `python3 -IB experiments/path-band/check.py`. Keeping the same halves across bands leaves 100 readable primary matches, 97 stable. Only 17 are readable in the Pacific.
