@@ -1,0 +1,21 @@
+close
+  0.05 to 0.15 s: 134 plants, kept 0.522, K 0.883 (0.762 to 1.024)
+  0.15 to 0.30 s: 220 plants, kept 0.491, K 0.830 (0.751 to 0.917)
+  0.30 to 0.50 s: 283 plants, kept 0.548, K 0.926 (0.816 to 1.052)
+  0.50 to 0.75 s: 375 plants, kept 0.552, K 0.933 (0.826 to 1.056)
+  0.75 to 1.00 s: 488 plants, kept 0.580, K 0.981 (0.890 to 1.081)
+  weighted by the lags of the tags: K 0.907 (0.853 to 0.964)
+wide
+  0.05 to 0.15 s: 100 plants, kept 0.390, K 0.801 (0.514 to 1.247)
+  0.15 to 0.30 s: 131 plants, kept 0.351, K 0.721 (0.580 to 0.897)
+  0.30 to 0.50 s: 213 plants, kept 0.423, K 0.868 (0.704 to 1.070)
+  0.50 to 0.75 s: 261 plants, kept 0.448, K 0.920 (0.822 to 1.031)
+  0.75 to 1.00 s: 295 plants, kept 0.383, K 0.787 (0.604 to 1.025)
+  weighted by the lags of the tags: K 0.826 (0.707 to 0.965)
+groups
+  0.05 to 0.15 s: 56 plants, kept 0.429, K 0.826 (0.549 to 1.241)
+  0.15 to 0.30 s: 103 plants, kept 0.398, K 0.767 (0.635 to 0.927)
+  0.30 to 0.50 s: 115 plants, kept 0.496, K 0.955 (0.804 to 1.134)
+  0.50 to 0.75 s: 166 plants, kept 0.476, K 0.917 (0.702 to 1.196)
+  0.75 to 1.00 s: 161 plants, kept 0.398, K 0.766 (0.607 to 0.966)
+  weighted by the lags of the tags: K 0.857 (0.769 to 0.956)
