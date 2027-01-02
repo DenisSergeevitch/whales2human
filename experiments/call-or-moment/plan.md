@@ -69,7 +69,7 @@ One microphone. It names no caller and no listener. A whale that rests in silenc
 
 # Second part: calls that nobody had read
 
-**Written 09:45 UTC, 2 January, after the count above ([output](count.txt)) and before anything that follows these calls was looked at.** In the count the call added (+.100, +.035 to +.165). But its 160 encounters were spent. Reading the pool whole gave marks of codas by the same finder in blocks that lie 6 hours and more from every mark published before. We counted only how many: 333 in 119 of 431 blocks, in 95 blocks with whole sound around one. They are fresh for this question.
+**Written 09:20 UTC, 2 January, after the count above ([output](count.txt)) and before anything that follows these calls was looked at.** In the count the call added (+.100, +.035 to +.165). But its 160 encounters were spent. Reading the pool whole gave marks of codas by the same finder in blocks that lie 6 hours and more from every mark published before. We counted only how many: 333 in 119 of 431 blocks, in 95 blocks with whole sound around one. They are fresh for this question.
 
 1. **Candidates:** in every block the first four marks of the kinds "fast" or "slower" that have whole sound from 36.5 minutes before to 18.5 after.
 2. **A blind look.** Two agents (Claude Opus 5.6), apart from each other, see a picture of 14 s around each mark, in random order, without place, date, echo or anything that follows. Among them are 15 marks that the eye of T-4386 took for calls and 15 that it struck out. The word is "call" if a short row of 4 to 9 like clicks stands by itself, and "not" if clicks of the same kind go on at the same pace before or after it, if the row is part of a longer one, or if it cannot be told.
