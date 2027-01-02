@@ -11,6 +11,7 @@ python3 fresh.py open "$D" words_A.csv words_B.csv > "$D/fresh.txt" & d=$!
 wait $a; wait $b; wait $c; wait $d
 python3 attack.py "$D" words_A.csv words_B.csv > "$D/attack.txt" & a=$!
 python3 extra.py "$D" words_A.csv words_B.csv > "$D/extra.txt" & b=$!
-wait $a; wait $b
-r=0; for f in blind trial count fresh attack extra; do if cmp -s "$D/$f.txt" "$f.txt"; then echo "$f.txt is the same"; else echo "$f.txt differs:"; diff "$D/$f.txt" "$f.txt" || r=1; fi; done
+python3 site.py "$D" words_A.csv words_B.csv > "$D/site.txt" & c=$!
+wait $a; wait $b; wait $c
+r=0; for f in blind trial count fresh attack extra site; do if cmp -s "$D/$f.txt" "$f.txt"; then echo "$f.txt is the same"; else echo "$f.txt differs:"; diff "$D/$f.txt" "$f.txt" || r=1; fi; done
 exit $r

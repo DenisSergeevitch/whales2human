@@ -16,7 +16,7 @@ Expect +.100 for the first count, +.098 for the fresh calls and +.079 for all. I
 sh experiments/call-or-moment/again.sh
 ```
 
-Expect six lines that end in "is the same": [blind](blind.txt), [trial](trial.txt), [count](count.txt), [fresh](fresh.txt), [attack](attack.txt) and [extra](extra.txt). Only [gate1.txt](gate1.txt) cannot be had this way, its made-up whales are added to the sound.
+Expect seven lines that end in "is the same": [blind](blind.txt), [trial](trial.txt), [count](count.txt), [fresh](fresh.txt), [attack](attack.txt), [extra](extra.txt) and [site](site.txt), the counts without one recorder. Only [gate1.txt](gate1.txt) cannot be had this way, its made-up whales are added to the sound.
 
 **Do the tables come from the sound?** [sample.csv](sample.csv) names 18 recordings of six units drawn by lot, with SHA-256: one with a mark that both readers took, one with a mark that both struck out, two without a mark of a call, an old call known before T-4386 and a new one. This fetches them again (23 GB, four minutes on four cores, nothing kept), makes lines and marks anew and compares all of them. [We got](sample.txt) "all the same" six times:
 

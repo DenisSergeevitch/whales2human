@@ -48,9 +48,12 @@ All afterwards, without a vote ([output](../experiments/call-or-moment/attack.tx
 | Nothing within a day of the call | +.077 (+.043 to +.111) |
 | The loudest minute of every block in place of a call, 358 cases | −.002 (−.021 to +.017) |
 | Like moments only from blocks that hold a call at another time | +.051 (−.010 to +.120), 41 cases |
+| Without the recorder dep03_s1, whose place on the chart is in question | +.087 (+.050 to +.124), first count +.122 (+.050 to +.198), fresh +.087 (+.024 to +.155) |
 | First count with only steep lines | +.101 (+.050 to +.155) |
 
 With marks allowed after like moments the two counts give +.083 (+.020 to +.149) and +.084 (+.024 to +.149).
+
+**One recorder may have stood elsewhere.** [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709) by @buftio, not yet accepted when this was written, puts dep03_s1 98 km farther east than the archive lists. Our programs use no coordinates. They take its depth, which that correction leaves as it is, and hold its calls only against moments of this same recorder. The counts [without it](../experiments/call-or-moment/site.txt) are in the table.
 
 **Time turned round does not clear it.** That check was planned, without a vote. In the first count the sound turned round gives more than the sound as it is (+.100): +.128 (+.060 to +.196), fresh +.062 (−.002 to +.130). The reason may be simple: near whales are so loud that the echo leads, too, and then the line has a mirror image. T-4386 takes such images out. If we do that, nothing is left turned round (+.002), but that is nearly so by construction. So we split the lines:
 
@@ -67,7 +70,7 @@ Lines that exist only forward cannot be a mirror-like pattern of equal clicks. T
 
 - **They count something else:** fitted departures that start 6 to 12 minutes after the call, on the published echo tables. We count all sinking less rising lines at 6 to 18 minutes, measured again from the sound.
 - **Their comparison is another:** earlier moments of the same encounter, as long after a rising echo. Ours are moments of other dates without a marked call.
-- **They found** 14 departures against 4 in 49 encounters. With similar earlier activity, too, 27 encounters are left, fewer than the 40 they had asked for, and the question stays open.
+- **They found** 14 departures against 4 after the closest earlier moment in 49 encounters, and against 6.63 on average over all such moments (date tail .054). With similar earlier activity, too, 27 encounters are left, fewer than the 40 they had asked for, and the question stays open.
 - **What is new here** are the 57 fresh marks, which are not in their tables.
 
 Neither test can say who dives.
