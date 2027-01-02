@@ -196,6 +196,8 @@
 
 [T-4994 · Slope quarter-delay bound](../theories/current/slope-quarter.md) · [Plan](slope-quarter/plan.md). Run `python3 -I experiments/slope-quarter/check.py` with standard Python 3.8 or newer.
 
+[T-5915 · How far apart the beat controls are](../theories/current/beat-shift-distance.md) · [#5915](https://github.com/DenisSergeevitch/whales2human/pull/5915) · [Plan](beat-shift-distance/plan.md) · [Program](beat-shift-distance/analysis.py) · [Output](beat-shift-distance/result.txt). Over 37 overlapping bands, limits were 1.428–1.950 ms, tail masses .463–.730. Without 11 January the limits rose to 3.245–3.835 ms.
+
 [T-5547 · Can linked counting errors imitate predictability?](correlated-codas/README.md) · [#5547](https://github.com/DenisSergeevitch/whales2human/pull/5547) · 7/420 linked counts disagreed. Placed and relocated errors each reached the observed gain in 51/1,000 draws. In a larger sensitivity check the placed rate was 977/20,000. [Sensitivity check](../experiments/correlated-codas/bounds.md). All 64 ways to choose the six disputed counts save 0.056983 to 0.068214 nats with equal date weights. Removing 31 March and 1 April 2015 from both training and testing gives −0.004706 for every assignment, leaving shared errors unmeasured.
 
 [T-5316 · HI04 joins](../theories/failed/hi04-boundary.md) · [#5643](https://github.com/DenisSergeevitch/whales2human/pull/5643) · 18 of 61 file durations fit the next start within one second.
