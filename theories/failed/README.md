@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5978 · Nearly equal narrow-band totals allow 1 to 27 different Atlantic decisions out of 40](rate-discord.md) · [#5978](https://github.com/DenisSergeevitch/whales2human/pull/5978) · On the same Atlantic tracks 26 of 40 comparisons matched at the original sample rate and 27 after resampling. The published wide-band split alone allows up to 27 changes. Release paired match flags and track blocks for both narrow-band settings and evaluate turnover on a new pair of deployments.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
