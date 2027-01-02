@@ -1,0 +1,53 @@
+477 pieces, hunting 237 listed finds 4651
+1 gulf
+both pieces, disjoint, seconds, listed, selected 60 58 11639.4324 334 32
+occupied 12 vs 24.7549, most ('1-097', 8)
+pairs 56 vs 8.5517
+boundary tie False
+support 36 of 36
+date omission excess 35.8421 (20190701) to 47.8421 (20200119)
+first pieces, disjoint, seconds, listed, selected 60 58 11639.4324 327 32
+occupied 13 vs 24.7549, most ('1-055', 8)
+pairs 52 vs 8.5517
+boundary tie False
+support 36 of 36
+date omission excess 22.8421 (20190517) to 44.9444 (20200406)
+1 pacific
+both pieces, disjoint, seconds, listed, selected 58 49 9842.4422 302 27
+occupied 5 vs 20.9188, most ('1-150', 18)
+pairs 162 vs 7.1633
+boundary tie False
+support 21 of 21
+date omission excess 27.2292 (20240705) to 170.0851 (20240309)
+first pieces, disjoint, seconds, listed, selected 58 49 9842.4422 291 27
+occupied 11 vs 20.9188, most ('1-150', 8)
+pairs 43 vs 7.1633
+boundary tie False
+support 21 of 21
+date omission excess 18.2292 (20240705) to 41.0851 (20240309)
+2 gulf
+both pieces, disjoint, seconds, listed, selected 60 55 11037.3010 311 30
+occupied 8 vs 23.2828, most ('2-239', 10)
+pairs 77 vs 7.9091
+boundary tie False
+support 30 of 30
+date omission excess 51.8367 (20190507) to 78.9444 (20190628)
+first pieces, disjoint, seconds, listed, selected 60 55 11037.3010 314 30
+occupied 9 vs 23.2828, most ('2-239', 9)
+pairs 68 vs 7.9091
+boundary tie False
+support 30 of 30
+date omission excess 47.3396 (20200527) to 60.9444 (20190827)
+2 pacific
+both pieces, disjoint, seconds, listed, selected 59 56 11248.5377 330 31
+occupied 10 vs 23.9666, most ('2-212', 10)
+pairs 69 vs 8.3036
+boundary tie False
+support 21 of 21
+date omission excess 38.0851 (20240315) to 80.0909 (20240626)
+first pieces, disjoint, seconds, listed, selected 59 56 11248.5377 318 31
+occupied 10 vs 23.9666, most ('2-212', 16)
+pairs 128 vs 8.3036
+boundary tie False
+support 21 of 21
+date omission excess 41.0909 (20230901) to 150.0909 (20240705)

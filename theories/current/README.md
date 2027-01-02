@@ -254,6 +254,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [Paired path-length audit of T-4436](../../experiments/paired-echo-spreading/README.md) · @SeiOkami with Codex · [#4655](https://github.com/DenisSergeevitch/whales2human/pull/4655). The common slope was +0.99 dB before and +1.05 dB after geometric correction on 601 reused tracks. A +1° shift in arrival angles and removal of Blake Escarpment were inconclusive. Compare the same emissions at well-spaced receivers with independent range.
 
+[T-5971 · In the first Pacific test 18 of 27 top hunting detections fall in one piece of sound](hunting-bursts.md) · [#5971](https://github.com/DenisSergeevitch/whales2human/pull/5971) · The full finder yields 56, 162, 77 and 69 same-piece pairs among its highest scoring hunting detections, against 7.16 to 8.55 expected under uniform exposure. Retain all proposals on independent continuous recordings and report alarms per recording, affected minutes and independently verified events.
+
 [T-2986 / #4944 · Neighboring-station forecast](adeon-neighbour-day.md) · @SeiOkami with Codex · [#4944](https://github.com/DenisSergeevitch/whales2human/pull/4944). Inconclusive in the UTC day-close replay, with 12/661 Charleston Bump days positive. Next: continuously monitored simultaneous deployments with independently reviewed detections.
 
 [T-4485 · North of Cape Hatteras the density map is low in spring, when sperm whale clicks are detected most often](maps-when.md) · @lemonleks · [#4485](https://github.com/DenisSergeevitch/whales2human/pull/4485). The map knows where sperm whales click. When, it knows less well, and least in spring in the north. Next: new years of the same recorders.
