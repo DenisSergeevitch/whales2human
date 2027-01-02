@@ -74,6 +74,10 @@ Across all 590 selected ages, the fixed update saved +1.393% to +1.448% when tra
 
 Across the entire grid, even the best reverse saving is 0.841321% at 61.900 s. A [numerical upper bound](../../experiments/buzz-window/MATH.md#extending-the-reverse-comparison-between-grid-points) allowing continuous ages in [30, 90) s and refitting stays below **0.880%**. It holds conditionally on these timestamps, masks, features, penalty and weighting. Its floating-point evaluation has no formal interval certificate. A different receiver, signed update, age range or context would be another hypothesis.
 
+## When the clock is unknown at prediction time
+
+In [#5833](https://github.com/DenisSergeevitch/whales2human/pull/5833), [a single forecast for an interval of possible clocks](safe-minute.md) used the last A minute eligible under every offset. It saved 1.82% at the narrower interval suggested by sightings and 0.19% at the wider one. Only the first met all requirements.
+
 ## Contribution and overlap
 
 | Earlier work | What we reuse and what the new test adds |
