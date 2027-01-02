@@ -102,6 +102,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Can a coda tell the whale, the family, the clan or the sea? | [Whale, unit, clan or sea](who-from-coda-summary.md) |
 | Are the coda vowels *a* and *i* there, and does anything depend on them? | [Coda vowels](vowels-summary.md) |
 | Does a male's slow click tell anything about other whales, or about his own next move? | [Male slow clicks](slow-click-summary.md) |
+| Does one whale follow another's tempo or rhythm? | [Tempo and rhythm between voices](tempo-summary.md) |
 | Is the timing error in a repeated coda fixed in milliseconds or in percent? | [Timing error](timing-error-guide.md) · [#4032](https://github.com/DenisSergeevitch/whales2human/pull/4032) |
 | Can short records and isolated gaps hide pace following off western Canada? | [T-5217 · Gaps in hunting pace](pace-holes.md) · [#5217](https://github.com/DenisSergeevitch/whales2human/pull/5217). The maximum slope was −0.00904 with 131 gaps bounded by neighbouring paces. Another 312 targets remain unresolved. |
 | Does the caller label improve a rise forecast beyond knowing when any coda was listed? | [T-5685 · Timing and attribution](rise-attribution.md) · [#5685](https://github.com/DenisSergeevitch/whales2human/pull/5685) · Only 11 of 194 predictions differ. The advantage reverses without 31 March. |
@@ -471,6 +472,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Repeating the 90% test](borrow-repeat.md) · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · @ivanbaluta. At 0.7 with a stable mean, using the previous ten seconds reduced four-second correlation RMSE from 0.08117 to 0.06157 on 4,096 new synthetic records. It retained at least 90% of the known-mean gain in this setting. Does it retain 90% of the known-mean gain at 0.3 and 0.5?
 
 [T-5527 · Mistimed links with a stationary fit](shifted-point.md) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · @ivanbaluta · Of 45 mistimed links with four separate solutions, 42 passed the common fit. Can waveform agreement help on the seven shared B trains?
+
+[T-5744 · Shape and pulse order on seven trains](wave-match.md) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · @ivanbaluta · Shape favored six original trains. Correct order improved two of seven margins at 24 ms and seven at 12 ms. Does that difference hold on independently paired clicks?
 
 [T-2648 · Ten or forty seconds of noise](longer-mean.md) · [#5210](https://github.com/DenisSergeevitch/whales2human/pull/5210) · @ivanbaluta. Forty seconds retained at least 90% of the known-mean gain at 0.3 and 0.5 in stable synthetic noise. Only at 0.3 did it clearly beat the last ten seconds. Does it still help when only the oldest thirty seconds have a different mean?
 
