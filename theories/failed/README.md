@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5970 · Of 243 long trains steady at four landmarks, only 83 stay within half a beat throughout the measured portion](phase-slip.md) · [#5970](https://github.com/DenisSergeevitch/whales2human/pull/5970) · The uniform grid holds 62 of 190 selected Gulf trains and 21 of 53 Pacific trains within half a beat. The majority criterion fails in every length panel. Use independently tracked uninterrupted click trains and test a phase prediction from the early gaps, before the end is known.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.

@@ -1,0 +1,17 @@
+rows 5194 outside length 4698
+gulf 36-60 considered, excluded by pace, selected 251 112 139
+passed 56 mean permuted count 50.9799
+largest error 6.4205 beats in encounter 17 file 20181223_071511
+17 encounters, delete-one pass rates 0.3684 (77) to 0.4202 (82)
+gulf 61-120 considered, excluded by pace, selected 93 42 51
+passed 6 mean permuted count 6.6065
+largest error 3.6467 beats in encounter 82 file 20190907_101039
+14 encounters, delete-one pass rates 0.0816 (61) to 0.1481 (77)
+pacific 36-60 considered, excluded by pace, selected 120 76 44
+passed 20 mean permuted count 18.6892
+largest error 7.3767 beats in encounter 189 file 20200623_043845
+11 encounters, delete-one pass rates 0.4242 (186) to 0.5128 (219)
+pacific 61-120 considered, excluded by pace, selected 32 23 9
+passed 1 mean permuted count 0.4586
+largest error 8.1329 beats in encounter 219 file 20170320_034630
+7 encounters, delete-one pass rates 0.0000 (205) to 0.1429 (182)
