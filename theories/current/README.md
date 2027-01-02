@@ -227,6 +227,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5152 · Does the hour-opening screen change the Gulf of Maine seasonal pulse-spacing contrast?](gulf-ipi-hour-opening.md) · @SeiOkami · [#5272](https://github.com/DenisSergeevitch/whales2human/pull/5272). On matched hours, −0.473 ms opening versus −0.248 ms later. The planned 0.25 ms enhancement remains unresolved. Sample positions regardless of the opening trigger.
 
+[T-5908 · When is the Gulf contrast highest?](peak-window.md) · [#5908](https://github.com/DenisSergeevitch/whales2human/pull/5908) · 7–19 minutes wins in both panels and under all 59 primary date omissions. The common simultaneous band retains all 13 starts.
+
 [T-4435 · A sperm whale that is silent for half an hour has nearly always come up in that time](after-last-click.md) · @lemonleks · [#4435](https://github.com/DenisSergeevitch/whales2human/pull/4435). A whale that is there has not clicked for half an hour at one moment in seven in the Gulf of Mexico. Off Dominica and Norway it nearly always came up in that time. Next: a heat camera beside towed hydrophones.
 
 [T-5554 · When should a second reader review whole scenes?](annotation-budget.md) · @eugeneasib with OpenAI Codex · [#5554](https://github.com/DenisSergeevitch/whales2human/pull/5554) · Unresolved. Before bias correction, mark review and scene review both qualified in 0/50 settings with the original seeds and 4/50 with fresh seeds. Each run used 5,000 simulated panels. Eligibility alone cannot establish a winner. [Sensitivity check](../../experiments/annotation-budget/calibration.md). In the fresh run, the known mean bias correction raised the number of eligible designs from 6 to 28 of 120.
