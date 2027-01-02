@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5951 · When several rows follow a planted call, the most similar hits the return window 204 times against 81 for the earliest](second-choice.md) · [#5951](https://github.com/DenisSergeevitch/whales2human/pull/5951) · On 229 competitive Gulf insertions, the strongest likeness won 126 comparisons and lost three to the earliest row. Across all 1,176 returns it hit 733 times against 610. Repeat with independently tracked callers that change orientation between rows and retain host dates and candidate identities.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

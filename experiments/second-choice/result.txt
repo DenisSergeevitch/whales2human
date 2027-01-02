@@ -1,0 +1,18 @@
+input 1757 {'outside': 581, 'one': 551, 'initial miss': 373, 'no choice': 396, 'ambiguous': 7}
+parent second, any timely option {('1', True): 730, ('missing', False): 373, ('0', True): 11, ('0', False): 57, ('1', False): 5}
+all
+1176 both, strongest only, earliest only, neither 607 126 3 440
+competitive
+229 both, strongest only, earliest only, neither 78 126 3 22
+229 both, strongest only, earliest only, neither 78 127 3 21
+pooled gain 123 reversals to nonpositive 62
+pace
+118 both, strongest only, earliest only, neither 40 66 0 12
+118 both, strongest only, earliest only, neither 40 67 0 11
+gain 66 discordant reversals to nonpositive 33
+lag rotation gains 117, mean 0.197, range -4 to 6
+slow
+111 both, strongest only, earliest only, neither 38 60 3 10
+111 both, strongest only, earliest only, neither 38 60 3 10
+gain 57 discordant reversals to nonpositive 29
+lag rotation gains 110, mean -0.264, range -5 to 5
