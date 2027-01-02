@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5950 · Matching half the smaller SanctSound reference class requires a 135-day tolerance](../theories/current/season-pairs.md) · [#5950](https://github.com/DenisSergeevitch/whales2human/pull/5950) · [Plan](season-pairs/plan.md) · [Code](season-pairs/analysis.py) · [Output](season-pairs/result.txt) · Only two station-day pairs fit within seven days and three within 30 days. Matching 41 of the 82 pinniped days requires at least 135 days.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.

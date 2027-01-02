@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5950 · Matching half the smaller SanctSound reference class requires a 135-day tolerance](season-pairs.md) · [#5950](https://github.com/DenisSergeevitch/whales2human/pull/5950) · Only two station-day pairs fit within seven days and three within 30 days. Matching 41 of the 82 pinniped days requires at least 135 days. Sample both reference types in the same deployment weeks and ask blind readers to identify each clip before scoring the detector.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
