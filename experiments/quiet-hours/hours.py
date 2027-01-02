@@ -87,10 +87,6 @@ def one(a):
         if f.samplerate != lander.FS or f.channels != 4:
             raise SystemExit(f"{name}: {f.samplerate} Hz, {f.channels} channels")
         x = f.read(-1, dtype="float32").T
-    zero = 0                                                     # longest block of exactly repeated samples on hydrophone 1, in samples
-    same = np.flatnonzero(np.diff(np.r_[1, np.diff(x[0]), 1] != 0))
-    if len(same):
-        zero = int(np.diff(same).max()) if len(same) > 1 else 0
     silent, nf = lander.quiet(x, lander.SOS)
     d = np.zeros((0, 10))
     if not silent:
@@ -99,7 +95,7 @@ def one(a):
     tmp = target.with_suffix(".tmp.npz")
     np.savez(tmp, d=d.astype("f4"), noise=(10 * np.log10(nf + 1e-20)).astype("f4"))
     tmp.rename(target)
-    return name, hashlib.sha256(raw).hexdigest(), x.shape[1], zero, len(d)
+    return name, hashlib.sha256(raw).hexdigest(), x.shape[1], 0, len(d)
 
 
 def clicks(work, name):

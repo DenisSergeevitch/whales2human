@@ -1,0 +1,26 @@
+trial0: 2386 recordings, 0 with lost seconds, 0 shorter than 240 s, 53 with a row at start 0
+trial0: 2386 recordings, 61 rows, 22 beginnings with a listener, 46 cases in 10 weeks, 26 at steady rows, 40 with a beat
+    1 AMAR700.20230602T194138Z begin 104.8 row 8 clicks gap 6.34 scatter 0.097 at -12; listener at -32, 488 clicks, beat 0.29, uneven 0.025 (random 0.44)
+    7 AMAR700.20230728T190138Z begin 199.5 row 11 clicks gap 5.80 scatter 0.099 at -72; listener at 148, 682 clicks, beat 0.41, uneven 0.022 (random 0.48)
+    8 AMAR700.20230728T190138Z begin 199.5 row 11 clicks gap 5.80 scatter 0.099 at -72; listener at -34, 170 clicks, beat 0.18, uneven 0.034 (random 0.46)
+   10 AMAR700.20230728T190138Z begin 199.5 row 11 clicks gap 5.80 scatter 0.099 at -72; listener at 162, 73 clicks, beat 0.07, uneven 0.085 (random 0.40)
+   11 AMAR700.20230804T212138Z begin 290.8 row 10 clicks gap 5.35 scatter 0.014 at 97; listener at -55, 441 clicks, beat 0.30, uneven 0.040 (random 0.49)
+   13 AMAR700.20230804T212138Z begin 290.8 row 10 clicks gap 5.35 scatter 0.014 at 97; listener at -42, 248 clicks, beat 0.30, uneven 0.033 (random 0.48)
+   16 AMAR700.20230809T160138Z begin 111.4 row 7 clicks gap 5.55 scatter 0.094 at -28; listener at 100, 130 clicks, beat 0.37, uneven 0.024 (random nan)
+   18 AMAR700.20230811T140138Z begin 219.5 row 10 clicks gap 5.85 scatter 0.059 at -81; listener at 83, 156 clicks, beat 0.40, uneven 0.019 (random 0.47)
+   19 AMAR700.20230811T140138Z begin 219.5 row 10 clicks gap 5.85 scatter 0.059 at -81; listener at 165, 139 clicks, beat 0.34, uneven 0.026 (random 0.42)
+   23 AMAR700.20230812T080138Z begin 97.5 row 7 clicks gap 5.83 scatter 0.039 at -43; listener at -171, 33 clicks, beat 0.12, uneven 0.044 (random nan)
+   24 AMAR700.20230902T212138Z begin 176.6 row 8 clicks gap 6.80 scatter 0.067 at -171; listener at -21, 345 clicks, beat 0.15, uneven 0.180 (random 0.45)
+   32 AMAR700.20230912T192138Z begin 348.0 row 5 clicks gap 6.09 scatter 0.061 at -9; listener at -167, 45 clicks, beat 0.24, uneven 0.023 (random nan)
+   33 AMAR700.20230914T040138Z begin 339.4 row 11 clicks gap 5.89 scatter 0.035 at -30; listener at -152, 173 clicks, beat 0.22, uneven 0.019 (random 0.46)
+   37 AMAR700.20230918T062138Z begin 301.9 row 8 clicks gap 5.53 scatter 0.008 at -56; listener at -168, 215 clicks, beat 0.31, uneven 0.023 (random 0.48)
+   38 AMAR700.20230918T062138Z begin 301.9 row 8 clicks gap 5.53 scatter 0.008 at -56; listener at 100, 37 clicks, beat 0.16, uneven 0.033 (random nan)
+   40 AMAR700.20230923T004138Z begin 195.3 row 8 clicks gap 7.03 scatter 0.078 at 157; listener at -175, 109 clicks, beat 0.41, uneven 0.029 (random 0.45)
+   41 AMAR700.20230924T160138Z begin 82.4 row 8 clicks gap 6.54 scatter 0.046 at 162; listener at -160, 101 clicks, beat 0.27, uneven 0.023 (random nan)
+   43 AMAR700.20231026T220138Z begin 337.3 row 9 clicks gap 6.23 scatter 0.017 at -179; listener at 130, 179 clicks, beat 0.35, uneven 0.027 (random 0.44)
+   44 AMAR700.20231026T220138Z begin 337.3 row 9 clicks gap 6.23 scatter 0.017 at -179; listener at 108, 128 clicks, beat 0.01, uneven 0.100 (random 0.41)
+   45 AMAR700.20231026T220138Z begin 337.3 row 9 clicks gap 6.23 scatter 0.017 at -179; listener at 75, 93 clicks, beat 0.12, uneven 0.028 (random nan)
+listeners with a change from interval to interval under 0.10: 19 of 20
+
+Looked at by the agent as click plots, 2 January 2027, 14:55 UTC. Row clearly a slow-click row beside a direction with hunting trains: 12 (11, 13, 18, 19, 23, 33, 37, 38, 41, 43, 44, 45).
+Row uneven, could be chance: 8 (1, 7, 8, 10, 16, 24, 32, 40). The listener has hunting trains in all 20, one of them (24) uneven. Asked: 10 of 20. G3 passed.

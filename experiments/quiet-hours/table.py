@@ -82,7 +82,8 @@ def one(path):
             b, h = extract(path.stem, t, turns[k], snr, low, seconds, seed)
             rows += [(path.stem, k, *v) for v in b]
             heard += [(path.stem, k, *v) for v in h]
-    return path.stem, seconds, whales, float(np.median(noise)) if len(noise) else 0.0, rows, heard
+    lost = int((~np.isfinite(noise[:-1]) | (noise[:-1] < -150)).sum())                 # seconds without any sound: the recording is left out (rule 13)
+    return path.stem, 0 if lost else seconds, whales, float(np.median(noise)) if len(noise) else 0.0, rows, heard
 
 
 def write(path, head, rows):
@@ -100,8 +101,7 @@ def table(work, name):
     write(work / name / "rows.csv.gz", "recording,start,begin,end,clicks,gap,scatter,bearing,snr,low",
           [(r[0], str(r[1]), f"{r[2]:.2f}", f"{r[3]:.2f}", str(r[4]), f"{r[5]:.2f}", f"{r[6]:.3f}", f"{r[7]:.1f}", f"{r[8]:.1f}", f"{r[9]:.2f}") for o in out for r in o[4]])
     write(work / name / "listeners.csv.gz", "recording,start,who,bearing,beat,clicks_in_5s,gaps_in_5s", [(h[0], str(h[1]), h[2], f"{h[3]:.1f}", f"{h[5]:.3f}", code(h[4]), code(h[6])) for o in out for h in o[5]])
-    short = sum(o[1] < 240 for o in out)
-    print(f"{name}: {len(out)} recordings, {short} shorter than 240 s, {sum(any(r[1] == 0 for r in o[4]) for o in out)} with a row at start 0")
+    print(f"{name}: {len(out)} recordings, {sum(o[1] == 0 for o in out)} with lost seconds, {sum(0 < o[1] < 240 for o in out)} shorter than 240 s, {sum(any(r[1] == 0 for r in o[4]) for o in out)} with a row at start 0")
 
 
 def load(work, names):
