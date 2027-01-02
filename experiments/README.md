@@ -73,6 +73,8 @@
 
 [T-5735 · A tenth of the real change](next-minute-ruler/README.md) · [#5735](https://github.com/DenisSergeevitch/whales2human/pull/5735) · [Plan](next-minute-ruler/plan.md) · An audit of five next-minute tests with a second recorder. `python3 -I experiments/next-minute-ruler/check.py` needs the standard library alone and ends with `falls 1 stands 4 cannot tell 0`.
 
+[T-5986 · Even the least favourable sets of seven disjoint Gulf control windows leave a positive contrast](../theories/current/gulf-control-spacing.md) · [#5986](https://github.com/DenisSergeevitch/whales2human/pull/5986) · [Plan](gulf-control-spacing/plan.md) · [Code](gulf-control-spacing/analysis.py) · [Output](gulf-control-spacing/result.txt) · With seven comparison windows per encounter, net sinking remains +0.07199 to +0.15092 in 73 encounters, versus +0.11542 using all 26.
+
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 [T-5480 · Timing of a rise forecast](rise-placement/README.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · [Plan](rise-placement/plan.md) · Two standard-library calculations agree on 194 decisions. The gain reverses without 31 March.
