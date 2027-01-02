@@ -2,7 +2,7 @@
 
 **Retire this forecast (`FAIL_NOT_SUPPORTED`).** In Dominica sperm whale dialogues (`S01`), knowing how fast or slow whale A's just-completed coda was (its total duration and mean inter-click interval) did **not** improve out-of-date-fold forecasts of how long whale B waited before replying, once B's own recent rhythm and elapsed time were accounted for. Across **1,262** deduplicated non-overlapping turns on all **13** Dominica recording dates, adding A's tempo changed equal-date leave-one-date-out (LODO) mean squared error by only **+0.001431** log10-s^2 (95% date-cluster bootstrap CI **[−0.003827, +0.006681]**, positive on 7/13 dates, within-recording permutation one-sided **p = 0.1764**), and pooled error actually **rose** (**−0.001492**, from 0.179177 to 0.180669). Most decisively, on the **1,149** matched exchanges where A also called again *after* B began replying, **A's unheard future coda predicted B's reply latency slightly better (+0.002704) than A's just-heard coda (+0.002076)** (heard minus unheard = **−0.000628**, 95% CI **[−0.002441, +0.001159]**, positive on 6/13 dates). Any weak correlation between A's coda tempo and B's reply gap is consistent with shared local bout tempo rather than a causal acoustic pacing response.
 
-- **Track:** `[NEW]` (PR pending; exploratory test on reused `S01` dates)
+- **Track:** `[NEW]` ([#5646](https://github.com/DenisSergeevitch/whales2human/pull/5646); exploratory test on reused `S01` dates)
 - **Owner:** `@kraffty4` with Grok Bot running `$autoresearch`
 - **Date:** 2027-01-02
 - **Frozen plan:** [`experiments/coda-tempo-reply-latency/plan.md`](../../experiments/coda-tempo-reply-latency/plan.md) (committed at `fce4c7c3` before inspecting any target outcomes)
