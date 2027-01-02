@@ -10215,3 +10215,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [T-5759 · Intervening starts on two peak lists](theories/current/paired-openings.md). No discovery changed. The check recovers two interrupted links on one reused date and neither after excluding rail hits. It assigns no caller or listener. Progress unchanged.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [T-5760 · Which type orders fit the duration?](theories/current/type-at-duration.md). No discovery changed. This qualifies a type-order control on reused recordings. No listener or progress check passed.
+
