@@ -892,6 +892,8 @@
 
 2027-01-01 · @ivanbaluta · [#5516](https://github.com/DenisSergeevitch/whales2human/pull/5516) · No discovery changed. [T-5516 · Four-buoy windows without B annotations](theories/failed/automatic-windows.md) recovered 13/99 previous selections. One reused encounter and unresolved automatic linkage give no independent evidence about listeners.
 
+2027-01-03 · @ivanbaluta · [#5857](https://github.com/DenisSergeevitch/whales2human/pull/5857) · No discovery changed. [T-5857 · Moving one click mark](theories/failed/mark-shift.md) found no material IPI change for a one-mark perturbation in comparable high-SNR trials. This tests estimator sensitivity on one day and cannot establish true pulse spacing.
+
 2026-12-27 · @weals-theater · [#3890](https://github.com/DenisSergeevitch/whales2human/pull/3890) · No discovery changed. [T-3890](theories/current/wearer-cycles.md) shows which additive signatures are testable and separates dates from recordings. It makes no claim about true individual invariance or a listener.
 
 2026-12-28 · @weals-theater · [#4474](https://github.com/DenisSergeevitch/whales2human/pull/4474) · [T-4474](experiments/gap-alarms/README.md) · No discovery changed. The calibration is conditional on a specific mechanism. Exact synthetic recovery and one model rejection cannot verify an acoustic source or a response.

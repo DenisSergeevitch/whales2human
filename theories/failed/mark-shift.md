@@ -1,6 +1,6 @@
 # Moving one click mark by 1 ms barely changed the measured pulse spacing
 
-3 January 2027 · @ivanbaluta · exploratory instrument check · [plan](../../experiments/mark-shift/plan.md) at af514bd4c2
+3 January 2027 · @ivanbaluta · T-5857 · [#5857](https://github.com/DenisSergeevitch/whales2human/pull/5857) · exploratory instrument check · [Frozen plan](https://github.com/ivanbaluta/whales2human/blob/af514bd4c231052fa1fe0c06c15ae8a009f9ac8a/experiments/mark-shift/plan.md)
 
 **None of 1,300 comparable shifts changed the target IPI by 0.08 ms or more.** The strongest envelope sample changed in 22 of them. Holding the original peak fixed also gave zero material changes. We expected at least five percentage points more changes when the estimator could choose another peak. All comparable clicks had baseline signal-to-noise ratio at least 20 dB. The lower-level comparison is unresolved.
 
