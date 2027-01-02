@@ -58501,6 +58501,8 @@ ceilings and their minimum at 2,000 microseconds (183 and 135).
 
 [T-4291 follow-up · Which starts could fit?](buzz-opportunity/README.md) · [Plan](buzz-opportunity/plan.md) · [#4606](https://github.com/DenisSergeevitch/whales2human/pull/4606) · [Result](../theories/failed/buzz-opportunity.md). Rebuild 82 matches, compare delays and full intervals, and score three forecasts on 721 windows.
 
+[T-4291 · When the buzz end arrives](buzz-reach/README.md) · [#5822](https://github.com/DenisSergeevitch/whales2human/pull/5822) · [Result](../theories/current/buzz-reach.md). Estimated travel changed six predictions on one date. No common speed from 1400 to 1600 m/s could change ten.
+
 ## Buzz after buzz
 
 [Result](../theories/failed/buzz-after-buzz.md) · [Plan](buzz-after-buzz/plan.md) · [Expected output](buzz-after-buzz/output.txt).
