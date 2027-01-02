@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5937 · The same planted hunt yielded two decisive readings 100 times against 72.20 expected after matching](paired-hosts.md) · [#5937](https://github.com/DenisSergeevitch/whales2human/pull/5937) · Both placements yielded a right or wrong W01 decision on 100 of 577 hunting rows. Reassigning second placements within tag, length bin and original verdict predicts 72.20. Cross the same source rhythms with balanced donors, levels and independent background dates, retaining every failed reading.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

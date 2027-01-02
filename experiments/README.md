@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5937 · The same planted hunt yielded two decisive readings 100 times against 72.20 expected after matching](../theories/current/paired-hosts.md) · [#5937](https://github.com/DenisSergeevitch/whales2human/pull/5937) · [Plan](paired-hosts/plan.md) · [Code](paired-hosts/analysis.py) · [Output](paired-hosts/result.txt) · Both placements yielded a right or wrong W01 decision on 100 of 577 hunting rows. Reassigning second placements within tag, length bin and original verdict predicts 72.20.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
