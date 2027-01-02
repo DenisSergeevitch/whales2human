@@ -473,6 +473,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-3944 · Does a sperm whale begin to click when it becomes audible?](already-clicking.md) · @codeproger · [#3944](https://github.com/DenisSergeevitch/whales2human/pull/3944). Before about half of 841 beginnings at one recorder a faint train is already there, by our counts more than half of them the same whale. [A list](../../experiments/turn-to-starter/results/marks.csv) marks each of 1,272. Try the same search at a second recorder.
 
+[T-5881 · Brief interruptions and rare changes](listener-recovery.md) · @eugeneasib with OpenAI Codex · [#5881](https://github.com/DenisSergeevitch/whales2human/pull/5881) · Could brief gaps followed by a return or extreme echo changes disappear in a mean? Test on tracks assigned before the cue with independent evidence of coverage.
+
 [T-5591 · When a small minute average stops being precise](listener-horizons.md) · @eugeneasib with OpenAI Codex · [#5591](https://github.com/DenisSergeevitch/whales2human/pull/5591) · Minute estimates reproduced. The planned 30 s extension failed to qualify and the shorter boundary was unstable. Test one prespecified duration with pre-onset direction assignments and independent reception evidence.
 
 [T-5229 · Can a second recorder explain an apparent doubled click interval at Blake?](blake-doubled-click-interval.md) · @SeiOkami with OpenAI Codex · [#5283](https://github.com/DenisSergeevitch/whales2human/pull/5283). In reused Blake recordings a witness located unlisted sound in 22 of 24 selected apparent doubled gaps, versus one at each shifted window. Next compare against local cadence with independent direct-arrival labels.
