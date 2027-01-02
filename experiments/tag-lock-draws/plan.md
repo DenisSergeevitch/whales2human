@@ -227,3 +227,11 @@ The `worlds` command was run before this note. Check W passed: 9,184 of 9,184 li
 ## Note, 2 January 2027, by the supervisor, after the run
 
 The supervisor ran `locks.py --jobs 12` at `f949989010`: exit 0, check W passed (9184 of 9184 lists, 232 of 232 means), check A passed 60 of 60. `checks.txt` and `locks.txt` are that run. `recount.py` is the supervisor's second count, written from this plan while the run was going and before any of its counts was read. Before the run ended it was run once, and the supervisor read only the lines that can be checked against published ones: the cue lists of the 16 worlds against the program's (2,296 of 2,296 lists in each world) and the four published `Rf` counts of T-5690 (94, 103, 102, 96 of 2,000). Its counts of the 28 new cells were on disk and were not read until the run had ended. It rebuilds the cue lists of every world from the lock rule and counts `Rf` in all 32 cells with its own draw of listeners and strangers, its own reference sets and its own nearer-side count. `recount.txt` is its output on `locks.txt`: 32 of 32 cells the same. It does not recount the fourteen comparisons other than `Rf`; those go through the bench's functions, and check A ties them to published cells in four of the 32 cells.
+
+## Note, 2 January 2027, after the run
+
+`table.py`, its tests, `tables.md` and the result page were written after the run, from `locks.txt`, `checks.txt`, `recount.txt` and `worlds.txt`. No study was run again. No rule above changed.
+
+A correction to the note written before the run. It says that at 50 seven of eight medians are within 0.05 of the level and names `L50h` alone. Six of eight are. `L50f` is at 0.551904, which is 0.051904 above 0.50, and `L50h` is at 0.556701. The prediction about the positions is wrong for both. `worlds.txt` was right; it was misread.
+
+Two things on the page are not in this plan and are labelled there: the split of the published gaps of T-5690 into a part with the lock draw and a part with the seed set, and two remarks about `Zs` and `In` at 50.
