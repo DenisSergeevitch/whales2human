@@ -1,0 +1,21 @@
+guard 0 ('starts', 3840) ('first', 184) ('role_or_lag', 1583) ('no_usable_update', 1309) ('opening', 8) ('issued', 756)
+verified features, targets and altered targets fifth 0 756
+guard 25 ('starts', 3840) ('first', 184) ('role_or_lag', 1583) ('no_usable_update', 1354) ('opening', 8) ('issued', 711)
+verified features, targets and altered targets fifth 25 711
+guard 100 ('starts', 3840) ('first', 184) ('role_or_lag', 1583) ('no_usable_update', 1550) ('opening', 8) ('issued', 515)
+verified features, targets and altered targets fifth 100 515
+guard 25 ('no_predecessor', 1767) ('no_usable_update', 1477) ('issued', 125) ('tie_Y1', 0) ('already_clicked', 471)
+verified features, targets and altered targets early 25 125
+guard 100 ('no_predecessor', 1767) ('no_usable_update', 1553) ('issued', 49) ('tie_Y1', 0) ('already_clicked', 471)
+verified features, targets and altered targets early 100 49
+A Y 3612 3613 sw133a paired False False ordered links 1
+A Y focal 1.0 0.0 same gaps and lag True True True
+A Y 3721 3722 sw133b paired False False ordered links 1
+A Y focal ? ? same gaps and lag True True True
+Y line, prediction change ms, gain ms 3613 -46.72977 46.72977
+Y line, prediction change ms, gain ms 3722 -18.39923 18.39923
+direct gain, equal dates 1.302580
+matched held-date fits 1008
+selected 0 11 14 14 14
+selected 25 11 14 14 14
+selected 100 10 14 14 14

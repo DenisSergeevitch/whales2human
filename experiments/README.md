@@ -1055,6 +1055,8 @@ python3 -I experiments/search-after-chase/score.py ../Supplement_data.csv --rows
 
 ## T-5543 Does another whale's call tell the type of the next call beyond the caller's own last call?
 
+[T-5543 · After the next start](second-to-fifth/README.md) · [#5893](https://github.com/DenisSergeevitch/whales2human/pull/5893) · [Result](../theories/failed/second-to-fifth.md). Time to the fifth click, then an earlier test of the first interval against an onset-only rival.
+
 [Page](../theories/failed/own-last-type.md), [plan](own-last-type/plan.md), [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). `$D` holds `sperm-whale-dialogues.csv` and `DominicaCodas.csv` of [S01](../SOURCES.md#s01-dominica-dialogues) and the table of [S19A](../SOURCES.md#s19a-retagged-deployment) as `retag.csv`. Needs numpy 2.5.3 and scikit-learn 1.9.1, `check.py` only numpy. Run from the root of the repository.
 
 ```bash

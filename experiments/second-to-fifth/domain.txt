@@ -1,0 +1,13 @@
+guard 25 ('no_predecessor', 1767) ('no_usable_update', 1477) ('issued', 125) ('tie_Y1', 0) ('already_clicked', 471)
+n A5 Y5 both 125 103 98 85
+n A5 Y5 both 13 10 12 10
+five 103 9 10 6 34.75470 36.25506 36.12181 36.98862 0.13325 -0.73356
+other 22 6 3 3 68.01688 67.12232 70.39205 69.16919 -3.26973 -2.04687
+guard 100 ('no_predecessor', 1767) ('no_usable_update', 1553) ('issued', 49) ('tie_Y1', 0) ('already_clicked', 471)
+Y line, A and Y counts, A1 to Y1, Y1 to A2 ms, class, in class range, full A Y if five 3613 5 5 40.2 46.9166 5R1 True 5R1 5R2
+Y line, A and Y counts, A1 to Y1, Y1 to A2 ms, class, in class range, full A Y if five 3722 5 5 85.0 6.4176 5R1 True 5R1 1+1+3
+n A5 Y5 both 49 40 37 33
+n A5 Y5 both 2 2 2 2
+five 40 9 2 1 51.93712 54.35281 50.08453 52.64546 4.26829 1.70735
+other 9 4 0 0 75.49970 75.38698 75.38698 75.33265 0.00000 0.05434
+May pairs, absolute separation range seconds 10 14149.3352 14149.4752
