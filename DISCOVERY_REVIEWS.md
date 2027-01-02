@@ -10270,3 +10270,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5792](https://github.com/DenisSergeevitch/whales2human/pull/5792) · [T-5792 · Turn copying versus heading alignment](theories/failed/turn-copy.md). No discovery changed. Copying A’s signed turn after a buzz cost 6.86% on six groups. The close pair has no table for one tag. No listener or progress change.
+
