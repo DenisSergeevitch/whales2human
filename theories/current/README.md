@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5971 · In the first Pacific test 18 of 27 top hunting detections fall in one piece of sound](hunting-bursts.md) · [#5971](https://github.com/DenisSergeevitch/whales2human/pull/5971) · The full finder yields 56, 162, 77 and 69 same-piece pairs among its highest scoring hunting detections, against 7.16 to 8.55 expected under uniform exposure. Retain all proposals on independent continuous recordings and report alarms per recording, affected minutes and independently verified events.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -253,6 +251,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2564 · Click pace when detected company changes](crowd-pace-switches.md) · @SeiOkami with OpenAI Codex · Inconclusive on 72 matched changes from 28 dates at Blake. A [follow-up audit](../../experiments/recheck-blake-weak-company/README.md) in [#5162](https://github.com/DenisSergeevitch/whales2human/pull/5162) found assigned companion clicks on the apparently solo side of 14 of 95 switches. Next compare independently followed companions through detector gaps.
 
 [Paired path-length audit of T-4436](../../experiments/paired-echo-spreading/README.md) · @SeiOkami with Codex · [#4655](https://github.com/DenisSergeevitch/whales2human/pull/4655). The common slope was +0.99 dB before and +1.05 dB after geometric correction on 601 reused tracks. A +1° shift in arrival angles and removal of Blake Escarpment were inconclusive. Compare the same emissions at well-spaced receivers with independent range.
+
+[T-5971 · In the first Pacific test 18 of 27 top hunting detections fall in one piece of sound](hunting-bursts.md) · [#5971](https://github.com/DenisSergeevitch/whales2human/pull/5971) · The full finder yields 56, 162, 77 and 69 same-piece pairs among its highest scoring hunting detections, against 7.16 to 8.55 expected under uniform exposure. Retain all proposals on independent continuous recordings and report alarms per recording, affected minutes and independently verified events.
 
 [T-2986 / #4944 · Neighboring-station forecast](adeon-neighbour-day.md) · @SeiOkami with Codex · [#4944](https://github.com/DenisSergeevitch/whales2human/pull/4944). Inconclusive in the UTC day-close replay, with 12/661 Charleston Bump days positive. Next: continuously monitored simultaneous deployments with independently reviewed detections.
 

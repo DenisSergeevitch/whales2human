@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5971 · In the first Pacific test 18 of 27 top hunting detections fall in one piece of sound](../theories/current/hunting-bursts.md) · [#5971](https://github.com/DenisSergeevitch/whales2human/pull/5971) · [Plan](hunting-bursts/plan.md) · [Code](hunting-bursts/analysis.py) · [Output](hunting-bursts/result.txt) · The full finder yields 56, 162, 77 and 69 same-piece pairs among its highest scoring hunting detections, against 7.16 to 8.55 expected under uniform exposure.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -108,6 +106,8 @@
 [T-5499 / T-2695 · Can the earlier quiet-listener opportunity stay enrolled?](prospective-quiet/README.md) · [#5624](https://github.com/DenisSergeevitch/whales2human/pull/5624) · Exact synthetic histories, encounter-level decisions and an independent arithmetic check.
 
 [T-5662 · Two waveform scores on the same path changes](../theories/failed/path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · [Plan](path-scores/plan.md) · [Replay](../theories/failed/path-scores.md#replay).
+
+[T-5971 · In the first Pacific test 18 of 27 top hunting detections fall in one piece of sound](../theories/current/hunting-bursts.md) · [#5971](https://github.com/DenisSergeevitch/whales2human/pull/5971) · [Plan](hunting-bursts/plan.md) · [Code](hunting-bursts/analysis.py) · [Output](hunting-bursts/result.txt) · The full finder yields 56, 162, 77 and 69 same-piece pairs among its highest scoring hunting detections, against 7.16 to 8.55 expected under uniform exposure.
 
 [T-4060 · Clock of station 16](quake-clock/README.md) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · [Plan](quake-clock/plan.md) · Run `python3 -I experiments/quake-clock/clock.py LEVELS score` with numpy and twelve files of sound levels. Expect `-> UTC` six times.
 
