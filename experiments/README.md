@@ -57883,6 +57883,8 @@ and `42 38 32 26 416` in the first run.
 
 [T-1514 direct-path audit](same-whale-path-bound/README.md) uses the later #4395 aggregate timing results on 248a/b. Replay with `python -I experiments/same-whale-path-bound/check.py`.
 
+[T01 · Two tags on one wearer](../theories/failed/one-wearer.md#replay) · [#5736](https://github.com/DenisSergeevitch/whales2human/pull/5736) · [Plan](one-wearer/PLAN.md) · [Results](one-wearer/results.txt) · [Check](one-wearer/check.txt) · [Timing](one-wearer/timing.txt). From one-wearer run sh replay.sh with the absolute DATA folder. Four updates passed with a single wearer.
+
 [Result](../theories/current/two-tags-one-lag.md) · [Plan](two-tags-one-whale/plan.md) · [Before the score](two-tags-one-whale/development.txt) · [Expected output](two-tags-one-whale/output.txt).
 Python 3.13. In an empty folder D outside the tree put `Supplementary_data.Rdata` ([S160W](../SOURCES.md#s160w-norway-2019-paired-tags)), `clall.txt` ([S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)),
 the [S19A](../SOURCES.md#s19a-retagged-deployment) table as `s19a.csv` and a folder `S06` with **every** 2014 and 2015 file `sw1*prh10.mat` used here ([S06](../SOURCES.md#s06-depth-and-posture)). The scorer checks the [hashes](two-tags-one-whale/inputs.sha256) of all 20 files, and so does `power.py`, which reads all 17 in `S06`: 106a/b, 114a/b, 119a/b, 061b/c, 078a/b/c, 090a/b, 091a/b and 100a/b.
