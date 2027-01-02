@@ -1,0 +1,6 @@
+20220507T022110Z matched 3184 decisions, probe sample 3846191
+hits at 14 and 20 dB [[176, 15, 73, 133, 168, 19, 66, 167], [198, 103, 172, 196, 191, 108, 177, 190]]
+sea interaction numerator 48 of 199
+20220825T220110Z matched 3952 decisions, probe sample 5468449
+hits at 14 and 20 dB [[154, 38, 19, 119, 149, 3, 74, 149], [240, 144, 134, 222, 230, 46, 188, 230]]
+sea interaction numerator 11 of 247

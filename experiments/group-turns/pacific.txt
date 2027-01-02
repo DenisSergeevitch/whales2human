@@ -1,0 +1,27 @@
+FIRST QUESTION: do the lines below go down 6 to 18 minutes after the call?
+1 net way: 35 encounters, +0.102 after the call, +0.044 after other moments, z = 1.7, p = 0.044
+2 beyond what the past foretells: 35 encounters, +0.097 after the call, +0.046 after other moments, z = 1.5, p = 0.076
+3 without the longest sinking line and what lies near its path: 35 encounters, -0.018 after the call, -0.021 after other moments, z = 0.1, p = 0.46
+4 only lines too steep for swimming nearer: 35 encounters, +0.095 after the call, +0.040 after other moments, z = 2.3, p = 0.015
+call less other moments +0.059, 95% limits -0.004 to +0.122
+VERDICT: not held | we may say a whale | and down or nearer
+more lines sink than rise after 43% of the calls and after 26% of the other moments, more rise than sink after 14% and 18%
+
+SECOND QUESTION: do whales leave the surface 6 to 12 minutes after the call?
+a against all other moments: 35 encounters, +0.171 after the call, +0.036 after other moments, z = 3.9, p = 0.0023
+b against those before the call: 35 encounters, +0.171 after the call, +0.033 after other moments, z = 3.9, p = 0.0021
+6 whales leave, 1.3 at the other moments on average
+VERDICT: held
+
+WITHOUT A VOTE
+net way against the moments before the call: 35 encounters, +0.102 after the call, +0.034 after other moments, z = 2.5, p = 0.0046
+net way against those after it: 35 encounters, +0.102 after the call, +0.051 after other moments, z = 1.4, p = 0.083
+time turned round, where no echo can be: 35 encounters, -0.007 after the call, +0.001 after other moments, z = -0.4, p = 0.67
+after a fast call: 21 encounters, +0.139 after the call, +0.046 after other moments, z = 2.2, p = 0.015
+after a slower call: 14 encounters, +0.047 after the call, +0.039 after other moments, z = 0.2, p = 0.43
+  place Kona: 3 encounters, +0.000 after the call, +0.006 after other moments, z = -0.3, p = 1
+  without Kona: 32 encounters, +0.112 after the call, +0.047 after other moments, z = 1.8, p = 0.042
+  place PHR: 32 encounters, +0.112 after the call, +0.047 after other moments, z = 1.8, p = 0.042
+  without PHR: 3 encounters, +0.000 after the call, +0.006 after other moments, z = -0.3, p = 1
+net way of the 12 minutes from 6 minutes after each moment on, minutes from the call:
+  -48:+3 -45:+3 -42:+6 -39:+5 -36:+5 -33:+3 -30:+2 -27:+3 -24:+3 -21:+2 -18:+4 -15:+3 0:+10 15:+12 18:+10 21:+7 24:+4 27:+3 30:+2 33:+2 36:+1 39:+3 42:+4 45:+4 48:+7 51:+6 54:+5

@@ -1,0 +1,41 @@
+{'hat': '45 usable stretches, root mean square 1.00', 'vac': '21 usable stretches, root mean square 3.49'}
+
+far-first-test hat: 71 pairs in 32 recordings on 13 days, score +0.62
+  no turn                              -0.01 (95% -0.33 to +0.31), as high as the whales in 0 of 2000
+  turns drawn from the ships' drift    +0.34 (95% -0.02 to +0.64), as high as the whales in 65 of 2000
+  turns of 0.5 degrees a minute        +0.24 (95% -0.08 to +0.51), as high as the whales in 0 of 200
+  turns of 1.0 degrees a minute        +0.49 (95% +0.20 to +0.74), as high as the whales in 36 of 200
+  turns of 1.4 degrees a minute        +0.64 (95% +0.42 to +0.83), as high as the whales in 123 of 200
+  turns of 2.0 degrees a minute        +0.74 (95% +0.53 to +0.92), as high as the whales in 177 of 200
+
+far-test hat: 13 pairs in 8 recordings on 5 days, score +0.64
+  no turn                              -0.01 (95% -0.74 to +0.73), as high as the whales in 96 of 2000
+  turns drawn from the ships' drift    +0.36 (95% -0.43 to +0.94), as high as the whales in 488 of 2000
+  turns of 0.5 degrees a minute        +0.28 (95% -0.49 to +0.84), as high as the whales in 33 of 200
+  turns of 1.0 degrees a minute        +0.54 (95% -0.09 to +0.99), as high as the whales in 83 of 200
+  turns of 1.4 degrees a minute        +0.66 (95% +0.07 to +0.99), as high as the whales in 120 of 200
+  turns of 2.0 degrees a minute        +0.76 (95% +0.29 to +1.00), as high as the whales in 150 of 200
+
+far-development hat: 32 pairs in 29 recordings on 13 days, score +0.46
+  no turn                              +0.16 (95% -0.35 to +0.62), as high as the whales in 218 of 2000
+  turns drawn from the ships' drift    +0.65 (95% +0.31 to +0.90), as high as the whales in 1772 of 2000
+  turns of 0.5 degrees a minute        +0.59 (95% +0.26 to +0.84), as high as the whales in 158 of 200
+  turns of 1.0 degrees a minute        +0.80 (95% +0.60 to +0.96), as high as the whales in 199 of 200
+  turns of 1.4 degrees a minute        +0.84 (95% +0.64 to +0.98), as high as the whales in 200 of 200
+  turns of 2.0 degrees a minute        +0.90 (95% +0.74 to +1.00), as high as the whales in 200 of 200
+
+far-test vac: 190 pairs in 117 recordings on 37 days, score +0.26
+  no turn                              +0.01 (95% -0.18 to +0.20), as high as the whales in 10 of 2000
+  turns drawn from the ships' drift    +0.38 (95% +0.20 to +0.54), as high as the whales in 1816 of 2000
+  turns of 0.5 degrees a minute        +0.17 (95% -0.02 to +0.36), as high as the whales in 41 of 200
+  turns of 1.0 degrees a minute        +0.39 (95% +0.21 to +0.54), as high as the whales in 187 of 200
+  turns of 1.4 degrees a minute        +0.49 (95% +0.34 to +0.63), as high as the whales in 200 of 200
+  turns of 2.0 degrees a minute        +0.59 (95% +0.47 to +0.69), as high as the whales in 200 of 200
+
+far-development vac: 68 pairs in 53 recordings on 27 days, score +0.64
+  no turn                              +0.09 (95% -0.19 to +0.38), as high as the whales in 0 of 2000
+  turns drawn from the ships' drift    +0.28 (95% -0.00 to +0.54), as high as the whales in 4 of 2000
+  turns of 0.5 degrees a minute        +0.15 (95% -0.17 to +0.46), as high as the whales in 0 of 200
+  turns of 1.0 degrees a minute        +0.26 (95% -0.02 to +0.51), as high as the whales in 0 of 200
+  turns of 1.4 degrees a minute        +0.36 (95% +0.06 to +0.59), as high as the whales in 1 of 200
+  turns of 2.0 degrees a minute        +0.42 (95% +0.23 to +0.64), as high as the whales in 5 of 200

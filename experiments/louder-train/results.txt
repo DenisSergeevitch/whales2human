@@ -1,0 +1,157 @@
+All 4 test scores and direction errors required. No missing values.
+
+ Blake odd 80 hosts, host dates / donor records / donor dates 27 48 8
+findings 6 18 68 77
+patterns 0000=3 0001=9 0010=0 0011=50 0100=0 0101=0 0110=0 0111=12 1000=0 1001=0 1010=0 1011=0 1100=0 1101=0 1110=0 1111=6
+steps   00 01 10 11 | losses below score only, off only, both | strict losses
+0->1    62 12 0 6 | 0 0 0 | 0
+1->2    12 50 0 18 | 0 0 0 | 0
+2->3    3 9 0 68 | 0 0 0 | 0
+0->2    12 62 0 6 | 0 0 0 | 0
+positive-level reversals, on negatives, strict any pair, strict on negatives: 0 0 0 0
+cost, bounds at min / +1 / +ceil(n/10), cost below .8 / at least .8: 0 62 68 61 69 54 76 0 0
+omit date from either role, number of omissions 29
+ranges n, new and lost at middle, 4 reversal counts, 9 cost/bound columns:
+49..79 37..62 0..0 0..0 0..0 0..0 0..0 0..0 37..62 40..68 36..61 41..69 31..54 46..76 0..1 0..1
+
+ Blake even 150 hosts, host dates / donor records / donor dates 39 103 21
+findings 14 28 127 145
+patterns 0000=4 0001=19 0010=1 0011=98 0100=0 0101=0 0110=0 0111=14 1000=0 1001=0 1010=0 1011=0 1100=0 1101=0 1110=0 1111=14
+steps   00 01 10 11 | losses below score only, off only, both | strict losses
+0->1    122 14 0 14 | 0 0 0 | 0
+1->2    23 99 0 28 | 0 0 0 | 0
+2->3    4 19 1 126 | 0 1 0 | 1
+0->2    23 113 0 14 | 0 0 0 | 0
+positive-level reversals, on negatives, strict any pair, strict on negatives: 1 1 1 1
+cost, bounds at min / +1 / +ceil(n/10), cost below .8 / at least .8: 1 112 127 111 128 97 142 1 1
+omit date from either role, number of omissions 40
+ranges n, new and lost at middle, 4 reversal counts, 9 cost/bound columns:
+115..149 83..113 0..0 0..1 0..1 0..1 0..1 0..1 82..112 95..127 81..111 96..128 70..97 107..142 0..4 0..1
+
+ Blake all 230 hosts, host dates / donor records / donor dates 66 151 29
+findings 20 46 195 222
+patterns 0000=7 0001=28 0010=1 0011=148 0100=0 0101=0 0110=0 0111=26 1000=0 1001=0 1010=0 1011=0 1100=0 1101=0 1110=0 1111=20
+steps   00 01 10 11 | losses below score only, off only, both | strict losses
+0->1    184 26 0 20 | 0 0 0 | 0
+1->2    35 149 0 46 | 0 0 0 | 0
+2->3    7 28 1 194 | 0 1 0 | 1
+0->2    35 175 0 20 | 0 0 0 | 0
+positive-level reversals, on negatives, strict any pair, strict on negatives: 1 1 1 1
+cost, bounds at min / +1 / +ceil(n/10), cost below .8 / at least .8: 1 174 195 173 196 151 218 1 1
+omit date from either role, number of omissions 69
+ranges n, new and lost at middle, 4 reversal counts, 9 cost/bound columns:
+195..229 145..175 0..0 0..1 0..1 0..1 0..1 0..1 144..174 163..195 143..173 164..196 124..151 183..218 0..2 0..1
+
+ Virginia odd 75 hosts, host dates / donor records / donor dates 29 61 21
+findings 10 29 70 75
+patterns 0000=0 0001=5 0010=0 0011=41 0100=0 0101=0 0110=0 0111=19 1000=0 1001=0 1010=0 1011=0 1100=0 1101=0 1110=0 1111=10
+steps   00 01 10 11 | losses below score only, off only, both | strict losses
+0->1    46 19 0 10 | 0 0 0 | 0
+1->2    5 41 0 29 | 0 0 0 | 0
+2->3    0 5 0 70 | 0 0 0 | 0
+0->2    5 60 0 10 | 0 0 0 | 0
+positive-level reversals, on negatives, strict any pair, strict on negatives: 0 0 0 0
+cost, bounds at min / +1 / +ceil(n/10), cost below .8 / at least .8: 0 60 70 59 71 52 75 1 0
+omit date from either role, number of omissions 34
+ranges n, new and lost at middle, 4 reversal counts, 9 cost/bound columns:
+55..74 45..60 0..0 0..0 0..0 0..0 0..0 0..0 45..60 51..70 44..59 52..71 39..52 55..74 0..2 0..0
+
+ Virginia even 75 hosts, host dates / donor records / donor dates 31 51 19
+findings 11 28 66 72
+patterns 0000=3 0001=6 0010=0 0011=38 0100=0 0101=0 0110=0 0111=17 1000=0 1001=0 1010=0 1011=0 1100=0 1101=0 1110=0 1111=11
+steps   00 01 10 11 | losses below score only, off only, both | strict losses
+0->1    47 17 0 11 | 0 0 0 | 0
+1->2    9 38 0 28 | 0 0 0 | 0
+2->3    3 6 0 66 | 0 0 0 | 0
+0->2    9 55 0 11 | 0 0 0 | 0
+positive-level reversals, on negatives, strict any pair, strict on negatives: 0 0 0 0
+cost, bounds at min / +1 / +ceil(n/10), cost below .8 / at least .8: 0 55 66 54 67 47 73 0 0
+omit date from either role, number of omissions 35
+ranges n, new and lost at middle, 4 reversal counts, 9 cost/bound columns:
+62..74 44..55 0..0 0..0 0..0 0..0 0..0 0..0 44..55 54..66 43..54 55..67 37..47 60..72 0..0 0..0
+
+ Virginia all 150 hosts, host dates / donor records / donor dates 60 112 40
+findings 21 57 136 147
+patterns 0000=3 0001=11 0010=0 0011=79 0100=0 0101=0 0110=0 0111=36 1000=0 1001=0 1010=0 1011=0 1100=0 1101=0 1110=0 1111=21
+steps   00 01 10 11 | losses below score only, off only, both | strict losses
+0->1    93 36 0 21 | 0 0 0 | 0
+1->2    14 79 0 57 | 0 0 0 | 0
+2->3    3 11 0 136 | 0 0 0 | 0
+0->2    14 115 0 21 | 0 0 0 | 0
+positive-level reversals, on negatives, strict any pair, strict on negatives: 0 0 0 0
+cost, bounds at min / +1 / +ceil(n/10), cost below .8 / at least .8: 0 115 136 114 137 100 149 0 0
+omit date from either role, number of omissions 69
+ranges n, new and lost at middle, 4 reversal counts, 9 cost/bound columns:
+130..149 100..115 0..0 0..0 0..0 0..0 0..0 0..0 100..115 117..136 99..114 118..137 87..100 128..148 0..0 0..0
+
+Supplement. Eligible donors and counts for 11 22 33 12 23 13, usual/strict for each.
+Blake odd
+all donors / hosts / reused donors / hosts of reused donors 80 80 0 0
+unplanted negatives donors / hosts / reused donors / hosts of reused donors 74 74 0 0
+all pairs 0 eligible keys 0 0 0 0 0 0 0 0 0 0 0 0
+distinct dates 0 eligible keys 0 0 0 0 0 0 0 0 0 0 0 0
+min losses: host-level fit, donor-level fit, whole hosts, middle-level answers 0 0 0 0
+drop any date in either role 0..0 0..0 0..0 0..0
+Blake even
+all donors / hosts / reused donors / hosts of reused donors 150 150 0 0
+unplanted negatives donors / hosts / reused donors / hosts of reused donors 136 136 0 0
+all pairs 0 eligible keys 0 0 0 0 0 0 0 0 0 0 0 0
+distinct dates 0 eligible keys 0 0 0 0 0 0 0 0 0 0 0 0
+min losses: host-level fit, donor-level fit, whole hosts, middle-level answers 1 1 1 0
+drop any date in either role 0..1 0..1 0..1 0..0
+Blake all
+all donors / hosts / reused donors / hosts of reused donors 230 230 0 0
+unplanted negatives donors / hosts / reused donors / hosts of reused donors 210 210 0 0
+all pairs 0 eligible keys 0 0 0 0 0 0 0 0 0 0 0 0
+distinct dates 0 eligible keys 0 0 0 0 0 0 0 0 0 0 0 0
+min losses: host-level fit, donor-level fit, whole hosts, middle-level answers 1 1 1 0
+drop any date in either role 0..1 0..1 0..1 0..0
+Virginia odd
+all donors / hosts / reused donors / hosts of reused donors 64 75 10 21
+unplanted negatives donors / hosts / reused donors / hosts of reused donors 56 65 8 17
+all pairs 8 eligible keys 2 1 1 1 0 0 0 0 0 0 0 0
+distinct dates 7 eligible keys 2 1 1 1 0 0 0 0 0 0 0 0
+min losses: host-level fit, donor-level fit, whole hosts, middle-level answers 0 3 3 1
+drop any date in either role 0..0 2..3 2..3 0..1
+Virginia even
+all donors / hosts / reused donors / hosts of reused donors 56 75 19 38
+unplanted negatives donors / hosts / reused donors / hosts of reused donors 50 64 14 28
+all pairs 14 eligible keys 1 1 1 0 0 0 0 0 0 0 0 0
+distinct dates 14 eligible keys 1 1 1 0 0 0 0 0 0 0 0 0
+min losses: host-level fit, donor-level fit, whole hosts, middle-level answers 0 2 2 1
+drop any date in either role 0..0 1..2 1..2 0..1
+Virginia all
+all donors / hosts / reused donors / hosts of reused donors 120 150 29 59
+unplanted negatives donors / hosts / reused donors / hosts of reused donors 106 129 22 45
+all pairs 22 eligible keys 3 2 2 1 0 0 0 0 0 0 0 0
+distinct dates 21 eligible keys 3 2 2 1 0 0 0 0 0 0 0 0
+min losses: host-level fit, donor-level fit, whole hosts, middle-level answers 0 5 5 2
+drop any date in either role 0..0 4..5 4..5 1..2
+
+Blake 230 middle thresholds attained
+host 1 range 174 195 holes [] all / some >=.8 False True
+host 2 range 173 196 holes [] all / some >=.8 False True
+host 24 range 151 218 holes [] all / some >=.8 False True
+donor 1 range 174 195 holes [] all / some >=.8 False True
+donor 2 range 173 196 holes [] all / some >=.8 False True
+donor 24 range 151 218 holes [] all / some >=.8 False True
+Virginia 150 middle thresholds attained
+host 0 range 115 136 holes [] all / some >=.8 False True
+host 1 range 114 137 holes [] all / some >=.8 False True
+host 15 range 100 149 holes [] all / some >=.8 False True
+donor 5 range 119 137 holes [] all / some >=.8 False True
+donor 6 range 116 139 holes [] all / some >=.8 False True
+donor 20 range 100 150 holes [] all / some >=.8 False True
+
+Recount patterns 0000=7 0001=28 0010=1 0011=148 0111=26 1111=20
+Monotonicity violations 1
+Cost / min / max, per host [(1, 174, 195), (2, 173, 196), (24, 151, 218)] per donor [(1, 174, 195), (2, 173, 196), (24, 151, 218)]
+Incompatible complete hosts 1
+Repeated donors among negatives 0
+Minimum disagreements at each nominal level 0 0 0
+Recount patterns 0000=3 0001=11 0011=79 0111=36 1111=21
+Monotonicity violations 0
+Cost / min / max, per host [(0, 115, 136), (1, 114, 137), (15, 100, 149)] per donor [(5, 119, 137), (6, 116, 139), (20, 100, 150)]
+Incompatible complete hosts 5
+Repeated donors among negatives 22
+Minimum disagreements at each nominal level 3 2 0

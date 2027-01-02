@@ -1,0 +1,17 @@
+2010 to 2017 MC 115 GC 111 DT 55 gales from 12.5 m/s
+2018 to 2020 dep01_s1 33 dep01_s3 39 dep01_s6 40 dep01_s7 34 dep02_s1 33 dep02_s3 39 dep02_s6 40 dep02_s7 34 dep02_s9_2 38 dep03_s1 35 dep03_s3 35 dep03_s6 40 dep03_s7 34 dep03_s9 37 dep04_s3 35 dep04_s6 40 dep04_s7 34 dep04_s9 37 gales from 12.5 m/s
+12.5 m/s, three days BEFORE, both sets: wrong dates +0.2%, spread 6.0%, 5% lie below -9.2%
+   planted loss of 10%: found 57% of the time
+   planted loss of 15%: found 88% of the time
+   planted loss of 19%: found 99% of the time
+12.5 m/s, three days BEFORE, 2010 to 2017: wrong dates -0.5%, spread 6.3%, 5% lie below -10.1%
+12.5 m/s, three days BEFORE, 2018 to 2020: wrong dates +2.2%, spread 13.6%, 5% lie below -17.5%
+12.5 m/s, three days after, both sets: wrong dates +0.2%, spread 5.8%, 5% lie below -9.5%
+12.5 m/s, three days after, 2010 to 2017: wrong dates -0.4%, spread 6.0%, 5% lie below -9.8%
+12.5 m/s, three days after, 2018 to 2020: wrong dates +2.2%, spread 14.3%, 5% lie below -19.9%
+15.0 m/s, three days BEFORE, both sets: wrong dates -0.2%, spread 11.9%, 5% lie below -18.9%
+15.0 m/s, three days BEFORE, 2010 to 2017: wrong dates -0.9%, spread 13.3%, 5% lie below -22.7%
+15.0 m/s, three days BEFORE, 2018 to 2020: wrong dates +1.5%, spread 22.9%, 5% lie below -31.1%
+15.0 m/s, three days after, both sets: wrong dates -0.2%, spread 12.2%, 5% lie below -18.2%
+15.0 m/s, three days after, 2010 to 2017: wrong dates -1.0%, spread 13.7%, 5% lie below -22.0%
+15.0 m/s, three days after, 2018 to 2020: wrong dates +1.9%, spread 25.2%, 5% lie below -36.3%

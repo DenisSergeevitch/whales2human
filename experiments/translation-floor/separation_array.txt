@@ -1,0 +1,21 @@
+single arrival us 250 position mm 20 slope lower mm 347 gap lower mm2 1433967
+opposed arrival us 1000 position mm 100 slope lower mm 2386 gap lower mm2 4808959
+deep arrival us 1000 position mm 100 slope lower mm 18372 gap lower mm2 177205090
+single 14 position exact, slope lower mm -203 gap lower mm2 8125553 proved 0
+single 15 position exact, slope lower mm -1 gap lower mm2 6139384 proved 0
+single 16 position exact, slope lower mm 181 gap lower mm2 4370209 proved 1
+single 17 position exact, slope lower mm 347 gap lower mm2 2784261 proved 1
+single 18 position exact, slope lower mm 498 gap lower mm2 1354445 proved 1
+single 19 position exact, slope lower mm 637 gap lower mm2 58763 proved 1
+single 20 position exact, slope lower mm 765 gap lower mm2 -1120829 proved 0
+single 22 position exact, slope lower mm 993 gap lower mm2 -3189058 proved 0
+single 25 position exact, slope lower mm 1279 gap lower mm2 -5723802 proved 0
+opposed 14 position exact, slope lower mm -196 gap lower mm2 20067358 proved 0
+opposed 15 position exact, slope lower mm 650 gap lower mm2 17501766 proved 1
+opposed 16 position exact, slope lower mm 1511 gap lower mm2 14891168 proved 1
+opposed 17 position exact, slope lower mm 2386 gap lower mm2 12241671 proved 1
+opposed 18 position exact, slope lower mm 3272 gap lower mm2 9558392 proved 1
+opposed 19 position exact, slope lower mm 4169 gap lower mm2 6845640 proved 1
+opposed 20 position exact, slope lower mm 5074 gap lower mm2 4107056 proved 1
+opposed 22 position exact, slope lower mm 6908 gap lower mm2 -1435694 proved 0
+opposed 25 position exact, slope lower mm 9703 gap lower mm2 -9879498 proved 0

@@ -1,0 +1,33 @@
+PLANNED. Forecast for every sea from the six others, squared error against the constant of the six others
+1. all moments: 23863 moments, 683 hunts, 69 dates, happened in 27.5% | error taken off +43.7% (95% +39.2% to +48.0%)
+   better than the constant in 7 of 7 seas. VERDICT 1: travels
+2. still at the hunting depth: 12172 moments, 671 hunts, 69 dates, happened in 26.4% | error taken off +29.0% (95% +23.3% to +34.9%)
+   VERDICT 2: early
+
+BESIDE, no vote
+   Azores          all moments +48%, at depth +35% | against its own best constant +48%, +34% | 22 and 22 dates
+   Delaware        all moments +51%, at depth +40% | against its own best constant +51%, +40% | 2 and 2 dates
+   Dominica        all moments +52%, at depth +36% | against its own best constant +52%, +36% | 17 and 17 dates
+   Gulf of Mexico  all moments +51%, at depth +46% | against its own best constant +51%, +45% | 12 and 12 dates
+   Kaikoura        all moments +67%, at depth +53% | against its own best constant +67%, +40% | 3 and 3 dates
+   Mediterranean   all moments +51%, at depth +42% | against its own best constant +51%, +41% | 4 and 4 dates
+   Norway          all moments +0%, at depth -30% | against its own best constant -1%, -31% | 9 and 9 dates
+clock alone, all moments: 23863 moments, 683 hunts, 69 dates, happened in 27.5% | error taken off +38.5% (95% +33.7% to +43.3%)
+depth and climb on top of the clock, all moments: 23863 moments, 683 hunts, 69 dates, happened in 27.5% | error taken off +8.4% (95% +5.0% to +12.0%)
+clock alone, still at the hunting depth: 12172 moments, 671 hunts, 69 dates, happened in 26.4% | error taken off +24.3% (95% +18.4% to +30.2%)
+depth and climb on top of the clock, still at the hunting depth: 12172 moments, 671 hunts, 69 dates, happened in 26.4% | error taken off +6.3% (95% +2.6% to +9.9%)
+at depth, whales with an earlier hunt: its length on top of clock and depth: 10330 moments, 579 hunts, 67 dates, happened in 26.1% | error taken off +16.1% (95% +9.6% to +22.2%)
+at depth, ends within 2 min: 12172 moments, 671 hunts, 69 dates, happened in 2.0% | error taken off -22.4% (95% -55.7% to +3.9%)
+at depth, ends within 5 min: 12172 moments, 671 hunts, 69 dates, happened in 9.4% | error taken off +10.9% (95% +2.6% to +18.2%)
+at depth, ends within 20 min: 12172 moments, 671 hunts, 69 dates, happened in 65.5% | error taken off +22.2% (95% +15.8% to +28.5%)
+at depth, one forecast for all seas, tested on dates left out: 12172 moments, 671 hunts, 69 dates, happened in 26.4% | error taken off +32.8% (95% +27.2% to +38.4%)
+
+AS AN ALARM: the first moment of a hunt at which the forecast for all moments reaches a level
+   30%: raised in 664 of 683 hunts, the end came within 10 min after 37%, median 12 min later (middle half 8 to 17), 52% of them still at the hunting depth
+   50%: raised in 646 of 683 hunts, the end came within 10 min after 64%, median 8 min later (middle half 4 to 12), 42% of them still at the hunting depth
+   70%: raised in 573 of 683 hunts, the end came within 10 min after 83%, median 4 min later (middle half 2 to 8), 21% of them still at the hunting depth
+
+CHANCE THAT THE HUNT ENDS WITHIN 10 MIN, still at the hunting depth, every date alike
+minute  10-15  16-20  21-25  26-30  31-35  36-40  41-45  46-50  51-60   61+
+chance   0.03   0.09   0.28   0.53   0.69    0.7   0.77   0.81   0.73  0.58
+dates   69.00  69.00  68.00  68.00  62.00   49.0  27.00  12.00   6.00  4.00

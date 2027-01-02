@@ -1,0 +1,5 @@
+all three, no vote: [1471, 1388, 931] tracks, off by 2022 +5, 2023 +39, 2024 +8. Mean +17 degrees (-6 to +42), without the busiest weeks +22: THE SAME WAY AS THE CURRENT
+no vote, a recorder that turns with the tide by degrees and not by errors: [1471, 1388, 931] tracks, off by 2022 +7, 2023 +37, 2024 +6. Mean +16 degrees (-7 to +41), without the busiest weeks +20: THE SAME WAY AS THE CURRENT
+no vote, 2022: the tide explains 1.93% of what is left, interval of its own direction -47 to +50 degrees
+no vote, 2023: the tide explains 2.80% of what is left, interval of its own direction -32 to +29 degrees
+no vote, 2024: the tide explains 2.78% of what is left, interval of its own direction -40 to +43 degrees

@@ -1,0 +1,6 @@
+directions earlier / later / both 97 96 68
+bouts earlier / later / both / both on the same direction 69 69 56 53
+same directions, observed / shifted / excess / low / high / rank of 1000
+B-A -0.029798 -0.018211 -0.011586 -0.043313 +0.020140 417
+C-B +0.031863 -0.008310 +0.040174 +0.006748 +0.073599 7
+C-A +0.002066 -0.026521 +0.028587 -0.012590 +0.069765 123

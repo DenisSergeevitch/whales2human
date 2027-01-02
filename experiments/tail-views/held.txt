@@ -1,0 +1,16 @@
+rows on held dates: 679
+recording pairs with a candidate: 15; accepted clock offsets: 3
+linked call pairs: 77
+date          pairs  same_n       T       H       I  T_only  H_only  copied      NF       F      Nr      Fh      Nh
+2015-04-01       70      67       1       1       1       1       1      30      62       1       0       0       1
+2016-05-12        7       7       0       0       0       0       0       3       0       0       0       0       0
+all              77      74       1       1       1       1       1      33      62       1       0       0       1
+matched-click jitter (max |dev| per pair): median 0.14 ms; pairs under 0.1 ms: 33; under 1 us (marks identical to the export precision): 0
+P1 tail-count disagreements 1 vs head-count 1 of 77: (T-H)/N = +0.0000, cluster-bootstrap 95% upper +0.0000 over 8 excerpt pairs; sign test tail-only 1 vs head-only 1, one-sided p = 0.7500
+P2 far ends earlier 1 vs near ends earlier 0 of 62: (F-Nr)/NF = +0.0161, cluster-bootstrap 95% upper +0.0333; one-sided sign p = 0.5000
+verdict: NO VERDICT (sample below the frozen minimum)
+coverage in accepted file pairs (rows; a row can sit in several pairs):
+   other linked                         80
+   other nothing on the other tag       67
+  wearer linked                         74
+  wearer nothing on the other tag       20

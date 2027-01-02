@@ -1,0 +1,6 @@
+keep 1.0, largest week dropped False: repeats 293, lower 0, undecided 7 of 300; rule of use passes 289, failed draws 0
+keep 0.8, largest week dropped False: repeats 198, lower 5, undecided 97 of 300; rule of use passes 294, failed draws 0
+keep 0.6, largest week dropped False: repeats 14, lower 137, undecided 149 of 300; rule of use passes 290, failed draws 0
+keep 1.0, largest week dropped True: repeats 286, lower 0, undecided 14 of 300; rule of use passes 286, failed draws 0
+rule of use given at random, keep 1.0: passes 5 of 300
+rule of use given at random, keep 0.5: passes 9 of 300

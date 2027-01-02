@@ -1,0 +1,8 @@
+3 states | transition rank 2 | inverse-rate map rank 2 | coverage 1/2 | true switch 7/12 | excess -1/12
+3 states | transition rank 2 | inverse-rate map rank 2 | coverage 1/2 | true switch 3/4 | excess 1/12
+3 states | transition rank 2 | inverse-rate map rank 3 | coverage 1/2 | true switch 11/18 | excess -1/18
+3 states | transition rank 2 | inverse-rate map rank 2 | coverage 1/2 | true switch 1/2 | excess -1/6
+4 states | transition rank 3 | inverse-rate map rank 3 | coverage 1/4 | true switch 3073/4096 | excess 1/4096
+4 states | transition rank 3 | inverse-rate map rank 3 | coverage 1/4 | true switch 2943/4096 | excess -1/4096
+4 states | transition rank 3 | inverse-rate map rank 3 | coverage 1/4 | true switch 5561/8192 | excess -7/8192
+Four states | identical report masses and gap kernels for 0 to 10 omissions

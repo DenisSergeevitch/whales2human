@@ -1,0 +1,62 @@
+384 72 files, 4 x 16000 Hz, bits [24] duration range s 298.992 538.996
+705 29 files, 4 x 16000 Hz, bits [24] duration range s 296.994 538.996
+header digest f8b52cde43be932c13d97ea5e06966c02f4ab43dfeb69db91d3d122879db87b2
+384 in T-2986 3 of 3 duration differences > 1 s 0
+705 in T-2986 3 of 4 duration differences > 1 s 0
+missing 20191028T145956Z
+panel 15:45:27 pair shortfall s 0.0
+panel 15:46:27 pair shortfall s 0.0
+panel 15:47:27 pair shortfall s 0.0
+release control 33.37m
+T-3417 qualifying panel starts 15:45:27 15:46:27 15:47:27
+20191028T150618Z 15:05:27 15:14:25.992 538.992s occupied UTC s 539 fixes 539 76.8-480.3m in range 0 span -
+20191028T152618Z 15:25:27 15:30:25.996 298.996s occupied UTC s 299 fixes 299 480.3-557.4m in range 271 span 4.02
+20191028T154618Z 15:45:27 15:54:25.992 538.992s occupied UTC s 539 fixes 539 986.1-4101.6m in range 539 span 25.92
+20191028T145956Z 14:59:56 15:08:54.996 538.996s occupied UTC s 539 fixes 539 1.9-393.0m in range 0 span -
+20191028T151956Z 15:19:56 15:24:54.994 298.994s occupied UTC s 299 fixes 299 268.3-483.8m in range 0 span -
+20191028T153956Z 15:39:56 15:48:54.992 538.992s occupied UTC s 539 fixes 539 522.1-2110.6m in range 539 span 56.46
+20191028T155956Z 15:59:56 16:00:00 4.000s occupied UTC s 4 fixes 4 6174.5-6193.0m in range 0 span -
+('20191028T150618Z', '20191028T145956Z') 15:05:27 15:08:54.996 207.996s occupied UTC s 208 fixes 208 76.8-393.0m in range 0 span -
+('20191028T154618Z', '20191028T153956Z') 15:45:27 15:48:54.992 207.992s occupied UTC s 208 fixes 208 986.1-2110.6m in range 208 span 17.97
+full
+seconds A B both neither both_outside 1376.980 1380.982 415.988 1378.026 235.988
+AB 415.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:45:27 1127.6m 168.36deg
+A 1376.980s groups 2 span 152.12 pass False
+  20191028T152618Z 15:25:27 545.9m 16.24deg
+  20191028T154618Z 15:45:27 1127.6m 168.36deg
+B 1380.982s groups 1 span 0.00 pass False
+  20191028T153956Z 15:39:56 547.1m 126.03deg
+early
+seconds A B both neither both_outside 837.988 1168.990 207.996 1048.018 207.996
+AB 207.996s groups 0 span 0.00 pass False
+A 837.988s groups 1 span 0.00 pass False
+  20191028T152618Z 15:25:27 545.9m 16.24deg
+B 1168.990s groups 1 span 0.00 pass False
+  20191028T153956Z 15:39:56 547.1m 126.03deg
+late
+seconds A B both neither both_outside 538.992 211.992 207.992 330.008 27.992
+AB 207.992s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:45:27 1127.6m 168.36deg
+A 538.992s groups 1 span 0.00 pass False
+  20191028T154618Z 15:45:27 1127.6m 168.36deg
+B 211.992s groups 1 span 0.00 pass False
+  20191028T153956Z 15:45:27 1127.6m 168.36deg
+outside 235.988s groups 0 span 0.00 pass False
+release 415.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:45:27 1145.8m 171.24deg
+seconds A B both neither both_outside 1376.980 1380.982 417.988 1380.026 237.988
+A-52 B+0 417.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:45:26 1122.7m 168.25deg
+seconds A B both neither both_outside 1376.980 1380.982 413.988 1376.026 234.988
+A-50 B+0 413.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:45:28 1132.5m 168.49deg
+seconds A B both neither both_outside 1376.980 1380.982 313.988 1276.026 184.988
+A+0 B+0 313.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:46:18 1399.1m 173.60deg
+seconds A B both neither both_outside 1376.980 1440.982 415.988 1318.026 267.996
+A-111 B-60 415.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:44:27 862.5m 159.46deg
+seconds A B both neither both_outside 1376.980 1376.982 415.988 1382.026 295.988
+A+9 B+60 415.988s groups 1 span 0.00 pass False
+  ('20191028T154618Z', '20191028T153956Z') 15:46:27 1448.4m 174.41deg

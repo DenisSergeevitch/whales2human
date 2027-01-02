@@ -1,0 +1,110 @@
+plant prior 1/2 reverse False
+  none: full=0.00000000 compatible prior=[0.44963078,0.52343037] includes design True
+  disputes: full=0.05903967 compatible prior=[0.46892480,0.47486087] includes design False
+  negative: full=0.49006849 incompatible, infimum 676863/3502540 0.19324918 boundary rates 946/2399 0 0 0
+  positive: full=0.45089184 incompatible, infimum 44680279/341990400 0.13064776 boundary rates 0 0 0 707/2440
+  both agree: full=0.94096033 incompatible, infimum 44680279/341990400 0.13064776 boundary rates 0 0 0 707/2440
+  all: full=1.00000000 incompatible, infimum 2048861/16812192 0.12186757 boundary rates 1329/9596 1 0 0
+plant prior 1/2 reverse True
+  none: full=0.00000000 compatible prior=[0.43739298,0.51119257] includes design True
+  disputes: full=0.05903967 compatible prior=[0.46136201,0.47018586] includes design False
+  negative: full=0.49006849 incompatible, infimum 1011717/56040640 0.01805327 boundary rates 707/19192 0 0 0
+  positive: full=0.45089184 compatible prior=[0.44653967,0.48943172] includes design False
+  both agree: full=0.94096033 incompatible, infimum 1011717/56040640 0.01805327 boundary rates 707/19192 0 0 0
+  all: full=1.00000000 incompatible, infimum 402755/67248768 0.00598903 boundary rates 37/19192 1 0 0
+plant prior 1/5 reverse False
+  none: full=0.00000000 compatible prior=[0.18364084,0.24166667] includes design True
+  disputes: full=0.07138984 compatible prior=[0.19135845,0.19516695] includes design False
+  negative: full=0.74303082 incompatible, infimum 1258397/2399000 0.52455065 boundary rates 8468/11995 0 0 0
+  positive: full=0.18557934 incompatible, infimum 176678359/3419904000 0.05166179 boundary rates 0 0 0 2717/9760
+  both agree: full=0.92861016 incompatible, infimum 176678359/3419904000 0.05166179 boundary rates 0 0 0 2717/9760
+  all: full=1.00000000 incompatible, infimum 176678359/3419904000 0.05166179 boundary rates 0 0 0 2717/9760
+plant prior 1/5 reverse True
+  none: full=0.00000000 compatible prior=[0.16967038,0.24166667] includes design True
+  disputes: full=0.07138984 compatible prior=[0.17925799,0.19329695] includes design False
+  negative: full=0.74303082 incompatible, infimum 117898781/1120812800 0.10519043 boundary rates 2717/19192 0 0 0
+  positive: full=0.18557934 compatible prior=[0.17861587,0.22409033] includes design True
+  both agree: full=0.92861016 incompatible, infimum 117898781/1120812800 0.10519043 boundary rates 2717/19192 0 0 0
+  all: full=1.00000000 incompatible, infimum 6177791/672487680 0.00918647 boundary rates 37/19192 1 0 0
+plant prior 4/5 reverse False
+  none: full=0.00000000 compatible prior=[0.71562072,0.77398259] includes design False
+  disputes: full=0.04668950 compatible prior=[0.74649115,0.75455479] includes design False
+  negative: full=0.23710616 incompatible, infimum 107605037/2241625600 0.04800313 boundary rates 7771/38384 0 0 0
+  positive: full=0.71620434 incompatible, infimum 51320911/213744000 0.24010457 boundary rates 0 0 0 409/1220
+  both agree: full=0.95331050 incompatible, infimum 107605037/2241625600 0.04800313 boundary rates 7771/38384 0 0 0
+  all: full=1.00000000 incompatible, infimum 107605037/2241625600 0.04800313 boundary rates 7771/38384 0 0 0
+plant prior 4/5 reverse True
+  none: full=0.00000000 compatible prior=[0.70511558,0.76347745] includes design False
+  disputes: full=0.04668950 compatible prior=[0.74346604,0.74707477] includes design False
+  negative: full=0.23710616 incompatible, infimum 5663423/2241625600 0.00252648 boundary rates 409/38384 0 0 0
+  positive: full=0.71620434 compatible prior=[0.71446347,0.75477312] includes design False
+  both agree: full=0.95331050 incompatible, infimum 5663423/2241625600 0.00252648 boundary rates 409/38384 0 0 0
+  all: full=1.00000000 incompatible, infimum 5663423/2241625600 0.00252648 boundary rates 409/38384 0 0 0
+known plant prior 1/2 reverse False
+  none: compatible even at full disclosure on this set
+  disputes: 48243929/1720464000 (0.02804123) boundary 0 5228/12275 1 0
+  negative: 40410009/280203200 (0.14421680) boundary 28239/95960 0 0 0
+  positive: 44680279/341990400 (0.13064776) boundary 0 0 0 707/2440
+  both agree: 44680279/341990400 (0.13064776) boundary 0 0 0 707/2440
+  all: 48243929/1720464000 (0.02804123) boundary 0 5228/12275 1 0
+known plant prior 1/2 reverse True
+  none: compatible even at full disclosure on this set
+  disputes: 900547/68818560 (0.01308582) boundary 0 1 585/3928 0
+  negative: 1011717/56040640 (0.01805327) boundary 707/19192 0 0 0
+  positive: 15862447/68398080 (0.23191363) boundary 0 0 0 251/488
+  both agree: 1011717/56040640 (0.01805327) boundary 707/19192 0 0 0
+  all: 402755/67248768 (0.00598903) boundary 37/19192 1 0 0
+known plant prior 1/5 reverse False
+  none: compatible even at full disclosure on this set
+  disputes: 124877921/1878144000 (0.06649007) boundary 0 1 1973/5360 0
+  negative: 994958097/5604064000 (0.17754224) boundary 22929/95960 0 0 0
+  positive: 176678359/3419904000 (0.05166179) boundary 0 0 0 2717/9760
+  both agree: 176678359/3419904000 (0.05166179) boundary 0 0 0 2717/9760
+  all: 176678359/3419904000 (0.05166179) boundary 0 0 0 2717/9760
+known plant prior 1/5 reverse True
+  none: compatible even at full disclosure on this set
+  disputes: 2405053/37708800 (0.06377962) boundary 0 1 13833/15712 0
+  negative: 117898781/1120812800 (0.10519043) boundary 2717/19192 0 0 0
+  positive: compatible even at full disclosure on this set
+  both agree: 117898781/1120812800 (0.10519043) boundary 2717/19192 0 0 0
+  all: 6177791/672487680 (0.00918647) boundary 37/19192 1 0 0
+known plant prior 4/5 reverse False
+  none: 0 (0.00000000) boundary 0 0 0 0
+  disputes: 0 (0.00000000) boundary 0 0 0 0
+  negative: 0 (0.00000000) boundary 0 0 0 0
+  positive: 0 (0.00000000) boundary 0 0 0 0
+  both agree: 0 (0.00000000) boundary 0 0 0 0
+  all: 0 (0.00000000) boundary 0 0 0 0
+known plant prior 4/5 reverse True
+  none: 0 (0.00000000) boundary 0 0 0 0
+  disputes: 0 (0.00000000) boundary 0 0 0 0
+  negative: 0 (0.00000000) boundary 0 0 0 0
+  positive: 0 (0.00000000) boundary 0 0 0 0
+  both agree: 0 (0.00000000) boundary 0 0 0 0
+  all: 0 (0.00000000) boundary 0 0 0 0
+All unknown-prior optima agree by edge enumeration
+anytime bound per test 256/6561 0.03901844231062338
+double negative win, neutral verification, loss weights 2399 31945 3784 charge 1431/2920
+first budget >=80% 407
+  paid 100 power=0.31956504 questions without early stop=204.053
+  paid 250 power=0.65376109 questions without early stop=510.133
+  paid 406 power=0.79936714 questions without early stop=828.456
+  paid 407 power=0.80000197 questions without early stop=830.496
+  paid 500 power=0.84905471 questions without early stop=1020.266
+  paid 1000 power=0.95629305 questions without early stop=2040.531
+exact forward checks passed
+double positive win, neutral verification, loss weights 610 62587 707 charge 63197/140160
+first budget >=80% >1000
+  paid 100 power=0.00832764 questions without early stop=221.783
+  paid 250 power=0.08481093 questions without early stop=554.457
+  paid 500 power=0.29626362 questions without early stop=1108.913
+  paid 1000 power=0.62612007 questions without early stop=2217.827
+exact forward checks passed
+questions 2500, cap 200, success p=72429/116800, threshold 1561, planned paid=147.5992
+  terminal=0.33730337 charge tail=0.00001310 lower=0.33729026 at least 80%=False
+questions 5000, cap 350, success p=72429/116800, threshold 3086, planned paid=295.1983
+  terminal=0.66990274 charge tail=0.00073715 lower=0.66916559 at least 80%=False
+questions 7500, cap 500, success p=72429/116800, threshold 4611, planned paid=442.7975
+  terminal=0.83138834 charge tail=0.00314593 lower=0.82824241 at least 80%=True
+Tree tests, feasible 161 infeasible certificates 79 LP False
+500 selective two-answer cases agree with the 24 inequalities

@@ -1,0 +1,87 @@
+=== POST-REVIEW DIAGNOSTICS (role=development, groups=14, trusted_pairs=18, p12_trusted_groups=9) ===
+
+--- DIAGNOSTIC 1 (Denis Point 1): S2b_u_collide_4ch with W2 amplitude on C,D scaled ---
+cd_gain  planted  flagged_g50  w2_D (rate)     w2_F (rate)     w2_U  pl_plus
+  1.00x      482          227     4 (  1.8%)   223 ( 98.2%)     0        0
+  0.25x      482          227    66 ( 29.1%)   157 ( 69.2%)     4        0
+  0.00x      482          227   200 ( 88.1%)    12 (  5.3%)    15        0
+
+--- DIAGNOSTIC 2 (Denis Point 2): Part 2 catalog filter accounting & unfiltered re-scoring ---
+Candidate >=8-click tracks on cat_pidx: raw=1175, V0(drop_echoes)=733 (-442), after_dedup_u=547 (-628), frozen(+noamp_echo)=495 (-52, total -680)
+Projected 4-ch coherent catalog events: raw=974, V0(drop_echoes)=584 (-390), after_dedup_u=427 (-547), frozen(+noamp_echo)=381 (-46, total -593)
+
+  [UNFILTERED raw merge_pulses catalog (no echo filter, no u-filter)] n_ev=974, dual_pairs=262
+    V0_base        : cov=259/974 ( 26.6%, deq= 28.8%) | ex/100= 61.2 ( 596, deq= 58.6) | dual=16/262
+    V1_u_earlier   : cov=248/974 ( 25.5%, deq= 27.7%) | ex/100= 34.5 ( 336, deq= 32.2) | dual=11/262
+    V1_u_louder    : cov=253/974 ( 26.0%, deq= 27.9%) | ex/100= 38.3 ( 373, deq= 36.3) | dual=11/262
+    V1_u_waveform  : cov=248/974 ( 25.5%, deq= 27.7%) | ex/100= 37.2 ( 362, deq= 34.8) | dual=11/262
+    V2_echo_noamp  : cov=248/974 ( 25.5%, deq= 27.7%) | ex/100= 35.8 ( 349, deq= 32.9) | dual=11/262
+    V3_uwave_echo  : cov=248/974 ( 25.5%, deq= 27.7%) | ex/100= 33.9 ( 330, deq= 31.8) | dual=11/262
+    V4_refract12   : cov=254/974 ( 26.1%, deq= 27.5%) | ex/100= 18.7 ( 182, deq= 21.6) | dual= 7/262
+    -> V3 vs V0: cov_drop=+1.1 pp deq / +1.1 pp pool | ex/100_red=45.7% deq / 44.6% pool
+
+  [V0-only standard S.drop_echoes catalog (no V3 filters)] n_ev=584, dual_pairs=124
+    V0_base        : cov=215/584 ( 36.8%, deq= 39.6%) | ex/100=105.1 ( 614, deq= 99.0) | dual=11/124
+    V1_u_earlier   : cov=208/584 ( 35.6%, deq= 38.3%) | ex/100= 60.8 ( 355, deq= 56.1) | dual= 6/124
+    V1_u_louder    : cov=209/584 ( 35.8%, deq= 38.2%) | ex/100= 67.6 ( 395, deq= 63.1) | dual= 6/124
+    V1_u_waveform  : cov=208/584 ( 35.6%, deq= 38.3%) | ex/100= 65.2 ( 381, deq= 60.3) | dual= 6/124
+    V2_echo_noamp  : cov=208/584 ( 35.6%, deq= 38.3%) | ex/100= 62.8 ( 367, deq= 57.2) | dual= 6/124
+    V3_uwave_echo  : cov=208/584 ( 35.6%, deq= 38.3%) | ex/100= 59.8 ( 349, deq= 55.4) | dual= 6/124
+    V4_refract12   : cov=206/584 ( 35.3%, deq= 36.9%) | ex/100= 35.6 ( 208, deq= 39.3) | dual= 5/124
+    -> V3 vs V0: cov_drop=+1.3 pp deq / +1.2 pp pool | ex/100_red=44.0% deq / 43.2% pool
+
+  [Frozen audit.py:909 catalog (dedup_u_earlier + drop_echoes_pooled_noamp)] n_ev=381, dual_pairs=42
+    V0_base        : cov=201/381 ( 52.8%, deq= 56.0%) | ex/100=157.7 ( 601, deq=147.9) | dual= 8/ 42
+    V1_u_earlier   : cov=195/381 ( 51.2%, deq= 54.6%) | ex/100= 93.2 ( 355, deq= 85.4) | dual= 6/ 42
+    V1_u_louder    : cov=196/381 ( 51.4%, deq= 54.1%) | ex/100=102.6 ( 391, deq= 95.5) | dual= 6/ 42
+    V1_u_waveform  : cov=195/381 ( 51.2%, deq= 54.6%) | ex/100= 99.7 ( 380, deq= 91.5) | dual= 6/ 42
+    V2_echo_noamp  : cov=195/381 ( 51.2%, deq= 54.6%) | ex/100= 95.5 ( 364, deq= 86.7) | dual= 6/ 42
+    V3_uwave_echo  : cov=195/381 ( 51.2%, deq= 54.6%) | ex/100= 91.3 ( 348, deq= 84.2) | dual= 6/ 42
+    V4_refract12   : cov=194/381 ( 50.9%, deq= 52.3%) | ex/100= 54.1 ( 206, deq= 57.9) | dual= 4/ 42
+    -> V3 vs V0: cov_drop=+1.4 pp deq / +1.6 pp pool | ex/100_red=43.1% deq / 42.1% pool
+
+Elapsed: 266.2s
+
+=== POST-REVIEW DIAGNOSTICS (role=scoring, groups=23, trusted_pairs=18, p12_trusted_groups=11) ===
+
+--- DIAGNOSTIC 1 (Denis Point 1): S2b_u_collide_4ch with W2 amplitude on C,D scaled ---
+cd_gain  planted  flagged_g50  w2_D (rate)     w2_F (rate)     w2_U  pl_plus
+  1.00x      246          121     8 (  6.6%)   107 ( 88.4%)     6        0
+  0.25x      246          121    58 ( 47.9%)    40 ( 33.1%)    23        0
+  0.00x      246          121    90 ( 74.4%)     0 (  0.0%)    31        0
+
+--- DIAGNOSTIC 2 (Denis Point 2): Part 2 catalog filter accounting & unfiltered re-scoring ---
+Candidate >=8-click tracks on cat_pidx: raw=1163, V0(drop_echoes)=1092 (-71), after_dedup_u=872 (-291), frozen(+noamp_echo)=846 (-26, total -317)
+Projected 4-ch coherent catalog events: raw=387, V0(drop_echoes)=332 (-55), after_dedup_u=252 (-135), frozen(+noamp_echo)=237 (-15, total -150)
+
+  [UNFILTERED raw merge_pulses catalog (no echo filter, no u-filter)] n_ev=387, dual_pairs=340
+    V0_base        : cov= 84/387 ( 21.7%, deq= 21.8%) | ex/100=195.3 ( 756, deq=195.0) | dual=19/340
+    V1_u_earlier   : cov= 79/387 ( 20.4%, deq= 21.0%) | ex/100=148.3 ( 574, deq=148.4) | dual=19/340
+    V1_u_louder    : cov= 81/387 ( 20.9%, deq= 20.8%) | ex/100=158.7 ( 614, deq=158.9) | dual=19/340
+    V1_u_waveform  : cov= 79/387 ( 20.4%, deq= 21.0%) | ex/100=151.2 ( 585, deq=151.0) | dual=19/340
+    V2_echo_noamp  : cov= 81/387 ( 20.9%, deq= 21.3%) | ex/100=161.0 ( 623, deq=161.5) | dual=19/340
+    V3_uwave_echo  : cov= 79/387 ( 20.4%, deq= 21.0%) | ex/100=145.2 ( 562, deq=145.8) | dual=19/340
+    V4_refract12   : cov= 62/387 ( 16.0%, deq= 15.6%) | ex/100= 82.9 ( 321, deq= 80.1) | dual=11/340
+    -> V3 vs V0: cov_drop=+0.8 pp deq / +1.3 pp pool | ex/100_red=25.2% deq / 25.7% pool
+
+  [V0-only standard S.drop_echoes catalog (no V3 filters)] n_ev=332, dual_pairs=294
+    V0_base        : cov= 81/332 ( 24.4%, deq= 25.9%) | ex/100=228.0 ( 757, deq=217.6) | dual=17/294
+    V1_u_earlier   : cov= 76/332 ( 22.9%, deq= 25.1%) | ex/100=173.2 ( 575, deq=160.9) | dual=17/294
+    V1_u_louder    : cov= 78/332 ( 23.5%, deq= 24.8%) | ex/100=185.2 ( 615, deq=173.9) | dual=17/294
+    V1_u_waveform  : cov= 76/332 ( 22.9%, deq= 25.1%) | ex/100=176.5 ( 586, deq=164.1) | dual=17/294
+    V2_echo_noamp  : cov= 78/332 ( 23.5%, deq= 25.4%) | ex/100=188.0 ( 624, deq=175.6) | dual=17/294
+    V3_uwave_echo  : cov= 76/332 ( 22.9%, deq= 25.1%) | ex/100=169.6 ( 563, deq=157.8) | dual=17/294
+    V4_refract12   : cov= 55/332 ( 16.6%, deq= 16.6%) | ex/100= 98.2 ( 326, deq= 90.8) | dual= 6/294
+    -> V3 vs V0: cov_drop=+0.9 pp deq / +1.5 pp pool | ex/100_red=27.5% deq / 25.6% pool
+
+  [Frozen audit.py:909 catalog (dedup_u_earlier + drop_echoes_pooled_noamp)] n_ev=237, dual_pairs=151
+    V0_base        : cov= 75/237 ( 31.6%, deq= 37.2%) | ex/100=309.3 ( 733, deq=303.3) | dual=17/151
+    V1_u_earlier   : cov= 70/237 ( 29.5%, deq= 36.1%) | ex/100=232.9 ( 552, deq=217.7) | dual=17/151
+    V1_u_louder    : cov= 72/237 ( 30.4%, deq= 35.5%) | ex/100=249.8 ( 592, deq=237.4) | dual=17/151
+    V1_u_waveform  : cov= 70/237 ( 29.5%, deq= 36.1%) | ex/100=237.1 ( 562, deq=222.1) | dual=17/151
+    V2_echo_noamp  : cov= 72/237 ( 30.4%, deq= 36.6%) | ex/100=254.4 ( 603, deq=239.6) | dual=17/151
+    V3_uwave_echo  : cov= 70/237 ( 29.5%, deq= 36.1%) | ex/100=228.7 ( 542, deq=213.8) | dual=17/151
+    V4_refract12   : cov= 48/237 ( 20.3%, deq= 22.8%) | ex/100=134.6 ( 319, deq=127.1) | dual= 6/151
+    -> V3 vs V0: cov_drop=+1.1 pp deq / +2.1 pp pool | ex/100_red=29.5% deq / 26.1% pool
+
+Elapsed: 148.6s

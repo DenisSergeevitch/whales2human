@@ -1,0 +1,12 @@
+study,file,old,new
+clan-acoustic-packing,score.py,n_draws=200,n_draws=9999
+coda-transition-irreversibility,score.py,N_NULL = 1000,N_NULL = 9999
+coda-transition-irreversibility,score.py,N_BOOT = 1000,N_BOOT = 9999
+coda-type-novelty-timing,score.py,BOOT_B = 2000,BOOT_B = 9999
+gap-entropy-scaling,score.py,MC_DRAWS = 2000,MC_DRAWS = 9999
+gap-entropy-scaling,score.py,BOOT_DRAWS = 1000,BOOT_DRAWS = 9999
+ipi-anatomical-invariance:repaired,score.py,B_PERM = 1999,B_PERM = 9999
+ipi-anatomical-invariance:repaired,score.py,B_BOOT = 1999,B_BOOT = 9999
+rhythm-ratio-quantization,score.py,N_NULL = 199,N_NULL = 9999
+within-type-tempo-bimodality,score.py,n_boot: int = 200,n_boot: int = 9999
+tempo-agreement-windows,score.py,BOOT_B = 1000,BOOT_B = 9999

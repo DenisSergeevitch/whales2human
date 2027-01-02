@@ -1,0 +1,33 @@
+May selection day files minutes listed possible_additions conditional_missing
+all 140 21 53.269 654 97 0..0.12916
+all 143 9 18.069 164 4 0..0.02381
+all both 30 71.338 818 101 0..0.10990
+launch 140 18 44.027 567 86 0..0.13170
+launch 143 9 18.069 164 4 0..0.02381
+launch both 27 62.096 731 90 0..0.10962
+setup rows min_max_count min_max_median_ms gate_fail correct_pace correct_archive
+S08 1794 5 14 60.000 329.250 0 1794 1794
+S09 14632 14 106 353.000 2500.000 0 14632 14632
+constructed sensitivity_S08 specificity_S09 balanced_pace balanced_archive 1.0 1.0 1.0 1.0
+pace only / plus count
+S08 124 0
+S09 114 0
+S08 field groups 21
+pictures waves wrong_clock no_unique_eligible_key joined
+first 13 51 76
+-second 3 32 95
+-third 0 32 84
+joined distinct positive negative uncertain conflict 255 131 111 13 0
+proxy groups positive negative both 10 14 6
+with pulse positive negative 78 22
+set pairs fields | score wins ties ranking omit_low omit_high
+all 35 6
+rhythm 22 0 0.62857 0.58824 0.64706
+context 28 0 0.80000 0.75862 0.84375
+common 11 3
+rhythm 8 0 0.72727 0.70000 0.75000
+context 10 0 0.90909 0.87500 1.00000
+pulse 11 0 1.00000 1.00000 1.00000
+away minutes alerts judged accepted rejected other places unconditional conditional / h
+10570 616 80 3 64 13 27 0..3.49669 0.36329..3.47966
+omit a place low and high ranges 0.32517..0.39466 2.95719..3.77390

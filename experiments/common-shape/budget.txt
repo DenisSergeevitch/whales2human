@@ -1,0 +1,4 @@
+Checked 256 synthetic blocks by enumerating every cut set.
+S782M rows=4805 N=2639 J=1908 cost_at_J=1744 budget=240 N-2b=2159 cuts=2422 cost=239
+S03 rows=674 N=483 J=408 cost_at_J=165 budget=33 N-2b=417 cuts=457 cost=33
+S19A rows=1005 N=210 J=144 cost_at_J=209 budget=50 N-2b=110 cuts=176 cost=49

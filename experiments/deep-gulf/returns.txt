@@ -1,0 +1,56 @@
+All trains of the test: 7298 pairs 0.5 to 3.1 h apart, 452 pairs of one recording, one after the other
+   ms apart     near   days apart   one recording   returns among near   likeness
+   0.00 to 0.04    19.6%    10.5%    27.4%         94%           +0.25
+   0.04 to 0.08    15.6%    10.2%    19.5%         84%           +0.13
+   0.08 to 0.15    20.3%    14.6%    18.6%         61%           +0.25
+   0.15 to 0.30    19.1%    17.1%    17.9%         63%           +0.19
+   0.30 to 0.60     9.9%    12.5%     5.5%         37%           +0.17
+   0.60 to 1.00     7.2%    14.1%     4.4%         41%           +0.06
+   1.00 to 2.00     5.1%    16.0%     3.1%         40%           +0.19
+   2.00 to 7.00     3.3%     5.2%     3.5%         72%           +0.11
+   one whale heard again: 67% (54% to 84%) of all near pairs, 52% (36% to 75%) of those 0.15 ms or more apart
+      by sizes within 0.04 ms: 54% (40% to 73%) and 42% (28% to 63%)
+      other whales read as trains 1 to 3 days apart: 59% (46% to 78%) and 46% (31% to 69%)
+      one whale read as in the two halves of a train: 66% (55% to 76%) and 50% (39% to 63%)
+   pace: pairs 0.15 ms or more apart +0.15 (+0.08 to +0.23), other whales +0.12 (-0.05 to +0.28), one whale with itself +0.22 (+0.13 to +0.32)
+      other whales, by sizes within 0.04 ms: +0.12 (-0.04 to +0.28), one whale read as in the halves of a train: +0.14 (+0.05 to +0.23), other whales read as 1 to 3 days apart: +0.12 (-0.04 to +0.28)
+   size taken out: pairs 0.15 ms or more apart +0.09 (+0.03 to +0.14), other whales +0.11 (-0.02 to +0.24), one whale with itself +0.10 (+0.03 to +0.18)
+   everything taken out: pairs 0.15 ms or more apart +0.06 (+0.01 to +0.11), other whales +0.05 (-0.06 to +0.16), one whale with itself +0.08 (+0.01 to +0.15)
+   one whale within one recording: +0.54
+Clear spacing only, peak 8 or more and twice the next: 1200 pairs 0.5 to 3.1 h apart, 107 pairs of one recording, one after the other
+   ms apart     near   days apart   one recording   returns among near   likeness
+   0.00 to 0.04    22.7%    10.2%    38.3%         90%           +0.39
+   0.04 to 0.08    16.1%     9.5%    25.2%         83%           +0.15
+   0.08 to 0.15    18.8%    13.9%    15.0%         42%           +0.33
+   0.15 to 0.30    17.1%    15.7%    15.9%         49%           +0.35
+   0.30 to 0.60    10.0%    13.4%     0.0%          0%           +0.23
+   0.60 to 1.00     7.5%    15.2%     1.9%         13%           +0.17
+   1.00 to 2.00     5.9%    16.8%     1.9%         17%           +0.28
+   2.00 to 7.00     2.0%     5.2%     1.9%         50%           +0.07
+   one whale heard again: 53% (40% to 70%) of all near pairs, 27% (14% to 48%) of those 0.15 ms or more apart
+      by sizes within 0.04 ms: 44% (29% to 73%) and 22% (11% to 46%)
+      other whales read as trains 1 to 3 days apart: 47% (36% to 63%) and 24% (12% to 44%)
+      one whale read as in the two halves of a train: 49% (38% to 61%) and 20% (14% to 30%)
+   pace: pairs 0.15 ms or more apart +0.25 (+0.13 to +0.37), other whales +0.23 (+0.06 to +0.40), one whale with itself +0.33 (+0.16 to +0.48)
+      other whales, by sizes within 0.04 ms: +0.23 (+0.06 to +0.40), one whale read as in the halves of a train: +0.21 (+0.05 to +0.35), other whales read as 1 to 3 days apart: +0.23 (+0.06 to +0.40)
+   size taken out: pairs 0.15 ms or more apart +0.19 (+0.08 to +0.29), other whales +0.16 (+0.01 to +0.30), one whale with itself +0.18 (+0.05 to +0.32)
+   everything taken out: pairs 0.15 ms or more apart +0.13 (+0.03 to +0.23), other whales +0.14 (+0.01 to +0.28), one whale with itself +0.10 (-0.03 to +0.22)
+   one whale within one recording: +0.63
+Sure spacing only, both halves of a train within 0.05 ms: 1300 pairs 0.5 to 3.1 h apart, 121 pairs of one recording, one after the other
+   ms apart     near   days apart   one recording   returns among near   likeness
+   0.00 to 0.04    22.8%     8.7%    38.8%         80%           +0.23
+   0.04 to 0.08    13.2%     8.4%    25.6%         91%           +0.13
+   0.08 to 0.15    15.4%    12.6%    11.6%         35%           +0.23
+   0.15 to 0.30    17.2%    15.9%     9.1%         25%           +0.17
+   0.30 to 0.60    10.1%    14.1%     5.0%         23%           +0.15
+   0.60 to 1.00     9.4%    17.1%     5.8%         29%           +0.03
+   1.00 to 2.00     6.8%    17.0%     1.7%         11%           +0.07
+   2.00 to 7.00     5.2%     6.2%     2.5%         23%           +0.21
+   one whale heard again: 47% (35% to 61%) of all near pairs, 23% (13% to 40%) of those 0.15 ms or more apart
+      by sizes within 0.04 ms: 47% (33% to 67%) and 23% (13% to 41%)
+      other whales read as trains 1 to 3 days apart: 42% (31% to 57%) and 21% (11% to 37%)
+   pace: pairs 0.15 ms or more apart +0.13 (+0.01 to +0.24), other whales +0.13 (-0.02 to +0.29), one whale with itself +0.21 (+0.05 to +0.39)
+      other whales, by sizes within 0.04 ms: +0.13 (-0.03 to +0.28), other whales read as 1 to 3 days apart: +0.13 (-0.02 to +0.29)
+   size taken out: pairs 0.15 ms or more apart +0.11 (+0.02 to +0.20), other whales +0.15 (+0.02 to +0.27), one whale with itself +0.06 (-0.05 to +0.21)
+   everything taken out: pairs 0.15 ms or more apart +0.11 (+0.02 to +0.20), other whales +0.15 (+0.01 to +0.28), one whale with itself +0.02 (-0.09 to +0.17)
+   one whale within one recording: +0.53

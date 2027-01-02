@@ -1,0 +1,39 @@
+limit -65.9
+gate 240 background 10/50/90 [-85.2 -75.9 -67.6] over the limit 14
+night 1682 background 10/50/90 [-68.9 -64.3 -58.8] over the limit 1097
+day 248 background 10/50/90 [-81.4 -74.8 -66.2] over the limit 24
+
+by half months of the night: night background 10/50/90, share over the limit, rows/pieces in all | day background
+07-01..10 [-60.4 -59.3 -58. ] 100% 152 / 250 61% doubles med 65.0 | day [-80.1 -69.6 -64.3] 0 / 40
+07-11..20 [-65.7 -60.2 -58.1] 91% 151 / 252 60% doubles med 81.0 | day [-77.6 -72.4 -63.7] 0 / 40
+07-21..31 [-66.6 -64.2 -59.3] 80% 129 / 295 44% doubles med 54.0 | day [-80.  -75.9 -70.5] 0 / 44
+08-01..10 [-70.3 -66.  -63. ] 49% 85 / 270 31% doubles med 51.0 | day [-80.7 -76.5 -71.9] 0 / 40
+08-11..20 [-69.6 -66.5 -62.7] 38% 61 / 290 21% doubles med 39.0 | day [-84.3 -78.6 -70.7] 0 / 40
+08-21..31 [-70.  -66.6 -61.8] 43% 48 / 325 15% doubles med 30.0 | day [-80.8 -76.3 -69.7] 0 / 44
+
+by hour UTC, all night pieces: background median, rows/pieces
+00 -62.6 8/67; 01 -62.4 68/186; 02 -64.8 82/186; 03 -65.2 75/186; 04 -65.0 80/186; 05 -65.0 82/186; 06 -64.5 73/186; 07 -63.7 70/186; 08 -64.2 58/186; 09 -64.9 30/127; 
+
+rows by background over the gate median
+0..5 dB: 11/33 33%  doubles med 40, in pieces with a row 94, moved keeps 4 of 11
+5..10 dB: 149/552 27%  doubles med 40, in pieces with a row 84, moved keeps 27 of 149
+10..15 dB: 208/611 34%  doubles med 47, in pieces with a row 98, moved keeps 43 of 208
+15..20 dB: 257/478 54%  doubles med 64, in pieces with a row 101, moved keeps 57 of 257
+20..25 dB: 1/7 14%  doubles med 11, in pieces with a row 67, moved keeps 0 of 1
+25..99 dB: 0/1 0%  doubles med 0, in pieces with a row 0, moved keeps 0 of 0
+
+other limits (seen after the score, no verdict)
+limit 6 dB: no verdict, 1 of 1 nights; July 0 of 0, August 1 of 1; pieces 5/15, day 0/204
+limit 8 dB: no verdict, 3 of 7 nights; July 0 of 0, August 3 of 7; pieces 24/138, day 0/216
+limit 9 dB: no verdict, 7 of 11 nights; July 1 of 1, August 6 of 10; pieces 58/230, day 0/220
+limit 9.5 dB: between, 9 of 15 nights; July 1 of 1, August 8 of 14; pieces 82/318, day 0/222
+limit 10 dB: between, 15 of 24 nights; July 2 of 2, August 13 of 22; pieces 125/492, day 0/224
+limit 10.5 dB: between, 16 of 25 nights; July 2 of 2, August 14 of 23; pieces 141/553, day 0/229
+limit 11 dB: between, 19 of 28 nights; July 4 of 4, August 15 of 24; pieces 169/632, day 0/231
+limit 12 dB: between, 22 of 34 nights; July 5 of 6, August 17 of 28; pieces 227/802, day 0/234
+limit 15 dB: between, 32 of 45 nights; July 12 of 14, August 20 of 31; pieces 351/1171, day 0/242
+limit 20 dB: between, 48 of 62 nights; July 28 of 31, August 20 of 31; pieces 625/1674, day 0/244
+limit 99 dB: between, 48 of 62 nights; July 28 of 31, August 20 of 31; pieces 626/1682, day 0/248
+all pieces, night by night: 7-1:19/25+ 7-2:16/25+ 7-3:19/25+ 7-4:11/25+ 7-5:16/25+ 7-6:16/25+ 7-7:9/25+ 7-8:17/25+ 7-9:17/25+ 7-10:12/25+ 7-11:18/25+ 7-12:22/25+ 7-13:13/25+ 7-14:12/25+ 7-15:15/25+ 7-16:16/25+ 7-17:21/25+ 7-18:8/25+ 7-19:11/26+ 7-20:15/26+ 7-21:21/26+ 7-22:14/26+ 7-23:18/27+ 7-24:22/27+ 7-25:19/27+ 7-26:6/27+ 7-27:12/27+ 7-28:2/27- 7-29:8/27+ 7-30:4/27- 7-31:3/27- 8-1:8/27+ 8-2:7/27+ 8-3:4/27- 8-4:7/27+ 8-5:7/27+ 8-6:9/27+ 8-7:15/27+ 8-8:7/27+ 8-9:8/27+ 8-10:13/27+ 8-11:12/29+ 8-12:8/29+ 8-13:7/29+ 8-14:3/29- 8-15:8/29+ 8-16:3/29- 8-17:7/29+ 8-18:4/29- 8-19:4/29- 8-20:5/29+ 8-21:2/29- 8-22:4/29- 8-23:1/29- 8-24:8/29+ 8-25:2/29- 8-26:7/30+ 8-27:5/30+ 8-28:4/30- 8-29:6/30+ 8-30:4/30- 8-31:5/30+
+all 626 pieces with a row: moved keeps 131 ; more than 200 doubles 21 ; pace 10/50/90 [1.62 1.89 2.35]
+usable nights only because of few pieces: need by usable {15: 3, 16: 3, 17: 3, 18: 3, 19: 4, 20: 4, 21: 4, 22: 4, 23: 4, 24: 4, 25: 5, 26: 5, 27: 5, 28: 5, 29: 5, 30: 5}

@@ -1,0 +1,45 @@
+dialogues positive / candidates / pre-filter 3023 66 69
+published membership agrees using floating arithmetic
+baseline (30, 63, 18, 368)
+original
+minimum original rows from supply alone 0 1 13 22
+targets 30 pool 66 originals needed: 4 of 30, S=0.08004271 | 4 of 30, S=0.08004271 | 14 of 30, S=0.07988654 | 25 of 30, S=0.08537302
+minimum original rows from supply alone 0 1 13 22
+targets 30 pool 69 originals needed: 4 of 30, S=0.08004271 | 4 of 30, S=0.08004271 | 14 of 30, S=0.07988654 | 25 of 30, S=0.08537302
+minimum original rows from supply alone 0 1 5 10
+targets 12 pool 31 originals needed: 5 of 12, S=0.09394680 | 5 of 12, S=0.09394680 | 10 of 12, S=0.09711834 | 12 of 12, S=0.09711834
+minimum original rows from supply alone 0 1 5 10
+targets 12 pool 34 originals needed: 5 of 12, S=0.09394680 | 5 of 12, S=0.09394680 | 10 of 12, S=0.09711834 | 12 of 12, S=0.09711834
+shared resources 0/1/2 0 0 3
+restored 0 matching sets of additions 0 of 1 range 0.10135565 0.10135565
+restored 1 matching sets of additions 2 of 3 range 0.07507798 0.08821681
+restored 2 matching sets of additions 3 of 3 range 0.06812560 0.07160179
+restored 3 matching sets of additions 1 of 1 range 0.06276340 0.06276340
+dialogues
+minimum original rows from supply alone 0 1 13 22
+targets 30 pool 66 originals needed: 4 of 30, S=0.08004271 | 4 of 30, S=0.08004271 | 14 of 30, S=0.07988654 | 25 of 30, S=0.08537302
+minimum original rows from supply alone 0 1 13 22
+targets 30 pool 69 originals needed: 4 of 30, S=0.08004271 | 4 of 30, S=0.08004271 | 14 of 30, S=0.07988654 | 25 of 30, S=0.08537302
+minimum original rows from supply alone 0 1 5 10
+targets 12 pool 31 originals needed: 5 of 12, S=0.09394680 | 5 of 12, S=0.09394680 | 10 of 12, S=0.09711834 | 12 of 12, S=0.09711834
+minimum original rows from supply alone 0 1 5 10
+targets 12 pool 34 originals needed: 5 of 12, S=0.09394680 | 5 of 12, S=0.09394680 | 10 of 12, S=0.09711834 | 12 of 12, S=0.09711834
+shared resources 0/1/2 0 0 3
+restored 0 matching sets of additions 0 of 1 range 0.10135565 0.10135565
+restored 1 matching sets of additions 2 of 3 range 0.07507798 0.08821681
+restored 2 matching sets of additions 3 of 3 range 0.06812560 0.07160179
+restored 3 matching sets of additions 1 of 1 range 0.06276340 0.06276340
+S19A positive / candidates / pre-filter 2979 64 66
+S19A
+minimum original rows from supply alone 0 1 13 21
+targets 29 pool 64 originals needed: 4 of 29, S=0.08004271 | 4 of 29, S=0.08004271 | 13 of 29, S=0.08004271 | 23 of 29, S=0.08419812
+minimum original rows from supply alone 0 1 13 21
+targets 29 pool 66 originals needed: 4 of 29, S=0.08004271 | 4 of 29, S=0.08004271 | 13 of 29, S=0.08004271 | 23 of 29, S=0.08419812
+minimum original rows from supply alone 0 1 5 10
+targets 12 pool 31 originals needed: 5 of 12, S=0.09394680 | 5 of 12, S=0.09394680 | 10 of 12, S=0.09711834 | 12 of 12, S=0.09711834
+minimum original rows from supply alone 0 1 5 10
+targets 12 pool 33 originals needed: 5 of 12, S=0.09394680 | 5 of 12, S=0.09394680 | 10 of 12, S=0.09711834 | 12 of 12, S=0.09711834
+shared resources 0/1/2 0 0 2
+restored 0 matching sets of additions 0 of 1 range 0.10135565 0.10135565
+restored 1 matching sets of additions 2 of 2 range 0.07507798 0.07507798
+restored 2 matching sets of additions 1 of 1 range 0.06812560 0.06812560

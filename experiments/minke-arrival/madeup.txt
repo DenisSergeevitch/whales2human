@@ -1,0 +1,18 @@
+listens                world 0: all  48850 cases  s 0.55 (0.47 to 1.40) gain 123;  one call, two listeners  21809  s 0.75 (0.35 to 1.50) gain 85
+listens                world 1: all  49738 cases  s 0.70 (0.40 to 1.48) gain 133;  one call, two listeners  23564  s 0.75 (0.45 to 1.50) gain 80
+listens                world 2: all  44659 cases  s 0.80 (0.55 to 1.00) gain 115;  one call, two listeners  18588  s 0.80 (0.62 to 1.40) gain 75
+listens                world 3: all  47930 cases  s 0.75 (0.45 to 0.90) gain 143;  one call, two listeners  21195  s 0.95 (0.50 to 1.45) gain 94
+listens                world 4: all  51302 cases  s 0.50 (0.50 to 1.05) gain 150;  one call, two listeners  23424  s 0.50 (0.40 to 1.38) gain 98
+listens                world 5: all  51268 cases  s 0.55 (0.30 to 1.10) gain 125;  one call, two listeners  23104  s 1.10 (0.20 to 1.30) gain 85
+recorders lose calls   world 0: all  44532 cases  s 1.40 (0.35 to 1.50) gain 40;  one call, two listeners  18988  s 1.20 (0.27 to 1.50) gain 45
+recorders lose calls   world 1: all  45057 cases  s 1.10 (0.35 to 1.50) gain 49;  one call, two listeners  20080  s 0.30 (0.27 to 1.50) gain 42
+recorders lose calls   world 2: all  44035 cases  s 0.40 (0.40 to 1.50) gain 53;  one call, two listeners  18359  s 1.00 (0.45 to 1.50) gain 48
+recorders lose calls   world 3: all  45082 cases  s 1.45 (0.55 to 1.50) gain 45;  one call, two listeners  18736  s 0.85 (0.45 to 1.50) gain 37
+recorders lose calls   world 4: all  42913 cases  s 0.75 (0.40 to 1.45) gain 65;  one call, two listeners  17530  s 0.40 (0.40 to 1.50) gain 51
+recorders lose calls   world 5: all  46295 cases  s 1.45 (0.40 to 1.50) gain 52;  one call, two listeners  20959  s 1.25 (0.55 to 1.50) gain 50
+same moment            world 0: all  47098 cases  s 1.05 (0.42 to 1.50) gain 45;  one call, two listeners  19869  s 1.45 (0.35 to 1.50) gain 42
+same moment            world 1: all  51975 cases  s 0.85 (0.20 to 1.48) gain 52;  one call, two listeners  24895  s 1.25 (0.20 to 1.45) gain 57
+same moment            world 2: all  49907 cases  s 1.45 (0.80 to 1.50) gain 51;  one call, two listeners  23532  s 1.45 (0.75 to 1.50) gain 53
+same moment            world 3: all  49189 cases  s 1.30 (0.12 to 1.50) gain 49;  one call, two listeners  22054  s 1.30 (0.30 to 1.50) gain 55
+same moment            world 4: all  47994 cases  s 1.05 (0.55 to 1.50) gain 44;  one call, two listeners  21022  s 1.05 (0.85 to 1.50) gain 55
+same moment            world 5: all  47201 cases  s 1.45 (0.32 to 1.50) gain 50;  one call, two listeners  20815  s 1.45 (1.02 to 1.50) gain 59

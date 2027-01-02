@@ -1,0 +1,13 @@
+day class trials forced measured min_ms max_ms 1 10 50 100 250 500
+sw119 reference 86 76 76 0.000 8.000 65 76 76 76 76 76
+sw119 unlisted 0 0 0 NA NA 0 0 0 0 0 0
+sw119 A 0 0 0 NA NA 0 0 0 0 0 0
+sw119 B 0 0 0 NA NA 0 0 0 0 0 0
+sw090 reference 216 195 195 0.000 82.300 173 192 194 195 195 195
+sw090 unlisted 13 0 0 NA NA 0 0 0 0 0 0
+sw090 A 9 2 2 3729.300 3729.500 0 0 0 0 0 0
+sw090 B 9 2 2 3729.300 3729.500 0 0 0 0 0 0
+sw091 reference 64 59 59 0.000 5.000 39 59 59 59 59 59
+sw091 unlisted 23 0 0 NA NA 0 0 0 0 0 0
+sw091 A 15 1 1 4702.300 4702.300 0 0 0 0 0 0
+sw091 B 15 1 1 4702.300 4702.300 0 0 0 0 0 0

@@ -1,0 +1,8 @@
+first question, 73 encounters: net way +0.106, p = 0; beyond the past +0.096, p = 2e-05; without the longest sinking line -0.032, p = 0.044. held, a whale. Too steep for swimming nearer +0.110, p = 0, down
+second question: 15 whales leave, a p = 0.003, b p = 0.0036. held
+net way: the same as in turn.py at 1765 of 1971 moments, largest difference 0.167
+forecast from the past: the same as in turn.py at 1099 of 1533 moments, largest difference 0.024
+without the longest sinking line: the same as in turn.py at 1839 of 1971 moments, largest difference 0.647
+whales that leave: the same as in turn.py at 1971 of 1971 moments, largest difference 0.000
+only steep lines: the same as in turn.py at 1851 of 1971 moments, largest difference 0.167
+whole or not the same at 1971 of 1971 moments

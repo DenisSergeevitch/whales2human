@@ -1,0 +1,22 @@
+Unchanged after removing later observations: 292
+primary        263  shared 2054.488696  timing 2122.321315
+Rotations at least as good: 722
+past           263  shared 1414.112808  timing 1413.617238
+close           29  shared 537.124629  timing 565.092010
+omit 182       238  shared 2186.845537  timing 2298.105624
+omit 186       228  shared 2180.008938  timing 2203.673526
+omit 199       240  shared 1848.648276  timing 1894.885814
+omit 244       245  shared 2305.380819  timing 2380.700225
+omit 255       228  shared 2219.732637  timing 2247.176685
+omit 259       136  shared 1957.792403  timing 2046.273061
+buffer 30      257  shared 2088.797808  timing 2147.877692
+labels only    303  shared 1749.555477  timing 1793.432837
+Keys and flags identical. Features, outcomes and predictions agree within 1e-8.
+Maximum possible gain (%) with any shared nonnegative step, using the answers
+182 1.344097
+186 0.000000
+199 0.000000
+244 0.000000
+255 0.000000
+259 0.151685
+all 0.000000

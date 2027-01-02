@@ -1,0 +1,7 @@
+role,date_code,pulse,views,right,wrong,hold,tracker
+dev,sw090,complete,45,6,39,0,4
+dev,sw090,missing,11,0,11,0,0
+held,sw091,complete,5,5,0,0,0
+held,sw091,missing,2,2,0,0,0
+held,sw119,complete,4,4,0,0,2
+held,sw119,missing,2,1,1,0,0

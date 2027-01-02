@@ -1,0 +1,4 @@
+500 rational conditional null laws with varying H, X and selection checked
+100 retention rates, both clock offsets per role, exact equality
+s = 1/2, gain = 1/4, no deletion in any selected history
+positive cells, G before and after coarse weighting = 1/16, full weighting = 0

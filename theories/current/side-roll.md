@@ -59,6 +59,15 @@ positive only without 078a and 085a. Removing the largest date 061b gave
 −.009158. Removing >5° net movement over two seconds left 4/54 banks and
 gain −.009009. Earlier movement remains plausible even inside the gate.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+no deletion of one wearer leaves a gain, the highest is −.0027. But this
+is a forecast of roll, and the roll of the repair [failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear).
+So the new number is open. The result stays inconclusive.
+
 Of 2,462 development starts, 955 failed role checks, 21 the opening
 rule, 779 had competing marks, 15 failed coverage, 350 were too close
 and 268 failed posture, including all candidates on 106a and 114b.
@@ -98,3 +107,17 @@ samples. It agreed on all 76 rows. New synchronized encounters with
 localized callers, both rhythms and enough initially level wearers to
 meet the [support gates](../../experiments/side-roll-plan.md) could test
 this unchanged rule. These records cannot resolve it.
+
+## Would a misplaced zero change the paired result?
+
+28 December 2026 · @ormeilu with OpenAI Codex · [#4300](https://github.com/DenisSergeevitch/whales2human/pull/4300) · [Plan and replay](../../experiments/bank-zero/README.md).
+On these two reused dates, every constant roll offset that keeps the
+opening within the initial limits preserves the bank on 119a and the
+non-bank on 078a. Estimating level from the last 120 qualifying shallow
+seconds before each call instead removes **both** forecasts, including
+when each half supplies the estimate separately. Both earlier controls
+remain eligible. The [whole-frame sensitivity](../../experiments/posture-audit/decisions.csv)
+gave 7 banks in 71 development issues, still below ten. Neither
+comparison establishes that a tag slipped. To test the opening rule
+on new dates, verify the wearer's initial posture and track the mount
+relative to its body through the turn.

@@ -1,0 +1,50 @@
+VAC2018-510 112 double trains from March to July on 67 nights
+VAC2019-510 119 double trains from March to July on 59 nights
+
+gap, spread of the borrowed water x 1, 1000 trials
+  planted +0.0% per degree: slope found +0.0 +- 1.1 | LESS THAN IN FISH, IF AT ALL 95%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 3%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 1% | also among callers of one place 5%
+  planted -1.5% per degree: slope found -1.5 +- 1.1 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 56%, LESS THAN IN FISH, IF AT ALL 42%, UNCLEAR 2% | also among callers of one place 80%
+  planted -3.0% per degree: slope found -2.9 +- 1.1 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 96%, UNCLEAR 3%, LESS THAN IN FISH, IF AT ALL 1% | also among callers of one place 100%
+  planted -4.0% per degree: slope found -3.9 +- 1.1 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 100%, UNCLEAR 0% | also among callers of one place 100%
+  planted -5.5% per degree: slope found -5.4 +- 1.2 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 100% | also among callers of one place 100%
+  planted +3.0% per degree: slope found +3.0 +- 1.1 | THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 99%, LESS THAN IN FISH, IF AT ALL 1% | also among callers of one place 0%
+
+gap, spread of the borrowed water x 0.6, 1000 trials
+  planted +0.0% per degree: slope found +0.0 +- 1.8 | LESS THAN IN FISH, IF AT ALL 81%, UNCLEAR 14%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 3%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 1% | also among callers of one place 5%
+  planted -1.5% per degree: slope found -1.5 +- 1.8 | UNCLEAR 41%, LESS THAN IN FISH, IF AT ALL 34%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 25% | also among callers of one place 42%
+  planted -3.0% per degree: slope found -2.9 +- 1.8 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 72%, UNCLEAR 24%, LESS THAN IN FISH, IF AT ALL 4% | also among callers of one place 92%
+  planted -4.0% per degree: slope found -3.9 +- 1.8 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 89%, UNCLEAR 11%, LESS THAN IN FISH, IF AT ALL 0% | also among callers of one place 99%
+  planted -5.5% per degree: slope found -5.4 +- 1.9 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 98%, UNCLEAR 2% | also among callers of one place 100%
+  planted +3.0% per degree: slope found +3.0 +- 1.8 | THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 79%, LESS THAN IN FISH, IF AT ALL 21% | also among callers of one place 0%
+
+gap, spread of the borrowed water x 1, thermometer 12 hours late, 1000 trials
+  planted +0.0% per degree: slope found -0.0 +- 1.3 | LESS THAN IN FISH, IF AT ALL 94%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 4%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 1%, UNCLEAR 0% | also among callers of one place 4%
+  planted -1.5% per degree: slope found -1.5 +- 1.3 | LESS THAN IN FISH, IF AT ALL 47%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 45%, UNCLEAR 8% | also among callers of one place 69%
+  planted -3.0% per degree: slope found -3.0 +- 1.3 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 91%, UNCLEAR 6%, LESS THAN IN FISH, IF AT ALL 2% | also among callers of one place 99%
+  planted -4.0% per degree: slope found -3.9 +- 1.3 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 99%, UNCLEAR 1%, LESS THAN IN FISH, IF AT ALL 0% | also among callers of one place 100%
+  planted -5.5% per degree: slope found -5.4 +- 1.4 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 100% | also among callers of one place 100%
+  planted +3.0% per degree: slope found +3.0 +- 1.3 | THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 95%, LESS THAN IN FISH, IF AT ALL 5% | also among callers of one place 0%
+
+gap, spread of the borrowed water x 1, thermometer 24 hours late, 1000 trials
+  planted +0.0% per degree: slope found -0.0 +- 1.4 | LESS THAN IN FISH, IF AT ALL 94%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 4%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 2%, UNCLEAR 1% | also among callers of one place 4%
+  planted -1.5% per degree: slope found -1.5 +- 1.4 | LESS THAN IN FISH, IF AT ALL 46%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 38%, UNCLEAR 16% | also among callers of one place 60%
+  planted -3.0% per degree: slope found -3.0 +- 1.4 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 88%, UNCLEAR 9%, LESS THAN IN FISH, IF AT ALL 3% | also among callers of one place 98%
+  planted -4.0% per degree: slope found -4.0 +- 1.5 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 97%, UNCLEAR 3%, LESS THAN IN FISH, IF AT ALL 0% | also among callers of one place 100%
+  planted -5.5% per degree: slope found -5.4 +- 1.6 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 100% | also among callers of one place 100%
+  planted +3.0% per degree: slope found +3.0 +- 1.5 | THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 92%, LESS THAN IN FISH, IF AT ALL 8% | also among callers of one place 0%
+
+pace, spread of the borrowed water x 1, 1000 trials
+  planted +0.0% per degree: slope found +0.0 +- 2.5 | LESS THAN IN FISH, IF AT ALL 55%, UNCLEAR 42%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 2%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 1% | also among callers of one place 6%
+  planted -1.5% per degree: slope found -1.3 +- 2.5 | UNCLEAR 61%, LESS THAN IN FISH, IF AT ALL 27%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 12%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 0% | also among callers of one place 23%
+  planted -3.0% per degree: slope found -2.6 +- 2.4 | UNCLEAR 48%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 46%, LESS THAN IN FISH, IF AT ALL 5% | also among callers of one place 60%
+  planted -4.0% per degree: slope found -3.4 +- 2.4 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 69%, UNCLEAR 30%, LESS THAN IN FISH, IF AT ALL 1% | also among callers of one place 81%
+  planted -5.5% per degree: slope found -4.6 +- 2.4 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 91%, UNCLEAR 9% | also among callers of one place 97%
+  planted +3.0% per degree: slope found +2.7 +- 2.4 | LESS THAN IN FISH, IF AT ALL 50%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 49%, UNCLEAR 2% | also among callers of one place 0%
+
+pace, spread of the borrowed water x 0.6, 1000 trials
+  planted +0.0% per degree: slope found +0.0 +- 4.2 | UNCLEAR 70%, LESS THAN IN FISH, IF AT ALL 26%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 2%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 1% | also among callers of one place 6%
+  planted -1.5% per degree: slope found -1.3 +- 4.1 | UNCLEAR 82%, LESS THAN IN FISH, IF AT ALL 11%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 6%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 1% | also among callers of one place 14%
+  planted -3.0% per degree: slope found -2.5 +- 4.1 | UNCLEAR 78%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 18%, LESS THAN IN FISH, IF AT ALL 4%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 0% | also among callers of one place 30%
+  planted -4.0% per degree: slope found -3.4 +- 4.0 | UNCLEAR 68%, IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 31%, LESS THAN IN FISH, IF AT ALL 1% | also among callers of one place 45%
+  planted -5.5% per degree: slope found -4.8 +- 4.0 | IT FOLLOWS, CLOSER TOGETHER WHEN WARMER 54%, UNCLEAR 46%, LESS THAN IN FISH, IF AT ALL 0% | also among callers of one place 66%
+  planted +3.0% per degree: slope found +2.8 +- 4.1 | LESS THAN IN FISH, IF AT ALL 47%, UNCLEAR 30%, THE OTHER WAY ROUND, FURTHER APART WHEN WARMER 23% | also among callers of one place 0%

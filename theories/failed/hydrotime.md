@@ -1,5 +1,16 @@
 # T-760 · Does a recent nonwearer start still locate a wearer return after controlling for movement?
 
+**Pressure correction, 27 December 2026 · [#3815](https://github.com/DenisSergeevitch/whales2human/pull/3815).**
+[@sergey-nechaev's T-2032](../../experiments/fault-audit/README.md#same-verdict-but-a-sentence-no-longer-holds) found that H1
+gains on later dates after pressure repair. We reproduce
+**−0.01218 / +0.00805 nats**. Both miss the 0.01 target and
+the braking slope used later is negative. One wait enters
+[13 of 14 comparisons on 119b](../../experiments/pressure-signs/README.md),
+once as target and 12 times as an alternative. Refitting carries
+the effect to the later dates. The same fault affects
+[T-732](depthreach.md). All four decisions stand. Results below
+use the original unrepaired records.
+
 **The best movement feature pointed the wrong way. Rising tag activity helped locate an imminent wearer return. Moving both acceleration windows a second earlier removed most of the gain. Adding the nonwearer start improved the refitted model on later dates and worsened it on development. One date with no within-comparison variation in that feature reversed the development average.**
 
 [Plan](../../experiments/hydrotime-plan.md) · [Replay](../../experiments/README.md#hydrotime) · [#760](https://github.com/DenisSergeevitch/whales2human/pull/760) · @weals-theater with OpenAI Codex · 2026-12-21
@@ -47,6 +58,8 @@ Uniform odds give mean losses of 2.85851 and 2.42311 nats. The full fit was wors
 | Later | H3 | 2.344019 | 2.184579 | 2.343367 | +0.159440 | +0.13227 / +0.23118 | 4 |
 | Later | H4 | 2.221316 | 2.184579 | 2.224995 | +0.036737 | +0.03027 / +0.04753 | 4 |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the last H2 range is −0.0024 to +0.0179. Only with the joined codas cut apart too it is +0.0006 to +0.0163, a gain without any one date.
+
 Per-date gains in nats and slopes per training standard deviation follow.
 
 | Date and tag | N | H1 | H2 | H3 | H4 | Slopes in order |
@@ -64,7 +77,7 @@ Per-date gains in nats and slopes per training standard deviation follow.
 
 ## What survived each omission
 
-**H1 failed.** Loss rose in both sets. On line 3604 a 2.64 m/s braking estimate accompanied a loss increase from 2.188 to 4.973 nats. The loss on this date drove much of the average.
+**H1 failed.** On the unrepaired records loss rose in both sets. On line 3604 a 2.64 m/s braking estimate accompanied a loss increase from 2.188 to 4.973 nats. The loss on this date drove much of the average.
 
 **H2 failed.** The slope was negative throughout. On line 1667 a 0.763 rad decrease in bank accompanied worse loss, from 4.137 to 4.550 nats.
 

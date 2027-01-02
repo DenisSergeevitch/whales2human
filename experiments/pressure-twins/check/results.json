@@ -1,0 +1,92 @@
+{
+  "r0_m": 89.1244116938774,
+  "center_nominal_first_two_ms": [
+    65.12606837606837,
+    71.62606837606837
+  ],
+  "first_unequal_ms_center": 122.09861362354204,
+  "first_unequal_ms_earliest_ring": 120.51171753603414,
+  "second_unequal_ms_center": 170.67599031795078,
+  "residual_symbolic_terms_to_10s": 100,
+  "all_image_distance_slots": 300,
+  "scenarios": [
+    {
+      "b": "0",
+      "differences": {
+        "80": 0.0,
+        "100": 0.0,
+        "160": 0.5174905321128218,
+        "250": 0.5174905321128218
+      },
+      "closed_formula_relative_error": 0.0
+    },
+    {
+      "b": "3/10",
+      "differences": {
+        "80": 0.0,
+        "100": 0.0,
+        "160": 0.4709163842226679,
+        "250": 0.4709163842226679
+      },
+      "closed_formula_relative_error": 4.0617902010171455e-17
+    },
+    {
+      "b": "7/10",
+      "differences": {
+        "80": 0.0,
+        "100": 0.0,
+        "160": 0.26392017137753915,
+        "250": 0.26392017137753915
+      },
+      "closed_formula_relative_error": 4.0617902010171455e-17
+    },
+    {
+      "b": "9/10",
+      "differences": {
+        "80": 0.0,
+        "100": 0.0,
+        "160": 0.09832320110143616,
+        "250": 0.09832320110143616
+      },
+      "closed_formula_relative_error": 7.108132851780005e-17
+    },
+    {
+      "b": "99/100",
+      "differences": {
+        "80": 0.0,
+        "100": 0.0,
+        "160": 0.010298061589045157,
+        "250": 0.010298061589045157
+      },
+      "closed_formula_relative_error": 5.838823413962147e-17
+    },
+    {
+      "b": "1",
+      "differences": {
+        "80": 0.0,
+        "100": 0.0,
+        "160": 0.0,
+        "250": 0.0
+      },
+      "closed_formula_relative_error": 0.0
+    }
+  ],
+  "displaced": [
+    {
+      "h_m": 0.1,
+      "gap_E_us": 6490.060038180923,
+      "gap_P_us": 6509.92585854468,
+      "gap_difference_us": 19.865820363756946,
+      "first_difference_us": 54.59494321802261,
+      "relative_pressure_diff_peak": 1.8104236918068792
+    },
+    {
+      "h_m": 1.0,
+      "gap_E_us": 6399.964973337946,
+      "gap_P_us": 6598.624774255837,
+      "gap_difference_us": 198.65980091789137,
+      "first_difference_us": 545.9258629340047,
+      "relative_pressure_diff_peak": 1.2478695334607897
+    }
+  ]
+}

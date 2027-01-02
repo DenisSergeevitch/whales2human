@@ -1,0 +1,6 @@
+W0 size=29 buzz, cues as they are: 5076.4 cues a study, mean score -0.0003  Zb 151/2000 (6.5-8.8)  Zt 80/2000 (3.2-5.0)
+W0 size=29 buzz, cues thinned at 240: 813.8 cues a study, mean score +0.0029  Zb 144/2000 (6.1-8.4)  Zt 93/2000 (3.8-5.7)
+W0 size=29 buzz, cues thinned at 120: 1396.3 cues a study, mean score -0.0026  Zb 160/2000 (6.9-9.3)  Zt 99/2000 (4.1-6.0)
+W1 size=29 buzz, cues as they are: 5873.7 cues a study, mean score +0.0022  Zb 133/2000 (5.6-7.8)  Zt 84/2000 (3.4-5.2)
+W1 size=29 buzz, cues thinned at 240: 856.8 cues a study, mean score +0.0445  Zb 494/2000 (22.9-26.6)  Zt 397/2000 (18.2-21.7)
+W1 size=29 buzz, cues thinned at 120: 1472.8 cues a study, mean score +0.0220  Zb 286/2000 (12.8-15.9)  Zt 209/2000 (9.2-11.9)

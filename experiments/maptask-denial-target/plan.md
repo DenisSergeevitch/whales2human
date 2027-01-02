@@ -1,0 +1,28 @@
+# T-1533 · Which landmark does the follower deny?
+
+@SeiOkami with OpenAI Codex · 2026-12-24 · Exploratory follow-up to [T-1533](../../theories/failed/content-test.md).
+
+A follower may deny the giver's latest landmark or return to an earlier landmark missing from the follower's map. At the follower's move onset, compare those choices using the exact denial target from the release. Predict a map-aware hit advantage exceeding 10 percentage points. This comparison is conditional on a usable denial. [#2433](https://github.com/DenisSergeevitch/whales2human/pull/2433) forecast questions at first references and measured move-level co-occurrence of denials without target identity. [#2045](https://github.com/DenisSergeevitch/whales2human/pull/2045) established disjoint route components. [#2385](https://github.com/DenisSergeevitch/whales2human/pull/2385) used answer labels to distinguish answers from other moves. None scored conflicting landmark choices.
+
+## Inputs and clock
+
+Use Anderson et al.'s [S1533M](../../SOURCES.md#s1533m-map-task-dialogues), HCRC Map Task annotations NXT v2.2, prepared by Jean Carletta, Amy Isard and Colin Matheson. Require `hcrcmaptask.nxtformatv2-2.zip` SHA-256 `d6126b417d111233806c6319b0c3fbddf58fa0ccb9c80405ba87f760b9504416` and the included CC BY-SA 4.0 notice. Use all 128 dialogues and both role streams. Verify the giver and follower files against corpus participant links and assign map by corpus map ID. Group quads (1,5), (2,6), (3,7), (4,8) and verify disjoint people and maps. There is no fitting or held-out sample. We knew the earlier question and co-occurrence totals, counted the structure of denial pointers, and inventoried conflicting move opportunities with all denial targets masked. Publish original code and aggregate counts.
+
+Use exact decimal seconds. A speech unit is an alphabetic `tu` with finite 0 ≤ start < end. Positive-duration `tu`, `sil` and `noi` with finite nonnegative bounds establish clock coverage. Merge gaps ≤0.10 s. Ignore zero-duration marks and count invalid nonspeech bounds. Abort on invalid alphabetic-unit times, duplicate IDs, missing required files or unresolved corpus roles/maps. Resolve single and inclusive ranged child links in timed-file order within the same speaker file. A span is the union of its lexical units. Reject malformed, backward, empty or unresolved child links. Its onset and end are the minimum lexical onset and maximum lexical end.
+
+## Choice and outcome
+
+Use F `move` starts t with a unique first speech unit at t and that unit in just that move. Exclude labels absent from the declared move vocabulary, `uncodable`, abandoned (`true_aban`) and meta (`true_meta`) moves, tied onsets and already active F speech (start < t < end). Require both streams to cover [t−10, t+2.5]. One move is one opportunity. For G `landmark_reference`, require one resolvable `landmark` pointer to that dialogue's map. Exclude `start` and `finish`. Eligible map classes are `same` with giver/follower appearance (1,1) and `dif_f01` with (1,0). Use repeated references. Consider their completion times in [t−10, t), with the newest ending within 2.5 s of t. Recency picks the newest eligible ID. Map-aware recency picks the newest giver-only ID in the same window. At a rule's latest time coalesce repeats of one ID and abstain for distinct tied IDs. Keep moves where the two rules have different choices. Recompute them from completed G references only, with all later spans removed.
+
+Use F `landmark_denial` spans overlapping the move with onset ≤t+2.5. Require each to be wholly contained in the move, to share no lexical unit with another F move, and to have one resolvable `landmark` pointer to a nonendpoint ID on the dialogue's map. Count invalid denial child spans separately, and abstain when their valid referenced lexical units overlap the move. Abstain for moves with no qualifying denial or more than one target ID. Duplicate spans targeting one ID still yield one outcome. A valid target other than either choice is a miss for both. Compare whether F had completed a reference to either choice in [t−10,t) by repeating the paired summary within the two history strata. Shift all F times by −0.10 and +0.10 s and rebuild all screens and labels. These are sensitivity checks on annotation order. Audio arrivals and independent referent judgements are unavailable.
+
+## Decision and replay
+
+Average map-aware hit minus recency hit (1 or 0 per rule) equally over moves within dialogue, dialogues within component and the four components. Require ≥5 scored moves in ≥4 dialogues per component at each clock analyzed. Report support and exclusion counts, paired wins, neither, component values, largest-dialogue omission (break size ties by dialogue ID) and each component omission. Keep all misses privately. Use the descriptive interval mean ±3.182446 times sample component SD divided by two. A material advantage requires a nominal lower bound above +10 pp, positive gain in all nominal component omissions, and positive gains with adequate support at both shifted clocks. An adequate nominal sample with upper bound ≤+10 pp rules out a material advantage by this criterion. Other results are inconclusive. Report deficient support without a score for that clock. The outcome can reflect shared task state or retrospective coding and provides no whale inference.
+
+Python 3.11 standard library. The independent replay rebuilds the links, eligibility and paired counts separately.
+
+~~~sh
+python -I -X utf8 experiments/maptask-denial-target/score.py MAP_TASK_ZIP
+python -I -X utf8 experiments/maptask-denial-target/check.py MAP_TASK_ZIP
+~~~

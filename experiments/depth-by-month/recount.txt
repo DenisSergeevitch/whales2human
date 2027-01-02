@@ -1,0 +1,17 @@
+Second count
+  1. older seasons, late less early                    27 and 34 days  +0.363 less +0.497 = -0.133 (-0.444 to +0.177)
+  2. early months, older less 2019-2020                34 and 25 days  +0.497 less -0.067 = +0.563 (+0.150 to +0.977)
+Chosen after review: the first contrast on fuller days, and older early days by pair-minutes
+  1. late less early, 5 pair-minutes or more           20 and 17 days  +0.425 less +0.230 = +0.194 (-0.065 to +0.458)
+  1. late less early, 10 pair-minutes or more          18 and 11 days  +0.382 less +0.314 = +0.068 (-0.137 to +0.280)
+  older early days with 1 to 4 pair-minutes: 17, mean +0.763
+Chosen after the score: early months, older less 2019-2020
+  2017-2018 alone                                      15 and 25 days  +0.531 less -0.067 = +0.598 (+0.159 to +1.037)
+  2018-2019 alone                                      19 and 25 days  +0.470 less -0.067 = +0.536 (+0.032 to +1.052)
+  Blake Escarpment alone                               23 and 22 days  +0.491 less -0.087 = +0.577 (+0.143 to +0.995)
+  days with 5 pair-minutes or more                     17 and 16 days  +0.230 less +0.047 = +0.184 (-0.164 to +0.526)
+  days with 10 pair-minutes or more                    11 and 12 days  +0.314 less +0.088 = +0.227 (-0.132 to +0.576)
+  March to July                                        27 and 22 days  +0.576 less -0.189 = +0.765 (+0.338 to +1.194)
+  without the 3 highest older and 3 lowest new days    31 and 22 days  +0.352 less +0.103 = +0.249 (-0.136 to +0.623)
+  month against the same month: +0.453 (+0.026 to +0.844). 1: -0.84 (2, 2), 3: +1.59 (6, 3), 4: +1.23 (7, 4), 5: +0.88 (7, 3), 6: -0.02 (5, 9), 7: +0.60 (2, 3), 8: -0.93 (1, 1)
+  seasons dealt to the days at random: as far apart in 103 of 10,000

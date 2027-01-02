@@ -17,7 +17,7 @@ def module(name, digest):
 
 
 reader = module("external_clock_input.py",
-                "5495d9045e38c6adf088e6f3cf9e8e4d63146a25decfdb0b283ce584ba714dd4")
+                "7fd31391b2c9c6c818ede9dc4b89dc7999e1e770345989cfe4e9d3531b8f2c3e")
 sweep = module("external_clock_sweep.py",
                "f1165f3f24a79cb54851bf3da705851a8b55a6532f8934f1cd90f65a1ffdc47d")
 model = module("external_clock_model.py",

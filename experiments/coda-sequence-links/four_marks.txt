@@ -1,0 +1,95 @@
+Tags: short, incomplete, unparseable, longer, unsafe five, eligible five
+sw090a 2 0 0 38 0 294
+sw090b 3 0 0 49 0 245
+sw091a 1 0 0 20 0 98
+sw091b 0 0 0 12 0 118
+sw119a 2 0 0 4 0 89
+sw119b 2 0 0 5 1 86
+Roster eligible, unique, parent, selected 366 366 246 136
+sw090 A forced after two, one example (ms, sizes after 1/2, possible after 1, second was alternative's partner) 0.5776000 194 194 True True
+sw090 B forced after two, one example (ms, sizes after 1/2, possible after 1, second was alternative's partner) 0.9451000 194 194 True False
+sw091 A forced after two, one example (ms, sizes after 1/2, possible after 1, second was alternative's partner) 0.9416000 59 59 True True
+sw091 B forced after two, one example (ms, sizes after 1/2, possible after 1, second was alternative's partner) 0.9416000 59 59 True True
+old 1 ms vs four marks n all5 both lost rescued neither under2 atmost2 1 2 3 4 5 several
+sw119 86 64 65 0 11 10 4 4 4 2 2 2 1 0
+sw090 216 155 155 0 40 21 5 5 15 6 5 6 8 0
+sw091 64 54 54 0 6 4 3 3 4 0 1 1 0 0
+encounter2015 280 209 209 0 46 25 8 8 19 6 6 7 8 0
+total 366 273 274 0 57 35 12 12 23 8 8 9 9 0
+intact n edges passed size refF refP otherF otherP gain drop
+old/sw119 86 65 65 65 65 65 0 0 0 0
+old/sw090 216 155 155 155 155 155 0 0 0 0
+old/sw091 64 57 54 54 54 54 0 0 0 0
+old/encounter2015 280 212 209 209 209 209 0 0 0 0
+old/total 366 277 274 274 274 274 0 0 0 0
+wide/sw119 86 71 69 69 69 69 0 0 4 0
+wide/sw090 216 163 160 160 159 160 0 1 5 1
+wide/sw091 64 85 57 57 56 57 0 1 3 1
+wide/encounter2015 280 248 217 217 215 217 0 2 8 2
+wide/total 366 319 286 286 284 286 0 2 12 2
+four/sw119 86 76 76 76 76 76 0 0 11 0
+four/sw090 216 208 195 195 195 195 0 0 40 0
+four/sw091 64 83 60 60 59 60 0 2 6 1
+four/encounter2015 280 291 255 255 254 255 0 2 46 1
+four/total 366 367 331 331 330 331 0 2 57 1
+backwards/sw119 86 76 76 1 0 76 0 0 0 65
+backwards/sw090 216 208 195 5 1 1 2 7 1 155
+backwards/sw091 64 83 60 7 0 20 4 8 0 54
+backwards/encounter2015 280 291 255 12 1 21 6 15 1 209
+backwards/total 366 367 331 13 1 97 6 15 1 274
+clean/sw119 86 76 76 76 76 76 0 0 11 0
+clean/sw090 216 208 195 195 195 195 0 0 40 0
+clean/sw091 64 83 60 60 59 60 0 2 6 1
+clean/encounter2015 280 291 255 255 254 255 0 2 46 1
+clean/total 366 367 331 331 330 331 0 2 57 1
+loss (anyP anyF only for four) near may must trials pairP pairF anyP anyF
+old/A/sw119 0 0 0 0 0 0
+old/A/sw090 0 0 0 0 0 0
+old/A/sw091 3 0 0 3 0 0
+old/A/encounter2015 3 0 0 3 0 0
+old/A/total 3 0 0 3 0 0
+old/B/sw119 0 0 0 0 0 0
+old/B/sw090 0 0 0 0 0 0
+old/B/sw091 3 0 0 3 0 0
+old/B/encounter2015 3 0 0 3 0 0
+old/B/total 3 0 0 3 0 0
+wide/A/sw119 2 0 0 2 2 0
+wide/A/sw090 2 1 0 3 1 1
+wide/A/sw091 19 2 1 18 2 0
+wide/A/encounter2015 21 3 1 21 3 1
+wide/A/total 23 3 1 23 5 1
+wide/B/sw119 2 0 0 2 2 0
+wide/B/sw090 3 1 1 3 1 1
+wide/B/sw091 16 1 0 18 2 0
+wide/B/encounter2015 19 2 1 21 3 1
+wide/B/total 21 2 1 23 5 1
+four/A/sw119 0 0 0 0 0 0 0 0
+four/A/sw090 9 2 0 9 3 2 3 2
+four/A/sw091 18 2 0 15 1 1 3 2
+four/A/encounter2015 27 4 0 24 4 3 6 4
+four/A/total 27 4 0 24 4 3 6 4
+four/B/sw119 0 0 0 0 0 0 0 0
+four/B/sw090 12 3 0 9 3 2 3 3
+four/B/sw091 13 1 0 15 1 1 1 1
+four/B/encounter2015 25 4 0 24 4 3 4 4
+four/B/total 25 4 0 24 4 3 4 4
+backwards/A/sw119 0 0 0 0 0 0
+backwards/A/sw090 9 4 2 9 4 2
+backwards/A/sw091 18 8 4 15 7 4
+backwards/A/encounter2015 27 12 6 24 11 6
+backwards/A/total 27 12 6 24 11 6
+backwards/B/sw119 0 0 0 0 0 0
+backwards/B/sw090 12 7 2 9 4 2
+backwards/B/sw091 13 6 4 15 7 4
+backwards/B/encounter2015 25 13 6 24 11 6
+backwards/B/total 25 13 6 24 11 6
+clean/A/sw119 0 0 0 0 0 0
+clean/A/sw090 9 2 0 9 3 2
+clean/A/sw091 18 2 0 15 1 1
+clean/A/encounter2015 27 4 0 24 4 3
+clean/A/total 27 4 0 24 4 3
+clean/B/sw119 0 0 0 0 0 0
+clean/B/sw090 12 3 0 9 3 2
+clean/B/sw091 13 1 0 15 1 1
+clean/B/encounter2015 25 4 0 24 4 3
+clean/B/total 25 4 0 24 4 3

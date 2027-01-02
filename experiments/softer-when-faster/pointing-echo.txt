@@ -1,0 +1,18 @@
+664 tracks with echoes. The click comes from 7 degrees above the horizon in the middle, its echo from 25
+a beam 1.1 m wide, -24 dB to all sides, 17 whales at most
+  the click: heard +1.15 dB, pointing alone +0.75 (+0.39 to +1.07), heard less pointing +0.40 (-0.24 to +1.15)
+  its echo off the surface: heard +0.80 dB, pointing alone -1.65 (-1.99 to -1.28), heard less pointing +2.45 (+1.88 to +3.04)
+  ANSWER: pointing alone cannot make what we heard
+  the click less its echo: heard +0.27 dB, pointing alone +2.32 (+1.84 to +2.80), heard less pointing -2.05 (-2.73 to -1.30)
+a beam 0.77 m wide, -24 dB to all sides, 17 whales at most
+  the click: heard +1.15 dB, pointing alone +1.34 (+0.87 to +1.81), heard less pointing -0.19 (-0.91 to +0.61)
+  its echo off the surface: heard +0.80 dB, pointing alone -2.78 (-3.33 to -2.19), heard less pointing +3.58 (+2.85 to +4.30)
+  the click less its echo: heard +0.27 dB, pointing alone +4.10 (+3.32 to +4.91), heard less pointing -3.83 (-4.78 to -2.84)
+a beam 1.1 m wide, -15 dB to all sides, 17 whales at most
+  the click: heard +1.15 dB, pointing alone +0.23 (+0.09 to +0.35), heard less pointing +0.92 (+0.35 to +1.59)
+  its echo off the surface: heard +0.80 dB, pointing alone -0.48 (-0.61 to -0.35), heard less pointing +1.29 (+0.84 to +1.80)
+  the click less its echo: heard +0.27 dB, pointing alone +0.70 (+0.53 to +0.88), heard less pointing -0.43 (-0.95 to +0.21)
+a beam 1.1 m wide, -30 dB to all sides, 17 whales at most
+  the click: heard +1.15 dB, pointing alone +1.30 (+0.77 to +1.77), heard less pointing -0.15 (-0.86 to +0.69)
+  its echo off the surface: heard +0.80 dB, pointing alone -2.83 (-3.41 to -2.24), heard less pointing +3.63 (+2.90 to +4.40)
+  the click less its echo: heard +0.27 dB, pointing alone +4.03 (+3.26 to +4.84), heard less pointing -3.75 (-4.70 to -2.78)

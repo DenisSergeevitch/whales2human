@@ -1,0 +1,45 @@
+Middle and mean by company, against the mean of the deployment
+  all: 0-0: -2.3% (954), 1-2: +1.2% (1077), 3-5: +1.2% (2387), 6-10: +0.1% (4465), 11-99: -0.7% (3290)
+  own clicks 60%: 0-0: +7.2% (187), 1-2: +0.7% (260), 3-5: -1.9% (335), 6-10: -4.2% (334), 11-99: -7.6% (111)
+  clear spacing: 0-0: +9.7% (139), 1-2: +1.7% (304), 3-5: +0.6% (756), 6-10: -0.8% (1638), 11-99: -3.2% (1343)
+Fast whales are easier to count: a neighbour weighs (its pace / 0.5 s) to a power
+  power 0.7, all                                           -1.0% (-1.7 to -0.3), 12173 trains, 6267 recordings, 85 weeks
+  power 0.7, own clicks 60%                                -3.0% (-4.1 to -1.9), 1227 trains, 1019 recordings, 83 weeks
+  power 1.9, all                                           -0.2% (-0.9 to +0.6), 12173 trains, 6267 recordings, 85 weeks
+  power 1.9, own clicks 60%                                -1.9% (-3.0 to -0.8), 1227 trains, 1019 recordings, 83 weeks
+  power 3.0, all                                           +0.3% (-0.3 to +0.9), 12173 trains, 6267 recordings, 85 weeks
+  power 3.0, own clicks 60%                                -1.1% (-2.0 to -0.1), 1227 trains, 1019 recordings, 83 weeks
+One whale counted as its own company: neighbours of like spacing (0.15 ms) left out
+  clear spacing                                            -2.3% (-3.3 to -1.3), 4180 trains, 2849 recordings, 84 weeks
+Size and slow clickers
+  own clicks 60%, below 0.8 s                              -2.1% (-3.0 to -1.1), 1159 trains, 957 recordings, 83 weeks
+  own clicks 60% and clear spacing                         -4.1% (-5.9 to -2.3), 426 trains, 380 recordings, 76 weeks
+  the same, size taken out                                 -3.0% (-4.6 to -1.2), 426 trains, 380 recordings, 76 weeks
+  spacing 2.6 to 3.6 ms only                               -0.9% (-1.9 to -0.1), 3279 trains, 2220 recordings, 83 weeks
+  clear spacing, below 0.8 s                               -1.9% (-2.5 to -1.1), 3918 trains, 2725 recordings, 84 weeks
+  the same, size taken out                                 -1.2% (-1.9 to -0.5), 3918 trains, 2725 recordings, 84 weeks
+Is it the hour or the season?
+  company 23 to 25 h before instead                        -0.2% (-0.8 to +0.4), 12173 trains, 6267 recordings, 85 weeks
+  against trains of the same week                          -1.3% (-2.1 to -0.5), 12173 trains, 6267 recordings, 85 weeks
+  the same, own clicks 60%                                 -3.2% (-4.5 to -1.8), 1227 trains, 1019 recordings, 83 weeks
+  against trains of the same day                           -1.1% (-2.1 to -0.0), 12173 trains, 6267 recordings, 85 weeks
+  the same, own clicks 60%                                 -2.6% (-4.4 to -0.4), 1227 trains, 1019 recordings, 83 weeks
+Trains and places
+  company of one train or more                             -2.1% (-3.0 to -1.3), 11219 trains, 5712 recordings, 83 weeks
+  s1 alone                                                 -1.9% (-3.7 to +0.0), 1385 trains, 802 recordings, 51 weeks
+  without s1                                               -1.6% (-2.3 to -0.8), 10788 trains, 5465 recordings, 85 weeks
+  without s1, own clicks 60%                               -4.1% (-5.2 to -2.9), 1102 trains, 910 recordings, 83 weeks
+  s3 alone                                                 -0.1% (-1.2 to +1.1), 3071 trains, 1677 recordings, 79 weeks
+  without s3                                               -2.1% (-2.9 to -1.3), 9102 trains, 4590 recordings, 84 weeks
+  without s3, own clicks 60%                               -2.9% (-4.2 to -1.6), 951 trains, 776 recordings, 76 weeks
+  s6 alone                                                 -2.1% (-3.3 to -0.8), 3585 trains, 1590 recordings, 65 weeks
+  without s6                                               -1.4% (-2.2 to -0.5), 8588 trains, 4677 recordings, 83 weeks
+  without s6, own clicks 60%                               -3.2% (-4.7 to -1.7), 837 trains, 712 recordings, 80 weeks
+  s7 alone                                                 -3.5% (-6.8 to +0.4), 509 trains, 283 recordings, 60 weeks
+  without s7                                               -1.5% (-2.2 to -0.8), 11664 trains, 5984 recordings, 85 weeks
+  without s7, own clicks 60%                               -3.8% (-4.9 to -2.7), 1167 trains, 966 recordings, 83 weeks
+  s9 alone                                                 -1.9% (-3.2 to -0.5), 3623 trains, 1915 recordings, 72 weeks
+  without s9                                               -1.5% (-2.2 to -0.7), 8550 trains, 4352 recordings, 84 weeks
+  without s9, own clicks 60%                               -4.0% (-5.3 to -2.7), 851 trains, 712 recordings, 80 weeks
+  blocks of 30 days                                        -1.6% (-2.4 to -0.8), 12173 trains, 6267 recordings, 20 weeks
+  blocks of 30 days, own clicks 60%                        -3.6% (-4.7 to -2.4), 1227 trains, 1019 recordings, 20 weeks

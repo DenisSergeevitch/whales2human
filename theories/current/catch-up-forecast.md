@@ -6,6 +6,8 @@
 
 **Only weakly. The frozen verdict is "weak or mixed".** This result is exploratory with respect to encounters: the held-out dates are the 16 dates T-929 used to describe the shape. T-929 found that after another whale's coda ends, the tag wearer's starts are scarcer for about 2 s and more frequent 2–4 s later (mostly at 3–4 s) than its own cycle predicts; who sets that timing is unresolved. Fitted on 15 dates and scored on the 16th, that time course improves forecasts of the wearer's next start by **+0.0030 nats per start**. That is on top of the wearer's own cycle, the other voices' activity, running codas and onsets. The gain is positive on 10 of 14 scored dates and +0.0083 without the dominant date. Its date bootstrap runs from −0.0057 to +0.0145, though. When each start is compared only with silences from its own activity cluster, the gain is −0.0007. That negative sign comes from one tag-date, sw061b on 2 March 2015: without it the same-cluster gain is +0.0077, and 9 of 14 scored dates are positive. So the shape found on all dates at once does not yet give a forecast that holds date by date. Fitted on the 2014–2016 tags alone, it gains +0.0100 nats per start on the 2018 tags, but those were already seen in T-929.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the same-cluster gain is +0.0001, and with the joined codas cut apart too +0.0011. Without the 77 rows concerned it is −0.0001. So it has no sign of its own. The main gain is +0.0031 and +0.0035 instead of +0.0030, and the verdict "weak or mixed" stays.
+
 ## The test
 
 - **Data.** T-929's cohorts: 2014–2016 [S19A](../../SOURCES.md#s19a-retagged-deployment) tags (1,002 silences, 959 starts, 14 dates) and 2018 [S04](../../SOURCES.md#s04-may-recordings) tags (244, 234, 2 dates). Covariates come from T-929's code, imported unchanged.
@@ -51,6 +53,9 @@ T-929's shape is an association across the pooled dates: dip, then excess (froze
 **Exploratory, post hoc and in-sample.** Written after this result, T-929's [`catch_up_posthoc.py`](https://github.com/lemonleks/whales2human/blob/46375e73651bf6000c020d1c494a227fe0020b63/experiments/catch_up_posthoc.py) refits the bands on all 16 dates with same-cluster risk sets ([its table](https://github.com/lemonleks/whales2human/blob/46375e73651bf6000c020d1c494a227fe0020b63/theories/current/catch-up.md#within-activity-clusters-post-hoc)). The hazard ratios are 0.725 at 0.25–2 s (date jackknife 0.496–1.060) and 1.177 at 2–4 s (0.924–1.499). Both intervals include 1, and the refit describes the same dates it was fitted on. These recordings cannot separate a shape present within clusters but small and variable between dates from one that is mostly a difference between clusters.
 
 ## Limits
+
+[Timing audit of the May transfer](../failed/pause-prefix.md) · [#3388](https://github.com/DenisSergeevitch/whales2human/pull/3388) reproduced +0.010024. Using only earlier A clicks for both the running flag and the end clock gave +0.016210 and −0.006181 nats per return on the two dates. The original score uses the completed annotations.
+
 
 - **Same recordings.** These are T-929's dates, and the band edges follow T-138's summary of overlapping recordings. Holding a date out checks forecasting within this collection. It is not an independent encounter, so the result is exploratory with respect to encounters.
 - **Small units.** 16 dates; one of them holds a third of the starts.

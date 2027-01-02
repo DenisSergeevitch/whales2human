@@ -1,0 +1,41 @@
+python3 -IB rates.py
+rates in nats per answer, lower bounds from binary summaries
+n   best cut low, rate        best cut high, rate
+ 1   1 0.0000000000   1 0.0000000000
+ 2   1 0.0034761592   1 0.0032078825
+ 3   1 0.0025277770   1 0.0022852711
+ 4   2 0.0098595450   2 0.0082889643
+ 5   2 0.0086930303   2 0.0070953886
+ 6   3 0.0114025390   3 0.0091284832
+ 7   3 0.0104087642   3 0.0081489169
+ 8   4 0.0111032972   4 0.0086373004
+ 9   4 0.0102627393   4 0.0078651481
+10   5 0.0102149056   5 0.0078100566
+11   5 0.0095115493   5 0.0072032809
+12   6 0.0092130214   6 0.0069705880
+13   6 0.0086299593   6 0.0064905954
+14   7 0.0082697931   7 0.0062171462
+15   7 0.0077880425   7 0.0058333485
+false positive, false negative and work per window 17/273 1/273 525/128 1375/384
+sequential bounds 0.023924409023 0.020922442673
+work per log unit at most 41.798315647 47.795566494
+perfect reviews 0.124150050570 0.092397113451
+
+python3 -IB trees.py
+1 3/4 stopping rules 1 finite comparisons 9 of 9
+1 11/12 stopping rules 1 finite comparisons 9 of 9
+2 3/4 stopping rules 4 finite comparisons 7 of 9
+2 11/12 stopping rules 4 finite comparisons 7 of 9
+3 3/4 stopping rules 25 finite comparisons 6 of 9
+3 11/12 stopping rules 25 finite comparisons 6 of 9
+rule-law comparisons 540 checks at fixed prices 260
+
+python3 -IB score.py
+low binary B 1 certified millionths 24524
+low graded B 32508831/32500 certified millionths 25918
+high binary B 1 certified millionths 21049
+high graded B 56783642459/56797000 certified millionths 22580
+
+python3 -IB check.py
+low distinct outcomes 240 78 rate bracket in millionths 25918 25919
+high distinct outcomes 552 102 rate bracket in millionths 22580 22581

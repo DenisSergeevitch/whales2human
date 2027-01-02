@@ -1,0 +1,12 @@
+within 10 degrees of the horizon
+  the click: +1.15 dB (+0.61 to +1.79), 664 tracks in 75 weeks, 53% of them above zero
+  its echo off the surface: +0.80 dB (+0.37 to +1.29), 664 tracks in 75 weeks, 56% of them above zero
+  the click less its echo: +0.27 dB (-0.21 to +0.86), 664 tracks in 75 weeks, 48% of them above zero
+higher
+  the click: +0.68 dB (+0.22 to +1.27), 299 tracks in 34 weeks, 58% of them above zero
+  its echo off the surface: +0.67 dB (+0.07 to +1.17), 299 tracks in 34 weeks, 58% of them above zero
+  the click less its echo: +0.14 dB (-0.38 to +0.90), 299 tracks in 34 weeks, 48% of them above zero
+200 m deep or more, all heights
+  the click: +1.13 dB (+0.69 to +1.70), 745 tracks in 64 weeks, 56% of them above zero
+  its echo off the surface: +0.84 dB (+0.48 to +1.24), 745 tracks in 64 weeks, 58% of them above zero
+  the click less its echo: +0.21 dB (-0.25 to +0.77), 745 tracks in 64 weeks, 48% of them above zero

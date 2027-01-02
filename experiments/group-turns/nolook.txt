@@ -1,0 +1,39 @@
+FIRST QUESTION: do the lines below go down 6 to 18 minutes after the call?
+1 net way: 94 encounters, +0.093 after the call, +0.003 after other moments, z = 4.2, p = 3e-05
+2 beyond what the past foretells: 94 encounters, +0.087 after the call, +0.004 after other moments, z = 4.1, p = 1e-05
+3 without the longest sinking line and what lies near its path: 94 encounters, -0.040 after the call, -0.064 after other moments, z = 1.2, p = 0.12
+4 only lines too steep for swimming nearer: 94 encounters, +0.097 after the call, +0.024 after other moments, z = 5.0, p = 0
+call less other moments +0.090, 95% limits +0.033 to +0.148
+VERDICT: held | we may say a whale | and down
+more lines sink than rise after 46% of the calls and after 34% of the other moments, more rise than sink after 23% and 33%
+
+SECOND QUESTION: do whales leave the surface 6 to 12 minutes after the call?
+a against all other moments: 94 encounters, +0.202 after the call, +0.094 after other moments, z = 3.2, p = 0.0028
+b against those before the call: 94 encounters, +0.202 after the call, +0.096 after other moments, z = 3.1, p = 0.003
+19 whales leave, 8.8 at the other moments on average
+VERDICT: held
+
+WITHOUT A VOTE
+net way against the moments before the call: 94 encounters, +0.093 after the call, +0.015 after other moments, z = 3.6, p = 9e-05
+net way against those after it: 94 encounters, +0.093 after the call, -0.008 after other moments, z = 4.6, p = 0
+time turned round, where no echo can be: 94 encounters, -0.005 after the call, -0.011 after other moments, z = 0.5, p = 0.31
+after a fast call: 47 encounters, +0.130 after the call, +0.016 after other moments, z = 3.5, p = 0.00021
+after a slower call: 47 encounters, +0.055 after the call, -0.011 after other moments, z = 2.3, p = 0.0083
+  place S1: 8 encounters, +0.243 after the call, +0.015 after other moments, z = 2.6, p = 0.0032
+  without S1: 86 encounters, +0.079 after the call, +0.001 after other moments, z = 3.5, p = 0.00026
+  place S1 moved: 9 encounters, +0.000 after the call, -0.009 after other moments, z = 0.1, p = 0.45
+  without S1 moved: 85 encounters, +0.103 after the call, +0.004 after other moments, z = 4.4, p = 1e-05
+  place S3: 11 encounters, +0.111 after the call, -0.024 after other moments, z = 1.8, p = 0.039
+  without S3: 83 encounters, +0.090 after the call, +0.006 after other moments, z = 3.8, p = 5e-05
+  place S3 moved: 10 encounters, +0.166 after the call, -0.002 after other moments, z = 3.3, p = 0.0016
+  without S3 moved: 84 encounters, +0.084 after the call, +0.003 after other moments, z = 3.5, p = 0.00017
+  place S6: 31 encounters, +0.084 after the call, -0.010 after other moments, z = 2.9, p = 0.0013
+  without S6: 63 encounters, +0.097 after the call, +0.009 after other moments, z = 3.1, p = 0.00087
+  place S7: 8 encounters, -0.074 after the call, +0.053 after other moments, z = -2.5, p = 1
+  without S7: 86 encounters, +0.108 after the call, -0.002 after other moments, z = 4.8, p = 0
+  place S9: 10 encounters, +0.175 after the call, -0.004 after other moments, z = 2.6, p = 0.0032
+  without S9: 84 encounters, +0.083 after the call, +0.003 after other moments, z = 3.5, p = 0.00021
+  place S9 moved: 7 encounters, +0.018 after the call, +0.056 after other moments, z = -0.3, p = 0.64
+  without S9 moved: 87 encounters, +0.099 after the call, -0.002 after other moments, z = 4.7, p = 1e-05
+net way of the 12 minutes from 6 minutes after each moment on, minutes from the call:
+  -48:+3 -45:+2 -42:+2 -39:+1 -36:+0 -33:+1 -30:+3 -27:+3 -24:+3 -21:+1 -18:+0 -15:-1 0:+9 15:+0 18:-1 21:-1 24:-3 27:-4 30:-4 33:-4 36:-3 39:-0 42:+1 45:+1 48:+2 51:+2 54:+3

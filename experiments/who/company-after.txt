@@ -1,0 +1,24 @@
+  as planned                                           pace  +0.2% (-3.4 to +3.5), loudness -0.1 dB (-1.1 to +1.1), 274 whales, 57 weeks
+  every pair alike                                     pace  +0.4% (-2.8 to +3.6), loudness +0.2 dB (-0.7 to +1.1), 274 whales, 57 weeks
+  every week alike                                     pace  +1.4% (-3.4 to +6.3), loudness +0.5 dB (-0.3 to +1.4), 274 whales, 57 weeks
+  the companion is surely another whale by its pulses  pace  +1.0% (-4.4 to +6.5), loudness -0.6 dB (-1.9 to +0.9), 147 whales, 37 weeks
+  one companion                                        pace  +0.2% (-3.4 to +3.8), loudness -0.1 dB (-1.2 to +1.0), 199 whales, 54 weeks
+  two or more                                          pace  +0.1% (-6.5 to +5.4), loudness -0.1 dB (-1.4 to +1.7), 75 whales, 27 weeks
+  the nearest within 45 degrees                        pace  +2.9% (-3.4 to +8.0), loudness +0.4 dB (-0.9 to +1.7), 140 whales, 45 weeks
+  a companion is louder than the whale                 pace  +1.6% (-3.3 to +6.3), loudness -1.8 dB (-3.4 to -0.0), 105 whales, 40 weeks
+  no companion is louder                               pace  -0.7% (-5.3 to +3.8), loudness +1.0 dB (+0.1 to +1.9), 169 whales, 49 weeks
+  the whale within 30 degrees of where it was          pace  -0.3% (-4.8 to +3.7), loudness -0.2 dB (-1.3 to +0.9), 205 whales, 55 weeks
+  recordings within one hour                           pace  -2.8% (-7.5 to +1.5), loudness +0.2 dB (-0.6 to +1.0), 124 whales, 48 weeks
+  with 2022                                            pace  -0.8% (-4.1 to +2.5), loudness +0.1 dB (-0.6 to +1.0), 399 whales, 81 weeks
+  spacings less than 0.05 ms apart                     pace  -0.1% (-3.6 to +3.2), loudness +0.0 dB (-1.0 to +1.3), 242 whales, 56 weeks
+  up to 24 hours                                       pace  +1.4% (-1.9 to +4.4), loudness +0.1 dB (-1.3 to +1.6), 549 whales, 62 weeks
+  without any one week: pace -0.4 to +0.8%, loudness -0.2 to +0.3 dB
+DO SOME WHALES GO UP AND OTHERS DOWN? Spread of the change, middle size of the deviation from the middle
+  pace  alone both times         13.0 (11.2 to 14.9), 545 pairs
+  pace  alone and in company     14.4 (12.5 to 16.8), 407 pairs
+  pace  in company both times    11.0 (9.3 to 13.9), 883 pairs
+  pace  alone and in company over alone both times 1.11 (0.93 to 1.36)
+  level alone both times         2.9 (2.4 to 3.4), 545 pairs
+  level alone and in company     3.1 (2.4 to 3.7), 407 pairs
+  level in company both times    4.0 (2.7 to 4.7), 883 pairs
+  level alone and in company over alone both times 1.07 (0.85 to 1.31)

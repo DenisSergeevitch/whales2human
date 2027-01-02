@@ -1,0 +1,7 @@
+exhaustive envelope cases 780
+S02 8582 163 first, fractional, lower, upper, worst drop-day, drop-year, lower and upper with measurement error
++0.25327430 +0.25969008 +0.24976707 +0.26974179 +0.24667921 +0.23976929 +0.20931196 +0.29565621
+S782M 230 46 first, fractional, lower, upper, worst drop-day, drop-year, lower and upper with measurement error
++0.43339516 +0.43339516 +0.43339516 +0.43339516 +0.42574221 +0.40702271 +0.42877871 +0.44486859
+S01 1929 80 first, fractional, lower, upper, worst drop-day, drop-year, lower and upper with measurement error
++0.13899509 +0.13497116 +0.13012347 +0.13981884 +0.12227694 +0.10592069 +0.04143466 +0.20396830

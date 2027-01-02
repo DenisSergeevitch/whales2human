@@ -1,0 +1,14 @@
+N 2829 | design K 78 | earliest looks from 0 flags 146 290 369 449 528 608 689 770 852 935 1019 1103 1189 1277 1366 1457 1552 1651 1757 1875
+  actual K 78 | first clean 0.035956523 | later 0.013735026 | all 0.049691549 | exceeds 5% False
+  actual K 77 | first clean 0.037540562 | later 0.015160226 | all 0.052700788 | exceeds 5% True
+N 2829 | design K 77 | earliest looks from 0 flags 148 295 374 454 534 615 696 778 860 943 1027 1113 1199 1287 1377 1469 1564 1663 1770 1889
+  actual K 77 | first clean 0.035854838 | later 0.013744335 | all 0.049599173 | exceeds 5% False
+N 2863 | design K 78 | earliest looks from 0 flags 148 294 374 454 535 616 697 780 863 946 1031 1117 1203 1292 1382 1475 1571 1671 1778 1898
+  actual K 78 | first clean 0.035770147 | later 0.013664284 | all 0.049434430 | exceeds 5% False
+  actual K 77 | first clean 0.037348276 | later 0.015084447 | all 0.052432723 | exceeds 5% True
+N 2863 | design K 77 | earliest looks from 0 flags 150 298 379 459 540 622 704 787 871 955 1040 1126 1214 1302 1393 1486 1583 1683 1791 1912
+  actual K 77 | first clean 0.035690757 | later 0.013817537 | all 0.049508295 | exceeds 5% False
+N 1563 | design K 45 | earliest looks from 0 flags 138 270 342 414 487 561 637 714 793 876 963 1061
+  actual K 45 | first clean 0.035625003 | later 0.013657366 | all 0.049282370 | exceeds 5% False
+N 1597 | design K 45 | earliest looks from 0 flags 141 276 349 423 498 574 651 729 810 895 984 1084
+  actual K 45 | first clean 0.035656239 | later 0.013666975 | all 0.049323214 | exceeds 5% False

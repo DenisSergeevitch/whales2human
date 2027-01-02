@@ -1,0 +1,28 @@
+==== 1. Days of A and of B ====
+days of A: 30; days of B: 17; days of A without a sequence in B: 15; days of B that A does not have: [('DOM', '2019-03-31'), ('DOM', '2019-04-14')]
+triples of B on days that A does not have: 15
+triples of B by place: {'DOM': 74, 'MAR': 113, 'SLU': 126, 'STK': 6}
+
+==== 2. C, the same 200 cuttings: how many reach p <= 0.025 ====
+on the A-B-A return: 75 of 200; on the order gain: 43; on both: 26
+
+==== 3. Other seeds for the shuffles (1,000 shuffles each) ====
+A, 8 seeds: A-B-A excess +0.0332 to +0.0347, p 0.0010 to 0.0040, seeds with p <= 0.025: 8; order gain p 0.0150 to 0.0320, seeds with p <= 0.025: 5
+B, 30 seeds: A-B-A excess +0.0274 to +0.0290, p 0.0400 to 0.0659, seeds with p <= 0.025: 0; order gain p 0.0260 to 0.0529, seeds with p <= 0.025: 0
+
+==== 4. D with shuffles that stay inside one recording ====
+  triples inside one recording : 215/434 = 0.4954; in shuffles 0.4739; excess +0.0215; shuffles at or above: 36 of 1000
+  triples that touch two       : 103/210 = 0.4905; in shuffles 0.4762; excess +0.0143; shuffles at or above: 251 of 1000
+
+==== 5. C: share of triples in the random pieces that touch two recordings or more ====
+median 18.5%, 2.5% 15.1%, 97.5% 22.6%   (A: 32.6%, B: 0)
+
+==== 6. D inside one recording: 20 other seeds, and triples that can change ====
+shuffles at or above, of 1,000: inside one recording 38 to 62 (median 51); touching two 220 to 271 (median 245)
+shuffle of T-1852: triples whose first and third call never changed in 300 shuffles: inside one recording 88 of 434, touching two 43 of 210
+shuffle inside one recording: triples whose first and third call never changed in 300 shuffles: inside one recording 149 of 434, touching two 111 of 210
+
+==== 7. B with longer shuffles (proposed swaps per call; 6 seeds each, 1,000 shuffles) ====
+ 12 per call: A-B-A excess +0.0275 to +0.0286; p 0.0450 to 0.0639; runs with p <= 0.025: 0 of 6
+ 60 per call: A-B-A excess +0.0306 to +0.0321; p 0.0350 to 0.0440; runs with p <= 0.025: 0 of 6
+240 per call: A-B-A excess +0.0318 to +0.0339; p 0.0240 to 0.0360; runs with p <= 0.025: 1 of 6

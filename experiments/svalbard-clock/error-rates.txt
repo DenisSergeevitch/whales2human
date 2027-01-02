@@ -1,0 +1,14 @@
+solar days from August to January: day and night 103, of polar night 204
+none         planted odds 1.0 1.0 | median odds 1.00 1.00 | yes 0.028 reversed 0.025 | below 2: 0.83 | polar night off 1: 0.092 | seasons differ 0.043 | both tests yes 0.007 | abstain 0.00
+autumn only  planted odds 2.5 1.0 | median odds 3.02 1.00 | yes 0.992 reversed 0.000 | below 2: 0.00 | polar night off 1: 0.070 | seasons differ 0.963 | both tests yes 0.963 | abstain 0.00
+both         planted odds 2.5 2.5 | median odds 2.98 3.04 | yes 0.992 reversed 0.000 | below 2: 0.00 | polar night off 1: 1.000 | seasons differ 0.050 | both tests yes 0.017 | abstain 0.00
+reversed     planted odds 0.4 1.0 | median odds 0.34 1.01 | yes 0.000 reversed 0.997 | below 2: 1.00 | polar night off 1: 0.102 | seasons differ 0.952 | both tests yes 0.000 | abstain 0.00
+small        planted odds 1.8 1.0 | median odds 2.02 1.00 | yes 0.862 reversed 0.000 | below 2: 0.02 | polar night off 1: 0.098 | seasons differ 0.675 | both tests yes 0.658 | abstain 0.00
+small, both  planted odds 1.8 1.8 | median odds 2.04 2.09 | yes 0.900 reversed 0.000 | below 2: 0.01 | polar night off 1: 0.978 | seasons differ 0.053 | both tests yes 0.028 | abstain 0.00
+solar days from August to January: day and night 103, of polar night 204
+none         planted odds 1.0 1.0 | median odds 0.99 1.01 | yes 0.032 reversed 0.037 | below 2: 0.84 | polar night off 1: 0.070 | seasons differ 0.058 | both tests yes 0.012 | abstain 0.00
+autumn only  planted odds 2.5 1.0 | median odds 2.98 1.00 | yes 0.995 reversed 0.000 | below 2: 0.00 | polar night off 1: 0.095 | seasons differ 0.943 | both tests yes 0.943 | abstain 0.00
+both         planted odds 2.5 2.5 | median odds 2.97 3.03 | yes 0.997 reversed 0.000 | below 2: 0.00 | polar night off 1: 1.000 | seasons differ 0.057 | both tests yes 0.022 | abstain 0.00
+reversed     planted odds 0.4 1.0 | median odds 0.34 1.00 | yes 0.000 reversed 0.997 | below 2: 1.00 | polar night off 1: 0.087 | seasons differ 0.958 | both tests yes 0.000 | abstain 0.00
+small        planted odds 1.8 1.0 | median odds 2.05 1.02 | yes 0.860 reversed 0.000 | below 2: 0.03 | polar night off 1: 0.098 | seasons differ 0.670 | both tests yes 0.648 | abstain 0.00
+small, both  planted odds 1.8 1.8 | median odds 2.04 2.08 | yes 0.872 reversed 0.000 | below 2: 0.02 | polar night off 1: 0.987 | seasons differ 0.057 | both tests yes 0.023 | abstain 0.00

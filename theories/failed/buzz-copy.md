@@ -41,6 +41,14 @@ effect the recordings could have shown.
 
 ## What was asked
 
+**28 December 2026 · [Checking the end of the series](../../experiments/buzz-finish/README.md).**
+Using the [repaired marks](../../experiments/buzz-marks/README.md),
+the forecast has an adjusted excess of 2.32 points. In 44 of 973
+pairs with two positive minutes a buzz on A was still underway at
+forecast time. In eight it was still underway at B's first start.
+Giving those eight no credit leaves +2.07 points. The mark used
+here concerns a start. The end cannot always be known by then.
+
 A buzz is the rapid run of clicks a sperm whale makes as it closes on
 prey. The [2005 and 2017 team](../../SOURCES.md#s148m-norwegian-minute-records)
 and the [2019 team](../../SOURCES.md#s160w-norway-2019-paired-tags) marked

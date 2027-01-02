@@ -1,0 +1,47 @@
+POST HOC, after an independent review; does not change the frozen verdict
+
+== A · reading 4, dates with at least 3 cues ==
+date        cues echoes  coefficient from the other dates  held-out gain: cue turns, other turns, sum (bits)
+2015-03-02    26      1  +0.077  -0.0141 +0.5354 +0.5213
+2015-03-26     4      0  -0.042  +0.0088 +0.0024 +0.0111
+2015-03-31     5      0  -0.101  +0.0281 -0.0236 +0.0045
+2015-04-10     3      0  -0.124  +0.0133 -0.0196 -0.0063
+
+== B · S1 and S2 ==
+primary, for comparison: turns 1177, cues 46, echoes 2, expected by date 1.90, P(<= 2) = 0.704, P(>= 2) = 0.580
+S1, labels recounted from earlier codas only: turns 1177, cues 54, echoes 1, expected by date 3.43, P(<= 1) = 0.125, P(>= 1) = 0.975
+S2, clicks of T minus clicks of H: {-1: 14}
+
+== C · marks that rest on a later coda ==
+marked codas 151: own-role rule gives 129 of them (and 153 unmarked codas), any-role rule 101 (and 305)
+ornamented cue H: 46 turns, supported by {'both': 18, 'neither': 7, 'next only': 7, 'previous only': 14}; next only: that next coda is T in 0, starts at or after T in 7; T ornamented in 2
+ornamented own coda P: 41 turns, supported by {'both': 20, 'neither': 7, 'next only': 8, 'previous only': 6}; next only: that next coda is T in 8, starts at or after T in 8; T ornamented in 1
+turns whose recording share (feature 4) counts such a mark: 17 of 1177
+without turns whose H or P mark rests only on the next coda: turns 1162, cues 39, echoes 2, expected by date 1.55, P(<= 2) = 0.801, P(>= 2) = 0.468
+
+== D · caller numbers inside one recording ==
+turns of a non-wearer B whose history reaches into an earlier 12 s block: 199 of 1177, 9 of them cue turns
+turns with P in an earlier block than T: 9, 0 of them cue turns
+without those: turns 1168, cues 46, echoes 2, expected by date 1.91, P(<= 2) = 0.704, P(>= 2) = 0.582
+same turns, history of a non-wearer B restarted in each block: units 1168, cue+ 46, outcome+ 39, cue+ & outcome+ 2, gain -0.00058 bits/target, coef -0.101
+
+== E · first pulse interval ==
+H and T, two roles: 348 of 805 differ by >= 0.2 ms (43%)
+P and T, one role: 131 of 810 differ by >= 0.2 ms (16%)
+P and T, role 1 only: 16 of 327 differ by >= 0.2 ms (5%)
+P and T, other roles: 115 of 483 differ by >= 0.2 ms (24%)
+
+== F · what the design could detect ==
+total echo share 0.05: chance of >= 5 echoes in 46 independent cues 0.079
+total echo share 0.10: chance of >= 5 echoes in 46 independent cues 0.493
+total echo share 0.15: chance of >= 5 echoes in 46 independent cues 0.840
+total echo share 0.20: chance of >= 5 echoes in 46 independent cues 0.967
+total echo share 0.30: chance of >= 5 echoes in 46 independent cues 0.999
+whole rule, 400 draws per row, 199 shuffles per draw, seed 2512
+share after an ornamented cue   mean cues   FOUND (95% range)      NOT FOUND   abstained
+no echo (rate of that date)          45.7   0.010 (0.004 to 0.025)       0.030       0.960
+0.05                                 45.8   0.045 (0.029 to 0.070)       0.030       0.925
+0.10                                 46.5   0.338 (0.293 to 0.385)       0.147       0.515
+0.15                                 47.3   0.667 (0.620 to 0.712)       0.177       0.155
+0.20                                 48.1   0.802 (0.761 to 0.839)       0.158       0.040
+0.30                                 50.1   0.963 (0.939 to 0.977)       0.037       0.000

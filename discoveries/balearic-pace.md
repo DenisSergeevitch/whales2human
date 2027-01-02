@@ -24,6 +24,8 @@ After review, a post hoc check dropped the second copy of the repeated 31 July 2
 
 The early mean beat the fixed training median on this Balearic endpoint. The median had done best in Watkins, so comparator rankings changed between archives. The sparse five-click subset, a large concentration of calls in one component and shared annotation practices limit generalization. The annotations neither establish who heard the clicks nor give the sequence of calls and behavioral changes between whales. An untouched collection with documented click coverage would allow another fixed comparison of early-gap forecasts and source-only calibration. [Aggregate counts and errors](../experiments/balearic/aggregate.csv) · [Replay](../experiments/README.md#balearic-coda-pace)
 
+In [#2378](https://github.com/DenisSergeevitch/whales2human/pull/2378), all 1,749 S19 Balearic rows linked to S782M. Outside the 17 legacy dates, the fixed early mean gave 56.03 ms versus 56.25 ms for the Dominica median on 76 codas from 15 dates. The 0.23 ms gain was unresolved (95% paired-year interval −56.63 to +41.39 ms). The [release comparison](../experiments/balearic-extension/report.md) retains the original scores.
+
 ## Sources and use
 
 - **Recordings.** Balearic Sperm Whale Project, a collaboration between the University of St Andrews and Asociación Tursiops. We used timing annotations from the credited records. [Project and field studies](https://balearicspermwhales.wp.st-andrews.ac.uk/publications/)

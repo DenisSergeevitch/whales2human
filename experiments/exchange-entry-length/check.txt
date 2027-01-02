@@ -1,0 +1,4 @@
+K=10 dev used 85 test scored 27 dates 6
+mean gain -0.01199  cue coef -0.3795
+date bootstrap 95% -0.03546 .. +0.01168; shuffle tail 0.3898
+VERDICT FAIL | underpowered (<30 scored)

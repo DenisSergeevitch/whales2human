@@ -1,0 +1,13 @@
+selected history flag relative_percent positive_dates absolute_interval 0.05605084 0.05485534 2.1329 19 -0.00384938 0.00664441
+controls history flag relative_percent positive_dates absolute_interval 0.05039698 0.04605218 8.6212 31 -0.00011911 0.00869628
+control share 0.784219
+test deployments, also training 16 14
+cross-midnight encounters 8
+shared recording-date groups 44
+consecutive anchor-date runs 39
+refit minute -30 MSE 0.05319893 reduction_percent 0.04694
+refit minute -27 MSE 0.05308218 reduction_percent 0.26628
+refit minute -24 MSE 0.05303095 reduction_percent 0.36253
+refit minute -21 MSE 0.05272225 reduction_percent 0.94254
+refit minute -18 MSE 0.05239691 reduction_percent 1.55381
+refit minute 0 MSE 0.05045376 reduction_percent 5.20470

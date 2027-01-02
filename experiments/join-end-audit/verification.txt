@@ -1,0 +1,19 @@
+Confirmed chronological A features in 100565 entries
+Checked original on 959 returns, max log-p difference 1.2e-09, gain +0.06543156
+common thresholds evaluated 21914 mobile entries 22230
+Confirmed extrema +0.05817760, +0.09100378, 21914 distinct delays
+Checked strict on 959 returns, max log-p difference 5.1e-10, gain +0.06188141
+Checked omit on 959 returns, max log-p difference 3.2e-10, gain +0.06215592
+Checked 250 ms on 959 returns, max log-p difference 1.2e-09, gain +0.06288154
+Checked shift on 959 returns, max log-p difference 1.2e-09, gain -0.00089043
+Checked original on 581 returns, max log-p difference 5.2e-10, gain +0.04753231
+common thresholds evaluated 3317 mobile entries 3329
+Confirmed extrema +0.04069116, +0.06797576, 3317 distinct delays
+Checked strict on 581 returns, max log-p difference 1.4e-09, gain +0.04395938
+Checked omit on 581 returns, max log-p difference 1.2e-10, gain +0.04487685
+Checked 250 ms on 581 returns, max log-p difference 3.3e-09, gain +0.04672573
+Checked shift on 581 returns, max log-p difference 1.5e-09, gain -0.00380247
+Checked 250 ms on 959 returns, max log-p difference 7.4e-10, gain +0.06561218
+Confirmed chronological A features in 100556 entries
+Checked 250 ms on 957 returns, max log-p difference 1.3e-09, gain +0.03473076
+Checked shift on 957 returns, max log-p difference 7.1e-10, gain -0.00041504

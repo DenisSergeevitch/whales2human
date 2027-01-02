@@ -1,0 +1,4 @@
+selection rows movable movable_with_lag impossible draws_hit rows_hit min max
+primary 815 719 101 154924 499 694 278 335
+original 779 684 94 147962 499 664 265 326
+omit_fault_windows 715 623 80 135026 499 608 240 295

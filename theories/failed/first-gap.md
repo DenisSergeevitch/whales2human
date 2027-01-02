@@ -87,6 +87,8 @@ savings from −1.77 to +2.53 ms on July 1 (15 blocks) and −36.77
 to −24.54 ms on July 5 (19). Marks can appear on both sides and
 nearby trials share histories. There are only two reused dates.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) July 1 is a loss whichever of its 21 blocks is left out, −4.59 to −0.98 ms, and July 5 stays one (−27.75 to −20.70 on 28). In 20 copies that lack as many trains drawn by lot July 1 is a loss throughout six times and a saving throughout five times, and in 20 more that keep the doubtful ones five and four times. So that date hangs on which trains count ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## What changes the answer?
 
 | Separate checks | July 1 n, context to updated ms | July 5 n, context to updated ms |

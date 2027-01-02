@@ -1,0 +1,18 @@
+dive cycles laid on 118 tags. Summed difference in the numbers of clicks: 0.6% of all in the middle, 5.7% at most
+   2002-09-11 Gulf of Mexico   block  1, 3 tags,   5.8 h, clicks that stand on two lists: a 3099 of 48448, b 2587 of 35509, c 4014 of 44602
+   2003-07-16 US Atlantic      block  2, 2 tags,   0.0 h, clicks that stand on two lists: a 0 of 5637, b 0 of 3710
+   2003-07-25 US Atlantic      block  3, 2 tags,   1.3 h, clicks that stand on two lists: a 5 of 15597, c 5 of 9287
+   2003-09-10 Mediterranean    block  4, 3 tags,   4.3 h, clicks that stand on two lists: a 24 of 35132, b 25 of 55756, c 19 of 30184
+   2010-08-10 Azores           block  5, 2 tags,   4.4 h, clicks that stand on two lists: a 322 of 18802, b 354 of 30004
+   2010-08-16 Azores           block  6, 2 tags,  13.4 h, clicks that stand on two lists: a 903 of 51366, b 851 of 39821
+   2014-04-16 Dominica         block  7, 2 tags,   2.9 h, clicks that stand on two lists: a 167 of 22859, b 165 of 27494
+   2014-04-24 Dominica         block  8, 2 tags,   5.4 h, clicks that stand on two lists: a 418 of 26031, b 407 of 30547
+   2014-04-29 Dominica         block  9, 2 tags,   3.7 h, clicks that stand on two lists: a 519 of 34648, b 519 of 23139
+   2015-03-02 Dominica         block 10, 2 tags,   3.7 h, clicks that stand on two lists: b 536 of 22812, c 536 of 24058
+   2015-03-19 Dominica         block  9, 4 tags,   3.6 h, clicks that stand on two lists: a 40 of 33511, b 11 of 12204, c 82 of 29918, d 57 of 98329
+   2015-03-31 Dominica         block  9, 2 tags,   7.7 h, clicks that stand on two lists: a 493 of 28071, b 493 of 25531
+   2015-04-01 Dominica         block  9, 2 tags,   5.5 h, clicks that stand on two lists: a 597 of 25788, b 597 of 24453
+   2015-04-10 Dominica         block  8, 2 tags,   1.5 h, clicks that stand on two lists: a 87 of 11118, b 81 of 28462
+   2018-05-20 Dominica         block 11, 2 tags,   6.4 h, clicks that stand on two lists: a 202 of 73166, b 202 of 64724
+   2021-08-03 Azores           block 12, 2 tags,   7.4 h, clicks that stand on two lists: a 29 of 55700, b 29 of 28300
+77.0 h in 11 blocks

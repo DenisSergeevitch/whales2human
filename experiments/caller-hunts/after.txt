@@ -1,0 +1,26 @@
+1. Does a hunt begin where a call ends?
+  11 of 64 out of silence, usual 8.29. Exact p 0.0989. For .05 or less it takes 12 hunts
+  3 of the 11 hunts follow where a hunt begins at every place to which the calls of the recording can be moved
+   0.0 in 100 more than usual,  64 calls: p is .05 or less in   3% of 1000 made-up studies, all conditions hold in   1%
+   5.4 in 100 more than usual,  64 calls: p is .05 or less in  54% of 1000 made-up studies, all conditions hold in  24%
+  10.0 in 100 more than usual,  64 calls: p is .05 or less in  88% of 1000 made-up studies, all conditions hold in  56%
+  15.6 in 100 more than usual,  64 calls: p is .05 or less in  99% of 1000 made-up studies, all conditions hold in  82%
+   5.4 in 100 more than usual, 128 calls (2 times these encounters): p is .05 or less in  77% of 250 made-up studies, all conditions hold in  53%
+   5.4 in 100 more than usual, 256 calls (4 times these encounters): p is .05 or less in  94% of 250 made-up studies, all conditions hold in  76%
+   5.4 in 100 more than usual, 384 calls (6 times these encounters): p is .05 or less in  99% of 250 made-up studies, all conditions hold in  90%
+2. Can it be foretold after any row?
+  15 of 100 out of silence, usual 10.97. Exact p 0.0501. For .05 or less it takes 16 hunts
+  3 of the 15 hunts follow where a hunt begins at every place to which the rows of the recording can be moved
+   0.0 in 100 more than usual, 100 rows: p is .05 or less in   3% of 1000 made-up studies, all conditions hold in   1%
+   5.4 in 100 more than usual, 100 rows: p is .05 or less in  66% of 1000 made-up studies, all conditions hold in  32%
+  10.0 in 100 more than usual, 100 rows: p is .05 or less in  96% of 1000 made-up studies, all conditions hold in  70%
+  15.6 in 100 more than usual, 100 rows: p is .05 or less in 100% of 1000 made-up studies, all conditions hold in  92%
+   5.4 in 100 more than usual, 200 rows (2 times these encounters): p is .05 or less in  92% of 250 made-up studies, all conditions hold in  59%
+   5.4 in 100 more than usual, 400 rows (4 times these encounters): p is .05 or less in 100% of 250 made-up studies, all conditions hold in  90%
+   5.4 in 100 more than usual, 600 rows (6 times these encounters): p is .05 or less in 100% of 250 made-up studies, all conditions hold in  96%
+
+Calls of the wearer, by the number of its codas:
+  one coda, 5 calls                                    1 of   5 = 20.0%  usual  0.1 = 2.9% |    0 of   3 =  0.0%  usual  0.1 = 3.3%
+  two or three, 15 calls                               3 of  14 = 21.4%  usual  0.2 = 1.3% |    1 of  12 =  8.3%  usual  0.2 = 1.8%
+  four or more, 95 calls                              15 of  87 = 17.2%  usual  2.2 = 2.5% |    0 of  72 =  0.0%  usual  0.9 = 1.3%
+18 of the 19 hunts begin within 9 s after the end of the call

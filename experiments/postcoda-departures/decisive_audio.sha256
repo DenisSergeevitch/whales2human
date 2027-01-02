@@ -1,0 +1,31 @@
+# SHA-256 checksums for all 18 original 200 kHz HARP audio files spanning the full 140-min Stage-B windows
+# ([-68, +72] min around anchor clock_mid) of the four decisive encounters in T-3886 (#3886):
+# both automated 6-12 min hits and all visual-vs-automated disagreements/borderline cases.
+# Base URL: https://storage.googleapis.com/noaa-passive-bioacoustic/<path>
+# All 18 files verified against byte sizes and GCS MD5 ETags in recordings.csv; zero audio redistributed.
+#
+# E10 (hawaii_k_28 2018-08-06, NOAA PIFSC PIPAN_200, CC0 1.0, doi:10.25921/69ge-bc95): automated 6-12 min hit (+8.33 min, score 12.77) and blind-eye card #4 (2 visual tracks)
+ca270e7937bc8ee8de9f75e106913302d0b40eeb63909219c9496bdf15944347  pifsc/audio/pipan_200/hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180806_084230.x.flac
+6a8cfb475b0858a2340666b7ed3a11d546a14942cac39e946e617db9f4e1fb05  pifsc/audio/pipan_200/hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180806_092000.x.flac
+afb69eb3e6baec8fc79cec1383050c1b631f34490dab5cd87bb0ca8df7da3877  pifsc/audio/pipan_200/hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180806_095730.x.flac
+50f8de0b6aea81822b5e2d8de997b010af62bf484ef8e226abb26b5cdfebbae7  pifsc/audio/pipan_200/hawaii_k/pipan_hawaii_k_28_200/audio/Hawaii_K_28_180806_103500.x.flac
+#
+# E23 (kauai_a_02 2010-07-17, NOAA PIFSC PIPAN_200, CC0 1.0, doi:10.25921/69ge-bc95): automated 6-12 min hit (+7.00 min, score 6.97) vs blind-eye card #15 (0 visual tracks)
+ba80860d8e4c328d28de506cb0bd3f530636de55f0ee8d64232bac8b67603607  pifsc/audio/pipan_200/kauai_a/pipan_kauai_a_02_200/audio/Kauai_A_02_100717_080345.x.flac
+a86c9db95d0e0ba96bdda031c88a67537a1c300920825b60fa5b09cad9a5927f  pifsc/audio/pipan_200/kauai_a/pipan_kauai_a_02_200/audio/Kauai_A_02_100717_084115.x.flac
+ab11bfd20a673b25809ed72c5e9bbfabc5323428b4a65ea95b0e13460a85e0da  pifsc/audio/pipan_200/kauai_a/pipan_kauai_a_02_200/audio/Kauai_A_02_100717_091845.x.flac
+a925f7811d009c7c8b38a60a40c931c59ffd8bb38cf255c4d7e171e74af10c1d  pifsc/audio/pipan_200/kauai_a/pipan_kauai_a_02_200/audio/Kauai_A_02_100717_095615.x.flac
+723c6402cbe64b14c1275459b1ff0fb1c736e656401dfd0bc50518046f626637  pifsc/audio/pipan_200/kauai_a/pipan_kauai_a_02_200/audio/Kauai_A_02_100717_103345.x.flac
+#
+# E29 (wat_bp_02 2018-06-01, NOAA NEFSC shelf-break HARP, doi:10.25921/t9dq-mv14): automated 0 in 6-12 min vs borderline blind-eye card #26 (scored 0 under strict 6-12 min boundary)
+fff6e2092e554d3ae87e2a4a08aa1039a62ea0087c2b93bf96403a78a039ea96  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180601_154117.x.flac
+18b497b2446ed14094b8f6a4aed7fee484ef895012b78dcf0b16e418c14bf05d  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180601_161847.x.flac
+5b8e76b2393a3f055b39f6f5cc94fb77f007f8e98154f1159bbb862ef15e20c8  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180601_165617.x.flac
+d171fb3b88ddac33d57740eacb86a18288e96efca1656c291a5cd5c79b5aceb3  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180601_173347.x.flac
+#
+# E30 (wat_bp_02 2018-06-04, NOAA NEFSC shelf-break HARP, doi:10.25921/t9dq-mv14): automated 0 in 6-12 min (+3.58/+5.25 min earlier) vs blind-eye card #11 (1 visual track in 6-12 min)
+b5b8c725ffc2b7aa5596871d337a918ba65c546cbb0e7892c626a4063bad85c8  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180604_134117.x.flac
+9963658af23f9c1225c2f8a1d10a77593d3894d95b299db4c56eb1bbc55ffd4d  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180604_141847.x.flac
+8d62219427f3ff5b25f4b194166b42201893cad66e67b3c3f66628da123f845a  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180604_145617.x.flac
+013848bbad50aea48eff6329a9819704198b2938458299c165c2c831179cee01  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180604_153347.x.flac
+3b3a8489659d32c4e5a32baf27aa25374c791c35c5bb9adb6df982326dbb8c05  nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/WAT_BP_02_180604_161117.x.flac

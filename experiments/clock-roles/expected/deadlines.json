@@ -1,0 +1,370 @@
+{
+  "delay": {
+    "assignments": 96,
+    "checked_distinct_trigger_minutes": 183,
+    "collision_assignments": 0,
+    "cuts": 97,
+    "max_prefix": 0.0011538088272988619,
+    "motion": {
+      "range": [
+        0.003083387477826608,
+        0.004499078098681582
+      ],
+      "reaching": 0,
+      "strictly_below_seconds": 65.0
+    },
+    "order": {
+      "range": [
+        0.003676375568517779,
+        0.00488369547223332
+      ],
+      "reaching": 0,
+      "strictly_below_seconds": 65.0
+    },
+    "total_seconds": 65,
+    "unconfirmed_at_cutoff": 1,
+    "waits": {
+      "10": {
+        "collisions": 0,
+        "motion": [
+          0.00449508754894127,
+          0.004495087566520175
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.0048797049224930085,
+          0.004879704940071914
+        ],
+        "pairs": 44,
+        "prefix_ceiling": 0.0010947035839424465
+      },
+      "15": {
+        "collisions": 0,
+        "motion": [
+          0.004349040552936476,
+          0.004349040570515382
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.00461987586136636,
+          0.004619875878945265
+        ],
+        "pairs": 44,
+        "prefix_ceiling": 0.0010947035839424465
+      },
+      "30": {
+        "collisions": 0,
+        "motion": [
+          0.003931531353575709,
+          0.003931531371154614
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.0042414943483819415,
+          0.004241494365960847
+        ],
+        "pairs": 44,
+        "prefix_ceiling": 0.0010740998642090364
+      },
+      "5": {
+        "collisions": 0,
+        "motion": [
+          0.004480437306432281,
+          0.004480437324011186
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.004873961484618458,
+          0.004873961502197363
+        ],
+        "pairs": 44,
+        "prefix_ceiling": 0.0010765947468082836
+      },
+      "60": {
+        "collisions": 0,
+        "motion": [
+          0.003341785895325609,
+          0.0033417859129045145
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.0038606379133040354,
+          0.0038606379308829403
+        ],
+        "pairs": 44,
+        "prefix_ceiling": 0.0007603682671061044
+      },
+      "70": {
+        "collisions": 0,
+        "motion": [
+          0.003147928767479025,
+          0.0031479287850579305
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.0037500196767878548,
+          0.0037500196943667597
+        ],
+        "pairs": 44,
+        "prefix_ceiling": 0.0007210104215552113
+      }
+    },
+    "with_tracks_at_or_above": 0
+  },
+  "field": {
+    "0_10000000": {
+      "all_gain": 0.00010681938190754398,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0010877105185913142,
+      "gain": 0.020566839454967893,
+      "n": 2503,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.004466507704754295,
+          0.0044665077223332
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.004854878717139433,
+          0.004854878734718338
+        ],
+        "pairs": 44
+      },
+      "receiver": 13,
+      "triggers": 88
+    },
+    "0_54000": {
+      "all_gain": 0.0,
+      "events": 0,
+      "fixed_alarm_oracle": 0.0,
+      "gain": null,
+      "n": 628,
+      "receiver": 0,
+      "triggers": 14
+    },
+    "54000_70200": {
+      "all_gain": -0.0002289482381546581,
+      "events": 0,
+      "fixed_alarm_oracle": 0.0001680572882131322,
+      "gain": -0.12363204860351537,
+      "n": 540,
+      "receiver": 1,
+      "triggers": 16
+    },
+    "70200_10000000": {
+      "all_gain": 0.0002928846153693618,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0019713771478643955,
+      "gain": 0.0325834134598415,
+      "n": 1335,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.005342967565543071,
+          0.005342967587265918
+        ],
+        "motion_example_if_above": true,
+        "order": [
+          0.005911508776029963,
+          0.005911508797752809
+        ],
+        "pairs": 29
+      },
+      "receiver": 12,
+      "triggers": 58
+    }
+  },
+  "minus_one": {
+    "0_10000000": {
+      "all_gain": 0.00010768477955272518,
+      "events": 9,
+      "fixed_alarm_oracle": 0.001089346176535967,
+      "gain": 0.020733461786190087,
+      "n": 2503,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.004476447960047943,
+          0.004476447977626848
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.004863099570115861,
+          0.004863099587694766
+        ],
+        "pairs": 44
+      },
+      "receiver": 13,
+      "triggers": 88
+    },
+    "0_54000": {
+      "all_gain": 0.0,
+      "events": 0,
+      "fixed_alarm_oracle": 0.0,
+      "gain": null,
+      "n": 628,
+      "receiver": 0,
+      "triggers": 14
+    },
+    "54000_70200": {
+      "all_gain": -0.00022849461152964136,
+      "events": 0,
+      "fixed_alarm_oracle": 0.00016750169342258286,
+      "gain": -0.12338709022600633,
+      "n": 540,
+      "receiver": 1,
+      "triggers": 16
+    },
+    "70200_10000000": {
+      "all_gain": 0.00029432366550297937,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0019746685883305845,
+      "gain": 0.03274350778720646,
+      "n": 1335,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.0053532465655430714,
+          0.005353246587265917
+        ],
+        "motion_example_if_above": true,
+        "order": [
+          0.0059199102127340825,
+          0.005919910234456929
+        ],
+        "pairs": 29
+      },
+      "receiver": 12,
+      "triggers": 58
+    }
+  },
+  "nominal": {
+    "0_10000000": {
+      "all_gain": 0.00010872117665123878,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0010947035839424465,
+      "gain": 0.020933008089080822,
+      "n": 2503,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.00449508754894127,
+          0.004495087566520175
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.0048797049224930085,
+          0.004879704940071914
+        ],
+        "pairs": 44
+      },
+      "receiver": 13,
+      "triggers": 88
+    },
+    "0_54000": {
+      "all_gain": 0.0,
+      "events": 0,
+      "fixed_alarm_oracle": 0.0,
+      "gain": null,
+      "n": 628,
+      "receiver": 0,
+      "triggers": 14
+    },
+    "54000_70200": {
+      "all_gain": -0.00023024033198380114,
+      "events": 0,
+      "fixed_alarm_oracle": 0.00016964764923671862,
+      "gain": -0.12432977927125262,
+      "n": 540,
+      "receiver": 1,
+      "triggers": 16
+    },
+    "70200_10000000": {
+      "all_gain": 0.0002969729471380549,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0019838451985169404,
+      "gain": 0.03303824036910861,
+      "n": 1335,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.005375226137078652,
+          0.005375226158801498
+        ],
+        "motion_example_if_above": true,
+        "order": [
+          0.005930173811985019,
+          0.005930173833707865
+        ],
+        "pairs": 29
+      },
+      "receiver": 12,
+      "triggers": 58
+    }
+  },
+  "plus_one": {
+    "0_10000000": {
+      "all_gain": 0.00010949543023200692,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0011000045207680735,
+      "gain": 0.02108208168236256,
+      "n": 2503,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.004375811218537755,
+          0.00437581123611666
+        ],
+        "motion_example_if_above": null,
+        "order": [
+          0.004884543125449461,
+          0.004884543143028366
+        ],
+        "pairs": 44
+      },
+      "receiver": 13,
+      "triggers": 88
+    },
+    "0_54000": {
+      "all_gain": 0.0,
+      "events": 0,
+      "fixed_alarm_oracle": 0.0,
+      "gain": null,
+      "n": 628,
+      "receiver": 0,
+      "triggers": 14
+    },
+    "54000_70200": {
+      "all_gain": -0.00023072167364594385,
+      "events": 0,
+      "fixed_alarm_oracle": 0.00017024308705909666,
+      "gain": -0.12458970376880968,
+      "n": 540,
+      "receiver": 1,
+      "triggers": 16
+    },
+    "70200_10000000": {
+      "all_gain": 0.0002986193001045116,
+      "events": 9,
+      "fixed_alarm_oracle": 0.0019935431074685965,
+      "gain": 0.03322139713662692,
+      "n": 1335,
+      "oracle": {
+        "collisions": 0,
+        "motion": [
+          0.005118459341573033,
+          0.00511845936329588
+        ],
+        "motion_example_if_above": true,
+        "order": [
+          0.005901619103370786,
+          0.005901619125093633
+        ],
+        "pairs": 29
+      },
+      "receiver": 12,
+      "triggers": 58
+    }
+  }
+}

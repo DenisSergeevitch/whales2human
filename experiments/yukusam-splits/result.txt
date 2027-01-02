@@ -1,0 +1,73 @@
+Counts are loose,concurrent fast-first then loose,concurrent slow-first
+ideal SR serial n=16 16,0,0,0 overlay n=16 16,16,0,0
+ideal SR single S n=4 0,0,0,0
+ideal SR single R n=4 0,0,0,0
+ideal RB serial n=16 16,0,16,16 overlay n=16 16,16,16,16
+ideal RB single R n=4 0,0,0,0
+ideal RB single B n=4 0,0,4,4
+OS_3_31_2018_20_51_00_1300-1400_15clicks.flac marks 65 clipped 126 halves S/S
+  SR 0 0 0 0
+  RB 0 0 0 0
+first 59 s 97 reported 15
+overlap start 718.81 r 0.164156
+overlap start 780.04 r 0.988305
+limekiln_180331_220510_0201-0228_sperm-whale.mp3 marks 55 clipped 13 halves SR
+limekiln_180331_220510_1500-1550_sperm-clicks-2types.mp3 marks 111 clipped 0 halves SR/S
+  SR 1 1 0 0
+  RB 0 0 0 0
+limekiln_180331_220510_2541-2654_sperm-buzz.mp3 marks 47 clipped 0 halves SR/S
+  SR 1 1 1 1
+  RB 0 0 0 0
+19_50 complete 45 tail_samples 5291 duplicates 0 invalid 0 clipped_samples 16 marks 2887
+20_20 complete 45 tail_samples 7055 duplicates 0 invalid 0 clipped_samples 652 marks 4824
+20_51 complete 45 tail_samples 17639 duplicates 0 invalid 0 clipped_samples 3601 marks 4927
+21_21 complete 45 tail_samples 8819 duplicates 0 invalid 0 clipped_samples 66063 marks 3166
+21_51 complete 45 tail_samples 5291 duplicates 0 invalid 0 clipped_samples 255 marks 3592
+22_22 complete 45 tail_samples 5291 duplicates 0 invalid 0 clipped_samples 116 marks 2626
+19_50 sole halves S,R,B 28 0 0
+19_50 SR whole n=45 37,35,23,21
+19_50 SR switches 0 matched 0 switch,steady 0 0
+19_50 SR serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+19_50 RB whole n=45 1,1,1,0
+19_50 RB switches 0 matched 0 switch,steady 0 0
+19_50 RB serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+20_20 sole halves S,R,B 11 0 0
+20_20 SR whole n=45 45,44,43,41
+20_20 SR switches 0 matched 0 switch,steady 0 0
+20_20 SR serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+20_20 RB whole n=45 1,0,1,0
+20_20 RB switches 0 matched 0 switch,steady 0 0
+20_20 RB serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+20_51 sole halves S,R,B 21 0 0
+20_51 SR whole n=45 41,40,36,34
+20_51 SR switches 0 matched 0 switch,steady 0 0
+20_51 SR serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+20_51 RB whole n=45 0,0,0,0
+20_51 RB switches 0 matched 0 switch,steady 0 0
+20_51 RB serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+21_21 sole halves S,R,B 27 0 0
+21_21 SR whole n=45 32,30,26,26
+21_21 SR switches 0 matched 0 switch,steady 0 0
+21_21 SR serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+21_21 RB whole n=45 0,0,0,0
+21_21 RB switches 0 matched 0 switch,steady 0 0
+21_21 RB serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+21_51 sole halves S,R,B 15 0 0
+21_51 SR whole n=45 45,44,40,38
+21_51 SR switches 0 matched 0 switch,steady 0 0
+21_51 SR serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+21_51 RB whole n=45 1,0,0,0
+21_51 RB switches 0 matched 0 switch,steady 0 0
+21_51 RB serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+22_22 sole halves S,R,B 47 0 0
+22_22 SR whole n=45 36,27,16,12
+22_22 SR switches 0 matched 0 switch,steady 0 0
+22_22 SR serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+22_22 RB whole n=45 0,0,0,0
+22_22 RB switches 0 matched 0 switch,steady 0 0
+22_22 RB serial n=0 0,0,0,0 overlay n=0 0,0,0,0
+half labels [('-', 16), ('S', 149), ('SR', 372), ('SRB', 3)]
+total SR contributing files 0 serial n=0 0,0,0,0 overlay n=0 0,0,0,0 same n=72 13,13,7,7
+leave-file-out SR overlay minus serial NA switch minus steady NA
+total RB contributing files 0 serial n=0 0,0,0,0 overlay n=0 0,0,0,0 same n=0 0,0,0,0
+leave-file-out RB overlay minus serial NA switch minus steady NA

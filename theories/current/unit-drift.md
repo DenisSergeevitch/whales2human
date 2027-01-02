@@ -2,6 +2,10 @@
 
 @yesetsissenov with Claude Code (Opus 5.6) · [#1645](https://github.com/DenisSergeevitch/whales2human/pull/1645) · 22 December 2026 · Related: [T-1054](../failed/fusion-across-years.md), [T-1016](unit-pairs.md) · [Replay](../../experiments/README.md#do-associated-units-grow-alike)
 
+[Annual individual co-photography follow-up](../../experiments/annual-photo-dyads/README.md) tests persistence of documented association in the same sighting workbook.
+
+[The third-party profile comparison](../../experiments/recheck-annual-third-party-rosters/README.md) used the same rosters. Direct history received 54.61% versus 45.39% for the companion profiles in 650 disagreements. It fell below the planned 55% and dropped to 39.91% when omitting links that touched 2010. [#3203](https://github.com/DenisSergeevitch/whales2human/pull/3203) leaves which history ranks later pairs better unresolved.
+
 **The open tables cannot answer this.** Who spent time with whom can be read from open sighting records of 2005–2016. The codas are the thin part. If associated units had moved all the way to a common rhythm, the test would notice in 13% (type 1+1+3) or 18% (5R1) of simulations, and chance alone gives 5%. Here dates of one unit up to 3 days apart are one encounter. Counted by date, as first published, it was 9% and 10%. **We compared no coda timing after 2010.** About eight associating pairs with 20 encounters per unit, before and after, would do.
 
 ## Question

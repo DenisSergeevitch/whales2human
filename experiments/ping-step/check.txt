@@ -1,0 +1,27 @@
+made-up starts, as many per whale and kind of session as in truth
+  share 0.00 set off within 2 s; tag clock and way of sound off by 1 s     in step   3.2%  not as with codas  61.6%  avoided   1.0%  undecided  34.2%  middle share +0.000
+  share 0.05 set off within 2 s; tag clock and way of sound off by 1 s     in step  23.2%  not as with codas  15.4%  avoided   0.0%  undecided  61.4%  middle share +0.056
+  share 0.11 set off within 2 s; tag clock and way of sound off by 1 s     in step  75.4%  not as with codas   0.4%  avoided   0.0%  undecided  24.2%  middle share +0.132
+  share 0.15 set off within 2 s; tag clock and way of sound off by 1 s     in step  92.2%  not as with codas   0.0%  avoided   0.0%  undecided   7.8%  middle share +0.184
+  share 0.20 set off within 2 s; tag clock and way of sound off by 1 s     in step  97.6%  not as with codas   0.0%  avoided   0.0%  undecided   2.4%  middle share +0.240
+  share 0.30 set off within 2 s; tag clock and way of sound off by 1 s     in step  98.2%  not as with codas   0.0%  avoided   0.0%  undecided   1.8%  middle share +0.364
+  share 0.11; both off by 0.3 s                                            in step  89.0%  not as with codas   0.2%  avoided   0.0%  undecided  10.8%  middle share +0.154
+  share 0.11; clock off by 2 s, way by 1 s                                 in step  48.0%  not as with codas   3.0%  avoided   0.0%  undecided  49.0%  middle share +0.100
+  share 0.11 set off within 5 s; both off by 1 s                           in step  71.8%  not as with codas   1.2%  avoided   0.0%  undecided  27.0%  middle share +0.120
+  share 0.11, but only by the 1 s pings; both off by 1 s                   in step  45.0%  not as with codas   4.8%  avoided   0.0%  undecided  50.2%  middle share +0.088
+  share 0.20; both off by 0.3 s                                            in step  98.2%  not as with codas   0.0%  avoided   0.0%  undecided   1.8%  middle share +0.284
+  share 0.20; clock off by 2 s, way by 1 s                                 in step  78.0%  not as with codas   0.4%  avoided   0.0%  undecided  21.6%  middle share +0.188
+  share 0.20 set off within 5 s; both off by 1 s                           in step  95.0%  not as with codas   0.0%  avoided   0.0%  undecided   5.0%  middle share +0.224
+  share 0.20, but only by the 1 s pings; both off by 1 s                   in step  85.6%  not as with codas   0.0%  avoided   0.0%  undecided  14.4%  middle share +0.160
+  every second whale answers with a share of 0.22                          in step  69.4%  not as with codas   0.4%  avoided   0.0%  undecided  30.2%  middle share +0.148
+real starts from before the first session (no ping), ship clock put on at a random moment
+  as they are (own rhythm kept)                                            in step   2.6%  not as with codas  53.4%  avoided   1.6%  undecided  42.4%  middle share -0.003
+  FAULT: starts under a ping are written down at its end                   in step   2.2%  not as with codas  53.0%  avoided   2.2%  undecided  42.6%  middle share -0.001
+  FAULT: false silences of 1 to 2.5 s behind 5% of pings, IF they counted  in step  98.0%  not as with codas   0.0%  avoided   0.0%  undecided   2.0%  middle share +0.400
+  FAULT: 30% of marks on the edges of 20 s screens                         in step   0.0%  not as with codas  15.8%  avoided  14.2%  undecided  70.0%  middle share -0.110
+are marks bound to a 20 s clock where no ping sounded? (starts before the first session)
+  ship clock                                 n 1277 whales 11 | in window  388 expected  383.1 | p 0.830 | share +0.008 (-0.080 to +0.096), one-sided limit +0.079
+  tag clock, moved by 0 s                    n 1277 whales 11 | in window  346 expected  383.1 | p 0.064 | share -0.058 (-0.115 to -0.001), one-sided limit -0.012
+  tag clock, moved by 5 s                    n 1277 whales 11 | in window  379 expected  383.1 | p 0.905 | share -0.006 (-0.072 to +0.059), one-sided limit +0.047
+  tag clock, moved by 10 s                   n 1277 whales 11 | in window  380 expected  383.1 | p 0.920 | share -0.005 (-0.062 to +0.052), one-sided limit +0.042
+  tag clock, moved by 15 s                   n 1277 whales 11 | in window  416 expected  383.1 | p 0.128 | share +0.052 (-0.006 to +0.109), one-sided limit +0.098

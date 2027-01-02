@@ -1,0 +1,37 @@
+first list: 566 unlike neighbors, 58.7% right, chance up to 55.0%, p 0.0040
+second list: 548 unlike neighbors, 56.7% right, chance up to 54.2%, p 0.0047
+only the count of clicks: 515 unlike neighbors, 57.2% right, chance up to 55.7%, p 0.0175
+no call without a listed name: 516 unlike neighbors, 59.5% right, chance up to 55.3%, p 0.0022
+no NOISE types: 566 unlike neighbors, 58.7% right, chance up to 55.0%, p 0.0040
+without the first 1 calls of each voice: 450 unlike neighbors, 55.2% right, chance up to 55.3%, p 0.0545
+without the first 2 calls of each voice: 373 unlike neighbors, 54.9% right, chance up to 55.4%, p 0.0702
+without the first 4 calls of each voice: 270 unlike neighbors, 58.0% right, chance up to 56.1%, p 0.0152
+without the last 2 calls of each voice: 411 unlike neighbors, 57.1% right, chance up to 55.7%, p 0.0247
+without sw061: 290 unlike neighbors, 56.9% right, chance up to 56.2%, p 0.0330
+without sw078: 496 unlike neighbors, 57.3% right, chance up to 55.3%, p 0.0160
+without sw085: 507 unlike neighbors, 56.8% right, chance up to 55.0%, p 0.0110
+without sw090: 514 unlike neighbors, 59.3% right, chance up to 54.9%, p 0.0010
+without sw091: 540 unlike neighbors, 57.4% right, chance up to 54.9%, p 0.0090
+without sw097: 557 unlike neighbors, 58.1% right, chance up to 55.4%, p 0.0060
+without sw100: 539 unlike neighbors, 60.2% right, chance up to 55.2%, p 0.0030
+without sw106: 505 unlike neighbors, 59.5% right, chance up to 55.3%, p 0.0020
+without sw114: 562 unlike neighbors, 58.6% right, chance up to 55.0%, p 0.0040
+without sw115: 555 unlike neighbors, 59.1% right, chance up to 55.0%, p 0.0020
+without sw119: 556 unlike neighbors, 58.7% right, chance up to 55.0%, p 0.0010
+without sw133: 537 unlike neighbors, 57.1% right, chance up to 55.0%, p 0.0060
+without sw134: 556 unlike neighbors, 58.9% right, chance up to 54.8%, p 0.0060
+pairs with 10 or more neighbors on two dates or more: first then second, the other way, dates that lean each way
+  1+1+3 > 6i: 31 against 30, dates 3 to 5, without 2 March 9 against 13
+  1+1+3 > 4R2: 29 against 31, dates 2 to 2, without 2 March 8 against 11
+  1+1+3 > 10i: 23 against 27, dates 2 to 3, without 2 March 14 against 15
+  5R1 > 6i: 19 against 25, dates 1 to 4, without 2 March 12 against 14
+  1+1+3 > 5LLss?: 22 against 14, dates 3 to 1, without 2 March 10 against 8
+  1+1+3 > 5R2: 11 against 21, dates 0 to 5, without 2 March 9 against 16
+  1+1+3 > 6R: 14 against 12, dates 3 to 1, without 2 March 6 against 4
+  1+1+3 > 5R1: 7 against 13, dates 1 to 5, without 2 March 5 against 8
+  8R > 9i: 9 against 7, dates 4 to 2, without 2 March 8 against 6
+  1+1+3 > 7D2: 11 against 5, dates 4 to 0, without 2 March 6 against 2
+  10i > 9i: 6 against 5, dates 2 to 2, without 2 March 4 against 5
+  5R1 > 8R: 2 against 8, dates 0 to 5, without 2 March 2 against 7
+  1+1+3 > 8R: 8 against 2, dates 3 to 1, without 2 March 4 against 2
+  1+1+3 > 4R1: 6 against 4, dates 1 to 0, without 2 March 1 against 1

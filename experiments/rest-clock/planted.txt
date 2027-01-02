@@ -1,0 +1,6 @@
+begins at any minute alike: all moments -0.8%, range above 0 in 0%, above 10% in 0%, below 10% in 100% | from 20 min -0.1%, range above 0 in 2%, above 10% in 0%, below 10% in 100% of 48 worlds
+lengths beyond 8 min spread by a factor of 4.48: all moments +8.7%, range above 0 in 98%, above 10% in 0%, below 10% in 23% | from 20 min +5.7%, range above 0 in 62%, above 10% in 0%, below 10% in 48% of 48 worlds
+lengths beyond 8 min spread by a factor of 2.72: all moments +1.0%, range above 0 in 25%, above 10% in 0%, below 10% in 100% | from 20 min +2.7%, range above 0 in 23%, above 10% in 0%, below 10% in 85% of 48 worlds
+lengths beyond 8 min spread by a factor of 2.01: all moments +2.0%, range above 0 in 52%, above 10% in 0%, below 10% in 100% | from 20 min +0.4%, range above 0 in 4%, above 10% in 0%, below 10% in 100% of 48 worlds
+lengths beyond 8 min spread by a factor of 1.65: all moments +11.7%, range above 0 in 100%, above 10% in 21%, below 10% in 0% | from 20 min -0.9%, range above 0 in 0%, above 10% in 0%, below 10% in 100% of 48 worlds
+lengths beyond 8 min spread by a factor of 1.35: all moments +36.0%, range above 0 in 100%, above 10% in 100%, below 10% in 0% | from 20 min -1.0%, range above 0 in 0%, above 10% in 0%, below 10% in 100% of 48 worlds

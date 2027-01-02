@@ -1,0 +1,5 @@
+# Does a second uniqueness check help when only two tracks compete?
+
+Exploratory sensitivity on the [dual panel](dual-plan.md), reusing the known 825 queries and original row scores. Split by original roster size (two vs at least three) before any removals. Reconstruct the expanded 2.5 ms compatibility matrix from [score.panels](score.py). Compare row degree one to row and chosen column degree one, without further matching. Report coverage, correct, wrong, lost correct and removed wrong on full lists. Remove the designated column and average false assignments uniformly over removing one other row, weighting each query equally. Also show retaining every row.
+
+With two tracks, deleting the other row leaves only the query, so the extra check cannot prevent any uniform-challenge errors. Verify this identity. For larger sets compare expected substitutions avoided with lost correct counts as separate challenges, by date, pooled and equal date on represented dates. Check the parent 50% correct and 5% absent limits. No inference about actual missingness or identity.

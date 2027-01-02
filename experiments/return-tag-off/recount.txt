@@ -1,0 +1,15 @@
+original history 00, 01, 10, 11 12/17 3/7 7/24 2/15
+103 cases 5 dates, H A B 0.1968641 0.1803956 0.1800365 A wins 14 ties 61
+82 cases 8 dates, H A B 0.1188373 0.1467416 0.1086601 A wins 7 ties 49
+33 cases 6 dates, H A B 0.1097257 0.1615315 0.0779198 A wins 7 ties 0
+B-A -281437/3366000 whole-date swaps at least as large 64 of 64
+tag-off history 00, 01, 10, 11 12/17 3/7 21/71 2/13
+100 cases 5 dates, H A B 0.2048028 0.1850972 0.1841689 A wins 14 ties 59
+82 cases 8 dates, H A B 0.1208537 0.1492991 0.1105430 A wins 7 ties 49
+33 cases 6 dates, H A B 0.1120835 0.1649688 0.0791981 A wins 7 ties 0
+B-A -370103/4315025 whole-date swaps at least as large 64 of 64
+omit date history 00, 01, 10, 11 12/17 3/7 5/17 2/11
+95 cases 4 dates, H A B 0.2208426 0.1907853 0.1964699 A wins 14 ties 56
+82 cases 8 dates, H A B 0.1216128 0.1504582 0.1114772 A wins 7 ties 49
+33 cases 6 dates, H A B 0.1136434 0.1674224 0.0798644 A wins 7 ties 0
+B-A -1228/14025 whole-date swaps at least as large 64 of 64

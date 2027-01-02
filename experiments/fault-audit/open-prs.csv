@@ -54,11 +54,12 @@ pr,commit,program,arguments,source,result,note
 1537,a6fdce286feab9d1cd6e6169537c25d43afdb3ae,experiments/marked-cadence/check.py,$D,page,same,
 1545,71fa4f0dc64c1936e68eb319c9a7e6b825fa28b1,experiments/adeon_coupling_control.py,,,no S06 depth read,none of its programs opens an S06 file
 1562,0e4aa1653085ec44dde31509be06aeb928b79f4c,experiments/activity_clock.py,$D/clall.txt $D --rows,page,same,
+1576,dfdd5f5983b77daa137f9841ae13fade7b5d279c,experiments/w02-steward/self_test.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06 --work $O,page,differs,each program that it starts was run through mended.py too
 1584,130b8b249aeabef08dea289634dbe49129885326,experiments/id_many_roll.py,,,no S06 depth read,none of its programs opens an S06 file
-1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/deaf_minute.py,$D/S06 $D/retag.csv --plan,ours,differs,
-1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/deaf_minute.py,$D/S06 $D/retag.csv,ours,differs,
-1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/checks.py,$D/S06 $D/retag.csv,ours,differs,
-1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/recount.py,$D/S06 $D/retag.csv,ours,differs,
+1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/deaf_minute.py,$D/S06 $D/retag.csv --plan,page,differs,
+1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/deaf_minute.py,$D/S06 $D/retag.csv,page,differs,
+1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/checks.py,$D/S06 $D/retag.csv,page,differs,
+1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/recount.py,$D/S06 $D/retag.csv,page,differs,
 1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/after_review.py,$D/S06 $D/retag.csv,ours,differs,
 1606,a4c3353ff390f1860129d29a90b5bdad52d3c105,experiments/deaf-minute/quiet_edges.py,$D/S06 $D/retag.csv,ours,differs,
 1623,9dbba2d3e3c07b7512a8eca5680ad59bbcee59fe,experiments/sonar-wait/after_review.py,$D,ours,same,
@@ -76,11 +77,17 @@ pr,commit,program,arguments,source,result,note
 1640,b40894e14b5a0f1cef35dde628d5de1dbc0a3cc1,experiments/rest_warning.py,$D --rows,ours,differs,
 1679,e5bd13786f2ec9b1c269099017836cafea2b9ec9,experiments/id_driftrank.py,,,no S06 depth read,none of its programs opens an S06 file
 1714,10da21588ced8a75e1af11ce737dea263d6b228a,experiments/turn-continuity/check.py,$D $O/turn-continuity.csv,page,same,
-1724,c35d47d64e4bcc46df70a8f99e2f61946edf674c,experiments/tilt_warning.py,$D --scores --sensitivity,ours,differs,"refuses links, so on copies of the files"
+1724,c35d47d64e4bcc46df70a8f99e2f61946edf674c,experiments/tilt_warning.py,$D --scores --sensitivity,page,differs,"refuses links, so on copies of the files"
 1724,c35d47d64e4bcc46df70a8f99e2f61946edf674c,experiments/tilt_crossing.py,$D,ours,differs,"refuses links, so on copies of the files"
 1800,898844814b5db8d32d1fcacc6628094f45cee258,experiments/stroke_replay.py,$D --cases $O/replay.csv,page,differs,
 1800,898844814b5db8d32d1fcacc6628094f45cee258,experiments/stroke_replay_check.py,$D $O/replay.csv,page,same,
 1800,898844814b5db8d32d1fcacc6628094f45cee258,experiments/stroke_replay_review.py,$D,page,same,
+1816,514c8e6ad1e19ebe778febd87eb4511f0358f6b7,experiments/listener-plan/movement.py,s06 $O/v2.zip $O/move,page,input missing,needs the archive of S06
+1816,514c8e6ad1e19ebe778febd87eb4511f0358f6b7,experiments/listener-plan/movement.py,movebank $O/accessory.csv.zip $O/move,page,input missing,needs its own source
+1816,514c8e6ad1e19ebe778febd87eb4511f0358f6b7,experiments/listener-plan/power.py,test $D/s19a.csv $O/move $O/models,page,input missing,needs the files that movement.py makes
+1816,514c8e6ad1e19ebe778febd87eb4511f0358f6b7,experiments/listener-plan/power.py,past $D/s19a.csv $O/move $O/models,page,input missing,needs the files that movement.py makes
+1816,514c8e6ad1e19ebe778febd87eb4511f0358f6b7,experiments/listener-plan/power.py,table experiments/listener-plan/power.csv,page,no S06 depth read,
+1816,514c8e6ad1e19ebe778febd87eb4511f0358f6b7,experiments/listener-plan/power.py,trials $D/s19a.csv $O/move $O/models 1 in 5 1 3 199,page,input missing,needs the files that movement.py makes
 1857,e58f251788759d6118959f4e68bd093876fbbdf1,experiments/adeon_trains_quality.py,,,no S06 depth read,none of its programs opens an S06 file
 1869,58f0d34732bdaaed5c3c999e732a24b5f77ea1a0,experiments/orca-right/sperm_turns.py,$D/S06_24 $D/S06_3,ours,differs,"S06_3 holds sw15_061a, sw15_061c and sw16_115a, S06_24 the other 24"
 1869,58f0d34732bdaaed5c3c999e732a24b5f77ea1a0,experiments/orca-right/sperm.py,$D/S06_24 $D/S06_3,ours,same,"S06_3 holds sw15_061a, sw15_061c and sw16_115a, S06_24 the other 24"
@@ -139,8 +146,8 @@ pr,commit,program,arguments,source,result,note
 1963,71de0b687525b14bb8d09ea88602e3f398777427,experiments/depth-gauge/check.py,$D/S19A.csv $D/S06_24 $D/S06_3,ours,same,"S06_3 holds sw15_061a, sw15_061c and sw16_115a, S06_24 the other 24"
 1973,9665bab9e6d62826578bb7e5f82f228ac2f06618,experiments/w02_conditional_return.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,page,same,
 1973,9665bab9e6d62826578bb7e5f82f228ac2f06618,experiments/w02_conditional_return_check.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,page,same,
-1974,e4d60190e6069c0a5a45c41556fedf38275ffe41,experiments/way_down_prefix.py,$D/S19A/retag.csv $D/S06,ours,same,S06 holds only the 22 files that the program lists
-1974,e4d60190e6069c0a5a45c41556fedf38275ffe41,experiments/way_down_prefix_check.py,$D/S19A/retag.csv $D/S06,ours,same,S06 holds only the 22 files that the program lists
+1974,e4d60190e6069c0a5a45c41556fedf38275ffe41,experiments/way_down_prefix.py,$D/S19A/retag.csv $D/S06,page,same,S06 holds only the 22 files that the program lists
+1974,e4d60190e6069c0a5a45c41556fedf38275ffe41,experiments/way_down_prefix_check.py,$D/S19A/retag.csv $D/S06,page,same,S06 holds only the 22 files that the program lists
 1985,fd88c7b67c4b6f02cf56d55ca5a88d5f934717d3,experiments/long-hello/look.py,$D/S19A.csv $D/S06_24 $D/S06_3,ours,same,"S06_3 holds sw15_061a, sw15_061c and sw16_115a, S06_24 the other 24"
 1985,fd88c7b67c4b6f02cf56d55ca5a88d5f934717d3,experiments/long-hello/on_record.py,$D/S19A.csv $D/S06_24 $D/S06_3,ours,same,"S06_3 holds sw15_061a, sw15_061c and sw16_115a, S06_24 the other 24"
 1985,fd88c7b67c4b6f02cf56d55ca5a88d5f934717d3,experiments/long-hello/join.py,$D/S19A.csv $D/S06_24 $D/S06_3 --real,ours,same,"S06_3 holds sw15_061a, sw15_061c and sw16_115a, S06_24 the other 24"
@@ -185,10 +192,10 @@ pr,commit,program,arguments,source,result,note
 2034,97e3a92c93cfdc94707b6a8d17f5c3b86e6ba797,experiments/vertical-persistence/landmarks.py,$D .,ours,differs,
 2034,97e3a92c93cfdc94707b6a8d17f5c3b86e6ba797,experiments/vertical-persistence/reverse.py,$D .,ours,differs,
 2034,97e3a92c93cfdc94707b6a8d17f5c3b86e6ba797,experiments/vertical-persistence/review.py,$D .,ours,differs,
-2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure.py,$D,ours,differs,
-2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure_check.py,$D,ours,differs,
-2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure_sensitivity.py,$D,ours,differs,
-2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure_sensitivity.py,$D --check,ours,differs,
+2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure.py,$D,page,differs,
+2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure_check.py,$D,page,differs,
+2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure_sensitivity.py,$D,page,differs,
+2042,733b924b2d2ce3ed56a65a910bb4cdb1956ff1fb,experiments/angular_jump_pressure_sensitivity.py,$D --check,page,differs,
 2043,b7e3de50326d1039e5edc29885eef260d0eb1179,experiments/paired_coincidence.py,$D,page,same,
 2044,ddc0acd89976582279c3c25d5d2c3d732bc00d77,experiments/pause-coverage/next.py,. $D $D/clall.txt,page,same,
 2044,ddc0acd89976582279c3c25d5d2c3d732bc00d77,experiments/pause-coverage/run.py,. $D $D/clall.txt,ours,differs,
@@ -204,15 +211,15 @@ pr,commit,program,arguments,source,result,note
 2052,97d7a41b72f6f7eb39c130d4047fd2843cc99ac5,experiments/paired_path.py,$D,page,same,
 2054,129b144e0f5d0f3649f975d1e3ffd58e1b00c0aa,experiments/fast-call-deeper/develop.py,$D/S19A.csv $D/S06,ours,same,
 2062,cd120554dc7a8d68c8195aa198056ccb31a697ba,experiments/pair_depth_boundary.py,W/D,ours,same,writes into the input folder
-2062,cd120554dc7a8d68c8195aa198056ccb31a697ba,experiments/pair_depth_boundary_check.py,W/D,ours,same,writes into the input folder
+2062,cd120554dc7a8d68c8195aa198056ccb31a697ba,experiments/pair_depth_boundary_check.py,W/D,page,same,writes into the input folder
 2065,a533cc43d11e1b7e47f84f68b86c81e90ab53bdd,experiments/two_kinds_follow_all.py,$D,page,differs,
 2066,ed04eb3a399f685e81fabdd0e54bc2833ec48e88,experiments/buzz-after-buzz/more_dates.py,,,no S06 depth read,none of its programs opens an S06 file
 2067,ff12fcd4485c85eba8de734aec5cc1ec78803518,experiments/paired_plane.py,$D,page,same,
 2072,309d60b22c2a269baf7db9fccc282a0e3252f017,experiments/paired_bank.py,$D,page,same,
-2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_depth_carryover.py,$D/S06 --details,ours,differs,S06 holds only the 22 files that the program lists
-2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_depth_carryover_check.py,$D/S06 --details,ours,differs,S06 holds only the 22 files that the program lists
-2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_carryover_audit.py,$D/S06,ours,differs,S06 holds only the 22 files that the program lists
-2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_carryover_audit.py,$D/S06 --check,ours,differs,S06 holds only the 22 files that the program lists
+2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_depth_carryover.py,$D/S06 --details,page,differs,S06 holds only the 22 files that the program lists
+2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_depth_carryover_check.py,$D/S06 --details,page,differs,S06 holds only the 22 files that the program lists
+2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_carryover_audit.py,$D/S06,page,differs,S06 holds only the 22 files that the program lists
+2074,cf93ed0b83f61f6c2c41747ff09e97c650e6823d,experiments/s06_carryover_audit.py,$D/S06 --check,page,differs,S06 holds only the 22 files that the program lists
 2079,9052970ed06055e2e7a52b07ba2490970c2e1980,experiments/paired_smooth.py,$D,page,same,
 2088,3ab4d25b57f9ba01f1a53b1fdc560d7bfd00922c,experiments/axis_memory.py,$D,page,same,
 2091,613b59c13908b3743143c6c5e5cd0e5267c5314f,experiments/paired_reversal.py,$D,page,same,
@@ -239,15 +246,15 @@ pr,commit,program,arguments,source,result,note
 2265,a79fe4bf68f604bfdb652272dc9ebf76d89c17e8,experiments/memory-or-dive/check.py,$D/S19A.csv $D/S06,ours,same,
 2274,21cc88cdb1296899d9336a14f305b765b9fac432,experiments/heading-dwell/score.py,--inputs $D --rows $O/cases.csv,ours,same,run in this order
 2274,21cc88cdb1296899d9336a14f305b765b9fac432,experiments/heading-dwell/check.py,--inputs $D --rows $O/cases.csv,ours,same,run in this order
-2282,718ccd8d9cefdffef4870dbe03fec57ac635b979,experiments/scan-step/adjacent_step.py,$D/clall.txt $D/S06,ours,same,S06 holds only the 22 files that the program lists
-2282,718ccd8d9cefdffef4870dbe03fec57ac635b979,experiments/scan-step/adjacent_step_check.py,$D/clall.txt $D/S06,ours,same,S06 holds only the 22 files that the program lists
+2282,718ccd8d9cefdffef4870dbe03fec57ac635b979,experiments/scan-step/adjacent_step.py,$D/clall.txt $D/S06,page,same,S06 holds only the 22 files that the program lists
+2282,718ccd8d9cefdffef4870dbe03fec57ac635b979,experiments/scan-step/adjacent_step_check.py,$D/clall.txt $D/S06,page,same,S06 holds only the 22 files that the program lists
 2282,718ccd8d9cefdffef4870dbe03fec57ac635b979,experiments/scan-step/posthoc_diagnostics.py,$D/clall.txt $D/S06 --expanded $D/S06_X3,ours,same,"S06 holds only the 22 files that the program lists. S06_X3 holds sw15_061a, sw15_061c and sw15_090c"
 2282,718ccd8d9cefdffef4870dbe03fec57ac635b979,experiments/scan-step/posthoc_diagnostics.py,$D/clall.txt $D/S06,ours,same,S06 holds only the 22 files that the program lists
-2304,4f5ec688d858ecb9a8fdb53af197edff98f2c3aa,experiments/listing-disjoint/score.py,$D/retag.csv $D/S06,ours,same,
+2304,4f5ec688d858ecb9a8fdb53af197edff98f2c3aa,experiments/listing-disjoint/score.py,$D/retag.csv $D/S06,page,same,
 2305,420e076713047165be68b54f948a286bdfc6c6a4,experiments/reply-selection/score.py,$D/retag.csv $D/S06,ours,same,
-2305,420e076713047165be68b54f948a286bdfc6c6a4,experiments/reply-selection/check.py,$D/retag.csv $D/S06,ours,same,
-2306,c46be1eb1ff20487cb8021ac6e8f98c648ce818f,experiments/surface_recovery_clock.py,$D/S06,ours,same,
-2306,c46be1eb1ff20487cb8021ac6e8f98c648ce818f,experiments/surface_recovery_clock_check.py,$D/S06,ours,same,
+2305,420e076713047165be68b54f948a286bdfc6c6a4,experiments/reply-selection/check.py,$D/retag.csv $D/S06,page,same,
+2306,c46be1eb1ff20487cb8021ac6e8f98c648ce818f,experiments/surface_recovery_clock.py,$D/S06,page,same,
+2306,c46be1eb1ff20487cb8021ac6e8f98c648ce818f,experiments/surface_recovery_clock_check.py,$D/S06,page,same,
 2348,a643e60c19cd7002f3568ccbec8085e1892195db,experiments/remote-rhythm-vertical/score.py,$D/retag.csv $D/S06,ours,differs,
 2348,a643e60c19cd7002f3568ccbec8085e1892195db,experiments/remote-rhythm-vertical/check.py,$D/retag.csv $D/S06,ours,differs,
 2350,d5fe6ed11e1fee162b483c43a60340f784917b07,experiments/precall-roll-frame/check.py,--sensors $D/S06 --retag $D/S19A/retag.csv,page,same,
@@ -255,22 +262,95 @@ pr,commit,program,arguments,source,result,note
 2368,e197b0e67f6804884c4a94b2b16189eb72c94a2e,experiments/acoustic-compass/social.py,$D,ours,same,with an empty pygeomag.py in place of the package
 2368,e197b0e67f6804884c4a94b2b16189eb72c94a2e,experiments/acoustic-compass/check_social.py,$D/retagged.csv $D/retag_context.csv $D,ours,same,with an empty pygeomag.py in place of the package
 2368,e197b0e67f6804884c4a94b2b16189eb72c94a2e,experiments/acoustic-compass/diagnostics.py,$D,ours,error after reading depth,needs Supplement_data.csv. with an empty pygeomag.py in place of the package
-2371,bc7b14bcc1cad36c75ba8d06ae2d7093884d2b06,experiments/motion-replay/score.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2371,bc7b14bcc1cad36c75ba8d06ae2d7093884d2b06,experiments/motion-replay/check.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2372,d001d0fa7abcc4ec1ffc360e263150d168334f7a,experiments/roll-and-rhythm/score.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2372,d001d0fa7abcc4ec1ffc360e263150d168334f7a,experiments/roll-and-rhythm/check.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2375,da51b6b150446bf008fa95f5521ad6fcd7c99467,experiments/route-vote/score.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2375,da51b6b150446bf008fa95f5521ad6fcd7c99467,experiments/route-vote/check.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2376,5d2f1f01f6e2641435d0c91ff0424b704d83961a,experiments/course-bookmark/score.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2376,5d2f1f01f6e2641435d0c91ff0424b704d83961a,experiments/course-bookmark/check.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2377,7cf627083b1be5f34bb557c46c0bf0f69887ef04,experiments/dive-map/score.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
-2377,7cf627083b1be5f34bb557c46c0bf0f69887ef04,experiments/dive-map/check.py,$D,ours,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2371,bc7b14bcc1cad36c75ba8d06ae2d7093884d2b06,experiments/motion-replay/score.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2371,bc7b14bcc1cad36c75ba8d06ae2d7093884d2b06,experiments/motion-replay/check.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2372,d001d0fa7abcc4ec1ffc360e263150d168334f7a,experiments/roll-and-rhythm/score.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2372,d001d0fa7abcc4ec1ffc360e263150d168334f7a,experiments/roll-and-rhythm/check.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2375,da51b6b150446bf008fa95f5521ad6fcd7c99467,experiments/route-vote/score.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2375,da51b6b150446bf008fa95f5521ad6fcd7c99467,experiments/route-vote/check.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2376,5d2f1f01f6e2641435d0c91ff0424b704d83961a,experiments/course-bookmark/score.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2376,5d2f1f01f6e2641435d0c91ff0424b704d83961a,experiments/course-bookmark/check.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2377,7cf627083b1be5f34bb557c46c0bf0f69887ef04,experiments/dive-map/score.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
+2377,7cf627083b1be5f34bb557c46c0bf0f69887ef04,experiments/dive-map/check.py,$D,page,same,"with compass.py, download19.py, social.py and inputs19.csv of #2368 beside it and an empty pygeomag.py"
 2396,a9bbb1db348f100e57033bebee140a04eb8b5469,experiments/coda-jerk-corroboration/score.py,--s06 $D/S06 --extra $D/S06_X --retag $D/S19A/retag.csv --dialogues $D/sperm-whale-dialogues.csv,ours,same,S06 holds only the 22 files that the program lists. S06_X holds the other five files
 2396,a9bbb1db348f100e57033bebee140a04eb8b5469,experiments/coda-jerk-corroboration/check.py,--s06 $D/S06 --extra $D/S06_X --retag $D/S19A/retag.csv --dialogues $D/sperm-whale-dialogues.csv,ours,same,S06 holds only the 22 files that the program lists. S06_X holds the other five files
 2399,56573f3d589b76b8c1a9d1da1a633b1ea62592ad,experiments/listener-shift/run.py,$D $D inventory,page,same,
 2399,56573f3d589b76b8c1a9d1da1a633b1ea62592ad,experiments/listener-shift/run.py,$D $D score,page,same,
 2399,56573f3d589b76b8c1a9d1da1a633b1ea62592ad,experiments/listener-shift/check.py,$D,page,same,
 2399,56573f3d589b76b8c1a9d1da1a633b1ea62592ad,experiments/listener-shift/test_shift.py,$D,page,same,
-2402,52e9fe94d7073a79b29cfc95a8f99463c7ad5638,experiments/eight-onsets/score.py,$D,ours,same,
-2402,52e9fe94d7073a79b29cfc95a8f99463c7ad5638,experiments/eight-onsets/check.py,$D,ours,same,
-2404,aad39de953b93cd8b567b611d57fa4ceebf14455,experiments/dive-order/score.py,$D $D/deployments.csv,ours,same,
+2402,52e9fe94d7073a79b29cfc95a8f99463c7ad5638,experiments/eight-onsets/score.py,$D,page,same,
+2402,52e9fe94d7073a79b29cfc95a8f99463c7ad5638,experiments/eight-onsets/check.py,$D,page,same,
+2404,aad39de953b93cd8b567b611d57fa4ceebf14455,experiments/dive-order/score.py,$D $D/deployments.csv,page,same,
+2407,3c8ee16c363f3dd94508cfff9e656146fb1d7ec4,experiments/tag-off-recheck/more_draws.py,$D/S06 $D/retag.csv,page,differs,
+2413,c15ca4b04586402be3a481b0bb682da0c5c38380,experiments/restart_tilt.py,$D/clall.txt $D/S06,page,same,
+2417,59f832544fbff4269c496619a375c5616417dd53,experiments/floating-audit/one_dive.py,$D,page,differs,
+2420,5eb91b420842f0009bfead5414e1283adf106e4e,experiments/silence-course/silence_course.py,$D/S06 $D/clall.txt --old,page,same,
+2420,5eb91b420842f0009bfead5414e1283adf106e4e,experiments/silence-course/silence_course.py,$D/S06 $D/clall.txt --plan,page,same,
+2420,5eb91b420842f0009bfead5414e1283adf106e4e,experiments/silence-course/silence_course.py,$D/S06 $D/clall.txt,page,same,
+2420,5eb91b420842f0009bfead5414e1283adf106e4e,experiments/silence-course/recount.py,$D/S06 $D/clall.txt,page,same,
+2420,5eb91b420842f0009bfead5414e1283adf106e4e,experiments/silence-course/after_review.py,$D/S06 $D/clall.txt,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/silence-course/silence_course.py,$D/S06 $D/clall.txt --old,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/silence-course/silence_course.py,$D/S06 $D/clall.txt --plan,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/silence-course/silence_course.py,$D/S06 $D/clall.txt,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/silence-course/recount.py,$D/S06 $D/clall.txt,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/silence-course/after_review.py,$D/S06 $D/clall.txt,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/course_again.py,$D/S06 --old,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/course_again.py,$D/S06 --plan,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/course_again.py,$D/S06,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/recount.py,$D/S06,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/attack.py,$D/S06,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/turns.py,$D/S06,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/forecast.py,$D/S06 --old,page,same,
+2421,5f1965cc3f3aba9b87ba95d0e7b4e1cc61379fa4,experiments/course-again/forecast.py,$D/S06,page,same,
+2424,0db5a42f028919b9ff42f9cee79b918c99f86fe3,experiments/turn-pause-resolution/score.py,$D/S06_24 $D/S06_3,ours,same,
+2428,dc8a159d985f6eb3ba5083d35d80b655805d03b9,tools/test_s06.py,,page,differs,its self-test expects the faults and fails
+2428,dc8a159d985f6eb3ba5083d35d80b655805d03b9,tools/s06.py,check $D/S06,page,differs,
+2428,dc8a159d985f6eb3ba5083d35d80b655805d03b9,tools/s06.py,list,page,no S06 depth read,
+2437,e65e1c0732e8b01fd86895526018800eae8672ef,experiments/silent-companion/score.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,page,differs,
+2437,e65e1c0732e8b01fd86895526018800eae8672ef,experiments/silent-companion/recount.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,page,same,
+2437,e65e1c0732e8b01fd86895526018800eae8672ef,experiments/silent-companion/checks.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,page,same,
+2438,4608e8cd3211666967f829db1461f8e944e752ce,experiments/click-gaps/click_gaps.py,$D/clall.txt $D/S06,page,same,S06 holds only the 24 files that the program lists
+2438,4608e8cd3211666967f829db1461f8e944e752ce,experiments/click-gaps/recount.py,$D/clall.txt $D/S06,page,same,
+2438,4608e8cd3211666967f829db1461f8e944e752ce,experiments/click-gaps/silent_dives.py,$D/clall.txt $D/S06,page,same,
+2438,4608e8cd3211666967f829db1461f8e944e752ce,experiments/click-gaps/fill.py,$D/clall.txt $D/S06 $O/dives,page,same,
+2438,4608e8cd3211666967f829db1461f8e944e752ce,experiments/click-gaps/norway.py,$D/clall.txt $D/Supplementary_data.Rdata,page,no S06 depth read,
+2439,bd9803720be84c9161032fd8f50719d4db45b550,experiments/lub-dub/score.py,$D/S06 --real,page,same,
+2439,bd9803720be84c9161032fd8f50719d4db45b550,experiments/lub-dub/score.py,$D/S06 --developed,page,same,
+2439,bd9803720be84c9161032fd8f50719d4db45b550,experiments/lub-dub/score.py,$D/S06 --bare,page,same,
+2439,bd9803720be84c9161032fd8f50719d4db45b550,experiments/lub-dub/subsets.py,$D/S06,page,same,
+2439,bd9803720be84c9161032fd8f50719d4db45b550,experiments/lub-dub/gaps.py,$D/S06,page,same,
+2439,bd9803720be84c9161032fd8f50719d4db45b550,experiments/lub-dub/gaps_bare.py,$D/S06,page,same,
+2440,9a0ad48aa887e849eb44217ed038d689800ad8f5,experiments/paired-effort/score.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,page,same,
+2440,9a0ad48aa887e849eb44217ed038d689800ad8f5,experiments/paired-effort/check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,page,same,
+2447,6ed5d609fe3a23254a84e872cb0d72426db23fdd,experiments/silent-sleep/check.py,$D/s19a.csv $D/S06,ours,differs,
+2464,b668964811cf50119f24d3c337af8c33c47bf7bd,experiments/fixed-beat/honest.py,$D/S06,page,same,
+2475,4e9c818ed1b69565862744148ea171dbe210d516,experiments/pressure_bend.py,$D/clall.txt $D/S06,page,same,
+2476,cb9fd435d5823aea7a59c4ebcfd45df468e9ef69,experiments/heart-control/attack.py,$D/S2439B/bw180905_53_400hz.rda $D/S2439B/bw180905_53_10hz.rda $D/S2439B/bw180905_53_elg.rda $D/S06,page,same,
+2476,cb9fd435d5823aea7a59c4ebcfd45df468e9ef69,experiments/heart-control/course.py,$D/S2439B/bw180905_53_400hz.rda $D/S2439B/bw180905_53_10hz.rda $D/S2439B/bw180905_53_elg.rda $D/S06,page,same,
+2477,8672a134df8c4f8d8146f3d053f1c2643e0678eb,experiments/stop-other-sea/fits.py,$D/clall.txt $D/S06,page,differs,
+2479,0669e3599477e345b3c236ade35f94ffcd60c64e,experiments/side-rule/score.py,,,no S06 depth read,none of its programs opens an S06 file
+2480,266f51825c08688e143e62d69d1bcdeb9ca6fa77,experiments/contact-direction/test.py,,page,no S06 depth read,
+2480,266f51825c08688e143e62d69d1bcdeb9ca6fa77,experiments/contact-direction/run.py,$D $O,page,input missing,needs 1204.wav
+2480,266f51825c08688e143e62d69d1bcdeb9ca6fa77,experiments/contact-direction/side_check.py,$D $O,page,input missing,needs 1204.wav
+2480,266f51825c08688e143e62d69d1bcdeb9ca6fa77,experiments/contact-direction/stress.py,$D $O $ADEON,page,input missing,needs 1204.wav
+2480,266f51825c08688e143e62d69d1bcdeb9ca6fa77,experiments/contact-direction/side_audit.py,$D $O $ADEON,page,input missing,needs 1204.wav
+2482,99606fb6725952fc0edb5ae60f2f9600797b30dd,experiments/pause_or_rise.py,$D/clall.txt $D,page,same,
+2484,79113d9854262ab994d3ab5748a40e4994c134cd,experiments/unanswered-pitch-screen/run.py,--retag $D/retag.csv --s06 $D/S06,page,same,
+2484,79113d9854262ab994d3ab5748a40e4994c134cd,experiments/unanswered-pitch-screen/check.py,--retag $D/retag.csv --s06 $D/S06,page,same,
+2494,af23921225a4a94da0521a1a86deeb419df40dfe,experiments/lunge-together/look.py,,,no S06 depth read,none of its programs opens an S06 file
+2495,fbb77d948f9e4948f6eb4b43ee1793247f8816fe,experiments/ship-noise-classifier/posthoc.py,depth $D/Results.xlsx $D/S06 999,page,differs,
+2495,fbb77d948f9e4948f6eb4b43ee1793247f8816fe,experiments/ship-noise-classifier/posthoc.py,robust $D/Results.xlsx 499,page,no S06 depth read,
+2495,fbb77d948f9e4948f6eb4b43ee1793247f8816fe,experiments/ship-noise-classifier/posthoc.py,records $D/Results.xlsx,page,no S06 depth read,
+2495,fbb77d948f9e4948f6eb4b43ee1793247f8816fe,experiments/ship-noise-classifier/posthoc.py,recipes $D/Results.xlsx,page,no S06 depth read,
+2495,fbb77d948f9e4948f6eb4b43ee1793247f8816fe,experiments/ship-noise-classifier/posthoc.py,power $D/Results.xlsx $D/S06 100,page,same,
+2498,3d040e13461cd81249ff6f20723829a691de815b,experiments/hump-heart/score.py,$HUMP $D/S06 --bare,page,same,
+2498,3d040e13461cd81249ff6f20723829a691de815b,experiments/hump-heart/score.py,$HUMP $D/S06 --planted,page,same,
+2498,3d040e13461cd81249ff6f20723829a691de815b,experiments/hump-heart/score.py,$HUMP $D/S06 --real,page,no S06 depth read,reads the humpback files only
+2498,3d040e13461cd81249ff6f20723829a691de815b,experiments/hump-heart/check.py,$HUMP,page,no S06 depth read,reads the humpback files only
+2501,103114741ceb7845024d9948577c173e8bba741f,experiments/three-more-pairs/three_more_pairs.py,$D/clall.txt $D/S06 --plan,page,same,
+2501,103114741ceb7845024d9948577c173e8bba741f,experiments/three-more-pairs/three_more_pairs.py,$D/clall.txt $D/S06,page,same,
+2501,103114741ceb7845024d9948577c173e8bba741f,experiments/three-more-pairs/attack.py,$D/clall.txt $D/S06,page,same,
+2501,103114741ceb7845024d9948577c173e8bba741f,experiments/three-more-pairs/recount.py,$D/clall.txt $D/S06,page,same,
+2508,d39072c13ee8e09430c1c68c2c70611dcdb95766,experiments/after-tagging/checks.py,$D/S06,page,differs,
+2508,d39072c13ee8e09430c1c68c2c70611dcdb95766,experiments/next-move/whose.py,$D/S06 $D/retag.csv,ours,differs,
+2509,bdda98836dd18ec78880e20db9721e5accd0cda4,experiments/known_ascent.py,$D/clall.txt $D/S06,page,same,

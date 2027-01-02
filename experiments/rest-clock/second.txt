@@ -1,0 +1,6 @@
+from 8 min, dates alike: 13498 moments, 78 dates, clock alone takes off +13.2% of the error
+from 8 min, minutes alike: 13498 moments, 78 dates, clock alone takes off +19.7% of the error
+from 20 min, dates alike: 6624 moments, 54 dates, clock alone takes off +37.5% of the error
+from 20 min, minutes alike: 6624 moments, 54 dates, clock alone takes off +11.1% of the error
+from 25 min, dates alike: 5914 moments, 46 dates, clock alone takes off +16.2% of the error
+from 25 min, minutes alike: 5914 moments, 46 dates, clock alone takes off +1.0% of the error

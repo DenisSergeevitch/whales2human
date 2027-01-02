@@ -1,0 +1,18 @@
+roles, ranks at fixed and free shares 3 1 2
+roles, ranks at fixed and free shares 4 2 3
+roles, ranks at fixed and free shares 5 3 4
+roles, ranks at fixed and free shares 6 4 5
+roles, ranks at fixed and free shares 7 5 6
+roles, ranks at fixed and free shares 8 6 7
+k 3 roots -0.019838337 0.018027918
+shares 71999/144000 36001/144000 1/4 min accuracy 397/400 change 0.624776876408 H3 -0.000002318178
+shares 72001/144000 35999/144000 1/4 min accuracy 397/400 change 0.624776876408 H3 +0.000002318178
+matching marked words 340
+k 4 roots -0.157894696 0.368420826 -0.052631542
+shares 1/2 1/6 1/6 1/6 min accuracy 119/120 change 0.631578987059 H3 -0.000004145272
+shares 1/2 1/6 1/6 1/6 min accuracy 119/120 change 0.631578987059 H3 +0.000004145272
+matching marked words 780
+enumerated true paths in both pairs 50182
+nonsymmetric repeated-root control passed
+singular transition, invertible reported pair kernel passed
+uniform control, both recurrences through block length 30 passed

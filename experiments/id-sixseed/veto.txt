@@ -1,0 +1,4 @@
+histories total kept intact_among_kept 36 23 23
+clips total covered intact_among_covered 18 12 12
+mixtures total original issued successes misses withheld 9 7 3 3 0 6
+original successes lost, original misses withheld 4 2

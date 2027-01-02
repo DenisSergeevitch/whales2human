@@ -1,0 +1,29 @@
+n, raw, adjusted, gain, control gain
+search 25 -2.48 -1.8 0.44 -0.12
+search on primary trains 9 -1.6667 -1.0 0.3333 -0.3333
+primary 9 -1.1111 -0.3333 0.3333 -0.1111
+primary without 2 and 7 7 0.7143 1.1429 0.1429 -0.1429
+rematched targets 15 26
+marks a,b 168025 91942 minutes 1406 1254
+b shift, 3 gaps, 4 gaps, groups -120 11 1 0
+b shift, 3 gaps, 4 gaps, groups -60 13 0 0
+b shift, 3 gaps, 4 gaps, groups 60 13 0 0
+b shift, 3 gaps, 4 gaps, groups 120 25 0 0
+b shift, 3 gaps, 4 gaps, groups 0 1840 1525 50
+real {'unclear': 20, 'grid': 4, 'kept': 26} paired marks 2050
+A first all 12 nominal then corners --,-+,+-,++ 18 16 14 16 19 all corners 0
+RC a total, valid, merged 1522 1465 1459
+RC b total, valid, merged 1200 1197 1195
+clear h-1 through k
+actual A-first 1 runs 2 26 31 33 35 44
+chosen control A-first 0 runs 26 31 33 35 44
+both chosen A-first 0 runs 26 31 33 35 44
+both possible A-first 0 runs 26 31 33 35 44
+clear h and k
+actual A-first 3 runs 2 7 21 26 31 33 35 44
+chosen control A-first 0 runs 26 31 33 35 44
+both chosen A-first 0 runs 26 31 33 35 44
+both possible A-first 0 runs 26 31 33 35 44
+free control delay witnesses (run, A rank) [(2, 8849), (7, 5712), (15, 24627), (21, 43127), (26, 100873), (31, 106040), (33, 105602), (35, 122877), (44, 149264)]
+support lower and upper 9 11 possible runs 2 7 15 21 23 26 30 31 33 35 44
+refined upper 9 possible runs 2 7 15 21 26 31 33 35 44

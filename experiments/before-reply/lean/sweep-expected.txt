@@ -1,0 +1,18 @@
+SweepGuard.caller (x a H s t L : Rat) (hor : 0 ≤ x) (alt : 0 ≤ a) (high : a ≤ H) (incline : a ≤ t * x) (pos : 0 ≤ t)
+  (loss : 0 ≤ L) (cap : H ≤ L ∨ t * H ≤ 2 * L) (first : s * s ≤ x * x + a * a) : s ≤ x + L
+SweepGuard.slants (m b d P Q : Rat) (speed : m ≤ 1) (b0 : 0 ≤ b) (q0 : 0 ≤ Q) (top : b ≤ P) (large : Q ≤ P)
+  (compare : P * P + d * d ≤ Q * Q + b * b) : m * P - Q ≤ m * b - d
+SweepGuard.contract (U s z d x W L G lo hi : Rat) (far : W ≤ x) (positive : 0 ≤ U) (other : 0 ≤ z) (slant : W ≤ d)
+  (allow : 0 ≤ L) (first : s ≤ x + L) (tri : s ≤ z + d) (rise : 0 ≤ G) (linear : G ≤ lo)
+  (intercept : G * G + 2 * G * L ≤ hi) (compression : z * z + hi + 2 * lo * (x - W) ≤ U * U) : s - d + G ≤ U
+SweepGuard.timeLimit (R x U s z d b P Q m p W L G lo hi K e dt : Rat) (speed : m ≤ 1) (m0 : 0 ≤ m) (projection : p ≤ 1)
+  (radius : 0 ≤ R) (away : R ≤ b) (positive : 0 ≤ U) (other : 0 ≤ z) (q0 : 0 ≤ Q) (top : b ≤ P) (large : Q ≤ P)
+  (compare : P * P + d * d ≤ Q * Q + b * b) (slant : W ≤ d) (allow : 0 ≤ L) (first : s ≤ x + L)
+  (chord : m * R + p * x ≤ U) (rise : 0 ≤ G) (linear : G ≤ lo) (intercept : G * G + 2 * G * L ≤ hi)
+  (tri : W ≤ x → s ≤ z + d) (compression : W ≤ x → z * z + hi + 2 * lo * (x - W) ≤ U * U)
+  (nearBound : K ≤ 2 * m * R - L - W * (1 - p)) (farBound : K ≤ G + m * P - Q) (prior : U + m * b - s ≤ 1450 * dt + e) :
+  K ≤ 1450 * dt + e
+'SweepGuard.caller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepGuard.slants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepGuard.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepGuard.timeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]

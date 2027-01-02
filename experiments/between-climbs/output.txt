@@ -1,0 +1,31 @@
+sw14_119 rows/usual/candidate runs 57787 57777 12
+a2b2 shared start False prior A B +60.81* +11.38
+  depth X-C Y-C Y-X NA +314.79 NA NA
+  pitch X-C Y-C Y-X -70.38 +291.79 +362.17 after
+sw15_061 rows/usual/candidate runs 46870 46849 11
+c2b3 shared start False prior A B +16.52 +15.22
+  depth X-C Y-C Y-X NA NA NA NA
+  pitch X-C Y-C Y-X -52.41 -12.25 +40.16 rise-first
+c3b4 shared start False prior A B +0.67 +58.33*
+  depth X-C Y-C Y-X +3.41 -85.43 -88.84 before
+  pitch X-C Y-C Y-X -33.59 -98.43 -64.84 before
+sw15_078 rows/usual/candidate runs 173962 173916 40
+a1c1 shared start False prior A B +52.97* +7.68
+  depth X-C Y-C Y-X -72.14 +159.70 +231.84 after
+  pitch X-C Y-C Y-X NA NA NA NA
+a2c2 shared start False prior A B +56.00* +26.73
+  depth X-C Y-C Y-X -156.32 +370.52 +526.84 after
+  pitch X-C Y-C Y-X -165.32 +292.52 +457.84 after
+sw15_091 rows/usual/candidate runs 50241 50229 14
+a5b4 shared start False prior A B +84.00* +2.41
+  depth X-C Y-C Y-X -129.56 +1498.68 +1628.24 after
+  pitch X-C Y-C Y-X -151.56 +1403.68 +1555.24 after
+b6a8 shared start False prior A B NA NA
+  depth X-C Y-C Y-X NA NA NA NA
+  pitch X-C Y-C Y-X -80.28 -451.52 -371.24 before
+depth {'NA': 3, 'before': 1, 'after': 3} clean starts {'NA': 3, 'before': 1, 'after': 3} delete one {'NA': [2, 2, 3, 2], 'before': [1, 0, 1, 1], 'after': [3, 3, 1, 2]}
+pitch {'after': 3, 'rise-first': 1, 'before': 2, 'NA': 1} clean starts {'after': 3, 'rise-first': 1, 'before': 2, 'NA': 1} delete one {'after': [2, 3, 2, 2], 'rise-first': [1, 0, 1, 1], 'before': [2, 1, 2, 1], 'NA': [1, 1, 0, 1]}
+stress3 {'NA': 4, 'before': 1, 'after': 2} clean starts {'NA': 4, 'before': 1, 'after': 2} delete one {'NA': [3, 3, 3, 3], 'before': [1, 0, 1, 1], 'after': [2, 2, 1, 1]}
+stress30 {'NA': 4, 'before': 1, 'after': 2} clean starts {'NA': 4, 'before': 1, 'after': 2} delete one {'NA': [3, 3, 3, 3], 'before': [1, 0, 1, 1], 'after': [2, 2, 1, 1]}
+advance {'NA': 3, 'gap-first': 1, 'after': 3} clean starts {'NA': 3, 'gap-first': 1, 'after': 3} delete one {'NA': [2, 2, 3, 2], 'gap-first': [1, 0, 1, 1], 'after': [3, 3, 1, 2]}
+known {'NA': 3, False: 4} clean starts {'NA': 3, False: 4} delete one {'NA': [2, 2, 3, 2], False: [4, 3, 2, 3]}

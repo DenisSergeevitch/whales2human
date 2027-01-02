@@ -1,0 +1,456 @@
+$ python3 -I experiments/onset-shared-state/recount.py asis
+== asis: the tables as they are, every bout in its own recording
+   expected by the plan for the test set, the first failing check of the plan: A 1,047 cases at 512 beginnings in 54 weeks, -0.010; C -0.103; D 275 listeners, 0.713; E 611 cases at 246 beginnings in 47 weeks, -0.0124; E2 514 cases, -0.0292
+   test set (2022 with 2024), beginnings by the earlier second program
+      A  1047 cases at 512 beginnings (449 of them with a listener) in 54 weeks, score -0.0099, p 0.178
+      C  -0.1029, p 0.042, rule "a drop is seen": yes
+      D  275 listeners, 0.7127
+      E  611 cases at 246 beginnings in 47 weeks, score -0.0124, p 0.180
+      E2 514 cases, score -0.0292, p 0.016
+   test set (2022 with 2024), beginnings by the rules written in this file
+      A  1047 cases at 512 beginnings (449 of them with a listener) in 54 weeks, score -0.0099, p 0.178
+      C  -0.1029, p 0.042, rule "a drop is seen": yes
+      D  275 listeners, 0.7127
+      E  611 cases at 246 beginnings in 47 weeks, score -0.0124, p 0.180
+      E2 514 cases, score -0.0292, p 0.016
+   development set (2023), beginnings by the earlier second program
+      A  559 cases at 229 beginnings (210 of them with a listener) in 25 weeks, score -0.0113, p 0.318
+      C  -0.0021, p 0.966, rule "a drop is seen": no
+      D  150 listeners, 0.7867
+      E  311 cases at 117 beginnings in 21 weeks, score +0.0038, p 0.892
+      E2 257 cases, score -0.0058, p 0.680
+   development set (2023), beginnings by the rules written in this file
+      A  559 cases at 229 beginnings (210 of them with a listener) in 25 weeks, score -0.0113, p 0.318
+      C  -0.0021, p 0.966, rule "a drop is seen": no
+      D  150 listeners, 0.7867
+      E  311 cases at 117 beginnings in 21 weeks, score +0.0038, p 0.892
+      E2 257 cases, score -0.0058, p 0.680
+   the first check came out
+
+$ python3 -I experiments/onset-shared-state/recount.py measure
+== measure: test set (2022 with 2024), the tables as they are, every bout in its own recording
+   1047 cases at 449 beginnings in 417 recordings and 54 weeks with a case
+   ranges: the 26th to the 975th of 1,000 draws of 54 whole weeks, random.Random(0), weeks in the order of their number
+   excess of the minute before   -0.0009   95% range -0.0094 to +0.0082   (holds zero)
+   excess of the quarter before  +0.0017   95% range -0.0153 to +0.0168   (holds zero)
+   the twelve single steps before the onset step i: share of cases active in the step,
+   the same by chance (mean over the whole seconds of the recording), their difference with its range
+      step i-12  at onsets 0.2617   by chance 0.2721   excess -0.0104   (-0.0303 to +0.0096)
+      step i-11  at onsets 0.2560   by chance 0.2719   excess -0.0159   (-0.0344 to +0.0026)
+      step i-10  at onsets 0.2627   by chance 0.2718   excess -0.0092   (-0.0351 to +0.0169)
+      step i-9   at onsets 0.2770   by chance 0.2717   excess +0.0053   (-0.0168 to +0.0291)
+      step i-8   at onsets 0.2770   by chance 0.2715   excess +0.0055   (-0.0113 to +0.0266)
+      step i-7   at onsets 0.2865   by chance 0.2715   excess +0.0150   (-0.0016 to +0.0359)
+      step i-6   at onsets 0.2665   by chance 0.2714   excess -0.0049   (-0.0232 to +0.0147)
+      step i-5   at onsets 0.2674   by chance 0.2713   excess -0.0039   (-0.0265 to +0.0171)
+      step i-4   at onsets 0.2741   by chance 0.2711   excess +0.0030   (-0.0178 to +0.0252)
+      step i-3   at onsets 0.2913   by chance 0.2708   excess +0.0205   (+0.0010 to +0.0405)
+      step i-2   at onsets 0.2655   by chance 0.2707   excess -0.0052   (-0.0246 to +0.0157)
+      step i-1   at onsets 0.2607   by chance 0.2708   excess -0.0101   (-0.0308 to +0.0120)
+   fitted strength: the beta at which a window gives the excess of the minute before;
+   halving -8 to +8 sixty times
+   minute   at beta -8 the excess is -0.0930, at beta +8 +0.1152
+            the measured excess  -0.0009  beta* = -0.054
+            the lower end        -0.0094  beta* = -0.596
+            the upper end        +0.0082  beta* = +0.511
+   quarter  at beta -8 the excess is -0.0644, at beta +8 +0.0978
+            the measured excess  -0.0009  beta* = -0.060
+            the lower end        -0.0094  beta* = -0.677
+            the upper end        +0.0082  beta* = +0.557
+   around   at beta -8 the excess is -0.0567, at beta +8 +0.0611
+            the measured excess  -0.0009  beta* = -0.099
+            the lower end        -0.0094  beta* = -1.086
+            the upper end        +0.0082  beta* = +0.941
+== measure: development set (2023), the tables as they are, every bout in its own recording
+   559 cases at 210 beginnings in 192 recordings and 25 weeks with a case
+   ranges: the 26th to the 975th of 1,000 draws of 25 whole weeks, random.Random(0), weeks in the order of their number
+   excess of the minute before   +0.0042   95% range -0.0068 to +0.0150   (holds zero)
+   excess of the quarter before  -0.0006   95% range -0.0185 to +0.0108   (holds zero)
+   the twelve single steps before the onset step i: share of cases active in the step,
+   the same by chance (mean over the whole seconds of the recording), their difference with its range
+      step i-12  at onsets 0.2844   by chance 0.2810   excess +0.0035   (-0.0198 to +0.0336)
+      step i-11  at onsets 0.2773   by chance 0.2817   excess -0.0044   (-0.0311 to +0.0222)
+      step i-10  at onsets 0.2809   by chance 0.2821   excess -0.0012   (-0.0180 to +0.0180)
+      step i-9   at onsets 0.2755   by chance 0.2823   excess -0.0068   (-0.0403 to +0.0247)
+      step i-8   at onsets 0.2773   by chance 0.2824   excess -0.0051   (-0.0345 to +0.0222)
+      step i-7   at onsets 0.2987   by chance 0.2826   excess +0.0161   (-0.0141 to +0.0431)
+      step i-6   at onsets 0.3005   by chance 0.2824   excess +0.0181   (-0.0133 to +0.0473)
+      step i-5   at onsets 0.3023   by chance 0.2826   excess +0.0197   (-0.0082 to +0.0518)
+      step i-4   at onsets 0.2952   by chance 0.2825   excess +0.0127   (-0.0215 to +0.0461)
+      step i-3   at onsets 0.2809   by chance 0.2819   excess -0.0010   (-0.0290 to +0.0149)
+      step i-2   at onsets 0.2683   by chance 0.2812   excess -0.0129   (-0.0311 to +0.0024)
+      step i-1   at onsets 0.2934   by chance 0.2812   excess +0.0121   (-0.0193 to +0.0388)
+   fitted strength: the beta at which a window gives the excess of the minute before;
+   halving -8 to +8 sixty times
+   minute   at beta -8 the excess is -0.0824, at beta +8 +0.1015
+            the measured excess  +0.0042  beta* = +0.308
+            the lower end        -0.0068  beta* = -0.508
+            the upper end        +0.0150  beta* = +1.078
+   quarter  at beta -8 the excess is -0.0570, at beta +8 +0.0875
+            the measured excess  +0.0042  beta* = +0.336
+            the lower end        -0.0068  beta* = -0.572
+            the upper end        +0.0150  beta* = +1.152
+   around   at beta -8 the excess is -0.0475, at beta +8 +0.0546
+            the measured excess  +0.0042  beta* = +0.570
+            the lower end        -0.0068  beta* = -0.943
+            the upper end        +0.0150  beta* = +2.007
+
+$ RECOUNT_PROCS=6 python3 -I experiments/onset-shared-state/recount.py cells
+== cells: test set (2022 with 2024); 615 recordings with a bout in groups of 80, 281, 60, 194; 542 of them with a listener; 59 weeks hold a recording with a listener
+   part 1 noise:   12 parts, 0 of them of one recording, the largest of 94
+   part 1 company: 16 parts, 0 of them of one recording, the largest of 93
+   part 1 hour:    16 parts, 0 of them of one recording, the largest of 85
+   part 1 day:     288 parts, 135 of them of one recording, the largest of 10
+== cells: test set (2022 with 2024), reference; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1067.0 at 453.0 beginnings in 55.5 weeks; cases of E 589.2, of E2 491.8; listeners of D 281.9
+   excess that the world produced, mean of the studies: minute before -0.0007, quarter before -0.0005
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        143/2000   7.15% ( 6.10 to  8.36)                   -0.0025                too generous
+   B                         79/2000   3.95% ( 3.18 to  4.90) 104               -0.0025      -0.0023
+   C                        117/2000   5.85% ( 4.90 to  6.97)                   -0.0071
+   D                        107/2000   5.35% ( 4.45 to  6.42) 122               +0.7640      +0.7643
+   E                        137/2000   6.85% ( 5.82 to  8.04)                   -0.0015                too generous
+   E2                       864/2000  43.20% (41.04 to 45.38)                   -0.0197                too generous
+   F score of A              91/2000   4.55% ( 3.72 to  5.55) 109               -0.0025      -0.0023
+   F score of E             113/2000   5.65% ( 4.72 to  6.75) 132               -0.0015      -0.0013
+   F score of E2            100/2000   5.00% ( 4.13 to  6.04) 119               -0.0197      -0.0195
+   G                         92/2000   4.60% ( 3.77 to  5.61) 104               -0.0025      -0.0013
+   rule "a reaction"         66/2000   3.30% ( 2.60 to  4.18)
+   rule "a drop is seen"     73/2000   3.65% ( 2.91 to  4.56)                                          too generous
+== cells: test set (2022 with 2024), part 1 noise; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1066.5 at 452.8 beginnings in 55.6 weeks; cases of E 588.4, of E2 491.2; listeners of D 282.7
+   excess that the world produced, mean of the studies: minute before -0.0006, quarter before -0.0002
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        144/2000   7.20% ( 6.15 to  8.42)                   -0.0020                too generous
+   B                         88/2000   4.40% ( 3.59 to  5.39) 108               -0.0020      -0.0023
+   C                        119/2000   5.95% ( 5.00 to  7.07)                   -0.0052
+   D                         95/2000   4.75% ( 3.90 to  5.77) 109               +0.7642      +0.7643
+   E                        120/2000   6.00% ( 5.04 to  7.13)                   -0.0012                too generous
+   E2                       800/2000  40.00% (37.87 to 42.16)                   -0.0187                too generous
+   F score of A             102/2000   5.10% ( 4.22 to  6.15) 122               -0.0020      -0.0023
+   F score of E             100/2000   5.00% ( 4.13 to  6.04) 118               -0.0012      -0.0013
+   F score of E2            106/2000   5.30% ( 4.40 to  6.37) 123               -0.0187      -0.0194
+   G                         90/2000   4.50% ( 3.68 to  5.50) 101               -0.0020      -0.0018
+   rule "a reaction"         73/2000   3.65% ( 2.91 to  4.56)
+   rule "a drop is seen"     74/2000   3.70% ( 2.96 to  4.62)                                          too generous
+== cells: test set (2022 with 2024), part 1 company; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1063.3 at 448.6 beginnings in 55.4 weeks; cases of E 611.1, of E2 506.8; listeners of D 279.1
+   excess that the world produced, mean of the studies: minute before -0.0014, quarter before -0.0027
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        125/2000   6.25% ( 5.27 to  7.40)                   -0.0016                too generous
+   B                         86/2000   4.30% ( 3.50 to  5.28) 100               -0.0016      -0.0023
+   C                        116/2000   5.80% ( 4.86 to  6.91)                   -0.0039
+   D                         91/2000   4.55% ( 3.72 to  5.55) 113               +0.7659      +0.7642
+   E                        121/2000   6.05% ( 5.09 to  7.18)                   -0.0007                too generous
+   E2                       877/2000  43.85% (41.69 to 46.03)                   -0.0192                too generous
+   F score of A              87/2000   4.35% ( 3.54 to  5.33) 109               -0.0016      -0.0023
+   F score of E             102/2000   5.10% ( 4.22 to  6.15) 115               -0.0007      -0.0013
+   F score of E2             88/2000   4.40% ( 3.59 to  5.39) 111               -0.0192      -0.0194
+   G                        100/2000   5.00% ( 4.13 to  6.04) 122               -0.0016      -0.0002
+   rule "a reaction"         63/2000   3.15% ( 2.47 to  4.01)
+   rule "a drop is seen"     58/2000   2.90% ( 2.25 to  3.73)
+== cells: test set (2022 with 2024), part 1 hour; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1065.3 at 453.9 beginnings in 55.2 weeks; cases of E 589.1, of E2 491.6; listeners of D 279.5
+   excess that the world produced, mean of the studies: minute before -0.0009, quarter before -0.0020
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        122/2000   6.10% ( 5.13 to  7.24)                   -0.0017                too generous
+   B                         80/2000   4.00% ( 3.23 to  4.95) 105               -0.0017      -0.0024
+   C                         97/2000   4.85% ( 3.99 to  5.88)                   -0.0011
+   D                         99/2000   4.95% ( 4.08 to  5.99) 118               +0.7700      +0.7651
+   E                        134/2000   6.70% ( 5.69 to  7.88)                   -0.0031                too generous
+   E2                       964/2000  48.20% (46.02 to 50.39)                   -0.0209                too generous
+   F score of A              76/2000   3.80% ( 3.05 to  4.73) 89                -0.0017      -0.0023
+   F score of E              86/2000   4.30% ( 3.50 to  5.28) 106               -0.0031      -0.0012
+   F score of E2             96/2000   4.80% ( 3.95 to  5.83) 118               -0.0209      -0.0194
+   G                        102/2000   5.10% ( 4.22 to  6.15) 116               -0.0017      -0.0011
+   rule "a reaction"         64/2000   3.20% ( 2.51 to  4.07)
+   rule "a drop is seen"     44/2000   2.20% ( 1.64 to  2.94)
+== cells: test set (2022 with 2024), part 1 day; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 848.6 at 342.8 beginnings in 39.1 weeks; cases of E 482.5, of E2 407.9; listeners of D 219.8
+   excess that the world produced, mean of the studies: minute before -0.0006, quarter before -0.0013
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        128/2000   6.40% ( 5.41 to  7.56)                   -0.0044                too generous
+   B                         66/2000   3.30% ( 2.60 to  4.18) 81                -0.0044      -0.0021
+   C                         99/2000   4.95% ( 4.08 to  5.99)                   -0.0279
+   D                         25/2000   1.25% ( 0.85 to  1.84) 34                +0.7662      +0.7653
+   E                        790/2000  39.50% (37.38 to 41.66)                   -0.0173                too generous
+   E2                      1623/2000  81.15% (79.38 to 82.80)                   -0.0303                too generous
+   F score of A             128/2000   6.40% ( 5.41 to  7.56) 149               -0.0044      -0.0023   too generous
+   F score of E             702/2000  35.10% (33.04 to 37.22) 776               -0.0173      -0.0012   too generous
+   F score of E2            253/2000  12.65% (11.26 to 14.18) 310               -0.0303      -0.0194   too generous
+   G                         53/2000   2.65% ( 2.03 to  3.45) 65                -0.0044      -0.0029
+   rule "a reaction"         62/2000   3.10% ( 2.43 to  3.95)
+   rule "a drop is seen"     91/2000   4.55% ( 3.72 to  5.55)                                          too generous
+== cells: test set (2022 with 2024), part 2 beta 0; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.9 at 437.2 beginnings in 55.5 weeks; cases of E 607.0, of E2 504.1; listeners of D 272.7
+   excess that the world produced, mean of the studies: minute before +0.0002, quarter before -0.0000
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        154/2000   7.70% ( 6.61 to  8.95)                   -0.0025                too generous
+   B                        103/2000   5.15% ( 4.26 to  6.21) 132               -0.0025      -0.0023
+   C                        136/2000   6.80% ( 5.78 to  7.99)                   +0.0015                too generous
+   D                         94/2000   4.70% ( 3.86 to  5.72) 108               +0.7643      +0.7641
+   E                        133/2000   6.65% ( 5.64 to  7.83)                   +0.0009                too generous
+   E2                       753/2000  37.65% (35.55 to 39.80)                   -0.0177                too generous
+   F score of A             117/2000   5.85% ( 4.90 to  6.97) 142               -0.0025      -0.0023
+   F score of E             102/2000   5.10% ( 4.22 to  6.15) 123               +0.0009      -0.0013
+   F score of E2            116/2000   5.80% ( 4.86 to  6.91) 144               -0.0177      -0.0195
+   G                         91/2000   4.55% ( 3.72 to  5.55) 106               -0.0025      -0.0024
+   rule "a reaction"         90/2000   4.50% ( 3.68 to  5.50)
+   rule "a drop is seen"     69/2000   3.45% ( 2.74 to  4.34)                                          too generous
+== cells: test set (2022 with 2024), part 2 minute +1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.7 at 437.0 beginnings in 55.5 weeks; cases of E 606.3, of E2 504.4; listeners of D 288.9
+   excess that the world produced, mean of the studies: minute before +0.0165, quarter before +0.0145
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                       1150/2000  57.50% (55.32 to 59.65)                   -0.0177                too generous
+   B                        916/2000  45.80% (43.63 to 47.99) 984               -0.0177      -0.0023   too generous
+   C                        387/2000  19.35% (17.68 to 21.14)                   -0.0521                too generous
+   D                         97/2000   4.85% ( 3.99 to  5.88) 113               +0.7603      +0.7641
+   E                        142/2000   7.10% ( 6.05 to  8.31)                   +0.0015                too generous
+   E2                       639/2000  31.95% (29.94 to 34.03)                   -0.0162                too generous
+   F score of A             954/2000  47.70% (45.52 to 49.89) 1014              -0.0177      -0.0023   too generous
+   F score of E             129/2000   6.45% ( 5.45 to  7.61) 145               +0.0015      -0.0013   too generous
+   F score of E2            127/2000   6.35% ( 5.36 to  7.50) 146               -0.0162      -0.0195   too generous
+   G                         88/2000   4.40% ( 3.59 to  5.39) 106               -0.0177      -0.0177
+   rule "a reaction"        931/2000  46.55% (44.37 to 48.74)                                          too generous
+   rule "a drop is seen"    351/2000  17.55% (15.95 to 19.28)                                          too generous
+== cells: test set (2022 with 2024), part 2 minute -1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.7 at 437.0 beginnings in 55.5 weeks; cases of E 607.3, of E2 503.5; listeners of D 257.0
+   excess that the world produced, mean of the studies: minute before -0.0154, quarter before -0.0143
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        667/2000  33.35% (31.32 to 35.45)                   +0.0118                too generous
+   B                        795/2000  39.75% (37.63 to 41.91) 871               +0.0118      -0.0023   too generous
+   C                        354/2000  17.70% (16.09 to 19.43)                   +0.0598                too generous
+   D                        111/2000   5.55% ( 4.63 to  6.64) 128               +0.7671      +0.7641
+   E                        135/2000   6.75% ( 5.73 to  7.93)                   -0.0003                too generous
+   E2                       914/2000  45.70% (43.53 to 47.89)                   -0.0197                too generous
+   F score of A             836/2000  41.80% (39.66 to 43.98) 906               +0.0118      -0.0023   too generous
+   F score of E             101/2000   5.05% ( 4.17 to  6.10) 117               -0.0003      -0.0013
+   F score of E2             99/2000   4.95% ( 4.08 to  5.99) 116               -0.0197      -0.0195
+   G                         95/2000   4.75% ( 3.90 to  5.77) 113               +0.0118      +0.0119
+   rule "a reaction"        633/2000  31.65% (29.65 to 33.72)                                          too generous
+   rule "a drop is seen"      5/2000   0.25% ( 0.11 to  0.58)
+== cells: test set (2022 with 2024), part 2 quarter +1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.6 at 437.0 beginnings in 55.5 weeks; cases of E 606.6, of E2 503.6; listeners of D 320.7
+   excess that the world produced, mean of the studies: minute before +0.0150, quarter before +0.0419
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        736/2000  36.80% (34.71 to 38.94)                   -0.0130                too generous
+   B                        509/2000  25.45% (23.59 to 27.40) 564               -0.0130      -0.0023   too generous
+   C                        984/2000  49.20% (47.01 to 51.39)                   -0.0986                too generous
+   D                         88/2000   4.40% ( 3.59 to  5.39) 111               +0.7567      +0.7641
+   E                        127/2000   6.35% ( 5.36 to  7.50)                   +0.0014                too generous
+   E2                       664/2000  33.20% (31.17 to 35.29)                   -0.0165                too generous
+   F score of A             551/2000  27.55% (25.64 to 29.55) 612               -0.0130      -0.0023   too generous
+   F score of E             112/2000   5.60% ( 4.67 to  6.70) 129               +0.0014      -0.0013
+   F score of E2            123/2000   6.15% ( 5.18 to  7.29) 137               -0.0165      -0.0195   too generous
+   G                        139/2000   6.95% ( 5.92 to  8.15) 157               -0.0130      -0.0152   too generous
+   rule "a reaction"        530/2000  26.50% (24.61 to 28.48)                                          too generous
+   rule "a drop is seen"    936/2000  46.80% (44.62 to 48.99)                                          too generous
+== cells: test set (2022 with 2024), part 2 quarter -1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.7 at 437.1 beginnings in 55.5 weeks; cases of E 607.5, of E2 504.7; listeners of D 230.7
+   excess that the world produced, mean of the studies: minute before -0.0131, quarter before -0.0371
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        276/2000  13.80% (12.36 to 15.38)                   +0.0066                too generous
+   B                        362/2000  18.10% (16.47 to 19.85) 416               +0.0066      -0.0023   too generous
+   C                        895/2000  44.75% (42.58 to 46.94)                   +0.1145                too generous
+   D                        150/2000   7.50% ( 6.43 to  8.74) 173               +0.7701      +0.7641   too generous
+   E                        134/2000   6.70% ( 5.69 to  7.88)                   -0.0001                too generous
+   E2                       879/2000  43.95% (41.79 to 46.13)                   -0.0191                too generous
+   F score of A             408/2000  20.40% (18.69 to 22.22) 464               +0.0066      -0.0023   too generous
+   F score of E              93/2000   4.65% ( 3.81 to  5.66) 113               -0.0001      -0.0013
+   F score of E2             96/2000   4.80% ( 3.95 to  5.83) 115               -0.0191      -0.0195
+   G                        149/2000   7.45% ( 6.38 to  8.68) 181               +0.0066      +0.0088   too generous
+   rule "a reaction"        254/2000  12.70% (11.31 to 14.23)                                          too generous
+   rule "a drop is seen"      1/2000   0.05% ( 0.01 to  0.28)
+== cells: test set (2022 with 2024), part 2 around +1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.7 at 437.0 beginnings in 55.5 weeks; cases of E 606.1, of E2 502.4; listeners of D 282.8
+   excess that the world produced, mean of the studies: minute before +0.0087, quarter before +0.0092
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        153/2000   7.65% ( 6.56 to  8.90)                   -0.0025                too generous
+   B                         94/2000   4.70% ( 3.86 to  5.72) 115               -0.0025      -0.0023
+   C                        137/2000   6.85% ( 5.82 to  8.04)                   +0.0010                too generous
+   D                         99/2000   4.95% ( 4.08 to  5.99) 118               +0.7696      +0.7641
+   E                        159/2000   7.95% ( 6.84 to  9.22)                   +0.0026                too generous
+   E2                       685/2000  34.25% (32.20 to 36.36)                   -0.0166                too generous
+   F score of A             130/2000   6.50% ( 5.50 to  7.67) 147               -0.0025      -0.0024   too generous
+   F score of E             147/2000   7.35% ( 6.29 to  8.58) 166               +0.0026      -0.0013   too generous
+   F score of E2            131/2000   6.55% ( 5.55 to  7.72) 148               -0.0166      -0.0195   too generous
+   G                        329/2000  16.45% (14.89 to 18.14) 376               -0.0025      -0.0072   too generous
+   rule "a reaction"         83/2000   4.15% ( 3.36 to  5.12)
+   rule "a drop is seen"     55/2000   2.75% ( 2.12 to  3.56)
+== cells: test set (2022 with 2024), part 2 around -1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 1028.7 at 437.1 beginnings in 55.5 weeks; cases of E 607.4, of E2 505.4; listeners of D 262.4
+   excess that the world produced, mean of the studies: minute before -0.0083, quarter before -0.0094
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        144/2000   7.20% ( 6.15 to  8.42)                   -0.0025                too generous
+   B                         93/2000   4.65% ( 3.81 to  5.66) 110               -0.0025      -0.0023
+   C                        140/2000   7.00% ( 5.96 to  8.20)                   +0.0034                too generous
+   D                        127/2000   6.35% ( 5.36 to  7.50) 145               +0.7582      +0.7641   too generous
+   E                        145/2000   7.25% ( 6.19 to  8.47)                   -0.0014                too generous
+   E2                       884/2000  44.20% (42.04 to 46.39)                   -0.0194                too generous
+   F score of A             110/2000   5.50% ( 4.58 to  6.59) 126               -0.0025      -0.0023
+   F score of E             104/2000   5.20% ( 4.31 to  6.26) 114               -0.0014      -0.0013
+   F score of E2            106/2000   5.30% ( 4.40 to  6.37) 124               -0.0194      -0.0195
+   G                        348/2000  17.40% (15.80 to 19.12) 381               -0.0025      +0.0024   too generous
+   rule "a reaction"         76/2000   3.80% ( 3.05 to  4.73)
+   rule "a drop is seen"     66/2000   3.30% ( 2.60 to  4.18)                                          too generous
+== cells: test set (2022 with 2024); studies found of 2000, and "moved" against the reference cell
+   (reference world for part 1, beta 0 for part 2; * = differs by more than three standard errors; g = too generous)
+                              A       B       C       D       E      E2     F:A     F:E    F:E2       G   react    drop
+   reference               143g      79     117     107    137g    864g      91     113     100      92      66     73g
+   part 1 noise            144g      88     119      95    120g    800g     102     100     106      90      73     74g
+   part 1 company          125g      86     116      91    121g    877g      87     102      88     100      63      58
+   part 1 hour             122g      80      97      99    134g   964g*      76      86      96     102      64      44
+   part 1 day              128g      66      99     25*   790g*  1623g*    128g   702g*   253g*     53*      62     91g
+   part 2 beta 0           154g     103    136g      94    133g    753g     117     102     116      91      90     69g
+   part 2 minute +1      1150g*   916g*   387g*      97    142g   639g*   954g*    129g    127g      88   931g*   351g*
+   part 2 minute -1       667g*   795g*   354g*     111    135g   914g*   836g*     101      99      95   633g*      5*
+   part 2 quarter +1      736g*   509g*   984g*      88    127g    664g   551g*     112    123g   139g*   530g*   936g*
+   part 2 quarter -1      276g*   362g*   895g*   150g*    134g   879g*   408g*      93      96   149g*   254g*      1*
+   part 2 around +1        153g      94    137g      99    159g    685g    130g    147g    131g   329g*      83      55
+   part 2 around -1        144g      93    140g    127g    145g   884g*     110     104     106   348g*      76     66g
+
+$ RECOUNT_PROCS=6 python3 -I experiments/onset-shared-state/recount.py cells dev
+== cells: development set (2023); 275 recordings with a bout in groups of 69, 206; 252 of them with a listener; 26 weeks hold a recording with a listener
+   part 1 noise:   6 parts, 0 of them of one recording, the largest of 69
+   part 1 company: 8 parts, 0 of them of one recording, the largest of 90
+   part 1 hour:    8 parts, 0 of them of one recording, the largest of 63
+   part 1 day:     114 parts, 49 of them of one recording, the largest of 14
+== cells: development set (2023), reference; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 550.7 at 207.7 beginnings in 24.8 weeks; cases of E 300.2, of E2 254.5; listeners of D 155.1
+   excess that the world produced, mean of the studies: minute before -0.0001, quarter before +0.0001
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        166/2000   8.30% ( 7.17 to  9.59)                   -0.0007                too generous
+   B                        105/2000   5.25% ( 4.36 to  6.32) 134               -0.0007      -0.0007
+   C                        140/2000   7.00% ( 5.96 to  8.20)                   -0.0003                too generous
+   D                        103/2000   5.15% ( 4.26 to  6.21) 116               +0.7643      +0.7660
+   E                        170/2000   8.50% ( 7.36 to  9.80)                   -0.0018                too generous
+   E2                       401/2000  20.05% (18.35 to 21.86)                   -0.0152                too generous
+   F score of A             107/2000   5.35% ( 4.45 to  6.42) 129               -0.0007      -0.0010
+   F score of E             104/2000   5.20% ( 4.31 to  6.26) 129               -0.0018      -0.0018
+   F score of E2            111/2000   5.55% ( 4.63 to  6.64) 127               -0.0152      -0.0152
+   G                         96/2000   4.80% ( 3.95 to  5.83) 113               -0.0007      -0.0007
+   rule "a reaction"         79/2000   3.95% ( 3.18 to  4.90)
+   rule "a drop is seen"     74/2000   3.70% ( 2.96 to  4.62)                                          too generous
+== cells: development set (2023), part 1 noise; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 546.7 at 207.1 beginnings in 24.9 weeks; cases of E 300.4, of E2 254.8; listeners of D 155.0
+   excess that the world produced, mean of the studies: minute before +0.0005, quarter before -0.0001
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        176/2000   8.80% ( 7.64 to 10.12)                   -0.0024                too generous
+   B                         96/2000   4.80% ( 3.95 to  5.83) 115               -0.0024      -0.0011
+   C                        124/2000   6.20% ( 5.22 to  7.34)                   -0.0025                too generous
+   D                         90/2000   4.50% ( 3.68 to  5.50) 97                +0.7711      +0.7675
+   E                        181/2000   9.05% ( 7.87 to 10.39)                   -0.0032                too generous
+   E2                       416/2000  20.80% (19.08 to 22.63)                   -0.0159                too generous
+   F score of A              87/2000   4.35% ( 3.54 to  5.33) 113               -0.0024      -0.0010
+   F score of E             108/2000   5.40% ( 4.49 to  6.48) 128               -0.0032      -0.0017
+   F score of E2            106/2000   5.30% ( 4.40 to  6.37) 127               -0.0159      -0.0151
+   G                         87/2000   4.35% ( 3.54 to  5.33) 103               -0.0024      -0.0023
+   rule "a reaction"         80/2000   4.00% ( 3.23 to  4.95)
+   rule "a drop is seen"     77/2000   3.85% ( 3.09 to  4.79)                                          too generous
+== cells: development set (2023), part 1 company; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 552.7 at 209.2 beginnings in 24.9 weeks; cases of E 312.6, of E2 264.4; listeners of D 157.1
+   excess that the world produced, mean of the studies: minute before -0.0015, quarter before +0.0006
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        152/2000   7.60% ( 6.52 to  8.84)                   +0.0005                too generous
+   B                         91/2000   4.55% ( 3.72 to  5.55) 110               +0.0005      -0.0006
+   C                        143/2000   7.15% ( 6.10 to  8.36)                   +0.0057                too generous
+   D                         90/2000   4.50% ( 3.68 to  5.50) 112               +0.7680      +0.7680
+   E                        182/2000   9.10% ( 7.92 to 10.44)                   -0.0029                too generous
+   E2                       431/2000  21.55% (19.80 to 23.41)                   -0.0164                too generous
+   F score of A             106/2000   5.30% ( 4.40 to  6.37) 122               +0.0005      -0.0010
+   F score of E              94/2000   4.70% ( 3.86 to  5.72) 119               -0.0029      -0.0018
+   F score of E2            106/2000   5.30% ( 4.40 to  6.37) 128               -0.0164      -0.0152
+   G                         95/2000   4.75% ( 3.90 to  5.77) 117               +0.0005      +0.0001
+   rule "a reaction"         64/2000   3.20% ( 2.51 to  4.07)
+   rule "a drop is seen"     60/2000   3.00% ( 2.34 to  3.84)
+== cells: development set (2023), part 1 hour; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 547.7 at 208.6 beginnings in 24.8 weeks; cases of E 301.1, of E2 254.3; listeners of D 153.8
+   excess that the world produced, mean of the studies: minute before +0.0008, quarter before -0.0001
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        140/2000   7.00% ( 5.96 to  8.20)                   -0.0007                too generous
+   B                         84/2000   4.20% ( 3.41 to  5.17) 106               -0.0007      -0.0010
+   C                        137/2000   6.85% ( 5.82 to  8.04)                   +0.0096                too generous
+   D                         97/2000   4.85% ( 3.99 to  5.88) 118               +0.7636      +0.7662
+   E                        168/2000   8.40% ( 7.26 to  9.70)                   +0.0007                too generous
+   E2                       372/2000  18.60% (16.96 to 20.36)                   -0.0133                too generous
+   F score of A              91/2000   4.55% ( 3.72 to  5.55) 110               -0.0007      -0.0011
+   F score of E             109/2000   5.45% ( 4.54 to  6.53) 127               +0.0007      -0.0017
+   F score of E2             93/2000   4.65% ( 3.81 to  5.66) 103               -0.0133      -0.0152
+   G                         87/2000   4.35% ( 3.54 to  5.33) 108               -0.0007      -0.0013
+   rule "a reaction"         68/2000   3.40% ( 2.69 to  4.29)
+   rule "a drop is seen"     46/2000   2.30% ( 1.73 to  3.05)
+== cells: development set (2023), part 1 day; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 474.1 at 169.0 beginnings in 19.5 weeks; cases of E 274.0, of E2 230.2; listeners of D 129.6
+   excess that the world produced, mean of the studies: minute before -0.0067, quarter before -0.0067
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        191/2000   9.55% ( 8.34 to 10.92)                   +0.0058                too generous
+   B                        102/2000   5.10% ( 4.22 to  6.15) 126               +0.0058      +0.0011
+   C                        200/2000  10.00% ( 8.76 to 11.39)                   +0.0495                too generous
+   D                         71/2000   3.55% ( 2.82 to  4.45) 88                +0.7706      +0.7676
+   E                        133/2000   6.65% ( 5.64 to  7.83)                   -0.0014                too generous
+   E2                       304/2000  15.20% (13.69 to 16.84)                   -0.0132                too generous
+   F score of A             199/2000   9.95% ( 8.71 to 11.34) 230               +0.0058      -0.0010   too generous
+   F score of E              48/2000   2.40% ( 1.81 to  3.17) 61                -0.0014      -0.0017
+   F score of E2             57/2000   2.85% ( 2.21 to  3.67) 65                -0.0132      -0.0152
+   G                         64/2000   3.20% ( 2.51 to  4.07) 77                +0.0058      +0.0068
+   rule "a reaction"         86/2000   4.30% ( 3.50 to  5.28)
+   rule "a drop is seen"      7/2000   0.35% ( 0.17 to  0.72)
+== cells: development set (2023), part 2 beta 0; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 530.3 at 200.1 beginnings in 24.8 weeks; cases of E 306.8, of E2 256.3; listeners of D 148.8
+   excess that the world produced, mean of the studies: minute before -0.0001, quarter before -0.0001
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        157/2000   7.85% ( 6.75 to  9.11)                   -0.0003                too generous
+   B                         79/2000   3.95% ( 3.18 to  4.90) 97                -0.0003      -0.0007
+   C                        149/2000   7.45% ( 6.38 to  8.68)                   +0.0041                too generous
+   D                         94/2000   4.70% ( 3.86 to  5.72) 110               +0.7657      +0.7661
+   E                        151/2000   7.55% ( 6.47 to  8.79)                   -0.0011                too generous
+   E2                       391/2000  19.55% (17.87 to 21.35)                   -0.0152                too generous
+   F score of A              96/2000   4.80% ( 3.95 to  5.83) 120               -0.0003      -0.0011
+   F score of E             102/2000   5.10% ( 4.22 to  6.15) 113               -0.0011      -0.0017
+   F score of E2            101/2000   5.05% ( 4.17 to  6.10) 122               -0.0152      -0.0152
+   G                         84/2000   4.20% ( 3.41 to  5.17) 104               -0.0003      -0.0006
+   rule "a reaction"         62/2000   3.10% ( 2.43 to  3.95)
+   rule "a drop is seen"     70/2000   3.50% ( 2.78 to  4.40)                                          too generous
+== cells: development set (2023), part 2 minute +1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 530.3 at 200.1 beginnings in 24.8 weeks; cases of E 305.1, of E2 255.3; listeners of D 155.9
+   excess that the world produced, mean of the studies: minute before +0.0134, quarter before +0.0122
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        518/2000  25.90% (24.03 to 27.86)                   -0.0128                too generous
+   B                        361/2000  18.05% (16.43 to 19.80) 405               -0.0128      -0.0007   too generous
+   C                        235/2000  11.75% (10.41 to 13.24)                   -0.0399                too generous
+   D                         99/2000   4.95% ( 4.08 to  5.99) 113               +0.7625      +0.7659
+   E                        154/2000   7.70% ( 6.61 to  8.95)                   -0.0005                too generous
+   E2                       351/2000  17.55% (15.95 to 19.28)                   -0.0139                too generous
+   F score of A             385/2000  19.25% (17.58 to 21.04) 436               -0.0128      -0.0011   too generous
+   F score of E             108/2000   5.40% ( 4.49 to  6.48) 121               -0.0005      -0.0017
+   F score of E2            100/2000   5.00% ( 4.13 to  6.04) 122               -0.0139      -0.0152
+   G                         87/2000   4.35% ( 3.54 to  5.33) 106               -0.0128      -0.0132
+   rule "a reaction"        332/2000  16.60% (15.03 to 18.29)                                          too generous
+   rule "a drop is seen"    208/2000  10.40% ( 9.14 to 11.81)                                          too generous
+== cells: development set (2023), part 2 minute -1; 2000 studies, weeks redrawn, seeds 500000 to 501999
+   mean cases of A 530.2 at 200.1 beginnings in 24.8 weeks; cases of E 308.3, of E2 257.4; listeners of D 142.1
+   excess that the world produced, mean of the studies: minute before -0.0129, quarter before -0.0121
+                               found   share Wilson 95%      earlier plan   mean score mean of sets
+   A                        424/2000  21.20% (19.46 to 23.05)                   +0.0115                too generous
+   B                        349/2000  17.45% (15.85 to 19.18) 404               +0.0115      -0.0007   too generous
+   C                        249/2000  12.45% (11.07 to 13.97)                   +0.0501                too generous
+   D                        107/2000   5.35% ( 4.45 to  6.42) 128               +0.7680      +0.7660
+   E                        181/2000   9.05% ( 7.87 to 10.39)                   -0.0020                too generous
+   E2                       465/2000  23.25% (21.45 to 25.15)                   -0.0166                too generous
+   F score of A             387/2000  19.35% (17.68 to 21.14) 440               +0.0115      -0.0011   too generous
+   F score of E             117/2000   5.85% ( 4.90 to  6.97) 146               -0.0020      -0.0017
+   F score of E2            113/2000   5.65% ( 4.72 to  6.75) 135               -0.0166      -0.0152
+   G                         89/2000   4.45% ( 3.63 to  5.44) 109               +0.0115      +0.0115
+   rule "a reaction"        292/2000  14.60% (13.12 to 16.22)                                          too generous
+   rule "a drop is seen"     15/2000   0.75% ( 0.46 to  1.23)
+== cells: development set (2023); studies found of 2000, and "moved" against the reference cell
+   (reference world for part 1, beta 0 for part 2; * = differs by more than three standard errors; g = too generous)
+                              A       B       C       D       E      E2     F:A     F:E    F:E2       G   react    drop
+   reference               166g     105    140g     103    170g    401g     107     104     111      96      79     74g
+   part 1 noise            176g      96    124g      90    181g    416g      87     108     106      87      80     77g
+   part 1 company          152g      91    143g      90    182g    431g     106      94     106      95      64      60
+   part 1 hour             140g      84    137g      97    168g    372g      91     109      93      87      68      46
+   part 1 day              191g     102   200g*      71    133g   304g*   199g*     48*     57*      64      86      7*
+   part 2 beta 0           157g      79    149g      94    151g    391g      96     102     101      84      62     70g
+   part 2 minute +1       518g*   361g*   235g*      99    154g    351g   385g*     108     100      87   332g*   208g*
+   part 2 minute -1       424g*   349g*   249g*     107    181g    465g   387g*     117     113      89   292g*     15*

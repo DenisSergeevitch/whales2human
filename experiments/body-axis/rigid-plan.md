@@ -1,0 +1,9 @@
+# Does an unknown constant body direction rescue the motion screen?
+
+27 December 2026 · @alitsvin with Codex · T-3495 / #3796. After seeing [eight forward failures](accel.md), retain the same 70 positive marks on the same spent date, nearest nominal samples, sorted order, uncertainty window, five-metre length and 68 consecutive triples. Allow any one unit vector fixed in the recorded body frame. Test whether all directions fail the relative acceleration cap 4 m/s². Also report 12. A surviving direction leaves motion unresolved. No caller assignment, independent day or recipient outcome. Sensor sampling, drift and orientation error could cause a rejection.
+
+Construct world-from-body matrices R from S06 tag A. Rows are normalized magnetic field projected perpendicular to normalized Aw, the cross product of normalized Aw with that first row, and normalized Aw. Check orthogonality and that the first column matches the positive-sign forward proxy. Global rotation and reflection preserve norms.
+
+For gaps p,q seconds and width w=0.001+5/1495−5/1505 seconds, let M=5[R₂−R₁−p/(p+q)(R₃−R₁)]. For any unit direction u bound the middle departure below by norm(Mu) minus 5w norm(R₃−R₁)/(p+q) minus 0.000001 m. Matrix norms are spectral. Divide by (p+w)(q+w)/2. This relaxes the [chord test](accel-plan.md) by permitting each triple its own worst timing correction.
+
+Cover the sphere up to sign by the three positive cube faces. Divide each face into 64 by 64 squares and normalize each center. A direction in the patch is at most sqrt(2)/64 from the center since normalization on that face is 1-Lipschitz. Subtract this radius times norm(M) before dividing. For each patch take the largest lower bound over triples, then minimize over patches. Check at 128 also. Repeat after excluding each series without bridging. Compare to the smallest center score without patch slack. Report the forward result under this relaxation. Test sampling and angular error separately.

@@ -1,0 +1,43 @@
+Hunting rows of T-3316: 1154 laid, 801 read as a row that counts, 96% of the clicks in these are ours
+   clicks in a row, quarters: laid [ 27.  74. 176.], read [ 24.  63. 131.]
+   right as laid, 162: read as right 80, wrong 2, open 44, no forecast 36
+   wrong as laid, 154: read as right 2, wrong 123, open 21, no forecast 8
+   open as laid, 242: read as right 9, wrong 6, open 189, no forecast 38
+   no forecast as laid, 239: read as right 7, wrong 1, open 38, no forecast 193
+   not eligible as laid, 4: read as right 0, wrong 3, open 0, no forecast 1
+   W01 is right, as laid: 40% (25% to 57%), 316 rows of 33; all rows together 51%
+   W01 is right, as read: 41% (25% to 58%), 233 rows of 33; all rows together 42%
+   four steps up, as laid: 41% (26% to 57%), 316 rows of 33; all rows together 34%
+   four steps up, as read: 31% (18% to 45%), 233 rows of 33; all rows together 30%
+   three steps up, as laid: 50% (35% to 65%), 316 rows of 33; all rows together 48%
+   three steps up, as read: 40% (25% to 55%), 233 rows of 33; all rows together 45%
+   with the open rows W01 is right in 125 to 186 of 492, 25% to 38%
+   right ones whose last three clicks are 6 dB or more fainter than the first nine: 14 of 98
+Calls off Dominica: 300 laid, 225 read as a row that counts, 93% of the clicks in these are ours
+   clicks in a row, quarters: laid [12. 19. 20.], read [11. 18. 20.]
+   right as laid, 163: read as right 125, wrong 5, open 13, no forecast 20
+   wrong as laid, 2: read as right 1, wrong 1, open 0, no forecast 0
+   open as laid, 0: read as right 0, wrong 0, open 0, no forecast 0
+   no forecast as laid, 60: read as right 0, wrong 0, open 2, no forecast 58
+   not eligible as laid, 0: read as right 0, wrong 0, open 0, no forecast 0
+   W01 is right, as laid: 99% (95% to 100%), 165 rows of 9; all rows together 99%
+   W01 is right, as read: 98% (91% to 100%), 132 rows of 8; all rows together 95%
+   four steps up, as laid: 98% (92% to 100%), 165 rows of 9; all rows together 93%
+   four steps up, as read: 91% (79% to 100%), 132 rows of 8; all rows together 79%
+   three steps up, as laid: 98% (94% to 100%), 165 rows of 9; all rows together 98%
+   three steps up, as read: 97% (88% to 100%), 132 rows of 8; all rows together 90%
+   with the open rows W01 is right in 130 to 139 of 147, 88% to 95%
+   right ones whose last three clicks are 6 dB or more fainter than the first nine: 7 of 126
+
+Real rows of the Gulf (T-3250): W01 is right in 795 of 846, 94%, with the open rows in 918 to 1,000 of 1,167, 79% to 86%. Three steps up in 626 of 846, 74%. 6% of the right ones end 6 dB or more fainter
+
+Check: W01 is right in 98% of the calls that we laid, 80% are asked for
+1. Is W01 still right less often in hunting rows when the microphone hears them?
+   75 forecasts from 64 different rows of 19 tags have a call beside them
+   W01 at the same click, time and pace: 75 of 233 forecasts have a call beside them, 19 tags | right 34 (45%), in their calls 92% | difference -0.46 (-0.65 to -0.25) | each tag alike (11 tags) -0.43 (-0.64 to -0.17)
+   every forecast alike, with arms made longer by 1.42 (T-2716), without a say: -46 points (-73 to -16)
+   every tag alike, with arms made longer by 1.68 (T-2716), without a say: -43 points (-78 to +1)
+   ANSWER: THE DIFFERENCE STAYS
+2. Do calls slow down in four steps more often than hunting rows when the microphone hears both?
+   calls less hunting rows, as read: +60 points (+41 to +76); as laid +57
+   ANSWER: YES

@@ -1,0 +1,11 @@
+3d0ddc8f4825ee1089d56fed65c0bb86d9de4265a2be82ef44f9eb751b67d379  presence.csv
+9589039a457a2c0ef502833e2ce866d361fc524dbcc0ebe3a61c5407bd18f68a  NPTZ_monthly_new.csv
+e5762bd5f9d72d21c9e0fa6b55e34c938f78c3a18c01c5957a4a7bfa1dcd4cb5  NPTZ_monthly_goa_new.csv
+28647854a370bf79b1de375c68317da62b3cef2a58e36bec4208b2f82e8e023a  goa_perc.csv
+25d6772626ae6e3a8283007f25af4a09278c174c78335723b3a59870e8ec2fa9  AllSites_HourlyBinaryData.csv
+d25c901b86821c22af922d1b6743ad3df61736f100cdeb048e0a0535a4e1ac6a  ersst.csv
+f56baa2bd896cfa9043944917c5247767bb347e55d8c6566202c61349b20e73d  hadisst.csv
+# presence.csv: https://github.com/woestreich/cachalot_seasonal/blob/3b83f194c4cbd3851865e5a922436273975a0b54/outputs/files/acoustic_outputs/presence.csv, the next three from its folder data
+# AllSites_HourlyBinaryData.csv: doi 10.5061/dryad.4tmpg4fg2
+# ersst.csv: https://coastwatch.pfeg.noaa.gov/erddap/griddap/nceiErsstv5.csv?sst[(1949-01-01):1:(last)][(0.0)][(20):1:(52)][(178):1:(202)], read on 28 December 2026
+# hadisst.csv: https://coastwatch.pfeg.noaa.gov/erddap/griddap/erdHadISST.csv?sst[(1949-01-16):1:(last)][(51.5):1:(20.5)][(-179.5):2:(-160.5)], read on 28 December 2026

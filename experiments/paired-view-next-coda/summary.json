@@ -1,0 +1,413 @@
+{
+  "counts": {
+    "component_screened": 450,
+    "components": 450,
+    "cue_invalid": 2,
+    "cue_overlap": 69,
+    "focal_conflict_unknown_neither": 225,
+    "issued": 31,
+    "later_cue_same_prior": 9,
+    "no_followup_mark": 5,
+    "no_prior": 79,
+    "not_unique_pair": 5,
+    "pair_rows": 461,
+    "part_twice_same_tag": 12,
+    "prior_invalid_conflict_overlap": 18,
+    "scored": 23,
+    "target_invalid_conflict_overlap": 3
+  },
+  "encounters": {
+    "2014-04-29": {
+      "cue_invalid": 2,
+      "cue_overlap": 8,
+      "directed_pairs": 38,
+      "issued": 4,
+      "no_followup_mark": 1,
+      "no_prior": 12,
+      "prior_invalid_conflict_overlap": 12,
+      "scored": 2,
+      "target_invalid_conflict_overlap": 1
+    },
+    "2015-03-19": {
+      "cue_overlap": 4,
+      "directed_pairs": 10,
+      "no_prior": 6
+    },
+    "2015-03-31/04-01": {
+      "cue_overlap": 57,
+      "directed_pairs": 160,
+      "issued": 27,
+      "later_cue_same_prior": 9,
+      "no_followup_mark": 4,
+      "no_prior": 61,
+      "prior_invalid_conflict_overlap": 6,
+      "scored": 21,
+      "target_invalid_conflict_overlap": 2
+    }
+  },
+  "results": {
+    "H1": {
+      "equal": {
+        "base": 5.496996626538141,
+        "receiver": 1.412064177475331,
+        "simple": 0.2443279719131445,
+        "source": 1.4148832480814346
+      },
+      "folds": {
+        "2014-04-29": {
+          "base": 10.45325356080346,
+          "n": 2,
+          "receiver": 2.2748160762390315,
+          "simple": 0.07586677694820045,
+          "source": 2.2803937849522664
+        },
+        "2015-03-31/04-01": {
+          "base": 0.5407396922728199,
+          "n": 21,
+          "receiver": 0.5493122787116308,
+          "simple": 0.4127891668780886,
+          "source": 0.5493727112106027
+        }
+      },
+      "gains": {
+        "receiver": 0.7431207851468865,
+        "source": 0.7426079468103131
+      },
+      "gate": false,
+      "pooled": {
+        "base": 1.4026974199711366,
+        "receiver": 0.6993560871922743,
+        "simple": 0.3834915677537504,
+        "source": 0.6998962828403125
+      },
+      "rotation_fraction": {
+        "receiver": 0.0,
+        "source": 0.0
+      },
+      "signflip": {
+        "receiver": 1.0,
+        "source": 1.0
+      },
+      "slopes": {
+        "2014-04-29": {
+          "receiver": 0.08756469164183049,
+          "source": 0.08687252404312257
+        },
+        "2015-03-31/04-01": {
+          "receiver": 0.031231104265806286,
+          "source": 0.031231104265806286
+        }
+      },
+      "support_gate": false,
+      "view_discrepancy": {
+        "max_abs_feature": 0.02613452963859847,
+        "max_abs_prediction": 0.0060261741427334314,
+        "median_abs_feature": 0.0020241609700010488,
+        "median_abs_prediction": 0.001444854769757864
+      },
+      "without_largest": null,
+      "worst": {
+        "receiver": [
+          {
+            "excess_loss": 0.15300734395174642,
+            "rows": [
+              2762,
+              2692,
+              2691,
+              2693
+            ]
+          },
+          {
+            "excess_loss": 0.14274830811167738,
+            "rows": [
+              2758,
+              2688,
+              2687,
+              2689
+            ]
+          },
+          {
+            "excess_loss": 0.1343895027508274,
+            "rows": [
+              2760,
+              2690,
+              2689,
+              2691
+            ]
+          }
+        ],
+        "source": [
+          {
+            "excess_loss": 0.14804525154438708,
+            "rows": [
+              2762,
+              2692,
+              2691,
+              2693
+            ]
+          },
+          {
+            "excess_loss": 0.14030903797383398,
+            "rows": [
+              2758,
+              2688,
+              2687,
+              2689
+            ]
+          },
+          {
+            "excess_loss": 0.1311521529913564,
+            "rows": [
+              2760,
+              2690,
+              2689,
+              2691
+            ]
+          }
+        ]
+      }
+    },
+    "H2": {
+      "equal": {
+        "base": 0.1536042331341814,
+        "receiver": 0.14894260280786586,
+        "simple": 0.0010663779242668396,
+        "source": 0.1480267614707908
+      },
+      "folds": {
+        "2014-04-29": {
+          "base": 0.30507049221078536,
+          "n": 2,
+          "receiver": 0.29575487502060543,
+          "simple": 3.358116538621835e-05,
+          "source": 0.2939229618931753
+        },
+        "2015-03-31/04-01": {
+          "base": 0.002137974057577432,
+          "n": 21,
+          "receiver": 0.002130330595126283,
+          "simple": 0.002099174683147461,
+          "source": 0.002130561048406321
+        }
+      },
+      "gains": {
+        "receiver": 0.030348319386766836,
+        "source": 0.036310663772647314
+      },
+      "gate": false,
+      "pooled": {
+        "base": 0.02847993215785638,
+        "receiver": 0.027662899675602735,
+        "simple": 0.0019195578555160485,
+        "source": 0.027503813295777536
+      },
+      "rotation_fraction": {
+        "receiver": 0.22110552763819097,
+        "source": 0.20603015075376885
+      },
+      "signflip": {
+        "receiver": 0.5,
+        "source": 0.5
+      },
+      "slopes": {
+        "2014-04-29": {
+          "receiver": -0.00877554380914429,
+          "source": -0.009924287085575334
+        },
+        "2015-03-31/04-01": {
+          "receiver": 0.0005512665179876081,
+          "source": 0.0005512665179876081
+        }
+      },
+      "support_gate": false,
+      "view_discrepancy": {
+        "max_abs_feature": 0.019846904919214925,
+        "max_abs_prediction": 0.002186775598841395,
+        "median_abs_feature": 0.0009390323021567504,
+        "median_abs_prediction": 3.2457948551450552e-06
+      },
+      "without_largest": null,
+      "worst": {
+        "receiver": [
+          {
+            "excess_loss": 0.0001765699255227085,
+            "rows": [
+              2671,
+              2741,
+              2740,
+              2742
+            ]
+          },
+          {
+            "excess_loss": 0.00015116843695558643,
+            "rows": [
+              2742,
+              2672,
+              2671,
+              2673
+            ]
+          },
+          {
+            "excess_loss": 6.536230647009237e-05,
+            "rows": [
+              2693,
+              2763,
+              2762,
+              2764
+            ]
+          }
+        ],
+        "source": [
+          {
+            "excess_loss": 0.00017460956893111407,
+            "rows": [
+              2671,
+              2741,
+              2740,
+              2742
+            ]
+          },
+          {
+            "excess_loss": 0.00015043671451839442,
+            "rows": [
+              2742,
+              2672,
+              2671,
+              2673
+            ]
+          },
+          {
+            "excess_loss": 6.548071225742744e-05,
+            "rows": [
+              2693,
+              2763,
+              2762,
+              2764
+            ]
+          }
+        ]
+      }
+    },
+    "H3": {
+      "equal": {
+        "base": 0.016743140116456185,
+        "receiver": 0.021555440591696957,
+        "simple": 0.0003922854347784273,
+        "source": 0.020543082708750302
+      },
+      "folds": {
+        "2014-04-29": {
+          "base": 0.03260081672393904,
+          "n": 2,
+          "receiver": 0.042436280963928555,
+          "simple": 0.00025022790324347947,
+          "source": 0.040410804618986815
+        },
+        "2015-03-31/04-01": {
+          "base": 0.0008854635089733301,
+          "n": 21,
+          "receiver": 0.0006746002194653621,
+          "simple": 0.0005343429663133752,
+          "source": 0.0006753607985137917
+        }
+      },
+      "gains": {
+        "receiver": -0.28741923210156667,
+        "source": -0.22695519274543371
+      },
+      "gate": false,
+      "pooled": {
+        "base": 0.0036433203102746955,
+        "receiver": 0.0043060507189839,
+        "simple": 0.0005096373086551234,
+        "source": 0.004130616782902751
+      },
+      "rotation_fraction": {
+        "receiver": 0.678391959798995,
+        "source": 0.6381909547738693
+      },
+      "signflip": {
+        "receiver": 1.0,
+        "source": 1.0
+      },
+      "slopes": {
+        "2014-04-29": {
+          "receiver": 0.0042128153251192,
+          "source": 0.003514969550994881
+        },
+        "2015-03-31/04-01": {
+          "receiver": -0.0016610231036231237,
+          "source": -0.0016610231036231237
+        }
+      },
+      "support_gate": false,
+      "view_discrepancy": {
+        "max_abs_feature": 0.014638617183684852,
+        "max_abs_prediction": 0.006774013680999835,
+        "median_abs_feature": 0.0007823627308835013,
+        "median_abs_prediction": 4.863126504978457e-05
+      },
+      "without_largest": null,
+      "worst": {
+        "receiver": [
+          {
+            "excess_loss": 0.018385741359112806,
+            "rows": [
+              3513,
+              3608,
+              3607,
+              3609
+            ]
+          },
+          {
+            "excess_loss": 0.0017083150367481204,
+            "rows": [
+              2742,
+              2672,
+              2671,
+              2673
+            ]
+          },
+          {
+            "excess_loss": 0.0012851871208662217,
+            "rows": [
+              3631,
+              3537,
+              3536,
+              3538
+            ]
+          }
+        ],
+        "source": [
+          {
+            "excess_loss": 0.014696889944756111,
+            "rows": [
+              3513,
+              3608,
+              3607,
+              3609
+            ]
+          },
+          {
+            "excess_loss": 0.001717684350445612,
+            "rows": [
+              2742,
+              2672,
+              2671,
+              2673
+            ]
+          },
+          {
+            "excess_loss": 0.0009891441529612333,
+            "rows": [
+              2687,
+              2757,
+              2756,
+              2758
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

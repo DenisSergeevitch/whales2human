@@ -1,0 +1,108 @@
+S02 S7 links 24237 16995 16219
+All links audit [('count_mismatch', 5), ('date_year_mismatch', 1), ('doubled', 2561), ('prefixed', 3113)] doubled dates 31
+Eligible dates, marks, complete dates 75 10561 55
+#4493 selection
+Delta, pairs, forced 0 1325 377
+Delta, pairs, forced 1 2368 50
+Require matching counts
+Delta, pairs, forced 0 1320 375
+Delta, pairs, forced 1 2356 50
+
+main dates, marks, blocks 75 10315 6950
+budgets [(0, 508), (1, 506), (103, 402), (515, 0)]
+deletions to zero 505 omit one date 469 508
+per-date minimum: number of dates [(0, 18), (1, 4), (2, 8), (3, 5), (4, 6), (5, 7), (6, 2), (7, 2), (9, 5), (10, 2), (11, 2), (13, 1), (14, 4), (16, 2), (18, 1), (25, 2), (27, 1), (29, 1), (37, 1), (39, 1)]
+pair-compatible extras: dates, blocks, changes 27 85 97
+extra block size: count [(3, 30), (4, 21), (5, 15), (6, 4), (7, 3), (8, 2), (9, 1), (10, 4), (11, 2), (16, 1), (21, 1), (26, 1)]
+extra changes per supported date: frequency [(1, 11), (2, 6), (3, 2), (4, 3), (6, 1), (7, 1), (9, 1), (10, 1), (24, 1)]
+
+complete dates, marks, blocks 55 7048 4690
+budgets [(0, 358), (1, 356), (70, 285), (352, 3)]
+deletions to zero 355 omit one date 329 358
+per-date minimum: number of dates [(0, 11), (1, 3), (2, 6), (3, 4), (4, 4), (5, 5), (6, 2), (7, 2), (9, 5), (10, 2), (11, 2), (13, 1), (14, 3), (16, 1), (25, 2), (27, 1), (29, 1)]
+pair-compatible extras: dates, blocks, changes 18 63 73
+extra block size: count [(3, 21), (4, 17), (5, 11), (6, 4), (7, 2), (8, 2), (9, 1), (10, 2), (11, 1), (21, 1), (26, 1)]
+extra changes per supported date: frequency [(1, 10), (2, 2), (3, 1), (6, 1), (7, 1), (9, 1), (10, 1), (24, 1)]
+
+decimal dates, marks, blocks 75 10312 6950
+budgets [(0, 508), (1, 506), (103, 402), (515, 0)]
+deletions to zero 505 omit one date 469 508
+per-date minimum: number of dates [(0, 18), (1, 4), (2, 8), (3, 5), (4, 6), (5, 7), (6, 2), (7, 2), (9, 5), (10, 2), (11, 2), (13, 1), (14, 4), (16, 2), (18, 1), (25, 2), (27, 1), (29, 1), (37, 1), (39, 1)]
+pair-compatible extras: dates, blocks, changes 27 85 97
+extra block size: count [(3, 30), (4, 21), (5, 15), (6, 4), (7, 3), (8, 2), (9, 1), (10, 4), (11, 2), (16, 1), (21, 1), (26, 1)]
+extra changes per supported date: frequency [(1, 11), (2, 6), (3, 2), (4, 3), (6, 1), (7, 1), (9, 1), (10, 1), (24, 1)]
+
+remove both dates, marks, blocks 75 9626 6766
+budgets [(0, 461), (1, 459), (96, 362), (481, 0)]
+deletions to zero 458 omit one date 425 461
+per-date minimum: number of dates [(0, 19), (1, 4), (2, 7), (3, 7), (4, 8), (5, 5), (6, 2), (7, 2), (9, 4), (10, 1), (11, 2), (12, 1), (13, 2), (14, 4), (16, 1), (18, 1), (24, 1), (25, 1), (29, 2), (36, 1)]
+pair-compatible extras: dates, blocks, changes 26 65 69
+extra block size: count [(3, 24), (4, 18), (5, 13), (6, 3), (7, 1), (8, 1), (9, 2), (10, 3)]
+extra changes per supported date: frequency [(1, 11), (2, 6), (3, 2), (4, 4), (6, 1), (7, 1), (11, 1)]
+
+joint dates, marks, blocks 55 6492 4534
+budgets [(0, 220), (1, 219), (64, 156), (324, 0)]
+deletions to zero 220 omit one date 198 220
+per-date minimum: number of dates [(0, 11), (1, 10), (2, 7), (3, 7), (4, 3), (5, 3), (6, 2), (7, 2), (8, 4), (9, 2), (10, 1), (19, 1), (21, 1), (22, 1)]
+pair-compatible extras: dates, blocks, changes 19 42 43
+extra block size: count [(3, 16), (4, 10), (5, 8), (6, 3), (7, 1), (8, 1), (9, 1), (10, 2)]
+extra changes per supported date: frequency [(1, 11), (2, 3), (3, 1), (4, 1), (5, 1), (6, 1), (8, 1)]
+
+parent dates, marks, blocks 75 10319 6950
+budgets [(0, 511), (1, 509), (103, 405), (515, 0)]
+deletions to zero 508 omit one date 471 511
+per-date minimum: number of dates [(0, 18), (1, 4), (2, 8), (3, 5), (4, 6), (5, 7), (6, 2), (7, 2), (9, 5), (10, 2), (11, 2), (13, 1), (14, 4), (16, 2), (18, 1), (25, 2), (27, 1), (29, 1), (39, 1), (40, 1)]
+pair-compatible extras: dates, blocks, changes 27 85 97
+extra block size: count [(3, 30), (4, 21), (5, 15), (6, 4), (7, 3), (8, 2), (9, 1), (10, 4), (11, 2), (16, 1), (21, 1), (26, 1)]
+extra changes per supported date: frequency [(1, 11), (2, 6), (3, 2), (4, 3), (6, 1), (7, 1), (9, 1), (10, 1), (24, 1)]
+
+S02 S7 links 24237 16995 16219
+All links audit [('count_mismatch', 5), ('date_year_mismatch', 1), ('doubled', 2561), ('prefixed', 3113)] doubled dates 31
+Eligible dates, marks, complete dates 75 10561 55
+main block minima [(1, 6506), (2, 423), (3, 21)]
+lines, deletions, dates affected, omitted range 1 505 57 466 505
+lines, deletions, dates affected, omitted range 2 21 14 18 21
+lines, deletions, dates affected, omitted range 3 0 0 0 0
+no forced triple, still >2: dates, blocks, sizes 1 1 [(4, 1)]
+complete block minima [(1, 4373), (2, 303), (3, 14)]
+lines, deletions, dates affected, omitted range 1 355 44 326 355
+lines, deletions, dates affected, omitted range 2 14 11 12 14
+lines, deletions, dates affected, omitted range 3 0 0 0 0
+no forced triple, still >2: dates, blocks, sizes 1 1 [(4, 1)]
+decimal block minima [(1, 6506), (2, 423), (3, 21)]
+lines, deletions, dates affected, omitted range 1 505 57 466 505
+lines, deletions, dates affected, omitted range 2 21 14 18 21
+lines, deletions, dates affected, omitted range 3 0 0 0 0
+no forced triple, still >2: dates, blocks, sizes 1 1 [(4, 1)]
+remove both block minima [(1, 6356), (2, 392), (3, 18)]
+lines, deletions, dates affected, omitted range 1 458 56 422 458
+lines, deletions, dates affected, omitted range 2 18 14 16 18
+lines, deletions, dates affected, omitted range 3 0 0 0 0
+no forced triple, still >2: dates, blocks, sizes 1 1 [(4, 1)]
+joint block minima [(1, 4330), (2, 199), (3, 5)]
+lines, deletions, dates affected, omitted range 1 220 44 198 220
+lines, deletions, dates affected, omitted range 2 5 5 4 5
+lines, deletions, dates affected, omitted range 3 0 0 0 0
+no forced triple, still >2: dates, blocks, sizes 0 0 []
+parent block minima [(1, 6506), (2, 422), (3, 22)]
+lines, deletions, dates affected, omitted range 1 508 57 468 508
+lines, deletions, dates affected, omitted range 2 22 14 19 22
+lines, deletions, dates affected, omitted range 3 0 0 0 0
+no forced triple, still >2: dates, blocks, sizes 1 1 [(4, 1)]
+
+boundaries, exhaustive examples 6 648
+S02 S7 links 24237 16995 16219
+All links audit [('count_mismatch', 5), ('date_year_mismatch', 1), ('doubled', 2561), ('prefixed', 3113)] doubled dates 31
+Eligible dates, marks, complete dates 75 10561 55
+main checked, exhaustive, extra dates and changes 6950 6875 27 97
+deletions for 1+ lines [(1, 505), (2, 21), (3, 0)] budgets [508, 506, 402, 0]
+complete checked, exhaustive, extra dates and changes 4690 4642 18 73
+deletions for 1+ lines [(1, 355), (2, 14), (3, 0)] budgets [358, 356, 285, 3]
+decimal checked, exhaustive, extra dates and changes 6950 6875 27 97
+deletions for 1+ lines [(1, 505), (2, 21), (3, 0)] budgets [508, 506, 402, 0]
+remove both checked, exhaustive, extra dates and changes 6766 6717 26 69
+deletions for 1+ lines [(1, 458), (2, 18), (3, 0)] budgets [461, 459, 362, 0]
+joint checked, exhaustive, extra dates and changes 4534 4505 19 43
+deletions for 1+ lines [(1, 220), (2, 5), (3, 0)] budgets [220, 219, 156, 0]
+parent checked, exhaustive, extra dates and changes 6950 6875 27 97
+deletions for 1+ lines [(1, 508), (2, 22), (3, 0)] budgets [511, 509, 405, 0]

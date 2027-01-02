@@ -1,5 +1,7 @@
 # T02 | Does a second sonar train improve the next-click forecast?
 
+[Follow-up [#3661](https://github.com/DenisSergeevitch/whales2human/pull/3661) on the same recordings](../../experiments/hawaii-aperture/) recovered no July paths. October's last B interval still won.
+
 **Inconclusive across encounters.** In one Hawaiian encounter, moving
 a forecast toward a second train's pace raised error by 0.902 ms.
 The second encounter gave no eligible paths. This checks timing at a

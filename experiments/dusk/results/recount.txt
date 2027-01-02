@@ -1,0 +1,2 @@
+shallow  1156 evenings, shares before 0.276, after sunset 0.277, later 0.306: -4.9%, one-sided p 0.0090
+deep     1220 evenings, shares before 0.246, after sunset 0.256, later 0.239: +5.5%, one-sided p 0.9900

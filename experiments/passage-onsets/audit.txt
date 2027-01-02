@@ -1,0 +1,48 @@
+2022 AMAR511 scheduled days with files 122
+AIS rows/files, directions/files, joint files/days, off schedule 699 34 2884 34 34 19 0
+2038 recordings rows 3654
+2038 bouts rows 439
+2986 recordings rows 3654
+2986 slow rows 428
+group files days nominal same_day exact miss minus1200 plus1200 padded
+2038recordings 3654 244 2514 453 6 3648 6 6 12
+2038bouts 361 124 264 45 0 361 0 0 0
+2986recordings 3654 244 2514 453 6 3648 6 6 12
+2986slow 347 123 252 42 0 347 0 0 0
+two+ 211 90 170 30 0 211 0 0 0
+union 386 129 282 48 0 386 0 0 0
+exact [] padded []
+pair 1 1 0 0 0 1 0 0 0
+20220526T142110Z nearest report 20220602T052614Z signed seconds from start 572704
+2023 AMAR700 scheduled days with files 41
+AIS rows/files, directions/files, joint files/days, off schedule 334 15 1350 15 15 7 0
+2038 recordings rows 3030
+2038 bouts rows 332
+2986 recordings rows 3030
+2986 slow rows 343
+group files days nominal same_day exact miss minus1200 plus1200 padded
+2038recordings 3030 194 822 162 6 3024 5 6 10
+2038bouts 275 84 84 23 1 274 2 1 3
+2986recordings 3030 194 822 162 6 3024 5 6 10
+2986slow 288 89 86 22 1 287 2 1 3
+two+ 184 62 63 12 0 184 0 0 0
+union 310 90 93 25 1 309 2 1 3
+exact ['20230601T232138Z'] padded ['20230601T224138Z', '20230601T232138Z', '20230601T234138Z']
+pair 1 1 0 0 0 1 0 0 0
+20230817T172138Z nearest report 20230812T172554Z signed seconds from start -431744
+2024 AMAR370 scheduled days with files 31
+AIS rows/files, directions/files, joint files/days, off schedule 438 24 2160 24 24 13 0
+2038 recordings rows 2695
+2038 bouts rows 298
+2986 recordings rows 2695
+2986 slow rows 308
+group files days nominal same_day exact miss minus1200 plus1200 padded
+2038recordings 2695 181 540 195 4 2691 4 3 9
+2038bouts 254 82 64 26 0 254 0 0 0
+2986recordings 2695 181 540 195 4 2691 4 3 9
+2986slow 264 81 68 31 0 264 0 0 0
+two+ 164 59 42 11 0 164 0 0 0
+union 286 84 71 31 0 286 0 0 0
+exact [] padded []
+pair 1 1 0 0 0 1 0 0 0
+20240622T004124Z nearest report 20240722T212630Z signed seconds from start 2666706

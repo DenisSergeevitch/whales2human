@@ -1,0 +1,5 @@
+one whale at both recorders: 34 couples, 24 days, 7 left out because the longest train of the file is another one
+canyon, pace of the whole track, as in the test: likeness +0.74, days drawn again +0.39 to +0.90, 34 couples, paces differ by 5% in the middle, by over 20% in 1
+canyon, pace of the same minutes: likeness +0.47, days drawn again -0.05 to +0.86, 34 couples, paces differ by 5% in the middle, by over 20% in 4
+same moment, 10 km +0.20, two whales at the canyon +0.54: difference -0.34 (-0.54 to -0.15)
+    with all the loss laid on the 10 km: +0.40 to be expected of a full sharing, difference -0.20 (-0.39 to +0.01)

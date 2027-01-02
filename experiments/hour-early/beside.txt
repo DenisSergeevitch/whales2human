@@ -1,0 +1,9 @@
+wearer and second tag, second at which the way down begins | near starts, second whale going down | other codas, second whale going down | seconds, second whale going down
+sw090a sw090b 5760 | 0, 0 | 11, 11 | 633, 592
+sw090a sw090b 29774 | 0, 0 | 7, 7 | 622, 412
+sw090a sw090b 33590 | 6, 6 | 1, 1 | 283, 282
+sw091a sw091b 7798 | 0, 0 | 15, 15 | 881, 620
+sw091a sw091b 15023 | 2, 2 | 8, 8 | 727, 711
+sw100b sw100a 68 | 3, 0 | 12, 0 | 590, 0
+near starts on the way down: the second whale was going down at 8 of 11
+by its share beside the wearer's other codas on the way down it would be 8.0, by its share of all seconds of these ways down 3.9

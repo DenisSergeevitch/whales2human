@@ -1,0 +1,27 @@
+socal02-c    406 recordings,   0 could not be read,  20 with a sperm whale by the rule, on 18 days
+socal05-e    524 recordings,   0 could not be read,   5 with a sperm whale by the rule, on  5 days
+socal07-e     33 recordings,   0 could not be read,   0 with a sperm whale by the rule, on  0 days
+socal14-e    347 recordings,   0 could not be read,   2 with a sperm whale by the rule, on  2 days
+socal18-d    342 recordings,   0 could not be read,   2 with a sperm whale by the rule, on  2 days
+socal18-h    524 recordings,   0 could not be read,   3 with a sperm whale by the rule, on  3 days
+socal19-e    423 recordings,   0 could not be read,   1 with a sperm whale by the rule, on  1 days
+socal24-a2   524 recordings,   0 could not be read,  12 with a sperm whale by the rule, on 12 days
+socal25-a2   512 recordings,   0 could not be read,   6 with a sperm whale by the rule, on  6 days
+socal26-a2   492 recordings,   0 could not be read,  15 with a sperm whale by the rule, on 10 days
+socal26-h    295 recordings,   0 could not be read,   0 with a sperm whale by the rule, on  0 days
+socal27-a2   439 recordings,   0 could not be read,  24 with a sperm whale by the rule, on 20 days
+socal27-e    524 recordings,   0 could not be read,   3 with a sperm whale by the rule, on  2 days
+socal29-a2   524 recordings,   0 could not be read,  21 with a sperm whale by the rule, on 20 days
+socal29-e    524 recordings,   0 could not be read,  36 with a sperm whale by the rule, on 17 days
+socal29-h    524 recordings,   0 could not be read,  10 with a sperm whale by the rule, on  7 days
+socal30-h    216 recordings,   0 could not be read,   1 with a sperm whale by the rule, on  1 days
+socal31-a2    34 recordings,   0 could not be read,   0 with a sperm whale by the rule, on  0 days
+socal31-e    524 recordings,   0 could not be read,  18 with a sperm whale by the rule, on 12 days
+socal31-g2   492 recordings,   0 could not be read,   9 with a sperm whale by the rule, on  8 days
+socal31-h    523 recordings,   0 could not be read,   7 with a sperm whale by the rule, on  6 days
+socal31-m    524 recordings,   0 could not be read,   6 with a sperm whale by the rule, on  4 days
+socal31-n    524 recordings,   0 could not be read,  22 with a sperm whale by the rule, on 17 days
+socal32-a2   262 recordings,   0 could not be read,   2 with a sperm whale by the rule, on  2 days
+socal32-e    524 recordings,   0 could not be read,   4 with a sperm whale by the rule, on  4 days
+flip07-h     524 recordings,   0 could not be read,   2 with a sperm whale by the rule, on  2 days
+all 11104 231

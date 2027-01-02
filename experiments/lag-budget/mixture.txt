@@ -1,0 +1,2 @@
+roles 3 negative, zero, positive 1374 393 1500 total 3267
+roles 4 negative, zero, positive 9300 1784 10740 total 21824

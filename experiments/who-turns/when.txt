@@ -1,0 +1,15 @@
+1. the caller: 5 calls while the whale is at the surface, on 4 days
+  leave the surface  0 to 6 minutes later: 1, foretold 1.5   (one coda on two tags counted once: 1, foretold 1.5)
+  leave the surface  6 to 12 minutes later: 3, foretold 1.5   (one coda on two tags counted once: 3, foretold 1.5)
+  leave the surface 12 to 18 minutes later: 0, foretold 0.3   (one coda on two tags counted once: 0, foretold 0.3)
+  leave the surface  0 to 18 minutes later: 4, foretold 3.4   (one coda on two tags counted once: 4, foretold 3.4)
+2. a whale whose tag recorded the call: 9 calls while the whale is at the surface, on 5 days
+  leave the surface  0 to 6 minutes later: 0, foretold 4.0   (one coda on two tags counted once: 0, foretold 3.8)
+  leave the surface  6 to 12 minutes later: 6, foretold 1.5   (one coda on two tags counted once: 5, foretold 1.4)
+  leave the surface 12 to 18 minutes later: 2, foretold 0.5   (one coda on two tags counted once: 2, foretold 0.4)
+  leave the surface  0 to 18 minutes later: 8, foretold 6.0   (one coda on two tags counted once: 7, foretold 5.7)
+
+net way in the first six minutes, one moment from every cycle
+  1. the caller                                                   17 calls, 10 days | seen -0.136, foretold -0.055, more by -0.081 (-0.241 to +0.042) | chance of as much 0.8876, of as little 0.1188
+  2. a whale whose tag recorded the call                          21 calls,  7 days | seen -0.195, foretold +0.176, more by -0.372 (-0.759 to -0.109) | chance of as much 1.0000, of as little 0.0000
+     without 133b                                                 19 calls,  6 days | seen -0.131, foretold +0.060, more by -0.191 (-0.321 to -0.070) | chance of as much 0.9943, of as little 0.0060

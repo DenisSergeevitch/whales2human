@@ -1,0 +1,50 @@
+These are the first outputs of 26 December 2026, among them the planned score of 11:19 UTC. They took the axes of the model's grid for east and north.
+At this station the grid lies turned by 31.99 degrees, so the directions of the current here are wrong. Right are score.txt, all-three.txt, after.txt and plant.txt.
+
+== score.txt
+
+BY THE RULE: [1388, 931] tracks, off by 2023 +7, 2024 -24. Mean -8 degrees (-34 to +18), without the busiest weeks -7: THE SAME WAY AS THE CURRENT
+no vote, a recorder that turns with the tide by degrees and not by errors: [1388, 931] tracks, off by 2023 +5, 2024 -26. Mean -10 degrees (-37 to +17), without the busiest weeks -10: THE SAME WAY AS THE CURRENT
+no vote, 2023: the tide explains 2.80% of what is left, interval of its own direction -32 to +29 degrees
+no vote, 2024: the tide explains 2.78% of what is left, interval of its own direction -40 to +43 degrees
+
+== all-three.txt
+
+all three after the forecast, no vote: [1471, 1388, 931] tracks, off by 2022 -27, 2023 +7, 2024 -24. Mean -15 degrees (-38 to +10), without the busiest weeks -10: THE SAME WAY AS THE CURRENT
+no vote, a recorder that turns with the tide by degrees and not by errors: [1471, 1388, 931] tracks, off by 2022 -25, 2023 +5, 2024 -26. Mean -15 degrees (-39 to +9), without the busiest weeks -12: THE SAME WAY AS THE CURRENT
+no vote, 2022: the tide explains 1.93% of what is left, interval of its own direction -47 to +50 degrees
+no vote, 2023: the tide explains 2.80% of what is left, interval of its own direction -32 to +29 degrees
+no vote, 2024: the tide explains 2.78% of what is left, interval of its own direction -40 to +43 degrees
+
+== after.txt
+
+model of the plan: strongest towards 334 degrees from north at hour 4.5, shortest over longest 0.34, clockwise
+second model, middle water: strongest towards 308 degrees from north at hour 4.2, shortest over longest 0.40, clockwise
+second model, near the floor: strongest towards 317 degrees from north at hour 3.6, shortest over longest 0.40, clockwise
+2022, whales: strongest towards 294 degrees from north at hour 3.8, shortest over longest 0.29, anticlockwise
+    likeness with the model of the plan 0.60 (95% above 0.18). A path at random is as alike in 14.1%
+    likeness with the second model, middle water 0.76 (95% above 0.43). A path at random is as alike in 6.9%
+    likeness with the second model, near the floor 0.71 (95% above 0.29). A path at random is as alike in 9.1%
+2023, whales: strongest towards 311 degrees from north at hour 3.3, shortest over longest 0.20, clockwise
+    likeness with the model of the plan 0.87 (95% above 0.64). A path at random is as alike in 2.7%
+    likeness with the second model, middle water 0.87 (95% above 0.65). A path at random is as alike in 2.7%
+    likeness with the second model, near the floor 0.98 (95% above 0.78). A path at random is as alike in 0.2%
+2024, whales: strongest towards 290 degrees from north at hour 4.3, shortest over longest 0.27, anticlockwise
+    likeness with the model of the plan 0.60 (95% above 0.16). A path at random is as alike in 14.1%
+    likeness with the second model, middle water 0.76 (95% above 0.36). A path at random is as alike in 6.7%
+    likeness with the second model, near the floor 0.65 (95% above 0.20). A path at random is as alike in 11.8%
+2022: at the strongest current bearings turn by up to 0.016 degrees a minute (-0.001 to 0.034). A rocking recorder would make -0.005 to 0.005
+2023: at the strongest current bearings turn by up to 0.042 degrees a minute (0.022 to 0.058). A rocking recorder would make -0.005 to 0.006
+2024: at the strongest current bearings turn by up to 0.038 degrees a minute (0.026 to 0.048). A rocking recorder would make -0.006 to 0.008
+
+== plant.txt
+
+tracks {'2022': 1471, '2023': 1388, '2024': 931} | 1,000 tries for each line
+nothing: same way 1.6%, opposite way 1.2%, cannot tell 97.2% | mean direction off by 91 degrees or less in half of the tries
+nothing, two recorders: same way 2.0%, opposite way 1.8%, cannot tell 96.2% | mean direction off by 86 degrees or less in half of the tries
+the tide, 1%: same way 98.4%, opposite way 0.0%, cannot tell 1.6% | mean direction off by 9 degrees or less in half of the tries
+the tide, 2%: same way 99.9%, opposite way 0.0%, cannot tell 0.1% | mean direction off by 6 degrees or less in half of the tries
+the tide, 3%: same way 100.0%, opposite way 0.0%, cannot tell 0.0% | mean direction off by 5 degrees or less in half of the tries
+the tide turned by one unknown angle, the same in all years, 2%: same way 25.0%, opposite way 24.8%, cannot tell 50.2% | mean direction off by 92 degrees or less in half of the tries
+whales that swim up and down the channel at an hour of their own, 2%: same way 32.8%, opposite way 34.4%, cannot tell 32.8% | mean direction off by 97 degrees or less in half of the tries
+the tide in the busiest week of each recorder only, 2% of this week: same way 8.0%, opposite way 0.2%, cannot tell 91.8% | mean direction off by 50 degrees or less in half of the tries

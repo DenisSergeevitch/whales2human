@@ -1,0 +1,5 @@
+weekend against working days: +1.2% (95% -3.5 to +6.3), 1585 days against 3976
+WITHDRAWN, whale days from 06:00 UTC on Kp and strike days from 00:00 UTC, days of Kp 6 or more and the two after against the rest: -10.9% (95% -22.4 to -0.5), 382 days against 5179
+WITHDRAWN, whale days from 06:00 UTC on Kp and strike days from 00:00 UTC, 30 strikes or more within 15 km against days without any: +4.8% (95% -6.8 to +16.0), 244 days against 4704
+days of Kp 6 or more and the two after against the rest: -6.4% (95% -18.7 to +5.5), 381 days against 5186
+30 strikes or more within 15 km against days without any: -3.0% (95% -14.1 to +7.9), 244 days against 4709

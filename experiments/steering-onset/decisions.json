@@ -1,0 +1,674 @@
+{
+  "pair": {
+    "old_20": {
+      "full": {
+        "trials": 300,
+        "positive_intervals": 247,
+        "towards": 234,
+        "towards_rate": 0.78,
+        "towards_wilson": [
+          0.7297464012422271,
+          0.8231732779590409
+        ],
+        "away": 0,
+        "no_strong": 57,
+        "open": 9,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 300,
+        "positive_intervals": 108,
+        "towards": 97,
+        "towards_rate": 0.3233333333333333,
+        "towards_wilson": [
+          0.27292452032605247,
+          0.3782094916064807
+        ],
+        "away": 0,
+        "no_strong": 193,
+        "open": 10,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 137,
+        "gained": 0,
+        "loss": 0.45666666666666667,
+        "paired_mc95": [
+          0.40020505011665014,
+          0.5131282832166831
+        ]
+      }
+    },
+    "0": {
+      "full": {
+        "trials": 2000,
+        "positive_intervals": 54,
+        "towards": 40,
+        "towards_rate": 0.02,
+        "towards_wilson": [
+          0.014721643767243237,
+          0.027118789129249185
+        ],
+        "away": 32,
+        "no_strong": 1889,
+        "open": 39,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "positive_intervals": 54,
+        "towards": 40,
+        "towards_rate": 0.02,
+        "towards_wilson": [
+          0.014721643767243237,
+          0.027118789129249185
+        ],
+        "away": 32,
+        "no_strong": 1889,
+        "open": 39,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 0,
+        "gained": 0,
+        "loss": 0.0,
+        "paired_mc95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.1": {
+      "full": {
+        "trials": 2000,
+        "positive_intervals": 612,
+        "towards": 549,
+        "towards_rate": 0.2745,
+        "towards_wilson": [
+          0.25538799159091197,
+          0.2944766284469194
+        ],
+        "away": 1,
+        "no_strong": 1350,
+        "open": 100,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "positive_intervals": 269,
+        "towards": 234,
+        "towards_rate": 0.117,
+        "towards_wilson": [
+          0.1036417591593104,
+          0.13182675292268253
+        ],
+        "away": 5,
+        "no_strong": 1710,
+        "open": 51,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 315,
+        "gained": 0,
+        "loss": 0.1575,
+        "paired_mc95": [
+          0.14153110342481628,
+          0.17346889657518372
+        ]
+      }
+    },
+    "0.2": {
+      "full": {
+        "trials": 2000,
+        "positive_intervals": 1630,
+        "towards": 1580,
+        "towards_rate": 0.79,
+        "towards_wilson": [
+          0.771601421008728,
+          0.8072866507829747
+        ],
+        "away": 0,
+        "no_strong": 340,
+        "open": 80,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "positive_intervals": 687,
+        "towards": 625,
+        "towards_rate": 0.3125,
+        "towards_wilson": [
+          0.2925614314278042,
+          0.3331574876723881
+        ],
+        "away": 0,
+        "no_strong": 1269,
+        "open": 106,
+        "invalid": 0
+      },
+      "pre_only": {
+        "trials": 2000,
+        "positive_intervals": 594,
+        "towards": 516,
+        "towards_rate": 0.258,
+        "towards_wilson": [
+          0.23930094249644362,
+          0.27762694242220465
+        ],
+        "away": 0,
+        "no_strong": 1375,
+        "open": 109,
+        "invalid": 0
+      },
+      "brief60": {
+        "trials": 2000,
+        "positive_intervals": 120,
+        "towards": 92,
+        "towards_rate": 0.046,
+        "towards_wilson": [
+          0.03765688480093504,
+          0.056083857980330706
+        ],
+        "away": 21,
+        "no_strong": 1840,
+        "open": 47,
+        "invalid": 0
+      },
+      "ramp60": {
+        "trials": 2000,
+        "positive_intervals": 589,
+        "towards": 518,
+        "towards_rate": 0.259,
+        "towards_wilson": [
+          0.24027492654619861,
+          0.2786491241372486
+        ],
+        "away": 0,
+        "no_strong": 1374,
+        "open": 108,
+        "invalid": 0
+      },
+      "bout_end": {
+        "trials": 2000,
+        "positive_intervals": 505,
+        "towards": 450,
+        "towards_rate": 0.225,
+        "towards_wilson": [
+          0.20723580692440086,
+          0.2438186077558813
+        ],
+        "away": 1,
+        "no_strong": 1450,
+        "open": 99,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 955,
+        "gained": 0,
+        "loss": 0.4775,
+        "paired_mc95": [
+          0.45560325757870973,
+          0.49939674242129023
+        ]
+      },
+      "clean_full": {
+        "trials": 2000,
+        "positive_intervals": 1741,
+        "towards": 1711,
+        "towards_rate": 0.8555,
+        "towards_wilson": [
+          0.839408789522182,
+          0.8702281398638534
+        ],
+        "away": 0,
+        "no_strong": 204,
+        "open": 85,
+        "invalid": 0
+      },
+      "clean_timed": {
+        "trials": 2000,
+        "positive_intervals": 776,
+        "towards": 716,
+        "towards_rate": 0.358,
+        "towards_wilson": [
+          0.33727945216985666,
+          0.379265009228689
+        ],
+        "away": 0,
+        "no_strong": 1161,
+        "open": 123,
+        "invalid": 0
+      },
+      "best_nonnegative": {
+        "max_hits": 857,
+        "trials": 2000,
+        "rate": 0.4285,
+        "wilson": [
+          0.40696918511115454,
+          0.4503049627057188
+        ],
+        "invalid": 0
+      },
+      "best_no_noise": {
+        "max_hits": 776,
+        "trials": 2000,
+        "rate": 0.388,
+        "wilson": [
+          0.3668774919437113,
+          0.4095519423988036
+        ],
+        "invalid": 0
+      }
+    },
+    "complete_windows_20": {
+      "full": {
+        "trials": 2000,
+        "positive_intervals": 1579,
+        "towards": 1539,
+        "towards_rate": 0.7695,
+        "towards_wilson": [
+          0.7505359627285191,
+          0.7874307108848043
+        ],
+        "away": 0,
+        "no_strong": 366,
+        "open": 95,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "positive_intervals": 626,
+        "towards": 568,
+        "towards_rate": 0.284,
+        "towards_wilson": [
+          0.2646655319343963,
+          0.3041626628690252
+        ],
+        "away": 0,
+        "no_strong": 1280,
+        "open": 152,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 971,
+        "gained": 0,
+        "loss": 0.4855,
+        "paired_mc95": [
+          0.4635902722544313,
+          0.5074097277455687
+        ]
+      }
+    },
+    "coverage": {
+      "has_later_centre": {
+        "pairs": 254,
+        "files": 174,
+        "weeks": 44,
+        "score": 0.00952017239968358,
+        "week_ci": [
+          -0.14916835872710635,
+          0.1713656921860384
+        ],
+        "outside_span": 18,
+        "at_20": {
+          "full": {
+            "trials": 2000,
+            "positive_intervals": 1374,
+            "towards": 1297,
+            "towards_rate": 0.6485,
+            "towards_wilson": [
+              0.6273087613813522,
+              0.6691218546912954
+            ],
+            "away": 0,
+            "no_strong": 312,
+            "open": 391,
+            "invalid": 0
+          },
+          "timed": {
+            "trials": 2000,
+            "positive_intervals": 935,
+            "towards": 855,
+            "towards_rate": 0.4275,
+            "towards_wilson": [
+              0.4059774613190692,
+              0.4493005207330052
+            ],
+            "away": 0,
+            "no_strong": 659,
+            "open": 486,
+            "invalid": 0
+          },
+          "loss": {
+            "lost": 442,
+            "gained": 0,
+            "loss": 0.221,
+            "paired_mc95": [
+              0.20281076055972358,
+              0.23918923944027642
+            ]
+          }
+        },
+        "at_zero": {
+          "full": {
+            "trials": 2000,
+            "positive_intervals": 55,
+            "towards": 40,
+            "towards_rate": 0.02,
+            "towards_wilson": [
+              0.014721643767243237,
+              0.027118789129249185
+            ],
+            "away": 41,
+            "no_strong": 1651,
+            "open": 268,
+            "invalid": 0
+          },
+          "timed": {
+            "trials": 2000,
+            "positive_intervals": 55,
+            "towards": 40,
+            "towards_rate": 0.02,
+            "towards_wilson": [
+              0.014721643767243237,
+              0.027118789129249185
+            ],
+            "away": 41,
+            "no_strong": 1651,
+            "open": 268,
+            "invalid": 0
+          },
+          "loss": {
+            "lost": 0,
+            "gained": 0,
+            "loss": 0.0,
+            "paired_mc95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "two_sided_windows": {
+        "pairs": 95,
+        "files": 84,
+        "weeks": 35,
+        "score": -0.16844783715012723,
+        "week_ci": [
+          -0.4199548281095832,
+          0.10721439184398712
+        ],
+        "outside_span": 5,
+        "at_20": {
+          "full": {
+            "trials": 2000,
+            "positive_intervals": 676,
+            "towards": 596,
+            "towards_rate": 0.298,
+            "towards_wilson": [
+              0.2783571977921895,
+              0.31841731771841775
+            ],
+            "away": 0,
+            "no_strong": 68,
+            "open": 1336,
+            "invalid": 0
+          },
+          "timed": {
+            "trials": 2000,
+            "positive_intervals": 295,
+            "towards": 253,
+            "towards_rate": 0.1265,
+            "towards_wilson": [
+              0.11264381299990543,
+              0.14178827384767773
+            ],
+            "away": 4,
+            "no_strong": 111,
+            "open": 1632,
+            "invalid": 0
+          },
+          "loss": {
+            "lost": 343,
+            "gained": 0,
+            "loss": 0.1715,
+            "paired_mc95": [
+              0.1549755127298978,
+              0.18802448727010224
+            ]
+          }
+        },
+        "at_zero": {
+          "full": {
+            "trials": 2000,
+            "positive_intervals": 63,
+            "towards": 47,
+            "towards_rate": 0.0235,
+            "towards_wilson": [
+              0.01771813278982021,
+              0.03110888028346862
+            ],
+            "away": 48,
+            "no_strong": 161,
+            "open": 1744,
+            "invalid": 0
+          },
+          "timed": {
+            "trials": 2000,
+            "positive_intervals": 63,
+            "towards": 47,
+            "towards_rate": 0.0235,
+            "towards_wilson": [
+              0.01771813278982021,
+              0.03110888028346862
+            ],
+            "away": 48,
+            "no_strong": 161,
+            "open": 1744,
+            "invalid": 0
+          },
+          "loss": {
+            "lost": 0,
+            "gained": 0,
+            "loss": 0.0,
+            "paired_mc95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "reassigned": {
+        "total": 142146,
+        "moved": 40956,
+        "unsupported": 0,
+        "at_20": {
+          "full": {
+            "trials": 2000,
+            "positive_intervals": 1601,
+            "towards": 1557,
+            "towards_rate": 0.7785,
+            "towards_wilson": [
+              0.7597762912939947,
+              0.7961558742025195
+            ],
+            "away": 0,
+            "no_strong": 366,
+            "open": 77,
+            "invalid": 0
+          },
+          "timed": {
+            "trials": 2000,
+            "positive_intervals": 1163,
+            "towards": 1090,
+            "towards_rate": 0.545,
+            "towards_wilson": [
+              0.5231099529812152,
+              0.5667175064347387
+            ],
+            "away": 0,
+            "no_strong": 784,
+            "open": 126,
+            "invalid": 0
+          },
+          "loss": {
+            "lost": 467,
+            "gained": 0,
+            "loss": 0.2335,
+            "paired_mc95": [
+              0.2149540452276188,
+              0.25204595477238123
+            ]
+          }
+        }
+      }
+    }
+  },
+  "track": {
+    "donor_updates": 61492,
+    "0": {
+      "full": {
+        "trials": 2000,
+        "positive_intervals": 64,
+        "towards": 63,
+        "towards_rate": 0.0315,
+        "towards_wilson": [
+          0.024697932385212288,
+          0.04009840680646833
+        ],
+        "away": 68,
+        "no_strong": 1660,
+        "open": 209,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "positive_intervals": 64,
+        "towards": 63,
+        "towards_rate": 0.0315,
+        "towards_wilson": [
+          0.024697932385212288,
+          0.04009840680646833
+        ],
+        "away": 68,
+        "no_strong": 1660,
+        "open": 209,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 0,
+        "gained": 0,
+        "loss": 0.0,
+        "paired_mc95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.2": {
+      "full": {
+        "trials": 2000,
+        "positive_intervals": 1506,
+        "towards": 1506,
+        "towards_rate": 0.753,
+        "towards_wilson": [
+          0.7336257693045558,
+          0.7714041691895847
+        ],
+        "away": 0,
+        "no_strong": 240,
+        "open": 254,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "positive_intervals": 649,
+        "towards": 648,
+        "towards_rate": 0.324,
+        "towards_wilson": [
+          0.30384330103937957,
+          0.344831524356001
+        ],
+        "away": 1,
+        "no_strong": 903,
+        "open": 448,
+        "invalid": 0
+      },
+      "late90": {
+        "trials": 2000,
+        "positive_intervals": 406,
+        "towards": 403,
+        "towards_rate": 0.2015,
+        "towards_wilson": [
+          0.18449991230858456,
+          0.2196446068989217
+        ],
+        "away": 3,
+        "no_strong": 1209,
+        "open": 385,
+        "invalid": 0
+      },
+      "loss": {
+        "lost": 858,
+        "gained": 0,
+        "loss": 0.429,
+        "paired_mc95": [
+          0.40730316558776936,
+          0.45069683441223063
+        ]
+      },
+      "affected_paths": {
+        "total": 2188,
+        "trials": 1361,
+        "max_per_trial": 6
+      },
+      "full_keep_baseline": {
+        "trials": 2000,
+        "positive_intervals": 1437,
+        "towards": 1437,
+        "towards_rate": 0.7185,
+        "towards_wilson": [
+          0.6983852381210848,
+          0.7377769814874912
+        ],
+        "away": 0,
+        "no_strong": 287,
+        "open": 276,
+        "invalid": 0
+      },
+      "full_hostile": {
+        "positive_intervals": 1385,
+        "trials": 2000,
+        "invalid": 0
+      },
+      "timed_keep_baseline": {
+        "trials": 2000,
+        "positive_intervals": 593,
+        "towards": 592,
+        "towards_rate": 0.296,
+        "towards_wilson": [
+          0.27639985423466956,
+          0.3163823297463397
+        ],
+        "away": 1,
+        "no_strong": 963,
+        "open": 444,
+        "invalid": 0
+      },
+      "timed_hostile": {
+        "positive_intervals": 719,
+        "trials": 2000,
+        "invalid": 0
+      },
+      "paired_restore_loss": {
+        "lost": 845,
+        "gained": 0,
+        "loss": 0.4225,
+        "paired_mc95": [
+          0.4008459554858241,
+          0.4441540445141759
+        ]
+      }
+    }
+  }
+}

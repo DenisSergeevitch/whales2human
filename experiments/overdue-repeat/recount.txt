@@ -1,0 +1,11 @@
+verified lines including hidden 131
+wider labels 51 Counter({True: 60, False: 6})
+wider labels 2 Counter({True: 3, False: 2})
+tail diagnostic and isolated deletions [(('isolated', False, True), 1), (('isolated', True, False), 8), (('isolated', True, True), 18), (('no own tail', 0, True, False), 7), (('no own tail', 0, True, True), 3), (('no own tail', 1, True, False), 4), (('no own tail', 1, True, True), 7)]
+isolated false slots by tag (deleted, cue, hit) {'100b': [(2946, 2947, True)], '091b': [(2758, 2759, True), (2760, 2761, True)], '061b': [(406, 408, True), (409, 410, True), (411, 413, True), (485, 486, True), (572, 573, True), (610, 612, True), (939, 940, False), (1248, 1249, True)], '078a': [(1300, 1301, True), (1403, 1404, False)], '085a': [(1557, 1558, False), (1687, 1688, True), (1796, 1797, True), (1798, 1799, True), (1800, 1801, False), (1829, 1830, False), (1899, 1900, True), (1906, 1907, True), (1908, 1909, True), (1932, 1933, True), (1934, 1935, False)], '090a': [(1974, 1975, False), (1984, 1985, True), (2148, 2149, False)]}
+omit None 0.193397 0.215672
+omit 1 0.237741 0.246857
+omit 2 0.205782 0.240272
+omit 3 0.194074 0.211999
+omit 4 0.183926 0.213493
+omit 5 0.184555 0.20948

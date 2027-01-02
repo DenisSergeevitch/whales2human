@@ -1,0 +1,26 @@
+Hawaii Sb: 555 of 1869 days, bin 14, deviance 19.1%: enso <0.001 (2.69), sal 0.016 (2.62) | at ENSO -2 over +2: 1.36 (0.59 to 3.15)
+Hawaii St: 1840 of 1869 days, bin 94, deviance 18.5%: temp 0.031 (1.00)
+Hawaii Tt_Pe: 416 of 1869 days, bin 8, deviance 3.9%: enso 0.0452 (1.00), ssh 0.0038 (1.04) | at ENSO -2 over +2: 0.50 (0.26 to 0.99)
+Hawaii Gm: 1277 of 1869 days, bin 14, deviance 29.0%: enso <0.001 (2.78), pdo 0.1609 (1.00), sal 0.1253 (2.10), temp 0.0028 (1.00) | at ENSO -2 over +2: 3.27 (1.67 to 6.42)
+Hawaii Md: 789 of 1869 days, bin 48, deviance 0.0%: nothing
+Hawaii Zc: 193 of 1869 days, bin 3, deviance 10.7%: enso <0.001 (2.69), pdo 0.049 (1.73), temp 0.023 (1.00) | at ENSO -2 over +2: 1.37 (0.51 to 3.72)
+Hawaii Ko: 723 of 1869 days, bin 15, deviance 30.6%: enso 0.0017 (2.60), pdo <0.001 (2.78), sal 0.0231 (1.00) | at ENSO -2 over +2: 0.78 (0.28 to 2.15)
+Hawaii Pc: fewer than 100 days
+Manawai Sb: 583 of 1370 days, bin 17, deviance 42.4%: enso 0.0053 (2.42), pdo <0.001 (2.32), ssh 0.0238 (1.67) | at ENSO -2 over +2: 2.58 (1.18 to 5.66)
+Manawai St: 617 of 1370 days, bin 11, deviance 34.5%: enso 0.015 (2.70), pdo <0.001 (2.08), ssh 0.014 (1.00), temp 0.058 (1.00) | at ENSO -2 over +2: 1.56 (0.81 to 3.01)
+Manawai Tt_Pe: 400 of 1370 days, bin 28, deviance 24.7%: pdo 0.0015 (1.95), sal 0.0219 (1.00)
+Manawai Gm: 225 of 1370 days, bin 5, deviance 29.2%: pdo <0.001 (1.78), temp 0.005 (2.33)
+Manawai Md: 1268 of 1370 days, bin 14, deviance 30.7%: enso 0.004 (2.62), pdo 0.029 (1.94), temp 0.020 (1.30) | at ENSO -2 over +2: 1.59 (1.02 to 2.47)
+Manawai Zc: 642 of 1370 days, bin 7, deviance 10.3%: pdo 0.0013 (1.10), ssh <0.001 (1.00), temp 0.0064 (1.00)
+Manawai Ko: 142 of 1370 days, bin 2, deviance 7.1%: pdo <0.001 (2.53), ssh 0.2 (2.55)
+Manawai Pc: fewer than 100 days
+Hawaii, all recorders, Sb: 555 of 1869 days, bin 14, deviance 19.1%: enso <0.001 (2.69), sal 0.016 (2.62) | at ENSO -1 over +1: 0.63 (0.37 to 1.07)
+Hawaii, all recorders, Gm: 1277 of 1869 days, bin 14, deviance 29.0%: enso <0.001 (2.78), pdo 0.1609 (1.00), sal 0.1253 (2.10), temp 0.0028 (1.00) | at ENSO -1 over +1: 1.18 (0.83 to 1.69)
+Hawaii, all recorders, Md: 789 of 1869 days, bin 48, deviance 0.0%: nothing
+Hawaii, all recorders, Zc: 193 of 1869 days, bin 3, deviance 10.7%: enso <0.001 (2.69), pdo 0.049 (1.73), temp 0.023 (1.00) | at ENSO -1 over +1: 0.67 (0.35 to 1.30)
+Hawaii, all recorders, Ko: 723 of 1869 days, bin 15, deviance 30.6%: enso 0.0017 (2.60), pdo <0.001 (2.78), sal 0.0231 (1.00) | at ENSO -1 over +1: 1.13 (0.69 to 1.85)
+Hawaii, without Hawaii 10, Sb: 447 of 1704 days, bin 12, deviance 17.6%: enso <0.001 (1.00), sal 0.0044 (2.52), temp 0.1562 (1.68) | at ENSO -1 over +1: 0.43 (0.26 to 0.70)
+Hawaii, without Hawaii 10, Gm: 1115 of 1704 days, bin 12, deviance 15.7%: pdo 0.0554 (1.00), sal 0.0389 (2.20), temp 0.0037 (1.14)
+Hawaii, without Hawaii 10, Md: 651 of 1704 days, bin 33, deviance 25.0%: enso 0.010 (1.00), sal 0.024 (2.29) | at ENSO -1 over +1: 2.32 (1.22 to 4.42)
+Hawaii, without Hawaii 10, Zc: 132 of 1704 days, bin 3, deviance 9.8%: enso <0.001 (1.00), pdo 0.015 (1.00), temp 0.043 (1.47) | at ENSO -1 over +1: 0.37 (0.22 to 0.64)
+Hawaii, without Hawaii 10, Ko: 636 of 1704 days, bin 8, deviance 25.0%: enso <0.001 (2.63), pdo <0.001 (2.89), sal 0.014 (1.00) | at ENSO -1 over +1: 1.21 (0.79 to 1.85)

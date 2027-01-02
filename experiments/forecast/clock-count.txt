@@ -1,0 +1,46 @@
+lost by the old clock, of all          both hold a whale       a value on both  can enter a forecast
+click pace
+adeon-2018-2020                           1,026 of 1,549        1,015 of 1,526        1,011 of 1,520
+    bleAMAR384                                508 of 747            506 of 744            505 of 742
+    bleAMAR705                                337 of 507            335 of 502            335 of 501
+    chbAMAR706                                    4 of 5                1 of 2                0 of 1
+    hatAMAR378                                  55 of 95              55 of 94              55 of 94
+    jaxAMAR495                                  33 of 66              29 of 56              29 of 56
+    vacAMAR510                                 89 of 129             89 of 128             87 of 126
+northeast-2022                                188 of 734            186 of 728            183 of 719
+    aeon1AMAR511                              155 of 668            154 of 666            151 of 657
+    aeon2-ecsAMAR705                            33 of 66              32 of 62              32 of 62
+escarpment-2017                               120 of 408            120 of 405            120 of 405
+    bleAMAR501                                    0 of 0                0 of 0                0 of 0
+    bleAMAR508                                120 of 408            120 of 405            120 of 405
+adeon-other                                   220 of 449            196 of 407            195 of 405
+    chbAMAR493                                    0 of 0                0 of 0                0 of 0
+    chbAMAR507                                    0 of 0                0 of 0                0 of 0
+    hatAMAR381                                 31 of 106             31 of 104             31 of 104
+    hatAMAR509                                    0 of 0                0 of 0                0 of 0
+    jaxAMAR494                                   4 of 12                3 of 7                3 of 7
+    jaxAMAR504                                    0 of 0                0 of 0                0 of 0
+    savAMAR505                                   7 of 29               5 of 25               5 of 25
+    savAMAR509                                 80 of 127             75 of 119             74 of 117
+    savAMAR510                                    0 of 0                0 of 0                0 of 0
+    savAMAR679                                  30 of 40              25 of 34              25 of 34
+    wilAMAR379                                  24 of 74              23 of 70              23 of 70
+    wilAMAR504                                  39 of 55              32 of 46              32 of 46
+    wilAMAR511                                    0 of 0                0 of 0                0 of 0
+    wilAMAR532                                    5 of 6                2 of 2                2 of 2
+northeast-2023                                169 of 697            168 of 690            165 of 680
+    aeon1-necAMAR700                          164 of 684            164 of 681            162 of 672
+    wilAMAR371                                   5 of 13                4 of 9                3 of 8
+northeast-2024                                185 of 436            185 of 435            184 of 428
+    aeon1-necAMAR370                          185 of 436            185 of 435            184 of 428
+gulf                                          284 of 578            275 of 559            272 of 552
+    aeon2-ecsAMAR507                          146 of 208            145 of 207            143 of 205
+    aeon2AMAR507                               30 of 137             29 of 135             29 of 132
+    aeon3-gebAMAR679                             8 of 15                5 of 8                5 of 8
+    aeon4-jobAMAR929                           70 of 168             69 of 164             68 of 163
+    aeon5-wibAMAR504                            30 of 50              27 of 45              27 of 44
+northeast tables                            542 of 1,867          539 of 1,853          532 of 1,827
+all tables                                2,192 of 4,851        2,145 of 4,750        2,130 of 4,709
+depth, all tables                             373 of 641            328 of 548            246 of 413
+sideways speed, all tables                    373 of 641            365 of 628            264 of 455
+speed up or down, all tables                  373 of 641            349 of 585            259 of 437

@@ -1,0 +1,10 @@
+ms date N edges size reference extra possible_extra | A once/possible twice/possible | B likewise
+1 119 86 65 65 65 0 0 0 0 0 0 0 0 0 0
+1 090 216 155 155 155 0 0 0 0 0 0 0 0 0 0
+1 091 64 57 54 54 0 0 0 0 0 0 0 0 0 0
+1 all 366 277 274 274 0 0 0 0 0 0 0 0 0 0
+2 119 86 71 69 69 0 0 0 0 0 2 0 0 0 2
+2 090 216 163 160 159 0 1 0 1 1 1 1 1 1 1
+2 091 64 85 57 56 0 1 1 2 0 2 0 1 0 2
+2 all 366 319 286 284 0 2 1 3 1 5 1 2 1 5
+Independent grid recount agrees.

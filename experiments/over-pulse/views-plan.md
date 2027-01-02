@@ -1,0 +1,7 @@
+# How often are the same overlaps counted twice?
+
+@alitsvin with Codex. The [primary comparison](plan.md) recovered eight of nine eligible held views by pulses and nine by timing. Recount opportunities on those same spent dates. A second tag can contribute another view of one event. Clock proximity cannot establish source identity.
+
+Use all 56 development and 13 held confirmed scorable overlaps from [#3479](../hear-overlap-crossview/run.py) before pulse exclusions. Put first clicks on its date clock (subtract B minus A offset from B except sw078, mapped to C). Connect different tags within the same date at absolute corrected first-time distance ≤0.3 s. Take connected components. Report repeated tags or spans over 0.3 s as ambiguous. Count all occupied floor(time/600) blocks per date and those with eligible views. Count groups crossing blocks and use earliest corrected start for group-level block counts.
+
+Attach split.py results without changing eligibility. Tabulate zero, partial and complete coverage per component. Check eligible views for different reference partitions by sorted click index. Per rule count components with every eligible view right, every one wrong, both right and wrong, and any abstention separately. Keep ties in the denominator. Report equal-component credit averaging correctness first across eligible views then components, by date and role. A reversal would qualify the view-level comparison. No waveform or individual inference.

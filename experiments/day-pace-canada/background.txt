@@ -1,0 +1,20 @@
+$ python3 background.py measure SOUND
+1000 pairs, 0 lost
+all            by day less in the evening +0.04 dB (-0.29 to +0.36), 1000 pairs, 220 weeks
+AMAR386, 507   by day less in the evening +0.09 dB (-0.69 to +0.91), 177 pairs, 38 weeks
+AMAR376, 504   by day less in the evening -1.52 dB (-3.83 to +0.76), 41 pairs, 23 weeks
+AMAR377, 506   by day less in the evening +0.34 dB (-0.38 to +1.09), 121 pairs, 33 weeks
+AMAR384, 510   by day less in the evening -0.74 dB (-1.41 to -0.13), 246 pairs, 45 weeks
+AMAR383, 505   by day less in the evening +0.31 dB (-0.26 to +0.89), 275 pairs, 48 weeks
+AMAR385, 509   by day less in the evening +0.99 dB (+0.13 to +1.80), 140 pairs, 33 weeks
+spread of a pair 4.9 dB
+margin for a yes 0.0040, for a no and the opposite 0.0032
+weight in the score: station 13 11%, station 14 3%, station 15 8%, station 16 20%, station 17 38%, station 19 21%
+weighed so: +0.17 dB (-0.13 to +0.50), margins 0.0055 and 0.0030
+weighed so, without station 13: +0.18 dB (-0.15 to +0.54), margins 0.0060 and 0.0030
+weighed so, without station 14: +0.22 dB (-0.08 to +0.55), margins 0.0061 and 0.0030
+weighed so, without station 15: +0.16 dB (-0.17 to +0.52), margins 0.0057 and 0.0030
+weighed so, without station 16: +0.40 dB (+0.04 to +0.78), margins 0.0086 and 0.0030
+weighed so, without station 17: +0.09 dB (-0.29 to +0.49), margins 0.0054 and 0.0032
+weighed so, without station 19: -0.04 dB (-0.38 to +0.31), margins 0.0034 and 0.0041
+the stricter of both: for a yes 0.0055, for a no and the opposite 0.0032

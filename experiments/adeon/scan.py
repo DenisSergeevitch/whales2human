@@ -45,7 +45,7 @@ def index(deployment):
 def index_low(deployment):
     """2017-2018: one file per hydrophone. Only moments recorded on all four, as [name, bytes, [four names], [four sizes]]."""
     found = []
-    for c in "1234":
+    for c in "1235" if deployment.endswith("amar375") else "1234":           # AMAR375 numbers its fourth hydrophone 5
         part = {}
         for folder in (f"{deployment}.{c}", f"{deployment}.{c}tr"):
             token = None
@@ -135,6 +135,8 @@ def main():
             first.setdefault(hour(f[0]), tuple(f))
         done = json.loads((work / "screen.json").read_text()) if (work / "screen.json").exists() else {}
         todo = [v for v in first.values() if v[0] not in done]
+        if lander.load.__module__ == "lander" and any(v[0].endswith(".wav") for v in todo):      # its length comes from a FLAC header, a WAV file would be cut to about 8 s
+            raise SystemExit("WAV files: python3 ../aeon/sides.py wav screen WORK")
         with Pool(2 * a.jobs) as pool:
             for i, (n, r) in enumerate(pool.imap_unordered(screen, todo, chunksize=4)):
                 done[n] = r

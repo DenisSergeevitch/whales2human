@@ -1,0 +1,6 @@
+role,date,views,clusters,repeated,ambiguous,blocks,crossing,first_blocks,eligible,covered,covered_blocks,block_loads,repeated_eligible,missing,partial,complete,reference_conflict,pulse_right,pulse_wrong,pulse_conflict,pulse_tie,pulse_credit,tempo_right,tempo_wrong,tempo_conflict,tempo_tie,tempo_credit,tracker_right,tracker_wrong,tracker_conflict,tracker_tie,tracker_credit
+dev,sw090,56,28,28,0,7,0,7,45,25,7,1 1 2 2 4 6 9,20,3,5,20,0,15,3,6,1,0.74,3,21,1,0,0.14,2,23,0,0,0.08
+held,sw091,7,4,3,0,2,0,2,5,3,2,1 2,2,1,0,3,0,2,1,0,0,0.666667,3,0,0,0,1.0,0,3,0,0,0.0
+held,sw119,6,3,3,0,2,0,2,4,3,2,1 2,1,0,2,1,0,3,0,0,0,1.0,3,0,0,0,1.0,1,2,0,0,0.333333
+dev,all,56,28,28,0,7,0,7,45,25,7,1 1 2 2 4 6 9,20,3,5,20,0,15,3,6,1,0.74,3,21,1,0,0.14,2,23,0,0,0.08
+held,all,13,7,6,0,4,0,4,9,6,4,1 1 2 2,3,1,2,4,0,5,1,0,0,0.833333,6,0,0,0,1.0,1,5,0,0,0.166667

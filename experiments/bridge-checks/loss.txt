@@ -1,0 +1,26 @@
+shortest first 11 9 8 13 16 30 23 31 32 12 29 10 15 6 17 21 5 18 7 27 14 3 2 28 4 25 26 24 20 22 1 19
+losses 0 number 22 s 125.9363
+306 minimum H -3.808806016 lost ()
+303 minimum H -3.827918035 lost ()
+303 minimum H -3.827918035 lost ()
+losses 0 number 23 s 135.0469
+306 minimum H 1.215819117 lost ()
+303 minimum H 1.179540614 lost ()
+303 minimum H 1.179540614 lost ()
+losses 1 number 28 s 181.0224
+306 minimum H -1.475926578 lost (18,)
+303 minimum H -1.487677838 lost (18,)
+303 minimum H -1.487677838 lost (18,)
+losses 1 number 29 s 190.5368
+306 minimum H 4.150336070 lost (20,)
+303 minimum H 4.088090333 lost (20,)
+303 minimum H 4.088090333 lost (20,)
+within ten seconds 25 26 1.5880
+within ten seconds 26 27 2.1095
+within ten seconds 21 22 9.1277
+local comparisons 2763 2736 2736
+closest in 10 checks 8 9 span 35.2274
+closest in 11 checks 8 9 span 35.2274
+all except 8 and 9 306 -8.116063148
+all except 8 and 9 303 -8.501097267
+all except 8 and 9 303 -8.501097267

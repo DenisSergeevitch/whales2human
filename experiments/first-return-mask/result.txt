@@ -1,0 +1,35 @@
+inventory {'zero': 5, 'outside': 1349, 'rec': 47, 'rows': 2192, 'clicks': 12350, 'excluded_rec': 56, 'excluded_rows': 294}
+106a anchors=208 exclude_early=86 exclude_join=54 exclude_edge=3 exclude_alone=8 matched=57 abstain=0 common=57 pairs=11 rotated=6.850 age=11.2275
+  window 0 O R J C age nearest 3.000000 12.100000 14.511795 16.140287 9.437607 12.000000 draws/hits join=1759/68 early=1953/233 edge=199/128 alone=717/144 ok=6772/1847 short 45
+  window 1 O R J C age nearest 11.000000 6.235000 7.463223 9.154631 10.906044 11.000000 draws/hits join=1759/33 early=1953/99 edge=199/20 alone=717/78 ok=6772/1017 short 10
+114b anchors=28 exclude_early=0 exclude_join=4 exclude_edge=0 exclude_alone=2 matched=22 abstain=0 common=22 pairs=4 rotated=4.480 age=5.4196
+  window 0 O R J C age nearest 9.000000 7.845000 8.946836 8.617094 7.975974 10.000000 draws/hits join=680/62 early=78/62 edge=85/67 alone=219/74 ok=3338/1304 short 28
+  window 1 O R J C age nearest 4.000000 4.480000 4.925210 5.203208 5.419580 8.000000 draws/hits join=680/71 early=78/0 edge=85/0 alone=219/38 ok=3338/787 short 35
+119a anchors=146 exclude_early=74 exclude_join=55 exclude_edge=0 exclude_alone=1 matched=16 abstain=0 common=16 pairs=10 rotated=1.565 age=4.2619
+  window 0 O R J C age nearest 1.000000 2.730000 7.252427 6.470313 4.923077 5.000000 draws/hits join=2041/28 early=60/48 edge=35/28 alone=35/26 ok=1029/416 short 0
+  window 1 O R J C age nearest 9.000000 1.530000 3.235874 3.678096 4.261905 4.000000 draws/hits join=2041/46 early=60/2 edge=35/0 alone=35/0 ok=1029/258 short 0
+061b anchors=4276 exclude_early=900 exclude_join=373 exclude_edge=4 exclude_alone=376 matched=2623 abstain=1 common=2622 pairs=385 rotated=135.060 age=317.9011
+  window 0 O R J C age nearest 303.000000 237.695000 269.268783 316.171541 346.046242 409.000000 draws/hits join=115491/431 early=13925/1185 edge=1326/933 alone=77613/1391 ok=316045/43599 short 114
+  window 1 O R J C age nearest 349.000000 122.285000 137.465482 164.562669 291.827385 325.000000 draws/hits join=115491/452 early=13925/380 edge=1326/76 alone=77613/680 ok=316045/22869 short 62
+078a anchors=719 exclude_early=379 exclude_join=142 exclude_edge=0 exclude_alone=17 matched=181 abstain=0 common=181 pairs=56 rotated=21.115 age=39.2861
+  window 0 O R J C age nearest 29.000000 36.960000 43.064497 56.404135 42.869116 44.000000 draws/hits join=6250/124 early=5909/321 edge=134/106 alone=1309/435 ok=22598/6406 short 28
+  window 1 O R J C age nearest 53.000000 18.790000 21.387569 27.856966 35.415355 50.000000 draws/hits join=6250/119 early=5909/134 edge=134/0 alone=1309/188 ok=22598/3317 short 24
+085a anchors=462 exclude_early=83 exclude_join=70 exclude_edge=2 exclude_alone=17 matched=290 abstain=0 common=290 pairs=110 rotated=45.475 age=79.9889
+  window 0 O R J C age nearest 24.000000 79.955000 88.760522 94.206613 51.811330 49.000000 draws/hits join=6671/314 early=6512/763 edge=864/636 alone=2746/739 ok=41207/13539 short 105
+  window 1 O R J C age nearest 104.000000 40.240000 44.488405 51.412116 76.165702 86.000000 draws/hits join=6671/252 early=6512/305 edge=864/11 alone=2746/205 ok=41207/7275 short 82
+090a anchors=442 exclude_early=102 exclude_join=144 exclude_edge=0 exclude_alone=35 matched=161 abstain=0 common=161 pairs=54 rotated=19.935 age=44.5808
+  window 0 O R J C age nearest 9.000000 35.830000 45.978568 49.938944 22.050487 25.000000 draws/hits join=6794/148 early=3277/460 edge=432/294 alone=2592/420 ok=19105/5844 short 43
+  window 1 O R J C age nearest 53.000000 18.945000 23.650820 27.989660 43.879142 62.000000 draws/hits join=6794/138 early=3277/170 edge=432/35 alone=2592/162 ok=19105/3284 short 11
+replay anchors=6281 exclude_early=1624 exclude_join=842 exclude_edge=9 exclude_alone=456 matched=3350 abstain=1 common=3349 pairs=630 rotated=234.480 age=502.6659
+  window 0 O R J C age nearest 378.000000 413.115000 477.783428 547.948927 485.113833 554.000000 draws/hits join=139686/1175 early=31714/3072 edge=3075/2192 alone=85231/3229 ok=410094/72955 short 363
+  window 1 O R J C age nearest 583.000000 212.505000 242.616583 289.857347 467.875113 546.000000 draws/hits join=139686/1111 early=31714/1090 edge=3075/142 alone=85231/1351 ok=410094/38807 short 224
+primary anchors=2005 exclude_early=724 exclude_join=469 exclude_edge=5 exclude_alone=80 matched=727 abstain=0 common=727 pairs=245 rotated=99.420 age=184.7647
+  window 0 O R J C age nearest 75.000000 175.420000 208.514645 231.777386 139.067591 145.000000 draws/hits join=24195/744 early=17789/1887 edge=1749/1259 alone=7618/1838 ok=94049/29356 short 249
+  window 1 O R J C age nearest 234.000000 90.220000 105.151101 125.294678 176.047729 221.000000 draws/hits join=24195/659 early=17789/710 edge=1749/66 alone=7618/671 ok=94049/15938 short 162
+omit none R-O 100.42 R-J -33.09465 share -0.329562
+omit 106a R-O 91.32 R-J -30.68285 share -0.335993
+omit 114b R-O 101.575 R-J -31.99281 share -0.314967
+omit 119a R-O 98.69 R-J -28.57222 share -0.289515
+omit 078a R-O 92.46 R-J -26.99015 share -0.291912
+omit 085a R-O 44.465 R-J -24.28912 share -0.546253
+omit 090a R-O 73.59 R-J -22.94608 share -0.31181

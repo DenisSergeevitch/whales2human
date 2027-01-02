@@ -1,0 +1,304 @@
+hash check PASS
+check1 published 2022+2024 h2 -0.6622 p 0.2029 h2_cases 1047 h2_beginnings 449 h2_weeks 54 PASS
+check1 published 2023 h2 -0.8463 p 0.1827 h2_cases 559 h2_beginnings 210 h2_weeks 25 PASS
+check1 earlier 2022+2024 bouts 755 beginnings 528 cases 1078 mean -0.010745 h2 -0.7293 p 0.1451 h2_cases 1078 h2_beginnings 466 h2_weeks 54 PASS
+check1 earlier 2023 bouts 344 beginnings 235 cases 574 mean -0.015244 h2 -1.1047 p 0.1083 h2_cases 574 h2_beginnings 217 h2_weeks 25 PASS
+check1 corrected 2022+2024 bouts 750 beginnings 523 cases 1065 mean -0.015180 h2 -0.8690 p 0.0877 h2_cases 1065 h2_beginnings 465 h2_weeks 54 PASS
+check1 corrected 2023 bouts 356 beginnings 237 cases 580 mean -0.022701 h2 -1.5218 p 0.0267 h2_cases 580 h2_beginnings 214 h2_weeks 25 PASS
+check2 earlier 2022 matched 450 of 450 bouts_at_4 450 PASS
+check2 earlier 2023 matched 344 of 344 bouts_at_4 344 PASS
+check2 earlier 2024 matched 305 of 305 bouts_at_4 305 PASS
+check2 earlier 2022+2024 cases 1078 vs 1078 mean -0.010745 vs -0.010745 mean_diff 0.000e+00 cases_same true
+check2 earlier 2022+2024 matched 755 of 755 PASS
+check2 earlier 2023 cases 574 vs 574 mean -0.015244 vs -0.015244 mean_diff 0.000e+00 cases_same true
+check2 earlier 2023 matched 344 of 344 PASS
+check2 corrected 2022 matched 433 of 434 bouts_at_4 434 PASS
+unmatched corrected 2022 AMAR511.20220812T130110Z 147.42
+check2 corrected 2023 matched 356 of 356 bouts_at_4 356 PASS
+check2 corrected 2024 matched 316 of 316 bouts_at_4 316 PASS
+check2 corrected 2022+2024 cases 1065 vs 1065 mean -0.015180 vs -0.015180 mean_diff 0.000e+00 cases_same true
+check2 corrected 2022+2024 matched 749 of 750 PASS
+check2 corrected 2023 cases 580 vs 580 mean -0.022701 vs -0.022701 mean_diff 0.000e+00 cases_same true
+check2 corrected 2023 matched 356 of 356 PASS
+start earlier 2022+2024 c=0.00 bouts 755 beginnings 528 cases 1078 matched 755 unmatched 0 mean -0.010745 interval -0.027851 +0.003194 band -0.013855 +0.015163 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.012574 interval -0.048091 +0.022498 near 0.145025 verdict NOT ANSWERED, at most half as often again h2 -0.7293 p 0.1451 h2_cases 1078 h2_beginnings 466 h2_weeks 54
+start earlier 2022+2024 c=0.25 bouts 756 beginnings 524 cases 1058 matched 708 unmatched 48 mean -0.012996 interval -0.031104 +0.001852 band -0.017336 +0.015527 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.008220 interval -0.042300 +0.024809 near 0.136526 verdict NOT ANSWERED, at most half as often again h2 -0.7160 p 0.1565 h2_cases 1058 h2_beginnings 462 h2_weeks 54
+start earlier 2022+2024 c=0.50 bouts 754 beginnings 519 cases 1048 matched 686 unmatched 68 mean -0.012325 interval -0.029434 +0.001997 band -0.016981 +0.014007 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.006270 interval -0.037190 +0.025931 near 0.144201 verdict NOT ANSWERED, at most half as often again h2 -0.6959 p 0.1519 h2_cases 1048 h2_beginnings 457 h2_weeks 53
+start earlier 2022+2024 c=0.75 bouts 750 beginnings 518 cases 1050 matched 666 unmatched 84 mean -0.011984 interval -0.028514 +0.002130 band -0.013581 +0.014446 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.008190 interval -0.037942 +0.022566 near 0.142857 verdict NOT ANSWERED, at most half as often again h2 -0.6921 p 0.1494 h2_cases 1050 h2_beginnings 456 h2_weeks 53
+start earlier 2022+2024 c=1.00 bouts 751 beginnings 517 cases 1050 matched 650 unmatched 101 mean -0.019286 interval -0.036365 -0.005593 band -0.018827 +0.016677 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.001034 interval -0.032777 +0.036777 near 0.133454 verdict NOT ANSWERED, at most half as often again h2 -1.0558 p 0.0355 h2_cases 1050 h2_beginnings 455 h2_weeks 54
+start earlier 2022+2024 c=1.25 bouts 759 beginnings 528 cases 1071 matched 646 unmatched 113 mean -0.019919 interval -0.037305 -0.005861 band -0.013552 +0.012031 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.007328 interval -0.032329 +0.048555 near 0.136282 verdict NOT ANSWERED, at most half as often again h2 -1.1004 p 0.0202 h2_cases 1071 h2_beginnings 466 h2_weeks 55
+start earlier 2022+2024 c=1.50 bouts 754 beginnings 529 cases 1057 matched 630 unmatched 124 mean -0.020262 interval -0.037523 -0.006110 band -0.019083 +0.013375 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.012262 interval -0.023125 +0.049260 near 0.134953 verdict NOT ANSWERED, at most half as often again h2 -1.1382 p 0.0183 h2_cases 1057 h2_beginnings 468 h2_weeks 55
+start earlier 2022+2024 c=1.75 bouts 741 beginnings 522 cases 1058 matched 622 unmatched 119 mean -0.019219 interval -0.034972 -0.005806 band -0.015708 +0.011701 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.012092 interval -0.022811 +0.047512 near 0.139055 verdict NOT ANSWERED, at most half as often again h2 -0.9332 p 0.0761 h2_cases 1058 h2_beginnings 462 h2_weeks 54
+start earlier 2022+2024 c=2.00 bouts 745 beginnings 521 cases 1063 matched 623 unmatched 122 mean -0.021715 interval -0.037302 -0.008481 band -0.017133 +0.012800 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.001879 interval -0.032341 +0.031168 near 0.144161 verdict NOT ANSWERED, at most half as often again h2 -0.9232 p 0.0737 h2_cases 1063 h2_beginnings 463 h2_weeks 54
+start earlier 2022+2024 c=2.25 bouts 759 beginnings 531 cases 1075 matched 628 unmatched 131 mean -0.014574 interval -0.031693 -0.000351 band -0.015209 +0.014215 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.005394 interval -0.038461 +0.029921 near 0.152957 verdict NOT ANSWERED, at most half as often again h2 -0.7283 p 0.1798 h2_cases 1075 h2_beginnings 471 h2_weeks 54
+start earlier 2022+2024 c=2.50 bouts 749 beginnings 521 cases 1053 matched 624 unmatched 125 mean -0.013770 interval -0.030945 +0.000756 band -0.018317 +0.012910 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.002694 interval -0.029866 +0.035283 near 0.145504 verdict NOT ANSWERED, at most half as often again h2 -0.7719 p 0.1396 h2_cases 1053 h2_beginnings 462 h2_weeks 54
+start earlier 2022+2024 c=2.75 bouts 752 beginnings 524 cases 1059 matched 630 unmatched 122 mean -0.015974 interval -0.032083 -0.001577 band -0.015193 +0.013716 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.005495 interval -0.024562 +0.035755 near 0.147430 verdict NOT ANSWERED, at most half as often again h2 -0.9962 p 0.0561 h2_cases 1059 h2_beginnings 466 h2_weeks 55
+start earlier 2022+2024 c=3.00 bouts 754 beginnings 527 cases 1058 matched 644 unmatched 110 mean -0.015123 interval -0.031068 -0.000071 band -0.016958 +0.011736 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.009491 interval -0.041730 +0.024721 near 0.154053 verdict NOT ANSWERED, at most half as often again h2 -1.0366 p 0.0456 h2_cases 1058 h2_beginnings 468 h2_weeks 53
+start earlier 2022+2024 c=3.25 bouts 760 beginnings 536 cases 1078 matched 661 unmatched 99 mean -0.013605 interval -0.030271 +0.001445 band -0.012452 +0.014446 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.015821 interval -0.049330 +0.018519 near 0.156610 verdict NOT ANSWERED, at most half as often again h2 -1.0070 p 0.0508 h2_cases 1078 h2_beginnings 476 h2_weeks 53
+start earlier 2022+2024 c=3.50 bouts 761 beginnings 533 cases 1089 matched 684 unmatched 77 mean -0.010637 interval -0.027967 +0.003873 band -0.019670 +0.014390 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.012242 interval -0.045151 +0.022214 near 0.146277 verdict NOT ANSWERED, at most half as often again h2 -0.6578 p 0.1662 h2_cases 1089 h2_beginnings 473 h2_weeks 54
+start earlier 2022+2024 c=3.75 bouts 752 beginnings 522 cases 1066 matched 712 unmatched 40 mean -0.009615 interval -0.026642 +0.003925 band -0.015951 +0.011841 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.014922 interval -0.051002 +0.022738 near 0.145241 verdict NOT ANSWERED, at most half as often again h2 -0.6567 p 0.1920 h2_cases 1066 h2_beginnings 459 h2_weeks 54
+start earlier 2023 c=0.00 bouts 344 beginnings 235 cases 574 matched 344 unmatched 0 mean -0.015244 interval -0.035202 +0.009360 band -0.023668 +0.016707 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.017179 interval -0.050713 +0.085420 near 0.151426 verdict open h2 -1.1047 p 0.1083 h2_cases 574 h2_beginnings 217 h2_weeks 25
+start earlier 2023 c=0.25 bouts 339 beginnings 234 cases 573 matched 325 unmatched 14 mean -0.011780 interval -0.030093 +0.009368 band -0.022269 +0.013525 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.007334 interval -0.068347 +0.079891 near 0.140159 verdict open h2 -1.1200 p 0.0780 h2_cases 573 h2_beginnings 216 h2_weeks 25
+start earlier 2023 c=0.50 bouts 341 beginnings 233 cases 567 matched 315 unmatched 26 mean -0.015138 interval -0.028908 +0.000878 band -0.018702 +0.017861 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.026599 interval -0.047870 +0.093522 near 0.137624 verdict open h2 -1.2188 p 0.0483 h2_cases 567 h2_beginnings 214 h2_weeks 25
+start earlier 2023 c=0.75 bouts 341 beginnings 231 cases 563 matched 303 unmatched 38 mean -0.019094 interval -0.033805 -0.000521 band -0.019553 +0.017470 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.028598 interval -0.044797 +0.098016 near 0.144422 verdict open h2 -1.3377 p 0.0549 h2_cases 563 h2_beginnings 212 h2_weeks 25
+start earlier 2023 c=1.00 bouts 347 beginnings 236 cases 574 matched 303 unmatched 44 mean -0.016260 interval -0.033224 +0.007179 band -0.022503 +0.017011 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.041688 interval -0.029421 +0.110543 near 0.136986 verdict open h2 -1.2350 p 0.0750 h2_cases 574 h2_beginnings 217 h2_weeks 25
+start earlier 2023 c=1.25 bouts 353 beginnings 238 cases 580 matched 296 unmatched 57 mean -0.011925 interval -0.027351 +0.008128 band -0.017259 +0.016541 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.032365 interval -0.045125 +0.106460 near 0.143272 verdict open h2 -1.1470 p 0.0766 h2_cases 580 h2_beginnings 219 h2_weeks 25
+start earlier 2023 c=1.50 bouts 348 beginnings 234 cases 576 matched 293 unmatched 55 mean -0.019097 interval -0.033197 -0.002398 band -0.021712 +0.020407 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.021159 interval -0.051482 +0.090488 near 0.145508 verdict open h2 -1.2959 p 0.0574 h2_cases 576 h2_beginnings 215 h2_weeks 25
+start earlier 2023 c=1.75 bouts 348 beginnings 232 cases 565 matched 295 unmatched 53 mean -0.018879 interval -0.033083 -0.002918 band -0.020656 +0.019499 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.021711 interval -0.049771 +0.090787 near 0.144956 verdict open h2 -1.2686 p 0.0483 h2_cases 565 h2_beginnings 213 h2_weeks 26
+start earlier 2023 c=2.00 bouts 346 beginnings 232 cases 561 matched 290 unmatched 56 mean -0.025253 interval -0.041190 -0.006360 band -0.022144 +0.018126 verdict A REACTION answers +0.007739 interval -0.055595 +0.066672 near 0.148330 verdict NOT ANSWERED, at most half as often again h2 -1.6454 p 0.0301 h2_cases 561 h2_beginnings 211 h2_weeks 26
+start earlier 2023 c=2.25 bouts 341 beginnings 227 cases 548 matched 283 unmatched 58 mean -0.019617 interval -0.034124 -0.002669 band -0.021780 +0.018712 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.017639 interval -0.042628 +0.072798 near 0.140719 verdict open h2 -1.7776 p 0.0284 h2_cases 548 h2_beginnings 207 h2_weeks 27
+start earlier 2023 c=2.50 bouts 342 beginnings 234 cases 564 matched 287 unmatched 55 mean -0.017583 interval -0.032859 -0.000737 band -0.020161 +0.019677 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.013494 interval -0.047274 +0.070411 near 0.150249 verdict NOT ANSWERED, at most half as often again h2 -1.8477 p 0.0077 h2_cases 564 h2_beginnings 214 h2_weeks 26
+start earlier 2023 c=2.75 bouts 346 beginnings 232 cases 559 matched 293 unmatched 53 mean -0.021765 interval -0.037859 -0.004078 band -0.023733 +0.016860 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.021747 interval -0.048395 +0.086570 near 0.151663 verdict open h2 -1.7033 p 0.0084 h2_cases 559 h2_beginnings 213 h2_weeks 26
+start earlier 2023 c=3.00 bouts 345 beginnings 232 cases 564 matched 295 unmatched 50 mean -0.023197 interval -0.038645 -0.004969 band -0.019847 +0.017908 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.007204 interval -0.073976 +0.059477 near 0.163725 verdict NOT ANSWERED, at most half as often again h2 -1.6719 p 0.0143 h2_cases 564 h2_beginnings 214 h2_weeks 25
+start earlier 2023 c=3.25 bouts 347 beginnings 234 cases 579 matched 302 unmatched 45 mean -0.015832 interval -0.033443 +0.004174 band -0.021632 +0.020873 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.010643 interval -0.058687 +0.079760 near 0.162268 verdict NOT ANSWERED, at most half as often again h2 -1.5072 p 0.0246 h2_cases 579 h2_beginnings 217 h2_weeks 25
+start earlier 2023 c=3.50 bouts 343 beginnings 234 cases 583 matched 308 unmatched 35 mean -0.015009 interval -0.034290 +0.004596 band -0.025883 +0.016459 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.004596 interval -0.061931 +0.070408 near 0.155754 verdict NOT ANSWERED, at most half as often again h2 -1.4362 p 0.0169 h2_cases 583 h2_beginnings 215 h2_weeks 25
+start earlier 2023 c=3.75 bouts 342 beginnings 233 cases 570 matched 321 unmatched 21 mean -0.013012 interval -0.034406 +0.011286 band -0.021224 +0.015402 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.020039 interval -0.045342 +0.085154 near 0.152475 verdict open h2 -1.0088 p 0.1089 h2_cases 570 h2_beginnings 215 h2_weeks 25
+start corrected 2022+2024 c=0.00 bouts 750 beginnings 523 cases 1065 matched 750 unmatched 0 mean -0.015180 interval -0.032763 -0.000833 band -0.017613 +0.013773 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.010296 interval -0.044618 +0.021740 near 0.139629 verdict NOT ANSWERED, at most half as often again h2 -0.8690 p 0.0877 h2_cases 1065 h2_beginnings 465 h2_weeks 54
+start corrected 2022+2024 c=0.25 bouts 750 beginnings 526 cases 1073 matched 709 unmatched 41 mean -0.014135 interval -0.031484 -0.000221 band -0.016717 +0.013517 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.000590 interval -0.027497 +0.026040 near 0.135257 verdict NOT ANSWERED, at most half as often again h2 -1.0578 p 0.0411 h2_cases 1073 h2_beginnings 466 h2_weeks 54
+start corrected 2022+2024 c=0.50 bouts 762 beginnings 536 cases 1080 matched 686 unmatched 76 mean -0.017130 interval -0.034235 -0.003784 band -0.016480 +0.015066 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.007169 interval -0.033948 +0.019560 near 0.146277 verdict NOT ANSWERED, at most half as often again h2 -1.0526 p 0.0262 h2_cases 1080 h2_beginnings 477 h2_weeks 55
+start corrected 2022+2024 c=0.75 bouts 755 beginnings 531 cases 1057 matched 670 unmatched 85 mean -0.021523 interval -0.037672 -0.008242 band -0.014353 +0.015705 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.001838 interval -0.029561 +0.026587 near 0.143560 verdict NOT ANSWERED, at most half as often again h2 -1.3220 p 0.0031 h2_cases 1057 h2_beginnings 471 h2_weeks 56
+start corrected 2022+2024 c=1.00 bouts 760 beginnings 542 cases 1088 matched 655 unmatched 105 mean -0.017770 interval -0.034314 -0.004342 band -0.019003 +0.011837 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.000602 interval -0.032956 +0.032192 near 0.141392 verdict NOT ANSWERED, at most half as often again h2 -1.0364 p 0.0330 h2_cases 1088 h2_beginnings 478 h2_weeks 56
+start corrected 2022+2024 c=1.25 bouts 762 beginnings 543 cases 1094 matched 652 unmatched 110 mean -0.016453 interval -0.033436 -0.001809 band -0.016229 +0.013117 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.005252 interval -0.035899 +0.031426 near 0.143047 verdict NOT ANSWERED, at most half as often again h2 -1.1535 p 0.0106 h2_cases 1094 h2_beginnings 477 h2_weeks 56
+start corrected 2022+2024 c=1.50 bouts 772 beginnings 550 cases 1112 matched 649 unmatched 123 mean -0.013489 interval -0.029819 +0.000323 band -0.013944 +0.015676 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.002142 interval -0.033099 +0.041157 near 0.144231 verdict NOT ANSWERED, at most half as often again h2 -1.0309 p 0.0215 h2_cases 1112 h2_beginnings 484 h2_weeks 55
+start corrected 2022+2024 c=1.75 bouts 775 beginnings 547 cases 1109 matched 648 unmatched 127 mean -0.012323 interval -0.029263 +0.001657 band -0.015226 +0.017144 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.006151 interval -0.029734 +0.043488 near 0.142236 verdict NOT ANSWERED, at most half as often again h2 -1.0232 p 0.0319 h2_cases 1109 h2_beginnings 484 h2_weeks 54
+start corrected 2022+2024 c=2.00 bouts 780 beginnings 546 cases 1106 matched 650 unmatched 130 mean -0.014467 interval -0.030858 -0.000615 band -0.014246 +0.012698 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.006990 interval -0.022051 +0.037947 near 0.146856 verdict NOT ANSWERED, at most half as often again h2 -0.7946 p 0.0931 h2_cases 1106 h2_beginnings 485 h2_weeks 54
+start corrected 2022+2024 c=2.25 bouts 764 beginnings 541 cases 1089 matched 650 unmatched 114 mean -0.013162 interval -0.029746 +0.000325 band -0.018848 +0.012871 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.002834 interval -0.040640 +0.035447 near 0.146813 verdict NOT ANSWERED, at most half as often again h2 -0.8772 p 0.0644 h2_cases 1089 h2_beginnings 478 h2_weeks 54
+start corrected 2022+2024 c=2.50 bouts 771 beginnings 538 cases 1085 matched 652 unmatched 119 mean -0.015361 interval -0.033600 +0.000089 band -0.018061 +0.014910 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.010818 interval -0.047318 +0.026014 near 0.152193 verdict NOT ANSWERED, at most half as often again h2 -0.9659 p 0.0536 h2_cases 1085 h2_beginnings 476 h2_weeks 54
+start corrected 2022+2024 c=2.75 bouts 759 beginnings 531 cases 1071 matched 656 unmatched 103 mean -0.018207 interval -0.035969 -0.002587 band -0.014400 +0.013792 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.000372 interval -0.038472 +0.038897 near 0.143238 verdict NOT ANSWERED, at most half as often again h2 -1.1369 p 0.0336 h2_cases 1071 h2_beginnings 474 h2_weeks 54
+start corrected 2022+2024 c=3.00 bouts 765 beginnings 537 cases 1085 matched 666 unmatched 99 mean -0.016436 interval -0.032747 -0.002502 band -0.017375 +0.012609 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.015041 interval -0.051306 +0.019896 near 0.145760 verdict NOT ANSWERED, at most half as often again h2 -1.1208 p 0.0276 h2_cases 1085 h2_beginnings 479 h2_weeks 54
+start corrected 2022+2024 c=3.25 bouts 764 beginnings 537 cases 1090 matched 682 unmatched 82 mean -0.016208 interval -0.032388 -0.002579 band -0.017278 +0.015227 verdict THEY GO ON HUNTING, no change of more than 0.04 answers -0.010061 interval -0.038403 +0.019675 near 0.148804 verdict NOT ANSWERED, at most half as often again h2 -1.1329 p 0.0254 h2_cases 1090 h2_beginnings 481 h2_weeks 54
+start corrected 2022+2024 c=3.50 bouts 761 beginnings 533 cases 1074 matched 696 unmatched 65 mean -0.017768 interval -0.034420 -0.004042 band -0.019250 +0.011957 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.002369 interval -0.028940 +0.035422 near 0.143492 verdict NOT ANSWERED, at most half as often again h2 -1.0593 p 0.0333 h2_cases 1074 h2_beginnings 474 h2_weeks 55
+start corrected 2022+2024 c=3.75 bouts 760 beginnings 529 cases 1061 matched 720 unmatched 40 mean -0.017201 interval -0.033856 -0.003293 band -0.017682 +0.015255 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.000971 interval -0.032298 +0.035238 near 0.141134 verdict NOT ANSWERED, at most half as often again h2 -1.1720 p 0.0187 h2_cases 1061 h2_beginnings 470 h2_weeks 54
+start corrected 2023 c=0.00 bouts 356 beginnings 237 cases 580 matched 356 unmatched 0 mean -0.022701 interval -0.034924 -0.006816 band -0.020700 +0.016103 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.028938 interval -0.031998 +0.088582 near 0.136792 verdict open h2 -1.5218 p 0.0267 h2_cases 580 h2_beginnings 214 h2_weeks 25
+start corrected 2023 c=0.25 bouts 357 beginnings 240 cases 593 matched 335 unmatched 22 mean -0.015177 interval -0.027056 +0.001142 band -0.021399 +0.018191 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.008111 interval -0.049382 +0.067778 near 0.145951 verdict NOT ANSWERED, at most half as often again h2 -1.2003 p 0.0333 h2_cases 593 h2_beginnings 219 h2_weeks 25
+start corrected 2023 c=0.50 bouts 356 beginnings 241 cases 590 matched 329 unmatched 27 mean -0.014689 interval -0.028002 +0.004935 band -0.024594 +0.017373 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.012294 interval -0.038303 +0.068013 near 0.145009 verdict NOT ANSWERED, at most half as often again h2 -1.0477 p 0.1111 h2_cases 590 h2_beginnings 221 h2_weeks 25
+start corrected 2023 c=0.75 bouts 355 beginnings 243 cases 598 matched 317 unmatched 38 mean -0.016165 interval -0.030904 +0.004632 band -0.022161 +0.018276 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.023531 interval -0.027881 +0.075136 near 0.134216 verdict open h2 -1.3584 p 0.0743 h2_cases 598 h2_beginnings 221 h2_weeks 25
+start corrected 2023 c=1.00 bouts 358 beginnings 243 cases 596 matched 306 unmatched 52 mean -0.018736 interval -0.035641 +0.006476 band -0.022371 +0.016876 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.032226 interval -0.019938 +0.084605 near 0.149338 verdict open h2 -1.1347 p 0.1252 h2_cases 596 h2_beginnings 220 h2_weeks 25
+start corrected 2023 c=1.25 bouts 347 beginnings 234 cases 587 matched 299 unmatched 48 mean -0.013913 interval -0.029584 +0.006591 band -0.020610 +0.018047 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.033351 interval -0.027800 +0.093728 near 0.142442 verdict open h2 -1.0322 p 0.1218 h2_cases 587 h2_beginnings 211 h2_weeks 25
+start corrected 2023 c=1.50 bouts 350 beginnings 233 cases 578 matched 295 unmatched 55 mean -0.013408 interval -0.029421 +0.007347 band -0.022098 +0.014735 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.036473 interval -0.030511 +0.101637 near 0.140670 verdict open h2 -0.9221 p 0.1532 h2_cases 578 h2_beginnings 211 h2_weeks 26
+start corrected 2023 c=1.75 bouts 344 beginnings 231 cases 576 matched 292 unmatched 52 mean -0.013600 interval -0.029545 +0.010000 band -0.023564 +0.020703 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.035973 interval -0.029549 +0.097187 near 0.144259 verdict open h2 -0.9772 p 0.1720 h2_cases 576 h2_beginnings 209 h2_weeks 26
+start corrected 2023 c=2.00 bouts 341 beginnings 228 cases 554 matched 295 unmatched 46 mean -0.018351 interval -0.035215 +0.002676 band -0.025275 +0.014298 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.041850 interval -0.022537 +0.100004 near 0.145833 verdict open h2 -1.1413 p 0.0798 h2_cases 554 h2_beginnings 207 h2_weeks 26
+start corrected 2023 c=2.25 bouts 346 beginnings 236 cases 583 matched 299 unmatched 47 mean -0.016724 interval -0.032254 +0.002096 band -0.023163 +0.016749 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.035715 interval -0.029328 +0.097438 near 0.137695 verdict open h2 -1.4013 p 0.0428 h2_cases 583 h2_beginnings 216 h2_weeks 26
+start corrected 2023 c=2.50 bouts 350 beginnings 239 cases 591 matched 300 unmatched 50 mean -0.013254 interval -0.030677 +0.005492 band -0.018761 +0.024415 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.013705 interval -0.047138 +0.074293 near 0.146295 verdict open h2 -1.4491 p 0.0322 h2_cases 591 h2_beginnings 220 h2_weeks 26
+start corrected 2023 c=2.75 bouts 356 beginnings 245 cases 603 matched 305 unmatched 51 mean -0.010088 interval -0.026183 +0.010594 band -0.015765 +0.021148 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.020262 interval -0.061247 +0.096243 near 0.151086 verdict open h2 -1.1026 p 0.1038 h2_cases 603 h2_beginnings 224 h2_weeks 25
+start corrected 2023 c=3.00 bouts 356 beginnings 242 cases 583 matched 310 unmatched 46 mean -0.014580 interval -0.032393 +0.007991 band -0.021044 +0.015730 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.016109 interval -0.060956 +0.082611 near 0.149621 verdict open h2 -0.8324 p 0.1853 h2_cases 583 h2_beginnings 220 h2_weeks 25
+start corrected 2023 c=3.25 bouts 358 beginnings 243 cases 581 matched 317 unmatched 41 mean -0.018072 interval -0.033635 +0.001643 band -0.020278 +0.014060 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.017598 interval -0.050828 +0.081544 near 0.150000 verdict open h2 -1.2646 p 0.0877 h2_cases 581 h2_beginnings 220 h2_weeks 25
+start corrected 2023 c=3.50 bouts 359 beginnings 240 cases 569 matched 330 unmatched 29 mean -0.016989 interval -0.030057 +0.000212 band -0.025633 +0.017944 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.028007 interval -0.039768 +0.094523 near 0.153052 verdict open h2 -1.2853 p 0.0594 h2_cases 569 h2_beginnings 216 h2_weeks 25
+start corrected 2023 c=3.75 bouts 358 beginnings 240 cases 577 matched 340 unmatched 18 mean -0.017042 interval -0.029820 +0.000228 band -0.023841 +0.019385 verdict THEY GO ON HUNTING, no change of more than 0.04 answers +0.026260 interval -0.041873 +0.088925 near 0.149718 verdict open h2 -1.4196 p 0.0361 h2_cases 577 h2_beginnings 215 h2_weeks 25
+summaries
+summary earlier 2022+2024 bouts smallest 741 median 754.0 largest 761
+summary earlier 2022+2024 cases smallest 1048 median 1058.5 largest 1089
+summary earlier 2022+2024 mean smallest -0.021715 median -0.014172 largest -0.009615
+summary earlier 2022+2024 h2_points smallest -1.1382 median -0.8475 largest -0.6567
+summary earlier 2022+2024 h2_p smallest 0.0183 median 0.1078 largest 0.1920 p_at_or_under_0.05 4 of 16
+summary earlier 2023 bouts smallest 339 median 344.5 largest 353
+summary earlier 2023 cases smallest 548 median 568.5 largest 583
+summary earlier 2023 mean smallest -0.025253 median -0.016921 largest -0.011780
+summary earlier 2023 h2_points smallest -1.8477 median -1.3168 largest -1.0088
+summary earlier 2023 h2_p smallest 0.0077 median 0.0483 largest 0.1089 p_at_or_under_0.05 9 of 16
+summary corrected 2022+2024 bouts smallest 750 median 762.0 largest 780
+summary corrected 2022+2024 cases smallest 1057 median 1085.0 largest 1112
+summary corrected 2022+2024 mean smallest -0.021523 median -0.016322 largest -0.012323
+summary corrected 2022+2024 h2_points smallest -1.3220 median -1.0552 largest -0.7946
+summary corrected 2022+2024 h2_p smallest 0.0031 median 0.0324 largest 0.0931 p_at_or_under_0.05 12 of 16
+summary corrected 2023 bouts smallest 341 median 356.0 largest 359
+summary corrected 2023 cases smallest 554 median 583.0 largest 603
+summary corrected 2023 mean smallest -0.022701 median -0.015671 largest -0.010088
+summary corrected 2023 h2_points smallest -1.5218 median -1.1708 largest -0.8324
+summary corrected 2023 h2_p smallest 0.0267 median 0.0837 largest 0.1853 p_at_or_under_0.05 5 of 16
+stable
+stable earlier all 777 of 1099 share 0.7070
+stable earlier 2022+2024 531 of 755 share 0.7033
+stable earlier 2023 246 of 344 share 0.7151
+stable earlier all 777 of 1099 share 0.7070
+stable corrected all 811 of 1106 share 0.7333
+stable corrected 2022+2024 550 of 750 share 0.7333
+stable corrected 2023 261 of 356 share 0.7331
+stable corrected all 811 of 1106 share 0.7333
+restricted
+restricted earlier 2022+2024 c=0.00 cases 734 mean -0.018733 interval -0.039516 -0.001321 h2 -1.2224 p 0.0472 h2_cases 734 h2_beginnings 322 h2_weeks 52
+restricted earlier 2022+2024 c=0.25 cases 734 mean -0.018392 interval -0.039666 -0.000897 h2 -1.1598 p 0.0578 h2_cases 734 h2_beginnings 322 h2_weeks 52
+restricted earlier 2022+2024 c=0.50 cases 728 mean -0.018086 interval -0.039457 -0.000526 h2 -1.0772 p 0.0756 h2_cases 728 h2_beginnings 321 h2_weeks 52
+restricted earlier 2022+2024 c=0.75 cases 733 mean -0.018645 interval -0.038957 -0.001887 h2 -1.1414 p 0.0611 h2_cases 733 h2_beginnings 321 h2_weeks 52
+restricted earlier 2022+2024 c=1.00 cases 728 mean -0.020261 interval -0.041331 -0.002720 h2 -1.1983 p 0.0544 h2_cases 728 h2_beginnings 319 h2_weeks 52
+restricted earlier 2022+2024 c=1.25 cases 725 mean -0.019080 interval -0.040723 -0.001333 h2 -1.1322 p 0.0656 h2_cases 725 h2_beginnings 318 h2_weeks 52
+restricted earlier 2022+2024 c=1.50 cases 729 mean -0.017718 interval -0.039337 -0.000225 h2 -1.0047 p 0.0933 h2_cases 729 h2_beginnings 321 h2_weeks 52
+restricted earlier 2022+2024 c=1.75 cases 733 mean -0.017963 interval -0.038474 -0.001505 h2 -1.0752 p 0.0621 h2_cases 733 h2_beginnings 321 h2_weeks 52
+restricted earlier 2022+2024 c=2.00 cases 729 mean -0.019776 interval -0.040568 -0.002680 h2 -1.1450 p 0.0585 h2_cases 729 h2_beginnings 321 h2_weeks 52
+restricted earlier 2022+2024 c=2.25 cases 731 mean -0.018012 interval -0.039196 -0.000561 h2 -1.0916 p 0.0702 h2_cases 731 h2_beginnings 321 h2_weeks 52
+restricted earlier 2022+2024 c=2.50 cases 728 mean -0.017743 interval -0.038811 -0.000596 h2 -0.9960 p 0.0966 h2_cases 728 h2_beginnings 322 h2_weeks 52
+restricted earlier 2022+2024 c=2.75 cases 733 mean -0.017735 interval -0.037544 -0.001370 h2 -1.0912 p 0.0697 h2_cases 733 h2_beginnings 321 h2_weeks 51
+restricted earlier 2022+2024 c=3.00 cases 728 mean -0.020147 interval -0.040891 -0.003099 h2 -1.1812 p 0.0520 h2_cases 728 h2_beginnings 321 h2_weeks 51
+restricted earlier 2022+2024 c=3.25 cases 728 mean -0.018773 interval -0.040493 -0.001538 h2 -1.2130 p 0.0454 h2_cases 728 h2_beginnings 323 h2_weeks 51
+restricted earlier 2022+2024 c=3.50 cases 726 mean -0.018595 interval -0.040147 -0.001311 h2 -1.1537 p 0.0551 h2_cases 726 h2_beginnings 322 h2_weeks 51
+restricted earlier 2022+2024 c=3.75 cases 731 mean -0.018582 interval -0.039289 -0.002044 h2 -1.1244 p 0.0639 h2_cases 731 h2_beginnings 320 h2_weeks 51
+restricted summary earlier 2022+2024 empty 0
+restricted summary earlier 2022+2024 cases smallest 725 median 729.0 largest 734
+restricted summary earlier 2022+2024 mean smallest -0.020261 median -0.018588 largest -0.017718
+restricted summary earlier 2022+2024 h2_points smallest -1.2224 median -1.1368 largest -0.9960
+restricted summary earlier 2022+2024 h2_p smallest 0.0454 median 0.0616 largest 0.0966
+restricted earlier 2023 c=0.00 cases 397 mean -0.015533 interval -0.035684 +0.011432 h2 -1.5662 p 0.1434 h2_cases 397 h2_beginnings 150 h2_weeks 25
+restricted earlier 2023 c=0.25 cases 395 mean -0.010549 interval -0.028946 +0.014411 h2 -1.4389 p 0.1568 h2_cases 395 h2_beginnings 149 h2_weeks 25
+restricted earlier 2023 c=0.50 cases 392 mean -0.013818 interval -0.028713 +0.006388 h2 -1.4714 p 0.1452 h2_cases 392 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=0.75 cases 395 mean -0.016456 interval -0.031819 +0.004302 h2 -1.6179 p 0.1179 h2_cases 395 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=1.00 cases 390 mean -0.019017 interval -0.035306 +0.004171 h2 -1.6193 p 0.1352 h2_cases 390 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=1.25 cases 390 mean -0.014530 interval -0.029803 +0.007892 h2 -1.5038 p 0.1434 h2_cases 390 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=1.50 cases 392 mean -0.013818 interval -0.028713 +0.006388 h2 -1.4805 p 0.1438 h2_cases 392 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=1.75 cases 393 mean -0.016751 interval -0.032548 +0.004302 h2 -1.6200 p 0.1182 h2_cases 393 h2_beginnings 147 h2_weeks 25
+restricted earlier 2023 c=2.00 cases 392 mean -0.023384 interval -0.042579 +0.001675 h2 -1.9059 p 0.1035 h2_cases 392 h2_beginnings 147 h2_weeks 25
+restricted earlier 2023 c=2.25 cases 394 mean -0.018401 interval -0.035264 +0.004813 h2 -1.7766 p 0.1121 h2_cases 394 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=2.50 cases 395 mean -0.017722 interval -0.034134 +0.003465 h2 -1.6947 p 0.1206 h2_cases 395 h2_beginnings 148 h2_weeks 25
+restricted earlier 2023 c=2.75 cases 395 mean -0.019409 interval -0.036059 +0.001887 h2 -1.8057 p 0.0954 h2_cases 395 h2_beginnings 147 h2_weeks 25
+restricted earlier 2023 c=3.00 cases 392 mean -0.021896 interval -0.038951 +0.001180 h2 -1.8612 p 0.1087 h2_cases 392 h2_beginnings 147 h2_weeks 25
+restricted earlier 2023 c=3.25 cases 397 mean -0.012175 interval -0.030480 +0.011708 h2 -1.5497 p 0.1265 h2_cases 397 h2_beginnings 149 h2_weeks 25
+restricted earlier 2023 c=3.50 cases 401 mean -0.012053 interval -0.030775 +0.010418 h2 -1.5308 p 0.1255 h2_cases 401 h2_beginnings 150 h2_weeks 25
+restricted earlier 2023 c=3.75 cases 404 mean -0.014851 interval -0.034054 +0.008067 h2 -1.6734 p 0.1012 h2_cases 404 h2_beginnings 150 h2_weeks 25
+restricted summary earlier 2023 empty 0
+restricted summary earlier 2023 cases smallest 390 median 394.5 largest 404
+restricted summary earlier 2023 mean smallest -0.023384 median -0.015994 largest -0.010549
+restricted summary earlier 2023 h2_points smallest -1.9059 median -1.6186 largest -1.4389
+restricted summary earlier 2023 h2_p smallest 0.0954 median 0.1230 largest 0.1568
+restricted corrected 2022+2024 c=0.00 cases 757 mean -0.025429 interval -0.047620 -0.007020 h2 -1.3944 p 0.0284 h2_cases 757 h2_beginnings 335 h2_weeks 53
+restricted corrected 2022+2024 c=0.25 cases 759 mean -0.023825 interval -0.045504 -0.005885 h2 -1.4119 p 0.0210 h2_cases 759 h2_beginnings 333 h2_weeks 53
+restricted corrected 2022+2024 c=0.50 cases 758 mean -0.024846 interval -0.046465 -0.006496 h2 -1.3915 p 0.0250 h2_cases 758 h2_beginnings 333 h2_weeks 53
+restricted corrected 2022+2024 c=0.75 cases 759 mean -0.026241 interval -0.047493 -0.008333 h2 -1.4876 p 0.0150 h2_cases 759 h2_beginnings 335 h2_weeks 53
+restricted corrected 2022+2024 c=1.00 cases 758 mean -0.025506 interval -0.047505 -0.006877 h2 -1.3215 p 0.0374 h2_cases 758 h2_beginnings 334 h2_weeks 53
+restricted corrected 2022+2024 c=1.25 cases 763 mean -0.021953 interval -0.043270 -0.003945 h2 -1.2489 p 0.0389 h2_cases 763 h2_beginnings 334 h2_weeks 53
+restricted corrected 2022+2024 c=1.50 cases 761 mean -0.023544 interval -0.044769 -0.005407 h2 -1.2736 p 0.0355 h2_cases 761 h2_beginnings 334 h2_weeks 53
+restricted corrected 2022+2024 c=1.75 cases 753 mean -0.024347 interval -0.046296 -0.006116 h2 -1.3463 p 0.0295 h2_cases 753 h2_beginnings 333 h2_weeks 53
+restricted corrected 2022+2024 c=2.00 cases 748 mean -0.025512 interval -0.048128 -0.006687 h2 -1.3794 p 0.0273 h2_cases 748 h2_beginnings 330 h2_weeks 53
+restricted corrected 2022+2024 c=2.25 cases 752 mean -0.023160 interval -0.045500 -0.004636 h2 -1.2672 p 0.0438 h2_cases 752 h2_beginnings 331 h2_weeks 53
+restricted corrected 2022+2024 c=2.50 cases 751 mean -0.024745 interval -0.046734 -0.006206 h2 -1.3522 p 0.0355 h2_cases 751 h2_beginnings 331 h2_weeks 53
+restricted corrected 2022+2024 c=2.75 cases 754 mean -0.024536 interval -0.046556 -0.006226 h2 -1.4403 p 0.0273 h2_cases 754 h2_beginnings 335 h2_weeks 53
+restricted corrected 2022+2024 c=3.00 cases 754 mean -0.025862 interval -0.048183 -0.007310 h2 -1.4131 p 0.0324 h2_cases 754 h2_beginnings 335 h2_weeks 53
+restricted corrected 2022+2024 c=3.25 cases 760 mean -0.024232 interval -0.045710 -0.006161 h2 -1.4404 p 0.0238 h2_cases 760 h2_beginnings 336 h2_weeks 53
+restricted corrected 2022+2024 c=3.50 cases 759 mean -0.024923 interval -0.046682 -0.006480 h2 -1.3479 p 0.0341 h2_cases 759 h2_beginnings 335 h2_weeks 53
+restricted corrected 2022+2024 c=3.75 cases 757 mean -0.024989 interval -0.046604 -0.006944 h2 -1.4880 p 0.0163 h2_cases 757 h2_beginnings 336 h2_weeks 53
+restricted summary corrected 2022+2024 empty 0
+restricted summary corrected 2022+2024 cases smallest 748 median 757.5 largest 763
+restricted summary corrected 2022+2024 mean smallest -0.026241 median -0.024795 largest -0.021953
+restricted summary corrected 2022+2024 h2_points smallest -1.4880 median -1.3855 largest -1.2489
+restricted summary corrected 2022+2024 h2_p smallest 0.0150 median 0.0289 largest 0.0438
+restricted corrected 2023 c=0.00 cases 414 mean -0.020330 interval -0.036218 +0.007100 h2 -0.7104 p 0.4470 h2_cases 414 h2_beginnings 155 h2_weeks 25
+restricted corrected 2023 c=0.25 cases 411 mean -0.015815 interval -0.030332 +0.010838 h2 -0.7125 p 0.4551 h2_cases 411 h2_beginnings 155 h2_weeks 25
+restricted corrected 2023 c=0.50 cases 411 mean -0.015207 interval -0.031210 +0.011120 h2 -0.7182 p 0.4612 h2_cases 411 h2_beginnings 155 h2_weeks 25
+restricted corrected 2023 c=0.75 cases 413 mean -0.016142 interval -0.032408 +0.010419 h2 -0.7717 p 0.4731 h2_cases 413 h2_beginnings 154 h2_weeks 25
+restricted corrected 2023 c=1.00 cases 418 mean -0.020534 interval -0.037514 +0.008125 h2 -0.6009 p 0.5687 h2_cases 418 h2_beginnings 156 h2_weeks 25
+restricted corrected 2023 c=1.25 cases 418 mean -0.018142 interval -0.034119 +0.008934 h2 -0.6982 p 0.5042 h2_cases 418 h2_beginnings 157 h2_weeks 25
+restricted corrected 2023 c=1.50 cases 418 mean -0.017544 interval -0.035771 +0.009269 h2 -0.7018 p 0.5243 h2_cases 418 h2_beginnings 157 h2_weeks 25
+restricted corrected 2023 c=1.75 cases 420 mean -0.016468 interval -0.032498 +0.008295 h2 -0.7514 p 0.4519 h2_cases 420 h2_beginnings 155 h2_weeks 25
+restricted corrected 2023 c=2.00 cases 417 mean -0.018985 interval -0.035327 +0.007890 h2 -0.6519 p 0.5111 h2_cases 417 h2_beginnings 154 h2_weeks 25
+restricted corrected 2023 c=2.25 cases 418 mean -0.017743 interval -0.032987 +0.008621 h2 -0.7936 p 0.4218 h2_cases 418 h2_beginnings 156 h2_weeks 25
+restricted corrected 2023 c=2.50 cases 423 mean -0.013396 interval -0.033334 +0.014232 h2 -0.7560 p 0.4600 h2_cases 423 h2_beginnings 157 h2_weeks 25
+restricted corrected 2023 c=2.75 cases 424 mean -0.012972 interval -0.032129 +0.013633 h2 -0.6948 p 0.4832 h2_cases 424 h2_beginnings 156 h2_weeks 25
+restricted corrected 2023 c=3.00 cases 421 mean -0.016429 interval -0.036335 +0.013173 h2 -0.6323 p 0.5197 h2_cases 421 h2_beginnings 155 h2_weeks 25
+restricted corrected 2023 c=3.25 cases 418 mean -0.017943 interval -0.033046 +0.008270 h2 -0.7319 p 0.4240 h2_cases 418 h2_beginnings 156 h2_weeks 25
+restricted corrected 2023 c=3.50 cases 418 mean -0.017344 interval -0.034137 +0.007510 h2 -0.7381 p 0.4360 h2_cases 418 h2_beginnings 156 h2_weeks 25
+restricted corrected 2023 c=3.75 cases 421 mean -0.016627 interval -0.032408 +0.007773 h2 -0.6787 p 0.4602 h2_cases 421 h2_beginnings 156 h2_weeks 25
+restricted summary corrected 2023 empty 0
+restricted summary corrected 2023 cases smallest 411 median 418.0 largest 424
+restricted summary corrected 2023 mean smallest -0.020534 median -0.016986 largest -0.012972
+restricted summary corrected 2023 h2_points smallest -0.7936 median -0.7115 largest -0.6009
+restricted summary corrected 2023 h2_p smallest 0.4218 median 0.4607 largest 0.5687
+array
+array earlier all lost_to_other 157 of 1099 share 0.1429
+array earlier 2022+2024 lost_to_other 106 of 755 share 0.1404
+array earlier 2023 lost_to_other 51 of 344 share 0.1483
+gridloss earlier all c=0.25 66 of 1099 share 0.0601
+gridloss earlier all c=0.50 98 of 1099 share 0.0892
+gridloss earlier all c=0.75 130 of 1099 share 0.1183
+gridloss earlier all c=1.00 146 of 1099 share 0.1328
+gridloss earlier all c=1.25 157 of 1099 share 0.1429
+gridloss earlier all c=1.50 176 of 1099 share 0.1601
+gridloss earlier all c=1.75 183 of 1099 share 0.1665
+gridloss earlier all c=2.00 187 of 1099 share 0.1702
+gridloss earlier all c=2.25 190 of 1099 share 0.1729
+gridloss earlier all c=2.50 189 of 1099 share 0.1720
+gridloss earlier all c=2.75 178 of 1099 share 0.1620
+gridloss earlier all c=3.00 161 of 1099 share 0.1465
+gridloss earlier all c=3.25 137 of 1099 share 0.1247
+gridloss earlier all c=3.50 107 of 1099 share 0.0974
+gridloss earlier all c=3.75 66 of 1099 share 0.0601
+gridloss earlier all smallest 0.0601 median 0.1429 largest 0.1729
+gridloss earlier 2022+2024 smallest 0.0570 median 0.1444 largest 0.1762
+gridloss earlier 2023 smallest 0.0552 median 0.1395 largest 0.1802
+array corrected all lost_to_other 164 of 1106 share 0.1483
+array corrected 2022+2024 lost_to_other 101 of 750 share 0.1347
+array corrected 2023 lost_to_other 63 of 356 share 0.1770
+gridloss corrected all c=0.25 62 of 1106 share 0.0561
+gridloss corrected all c=0.50 91 of 1106 share 0.0823
+gridloss corrected all c=0.75 119 of 1106 share 0.1076
+gridloss corrected all c=1.00 145 of 1106 share 0.1311
+gridloss corrected all c=1.25 155 of 1106 share 0.1401
+gridloss corrected all c=1.50 162 of 1106 share 0.1465
+gridloss corrected all c=1.75 166 of 1106 share 0.1501
+gridloss corrected all c=2.00 162 of 1106 share 0.1465
+gridloss corrected all c=2.25 158 of 1106 share 0.1429
+gridloss corrected all c=2.50 155 of 1106 share 0.1401
+gridloss corrected all c=2.75 145 of 1106 share 0.1311
+gridloss corrected all c=3.00 130 of 1106 share 0.1175
+gridloss corrected all c=3.25 107 of 1106 share 0.0967
+gridloss corrected all c=3.50 80 of 1106 share 0.0723
+gridloss corrected all c=3.75 46 of 1106 share 0.0416
+gridloss corrected all smallest 0.0416 median 0.1311 largest 0.1501
+gridloss corrected 2022+2024 smallest 0.0400 median 0.1253 largest 0.1360
+gridloss corrected 2023 smallest 0.0449 median 0.1404 largest 0.1798
+groups
+group earlier 2022+2024 mod1=0.00 bouts 745 755 mean -0.021715 -0.010745 h2_p 0.0355 0.1451
+group earlier 2022+2024 mod1=0.25 bouts 756 760 mean -0.019919 -0.012996 h2_p 0.0202 0.1798
+group earlier 2022+2024 mod1=0.50 bouts 749 761 mean -0.020262 -0.010637 h2_p 0.0183 0.1662
+group earlier 2022+2024 mod1=0.75 bouts 741 752 mean -0.019219 -0.009615 h2_p 0.0561 0.1920
+group earlier 2023 mod1=0.00 bouts 344 347 mean -0.025253 -0.015244 h2_p 0.0143 0.1083
+group earlier 2023 mod1=0.25 bouts 339 353 mean -0.019617 -0.011780 h2_p 0.0246 0.0780
+group earlier 2023 mod1=0.50 bouts 341 348 mean -0.019097 -0.015009 h2_p 0.0077 0.0574
+group earlier 2023 mod1=0.75 bouts 341 348 mean -0.021765 -0.013012 h2_p 0.0084 0.1089
+group corrected 2022+2024 mod1=0.00 bouts 750 780 mean -0.017770 -0.014467 h2_p 0.0276 0.0931
+group corrected 2022+2024 mod1=0.25 bouts 750 764 mean -0.016453 -0.013162 h2_p 0.0106 0.0644
+group corrected 2022+2024 mod1=0.50 bouts 761 772 mean -0.017768 -0.013489 h2_p 0.0215 0.0536
+group corrected 2022+2024 mod1=0.75 bouts 755 775 mean -0.021523 -0.012323 h2_p 0.0031 0.0336
+group corrected 2023 mod1=0.00 bouts 341 358 mean -0.022701 -0.014580 h2_p 0.0267 0.1853
+group corrected 2023 mod1=0.25 bouts 346 358 mean -0.018072 -0.013913 h2_p 0.0333 0.1218
+group corrected 2023 mod1=0.50 bouts 350 359 mean -0.016989 -0.013254 h2_p 0.0322 0.1532
+group corrected 2023 mod1=0.75 bouts 344 358 mean -0.017042 -0.010088 h2_p 0.0361 0.1720
+readings
+reading1 holds
+reading2 mean earlier_at_0 -0.010745 inside_corrected false corrected_at_0 -0.015180 inside_earlier true median_share earlier 0.1429 half_between 0.0714 corrected 0.1311 half_between 0.0741 mixed
+reading2 h2_points earlier_at_0 -0.7293 inside_corrected false corrected_at_0 -0.8690 inside_earlier true
+reading2 h2_p earlier_at_0 0.1451 inside_corrected false corrected_at_0 0.0877 inside_earlier true
+reading3 earlier 2022+2024 span 0.1736 median 0.1078 wider than 0.02
+reading3 earlier 2023 span 0.1012 median 0.0483 wider than 0.02 decides nothing
+reading3 corrected 2022+2024 span 0.0900 median 0.0324 wider than 0.02
+reading3 corrected 2023 span 0.1586 median 0.0837 wider than 0.02 decides nothing
+reading3 wider than 0.02
+beside 2023 decides nothing
+beside earlier c=0.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=0.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=0.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=0.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=1.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=1.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=1.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=1.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=2.00 verdict A REACTION | NOT ANSWERED, at most half as often again
+beside earlier c=2.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=2.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+beside earlier c=2.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside earlier c=3.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+beside earlier c=3.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+beside earlier c=3.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+beside earlier c=3.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=0.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=0.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+beside corrected c=0.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | NOT ANSWERED, at most half as often again
+beside corrected c=0.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=1.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=1.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=1.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=1.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=2.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=2.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=2.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=2.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=3.00 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=3.25 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=3.50 verdict THEY GO ON HUNTING, no change of more than 0.04 | open
+beside corrected c=3.75 verdict THEY GO ON HUNTING, no change of more than 0.04 | open

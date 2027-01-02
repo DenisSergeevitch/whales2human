@@ -1,0 +1,12 @@
+recount
+eligibility focal 194 double_drop 0 mapped 126 wear 99 depth 99 deep 59 gap 57 scored 0
+gap_pass 57 control_fail 57
+gap_pass_min 13.014854123781532 gap_pass_max 632.2450899752392
+dates_with_cues []
+date_means {}
+primary nan
+shift_p nan
+VERDICT inconclusive
+clock 1.0 gap 59 scored 0 same_set True
+clock -1.0 gap 57 scored 0 same_set True
+clock_set_changed False

@@ -1,0 +1,24 @@
+#3074 S19A links by raw Focal fields
+Both = two endpoints in the indicated pool. Touch = at least one.
+roles links candidate_touch candidate_both retained_touch retained_both
+0/0 187 0 0 0 0
+0/1 213 213 0 209 0
+1/1 51 51 51 0 0
+1/missing 10 10 0 10 0
+Both-focal links directly matching the P1 duplicate screen 51
+Distinct rows among all links, both-focal links
+candidates 1410 325 102
+retained 1285 219 0
+P1 edges spanning removed candidate rows, including same-minute subset
+3 3
+Sensitivity masks keep only frozen edges with both endpoints left.
+Extra edges would appear only if the remaining rows were rejoined.
+mask removed_rows kept_edges same_minute extra_edges extra_same_minute
+all_links 219 984 876 2 2
+both_focal 0 1180 1059 0 0
+Separate tag exclusion, dates verified against tools/encounters.csv
+date tag removed_rows removed_edges remaining_tags_on_date
+2014-04-16 sw106a 50 45 sw106b
+2014-04-29 sw119a 22 19 sw119b
+2016-04-12 sw103a 46 41 none
+Remaining tag-days and dates 16 12

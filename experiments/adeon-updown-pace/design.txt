@@ -1,0 +1,86 @@
+DESIGN ONLY. No model with the direction of a whale is fitted to the real paces here.
+
+1. Units, signs and joins
+  PASS  station_day is the same in the minute and the pace table for every joined track
+  PASS  station_day is 'ble' and the UTC date in the name of the recording
+  PASS  same whale in both tables: mean minute depth over the depth of the pace table, median 0.993, 5% 0.882, 95% 1.054
+  PASS  depth is in metres below the surface, positive down: 26.4 to 899.3 m above a lander at 868 to 900 m
+  PASS  range is horizontal metres and within the 3,500 m limit of the depth fit: 25 to 3498 m
+  PASS  pace is in seconds: 0.3995 to 1.3968, median 0.5981, inside the 0.25 to 2.5 s of the intervals it is a median of
+  PASS  2019-2020: a minute is 60 s and positive is down: published rate inside a minute over (depth after - depth before) / 120 s, slope 0.996 (0.75 to 1.25), same sign in 89.9% of 337 minutes faster than 0.3 m/s (85% or more), 607 minutes
+  PASS  2017-2018: minute k is the time of window k in the table of 60 s windows: depths differ by 11.0 m in the middle, against 28.6 m one minute later and 26.4 m with the other step
+  PASS  2019-2020: minute k is the time of window 2k in the table of 30 s windows: depths differ by 10.0 m in the middle, against 16.8 m one minute later and 22.9 m with the other step
+  PASS  all seasons: the fastest whales move 1.3 to 2.2 m/s (rates above 2.5 m/s were cut at the source): 99th percentile of the change of depth from one minute to the next, m: 2017-2018 103.4, 2018-2019 103.5, 2019-2020 107.1 (80 to 130; a 30 s step would halve it)
+
+2. Tracks: one whale in one recording with a pace and two or more minutes of depth. All are at Blake Escarpment.
+  all                    down  625  up  169  level  828  station-days 128, with up and down  49
+  2017-2018              down  192  up   58  level  200  station-days  37, with up and down  16
+  2018-2019              down  272  up   81  level  329  station-days  53, with up and down  20
+  2019-2020              down  161  up   30  level  299  station-days  38, with up and down  13
+  AMAR384                down  272  up   81  level  329  station-days  53, with up and down  20
+  AMAR501                down   65  up   19  level   46  station-days  24, with up and down   8
+  AMAR508                down  127  up   39  level  154  station-days  13, with up and down   8
+  AMAR705                down  161  up   30  level  299  station-days  38, with up and down  13
+  above 600 m            down  557  up  100  level  577  station-days 125, with up and down  36
+  600 m and deeper       down   68  up   69  level  251  station-days  59, with up and down  25
+  50 m band from: down, up, level
+       0 m     0    0    8
+      50 m    25    3   30
+     100 m    46    5   53
+     150 m    73    3   64
+     200 m    76    3   60
+     250 m    76   10   50
+     300 m    51    9   66
+     350 m    57   10   63
+     400 m    49   21   52
+     450 m    41   16   47
+     500 m    36   14   46
+     550 m    27    6   38
+     600 m    24   15   28
+     650 m    12   20   40
+     700 m    18   12   38
+     750 m     3   10   30
+     800 m     8   11   91
+     850 m     3    1   24
+  vertical rate of moving tracks, m/s: median 0.75, up 0.57, down 0.82
+
+3. Power from made-up outcomes
+  A model without direction (day, 50 m band, depth) is fitted to the real ln pace. Its remainders are shuffled among the tracks of a day
+  and put back on the fitted values. Any link between pace and direction inside a day is destroyed. 300 such sets, 1,000 resamples of days each.
+  spread of ln pace left by day, band and depth: sd 0.1320; depth coefficient and bands are not shown
+
+  primary
+    estimate with no link: mean +0.0005, sd 0.0125
+    half-width of the 95% interval: median 0.0246, 95th percentile 0.0310, largest 0.0405; half of K* is 0.050; below it in 300 of 300
+    planted +0.000: interval excludes 0 in 18 of 300, lies inside -K* to +K* in 300, neither in 0
+    planted -0.050: interval excludes 0 in 290 of 300, lies inside -K* to +K* in 293, neither in 0
+    planted -0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 11, neither in 0
+    planted +0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 7, neither in 0
+    decoy p below 0.025 with no link in 2 of 300 (200 rotations each)
+    weight of single days in the estimate: largest 0.095, two largest 0.158, ten largest 0.489; days that weigh at all 101, effective number 28.7
+
+  without level tracks
+    estimate with no link: mean +0.0006, sd 0.0148
+    half-width of the 95% interval: median 0.0275, 95th percentile 0.0347, largest 0.0445; half of K* is 0.050; below it in 300 of 300
+    planted +0.000: interval excludes 0 in 22 of 300, lies inside -K* to +K* in 300, neither in 0
+    planted -0.050: interval excludes 0 in 279 of 300, lies inside -K* to +K* in 275, neither in 0
+    planted -0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 10, neither in 0
+    planted +0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 12, neither in 0
+
+  above 600 m
+    estimate with no link: mean +0.0005, sd 0.0148
+    half-width of the 95% interval: median 0.0293, 95th percentile 0.0388, largest 0.0540; half of K* is 0.050; below it in 299 of 300
+    planted +0.000: interval excludes 0 in 11 of 300, lies inside -K* to +K* in 300, neither in 0
+    planted -0.050: interval excludes 0 in 266 of 300, lies inside -K* to +K* in 269, neither in 0
+    planted -0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 2, neither in 0
+    planted +0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 9, neither in 0
+
+  600 m and deeper
+    estimate with no link: mean +0.0007, sd 0.0199
+    half-width of the 95% interval: median 0.0392, 95th percentile 0.0514, largest 0.0582; half of K* is 0.050; below it in 278 of 300
+    planted +0.000: interval excludes 0 in 20 of 300, lies inside -K* to +K* in 299, neither in 1
+    planted -0.050: interval excludes 0 in 204 of 300, lies inside -K* to +K* in 210, neither in 3
+    planted -0.100: interval excludes 0 in 299 of 300, lies inside -K* to +K* in 10, neither in 1
+    planted +0.100: interval excludes 0 in 300 of 300, lies inside -K* to +K* in 10, neither in 0
+
+4. Gate: 95th percentile of the half-width of the primary 0.0310 against 0.8 of K*/2 = 0.040: PASS

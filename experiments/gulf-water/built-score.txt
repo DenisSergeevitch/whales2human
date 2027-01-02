@@ -1,0 +1,10 @@
+inside the Gulf, T-2233, published: +0.29 (+0.14 to +0.42), 472 pairs on 71 days in 41 weeks
+inside the Gulf, T-2233, frame as built: +0.35 (+0.16 to +0.52), 472 pairs on 70 days in 42 weeks
+entrance, T-2022, published: +0.07 (-0.03 to +0.20), 1050 pairs on 206 days in 70 weeks
+entrance, T-2022, published, AMAR370: +0.00 (-0.16 to +0.15), 217 pairs on 48 days in 18 weeks
+entrance, T-2022, published, AMAR511: +0.16 (-0.01 to +0.36), 437 pairs on 85 days in 28 weeks
+entrance, T-2022, published, AMAR700: +0.01 (-0.14 to +0.24), 396 pairs on 73 days in 24 weeks
+entrance, T-2022, frame as built: +0.11 (+0.00 to +0.25), 1062 pairs on 206 days in 70 weeks
+entrance, T-2022, frame as built, AMAR370: +0.07 (-0.10 to +0.26), 217 pairs on 49 days in 18 weeks
+entrance, T-2022, frame as built, AMAR511: +0.18 (+0.01 to +0.38), 446 pairs on 84 days in 28 weeks
+entrance, T-2022, frame as built, AMAR700: +0.06 (-0.10 to +0.33), 399 pairs on 73 days in 24 weeks

@@ -142,3 +142,11 @@ them followed two sonar sessions. Sessions on whales tagged together are
 not independent, which the experiment clusters address only in part. The
 placebo windows precede every session and may differ in time of day. The
 matched expectation was built after seeing the planned result.
+
+## The same rule on narwhals
+
+25 December 2026, [#2797](https://github.com/DenisSergeevitch/whales2human/pull/2797). On [narwhals known to stop hunting near a ship](../current/narwhal-control.md) this rule scored 22 of 22 events and said "yes": 50 buzz minutes against 521.7 expected. Without one of the six whales it does not. There was no harmless event, so its control half was not run. The result here does not change.
+
+## Dose-specific short-horizon follow-up (T-4484)
+
+[2026-12-28 · T-4484](sonar-dose-forecast.md) · [#4484](https://github.com/DenisSergeevitch/whales2human/pull/4484). The planned dose-specific follow-up used strictly past measured exposure and held recording groups, rather than another session-level comparison. 630 overlapping forecasts across seven recording groups (six supported); dose worsened held-group Brier 0.232504→0.233479; 198/199 local decoys matched/exceeded real; future dose better than past; no discovery changed. This fails a different positive-control design but does not contradict the source study.

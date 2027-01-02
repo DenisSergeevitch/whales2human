@@ -1,6 +1,6 @@
 # T-1977 · The main tide carries hunting whales on their common course
 
-**Ruled out as the main cause, for the tide of 12.42 hours only.** A current locked to that tide accounts for no more than about a quarter of what the whales share, or half of the common speed. Daily tides and tides that lose their phase within days are not ruled out.
+**At Blake Escarpment the 12.42-hour tide and the two daily tides are each ruled out as the main cause if they keep their phase.** A current locked to the 12.42-hour tide accounts for no more than about a quarter of what the whales share, or half of the common speed. In a [later comparison across years (T-3007)](../../discoveries/way-of-the-place.md#result), the upper limits for the 23.93- and 25.82-hour tides were 14% and 21% of the shared motion measured in squared speed. Taking the square roots of 0.032/0.232 and 0.049/0.232 gives about 37% and 46% of the common speed. Tides that lose phase within days remain possible.
 
 At Blake Escarpment (BLE) whales that hunt at the same time [tend to swim the same way](../../discoveries/shared-course.md). A current could do that without any whale minding another.
 The main tide of this coast (M2) turns every 12.42 hours, on the clock, for months. If it carried the whales, whales of different days would swim alike at the same phase of the tide. They do not.
@@ -28,7 +28,7 @@ Both test seasons pass, with 44 and 40 station-days. A station-day lasts about 1
 
 **The method can see a tide.** We gave every day of the development season a random shift in time and planted a tide of 0.09, half of the shared velocity there. It came back as +0.03 to +0.16 in 90% of draws. Without a tide 90% lie between -0.01 and +0.02.
 
-**The daily tides are not ruled out in 2017-2018.** K1 (23.93 h) could be as strong as 0.36 and O1 (25.82 h) 0.23, both above half of the shared velocity. K1 also has the largest value of ten looks, +0.10 (p .01), and -0.01 in 2019-2020. That period cannot be told from habits that follow the sun. The other half-day tides, S2 and N2, stay below half in both seasons.
+**The 2017-2018 season alone did not rule out the daily tides.** K1 (23.93 h) could be as strong as 0.36 and O1 (25.82 h) 0.23, both above half of the shared velocity. K1 also has the largest value of ten looks, +0.10 (p .01), and -0.01 in 2019-2020. That period cannot be told from habits that follow the sun. The other half-day tides, S2 and N2, stay below half in both seasons.
 
 ## A second prediction failed
 
@@ -37,7 +37,7 @@ In the development season the common course seemed to swing within a visit: whal
 ## What stays open
 
 - **Tides inside the ocean** can lose their phase within days, and this test would miss them. The second prediction looked for them and found none, but it is weak.
-- **Daily tides**, as above.
+- **Daily tides that keep their phase.** *Closed on 26 December 2026:* whales of different years at the same phase of the daily tides do not swim alike, −0.001 (−0.038 to 0.032) and +0.010 (−0.034 to 0.049), beside +0.23 for whales of one recording ([page](../../discoveries/way-of-the-place.md)).
 - **Slow currents** and those made by wind were compared with an ocean model in [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522). They are far too weak in 2017-2018 and unlikely in 2019-2020.
 - **Food or a slope that all whales follow** is untouched. A common course is still a shared situation and no evidence that one whale listens to another.
 

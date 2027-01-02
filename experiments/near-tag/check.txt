@@ -1,0 +1,9 @@
+geometries 60 separated 63 explicit overlaps 237
+positive boundaries checked with equality
+finite optima by scalar search and known-speed limits checked
+direct lag checks 120000 0.5 ms decisions 240000 failures 0
+arbitrary errors 1 peripherals 6 decisions 48 failures 0
+peripherals 5 overlap in ms 0.8455019 clean limit 0.8734658
+arbitrary errors 2 peripherals 10 decisions 720 failures 0
+peripherals 9 overlap in ms 0.8578070 clean limit 0.8734658
+arbitrary reference error can equalize all peripheral times

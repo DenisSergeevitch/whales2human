@@ -1,0 +1,729 @@
+{
+  "software": {
+    "python": "3.14.5",
+    "numpy": "2.4.6"
+  },
+  "input_checks": 8,
+  "sample": {
+    "bout_rows": 737,
+    "files_with_bouts": 615,
+    "input_drift_pool": 3639,
+    "decisions": {
+      "angle": 97,
+      "no drift": 414,
+      "included": 356
+    },
+    "pairs": 356,
+    "files": 225,
+    "tracks": 304,
+    "qualifying_bouts": 264,
+    "dates": 117,
+    "weeks": 47,
+    "tracks_repeated": 45,
+    "outside_nominal_length": 18
+  },
+  "historical": {
+    "pairs": 356,
+    "end_by_onset": 75,
+    "start_after": 88,
+    "spanning": 193,
+    "centre_zero": 102,
+    "centre_full": 122,
+    "centre_partial": 132,
+    "mean_w": 0.5304884060869435,
+    "weighted_w": 0.5205023256597494,
+    "before_weight": 0.4794976743402507,
+    "score": 9.610394602804064e-05,
+    "week_ci": [
+      -0.1310211370294542,
+      0.13430162856107186
+    ],
+    "other_mean": -0.008711280954440131,
+    "other_interval": [
+      -0.1277766075274226,
+      0.1187202053485258
+    ],
+    "p": 0.8900549725137431
+  },
+  "by_year": {
+    "2022": {
+      "pairs": 197,
+      "end_by_onset": 46,
+      "start_after": 49,
+      "spanning": 102,
+      "centre_zero": 61,
+      "centre_full": 69,
+      "centre_partial": 67,
+      "mean_w": 0.5173562395105935,
+      "weighted_w": 0.5030753356145181,
+      "before_weight": 0.49692466438548205,
+      "score": 0.0706171767600029
+    },
+    "2024": {
+      "pairs": 159,
+      "end_by_onset": 29,
+      "start_after": 39,
+      "spanning": 91,
+      "centre_zero": 41,
+      "centre_full": 53,
+      "centre_partial": 65,
+      "mean_w": 0.5467590778827984,
+      "weighted_w": 0.5402569641190597,
+      "before_weight": 0.4597430358809404,
+      "score": -0.07984416649579659
+    }
+  },
+  "largest_week": {
+    "week": 2850,
+    "pairs": 23
+  },
+  "paired": {
+    "published_stream": {
+      "0": {
+        "full": {
+          "trials": 300,
+          "hits": 0,
+          "rate": 0.0,
+          "wilson": [
+            0.0,
+            0.012643429997735661
+          ],
+          "mean_score": -0.002044066862718717,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 300,
+          "hits": 0,
+          "rate": 0.0,
+          "wilson": [
+            0.0,
+            0.012643429997735661
+          ],
+          "mean_score": -0.002044066862718717,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 0,
+          "gained": 0,
+          "loss": 0.0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "0.1": {
+        "full": {
+          "trials": 300,
+          "hits": 94,
+          "rate": 0.31333333333333335,
+          "wilson": [
+            0.2634835340220707,
+            0.36790334651041734
+          ],
+          "mean_score": 0.09056362761852779,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 300,
+          "hits": 36,
+          "rate": 0.12,
+          "wilson": [
+            0.08795033863213894,
+            0.16165866816614016
+          ],
+          "mean_score": 0.04630570095254739,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 58,
+          "gained": 0,
+          "loss": 0.19333333333333333,
+          "paired_mc95": [
+            0.14857015634463933,
+            0.23809651032202733
+          ]
+        }
+      },
+      "0.2": {
+        "full": {
+          "trials": 300,
+          "hits": 253,
+          "rate": 0.8433333333333334,
+          "wilson": [
+            0.7978910650197152,
+            0.8800937797151731
+          ],
+          "mean_score": 0.18098088620645483,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 300,
+          "hits": 108,
+          "rate": 0.36,
+          "wilson": [
+            0.3077684186012506,
+            0.4157717417981154
+          ],
+          "mean_score": 0.0969863619903306,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 145,
+          "gained": 0,
+          "loss": 0.48333333333333334,
+          "paired_mc95": [
+            0.42668996478680987,
+            0.5399767018798568
+          ]
+        }
+      },
+      "0.3": {
+        "full": {
+          "trials": 300,
+          "hits": 297,
+          "rate": 0.99,
+          "wilson": [
+            0.9710159953649372,
+            0.9965934432372819
+          ],
+          "mean_score": 0.2701219938024324,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 300,
+          "hits": 186,
+          "rate": 0.62,
+          "wilson": [
+            0.5638833924466087,
+            0.6730821843539347
+          ],
+          "mean_score": 0.14593946294345148,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 111,
+          "gained": 0,
+          "loss": 0.37,
+          "paired_mc95": [
+            0.3152742636345952,
+            0.4247257363654048
+          ]
+        }
+      }
+    },
+    "primary_20": {
+      "full": {
+        "trials": 2000,
+        "hits": 1635,
+        "rate": 0.8175,
+        "wilson": [
+          0.7999681812545569,
+          0.8338144490691174
+        ],
+        "mean_score": 0.18159537934072953,
+        "invalid": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "hits": 703,
+        "rate": 0.3515,
+        "wilson": [
+          0.3308781453087045,
+          0.3726912386186478
+        ],
+        "mean_score": 0.0963303860333319,
+        "invalid": 0
+      },
+      "smooth": {
+        "trials": 2000,
+        "hits": 706,
+        "rate": 0.353,
+        "wilson": [
+          0.33235499554645276,
+          0.37420863702809803
+        ],
+        "mean_score": 0.0964824694652957,
+        "invalid": 0
+      },
+      "early30": {
+        "trials": 2000,
+        "hits": 806,
+        "rate": 0.403,
+        "wilson": [
+          0.38170862766088504,
+          0.4246632931536145
+        ],
+        "mean_score": 0.10630778655606879,
+        "invalid": 0
+      },
+      "late30": {
+        "trials": 2000,
+        "hits": 602,
+        "rate": 0.301,
+        "wilson": [
+          0.281294068209306,
+          0.3214689445956981
+        ],
+        "mean_score": 0.08687308139993066,
+        "invalid": 0
+      },
+      "bout_end": {
+        "trials": 2000,
+        "hits": 516,
+        "rate": 0.258,
+        "wilson": [
+          0.23930094249644362,
+          0.27762694242220465
+        ],
+        "mean_score": 0.07962504535337277,
+        "invalid": 0
+      },
+      "full_minus_timed": {
+        "lost": 932,
+        "gained": 0,
+        "loss": 0.466,
+        "paired_mc95": [
+          0.44413178872124504,
+          0.487868211278755
+        ]
+      },
+      "meets_loss_rule": true
+    },
+    "other_shares": {
+      "0": {
+        "full": {
+          "trials": 2000,
+          "hits": 55,
+          "rate": 0.0275,
+          "wilson": [
+            0.021188396938600827,
+            0.035623279193883896
+          ],
+          "mean_score": -0.00048073115882138094,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 2000,
+          "hits": 55,
+          "rate": 0.0275,
+          "wilson": [
+            0.021188396938600827,
+            0.035623279193883896
+          ],
+          "mean_score": -0.00048073115882138094,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 0,
+          "gained": 0,
+          "loss": 0.0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "0.1": {
+        "full": {
+          "trials": 2000,
+          "hits": 627,
+          "rate": 0.3135,
+          "wilson": [
+            0.29354189395505764,
+            0.33417319090993364
+          ],
+          "mean_score": 0.09202952313834964,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 2000,
+          "hits": 279,
+          "rate": 0.1395,
+          "wilson": [
+            0.1250053392036245,
+            0.15537690258634534
+          ],
+          "mean_score": 0.04822949261957689,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 348,
+          "gained": 0,
+          "loss": 0.174,
+          "paired_mc95": [
+            0.15738063897797538,
+            0.1906193610220246
+          ]
+        }
+      }
+    },
+    "checks": {
+      "without_noise": {
+        "full": {
+          "trials": 2000,
+          "hits": 1752,
+          "rate": 0.876,
+          "wilson": [
+            0.8608304757071258,
+            0.8897278518572885
+          ],
+          "mean_score": 0.1984587041343918,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 2000,
+          "hits": 790,
+          "rate": 0.395,
+          "wilson": [
+            0.3737960713692208,
+            0.41660652332688697
+          ],
+          "mean_score": 0.10460420204690851,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 962,
+          "gained": 0,
+          "loss": 0.481,
+          "paired_mc95": [
+            0.4590968845952861,
+            0.5029031154047139
+          ]
+        }
+      },
+      "without_largest_week": {
+        "full": {
+          "trials": 2000,
+          "hits": 1607,
+          "rate": 0.8035,
+          "wilson": [
+            0.7855104574229623,
+            0.8203258521935264
+          ],
+          "mean_score": 0.1816006129241946,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 2000,
+          "hits": 680,
+          "rate": 0.34,
+          "wilson": [
+            0.3195631788936292,
+            0.361050298738535
+          ],
+          "mean_score": 0.09626370160525377,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 927,
+          "gained": 0,
+          "loss": 0.4635,
+          "paired_mc95": [
+            0.4416395344473845,
+            0.4853604655526155
+          ]
+        }
+      },
+      "2022": {
+        "full": {
+          "trials": 2000,
+          "hits": 1181,
+          "rate": 0.5905,
+          "wilson": [
+            0.5687949465785327,
+            0.6118580551357745
+          ],
+          "mean_score": 0.18302474194329502,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 2000,
+          "hits": 429,
+          "rate": 0.2145,
+          "wilson": [
+            0.19706639596763412,
+            0.2330282781822588
+          ],
+          "mean_score": 0.0951206551951324,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 752,
+          "gained": 0,
+          "loss": 0.376,
+          "paired_mc95": [
+            0.3547658005846134,
+            0.3972341994153866
+          ]
+        }
+      },
+      "2024": {
+        "full": {
+          "trials": 2000,
+          "hits": 1006,
+          "rate": 0.503,
+          "wilson": [
+            0.48110219120282177,
+            0.5248863060915752
+          ],
+          "mean_score": 0.17987281477808115,
+          "invalid": 0
+        },
+        "timed": {
+          "trials": 2000,
+          "hits": 441,
+          "rate": 0.2205,
+          "wilson": [
+            0.20287541553143845,
+            0.23919625320724833
+          ],
+          "mean_score": 0.09765394391268485,
+          "invalid": 0
+        },
+        "full_minus_timed": {
+          "lost": 566,
+          "gained": 1,
+          "loss": 0.2825,
+          "paired_mc95": [
+            0.2627148874064318,
+            0.30228511259356816
+          ]
+        }
+      }
+    }
+  },
+  "path_refit": {
+    "unique_tracks": 304,
+    "file_count": 225,
+    "baseline_gate_or_step_warnings": 0,
+    "0": {
+      "baseline": {
+        "trials": 2000,
+        "hits": 61,
+        "rate": 0.0305,
+        "wilson": [
+          0.023817287477045333,
+          0.038982885949836316
+        ],
+        "mean_score": -0.0009005942625457279,
+        "invalid": 0,
+        "average_flagged_tracks": 0.0,
+        "max_flagged_tracks": 0,
+        "affected_trials": 0
+      },
+      "full": {
+        "trials": 2000,
+        "hits": 61,
+        "rate": 0.0305,
+        "wilson": [
+          0.023817287477045333,
+          0.038982885949836316
+        ],
+        "mean_score": -0.0009005942625457279,
+        "invalid": 0,
+        "average_flagged_tracks": 0.0,
+        "max_flagged_tracks": 0,
+        "affected_trials": 0
+      },
+      "timed": {
+        "trials": 2000,
+        "hits": 61,
+        "rate": 0.0305,
+        "wilson": [
+          0.023817287477045333,
+          0.038982885949836316
+        ],
+        "mean_score": -0.0009005942625457279,
+        "invalid": 0,
+        "average_flagged_tracks": 0.0,
+        "max_flagged_tracks": 0,
+        "affected_trials": 0
+      },
+      "late90": {
+        "trials": 2000,
+        "hits": 61,
+        "rate": 0.0305,
+        "wilson": [
+          0.023817287477045333,
+          0.038982885949836316
+        ],
+        "mean_score": -0.0009005942625457279,
+        "invalid": 0,
+        "average_flagged_tracks": 0.0,
+        "max_flagged_tracks": 0,
+        "affected_trials": 0
+      },
+      "full_minus_timed": {
+        "lost": 0,
+        "gained": 0,
+        "loss": 0.0,
+        "paired_mc95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.1": {
+      "baseline": {
+        "trials": 2000,
+        "hits": 52,
+        "rate": 0.026,
+        "wilson": [
+          0.019881989983916163,
+          0.033935437501370104
+        ],
+        "mean_score": -0.001899383682413743,
+        "invalid": 0,
+        "average_flagged_tracks": 0.0,
+        "max_flagged_tracks": 0,
+        "affected_trials": 0
+      },
+      "full": {
+        "trials": 2000,
+        "hits": 536,
+        "rate": 0.268,
+        "wilson": [
+          0.24904656817342527,
+          0.2878429743932127
+        ],
+        "mean_score": 0.0967560079326008,
+        "invalid": 0,
+        "average_flagged_tracks": 0.46,
+        "max_flagged_tracks": 4,
+        "affected_trials": 772
+      },
+      "timed": {
+        "trials": 2000,
+        "hits": 243,
+        "rate": 0.1215,
+        "wilson": [
+          0.10790238368725591,
+          0.1365488743363324
+        ],
+        "mean_score": 0.05512717042820969,
+        "invalid": 0,
+        "average_flagged_tracks": 0.4435,
+        "max_flagged_tracks": 4,
+        "affected_trials": 729
+      },
+      "late90": {
+        "trials": 2000,
+        "hits": 166,
+        "rate": 0.083,
+        "wilson": [
+          0.07169353704562158,
+          0.09590533903320622
+        ],
+        "mean_score": 0.039912702902559966,
+        "invalid": 0,
+        "average_flagged_tracks": 0.3405,
+        "max_flagged_tracks": 3,
+        "affected_trials": 593
+      },
+      "full_minus_timed": {
+        "lost": 293,
+        "gained": 0,
+        "loss": 0.1465,
+        "paired_mc95": [
+          0.13099862404403195,
+          0.16200137595596803
+        ]
+      }
+    },
+    "0.2": {
+      "baseline": {
+        "trials": 2000,
+        "hits": 62,
+        "rate": 0.031,
+        "wilson": [
+          0.024257353031001076,
+          0.03954090327828006
+        ],
+        "mean_score": -0.002301636106758359,
+        "invalid": 0,
+        "average_flagged_tracks": 0.0,
+        "max_flagged_tracks": 0,
+        "affected_trials": 0
+      },
+      "full": {
+        "trials": 2000,
+        "hits": 1519,
+        "rate": 0.7595,
+        "wilson": [
+          0.7402827932429171,
+          0.7777222227224166
+        ],
+        "mean_score": 0.19393620906712944,
+        "invalid": 0,
+        "average_flagged_tracks": 0.8945,
+        "max_flagged_tracks": 5,
+        "affected_trials": 1220
+      },
+      "timed": {
+        "trials": 2000,
+        "hits": 658,
+        "rate": 0.329,
+        "wilson": [
+          0.30875288033003645,
+          0.34990277388933894
+        ],
+        "mean_score": 0.11228310555707025,
+        "invalid": 0,
+        "average_flagged_tracks": 0.895,
+        "max_flagged_tracks": 6,
+        "affected_trials": 1208
+      },
+      "late90": {
+        "trials": 2000,
+        "hits": 420,
+        "rate": 0.21,
+        "wilson": [
+          0.19271334921702535,
+          0.22839857899127217
+        ],
+        "mean_score": 0.08212109909501751,
+        "invalid": 0,
+        "average_flagged_tracks": 0.6955,
+        "max_flagged_tracks": 5,
+        "affected_trials": 1039
+      },
+      "full_minus_timed": {
+        "lost": 861,
+        "gained": 0,
+        "loss": 0.4305,
+        "paired_mc95": [
+          0.4087938341797242,
+          0.4522061658202758
+        ]
+      }
+    }
+  },
+  "observed_timing": {
+    "slope": 0.11233041169346498,
+    "season_slopes": {
+      "2022": 0.18175534395169698,
+      "2024": 0.04388875637416359
+    },
+    "week_ci": [
+      -0.17666735699070896,
+      0.40263057721706336
+    ],
+    "leave_one_week": [
+      0.05200941902459451,
+      0.16630977096171468
+    ],
+    "strata": 10,
+    "singleton_files": 2,
+    "singleton_pairs": 3,
+    "transfer_n": 1999,
+    "transfer_mean": 0.05464446793438128,
+    "transfer_ci": [
+      -0.22957055939419838,
+      0.35391011300606323
+    ],
+    "transfer_at_least": 692,
+    "upper_rank": 0.3465,
+    "motivates_test": false
+  }
+}

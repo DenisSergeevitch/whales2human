@@ -1,0 +1,89 @@
+1. HOW LONG ARE THE ROWS? All rows pass the opening of W01: at least nine clicks, the first six gaps 30 to 60 ms in the middle
+   Gulf of Mexico: 3243 rows, 21.3 clicks on average, the middle row 15, eight of ten rows 10 to 38. Gaps 46 ms on average. Length about 0.92 s (clicks times gap)
+   Pacific Islands: 1951 rows, 18.9 clicks on average, the middle row 14, eight of ten rows 9 to 33. Gaps 44 ms on average. Length about 0.78 s (clicks times gap)
+   calls off Dominica (S01): 115 rows, 16.1 clicks on average, the middle row 18, eight of ten rows 9 to 21. Gaps 45 ms on average. Length about 0.67 s (clicks times gap)
+   hunting rows of tagged whales (S429C): 577 rows, 159.2 clicks on average, the middle row 71, eight of ten rows 13 to 333. Gaps 44 ms on average. Length about 4.67 s (clicks times gap)
+
+   Rows of 11 clicks and more, in the classes of Weilgart 1990
+   short creaks off the Galapagos, 1985 and 1987 (Table 2): 11 to 15 clicks 41%, 16 to 20 clicks 25%, 21 to 30 clicks 21%, 31 and more 13%, of 184
+   Gulf of Mexico: 11 to 15 clicks 45%, 16 to 20 clicks 19%, 21 to 30 clicks 18%, 31 and more 19%, of 2696, 23.8 clicks on average. Away from her shares by 10 of 100 rows
+   Pacific Islands: 11 to 15 clicks 43%, 16 to 20 clicks 19%, 21 to 30 clicks 23%, 31 and more 15%, of 1543, 21.4 clicks on average. Away from her shares by 6 of 100 rows
+   calls off Dominica (S01): 11 to 15 clicks 11%, 16 to 20 clicks 64%, 21 to 30 clicks 25%, 31 and more 0%, of 83, 18.8 clicks on average. Away from her shares by 43 of 100 rows
+   hunting rows of tagged whales (S429C): 11 to 15 clicks 11%, 16 to 20 clicks 6%, 21 to 30 clicks 10%, 31 and more 73%, of 547, 167.4 clicks on average. Away from her shares by 60 of 100 rows
+   50 of these calls off Dominica come from 2015-03-02. Of the others 48% have 16 to 20 clicks
+
+   Rows of 26 clicks and more: Gulf of Mexico 21%, Pacific Islands 19%, hunting rows of tagged whales (S429C) 74%
+   The hunting rows that T-4390 laid into the sound of the Gulf and that were read as rows that count, 900: 78% as laid, 74% as the program read them
+
+2. DO THEY KEEP THEIR PACE? Without the last 8 gaps. The pace of the last six gaps before them beside that of gaps 3 to 8. Even: it changes by less than a factor of 1.15
+   rows of 36 clicks and more, Gulf of Mexico: even 266 of 372, 72% (55% to 77%), 39 units. Every unit alike 48%. Quicker 17%, slower 12%
+   rows of 36 clicks and more, Pacific Islands: even 80 of 154, 52% (32% to 78%), 23 units. Every unit alike 49%. Quicker 17%, slower 31%
+   rows of 36 clicks and more, hunting rows of tagged whales (S429C): even 51 of 381, 13% (6% to 22%), 36 units. Every unit alike 18%. Quicker 47%, slower 39%
+   rows of 26 clicks and more, Gulf of Mexico: even 526 of 688, 76% (63% to 82%), 49 units. Every unit alike 60%. Quicker 14%, slower 10%
+   rows of 26 clicks and more, Pacific Islands: even 191 of 374, 51% (39% to 69%), 34 units. Every unit alike 44%. Quicker 19%, slower 30%
+   rows of 26 clicks and more, hunting rows of tagged whales (S429C): even 72 of 425, 17% (8% to 27%), 38 units. Every unit alike 19%. Quicker 45%, slower 38%
+   rows of 26 to 35 clicks, Gulf of Mexico: even 260 of 316, 82% (68% to 88%), 37 units. Every unit alike 72%. Quicker 10%, slower 8%
+   rows of 26 to 35 clicks, Pacific Islands: even 111 of 220, 50% (40% to 68%), 28 units. Every unit alike 49%. Quicker 20%, slower 30%
+   rows of 26 to 35 clicks, hunting rows of tagged whales (S429C): even 21 of 44, 48% (17% to 70%), 14 units. Every unit alike 40%. Quicker 25%, slower 27%
+   rows of 36 to 60 clicks, Gulf of Mexico: even 182 of 251, 73% (50% to 80%), 31 units. Every unit alike 55%. Quicker 16%, slower 12%
+   rows of 36 to 60 clicks, Pacific Islands: even 61 of 120, 51% (27% to 85%), 20 units. Every unit alike 48%. Quicker 15%, slower 34%
+   rows of 36 to 60 clicks, hunting rows of tagged whales (S429C): even 17 of 71, 24% (13% to 38%), 19 units. Every unit alike 29%. Quicker 31%, slower 45%
+   rows of 61 clicks and more, Gulf of Mexico: even 84 of 121, 69% (47% to 81%), 23 units. Every unit alike 56%. Quicker 19%, slower 12%
+   rows of 61 clicks and more, Pacific Islands: even 19 of 34, 56% (38% to 74%), 15 units. Every unit alike 58%. Quicker 24%, slower 21%
+   rows of 61 clicks and more, hunting rows of tagged whales (S429C): even 34 of 310, 11% (4% to 20%), 35 units. Every unit alike 16%. Quicker 51%, slower 38%
+   Pacific Islands without encounter 219, 53 rows, 32% of them even: 63 of 101, 62% (42% to 76%), 22 units. Every unit alike 49%
+
+   THE PACE AT FOUR PLACES, all within that factor of the first. Counted after the review of @vivogf
+   four places, rows of 36 to 60 clicks, Gulf of Mexico: 139 of 251, 55%, the middle row with 43 clicks. Every unit alike 33% (18% to 48%), 31 units
+   four places, rows of 36 to 60 clicks, Pacific Islands: 44 of 120, 37%, the middle row with 44 clicks. Every unit alike 32% (13% to 53%), 20 units
+   four places, rows of 36 to 60 clicks, hunting rows of tagged whales (S429C): 13 of 71, 18%, the middle row with 48 clicks. Every unit alike 21% (5% to 41%), 19 units
+   four places, rows of 61 to 120 clicks, Gulf of Mexico: 51 of 93, 55%, the middle row with 78 clicks. Every unit alike 55% (30% to 78%), 19 units
+   four places, rows of 61 to 120 clicks, Pacific Islands: 9 of 32, 28%, the middle row with 74 clicks. Every unit alike 32% (5% to 63%), 15 units
+   four places, rows of 61 to 120 clicks, hunting rows of tagged whales (S429C): 10 of 101, 10%, the middle row with 84 clicks. Every unit alike 9% (1% to 20%), 26 units
+   four places, rows of 61 clicks and more, Gulf of Mexico: 64 of 121, 53%, the middle row with 85 clicks. Every unit alike 42% (22% to 63%), 23 units
+   four places, rows of 61 clicks and more, Pacific Islands: 10 of 34, 29%, the middle row with 74 clicks. Every unit alike 34% (7% to 63%), 15 units
+   four places, rows of 61 clicks and more, hunting rows of tagged whales (S429C): 13 of 310, 4%, the middle row with 176 clicks. Every unit alike 3% (1% to 6%), 35 units
+   Of the 372 rows of 36 clicks and more in the Gulf 203 have about one pace at four places. Encounter 77 has 149 of the rows and 92 of these
+
+   VERY LONG ROWS. How many rows of 61 clicks and more are there beside those of 36 to 60?
+   Gulf of Mexico: 121 and 251
+   Pacific Islands: 34 and 120
+   hunting rows of tagged whales (S429C): 310 and 71
+   If all 121 of the Gulf were hunts as long as those on the tags, 28 of the others would be, too, together 40% of all rows of 36 clicks and more. Among the hunting rows 71 of 381, 19% (8% to 29%), 36 units. Every unit alike 17% have 36 to 60 clicks
+
+   How much does the pace wander within a row? The widest by the narrowest middle one of seven gaps in a row. And do the gaps go short, long, short, long? Three of four steps or more turn round, and the odd and the even gaps differ by a factor of 1.15 or more
+   Gulf of Mexico, rows of 36 to 60 clicks: 1.23 in the middle row of 251. Short, long, short, long: 25, with the gaps of each row shuffled 2. Without these rows 73% are even
+   Pacific Islands, rows of 36 to 60 clicks: 1.36 in the middle row of 120. Short, long, short, long: 0, with the gaps of each row shuffled 2. Without these rows 51% are even
+   hunting rows of tagged whales (S429C), rows of 36 to 60 clicks: 1.67 in the middle row of 71. Short, long, short, long: 1, with the gaps of each row shuffled 2. Without these rows 24% are even
+   Gulf of Mexico, rows of 36 clicks and more: 1.27 in the middle row of 372. Short, long, short, long: 37, with the gaps of each row shuffled 4. Without these rows 72% are even
+   Pacific Islands, rows of 36 clicks and more: 1.45 in the middle row of 154. Short, long, short, long: 1, with the gaps of each row shuffled 2. Without these rows 52% are even
+   hunting rows of tagged whales (S429C), rows of 36 clicks and more: 3.29 in the middle row of 381. Short, long, short, long: 3, with the gaps of each row shuffled 3. Without these rows 13% are even
+
+   The gap at a click, by the pace at the start, the middle one of rows of more than 100 clicks
+   Gulf of Mexico, 42 rows: 10: 1.00, 20: 0.99, 30: 0.99, 45: 1.03, 60: 0.98, 90: 0.98
+   hunting rows of tagged whales (S429C), 233 rows: 10: 0.85, 20: 0.68, 30: 0.64, 45: 0.57, 60: 0.55, 90: 0.53
+
+3. THE CALLS OF W01 OFF DOMINICA, 17 clicks and more, ms, the middle one of the rows
+   72 calls, from the first gap on: 37 40 45 47 44 44 42 42 42 and at the end: 43 45 49 57 68 89 128 180
+   Gulf of Mexico, 688 rows of 26 clicks and more, from the first gap on: 44 44 44 45 45 45 45 45 45 44 44 44 44 44 44 44
+   Pacific Islands, 374 rows of 26 clicks and more, from the first gap on: 44 44 44 44 43 42 42 43 42 43 42 43 43 44 43 44
+
+4. HOW DO THEY FOLLOW EACH OTHER? The end of a row is put at its last click if the unread gaps were as wide as the others. This is an estimate
+   Gulf of Mexico: 577 stretches of four minutes with rows, up to 55 rows in one. To the next row 3.4 s in the middle. By this estimate 342 of 2666 rows, 13%, begin before the one before them is over. For 256 it is sure from the gaps that we read
+   Pacific Islands: 424 stretches of four minutes with rows, up to 71 rows in one. To the next row 5.1 s in the middle. By this estimate 112 of 1527 rows, 7%, begin before the one before them is over. For 99 it is sure from the gaps that we read
+
+5. DO LONGER ROWS RUN QUICKER? Rank correlation of clicks and gap. Weilgart 1990, p. 86: r = -0.30
+   Gulf of Mexico: -0.19
+   Pacific Islands: -0.13
+   calls off Dominica (S01): -0.40
+   hunting rows of tagged whales (S429C): -0.57
+
+6. THE FIRST GAP by the pace at the start, the middle row. Weilgart 1990, p. 86, saw the widest gaps at the beginning and at the end
+   Gulf of Mexico: 0.96. Wider than the pace in 41%
+   Pacific Islands: 0.96. Wider than the pace in 44%
+   calls off Dominica (S01): 0.85. Wider than the pace in 12%
+   hunting rows of tagged whales (S429C): 1.02. Wider than the pace in 55%
+
+7. CODAS OF THE SAME SEASONS. The later table of Pacific codas (S02) holds codas off the Galapagos from the two field seasons of Weilgart 1990
+   4582 codas, 708 of them of nine clicks and more, 19 pass the opening of W01
+   Codas of nine clicks last 1.64 s on average there, 326 of them (1.70 s in Weilgart 1990, Table 2), the 272 rows of nine clicks in the Gulf 0.43 s

@@ -1,0 +1,6 @@
+days 22 world 0.0 no interval 111/400 fifth still 56/400 cannot 116/400 hidden 228/400 found 22/400 mean -0.0284 sd 0.2574
+days 22 world 0.2 no interval 116/400 fifth still 9/400 cannot 117/400 hidden 274/400 found 67/400 mean +0.1745 sd 0.2529
+days 44 world 0.0 no interval 22/400 fifth still 104/400 cannot 40/400 hidden 256/400 found 12/400 mean -0.0045 sd 0.1559
+days 44 world 0.2 no interval 16/400 fifth still 6/400 cannot 18/400 hidden 376/400 found 104/400 mean +0.1956 sd 0.1461
+days 88 world 0.0 no interval 0/400 fifth still 203/400 cannot 18/400 hidden 179/400 found 10/400 mean -0.0066 sd 0.1160
+days 88 world 0.2 no interval 1/400 fifth still 9/400 cannot 4/400 hidden 387/400 found 170/400 mean +0.1975 sd 0.1125

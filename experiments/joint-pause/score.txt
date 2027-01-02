@@ -1,0 +1,36 @@
+synthetic 0.5 -0.010
+synthetic 0.6 +0.010
+cutoff, coverage, simultaneous and rapid-mark checks passed
+paired lists 16 unique raw times 736072 ties 0
+selection in order {'ordinary B marks': 522787, 'not a gap': 516076, 'pending raw': 1215, 'prior run': 987, 'extent': 557, 'B activity': 41, 'B depth': 54, 'A activity': 1130, 'A depth': 24, 'shared history': 215, 'strict': 0, 'spacing': 441}
+primary groups n joint hits-joint hits-other gain 7 2047 55 9 593 -0.00035463
+  joint vs other scoreable groups 5
+  losses 0.23657662 0.23693125
+  joint gain -0.00176397
+  chance sums expected updated seen
+   18.443 22.914 9
+   586.448 586.448 593
+  capped waits joint other 2.69900 2.53410
+  first in joint gaps {'A': 25, 'B': 6, 'neither': 24}
+  gain contributions hits misses +0.00051063 -0.00086525
+  opposite +0.00013621
+  lead 238 +0.00014988
+  stale 254 -0.00074426
+  rotations movable flags/positions gain 55 1065 -0.00019111
+  group n joint joint-Y1 unexposed-Y1 group-gain omission
+  1 177 0 0 69 +0.00000000 -0.00041373
+  2 210 1 0 48 -0.00029093 -0.00036524
+  3 80 1 0 27 -0.00064473 -0.00030628
+  4 591 0 0 138 +0.00000000 -0.00041373
+  5 169 5 3 62 +0.00128147 -0.00062731
+  6 665 47 5 158 -0.00354211 +0.00017662
+  7 155 1 1 91 +0.00071391 -0.00053272
+  bootstrap -0.00154973 +0.00053843
+  factor search v, gain, upper 0.50000000 +0.00000000 +0.00000124
+any raw groups n joint hits-joint hits-other gain 7 2047 55 13 649 -0.00023389
+confirmed train groups n joint hits-joint hits-other gain 7 2047 55 9 547 -0.00023968
+zero delay groups n joint hits-joint hits-other gain 7 2063 52 9 596 -0.00016349
+delay 1.4 groups n joint hits-joint hits-other gain 7 2027 51 10 586 +0.00000192
+strict groups n joint hits-joint hits-other gain 7 2009 55 9 580 -0.00038089
+long spacing groups n joint hits-joint hits-other gain 7 934 32 12 277 -0.00001247
+without 2019 groups n joint hits-joint hits-other gain 6 1382 8 4 435 -0.00004221

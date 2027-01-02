@@ -1,0 +1,27 @@
+a unique, retained, trains 48448 27618 7
+b unique, retained, trains 35509 14726 4
+c unique, retained, trains 44602 20020 5
+excluded adjacent pairs {'edge': 3, 'same': 9, 'far': 7}
+B_id A>B status shallow_at_A L_B-minus-first(s) at 5/10/25m L_B-minus-tenth(s) L_B-minus-L_A(s) order10 stable
+1 b>c keep True +49.0 +52.0 +61.0 +45.0 +228.0 after after
+2 b>a keep True +193.0 +196.0 +211.0 +189.0 +372.0 after after
+2 c>a extra False -86.6 -83.6 -68.6 -90.9 +144.0 before before
+3 c>a keep True +0.1 +6.1 +18.1 +1.8 +291.0 after -
+4 c>b keep True +185.1 +188.1 +200.1 +181.1 +306.0 after after
+5 c>a keep True +290.1 +293.1 +305.1 +286.1 +411.0 after after
+5 b>a early False -23.7 -20.7 -8.7 -30.0 +105.0 before -
+6 a>c keep True +281.9 +287.9 +299.9 +282.5 +336.0 after after
+7 a>b keep True +356.9 +362.9 +374.9 +357.5 +411.0 after after
+7 c>b extra True +11.2 +17.2 +29.2 +11.4 +75.0 after -
+level, band 5 0 {'after': 7}
+level, band 5 30 {'after': 6, 'overlap': 1}
+level, band 10 0 {'after': 7}
+level, band 10 30 {'after': 6, 'overlap': 1}
+level, band 25 0 {'after': 7}
+level, band 25 30 {'after': 6, 'overlap': 1}
+omit a possible, after 3 3
+omit b possible, after 4 3
+omit c possible, after 2 2
+observed shift_total mean central95 at_least_observed
+possible 7 1459 1.4605 [0. 5.] 3
+after 7 1323 1.3243 [0. 4.] 1

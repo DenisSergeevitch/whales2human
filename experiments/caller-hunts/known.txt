@@ -1,0 +1,10 @@
+Is a call out of silence? The rule, then the answer in two worlds that differ only in what nobody can know 3 s after it, each also with time running backwards
+  a click after 2.90 s, by @DenisSergeevitch            no | now no no no no | version of 28 December, 02:53 UTC: no no yes yes
+  the same click, and it is the first of a row          no | now no no no no | version of 28 December, 02:53 UTC: no no yes yes
+  five regular intervals before, a sixth after 3.2 s   yes | now yes yes yes yes | version of 28 December, 02:53 UTC: yes yes yes yes
+  six up to a click that is the first of a row          no | now no no no no | version of 28 December, 02:53 UTC: no no yes yes
+480 places, out of silence at 278, in the mirror image at 264. 1440 times the future was exchanged, and 1440 times the past for the mirror image. The answer changed:
+  now: 0 and 0 times
+  version of 28 December, 02:53 UTC: 16 and 11 times
+  version of 28 December, 00:12 UTC: 24 and 14 times
+PASSED

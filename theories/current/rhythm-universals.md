@@ -70,6 +70,17 @@ The last column weights lengths by their number of calls. The first version of t
 
 **A known exception.** [Amorim and colleagues 2020](https://doi.org/10.1016/j.dsr.2020.103254) describe a clan off southern Brazil whose long calls of 10 to 13 clicks have *descending* gaps. We read the abstract only and have no gaps from there. We found it after the first version of this page.
 
+[Caribbean follow-up](../../experiments/caribbean-terminal-transport/README.md) · Accounting for the first three gaps reduced terminal-rate error in Martinique and Saint Lucia but left residuals of +44 and +51 percentage points. The flagged opening occurred on one date per island, below the planned support floor.
+
+A [post hoc EC2 refit](../../experiments/caribbean-terminal-transport/README.md#post-hoc-ec2-comparison)
+predicted 59.9% and 60.3% longest last gaps for Martinique and Saint
+Lucia, against 53.2% and 59.8% observed. Clan composition is the leading
+rival to an island effect. The historical EC2 fit spans three unit labels
+and six dates. Assign survey clan labels independently of coda rhythm
+before comparing clans across islands.
+
+[Watkins follow-up](../../experiments/idcall-prefix-suffix/README.md) · Only one of fourteen dated repertoires had enough stretched and other endings for an early-span comparison. There was no test across recording dates.
+
 ## Do hunting clicks end late as well?
 
 Clicks are driven by air inside the head. If a series slows because air runs short, hunting clicks should slow before a pause too, though no answer is expected. A second plan was frozen for the click times of 148 tagged whales off the Azores, Norway, New Zealand, Delaware and Dominica, in the Gulf of Mexico and the Mediterranean ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)). 31,612 series of 20 clicks or more end in a pause of 3 s or more.
@@ -102,8 +113,11 @@ The beat is even until two gaps before the end. That does not look like air runn
 
 ## What to test next
 
+The [five-click follow-up](../../experiments/session-rhythm-trough/README.md) found two fixed bands separated by a trough in historical Watkins but not in EC1. This contrasts marked repertoires within dates. Clan membership in Watkins is unknown, and controlling for total span changed the comparison.
+
 1. Frozen for a sea that is not used here: in every clan or group with 5 dates or more, the last gap of calls of 5 to 8 clicks is the longest at least 1.5 times as often as chance. Lengths are combined by their number of calls, days equal inside a length, as in the last column above. EC1 would fail this test.
    The report from Brazil already speaks against "every". Long calls there are outside 5 to 8 clicks, so the prediction stays as it is.
+   Tested on 26 December 2026 at Blake Escarpment, off the south-eastern United States: 2.5 times as often as chance in 146 calls on 45 days, all whales of the place taken as one group ([T-3213](blake-calls.md)).
 2. Frozen for tags that are not in S429C: the last usual gap before a pause of 3 s is 3 to 11% longer than the five before it, and the fourth from the end is within 1%.
 
 ## Limits
@@ -124,6 +138,10 @@ Exact maximum ties occurred in 180/6,869 five-click, 63/3,075 six-click, 68/2,30
 The exact complete-row rates differ from the earlier rounded 66%, 69%, 64% and 69% display because the latter was produced from 700-call subsamples after the one-missed-click screen. This audit instead uses every eligible complete-date row and does not apply that screen; it is a broader source-table sensitivity, not a byte-for-byte reproduction of the subsampled profile. The result weakens unequal calendar-year representation as a sole explanation of the full-table endpoint excess. It does not rule out repeated events within years, annotation-boundary selection or shared histories among clans, and it is not a new collection or population transfer. No discovery changed.
 
 **Clarification, 2026-12-23:** the 18/20 deletion count is a mathematical edge case of the sign rule, not a biological breakpoint. It leaves only 1978 (one eligible eight-click coda, annual contrast −14.29 points) and 2014 (41 codas, +14.07 points), whose equal-year mean is 0.11 points below chance. The most adverse pair among two retained years is above chance for 5 clicks (+2.47 points; 1995 has 144 codas and 2010 has 5), 6 clicks (+32.28; 2003 has 445 and 2014 has 121), and 7 clicks (+5.55; 2014 has 119 and 2017 has 3). Thus only the eight-click contrast can reach chance with any two years retained. Sparse negative years include 2017 for seven clicks (3 codas) and 2010 for five clicks (5 codas); each produces an unstable annual fraction but neither alone overturns the two-year bound. By comparison, 2000 contributes 3,176 five-click codas; equal-year weighting deliberately gives it the same annual weight as every other represented year. An independent source-row calculation enumerated every retained pair and confirmed these minima.
+
+## A fixed within-coda direction rule does not transport
+
+[T-1762 mirror-scale follow-up](../../experiments/coda-mirror-scale/README.md) · [#5758](https://github.com/DenisSergeevitch/whales2human/pull/5758). A direction classifier fitted only on early S01 gave 98.01% on later S01 but 53.59% (95% date-bootstrap 47.18–59.77) on 4,190 historical Pacific five-click codas on 48 dates, in a screened S20 subset sharing recordings with S02. None of four frozen representations met its absolute transport rule. Inner-order improvement against a below-chance comparator does not rescue the result. The test reuses prior archives, and repertoire, labelling and recording protocol differ; it is a methodological counterexample, not a biological interpretation. New encounter groups with matched recording and annotation are needed. No discovery changed.
 
 ## Credit
 

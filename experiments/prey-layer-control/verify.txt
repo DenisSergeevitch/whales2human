@@ -1,0 +1,3 @@
+exact by-dive bin counts 2430
+plant offsets and controls agree
+pairs of held predictions matched by direct grouping 49152

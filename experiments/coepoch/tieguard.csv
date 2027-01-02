@@ -1,0 +1,4 @@
+panel,kind,offers,eligible,train,held,old_hits,old_flags,old_recovered,new_hits,new_flags,new_recovered
+development,positive,2,2,98,102,0,0,0,102,2,2
+development,shared,5,5,623,491,0,0,0,491,5,5
+spent,positive,3,2,121,134,0,0,0,134,2,2

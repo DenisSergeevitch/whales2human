@@ -1,0 +1,12 @@
+Hatteras 2017-2018, the test
+    ships of all four: as in turn_check.py 49%; one turn for a recording 40%; counted once, mean square 18%; counted once, middle 15%
+    ships of HAT2018-381: as in turn_check.py 17%; one turn for a recording 16%; counted once, mean square 13%; counted once, middle 9%
+Hatteras 2018-2019
+    ships of all four: as in turn_check.py 25%; one turn for a recording 20%; counted once, mean square 11%; counted once, middle 12%
+    ships of HAT2018-501: as in turn_check.py 64%; one turn for a recording 52%; counted once, mean square 20%; counted once, middle 23%
+Hatteras 2019-2020
+    ships of all four: as in turn_check.py 100%; one turn for a recording 100%; counted once, mean square 48%; counted once, middle 36%
+Virginia canyons 2018-2019
+    ships of both: as in turn_check.py 14%; one turn for a recording 13%; counted once, mean square 1%; counted once, middle 1%
+Virginia canyons 2019-2020
+    ships of both: as in turn_check.py 8%; one turn for a recording 8%; counted once, mean square 5%; counted once, middle 4%

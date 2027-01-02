@@ -1,0 +1,81 @@
+role	date	view	ref	S19A_line	status	ref_line:matched_clicks	kind	foreign_click_double_listed	rejudged
+dev	2015-03-31	sw090a	sw090b	2029	overlapping	2314:4;2315:1	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2033	overlapping	2318:4;2319:1	one-click	1	extended
+dev	2015-03-31	sw090a	sw090b	2035	overlapping	2320:3;2321:2	strict	0	not rejudged
+dev	2015-03-31	sw090a	sw090b	2042	overlapping	2326:1;2327:4	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2051	overlapping	2335:2;2336:3	strict	1	not rejudged
+dev	2015-03-31	sw090a	sw090b	2061	overlapping	2345:1;2346:4	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2063	overlapping	2347:1;2348:4	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2072	overlapping	2357:3;2358:1	one-click	1	missing
+dev	2015-03-31	sw090a	sw090b	2073	overlapping	2357:1;2358:4	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2075	overlapping	2359:1;2360:4	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2077	overlapping	2361:2;2362:3	strict	0	not rejudged
+dev	2015-03-31	sw090a	sw090b	2092	overlapping	2377:4;2378:1	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2094	overlapping	2379:4;2380:1	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2100	overlapping	2385:3;2386:2	strict	0	not rejudged
+dev	2015-03-31	sw090a	sw090b	2126	overlapping	2411:4;2412:1	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2166	overlapping	2453:14;2454:1	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2168	overlapping	2455:14;2456:1	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2171	overlapping	2458:3;2459:2	strict	1	not rejudged
+dev	2015-03-31	sw090a	sw090b	2173	overlapping	2460:3;2461:1	one-click	1	missing
+dev	2015-03-31	sw090a	sw090b	2187	overlapping	2473:2;2474:3	strict	1	not rejudged
+dev	2015-03-31	sw090a	sw090b	2188	overlapping	2475:1;2476:2	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2203	overlapping	2490:4;2491:1	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2213	overlapping	2500:4;2501:1	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2214	overlapping	2500:1;2501:4	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2225	overlapping	2512:4;2513:1	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2239	overlapping	2526:4;2527:1	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2240	overlapping	2526:1;2527:4	one-click	1	same
+dev	2015-03-31	sw090a	sw090b	2267	overlapping	2561:1;2562:4	one-click	0	missing
+dev	2015-03-31	sw090a	sw090b	2274	overlapping	2569:4;2570:1	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2315	overlapping	2029:1;2030:4	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2319	overlapping	2033:1;2034:4	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2321	overlapping	2035:2;2036:3	strict	1	not rejudged
+dev	2015-03-31	sw090b	sw090a	2326	overlapping	2041:4;2042:1	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2335	overlapping	2050:3;2051:2	strict	0	not rejudged
+dev	2015-03-31	sw090b	sw090a	2345	overlapping	2060:4;2061:1	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2347	overlapping	2062:4;2063:1	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2357	overlapping	2072:3;2073:2	strict	0	not rejudged
+dev	2015-03-31	sw090b	sw090a	2359	overlapping	2074:4;2075:1	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2361	overlapping	2076:3;2077:2	strict	0	not rejudged
+dev	2015-03-31	sw090b	sw090a	2378	overlapping	2092:1;2093:5	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2383	overlapping	2098:4;2099:1	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2412	overlapping	2126:1;2127:4	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2454	overlapping	2166:1;2167:7	one-click	0	same
+dev	2015-03-31	sw090b	sw090a	2455	overlapping	2168:14;2169:1	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2459	overlapping	2171:2;2172:19	strict	0	not rejudged
+dev	2015-03-31	sw090b	sw090a	2460	overlapping	2173:3;2174:1	one-click	1	missing
+dev	2015-03-31	sw090b	sw090a	2461	overlapping	2173:1;2174:17	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2473	overlapping	2186:2;2187:2	strict	1	not rejudged
+dev	2015-03-31	sw090b	sw090a	2476	overlapping	2188:2;2189:3	strict	1	not rejudged
+dev	2015-03-31	sw090b	sw090a	2491	overlapping	2203:1;2204:4	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2500	near	2213:4;2214:1	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2501	near	2213:1;2214:4	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2512	overlapping	2225:4;2226:1	one-click	1	same
+dev	2015-03-31	sw090b	sw090a	2526	overlapping	2239:4;2240:1	one-click	0	same
+dev	2015-03-31	sw090b	sw090a	2561	overlapping	2266:3;2267:2	strict	1	not rejudged
+dev	2015-03-31	sw090b	sw090a	2562	overlapping	2266:1;2267:3	one-click	1	extended
+dev	2015-03-31	sw090b	sw090a	2569	overlapping	2274:4;2275:1	one-click	0	missing
+dev	2015-03-31	sw090b	sw090a	2571	overlapping	2276:4;2277:2	strict	0	not rejudged
+held	2014-04-29	sw119a	sw119b	3542	overlapping	3636:4;3637:1	one-click	0	missing
+held	2014-04-29	sw119a	sw119b	3543	overlapping	3636:1;3637:4	one-click	0	missing
+held	2014-04-29	sw119b	sw119a	3613	overlapping	3517:1;3518:4	one-click	0	missing
+held	2014-04-29	sw119b	sw119a	3636	overlapping	3542:4;3543:1	one-click	0	missing
+held	2014-04-29	sw119b	sw119a	3637	overlapping	3542:1;3543:4	one-click	0	missing
+held	2015-03-19	sw078a	sw078c	1354	overlapping	1480:1;1481:4	one-click	0	missing
+held	2015-03-19	sw078a	sw078c	1368	overlapping	1483:4;1484:1	one-click	0	missing
+held	2015-03-19	sw078a	sw078c	1394	overlapping	1487:1;1488:6	one-click	1	missing
+held	2015-03-19	sw078a	sw078c	1396	overlapping	1489:3;1490:2	strict	0	not rejudged
+held	2015-03-19	sw078c	sw078a	1473	isolated	1331:2;1332:7	strict	0	not rejudged
+held	2015-03-19	sw078c	sw078a	1478	isolated	1350:3;1351:2	strict	1	not rejudged
+held	2015-03-19	sw078c	sw078a	1484	overlapping	1368:1;1369:4	one-click	1	same
+held	2015-03-19	sw078c	sw078a	1488	overlapping	1394:6;1395:1	one-click	1	extended
+held	2015-04-01	sw091a	sw091b	2619	overlapping	2710:3;2711:2	strict	0	not rejudged
+held	2015-04-01	sw091a	sw091b	2631	overlapping	2721:1;2722:4	one-click	1	same
+held	2015-04-01	sw091a	sw091b	2676	overlapping	2745:1;2746:4	one-click	0	same
+held	2015-04-01	sw091a	sw091b	2677	overlapping	2747:4;2748:1	one-click	0	missing
+held	2015-04-01	sw091a	sw091b	2681	overlapping	2751:4;2752:1	one-click	1	same
+held	2015-04-01	sw091a	sw091b	2682	overlapping	2751:1;2752:4	one-click	0	missing
+held	2015-04-01	sw091b	sw091a	2710	overlapping	2619:3;2620:1	one-click	1	missing
+held	2015-04-01	sw091b	sw091a	2722	overlapping	2630:1;2631:4	one-click	1	same
+held	2015-04-01	sw091b	sw091a	2751	overlapping	2681:3;2682:2	strict	0	not rejudged

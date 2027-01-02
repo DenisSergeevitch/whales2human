@@ -1,0 +1,118 @@
+The true moments
+
+No vote. p is not corrected
+341 moments never looked at before, 265 moments never looked at, and 140 s or more from every moment that was, 104 moments looked at before
+
+silent (falls silent)
+  all rows: 402 cases, 17 encounters: +0.0122 (95% -0.0775 to +0.1018) beside the usual +0.1669, p 0.523
+  never looked at before: 292 cases, 17 encounters: +0.0333 (95% -0.0466 to +0.1133) beside the usual +0.1756, p 0.135
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 184 cases, 18 encounters: +0.0154 (95% -0.0457 to +0.0766) beside the usual +0.1802, p 0.582
+    before the coda, all looks together: 605 cases, 18 encounters: -0.0236 (95% -0.0602 to +0.0129) beside the usual +0.1790, p 0.180
+    already under way before the coda, by rule: no
+    without 20191003, the encounter that carries most of it: +0.0120. Hangs on it, by rule: yes
+    after callers with pulses: 230 cases, 14 encounters: +0.0372 (95% -0.0675 to +0.1419) beside the usual +0.1802, p 0.141
+  never looked at, and 140 s or more from every moment that was: 225 cases, 15 encounters: +0.0307 (95% -0.0400 to +0.1013) beside the usual +0.1827, p 0.246
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 153 cases, 16 encounters: +0.0225 (95% -0.0510 to +0.0959) beside the usual +0.1802, p 0.480
+    before the coda, all looks together: 478 cases, 16 encounters: -0.0174 (95% -0.0590 to +0.0242) beside the usual +0.1826, p 0.370
+    already under way before the coda, by rule: no
+    without 20190416, the encounter that carries most of it: +0.0030. Hangs on it, by rule: yes
+    after callers with pulses: 163 cases, 12 encounters: +0.0351 (95% -0.0710 to +0.1412) beside the usual +0.1919, p 0.240
+  looked at before: 110 cases, 6 encounters: -0.0422 (95% -0.1329 to +0.0486) beside the usual +0.1422, p 0.249
+    as in all rows, same sign and at least half the size: no
+    before the coda, the closest look: 50 cases, 6 encounters: +0.0082 (95% -0.1154 to +0.1319) beside the usual +0.1318, p 0.867
+    before the coda, all looks together: 206 cases, 6 encounters: +0.0009 (95% -0.0680 to +0.0698) beside the usual +0.1350, p 0.978
+    already under way before the coda, by rule: no
+    without 20181129, the encounter that carries most of it: -0.0152. Hangs on it, by rule: yes
+    after callers with pulses: 110 cases, 6 encounters: -0.0422 (95% -0.1329 to +0.0486) beside the usual +0.1422, p 0.249
+
+pace (changes its pace)
+  all rows: 69 cases, 15 encounters: +0.0310 (95% +0.0018 to +0.0602) beside the usual -0.0092, p 0.016
+  never looked at before: 54 cases, 14 encounters: +0.0348 (95% +0.0048 to +0.0648) beside the usual -0.0106, p 0.013
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 56 cases, 14 encounters: -0.0142 (95% -0.0452 to +0.0168) beside the usual -0.0159, p 0.321
+    already under way before the coda, by rule: no
+    without 20190826, the encounter that carries most of it: +0.0303. Hangs on it, by rule: no
+    after callers with pulses: 37 cases, 12 encounters: +0.0349 (95% -0.0056 to +0.0755) beside the usual -0.0131, p 0.038
+  never looked at, and 140 s or more from every moment that was: 47 cases, 13 encounters: +0.0244 (95% -0.0083 to +0.0572) beside the usual -0.0122, p 0.103
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 48 cases, 12 encounters: -0.0122 (95% -0.0464 to +0.0219) beside the usual -0.0158, p 0.431
+    already under way before the coda, by rule: no
+    without 20200626, the encounter that carries most of it: +0.0193. Hangs on it, by rule: no
+    after callers with pulses: 30 cases, 11 encounters: +0.0187 (95% -0.0242 to +0.0617) beside the usual -0.0162, p 0.330
+  looked at before: 15 cases, 6 encounters: +0.0184 (95% -0.0715 to +0.1083) beside the usual -0.0052, p 0.541
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 13 cases, 5 encounters: +0.0135 (95% -0.0659 to +0.0929) beside the usual -0.0177, p 0.639
+    already under way before the coda, by rule: no
+    without 20181129, the encounter that carries most of it: -0.0115. Hangs on it, by rule: yes
+    after callers with pulses: 15 cases, 6 encounters: +0.0184 (95% -0.0715 to +0.1083) beside the usual -0.0052, p 0.541
+
+head (turns its head)
+  all rows: 364 cases, 17 encounters: -0.1527 (95% -0.4242 to +0.1187) beside the usual +2.4405, p 0.234
+  never looked at before: 261 cases, 16 encounters: -0.1351 (95% -0.4605 to +0.1902) beside the usual +2.5476, p 0.371
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 124 cases, 17 encounters: +0.0975 (95% -0.5679 to +0.7629) beside the usual +2.5340, p 0.660
+    before the coda, all looks together: 466 cases, 17 encounters: -0.0602 (95% -0.3603 to +0.2400) beside the usual +2.5102, p 0.660
+    already under way before the coda, by rule: no
+    without 20181218, the encounter that carries most of it: -0.1056. Hangs on it, by rule: no
+    after callers with pulses: 205 cases, 13 encounters: -0.1087 (95% -0.4763 to +0.2589) beside the usual +2.5468, p 0.516
+  never looked at, and 140 s or more from every moment that was: 200 cases, 15 encounters: -0.1301 (95% -0.5285 to +0.2683) beside the usual +2.5973, p 0.490
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 104 cases, 15 encounters: +0.1499 (95% -0.6764 to +0.9761) beside the usual +2.6044, p 0.531
+    before the coda, all looks together: 364 cases, 15 encounters: -0.0513 (95% -0.3997 to +0.2971) beside the usual +2.5994, p 0.748
+    already under way before the coda, by rule: no
+    without 20181129, the encounter that carries most of it: -0.0976. Hangs on it, by rule: no
+    after callers with pulses: 144 cases, 12 encounters: -0.0906 (95% -0.5681 to +0.3870) beside the usual +2.6156, p 0.679
+  looked at before: 103 cases, 6 encounters: -0.2014 (95% -0.7785 to +0.3758) beside the usual +2.1732, p 0.362
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 35 cases, 6 encounters: +0.0977 (95% -0.7910 to +0.9864) beside the usual +2.0380, p 0.777
+    before the coda, all looks together: 167 cases, 6 encounters: -0.0260 (95% -0.5599 to +0.5078) beside the usual +2.0725, p 0.904
+    already under way before the coda, by rule: no
+    without 20190826, the encounter that carries most of it: -0.1491. Hangs on it, by rule: no
+    after callers with pulses: 103 cases, 6 encounters: -0.2014 (95% -0.7785 to +0.3758) beside the usual +2.1732, p 0.362
+
+course (turns towards the caller)
+  all rows: 127 cases, 18 encounters: +0.0695 (95% -0.0328 to +0.1717) beside the usual +0.0097, p 0.148
+  never looked at before: 118 cases, 18 encounters: +0.0388 (95% -0.0773 to +0.1549) beside the usual +0.0147, p 0.455
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 107 cases, 15 encounters: +0.0487 (95% -0.0884 to +0.1858) beside the usual -0.0237, p 0.456
+    before the coda, all looks together: 125 cases, 16 encounters: +0.0534 (95% -0.0452 to +0.1519) beside the usual -0.0171, p 0.246
+    already under way before the coda, by rule: no
+    without 20191003, the encounter that carries most of it: +0.0051. Hangs on it, by rule: yes
+    after callers with pulses: 94 cases, 14 encounters: +0.0290 (95% -0.1167 to +0.1746) beside the usual +0.0095, p 0.627
+  never looked at, and 140 s or more from every moment that was: 84 cases, 15 encounters: +0.1138 (95% -0.0279 to +0.2555) beside the usual +0.0215, p 0.078
+    as in all rows, same sign and at least half the size: yes
+    before the coda, the closest look: 79 cases, 12 encounters: +0.0751 (95% -0.0921 to +0.2423) beside the usual -0.0151, p 0.331
+    before the coda, all looks together: 90 cases, 12 encounters: +0.0933 (95% -0.0267 to +0.2133) beside the usual -0.0145, p 0.089
+    already under way before the coda, by rule: no
+    without 20191003, the encounter that carries most of it: +0.0833. Hangs on it, by rule: no
+    after callers with pulses: 60 cases, 11 encounters: +0.1284 (95% -0.0557 to +0.3124) beside the usual +0.0161, p 0.097
+  looked at before: 34 cases, 5 encounters: -0.0028 (95% -0.2465 to +0.2410) beside the usual -0.0376, p 0.977
+    as in all rows, same sign and at least half the size: no
+    before the coda, the closest look: 25 cases, 5 encounters: -0.0108 (95% -0.3155 to +0.2940) beside the usual -0.0045, p 0.919
+    before the coda, all looks together: 38 cases, 5 encounters: +0.0899 (95% -0.1107 to +0.2906) beside the usual -0.0016, p 0.218
+    already under way before the coda, by rule: no
+    without 20181129, the encounter that carries most of it: +0.0774. Hangs on it, by rule: yes
+    after callers with pulses: 34 cases, 5 encounters: -0.0028 (95% -0.2465 to +0.2410) beside the usual -0.0376, p 0.977
+
+Cases in each encounter, never looked at before + looked at before
+  20180625 silent 8 + 0, pace 1 + 0, head 8 + 0, course 1 + 0
+  20180710 silent 2 + 0, pace 0 + 0, head 2 + 0, course 2 + 0
+  20180910 silent 52 + 0, pace 16 + 0, head 46 + 0, course 19 + 0
+  20181006 silent 0 + 0, pace 0 + 0, head 0 + 0, course 2 + 0
+  20181125 silent 1 + 2, pace 0 + 1, head 0 + 2, course 1 + 0
+  20181129 silent 34 + 55, pace 4 + 6, head 33 + 53, course 19 + 17
+  20181218 silent 12 + 3, pace 2 + 1, head 11 + 3, course 5 + 2
+  20190416 silent 75 + 0, pace 7 + 0, head 66 + 0, course 18 + 0
+  20190616 silent 2 + 0, pace 0 + 0, head 2 + 0, course 1 + 0
+  20190826 silent 9 + 23, pace 3 + 5, head 9 + 21, course 6 + 10
+  20191003 silent 28 + 20, pace 2 + 1, head 24 + 17, course 10 + 4
+  20191015 silent 1 + 0, pace 1 + 0, head 1 + 0, course 1 + 0
+  20191028 silent 35 + 0, pace 8 + 0, head 29 + 0, course 14 + 0
+  20200126 silent 2 + 0, pace 1 + 0, head 1 + 0, course 1 + 0
+  20200414 silent 5 + 7, pace 1 + 1, head 4 + 7, course 4 + 1
+  20200528 silent 0 + 0, pace 0 + 0, head 0 + 0, course 1 + 0
+  20200609 silent 13 + 0, pace 5 + 0, head 13 + 0, course 9 + 0
+  20200626 silent 4 + 0, pace 2 + 0, head 4 + 0, course 0 + 0
+  20200706 silent 9 + 0, pace 1 + 0, head 8 + 0, course 4 + 0

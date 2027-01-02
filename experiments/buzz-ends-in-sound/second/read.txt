@@ -1,0 +1,26 @@
+All ends: 14 ends on 11 days, 13 finished, 4 of these steady. Expected if they end like the calls 8.1, like the Dominica buzzes 3.1
+   odds 27.9 to 1 for the buzzes; by the plantings with the own voice 25.6 to 1 for the buzzes, with a changed voice 30.0 to 1 for the buzzes; with the yes and no of the eyes 13.0 to 1 for the buzzes, who can judge 13 ends and call 4 of them steady
+   ANSWER: UNEVEN. Single ends that would change it if they had been read the other way: A050, A083, A099, B056, B139, B214, B356, B360, N033
+
+Reported only
+Ends on days without an end of the first test: 5 ends on 5 days, 5 finished, 1 of these steady. Expected if they end like the calls 2.9, like the Dominica buzzes 1.2
+   odds 6.6 to 1 for the buzzes; by the plantings with the own voice 7.3 to 1 for the buzzes, with a changed voice 6.2 to 1 for the buzzes
+   would read: OPEN. Single ends that would change it if they had been read the other way: A076
+Ends on days with one: 9 ends on 6 days, 8 finished, 3 of these steady. Expected if they end like the calls 5.1, like the Dominica buzzes 1.9
+   odds 4.2 to 1 for the buzzes; by the plantings with the own voice 3.5 to 1 for the buzzes, with a changed voice 4.8 to 1 for the buzzes
+   would read: OPEN. Single ends that would change it if they had been read the other way: A118, B002, C033
+Places where at least half of the planted ends are read exactly as planted: 5 ends on 4 days, 4 finished, 1 of these steady. Expected if they end like the calls 2.7, like the Dominica buzzes 1.1
+   odds 7.2 to 1 for the buzzes; by the plantings with the own voice 6.7 to 1 for the buzzes, with a changed voice 7.6 to 1 for the buzzes
+   would read: OPEN. Single ends that would change it if they had been read the other way: B002
+
+python3 eyes.py new-labels.csv
+real ends: 14 sheets, 568 sounds
+   steady by both eyes together: 4 of 14
+   steady by first eyes: 4 of 14
+   steady by second eyes: 5 of 14
+planted ends: 28 sheets, 1190 sounds
+   planted clicks among the sounds 275, named by both 256; other sounds 915, named by both 26
+   steady by both eyes together: 11 of 28
+   steady by first eyes: 11 of 28
+   steady by second eyes: 13 of 28
+   steady in truth: 16

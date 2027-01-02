@@ -1,0 +1,4 @@
+Storm of 10 and 11 May 2024, 96 half hours. Shared change at the Barkley node 0.287 microtesla. Units of the others for one microtesla: CQSH.H1 40, CQSH.H2 64, CBCH.H1 44, CBCH.H2 37, KEMFH.H2 25, KEMFH.H3 24
+CQSH: 7136 steps from ten minutes to the next. Each compass alone changes by 1.67 and 0.83 degrees. What both share would be a turn of 0.19, moved to other hours it is as much in 47%. A true turn of 0.3 degrees would be seen in 95%
+CBCH: 7561 steps from ten minutes to the next. Each compass alone changes by 1.19 and 1.76 degrees. What both share would be a turn of 0.25, moved to other hours it is as much in 29%. A true turn of 0.4 degrees would be seen in 95%
+KEMFH: 7575 steps from ten minutes to the next. Each compass alone changes by 1.53 and 1.67 degrees. What both share would be a turn of 0.21, moved to other hours it is as much in 62%. A true turn of 0.6 degrees would be seen in 95%

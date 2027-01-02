@@ -1,0 +1,34 @@
+clip samples rows positions peaks remaining100 remaining500
+a15 10143647 17 111 1390 966 877
+a16 8552487 23 118 1147 508 409
+b19 13445304 13 82 2490 2098 1993
+b21 7292818 19 88 747 226 153
+A B mask reverse | peak_ms/count/far99.9 lag_ms (first half then second)
+a15 b19 100 0 | 1190/313/69.00 1192.0 | 1190/271/99.00 None | consistent 0
+  target 0 n 4 abstain 4 within 5/10ms 0 0
+  target 1 n 4 abstain 0 within 5/10ms 3 4 median/max_ms 1.762/5.067 worst_rows 6/6
+a15 b19 500 0 | 1190/277/61.00 1192.0 | 1190/247/92.00 None | consistent 0
+  target 0 n 4 abstain 4 within 5/10ms 0 0
+  target 1 n 4 abstain 0 within 5/10ms 3 4 median/max_ms 1.762/5.067 worst_rows 6/6
+a15 b19 100 1 | -8149/80/68.00 None | -110258/112/87.00 None | consistent 0
+a16 b21 100 0 | -18276/16/8.00 None | -18273/36/13.00 None | consistent 0
+  target 0 n 2 abstain 2 within 5/10ms 0 0
+  target 1 n 6 abstain 6 within 5/10ms 0 0
+a16 b21 500 0 | 42565/11/6.00 None | -61732/13/10.00 None | consistent 0
+  target 0 n 2 abstain 2 within 5/10ms 0 0
+  target 1 n 6 abstain 6 within 5/10ms 0 0
+a16 b21 100 1 | -54046/12/8.00 None | -62350/18/12.00 None | consistent 0
+a15 b21 100 0 | 19580/18/13.00 None | -53033/31/18.00 None | consistent 0
+  target 0 n 0 abstain 0 within 5/10ms 0 0
+  target 1 n 0 abstain 0 within 5/10ms 0 0
+a15 b21 500 0 | 12084/14/10.00 None | -54443/27/14.00 None | consistent 0
+  target 0 n 0 abstain 0 within 5/10ms 0 0
+  target 1 n 0 abstain 0 within 5/10ms 0 0
+a15 b21 100 1 | 12239/18/13.00 None | -42309/27/18.00 None | consistent 0
+a16 b19 100 0 | 134539/47/32.00 None | 78848/80/68.00 None | consistent 0
+  target 0 n 0 abstain 0 within 5/10ms 0 0
+  target 1 n 0 abstain 0 within 5/10ms 0 0
+a16 b19 500 0 | 134539/42/28.00 None | 82273/66/53.00 None | consistent 0
+  target 0 n 0 abstain 0 within 5/10ms 0 0
+  target 1 n 0 abstain 0 within 5/10ms 0 0
+a16 b19 100 1 | -11031/45/33.00 None | -72855/85/65.00 None | consistent 0

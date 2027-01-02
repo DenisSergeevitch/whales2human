@@ -1,0 +1,12 @@
+A faint train by the rule of the gate, asked in the direction of the beginner and 12 and 16 degrees to its left and right (95% over weeks):
+   all, 431 beginnings, 1394 directions: found 55.7% (51% to 59%), beside 14.8% (10% to 18%), not explained by it 48.0% (44% to 52%)
+   not after a noise, 337 beginnings, 1038 directions: found 59.1% (54% to 64%), beside 15.5% (10% to 20%), not explained by it 51.5% (46% to 58%)
+   at most 5 clicks from all sides, not after a noise, 59 beginnings, 234 directions: found 59.3% (35% to 79%), beside 5.1% (2% to 10%), not explained by it 57.1% (32% to 78%)
+   more than 5, not after a noise, 278 beginnings, 804 directions: found 59.0% (54% to 64%), beside 18.5% (14% to 22%), not explained by it 49.7% (44% to 57%)
+By distance, left and right: 12 degrees 15.4% of 695, 16 degrees 14.3% of 699, 20 degrees 13.2% of 712, 30 degrees 11.2% of 776
+By distance, above and below: 12 degrees 12.0% of 581, 16 degrees 9.4% of 458, 20 degrees 7.9% of 433
+nothing planted: asked 0 degrees beside 8%, asked 12 degrees beside 9%, asked 16 degrees beside 8%
+planted at 5.8 dB: asked 0 degrees beside 85%, asked 12 degrees beside 10%, asked 16 degrees beside 8%
+planted at 8.8 dB: asked 0 degrees beside 96%, asked 12 degrees beside 9%, asked 16 degrees beside 9%
+rhythm with the loud train of the beginner, own direction: mean +0.25 of 198, loud clicks moved -0.18
+rhythm with the loud train of the beginner, 12 to 20 degrees beside, all four sides: mean -0.18 of 223, loud clicks moved -0.15

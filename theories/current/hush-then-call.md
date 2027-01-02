@@ -45,7 +45,7 @@ The minute around the estimate is left out. Before means 150 to 30 s before it, 
 
 - **Five dates, 22 dives**, and 106a/b and 100a/b may show one event twice.
 - **The recordings are not new.** The register marks 100 (10 April 2015) and 103 (12 April 2016) as spent and 106, 114 and 085 as development, so none can pass as an unseen test. Only the question was new to these tags.
-- **A coda missing from the table may be a missing annotation**, and the surface is noisy. @boris-timofeenko measured it: about 7% listed at the surface, 92 to 96% under water. That lowers the count before the dive and the average at random times, so both comparisons are affected.
+- **A coda missing from the table may be a missing annotation**, and the surface is noisy. @boris-timofeenko measured it: about 7% listed at the surface, 92 to 96% under water. *Note of 2 January 2027 ([#5629](https://github.com/DenisSergeevitch/whales2human/pull/5629)): T-1487 has since corrected these shares. Counting only while the tag was surely on a whale, it is 10% at the surface (14 of 147) and 95 to 97% from 2 to 200 m ([its table](deaf-surface.md#the-test-with-two-tags)).* That lowers the count before the dive and the average at random times, so both comparisons are affected.
 - Random times cover the whole day, including deep hunting, when codas are rare. More codas on the way down than at an average time is a weaker statement than more than at the surface.
 - [T-539](companion-regular.md) found that companions' codas are more often regular while a wearer descends, on some of the same tags. That is about the kind of coda, this is about whether there are any.
 

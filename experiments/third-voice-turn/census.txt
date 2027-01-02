@@ -1,0 +1,30 @@
+S19A sha256 17b37605e56a
+prh files: hashes OK for 8 tags
+  sw14_119a: 1 faults of the depth bridged; ends at 33440 s, where the tag came off
+  sw14_119b: 3 faults of the depth bridged; wrong sign turned, accelerometer blamed; ends at 31580 s, where the tag came off
+  sw15_078a: 2 faults of the depth bridged; ends at 35570 s, where the tag came off
+  sw15_078c: ends at 36143 s, where the tag came off; NOT repaired: the record skips 9 to 17 s at 16,346 s, length unknown
+  sw15_090a: ends at 36851 s, where the tag came off
+  sw15_090b: 1 faults of the depth bridged; ends at 32480 s, where the tag came off
+  sw15_091a: ends at 31520 s, where the tag came off; NOT repaired: the record skips 11.23 s at 6,432 s
+  sw15_091b: 1 faults of the depth bridged; ends at 29540 s, where the tag came off
+offset sw14_119a->sw14_119b (2014-04-29): estimated -1870.161 s from 73 shared codas, published -1870.161
+offset sw15_078a->sw15_078c (2015-03-19): estimated -2466.838 s from 9 shared codas, published -2466.838
+offset sw15_090a->sw15_090b (2015-03-31): estimated -1449.715 s from 176 shared codas, published -1449.715
+offset sw15_091a->sw15_091b (2015-04-01): estimated -2000.202 s from 60 shared codas, published -2000.202
+
+Eligibility (planned rule):
+  class partner: 162
+  class single: 430
+  class third: 214
+  eligible partner (before heading check): 105
+  eligible third (before heading check): 153
+  heard codas on listener tag: 806
+  x a wearer shallower than depth gate: 42
+  x heard on listener tag only (caller unknown): 430
+  x listener's own coda starts within the cue: 48
+  x outside tag or annotated span: 28
+
+Census with heard-on-listener-only codas counted as third (sensitivity):
+  eligible partner (before heading check): 105
+  eligible third (before heading check): 260

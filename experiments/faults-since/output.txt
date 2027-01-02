@@ -1,0 +1,135 @@
+Sources, checked before any row was changed
+  photographs SHA-256 10b03068bc973250912de0b312e4845053d4be6cf3f2c62ac65d247fe7d1a30f
+  codas       SHA-256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+  clicks      SHA-256 266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2
+  dives       SHA-256 0b0cc639d2a9dccf965b1536e9c64f4a338645a966128b54476b2ae7e0f00e6a
+  deployments SHA-256 a0b497060102af95b64392ffe0b38e2e4267d6804df58b6800853fcb45f6a4ee
+
+Without a mend, the whole output against the published file, every line in its place
+  T-2892 leave.py: the same 39 lines as score.txt
+  T-2892 second.py: the same 15 lines as second.txt
+  T-2966 along.py: the same 30 lines as score.txt
+  T-2966 second.py: the same 50 lines as second.txt
+  T-2862 start_clicking.py: the same 20 lines as score.txt
+  T-2862 second.py: the same 49 lines as second.txt
+  T-2890 slaps.py: the same 39 lines as score.txt
+  T-2890 second.py: the same 22 lines as second.txt
+All eight agree.
+
+Derived tables, all from the sources above
+  late           codas: 59 rows left out, 0 with another time, SHA-256 5508bd3aca166da59c9132594fb103b97a412b512adb4d5cdf5f86b47e284142
+  two            codas: 102 rows left out, 0 with another time, SHA-256 61b1fced09f4d6e48ea7520331119e71dd935707d2102788927c01d7e57719b5
+  skip           codas: 0 rows left out, 137 with another time, SHA-256 fe7f0516b4ddb558e25247ecda9d51309e8b8de7cf4aaaa142ba0f8336a5df0f
+  skip           dives: 0 rows left out, 17 with another time, SHA-256 9314954396f3b3cf59d2a97e138693221598caf4916ccaa6360455c5930805cf
+  skip           deployments: 0 rows left out, 2 with another time, SHA-256 edc86ec2d31cf9884b99b0d62908a0b9824b3aa2894c711abece981ed4452cc5
+  late+two+skip  codas: 161 rows left out, 131 with another time, SHA-256 143f65dc3e587c51e541ff565fa399dcad21efe5984ac4811940d912f1536de7
+  late+two+skip  dives: 0 rows left out, 17 with another time, SHA-256 9314954396f3b3cf59d2a97e138693221598caf4916ccaa6360455c5930805cf
+  late+two+skip  deployments: 0 rows left out, 2 with another time, SHA-256 edc86ec2d31cf9884b99b0d62908a0b9824b3aa2894c711abece981ed4452cc5
+  clicks         dives: 7 rows left out, 10 with another time, SHA-256 a4f5e398705e28f18c66c7f7333d1f657e1a663f9c17d2957ed267a3237c701d
+  clicks         deployments: 0 rows left out, 2 with another time, SHA-256 27aa00d073f163cb1bdab523c69689fc3e66aa2e60b2d1a744fd0674778fc8d0
+  dives          dives: 2 rows left out, 0 with another time, SHA-256 dea1e6c8eb053b81c46c4cae9c97b79f4561195c8e358bb2c0d40937d7e65ba4
+  clicks+dives   dives: 9 rows left out, 10 with another time, SHA-256 ba95ff14296d530cbe295bf9bec8bf1c73aad3f033cbeffc144c367d9b9b3753
+  clicks+dives   deployments: 0 rows left out, 2 with another time, SHA-256 27aa00d073f163cb1bdab523c69689fc3e66aa2e60b2d1a744fd0674778fc8d0
+  clusters       photographs: 64 photographs in another cluster, 0 at night left out, SHA-256 5a7930fa9ba255812c38d93ef2d0c22e8d665f44d1a55ca2996523ffe007a0b6
+  night          photographs: 0 photographs in another cluster, 10 at night left out, SHA-256 a799121bcd4bdd1e73258373f1fe0c1772db4c73613c222a0cc8b15f3562370c
+  clusters+night photographs: 64 photographs in another cluster, 10 at night left out, SHA-256 96068c7e8d2aed7815f307626970083798afbf8d1cd326bc56645dc51cc02f1d
+
+T-2892 leave.py
+  none           NOT SHOWN, 0 lines differ
+      planned 52 departures, with a call 5.0, expected 5.2, p 0.526 (more: 0.615)
+      mirror: a call in the 5 min AFTER 52 departures, with a call 0.5, expected 3.5, p 0.023 (more: 0.989)
+  late           NOT SHOWN, 1 lines differ
+      planned 52 departures, with a call 5.0, expected 5.2, p 0.526 (more: 0.615)
+      mirror: a call in the 5 min AFTER 52 departures, with a call 0.5, expected 3.5, p 0.023 (more: 0.989)
+  two            NOT SHOWN, 21 lines differ
+      planned 52 departures, with a call 5.0, expected 5.2, p 0.531 (more: 0.610)
+      mirror: a call in the 5 min AFTER 52 departures, with a call 0.5, expected 3.5, p 0.023 (more: 0.989)
+  skip           NOT SHOWN, 13 lines differ
+      planned 52 departures, with a call 5.0, expected 5.2, p 0.527 (more: 0.614)
+      mirror: a call in the 5 min AFTER 52 departures, with a call 0.5, expected 3.5, p 0.024 (more: 0.989)
+  late+two+skip  NOT SHOWN, 23 lines differ
+      planned 52 departures, with a call 5.0, expected 5.2, p 0.532 (more: 0.610)
+      mirror: a call in the 5 min AFTER 52 departures, with a call 0.5, expected 3.5, p 0.024 (more: 0.989)
+
+T-2892 second.py
+  none           NOT SHOWN + shared state not excluded, 0 lines differ
+      PLANNED: call of a tagged wearer, 5 minutes 5.5 with a call before, 5.66 expected, p = 0.5135
+  late           NOT SHOWN + shared state not excluded, 0 lines differ
+      PLANNED: call of a tagged wearer, 5 minutes 5.5 with a call before, 5.66 expected, p = 0.5135
+  two            NOT SHOWN + shared state not excluded, 7 lines differ
+      PLANNED: call of a tagged wearer, 5 minutes 5.5 with a call before, 5.64 expected, p = 0.5177
+  skip           NOT SHOWN + shared state not excluded, 10 lines differ
+      PLANNED: call of a tagged wearer, 5 minutes 5.5 with a call before, 5.65 expected, p = 0.5145
+  late+two+skip  NOT SHOWN + shared state not excluded, 10 lines differ
+      PLANNED: call of a tagged wearer, 5 minutes 5.5 with a call before, 5.63 expected, p = 0.5188
+
+T-2966 along.py
+  none           NOT SHOWN, 0 lines differ
+      planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836)
+      together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996)
+  late           NOT SHOWN, 0 lines differ
+      planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836)
+      together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996)
+  two            NOT SHOWN, 1 lines differ
+      planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836)
+      together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996)
+  skip           NOT SHOWN, 0 lines differ
+      planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836)
+      together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996)
+  late+two+skip  NOT SHOWN, 1 lines differ
+      planned 67 departures, 17 joint, 18 with a call: both 7, expected 6.2, p 0.411 (fewer: 0.836)
+      together within 1 min 67 departures, 12 joint, 18 with a call: both 7, expected 4.4, p 0.037 (fewer: 0.996)
+
+T-2966 second.py
+  none           NOT SHOWN, 0 lines differ
+      joint after a call, days kept apart 67 cases 17 joint 18 with a call 7 against 6.2 p 0.411 odds 0.27 to 9.4
+  late           NOT SHOWN, 0 lines differ
+      joint after a call, days kept apart 67 cases 17 joint 18 with a call 7 against 6.2 p 0.411 odds 0.27 to 9.4
+  two            NOT SHOWN, 1 lines differ
+      joint after a call, days kept apart 67 cases 17 joint 18 with a call 7 against 6.2 p 0.411 odds 0.27 to 9.4
+  skip           NOT SHOWN, 0 lines differ
+      joint after a call, days kept apart 67 cases 17 joint 18 with a call 7 against 6.2 p 0.411 odds 0.27 to 9.4
+  late+two+skip  NOT SHOWN, 1 lines differ
+      joint after a call, days kept apart 67 cases 17 joint 18 with a call 7 against 6.2 p 0.411 odds 0.27 to 9.4
+
+T-2862 start_clicking.py
+  none           OPEN, 0 lines differ
+      PLANNED 55 and 51 +10% (-6 to +29) p 0.269 | -9% (-24 to +8) p 0.297
+  clicks         OPEN, 16 lines differ
+      PLANNED 50 and 47 +11% (-7 to +33) p 0.282 | -11% (-27 to +8) p 0.256
+  dives          OPEN, 16 lines differ
+      PLANNED 55 and 49 +12% (-4 to +32) p 0.199 | -9% (-24 to +9) p 0.360
+  clicks+dives   OPEN, 16 lines differ
+      PLANNED 50 and 45 +13% (-5 to +36) p 0.201 | -10% (-27 to +10) p 0.312
+
+T-2862 second.py
+  none           OPEN, 0 lines differ
+      as planned 55/51 whales 15 as it is: +11% (p 0.277, -9% to +34%) | without shared: -5% (p 0.609, -23% to +16%)
+  clicks         OPEN, 28 lines differ
+      as planned 50/47 whales 14 as it is: +9% (p 0.367, -10% to +33%) | without shared: -8% (p 0.450, -26% to +13%)
+  dives          OPEN, 20 lines differ
+      as planned 55/49 whales 15 as it is: +12% (p 0.232, -7% to +36%) | without shared: -5% (p 0.654, -23% to +16%)
+  clicks+dives   OPEN, 29 lines differ
+      as planned 50/45 whales 14 as it is: +11% (p 0.318, -10% to +35%) | without shared: -7% (p 0.488, -25% to +14%)
+
+T-2890 slaps.py
+  none           NOT SHOWN, 0 lines differ
+      planned: 15 min, quiet acts 53 slaps 131 quiet left 23, expected 28.6, ratio 0.81, p 0.426
+  clusters       NOT SHOWN, 0 lines differ
+      planned: 15 min, quiet acts 53 slaps 131 quiet left 23, expected 28.6, ratio 0.81, p 0.426
+  night          NOT SHOWN, 0 lines differ
+      planned: 15 min, quiet acts 53 slaps 131 quiet left 23, expected 28.6, ratio 0.81, p 0.426
+  clusters+night NOT SHOWN, 0 lines differ
+      planned: 15 min, quiet acts 53 slaps 131 quiet left 23, expected 28.6, ratio 0.81, p 0.426
+
+T-2890 second.py
+  none           NOT SHOWN, 0 lines differ
+      others leave after slaps observed 22 expected 26.25 ratio 0.84 p 0.4878 (twice the tail 0.5235)
+  clusters       NOT SHOWN, 0 lines differ
+      others leave after slaps observed 22 expected 26.25 ratio 0.84 p 0.4878 (twice the tail 0.5235)
+  night          NOT SHOWN, 0 lines differ
+      others leave after slaps observed 22 expected 26.25 ratio 0.84 p 0.4878 (twice the tail 0.5235)
+  clusters+night NOT SHOWN, 0 lines differ
+      others leave after slaps observed 22 expected 26.25 ratio 0.84 p 0.4878 (twice the tail 0.5235)
+
+verdicts that change: 0

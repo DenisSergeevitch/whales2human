@@ -1,0 +1,51 @@
+methods both first second median last mirror skip1 skip2
+empty groups ['2024-01-05', '2024-01-08']
+anchors and accepted pairs 3871 452
+Primary n 452 groups 8 hits 309 282 284 32 38 11 41 43
+  equal groups 0.639851 0.590705 0.594022 0.038776 0.056991 0.012768 0.055277 0.058610 gain +0.045828
+  day group, anchors, valid targets, counts by method
+2023-12-19 91 78 47 44 46 3 8 1 6 6
+2023-12-24 8 4 4 4 4 0 0 0 0 0
+2023-12-28 40 35 35 33 33 0 4 0 3 3
+2023-12-29 131 119 93 88 87 18 13 7 21 21
+2024-01-01 75 63 61 52 52 5 9 1 6 8
+2024-01-02 10 9 3 3 3 0 0 0 0 0
+2024-01-04 15 12 11 10 10 0 0 0 0 0
+2024-01-11 82 60 55 48 49 6 4 2 5 5
+target states [('early', 7), ('missing', 65), ('valid', 380)] distinct valid marks 373
+both against first wins losses ties 35 8 409
+both against second wins losses ties 34 9 409
+both against median wins losses ties 281 4 167
+both against last wins losses ties 274 3 175
+difference from best single second 43 on 7 groups
+gains in group omission order 0.050806 0.052375 0.045233 0.045832 0.035233 0.052375 0.042852 0.041922
+date resampling 0.019919 0.073293
+decision failed
+Other counts, no new decision
+All anchors, median outside cohort n 3871 groups 9 hits 479 452 454 202 208 181 211 213
+  equal groups 0.149958 0.142075 0.142458 0.045001 0.051915 0.042177 0.050699 0.050956 gain +0.007500
+Excluding sections with transmissions n 412 groups 7 hits 274 249 251 32 34 11 38 40
+  equal groups 0.606258 0.557234 0.561025 0.044316 0.050847 0.014593 0.052459 0.056269 gain +0.045233
+Around a marked transmission no support
+Distinct target events plus misses n 445 groups 8 hits 307 280 281 31 38 10 40 42
+  equal groups 0.642658 0.593185 0.595218 0.037729 0.057862 0.011446 0.055051 0.058385 gain +0.047440
+First per 10 s n 175 groups 8 hits 108 97 95 4 10 1 10 11
+  equal groups 0.602080 0.563666 0.557087 0.014743 0.046721 0.003571 0.034135 0.036967 gain +0.038414
+Two offers n 315 groups 8 hits 238 242 245 24 28 7 34 36
+  equal groups 0.746737 0.775643 0.782587 0.041409 0.059991 0.012773 0.066951 0.070764 gain -0.035851
+agree n 299 groups 8 hits 237 235 237 23 28 6 32 34
+  equal groups 0.779730 0.775759 0.780861 0.040816 0.062702 0.010887 0.067249 0.071144 gain -0.001131
+conflict n 16 groups 4 hits 1 7 8 1 0 1 2 2
+  equal groups 0.050000 0.350000 0.400000 0.050000 0.000000 0.050000 0.062500 0.062500 gain -0.350000
+first n 49 groups 8 hits 36 36 4 4 5 2 3 4
+  equal groups 0.634945 0.634945 0.047371 0.047371 0.058482 0.015625 0.023438 0.047371 gain +0.000000
+second n 48 groups 8 hits 35 4 35 4 5 2 4 3
+  equal groups 0.622817 0.042857 0.622817 0.042857 0.065079 0.016667 0.042857 0.025000 gain +0.000000
+neither n 40 groups 8 hits 0 0 0 0 0 0 0 0
+  equal groups 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 gain +0.000000
+rival support / groups / offers 61 5 28
+first, alternate, local median hits 34 4 5
+rival comparison, equal groups 0.520575 0.040690 0.034483
+first later witness mark 147 of 313
+second later witness mark 163 of 312
+later mark in combined estimate 209 of 337

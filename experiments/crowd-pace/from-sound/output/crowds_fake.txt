@@ -1,0 +1,33 @@
+== put in (change for each doubling, slow whales lost more, tracks of no whale): 0 0 0
+crowds_score.py
+  bias for each doubling, whales as the finder counts them   +0.01% (-0.33 to +0.35)
+  bias for each doubling, whales as the finder counts them   +0.01% (-0.33 to +0.35)
+  bias for each doubling, whales as the finder counts them   +0.02% (-0.30 to +0.34)
+  bias for each doubling, whales as the finder counts them   +0.02% (-0.30 to +0.34)
+crowds_score2.py
+  bias for each doubling, whales as the finder counts them   +0.08% (-0.37 to +0.52)
+  bias for each doubling, whales as the finder counts them   +0.08% (-0.37 to +0.52)
+  bias for each doubling, whales as the finder counts them   -0.04% (-0.35 to +0.28)
+  bias for each doubling, whales as the finder counts them   -0.04% (-0.35 to +0.28)
+== put in (change for each doubling, slow whales lost more, tracks of no whale): -0.02 0 0
+crowds_score.py
+  bias for each doubling, whales as the finder counts them   -2.00% (-2.33 to -1.66)
+  bias for each doubling, whales as the finder counts them   -2.00% (-2.33 to -1.66)
+  bias for each doubling, whales as the finder counts them   -1.99% (-2.30 to -1.68)
+  bias for each doubling, whales as the finder counts them   -1.99% (-2.30 to -1.68)
+crowds_score2.py
+  bias for each doubling, whales as the finder counts them   -1.90% (-2.34 to -1.46)
+  bias for each doubling, whales as the finder counts them   -1.90% (-2.34 to -1.46)
+  bias for each doubling, whales as the finder counts them   -2.02% (-2.32 to -1.71)
+  bias for each doubling, whales as the finder counts them   -2.02% (-2.32 to -1.71)
+== put in (change for each doubling, slow whales lost more, tracks of no whale): -0.01 0.1 0.05
+crowds_score.py
+  bias for each doubling, whales as the finder counts them   -1.83% (-2.13 to -1.54)
+  bias for each doubling, whales as the finder counts them   -1.83% (-2.13 to -1.54)
+  bias for each doubling, whales as the finder counts them   -1.91% (-2.16 to -1.66)
+  bias for each doubling, whales as the finder counts them   -1.91% (-2.16 to -1.66)
+crowds_score2.py
+  bias for each doubling, whales as the finder counts them   -1.88% (-2.26 to -1.49)
+  bias for each doubling, whales as the finder counts them   -1.88% (-2.26 to -1.49)
+  bias for each doubling, whales as the finder counts them   -1.86% (-2.16 to -1.56)
+  bias for each doubling, whales as the finder counts them   -1.86% (-2.16 to -1.56)

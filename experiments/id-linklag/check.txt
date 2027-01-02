@@ -1,0 +1,11 @@
+day intact references forced kept other_forced other_kept
+day side single_forced single_kept targeted_trials forced kept kept_queries
+sw119 intact 86 76 76 0 0
+sw119 A 0 0 0 0 0 0
+sw119 B 0 0 0 0 0 0
+sw090 intact 216 195 195 0 0
+sw090 A 0 0 9 2 0 0
+sw090 B 0 0 9 2 0 0
+sw091 intact 64 59 59 0 0
+sw091 A 0 0 15 1 0 0
+sw091 B 0 0 15 1 0 0

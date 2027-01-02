@@ -1,0 +1,20 @@
+odd weeks: 431, a faint train before 240
+   more than 3 clicks before, round the mean direction: 23, a faint train before 16
+   no click before: 216, a faint train before 90
+   nothing found, no click before, not after a noise, 18 dB or louder: 36, a faint train before 0
+   nothing found, at most 3 clicks before, not after a noise, 13.8 dB or louder: 120, a faint train before 0
+   the rule without the sound, no click before round the first click, 18 dB or louder: 58, a faint train before 13
+   the same round the mean direction: 56, a faint train before 13
+   with a followed whale nearby: 107, a faint train before 48
+   without one: 324, a faint train before 192
+even weeks: 841, a faint train before 468
+   more than 3 clicks before, round the mean direction: 97, a faint train before 65
+   no click before: 411, a faint train before 177
+   nothing found, no click before, not after a noise, 18 dB or louder: 92, a faint train before 0
+   nothing found, at most 3 clicks before, not after a noise, 13.8 dB or louder: 257, a faint train before 0
+   the rule without the sound, no click before round the first click, 18 dB or louder: 152, a faint train before 40
+   the same round the mean direction: 140, a faint train before 34
+   with a followed whale nearby: 306, a faint train before 134
+   without one: 535, a faint train before 334
+nothing found, at most 3 clicks before, not after a noise, 18 dB or louder: 185. 60 to 120 s before: 104 with at most 3 clicks, 53 with 4 or more, 40 of them with 10 or more, 28 not recorded
+rhythm_goes_on: {'yes': 332, 'unclear': 176, 'no': 139, 'empty': 625}

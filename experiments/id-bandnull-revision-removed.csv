@@ -1,0 +1,21 @@
+panel,mask,day,files,status,other,original_pp,contributor
+first,days,ble20190406,3,agrees,1,0.30864198,AMAR384.20190406T224618Z.flac
+first,directions,ble20191028,8,wrong,0,0.0,
+first,directions,ble20191030,13,wrong,0,0.0,
+first,directions,ble20191031,14,wrong,0,0.0,
+first,directions,ble20191101,11,wrong,0,0.0,
+first,directions,ble20191102,20,wrong,0,0.0,
+first,both,ble20190406,3,agrees,1,0.30864198,AMAR384.20190406T224618Z.flac
+first,both,ble20191028,8,wrong,0,0.0,
+first,both,ble20191030,13,wrong,0,0.0,
+first,both,ble20191031,14,wrong,0,0.0,
+first,both,ble20191101,11,wrong,0,0.0,
+first,both,ble20191102,20,wrong,0,0.0,
+first,known_depth,ble20190406,3,agrees,1,0.30864198,AMAR384.20190406T224618Z.flac
+first,known_depth,ble20191003,35,unknown,0,0.04850088,AMAR384.20191003T100618Z.flac AMAR384.20191003T144618Z.flac AMAR384.20191003T154618Z.flac
+first,known_depth,ble20191004,9,unknown,0,0.0,
+first,known_depth,ble20191028,8,wrong,0,0.0,
+first,known_depth,ble20191030,13,wrong,0,0.0,
+first,known_depth,ble20191031,14,wrong,0,0.0,
+first,known_depth,ble20191101,11,wrong,0,0.0,
+first,known_depth,ble20191102,20,wrong,0,0.0,

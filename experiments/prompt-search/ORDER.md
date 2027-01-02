@@ -1,0 +1,11 @@
+# Which event came first inside the cue second?
+
+2 January 2027 · after the primary forecast in [#5756](https://github.com/DenisSergeevitch/whales2human/pull/5756) · diagnostic before counting these orders
+
+We saw 24 of 805 cue decisions without uninterrupted B clicks throughout the issue second. A was already outside regular clicking at issue on 804. The cue-only improvement against C on 241 stood out while the full rule failed. Check whether a B break was already under way at the exact annotated onset or immediately followed by B's own pursuit. There is no new success rule.
+
+Use original eligible rows with an A buzz. Take A's earliest BUZZ start in [s,s+1) and B's **first** end of the merged RC interval covering [s−5,s). Count B endings before, exactly at or after A onset but strictly before issue s+1. List counts by block, never treat ties as a response. Also report subsequent first ends from issue to strictly before issue plus 20 s, even if a different B interval starts before issue (count only the first end). For each period flag B's own BUZZ start within ±2 seconds inclusive of its end, following the transition question of [T-3652](../../theories/current/trio-click-clock.md#which-endings-lead-into-a-buzz). For the cue second additionally report ties and order among A's **last RC end at or before issue** and the onset, counting only A outside regular clicks at issue. Use recorded UTC only. No timing judgment under clock or travel uncertainty. Recalculate primary cue-only gains deleting each block and re-fitting to check dependence on 241. No new forecast or threshold.
+
+## After the order count
+
+802 of 805 A cues were tied to the last regular end at millisecond resolution. C knows the final gap but the stopped subset also admits A stops several seconds earlier. Compare only **a new A end in this second**. Filter to A outside RC just before t with last RC end in [s,t). Keep every original predictor, training procedure and baseline comparison, restrict both training and scoring. Count cue and other ends per direction. Also repeat after removing linked fragments as in the main plan. This post hoc diagnostic checks a tighter alternative without changing the decision. An annotation boundary need not be the audible last click.

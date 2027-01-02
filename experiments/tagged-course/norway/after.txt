@@ -1,0 +1,23 @@
+$ python3 after.py TABLE.npz
+mean of the three days +0.109, middle of chance +0.032. Made-up days without likeness reach it in 27%
+true score  spread of days  so low a mean or lower
+   +0.30       0.16        11.3%
+   +0.42       0.16         2.6%
+   +0.48       0.16         0.8%
+   a true score above +0.37 would give so low a mean in fewer than 5 of 100
+   +0.30       0.38        22.0%
+   +0.42       0.38        10.9%
+   +0.48       0.38         7.0%
+   a true score above +0.52 would give so low a mean in fewer than 5 of 100
+three days with the clock of the second whale wrong by -5 to +5 minutes, and without 12 September 2019
+   -5: +0.168 +0.139 UNCLEAR
+   -4: +0.184 +0.150 UNCLEAR
+   -3: +0.140 +0.085 UNCLEAR
+   -2: +0.121 +0.027 UNCLEAR
+   -1: +0.107 -0.004 UNCLEAR
+   +0: +0.109 +0.015 UNCLEAR
+   +1: +0.106 +0.046 UNCLEAR
+   +2: +0.100 +0.026 UNCLEAR
+   +3: +0.104 +0.013 UNCLEAR
+   +4: +0.108 +0.003 UNCLEAR
+   +5: +0.131 +0.037 UNCLEAR

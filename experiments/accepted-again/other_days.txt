@@ -1,0 +1,116 @@
+BLE2019-705 in the list: 53 days sperm, 5 days other, 19 days left open
+BLE2017-501 in the list: 0 days sperm, 0 days other, 35 days left open
+BLE2018-508 in the list: 0 days sperm, 0 days other, 27 days left open
+
+PART 1, AMAR705 without 20200315, 20200317, 20200407, 20200503, 20200520
+  S +0.280 (+0.139 to +0.423); 2468 pairs, 22 station-days
+  A, does the measurement come back from separate code: REPRODUCED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: measured again by separate code; not shown to beat strangers of the same hour, in a test that would miss a true finding about half the time
+  strangers of the same hour: p 0.1609, score of these 1292 pairs +0.245, strangers mean +0.201, 95% below +0.269
+  S minus strangers, whole days redrawn, all pairs: +0.095 (-0.033 to +0.415), p_day 0.0799 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.064 (-0.033 to +0.207), p_day 0.1024 (must be below 0.025)
+  1686 pairs with a stranger for one of the two
+  plain product, same side: +0.229 (+0.123 to +0.362), 21 station-days
+  plain product, opposite side: -0.587 (-0.840 to -0.025), 10 station-days
+  twins flagged: 0 (0.0%); S without them +0.280 (+0.139 to +0.423)
+  halves in time: +0.099, +0.349
+  without the two heaviest days (no vote in A) ['AMAR705.20200626', 'AMAR705.20200706']: +0.259 (+0.060 to +0.520)
+  without the heaviest: +0.264
+  leave one station-day out: +0.234 to +0.304
+  same hour, each pair drawing alone: p 0.0410, mean +0.201, 95% below +0.243
+  published scheme, any other day at any hour: p 0.0005, score of these 2468 pairs +0.280, strangers mean +0.000, 95% below +0.043
+  consecutive dates joined: 15 encounters (+0.117 to +0.453)
+  station-day, share of the weight, own score: AMAR705.20200113 1.6% +0.57; AMAR705.20200126 2.3% -0.29; AMAR705.20200324 0.1% -0.86; AMAR705.20200414 0.9% +0.30; AMAR705.20200415 1.7% +0.42; AMAR705.20200428 0.0% -1.00; AMAR705.20200518 0.1% +1.00; AMAR705.20200601 0.5% +0.44; AMAR705.20200607 1.7% +0.28; AMAR705.20200608 6.7% -0.06; AMAR705.20200609 12.0% +0.10; AMAR705.20200612 0.3% -0.09; AMAR705.20200615 4.5% -0.07; AMAR705.20200616 0.3% +0.02; AMAR705.20200620 0.1% +1.00; AMAR705.20200621 1.6% +0.35; AMAR705.20200625 0.5% +0.89; AMAR705.20200626 21.7% +0.27; AMAR705.20200703 3.6% +0.49; AMAR705.20200704 8.1% +0.80; AMAR705.20200706 31.3% +0.32; AMAR705.20201024 0.4% +1.00
+  median drift 0.462 degrees a minute, median elevation 13.2: a tilt would have to change by 1.98 degrees a minute
+  that is 9.8 degrees in a median train of 298 s
+
+PART 2, WEIGHTS LEARNED FROM THE PUBLISHED TRACKS
+  172 of 2275 whales left out, on 10 days: AMAR384 20181120, AMAR384 20190302, AMAR384 20190406, AMAR384 20190506, AMAR384 20190507, AMAR384 20190516, AMAR384 20190728, AMAR509 20190417, AMAR509 20190521, AMAR509 20190611
+  26 whales on days the list does not hold
+  93 of 2554 whales left out, on 6 days: AMAR705 20200315, AMAR705 20200317, AMAR705 20200407, AMAR705 20200503, AMAR705 20200520, AMAR706 20200808
+  36 whales on days the list does not hold
+course: weight 0.61, 520 whales learned from; published opponent 13.7%, harder opponent 13.7%, 100% of the gain left
+    with each stay's own average alone 13.7%; weight of the hour -0.55
+    as in again.py, weeks drawn: harder opponent 13.7% (9.1% to 17.6%)
+    by widen.py: +0.137 (+0.092 to +0.175); 49 units, like 6.6 equal ones; widened (+0.078 to +0.188), lower end over five seeds +0.077 to +0.079
+    99.9% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
+    VERDICT STANDS
+depth: weight 0.51, 479 whales learned from; published opponent 17.4%, harder opponent 9.1%, 53% of the gain left
+    with each stay's own average alone 10.6%; weight of the hour 0.58
+    as in again.py, weeks drawn: harder opponent 9.1% (2.1% to 18.6%)
+    by widen.py: +0.091 (+0.021 to +0.186); 42 units, like 7.0 equal ones; widened (-0.001 to +0.216), lower end over five seeds -0.002 to -0.000
+    52.7% of the gain left, at least half in 55% of redraws of weeks; against wrong days p 0.0005
+    VERDICT STANDS
+vertical_speed: weight 0.10, 479 whales learned from; published opponent 2.9%, harder opponent 2.1%, 72% of the gain left
+    with each stay's own average alone 2.4%; weight of the hour -1.09
+    as in again.py, weeks drawn: harder opponent 2.1% (0.9% to 4.6%)
+    by widen.py: +0.021 (+0.009 to +0.045); 42 units, like 6.5 equal ones; widened (+0.004 to +0.053), lower end over five seeds +0.004 to +0.005
+pace: weight 0.40, 1348 whales learned from; published opponent 16.1%, harder opponent 17.6%, 110% of the gain left
+    with each stay's own average alone 17.6%; weight of the hour 0.06
+    as in again.py, weeks drawn: harder opponent 17.6% (9.7% to 27.5%)
+    by widen.py: +0.176 (+0.098 to +0.275); 58 units, like 12.4 equal ones; widened (+0.069 to +0.311), lower end over five seeds +0.064 to +0.071
+    109.8% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
+    VERDICT STANDS
+course, only whales too far to be the same: weight 0.27, 171 whales learned from; published opponent 8.3%, harder opponent 7.8%, 94% of the gain left
+    with each stay's own average alone 8.3%; weight of the hour -0.55
+    as in again.py, weeks drawn: harder opponent 7.8% (4.7% to 10.3%)
+    by widen.py: +0.078 (+0.047 to +0.102); 19 units, like 3.0 equal ones; widened (+0.025 to +0.119), lower end over five seeds +0.022 to +0.026
+depth, only whales too far to be the same: weight 0.05, 152 whales learned from; published opponent 2.7%, harder opponent -0.3%, -9% of the gain left
+    with each stay's own average alone 1.2%; weight of the hour 0.58
+    as in again.py, weeks drawn: harder opponent -0.3% (-0.6% to -0.1%)
+    by widen.py: -0.003 (-0.006 to -0.001); 18 units, like 3.4 equal ones; widened (-0.009 to +0.001), lower end over five seeds -0.009 to -0.009
+vertical_speed, only whales too far to be the same: weight 0.15, 152 whales learned from; published opponent 1.5%, harder opponent -0.3%, -19% of the gain left
+    with each stay's own average alone -1.6%; weight of the hour -1.09
+    as in again.py, weeks drawn: harder opponent -0.3% (-3.7% to 7.6%)
+    by widen.py: -0.003 (-0.037 to +0.076); 18 units, like 3.0 equal ones; widened (-0.059 to +0.128), lower end over five seeds -0.060 to -0.058
+pace, only whales too far to be the same: weight 0.17, 909 whales learned from; published opponent 6.2%, harder opponent 7.5%, 121% of the gain left
+    with each stay's own average alone 7.6%; weight of the hour 0.06
+    as in again.py, weeks drawn: harder opponent 7.5% (0.2% to 17.1%)
+    by widen.py: +0.075 (+0.003 to +0.170); 34 units, like 8.1 equal ones; widened (-0.035 to +0.220), lower end over five seeds -0.036 to -0.033
+  depth, as many days of the same recorders left out by lot, 1000 times: 53.7% of the gain left (46.7% to 70.8%), at least half in 86%
+
+PART 2, WEIGHTS LEARNED FROM THE CORRECTED TRACKS (#2968)
+  182 of 2436 whales left out, on 10 days: AMAR384 20181120, AMAR384 20190302, AMAR384 20190406, AMAR384 20190506, AMAR384 20190507, AMAR384 20190516, AMAR384 20190728, AMAR509 20190417, AMAR509 20190521, AMAR509 20190611
+  26 whales on days the list does not hold
+  93 of 2554 whales left out, on 6 days: AMAR705 20200315, AMAR705 20200317, AMAR705 20200407, AMAR705 20200503, AMAR705 20200520, AMAR706 20200808
+  36 whales on days the list does not hold
+course: weight 0.58, 654 whales learned from; published opponent 13.4%, harder opponent 13.4%, 100% of the gain left
+    with each stay's own average alone 13.4%; weight of the hour -0.46
+    as in again.py, weeks drawn: harder opponent 13.4% (9.0% to 17.1%)
+    by widen.py: +0.134 (+0.092 to +0.171); 49 units, like 6.6 equal ones; widened (+0.078 to +0.182), lower end over five seeds +0.077 to +0.079
+    100.0% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
+    VERDICT STANDS
+depth: weight 0.54, 616 whales learned from; published opponent 17.6%, harder opponent 9.2%, 53% of the gain left
+    with each stay's own average alone 10.4%; weight of the hour 0.79
+    as in again.py, weeks drawn: harder opponent 9.2% (2.8% to 18.1%)
+    by widen.py: +0.092 (+0.028 to +0.180); 42 units, like 7.2 equal ones; widened (+0.008 to +0.208), lower end over five seeds +0.007 to +0.008
+    52.5% of the gain left, at least half in 56% of redraws of weeks; against wrong days p 0.0005
+    VERDICT STANDS
+vertical_speed: weight 0.14, 616 whales learned from; published opponent 3.6%, harder opponent 2.6%, 71% of the gain left
+    with each stay's own average alone 2.6%; weight of the hour 0.32
+    as in again.py, weeks drawn: harder opponent 2.6% (1.2% to 5.4%)
+    by widen.py: +0.026 (+0.012 to +0.054); 42 units, like 6.3 equal ones; widened (+0.008 to +0.063), lower end over five seeds +0.008 to +0.008
+pace: weight 0.46, 1482 whales learned from; published opponent 16.9%, harder opponent 18.4%, 109% of the gain left
+    with each stay's own average alone 18.2%; weight of the hour 0.10
+    as in again.py, weeks drawn: harder opponent 18.4% (9.6% to 29.2%)
+    by widen.py: +0.184 (+0.096 to +0.292); 58 units, like 12.4 equal ones; widened (+0.065 to +0.331), lower end over five seeds +0.060 to +0.067
+    109.0% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
+    VERDICT STANDS
+course, only whales too far to be the same: weight 0.40, 251 whales learned from; published opponent 11.3%, harder opponent 11.0%, 97% of the gain left
+    with each stay's own average alone 11.3%; weight of the hour -0.46
+    as in again.py, weeks drawn: harder opponent 11.0% (6.0% to 14.5%)
+    by widen.py: +0.110 (+0.060 to +0.144); 19 units, like 3.0 equal ones; widened (+0.025 to +0.169), lower end over five seeds +0.021 to +0.026
+depth, only whales too far to be the same: weight 0.21, 238 whales learned from; published opponent 8.8%, harder opponent 1.9%, 22% of the gain left
+    with each stay's own average alone 3.6%; weight of the hour 0.79
+    as in again.py, weeks drawn: harder opponent 1.9% (0.1% to 5.9%)
+    by widen.py: +0.019 (+0.001 to +0.059); 18 units, like 3.5 equal ones; widened (-0.010 to +0.083), lower end over five seeds -0.010 to -0.009
+vertical_speed, only whales too far to be the same: weight 0.11, 238 whales learned from; published opponent 1.4%, harder opponent -0.3%, -24% of the gain left
+    with each stay's own average alone -0.6%; weight of the hour 0.32
+    as in again.py, weeks drawn: harder opponent -0.3% (-1.4% to 2.6%)
+    by widen.py: -0.003 (-0.014 to +0.026); 18 units, like 3.0 equal ones; widened (-0.021 to +0.044), lower end over five seeds -0.021 to -0.021
+pace, only whales too far to be the same: weight 0.20, 917 whales learned from; published opponent 6.7%, harder opponent 8.0%, 119% of the gain left
+    with each stay's own average alone 8.0%; weight of the hour 0.10
+    as in again.py, weeks drawn: harder opponent 8.0% (-0.2% to 18.8%)
+    by widen.py: +0.080 (-0.001 to +0.187); 34 units, like 8.1 equal ones; widened (-0.044 to +0.243), lower end over five seeds -0.046 to -0.042
+  depth, as many days of the same recorders left out by lot, 1000 times: 49.2% of the gain left (43.3% to 64.7%), at least half in 39%

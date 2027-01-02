@@ -1,0 +1,7 @@
+# Independent three-click ambiguity check
+
+@alitsvin with Codex. Reproduce [the prefix plan](prefix-plan.md) after the [pulse search](search-plan.md) on the same spent S19A catalogue selected on full timing. No independent prediction, animal or listener assignment.
+
+Use trace.links in both directions. Allow every linked partner in the same ordered tag pair regardless of length. Require two finite positive decimal ICIs per row. With corresponding ICI differences d and e, the range of 0, d, d+e equals max(|d|,|e|,|d+e|). Keep ≤0.005 seconds. Report coverage even when the target is missing. Restrict scoring to original rosters of size ≥2. Rank by this spread and by the absolute difference sum over the first three rounded IPI ticks. Require a unique minimum, and the same winner for agreement. Remove only the target and rerun without another size screen.
+
+For each held date pool other dates' post-deletion minima including ties. Require strictly below rank ceil(n/20) ascending per method in both runs, abstaining for empty training. Require both gates for agreement. Report outcomes, paired changes and date omissions. Expect more ungated pulse successes without more errors overall and after any single date removal. Require ≥4 contributing dates with ≥10% correct and ≤5% post-deletion calls per contributing date for gated agreement. Repeated links and similar rhythms can inflate apparent support.

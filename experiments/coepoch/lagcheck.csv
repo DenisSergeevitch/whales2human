@@ -1,0 +1,7 @@
+panel,subset,pairs,eligible,optimistic_fixed,recordings,tracks,summary,assigned,tracks_with_loss,assigned_echo,recording_echo,pair_marks,pair_common
+development,all,7,7,7,7,14,3806,3782,1,0,36,3782,2378
+development,positive,2,2,2,2,4,721,721,0,0,24,721,357
+development,excluded,0,0,0,0,0,0,0,0,0,0,0,0
+spent,all,3,2,2,3,6,1062,1062,0,0,306,1062,637
+spent,positive,3,2,2,3,6,1062,1062,0,0,306,1062,637
+spent,excluded,1,0,0,1,2,250,250,0,0,14,250,187

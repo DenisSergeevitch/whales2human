@@ -1,0 +1,48 @@
+S03 raw, valid, selected, cleaned before length screen 687 685 625 603
+S03 primary groups 14 symbols 218 triples 190 returns 57
+day or chain: expected 51.680747 SD 3.107666 variable 11
+possible range 33 72
+day   symbols  observed  expected   min   max   orders   excess without day
+20230215   31        6     4.9007      1   10   1445040      4.22000
+20230216   18        4     3.8800      2    5       300      5.19925
+20230217   12        4     2.7500      1    4        16      4.06925
+20230220   14        4     4.0000      3    6         9      5.31925
+20230221   16        5     4.7333      4    5       720      5.05259
+20230222   11        5     5.0000      5    5         1      5.31925
+20230223   17        6     5.2500      3    8       144      4.56925
+20230322   18        2     2.4833      1    5       720      5.80259
+20230324   24        4     3.2667      0    6      8640      4.58592
+20230411    9        3     3.0000      3    3         2      5.31925
+20230412   11        2     1.5000      1    2         4      4.81925
+20230413   10        4     4.0000      4    4         1      5.31925
+20230429   11        4     3.3333      3    4         6      4.65259
+20230430   16        4     3.5833      2    5        72      4.90259
+joint histogram sha256 7562e1c52c494671fb674c5c672603fc6f7bb774b698cc2fe17065cb04f6ee24
+upper tail 0.061002638 power at double weight 0.610386023
+blocks: expected 55.000000 SD 2.182633 variable 9 range 46 63
+block upper tail 0.250088162
+S03 restored groups 15 symbols 228 triples 198 returns 61
+day or chain: expected 55.347414 SD 3.195801 variable 12
+possible range 36 77
+daily upper tail 0.054114603
+blocks: expected 58.666667 SD 2.306392 variable 10 range 49 68
+block upper tail 0.215640347
+S03 clean groups 14 symbols 208 triples 180 returns 56
+day or chain: expected 49.589636 SD 3.104986 variable 11
+possible range 31 69
+daily upper tail 0.028500249
+blocks: expected 53.000000 SD 2.003469 variable 9 range 46 60
+block upper tail 0.106626157
+S19A raw, on chosen tags, valid, focal 3933 3080 3068 1179
+S19A pooled strict groups 11 symbols 504 triples 482 returns 233
+day or chain: expected 193.606805 SD 6.152123 variable 10
+blocks: expected 223.273810 SD 3.438292 variable 8 range 201 247
+S19A focal repeats groups 7 symbols 211 triples 197 returns 81
+day or chain: expected 80.585560 SD 3.477949 variable 6
+blocks: expected 79.072222 SD 1.939923 variable 6 range 72 87
+S19A focal restored groups 8 symbols 232 triples 216 returns 87
+day or chain: expected 86.285560 SD 3.634712 variable 7
+blocks: expected 85.072222 SD 2.064777 variable 7 range 77 94
+S19A focal chains groups 49 symbols 207 triples 109 returns 57
+day or chain: expected 55.666667 SD 0.849837 variable 3
+blocks: expected 55.666667 SD 0.849837 variable 3 range 54 57

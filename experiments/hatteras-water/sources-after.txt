@@ -1,0 +1,10 @@
+a6_mean    a5oe_200     1520 h  whole 0.83 (+5 deg)  changes 0.64 (+8 deg)  speeds 0.57 and 0.56 m/s
+a6_mean    a5oe_50      1504 h  whole 0.88 (+7 deg)  changes 0.74 (+17 deg)  speeds 0.57 and 1.11 m/s
+a6_200     a5oe_200     1520 h  whole 0.82 (+3 deg)  changes 0.68 (+5 deg)  speeds 0.39 and 0.56 m/s
+a6_50      a6_200      32081 h  whole 0.82 (+1 deg)  changes 0.67 (-2 deg)  speeds 0.98 and 0.40 m/s
+a6_50      radar       27188 h  whole 0.71 (+17 deg)  changes 0.26 (+39 deg)  speeds 0.98 and 0.84 m/s
+a5oe_50    radar        1444 h  whole 0.79 (+21 deg)  changes 0.35 (+44 deg)  speeds 1.12 and 0.70 m/s
+model_200  a6_200       3192 h  whole 0.78 (+3 deg)  changes 0.55 (+0 deg)  speeds 0.67 and 0.41 m/s
+model_500  a6_mean      3192 h  whole 0.46 (+8 deg)  changes 0.38 (+5 deg)  speeds 0.22 and 0.64 m/s
+model_500  a6_200       3192 h  whole 0.45 (+9 deg)  changes 0.36 (+8 deg)  speeds 0.22 and 0.41 m/s
+model_800  model_200    3192 h  whole 0.13 (+152 deg)  changes 0.38 (+7 deg)  speeds 0.20 and 0.67 m/s

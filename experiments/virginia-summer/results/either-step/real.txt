@@ -1,0 +1,5 @@
+238 double trains of #3654, 200 with clicks in the first 297 s. Middle loudness of a train over the background, 10/50/90%: 17/22/26 dB, 18 dB or more in 85%, 15 dB or more in 98%
+53 trains with 10 clicks of 25 dB or more, 2186 clicks: {'VAC2018-510': 18, 'VAC2019-510': 35}
+their sound after the filter: 25/50/75% of the energy below 1.7/1.9/2.1 kHz
+VAC2019-510: callers of 60 real clicks planted in 165 usable gate pieces, found 12 dB 0%, 15 dB 42%, 18 dB 85%, 21 dB 93%, 24 dB 97%. At 18 dB 80% or more: a no there may stand
+VAC2018-506: callers of 60 real clicks planted in 226 usable gate pieces, found 12 dB 0%, 15 dB 54%, 18 dB 90%, 21 dB 92%, 24 dB 94%. At 18 dB 80% or more: a no there may stand

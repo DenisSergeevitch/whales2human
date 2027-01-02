@@ -1,0 +1,30 @@
+pairs 1183
+  listed: 987 pairs, nobody between 456, somebody 531, tags 21, dates 14
+  deeper than 200 m: 81 pairs, nobody between 50, somebody 31, tags 14, dates 11
+  surface: 59 pairs, nobody between 26, somebody 33, tags 9, dates 7
+  after the end of the record: 23 pairs, nobody between 14, somebody 9, tags 1, dates 1
+  crosses the upper limit: 21 pairs, nobody between 10, somebody 11, tags 7, dates 7
+  clock unsure: 12 pairs, nobody between 12, somebody 0, tags 1, dates 1
+share of calls that T-1653 expects to be listed, listed pairs: 0.910
+share of calls that T-1653 expects to be listed, surface pairs: 0.350
+listed pairs 987, nobody 456, somebody 531, dates with 5 of each kind: 9
+SUPPORT: enough, score
+listed pairs by date and tag, no repeats:
+  2014-04-16 nobody 18 somebody 11  {'sw106a': 15, 'sw106b': 14}
+  2014-04-24 nobody 7 somebody 2  {'sw114b': 9}
+  2014-04-29 nobody 25 somebody 9  {'sw119a': 19, 'sw119b': 15}
+  2015-03-02 nobody 125 somebody 220  {'sw061b': 345}
+  2015-03-19 nobody 22 somebody 42  {'sw078a': 61, 'sw078b': 1, 'sw078c': 2}
+  2015-03-26 nobody 83 somebody 97  {'sw085a': 180}
+  2015-03-31 nobody 83 somebody 49  {'sw090a': 117, 'sw090b': 15}
+  2015-04-01 nobody 31 somebody 34  {'sw091a': 31, 'sw091b': 34}
+  2015-04-07 nobody 3 somebody 8  {'sw097a': 11}
+  2015-04-10 nobody 28 somebody 31  {'sw100a': 20, 'sw100b': 39}
+  2016-04-12 nobody 16 somebody 15  {'sw103a': 31}
+  2016-04-24 nobody 1 somebody 5  {'sw115b': 6}
+  2016-05-12 nobody 10 somebody 4  {'sw133a': 14}
+  2016-05-13 nobody 4 somebody 4  {'sw134a': 8}
+the date with most listed pairs: 2015-03-02
+band 5 to 200 m: 809 pairs
+band from the one sample at the start of a: {np.str_('listed'): 1010, np.str_('deeper than 200 m'): 72, np.str_('surface'): 66, np.str_('after the end of the record'): 23, np.str_('clock unsure'): 12}
+listed pairs without 078b: 986

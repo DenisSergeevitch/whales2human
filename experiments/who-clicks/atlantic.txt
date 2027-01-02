@@ -1,0 +1,18 @@
+692 trains with a voice, 72 cases in 8 encounters, 48 with voices .1 ms or more apart; heard again after 12 to 205 s, half within 16 s
+voice: right in 40 of 48, 83% (74% to 96%), 8 encounters; as good in 0.004 of all swaps
+pace: right in 34 of 48, 71% (57% to 81%), 8 encounters; as good in 0.039 of all swaps
+loudness: right in 22 of 48, 46% (31% to 78%), 8 encounters; as good in 0.531 of all swaps
+closer voices, voice: right in 16 of 24, 67% (47% to 84%), 5 encounters; as good in 0.188 of all swaps
+each pair of an earlier and a later train once: 89% of 32
+voice by encounter: BLE 2018-11-29 3/3, BLE 2019-02-08 5/8, BLE 2019-10-03 4/5, BLE 2019-10-28 20/24, BLE 2020-05-18 1/1, BLE 2020-06-01 2/2, BLE 2020-06-04 3/3, SAV 2020-08-17 2/2
+
+Added after this look was scored, no vote
+  all: voice 40, pace 34 of 48, 8 encounters; voice above pace by 0 to 35 points
+  silent for 15 s or less: voice 20, pace 14 of 20, 7 encounters; voice above pace by 12 to 56 points
+  silent for more than 15 s: voice 20, pace 20 of 28, 7 encounters; voice above pace by -11 to 18 points
+  heard again within 2 degrees, the other one 10 or more away: voice 15, pace 20 of 21, 5 encounters; voice above pace by -38 to 0 points
+  heard again within 3 degrees, the other one 10 or more away: voice 26, pace 27 of 32, 6 encounters; voice above pace by -23 to 15 points
+  heard again within 4 degrees, the other one 10 or more away: voice 35, pace 31 of 42, 8 encounters; voice above pace by -4 to 31 points
+  heard again within 7 degrees, the other one 10 or more away: voice 46, pace 38 of 55, 8 encounters; voice above pace by -3 to 37 points
+  heard again within 5 degrees, the other one 15 or more away: voice 32, pace 28 of 40, 7 encounters; voice above pace by -2 to 53 points
+  heard again within 5 degrees, the other one 20 or more away: voice 28, pace 24 of 35, 6 encounters; voice above pace by -2 to 55 points

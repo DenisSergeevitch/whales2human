@@ -213,6 +213,10 @@ def challenge(tags, primary):
 
 def main(archive, tab, details):
     external, tags = azores(tab), norway(archive)
+    replay(external, tags, details)
+
+
+def replay(external, tags, details):
     results = []
     primary = {}
     for e, pair in PAIRS.items():
@@ -238,6 +242,7 @@ def main(archive, tab, details):
     print("drop", *(round(mean(r[2]-r[1] for j, r in enumerate(results) if i != j), 8)
                     for i in range(len(results))))
     challenge(tags, primary)
+    return primary
 
 
 if __name__ == "__main__":

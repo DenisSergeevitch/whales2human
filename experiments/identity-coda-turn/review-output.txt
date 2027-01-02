@@ -1,0 +1,61 @@
+$ python3 -I -u experiments/identity_coda_turn_review.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+S19A sha256 17b37605e56a
+scorer moments rebuilt: 138; every exclusion count equals the scorer's
+scorer bootstrap replayed (same seed, 2000 draws): F [+0.20, +20.02], D [-27.60, +16.75]; draws without an estimate: F 0, P 0
+
+1. CALLER CREDIT BY DATE (partner = Focal row on the caller's tag; both directions of each pair)
+  2014-04-29: partner codas 113; also logged on the other tag 98; of those credited to both wearers 74; other-type moments used 5
+  2015-03-19: partner codas 92; also logged on the other tag 8; of those credited to both wearers 0; other-type moments used 6
+  2015-03-31: partner codas 182; also logged on the other tag 94; of those credited to both wearers 16; other-type moments used 2
+  2015-04-01: partner codas 110; also logged on the other tag 64; of those credited to both wearers 12; other-type moments used 4
+  2015-03-19: codas logged on both tags lie at 721-875 s on 078c's clock (n 9); the moments lie at 725-6386 s
+  2014-04-29 other-type moments, median table IPI (ms) on the caller's tag:
+    caller sw14_119a 5R2: 3.125
+    caller sw14_119a 5R2: 3.150
+    caller sw14_119a 5R2: 3.033
+    caller sw14_119a 5R2: 3.108
+    caller sw14_119a 5R2: 2.983
+    sw14_119a codas credited to it alone: median 3.154, quartiles 3.119-3.298 (n 22)
+    sw14_119b codas credited to it alone: median 2.933, quartiles 2.867-2.933 (n 17)
+
+2. LISTENER COVERAGE (inside = coda start within 5 s of the first-to-last coda span of an annotated REC segment on the listener's tag)
+  2014-04-29 listener sw14_119a 1+1+3: 12 moments, outside 0, also logged on the listener's tag 12
+  2014-04-29 listener sw14_119b 1+1+3: 9 moments, outside 0, also logged on the listener's tag 4
+  2014-04-29 listener sw14_119b other: 5 moments, outside 0, also logged on the listener's tag 1
+  2015-03-19 listener sw15_078a 1+1+3: 5 moments, outside 4, also logged on the listener's tag 1
+  2015-03-19 listener sw15_078c 1+1+3: 26 moments, outside 22, also logged on the listener's tag 0
+  2015-03-19 listener sw15_078c other: 6 moments, outside 3, also logged on the listener's tag 1
+  2015-03-31 listener sw15_090a 1+1+3: 13 moments, outside 13, also logged on the listener's tag 0
+  2015-03-31 listener sw15_090b 1+1+3: 48 moments, outside 0, also logged on the listener's tag 41
+  2015-03-31 listener sw15_090b other: 2 moments, outside 0, also logged on the listener's tag 0
+  2015-04-01 listener sw15_091b 1+1+3: 8 moments, outside 8, also logged on the listener's tag 0
+  2015-04-01 listener sw15_091b other: 4 moments, outside 4, also logged on the listener's tag 0
+  1+1+3: outside 47 of 121; logged on the listener's tag 58 of 121
+  other: outside 7 of 17; logged on the listener's tag 2 of 17
+  all: outside 54 of 138; whole rival window [s - 60, s] inside one segment 13 of 138
+  outside moments with listener own + heard codas in [s - 60, s) = 0: 45 of 54
+  Planned model on covered moments only (episodes re-joined on these moments):
+  covered: n 84 (1+1+3 74 in 9 episodes, other 10 in 3); raw 18.15 vs 11.01; F +31.14 [+8.57, +144.22]; P +0.30 [-19.02, +154.26]; D +30.85 [-37.70, +66.21]; bootstrap draws without an estimate: F 0, P 0 of 2000
+    2014-04-29: n 26 (1+1+3 21, other 5)
+    2015-03-19: n 8 (1+1+3 5, other 3)
+    2015-03-31: n 50 (1+1+3 48, other 2)
+    without 2015-03-31: F +38.88
+
+3. WITHIN-EPISODE CONTRASTS (mean after 1+1+3 minus mean after other types, deg; episodes with both)
+  episode 1 (2014-04-29, listeners 119a/119b): turn 31.5 (n 1) vs 10.4 (n 5) -> +21.1; placebo 11.2 vs 45.4 -> -34.2
+  episode 3 (2015-03-19, listeners 078a/078c): turn 56.7 (n 13) vs 32.6 (n 4) -> +24.1; placebo 75.0 vs 13.4 -> +61.6
+  episode 4 (2015-03-19, listeners 078c): turn 10.8 (n 18) vs 6.1 (n 2) -> +4.7; placebo 22.5 vs 15.0 -> +7.6
+  episode 9 (2015-03-31, listeners 090b): turn 16.9 (n 14) vs 12.7 (n 2) -> +4.2; placebo 17.6 vs 15.8 -> +1.8
+  episode 11 (2015-04-01, listeners 091b): turn 16.0 (n 8) vs 14.7 (n 4) -> +1.3; placebo 18.5 vs 21.7 -> -3.3
+  mean of episode contrasts: turn +11.1, placebo +6.7; turn contrast positive in 5 of 5
+  placebo window (s - 30, s) overlaps the outcome window (t, t + 30) of another moment: same listener 122 of 138; either listener of that date 126 of 138
+
+4. PARTNER CODAS BY EXCLUSION STEP AND TYPE
+  1+1+3 (272): credited to both wearers 48, outside prh record 59, outside annotated stretch 11, listener deeper than 20 m 15, heading undefined 18, used 121
+  other (225): credited to both wearers 54, outside prh record 9, outside annotated stretch 48, listener deeper than 20 m 90, heading undefined 7, used 17
+  other types removed by the depth gate: {'5R1': 61, '5R2': 14, '8R': 6, '9i': 4, '7i': 3, '6i': 2}
+
+5. S06 FAULTS REPORTED AFTER THE PLAN
+  moments that read sw14_119b heading: as listener 14 (other types 5), as caller 12
+  without sw14_119b: n 112 (1+1+3 100 in 9 episodes, other 12 in 4); raw 18.24 vs 18.89; F +8.42 [+0.34, +19.09]; P +16.40 [-3.83, +25.60]; D -7.98 [-14.04, +8.40]; bootstrap draws without an estimate: F 0, P 0 of 2000
+  2015-03-31 moments whose window reaches 090b's drifting stretch (from 28,329 s, discoveries/drifting-posture.md, #2647): 0 of 63

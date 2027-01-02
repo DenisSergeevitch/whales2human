@@ -1,0 +1,7 @@
+# Frozen worksheet audit of five disputed solo clicks
+
+[Solos](id-bandnull-solos.md) checked reuse among the selected recordings. [Extra-click](extra-click/decisions.md) found REC changes and incomplete prefixes on these clocks. T-914 screened S19A positive prefixes only. Neither assessed alternate timing support and exact PCM reuse across unselected crops for these five disagreements.
+
+Before scoring, freeze all 566 supported clip/rank keys, compare the five with the other 561 and keep the original decisions. Read every sw061b positive prefix in S01 dialogues and S19A. Match reciprocal unique starts within 0.1 ms in the same REC, then separately across the tag regardless of REC as in extra-click, without using roles. Check row counts, gaps, rank times and any alternate mark within 0.1 ms, and record Whale field differences without inferring identity. At both the S19A mark and T-914 recentered peak screen other rows on each full clock using the original [−3,+3) ms collision window. Treat S01 proximity without a unique link as unresolved. Record missing prefixes separately.
+
+Search every available S07 120 kHz stereo crop for exact copies of the 120-frame raw stereo delay window, distinguishing other selected recordings from unselected copies and their worksheet roles. Check whether a copy is itself centered on a T-914 accepted mark. Timing agreement or a reused crop cannot identify the emitter. No relabelling or new classifier.

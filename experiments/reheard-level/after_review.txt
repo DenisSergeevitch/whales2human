@@ -1,0 +1,8 @@
+0.5 up same expected side 50 of 50 differences at 1e-10 0 pair means 0.443942 0.443942
+pair median 0.176399 top four 22 26 15 21 share of sum 0.680868 other 20 mean 0.170011
+matched windows 47 shortfall, shared, remaining 0.429668 0.158609 0.271058
+any new peak False windows 22 pairs 12 mean by window / by pair 0.063625 0.097686
+any new peak True windows 28 pairs 17 mean by window / by pair 0.751495 0.765891
+0.5 down same expected side 11 of 11 differences at 1e-10 0 pair means 0.089668 0.089668
+1.0 up same expected side 95 of 95 differences at 1e-10 0 pair means 0.173443 0.173443
+1.0 down same expected side 46 of 46 differences at 1e-10 0 pair means 0.304222 0.304222

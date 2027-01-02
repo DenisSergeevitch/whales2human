@@ -1,0 +1,5 @@
+45 scenes, 170 whales heard for 4 minutes or more, 9 of them belong to nobody
+The ground's copy is read within 20 in 100 of its delay when the whale is alone: 150 of 161; score 4 or more: 147 of 157
+   by microphone {'G': '59 of 62', 'H': '28 of 33', 'I': '33 of 35', 'J': '27 of 27'}  by pressing {1.0: '40 of 41', 1.25: '55 of 60', 1.5: '52 of 56'}  by whales in the scene {3: '37 of 41', 4: '48 of 53', 5: '62 of 63'}
+The distance differs from that of the whale alone by 2 in 100 in the middle, by 11 or less in 90 of 100
+The whale's own later pulse is named in 127 of 157, within 5 in 100 of that alone in 126

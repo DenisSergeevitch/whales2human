@@ -1,0 +1,51 @@
+W that can cross an O in the original orders 250
+All dates
+rows order W inner N total T wide-shift N
+A free 590 73 134 27.540810
+  none N varying 12 mean 57.816667 upper 0.004217120
+  none T varying 13 mean 106.466667 upper 0.000059391
+  T N varying 11 mean 70.918332 upper 0.358566846
+  V N varying 11 mean 58.214136 upper 0.004704072
+  V T varying 13 mean 107.840309 upper 0.000107173
+  VT N varying 11 mean 70.320478 upper 0.309141481
+A fixed 590 73 134 27.540810
+  none N varying 9 mean 69.577778 upper 0.213591738
+  none T varying 12 mean 124.291667 upper 0.024013990
+  T N varying 9 mean 73.562593 upper 0.636511868
+B free 481 38 78 20.615218
+  none N varying 11 mean 35.466667 upper 0.318700734
+  none T varying 13 mean 66.000000 upper 0.018420766
+  T N varying 11 mean 41.114202 upper 0.850958459
+B fixed 481 38 78 20.615218
+  none N varying 9 mean 34.577778 upper 0.213591738
+  none T varying 12 mean 68.291667 upper 0.024013990
+  T N varying 9 mean 38.562593 upper 0.636511868
+rest free 109 35 56 6.925591
+  none N varying 9 mean 22.350000 upper 0.000178088
+  none T varying 10 mean 40.466667 upper 0.000162571
+  T N varying 7 mean 29.917511 upper 0.044194885
+Without the largest date
+rows order W inner N total T wide-shift N
+A free 342 39 66 12.468915
+  none N varying 11 mean 31.594444 upper 0.040677743
+  none T varying 12 mean 53.894444 upper 0.009775563
+  T N varying 10 mean 37.790992 upper 0.403289764
+  V N varying 10 mean 32.201634 upper 0.052291137
+  V T varying 12 mean 55.590552 upper 0.020900913
+  VT N varying 10 mean 37.380407 upper 0.349913364
+A fixed 342 39 66 12.468915
+  none N varying 8 mean 38.127778 upper 0.442484577
+  none T varying 11 mean 62.194444 upper 0.169405387
+  T N varying 8 mean 39.729740 upper 0.715494624
+B free 285 18 37 9.545817
+  none N varying 10 mean 17.672222 upper 0.515181108
+  none T varying 12 mean 32.555556 upper 0.155143573
+  T N varying 10 mean 19.574420 upper 0.818467867
+B fixed 285 18 37 9.545817
+  none N varying 8 mean 17.127778 upper 0.442484577
+  none T varying 11 mean 33.194444 upper 0.169405387
+  T N varying 8 mean 18.729740 upper 0.715494624
+rest free 57 21 29 2.923097
+  none N varying 8 mean 13.922222 upper 0.004394344
+  none T varying 9 mean 21.338889 upper 0.006017014
+  T N varying 6 mean 18.429175 upper 0.123360992

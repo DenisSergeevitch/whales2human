@@ -1,0 +1,111 @@
+S62R main counts {'E': 52, 'E6': 6, 'U': 528, 'U6': 156, 'busy': 193, 'collision': 4, 'echo': 1, 'edges': 331, 'hi': 2, 'late': 19, 'lo': -4, 'loss': 1, 'margin': 10, 'missE': 11, 'missU': 487, 'move': 7, 'n': 41, 'near': -1, 'rows': 1184, 'short': 10, 'start': 144, 'tie': 40, 'tiny': 57, 'under5': 166, 'win': 0, 'withE': 41, 'withU': 184}
+bounds pp LO NEAR HI -9.756 -2.439 +4.878
+file block date rows E E6 U U6 moved edges withE withU pairs win loss tie minNet nearNet maxNet
+CETI22-027 CETI22-027 2022-07-09 91 12 0 41 3 0 95 11 28 11 0 0 11 0 0 0
+CETI23-037 CETI23-037 ? 80 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-038 CETI23-037 ? 44 0 0 33 7 1 0 0 0 0 0 0 0 0 0 0
+CETI23-070 CETI23-070 2023-03-01 7 0 0 6 2 0 0 0 0 0 0 0 0 0 0 0
+CETI23-086 CETI23-086 2023-03-02 7 0 0 2 2 0 0 0 0 0 0 0 0 0 0 0
+CETI23-093 CETI23-093 ? 11 0 0 5 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-093b CETI23-093 ? 5 0 0 3 2 0 0 0 0 0 0 0 0 0 0 0
+CETI23-104 CETI23-104 2023-03-03 8 0 0 6 3 0 0 0 0 0 0 0 0 0 0 0
+CETI23-109 CETI23-104 2023-03-04 26 1 0 12 4 0 1 1 1 1 0 0 1 0 0 0
+CETI23-116 CETI23-104 2023-03-04 8 0 0 6 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-131 CETI23-131 ? 7 0 0 4 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-157 CETI23-157 2023-03-07 18 1 0 9 3 0 1 1 1 1 0 0 1 0 0 0
+CETI23-163 CETI23-163 ? 12 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-163b CETI23-163 ? 7 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-163c CETI23-163 ? 8 0 0 3 3 0 0 0 0 0 0 0 0 0 0 0
+CETI23-164 CETI23-163 ? 17 0 0 4 4 0 0 0 0 0 0 0 0 0 0 0
+CETI23-181 CETI23-181 ? 7 2 0 3 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-184 CETI23-181 2023-03-10 13 0 0 4 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-190 CETI23-181 ? 16 0 0 9 5 2 0 0 0 0 0 0 0 0 0 0
+CETI23-192 CETI23-181 2023-03-10 8 0 0 6 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-203 CETI23-203 ? 102 9 1 42 5 0 30 6 16 6 0 1 5 -1 -1 0
+CETI23-203b CETI23-203 ? 41 4 1 14 3 1 7 3 5 3 0 0 3 0 0 0
+CETI23-203c CETI23-203 ? 19 0 0 10 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-205 CETI23-203 2023-03-13 11 0 0 6 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-213 CETI23-213 ? 25 0 0 9 4 0 0 0 0 0 0 0 0 0 0 0
+CETI23-213b CETI23-213 ? 9 0 0 5 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-221 CETI23-203 2023-03-13 6 0 0 5 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-222 CETI23-203 ? 172 6 1 115 44 1 61 4 44 4 0 0 4 0 0 0
+CETI23-223 CETI23-203 ? 208 10 3 125 50 2 104 9 66 9 0 0 9 -2 0 2
+CETI23-224 CETI23-203 ? 97 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+CETI23-225 CETI23-203 2023-03-13 52 2 0 20 4 0 14 1 14 1 0 0 1 -1 0 0
+CETI23-232 CETI23-232 2023-03-15 10 0 0 3 1 0 0 0 0 0 0 0 0 0 0 0
+CETI23-239 CETI23-239 ? 32 5 0 16 1 0 18 5 9 5 0 0 5 0 0 0
+reference example (file,E-line,U-line,labels) sign -1 ('CETI23-203', 71, 83, 0, 1)
+reference example (file,E-line,U-line,labels) sign 1 none
+known dates only pairs 14 -7.143 +0.000 +0.000
+unit pairs bounds-pp | remaining pairs bounds-pp
+CETI22-027 11 +0.000 +0.000 +0.000 | 30 -13.333 -3.333 +6.667
+CETI23-037 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-070 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-086 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-093 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-104 1 +0.000 +0.000 +0.000 | 40 -10.000 -2.500 +5.000
+CETI23-131 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-157 1 +0.000 +0.000 +0.000 | 40 -10.000 -2.500 +5.000
+CETI23-163 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-181 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-203 23 -17.391 -4.348 +8.696 | 18 +0.000 +0.000 +0.000
+CETI23-213 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-232 0 NA NA NA | 41 -9.756 -2.439 +4.878
+CETI23-239 5 +0.000 +0.000 +0.000 | 36 -11.111 -2.778 +5.556
+units with pairs 5 (provisional blocks)
+raw E6/E and U6/U after moving 0 6/52 156/528
+raw E6/E and U6/U after moving 7 13/59 149/521
+S62R six counts {'E': 52, 'E6': 6, 'U': 526, 'U6': 154, 'ambiguous': 2, 'busy': 193, 'collision': 4, 'echo': 1, 'edges': 331, 'hi': 2, 'late': 19, 'lo': -4, 'loss': 1, 'margin': 10, 'missE': 11, 'missU': 485, 'n': 41, 'near': -1, 'rows': 1184, 'short': 10, 'start': 144, 'tie': 40, 'tiny': 57, 'under5': 166, 'win': 0, 'withE': 41, 'withU': 184}
+bounds pp LO NEAR HI -9.756 -2.439 +4.878
+S62R shift counts {'E': 52, 'E6': 5, 'U': 528, 'U6': 157, 'busy': 193, 'changed': 86, 'collision': 4, 'echo': 1, 'edges': 327, 'hi': 1, 'late': 19, 'lo': -7, 'loss': 0, 'margin': 10, 'missE': 10, 'missU': 486, 'n': 42, 'near': 0, 'rows': 1184, 'short': 10, 'start': 144, 'tie': 42, 'tiny': 57, 'under5': 166, 'win': 0, 'withE': 43, 'withU': 184}
+bounds pp LO NEAR HI -16.667 +0.000 +2.381
+S62R w04 counts {'E': 61, 'E6': 6, 'U': 572, 'U6': 163, 'busy': 199, 'collision': 4, 'echo': 1, 'edges': 362, 'hi': 2, 'late': 21, 'lo': -4, 'loss': 1, 'margin': 10, 'missE': 14, 'missU': 525, 'n': 47, 'near': -1, 'rows': 1099, 'short': 10, 'start': 8, 'tie': 46, 'tiny': 56, 'under5': 157, 'win': 0, 'withE': 47, 'withU': 199}
+bounds pp LO NEAR HI -8.511 -2.128 +4.255
+S05 main counts {'E': 365, 'E6': 21, 'U': 2367, 'U6': 223, 'busy': 1738, 'collision': 39, 'echo': 4, 'edges': 3506, 'hi': 8, 'late': 142, 'lo': -20, 'loss': 3, 'margin': 50, 'missE': 52, 'missU': 2054, 'move': 37, 'n': 313, 'near': 5, 'rows': 5731, 'short': 124, 'start': 289, 'tie': 302, 'tiny': 67, 'under5': 546, 'win': 8, 'withE': 322, 'withU': 1229}
+bounds pp LO NEAR HI -6.390 +1.597 +2.556
+file block date rows E E6 U U6 moved edges withE withU pairs win loss tie minNet nearNet maxNet
+CETI23-277 birth 2023-07-08 462 36 5 161 16 3 219 29 75 24 0 0 24 -2 0 0
+CETI23-278 birth 2023-07-08 496 43 3 183 12 1 289 36 85 32 2 1 29 0 1 2
+CETI23-279 birth 2023-07-08 428 25 0 152 23 6 264 23 106 23 0 0 23 0 0 0
+CETI23-280 birth 2023-07-08 60 4 1 31 6 0 32 4 12 4 1 0 3 0 1 1
+CETI23-281 birth 2023-07-08 179 12 1 72 15 2 74 9 38 9 0 0 9 -2 0 0
+CETI23-282 birth 2023-07-08 259 14 0 76 11 2 189 13 45 13 0 0 13 0 0 0
+CETI23-283 birth 2023-07-08 221 12 1 79 17 1 73 10 24 10 1 0 9 1 1 1
+CETI23-285 birth 2023-07-08 477 25 1 227 24 3 244 22 123 22 0 0 22 -2 0 0
+CETI23-286 birth 2023-07-08 151 6 0 79 1 0 50 5 29 5 0 0 5 0 0 0
+CETI23-287 birth 2023-07-08 506 40 1 267 17 0 438 38 179 38 1 0 37 -1 1 1
+CETI23-288 birth 2023-07-08 235 9 1 138 4 0 65 7 38 7 0 0 7 0 0 0
+CETI23-289 birth 2023-07-08 279 6 0 163 5 0 16 4 16 4 0 1 3 -2 -1 -1
+CETI23-290 birth 2023-07-08 263 11 2 165 9 0 103 6 67 6 0 0 6 -2 0 0
+CETI23-291 birth 2023-07-08 80 6 1 40 1 0 17 5 8 5 0 0 5 0 0 0
+CETI23-292 birth 2023-07-08 950 65 2 278 32 11 862 64 218 64 2 1 61 -4 1 2
+CETI23-293 birth 2023-07-08 567 44 2 207 19 3 467 40 135 40 1 0 39 -1 1 2
+CETI23-294 birth 2023-07-08 118 7 0 49 11 5 104 7 31 7 0 0 7 -5 0 0
+reference example (file,E-line,U-line,labels) sign -1 ('CETI23-278', 821, 848, 0, 1)
+reference example (file,E-line,U-line,labels) sign 1 ('CETI23-278', 853, 860, 1, 0)
+unit pairs bounds-pp | remaining pairs bounds-pp
+CETI23-277 24 -8.333 +0.000 +0.000 | 289 -6.228 +1.730 +2.768
+CETI23-278 32 +0.000 +3.125 +6.250 | 281 -7.117 +1.423 +2.135
+CETI23-279 23 +0.000 +0.000 +0.000 | 290 -6.897 +1.724 +2.759
+CETI23-280 4 +0.000 +25.000 +25.000 | 309 -6.472 +1.294 +2.265
+CETI23-281 9 -22.222 +0.000 +0.000 | 304 -5.921 +1.645 +2.632
+CETI23-282 13 +0.000 +0.000 +0.000 | 300 -6.667 +1.667 +2.667
+CETI23-283 10 +10.000 +10.000 +10.000 | 303 -6.931 +1.320 +2.310
+CETI23-285 22 -9.091 +0.000 +0.000 | 291 -6.186 +1.718 +2.749
+CETI23-286 5 +0.000 +0.000 +0.000 | 308 -6.494 +1.623 +2.597
+CETI23-287 38 -2.632 +2.632 +2.632 | 275 -6.909 +1.455 +2.545
+CETI23-288 7 +0.000 +0.000 +0.000 | 306 -6.536 +1.634 +2.614
+CETI23-289 4 -50.000 -25.000 -25.000 | 309 -5.825 +1.942 +2.913
+CETI23-290 6 -33.333 +0.000 +0.000 | 307 -5.863 +1.629 +2.606
+CETI23-291 5 +0.000 +0.000 +0.000 | 308 -6.494 +1.623 +2.597
+CETI23-292 64 -6.250 +1.562 +3.125 | 249 -6.426 +1.606 +2.410
+CETI23-293 40 -2.500 +2.500 +5.000 | 273 -6.960 +1.465 +2.198
+CETI23-294 7 -71.429 +0.000 +0.000 | 306 -4.902 +1.634 +2.614
+units with pairs 17 (segments of one encounter)
+raw E6/E and U6/U after moving 0 21/365 223/2367
+raw E6/E and U6/U after moving 37 58/402 186/2330
+S05 six counts {'E': 365, 'E6': 21, 'U': 2366, 'U6': 222, 'ambiguous': 1, 'busy': 1738, 'collision': 39, 'echo': 4, 'edges': 3506, 'hi': 8, 'late': 142, 'lo': -20, 'loss': 3, 'margin': 50, 'missE': 52, 'missU': 2053, 'n': 313, 'near': 5, 'rows': 5731, 'short': 124, 'start': 289, 'tie': 302, 'tiny': 67, 'under5': 546, 'win': 8, 'withE': 322, 'withU': 1229}
+bounds pp LO NEAR HI -6.390 +1.597 +2.556
+S05 shift counts {'E': 365, 'E6': 36, 'U': 2367, 'U6': 208, 'busy': 1738, 'changed': 572, 'collision': 39, 'echo': 4, 'edges': 4033, 'hi': 11, 'late': 142, 'lo': -22, 'loss': 7, 'margin': 50, 'missE': 46, 'missU': 2048, 'n': 319, 'near': 2, 'rows': 5731, 'short': 124, 'start': 289, 'tie': 303, 'tiny': 67, 'under5': 546, 'win': 9, 'withE': 319, 'withU': 1371}
+bounds pp LO NEAR HI -6.897 +0.627 +3.448
+no cross-panel lead

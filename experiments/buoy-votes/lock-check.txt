@@ -1,0 +1,14 @@
+files / date groups 11 10
+side marks / anchors / time nominations / geometric vetoes / ties by witness 28112 3871 2110 60 27
+date group, anchors, pairs, no offer, first only, second only, conflict, agree
+2023-12-19 633 91 23 7 7 5 49
+2023-12-24 264 8 2 1 1 0 4
+2023-12-28 69 40 3 2 2 0 33
+2023-12-29 910 131 4 16 15 8 88
+2024-01-01 865 75 1 10 10 0 54
+2024-01-02 307 10 1 2 2 2 3
+2024-01-04 86 15 1 2 2 0 10
+2024-01-05 0 0 0 0 0 0 0
+2024-01-08 15 0 0 0 0 0 0
+2024-01-11 722 82 5 9 9 1 58
+all 3871 452 40 49 48 16 299

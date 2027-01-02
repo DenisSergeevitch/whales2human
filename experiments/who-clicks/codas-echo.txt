@@ -1,0 +1,22 @@
+one pulse, no echo
+runs needed 538, with three clicks 536, quality 1.2 or more 142, clear 15; codas that may give a case 208, cases 0, left out because the two earlier spacings are alike 0
+echo from the surface above the array, upside down
+runs needed 538, with three clicks 536, quality 1.2 or more 380, clear 29; codas that may give a case 208, cases 3, left out because the two earlier spacings are alike 0
+  spacing right 2 of 3 (67%); all three upright 0 of 0; all three with the third pulse 0 of 0
+  third pulse: 50% of 16 clear runs stand higher at twice their spacing than at half of the other lags, median 0.49
+the same, any phase
+runs needed 538, with three clicks 536, quality 1.2 or more 231, clear 17; codas that may give a case 208, cases 1, left out because the two earlier spacings are alike 0
+  spacing right 1 of 1 (100%); all three upright 0 of 0; all three with the third pulse 0 of 0
+  third pulse: 83% of 6 clear runs stand higher at twice their spacing than at half of the other lags, median 0.66
+echo with one delay at all hydrophones, upside down
+runs needed 538, with three clicks 536, quality 1.2 or more 476, clear 205; codas that may give a case 208, cases 59, left out because the two earlier spacings are alike 4
+  spacing right 59 of 59 (100%); all three upright 0 of 0; all three with the third pulse 0 of 0
+  third pulse: 52% of 123 clear runs stand higher at twice their spacing than at half of the other lags, median 0.53
+the same, any phase
+runs needed 538, with three clicks 536, quality 1.2 or more 325, clear 134; codas that may give a case 208, cases 36, left out because the two earlier spacings are alike 3
+  spacing right 35 of 36 (97%); all three upright 10 of 10 (100%); all three with the third pulse 1 of 1 (100%)
+  third pulse: 54% of 67 clear runs stand higher at twice their spacing than at half of the other lags, median 0.57
+the same, upright
+runs needed 538, with three clicks 536, quality 1.2 or more 516, clear 352; codas that may give a case 208, cases 124, left out because the two earlier spacings are alike 7
+  spacing right 122 of 124 (98%); all three upright 122 of 124 (98%); all three with the third pulse 0 of 0
+  third pulse: 47% of 192 clear runs stand higher at twice their spacing than at half of the other lags, median 0.48

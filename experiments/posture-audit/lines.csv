@@ -1,0 +1,1423 @@
+id,page,kind,published,repaired,line
+0008,theories/failed/alignment.md,sign,0.09513,-0.75913,Earlier #s # history [# # #] cue [# # #] saving [# # #]
+0018,theories/failed/april-training.md,sign,-1.0152491637758345,1.3337168231919563,all D2015_04_01 # # # #
+0018,theories/failed/april-training.md,sign,-1.0152491637758345,1.3337168231919563,later D2015_04_01 # # # #
+0018,theories/failed/april-training.md,sign,-0.37729189972405663,1.0480433344117266,drop test D2015_03_19 #
+0018,theories/failed/april-training.md,sign,-0.8116102064324922,0.16065333217294323,assignments N min mean max actual-minus-mean better tied # # # # # # #
+0028,theories/failed/axis-order.md,range,-0.00080883 to -0.00012616,-0.0010447 to 0.0002626,post # # history added zero [# # #] gain slope # # #% [# #] worst omission #
+0028,theories/failed/axis-order.md,sign,-0.00012616,0.0002626,post # # history added zero [# # #] gain slope # # #% [# #] worst omission #
+0028,theories/failed/axis-order.md,sign,0.00062683,-0.00028899,prior # # history added zero [# # #] gain slope # # #% [# #] worst omission #
+0028,theories/failed/axis-order.md,order,0.31322763 and 0.31349371,0.31203151 and 0.31178294,085a # # # # cue slope #
+0028,theories/failed/axis-order.md,order,0.46930585 and 0.46793749,0.46817348 and 0.47017678,097a # # # # cue slope #
+0035,theories/failed/earlier-state.md,sign,0.00036648,-0.00247027,motion gains over own [# # # # # #]
+0035,theories/failed/earlier-state.md,order,0.04587446 and 0.04587667,0.04616414 and 0.04587667,# # # # #] cue gains [# # # # # #
+0035,theories/failed/earlier-state.md,order,0.07650743 and 0.08097057,0.08207288 and 0.08097057,D2016_04_12 # # [# # # # # #
+0035,theories/failed/earlier-state.md,order,0.04587446 and 0.04587667,0.04616414 and 0.04587667,[# # # # # #
+0036,experiments/behaviour-labels/README.md,order,0.11 and 0.06,0.12 and 0.37,"level_at_surface, overlap # (dates # to #, n=#) | shifted # (dates # to #, n=#)"
+0036,experiments/behaviour-labels/README.md,order,0.23 and 0.24,0.23 and 0.23,"strokes in deep dives, both sensors see them # (dates # to #, n=#) | shifted # (dates # to #, n=#) / strokes in deep dives, one sensor nearly blind # (dates # t"
+0041,theories/failed/belly-up.md,sign,+0.1,-0.5,"right side up against left side up: gap #%, plus on # of # tags, # dives, two-sided p #"
+0042,theories/current/fourth-turn.md,sign,+0.231506,-0.002714,isolated # on # dates # # gain #
+0042,theories/current/fourth-turn.md,order,4.330337 and 4.333687,4.285884 and 4.284648,Equal dates: # # # gain #
+0043,theories/current/fourth-turn.md,order,4.330337 and 4.333687,4.285884 and 4.284648,Equal dates: # # # gain #
+0057,theories/failed/w02-every-coda.md,order,-0.07383 and -0.07822,-0.07676 and -0.07638,"D2015_04_10: # excursions, # codas, gain # / D2016_04_12: # excursions, # codas, gain #"
+0057,theories/failed/w02-every-coda.md,order,-0.01385 and -0.01275,-0.01185 and -0.01195,"post hoc, without D2015_04_10: gain # (# excursions) / post hoc, without D2016_04_12: gain # (# excursions)"
+0058,theories/failed/w02-every-coda.md,sign,+0.018,-0.031,"rival coefficients (standardized): intercept #, depth #, vz #, pitch #, hspeed #, log_"
+0059,theories/failed/w02-every-coda.md,order,-0.07383 and -0.07822,-0.07676 and -0.07638,D2015_04_10 # / D2016_04_12 #
+0060,theories/current/caller-own-turn.md,sign,-0.1818,+0.7819,D2015_03_31: n=# cue+=# rival=# cue=# gain=# scored
+0060,theories/current/caller-own-turn.md,sign,+0.003,-0.301,"frozen cue model on all # development points: cue coefficient (per unit cue, deg) #; standardized weights const=# turn0=# turn1=# depth=# vspeed=# pitch=# absro"
+0060,theories/current/caller-own-turn.md,sign,+0.149,-0.012,"frozen cue model on all # development points: cue coefficient (per unit cue, deg) #; standardized weights const=# turn0=# turn1=# depth=# vspeed=# pitch=# absro"
+0061,theories/current/caller-own-turn.md,sign,-0.1818,+0.7819,D2015_03_31: n=# cue+=# rival=# cue=# gain=# scored
+0061,theories/current/caller-own-turn.md,sign,+0.003,-0.301,"frozen cue model on all # development points: cue coefficient (per unit cue, deg) #; standardized weights const=# turn0=# turn1=# depth=# vspeed=# pitch=# absro"
+0061,theories/current/caller-own-turn.md,sign,+0.149,-0.012,"frozen cue model on all # development points: cue coefficient (per unit cue, deg) #; standardized weights const=# turn0=# turn1=# depth=# vspeed=# pitch=# absro"
+0061,theories/current/caller-own-turn.md,sign,+0.7895,-0.5561,D2016_05_12: n=# cue+=# rival=# cue=# gain=# ? scored
+0061,theories/current/caller-own-turn.md,sign,+0.8200,-1.2890,null mean # 95th pct # p=#
+0063,theories/current/caller-own-turn.md,sign,+0.7895,-0.5561,per date: D2015_04_01:#(cue #) D2015_04_10:#(cue #) D2016_04_12:#(cue #) D2016_04_24:#(cue #) D2016_05_12:#(cue #) D2016_05_13:#(cue #)
+0063,theories/current/caller-own-turn.md,half,3 of 4,2 of 4,"P2: dev points # (cue #), ? points # (cue #); ? gain # on #/# scored dates; rotation p #"
+0063,theories/current/caller-own-turn.md,sign,+0.0017,-0.0879,per date: D2015_04_01:#(cue #) D2015_04_10:#(cue #) D2016_04_12:#(cue #) D2016_04_24:#(cue #) D2016_05_12:#(cue #) D2016_05_13:#(cue #)
+0063,theories/current/caller-own-turn.md,sign,+0.2199,-0.6061,per date: D2015_04_01:#(cue #) D2015_04_10:#(cue #) D2016_04_12:#(cue #) D2016_04_24:#(cue #) D2016_05_12:#(cue #) D2016_05_13:#(cue #)
+0064,theories/current/caller-own-turn.md,sign,+5.773,-0.909,"D2016_04_24: n=# cue=# mean y #; rival residual all #, cue #, non-cue #; gain #, random-label gain #; contrast # deg"
+0064,theories/current/caller-own-turn.md,sign,+1.024,-0.783,mean gain #; mean random-label gain #; real minus random #
+0064,theories/current/caller-own-turn.md,sign,+0.002,-0.088,"D2015_04_10: gain # -> #, drop # (#% of the summed drop); points < # m #/#, cue points < # m #/#; shallowest point # m"
+0064,theories/current/caller-own-turn.md,order,+0.106 and +0.108,+0.142 and +0.054,"D2015_04_10: gain # -> #, drop # (#% of the summed drop); points < # m #/#, cue points < # m #/#; shallowest point # m"
+0064,theories/current/caller-own-turn.md,order,+1.814 and +1.072,+1.903 and +6.139,"D2015_04_01: placebo #, real #, difference # (#% of the summed #) / D2016_04_24: placebo #, real #, difference # (#% of the summed #)"
+0068,theories/failed/clan-depth.md,sign,-0.000223448,0.000140590,case 085a # sw085a001_2121 # # # # # # # #
+0068,theories/failed/clan-depth.md,order,0.547938 and 0.547907,0.548953 and 0.549218,114b n # REC # positive # negative # cue sd # slope # errors repeat/history/cue # # # gain #
+0070,theories/failed/clan-depth.md,sign,-0.000223448,0.000140590,case 085a # sw085a001_2121 # # # # # # # #
+0070,theories/failed/clan-depth.md,order,0.547938 and 0.547907,0.548953 and 0.549218,114b n # REC # positive # negative # cue sd # slope # errors repeat/history/cue # # # gain #
+0073,theories/failed/clan-pause.md,sign,-0.00014661941542030939,2.2423236796951004e-05,085a # # # # # # # # # #
+0076,theories/failed/click-edge.md,sign,0.00036648387562185244,-0.0024702678990137874,gate # #
+0085,theories/current/coarticulation-depth-audit.md,p,0.024,0.028,continuous_spectral.clean_113_same_bout_forward.ia_vs_aa.boot_dpw_by_bout.p_two_sided=#
+0085,theories/current/coarticulation-depth-audit.md,p,0.01,0.012,continuous_spectral.r_clean_745_forward.ia_vs_aa.boot_dpw_by_bout.p_two_sided=#
+0085,theories/current/coarticulation-depth-audit.md,p,0.0242718,0.0250844,match_audit.r_exact_paired_741_forward.glmm_exact_r_plus_depth_linP_posture.p=#
+0085,theories/current/coarticulation-depth-audit.md,p,0.00963346,0.0108383,match_audit.r_prev_known_clean_722_forward.glmm_exact_r_plus_depth_linP_posture.p=#
+0085,theories/current/coarticulation-depth-audit.md,p,0.00896204,0.0101127,match_audit.r_prev_unflagged_740_forward.glmm_exact_r_plus_depth_linP_posture.p=#
+0088,theories/failed/coda-1134.md,sign,0.00114899,-0.00444817,loss # sw15_078 warn # # # # #
+0088,theories/failed/coda-1134.md,sign,-0.00059420,0.00602305,loss # sw15_090 warn # # # # #
+0088,theories/failed/coda-1134.md,sign,-0.00004498,0.00047095,loss # sw15_090 all # # # # #
+0088,theories/failed/coda-1134.md,sign,-0.00101637,0.00657529,loss # sw15_090 spaced # # # # #
+0088,theories/failed/coda-1134.md,order,0.61332282 and 0.61217383,0.62129782 and 0.62574598,loss # sw15_078 warn # # # # #
+0088,theories/failed/coda-1134.md,order,0.59619135 and 0.59678554,0.62422301 and 0.61819996,loss # sw15_090 warn # # # # #
+0088,theories/failed/coda-1134.md,order,0.58709642 and 0.59678554,0.61888744 and 0.61819996,loss # sw15_090 warn # # # # #
+0089,theories/failed/coda-1134.md,sign,0.00114899,-0.00444817,loss # sw15_078 warn # # # # #
+0089,theories/failed/coda-1134.md,sign,-0.00059420,0.00602305,loss # sw15_090 warn # # # # #
+0089,theories/failed/coda-1134.md,sign,-0.00004498,0.00047095,loss # sw15_090 all # # # # #
+0089,theories/failed/coda-1134.md,sign,-0.00101637,0.00657529,loss # sw15_090 spaced # # # # #
+0089,theories/failed/coda-1134.md,order,0.61332282 and 0.61217383,0.62129782 and 0.62574598,loss # sw15_078 warn # # # # #
+0089,theories/failed/coda-1134.md,order,0.59619135 and 0.59678554,0.62422301 and 0.61819996,loss # sw15_090 warn # # # # #
+0089,theories/failed/coda-1134.md,order,0.58709642 and 0.59678554,0.61888744 and 0.61819996,loss # sw15_090 warn # # # # #
+0090,theories/current/coda-1145.md,order,0.36555831 and 0.35781634,0.36105734 and 0.36116559,loss # sw14_119 cue # # # # #
+0090,theories/current/coda-1145.md,order,0.36555831 and 0.35781634,0.36105734 and 0.36116559,loss # sw14_119 union # # # # #
+0090,theories/current/coda-1145.md,order,0.33634210 and 0.32793728,0.34070607 and 0.34348404,loss # sw15_078 cue # # # # #
+0090,theories/current/coda-1145.md,order,0.33634210 and 0.32634602,0.34070607 and 0.34161989,loss # sw15_078 cue # # # # #
+0090,theories/current/coda-1145.md,order,0.33116722 and 0.33634210,0.34534781 and 0.34070607,loss # sw15_078 cue # # # # #
+0090,theories/current/coda-1145.md,order,0.33634210 and 0.32793728,0.34070607 and 0.34348404,loss # sw15_078 new # # # # #
+0090,theories/current/coda-1145.md,order,0.33634210 and 0.32634602,0.34070607 and 0.34161989,loss # sw15_078 new # # # # #
+0090,theories/current/coda-1145.md,order,0.33116722 and 0.33634210,0.34534781 and 0.34070607,loss # sw15_078 new # # # # #
+0090,theories/current/coda-1145.md,order,0.33634210 and 0.32793728,0.34070607 and 0.34348404,loss # sw15_078 union # # # # #
+0090,theories/current/coda-1145.md,order,0.33634210 and 0.32634602,0.34070607 and 0.34161989,loss # sw15_078 union # # # # #
+0090,theories/current/coda-1145.md,order,0.33116722 and 0.33634210,0.34534781 and 0.34070607,loss # sw15_078 union # # # # #
+0098,theories/current/coda-1381.md,order,0.6539640985311603 and 0.6493144165513624,0.6539640985311603 and 0.6766094403809628,means # # # # # # # # #
+0102,discoveries/compass-repair.md,sign,+0.05,-0.03,# 106b # / # 114b # / # 119b # / #
+0102,discoveries/compass-repair.md,sign,+0.06,-0.02,# 106b # / # 114b # / # 119b # / #
+0102,discoveries/compass-repair.md,sign,+0.05,-0.02,# 106b # / # 114b # / # 119b # / #
+0105,discoveries/compass-repair.md,p,0.0369,0.2845,"headings alike in the last minute, together: rank # (# stays, # by luck), p #"
+0105,discoveries/compass-repair.md,p,0.0235,0.0358,"headings alike in the last minute, apart: rank # (# stays, # by luck), p #"
+0105,discoveries/compass-repair.md,sign,+0,+3,"15_061b/c: # levels # and #, bend to gone # and #"
+0105,discoveries/compass-repair.md,sign,-0,+4,"15_090a/b: # levels # and #, bend to gone # and #, second bent before the first was gone"
+0118,theories/failed/corkscrew.md,sign,+0.00,+0.02,"way up: # ways, # whales, net spin # turns to the left, left in #, two-sided p #"
+0128,theories/current/course-again.md,p,0.0062,0.0176,"one of them shallower: #, by chance # (to #), p #, # moments"
+0128,theories/current/course-again.md,p,0.008,0.0195,"second clocks # s: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #}"
+0128,theories/current/course-again.md,p,0.0155,0.026,"second clocks # s: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #}"
+0128,theories/current/course-again.md,order,+0.179 and +0.195,+0.173 and +0.166,"second clocks # s: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #} / second clocks # s: agreement #, by chance # (to #),"
+0128,theories/current/course-again.md,order,+0.179 and +0.195,+0.173 and +0.162,"second clocks # s: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #} / second clocks # s: agreement #, by chance # (to #),"
+0131,theories/current/course-again.md,p,0.0067,0.0136,"three new pairs, # min: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #}"
+0131,theories/current/course-again.md,p,0.033,0.06,"15_100a and b: agreement #, by chance # (to #), p #, # moments {'100a-b': #}"
+0131,theories/current/course-again.md,p,0.0085,0.0245,"# min: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #}"
+0131,theories/current/course-again.md,p,0.004,0.011,"own weights: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #}"
+0132,theories/current/course-again.md,order,0.103 and 0.095,0.085 and 0.109,"companion: last #, #, # min [# # #]"
+0133,theories/current/course-again.md,p,0.0085,0.0235,"114a for 114b: error less by #%; with the companion's course of another time #% (to #%), p #; by date {'14_114': '#%'}, # forecasts"
+0134,theories/current/course-again.md,p,0.042,0.074,"sw15_100a-b: agreement #, # of # other alignments as large, p #, # moments"
+0136,theories/current/course-again.md,p,0.0446,0.0906,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,p,0.0042,0.0178,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,p,0.0324,0.1212,"the planned news, across it: agreement #, by chance # (to #), p #, # moments {'106a-b': #, '114a-b': #, '100a-b': #}"
+0136,theories/current/course-again.md,sign,-0.03,+0.02,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,sign,-0.04,+0.01,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,sign,+0.009,-0.004,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,order,+0.34 and +0.30,+0.30 and +0.38,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees / turn between the last # and the next #"
+0136,theories/current/course-again.md,order,+0.297 and +0.302,+0.294 and +0.258,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,order,+0.37 and +0.30,+0.37 and +0.38,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # #; median size # degrees"
+0136,theories/current/course-again.md,order,+0.170 and +0.167,+0.152 and +0.160,"turn between the last # and the next # min: #, by chance # (to #), p #, # moments; by pair # # # # # #; median size # degrees / turn between the last # and the "
+0136,theories/current/course-again.md,order,+0.159 and +0.138,+0.128 and +0.129,"the planned news, along the own last course: agreement #, by chance # (to #), p #, # moments {'061b-c': #, '078a-b': #, '078a-c': #, '078b-c': #, '090a-b': #, '"
+0137,theories/current/course-again.md,p,0.011,0.032,"… acc, last # and next # min: #, by chance # (to #), p #, # moments; 106a/b # (# of # shifts as large, p #), 114a/b # (# of # shifts as larg"
+0137,theories/current/course-again.md,p,0.058,0.012,"… acc, last # and next # min: #, by chance # (to #), p #, # moments; 106a/b # (# of # shifts as large, p #), 114a/b # (# of # shifts as larg"
+0137,theories/current/course-again.md,p,0.011,0.033,"… 106a/b # (# of # shifts as large, p #), 114a/b # (# of # shifts as large, p #), 100a/b # (# of # shifts as large, p #)"
+0137,theories/current/course-again.md,p,0.0056,0.016,"… acc, last # and next # min: #, by chance # (to #), p #, # moments; 106a/b # (# of # sh"
+0137,theories/current/course-again.md,p,0.0062,0.0416,"acc, # min without 106a/b: #, p #"
+0137,theories/current/course-again.md,p,0.011,0.033,"… 06a/b # (# of # shifts as large, p #), 114a/b # (# of # shifts as large, p #), 100a/b # (# of # shifts as large, p #)"
+0137,theories/current/course-again.md,p,0.0062,0.0152,"mag, # min without 114a/b: #, p #"
+0140,theories/failed/crest.md,range,-0.00049472 to 0.00017378,-0.00063802 to -5.41e-06,post # # history added zero [# # #] gain slope # # #% [# #] worst omission #
+0140,theories/failed/crest.md,sign,0.00017378,-5.4100e-06,post # # history added zero [# # #] gain slope # # #% [# #] worst omission #
+0140,theories/failed/crest.md,sign,0.00116412,-0.00197698,reverse # # history added zero [# # #] gain slope # # #% [# #] worst omission #
+0141,theories/failed/cumulative-turn.md,sign,0.572030,-14.522711,pair 090b # # # #
+0141,theories/failed/cumulative-turn.md,sign,-15.143587,3.121964,pair 090b # # # #
+0141,theories/failed/cumulative-turn.md,sign,-16.023415,3.562359,pair 090b # # # #
+0141,theories/failed/cumulative-turn.md,order,2.585883 and 2.586193,2.581342 and 2.579294,085a # # # # # # # #
+0141,theories/failed/cumulative-turn.md,order,2.641865 and 2.641650,1.594230 and 1.597803,114b # # # # # # # #
+0141,theories/failed/cumulative-turn.md,order,4.349305 and 4.349179,3.632810 and 3.633720,103a # # # # # # # #
+0141,theories/failed/cumulative-turn.md,order,4.349305 and 4.349179,3.632810 and 3.633720,all # # # # # # # #
+0144,theories/failed/delayed-motion.md,order,0.207609 and 0.209899,0.204034 and 0.204033,matched 114b n # # # spikes # # # center Brier # # gains # # # / matched 061b n # # # spikes # # # center Brier # # gains # # #
+0148,theories/failed/depth-order.md,order,0.20527591 and 0.22519433,0.22771860 and 0.22519433,106a # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.20527591 and 0.22519433,0.22771860 and 0.22519433,106a # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.21796528 and 0.20980552,0.15910633 and 0.20980552,transfer # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.22921920 and 0.20980552,0.16892036 and 0.20980552,transfer # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.21796528 and 0.20980552,0.15910633 and 0.20980552,103a # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.22921920 and 0.20980552,0.16892036 and 0.20980552,103a # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.21796528 and 0.20980552,0.15910633 and 0.20980552,? lookalike # # # # # #/# # #
+0149,theories/failed/depth-order.md,order,0.22921920 and 0.20980552,0.16892036 and 0.20980552,? lookalike # # # # # #/# # #
+0150,theories/failed/depth-order.md,order,0.21796528 and 0.20980552,0.15910633 and 0.20980552,103a0 # # # # # #/# # #
+0150,theories/failed/depth-order.md,order,0.22921920 and 0.20980552,0.16892036 and 0.20980552,103a0 # # # # # #/# # #
+0155,theories/failed/depthcurve.md,sign,0.2524,-0.0489,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,sign,0.1542,-0.1894,thin # # # # # # # # # #
+0155,theories/failed/depthcurve.md,sign,-3.1056,0.5205,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,sign,0.3820,-0.0077,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.04416838 and 0.04436631,0.02847785 and 0.02819751,date 119b # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.44980024 and 0.63232179,0.06343072 and 0.04147634,date 090b # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.44575064 and 0.63232179,0.06314241 and 0.04147634,date 090b # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.20210228 and 0.20261365,0.06241622 and 0.06238570,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.20213983 and 0.20261365,0.06353086 and 0.06238570,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.20196584 and 0.20261365,0.06274264 and 0.06238570,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.20196584 and 0.20210228,0.06274264 and 0.06241622,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.47269850 and 0.47219230,0.04581966 and 0.04598757,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.47379802 and 0.47159588,0.04565315 and 0.04580292,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.47379802 and 0.47219230,0.04565315 and 0.04598757,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.47379802 and 0.47269850,0.04565315 and 0.04581966,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.21801033 and 0.21834691,0.07171593 and 0.07158037,thin # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.21600441 and 0.21834691,0.07168275 and 0.07158037,thin # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.19999229 and 0.20058324,0.06183182 and 0.06174360,clean # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.02093806 and 0.02082912,0.02044345 and 0.02049202,date 100b # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.00203325 and 0.00260220,0.00046042 and 0.00033863,date 133a # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.02119460 and 0.02108535,0.02813011 and 0.02816938,main # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.13614749 and 0.13666953,0.01674180 and 0.01674052,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.13680271 and 0.13666953,0.01672775 and 0.01674052,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.13680271 and 0.13614749,0.01672775 and 0.01674180,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.13651261 and 0.13666953,0.01680636 and 0.01674052,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.13651261 and 0.13680271,0.01680636 and 0.01672775,before # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.00601420 and 0.00636538,0.00313773 and 0.00313062,alternate # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.02204924 and 0.02211831,0.02912757 and 0.02911162,clean # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.02204924 and 0.02209713,0.02912757 and 0.02861406,clean # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.02238955 and 0.02211831,0.02905018 and 0.02911162,clean # # # # # # # # # #
+0155,theories/failed/depthcurve.md,order,0.02238955 and 0.02204924,0.02905018 and 0.02912757,clean # # # # # # # # # #
+0156,theories/failed/depthflow.md,order,0.00996704 and 0.00996500,0.00994426 and 0.00994978,main # # # # # # # # # #
+0156,theories/failed/depthflow.md,order,0.00845940 and 0.00845467,0.00845492 and 0.00845764,thin # # # # # # # # # #
+0156,theories/failed/depthflow.md,order,0.00580837 and 0.00583207,0.00570380 and 0.00569870,main # # # # # # # # # #
+0157,theories/failed/depthreach.md,order,1.29132393 and 1.29099798,1.25688437 and 1.25751399,thin # # # # # # # # # #
+0157,theories/failed/depthreach.md,order,-0.41751536152 and -0.42055529192,-0.36426141002 and -0.36089614853,case 133a # # # # # # # # / case 133a # # # # # # # #
+0157,theories/failed/depthreach.md,order,-0.42130179469 and -0.42406299462,-0.36862537792 and -0.36485379539,case 133a # # # # # # # # / case 133a # # # # # # # #
+0158,theories/failed/depthsign.md,sign,-0.0469,0.0553,clean # # # # # # # # # #
+0158,theories/failed/depthsign.md,order,0.02089188 and 0.02088208,0.02093451 and 0.02094610,clean # # # # # # # # # #
+0158,theories/failed/depthsign.md,order,0.00413644 and 0.00413022,0.00416258 and 0.00416448,before # # # # # # # # # #
+0164,theories/failed/dialect-turn.md,sign,-0.00071479,+0.00004764,isolated dev # # #
+0164,theories/failed/dialect-turn.md,sign,-0.00090697,+0.00001971,omit 078a dev # # #
+0164,theories/failed/dialect-turn.md,sign,-0.00010744,+0.00038618,reverse dev # # #
+0164,theories/failed/dialect-turn.md,sign,-0.00055921,+0.00004633,clock # dev # # #
+0175,theories/failed/even-pitch.md,order,10.451231 and 10.187162,10.264263 and 10.265552,main # [# # # # # # #
+0175,theories/failed/even-pitch.md,order,10.451231 and 10.187162,10.264263 and 10.265552,tight # [# # # # # # #
+0180,theories/failed/expected-entry.md,order,0.1904998118 and 0.1902299388,0.1900825105 and 0.1911153416,row 061b sw061b002_14375 # # # - # # # # # # # # # # # / row 061b sw061b002_14375 # # # - # # # # # # # # # # #
+0186,theories/current/expected-turn.md,order,0.15005924 and 0.15023792,0.14982694 and 0.14974103,verified # date means [# #]
+0190,theories/failed/fifth-rank.md,range,-0.86080313 to 2.68685317,0.21315429 to 3.35114031,gain % # wins # #% bootstrap [# #]
+0190,theories/failed/fifth-rank.md,sign,-0.86080313,0.21315429,gain % # wins # #% bootstrap [# #]
+0190,theories/failed/fifth-rank.md,sign,-0.1220967742618706,0.061218805714002844,refit H H+rank gain % # # #
+0190,theories/failed/fifth-rank.md,sign,-0.32283189022024317,1.6270625182011833,earlier H H+rank gain % # # #
+0190,theories/failed/fifth-rank.md,order,0.4192523 and 0.4060700,0.2571060 and 0.2695878,106a # # nan # # # # # # # #
+0190,theories/failed/fifth-rank.md,order,0.6281743 and 0.6291064,0.6263198 and 0.6207560,085a # # # # # # # # # # #
+0190,theories/failed/fifth-rank.md,order,0.62360682 and 0.54261825,0.53297426 and 0.55183468,prior H H+rank rotated # # # #
+0190,theories/failed/fifth-rank.md,order,0.61645057 and 0.54261825,0.52376882 and 0.55183468,prior H H+rank rotated # # # #
+0190,theories/failed/fifth-rank.md,order,0.62645002 and 0.54261825,0.53603876 and 0.55183468,prior H H+rank rotated # # # #
+0191,theories/failed/fifth-rank.md,range,-0.86080313 to 2.68685317,0.21315429 to 3.35114031,gain % # wins # #% bootstrap [# #]
+0191,theories/failed/fifth-rank.md,sign,-0.86080313,0.21315429,gain % # wins # #% bootstrap [# #]
+0191,theories/failed/fifth-rank.md,sign,-0.1220967742618706,0.061218805714002844,refit H H+rank gain % # # #
+0191,theories/failed/fifth-rank.md,sign,-0.32283189022024317,1.6270625182011833,earlier H H+rank gain % # # #
+0191,theories/failed/fifth-rank.md,order,0.4192523 and 0.4060700,0.2571060 and 0.2695878,106a # # nan # # # # # # # #
+0191,theories/failed/fifth-rank.md,order,0.6281743 and 0.6291064,0.6263198 and 0.6207560,085a # # # # # # # # # # #
+0191,theories/failed/fifth-rank.md,order,0.62360682 and 0.54261825,0.53297426 and 0.55183468,prior H H+rank rotated # # # #
+0191,theories/failed/fifth-rank.md,order,0.61645057 and 0.54261825,0.52376882 and 0.55183468,prior H H+rank rotated # # # #
+0191,theories/failed/fifth-rank.md,order,0.62645002 and 0.54261825,0.53603876 and 0.55183468,prior H H+rank rotated # # # #
+0203,theories/failed/heading-audit.md,order,0.480607 and 0.433782,0.419531 and 0.444962,later # # # # # # # # # # # steep share # / later # # # # # # # # # # # steep share #
+0203,theories/failed/heading-audit.md,order,0.480607 and 0.433782,0.412388 and 0.444962,later # # # # # # # # # # # steep share # / later # # # # # # # # # # # steep share #
+0205,theories/current/heard-call.md,p,0.0087,0.0266,Without 15_061 n= # largest distance # (#% limit #) p=# unusual pitch #
+0206,theories/current/heard-call.md,p,0.0377,0.018,"after minus before, keeping whole tags together p=#, whole dates p=#"
+0206,theories/current/heard-call.md,p,0.0491,0.0606,"after, keeping whole tags together p=#, whole dates p=#"
+0206,theories/current/heard-call.md,sign,+0.000,+0.008,"axis swing # [#, #] turn #: #"
+0206,theories/current/heard-call.md,order,+0.045 and +0.040,+0.011 and +0.040,"roll # [#, #] turn #: # / mean vigour # [#, #] vigour #: #"
+0207,theories/current/heard-call.md,p,0.0377,0.018,"largest change across the call, p by whole dates #. With the clock moved:"
+0207,theories/current/heard-call.md,p,0.0393,0.018,# s p=# rotation #-# s #
+0207,theories/current/heard-call.md,p,0.0377,0.5879,# s p=# rotation #-# s #
+0207,theories/current/heard-call.md,p,0.0297,0.0129,# s p=# unusual pitch #
+0207,theories/current/heard-call.md,p,0.0507,0.0188,# s p=# unusual pitch #
+0207,theories/current/heard-call.md,p,0.0959,0.0167,# s p=# unusual vertical speed #
+0207,theories/current/heard-call.md,p,0.0469,0.0809,# s p=# unusual vertical speed #
+0207,theories/current/heard-call.md,sign,+12,-2,# s p=# unusual pitch #
+0207,theories/current/heard-call.md,sign,-18,+12,# s p=# unusual pitch #
+0207,theories/current/heard-call.md,sign,-6,+20,# s p=# rotation #-# s #
+0210,theories/failed/heard-coda-surfacing.md,sign,-0.000035,+0.000032,D2015_03_19: n=# cue+=# y=# base=# cue=# gain=# H coef(std)=# [scored]
+0210,theories/failed/heard-coda-surfacing.md,sign,+0.000220,-0.000048,D2015_04_01: n=# cue+=# y=# base=# cue=# gain=# H coef(std)=# [scored]
+0210,theories/failed/heard-coda-surfacing.md,sign,-0.000146,+0.000264,D2016_04_12: n=# cue+=# y=# base=# cue=# gain=# H coef(std)=# [scored]
+0210,theories/failed/heard-coda-surfacing.md,sign,+0.007000,-0.000921,D2015_03_19: n=# F+=# gainF=# H+=# gainH=#
+0210,theories/failed/heard-coda-surfacing.md,sign,+0.000000,+0.000001,D2015_04_10: n=# F+=# gainF=# H+=# gainH=#
+0210,theories/failed/heard-coda-surfacing.md,sign,-0.000396,+0.000201,on the primary scored dates: placebo gain #; cue gain on the same points #
+0210,theories/failed/heard-coda-surfacing.md,sign,+0.000049,-0.000078,without D2014_04_16 (cue+ share #): gain # (#/#)
+0210,theories/failed/heard-coda-surfacing.md,half,4 of 7,2 of 7,without D2014_04_16 (cue+ share #): gain # (#/#)
+0210,theories/failed/heard-coda-surfacing.md,half,1 of 7,4 of 7,without D2015_03_26 (cue+ share #): gain # (#/#)
+0211,theories/failed/heard-coda-surfacing.md,sign,-0.000035,+0.000032,D2015_03_19: n=# cue+=# y=# base=# cue=# gain=# H coef(std)=# [scored]
+0211,theories/failed/heard-coda-surfacing.md,sign,+0.000220,-0.000048,D2015_04_01: n=# cue+=# y=# base=# cue=# gain=# H coef(std)=# [scored]
+0211,theories/failed/heard-coda-surfacing.md,sign,-0.000146,+0.000264,D2016_04_12: n=# cue+=# y=# base=# cue=# gain=# H coef(std)=# [scored]
+0211,theories/failed/heard-coda-surfacing.md,sign,+0.007000,-0.000921,D2015_03_19: n=# F+=# gainF=# H+=# gainH=#
+0211,theories/failed/heard-coda-surfacing.md,sign,+0.000000,+0.000001,D2015_04_10: n=# F+=# gainF=# H+=# gainH=#
+0211,theories/failed/heard-coda-surfacing.md,sign,-0.000396,+0.000201,on the primary scored dates: placebo gain #; cue gain on the same points #
+0211,theories/failed/heard-coda-surfacing.md,sign,+0.000049,-0.000078,without D2014_04_16 (cue+ share #): gain # (#/#)
+0211,theories/failed/heard-coda-surfacing.md,half,4 of 7,2 of 7,without D2014_04_16 (cue+ share #): gain # (#/#)
+0211,theories/failed/heard-coda-surfacing.md,half,1 of 7,4 of 7,without D2015_03_26 (cue+ share #): gain # (#/#)
+0211,theories/failed/heard-coda-surfacing.md,sign,+0.000063,-0.000332,D2015_03_19: n=# P+=# gainP=# gainH=#
+0211,theories/failed/heard-coda-surfacing.md,sign,-0.000035,+0.000088,D2015_03_31: n=# P+=# gainP=# gainH=#
+0211,theories/failed/heard-coda-surfacing.md,sign,-0.000002,+0.000003,D2015_04_10: n=# P+=# gainP=# gainH=#
+0212,theories/failed/heard-coda-surfacing.md,sign,-0.000033,+0.000033,#: gain #
+0212,theories/failed/heard-coda-surfacing.md,sign,+0.000220,-0.000048,#: gain #
+0212,theories/failed/heard-coda-surfacing.md,sign,-0.000146,+0.000264,#: gain #
+0212,theories/failed/heard-coda-surfacing.md,half,2 of 7,4 of 7,without #: # (#/#)
+0212,theories/failed/heard-coda-surfacing.md,sign,+0.000049,-0.000078,without #: # (#/#)
+0212,theories/failed/heard-coda-surfacing.md,half,4 of 7,2 of 7,without #: # (#/#)
+0216,theories/failed/hydroaxis.md,sign,0.0129714982,-0.0010679838,main H2 # # # # # # # #
+0216,theories/failed/hydroaxis.md,order,0.0586938116 and 0.0587014261,0.0584481127 and 0.0584474885,main H2 # # # # # # # #
+0216,theories/failed/hydroaxis.md,order,0.0976159689 and 0.0972232114,0.0969951318 and 0.0972232114,main H3 # # # # # # # #
+0216,theories/failed/hydroaxis.md,order,0.0964755379 and 0.1003005946,0.1435392089 and 0.0999337347,before H3 # # # # # # # #
+0216,theories/failed/hydroaxis.md,order,0.0964755379 and 0.0997553251,0.1435392089 and 0.0993801249,before H3 # # # # # # # #
+0216,theories/failed/hydroaxis.md,order,0.0964755379 and 0.0995578384,0.1435392089 and 0.0991838268,before H3 # # # # # # # #
+0216,theories/failed/hydroaxis.md,order,0.0703090275 and 0.0699910115,0.0669720811 and 0.0705317475,clean H2 # # # # # # # # / clean H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,0.6116315706,-0.7811496076,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,1.2842434179,-0.1943510178,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,0.6659910910,-0.0172959632,clean H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,0.1358751901,-1.2678242121,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,0.0747450931,-1.7189741921,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,0.1651191411,-1.0544598819,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,-0.1568812245,0.2090304021,main H2 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,-5.2048535781,0.3959037857,main H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,-2.3127062578,1.8088042846,main H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,sign,-0.9814922528,1.0544301370,clean H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,65.7938314505 and 66.1987237443,63.1809247454 and 62.6912125843,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,66.6727059735 and 65.7938314505,62.9948972229 and 63.1809247454,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,0.1040645503 and 0.1026062224,0.0876994144 and 0.0958507436,main H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,38.4242288470 and 38.4765088766,47.1560909825 and 46.5657195160,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,38.7975611408 and 38.4242288470,46.5714720455 and 47.1560909825,main H1 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,0.0661195385 and 0.0628483728,0.0641307868 and 0.0643856922,main H3 # # # # # # # #
+0217,theories/failed/hydrocue.md,order,0.0627178500 and 0.0661195385,0.0643501138 and 0.0641307868,main H3 # # # # # # # #
+0242,theories/failed/incoming-rotation.md,order,0.23371056 and 0.23294266,0.22129633 and 0.23238362,078a # incoming # history/source [# #] / 090b # incoming # history/source [# #]
+0242,theories/failed/incoming-rotation.md,order,0.23261932 and 0.23294266,0.23241161 and 0.23238362,090b # incoming # history/source [# #]
+0244,theories/failed/incoming-rotation.md,order,0.23371056 and 0.23294266,0.22129633 and 0.23238362,078a # # # # [# # #] [# # #] / 090b # # # # [# # #] [# # #]
+0244,theories/failed/incoming-rotation.md,order,0.23261932 and 0.23294266,0.23241161 and 0.23238362,090b # # # # [# # #] [# # #]
+0244,theories/failed/incoming-rotation.md,order,0.23387118 and 0.23262826,0.22236809 and 0.23241792,078a # # # # [# # #] [# # #] / 090b # # # # [# # #] [# # #]
+0245,theories/failed/incoming-rotation.md,sign,+0.07860,-0.16548,all repeat=# history=# source=# saved=# (#%)
+0245,theories/failed/incoming-rotation.md,sign,+0.000686732,-0.001434462,incoming repeat=# history=# source=# saved=# (#%)
+0245,theories/failed/incoming-rotation.md,order,0.22407017 and 0.22418496,0.22534413 and 0.22454485,100b # # # # [# # #] [# # #]
+0245,theories/failed/incoming-rotation.md,order,0.41174044 and 0.41394888,0.53270176 and 0.53217037,134a # # # # [# # #] [# # #]
+0245,theories/failed/incoming-rotation.md,order,0.09773265 and 0.09931303,0.10053499 and 0.09931303,097a # # # # [# # #] [# # #]
+0245,theories/failed/incoming-rotation.md,order,0.09870203 and 0.09931303,0.10087987 and 0.09931303,097a # # # # [# # #] [# # #]
+0245,theories/failed/incoming-rotation.md,order,0.23029917 and 0.23000208,0.22988249 and 0.23029579,100b # # # # [# # #] [# # #]
+0246,theories/failed/incoming-rotation.md,order,0.23371056 and 0.23294266,0.22129633 and 0.23238362,078a # # # # [# # #] [# # #] / 090b # # # # [# # #] [# # #]
+0246,theories/failed/incoming-rotation.md,order,0.23261932 and 0.23294266,0.23241161 and 0.23238362,090b # # # # [# # #] [# # #]
+0246,theories/failed/incoming-rotation.md,order,0.23387118 and 0.23262826,0.22236809 and 0.23241792,078a # # # # [# # #] [# # #] / 090b # # # # [# # #] [# # #]
+0247,theories/failed/incoming-rotation.md,sign,+0.07860,-0.16548,all repeat=# history=# source=# saved=# (#%)
+0247,theories/failed/incoming-rotation.md,sign,+0.000686732,-0.001434462,incoming repeat=# history=# source=# saved=# (#%)
+0247,theories/failed/incoming-rotation.md,order,0.22407017 and 0.22418496,0.22534413 and 0.22454485,100b # # # # [# # #] [# # #]
+0247,theories/failed/incoming-rotation.md,order,0.41174044 and 0.41394888,0.53270176 and 0.53217037,134a # # # # [# # #] [# # #]
+0247,theories/failed/incoming-rotation.md,order,0.09773265 and 0.09931303,0.10053499 and 0.09931303,097a # # # # [# # #] [# # #]
+0247,theories/failed/incoming-rotation.md,order,0.09870203 and 0.09931303,0.10087987 and 0.09931303,097a # # # # [# # #] [# # #]
+0247,theories/failed/incoming-rotation.md,order,0.23029917 and 0.23000208,0.22988249 and 0.23029579,100b # # # # [# # #] [# # #]
+0250,theories/failed/intervening.md,half,8 of 14,7 of 14,post 119a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,sign,-3.307,+0.570,"post date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0250,theories/failed/intervening.md,half,13 of 24,10 of 24,back 078a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,half,1 of 3,2 of 3,thin 106a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,half,2 of 6,4 of 6,pulse 114b train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,half,4 of 9,5 of 9,pulse 078a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,half,1 of 6,5 of 6,spacing 106a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,half,7 of 14,8 of 14,spacing 119a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,sign,-1.847,+0.930,"spacing date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0250,theories/failed/intervening.md,sign,-1.026,+0.599,complete 106a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,half,2 of 6,5 of 6,complete 106a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,sign,-2.568,+0.208,"complete date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0250,theories/failed/intervening.md,half,7 of 13,5 of 13,adjacent 078a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0250,theories/failed/intervening.md,order,0.3700624 and 0.3582167,0.3757652 and 0.3779192,"post date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0250,theories/failed/intervening.md,order,0.3036521 and 0.3005685,0.3296584 and 0.3316463,complete 106a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0251,theories/failed/intervening.md,range,-0.122 to 0.015,0.257 to 0.552,"back date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0251,theories/failed/intervening.md,half,9 of 21,13 of 21,back 090a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0251,theories/failed/intervening.md,sign,-0.042,+0.405,"back date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0251,theories/failed/intervening.md,half,4 of 4,2 of 4,"back date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0251,theories/failed/intervening.md,half,4 of 9,5 of 9,adjacent 090a train=# ABA/BAA=#/# MSE=#/# gain=#% beta=# improved=#/#
+0251,theories/failed/intervening.md,half,2 of 4,4 of 4,"adjacent date MSE=#/# gain=#% delete=[#,#]% two-sided flips=#/#"
+0252,theories/failed/intervening.md,sign,-3.307,+0.570,raw #/# gain=#%
+0252,theories/failed/intervening.md,order,2.85677 and 2.79834,2.98887 and 2.99153,clipped MAE in degrees [# #]
+0252,theories/failed/intervening.md,order,0.3700624 and 0.3582167,0.3757652 and 0.3779192,raw #/# gain=#%
+0259,theories/current/joint-quiet.md,sign,+0.0010,-0.0037,"equal-date # vs #, gain #; per-date gains {'#': #, '#': #, '#': #, '#': #}"
+0262,theories/failed/label-dispute.md,sign,-1.6168416053547732e-05,3.3050908402550193e-06,leave-one-score range # # null central #% [# #] rank #
+0266,theories/current/late-click.md,half,10 of 21,11 of 21,"late click without a pause against an even one turn: #% (# to #), above zero in # of # tags"
+0268,theories/failed/later-motion.md,sign,-0.0099434,2.56e-06,test fast # wins # # # # # drop # #
+0268,theories/failed/later-motion.md,order,0.49672335 and 0.49158886,0.49397763 and 0.49600671,test all # #
+0268,theories/failed/later-motion.md,order,0.51849088 and 0.50854748,0.51521701 and 0.51521958,test fast # wins # # # # # drop # #
+0268,theories/failed/later-motion.md,order,0.49396957 and 0.48640618,0.49111948 and 0.49323674,earlier fast # wins # # # # # drop # #
+0268,theories/failed/later-motion.md,order,0.55422482 and 0.54574885,0.54952995 and 0.55148788,later fast # wins # # # # # drop # #
+0269,theories/failed/later-motion.md,sign,-0.0099434,2.56e-06,test fast # wins # # # # # drop # #
+0269,theories/failed/later-motion.md,sign,-0.00511114,0.0060213,tag_screened_mixed fast # wins # # # # # drop # #
+0269,theories/failed/later-motion.md,order,0.49672335 and 0.49158886,0.49397763 and 0.49600671,test all # #
+0269,theories/failed/later-motion.md,order,0.51849088 and 0.50854748,0.51521701 and 0.51521958,test fast # wins # # # # # drop # #
+0269,theories/failed/later-motion.md,order,0.49396957 and 0.48640618,0.49111948 and 0.49323674,earlier fast # wins # # # # # drop # #
+0269,theories/failed/later-motion.md,order,0.55422482 and 0.54574885,0.54952995 and 0.55148788,later fast # wins # # # # # drop # #
+0287,theories/failed/listener-clock.md,sign,-0.00021528,+0.00028070,deeper/total # # fast # # Brier # # gain #
+0291,theories/failed/local-motion.md,sign,0.00896956,-5.27294012e-04,by date [[# # #]
+0291,theories/failed/local-motion.md,sign,0.01929546,-5.07089970e-03,[# # #]] slopes [[# # #]
+0293,theories/failed/local-turn.md,sign,3.097429127563189e-05,-0.00017652105588251098,prior #
+0293,theories/failed/local-turn.md,sign,5.477603859412256e-05,-0.00025176329296480466,omit 078a #
+0296,theories/failed/lull-timing.md,range,-0.00948953 to -0.00035598,-0.00890609 to 0.00022352,exact interval on the phase average [# #]
+0296,theories/failed/lull-timing.md,sign,-0.00035598,0.00022352,exact interval on the phase average [# #]
+0296,theories/failed/lull-timing.md,order,-0.005311726 and -0.005101815,-0.004687057 and -0.005008136,fixed_gain # # # # # / fixed_omit_103a # # # # #
+0300,theories/failed/matched-turn.md,order,0.58481349 and 0.58009968,0.60142526 and 0.61292737,106a # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,sign,+0.133558137,-0.017223476,103a # # - # # # # # # # # # #
+0301,theories/failed/matched-turn.md,order,0.58481349 and 0.58009968,0.60142526 and 0.61292737,106a # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.78740410 and 0.85184310,0.63613983 and 0.46210204,103a # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.74266787 and 0.85184310,0.55548827 and 0.46210204,103a # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.76522678 and 0.85184310,0.58664843 and 0.46210204,103a # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.78740410 and 0.85184310,0.63613983 and 0.46210204,transfer # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.74266787 and 0.85184310,0.55548827 and 0.46210204,transfer # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.76522678 and 0.85184310,0.58664843 and 0.46210204,transfer # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.78740410 and 0.85184310,0.63613983 and 0.46210204,curved transfer # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.78740410 and 0.85184310,0.63613983 and 0.46210204,wearer transfer # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.74266787 and 0.85184310,0.55548827 and 0.46210204,wearer transfer # wins # ties # # # # # gain # (#%)
+0301,theories/failed/matched-turn.md,order,0.76522678 and 0.85184310,0.58664843 and 0.46210204,wearer transfer # wins # ties # # # # # gain # (#%)
+0304,theories/failed/memory-or-dive.md,order,+0.063 and +0.073,+0.067 and +0.067,"leaving out each day, gain with phase: # # # # # # # # # # #"
+0321,theories/current/motion-context.md,sign,0.0002663287,-0.0024016216,gain all alternate radius history # # # # # #
+0321,theories/current/motion-context.md,sign,0.0035850626,-0.0002235699,gain all alternate radius history # # # # # #
+0321,theories/current/motion-context.md,sign,-0.0001547931,0.0005557157,gain all alternate return history # # # # # #
+0321,theories/current/motion-context.md,sign,-0.0015938345,0.0017415541,gain all alternate cross history # # # # # #
+0321,theories/current/motion-context.md,sign,-0.0003508498,0.0033875335,gain all alternate cross history # # # # # #
+0321,theories/current/motion-context.md,order,0.1612203062 and 0.1620689239,0.1582951453 and 0.1582287563,mean all original return # # # # # # # # #
+0321,theories/current/motion-context.md,order,0.1612203062 and 0.1621640772,0.1582951453 and 0.1582900644,mean all original return # # # # # # # # #
+0321,theories/current/motion-context.md,order,0.0858185201 and 0.0874123546,0.1004237047 and 0.0986821506,mean all alternate cross # # # # # # # # #
+0321,theories/current/motion-context.md,order,0.0866365334 and 0.0874123546,0.0991478033 and 0.0986821506,mean all alternate cross # # # # # # # # #
+0321,theories/current/motion-context.md,order,0.0866365334 and 0.0858185201,0.0991478033 and 0.1004237047,mean all alternate cross # # # # # # # # #
+0321,theories/current/motion-context.md,order,0.1094798476 and 0.0957712028,0.1075749877 and 0.1114907107,mean first alternate radius # # # # # # # # #
+0322,theories/current/motion-context.md,order,0.1596162362 and 0.1604522944,0.1563069739 and 0.1562566151,posthoc clipped all original return # # #
+0322,theories/current/motion-context.md,order,0.0858185201 and 0.0874123546,0.1004237047 and 0.0986821506,posthoc clipped all alternate cross # # #
+0322,theories/current/motion-context.md,order,0.0866365334 and 0.0874123546,0.0991478033 and 0.0986821506,posthoc clipped all alternate cross # # #
+0322,theories/current/motion-context.md,order,0.0866365334 and 0.0858185201,0.0991478033 and 0.1004237047,posthoc clipped all alternate cross # # #
+0323,theories/failed/motion-links.md,sign,0.021983383535886733,-0.0006607484758581542,day wearer ? pitch-concordance D2014_04_29 # # # # # # #
+0323,theories/failed/motion-links.md,sign,-0.19031844953823523,0.6411458278993956,"miss wearer ? pressure-concordance # D2015_03_26 (#, #) # # #"
+0323,theories/failed/motion-links.md,sign,0.019151208709749786,-0.0031226746075918707,summary wearer ? pitch-concordance # # # # # # # # # # # ?
+0323,theories/failed/motion-links.md,sign,0.0031330416238574766,-0.0005473480347568077,summary wearer ? roll-joint # # # # # # # # # # # ?
+0323,theories/failed/motion-links.md,order,0.03489657181519648 and 0.03264788670452265,0.03489657181519648 and 0.03930055995981788,day wearer ? pressure-overlap D2014_04_16 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.09125749705367554 and 0.09221234495979376,0.09125749705367554 and 0.08577942784669039,day wearer ? pressure-overlap D2014_04_29 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.06700020368957328 and 0.06675203493045818,0.06096218958735036 and 0.06135569750084499,day wearer ? pressure-overlap D2015_03_31 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.06692895570996137 and 0.06675203493045818,0.06108336475012648 and 0.06135569750084499,day wearer ? pressure-overlap D2015_03_31 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.06692895570996137 and 0.06700020368957328,0.06108336475012648 and 0.06096218958735036,day wearer ? pressure-overlap D2015_03_31 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.05002489485847219 and 0.08258905703331762,0.05002489485847219 and 0.04726780911207123,day wearer ? pressure-overlap D2015_04_07 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.05812078524607131 and 0.05645588218572073,0.05812078524607131 and 0.06691453239091982,day wearer ? pressure-overlap D2015_04_10 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.05812078524607131 and 0.05725776142631733,0.05812078524607131 and 0.06840137596547793,day wearer ? pressure-overlap D2015_04_10 # # # # # # #
+0323,theories/failed/motion-links.md,order,0.32232708864433157 and 0.32352188895456124,0.33456921255418787 and 0.33435245915775486,summary wearer ? pressure-lag # # # # # # # # # # # ?
+0323,theories/failed/motion-links.md,order,0.014082268638441012 and 0.014101134883007328,0.014187842373415313 and 0.014119292492105476,summary wearer ? pressure-joint # # # # # # # # # # # ?
+0323,theories/failed/motion-links.md,order,0.22337856065062958 and 0.22445813990554228,0.21459104033890028 and 0.21406141318440006,summary wearer ? pitch-lag # # # # # # # # # # # ?
+0323,theories/failed/motion-links.md,order,0.24909904909904912 and 0.27247955715886935,0.21384048050714713 and 0.21048032552103021,summary wearer ? roll-concordance # # # # # # # # # # # ?
+0324,theories/failed/motion-links.md,sign,-0.2155472105100087,0.2606792820242153,"miss wearer ? pressure-concordance # D2015_03_26 (#, #) # # #"
+0324,theories/failed/motion-links.md,sign,-0.21009664451482188,0.5066114541715926,"miss wearer ? pressure-concordance # D2015_03_26 (#, #) # # #"
+0327,theories/current/motion-transfer-test.md,sign,0.0014665759,-0.0003937932,gain nearest all alternate history # # # # # #
+0327,theories/current/motion-transfer-test.md,sign,-0.0012206759,0.0004206992,gain nearest all omitted history # # # # # #
+0327,theories/current/motion-transfer-test.md,sign,0.0030010773,-0.0002669474,gain nearest first alternate third # # # # # #
+0327,theories/current/motion-transfer-test.md,sign,-0.0009995037,0.0002482624,gain linear all omitted history # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1488733262 and 0.1488070344,0.1444759649 and 0.1447287722,date nearest all original D2014_04_29 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1661959253 and 0.1663345079,0.1677245037 and 0.1677186683,date nearest all original D2015_03_19 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1619673748 and 0.1599572215,0.1481705976 and 0.1484390937,date nearest all original D2015_03_31 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1572511069 and 0.1599572215,0.1493324312 and 0.1484390937,date nearest all original D2015_03_31 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1572511069 and 0.1619673748,0.1493324312 and 0.1481705976,date nearest all original D2015_03_31 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1600274432 and 0.1619673748,0.1492944934 and 0.1481705976,date nearest all original D2015_03_31 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1600274432 and 0.1572511069,0.1492944934 and 0.1493324312,date nearest all original D2015_03_31 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1191794623 and 0.1204397502,0.0995655267 and 0.0986046719,date nearest all original D2015_04_01 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1191794623 and 0.1203794885,0.0995655267 and 0.0983798615,date nearest all original D2015_04_01 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1037257274 and 0.1046876043,0.0935736341 and 0.0934330861,date nearest all original D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1037257274 and 0.1043880609,0.0935736341 and 0.0929068038,date nearest all original D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1416074684 and 0.1420697969,0.1357625835 and 0.1356600935,mean nearest all original # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0485532377 and 0.0608353228,0.0577519495 and 0.0500931755,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0607030334 and 0.0485532377,0.0488003548 and 0.0577519495,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0538697758 and 0.0485532377,0.0492608373 and 0.0577519495,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0538697758 and 0.0607030334,0.0492608373 and 0.0488003548,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0543753489 and 0.0608353228,0.0519377139 and 0.0500931755,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0543753489 and 0.0485532377,0.0519377139 and 0.0577519495,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0543753489 and 0.0607030334,0.0519377139 and 0.0488003548,date nearest all alternate D2014_04_16 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0336204111 and 0.0323089165,0.0272478748 and 0.0279341921,date nearest all alternate D2014_04_24 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1367814254 and 0.1295344995,0.1376703125 and 0.1393240622,date nearest all alternate D2015_03_31 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1200388033 and 0.1199563931,0.1232846015 and 0.1238738781,date nearest all alternate D2015_04_01 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1203279832 and 0.1199563931,0.1238696882 and 0.1238738781,date nearest all alternate D2015_04_01 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1152777595 and 0.1155586215,0.1208528279 and 0.1163804457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1152777595 and 0.1152930242,0.1208528279 and 0.1101350457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1155659302 and 0.1155586215,0.1052788571 and 0.1163804457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1155659302 and 0.1152930242,0.1052788571 and 0.1101350457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1155659302 and 0.1152777595,0.1052788571 and 0.1208528279,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1153789046 and 0.1152777595,0.1114016397 and 0.1208528279,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1153789046 and 0.1155659302,0.1114016397 and 0.1052788571,date nearest all alternate D2015_04_10 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0924126894 and 0.0938861851,0.0988200884 and 0.0980121684,mean nearest all alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0937619935 and 0.0923190639,0.0962890743 and 0.0979179188,mean nearest all alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0937619935 and 0.0924126894,0.0962890743 and 0.0988200884,mean nearest all alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0922554207 and 0.0937619935,0.0976491299 and 0.0962890743,mean nearest all alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.2139676881 and 0.2127470123,0.2113335127 and 0.2117542119,date nearest all omitted D2016_05_13 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.2116344204 and 0.2127470123,0.2120914834 and 0.2117542119,date nearest all omitted D2016_05_13 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.2116344204 and 0.2139676881,0.2120914834 and 0.2113335127,date nearest all omitted D2016_05_13 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.2143308285 and 0.2127470123,0.2108806495 and 0.2117542119,date nearest all omitted D2016_05_13 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.2143308285 and 0.2139676881,0.2108806495 and 0.2113335127,date nearest all omitted D2016_05_13 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.2143308285 and 0.2116344204,0.2108806495 and 0.2120914834,date nearest all omitted D2016_05_13 # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0973227896 and 0.0957712028,0.1090989815 and 0.1114907107,mean nearest first alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0965580766 and 0.0957712028,0.1092574979 and 0.1114907107,mean nearest first alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0965580766 and 0.0973227896,0.1092574979 and 0.1090989815,mean nearest first alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0963998627 and 0.0957712028,0.1081050325 and 0.1114907107,mean nearest first alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.0963998627 and 0.0933987854,0.1081050325 and 0.1083719799,mean nearest first alternate # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1608837202 and 0.1615544307,0.1617720529 and 0.1592451073,mean nearest first omitted # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1609712951 and 0.1615544307,0.1596974949 and 0.1592451073,mean nearest first omitted # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1609712951 and 0.1608837202,0.1596974949 and 0.1617720529,mean nearest first omitted # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1608678541 and 0.1615544307,0.1603412185 and 0.1592451073,mean nearest first omitted # # # # # # # # # # #
+0327,theories/current/motion-transfer-test.md,order,0.1608678541 and 0.1609712951,0.1603412185 and 0.1596974949,mean nearest first omitted # # # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1488733262 and 0.1488070344,0.1444759649 and 0.1447287722,date nearest all original D2014_04_29 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1661959253 and 0.1663345079,0.1677245037 and 0.1677186683,date nearest all original D2015_03_19 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1619673748 and 0.1599572215,0.1481705976 and 0.1484390937,date nearest all original D2015_03_31 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1572511069 and 0.1599572215,0.1493324312 and 0.1484390937,date nearest all original D2015_03_31 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1572511069 and 0.1619673748,0.1493324312 and 0.1481705976,date nearest all original D2015_03_31 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1600274432 and 0.1619673748,0.1492944934 and 0.1481705976,date nearest all original D2015_03_31 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1600274432 and 0.1572511069,0.1492944934 and 0.1493324312,date nearest all original D2015_03_31 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1191794623 and 0.1204397502,0.0995655267 and 0.0986046719,date nearest all original D2015_04_01 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1191794623 and 0.1203794885,0.0995655267 and 0.0983798615,date nearest all original D2015_04_01 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1037257274 and 0.1046876043,0.0935736341 and 0.0934330861,date nearest all original D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1037257274 and 0.1043880609,0.0935736341 and 0.0929068038,date nearest all original D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0485532377 and 0.0608353228,0.0577519495 and 0.0500931755,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0607030334 and 0.0485532377,0.0488003548 and 0.0577519495,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0538697758 and 0.0485532377,0.0492608373 and 0.0577519495,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0538697758 and 0.0607030334,0.0492608373 and 0.0488003548,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0543753489 and 0.0608353228,0.0519377139 and 0.0500931755,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0543753489 and 0.0485532377,0.0519377139 and 0.0577519495,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0543753489 and 0.0607030334,0.0519377139 and 0.0488003548,date nearest all alternate D2014_04_16 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.0336204111 and 0.0323089165,0.0272478748 and 0.0279341921,date nearest all alternate D2014_04_24 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1367814254 and 0.1295344995,0.1376703125 and 0.1393240622,date nearest all alternate D2015_03_31 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1200388033 and 0.1199563931,0.1232846015 and 0.1238738781,date nearest all alternate D2015_04_01 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1203279832 and 0.1199563931,0.1238696882 and 0.1238738781,date nearest all alternate D2015_04_01 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1152777595 and 0.1155586215,0.1208528279 and 0.1163804457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1152777595 and 0.1152930242,0.1208528279 and 0.1101350457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1155659302 and 0.1155586215,0.1052788571 and 0.1163804457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1155659302 and 0.1152930242,0.1052788571 and 0.1101350457,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1155659302 and 0.1152777595,0.1052788571 and 0.1208528279,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1153789046 and 0.1152777595,0.1114016397 and 0.1208528279,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.1153789046 and 0.1155659302,0.1114016397 and 0.1052788571,date nearest all alternate D2015_04_10 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2139676881 and 0.2127470123,0.2113335127 and 0.2117542119,date nearest all omitted D2016_05_13 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2116344204 and 0.2127470123,0.2120914834 and 0.2117542119,date nearest all omitted D2016_05_13 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2116344204 and 0.2139676881,0.2120914834 and 0.2113335127,date nearest all omitted D2016_05_13 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2143308285 and 0.2127470123,0.2108806495 and 0.2117542119,date nearest all omitted D2016_05_13 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2143308285 and 0.2139676881,0.2108806495 and 0.2113335127,date nearest all omitted D2016_05_13 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2143308285 and 0.2116344204,0.2108806495 and 0.2120914834,date nearest all omitted D2016_05_13 # # # # # # # # #
+0328,theories/current/motion-transfer-test.md,order,0.2119898953 and 0.2108842752,0.2089508394 and 0.2091214217,posthoc wearer exclusion nearest all omitted D2016_05_13 # # # # # # # # # #
+0331,theories/failed/offbeat.md,sign,22.9750000,-0.0524500,case 090b sw090b005_31535 # # # # # # # # # # # # #
+0331,theories/failed/offbeat.md,sign,-22.97500000,0.05245000,case 090b sw090b005_31535 # # # # # # # # # # # # #
+0331,theories/failed/offbeat.md,sign,-0.1464,+0.6030,omit-119b n # early/late # # history follow swap center # # # # gain # win/tie # #
+0331,theories/failed/offbeat.md,order,1395.2933 and 1395.5360,1361.7193 and 1360.0716,061b n # early/late # # history follow swap center # # # # gain # win/tie # #
+0331,theories/failed/offbeat.md,order,1395.7788 and 1395.5360,1358.4386 and 1360.0716,061b n # early/late # # history follow swap center # # # # gain # win/tie # #
+0331,theories/failed/offbeat.md,order,1395.7788 and 1395.2933,1358.4386 and 1361.7193,061b n # early/late # # history follow swap center # # # # gain # win/tie # #
+0332,theories/failed/offbeat.md,sign,-21.32290000,21.32290000,case 103a sw103a002_8209 # # # # # # # # # # # # #
+0332,theories/failed/offbeat.md,sign,-0.2255,+2.8104,interior n # early/late # # history follow swap center # # # # gain # win/tie # #
+0332,theories/failed/offbeat.md,order,47.63882529 and 26.31592529,16.24532254 and 37.56822254,case 103a sw103a002_8209 # # # # # # # # # # # # #
+0337,theories/current/orca-right.md,p,0.0852,0.0046,"spread # points, dives dealt anew #, p #"
+0338,theories/current/orca-right.md,half,11 of 23,12 of 23,"sperm whales on upright # degrees a second, to the right on # of #, p #"
+0341,theories/failed/ordered-motion.md,order,0.09064050852256209 and 0.09069343085273077,0.09379675251991433 and 0.09245554276880039,mae D2015_03_31 sw090a # # # # # # # #
+0342,theories/failed/ordered-motion.md,sign,-3.413381100295396e-05,0.00017729690112099468,contrast dev # # # # #
+0342,theories/failed/ordered-motion.md,order,0.09064050852256232 and 0.09069343085273102,0.09379675251991461 and 0.09245554276880055,date dev 090a # # # # # # # # #
+0342,theories/failed/ordered-motion.md,order,0.07245350648905632 and 0.07148577821109188,0.07245350648905632 and 0.07267740649475837,date later 091a # # # # # # # # #
+0342,theories/failed/ordered-motion.md,order,0.07712621225629247 and 0.07735538299985345,0.07763364909393441 and 0.07760325260063342,random dev # # # # # # # / random dev # # # # # # #
+0342,theories/failed/ordered-motion.md,order,0.10223545908005743 and 0.10264774156298528,0.10202229522406892 and 0.10201881770788054,result multi later # # # # # # # # # #
+0344,theories/failed/overhang.md,sign,0.054022765,-0.015006664,case motion sw090a005_32985 # # # # # # # # #
+0344,theories/failed/overhang.md,order,3.080966118 and 3.082329153,3.087471362 and 3.082329153,case motion sw085a001_2121 # # # # # # # # #
+0344,theories/failed/overhang.md,order,3.340069835 and 3.338697993,3.284169081 and 3.308010749,case motion sw090a001_5117 # # # # # # # # # / case motion sw090a001_5117 # # # # # # # # #
+0380,theories/current/paired-turn-cue.md,sign,0.55,-3.09,# # ? # [# # # #]
+0380,theories/current/paired-turn-cue.md,sign,-3.09,5.544,# # ? # [# # # #]
+0380,theories/current/paired-turn-cue.md,sign,-1.011,2.682,motion miss # # [# # # #]
+0381,theories/current/paired-turn-cue.md,sign,1,-1,"# arm/direction {(#, #): #, (#, #): #, (#, #): #} Brier [# # # #]"
+0381,theories/current/paired-turn-cue.md,sign,-1,1,"# arm/direction {(#, #): #, (#, #): #, (#, #): #} Brier [# # # #]"
+0381,theories/current/paired-turn-cue.md,sign,-1,1,"# arm/direction {(#, #): #, (#, #): #} Brier [# # # #]"
+0381,theories/current/paired-turn-cue.md,order,0.181331 and 0.181519,0.168569 and 0.167517,"Omit ? Brier [# # # #] scored {'#': #, '#': #, '#': #}"
+0381,theories/current/paired-turn-cue.md,order,0.262133 and 0.262415,0.240737 and 0.239158,"Omit # Brier [# # # #] scored {'#': #, '#': #}"
+0381,theories/current/paired-turn-cue.md,order,0.173602 and 0.173696,0.166198 and 0.165021,"Omit ? Brier [# # # #] scored {'#': #, '#': #, '#': #}"
+0381,theories/current/paired-turn-cue.md,order,0.180709 and 0.180926,0.166898 and 0.165695,"Omit ? Brier [# # # #] scored {'#': #, '#': #, '#': #}"
+0381,theories/current/paired-turn-cue.md,order,0.193469 and 0.183673,0.129322 and 0.139456,"Omit ? Brier [# # # #] scored {'#': #, '#': #}"
+0383,theories/current/paired-bearing.md,order,16.3658743 and 8.8023987,5.0685064 and 9.0231383,"run ('090b', #) quick=# # # # # # # # # # # # #"
+0383,theories/current/paired-bearing.md,order,16.3658743 and 10.0190724,5.0685064 and 12.7607738,"run ('090b', #) quick=# # # # # # # # # # # # #"
+0383,theories/current/paired-bearing.md,order,10.0190724 and 16.3658743,12.7607738 and 5.0685064,"run ('090b', #) quick=# # # # # # # # # # # # #"
+0388,theories/failed/paired-pitch-rhythm.md,sign,-0.00238824,+0.00490739,main D2015_04_01 # # # # # # # # # # # #
+0388,theories/failed/paired-pitch-rhythm.md,sign,-0.00729279,+0.01432215,uncrowded D2015_04_01 # # # # # # # # # # # #
+0388,theories/failed/paired-pitch-rhythm.md,order,+0.32108086 and +0.32346911,+0.40447868 and +0.39957129,main D2015_04_01 # # # # # # # # # # # #
+0389,theories/failed/paired-pitch-rhythm.md,sign,-0.00238824,+0.00490739,main D2015_04_01 # # # # # # # # # # # #
+0389,theories/failed/paired-pitch-rhythm.md,sign,-0.00729279,+0.01432215,uncrowded D2015_04_01 # # # # # # # # # # # #
+0389,theories/failed/paired-pitch-rhythm.md,order,+0.32108086 and +0.32346911,+0.40447868 and +0.39957129,main D2015_04_01 # # # # # # # # # # # #
+0395,theories/failed/paired-swing.md,order,-0.0898356 and -0.0905232,-0.1022132 and -0.0767703,result side-# # # # # # # # # # / result side-# # # # # # # # # #
+0399,theories/failed/path-rivals.md,sign,0.015041108695047711,-0.00212362534472188,"worst wearer ? pressure-retreat # D2015_03_31 (#, #) # # #"
+0399,theories/failed/path-rivals.md,sign,-0.3001437566230686,0.8272592045320561,day wearer ? roll-retreat D2014_04_16 # # # # # # # #
+0399,theories/failed/path-rivals.md,sign,-0.1596031764008588,0.7594428882862705,day wearer ? heading-retreat D2015_04_10 # # # # # # # #
+0399,theories/failed/path-rivals.md,sign,-0.10330193672236117,0.10453811738292956,day wearer ? pitch-replay D2015_03_26 # # # # # # # #
+0399,theories/failed/path-rivals.md,sign,0.290203166125186,-0.2808085319902673,day wearer ? pitch-retreat D2015_03_31 # # # # # # # #
+0399,theories/failed/path-rivals.md,sign,0.15535523192399273,-0.4480839629542461,summary wearer ? pitch-retreat # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,sign,-0.1774209016101842,0.8407095235365982,summary wearer ? roll-retreat # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,sign,0.19276314203291936,-0.568878781782644,summary wearer ? heading-drift # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,sign,-0.1374928707672459,0.7073809647220203,summary wearer ? heading-retreat # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,0.14172951069830245 and 0.19905443519514537,0.14172951069830245 and 0.10579380841986596,day wearer ? pressure-drift D2015_04_01 # # # # # # # #
+0399,theories/failed/path-rivals.md,order,0.21137604173852695 and 0.14172951069830245,0.11010204997292003 and 0.14172951069830245,day wearer ? pressure-drift D2015_04_01 # # # # # # # #
+0399,theories/failed/path-rivals.md,order,0.22083974412178142 and 0.22215199677046546,0.17505662106990386 and 0.17193744207035488,day wearer ? pressure-drift D2015_04_07 # # # # # # # #
+0399,theories/failed/path-rivals.md,order,6.298189453423482 and 7.056266867923501,5.800728599818168 and 5.572078563993866,summary wearer ? pitch-coast # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,7.075998997714013 and 6.298189453423482,5.612064955575641 and 5.800728599818168,summary wearer ? pitch-coast # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,10.842389455046174 and 10.799318541625766,7.588653310727366 and 7.601544798271146,summary wearer ? roll-drift # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,9.710096737129238 and 10.799318541625766,8.407873412950499 and 7.601544798271146,summary wearer ? roll-drift # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,9.710096737129238 and 10.842389455046174,8.407873412950499 and 7.588653310727366,summary wearer ? roll-drift # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,10.835386724370002 and 10.842389455046174,7.641536519735009 and 7.588653310727366,summary wearer ? roll-drift # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,10.835386724370002 and 9.710096737129238,7.641536519735009 and 8.407873412950499,summary wearer ? roll-drift # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,9.281600043581996 and 9.345342649307513,9.250907889680713 and 8.410609561003305,summary wearer ? roll-retreat # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,9.281600043581996 and 9.443021334641527,9.250907889680713 and 8.538830048212752,summary wearer ? roll-retreat # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,9.430981818279967 and 9.443021334641527,8.673947567420836 and 8.538830048212752,summary wearer ? roll-retreat # # # # # # # # # # # # # ?
+0399,theories/failed/path-rivals.md,order,9.430981818279967 and 9.281600043581996,8.673947567420836 and 9.250907889680713,summary wearer ? roll-retreat # # # # # # # # # # # # # ?
+0401,theories/failed/pitch-phase.md,sign,-0.012009743,0.000459779,"case 061b # sw061b002_14375 # # # # # # # # # distinct,near_self,next_arrival,pulse_known early -"
+0401,theories/failed/pitch-phase.md,sign,0.011034011,-0.014229670,"case 061b # sw061b00 # # # # # # # # # clean,distinct,next_arrival,next_control,pulse_known early -"
+0401,theories/failed/pitch-phase.md,sign,-0.029029856,0.000789763,"case 090b # sw090b002_10922 # # # # # # # # # clean,disputed_date,next_arrival,pulse_known early -"
+0401,theories/failed/pitch-phase.md,sign,0.013955899,-0.002820805,"case 090b # sw090b004_27879 # # # # # # # # # clean,disputed_date,linked,next_arrival,pulse_known early # # #"
+0401,theories/failed/pitch-phase.md,order,0.098766135 and 0.100608040,0.132114916 and 0.094067646,daily 119b loss # # # # # d # # residuals # # # #
+0403,theories/failed/pitch-phase.md,sign,-0.012009743,0.000459779,"case 061b # sw061b002_14375 # # # # # # # # # distinct,near_self,next_arrival,pulse_known early -"
+0403,theories/failed/pitch-phase.md,sign,0.011034011,-0.014229670,"case 061b # sw061b00 # # # # # # # # # clean,distinct,next_arrival,next_control,pulse_known early -"
+0403,theories/failed/pitch-phase.md,sign,-0.029029856,0.000789763,"case 090b # sw090b002_10922 # # # # # # # # # clean,disputed_date,next_arrival,pulse_known early -"
+0403,theories/failed/pitch-phase.md,sign,0.013955899,-0.002820805,"case 090b # sw090b004_27879 # # # # # # # # # clean,disputed_date,linked,next_arrival,pulse_known early # # #"
+0403,theories/failed/pitch-phase.md,order,0.098766135 and 0.100608040,0.132114916 and 0.094067646,daily 119b loss # # # # # d # # residuals # # # #
+0407,theories/failed/pitch-continuity.md,order,0.058454 and 0.058486,0.048215 and 0.040780,prior 119b # # # # # better # / prior 085a # # # # # better #
+0407,theories/failed/pitch-continuity.md,order,0.187267 and 0.187993,0.281584 and 0.272498,prior 133a # # # # # better #
+0408,theories/failed/pitch-cycles.md,order,0.05632849 and 0.05732046,0.05387467 and 0.05360563,sw090b: n=# fast=# worse=# MSE=# vs # gain=#%
+0408,theories/failed/pitch-cycles.md,order,0.05637878 and 0.05652893,0.05701875 and 0.05685276,both tempos (# dates) MSE=# vs # gain=#%
+0416,theories/current/previous-cue.md,sign,-0.000410,+0.001412,D2015_03_31 # # # # # # # # # # # #
+0420,theories/failed/pulse-passport.md,sign,0.0083333,-0.0083333,triple pitch all sw114b # # # #
+0420,theories/failed/pulse-passport.md,sign,0.0083333,-0.0083333,triple pitch disjoint sw114b # # # #
+0421,theories/failed/pulse-turn-5s.md,sign,-0.043,+0.301,n=# dates=# baseline=# cue=# gain=# (#%)
+0421,theories/failed/pulse-turn-5s.md,half,68 of 128,31 of 128,sign flips >= observed: #/#
+0421,theories/failed/pulse-turn-5s.md,sign,-0.177,+0.208,hold out repeated wearer n=# dates=# baseline=# cue=# gain=# (#%)
+0421,theories/failed/pulse-turn-5s.md,sign,-0.370,+0.100,omit 14_114b n=# dates=# baseline=# cue=# gain=# (#%)
+0421,theories/failed/pulse-turn-5s.md,sign,-0.013,+0.283,omit 15_078a n=# dates=# baseline=# cue=# gain=# (#%)
+0421,theories/failed/pulse-turn-5s.md,sign,-0.007,+0.551,omit 15_090a n=# dates=# baseline=# cue=# gain=# (#%)
+0421,theories/failed/pulse-turn-5s.md,order,0.30626067 and 0.30612979,0.30305030 and 0.30396427,n=# dates=# baseline=# cue=# gain=# (#%)
+0421,theories/failed/pulse-turn-5s.md,order,0.20633415 and 0.20619863,0.21380839 and 0.21434033,14_106a n=# wins=# losses=# base=# cue=# gain=#
+0421,theories/failed/pulse-turn-5s.md,order,-0.706 and -0.708,-1.085 and -0.288,pre n=# dates=# baseline=# cue=# gain=# (#%) / -#s n=# dates=# baseline=# cue=# gain=# (#%)
+0423,theories/failed/pulse-turn-5s.md,order,0.93260294 and 0.93440746,0.74038584 and 0.73877473,main 15_090 # baseline / own / swapped [# # #] larger residual / tie / smaller # # #
+0423,theories/failed/pulse-turn-5s.md,order,1.14098208 and 1.14253755,1.02291641 and 1.01976195,pre 15_090 # baseline / own / swapped [# # #] larger residual / tie / smaller # # #
+0423,theories/failed/pulse-turn-5s.md,order,1.14187631 and 1.14253755,1.02286052 and 1.01976195,pre 15_090 # baseline / own / swapped [# # #] larger residual / tie / smaller # # #
+0423,theories/failed/pulse-turn-5s.md,order,1.14187631 and 1.14098208,1.02286052 and 1.02291641,pre 15_090 # baseline / own / swapped [# # #] larger residual / tie / smaller # # #
+0427,theories/failed/rare-turn.md,sign,+0.00956395,-0.00181564,D2015_04_10: n= # gain=#
+0427,theories/failed/rare-turn.md,sign,+0.00638251,-0.00284061,later dates without D2016_05_12: gain=#
+0427,theories/failed/rare-turn.md,order,-0.088794 and -0.057683,-0.096599 and -0.122293,D2014_04_29: n= # gain=# base=# beta=# / D2015_03_02: n=# gain=# base=# beta=#
+0427,theories/failed/rare-turn.md,order,+0.011027 and +0.010705,+0.011291 and +0.012568,D2015_03_19: n= # gain=# base=# beta=# / D2015_03_26: n= # gain=# base=# beta=#
+0427,theories/failed/rare-turn.md,order,+0.001630 and +0.002314,+0.006780 and +0.000915,Rival (baseline + ln clicks instead of rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_04_24:# D2016_05_12:#
+0427,theories/failed/rare-turn.md,order,-0.01641897 and -0.01455087,-0.02638088 and -0.02815678,later dates without D2015_04_10: gain=# / later dates without D2016_04_24: gain=#
+0428,theories/failed/rare-turn.md,sign,+0.0096,-0.0018,"click,as-scored,all,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0096,-0.0018,"click,plan,all,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0081,-0.0030,"mark,as-scored,all,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0081,-0.0031,"mark,plan,all,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0096,-0.0018,"click,as-scored,all+s19a-dates,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0096,-0.0018,"click,plan,all+s19a-dates,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.00049,-0.01385,"mark,as-scored,all+s19a-dates,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0081,-0.0030,"mark,as-scored,all+s19a-dates,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.00049,-0.01397,"mark,plan,all+s19a-dates,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,sign,+0.0081,-0.0031,"mark,plan,all+s19a-dates,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.01571 and +0.01585,+0.02106 and +0.01826,"click,as-scored,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,? / click,plan,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.01571 and +0.01566,+0.02106 and +0.02373,"click,as-scored,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,? / mark,as-scored,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.0250 and +0.0248,+0.0182 and +0.0219,"mark,as-scored,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,? / mark,plan,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.01759 and +0.01469,+0.02256 and +0.02329,"mark,plan,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.0248 and +0.0250,+0.0219 and +0.0182,"mark,plan,original,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,? / mark,as-scored,original+s19a-dates,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.02586 and +0.02521,+0.04140 and +0.05026,"mark,as-scored,original+s19a-dates,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.0250 and +0.0248,+0.0182 and +0.0219,"mark,as-scored,original+s19a-dates,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,? / mark,plan,original+s19a-dates,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,+0.0229 and +0.0248,+0.0502 and +0.0219,"mark,plan,original+s19a-dates,#,#,#,#,# # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,-0.0246 and -0.0157,-0.0367 and -0.0404,"mark,as-scored,all,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0428,theories/failed/rare-turn.md,order,-0.0246 and -0.0157,-0.0369 and -0.0406,"mark,plan,all,#,#,#,#,# # # #,#,#%,? ,? ,#/#,? ,?"
+0429,theories/failed/rare-turn.md,sign,-0.00762939,+0.01108485,without D2014_04_29: gain=# base MSE=# beta=# max train depth=# m positive dates #/#
+0429,theories/failed/rare-turn.md,half,1 of 3,2 of 3,without D2014_04_29: gain=# base MSE=# beta=# max train depth=# m positive dates #/#
+0429,theories/failed/rare-turn.md,sign,-0.01153605,+0.00131285,later dates without D2015_04_10: gain=#
+0430,theories/failed/rare-turn.md,sign,+0.003689,-0.054902,"Secondary (baseline + ln clicks, then + rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_05_12:#"
+0430,theories/failed/rare-turn.md,sign,-0.01497675,+0.01348334,without D2014_04_29: gain=# base MSE=# beta=# max train depth=# m positive dates #/#
+0431,theories/failed/rare-turn.md,sign,+0.00811366,-0.00307488,D2015_04_10: n= # gain=#
+0431,theories/failed/rare-turn.md,sign,+0.004162,-0.002566,"Secondary (baseline + ln clicks, then + rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_04_24:# D2016_05_12:#"
+0431,theories/failed/rare-turn.md,sign,+0.002430,-0.000364,Rival (baseline + ln clicks instead of rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_04_24:# D2016_05_12:#
+0431,theories/failed/rare-turn.md,sign,+0.00201429,-0.00753344,without D2014_04_16: gain=# base MSE=# beta=# max train depth=# m positive dates #/#
+0431,theories/failed/rare-turn.md,sign,+0.00728716,-0.00297601,later dates without D2016_05_12: gain=#
+0431,theories/failed/rare-turn.md,order,-0.01572575 and -0.02462199,-0.04056196 and -0.03691472,D2015_04_01: n= # gain=# / D2016_05_12: n= # gain=#
+0432,theories/failed/rare-turn.md,sign,+0.00956395,-0.00181564,D2015_04_10: n= # gain=#
+0432,theories/failed/rare-turn.md,sign,+0.00203063,-0.00996915,without D2014_04_16: gain=# base MSE=# beta=# max train depth=# m positive dates #/#
+0432,theories/failed/rare-turn.md,sign,+0.00638251,-0.00284061,later dates without D2016_05_12: gain=#
+0432,theories/failed/rare-turn.md,order,-0.088794 and -0.057683,-0.096599 and -0.122293,D2014_04_29: n= # gain=# base=# beta=# / D2015_03_02: n=# gain=# base=# beta=#
+0432,theories/failed/rare-turn.md,order,+0.011027 and +0.010705,+0.011291 and +0.012568,D2015_03_19: n= # gain=# base=# beta=# / D2015_03_26: n= # gain=# base=# beta=#
+0432,theories/failed/rare-turn.md,order,+0.001630 and +0.002314,+0.006780 and +0.000915,Rival (baseline + ln clicks instead of rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_04_24:# D2016_05_12:#
+0434,theories/failed/rare-turn.md,sign,-0.013930,+0.056515,D2015_03_02: n=# gain=# base=# beta=#
+0434,theories/failed/rare-turn.md,sign,+0.00800801,-0.00457755,D2015_04_10: n= # gain=#
+0434,theories/failed/rare-turn.md,sign,+0.003782,-0.006205,"Secondary (baseline + ln clicks, then + rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_04_24:# D2016_05_12:#"
+0434,theories/failed/rare-turn.md,sign,-0.000008,+0.001996,Rival (baseline + ln clicks instead of rarity): gain=# beta=# D2015_04_01:# D2015_04_10:# D2016_04_24:# D2016_05_12:#
+0434,theories/failed/rare-turn.md,sign,+0.00187762,-0.00211369,without D2014_04_16: gain=# base MSE=# beta=# max train depth=# m positive dates #/#
+0437,theories/failed/rare-turn.md,sign,+0.0095639509,-0.0018156358,D2015_04_10 gain #
+0438,theories/failed/rare-turn.md,sign,+0.00049,-0.01385,"mark,as-scored,all+s19a-dates,#,#,#,#"
+0438,theories/failed/rare-turn.md,sign,+0.00049,-0.01397,"mark,plan,all+s19a-dates,#,#,#,#"
+0454,theories/failed/recipient-pitch.md,sign,+0.165074,-0.064577,all #/# #/# # # # # worse # better #
+0454,theories/failed/recipient-pitch.md,order,8.294844 and 8.459917,9.854049 and 9.789472,all #/# #/# # # # # worse # better #
+0455,theories/failed/recipient-pitch.md,sign,+0.165074,-0.064577,all #/# #/# # # # # worse # better #
+0455,theories/failed/recipient-pitch.md,order,8.294844 and 8.459917,9.854049 and 9.789472,all #/# #/# # # # # worse # better #
+0462,theories/failed/recipient-turn.md,sign,+0.075180,-0.055287,Date means: # # saving #
+0462,theories/failed/recipient-turn.md,sign,+0.051753,-0.069072,Strict without D2014_04_29: #
+0462,theories/failed/recipient-turn.md,sign,+0.175050,-0.054130,Strict without D2015_03_19: #
+0462,theories/failed/recipient-turn.md,sign,+0.068748,-0.066863,Strict without D2015_03_31: #
+0462,theories/failed/recipient-turn.md,order,4.319137 and 4.394317,4.971668 and 4.916380,Date means: # # saving #
+0468,theories/failed/regularity.md,sign,-0.04991149,0.00208193,D2015_03_26 # # # # # # #
+0468,theories/failed/regularity.md,sign,-0.02254054,0.04100249,shifts: # blocks # movable mean # tail #/#
+0468,theories/failed/regularity.md,order,6.01422267 and 5.96431117,5.90093317 and 5.90301510,D2015_03_26 # # # # # # #
+0469,theories/failed/regularity.md,sign,-0.04991149,0.00208193,D2015_03_26 # # # # # # #
+0469,theories/failed/regularity.md,sign,-0.02254054,0.04100249,shifts: # blocks # movable mean # tail #/#
+0469,theories/failed/regularity.md,order,6.01422267 and 5.96431117,5.90093317 and 5.90301510,D2015_03_26 # # # # # # #
+0471,theories/failed/remote-rhythm-vertical.md,sign,-1.425783777056229e-05,1.554847641691527e-05,"""sw061b"": #,"
+0477,theories/failed/reversal.md,sign,0.00097165,-0.00026973,clear # # # # # # # #
+0477,theories/failed/reversal.md,order,0.23196743 and 0.23171191,0.21723997 and 0.22274136,2ms # # # # # # # # / 250ms # # # # # # # #
+0478,theories/failed/reversal.md,sign,0.010096289839407585,-0.09855982609016631,strict deletion upper bound 103a #
+0482,theories/failed/rhythm-disruption.md,sign,+0.00113602,-0.00095168,D2014_04_16 # # # # -
+0482,theories/failed/rhythm-disruption.md,sign,+0.00010381,-0.00001911,D2014_04_24 # # # # -
+0483,theories/failed/rhythm-disruption.md,sign,+0.00005135,-0.00005298,D2014_04_24 # # # # -
+0487,theories/current/left-roll.md,sign,+0.1,-0.2,"zero of the roll at the surface: median # degrees, from # to #"
+0488,theories/current/left-roll.md,p,0.0038,0.0149,"rolls without: #% by the left side, # of # whales, p #"
+0489,theories/current/left-roll.md,p,0.069,0.049,"against the share of rolls by the left side: rank r #, two-sided p #"
+0490,theories/current/left-roll.md,p,0.1185,0.0472,"without the three: # tags, # rolls, by the left side #%, # of # whales, exact p #; test #, spread # points against #, p #"
+0493,theories/failed/righting.md,sign,13.257572,-0.207329,primary # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,sign,-5.588679,14.808952,extreme sw090b # # # # # #
+0493,theories/failed/righting.md,sign,-5.984722,13.60484,extreme sw090b # # # # # #
+0493,theories/failed/righting.md,sign,-3.11317951,5.97978949,row sw100a # # # # # # # # #
+0493,theories/failed/righting.md,sign,13.257572,-0.207329,matching S01 roles # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,sign,-7.825447,5.602957,omit wearer FORK # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,66.192893 and 56.145596,59.180664 and 59.854999,primary # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,57.417322 and 56.145596,59.303363 and 59.854999,primary # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,57.417322 and 66.192893,59.303363 and 59.180664,primary # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,71.226209 and 61.534014,61.141984 and 61.534014,sw078a FORK # # # # slope #
+0493,theories/failed/righting.md,order,39.146033 and 33.651415,32.463735 and 33.651415,sw085a FORK # # # # slope #
+0493,theories/failed/righting.md,order,34.497926 and 33.651415,30.420615 and 33.651415,sw085a FORK # # # # slope #
+0493,theories/failed/righting.md,order,220.356316 and 181.441045,141.545067 and 153.078071,sw090b FORK # # # # slope #
+0493,theories/failed/righting.md,order,26.850613 and 29.850008,59.901646 and 29.850008,sw119b TBB # # # # slope #
+0493,theories/failed/righting.md,order,39.342068 and 44.167912,48.137701 and 47.893082,"equal wearers, equal dates within wearer # # #"
+0493,theories/failed/righting.md,order,66.192893 and 56.145596,59.180664 and 59.854999,matching S01 roles # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,57.417322 and 56.145596,59.303363 and 59.854999,matching S01 roles # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,57.417322 and 66.192893,59.303363 and 59.180664,matching S01 roles # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,66.192893 and 56.145596,59.180664 and 59.854999,previous gap shifted # dates # wearers # MSE # # # gain (%) # positive #
+0493,theories/failed/righting.md,order,66.656901 and 66.192893,59.089521 and 59.180664,previous gap shifted # dates # wearers # MSE # # # gain (%) # positive #
+0497,theories/failed/recipient-roll.md,sign,-0.02314986,+0.00342310,D2015_03_02 061b #/# #/# # # # #
+0497,theories/failed/recipient-roll.md,sign,-0.00505890,+0.00055645,primary Brier # # gain #
+0497,theories/failed/recipient-roll.md,half,813 of 999,171 of 999,Rotations mean # tail #/# corrected #
+0497,theories/failed/recipient-roll.md,sign,-0.00136140,+0.00296428,level Brier # # gain #
+0497,theories/failed/recipient-roll.md,sign,+0.01135377,-0.01598995,D2015_03_26 085a #/# #/# # # # #
+0497,theories/failed/recipient-roll.md,order,0.36540685 and 0.34225699,0.26912644 and 0.27254954,D2015_03_02 061b #/# #/# # # # #
+0497,theories/failed/recipient-roll.md,order,0.27296312 and 0.26790422,0.24470932 and 0.24526577,primary Brier # # gain #
+0497,theories/failed/recipient-roll.md,order,0.28293603 and 0.28157463,0.22833187 and 0.23129615,level Brier # # gain #
+0497,theories/failed/recipient-roll.md,order,0.45226142 and 0.45056866,0.25182090 and 0.25546778,D2015_03_02 061b #/# #/# # # # #
+0497,theories/failed/recipient-roll.md,order,0.26440253 and 0.25886229,0.23968874 and 0.24028632,clean Brier # # gain #
+0498,theories/failed/roll-return.md,sign,0.00010336,-0.004475387,date 091a # # # # # gain # slope #
+0498,theories/failed/roll-return.md,sign,-0.000785826,0.004456183,date 097a # # # # # gain # slope #
+0498,theories/failed/roll-return.md,sign,-0.060256715,0.033372234,before-date 090a gain #
+0498,theories/failed/roll-return.md,sign,0.055473768,-0.041428839,before-date 091a gain #
+0498,theories/failed/roll-return.md,sign,-0.004293499,0.00125467,before-date 097a gain #
+0498,theories/failed/roll-return.md,half,7 of 10,3 of 10,omit-097a # # # # MSE # # # gain # positive slopes # / #
+0498,theories/failed/roll-return.md,sign,-0.002153774,0.001159637,mixed # # # # MSE # # # gain # positive slopes # / #
+0498,theories/failed/roll-return.md,order,1.170754342 and 0.992018195,0.760342031 and 0.874617072,before # # # # MSE # # # gain # positive slopes # / #
+0498,theories/failed/roll-return.md,order,1.087747738 and 0.992018195,0.713341015 and 0.874617072,before # # # # MSE # # # gain # positive slopes # / #
+0511,theories/failed/search-jitter.md,range,-0.0036795 to -0.00018924,-0.00368709245 to 8.65031334e-05,bootstrap [# #] omit [# # # #]
+0511,theories/failed/search-jitter.md,sign,-0.00018924,8.65031334e-05,bootstrap [# #] omit [# # # #]
+0513,theories/failed/search-return.md,sign,0.045067,-0.022054,14_119ab # # # # # # # # # # #
+0513,theories/failed/search-return.md,sign,0.033096,-0.005250,15_061bc # # # # # # # # # # #
+0513,theories/failed/search-return.md,sign,0.028484,-0.004807,15_078ac # # # # # # # # # # #
+0513,theories/failed/search-return.md,sign,0.017542,-0.029166,equal date # # # gain% #
+0513,theories/failed/search-return.md,sign,0.038613508265361585,-0.007151369277402786,omit 15_090ab gain% #
+0513,theories/failed/search-return.md,order,0.28538200 and 0.28551067,0.28792211 and 0.28785863,14_119ab # # # # # # # # # # #
+0513,theories/failed/search-return.md,order,0.25675179 and 0.25683679,0.27001490 and 0.27000073,15_061bc # # # # # # # # # # #
+0513,theories/failed/search-return.md,order,0.29457420 and 0.29465813,0.29329156 and 0.29327746,15_078ac # # # # # # # # # # #
+0513,theories/failed/search-return.md,order,0.27463586 and 0.27468404,0.27796905 and 0.27788800,equal date # # # gain% #
+0514,theories/failed/search-return.md,order,-0.108056 and -0.108254,-0.096650 and -0.014565,15_091ab # # # # # # # # # # #
+0516,theories/failed/search-reversal.md,sign,-9.00846879e-05,0.00026932,development # omit [# # # #]
+0516,theories/failed/search-reversal.md,sign,-0.00013189506259140933,0.00010295487930237263,development # omit [# # # #]
+0519,theories/failed/second-sensor.md,sign,-1,1,cue 090a # # # # # x # # #
+0519,theories/failed/second-sensor.md,sign,-1,1,cue 090a # # # # # # # # #
+0519,theories/failed/second-sensor.md,sign,1,-1,cue 090a # # # # # x # # #
+0519,theories/failed/second-sensor.md,sign,1,-1,cue 090b # # # # # # # # #
+0519,theories/failed/second-sensor.md,sign,-0.0098253,0.0330397,date both # # # # # # #
+0520,theories/failed/second-sensor.md,sign,-1,1,cue 090a # # # # # x # # #
+0520,theories/failed/second-sensor.md,sign,-1,1,cue 090a # # # # # # # # #
+0520,theories/failed/second-sensor.md,sign,1,-1,cue 090a # # # # # x # # #
+0520,theories/failed/second-sensor.md,sign,1,-1,cue 090b # # # # # # # # #
+0520,theories/failed/second-sensor.md,sign,-1,1,cue 100a # # # # # x # # #
+0520,theories/failed/second-sensor.md,sign,1,-1,cue 103a # # # # # x # # #
+0520,theories/failed/second-sensor.md,sign,-1,1,cue 103a # # # # # x # # #
+0520,theories/failed/second-sensor.md,sign,-0.0098253,0.0330397,date both # # # # # # #
+0520,theories/failed/second-sensor.md,sign,-0.0015265,0.0044968,summary both # # # # # # # #
+0520,theories/failed/second-sensor.md,sign,0.0296284,-0.0006415,summary pitch # # # # # # # #
+0520,theories/failed/second-sensor.md,sign,-0.0021852,0.0020995,summary quiet # # # # # # # #
+0546,theories/current/side-roll.md,sign,0.003997072635662789,-0.0026519299483438435,development omit 078a # # # # # #
+0547,theories/current/silence-course.md,sign,+1.7,-1.4,"# headings of 106b and 114b as published: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking now"
+0547,theories/current/silence-course.md,sign,-0.4,+1.9,"# with 106a cut after its last listed click: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking "
+0547,theories/current/silence-course.md,sign,-0.4,+1.9,"# the magnetometer blamed: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking now # degrees (# t"
+0547,theories/current/silence-course.md,order,0.5190 and 0.3250,0.3205 and 0.3645,"# with 106a cut after its last listed click: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking "
+0548,theories/current/silence-course.md,sign,+5,-6,"by pair (listener, silent one): 106a 106b # (#), 106b 106a # (#), 114a 114b # (#), 114b 114a # (#), 100a 100b # (#), 100b 100a # (#)"
+0549,theories/current/silence-course.md,p,0.002,0.019,"old dates: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking now # degrees (# to #), one-sided "
+0551,theories/current/silence-course.md,sign,+0.0,+1.9,"sw14_106 alone: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking now # degrees (# to #), one-s"
+0551,theories/current/silence-course.md,sign,-0.3,+2.4,"the magnetometer blamed for 106b and 114b: # moments, the companion falls silent # times. stopped clicking, # min # degrees (# to #), one-sided p #; clicking no"
+0556,theories/failed/small-caller-rise.md,sign,-0.0134,+0.0228,D2015_03_19: n=# S1=# base=# cue=# gain=# [scored]
+0556,theories/failed/small-caller-rise.md,sign,-0.0347,+0.1278,D2015_04_07: n=# S1=# base=# cue=# gain=# [? scored]
+0556,theories/failed/small-caller-rise.md,half,0 of 3,2 of 3,without D2015_03_19: gain # (#/#)
+0556,theories/failed/small-caller-rise.md,half,0 of 3,2 of 3,without D2015_03_26: gain # (#/#)
+0556,theories/failed/small-caller-rise.md,half,0 of 3,2 of 3,without D2016_04_12: gain # (#/#)
+0556,theories/failed/small-caller-rise.md,order,-0.6542 and -0.8477,-0.5469 and -0.5121,threshold # ms: anchors # S1 # gain # (#/#) / drop heard codas within # s of a wearer coda: anchors # S1 # gain # (#/#)
+0557,theories/failed/small-caller-rise.md,p,0.03,0.02,"caller-median small, valid IPIs: planted rise # m on # anchors: G # (#%) positive #/# beta # rotation p # -> ? (? (exploratory))"
+0557,theories/failed/small-caller-rise.md,p,0.04,0.025,"caller-median small, all IPIs: planted rise # m on # anchors: G # (#%) positive #/# beta # rotation p # -> does ? (?)"
+0557,theories/failed/small-caller-rise.md,sign,+0.1197,-0.1205,"per date: D2015_03_02 #, D2015_03_19 #, D2015_03_26 #, D2016_04_12 #"
+0557,theories/failed/small-caller-rise.md,sign,-0.0482,+0.0257,strict tier: planted rise # m on # anchors: G # (#%) positive #/# beta # rotation p # -> does ? (?)
+0559,theories/failed/small-caller-rise.md,sign,-0.0134,+0.0228,D2015_03_19: gain #
+0562,theories/current/spectral-entry.md,sign,9.60847638e-05,-1.86765816e-07,omit one test day [# # # #
+0563,theories/failed/spectral-glide.md,half,558 of 999,487 of 999,rotations at least as good # / #
+0563,theories/failed/spectral-glide.md,order,0.4123763172451869 and 0.3872985294765006,0.4378165012617666 and 0.4483168986350199,primary # # # # # slope # better #
+0563,theories/failed/spectral-glide.md,order,0.5601340164307049 and 0.5461797099235203,0.5160220076466643 and 0.5545382168640776,primary equal dates # # # #
+0563,theories/failed/spectral-glide.md,order,0.5601340164307049 and 0.5461797099235203,0.5160220076466643 and 0.5545382168640776,bounded primary outside # # # errors # # #
+0567,theories/failed/spectral-order-turn.md,order,0.5519854276390757 and 0.5461797099235203,0.5090462534734833 and 0.5545382168640776,primary # repeat baseline extended # # #
+0567,theories/failed/spectral-order-turn.md,order,0.5626454603320129 and 0.5461797099235203,0.5143945302660349 and 0.5545382168640776,primary # repeat baseline extended # # #
+0567,theories/failed/spectral-order-turn.md,order,0.4071628628113531 and 0.3872985294765006,0.4317645997466462 and 0.4483168986350199,date # # # # # slope # wins #
+0583,theories/failed/steering.md,sign,0.026649,-0.029766,early D2015_03_31 # [# # # #] saved #
+0584,theories/current/step-norway.md,order,-0.40 and -0.48,-0.48 and -0.45,"# s, log(turn + # degrees): # tags, # stretches, slope #, median tag #, below zero on #"
+0584,theories/current/step-norway.md,order,-0.90 and -0.81,-0.87 and -0.89,"# s, #% of the greatest depth: # tags, # stretches, slope #, median tag #, below zero on # / # s, log(turn + # degree): # tags, # stretches, slope #, median tag"
+0585,theories/current/step-radius.md,sign,7.22833e-05,-0.0001119755,gain prior # # # # # #
+0585,theories/current/step-radius.md,sign,1.56655e-05,-0.0010475202,gain future-prior # # # # # #
+0586,theories/current/step-radius.md,sign,7.22833e-05,-0.0001119755,gain prior # # # # # #
+0586,theories/current/step-radius.md,sign,1.56655e-05,-0.0010475202,gain future-prior # # # # # #
+0591,theories/current/stillness.md,p,0.009,0.0114,"outranked at #-# s # p=#, without 15_090 # p=#, linked dates p=#"
+0591,theories/current/stillness.md,p,0.0117,0.0098,? vote: #-# s against the other bins # p=#
+0592,theories/current/stillness.md,p,0.0083,0.018,prediction # without moments within # s of those n= # # # # # p=# # #
+0594,theories/current/stillness.md,p,0.0401,0.0242,"p by shared whale # (all #), # groups"
+0595,theories/current/stretch.md,sign,-0.0085391,0.0118262,omit D2014_04_29 # # # # # # # # # # # # #
+0595,theories/current/stretch.md,sign,-0.0000000,0.0258799,omit D2014_04_29 # # # # # # # # # # # # #
+0595,theories/current/stretch.md,half,5119554 of 10160640,4637217 of 10160640,post hoc exact tail #/# = # mean saving #
+0595,theories/current/stretch.md,order,0.0596359 and 0.0681750,0.0800012 and 0.0681750,omit D2015_03_19 # # # # # # # # # # # # # / omit D2015_03_31 # # # # # # # # # # # # #
+0595,theories/current/stretch.md,order,5.8733504 and 5.8562722,6.1452750 and 6.1689273,D2015_03_31 # # # # # # # # # # # # #
+0595,theories/current/stretch.md,order,5.5183731 and 5.8562722,6.9032655 and 6.1689273,D2015_03_31 # # # # # # # # # # # # #
+0595,theories/current/stretch.md,order,5.5183731 and 5.8733504,6.9032655 and 6.1452750,D2015_03_31 # # # # # # # # # # # # #
+0595,theories/current/stretch.md,order,0.0389540 and 0.0382879,0.0525309 and 0.0545868,B # s # # # # # # # # # # # # # / B # s # # # # # # # # # # # # #
+0596,theories/current/stretch.md,sign,-0.0085391,0.0118262,omit D2014_04_29 # # # # # # # # # # # # #
+0596,theories/current/stretch.md,sign,-0.0000000,0.0258799,omit D2014_04_29 # # # # # # # # # # # # #
+0596,theories/current/stretch.md,half,5119554 of 10160640,4637217 of 10160640,post hoc exact tail #/# = # mean saving #
+0596,theories/current/stretch.md,order,0.0596359 and 0.0681750,0.0800012 and 0.0681750,omit D2015_03_19 # # # # # # # # # # # # # / omit D2015_03_31 # # # # # # # # # # # # #
+0596,theories/current/stretch.md,order,5.8733504 and 5.8562722,6.1452750 and 6.1689273,D2015_03_31 # # # # # # # # # # # # #
+0596,theories/current/stretch.md,order,5.5183731 and 5.8562722,6.9032655 and 6.1689273,D2015_03_31 # # # # # # # # # # # # #
+0596,theories/current/stretch.md,order,5.5183731 and 5.8733504,6.9032655 and 6.1452750,D2015_03_31 # # # # # # # # # # # # #
+0596,theories/current/stretch.md,order,0.0389540 and 0.0382879,0.0525309 and 0.0545868,B # s # # # # # # # # # # # # # / B # s # # # # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,+0.54,-0.05,090a D2015_03_31 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,-0.05,+0.10,090a D2015_03_31 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,+0.23,-0.50,090a D2015_03_31 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,+0.40,-0.43,090a D2015_03_31 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,+59.0,-66.4,090a D2015_03_31 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,-1.15,+1.41,090a D2015_03_31 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,+0.30,-0.05,100a D2015_04_10 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,-0.16,+0.11,100a D2015_04_10 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,-0.05,+0.03,114b D2014_04_24 # # # # # # # # # #
+0598,theories/current/stroke-pause.md,sign,+0.000686612,-0.000887261,fold D2015_03_02: rows # cues # Brier gain # cue coef # excess delays #
+0598,theories/current/stroke-pause.md,sign,+0.0585,-0.1468,fold D2014_04_16: gain # coef #
+0598,theories/current/stroke-pause.md,sign,+0.0643,-0.1028,fold D2014_04_24: gain # coef #
+0598,theories/current/stroke-pause.md,sign,-0.000056,+0.000045,fold D2015_03_26: gain # coef #
+0598,theories/current/stroke-pause.md,sign,+0.0626,-0.1128,fold D2015_03_26: gain # coef #
+0598,theories/current/stroke-pause.md,sign,-0.0128,+0.0633,later D2016_04_12: rows # cues # gain # excess #
+0599,theories/current/stroke-pause.md,sign,+0.000435840,-0.000794267,fold D2015_03_02: rows # cues # Brier gain # cue coef # excess delays #
+0599,theories/current/stroke-pause.md,sign,+0.0530,-0.1239,fold D2015_03_02: rows # cues # Brier gain # cue coef # excess delays #
+0599,theories/current/stroke-pause.md,sign,+0.0000367195,-0.0001717580,mean gain #; positive #/#; cue coef > # in every fold: ?
+0599,theories/current/stroke-pause.md,sign,+0.0578,-0.1444,fold D2014_04_16: gain # coef #
+0599,theories/current/stroke-pause.md,sign,+0.0634,-0.1007,fold D2014_04_24: gain # coef #
+0599,theories/current/stroke-pause.md,sign,-0.000056,+0.000045,fold D2015_03_26: gain # coef #
+0599,theories/current/stroke-pause.md,sign,+0.0619,-0.1109,fold D2015_03_26: gain # coef #
+0600,theories/current/stroke-pause.md,range,0.0077 to 0.173,-0.0217 to 0.147,"dive bootstrap, all tags (# draws over # development dives with a retained case, seed #): MH RD #, #% [#, #]"
+0600,theories/current/stroke-pause.md,sign,+0.0077,-0.0217,"dive bootstrap, all tags (# draws over # development dives with a retained case, seed #): MH RD #, #% [#, #]"
+0600,theories/current/stroke-pause.md,sign,+0.0166,-0.0274,"dive bootstrap, without 061b (# draws over # development dives with a retained case, seed #): MH RD #, #% [#, #]"
+0600,theories/current/stroke-pause.md,sign,+0.0001189988,-0.0001330506,"dropping those controls: controls #, delayed #; MH RD #, mean gain # (#/# positive)"
+0600,theories/current/stroke-pause.md,sign,+0.044,-0.000,"# descending or level (without 061b): cues delayed #/#, controls #/# = #, MH RD by tag #"
+0600,theories/current/stroke-pause.md,sign,+0.000686612,-0.000887261,fold D2015_03_02: rows # cues # Brier gain # cue coef # excess delays #
+0600,theories/current/stroke-pause.md,sign,+0.0585,-0.1468,fold D2014_04_16: gain # coef #
+0600,theories/current/stroke-pause.md,sign,+0.0643,-0.1028,fold D2014_04_24: gain # coef #
+0600,theories/current/stroke-pause.md,sign,-0.000056,+0.000045,fold D2015_03_26: gain # coef #
+0600,theories/current/stroke-pause.md,sign,+0.0626,-0.1128,fold D2015_03_26: gain # coef #
+0600,theories/current/stroke-pause.md,sign,-0.0128,+0.0633,later D2016_04_12: rows # cues # gain # excess #
+0600,theories/current/stroke-pause.md,order,+0.060 and 0.056,+0.031 and 0.056,"descending: cues delayed #/#, controls #/# = #, MH RD by tag #"
+0600,theories/current/stroke-pause.md,order,+0.086 and +0.115,+0.091 and +0.060,"level: cues delayed #/#, controls #/# = #, MH RD by tag # / ascending: cues delayed #/#, controls #/# = #, MH RD by tag #"
+0600,theories/current/stroke-pause.md,order,+0.115 and 0.074,+0.060 and 0.071,"ascending: cues delayed #/#, controls #/# = #, MH RD by tag #"
+0601,theories/current/stroke-pause.md,sign,+0.000686612,-0.000887261,fold D2015_03_02: gain # coef # excess #
+0601,theories/current/stroke-pause.md,sign,+0.058491,-0.146826,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0601,theories/current/stroke-pause.md,sign,+0.064317,-0.102751,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0601,theories/current/stroke-pause.md,sign,+0.062619,-0.112794,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0601,theories/current/stroke-pause.md,sign,-0.012808,+0.063271,later D2016_04_12: gain # excess #
+0603,theories/current/stroke-pause.md,sign,+0.000435840,-0.000794267,fold D2015_03_02: gain # coef # excess #
+0603,theories/current/stroke-pause.md,sign,+0.052975,-0.123942,fold D2015_03_02: gain # coef # excess #
+0603,theories/current/stroke-pause.md,sign,+0.0000367195,-0.0001717580,"development mean gain #, positive #/#, MH RD #"
+0603,theories/current/stroke-pause.md,sign,+0.057796,-0.144434,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0603,theories/current/stroke-pause.md,sign,+0.063448,-0.100713,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0603,theories/current/stroke-pause.md,sign,+0.061880,-0.110946,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0604,theories/current/stroke-pause.md,sign,+0.000686612,-0.000887261,fold D2015_03_02: gain # coef # excess #
+0604,theories/current/stroke-pause.md,sign,+0.058491,-0.146826,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0604,theories/current/stroke-pause.md,sign,+0.064317,-0.102751,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0604,theories/current/stroke-pause.md,sign,+0.062619,-0.112794,"dominant D2015_03_02 dropped: mean gain #, coefs # # # # #"
+0604,theories/current/stroke-pause.md,sign,-0.012808,+0.063271,later D2016_04_12: gain # excess #
+0604,theories/current/stroke-pause.md,order,+0.086 and +0.115,+0.091 and +0.060,"level: cues #/#, controls #/#, MH RD # / ascending: cues #/#, controls #/#, MH RD #"
+0605,theories/failed/stroke-replay.md,sign,0.005993,-0.003557,"same dive # [# # # # # #] gain, loo [# # #]"
+0613,theories/current/surface-opening.md,sign,-0.0093,+0.0167,"dev # anchors, F=# #, F coef #"
+0613,theories/current/surface-opening.md,sign,+0.002939,-0.005679,D2015_04_01 n=# M0 # M1 # gain #
+0613,theories/current/surface-opening.md,sign,+0.001159,-0.002063,D2015_04_10 n=# M0 # M1 # gain #
+0613,theories/current/surface-opening.md,sign,+0.002049,-0.003871,G = #; later dates with both F: #; later intervals: #; later F=#: #
+0613,theories/current/surface-opening.md,sign,-0.009275,+0.016716,"LODO D2014_04_16 ? anchors, coef #"
+0613,theories/current/surface-opening.md,sign,-0.009275,+0.016716,"LODO D2015_03_19 ? anchors, coef #"
+0613,theories/current/surface-opening.md,sign,-0.0175,+0.0073,"post hoc without disputed credits: dropped # development and # later anchors [#, #, #, #, #], F coef #, G #"
+0613,theories/current/surface-opening.md,sign,+0.003956,-0.001745,"post hoc without disputed credits: dropped # development and # later anchors [#, #, #, #, #], F coef #, G #"
+0613,theories/current/surface-opening.md,order,1.220590 and 1.223528,1.176589 and 1.170910,D2015_04_01 n=# M0 # M1 # gain #
+0613,theories/current/surface-opening.md,order,2.248664 and 2.249823,2.263119 and 2.261056,D2015_04_10 n=# M0 # M1 # gain #
+0616,theories/failed/sweep-lag.md,sign,4.06e-06,-0.000199683,score net full # # # # # # # # # #
+0620,theories/failed/swim-rhythm.md,p,0.015,0.035,P1 own codas: mean u # p # dates #
+0620,theories/failed/swim-rhythm.md,p,0.004,0.021,without D2015_04_01: mean u # p #
+0620,theories/failed/swim-rhythm.md,sign,-51,36,D2014_04_16 u # sw106a n # R # phase # sw106b n # R # phase #
+0621,theories/current/swing.md,sign,-1,1,pair sw061b # # # # # # # # #
+0621,theories/current/swing.md,sign,1,-1,pair sw061b # # # # # # # # #
+0621,theories/current/swing.md,sign,5,-5,"sw061b # Counter({'rhythm': #, 'shallow': #, 'spacing': #, 'unmatched': #, ('missing', ? , ?): #, ('missing', ? , ?): #}) # [# # #]"
+0621,theories/current/swing.md,sign,-300,5,"sw061b # Counter({'rhythm': #, 'shallow': #, 'spacing': #, 'unmatched': #, ('missing', ? , ?): #, ('missing', ? , ?): #}) # [# # #]"
+0621,theories/current/swing.md,sign,-0.4276359785575495,0.8439913121703984,rising # #
+0639,theories/failed/three-click-pitch.md,order,0.01772108 and 0.01957008,0.01428421 and 0.01409964,Paired date means all # #
+0640,theories/failed/three-click-pitch.md,half,453 of 999,513 of 999,"Local rotations: # scored in multi-case stretches, mean MSE #, as good #/#, corrected tail #"
+0642,theories/failed/tilt-side.md,sign,0.002050653,-0.0011324203,gain nearest all original history # # # # # #
+0642,theories/failed/tilt-side.md,sign,3.79716e-05,-0.0022051479,gain nearest all original history # # # # # #
+0642,theories/failed/tilt-side.md,sign,0.000659774,-0.0028520694,gain nearest all omitted history # # # # # #
+0642,theories/failed/tilt-side.md,sign,-0.0150171003,0.021864437,gain nearest all omitted median # # # # # #
+0642,theories/failed/tilt-side.md,sign,0.0019715332,-0.0085691025,gain linear all omitted history # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1760069476 and 0.1949014151,0.2406771442 and 0.2317596531,date nearest all original D2014_04_16 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1760069476 and 0.1767493112,0.2406771442 and 0.2243102532,date nearest all original D2014_04_16 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1760069476 and 0.1783722582,0.2406771442 and 0.2260276391,date nearest all original D2014_04_16 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1199665198 and 0.1283438419,0.1296133143 and 0.1293721318,date nearest all original D2014_04_29 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1262823667 and 0.1283438419,0.1295874408 and 0.1293721318,date nearest all original D2014_04_29 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1262823667 and 0.1199665198,0.1295874408 and 0.1296133143,date nearest all original D2014_04_29 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1305807255 and 0.1283438419,0.1263333178 and 0.1293721318,date nearest all original D2014_04_29 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1305807255 and 0.1199665198,0.1263333178 and 0.1296133143,date nearest all original D2014_04_29 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1305807255 and 0.1262823667,0.1263333178 and 0.1295874408,date nearest all original D2014_04_29 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2403317385 and 0.2436554511,0.2463003576 and 0.2400108702,date nearest all original D2015_03_02 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2458183698 and 0.2526827806,0.2645159971 and 0.2544708325,date nearest all original D2015_03_02 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1818181818 and 0.1795856999,0.1818181818 and 0.1992749347,date nearest all original D2015_03_19 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2101860328 and 0.2080157116,0.2063037679 and 0.2116672977,date nearest all original D2015_03_19 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1550058028 and 0.1627893192,0.1494241783 and 0.1472656163,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2214285714 and 0.1627893192,0.1214285714 and 0.1472656163,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2214285714 and 0.1550058028,0.1214285714 and 0.1494241783,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1686166622 and 0.2214285714,0.1534942133 and 0.1214285714,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1555126987 and 0.1627893192,0.1540149465 and 0.1472656163,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1555126987 and 0.2214285714,0.1540149465 and 0.1214285714,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1555126987 and 0.1686166622,0.1540149465 and 0.1534942133,date nearest all original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1818181818 and 0.2153663757,0.2090909091 and 0.1764994414,date nearest all original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2180148322 and 0.1818181818,0.1771942747 and 0.2090909091,date nearest all original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2319857821 and 0.1818181818,0.1776180253 and 0.2090909091,date nearest all original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2176824584 and 0.1818181818,0.1781184184 and 0.2090909091,date nearest all original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2176824584 and 0.2180148322,0.1781184184 and 0.1771942747,date nearest all original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2176824584 and 0.2319857821,0.1781184184 and 0.1776180253,date nearest all original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2322832184 and 0.2287333853,0.2297084322 and 0.2304128502,date nearest all original D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1857823176 and 0.1863235692,0.1756558296 and 0.1736191745,date nearest all original D2015_04_07 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1118669749 and 0.1087957873,0.1055908432 and 0.1112740385,date nearest all original D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1070896232 and 0.1118669749,0.1060493482 and 0.1055908432,date nearest all original D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1204636234 and 0.1087957873,0.1107127864 and 0.1112740385,date nearest all original D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1832469936 and 0.1852976466,0.1833451132 and 0.1822126929,mean nearest all original # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1846095138 and 0.1852976466,0.1880932887 and 0.1822126929,mean nearest all original # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2010842107 and 0.2119749918,0.3138293875 and 0.3063208456,date nearest all alternate D2014_04_16 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2010842107 and 0.2055509684,0.3138293875 and 0.3063001856,date nearest all alternate D2014_04_16 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1051967773 and 0.1065615638,0.2034810822 and 0.1961823227,date nearest all alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1051967773 and 0.1084692123,0.2034810822 and 0.2029010652,date nearest all alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1087792345 and 0.1084692123,0.2002172036 and 0.2029010652,date nearest all alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1087792345 and 0.1051967773,0.2002172036 and 0.2034810822,date nearest all alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1081801981 and 0.1084692123,0.2077400397 and 0.2029010652,date nearest all alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1081801981 and 0.1087792345,0.2077400397 and 0.2002172036,date nearest all alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1056426597 and 0.0540817001,0.0430897677 and 0.0762380675,date nearest all alternate D2015_03_19 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.0118211809 and 0.0192179141,0.0650467798 and 0.0620752729,date nearest all alternate D2015_03_19 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.0700231035 and 0.1056426597,0.0780681511 and 0.0430897677,date nearest all alternate D2015_03_19 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1124379039 and 0.1101268696,0.1235781742 and 0.1238481464,date nearest all alternate D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1093024916 and 0.1101268696,0.1242274883 and 0.1238481464,date nearest all alternate D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1093024916 and 0.1124379039,0.1242274883 and 0.1235781742,date nearest all alternate D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1685835481 and 0.1532149341,0.1182780963 and 0.1361803962,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1564735405 and 0.1685835481,0.1440531669 and 0.1182780963,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1564735405 and 0.1796179786,0.1440531669 and 0.1424262256,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2089218299 and 0.1532149341,0.1179642528 and 0.1361803962,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2089218299 and 0.1685835481,0.1179642528 and 0.1182780963,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2089218299 and 0.1796179786,0.1179642528 and 0.1424262256,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2089218299 and 0.1564735405,0.1179642528 and 0.1440531669,date nearest all alternate D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1685835481 and 0.1453199363,0.1182780963 and 0.3580735211,date nearest all alternate D2015_04_01 # # # # # # # # # / date nearest all alternate D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1796179786 and 0.1494063838,0.1424262256 and 0.3595470061,date nearest all alternate D2015_04_01 # # # # # # # # # / date nearest all alternate D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2089218299 and 0.1468405584,0.1179642528 and 0.3628283146,date nearest all alternate D2015_04_01 # # # # # # # # # / date nearest all alternate D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1468405584 and 0.1494063838,0.3628283146 and 0.3595470061,date nearest all alternate D2015_04_10 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1294444444 and 0.1233853375,0.1416666667 and 0.1929328951,mean nearest all alternate # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1241783393 and 0.1304489415,0.1984725619 and 0.1973251344,mean nearest all alternate # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1241783393 and 0.1294444444,0.1984725619 and 0.1416666667,mean nearest all alternate # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2572808613 and 0.2545105903,0.2180161207 and 0.2185140556,date nearest all omitted D2016_05_12 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1789747115 and 0.1912641124,0.2611524829 and 0.2570180734,date nearest all omitted D2016_05_13 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1938667178 and 0.1919160975,0.2588653052 and 0.2649497802,date nearest all omitted D2016_05_13 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1938667178 and 0.1789747115,0.2588653052 and 0.2611524829,date nearest all omitted D2016_05_13 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1880557713 and 0.1912641124,0.2655558514 and 0.2570180734,date nearest all omitted D2016_05_13 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1880557713 and 0.1919160975,0.2655558514 and 0.2649497802,date nearest all omitted D2016_05_13 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1880557713 and 0.1938667178,0.2655558514 and 0.2588653052,date nearest all omitted D2016_05_13 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2234665989 and 0.2241263729,0.2415426716 and 0.2386906022,mean nearest all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2162437858 and 0.2241263729,0.2394565532 and 0.2386906022,mean nearest all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2241886541 and 0.2241263729,0.2386896804 and 0.2386906022,mean nearest all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2241886541 and 0.2234665989,0.2386896804 and 0.2415426716,mean nearest all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2241886541 and 0.2162437858,0.2386896804 and 0.2394565532,mean nearest all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2463236657 and 0.2466185393,0.2352158483 and 0.1804621489,date nearest first original D2015_03_02 # # # # # # # # # / date nearest first original D2015_03_31 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1599540842 and 0.1642473223,0.1354352677 and 0.1294579546,date nearest first original D2015_03_26 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2008574071 and 0.2036449472,0.2244533335 and 0.2228979654,date nearest first original D2015_04_01 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1914943963 and 0.1909848485,0.1759148406 and 0.1832106782,mean nearest first original # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1875233756 and 0.1914943963,0.1787781427 and 0.1759148406,mean nearest first original # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.0989944003 and 0.0971193794,0.2123335501 and 0.2178811291,date nearest first alternate D2014_04_24 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1383333333 and 0.1341315338,0.1516666667 and 0.1920730731,mean nearest first alternate # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1496125047 and 0.1387131568,0.1933889774 and 0.1970778069,mean nearest first alternate # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1407385845 and 0.1496125047,0.2009398469 and 0.1933889774,mean nearest first alternate # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2421499934 and 0.2412975091,0.2329388624 and 0.2335216475,mean nearest first omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.2572808613 and 0.2545105903,0.2180161207 and 0.2185140556,date linear all omitted D2016_05_12 # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1973024443 and 0.2000681533,0.2137274865 and 0.2105567193,mean linear all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1965333407 and 0.2000681533,0.2131083795 and 0.2105567193,mean linear all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1971993382 and 0.2000681533,0.2146900105 and 0.2105567193,mean linear all omitted # # # # # # # # # # # #
+0642,theories/failed/tilt-side.md,order,0.1971993382 and 0.1973024443,0.2146900105 and 0.2137274865,mean linear all omitted # # # # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1760069476 and 0.1949014151,0.2406771442 and 0.2317596531,date nearest all original D2014_04_16 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1760069476 and 0.1767493112,0.2406771442 and 0.2243102532,date nearest all original D2014_04_16 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1760069476 and 0.1783722582,0.2406771442 and 0.2260276391,date nearest all original D2014_04_16 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1199665198 and 0.1283438419,0.1296133143 and 0.1293721318,date nearest all original D2014_04_29 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1262823667 and 0.1283438419,0.1295874408 and 0.1293721318,date nearest all original D2014_04_29 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1262823667 and 0.1199665198,0.1295874408 and 0.1296133143,date nearest all original D2014_04_29 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1305807255 and 0.1283438419,0.1263333178 and 0.1293721318,date nearest all original D2014_04_29 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1305807255 and 0.1199665198,0.1263333178 and 0.1296133143,date nearest all original D2014_04_29 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1305807255 and 0.1262823667,0.1263333178 and 0.1295874408,date nearest all original D2014_04_29 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2403317385 and 0.2436554511,0.2463003576 and 0.2400108702,date nearest all original D2015_03_02 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2458183698 and 0.2526827806,0.2645159971 and 0.2544708325,date nearest all original D2015_03_02 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1818181818 and 0.1795856999,0.1818181818 and 0.1992749347,date nearest all original D2015_03_19 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2101860328 and 0.2080157116,0.2063037679 and 0.2116672977,date nearest all original D2015_03_19 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1550058028 and 0.1627893192,0.1494241783 and 0.1472656163,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2214285714 and 0.1627893192,0.1214285714 and 0.1472656163,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2214285714 and 0.1550058028,0.1214285714 and 0.1494241783,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1686166622 and 0.2214285714,0.1534942133 and 0.1214285714,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1555126987 and 0.1627893192,0.1540149465 and 0.1472656163,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1555126987 and 0.2214285714,0.1540149465 and 0.1214285714,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1555126987 and 0.1686166622,0.1540149465 and 0.1534942133,date nearest all original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1818181818 and 0.2153663757,0.2090909091 and 0.1764994414,date nearest all original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2180148322 and 0.1818181818,0.1771942747 and 0.2090909091,date nearest all original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2319857821 and 0.1818181818,0.1776180253 and 0.2090909091,date nearest all original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2176824584 and 0.1818181818,0.1781184184 and 0.2090909091,date nearest all original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2176824584 and 0.2180148322,0.1781184184 and 0.1771942747,date nearest all original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2176824584 and 0.2319857821,0.1781184184 and 0.1776180253,date nearest all original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2322832184 and 0.2287333853,0.2297084322 and 0.2304128502,date nearest all original D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1857823176 and 0.1863235692,0.1756558296 and 0.1736191745,date nearest all original D2015_04_07 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1118669749 and 0.1087957873,0.1055908432 and 0.1112740385,date nearest all original D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1070896232 and 0.1118669749,0.1060493482 and 0.1055908432,date nearest all original D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1204636234 and 0.1087957873,0.1107127864 and 0.1112740385,date nearest all original D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2010842107 and 0.2119749918,0.3138293875 and 0.3063208456,date nearest all alternate D2014_04_16 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2010842107 and 0.2055509684,0.3138293875 and 0.3063001856,date nearest all alternate D2014_04_16 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1051967773 and 0.1065615638,0.2034810822 and 0.1961823227,date nearest all alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1051967773 and 0.1084692123,0.2034810822 and 0.2029010652,date nearest all alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1087792345 and 0.1084692123,0.2002172036 and 0.2029010652,date nearest all alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1087792345 and 0.1051967773,0.2002172036 and 0.2034810822,date nearest all alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1081801981 and 0.1084692123,0.2077400397 and 0.2029010652,date nearest all alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1081801981 and 0.1087792345,0.2077400397 and 0.2002172036,date nearest all alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1056426597 and 0.0540817001,0.0430897677 and 0.0762380675,date nearest all alternate D2015_03_19 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.0118211809 and 0.0192179141,0.0650467798 and 0.0620752729,date nearest all alternate D2015_03_19 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.0700231035 and 0.1056426597,0.0780681511 and 0.0430897677,date nearest all alternate D2015_03_19 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1124379039 and 0.1101268696,0.1235781742 and 0.1238481464,date nearest all alternate D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1093024916 and 0.1101268696,0.1242274883 and 0.1238481464,date nearest all alternate D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1093024916 and 0.1124379039,0.1242274883 and 0.1235781742,date nearest all alternate D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1685835481 and 0.1532149341,0.1182780963 and 0.1361803962,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1564735405 and 0.1685835481,0.1440531669 and 0.1182780963,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1564735405 and 0.1796179786,0.1440531669 and 0.1424262256,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2089218299 and 0.1532149341,0.1179642528 and 0.1361803962,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2089218299 and 0.1685835481,0.1179642528 and 0.1182780963,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2089218299 and 0.1796179786,0.1179642528 and 0.1424262256,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2089218299 and 0.1564735405,0.1179642528 and 0.1440531669,date nearest all alternate D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1685835481 and 0.1453199363,0.1182780963 and 0.3580735211,date nearest all alternate D2015_04_01 # # # # # # # # # / date nearest all alternate D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1796179786 and 0.1494063838,0.1424262256 and 0.3595470061,date nearest all alternate D2015_04_01 # # # # # # # # # / date nearest all alternate D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2089218299 and 0.1468405584,0.1179642528 and 0.3628283146,date nearest all alternate D2015_04_01 # # # # # # # # # / date nearest all alternate D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1468405584 and 0.1494063838,0.3628283146 and 0.3595470061,date nearest all alternate D2015_04_10 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2572808613 and 0.2545105903,0.2180161207 and 0.2185140556,date nearest all omitted D2016_05_12 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1789747115 and 0.1912641124,0.2611524829 and 0.2570180734,date nearest all omitted D2016_05_13 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1938667178 and 0.1919160975,0.2588653052 and 0.2649497802,date nearest all omitted D2016_05_13 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1938667178 and 0.1789747115,0.2588653052 and 0.2611524829,date nearest all omitted D2016_05_13 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1880557713 and 0.1912641124,0.2655558514 and 0.2570180734,date nearest all omitted D2016_05_13 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1880557713 and 0.1919160975,0.2655558514 and 0.2649497802,date nearest all omitted D2016_05_13 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1880557713 and 0.1938667178,0.2655558514 and 0.2588653052,date nearest all omitted D2016_05_13 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2463236657 and 0.2466185393,0.2352158483 and 0.1804621489,date nearest first original D2015_03_02 # # # # # # # # # / date nearest first original D2015_03_31 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1599540842 and 0.1642473223,0.1354352677 and 0.1294579546,date nearest first original D2015_03_26 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2008574071 and 0.2036449472,0.2244533335 and 0.2228979654,date nearest first original D2015_04_01 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1033352262 and 0.0964842716,0.0969858288 and 0.2034553047,date nearest first original D2015_04_10 # # # # # # # # # / date nearest first alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.1008977569 and 0.0989944003,0.0933042173 and 0.2123335501,date nearest first original D2015_04_10 # # # # # # # # # / date nearest first alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.0989944003 and 0.0971193794,0.2123335501 and 0.2178811291,date nearest first alternate D2014_04_24 # # # # # # # # #
+0643,theories/failed/tilt-side.md,order,0.2572808613 and 0.2545105903,0.2180161207 and 0.2185140556,date linear all omitted D2016_05_12 # # # # # # # # #
+0647,theories/failed/turn-reversal-placebo.md,sign,0.00016478647198536495,-0.0003613830390154678,"""C"": #"
+0647,theories/failed/turn-reversal-placebo.md,order,-0.012098511354606285 and -0.012263297826591649,-0.007359383949616409 and -0.006998000910600941,"""G_real"": #, / ""G_pseudo"": #,"
+0648,theories/failed/turn-reversal-placebo.md,sign,0.00016478647198536495,-0.0003613830390154678,"""C"": #"
+0648,theories/failed/turn-reversal-placebo.md,order,-0.012098511354606285 and -0.012263297826591649,-0.007359383949616409 and -0.006998000910600941,"""G_real"": #, / ""G_pseudo"": #,"
+0649,theories/current/turn-path.md,sign,0.0024978,-0.0017338,"all fine gain, raw change, persistence gain (after before) # # # # # #"
+0653,theories/failed/turn-reversal.md,sign,+0.760,-0.434,development dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,sign,+2.584,-0.412,before click one dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,sign,+0.172,-6.514,before sw061b dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,sign,+0.020,-0.013,before sw078a dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,half,11 of 64,50 of 64,date flips >= observed # of #
+0653,theories/failed/turn-reversal.md,sign,+0.043,-0.447,refit without sw106a dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,sign,89.907,-36.148,single row=# share of summed date gains=#%
+0653,theories/failed/turn-reversal.md,half,286 of 999,539 of 999,"rotation mean=#, as good or better # of #"
+0653,theories/failed/turn-reversal.md,order,0.23145447 and 0.23510500,0.24829680 and 0.24783343,sw119b dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,order,0.09999690 and 0.10001956,0.12077127 and 0.11346983,sw061b dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,order,0.26600203 and 0.26803886,0.29126024 and 0.29000032,development dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,order,0.13872701 and 0.14005317,0.15236283 and 0.15092866,continuing dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,order,0.17595634 and 0.17647651,0.18883429 and 0.18648108,distinct dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,order,0.11171568 and 0.11467866,0.12442606 and 0.12391609,before click one dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0653,theories/failed/turn-reversal.md,order,0.101006238034 and 0.099559692988,0.044173244480 and 0.109253026634,"sw106a,#,#,#,#,#,#,#,#,#,#,#,# / sw119b,#,#,#,#,#,#,#,#,#,#,#,#"
+0653,theories/failed/turn-reversal.md,order,0.099559692988 and 0.102663363991,0.109253026634 and 0.093030078197,"sw119b,#,#,#,#,#,#,#,#,#,#,#,# / sw119b,#,#,#,#,#,#,#,#,#,#,#,#"
+0653,theories/failed/turn-reversal.md,order,0.15578189 and 0.15584904,0.15976139 and 0.15905096,refit without sw106a dates=# n=# reversed=# shorter/longer=#/# worse=# Brier=# vs # gain=#%
+0654,theories/current/turn-path.md,sign,-0.011986179,0.026389503,sw091a # # # # #
+0654,theories/current/turn-path.md,sign,-0.017690181,0.016893548,sw091a # # # # #
+0654,theories/current/turn-path.md,sign,-3.7195e-05,0.000234066,"corrected other # # G, early, difference, persistence-cut gain # # # #"
+0656,theories/failed/turn-sign.md,order,9.15695761 and 9.05419980,9.05735304 and 9.07984988,all # # # # # # # # # # # # #
+0656,theories/failed/turn-sign.md,order,5.56007761 and 5.62192659,5.54768606 and 5.32311287,D2015_03_31 # # # # # # # # # # # # #
+0656,theories/failed/turn-sign.md,order,5.62192659 and 5.56007761,5.32311287 and 5.54768606,D2015_03_31 # # # # # # # # # # # # #
+0656,theories/failed/turn-sign.md,order,8.93383336 and 8.79362510,8.75219393 and 8.78619017,clean # # # # # # # # # # # # #
+0656,theories/failed/turn-sign.md,order,9.15695761 and 9.05419980,9.05735304 and 9.07984988,reliable # # # # # # # # # # # # #
+0656,theories/failed/turn-sign.md,order,9.15695761 and 9.05419980,9.05735304 and 9.07984988,agrees # # # # # # # # # # # # #
+0661,theories/failed/turn-window.md,sign,0.001956210185439844,-0.006676275251819019,omit positive # # # # # # #
+0670,theories/failed/unanswered-turn.md,sign,+2.12,-1.29,"all dates: n # (# unanswered), episodes #; F # deg [#, #]; P # [#, #]; D # [#, #]"
+0670,theories/failed/unanswered-turn.md,sign,-0.51,+2.66,D2015_03_31: n # (# unanswered) F #
+0671,theories/failed/unanswered-turn.md,range,-10.0 to 2.01,-10.38 to -1.52,"leak-free: F # CI [#, #]; P #; D # CI [#, #]"
+0671,theories/failed/unanswered-turn.md,sign,+2.12,-1.29,"RECOUNT F # CI [#, #] P # D # CI [#, #]"
+0671,theories/failed/unanswered-turn.md,sign,-0.51,+2.66,D2015_03_31: n # unanswered # F #
+0671,theories/failed/unanswered-turn.md,sign,+2.12,-1.29,"n #, unanswered # (# moments change label); F # CI [#, #]; P #; D CI [#, #]"
+0671,theories/failed/unanswered-turn.md,sign,+2.12,-1.15,"leak-free rival: F # CI [#, #]; P #; D # CI [#, #]"
+0671,theories/failed/unanswered-turn.md,sign,+0.31,-1.82,"leak-free: F # CI [#, #]; P #; D # CI [#, #]"
+0671,theories/failed/unanswered-turn.md,sign,+0.7,-1.0,# of # positive; median # deg
+0671,theories/failed/unanswered-turn.md,half,5 of 9,4 of 9,# of # positive; median # deg
+0671,theories/failed/unanswered-turn.md,order,+4.93 and +9.84,+10.73 and +7.81,"RECOUNT F # CI [#, #] P # D # CI [#, #]"
+0671,theories/failed/unanswered-turn.md,order,+5.04 and +9.90,+10.84 and +8.57,"leak-free rival: F # CI [#, #]; P #; D # CI [#, #]"
+0672,theories/failed/unanswered-turn.md,sign,+2.12,-1.29,"W # s, frozen : unanswered #; F # CI [#, #]; without D2014_04_29 #, without D2015_03_19 #, without D2015_03_31 #"
+0672,theories/failed/unanswered-turn.md,sign,+2.12,-1.15,"W # s, leak-free: unanswered #; F # CI [#, #]; without D2014_04_29 #, without D2015_03_19 #, without D2015_03_31 #"
+0672,theories/failed/unanswered-turn.md,sign,+9.61,-1.38,"W # s, frozen : unanswered #; F # CI [#, #]; without D2014_04_29 #, without D2015_03_19 #, without D2015_03_31 #"
+0672,theories/failed/unanswered-turn.md,order,-2.70 and -2.82,-9.64 and -7.42,"W # s, frozen : unanswered #; F # CI [#, #]; without D2014_04_29 #, without D2015_03_19 #, without D2015_03_31 # / W # s, leak-free: unanswered #; F # CI [#, #]"
+0681,theories/failed/vowel-move.md,p,0.052,0.048,"post hoc (? in plan): label shuffle for the secondary, p = #"
+0683,theories/failed/vowel-move.md,p,0.052,0.048,"post hoc (? in plan): label shuffle for the secondary, p = #"
+0701,theories/current/who-bends-first.md,sign,-0.1,+0.3,"to # m: first # s, second # s, second quicker in # of #, two-sided p #; in these pairs lag at the bend # s, at this depth # s, smaller in #; second against its "
+0715,theories/current/heard-call.md,p,0.0122,0.0089,whole dates p=#
+1007,theories/failed/w02-every-coda.md,order,-0.07383 and -0.07822,-0.07676 and -0.07638,"D2015_04_10: # excursions, # codas, gain # / D2016_04_12: # excursions, # codas, gain #"
+1043,theories/current/coda-1380.md,order,0.41641908 and 0.41752826,0.41438663 and 0.40971433,mean base # # # # # # # #
+1044,theories/current/coda-1380.md,order,0.41641908 and 0.41752826,0.41438663 and 0.40971433,mean base # # # # # # # #
+1045,theories/current/coda-1380.md,order,0.41641908 and 0.41752826,0.41438663 and 0.40971433,mean base # # # # # # # #
+1046,theories/current/coda-1380.md,order,0.41641908 and 0.41752826,0.41438663 and 0.40971433,mean base # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.45735612 and 0.45581633,0.44397372 and 0.46081633,day base sw14_119 # # # # # # # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.38945578 and 0.37136763,0.38690476 and 0.43673399,day base sw15_078 # # # # # # # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.38945578 and 0.37585034,0.38690476 and 0.44472789,day base sw15_078 # # # # # # # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.40972866 and 0.42278742,0.49500425 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.42062848 and 0.42278742,0.50749362 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.41527931 and 0.42278742,0.49822943 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.41111137 and 0.41586087,0.45885629 and 0.45715355,mean base # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.42196686 and 0.41586087,0.45173824 and 0.45715355,mean base # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.42196686 and 0.41111137,0.45173824 and 0.45885629,mean base # # # # # # #
+1051,theories/failed/coda-1482.md,order,0.42129136 and 0.42196686,0.46608090 and 0.45173824,mean base # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.45735612 and 0.45581633,0.44397372 and 0.46081633,day base sw14_119 # # # # # # # # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.38945578 and 0.37136763,0.38690476 and 0.43673399,day base sw15_078 # # # # # # # # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.38945578 and 0.37585034,0.38690476 and 0.44472789,day base sw15_078 # # # # # # # # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.40972866 and 0.42278742,0.49500425 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.42062848 and 0.42278742,0.50749362 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.41527931 and 0.42278742,0.49822943 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.41111137 and 0.41586087,0.45885629 and 0.45715355,mean base # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.42196686 and 0.41586087,0.45173824 and 0.45715355,mean base # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.42196686 and 0.41111137,0.45173824 and 0.45885629,mean base # # # # # # #
+1052,theories/failed/coda-1482.md,order,0.42129136 and 0.42196686,0.46608090 and 0.45173824,mean base # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.45735612 and 0.45581633,0.44397372 and 0.46081633,day base sw14_119 # # # # # # # # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.38945578 and 0.37136763,0.38690476 and 0.43673399,day base sw15_078 # # # # # # # # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.38945578 and 0.37585034,0.38690476 and 0.44472789,day base sw15_078 # # # # # # # # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.40972866 and 0.42278742,0.49500425 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.42062848 and 0.42278742,0.50749362 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.41527931 and 0.42278742,0.49822943 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.41111137 and 0.41586087,0.45885629 and 0.45715355,mean base # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.42196686 and 0.41586087,0.45173824 and 0.45715355,mean base # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.42196686 and 0.41111137,0.45173824 and 0.45885629,mean base # # # # # # #
+1053,theories/failed/coda-1482.md,order,0.42129136 and 0.42196686,0.46608090 and 0.45173824,mean base # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.45735612 and 0.45581633,0.44397372 and 0.46081633,day base sw14_119 # # # # # # # # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.38945578 and 0.37136763,0.38690476 and 0.43673399,day base sw15_078 # # # # # # # # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.38945578 and 0.37585034,0.38690476 and 0.44472789,day base sw15_078 # # # # # # # # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.40972866 and 0.42278742,0.49500425 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.42062848 and 0.42278742,0.50749362 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.41527931 and 0.42278742,0.49822943 and 0.49346009,day base sw15_090 # # # # # # # # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.41111137 and 0.41586087,0.45885629 and 0.45715355,mean base # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.42196686 and 0.41586087,0.45173824 and 0.45715355,mean base # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.42196686 and 0.41111137,0.45173824 and 0.45885629,mean base # # # # # # #
+1054,theories/failed/coda-1482.md,order,0.42129136 and 0.42196686,0.46608090 and 0.45173824,mean base # # # # # # #
+1055,theories/failed/coda-1516.md,order,0.05660377 and 0.05669658,0.05660377 and 0.05499693,day base sw14_119 # # # # # # # # # # # # #
+1055,theories/failed/coda-1516.md,order,0.05660377 and 0.05777604,0.05660377 and 0.05604555,day base sw14_119 # # # # # # # # # # # # #
+1055,theories/failed/coda-1516.md,order,0.06317873 and 0.06308737,0.06439393 and 0.06935259,day base sw15_078 # # # # # # # # # # # # #
+1055,theories/failed/coda-1516.md,order,0.05882353 and 0.05839367,0.05882353 and 0.05917899,day base sw15_078 # # # # # # # # # # # # #
+1055,theories/failed/coda-1516.md,order,0.08168564 and 0.08119904,0.08168564 and 0.08180696,mean base # # # # # # # # #
+1055,theories/failed/coda-1516.md,order,0.09707427 and 0.09710124,0.09766823 and 0.09766496,mean wide # # # # # # # # #
+1056,theories/failed/coda-1516.md,order,0.05660377 and 0.05669658,0.05660377 and 0.05499693,day base sw14_119 # # # # # # # # # # # # #
+1056,theories/failed/coda-1516.md,order,0.05660377 and 0.05777604,0.05660377 and 0.05604555,day base sw14_119 # # # # # # # # # # # # #
+1056,theories/failed/coda-1516.md,order,0.06317873 and 0.06308737,0.06439393 and 0.06935259,day base sw15_078 # # # # # # # # # # # # #
+1056,theories/failed/coda-1516.md,order,0.05882353 and 0.05839367,0.05882353 and 0.05917899,day base sw15_078 # # # # # # # # # # # # #
+1056,theories/failed/coda-1516.md,order,0.08168564 and 0.08119904,0.08168564 and 0.08180696,mean base # # # # # # # # #
+1056,theories/failed/coda-1516.md,order,0.09707427 and 0.09710124,0.09766823 and 0.09766496,mean wide # # # # # # # # #
+1057,theories/failed/coda-1516.md,order,0.05660377 and 0.05669658,0.05660377 and 0.05499693,day base sw14_119 # # # # # # # # # # # # #
+1057,theories/failed/coda-1516.md,order,0.05660377 and 0.05777604,0.05660377 and 0.05604555,day base sw14_119 # # # # # # # # # # # # #
+1057,theories/failed/coda-1516.md,order,0.06317873 and 0.06308737,0.06439393 and 0.06935259,day base sw15_078 # # # # # # # # # # # # #
+1057,theories/failed/coda-1516.md,order,0.05882353 and 0.05839367,0.05882353 and 0.05917899,day base sw15_078 # # # # # # # # # # # # #
+1057,theories/failed/coda-1516.md,order,0.08168564 and 0.08119904,0.08168564 and 0.08180696,mean base # # # # # # # # #
+1057,theories/failed/coda-1516.md,order,0.09707427 and 0.09710124,0.09766823 and 0.09766496,mean wide # # # # # # # # #
+1058,theories/failed/coda-1516.md,order,0.05660377 and 0.05669658,0.05660377 and 0.05499693,day base sw14_119 # # # # # # # # # # # # #
+1058,theories/failed/coda-1516.md,order,0.05660377 and 0.05777604,0.05660377 and 0.05604555,day base sw14_119 # # # # # # # # # # # # #
+1058,theories/failed/coda-1516.md,order,0.06317873 and 0.06308737,0.06439393 and 0.06935259,day base sw15_078 # # # # # # # # # # # # #
+1058,theories/failed/coda-1516.md,order,0.05882353 and 0.05839367,0.05882353 and 0.05917899,day base sw15_078 # # # # # # # # # # # # #
+1058,theories/failed/coda-1516.md,order,0.08168564 and 0.08119904,0.08168564 and 0.08180696,mean base # # # # # # # # #
+1058,theories/failed/coda-1516.md,order,0.09707427 and 0.09710124,0.09766823 and 0.09766496,mean wide # # # # # # # # #
+1059,theories/failed/coda-1536.md,order,0.61664753 and 0.61980984,0.61186045 and 0.61124285,mean # # # # # #
+1059,theories/failed/coda-1536.md,order,0.61664753 and 0.61869558,0.61186045 and 0.61016409,mean # # # # # #
+1060,theories/failed/coda-1536.md,order,0.61664753 and 0.61980984,0.61186045 and 0.61124285,mean # # # # # #
+1060,theories/failed/coda-1536.md,order,0.61664753 and 0.61869558,0.61186045 and 0.61016409,mean # # # # # #
+1061,theories/failed/coda-1536.md,order,0.61664753 and 0.61980984,0.61186045 and 0.61124285,mean # # # # # #
+1061,theories/failed/coda-1536.md,order,0.61664753 and 0.61869558,0.61186045 and 0.61016409,mean # # # # # #
+1062,theories/failed/coda-1536.md,order,0.61664753 and 0.61980984,0.61186045 and 0.61124285,mean # # # # # #
+1062,theories/failed/coda-1536.md,order,0.61664753 and 0.61869558,0.61186045 and 0.61016409,mean # # # # # #
+1063,theories/failed/coda-1547.md,sign,0.00424073,-0.00063914,day # # # sw15_090 # # # # # # # # #
+1063,theories/failed/coda-1547.md,order,0.23943364 and 0.24087252,0.25060757 and 0.24971728,day # # # sw14_119 # # # # # # # # #
+1063,theories/failed/coda-1547.md,order,0.26956697 and 0.26732517,0.24085530 and 0.25041975,day # # # sw15_078 # # # # # # # # #
+1063,theories/failed/coda-1547.md,order,0.26956697 and 0.26223776,0.24085530 and 0.24589833,day # # # sw15_078 # # # # # # # # #
+1064,theories/failed/coda-1547.md,sign,0.00424073,-0.00063914,day # # # sw15_090 # # # # # # # # #
+1064,theories/failed/coda-1547.md,order,0.23943364 and 0.24087252,0.25060757 and 0.24971728,day # # # sw14_119 # # # # # # # # #
+1064,theories/failed/coda-1547.md,order,0.26956697 and 0.26732517,0.24085530 and 0.25041975,day # # # sw15_078 # # # # # # # # #
+1064,theories/failed/coda-1547.md,order,0.26956697 and 0.26223776,0.24085530 and 0.24589833,day # # # sw15_078 # # # # # # # # #
+1065,theories/failed/coda-1547.md,sign,0.00424073,-0.00063914,day # # # sw15_090 # # # # # # # # #
+1065,theories/failed/coda-1547.md,order,0.23943364 and 0.24087252,0.25060757 and 0.24971728,day # # # sw14_119 # # # # # # # # #
+1065,theories/failed/coda-1547.md,order,0.26956697 and 0.26732517,0.24085530 and 0.25041975,day # # # sw15_078 # # # # # # # # #
+1065,theories/failed/coda-1547.md,order,0.26956697 and 0.26223776,0.24085530 and 0.24589833,day # # # sw15_078 # # # # # # # # #
+1066,theories/failed/coda-1547.md,sign,0.00424073,-0.00063914,day # # # sw15_090 # # # # # # # # #
+1066,theories/failed/coda-1547.md,order,0.23943364 and 0.24087252,0.25060757 and 0.24971728,day # # # sw14_119 # # # # # # # # #
+1066,theories/failed/coda-1547.md,order,0.26956697 and 0.26732517,0.24085530 and 0.25041975,day # # # sw15_078 # # # # # # # # #
+1066,theories/failed/coda-1547.md,order,0.26956697 and 0.26223776,0.24085530 and 0.24589833,day # # # sw15_078 # # # # # # # # #
+1080,theories/current/date-weights.md,order,0.001 and 0.002,0.001 and 0.001,without D2014_04_24 # codas after # before # largest belly down # / without D2015_03_19 # codas after # before # largest belly down #
+1080,theories/current/date-weights.md,order,0.001 and 0.002,0.001 and 0.001,without D2014_04_29 # codas after # before # largest belly down # / without D2015_03_19 # codas after # before # largest belly down #
+1081,theories/current/date-weights.md,sign,+0.0026,-0.0002,"4R2 nose up # (# to #), largest weight #%"
+1081,theories/current/date-weights.md,sign,+0.0002,-0.0006,"10i turn # (# to #), largest weight #%"
+1081,theories/current/date-weights.md,sign,+0.0018,-0.0010,"4R2 nose up # (# to #), largest weight #%"
+1081,theories/current/date-weights.md,sign,+0.0030,-0.0004,"4R2 turn # (# to #), largest weight #%"
+1081,theories/current/date-weights.md,sign,-0.0085,+0.0031,"6i turn # (# to #), largest weight #%"
+1082,theories/current/date-weights.md,p,0.0135,0.0075,"largest of five: belly down, p #; as small on #% of # wrong clocks. Steps [? , ? , ? , ?]: ?"
+1082,theories/current/date-weights.md,p,0.01,0.011,"#+#+# vertical speed # (# to #; # to #) m/s p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,p,0.026,0.013,"10i nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,p,0.053,0.031,"5R2 turn # (# to #; # to #) rad p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,sign,-0.24,+0.33,D2016_05_13 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.79,+0.37,D2016_05_12 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,+0.04,-0.01,D2015_03_19 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.13,+0.31,D2014_04_24 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.26,+0.04,D2015_04_01 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.09,+0.31,D2016_05_13 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,+0.01,-0.01,D2015_03_02 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,+0.05,-1.63,D2015_03_19 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,+0.01,-1.68,D2015_03_26 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,+0.02,-1.64,D2015_04_01 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.07,+0.07,D2015_03_02 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.08,+0.07,D2015_03_02 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-1.15,+0.73,D2016_04_12 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,-0.00,+0.09,D2015_03_31 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,sign,+0.0026,-0.0002,"4R2 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,sign,+0.0032,-0.0000,"4R2 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,sign,+0.0011,-0.0021,"4R2 turn # (# to #; # to #) rad p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,half,4 of 8,5 of 8,"5R1 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,order,0.213 and 0.214,0.221 and 0.164,p without D2015_03_02 # # # # #
+1082,theories/current/date-weights.md,order,0.994 and 0.995,0.990 and 0.990,p after the coda # # # # # / p without D2015_03_02 # # # # #
+1082,theories/current/date-weights.md,order,0.993 and 0.992,0.992 and 0.993,p after the coda # # # # # / p of the excess after # # # # #
+1082,theories/current/date-weights.md,order,0.992 and 0.993,0.993 and 0.992,p of the excess after # # # # # / p without D2015_03_02 # # # # #
+1082,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2014_04_24 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2014_04_29 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2015_04_07 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2016_04_24 # ± # weight #% pulled to # without it #
+1082,theories/current/date-weights.md,order,-0.0631 and -0.0630,-0.0627 and -0.0627,"#+#+# activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #%"
+1082,theories/current/date-weights.md,order,0.178 and 0.182,0.181 and 0.100,"#+#+# activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #% / #+#+# turn # (# to #; # to #) rad p #, equal dates #, up on # of"
+1082,theories/current/date-weights.md,order,-0.1596 and -0.1649,-0.1640 and -0.1553,"10i vertical speed # (# to #; # to #) m/s p #, equal dates #, up on # of #, largest weight #% / 10i nose up # (# to #; # to #) (sine) p #, equal dates #, up on "
+1082,theories/current/date-weights.md,order,0.584 and 0.577,0.516 and 0.955,"10i turn # (# to #; # to #) rad p #, equal dates #, up on # of #, largest weight #% / 4R2 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, la"
+1082,theories/current/date-weights.md,order,+0.1354 and +0.1410,+0.1347 and +0.1298,"5R2 activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #% / 6i nose up # (# to #; # to #) (sine) p #, equal dates #, up on # o"
+1082,theories/current/date-weights.md,order,0.520 and 0.518,0.506 and 0.939,"6i activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #% / 6i turn # (# to #; # to #) rad p #, equal dates #, up on # of #, la"
+1084,theories/current/date-weights.md,p,0.0135,0.0075,"largest of five: belly down, p #; as small on #% of # wrong clocks. Steps [? , ? , ? , ?]: ?"
+1084,theories/current/date-weights.md,p,0.01,0.011,"#+#+# vertical speed # (# to #; # to #) m/s p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,p,0.026,0.013,"10i nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,p,0.053,0.031,"5R2 turn # (# to #; # to #) rad p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,sign,-0.24,+0.33,D2016_05_13 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.79,+0.37,D2016_05_12 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,+0.04,-0.01,D2015_03_19 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.13,+0.31,D2014_04_24 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.26,+0.04,D2015_04_01 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.09,+0.31,D2016_05_13 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,+0.01,-0.01,D2015_03_02 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,+0.05,-1.63,D2015_03_19 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,+0.01,-1.68,D2015_03_26 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,+0.02,-1.64,D2015_04_01 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.07,+0.07,D2015_03_02 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.08,+0.07,D2015_03_02 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-1.15,+0.73,D2016_04_12 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,-0.00,+0.09,D2015_03_31 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,sign,+0.0026,-0.0002,"4R2 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,sign,+0.0032,-0.0000,"4R2 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,sign,+0.0011,-0.0021,"4R2 turn # (# to #; # to #) rad p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,half,4 of 8,5 of 8,"5R1 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,order,0.213 and 0.214,0.221 and 0.164,p without D2015_03_02 # # # # #
+1084,theories/current/date-weights.md,order,0.994 and 0.995,0.990 and 0.990,p after the coda # # # # # / p without D2015_03_02 # # # # #
+1084,theories/current/date-weights.md,order,0.993 and 0.992,0.992 and 0.993,p after the coda # # # # # / p of the excess after # # # # #
+1084,theories/current/date-weights.md,order,0.992 and 0.993,0.993 and 0.992,p of the excess after # # # # # / p without D2015_03_02 # # # # #
+1084,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2014_04_24 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2014_04_29 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2015_04_07 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,order,+0.09 and +0.10,+0.10 and +0.10,D2016_04_24 # ± # weight #% pulled to # without it #
+1084,theories/current/date-weights.md,order,-0.0631 and -0.0630,-0.0627 and -0.0627,"#+#+# activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #%"
+1084,theories/current/date-weights.md,order,0.178 and 0.182,0.181 and 0.100,"#+#+# activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #% / #+#+# turn # (# to #; # to #) rad p #, equal dates #, up on # of"
+1084,theories/current/date-weights.md,order,-0.1596 and -0.1649,-0.1640 and -0.1553,"10i vertical speed # (# to #; # to #) m/s p #, equal dates #, up on # of #, largest weight #% / 10i nose up # (# to #; # to #) (sine) p #, equal dates #, up on "
+1084,theories/current/date-weights.md,order,0.584 and 0.577,0.516 and 0.955,"10i turn # (# to #; # to #) rad p #, equal dates #, up on # of #, largest weight #% / 4R2 nose up # (# to #; # to #) (sine) p #, equal dates #, up on # of #, la"
+1084,theories/current/date-weights.md,order,+0.1354 and +0.1410,+0.1347 and +0.1298,"5R2 activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #% / 6i nose up # (# to #; # to #) (sine) p #, equal dates #, up on # o"
+1084,theories/current/date-weights.md,order,0.520 and 0.518,0.506 and 0.939,"6i activity # (# to #; # to #) (log10) p #, equal dates #, up on # of #, largest weight #% / 6i turn # (# to #; # to #) rad p #, equal dates #, up on # of #, la"
+1101,theories/failed/heard-coda-surfacing.md,sign,-0.000035,+0.000032,D2015_03_19: n=# H=# # gain #
+1101,theories/failed/heard-coda-surfacing.md,sign,+0.000220,-0.000048,D2015_04_01: n=# H=# # gain #
+1101,theories/failed/heard-coda-surfacing.md,sign,-0.000146,+0.000264,D2016_04_12: n=# H=# # gain #
+1110,theories/current/heart-turn.md,sign,+0.1,+0.0,"head down: power of slow motion at the beat frequency over its surroundings, dB: ax #, ay #, az #, depth #, mx #, my #, mz #"
+1114,theories/failed/individual-sound.md,half,3 of 5,2 of 5,wins over raw # / #
+1115,theories/failed/individual-sound.md,half,5 of 7,3 of 7,"early # base, personal, recent [# # #] gain # date wins # / #"
+1124,theories/current/deaf-surface.md,sign,+0.0,+0.1,"M1 turning #%: # points, found # | #%: # points, found # | #%: # points, found # | #%: # points, found #"
+1125,theories/current/deaf-surface.md,p,0.0652,0.0391,M1 turning # rank points (# to #) p # dates above zero #/# without sw061b # p #
+1125,theories/current/deaf-surface.md,half,7 of 12,6 of 12,M1 turning # rank points (# to #) p # dates above zero #/# without sw061b # p #
+1126,theories/current/deaf-surface.md,sign,+0.8,-0.1,"after the call of another whale M1 turning # (p #, n #) | M2 effort # (p #, n #) | M3 depth # (p #, n #)"
+1141,theories/failed/ordered-motion.md,order,0.09923198521298657 and 0.10092423066654133,0.09867028664029953 and 0.09802060198905511,audit # dev D2014_04_16 # # # / audit # dev D2014_04_24 # # #
+1141,theories/failed/ordered-motion.md,order,0.10492176319758412 and 0.10485637990590942,0.10573798593783382 and 0.10589386730667373,audit marked dev D2015_03_02 # # #
+1142,theories/failed/ordered-motion.md,order,0.10463019673318821 and 0.10370085873321797,0.10463019673318821 and 0.10513277731674042,date all D2014_04_29 # # # # # # # # # # # #
+1142,theories/failed/ordered-motion.md,order,0.10224883134476419 and 0.10210521564237474,0.10242395590406227 and 0.10427916564683595,date all D2015_03_02 # # # # # # # # # # # # / date all D2015_03_31 # # # # # # # # # # # #
+1142,theories/failed/ordered-motion.md,order,0.09862936298497535 and 0.09863799375184003,0.09923398232457727 and 0.09918212317747932,subset omit061 later unit-S # # # # #
+1198,theories/failed/rhythm-disruption.md,half,5 of 6,3 of 6,"Same local role: # forecasts, G # (#%), positive slopes #/#"
+1205,theories/current/left-roll.md,p,0.061,0.007,"lean of the tag against the share of rolls to the positive side: r #, two-sided p #"
+1206,theories/current/left-roll.md,p,0.0134,0.0092,"next roll by the same side #%, by chance #%, two-sided p # (sides dealt within the tag, the vote)"
+1206,theories/current/left-roll.md,p,0.0625,0.0205,"# rolls on: #%, by chance #%, p #"
+1207,theories/current/left-roll.md,p,0.0134,0.0092,"next roll by the same side #%, by chance #%, two-sided p # (sides dealt within the tag, the vote)"
+1207,theories/current/left-roll.md,p,0.0625,0.0205,"# rolls on: #%, by chance #%, p #"
+1229,theories/failed/swim-rhythm.md,order,0.180 and 0.192,0.287 and 0.196,gap # s own before: mean u # p # dates # calls # bouts # / gap # s own around: mean u # p # dates # calls # bouts #
+1229,theories/failed/swim-rhythm.md,order,0.460 and 0.462,0.581 and 0.495,sw114b # # / sw061b # #
+1250,theories/failed/tilt-mismatch.md,sign,0.0010472427608950174,-0.006383635315261593,"119b,#,#,#,#,#,#,#,#,#"
+1250,theories/failed/tilt-mismatch.md,order,0.262988965 and 0.264262463,0.329384435 and 0.321696128,119b # # # [# # # #]
+1250,theories/failed/tilt-mismatch.md,order,0.5408560392233702 and 0.5394121634877415,0.5508993713916053 and 0.5598187628905141,"119b,#,#,#,#,#,#,#,#,#"
+1250,theories/failed/tilt-mismatch.md,order,1.0207139060192856 and 1.0436977552898792,0.5274949004739218 and 0.5209008993033805,"090b,#,#,#,#,#,#,#,#,#"
+1251,theories/failed/tilt-mismatch.md,sign,0.000259212,-0.000136921,delete date [# # # # #] SE #
+1251,theories/failed/tilt-mismatch.md,sign,-0.002236510,+0.002068176,H C C+M repeat [# # # #] saved # (#%)
+1251,theories/failed/tilt-mismatch.md,sign,-0.002086214,+0.001247431,H C C+M repeat [# # # #] saved # (#%)
+1252,theories/failed/tilt-mismatch.md,sign,0.000259212,-0.000136921,delete date [# # # # #] SE #
+1252,theories/failed/tilt-mismatch.md,sign,-0.002236510,+0.002068176,H C C+M repeat [# # # #] saved # (#%)
+1252,theories/failed/tilt-mismatch.md,sign,-0.002086214,+0.001247431,H C C+M repeat [# # # #] saved # (#%)
+1253,theories/failed/tilt-mismatch.md,sign,0.0010472427608950174,-0.006383635315261593,"119b,#,#,#,#,#,#,#,#,#"
+1253,theories/failed/tilt-mismatch.md,order,0.262988965 and 0.264262463,0.329384435 and 0.321696128,119b # # # [# # # #]
+1253,theories/failed/tilt-mismatch.md,order,0.5408560392233702 and 0.5394121634877415,0.5508993713916053 and 0.5598187628905141,"119b,#,#,#,#,#,#,#,#,#"
+1253,theories/failed/tilt-mismatch.md,order,1.0207139060192856 and 1.0436977552898792,0.5274949004739218 and 0.5209008993033805,"090b,#,#,#,#,#,#,#,#,#"
+1254,theories/failed/turn-allocation.md,order,0.249242335 and 0.248638647,0.192551935 and 0.192779162,Equal-date check H=# added=#
+1257,theories/current/turn-path.md,sign,-0.00063593,9.4804e-05,equal dates # # # # # # # # #
+1257,theories/current/turn-path.md,sign,-0.0006359296538307845,9.480436810090542e-05,"margin, omit each # # # # #"
+1257,theories/current/turn-path.md,order,0.169071508 and 0.168435578,0.168506246 and 0.168601051,equal dates # # # # # # # # #
+1258,theories/current/turn-path.md,sign,-0.000630972,0.00010001,equal dates # # # # # # # # #
+1258,theories/current/turn-path.md,sign,-0.000630972224482154,0.00010000977508146697,"margin, omit each # # # # #"
+1260,theories/failed/cumulative-turn.md,sign,-0.012021360,0.015536880,"date 119a # # # # omit, fixed / retrained # #"
+1260,theories/failed/cumulative-turn.md,order,0.09690105353445831 and 0.10301544294718712,0.16402922041221696 and 0.15655201196659882,"date 090b # # # # omit, fixed / retrained # # / date 119a # # # # omit, fixed / retrained # #"
+1283,theories/failed/which-ear.md,p,0.0255,0.065,"calls of own moved # s: size of side #, far shifts # p #"
+1283,theories/failed/which-ear.md,p,0.0255,0.0842,"calls of own moved # s: size of side #, far shifts # p #"
+1283,theories/failed/which-ear.md,p,0.031,0.074,"calls of own moved # s: size of side #, far shifts # p #"
+1283,theories/failed/which-ear.md,order,0.960 and 0.971,0.879 and 0.876,"calls of others moved # s: size of side #, far shifts # p # / calls of others moved # s: size of side #, far shifts # p #"
+1283,theories/failed/which-ear.md,order,0.843 and 0.868,0.794 and 0.785,"calls of others moved # s: size of side #, far shifts # p # / calls of others moved # s: size of side #, far shifts # p #"
+1283,theories/failed/which-ear.md,order,1.227 and 1.231,1.196 and 1.145,"calls of own moved # s: size of side #, far shifts # p # / calls of own moved # s: size of side #, far shifts # p #"
+1284,theories/failed/which-ear.md,order,0.609 and 0.597,0.590 and 0.609,"E3 calls of others mean size of a tag's side #, shifted # p # tags # / E3 calls of own mean size of a tag's side #, shifted # p # tags #"
+2007,theories/failed/dive-map.md,order,0.55333333 and 0.59333333,0.56666667 and 0.56666667,# #]
+2010,theories/failed/motion-replay.md,sign,-0.01314307,0.00869713,excess: [# #] max-tail counts: [# #] adjusted p: [# #]
+2010,theories/failed/motion-replay.md,order,-0.06360704 and -0.07675011,-0.03983848 and -0.03114135,"past, future: [# #] reversed: [# #] null mean: [# #]"
+2015,theories/failed/overlap-packing.md,sign,-0.000498,+0.000180,D2015_03_19 # # # # # # # # # #
+2016,theories/failed/overlap-packing.md,sign,-0.000498,+0.000180,D2015_03_19 # # # # # # # # # #
+2018,theories/current/quorum-descent.md,sign,-0.01106,+0.00092,Primary shallow (Cholesky LODO): LL0=# LL1=# dLL=# dBrier=# pos_folds=#/#
+2018,theories/current/quorum-descent.md,sign,-0.00195,+0.00354,Primary shallow (Cholesky LODO): LL0=# LL1=# dLL=# dBrier=# pos_folds=#/#
+2018,theories/current/quorum-descent.md,order,0.87551 and 0.86445,0.84483 and 0.84576,Primary shallow (Cholesky LODO): LL0=# LL1=# dLL=# dBrier=# pos_folds=#/#
+2021,theories/current/quorum-descent.md,p,0.0519,0.018,"date x N_nw perm (#): p=#, p95=#"
+2021,theories/current/quorum-descent.md,p,0.1045,0.0448,"cross-date swap (#): p=#, p95=#"
+2021,theories/current/quorum-descent.md,sign,-0.01106,+0.00092,"M0->M1: LL # -> # (dLL=#, dBrier=#), pos_folds=#/#"
+2021,theories/current/quorum-descent.md,sign,-0.00195,+0.00354,"M0->M1: LL # -> # (dLL=#, dBrier=#), pos_folds=#/#"
+2021,theories/current/quorum-descent.md,sign,-0.00123,+0.01150,"M0->M1: LL # -> # (dLL=#, dBrier=#), pos_folds=#/#"
+2021,theories/current/quorum-descent.md,sign,+0.02005,-0.02198,log2_1p_v_gt272 : dLL=#
+2021,theories/current/quorum-descent.md,order,0.87551 and 0.86445,0.84483 and 0.84576,"M0->M1: LL # -> # (dLL=#, dBrier=#), pos_folds=#/#"
+2021,theories/current/quorum-descent.md,order,+0.03914 and +0.02877,+0.03214 and +0.03873,o_overlap : dLL=# / v_tol15 : dLL=#
+2021,theories/current/quorum-descent.md,order,0.91782 and 0.91659,0.89135 and 0.90285,"M0->M1: LL # -> # (dLL=#, dBrier=#), pos_folds=#/#"
+2025,theories/failed/route-vote.md,p,0.0186,0.03,primary.p=#
+2027,theories/failed/search-effort.md,order,0.16242935 and 0.16245366,0.16238963 and 0.16232424,# # MSE [# # # # #] A slope # wins ties losses # # #
+2027,theories/failed/search-effort.md,order,0.16238621 and 0.16245366,0.16233625 and 0.16232424,# # MSE [# # # # #] A slope # wins ties losses # # #
+2027,theories/failed/search-effort.md,order,0.16242935 and 0.16245366,0.16238963 and 0.16232424,corrected April n # MSE [# # # # #] saving % # positive slopes # / #
+2027,theories/failed/search-effort.md,order,0.16238621 and 0.16245366,0.16233625 and 0.16232424,corrected April n # MSE [# # # # #] saving % # positive slopes # / #
+2032,theories/failed/turns-motion.md,half,3 of 8,6 of 8,"relative gain, winning days, one-sided flip tail #% # #/#"
+2032,theories/failed/turns-motion.md,order,0.264424 and 0.266962,0.176264 and 0.166076,D2015_04_01 # # # # # # # #
+2032,theories/failed/turns-motion.md,order,0.262936234 and 0.264747186,0.221474635 and 0.219095290,MAE rival order persistence zero previous next # # # # # #
+2032,theories/failed/turns-motion.md,order,0.269888469 and 0.266582669,0.225979069 and 0.230487772,MAE rival order persistence zero previous next # # # # # #
+2032,theories/failed/turns-motion.md,order,0.150213 and 0.147083,0.150213 and 0.152274,D2014_04_16 # # # # # # # #
+2032,theories/failed/turns-motion.md,order,0.150213 and 0.146282,0.150213 and 0.151184,D2014_04_16 # # # # # # # #
+2032,theories/failed/turns-motion.md,order,0.115521 and 0.117031,0.115521 and 0.115033,D2015_03_02 # # # # # # # #
+2032,theories/failed/turns-motion.md,order,0.115521 and 0.117444,0.115521 and 0.115463,D2015_03_02 # # # # # # # #
+2032,theories/failed/turns-motion.md,order,0.097578 and 0.097655,0.098543 and 0.098320,D2015_03_31 # # # # # # # #
+2033,theories/failed/turns-motion.md,order,0.262936234 and 0.264747186,0.221474635 and 0.219095290,joint # dates # MAEs # #
+3002,theories/current/woken.md,p,0.0246,0.0263,M1 tilt # rank points (# to #) p # dates above zero #/# without sw061b # one-sided p #
+3004,theories/failed/belly-up.md,p,0.0115,0.004,"clear back up against clear belly up, tilt in steps of # degrees, all windows but those on a side: #% (#% by date # to #), plus on # of #, two-sided p #"
+3004,theories/failed/belly-up.md,range,-0.1 to 4.2,1.2 to 6.8,"clear back up against clear belly up, each dive with its own steps of # degrees (# windows belly up): #% (#% by date # to #), plus on # of #, two-sided p #"
+3004,theories/failed/belly-up.md,p,0.0809,0.0104,"clear back up against clear belly up, each dive with its own steps of # degrees (# windows belly up): #% (#% by date # to #), plus on # of #, two-sided p #"
+3004,theories/failed/belly-up.md,sign,-0.1,+1.2,"clear back up against clear belly up, each dive with its own steps of # degrees (# windows belly up): #% (#% by date # to #), plus on # of #, two-sided p #"
+3006,theories/failed/belly-up.md,p,0.0106,0.0084,"on a side against back up: gap #% (#% by date # to #), above zero on # of #, mean of dates #%, below zero on # of #, exact sign flips over dates two-sided p #"
+3006,theories/failed/belly-up.md,p,0.0126,0.0096,"belly up against back up: gap #% (#% by date # to #), above zero on # of #, mean of dates #%, below zero on # of #, exact sign flips over dates two-sided p #"
+3008,theories/failed/belly-up.md,sign,+0.06,-0.00,"what the turning sideways takes away: #% (#% by date # to #), shorter on # of # tags, exact sign flips over dates two-sided p #"
+3009,theories/failed/belly-up.md,sign,-0.2,+0.1,"nose # to # degrees: back up #% (#), on a side #% (#), belly up #% (#)"
+3046,theories/current/scan-step.md,range,-0.72 to 0.02,-0.75 to -0.02,"rate of roll on the gap: # (#% # to #), below zero on # of #, one-sided p #"
+3046,theories/current/scan-step.md,p,0.0243,0.0034,"gap now, turning # s earlier: # (#% # to #), below zero on # of #, one-sided p #"
+3046,theories/current/scan-step.md,sign,+0.02,-0.02,"rate of roll on the gap: # (#% # to #), below zero on # of #, one-sided p #"
+3046,theories/current/scan-step.md,sign,-0.00,+0.02,"gap now, turning # s later: # (#% # to #), below zero on # of #, one-sided p #"
+3047,theories/current/scan-step.md,range,-0.72 to 0.02,-0.75 to -0.02,"rate of roll on the gap: # (#% # to #), below zero on # of #, one-sided p #"
+3047,theories/current/scan-step.md,p,0.0243,0.0034,"gap now, turning # s earlier: # (#% # to #), below zero on # of #, one-sided p #"
+3047,theories/current/scan-step.md,sign,+0.02,-0.02,"rate of roll on the gap: # (#% # to #), below zero on # of #, one-sided p #"
+3047,theories/current/scan-step.md,sign,-0.00,+0.02,"gap now, turning # s later: # (#% # to #), below zero on # of #, one-sided p #"
+3049,theories/current/scan-step.md,sign,+0.51,-1.86,"the three tags of the second plan, sideways: 14_106b #, 14_114b #, 14_119b #"
+3049,theories/current/scan-step.md,sign,+0.06,-0.56,"the three tags of the second plan, sideways: 14_106b #, 14_114b #, 14_119b #"
+3050,theories/current/scan-step.md,sign,-0.08,+0.05,"second half: sideways # (# to #), below zero on # of #; up and down # (# to #), below zero on # of #"
+3051,theories/current/scan-step.md,order,-0.71 and -0.90,-1.04 and -0.82,"A. nose goes one way, slope: # (# to #), below zero on # of # / nose swings back, slope: # (# to #), below zero on # of #"
+3051,theories/current/scan-step.md,order,-0.93 and -1.31,-1.48 and -1.15,"A. nose goes one way, slope: # (# to #), below zero on # of # / nose swings back, slope: # (# to #), below zero on # of #"
+3051,theories/current/scan-step.md,order,-0.48 and -0.49,-0.70 and -0.47,"A. nose goes one way, slope: # (# to #), below zero on # of # / nose swings back, slope: # (# to #), below zero on # of #"
+3055,theories/current/scan-step.md,p,0.0033,0.0133,"sideways: slope on the gap # (tags drawn anew # to #), below zero on # of #, dives moved round #, spread #, one-sided p #; 14_106b #, 14_114b #, 14_119b #"
+3055,theories/current/scan-step.md,sign,+0.03,-0.01,"up and down: slope on the gap # (tags drawn anew # to #), below zero on # of #, dives moved round #, spread #, one-sided p #; 14_106b #, 14_114b #, 14_119b #"
+3057,theories/current/scan-step.md,p,0.0033,0.0133,"sideways: slope on the gap # (tags drawn anew # to #), below zero on # of #, dives moved round #, spread #, one-sided p #; 14_106b #, 14_114b #, 14_119b #"
+3057,theories/current/scan-step.md,sign,+0.03,-0.01,"up and down: slope on the gap # (tags drawn anew # to #), below zero on # of #, dives moved round #, spread #, one-sided p #; 14_106b #, 14_114b #, 14_119b #"
+4002,theories/current/scan-or-gaze.md,range,-0.31 to -0.03,-0.39 to 0.0,"speed of the first half alone, ? allowance for error: # (# to #)"
+5001,theories/current/fixed-beat.md,sign,+0.11,-0.15,"sw15_100a: # and # beats, gaps # and # s | later part alike r # (random moments #) | exponent # (#% # to #) | planted # and # read as # and #"
+5001,theories/current/fixed-beat.md,sign,+0.35,-0.07,"sw15_061c: # and # beats, gaps # and # s | later part alike r # (random moments #) | exponent # (#% # to #) | planted # and # read as # and #"
+5001,theories/current/fixed-beat.md,sign,-0.05,+0.17,"sw15_090b: # and # beats, gaps # and # s | later part alike r # (random moments #) | exponent # (#% # to #) | planted # and # read as # and #"
+5001,theories/current/fixed-beat.md,sign,+0.15,-0.16,"sw15_100b: # and # beats, gaps # and # s | later part alike r # (random moments #) | exponent # (#% # to #) | planted # and # read as # and #"
+5001,theories/current/fixed-beat.md,sign,-0.20,+0.27,"sw16_133a: # and # beats, gaps # and # s | later part alike r # (random moments #) | exponent # (#% # to #) | planted # and # read as # and #"
+5001,theories/current/fixed-beat.md,order,-0.02 and -0.03,-0.03 and -0.02,"sw15_078a: # and # beats, gaps # and # s | later part alike r # (random moments #) | exponent # (#% # to #) | planted # and # read as # and # / sw15_090c: # and"
+5021,theories/failed/start-before-turn.md,sign,7.006949318e-06,-5.699856247e-05,#]
+5021,theories/failed/start-before-turn.md,sign,-8.021731760e-05,4.687650349e-05,#]
+5021,theories/failed/start-before-turn.md,sign,-0.00044756,0.000360089,"later [np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#)] [# # # # #]"
+5021,theories/failed/start-before-turn.md,sign,-0.000408861,0.000198134,"dev [np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#)] [# # # # #]"
+5021,theories/failed/start-before-turn.md,order,0.146158854 and 0.137207031,0.152832031 and 0.155598958,"106a [np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#)] [# # # # #]"
+5021,theories/failed/start-before-turn.md,order,0.148618766 and 0.137207031,0.154041796 and 0.155598958,"106a [np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#)] [# # # # #]"
+5021,theories/failed/start-before-turn.md,order,0.050346521 and 0.051143973,0.047868845 and 0.047795759,"103a [np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#), np.int64(#)] [# # # # #]"
+5024,theories/failed/turn-excess.md,sign,+0.32191,-0.00718,n=# dates=# repeat=# H=# added=# saved=# gain=#%
+5024,theories/failed/turn-excess.md,sign,+0.000169736,-0.000883594,n=# dates=# repeat=# H=# added=# saved=# gain=#%
+5024,theories/failed/turn-excess.md,sign,+0.02333,-0.11507,n=# dates=# repeat=# H=# added=# saved=# gain=#%
+5024,theories/failed/turn-excess.md,sign,-0.001001633,+0.000005677,n=# dates=# repeat=# H=# added=# saved=# gain=#%
+5024,theories/failed/turn-excess.md,sign,-0.15473,+0.00079,n=# dates=# repeat=# H=# added=# saved=# gain=#%
+5024,theories/failed/turn-excess.md,order,0.697551465 and 0.698461239,0.754892934 and 0.754801808,106a # # # # # # #
+5024,theories/failed/turn-excess.md,order,0.109474023 and 0.110243987,0.099926206 and 0.099859084,114b # # # # # # #
+5025,theories/failed/turn-excess.md,order,0.612188237 and 0.612154281,0.584701391 and 0.584767550,100b # # # # # # #
+6022,theories/failed/level-pitch.md,sign,0.103807580760446,-0.2985642690000565,# # # # # # #
+6023,theories/failed/level-pitch.md,sign,5.805800593106633,-0.8953215118583241,# # # # # # #
+6023,theories/failed/level-pitch.md,sign,5.805800593106633,-0.8953215118583241,history updated best-role-gain slope best-role-slope # # # # #
+6068,theories/failed/thirty-checks.md,sign,+0.15,-0.02,already-started SMD pitch: #
+6071,theories/failed/thirty-checks.md,sign,+0.15,-0.02,already-started SMD heard pitch: #
+6092,theories/failed/thirty-checks.md,p,0.0495,0.068,"sw15_091: S #, alone p #, without it p #"
+6095,theories/failed/thirty-checks.md,sign,+0.002,-0.000,"already under way: events minus comparisons, v change # m/s, pitch change # degrees -> FLAG"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,"C6 S: S #, p # from # wrong draws"
+6098,theories/failed/thirty-checks.md,p,0.0358,0.0017,"sw14_106: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0291,0.0008,"sw14_114: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,"sw15_078: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0333,0.0166,"sw15_097: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0291,0.0008,"sw15_100: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0033,"sw16_103: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0333,0.0166,"sw16_134: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1057,0.0477,"without wearer FORK: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,"without wearer FRUIT: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0291,0.0008,"without wearer JOCASTA: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,"without wearer LADYO: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0333,0.0166,"without wearer LAIUS: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,"without wearer NALGENE: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.02,0.0008,"without wearer SALLY: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0108,"without wearer SAM: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0291,0.0008,"without wearer SOPH: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0358,0.0017,"without wearer SOURSOP: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0017,"without wearer TWEAK: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0033,"without wearer UNID: S #, p #"
+6098,theories/failed/thirty-checks.md,p,0.0466,0.0192,"sw15_085: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0125,0.0008,"sw15_090: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1439,0.0399,"sw15_090: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1531,0.0019,"event depth #-# m (# units): S #, p # from # wrong draws"
+6098,theories/failed/thirty-checks.md,p,0.1764,0.0009,"sw14_106: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1664,0.0009,"sw14_114: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1381,0.0076,"sw15_090: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1331,0.0275,"sw15_091: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1764,0.0209,"sw15_097: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1764,0.0009,"sw15_100: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1739,0.0047,"sw16_103: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.1764,0.0209,"sw16_134: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.3557,0.0094,"sw15_061: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.8566,0.0476,"sw15_061: S #, alone p #, without it p #"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,"score: S #, p # from # wrong draws"
+6098,theories/failed/thirty-checks.md,p,0.0275,0.0008,RESULT C6 p=# lodo_max=# direction=#/# units=# abstain=?
+7004,theories/current/date-weights.md,order,0.001 and 0.002,0.001 and 0.001,without D2014_04_24 # codas after # before # largest belly down # / without D2015_03_19 # codas after # before # largest belly down #
+7004,theories/current/date-weights.md,order,0.001 and 0.002,0.001 and 0.001,without D2014_04_29 # codas after # before # largest belly down # / without D2015_03_19 # codas after # before # largest belly down #
+7005,theories/current/date-weights.md,sign,+0.0026,-0.0002,"4R2 nose up # (# to #), largest weight #%"
+7005,theories/current/date-weights.md,sign,+0.0002,-0.0006,"10i turn # (# to #), largest weight #%"
+7005,theories/current/date-weights.md,sign,+0.0018,-0.0010,"4R2 nose up # (# to #), largest weight #%"
+7005,theories/current/date-weights.md,sign,+0.0030,-0.0004,"4R2 turn # (# to #), largest weight #%"
+7005,theories/current/date-weights.md,sign,-0.0085,+0.0031,"6i turn # (# to #), largest weight #%"
+7025,theories/current/last-ascent.md,sign,0.15970570,-1.69474122,additional 133a # miss # # # # # # # # # # #
+7036,theories/failed/roll-return.md,sign,-0.00215452565623865,0.000792237912108106,"reverse observed, null mean, SD, central #% # # # [# #]"
+7045,theories/failed/small-caller-rise.md,half,2 of 3,1 of 3,calf-range: anchors # S1 # scored dates # gain # (#/#) beta # m
+7045,theories/failed/small-caller-rise.md,sign,+0.0326,-0.0710,D2015_03_26: n=# S1=# gain=#
+7045,theories/failed/small-caller-rise.md,sign,+0.048,-0.035,floor # m: anchors # S1 # scored dates # gain # (#/#) beta # m
+7045,theories/failed/small-caller-rise.md,half,1 of 4,3 of 4,floor # m: anchors # S1 # scored dates # gain # (#/#) beta # m

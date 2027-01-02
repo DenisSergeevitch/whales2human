@@ -1,0 +1,20 @@
+17 of 237 whales that count have their strongest return outside the window: 7 before it, 10 after it
+
+place        hydrophone  recording                       whale  what comes back  strongest return, ms after the first one  how many times as strong
+Kona         651         hawaii_k_31_20191203_175845         1            -12.2                                    -0.40                      3.5
+PHR A        591         phr_a_05_20110903_052115            0            -11.7                                    -0.65                      2.2
+PHR A        591         phr_a_05_20110924_021029            5            -16.0                                     3.75                      2.6
+PHR A        591         phr_a_05_20111106_105144            3            -22.7                                     3.35                      2.5
+PHR B north  716         phr_b_08_20150110_084000            1            -21.0                                     3.30                      2.9
+PHR B north  675         phr_b_09_20160227_050115            0            -28.9                                    -0.65                      4.1
+PHR B north  675         phr_b_09_20160801_020230            2            -27.1                                     2.40                      5.1
+PHR B north  678         phr_b_10_20161204_063000            1            -35.9                                     3.40                     36.8
+PHR B north  678         phr_b_10_20170116_110230            1            -27.3                                     3.80                      3.1
+PHR B south  678         phr_b_15_20230312_144500            1            -23.8                                    -0.65                     19.3
+PHR B south  993         phr_b_16_20240105_075000            1            -17.4                                     2.50                      2.7
+PHR B south  993         phr_b_16_20240304_122730            0            -30.3                                     3.00                      6.9
+PHR B south  993         phr_b_16_20240602_080230            0            -19.5                                    -0.65                      5.5
+Saipan       695         saipan_a_05_20141115_042500         4            -20.8                                    -0.65                      7.7
+Saipan       668         saipan_a_06_20150715_013445         4            -30.4                                     3.20                      4.3
+Saipan       691         saipan_a_07_20160919_161300         6            -22.1                                     3.55                     17.5
+Saipan       691         saipan_a_07_20170315_114630         0            -21.2                                    -0.55                      2.6

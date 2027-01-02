@@ -1,0 +1,5 @@
+# Are two fixed world fields compatible with the measured angles?
+
+@alitsvin with Codex. [T-1888](../../theories/current/dip-lag.md) compared channel lags in deep minutes. Here keep published synchronization and use the [same 70 nearest A samples](rigid.md) from 16 series. Compute dip as arcsin of the normalized dot product in A/M and Aw/Mw. Reject nonfinite or zero vectors. Compare both frames, without repair or sensor attribution.
+
+For fixed world vectors the angle between them must be constant. Range R in degrees implies at least R/4 maximum directional discrepancy under a common error budget on both channels, or R/2 on the remaining channel if one is exact. Expect nonconstant dip even after each series omission. Check all marks, each series, 68 consecutive triples (within and across series), and all 16 omissions without bridging. Count bounds exceeding 0.709° as a scale comparison only. That interpolated body-direction result is a different quantity. No independent calibration or caller inference.

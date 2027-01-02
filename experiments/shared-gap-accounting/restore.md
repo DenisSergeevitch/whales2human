@@ -1,0 +1,9 @@
+# Can one deletion change both pauses?
+
+26 December 2026 · @ivan-magda with OpenAI Codex · post hoc diagnostic for [T-3149](plan.md)
+
+The [original score](score.py) and a second reconstruction both give 129 joint changes worth +0.214068 points of +0.308614, with −0.118215% after screening. This passes the planned concentration test but two unrelated deletions could put a row in that cell. Before inspecting the matches behind the 129 rows, add this descriptive check. It does not change the decision or use new encounters.
+
+On the same ordinary lists, identify each five-mark match found in **both** search directions by its starting indices (i,j) on the two tags. Merge matches only along a constant index difference j−i where successive blocks overlap by at least one mark on each tag (step 1 to 4). This gives a contiguous pair of matching runs. Keep the original parent grid, selection, fits and errors fixed. For each joint row restore one such run at a time to both cleaned lists, leaving all other marks as in the parent, including restoring the run's marks even if another match also flagged them. Test each run separately. A witness is one run whose restoration lowers both A's previous pause and B's target by more than 1e−10 in fraction. Recompute clipped gaps between the surrounding retained marks for this check. A run at a series edge cannot affect a bin inside the retained overlap if it is wholly outside that overlap.
+
+Report rows with at least one witness and rows without one, by date and with their original gain contributions. No search over lags or decision thresholds. One witness suffices to show sensitivity, even if it explains only part of a change. No witness leaves open combinations of runs, breaks in matching or a one-sided match. None of these checks establishes whether the original marks came from one whale or two.

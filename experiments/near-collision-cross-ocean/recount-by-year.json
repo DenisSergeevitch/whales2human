@@ -1,0 +1,401 @@
+{
+ "slash_one_row": {
+  "BASE": {
+   "admitted_rows": 6734,
+   "retained_rows": 5493,
+   "qualifying_dates": 86,
+   "near_pairs": 104,
+   "eligible_pairs": 12849,
+   "exact_null_mean": 0.0032445594,
+   "excess_pp": 0.484946,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.419263,
+   "max_lodo_excess_pp": 0.648548,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT": {
+   "admitted_rows": 6734,
+   "retained_rows": 3976,
+   "qualifying_dates": 85,
+   "near_pairs": 100,
+   "eligible_pairs": 9765,
+   "exact_null_mean": 0.0068661098,
+   "excess_pp": 0.337455,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.297404,
+   "max_lodo_excess_pp": 0.475418,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT_IDN": {
+   "admitted_rows": 6734,
+   "retained_rows": 2923,
+   "qualifying_dates": 82,
+   "near_pairs": 79,
+   "eligible_pairs": 6018,
+   "exact_null_mean": 0.0094167042,
+   "excess_pp": 0.371058,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.315553,
+   "max_lodo_excess_pp": 0.461154,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_NAMED": {
+   "admitted_rows": 2219,
+   "retained_rows": 827,
+   "qualifying_dates": 38,
+   "near_pairs": 20,
+   "eligible_pairs": 1022,
+   "exact_null_mean": 0.0113001289,
+   "excess_pp": 0.826934,
+   "p_one_sided": 0.011,
+   "min_lodo_excess_pp": 0.533086,
+   "max_lodo_excess_pp": 1.054196,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_UNNAMED": {
+   "admitted_rows": 4515,
+   "retained_rows": 2096,
+   "qualifying_dates": 54,
+   "near_pairs": 59,
+   "eligible_pairs": 4996,
+   "exact_null_mean": 0.009031424,
+   "excess_pp": 0.277802,
+   "p_one_sided": 0.009,
+   "min_lodo_excess_pp": 0.237923,
+   "max_lodo_excess_pp": 0.365472,
+   "min_lodo_date": "2010-03-06"
+  }
+ },
+ "slash_one_row_inside": {
+  "BASE": {
+   "admitted_rows": 6762,
+   "retained_rows": 5512,
+   "qualifying_dates": 86,
+   "near_pairs": 104,
+   "eligible_pairs": 12867,
+   "exact_null_mean": 0.0032350111,
+   "excess_pp": 0.484768,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.41918,
+   "max_lodo_excess_pp": 0.647899,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT": {
+   "admitted_rows": 6762,
+   "retained_rows": 3994,
+   "qualifying_dates": 85,
+   "near_pairs": 100,
+   "eligible_pairs": 9776,
+   "exact_null_mean": 0.0068534533,
+   "excess_pp": 0.337568,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.297576,
+   "max_lodo_excess_pp": 0.47536,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT_IDN": {
+   "admitted_rows": 6762,
+   "retained_rows": 2949,
+   "qualifying_dates": 82,
+   "near_pairs": 80,
+   "eligible_pairs": 6082,
+   "exact_null_mean": 0.0094546299,
+   "excess_pp": 0.369894,
+   "p_one_sided": 0.002,
+   "min_lodo_excess_pp": 0.314957,
+   "max_lodo_excess_pp": 0.458581,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_NAMED": {
+   "admitted_rows": 2222,
+   "retained_rows": 827,
+   "qualifying_dates": 38,
+   "near_pairs": 20,
+   "eligible_pairs": 1022,
+   "exact_null_mean": 0.0113001289,
+   "excess_pp": 0.826934,
+   "p_one_sided": 0.011,
+   "min_lodo_excess_pp": 0.533086,
+   "max_lodo_excess_pp": 1.054196,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_UNNAMED": {
+   "admitted_rows": 4540,
+   "retained_rows": 2122,
+   "qualifying_dates": 54,
+   "near_pairs": 60,
+   "eligible_pairs": 5060,
+   "exact_null_mean": 0.0090818829,
+   "excess_pp": 0.277582,
+   "p_one_sided": 0.007,
+   "min_lodo_excess_pp": 0.238209,
+   "max_lodo_excess_pp": 0.363779,
+   "min_lodo_date": "2010-03-06"
+  }
+ },
+ "years_2005_2012": {
+  "BASE": {
+   "admitted_rows": 4917,
+   "retained_rows": 3834,
+   "qualifying_dates": 80,
+   "near_pairs": 96,
+   "eligible_pairs": 6813,
+   "exact_null_mean": 0.005651687,
+   "excess_pp": 0.843902,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.756582,
+   "max_lodo_excess_pp": 1.006426,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT": {
+   "admitted_rows": 4917,
+   "retained_rows": 2778,
+   "qualifying_dates": 80,
+   "near_pairs": 95,
+   "eligible_pairs": 5564,
+   "exact_null_mean": 0.0113833719,
+   "excess_pp": 0.569068,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.519712,
+   "max_lodo_excess_pp": 0.65747,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN": {
+   "admitted_rows": 4917,
+   "retained_rows": 2152,
+   "qualifying_dates": 77,
+   "near_pairs": 79,
+   "eligible_pairs": 4464,
+   "exact_null_mean": 0.0125941597,
+   "excess_pp": 0.510297,
+   "p_one_sided": 0.002,
+   "min_lodo_excess_pp": 0.438962,
+   "max_lodo_excess_pp": 0.612396,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_NAMED": {
+   "admitted_rows": 1628,
+   "retained_rows": 705,
+   "qualifying_dates": 36,
+   "near_pairs": 20,
+   "eligible_pairs": 799,
+   "exact_null_mean": 0.0143921583,
+   "excess_pp": 1.063913,
+   "p_one_sided": 0.01,
+   "min_lodo_excess_pp": 0.719176,
+   "max_lodo_excess_pp": 1.212639,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_UNNAMED": {
+   "admitted_rows": 3289,
+   "retained_rows": 1447,
+   "qualifying_dates": 49,
+   "near_pairs": 59,
+   "eligible_pairs": 3665,
+   "exact_null_mean": 0.0122021813,
+   "excess_pp": 0.389605,
+   "p_one_sided": 0.005,
+   "min_lodo_excess_pp": 0.335965,
+   "max_lodo_excess_pp": 0.486431,
+   "min_lodo_date": "2010-03-06"
+  }
+ },
+ "years_2014_2016_one_row": {
+  "BASE": {
+   "admitted_rows": 3313,
+   "retained_rows": 2618,
+   "qualifying_dates": 13,
+   "near_pairs": 45,
+   "eligible_pairs": 10012,
+   "exact_null_mean": 0.0019022484,
+   "excess_pp": 0.259236,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.169164,
+   "max_lodo_excess_pp": 0.454036,
+   "min_lodo_date": "2015-04-01"
+  },
+  "PLUS_UNIT": {
+   "admitted_rows": 3313,
+   "retained_rows": 1560,
+   "qualifying_dates": 13,
+   "near_pairs": 42,
+   "eligible_pairs": 5827,
+   "exact_null_mean": 0.0050045662,
+   "excess_pp": 0.220326,
+   "p_one_sided": 0.002,
+   "min_lodo_excess_pp": 0.173869,
+   "max_lodo_excess_pp": 0.293106,
+   "min_lodo_date": "2016-04-24"
+  },
+  "PLUS_UNIT_IDN": {
+   "admitted_rows": 3313,
+   "retained_rows": 918,
+   "qualifying_dates": 13,
+   "near_pairs": 23,
+   "eligible_pairs": 2224,
+   "exact_null_mean": 0.0068430249,
+   "excess_pp": 0.34987,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.266977,
+   "max_lodo_excess_pp": 0.529664,
+   "min_lodo_date": "2016-05-13"
+  },
+  "PLUS_UNIT_IDN_NAMED": {
+   "admitted_rows": 1240,
+   "retained_rows": 223,
+   "qualifying_dates": 9,
+   "near_pairs": 5,
+   "eligible_pairs": 461,
+   "exact_null_mean": 0.0097441724,
+   "excess_pp": 0.110181,
+   "p_one_sided": 0.542,
+   "min_lodo_excess_pp": -0.096339,
+   "max_lodo_excess_pp": 0.506789,
+   "min_lodo_date": "2015-04-01"
+  },
+  "PLUS_UNIT_IDN_UNNAMED": {
+   "admitted_rows": 2073,
+   "retained_rows": 695,
+   "qualifying_dates": 13,
+   "near_pairs": 18,
+   "eligible_pairs": 1763,
+   "exact_null_mean": 0.0060844151,
+   "excess_pp": 0.412545,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.307061,
+   "max_lodo_excess_pp": 0.532443,
+   "min_lodo_date": "2016-05-13"
+  }
+ },
+ "all_one_row": {
+  "BASE": {
+   "admitted_rows": 8230,
+   "retained_rows": 6841,
+   "qualifying_dates": 95,
+   "near_pairs": 143,
+   "eligible_pairs": 17112,
+   "exact_null_mean": 0.0030544868,
+   "excess_pp": 0.530222,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.483264,
+   "max_lodo_excess_pp": 0.714018,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT": {
+   "admitted_rows": 8230,
+   "retained_rows": 5347,
+   "qualifying_dates": 93,
+   "near_pairs": 140,
+   "eligible_pairs": 15079,
+   "exact_null_mean": 0.0062223146,
+   "excess_pp": 0.306212,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.279408,
+   "max_lodo_excess_pp": 0.41269,
+   "min_lodo_date": "2010-02-03"
+  },
+  "PLUS_UNIT_IDN": {
+   "admitted_rows": 8230,
+   "retained_rows": 3913,
+   "qualifying_dates": 91,
+   "near_pairs": 107,
+   "eligible_pairs": 8390,
+   "exact_null_mean": 0.008926819,
+   "excess_pp": 0.382646,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.343346,
+   "max_lodo_excess_pp": 0.44408,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_NAMED": {
+   "admitted_rows": 2868,
+   "retained_rows": 1104,
+   "qualifying_dates": 47,
+   "near_pairs": 26,
+   "eligible_pairs": 1513,
+   "exact_null_mean": 0.011097159,
+   "excess_pp": 0.608724,
+   "p_one_sided": 0.006,
+   "min_lodo_excess_pp": 0.396214,
+   "max_lodo_excess_pp": 0.787711,
+   "min_lodo_date": "2010-02-11"
+  },
+  "PLUS_UNIT_IDN_UNNAMED": {
+   "admitted_rows": 5362,
+   "retained_rows": 2809,
+   "qualifying_dates": 62,
+   "near_pairs": 81,
+   "eligible_pairs": 6877,
+   "exact_null_mean": 0.0084493253,
+   "excess_pp": 0.332907,
+   "p_one_sided": 0.001,
+   "min_lodo_excess_pp": 0.304196,
+   "max_lodo_excess_pp": 0.397795,
+   "min_lodo_date": "2010-03-06"
+  }
+ },
+ "named_without": {
+  "all_one_row": {
+   "nothing": {
+    "near_pairs": 26,
+    "eligible_pairs": 1513,
+    "exact_null_mean": 0.011097159,
+    "p_one_sided": 0.0076
+   },
+   "whale 5562": {
+    "near_pairs": 16,
+    "eligible_pairs": 1369,
+    "exact_null_mean": 0.0089382251,
+    "p_one_sided": 0.1131
+   },
+   "2010-02-11": {
+    "near_pairs": 19,
+    "eligible_pairs": 1358,
+    "exact_null_mean": 0.0100290251,
+    "p_one_sided": 0.0442
+   },
+   "2010-03-04": {
+    "near_pairs": 23,
+    "eligible_pairs": 1446,
+    "exact_null_mean": 0.0115144598,
+    "p_one_sided": 0.0432
+   },
+   "any other whale": {
+    "whales": 16,
+    "min_p": 0.0051,
+    "max_p": 0.0108
+   }
+  },
+  "years_2005_2012": {
+   "nothing": {
+    "near_pairs": 20,
+    "eligible_pairs": 799,
+    "exact_null_mean": 0.0143921583,
+    "p_one_sided": 0.0091
+   },
+   "whale 5562": {
+    "near_pairs": 10,
+    "eligible_pairs": 655,
+    "exact_null_mean": 0.0106042184,
+    "p_one_sided": 0.1307
+   },
+   "2010-02-11": {
+    "near_pairs": 13,
+    "eligible_pairs": 644,
+    "exact_null_mean": 0.012994571,
+    "p_one_sided": 0.0526
+   },
+   "2010-03-04": {
+    "near_pairs": 17,
+    "eligible_pairs": 732,
+    "exact_null_mean": 0.0154950372,
+    "p_one_sided": 0.0458
+   },
+   "any other whale": {
+    "whales": 14,
+    "min_p": 0.0047,
+    "max_p": 0.0133
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+test, 1 to 3 minutes
+  planned                                      -0.002 (-0.058 to +0.059), p 0.941, every day alike -0.032. 745 pairs, 123 days
+  ahead by more than 0.3                       -0.002 (-0.050 to +0.055), p 0.940, every day alike -0.021. 1193 pairs, 153 days
+  ahead by more than 0.7                       +0.021 (-0.035 to +0.092), p 0.492, every day alike +0.003. 492 pairs, 96 days
+  ahead by more than 1.0                       +0.038 (-0.035 to +0.116), p 0.298, every day alike +0.021. 326 pairs, 81 days
+  ahead by more than 1.3                       +0.048 (-0.043 to +0.144), p 0.308, every day alike -0.018. 210 pairs, 66 days
+  course stronger than 0.5                     -0.004 (-0.055 to +0.047), p 0.884, every day alike -0.012. 836 pairs, 139 days
+  course stronger than 1.5                     -0.010 (-0.085 to +0.077), p 0.800, every day alike -0.031. 544 pairs, 91 days
+  course stronger than 2.0                     +0.007 (-0.083 to +0.096), p 0.890, every day alike -0.007. 373 pairs, 67 days
+  course from 45 minutes before and after      +0.003 (-0.059 to +0.079), p 0.934, every day alike +0.062. 740 pairs, 131 days
+  at least 30 degrees apart                    -0.002 (-0.058 to +0.058), p 0.936, every day alike -0.033. 744 pairs, 123 days
+  at least 10 intervals in 30 s                +0.026 (-0.045 to +0.103), p 0.466, every day alike -0.011. 662 pairs, 117 days
+  pace not cut                                 +0.003 (-0.049 to +0.062), p 0.924, every day alike -0.033. 745 pairs, 123 days
+  0.5 minutes apart                            -0.005 (-0.032 to +0.020), p 0.687, every day alike -0.032. 745 pairs, 123 days
+  1.0 minutes apart                            +0.006 (-0.038 to +0.051), p 0.783, every day alike -0.037. 740 pairs, 121 days
+  1.5 minutes apart                            +0.015 (-0.042 to +0.080), p 0.594, every day alike -0.004. 738 pairs, 121 days
+  2.0 minutes apart                            +0.008 (-0.053 to +0.087), p 0.815, every day alike +0.005. 695 pairs, 111 days
+  2.5 minutes apart                            -0.000 (-0.069 to +0.077), p 0.993, every day alike -0.044. 611 pairs, 91 days
+  3.0 minutes apart                            +0.032 (-0.060 to +0.157), p 0.506, every day alike +0.053. 502 pairs, 75 days
+  3.5 minutes apart                            -0.058 (-0.186 to +0.050), p 0.306, every day alike -0.035. 396 pairs, 60 days
+  4.0 minutes apart                            -0.111 (-0.253 to +0.013), p 0.082, every day alike -0.094. 323 pairs, 52 days
+  pace less the whale's own mean               +0.015 (-0.037 to +0.055), p 0.491, every day alike -0.040. 745 pairs, 123 days
+  rank of the pace in place of the pace        -0.008 (-0.074 to +0.062), p 0.804, every day alike -0.048. 745 pairs, 123 days
+development and test together, exploratory
+  1 to 3 min                                   +0.009 (-0.031 to +0.051), p 0.660, every day alike -0.015. 1883 pairs, 228 days
+  4 to 6 min                                   -0.032 (-0.114 to +0.046), p 0.417, every day alike -0.021. 838 pairs, 108 days
+  1 to 3 min, ahead by more than 1             +0.015 (-0.035 to +0.066), p 0.560, every day alike +0.021. 731 pairs, 139 days
+the shared part, for comparison: slope of one whale's pace on the other's 1 to 3 minutes earlier, and on its own
+  development    other +0.12, own +0.50
+  test           other +0.05, own +0.48

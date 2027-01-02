@@ -1,0 +1,6 @@
+7526 rows, 19 types, 97 days
+exact gaps               0.992
+text, 31.25 ms           0.961
+text, 10 ms              0.991
+gaps rounded, 31.25 ms   0.991
+types that lose most on 31.25 ms: 10i 100% to 82%, 9i 100% to 89%, 7i 99% to 88%, 6i 100% to 93%, 1+31 92% to 86% | 5R1 100.0% to 100.0%

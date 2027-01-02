@@ -1,0 +1,16 @@
+ordered exclusions (links counted separately across blocks)
+main (blocks,groups,max steps,minimum erased) all | no skips (2, 2, 1, 2) (1, 1, 1, 1)
+fast (blocks,groups,max steps,minimum erased) all | no skips (2, 2, 1, 2) (1, 1, 1, 1)
+peaks (blocks,groups,max steps,minimum erased) all | no skips (0, 0, 0, 0) (0, 0, 0, 0)
+loose (blocks,groups,max steps,minimum erased) all | no skips (0, 0, 0, 0) (0, 0, 0, 0)
+paths (blocks,groups,max steps,minimum erased) all | no skips (0, 0, 0, 0) (0, 0, 0, 0)
+joint (blocks,groups,max steps,minimum erased) all | no skips (0, 0, 0, 0) (0, 0, 0, 0)
+direct witnesses using the midpoint in each domain
+arrival ms 0.0 [('both', 41), ('emission_ties', 0), ('inserted', 231), ('returns', 38), ('single', 35), ('whole', 43), ('zeros', 17)]
+arrival ms 0.5 [('both', 43), ('emission_ties', 0), ('inserted', 288), ('returns', 40), ('single', 40), ('whole', 45), ('zeros', 232)]
+arrival ms 1.0 [('both', 43), ('emission_ties', 0), ('inserted', 294), ('returns', 40), ('single', 44), ('whole', 45), ('zeros', 337)]
+arrival ms 2.5 [('both', 43), ('emission_ties', 0), ('inserted', 294), ('returns', 40), ('single', 44), ('whole', 45), ('zeros', 395)]
+
+OK ordered-link deletion cells 270
+links, blocks, groups, pairs, active strips and constrained blocks at zero and five metres 440 45 5 3601 2 2 1 1
+links, blocks, groups, pairs, active strips and constrained blocks at zero and five metres 345 30 3 3118 1 1 1 1

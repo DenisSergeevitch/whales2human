@@ -1,0 +1,74 @@
+Counts are recordings/recorder-days/tracks. D whole day, X without file, P past, F past + file
+All 8742/1364/15832 8 kHz 1126/189/2885
+past >= 1: 324/190/497 lost of 6080/771/10861
+Losses by X,F labels [(('O', 'S'), 4), (('S', 'O'), 5), (('S', 'S'), 154), (('S', 'U'), 120), (('U', 'S'), 40), (('U', 'U'), 1)]
+  X admits True, F admits True: 154/147/256
+  X admits True, F admits False: 125/63/187
+  X admits False, F admits True: 44/43/53
+  X admits False, F admits False: 1/1/1
+past >= 4: 73/24/146 lost of 4639/496/8926
+past60 >= 1: 324/190/497 lost of 6080/771/10861
+Changed from P 0/0/0
+past20 >= 1: 322/189/495 lost of 6073/770/10853
+Changed from P 8/7/13
+pastH >= 1: 272/114/451 lost of 5453/682/9867
+Changed from P 623/444/1035
+  Blake Escarpment: 104/1307
+  Cape Hatteras: 26/171
+  Charleston Bump: 1/8
+  Gulf of Maine, second site: 16/103
+  Jacksonville: 18/140
+  Northeast Channel: 119/3342
+  Savannah Deep: 8/192
+  Virginia Canyons: 18/702
+  Wilmington: 14/115
+Leave out each place: 4.609% to 7.487%
+Leave out each day: 5.146% to 5.389%
+all 8742/1364/15832
+ D to X columns S O U
+  S 6749/771/11819 8/7/14 262/257/312
+  O 5/3/15 116/15/206 9/5/19
+  U 5/2/8 7/3/9 1581/407/3430
+ D to P columns S O U
+  S 5756/738/10364 6/5/9 1257/939/1772
+  O 9/3/23 66/14/119 55/18/98
+  U 19/7/29 5/4/6 1569/407/3412
+ D to F columns S O U
+  S 6695/939/11713 6/5/9 318/189/423
+  O 9/3/21 84/18/170 37/17/49
+  U 19/7/28 5/4/8 1569/407/3411
+no earlier tracks 1364/1364/1832
+ D to X columns S O U
+  S 720/720/1021 2/2/6 217/217/257
+  O 1/1/1 15/15/21 2/2/2
+  U 1/1/1 1/1/1 405/405/522
+ D to P columns S O U
+  S 0/0/0 0/0/0 939/939/1284
+  O 0/0/0 0/0/0 18/18/24
+  U 0/0/0 0/0/0 407/407/524
+ D to F columns S O U
+  S 751/751/1065 0/0/0 188/188/219
+  O 0/0/0 1/1/4 17/17/20
+  U 0/0/0 0/0/0 407/407/524
+D to X with S: lost 270/262/326 added 10/5/23
+D to X with SU: lost 15/10/23 added 14/7/34
+D to P with S: lost 1263/939/1781 added 28/10/52
+D to P with SU: lost 11/9/15 added 64/18/121
+D to F with S: lost 324/190/432 added 28/10/49
+D to F with SU: lost 11/9/17 added 46/17/70
+One flag can erase 245/235/264
+One flag can add 386/216/466
+After scoring: exclude days that have no other file for X
+Losses in X 102/94/126 of 6851/771/11945
+After scoring: examples (recorder stamp D X P F, then P, focal and total pulses/tracks)
+AE22023-705 20230731T190128Z S O O S 0/4 1/2 1/6
+BLE2019-705 20200428T031956Z S S U S 0/4 1/1 5/12
+At least two qualifying intervals 2857/604/9379
+S  D: 2330/480/7051 median spread 87.00 ms
+S  X: 2296/453/6980 median spread 87.00 ms
+S  P: 2068/417/6357 median spread 86.00 ms
+S  F: 2291/486/6944 median spread 87.00 ms
+SU D: 2808/590/9239 median spread 85.00 ms
+SU X: 2810/593/9249 median spread 85.00 ms
+SU P: 2828/601/9299 median spread 85.00 ms
+SU F: 2816/595/9259 median spread 85.00 ms

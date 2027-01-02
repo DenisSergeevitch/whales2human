@@ -1,0 +1,45 @@
+$ coda_turn.py S06 retag.csv --plan
+444 moments; pair, moments, of them with a coda in the ten minutes before: 15_061bc 73 36, 15_078ab 55 12, 15_078ac 46 9, 15_078bc 46 9, 15_090ab 113 24, 15_091ab 111 14
+  spread of the common part 0.39, mean +0.090
+  common part larger by 0 after codas: p <= .05 in 8%, p <= 0.02 in 3% of 600 seas
+  common part larger by 0.1 after codas: p <= .05 in 59%, p <= 0.02 in 41% of 150 seas
+  common part larger by 0.15 after codas: p <= .05 in 81%, p <= 0.02 in 65% of 150 seas
+  common part larger by 0.2 after codas: p <= .05 in 99%, p <= 0.02 in 91% of 150 seas
+
+$ coda_turn.py S06 retag.csv --extra
+444 moments; pair, moments, of them with a coda in the ten minutes before: 15_061bc 73 36, 15_078ab 55 12, 15_078ac 46 9, 15_078bc 46 9, 15_090ab 113 24, 15_091ab 111 14
+  common part, after codas less without: -0.065, listing moved +0.002 (to +0.097), p 0.8908, 104 of 444 moments after codas
+  -> not shown
+  without sw15_061: -0.063, listing moved +0.006 (to +0.114), p 0.8580, 68 of 371 moments after codas
+  without sw15_078: -0.081, listing moved +0.000 (to +0.097), p 0.9155, 74 of 297 moments after codas
+  without sw15_090: -0.053, listing moved +0.003 (to +0.134), p 0.7735, 80 of 331 moments after codas
+  without sw15_091: -0.064, listing moved +0.004 (to +0.110), p 0.8625, 90 of 333 moments after codas
+  coda in the last 5 minutes: -0.041, listing moved +0.003 (to +0.110), p 0.7430, 66 of 444 moments after codas
+  coda in the last 20 minutes: -0.029, listing moved +0.003 (to +0.092), p 0.7190, 152 of 444 moments after codas
+  coda in the same ten minutes as the turn (yardstick): -0.063, listing moved +0.003 (to +0.098), p 0.9010, 102 of 444 moments after codas
+  coda in the ten minutes after the turn: -0.003, listing moved +0.004 (to +0.101), p 0.5405, 101 of 444 moments after codas
+  both deeper than 200 m on average before: -0.001, listing moved +0.001 (to +0.150), p 0.4820, 26 of 195 moments after codas
+  one of them shallower than 200 m before: -0.085, listing moved +0.001 (to +0.134), p 0.8700, 78 of 249 moments after codas
+  size of the two turns, whatever their direction: -0.056, listing moved +0.004 (to +0.128), p 0.7765, 104 of 444 moments after codas
+  mean common part without: +0.093, as agreement +0.25, 340 moments
+  mean common part after codas: +0.080, as agreement +0.24, 104 moments
+
+$ recount.py S06 retag.csv
+233 windows, 54 after codas; agreement of the two changes +0.546; after codas less without +0.032, labels moved +0.004 (to +0.170), p 0.3965
+  061: after codas +0.78 (19), without +0.44 (19)
+  078: after codas +0.48 (15), without +0.47 (65)
+  090: after codas +0.57 (13), without +0.70 (45)
+  091: after codas +0.36 (7), without +0.50 (50)
+
+$ review.py   (after an internal review)
+sw15_078b: 2 of 18929 seconds without direction
+444 (np.float64(-0.06525065814259105), np.float64(0.002891341154800775), np.float64(0.10261983868004647), np.float64(0.877))
+  add to real 0 p 0.901
+  add to real 0.05 p 0.585
+  add to real 0.1 p 0.254
+  add to real 0.15 p 0.064
+  add to real 0.2 p 0.010
+  common lasting turn of 0 deg after each coda bout: found 0.03, mean effect 0.006
+  common lasting turn of 30 deg after each coda bout: found 0.03, mean effect 0.037
+  common lasting turn of 60 deg after each coda bout: found 0.58, mean effect 0.147
+  common lasting turn of 90 deg after each coda bout: found 0.85, mean effect 0.249

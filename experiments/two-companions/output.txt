@@ -1,0 +1,44 @@
+20 planned scores; under their own limit 6; expected by luck 0.8
+  shared-turn          together  p 0.0001  Holm 0.002  yes
+  shared-turn-again    together  p 0.0001  Holm 0.002  no verdict: the plan asked for three pairs, whatever the score
+  rest-together        together  p 0.0018  Holm 0.032  yes, but 20 of the 24 cases are one series of four hours. With the start of the series kept .06
+  one-ahead            first     p 0.0020  Holm 0.034  passed: a link of 0.8% of the error in one pair, possibly by mending GPS errors
+  course-minutes       together  p 0.0050  Holm 0.080  yes, loosely and unevenly: without one pair .18, without two broken compasses .0001 (both seen after the score)
+  first-down           first     p 0.0120  Holm 0.180  undone: a shared drift of depth passes in 20 to 70% of tries
+  course-map           sound     p 0.0450  Holm 0.630  not shown; with corrected records it passes its limit but fails without one date and in the second program
+  who-turns-first      first     p 0.0590  Holm 0.767  not shown
+  first-down-again     first     p 0.0590  Holm 0.767  not repeated, too small to tell
+  rise-faster          first     p 0.1100  Holm 1.000  not shown
+  pull-together        first     p 0.1300  Holm 1.000  not shown
+  two-minutes          together  p 0.2400  Holm 1.000  too small to tell
+  buzz-goes-down       sound     p 0.3200  Holm 1.000  not repeated, a weak no
+  meet-to-turn         sound     p 0.3300  Holm 1.000  not shown, open
+  catch-up             first     p 0.4800  Holm 1.000  not shown
+  depth-minutes        first     p 0.8000  Holm 1.000  not shown, a weak no
+  depth-minutes        together  p 0.8700  Holm 1.000  not shown
+  coda-turn            sound     p 0.8900  Holm 1.000  not shown
+  companion-course     first     p 0.9000  Holm 1.000  not shown
+  towards-companion    first     p 0.9300  Holm 1.000  not shown
+
+$ holm.py --corrected
+20 planned scores; under their own limit 7; expected by luck 0.8
+  shared-turn          together  p 0.0001  Holm 0.002  yes
+  shared-turn-again    together  p 0.0001  Holm 0.002  no verdict: the plan asked for three pairs, whatever the score
+  course-minutes       together  p 0.0001  Holm 0.002  yes, loosely and unevenly: without one pair .18, without two broken compasses .0001 (both seen after the score)
+  rest-together        together  p 0.0018  Holm 0.031  yes, but 20 of the 24 cases are one series of four hours. With the start of the series kept .06
+  one-ahead            first     p 0.0020  Holm 0.032  passed: a link of 0.8% of the error in one pair, possibly by mending GPS errors
+  first-down           first     p 0.0120  Holm 0.180  undone: a shared drift of depth passes in 20 to 70% of tries
+  course-map           sound     p 0.0140  Holm 0.196  not shown; with corrected records it passes its limit but fails without one date and in the second program
+  who-turns-first      first     p 0.0590  Holm 0.767  not shown
+  first-down-again     first     p 0.0590  Holm 0.767  not repeated, too small to tell
+  rise-faster          first     p 0.1100  Holm 1.000  not shown
+  pull-together        first     p 0.1300  Holm 1.000  not shown
+  two-minutes          together  p 0.2400  Holm 1.000  too small to tell
+  buzz-goes-down       sound     p 0.3200  Holm 1.000  not repeated, a weak no
+  meet-to-turn         sound     p 0.3300  Holm 1.000  not shown, open
+  catch-up             first     p 0.4800  Holm 1.000  not shown
+  depth-minutes        first     p 0.8000  Holm 1.000  not shown, a weak no
+  coda-turn            sound     p 0.8500  Holm 1.000  not shown
+  depth-minutes        together  p 0.8700  Holm 1.000  not shown
+  companion-course     first     p 0.9000  Holm 1.000  not shown
+  towards-companion    first     p 0.9300  Holm 1.000  not shown

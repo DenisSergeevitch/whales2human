@@ -1,0 +1,9 @@
+pairs of dates, February to July: [27, 29, 27, 23, 27, 29] in all 162
+month 02: 27 pairs, whales on 14 dates in 2023 and 16 in 2024, +7.4 points
+month 03: 29 pairs, whales on 16 dates in 2023 and 15 in 2024, -3.4 points
+month 04: 27 pairs, whales on 13 dates in 2023 and 13 in 2024, +0.0 points
+month 05: 23 pairs, whales on 6 dates in 2023 and 12 in 2024, +26.1 points
+month 06: 27 pairs, whales on 16 dates in 2023 and 12 in 2024, -14.8 points
+month 07: 29 pairs, whales on 6 dates in 2023 and 14 in 2024, +27.6 points
+2024 less 2023: +6.8 points on 162 pairs, higher in 3 of 6 months
+BY THE RULE: the line was not reached

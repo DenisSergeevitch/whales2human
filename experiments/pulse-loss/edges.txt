@@ -1,0 +1,8 @@
+main
+groups with unavoidable internal loss at optimum 4
+[('extra losses if boundary only', 112), ('incompatible ppm 0', 59), ('incompatible ppm 1000', 58), ('incompatible ppm 20', 59), ('incompatible ppm None', 49), ('internal links', 37), ('supported boundary', 431), ('supported freely', 441)]
+largest sigma ms, min and max on omission 19.32135513675377 14.826927827374554 19.32135513675377
+peaks
+groups with unavoidable internal loss at optimum 3
+[('extra losses if boundary only', 28), ('incompatible ppm 0', 18), ('incompatible ppm 1000', 18), ('incompatible ppm 20', 18), ('incompatible ppm None', 14), ('internal links', 8), ('supported boundary', 440), ('supported freely', 441)]
+largest sigma ms, min and max on omission 19.32135513675377 14.826927827374554 19.32135513675377

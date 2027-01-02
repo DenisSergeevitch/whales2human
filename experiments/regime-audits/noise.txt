@@ -1,0 +1,22 @@
+bound 1/100 error 0 same observed level 133/200 second lambda 1/400
+bound 1/100 error 1/400 same observed level 133/200 second lambda 1/796
+bound 1/100 error 1/100 same observed level 133/200 second lambda -1/392
+bound 1/1000 error 0 same observed level 1333/2000 second lambda 1/4000
+bound 1/1000 error 1/4000 same observed level 1333/2000 second lambda 1/7996
+bound 1/1000 error 1/1000 same observed level 1333/2000 second lambda -1/3992
+bound 1/1000000 error 0 same observed level 1333333/2000000 second lambda 1/4000000
+bound 1/1000000 error 1/4000000 same observed level 1333333/2000000 second lambda 1/7999996
+bound 1/1000000 error 1/1000000 same observed level 1333333/2000000 second lambda -1/3999992
+first two moments agree 1/2 5/16 third moments 7/32 31/128
+two-level example, triple positive 7/32 79/384
+retention 1/2 eigenvalues 1/4 7/16
+retention 9/13 eigenvalues -1/26 23/104
+matched doubles with both errors below 1/100
+matched doubles with both errors below 1/1000
+matched doubles with both errors below 1/1000000
+two-group inversions 3025 three-answer inversions 495
+exact total variation 6561/8192000000
+false positive 1/100 sensitivity 99/100 contrast ratio 117649/125000 outcomes 512
+false positive 1/10 sensitivity 9/10 contrast ratio 64/125 outcomes 512
+false positive 1/20 sensitivity 4/5 contrast ratio 27/64 outcomes 512
+false positive 1/2 sensitivity 1/2 contrast ratio 0 outcomes 512

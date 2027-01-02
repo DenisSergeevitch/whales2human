@@ -1,0 +1,12 @@
+selection 24 8 5 3 2 0
+case 9 D0 floor 39 ticks 3696 108
+radius 0 gate 0 pairs 1 ms 50333/2646 27290/147 down 19.022 185.646 Dcrit 29.077 passes True
+radius 64 gate 0 pairs 16641 ms 148679/7938 26710/147 down 18.730 181.700 Dcrit 28.781 passes True
+radius 64 gate 64 pairs 13932 ms 597761/31752 26710/147 down 18.825 181.700 Dcrit 28.878 passes True
+case 18 D0 floor 26 ticks 82 3221
+radius 0 gate 0 pairs 1 ms 78437/15876 367765/2352 down 4.940 156.362 Dcrit 14.801 passes False
+radius 64 gate 0 pairs 16641 ms 24599/5292 119495/784 down 4.648 152.417 Dcrit 14.505 passes False
+radius 64 gate 64 pairs 10578 ms 154409/31752 119495/784 down 4.862 152.417 Dcrit 14.723 passes False
+uniform checks 125 AX BX AB (truncated to 6) 398.929405 280.645161 679.574567
+same recording pair as 9 T3326 [9] T3512 14 T3063 3 T3612 1
+same recording pair as 18 T3326 [17, 18, 19] T3512 8 T3063 3 T3612 1

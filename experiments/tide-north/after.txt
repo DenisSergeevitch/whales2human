@@ -1,0 +1,18 @@
+model of the plan: strongest towards 302 degrees from north at hour 4.5, shortest over longest 0.34, clockwise
+second model, middle water: strongest towards 308 degrees from north at hour 4.2, shortest over longest 0.40, clockwise
+second model, near the floor: strongest towards 317 degrees from north at hour 3.6, shortest over longest 0.40, clockwise
+2022, whales: strongest towards 294 degrees from north at hour 3.8, shortest over longest 0.29, anticlockwise
+    likeness with the model of the plan 0.77 (95% above 0.46). A path at random is as alike in 6.3%
+    likeness with the second model, middle water 0.76 (95% above 0.43). A path at random is as alike in 6.9%
+    likeness with the second model, near the floor 0.71 (95% above 0.29). A path at random is as alike in 9.1%
+2023, whales: strongest towards 311 degrees from north at hour 3.3, shortest over longest 0.20, clockwise
+    likeness with the model of the plan 0.78 (95% above 0.51). A path at random is as alike in 6.1%
+    likeness with the second model, middle water 0.87 (95% above 0.65). A path at random is as alike in 2.7%
+    likeness with the second model, near the floor 0.98 (95% above 0.78). A path at random is as alike in 0.2%
+2024, whales: strongest towards 290 degrees from north at hour 4.3, shortest over longest 0.27, anticlockwise
+    likeness with the model of the plan 0.81 (95% above 0.46). A path at random is as alike in 4.9%
+    likeness with the second model, middle water 0.76 (95% above 0.36). A path at random is as alike in 6.7%
+    likeness with the second model, near the floor 0.65 (95% above 0.20). A path at random is as alike in 11.8%
+2022: at the strongest current bearings turn by up to 0.020 degrees a minute (0.005 to 0.035). A rocking recorder would make -0.005 to 0.004
+2023: at the strongest current bearings turn by up to 0.044 degrees a minute (0.023 to 0.062). A rocking recorder would make -0.006 to 0.006
+2024: at the strongest current bearings turn by up to 0.041 degrees a minute (0.031 to 0.050). A rocking recorder would make -0.004 to 0.006

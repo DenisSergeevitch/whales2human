@@ -1,0 +1,3 @@
+long calls: all four steps up 64 of 74, 86%; the last two 68 of 74, 92%; the two before 69 of 74, 93%. Median pace 42 ms
+hunting buzzes: all four steps up 1123 of 2836, 40%; the last two 2040 of 2836, 72%; the two before 1510 of 2836, 53%. Median pace 17 ms
+buzzes by speed, from the fastest fifth to the slowest, steady: 41%, 37%, 34%, 38%, 48%

@@ -1,0 +1,7 @@
+pairs and half-hour steps within 5 km: {'4400829-4405910': 17, '4400837-4405841': 33, '4400837-4405963': 78, '4405841-4405963': 43, '4405883-4405910': 91, '4700828-4700837': 64, '4800837-4810843': 17}
+  one whale of each pair always 0 minutes behind: found in 8% of 200 seas
+  one whale of each pair always 5 minutes behind: found in 35% of 200 seas
+  one whale of each pair always 10 minutes behind: found in 98% of 200 seas
+  one whale of each pair always 15 minutes behind: found in 100% of 200 seas
+  one whale of each pair always 20 minutes behind: found in 100% of 200 seas
+  one whale of each pair always 30 minutes behind: found in 100% of 200 seas

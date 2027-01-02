@@ -1,0 +1,26 @@
+error, geometric factor 1/5 9/10
+error, geometric factor 7/27 1
+error, geometric factor 3/10 171/160
+direct path checks through 10 agree
+partial sum in millionths, t=10 p=1/5 788915 788916
+partial sum in millionths, t=10 p=7/27 1780048 1780049
+partial sum in millionths, t=10 p=3/10 3096156 3096157
+partial sum in millionths, t=100 p=1/5 1015967 1015968
+partial sum in millionths, t=100 p=7/27 15658008 15658009
+partial sum in millionths, t=100 p=3/10 2544483723 2544483724
+partial sum in millionths, t=200 p=1/5 1015979 1015980
+partial sum in millionths, t=200 p=7/27 32078159 32078160
+partial sum in millionths, t=200 p=3/10 1979732532967 1979732532968
+partial sum in millionths, t=300 p=1/5 1015979 1015980
+partial sum in millionths, t=300 p=7/27 48727457 48727458
+partial sum in millionths, t=300 p=3/10 1528566560151163 1528566560151164
+fixed variance in millionths 152298 152299
+fixed mean answers times (V + 0) in millionths 1370685 1370686
+fixed mean answers times (V + 3/16) in millionths 3058185 3058186
+fixed mean answers times (V + 11/144) in millionths 2058185 2058186
+adaptive variance in millionths 1015979 1015980
+adaptive mean answers times (V + 0) in millionths 2340043 2340045
+adaptive mean answers times (V + 3/16) in millionths 2771900 2771902
+adaptive mean answers times (V + 11/144) in millionths 2515985 2515987
+copied, miss, accuracy, mean signed error 1/4 1 0
+copied, miss, accuracy, mean signed error 1/12 5/6 -1/6

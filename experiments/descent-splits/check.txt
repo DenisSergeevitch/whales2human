@@ -1,0 +1,22 @@
+four-edit allocation [('061b', 3), ('090a', 1)]
+four-edit allocation [('061b', 4)]
+four-edit allocation [('061b', 4)]
+four-edit allocation [('061b', 4)]
+four-edit allocation [('061b', 4)]
+four-edit allocation [('061b', 4)]
+edits total below-2.2 any-omission-at-most-one full-at-most-one
+0 1 0 0 0
+1 14 0 0 0
+2 91 0 0 0
+3 364 0 0 0
+4 1001 6 0 0
+5 2002 105 0 0
+6 3003 469 0 0
+7 3432 1081 0 0
+8 3003 1815 0 0
+9 2002 1686 0 0
+10 1001 978 0 0
+11 364 364 0 0
+12 91 91 0 0
+13 14 14 0 0
+14 1 1 0 0

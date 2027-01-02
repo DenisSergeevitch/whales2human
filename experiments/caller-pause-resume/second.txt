@@ -1,0 +1,10 @@
+dev rows 2368, dev cue rows 73, dev cue Y=1 0
+later rows 1574, later cue rows 47, cue Y=1 4, cue Y=0 43, dates with cue ['sw15_091', 'sw15_100', 'sw16_103', 'sw16_133']
+own-coda slope -2.1680
+G later -5.2976
+  sw15_091 rows 610 cue 5 G +0.2972
+  sw15_100 rows 232 cue 9 G +0.3184
+  sw16_103 rows 344 cue 22 G -5.5735
+  sw16_133 rows 387 cue 11 G -0.3717
+  sw16_134 rows 1 cue 0 G +0.0320
+gate failed

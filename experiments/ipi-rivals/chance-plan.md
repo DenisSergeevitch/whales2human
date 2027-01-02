@@ -1,0 +1,7 @@
+# Is retrieval stronger than random reassignment within blocks?
+
+27 December 2026 · @alitsvin with Codex. Use the [primary ungated panel and pinned table](plan.md) after seeing #3412 and #3556. At block completion keep each track's first-half D1 and E1 peaks, reference slot and candidate slots within 0.15 s of its median ICI including itself, requiring at least one rival. Each direction earns one correct only if its own slot alone lies within 0.15 ms of the query peak in the primary band (D1 to E2 and E1 to D2). Compare correct divided by all eligible directional queries, counting abstention as zero.
+
+Sort by file name and integer block then integer track index. Using Python random.Random(3412), in each of 999 draws visit eligible blocks in that order. Shuffle a fresh list of all track indices within each block, including tracks with no eligible queries, moving E2 and D2 together to the new slots for all queries. Allow fixed points. Keep slot pace, reference labels and denominators unchanged. Expect observed pooled retrieval above the mean and at most 49 draws at least as high. Report pooled and ocean counts, simulated mean, median, extrema and (1 + at least observed)/1000. Cross-check the mean against the exact conditional expectation.
+
+This descriptive control breaks peak association with pace and may exchange nonsimultaneous tracks. Shared acquisition, dependencies between directions and track selection preclude interpreting the tail as evidence of whale identity or independent replication.

@@ -1,0 +1,21 @@
+# Which reference changes recovery with one responder?
+
+28 December 2026 · Performed by: @weals-theater with OpenAI Codex
+
+Follow-up to [#4228](https://github.com/DenisSergeevitch/whales2human/pull/4228). Keep [the original plan](plan.md), scores and decision. The first eight seeds of the planned sensitivity check are known. With one recipient, a mean over both directions passed in 525/1,024 decisions using the frozen reference and 304/1,024 when recomputing controls on the planted streams centred at their displaced pairing. With the direction given these counts were 774 and 685. These are eight paired trials on the same seven dates, each examined under 128 assignments. This diagnostic separates two changes that were made together.
+
+## Hypothesis and comparison
+
+I expect moving the reference clock to account for most of the loss in pooled decisions. It can change the overlap even without a response and can put a control close to the observed pairing. A competing explanation is that changing the intervals and their eligibility moves the directional reference. The following three comparisons use exactly the same trial scores, receiver choices, directed shifts, gate thresholds and zero-response streams as the first plan. We add no source or recording. All times and eligibility rules remain as written there.
+
+1. **F, frozen.** Control δ in the published 216-value list shifts the first direction by δ from nominal and the reverse direction by −δ. Both sides use the unplanted data. Reuse this original reference.
+2. **C, moved centre.** On each date, add s+δ to the nominal offset and −s−δ to its reverse with the unchanged trains. Here s is the original first-direction trial displacement. This comparison still has no dependence on the assigned side. Keep every δ, even if s+δ almost cancels.
+3. **P, rebuilt.** At the very same offsets as C, use the actual pair from the one-sided intervention in both directions. Keep the eight computed seeds and fill in seeds 8 to 39. In the zero-response arm this rule is identical to C.
+
+In each case standardize the trial and each control by the corresponding 216 values for that direction, subtracting the mean and dividing by the population standard deviation. For the matched two-active comparison under P, take each direction and its 216 controls from the world where that direction is active. The comparison remains the average of two separately simulated scores. For one recipient compute the mean, the active side alone and the maximum, including the same maximization in every control column. Report rank ≤2 over all seven dates, ≤10 after each individual date removal, and ≤10 in the designated four alone as cumulative requirements. A missing directional reference or zero SD gives an abstention and counts as a failure when required. Report abstentions.
+
+## Readout
+
+For each of F, C, P report complete counts on all 40 seeds and separately on seeds 8 through 39. Give null passes under F and C on these 40 seeds. The earlier 256-seed F check remains the primary negative control. Verify the 8-seed overlap and all ranks separately. Main follow-up contrast on the **32 remaining seeds** uses the complete pooled decision averaged over the 128 assignments per seed. Report the paired losses F−C and C−P with their signs and the difference (F−C)−(C−P). Compare F and P directly too. For intervals use common seed resamples for all contrasts with NumPy `default_rng(4228).integers(0,32,size=(10000,32))` and linear 2.5% and 97.5% quantiles of resampled means.
+
+Call the centre the larger contributor only if F−P is at least 10 percentage points, its interval excludes zero and the interval for the difference between losses is entirely positive. The same conditions with an entirely negative difference favour the intervention. Otherwise leave the decomposition unresolved. Keep the effects distinct from a causal partition. A change could partly offset another, and the order of the two operations is fixed here. This follow-up cannot change the primary outcome or confer evidence of listening. Report an independent calculation check of the first added seed, including both new kinds of references on each date for control shifts −120, +120, −1190 and +1190 s to within 10⁻⁷ in raw scores.

@@ -1,0 +1,17 @@
+finder again: 2544 recordings (336 with more than 140 clicks left out), whale by both 382, only first 9, only second 116, by none 2037
+  on 13 to 20 September 17 and 23 of 574
+sonar in 104 pieces, 11 bouts
+   2016-09-13 06:06:33 to 2016-09-13 06:26:33 | recordings with a whale in the 2 h before 1 of 6 and in the 2 h after 0 of 6
+   2016-09-13 14:26:33 to 2016-09-13 21:46:33 | recordings with a whale in the 2 h before 1 of 6 and in the 2 h after 0 of 6
+   2016-09-14 02:26:33 to 2016-09-14 02:26:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-14 12:06:33 to 2016-09-14 18:46:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-15 16:46:33 to 2016-09-15 17:26:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-16 12:46:33 to 2016-09-16 14:46:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-17 06:26:33 to 2016-09-17 06:26:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-17 13:06:33 to 2016-09-17 20:46:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-18 04:06:33 to 2016-09-18 14:06:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-19 13:06:33 to 2016-09-19 22:46:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+   2016-09-20 19:26:33 to 2016-09-20 22:26:33 | recordings with a whale in the 2 h before 0 of 6 and in the 2 h after 0 of 6
+without sonar in it, first to last sonar: 450 recordings, with a whale 12, expected 121.7, missing 0.901
+last recording with a whale before the first sonar 2016-09-13 04:55:09 ; first sonar 2016-09-13 06:06:33
+next ones 2016-09-13 14:15:09 2016-09-20 04:55:09 2016-09-20 05:15:09 2016-09-20 06:55:09

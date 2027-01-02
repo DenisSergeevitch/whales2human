@@ -1,0 +1,2 @@
+200 isotonic optima against all partitions and 200 common-shift checks
+402 score checks, including both support boundaries

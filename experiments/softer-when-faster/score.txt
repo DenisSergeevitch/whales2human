@@ -1,0 +1,33 @@
+FIRST READING. Level of the clicks when the time between them doubles, inside a track, whales within 10 degrees of the horizon, half minutes with most of their clicks
+  all: +1.54 dB (+0.98 to +2.18), 1183 tracks in 170 weeks, 55% of them above zero
+  ANSWER: softer when faster
+beside it
+  level and pace of other half minutes of the track: -0.20 dB, 95% of 1,000 draws -0.56 to +0.19, as high as ours 0.0%
+  half minutes with 70 to 110% of their clicks: +1.47 dB (+0.77 to +2.25), 674 tracks in 139 weeks, 56% of them above zero
+  every half minute with a pace, however few clicks: +1.87 dB (+1.38 to +2.38), 1599 tracks in 192 weeks, 58% of them above zero
+  bearing on a straight line and no clicks loud and soft by turns: +1.60 dB (+0.96 to +2.32), 795 tracks in 158 weeks, 55% of them above zero
+  without Blake Escarpment, half of the data: +1.90 dB (+0.98 to +2.83), 521 tracks in 133 weeks, 55% of them above zero
+  whales more than 10 degrees above the horizon: +0.15 dB (-0.37 to +0.79), 425 tracks in 62 weeks, 55% of them above zero
+  no straight line taken off: +1.74 dB (+1.24 to +2.27), 1183 tracks in 170 weeks, 56% of them above zero
+  without BLE2019-705 from 28 October to 16 November 2019: +1.61 dB (+1.07 to +2.22), 1045 tracks in 170 weeks, 55% of them above zero
+  the only whale followed in its recording: +1.48 dB (+0.25 to +2.87), 263 tracks in 126 weeks, 53% of them above zero
+  25 dB or more over the background: +2.06 dB (+0.81 to +3.36), 340 tracks in 81 weeks, 52% of them above zero
+  large whales, pulses of 5 ms or more: +2.05 dB (+1.16 to +2.89), 210 tracks in 81 weeks, 57% of them above zero
+  smaller whales, pulses under 5 ms: +1.26 dB (+0.51 to +2.17), 636 tracks in 127 weeks, 56% of them above zero
+  usual pace 0.35 to 0.6 s: +0.99 dB (+0.36 to +1.81), 714 tracks in 99 weeks, 54% of them above zero
+  usual pace 0.6 to 0.8 s: +2.00 dB (+0.99 to +3.04), 316 tracks in 97 weeks, 58% of them above zero
+  usual pace 0.8 to 2 s: +2.12 dB (+0.93 to +3.05), 153 tracks in 66 weeks, 54% of them above zero
+  spread of the levels (more if a faster whale turned more: below zero): -0.04 dB (-0.21 to +0.15), 1183 tracks in 170 weeks, 47% of them above zero
+  Entrance of the Gulf of Maine: +1.63 dB (+0.37 to +2.39), 136 tracks in 34 weeks, 55% of them above zero
+  85 km inside: 15 tracks, too few
+  Blake Escarpment: +1.16 dB (+0.65 to +1.84), 662 tracks in 37 weeks, 55% of them above zero
+  Charleston Bump: 2 tracks, too few
+  Cape Hatteras: -1.00 dB (-3.62 to +1.71), 43 tracks in 23 weeks, 40% of them above zero
+  Jacksonville: +3.72 dB (-6.67 to +7.73), 40 tracks in 12 weeks, 52% of them above zero
+  Savannah Deep: +1.37 dB (-0.28 to +4.10), 77 tracks in 12 weeks, 57% of them above zero
+  Virginia Canyons: +2.90 dB (+1.20 to +4.44), 165 tracks in 28 weeks, 59% of them above zero
+  Wilmington: +0.82 dB (-0.42 to +2.88), 43 tracks in 16 weeks, 51% of them above zero
+SECOND READING. Slow whales against fast ones at like range, noise and side
+  +1.97 dB (+0.95 to +2.79), 255 fast and 160 slow whales in 56 weeks
+beside it: every fast whale counts fully
+  +2.67 dB (+1.76 to +3.47), 544 fast and 160 slow whales in 63 weeks

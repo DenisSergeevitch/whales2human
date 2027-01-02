@@ -1,0 +1,3 @@
+queries, same omission and shifted times 255
+paired long gaps 1
+file channels, pulse decisions identical 34 510

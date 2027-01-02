@@ -1,0 +1,9 @@
+22 tags. A hunt begins within 30 s after | a hunt had ended within 30 s before
+1. calls of the wearer                               19 of 106, usual  2.5 |   1 of  87, usual  1.3
+   no coda of another whale within a minute           7 of  22, usual  0.4 |   1 of  15, usual  0.5
+   calls of other whales                              9 of  94, usual  1.5 |   1 of  86, usual  1.1
+   no coda of the wearer within a minute              1 of  21, usual  0.3 |   1 of  21, usual  0.3
+2. codas of the wearer with a forecast               20 of 278, usual  6.8 |   2 of 255, usual  3.6
+   no coda of another whale in the minute before      8 of  60, usual  1.7 |   2 of  61, usual  1.1
+   codas of other whales with a forecast             19 of 365, usual  7.1 |   1 of 340, usual  4.4
+   no coda of the wearer in the minute before         4 of 130, usual  1.9 |   1 of 121, usual  1.4

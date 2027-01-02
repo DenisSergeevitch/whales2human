@@ -1,0 +1,15 @@
+another slow clicker: same recording 0.132, 15 to 45 minutes away 0.143 (published 0.132 and 0.143)
+begin at most 60 s apart                                    18 of 56,  15.4 by chance, p 0.251 (0.398 without the week that helps most); as few if a third answered: 0.0380 (0.0806); at most 32% answer
+   -> undecided
+Without a vote
+   if no close pair is lost: at most 22% answer
+begin at most 30 s apart                                    11 of 56,   8.1 by chance, p 0.176 (0.270 without the week that helps most); as few if a third answered: 0.0056 (0.0124); at most 26% answer
+begin at most 120 s apart                                   30 of 56,  27.6 by chance, p 0.292 (0.413 without the week that helps most); as few if a third answered: 0.2037 (0.3856); at most 42% answer
+begins at most 60 s after the other has stopped             14 of 56,  13.1 by chance, p 0.438 (0.644 without the week that helps most); as few if a third answered: 0.0062 (0.0150); at most 26% answer
+stop at most 60 s apart (the mirror in time)                15 of 56,  15.3 by chance, p 0.584 (0.678 without the week that helps most); as few if a third answered: 0.0046 (0.0123); at most 24% answer
+more than 40 degrees apart                                  18 of 45,  11.6 by chance, p 0.024 (0.057 without the week that helps most); as few if a third answered: 0.3776 (0.5541); at most 46% answer
+steadier rows, 6 clicks or more, within 8%                   6 of 24,   6.5 by chance, p 0.671 (0.802 without the week that helps most); as few if a third answered: 0.0401 (0.1070); at most 32% answer
+the years of the published test, 2022 and 2024 to 2025      13 of 38,  10.3 by chance, p 0.200 (0.362 without the week that helps most); as few if a third answered: 0.1343 (0.2607); at most 39% answer
+2023 to 2024                                                 5 of 18,   5.1 by chance, p 0.607 (0.734 without the week that helps most); as few if a third answered: 0.1043 (0.2577); at most 40% answer
+chance from recordings with two callers only                18 of 56,  15.3 by chance, p 0.245 (0.395 without the week that helps most); as few if a third answered: 0.0392 (0.0822); at most 32% answer
+pairs that look like one sound in two directions: 0

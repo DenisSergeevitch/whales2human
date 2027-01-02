@@ -1,0 +1,84 @@
+cues: clicking now; began 1; began 5; stopped 1; stopped 5; a pause; faster; its own coda; another's coda
+
+own movement read 0 s earlier: 17273 moments, 14555 pairs
+as the map centres: 10 m excluded in 20 of 27; estimate, error
+   deeper         -0.2   -2.4   -1.4   +0.3   -3.2   +0.1   -2.8   -3.6   -1.9
+                  +1.2   +4.0   +1.9   +2.8   +2.4   +1.1   +1.8   +4.3   +3.9
+   moves more     +0.2   -3.6   -0.7   +2.7   +1.1   -0.8   +1.4   -4.0   -5.6
+                  +0.9   +2.6   +1.5   +2.3   +1.6   +0.8   +1.4   +3.7   +2.9
+   towards        -1.6   -0.5   -1.0   +2.1   +6.3   +2.8   +0.3   -9.6   +1.5
+                  +1.9   +3.9   +1.9   +2.9   +2.3   +1.1   +1.6   +7.9  +13.5
+plain slopes: 10 m excluded in 24 of 27; estimate, error
+   deeper         -0.2   -2.3   -1.4   +0.3   -3.2   +0.1   -2.8   -4.8   -3.0
+                  +1.2   +3.6   +1.9   +2.9   +2.4   +1.2   +1.9   +2.5   +2.2
+   moves more     +0.2   -3.6   -0.7   +2.7   +1.2   -0.8   +1.4   -4.5   -6.5
+                  +1.0   +2.4   +1.5   +2.4   +1.6   +1.0   +1.5   +2.2   +1.6
+   towards        -1.6   -0.4   -1.0   +2.1   +6.4   +2.8   +0.3   -9.0   +4.2
+                  +2.0   +3.7   +2.0   +3.0   +2.4   +1.2   +1.8   +6.6   +5.7
+largest |z| 2.79, towards, stopped 5; needed 3.01; p 0.112
+amount, answer and opposite; 3 cells from the version without an end
+   deeper         1.48   8.32   8.27   5.30   4.98   1.54   6.90   3.36   1.61
+   moves more     3.71   5.72   5.30   3.11   2.64   1.47   4.87   4.36   6.69
+   towards        3.06   7.98   5.20   5.19   4.97   1.63   5.56   5.64   5.65
+   deeper        -1.49  -8.43  -8.44  -5.42  -4.92  -1.19  -7.14  -3.38   0.26
+   moves more    -2.86  -3.57  -3.77  -2.28  -2.05  -1.05  -3.64  -3.22  -6.06
+   towards       -3.04  -8.05  -7.21  -5.28  -4.99  -0.24  -5.48  -4.96  -5.98
+as the map centres: median share 0.51; limits 20, of these hold 8, fall 10, amount under 1 m 2; 10 m times the share lies outside in 8 of 27
+   deeper         0.75   0.43   0.44   0.46   0.51   1.64   0.52   0.71   2.27
+   moves more     0.39   0.68   0.44   0.59   0.48   1.13   0.60   0.48   0.43
+   towards        0.41   0.47   0.67   0.33   0.58   0.37   0.55   0.31   0.69
+   deeper         1.01   0.45   0.44   0.48   0.54   1.97   0.53   0.52  -4.04
+   moves more     0.36   0.67   0.42   0.59   0.45   1.06   0.62   0.48   0.46
+   towards        0.35   0.44   0.54   0.55   0.71  14.08   0.24   0.23   0.64
+plain slopes: median share 0.53; limits 24, of these hold 8, fall 14, amount under 1 m 2; 10 m times the share lies outside in 8 of 27
+   deeper         0.74   0.43   0.44   0.47   0.51   1.63   0.52   0.81   2.80
+   moves more     0.39   0.68   0.44   0.59   0.48   1.12   0.60   0.53   0.48
+   towards        0.41   0.47   0.67   0.33   0.58   0.36   0.55   0.31   0.71
+   deeper         0.99   0.45   0.44   0.48   0.54   1.93   0.53   0.57  -5.35
+   moves more     0.35   0.67   0.42   0.59   0.45   1.05   0.62   0.53   0.51
+   towards        0.33   0.44   0.54   0.55   0.72  13.92   0.24   0.23   0.68
+
+own movement read 300 s earlier: 17265 moments, 14554 pairs
+as the map centres: 10 m excluded in 13 of 27; estimate, error
+   deeper         -1.3   -1.9   -3.3   +2.4   -5.2   +0.1   -3.8  -11.3   -3.6
+                  +2.0   +6.6   +3.6   +4.6   +4.0   +1.4   +3.4   +8.0   +7.2
+   moves more     +0.1   -7.5   -2.9   +2.0   +1.1   -1.3   +1.5   -5.7   -8.7
+                  +1.6   +3.3   +2.4   +2.7   +2.6   +1.0   +2.1   +6.1   +4.7
+   towards        +1.8   -1.1   +0.6   +0.4   +6.9   +1.6   +1.0  -15.2  +11.1
+                  +2.9   +6.2   +3.5   +4.6   +4.2   +1.5   +3.1  +13.5  +22.2
+plain slopes: 10 m excluded in 13 of 27; estimate, error
+   deeper         -1.3   -1.8   -3.3   +2.4   -5.2   +0.1   -3.7  -13.2   -5.2
+                  +2.1   +5.9   +3.6   +4.8   +4.0   +1.6   +3.6   +4.6   +4.0
+   moves more     +0.2   -7.5   -2.9   +2.0   +1.1   -1.4   +1.6   -6.2  -10.1
+                  +1.7   +3.0   +2.4   +2.9   +2.6   +1.1   +2.3   +3.6   +2.6
+   towards        +1.8   -1.0   +0.6   +0.4   +6.8   +1.7   +1.1  -14.2  +17.2
+                  +3.1   +5.9   +3.6   +4.8   +4.5   +1.7   +3.3  +11.0   +9.3
+largest |z| 2.28, moves more, began 1; needed 3.03; p 0.434
+caller's cues of 420 s later: estimate, error
+   deeper         +4.0   -2.1   +8.9   +2.8   -1.4   +0.5   +4.4   +0.6   -5.5
+                  +2.2   +6.3   +4.0   +4.4   +3.8   +1.4   +3.6   +5.6   +5.5
+   moves more     +1.6   -0.9   +1.0   -1.4   -1.9   -1.9   -3.4   +3.3   +5.6
+                  +1.6   +3.8   +2.6   +3.0   +2.3   +1.0   +2.1   +4.5   +3.2
+   towards        -4.3   -0.7  -10.5   -2.1   +5.3   +0.6   -6.8   -2.5   +1.0
+                  +3.3   +6.4   +3.6   +4.3   +4.0   +1.6   +3.4  +14.3  +19.6
+amount, answer and opposite; 3 cells from the version without an end
+   deeper         1.49   8.34   8.28   5.31   4.98   1.55   6.90   3.33   1.62
+   moves more     3.70   5.73   5.31   3.10   2.63   1.47   4.87   4.36   6.69
+   towards        3.10   8.00   5.20   5.21   4.98   1.63   5.54   5.66   5.63
+   deeper        -1.51  -8.45  -8.45  -5.42  -4.92  -1.19  -7.13  -3.35   0.26
+   moves more    -2.85  -3.57  -3.78  -2.28  -2.04  -1.05  -3.64  -3.22  -6.06
+   towards       -3.07  -8.07  -7.20  -5.29  -5.00  -0.27  -5.50  -4.97  -6.00
+as the map centres: median share 1.04; limits 13, of these hold 10, fall 2, amount under 1 m 1; 10 m times the share lies outside in 10 of 27
+   deeper         1.04   0.99   1.00   1.04   1.09   1.13   0.97   1.10   1.45
+   moves more     0.74   1.02   1.12   1.00   1.07   0.89   1.04   0.71   0.70
+   towards        0.63   1.04   1.68   0.81   1.33   0.83   1.09   1.06   1.08
+   deeper         1.10   0.99   0.98   1.03   1.13   1.24   0.96   1.22  -8.70
+   moves more     0.73   1.02   1.15   1.00   1.08   0.86   1.06   0.70   0.80
+   towards        1.14   1.01   1.19   1.06   1.32   9.50   0.73   1.09   1.11
+plain slopes: median share 1.04; limits 13, of these hold 10, fall 2, amount under 1 m 1; 10 m times the share lies outside in 10 of 27
+   deeper         1.03   0.99   1.00   1.04   1.09   1.11   0.97   1.22   2.01
+   moves more     0.73   1.02   1.12   1.00   1.07   0.87   1.04   0.80   0.80
+   towards        0.63   1.04   1.68   0.81   1.34   0.82   1.10   1.06   1.10
+   deeper         1.08   0.99   0.98   1.03   1.13   1.21   0.96   1.34 -12.52
+   moves more     0.73   1.02   1.15   1.00   1.08   0.84   1.06   0.81   0.91
+   towards        1.13   1.01   1.19   1.06   1.33   9.28   0.73   1.09   1.09

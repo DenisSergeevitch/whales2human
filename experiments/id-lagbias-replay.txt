@@ -1,0 +1,7 @@
+winner 120 120 0
+margin 120 119 1
+minus_w 120 108 9
+minus_m 120 105 12
+plus_w 120 104 12
+plus_m 120 104 14
+near 120 104 14

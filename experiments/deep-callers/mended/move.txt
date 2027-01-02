@@ -1,0 +1,83 @@
+ARE DEEP CALLERS ON THE MOVE?
+29 callers with an echo at 100 ms or more and a known way, in 10 encounters; looked at 28, struck out 6; 9 votes
+votes: 4 of 9 on the move (44%, 14% to 79%): 1 up, 3 down, 5 level
+hunting whales at the same delay: 26% on the move, so 2.4 of 9 would be; p = 0.19
+of those on the move 1 of 4 come up (1% to 81%): open which way
+   UNDECIDED
+
+Without a vote, all callers but those struck out
+   with time turned round, where no echo can be: 5 calls with an echo at 100 ms or more, 0 of them with a way by the same rule
+   by rule E alone, 100 ms or more, callers: 8 of 26 on the move, 3 up, 5 down, 18 level
+   by rule E alone, 100 ms or more, hunting whales: 141 of 400 on the move, 64 up, 77 down, 259 level
+   21 to 50 ms, callers: 14 of 83 on the move, 8 up, 6 down, 69 level, in 14 encounters
+   21 to 50 ms, fast ones: 7 of 42 on the move, 3 up, 4 down, 35 level, in 12 encounters
+   21 to 50 ms, slower ones: 7 of 41 on the move, 5 up, 2 down, 34 level, in 12 encounters
+   21 to 50 ms, hunting whales: 19 of 141 on the move, 12 up, 7 down, 122 level
+   50 to 100 ms, callers: 1 of 16 on the move, 0 up, 1 down, 15 level, in 9 encounters
+   50 to 100 ms, fast ones: 0 of 11 on the move, 0 up, 0 down, 11 level, in 8 encounters
+   50 to 100 ms, slower ones: 1 of 5 on the move, 0 up, 1 down, 4 level, in 3 encounters
+   50 to 100 ms, hunting whales: 17 of 122 on the move, 3 up, 14 down, 105 level
+   100 to 900 ms, callers: 8 of 23 on the move, 3 up, 5 down, 15 level, in 9 encounters
+   100 to 900 ms, fast ones: 5 of 14 on the move, 3 up, 2 down, 9 level, in 6 encounters
+   100 to 900 ms, slower ones: 3 of 9 on the move, 0 up, 3 down, 6 level, in 7 encounters
+   100 to 900 ms, hunting whales: 100 of 299 on the move, 42 up, 58 down, 199 level
+   Kona, 100 ms or more: 0 up, 0 down, 0 level
+   PHR, 100 ms or more: 3 up, 5 down, 15 level
+
+DOES A FAST CALL MARK THE WAY DOWN?
+1775 calls, 1775 of them in new stretches, 983 readable, in 57 encounters
+struck out by the eye: 18 of 111 deep callers and 6 of 28 without an echo
+
+FIRST QUESTION
+deep callers in new sound, taken for a call by the eye
+   fast: 9 of 48 go down (19%, 6% to 34%), 34 level, 5 up, in 18 encounters
+   slower: 8 of 45 go down (18%, 9% to 28%), 31 level, 6 up, in 18 encounters
+   difference, fast less slower: +1% (90% limits -12% to +14%)
+   no tie 
+
+SECOND QUESTION
+votes by lot, by the program
+   fast: down 0, level 5, up 2, cannot tell 1, no echo 27 of 35
+   slower: down 4, level 3, up 0, cannot tell 1, no echo 30 of 38
+   p = 1 that fast is not higher; this test notices 23% of the dives, so 7.2 fast callers would be seen going down if 91% did, as off Dominica; at most 75% of fast callers go down (bar 67%)
+   undecided
+the same votes, echoes by the eye
+   fast: down 0, level 4, up 1, cannot tell 0, no echo 30 of 35
+   slower: down 3, level 3, up 0, cannot tell 2, no echo 30 of 38
+   p = 1 that fast is not higher; this test notices 23% of the dives, so 7.2 fast callers would be seen going down if 91% did, as off Dominica; at most 52% of fast callers go down (bar 67%)
+   does not carry over
+
+BOTH ROUNDS TOGETHER: undecided 
+
+Without a vote
+deep callers in new sound, before the look
+   fast: 9 of 56 go down (16%, 5% to 30%), 41 level, 6 up, in 18 encounters
+   slower: 9 of 55 go down (16%, 9% to 26%), 40 level, 6 up, in 21 encounters
+   difference, fast less slower: -0% (90% limits -12% to +12%)
+deep callers of both rounds
+   fast: 14 of 84 go down (17%, 9% to 28%), 63 level, 7 up, in 18 encounters
+   slower: 11 of 68 go down (16%, 8% to 27%), 50 level, 7 up, in 18 encounters
+   difference, fast less slower: +0% (90% limits -11% to +12%)
+deep callers of both rounds, of the fast ones only quick even fives (T-2597)
+   fast: 3 of 13 go down (23%, 0% to 62%), 10 level, 0 up, in 6 encounters
+   slower: 11 of 68 go down (16%, 8% to 27%), 50 level, 7 up, in 18 encounters
+   difference, fast less slower: +7% (90% limits -19% to +39%)
+added after a review: deep callers in new sound without encounter 52, which has the most of them
+   fast: 9 of 43 go down (21%, 7% to 37%), 29 level, 5 up, in 17 encounters
+   slower: 8 of 40 go down (20%, 11% to 31%), 26 level, 6 up, in 17 encounters
+   difference, fast less slower: +1% (90% limits -13% to +15%)
+added after the count: deep callers in new sound, when any drift towards a later echo counts as going down
+   fast: 16 of 48 go down (33%, 17% to 51%), 23 level, 9 up, in 18 encounters
+   slower: 13 of 45 go down (29%, 17% to 44%), 22 level, 10 up, in 18 encounters
+   difference, fast less slower: +4% (90% limits -11% to +20%)
+added after the count: the same for both rounds
+   fast: 28 of 84 go down (33%, 25% to 45%), 43 level, 13 up, in 18 encounters
+   slower: 17 of 68 go down (25%, 14% to 40%), 38 level, 13 up, in 18 encounters
+   difference, fast less slower: +8% (90% limits -4% to +19%)
+   place PHR: fast 9 of 48 down, 34 level, 5 up (18 encounters), slower 8 of 45 down, 31 level, 6 up (18 encounters)
+   season phr_b: fast 9 of 48 down, 34 level, 5 up (18 encounters), slower 8 of 45 down, 31 level, 6 up (18 encounters)
+   all readable calls, down: 14 of 25 start fast, in 17 encounters
+   all readable calls, level: 63 of 113 start fast, in 18 encounters
+   all readable calls, up: 7 of 14 start fast, in 8 encounters
+   all readable calls, cannot tell: 21 of 33 start fast, in 13 encounters
+   all readable calls, no echo: 429 of 743 start fast, in 42 encounters

@@ -1,0 +1,3 @@
+paired lists 16 unique raw times 736072 ties 0
+affected rows 55 dyadic intervals 4
+upper on gain divided by 1 - 1/f, rounded up in billionths -320954

@@ -1,0 +1,7 @@
+# Does spacing order survive nearby competitors?
+
+@alitsvin with Codex. The [primary replay](plan.md) on five spent S19A dates lost its advantage over reversal without sw133. A distant competing coda might differ in recording conditions or source mix. Test nearby alternatives retrospectively with the known partner. No blind retrieval, identity or behavior prediction.
+
+Keep every [primary rule](plan.md) through competitor generation using trace.py. Compare the true partner with the nearest eligible rival by absolute decimal TsTo difference in seconds on the partner tag alone, in either time direction. Keep zero differences and average tied nearest competitors. Require finite starts. Use strict <10 s and <60 s windows and unrestricted nearest as context. Abstain if none qualifies. Compare against all primary rivals for exactly the same retained queries to separate changes of sample from changes of competitor.
+
+Use the original centred, mean-gap, raw and reversed centred losses with half ties, averaging rivals, queries, directed pairs and dates in order. Report support, date means and all five omissions, including empty dates. Require both finite windows to have ≥4 contributing dates and centred credit >0.5 and strictly above reversal overall and after each omission. Otherwise separate insufficient coverage from sign failures. No tuning. A nearby competitor can still share activity, a caller or an annotation.

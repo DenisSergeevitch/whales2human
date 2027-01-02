@@ -1,0 +1,39 @@
+All trains: one whale heard again among the 3250 pairs 0.15 ms or more apart, by the limit of 'nearly equal'
+  other whales read as trains 5 to 30 days apart
+    trains of one recording, one after the other (452 pairs)                     0.04 ms  42%  0.08 ms  43%  0.15 ms  52%  0.30 ms  55%   at 0.15 ms 52% (36% to 75%), other whales alike by +0.12 (-0.05 to +0.28)
+       the same without differences of 0.6 ms or more                            0.04 ms  26%  0.08 ms  27%  0.15 ms  31%  0.30 ms  32%   at 0.15 ms 31% (21% to 45%), other whales alike by +0.13 (+0.02 to +0.25)
+       the same without differences of 0.3 ms or more                            0.04 ms  20%  0.08 ms  20%  0.15 ms  23%  0.30 ms  23%   at 0.15 ms 23% (15% to 33%), other whales alike by +0.14 (+0.05 to +0.24)
+    trains of one recording that overlap (1244 pairs)                            0.04 ms  21%  0.08 ms  24%  0.15 ms  29%  0.30 ms  36%   at 0.15 ms 29% (23% to 37%), other whales alike by +0.12 (+0.01 to +0.23)
+  other whales read as trains 1 to 3 days apart
+    trains of one recording, one after the other (452 pairs)                     0.04 ms  37%  0.08 ms  37%  0.15 ms  46%  0.30 ms  49%   at 0.15 ms 46% (31% to 69%), other whales alike by +0.12 (-0.04 to +0.28)
+       the same without differences of 0.6 ms or more                            0.04 ms  23%  0.08 ms  23%  0.15 ms  26%  0.30 ms  26%   at 0.15 ms 26% (18% to 39%), other whales alike by +0.13 (+0.02 to +0.25)
+       the same without differences of 0.3 ms or more                            0.04 ms  17%  0.08 ms  17%  0.15 ms  19%  0.30 ms  18%   at 0.15 ms 19% (12% to 28%), other whales alike by +0.14 (+0.05 to +0.24)
+    trains of one recording that overlap (1244 pairs)                            0.04 ms  18%  0.08 ms  21%  0.15 ms  24%  0.30 ms  31%   at 0.15 ms 24% (19% to 31%), other whales alike by +0.12 (+0.01 to +0.23)
+  over all choices with a limit of 0.15 ms or less: 17% to 52%
+  other whales alike, if a returned pair weighs k times as much as another one, one whale by trains one after the other: k 0.25 +0.12, k 0.5 +0.10, k 1 +0.08, k 2 +0.04, k 4 -0.04
+  other whales alike, if a returned pair weighs k times as much as another one, one whale by trains overlapping: k 0.25 +0.13, k 0.5 +0.12, k 1 +0.11, k 2 +0.09, k 4 +0.05
+  if other whales were not alike at all, a returned one among these pairs would have to be alike by +0.30 with the largest share, 52%, and by +0.21 with its largest upper end, 75%. Pairs less than 0.15 ms apart are alike by +0.22
+  with nothing assumed on other whales, trains one after the other as one whale: any share from 0 to 71% of all near pairs, 0 to 55% of these
+  pairs 0.3 ms or more apart, no reckoning: 1859 pairs, alike by +0.14 (+0.04 to +0.24)
+  pairs 0.6 ms or more apart, no reckoning: 1135 pairs, alike by +0.12 (-0.00 to +0.25)
+  pairs 1 ms or more apart, no reckoning: 613 pairs, alike by +0.16 (-0.01 to +0.33)
+Clear spacing only: one whale heard again among the 510 pairs 0.15 ms or more apart, by the limit of 'nearly equal'
+  other whales read as trains 5 to 30 days apart
+    trains of one recording, one after the other (107 pairs)                     0.04 ms  22%  0.08 ms  22%  0.15 ms  27%  0.30 ms  28%   at 0.15 ms 27% (14% to 48%), other whales alike by +0.23 (+0.06 to +0.40)
+       the same without differences of 0.6 ms or more                            0.04 ms  16%  0.08 ms  16%  0.15 ms  19%  0.30 ms  20%   at 0.15 ms 19% (8% to 36%), other whales alike by +0.23 (+0.08 to +0.38)
+       the same without differences of 0.3 ms or more                            0.04 ms  16%  0.08 ms  16%  0.15 ms  19%  0.30 ms  20%   at 0.15 ms 19% (8% to 36%), other whales alike by +0.23 (+0.08 to +0.38)
+    trains of one recording that overlap (280 pairs)                             0.04 ms  11%  0.08 ms  12%  0.15 ms  13%  0.30 ms  17%   at 0.15 ms 13% (8% to 21%), other whales alike by +0.23 (+0.09 to +0.37)
+  other whales read as trains 1 to 3 days apart
+    trains of one recording, one after the other (107 pairs)                     0.04 ms  20%  0.08 ms  19%  0.15 ms  24%  0.30 ms  24%   at 0.15 ms 24% (12% to 44%), other whales alike by +0.23 (+0.06 to +0.40)
+       the same without differences of 0.6 ms or more                            0.04 ms  15%  0.08 ms  14%  0.15 ms  17%  0.30 ms  16%   at 0.15 ms 17% (8% to 31%), other whales alike by +0.23 (+0.08 to +0.38)
+       the same without differences of 0.3 ms or more                            0.04 ms  15%  0.08 ms  14%  0.15 ms  17%  0.30 ms  16%   at 0.15 ms 17% (8% to 31%), other whales alike by +0.23 (+0.08 to +0.38)
+    trains of one recording that overlap (280 pairs)                             0.04 ms   9%  0.08 ms  11%  0.15 ms  12%  0.30 ms  15%   at 0.15 ms 12% (7% to 18%), other whales alike by +0.23 (+0.09 to +0.37)
+  over all choices with a limit of 0.15 ms or less: 9% to 27%
+  other whales alike, if a returned pair weighs k times as much as another one, one whale by trains one after the other: k 0.25 +0.23, k 0.5 +0.22, k 1 +0.22, k 2 +0.21, k 4 +0.20
+  other whales alike, if a returned pair weighs k times as much as another one, one whale by trains overlapping: k 0.25 +0.23, k 0.5 +0.23, k 1 +0.23, k 2 +0.22, k 4 +0.20
+  if other whales were not alike at all, a returned one among these pairs would have to be alike by +0.94 with the largest share, 27%, and by +0.52 with its largest upper end, 48%. Pairs less than 0.15 ms apart are alike by +0.31
+  with nothing assumed on other whales, trains one after the other as one whale: any share from 0 to 59% of all near pairs, 0 to 30% of these
+  pairs 0.3 ms or more apart, no reckoning: 305 pairs, alike by +0.21 (+0.04 to +0.36)
+  pairs 0.6 ms or more apart, no reckoning: 185 pairs, alike by +0.20 (+0.02 to +0.36)
+  pairs 1 ms or more apart, no reckoning: 95 pairs, alike by +0.23 (+0.01 to +0.46)
+recorders: dep02_s1, dep02_s3, dep02_s6, dep02_s7, dep02_s9_2, dep03_s1, dep03_s3, dep03_s6, dep03_s7, dep03_s9, dep04_s3, dep04_s6, dep04_s7, dep04_s9

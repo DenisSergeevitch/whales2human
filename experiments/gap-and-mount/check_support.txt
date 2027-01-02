@@ -1,0 +1,10 @@
+119b labels ['"sw14_119b"']
+119b bracketing mark separation (s) 9235.9
+S01 rows/distinct all 94/94 dives 17/17 0/0 0/0 0/0 0/0 0/0 0/0 0/0 between 3 and 4 0/0 inside gap 0/0
+S19A rows/distinct all 94/94 dives 17/17 0/0 0/0 0/0 0/0 0/0 0/0 0/0 between 3 and 4 0/0 inside gap 0/0
+119b 3 marks 0 sensor samples 34490 34490
+119b 4 marks 0 sensor samples 36660 36660
+empty dives bins empty_bins 5 33979 5212
+test n dates groups mean drop_min drop_max
+all 13 7 6 0.135919 0.011696 0.172245
+without119b 12 6 5 0.011696 -0.011554 0.026049

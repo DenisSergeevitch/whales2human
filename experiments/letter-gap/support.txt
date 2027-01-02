@@ -1,0 +1,57 @@
+Dominica rows empty unknown 1375 0 0
+length:count 1:2 2:4 3:13 4:40 5:1163 6:60 7:18 8:28 9:36 10:11
+with letters at 1 through 6 1375 1373 1369 1356 1316 153
+Galapagos rows empty unknown 687 0 0
+length:count 2:2 3:122 4:178 5:178 6:74 7:48 8:28 9:24 10:7 11:10 12:6 13:5 14:2 15:1 19:1 26:1
+with letters at 1 through 6 687 687 685 563 385 207
+missing join, role mismatch, kept 6 0 1369
+Duplicates: exact first three gaps on one date. Mixed means both switch states.
+Short duration: reported seconds less than the sum through click four.
+Gap4: fourth interval finite and at least 15 ms.
+Dominica joined rows, <3 letters, invalid gaps 1369 0 19
+Eligible letter lengths 4:40 5:1157 6:60 7:18 8:28 9:36 10:11
+date switch same gap4 letters3 duplicate_groups extra_rows mixed_groups unknown_duration short_duration short_over_1ms count_under_4
+2014-106 14 69 52 0 0 0 0 0 1 0 0
+2014-114 1 27 27 0 0 0 0 0 0 0 0
+2014-119 11 100 111 0 0 0 0 0 0 0 0
+2015-061 15 355 367 0 0 0 0 0 0 0 0
+2015-078 6 89 94 0 0 0 0 0 0 0 0
+2015-085 24 172 194 0 0 0 0 0 0 0 0
+2015-090 9 170 178 0 0 0 0 0 0 0 0
+2015-091 6 96 102 0 0 0 0 0 0 0 0
+2015-097 2 13 15 0 0 0 0 0 0 0 0
+2015-100 11 65 76 0 0 0 0 0 0 0 0
+2016-103 10 37 42 0 0 0 0 0 0 0 0
+2016-133 1 30 31 0 0 0 0 0 0 0 0
+2016-134 2 15 17 0 0 0 0 0 0 0 0
+total 112 1238 1306 0 0 0 0 0 1 0 0
+cases dates switches switch_dates gap4_dates 1350 13 112 13 13
+Galapagos joined rows, <3 letters, invalid gaps 687 2 129
+Eligible letter lengths 4:175 5:176 6:74 7:48 8:27 9:24 10:7 11:9 12:6 13:5 14:2 15:1 19:1 26:1
+date switch same gap4 letters3 duplicate_groups extra_rows mixed_groups unknown_duration short_duration short_over_1ms
+20230215 7 32 27 0 0 0 0 0 6 0
+20230216 5 20 18 0 0 0 0 0 4 0
+20230217 9 16 20 0 0 0 0 0 4 0
+20230220 5 25 22 0 0 0 0 0 4 0
+20230221 5 20 18 0 0 0 0 0 3 0
+20230222 7 15 18 0 0 0 0 0 2 0
+20230223 8 20 16 0 0 0 0 0 7 0
+20230322 6 17 17 0 0 0 0 0 1 0
+20230323 2 3 4 0 0 0 0 0 0 0
+20230324 7 20 21 0 0 0 0 0 3 0
+20230405 3 12 11 0 0 0 0 0 2 0
+20230408 0 28 16 0 0 0 0 0 8 0
+20230409 1 29 18 0 0 0 0 0 7 0
+20230410 5 25 19 0 0 0 0 0 7 0
+20230411 5 25 16 0 0 0 0 0 9 0
+20230412 8 19 15 0 0 0 0 0 8 0
+20230413 9 22 17 0 0 0 0 0 6 0
+20230429 4 15 15 0 0 0 0 0 1 0
+20230430 2 15 11 0 0 0 0 0 1 0
+20230501 0 7 6 0 0 0 0 0 1 0
+20230502 6 21 18 0 0 0 0 0 6 0
+20230503 1 17 15 0 0 0 0 0 2 0
+20230504 3 25 22 0 0 0 0 0 3 0
+total 108 448 380 0 0 0 0 0 95 0
+cases dates switches switch_dates gap4_dates 556 23 108 21 23
+Eligibility gate PASS

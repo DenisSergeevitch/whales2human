@@ -1,0 +1,8 @@
+pair windows clean recent_restored recent_spoiled level_restored level_spoiled eligible_indices base recent level recent_added recent_lost level_added level_lost
+1 92 30 4 0 2 0 156 71 80 78 9 0 7 0
+2 176 158 0 2 0 0 239 221 219 221 0 2 0 0
+3 72 27 2 0 1 0 117 47 49 48 2 0 1 0
+4 110 21 9 0 1 0 170 31 50 37 19 0 6 0
+5 84 43 3 0 3 0 142 89 92 92 3 0 3 0
+6 215 187 0 0 0 0 301 285 285 285 0 0 0 0
+total 749 466 18 2 7 0 1125 744 775 761 33 2 17 0

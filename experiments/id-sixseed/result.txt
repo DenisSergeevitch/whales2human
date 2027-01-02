@@ -1,0 +1,9 @@
+rule clips feasible first any both overlap | mixtures first any rescued | any by pair
+P 18 14 16 12 0 | 5 7 2 | 1 1 1 1 1 0 0 1 1
+D 18 12 14 7 0 | 3 5 2 | 0 0 1 1 1 0 0 1 1
+early 18 8 8 5 0 | 1 1 0 | 0 0 0 0 0 0 0 0 1
+overlap 18 14 16 14 13 | 5 7 2 | 1 1 1 1 1 0 0 1 1
+oracle 18 18 18 17 0 | 9 9 0 | 1 1 1 1 1 1 1 1 1
+omit gains vs D 1 1 2 2 2 2 2 2 2
+omit gains vs early 5 5 5 5 5 6 6 5 6
+passes False

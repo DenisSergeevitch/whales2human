@@ -1,0 +1,15 @@
+Real slope -2.32% (-3.7 to -1.2). Its upper end reaches 0 when a sea makes -1.16% or more
+0.6% lost for each 1% of slower clicking; pace shared as in the real recordings: without a link -0.79% (0.06); left -1.5% (-2.9 to -0.4); 8413 whales, distance 0.036, likeness +0.42
+0.6% lost for each 1% of slower clicking; shared more, for days, slower: without a link -1.49% (0.12); left -0.8% (-2.2 to +0.3); 8014 whales, distance 0.048, likeness +0.72
+1.9% lost for each 1% of slower clicking; pace shared as in the real recordings: without a link -1.89% (0.10); left -0.4% (-1.8 to +0.7); 8242 whales, distance 0.039, likeness +0.41
+1.9% lost for each 1% of slower clicking; shared more, for days, slower: without a link -3.23% (0.33); left +0.9% (-0.6 to +2.3); 7472 whales, distance 0.065, likeness +0.71
+3% lost for each 1% of slower clicking; pace shared as in the real recordings: without a link -2.53% (0.12); left +0.2% (-1.1 to +1.4); 8112 whales, distance 0.042, likeness +0.41
+3% lost for each 1% of slower clicking; shared more, for days, slower: without a link -3.99% (0.23); left +1.7% (+0.3 to +3.0); 7096 whales, distance 0.079, likeness +0.70
+4% lost for each 1% of slower clicking; pace shared as in the real recordings: without a link -2.71% (0.11); left +0.4% (-1.0 to +1.6); 7932 whales, distance 0.049, likeness +0.39
+4% lost for each 1% of slower clicking; shared more, for days, slower: without a link -4.48% (0.19); left +2.2% (+0.8 to +3.4); 6721 whales, distance 0.094, likeness +0.68
+half as many whales again, close to the others; pace shared as in the real recordings: without a link +0.07% (0.07); left -2.4% (-3.7 to -1.2); 8578 whales, distance 0.102, likeness +0.46
+half as many whales again, close to the others; shared more, for days, slower: without a link -0.44% (0.09); left -1.9% (-3.2 to -0.7); 8351 whales, distance 0.095, likeness +0.73
+twice as many whales, close to the others; pace shared as in the real recordings: without a link +0.59% (0.04); left -2.9% (-4.3 to -1.8); 9525 whales, distance 0.183, likeness +0.46
+twice as many whales, close to the others; shared more, for days, slower: without a link -0.02% (0.14); left -2.3% (-3.7 to -1.1); 9254 whales, distance nan, likeness +0.73
+more clicks missed, close to the others; pace shared as in the real recordings: without a link -0.23% (0.03); left -2.1% (-3.4 to -1.0); 7427 whales, distance nan, likeness +0.45
+more clicks missed, close to the others; shared more, for days, slower: without a link -0.97% (0.15); left -1.4% (-2.7 to -0.2); 7078 whales, distance 0.165, likeness +0.73

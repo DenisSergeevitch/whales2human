@@ -1,0 +1,7 @@
+VAC2018-510, all: 40 double trains, 40 days. Due between 257 and 283 ms, highest at 272.5 ms (4.4 scatters, -39 dB): inside
+VAC2018-510, days not used before: 10 double trains, 10 days. Due between 257 and 283 ms, highest at 272.5 ms (4.1 scatters, -36 dB): inside
+VAC2019-510, all: 48 double trains, 48 days. Due between 317 and 343 ms, highest at 332.5 ms (3.6 scatters, -38 dB): inside
+VAC2019-510, days not used before: 19 double trains, 19 days. Due between 317 and 343 ms, highest at 337.5 ms (4.2 scatters, -38 dB): inside
+TEST D: THE CALLERS SIT CLOSE, ON OR NEAR THE FLOOR
+VAC2018-510, without the 10 trains that add most there: highest at 222.5 ms: outside
+VAC2019-510, without the 10 trains that add most there: highest at 332.5 ms: inside

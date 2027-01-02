@@ -1,0 +1,67 @@
+01 all runs 200557 at least 6 62986 at least 8 46619 all hits F R separated block 2102 2546 1600 1274
+02 all runs 229784 at least 6 81769 at least 8 62748 all hits F R separated block 3653 4563 2818 2272
+01 annotated runs >=3 and >=6 6140 3176
+02 annotated runs >=3 and >=6 4901 2585
+n >= 6 order F R
+01 stable 1 runs 188 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+01 stable 3 runs 1351 hits 0 1 per100 0.00000 0.07402 F-R -0.07402
+01 main 1 runs 188 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+01 main 3 runs 1351 hits 0 1 per100 0.00000 0.07402 F-R -0.07402
+01 strict 1 runs 188 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+01 strict 3 runs 1351 hits 0 1 per100 0.00000 0.07402 F-R -0.07402
+01 shared cells weight kept1 kept3 omitted_pct1 omitted_pct3 37 85 125 156 33.51064 88.45300
+01 weighted per100 1 then 3 then F-R1 F-R3 difference 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+02 stable 1 runs 238 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+02 stable 3 runs 546 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+02 main 1 runs 238 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+02 main 3 runs 551 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+02 strict 1 runs 238 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+02 strict 3 runs 546 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+02 shared cells weight kept1 kept3 omitted_pct1 omitted_pct3 37 71 131 210 44.95798 61.53846
+02 weighted per100 1 then 3 then F-R1 F-R3 difference 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+both stable 1 runs 426 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+both stable 3 runs 1897 hits 0 1 per100 0.00000 0.05271 F-R -0.05271
+both main 1 runs 426 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+both main 3 runs 1902 hits 0 1 per100 0.00000 0.05258 F-R -0.05258
+both strict 1 runs 426 hits 0 0 per100 0.00000 0.00000 F-R 0.00000
+both strict 3 runs 1897 hits 0 1 per100 0.00000 0.05271 F-R -0.05271
+both shared cells weight kept1 kept3 omitted_pct1 omitted_pct3 74 156 256 366 39.90610 80.70638
+both weighted per100 1 then 3 then F-R1 F-R3 difference 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+stable first days with any hit: period day species runs counts per100
+01 2019-02-01 3 32 0 1 0.00000 3.12500
+stable contributing days 171
+linked groups 170 lost support 0
+drop-group raw per100 ranges 1 then 3 then F-R1 F-R3 difference 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.05476 0.00000..0.00000 -0.05476..0.00000 0.00000..0.05476
+drop-group weighted per100 ranges 1 then 3 then F-R1 F-R3 difference 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000
+positive 1 and positive difference on full support and every omission False
+n >= 8 order F R separated block
+01 stable 1 runs 100 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+01 stable 3 runs 919 hits 0 1 0 0 per100 0.00000 0.10881 0.00000 0.00000 F-R -0.10881
+01 main 1 runs 100 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+01 main 3 runs 919 hits 0 1 0 0 per100 0.00000 0.10881 0.00000 0.00000 F-R -0.10881
+01 strict 1 runs 100 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+01 strict 3 runs 919 hits 0 1 0 0 per100 0.00000 0.10881 0.00000 0.00000 F-R -0.10881
+01 shared cells weight kept1 kept3 omitted_pct1 omitted_pct3 25 33 45 56 55.00000 93.90642
+01 weighted per100 1 then 3 then F-R1 F-R3 difference 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+02 stable 1 runs 121 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+02 stable 3 runs 399 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+02 main 1 runs 121 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+02 main 3 runs 402 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+02 strict 1 runs 121 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+02 strict 3 runs 399 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+02 shared cells weight kept1 kept3 omitted_pct1 omitted_pct3 24 36 63 92 47.93388 76.94236
+02 weighted per100 1 then 3 then F-R1 F-R3 difference 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+both stable 1 runs 221 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+both stable 3 runs 1318 hits 0 1 0 0 per100 0.00000 0.07587 0.00000 0.00000 F-R -0.07587
+both main 1 runs 221 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+both main 3 runs 1321 hits 0 1 0 0 per100 0.00000 0.07570 0.00000 0.00000 F-R -0.07570
+both strict 1 runs 221 hits 0 0 0 0 per100 0.00000 0.00000 0.00000 0.00000 F-R 0.00000
+both strict 3 runs 1318 hits 0 1 0 0 per100 0.00000 0.07587 0.00000 0.00000 F-R -0.07587
+both shared cells weight kept1 kept3 omitted_pct1 omitted_pct3 49 69 108 148 51.13122 88.77086
+both weighted per100 1 then 3 then F-R1 F-R3 difference 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+stable first days with any hit: period day species runs counts per100
+01 2019-02-01 3 27 0 1 0 0 0.00000 3.70370 0.00000 0.00000
+stable contributing days 152
+linked groups 151 lost support 0
+drop-group raw per100 ranges 1 then 3 then F-R1 F-R3 difference 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.07893 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 -0.07893..0.00000 0.00000..0.07893
+drop-group weighted per100 ranges 1 then 3 then F-R1 F-R3 difference 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000 0.00000..0.00000

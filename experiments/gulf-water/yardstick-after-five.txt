@@ -1,0 +1,31 @@
+Jordan Basin: 1229 whales, +0.144 (+0.010 to +0.256) per km. As much with the hours of the weeks moved at random in 0.2%
+    water late by -6 to 6 hours: -0.14 -0.10 -0.03 +0.04 +0.10 +0.14 +0.14 +0.11 +0.05 -0.02 -0.08 -0.12 -0.14
+85 km inside, 2024: 573 whales, +0.034 (-0.063 to +0.114) per km. As much with the hours of the weeks moved at random in 10.3%
+    water late by -6 to 6 hours: -0.03 -0.03 -0.02 -0.00 +0.02 +0.03 +0.03 +0.03 +0.02 +0.01 -0.01 -0.03 -0.03
+85 km inside, 2023: 230 whales, +0.141 (+0.030 to +0.256) per km. As much with the hours of the weeks moved at random in 0.5%
+    water late by -6 to 6 hours: -0.16 -0.16 -0.12 -0.06 +0.01 +0.08 +0.14 +0.16 +0.12 +0.06 -0.00 -0.07 -0.14
+85 km inside, both: 803 whales, +0.076 (+0.003 to +0.139) per km. As much with the hours of the weeks moved at random in 0.2%
+    water late by -6 to 6 hours: -0.08 -0.08 -0.06 -0.02 +0.01 +0.05 +0.08 +0.08 +0.06 +0.03 -0.01 -0.04 -0.07
+inside, all but Wilkinson: 2032 whales, +0.091 (+0.027 to +0.146) per km. As much with the hours of the weeks moved at random in 0.1%
+    water late by -6 to 6 hours: -0.09 -0.09 -0.05 -0.01 +0.03 +0.07 +0.09 +0.09 +0.06 +0.02 -0.03 -0.06 -0.09
+Jordan Basin, whales on days with a pair: 866, +0.183 (-0.005 to +0.311) per km
+Jordan Basin, whales on other days: 363, +0.018 (-0.089 to +0.156) per km
+Jordan Basin without 24 to 27 April 2022: 1049 whales, +0.176 (+0.015 to +0.277) per km
+best value, model right about the tide: whales of Jordan Basin 1.5 times as far as measured
+    mean of 100 to 200 m, times 1                likeness +0.026 of +0.352, as much alike in 0.9%, without the heaviest run 2.3%
+    mean of 100 to 200 m, times 1.5              likeness +0.038 of +0.352, as much alike in 0.9%, without the heaviest run 2.9%
+    strongest level below 50 m, times 1          likeness +0.026 of +0.352, as much alike in 0.9%, without the heaviest run 2.2%
+    strongest level below 50 m, times 1.5        likeness +0.038 of +0.352, as much alike in 1.0%, without the heaviest run 2.9%
+best value, model hides a fifth: whales of Jordan Basin 1.2 times as far as measured
+    mean of 100 to 200 m, times 1                likeness +0.032 of +0.352, as much alike in 0.9%, without the heaviest run 2.5%
+    mean of 100 to 200 m, times 1.5              likeness +0.050 of +0.352, as much alike in 1.1%, without the heaviest run 3.8%
+    strongest level below 50 m, times 1          likeness +0.031 of +0.352, as much alike in 0.9%, without the heaviest run 2.5%
+    strongest level below 50 m, times 1.5        likeness +0.048 of +0.352, as much alike in 1.1%, without the heaviest run 3.5%
+85 km inside, 2022: 390 whales, +0.036 (-0.076 to +0.123) per km. As much with the hours of the weeks moved at random in 24.3%
+    water late by -6 to 6 hours: -0.02 +0.04 +0.07 +0.09 +0.11 +0.09 +0.04 -0.02 -0.06 -0.09 -0.11 -0.10 -0.04
+85 km inside, 2022 and 2024: 963 whales, +0.035 (-0.033 to +0.092) per km. As much with the hours of the weeks moved at random in 8.1%
+    water late by -6 to 6 hours: -0.03 -0.00 +0.02 +0.04 +0.06 +0.06 +0.03 +0.01 -0.01 -0.03 -0.05 -0.06 -0.04
+85 km inside, all three years: 1193 whales, +0.059 (+0.001 to +0.111) per km. As much with the hours of the weeks moved at random in 0.5%
+    water late by -6 to 6 hours: -0.06 -0.04 -0.01 +0.02 +0.04 +0.06 +0.06 +0.04 +0.02 -0.01 -0.04 -0.06 -0.06
+all five of the score: 2516 whales, +0.055 (-0.009 to +0.105) per km. As much with the hours of the weeks moved at random in 0.4%
+    water late by -6 to 6 hours: -0.05 -0.02 +0.01 +0.04 +0.06 +0.07 +0.06 +0.03 +0.00 -0.03 -0.05 -0.07 -0.06

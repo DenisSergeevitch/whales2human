@@ -1,0 +1,8 @@
+Candidates 69 excluded []
+Candidates 397 excluded [('incomplete, unknown or tied', 1), ('unknown onset outcome', 16)]
+All paired and repeat windows checked 69 380
+Other repeats with current forecasts, abstentions, two sets of five 346 34 107
+Age under 0.5, same row next, count, equal dates, pooled, sum pause minus zero
+False False 112 1.039925 1.108037 1.227575 1.128950 11.046024
+True False 27 0.855433 2.653119 0.871976 2.717471 -49.828356
+True True 127 0.709855 0.677317 0.772662 0.681923 11.523896

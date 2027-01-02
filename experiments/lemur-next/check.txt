@@ -1,0 +1,5 @@
+departures 163 | places where the two tables name another animal before: 2
+T-2531's rule, two adult females: 0.6131 of 305
+T-2023's rule: 0.5844 of 302
+steps 754, squared error own 565.148, told 572.793, taken off -1.353%
+closest friend still there goes next: 218.4 of 754 = 29.0%, blind 25.0%, friendships dealt anew 25.0% (95% 21.7 to 28.3%), p 0.0085

@@ -1,0 +1,12 @@
+S01 date-only slopes times 10^6
+initial full 49359 1081404
+initial training 56 uncertain 2 -130952 1339182
+refined full 49359 1081404
+refined training 56 uncertain 0 3110 1339182
+Improved lower limits 4461 25478
+S19A date-only slopes times 10^6
+initial full 472939 765758
+initial training 13 uncertain 0 356229 978217
+refined full 472939 765758
+refined training 13 uncertain 0 356229 978217
+Improved lower limits

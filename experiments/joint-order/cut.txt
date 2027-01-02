@@ -1,0 +1,58 @@
+N pieces S U E M 2829 216 1258 +996.5455074 28 141
+Fixed ends False | seconds 0 | E M | minimum | crossing
+0 0 +261.4544926 340
+0 141 +130.2788912 340
+28 0 +179.6182320 232
+28 141 +61.6739617 232
+Independent | N E M minimum_at_0 minimum_at_M crossing before at
+2829 0 141 261.4544925 130.2788911 340 0.5382121 -0.0332165
+2829 28 141 179.6182320 61.6739617 232 0.2491473 -0.4044475
+Fixed ends False | seconds 1/5 | E M | minimum | crossing
+0 0 +170.4544926 196
+0 141 +39.3182685 196
+28 0 +88.7671284 102
+28 141 -29.1922652 102
+Independent | N E M minimum_at_0 minimum_at_M crossing before at
+2829 0 141 170.4544925 39.3182684 196 0.1126702 -0.5817742
+2829 28 141 88.7671283 -29.1922652 102 0.6418191 -0.1225773
+Edge in seconds 1297/10000 | at, above +1.6776338 -0.1922129 | independently checked
+Fixed ends True | seconds 1/5 | E M | minimum | crossing
+0 0 +179.4544926 209
+0 141 +48.3182685 209
+28 0 +97.7671284 114
+28 141 -20.1922652 114
+Independent | N E M minimum_at_0 minimum_at_M crossing before at
+2829 0 141 179.4544925 48.3182684 209 0.1699017 -0.5097958
+2829 28 141 97.7671283 -20.1922652 114 0.5339443 -0.2160557
+Edge in seconds 1447/10000 | at, above +1.8077348 -0.1922652 | independently checked
+Only the three faults together erase True
+N E M lower attained excess before after 2829 28 141 31 31 61.6739617 -0.3260383
+N pieces S U E M 1563 145 697 +553.3969481 15 78
+Fixed ends False | seconds 0 | E M | minimum | crossing
+0 0 +143.6030519 207
+0 78 +77.1683530 207
+15 0 +102.0140783 144
+15 78 +41.3166156 144
+Independent | N E M minimum_at_0 minimum_at_M crossing before at
+1563 0 78 143.6030518 77.1683530 207 0.4750420 -0.0487675
+1563 15 78 102.0140783 41.3166155 144 0.0500935 -0.5449885
+Fixed ends False | seconds 1/5 | E M | minimum | crossing
+0 0 +81.6030519 101
+0 78 +15.1683530 101
+15 0 +40.7947552 49
+15 78 -20.6630483 49
+Independent | N E M minimum_at_0 minimum_at_M crossing before at
+1563 0 78 81.6030518 15.1683530 101 0.1938001 -0.4650021
+1563 15 78 40.7947552 -20.6630483 49 0.3373878 -0.3924259
+Edge in seconds 643/5000 | at, above +0.3349804 -0.6650196 | independently checked
+Fixed ends True | seconds 1/5 | E M | minimum | crossing
+0 0 +87.6030519 110
+0 78 +21.1683530 110
+15 0 +46.7947552 57
+15 78 -14.6630483 57
+Independent | N E M minimum_at_0 minimum_at_M crossing before at
+1563 0 78 87.6030518 21.1683530 110 0.2990721 -0.3444216
+1563 15 78 46.7947552 -14.6630483 57 0.5687915 -0.1375796
+Edge in seconds 383/2500 | at, above +1.3349804 -0.6650196 | independently checked
+Only the three faults together erase True
+N E M lower attained excess before after 1563 15 78 21 21 41.3166156 -0.6833844

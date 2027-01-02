@@ -1,0 +1,5 @@
+recorder,listed_m,file,bytes,soundings,depth_m,slope
+ladd_d_03,1092,mb/ships/falkor/FK140307/multibeam/data/version1/MB/em302/generated/0313_20140329_131348_FK140307_EM302.all.mb58.fbt,3060158,1535,1170,20.2
+ladd_d_03,1092,mb/ships/falkor/FK140307/multibeam/data/version1/MB/em302/generated/0324_20140330_001614_FK140307_EM302.all.mb58.fbt,9596444,1418,1170,20.5
+ladd_d_03,1092,mb/ships/falkor/FK140307/multibeam/data/version1/MB/em302/generated/0325_20140330_011610_FK140307_EM302.all.mb58.fbt,11106734,539,1168,19.4
+ladd_d_03,1092,mb/ships/falkor/FK140307/multibeam/data/version1/MB/em710/generated/0170_20140330_003519_FK140307_EM710.all.mb58.fbt,12212460,1554,1170,20.5

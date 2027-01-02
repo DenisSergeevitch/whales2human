@@ -1,0 +1,10 @@
+both whales on the days of the planned test
+  0 to 1 h, 9 runs of dates: 10 km +0.16 (+0.01 to +0.39) 2678 couples, S6 +0.48 (+0.35 to +0.66) 513 couples, canyon +0.51 (+0.27 to +1.00) 12344 couples, gap -0.33 (-0.51 to -0.22)
+  1 to 3 h, 9 runs of dates: 10 km +0.27 (+0.14 to +0.52) 4401 couples, S6 +0.30 (+0.17 to +0.46) 913 couples, canyon +0.30 (+0.08 to +0.99) 11775 couples, gap -0.03 (-0.16 to +0.13)
+  3 to 6 h, 9 runs of dates: 10 km +0.16 (+0.07 to +0.39) 5910 couples, S6 +0.17 (-0.01 to +0.30) 1152 couples, canyon +0.31 (+0.08 to +0.77) 12494 couples, gap -0.08 (-0.16 to +0.05)
+  6 to 12 h, 9 runs of dates: 10 km +0.03 (-0.19 to +0.10) 9821 couples, S6 +0.13 (-0.05 to +0.24) 1871 couples, canyon +0.06 (+0.03 to +0.11) 14195 couples, gap -0.06 (-0.17 to +0.00)
+all days
+  0 to 1 h, 11 runs of dates: 10 km +0.16 (+0.02 to +0.39) 2678 couples, S6 +0.53 (+0.42 to +0.67) 604 couples, canyon +0.55 (+0.32 to +0.95) 12349 couples, gap -0.37 (-0.58 to -0.25)
+  1 to 3 h, 8 runs of dates: 10 km +0.23 (+0.08 to +0.54) 4413 couples, S6 +0.33 (+0.21 to +0.55) 1053 couples, canyon +0.30 (+0.08 to +1.00) 11775 couples, gap -0.08 (-0.42 to +0.06)
+  3 to 6 h, 10 runs of dates: 10 km +0.16 (+0.04 to +0.37) 5939 couples, S6 +0.24 (+0.14 to +0.41) 1295 couples, canyon +0.31 (+0.08 to +0.79) 12495 couples, gap -0.12 (-0.25 to -0.03)
+  6 to 12 h, 10 runs of dates: 10 km +0.06 (-0.07 to +0.13) 9869 couples, S6 +0.17 (-0.01 to +0.25) 2019 couples, canyon +0.05 (+0.03 to +0.14) 14204 couples, gap -0.05 (-0.21 to +0.03)

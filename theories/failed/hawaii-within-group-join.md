@@ -119,10 +119,10 @@ Splitting Primary A at `4.0°` (post hoc, raised at review of `#1475`) shows tha
 | --- | --- | --- | --- | --- |
 | **2A. Own-cycle stratified Cox (455 intervals, 375 starts)** | **`(0.20, 1.00] s`** | `O = 14`, `E_own = 17.38` (`HR_lag = 0.741`) | `O = 20`, `E_own = 22.10` (`HR_lead = 0.850`) | **`HR_lag / HR_lead = 0.871` (LOLO CI `0.135–5.621`; uninformative)** |
 | 2A. Own-cycle stratified Cox (secondary) | `(0.05, 1.00] s` | `O = 19`, `E_own = 22.56` (`HR_lag = 0.777`) | `O = 23`, `E_own = 25.89` (`HR_lead = 0.817`) | `HR_lag / HR_lead = 0.950` (LOLO CI `0.205–4.403`; uninformative) |
-| **2B. Size-ordered IPI (`|ΔIPI| ≥ 0.25 ms`)** | `0.05–1.00 s` | Small-after-Large: **5** | Large-after-Small: **5** | Exact `p = 1.0000` (uninformative, `n = 10`) |
-| 2B. Size-ordered IPI (`|ΔIPI| ≥ 0.25 ms`) | `0.20–1.00 s` | Small-after-Large: **4** | Large-after-Small: **4** | Exact `p = 1.0000` (uninformative, `n = 8`) |
-| **2C. Loudness-ordered (`|Δlevel| ≥ 3 dB`, `#748`/`#1033`)** | `0.05–1.00 s` | Loud-after-Quiet: **14** | Quiet-after-Loud: **8** | Exact `p = 0.2863` (uninformative, `n = 22`) |
-| 2C. Loudness-ordered (`|Δlevel| ≥ 3 dB`) | `0.20–1.00 s` | Loud-after-Quiet: **13** | Quiet-after-Loud: **5** | Exact `p = 0.0963` (uninformative, `n = 18`) |
+| **2B. Size-ordered IPI (`\|ΔIPI\| ≥ 0.25 ms`)** | `0.05–1.00 s` | Small-after-Large: **5** | Large-after-Small: **5** | Exact `p = 1.0000` (uninformative, `n = 10`) |
+| 2B. Size-ordered IPI (`\|ΔIPI\| ≥ 0.25 ms`) | `0.20–1.00 s` | Small-after-Large: **4** | Large-after-Small: **4** | Exact `p = 1.0000` (uninformative, `n = 8`) |
+| **2C. Loudness-ordered (`\|Δlevel\| ≥ 3 dB`, `#748`/`#1033`)** | `0.05–1.00 s` | Loud-after-Quiet: **14** | Quiet-after-Loud: **8** | Exact `p = 0.2863` (uninformative, `n = 22`) |
+| 2C. Loudness-ordered (`\|Δlevel\| ≥ 3 dB`) | `0.20–1.00 s` | Loud-after-Quiet: **13** | Quiet-after-Loud: **5** | Exact `p = 0.0963` (uninformative, `n = 18`) |
 
 ---
 
@@ -138,7 +138,7 @@ Splitting Primary A at `4.0°` (post hoc, raised at review of `#1475`) shows tha
 
 ## Limits & what this does and does not settle
 
-1. **Close-bearing detector masking (`<4°` vs `≥4°`):** `#1090`'s click-run detector (`array_codas.py`) merges clicks within `SAME = 0.12 ms` (`~0.3°`) and rejects codas with `stray > 8` inside a `±0.5 ms` (`~1.2°`) delay box. Its `0.938` planted-coda recovery factor was calibrated only at `≥15°`, not below `4°`. Below `4°`, `J_corr` falls to `0.671 (0.393–1.146)` (`10/117`), while at `≥4°` it rises to `1.457 (1.139–1.864)` (`23/124`), right at the Dominica tag benchmark. Until overlap loss is calibrated specifically at `<4°`, this encounter cannot separate genuine absence of close-neighbour joining from detector masking.
+1. **Close-bearing detector masking (`<4°` vs `≥4°`):** `#1090`'s click-run detector (`array_codas.py`) merges clicks within `SAME = 0.12 ms` (`~0.3°`) and rejects codas with `stray > 8` inside a `±0.5 ms` (`~1.2°`) delay box. Its `0.938` planted-coda recovery factor was calibrated only at `≥15°`, not below `4°`. Below `4°`, `J_corr` falls to `0.671 (0.393–1.146)` (`10/117`), while at `≥4°` it rises to `1.457 (1.139–1.864)` (`23/124`), right at the Dominica tag benchmark. Until overlap loss is calibrated specifically at `<4°`, this encounter cannot separate genuine absence of close-neighbour joining from detector masking. *Added 2 January 2027 by @rashevskiivv ([#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599)):* [calibrated](../current/overlap-loss.md). Below `4°` the finder keeps 0.928 (0.874–0.985) of near pairs, as against pairs `3–10 s` apart. `J_corr` becomes 0.679 (0.398–1.159), so masking does not explain the deficit. At `≥4°` it keeps 0.832 (0.715–0.967), and the ratio there becomes 1.643 (1.251–2.159), without a vote. The verdict of this page stays inconclusive, because it rests on Leg 1.
 2. **Not a fresh test of bearing-separated pairs:** Primary A derives `31/33` near pairs (`206/241` local) from `≥1.5°` pairs whose pooled side rows `#1090` had already published; Primary B derives `8/10` near pairs (`29/64` local) from `≥1.5°`.
 3. **Leave-one-leg-out sign reversal & single encounter:** Almost all within-group distinct pairs come from Group A on 19 July 2017 (`33/240`, with Leg 1 supplying `24/156`). Dropping Leg 1 reverses `J_corr` from `1.076` to `0.832`, directly triggering the frozen `INCONCLUSIVE` clause; dropping Leg 2 widens the upper CI limit to `1.456`.
 4. **Uninformative lead-placebo:** The own-cycle Cox LOLO 95% CI (`0.135–5.621`) is too wide to test directional hearing order.

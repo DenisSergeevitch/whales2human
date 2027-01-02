@@ -1,0 +1,12 @@
+Three synthetic cases agree with exhaustive enumeration.
+Test rows 1714 rejected 0 start changes file date 3
+Test rows 1714 rejected 0 start changes file date 3
+all mandatory 1206 of 3081
+  min -0.135511226013, 1799 pairs, 488 later tracks
+  max +0.547878923082, 1963 pairs, 522 later tracks
+without two dates mandatory 125 of 394
+  min -0.090511068054, 205 pairs, 156 later tracks
+  max +0.565688222533, 236 pairs, 173 later tracks
+less hour and place mandatory 643 of 1614
+  min -0.116422066177, 966 pairs, 312 later tracks
+  max +0.507332138441, 1014 pairs, 321 later tracks

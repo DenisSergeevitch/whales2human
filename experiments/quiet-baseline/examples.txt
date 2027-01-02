@@ -1,0 +1,15 @@
+2022 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2023 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2024 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+no adjustment gives lower error AMAR370.20240525T090124Z 463.03 138.0 controls 66 in ranges and state False
+L E Y 8 37 0 reference means 2.954545 3.681818 2.696970
+expected counts 7.062815 7.742424 36.015152 2.696970 control MSE 62.903180 116.286739 126.738327 59.589694
+all fixed rules give higher error AMAR370.20240605T032124Z 183.49 -147.0 controls 37 in ranges and state True
+L E Y 0 2 0 reference means 5.513514 3.216216 1.945946
+expected counts 0.494948 -3.567568 0.729730 1.945946 control MSE 51.265920 277.419763 137.997153 60.364334
+negative expected count AMAR370.20240612T210124Z 222.61 -145.0 controls 25 in ranges and state True
+L E Y 0 0 0 reference means 2.240000 1.360000 0.000000
+expected counts -0.671185 -2.240000 -1.360000 0.000000 control MSE 5.470017 67.766084 31.955610 0.000000
+fitted weights vs last / earlier / neither, cases 906
+less MSE 786 811 418 equal 26 26 26 more 94 69 462
+median saving 47.441469 61.648114 -0.027073

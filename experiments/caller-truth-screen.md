@@ -322,6 +322,13 @@ from that output. The verdict does not change.
    S24G fails U2 and the verdict stands. The S01 match, the other candidates
    and the progress bar are unchanged.
 
+## Later: names from photographs, for clicks but not codas
+
+*Added 24 December 2026 by @NikitaZhidkov.* [T-2547](../theories/failed/photo-names.md)
+joins two open files by time. 62 recordings of *hunting clicks* get the name
+of the whale whose tail was photographed as it dived. They hold no codas, so
+the verdict above stands.
+
 ## Request drafts
 
 U2 data exist only on request. Drafts for a human to send (recipient role

@@ -1,0 +1,12 @@
+input tie radius 0.2, envelope and 640 small matching checks passed
+ideal grid point 96 fourth group 0.504417804
+pre-error grid point 97 fourth group 0.380432708
+two-degree grid point 2934 fourth group 0.239378067
+centred and original fits agree to 1e-10, phase curves to 1e-9
+envelope attained in each eligible cell at primary grid witness
+all lag 0 292 windows 903 of 903 pairs above cutoff, fourth group 15.236534
+common lag 0 147 windows 104 of 104 pairs above cutoff, fourth group 9.019363
+all lag 7 292 windows 852 of 853 pairs above cutoff, fourth group 17.372273
+common lag 7 147 windows 119 of 119 pairs above cutoff, fourth group 10.224186
+all lag 30 291 windows 973 of 974 pairs above cutoff, fourth group 11.937700
+common lag 30 147 windows 143 of 144 pairs above cutoff, fourth group 8.380130

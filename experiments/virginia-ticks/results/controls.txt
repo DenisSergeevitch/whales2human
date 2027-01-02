@@ -1,0 +1,26 @@
+north, slow: clear pulses in 17 of 25 (68%), 25 days. Spacing 3.03/7.15/7.94 ms, 5.2 ms or more in 13. Uneven 1.36/2.25/4.64%, off an even beat 65.18/263.43/741.09 ms, machines: 0. Halfway -1.18/-0.21/0.31 dB, above 2 dB in 0; with every second click taken out 4.88/10.15/15.79 dB, above in 25. Halves of the train agree within 0.15 ms in 6 of the clear ones
+north, usual: clear pulses in 20 of 25 (80%), 24 days. Spacing 2.80/5.88/7.60 ms, 5.2 ms or more in 13. Uneven 1.00/1.92/3.26%, off an even beat 75.91/184.16/385.20 ms, machines: 0. Halfway -0.96/-0.58/0.16 dB, above 2 dB in 1; with every second click taken out 6.06/11.93/15.46 dB, above in 24. Halves of the train agree within 0.15 ms in 10 of the clear ones
+pilot, pilot: clear pulses in 13 of 87 (15%), 22 days. Spacing 2.11/4.65/6.29 ms, 5.2 ms or more in 6. Uneven 2.66/5.18/8.09%, off an even beat 31.87/75.32/165.51 ms, machines: 0. Halfway -1.49/-0.04/2.20 dB, above 2 dB in 11; with every second click taken out 0.72/5.89/12.08 dB, above in 68. Halves of the train agree within 0.15 ms in 4 of the clear ones
+sperm, sperm: clear pulses in 19 of 39 (49%), 20 days. Spacing 2.41/2.83/4.75 ms, 5.2 ms or more in 2. Uneven 2.45/4.96/7.64%, off an even beat 40.29/117.28/236.94 ms, machines: 0. Halfway -1.71/-0.17/1.48 dB, above 2 dB in 3; with every second click taken out 2.25/7.21/10.22 dB, above in 36. Halves of the train agree within 0.15 ms in 14 of the clear ones
+
+slow trains, two on a day | share of sperm whales | read as sperm whales, somebody else, undecided
+ 10 0.00  0% 76% 24%
+ 10 0.25  2% 34% 64%
+ 10 0.50  4% 14% 82%
+ 10 0.75  19% 4% 76%
+ 10 1.00  43% 0% 57%
+ 20 0.00  0% 86% 14%
+ 20 0.25  0% 40% 60%
+ 20 0.50  0% 13% 86%
+ 20 0.75  14% 1% 86%
+ 20 1.00  50% 0% 50%
+ 40 0.00  0% 100% 0%
+ 40 0.25  0% 62% 38%
+ 40 0.50  0% 10% 90%
+ 40 0.75  14% 0% 86%
+ 40 1.00  74% 0% 26%
+ 80 0.00  0% 100% 0%
+ 80 0.25  0% 92% 8%
+ 80 0.50  0% 12% 88%
+ 80 0.75  18% 0% 82%
+ 80 1.00  92% 0% 8%

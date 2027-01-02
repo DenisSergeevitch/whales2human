@@ -1,0 +1,5 @@
+site	opening	elapsed_first	first_gap	second_gap	mid_correction	early1	late1	early2	late2	early3	late3
+R	1	0	32764	16101	10	-32	54	-31	63	-31	58
+R	2	4965659	30619	14585	10	-29	71	-28	58	-28	58
+S	1	0	32757	16097	9	-31	63	-32	69	-31	67
+S	2	4965750	30612	14582	4	-33	38	-33	43	-33	43

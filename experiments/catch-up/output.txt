@@ -1,0 +1,62 @@
+$ catch_up.py GOC --plan
+423 dives of 8 whales after a finished dive of a companion within 5 km; {'4400829-4405883': 6, '4400829-4405910': 26, '4400837-4405963': 63, '4400837-4405841': 43, '4400837-4405843': 10, '4405841-4405963': 88, '4405841-4405843': 19, '4405843-4405963': 3, '4405883-4405910': 158, '4405883-4405922': 7}
+  B closes 0% of the way to the companion's last depth: found in 2% of 120 seas
+  B closes 10% of the way to the companion's last depth: found in 73% of 120 seas
+  B closes 20% of the way to the companion's last depth: found in 100% of 120 seas
+  B closes 30% of the way to the companion's last depth: found in 100% of 120 seas
+
+$ catch_up.py GOC --extra
+423 dives of 8 whales after a finished dive of a companion within 5 km; {'4400829-4405883': 6, '4400829-4405910': 26, '4400837-4405963': 63, '4400837-4405841': 43, '4400837-4405843': 10, '4405841-4405963': 88, '4405841-4405843': 19, '4405843-4405963': 3, '4405883-4405910': 158, '4405883-4405922': 7}
+  closes +2.3% of the way, partial r +0.025, by chance +0.024 (to +0.098), one-sided p 0.4828 -> not shown
+  yardstick, the companion's dive of the same time: closes +25% of the way, partial r +0.290, by chance +0.010 (to +0.082), p 0.0005, 372 dives
+  companion 0 to 1 km away: closes +5% of the way, partial r +0.045, by chance +0.028 (to +0.171), p 0.4230, 175 dives
+  companion 1 to 5 km away: closes +1% of the way, partial r +0.014, by chance +0.021 (to +0.095), p 0.5500, 309 dives
+  companion 5 to 20 km away: closes +3% of the way, partial r +0.029, by chance +0.016 (to +0.062), p 0.3075, 263 dives
+  companion 20 to 300 km away: closes +1% of the way, partial r +0.007, by chance -0.019 (to +0.095), p 0.3450, 264 dives
+  finished within 20 min: closes +8% of the way, partial r +0.080, by chance +0.032 (to +0.117), p 0.1895, 275 dives
+  finished 20 to 60 min before: closes -4% of the way, partial r -0.043, by chance +0.019 (to +0.131), p 0.8085, 185 dives
+  after a jump of the companion by over 100 m: closes +7% of the way, partial r +0.100, by chance +0.030 (to +0.164), p 0.1965, 137 dives
+  without 4400829 on either side: closes +3% of the way, partial r +0.031, by chance +0.026 (to +0.105), p 0.4445, 391 dives
+  without 4400837 on either side: closes -2% of the way, partial r -0.023, by chance +0.011 (to +0.080), p 0.7910, 307 dives
+  without 4405841 on either side: closes +5% of the way, partial r +0.063, by chance +0.017 (to +0.100), p 0.1740, 273 dives
+  without 4405843 on either side: closes +1% of the way, partial r +0.007, by chance +0.009 (to +0.081), p 0.5200, 391 dives
+  without 4405883 on either side: closes +10% of the way, partial r +0.093, by chance +0.027 (to +0.131), p 0.1545, 252 dives
+  without 4405910 on either side: closes +10% of the way, partial r +0.099, by chance +0.031 (to +0.140), p 0.1585, 239 dives
+  without 4405922 on either side: closes +3% of the way, partial r +0.030, by chance +0.017 (to +0.092), p 0.3990, 416 dives
+  without 4405963 on either side: closes +0% of the way, partial r +0.004, by chance +0.015 (to +0.073), p 0.6190, 269 dives
+  only 4400829 following: 14 dives, too few
+  only 4400837 following: closes +22% of the way, partial r +0.220, by chance +0.042 (to +0.220), p 0.0510, 78 dives
+  only 4405841 following: closes +4% of the way, partial r +0.045, by chance +0.041 (to +0.236), p 0.4965, 68 dives
+  only 4405843 following: 16 dives, too few
+  only 4405883 following: closes +37% of the way, partial r +0.083, by chance +0.028 (to +0.159), p 0.2645, 90 dives
+  only 4405910 following: closes +0% of the way, partial r +0.018, by chance +0.023 (to +0.195), p 0.5195, 90 dives
+  only 4405922 following: 3 dives, too few
+  only 4405963 following: closes +11% of the way, partial r +0.083, by chance +0.014 (to +0.209), p 0.2870, 64 dives
+  depth in metres: closes +2% of the way, partial r +0.021, by chance +0.015 (to +0.086), p 0.4290, 423 dives
+  dives below 100 m, bottom from 80%: closes +0% of the way, partial r +0.002, by chance +0.014 (to +0.080), p 0.6145, 448 dives
+  dives below 300 m, bottom from 80%: closes +9% of the way, partial r +0.101, by chance +0.012 (to +0.093), p 0.0370, 331 dives
+  dives below 200 m, bottom from 60%: closes +5% of the way, partial r +0.055, by chance +0.028 (to +0.097), p 0.2760, 423 dives
+  dives below 200 m, bottom from 90%: closes +2% of the way, partial r +0.025, by chance +0.022 (to +0.096), p 0.4600, 423 dives
+
+$ recount.py GOC
+644 steps, rank correlation of the step with the way to the companion's last depth +0.190; with another of its dives within three hours +0.208 (to +0.242), p 0.802
+
+$ review.py   (after an internal review)
+share 0 rare 0: weight -0.002 (sd 0.039) partial r -0.002 found 0.05
+share 0.05 rare 0: weight +0.047 (sd 0.043) partial r +0.052 found 0.33
+share 0.1 rare 0: weight +0.087 (sd 0.039) partial r +0.099 found 0.70
+share 0.15 rare 0: weight +0.133 (sd 0.040) partial r +0.150 found 0.93
+share 0.2 rare 0: weight +0.182 (sd 0.035) partial r +0.207 found 1.00
+share 0 rare 0.1: weight +0.091 (sd 0.048) partial r +0.097 found 0.66
+share 0 rare 0.2: weight +0.186 (sd 0.044) partial r +0.193 found 0.99
+same-time yardstick 0-1 km: weight +0.33 r +0.361 p 0.001 null 0.008 to 0.131 159
+same-time yardstick 1-5 km: weight +0.23 r +0.263 p 0.001 null 0.019 to 0.099 252
+same-time yardstick 5-20 km: weight +0.04 r +0.044 p 0.096 null 0.006 to 0.054 216
+same-time yardstick 20-300 km: weight -0.14 r -0.145 p 0.976 null -0.008 to 0.110 202
+yardstick A went first weight +0.27 r +0.302 p 0.001 null 0.027 to 0.140 196
+yardstick B went first weight +0.22 r +0.264 p 0.001 null -0.006 to 0.101 176
+
+$ review_second.py   (after an internal review)
+catch-up second program, share 0 found 0.07
+catch-up second program, share 0.1 found 1.00
+catch-up second program, share 0.2 found 1.00

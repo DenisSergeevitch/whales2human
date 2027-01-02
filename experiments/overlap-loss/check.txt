@@ -1,0 +1,7 @@
+close: 1500 near, 1500 local, K 0.9278 (0.8737 to 0.9853), 12 blocks
+wide: 1000 near, 1000 local, K 0.8337 (0.7149 to 0.9722), 9 blocks
+groups: 601 near, 601 local, K 0.8494 (0.7599 to 0.9493), 12 blocks
+hosts lost beside background alone: 11 of 1500
+made-up codas: near 753 of 844, local 4197 of 4493, K 0.9551 (0.9295 to 0.9814), 19 blocks
+new plants by leg {'1': 839, '2': 289, '4': 179, '5b': 193}, pairs to copy 995
+kept 0.555 near, 0.609 local, K 0.9114 (0.8523 to 0.9745), 12 blocks

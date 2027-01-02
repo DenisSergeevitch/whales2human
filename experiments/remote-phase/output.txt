@@ -1,0 +1,170 @@
+rows, voices, A/B/unknown 995 27 Counter({'cue': 1392, 'unknown': 696, 'own': 400})
+origins Counter({'retained': 321, 'own overlap': 69, 'no follow-up': 10}) censors Counter({'unknown coda': 124, 'cluster end': 4, 'other': 1})
+parent timing: returns, O, E 192 20 33.029998
+rows, voices, A/B/unknown 906 22 Counter({'cue': 1102, 'unknown': 586, 'own': 318})
+origins Counter({'retained': 286, 'own overlap': 23, 'no follow-up': 9}) censors Counter({'unknown coda': 110, 'cluster end': 2, 'other': 1})
+parent timing: returns, O, E 173 20 31.161672
+pair selection Counter({'paired': 98, 'no contrast [0]': 56, 'donor overlap (slots)': 33, 'no contrast []': 8, 'no contrast [1]': 7, 'no donor': 4}) donors 15
+consecutive
+paired control/exposed Counter({(0, 0): 97, (0, 1): 1})
+recovery: (n,timing,voice) unexposed then exposed
+all unit (98, 0, 0) (98, 1, 1)
+all half (98, 0, 0) (98, 0, 0)
+all plain (98, 0, 0) (98, 0, 0)
+all real (86, 1, 1) (17, 0, 0)
+overlap unit (34, 0, 0) (3, 0, 0)
+overlap half (34, 0, 0) (3, 0, 0)
+overlap plain (34, 0, 0) (3, 0, 0)
+overlap real (10, 0, 0) (1, 0, 0)
+early unit (0, 0, 0) (8, 0, 0)
+early half (0, 0, 0) (8, 0, 0)
+early plain (0, 0, 0) (8, 0, 0)
+early real (0, 0, 0) (1, 0, 0)
+file, events, exposed, pairs, unit hits control/exposed, natural n/timing/hits control/exposed
+CETI22-027 31 1 28 0 1 (12, 0, 0) (1, 0, 0)
+CETI23-037 0 0 0 0 0 (0, 0, 0) (0, 0, 0)
+CETI23-109 3 0 2 0 0 (3, 0, 0) (0, 0, 0)
+CETI23-157 8 0 0 0 0 (6, 0, 0) (0, 0, 0)
+CETI23-164 4 0 0 0 0 (0, 0, 0) (0, 0, 0)
+CETI23-184 4 0 0 0 0 (2, 1, 1) (0, 0, 0)
+CETI23-203 28 1 16 0 0 (24, 0, 0) (1, 0, 0)
+CETI23-203b 4 0 2 0 0 (3, 0, 0) (0, 0, 0)
+CETI23-205 0 0 0 0 0 (0, 0, 0) (0, 0, 0)
+CETI23-213 5 0 0 0 0 (5, 0, 0) (0, 0, 0)
+CETI23-222 22 9 17 0 0 (9, 0, 0) (8, 0, 0)
+CETI23-223 27 6 15 0 0 (11, 0, 0) (4, 0, 0)
+CETI23-224 4 1 3 0 0 (1, 0, 0) (1, 0, 0)
+CETI23-225 17 2 14 0 0 (8, 0, 0) (2, 0, 0)
+CETI23-232 8 0 0 0 0 (1, 0, 0) (0, 0, 0)
+CETI23-239 8 0 1 0 0 (1, 0, 0) (0, 0, 0)
+history free unit reverse half
+N,O,HR 173 20 0.4855
+fold 01 31 training r None gains [0.0, 0.012115, 'unsupported', 'unsupported', 'unsupported']
+fold 06 3 training r None gains [0.0, 0.076256, 'unsupported', 'unsupported', 'unsupported']
+fold 08 12 training r None gains [0.0, -0.001049, 'unsupported', 'unsupported', 'unsupported']
+fold 09 4 training r None gains [0.0, -0.000805, 'unsupported', 'unsupported', 'unsupported']
+fold 10 107 training r None gains [0.0, -0.00701, 'unsupported', 'unsupported', 'unsupported']
+fold 11 16 training r None gains [0.0, 0.001484, 'unsupported', 'unsupported', 'unsupported']
+all 173 0.0 -0.000797 nan nan nan
+ short 144 0.0 -0.011881 nan nan nan
+ expected 1 28.781961 18.043589 nan nan nan
+perfect grouping
+paired control/exposed Counter({(1, 1): 32, (0, 1): 31, (1, 0): 23, (0, 0): 12})
+recovery: (n,timing,voice) unexposed then exposed
+all unit (98, 57, 55) (98, 66, 63)
+all half (98, 41, 40) (98, 56, 53)
+all plain (98, 0, 0) (98, 0, 0)
+all real (86, 70, 69) (17, 15, 15)
+overlap unit (34, 14, 14) (3, 3, 3)
+overlap half (34, 8, 8) (3, 0, 0)
+overlap plain (34, 0, 0) (3, 0, 0)
+overlap real (10, 7, 7) (1, 0, 0)
+early unit (0, 0, 0) (8, 7, 7)
+early half (0, 0, 0) (8, 6, 6)
+early plain (0, 0, 0) (8, 0, 0)
+early real (0, 0, 0) (1, 1, 1)
+file, events, exposed, pairs, unit hits control/exposed, natural n/timing/hits control/exposed
+CETI22-027 31 1 28 10 25 (12, 8, 8) (1, 1, 1)
+CETI23-037 0 0 0 0 0 (0, 0, 0) (0, 0, 0)
+CETI23-109 3 0 2 1 0 (3, 1, 1) (0, 0, 0)
+CETI23-157 8 0 0 0 0 (6, 6, 6) (0, 0, 0)
+CETI23-164 4 0 0 0 0 (0, 0, 0) (0, 0, 0)
+CETI23-184 4 0 0 0 0 (2, 2, 2) (0, 0, 0)
+CETI23-203 28 1 16 8 11 (24, 21, 20) (1, 1, 1)
+CETI23-203b 4 0 2 2 2 (3, 3, 3) (0, 0, 0)
+CETI23-205 0 0 0 0 0 (0, 0, 0) (0, 0, 0)
+CETI23-213 5 0 0 0 0 (5, 3, 3) (0, 0, 0)
+CETI23-222 22 9 17 12 13 (9, 9, 9) (8, 7, 7)
+CETI23-223 27 6 15 10 4 (11, 10, 10) (4, 4, 4)
+CETI23-224 4 1 3 1 2 (1, 1, 1) (1, 1, 1)
+CETI23-225 17 2 14 11 6 (8, 4, 4) (2, 1, 1)
+CETI23-232 8 0 0 0 0 (1, 1, 1) (0, 0, 0)
+CETI23-239 8 0 1 0 0 (1, 1, 1) (0, 0, 0)
+history free unit reverse half
+N,O,HR 173 20 0.4855
+fold 01 31 training r 0.8462 gains [0.0, 0.012115, 0.005318, -0.007256, 0.006631]
+fold 06 3 training r 1.1651 gains [0.0, 0.076256, -0.023838, 0.020907, -0.050455]
+fold 08 12 training r 1.1441 gains [0.0, -0.001049, 0.000357, -0.000301, 0.000804]
+fold 09 4 training r 1.1441 gains [0.0, -0.000805, 0.000313, -0.000255, 0.000716]
+fold 10 107 training r 2.2174 gains [0.0, -0.00701, -0.06485, -0.003763, -0.165104]
+fold 11 16 training r 1.1441 gains [0.0, 0.001484, -0.000552, 0.000449, -0.001272]
+all 173 0.0 -0.000797 -0.039589 -0.003251 -0.101848
+ short 144 0.0 -0.011881 -0.028128 -0.014201 -0.082025
+ expected 1 28.781961 18.043589 39.263829 20.583521 47.516331
+without 01
+N,O,HR 142 19 0.48934
+all 142 0.0 0.014834 0.00729 -0.114475 0.007389
+ short 113 0.0 0.010038 -0.007003 -0.106011 -0.006872
+ expected 1 27.231619 21.628408 15.420013 43.294925 15.402954
+without 06
+N,O,HR 170 20 0.49433
+all 170 0.0 -0.002637 -0.043855 -0.009162 -0.119927
+ short 141 0.0 -0.012159 -0.031648 -0.020943 -0.098643
+ expected 1 28.133516 18.749675 39.788231 19.223692 48.980543
+without 08
+N,O,HR 161 20 0.48528
+all 161 0.0 -0.010939 -0.033424 -0.010898 -0.094213
+ short 138 0.0 -0.024983 -0.018614 -0.023669 -0.067614
+ expected 1 28.626424 17.48625 38.982594 20.588646 47.212549
+without 09
+N,O,HR 169 20 0.48546
+all 169 0.0 -0.002619 -0.038731 -0.00467 -0.101151
+ short 142 0.0 -0.014381 -0.026362 -0.016047 -0.079433
+ expected 1 28.747115 17.901018 39.196362 20.586858 47.441008
+without 10
+N,O,HR 66 1 0.41662
+all 66 0.0 0.011881 0.006281 -0.057779 -0.005734
+ short 51 0.0 0.016599 0.007749 -0.073821 -0.007155
+ expected 1 3.436568 2.264853 2.13942 6.85442 2.525403
+without 11
+N,O,HR 157 20 0.48601
+all 157 0.0 -0.000583 -0.044768 -0.003888 -0.115639
+ short 135 0.0 -0.012115 -0.031043 -0.015664 -0.09095
+ expected 1 28.81532 18.37955 39.466802 20.504319 47.838888
+two years
+N,O,HR 173 20 0.4855
+fold 01 31 training r 0.8462 gains [0.0, 0.012115, 0.005318, -0.007256, 0.006631]
+fold 23 142 training r 2.4286 gains [0.0, -0.027887, -0.034315, -0.031273, -0.121327]
+all 173 0.0 -0.020719 -0.027213 -0.02697 -0.098398
+ short 144 0.0 -0.033163 -0.012595 -0.041006 -0.073413
+ expected 1 28.541418 18.389226 40.677798 19.531121 50.450921
+delay ms 0 primary calibration
+rows, voices, A/B/unknown 906 22 Counter({'cue': 1102, 'unknown': 586, 'own': 318})
+origins Counter({'retained': 286, 'own overlap': 23, 'no follow-up': 9}) censors Counter({'unknown coda': 110, 'cluster end': 2, 'other': 1})
+parent timing: returns, O, E 173 20 31.161672
+N,O,HR 173 20 0.47564
+all 173 0.0 0.000294 -0.041476 -0.002174 -0.105666
+ short 144 0.0 -0.010755 -0.030278 -0.013004 -0.086406
+ expected 1 29.20865 18.157868 39.881041 20.850168 48.257677
+delay ms 700 primary calibration
+rows, voices, A/B/unknown 906 22 Counter({'cue': 1102, 'unknown': 586, 'own': 318})
+origins Counter({'retained': 286, 'own overlap': 23, 'no follow-up': 9}) censors Counter({'unknown coda': 110, 'cluster end': 2, 'other': 1})
+parent timing: returns, O, E 173 20 31.161672
+N,O,HR 173 22 0.35356
+all 173 0.0 0.027078 -0.076706 0.026813 -0.167533
+ short 144 0.0 0.01947 -0.066716 0.016534 -0.150935
+ expected 1 36.980615 24.971342 47.691628 28.428911 56.073509
+rows, voices, A/B/unknown 995 27 Counter({'cue': 1392, 'unknown': 696, 'own': 400})
+origins Counter({'retained': 321, 'own overlap': 69, 'no follow-up': 10}) censors Counter({'unknown coda': 124, 'cluster end': 4, 'other': 1})
+parent timing: returns, O, E 192 20 33.029998
+raw parent time, block gain then file-number gain
+N,O,HR 192 20 0.43737
+all 192 0.0 0.011307 nan nan nan
+ short 159 0.0 0.003871 nan nan nan
+ expected 1 31.699738 20.144514 nan nan nan
+N,O,HR 192 20 0.43737
+all 192 0.0 0.020329 nan nan nan
+ short 159 0.0 0.011876 nan nan nan
+ expected 1 33.150126 20.774038 nan nan nan
+rows, voices, A/B/unknown 906 22 Counter({'cue': 1102, 'unknown': 586, 'own': 318})
+origins Counter({'retained': 286, 'own overlap': 23, 'no follow-up': 9}) censors Counter({'unknown coda': 110, 'cluster end': 2, 'other': 1})
+parent timing: returns, O, E 173 20 31.161672
+dedup parent time, block gain then file-number gain
+N,O,HR 173 20 0.47564
+all 173 0.0 0.000294 nan nan nan
+ short 144 0.0 -0.010755 nan nan nan
+ expected 1 29.20865 18.157868 nan nan nan
+N,O,HR 173 20 0.47564
+all 173 0.0 0.015808 nan nan nan
+ short 144 0.0 0.005625 nan nan nan
+ expected 1 31.146896 20.640965 nan nan nan

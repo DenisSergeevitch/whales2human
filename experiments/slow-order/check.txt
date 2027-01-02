@@ -1,0 +1,14 @@
+(2022, 2024) cases x ticks 1192 weeks 46 totals 1833 1828 1825 1812 129 199
+exclusive,shared 659.2067 1724.7933
+current=-0.010477 raw=-0.010465 immediate=+0.058746
+deletions=-0.052000,+0.027644 SE=0.086116
+responses by lag -0.498293 -0.018556 +0.999058 +0.020682 -0.527827 -0.027388 -0.021849 -0.001444 +0.064934 +0.076735 +0.039926
+(2022,) cases x ticks 620 weeks 28 totals 995 992 967 952 70 108
+exclusive,shared 344.9349 895.0651
+current=+0.028877 raw=-0.014730 immediate=+0.009864
+(2023,) cases x ticks 661 weeks 19 totals 1050 1013 1044 1028 68 117
+exclusive,shared 351.6765 970.3235
+current=-0.357392 raw=-0.129189 immediate=+0.091745
+(2024,) cases x ticks 572 weeks 18 totals 838 836 858 860 59 91
+exclusive,shared 314.2718 829.7282
+current=-0.066022 raw=+0.006067 immediate=+0.134784

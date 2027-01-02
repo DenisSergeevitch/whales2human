@@ -1,0 +1,21 @@
+ways of their own only: 11845 forecasts, last and long alone [0.07 0.25]
+  way, beside its own drift and a turn (the score)               +0.008 (-0.099 to +0.116)  p 0.8804  80 units worth 63.9
+  way, beside its own drift only                                 -0.021 (-0.083 to +0.041)  p 0.5062  80 units worth 71.7
+a shared way, 0.33 m/s: 11610 forecasts, last and long alone [0.09 0.39]
+  way, beside its own drift and a turn (the score)               +0.262 (+0.162 to +0.361)  p 0.0000  80 units worth 62.7
+  way, beside its own drift only                                 +0.269 (+0.222 to +0.316)  p 0.0000  80 units worth 72.5
+a recorder that turns, 0.4 degrees a minute: 11859 forecasts, last and long alone [0.08 0.38]
+  way, beside its own drift and a turn (the score)               +0.002 (-0.104 to +0.109)  p 0.9640  80 units worth 65.5
+  way, beside its own drift only                                 +0.271 (+0.215 to +0.326)  p 0.0000  80 units worth 71.2
+bearings that jitter together, 1 degree: 11762 forecasts, last and long alone [-0.07  0.17]
+  way, beside its own drift and a turn (the score)               +0.047 (-0.070 to +0.164)  p 0.4287  80 units worth 66.8
+  way, beside its own drift only                                 -0.332 (-0.400 to -0.264)  p 0.0000  80 units worth 74.7
+a recorder that tilts, 1 degree a minute: 11859 forecasts, last and long alone [0.08 0.26]
+  way, beside its own drift and a turn (the score)               +0.027 (-0.075 to +0.129)  p 0.6020  80 units worth 64.8
+  way, beside its own drift only                                 +0.039 (-0.020 to +0.098)  p 0.1949  80 units worth 71.3
+a recorder that tilts, 3 degrees a minute: 11838 forecasts, last and long alone [0.09 0.38]
+  way, beside its own drift and a turn (the score)               +0.166 (+0.067 to +0.265)  p 0.0013  80 units worth 63.8
+  way, beside its own drift only                                 +0.236 (+0.180 to +0.292)  p 0.0000  80 units worth 69.7
+a shared way and jitter: 11542 forecasts, last and long alone [-0.04  0.29]
+  way, beside its own drift and a turn (the score)               +0.259 (+0.126 to +0.392)  p 0.0002  80 units worth 63.7
+  way, beside its own drift only                                 -0.162 (-0.228 to -0.095)  p 0.0000  80 units worth 74.3

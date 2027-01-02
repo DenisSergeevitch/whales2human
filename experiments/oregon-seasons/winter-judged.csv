@@ -1,0 +1,101 @@
+number,season,date,time,yes,odd,a,b
+1,summers 2021 and 2022,2022-08-12,14:40:00,1,0.0,not,cannot tell
+2,winter 2017,2017-01-08,14:00:00,0,0.0,not,not
+3,summers 2022 and 2023,2022-09-17,19:20:00,1,0.0,sperm whale,sperm whale
+4,summers 2016 and 2017,2017-08-06,11:20:00,0,1.0,not,not
+5,winter 2022,2022-02-05,18:00:00,0,1.0,not,not
+6,winter 2022,2022-03-12,18:40:00,1,0.0,cannot tell,not
+7,winter 2023,2023-03-26,20:40:00,1,0.0,sperm whale,cannot tell
+8,winter 2023,2023-03-14,14:00:00,1,0.0,sperm whale,not
+9,summers 2022 and 2023,2022-09-22,20:40:00,0,1.0,not,not
+10,winter 2017,2017-02-11,12:40:00,0,1.0,not,not
+11,summers 2016 and 2017,2016-08-27,00:40:00,0,1.0,not,not
+12,winter 2022,2022-03-30,02:40:00,1,0.0,sperm whale,sperm whale
+13,winter 2017,2017-03-01,05:20:00,1,0.0,sperm whale,sperm whale
+14,summers 2016 and 2017,2017-07-07,20:40:00,1,0.0,sperm whale,sperm whale
+15,summers 2016 and 2017,2017-07-18,08:00:00,1,0.0,cannot tell,sperm whale
+16,summers 2021 and 2022,2022-07-16,12:40:00,1,0.0,not,not
+17,summers 2021 and 2022,2021-09-10,08:00:00,0,0.0,not,not
+18,summers 2016 and 2017,2016-09-05,18:40:00,0,1.0,sperm whale,not
+19,summers 2022 and 2023,2022-09-20,16:40:00,1,0.0,sperm whale,sperm whale
+20,summers 2022 and 2023,2023-07-28,10:40:00,0,1.0,not,not
+21,winter 2022,2022-02-09,08:40:00,0,1.0,not,not
+22,winter 2023,2023-02-28,12:00:00,1,0.0,cannot tell,not
+23,winter 2022,2022-01-12,13:20:00,0,0.0,not,not
+24,summers 2016 and 2017,2017-08-03,22:40:00,0,1.0,not,not
+25,winter 2017,2017-02-15,03:20:00,1,0.0,sperm whale,sperm whale
+26,summers 2016 and 2017,2017-07-16,21:20:00,1,0.0,sperm whale,sperm whale
+27,winter 2023,2023-03-13,03:20:00,0,0.0,not,not
+28,summers 2022 and 2023,2022-09-01,04:40:00,1,0.0,sperm whale,sperm whale
+29,winter 2017,2017-02-20,04:40:00,0,0.0,not,not
+30,summers 2021 and 2022,2021-09-09,14:40:00,0,1.0,not,not
+31,winter 2022,2022-01-29,21:20:00,0,1.0,not,not
+32,winter 2017,2017-01-06,10:00:00,1,0.0,sperm whale,sperm whale
+33,summers 2022 and 2023,2022-09-02,06:40:00,1,0.0,sperm whale,sperm whale
+34,summers 2021 and 2022,2022-08-11,21:20:00,1,0.0,sperm whale,cannot tell
+35,summers 2022 and 2023,2022-09-16,17:20:00,0,1.0,not,not
+36,summers 2021 and 2022,2022-07-08,14:00:00,1,0.0,sperm whale,cannot tell
+37,summers 2016 and 2017,2017-07-15,02:00:00,1,0.0,sperm whale,sperm whale
+38,summers 2022 and 2023,2022-09-03,00:00:00,1,0.0,not,not
+39,winter 2023,2023-02-17,07:20:00,1,0.0,sperm whale,not
+40,summers 2022 and 2023,2022-09-20,08:00:00,0,1.0,sperm whale,not
+41,winter 2022,2022-03-26,20:40:00,1,0.0,sperm whale,not
+42,winter 2022,2022-03-16,09:20:00,1,0.0,sperm whale,not
+43,summers 2021 and 2022,2021-09-15,09:20:00,1,0.0,sperm whale,sperm whale
+44,summers 2016 and 2017,2016-08-25,22:40:00,0,0.0,not,not
+45,winter 2022,2022-02-11,12:40:00,0,0.0,not,not
+46,summers 2022 and 2023,2023-07-06,18:40:00,1,0.0,sperm whale,sperm whale
+47,summers 2021 and 2022,2022-08-01,18:40:00,1,0.0,sperm whale,sperm whale
+48,summers 2022 and 2023,2023-07-08,22:40:00,1,0.0,sperm whale,sperm whale
+49,winter 2017,2017-03-17,11:20:00,1,0.0,sperm whale,sperm whale
+50,winter 2023,2023-01-06,01:20:00,0,0.0,not,not
+51,winter 2023,2023-03-26,03:20:00,0,0.0,not,not
+52,winter 2023,2023-03-12,01:20:00,1,0.0,sperm whale,sperm whale
+53,summers 2016 and 2017,2016-08-11,20:40:00,0,0.0,not,not
+54,winter 2022,2022-03-02,07:20:00,1,0.0,sperm whale,sperm whale
+55,winter 2022,2022-03-27,14:00:00,1,0.0,sperm whale,sperm whale
+56,winter 2023,2023-03-16,00:40:00,1,0.0,sperm whale,sperm whale
+57,winter 2017,2017-03-20,17:20:00,1,0.0,not,not
+58,summers 2022 and 2023,2022-09-19,14:40:00,1,0.0,cannot tell,not
+59,winter 2023,2023-03-10,14:40:00,1,0.0,cannot tell,not
+60,winter 2017,2017-03-10,23:20:00,1,0.0,sperm whale,sperm whale
+61,summers 2021 and 2022,2022-07-25,04:40:00,1,0.0,sperm whale,sperm whale
+62,summers 2022 and 2023,2022-09-23,05:20:00,0,1.0,not,not
+63,winter 2017,2017-03-16,09:20:00,1,0.0,sperm whale,sperm whale
+64,winter 2017,2017-03-10,14:40:00,0,0.0,not,not
+65,winter 2017,2017-02-28,20:40:00,1,0.0,sperm whale,sperm whale
+66,winter 2023,2023-03-10,23:20:00,1,0.0,sperm whale,sperm whale
+67,summers 2022 and 2023,2023-08-10,19:20:00,1,0.0,not,not
+68,summers 2016 and 2017,2017-07-17,23:20:00,1,0.0,sperm whale,sperm whale
+69,winter 2017,2017-03-31,13:20:00,1,0.0,sperm whale,sperm whale
+70,summers 2016 and 2017,2017-07-17,06:00:00,1,0.0,sperm whale,sperm whale
+71,winter 2017,2017-03-31,04:40:00,1,0.0,sperm whale,cannot tell
+72,summers 2022 and 2023,2023-07-12,13:20:00,0,1.0,not,not
+73,summers 2022 and 2023,2023-07-30,14:40:00,0,0.0,not,not
+74,summers 2021 and 2022,2022-07-30,14:40:00,0,0.0,not,not
+75,winter 2022,2022-03-29,09:20:00,1,0.0,sperm whale,sperm whale
+76,summers 2021 and 2022,2022-07-04,14:40:00,1,0.0,sperm whale,cannot tell
+77,summers 2016 and 2017,2017-07-04,14:40:00,1,0.0,sperm whale,sperm whale
+78,summers 2022 and 2023,2022-09-19,23:20:00,1,0.0,cannot tell,not
+79,winter 2023,2023-02-10,02:00:00,0,0.0,not,not
+80,summers 2016 and 2017,2017-07-07,03:20:00,1,0.0,sperm whale,sperm whale
+81,winter 2022,2022-03-22,12:40:00,1,0.0,sperm whale,sperm whale
+82,summers 2016 and 2017,2017-07-11,11:20:00,1,0.0,sperm whale,sperm whale
+83,summers 2021 and 2022,2022-07-12,13:20:00,0,0.0,not,not
+84,winter 2017,2017-01-26,15:20:00,0,1.0,not,not
+85,summers 2016 and 2017,2016-09-06,03:20:00,0,1.0,not,cannot tell
+86,summers 2021 and 2022,2022-07-27,00:00:00,1,0.0,sperm whale,sperm whale
+87,winter 2017,2017-01-25,13:20:00,0,1.0,not,not
+88,summers 2016 and 2017,2017-07-12,22:00:00,1,0.0,sperm whale,sperm whale
+89,summers 2016 and 2017,2017-07-10,09:20:00,0,0.0,not,not
+90,winter 2022,2022-03-27,05:20:00,1,0.0,not,cannot tell
+91,winter 2023,2023-03-23,14:40:00,0,0.0,not,not
+92,summers 2021 and 2022,2022-07-28,19:20:00,1,0.0,sperm whale,sperm whale
+93,summers 2021 and 2022,2021-09-30,22:00:00,0,0.0,not,not
+94,winter 2017,2017-02-05,18:00:00,0,0.0,not,not
+95,winter 2023,2023-03-09,04:00:00,1,0.0,cannot tell,cannot tell
+96,winter 2023,2023-02-25,14:40:00,0,0.0,not,not
+97,winter 2023,2023-01-30,06:00:00,1,0.0,not,not
+98,winter 2022,2022-01-08,14:00:00,1,0.0,sperm whale,cannot tell
+99,summers 2022 and 2023,2023-07-19,18:40:00,0,1.0,sperm whale,sperm whale
+100,summers 2016 and 2017,2016-09-25,06:40:00,0,1.0,not,not

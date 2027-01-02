@@ -1,0 +1,49 @@
+
+far-first-test hat: 71 pairs, score +0.62. HAT2018-381: 65 pairs, heard drift 0.96, HAT2017-509: 6 pairs, heard drift 1.68
+  no turn                                     0.00          degrees a minute: as high as the whales in   0.0% counted twice,   0.0% counted once
+  ships by the plan                           1.00          degrees a minute: as high as the whales in   5.4% counted twice,  98.2% counted once
+  ships without jumps                         0.70          degrees a minute: as high as the whales in   3.0% counted twice,  18.6% counted once
+  ships without jumps, each recorder its own  0.36 and 0.89 degrees a minute: as high as the whales in   0.2% counted twice,   0.4% counted once
+  counted once, turns of 0.25: 0.0%, 0.50: 3.1%, 0.75: 55.7%, 1.00: 100.0%, 1.50: 100.0%. 5% are reached from 0.55 on
+
+far-test hat: 13 pairs, score +0.64. HAT2018-501: 13 pairs, heard drift 1.01
+  no turn                                     0.00          degrees a minute: as high as the whales in   4.4% counted twice,   4.4% counted once
+  ships by the plan                           1.00          degrees a minute: as high as the whales in  24.2% counted twice,  97.6% counted once
+  ships without jumps                         0.70          degrees a minute: as high as the whales in  20.1% counted twice,  35.2% counted once
+  ships without jumps, each recorder its own  0.77          degrees a minute: as high as the whales in  27.7% counted twice,  52.7% counted once
+  counted once, turns of 0.25: 7.3%, 0.50: 21.8%, 0.75: 56.0%, 1.00: 100.0%, 1.50: 100.0%. 5% are reached from 0.15 on
+
+far-development hat: 32 pairs, score +0.46. HAT2019-378: 32 pairs, heard drift 0.60
+  no turn                                     0.00          degrees a minute: as high as the whales in   9.6% counted twice,   9.6% counted once
+  ships by the plan                           1.00          degrees a minute: as high as the whales in  91.1% counted twice, 100.0% counted once
+  ships without jumps                         0.70          degrees a minute: as high as the whales in  87.4% counted twice, 100.0% counted once
+  ships without jumps, each recorder its own  1.28          degrees a minute: as high as the whales in  98.2% counted twice, 100.0% counted once
+  counted once, turns of 0.25: 49.0%, 0.50: 99.8%, 0.75: 100.0%, 1.00: 100.0%, 1.50: 100.0%. 5% are reached from 0.05 on
+
+far-test vac: 190 pairs, score +0.26. VAC2018-510: 190 pairs, heard drift 1.01
+  no turn                                     0.00          degrees a minute: as high as the whales in   0.4% counted twice,   0.4% counted once
+  ships by the plan                           3.49          degrees a minute: as high as the whales in  91.3% counted twice, 100.0% counted once
+  ships without jumps                         0.43          degrees a minute: as high as the whales in  11.7% counted twice,  19.0% counted once
+  ships without jumps, each recorder its own  0.41          degrees a minute: as high as the whales in   9.1% counted twice,  14.5% counted once
+  counted once, turns of 0.25: 2.3%, 0.50: 42.0%, 0.75: 99.4%, 1.00: 100.0%, 1.50: 100.0%. 5% are reached from 0.35 on
+
+far-development vac: 68 pairs, score +0.64. VAC2019-510: 68 pairs, heard drift 1.41
+  no turn                                     0.00          degrees a minute: as high as the whales in   0.0% counted twice,   0.0% counted once
+  ships by the plan                           3.49          degrees a minute: as high as the whales in   0.3% counted twice,  75.8% counted once
+  ships without jumps                         0.43          degrees a minute: as high as the whales in   0.0% counted twice,   0.0% counted once
+  ships without jumps, each recorder its own  0.49          degrees a minute: as high as the whales in   0.0% counted twice,   0.0% counted once
+  counted once, turns of 0.25: 0.0%, 0.50: 0.0%, 0.75: 0.2%, 1.00: 1.8%, 1.50: 95.4%. 5% are reached from 1.10 on
+
+recount-tracks hat: 20 pairs, score +0.58. HAT2018-501: 20 pairs, heard drift 1.24
+  no turn                                     0.00          degrees a minute: as high as the whales in   1.7% counted twice,   1.7% counted once
+  ships by the plan                           1.00          degrees a minute: as high as the whales in   9.5% counted twice,  25.9% counted once
+  ships without jumps                         0.70          degrees a minute: as high as the whales in   6.8% counted twice,  10.2% counted once
+  ships without jumps, each recorder its own  0.77          degrees a minute: as high as the whales in   9.8% counted twice,  17.5% counted once
+  counted once, turns of 0.25: 2.0%, 0.50: 4.6%, 0.75: 16.2%, 1.00: 56.9%, 1.50: 100.0%. 5% are reached from 0.55 on
+
+recount-tracks vac: 190 pairs, score +0.28. VAC2018-510: 190 pairs, heard drift 1.03
+  no turn                                     0.00          degrees a minute: as high as the whales in   0.2% counted twice,   0.2% counted once
+  ships by the plan                           3.49          degrees a minute: as high as the whales in  86.0% counted twice, 100.0% counted once
+  ships without jumps                         0.43          degrees a minute: as high as the whales in   6.5% counted twice,  10.5% counted once
+  ships without jumps, each recorder its own  0.41          degrees a minute: as high as the whales in   5.3% counted twice,   8.2% counted once
+  counted once, turns of 0.25: 1.3%, 0.50: 29.8%, 0.75: 98.5%, 1.00: 100.0%, 1.50: 100.0%. 5% are reached from 0.40 on

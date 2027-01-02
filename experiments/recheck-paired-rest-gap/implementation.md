@@ -1,0 +1,9 @@
+# Implementation decisions frozen before scoring
+
+The tag's entire pressure intersection uses the earliest and latest offset permitted by the stress interval. Within that intersection, pressure is checked at every recorded integer second. A control train is assigned by its last click to the union of the two nominal windows, and first-click depths determine its stratum. The denominator for the nominal either-tag comparison includes all intact, non-overlapping A-wearer candidates, including possible copies. The stronger filled-gap count requires its separate eligibility guards. A missing start is a per-tag ambiguity count. Finite-time rows with unknown role or invalid train are flagged as specified in the plan. The 10 April panel applies the same mathematical stress test while remaining an external camera-clock sensitivity.
+
+The score keeps individual timestamps and record locators only in an optional private export. The independent implementation compares covered rest keys, local marks, candidate exclusions through its own overlap screen, time bounds, matches, co-calling anchors and decisive cases. The score also prints positive recovery controls, movement exclusions, physical-transition counts and date deletions. No outcomes were inspected before these implementation choices were written.
+
+## Correction after the first replay
+
+The first implementation screened same-tag overlaps among rows inside buffered wear. The frozen plan asked for any valid overlapping row on A's tag. Both programs now include valid neighbors outside that buffer in the overlap screen while keeping buffered wear for eligible donor marks. This restores the frozen rule. The first run found zero filled preceding windows and one filled post-departure window (four marks) among 16 acoustic-panel opportunities. The comparison is repeated on the same spent data.

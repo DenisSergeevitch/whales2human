@@ -1,0 +1,85 @@
+Verified SHA-256 checksums for 36 pinned input files.
+
+=== PRIMARY & SECONDARY TABLE AUDIT (role=all, tables=32) ===
+table              date       role tr cnt n_clk  n_src N+    N-    ref asym   ctrl   N/ctl g50%   gClk%  opp%  loud qiet lag   g35%  g60%  ovRaw ovCln
+------------------------------------------------------------------------------------------------------------------------------------------------------
+90018_12           1990-04-05 deve ye no   11721   452   418  4070   1    9.7  457.3   8.9  21.5%  16.9%  0.0%   12   85   6.6 35.4%  9.1%    47    24
+90018_34           1990-04-05 deve ye yes  14202   663   536  4524   1    8.4  380.0  11.9  20.5%  15.7%  0.6%   24  112   7.0 35.4% 11.8%   131    95
+90040_12           1990-10-14 deve ye no    8632   252    96  2624   1   27.3  228.0  11.5  22.6%  17.3%  0.0%   25   32   5.0 30.2% 15.1%    64    44
+90040_34           1990-10-14 deve ye yes   8081   307  1895    50   0   37.9   95.3  19.9  13.0%  14.1%  0.0%   14   26   5.6 17.6%  7.8%    23    15
+81019_13           1981-11-12 scor ye no   10845   572   118  5031   1   42.6  687.7   7.3  36.9%  34.5%  0.0%   28  183   6.4 45.6% 26.7%   624   179
+81019_23           1981-11-12 scor ye yes  11039   568   124  5066   1   40.9  599.0   8.5  38.6%  34.0%  0.0%   35  184   6.6 48.6% 27.3%   535   149
+83022_12           1983-11-09 scor ye no    7397   323  1459    32   0   45.6  150.7   9.7  13.0%   8.2%  0.0%    6   36   3.9 21.4%  6.8%     9     5
+83022_34           1983-11-09 scor ye yes  14042   827   131  4389   1   33.5  350.3  12.5  17.4%  15.2%  0.0%   17  127  20.9 30.0%  7.7%    91    53
+83031_34           1983-11-11 scor no yes    325    36    70     6   0   11.7    7.7   9.1  11.1%  18.2%  0.0%    3    1  28.4 16.7%  2.8%     1     0
+84015_12           1984-03-20 scor ye no    4377   165   877    55   0   15.9  116.7   7.5  18.8%   9.1%  0.6%   13   18   3.4 29.1% 10.9%    21     9
+84015_34           1984-03-20 scor ye yes   9838   437  3167   132   0   24.0  302.7  10.5  17.2%  14.4%  0.2%   34   41   4.9 24.0% 10.3%   131    86
+84017_12           1984-03-21 scor no yes    318    16     2     0   0    2.0    0.0   2.0   0.0%   0.0%  0.0%    0    0   nan  0.0%  0.0%     3     3
+87005_12           1987-02-01 scor no yes  56623  2075  1639 16804   1   10.3 2425.0   6.9  12.8%   6.7%  0.0%   19  246  12.8 24.0%  5.7%  1252   961
+87006_34           1987-02-01 scor no yes  69876  3773  2937 33277   1   11.3 3802.3   8.8  27.8%  22.9%  0.0%  260  789  23.7 50.5% 12.7%  4000  2007
+87018_34           1987-05-02 scor no yes   1620   103    63   392   1    6.2   87.3   4.5   1.9%   1.5%  0.0%    1    1  16.1 13.6%  1.0%    71    71
+87019_12           1987-05-02 scor no yes    268    25    52     0   0   52.0   11.3   4.6   4.0%   2.6%  0.0%    0    1   3.0  8.0%  0.0%     7     7
+87022_34           1987-05-02 scor no yes  52848  1930  1694 25435   1   15.0 3137.3   8.1  32.3%  28.7%  0.0%  102  522  15.0 49.0% 18.4%   832   355
+87023_12           1987-05-02 scor no yes  29070  1023  9163   517   0   17.7  774.7  11.8  14.1%  10.5%  0.0%    5  139  14.9 31.3%  5.9%   581   381
+87024_12           1987-05-02 scor no yes  36059  1117 11986   634   0   18.9 1073.0  11.2  22.6%  15.8%  0.0%   12  241   8.4 42.2% 10.1%   296   202
+90012_12           1990-04-03 scor no yes  26202  1183   697 11354   1   16.3 1294.3   8.8  27.0%  23.9%  0.1%   55  265   6.4 41.8% 13.9%   171    87
+90013_12           1990-04-03 scor no yes  41110  1939  1256 16050   1   12.8 2024.7   7.9  19.0%  14.5%  0.1%   54  315   8.0 35.2%  8.0%   786   515
+90026_12           1990-04-06 scor ye yes  30660   662  7860   350   0   22.5 1275.7   6.2  15.1%   7.5%  0.0%    8   92   8.1 29.2%  6.6%   106    68
+90026_34           1990-04-06 scor ye no   16754   697  3551   202   0   17.6  422.0   8.4   5.0%   4.7%  0.0%   21   14   3.3 14.9%  2.7%   112    99
+94002_12           1994-05-05 scor ye no    2973   142   340    18   0   18.9   40.7   8.4   7.7%   4.5%  0.0%    2    9   7.7 11.3%  2.8%     2     1
+94002_34           1994-05-05 scor ye yes   4223   232    24  1445   1   60.2   70.0  20.6  25.0%  21.6%  0.0%   26   32  18.5 33.2% 18.1%     2     2
+94003_12           1994-05-05 scor ye no    3586   145   870    18   0   48.3   85.0  10.2  19.3%  15.8%  0.0%    5   23   6.1 26.2% 10.3%     6     6
+94003_34           1994-05-05 scor ye yes   4495   249    59  1244   1   21.1   89.3  13.9  25.7%  16.2%  0.0%   33   31  18.6 37.8% 18.5%    59    34
+90019_12           1990-04-05 deve ye no   17565   652   166  6377   1   38.4  565.7  11.3  14.9%  16.4%  0.0%   12   85   6.3 29.4%  4.0%    66    45
+90019_34           1990-04-05 deve ye yes  19975   859   267  7512   1   28.1  498.3  15.1  28.9%  20.0%  0.0%   86  162  20.6 47.1% 14.2%    87    51
+90021_34           1990-04-05 deve no yes  43434  2208  1968 19687   1   10.0 1844.0  10.7  34.6%  29.8%  0.2%   86  677  10.4 50.2% 19.9%   405   107
+90036_12           1990-10-14 deve ye yes  16823   390  4178   180   0   23.2  282.7  14.8  25.4%  13.4%  0.0%   35   64   7.0 36.7% 14.4%   306   145
+81019_23_corrected 1981-11-12 scor ye yes  14160   623   156  5515   1   35.4  680.3   8.1  38.8%  29.5%  0.0%   36  206   6.4 47.8% 28.1%   488    85
+
+=== DATE-LEVEL SUMMARY: DEVELOPMENT TRUSTED=YES (7 tables) ===
+  1990-04-05: tables=4, N_dom=22483, N_opp=1387 (asym= 16.2x), N_ctrl=1901.3 (11.8x) | g50= 578/2626 ( 22.0%, clk 17.5%), opp_g50=  4/2626 (0.15%, 144.5x) | louder=134/578 (23.2%)
+  1990-10-14: tables=3, N_dom= 8697, N_opp= 326 (asym= 26.7x), N_ctrl= 606.0 (14.4x) | g50= 196/ 949 ( 20.7%, clk 14.5%), opp_g50=  0/ 949 (0.00%, 196.0x) | louder=74/196 (37.8%)
+  POOLED DEVELOPMENT TRUSTED: tables_pass_asym=7/7, dates_pass_asym=2/2, med_date_g50=21.3%, dates_pass_5x_placebo=2/2, louder_share=208/774 (26.9%), burst_overlaps=724 -> 419 (-42.1%)
+
+=== DATE-LEVEL SUMMARY: SCORING TRUSTED=YES (12 tables) ===
+  1981-11-12: tables=2, N_dom=10097, N_opp= 242 (asym= 41.7x), N_ctrl=1286.7 ( 7.8x) | g50= 430/1140 ( 37.7%, clk 34.3%), opp_g50=  0/1140 (0.00%, 430.0x) | louder=63/430 (14.7%)
+  1983-11-09: tables=2, N_dom= 5848, N_opp= 163 (asym= 35.9x), N_ctrl= 501.0 (11.7x) | g50= 186/1150 ( 16.2%, clk 12.8%), opp_g50=  0/1150 (0.00%, 186.0x) | louder=23/186 (12.4%)
+  1984-03-20: tables=2, N_dom= 4044, N_opp= 187 (asym= 21.6x), N_ctrl= 419.3 ( 9.6x) | g50= 106/ 602 ( 17.6%, clk 12.7%), opp_g50=  2/ 602 (0.33%,  53.0x) | louder=47/106 (44.3%)
+  1990-04-06: tables=2, N_dom=11411, N_opp= 552 (asym= 20.7x), N_ctrl=1697.7 ( 6.7x) | g50= 135/1359 (  9.9%, clk  6.5%), opp_g50=  0/1359 (0.00%, 135.0x) | louder=29/135 (21.5%)
+  1994-05-05: tables=4, N_dom= 3899, N_opp= 119 (asym= 32.8x), N_ctrl= 285.0 (13.7x) | g50= 161/ 768 ( 21.0%, clk 15.3%), opp_g50=  0/ 768 (0.00%, 161.0x) | louder=66/161 (41.0%)
+  POOLED SCORING TRUSTED: tables_pass_asym=12/12, dates_pass_asym=5/5, med_date_g50=17.6%, dates_pass_5x_placebo=5/5, louder_share=228/1018 (22.4%), burst_overlaps=1698 -> 691 (-59.3%)
+
+=== FROZEN VERDICT (SCORING TRUSTED=YES, 12 TABLES / 5 DATES) ===
+  Criterion 1 (sign asym >=3x & ctrl >=2x on >=10/12 tables & 5/5 dates): PASS
+  Criterion 2 (med date g50 >=10% & >=5x opp placebo on 5/5 dates):      PASS
+  Criterion 3 (louder-trailer share >=10% of g50 sources):              PASS
+  OVERALL PRE-REGISTERED VERDICT: CONFIRMED
+
+=== SECONDARY: W01 CLICKS 1-9 OPENINGS AUDIT (NO CLICK 10+ READ, NO W01 SCORING) ===
+  90018_34   (1990-04-05, deve, tr=ye): openings= 0, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90040_34   (1990-10-14, deve, tr=ye): openings=39, orig_clean=11, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 1, spoiled_only_g50= 2, non_g50_clean_after_drop=13
+  81019_23   (1981-11-12, scor, tr=ye): openings=45, orig_clean= 3, self_is_g50=11 (clean_self_g50=0), spoiled_only_self_u= 1, spoiled_only_g50= 3, non_g50_clean_after_drop= 6
+  83022_34   (1983-11-09, scor, tr=ye): openings= 7, orig_clean= 0, self_is_g50= 2 (clean_self_g50=0), spoiled_only_self_u= 1, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  83031_34   (1983-11-11, scor, tr=no): openings= 2, orig_clean= 1, self_is_g50= 1 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 1
+  84015_34   (1984-03-20, scor, tr=ye): openings= 7, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  84017_12   (1984-03-21, scor, tr=no): openings= 2, orig_clean= 2, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 2
+  87005_12   (1987-02-01, scor, tr=no): openings=31, orig_clean= 1, self_is_g50= 1 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 1
+  87006_34   (1987-02-01, scor, tr=no): openings=15, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  87018_34   (1987-05-02, scor, tr=no): openings= 1, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  87019_12   (1987-05-02, scor, tr=no): openings= 0, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  87022_34   (1987-05-02, scor, tr=no): openings= 3, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  87023_12   (1987-05-02, scor, tr=no): openings=11, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  87024_12   (1987-05-02, scor, tr=no): openings= 6, orig_clean= 0, self_is_g50= 1 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90012_12   (1990-04-03, scor, tr=no): openings= 6, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90013_12   (1990-04-03, scor, tr=no): openings= 2, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90026_12   (1990-04-06, scor, tr=ye): openings=13, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  94002_34   (1994-05-05, scor, tr=ye): openings= 2, orig_clean= 1, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 1
+  94003_34   (1994-05-05, scor, tr=ye): openings= 1, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90019_34   (1990-04-05, deve, tr=ye): openings= 1, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90021_34   (1990-04-05, deve, tr=no): openings= 1, orig_clean= 0, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 0
+  90036_12   (1990-10-14, deve, tr=ye): openings=19, orig_clean= 9, self_is_g50= 0 (clean_self_g50=0), spoiled_only_self_u= 0, spoiled_only_g50= 0, non_g50_clean_after_drop= 9
+
+=== SECONDARY: CROSS-PAIR MULTI-LABEL SPLIT DIAGNOSTIC (3-4 -> 1-2) ===
+  90040 (development): matched_non_g50_tracks=145, raw_100%_pure=46/145 (31.7%), after_g50_collapse=52/145 (35.9%), multi_label_splits(>=2 clicks)=71: |dd12| in 3-10ms=32, 10-25ms=18, total 3-25ms=50/71 (70.4%)
+  83022 (scoring): matched_non_g50_tracks=231, raw_100%_pure=39/231 (16.9%), after_g50_collapse=42/231 (18.2%), multi_label_splits(>=2 clicks)=143: |dd12| in 3-10ms=28, 10-25ms=7, total 3-25ms=35/143 (24.5%)
+  84015 (scoring): matched_non_g50_tracks=96, raw_100%_pure=29/96 (30.2%), after_g50_collapse=33/96 (34.4%), multi_label_splits(>=2 clicks)=53: |dd12| in 3-10ms=14, 10-25ms=3, total 3-25ms=17/53 (32.1%)

@@ -1,0 +1,85 @@
+POST HOC after the second independent review. Not gates; frozen output unchanged. tau 2.0 ms.
+Held-out pairs: [('sw091a', 'sw091b'), ('sw078a', 'sw078c'), ('sw119a', 'sw119b')] development: ('sw090a', 'sw090b')
+== M: #81 motion allowance, 2 ms + 6 ms per s to the nearest coda used for the line ==
+development: decided single credits 22, clear the allowance 0; nearest line coda 20.1-176.4 s (median 85.0 s), allowance 123-1060 ms (median 512 ms)
+  sw091a/sw091b sw091a002_7862 sw091b001_5849 cred X call X r -2.44 ms, nearest line coda 61.6 s, allowance 371 ms
+  sw091a/sw091b sw091a003_15060 sw091b002_13056 cred Y call Y r +3.09 ms, nearest line coda 43.2 s, allowance 261 ms
+  sw091a/sw091b sw091a003_15060 sw091b002_13056 cred Y call Y r +3.01 ms, nearest line coda 39.0 s, allowance 236 ms
+  sw091a/sw091b sw091a003_15060 sw091b002_13056 cred Y call Y r +3.04 ms, nearest line coda 34.6 s, allowance 209 ms
+  sw091a/sw091b sw091a003_15060 sw091b002_13056 cred Y call Y r +2.87 ms, nearest line coda 30.4 s, allowance 185 ms
+  sw091a/sw091b sw091a003_15060 sw091b002_13056 cred Y call Y r +2.89 ms, nearest line coda 26.3 s, allowance 160 ms
+  sw091a/sw091b sw091a003_15060 sw091b002_13056 cred Y call Y r +3.22 ms, nearest line coda 22.0 s, allowance 134 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -2.71 ms, nearest line coda 24.0 s, allowance 146 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.46 ms, nearest line coda 32.0 s, allowance 194 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.34 ms, nearest line coda 36.1 s, allowance 219 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.51 ms, nearest line coda 40.3 s, allowance 244 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.59 ms, nearest line coda 44.6 s, allowance 270 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.46 ms, nearest line coda 49.1 s, allowance 297 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.43 ms, nearest line coda 53.8 s, allowance 325 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.60 ms, nearest line coda 58.5 s, allowance 353 ms
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 cred X call X r -3.77 ms, nearest line coda 63.2 s, allowance 381 ms
+  sw078a/sw078c sw078a001_3161 sw078c001_695 cred Y call Y r +42.26 ms, nearest line coda 71.3 s, allowance 430 ms
+  sw078a/sw078c sw078a001_3161 sw078c001_695 cred Y call Y r +41.72 ms, nearest line coda 68.7 s, allowance 414 ms
+  sw078a/sw078c sw078a001_3161 sw078c001_695 cred Y call Y r +42.24 ms, nearest line coda 66.6 s, allowance 401 ms
+  sw078a/sw078c sw078a001_3209 sw078c001_780 cred X call X r -12.26 ms, nearest line coda 7.3 s, allowance 46 ms
+  sw078a/sw078c sw078a001_3209 sw078c001_780 cred X call X r -12.23 ms, nearest line coda 3.9 s, allowance 25 ms
+  sw078a/sw078c sw078a001_3209 sw078c001_799 cred X call X r -11.29 ms, nearest line coda 3.9 s, allowance 25 ms
+  sw078a/sw078c sw078a001_3209 sw078c001_799 cred X call X r -13.41 ms, nearest line coda 17.4 s, allowance 107 ms
+  sw078a/sw078c sw078a001_3209 sw078c001_872 cred X call Y r +43.56 ms, nearest line coda 60.9 s, allowance 367 ms
+  sw119a/sw119b sw119a001_3559 sw119b001_1690 cred Y call X r -3.40 ms, nearest line coda 298.2 s, allowance 1791 ms
+  sw119a/sw119b sw119a001_3844 sw119b001_1974 cred X call X r -18.46 ms, nearest line coda 199.4 s, allowance 1198 ms
+  sw119a/sw119b sw119a001_3844 sw119b001_1974 cred X call X r -18.89 ms, nearest line coda 223.6 s, allowance 1344 ms
+  sw119a/sw119b sw119a001_3844 sw119b001_1974 cred X call X r -19.45 ms, nearest line coda 233.0 s, allowance 1400 ms
+  sw119a/sw119b sw119a001_3844 sw119b001_1974 cred X call X r -19.47 ms, nearest line coda 237.7 s, allowance 1428 ms
+held-out: decided single credits 29, clear the allowance 0; nearest line coda 3.9-298.2 s (median 44.6 s), allowance 25-1791 ms (median 270 ms)
+119a/b double credits named a wearer 35, clear the allowance 0
+== E: are decisions set by the whole excerpt? (excerpt median residual over all its matched codas) ==
+sw090a/sw090b: decided 22; in excerpts with |median| >= tau 11; on the excerpt median's side 11 | E1 excerpt median only 10/11 | E2 within-excerpt deviation only 2/2 {'sw090a002_13069': 1, 'sw090a004_29065': 1}
+sw091a/sw091b: decided 16; in excerpts with |median| >= tau 15; on the excerpt median's side 15 | E1 excerpt median only 15/23 | E2 within-excerpt deviation only 6/6 {'sw091a003_15145': 6}
+sw078a/sw078c: decided 8; in excerpts with |median| >= tau 8; on the excerpt median's side 8 | E1 excerpt median only 7/8 | E2 within-excerpt deviation only 0/0 {}
+sw119a/sw119b: decided 5; in excerpts with |median| >= tau 5; on the excerpt median's side 5 | E1 excerpt median only 5/6 | E2 within-excerpt deviation only 0/1 {'sw119a001_3559': 1}
+held-out pooled: decided 29; in excerpts with |median| >= tau 28, on its side 28 | E1 27/37 | E2 6/7
+== N: codas credited to neither wearer, and double credits: how often a wearer is named ==
+sw090a/sw090b: X named 20 of 64, Y named 2 of 14, neither named 22 of 90, double named 0 of 8
+   neither named, by excerpt on sw090a: {'sw090a001_5117': 10, 'sw090a002_12388': 4, 'sw090a004_29065': 4, 'sw090a005_32985': 1, 'sw090a005_33616': 3}
+sw091a/sw091b: X named 10 of 27, Y named 6 of 25, neither named 0 of 2, double named 0 of 6
+sw078a/sw078c: X named 5 of 5, Y named 3 of 3, neither named 1 of 1
+   neither named, by excerpt on sw078a: {'sw078a001_3209': 1}
+sw119a/sw119b: X named 4 of 8, Y named 1 of 16, neither named 14 of 14, double named 35 of 37
+   neither named, by excerpt on sw119a: {'sw119a001_3559': 14}
+held-out neither named 15 of 17
+dev excerpt sw090a001_5117/sw090b001_3663: neither named 10 of 13; single-credit agreements 7 of the 19 on 090a/b
+== Z: excerpts with both single X and single Y credits: median r by credit, gap Y-X, midpoint (ms) ==
+  sw090a/sw090b sw090a001_5869 sw090b001_4418 nX 5 nY 1 X -0.11 Y -0.51 gap -0.41 midpoint -0.31
+  sw090a/sw090b sw090a004_29912 sw090b004_28460 nX 3 nY 1 X -3.70 Y -3.32 gap +0.38 midpoint -3.51
+  sw091a/sw091b sw091a002_7862 sw091b001_5849 nX 9 nY 2 X -1.24 Y -0.90 gap +0.34 midpoint -1.07
+  sw091a/sw091b sw091a002_7973 sw091b001_5967 nX 4 nY 3 X +0.45 Y +0.83 gap +0.38 midpoint +0.64
+  sw091a/sw091b sw091a003_15105 sw091b002_13101 nX 5 nY 6 X -0.65 Y -0.05 gap +0.59 midpoint -0.35
+  sw091a/sw091b sw091a003_15145 sw091b002_13142 nX 9 nY 8 X -3.46 Y +1.23 gap +4.69 midpoint -1.12
+  sw119a/sw119b sw119a001_2890 sw119b001_1020 nX 3 nY 15 X -0.30 Y +0.64 gap +0.94 midpoint +0.17
+  sw119a/sw119b sw119a001_3559 sw119b001_1690 nX 1 nY 1 X -1.38 Y -3.40 gap -2.02 midpoint -2.39
+  line fitted on (decided excerpts of sw090a/sw090b): X 51-64, Y 7-14, double 8-8, neither 76-90
+  line fitted on (decided excerpts of sw091a/sw091b): X 18-27, Y 17-23, double 6-6, neither 2-2
+  line fitted on (decided excerpts of sw078a/sw078c): X 3-5, Y 0-3, double 0-0, neither 0-1
+  line fitted on (decided excerpts of sw119a/sw119b): X 4-7, Y 15-16, double 37-37, neither 0-14
+== C: leave-one-out slopes and residual by recording-file pair ==
+sw090a/sw090b: |slope| min 6, median 6, max 6 ppm over 20 left-out excerpt pairs
+sw091a/sw091b: |slope| min 6, median 6, max 6 ppm over 7 left-out excerpt pairs
+sw078a/sw078c: |slope| min 101, median 437, max 658 ppm over 4 left-out excerpt pairs
+sw119a/sw119b: |slope| min 2, median 5, max 6 ppm over 8 left-out excerpt pairs
+  sw090a/sw090b sw090a001/sw090b001: 35 codas, 4 excerpt pairs over 793 s, mean r -1.38 ms; excerpt medians -2.55 +0.31 -0.88 -0.31
+  sw090a/sw090b sw090a002/sw090b002: 48 codas, 5 excerpt pairs over 2276 s, mean r +1.31 ms; excerpt medians +1.27 +1.49 +1.45 +1.33 +1.67
+  sw090a/sw090b sw090a003/sw090b003: 12 codas, 2 excerpt pairs over 65 s, mean r +0.29 ms; excerpt medians -1.00 +1.64
+  sw090a/sw090b sw090a004/sw090b004: 50 codas, 5 excerpt pairs over 862 s, mean r -1.62 ms; excerpt medians -1.76 -1.24 +0.09 -0.96 -3.53
+  sw090a/sw090b sw090a005/sw090b005: 31 codas, 4 excerpt pairs over 740 s, mean r +1.48 ms; excerpt medians +1.19 +1.46 +3.42 +1.28
+  sw091a/sw091b sw091a002/sw091b001: 26 codas, 4 excerpt pairs over 184 s, mean r -0.14 ms; excerpt medians -1.19 +0.89 +0.59 +0.45
+  sw091a/sw091b sw091a003/sw091b002: 34 codas, 3 excerpt pairs over 134 s, mean r -0.32 ms; excerpt medians +3.03 -0.27 -2.71
+  sw078a/sw078c sw078a001/sw078c001: 9 codas, 4 excerpt pairs over 153 s, mean r +12.10 ms; excerpt medians +42.24 -12.23 -12.35 +43.56
+  sw119a/sw119b sw119a001/sw119b001: 75 codas, 8 excerpt pairs over 2531 s, mean r +2.34 ms; excerpt medians +3.37 +3.30 +0.61 +2.49 +1.01 -4.82 -19.17 +16.39
+== P: decided single credits by excerpt pair (agree / decided) ==
+sw091a/sw091b: sw091a002_7862/sw091b001_5849 1/1; sw091a003_15060/sw091b002_13056 6/6; sw091a003_15145/sw091b002_13142 9/9
+sw078a/sw078c: sw078a001_3161/sw078c001_695 3/3; sw078a001_3209/sw078c001_780 2/2; sw078a001_3209/sw078c001_799 2/2; sw078a001_3209/sw078c001_872 0/1
+sw119a/sw119b: sw119a001_3559/sw119b001_1690 0/1; sw119a001_3844/sw119b001_1974 4/4
+== L: excerpt pairs sharing one REC (each left out on its own; the others stay in its line) ==
+  sw090a/sw090b sw090a005_32985 in 2 excerpt pairs: sw090b005_31535, sw090b005_31618
+  sw078a/sw078c sw078a001_3209 in 3 excerpt pairs: sw078c001_780, sw078c001_799, sw078c001_872

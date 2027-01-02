@@ -1,0 +1,12 @@
+  0% follow, all: beyond own other dives +0.5 (spread 2.2), range above 0 in 6%, below 6.7 in 82%; beyond own dives of the hours +0.1 (spread 2.3), range above 0 in 2%, below 6.7 in 81%
+  0% follow, Dominica and other seas: beyond own other dives +0.1 (spread 3.6), range above 0 in 2%, below 6.7 in 38%; beyond own dives of the hours -0.6 (spread 4.0), range above 0 in 1%, below 6.7 in 34%
+  0% follow, Gulf of California: beyond own other dives +0.6 (spread 2.6), range above 0 in 3%, below 6.7 in 46%; beyond own dives of the hours +0.3 (spread 2.6), range above 0 in 3%, below 6.7 in 46%
+  10% follow, all: beyond own other dives +7.2 (spread 2.6), range above 0 in 82%, below 6.7 in 4%; beyond own dives of the hours +6.7 (spread 2.8), range above 0 in 70%, below 6.7 in 5%
+  10% follow, Dominica and other seas: beyond own other dives +6.7 (spread 4.7), range above 0 in 26%, below 6.7 in 4%; beyond own dives of the hours +5.8 (spread 5.1), range above 0 in 17%, below 6.7 in 5%
+  10% follow, Gulf of California: beyond own other dives +7.3 (spread 3.0), range above 0 in 40%, below 6.7 in 1%; beyond own dives of the hours +6.9 (spread 3.2), range above 0 in 37%, below 6.7 in 3%
+  20% follow, all: beyond own other dives +14.1 (spread 2.8), range above 0 in 100%, below 6.7 in 0%; beyond own dives of the hours +13.7 (spread 2.9), range above 0 in 100%, below 6.7 in 0%
+  20% follow, Dominica and other seas: beyond own other dives +13.5 (spread 5.1), range above 0 in 65%, below 6.7 in 0%; beyond own dives of the hours +12.5 (spread 5.4), range above 0 in 50%, below 6.7 in 0%
+  20% follow, Gulf of California: beyond own other dives +14.3 (spread 3.3), range above 0 in 90%, below 6.7 in 0%; beyond own dives of the hours +14.0 (spread 3.4), range above 0 in 89%, below 6.7 in 0%
+  30% follow, all: beyond own other dives +21.2 (spread 3.0), range above 0 in 100%, below 6.7 in 0%; beyond own dives of the hours +20.6 (spread 3.1), range above 0 in 100%, below 6.7 in 0%
+  30% follow, Dominica and other seas: beyond own other dives +20.4 (spread 5.8), range above 0 in 92%, below 6.7 in 0%; beyond own dives of the hours +19.1 (spread 5.9), range above 0 in 84%, below 6.7 in 0%
+  30% follow, Gulf of California: beyond own other dives +21.4 (spread 3.4), range above 0 in 99%, below 6.7 in 0%; beyond own dives of the hours +21.0 (spread 3.6), range above 0 in 99%, below 6.7 in 0%

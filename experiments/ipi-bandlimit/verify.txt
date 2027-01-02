@@ -1,0 +1,4 @@
+Atlantic pace pairs, tracks 11 20
+Atlantic own and alternatives, trials / wide / resampled [[40, 32, 27], [24, 15, 10]]
+Pacific pace pairs, tracks 10 12
+Pacific own and alternatives, trials / wide / resampled [[24, 5, 6], [4, 2, 3]]

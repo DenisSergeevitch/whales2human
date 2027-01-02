@@ -1,0 +1,91 @@
+1. Where the caller was when it called
+  caller at 10 m or less, fast: gone 0/42 cases, 8 blocks, dates 061 078 091 100
+  caller at 10 m or less, slower: gone 0/243 cases, 22 blocks, dates 061 078 090 091 100 114 119
+  caller deeper, fast: gone 175/176 cases, 20 blocks, dates 061 078 090 091 100 114
+  caller deeper, slower: gone 41/357 cases, 34 blocks, dates 061 078 090 091 100 114 119
+  caller sinking at 0.5 m/s, fast: gone 175/175 cases, 19 blocks, dates 061 078 090 091 100 114
+  caller sinking at 0.5 m/s, slower: gone 41/87 cases, 11 blocks, dates 061 090 100
+  caller not sinking, fast: gone 0/43 cases, 9 blocks, dates 061 078 091 100
+  caller not sinking, slower: gone 0/513 cases, 38 blocks, dates 061 078 090 091 100 114 119
+2. Companion not sinking, fast opening: was the caller sinking already?
+  061: 24 fast, caller sinking 1, gone 1, gone among sinking 1, different codas gone 1
+  078: 22 fast, caller sinking 12, gone 12, gone among sinking 12, different codas gone 6
+  090: 1 fast, caller sinking 1, gone 1, gone among sinking 1, different codas gone 1
+  091: 6 fast, caller sinking 0, gone 0, gone among sinking 0, different codas gone 0
+  100: 10 fast, caller sinking 7, gone 7, gone among sinking 7, different codas gone 7
+  114: 7 fast, caller sinking 7, gone 7, gone among sinking 7, different codas gone 7
+  119: 0 fast, caller sinking 0, gone 0, gone among sinking 0, different codas gone 0
+3. Do caller and companion share a phase? Both sinking, one of them, none (codas x companions)
+  {(0, 0): 514, (1, 1): 195, (1, 0): 67, (0, 1): 42}
+4. The date that goes the other way, 100
+  100a 15 0 0 1+1+3 cases 10
+  100a 16 0 0 1+1+3 cases 2
+  100a 16 0 1 1+1+3 cases 3
+  100a 17 0 1 1+1+3 cases 10
+  100b 0 0 1 1+1+3 cases 11
+  100b 0 1 1 5R1 cases 7
+  100b 16 0 0 1+1+3 cases 23
+  100b 16 1 0 10i cases 3
+5. How many seconds after a call from 10 m or less did the caller's next stay below 10 m for 20 min begin?
+  247 codas; within 60 s 0, within 120 s 0, within 300 s 7, soonest 274 s
+6. Any date left out of the whole test
+  without 061: mean gain +0.369, dates above zero 5 of 6, p 0.094
+  without 078: mean gain +0.289, dates above zero 5 of 6, p 0.109
+  without 090: mean gain +0.366, dates above zero 5 of 6, p 0.094
+  without 091: mean gain +0.305, dates above zero 5 of 6, p 0.125
+  without 100: mean gain +0.603, dates above zero 6 of 6, p 0.016
+  without 114: mean gain +0.248, dates above zero 5 of 6, p 0.031
+  without 119: mean gain +0.331, dates above zero 5 of 6, p 0.094
+7. The opening against the caller's coda before it: forecasts that know the state and ...
+  this opening: +0.337 bits, 061 +0.29 078 +0.61 090 +0.37 091 +0.54 100 -0.68 114 +0.92 119 +0.31
+  the coda before: +0.287 bits, 061 +0.24 078 +0.40 090 +0.25 091 +0.52 100 -0.44 114 +0.78 119 +0.26
+  both: +0.320 bits, 061 +0.28 078 +0.61 090 +0.37 091 +0.55 100 -0.85 114 +0.95 119 +0.32
+8. Is the companion's state a fair rival? Log loss in bits, each date foretold from the others, dates alike
+  one constant: 0.970 | 061 0.87 078 0.92 090 1.10 091 1.17 100 1.12 114 0.85 119 0.75
+  companion sinking or not: 1.017 | 061 0.65 078 0.96 090 0.80 091 0.84 100 1.84 114 1.50 119 0.54
+  companion's whole state: 0.913 | 061 0.89 078 1.09 090 0.79 091 0.72 100 1.06 114 1.44 119 0.40
+  the opening alone: 0.620 | 061 0.50 078 0.32 090 0.48 091 0.63 100 1.89 114 0.26 119 0.27
+  state and opening: 0.576 | 061 0.60 078 0.48 090 0.41 091 0.18 100 1.74 114 0.53 119 0.09
+  state and the answer itself: 0.080 | 061 0.08 078 0.11 090 0.07 091 0.06 100 0.09 114 0.11 119 0.04
+  the caller sinking or not (no listener has it): 0.143 | 061 0.45 078 0.09 090 0.11 091 0.11 100 0.11 114 0.08 119 0.06
+  the same and the opening: 0.142 | 061 0.34 078 0.05 090 0.08 091 0.08 100 0.36 114 0.04 119 0.04
+9. Dives of the caller behind the cases in which it was gone after a fast opening and the companion was not sinking
+  061b, dive from 11081 s: 1 codas, 1 cases, companion (tag, depth m, sinking m/s): [('061c', 30, 0.4)]
+  078a, dive from 9411 s: 4 codas, 8 cases, companion (tag, depth m, sinking m/s): [('078b', 13, 0.1), ('078b', 14, 0.1), ('078c', 0, 0.0)]
+  078b, dive from 13101 s: 2 codas, 4 cases, companion (tag, depth m, sinking m/s): [('078a', 829, -0.5), ('078a', 832, -0.4), ('078c', 903, -0.5), ('078c', 906, -0.6)]
+  090a, dive from 2052 s: 1 codas, 1 cases, companion (tag, depth m, sinking m/s): [('090b', 890, -1.0)]
+  100b, dive from 71 s: 7 codas, 7 cases, companion (tag, depth m, sinking m/s): [('100a', 534, -0.7), ('100a', 537, -0.7), ('100a', 555, -0.7), ('100a', 559, -0.7)]
+  114b, dive from 4309 s: 7 codas, 7 cases, companion (tag, depth m, sinking m/s): [('114a', 606, -0.6), ('114a', 609, -0.6), ('114a', 611, -0.4), ('114a', 613, -0.6)]
+10. Found in review. 078c to the end of its wear, 36,143 s, with the seconds it skips at 16,346 s set to 0, 9, 13 or 17
+  skip 0 s: 832 cases, mean gain +0.339, dates above zero 6 of 7, p 0.0547, without the best date +0.243
+  skip 0 s, companion not sinking, fast gone 31/73, slower 25/512: 585 cases, mean gain +0.064, dates above zero 5 of 7, p 0.4141, without the best date -0.023
+  skip 9 s: 832 cases, mean gain +0.339, dates above zero 6 of 7, p 0.0547, without the best date +0.244
+  skip 9 s, companion not sinking, fast gone 31/73, slower 27/514: 587 cases, mean gain +0.083, dates above zero 5 of 7, p 0.3672, without the best date +0.003
+  skip 13 s: 832 cases, mean gain +0.339, dates above zero 6 of 7, p 0.0547, without the best date +0.243
+  skip 13 s, companion not sinking, fast gone 34/76, slower 26/513: 589 cases, mean gain +0.060, dates above zero 5 of 7, p 0.4375, without the best date -0.028
+  skip 17 s: 832 cases, mean gain +0.338, dates above zero 6 of 7, p 0.0547, without the best date +0.243
+  skip 17 s, companion not sinking, fast gone 35/77, slower 26/513: 590 cases, mean gain +0.059, dates above zero 5 of 7, p 0.4453, without the best date -0.030
+11. Found in review. Other parts that weigh on the verdict
+  without the calls of 100b in the first ten minutes of its record: 800 cases, mean gain +0.353, dates above zero 6 of 7, p 0.0469, without the best date +0.265
+  without six rows that hold two or three codas: 811 cases, mean gain +0.338, dates above zero 6 of 7, p 0.0703, without the best date +0.241
+  caller's coda before known: 061 +0.038 078 +0.208 090 +0.114 091 +0.037 100 -0.404 114 +0.172 119 +0.061
+  caller's depth and speed known: 061 +0.080 078 +0.089 090 +0.026 091 +0.069 100 -0.440 114 +0.014 119 +0.047
+12. Could the outcome have seen an early warning? A caller at 10 m or less counts as gone only if it leaves within 60 s
+  fast, 37 calls: the next dive of 20 min or more began within 60 s 0 in 0 blocks on 0 dates, within 300 s 1 in 1 blocks on 1 dates, within 600 s 10 in 3 blocks on 2 dates, within 1200 s 10 in 3 blocks on 2 dates
+  slower, 210 calls: the next dive of 20 min or more began within 60 s 0 in 0 blocks on 0 dates, within 300 s 6 in 1 blocks on 1 dates, within 600 s 36 in 6 blocks on 6 dates, within 1200 s 75 in 12 blocks on 7 dates
+  gone from 300 s for 20 min: 806 cases, mean gain +0.332, dates above zero 6 of 7, p 0.0625, without the best date +0.234
+  gone from 600 s for 20 min: 792 cases, mean gain +0.207, dates above zero 6 of 7, p 0.0234, without the best date +0.147
+13. Codas that the companion's tag lists too, by date, and the companion not sinking
+  061: 0 of 349 cases
+  078: 10 of 126 cases
+  090: 100 of 114 cases
+  091: 61 of 96 cases
+  100: 0 of 69 cases
+  114: 0 of 27 cases
+  119: 36 of 37 cases
+  not sinking: 102 listed, 1 of them fast, 0 gone
+14. A plainer state of the companion: at 10 m or less, and its speed over 60 s from 0.9 m/s down or up
+  state 0.826 bits, saved by the opening +0.281, dates above zero 6 of 7, p 0.0703
+15. Ten slower calls of 100a, 10 April 2015, all followed by an absence
+  state: mean forecast that the caller is gone 0.484 over 10 calls
+  state and opening: mean forecast that the caller is gone 0.086 over 10 calls

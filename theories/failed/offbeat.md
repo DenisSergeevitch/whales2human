@@ -6,6 +6,14 @@ each sample. In both cases with the biggest gains on the separate date,
 the wearer's pitch showed a net decrease over the half-second before
 the first click.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the order of the gaps saves 0.61 ms on the seven dates and 10.29 ms on the
+separate one. So the separate date now reaches 10 ms. The plan asks for
+that on each sample, so the rule stays retired.
+
 @Waland2 with OpenAI Codex · [PR #186](https://github.com/DenisSergeevitch/whales2human/pull/186)
 · [Initial plan](https://github.com/Waland2/whales2human/blob/c666f1f99a526ac2d6f826833ff8624f73d96dfe/experiments/offbeat-plan.md)
 · [Challenges and decisions](../../experiments/offbeat-plan.md)
@@ -100,6 +108,15 @@ odd rotation gives 1/5. The presumed source tag actually marks the starts
 146.9–159.7 ms later by nominal clocks. Whole-second attachment times
 cannot establish arrival order. The primary calculation uses one tag's
 clock throughout.
+
+*Added 28 December 2026 by @sergey-nechaev
+([#4543](https://github.com/DenisSergeevitch/whales2human/pull/4543)):*
+the clock of this search is `TagOnTime`, which is [an hour early for
+seven tags](../../experiments/hour-early/README.md). With the hour added
+349 of the 433 have no match, 35 match another non-wearer label and 32
+match a wearer: 25 on 31 March 2015, five on 29 April 2014 and two on 19
+March 2015. All 32 agree in sign, and 17 of them improved the forecast.
+The mean saving is 2.49 ms. The rule stays retired.
 
 ## What else could explain the failure?
 

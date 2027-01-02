@@ -1,0 +1,31 @@
+All sequence matches from independent duration bins
+078a 078b no masked line
+078a 078c no masked line
+078b 078c no masked line
+090a 090b agreements/predicted/reference 248 249 256 extra [(2188, 2475)]
+090a 090b masked slope_ppm=-5.789 n=153 abs_s=0.001884 max=0.006676 inside 56
+  earlier wins 26/68 10/30 0/0 0/0 0/0 0/0
+phases 38 38 153 153 max_ms=6.688
+deletions 1 2 6 28 max_ms=1015.457
+equivalent_ms -3.3241 +7.2596 forced 0
+091a 091b agreements/predicted/reference 69 69 70 extra []
+091a 091b masked slope_ppm=-6.208 n=56 abs_s=0.001543 max=0.004158 inside 33
+  earlier wins 37/48 15/15 0/0 0/0 0/0 0/0
+phases 54 54 56 56 max_ms=8.328
+deletions 3 3 33 33 max_ms=108.364
+equivalent_ms -8.1456 +5.8422 forced 0
+119a 119b agreements/predicted/reference 17 17 94 extra []
+119a 119b masked slope_ppm=-1.181 n=74 abs_s=0.014342 max=0.027184 inside 0
+  earlier wins 7/22 7/22 7/22 7/22 4/4 0/0
+phases 52 53 17 74 max_ms=32.884
+deletions 0 1
+A wins actual -17 +17 -.25 +.25 reverse a-.1 a+.1 b-.1 b+.1
+078a 078c [0, 3] 2 2 3 3 1 2 1 2 2 1 stable 1/2
+090a 090b [55, 13] 32 29 29 31 35 39 29 36 37 34 stable 11/24
+091a 091b [24, 24] 30 23 19 24 28 25 26 30 30 31 stable 12/15
+119a 119b [7, 15] 8 11 9 8 9 13 10 12 9 10 stable 1/3
+pooled 72 65 60 66 73 79 66 80 78 76
+balanced 0.4519 0.4471 0.4167 0.4463 0.5002 0.5066 0.4666 0.5378 0.4908 0.5125
+earlier examples 28 8 13 9 15 11 15 12 16 9 10
+remaining 113 64 52 51 51 62 64 54 64 69 66
+remaining dates 2 0.5181 0.4118 0.4313 0.4333 0.4972 0.4826 0.4931 0.5847 0.5347 0.5229

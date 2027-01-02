@@ -1,0 +1,7 @@
+# Can nearby clock differences veto a forced substitute?
+
+2026-12-27 · @alitsvin with Codex · exploratory extension of #3651. Four forced substitutes per direction under two losses already known. Freeze before testing lag residuals.
+
+Reuse the 366 S01 ledger links and four of five marks within 1 ms, mandatory in every longest chain under first-click order, as in #3651. On each date, for each mandatory edge take the three OTHER mandatory edges nearest in absolute A start time, breaking ties by earlier A. Estimate B minus A start difference by their median. Accept only if the held edge is within 100 ms inclusive, abstain without three neighbours. Veto only, no replacement. Recompute the entire chain and anchors after deletions. No ledger information in the veto. This retrospective rule may use later calls.
+
+Require >=95% retention of the parent's compulsory reference links on every date, no new intact unlisted assignment, and zero compulsory substitutes passing the veto in either direction after deleting the partner and any one other row except the query. Report vulnerable queries by date, not just one witness. Also score the targeted second loss of a rival's own partner and report single-loss inheritance. Independent recount, exhaustive second deletions, preceding-only anchors and threshold sensitivity are diagnostics. No tuning. A pass would be conditional on these two encounters. The reference itself uses clocks, deleted matches are artificial, and a shared recording does not identify an emitter.

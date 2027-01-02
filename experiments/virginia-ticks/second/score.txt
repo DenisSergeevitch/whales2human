@@ -1,0 +1,53 @@
+== clear pulses
+slow 1.5-2.0, vote     clear 76 of 80 (95%), 80 days; band 1.8 71, 0.6 76; both halves in time agree 74; spacing under 2.2 ms 0; double 71 of 80 (89%), 80 days; machine 0; halfway >2 dB 5
+                       spacing of clear ones 10/50/90%: [4.01 4.29 4.61]; delay of double ones [3.72 4.03 4.3  4.58 4.88]; not double 9, of them clear 6
+slow 2-3               clear 36 of 40 (90%), 40 days; band 1.8 34, 0.6 36; both halves in time agree 36; spacing under 2.2 ms 0; double 32 of 40 (80%), 40 days; machine 1; halfway >2 dB 2
+                       spacing of clear ones 10/50/90%: [4.25 4.68 5.02]; delay of double ones [3.95 4.34 4.7  5.01 5.27]; not double 8, of them clear 4
+usual of the vote      clear 107 of 149 (72%), 65 days; band 1.8 98, 0.6 91; both halves in time agree 74; spacing under 2.2 ms 1; double 1 of 149 (1%), 65 days; machine 0; halfway >2 dB 5
+                       spacing of clear ones 10/50/90%: [3.36 4.48 5.4 ]; delay of double ones [3.91 3.91 3.91 3.91 3.91]; not double 148, of them clear 106
+usual of 2-3           clear 57 of 72 (79%), 34 days; band 1.8 53, 0.6 50; both halves in time agree 44; spacing under 2.2 ms 0; double 0 of 72 (0%), 34 days; machine 0; halfway >2 dB 7
+                       spacing of clear ones 10/50/90%: [3.56 4.37 5.13]; not double 72, of them clear 57
+usual, all             clear 164 of 221 (74%), 79 days; band 1.8 151, 0.6 141; both halves in time agree 118; spacing under 2.2 ms 1; double 1 of 221 (0%), 79 days; machine 0; halfway >2 dB 12
+                       spacing of clear ones 10/50/90%: [3.44 4.47 5.37]; delay of double ones [3.91 3.91 3.91 3.91 3.91]; not double 220, of them clear 163
+listed                 clear 63 of 70 (90%), 27 days; band 1.8 62, 0.6 62; both halves in time agree 60; spacing under 2.2 ms 0; double 58 of 70 (83%), 27 days; machine 0; halfway >2 dB 4
+                       spacing of clear ones 10/50/90%: [3.98 4.37 4.73]; delay of double ones [3.59 3.98 4.33 4.7  4.93]; not double 12, of them clear 7
+pilot days             clear 13 of 87 (15%), 22 days; band 1.8 10, 0.6 12; both halves in time agree 3; spacing under 2.2 ms 3; double 0 of 87 (0%), 22 days; machine 0; halfway >2 dB 11
+                       spacing of clear ones 10/50/90%: [2.11 4.65 6.29]; not double 87, of them clear 13
+north slow             clear 17 of 25 (68%), 25 days; band 1.8 12, 0.6 13; both halves in time agree 7; spacing under 2.2 ms 0; double 0 of 25 (0%), 25 days; machine 0; halfway >2 dB 1
+                       spacing of clear ones 10/50/90%: [3.03 7.15 7.94]; not double 25, of them clear 17
+north usual            clear 20 of 25 (80%), 24 days; band 1.8 16, 0.6 17; both halves in time agree 10; spacing under 2.2 ms 0; double 0 of 25 (0%), 24 days; machine 0; halfway >2 dB 1
+                       spacing of clear ones 10/50/90%: [2.8  5.88 7.6 ]; not double 25, of them clear 20
+sperm days             clear 19 of 39 (49%), 20 days; band 1.8 19, 0.6 16; both halves in time agree 12; spacing under 2.2 ms 1; double 0 of 39 (0%), 20 days; machine 0; halfway >2 dB 2
+                       spacing of clear ones 10/50/90%: [2.41 2.83 4.75]; not double 39, of them clear 19
+usual measured on the first clicks instead of evenly spread ones: 103 of 149
+== question 1
+planned, Virginia days drawn together 1.41 (1.22 to 1.73), usual not clearer in 0.0%: sperm whales make most
+slow and usual days drawn apart 1.41 (1.20 to 1.73), usual not clearer in 0.0%: sperm whales make most
+all usual trains 1.35 (1.20 to 1.58), usual not clearer in 0.0%: sperm whales make most
+without the day with most trains ('VAC2019-51020200428', 9) 1.45 (1.24 to 1.77), usual not clearer in 0.0%: sperm whales make most
+verdict holds up to a false rate of 0.62
+without double trains, everywhere 0.91 (0.28 to 1.52), usual not clearer in 0.0%: undecided slow left 9
+double counted as not clear -0.13 (-0.43 to 0.07), usual not clearer in 0.0%: somebody else
+== question 2
+ratio of middle spacings slow/usual 0.96 (0.94 to 0.98)
+== question 3, halfway
+vote 5 of 80 median dB -0.34 if every second taken out 74
+== question 4
+vote a half minute under 1.4 s: 6 of 80 ; faster at the end than at the start 46 of 80 ; by more than 10% 13 slower by more than 10% 11
+2-3 a half minute under 1.4 s: 2 of 40 ; faster at the end than at the start 17 of 40 ; by more than 10% 4 slower by more than 10% 6
+== machines
+{'role': 'slow', 'recorder': 'VAC2019-510', 'recording': '20200629T130211Z', 'interval': 3.0, 'uneven': 0.01017356094980365, 'run': 40, 'beat': 1.5916901248261355, 'machine': True, 'clear': True, 't_double': False, 'level': -59.0, 'khz': 3.0999999046325684, 'loud': 44.79999923706055}
+{'role': 'usual', 'recorder': 'VAC2018-510', 'recording': '20190428T144139Z', 'interval': 0.441, 'uneven': 0.937813613869952, 'run': 24, 'beat': 66.96514562364868, 'machine': False, 'clear': True, 't_double': False, 'level': -2.299999952316284, 'khz': 3.524999976158142, 'loud': 22.799999237060547}
+{'role': 'usual', 'recorder': 'VAC2019-510', 'recording': '20200421T004211Z', 'interval': 0.376, 'uneven': 0.7820391133760031, 'run': 85, 'beat': 244.81964649553174, 'machine': False, 'clear': True, 't_double': False, 'level': 0.800000011920929, 'khz': 4.229999780654907, 'loud': 25.5}
+== test C
+vote 71 of 80, 0.89 (0.81 to 0.95); middle 80% of delays 4.03 to 4.58 = 0.55 ms; {'VAC2018-510': 45, 'VAC2019-510': 26} {'2019': 46, '2020': 25}: one kind of double click makes most
+vote, energy pooled over clicks 71 of 80, 0.89 (0.81 to 0.95); middle 80% of delays 4.02 to 4.68 = 0.66 ms; {'VAC2018-510': 44, 'VAC2019-510': 27} {'2019': 45, '2020': 26}: one kind of double click makes most
+2-3 32 of 40, 0.80 (0.68 to 0.90); middle 80% of delays 4.34 to 5.01 = 0.66 ms; {'VAC2018-510': 8, 'VAC2019-510': 24} {'2019': 9, '2020': 23}: one kind of double click makes most
+listed 58 of 70, 0.83 (0.72 to 0.92); middle 80% of delays 3.98 to 4.70 = 0.71 ms; {'VAC2018-510': 27, 'VAC2019-510': 31} {'2019': 29, '2020': 29}: one kind of double click makes most
+usual 1 of 221, 0.00 (0.00 to 0.02); middle 80% of delays 3.91 to 3.91 = 0.00 ms; {'VAC2018-510': 1} {'2019': 1}: most are no double clicks
+without days before 2020 25 of 30, 0.83 (0.70 to 0.97); middle 80% of delays 3.97 to 4.73 = 0.76 ms; {'VAC2019-510': 25} {'2020': 25}: open
+2018-510 45 of 49 delays [4.04 4.26 4.39]
+2019-510 26 of 31 delays [3.98 4.41 4.72]
+second beat, highest: vote [0.1  0.2  0.36 0.41 0.47] usual [0.06 0.09 0.14 0.33] controls 0.164
+vote not double: [('20190409', 0.12, 0.0, 3.91, True, 16.6, 2.5199999809265137), ('20190425', 0.2, 0.0, 3.82, False, 17.3, 2.490000009536743), ('20190525', 0.19, -0.0, 4.15, True, 13.9, 2.7200000286102295), ('20190624', 0.18, 0.01, 4.78, True, 18.6, 2.5), ('20200308', 0.17, 0.02, 3.49, True, 24.8, 2.3399999141693115), ('20200330', 0.19, 0.0, 3.59, True, 23.2, 2.490000009536743), ('20200424', 0.14, 0.02, 2.26, False, 19.4, 2.75), ('20200508', 0.19, 0.01, 5.05, True, 16.2, 4.349999904632568), ('20200510', 0.1, 0.0, 3.6, False, 22.1, 2.4950000047683716)]
+usual double: [('VAC2018-510', '20190614T080139Z', 1.377, 0.33, 3.91)]

@@ -1,0 +1,4 @@
+codas: S02 23429, S28V 2019-20 6086, S782M 4878
+S28V 2019-20: codas 6086, opportunities 21347, groups 55, R2 2.47332, W 2.43459, gain +0.03873 (+1.57%), 95% CI +0.01700 to +0.06191
+S782M: codas 4878, opportunities 11713, groups 114, R2 2.34206, W 2.46594, gain -0.12389 (-5.29%), 95% CI -0.17745 to -0.06867
+recount verdict: INCONCLUSIVE

@@ -1,0 +1,12 @@
+VAC2018-510 40 trains. Direct click in a beam / plain: up, down, toward the caller, best at the horizon [0.22 0.18 0.94 0.78] | background in the same beams [0.2  0.2  0.26 0.31] | x 1e-5 below
+   none O +3.82 (+0.19 to +7.84) U +1.19 (-0.06 to +2.43) H +1.38 (+0.04 to +2.79) UH -0.19 (-1.71 to +1.31) down +0.53 (-0.55 to +1.56) caller +0.78 (-1.06 to +2.72) does not pass
+   up O +6.60 (+2.87 to +10.82) U +3.78 (+2.44 to +5.18) H +1.88 (+0.52 to +3.31) UH +1.90 (+0.41 to +3.40) down +2.06 (+0.98 to +3.12) caller +1.44 (-0.53 to +3.48) PASSES
+   up80 O +6.70 (+3.00 to +10.87) U +3.53 (+2.20 to +4.90) H +1.87 (+0.50 to +3.32) UH +1.66 (+0.12 to +3.18) down +1.89 (+0.82 to +2.93) caller +1.52 (-0.40 to +3.54) PASSES
+   caller O +6.57 (+2.91 to +10.77) U +1.66 (+0.40 to +2.94) H +2.18 (+0.83 to +3.61) UH -0.52 (-2.04 to +0.95) down +0.88 (-0.20 to +1.94) caller +3.44 (+1.64 to +5.28) does not pass
+   below O +6.41 (+2.61 to +10.56) U +2.81 (+1.52 to +4.14) H +1.89 (+0.53 to +3.31) UH +0.92 (-0.56 to +2.38) down +3.07 (+1.97 to +4.20) caller +1.20 (-0.72 to +3.20) does not pass
+VAC2019-510 48 trains. Direct click in a beam / plain: up, down, toward the caller, best at the horizon [0.17 0.1  0.91 0.78] | background in the same beams [0.21 0.22 0.26 0.29] | x 1e-5 below
+   none O -1.53 (-4.44 to +1.28) U -0.18 (-0.88 to +0.47) H -0.65 (-1.69 to +0.38) UH +0.47 (-0.40 to +1.27) down -0.32 (-1.18 to +0.49) caller -0.86 (-2.23 to +0.45) does not pass
+   up O +5.81 (+2.82 to +8.68) U +6.57 (+5.56 to +7.56) H +0.62 (-0.43 to +1.67) UH +5.95 (+5.00 to +6.88) down +3.70 (+2.75 to +4.62) caller +0.14 (-1.34 to +1.52) PASSES
+   up80 O +5.68 (+2.73 to +8.55) U +5.88 (+4.90 to +6.82) H +0.58 (-0.47 to +1.62) UH +5.30 (+4.37 to +6.23) down +3.31 (+2.42 to +4.15) caller +0.13 (-1.32 to +1.48) PASSES
+   caller O +5.22 (+2.10 to +8.30) U +0.75 (-0.05 to +1.57) H +1.69 (+0.62 to +2.82) UH -0.94 (-2.04 to +0.07) down +0.43 (-0.44 to +1.27) caller +5.68 (+4.04 to +7.23) does not pass
+   below O +5.87 (+2.88 to +8.84) U +3.81 (+2.93 to +4.65) H +0.63 (-0.47 to +1.72) UH +3.18 (+2.26 to +4.06) down +6.45 (+5.38 to +7.50) caller +0.02 (-1.36 to +1.33) PASSES

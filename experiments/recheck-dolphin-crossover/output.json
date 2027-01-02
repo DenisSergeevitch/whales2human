@@ -1,0 +1,83 @@
+{
+  "audit": {
+    "reference": {
+      "trials": 40,
+      "teammates": 20,
+      "cross_status_pairs": 400,
+      "reversals_or_equal": 4,
+      "strict_reversals": 3,
+      "distinct_other_reversal_trials": 2,
+      "female_listed_other_reversal_trials": 2,
+      "dates_available": false
+    },
+    "tiers": {
+      "complete": {
+        "rectangles": 8,
+        "caller_receiver_quartets": 8,
+        "trial_ids": 22,
+        "receiver_sets": 8,
+        "callers": 8,
+        "alliance_pairs": 4
+      },
+      "reciprocal": {
+        "rectangles": 3,
+        "caller_receiver_quartets": 3,
+        "trial_ids": 12,
+        "receiver_sets": 6,
+        "callers": 6,
+        "alliance_pairs": 2
+      },
+      "order": {
+        "rectangles": 0,
+        "caller_receiver_quartets": 0,
+        "trial_ids": 0,
+        "receiver_sets": 0,
+        "callers": 0,
+        "alliance_pairs": 0
+      },
+      "order_and_no_pre_cue_female_annotation": {
+        "rectangles": 0,
+        "caller_receiver_quartets": 0,
+        "trial_ids": 0,
+        "receiver_sets": 0,
+        "callers": 0,
+        "alliance_pairs": 0
+      },
+      "all_main_gates": {
+        "rectangles": 0,
+        "caller_receiver_quartets": 0,
+        "trial_ids": 0,
+        "receiver_sets": 0,
+        "callers": 0,
+        "alliance_pairs": 0
+      }
+    },
+    "mask_pass_order_female_sri": {
+      "000": 1,
+      "001": 0,
+      "010": 2,
+      "011": 0,
+      "100": 0,
+      "101": 0,
+      "110": 0,
+      "111": 0
+    },
+    "passes_pairs": {
+      "order_female": 0,
+      "order_sri": 0,
+      "female_sri": 0
+    },
+    "either_sri_tied": 0,
+    "both_sri_strict": 0,
+    "sri_pass_any_context": 0,
+    "sri_strict_any_context": 0,
+    "all_gates_no_female_note": 0,
+    "order_sri_all_female_listed": 0,
+    "all_gates_video_only": 0,
+    "max_trial_disjoint_main": 0
+  },
+  "durations": {
+    "scored": 0,
+    "missing_duration": 0
+  }
+}

@@ -1,0 +1,5 @@
+left out none gate 2 +0.172 p 0.017 whales 12
+left out 0401 gate 2 +0.118 p 0.082 whales 11
+left out 0331 gate 2 +0.167 p 0.032 whales 11
+left out 0302 gate 2 +0.231 p 0.006 whales 11
+Three lines with start times of single calls stood here until 28 December 2026. They are taken out: the terms of S19A are unclear, so only counts are shown.

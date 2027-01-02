@@ -21,6 +21,7 @@ PER_DATE = (17, 10, 10, 7, 6, 6, 6, 4, 2, 2, 2, 2, 1)   # exchanges, S01
 # dates per encounter, S02
 GROUPS = (1,)*78 + (2,)*25 + (3,)*8 + (4, 5, 5, 7, 7, 7, 8)
 LISTED = (.25, .80)  # chance that a call is listed, before and after leaving
+FEW, SWAPS = 199, 40  # chance sets and tried swaps per file, for coda types
 
 
 # ---------------------------------------------------------------- worlds
@@ -120,6 +121,25 @@ def dated(rng, effect=0., groups=GROUPS):
     value = rng.normal(0, .94, len(groups))[enc] \
         + rng.normal(0, .34, len(enc))
     return enc, label[enc], value + effect * label[enc]
+
+
+def type_files(rng, effect=0., count=60, kinds=8):
+    """Types of successive codas in files, every repeat of a type cut.
+    They come in random order; the k-th most common type has weight 1/k.
+    Lengths and weights imitate the Balearic files of S782M.
+    effect: share of codas that take the type listed after the last one."""
+    weight = 1 / np.arange(1, kinds + 1)
+    out = []
+    while len(out) < count:
+        n = int(np.clip(rng.lognormal(np.log(6.5), 1.1), 2, 110))
+        x = rng.choice(kinds, n, p=weight / weight.sum())
+        for i in np.flatnonzero(rng.random(n) < effect):
+            if i:
+                x[i] = (x[i - 1] + 1) % kinds
+        x = x[np.append(True, x[1:] != x[:-1])]
+        if len(x) > 1:
+            out.append(x)
+    return out
 
 
 # ----------------------------------------------------------------- nulls
@@ -283,6 +303,61 @@ def permute_encounters(study, rng):
     return split(np.bincount(enc, label) / size, mean - mean.mean(), rng)
 
 
+def in_a_row(study):
+    """All files in one row, -1 around each; their first places and sizes."""
+    size = np.array([len(x) for x in study])
+    row = np.concatenate([[-1]] + [np.append(x, -1) for x in study])
+    return row[None], np.cumsum(size + 1) - size, size
+
+
+def told(rows):
+    """Bits a type tells about the next one, for each row. Pairs of equal
+    types and pairs across two files are left out."""
+    a, b, k = rows[:, :-1], rows[:, 1:], rows.max() + 1
+    use = (a != b) & (a >= 0) & (b >= 0)
+    cell = (np.arange(len(rows))[:, None] * k + a) * k + b
+    n = np.bincount(cell[use], minlength=len(rows) * k * k)
+    n = n.reshape(-1, k, k)
+    parts = [(v * np.log2(np.maximum(v, 1))).reshape(len(n), -1).sum(1)
+             for v in (n, n.sum(1), n.sum(2), n.sum((1, 2)))]
+    return (parts[0] - parts[1] - parts[2] + parts[3]) / n.sum((1, 2))
+
+
+def shuffle_types(study, rng):
+    """Shuffle each file. Equal types can meet; told() drops these pairs."""
+    row, first, size = in_a_row(study)
+    null = np.repeat(row, FEW, 0)
+    for a, n in zip(first, size):
+        null[:, a:a + n] = rng.permuted(null[:, a:a + n], axis=1)
+    return above(told(row), told(null))
+
+
+def swap(rows, first, size, rng):
+    """Try to swap two places of every file; undo it where equal types meet."""
+    rows = rows.copy()
+    flat = rows.reshape(-1)
+    first = first + np.arange(len(rows))[:, None] * rows.shape[1]
+    for _ in range(SWAPS):
+        i, j = (first + (rng.random(first.shape) * size).astype(int)
+                for _ in range(2))
+        a, b = flat[i], flat[j]
+        flat[i], flat[j] = b, a
+        bad = (flat[i - 1] == b) | (flat[i + 1] == b) \
+            | (flat[j - 1] == a) | (flat[j + 1] == a)
+        flat[i], flat[j] = np.where(bad, a, b), np.where(bad, b, a)
+    return rows
+
+
+def shuffle_apart(study, rng):
+    """Shuffle each file so that equal types never meet. One walk of swaps
+    leads away from the data and every chance set walks on from there. Then
+    data and sets are exchangeable however few the swaps (Besag and Clifford
+    1989); too few cost only power."""
+    row, first, size = in_a_row(study)
+    start = np.repeat(swap(row, first, size, rng), FEW, 0)
+    return above(told(row), told(swap(start, first, size, rng)))
+
+
 # ----------------------------------------------------------------- bench
 def limits(k, n):
     """Wilson 95% limits of a share."""
@@ -332,6 +407,8 @@ BENCH = (
      turned_files, turned_files_kept, .5),
     ("sign test over dates", dives, sign_dates, flip_dates_even, .3),
     ("shuffling dates", dated, permute_dates, permute_encounters, .5),
+    ("shuffling coda types, repeats cut", type_files,
+     shuffle_types, shuffle_apart, .1),
 )
 
 

@@ -1,0 +1,8 @@
+new ships alone
+83 new whales, likeness +0.411
+180 s: 79 pairs in 47 passages, as high as the whales in 0.3%, passages drawn again 95% below 1.3%
+360 s: 33 pairs in 33 passages, as high as the whales in 0.9%, passages drawn again 95% below 4.0%
+new and old together
+83 new whales, likeness +0.411
+180 s: 126 pairs in 76 passages, as high as the whales in 0.4%, passages drawn again 95% below 1.2%
+360 s: 53 pairs in 53 passages, as high as the whales in 2.1%, passages drawn again 95% below 6.0%

@@ -1,0 +1,65 @@
+ONE PLACE LEFT OUT (true lines and distance: Blake, Savannah, Wilmington only)
+without BLE: false 4.8 (to 8.6); true 71.5 (from 58.8); lines gone 97.0 (from 95.3); straight lost 0.33 (to 0.78); faint strangers 94.3; distance +0.79 (from +0.41), 1.17
+without SAV: false 3.9 (to 6.1); true 68.8 (from 61.7); lines gone 97.5 (from 96.4); straight lost 0.58 (to 0.92); faint strangers 94.2; distance +0.67 (from +0.47), 1.02
+without WIL: false 4.4 (to 6.9); true 69.9 (from 63.6); lines gone 97.8 (from 96.7); straight lost 0.72 (to 1.11); faint strangers 93.8; distance +0.64 (from +0.45), 0.95
+without VAC: false 3.5 (to 6.1); true 69.6 (from 63.6); lines gone 98.4 (from 97.5); straight lost 0.64 (to 0.99); faint strangers 94.3; distance +0.67 (from +0.50), 1.00
+without HAT: false 3.8 (to 6.0); true 69.6 (from 63.6); lines gone 97.7 (from 96.7); straight lost 0.63 (to 0.96); faint strangers 94.2; distance +0.67 (from +0.50), 1.00
+without JAX: false 4.3 (to 6.7); true 69.6 (from 63.6); lines gone 97.7 (from 96.7); straight lost 0.62 (to 0.96); faint strangers 94.4; distance +0.67 (from +0.50), 1.00
+without CHB: false 4.2 (to 6.6); true 69.6 (from 63.6); lines gone 97.7 (from 96.6); straight lost 0.65 (to 0.99); faint strangers 94.2; distance +0.67 (from +0.50), 1.00
+
+ECHOES OFF THE LIST, version 3, by how many whales the four microphones know at once (most of the recording's minutes)
+1 to 1 whales: 1234 of 2932 = 42.1 of 100 (28.6 to 53.3), 44 recordings, 41 days | on a line that was found: 1176 of 1900 = 61.9 of 100 (50.8 to 69.6), 44 recordings, 41 days
+2 to 3 whales: 2216 of 7179 = 30.9 of 100 (23.6 to 38.3), 28 recordings, 25 days | on a line that was found: 2059 of 4052 = 50.8 of 100 (42.1 to 58.7), 28 recordings, 25 days
+4 to 99 whales: 1170 of 6093 = 19.2 of 100 (13.3 to 23.2), 11 recordings, 9 days | on a line that was found: 1145 of 3508 = 32.6 of 100 (24.8 to 41.9), 11 recordings, 9 days
+
+WHALE-MINUTES FOUND, by the delay of the echo and by how many clicks of the whale had an echo within 30 s on each side
+26 to 50 ms: 72 of 310 = 23.2 of 100 (12.1 to 34.3), 55 recordings, 43 days
+50 to 100 ms: 209 of 619 = 33.8 of 100 (26.9 to 41.0), 80 recordings, 66 days
+100 to 200 ms: 257 of 696 = 36.9 of 100 (30.1 to 43.7), 70 recordings, 54 days
+200 to 900 ms: 251 of 560 = 44.8 of 100 (40.0 to 51.1), 37 recordings, 33 days
+8 to 14 clicks: 63 of 309 = 20.4 of 100 (14.5 to 26.9), 98 recordings, 77 days
+15 to 29 clicks: 168 of 637 = 26.4 of 100 (21.5 to 31.7), 112 recordings, 87 days
+30 to 59 clicks: 321 of 746 = 43.0 of 100 (38.3 to 47.9), 97 recordings, 75 days
+60 to 998 clicks: 237 of 495 = 47.9 of 100 (41.6 to 53.6), 62 recordings, 48 days
+less than 26 ms, not counted: 197 minutes
+
+WAVES
+new, 57 days:
+  height: +0.24, chance 0.0403
+  wind: +0.51, chance 0.0002
+  period of the waves: -0.02, chance 0.5467
+  noise: +0.48, chance 0.0002
+  height, wind taken out: +0.02, chance 0.4350
+  wind, height taken out: +0.46, chance 0.0006
+  wind, noise taken out: +0.23, chance 0.0639
+  height, noise taken out: +0.02, chance 0.4623
+  wind and height with each other: +0.44, chance 0.0007
+  height in the middle 1.3 m, a tenth of the days under 0.8, over 2.1
+  BLE: 26 days, height +0.12, wind +0.50
+  SAV: 12 days, height +0.65, wind +0.71
+known, 35 days:
+  height: +0.68, chance 0.0000
+  wind: +0.56, chance 0.0008
+  period of the waves: -0.06, chance 0.6297
+  noise: +0.57, chance 0.0008
+  height, wind taken out: +0.56, chance 0.0013
+  wind, height taken out: +0.37, chance 0.0321
+  wind, noise taken out: +0.22, chance 0.1167
+  height, noise taken out: +0.54, chance 0.0011
+  wind and height with each other: +0.49, chance 0.0031
+  height in the middle 1.1 m, a tenth of the days under 0.8, over 1.9
+  BLE: 12 days, height +0.63, wind +0.62
+  SAV: 12 days, height +0.75, wind +0.64
+both seasons, 92 days:
+  height: +0.40, chance 0.0001
+  wind: +0.53, chance 0.0000
+  period of the waves: -0.03, chance 0.6140
+  noise: +0.51, chance 0.0000
+  height, wind taken out: +0.21, chance 0.0351
+  wind, height taken out: +0.42, chance 0.0001
+  wind, noise taken out: +0.23, chance 0.0257
+  height, noise taken out: +0.19, chance 0.0473
+  wind and height with each other: +0.46, chance 0.0000
+  height in the middle 1.1 m, a tenth of the days under 0.8, over 2.1
+  BLE: 38 days, height +0.27, wind +0.53
+  SAV: 24 days, height +0.70, wind +0.68

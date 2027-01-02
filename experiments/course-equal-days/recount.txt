@@ -1,0 +1,21 @@
+Second count, range repaired, pooled and with every day alike
+  common    1761 rows  26 days  pooled +0.434  alike +0.466
+  same      1080 rows  24 days  pooled +0.318  alike +0.443
+  opposite   231 rows   6 days  pooled -0.613  alike -0.781
+Second count, as published: {'common': 0.42, 'same': 0.401, 'opposite': -0.761}
+Chosen after the score. Common velocity, range repaired, every day alike
+  site ble                               23 days  +0.286 (+0.054 to +0.496)
+  site wil                                3 days  +1.850 (+0.157 to +3.000)
+  days with 5 rows or more               16 days  +0.427 (+0.128 to +0.779)
+  days with 10 rows or more              11 days  +0.411 (+0.165 to +0.642)
+  days with 20 rows or more               6 days  +0.398 (+0.294 to +0.506)
+  days with 50 rows or more               5 days  +0.431 (+0.325 to +0.529)
+  without the 1 highest day              25 days  +0.365 (+0.113 to +0.634)
+  without the 2 highest days             24 days  +0.280 (+0.060 to +0.480)
+  without the 3 highest days             23 days  +0.241 (+0.021 to +0.436)
+  each day cut off at 1 either way       26 days  +0.340 (+0.148 to +0.522)
+  middle day +0.356  five highest: wil20181014 +3.00 (1), wil20180502 +2.39 (8), ble20171225 +1.18 (3), ble20180428 +1.08 (12), ble20180710 +0.96 (14)
+  2019-2020: 31 days, 19 above 0, middle day +0.068
+  2017-2018 less 2019-2020: +0.407 (+0.046 to +0.804)
+  asked for in review, days of ble alone, 23 and 24: +0.278 (-0.037 to +0.609)
+  each track's direction flipped at random, 2,000 times: 95% within -0.292 to +0.313, 0 reach +0.466

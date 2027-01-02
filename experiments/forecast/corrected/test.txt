@@ -1,0 +1,75 @@
+SIDEWAYS SPEED coefficients {'another whale': [0.317], 'all the others': [0.367], 'its own': [0.452], "its own and another's": [0.421, 0.195], 'a whale of the hour': [0.32], 'a whale of another day': [0.044]}
+  spread of what came: 0.971
+  -- every recording alike
+  another whale                                 +1.8% (-2.2 to +6.4), 3353 forecasts, 36 days
+  all the others                                +2.3% (-2.2 to +7.4), 3353 forecasts, 36 days
+  its own                                      +10.6% (+2.3 to +18.4), 3353 forecasts, 36 days
+  its own and another's                        +12.0% (+4.2 to +19.9), 3353 forecasts, 36 days
+  a whale of the hour                           +2.9% (+0.7 to +5.1), 3284 forecasts, 33 days
+  a whale of another day                        -0.0% (-0.7 to +0.5), 3353 forecasts, 36 days
+  what another whale adds to its own            +1.4% (-0.8 to +3.9), 3353 forecasts, 36 days
+  -- every forecast alike
+  another whale                                 +3.2% (-1.1 to +7.8), 3353 forecasts, 36 days
+  what another whale adds to its own            +1.1% (-0.5 to +3.7), 3353 forecasts, 36 days
+  -- every day alike
+  another whale                                 +7.4% (+0.1 to +13.2), 3353 forecasts, 36 days
+  what another whale adds to its own            +3.3% (-0.0 to +7.2), 3353 forecasts, 36 days
+  another whale, 2017-2018                      +2.4% (-3.7 to +11.0), 1924 forecasts, 16 days
+  another whale, 2019-2020                      +1.1% (-3.0 to +6.3), 1429 forecasts, 20 days
+DEPTH coefficients {'another whale': [0.478], 'all the others': [0.537], 'its own': [0.875], "its own and another's": [0.837, 0.09], 'a whale of the hour': [0.258], 'a whale of another day': [-0.005]}
+  spread of what came: 201.902
+  -- every recording alike
+  another whale                                +21.3% (+7.8 to +35.0), 3439 forecasts, 30 days
+  all the others                               +24.8% (+10.2 to +39.1), 3439 forecasts, 30 days
+  its own                                      +85.1% (+78.5 to +89.1), 3439 forecasts, 30 days
+  its own and another's                        +86.5% (+80.6 to +90.0), 3439 forecasts, 30 days
+  a whale of the hour                           +9.6% (+2.1 to +16.1), 3368 forecasts, 26 days
+  a whale of another day                        +0.0% (-0.1 to +0.1), 3439 forecasts, 30 days
+  what another whale adds to its own            +1.4% (+0.5 to +2.4), 3439 forecasts, 30 days
+  -- every forecast alike
+  another whale                                +21.5% (+7.9 to +34.5), 3439 forecasts, 30 days
+  what another whale adds to its own            +1.6% (+0.7 to +2.1), 3439 forecasts, 30 days
+  -- every day alike
+  another whale                                +34.9% (+14.2 to +49.7), 3439 forecasts, 30 days
+  what another whale adds to its own            +1.9% (+0.8 to +3.3), 3439 forecasts, 30 days
+  another whale, 2017-2018                     +23.1% (+7.0 to +43.8), 1947 forecasts, 13 days
+  another whale, 2019-2020                     +19.2% (-6.1 to +41.6), 1492 forecasts, 17 days
+SPEED UP OR DOWN coefficients {'another whale': [0.143], 'all the others': [0.168], 'its own': [0.479], "its own and another's": [0.476, 0.014], 'a whale of the hour': [0.133], 'a whale of another day': [0.118]}
+  spread of what came: 0.586
+  -- every recording alike
+  another whale                                 -1.6% (-5.7 to +1.6), 3451 forecasts, 32 days
+  all the others                                -1.8% (-6.6 to +2.0), 3451 forecasts, 32 days
+  its own                                      +23.3% (+9.8 to +34.7), 3451 forecasts, 32 days
+  its own and another's                        +23.1% (+9.7 to +34.3), 3451 forecasts, 32 days
+  a whale of the hour                           +2.9% (-0.9 to +6.5), 3387 forecasts, 28 days
+  a whale of another day                        -1.0% (-4.1 to +1.3), 3451 forecasts, 32 days
+  what another whale adds to its own            -0.2% (-0.6 to +0.1), 3451 forecasts, 32 days
+  -- every forecast alike
+  another whale                                 -0.2% (-1.6 to +2.0), 3451 forecasts, 32 days
+  what another whale adds to its own            +0.1% (-0.1 to +0.3), 3451 forecasts, 32 days
+  -- every day alike
+  another whale                                 -4.6% (-13.5 to +2.4), 3451 forecasts, 32 days
+  what another whale adds to its own            -0.6% (-1.4 to +0.0), 3451 forecasts, 32 days
+  another whale, 2017-2018                      -5.0% (-12.5 to -0.5), 1957 forecasts, 14 days
+  another whale, 2019-2020                      +1.7% (-2.4 to +4.7), 1494 forecasts, 18 days
+CLICK PACE coefficients {'another whale': [0.211], 'all the others': [0.243], 'its own': [0.566], "its own and another's": [0.546, 0.104], 'a whale of the hour': [0.28], 'a whale of another day': [-0.011]}
+  spread of what came: 0.233
+  -- every recording alike
+  another whale                                 +0.5% (-3.4 to +4.2), 20739 forecasts, 239 days
+  all the others                                +0.1% (-4.4 to +4.4), 20739 forecasts, 239 days
+  its own                                      +36.8% (+30.0 to +42.7), 20739 forecasts, 239 days
+  its own and another's                        +36.4% (+29.4 to +42.5), 20739 forecasts, 239 days
+  a whale of the hour                           +2.5% (-2.3 to +7.0), 19438 forecasts, 195 days
+  a whale of another day                        +0.0% (-0.1 to +0.1), 20739 forecasts, 239 days
+  what another whale adds to its own            -0.4% (-1.5 to +0.7), 20739 forecasts, 239 days
+  -- every forecast alike
+  another whale                                 +2.2% (-1.5 to +6.1), 20739 forecasts, 239 days
+  what another whale adds to its own            +0.6% (-0.2 to +1.5), 20739 forecasts, 239 days
+  -- every day alike
+  another whale                                 +2.9% (-1.6 to +7.2), 20739 forecasts, 239 days
+  what another whale adds to its own            +0.4% (-1.1 to +1.8), 20739 forecasts, 239 days
+  another whale, adeon-other                    +6.5% (-3.7 to +16.3), 1489 forecasts, 46 days
+  another whale, escarpment-2017                -2.6% (-7.7 to +2.8), 15302 forecasts, 28 days
+  another whale, gulf                           -0.8% (-12.2 to +9.0), 1277 forecasts, 41 days
+  another whale, northeast-2023                 +2.6% (-3.0 to +7.6), 1700 forecasts, 73 days
+  another whale, northeast-2024                 -1.0% (-6.6 to +4.3), 971 forecasts, 51 days

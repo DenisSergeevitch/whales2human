@@ -1,0 +1,31 @@
+python3 -IB paired.py DATA
+original codas tags days 29 16 15
+original observed forecast gap 0.375 0.294 0.081
+original cycle range 12 386
+counts before paired support 29
+row: codas days actual early late early_gap late_gap contrast
+primary 29 15 +0.374537 +0.202688 +0.271247 +0.171849 +0.103290 +0.068560
+previous 29 15 -0.147685 -0.140660 -0.166060 -0.007025 +0.018375 -0.025399
+immediate 29 15 +0.227778 +0.063454 +0.084970 +0.164324 +0.142808 +0.021516
+equal cycles 29 15 +0.374537 +0.221659 +0.293133 +0.152878 +0.081404 +0.071473
+trend 28 14 +0.359623 +0.223907 +0.277115 +0.135716 +0.082508 +0.053208
+near 29 15 +0.374537 +0.247867 +0.269040 +0.126670 +0.105497 +0.021173
+phase changes 14 of 29
+early cycles 13 378 days 10 31
+late cycles 12 460 days 9 31
+fewest reassignments erasing early and late signs 5 3
+whole days removed 33 comparisons possible 33
+ranges of remaining calls, days 25-29 14-15
+omission early +0.120849 +0.213341
+omission late +0.050119 +0.154193
+omission contrast +0.052863 +0.078844
+prediction failed
+
+python3 -IB verify.py DATA
+original codas tags days 29 16 15
+original observed forecast gap 0.375 0.294 0.081
+original cycle range 12 386
+exact target and control recomputations 29 58
+distinct early feature vectors recomputed with prefixes 8552
+early minimum deleted 5 subsets at minimum 5
+late minimum deleted 3 subsets at minimum 20

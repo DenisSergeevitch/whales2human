@@ -1,0 +1,8 @@
+fair infinite strip probability, lower and upper in billionths 7528805 7528806
+bridge fractions at 0,2,...,10 1 1 2/3 2/5 8/35 4/21
+p 1/5 mean with cap 11 569053/48828125
+p 4/5 mean with cap 11 48259072/48828125
+p 1/10 mean with cap 11 1848163/6250000000
+p 9/10 mean with cap 11 6248151837/6250000000
+dependent False unequal rates, true bit 1, full mean 9/10
+dependent True unequal rates, true bit 1, full mean 49/50

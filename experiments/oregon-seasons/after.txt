@@ -1,0 +1,35 @@
+a whale by the rule, autumn: 29 pictures, both say sperm whale in 10
+a whale by the rule, spring: 30 pictures, both say sperm whale in 17
+no train: 20 pictures, both say sperm whale in 0
+rejected, knocking or many clicks: 20 pictures, both say sperm whale in 0
+loudest train, middle: 70.0 dB of a count if both say sperm whale, 63.2 if not
+recordings whose packets all carry one time: 38, from 2023-06-07 to 2023-06-29
+as counted: +24.1, +40.4, +13.3, mean 25.94
+with the ears of autumn: +21.8, +39.1, +10.7, mean 23.87
+after the judges, without the ears: +13.2, +26.9, +9.9, mean 16.69
+after both, the last step of the plan: +12.1, +26.1, +8.3, mean 15.52
+the same, each judged file weighted like its day in the count: +12.8, +24.8, +6.9, mean 14.85
+one picture less confirmed in 2017 spring: mean 14.56
+one picture more confirmed in 2022 autumn: mean 14.87
+one picture less confirmed in 2022 spring: mean 13.99
+one picture less confirmed in 2023 spring: mean 14.52
+without one of the eight trains that were laid in, mean: 15.66, 15.74, 15.15, 15.67, 15.50, 14.60, 15.64, 14.94
+without a whale in the 4 files of 201 with a rhythm like a machine's, as counted: +24.1, +37.0, +13.3, mean 24.83
+the same, after both, the judges' share of each season kept: +12.1, +24.2, +8.3, mean 14.87
+the same, but these files are left out of the judges' share too (1 of their pictures): +12.1, +27.0, +8.3, mean 15.82
+without one pair of seasons, as counted: mean 26.9, 18.7, 32.2
+without one pair of seasons, after both: mean 17.2, 10.2, 19.1
+without May and November, Oregon: +29.3, +45.6, +1.4, mean 25.42
+without May and November, Monterey: -9.0, -20.2, -0.4, mean -9.86
+as counted, the days redrawn: mean 17.1 to 34.9 in 95% of the draws, above 15 in 99%, all three pairs above 0 in 91%, the mean above 0 in 100.00%
+after both, only the days redrawn: mean 11.0 to 20.2 in 95% of the draws, above 15 in 58%, all three pairs above 0 in 94%, the mean above 0 in 100.00%
+after both, only the pictures redrawn: mean 9.0 to 21.2 in 95% of the draws, above 15 in 53%, all three pairs above 0 in 94%, the mean above 0 in 100.00%
+after both, days and pictures redrawn: mean 7.5 to 23.2 in 95% of the draws, above 15 in 51%, all three pairs above 0 in 86%, the mean above 0 in 100.00%
+
+all 201 recordings with a whale looked at. Of 48 others mixed in both call 2 sperm whale
+both call sperm whale: 2016 autumn 3 of 9, 2017 spring 22 of 50, 2021 autumn 2 of 10, 2022 autumn 13 of 32, 2022 spring 28 of 56, 2023 spring 20 of 44
+each season's share times this part of it, as in the plan, with the ears of autumn: +10.4, +21.6, +5.8, mean 12.56
+percent of the recordings that both call sperm whale: 2016 autumn 2.2, 2017 spring 13.7, 2021 autumn 1.4, 2022 autumn 7.8, 2022 spring 23.3, 2023 spring 15.1
+only these, as counted: +11.4, +21.9, +7.3, mean 13.55
+only these, with the ears of autumn: +10.4, +21.3, +6.1, mean 12.60
+the same, the days redrawn: mean 6.9 to 18.2 in 95% of the draws, above 15 in 20%, all three pairs above 0 in 85%, the mean above 0 in 100.00%

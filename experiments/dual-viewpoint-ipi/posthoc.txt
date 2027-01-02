@@ -1,0 +1,193 @@
+POST-HOC STRESS AUDIT ('TRIED TO BREAK IT') — experiments/dual-viewpoint-ipi
+All checks below are explicitly post-hoc on the full 3-wave blind corpus.
+
+=== 1. EXACT WAVE-BY-WAVE ACCOUNTING ===
+  Wave 1 (commit 1728be289)    | Atlantic | sched= 432 passA= 42 procB= 40 (err=0) raw_tr= 43 clear= 14 hits= 11 ( 78.6%) wks= 5 deps= 2 dec=  8.2% p=0.00020 [INCONCLUSIVE (below support)]
+  Wave 1 (commit 1728be289)    | Pacific  | sched=2040 passA= 17 procB= 17 (err=0) raw_tr= 28 clear=  9 hits=  8 ( 88.9%) wks= 2 deps= 2 dec= 31.2% p=0.00020 [INCONCLUSIVE (below support)]
+  Wave 1 (commit 1728be289)    | Combined | sched=2472 passA= 59 procB= 57 raw_tr= 71 clear= 23 hits= 19 ( 82.6%) wks= 7 deps= 4 dec= 10.9% (within-ocean) p=0.00020
+  Wave 2 (commit f098f6032)    | Atlantic | sched=2936 passA=247 procB=146 (err=0) raw_tr=175 clear= 67 hits= 58 ( 86.6%) wks= 9 deps= 2 dec=  9.7% p=0.00020 [INCONCLUSIVE (below support)]
+  Wave 2 (commit f098f6032)    | Pacific  | sched=2564 passA=155 procB=153 (err=0) raw_tr= 97 clear= 27 hits= 22 ( 81.5%) wks=13 deps= 7 dec= 10.8% p=0.00020 [INCONCLUSIVE (below support)]
+  Wave 2 (commit f098f6032)    | Combined | sched=5500 passA=402 procB=299 raw_tr=272 clear= 94 hits= 80 ( 85.1%) wks=22 deps= 9 dec=  9.9% (within-ocean) p=0.00020
+  Wave 3 (commit f0a21c072)    | Atlantic | sched= 101 passA=101 procB=101 (err=0) raw_tr=183 clear= 73 hits= 60 ( 82.2%) wks= 7 deps= 2 dec= 12.6% p=0.00020 [INCONCLUSIVE (below support)]
+  Wave 3 (commit f0a21c072)    | Pacific  | sched=1269 passA= 60 procB= 60 (err=0) raw_tr= 35 clear= 14 hits= 13 ( 92.9%) wks= 8 deps= 7 dec= 34.7% p=0.00020 [INCONCLUSIVE (below support)]
+  Wave 3 (commit f0a21c072)    | Combined | sched=1370 passA=161 procB=161 raw_tr=218 clear= 87 hits= 73 ( 83.9%) wks=15 deps= 9 dec= 13.4% (within-ocean) p=0.00020
+  Unique screened gcs_objects across Waves 1-3: 9241
+  Unique Stage-B processed gcs_objects across Waves 1-3: 517 (0 duplicates, 0 errors)
+  Atlantic Stage-A coverage: 287/289 (99.3%); 2 Wave 1 cap-dropped 2011-W37 files not carried to Wave 3: ['USWTR06E_DL08_110915_065345.x.flac', 'USWTR06E_DL08_110916_041115.x.flac']
+
+=== 2. VERIFIED MATCHED IPI RANGE, <3.74 ms UNTESTED RANGE & DIRECT-ONLY SHORT-LAG LEAD (@crimeacs) ===
+  All clear halves range (incl. misses):   [2.20, 9.82] ms
+  Verified matched pairs range (n=172):   [3.74, 9.16] ms
+  Clear tracks with BOTH chosen halves < 3.74 ms (max < 3.74): 0/0 (untested below 3.74 ms)
+  Clear tracks with ONE chosen half < 3.74 ms (min < 3.74):    0/16 matched (13/16 have >=2 of 4 halves at any q [7/16 at q>=1.5] within 0.15 ms of higher chosen half; 7/16 have >=2 of 4 halves < 3.74 ms)
+  3.74–4.3 ms sorted by min(a,b): 68/70 vs sorted by max(a,b): 58/69
+  Direct-only short-lag lead (q >= 1.5, @crimeacs): D1-D2 has 12/275 pairs both < 3.74 ms (11/12 agree <= 0.15 ms; 11/12 from Onslow Bay across 8 dates; 0/8 tracks with an echo half at q >= 1.5 match direct), vs E1-E2 0/236 both < 3.74 ms
+
+=== 3. DISCLOSED EDGE CASES (dt_med < 35.0 ms & UTC-MIDNIGHT DEV BOUNDARY) ===
+  [dt < 35ms] row=539 Pacific mbarc_lmr_ps08-ps1 2009-W48 PS08_____DL20_091129_213000.x.flac blk=1 n_pairs=40 dt_med=34.87ms E1-D2 a=8.46 b=8.42 q=5.48
+  Atlantic strict dt_med >= 35.0 ms             : 129/154 ( 83.8% [73.3-89.6%]) wks=14 deps= 2 eq-wk=86.6% dec=15.3% exc=+68.5pp p=0.00020 lowo=81.2% lodo=81.9% -> PASS (GO)
+  Pacific strict dt_med >= 35.0 ms              :  42/ 49 ( 85.7% [73.8-100.0%]) wks=19 deps=10 eq-wk=94.5% dec=18.1% exc=+67.6pp p=0.00020 lowo=84.1% lodo=84.1% -> PASS (GO)
+  Combined strict dt_med >= 35.0 ms             : 171/203 ( 84.2% [76.9-89.9%]) wks=33 deps=12 eq-wk=91.1% dec=15.6% exc=+68.7pp p=0.00020 lowo=82.5% lodo=83.5%
+  [UTC-midnight DEV crossing] row=326 PS11_111127_234345.x.flac file_wk=2011-W47 block_utc=2011-11-28T00:00:00Z (2011-W48) clear=False
+  [UTC-midnight DEV crossing] row=327 PS11_111127_234345.x.flac file_wk=2011-W47 block_utc=2011-11-28T00:20:00Z (2011-W48) clear=False
+  [UTC-midnight DEV crossing] row=328 PS11_111127_234345.x.flac file_wk=2011-W47 block_utc=2011-11-28T00:40:00Z (2011-W48) clear=False
+
+=== 4. EXACT SEABED RAY GEOMETRY & DIRECTIONAL MISS ASYMMETRY ===
+  Linear 2h/z_h*dt median: +4.844 ms (max +25.917 ms), within ±0.50 ms: 0/204
+  Exact flat-bottom median: +4.537 ms, within ±0.50 ms: 1/204
+    row=506: obs=+2.720ms, linear=+3.271ms, exact=+3.161ms (resid=0.441ms)
+  Tracks where (direct_ipi + linear_seabed_pred) <= 10.0 ms search ceiling: 81/204
+  Directional sign of >0.30 ms misses: echo > direct in 16/21 combined (15/18 Atlantic)
+  In Atlantic <3.74 ms misses (n=15): direct path is the shorter reading in 12/15
+
+=== 5. PURE MBARC POINT SUR ALONE (EXCLUDING ALL MBARC SOCAL TRACKS) ===
+  Point Sur alone (all clear)                   :  35/ 41 ( 85.4% [72.2-100.0%]) wks=18 deps= 8 eq-wk=94.8% dec=18.2% exc=+67.2pp p=0.00020 lowo=82.9% lodo=83.3% -> PASS (GO)
+  Point Sur alone (strict dt >= 35.0 ms)        :  34/ 40 ( 85.0% [71.9-100.0%]) wks=18 deps= 8 eq-wk=94.8% dec=17.4% exc=+67.6pp p=0.00020 lowo=82.9% lodo=82.9% -> PASS (GO)
+  SOCAL alone (Wave 1)                          :   8/  9 ( 88.9% [87.5-100.0%]) wks= 2 deps= 2 eq-wk=93.8% dec=31.2% exc=+57.6pp p=0.00020 lowo=87.5% lodo=87.5%
+
+=== 6. WITHIN-WEEK / WITHIN-FILE DECOYS & INCLUSIVE PERMUTATION TESTS ===
+  Atlantic: obs=129/154 (83.8%) | within-week decoy=1824/3636 (50.2%), diff-file same-week=1296/2882 (45.0%)
+            inclusive whole-week p=0.00010 | within-week perm exp=82.81 p=0.00005 | within-file perm exp=106.09 p=0.00005
+  Pacific : obs=43/50 (86.0%) | within-week decoy=99/178 (55.6%), diff-file same-week=14/44 (31.8%)
+            inclusive whole-week p=0.00010 | within-week perm exp=36.86 p=0.00330 | within-file perm exp=38.46 p=0.01215
+
+=== 7. CLUSTERING CONTROLS & STRONG SYMMETRIC SIGN-FLIPS ===
+  Atlantic: 1 track per 5-min block (max q)     :  94/114 ( 82.5% [71.4-89.7%]) wks=14 deps= 2 eq-wk=86.3% dec=14.1% exc=+68.3pp p=0.00020 lowo=79.3% lodo=81.8%
+  Atlantic: 1 track per file (max q)            :  41/ 48 ( 85.4% [76.7-93.3%]) wks=14 deps= 2 eq-wk=89.0% dec=11.5% exc=+74.0pp p=0.00020 lowo=82.9% lodo=84.0%
+  Atlantic: 1 track per ISO week (max q)        :  14/ 14 (100.0% [100.0-100.0%]) wks=14 deps= 2 eq-wk=100.0% dec=11.5% exc=+88.5pp p=0.00020 lowo=100.0% lodo=100.0%
+  Pacific: 1 track per 5-min block (max q)      :  39/ 45 ( 86.7% [75.4-100.0%]) wks=19 deps=10 eq-wk=94.5% dec=19.6% exc=+67.1pp p=0.00020 lowo=85.0% lodo=85.0%
+  Pacific: 1 track per file (max q)             :  23/ 24 ( 95.8% [87.5-100.0%]) wks=19 deps=10 eq-wk=97.4% dec=18.1% exc=+77.8pp p=0.00020 lowo=95.5% lodo=95.0%
+  Pacific: 1 track per ISO week (max q)         :  19/ 19 (100.0% [100.0-100.0%]) wks=19 deps= 9 eq-wk=100.0% dec=17.8% exc=+82.2pp p=0.00020 lowo=100.0% lodo=100.0%
+  Combined: 1 track per 5-min block (max q)     : 133/159 ( 83.7% [75.4-90.2%]) wks=33 deps=12 eq-wk=91.0% dec=14.9% exc=+68.8pp p=0.00020 lowo=81.8% lodo=83.1%
+  Combined: 1 track per file (max q)            :  64/ 72 ( 88.9% [82.8-95.1%]) wks=33 deps=12 eq-wk=93.8% dec=12.8% exc=+76.0pp p=0.00020 lowo=87.7% lodo=88.2%
+  Combined: 1 track per ISO week (max q)        :  33/ 33 (100.0% [100.0-100.0%]) wks=33 deps=11 eq-wk=100.0% dec=15.7% exc=+84.3pp p=0.00020 lowo=100.0% lodo=100.0%
+  Combined strong sign-flip (±3 dB)             :  66/ 77 ( 85.7% [79.1-91.2%]) wks=22 deps=11 eq-wk=91.0% dec=12.5% exc=+73.2pp p=0.00020 lowo=84.8% lodo=83.6%
+  Combined strong sign-flip (±5 dB)             :  44/ 52 ( 84.6% [75.9-91.7%]) wks=17 deps= 8 eq-wk=87.9% dec=14.5% exc=+70.2pp p=0.00020 lowo=81.8% lodo=82.3%
+
+=== 8. T-2788 COMPARISON (|Δ| > 0.30 ms) & EXACT 0.10 ms CHECK ===
+  Atlantic all clear                    : n=154 | <=0.15ms: 129 ( 83.8%) | >0.30ms: 18/154 (11.7%, T-2788 r=two/one=13.2%)
+  Pacific all clear                     : n= 50 | <=0.15ms:  43 ( 86.0%) | >0.30ms:  3/ 50 ( 6.0%, T-2788 r=two/one= 6.4%)
+  Combined all clear                    : n=204 | <=0.15ms: 172 ( 84.3%) | >0.30ms: 21/204 (10.3%, T-2788 r=two/one=11.5%)
+  Combined strong sign-flip (±3 dB)     : n= 77 | <=0.15ms:  66 ( 85.7%) | >0.30ms:  4/ 77 ( 5.2%, T-2788 r=two/one= 5.5%)
+  Atlantic small (min < 4.3 ms, frozen) : n= 85 | <=0.15ms:  68 ( 80.0%) | >0.30ms: 15/ 85 (17.6%, T-2788 r=two/one=21.4%)
+  Atlantic small (BOTH < 4.3 ms, symm)  : n= 68 | <=0.15ms:  58 ( 85.3%) | >0.30ms:  8/ 68 (11.8%, T-2788 r=two/one=13.3%)
+  Atlantic remaining (not both < 4.3)   : n= 86 | <=0.15ms:  71 ( 82.6%) | >0.30ms: 10/ 86 (11.6%, T-2788 r=two/one=13.2%)
+  Combined large (min >= 4.3 ms)        : n=118 | <=0.15ms: 104 ( 88.1%) | >0.30ms:  6/118 ( 5.1%, T-2788 r=two/one= 5.4%)
+  Combined q >= 2.5                     : n=146 | <=0.15ms: 132 ( 90.4%) | >0.30ms:  8/146 ( 5.5%, T-2788 r=two/one= 5.8%)
+  Combined q >= 3.0                     : n=104 | <=0.15ms:  97 ( 93.3%) | >0.30ms:  4/104 ( 3.8%, T-2788 r=two/one= 4.0%)
+  Exact hundredths <=0.10 ms (Atlantic): 124/154 (80.5%) vs IEEE-754 float 121/154 (78.6%)
+  Exact hundredths <=0.10 ms (Pacific ): 40/50 (80.0%) vs IEEE-754 float 40/50 (80.0%)
+  Exact hundredths <=0.10 ms (Combined): 164/204 (80.4%) vs IEEE-754 float 161/204 (78.9%)
+
+=== 9. SHORTER-IPI WHALES (< 4.3 ms, VERIFIED 3.74–4.34 ms) AUDIT ===
+  Atlantic small (min <4.3ms) tol<=0.15ms       :  68/ 85 ( 80.0% [62.1-85.7%]) wks= 7 deps= 2 eq-wk=55.3% dec=38.1% exc=+41.9pp p=0.00020 lowo=77.2% lodo=74.4%
+  Atlantic small (min <4.3ms) 1/file            :  19/ 27 ( 70.4% [42.1-90.0%]) wks= 7 deps= 2 eq-wk=56.2% dec=20.8% exc=+49.6pp p=0.00020 lowo=60.0% lodo=68.8%
+  Atlantic small (BOTH halves <4.3ms)           :  58/ 68 ( 85.3% [72.7-91.8%]) wks= 6 deps= 2 eq-wk=73.2% dec=49.0% exc=+36.3pp p=0.00020 lowo=82.7% lodo=76.0%
+  Largest single week holds 28/85 (32.9%); weekly breakdown:
+    Atlantic:2011-W36     : 15/17 ( 88.2%) IPI [2.20, 4.18] ms
+    Atlantic:2011-W37     :  0/ 1 (  0.0%) IPI [2.76, 2.76] ms
+    Atlantic:2011-W42     : 24/28 ( 85.7%) IPI [2.54, 6.24] ms
+    Atlantic:2012-W31     : 19/23 ( 82.6%) IPI [3.14, 4.34] ms
+    Atlantic:2012-W34     :  0/ 1 (  0.0%) IPI [3.34, 3.34] ms
+    Atlantic:2012-W36     :  3/ 7 ( 42.9%) IPI [2.46, 5.96] ms
+    Atlantic:2012-W37     :  7/ 8 ( 87.5%) IPI [3.98, 4.08] ms
+
+=== 10. PAIRED ALL-4-HALVES-CLEAR CONSISTENCY & NOISE-SHIFT CHECK ===
+  Paired all-4-halves-clear tracks (n=61): D1-D2=56/61 (91.8%), E1-E2=59/61 (96.7%), D1-E2=56/61 (91.8%), E1-D2=59/61 (96.7%)
+  Both cross-path pairs match on same track: 55/61 (90.2%)
+  Unpaired same-path D1-D2: 144/158 (91.1%), E1-E2: 151/160 (94.4%)
+  Raw tracks with dt_med in [128, 152] ms (where -0.15 s noise shift on echo overlaps direct click): 42/561 (includes 2 of 4 clear noise tracks; 0/4 matched)
+
+=== 11. COMPLETE MISS AUTOPSY (32 / 204 CLEAR TRACKS WITH |Δ| > 0.15 ms) ===
+  [near<=0.30  ] row=166 Atlantic 2011-W39 swal_uswtr06-e     D1-E2 dir=6.22 echo=6.38 (echo-dir=+0.16ms) q=2.40 dt= 76.1ms bot_lin= 3.27ms
+  [near<=0.30  ] row=123 Atlantic 2011-W36 swal_uswtr06-e     E1-D2 dir=4.18 echo=4.00 (echo-dir=-0.18ms) q=3.43 dt=101.9ms bot_lin= 4.37ms
+  [near<=0.30  ] row=475 Atlantic 2012-W31 swal_uswtr07-e     D1-E2 dir=4.04 echo=4.26 (echo-dir=+0.22ms) q=2.92 dt=293.0ms bot_lin=13.11ms
+  [near<=0.30  ] row= 23 Atlantic 2011-W39 swal_uswtr06-e     E1-D2 dir=6.24 echo=6.00 (echo-dir=-0.24ms) q=2.54 dt=130.8ms bot_lin= 5.62ms
+  [near<=0.30  ] row=163 Atlantic 2011-W39 swal_uswtr06-e     E1-D2 dir=5.96 echo=6.20 (echo-dir=+0.24ms) q=2.05 dt=116.9ms bot_lin= 5.02ms
+  [near<=0.30  ] row=497 Atlantic 2012-W34 swal_uswtr07-e     E1-D2 dir=6.08 echo=6.32 (echo-dir=+0.24ms) q=2.54 dt=162.7ms bot_lin= 7.28ms
+  [near<=0.30  ] row=523 Atlantic 2012-W36 swal_uswtr07-e     E1-D2 dir=6.08 echo=5.84 (echo-dir=-0.24ms) q=2.28 dt= 77.5ms bot_lin= 3.47ms
+  [other>0.30  ] row=110 Atlantic 2011-W36 swal_uswtr06-e     E1-D2 dir=5.32 echo=5.66 (echo-dir=+0.34ms) q=2.16 dt=158.6ms bot_lin= 6.81ms
+  [other>0.30  ] row=169 Atlantic 2011-W39 swal_uswtr06-e     D1-E2 dir=5.60 echo=6.02 (echo-dir=+0.42ms) q=2.06 dt= 73.0ms bot_lin= 3.13ms
+  [other>0.30  ] row=491 Atlantic 2012-W34 swal_uswtr07-e     D1-E2 dir=3.34 echo=3.76 (echo-dir=+0.42ms) q=2.20 dt= 65.2ms bot_lin= 2.92ms
+  [other>0.30  ] row=483 Atlantic 2012-W31 swal_uswtr07-e     D1-E2 dir=4.44 echo=4.88 (echo-dir=+0.44ms) q=2.10 dt= 52.2ms bot_lin= 2.34ms
+  [other>0.30  ] row=204 Atlantic 2012-W31 swal_uswtr07-e     E1-D2 dir=4.20 echo=3.18 (echo-dir=-1.02ms) q=2.65 dt=320.4ms bot_lin=14.33ms
+  [other>0.30  ] row=208 Atlantic 2012-W31 swal_uswtr07-e     E1-D2 dir=4.28 echo=3.14 (echo-dir=-1.14ms) q=2.87 dt=258.5ms bot_lin=11.57ms
+  [harm(1.46x) ] row=419 Atlantic 2011-W42 swal_uswtr06-e     D1-E2 dir=2.66 echo=3.88 (echo-dir=+1.22ms) q=3.60 dt=169.2ms bot_lin= 7.26ms
+  [harm(1.41x) ] row=449 Atlantic 2011-W42 swal_uswtr06-e     D1-E2 dir=2.94 echo=4.16 (echo-dir=+1.22ms) q=2.34 dt= 95.7ms bot_lin= 4.11ms
+  [other>0.30  ] row=424 Atlantic 2011-W42 swal_uswtr06-e     D1-E2 dir=2.54 echo=4.12 (echo-dir=+1.58ms) q=3.57 dt=111.7ms bot_lin= 4.79ms
+  [other>0.30  ] row=194 Atlantic 2012-W31 swal_uswtr07-e     E1-D2 dir=2.48 echo=4.26 (echo-dir=+1.78ms) q=2.00 dt=164.7ms bot_lin= 7.37ms
+  [other>0.30  ] row=243 Atlantic 2012-W37 swal_uswtr07-e     E1-D2 dir=2.20 echo=4.02 (echo-dir=+1.82ms) q=2.75 dt=134.9ms bot_lin= 6.04ms
+  [other>0.30  ] row=514 Atlantic 2012-W36 swal_uswtr07-e     E1-D2 dir=5.14 echo=3.00 (echo-dir=-2.14ms) q=2.01 dt=157.6ms bot_lin= 7.05ms
+  [other>0.30  ] row= 15 Atlantic 2011-W37 swal_uswtr06-e     D1-E2 dir=2.76 echo=5.02 (echo-dir=+2.26ms) q=2.10 dt=145.6ms bot_lin= 6.25ms
+  [other>0.30  ] row=506 Atlantic 2012-W36 swal_uswtr07-e     E1-D2 dir=3.24 echo=5.96 (echo-dir=+2.72ms) q=2.97 dt= 73.1ms bot_lin= 3.27ms
+  [other>0.30  ] row=347 Atlantic 2011-W36 swal_uswtr06-e     D1-E2 dir=2.20 echo=5.20 (echo-dir=+3.00ms) q=2.23 dt=170.2ms bot_lin= 7.31ms
+  [harm(2.15x) ] row=521 Atlantic 2012-W36 swal_uswtr07-e     D1-E2 dir=2.84 echo=6.10 (echo-dir=+3.26ms) q=2.30 dt=105.1ms bot_lin= 4.70ms
+  [other>0.30  ] row= 41 Atlantic 2012-W36 swal_uswtr07-e     D1-E2 dir=2.46 echo=5.96 (echo-dir=+3.50ms) q=3.07 dt=251.1ms bot_lin=11.23ms
+  [other>0.30  ] row=404 Atlantic 2011-W42 swal_uswtr06-e     E1-D2 dir=2.52 echo=6.24 (echo-dir=+3.72ms) q=2.18 dt= 64.3ms bot_lin= 2.76ms
+  [near<=0.30  ] row=536 Pacific  2009-W46 mbarc_lmr_ps08-ps1 E1-D2 dir=3.88 echo=3.72 (echo-dir=-0.16ms) q=2.20 dt= 54.5ms bot_lin= 2.65ms
+  [near<=0.30  ] row=290 Pacific  2009-W46 mbarc_lmr_ps08-ps1 E1-D2 dir=8.80 echo=8.62 (echo-dir=-0.18ms) q=3.18 dt=127.7ms bot_lin= 6.21ms
+  [near<=0.30  ] row=281 Pacific  2009-W44 mbarc_lmr_ps08-ps1 E1-D2 dir=7.94 echo=7.72 (echo-dir=-0.22ms) q=3.73 dt= 38.3ms bot_lin= 1.86ms
+  [near<=0.30  ] row= 60 Pacific  2008-W34 mbarc_lmr_socal27-e E1-D2 dir=8.40 echo=8.66 (echo-dir=+0.26ms) q=2.48 dt=120.4ms bot_lin= 3.76ms
+  [other>0.30  ] row=277 Pacific  2009-W44 mbarc_lmr_ps08-ps1 D1-E2 dir=7.24 echo=7.64 (echo-dir=+0.40ms) q=3.13 dt= 72.9ms bot_lin= 3.54ms
+  [other>0.30  ] row=273 Pacific  2009-W44 mbarc_lmr_ps08-ps1 E1-D2 dir=8.90 echo=7.80 (echo-dir=-1.10ms) q=2.36 dt= 75.9ms bot_lin= 3.69ms
+  [other>0.30  ] row=287 Pacific  2009-W46 mbarc_lmr_ps08-ps1 E1-D2 dir=9.82 echo=8.48 (echo-dir=-1.34ms) q=2.30 dt= 44.6ms bot_lin= 2.17ms
+
+=== 12. PER-DEPLOYMENT BREAKDOWN ===
+  Atlantic swal_uswtr06-e      :  70/ 82 ( 85.4%) | wks= 6 | matched IPI [3.74, 6.56] ms
+  Atlantic swal_uswtr07-e      :  59/ 72 ( 81.9%) | wks= 8 | matched IPI [3.76, 6.14] ms
+  Pacific  mbarc_lmr_ps02-ps1  :   1/  1 (100.0%) | wks= 1 | matched IPI [8.98, 9.02] ms
+  Pacific  mbarc_lmr_ps03-ps1  :   1/  1 (100.0%) | wks= 1 | matched IPI [6.28, 6.32] ms
+  Pacific  mbarc_lmr_ps04-ps1  :   4/  4 (100.0%) | wks= 3 | matched IPI [5.20, 8.52] ms
+  Pacific  mbarc_lmr_ps07-ps1  :   5/  5 (100.0%) | wks= 2 | matched IPI [8.24, 8.54] ms
+  Pacific  mbarc_lmr_ps08-ps1  :  13/ 19 ( 68.4%) | wks= 3 | matched IPI [4.92, 8.68] ms
+  Pacific  mbarc_lmr_ps09-ps1  :   5/  5 (100.0%) | wks= 4 | matched IPI [7.56, 9.16] ms
+  Pacific  mbarc_lmr_ps11-ps1  :   4/  4 (100.0%) | wks= 2 | matched IPI [7.34, 8.36] ms
+  Pacific  mbarc_lmr_ps12-ps1  :   2/  2 (100.0%) | wks= 2 | matched IPI [8.18, 8.52] ms
+  Pacific  mbarc_lmr_socal19-e :   1/  1 (100.0%) | wks= 1 | matched IPI [8.42, 8.52] ms
+  Pacific  mbarc_lmr_socal27-e :   7/  8 ( 87.5%) | wks= 1 | matched IPI [8.48, 8.88] ms
+
+=== 13. PER-WEEK BREAKDOWN ===
+  Atlantic:2011-W36    (swal_uswtr06-e      ): 34/37 ( 91.9%) | matched IPI [3.74, 6.30] ms
+  Atlantic:2011-W37    (swal_uswtr06-e      ):  4/ 5 ( 80.0%) | matched IPI [5.20, 6.56] ms
+  Atlantic:2011-W39    (swal_uswtr06-e      ):  5/ 9 ( 55.6%) | matched IPI [5.94, 6.18] ms
+  Atlantic:2011-W41    (swal_uswtr06-e      ):  2/ 2 (100.0%) | matched IPI [4.76, 4.82] ms
+  Atlantic:2011-W42    (swal_uswtr06-e      ): 24/28 ( 85.7%) | matched IPI [3.84, 4.24] ms
+  Atlantic:2011-W47    (swal_uswtr06-e      ):  1/ 1 (100.0%) | matched IPI [5.38, 5.46] ms
+  Atlantic:2012-W29    (swal_uswtr07-e      ):  8/ 8 (100.0%) | matched IPI [4.66, 5.12] ms
+  Atlantic:2012-W30    (swal_uswtr07-e      ):  1/ 1 (100.0%) | matched IPI [5.18, 5.18] ms
+  Atlantic:2012-W31    (swal_uswtr07-e      ): 30/35 ( 85.7%) | matched IPI [4.18, 4.38] ms
+  Atlantic:2012-W34    (swal_uswtr07-e      ):  5/ 7 ( 71.4%) | matched IPI [6.04, 6.14] ms
+  Atlantic:2012-W35    (swal_uswtr07-e      ):  1/ 1 (100.0%) | matched IPI [6.06, 6.06] ms
+  Atlantic:2012-W36    (swal_uswtr07-e      ):  6/11 ( 54.5%) | matched IPI [3.76, 6.06] ms
+  Atlantic:2012-W37    (swal_uswtr07-e      ):  7/ 8 ( 87.5%) | matched IPI [3.90, 4.08] ms
+  Atlantic:2012-W39    (swal_uswtr07-e      ):  1/ 1 (100.0%) | matched IPI [5.34, 5.42] ms
+  Pacific:2007-W16     (mbarc_lmr_ps02-ps1  ):  1/ 1 (100.0%) | matched IPI [8.98, 9.02] ms
+  Pacific:2007-W44     (mbarc_lmr_ps03-ps1,mbarc_lmr_socal19-e):  2/ 2 (100.0%) | matched IPI [6.28, 8.52] ms
+  Pacific:2008-W04     (mbarc_lmr_ps04-ps1  ):  2/ 2 (100.0%) | matched IPI [8.44, 8.52] ms
+  Pacific:2008-W05     (mbarc_lmr_ps04-ps1  ):  1/ 1 (100.0%) | matched IPI [8.44, 8.46] ms
+  Pacific:2008-W22     (mbarc_lmr_ps04-ps1  ):  1/ 1 (100.0%) | matched IPI [5.20, 5.24] ms
+  Pacific:2008-W34     (mbarc_lmr_socal27-e ):  7/ 8 ( 87.5%) | matched IPI [8.48, 8.88] ms
+  Pacific:2009-W25     (mbarc_lmr_ps07-ps1  ):  2/ 2 (100.0%) | matched IPI [8.24, 8.34] ms
+  Pacific:2009-W32     (mbarc_lmr_ps07-ps1  ):  3/ 3 (100.0%) | matched IPI [8.50, 8.54] ms
+  Pacific:2009-W44     (mbarc_lmr_ps08-ps1  ):  3/ 6 ( 50.0%) | matched IPI [7.80, 7.92] ms
+  Pacific:2009-W46     (mbarc_lmr_ps08-ps1  ):  4/ 7 ( 57.1%) | matched IPI [4.92, 8.68] ms
+  Pacific:2009-W48     (mbarc_lmr_ps08-ps1  ):  6/ 6 (100.0%) | matched IPI [8.32, 8.46] ms
+  Pacific:2010-W12     (mbarc_lmr_ps09-ps1  ):  1/ 1 (100.0%) | matched IPI [8.52, 8.58] ms
+  Pacific:2010-W14     (mbarc_lmr_ps09-ps1  ):  2/ 2 (100.0%) | matched IPI [7.56, 7.66] ms
+  Pacific:2010-W18     (mbarc_lmr_ps09-ps1  ):  1/ 1 (100.0%) | matched IPI [9.14, 9.16] ms
+  Pacific:2010-W22     (mbarc_lmr_ps09-ps1  ):  1/ 1 (100.0%) | matched IPI [8.00, 8.02] ms
+  Pacific:2011-W36     (mbarc_lmr_ps11-ps1  ):  3/ 3 (100.0%) | matched IPI [7.34, 7.50] ms
+  Pacific:2011-W39     (mbarc_lmr_ps11-ps1  ):  1/ 1 (100.0%) | matched IPI [8.34, 8.36] ms
+  Pacific:2011-W50     (mbarc_lmr_ps12-ps1  ):  1/ 1 (100.0%) | matched IPI [8.50, 8.52] ms
+  Pacific:2012-W20     (mbarc_lmr_ps12-ps1  ):  1/ 1 (100.0%) | matched IPI [8.18, 8.20] ms
+
+=== 14. TRACK-ASSIGNMENT UNIQUENESS (@abarsegov) & INCOMPATIBLE-ARRIVAL RIVALS (@mussolene) ===
+  Same file (D1 vs E2, q>=2, @abarsegov)        : elig=201 own=111 own_fit=96 (+rival=86) | u_corr=10 u_wrong=21 mult=141 nofit=29 | missing-target: unique=19, multi=71, any=90
+  Same 5-min block (all rivals, @abarsegov)     : elig= 52 own= 46 own_fit=41 (+rival=32) | u_corr= 9 u_wrong= 2 mult= 37 nofit= 4 | missing-target: unique=27, multi= 7, any=34
+  Same block + guaranteed disjoint (|Δdt|>d1+d2): elig= 16 own= 14 own_fit=14 (+rival=11) | u_corr= 3 u_wrong= 0 mult= 12 nofit= 1 | missing-target: unique=11, multi= 0, any=11
+  Same block + |Δdt| >= 20 ms                   : elig= 29 own= 26 own_fit=25 (+rival=21) | u_corr= 4 u_wrong= 1 mult= 23 nofit= 1 | missing-target: unique=15, multi= 7, any=22
+  Same block + |Δdt| >= 50 ms                   : elig= 14 own= 12 own_fit=12 (+rival=10) | u_corr= 2 u_wrong= 0 mult= 11 nofit= 1 | missing-target: unique= 7, multi= 3, any=10
+  Same block + guaranteed overlap (dur1+dur2>300s): elig=  4 own=  4 own_fit= 4 (+rival= 2) | u_corr= 2 u_wrong= 0 mult=  2 nofit= 0 | missing-target: unique= 2, multi= 0, any= 2
+  Same block + overlap>300s & |Δdt|>=20ms       : elig=  2 own=  2 own_fit= 2 (+rival= 2) | u_corr= 0 u_wrong= 0 mult=  2 nofit= 0 | missing-target: unique= 2, multi= 0, any= 2
+  Same block + overlap>300s & guar-disjoint     : elig=  0 own=  0 own_fit= 0 (+rival= 0) | u_corr= 0 u_wrong= 0 mult=  0 nofit= 0 | missing-target: unique= 0, multi= 0, any= 0
+  Note: full-tracks.tsv stores 5-min block_utc and dur_s (not intra-block start offsets). Disjoint Δt spans without proven time overlap can still be sequential fragments of one diving whale; guaranteed overlap dur1+dur2 > 300 s holds on only 4 queries (2 track pairs: rows 7/8 and 103/104), and 2/2 at |Δdt|>=20ms is the single pair rows 7/8 counted in both directions (0/0 meet both overlap>300s and guaranteed-disjoint |Δdt|>d1+d2).

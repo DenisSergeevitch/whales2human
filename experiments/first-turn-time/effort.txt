@@ -1,0 +1,20 @@
+tags 22 effort marks agree 2505
+published routine 57 calls, 11 dates: 14 acts after, 16 before, ratio 0.88 (0.55 to 1.39)
+date calls after before pre-effort-reaches-L pre-effort-reaches-H pre-samples-reach-L pre-samples-reach-H post-samples-before-H contained-effort-after before contained-samples-after before
+2014-04-24 1 0 1 0 0 0 0 0 0 1 0 1
+2014-04-29 2 1 1 1 1 1 1 0 1 0 0 0
+2015-03-02 10 0 2 0 0 0 0 0 0 2 0 1
+2015-03-19 5 2 1 0 0 0 0 0 2 1 2 0
+2015-03-26 4 1 1 0 0 1 1 0 1 1 1 0
+2015-03-31 18 5 6 2 2 4 3 0 1 4 1 2
+2015-04-01 7 2 1 0 0 0 0 0 2 1 1 1
+2015-04-10 3 2 1 1 0 1 1 0 0 0 0 0
+2016-04-12 5 1 2 1 1 1 1 0 0 1 0 0
+2016-04-24 1 0 0 0 0 0 0 0 0 0 0 0
+2016-05-12 1 0 0 0 0 0 0 0 0 0 0 0
+all 57 14 16 5 4 8 7 0 7 11 5 5
+published ratio 0.87879 [0.55422, 1.39343] omit-date 0.80645 to 1.00000
+ten seconds ratio 0.65217 [0.22396, 1.89916] omit-date 0.52381 to 0.86667
+sensor samples ratio 1.00000 [0.26614, 3.75747] omit-date 0.63636 to 1.28571
+burst None first local mark relative to H and cases []
+burst 2 first local mark relative to H and cases [(-7, 57)]

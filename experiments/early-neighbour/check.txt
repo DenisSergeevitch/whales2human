@@ -1,0 +1,31 @@
+20191003T110618Z 0.002 143/143/143 counts 142 143 constant/best 0.099 1.000
+20191003T110618Z bend 143/143/143 counts 142 143 constant/best 0.169 0.549
+20191003T200618Z base 64/65/66 40/40/40 counts 65 40 constant/best 0.081 0.108
+20191003T200618Z gap 61/62/64 37/37/37 counts 62 37 constant/best 0.088 0.088
+20191003T200618Z grid 64/65/66 40/40/40 counts 65 40 constant/best 0.108 0.108
+20191031T094618Z 0.002 76/76/77 counts 77 76 constant/best 0.120 1.000
+20191031T094618Z bend 76/76/77 counts 77 76 constant/best 0.200 0.587
+20191104T060618Z 0.002 48/48/48 counts 48 48 constant/best 0.149 1.000
+20191105T180618Z 0.002 105/105/105 counts 105 105 constant/best 0.096 1.000
+20191105T180618Z bend 105/105/105 counts 105 105 constant/best 0.183 0.543
+runs 90
+links 132
+old negative lags 353
+(None, 'support') 9
+(None, 'full') 0
+(0, 'support') 9
+(0, 'full') 0
+(0.002, 'support') 9
+(0.002, 'full') 6
+('bend', 'support') 9
+('bend', 'full') 0
+(0.002, 'issued') 4
+(0.002, 'vetoed') 4
+('bend', 'issued') 3
+('bend', 'vetoed') 3
+('base', 'issued') 1
+('base', 'vetoed') 0
+('gap', 'issued') 1
+('gap', 'vetoed') 0
+('grid', 'issued') 1
+('grid', 'vetoed') 0

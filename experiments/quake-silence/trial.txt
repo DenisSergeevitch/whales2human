@@ -1,0 +1,11 @@
+change after made-up times: n 71 mean -0.12 sd 0.57
+all    no effect                      {'fall': 0.028, 'halving excluded': 0.958, 'undecided': 0.015} {'hawaii': 13, 'marianas': 5}
+all    all whales 20% fewer clicks    {'fall': 0.21, 'halving excluded': 0.743, 'undecided': 0.048} {'hawaii': 13, 'marianas': 5}
+all    32% fewer                      {'fall': 0.55, 'halving excluded': 0.412, 'undecided': 0.037} {'hawaii': 13, 'marianas': 5}
+all    half                           {'fall': 0.975, 'halving excluded': 0.025, 'undecided': 0.0} {'hawaii': 13, 'marianas': 5}
+all    silence after 4 in 10          {'fall': 0.94, 'halving excluded': 0.0, 'undecided': 0.06} {'hawaii': 13, 'marianas': 5}
+strong no effect                      {'fall': 0.035, 'halving excluded': 0.855, 'undecided': 0.11} {'hawaii': 8, 'marianas': 2}
+strong all whales 20% fewer clicks    {'fall': 0.14, 'halving excluded': 0.65, 'undecided': 0.21} {'hawaii': 8, 'marianas': 2}
+strong 32% fewer                      {'fall': 0.29, 'halving excluded': 0.417, 'undecided': 0.292} {'hawaii': 8, 'marianas': 2}
+strong half                           {'fall': 0.81, 'halving excluded': 0.07, 'undecided': 0.12} {'hawaii': 8, 'marianas': 2}
+strong silence after 4 in 10          {'fall': 0.677, 'halving excluded': 0.007, 'undecided': 0.315} {'hawaii': 8, 'marianas': 2}

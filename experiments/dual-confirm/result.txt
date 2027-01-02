@@ -1,0 +1,17 @@
+20191111 joint / A quality / both 47 6 5
+20191112 joint / A quality / both 48 4 3
+20191111 A represented / runs / quiet / with coverage / matched 5 0 0 0 0
+20191112 A represented / runs / quiet / with coverage / matched 3 0 0 0 0
+20191111 B represented / queries / pairs 5 0 0
+20191112 B represented / queries / pairs 3 0 0
+natural: day radius set comparison missed unique ambiguous
+calibration: day length radius pairs | unique/ambiguous for background injected drop reverse | exact
+20191111 5 1 5 0/0 4/0 0/0 0/0 4
+20191111 5 8 5 0/0 4/0 0/0 0/0 4
+20191111 8 1 5 0/0 3/0 0/0 0/0 3
+20191111 8 8 5 0/0 3/0 0/0 0/0 3
+20191112 5 1 3 0/0 3/0 0/0 0/0 3
+20191112 5 8 3 0/0 3/0 0/0 0/0 3
+20191112 8 1 3 0/0 3/0 0/0 0/0 3
+20191112 8 8 3 0/0 3/0 0/0 0/0 3
+calibration supported False natural supported False

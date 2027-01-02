@@ -1,0 +1,53 @@
+valid calls of 2018 to 2020: 7395; groups of 20 or more: 66; kept: 59 with 6346 calls
+T-1852 gives: 7,395 valid, 66 groups, 59 kept with 6,346 calls
+runs of one recording in the kept groups: 327; cuts: 268
+
+==== A. Replication: one sequence per place and date, as T-1852 ====
+T-1852 gives: 30 seqs, 704 symbols, 644 triples; A-B-A 0.4938 vs 0.4602, excess +0.0336, p=0.0010; LZ gain +0.0379, p=0.0250
+
+--- A ---
+  Status / counts  : SUPPORTED | seqs=30, days=30, symbols=704, triples=644
+  A-B-A return     : obs=0.4938 (318/644, eq-seq=0.5476) vs null=0.4602 | excess=+0.0336 (z=+3.10, p=0.0010)
+  LZ entropy       : obs=1.7267 vs null=1.7646 | gain=+0.0379 bits (z=+2.07, p=0.0250) | bigram_gain=+0.0602 (p=0.0010)
+  Leave-one-day-out: min ABA_excess=+0.0292 (drop ('SLU', '2019-04-03')) | min LZ_gain=+0.0244 (drop ('MAR', '2020-02-06'))
+
+==== B. The test: one sequence per unbroken run of one recording ====
+
+--- B ---
+  Status / counts  : SUPPORTED | seqs=29, days=17, symbols=377, triples=319
+  A-B-A return     : obs=0.5016 (160/319, eq-seq=0.4953) vs null=0.4731 | excess=+0.0284 (z=+1.70, p=0.0569)
+  LZ entropy       : obs=1.7115 vs null=1.7589 | gain=+0.0474 bits (z=+1.84, p=0.0470) | bigram_gain=+0.0658 (p=0.0080)
+  Leave-one-day-out: min ABA_excess=+0.0210 (drop ('SLU', '2019-02-19')) | min LZ_gain=+0.0345 (drop ('DOM', '2018-05-11'))
+
+==== Sensitivity of B ====
+
+--- B, runs of 20 raw calls or more ---
+  Status / counts  : SUPPORTED | seqs=26, days=17, symbols=353, triples=301
+  A-B-A return     : obs=0.5150 (155/301, eq-seq=0.5204) vs null=0.4849 | excess=+0.0301 (z=+1.84, p=0.0440)
+  LZ entropy       : obs=1.6756 vs null=1.7264 | gain=+0.0508 bits (z=+1.93, p=0.0400) | bigram_gain=+0.0943 (p=0.0010)
+  Leave-one-day-out: min ABA_excess=+0.0223 (drop ('SLU', '2019-02-19')) | min LZ_gain=+0.0375 (drop ('DOM', '2018-05-11'))
+
+--- A with no_repeat (for comparison) ---
+  Status / counts  : SUPPORTED | seqs=51, days=51, symbols=1877, triples=1775
+  A-B-A return     : obs=0.4507 (800/1775, eq-seq=0.5117) vs null=0.4137 | excess=+0.0370 (z=+4.73, p=0.0010)
+  LZ entropy       : obs=1.7349 vs null=1.8225 | gain=+0.0877 bits (z=+5.33, p=0.0010) | bigram_gain=+0.1099 (p=0.0010)
+  Leave-one-day-out: min ABA_excess=+0.0337 (drop ('SLU', '2019-02-19')) | min LZ_gain=+0.0805 (drop ('DOM', '2019-04-30'))
+
+--- B with no_repeat ---
+  Status / counts  : SUPPORTED | seqs=80, days=41, symbols=1425, triples=1265
+  A-B-A return     : obs=0.4577 (579/1265, eq-seq=0.4551) vs null=0.4254 | excess=+0.0323 (z=+3.77, p=0.0010)
+  LZ entropy       : obs=1.8164 vs null=1.8971 | gain=+0.0807 bits (z=+3.59, p=0.0010) | bigram_gain=+0.1286 (p=0.0010)
+  Leave-one-day-out: min ABA_excess=+0.0262 (drop ('SLU', '2019-02-26')) | min LZ_gain=+0.0630 (drop ('DOM', '2018-05-13'))
+
+==== C. The same number of cuts at random places: 200 draws, 200 shuffles each ====
+  draws scored: 200
+  triples per draw   : median 320, 2.5% 275, 97.5% 356   (B: 319)
+  A-B-A excess       : median +0.0308, 2.5% +0.0081, 97.5% +0.0524
+  order gain (LZ)    : median +0.0371, 2.5% -0.0062, 97.5% +0.0773
+  draws with an A-B-A excess at or below that of B (+0.0284): 86 of 200
+  draws with an order gain at or below that of B (+0.0474): 147 of 200
+  draws whose own A-B-A p is 0.025 or less: 75 of 200
+
+==== D. Where the returns fall, in the sequences of A (descriptive) ====
+  triples inside one recording : 215/434 = 0.4954; in shuffles 0.4644; excess +0.0310; shuffles at or above: 20 of 1000
+  triples that touch two       : 103/210 = 0.4905; in shuffles 0.4517; excess +0.0388; shuffles at or above: 52 of 1000

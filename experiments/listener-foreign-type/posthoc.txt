@@ -1,0 +1,7 @@
+POST HOC checks, added 2026-12-26 after the primary result was seen
+foreign-cue targets 162; cue type adopted 4; raw rate 0.0247; one-sided 95% upper bound 0.0556
+informative targets 75; adoptions needed for p<0.05: 5
+planted copy rate 0.05: p<0.05 in 51 of 1000 simulated data sets
+planted copy rate 0.10: p<0.05 in 502 of 1000 simulated data sets
+planted copy rate 0.20: p<0.05 in 988 of 1000 simulated data sets
+planted copy rate 0.30: p<0.05 in 1000 of 1000 simulated data sets

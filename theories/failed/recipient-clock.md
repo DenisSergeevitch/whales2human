@@ -220,3 +220,8 @@ The decisive test is a new encounter with independently located
 callers, continuous coverage and verified arrivals. Freeze predictions
 before B returns. Concentrate on times when A changes its pace and a
 fixed delay from A predicts a different start from B's ordinary rhythm.
+
+A [follow-up audit](first-return-mask.md) traced each shift to the
+original timeline on the development dates. Joining the last start
+back to the first reduced the expected number of quick first returns.
+The later-date forecast above was unchanged.

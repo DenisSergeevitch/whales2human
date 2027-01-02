@@ -1,0 +1,11 @@
+mapped crops, components, frame shifts 218 148 [(-1, 11), (0, 49), (1, 10)]
+joined windows 16 full 0 any [2] available/required s 0.506667/99.841500
+joined windows 32 full 0 any [1, 2, 3] available/required s 2.046250/219.793400
+one second either side windows 16 full 0 any [2] available/required s 2.117267/131.841500
+one second either side windows 32 full 0 any [1, 2, 3] available/required s 6.649050/283.793400
+expand by 10 frames windows 16 full 0 any [2] available/required s 0.506750/99.841500
+expand by 10 frames windows 32 full 0 any [1, 2, 3] available/required s 2.046583/219.793400
+nominal only windows 16 full 0 any [2] available/required s 0.506667/99.841500
+nominal only windows 32 full 0 any [1, 2, 3] available/required s 2.046250/219.793400
+annotation duration only windows 16 full 0 any [2] available/required s 0.506667/99.841500
+annotation duration only windows 32 full 0 any [1, 2, 3] available/required s 2.046250/219.793400

@@ -1,0 +1,10 @@
+G pairs tracks days weeks 195 173 79 40
+S and week interval -0.001757 -0.161128 +0.165512 rank 1806 / 2001
+0 angular full, later, own-scale 30 31 31
+0.1 angular full, later, own-scale 202 185 222
+0.2 angular full, later, own-scale 538 514 631
+0.3 angular full, later, own-scale 834 812 899
+H pairs tracks days weeks 175 156 71 37
+S and week interval -0.020863 -0.186002 +0.160692 rank 1374 / 2001
+Paired raw slope check 31 -0.059555 -0.269874 +0.122614
+Independent roster, observations, other-day ranks and simulations agree.

@@ -1,0 +1,72 @@
+bands. The score of A against the middle of its band, in points of the share of active steps. 2,000 studies a line.
+offset: score minus the mean of the 200 sets, averaged over the studies, with its standard error. spread: the standard
+deviation of the 200 sets, averaged. between: the standard deviation of the offset from study to study.
+
+                       | score of A |     random moments (B): offset  spread  between |       equally busy (G): offset  spread  between
+R     nothing there    |      -0.23 |                  +0.00 (0.02)    0.80     0.80 |                  -0.10 (0.01)    0.45     0.44
+R     silence at 5%    |      -1.55 |                  -1.28 (0.02)    0.80     0.80 |                  -0.78 (0.01)    0.46     0.45
+U     nothing there    |      -0.25 |                  -0.03 (0.02)    0.81     0.83 |                  +0.00 (0.01)    0.46     0.46
+U     silence at 5%    |      -1.57 |                  -1.29 (0.02)    0.81     0.86 |                  -0.69 (0.01)    0.47     0.48
+M-    nothing there    |      +0.62 |                  +0.84 (0.02)    0.81     0.84 |                  -0.00 (0.01)    0.46     0.47
+M-    silence at 5%    |      -0.71 |                  -0.44 (0.02)    0.81     0.86 |                  -0.71 (0.01)    0.47     0.47
+M+    nothing there    |      -1.02 |                  -0.79 (0.02)    0.81     0.84 |                  +0.01 (0.01)    0.46     0.46
+M+    silence at 5%    |      -2.32 |                  -2.05 (0.02)    0.81     0.86 |                  -0.69 (0.01)    0.47     0.47
+Q-    nothing there    |      +0.13 |                  +0.36 (0.02)    0.81     0.84 |                  -0.09 (0.01)    0.46     0.47
+Q-    silence at 5%    |      -1.19 |                  -0.92 (0.02)    0.81     0.86 |                  -0.79 (0.01)    0.47     0.47
+Q+    nothing there    |      -0.67 |                  -0.44 (0.02)    0.81     0.83 |                  +0.11 (0.01)    0.46     0.47
+Q+    silence at 5%    |      -1.98 |                  -1.71 (0.02)    0.81     0.86 |                  -0.60 (0.01)    0.47     0.48
+
+alike. The whole seconds that G can draw for a beginning: those at which the listeners of the recording had as many active
+steps in the minute before. 200 studies with nothing there, every beginning with a listener counted once.
+
+  R  all             89283 beginnings. Seconds to draw from: median 41 of 414. Chance that the draw is in the step of the onset 17.4%, within a minute of it 62.1%. Beginnings with nothing to draw but their own step: 2.6%
+  R  one listener    26930 beginnings. Seconds to draw from: median 65 of 414. Chance that the draw is in the step of the onset 12.4%, within a minute of it 60.2%. Beginnings with nothing to draw but their own step: 1.6%
+  R  two             27745 beginnings. Seconds to draw from: median 41 of 414. Chance that the draw is in the step of the onset 17.0%, within a minute of it 62.2%. Beginnings with nothing to draw but their own step: 2.0%
+  R  three or more   34608 beginnings. Seconds to draw from: median 35 of 414. Chance that the draw is in the step of the onset 21.7%, within a minute of it 63.6%. Beginnings with nothing to draw but their own step: 3.9%
+  U  all             86120 beginnings. Seconds to draw from: median 41 of 414. Chance that the draw is in the step of the onset 17.4%, within a minute of it 62.1%. Beginnings with nothing to draw but their own step: 2.5%
+  U  one listener    25986 beginnings. Seconds to draw from: median 65 of 414. Chance that the draw is in the step of the onset 12.4%, within a minute of it 60.2%. Beginnings with nothing to draw but their own step: 1.6%
+  U  two             26757 beginnings. Seconds to draw from: median 41 of 414. Chance that the draw is in the step of the onset 17.3%, within a minute of it 62.6%. Beginnings with nothing to draw but their own step: 2.1%
+  U  three or more   33377 beginnings. Seconds to draw from: median 33 of 414. Chance that the draw is in the step of the onset 21.5%, within a minute of it 63.3%. Beginnings with nothing to draw but their own step: 3.6%
+
+split. The silence at 5% in U, 2,000 studies, seeds 10000 to 11999. Points of the share of active steps, summed over all beginnings.
+The middle of the band of G is the mean over the seconds it can draw, counted exactly and not drawn.
+
+  the score moves                                                   -1.32
+  the middle of the band of G moves                                 -0.63
+    with the seconds to draw from held as before the silence        -0.51
+    the rest, from the change of the seconds to draw from           -0.12
+  the part with the seconds held, by where the drawn step lies, and the share of draws there
+    the onset step itself      -0.27    17.4%
+    1 to 12 steps before it    -0.20    22.4%
+    1 to 6 steps after it      -0.13    16.6%
+    7 to 24 steps after it     +0.09    13.0%
+    further away               -0.00    30.6%
+  recordings of a study in which a listener was silenced: at their beginnings the draw is the onset step itself in 19.1% (106466 beginnings)
+
+agree. The first program (output.txt) and the second (recount.txt), as they are kept.
+
+  With the seeds of the plan: 384 counts of studies found at p <= .05 in both outputs, 96 of them with nothing there. Not the same: 2.
+  Found at a true 5%, with a response: 288 lines in both, 186 of them with a cut-off here. Not the same: 0.
+  Gained and lost against U, study by study: 348 pairs in both outputs. Not the same: 2.
+    ('Q+', 'silence at 5%', 'C'): here (1939, 813) None, second program (1938, 813) None
+    ('Q+', 'silence at 5%', 'rule C'): here (1850, None) None, second program (1849, None) None
+    ('Q+', 'silence at 5%', 'C', 'page'): here (1939, 813) (1198, 33), second program (1938, 813) (1197, 33)
+    ('Q+', 'silence at 5%', 'rule C', 'page'): here (1850, None) (1162, 19), second program (1849, None) (1161, 19)
+  With its own seeds, found at p <= .05: 384 shares in both outputs. Standard errors apart: above 2 in 14, above 3 in 0. Of 384 separate fair draws about 17 and 1.0 are expected.
+    2.47  R    silence at 10%   E     here   448  second program   521
+    2.47  R    exchange at 30%  D     here  2251  second program  2374
+    2.38  Q-   nothing there    E2    here   855  second program   781
+    2.36  U    nothing there    E2    here   826  second program   753
+    2.25  U    nothing there    F:E2  here    85  second program   116
+    2.24  M+1  nothing there    E2    here   706  second program   639
+    2.22  Q+   nothing there    E2    here   787  second program   719
+    2.22  R    exchange at 30%  C     here   290  second program   344
+  With its own seeds, found at a true 5%: 186 shares in both outputs. Standard errors apart: above 2 in 79, above 3 in 49. Of 186 separate fair draws about 8 and 0.5 are expected.
+    14.68  M+1  silence at 10%   C     here  1576  second program  2283
+    11.36  M+1  silence at 5%    C     here   544  second program   946
+    7.95  Q-   silence at 10%   F:A   here  3105  second program  3481
+    7.35  Q-   silence at 10%   B     here  2976  second program  3330
+    5.84  M+1  exchange at 30%  C     here   130  second program   240
+    5.60  Q-   silence at 5%    F:A   here   628  second program   825
+    5.28  U    silence at 10%   F:A   here  4105  second program  4298
+    5.15  M+1  silence at 5%    E     here   480  second program   339

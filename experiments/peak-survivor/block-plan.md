@@ -1,0 +1,5 @@
+# Does one high-volume block account for pooled accuracy?
+
+After seeing 35 correct in 53 earlier-visibility decisions but only 46.6% equal-evening accuracy, keep the same [disjoint recording blocks](transfer-plan.md). Report equal ten-minute block means of receiver correctness averaged first within an event. Omit each block and inspect both equal-block and pooled-window accuracies. Repeat in evenings absent from the matched sample. Report the largest number of decisions sharing one block.
+
+Use exact sign flips of the block-level advantage of earlier visibility over projected arrival order on the same decided windows. Compare the observed equally weighted sum of within-block differences to every assignment of one common sign per block, counting ties in the upper tail. Compute with rational arithmetic and a frequency table of reachable sums. Also flip evenings rather than blocks using equal-event means within evenings. These are descriptive symmetry diagnostics. Blocks can share animals, geometry and selection. No claim of random assignment, exchangeability or a passed transfer test.

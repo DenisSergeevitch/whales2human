@@ -1,0 +1,86 @@
+examples.py
+sign, q, measured X, projected X 1 1/2 1.456477 0.585138
+sign, q, measured X, projected X -1 51/100 -0.441833 0.0
+
+score.py
+links 461 {'repeated endpoint': 6, 'invalid row': 12, 'no panel': 10} kept 433 lists 43
+078 {'kept': 8, 'spacing': 3}
+090 {'kept': 100, 'spacing': 105}
+091 {'kept': 18, 'spacing': 37}
+119 {'kept': 62, 'spacing': 15}
+date n, Y ties, X ties, median abs ms, A (-3, 0, 3, projected), M (-3, 0, 3)
+078 8 0 0 0.2591 0.50000 0.50000 0.75000 0.50000 0.62500 0.25000 0.75000
+090 100 2 0 0.1958 0.58000 0.44000 0.49000 0.44000 0.57000 0.46000 0.40000
+091 18 0 0 0.1335 0.38889 0.72222 0.27778 0.72222 0.38889 0.66667 0.33333
+119 62 5 0 0.0997 0.42742 0.45968 0.47581 0.45968 0.41129 0.52419 0.45968
+omit None A and M, actual, mean shifted, gain 0.53047 0.48624 0.04424 0.47522 0.49227 -0.01706
+omit 078 A and M, actual, mean shifted, gain 0.54063 0.43998 0.10065 0.55029 0.42720 0.12309
+omit 090 A and M, actual, mean shifted, gain 0.56063 0.46998 0.09065 0.48029 0.49470 -0.01441
+omit 091 A and M, actual, mean shifted, gain 0.46656 0.53720 -0.07065 0.41140 0.53599 -0.12460
+omit 119 A and M, actual, mean shifted, gain 0.55407 0.49778 0.05630 0.45889 0.51120 -0.05231
+Gate False
+grouped 3 0.47062 0.51360 0.53657 0.51360
+first 078 4 0.50000 0.25000 1.00000 0.25000
+first 090 41 0.69512 0.47561 0.45122 0.47561
+first 091 9 0.55556 0.77778 0.22222 0.77778
+first 119 23 0.50000 0.54348 0.50000 0.54348
+first equal dates 0.56267 0.51172 0.54336 0.51172
+unique 078 1 1.00000 1.00000 1.00000 1.00000
+unique 090 100 0.58000 0.44000 0.49000 0.44000
+unique 091 18 0.38889 0.72222 0.27778 0.72222
+unique 119 62 0.42742 0.45968 0.47581 0.45968
+unique equal dates 0.59908 0.65547 0.56090 0.65547
+equal 078 8 0.50000 0.50000 0.75000 0.50000
+equal 090 96 0.56250 0.44792 0.50000 0.44792
+equal 091 17 0.41176 0.76471 0.23529 0.76471
+equal 119 62 0.42742 0.45968 0.47581 0.45968
+equal equal dates 0.47542 0.54307 0.49028 0.54307
+changed, flipped, second zero 2 2 0
+second 078 8 0.50000 0.50000 0.75000 0.50000 0.25000
+changed, flipped, second zero 28 26 0
+second 090 100 0.58000 0.44000 0.49000 0.44000 0.43000
+changed, flipped, second zero 6 6 0
+second 091 18 0.38889 0.72222 0.27778 0.72222 0.38889
+changed, flipped, second zero 20 15 0
+second 119 62 0.42742 0.45968 0.47581 0.45968 0.46774
+second equal dates 0.47408 0.53047 0.49840 0.53047 0.38416
+changed, flipped, second zero 2 2 0
+equal-second 078 8 0.50000 0.50000 0.75000 0.50000 0.25000
+changed, flipped, second zero 27 25 0
+equal-second 090 96 0.56250 0.44792 0.50000 0.44792 0.42708
+changed, flipped, second zero 6 6 0
+equal-second 091 17 0.41176 0.76471 0.23529 0.76471 0.41176
+changed, flipped, second zero 20 15 0
+equal-second 119 62 0.42742 0.45968 0.47581 0.45968 0.46774
+equal-second equal dates 0.47542 0.54307 0.49028 0.54307 0.38915
+
+choice.py
+links 461 {'repeated endpoint': 6, 'invalid row': 12, 'no panel': 10} kept 433 lists 43
+078 {'kept': 8, 'spacing': 3}
+090 {'kept': 100, 'spacing': 105}
+091 {'kept': 18, 'spacing': 37}
+119 {'kept': 62, 'spacing': 15}
+units connected calls
+078 triples 8 units 8 all first 8 all second 4 twice agreements
+090 triples 100 units 168 all first 88 all second 86 twice agreements
+091 triples 18 units 34 all first 26 all second 14 twice agreements
+119 triples 62 units 78 all first 57 all second 58 twice agreements
+independent triple endpoints 0.24032706093189965 0.6333781362007168
+omit None threshold costs 24 1 1 1 ranges 0.261456 0.611765 -0.285618 0.144359
+omit 078 threshold costs 14 2 0 2 ranges 0.306941 0.649020 -0.214158 0.234146
+omit 090 threshold costs 8 1 0 2 ranges 0.251941 0.609020 -0.297491 0.152479
+omit 091 threshold costs None 0 21 0 ranges 0.218978 0.574946 -0.325269 0.062849
+omit 119 threshold costs 14 1 0 1 ranges 0.267963 0.614074 -0.305556 0.127963
+checked witnesses, agreement/gain at both constants 59201/111600 4937/111600 5359/13950 -367/2400
+units separate links
+078 triples 8 units 14 all first 8 all second 4 twice agreements
+090 triples 100 units 168 all first 88 all second 86 twice agreements
+091 triples 18 units 34 all first 26 all second 14 twice agreements
+119 triples 62 units 78 all first 57 all second 58 twice agreements
+independent triple endpoints 0.24032706093189965 0.6333781362007168
+omit None threshold costs 24 1 1 1 ranges 0.261456 0.611765 -0.285618 0.144359
+omit 078 threshold costs 14 2 0 2 ranges 0.306941 0.649020 -0.214158 0.234146
+omit 090 threshold costs 8 1 0 2 ranges 0.251941 0.609020 -0.297491 0.152479
+omit 091 threshold costs None 0 21 0 ranges 0.218978 0.574946 -0.325269 0.062849
+omit 119 threshold costs 14 1 0 1 ranges 0.267963 0.614074 -0.305556 0.127963
+checked witnesses, agreement/gain at both constants 59201/111600 4937/111600 5359/13950 -367/2400

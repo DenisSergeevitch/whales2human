@@ -1,0 +1,100 @@
+Single animal example: 638 m, gap 60 s, original 450 m, doubled speed 600 m, primary threshold 1647.4 m
+Same test rows in both tables: True
+depth-ahead/whales.csv 1714 complete test rows, 0 incomplete
+Original, 0 excluded
+  all: 3081 pairs, 634 later, 50 days
+    score +0.279571 (+0.215536, +0.413398), 0 undefined
+    heaviest ble50820180910, 273/634 later tracks
+    omit one contributing day, +0.259878 to +0.332869
+  without two dates: 394 pairs, 234 later, 48 days
+    score +0.309633 (+0.156396, +0.457813), 0 undefined
+  less hour and place: 1614 pairs, 403 later, 41 days
+    score +0.251457 (+0.169520, +0.470917), 0 undefined
+  three lower limits positive: True
+  same file: 858 pairs, 314 later, 41 days
+    score +0.322381 (+0.210226, +0.456652), 0 undefined
+  different files: 2223 pairs, 432 later, 30 days
+    score +0.232640 (+0.171365, +0.405345), 0 undefined
+  under 12 min: 2214 pairs, 544 later, 47 days
+    score +0.311027 (+0.218192, +0.429103), 0 undefined
+  12 min or more: 867 pairs, 280 later, 20 days
+    score +0.137096 (+0.080337, +0.416148), 0 undefined
+Duration, 1875 excluded
+  all: 1206 pairs, 362 later, 35 days
+    score +0.177722 (+0.070327, +0.402096), 0 undefined
+    heaviest ble50820180910, 177/362 later tracks
+    omit one contributing day, +0.121995 to +0.300768
+  without two dates: 125 pairs, 100 later, 33 days
+    score +0.224393 (-0.016009, +0.478729), 0 undefined
+  less hour and place: 643 pairs, 215 later, 25 days
+    score +0.196279 (+0.116573, +0.448407), 0 undefined
+  three lower limits positive: False
+  same file: 451 pairs, 204 later, 29 days
+    score +0.265021 (+0.151122, +0.471630), 0 undefined
+  different files: 755 pairs, 203 later, 14 days
+    score +0.077829 (-0.104478, +0.381045), 0 undefined
+  under 12 min: 929 pairs, 325 later, 31 days
+    score +0.200193 (+0.077981, +0.425968), 0 undefined
+  12 min or more: 277 pairs, 116 later, 10 days
+    score +0.151452 (-0.002780, +0.507495), 0 undefined
+  example rows 2344, 2346, ble508, 20180625T112934, 20180625T112934, gap 108 s, lengths 231 and 178 s, distance 623.8 m, threshold 1612.5 m
+Universal, 2419 excluded
+  all: 662 pairs, 224 later, 18 days
+    score +0.172890 (-0.155890, +0.389070), 0 undefined
+    heaviest ble50820180910, 114/224 later tracks
+    omit one contributing day, +0.079590 to +0.262216
+  without two dates: 59 pairs, 49 later, 16 days
+    score -0.019870 (-0.359548, +0.294383), 0 undefined
+  less hour and place: 358 pairs, 138 later, 12 days
+    score +0.161601 (+0.070299, +0.383346), 0 undefined
+  three lower limits positive: False
+Radial, 2902 excluded
+  all: 179 pairs, 120 later, 17 days
+    score +0.174734 (-0.101649, +0.436463), 0 undefined
+    heaviest ble50820180910, 61/120 later tracks
+    omit one contributing day, +0.083939 to +0.301558
+  without two dates: 24 pairs, 22 later, 15 days
+    score +0.075733 (-0.338647, +0.510601), 0 undefined
+  less hour and place: 120 pairs, 85 later, 13 days
+    score +0.039330 (-0.105912, +0.596188), 0 undefined
+  three lower limits positive: False
+5 m/s, 2776 excluded
+  all: 305 pairs, 134 later, 11 days
+    score +0.282626 (-0.079761, +0.473902), 0 undefined
+    heaviest ble50820180910, 70/134 later tracks
+    omit one contributing day, +0.226290 to +0.369518
+  without two dates: 25 pairs, 22 later, 9 days
+    score +0.224649 (-0.490083, +0.594171), 0 undefined
+  less hour and place: 163 pairs, 84 later, 8 days
+    score +0.150034 (+0.042497, +0.632712), 1 undefined
+  three lower limits positive: False
+No spare, 1576 excluded
+  all: 1505 pairs, 439 later, 40 days
+    score +0.196314 (+0.101717, +0.399705), 0 undefined
+    heaviest ble50820180910, 197/439 later tracks
+    omit one contributing day, +0.158137 to +0.310422
+  without two dates: 193 pairs, 144 later, 38 days
+    score +0.275254 (+0.069608, +0.466176), 0 undefined
+  less hour and place: 798 pairs, 263 later, 32 days
+    score +0.188432 (+0.094781, +0.440666), 0 undefined
+  three lower limits positive: True
+1,000 m spare, 2305 excluded
+  all: 776 pairs, 227 later, 15 days
+    score +0.222736 (-0.134653, +0.404629), 0 undefined
+    heaviest ble50820180910, 123/227 later tracks
+    omit one contributing day, +0.148616 to +0.304419
+  without two dates: 49 pairs, 41 later, 13 days
+    score +0.056522 (-0.389901, +0.320198), 0 undefined
+  less hour and place: 410 pairs, 140 later, 9 days
+    score +0.208869 (+0.100651, +0.378209), 0 undefined
+  three lower limits positive: False
+No sound delay, 1870 excluded
+  all: 1211 pairs, 362 later, 35 days
+    score +0.178040 (+0.069754, +0.403307), 0 undefined
+    heaviest ble50820180910, 177/362 later tracks
+    omit one contributing day, +0.121584 to +0.302125
+  without two dates: 125 pairs, 100 later, 33 days
+    score +0.224393 (-0.016009, +0.478729), 0 undefined
+  less hour and place: 645 pairs, 215 later, 25 days
+    score +0.197673 (+0.117606, +0.449044), 0 undefined
+  three lower limits positive: False

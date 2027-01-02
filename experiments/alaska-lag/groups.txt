@@ -1,0 +1,15 @@
+hours recorded
+    2011 2012 2013 2014 2015 2017 2018 2019
+AB    NA   NA   NA   NA   NA 3319   NA   NA
+CB  4125 6985 6238 8742 5952 5841 3978 3680
+KOA   NA   NA   NA   NA   NA   NA   NA 3738
+PT    NA 2712 8402 5090   NA   NA   NA   NA
+QN    NA   NA 2667 5238 5514 3307   NA   NA
+hours with Social Groups
+    2011 2012 2013 2014 2015 2017 2018 2019
+AB    NA   NA   NA   NA   NA   20   NA   NA
+CB    24   66   21    0    4   31   18    0
+KOA   NA   NA   NA   NA   NA   NA   NA   91
+PT    NA   66  174   80   NA   NA   NA   NA
+QN    NA   NA  105   40   95   71   NA   NA
+2014 and 2015: 219 hours on 39 days of a site. The richest: QN 6/5/2015 207 pieces of five minutes

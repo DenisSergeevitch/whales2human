@@ -1,0 +1,18 @@
+141a labelled, min gap, below 2.2 33 2.128979 4
+a starts SC RC BUZZ SON 225 1522 448 297 pressure rows, max speed 1406 2.380362
+b starts SC RC BUZZ SON 140 1200 388 295 pressure rows, max speed 1254 2.293728
+fewest changes 12
+a 205 minimum gap 2.2
+b 150 minimum gap 2.2
+same keep cue 23
+a 204 minimum gap 2.2
+b 151 minimum gap 2.2
+issue 8688 b27 a17 controls 2
+issue 8692 b28 a17 controls 2
+issue 8734 b36 a23 controls 1
+issue 8740 b38 a23 controls 2
+issue 8766 b41 a26 controls 1
+issue 8772 b43 a26 controls 1
+issue 20650 b85 a54 controls 11
+issue 20658 b86 a54 controls 14
+matched, hits, uses, control %, same-b control % 86 8 775 3.41224 1.16279

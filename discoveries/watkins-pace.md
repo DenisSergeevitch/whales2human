@@ -27,6 +27,8 @@ The intervals describe resampling variability across seven observed archive year
 
 The unchanged rule failed its original equal-year comparison in the [Balearic follow-up](balearic-pace.md), with 66.67 ms error versus 60.94 ms for last-gap persistence and 60.92 ms for the early mean. A separate model motivated by Watkins and locked before inspecting the Balearic outcomes also failed its comparison against the constant training median.
 
+A [chronological calibration audit](../experiments/watkins-past-year-median/README.md) used previous Watkins years to forecast 1,073 already scored codas on 10 dates. Using all earlier years gave 33.44 ms mean absolute error versus 32.64 ms for the fixed Dominica median. Using only the previous observed year gave 32.56 ms. The audit missed its planned 5% gain.
+
 [PR #28](https://github.com/DenisSergeevitch/whales2human/pull/28) asks a different question about reaching seven clicks. Its Caribbean and Balearic sources may share underlying recording families with these IDcall subsets.
 
 ## Sources and use

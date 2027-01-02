@@ -1,0 +1,66 @@
+period 1 MTT count SHA256 1396087 baa922d0a2e4a2f7c0047c0819b048bd616569119664a9595ee8e3cf0985810a
+all runs, annotated length >=3 200557 6140
+1 stable 1 eligible groups sampled 445 4 4
+1 stable 3 eligible groups sampled 2926 126 20
+1 main 1 eligible groups sampled 445 4 4
+1 main 3 eligible groups sampled 2926 126 20
+1 strict 1 eligible groups sampled 445 4 4
+1 strict 3 eligible groups sampled 2926 126 20
+1 as1 1 eligible groups sampled 451 4 4
+1 as1 3 eligible groups sampled 2926 126 20
+1 as3 1 eligible groups sampled 445 4 4
+1 as3 3 eligible groups sampled 2932 126 20
+verified columns and feature SHA256 25 38a1f5ecd6477429935eb34e23a1aebf843b788fd854b72d3693998f794ee568
+period 2 MTT count SHA256 1908268 0b924a4d4e5eb0cc1315e0750e29dd619952f96d9578b4dd22a9630d85ab995e
+all runs, annotated length >=3 229784 4901
+2 stable 1 eligible groups sampled 877 13 13
+2 stable 3 eligible groups sampled 1036 71 20
+2 main 1 eligible groups sampled 877 13 13
+2 main 3 eligible groups sampled 1043 71 20
+2 strict 1 eligible groups sampled 877 13 13
+2 strict 3 eligible groups sampled 1036 71 20
+2 as1 1 eligible groups sampled 885 14 14
+2 as1 3 eligible groups sampled 1043 71 20
+2 as3 1 eligible groups sampled 877 13 13
+2 as3 3 eligible groups sampled 1054 73 20
+verified columns and feature SHA256 35 0959c45eb72866a56e42ef9cf9706f2039b13e48a9ba0978e467b295584613ae
+development passed
+period 3 MTT count SHA256 2886978 7ff0ec64283293b59857715c42b8babfd7444eb8a1bcb3bf8984c5f7c73486cb
+all runs, annotated length >=3 275510 1558
+3 stable 1 eligible groups sampled 111 1 1
+3 stable 3 eligible groups sampled 454 57 20
+3 main 1 eligible groups sampled 111 1 1
+3 main 3 eligible groups sampled 460 57 20
+3 strict 1 eligible groups sampled 111 1 1
+3 strict 3 eligible groups sampled 454 57 20
+3 as1 1 eligible groups sampled 111 1 1
+3 as1 3 eligible groups sampled 460 57 20
+3 as3 1 eligible groups sampled 111 1 1
+3 as3 3 eligible groups sampled 460 57 20
+verified columns and feature SHA256 21 75049b74e483b92e53b5b8cd7fad290038e3a5d949688894a2f2dd746f3ae6bb
+columns recall 1 (timing, +MSP, +MPP), recall 3, mean, MSP gain, MPP gain
+stable fit test groups 57 21 21
+code 1 n correct by model 1 0 1 0
+code 3 n correct by model 20 16 17 17
+observed 0.000000 1.000000 0.000000 0.800000 0.850000 0.850000 0.400000 0.925000 0.425000 0.525000 -0.500000
+insufficient groups for uncertainty
+main fit test groups 57 21 21
+code 1 n correct by model 1 0 1 0
+code 3 n correct by model 20 16 17 17
+observed 0.000000 1.000000 0.000000 0.800000 0.850000 0.850000 0.400000 0.925000 0.425000 0.525000 -0.500000
+insufficient groups for uncertainty
+strict fit test groups 57 21 21
+code 1 n correct by model 1 0 1 0
+code 3 n correct by model 20 16 17 17
+observed 0.000000 1.000000 0.000000 0.800000 0.850000 0.850000 0.400000 0.925000 0.425000 0.525000 -0.500000
+insufficient groups for uncertainty
+as1 fit test groups 58 21 21
+code 1 n correct by model 1 0 1 1
+code 3 n correct by model 20 15 17 17
+observed 0.000000 1.000000 1.000000 0.750000 0.850000 0.850000 0.375000 0.925000 0.925000 0.550000 0.000000
+insufficient groups for uncertainty
+as3 fit test groups 57 21 21
+code 1 n correct by model 1 0 1 0
+code 3 n correct by model 20 16 17 17
+observed 0.000000 1.000000 0.000000 0.800000 0.850000 0.850000 0.400000 0.925000 0.425000 0.525000 -0.500000
+insufficient groups for uncertainty

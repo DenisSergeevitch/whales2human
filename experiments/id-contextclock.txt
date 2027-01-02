@@ -1,0 +1,26 @@
+rows/days/valid/named/valid named 4116 78 4112 1537 1533
+repeated gaps/workbook keys/absent/multiple S01/unique links/unique numbers 4 4 0 4 4112 4112
+dswp-2014-2016-retagged-maor-2025.csv unique keys/overlap/REC covered of 3933 0 214 219
+retagged.csv unique keys/overlap/REC covered of 3933 0 214 219
+codamd.csv unique keys/overlap/REC covered of 1375 0 0 219
+unmapped REC names/rows/undated matches ['sw061b002', 'sw061b003', 'sw061b004', 'sw100b002', 'sw100b003'] 967 0
+IPI years [2015, 2016, 2022, 2023]
+range(1, 363) blind/duplicate/disagree/unique/eligible/named 257 0 0 257 257 231
+range(777, 817) blind/duplicate/disagree/unique/eligible/named 13 0 0 13 13 13
+max linked duration 1.4573
+panel rows named IDs dates components mixedDayNamed afterFirstDayNamed
+valid 4112 1533 15 38 185 220 1533
+linked 270 244 8 10 185 0 244
+ordered 25 23 5 4 13 0 23
+ordered-namedPeer 23 21 5 4 11 0 21
+2005-01-23 18 16 4 1 8 0 16
+2005-02-01 1 1 1 1 1 0 1
+2005-02-03 5 5 2 1 3 0 5
+2005-02-18 1 1 1 1 1 0 1
+ordered named target counts [('5130', 1), ('5560', 5), ('5561', 5), ('5703', 9), ('5727', 3)]
+direct 11 10 4 3 6 0 10
+direct-namedPeer 10 9 4 3 5 0 9
+2005-01-23 8 7 2 1 4 0 7
+2005-02-03 2 2 2 1 1 0 2
+2005-02-18 1 1 1 1 1 0 1
+direct named target counts [('5560', 1), ('5561', 1), ('5703', 6), ('5727', 2)]

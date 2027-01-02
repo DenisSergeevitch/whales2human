@@ -1,0 +1,12 @@
+the person marked sperm whale: the rule hears a sperm whale in 213 of 215 files, 99.1% (97.5 to 100.0 if the days are drawn again), every day alike 99.2%. On 17 of 17 days. Under 290 s: 0. A train, but the station knocks: 2
+the person marked dolphins: the rule hears a sperm whale in 39 of 175 files, 22.4% (13.2 to 32.1 if the days are drawn again), every day alike 18.2%. On 8 of 15 days. Under 290 s: 1. A train, but the station knocks: 6
+the person marked humpback or fin whale: the rule hears a sperm whale in 56 of 200 files, 28.1% (9.9 to 46.7 if the days are drawn again), every day alike 26.3%. On 7 of 14 days. Under 290 s: 1. A train, but the station knocks: 3
+the person marked ship: the rule hears a sperm whale in 9 of 20 files, 45.0% (26.7 to 61.9 if the days are drawn again), every day alike 44.3%. On 5 of 7 days. Under 290 s: 0. A train, but the station knocks: 0
+the person marked nothing: the rule hears a sperm whale in 287 of 900 files, 31.9% (23.7 to 40.7 if the days are drawn again), every day alike 31.0%. On 28 of 29 days. Under 290 s: 0. A train, but the station knocks: 11
+files marked with nothing: the rule hears a sperm whale in at most 1432 of all 4,182, 34.24% (one-sided 95% limit)
+THE PLAN, at most 2% of the files with nothing, by this limit: not held
+THE PLAN, at most 17 of the 175 with dolphins: not held
+THE PLAN, 151 or more of the 215 with sperm whales: held
+sperm whales alone, by the number of clicks in the person's table: 156 to 231 clicks 64 of 65, 233 to 400 clicks 63 of 63, 404 to 2828 clicks 61 of 61
+with dolphins: 25 of 26. Without 16 April, the day with most files: 158 of 160
+weighted to all files of the table: of 100 in which the rule hears a sperm whale the person marked one in about 13

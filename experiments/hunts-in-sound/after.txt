@@ -1,0 +1,56 @@
+1. QUESTION 1 FOR PARTS OF THE ROWS (every forecast alike, and every tag alike)
+   all, as in result.txt: 112 forecasts from 75 rows of 22 tags, 50% against 95%, -45 (-65 to -25) and -49 (-65 to -28): THE DIFFERENCE STAYS
+   laid as loud from click to click as T-3250 made its calls: 58 forecasts from 58 rows of 18 tags, 50% against 94%, -44 (-67 to -22) and -51 (-78 to -16): THE DIFFERENCE STAYS
+   laid with the loudness of a real hunting row, stretched: 54 forecasts from 54 rows of 19 tags, 50% against 96%, -46 (-66 to -26) and -45 (-67 to -19): THE DIFFERENCE STAYS
+   rows that were not cut: 88 forecasts from 61 rows of 20 tags, 61% against 94%, -33 (-54 to -16) and -39 (-56 to -21): THE DIFFERENCE STAYS
+   without the tag with most sure forecasts (sw21_211a, 47): 110 forecasts from 74 rows of 21 tags, 51% against 95%, -45 (-65 to -24) and -49 (-65 to -29): THE DIFFERENCE STAYS
+   without the recorder with most sure forecasts (dep03_s1, 64): 87 forecasts from 61 rows of 19 tags, 49% against 94%, -45 (-69 to -23) and -52 (-78 to -23): THE DIFFERENCE STAYS
+   every row counted once, the mean of its layings: 75 rows, -42
+   with any one of the 22 tags left out: THE DIFFERENCE STAYS 22
+   beside the calls that we laid ourselves, read by the same program: 72 forecasts from 50 rows of 17 tags, 51% against 89%, -38 (-60 to -20) and -51 (-68 to -33): THE DIFFERENCE STAYS
+
+2. WHICH WRONG FORECASTS LOOK RIGHT AFTER THE MICROPHONE?
+   laid as loud from click to click as T-3250 made its calls: 1 of 85
+   laid with the loudness of a real hunting row, stretched: 11 of 93
+   first nine clicks 22 to 28 dB over the noise: 4 of 53
+   first nine clicks 28 to 33 dB over the noise: 7 of 61
+   first nine clicks 33 or more dB over the noise: 1 of 64
+   178 wrong ones come from 104 different rows, the 313 sure forecasts as read from 213. 20 right ones come from rows without a sure forecast before the microphone
+   100 rows have a sure forecast in both of their layings. In 90 the word is the same, 35 times right. With the two places at different recorders it is 83 of 89 (@sergey-nechaev found this in rows.csv)
+
+3. HOW MANY OF THE ROWS OF T-3250 CAN BE HUNTING ROWS LIKE THESE? If all of its wrong forecasts were hunting rows, and no call was ever wrong:
+   51 of 846 are wrong. Every tag alike: 91 hunting rows, 11% (9% to 15%). All rows together: 104
+   our hunting rows as read, 9 to 12 clicks: W01 is right in 28 of 28
+   our hunting rows as read, 13 to 25: W01 is right in 38 of 51
+   our hunting rows as read, more than 25: W01 is right in 93 of 234
+   rows of T-3250 of more than 25 clicks: right in 171 of 193, 89%. So at most 37 of them can be hunting rows like ours
+   the tags whose hunting rows end like calls, 10 sure forecasts or more: sw21_211a 42 of 47
+
+4. IF THE LOUDNESS CHANGES AT THE WIDE GAP. Practice sound
+   On the tags, all 646 hunting rows of S243C with a click after the one that ends the gap: the next clicks are louder than the nine before them in 64%, 3 dB louder or more in 41%, 3 dB fainter or more in 15%, 6 dB louder or more in 26%, 6 dB fainter or more in 10%, 10 dB louder or more in 11%, 10 dB fainter or more in 6%
+   On the tags, the 384 in which three or more follow, so that W01 is wrong: the next clicks are louder than the nine before them in 54%, 3 dB louder or more in 26%, 3 dB fainter or more in 17%, 6 dB louder or more in 13%, 6 dB fainter or more in 11%, 10 dB louder or more in 4%, 10 dB fainter or more in 7%
+   181 of these 384 go on with gaps of 100 ms or more: 14 get 10 dB louder or more, 2 get 20 dB louder or more, 11 get 10 dB fainter or more
+   13 of these 384 go on with gaps of 200 ms or more: 5 get 10 dB louder or more, 0 get 20 dB louder or more, 1 get 10 dB fainter or more
+   no change: W01 is right in 41% (25% to 58%) of 233, all rows together 42% | of 154 wrong before the microphone 2 look right | question 1, 64 rows of 19 tags: -46 (-65 to -25) and -43 (-64 to -17): THE DIFFERENCE STAYS
+   every row 3 dB fainter after the gap: W01 is right in 38% (24% to 53%) of 261, all rows together 44% | of 159 wrong before the microphone 6 look right | question 1, 72 rows of 22 tags: -44 (-64 to -24) and -44 (-70 to -20): THE DIFFERENCE STAYS
+   6 dB fainter: W01 is right in 58% (42% to 73%) of 256, all rows together 57% | of 147 wrong before the microphone 17 look right | question 1, 68 rows of 21 tags: -34 (-50 to -16) and -36 (-58 to -10): THE DIFFERENCE STAYS
+   10 dB fainter: W01 is right in 85% (74% to 95%) of 293, all rows together 85% | of 154 wrong before the microphone 70 look right | question 1, 79 rows of 21 tags: -6 (-15 to +4) and -7 (-16 to +4): THE MICROPHONE CAN MAKE IT
+   3 dB louder: W01 is right in 44% (29% to 60%) of 266, all rows together 48% | of 167 wrong before the microphone 12 look right | question 1, 72 rows of 22 tags: -45 (-67 to -25) and -45 (-69 to -19): THE DIFFERENCE STAYS
+   6 dB louder: W01 is right in 58% (43% to 72%) of 276, all rows together 67% | of 161 wrong before the microphone 40 look right | question 1, 72 rows of 21 tags: -31 (-49 to -15) and -26 (-46 to -5): OPEN
+   10 dB louder: W01 is right in 61% (47% to 76%) of 263, all rows together 67% | of 145 wrong before the microphone 41 look right | question 1, 76 rows of 22 tags: -26 (-42 to -11) and -23 (-40 to -2): OPEN
+   20 dB louder: W01 is right in 90% (82% to 97%) of 294, all rows together 91% | of 157 wrong before the microphone 86 look right | question 1, 79 rows of 22 tags: -3 (-12 to +7) and -1 (-11 to +12): THE MICROPHONE CAN MAKE IT
+   loudness of real hunting rows that go on at the same pace, lined up at the gap (lined_up.py): W01 is right in 46% (32% to 61%) of 234, all rows together 54% | of 150 wrong before the microphone 23 look right | question 1, 68 rows of 18 tags: -40 (-60 to -23) and -39 (-65 to -17): THE DIFFERENCE STAYS
+   rows with their own loudness (own_loudness.py): W01 is right in 42% (13% to 72%) of 90, all rows together 49% | of 56 wrong before the microphone 3 look right | question 1, 12 rows of 4 tags: -6 (-52 to +26) and -16 (-73 to +27): OPEN, too few
+   the same rows, as loud all along as their first nine clicks: W01 is right in 47% (19% to 75%) of 118, all rows together 58% | of 60 wrong before the microphone 4 look right | question 1, 23 rows of 6 tags: -7 (-53 to +11) and -16 (-54 to +12): OPEN, too few
+
+   What if only the whales that go on slowly change? The middle of the three gaps after the wide one tells how slowly
+   253 of our 577 hunting rows go on with three clicks or more. The gaps after the wide one, quarters: 31, 65, 115 ms
+   the 14 rows that go on with gaps of 300 ms or more get 20 dB louder: W01 is right in 46% (29% to 63%) of 238, all rows together 46% | of 155 wrong before the microphone 12 look right | question 1, 64 rows of 19 tags: -38 (-56 to -21) and -40 (-58 to -14): THE DIFFERENCE STAYS
+   the 19 rows that go on with gaps of 250 ms or more get 20 dB louder: W01 is right in 46% (30% to 64%) of 237, all rows together 47% | of 155 wrong before the microphone 14 look right | question 1, 64 rows of 19 tags: -34 (-55 to -15) and -37 (-57 to -11): THE DIFFERENCE STAYS
+   the 28 rows that go on with gaps of 200 ms or more get 20 dB louder: W01 is right in 52% (35% to 69%) of 234, all rows together 51% | of 155 wrong before the microphone 22 look right | question 1, 63 rows of 19 tags: -28 (-46 to -10) and -30 (-48 to -5): OPEN
+   the 41 rows that go on with gaps of 150 ms or more get 20 dB louder: W01 is right in 57% (40% to 73%) of 235, all rows together 56% | of 157 wrong before the microphone 31 look right | question 1, 63 rows of 20 tags: -20 (-36 to -5) and -23 (-43 to +0): OPEN
+   the 96 rows that go on with gaps of 100 ms or more get 20 dB louder: W01 is right in 76% (62% to 89%) of 220, all rows together 77% | of 157 wrong before the microphone 66 look right | question 1, 56 rows of 20 tags: -8 (-23 to +4) and -4 (-16 to +8): THE MICROPHONE CAN MAKE IT
+   the 41 rows that go on with gaps of 150 ms or more get 10 dB louder: W01 is right in 49% (33% to 65%) of 237, all rows together 50% | of 156 wrong before the microphone 20 look right | question 1, 66 rows of 21 tags: -29 (-47 to -14) and -29 (-49 to -7): OPEN
+   the 96 rows that go on with gaps of 100 ms or more get 10 dB louder: W01 is right in 55% (39% to 70%) of 219, all rows together 61% | of 141 wrong before the microphone 34 look right | question 1, 61 rows of 20 tags: -25 (-43 to -11) and -18 (-43 to -0): OPEN
+   the 41 rows that go on with gaps of 150 ms or more get 10 dB fainter: W01 is right in 56% (40% to 72%) of 233, all rows together 54% | of 158 wrong before the microphone 26 look right | question 1, 63 rows of 20 tags: -23 (-40 to -8) and -26 (-47 to -3): OPEN
+   the 96 rows that go on with gaps of 100 ms or more get 10 dB fainter: W01 is right in 70% (55% to 84%) of 222, all rows together 69% | of 159 wrong before the microphone 50 look right | question 1, 59 rows of 20 tags: -14 (-29 to -3) and -7 (-20 to +6): OPEN

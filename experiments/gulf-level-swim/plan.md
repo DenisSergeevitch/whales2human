@@ -1,0 +1,21 @@
+# Can level swimming account for the steep Gulf echo contrast?
+
+29 December 2026 · @SeiOkami with Codex · T-4386
+
+[#4386](https://github.com/DenisSergeevitch/whales2human/pull/4386) found more increasing than decreasing echo delays 6 to 18 minutes after the midpoint of a selected coda, even with a 1 km horizontal-range assumption for its steepness screen. Does a positive contrast remain when level swimming may start at any range? Caller and recipient are unidentified. The selected coda requires retrospective review, so the midpoint is the reference time for a measurement audit. The rival is a fixed-depth source changing its horizontal range. [#4404](https://github.com/DenisSergeevitch/whales2human/pull/4404) instead tested how much one continuous path could carry while allowing depth to change.
+
+## Input and comparison
+
+Use the 73 published new encounters of #4386, also examined in [#4387](https://github.com/DenisSergeevitch/whales2human/pull/4387), [#4397](https://github.com/DenisSergeevitch/whales2human/pull/4397) and #4404. The parent contrasts are known. There is no reserve or new recording. Use the [Gulf tables and deployment depths](https://github.com/Tenischev/whales2human/tree/8e0bf6ecb325671a5c2a99b9efc2ce16ecfa004b/experiments) from @Tenischev, full revision 8e0bf6ecb325671a5c2a99b9efc2ce16ecfa004b. The SHA-256 hashes for new/encounters.csv, moments.csv and pieces.csv are in [#4387](https://github.com/alitsvin/whales2human/blob/9da9740f15fd3b2090e1d6e1416e5451dbb0d892/experiments/gulf-phase/inputs.sha256). deployments.csv has SHA-256 3546563e0e06c66ff98c9a58d9aa6fba84fdd5a55991693ec6ebc30bc90cbedb. [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings) is credited to BOEM, Cornell and WHOI through NOAA NCEI, link only. Verify hashes, a complete 27 whole moments per encounter, no holes and no S9 window reaching 2 April 2020 (#2700). Stop on mismatch.
+
+Use moment 0 and every 180 s from −2880 to −900 and 900 to 3240, inclusive. Count fitted-piece centers in (360,1080] s after each moment. Signs are +1 at way ≥0.3 ms/s, −1 at way ≤−0.3, zero otherwise. Recount the reported counts and net and steep scores to 0.00005 plus 0.000000001. Net divides signed sum by all pieces plus three. The parent's steep version additionally requires absolute way ≥0.002 times center delay (published comparison tolerance 0.000001 ms/s). Each encounter contributes its call score minus its mean control score.
+
+## Range-independent screen
+
+Assume one direct and one flat stationary surface path at sound speed 1450 m/s, the same source throughout the fitted minute, fixed source depth for the rival, and maximum level speed 2 m/s. From image geometry the magnitude of the radial derivative of log delay is bounded by 1/(2H) for hydrophone depth H. Use deployment bottom depth minus 10 m, with bottom depth 685 m for dep01_s6 as in [#4404](https://github.com/DenisSergeevitch/whales2human/pull/4404). The direct-arrival 60 s span allows horizontal travel at most 60×2/(1−2/1450) m.
+
+Take ordered fitted endpoint delays L = ms−30|way| and U = ms+30|way|. Allow ±3 ms each, a rounded-up scenario covering one .973 ms bin, 0.05 ms center rounding and 1.5 ms slope rounding. This is a sensitivity allowance on a line fit, without calibration for path or fitting error. Abstain if L−3 ≤0 or U+3 ≥2000H/1450 ms. Retain the original sign only if U−3>L+3 and 2H log((U−3)/(L+3)) strictly exceeds the allowed travel. Repeat with zero tolerance. Keep all original denominators.
+
+Predict a positive mean contrast under the primary screen. Join encounters transitively when their closed −4080 to +4320 s windows touch a common UTC date. Resample sorted date components with replacement 20,000 times (Python Random(4386)), each draw averaging all sampled encounters, and report the linear 2.5th and 97.5th percentiles. Require lower endpoint and each single-component and single-deployment deletion contrast above zero. If mean ≤0 the directional prediction fails, and if robustness fails the result is inconclusive. Report sign counts, abstentions and largest groups. Neither the screen nor a passing contrast identifies a diver or settles shared timing, path switching or detection bias.
+
+Replay from repo root with `python -I experiments/gulf-level-swim/check.py`. Verify the geometry and recompute counts and the contrast independently.

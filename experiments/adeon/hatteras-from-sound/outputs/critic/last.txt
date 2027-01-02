@@ -1,0 +1,14 @@
+planned tracks with a noise direction 524 within 15 deg 119
+without a track on noise                  +0.155 (-0.183 to +0.610) 163 pairs 18 days 10 >0 worth 6.5 exact signs p 0.4153
+with one                                  +0.689 (+0.271 to +0.845) 72 pairs 14 days 11 >0 worth 4.6 exact signs p 0.0457
+stricter tracks with a noise direction 388 within 15 deg 80
+without a track on noise                  +0.353 (-0.037 to +0.735) 51 pairs 11 days 8 >0 worth 4.8 exact signs p 0.1348
+with one                                  +0.723 (+0.329 to +0.861) 29 pairs 8 days 6 >0 worth 3.7 exact signs p 0.0469
+page HAT: x1.73 (1.70-1.75) -> +0.045 to +1.162; low end over seeds +0.039 to +0.056
+planned: x1.59 (1.56-1.69) -> -0.299 to +0.888; low end over seeds -0.339 to -0.285
+stricter: x1.75 (1.70-1.79) -> -0.100 to +0.954; low end over seeds -0.114 to -0.084
+swap A: x1.72 (1.68-1.78) -> +0.194 to +1.000; low end over seeds +0.181 to +0.203
+swap B: x1.72 (1.66-1.77) -> -0.014 to +0.809; low end over seeds -0.027 to -0.000
+AMAR381 high band with a direction 84 ; at -40 to -28: 15 {'20181003': 9, '20181007': 2, '20180715': 1, '20180806': 1, '20180811': 1, '20181005': 1}
+noise 30+ off, recordings with a pair 42 17 days slope +0.45 (+0.10 to +1.45)
+noise 30+ off, recordings without a pair 66 24 days slope +0.15 (-0.30 to +0.50)

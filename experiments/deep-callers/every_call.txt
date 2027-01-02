@@ -1,0 +1,13 @@
+1770 calls in 57 encounters
+     100  no open space after its clicks: other clicks hide more than half of it: 4 at Kona, 96 at PHR
+     685  other sound right before its clicks is as loud as an echo would be: 25 at Kona, 660 at PHR
+     776  no echo heard: near the surface, or too far away: 34 at Kona, 742 at PHR
+     150  echo after less than 100 ms: at least 16 m deep: 1 at Kona, 149 at PHR
+      59  echo after 100 ms or more: at least 75 m deep: 0 at Kona, 59 at PHR
+
+59 callers with an echo after 100 ms or more, in 16 encounters
+      30  way not beyond doubt
+       5  the eye does not take it for a call: 0 up, 3 level, 2 down
+       2  passed over: five other calls of its encounter came first by lot: 1 up, 1 level, 0 down
+      13  another call of its encounter has the vote by lot: 1 up, 10 level, 2 down
+       9  votes: 1 up, 5 level, 3 down

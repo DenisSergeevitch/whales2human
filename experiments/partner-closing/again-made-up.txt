@@ -1,0 +1,50 @@
+
+3 to 8 calls earlier, as planned: true pairs still together in a study, fewest 5, middle 21, most 54 of 633
+  tempo, closing by 0: middle of the three numbers +0.029 +0.005 -0.006, p < .05 alone 30.5% 1.8% 0.5%, as large as observed 78.5% 33.5% 21.0%, all three pass 0.5%, with signs by date 1.5%
+  shape, closing by 0: middle of the three numbers +0.003 -0.003 -0.004, p < .05 alone 8.5% 1.8% 1.0%, as large as observed 4.2% 0.0% 1.0%, all three pass 0.2%, with signs by date 0.0%
+  tempo, closing by 0.33: all three pass 25.5%, with signs by date 24.0%
+  shape, closing by 0.33: all three pass 54.5%, with signs by date 29.2%
+  tempo, closing by 0.5: all three pass 68.0%, with signs by date 52.8%
+  shape, closing by 0.5: all three pass 89.5%, with signs by date 63.2%
+  tempo, closing by 0.7: all three pass 90.5%, with signs by date 78.0%
+  shape, closing by 0.7: all three pass 98.8%, with signs by date 88.0%
+
+3 to 8 calls later: true pairs still together in a study, fewest 5, middle 21, most 54 of 633
+  tempo, closing by 0: middle of the three numbers -0.056 -0.036 -0.058, p < .05 alone 0.0% 0.0% 0.0%, as large as observed 0.0% 0.2% 0.0%, all three pass 0.0%, with signs by date 0.0%
+  shape, closing by 0: middle of the three numbers -0.016 -0.008 -0.014, p < .05 alone 0.0% 0.0% 0.0%, as large as observed 0.0% 0.0% 0.0%, all three pass 0.0%, with signs by date 0.0%
+  tempo, closing by 0.33: all three pass 0.0%, with signs by date 0.0%
+  shape, closing by 0.33: all three pass 17.0%, with signs by date 10.5%
+  tempo, closing by 0.5: all three pass 6.8%, with signs by date 3.0%
+  shape, closing by 0.5: all three pass 69.5%, with signs by date 50.5%
+  tempo, closing by 0.7: all three pass 42.0%, with signs by date 22.0%
+  shape, closing by 0.7: all three pass 91.5%, with signs by date 78.5%
+
+3 to 8 calls, either way: true pairs still together in a study, fewest 1, middle 11, most 42 of 633
+  tempo, closing by 0: middle of the three numbers -0.017 -0.018 -0.022, p < .05 alone 1.8% 1.0% 0.8%, as large as observed 6.8% 8.8% 10.2%, all three pass 0.2%, with signs by date 0.2%
+  shape, closing by 0: middle of the three numbers -0.006 -0.005 -0.004, p < .05 alone 1.2% 0.5% 0.8%, as large as observed 0.8% 0.2% 4.2%, all three pass 0.2%, with signs by date 0.2%
+  tempo, closing by 0.33: all three pass 6.8%, with signs by date 3.2%
+  shape, closing by 0.33: all three pass 47.0%, with signs by date 26.8%
+  tempo, closing by 0.5: all three pass 37.5%, with signs by date 17.2%
+  shape, closing by 0.5: all three pass 82.8%, with signs by date 61.8%
+  tempo, closing by 0.7: all three pass 74.5%, with signs by date 49.2%
+  shape, closing by 0.7: all three pass 98.0%, with signs by date 84.2%
+
+round by any number of calls: true pairs still together in a study, fewest 1, middle 3, most 17 of 633
+  tempo, closing by 0: middle of the three numbers -0.005 -0.006 -0.000, p < .05 alone 2.2% 3.2% 3.8%, as large as observed 17.8% 23.8% 35.0%, all three pass 0.2%, with signs by date 0.2%
+  shape, closing by 0: middle of the three numbers -0.003 -0.004 +0.001, p < .05 alone 2.2% 3.0% 3.8%, as large as observed 3.0% 2.0% 11.0%, all three pass 1.5%, with signs by date 1.0%
+  tempo, closing by 0.33: all three pass 23.0%, with signs by date 14.0%
+  shape, closing by 0.33: all three pass 50.5%, with signs by date 35.2%
+  tempo, closing by 0.5: all three pass 61.3%, with signs by date 43.5%
+  shape, closing by 0.5: all three pass 86.0%, with signs by date 70.5%
+  tempo, closing by 0.7: all three pass 87.2%, with signs by date 70.8%
+  shape, closing by 0.7: all three pass 97.8%, with signs by date 90.8%
+
+round inside the conversation: true pairs still together in a study, fewest 2, middle 16, most 50 of 633
+  tempo, closing by 0: middle of the three numbers -0.013 -0.007 -0.001, p < .05 alone 0.8% 1.8% 5.5%, as large as observed 4.0% 16.5% 35.8%, all three pass 0.8%, with signs by date 1.0%
+  shape, closing by 0: middle of the three numbers -0.002 -0.001 -0.000, p < .05 alone 3.5% 2.0% 3.0%, as large as observed 2.0% 0.2% 7.0%, all three pass 0.5%, with signs by date 0.2%
+  tempo, closing by 0.33: all three pass 22.0%, with signs by date 15.0%
+  shape, closing by 0.33: all three pass 58.2%, with signs by date 40.5%
+  tempo, closing by 0.5: all three pass 62.7%, with signs by date 41.2%
+  shape, closing by 0.5: all three pass 91.0%, with signs by date 75.0%
+  tempo, closing by 0.7: all three pass 88.5%, with signs by date 67.8%
+  shape, closing by 0.7: all three pass 98.2%, with signs by date 90.2%

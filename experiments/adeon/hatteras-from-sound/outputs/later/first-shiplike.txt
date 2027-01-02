@@ -1,0 +1,6 @@
+elsewhere: 360 tracks; interval 0.56 s; it changes by (standard deviation of windows) 8.3% in the middle, under 1% in 3, under 2% in 16; within a window 6.9%
+no direction: 75 tracks; interval 0.56 s; it changes by (standard deviation of windows) 7.9% in the middle, under 1% in 1, under 2% in 4; within a window 9.2%
+on noise: 114 tracks; interval 0.57 s; it changes by (standard deviation of windows) 8.3% in the middle, under 1% in 8, under 2% in 13; within a window 6.6%
+scored, elsewhere: 63 tracks; interval 0.50 s; it changes by (standard deviation of windows) 11.2% in the middle, under 1% in 1, under 2% in 2; within a window 6.6%
+scored, no direction: 8 tracks; interval 0.62 s; it changes by (standard deviation of windows) 7.1% in the middle, under 1% in 0, under 2% in 0; within a window 8.9%
+scored, on noise: 17 tracks; interval 0.50 s; it changes by (standard deviation of windows) 9.4% in the middle, under 1% in 0, under 2% in 0; within a window 6.4%

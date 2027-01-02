@@ -1,0 +1,43 @@
+Other water
+a6_50                                                -0.220 (-0.471 to +0.059)  480 whales, 81 encounters worth 16.8
+a6_200                                               -0.308 (-0.511 to -0.035)  481 whales, 81 encounters worth 19.2
+radar                                                -0.372 (-0.589 to -0.120)  289 whales, 66 encounters worth 22.2
+Water of hours before (-) and after (+)
+-48 h                                                -0.361 (-0.607 to -0.043)  481 whales, 81 encounters worth 17.2
+-24 h                                                -0.387 (-0.624 to -0.091)  481 whales, 81 encounters worth 18.1
+-12 h                                                -0.322 (-0.576 to -0.011)  481 whales, 81 encounters worth 16.5
+-6 h                                                 -0.295 (-0.533 to +0.002)  481 whales, 81 encounters worth 17.4
+-3 h                                                 -0.286 (-0.522 to +0.006)  481 whales, 81 encounters worth 17.4
++3 h                                                 -0.257 (-0.487 to +0.041)  481 whales, 81 encounters worth 18.1
++6 h                                                 -0.251 (-0.497 to +0.057)  481 whales, 81 encounters worth 17.7
++12 h                                                -0.224 (-0.471 to +0.078)  481 whales, 81 encounters worth 18.0
++24 h                                                -0.180 (-0.440 to +0.119)  481 whales, 81 encounters worth 19.8
++48 h                                                -0.151 (-0.460 to +0.214)  481 whales, 81 encounters worth 16.9
+Water turned clockwise, as if the whales kept an angle to it
+45 degrees                                           -0.345 (-0.545 to -0.069)  481 whales, 81 encounters worth 16.1
+90 degrees                                           -0.159 (-0.383 to +0.074)  481 whales, 81 encounters worth 19.6
+135 degrees                                          +0.164 (-0.116 to +0.427)  481 whales, 81 encounters worth 19.4
+Without the usual water: the mean of all hours taken away
+changes of the water only                            -0.184 (-0.422 to +0.097)  481 whales, 81 encounters worth 22.0
+Other whales
+HAT2017-509                                          +0.045 (-0.861 to +1.003)  28 whales, 14 encounters worth 8.0
+HAT2018-381                                          +0.063 (-0.650 to +0.439)  176 whales, 10 encounters worth 3.6
+HAT2018-501                                          -0.502 (-0.881 to +0.166)  91 whales, 22 encounters worth 6.1
+HAT2019-378                                          -0.338 (-0.617 to +0.181)  186 whales, 35 encounters worth 6.9
+days surely of sperm whales                          -0.422 (-0.652 to +0.017)  206 whales, 43 encounters worth 9.4
+without two recordings with odd clicks               -0.272 (-0.502 to +0.018)  479 whales, 81 encounters worth 17.8
+heard in 6 minutes or more                           -0.426 (-0.795 to -0.010)  155 whales, 40 encounters worth 11.4
+the half with the faster water across                -0.318 (-0.573 to +0.027)  240 whales, 49 encounters worth 14.3
+Other measures of the drift
+direction only                                       -0.239 (-0.441 to +0.011)  481 whales, 81 encounters worth 16.2
+degrees a minute, cut at 1.5                         -0.285 (-0.537 to +0.034)  481 whales, 81 encounters worth 18.7
+Without one encounter
+    from -0.324 to -0.193
+Two whales of one recording, 12 degrees apart or more, before and after the water is taken out of each drift
+    26 pairs: +0.74 before, +0.75 after
+Degrees a minute for each m/s of water across the line of sight. A whale carried bodily at a distance of R km makes 3.44 / R
+    -0.199 (-0.434 to +0.036)
+Water of the model, last so that the draws above are the same without it
+model_200                                            -0.386 (-0.573 to -0.112)  481 whales, 81 encounters worth 19.6
+model_500                                            -0.282 (-0.478 to -0.030)  481 whales, 81 encounters worth 17.9
+model_800                                            -0.041 (-0.266 to +0.172)  481 whales, 81 encounters worth 23.6

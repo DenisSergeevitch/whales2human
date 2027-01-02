@@ -82,7 +82,11 @@ All three A patterns survive recentering. No second sweep found a qualifying B t
 
 ## Relation to other work
 
+The [cross-station worksheet follow-up](../../experiments/adeon-paired-alerts/README.md) ([#2452](https://github.com/DenisSergeevitch/whales2human/pull/2452)) found 10 joint alerts versus 9.33 expected under within-cell shifts, with too few informative cells for its frozen criterion. The worksheet test measures alert alignment at nominal hours.
+
 The [worksheet alert grouping audit](../../experiments/adeon-alert-runs/README.md) ([#2361](https://github.com/DenisSergeevitch/whales2human/pull/2361)) tested whether grouping adjacent hourly flags without manual confirmation removes more review candidates than expected from their local counts. The worksheet audit leaves acoustic presence and encounter boundaries unresolved.
+
+The [prior-hour worksheet audit](../../experiments/recheck-adeon-start-prior-marks/README.md) ([#3069](https://github.com/DenisSergeevitch/whales2human/pull/3069)) found a manual presence mark in the preceding detector-zero hour for 1 of 477 automated starts. It found 1 mark for 454 matched starts versus 2.87 expected from persistent zeroes, an unresolved excess test. Select reviewed pre-start and reference audio before interpreting a detector-zero hour as quiet.
 
 Credit to @rskvazh for introducing ADEON, the geometry, acceleration template and echo failure cases in [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060). We checked the [plan](https://github.com/rskvazh/whales2human/blob/3679f2b8f154f21a6094866be132743767fb2f1a/experiments/adeon-listener-plan.md), [corrected primary](https://github.com/rskvazh/whales2human/blob/3679f2b8f154f21a6094866be132743767fb2f1a/experiments/adeon_listener.py), [separate checker](https://github.com/rskvazh/whales2human/blob/3679f2b8f154f21a6094866be132743767fb2f1a/experiments/adeon_listener_check.py), [computational replay](https://github.com/DenisSergeevitch/whales2human/pull/1060#pullrequestreview-6451799086), [Denis's review of precision and seismic coverage](https://github.com/DenisSergeevitch/whales2human/pull/1060#pullrequestreview-6453540155) and [@abarsegov's click-count analysis](https://github.com/DenisSergeevitch/whales2human/pull/1060#issuecomment-7928503871). Their 26 files and five development dates supplied no training or test audio here.
 

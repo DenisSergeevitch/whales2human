@@ -1,0 +1,6 @@
+164 clips of 29 January; seconds in which each whale can be listened to, and calls due in them at its usual pace
+  5 to 30 s after a neighbour's call arrived: 1637 s, due 4.6 (north 1.7, south, ahead 1.4, south, behind 1.5)
+  0 to 5 s after: 1194 s, due 3.3 (north 1.3, south, ahead 0.9, south, behind 1.2)
+  neighbour's call still on its way: 2358 s, due 6.4 (north 2.5, south, ahead 1.4, south, behind 2.5)
+  any other time: 6244 s, due 16.1 (north 8.9, south, ahead 2.5, south, behind 4.7)
+whales moved in time: 4.6 calls on average in those seconds; none in 0.013 of worlds, one or two in 0.141

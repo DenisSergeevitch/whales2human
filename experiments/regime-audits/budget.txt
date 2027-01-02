@@ -1,0 +1,18 @@
+r 2 first difference 3 inertias (1, 1) (0, 2)
+r 3 first difference 5 inertias (1, 2) (0, 3)
+r 4 first difference 7 inertias (1, 3) (0, 4)
+r 5 first difference 9 inertias (1, 4) (0, 5)
+r 6 first difference 11 inertias (1, 5) (0, 6)
+r 7 first difference 13 inertias (1, 6) (0, 7)
+r 8 first difference 15 inertias (1, 7) (0, 8)
+three checks can fail at three levels (1, 2) (0, 2)
+consecutive 1 compared 8 same True
+consecutive 2 compared 32 same True
+consecutive 3 compared 128 same True
+consecutive 4 compared 512 same True
+consecutive 5 compared 2048 same False
+oracle counts A 387/4096 1287/4096 1641/4096 781/4096
+oracle counts B 189/2048 657/2048 807/2048 395/2048
+oracle total variation 9/1024
+affinity 0.999959613201, necessary window count 20560
+power before and at 0.1900139243 0.1899985765
