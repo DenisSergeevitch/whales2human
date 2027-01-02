@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision. Randomize access to advice on matched unseen images and retain a complete ledger of planted targets, including those without an image.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -106,6 +104,8 @@
 [T-1522 · Recent neighbour course and focal turns](adeon-neighbour-course-bend-retention.md) · [#5403](https://github.com/DenisSergeevitch/whales2human/pull/5403). The fixed forecast lost to both controls on 54 cases.
 
 [T-2748 · Overlap after a slow series](slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · Among 766 pairs only 133 could change overlap by rotating one train. The fixed increase worsened the forecast.
+
+[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision. Randomize access to advice on matched unseen images and retain a complete ledger of planted targets, including those without an image.
 
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
 

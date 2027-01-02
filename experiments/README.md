@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](../theories/failed/picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · [Plan](picture-advice/plan.md) · [Code](picture-advice/analysis.py) · [Output](picture-advice/result.txt) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -102,6 +100,8 @@
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
+
+[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](../theories/failed/picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · [Plan](picture-advice/plan.md) · [Code](picture-advice/analysis.py) · [Output](picture-advice/result.txt) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision.
 
 [T-2695 · One extra first-event clock](quiet-two-clocks/README.md) · [#5639](https://github.com/DenisSergeevitch/whales2human/pull/5639) · What can we tell about a quiet restart before an outside call, and without the outside call? [Frozen plan](quiet-two-clocks/plan.md), [results](quiet-two-clocks/population.csv). Run `python3 -I experiments/quiet-two-clocks/replay.py --check` (NumPy).
 
