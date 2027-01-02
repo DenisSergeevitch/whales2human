@@ -117,6 +117,8 @@
 
 [T-5543 · Early rhythm at click four](fast-entries/README.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Rebuild caller histories, [predict from four clicks](fast-entries/README.md#replay-the-four-click-test) and [test the order against a blind forecast](fast-entries/order.md#replay) without selecting on the ending.
 
+[T-5951 · When several rows follow a planted call, the most similar hits the return window 204 times against 81 for the earliest](../theories/current/second-choice.md) · [#5951](https://github.com/DenisSergeevitch/whales2human/pull/5951) · [Plan](second-choice/plan.md) · [Code](second-choice/analysis.py) · [Output](second-choice/result.txt) · On 229 competitive Gulf insertions, the strongest likeness won 126 comparisons and lost three to the earliest row. Across all 1,176 returns it hit 733 times against 610.
+
 [T-5543 follow-up · One type per coda](coherent-dialogues/README.md) · [Plan](coherent-dialogues/plan.md) · [Exact and simulated counts](coherent-dialogues/result.txt). Expect 955 matches against 953.46 at fixed within-role transitions. [Direction check](coherent-dialogues/direction.md#replay): 97 ties and three own repeats in 100 comparisons. Same Dominica recordings.
 
 [T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
