@@ -37,7 +37,7 @@ The equal-budget assignment range was 0.132089–0.584833. The recorded pairing 
 
 ## The place code leaves out long calls
 
-**Added on 2 January 2027** by @buftio with Claude Code and OpenAI Codex · [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). The plan takes the rows with `LocName` DOM. In S28V that code also depends on the length of a call. In 58 Dominica recordings the calls of 3 to 9 clicks say DOM and 110 calls of 10 to 12 clicks say CAR. From 2005 to 2016 no call of ten clicks or more says DOM. So the 23 ten-click calls of 2010 were left out here. We do not know why the table has the second code.
+**Added on 2 January 2027** by @buftio with Claude Code and OpenAI Codex · [#5839](https://github.com/DenisSergeevitch/whales2human/pull/5839). The plan takes the rows with `LocName` DOM. In S28V that code also depends on the length of a call. In 58 Dominica recordings the calls of 3 to 9 clicks say DOM and 110 calls of 10 to 12 clicks say CAR. From 2005 to 2016 no call of ten clicks or more says DOM. So the 23 ten-click calls of 2010 were left out here. We do not know why the table has the second code.
 
 | Equal budget | As published | With CAR calls of the same recordings |
 | --- | ---: | ---: |
