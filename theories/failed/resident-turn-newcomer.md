@@ -50,3 +50,5 @@ It does not show that a resident ignores a whale that has just begun to click. A
 ## Next
 
 A turn towards a neighbour that begins still needs clean beginnings, with a faint-train screen, and enough followed listeners. Listed appearances on these tables do not supply that test.
+
+A [source-seeded waveform transfer check](../../experiments/seeded-bearing-transfer/README.md) follows the short-window calibration in #5638. Moderate synthetic 2°/30 s turns in six raw backgrounds were often recovered by a known target-clock short window, but not any of twelve strict seeded near-competitor trials. This is a measurement warning, not new evidence that a resident turns or fails to turn. Independent recipient identity and arrival/cue controls are still needed.

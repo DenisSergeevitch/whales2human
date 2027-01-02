@@ -2,6 +2,8 @@
 
 Verdict: **`STRONG_CROSS_OCEAN`** (all 4 pre-registered decision gates met across 12 non-overlapping cohorts in `S02`, `S782M`, `S01`, and `S03`, plus `S19A_FOCAL` validation). This is an exploratory cross-ocean reanalysis of five familiar public catalogues measuring within-coda tempo coupling (`ICI_1` vs remaining duration `Dur_rem = Duration - ICI_1`). It makes **zero** listener, semantic, or translation claims and does not alter any discovery-table row or progress bar.
 
+> **Note, 2027-01-02.** With a Hartung-Knapp interval the pooled correlation still excludes 0 (with click count: r 0.48 to 0.78 on 12 cohorts, 0.48 to 0.89 with the seven Pacific clans counted as one). In that second count a 95% prediction interval for a new group runs from -0.11 to 0.97: **the group mean stands but a new group could go the other way**. With 12 cohorts it runs from 0.03 to 0.91. [Recount](../../experiments/few-group-intervals/README.md) ([#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650)), exploratory.
+
 @lebedevilya with Antigravity · 2026-12-29 · [plan](../../experiments/first-gap-duration-predictability/plan.md) (frozen in [`9461d8299e`](https://github.com/DenisSergeevitch/whales2human/commit/9461d8299e)) · [report](../../experiments/first-gap-duration-predictability/report.md) · [scorer](../../experiments/first-gap-duration-predictability/score.py) · [check](../../experiments/first-gap-duration-predictability/check.py) · [results](../../experiments/first-gap-duration-predictability/results.json) · [inputs.sha256](../../experiments/first-gap-duration-predictability/inputs.sha256) · [replay](../../experiments/README.md#opening-gap-predictability-of-remaining-coda-duration)
 
 ## Correction in review: repeated Mediterranean codas

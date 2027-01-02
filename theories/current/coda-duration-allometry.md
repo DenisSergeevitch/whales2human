@@ -4,6 +4,8 @@
 
 > **Scope & independence note:** Exploratory cross-catalogue reanalysis of five familiar public sperm-whale coda catalogues ([S02](../../SOURCES.md#s02-pacific-codas), [S782M](../../SOURCES.md#s782m-mediterranean-dialects), [S01](../../SOURCES.md#s01-dominica-dialogues), [S03](../../SOURCES.md#s03-galapagos-codas), and [S19A](../../SOURCES.md#s19a-retagged-deployment), crediting Assayag et al. 2026 / DSWP). No discovery row or progress bar is changed, and no caller-intent, listener-response, or linguistic claim is made.
 
+> **Note, 2027-01-02.** The pooled interval below is too narrow for so few unlike groups. With the seven Pacific clans counted as one group (6 groups) and a Hartung-Knapp interval, alpha_RE is 0.40 (95% -0.31 to 1.10), so compression of the pooled mean is **no longer shown**. With 12 groups it still excludes 1 (0.19 to 0.82), and with one group per collection too (0.16 to 0.75). The old numbers stay below. [Recount](../../experiments/few-group-intervals/README.md) ([#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650)), exploratory.
+
 ## Claim and result
 
 Within canonical recording dates across **`4 <= n <= 10`** click codas, total coda duration scales **sub-linearly** with click-interval count `ln(Duration) ~ alpha * ln(n - 1)` across **`12` non-overlapping cross-ocean cohorts** (**31,374** deduplicated codas after excluding the 12 `S782M` [T-3340](../../experiments/mediterranean-repeats/README.md) second markings — 2,245 `BAL` and 2,194 `HEL` — across 360 effective within-date variance dates; frozen exact-match baseline including those 12 rows: 31,386 codas, 2,256 `BAL` and 2,195 `HEL`):

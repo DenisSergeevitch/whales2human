@@ -14,6 +14,8 @@
 
 [T-5626 · FK01 background](../theories/failed/fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions. [Replay](fk01-turnover/check.py) · [Plan](fk01-turnover/plan.md)
 
+[T02 · Frequency balance and the next click](sparring-spectrum-gap/README.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · [Plan](sparring-spectrum-gap/plan.md) · [Scores](sparring-spectrum-gap/results.txt)
+
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
@@ -4146,6 +4148,8 @@ Expect `VERDICT: NULL_OR_NO_COUPLING`, `118` listed tags / `838` dives / `2,035,
 [Two disjoint choices per clip](id-sixseed/README.md) · [Plan](id-sixseed/plan.md)
 
 [Finding](../discoveries/six-in-mixtures.md) · [Inputs, checks and replay](six-in-mixtures/README.md). Run `python3 -I experiments/six-in-mixtures/recheck.py` with the standard library. Expect 18 matching forecast digests, 1,073 predictions and Brier 0.1352 against 0.2586.
+
+[T-3615 · Disjoint histories](six-disjoint-bounds/README.md) · [#5680](https://github.com/DenisSergeevitch/whales2human/pull/5680). Check all largest sets without shared marks and replay both extremes of the hindsight comparison.
 
 ## T-4490 · When does the detector miss a peak?
 
@@ -24763,6 +24767,8 @@ takes 10 s and gives p = .2999.
 to prevent future acceleration entering earlier activity. Expect 2,071 codas and p = .2588.
 The historical commands remain unchanged.
 
+[Which rotations cross recorded bouts?](bout-rotations/README.md) · [#5682](https://github.com/DenisSergeevitch/whales2human/pull/5682). Reconstruct the T-1079 roster from S19A and enumerate all cyclic shifts without movement files.
+
 ## Paired stay-down
 
 [T-325 report](../theories/failed/paired-stay.md) · [plan](paired-stay-plan.md) ·
@@ -26616,6 +26622,8 @@ Expect 22,370 FLAC and 639 WAV files, two files with the value 192 throughout, a
 [T-2038 · Can a simulated pause remove its own evidence?](slow-silence-selection/README.md#replay) · [Plan](slow-silence-selection/plan.md). Recheck the 30-click minimum in the shift simulation. Expect 905 detections per 1,000 trials before selection and 897 after. [Post-review replay](slow-silence-selection/marks.md#reproduce-the-review-check) with T-2986 individual marks gives 893 for a minute and 779 for silence to file end.
 
 [T-5189 · Bouts or recordings?](slow-count/README.md) · [Plan](slow-count/plan.md). Run `python3 -I experiments/slow-count/audit.py` and `python3 -I experiments/slow-count/check_independent.py`. Expect 97/737 bouts in 42/615 occupied recordings. Standard library only.
+
+[T-2619 · Slow-click endings](slow-end-pairs/README.md) · [#5679](https://github.com/DenisSergeevitch/whales2human/pull/5679). The actual duration was closer in 13 of 19 weeks. Assigning the longer duration first also scored 13.
 
 [T-3831 · Moving the listener grid](listener-grid/README.md#replay) · [Plan](listener-grid/plan.md). Rerun the one-minute test on both peak tables, then check six selected recordings from sound. Expect −1.25 to −1.07 points across grid origins and a local sign change with a shift of 0.040291°.
 
@@ -66685,6 +66693,8 @@ Expect `published recipe, all 12: slope -0.420 (-0.448 to -0.392)`, `TEST 1: und
 
 [T-4566 · Finite turns through the actual waveform detector](appearance-waveform-turn/README.md) · [plan](appearance-waveform-turn/plan.md) · [replay](appearance-waveform-turn/waveform.py) · [results](appearance-waveform-turn/results/summary.txt). 28 synthetic records and 24 pairs. High controls pass; two 2°/30 s plants retain 0.225 and 0.266° at knots (0.2 and 0.3° at minute export), so the strict 0.25° gate fails. Noisier controls fail; no biological claim.
 
+[T-4566 · Source-seeded short-window transfer](seeded-bearing-transfer/README.md) · [plan](seeded-bearing-transfer/plan.md) · [replay](seeded-bearing-transfer/replay.py) · [aggregate results](seeded-bearing-transfer/results/aggregate.json). Six fixed raw ADEON backgrounds, synthetic signed 2°/30 s turns. Oracle short 10/12 vs long 2/12, seeded alone/far 9/12 vs 2/12; near competitor yields 0/12 strict both windows and 3/6 sham alarm hosts. No animal effect measured.
+
 ## T-3642 The way of the neighbours at other places
 
 [Result](../theories/current/next-way-elsewhere.md) · [plan](next-way-elsewhere/plan.md) · [program](next-way-elsewhere/live.py) · [second program](next-way-elsewhere/second.py) · [looks after the score](next-way-elsewhere/after.py) · [every forecast](next-way-elsewhere/forecasts) · [odd click trains](next-way-elsewhere/odd-trains.csv) · [which of them are double clicks](next-way-elsewhere/double-clicks.csv) · [closed dates left out](next-way-elsewhere/closed-days.csv) · [outputs](next-way-elsewhere/results)
@@ -75613,6 +75623,8 @@ Expect `1079 codas changed` for S19A and `1162 codas changed` for the dialogues,
 [T-4566 · Causal turn windows at a trained false-alert budget](causal-turn-budget/README.md) · [plan](causal-turn-budget/plan.md) · [decision](causal-turn-budget/results/decision.json). A shorter window recovers more known finite turns; two frozen gates fail on synthetic bearings.
 
 [T-5002 follow-up · Compression inside single whales and rhythm groups](allometry-within-whales/README.md) · [plan](allometry-within-whales/plan.md) · [results](allometry-within-whales/results.json) · [#5648](https://github.com/DenisSergeevitch/whales2human/pull/5648). The slope is below 1 by the planned rule inside 7 named whales and inside regular codas (seven of nine clans below 1). Inside whales this comes largely from mixing the slow 1+1+3 coda with others, so compression is not shown. Exploratory, reused S01 and S02.
+
+[T-5002 · safer intervals for three pooled results](few-group-intervals/README.md) · [#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650) · [plan](few-group-intervals/plan.md). Recounts T-5002, T-5003 and T-5076 from their summaries. T-5003's pooled mean is no longer shown at any grouping; T-5002's is not shown on 6 groups and stands on 12 and 4. `python3 -I experiments/few-group-intervals/score.py`, then `check.py` (numpy).
 
 ## The opening gap inside one rhythm
 
