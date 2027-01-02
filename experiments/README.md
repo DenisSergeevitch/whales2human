@@ -137,6 +137,8 @@
 
 [T-5356 · Whole train loss](train-loss/README.md) · [Plan](train-loss/plan.md) · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · Run `python3 -I experiments/train-loss/replay.py` with NumPy. Expect INCONCLUSIVE.
 
+[T-5882 · Matching unmarked two-second tiles](../theories/failed/unmarked-time.md) · [#5882](https://github.com/DenisSergeevitch/whales2human/pull/5882) · [Plan](unmarked-time/plan.md) · [Program](unmarked-time/analysis.py) · [Output](unmarked-time/result.txt). 11/58 and 0/34 clean forward hits versus 0/92 block reversals and 92/92 planted partial copies. The target was half in each pair.
+
 [T-5610 · The listener's side of W02](listener-side/README.md) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · [Plan](listener-side/plan.md) · Expect 818 cases, +0.3370 bits, p .0703, `VERDICT: not shown`.
 
 [T-5503 · Why are the Norway side delays missing?](../theories/current/side-loss.md) · [Plan](side-loss/plan.md) · [Replay](../theories/current/side-loss.md#replay) · [Results](side-loss/results.txt) · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503)

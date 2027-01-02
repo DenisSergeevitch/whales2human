@@ -133,6 +133,8 @@
 
 [T-4240 · Every positive fixed copying weight lost on seven reused dates](copy-weight.md)
 
+[T-5882 · Matching unmarked two-second tiles](unmarked-time.md) · [#5882](https://github.com/DenisSergeevitch/whales2human/pull/5882) · 11/58 and 0/34 clean forward hits versus 0/92 block reversals and 92/92 planted partial copies. The target was half in each pair.
+
 [T-4240 · Estimating the first coda’s ending helped less than weighting five for the other role](unfinished-count.md)
 
 [T-4240 · Waiting time added no gain over visible count for B](../../experiments/recheck-count-before-wait/README.md) · [#5166](https://github.com/DenisSergeevitch/whales2human/pull/5166)
