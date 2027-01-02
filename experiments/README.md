@@ -121,6 +121,8 @@
 
 [T-4060 · Week starts](day-pace-weeks/README.md) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · [Plan](day-pace-weeks/plan.md) · Run `python3 -I experiments/day-pace-weeks/weeks.py` with numpy. Expect `VERDICT ROBUST`.
 
+[T-5875 · Five earlier dates at click three](../theories/failed/opening-donors.md) · [#5875](https://github.com/DenisSergeevitch/whales2human/pull/5875) · [Plan](opening-donors/plan.md) · [Program](opening-donors/analysis.py) · [Output](opening-donors/result.txt). EC1 error 12.01 vs 54.14 and 115.70 ms. Gains over the second gap in the Gulf and Pacific were 3.95% and 4.51%. The common 5% target fails.
+
 [T01 · Two-tag coverage](tag-coverage/README.md) · [Plan](tag-coverage/plan.md) · [Gaps](tag-coverage/gaps.txt) · Seven same-day flight pairs. Common recording time remains unknown.
 
 [T-5560 · Leftover Gulf marks after a blind look](gulf-eye-check/README.md) · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · [Plan](gulf-eye-check/plan.md) · Look took 18 of 53 marks for calls. Rest-and-quiet score +.016 on 17 encounters; floor missed; inconclusive.
