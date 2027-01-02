@@ -66910,6 +66910,8 @@ In a forecast table `half_minute` is the moment, counted from the start of the r
 
 ## T-4784 Depth from clicks
 
+[Credit for the next step](depth-credit/README.md) · [#5836](https://github.com/DenisSergeevitch/whales2human/pull/5836) · @ERuban · [Retired prediction](../theories/failed/next-step-credit.md). Reuse the issued CSV below for the two-time score, adverse step assignments and [independent arithmetic check](depth-credit/recount.py).
+
 [Finding](../discoveries/depth-from-clicks.md) · [Plan and dates](depth-from-clicks/plan.md)
 · [Input hashes](depth-from-clicks/inputs.sha256)
 · [Choice](depth-from-clicks/development.md) · [Further checks](depth-from-clicks/checks.md)
