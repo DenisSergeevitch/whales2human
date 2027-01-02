@@ -1,0 +1,99 @@
+# turn-reversal-placebo [compass-mag] S06_REPAIR=compass S06_COMPASS=mag
+# exit 0, 33.0 s
+
+## stdout
+sw106a marks 105 truncated 1 incoming 55 excluded {'steep': 19, 'collision': 1, 'followup': 34} kept 1
+sw114b marks 50 truncated 0 incoming 22 excluded {'steep': 21, 'no_turn': 1} kept 0
+sw119b marks 94 truncated 1 incoming 40 excluded {'steep': 1, 'no_turn': 36} kept 3
+sw061b marks 1270 truncated 6 incoming 863 excluded {'invalid': 1, 'no_turn': 373, 'steep': 173, 'collision': 58, 'spacing': 84, 'echo': 2} kept 172
+sw078a marks 182 truncated 0 incoming 112 excluded {'no_turn': 64, 'spacing': 6, 'collision': 12} kept 30
+sw085a marks 427 truncated 4 incoming 228 excluded {'no_turn': 134, 'spacing': 24, 'collision': 5, 'steep': 7} kept 58
+sw090b marks 295 truncated 0 incoming 255 excluded {'no_turn': 123, 'collision': 23, 'spacing': 17, 'steep': 42} kept 50
+{
+  "id": "T-103 state-matched pseudo-issue audit / PR #1918",
+  "n_pairs": 76,
+  "n_original_T103": 314,
+  "n_unmatched_real": 238,
+  "n_dates": 5,
+  "real_reversals": 7,
+  "pseudo_reversals": 15,
+  "real_with_prior_annotated_coda_10s": 71,
+  "pseudo_with_prior_annotated_coda_10s": 0,
+  "C_without_each_date": {
+    "sw119b": -0.0003258872884086742,
+    "sw061b": -0.047855874858454446,
+    "sw078a": -0.04733188142201154,
+    "sw085a": -0.04758390124012369,
+    "sw090b": -0.0475568018317133
+  },
+  "supported": false,
+  "verdict": "inconclusive: matched sample lacks 10 cases of each outcome on both sides",
+  "by_date": {
+    "sw119b": {
+      "n": 1,
+      "real_reversals": 1,
+      "pseudo_reversals": 0,
+      "G_real": -0.16055898536741686,
+      "G_pseudo": 0.028791812119660073,
+      "C": -0.18935079748707695
+    },
+    "sw061b": {
+      "n": 19,
+      "real_reversals": 3,
+      "pseudo_reversals": 4,
+      "G_real": 0.001059304644299978,
+      "G_pseudo": 0.000290151851193852,
+      "C": 0.0007691527931061261
+    },
+    "sw078a": {
+      "n": 16,
+      "real_reversals": 1,
+      "pseudo_reversals": 2,
+      "G_real": -0.0012525052398649167,
+      "G_pseudo": 7.43157128005608e-05,
+      "C": -0.0013268209526654776
+    },
+    "sw085a": {
+      "n": 36,
+      "real_reversals": 1,
+      "pseudo_reversals": 9,
+      "G_real": 0.0009031840279294093,
+      "G_pseudo": 0.0012219257081462973,
+      "C": -0.0003187416802168879
+    },
+    "sw090b": {
+      "n": 4,
+      "real_reversals": 1,
+      "pseudo_reversals": 0,
+      "G_real": 0.0024246355233679753,
+      "G_pseudo": 0.0028517748372264328,
+      "C": -0.00042713931385845744
+    }
+  },
+  "L_real": 0.21956156287488246,
+  "A_real": 0.25104643615721933,
+  "G_real": -0.03148487328233689,
+  "L_pseudo": 0.11611105684500775,
+  "A_pseudo": 0.1094650607992023,
+  "G_pseudo": 0.006645996045805442,
+  "relative_G_real": -0.1433988393509414,
+  "C": -0.03813086932814233,
+  "C_without_2014-04-16": -0.03813086932814233
+}
+
+## stderr
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_114b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR; wrong sign turned, magnetometer blamed
+s06.py: sw14_119b: wrong sign turned, magnetometer blamed
+s06.py: sw15_061b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw14_106a: nothing to repair
+s06.py: sw14_114b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR; wrong sign turned, magnetometer blamed
+s06.py: sw14_119b: wrong sign turned, magnetometer blamed
+s06.py: sw15_061b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+s06.py: sw15_078a: nothing to repair
+s06.py: sw15_085a: nothing to repair
+s06.py: sw15_090b: NOT repaired: pitch, roll, heading, Aw and Mw drift or are off in places, add posture to S06_REPAIR
+
