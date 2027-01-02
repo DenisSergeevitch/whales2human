@@ -24,6 +24,8 @@
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5533](https://github.com/DenisSergeevitch/whales2human/pull/5533) · No discovery changed. [Same-day tag attempts](experiments/tag-coverage/README.md) leave common coverage unresolved. Only synthetic intervals were tested.
 
+2027-01-02 · @maximlafe with OpenAI Codex · [#5672](https://github.com/DenisSergeevitch/whales2human/pull/5672) · No discovery changed. [Apparent second caller](experiments/caller-paths/README.md) shows failure on simulated copies. Neither mono pair supports field attribution.
+
 2027-01-01 · @a-sido with Cursor Auto · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · No discovery changed. [T-5560](experiments/gulf-eye-check/README.md) looked at the 53 leftover Gulf marks of #5546. The look took 18 for calls. The rest-and-quiet score on 17 encounters missed the floor of 40 encounters on 20 dates, so the verdict is inconclusive. T-4386's unmatched held count is unchanged. An agent look is not a person check. The progress bar is unchanged.
 
 2027-01-01 · @maximlafe with OpenAI Codex · [#5562](https://github.com/DenisSergeevitch/whales2human/pull/5562) · No discovery changed. [The timing screen](experiments/tag-sync/README.md) recovers a known hour discrepancy and two clip offsets. Absolute clocks and caller attribution remain unresolved.

@@ -1,0 +1,17 @@
+kind gain B_site possible_copy weak_match other
+exact 1 0 47 1 0
+exact 0.3 0 47 1 0
+exact 0.1 26 21 1 0
+exact 0.03 47 0 1 0
+smooth 1 0 47 1 0
+smooth 0.3 2 45 1 0
+smooth 0.1 28 19 1 0
+smooth 0.03 47 0 1 0
+smear 1 11 35 2 0
+smear 0.3 17 29 2 0
+smear 0.1 40 6 2 0
+smear 0.03 46 0 2 0
+distinct 1 36 10 2 0
+distinct 0.3 38 8 2 0
+distinct 0.1 43 3 2 0
+distinct 0.03 46 0 2 0

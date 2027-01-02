@@ -22,6 +22,8 @@
 
 [T02 · Relative tightening](relative-close/README.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · [Plan](relative-close/plan.md) · [Retired forecast](../theories/failed/relative-close.md). On 804 held-block forecasts, a 10% adjustment for the change in the fourth-to-third gap ratio raised mean squared displacement error from 0.1909 to 0.3758 m².
 
+[T02 · Apparent second caller](caller-paths/README.md) · [#5672](https://github.com/DenisSergeevitch/whales2human/pull/5672) · Can an earlier copy look like a second caller? 24/24 simulated wall echoes misled the sign, none passed geometry. At 10% first amplitude 26/48 inverted copies still fit B.
+
 [T-5627 · OC02 spectral step](../theories/failed/oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
 [T-5597 · OC01 background](../theories/failed/oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.

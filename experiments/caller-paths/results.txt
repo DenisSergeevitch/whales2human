@@ -1,0 +1,21 @@
+synthetic.csv 288
+A 24 {'A': 24} {'A': 24} {'A': 24} {'external_checks_missing': 24}
+B 24 {'B': 24} {'B': 24} {'B': 24} {'external_checks_missing': 24}
+true_repeat_B 24 {'B': 24} {'B': 24} {'-': 24} {'possible_copy': 24}
+delayed_A 24 {'A': 24} {'A': 24} {'-': 24} {'possible_copy': 24}
+wall 24 {'B': 24} {'-': 24} {'-': 24} {'no_site': 24}
+third_middle 24 {'-': 24} {'-': 24} {'-': 24} {'no_site': 24}
+third_mirror 24 {'B': 24} {'-': 24} {'-': 24} {'no_site': 24}
+replay_B 24 {'B': 24} {'B': 24} {'-': 24} {'possible_copy': 24}
+inverted_B 24 {'B': 24} {'B': 24} {'-': 24} {'possible_copy': 24}
+old_B 24 {'B': 24} {'B': 24} {'B': 24} {'external_checks_missing': 24}
+faint_B 24 {'B': 24} {'B': 24} {'B': 24} {'external_checks_missing': 24}
+different_B 24 {'B': 24} {'B': 24} {'B': 24} {'external_checks_missing': 24}
+marks.csv 96
+A 48 {'A': 48} {'A': 48} {'A': 48} {'external_checks_missing': 48}
+B 48 {'B': 48} {'B': 48} {'B': 48} {'external_checks_missing': 48}
+shapes.csv 96
+B 48 {'B': 48} {'B': 47, '-': 1} {'B': 47, '-': 1} {'external_checks_missing': 47, 'weak_match': 1}
+inverted_B 48 {'B': 48} {'B': 47, '-': 1} {'-': 48} {'possible_copy': 47, 'weak_match': 1}
+sw140a_Coda_15.flac sw140b_Coda_19.flac {'caller': None, 'reason': 'requires_two_stereo_tags'}
+sw140a_Coda_16.flac sw140b_Coda_21.flac {'caller': None, 'reason': 'requires_two_stereo_tags'}
