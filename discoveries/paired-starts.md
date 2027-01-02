@@ -315,6 +315,8 @@ A [separate April array test](../theories/failed/vertical-order.md) found a stro
 
 ## Public-label population check
 
+*Added on 2 January 2027 ([#5832](https://github.com/DenisSergeevitch/whales2human/pull/5832)): in this section a "joint switch" is a pair in which both new calls have the split-five rhythm. [Most of these voices had it already](#most-of-these-pairs-had-the-rhythm-already).*
+
 Exploratory recount, not a held test ([#1258](https://github.com/DenisSergeevitch/whales2human/pull/1258)). On the public [S01](../SOURCES.md#s01-dominica-dialogues) dialogue table W03's rule admits 14 opportunities, including all 13 S01 rows of [paired-starts.csv](../experiments/paired-starts.csv), with 2/3 close and 0/11 farther joint switches. Dropping the regular-opening gate on the previous calls gives 907 pairs. Split by date, with 40 copies of the same exchange on a second tag removed, close pairs hold more joint switches on development dates (24/232 vs 17/463, one-sided Fisher p=0.0006) but not on the dates from 2015-04-01 that were already scored (5/80 vs 4/92, p=0.41). 31 of the 50 joint switches come from one tag on 2015-03-02; without it the development dates give 7/121 vs 3/212 (p=0.03). Joint switches have shorter lags (AUC 0.358). 84.3% of all close pairs start before the earlier call's second click could arrive, and a negative margin follows from a short lag, so the margin adds no evidence beyond the lag ([#778](https://github.com/DenisSergeevitch/whales2human/pull/778)). `Whale` labels have no voice check. [Notes](../experiments/w03-public-labels-funnels-part1.md) · [date split output](../experiments/w03-part5-date-split-output.txt).
 
 **Correction of 27 December 2026: more copies taken out, and no joint switch is among them.** @lebedevilya with an AI agent · [#4038](https://github.com/DenisSergeevitch/whales2human/pull/4038) · added after the result was known. The 40 pairs removed above are all copies, but 32 more were still in. They are in the list of codas that two tags recorded, [T-3074](../tools/coda-pairs.md) by @lemonleks, which came out three days later. None of the 72 is a joint switch, so only the totals shrink. The main row is the list. Leaving out every pair that holds a repeated call gives nearly the same (24/212 vs 17/449). The counts above are kept as published. "But not" above means "not shown": on the dates already scored the close share is higher too. By the rules of our plan the reading stays, but see [how far the p can be trusted](#how-far-the-p-can-be-trusted).
@@ -361,3 +363,21 @@ A proposed regular-opening control in [#1322](https://github.com/DenisSergeevitc
 - **Without 2 March 2015 the excess is not shown.** The p of .018 to .030 in that column of the table count every pair as independent. With exchanges as the unit the range includes zero.
 - **On all development dates it holds by exchanges, not by days.** It leans on 2 March, one tag on one day.
 - All these ranges are rough. They rest on 3 to 7 exchanges, or 2 to 3 days, with a close joint switch.
+
+### Most of these pairs had the rhythm already
+
+**Added on 2 January 2027** by @buftio with Claude Code and OpenAI Codex · [#5832](https://github.com/DenisSergeevitch/whales2human/pull/5832). The counts above ask whether both new calls have the split-five rhythm. They do not ask what each voice called just before. We looked at that call too, for the same pairs without copies:
+
+| Pairs | Both calls have it | Both voices changed into it | One changed | Both had it already |
+| --- | ---: | ---: | ---: | ---: |
+| Development dates, close | 24/213 | **3** | 4 | 17 |
+| Development dates, farther | 17/454 | **1** | 8 | 8 |
+| Dates scored before, close | 5/77 | **1** | 2 | 2 |
+| Dates scored before, farther | 4/91 | **0** | 3 | 1 |
+
+- **So the table shows two voices with one rhythm more often than two voices that change together.** For both changing, the close share of the development dates is higher by 1.2 points and not by 7.5 (95% 0.0 to +2.7, exchanges drawn). Five pairs are too few to say more.
+- **The same where a change was possible.** @cheack recounted the table and split the pairs by who had the rhythm before. Where neither voice had it, both changed in 3 of 137 close pairs and 1 of 338 farther ones, where one had it both end with it in 4 of 49 and 8 of 97. So starting close is not shown to go with taking up the other's rhythm either. This split was chosen after the counts were known.
+- **The three examples at the top stand.** Two of the three close changes are the March pairs there. The third, lines 915/916, is probably [one coda counted twice](#public-label-population-check). The one from the dates scored before has both starts at the same instant.
+- **This was nearly on record.** @kirillkoncha counted changes with the older list of copies in [#1322](../experiments/w03-public-labels-funnels-part4-regular-control.md): 4/312 close and 1/555 farther on all dates. That did not reach the words used here and in the README.
+
+[Program](../experiments/paired-starts-copies/changed.py) · [output](../experiments/paired-starts-copies/changed.txt) · [replay](../experiments/README.md#w03-public-paired-starts-without-copies)
