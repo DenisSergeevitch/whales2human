@@ -26789,7 +26789,7 @@ Expect 22,370 FLAC and 639 WAV files, two files with the value 192 throughout, a
 
 ## Slow clicks and hunting whales
 
-[T-PRNUM · The same question in the hours T-2038 left out](quiet-hours/README.md) · [Plan](quiet-hours/plan.md). In `experiments/quiet-hours` run `python3 judge.py score tables test`. Expect **-0.0167 (-0.0301 to -0.0044)** on 1,085 listener cases and `VERDICT: not refuted`. No sound needed.
+[T-5994 · The same question in the hours T-2038 left out](quiet-hours/README.md) · [Plan](quiet-hours/plan.md). In `experiments/quiet-hours` run `python3 judge.py score tables test`. Expect **-0.0167 (-0.0301 to -0.0044)** on 1,085 listener cases and `VERDICT: not refuted`. No sound needed.
 
 [T-2038 · The same question inside the Gulf of Maine](slow-listeners-gulf/README.md) · [Plan](slow-listeners-gulf/plan.md). In `experiments/slow-listeners-gulf` run `python3 gulf.py score`. Expect **-0.008 (-0.034 to +0.017)** on 386 listener cases and "they go on hunting here too". No sound needed. `gulf.py clicks` streams 10 GB for the replay from sound.
 

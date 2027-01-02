@@ -1,8 +1,10 @@
-# T-PRNUM · Do hunting whales go on hunting in the hours nobody had read? Yes, within a few points
+# T-5994 · Do hunting whales go on hunting in the hours nobody had read? Yes, within a few points
 
 **We tried to refute a finding and could not. When another whale began to make slow clicks, the time in which hunting whales clicked fell by 1.7 points on average in the next minute (−3.0 to −0.4), from 21.8% of the time.** That is inside the limit of 4 points fixed before the score, in 1,085 new cases from 49,270 recordings that [T-2038](../../discoveries/slow-click-listeners.md) had left out. Planned verdict: **not refuted, and a small change is shown**. The fall is there while the slow clicks last and is no longer seen in the minute after them. It rests on a few weeks, and we cannot tell a whale that pauses from clicks that our program misses.
 
-@solucas1 with Claude Code · [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM) · 2 January 2027 · [Plan](plan.md), public in [b2c066aefe](https://github.com/solucas1/whales2human/commit/b2c066aefe13d05de702732d6c87f930a150d4a4) before any listener in these hours was measured · scored once · a separate Claude session recounted it · no person has checked it.
+**The strongest objection:** on dates without a row of slow clicks in T-2038 the fall is −4.5 points (−8.1 to −1.1), and there the rule is not met. On the other dates it is −0.8 (−2.1 to +0.7). We looked at many groups, so this can be chance ([more](#how-quiet-were-these-hours)).
+
+@solucas1 with Claude Code · [#5994](https://github.com/DenisSergeevitch/whales2human/pull/5994) · 2 January 2027 · [Plan](plan.md), public in [b2c066aefe](https://github.com/solucas1/whales2human/commit/b2c066aefe13d05de702732d6c87f930a150d4a4) before any listener in these hours was measured · scored once · a separate Claude session recounted it · no person has checked it.
 
 *Slow clicks* are loud clicks of male sperm whales, one every 5 to 8 seconds, thought to be a signal to others. A *listener* is a direction with the usual hunting clicks. A *case* is one listener at one beginning of slow clicks, not one whale.
 
