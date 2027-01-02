@@ -1,0 +1,130 @@
+no list sw17_179a sw19_244a sw19_253a sw19_255d
+training tags, dates, seconds, positives 18 15 410085 209348
+training sw05_196a sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw09_142a sw09_153a sw09_160a sw10_149a sw10_150a sw16_126a sw16_130a sw16_131a sw16_134a sw16_134b sw16_135a sw16_136a
+test sw17_180a sw17_182a sw17_182b sw17_184a sw17_186a sw17_186b sw17_188a sw17_191a sw19_241a sw19_241b sw19_245a sw19_248b sw19_250a sw19_253b sw19_253c sw19_254a sw19_255b sw19_255c sw19_259a sw19_259b
+empty test overlap
+panel method reference detected hit1 hit2 hit5 shift10 recall precision F1
+sw17_180 rigid 85 111 69 69 72 1 0.81176 0.62162 0.70408
+sw17_180 learned 85 106 72 72 74 0 0.84706 0.67925 0.75393
+sw17_182 rigid 105 182 69 70 78 1 0.66667 0.38462 0.48780
+sw17_182 learned 105 175 71 72 80 0 0.68571 0.41143 0.51429
+sw17_184 rigid 137 155 85 87 98 3 0.63504 0.56129 0.59589
+sw17_184 learned 137 145 85 87 92 2 0.63504 0.60000 0.61702
+sw17_186 rigid 175 192 85 89 119 1 0.50857 0.46354 0.48501
+sw17_186 learned 175 184 98 109 123 4 0.62286 0.59239 0.60724
+sw17_188 rigid 84 135 44 46 55 2 0.54762 0.34074 0.42009
+sw17_188 learned 84 120 42 48 54 3 0.57143 0.40000 0.47059
+sw17_191 rigid 114 150 76 77 79 0 0.67544 0.51333 0.58333
+sw17_191 learned 114 139 72 74 78 2 0.64912 0.53237 0.58498
+sw19_241 rigid 103 196 53 53 63 0 0.51456 0.27041 0.35452
+sw19_241 learned 103 195 56 57 63 1 0.55340 0.29231 0.38255
+sw19_245 rigid 32 84 13 13 16 1 0.40625 0.15476 0.22414
+sw19_245 learned 32 68 11 12 14 0 0.37500 0.17647 0.24000
+sw19_248 rigid 82 160 33 35 48 1 0.42683 0.21875 0.28926
+sw19_248 learned 82 156 15 18 36 2 0.21951 0.11538 0.15126
+sw19_250 rigid 100 153 56 59 68 0 0.59000 0.38562 0.46640
+sw19_250 learned 100 156 53 59 67 1 0.59000 0.37821 0.46094
+sw19_253 rigid 47 74 30 31 33 2 0.65957 0.41892 0.51240
+sw19_253 learned 47 63 33 34 35 0 0.72340 0.53968 0.61818
+sw19_254 rigid 34 111 11 11 13 0 0.32353 0.09910 0.15172
+sw19_254 learned 34 78 8 11 13 0 0.32353 0.14103 0.19643
+sw19_255 rigid 77 192 62 62 63 0 0.80519 0.32292 0.46097
+sw19_255 learned 77 227 60 60 61 0 0.77922 0.26432 0.39474
+sw19_259 rigid 80 172 39 39 42 0 0.48750 0.22674 0.30952
+sw19_259 learned 80 161 36 39 42 0 0.48750 0.24224 0.32365
+pooled rigid 1255 2067 725 741 847 12 0.59044 0.35849 0.44612
+pooled learned 1255 1973 712 752 832 15 0.59920 0.38115 0.46592
+without_short rigid 971 1597 602 615 687 10 0.63337 0.38510 0.47897
+without_short learned 971 1539 583 609 668 10 0.62719 0.39571 0.48526
+drop_sw17_180 rigid 1170 1956 656 672 775 11 0.57436 0.34356 0.42994
+drop_sw17_180 learned 1170 1867 640 680 758 15 0.58120 0.36422 0.44781
+drop_sw17_182 rigid 1150 1885 656 671 769 11 0.58348 0.35597 0.44217
+drop_sw17_182 learned 1150 1798 641 680 752 15 0.59130 0.37820 0.46133
+drop_sw17_184 rigid 1118 1912 640 654 749 9 0.58497 0.34205 0.43168
+drop_sw17_184 learned 1118 1828 627 665 740 13 0.59481 0.36379 0.45146
+drop_sw17_186 rigid 1080 1875 640 652 728 11 0.60370 0.34773 0.44129
+drop_sw17_186 learned 1080 1789 614 643 709 11 0.59537 0.35942 0.44824
+drop_sw17_188 rigid 1171 1932 681 695 792 10 0.59351 0.35973 0.44795
+drop_sw17_188 learned 1171 1853 670 704 778 12 0.60120 0.37992 0.46561
+drop_sw17_191 rigid 1141 1917 649 664 768 12 0.58195 0.34637 0.43427
+drop_sw17_191 learned 1141 1834 640 678 754 13 0.59422 0.36968 0.45580
+drop_sw19_241 rigid 1152 1871 672 688 784 12 0.59722 0.36772 0.45518
+drop_sw19_241 learned 1152 1778 656 695 769 14 0.60330 0.39089 0.47440
+drop_sw19_245 rigid 1223 1983 712 728 831 11 0.59526 0.36712 0.45415
+drop_sw19_245 learned 1223 1905 701 740 818 15 0.60507 0.38845 0.47315
+drop_sw19_248 rigid 1173 1907 692 706 799 11 0.60188 0.37021 0.45844
+drop_sw19_248 learned 1173 1817 697 734 796 13 0.62575 0.40396 0.49097
+drop_sw19_250 rigid 1155 1914 669 682 779 12 0.59048 0.35632 0.44444
+drop_sw19_250 learned 1155 1817 659 693 765 14 0.60000 0.38140 0.46635
+drop_sw19_253 rigid 1208 1993 695 710 814 10 0.58775 0.35625 0.44361
+drop_sw19_253 learned 1208 1910 679 718 797 15 0.59437 0.37592 0.46055
+drop_sw19_254 rigid 1221 1956 714 730 834 12 0.59787 0.37321 0.45955
+drop_sw19_254 learned 1221 1895 704 741 819 15 0.60688 0.39103 0.47561
+drop_sw19_255 rigid 1178 1875 663 679 784 12 0.57640 0.36213 0.44481
+drop_sw19_255 learned 1178 1746 652 692 771 15 0.58744 0.39633 0.47332
+drop_sw19_259 rigid 1175 1895 686 702 805 12 0.59745 0.37045 0.45733
+drop_sw19_259 learned 1175 1812 676 713 790 15 0.60681 0.39349 0.47740
+pooled F1 change +0.019806 candidate False
+Paired forecasts
+241 annotated (G=F) dates/dirs/B 1 2 11 use/pause/unstable/shared/both/flip 7 4 0 0 0 0 H=0.14342941 C=0.15588854 persistence=0.23750000 F=0.13146763 U=0.15870197 mirror=0.20658612 G=0.13146763 gain=0.02442090
+rigid 241 prefix checks, missing outcome 12 0
+rigid 241 dates/dirs/B 1 2 12 use/pause/unstable/shared/both/flip 4 4 1 3 0 0 H=0.11824058 C=0.12197514 persistence=0.27083333 F=0.12666660 U=0.12483458 mirror=0.14657256 G=0.11274522 gain=0.00922992
+241 RC x list R/P/- 5 0 2 | 1 2 1 | 2 2 0 RC restarts used 4
+rigid Dominica0 prefix checks, missing outcome 57 1
+rigid Dominica0 dates/dirs/B 4 12 56 use/pause/unstable/shared/both/flip 11 42 3 0 0 1 H=0.13438892 C=0.13348660 persistence=0.18174603 F=0.13331293 U=0.14409171 mirror=0.14026453 G=0.13059479 gain=0.00289181
+rigid sw14_119 dates/dirs/B 1 2 11 use/pause/unstable/shared/both/flip 0 11 0 0 0 0 H=0.21128198 C=0.22003153 persistence=0.22321429 F=0.22003153 U=0.27412220 mirror=0.22003153 G=0.22003153 gain=0.00000000
+rigid drop sw14_119 dates/dirs/B 3 10 45 use/pause/unstable/shared/both/flip 11 31 3 0 0 1 H=0.10875790 C=0.10463829 persistence=0.16792328 F=0.10440672 U=0.10074821 mirror=0.11367553 G=0.10078255 gain=0.00385575
+rigid sw15_061 dates/dirs/B 1 2 16 use/pause/unstable/shared/both/flip 7 8 1 0 0 1 H=0.07575474 C=0.07117501 persistence=0.09027778 F=0.04225869 U=0.03705593 mirror=0.11500933 G=0.04350570 gain=0.02766931
+rigid drop sw15_061 dates/dirs/B 3 10 40 use/pause/unstable/shared/both/flip 4 34 2 0 0 0 H=0.15393365 C=0.15425713 persistence=0.21223545 F=0.16366434 U=0.17977030 mirror=0.14868293 G=0.15962449 gain=-0.00536736
+rigid sw15_078 dates/dirs/B 1 6 18 use/pause/unstable/shared/both/flip 2 14 2 0 0 0 H=0.21961734 C=0.21966096 persistence=0.31527778 F=0.23552696 U=0.23991879 mirror=0.20761955 G=0.22340742 gain=-0.00374646
+rigid drop sw15_078 dates/dirs/B 3 6 38 use/pause/unstable/shared/both/flip 9 28 1 0 0 1 H=0.10597945 C=0.10476182 persistence=0.13723545 F=0.09924158 U=0.11214934 mirror=0.11781286 G=0.09965725 gain=0.00510456
+rigid sw15_090 dates/dirs/B 1 2 11 use/pause/unstable/shared/both/flip 2 9 0 0 0 0 H=0.03090163 C=0.02307890 persistence=0.09821429 F=0.03543452 U=0.02526990 mirror=0.01839771 G=0.03543452 gain=-0.01235561
+rigid drop sw15_090 dates/dirs/B 3 10 45 use/pause/unstable/shared/both/flip 9 33 3 0 0 1 H=0.16888469 C=0.17028917 persistence=0.20958995 F=0.16593906 U=0.18369898 mirror=0.18088680 G=0.16231489 gain=0.00797428
+rigid omit suspect tags dates/dirs/B 3 6 35 use/pause/unstable/shared/both/flip 11 22 2 0 0 1 H=0.11131206 C=0.09980310 persistence=0.23644180 F=0.10340767 U=0.10367592 mirror=0.10676795 G=0.09844499 gain=0.00135811
+rigid Dominica15 prefix checks, missing outcome 54 1
+rigid Dominica15 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 13 40 0 0 0 0 H=0.11770225 C=0.12041153 persistence=0.16163194 F=0.12413110 U=0.13853416 mirror=0.12214757 G=0.12413110 gain=-0.00371956
+rigid Dominica30 prefix checks, missing outcome 54 1
+rigid Dominica30 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 10 40 3 0 0 1 H=0.13255910 C=0.13321083 persistence=0.15972222 F=0.13294760 U=0.15408179 mirror=0.13805972 G=0.13425828 gain=-0.00104745
+rigid Dominica45 prefix checks, missing outcome 56 1
+rigid Dominica45 dates/dirs/B 4 12 55 use/pause/unstable/shared/both/flip 13 41 1 0 0 3 H=0.13960672 C=0.14730548 persistence=0.18402778 F=0.15929985 U=0.18257342 mirror=0.14316408 G=0.16009205 gain=-0.01278656
+rigid forecast candidate False
+learned 241 prefix checks, missing outcome 14 0
+learned 241 dates/dirs/B 1 2 14 use/pause/unstable/shared/both/flip 6 4 0 4 0 0 H=0.14158200 C=0.14155006 persistence=0.27678571 F=0.14777620 U=0.16548344 mirror=0.16100629 G=0.13758822 gain=0.00396183
+241 RC x list R/P/- 6 0 1 | 2 1 1 | 2 3 0 RC restarts used 5
+learned Dominica0 prefix checks, missing outcome 58 1
+learned Dominica0 dates/dirs/B 4 12 57 use/pause/unstable/shared/both/flip 13 42 2 0 0 1 H=0.13515329 C=0.13451064 persistence=0.18174603 F=0.13616154 U=0.14701989 mirror=0.14030681 G=0.13509047 gain=-0.00057984
+learned sw14_119 dates/dirs/B 1 2 11 use/pause/unstable/shared/both/flip 0 11 0 0 0 0 H=0.21141324 C=0.21975353 persistence=0.22321429 F=0.21975353 U=0.27389386 mirror=0.21975353 G=0.21975353 gain=0.00000000
+learned drop sw14_119 dates/dirs/B 3 10 46 use/pause/unstable/shared/both/flip 13 31 2 0 0 1 H=0.10973330 C=0.10609634 persistence=0.16792328 F=0.10829754 U=0.10472857 mirror=0.11382457 G=0.10686945 gain=-0.00077311
+learned sw15_061 dates/dirs/B 1 2 17 use/pause/unstable/shared/both/flip 8 8 1 0 0 1 H=0.07872631 C=0.07553653 persistence=0.09027778 F=0.05391434 U=0.04897227 mirror=0.11544856 G=0.05500693 gain=0.02052960
+learned drop sw15_061 dates/dirs/B 3 10 40 use/pause/unstable/shared/both/flip 5 34 1 0 0 0 H=0.15396228 C=0.15416867 persistence=0.21223545 F=0.16357727 U=0.17970243 mirror=0.14859289 G=0.16178498 gain=-0.00761631
+learned sw15_078 dates/dirs/B 1 6 18 use/pause/unstable/shared/both/flip 3 14 1 0 0 0 H=0.21965714 C=0.21967167 persistence=0.31527778 F=0.23553367 U=0.23992986 mirror=0.20763054 G=0.23015681 gain=-0.01048514
+learned drop sw15_078 dates/dirs/B 3 6 39 use/pause/unstable/shared/both/flip 10 28 1 0 0 1 H=0.10698533 C=0.10612362 persistence=0.13723545 F=0.10303749 U=0.11604990 mirror=0.11786557 G=0.10340169 gain=0.00272193
+learned sw15_090 dates/dirs/B 1 2 11 use/pause/unstable/shared/both/flip 2 9 0 0 0 0 H=0.03081645 C=0.02308081 persistence=0.09821429 F=0.03544461 U=0.02528357 mirror=0.01839462 G=0.03544461 gain=-0.01236380
+learned drop sw15_090 dates/dirs/B 3 10 46 use/pause/unstable/shared/both/flip 11 33 2 0 0 1 H=0.16993223 C=0.17165391 persistence=0.20958995 F=0.16973384 U=0.18759866 mirror=0.18094421 G=0.16830576 gain=0.00334815
+learned omit suspect tags dates/dirs/B 3 6 36 use/pause/unstable/shared/both/flip 12 22 2 0 0 1 H=0.11218407 C=0.10121928 persistence=0.23644180 F=0.10725398 U=0.10763788 mirror=0.10687557 G=0.10224132 gain=-0.00102204
+learned Dominica15 prefix checks, missing outcome 54 1
+learned Dominica15 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 13 40 0 0 0 0 H=0.11771495 C=0.12033777 persistence=0.16163194 F=0.12405592 U=0.13847966 mirror=0.12208168 G=0.12405592 gain=-0.00371815
+learned Dominica30 prefix checks, missing outcome 55 1
+learned Dominica30 dates/dirs/B 4 12 54 use/pause/unstable/shared/both/flip 12 41 1 0 0 1 H=0.12830792 C=0.13021322 persistence=0.15674603 F=0.12948541 U=0.14970644 mirror=0.13614390 G=0.12993767 gain=0.00027555
+learned Dominica45 prefix checks, missing outcome 56 1
+learned Dominica45 dates/dirs/B 4 12 55 use/pause/unstable/shared/both/flip 14 41 0 0 0 3 H=0.13635375 C=0.14372242 persistence=0.18105159 F=0.15728664 U=0.17932759 mirror=0.13826768 G=0.15728664 gain=-0.01356423
+learned forecast candidate False
+rigid common 241 dates/dirs/B 1 2 10 use/pause/unstable/shared/both/flip 4 2 1 3 0 0 H=0.12165025 C=0.13186521 persistence=0.29166667 F=0.12785919 U=0.12475979 mirror=0.17071319 G=0.11761149 gain=0.01425372
+learned common 241 dates/dirs/B 1 2 10 use/pause/unstable/shared/both/flip 4 3 0 3 0 0 H=0.10931190 C=0.12129377 persistence=0.29166667 F=0.10222720 U=0.11428668 mirror=0.17424459 G=0.10774619 gain=0.01354758
+rigid common Dominica0 dates/dirs/B 4 12 56 use/pause/unstable/shared/both/flip 11 42 3 0 0 1 H=0.13438892 C=0.13348660 persistence=0.18174603 F=0.13331293 U=0.14409171 mirror=0.14026453 G=0.13059479 gain=0.00289181
+learned common Dominica0 dates/dirs/B 4 12 56 use/pause/unstable/shared/both/flip 12 42 2 0 0 1 H=0.13442253 C=0.13345108 persistence=0.18174603 F=0.13326361 U=0.14405771 mirror=0.14024578 G=0.13219255 gain=0.00125854
+rigid common Dominica15 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 13 40 0 0 0 0 H=0.11770225 C=0.12041153 persistence=0.16163194 F=0.12413110 U=0.13853416 mirror=0.12214757 G=0.12413110 gain=-0.00371956
+learned common Dominica15 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 13 40 0 0 0 0 H=0.11771495 C=0.12033777 persistence=0.16163194 F=0.12405592 U=0.13847966 mirror=0.12208168 G=0.12405592 gain=-0.00371815
+rigid common Dominica30 dates/dirs/B 4 12 52 use/pause/unstable/shared/both/flip 10 39 3 0 0 1 H=0.12811705 C=0.12840455 persistence=0.16388889 F=0.12814133 U=0.14624984 mirror=0.13325344 G=0.12945201 gain=-0.00104745
+learned common Dominica30 dates/dirs/B 4 12 52 use/pause/unstable/shared/both/flip 11 40 1 0 0 1 H=0.12847259 C=0.12871111 persistence=0.16388889 F=0.12851926 U=0.14717495 mirror=0.13328892 G=0.12897153 gain=-0.00026042
+rigid common Dominica45 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 13 40 0 0 0 3 H=0.14028806 C=0.14812684 persistence=0.18923611 F=0.16316312 U=0.18652798 mirror=0.14107496 G=0.16316312 gain=-0.01503628
+learned common Dominica45 dates/dirs/B 4 12 53 use/pause/unstable/shared/both/flip 13 40 0 0 0 3 H=0.14034899 C=0.14802549 persistence=0.18923611 F=0.16304925 U=0.18644779 mirror=0.14097999 G=0.16304925 gain=-0.01502376
+rigid reweighted total +0.00289181
+extra learned sw15_061 use direction n 8 weight 0.01562500 raw gain -0.11367448 weighted gain -0.00177616
+learned reweighted total -0.00057984
+Post-score diagnostics, comparison against the other list of spans
+rigid RC [('hit', 741), ('inside', 17), ('other start', 90), ('outside', 407)]
+rigid detected [('hit', 741), ('inside', 199), ('other start', 659), ('outside', 468)]
+learned RC [('hit', 752), ('inside', 61), ('other start', 71), ('outside', 371)]
+learned detected [('hit', 752), ('inside', 88), ('other start', 749), ('outside', 384)]
+learned near ineligible RC start [('long far', 39), ('long near limit', 1), ('short far', 611), ('short near limit', 98)]
