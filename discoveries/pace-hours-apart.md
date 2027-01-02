@@ -17,7 +17,7 @@ Owner @abarsegov, with a Claude Code agent. Continues [the pace of the hour](pac
 | A. Whales of different size 0.5 to 3.1 hours apart at one place have a similar pace | +0.16 (0.00 to 0.38) | **+0.15 (0.08 to 0.21)**, 3,250 pairs in 193 weeks | **held** |
 | B. They are more alike than whales of different size 1 to 3 days apart, by | +0.12 (-0.05 to 0.33) | **+0.12 (0.05 to 0.19)** | **held** |
 | C. A remains without size, number of clicks around, noise, loudness and purity | +0.13 (0.06 to 0.28) | **+0.06 (0.01 to 0.10)** | **held** |
-| D. Whales of the same hour 31 to 120 km apart are not alike, upper end below 0.10 | not possible | **+0.01 (-0.02 to 0.05)**, 6,110 pairs | **held** |
+| D. Whales of the same hour 39 to 121 km apart are not alike, upper end below 0.10 | not possible | **+0.01 (-0.02 to 0.05)**, 6,110 pairs | **held** |
 
 The program reads about 30 seconds of every hour and two minutes if a whale clicks. It found 12,173 clean trains of clicks. In 4,180 of them the size can be read.
 
@@ -93,7 +93,7 @@ Off Dominica the same question is open: 0.01 (0.00 to 0.19) for recordings of on
 - "Different" rests on size alone, and [size is read with errors](#are-they-different-whales). Whales of one size are left out, though they may be different too.
 - A group that stays for hours with a habit of its own would look the same. So would food or depth, which nobody measured.
 - One hydrophone gives no direction. We do not know where the whales were.
-- **It is four stations, not five.** S7 has 3 pairs, the others 349 to 1,150. S1, S3 and S9 were moved by 45 to 53 km after the first half year, so these four stand for [seven positions](../experiments/deep-gulf/positions.csv).
+- **It is four stations, not five.** S7 has 3 pairs, the others 349 to 1,150. S1, S3 and S9 were moved by 45 to 74 km after the first half year, so these four stand for [seven positions](../experiments/deep-gulf/positions-corrected.csv). That takes the recorders from November 2019 on to stand where those before them stood, as both reports and the ship's times say. One sheet of the crew [has them 17 to 30 km away](../experiments/gulf-recorder/README.md#why-the-four-fourth-places-stay).
 - The sizes of females overlap, and one channel mixes neighbours, as @rskvazh warned in #1062 for this very recorder. Both make the test blunter.
 
 **What would refute it:** two more years at these places with a likeness as low as in the last seven months, or whales told apart by tag that are no more alike within three hours than after three days.

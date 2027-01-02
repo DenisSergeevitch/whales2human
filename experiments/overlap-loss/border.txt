@@ -1,0 +1,4 @@
+border 1.5 degrees: 2 near and 35 local pairs below, one-sided p of so few 0.1416
+border 4 degrees: 10 near and 117 local pairs below, one-sided p of so few 0.0359
+border 8 degrees: 25 near and 203 local pairs below, one-sided p of so few 0.1641
+the best of three borders in either direction is as good in 0.112 of 20,000 shuffles
