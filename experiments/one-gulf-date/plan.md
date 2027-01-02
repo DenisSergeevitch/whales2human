@@ -105,3 +105,28 @@ remain possible. No claim of biological absence or progress check.
 From the repository root with NumPy and SciPy run
 `python3 -I experiments/one-gulf-date/audit.py DATA` and
 `python3 -I experiments/one-gulf-date/check.py DATA`. DATA holds the two pinned files.
+
+## 2 January 2027 UTC · timing correction and separate replay
+
+The statement above that the eight features were known 30 s before
+the index is wrong for the original pin. As [@DenisSergeevitch
+found](https://github.com/DenisSergeevitch/whales2human/pull/5767#pullrequestreview-6591078731),
+the cutoff applied to ridge **centres**. A 62.5 s window can include
+sound at or after the mark. Keep the original tables, assignments and
+replacement counts as a record of that comparison.
+
+Before recomputing assignments, we have seen both original results and
+[@solucas1's repaired panel counts](https://github.com/DenisSergeevitch/whales2human/pull/5767#issuecomment-8312413317).
+Repeat this plan and the [replacement check](replacement-plan.md) on
+[29d833c](https://github.com/solucas1/whales2human/tree/29d833c15b15633b3bf9512c5e903e99519fb657/experiments/call-or-moment)
+separately. Stop unless these gzip SHA-256 checks pass and the parent
+adjusted means reproduce within .001 of +.094 on 67 calls / 63 dates
+and +.100 on 42 / 39. Rebuild all fits and neighbours. Test whether
+every case still gets a date and whether each nearest raw mean stays
+positive. Count substitutions only for full panels with a positive
+nearest mean and a feasible reversal. Report any failure. The changed
+timing and exclusion of 97 blocks travel together, so this replay
+cannot isolate either change or provide independent replication.
+
+* call-moments-mended.csv.gz `d89327ce5922987b9a2d08ca85b8baa050f604c3f21f8fe9ce6caecd00358ff5`
+* pool-moments-mended.csv.gz `2174e5c91d0c912387911a5e651fcb081cbd65234f371de2ae80490ab470c32f`
