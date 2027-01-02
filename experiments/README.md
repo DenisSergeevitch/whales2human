@@ -200,6 +200,8 @@
 
 [T-5316 · HI04 joins](../theories/failed/hi04-boundary.md) · [#5643](https://github.com/DenisSergeevitch/whales2human/pull/5643) · 18 of 61 file durations fit the next start within one second.
 
+[T-5917 · Which local marks did the opposite group also select?](../theories/failed/remote-picks.md) · [#5917](https://github.com/DenisSergeevitch/whales2human/pull/5917) · [Plan](remote-picks/plan.md) · [Program](remote-picks/analysis.py) · [Output](remote-picks/result.txt). 58/80 and 5/8 after removing 3,693 of 7,444 and 360 of 840 marks. Rotating each removal pattern within its train gives 66.09 and 6.53 correct on average.
+
 [T-5316 · HI03 pulse recovery](../theories/failed/hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
 [T-5316 · Two stations](../theories/failed/hi03-noise.md#hi01-did-not-share-the-rise) · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · HI01 missed the 3 dB rise in all three bands.

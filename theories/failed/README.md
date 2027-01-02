@@ -61,6 +61,8 @@
 
 [T-4240 · Choosing another visible count](any-visible.md) · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · The best visible row matched 261 times versus 454 for five on 547 cued returns.
 
+[T-5917 · Which local marks did the opposite group also select?](remote-picks.md) · [#5917](https://github.com/DenisSergeevitch/whales2human/pull/5917) · 58/80 and 5/8 after removing 3,693 of 7,444 and 360 of 840 marks. Rotating each removal pattern within its train gives 66.09 and 6.53 correct on average.
+
 [T-5072 · Tempo at fixed count](still-tempo.md) · [#5292](https://github.com/DenisSergeevitch/whales2human/pull/5292) · Scaling prior motion by tempo lost on five dates combined.
 
 [T-5610 · What a fast opening tells a companion](listener-side.md) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · It improved on the companion's own movement on 6 of 7 dates, p .070. The fast openings that fitted came from dives already begun.
