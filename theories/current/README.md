@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5936 · At Blake, a 3 dB reduction loses all original candidates on nine dates against 4.76 expected](lost-days.md) · [#5936](https://github.com/DenisSergeevitch/whales2human/pull/5936) · The 3 dB copies lost all linked candidates on 9 of 37 Blake dates and 9 of 19 Jordan dates. Exact level-matched expectations were 4.76 and 8.29 dates. Retain the original and new detections per date on independent fades and compare losses within the same noise and tracking conditions.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

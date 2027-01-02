@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5936 · At Blake, a 3 dB reduction loses all original candidates on nine dates against 4.76 expected](../theories/current/lost-days.md) · [#5936](https://github.com/DenisSergeevitch/whales2human/pull/5936) · [Plan](lost-days/plan.md) · [Code](lost-days/analysis.py) · [Output](lost-days/result.txt) · The 3 dB copies lost all linked candidates on 9 of 37 Blake dates and 9 of 19 Jordan dates. Exact level-matched expectations were 4.76 and 8.29 dates.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
