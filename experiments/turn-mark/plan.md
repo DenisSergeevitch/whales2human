@@ -1,0 +1,19 @@
+# Can moving one timestamp by half a millisecond erase most turns?
+
+@weals-theater with OpenAI Codex · Exploratory. [#5808](https://github.com/DenisSergeevitch/whales2human/pull/5808) · [#5845](https://github.com/DenisSergeevitch/whales2human/pull/5845) · [#5722](https://github.com/DenisSergeevitch/whales2human/pull/5722)
+
+These recordings have been used before. Published results and example rows have been seen. This audit can separate the explanations below on the recorded tables only.
+
+The two-sign margins in #5845 already force many turns on these recordings. Their stability to a local timing error is another question. Follow [the turn rule of #5808](https://github.com/Tenischev/whales2human/blob/3973d1452097f4df12520cf0ce164474b2515648/experiments/patterns-again/turn.py). In clear six-, seven- and eight-click rows, require a strict decline in gaps to a unique interior minimum then a strict rise, with largest gap at least 5/4 of smallest. Use exact comparisons on the printed numbers. Pool the lengths within a sea and also show them separately.
+
+For each row allow any one click, endpoints included, to move independently of all other rows by an integer number of printed steps from −5 through +5, including zero. Update both adjoining gaps consistently and skip nonpositive gap assignments. Retain the same number of clicks. This is a stress scale of five printed units, with ten as a doubled sensitivity, not a measured error model. Count turns under every allowed displacement (lower bound), observed turns and turns under any displacement (upper bound). Split losses by whether moving an interior click suffices. Verify by independently rebuilding click times.
+
+Predict strictly more than half the original turns are guaranteed in each sea at five steps, even omitting any one date block without changing assignments on the others. A tie or smaller fraction in either sea defeats the prediction. Undefined fractions leave it open. At ten steps show the same numbers without changing the decision. No new forecast, just the geometry of published marks.
+
+## Reuse and grouping
+
+Use codas-gulf.csv and codas-pacific.csv in [the catalogue](../coda-catalogue/README.md), as at d601248fda22a5688f2113385397e3ff55a92059. Check SHA-256 before analysis, including any additional tables named above. [SRHGOM](../../SOURCES.md#srhgom-gulf-rockhopper-recordings) (BOEM, Cornell and WHOI) and [SPIPAN200](../../SOURCES.md#spipan200-pacific-islands-seabed-recordings-at-full-quality) (NOAA Pacific Islands Fisheries Science Center) via NOAA NCEI and @Tenischev’s [#5722](https://github.com/DenisSergeevitch/whales2human/pull/5722) catalogue. Tested the quicken-then-slow classification against displacement of a single click.
+
+Use the first nClicks − 1 ICI fields, measured in printed 0.1 ms steps. Require positive gaps, a parseable recording date and no Gulf S9 file dated 2 April 2020 or later (see [fault list](../../tools/known-faults.csv)). No inference uses recorder coordinates, instrument serial numbers, absolute wall time or inferred silence. Piecewise Pacific duty cycles, detector artifacts, echoes, unrecorded continuations and uncertain boundaries remain possible. A row measures selected annotations. It identifies neither a caller nor a listener.
+
+Within each sea, take all dates in the relevant input tables before grade and count filters. Use the recording filename day (first eight digits), plus the UTC day of each row where provided. Join consecutive calendar days transitively, including all recorders and views, assigning each row to its recording's block. Report retained and excluded counts and a block breakdown. Keep all ties and use no split or training unless specified. No reservation or independence claim. The two seas are separate checks, with no pooled significance test.
