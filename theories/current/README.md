@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands. Have readers blinded to both lists assess a random sample of promoted calls and comparable singly detected candidates under the same level conditions.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

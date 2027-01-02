@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](../theories/current/clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · [Plan](clear-bonus/plan.md) · [Code](clear-bonus/analysis.py) · [Output](clear-bonus/result.txt) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
