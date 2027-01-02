@@ -1,0 +1,66 @@
+tag-ref-mismatch recount
+SPREAD world=W0 listeners=29 mean_of_means=-0.000155 mean_sd_across_strangers=0.087017 smallest_sd=0.058914 largest_sd=0.162415
+SPREAD world=L25a listeners=29 mean_of_means=+0.000776 mean_sd_across_strangers=0.086794 smallest_sd=0.057068 largest_sd=0.136367
+SPREAD world=L25b listeners=29 mean_of_means=-0.001018 mean_sd_across_strangers=0.089259 smallest_sd=0.051422 largest_sd=0.153136
+SPREAD world=L50a listeners=29 mean_of_means=+0.004220 mean_sd_across_strangers=0.089378 smallest_sd=0.054190 largest_sd=0.159207
+SPREAD world=L50b listeners=29 mean_of_means=+0.000206 mean_sd_across_strangers=0.090135 smallest_sd=0.055680 largest_sd=0.168437
+SPREAD world=L75a listeners=29 mean_of_means=+0.003675 mean_sd_across_strangers=0.090815 smallest_sd=0.044287 largest_sd=0.160401
+SPREAD world=L75b listeners=29 mean_of_means=+0.002966 mean_sd_across_strangers=0.088655 smallest_sd=0.057783 largest_sd=0.176770
+SPREAD world=W1 listeners=29 mean_of_means=+0.002772 mean_sd_across_strangers=0.093493 smallest_sd=0.052359 largest_sd=0.153654
+MATCHED cue=W0 ref=W0 size=7 found=109/2000
+MATCHED cue=W0 ref=W0 size=29 found=105/2000
+MATCHED cue=L25a ref=L25a size=7 found=95/2000
+MATCHED cue=L25a ref=L25a size=29 found=111/2000
+MATCHED cue=L25b ref=L25b size=7 found=102/2000
+MATCHED cue=L25b ref=L25b size=29 found=102/2000
+MATCHED cue=L50a ref=L50a size=7 found=93/2000
+MATCHED cue=L50a ref=L50a size=29 found=94/2000
+MATCHED cue=L50b ref=L50b size=7 found=109/2000
+MATCHED cue=L50b ref=L50b size=29 found=103/2000
+MATCHED cue=L75a ref=L75a size=7 found=86/2000
+MATCHED cue=L75a ref=L75a size=29 found=102/2000
+MATCHED cue=L75b ref=L75b size=7 found=85/2000
+MATCHED cue=L75b ref=L75b size=29 found=96/2000
+MATCHED cue=W1 ref=W1 size=7 found=83/2000
+MATCHED cue=W1 ref=W1 size=29 found=90/2000
+NEW group=clock cue=L25a ref=W0 size=7 found=83/2000 run=83 same
+NEW group=clock cue=L25a ref=W0 size=29 found=97/2000 run=97 same
+NEW group=clock cue=L25b ref=W0 size=7 found=113/2000 run=113 same
+NEW group=clock cue=L25b ref=W0 size=29 found=106/2000 run=106 same
+NEW group=clock cue=L50a ref=W0 size=7 found=110/2000 run=110 same
+NEW group=clock cue=L50a ref=W0 size=29 found=125/2000 run=125 same
+NEW group=clock cue=L50b ref=W0 size=7 found=124/2000 run=124 same
+NEW group=clock cue=L50b ref=W0 size=29 found=104/2000 run=104 same
+NEW group=clock cue=L75a ref=W0 size=7 found=129/2000 run=129 same
+NEW group=clock cue=L75a ref=W0 size=29 found=136/2000 run=136 same
+NEW group=clock cue=L75b ref=W0 size=7 found=101/2000 run=101 same
+NEW group=clock cue=L75b ref=W0 size=29 found=101/2000 run=101 same
+NEW group=clock cue=W1 ref=W0 size=7 found=144/2000 run=144 same
+NEW group=clock cue=W1 ref=W0 size=29 found=117/2000 run=117 same
+NEW group=hunt-number cue=W0 ref=W1 size=7 found=113/2000 run=113 same
+NEW group=hunt-number cue=W0 ref=W1 size=29 found=93/2000 run=93 same
+NEW group=hunt-number cue=L25a ref=W1 size=7 found=84/2000 run=84 same
+NEW group=hunt-number cue=L25a ref=W1 size=29 found=77/2000 run=77 same
+NEW group=hunt-number cue=L25b ref=W1 size=7 found=109/2000 run=109 same
+NEW group=hunt-number cue=L25b ref=W1 size=29 found=98/2000 run=98 same
+NEW group=hunt-number cue=L50a ref=W1 size=7 found=87/2000 run=87 same
+NEW group=hunt-number cue=L50a ref=W1 size=29 found=85/2000 run=85 same
+NEW group=hunt-number cue=L50b ref=W1 size=7 found=97/2000 run=97 same
+NEW group=hunt-number cue=L50b ref=W1 size=29 found=93/2000 run=93 same
+NEW group=hunt-number cue=L75a ref=W1 size=7 found=100/2000 run=100 same
+NEW group=hunt-number cue=L75a ref=W1 size=29 found=110/2000 run=110 same
+NEW group=hunt-number cue=L75b ref=W1 size=7 found=83/2000 run=83 same
+NEW group=hunt-number cue=L75b ref=W1 size=29 found=87/2000 run=87 same
+NEW group=other-locks cue=L25a ref=L25b size=7 found=83/2000 run=83 same
+NEW group=other-locks cue=L25a ref=L25b size=29 found=92/2000 run=92 same
+NEW group=other-locks cue=L25b ref=L25a size=7 found=131/2000 run=131 same
+NEW group=other-locks cue=L25b ref=L25a size=29 found=127/2000 run=127 same
+NEW group=other-locks cue=L50a ref=L50b size=7 found=101/2000 run=101 same
+NEW group=other-locks cue=L50a ref=L50b size=29 found=104/2000 run=104 same
+NEW group=other-locks cue=L50b ref=L50a size=7 found=123/2000 run=123 same
+NEW group=other-locks cue=L50b ref=L50a size=29 found=126/2000 run=126 same
+NEW group=other-locks cue=L75a ref=L75b size=7 found=116/2000 run=116 same
+NEW group=other-locks cue=L75a ref=L75b size=29 found=122/2000 run=122 same
+NEW group=other-locks cue=L75b ref=L75a size=7 found=82/2000 run=82 same
+NEW group=other-locks cue=L75b ref=L75a size=29 found=81/2000 run=81 same
+recount: 40 of 40 cells the same

@@ -1,0 +1,744 @@
+tag-ref-mismatch
+CHECK A PASS
+SCORE world=W0 exposure=no n=29 mean=-0.000155 min=-0.017658 max=+0.021543
+SCORE world=W0 exposure=yes n=29 mean=+0.003698 min=-0.066965 max=+0.077559
+SCORE world=L25a exposure=no n=29 mean=+0.000776 min=-0.024480 max=+0.043344
+SCORE world=L25a exposure=yes n=29 mean=+0.004715 min=-0.079147 max=+0.159120
+SCORE world=L25b exposure=no n=29 mean=-0.001018 min=-0.024218 max=+0.043815
+SCORE world=L25b exposure=yes n=29 mean=+0.003796 min=-0.037265 max=+0.058464
+SCORE world=L50a exposure=no n=29 mean=+0.004220 min=-0.036588 max=+0.066049
+SCORE world=L50a exposure=yes n=29 mean=+0.008768 min=-0.060586 max=+0.172417
+SCORE world=L50b exposure=no n=29 mean=+0.000206 min=-0.025309 max=+0.065508
+SCORE world=L50b exposure=yes n=29 mean=+0.007824 min=-0.054595 max=+0.147731
+SCORE world=L75a exposure=no n=29 mean=+0.003675 min=-0.030540 max=+0.076639
+SCORE world=L75a exposure=yes n=29 mean=+0.007000 min=-0.071314 max=+0.163721
+SCORE world=L75b exposure=no n=29 mean=+0.002966 min=-0.035286 max=+0.079444
+SCORE world=L75b exposure=yes n=29 mean=+0.008061 min=-0.047462 max=+0.167147
+SCORE world=W1 exposure=no n=29 mean=+0.002772 min=-0.034289 max=+0.090017
+SCORE world=W1 exposure=yes n=29 mean=+0.006041 min=-0.051713 max=+0.171244
+CELL group=clock cue=L25a ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=300000-301999
+SCORE buzz
+Zb 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+Zf 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Ta 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Tn 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+S2 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+S20 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous
+Ck 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+In 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Me 238/2000  11.90% Wilson 10.5535-13.3926 too-generous
+Mp 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Oh 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Rf 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Mr 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+CELL group=clock cue=L25a ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=302000-303999
+SCORE buzz
+Zb 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 58/2000   2.90% Wilson  2.2500- 3.7306 too-strict
+Zt 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Ta 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous
+Tn 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous
+S2 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+S20 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Ck 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous
+In 116/2000   5.80% Wilson  4.8578- 6.9117 holds
+Me 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+Mp 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+Oh 174/2000   8.70% Wilson  7.5426-10.0157 too-generous
+Rf 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+Mr 223/2000  11.15% Wilson  9.8443-12.6046 too-generous
+CELL group=clock cue=L25b ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=304000-305999
+SCORE buzz
+Zb 301/2000  15.05% Wilson 13.5500-16.6840 too-generous
+Zf 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Zs 43/2000   2.15% Wilson  1.6001- 2.8834 too-strict
+Zt 93/2000   4.65% Wilson  3.8109- 5.6630 holds
+Ta 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous
+Tn 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+S2 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+S20 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Ck 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+In 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Me 287/2000  14.35% Wilson 12.8818-15.9549 too-generous
+Mp 198/2000   9.90% Wilson  8.6669-11.2868 too-generous
+Oh 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Rf 113/2000   5.65% Wilson  4.7205- 6.7495 holds
+Mr 297/2000  14.85% Wilson 13.3590-16.4758 too-generous
+CELL group=clock cue=L25b ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=306000-307999
+SCORE buzz
+Zb 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Zf 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict
+Zt 89/2000   4.45% Wilson  3.6303- 5.4444 holds
+Ta 137/2000   6.85% Wilson  5.8236- 8.0418 too-generous
+Tn 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S2 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+S20 132/2000   6.60% Wilson  5.5929- 7.7735 too-generous
+Ck 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+In 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Me 317/2000  15.85% Wilson 14.3151-17.5159 too-generous
+Mp 177/2000   8.85% Wilson  7.6828-10.1750 too-generous
+Oh 191/2000   9.55% Wilson  8.3384-10.9167 too-generous
+Rf 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+Mr 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+CELL group=clock cue=L50a ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=308000-309999
+SCORE buzz
+Zb 277/2000  13.85% Wilson 12.4053-15.4333 too-generous
+Zf 78/2000   3.90% Wilson  3.1361- 4.8406 too-strict
+Zs 31/2000   1.55% Wilson  1.0941- 2.1917 too-strict
+Zt 72/2000   3.60% Wilson  2.8684- 4.5095 too-strict
+Ta 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+Tn 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+In 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+Me 255/2000  12.75% Wilson 11.3593-14.2835 too-generous
+Mp 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Oh 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Rf 110/2000   5.50% Wilson  4.5835- 6.5872 holds
+Mr 268/2000  13.40% Wilson 11.9770-14.9634 too-generous
+CELL group=clock cue=L50a ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Zf 112/2000   5.60% Wilson  4.6748- 6.6954 holds
+Zs 49/2000   2.45% Wilson  1.8582- 3.2242 too-strict
+Zt 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Ta 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Tn 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Ck 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous
+In 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Me 258/2000  12.90% Wilson 11.5017-14.4405 too-generous
+Mp 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Oh 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Rf 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Mr 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+CELL group=clock cue=L50b ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=312000-313999
+SCORE buzz
+Zb 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds
+Zs 45/2000   2.25% Wilson  1.6858- 2.9973 too-strict
+Zt 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict
+Ta 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Tn 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+S2 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+In 143/2000   7.15% Wilson  6.1010- 8.3633 too-generous
+Me 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Mp 223/2000  11.15% Wilson  9.8443-12.6046 too-generous
+Oh 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+Rf 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous
+Mr 299/2000  14.95% Wilson 13.4545-16.5799 too-generous
+CELL group=clock cue=L50b ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+Zf 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+Ta 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Tn 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+S2 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S20 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 189/2000   9.45% Wilson  8.2446-10.8109 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 208/2000  10.40% Wilson  9.1372-11.8147 too-generous
+Oh 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Rf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Mr 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+CELL group=clock cue=L75a ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=316000-317999
+SCORE buzz
+Zb 273/2000  13.65% Wilson 12.2149-15.2245 too-generous
+Zf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Zs 42/2000   2.10% Wilson  1.5573- 2.8263 too-strict
+Zt 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict
+Ta 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Tn 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+S2 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+S20 179/2000   8.95% Wilson  7.7763-10.2811 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Me 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Mp 225/2000  11.25% Wilson  9.9388-12.7098 too-generous
+Oh 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+Rf 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Mr 282/2000  14.10% Wilson 12.6435-15.6942 too-generous
+CELL group=clock cue=L75a ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 54/2000   2.70% Wilson  2.0752- 3.5061 too-strict
+Zt 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Ta 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+Tn 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+S2 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+S20 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Ck 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+In 202/2000  10.10% Wilson  8.8549-11.4981 too-generous
+Me 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+Mp 211/2000  10.55% Wilson  9.2784-11.9728 too-generous
+Oh 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous
+Rf 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Mr 306/2000  15.30% Wilson 13.7889-16.9441 too-generous
+CELL group=clock cue=L75b ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=320000-321999
+SCORE buzz
+Zb 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 33/2000   1.65% Wilson  1.1773- 2.3081 too-strict
+Zt 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict
+Ta 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+Tn 153/2000   7.65% Wilson  6.5646- 8.8978 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+Ck 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+In 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 228/2000  11.40% Wilson 10.0805-12.8675 too-generous
+Oh 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Rf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Mr 298/2000  14.90% Wilson 13.4067-16.5279 too-generous
+CELL group=clock cue=L75b ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict
+Zt 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Ta 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Tn 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S2 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S20 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Ck 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+In 206/2000  10.30% Wilson  9.0431-11.7092 too-generous
+Me 262/2000  13.10% Wilson 11.6917-14.6497 too-generous
+Mp 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Oh 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Rf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Mr 251/2000  12.55% Wilson 11.1695-14.0741 too-generous
+CELL group=clock cue=W1 ref=W0 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=4000-5999
+SCORE buzz
+Zb 274/2000  13.70% Wilson 12.2625-15.2767 too-generous
+Zf 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Zs 36/2000   1.80% Wilson  1.3030- 2.4818 too-strict
+Zt 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict
+Ta 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+Tn 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+S2 188/2000   9.40% Wilson  8.1977-10.7580 too-generous
+S20 194/2000   9.70% Wilson  8.4791-11.0754 too-generous
+Ck 103/2000   5.15% Wilson  4.2645- 6.2075 holds
+In 170/2000   8.50% Wilson  7.3559- 9.8032 too-generous
+Me 284/2000  14.20% Wilson 12.7388-15.7985 too-generous
+Mp 247/2000  12.35% Wilson 10.9798-13.8646 too-generous
+Oh 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+Rf 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous
+Mr 293/2000  14.65% Wilson 13.1680-16.2675 too-generous
+CELL group=clock cue=W1 ref=W0 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=6000-7999
+SCORE buzz
+Zb 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Zf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict
+Zt 77/2000   3.85% Wilson  3.0914- 4.7855 too-strict
+Ta 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous
+Tn 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+S2 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+In 335/2000  16.75% Wilson 15.1775-18.4500 too-generous
+Me 261/2000  13.05% Wilson 11.6442-14.5974 too-generous
+Mp 236/2000  11.80% Wilson 10.4588-13.2877 too-generous
+Oh 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+Rf 117/2000   5.85% Wilson  4.9036- 6.9657 holds
+Mr 247/2000  12.35% Wilson 10.9798-13.8646 too-generous
+CELL group=hunt cue=W0 ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=0-1999
+SCORE buzz
+Zb 288/2000  14.40% Wilson 12.9295-16.0070 too-generous
+Zf 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Zs 48/2000   2.40% Wilson  1.8149- 3.1676 too-strict
+Zt 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+Ta 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Tn 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+S2 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+S20 119/2000   5.95% Wilson  4.9952- 7.0737 holds
+Ck 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous
+In 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+Me 268/2000  13.40% Wilson 11.9770-14.9634 too-generous
+Mp 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Oh 189/2000   9.45% Wilson  8.2446-10.8109 too-generous
+Rf 113/2000   5.65% Wilson  4.7205- 6.7495 holds
+Mr 256/2000  12.80% Wilson 11.4068-14.3359 too-generous
+CELL group=hunt cue=W0 ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=2000-3999
+SCORE buzz
+Zb 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Zf 98/2000   4.90% Wilson  4.0373- 5.9356 holds
+Zs 57/2000   2.85% Wilson  2.2062- 3.6745 too-strict
+Zt 86/2000   4.30% Wilson  3.4951- 5.2801 holds
+Ta 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous
+Tn 117/2000   5.85% Wilson  4.9036- 6.9657 holds
+S2 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+S20 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Ck 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous
+In 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+Me 270/2000  13.50% Wilson 12.0721-15.0678 too-generous
+Mp 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Oh 213/2000  10.65% Wilson  9.3727-12.0782 too-generous
+Rf 93/2000   4.65% Wilson  3.8109- 5.6630 holds
+Mr 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+CELL group=hunt cue=L25a ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=300000-301999
+SCORE buzz
+Zb 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+Zf 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Ta 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Tn 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+S2 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+S20 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous
+Ck 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+In 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Me 238/2000  11.90% Wilson 10.5535-13.3926 too-generous
+Mp 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Oh 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Rf 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Mr 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+CELL group=hunt cue=L25a ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=302000-303999
+SCORE buzz
+Zb 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 58/2000   2.90% Wilson  2.2500- 3.7306 too-strict
+Zt 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Ta 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous
+Tn 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous
+S2 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+S20 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Ck 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous
+In 116/2000   5.80% Wilson  4.8578- 6.9117 holds
+Me 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+Mp 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+Oh 174/2000   8.70% Wilson  7.5426-10.0157 too-generous
+Rf 77/2000   3.85% Wilson  3.0914- 4.7855 too-strict
+Mr 223/2000  11.15% Wilson  9.8443-12.6046 too-generous
+CELL group=hunt cue=L25b ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=304000-305999
+SCORE buzz
+Zb 301/2000  15.05% Wilson 13.5500-16.6840 too-generous
+Zf 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Zs 43/2000   2.15% Wilson  1.6001- 2.8834 too-strict
+Zt 93/2000   4.65% Wilson  3.8109- 5.6630 holds
+Ta 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous
+Tn 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+S2 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+S20 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Ck 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+In 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Me 287/2000  14.35% Wilson 12.8818-15.9549 too-generous
+Mp 198/2000   9.90% Wilson  8.6669-11.2868 too-generous
+Oh 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Rf 109/2000   5.45% Wilson  4.5378- 6.5330 holds
+Mr 297/2000  14.85% Wilson 13.3590-16.4758 too-generous
+CELL group=hunt cue=L25b ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=306000-307999
+SCORE buzz
+Zb 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Zf 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict
+Zt 89/2000   4.45% Wilson  3.6303- 5.4444 holds
+Ta 137/2000   6.85% Wilson  5.8236- 8.0418 too-generous
+Tn 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S2 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+S20 132/2000   6.60% Wilson  5.5929- 7.7735 too-generous
+Ck 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+In 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Me 317/2000  15.85% Wilson 14.3151-17.5159 too-generous
+Mp 177/2000   8.85% Wilson  7.6828-10.1750 too-generous
+Oh 191/2000   9.55% Wilson  8.3384-10.9167 too-generous
+Rf 98/2000   4.90% Wilson  4.0373- 5.9356 holds
+Mr 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+CELL group=hunt cue=L50a ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=308000-309999
+SCORE buzz
+Zb 277/2000  13.85% Wilson 12.4053-15.4333 too-generous
+Zf 78/2000   3.90% Wilson  3.1361- 4.8406 too-strict
+Zs 31/2000   1.55% Wilson  1.0941- 2.1917 too-strict
+Zt 72/2000   3.60% Wilson  2.8684- 4.5095 too-strict
+Ta 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+Tn 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+In 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+Me 255/2000  12.75% Wilson 11.3593-14.2835 too-generous
+Mp 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Oh 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Rf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Mr 268/2000  13.40% Wilson 11.9770-14.9634 too-generous
+CELL group=hunt cue=L50a ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Zf 112/2000   5.60% Wilson  4.6748- 6.6954 holds
+Zs 49/2000   2.45% Wilson  1.8582- 3.2242 too-strict
+Zt 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Ta 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Tn 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Ck 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous
+In 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Me 258/2000  12.90% Wilson 11.5017-14.4405 too-generous
+Mp 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Oh 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Rf 85/2000   4.25% Wilson  3.4501- 5.2253 holds
+Mr 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+CELL group=hunt cue=L50b ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=312000-313999
+SCORE buzz
+Zb 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds
+Zs 45/2000   2.25% Wilson  1.6858- 2.9973 too-strict
+Zt 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict
+Ta 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Tn 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+S2 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+In 143/2000   7.15% Wilson  6.1010- 8.3633 too-generous
+Me 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Mp 223/2000  11.15% Wilson  9.8443-12.6046 too-generous
+Oh 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+Rf 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+Mr 299/2000  14.95% Wilson 13.4545-16.5799 too-generous
+CELL group=hunt cue=L50b ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+Zf 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+Ta 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Tn 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+S2 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S20 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 189/2000   9.45% Wilson  8.2446-10.8109 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 208/2000  10.40% Wilson  9.1372-11.8147 too-generous
+Oh 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Rf 93/2000   4.65% Wilson  3.8109- 5.6630 holds
+Mr 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+CELL group=hunt cue=L75a ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=316000-317999
+SCORE buzz
+Zb 273/2000  13.65% Wilson 12.2149-15.2245 too-generous
+Zf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Zs 42/2000   2.10% Wilson  1.5573- 2.8263 too-strict
+Zt 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict
+Ta 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Tn 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+S2 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+S20 179/2000   8.95% Wilson  7.7763-10.2811 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Me 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Mp 225/2000  11.25% Wilson  9.9388-12.7098 too-generous
+Oh 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+Rf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Mr 282/2000  14.10% Wilson 12.6435-15.6942 too-generous
+CELL group=hunt cue=L75a ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 54/2000   2.70% Wilson  2.0752- 3.5061 too-strict
+Zt 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Ta 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+Tn 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+S2 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+S20 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Ck 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+In 202/2000  10.10% Wilson  8.8549-11.4981 too-generous
+Me 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+Mp 211/2000  10.55% Wilson  9.2784-11.9728 too-generous
+Oh 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous
+Rf 110/2000   5.50% Wilson  4.5835- 6.5872 holds
+Mr 306/2000  15.30% Wilson 13.7889-16.9441 too-generous
+CELL group=hunt cue=L75b ref=W1 size=7 gap=none how=- share=- studies=2000 sets=200 seeds=320000-321999
+SCORE buzz
+Zb 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 33/2000   1.65% Wilson  1.1773- 2.3081 too-strict
+Zt 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict
+Ta 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+Tn 153/2000   7.65% Wilson  6.5646- 8.8978 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+Ck 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+In 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 228/2000  11.40% Wilson 10.0805-12.8675 too-generous
+Oh 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Rf 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Mr 298/2000  14.90% Wilson 13.4067-16.5279 too-generous
+CELL group=hunt cue=L75b ref=W1 size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict
+Zt 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Ta 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Tn 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S2 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S20 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Ck 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+In 206/2000  10.30% Wilson  9.0431-11.7092 too-generous
+Me 262/2000  13.10% Wilson 11.6917-14.6497 too-generous
+Mp 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Oh 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Rf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Mr 251/2000  12.55% Wilson 11.1695-14.0741 too-generous
+CELL group=other cue=L25a ref=L25b size=7 gap=none how=- share=- studies=2000 sets=200 seeds=300000-301999
+SCORE buzz
+Zb 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+Zf 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict
+Ta 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+Tn 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+S2 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous
+S20 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous
+Ck 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+In 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Me 238/2000  11.90% Wilson 10.5535-13.3926 too-generous
+Mp 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Oh 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Rf 83/2000   4.15% Wilson  3.3602- 5.1156 holds
+Mr 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+CELL group=other cue=L25a ref=L25b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=302000-303999
+SCORE buzz
+Zb 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 58/2000   2.90% Wilson  2.2500- 3.7306 too-strict
+Zt 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Ta 124/2000   6.20% Wilson  5.2247- 7.3432 too-generous
+Tn 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous
+S2 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+S20 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Ck 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous
+In 116/2000   5.80% Wilson  4.8578- 6.9117 holds
+Me 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+Mp 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+Oh 174/2000   8.70% Wilson  7.5426-10.0157 too-generous
+Rf 92/2000   4.60% Wilson  3.7657- 5.6084 holds
+Mr 223/2000  11.15% Wilson  9.8443-12.6046 too-generous
+CELL group=other cue=L25b ref=L25a size=7 gap=none how=- share=- studies=2000 sets=200 seeds=304000-305999
+SCORE buzz
+Zb 301/2000  15.05% Wilson 13.5500-16.6840 too-generous
+Zf 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Zs 43/2000   2.15% Wilson  1.6001- 2.8834 too-strict
+Zt 93/2000   4.65% Wilson  3.8109- 5.6630 holds
+Ta 128/2000   6.40% Wilson  5.4087- 7.5585 too-generous
+Tn 130/2000   6.50% Wilson  5.5008- 7.6660 too-generous
+S2 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous
+S20 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Ck 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+In 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Me 287/2000  14.35% Wilson 12.8818-15.9549 too-generous
+Mp 198/2000   9.90% Wilson  8.6669-11.2868 too-generous
+Oh 178/2000   8.90% Wilson  7.7296-10.2280 too-generous
+Rf 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous
+Mr 297/2000  14.85% Wilson 13.3590-16.4758 too-generous
+CELL group=other cue=L25b ref=L25a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=306000-307999
+SCORE buzz
+Zb 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Zf 95/2000   4.75% Wilson  3.9014- 5.7721 holds
+Zs 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict
+Zt 89/2000   4.45% Wilson  3.6303- 5.4444 holds
+Ta 137/2000   6.85% Wilson  5.8236- 8.0418 too-generous
+Tn 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S2 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+S20 132/2000   6.60% Wilson  5.5929- 7.7735 too-generous
+Ck 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+In 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Me 317/2000  15.85% Wilson 14.3151-17.5159 too-generous
+Mp 177/2000   8.85% Wilson  7.6828-10.1750 too-generous
+Oh 191/2000   9.55% Wilson  8.3384-10.9167 too-generous
+Rf 127/2000   6.35% Wilson  5.3627- 7.5047 too-generous
+Mr 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+CELL group=other cue=L50a ref=L50b size=7 gap=none how=- share=- studies=2000 sets=200 seeds=308000-309999
+SCORE buzz
+Zb 277/2000  13.85% Wilson 12.4053-15.4333 too-generous
+Zf 78/2000   3.90% Wilson  3.1361- 4.8406 too-strict
+Zs 31/2000   1.55% Wilson  1.0941- 2.1917 too-strict
+Zt 72/2000   3.60% Wilson  2.8684- 4.5095 too-strict
+Ta 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous
+Tn 164/2000   8.20% Wilson  7.0762- 9.4841 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+In 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+Me 255/2000  12.75% Wilson 11.3593-14.2835 too-generous
+Mp 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Oh 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+Rf 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Mr 268/2000  13.40% Wilson 11.9770-14.9634 too-generous
+CELL group=other cue=L50a ref=L50b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=310000-311999
+SCORE buzz
+Zb 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous
+Zf 112/2000   5.60% Wilson  4.6748- 6.6954 holds
+Zs 49/2000   2.45% Wilson  1.8582- 3.2242 too-strict
+Zt 101/2000   5.05% Wilson  4.1735- 6.0988 holds
+Ta 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Tn 155/2000   7.75% Wilson  6.6575- 9.0045 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous
+Ck 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous
+In 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Me 258/2000  12.90% Wilson 11.5017-14.4405 too-generous
+Mp 190/2000   9.50% Wilson  8.2915-10.8638 too-generous
+Oh 157/2000   7.85% Wilson  6.7504- 9.1112 too-generous
+Rf 104/2000   5.20% Wilson  4.3100- 6.2618 holds
+Mr 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+CELL group=other cue=L50b ref=L50a size=7 gap=none how=- share=- studies=2000 sets=200 seeds=312000-313999
+SCORE buzz
+Zb 283/2000  14.15% Wilson 12.6911-15.7463 too-generous
+Zf 90/2000   4.50% Wilson  3.6754- 5.4991 holds
+Zs 45/2000   2.25% Wilson  1.6858- 2.9973 too-strict
+Zt 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict
+Ta 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous
+Tn 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+S2 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous
+S20 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Ck 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+In 143/2000   7.15% Wilson  6.1010- 8.3633 too-generous
+Me 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Mp 223/2000  11.15% Wilson  9.8443-12.6046 too-generous
+Oh 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+Rf 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous
+Mr 299/2000  14.95% Wilson 13.4545-16.5799 too-generous
+CELL group=other cue=L50b ref=L50a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=314000-315999
+SCORE buzz
+Zb 138/2000   6.90% Wilson  5.8698- 8.0954 too-generous
+Zf 91/2000   4.55% Wilson  3.7205- 5.5538 holds
+Zs 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict
+Zt 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+Ta 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+Tn 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous
+S2 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous
+S20 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 189/2000   9.45% Wilson  8.2446-10.8109 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 208/2000  10.40% Wilson  9.1372-11.8147 too-generous
+Oh 184/2000   9.20% Wilson  8.0103-10.5461 too-generous
+Rf 126/2000   6.30% Wilson  5.3167- 7.4509 too-generous
+Mr 249/2000  12.45% Wilson 11.0746-13.9693 too-generous
+CELL group=other cue=L75a ref=L75b size=7 gap=none how=- share=- studies=2000 sets=200 seeds=316000-317999
+SCORE buzz
+Zb 273/2000  13.65% Wilson 12.2149-15.2245 too-generous
+Zf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Zs 42/2000   2.10% Wilson  1.5573- 2.8263 too-strict
+Zt 76/2000   3.80% Wilson  3.0467- 4.7304 too-strict
+Ta 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Tn 161/2000   8.05% Wilson  6.9365- 9.3244 too-generous
+S2 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous
+S20 179/2000   8.95% Wilson  7.7763-10.2811 too-generous
+Ck 114/2000   5.70% Wilson  4.7663- 6.8036 holds
+In 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Me 296/2000  14.80% Wilson 13.3112-16.4237 too-generous
+Mp 225/2000  11.25% Wilson  9.9388-12.7098 too-generous
+Oh 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous
+Rf 116/2000   5.80% Wilson  4.8578- 6.9117 holds
+Mr 282/2000  14.10% Wilson 12.6435-15.6942 too-generous
+CELL group=other cue=L75a ref=L75b size=29 gap=none how=- share=- studies=2000 sets=200 seeds=318000-319999
+SCORE buzz
+Zb 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous
+Zf 100/2000   5.00% Wilson  4.1281- 6.0444 holds
+Zs 54/2000   2.70% Wilson  2.0752- 3.5061 too-strict
+Zt 94/2000   4.70% Wilson  3.8561- 5.7176 holds
+Ta 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+Tn 175/2000   8.75% Wilson  7.5893-10.0688 too-generous
+S2 182/2000   9.10% Wilson  7.9167-10.4401 too-generous
+S20 185/2000   9.25% Wilson  8.0571-10.5991 too-generous
+Ck 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous
+In 202/2000  10.10% Wilson  8.8549-11.4981 too-generous
+Me 278/2000  13.90% Wilson 12.4529-15.4855 too-generous
+Mp 211/2000  10.55% Wilson  9.2784-11.9728 too-generous
+Oh 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous
+Rf 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous
+Mr 306/2000  15.30% Wilson 13.7889-16.9441 too-generous
+CELL group=other cue=L75b ref=L75a size=7 gap=none how=- share=- studies=2000 sets=200 seeds=320000-321999
+SCORE buzz
+Zb 259/2000  12.95% Wilson 11.5492-14.4928 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 33/2000   1.65% Wilson  1.1773- 2.3081 too-strict
+Zt 75/2000   3.75% Wilson  3.0021- 4.6752 too-strict
+Ta 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous
+Tn 153/2000   7.65% Wilson  6.5646- 8.8978 too-generous
+S2 160/2000   8.00% Wilson  6.8899- 9.2711 too-generous
+S20 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous
+Ck 106/2000   5.30% Wilson  4.4010- 6.3704 holds
+In 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous
+Me 272/2000  13.60% Wilson 12.1673-15.1723 too-generous
+Mp 228/2000  11.40% Wilson 10.0805-12.8675 too-generous
+Oh 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous
+Rf 82/2000   4.10% Wilson  3.3153- 5.0607 holds
+Mr 298/2000  14.90% Wilson 13.4067-16.5279 too-generous
+CELL group=other cue=L75b ref=L75a size=29 gap=none how=- share=- studies=2000 sets=200 seeds=322000-323999
+SCORE buzz
+Zb 136/2000   6.80% Wilson  5.7774- 7.9882 too-generous
+Zf 87/2000   4.35% Wilson  3.5401- 5.3349 holds
+Zs 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict
+Zt 84/2000   4.20% Wilson  3.4051- 5.1705 holds
+Ta 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous
+Tn 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S2 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+S20 146/2000   7.30% Wilson  6.2399- 8.5238 too-generous
+Ck 97/2000   4.85% Wilson  3.9920- 5.8811 holds
+In 206/2000  10.30% Wilson  9.0431-11.7092 too-generous
+Me 262/2000  13.10% Wilson 11.6917-14.6497 too-generous
+Mp 222/2000  11.10% Wilson  9.7971-12.5520 too-generous
+Oh 140/2000   7.00% Wilson  5.9622- 8.2026 too-generous
+Rf 81/2000   4.05% Wilson  3.2705- 5.0057 holds
+Mr 251/2000  12.55% Wilson 11.1695-14.0741 too-generous
+READ group=clock size=29
+LEVEL 25 word=holds matched=holds L25a 97/2000 holds L25b 106/2000 holds | matched L25a 111/2000 holds L25b 102/2000 holds
+LEVEL 50 word=too-generous the draws disagree matched=holds L50a 125/2000 too-generous L50b 104/2000 holds | matched L50a 94/2000 holds L50b 103/2000 holds
+LEVEL 75 word=too-generous the draws disagree matched=holds L75a 136/2000 too-generous L75b 101/2000 holds | matched L75a 102/2000 holds L75b 96/2000 holds
+LEVEL 100 word=holds matched=holds W1 117/2000 holds | matched W1 90/2000 holds
+FIRST group=clock size=29 50
+MOVE group=clock size=29 does-not-rise
+READ group=hunt size=29
+LEVEL 0 word=holds matched=holds W0 93/2000 holds | matched W0 105/2000 holds
+LEVEL 25 word=disagree the draws disagree matched=holds L25a 77/2000 too-strict L25b 98/2000 holds | matched L25a 111/2000 holds L25b 102/2000 holds
+LEVEL 50 word=holds matched=holds L50a 85/2000 holds L50b 93/2000 holds | matched L50a 94/2000 holds L50b 103/2000 holds
+LEVEL 75 word=holds matched=holds L75a 110/2000 holds L75b 87/2000 holds | matched L75a 102/2000 holds L75b 96/2000 holds
+FIRST group=hunt size=29 none
+MOVE group=hunt size=29 does-not-rise
+READ group=other size=29
+LEVEL 25 word=too-generous the draws disagree matched=holds L25a 92/2000 holds L25b 127/2000 too-generous | matched L25a 111/2000 holds L25b 102/2000 holds
+LEVEL 50 word=too-generous the draws disagree matched=holds L50a 104/2000 holds L50b 126/2000 too-generous | matched L50a 94/2000 holds L50b 103/2000 holds
+LEVEL 75 word=too-generous the draws disagree matched=holds L75a 122/2000 too-generous L75b 81/2000 holds | matched L75a 102/2000 holds L75b 96/2000 holds
+FIRST group=other size=29 25
+MOVE group=other size=29 same-level
+READ group=clock size=7
+LEVEL 25 word=holds matched=holds L25a 83/2000 holds L25b 113/2000 holds | matched L25a 95/2000 holds L25b 102/2000 holds
+LEVEL 50 word=too-generous the draws disagree matched=holds L50a 110/2000 holds L50b 124/2000 too-generous | matched L50a 93/2000 holds L50b 109/2000 holds
+LEVEL 75 word=too-generous the draws disagree matched=holds L75a 129/2000 too-generous L75b 101/2000 holds | matched L75a 86/2000 holds L75b 85/2000 holds
+LEVEL 100 word=too-generous matched=holds W1 144/2000 too-generous | matched W1 83/2000 holds
+FIRST group=clock size=7 50
+MOVE group=clock size=7 does-not-rise
+READ group=hunt size=7
+LEVEL 0 word=holds matched=holds W0 113/2000 holds | matched W0 109/2000 holds
+LEVEL 25 word=holds matched=holds L25a 84/2000 holds L25b 109/2000 holds | matched L25a 95/2000 holds L25b 102/2000 holds
+LEVEL 50 word=holds matched=holds L50a 87/2000 holds L50b 97/2000 holds | matched L50a 93/2000 holds L50b 109/2000 holds
+LEVEL 75 word=holds matched=holds L75a 100/2000 holds L75b 83/2000 holds | matched L75a 86/2000 holds L75b 85/2000 holds
+FIRST group=hunt size=7 none
+MOVE group=hunt size=7 rise
+READ group=other size=7
+LEVEL 25 word=too-generous the draws disagree matched=holds L25a 83/2000 holds L25b 131/2000 too-generous | matched L25a 95/2000 holds L25b 102/2000 holds
+LEVEL 50 word=too-generous the draws disagree matched=holds L50a 101/2000 holds L50b 123/2000 too-generous | matched L50a 93/2000 holds L50b 109/2000 holds
+LEVEL 75 word=holds matched=holds L75a 116/2000 holds L75b 82/2000 holds | matched L75a 86/2000 holds L75b 85/2000 holds
+FIRST group=other size=7 25
+MOVE group=other size=7 same-level
+HEADLINE size=29 group=clock at=50 word=too-generous too-generous=yes
+HEADLINE size=29 group=clock at=75 word=too-generous too-generous=yes
+HEADLINE size=29 group=hunt at=50 word=holds too-generous=no
+HEADLINE size=29 group=hunt at=75 word=holds too-generous=no
+HEADLINE size=29 group=other at=50 word=too-generous too-generous=yes
+HEADLINE size=29 group=other at=75 word=too-generous too-generous=yes

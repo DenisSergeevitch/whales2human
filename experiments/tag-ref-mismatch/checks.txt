@@ -1,0 +1,723 @@
+tag-ref-mismatch checks
+CHECK A world=W0 size=7 score=buzz Zb 288/288 PASS
+CHECK A world=W0 size=7 score=buzz Zf 79/79 PASS
+CHECK A world=W0 size=7 score=buzz Zs 48/48 PASS
+CHECK A world=W0 size=7 score=buzz Zt 81/81 PASS
+CHECK A world=W0 size=7 score=buzz Ta plan 117/117 rank 123/123 PASS
+CHECK A world=W0 size=7 score=buzz Tn plan 123/123 rank 123/123 PASS
+CHECK A world=W0 size=7 score=buzz S2 plan 114/114 rank 125/125 PASS
+CHECK A world=W0 size=7 score=buzz S20 plan 121/121 rank 119/119 PASS
+CHECK A world=W0 size=7 score=buzz Ck plan 123/123 rank 148/148 PASS
+CHECK A world=W0 size=7 score=buzz In plan 114/114 rank 120/120 PASS
+CHECK A world=W0 size=7 score=buzz Me plan 126/126 rank 268/268 PASS
+CHECK A world=W0 size=7 score=buzz Mp plan 65/65 rank 167/167 PASS
+CHECK A world=W0 size=7 score=buzz Oh plan 127/127 rank 189/189 PASS
+CHECK A world=W0 size=7 score=buzz Rf plan 105/105 rank 109/109 PASS
+CHECK A world=W0 size=7 score=buzz Mr plan 148/148 rank 256/256 PASS
+CHECK A world=W0 size=7 score=click Zb 265/265 PASS
+CHECK A world=W0 size=7 score=click Zf 85/85 PASS
+CHECK A world=W0 size=7 score=click Zs 32/32 PASS
+CHECK A world=W0 size=7 score=click Zt 82/82 PASS
+CHECK A world=W0 size=7 score=click Ta plan 103/103 rank 90/90 PASS
+CHECK A world=W0 size=7 score=click Tn plan 97/97 rank 100/100 PASS
+CHECK A world=W0 size=7 score=click S2 plan 97/97 rank 99/99 PASS
+CHECK A world=W0 size=7 score=click S20 plan 96/96 rank 94/94 PASS
+CHECK A world=W0 size=7 score=click Ck plan 105/105 rank 158/158 PASS
+CHECK A world=W0 size=7 score=click In plan 165/165 rank 162/162 PASS
+CHECK A world=W0 size=7 score=click Me plan 163/163 rank 361/361 PASS
+CHECK A world=W0 size=7 score=click Mp plan 107/107 rank 279/279 PASS
+CHECK A world=W0 size=7 score=click Oh plan 118/118 rank 191/191 PASS
+CHECK A world=W0 size=7 score=click Rf plan 110/110 rank 104/104 PASS
+CHECK A world=W0 size=7 score=click Mr plan 142/142 rank 296/296 PASS
+CHECK A world=W0 size=29 score=buzz Zb 150/150 PASS
+CHECK A world=W0 size=29 score=buzz Zf 98/98 PASS
+CHECK A world=W0 size=29 score=buzz Zs 57/57 PASS
+CHECK A world=W0 size=29 score=buzz Zt 86/86 PASS
+CHECK A world=W0 size=29 score=buzz Ta plan 124/124 rank 121/121 PASS
+CHECK A world=W0 size=29 score=buzz Tn plan 123/123 rank 117/117 PASS
+CHECK A world=W0 size=29 score=buzz S2 plan 126/126 rank 129/129 PASS
+CHECK A world=W0 size=29 score=buzz S20 plan 113/113 rank 123/123 PASS
+CHECK A world=W0 size=29 score=buzz Ck plan 118/118 rank 149/149 PASS
+CHECK A world=W0 size=29 score=buzz In plan 122/122 rank 114/114 PASS
+CHECK A world=W0 size=29 score=buzz Me plan 131/131 rank 270/270 PASS
+CHECK A world=W0 size=29 score=buzz Mp plan 60/60 rank 171/171 PASS
+CHECK A world=W0 size=29 score=buzz Oh plan 145/145 rank 213/213 PASS
+CHECK A world=W0 size=29 score=buzz Rf plan 106/106 rank 105/105 PASS
+CHECK A world=W0 size=29 score=buzz Mr plan 133/133 rank 222/222 PASS
+CHECK A world=W0 size=29 score=click Zb 167/167 PASS
+CHECK A world=W0 size=29 score=click Zf 108/108 PASS
+CHECK A world=W0 size=29 score=click Zs 60/60 PASS
+CHECK A world=W0 size=29 score=click Zt 103/103 PASS
+CHECK A world=W0 size=29 score=click Ta plan 79/79 rank 87/87 PASS
+CHECK A world=W0 size=29 score=click Tn plan 80/80 rank 80/80 PASS
+CHECK A world=W0 size=29 score=click S2 plan 85/85 rank 85/85 PASS
+CHECK A world=W0 size=29 score=click S20 plan 76/76 rank 74/74 PASS
+CHECK A world=W0 size=29 score=click Ck plan 88/88 rank 134/134 PASS
+CHECK A world=W0 size=29 score=click In plan 147/147 rank 145/145 PASS
+CHECK A world=W0 size=29 score=click Me plan 157/157 rank 365/365 PASS
+CHECK A world=W0 size=29 score=click Mp plan 112/112 rank 277/277 PASS
+CHECK A world=W0 size=29 score=click Oh plan 126/126 rank 168/168 PASS
+CHECK A world=W0 size=29 score=click Rf plan 102/102 rank 90/90 PASS
+CHECK A world=W0 size=29 score=click Mr plan 133/133 rank 269/269 PASS
+CHECK A world=W1 size=7 score=buzz Zb 274/274 PASS
+CHECK A world=W1 size=7 score=buzz Zf 83/83 PASS
+CHECK A world=W1 size=7 score=buzz Zs 36/36 PASS
+CHECK A world=W1 size=7 score=buzz Zt 75/75 PASS
+CHECK A world=W1 size=7 score=buzz Ta plan 182/182 rank 182/182 PASS
+CHECK A world=W1 size=7 score=buzz Tn plan 191/191 rank 184/184 PASS
+CHECK A world=W1 size=7 score=buzz S2 plan 189/189 rank 188/188 PASS
+CHECK A world=W1 size=7 score=buzz S20 plan 192/192 rank 194/194 PASS
+CHECK A world=W1 size=7 score=buzz Ck plan 79/79 rank 103/103 PASS
+CHECK A world=W1 size=7 score=buzz In plan 57/57 rank 170/170 PASS
+CHECK A world=W1 size=7 score=buzz Me plan 145/145 rank 284/284 PASS
+CHECK A world=W1 size=7 score=buzz Mp plan 111/111 rank 247/247 PASS
+CHECK A world=W1 size=7 score=buzz Oh plan 112/112 rank 152/152 PASS
+CHECK A world=W1 size=7 score=buzz Rf plan 83/83 rank 83/83 PASS
+CHECK A world=W1 size=7 score=buzz Mr plan 150/150 rank 293/293 PASS
+CHECK A world=W1 size=29 score=buzz Zb 123/123 PASS
+CHECK A world=W1 size=29 score=buzz Zf 82/82 PASS
+CHECK A world=W1 size=29 score=buzz Zs 47/47 PASS
+CHECK A world=W1 size=29 score=buzz Zt 77/77 PASS
+CHECK A world=W1 size=29 score=buzz Ta plan 163/163 rank 156/156 PASS
+CHECK A world=W1 size=29 score=buzz Tn plan 175/175 rank 163/163 PASS
+CHECK A world=W1 size=29 score=buzz S2 plan 160/160 rank 165/165 PASS
+CHECK A world=W1 size=29 score=buzz S20 plan 159/159 rank 158/158 PASS
+CHECK A world=W1 size=29 score=buzz Ck plan 67/67 rank 81/81 PASS
+CHECK A world=W1 size=29 score=buzz In plan 15/15 rank 335/335 PASS
+CHECK A world=W1 size=29 score=buzz Me plan 121/121 rank 261/261 PASS
+CHECK A world=W1 size=29 score=buzz Mp plan 111/111 rank 236/236 PASS
+CHECK A world=W1 size=29 score=buzz Oh plan 102/102 rank 135/135 PASS
+CHECK A world=W1 size=29 score=buzz Rf plan 89/89 rank 90/90 PASS
+CHECK A world=W1 size=29 score=buzz Mr plan 117/117 rank 247/247 PASS
+CHECK A 90/90 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Zb 259/259 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Zf 80/80 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Zs 41/41 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Zt 79/79 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Ta 129/129 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Tn 139/139 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz S2 129/129 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz S20 131/131 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Ck 146/146 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz In 101/101 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Me 238/238 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Mp 185/185 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Oh 146/146 PASS
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Rf 83/95 allowed
+CHECK C group=clock cue=L25a ref=W0 size=7 score=buzz Mr 259/259 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Zb 146/146 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Zf 100/100 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Zs 58/58 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Zt 95/95 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Ta 124/124 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Tn 127/127 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz S2 130/130 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz S20 125/125 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Ck 122/122 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz In 116/116 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Me 249/249 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Mp 175/175 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Oh 174/174 PASS
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Rf 97/111 allowed
+CHECK C group=clock cue=L25a ref=W0 size=29 score=buzz Mr 223/223 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Zb 301/301 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Zf 94/94 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Zs 43/43 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Zt 93/93 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Ta 128/128 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Tn 130/130 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz S2 139/139 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz S20 140/140 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Ck 147/147 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz In 123/123 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Me 287/287 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Mp 198/198 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Oh 178/178 PASS
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Rf 113/102 allowed
+CHECK C group=clock cue=L25b ref=W0 size=7 score=buzz Mr 297/297 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Zb 140/140 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Zf 95/95 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Zs 47/47 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Zt 89/89 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Ta 137/137 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Tn 147/147 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz S2 136/136 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz S20 132/132 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Ck 160/160 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz In 160/160 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Me 317/317 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Mp 177/177 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Oh 191/191 PASS
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Rf 106/102 allowed
+CHECK C group=clock cue=L25b ref=W0 size=29 score=buzz Mr 278/278 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Zb 277/277 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Zf 78/78 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Zs 31/31 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Zt 72/72 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Ta 152/152 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Tn 164/164 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz S2 160/160 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz S20 158/158 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Ck 135/135 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz In 120/120 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Me 255/255 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Mp 184/184 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Oh 160/160 PASS
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Rf 110/93 allowed
+CHECK C group=clock cue=L50a ref=W0 size=7 score=buzz Mr 268/268 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Zb 171/171 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Zf 112/112 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Zs 49/49 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Zt 101/101 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Ta 157/157 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Tn 155/155 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz S2 160/160 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz S20 167/167 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Ck 134/134 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz In 133/133 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Me 258/258 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Mp 190/190 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Oh 157/157 PASS
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Rf 125/94 allowed
+CHECK C group=clock cue=L50a ref=W0 size=29 score=buzz Mr 283/283 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Zb 283/283 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Zf 90/90 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Zs 45/45 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Zt 80/80 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Ta 145/145 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Tn 162/162 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz S2 156/156 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz S20 158/158 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Ck 151/151 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz In 143/143 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Me 296/296 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Mp 223/223 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Oh 161/161 PASS
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Rf 124/109 allowed
+CHECK C group=clock cue=L50b ref=W0 size=7 score=buzz Mr 299/299 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Zb 138/138 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Zf 91/91 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Zs 41/41 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Zt 81/81 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Ta 147/147 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Tn 135/135 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz S2 147/147 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz S20 150/150 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Ck 114/114 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz In 189/189 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Me 272/272 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Mp 208/208 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Oh 184/184 PASS
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Rf 104/103 allowed
+CHECK C group=clock cue=L50b ref=W0 size=29 score=buzz Mr 249/249 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Zb 273/273 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Zf 82/82 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Zs 42/42 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Zt 76/76 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Ta 158/158 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Tn 161/161 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz S2 162/162 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz S20 179/179 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Ck 114/114 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz In 136/136 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Me 296/296 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Mp 225/225 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Oh 165/165 PASS
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Rf 129/86 allowed
+CHECK C group=clock cue=L75a ref=W0 size=7 score=buzz Mr 282/282 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Zb 158/158 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Zf 100/100 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Zs 54/54 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Zt 94/94 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Ta 182/182 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Tn 175/175 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz S2 182/182 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz S20 185/185 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Ck 120/120 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz In 202/202 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Me 278/278 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Mp 211/211 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Oh 168/168 PASS
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Rf 136/102 allowed
+CHECK C group=clock cue=L75a ref=W0 size=29 score=buzz Mr 306/306 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Zb 259/259 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Zf 87/87 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Zs 33/33 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Zt 75/75 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Ta 151/151 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Tn 153/153 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz S2 160/160 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz S20 163/163 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Ck 106/106 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz In 125/125 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Me 272/272 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Mp 228/228 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Oh 133/133 PASS
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Rf 101/85 allowed
+CHECK C group=clock cue=L75b ref=W0 size=7 score=buzz Mr 298/298 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Zb 136/136 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Zf 87/87 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Zs 61/61 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Zt 84/84 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Ta 150/150 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Tn 146/146 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz S2 146/146 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz S20 146/146 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Ck 97/97 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz In 206/206 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Me 262/262 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Mp 222/222 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Oh 140/140 PASS
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Rf 101/96 allowed
+CHECK C group=clock cue=L75b ref=W0 size=29 score=buzz Mr 251/251 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Zb 274/274 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Zf 83/83 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Zs 36/36 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Zt 75/75 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Ta 182/182 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Tn 184/184 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz S2 188/188 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz S20 194/194 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Ck 103/103 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz In 170/170 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Me 284/284 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Mp 247/247 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Oh 152/152 PASS
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Rf 144/83 allowed
+CHECK C group=clock cue=W1 ref=W0 size=7 score=buzz Mr 293/293 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Zb 123/123 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Zf 82/82 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Zs 47/47 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Zt 77/77 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Ta 156/156 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Tn 163/163 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz S2 165/165 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz S20 158/158 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Ck 81/81 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz In 335/335 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Me 261/261 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Mp 236/236 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Oh 135/135 PASS
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Rf 117/90 allowed
+CHECK C group=clock cue=W1 ref=W0 size=29 score=buzz Mr 247/247 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Zb 288/288 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Zf 79/79 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Zs 48/48 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Zt 81/81 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Ta 123/123 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Tn 123/123 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz S2 125/125 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz S20 119/119 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Ck 148/148 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz In 120/120 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Me 268/268 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Mp 167/167 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Oh 189/189 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Rf 113/109 allowed
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=buzz Mr 256/256 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Zb 265/265 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Zf 85/85 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Zs 32/32 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Zt 82/82 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Ta 90/90 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Tn 100/100 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click S2 99/99 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click S20 94/94 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Ck 158/158 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click In 162/162 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Me 361/361 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Mp 279/279 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Oh 191/191 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Rf 1433/104 allowed
+CHECK C group=hunt cue=W0 ref=W1 size=7 score=click Mr 296/296 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Zb 150/150 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Zf 98/98 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Zs 57/57 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Zt 86/86 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Ta 121/121 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Tn 117/117 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz S2 129/129 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz S20 123/123 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Ck 149/149 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz In 114/114 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Me 270/270 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Mp 171/171 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Oh 213/213 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Rf 93/105 allowed
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=buzz Mr 222/222 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Zb 167/167 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Zf 108/108 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Zs 60/60 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Zt 103/103 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Ta 87/87 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Tn 80/80 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click S2 85/85 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click S20 74/74 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Ck 134/134 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click In 145/145 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Me 365/365 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Mp 277/277 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Oh 168/168 PASS
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Rf 1993/90 allowed
+CHECK C group=hunt cue=W0 ref=W1 size=29 score=click Mr 269/269 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Zb 259/259 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Zf 80/80 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Zs 41/41 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Zt 79/79 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Ta 129/129 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Tn 139/139 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz S2 129/129 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz S20 131/131 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Ck 146/146 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz In 101/101 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Me 238/238 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Mp 185/185 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Oh 146/146 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Rf 84/95 allowed
+CHECK C group=hunt cue=L25a ref=W1 size=7 score=buzz Mr 259/259 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Zb 146/146 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Zf 100/100 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Zs 58/58 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Zt 95/95 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Ta 124/124 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Tn 127/127 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz S2 130/130 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz S20 125/125 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Ck 122/122 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz In 116/116 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Me 249/249 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Mp 175/175 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Oh 174/174 PASS
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Rf 77/111 allowed
+CHECK C group=hunt cue=L25a ref=W1 size=29 score=buzz Mr 223/223 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Zb 301/301 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Zf 94/94 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Zs 43/43 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Zt 93/93 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Ta 128/128 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Tn 130/130 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz S2 139/139 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz S20 140/140 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Ck 147/147 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz In 123/123 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Me 287/287 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Mp 198/198 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Oh 178/178 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Rf 109/102 allowed
+CHECK C group=hunt cue=L25b ref=W1 size=7 score=buzz Mr 297/297 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Zb 140/140 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Zf 95/95 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Zs 47/47 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Zt 89/89 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Ta 137/137 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Tn 147/147 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz S2 136/136 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz S20 132/132 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Ck 160/160 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz In 160/160 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Me 317/317 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Mp 177/177 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Oh 191/191 PASS
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Rf 98/102 allowed
+CHECK C group=hunt cue=L25b ref=W1 size=29 score=buzz Mr 278/278 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Zb 277/277 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Zf 78/78 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Zs 31/31 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Zt 72/72 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Ta 152/152 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Tn 164/164 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz S2 160/160 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz S20 158/158 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Ck 135/135 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz In 120/120 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Me 255/255 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Mp 184/184 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Oh 160/160 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Rf 87/93 allowed
+CHECK C group=hunt cue=L50a ref=W1 size=7 score=buzz Mr 268/268 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Zb 171/171 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Zf 112/112 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Zs 49/49 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Zt 101/101 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Ta 157/157 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Tn 155/155 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz S2 160/160 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz S20 167/167 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Ck 134/134 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz In 133/133 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Me 258/258 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Mp 190/190 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Oh 157/157 PASS
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Rf 85/94 allowed
+CHECK C group=hunt cue=L50a ref=W1 size=29 score=buzz Mr 283/283 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Zb 283/283 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Zf 90/90 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Zs 45/45 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Zt 80/80 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Ta 145/145 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Tn 162/162 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz S2 156/156 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz S20 158/158 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Ck 151/151 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz In 143/143 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Me 296/296 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Mp 223/223 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Oh 161/161 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Rf 97/109 allowed
+CHECK C group=hunt cue=L50b ref=W1 size=7 score=buzz Mr 299/299 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Zb 138/138 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Zf 91/91 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Zs 41/41 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Zt 81/81 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Ta 147/147 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Tn 135/135 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz S2 147/147 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz S20 150/150 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Ck 114/114 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz In 189/189 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Me 272/272 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Mp 208/208 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Oh 184/184 PASS
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Rf 93/103 allowed
+CHECK C group=hunt cue=L50b ref=W1 size=29 score=buzz Mr 249/249 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Zb 273/273 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Zf 82/82 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Zs 42/42 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Zt 76/76 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Ta 158/158 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Tn 161/161 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz S2 162/162 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz S20 179/179 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Ck 114/114 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz In 136/136 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Me 296/296 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Mp 225/225 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Oh 165/165 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Rf 100/86 allowed
+CHECK C group=hunt cue=L75a ref=W1 size=7 score=buzz Mr 282/282 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Zb 158/158 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Zf 100/100 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Zs 54/54 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Zt 94/94 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Ta 182/182 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Tn 175/175 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz S2 182/182 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz S20 185/185 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Ck 120/120 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz In 202/202 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Me 278/278 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Mp 211/211 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Oh 168/168 PASS
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Rf 110/102 allowed
+CHECK C group=hunt cue=L75a ref=W1 size=29 score=buzz Mr 306/306 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Zb 259/259 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Zf 87/87 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Zs 33/33 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Zt 75/75 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Ta 151/151 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Tn 153/153 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz S2 160/160 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz S20 163/163 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Ck 106/106 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz In 125/125 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Me 272/272 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Mp 228/228 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Oh 133/133 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Rf 83/85 allowed
+CHECK C group=hunt cue=L75b ref=W1 size=7 score=buzz Mr 298/298 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Zb 136/136 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Zf 87/87 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Zs 61/61 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Zt 84/84 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Ta 150/150 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Tn 146/146 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz S2 146/146 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz S20 146/146 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Ck 97/97 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz In 206/206 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Me 262/262 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Mp 222/222 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Oh 140/140 PASS
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Rf 87/96 allowed
+CHECK C group=hunt cue=L75b ref=W1 size=29 score=buzz Mr 251/251 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Zb 259/259 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Zf 80/80 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Zs 41/41 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Zt 79/79 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Ta 129/129 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Tn 139/139 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz S2 129/129 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz S20 131/131 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Ck 146/146 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz In 101/101 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Me 238/238 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Mp 185/185 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Oh 146/146 PASS
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Rf 83/95 allowed
+CHECK C group=other cue=L25a ref=L25b size=7 score=buzz Mr 259/259 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Zb 146/146 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Zf 100/100 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Zs 58/58 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Zt 95/95 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Ta 124/124 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Tn 127/127 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz S2 130/130 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz S20 125/125 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Ck 122/122 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz In 116/116 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Me 249/249 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Mp 175/175 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Oh 174/174 PASS
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Rf 92/111 allowed
+CHECK C group=other cue=L25a ref=L25b size=29 score=buzz Mr 223/223 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Zb 301/301 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Zf 94/94 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Zs 43/43 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Zt 93/93 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Ta 128/128 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Tn 130/130 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz S2 139/139 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz S20 140/140 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Ck 147/147 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz In 123/123 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Me 287/287 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Mp 198/198 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Oh 178/178 PASS
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Rf 131/102 allowed
+CHECK C group=other cue=L25b ref=L25a size=7 score=buzz Mr 297/297 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Zb 140/140 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Zf 95/95 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Zs 47/47 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Zt 89/89 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Ta 137/137 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Tn 147/147 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz S2 136/136 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz S20 132/132 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Ck 160/160 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz In 160/160 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Me 317/317 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Mp 177/177 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Oh 191/191 PASS
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Rf 127/102 allowed
+CHECK C group=other cue=L25b ref=L25a size=29 score=buzz Mr 278/278 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Zb 277/277 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Zf 78/78 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Zs 31/31 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Zt 72/72 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Ta 152/152 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Tn 164/164 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz S2 160/160 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz S20 158/158 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Ck 135/135 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz In 120/120 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Me 255/255 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Mp 184/184 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Oh 160/160 PASS
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Rf 101/93 allowed
+CHECK C group=other cue=L50a ref=L50b size=7 score=buzz Mr 268/268 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Zb 171/171 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Zf 112/112 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Zs 49/49 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Zt 101/101 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Ta 157/157 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Tn 155/155 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz S2 160/160 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz S20 167/167 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Ck 134/134 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz In 133/133 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Me 258/258 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Mp 190/190 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Oh 157/157 PASS
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Rf 104/94 allowed
+CHECK C group=other cue=L50a ref=L50b size=29 score=buzz Mr 283/283 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Zb 283/283 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Zf 90/90 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Zs 45/45 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Zt 80/80 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Ta 145/145 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Tn 162/162 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz S2 156/156 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz S20 158/158 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Ck 151/151 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz In 143/143 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Me 296/296 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Mp 223/223 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Oh 161/161 PASS
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Rf 123/109 allowed
+CHECK C group=other cue=L50b ref=L50a size=7 score=buzz Mr 299/299 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Zb 138/138 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Zf 91/91 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Zs 41/41 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Zt 81/81 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Ta 147/147 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Tn 135/135 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz S2 147/147 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz S20 150/150 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Ck 114/114 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz In 189/189 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Me 272/272 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Mp 208/208 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Oh 184/184 PASS
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Rf 126/103 allowed
+CHECK C group=other cue=L50b ref=L50a size=29 score=buzz Mr 249/249 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Zb 273/273 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Zf 82/82 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Zs 42/42 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Zt 76/76 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Ta 158/158 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Tn 161/161 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz S2 162/162 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz S20 179/179 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Ck 114/114 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz In 136/136 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Me 296/296 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Mp 225/225 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Oh 165/165 PASS
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Rf 116/86 allowed
+CHECK C group=other cue=L75a ref=L75b size=7 score=buzz Mr 282/282 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Zb 158/158 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Zf 100/100 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Zs 54/54 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Zt 94/94 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Ta 182/182 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Tn 175/175 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz S2 182/182 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz S20 185/185 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Ck 120/120 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz In 202/202 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Me 278/278 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Mp 211/211 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Oh 168/168 PASS
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Rf 122/102 allowed
+CHECK C group=other cue=L75a ref=L75b size=29 score=buzz Mr 306/306 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Zb 259/259 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Zf 87/87 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Zs 33/33 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Zt 75/75 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Ta 151/151 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Tn 153/153 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz S2 160/160 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz S20 163/163 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Ck 106/106 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz In 125/125 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Me 272/272 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Mp 228/228 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Oh 133/133 PASS
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Rf 82/85 allowed
+CHECK C group=other cue=L75b ref=L75a size=7 score=buzz Mr 298/298 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Zb 136/136 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Zf 87/87 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Zs 61/61 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Zt 84/84 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Ta 150/150 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Tn 146/146 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz S2 146/146 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz S20 146/146 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Ck 97/97 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz In 206/206 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Me 262/262 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Mp 222/222 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Oh 140/140 PASS
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Rf 81/96 allowed
+CHECK C group=other cue=L75b ref=L75a size=29 score=buzz Mr 251/251 PASS
+CHECK C 588 PASS
