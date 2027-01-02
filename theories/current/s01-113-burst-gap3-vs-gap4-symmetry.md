@@ -14,16 +14,19 @@ Within `1+1+3` codas (`nClicks == 5`) in reused `S01`, does the closing 3-click 
 
 | Spec | Units | Codas | `mean_stat` | `p_val` | Pos units | 95% boot CI |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| **`P1`** (All `1+1+3` codas with 4 positive ICIs (`>= 6` codas/date).) | 60 | 3553 | `-0.0902` | `0.0001` | `9/60` | `[-0.1080, -0.0717]` |
-| **`G1`** (High-sample dates only (`>= 15` codas/date).) | 41 | 3368 | `-0.0736` | `0.0001` | `7/41` | `[-0.0910, -0.0545]` |
-| **`G2`** (Clustered by social `Unit` (excluding empty/`UNK`).) | 11 | 3589 | `-0.0790` | `0.0005` | `0/11` | `[-0.1051, -0.0544]` |
-| **`G3`** (Trimmed duration `0.5 <= Duration <= 2.0` s (`>= 6` codas/date).) | 60 | 3553 | `-0.0902` | `0.0001` | `9/60` | `[-0.1084, -0.0719]` |
-| **`G4`** (Known social units only (`Unit` non-empty and `!= 'UNK'`, by date).) | 60 | 3553 | `-0.0902` | `0.0001` | `9/60` | `[-0.1088, -0.0721]` |
+| **`P1`** | 56 | 3553 | `-0.0922` | `0.0001` | `8/56` | `[-0.1111, -0.0727]` |
+| **`G1`** | 37 | 3368 | `-0.0749` | `0.0001` | `6/37` | `[-0.0944, -0.0556]` |
+| **`G2`** | 11 | 3589 | `-0.0790` | `0.0005` | `0/11` | `[-0.1051, -0.0544]` |
+| **`G3`** | 56 | 3553 | `-0.0922` | `0.0001` | `8/56` | `[-0.1112, -0.0731]` |
+| **`G4`** | 56 | 3553 | `-0.0922` | `0.0001` | `8/56` | `[-0.1113, -0.0736]` |
 
 ## Strongest competing explanation & next decisive test
 
 - **Strongest competing explanation:** Coda-type template boundaries or social-unit differences (`G2`).
 - **Next decisive test:** Test closing-burst asymmetry on independent Caribbean recordings with verified single-caller attribution.
+
+
+**Date-normalization correction:** Normalized `/` and `-` separators in `Date` to `DD/MM/YYYY` before grouping (collapsing the 4 dual-spelled dates on 2, 19, 31 March 2015 and 12 May 2016 so each calendar date gets one vote). Corrected `P1`: `-0.0922` (`8/56` positive days, `3553` codas, `p = 0.0001`, `CHECK_PASS max_diff=1.388e-17`); `G1`: `-0.0749` (`37` days). Original raw-string run (preserved for transparency): `P1 = -0.0902` across `60` raw date strings.
 
 ## Reproduction
 
