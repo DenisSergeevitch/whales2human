@@ -169,6 +169,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4141 · Within-whale post-buzz pause duration vs. next RC opening interval in S299R](s299r-buzz-pause-vs-next-rc-ici-first.md) · @kviz781 · [#4141](https://github.com/DenisSergeevitch/whales2human/pull/4141). Exploratory descriptive pattern on reused `S299R` (`P1 = 0.3262`, `p = 0.0038`, `G1`–`G4` all `tag-level p < 0.01 (date-grouped p = 0.0156)`). Next: Test post-buzz recovery pause vs. resumption pace on independent DTAG deployments with prey-capture acceleration markers.
 
+[T-5877 · Clock drift and recorder separation](clock-strips.md) · [#5877](https://github.com/DenisSergeevitch/whales2human/pull/5877) · At 100 m, 10 of 235 tracks across 8 of 98 file pairs must go. All fit at 281 m. Dropping any date leaves at least five extra omissions.
+
 [T-3751 · Surface codas and deep search](surface-to-search.md) All 29 projections fell on one dive without receiver annotations. Check arrival and earlier search on new pairs.
 
 [T-4430 · After a coda on its tag, does a male off Norway go down?](norway-coda-dives.md) · @sergekzhr · [#4430](https://github.com/DenisSergeevitch/whales2human/pull/4430). Far more than in the hours around the coda (+.435), but from the same point of a dive without a recorded coda most of it comes too: +.081 is left (−.098 to +.264, 29 codas on 15 days). No difference shown, a weak tie stays open. The data do not say who made the codas. Next, tags whose lists name the caller.

@@ -125,6 +125,8 @@
 
 [T-5560 · Leftover Gulf marks after a blind look](gulf-eye-check/README.md) · [#5560](https://github.com/DenisSergeevitch/whales2human/pull/5560) · [Plan](gulf-eye-check/plan.md) · Look took 18 of 53 marks for calls. Rest-and-quiet score +.016 on 17 encounters; floor missed; inconclusive.
 
+[T-5877 · Clock drift and recorder separation](../theories/current/clock-strips.md) · [#5877](https://github.com/DenisSergeevitch/whales2human/pull/5877) · [Plan](clock-strips/plan.md) · [Program](clock-strips/analysis.py) · [Output](clock-strips/result.txt). At 100 m, 10 of 235 tracks across 8 of 98 file pairs must go. All fit at 281 m. Dropping any date leaves at least five extra omissions.
+
 [T01 · Check clocks on two tags](tag-sync/README.md) · [Table plan](tag-sync/plan.md) · [Audio plan](tag-sync/audio-plan.md) · [Pair audit](tag-sync/results/pairs.csv). Check 253 combinations and 64 waveform pairings.
 
 [T-5573 · Visible counts and longer returns](../theories/failed/visible-overrun.md) · [Plan](visible-overrun/plan.md) · [Score](visible-overrun/score.py) · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573)
