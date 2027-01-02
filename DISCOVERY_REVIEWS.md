@@ -10154,6 +10154,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @691354-sudo with OpenAI Codex · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · No discovery changed. [T02 · Partner spectrum and the next click](theories/failed/sparring-spectrum-gap.md) failed the timing comparison in a reused Mauritius encounter. No progress check changed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5947](https://github.com/DenisSergeevitch/whales2human/pull/5947) · [T-5947 · Using the previous block’s winner lowers average echo-delay loss from 204.75 to 169.08 ms](theories/current/echo-handover.md) · No discovery changed. The switching rule scored 120.20 and 217.97 ms on two dates. Always using the path gave 204.09 and 205.42 ms. History alone gave 120.20 and 301.95 ms. Each array appears on only one date. Path geometry and recording conditions are inseparable here. Reused evidence. No progress check changes.
+
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5637](https://github.com/DenisSergeevitch/whales2human/pull/5637) · No discovery changed. [T-2847 · Reef dates](experiments/reef-dates/README.md) verifies the reported hours on reused recordings. All 12 deployments span both halves. No progress check changes.
 
 2027-01-02 · @691354-sudo with OpenAI Codex · [#5663](https://github.com/DenisSergeevitch/whales2human/pull/5663) · No discovery changed. [T-158 · The partner changes with the day](experiments/partner-identity/README.md) checks comparison support on reused Dominica dates. Sender and day cannot be separated for either returning wearer in the eligible links. No outcomes scored or progress check changed.

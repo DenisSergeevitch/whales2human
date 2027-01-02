@@ -54,6 +54,8 @@
 
 [T-5761 · One clock per tag](../experiments/hunt-clocks/README.md) · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [Plan](hunt-clocks/plan.md) · Run `python3 -I experiments/hunt-clocks/audit.py` with NumPy. The median on 27 directions ranges from −.1582 to +.1486.
 
+[T-5947 · Using the previous block’s winner lowers average echo-delay loss from 204.75 to 169.08 ms](../theories/current/echo-handover.md) · [#5947](https://github.com/DenisSergeevitch/whales2human/pull/5947) · [Plan](echo-handover/plan.md) · [Code](echo-handover/analysis.py) · [Output](echo-handover/result.txt) · The switching rule scored 120.20 and 217.97 ms on two dates. Always using the path gave 204.09 and 205.42 ms. History alone gave 120.20 and 301.95 ms.
+
 [T-5760 · Which type orders fit the duration?](../theories/current/type-at-duration.md) · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [Plan](type-at-duration/plan.md) · [Two checks and replay](type-at-duration/README.md). At fixed durations 65 of 107 pairs can change, 19 when reusing each profile once.
 
 [T-5759 · Intervening starts on two peak lists](../theories/current/paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · [Plan](paired-openings/plan.md) · [Script](paired-openings/check.py). Run `python3 -IB experiments/paired-openings/check.py DATA` on eight S04 originals. Expect 29/34 openings and 2/3 complete interruptions against none at 20 displaced clocks.

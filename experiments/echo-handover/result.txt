@@ -1,0 +1,25 @@
+set rule dropped choices scored policy model history oracle (ms)
+BCE primary - HHHH 10 120.2001 204.0909 120.2001 120.2001
+GHI primary - HHMMM 19 217.9655 205.4177 301.9474 189.3078
+equal date means 169.0828 204.7543 211.0737 154.754
+BCE primary 0 HHH 7 106.7143 190.1601 106.7143 106.7143
+gain over best common 35.449
+BCE primary 1 HHH 9 120.1112 209.0402 120.1112 120.1112
+gain over best common 38.1906
+BCE primary 2 HHH 5 123.8002 196.9568 123.8002 123.8002
+gain over best common 30.3044
+BCE primary 3 HHH 9 128.7779 213.94 128.7779 128.7779
+gain over best common 36.3072
+GHI primary 0 HMMM 16 213.084 179.0531 312.8125 179.0531
+gain over best common 24.9299
+GHI primary 1 HHMM 14 256.2339 224.6736 316.7857 202.8103
+gain over best common 26.1653
+GHI primary 2 HHMM 14 240.0196 222.9904 300.5714 201.1271
+gain over best common 30.2759
+GHI primary 3 HHMM 15 234.5899 218.696 307.6667 198.2902
+gain over best common 33.9985
+GHI primary 4 HHMM 17 202.2098 188.1858 275.5882 170.1806
+gain over best common 34.9334
+BCE loose - HHHH 19 120.5789 195.0052 120.5789 120.5789
+GHI loose - HHMMM 24 230.3271 220.949 299.375 207.6398
+equal date means 175.453 207.9771 209.977 164.1094
