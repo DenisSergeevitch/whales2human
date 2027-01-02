@@ -8708,6 +8708,8 @@ python -I experiments/id-clip-index-check.py experiments/id-pooledlag-features.c
 
 [T-5502 · Does the last pulse break one buoy's delay pattern?](../theories/current/side-jumps.md) · [Plan](side-jumps/plan.md) · [Replay](../theories/current/side-jumps.md#replay) · [Results](side-jumps/results.txt) · [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502)
 
+[T-5828 · One speaker, two delay patterns](../theories/current/single-broadcast.md) · [Plan](single-broadcast/plan.md) · [Replay](../theories/current/single-broadcast.md#replay) · [Results](single-broadcast/results.txt) · [#5828](https://github.com/DenisSergeevitch/whales2human/pull/5828)
+
 [T-2266 · The largest height gap beat source prevalence but missed most marked Remote seconds](id-gapempty.md)
 
 [T-2283 · The quieter worksheet row lost more marks even at the supplied count](id-gridbalance.md)
