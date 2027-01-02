@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5970 · Of 243 long trains steady at four landmarks, only 83 stay within half a beat throughout the measured portion](../theories/failed/phase-slip.md) · [#5970](https://github.com/DenisSergeevitch/whales2human/pull/5970) · [Plan](phase-slip/plan.md) · [Code](phase-slip/analysis.py) · [Output](phase-slip/result.txt) · The uniform grid holds 62 of 190 selected Gulf trains and 21 of 53 Pacific trains within half a beat. The majority criterion fails in every length panel.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -82,6 +80,8 @@
 [T-158 · The partner changes with the day](partner-identity/README.md) · [#5663](https://github.com/DenisSergeevitch/whales2human/pull/5663) · [Plan](partner-identity/plan.md) · [Counts](partner-identity/results.txt)
 
 [T-5688 - ESTOC Canary Islands 24-minute blind intake pilot](estoc-canary-intake/results.md), [#5688](https://github.com/DenisSergeevitch/whales2human/pull/5688) - Blind 24-date intake audit of EMSO-ERIC and PLOCAN ESTOC (256 kHz / 24-bit, CC-BY-4.0): `LOW_YIELD_ARCHIVE` (0/24 prespecified sperm whale trains, `RIFF ChunkSize = 8` on 24/24 WAVs). [Plan](estoc-canary-intake/plan.md), [Manifest](estoc-canary-intake/manifest.csv), [Summary](estoc-canary-intake/summary.txt). Run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --self-test` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py --self-test` (pure CPython 3.11+ stdlib, no audio needed); with the 24 cached slices in `WHALES_DATA_DIR`, run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --no-write` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py` (expect `LOW_YIELD_ARCHIVE` and `129/129`).
+
+[T-5970 · Of 243 long trains steady at four landmarks, only 83 stay within half a beat throughout the measured portion](../theories/failed/phase-slip.md) · [#5970](https://github.com/DenisSergeevitch/whales2human/pull/5970) · [Plan](phase-slip/plan.md) · [Code](phase-slip/analysis.py) · [Output](phase-slip/result.txt) · The uniform grid holds 62 of 190 selected Gulf trains and 21 of 53 Pacific trains within half a beat. The majority criterion fails in every length panel.
 
 [T-5630 · Florida Keys file boundaries](../theories/failed/fk-file-phase.md) · [#5630](https://github.com/DenisSergeevitch/whales2human/pull/5630) · The difference between stations hides two joins with over six hours unexplained. [Plan](fk-file-phase/plan.md) · [Replay](fk-file-phase/check.py)
 
