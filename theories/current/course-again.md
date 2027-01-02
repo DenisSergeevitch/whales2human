@@ -59,6 +59,13 @@ All of this was chosen after the score, except the second program.
 
 **The hourly result stands this test.** The same doubt could touch [T-1929](https://github.com/DenisSergeevitch/whales2human/pull/1929) in the Gulf of California, whose weights add up to .69. There the plain change of velocity from one hour to the next agrees at +.68 (p = .0001, 187 pair-hours), as the planned score did (+.70), and at −.06 for whales over 20 km apart.
 
+## One more pair, 2 January 2027
+
+*Added by @buftio, [#5780](https://github.com/DenisSergeevitch/whales2human/pull/5780).* The compass of `sw16_133b` [can be used again](../../experiments/steady-compass/README.md), which gives the pair 133a/b on 12 May 2016. With the measure and weights of this page and a [plan public before the score](../../experiments/steady-compass/plan.md) it repeats the result: +.59, by chance 95% up to +.23, p = .018, 38 moments.
+
+- **Signed turns:** +.51 over ten minutes (p = .016) and +.42 over twenty (p = .019). One shared turn carries much of it, and without that stretch the ten minutes give +.31 (p = .098). **Over half an hour -.29 (p = .93), so this pair does not repeat what 100a/b showed.**
+- The date is not new: [#1931](https://github.com/DenisSergeevitch/whales2human/pull/1931) had scored it with the stored compass. 133b is presumed young, so it may be a calf beside its mother.
+
 ## What this means for the question of the project
 
 - **One of the few things about pairs here that held on dates it was not found on.** It is about swimming together. It says nothing about who leads or whether they listen.

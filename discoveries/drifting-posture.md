@@ -16,7 +16,7 @@ Written as three angles, the turn follows [a simple table](../experiments/nose-a
 
 - **In 16 files** it is one turn from start to end.
 - **In 10 files** it moves during dives, along a line with corners. Of 115 corners 101 lie within 30 seconds of the start or the end of a dive. Between them the turn runs straight.
-- **In `sw16_133b`** it changes too, but by at most 1.2 degrees within each of its three dives. Most of the change comes near the surface and on shallower trips, fastest between 8,120 and 8,508 s, by 21 degrees. **Why is open.** Our tests need dives, and the compass of this tag [cannot be read](compass-repair.md). It is not one of the ten.
+- **In `sw16_133b`** it changes too, but by at most 1.2 degrees within each of its three dives. Most of the change comes near the surface and on shallower trips, fastest between 8,120 and 8,508 s, by 21 degrees. **Why is open.** Our tests need dives, and the compass of this tag could not be read then ([it can now](../experiments/steady-compass/README.md)). It is not one of the ten.
 
 This is the heading of the tag on the whale in `sw16_133a`:
 

@@ -15,9 +15,11 @@ Gravity and the Earth's field meet at a fixed angle at one place. Off Dominica t
 | **sw14_114b** | -25°, 53° | **-37.8°, 1.3°** | 45° |
 | **sw14_119b** | -11°, 66° | **-37.6°, 1.1°** | 28° |
 | 23 other tags | -36.7° to -38.6°, 1.2° to 3.6° | not needed | 22° to 48° |
-| sw16_133b | -18°, 54° | no change of axes helps (34° at best) | |
+| sw16_133b | -18°, 54° | no change of axes helps (34° at best). [Repaired since](../experiments/steady-compass/README.md): 36° below the horizon, 1.4° | |
 
-The last tag has another fault: the strength of its field varies by 14%, against 1 to 4% on the others. We cannot repair it. sw16_134a, also marked unstable in T-429, passes this check (-38.1°, 2.6°).
+The last tag has another fault: the strength of its field varies by 14%, against 1 to 4% on the others. We could not repair it. sw16_134a, also marked unstable in T-429, passes this check (-38.1°, 2.6°).
+
+*Added on 2 January 2027 ([#5780](https://github.com/DenisSergeevitch/whales2human/pull/5780)).* The compass of sw16_133b [can be repaired](../experiments/steady-compass/README.md). Each axis has a wrong offset and gain, and the offset moves with depth. Nine fixed numbers bring the angle to a spread of 1.4° while the tag was on the whale.
 
 ## What the error does
 
