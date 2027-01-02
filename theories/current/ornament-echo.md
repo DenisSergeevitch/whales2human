@@ -45,6 +45,8 @@ By date, the two echoes fall on 2 March 2015 (1 of 26 cues) and 24 April 2016 (1
 
 **Reading 4 is no support for an echo** ([post hoc](../../experiments/ornament-echo-review.txt), section A). Only one of its three positive dates has an echo at all. On that date, 2 March 2015, the gain of +0.52 bits comes from the 442 turns *without* an ornamented cue (+0.54); the 26 cue turns lose 0.01. On 26 and 31 March 2015 there is no echo, and the small gains on the cue turns come with a *negative* coefficient, the opposite of an echo. The fourth date, 10 April 2015, has no echo and a loss.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the gain of 2 March is +0.01 bits on 457 turns, in place of +0.52 on 468, so there is little left to explain. Three of the four dates still gain. All in all it is 2 echoes after 46 cues against 1.94 expected, and the answer stays inconclusive.
+
 ### Sensitivities (planned, not deciding)
 
 - **S1 · recounted from click counts, without the authors' labels.** The cue is H having one click more than A's previous coda (within 10 s). The outcome is T having one click more than B's own previous coda P. Result: **1 echo after 54 cues, against 3.43 expected by date** (P of 1 or fewer = 0.125, post hoc). This is the only version whose cue and history use no later coda (see [Limits](#limits)). The coefficient is −0.98. The held-out gain is +0.005 bits, but it comes from the *negative* direction, which is the opposite of an echo.

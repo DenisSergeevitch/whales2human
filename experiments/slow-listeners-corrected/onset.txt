@@ -1,0 +1,18 @@
+Stage C. H2 of T-5134 with the p of T-5183, 19,999 sign sets, seed of that plan.
+Exploratory. One reading among the four numbers of T-5538. Not a new test. 2023 decides nothing.
+
+Second check, on the stage-A cases. Targets are the page figures -0.66 points, p = 0.20, and -0.85 points, p = 0.18.
+2022+2024 stage A: -0.7293 points, p = 0.1451, 1078 cases at 466 beginnings in 54 weeks
+2022+2024 stage A second check: FAIL, points minus target -0.0693, p minus target -0.0549, limits 0.10 points and 0.02
+2023 stage A: -1.1047 points, p = 0.1083, 574 cases at 217 beginnings in 25 weeks
+2023 stage A second check: FAIL, points minus target -0.2547, p minus target -0.0717, limits 0.10 points and 0.02
+
+The same reading on the stage-B cases.
+2022+2024 stage B: -0.8690 points, p = 0.0877, 1065 cases at 465 beginnings in 54 weeks
+2023 stage B: -1.5218 points, p = 0.0267, 580 cases at 214 beginnings in 25 weeks
+
+The pipeline did not reproduce H2. A move on the stage-B cases is not attributed to the directions.
+
+2023, stage B minus stage A. T-5538 reported -1.39 points, p = 0.0496, on a set that had not passed its case floor.
+2023 difference: -0.4171 points, p -0.0816
+2022 with 2024 difference: -0.1397 points, p -0.0573

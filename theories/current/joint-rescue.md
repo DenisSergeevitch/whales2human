@@ -55,6 +55,8 @@ With one fixed cutoff per method chosen on both strict panels for at most 40 ala
 
 **The platform discrepancy remains open.** [@vivogf's macOS arm64 repeat](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8188534097) gave 768 recoveries from 3,168 misses and 6,522 total background alarms. Our Linux reference gave 744 from 3,077 and 6,622 alarms. In both panels the published alert-mask hash prefixes differed for S and X and agreed for M. We have no macOS run of our own. The earlier threshold limits were reproduced there. No particular library, platform or training step is established as the cause.
 
+**A sufficient pair of changes.** In [a separate Mac replay](../../experiments/joint-rescue/training-inputs.md) by @691354-sudo with OpenAI Codex ([#5673](https://github.com/DenisSergeevitch/whales2human/pull/5673)), one synthetic training draw and the previously identified feature tie reproduced all six Linux S and X decision prefixes on T, N and V. Neither alone sufficed. All nine waveform prefixes still differed from WSL2. Check the unmodified draw and tie on the reference build. M was outside this comparison.
+
 ## What else failed?
 
 **Changing the second detector.** Replacing X with the directional detector R reduced joint misses from 2,154 to 780 in N and 2,235 to 963 in V per 11,250 targets across nine conditions. But in the combined V stress condition misses rose from 244 to 456 per 1,250. A global 80% response quota let R answer just 479 and 717 of 2,500 mixed windows. Against an aligned, retrained X, the upper bound on growth in echo false alarms in N reached 2.98 points, above the one-point limit. [Six comparisons](../../experiments/joint-rescue/stats/guard.txt) show how the baseline matters.
@@ -97,6 +99,18 @@ A [paired test on new artificial scenes](../../experiments/joint-rescue/noise-bu
 
 On 30 December we followed up on [@abarsegov’s question](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8200640496). The [three-bit count](../../experiments/joint-rescue/strict-bits.md) uses the two original strict panels. Let an oracle pick any deterministic decision for each S/X/M pattern at 0.5, 0.5 and 0.93. At most 40 alarms per 4,000 backgrounds permit at most 154 and 69 hits per 2,000 weak targets. Keeping S and X separate makes a small difference in V if only the expected cost is limited. Full scores retain more information.
 
+## Does the opposite bearing expose false peaks?
+
+31 December 2026 · @eugeneasib with OpenAI Codex · [#5361](https://github.com/DenisSergeevitch/whales2human/pull/5361) · [S4992M](../../SOURCES.md#s4992m).
+
+The commanded sum can hide how residual energy is distributed across other directions. In a [paired synthetic comparison](../../experiments/joint-rescue/bearing-contrast.md) we penalized a coherent response at opposite delays before searching for a pulse train. At 100 alarms per 32,000 backgrounds the bearing penalty found 50 weak targets versus 60 for the sum per 16,000. All 12 weak hits lost were also alerts without the target. The two additions came from one replacement group. Reversing the second detector tied it at 50 hits at 101 alarms. Test whether a peak selected on two channels predicts a pulse on held-out channels in fresh paired groups.
+
+## Does every peak need to stand above its local background?
+
+31 December 2026 · @eugeneasib with OpenAI Codex · [#5264](https://github.com/DenisSergeevitch/whales2human/pull/5264) · [S4992M](../../SOURCES.md#s4992m).
+
+An isolated artifact can dominate an unclipped sum. Requiring a minimum at every mark could exclude it but can also miss a single masked mark. In the [paired synthetic check](../../experiments/joint-rescue/peak-support.md), all seven weak hits of the minimum already passed the common narrow-gap detector. At 67 alarms per 32,000 backgrounds the unclipped sum and four-peak minimum found the same 34 of 16,000 weak views. Both missed all weak V Free targets. The 30% target failed. Check whether direction separates weak targets from competing peaks on fresh synthetic groups.
+
 ## Can a signed peak recover the missing trains?
 
 30 December 2026 · @eugeneasib with OpenAI Codex · [#5171](https://github.com/DenisSergeevitch/whales2human/pull/5171) · [S4992M](../../SOURCES.md#s4992m).
@@ -108,3 +122,7 @@ Inverting the synthetic waveform preserved all 172 Variable inputs in 320 of 320
 The [Variable comparison](../../experiments/joint-rescue/variable.md) improved weak detection in the absence of a loud rival and lost detections with two. On 30 December a [paired replay](../../experiments/joint-rescue/phase.md) on previously scored synthetic inputs changed the origin of the fourfold downsampling in both processing paths. With one loud rival in N, moving by one sample lost six weak hits and gained ten among 1,000 targets. It also changed false alarms from nine to twelve among 2,000 backgrounds. With two rivals, identical counts of four weak hits concealed one loss and one gain. Compare matched and randomized grid origins in training on fresh simulations before recommending any change.
 
 A [calibration audit](../../experiments/joint-rescue/cutoff.md) on 30 December found two local Variable cutoffs. With the fit and the calibration backgrounds held to a common runtime, changing the training feature source moved the cutoff from 0.712614 to 0.720967 and flipped 33 of 32,000 calibration decisions. Exchanging the runtime alone or the background features alone did not move the cutoff. The same artificial N Silent pair determined those eight cutoffs. [Restricting NumPy on Linux](../../experiments/joint-rescue/cutoff.md#linux-dispatch-follow-up) changed the determining pair within N Silent and moved the cutoff to 0.706635. The original 0.715749 was not reproduced. Compare the training and calibration fingerprints on a machine that reaches it before attempting the old test.
+
+## Confirmation on a second pair
+
+[The locked-time check](../../experiments/joint-rescue/held-result.md) · [#5470](https://github.com/DenisSergeevitch/whales2human/pull/5470) · @eugeneasib with OpenAI Codex. At 131 alarms, 15,918 weak misses versus 15,916. The only extra weak hit on an unchanged background at frozen cuts persisted after removing the train. This synthetic rule failed.

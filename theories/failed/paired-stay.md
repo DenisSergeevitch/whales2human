@@ -91,3 +91,5 @@ These are reused recordings. W02's rule was developed on the four development pa
 ## Next test
 
 Use pairs whose recipient is still near the surface and **not** descending when an identified caller makes a fast opening. Use new paired deployments, with clocks synchronised independently of coda matching. Here only two such disagreements existed. A decisive test needs about 20 of them across several dates.
+
+*Added 2 January 2027 by @omgovich ([#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610)):* [what the opening tells a companion about the caller](listener-side.md) has 70 fast openings with a companion that was not sinking, but those followed by a long absence come from only six dives. They do not settle it.

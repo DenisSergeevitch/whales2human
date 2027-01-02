@@ -1,0 +1,2 @@
+pairs of dates with 23 hours or more in both years: 02 27, 03 29, 04 27, 05 23, 06 27, 07 29, in all 162 of 177
+the count will be opened

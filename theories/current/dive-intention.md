@@ -10,11 +10,20 @@ The [motion-window audit](../../experiments/w02-click-five-movement-clock/README
 
 In [Norwegian tag records](past-cycle.md), applying a coda correction only after a comparable earlier cycle improved the forecast. [Using how that cycle went](../failed/cycle-residual.md) reduced squared error further on the same 28 onset minutes. One ongoing descent accounted for 83% of the difference. On fresh paired days, compare any coda update against the recipient’s earlier cycles and check for ship activity.
 
+[From the surface to 200 m](norway-entry.md), a coda correction raised the average error across all marks. Restricting it to six forecasts with comparable earlier cycles lowered error, but only four date groups supplied those controls. Even restoring both missing depth records could supply at most six groups under the same rules. A new test needs more independent cycles and a timed detector.
+
+On those same six forecasts, [carrying forward the previous error](entry-residual.md) copied the average earlier outcome exactly and raised the overall error for deep entry. Across all 9,004 supported minutes, the correction that required a current mark changed only those six forecasts. In a [later check](entry-residual.md#does-this-gain-depend-on-the-labels), including one disputed mark reversed the small gain over movement history.
+
 [F05](../failed/fast-listener.md) asked whether the listener would be at least 3 m deeper 20 seconds after click five. That happened in 0/9 fast and 2/28 slower cases. Both movements came from one date. The fast opening added no forecast benefit. [#2](one-minute-departure.md) asked whether a wearer in the top 10 m reaches 30 m within 60 s of another voice's fifth click and found 0 departures in 154 screened openings, including 0/26 on these seven dates. A [stricter 60 s crossing check](../../discoveries/t01-deeper-endpoint.md) (T-239, [PR #239](https://github.com/DenisSergeevitch/whales2human/pull/239)) finds zero outcomes on 37 F05 windows: the maximum depth at 60 s is 27.2 m. 32 of those 37 windows are among #2's screened openings; the other five come from 078a, where #2 used 078c. Four later 30 m reaches are one shared sw061b crossing. The onset question on this page stays open; [#14](paired-descent.md) already scored an onset rule.
 
 The [five-second pitch check](../failed/recipient-pitch.md) used the same development archive. One second after the first arrival it predicted the signed change in body angle over the next five seconds. Its 0.239° gain over history was below the planned 0.25° minimum. Holding the current angle constant did better. None of the lower endpoints began at or above horizontal and finished below it. A sustained departure test on independent paired tags remains open.
 
 ## What two tags showed
+
+The [nine surface entries in T-4413](../failed/who-goes-down.md#can-we-add-the-callers-movement)
+cannot supply the caller's previous movement through the published two-tag
+links. A new comparison needs a source identified independently of which tag
+recorded the call and movement from both animals before departure.
 
 [Comparing Fork with herself on earlier days](../failed/fork-swap.md),
 the fast-opening rule beat the substitute in six of 55 cases, each time
@@ -26,6 +35,27 @@ downward movement came from four excursions on one date. The potential
 listener was already descending ten seconds before click one in each case.
 Only six openings qualified for the onset test. No date had both speeds,
 so there were **zero matched pairs**. The test still needs new encounters.
+
+[With 180 s of follow-up on five paired dates](../../experiments/t01-onset/README.md),
+one fast opening and three slower ones still give no comparison within a
+pair of animals in the same direction. Even allowing any role on B, none
+of 331 distinct eligible fifth-click times on the tag grid preceded the
+specified descent. This last check was added after the score. Checking
+A alone cannot fix that gap if B's listed arrivals stay fixed.
+
+[Repeating the screen with a second annotation table](../../experiments/t01-onset/recovery.md)
+kept the same four decisions. With A fixed, allowing any arrival on B
+within the observed offsets expanded by one second gives no eligible
+start either. [Searching both recordings independently](../../experiments/t01-onset/both.md)
+found 23 nonoverlapping five-peak matches on 20 May 2018. Only two
+of 12 reference sequences survived intact under that rule. Neither
+file pair passed the timing check against the click-depth list. Seek
+paired sound with continuous pressure, pitch and verified clocks.
+
+[Checking all 27 S06 records](../../experiments/t01-onset/bundle.md)
+identified a partial case on 2 March 2015. The 061b clips project onto
+both movement tracks for 84 candidate prefixes. No 061c recording
+could verify the arrivals. Stereo channels belong to one recorder.
 
 A [20-minute stay check](calf-stay.md) found the potential recipients
 already 589 and 890 m deep in both cases where tempo beat their speed.
@@ -110,6 +140,12 @@ combinations occur in a fixed direction and rhythm on just one of
 four recording dates. The nearest complete set spans over four hours.
 A test within a common dive phase needs more paired observations.
 The opening-speed question remains open.
+
+[Does the exchange end there?](../failed/turn-exit.md) On seven of the 19 fast
+W02 trips with a long stay, another role started again within ten seconds.
+Treating the opening as a stop lost one forecast against recent activity.
+Record exchange endings and physical departures separately, including ends
+where both animals stay and departures where the other keeps calling.
 
 ## Proposed test
 

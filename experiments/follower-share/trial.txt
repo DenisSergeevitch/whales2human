@@ -1,0 +1,404 @@
+follower-share trial
+studies 400
+seed 20270102
+bootstrap seed 0 reps 4000
+order copies cut wrong share, then cut 0, then fade phi copies share
+cut 1200 copies 1 days 22 error 0.68 world 0.0 undefined 111/400 points_missing 0/400 found 22/400 mean_drawn -0.0284 mean_0.57 -0.0263 mean_0.81 -0.0320
+share 0.1 still 28/400 cannot 113/400 hidden 259/400
+share 0.2 still 56/400 cannot 116/400 hidden 228/400
+share 0.4 still 160/400 cannot 122/400 hidden 118/400
+cut 1200 copies 1 days 22 error 0.68 world 0.1 undefined 113/400 points_missing 0/400 found 44/400 mean_drawn +0.0673 mean_0.57 +0.0662 mean_0.81 +0.0687
+share 0.1 still 13/400 cannot 113/400 hidden 274/400
+share 0.2 still 27/400 cannot 116/400 hidden 257/400
+share 0.4 still 107/400 cannot 128/400 hidden 165/400
+cut 1200 copies 1 days 22 error 0.68 world 0.2 undefined 116/400 points_missing 0/400 found 67/400 mean_drawn +0.1745 mean_0.57 +0.1701 mean_0.81 +0.1809
+share 0.1 still 2/400 cannot 116/400 hidden 282/400
+share 0.2 still 9/400 cannot 117/400 hidden 274/400
+share 0.4 still 46/400 cannot 130/400 hidden 224/400
+cut 1200 copies 1 days 22 error 0.68 world 0.4 undefined 130/400 points_missing 0/400 found 137/400 mean_drawn +0.3626 mean_0.57 +0.3522 mean_0.81 +0.3785
+share 0.1 still 0/400 cannot 130/400 hidden 270/400
+share 0.2 still 0/400 cannot 130/400 hidden 270/400
+share 0.4 still 4/400 cannot 136/400 hidden 260/400
+cut 1200 copies 1 days 22 error 0.57 world 0.0 undefined 113/400 points_missing 0/400 found 16/400 mean_drawn -0.0282 mean_0.57 -0.0282 mean_0.81 -0.0340
+share 0.1 still 19/400 cannot 116/400 hidden 265/400
+share 0.2 still 47/400 cannot 124/400 hidden 229/400
+share 0.4 still 168/400 cannot 136/400 hidden 96/400
+cut 1200 copies 1 days 22 error 0.57 world 0.1 undefined 104/400 points_missing 0/400 found 35/400 mean_drawn +0.0713 mean_0.57 +0.0713 mean_0.81 +0.0745
+share 0.1 still 3/400 cannot 105/400 hidden 292/400
+share 0.2 still 17/400 cannot 107/400 hidden 276/400
+share 0.4 still 126/400 cannot 119/400 hidden 155/400
+cut 1200 copies 1 days 22 error 0.57 world 0.2 undefined 118/400 points_missing 0/400 found 78/400 mean_drawn +0.1735 mean_0.57 +0.1735 mean_0.81 +0.1862
+share 0.1 still 0/400 cannot 119/400 hidden 281/400
+share 0.2 still 5/400 cannot 118/400 hidden 277/400
+share 0.4 still 38/400 cannot 140/400 hidden 222/400
+cut 1200 copies 1 days 22 error 0.57 world 0.4 undefined 105/400 points_missing 0/400 found 156/400 mean_drawn +0.3791 mean_0.57 +0.3791 mean_0.81 +0.4093
+share 0.1 still 1/400 cannot 105/400 hidden 294/400
+share 0.2 still 1/400 cannot 105/400 hidden 294/400
+share 0.4 still 6/400 cannot 109/400 hidden 285/400
+cut 1200 copies 1 days 22 error 0.81 world 0.0 undefined 121/400 points_missing 0/400 found 20/400 mean_drawn -0.0210 mean_0.57 -0.0169 mean_0.81 -0.0210
+share 0.1 still 19/400 cannot 126/400 hidden 255/400
+share 0.2 still 52/400 cannot 125/400 hidden 223/400
+share 0.4 still 133/400 cannot 139/400 hidden 128/400
+cut 1200 copies 1 days 22 error 0.81 world 0.1 undefined 120/400 points_missing 0/400 found 38/400 mean_drawn +0.0697 mean_0.57 +0.0675 mean_0.81 +0.0697
+share 0.1 still 8/400 cannot 120/400 hidden 272/400
+share 0.2 still 21/400 cannot 122/400 hidden 257/400
+share 0.4 still 90/400 cannot 137/400 hidden 173/400
+cut 1200 copies 1 days 22 error 0.81 world 0.2 undefined 113/400 points_missing 0/400 found 60/400 mean_drawn +0.1596 mean_0.57 +0.1499 mean_0.81 +0.1596
+share 0.1 still 3/400 cannot 115/400 hidden 282/400
+share 0.2 still 10/400 cannot 115/400 hidden 275/400
+share 0.4 still 72/400 cannot 119/400 hidden 209/400
+cut 1200 copies 1 days 22 error 0.81 world 0.4 undefined 124/400 points_missing 0/400 found 123/400 mean_drawn +0.3685 mean_0.57 +0.3433 mean_0.81 +0.3685
+share 0.1 still 0/400 cannot 124/400 hidden 276/400
+share 0.2 still 1/400 cannot 124/400 hidden 275/400
+share 0.4 still 11/400 cannot 126/400 hidden 263/400
+cut 1000 copies 1 days 21 error 0.68 world 0.0 undefined 160/400 points_missing 0/400 found 13/400 mean_drawn -0.0349 mean_0.57 -0.0329 mean_0.81 -0.0380
+share 0.1 still 13/400 cannot 160/400 hidden 227/400
+share 0.2 still 31/400 cannot 162/400 hidden 207/400
+share 0.4 still 103/400 cannot 170/400 hidden 127/400
+cut 1000 copies 1 days 21 error 0.68 world 0.1 undefined 182/400 points_missing 0/400 found 32/400 mean_drawn +0.0704 mean_0.57 +0.0699 mean_0.81 +0.0709
+share 0.1 still 3/400 cannot 182/400 hidden 215/400
+share 0.2 still 8/400 cannot 182/400 hidden 210/400
+share 0.4 still 58/400 cannot 188/400 hidden 154/400
+cut 1000 copies 1 days 21 error 0.68 world 0.2 undefined 158/400 points_missing 0/400 found 61/400 mean_drawn +0.1824 mean_0.57 +0.1794 mean_0.81 +0.1868
+share 0.1 still 3/400 cannot 158/400 hidden 239/400
+share 0.2 still 8/400 cannot 159/400 hidden 233/400
+share 0.4 still 37/400 cannot 164/400 hidden 199/400
+cut 1000 copies 1 days 21 error 0.68 world 0.4 undefined 179/400 points_missing 0/400 found 107/400 mean_drawn +0.3396 mean_0.57 +0.3332 mean_0.81 +0.3489
+share 0.1 still 2/400 cannot 179/400 hidden 219/400
+share 0.2 still 3/400 cannot 179/400 hidden 218/400
+share 0.4 still 10/400 cannot 181/400 hidden 209/400
+cut 1000 copies 1 days 21 error 0.57 world 0.0 undefined 172/400 points_missing 0/400 found 8/400 mean_drawn -0.0460 mean_0.57 -0.0460 mean_0.81 -0.0516
+share 0.1 still 13/400 cannot 173/400 hidden 214/400
+share 0.2 still 31/400 cannot 173/400 hidden 196/400
+share 0.4 still 100/400 cannot 188/400 hidden 112/400
+cut 1000 copies 1 days 21 error 0.57 world 0.1 undefined 186/400 points_missing 0/400 found 35/400 mean_drawn +0.0728 mean_0.57 +0.0728 mean_0.81 +0.0742
+share 0.1 still 5/400 cannot 186/400 hidden 209/400
+share 0.2 still 14/400 cannot 187/400 hidden 199/400
+share 0.4 still 67/400 cannot 193/400 hidden 140/400
+cut 1000 copies 1 days 21 error 0.57 world 0.2 undefined 167/400 points_missing 0/400 found 66/400 mean_drawn +0.1686 mean_0.57 +0.1686 mean_0.81 +0.1755
+share 0.1 still 2/400 cannot 168/400 hidden 230/400
+share 0.2 still 4/400 cannot 168/400 hidden 228/400
+share 0.4 still 34/400 cannot 173/400 hidden 193/400
+cut 1000 copies 1 days 21 error 0.57 world 0.4 undefined 168/400 points_missing 0/400 found 122/400 mean_drawn +0.3964 mean_0.57 +0.3964 mean_0.81 +0.4178
+share 0.1 still 0/400 cannot 168/400 hidden 232/400
+share 0.2 still 0/400 cannot 168/400 hidden 232/400
+share 0.4 still 5/400 cannot 170/400 hidden 225/400
+cut 1000 copies 1 days 21 error 0.81 world 0.0 undefined 175/400 points_missing 0/400 found 10/400 mean_drawn -0.0446 mean_0.57 -0.0387 mean_0.81 -0.0446
+share 0.1 still 10/400 cannot 176/400 hidden 214/400
+share 0.2 still 31/400 cannot 178/400 hidden 191/400
+share 0.4 still 101/400 cannot 182/400 hidden 117/400
+cut 1000 copies 1 days 21 error 0.81 world 0.1 undefined 196/400 points_missing 0/400 found 24/400 mean_drawn +0.0526 mean_0.57 +0.0539 mean_0.81 +0.0526
+share 0.1 still 4/400 cannot 196/400 hidden 200/400
+share 0.2 still 8/400 cannot 197/400 hidden 195/400
+share 0.4 still 49/400 cannot 202/400 hidden 149/400
+cut 1000 copies 1 days 21 error 0.81 world 0.2 undefined 178/400 points_missing 0/400 found 51/400 mean_drawn +0.1687 mean_0.57 +0.1638 mean_0.81 +0.1687
+share 0.1 still 1/400 cannot 178/400 hidden 221/400
+share 0.2 still 6/400 cannot 178/400 hidden 216/400
+share 0.4 still 32/400 cannot 186/400 hidden 182/400
+cut 1000 copies 1 days 21 error 0.81 world 0.4 undefined 195/400 points_missing 0/400 found 82/400 mean_drawn +0.3527 mean_0.57 +0.3395 mean_0.81 +0.3527
+share 0.1 still 0/400 cannot 195/400 hidden 205/400
+share 0.2 still 0/400 cannot 195/400 hidden 205/400
+share 0.4 still 4/400 cannot 197/400 hidden 199/400
+cut 1200 copies 2 days 44 error 0.68 world 0.0 undefined 22/400 points_missing 0/400 found 12/400 mean_drawn -0.0045 mean_0.57 -0.0039 mean_0.81 -0.0054
+share 0.1 still 38/400 cannot 31/400 hidden 331/400
+share 0.2 still 104/400 cannot 40/400 hidden 256/400
+share 0.4 still 304/400 cannot 44/400 hidden 52/400
+cut 1200 copies 2 days 44 error 0.68 world 0.1 undefined 11/400 points_missing 0/400 found 47/400 mean_drawn +0.0839 mean_0.57 +0.0818 mean_0.81 +0.0870
+share 0.1 still 13/400 cannot 11/400 hidden 376/400
+share 0.2 still 51/400 cannot 20/400 hidden 329/400
+share 0.4 still 229/400 cannot 33/400 hidden 138/400
+cut 1200 copies 2 days 44 error 0.68 world 0.2 undefined 16/400 points_missing 0/400 found 104/400 mean_drawn +0.1956 mean_0.57 +0.1900 mean_0.81 +0.2042
+share 0.1 still 0/400 cannot 16/400 hidden 384/400
+share 0.2 still 6/400 cannot 18/400 hidden 376/400
+share 0.4 still 109/400 cannot 42/400 hidden 249/400
+cut 1200 copies 2 days 44 error 0.68 world 0.4 undefined 12/400 points_missing 0/400 found 247/400 mean_drawn +0.3896 mean_0.57 +0.3779 mean_0.81 +0.4073
+share 0.1 still 0/400 cannot 12/400 hidden 388/400
+share 0.2 still 0/400 cannot 13/400 hidden 387/400
+share 0.4 still 9/400 cannot 21/400 hidden 370/400
+cut 1200 copies 2 days 44 error 0.57 world 0.0 undefined 6/400 points_missing 0/400 found 12/400 mean_drawn -0.0124 mean_0.57 -0.0124 mean_0.81 -0.0145
+share 0.1 still 56/400 cannot 10/400 hidden 334/400
+share 0.2 still 125/400 cannot 23/400 hidden 252/400
+share 0.4 still 323/400 cannot 21/400 hidden 56/400
+cut 1200 copies 2 days 44 error 0.57 world 0.1 undefined 10/400 points_missing 0/400 found 46/400 mean_drawn +0.0919 mean_0.57 +0.0919 mean_0.81 +0.0985
+share 0.1 still 9/400 cannot 10/400 hidden 381/400
+share 0.2 still 43/400 cannot 18/400 hidden 339/400
+share 0.4 still 231/400 cannot 44/400 hidden 125/400
+cut 1200 copies 2 days 44 error 0.57 world 0.2 undefined 12/400 points_missing 0/400 found 117/400 mean_drawn +0.1772 mean_0.57 +0.1772 mean_0.81 +0.1907
+share 0.1 still 4/400 cannot 13/400 hidden 383/400
+share 0.2 still 14/400 cannot 17/400 hidden 369/400
+share 0.4 still 121/400 cannot 43/400 hidden 236/400
+cut 1200 copies 2 days 44 error 0.57 world 0.4 undefined 11/400 points_missing 0/400 found 277/400 mean_drawn +0.3948 mean_0.57 +0.3948 mean_0.81 +0.4261
+share 0.1 still 0/400 cannot 11/400 hidden 389/400
+share 0.2 still 0/400 cannot 11/400 hidden 389/400
+share 0.4 still 6/400 cannot 22/400 hidden 372/400
+cut 1200 copies 2 days 44 error 0.81 world 0.0 undefined 19/400 points_missing 0/400 found 20/400 mean_drawn -0.0191 mean_0.57 -0.0164 mean_0.81 -0.0191
+share 0.1 still 40/400 cannot 23/400 hidden 337/400
+share 0.2 still 119/400 cannot 29/400 hidden 252/400
+share 0.4 still 304/400 cannot 38/400 hidden 58/400
+cut 1200 copies 2 days 44 error 0.81 world 0.1 undefined 16/400 points_missing 0/400 found 42/400 mean_drawn +0.0899 mean_0.57 +0.0846 mean_0.81 +0.0899
+share 0.1 still 7/400 cannot 16/400 hidden 377/400
+share 0.2 still 34/400 cannot 22/400 hidden 344/400
+share 0.4 still 202/400 cannot 49/400 hidden 149/400
+cut 1200 copies 2 days 44 error 0.81 world 0.2 undefined 16/400 points_missing 0/400 found 100/400 mean_drawn +0.1845 mean_0.57 +0.1727 mean_0.81 +0.1845
+share 0.1 still 3/400 cannot 16/400 hidden 381/400
+share 0.2 still 10/400 cannot 17/400 hidden 373/400
+share 0.4 still 117/400 cannot 51/400 hidden 232/400
+cut 1200 copies 2 days 44 error 0.81 world 0.4 undefined 12/400 points_missing 0/400 found 230/400 mean_drawn +0.3969 mean_0.57 +0.3695 mean_0.81 +0.3969
+share 0.1 still 0/400 cannot 12/400 hidden 388/400
+share 0.2 still 0/400 cannot 12/400 hidden 388/400
+share 0.4 still 10/400 cannot 22/400 hidden 368/400
+cut 1000 copies 2 days 42 error 0.68 world 0.0 undefined 27/400 points_missing 0/400 found 17/400 mean_drawn -0.0153 mean_0.57 -0.0146 mean_0.81 -0.0165
+share 0.1 still 40/400 cannot 30/400 hidden 330/400
+share 0.2 still 101/400 cannot 34/400 hidden 265/400
+share 0.4 still 267/400 cannot 43/400 hidden 90/400
+cut 1000 copies 2 days 42 error 0.68 world 0.1 undefined 53/400 points_missing 0/400 found 40/400 mean_drawn +0.0840 mean_0.57 +0.0826 mean_0.81 +0.0860
+share 0.1 still 10/400 cannot 53/400 hidden 337/400
+share 0.2 still 25/400 cannot 57/400 hidden 318/400
+share 0.4 still 153/400 cannot 75/400 hidden 172/400
+cut 1000 copies 2 days 42 error 0.68 world 0.2 undefined 30/400 points_missing 0/400 found 87/400 mean_drawn +0.1857 mean_0.57 +0.1821 mean_0.81 +0.1910
+share 0.1 still 1/400 cannot 30/400 hidden 369/400
+share 0.2 still 12/400 cannot 32/400 hidden 356/400
+share 0.4 still 83/400 cannot 49/400 hidden 268/400
+cut 1000 copies 2 days 42 error 0.68 world 0.4 undefined 37/400 points_missing 0/400 found 200/400 mean_drawn +0.3736 mean_0.57 +0.3658 mean_0.81 +0.3853
+share 0.1 still 0/400 cannot 37/400 hidden 363/400
+share 0.2 still 0/400 cannot 37/400 hidden 363/400
+share 0.4 still 15/400 cannot 40/400 hidden 345/400
+cut 1000 copies 2 days 42 error 0.57 world 0.0 undefined 37/400 points_missing 0/400 found 10/400 mean_drawn -0.0219 mean_0.57 -0.0219 mean_0.81 -0.0244
+share 0.1 still 40/400 cannot 37/400 hidden 323/400
+share 0.2 still 102/400 cannot 48/400 hidden 250/400
+share 0.4 still 280/400 cannot 45/400 hidden 75/400
+cut 1000 copies 2 days 42 error 0.57 world 0.1 undefined 26/400 points_missing 0/400 found 49/400 mean_drawn +0.0804 mean_0.57 +0.0804 mean_0.81 +0.0839
+share 0.1 still 11/400 cannot 27/400 hidden 362/400
+share 0.2 still 39/400 cannot 31/400 hidden 330/400
+share 0.4 still 201/400 cannot 48/400 hidden 151/400
+cut 1000 copies 2 days 42 error 0.57 world 0.2 undefined 31/400 points_missing 0/400 found 80/400 mean_drawn +0.1730 mean_0.57 +0.1730 mean_0.81 +0.1820
+share 0.1 still 5/400 cannot 31/400 hidden 364/400
+share 0.2 still 12/400 cannot 31/400 hidden 357/400
+share 0.4 still 103/400 cannot 48/400 hidden 249/400
+cut 1000 copies 2 days 42 error 0.57 world 0.4 undefined 33/400 points_missing 0/400 found 206/400 mean_drawn +0.3757 mean_0.57 +0.3757 mean_0.81 +0.3960
+share 0.1 still 0/400 cannot 33/400 hidden 367/400
+share 0.2 still 0/400 cannot 33/400 hidden 367/400
+share 0.4 still 5/400 cannot 39/400 hidden 356/400
+cut 1000 copies 2 days 42 error 0.81 world 0.0 undefined 47/400 points_missing 0/400 found 6/400 mean_drawn -0.0462 mean_0.57 -0.0426 mean_0.81 -0.0462
+share 0.1 still 36/400 cannot 48/400 hidden 316/400
+share 0.2 still 94/400 cannot 50/400 hidden 256/400
+share 0.4 still 246/400 cannot 62/400 hidden 92/400
+cut 1000 copies 2 days 42 error 0.81 world 0.1 undefined 54/400 points_missing 0/400 found 27/400 mean_drawn +0.0600 mean_0.57 +0.0583 mean_0.81 +0.0600
+share 0.1 still 9/400 cannot 55/400 hidden 336/400
+share 0.2 still 42/400 cannot 57/400 hidden 301/400
+share 0.4 still 163/400 cannot 70/400 hidden 167/400
+cut 1000 copies 2 days 42 error 0.81 world 0.2 undefined 55/400 points_missing 0/400 found 89/400 mean_drawn +0.1776 mean_0.57 +0.1701 mean_0.81 +0.1776
+share 0.1 still 3/400 cannot 56/400 hidden 341/400
+share 0.2 still 8/400 cannot 58/400 hidden 334/400
+share 0.4 still 89/400 cannot 69/400 hidden 242/400
+cut 1000 copies 2 days 42 error 0.81 world 0.4 undefined 42/400 points_missing 0/400 found 192/400 mean_drawn +0.3995 mean_0.57 +0.3802 mean_0.81 +0.3995
+share 0.1 still 0/400 cannot 42/400 hidden 358/400
+share 0.2 still 0/400 cannot 42/400 hidden 358/400
+share 0.4 still 7/400 cannot 47/400 hidden 346/400
+cut 1200 copies 4 days 88 error 0.68 world 0.0 undefined 0/400 points_missing 0/400 found 10/400 mean_drawn -0.0066 mean_0.57 -0.0063 mean_0.81 -0.0072
+share 0.1 still 80/400 cannot 10/400 hidden 310/400
+share 0.2 still 203/400 cannot 18/400 hidden 179/400
+share 0.4 still 386/400 cannot 7/400 hidden 7/400
+cut 1200 copies 4 days 88 error 0.68 world 0.1 undefined 0/400 points_missing 0/400 found 73/400 mean_drawn +0.0978 mean_0.57 +0.0951 mean_0.81 +0.1019
+share 0.1 still 15/400 cannot 3/400 hidden 382/400
+share 0.2 still 68/400 cannot 15/400 hidden 317/400
+share 0.4 still 328/400 cannot 19/400 hidden 53/400
+cut 1200 copies 4 days 88 error 0.68 world 0.2 undefined 1/400 points_missing 0/400 found 170/400 mean_drawn +0.1975 mean_0.57 +0.1919 mean_0.81 +0.2061
+share 0.1 still 1/400 cannot 1/400 hidden 398/400
+share 0.2 still 9/400 cannot 4/400 hidden 387/400
+share 0.4 still 199/400 cannot 40/400 hidden 161/400
+cut 1200 copies 4 days 88 error 0.68 world 0.4 undefined 0/400 points_missing 0/400 found 349/400 mean_drawn +0.3960 mean_0.57 +0.3844 mean_0.81 +0.4135
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 5/400 cannot 9/400 hidden 386/400
+cut 1200 copies 4 days 88 error 0.57 world 0.0 undefined 0/400 points_missing 0/400 found 15/400 mean_drawn -0.0055 mean_0.57 -0.0055 mean_0.81 -0.0063
+share 0.1 still 76/400 cannot 7/400 hidden 317/400
+share 0.2 still 225/400 cannot 16/400 hidden 159/400
+share 0.4 still 393/400 cannot 2/400 hidden 5/400
+cut 1200 copies 4 days 88 error 0.57 world 0.1 undefined 0/400 points_missing 0/400 found 75/400 mean_drawn +0.0949 mean_0.57 +0.0949 mean_0.81 +0.1019
+share 0.1 still 8/400 cannot 2/400 hidden 390/400
+share 0.2 still 62/400 cannot 15/400 hidden 323/400
+share 0.4 still 351/400 cannot 19/400 hidden 30/400
+cut 1200 copies 4 days 88 error 0.57 world 0.2 undefined 0/400 points_missing 0/400 found 199/400 mean_drawn +0.1992 mean_0.57 +0.1992 mean_0.81 +0.2145
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 7/400 cannot 4/400 hidden 389/400
+share 0.4 still 186/400 cannot 40/400 hidden 174/400
+cut 1200 copies 4 days 88 error 0.57 world 0.4 undefined 0/400 points_missing 0/400 found 359/400 mean_drawn +0.3916 mean_0.57 +0.3916 mean_0.81 +0.4228
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 4/400 cannot 6/400 hidden 390/400
+cut 1200 copies 4 days 88 error 0.81 world 0.0 undefined 0/400 points_missing 0/400 found 8/400 mean_drawn -0.0054 mean_0.57 -0.0046 mean_0.81 -0.0054
+share 0.1 still 62/400 cannot 10/400 hidden 328/400
+share 0.2 still 183/400 cannot 15/400 hidden 202/400
+share 0.4 still 373/400 cannot 7/400 hidden 20/400
+cut 1200 copies 4 days 88 error 0.81 world 0.1 undefined 1/400 points_missing 0/400 found 63/400 mean_drawn +0.0848 mean_0.57 +0.0794 mean_0.81 +0.0848
+share 0.1 still 14/400 cannot 2/400 hidden 384/400
+share 0.2 still 69/400 cannot 19/400 hidden 312/400
+share 0.4 still 318/400 cannot 33/400 hidden 49/400
+cut 1200 copies 4 days 88 error 0.81 world 0.2 undefined 0/400 points_missing 0/400 found 146/400 mean_drawn +0.1960 mean_0.57 +0.1829 mean_0.81 +0.1960
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 5/400 cannot 4/400 hidden 391/400
+share 0.4 still 197/400 cannot 45/400 hidden 158/400
+cut 1200 copies 4 days 88 error 0.81 world 0.4 undefined 0/400 points_missing 0/400 found 324/400 mean_drawn +0.3909 mean_0.57 +0.3640 mean_0.81 +0.3909
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 11/400 cannot 5/400 hidden 384/400
+cut 1000 copies 4 days 84 error 0.68 world 0.0 undefined 2/400 points_missing 0/400 found 8/400 mean_drawn -0.0194 mean_0.57 -0.0187 mean_0.81 -0.0203
+share 0.1 still 65/400 cannot 3/400 hidden 332/400
+share 0.2 still 184/400 cannot 16/400 hidden 200/400
+share 0.4 still 367/400 cannot 8/400 hidden 25/400
+cut 1000 copies 4 days 84 error 0.68 world 0.1 undefined 0/400 points_missing 0/400 found 52/400 mean_drawn +0.0854 mean_0.57 +0.0838 mean_0.81 +0.0878
+share 0.1 still 9/400 cannot 0/400 hidden 391/400
+share 0.2 still 63/400 cannot 9/400 hidden 328/400
+share 0.4 still 309/400 cannot 16/400 hidden 75/400
+cut 1000 copies 4 days 84 error 0.68 world 0.2 undefined 0/400 points_missing 0/400 found 137/400 mean_drawn +0.1907 mean_0.57 +0.1869 mean_0.81 +0.1965
+share 0.1 still 1/400 cannot 0/400 hidden 399/400
+share 0.2 still 7/400 cannot 0/400 hidden 393/400
+share 0.4 still 172/400 cannot 25/400 hidden 203/400
+cut 1000 copies 4 days 84 error 0.68 world 0.4 undefined 1/400 points_missing 0/400 found 311/400 mean_drawn +0.3879 mean_0.57 +0.3799 mean_0.81 +0.3999
+share 0.1 still 0/400 cannot 1/400 hidden 399/400
+share 0.2 still 0/400 cannot 1/400 hidden 399/400
+share 0.4 still 7/400 cannot 6/400 hidden 387/400
+cut 1000 copies 4 days 84 error 0.57 world 0.0 undefined 1/400 points_missing 0/400 found 15/400 mean_drawn +0.0064 mean_0.57 +0.0064 mean_0.81 +0.0063
+share 0.1 still 58/400 cannot 5/400 hidden 337/400
+share 0.2 still 166/400 cannot 14/400 hidden 220/400
+share 0.4 still 371/400 cannot 9/400 hidden 20/400
+cut 1000 copies 4 days 84 error 0.57 world 0.1 undefined 0/400 points_missing 0/400 found 64/400 mean_drawn +0.0925 mean_0.57 +0.0925 mean_0.81 +0.0970
+share 0.1 still 9/400 cannot 0/400 hidden 391/400
+share 0.2 still 67/400 cannot 8/400 hidden 325/400
+share 0.4 still 306/400 cannot 21/400 hidden 73/400
+cut 1000 copies 4 days 84 error 0.57 world 0.2 undefined 0/400 points_missing 0/400 found 158/400 mean_drawn +0.1968 mean_0.57 +0.1968 mean_0.81 +0.2071
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 6/400 cannot 2/400 hidden 392/400
+share 0.4 still 168/400 cannot 34/400 hidden 198/400
+cut 1000 copies 4 days 84 error 0.57 world 0.4 undefined 0/400 points_missing 0/400 found 315/400 mean_drawn +0.3839 mean_0.57 +0.3839 mean_0.81 +0.4047
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 11/400 cannot 7/400 hidden 382/400
+cut 1000 copies 4 days 84 error 0.81 world 0.0 undefined 1/400 points_missing 0/400 found 8/400 mean_drawn -0.0201 mean_0.57 -0.0186 mean_0.81 -0.0201
+share 0.1 still 56/400 cannot 7/400 hidden 337/400
+share 0.2 still 162/400 cannot 13/400 hidden 225/400
+share 0.4 still 363/400 cannot 9/400 hidden 28/400
+cut 1000 copies 4 days 84 error 0.81 world 0.1 undefined 1/400 points_missing 0/400 found 47/400 mean_drawn +0.0791 mean_0.57 +0.0757 mean_0.81 +0.0791
+share 0.1 still 9/400 cannot 1/400 hidden 390/400
+share 0.2 still 55/400 cannot 15/400 hidden 330/400
+share 0.4 still 301/400 cannot 21/400 hidden 78/400
+cut 1000 copies 4 days 84 error 0.81 world 0.2 undefined 1/400 points_missing 0/400 found 108/400 mean_drawn +0.1855 mean_0.57 +0.1767 mean_0.81 +0.1855
+share 0.1 still 1/400 cannot 1/400 hidden 398/400
+share 0.2 still 12/400 cannot 5/400 hidden 383/400
+share 0.4 still 172/400 cannot 27/400 hidden 201/400
+cut 1000 copies 4 days 84 error 0.81 world 0.4 undefined 3/400 points_missing 0/400 found 280/400 mean_drawn +0.3854 mean_0.57 +0.3669 mean_0.81 +0.3854
+share 0.1 still 0/400 cannot 3/400 hidden 397/400
+share 0.2 still 0/400 cannot 3/400 hidden 397/400
+share 0.4 still 13/400 cannot 9/400 hidden 378/400
+cut 0 copies 1 days 36 error 0.68 world 0.0 undefined 364/400 points_missing 0/400 found 3/400 mean_drawn -0.0090 mean_0.57 -0.0030 mean_0.81 -0.0328
+share 0.1 still 1/400 cannot 365/400 hidden 34/400
+share 0.2 still 2/400 cannot 372/400 hidden 26/400
+share 0.4 still 14/400 cannot 381/400 hidden 5/400
+cut 0 copies 1 days 36 error 0.68 world 0.1 undefined 371/400 points_missing 0/400 found 4/400 mean_drawn +0.0862 mean_0.57 +0.0692 mean_0.81 +0.1369
+share 0.1 still 1/400 cannot 371/400 hidden 28/400
+share 0.2 still 1/400 cannot 372/400 hidden 27/400
+share 0.4 still 6/400 cannot 386/400 hidden 8/400
+cut 0 copies 1 days 36 error 0.68 world 0.2 undefined 375/400 points_missing 0/400 found 6/400 mean_drawn +0.1833 mean_0.57 +0.1427 mean_0.81 +0.3540
+share 0.1 still 0/400 cannot 375/400 hidden 25/400
+share 0.2 still 1/400 cannot 377/400 hidden 22/400
+share 0.4 still 5/400 cannot 382/400 hidden 13/400
+cut 0 copies 1 days 36 error 0.68 world 0.4 undefined 379/400 points_missing 0/400 found 13/400 mean_drawn +0.4306 mean_0.57 +0.3226 mean_0.81 +0.9668
+share 0.1 still 0/400 cannot 379/400 hidden 21/400
+share 0.2 still 0/400 cannot 379/400 hidden 21/400
+share 0.4 still 0/400 cannot 382/400 hidden 18/400
+cut 0 copies 1 days 36 error 0.57 world 0.0 undefined 397/400 points_missing 0/400 found 0/400 mean_drawn +0.0013 mean_0.57 +0.0013 mean_0.81 -1.3558
+share 0.1 still 0/400 cannot 397/400 hidden 3/400
+share 0.2 still 0/400 cannot 398/400 hidden 2/400
+share 0.4 still 1/400 cannot 399/400 hidden 0/400
+cut 0 copies 1 days 36 error 0.57 world 0.1 undefined 397/400 points_missing 0/400 found 1/400 mean_drawn +0.0903 mean_0.57 +0.0903 mean_0.81 +0.7528
+share 0.1 still 0/400 cannot 397/400 hidden 3/400
+share 0.2 still 0/400 cannot 397/400 hidden 3/400
+share 0.4 still 0/400 cannot 399/400 hidden 1/400
+cut 0 copies 1 days 36 error 0.57 world 0.2 undefined 399/400 points_missing 0/400 found 1/400 mean_drawn +0.1957 mean_0.57 +0.1957 mean_0.81 +1.4224
+share 0.1 still 0/400 cannot 399/400 hidden 1/400
+share 0.2 still 0/400 cannot 399/400 hidden 1/400
+share 0.4 still 0/400 cannot 399/400 hidden 1/400
+cut 0 copies 1 days 36 error 0.57 world 0.4 undefined 396/400 points_missing 0/400 found 4/400 mean_drawn +0.4130 mean_0.57 +0.4130 mean_0.81 +2.9227
+share 0.1 still 0/400 cannot 396/400 hidden 4/400
+share 0.2 still 0/400 cannot 396/400 hidden 4/400
+share 0.4 still 0/400 cannot 396/400 hidden 4/400
+cut 0 copies 1 days 36 error 0.81 world 0.0 undefined 284/400 points_missing 0/400 found 9/400 mean_drawn -0.0613 mean_0.57 -0.0128 mean_0.81 -0.0613
+share 0.1 still 16/400 cannot 286/400 hidden 98/400
+share 0.2 still 26/400 cannot 304/400 hidden 70/400
+share 0.4 still 56/400 cannot 334/400 hidden 10/400
+cut 0 copies 1 days 36 error 0.81 world 0.1 undefined 299/400 points_missing 1/400 found 15/400 mean_drawn +0.0619 mean_0.57 +0.0488 mean_0.81 +0.0619
+share 0.1 still 1/400 cannot 300/400 hidden 99/400
+share 0.2 still 3/400 cannot 307/400 hidden 90/400
+share 0.4 still 30/400 cannot 348/400 hidden 22/400
+cut 0 copies 1 days 36 error 0.81 world 0.2 undefined 297/400 points_missing 3/400 found 31/400 mean_drawn +0.1877 mean_0.57 +0.1098 mean_0.81 +0.1877
+share 0.1 still 1/400 cannot 298/400 hidden 101/400
+share 0.2 still 3/400 cannot 299/400 hidden 98/400
+share 0.4 still 13/400 cannot 349/400 hidden 38/400
+cut 0 copies 1 days 36 error 0.81 world 0.4 undefined 312/400 points_missing 0/400 found 57/400 mean_drawn +0.4654 mean_0.57 +0.2359 mean_0.81 +0.4654
+share 0.1 still 0/400 cannot 312/400 hidden 88/400
+share 0.2 still 0/400 cannot 315/400 hidden 85/400
+share 0.4 still 4/400 cannot 331/400 hidden 65/400
+fade phi 0.99 cut 1200 copies 1 days 22 error 0.68 world 0.0 undefined 106/400 points_missing 0/400 found 10/400 mean_drawn -0.0391 mean_0.57 -0.0368 mean_0.81 -0.0429
+share 0.1 still 15/400 cannot 106/400 hidden 279/400
+share 0.2 still 52/400 cannot 116/400 hidden 232/400
+share 0.4 still 185/400 cannot 115/400 hidden 100/400
+fade phi 0.99 cut 1200 copies 1 days 22 error 0.68 world 0.2 undefined 107/400 points_missing 0/400 found 66/400 mean_drawn +0.1736 mean_0.57 +0.1693 mean_0.81 +0.1798
+share 0.1 still 0/400 cannot 107/400 hidden 293/400
+share 0.2 still 5/400 cannot 109/400 hidden 286/400
+share 0.4 still 56/400 cannot 122/400 hidden 222/400
+fade phi 0.95 cut 1200 copies 1 days 22 error 0.68 world 0.0 undefined 100/400 points_missing 0/400 found 9/400 mean_drawn -0.0565 mean_0.57 -0.0536 mean_0.81 -0.0611
+share 0.1 still 24/400 cannot 103/400 hidden 273/400
+share 0.2 still 68/400 cannot 107/400 hidden 225/400
+share 0.4 still 181/400 cannot 120/400 hidden 99/400
+fade phi 0.95 cut 1200 copies 1 days 22 error 0.68 world 0.2 undefined 115/400 points_missing 0/400 found 55/400 mean_drawn +0.1457 mean_0.57 +0.1418 mean_0.81 +0.1516
+share 0.1 still 2/400 cannot 116/400 hidden 282/400
+share 0.2 still 7/400 cannot 115/400 hidden 278/400
+share 0.4 still 59/400 cannot 120/400 hidden 221/400
+fade phi 0.90 cut 1200 copies 1 days 22 error 0.68 world 0.0 undefined 111/400 points_missing 0/400 found 11/400 mean_drawn -0.0842 mean_0.57 -0.0800 mean_0.81 -0.0911
+share 0.1 still 23/400 cannot 113/400 hidden 264/400
+share 0.2 still 65/400 cannot 122/400 hidden 213/400
+share 0.4 still 180/400 cannot 129/400 hidden 91/400
+fade phi 0.90 cut 1200 copies 1 days 22 error 0.68 world 0.2 undefined 101/400 points_missing 0/400 found 54/400 mean_drawn +0.1217 mean_0.57 +0.1201 mean_0.81 +0.1226
+share 0.1 still 2/400 cannot 102/400 hidden 296/400
+share 0.2 still 12/400 cannot 104/400 hidden 284/400
+share 0.4 still 67/400 cannot 119/400 hidden 214/400
+fade phi 0.99 cut 1200 copies 4 days 88 error 0.68 world 0.0 undefined 0/400 points_missing 0/400 found 10/400 mean_drawn -0.0068 mean_0.57 -0.0064 mean_0.81 -0.0074
+share 0.1 still 65/400 cannot 10/400 hidden 325/400
+share 0.2 still 206/400 cannot 25/400 hidden 169/400
+share 0.4 still 394/400 cannot 1/400 hidden 5/400
+fade phi 0.99 cut 1200 copies 4 days 88 error 0.68 world 0.2 undefined 0/400 points_missing 0/400 found 165/400 mean_drawn +0.1924 mean_0.57 +0.1869 mean_0.81 +0.2009
+share 0.1 still 4/400 cannot 0/400 hidden 396/400
+share 0.2 still 9/400 cannot 7/400 hidden 384/400
+share 0.4 still 193/400 cannot 44/400 hidden 163/400
+fade phi 0.95 cut 1200 copies 4 days 88 error 0.68 world 0.0 undefined 0/400 points_missing 0/400 found 10/400 mean_drawn -0.0275 mean_0.57 -0.0265 mean_0.81 -0.0291
+share 0.1 still 86/400 cannot 9/400 hidden 305/400
+share 0.2 still 235/400 cannot 8/400 hidden 157/400
+share 0.4 still 391/400 cannot 4/400 hidden 5/400
+fade phi 0.95 cut 1200 copies 4 days 88 error 0.68 world 0.2 undefined 1/400 points_missing 0/400 found 130/400 mean_drawn +0.1660 mean_0.57 +0.1612 mean_0.81 +0.1733
+share 0.1 still 2/400 cannot 1/400 hidden 397/400
+share 0.2 still 25/400 cannot 5/400 hidden 370/400
+share 0.4 still 214/400 cannot 52/400 hidden 134/400
+fade phi 0.90 cut 1200 copies 4 days 88 error 0.68 world 0.0 undefined 0/400 points_missing 0/400 found 3/400 mean_drawn -0.0501 mean_0.57 -0.0483 mean_0.81 -0.0527
+share 0.1 still 98/400 cannot 9/400 hidden 293/400
+share 0.2 still 250/400 cannot 23/400 hidden 127/400
+share 0.4 still 389/400 cannot 5/400 hidden 6/400
+fade phi 0.90 cut 1200 copies 4 days 88 error 0.68 world 0.2 undefined 0/400 points_missing 0/400 found 113/400 mean_drawn +0.1496 mean_0.57 +0.1453 mean_0.81 +0.1560
+share 0.1 still 2/400 cannot 1/400 hidden 397/400
+share 0.2 still 23/400 cannot 6/400 hidden 371/400
+share 0.4 still 246/400 cannot 46/400 hidden 108/400
+check 3 world 0.0 mean -0.028431 sd 0.257402 se 0.012870 off 0.028431 PASS
+check 3 world 0.1 mean +0.067302 sd 0.249816 se 0.012491 off 0.032698 PASS
+check 3 world 0.2 mean +0.174462 sd 0.252884 se 0.012644 off 0.025538 PASS
+check 3 world 0.4 mean +0.362633 sd 0.238078 se 0.011904 off 0.037367 FAIL
+GATE cut 1200 copies 1 error 0.68 null fifth still 56/400 follower fifth still 9/400 null found 22/400
+GATE open no
+DAYS copies 2 days 44 error 0.68 null fifth still 104/400 follower fifth still 6/400 null found 12/400 decides nothing
+DAYS copies 4 days 88 error 0.68 null fifth still 203/400 follower fifth still 9/400 null found 10/400 decides nothing
+DAYS cut 0 days 36 error 0.68 null fifth still 2/400 follower fifth still 1/400 null found 3/400 decides nothing
+FADE phi 0.99 days 22 null fifth still 52/400 follower fifth still 5/400 null found 10/400 mean_null -0.0391 mean_fifth +0.1736
+FADE phi 0.95 days 22 null fifth still 68/400 follower fifth still 7/400 null found 9/400 mean_null -0.0565 mean_fifth +0.1457
+FADE phi 0.90 days 22 null fifth still 65/400 follower fifth still 12/400 null found 11/400 mean_null -0.0842 mean_fifth +0.1217
+FADE phi 0.99 days 88 null fifth still 206/400 follower fifth still 9/400 null found 10/400 mean_null -0.0068 mean_fifth +0.1924
+FADE phi 0.95 days 88 null fifth still 235/400 follower fifth still 25/400 null found 10/400 mean_null -0.0275 mean_fifth +0.1660
+FADE phi 0.90 days 88 null fifth still 250/400 follower fifth still 23/400 null found 3/400 mean_null -0.0501 mean_fifth +0.1496

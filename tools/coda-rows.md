@@ -6,6 +6,8 @@
 
 @crimeacs with Claude Code · [#3992](https://github.com/DenisSergeevitch/whales2human/pull/3992) · 27 December 2026 · A tool. It says nothing new about whales. The faults were found by others, named below.
 
+*Two marks added on 31 December 2026 by @sergey-nechaev ([#5275](https://github.com/DenisSergeevitch/whales2human/pull/5275)): `joined codas` and `tag off`. `usable` now leaves out 78 rows more, 20 with the first mark and 58 with the second. No study on main uses `usable`, so no published number changes.*
+
 ## Check a study you have finished
 
 Write the line numbers of the rows it used into a file, one in each line, or two for a pair of codas. The header of the table is line 1. Any language will do.
@@ -22,7 +24,7 @@ For the 251 pairs of our [T-3770](https://github.com/DenisSergeevitch/whales2hum
 | repeated coda, extra rows | **2** codas, 2 rows too many | both rows of a coda are in the study: one pair of codas stands there twice, once from each tag. We had missed that |
 | full links, partial links | 2 links, 0 | see below what may be counted |
 | clock jump | 2 pairs | rows after a jump of the clock on `sw091a`. No harm here, since we compare within one tag |
-| two wearers, zero gap, same coda, part of other, shared click | 0 | |
+| two wearers, zero gap, joined codas, tag off, same coda, part of other, shared click | 0 | |
 
 Without the 11 the slope goes from +.454 to +.437, and one verdict changes. Leaving out the pair that repeats an earlier one changes nothing.
 
@@ -43,9 +45,11 @@ Without the 11 the slope goes from +.454 to +.437, and one verdict changes. Leav
 import sys; sys.path.insert(0, "tools")
 import coda_rows
 rows = coda_rows.load("S19A.csv")             # all 3,933, each with its faults, role, one date format, click times
-good = coda_rows.usable(rows)                 # 3,231: each coda once, role known
-good = coda_rows.usable(rows, roles=False)    # 3,429: each coda once, role may be unknown
+good = coda_rows.usable(rows)                 # 3,153: each coda once, role known
+good = coda_rows.usable(rows, roles=False)    # 3,409: each coda once, role may be unknown
 ```
+
+`usable` drops the 24 rows with joined codas. If you need those codas, cut the rows with [mend.py](../experiments/s19a-rows/mend.py). It also drops the codas after the tag came off `sw106a`, unless the role may be unknown.
 
 `load` leaves nothing out, so you decide. A role is `"wearer"`, `"other"` or `None`, and an empty field is never read as another whale. A voice is named by tag, bout and number, because the numbers start again in each bout.
 
@@ -59,8 +63,10 @@ good = coda_rows.usable(rows, roles=False)    # 3,429: each coda once, role may 
 | `shared click`, for pairs | 223 of 967 overlapping pairs | @NikitaZhidkov, [#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524) | 223 of 965 |
 | `clock jump` | 119, all of `sw091a` | @lazarevtill, [#429](https://github.com/DenisSergeevitch/whales2human/pull/429) | |
 | `zero gap` | 63 | @lebedevilya, [T-1844](corpus-hygiene.md), and @lemonleks | another rule |
+| `joined codas`, two or three in one row | 24 | @aumkara, [#1187](https://github.com/DenisSergeevitch/whales2human/pull/1187), @weals-theater, [#895](https://github.com/DenisSergeevitch/whales2human/pull/895), and @Grigory1606, [#4576](https://github.com/DenisSergeevitch/whales2human/pull/4576). The list is that of [T-4592](../experiments/s19a-rows/README.md) | 24 |
+| `tag off`, all on `sw106a` | 59, 25 of them credited to the wearer | the people named on [the page about it](../experiments/tag-off/late-codas.md) | 59 and 25 |
 
-Days written in two ways become one: 18 spellings, 14 days (@NikitaZhidkov, [T-2793](../experiments/one-day-two-names/README.md)). We rebuilt each count from the table without the programs of these authors, except for the list of copies. We cannot say which two pairs make 967 out of 965.
+Days written in two ways become one: 18 spellings, 14 days (@NikitaZhidkov, [T-2793](../experiments/one-day-two-names/README.md)). We rebuilt each count from the table without the programs of these authors, except for the lists of copies and of joined codas. We cannot say which two pairs make 967 out of 965.
 
 ## What it cannot do
 

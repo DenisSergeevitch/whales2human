@@ -48,6 +48,8 @@ everyone.
 | In the second after, off the beat | 73 | 67.04 | 1.37 (0.91–2.08) |
 | In the second after, no beat known | 92 | 68.87 | 1.67 (1.03–2.71) |
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) two ranges for the second after the call change sides of one: on the beat 1.87 (1.01 to 3.47), and with no beat known 1.65 (0.99 to 2.74). Off the beat a tagged whale joins 2.50 (1.82 to 3.43) times as often as expected in place of 2.46, and the answer stays.
+
 - **On-beat over off-beat is 1.00 (0.83–1.20).** None of 499 rotations of the other voices gave an
   off-beat ratio as high (p 0.002).
 - **Heard over not yet heard, off the beat, is 1.79 (1.38–2.31)**, rotation p 0.010.

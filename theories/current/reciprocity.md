@@ -108,6 +108,8 @@ a 45.32% reference. The mean changes u and v were +0.00129 and +0.00043
 of normalized duration. Conditional on the first step, pooled concordance
 was 42.37% after approach and 58.49% after retreat.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) double approaches give +3.23 points and double retreats −0.53, together +2.69 in place of +3.09. That is below the planned five as before. An approach follows an approach 44.30% of the time against 43.35% under rotation, so this rate is above its reference too. The main question stays open.
+
 The exact inclusive upper tail over 14,676,708,556,800 combinations
 of offsets was 0.2626, or 0.7877 after Bonferroni correction for three
 planned comparisons. We combined integer score distributions by

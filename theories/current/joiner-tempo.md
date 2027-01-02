@@ -69,6 +69,8 @@ would do the same.
 | Another whale joins | 59 | +0.124 [−0.147, +0.900] |
 | Without sw061b | 35 | +0.263 [−0.073, +0.951] |
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) three of these checks change sign: −0.023 with a pause of 30 s, −0.014 with 60 s, and −0.002 with type 1+1+3 only. All ranges include zero as before. By the rule of the program the first and the last of these checks read "retire" in place of "inconclusive". The main difference is +0.025 in place of +0.042, and the answer stays inconclusive.
+
 Every interval includes zero. Without sw061b the heard coda also stops improving
 the forecast (error 0.03781 to 0.05646).
 

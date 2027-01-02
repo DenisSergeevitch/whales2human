@@ -1,0 +1,14 @@
+MAIN, every clean train
+750 recordings, 48 weeks, 9 left out for too few neighbours
+by day 367 in 41 weeks, evening 135 in 26 weeks, 23 weeks with both
+fullest week: 44 recordings by day or in the evening
+  AMAR384_stn16: by day 174, evening 67
+  AMAR510_stn16: by day 193, evening 68
+enough weeks: True
+SIZE, trains with a clear pulse spacing
+332 recordings, 38 weeks, 21 left out for too few neighbours
+by day 163 in 32 weeks, evening 47 in 19 weeks, 16 weeks with both
+fullest week: 25 recordings by day or in the evening
+  AMAR384_stn16: by day 85, evening 21
+  AMAR510_stn16: by day 78, evening 26
+enough weeks: True

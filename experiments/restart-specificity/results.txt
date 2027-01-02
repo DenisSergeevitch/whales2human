@@ -1,0 +1,30 @@
+prefix checks 47 training rows 36
+shift -20.0s restart=10 conflicts=0 C=0.174971972 F=0.161897097 U=0.139660135
+  both signs rows=13 mutable=3 masks=3 ge=3 actual=0.013074875 low=0.013074875 mean=0.019167681 high=0.026806276
+shift -1.0s restart=7 conflicts=0 C=0.155763316 F=0.131327681 U=0.158674046
+  both signs rows=11 mutable=7 masks=12 ge=1 actual=0.024435635 low=-0.021958936 mean=-0.000797751 high=0.024435635
+shift -0.1s restart=7 conflicts=0 C=0.155875950 F=0.131453582 U=0.158699135
+  both signs rows=11 mutable=7 masks=12 ge=1 actual=0.024422368 low=-0.021888407 mean=-0.000765481 high=0.024422368
+shift +0.0s restart=7 conflicts=0 C=0.155888536 F=0.131467632 U=0.158701974
+  both signs rows=11 mutable=7 masks=12 ge=1 actual=0.024420905 low=-0.021880562 mean=-0.000761884 high=0.024420905
+shift +0.1s restart=7 conflicts=0 C=0.155901137 F=0.131481693 U=0.158704824
+  both signs rows=11 mutable=7 masks=12 ge=1 actual=0.024419443 low=-0.021872715 mean=-0.000758285 high=0.024419443
+shift +1.0s restart=8 conflicts=0 C=0.142996979 F=0.116632870 U=0.139838780
+  both signs rows=12 mutable=8 masks=16 ge=1 actual=0.026364109 low=-0.016351526 mean=0.002557755 high=0.026364109
+shift +20.0s restart=10 conflicts=1 C=0.233835935 F=0.245265047 U=0.230878102
+  both signs rows=15 mutable=7 masks=20 ge=12 actual=-0.011429112 low=-0.023702441 mean=-0.007796737 high=0.009076471
+nominal strata=1 rows=11 mutable=11 masks=150 ge=2 actual=0.024420905 low=-0.032079301 mean=-0.003576424 high=0.025010750
+nominal strata=2 rows=11 mutable=8 masks=30 ge=1 actual=0.024420905 low=-0.021880562 mean=-0.002113698 high=0.024420905
+nominal strata=3 rows=11 mutable=7 masks=12 ge=1 actual=0.024420905 low=-0.021880562 mean=-0.000761884 high=0.024420905
+nominal strata=4 rows=11 mutable=4 masks=4 ge=1 actual=0.024420905 low=-0.002604944 mean=0.010907980 high=0.024420905
+drop=1 directions=2 rows=10 mutable=5 masks=6 ge=1 actual=0.015808548 low=-0.016930732 mean=-0.002593148 high=0.015808548
+drop=2 directions=2 rows=9 mutable=6 masks=8 ge=1 actual=0.030384384 low=-0.025855485 mean=0.002264449 high=0.030384384
+drop=3 directions=2 rows=7 mutable=5 masks=6 ge=1 actual=0.036361291 low=-0.002925845 mean=0.014279257 high=0.036361291
+drop=4 directions=2 rows=10 mutable=5 masks=6 ge=1 actual=0.018881125 low=-0.010837455 mean=0.001583368 high=0.018881125
+drop=5 directions=2 rows=9 mutable=4 masks=4 ge=1 actual=0.022812022 low=-0.019663592 mean=0.001574215 high=0.022812022
+drop=6 directions=2 rows=10 mutable=5 masks=6 ge=1 actual=0.024250877 low=-0.005467703 mean=0.006953120 high=0.024250877
+specificity candidate False
+first tested -1 [('membership', -1.4), ('restart', -8.4), ('direction', None), ('nonpositive', None)]
+first tested 1 [('membership', 0.9), ('restart', 10.5), ('direction', 15.1), ('nonpositive', 15.1)]
+radius=1s n=21 range=+0.024409275..+0.026367180 nonpositive 0
+radius=20s n=401 range=-0.017653070..+0.042258278 nonpositive 50

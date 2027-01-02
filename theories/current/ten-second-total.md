@@ -46,6 +46,8 @@ ran from **−0.008 to +1.061**. This descriptive interval includes
 zero. The separate May test also failed its requirement of a positive
 difference on both dates. Either failure blocks a positive verdict.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the interval runs from +0.0006 to +1.066 and no longer includes zero, by a hair. The borders are not needed for that: it is the same (+0.0006 to +1.067) when the day stays in one piece and is not cut into the three parts of S01. The May test still blocks a positive verdict, and the answer stays inconclusive.
+
 | Date | Comparisons | Cue starts | Control starts | Difference per comparison |
 | --- | ---: | ---: | ---: | ---: |
 | 2014-04-16 | 10 | 11 | 15 | −0.400 |
@@ -154,6 +156,8 @@ There were 17 increases, 10 ties and 20 decreases. At S19A line
 1783 both windows had one prior wearer start and two prior
 other-voice starts. The cue was followed by zero wearer starts
 versus three in the earlier control.
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the first panel has 67 starts after the cue and 66 at the control on 36 pairs, so the order of its totals turns. With each date counted alike there are still fewer after the cue, −0.363 (−0.994 to +0.119) in place of −0.410, and the proposed increase does not come back. The borders are not needed for that: the day in one piece gives 83 and 80.
 
 Giving each date equal weight yielded 1.592 vs 2.002 starts,
 **−0.410** against the proposed **+0.20**. The central 95% of

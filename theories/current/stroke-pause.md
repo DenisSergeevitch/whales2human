@@ -184,6 +184,8 @@ None of these was followed by a delayed stroke.
   This check uses later marks to define the span and serves only as a
   coverage sensitivity check.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) no control is left. All 247 lay in the silences between two conversations of `sw061b00`, so this check says nothing about coverage. The verdict stays inconclusive.
+
 ## Counts and exclusions
 
 Cue candidates (plan rule): 2,510 (2,353 non-wearer rows plus all 157

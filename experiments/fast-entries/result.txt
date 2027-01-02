@@ -1,0 +1,177 @@
+S01 360 role 3 S19A candidates (line, offset magnitude) [(356, 0.0)]
+S01 702 role 2 S19A candidates (line, offset magnitude) [(695, 0.0)]
+S01 2332 role 2 S19A candidates (line, offset magnitude) [(2298, 0.0)]
+S01 3813 role 2 S19A candidates (line, offset magnitude) [(3906, 0.0)]
+Raw S19A 3933 10i by tag (duplicate views possible) {'sw061b': 66, 'sw078a': 5, 'sw078b': 1, 'sw078c': 4, 'sw085a': 14, 'sw090a': 10, 'sw090b': 18, 'sw091a': 16, 'sw091b': 1, 'sw100a': 1, 'sw100b': 3, 'sw106a': 11, 'sw106b': 9, 'sw133b': 3, 'sw134a': 2}
+First clean 10i per piece (role) 26 {'2': 11, '1': 9, 'unresolved': 4, '5': 1, '3': 1}
+Independent clocks, transitions and pulse separation agree
+Roster 3041 pieces 186 clean calls 2527 10i 120 10i exclusions {'shared-clicks': 14, 'gaps': 16, 'repair': 2, 'wear': 7}
+10i breakdown (role 1, outside)
+all 81 pieces 26 {'entry': 9, 'continuation': 21, 'absent': 6, 'flagged': 2} {'absent': 5, 'entry': 13, 'continuation': 16, 'flagged': 8, 'old': 1}
+sw061b 57 pieces 14 {'entry': 5, 'continuation': 21, 'absent': 5, 'flagged': 2} {'absent': 1, 'entry': 10, 'continuation': 11, 'flagged': 2}
+sw078a 2 pieces 1 {'entry': 1} {'flagged': 1}
+sw085a 5 pieces 3 {} {'flagged': 2, 'continuation': 1, 'old': 1, 'absent': 1}
+sw090b 11 pieces 5 {} {'absent': 3, 'continuation': 3, 'entry': 2, 'flagged': 3}
+sw091b 0 pieces 0 {} {}
+sw097a 0 pieces 0 {} {}
+sw100b 2 pieces 1 {'absent': 1, 'entry': 1} {}
+sw103a 0 pieces 0 {} {}
+sw106a 2 pieces 1 {'entry': 2} {}
+sw114b 0 pieces 0 {} {}
+sw115b 0 pieces 0 {} {}
+sw119b 0 pieces 0 {} {}
+sw133a 0 pieces 0 {} {}
+sw134a 2 pieces 1 {} {'entry': 1, 'continuation': 1}
+10i 81 clicks min/median/max 10 18 29 median duration 1.026075 creak definition 81
+other 2446 clicks min/median/max 3 5.0 11 median duration 0.986275 creak definition 421
+S01 360 S19A 356 sw061b role 3 10i n 14 start/end 14444.393000 14444.850274 entry
+S01 702 S19A 695 sw061b role 2 10i n 11 start/end 15979.114400 15979.603208 entry
+S01 2332 S19A 2298 sw090b role 2 10i n 18 start/end 3309.489400 3310.751067 entry
+S01 3813 S19A 3906 sw134a role 2 10i n 22 start/end 46.604700 47.836644 entry
+All next starts with valid ordinary P: {'control': 1528, 'other': 334, 'entry': 22}
+entry {'wearer consistent': 9, 'separated': 2, 'mixed PA': 7, 'no anchor': 2, 'conflicting': 2} stable 2 overlap 6
+control {'no anchor': 460, 'mixed PA': 297, 'conflicting': 96, 'wearer consistent': 520, 'separated': 142, 'missing PA': 13} stable 123 overlap 681
+Entry tag A(role) P:form latest-other:form prior10i B PA/B medians ms status stable overlap
+sw061b 470(1) 464:1+1+3 469:4R2 1 - 3.1000 3.1083 - wearer consistent 0 0
+sw061b 695(2) 692:1+1+3 694:1+1+3 0 694 2.6083 2.6917 3.0583 separated 1 0
+sw061b 1044(2) 1043:1+1+3 - 0 - 1.9500 2.1000 - mixed PA 0 0
+sw061b 1056(2) 1055:10R - 0 - 2.7917 2.7083 - no anchor 0 0
+sw061b 1061(2) 1060:1+1+3 - 0 - 2.6167 2.7958 - mixed PA 0 0
+sw061b 1065(2) 1064:1+1+3 - 0 - 2.5083 7.7083 - mixed PA 0 0
+sw061b 1067(2) 1066:1+1+3 - 0 - 2.5250 2.5750 - no anchor 0 0
+sw061b 1210(5) 1209:5R1 - 0 - 2.9083 1.3542 - mixed PA 0 0
+sw061b 38(1) 34:1+1+3 37:4R2 0 - 3.0750 3.1250 - wearer consistent 0 0
+sw061b 52(2) 49:4R2 51:10i 1 51 3.1750 3.2833 3.1083 mixed PA 0 1
+sw061b 119(1) 116:8R 118:4R2 0 - 3.1375 3.1542 - wearer consistent 0 1
+sw061b 129(2) 126:4R2 128:1+1+3 0 128 3.1667 3.1875 3.1333 conflicting 0 1
+sw061b 324(1) 322:8D 323:8D 0 - 3.1250 3.1500 - wearer consistent 0 0
+sw061b 356(3) 353:1+1+3 355:1+1+3 0 354 2.6500 2.5167 3.1250 mixed PA 0 0
+sw061b 394(1) 387:6i 393:1+1+3 0 - 3.1042 3.0792 - wearer consistent 0 1
+sw078a 1337(1) 1336:9i - 0 - 3.2833 3.3292 - wearer consistent 0 0
+sw090b 2298(2) 2296:1+1+3 2297:1+1+3 0 2297 3.4583 3.4750 3.3583 conflicting 0 1
+sw090b 2547(2) 2546:8D - 0 - 2.8708 3.2167 - mixed PA 0 0
+sw100b 3018(1) 3016:1+1+3 3017:8R 0 - 3.2417 3.2333 - wearer consistent 0 0
+sw106a 3230(1) 3229:9i - 0 - 2.8417 2.8250 - wearer consistent 0 0
+sw106a 3235(1) 3233:9i 3234:5R1 0 - 2.8333 2.8375 - wearer consistent 0 0
+sw134a 3906(2) 3903:1+1+3 3905:1+1+3 0 3905 3.3280 3.3080 3.1760 separated 1 1
+10i/all next starts: intervening different role, none; same pair after 1+1+3 P
+all 13/1085 9/799 7/676 4/432
+outside four 9/1081 9/799 3/672 4/432
+sw061b 9/530 6/289 4/343 4/172
+sw078a 0/60 1/43 0/46 0/29
+sw085a 0/177 0/111 0/142 0/84
+sw090b 1/64 1/97 1/55 0/62
+sw091b 0/44 0/42 0/5 0/3
+sw097a 0/10 0/15 0/0 0/0
+sw100b 1/67 0/37 1/42 0/25
+sw103a 0/45 0/47 0/0 0/0
+sw106a 1/12 1/20 0/0 0/2
+sw114b 0/23 0/17 0/23 0/10
+sw115b 0/18 0/17 0/0 0/0
+sw119b 0/11 0/31 0/6 0/27
+sw133a 0/12 0/22 0/7 0/14
+sw134a 1/12 0/11 1/7 0/4
+Pressure (m, s, m/s); synthetic grouped dY reversal=0 acceleration=.2, dZ=0
+Outside E/C=13/997; all slopes checked by summed increments
+Lookup +0.0s: missing history E/C=0/1 E lines=- missing future among covered E/C=0/0
+ all: history E/C=13/996 unmatched E=8 unused C=991
+  unmatched 52 Y=0.058961 Z=0.100863 last filter: recent signed speed
+  unmatched 695 Y=0.143579 Z=0.018057 last filter: recent signed speed
+  unmatched 1056 Y=0.013931 Z=0.002402 last filter: no piece/role/P-form control
+  unmatched 1061 Y=0.007810 Z=0.006463 last filter: control already used
+  unmatched 1065 Y=0.015702 Z=0.001306 last filter: no piece/role/P-form control
+  unmatched 1067 Y=0.032256 Z=0.006069 last filter: no piece/role/P-form control
+  unmatched 1210 Y=0.081357 Z=0.014807 last filter: no piece/role/P-form control
+  unmatched 2547 Y=0.975240 Z=0.407117 last filter: no piece/role/P-form control
+ all: pairs=5 missing Y E/C=0/0 complete=5
+  G4 sw061b A=129/120 P=126/118 dt=22.211 depth_diff=-0.284 pre_diff=-0.0182 Y=0.020261/0.039896 dY=-0.019635 Z=0.128101/0.056710 dZ=0.071392
+  G4 sw061b A=356/344 P=353/341 dt=13.482 depth_diff=1.446 pre_diff=0.0256 Y=0.019932/0.001239 dY=0.018693 Z=0.034727/0.039907 dZ=-0.005180
+  G4 sw061b A=1044/1058 P=1043/1057 dt=-31.847 depth_diff=-6.307 pre_diff=-0.0181 Y=0.020272/0.001715 dY=0.018557 Z=0.008451/0.018522 dZ=-0.010070
+  G3 sw090b A=2298/2308 P=2296/2306 dt=-30.697 depth_diff=-0.461 pre_diff=-0.0182 Y=0.018119/0.068674 dY=-0.050555 Z=0.000314/0.011990 dZ=-0.011676
+  G2 sw134a A=3906/3896 P=3903/3895 dt=22.510 depth_diff=-1.093 pre_diff=-0.0320 Y=0.136126/0.035251 dY=0.100875 Z=0.068726/0.017703 dZ=0.051023
+  dY: G=3 positive=2 mean=0.018731 upper=3/8 group:mean/drop
+    G2:0.100875/-0.022341
+    G3:-0.050555/0.053373
+    G4:0.005872/0.025160
+    flips (- then +, last G varies fastest): -0.018731,-0.014816,-0.052434,-0.048519,0.048519,0.052434,0.014816,0.018731
+  dZ: G=3 positive=2 mean=0.019354 upper=2/8 group:mean/drop
+    G2:0.051023/0.003519
+    G3:-0.011676/0.034869
+    G4:0.018714/0.019674
+    flips (- then +, last G varies fastest): -0.019354,-0.006878,-0.027138,-0.014662,0.014662,0.027138,0.006878,0.019354
+ original 356 depth=5.095490 older/recent/future=0.112341/0.147068/0.127136 Y=0.019932 Z=0.034727
+ original 695 depth=168.221905 older/recent/future=-0.244802/-0.262859/-0.406439 Y=0.143579 Z=0.018057
+ original 2298 depth=1.196213 older/recent/future=0.008078/0.008392/-0.026511 Y=0.018119 Z=0.000314
+ original 3906 depth=1.103611 older/recent/future=-0.102393/-0.033667/-0.169793 Y=0.136126 Z=0.068726
+ excluding originals: history E/C=9/996 unmatched E=7 unused C=994
+  unmatched 52 Y=0.058961 Z=0.100863 last filter: recent signed speed
+  unmatched 1056 Y=0.013931 Z=0.002402 last filter: no piece/role/P-form control
+  unmatched 1061 Y=0.007810 Z=0.006463 last filter: control already used
+  unmatched 1065 Y=0.015702 Z=0.001306 last filter: no piece/role/P-form control
+  unmatched 1067 Y=0.032256 Z=0.006069 last filter: no piece/role/P-form control
+  unmatched 1210 Y=0.081357 Z=0.014807 last filter: no piece/role/P-form control
+  unmatched 2547 Y=0.975240 Z=0.407117 last filter: no piece/role/P-form control
+ excluding originals: pairs=2 missing Y E/C=0/0 complete=2
+  G4 sw061b A=129/120 P=126/118 dt=22.211 depth_diff=-0.284 pre_diff=-0.0182 Y=0.020261/0.039896 dY=-0.019635 Z=0.128101/0.056710 dZ=0.071392
+  G4 sw061b A=1044/1058 P=1043/1057 dt=-31.847 depth_diff=-6.307 pre_diff=-0.0181 Y=0.020272/0.001715 dY=0.018557 Z=0.008451/0.018522 dZ=-0.010070
+  dY: G=1 positive=0 mean=-0.000539 upper=2/2 group:mean/drop
+    G4:-0.000539/NA
+    flips (- then +, last G varies fastest): 0.000539,-0.000539
+  dZ: G=1 positive=1 mean=0.030661 upper=1/2 group:mean/drop
+    G4:0.030661/NA
+    flips (- then +, last G varies fastest): -0.030661,0.030661
+ both separated and unoverlapped: pairs=0 missing Y E/C=0/0 complete=0
+  dY: no usable groups
+  dZ: no usable groups
+Lookup -0.5s: missing history E/C=0/1 E lines=- missing future among covered E/C=0/0
+ all: history E/C=13/996 unmatched E=7 unused C=990
+  unmatched 695 Y=0.115782 Z=0.028953 last filter: recent signed speed
+  unmatched 1056 Y=0.003368 Z=0.010512 last filter: no piece/role/P-form control
+  unmatched 1061 Y=0.005052 Z=0.019281 last filter: control already used
+  unmatched 1065 Y=0.008563 Z=0.002141 last filter: no piece/role/P-form control
+  unmatched 1067 Y=0.030949 Z=0.001854 last filter: no piece/role/P-form control
+  unmatched 1210 Y=0.086164 Z=0.023432 last filter: no piece/role/P-form control
+  unmatched 2547 Y=1.096955 Z=0.268594 last filter: no piece/role/P-form control
+ all: pairs=6 missing Y E/C=0/0 complete=6
+  G4 sw061b A=52/47 P=49/44 dt=13.952 depth_diff=0.200 pre_diff=-0.1497 Y=0.060107/0.012104 dY=0.048004 Z=0.085552/0.206684 dZ=-0.121132
+  G4 sw061b A=129/120 P=126/118 dt=22.211 depth_diff=-0.339 pre_diff=-0.0172 Y=0.012327/0.003532 dY=0.008795 Z=0.127876/0.062945 dZ=0.064931
+  G4 sw061b A=356/344 P=353/341 dt=13.482 depth_diff=1.378 pre_diff=0.0148 Y=0.008587/0.016962 dY=-0.008376 Z=0.008360/0.076742 dZ=-0.068382
+  G4 sw061b A=1044/1058 P=1043/1057 dt=-31.847 depth_diff=-6.274 pre_diff=-0.0091 Y=0.004623/0.005440 dY=-0.000817 Z=0.024534/0.002847 dZ=0.021686
+  G3 sw090b A=2298/2308 P=2296/2306 dt=-30.697 depth_diff=-0.476 pre_diff=-0.0218 Y=0.011156/0.048982 dY=-0.037826 Z=0.002716/0.021662 dZ=-0.018946
+  G2 sw134a A=3906/3896 P=3903/3895 dt=22.510 depth_diff=-1.125 pre_diff=-0.0429 Y=0.130577/0.048034 dY=0.082542 Z=0.064316/0.034478 dZ=0.029837
+  dY: G=3 positive=2 mean=0.018873 upper=3/8 group:mean/drop
+    G2:0.082542/-0.012962
+    G3:-0.037826/0.047222
+    G4:0.011902/0.022358
+    flips (- then +, last G varies fastest): -0.018873,-0.010938,-0.044090,-0.036156,0.036156,0.044090,0.010938,0.018873
+  dZ: G=3 positive=1 mean=-0.004944 upper=5/8 group:mean/drop
+    G2:0.029837/-0.022335
+    G3:-0.018946/0.002057
+    G4:-0.025724/0.005446
+    flips (- then +, last G varies fastest): 0.004944,-0.012205,-0.007686,-0.024836,0.024836,0.007686,0.012205,-0.004944
+Lookup +0.5s: missing history E/C=0/1 E lines=- missing future among covered E/C=0/0
+ all: history E/C=13/996 unmatched E=8 unused C=991
+  unmatched 52 Y=0.063442 Z=0.120484 last filter: recent signed speed
+  unmatched 695 Y=0.140362 Z=0.047759 last filter: recent signed speed
+  unmatched 1056 Y=0.005826 Z=0.005612 last filter: no piece/role/P-form control
+  unmatched 1061 Y=0.001920 Z=0.013174 last filter: control already used
+  unmatched 1065 Y=0.017675 Z=0.002452 last filter: no piece/role/P-form control
+  unmatched 1067 Y=0.021241 Z=0.015735 last filter: no piece/role/P-form control
+  unmatched 1210 Y=0.055259 Z=0.003723 last filter: no piece/role/P-form control
+  unmatched 2547 Y=0.790967 Z=0.592779 last filter: no piece/role/P-form control
+ all: pairs=5 missing Y E/C=0/0 complete=5
+  G4 sw061b A=129/120 P=126/118 dt=22.211 depth_diff=-0.308 pre_diff=-0.0105 Y=0.042115/0.060691 dY=-0.018576 Z=0.136697/0.072168 dZ=0.064528
+  G4 sw061b A=356/344 P=353/341 dt=13.482 depth_diff=1.446 pre_diff=0.0135 Y=0.018858/0.026562 dY=-0.007704 Z=0.039283/0.011744 dZ=0.027538
+  G4 sw061b A=1044/1058 P=1043/1057 dt=-31.847 depth_diff=-6.315 pre_diff=-0.0185 Y=0.012002/0.011824 dY=0.000178 Z=0.014951/0.002697 dZ=0.012254
+  G3 sw090b A=2298/2308 P=2296/2306 dt=-30.697 depth_diff=-0.310 pre_diff=0.0119 Y=0.004551/0.083353 dY=-0.078802 Z=0.016065/0.025811 dZ=-0.009746
+  G2 sw134a A=3906/3896 P=3903/3895 dt=22.510 depth_diff=-1.110 pre_diff=-0.0427 Y=0.119010/0.030401 dY=0.088609 Z=0.081527/0.001264 dZ=0.080263
+  dY: G=3 positive=1 mean=0.000369 upper=4/8 group:mean/drop
+    G2:0.088609/-0.043751
+    G3:-0.078802/0.039954
+    G4:-0.008701/0.004904
+    flips (- then +, last G varies fastest): -0.000369,-0.006169,-0.052903,-0.058704,0.058704,0.052903,0.006169,0.000369
+  dZ: G=3 positive=2 mean=0.035097 upper=2/8 group:mean/drop
+    G2:0.080263/0.012514
+    G3:-0.009746/0.057518
+    G4:0.034774/0.035258
+    flips (- then +, last G varies fastest): -0.035097,-0.011914,-0.041594,-0.018412,0.018412,0.041594,0.011914,0.035097

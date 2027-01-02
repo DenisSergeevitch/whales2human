@@ -1,0 +1,93 @@
+rows, typed, not directly linked, no Bout: 3840 2790 106 12
+adjacent, primary, either-secondary excluded, screened: 1224 1095 1093 463
+
+primary: 1095 pairs, 757 B also A, 955 matches, 0.15355482 nats
+variable B, also A, also H, either: 61 39 39 42
+lock  variable  tables  upper/assignments  tail  all-assignments  matches[min mean max]
+free  61  140 4405440/89413632 0.04927034 8812607569920 [936 949.41234 961]
+A     12   18 7/72 0.09722222 576 [947 951.66667 957]
+H     10   10 2/30 0.06666667 600 [949 951.86667 955]
+  post-score: distinct information values, mass at maximum, observed maximal: 10 1 True
+both   8   10 1/18 0.05555556 144 [949 951.66667 955]
+Swap B lines 1295 and 1300: 1295 changes from 5R2 to 1+1+3 but is fixed as H for 1298.
+Swap B lines 1778 and 1785: 1778 changes from 5R2 to 1+1+3 but is fixed as A for 1779.
+day, pairs, variable before/after: 061 356 0 0
+day, pairs, variable before/after: 078 82 5 0
+day, pairs, variable before/after: 085 209 17 6
+day, pairs, variable before/after: 090 142 4 0
+day, pairs, variable before/after: 091 64 2 0
+day, pairs, variable before/after: 097 18 0 0
+day, pairs, variable before/after: 100 98 19 0
+day, pairs, variable before/after: 114 26 0 0
+day, pairs, variable before/after: 115 6 0 0
+day, pairs, variable before/after: 119 14 0 0
+day, pairs, variable before/after: 133 71 14 2
+day, pairs, variable before/after: 134 9 0 0
+independent recount agrees for all four locks
+
+either secondary excluded: 1093 pairs, 756 B also A, 953 matches, 0.15364295 nats
+variable B, also A, also H, either: 61 39 39 42
+lock  variable  tables  upper/assignments  tail  all-assignments  matches[min mean max]
+free  61  140 4405440/89413632 0.04927034 8812607569920 [934 947.41234 959]
+A     12   18 7/72 0.09722222 576 [945 949.66667 955]
+H     10   10 2/30 0.06666667 600 [947 949.86667 953]
+both   8   10 1/18 0.05555556 144 [947 949.66667 953]
+independent recount agrees for all four locks
+
+screened: 463 pairs, 146 B also A, 397 matches, 0.21263514 nats
+variable B, also A, also H, either: 12 2 6 7
+lock  variable  tables  upper/assignments  tail  all-assignments  matches[min mean max]
+free  12    6 16/54 0.29629630 54 [391 395.00000 397]
+A      8    4 4/12 0.33333333 12 [393 395.33333 397]
+H      5    3 2/6 0.33333333 6 [393 395.33333 397]
+both   2    2 1/2 0.50000000 2 [395 396.00000 397]
+independent recount agrees for all four locks
+
+Omit block, remaining pairs, free and both tails (tables)
+061 739 0.03831255 (140 tables) 0.05555556 (10 tables)
+078 1013 0.01594388 (98 tables) 0.05555556 (10 tables)
+085 886 0.29148911 (35 tables) 0.50000000 (2 tables)
+090+091 889 0.23021886 (84 tables) 0.05555556 (10 tables)
+097+100 979 0.08508125 (100 tables) 0.05555556 (10 tables)
+106 1095 0.04927034 (140 tables) 0.05555556 (10 tables)
+114 1069 0.04927034 (140 tables) 0.05555556 (10 tables)
+115 1089 0.04992957 (140 tables) 0.05555556 (10 tables)
+119 1081 0.03613838 (140 tables) 0.05555556 (10 tables)
+133+134 1015 0.00622294 (80 tables) 0.11111111 (5 tables)
+Whole strings: 568 known-Bout strings, 2786 of 2790 typed rows; 9999 draws per model, seed 5603
+First type + transitions: 24190451712 distinct orderings; possible variation in 13 strings, 125 rows, 107/1095 A-B pairs
+  MI (nats): observed=0.1535548166 MC mean=0.1524697491 upper=4449/10000 (0.4449) MC constant=False
+  Matches: observed=955 MC mean=953.4650465 upper=4199/10000 (0.4199) MC constant=False
+Within-string shuffle: 29951481797306278655525244618502393954094284800000000000 distinct orderings; possible variation in 34 strings, 347 rows, 249/1095 A-B pairs
+  MI (nats): observed=0.1535548166 MC mean=0.1292478794 upper=3/10000 (0.0003) MC constant=False
+  Matches: observed=955 MC mean=935.2685269 upper=3/10000 (0.0003) MC constant=False
+
+Post-score exact whole-string check
+primary: n=1095 tables=16464 ways=24190451712 MI upper=10716388416 (0.443001) matches=955 vs 953.455496 upper=10103582336 (0.417668)
+  MI min/mean/max: 0.12866230 0.15247474 0.17751316
+  matches min/max: 936 969
+  block 061: 344 vs 343.61290; difference=+0.38710
+  block 078: 70 vs 70.00000; difference=+0.00000
+  block 085: 188 vs 185.05556; difference=+2.94444
+  block 090+091: 189 vs 188.75000; difference=+0.25000
+  block 097+100: 88 vs 86.50000; difference=+1.50000
+  block 106: 0 vs 0.00000; difference=+0.00000
+  block 114: 26 vs 26.00000; difference=+0.00000
+  block 115: 6 vs 6.00000; difference=+0.00000
+  block 119: 6 vs 6.00000; difference=+0.00000
+  block 133+134: 38 vs 41.53704; difference=-3.53704
+omit 061: n=739 tables=9408 ways=780337152 MI upper=325675648 (0.417352) matches=611 vs 609.842593 upper=350180352 (0.448755)
+omit 078: n=1013 tables=16464 ways=6047612928 MI upper=2513116176 (0.415555) matches=885 vs 883.455496 upper=2525895584 (0.417668)
+omit 085: n=886 tables=686 ways=95993856 MI upper=66257792 (0.690230) matches=767 vs 768.399940 upper=64761856 (0.674646)
+omit 090+091: n=889 tables=12152 ways=755951616 MI upper=343605872 (0.454534) matches=766 vs 764.705496 upper=330438464 (0.437116)
+omit 097+100: n=979 tables=6216 ways=431972352 MI upper=255524480 (0.591530) matches=867 vs 866.955496 upper=233997120 (0.541695)
+omit 106: n=1095 tables=16464 ways=24190451712 MI upper=10716388416 (0.443001) matches=955 vs 953.455496 upper=10103582336 (0.417668)
+omit 114: n=1069 tables=16464 ways=24190451712 MI upper=10706813312 (0.442605) matches=929 vs 927.455496 upper=10103582336 (0.417668)
+omit 115: n=1089 tables=16464 ways=24190451712 MI upper=10565795968 (0.436775) matches=949 vs 947.455496 upper=10103582336 (0.417668)
+omit 119: n=1081 tables=16464 ways=6047612928 MI upper=2500227488 (0.413424) matches=949 vs 947.455496 upper=2525895584 (0.417668)
+omit 133+134: n=1015 tables=1176 ways=223985664 MI upper=16730048 (0.074692) matches=917 vs 911.918459 upper=15000960 (0.066973)
+Same strings and endpoints, variable pairs: 108
+  MI (nats): observed=0.1535548166 MC mean=0.1473387808 upper=1306/10000 (0.1306) MC constant=False
+  Matches: observed=955 MC mean=951.209721 upper=1560/10000 (0.1560) MC constant=False
+either secondary excluded: n=1093 tables=12152 ways=24190451712 MI upper=10887316480 (0.450067) matches=953 vs 951.705496 upper=10574030848 (0.437116)
+screened: n=463 tables=196 ways=10800 MI upper=8345 (0.772685) matches=397 vs 398.675926 upper=8569 (0.793426)

@@ -10,6 +10,7 @@
 | Does one whale start within a second because it heard the other begin? | S19A and S04 | [#1408 · Joining](joining-summary.md#next-test) | Synchronized tags, or tags and a hydrophone array in the same new encounter, to tell whether the sound reached each whale before it started. |
 | Does a new arrival change an ongoing coda? | S19A and S04 | [A click still pending](coda-in-progress.md) · [The one stop also occurred in its matched control](coda-in-progress.md#did-the-only-apparent-stop-differ-from-an-ordinary-ending) | New synchronized encounters with direct arrival times and one- and two-click attempts retained. Check whether new timing helps beyond the earlier rhythms. |
 | Does an outsider interrupt more often than a usual partner? | Seven S19A development dates | [Next click after entry](third-stop.md) | Count disagreements after the shortest listed length. All three repeat matches were at two clicks, where this export already implies continuation. |
+| Does a label repeat its previous interval exactly? | The 17 completed sequences in S19A and their S01 counterparts | [Timing precision](reply-clocks.md#how-close-was-the-nearest-period-repeat) | Independent onset marks on a documented clock. The two exports agree on linked start times after a known offset. |
 
 Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [#1402](pause-summary.md#where-we-stop). A suspected timestamp error still merits an audit. A [ten-second count](ten-second-total.md) asked a different question on familiar recordings. Did a whale add a call or move one forward? That test was inconclusive. Check any new pair with the [data audit](../../.agents/skills/whale-data-audit/SKILL.md) before treating it as independent.
 
@@ -17,6 +18,9 @@ Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [
 shared change produces the same starts as following, even with both
 earlier rhythms measured. A new test also needs an independent check
 of such changes and how often that check misses one.
+[Misses clustered in one period](reply-clocks.md#what-if-a-marker-fails-for-a-whole-period)
+can defeat the pooled test. Measure the duration of outages as well as
+their rate and retain tied deviations when checking sensitivity.
 
 [A late return during an overlap](../failed/late-flanks.md) raised error on the next complete gap by 1.184 ms. The same update hurt more on the earlier gap. Test matched on-time and late returns with both voices localized and the earlier gap already measured.
 
@@ -213,6 +217,8 @@ The [projected collision test](projected-clash.md) could not reliably beat a con
 
 For the [nominated role timing audit](partner-onset-reflection.md), 10 paired anchors on two dates survived the date minimum. The direct conditional gain cannot resolve reflected order.
 
+A [two-return test](../../experiments/return-pace-two-horizons/README.md) compared a temporary advance with a persistent shift or a changing rate. Only one date had five paired returns, and just one of 14 pairs had no marked intervening role. Count usable windows on localized recordings before comparing persistence.
+
 ## When both voices return
 
 If B starts one second after A and both repeat at equal periods, B should still lag by one second. A model favoring nearly simultaneous returns predicts a smaller gap. In [the paired-return test](../../experiments/duet/README.md) (@ERuban, [#1604](https://github.com/DenisSergeevitch/whales2human/pull/1604)), we changed how the two predicted times fit together without changing either voice's individual timing distribution.
@@ -258,6 +264,8 @@ In [#2108](https://github.com/DenisSergeevitch/whales2human/pull/2108), @ERuban 
 An arriving click that was late by its own clock barely helped predict the other role’s next mark. The [timing update](../../experiments/click-bend/README.md#what-failed-before-that-observation) missed its target and hurt on both May dates. But the marks themselves raise a question. When two click times nearly coincide, are we measuring one peak twice?
 
 In a [selected comparison](../../experiments/click-bend/README.md#a-checkable-counterexample) by @ERuban ([#1766](https://github.com/DenisSergeevitch/whales2human/pull/1766)), both rows give 1.067 ms on one tag and 3.467 ms on the other. The eight other corresponding positions differ by at most 0.075 ms. The calls appear to match even when those two positions are hidden. This does not tell us which animal produced which peak. Before using agreement as evidence of identity, test whether blinded analysts can separate known mixtures from isolated clicks and then resolve the actual pair on synchronized recordings.
+
+A [stereo contact audit](../../experiments/shared-contact-paths/README.md) ([#2514](https://github.com/DenisSergeevitch/whales2human/pull/2514)) found four close contacts on one reused tag. All failed anchor eligibility before mixture calibration. The source assignments at these contacts remain open.
 
 [Gap order](../failed/phase-echo.md) did not beat the later voice alone (@ERuban · [#2204](https://github.com/DenisSergeevitch/whales2human/pull/2204)). Moving one of two marks 35 µs apart across the other changed which comparisons preserved the order, not the forecast. The [same printed starts](../../experiments/phase-echo/README.md#what-if-only-the-displayed-starts-are-rounded) also allow either order under a rounding model. Can synchronized receivers distinguish two direct arrivals from a single peak marked twice at those positions?
 
@@ -480,6 +488,8 @@ On the public S01 table ([#1258](https://github.com/DenisSergeevitch/whales2huma
 
 [T02 · Cross-call pace change](../failed/third-pull.md) lost to shifted cues without the busiest date.
 The regular-opening control in [#1322](https://github.com/DenisSergeevitch/whales2human/pull/1322) is **inconclusive after correction**, not evidence that the association is split-five-specific. None of its 867 deduplicated F2 pairs is a genuine joint transition into regular-opening: ten static pairs are persistent and four have only one changing voice. Its static close count is compatible with the within-REC null (2 versus 4.164 expected; lower tail .089). A discriminating test still needs several independently localized encounters in which both voices actually change into the control rhythm. [Correction and replay](../../experiments/w03-regular-transition-plan.md).
+
+[T-3928 paired role history](paired-role-history.md) found identical issued counts on 20 shared prefixes and double abstention on 16. Only one prefix offered different candidate counts and lacked an eligible target. Both views and recency made 0/14 errors in one spent group. [Analysis](../../experiments/recheck-paired-role-history-next-mark-count/README.md) · [#3928](https://github.com/DenisSergeevitch/whales2human/pull/3928).
 
 ## Which lag contrasts survive a change of callers?
 
