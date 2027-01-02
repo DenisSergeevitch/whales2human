@@ -245,7 +245,8 @@ def loadmat(file, *args, repair=None, blame=None, variable_names=None, **options
         print(f"s06.py: {tag}: {'; '.join(notes(m)) or 'nothing to repair'}", file=sys.stderr)
     if options.get("squeeze_me"):
         import numpy as np
-        m = {k: np.squeeze(v)[()] if hasattr(v, "shape") else v for k, v in m.items()}
+        m = {k: np.squeeze(v) if hasattr(v, "shape") else v for k, v in m.items()}
+        m = {k: v.item() if isinstance(v, np.ndarray) and not v.shape and not v.dtype.names else v for k, v in m.items()}      # as SciPy does: 30 * fs of an 8-bit 10 would be 44
     return m if asked is None else {k: v for k, v in m.items() if k in asked or k[:2] == "__"}
 
 

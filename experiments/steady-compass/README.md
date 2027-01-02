@@ -54,6 +54,21 @@ The measure and weights are T-2421's, unchanged. News is what a whale's own past
 - **The course:** its changes do agree at the same moment, +.30, and none of 230 shifts does as well. This was one of some 130 versions it tried. With two of its measures over nine lengths of time, 20 of 200 pairs from different dates look as good somewhere.
 - **The dives:** the whales were 501 m apart in depth in the middle, and both were coming up around the turn that they share.
 
+## Did earlier results lean on the broken compass?
+
+**No main verdict changes.** 49 programs on 22 pages were handed this compass, and one more reads a table made from it. We ran them as published, with the four older repairs of [s06.py](../../tools/s06.md), and with this one added ([every run](reruns.csv)). 24 of the 49 print the same with it as without.
+
+| | Published | Older repairs | And this one |
+| --- | ---: | ---: | ---: |
+| [Companions share a course](../../theories/current/course-minutes.md), eight pairs | +.093, p .0049 | +.186, p .0001 | **+.215, p .0001** |
+| [A rare coda, then a turn](../../theories/failed/rare-turn.md), gain | -.0082 | -.0182 | -.0188 |
+| [Alike moves after alike codas](../../theories/failed/same-call.md), p | .293 | .147 | .160 |
+| [Own start](../../theories/failed/own-start.md), false alarms on this tag | 264 | 227 | **55** |
+
+One side row of the rare-coda page, the 15 original files, beats 69.5% of its placebos as published, 96.5% with the older repairs and 92.5% with this one. It asks for 95%, so it fails again, as published.
+
+Programs that reach the compass only through an import were read, not run. Studies that had left this tag out for its compass could now take it back. We did not do that.
+
 ## What it does not show
 
 - That one whale follows the other. Shared prey or one current would do the same.

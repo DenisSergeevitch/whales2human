@@ -177,6 +177,14 @@ class Repairs(unittest.TestCase):
         self.assertEqual({k for k in s06.loadmat(f, variable_names=["head", "fs"]) if k[:2] != "__"}, {"head", "fs"})
         self.assertEqual(s06.loadmat(f, variable_names="p", squeeze_me=True)["p"].shape, (12000,))
 
+    def test_single_numbers_come_back_as_from_scipy(self):
+        m = record(1200) | {"fs": np.array([[10]], np.uint8), "TAG": np.array(["sw14_106b"])}
+        f = self.save(m, "sw14_106b")
+        new, old = s06.loadmat(f, squeeze_me=True), plain(f, squeeze_me=True)
+        self.assertEqual(30 * new["fs"], 300)
+        for k in ("fs", "TAG"):
+            self.assertEqual((type(new[k]), new[k]), (type(old[k]), old[k]))
+
     def test_other_files_and_none_stay_as_they_are(self):
         m = record(1200)
         for name, choice in (("sw17_001a", None), ("sw14_106b", ())):
