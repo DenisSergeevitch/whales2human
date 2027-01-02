@@ -12,13 +12,14 @@ from front import REPO
 LEAST, K = 7., 12.                                               # score of a ridge; four ridges a minute, so 12 is the 3 of T-4386
 FROM, TO = 360., 1080.
 PAST = 2190.
-NEIGHBOURS, FEWEST, HOURS, DAYS = 8, 5, 3., 45.
+NEIGHBOURS, FEWEST, HOURS, DAYS = 8, 5, 4., 60.
 GAP = (-2400., 1200.)                                            # no mark of a coda so long before and after a moment of the pool
 ASCENT = 4                                                       # rising ridges in the last 15 minutes: a whale was heard coming up
 PLACE = {"dep03_s1": "S1m", "dep03_s3": "S3m", "dep04_s3": "S3m", "dep03_s9": "S9m", "dep04_s9": "S9m"}
 NULL = np.array([-48, -45, -42, -39, -36, 42, 45, 48, 51, 54]) * 60.
 THEIRS = np.r_[np.arange(-48, -14, 3), np.arange(15, 55, 3)] * 60.
 DRAWS = 10000
+OFF = .029                                                       # blind gate 4, after a heard ascent
 NAMES = ("way before, 15 min", "way before, 15 to 36 min", "lines, last 6 min", "lines, 6 to 12 min before", "low rising lines, 15 min", "loud clicks, last 3 min", "clicks, 3 to 15 min before", "noise, last 3 min")
 
 
@@ -54,7 +55,7 @@ def pool(data):
 
 def match(q, P, ok, S):
     """The nearest moments of other dates, one of a block: same place, hour and season."""
-    d, h = dayhour(q["clock"]); D, H = dayhour(P["clock"]); k = np.flatnonzero(ok & (P["place"] == q["place"]) & (near(H, h, 24) <= HOURS) & (near(D, d, 365.25) <= DAYS) & (P["date"] != q["date"]))
+    d, h = dayhour(q["clock"]); D, H = dayhour(P["clock"]); k = np.flatnonzero(ok & (P["up"] == q["up"]) & (P["place"] == q["place"]) & (near(H, h, 24) <= HOURS) & (near(D, d, 365.25) <= DAYS) & (P["date"] != q["date"]))
     if not len(k): return k
     v = (P["x"][k] - q["x"]) ; g = np.einsum("ij,jk,ik->i", v, S, v); o = []; seen = set()
     for i in np.argsort(g, kind="stable"):
@@ -129,7 +130,7 @@ def verdict(d, lo, hi, reproduced, carried):
     return "undecided"
 
 
-TARGET = .12
+TARGET = .094                                                    # .12 in the units of T-4386, by the blind gate 3
 
 
 def blind(data):
@@ -162,7 +163,7 @@ def trial(data, draws=300):
         for i in g.permutation(k):
             if len(Q) == n: break
             if P["block"][i] in {q["block"] for q in Q}: continue
-            if i not in M: q = dict(clock=P["clock"][i], date=P["date"][i], place=P["place"][i], x=P["x"][i], y=P["y"][i], block=P["block"][i]); M[i] = q | {"with": match(q, P, ok & (P["block"] != q["block"]), S)}
+            if i not in M: q = dict(clock=P["clock"][i], date=P["date"][i], place=P["place"][i], up=P["up"][i], x=P["x"][i], y=P["y"][i], block=P["block"][i]); M[i] = q | {"with": match(q, P, ok & (P["block"] != q["block"]), S)}
             if len(M[i]["with"]) >= FEWEST: Q.append(M[i])
         r = compare("", Q, P, F, show=False); se.append((r["d"], r["se"]))
         for t in o: v = verdict(r["d"] + t * unit, r["lo"] + t * unit, r["hi"] + t * unit, True, True); o[t][v] = o[t].get(v, 0) + 1
@@ -176,17 +177,17 @@ def opened(data):
         for q in cases(data, m, False): O.setdefault(q["i"], []).append(q["y"])
     E = [q for q in Q if len(O.get(q["i"], [])) >= 5]; g = np.random.default_rng(3); print("1. THE FINDING FROM OUR OWN SOUND: the call less the other moments of its encounter")
     def inside(name, E):
-        d = np.array([q["y"] - np.mean(O[q["i"]]) for q in E]); D = (weigh(g, [q["date"] for q in E]) * d).sum(1) / np.maximum(weigh(g, [q["date"] for q in E]).sum(1), 1); w = weigh(g, [q["date"] for q in E]); D = (w * d).sum(1) / w.sum(1); lo, hi = np.percentile(D, [2.5, 97.5]); print(f"   {name}: {len(E)} encounters, {np.mean([q['y'] for q in E]):+.3f} and {np.mean([np.mean(O[q['i']]) for q in E]):+.3f}, difference {d.mean():+.3f} ({lo:+.3f} to {hi:+.3f})"); return lo
+        d = np.array([q["y"] - np.mean(O[q["i"]]) for q in E]); w = weigh(g, [q["date"] for q in E]); D = (w * d).sum(1) / w.sum(1); lo, hi = np.percentile(D, [2.5, 97.5]); print(f"   {name}: {len(E)} encounters, {np.mean([q['y'] for q in E]):+.3f} and {np.mean([np.mean(O[q['i']]) for q in E]):+.3f}, difference {d.mean():+.3f} ({lo:+.3f} to {hi:+.3f})"); return lo
     lo = inside("all", E); inside("known", [q for q in E if q["set"] == "known"]); inside("new", [q for q in E if q["set"] == "new"]); inside("after an ascent", [q for q in E if q["up"]])
     print("2. AGAINST LIKE MOMENTS OF OTHER HOURS"); up = [q for q in Q if q["up"]]; r = compare("PRIMARY, after a heard ascent", up, P, F)
     import io, contextlib
     b = io.StringIO()
     with contextlib.redirect_stdout(b): blind(data)
     carried = "came up and now quiet" in b.getvalue() and float(b.getvalue().split("nothing came up")[1].split("difference")[1].split("(")[1].split(" to")[0]) > 0
-    print("   VERDICT:", verdict(r["d"], r["lo"], r["hi"], lo > 0, carried)); compare("all calls", Q, P, F); compare("calls without a heard ascent", [q for q in Q if not q["up"]], P, F)
+    v = verdict(r["d"], r["lo"], r["hi"], lo > 0, carried), verdict(r["d"] - OFF, r["lo"] - OFF, r["hi"] - OFF, lo > 0, carried); print(f"   VERDICT: {v[0]}; with the null of {OFF:+.3f} taken off: {v[1]}; so {v[0] if v[0] == v[1] else 'undecided'}"); compare("all calls", Q, P, F); compare("calls without a heard ascent", [q for q in Q if not q["up"]], P, F)
     for name, f in (("known", lambda q: q["set"] == "known"), ("new", lambda q: q["set"] == "new"), ("fast", lambda q: q["kind"] == "fast"), ("slower", lambda q: q["kind"] != "fast")): compare("  ascent, " + name, [q for q in up if f(q)], P, F); compare("  all, " + name, [q for q in Q if f(q)], P, F)
     print("3. WITHOUT A VOTE"); everyone = ok.copy(); g = np.random.default_rng(4)
-    for what in ("steep", "back"): compare("ascent, " + what, up, P, F if what == "steep" else (lambda x, p: np.zeros(len(np.atleast_2d(x)))), what); compare("all, " + what, Q, P, F if what == "steep" else (lambda x, p: np.zeros(len(np.atleast_2d(x)))), what)
+    for what in ("steep", "back"): compare("ascent, " + what, up, P, lambda x, p: np.zeros(len(np.atleast_2d(x))), what); compare("all, " + what, Q, P, lambda x, p: np.zeros(len(np.atleast_2d(x))), what)
     for p in sorted(set(P["place"])): compare(f"  ascent, without {p}", [q for q in up if q["place"] != p], P, F); 
     d = np.array([(q["y"] - P["y"][q["with"]].mean()) if len(q["with"]) >= FEWEST else 0 for q in up]); k = np.argsort(-np.abs(d)); compare("ascent, without the ten that weigh most", [q for j, q in enumerate(up) if j not in k[:10]], P, F)
     with open(data / "scores.csv", "w", newline="") as f: W = csv.writer(f, lineterminator="\n"); W.writerow("case set kind clock place ascent after like like_moments others".split()); W.writerows([q["i"], q["set"], q["kind"], round(q["clock"], 1), q["place"], int(q["up"]), round(q["y"], 4), round(float(P["y"][q["with"]].mean()), 4) if len(q["with"]) else "", len(q["with"]), round(float(np.mean(O[q["i"]])), 4) if q["i"] in O else ""] for q in Q)

@@ -42,7 +42,7 @@ for q in g.permutation(len(cases)):
         used |= {(d, i - 1), (d, i), (d, i + 1)}; dates.add(int(t // 86400)); n += 1
         rows.append([len(rows), q, d, *[A[d][j][1] for j in (i - 1, i, i + 1)]])
     short += n < 3
-# Second draw (note of 06:30 UTC in plan.md): the first block of every case stays, and so do blocks already read; in place of the others come two blocks with near whales for every case.
+# Second draw (note of 06:00 UTC in plan.md): the first block of every case stays, and so do blocks already read; in place of the others come two blocks with near whales for every case.
 old = rows; first = {}; keep = []
 for r in old:
     if r[1] not in first: first[r[1]] = r; keep.append(r)

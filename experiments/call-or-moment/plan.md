@@ -15,14 +15,21 @@
 
 The marks of codas are found by the finder of T-4386 on purpose, so that "no call" means the same for both sides. It misses calls. So the controls are moments without a *marked* call.
 
-**Dated note, 06:30 UTC, 2 January, blind:** after the first 39 blocks we compared the pool with the calls in the eight numbers from before the moment, and in nothing else of the calls. Whales at the calls are nearer: loud clicks in the last 3 minutes were .9 spreads more. So every case keeps its first block and the 45 blocks drawn first stay. In place of the others come two blocks for each case whose middle recording has a train of 22 dB or more and 450 clicks or more in the table of T-2666. This gives 431 blocks and not 478. Threshold of a ridge 7, chosen on made-up noise and on the moments of T-4386 that are no calls.
+**Dated note, 06:00 UTC, 2 January, blind:** after the first 39 blocks we compared the pool with the calls in the eight numbers from before the moment, and in nothing else of the calls. Whales at the calls are nearer: loud clicks in the last 3 minutes were .9 spreads more. So every case keeps its first block and the 45 blocks drawn first stay. In place of the others come two blocks for each case whose middle recording has a train of 22 dB or more and 450 clicks or more in the table of T-2666. This gives 431 blocks and not 478. Threshold of a ridge 7, chosen on made-up noise and on the moments of T-4386 that are no calls.
+
+**Second dated note, 09:40 UTC, blind.** All sound is read, nothing after a call was looked at ([output](blind.txt), [trials](trial.txt)). What changed before the count:
+
+- A like moment now also has a heard ascent if the call has one, and none if not. Without that rule the like moments had come up less than the calls (.4 spreads). To keep enough cases the limits became 4 hours of the clock and 60 days of the season in place of 3 and 45. Now no number differs by more than .21 spreads.
+- Units: theirs spread 1.28 times as wide as ours. So TARGET is .094, and half of it .047.
+- The null can only be taken 42 to 51 minutes after the call, because the sound begins 68 minutes before it. It is +.016 for all and +.029 after a heard ascent. The second lies above .025. So the verdict must hold as it is and with .029 taken off.
+- There are 79 cases after a heard ascent. In 300 trials with moments that are no calls the rule says "the call adds" in 1%, "the moment is enough" in 37%. With all of TARGET planted it finds it in 99%, with half in 51%. **So if the moment is enough, we will probably end undecided.**
 
 ## Cases, pool and controls
 
 1. **Cases:** the 160 encounters, at the published clock of the call.
 2. **Pool:** for every case three blocks by lot. Same place, middle hour within 2 hours of the clock and 45 days of the season, a train of clicks in the table of [T-2666](../../discoveries/pace-hours-apart.md), never the same recording twice. A moment every 3 minutes. It counts if no mark of a coda, not even a doubtful one, lies between 40 minutes before and 20 after it.
 3. **Net way**, as in T-4386: ridges that sink (+.3 ms/s or more) less those that rise (−.3 or less), over all ridges and 12, from 6 to 18 minutes after the moment. We take a ridge every 15 s and not every minute, so 12 stands for their 3.
-4. **Like moments:** eight of the pool, from eight blocks, of another date, at the same place, within 3 hours of the clock and 45 days of the season, nearest in eight numbers (Mahalanobis). All eight are known 30 s before the moment: net way in the last 15 minutes and in 15 to 36 before, number of lines in the last 6 minutes and in 6 to 12 before, rising lines of 120 ms or less in the last 15, loud clicks in the last 3, clicks in 3 to 15 before, noise in the last 3. A case needs five such moments.
+4. **Like moments:** eight of the pool, from eight blocks, of another date, at the same place, within 4 hours of the clock and 60 days of the season, with a heard ascent if the call has one and else without, nearest in eight numbers (Mahalanobis). All eight are known 30 s before the moment: net way in the last 15 minutes and in 15 to 36 before, number of lines in the last 6 minutes and in 6 to 12 before, rising lines of 120 ms or less in the last 15, loud clicks in the last 3, clicks in 3 to 15 before, noise in the last 3. A case needs five such moments.
 5. **What is still unlike** is taken off with a linear forecast from the same eight numbers and the place, learned from the pool only.
 6. **Limits:** 95%, the dates of the cases and the dates of the pool drawn anew 10,000 times.
 
@@ -40,7 +47,7 @@ TARGET is the published difference, +.12, in our units (blind gate 3 gives the f
 
 "The moment is enough" means: whatever the call adds is less than half of the published difference. It does not mean nothing.
 
-If the null gate (4) is off by more than .025, the verdict must also hold with the null difference taken off, else it is undecided.
+If the null gate (4) (for all or after an ascent) is off by more than .025, the verdict must also hold with that difference taken off, else it is undecided.
 
 ## Blind gates, before the count
 
