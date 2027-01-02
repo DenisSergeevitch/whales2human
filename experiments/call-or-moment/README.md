@@ -1,6 +1,8 @@
 # Replay: does the call tell more than the moment?
 
-[Page](../../discoveries/call-or-moment.md) · [Plan](plan.md) · Output: [blind gates](blind.txt), [trials](trial.txt), [made-up whales](gate1.txt), [first count](count.txt), [fresh calls](fresh.txt), [attempts to break it](attack.txt), [what the independent check asked for](extra.txt)
+[Page](../../discoveries/call-or-moment.md) · [Plan](plan.md) · Output, both faults mended: [blind gates](mended/blind.txt), [trials](mended/trial.txt), [made-up whales](gate1.txt), [first count](mended/count.txt), [fresh calls](mended/fresh.txt), [attempts to break it](mended/attack.txt), [what the independent check asked for](mended/extra.txt), [dates scored before, narrower windows](mended/dates.txt), [without one recorder](mended/site.txt), [each mend alone](mended/alone.txt), [which blocks are out](screen.csv)
+
+**Two readings.** The review of #5746 found two faults ([third part of the plan](plan.md#third-part-two-faults-found-in-the-review)). The programs now run mended, and the page quotes [mended/](mended). The outputs beside this page ([count](count.txt), [fresh](fresh.txt), [attack](attack.txt) and so on) are the first ones, as they were. `AS_FIRST=1` in the environment makes them again.
 
 **Without sound**, in a few seconds, by a program written apart from [score.py](score.py) from the tables on. The tables themselves come from score.py:
 
@@ -8,15 +10,15 @@
 python3 experiments/call-or-moment/replay.py
 ```
 
-Expect +.100 for the first count, +.098 for the fresh calls and +.079 for all. It starts from two tables: [pool-moments.csv.gz](pool-moments.csv.gz), 17,671 moments of 431 blocks, and [call-moments.csv.gz](call-moments.csv.gz), 160 old and 66 fresh calls. Columns: net way after the moment (`after`), number of ridges (`lines`), a heard ascent, a mark of a call near (`marked`) and the eight numbers from before.
+Expect +.094 for the first count, +.100 for the fresh calls and +.080 for all. It starts from two tables: [pool-moments-mended.csv.gz](pool-moments-mended.csv.gz), 13,694 moments of 334 blocks, and [call-moments-mended.csv.gz](call-moments-mended.csv.gz), 160 old and 52 fresh calls. With the word `first` it reads the [first](pool-moments.csv.gz) [tables](call-moments.csv.gz), 431 blocks and 66 fresh calls, and gives +.100, +.098 and +.079. Columns: net way after the moment (`after`), number of ridges (`lines`), a heard ascent, a mark of a call near (`marked`) and the eight numbers from before.
 
-**Every printed number but the made-up whales**, without sound, in about a minute on four cores. Needs NumPy, SciPy, Numba and SoundFile. [tables/](tables) (3.3 MB, made by [bundle.py](bundle.py), which says what the columns are) holds every echo line with a score of 7 or more, forward and turned round, the clicks and the noise of every half minute and every mark:
+**Every printed number but the made-up whales**, without sound, in about three minutes on four cores. Needs NumPy, SciPy, Numba and SoundFile. [tables/](tables) (3.3 MB, made by [bundle.py](bundle.py), which says what the columns are) holds every echo line with a score of 7 or more, forward and turned round, the clicks and the noise of every half minute and every mark:
 
 ```sh
 sh experiments/call-or-moment/again.sh
 ```
 
-Expect seven lines that end in "is the same": [blind](blind.txt), [trial](trial.txt), [count](count.txt), [fresh](fresh.txt), [attack](attack.txt), [extra](extra.txt) and [site](site.txt), the counts without one recorder. Only [gate1.txt](gate1.txt) cannot be had this way, its made-up whales are added to the sound.
+Expect sixteen lines that end in "is the same", seven for the first outputs and nine for [mended/](mended). Only [gate1.txt](gate1.txt) cannot be had this way, its made-up whales are added to the sound.
 
 **Do the tables come from the sound?** [sample.csv](sample.csv) names 18 recordings of six units drawn by lot, with SHA-256: one with a mark that both readers took, one with a mark that both struck out, two without a mark of a call, an old call known before T-4386 and a new one. This fetches them again (23 GB, four minutes on four cores, nothing kept), makes lines and marks anew and compares all of them. [We got](sample.txt) "all the same" six times:
 

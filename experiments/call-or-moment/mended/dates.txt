@@ -1,0 +1,33 @@
+dates scored before: 182; of 52 fresh calls 12 lie on one, of 243 dates of the pool 56
+fresh, all: 42 cases on 39 dates, +0.125 and +0.025 after like moments, difference +0.100 (+0.025 to +0.175), standard error 0.039; without the correction +0.101
+fresh, dates scored before: 11 cases on 11 dates, +0.032 and +0.025 after like moments, difference +0.007 (-0.086 to +0.121), standard error 0.053; without the correction +0.015
+fresh, other dates: 31 cases on 28 dates, +0.158 and +0.025 after like moments, difference +0.133 (+0.039 to +0.224), standard error 0.047; without the correction +0.132
+fresh, other dates, like moments and forecast from other dates only: 28 cases on 25 dates, +0.174 and +0.014 after like moments, difference +0.160 (+0.057 to +0.258), standard error 0.051; without the correction +0.159
+fresh, without the ten that weigh most: 32 cases on 31 dates, +0.047 and +0.034 after like moments, difference +0.013 (-0.041 to +0.065), standard error 0.027; without the correction +0.017
+first count, without the ten that weigh most: 57 cases on 54 dates, +0.076 and +0.056 after like moments, difference +0.020 (-0.037 to +0.078), standard error 0.029; without the correction +0.024
+
+-- narrower windows. Fewer cases are left, so these are also scored with the window of the plan, and as many are drawn at random from all
+first count, within 3 h and 60 days: 53 cases on 50 dates, +0.130 and +0.057 after like moments, difference +0.073 (-0.002 to +0.151), standard error 0.039; without the correction +0.077
+   the same 53 with the window of the plan +0.086, narrow less wide -0.014 (+- 0.012); as many at random give no more than these do with the window of the plan in 31%
+first count, within 2 h and 60 days: 42 cases on 39 dates, +0.116 and +0.060 after like moments, difference +0.057 (-0.017 to +0.131), standard error 0.038; without the correction +0.063
+   the same 42 with the window of the plan +0.067, narrow less wide -0.010 (+- 0.013); as many at random give no more than these do with the window of the plan in 13%
+first count, within 1.5 h and 60 days: 31 cases on 29 dates, +0.097 and +0.036 after like moments, difference +0.060 (-0.016 to +0.145), standard error 0.041; without the correction +0.065
+   the same 31 with the window of the plan +0.057, narrow less wide +0.004 (+- 0.016); as many at random give no more than these do with the window of the plan in 13%
+first count, within 4 h and 45 days: 56 cases on 54 dates, +0.122 and +0.046 after like moments, difference +0.076 (+0.004 to +0.152), standard error 0.038; without the correction +0.082
+   the same 56 with the window of the plan +0.075, narrow less wide +0.001 (+- 0.008); as many at random give no more than these do with the window of the plan in 9%
+first count, within 2 h and 45 days: 29 cases on 28 dates, +0.112 and +0.048 after like moments, difference +0.063 (-0.026 to +0.154), standard error 0.046; without the correction +0.071
+   the same 29 with the window of the plan +0.065, narrow less wide -0.002 (+- 0.014); as many at random give no more than these do with the window of the plan in 21%
+first count, within 2 h and 30 days: 15 cases on 15 dates, +0.089 and +0.036 after like moments, difference +0.053 (-0.066 to +0.178), standard error 0.062; without the correction +0.055
+   the same 15 with the window of the plan +0.056, narrow less wide -0.003 (+- 0.015); as many at random give no more than these do with the window of the plan in 26%
+fresh, within 3 h and 60 days: 35 cases on 32 dates, +0.128 and +0.031 after like moments, difference +0.097 (+0.017 to +0.180), standard error 0.041; without the correction +0.098
+   the same 35 with the window of the plan +0.107, narrow less wide -0.010 (+- 0.017); as many at random give no more than these do with the window of the plan in 67%
+fresh, within 2 h and 60 days: 24 cases on 22 dates, +0.147 and +0.035 after like moments, difference +0.111 (+0.016 to +0.214), standard error 0.051; without the correction +0.116
+   the same 24 with the window of the plan +0.120, narrow less wide -0.008 (+- 0.023); as many at random give no more than these do with the window of the plan in 74%
+fresh, within 1.5 h and 60 days: 20 cases on 19 dates, +0.102 and +0.024 after like moments, difference +0.078 (-0.011 to +0.182), standard error 0.049; without the correction +0.083
+   the same 20 with the window of the plan +0.067, narrow less wide +0.011 (+- 0.028); as many at random give no more than these do with the window of the plan in 18%
+fresh, within 4 h and 45 days: 36 cases on 33 dates, +0.153 and +0.027 after like moments, difference +0.126 (+0.044 to +0.209), standard error 0.042; without the correction +0.129
+   the same 36 with the window of the plan +0.122, narrow less wide +0.004 (+- 0.009); as many at random give no more than these do with the window of the plan in 94%
+fresh, within 2 h and 45 days: 16 cases on 15 dates, +0.065 and +0.039 after like moments, difference +0.026 (-0.065 to +0.119), standard error 0.047; without the correction +0.032
+   the same 16 with the window of the plan +0.027, narrow less wide -0.002 (+- 0.024); as many at random give no more than these do with the window of the plan in 5%
+fresh, within 2 h and 30 days: 12 cases on 12 dates, +0.018 and +0.038 after like moments, difference -0.020 (-0.110 to +0.047), standard error 0.039; without the correction -0.013
+   the same 12 with the window of the plan -0.011, narrow less wide -0.009 (+- 0.032); as many at random give no more than these do with the window of the plan in 1%

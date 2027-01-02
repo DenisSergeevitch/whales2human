@@ -7,8 +7,8 @@ from score import *
 D = pathlib.Path(sys.argv[1]); a, b = [{r["card"]: r["word"].strip() for r in csv.DictReader(open(f))} for f in sys.argv[2:4]]
 P, ok, sd, S, F = prepare(D); none = lambda x, p: np.zeros(len(np.atleast_2d(x)))
 first = {}
-for r in sorted((r for r in csv.DictReader(open(D / "cards-key.csv")) if r["what"] == "fresh" and a[r["card"]] == b[r["card"]] == "call"), key=lambda r: (int(r["block"]), float(r["at"]))): first.setdefault(int(r["block"]), float(r["at"]))
-B = {int(f.stem[5:]): Sound(f) for f in (D / "ridges").glob("pool_*.npz")}; C = {i: Sound(D / "ridges" / f"case_{i}.npz") for i in range(160)}
+for r in sorted((r for r in csv.DictReader(open(D / "cards-key.csv")) if r["what"] == "fresh" and a[r["card"]] == b[r["card"]] == "call"), key=lambda r: (int(r["block"]), float(r["at"]))): int(r["block"]) in OUT or first.setdefault(int(r["block"]), float(r["at"]))
+B = {int(f.stem[5:]): Sound(f) for f in (D / "ridges").glob("pool_*.npz") if int(f.stem[5:]) not in OUT}; C = {i: Sound(D / "ridges" / f"case_{i}.npz") for i in range(160)}
 
 
 def mirrored(s):
@@ -20,7 +20,7 @@ def mirrored(s):
 
 def phase(s, m):
     """A finer look at the phase: minutes since the last rising ridge, the smallest delay in the last 10 minutes, loud clicks in 3 to 10 minutes before."""
-    t = s.r[:, 0]; q = (t <= m - 30) & (t > m - 1800); u = t[q & (s.r[:, 2] <= -L.TURN + 1e-4)]; d = s.r[(t <= m - 30) & (t > m - 600), 1]; c = s.loud[(s.half >= m - 600) & (s.half + 30 <= m - 180)].sum(); return [min(30, (m - u.max()) / 60) if len(u) else 30., d.min() if len(d) else 400., np.log1p(c)]
+    t = s.r[:, 0]; q = (t <= m - LINE) & (t > m - 1800); u = t[q & (s.r[:, 2] <= -L.TURN + 1e-4)]; d = s.r[(t <= m - LINE) & (t > m - 600), 1]; c = s.loud[(s.half >= m - 600) & (s.half + 30 <= m - 180)].sum(); return [min(30, (m - u.max()) / 60) if len(u) else 30., d.min() if len(d) else 400., np.log1p(c)]
 
 
 def one(i, s, m, kind): c = s.zero + m; return dict(i=i, kind=kind, clock=c, date=date(c), place=PLACE.get(s.dep, s.dep[6:8]), x=np.array(s.before(m)), up=s.ascent(m), y=s.after(m), more=np.array(phase(s, m)), s=s, m=m, n=int(((s.r[:, 0] > m + FROM) & (s.r[:, 0] <= m + TO)).sum()), back=s.way(m + FROM, m + TO, mirrored(s)))

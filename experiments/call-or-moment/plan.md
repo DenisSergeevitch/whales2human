@@ -11,7 +11,7 @@
 ## What is new
 
 - **Lines from our own program.** All recounts so far start from the clicks, levels or lines of T-4386, or run its extractor. We start from the recordings. No list of clicks is made for the lines: whatever is loud leads, we add up what sounds 20 ms and more later in columns of 2.5 s, and add one minute of it along slanted lines ([flow.py](flow.py)).
-- **Controls from other hours.** So far every call was held against at most 26 moments of its own encounter. Few of them are like the call in what came before. We draw 478 blocks of three hours with whales, at least 6 hours from every mark of a coda that this project has published ([draw.py](draw.py)).
+- **Controls from other hours.** So far every call was held against at most 26 moments of its own encounter. Few of them are like the call in what came before. We draw 478 blocks of three hours with whales, at least 6 hours from every mark of a coda that this project has published ([draw.py](draw.py)). *(The program checked this on the same recorder only and left out T-1765. Mended in the [third part](#third-part-two-faults-found-in-the-review).)*
 
 The marks of codas are found by the finder of T-4386 on purpose, so that "no call" means the same for both sides. It misses calls. So the controls are moments without a *marked* call.
 
@@ -29,7 +29,7 @@ The marks of codas are found by the finder of T-4386 on purpose, so that "no cal
 1. **Cases:** the 160 encounters, at the published clock of the call.
 2. **Pool:** for every case three blocks by lot. Same place, middle hour within 2 hours of the clock and 45 days of the season, a train of clicks in the table of [T-2666](../../discoveries/pace-hours-apart.md), never the same recording twice. A moment every 3 minutes. It counts if no mark of a coda, not even a doubtful one, lies between 40 minutes before and 20 after it.
 3. **Net way**, as in T-4386: ridges that sink (+.3 ms/s or more) less those that rise (−.3 or less), over all ridges and 12, from 6 to 18 minutes after the moment. We take a ridge every 15 s and not every minute, so 12 stands for their 3.
-4. **Like moments:** eight of the pool, from eight blocks, of another date, at the same place, within 4 hours of the clock and 60 days of the season, with a heard ascent if the call has one and else without, nearest in eight numbers (Mahalanobis). All eight are known 30 s before the moment: net way in the last 15 minutes and in 15 to 36 before, number of lines in the last 6 minutes and in 6 to 12 before, rising lines of 120 ms or less in the last 15, loud clicks in the last 3, clicks in 3 to 15 before, noise in the last 3. A case needs five such moments.
+4. **Like moments:** eight of the pool, from eight blocks, of another date, at the same place, within 4 hours of the clock and 60 days of the season, with a heard ascent if the call has one and else without, nearest in eight numbers (Mahalanobis). All eight are known 30 s before the moment *(the first counts could use up to 4.3 s after it, see the third part)*: net way in the last 15 minutes and in 15 to 36 before, number of lines in the last 6 minutes and in 6 to 12 before, rising lines of 120 ms or less in the last 15, loud clicks in the last 3, clicks in 3 to 15 before, noise in the last 3. A case needs five such moments.
 5. **What is still unlike** is taken off with a linear forecast from the same eight numbers and the place, learned from the pool only.
 6. **Limits:** 95%, the dates of the cases and the dates of the pool drawn anew 10,000 times.
 
@@ -69,7 +69,7 @@ One microphone. It names no caller and no listener. A whale that rests in silenc
 
 # Second part: calls that nobody had read
 
-**Written 09:20 UTC, 2 January, after the count above ([output](count.txt)) and before anything that follows these calls was looked at.** In the count the call added (+.100, +.035 to +.165). But its 160 encounters were spent. Reading the pool whole gave marks of codas by the same finder in blocks that lie 6 hours and more from every mark published before. We counted only how many: 333 in 119 of 431 blocks, in 95 blocks with whole sound around one. They are fresh for this question.
+**Written 09:20 UTC, 2 January, after the count above ([output](count.txt)) and before anything that follows these calls was looked at.** In the count the call added (+.100, +.035 to +.165). But its 160 encounters were spent. Reading the pool whole gave marks of codas by the same finder in blocks that lie 6 hours and more from every mark published before *(on the same recorder only, see the third part)*. We counted only how many: 333 in 119 of 431 blocks, in 95 blocks with whole sound around one. They are fresh for this question.
 
 1. **Candidates:** in every block the first four marks of the kinds "fast" or "slower" that have whole sound from 36.5 minutes before to 18.5 after.
 2. **A blind look.** Two agents, apart from each other, see a picture of 14 s around each mark, in random order, without place, date, echo or anything that follows. Among them are 15 marks that the eye of T-4386 took for calls and 15 that it struck out. The word is "call" if a short row of 4 to 9 like clicks stands by itself, and "not" if clicks of the same kind go on at the same pace before or after it, if the row is part of a longer one, or if it cannot be told.

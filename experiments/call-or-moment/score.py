@@ -3,8 +3,10 @@
 
     python3 score.py blind DATA      everything that can be known without looking at what follows a call
     python3 score.py open DATA       the count
+
+As it stands it does what the third part of plan.md asks. AS_FIRST=1 in the environment gives the first counts, with the two faults named there. MEND=sound or MEND=blocks gives one mend alone.
 """
-import csv, datetime, pathlib, sys
+import csv, datetime, os, pathlib, sys
 import numpy as np
 from scipy.stats import spearmanr
 import flow as L
@@ -19,7 +21,9 @@ PLACE = {"dep03_s1": "S1m", "dep03_s3": "S3m", "dep04_s3": "S3m", "dep03_s9": "S
 NULL = np.array([-48, -45, -42, -39, -36, 42, 45, 48, 51, 54]) * 60.
 THEIRS = np.r_[np.arange(-48, -14, 3), np.arange(15, 55, 3)] * 60.
 DRAWS = 10000
-OFF = .029                                                       # blind gate 4, after a heard ascent
+MEND = "none" if os.environ.get("AS_FIRST") else os.environ.get("MEND", "both")
+LINE, HALF = (65., 33.) if MEND in ("both", "sound") else (30., 30.)   # s before the moment: middle of the last line, end of the last half minute
+OUT = {int(r["block"]) for r in csv.DictReader(open(pathlib.Path(__file__).parent / "screen.csv")) if r["out"] == "1"} if MEND in ("both", "blocks") else set()
 NAMES = ("way before, 15 min", "way before, 15 to 36 min", "lines, last 6 min", "lines, 6 to 12 min before", "low rising lines, 15 min", "loud clicks, last 3 min", "clicks, 3 to 15 min before", "noise, last 3 min")
 
 
@@ -33,9 +37,9 @@ class Sound:
         return L.net(w, K)
     def after(s, m): return s.way(m + FROM, m + TO)
     def before(s, m):
-        t, w, d = s.r[:, 0], s.r[:, 2], s.r[:, 1]; e = m - 30.; n = lambda a, b: int(((t > a) & (t <= b)).sum()); h = lambda v, a, b: v[(s.half >= a) & (s.half + 30 <= b)]
-        return [s.way(m - 900, e), s.way(m - PAST, m - 900), np.log1p(n(m - 360, e)), np.log1p(n(m - 720, m - 360)), np.log1p(((t > m - 900) & (t <= e) & (w <= -L.TURN) & (d <= 120)).sum()), np.log1p(h(s.loud, m - 180, e).sum()), np.log1p(h(s.clicks, m - 900, m - 180).sum()), float(np.nanmedian(h(s.noise, m - 180, e)))]
-    def ascent(s, m): t, w = s.r[:, 0], s.r[:, 2]; return int(((t > m - 900) & (t <= m - 30) & (w <= -L.TURN + 1e-4)).sum()) >= ASCENT
+        t, w, d = s.r[:, 0], s.r[:, 2], s.r[:, 1]; e, u = m - LINE, m - HALF; n = lambda a, b: int(((t > a) & (t <= b)).sum()); h = lambda v, a, b: v[(s.half >= a) & (s.half + 30 <= b)]
+        return [s.way(m - 900, e), s.way(m - PAST, m - 900), np.log1p(n(m - 360, e)), np.log1p(n(m - 720, m - 360)), np.log1p(((t > m - 900) & (t <= e) & (w <= -L.TURN) & (d <= 120)).sum()), np.log1p(h(s.loud, m - 180, u).sum()), np.log1p(h(s.clicks, m - 900, m - 180).sum()), float(np.nanmedian(h(s.noise, m - 180, u)))]
+    def ascent(s, m): t, w = s.r[:, 0], s.r[:, 2]; return int(((t > m - 900) & (t <= m - LINE) & (w <= -L.TURN + 1e-4)).sum()) >= ASCENT
     def marked(s, m, sure=False): c = s.codas; return bool(((c[:, 0] > m + GAP[0]) & (c[:, 0] < m + GAP[1]) & ((c[:, 5] > 0) | (not sure))).any())
 
 
@@ -47,7 +51,9 @@ def near(a, b, n): d = np.abs(a - b); return np.minimum(d, n - d)
 def pool(data):
     R = []
     for f in sorted((data / "ridges").glob("pool_*.npz")):
-        s = Sound(f); b = int(f.stem[5:])
+        b = int(f.stem[5:])
+        if b in OUT: continue
+        s = Sound(f)
         for m in np.arange(s.half[0] // 180 * 180, s.half[-1], 180.):
             if s.whole(m - PAST, m + TO + 30): R.append(dict(block=b, m=m, clock=s.zero + m, date=date(s.zero + m), place=PLACE.get(s.dep, s.dep[6:8]), dep=s.dep, x=s.before(m), y=s.after(m), steep=s.way(m + FROM, m + TO, steep=True), back=s.way(m + FROM, m + TO, s.b), marked=s.marked(m), up=s.ascent(m), n=int(((s.r[:, 0] > m + FROM) & (s.r[:, 0] <= m + TO)).sum())))
     return {k: np.array([r[k] for r in R]) for k in R[0]}
@@ -171,6 +177,11 @@ def trial(data, draws=300):
     for t in o: print(f"  planted {t * unit:+.3f}: " + ", ".join(f"{k} {v / draws:.0%}" for k, v in sorted(o[t].items())))
 
 
+def nulls(text):
+    """The null for all and after an ascent, as blind() prints them; the first counts took .016 and .029."""
+    return (.016, .029) if MEND == "none" else tuple(float(text.split(a)[1].split("difference")[1].split("(")[0]) for a in ("54 after the call", "after an ascent only"))
+
+
 def opened(data):
     P, ok, sd, S, F = prepare(data); Q = give(cases(data, 0., False), P, ok, S); O = {}
     for m in THEIRS:
@@ -184,7 +195,7 @@ def opened(data):
     b = io.StringIO()
     with contextlib.redirect_stdout(b): blind(data)
     carried = "came up and now quiet" in b.getvalue() and float(b.getvalue().split("nothing came up")[1].split("difference")[1].split("(")[1].split(" to")[0]) > 0
-    v = verdict(r["d"], r["lo"], r["hi"], lo > 0, carried), verdict(r["d"] - OFF, r["lo"] - OFF, r["hi"] - OFF, lo > 0, carried); print(f"   VERDICT: {v[0]}; with the null of {OFF:+.3f} taken off: {v[1]}; so {v[0] if v[0] == v[1] else 'undecided'}"); compare("all calls", Q, P, F); compare("calls without a heard ascent", [q for q in Q if not q["up"]], P, F)
+    OFF = nulls(b.getvalue())[1]; v = verdict(r["d"], r["lo"], r["hi"], lo > 0, carried), verdict(r["d"] - OFF, r["lo"] - OFF, r["hi"] - OFF, lo > 0, carried); print(f"   VERDICT: {v[0]}; with the null of {OFF:+.3f} taken off: {v[1]}; so {v[0] if v[0] == v[1] else 'undecided'}"); compare("all calls", Q, P, F); compare("calls without a heard ascent", [q for q in Q if not q["up"]], P, F)
     for name, f in (("known", lambda q: q["set"] == "known"), ("new", lambda q: q["set"] == "new"), ("fast", lambda q: q["kind"] == "fast"), ("slower", lambda q: q["kind"] != "fast")): compare("  ascent, " + name, [q for q in up if f(q)], P, F); compare("  all, " + name, [q for q in Q if f(q)], P, F)
     print("3. WITHOUT A VOTE"); everyone = ok.copy(); g = np.random.default_rng(4)
     for what in ("steep", "back"): compare("ascent, " + what, up, P, lambda x, p: np.zeros(len(np.atleast_2d(x))), what); compare("all, " + what, Q, P, lambda x, p: np.zeros(len(np.atleast_2d(x))), what)

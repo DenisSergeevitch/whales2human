@@ -1,0 +1,5 @@
+TRIAL with 67 moments of the pool after an ascent, 300 times: mean +0.0113, spread 0.024, standard error as given 0.030
+  planted +0.000: the call adds 2%, the moment is enough 16%, undecided 82%
+  planted +0.024: the call adds 18%, the moment is enough 4%, undecided 78%
+  planted +0.047: the call adds 50%, the moment is enough 1%, undecided 50%
+  planted +0.094: the call adds 98%, undecided 2%

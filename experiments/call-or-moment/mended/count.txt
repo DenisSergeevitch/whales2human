@@ -1,0 +1,32 @@
+1. THE FINDING FROM OUR OWN SOUND: the call less the other moments of its encounter
+   all: 160 encounters, +0.098 and +0.026, difference +0.072 (+0.036 to +0.110)
+   known: 87 encounters, +0.095 and +0.026, difference +0.068 (+0.023 to +0.117)
+   new: 73 encounters, +0.102 and +0.026, difference +0.077 (+0.020 to +0.136)
+   after an ascent: 89 encounters, +0.136 and +0.007, difference +0.130 (+0.075 to +0.186)
+2. AGAINST LIKE MOMENTS OF OTHER HOURS
+PRIMARY, after a heard ascent: 67 cases on 63 dates, +0.144 and +0.049 after like moments, difference +0.094 (+0.029 to +0.164), standard error 0.034; without the correction +0.099
+   VERDICT: the call adds; with the null of +0.023 taken off: the call adds; so the call adds
+all calls: 124 cases on 107 dates, +0.104 and +0.030 after like moments, difference +0.073 (+0.031 to +0.117), standard error 0.022; without the correction +0.075
+calls without a heard ascent: 57 cases on 53 dates, +0.057 and +0.008 after like moments, difference +0.049 (+0.006 to +0.097), standard error 0.023; without the correction +0.047
+  ascent, known: 33 cases on 31 dates, +0.118 and +0.059 after like moments, difference +0.059 (-0.042 to +0.163), standard error 0.052; without the correction +0.065
+  all, known: 65 cases on 60 dates, +0.098 and +0.031 after like moments, difference +0.067 (+0.008 to +0.130), standard error 0.031; without the correction +0.069
+  ascent, new: 34 cases on 33 dates, +0.168 and +0.040 after like moments, difference +0.128 (+0.046 to +0.216), standard error 0.043; without the correction +0.131
+  all, new: 59 cases on 53 dates, +0.110 and +0.030 after like moments, difference +0.080 (+0.022 to +0.139), standard error 0.030; without the correction +0.081
+  ascent, fast: 39 cases on 39 dates, +0.145 and +0.048 after like moments, difference +0.097 (+0.003 to +0.195), standard error 0.049; without the correction +0.099
+  all, fast: 71 cases on 69 dates, +0.108 and +0.028 after like moments, difference +0.079 (+0.021 to +0.141), standard error 0.031; without the correction +0.079
+  ascent, slower: 28 cases on 26 dates, +0.141 and +0.051 after like moments, difference +0.090 (+0.011 to +0.180), standard error 0.043; without the correction +0.098
+  all, slower: 53 cases on 46 dates, +0.098 and +0.034 after like moments, difference +0.065 (+0.014 to +0.120), standard error 0.027; without the correction +0.069
+3. WITHOUT A VOTE
+ascent, steep: 67 cases on 63 dates, +0.141 and +0.046 after like moments, difference +0.095 (+0.044 to +0.149), standard error 0.027; without the correction +0.095
+all, steep: 124 cases on 107 dates, +0.100 and +0.032 after like moments, difference +0.068 (+0.035 to +0.103), standard error 0.017; without the correction +0.068
+ascent, back: 67 cases on 63 dates, +0.153 and +0.041 after like moments, difference +0.113 (+0.043 to +0.183), standard error 0.036; without the correction +0.113
+all, back: 124 cases on 107 dates, +0.105 and +0.026 after like moments, difference +0.079 (+0.037 to +0.122), standard error 0.022; without the correction +0.079
+  ascent, without S1m: 53 cases on 51 dates, +0.152 and +0.042 after like moments, difference +0.110 (+0.038 to +0.187), standard error 0.038; without the correction +0.115
+  ascent, without S3m: 57 cases on 53 dates, +0.145 and +0.049 after like moments, difference +0.097 (+0.025 to +0.171), standard error 0.037; without the correction +0.100
+  ascent, without S9m: 64 cases on 60 dates, +0.155 and +0.053 after like moments, difference +0.103 (+0.036 to +0.172), standard error 0.035; without the correction +0.107
+  ascent, without s1: 62 cases on 58 dates, +0.128 and +0.053 after like moments, difference +0.075 (+0.010 to +0.144), standard error 0.034; without the correction +0.080
+  ascent, without s3: 64 cases on 60 dates, +0.134 and +0.048 after like moments, difference +0.086 (+0.020 to +0.155), standard error 0.034; without the correction +0.091
+  ascent, without s6: 48 cases on 46 dates, +0.166 and +0.050 after like moments, difference +0.116 (+0.031 to +0.205), standard error 0.044; without the correction +0.122
+  ascent, without s7: 67 cases on 63 dates, +0.144 and +0.049 after like moments, difference +0.094 (+0.029 to +0.164), standard error 0.034; without the correction +0.099
+  ascent, without s9: 54 cases on 51 dates, +0.128 and +0.050 after like moments, difference +0.078 (+0.009 to +0.151), standard error 0.036; without the correction +0.082
+ascent, without the ten that weigh most: 57 cases on 54 dates, +0.076 and +0.056 after like moments, difference +0.020 (-0.037 to +0.078), standard error 0.029; without the correction +0.024

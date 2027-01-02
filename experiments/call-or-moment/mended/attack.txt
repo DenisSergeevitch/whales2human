@@ -1,0 +1,50 @@
+as counted | old: 124 cases on 107 dates, +0.104 and +0.030 after like moments, difference +0.073 (+0.031 to +0.117), standard error 0.022; without the correction +0.075
+as counted | fresh: 42 cases on 39 dates, +0.125 and +0.025 after like moments, difference +0.100 (+0.025 to +0.175), standard error 0.039; without the correction +0.101
+as counted | together: 166 cases on 139 dates, +0.109 and +0.029 after like moments, difference +0.080 (+0.044 to +0.118), standard error 0.019; without the correction +0.082
+as counted, after an ascent | together: 88 cases on 79 dates, +0.144 and +0.048 after like moments, difference +0.096 (+0.038 to +0.156), standard error 0.030; without the correction +0.100
+
+-- who may be a like moment
+no mark before, whatever comes after | old: 125 cases on 108 dates, +0.102 and +0.046 after like moments, difference +0.057 (+0.014 to +0.100), standard error 0.022; without the correction +0.059
+no mark before, whatever comes after | fresh: 43 cases on 39 dates, +0.124 and +0.036 after like moments, difference +0.088 (+0.010 to +0.166), standard error 0.040; without the correction +0.090
+no mark before, whatever comes after | together: 168 cases on 140 dates, +0.108 and +0.043 after like moments, difference +0.065 (+0.027 to +0.105), standard error 0.020; without the correction +0.067
+any moment without a mark within a minute | old: 132 cases on 112 dates, +0.102 and +0.048 after like moments, difference +0.053 (+0.012 to +0.094), standard error 0.021; without the correction +0.056
+any moment without a mark within a minute | fresh: 43 cases on 39 dates, +0.124 and +0.041 after like moments, difference +0.083 (+0.006 to +0.162), standard error 0.040; without the correction +0.086
+any moment without a mark within a minute | together: 175 cases on 144 dates, +0.107 and +0.047 after like moments, difference +0.061 (+0.025 to +0.098), standard error 0.019; without the correction +0.063
+like moments only from blocks that hold a call at another time | old: 16 cases on 15 dates, +0.063 and +0.006 after like moments, difference +0.058 (-0.058 to +0.200), standard error 0.067; without the correction +0.062
+like moments only from blocks that hold a call at another time | fresh: 9 cases, too few
+like moments only from blocks that hold a call at another time | together: 25 cases on 23 dates, +0.048 and +0.006 after like moments, difference +0.042 (-0.042 to +0.145), standard error 0.048; without the correction +0.045
+
+-- a finer phase, three more numbers
+finer phase | old: 124 cases on 107 dates, +0.104 and +0.033 after like moments, difference +0.071 (+0.028 to +0.115), standard error 0.022; without the correction +0.072
+finer phase | fresh: 42 cases on 39 dates, +0.125 and +0.024 after like moments, difference +0.101 (+0.026 to +0.177), standard error 0.038; without the correction +0.103
+finer phase | together: 166 cases on 139 dates, +0.109 and +0.030 after like moments, difference +0.079 (+0.042 to +0.117), standard error 0.019; without the correction +0.080
+finer phase | together, after an ascent: 88 cases on 79 dates, +0.144 and +0.051 after like moments, difference +0.093 (+0.034 to +0.153), standard error 0.030; without the correction +0.096
+   still unlike, the three new numbers: [-0.02 -0.01  0.17]
+
+-- time turned round, without mirror images of loud echoes
+turned round | old: 124 cases on 107 dates, -0.002 and -0.002 after like moments, difference +0.000 (-0.018 to +0.019), standard error 0.010; without the correction +0.000
+turned round | fresh: 42 cases on 39 dates, -0.011 and -0.003 after like moments, difference -0.009 (-0.041 to +0.023), standard error 0.016; without the correction -0.009
+turned round | together: 166 cases on 139 dates, -0.004 and -0.002 after like moments, difference -0.002 (-0.018 to +0.015), standard error 0.008; without the correction -0.002
+
+-- other moments of the same block or encounter, 15 minutes and more from the call
+old: 160, call less others +0.065 (+0.031 to +0.099)
+fresh: 52, call less others +0.085 (+0.029 to +0.142)
+
+-- more lines or more sinking?
+ridges 6 to 18 min after: 45.2 after calls, 40.7 after like moments; some line at all 94% and 92%
+only where a line is heard after | together: 154 cases on 132 dates, +0.110 and +0.030 after like moments, difference +0.081 (+0.042 to +0.121), standard error 0.020; without the correction +0.083
+
+-- when: net way of six minutes from each time after the call on, call less like moments (together)
+  -6 to +0 min: -0.009 +- 0.022 (164)
+  -3 to +3 min: -0.008 +- 0.024 (164)
+  +0 to +6 min: +0.015 +- 0.027 (164)
+  +3 to +9 min: +0.037 +- 0.026 (164)
+  +6 to +12 min: +0.064 +- 0.029 (164)
+  +9 to +15 min: +0.081 +- 0.032 (164)
+  +12 to +18 min: +0.064 +- 0.032 (164)
+  +15 to +21 min: +0.054 +- 0.028 (163)
+  +18 to +24 min: +0.040 +- 0.024 (162)
+  +21 to +27 min: +0.021 +- 0.024 (161)
+  +24 to +30 min: +0.018 +- 0.025 (161)
+  +27 to +33 min: +0.022 +- 0.027 (161)
+  +30 to +36 min: +0.016 +- 0.025 (161)

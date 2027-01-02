@@ -1,0 +1,12 @@
+== only the mend of the sound
+PRIMARY, after a heard ascent: 74 cases on 67 dates, +0.150 and +0.052 after like moments, difference +0.098 (+0.033 to +0.164), standard error 0.033; without the correction +0.103
+   VERDICT: the call adds; with the null of +0.029 taken off: the call adds; so the call adds
+all calls: 139 cases on 118 dates, +0.107 and +0.032 after like moments, difference +0.075 (+0.034 to +0.116), standard error 0.021; without the correction +0.076
+FRESH CALLS, taken by both readers: 56 cases on 48 dates, +0.133 and +0.038 after like moments, difference +0.094 (+0.032 to +0.160), standard error 0.033; without the correction +0.096
+   VERDICT: held | with the null of +.016 taken off +0.078 (+0.016 to +0.144)
+== only the mend of the blocks
+PRIMARY, after a heard ascent: 69 cases on 65 dates, +0.150 and +0.048 after like moments, difference +0.102 (+0.034 to +0.171), standard error 0.035; without the correction +0.107
+   VERDICT: the call adds; with the null of +0.021 taken off: the call adds; so the call adds
+all calls: 124 cases on 107 dates, +0.104 and +0.029 after like moments, difference +0.075 (+0.030 to +0.119), standard error 0.023; without the correction +0.077
+FRESH CALLS, taken by both readers: 42 cases on 39 dates, +0.125 and +0.023 after like moments, difference +0.102 (+0.027 to +0.178), standard error 0.038; without the correction +0.104
+   VERDICT: held | with the null of +.014 taken off +0.088 (+0.013 to +0.164)
