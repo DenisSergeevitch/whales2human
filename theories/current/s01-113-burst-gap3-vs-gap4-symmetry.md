@@ -8,7 +8,7 @@
 
 ## Plain-language summary
 
-Within `1+1+3` codas (`nClicks == 5`) in reused `S01`, does the closing 3-click burst accelerate or decelerate (`ln(ICI4 / ICI3)`) systematically across recording dates? Across `60` qualifying dates (`3553` `1+1+3` codas), `P1` is **`-0.0902`** (`9/60` positive dates, `p = 0.0001`, 95% CI `[-0.1080, -0.0717]`). Guards: `G1` `-0.0736` (`U=41`, `p=0.0001`), `G2` `-0.0790` (`U=11`, `p=0.0005`), `G3` `-0.0902` (`U=60`, `p=0.0001`), `G4` `-0.0902` (`U=60`, `p=0.0001`). Outcome: **`Exploratory`**.
+Within `1+1+3` codas (`nClicks == 5`) in reused `S01`, does the closing 3-click burst accelerate or decelerate (`ln(ICI4 / ICI3)`) systematically across recording dates? Across `56` normalized calendar dates (`3553` `1+1+3` codas), `P1` is **`-0.0922`** (`8/56` positive dates, `p = 0.0001`, 95% CI `[-0.1111, -0.0727]`). Guards: `G1` `-0.0749` (`U=37`, `p=0.0001`, 95% CI `[-0.0944, -0.0556]`), `G2` `-0.0790` (`U=11`, `p=0.0005`, 95% CI `[-0.1051, -0.0544]`), `G3` `-0.0922` (`U=56`, `p=0.0001`, 95% CI `[-0.1112, -0.0731]`), `G4` `-0.0922` (`U=56`, `p=0.0001`, 95% CI `[-0.1113, -0.0736]`). Outcome: **`Exploratory`**.
 
 ## Observed results vs. pre-registered guards
 
