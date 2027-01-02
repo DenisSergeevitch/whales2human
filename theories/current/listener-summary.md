@@ -259,6 +259,7 @@ In the [first-start check](../failed/buzz-entry.md), 27 of 81 positive targets w
 - **Check when the other receiver heard the pulse.** In [T-4710](../failed/buoy-votes.md) only 117 of 308 accurate transfers had every required witness mark before the target. Even those could need time to rule out another match. A second witness mostly filled missing estimates.
 - **Leave unresolved timing links open.** On [new buoy recordings](../failed/tie-break.md), one more interval singled out the simultaneous recording in 21 of 32 delay ties against another year. One date supplied 27 ties. The result cannot justify filling a gap before scoring a pause.
 - **Keep a double rejection unresolved.** When [neither recording belonged](neither-day.md), the next interval still picked a wrong year in 391 of 1,263 selected cases where delay rejected both. Check the source independently before treating a timing match as a missing click.
+- **An early warning can follow emission.** In [T-4908](pulse-warning.md) one buoy could have warned another of an incoming pulse at least 50 ms ahead in 96 of 171 linked cases, assuming 10 ms processing and relay time. These came from three dates. The pulse was already in the water.
 
 A [third-listener check](../failed/third-listener.md) adds an example outside the original review. In a Norwegian foraging trio an apparent contrast after two overlapping buzzes was already visible before the pair. In the separate Dominica coda test most vocal comparisons came from one date.
 

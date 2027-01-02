@@ -9426,6 +9426,8 @@ The optional [five questions](../tools/five-questions.md) try your pass rule on 
 
 The optional [affected-studies lookup](../tools/affected.md) lists the studies that a dataset error may have touched.
 
+**If you change a file that studies share,** [tools/pinned_by.py](../tools/pinned-by.md) lists the programs that pin its old checksum: `python3 -I tools/pinned_by.py --base origin/main`.
+
 The optional [cutoff check](../tools/cutoff-check.md) shows whether a forecast counts the event it predicts.
 
 The optional [guide-number lookup](../tools/guide-numbers.md) looks up each number of a question guide on the pages linked beside it. Its [output for the five guides](guide-numbers/output.txt) is saved. So is its [output with the list of numbers read by hand](guide-numbers/accepted.txt) for eleven guides at `b4fde0c609`, from `python3 -I tools/check_guide_numbers.py --accepted --all`. The [second reading of 40 of its 102 numbers](guide-numbers/second-reading.csv) is saved with both readers' kinds. `python3 -I experiments/guide-numbers/second_reading.py` repeats the draw and the count.
@@ -31414,6 +31416,21 @@ python3 -I -B experiments/follower-share/recount.py | diff experiments/follower-
 ~~~
 
 `check` and `trial` rewrite their files the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
+
+## T-5641 · A second program for the near-follower trial
+
+[T-5641](near-follower-second/README.md) · [Plan](near-follower-second/plan.md), public in `ce4f1c8568` before any program · [Gaps in the text](near-follower-second/gaps.md) · [Count](near-follower-second/count.txt) · [Truth](near-follower-second/truth.txt) · [Trial](near-follower-second/trial.txt) · [Comparison](near-follower-second/compare.txt) · [Compared once more](near-follower-second/pairs.txt) · Programs [second.py](near-follower-second/second.py), [pairs.py](near-follower-second/pairs.py) and [tests](near-follower-second/test_second.py). Written with the programs of T-5622, T-5544 and T-2331 closed. Made-up whales only. Needs numpy; reads the committed tables.
+
+~~~sh
+python3 -I -B experiments/near-follower-second/test_second.py                                 # 16 tests, made-up minutes
+python3 -I -B experiments/near-follower-second/second.py count
+python3 -I -B experiments/near-follower-second/second.py truth
+python3 -I -B experiments/near-follower-second/second.py trial                                # a few minutes
+python3 -I -B experiments/near-follower-second/second.py compare                              # ends with: unique differ 0 of 747, exact mismatches 0, chance allowance 2
+python3 -I -B experiments/near-follower-second/pairs.py | diff experiments/near-follower-second/pairs.txt -
+~~~
+
+Each command rewrites its file the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
 
 ## T-5622 · Could the near companions exclude a follower?
 
@@ -62389,6 +62406,10 @@ python3 -I experiments/spread_challenge.py "$D" "$D/main"
 Expect slope +0.716 ms and positive grid examples for all four
 targets at 1450 m/s. The search stops at the first positive row.
 
+## T-4908 · Advance warning at another buoy
+
+[Result](../theories/current/pulse-warning.md) · [Plan](pulse-warning/plan.md) · [Reproduction](pulse-warning/README.md). Run `python3 -I experiments/pulse-warning/score.py` with NumPy for 96 vs 20 timely hits in 171 attempts. Three dates contributed, five required. Run `python3 -I experiments/pulse-warning/delay.py` with the standard library for the [latency limits](pulse-warning/delay.txt).
+
 ## Four buoy rebound
 
 [T02 #608](../theories/current/arrival-rebound.md) · [plan](arrival-rebound-plan.md)
@@ -72211,6 +72232,19 @@ Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.
 
 [Result](../theories/failed/wearer-5r1-shape.md) · [plan](recheck-wearer-5r1-shape/plan.md) · [scorer](recheck-wearer-5r1-shape/score.py) · [independent recount](recheck-wearer-5r1-shape/check.py). In reused S19A data, 93 adjacent wearer pairs were slightly farther apart in shape than the same pairs under a within-minute bout shuffle.
 
+### T-4857 · Opening click interval (ICI_first) vs. body acceleration (odba_rms) in focal pre-sonar S299R RC trains (SUPPORTED by frozen plan; NOT_SUPPORTED after Focal+RC corrections)
+
+- [Theory note](../theories/current/s299r-focal-rc-ici-first-vs-odba.md) · [Frozen plan](s299r-focal-rc-ici-first-vs-odba/plan.md) · [Score](s299r-focal-rc-ici-first-vs-odba/score.py) · [Independent check](s299r-focal-rc-ici-first-vs-odba/check.py) · [PR #4857](https://github.com/DenisSergeevitch/whales2human/pull/4857)
+
+```bash
+D=$(mktemp -d)
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/score.py --self-test
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/score.py --data-dir "$DATA_DIR" --json-out "$D/s299r-focal-rc-ici-first-vs-odba.json"
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/check.py --data-dir "$DATA_DIR" --json-in "$D/s299r-focal-rc-ici-first-vs-odba.json"
+```
+
+Expect: `SUPPORTED`, `P1=-0.3512` (`p=0.0005`, `12` units, `2905` items), `CHECK_PASS max_diff=5.551e-17`.
+
 ### T-4815 · Elapsed time between qualifying deep segments vs. next-segment duration (S429C) (NOT_SUPPORTED)
 
 - [Theory note](../theories/failed/s429c-seg-elapsed-gap-vs-next-dur.md) · [Frozen plan](s429c-seg-elapsed-gap-vs-next-dur/plan.md) · [Score](s429c-seg-elapsed-gap-vs-next-dur/score.py) · [Independent check](s429c-seg-elapsed-gap-vs-next-dur/check.py) · [PR #4815](https://github.com/DenisSergeevitch/whales2human/pull/4815)
@@ -75566,6 +75600,8 @@ python3 -I -B experiments/air-gun-minority-tail/recount.py
 ```
 
 Expect four passing tests, no difference from the three `cmp` commands and `RECOUNT PASS`. The helper never contacts a remote. In a shallow or partial clone a program that needs an old version stops and names the git command that fetches it. A new study that pins a shared file can add its version to the list in the helper once the file changes.
+
+**Note, 2027-01-02** ([#5665](https://github.com/DenisSergeevitch/whales2human/pull/5665)). [pinned_by.py](../tools/pinned-by.md) now lists such programs before a merge. Of 29 program files changed here, 16 were on main when their shared file changed, and it names all 16 (9 by the rule written beforehand). The other 13 came to main afterwards.
 
 ## T-5505 Do studies that T-3399 did not cover hang on the 12.5 ms steps?
 
