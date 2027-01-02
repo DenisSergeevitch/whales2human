@@ -107,6 +107,8 @@
 
 [T-2695 · Following through an interruption](quiet-follow-through/README.md) · [#5653](https://github.com/DenisSergeevitch/whales2human/pull/5653) · Can a complete 30-second restart record recover what would happen without later calls? [Plan](quiet-follow-through/plan.md) · [Independent check](quiet-follow-through/recount.py)
 
+[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](../theories/failed/picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · [Plan](picture-advice/plan.md) · [Code](picture-advice/analysis.py) · [Output](picture-advice/result.txt) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision.
+
 [T-2695 · One extra first-event clock](quiet-two-clocks/README.md) · [#5639](https://github.com/DenisSergeevitch/whales2human/pull/5639) · What can we tell about a quiet restart before an outside call, and without the outside call? [Frozen plan](quiet-two-clocks/plan.md), [results](quiet-two-clocks/population.csv). Run `python3 -I experiments/quiet-two-clocks/replay.py --check` (NumPy).
 
 [T-5499 / T-2695 · Can the earlier quiet-listener opportunity stay enrolled?](prospective-quiet/README.md) · [#5624](https://github.com/DenisSergeevitch/whales2human/pull/5624) · Exact synthetic histories, encounter-level decisions and an independent arithmetic check.

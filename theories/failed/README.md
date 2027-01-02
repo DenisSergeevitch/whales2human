@@ -109,6 +109,8 @@
 
 [T-2748 · Overlap after a slow series](slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · Among 766 pairs only 133 could change overlap by rotating one train. The fixed increase worsened the forecast.
 
+[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision. Randomize access to advice on matched unseen images and retain a complete ledger of planted targets, including those without an image.
+
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
 
 [T-5354 · Are quiet clicks marked late?](quiet-midpoint.md) · [#5354](https://github.com/DenisSergeevitch/whales2human/pull/5354) · Neither array supported a 2 ms delay.
