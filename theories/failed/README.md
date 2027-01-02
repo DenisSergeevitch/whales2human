@@ -7,6 +7,8 @@
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
+
+[T-5855 · Timing and pulse disagreement](local-pulse.md) · [#5855](https://github.com/DenisSergeevitch/whales2human/pull/5855) · Within codas, local timing and pulse discrepancies agreed in rank 54.54% versus 51.01% after exchange. One minute block reversed the sign on deletion.
 [T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
 
 [T01 · Which search restarts helped?](restart-specificity.md) · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · Matching both movement signs leaves only 12 schedules on the close encounter.

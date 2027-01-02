@@ -9229,6 +9229,8 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-01 · @ivanbaluta · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · No discovery changed. [T-5527 · Mistimed links with a stationary fit](theories/current/shifted-point.md) shows that 42 deliberately mistimed windows passed the joint test. This limits a proposed timing check on one reused recording. No assignment of a caller or listener.
 
+2027-01-03 · @ivanbaluta · [#5855](https://github.com/DenisSergeevitch/whales2human/pull/5855) · No discovery changed. [T-5855 · Timing and pulse disagreement](theories/failed/local-pulse.md) missed all three criteria on five reused dates. The comparison concerns measurement consistency and leaves source identity unresolved.
+
 2027-01-02 · @ivanbaluta · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · No discovery changed. [T-5744 · Shape and pulse order on seven trains](theories/current/wave-match.md) found six original-train preferences but only two gains from pulse order at 24 ms. Sensitivity to duration on a reused recording leaves source identities open.
 
 2026-12-31 · @ivanbaluta · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · No discovery changed. [T-2648 · Changing the direction of a noise shift](theories/failed/shift-direction.md) rejects transfer of a window rule on simulated noise. No field or listener test.
