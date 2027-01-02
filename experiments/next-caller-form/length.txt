@@ -1,0 +1,2 @@
+real table: 0.4745 (0.4140 to 0.5351)
+100 turned tables: mean 0.5101, 0.4782 to 0.5463 · above .5 in 80 · as much as the real one in 100
