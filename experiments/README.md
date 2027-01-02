@@ -53207,6 +53207,11 @@ peak 0 ms 153 2 15 4 59.401 95.016 98.065 103.126 gain -5.061 wins 0
 
 ## Movement before an exchange
 
+[Pressure check of the seven cases](paired-dive-context/README.md) · [#5743](https://github.com/DenisSergeevitch/whales2human/pull/5743)
+uses the S19A table and the six S06 tags for 119, 090 and 091.
+Run `python -I experiments/paired-dive-context/replay.py "$D"` to recover
+two paired descents containing one and five openings, plus one shallow case.
+
 [T02 report](../theories/current/pair-motion.md) · [Plan](pair-motion-plan.md)
 · [Additional checks](pair-motion-checks.md) · [Scorer](pair_motion.py)
 · [Separate reconstruction](pair_motion_check.py)

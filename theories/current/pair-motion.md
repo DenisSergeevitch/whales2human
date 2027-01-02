@@ -161,6 +161,17 @@ annotation alignment only.
   shared swimming, tag orientation and filter delay remain possible
   explanations. An annotation gap does not prove silence.
 
+## How many dives contributed?
+
+A [pressure check](../../experiments/paired-dive-context/README.md) by @EugenDeSavoyen with OpenAI Codex
+([#5743](https://github.com/DenisSergeevitch/whales2human/pull/5743)) places all five openings on 1 April in one descent on each
+tag, across two pairs of excerpts. That dive accounts for all four
+near agreements. The 31 March opening occurred on another descent.
+The 29 April opening was shallow. Leaving out the 1 April dive
+gives 0/2 near vs 1/2 earlier. To separate shared swimming from an
+effect of calling, compare one exchange per paired dive at similar
+prior vertical speeds and phases of the dive.
+
 ## What would resolve it?
 
 Collect continuously aligned movement and sound from both wearers
