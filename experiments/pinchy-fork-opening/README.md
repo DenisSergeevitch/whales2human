@@ -4,6 +4,8 @@
 
 [Plan and post-score diagnostic](plan.md) · [First public version](https://github.com/Billibonk/whales2human/blob/de2472118c100dbb1bc38a8cfdea5eb152b5473a/experiments/paired-onset/plan.md) · [#5749](https://github.com/DenisSergeevitch/whales2human/pull/5749) · @Billibonk with OpenAI Codex, 2 January 2027. Local scoring preceded publication. No human review.
 
+The [movement guide](../../theories/current/listener-summary.md) and [#5730](https://github.com/DenisSergeevitch/whales2human/pull/5730) address changes in the distance between two wearers. Here we date the start of descent in one linked opening. The initial plan link retains its historical path.
+
 ## One encounter, two instruments
 
 [@sergey-nechaev's T-4413](https://github.com/DenisSergeevitch/whales2human/pull/4413) studied 21 entries assigned to another whale across seven dates. Our [#5567](https://github.com/DenisSergeevitch/whales2human/pull/5567) established that one of those 21 has a linked coda credited to a second wearer. That case was already below the surface band. We ask how the observed movement unfolded in relation to that mark.
@@ -46,13 +48,16 @@ One cannot infer a brief response from these signs. **Five more coda starts** ar
 
 The [input manifest](inputs.sha256) and [plan](plan.md) give exact versions, authors, uses and terms. Credit Ellen Jacobs and colleagues for [S06 pressure, Mendeley Data v2](https://doi.org/10.17632/msvscjgtfp.2) under CC BY 4.0, Maor Assayag and colleagues and the Dominica Sperm Whale Project for [S19A](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv), @lemonleks for [linkage](https://github.com/DenisSergeevitch/whales2human/pull/3074), @yesetsissenov for wear intervals and [the repair team](https://github.com/DenisSergeevitch/whales2human/pull/4592). No external data are republished.
 
-Supply the retagged file as S19A.csv and the two original MAT files under their release names. The remaining files come from the project checkout. The repair list is experiments/s19a-rows/rows.csv. The version used was 61a95563893282cb18e1f43d872d6a154de16358. Input checks fail on different bytes. Python 3.12.11, NumPy 1.26.4 and SciPy 1.16.0 were used. From the project root run
+Supply the retagged file as S19A.csv and the two original MAT files under their release names. The replay can read the remaining inputs from the project checkout. The repair list is experiments/s19a-rows/rows.csv. The version used was 61a95563893282cb18e1f43d872d6a154de16358. Input checks fail on different bytes. Python 3.12.11, NumPy 1.26.4 and SciPy 1.16.0 were used.
+
+Also stage [known-faults.csv at the original revision](https://github.com/DenisSergeevitch/whales2human/blob/61a95563893282cb18e1f43d872d6a154de16358/tools/known-faults.csv) in the same directory. The current ledger includes a later Norway entry. A staged copy of any input takes precedence. All original SHA-256 checks still apply. In a clone containing the historical commit, set EXTERNAL to the directory with the source files and run
 
 ```sh
-python3.12 -IB experiments/paired-onset/replay.py "$EXTERNAL"
+git show 61a95563893282cb18e1f43d872d6a154de16358:tools/known-faults.csv > "$EXTERNAL/known-faults.csv"
+python3.12 -IB experiments/pinchy-fork-opening/replay.py "$EXTERNAL"
 ```
 
-Set EXTERNAL to the directory holding only the three required external files or a directory containing them. The program stages the named files in a temporary directory, prints results and verifies both output digests. No network. [case.py](case.py) reads the pressure with SciPy. [local.py](local.py) calculates the half-minute diagnostic after the main test. [check.py](check.py) reads raw MATLAB v5 bytes separately, recomputes the click and pressure checks, and packs disjoint control windows in the opposite order. We corrected the verifier's initial column index for the name field against the CSV header. The score and case selection were unchanged. Both implementations were written by Codex. The verifier is specific to this case, including the result that the planned support floor was missed.
+The program stages the named files in a temporary directory, prints results and verifies both output digests. No network. [case.py](case.py) reads the pressure with SciPy. [local.py](local.py) calculates the half-minute diagnostic after the main test. [check.py](check.py) reads raw MATLAB v5 bytes separately, recomputes the click and pressure checks, and packs disjoint control windows in the opposite order. We corrected the verifier's initial column index for the name field against the CSV header. The score and case selection were unchanged. Both implementations were written by Codex. The verifier is specific to this case, including the result that the planned support floor was missed.
 
 ## What this changes
 

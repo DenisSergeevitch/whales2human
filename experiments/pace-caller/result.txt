@@ -1,0 +1,29 @@
+21 rows flagged by the project, 36 at 1.4 s or slower, flagged but faster: 0
+21 flagged rows go back to 19 source tracks, farthest match 0.030. Of all 374 matched rows, 64 share a source track with another row
+FLAGGED ROWS THAT SHARE ONE SOURCE TRACK
+   AMAR510.20200408T040213Z 0 pace 1.7151, bearing -110.3 | source track 15142, distance 0.014
+   AMAR510.20200408T040213Z 1 pace 1.6915, bearing -110.0 | source track 15142, distance 0.000
+   AMAR510.20200408T040213Z 2 pace 1.7428, bearing -8.5 | source track 15142, distance 0.030
+Directions: 98% of 292 other matches with a track of their own agree within 20 degrees. Of the flagged, 20 agree within 4, not: AMAR510.20200408T040213Z 2, 105 degrees off
+SCORED WHALES THAT GO WITH THE FLAGGED ROWS
+   AMAR510.20200402T042211Z 0 1.7954 flagged | earlier: [('AMAR510.20200402T030213Z', '0.4076', False), ('AMAR510.20200402T032211Z', '0.5569', False)]
+   AMAR510.20200402T050211Z 0 0.4407 not flagged | earlier: [('AMAR510.20200402T042211Z', '1.7954', True)]
+   AMAR510.20200402T052211Z 0 0.4194 not flagged | earlier: [('AMAR510.20200402T042211Z', '1.7954', True)]
+   AMAR510.20200621T094211Z 1 1.6910 not flagged | earlier: [('AMAR510.20200621T092211Z', '1.7236', True)]
+CHANGE OF THE ERROR IN %, 97.5% RANGE
+published: 1203 rows, 543 scored | earlier whales beyond instruments -24.8 (-48.2 to +10.6) | instruments +1.5 (+0.2 to +3.9) | Hatteras -41.4 (-54.7 to -21.9) | Virginia -8.8 (-50.6 to +52.0)
+flagged out: 1182 rows, 539 scored | earlier whales beyond instruments -28.9 (-42.9 to -13.1) | instruments +2.8 (+0.6 to +5.8) | Hatteras -41.6 (-56.2 to -20.7) | Virginia -11.5 (-30.2 to +7.0)
+only the 18 with a source track of their own out: 1185 rows, 539 scored | earlier whales beyond instruments -28.4 (-42.5 to -12.6) | instruments +2.6 (+0.5 to +5.4) | Hatteras -41.3 (-55.8 to -20.3) | Virginia -10.8 (-29.6 to +7.6)
+all at 1.4 s or slower out: 1167 rows, 539 scored | earlier whales beyond instruments -30.1 (-44.2 to -13.8) | instruments +2.8 (+0.6 to +5.8) | Hatteras -41.8 (-57.3 to -19.5) | Virginia -14.1 (-32.3 to +4.7)
+placebo: 21 farthest at Hatteras out, flagged rows kept: 1182 rows, 537 scored | earlier whales beyond instruments -24.2 (-49.4 to +13.6) | instruments +2.1 (-2.4 to +7.5) | Hatteras -42.3 (-56.8 to -19.6) | Virginia -7.5 (-51.4 to +57.4)
+placebo: 21 farthest others at Virginia out, flagged rows kept: 1182 rows, 531 scored | earlier whales beyond instruments -23.7 (-50.0 to +19.3) | instruments +1.7 (-1.3 to +5.8) | Hatteras -41.6 (-55.0 to -22.1) | Virginia -7.7 (-52.6 to +63.8)
+placebo: 36 farthest at Hatteras out, flagged rows kept: 1167 rows, 529 scored | earlier whales beyond instruments -23.0 (-47.0 to +12.7) | instruments +1.0 (-6.6 to +10.8) | Hatteras -40.5 (-54.0 to -22.6) | Virginia -7.0 (-49.2 to +54.9)
+placebo: 36 farthest others at Virginia out, flagged rows kept: 1167 rows, 523 scored | earlier whales beyond instruments -21.9 (-49.0 to +23.5) | instruments +1.9 (+0.0 to +5.2) | Hatteras -41.6 (-54.4 to -23.3) | Virginia -4.4 (-50.8 to +70.6)
+one flagged row out, AMAR510.20200402T042211Z: 1202 rows, 540 scored | earlier whales beyond instruments -37.8 (-53.8 to -15.8) | instruments +4.0 (-0.1 to +10.0) | Hatteras -43.4 (-59.7 to -19.5) | Virginia -32.2 (-57.6 to +7.0)
+one scored whale out, AMAR510.20200402T042211Z 0: 1203 rows, 542 scored | earlier whales beyond instruments -28.2 (-49.2 to +11.3) | instruments +3.3 (-0.1 to +8.5)
+one scored whale out, AMAR510.20200402T050211Z 0: 1203 rows, 542 scored | earlier whales beyond instruments -28.3 (-49.9 to +1.1) | instruments +1.5 (+0.1 to +3.8)
+one scored whale out, AMAR510.20200402T052211Z 0: 1203 rows, 542 scored | earlier whales beyond instruments -28.7 (-50.0 to +0.2) | instruments +1.5 (+0.1 to +3.8)
+one scored whale out, AMAR510.20200621T094211Z 1: 1203 rows, 542 scored | earlier whales beyond instruments -17.1 (-38.7 to +12.4) | instruments +0.4 (-0.0 to +1.4)
+60 degrees or more, 45 min or less (95%): published: 1203 rows, 122 scored | earlier whales beyond instruments -1.2 (-3.1 to -0.2) | instruments +4.4 (+0.8 to +12.4)
+60 degrees or more, 45 min or less (95%): flagged out: 1182 rows, 121 scored | earlier whales beyond instruments +0.3 (-0.1 to +1.2) | instruments +3.0 (-0.0 to +9.7)
+60 degrees or more, 45 min or less (95%): all slow out: 1167 rows, 121 scored | earlier whales beyond instruments +1.3 (-0.1 to +4.8) | instruments +3.0 (-0.0 to +9.8)
