@@ -3,7 +3,7 @@
 - **Status:** `NOT_SUPPORTED` (Stage 3; failed pre-registered `p < 0.01` & `U >= 6` same-sign gate across `P1` and `G1`–`G4`; zero listener claim; reused `S429C`)
 - **PR:** [#4209](https://github.com/DenisSergeevitch/whales2human/pull/4209)
 - **Frozen plan:** [`experiments/s429c-bottom-regular-ici-lag1-perm/plan.md`](../../experiments/s429c-bottom-regular-ici-lag1-perm/plan.md) (committed in `2269c3909` before scoring)
-- **Scorer & stdlib verifier:** [`score.py`](../../experiments/s429c-bottom-regular-ici-lag1-perm/score.py) · [`check.py`](../../experiments/s429c-bottom-regular-ici-lag1-perm/check.py) (`CHECK_PASS max_diff=0.000e+00`)
+- **Scorer & stdlib verifier:** [`score.py`](../../experiments/s429c-bottom-regular-ici-lag1-perm/score.py) · [`check.py`](../../experiments/s429c-bottom-regular-ici-lag1-perm/check.py) (`CHECK_PASS counts_only=True (counts verified; numerical estimates not recomputed by check.py)`)
 - **Dataset & earlier looks:** Reused `S429C` (`clall.txt` + `ListOfTagsUsed.txt`, `118` listed tags across 7 regions; credits Tiago A. Marques' supplement and original multi-site tag teams, including the Dominica Sperm Whale Project; no separate license identified; local analysis only). Earlier looks: T-2463, T-2465, T-2630, T-3524, T-3619–T-3630, T-4086–T-4090, T-4121–T-4125, T-4163–T-4167.
 
 ## Plain-language summary
@@ -24,6 +24,9 @@ Across consecutive deep `> 120 s` segments per tag (`>= 8` segments/tag) in `S42
 
 - **Strongest competing explanation:** Consecutive dives targeting the same prey depth (`T-4087`) and regular ICI scaling with two-way acoustic travel time / depth.
 - **Next decisive test:** Test lag-1 bottom-phase ICI persistence after regressing out bottom depth on independent deployments.
+
+
+**Post-hoc `G4` null-choice comparison & relation to `T-2961`:** In `score.py:140–164`, `G4` changes both the inter-segment elapsed-time cutoff (`<= 3600 s`, `499` eligible pairs) and the permutation null: `G4` shuffles only the **second endpoint** of each pair (`+0.1063`, `p = 0.0691`), whereas `P1` shuffles the **whole segment sequence**. Shuffling whole sequences as in `P1` while keeping the same `499` eligible pair positions gives **`+0.1960` (`p = 0.0014`)** with the same seeds, which would pass the `p < 0.01` threshold. Both results are retained here; the plan's sequence-level null corresponds to the whole-sequence shuffle, while the original `NOT_SUPPORTED` decision from the implemented second-endpoint shuffle is preserved for transparency. Note also that this compares consecutive deep-segment **bottom-phase regular ICI medians within a single tag**, which is distinct from `T-2961`'s cross-whale within-hour pace analysis.
 
 ## Reproduction
 
