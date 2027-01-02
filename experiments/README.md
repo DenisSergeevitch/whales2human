@@ -76053,3 +76053,19 @@ done < "$D/ranges.txt"
 ```
 
 Each audio digest covers the indicated byte range, inclusive, without the WAV header. The text digest covers the full museum export. Verification is automatic. No manual choices after download. Expect four scored minutes and 194 marks. Mean hit fractions are 1.00000 on ONECAT, 0.05544 on S70, 0.08968 swapped, 0.07134 pooled and `failed`. For all misses add `--details`. Each mark gives label, observed millisecond from the start of the minute, predicted S70 millisecond and binary scores in the order of the test summary keys. Fitted lines print intercept in ms and slope in units of 0.5 ms/s.
+
+For the 2 January 2027 post-score diagnostic, reuse the verified ranges and the same environment. The four scored S70 regions begin 35 s into each padded range. Expect 599, 1362, 1679 and 1745 hits, each out of 27000.
+
+```sh
+"$P" -I - "$D" <<'PY'
+from pathlib import Path
+from runpy import run_path
+import sys
+m = run_path("experiments/monaco_listen.py")
+files = m["inventory"](Path(sys.argv[1]), False)
+for i in (1, 2, 4, 5):
+    hits = m["detect"](files[2*i])[35000:62000]
+    assert len(hits) == 27000
+    print(i, int(hits.sum()), len(hits), round(100 * hits.mean(), 4))
+PY
+```
