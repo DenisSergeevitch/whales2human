@@ -158,3 +158,21 @@ python3 -IB experiments/last-turn/score.py score "$D"
 ```
 
 Python 3.13, numpy 2.5.3. Data: field recordings by the Dominica Sperm Whale Project.
+## After the score, chosen on 2 January 2027
+*Written and committed after [output.txt](output.txt) was read and before any of the checks below ran.* The score says: first count **undecided** (`renamed` p .005, `repaired` .027, `without` .44), second count **no quick excess detected** (p .67), limit **copies in 10% of codas or more, and pulls of half the way, are excluded**. Everything here can weaken or limit that. None of it can turn a count into "holds".
+
+| Check | Weakness it aims at | What it would mean |
+| --- | --- | --- |
+| 1. The limit again with other worlds (new seed), for caps of 0.2, 0.1 and none | 100 worlds of each share, and a cap chosen by us | Another limit under one of them: the page gives the range and not the one number |
+| 2. The limit without each of the 13 dates, worlds without that date too | One date | The same |
+| 3. Worlds that keep the shared drift over blocks of three, of two, and none at all (codas dealt anew) | The made-up drift may be too coarse or too strong | The same |
+| 4. Copies with a scatter of 0, 0.1 and 0.2 in log length in place of 0.04 | Real copies may be untidy | Says for which copies the limit holds |
+| 5. The local move in blocks of two and of eight, in the real table and in the worlds | Four turns are CodaLab's choice | The limit and the first count under another move |
+| 6. The gain with three other seeds, with 200 new worlds, and with worlds that keep the drift over blocks of three and two | The plan names a faster drift as the rival of "holds" | If `renamed` and `repaired` are no longer low, a faster drift is enough for what they show |
+
+Checks 1 to 5 use 100 worlds for each share of copies (5, 10, 15, 20, 30%) and 200 without an answer, with 99 moves, and the rule for the limit as planned. In checks 5 and 6 each line is read against 200 worlds, so a p near .05 has an error of .03 (two standard errors). We expect 1 and 2 to stay near 10%, and the limit to rise with an untidier copy.
+
+```sh
+python3 -IB experiments/last-turn/attack.py limit "$D"    # checks 1 to 5
+python3 -IB experiments/last-turn/attack.py gain "$D"     # checks 5 and 6
+```
