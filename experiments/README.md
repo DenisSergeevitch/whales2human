@@ -75960,6 +75960,13 @@ python3 -I experiments/norway-trains/fragments.py Supplement_data.csv
 
 Expect for the copies 1,600, 1,478, 1,478, 3,018, 37 and 5,042 changed rows with the [six checksums of the plan](norway-trains/plan.md#copies), and then `7,466 regular trains, 1,478 doubtful, 434 of them a single click`. How to run one command again stands [on the page](norway-trains/README.md#use-it).
 
+[T-5512 · The same fragments in S2648R](norway-trains/overlap.md) · [Plan](norway-trains/overlap-plan.md) · [Counts](norway-trains/overlap.txt). Python 3.11+, standard library. The second table is the credited extract in this repository. The optional [T-4062 and T-4069 comparison](norway-trains/after_buzz.py) needs NumPy.
+
+```sh
+python3 -I experiments/norway-trains/overlap.py Supplement_data.csv  # 1462/1462 fragments, 0 at either shift
+python3 -I experiments/norway-trains/test_overlap.py                 # three tests
+```
+
 ## Does the caller label improve a rise forecast?
 
 [T-5685](../theories/current/rise-attribution.md) · [#5685](https://github.com/DenisSergeevitch/whales2human/pull/5685) · @khakhulin with OpenAI Codex.
