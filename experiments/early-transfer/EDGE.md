@@ -1,0 +1,7 @@
+# A change at 50 ms in clip 13
+
+2 January 2027 · after the [local peak check](audio.txt). Only 140b/13 rows 5 then 6 changed sides at 50 ms. None changed the class reading. All four marks passed, but the acoustic path is unknown. I have not examined the offsets or tested other readings of this pair. Do not select new windows or update the scores.
+
+For all nine pairs report signed A2 minus Y1 minus 50 ms on the marks and on the two strongest differences from [AUDIO.md](AUDIO.md), one per mark. Show how far each peak moved from its mark. As a sensitivity, replace the largest by the **earliest** absolute difference at least half the largest in the same central window, then by the earliest at least a quarter. Count which pairs can cross the boundary if both marks independently move by up to 2 ms (closed, watch the strict cutoff). This last check covers the entire windows in continuous time. It does not assert an error distribution. A pair that changes sides does not support a robust 50 ms decision. Check whether every primary 140b pair in the narrow subset has clipping.
+
+For the transfer verify each issuance independently from parsed calls by retrospective enumeration of predecessors and direct inequalities on absolute timestamps. Recompute the single-gap reading with ordered cut points. Censor all clicks after Y1+150 ms for each issued opportunity, preserving earlier calls, and require the features and predictions to be unchanged. Original annotation including identities and row inclusion can still depend on the future.

@@ -1063,6 +1063,8 @@ python3 -I experiments/search-after-chase/score.py ../Supplement_data.csv --rows
 
 [T-3775 · The sign of a dive response](../theories/current/dive-sign.md) · [Plan](dive-sign/plan.md) · [Results](dive-sign/result.txt). Run `python3 -I experiments/dive-sign/paths.py` and `python3 -I experiments/dive-sign/check.py` with no inputs. The forward tree and separate risk calculation agree on both horizons. Four mechanisms share all 23,700 recorded probabilities.
 
+[T-5543 · Timing on three other dates](early-transfer/README.md) · [#5929](https://github.com/DenisSergeevitch/whales2human/pull/5929) · [Result](../theories/failed/early-transfer.md). Substituting a midpoint with the fitted forecast unchanged.
+
 ## T-5543 Does another whale's call tell the type of the next call beyond the caller's own last call?
 
 [Page](../theories/failed/own-last-type.md), [plan](own-last-type/plan.md), [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). `$D` holds `sperm-whale-dialogues.csv` and `DominicaCodas.csv` of [S01](../SOURCES.md#s01-dominica-dialogues) and the table of [S19A](../SOURCES.md#s19a-retagged-deployment) as `retag.csv`. Needs numpy 2.5.3 and scikit-learn 1.9.1, `check.py` only numpy. Run from the root of the repository.

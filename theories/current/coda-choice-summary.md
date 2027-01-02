@@ -51,6 +51,8 @@ A *coda* is a short sequence of clicks. Some studies group codas by count alone.
 
 ## Which prediction are you testing?
 
+**Could the timing measurement change this prediction?** In [a transfer to three other dates](../failed/early-transfer.md), the lag between the starts and the 50 ms window fixed all seven class readings. In a wider window knowing which side of 50 ms the second click fell on reproduced all 14 class forecasts. Check the possible prediction shifts before grading a new set of recordings.
+
 At a later decision point, [T-3148](sixth-after-six.md) asks whether B continues after click five. Adding whether A reached six to B’s prefix and history reduced mean squared error by .000165 on seven reused dates, below the .005 target. When [only marks visible on one recorder](sixth-selection.md) were used, adding A raised error by .002517. The sign depends on disputed credit and an incomplete interval series.
 
 [Conditioning on recording and previous count](sixth-context.md) leaves only five groups in which the number of joint sixths can change.

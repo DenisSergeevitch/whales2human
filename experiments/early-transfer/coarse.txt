@@ -1,0 +1,23 @@
+errors and ceiling ms: measured class, two bins, shift, measured log, two bins, shift
+sw103a002 3161 3162 roles 2 3 A gaps 1 after onset ms 86.8884 100 ms before Y2 True
+measured gap minus nearest boundary ms 4.5061 feasible True
+middle gap minus nearest boundary ms -19.8823 feasible True
+early gap minus nearest boundary ms 34.7983 feasible True
+late gap minus nearest boundary ms 5.1177 feasible True
+Focal 0.0 0.0 same Bout True
+3161 within 2 ms False False
+3162 within 2 ms False False
+103a n 5 late 2 changed 0
+103a 38.23567 38.23567 0.00000 37.88368 37.51955 0.64489
+sw140b_Coda_12 5 4 roles 2 1 A gaps 1 after onset ms 88.075537 100 ms before Y2 True
+measured gap minus nearest boundary ms -14.8705 feasible True
+middle gap minus nearest boundary ms -40.4460 feasible True
+early gap minus nearest boundary ms 14.2346 feasible True
+late gap minus nearest boundary ms -15.4460 feasible True
+140b n 9 late 5 changed 0
+140b 53.98413 53.98413 0.00000 56.96696 56.68367 0.89325
+143a n 0 late 0 changed 0
+140a n 2 late 2 changed 0
+140a 52.44938 52.44938 0.00000 50.43736 51.14292 0.70556
+with 140b 46.10990 46.10990 0.00000 47.42532 47.10161 0.76907
+with 140a 45.34253 45.34253 0.00000 44.16052 44.33124 0.67522
