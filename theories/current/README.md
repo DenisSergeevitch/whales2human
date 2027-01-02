@@ -8,6 +8,7 @@
 
 These are open questions. Each page proposes a test. No result has been counted from the proposed future sample.
 
+[T-5595 · Does the form of a coda tell who calls next?](next-caller-form.md) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · A published score of .607 comes back at .600, and at .602 with the other whales' calls moved. Inside one caller and recording .542 is left, undecided.
 [How much of a rapid series could precede the next voice?](fast-entries.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Two of three remaining starts predate the ending. [Short gaps and their order lost as forecasts](../failed/fast-four.md); no near-reversal at comparable wearer timing.
 
 [T-5598 · Would our widest listener test have shown a whale that answers?](own-minute.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598) · About half of an answer of 10 m a minute. Of the 21 limits of T-1667, 8 hold for it, 11 fall and 2 could not be tried. Planned verdict undecided. An audit, no claim about whales.
@@ -108,6 +109,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 These pages cover selected studies. Follow the links to the original comparisons and check [later work](../../LOG.md). For other questions, try the [map of failed predictions](../failure-map.md). Coordinate new guides in [#2704](https://github.com/DenisSergeevitch/whales2human/issues/2704). Before you send one, [look up its numbers](../../tools/guide-numbers.md) on the pages it links.
 
 ## Open tracks
+
+[T-5599 · Does the coda finder hide whales that start calling together off Hawaii?](overlap-loss.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) · No, not enough to matter: for callers less than 4 degrees apart it finds planted joint starts 0.93 times as often (0.87 to 0.99) as planted starts 3 to 10 s apart. Below 0.75 it could hide joining of the tags' size. A check of an instrument, no claim about whales.
 
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.
 
