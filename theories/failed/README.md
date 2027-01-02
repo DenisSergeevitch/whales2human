@@ -97,6 +97,8 @@
 
 [T-5354 · Are quiet clicks marked late?](quiet-midpoint.md) · [#5354](https://github.com/DenisSergeevitch/whales2human/pull/5354) · Neither array supported a 2 ms delay.
 
+[T-5866 · Which early waveform belongs to this click?](early-copy.md) · [#5866](https://github.com/DenisSergeevitch/whales2human/pull/5866) · 5/15 hits against 2/15 shifted, 15/15 planted and 5/15 with a shared planted shape. The target was nine.
+
 [T-5034 · Bearing scatter](bearing-scatter.md) · [#5034](https://github.com/DenisSergeevitch/whales2human/pull/5034). Extra deviations of 0.082° and 0.034° fell short of 0.2° at two arrays.
 
 [T-5516 · Four-buoy windows without B annotations](automatic-windows.md) · [#5516](https://github.com/DenisSergeevitch/whales2human/pull/5516) · @ivanbaluta · The automatic search matched 13 of 99 original windows. Shifting C by four seconds produced more windows than the unshifted search.

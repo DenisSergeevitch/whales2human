@@ -1,0 +1,60 @@
+row 3 flagged [] nearby marks [0, 0, 0, 0, 0]
+  real hits 1 rank intervals [(5, 5), (3, 3), (4, 4), (3, 3), (1, 1)]
+   mean same, other, excess 0.376030 0.383867 -0.007837
+   click 1 self lag 200 best candidate 4 scores 0.27352 0.36972 0.39026 0.40164 0.37572
+   click 2 self lag 175 best candidate 5 scores 0.31900 0.39211 0.39843 0.38083 0.40667
+   click 3 self lag 175 best candidate 5 scores 0.32991 0.44498 0.40949 0.43724 0.47662
+   click 4 self lag 174 best candidate 5 scores 0.34583 0.40062 0.41188 0.40963 0.42160
+   click 5 self lag 174 best candidate 5 scores 0.28383 0.36617 0.36127 0.35513 0.39541
+   post hoc: joint best hits [0] better than true 94 largest self correlation 0.409634020
+   assignment counts [(0, 24), (1, 72), (2, 24)]
+  shift hits 1 rank intervals [(2, 2), (5, 5), (3, 3), (1, 1), (4, 4)]
+   mean same, other, excess 0.327694 0.356677 -0.028983
+  copy hits 5 rank intervals [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+   mean same, other, excess 0.999992 0.839941 0.160051
+  smooth hits 5 rank intervals [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+   mean same, other, excess 0.988268 0.854802 0.133466
+  common hits 0 rank intervals [(3, 3), (2, 2), (5, 5), (5, 5), (3, 3)]
+   mean same, other, excess 0.774791 0.775012 -0.000221
+row 5 flagged [2, 3] nearby marks [0, 0, 0, 0, 0]
+  real hits 2 rank intervals [(2, 2), (1, 1), (1, 1), (5, 5), (2, 2)]
+   mean same, other, excess 0.438219 0.433445 0.004773
+   click 1 self lag 164 best candidate 2 scores 0.44598 0.47672 0.39643 0.40253 0.42573
+   click 2 self lag 170 best candidate 2 scores 0.50469 0.53187 0.48991 0.48193 0.49013
+   click 3 self lag 197 best candidate 3 scores 0.35064 0.34701 0.37068 0.34775 0.33154
+   click 4 self lag 177 best candidate 2 scores 0.43367 0.49480 0.42267 0.37161 0.42382
+   click 5 self lag 170 best candidate 2 scores 0.46785 0.49037 0.44144 0.44928 0.47095
+   post hoc: joint best hits [3] better than true 41 largest self correlation 0.531870175
+   assignment counts [(0, 24), (1, 72), (2, 24)]
+  shift hits 0 rank intervals [(4, 4), (3, 3), (2, 2), (2, 2), (2, 2)]
+   mean same, other, excess 0.492459 0.425006 0.067453
+  copy hits 5 rank intervals [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+   mean same, other, excess 0.999990 0.663960 0.336030
+  smooth hits 5 rank intervals [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+   mean same, other, excess 0.969171 0.697530 0.271641
+  common hits 2 rank intervals [(1, 1), (2, 2), (5, 5), (1, 1), (5, 5)]
+   mean same, other, excess 0.785412 0.785740 -0.000328
+row 4 flagged [] nearby marks [0, 0, 0, 0, 0]
+  real hits 2 rank intervals [(2, 2), (1, 1), (1, 1), (3, 3), (3, 3)]
+   mean same, other, excess 0.373003 0.346467 0.026536
+   click 1 self lag 170 best candidate 2 scores 0.39743 0.44085 0.32477 0.32729 0.34377
+   click 2 self lag 170 best candidate 2 scores 0.31645 0.34602 0.31894 0.31615 0.29615
+   click 3 self lag 197 best candidate 3 scores 0.35274 0.48591 0.51436 0.46953 0.46920
+   click 4 self lag 172 best candidate 5 scores 0.29314 0.31831 0.36262 0.32894 0.37612
+   click 5 self lag 165 best candidate 2 scores 0.30182 0.33655 0.23358 0.24544 0.27827
+   post hoc: joint best hits [1] better than true 15 largest self correlation 0.514360096
+   assignment counts [(0, 36), (1, 54), (2, 24), (3, 6)]
+  shift hits 1 rank intervals [(4, 4), (5, 5), (2, 2), (3, 3), (1, 1)]
+   mean same, other, excess 0.312417 0.313306 -0.000889
+  copy hits 5 rank intervals [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+   mean same, other, excess 0.999998 0.564583 0.435415
+  smooth hits 5 rank intervals [(1, 1), (1, 1), (1, 1), (1, 1), (1, 1)]
+   mean same, other, excess 0.974450 0.614425 0.360025
+  common hits 3 rank intervals [(1, 1), (1, 1), (2, 2), (1, 1), (4, 4)]
+   mean same, other, excess 0.708846 0.708796 0.000050
+joint [(0, 20736), (1, 155520), (2, 428544), (3, 552960), (4, 380160), (5, 152064), (6, 34560), (7, 3456)] at least observed 190080 of 1728000
+real [('all_rivals', 3), ('hits', 5), ('restricted', 13), ('restricted_hits', 5), ('tied', 0), ('unflagged', 13)] omit rows 3,5,4 [4, 3, 3]
+shift [('all_rivals', 2), ('hits', 2), ('restricted', 13), ('restricted_hits', 2), ('tied', 0), ('unflagged', 13)] omit rows 3,5,4 [1, 2, 1]
+copy [('all_rivals', 13), ('hits', 15), ('restricted', 13), ('restricted_hits', 13), ('tied', 0), ('unflagged', 13)] omit rows 3,5,4 [10, 10, 10]
+smooth [('all_rivals', 13), ('hits', 15), ('restricted', 13), ('restricted_hits', 13), ('tied', 0), ('unflagged', 13)] omit rows 3,5,4 [10, 10, 10]
+common [('all_rivals', 5), ('hits', 5), ('restricted', 13), ('restricted_hits', 5), ('tied', 0), ('unflagged', 13)] omit rows 3,5,4 [5, 3, 2]
