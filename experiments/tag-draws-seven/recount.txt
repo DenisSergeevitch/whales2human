@@ -1,0 +1,98 @@
+tag-draws-seven recount
+RF world=L50a set=A ref=matched found=93/2000 run=93 same
+RF world=L50a set=A ref=W0 found=110/2000 more=49 fewer=32 run=110 run_split=(49, 32) same
+RF world=L50a set=A ref=W1 found=87/2000 more=25 fewer=31 run=87 run_split=(25, 31) same
+RF world=L50a set=B ref=matched found=95/2000 run=95 same
+RF world=L50a set=B ref=W0 found=126/2000 more=59 fewer=28 run=126 run_split=(59, 28) same
+RF world=L50a set=B ref=W1 found=97/2000 more=39 fewer=37 run=97 run_split=(39, 37) same
+RF world=L50b set=A ref=matched found=85/2000 run=85 same
+RF world=L50b set=A ref=W0 found=107/2000 more=44 fewer=22 run=107 run_split=(44, 22) same
+RF world=L50b set=A ref=W1 found=95/2000 more=36 fewer=26 run=95 run_split=(36, 26) same
+RF world=L50b set=B ref=matched found=109/2000 run=109 same
+RF world=L50b set=B ref=W0 found=124/2000 more=49 fewer=34 run=124 run_split=(49, 34) same
+RF world=L50b set=B ref=W1 found=97/2000 more=25 fewer=37 run=97 run_split=(25, 37) same
+RF world=L50c set=A ref=matched found=102/2000 run=102 same
+RF world=L50c set=A ref=W0 found=140/2000 more=66 fewer=28 run=140 run_split=(66, 28) same
+RF world=L50c set=A ref=W1 found=126/2000 more=42 fewer=18 run=126 run_split=(42, 18) same
+RF world=L50c set=B ref=matched found=101/2000 run=101 same
+RF world=L50c set=B ref=W0 found=139/2000 more=65 fewer=27 run=139 run_split=(65, 27) same
+RF world=L50c set=B ref=W1 found=112/2000 more=37 fewer=26 run=112 run_split=(37, 26) same
+RF world=L50d set=A ref=matched found=116/2000 run=116 same
+RF world=L50d set=A ref=W0 found=130/2000 more=50 fewer=36 run=130 run_split=(50, 36) same
+RF world=L50d set=A ref=W1 found=106/2000 more=22 fewer=32 run=106 run_split=(22, 32) same
+RF world=L50d set=B ref=matched found=114/2000 run=114 same
+RF world=L50d set=B ref=W0 found=128/2000 more=44 fewer=30 run=128 run_split=(44, 30) same
+RF world=L50d set=B ref=W1 found=101/2000 more=26 fewer=39 run=101 run_split=(26, 39) same
+RF world=L50e set=A ref=matched found=102/2000 run=102 same
+RF world=L50e set=A ref=W0 found=138/2000 more=62 fewer=26 run=138 run_split=(62, 26) same
+RF world=L50e set=A ref=W1 found=105/2000 more=36 fewer=33 run=105 run_split=(36, 33) same
+RF world=L50e set=B ref=matched found=106/2000 run=106 same
+RF world=L50e set=B ref=W0 found=145/2000 more=64 fewer=25 run=145 run_split=(64, 25) same
+RF world=L50e set=B ref=W1 found=118/2000 more=39 fewer=27 run=118 run_split=(39, 27) same
+RF world=L50f set=A ref=matched found=89/2000 run=89 same
+RF world=L50f set=A ref=W0 found=114/2000 more=50 fewer=25 run=114 run_split=(50, 25) same
+RF world=L50f set=A ref=W1 found=91/2000 more=30 fewer=28 run=91 run_split=(30, 28) same
+RF world=L50f set=B ref=matched found=105/2000 run=105 same
+RF world=L50f set=B ref=W0 found=137/2000 more=52 fewer=20 run=137 run_split=(52, 20) same
+RF world=L50f set=B ref=W1 found=98/2000 more=20 fewer=27 run=98 run_split=(20, 27) same
+RF world=L50g set=A ref=matched found=104/2000 run=104 same
+RF world=L50g set=A ref=W0 found=117/2000 more=53 fewer=40 run=117 run_split=(53, 40) same
+RF world=L50g set=A ref=W1 found=87/2000 more=22 fewer=39 run=87 run_split=(22, 39) same
+RF world=L50g set=B ref=matched found=108/2000 run=108 same
+RF world=L50g set=B ref=W0 found=123/2000 more=52 fewer=37 run=123 run_split=(52, 37) same
+RF world=L50g set=B ref=W1 found=98/2000 more=27 fewer=37 run=98 run_split=(27, 37) same
+RF world=L50h set=A ref=matched found=100/2000 run=100 same
+RF world=L50h set=A ref=W0 found=117/2000 more=43 fewer=26 run=117 run_split=(43, 26) same
+RF world=L50h set=A ref=W1 found=90/2000 more=19 fewer=29 run=90 run_split=(19, 29) same
+RF world=L50h set=B ref=matched found=79/2000 run=79 same
+RF world=L50h set=B ref=W0 found=128/2000 more=66 fewer=17 run=128 run_split=(66, 17) same
+RF world=L50h set=B ref=W1 found=93/2000 more=29 fewer=15 run=93 run_split=(29, 15) same
+RF world=L75a set=A ref=matched found=86/2000 run=86 same
+RF world=L75a set=A ref=W0 found=129/2000 more=61 fewer=18 run=129 run_split=(61, 18) same
+RF world=L75a set=A ref=W1 found=100/2000 more=33 fewer=19 run=100 run_split=(33, 19) same
+RF world=L75a set=B ref=matched found=93/2000 run=93 same
+RF world=L75a set=B ref=W0 found=124/2000 more=58 fewer=27 run=124 run_split=(58, 27) same
+RF world=L75a set=B ref=W1 found=90/2000 more=20 fewer=23 run=90 run_split=(20, 23) same
+RF world=L75b set=A ref=matched found=121/2000 run=121 same
+RF world=L75b set=A ref=W0 found=122/2000 more=45 fewer=44 run=122 run_split=(45, 44) same
+RF world=L75b set=A ref=W1 found=113/2000 more=27 fewer=35 run=113 run_split=(27, 35) same
+RF world=L75b set=B ref=matched found=85/2000 run=85 same
+RF world=L75b set=B ref=W0 found=101/2000 more=53 fewer=37 run=101 run_split=(53, 37) same
+RF world=L75b set=B ref=W1 found=83/2000 more=26 fewer=28 run=83 run_split=(26, 28) same
+RF world=L75c set=A ref=matched found=113/2000 run=113 same
+RF world=L75c set=A ref=W0 found=143/2000 more=67 fewer=37 run=143 run_split=(67, 37) same
+RF world=L75c set=A ref=W1 found=113/2000 more=22 fewer=22 run=113 run_split=(22, 22) same
+RF world=L75c set=B ref=matched found=100/2000 run=100 same
+RF world=L75c set=B ref=W0 found=128/2000 more=63 fewer=35 run=128 run_split=(63, 35) same
+RF world=L75c set=B ref=W1 found=98/2000 more=16 fewer=18 run=98 run_split=(16, 18) same
+RF world=L75d set=A ref=matched found=98/2000 run=98 same
+RF world=L75d set=A ref=W0 found=148/2000 more=72 fewer=22 run=148 run_split=(72, 22) same
+RF world=L75d set=A ref=W1 found=126/2000 more=42 fewer=14 run=126 run_split=(42, 14) same
+RF world=L75d set=B ref=matched found=93/2000 run=93 same
+RF world=L75d set=B ref=W0 found=140/2000 more=71 fewer=24 run=140 run_split=(71, 24) same
+RF world=L75d set=B ref=W1 found=109/2000 more=30 fewer=14 run=109 run_split=(30, 14) same
+RF world=L75e set=A ref=matched found=112/2000 run=112 same
+RF world=L75e set=A ref=W0 found=127/2000 more=55 fewer=40 run=127 run_split=(55, 40) same
+RF world=L75e set=A ref=W1 found=97/2000 more=17 fewer=32 run=97 run_split=(17, 32) same
+RF world=L75e set=B ref=matched found=90/2000 run=90 same
+RF world=L75e set=B ref=W0 found=103/2000 more=47 fewer=34 run=103 run_split=(47, 34) same
+RF world=L75e set=B ref=W1 found=81/2000 more=24 fewer=33 run=81 run_split=(24, 33) same
+RF world=L75f set=A ref=matched found=126/2000 run=126 same
+RF world=L75f set=A ref=W0 found=175/2000 more=78 fewer=29 run=175 run_split=(78, 29) same
+RF world=L75f set=A ref=W1 found=135/2000 more=30 fewer=21 run=135 run_split=(30, 21) same
+RF world=L75f set=B ref=matched found=90/2000 run=90 same
+RF world=L75f set=B ref=W0 found=127/2000 more=64 fewer=27 run=127 run_split=(64, 27) same
+RF world=L75f set=B ref=W1 found=101/2000 more=33 fewer=22 run=101 run_split=(33, 22) same
+RF world=L75g set=A ref=matched found=103/2000 run=103 same
+RF world=L75g set=A ref=W0 found=123/2000 more=59 fewer=39 run=123 run_split=(59, 39) same
+RF world=L75g set=A ref=W1 found=97/2000 more=22 fewer=28 run=97 run_split=(22, 28) same
+RF world=L75g set=B ref=matched found=95/2000 run=95 same
+RF world=L75g set=B ref=W0 found=130/2000 more=65 fewer=30 run=130 run_split=(65, 30) same
+RF world=L75g set=B ref=W1 found=93/2000 more=24 fewer=26 run=93 run_split=(24, 26) same
+RF world=L75h set=A ref=matched found=102/2000 run=102 same
+RF world=L75h set=A ref=W0 found=173/2000 more=94 fewer=23 run=173 run_split=(94, 23) same
+RF world=L75h set=A ref=W1 found=143/2000 more=52 fewer=11 run=143 run_split=(52, 11) same
+RF world=L75h set=B ref=matched found=86/2000 run=86 same
+RF world=L75h set=B ref=W0 found=145/2000 more=83 fewer=24 run=145 run_split=(83, 24) same
+RF world=L75h set=B ref=W1 found=110/2000 more=38 fewer=14 run=110 run_split=(38, 14) same
+recount: 96 of 96 readings the same
