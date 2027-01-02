@@ -12,6 +12,8 @@
 
 [T-4607 - Atlantic echo geometry and 1-to-1 assignment audit](atlantic-echo-assign/results.md) - [#5664](https://github.com/DenisSergeevitch/whales2human/pull/5664) - [Frozen plan](atlantic-echo-assign/plan.md), [summary](atlantic-echo-assign/summary.txt). Reproduces `#5251` (333/736 vs 236/736) and evaluates `#5447` per-echo geometry with within-window 1-to-1 maximum bipartite matching (413/736 vs 284/736, +17.527 pp, MATCH_GAIN_SURVIVES; backing unchanged at -4.024 pp lower bound, JOINT_VERDICT INCONCLUSIVE). Run `python3 -I experiments/atlantic-echo-assign/analyze.py --no-write` and `python3 -I experiments/atlantic-echo-assign/recount.py` (Python 3.11+ standard library, reads pinned Git blobs or optional `$WHALES_DATA_DIR`).
 
+[T-5592, Audit of the single-microphone twice <= 0.5 judge](four-regions-judge-audit/results.md), [#5670](https://github.com/DenisSergeevitch/whales2human/pull/5670): [Frozen plan](four-regions-judge-audit/plan.md) (`211296ca49`), [summary](four-regions-judge-audit/summary.txt). Run `python3 -I -B experiments/four-regions-judge-audit/analyze.py --no-write` and independently `python3 -I -B experiments/four-regions-judge-audit/recount.py` (Python 3 stdlib only, no cross-imports). Expect `0` diff on `summary.txt` (151,415 bytes, 659 lines) and `636/636` verified data lines (`100.0%`, `0` skipped, `0` mismatches).
+
 [T-158 · The partner changes with the day](partner-identity/README.md) · [#5663](https://github.com/DenisSergeevitch/whales2human/pull/5663) · [Plan](partner-identity/plan.md) · [Counts](partner-identity/results.txt)
 
 [T-5688 - ESTOC Canary Islands 24-minute blind intake pilot](estoc-canary-intake/results.md), [#5688](https://github.com/DenisSergeevitch/whales2human/pull/5688) - Blind 24-date intake audit of EMSO-ERIC and PLOCAN ESTOC (256 kHz / 24-bit, CC-BY-4.0): `LOW_YIELD_ARCHIVE` (0/24 prespecified sperm whale trains, `RIFF ChunkSize = 8` on 24/24 WAVs). [Plan](estoc-canary-intake/plan.md), [Manifest](estoc-canary-intake/manifest.csv), [Summary](estoc-canary-intake/summary.txt). Run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --self-test` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py --self-test` (pure CPython 3.11+ stdlib, no audio needed); with the 24 cached slices in `WHALES_DATA_DIR`, run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --no-write` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py` (expect `LOW_YIELD_ARCHIVE` and `129/129`).
@@ -101,6 +103,8 @@
 [T01 · Clock steps](clock-step/README.md) · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · [Plan](clock-step/plan.md) · [Results](clock-step/results/transition.csv). Review 16/24 sample edits flagged as abrupt and eight ambiguous changes.
 
 [T01 · Transient echoes in noise](clock-step/noise-review.md) · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · Can short transients reveal an echo reversal in noisy audio? 154/160 artificial swaps within 1 ms with correct sign. Of 144 controls, 128 stable and 16 insufficient.
+
+[T02 · Pulse continuation or restart](pulse-or-echo/README.md) · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · Can two tags distinguish pulse continuation from a delayed packet? Packet pairing recovered 48/48 clean delayed copies versus 8/48. All 48 masked trains also looked like restarts. Five field links remain unresolved.
 
 [T-5072 · Call order within submergences](still-dive-order/README.md) · [#5532](https://github.com/DenisSergeevitch/whales2human/pull/5532) · [Plan](still-dive-order/plan.md) · [Recount](still-dive-order/check.txt) · One date supplied both orders in disjoint pairs. No two disjoint pairs of opposite order fit one submergence.
 
@@ -9425,6 +9429,8 @@ The optional [null bench](../tools/null-bench.md) measures how often a chance co
 The optional [five questions](../tools/five-questions.md) try your pass rule on made-up answers, your baseline against one constant, and your gain without each date.
 
 The optional [affected-studies lookup](../tools/affected.md) lists the studies that a dataset error may have touched.
+
+**If you change a file that studies share,** [tools/pinned_by.py](../tools/pinned-by.md) lists the programs that pin its old checksum: `python3 -I tools/pinned_by.py --base origin/main`.
 
 The optional [cutoff check](../tools/cutoff-check.md) shows whether a forecast counts the event it predicts.
 
@@ -31414,6 +31420,21 @@ python3 -I -B experiments/follower-share/recount.py | diff experiments/follower-
 ~~~
 
 `check` and `trial` rewrite their files the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
+
+## T-5641 · A second program for the near-follower trial
+
+[T-5641](near-follower-second/README.md) · [Plan](near-follower-second/plan.md), public in `ce4f1c8568` before any program · [Gaps in the text](near-follower-second/gaps.md) · [Count](near-follower-second/count.txt) · [Truth](near-follower-second/truth.txt) · [Trial](near-follower-second/trial.txt) · [Comparison](near-follower-second/compare.txt) · [Compared once more](near-follower-second/pairs.txt) · Programs [second.py](near-follower-second/second.py), [pairs.py](near-follower-second/pairs.py) and [tests](near-follower-second/test_second.py). Written with the programs of T-5622, T-5544 and T-2331 closed. Made-up whales only. Needs numpy; reads the committed tables.
+
+~~~sh
+python3 -I -B experiments/near-follower-second/test_second.py                                 # 16 tests, made-up minutes
+python3 -I -B experiments/near-follower-second/second.py count
+python3 -I -B experiments/near-follower-second/second.py truth
+python3 -I -B experiments/near-follower-second/second.py trial                                # a few minutes
+python3 -I -B experiments/near-follower-second/second.py compare                              # ends with: unique differ 0 of 747, exact mismatches 0, chance allowance 2
+python3 -I -B experiments/near-follower-second/pairs.py | diff experiments/near-follower-second/pairs.txt -
+~~~
+
+Each command rewrites its file the same to the byte (`git status` stays clean). The last command prints nothing. No manual step.
 
 ## T-5622 · Could the near companions exclude a follower?
 
@@ -61163,17 +61184,29 @@ python3 -I experiments/tag-onset-bench/recount.py | diff experiments/tag-onset-b
 
 No output of `diff` means that every cell came out again. Seeds are fixed and stdout does not depend on the number of processes: the committed output was written on 8 threads and a run on 18 processes gave the same lines. `--quick` does not decide a stopping check. Grok wrote the plan, the program and the page from a brief. Claude Code supervised, added `rank.py` and `recount.py` after the run, and corrected three sentences of the page. `recount.py` was written from the plan alone and recounts the census and the readings against zero for studies of all 29 encounters. No band is recounted and no person recounted.
 
+## Real pairs of tags between the bench's two worlds
+
+[T-5677](tag-pair-worlds/README.md) · [Plan](tag-pair-worlds/plan.md), public in `6de9d20457` before any program · [Output](tag-pair-worlds/pairs.txt) · [Tables](tag-pair-worlds/tables.md) · [Recount](tag-pair-worlds/recount.txt) · [One clock error per pair](tag-pair-worlds/clock.txt) · [First output](tag-pair-worlds/pairs.first.txt), before the shift set was corrected · Programs [pairs.py](tag-pair-worlds/pairs.py), [table.py](tag-pair-worlds/table.py), [recount.py](tag-pair-worlds/recount.py), [clock.py](tag-pair-worlds/clock.py) and tests [of the program](tag-pair-worlds/test_pairs.py) and [of the tables](tag-pair-worlds/test_table.py) · @lari4 · [#5677](https://github.com/DenisSergeevitch/whales2human/pull/5677). `pairs.py` needs numpy and reads the committed extract through the bench of T-5605; the recount and the tables are the standard library.
+
+~~~sh
+python3 -I experiments/tag-pair-worlds/test_pairs.py                                          # made-up records, no extract
+python3 -I experiments/tag-pair-worlds/pairs.py measure                                       # writes pairs.txt again, the same bytes
+python3 -I experiments/tag-pair-worlds/test_table.py
+python3 -I experiments/tag-pair-worlds/table.py                                               # writes tables.md again
+python3 -I -B experiments/tag-pair-worlds/recount.py | diff experiments/tag-pair-worlds/recount.txt -
+python3 -I -B experiments/tag-pair-worlds/clock.py | diff experiments/tag-pair-worlds/clock.txt -
+~~~
+
+Under a minute in all. The last two commands print nothing. No manual step.
 ## Power of the stranger reference placed another way than the cues
 
 [T-5741](tag-ref-power/README.md) · [Plan](tag-ref-power/plan.md), public in `03c9a33421` before any program · [Output](tag-ref-power/power.txt) · [Checks](tag-ref-power/checks.txt) · [Tables](tag-ref-power/tables.md) · [Second count](tag-ref-power/recount.txt) · Programs [power.py](tag-ref-power/power.py), [table.py](tag-ref-power/table.py), [recount.py](tag-ref-power/recount.py) and tests [of the program](tag-ref-power/test_power.py) and [of the tables](tag-ref-power/test_table.py) · @lari4 · [#5741](https://github.com/DenisSergeevitch/whales2human/pull/5741). Sits on T-5734 ([#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734)). `power.py`, `test_power.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
 
-~~~sh
 python3 -I experiments/tag-ref-power/test_power.py                                                  # made-up records, no extract
 python3 -I experiments/tag-ref-power/power.py --jobs 6                                              # checks A and B, then the 24 groups; about 35 minutes on a busy machine
 python3 -I experiments/tag-ref-power/test_table.py
 python3 -I experiments/tag-ref-power/table.py --check                                               # tables.md is the print of the outputs
 python3 -I -B experiments/tag-ref-power/recount.py experiments/tag-ref-power/power.txt | diff experiments/tag-ref-power/recount.txt -
-~~~
 
 The last command prints nothing. No manual step.
 
@@ -61181,14 +61214,12 @@ The last command prints nothing. No manual step.
 
 [T-5734](tag-ref-mismatch/README.md) · [Plan](tag-ref-mismatch/plan.md), public in `65dab93cea` before any program · [Output](tag-ref-mismatch/mismatch.txt) · [Checks](tag-ref-mismatch/checks.txt) · [Tables](tag-ref-mismatch/tables.md) · [Second count](tag-ref-mismatch/recount.txt) · [Paired reading](tag-ref-mismatch/paired.txt), added after the results · Programs [mismatch.py](tag-ref-mismatch/mismatch.py), [table.py](tag-ref-mismatch/table.py), [recount.py](tag-ref-mismatch/recount.py), [paired.py](tag-ref-mismatch/paired.py) and tests [of the program](tag-ref-mismatch/test_mismatch.py) and [of the tables](tag-ref-mismatch/test_table.py) · @lari4 · [#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). The programs need numpy.
 
-~~~sh
 python3 -I experiments/tag-ref-mismatch/test_mismatch.py                                            # made-up records, no extract
 python3 -I experiments/tag-ref-mismatch/mismatch.py --jobs 12                                       # four published cells again, then the 40 new ones; about 15 minutes
 python3 -I experiments/tag-ref-mismatch/test_table.py
 python3 -I experiments/tag-ref-mismatch/table.py --check                                            # tables.md is the print of the outputs
 python3 -I -B experiments/tag-ref-mismatch/recount.py experiments/tag-ref-mismatch/mismatch.txt | diff experiments/tag-ref-mismatch/recount.txt -
 python3 -I -B experiments/tag-ref-mismatch/paired.py | diff experiments/tag-ref-mismatch/paired.txt -
-~~~
 
 The two last commands print nothing. No manual step.
 
@@ -75601,6 +75632,8 @@ python3 -I -B experiments/air-gun-minority-tail/recount.py
 
 Expect four passing tests, no difference from the three `cmp` commands and `RECOUNT PASS`. The helper never contacts a remote. In a shallow or partial clone a program that needs an old version stops and names the git command that fetches it. A new study that pins a shared file can add its version to the list in the helper once the file changes.
 
+**Note, 2027-01-02** ([#5665](https://github.com/DenisSergeevitch/whales2human/pull/5665)). [pinned_by.py](../tools/pinned-by.md) now lists such programs before a merge. Of 29 program files changed here, 16 were on main when their shared file changed, and it names all 16 (9 by the rule written beforehand). The other 13 came to main afterwards.
+
 ## T-5505 Do studies that T-3399 did not cover hang on the 12.5 ms steps?
 
 [Result](pacific-steps-later/README.md) · [plan](pacific-steps-later/plan.md) · [#5505](https://github.com/DenisSergeevitch/whales2human/pull/5505). `D` holds S02, S782M, S01 `DominicaCodas.csv`, S03 and S19A, `WORK` is a new folder outside the checkout. Needs numpy and scipy.
@@ -75686,6 +75719,7 @@ python3 -I $A/check.py "$S19"
 
 Expect no output from `diff` with the same numpy version, then `match: 1269 codas, answer HOLDS`.
 
+[T-4571 follow-up · What three partner nulls could have seen](partner-test-sensitivity/README.md) · [plan](partner-test-sensitivity/plan.md) · [program](partner-test-sensitivity/sensitivity.py) · [second route](partner-test-sensitivity/check.py) · [results](partner-test-sensitivity/results.json). Exploratory, reused [S19A](../SOURCES.md#s19a-retagged-deployment). Links of known size planted into made-up data: how small a link T-4571, T-4560 and T-4553 could have found.
 ## OpenWhale v1 structural audit and synthetic filter null
 
 [Plan (frozen before scoring)](openwhale-coda-audit/plan.md), [Results](openwhale-coda-audit/results.md), [Summary](openwhale-coda-audit/summary.txt), [Scorer](openwhale-coda-audit/analyze.py), [Independent recount](openwhale-coda-audit/recount.py) ([#5668](https://github.com/DenisSergeevitch/whales2human/pull/5668)). Standard library only (Python 3.11+). Fetch the two pinned OpenWhale v1 CSVs (`expert.csv`, SHA-256 `f04990179fdc7a223f92126f06fd890723385af310ca9d84881e0d4b80f37143`, and `candidates.csv`, SHA-256 `0e4746bcbe43fe72223e57e7db46643cbf7da5f1e4c625e9835d7dde8171afc1`) outside the repository into `$WHALES_DATA_DIR`, then verify:
