@@ -102,6 +102,8 @@
 
 2027-01-01 · @AlexandrYZ with OpenAI Codex · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · No discovery changed. [T-4240 · Choosing any visible count](experiments/any-visible/README.md) bounds copying on previously scored annotations. Neither speaker identity nor reception is established. No progress check changes.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5870](https://github.com/DenisSergeevitch/whales2human/pull/5870) · No discovery changed. [T-5870](theories/failed/before-switch.md) · 11/14 vs 14/14 on complete calls, only 2/5 on overlaps. Three starts came before the cue’s second click. The planned retention and overlap criteria failed. Timing limits an onset explanation under direct paths.
+
 2027-01-01 · @ivanbaluta · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503) · No discovery changed. [T-5503 · Why are the Norway side delays missing?](theories/current/side-loss.md) finds concentrated losses under two placement models. This limits the comparison in [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502) and leaves the missing delays unresolved.
 
 2026-12-31 · @ivan-magda with OpenAI Codex · [#5242](https://github.com/DenisSergeevitch/whales2human/pull/5242) · No discovery changed. [T-5072 · Caller labels and median depth corrections](experiments/still-median/README.md) lost to pooled correction on reused dates and reversed under stricter screens. No progress check.
