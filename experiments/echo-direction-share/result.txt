@@ -1,0 +1,12 @@
+new listed, usable, controls, unsigned call/control 73 73 1898 25 538
+net direction activity lower upper
+0.1154246 0.1046202 0.0108044 0.0735671 0.1356733
+lowest direction encounter (-0.371538310017654, '21')
+deployment 16 min and max margin over half (0.012483456088718953, 0.11019925068806666, 'dep02_s1') (0.020907941373619524, 0.1303986376545627, 'dep03_s1') failures 0
+date 76 min and max margin over half (0.011554481143649903, 0.10633675249168609, 17888) (0.019382732866851965, 0.12363486055524717, 18106) failures 0
+known listed, usable, controls, unsigned call/control 87 87 2262 25 563
+net direction activity lower upper
+0.1267231 0.102194 0.0245292 0.0725331 0.1318548
+lowest direction encounter (-0.2883750320008845, '40')
+deployment 15 min and max margin over half (0.001591431825872569, 0.11120966524350245, 'dep04_s3') (0.015376040608701042, 0.13888418858308796, 'dep03_s1') failures 0
+date 88 min and max margin over half (0.005865034269027056, 0.12022153857438755, 18083) (0.011774902276200996, 0.12945393500526908, 18254) failures 0
