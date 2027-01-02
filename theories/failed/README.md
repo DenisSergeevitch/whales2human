@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5958 · Uniform stretch restores half-millisecond agreement in only 6 of 113 missed pairs](uniform-stretch.md) · [#5958](https://github.com/DenisSergeevitch/whales2human/pull/5958) · A constant shift fits all click positions in 318 of 431 pairs. A uniform stretch raises that to 324, even allowing any positive slope. Have two readers mark direct arrivals independently and check whether the remaining failures cluster at particular pulse components.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
