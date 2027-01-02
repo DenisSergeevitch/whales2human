@@ -6,7 +6,7 @@ Open the [WhaleWay Mediterranean mission report](https://www.longitude181.org/wp
 
 ## Run from the repository root
 
-Use Bash with Python 3.12.3, PyMuPDF 2.3 (MuPDF 1.28.7) and NumPy 2.6.0 as tested. Replace the filename with your local path. Both comparisons should be empty.
+Use Bash with Python 3.12.3, PyMuPDF 2.3 (MuPDF 1.28.7) and NumPy 2.6.0 as tested. Replace the filename with your local path. Both comparisons should be empty. The cross-check should print `Anchors, counts, gaps and durations agree.`.
 
 ```bash
 set -eo pipefail
@@ -14,6 +14,7 @@ report="../longitude181-2025.pdf"
 d=experiments/trio-clock
 python3 -I -B "$d/panel.py" "$report" | diff -u "$d/panel.txt" -
 python3 -I -B "$d/surface.py" | diff -u "$d/surface.txt" -
+python3 -I -B "$d/verify.py" "$report"
 ```
 
 ## Manual checks
