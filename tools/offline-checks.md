@@ -22,6 +22,7 @@ Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout ru
 - `tools/test_as_published.py`
 - `tools/test_audio_overlap.py`
 - `tools/test_audio_coverage.py`
+- `tools/test_target_search.py`
 - `tools/test_blinded_pilot.py`
 - `tools/test_borrowed_faults.py`
 - `tools/test_cards.py`
