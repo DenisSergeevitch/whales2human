@@ -1,0 +1,5 @@
+pace     #5687: 16531 cases (published 16531) on 303 recorder-days, 14618 at Blake Escarpment; both recorders: 481 changes on 12 days, by the rule of four minutes 236 on 12
+bearing  #5691: 19569 cases (published 19569) on 345 recorder-days, 16755 at Blake Escarpment; both recorders: 490 changes on 12 days, by the rule of four minutes 247 on 12
+height   #5699: 19117 cases (published 19117) on 338 recorder-days, 16531 at Blake Escarpment; both recorders: 490 changes on 12 days, by the rule of four minutes 247 on 12
+loud     #5697: 19117 cases (published 19117) on 338 recorder-days, 16531 at Blake Escarpment; both recorders: 490 changes on 12 days, by the rule of four minutes 247 on 12
+count    #5695: 19569 cases (published 19569) on 345 recorder-days, 16755 at Blake Escarpment; both recorders: 492 changes on 12 days, by the rule of four minutes 248 on 12

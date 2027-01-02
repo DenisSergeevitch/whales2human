@@ -1,0 +1,26 @@
+pace #5687
+   last change less next change, slopes: +0.005 (-0.015 to +0.027)
+   the same over the real part: +0.006 (-0.020 to +0.035)
+   ruler with another whale of the same minute on the second recorder: -0.028 (-0.131 to +0.064), 820 changes on 10 days
+   an answer 60 s later: the slope on the present change sees -0.36 of it (10668 cases)
+   an answer 30 s later: the slope on the present change sees 0.26 of it (10668 cases)
+   an answer 10 s later: the slope on the present change sees 0.67 of it (10668 cases)
+bearing #5691
+   last change less next change, slopes: -0.006 (-0.023 to +0.012)
+   the same over the real part: -0.010 (-0.042 to +0.021)
+   ruler with another whale of the same minute on the second recorder: +0.103 (-0.011 to +0.263), 848 changes on 10 days
+height #5699
+   last change less next change, slopes: +0.011 (-0.005 to +0.029)
+   the same over the real part: +0.028 (-0.013 to +0.081)
+   ruler with another whale of the same minute on the second recorder: +0.115 (+0.022 to +0.212), 848 changes on 10 days
+loud #5697
+   last change less next change, slopes: +0.004 (-0.011 to +0.020)
+   the same over the real part: +0.008 (-0.024 to +0.044)
+   ruler with another whale of the same minute on the second recorder: +0.041 (-0.002 to +0.115), 848 changes on 10 days
+   an answer 60 s later: the slope on the present change sees -0.37 of it (12290 cases)
+   an answer 30 s later: the slope on the present change sees 0.26 of it (12290 cases)
+   an answer 10 s later: the slope on the present change sees 0.68 of it (12290 cases)
+count #5695
+   last change less next change, slopes: -0.010 (-0.030 to +0.009)
+   the same over the real part: -0.032 (-0.111 to +0.030)
+   ruler with another whale of the same minute on the second recorder: -0.004 (-0.078 to +0.044), 849 changes on 10 days

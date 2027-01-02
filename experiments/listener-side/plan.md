@@ -87,3 +87,17 @@ Second note, 2027-01-02, after the review by @DenisSergeevitch in [#5610](https:
 - **Where the program is stricter or looser than the text.** A companion needs 66.4 s of record before the first click, not 65. The caller's record must reach 5 s past the horizon. A stay at the surface that begins before the end of the 21st minute counts even if its five seconds end after it. None of this is a change of the program.
 - **The outcome cannot see an early warning.** A caller at 10 m or less counts as gone only if it leaves within 60 s. `after.py`, part 12, shows what came later.
 - **Rows with several codas.** Lines 176, 293, 396, 860, 1238 and 1340 of S19A hold two codas each, line 396 three, and were not left out. `after.py`, part 11, gives the score without them.
+
+Third note, 2027-01-02, after the merge of [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610). Nothing above was changed.
+
+- **The simulated outcomes contradict each other.** If a caller is gone after a first call and after a third one within 20 minutes, it cannot be back after the one between, for the two absences cover it. 495 or more of 500 simulated rounds with an effect hold such a course, and the real outcomes hold none. So `--power` and `--power-four` show how the program behaves and not what whales would let us detect.
+- **What replaces them:** `planted.py` keeps the real dives and invents the openings. All four requirements are met in 280 of 300 rounds at W02's odds ratio, in 55 at an odds ratio of 4.5 and in 4 if the openings tell nothing. It uses the real outcomes, so it could only be made after the score.
+- **What "strength" keeps there** (added after the review by @DenisSergeevitch in [#5635](https://github.com/DenisSergeevitch/whales2human/pull/5635)). `--power` sets the shares gone after fast and slower openings. `planted.py` cannot, because the outcomes are fixed: 216 of 818 cases, 26%, are gone, and 75% and 40% are both above that. It draws openings from the outcome and keeps the **odds ratio** of the source, in expectation. The shares gone change:
+
+| Scene | P(fast, if gone) | P(fast, if not) | Odds ratio | Gone after fast, slower | In the source |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| W02, 19 of 20 against 2 of 25 | .905 | .042 | 218.5 | 87.8%, 3.8% | 95%, 8% |
+| 75% against 40% | .652 | .294 | 4.5 | 44.8%, 15.1% | 75%, 40% |
+| Nothing | .500 | .500 | 1.0 | 26.0%, 26.8% | equal |
+
+So the rates of the two simulations stand for the same odds ratios, not for the same shares, and that they are close is no proof of one by the other.
