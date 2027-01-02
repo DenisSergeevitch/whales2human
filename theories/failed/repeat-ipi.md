@@ -35,7 +35,35 @@ An abstaining repeat would count as a failure and a missing first reading would 
 
 **Post hoc checks.** The 12 original abstentions yielded 283 low and five high readings across 288 noisy copies. Filling a gap does not validate the estimate. Excluding these original abstentions left 108 mixed codas with gains of 5.04 points over low and 3.32 over SNR. Separately excluding a coda whenever the original or any copy had a clipping flag left 92 mixed codas and gains of 4.74 and 3.14 points. These restrictions did not change the decision.
 
-Two readings can agree on a wrong harmonic. This tests repeatability under one artificial disturbance. Natural weak signals, actual IPI, caller identity and the origin of paired-tag differences in [#5855](https://github.com/DenisSergeevitch/whales2human/pull/5855) remain unresolved. A direct check of spurious readings needs a control with no shared pulse train.
+Two readings can agree on a wrong harmonic. This tests repeatability under one artificial disturbance. Natural weak signals, actual IPI, caller identity and the origin of paired-tag differences in [#5855](https://github.com/DenisSergeevitch/whales2human/pull/5855) remain unresolved.
+
+## Follow-up control after the primary result
+
+**With just one injected impulse per click window, the estimator still returned a numerical IPI on 4,392/4,392 attempts. It marked 105 (2.39%) confident.** There was no second injected pulse to measure. This is a counterexample to interpreting confidence alone as evidence of a real pulse train. It does not estimate the frequency of incorrect readings on whales.
+
+We [froze the diagnostic](../../experiments/repeat-ipi/control-plan.md) after observing the original abstentions disappear. We used the same 183 codas and all 24 draws per coda, with the same 60 ms input energy at every mark across four conditions. Each attempt is a coda reading. Every percentage below uses all 4,392 attempts in its row. The reference combines the 16 initial and eight repeat copies from above.
+
+| Input to the same reader | High | Low | Abstain | At least two clicks pass 10 dB | Median SNR (dB) | Any clipping flag |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Recorded signal plus noise | 691 (15.73%) | 3,701 | 0 | 4,392 | 15.95 | 439 |
+| Same Fourier magnitudes, randomized phase | 33 (0.75%) | 2,042 | 2,317 (52.76%) | 2,075 | 9.48 | 100 |
+| Scaled Gaussian noise alone | 34 (0.77%) | 2,133 | 2,225 (50.66%) | 2,167 | 9.48 | 119 |
+| One impulse at each original peak plus noise | 105 (2.39%) | 4,287 | 0 | 4,392 | 15.12 | 1,989 |
+
+The single-pulse high flags span 69 codas in seven recording chunks. Removing one chunk at a time left 2.19% to 2.58%. This cleared the diagnostic rule (at least 1% overall and after each deletion, at least three chunks). The separate 50% threshold for any numerical output was also met. Of 691 high reference flags, only 23 were also high with a single pulse. We lost 668 and gained 82. The [aggregates](../../experiments/repeat-ipi/controls.json) include paired changes for every input. A common flag does not require agreement on a value.
+
+The energy match does not equalize peak shape or the opportunity to estimate a period. Median filtered peaks (median across marks, then copies) were 0.337, 0.172, 0.237 and 0.443 in row order. Of 26,040 marked inputs per row, 25,953, 7,606, 7,763 and 25,777 respectively passed 10 dB. Every abstention in the two middle rows came from fewer than two qualifying clicks. Phase randomization preserves circular waveform autocorrelation and can retain spacing information. Only the last two controls lack a programmed within-click interval. Their shared gain, noise, filtering, peak search and coda-wide period selection still allow chance structure. Filter ringing is possible even for a single sample.
+
+| Original subset and denominator per input | Recorded + noise | Random phase | Noise alone | Single pulse |
+| --- | ---: | ---: | ---: | ---: |
+| 12 original abstentions, 288 attempts each | 5 / 283 / 0 | 6 / 163 / 119 | 5 / 169 / 114 | 2 / 286 / 0 |
+| 171 original readings, 4,104 attempts each | 686 / 3,418 / 0 | 27 / 1,879 / 2,198 | 29 / 1,964 / 2,111 | 103 / 4,001 / 0 |
+
+Cells are high / low / abstain. The 12 originally missing codas came from three chunks. The two single-pulse high flags in that subset came from just one chunk. This comparison shows how a numerical reading can appear without a second pulse. It cannot identify the cause of any of the five high reference readings.
+
+**Post hoc sensitivity.** Neighboring 60 ms windows overlapped in 226/902 instances across 23 codas. Separate local controls need not form a consistent whole-file waveform. The single-pulse arm also frequently triggered the clipping flag even though we never clipped samples. Removing flagged single-pulse attempts left 73/2,403 high. Dropping all codas with overlapping windows instead left 104/3,840. Applying both restrictions left 73/2,278 (3.20%) across seven chunks. These selected fractions do not replace the planned denominator.
+
+The control identifies a failure mode under artificial inputs. It leaves the primary shortfall unchanged. To establish accuracy on animal sounds we still need independently adjudicated intervals and weak recordings from separate encounters.
 
 ## Replay
 
@@ -43,7 +71,11 @@ Use Python 3.12.10, NumPy 2.2.6, SciPy 1.15.3 and soundfile 0.13.1. Keep inputs 
 
 ```sh
 python -I experiments/repeat-ipi/test_score.py
+python -I experiments/repeat-ipi/test_controls.py
 python -I experiments/repeat-ipi/score.py S07_DIR S19A_CSV CHECK.py
+python -I experiments/repeat-ipi/controls.py S07_DIR S19A_CSV CHECK.py
 ```
 
 Automated analysis implemented the frozen plan, checked zero addition and sample integrity on each original, and reproduced the aggregates on a second run. A separate implementation recounted coverage, pairs, ties, contrasts and deletions from the same readings. Time-domain filter calibration and regeneration of copies 0, 15, 16 and 23 on the first coda in each chunk reproduced all 36 checked outputs with the same estimator.
+
+For the follow-up, the recombined local reference reproduced all 4,392 original noisy readings. Maximum relative errors for isolated peak, energy and spectral magnitude were below 2e-15 on this run (required <=1e-10). A separate recount checked paired outcomes and deletions. A second construction using time-domain calibration, direct envelope peak indices and independent energy calculations reproduced all 4,392 single-pulse classifications and IPI values within 1e-9 ms through the same reader.
