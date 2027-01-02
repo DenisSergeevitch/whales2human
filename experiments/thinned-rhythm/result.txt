@@ -1,0 +1,44 @@
+EC1 five, named, named after filtering, shape matches 5692 3574 3333 3261
+Ideal 6 retain 1 3 4 5 6 distance 0.500739 passing positions 0 4
+Ideal 7 retain 1 3 5 6 7 distance 0.036822 passing positions 1 10
+Ideal 8 retain 1 4 6 7 8 distance 0.292341 passing positions 0 20
+Ideal 9 retain 1 4 7 8 9 distance 0.239555 passing positions 0 35
+Ideal 10 retain 1 5 7 9 10 distance 0.334816 passing positions 0 56
+Selected 7 minimum deletions to match 2
+gulf
+Original five-click matches 7 1387
+n, calls, date groups, ideal-mask matches, all matches, total masks over calls, uniform rate, any
+6 656 65 1 75 2624 0.028582 75
+7 304 64 86 90 3040 0.029605 90
+Chosen: ideal-mask rate, also absolute, alternative center, row disagreements 0.282895 8 87 1
+Date deletion rate range 0.27017543859649124 0.29310344827586204 minimum margin over three times uniform 0.1849122807017544
+Decision pass
+8 157 46 40 47 3140 0.014968 46
+9 135 41 11 22 4725 0.004656 20
+10 101 38 2 29 5656 0.005127 25
+pacific
+Original five-click matches 3 426
+n, calls, date groups, ideal-mask matches, all matches, total masks over calls, uniform rate, any
+6 388 39 1 6 1552 0.003866 6
+7 369 37 116 118 3690 0.031978 118
+Chosen: ideal-mask rate, also absolute, alternative center, row disagreements 0.314363 33 115 1
+Date deletion rate range 0.28253968253968254 0.3362573099415205 minimum margin over three times uniform 0.19682539682539682
+Decision pass
+8 317 31 49 57 6340 0.008991 57
+9 319 30 23 45 11165 0.004030 43
+10 233 29 0 66 13048 0.005058 61
+S02
+Original five-click matches 27 6689
+n, calls, date groups, ideal-mask matches, all matches, total masks over calls, uniform rate, any
+6 2903 193 4 12 11612 0.001033 12
+7 2212 179 988 995 22120 0.044982 994
+Chosen: ideal-mask rate, also absolute, alternative center, row disagreements 0.446655 190 982 6
+Date deletion rate range 0.4320185614849188 0.4657534246575342 minimum margin over three times uniform 0.3014385150812065
+Decision pass
+8 2001 163 178 209 40020 0.005222 209
+9 915 148 56 160 32025 0.004996 153
+10 441 123 0 78 24696 0.003158 70
+Combined decision pass
+Post hoc, links, links with five vs seven 448 1
+Best retained positions (1, 3, 5, 6, 7) max residual ms with free shift 0.684 proposed 0.684
+Lines 6886 7163 longer flagged click_twice True min longer gap below 15 ms True shorter labelled EC1 1+1+3 True five matches shape True

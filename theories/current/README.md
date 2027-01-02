@@ -241,6 +241,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4435 · Can a quiet click record forecast the next surfacing?](../../experiments/s148m-quiet-before-surface/README.md) · [#4658](https://github.com/DenisSergeevitch/whales2human/pull/4658). Exploratory S148M follow-up. Four of 16 date blocks met the two-arm coverage floor, and the held-block cue forecast was inconclusive. Next: independent tag dates with documented exposure and click coverage.
 
+[T-5911 · Two lost clicks and the EC1 shape](thinned-rhythm.md) · [#5911](https://github.com/DenisSergeevitch/whales2human/pull/5911) · On an ideal even train only losing clicks 2 and 4 of seven works. The same losses create matches in 86/304 Gulf, 116/369 Pacific Islands and 988/2,212 Pacific catalogue sevens.
+
 [T-4436 · Sperm whales are heard a little softer when they click faster, in loud tracks near the horizon](softer-when-faster.md) · @lemonleks · [#4436](https://github.com/DenisSergeevitch/whales2human/pull/4436). 1.5 dB for half the time between clicks, by a plan, at 18 recorders. Next: recorders some kilometres apart that hear the same whale.
 
 [T-2564 · Click pace when detected company changes](crowd-pace-switches.md) · @SeiOkami with OpenAI Codex · Inconclusive on 72 matched changes from 28 dates at Blake. A [follow-up audit](../../experiments/recheck-blake-weak-company/README.md) in [#5162](https://github.com/DenisSergeevitch/whales2human/pull/5162) found assigned companion clicks on the apparently solo side of 14 of 95 switches. Next compare independently followed companions through detector gaps.
