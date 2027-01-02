@@ -10286,3 +10286,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5794](https://github.com/DenisSergeevitch/whales2human/pull/5794) · [T-5794 · Matching sites across recorder changes](theories/current/returning-sites.md). Added a follow-up to [Two numbers](discoveries/two-numbers.md) on the supplementary full profile. Six of six first choices among four candidates, five in reverse, two of three with delayed first returns. No change to the two-number result, README or progress.
 
+2026-12-24 · @Shalimov04 · [#2414](https://github.com/DenisSergeevitch/whales2human/pull/2414) · Qualified the Bahamas example in [shared course](discoveries/shared-course.md). [T-2414](theories/current/bahamas-neighbour.md) found the same Toulon label on both sides of the join. A 60 s shift tied the overall 71/81 match count. No corroborated next-step forecasts or new encounter.
