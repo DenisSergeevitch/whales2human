@@ -16,6 +16,8 @@
 
 [T-5785 · Five-click share at matched pressure](pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · 10/44 supported on sw106a, 50/62 on sw106b. Allowing any unmatched reference gives −52.27 to +25.00 and −37.87 to −18.51 points.
 
+[T-5969 · A rising run-up gives 107 advance wins against 44 losses in the Pacific but ties 27 to 27 in the Gulf](gap-recovery.md) · [#5969](https://github.com/DenisSergeevitch/whales2human/pull/5969) · Matching first-reader alerts by encounter, trigger position and gap band gives 63 extra advance hits in 315 Pacific pairs and zero in 136 Gulf pairs. Freeze actual alert timestamps and compare histories on independent paths at matched positions in fresh Gulf and Pacific encounters.
+
 [T-5790 · How much do the other five marks add?](weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · Among 1,944 comparisons with one survivor, 982 wins, 170 ties and 792 losses. Equal mixtures 54.9% against 50%, 53.3–59.6% after omitting one mixture.
 
 [T-5791 · Finder thresholds in other recordings](finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · Thresholds calibrated on 82 repeated files. In 61 and 53 other files earlier calls recovered rose by 12 and 11, hunting finds went from 40 to 24 and 15 to 32. Equalizing to 17 in round two leaves one extra earlier call.

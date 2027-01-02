@@ -1,0 +1,48 @@
+gulf 918 included, excluded {'no qualifying alert': 2536, 'unknown tail': 10}
+rising {'final': 357, 'advance': 138, 'premature': 30}
+other {'final': 177, 'premature': 121, 'advance': 95}
+support {'controls': 79, 'rising': 84, 'cells': 53} pairs 136
+rising final vs controls F/A/P 43 25 17
+rising advance vs controls F/A/P 9 15 18
+rising premature vs controls F/A/P 1 2 6
+differences F/A/P 32 0 -32 advance fraction 0.000000
+advance wins and losses 27 27
+encounter pairs advance difference
+38 4 0
+41 5 1
+53 19 -7
+73 1 0
+77 78 7
+86 4 3
+88 2 1
+100 5 0
+101 5 -2
+104 1 -1
+105 8 -2
+121 4 0
+12 equal-weight gain -0.039890, negative groups 4
+omission -0.120690 (77) to 0.059829 (53)
+pacific 913 included, excluded {'no qualifying alert': 1134, 'unknown tail': 6}
+rising {'premature': 118, 'final': 287, 'advance': 260}
+other {'advance': 60, 'final': 108, 'premature': 80}
+support {'controls': 105, 'rising': 212, 'cells': 78} pairs 315
+rising final vs controls F/A/P 42 20 17
+rising advance vs controls F/A/P 37 56 70
+rising premature vs controls F/A/P 10 24 39
+differences F/A/P -10 63 -53 advance fraction 0.200000
+advance wins and losses 107 44
+encounter pairs advance difference
+179 1 -1
+182 1 1
+186 30 10
+187 10 2
+189 21 2
+190 6 1
+195 67 18
+203 1 0
+204 42 15
+205 16 2
+209 7 2
+219 113 11
+12 equal-weight gain 0.160758, negative groups 1
+omission 0.175824 (204) to 0.257426 (219)
