@@ -95,6 +95,8 @@
 
 [T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
 
+[T-5863 · A change of pace across Pacific clans](../theories/failed/clan-bends.md) · [#5863](https://github.com/DenisSergeevitch/whales2human/pull/5863) · [Plan](clan-bends/plan.md) · [Program](clan-bends/analysis.py) · [Output](clan-bends/result.txt). PALI and PO cleared both lengths. Three of five missed, or four of six with the pooled gate. Restoring 193 coarse rows changes neither verdict.
+
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
