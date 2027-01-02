@@ -1,0 +1,54 @@
+sw119 {'initial': 94, 'whole_unique': 94, 'matched': 78, 'clear': 77, 'one_credit': 23, 'no_dual_flag': 23, 'motion': 22} A/B credits 8 14
+sw090 {'initial': 256, 'whole_unique': 254, 'matched': 215, 'clear': 180, 'one_credit': 77, 'no_dual_flag': 77, 'motion': 77} A/B credits 61 16
+sw091 {'initial': 70, 'whole_unique': 70, 'matched': 64, 'clear': 60, 'one_credit': 52, 'no_dual_flag': 48, 'motion': 48} A/B credits 24 24
+primary rates abs speed / signed speed / acceleration variability
+sw090 marks 14 comparisons 15 wins/ties/losses 13 0 2 0.866667 0.866667 0.800000
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/4 lines [((2070, 2355), (2079, 2364)), ((2231, 2518), (2236, 2523))]
+   max 4/4 lines [((2079, 2364), (2083, 2368)), ((2231, 2518), (2236, 2523))]
+sw091 marks 48 comparisons 255 wins/ties/losses 114 0 141 0.447059 0.447059 0.521569
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/12 lines [((2614, 2705), (2621, 2712)), ((2629, 2720), (2635, 2726)), ((2664, 2734), (2667, 2737)), ((2672, 2742), (2675, 2745)), ((2679, 2749), (2686, 2756)), ((2691, 2761), (2696, 2766))]
+   max 12/12 lines [((2614, 2705), (2621, 2712)), ((2628, 2719), (2632, 2723)), ((2665, 2735), (2671, 2741)), ((2675, 2745), (2680, 2750)), ((2686, 2756), (2691, 2761)), ((2695, 2765), (2698, 2768))]
+sw119 marks 12 comparisons 10 wins/ties/losses 6 0 4 0.600000 0.600000 0.700000
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/4 lines [((3513, 3608), (3526, 3621)), ((3537, 3631), (3545, 3639))]
+   max 4/4 lines [((3513, 3608), (3527, 3622)), ((3537, 3631), (3545, 3639))]
+equal dates 0.637908 0.637908 0.673856 schedule limits 0.388889 1.000000
+omit sw090 0.523529 0.523529 0.610784
+omit sw091 0.733333 0.733333 0.750000
+omit sw119 0.656863 0.656863 0.660784
+{'submerged': True} rates abs speed / signed speed / acceleration variability
+sw090 marks 14 comparisons 15 wins/ties/losses 13 0 2 0.866667 0.866667 0.800000
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/4 lines [((2070, 2355), (2079, 2364)), ((2231, 2518), (2236, 2523))]
+   max 4/4 lines [((2079, 2364), (2083, 2368)), ((2231, 2518), (2236, 2523))]
+sw091 marks 48 comparisons 255 wins/ties/losses 114 0 141 0.447059 0.447059 0.521569
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/12 lines [((2614, 2705), (2621, 2712)), ((2629, 2720), (2635, 2726)), ((2664, 2734), (2667, 2737)), ((2672, 2742), (2675, 2745)), ((2679, 2749), (2686, 2756)), ((2691, 2761), (2696, 2766))]
+   max 12/12 lines [((2614, 2705), (2621, 2712)), ((2628, 2719), (2632, 2723)), ((2665, 2735), (2671, 2741)), ((2675, 2745), (2680, 2750)), ((2686, 2756), (2691, 2761)), ((2695, 2765), (2698, 2768))]
+sw119 marks 10 comparisons 9 wins/ties/losses 5 0 4 0.555556 0.555556 0.777778
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 0/2 lines [((3513, 3608), (3526, 3621))]
+   max 2/2 lines [((3513, 3608), (3527, 3622))]
+equal dates 0.623094 0.623094 0.699782 schedule limits 0.222222 1.000000
+omit sw090 0.501307 0.501307 0.649673
+omit sw091 0.711111 0.711111 0.788889
+omit sw119 0.656863 0.656863 0.660784
+{'ceiling': 30} rates abs speed / signed speed / acceleration variability
+sw090 marks 10 comparisons 10 wins/ties/losses 10 0 0 1.000000 1.000000 0.700000
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 4/4 lines [((2079, 2364), (2083, 2368)), ((2231, 2518), (2236, 2523))]
+   max 4/4 lines [((2079, 2364), (2083, 2368)), ((2231, 2518), (2236, 2523))]
+sw091 marks 40 comparisons 75 wins/ties/losses 39 0 36 0.520000 0.520000 0.413333
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/12 lines [((2614, 2705), (2621, 2712)), ((2629, 2720), (2635, 2726)), ((2664, 2734), (2666, 2736)), ((2672, 2742), (2675, 2745)), ((2679, 2749), (2686, 2756)), ((2691, 2761), (2696, 2766))]
+   max 12/12 lines [((2614, 2705), (2621, 2712)), ((2628, 2719), (2632, 2723)), ((2665, 2735), (2671, 2741)), ((2675, 2745), (2680, 2750)), ((2686, 2756), (2691, 2761)), ((2695, 2765), (2698, 2768))]
+sw119 marks 8 comparisons 6 wins/ties/losses 4 0 2 0.666667 0.666667 0.500000
+  post-score sign check: marks with negative speed on either file 0 signed vs absolute disagree 0
+   min 2/4 lines [((3513, 3608), (3521, 3616)), ((3537, 3631), (3545, 3639))]
+   max 4/4 lines [((3513, 3608), (3523, 3618)), ((3537, 3631), (3545, 3639))]
+equal dates 0.728889 0.728889 0.537778 schedule limits 0.555556 1.000000
+omit sw090 0.593333 0.593333 0.456667
+omit sw091 0.833333 0.833333 0.600000
+omit sw119 0.760000 0.760000 0.556667

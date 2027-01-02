@@ -29,6 +29,8 @@
 
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
+[T-5901 · Speed before opposite wearer credits](speed-before-credit.md) · [#5901](https://github.com/DenisSergeevitch/whales2human/pull/5901) · Equal-date accuracy 63.79%. On 1 April it was 44.71%, and ten disjoint comparisons across three dates could score 38.89% to 100% with equal date weights.
+
 [T02 · Relative tightening and vertical movement](relative-close.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · The change in two pauses lost to history on 13 of 14 dates. Even two separately chosen multipliers could not save 1% on these forecasts.
 
 [T-5480 · Smaller rise corrections](rise-blend.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
