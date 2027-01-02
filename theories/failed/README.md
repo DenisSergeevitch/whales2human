@@ -77,6 +77,8 @@
 
 [T02 · A late fifth click did not justify delaying the next forecast](fifth-direction.md) · [#5130](https://github.com/DenisSergeevitch/whales2human/pull/5130)
 
+[T-5925 · Neighboring pace after adjacent exchanges](speed-neighbors.md) · [#5925](https://github.com/DenisSergeevitch/whales2human/pull/5925) · On 1,454 calls the original .20468 exceeds the exchange means by .02788 and .08549. All recorder-day removals retain this split.
+
 [T-5072 follow-up · A fixed step deeper lost on 36 of 38 still-wearer forecasts](still-bouts.md) · [#5159](https://github.com/DenisSergeevitch/whales2human/pull/5159)
 
 [T-2736 · Within-caller repertoire shift did not dominate](named-repertoire-shift.md) · [#5256](https://github.com/DenisSergeevitch/whales2human/pull/5256). Across eight unit-year pairs the within-caller component was .1052 versus .1660 for shares and coverage.
