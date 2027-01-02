@@ -129,6 +129,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.
 
+[T-5859 · Two delays removed together](echo-deletion.md) · [#5859](https://github.com/DenisSergeevitch/whales2human/pull/5859) · In 13 of 25 positive call windows it removed both members of a pair, eight by connectivity alone. The same happened in 8 of 37 positive matched windows.
+
 [T-5356 · Missing five clicks together](train-loss.md) · @AlexandrYZ · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · A loud control failed in Hawaii. Test natural templates with independent arrival labels. [SB02 joins](../../experiments/sb02-pcm/README.md) · @ignatnikitenko · No exact repeat at 56 boundaries. [Smooth joins](../../experiments/sb02-jump/README.md) can hide gaps.
 
 [T-5503 · Why are the Norway side delays missing?](side-loss.md) · @ivanbaluta · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503) · Six weak local marks removed seven of nine timing contradictions from [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502). Compare received pressure and background separately.
