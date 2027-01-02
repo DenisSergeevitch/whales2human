@@ -925,6 +925,8 @@ The [T-3216 immediate-repeat test](../../experiments/s01-third-entrant-repeat/RE
 
 [T-2862 · Shared starts and incomplete coverage](shared-start-bounds.md) checks the limits of the click catalogue. Synchronized audio on both occupied tags through the descent is needed to tell which whale started.
 
+[T-2862 · Terminal search and restart after surfacing](../../experiments/recheck-terminal-search-across-surface/README.md) found zero forecasts still at risk at the first completed submerged minute on the selected Norwegian records. Verify at-risk coverage at an earlier pressure landmark.
+
 [T-3454 · Missing listings can reverse a five-point departure effect in a synthetic test](surface-coverage.md). Measure complete coverage independently of depth before interpreting apparent non-calls.
 
 [T-3222 · One forecast per preceding FORK start](cycle-gap.md) found a drop in pooled next turns. Delaying the forecast did not help. Independent trios in several exchanges per day could separate timing from competition.

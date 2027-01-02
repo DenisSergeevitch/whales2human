@@ -38217,6 +38217,8 @@ movement score changed.
 
 ## Regular clicking on both sides
 
+[Terminal search across a shallow stay](recheck-terminal-search-across-surface/README.md) gives the zero-opportunity replay for the frozen T-2862 forecast on S2648R.
+
 [Pursuit gaps and return to search](recheck-pursuit-gap-search-recovery/README.md) · [Frozen plan](recheck-pursuit-gap-search-recovery/plan.md). From the root run `python -I -X utf8 experiments/recheck-pursuit-gap-search-recovery/score.py DATA_SHEET_1_ZIP MTAB_RD` and the corresponding `check.py` with the same inputs.
 [T-795 plan](split-budget-plan.md) · [Report](../theories/current/split-budget.md).
 
