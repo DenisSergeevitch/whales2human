@@ -48,7 +48,7 @@ PINNED_SHA256 = (
     ("experiments/monterey-lengths/trains.csv", "23ad383728d0dc0d590af8a6d2b113b57b768659aeb6c701d195af9348875628"),
     ("experiments/monterey-lengths/slow-trains.csv", "abab5c6aa633f5050542e9819a1023105394e18988bad6759ef844c8aa1c717d"),
     ("experiments/monterey-sizes/between-trains.csv", "1bbfa54921a871f460996c36871d7fd95f02e85b1e61fcc24ca0e97f0ea2bd31"),
-    ("tools/known-faults.csv", "5623f18ec56dea2cff0082851dd6a1e25cb30c48bc6730cbcb64ba75ce413361"),
+    ("tools/known-faults.csv", "4ee5573f46ee25ba224e81b26dd796e7fe8d68ac94fa5092df73b1e77d69376d"),
 )
 
 D0_2015 = datetime.date(2015, 1, 1)
