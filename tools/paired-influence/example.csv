@@ -1,0 +1,7 @@
+case,group,reference,candidate
+one,a,1,0
+two,a,1,0
+three,a,1,1
+four,a,1,1
+five,b,0,1
+six,c,0,1

@@ -1,0 +1,2 @@
+2 conflicts 3 penalty 0.000142900 maximum 0.016797200 reaches 1/60 True
+3 conflicts 5 penalty 0.000396005 maximum 0.020425199 reaches 1/60 True

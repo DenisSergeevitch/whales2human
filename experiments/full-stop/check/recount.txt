@@ -1,0 +1,24 @@
+Table: 3238 rows. Word of check 1: {'same': 3181, 'unread': 21, 'edge': 35, 'differs': 1}. Kinds: {'pace': 1252, 'slow': 789, 'open': 354, 'between': 740, 'none': 57, 'went_on': 46}
+Surely ended: {'pace': 629, 'slow': 610} in 74 encounters; with 20 s of sound after them {'pace': 625, 'slow': 608}
+
+Low mark "minutes": 0.2579 from 9709 pairs
+  .6 to 10 s: LEFT 0.9991   95% range 0.7616 to 1.3236   (drawn 0.8167 to 1.2483, arms x 1.3022, draws left out 0)
+      slow ends: after A 0.2643, before B 0.2246, A/B 1.1767    full pace: after a 0.2660, before b 0.2258, a/b 1.1777
+      46 encounters with 571 slow ends and 608 at full pace, worth 11.06 equal ones, heaviest 24.5%
+  10 to 20 s: LEFT 1.2651   95% range 0.7311 to 2.9518   (drawn 0.8555 to 2.5588, arms x 1.3038, draws left out 20)
+      slow ends: after A 0.1263, before B 0.2205, A/B 0.5729    full pace: after a 0.1014, before b 0.2240, a/b 0.4528
+      46 encounters with 570 slow ends and 604 at full pace, worth 11.10 equal ones, heaviest 24.5%
+  answer with this mark: No sign of a full stop
+
+Low mark "together": 0.3510 from 567 pairs
+  .6 to 10 s: LEFT 0.0765   95% range 0.0465 to 1.9731   (drawn 0.0535 to 1.5329, arms x 1.3022, draws left out 4538)
+      slow ends: after A 0.0423, before B 0.0259, A/B 1.6291    full pace: after a 0.0624, before b 0.0029, a/b 21.3030
+      46 encounters with 571 slow ends and 608 at full pace, worth 11.06 equal ones, heaviest 24.5%
+  10 to 20 s: LEFT 0.1331   95% range -5.9444 to 12.5576   (drawn -4.5282 to 9.6625, arms x 1.3038, draws left out 8021)
+      slow ends: after A -0.0628, before B 0.0223, A/B -2.8128    full pace: after a -0.0661, before b 0.0031, a/b -21.1310
+      46 encounters with 570 slow ends and 604 at full pace, worth 11.10 equal ones, heaviest 24.5%
+  answer with this mark: Open
+
+ANSWER: Open (the range with "together" holds .5, and the two low marks give two answers)
+Check 2: first and last clicks of long rows 0.6865 (2566 pairs), 0.3355 over the higher low mark, fewest pairs 567: holds
+Check 4: the encounters are worth 11.06 equal ones: holds

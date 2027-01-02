@@ -74,6 +74,18 @@ class Borrowed(unittest.TestCase):
         self.assertIn("old/start.py: your lines", out)
         self.assertNotIn("other.py", out)
 
+    def test_programs_missing_from_a_partial_checkout_are_named(self):
+        gone = self.write("old/start.py", (TRIAL / "start.py").read_text(encoding="utf-8"))
+        self.write("old/other.py", "x = 1\n")
+        for args in (["init", "-q"], ["add", "old"]):
+            subprocess.run(["git", "-C", str(self.dir), *args], check=True, capture_output=True)
+        self.assertNotIn("NOT searched", self.ask(TRIAL / "without-1.py"))
+        gone.unlink()
+        out = self.ask(TRIAL / "without-1.py")
+        self.assertIn("NOT searched: 1 programs. Git lists them", out)
+        self.assertLess(out.index("NOT searched"), out.index("Parent: unknown"))
+        self.assertNotIn("NOT searched", self.ask(TRIAL / "without-1.py", TRIAL / "start.py"))       # the parent is named
+
     def test_the_program_is_not_its_own_parent(self):
         mine = self.write("old/mine.py", (TRIAL / "start.py").read_text(encoding="utf-8"))
         self.assertIn("Parent: unknown", self.ask(mine))

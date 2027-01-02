@@ -26,6 +26,8 @@ this sentence, from the pooled-by-tag baseline: "Other voices … start a coda i
 second after a tag wearer's coda onset about twice as often as their own calling rhythm
 predicts.")
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the ratio without those 827 codas is 1.49 (1.004 to 2.20) per voice and 1.57 (1.03 to 2.41) per tag, just above none. With Student's t, as in [#1935](one-whale-ranges.md), both ranges still include 1 (0.96 to 2.29 and 0.98 to 2.51). As many cuts at other codas of that day lift the range per tag above 1 in none of 20 copies, and the range per voice in 3. With the doubled clicks put right as well, both include 1 again (0.99 to 2.23 and 0.99 to 2.47). The status stays the same.
+
 Earlier work found that other voices start inside
 an ongoing coda more often than rotated trains predict
 ([#104](https://github.com/DenisSergeevitch/whales2human/pull/104): 1.77×, about 1.4× within

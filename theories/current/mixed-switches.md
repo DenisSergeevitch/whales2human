@@ -9,6 +9,8 @@ The planned prediction of safety at 144 failed. With up to 144
 omissions it survives at most 24 arbitrary entry errors in this
 worst-case sense. No estimate of actual recording quality follows.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) it survives any 141 missing starts and can disappear at 142. The planned prediction of 144 still fails.
+
 ## What changed
 
 [The old thresholds](https://github.com/DenisSergeevitch/whales2human/pull/3974)

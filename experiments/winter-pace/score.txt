@@ -1,0 +1,11 @@
+MAIN  by day less evening: -1.4% (-6.7% to +4.2%), log -0.01439 (-0.06988 to +0.04106)
+  -> NOT THERE AT THE SIZE OF SUMMER
+SIZE  the same recordings, spacing not used: +0.5% (-5.9% to +7.4%), log +0.00538 (-0.06081 to +0.07168)
+SIZE  spacing held fixed: -1.2% (-7.7% to +5.7%), log -0.01205 (-0.08001 to +0.05542)
+SIZE  the second less the first: -1.7% (-3.2% to -0.5%), log -0.01743 (-0.03283 to -0.00477)
+
+Without a vote
+  AMAR384_stn16: -3.0% (-9.9% to +2.7%), log -0.03017 (-0.10420 to +0.02676)
+  AMAR510_stn16: +0.0% (-8.5% to +11.8%), log +0.00032 (-0.08853 to +0.11122)
+  without the fullest week: -2.0% (-7.7% to +4.2%), log -0.02038 (-0.07979 to +0.04122)
+  by solar hour: 0-3h -1.1% 3-6h +3.6% 6-9h +0.1% 9-12h -3.0% 12-15h +1.0% 15-18h +0.2% 18-21h +1.9% 21-24h -0.5%

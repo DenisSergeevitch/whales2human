@@ -78,3 +78,5 @@ We count once: `python3 lengths.py tell TABLES OUT 2019-01-01 2022-12-30`. The s
 - A length can be wrong by about a metre. Differences between whales are safer
 
 Later we count the same on 2023 to 2026, whose finds are being made now.
+
+*Added on 30 December 2026, 00:25 UTC, before the count: [what is told beside it, and with which words](../monterey-2026/plan.md). The rules are as they were.*

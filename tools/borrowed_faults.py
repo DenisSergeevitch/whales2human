@@ -206,6 +206,8 @@ def report(path: Path, mine: Program, args) -> list[str]:
         parents = [(args.parent, Program(text), now)]
         out.append(f"Parent: {args.parent}, named by you.")
     else:
+        if args.against.is_dir():
+            out += pws.not_here({"programs": pws.absent(args.against, lambda n: n.endswith(".py"))})
         for hit in pws.stdlib_clone_scan(path, args.against, LEAD, 3):          # opens no link that leads out of there
             parents.append((hit["file"], Program(Path(hit["file"]).read_text(encoding="utf-8", errors="replace")), None))
         out.append("Parent: unknown. No program shares enough lines. If you had one in mind, name it with --parent." if not parents else

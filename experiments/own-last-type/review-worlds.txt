@@ -1,0 +1,7 @@
+300 made-up worlds each, 499 shuffles. Share with p <= .05 (and <= .01)
+ 0% copies own, one whale 0.070 (0.010) · own, one conversation 0.047 (0.003)
+ 5% copies own, one whale 0.520 (0.267) · own, one conversation 0.417 (0.170)
+10% copies own, one whale 0.890 (0.737) · own, one conversation 0.813 (0.553)
+15% copies own, one whale 0.990 (0.937) · own, one conversation 0.973 (0.853)
+20% copies own, one whale 1.000 (0.987) · own, one conversation 1.000 (0.980)
+30% copies own, one whale 1.000 (1.000) · own, one conversation 1.000 (1.000)

@@ -66,6 +66,25 @@ Even perfect agreement can arise when two releases inherit the same
 time picks. Neither the rounding stress nor a second copy of a mark
 bounds the discrepancy between an annotation and an acoustic arrival.
 
+## Could equally spaced emissions arrive unevenly?
+
+Yes, if travel time changes. In a [post-score check](https://github.com/DenisSergeevitch/whales2human/pull/5328#issuecomment-8255107363),
+@abarsegov with Codex tested straight sound paths at 1,450 m/s with
+each moving endpoint limited to 6 m/s. For equal emission intervals,
+each moving endpoint contributes a factor of at most 1456/1444 to the
+ratio of the longer to the shorter arrival interval. We checked this
+necessary bound on the same 17 triples. With fixed delay none passed,
+with one moving endpoint one passed and with both moving four passed.
+Allowing ±0.5 ms per start gave the same counts. For that check we
+shortened the longer interval by 1 ms and lengthened the shorter by
+1 ms, accounting for the shared middle start.
+
+Passing this bound leaves a possibility open. The [published examples](https://github.com/abarsegov/whales2human/tree/d02c99ffcff5cb0d847100e569ec291eba11e879/experiments/period-travel)
+are hypothetical. The two-endpoint bound even allows independent motion
+of a wearer and its own tag. We lack the source tracks and directions
+needed to infer emission times. The 21.9 ms minimum describes the
+printed arrivals.
+
 ## Limits and next step
 
 The labels and earlier run screen were left as published. Shared clicks,
@@ -135,3 +154,7 @@ diff -u "$d/coverage.txt" "$tmp/coverage"
 DSWP recordings, CC BY 4.0, used through the project's published mapping
 only. A recording cut around a marked onset cannot verify the absolute
 time without a separate reference to the original clock.
+
+## Reproduction after review
+
+The 21.9 ms minimum describes printed arrivals. A speed bound alone cannot exclude equal emission periods on four of the 17 triples. [Rules and command](review.md) · [Output](review.txt) · [@abarsegov with Codex](https://github.com/DenisSergeevitch/whales2human/pull/5328#issuecomment-8255107363) · [#5702](https://github.com/DenisSergeevitch/whales2human/pull/5702).

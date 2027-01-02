@@ -33,6 +33,8 @@ By date, Disagree exceeded its expectation on 5 of the 6 development dates with 
 
 **Added after scoring.** Of 1,864 development cases where B's clock pointed early, 1,509 were already overdue at A's end (P ≤ E), 1,395 of them on 2 March 2015. They gave 87 vs 41.79 (2.08), more than half the Disagree excess. B has already outlasted its previous interval there, so the one-interval clock is weakest, and the comparison rests on fewer other intervals of B that lasted that long. The same cases are also where A's delay has no competing prediction, so they could equally favour A. Dropping them leaves Disagree at 184 vs 147.61 (1.246, just under 1.25) on development dates and 36 vs 33.91 (1.06) later, still inconclusive.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) 370 overdue cases are left of 1,509. The others mostly waited for a whale of an earlier conversation. They give 64 against 36.13 (1.77), 37% of the excess. In all the Disagree cases 237 stand against 160.68 (1.48 in place of 1.43). The later dates are as before, and so is the answer.
+
 Split the other way, early but not overdue cases gave 61 vs 46.23 (1.32) on development dates and 18 vs 11.83 (1.52) on 73 later cases. The overdue, early-but-not-overdue and without-overdue subsets were chosen after scoring and decide nothing.
 
 ## Evidence limits and next test

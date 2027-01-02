@@ -70,6 +70,18 @@ class Studies(Fixture):
         old = pws.query_prior_work(self.root, "purple buoys drifting anchors")[0]
         self.assertEqual(old, [])
 
+    def test_a_partial_checkout_is_named(self):
+        for args in (["init", "-q"], ["add", "."]):
+            subprocess.run(["git", "-C", str(self.root), *args], check=True, capture_output=True)
+        self.assertNotIn("not in this checkout", self.ask("purple buoys"))
+        for name in ("experiments/purple-buoy/plan.md", "experiments/purple-buoy/plan-2.md", "experiments/purple-buoy/order-plan.md",
+                     "experiments/purple-buoy/README.md", "theories/failed/moon.md"):
+            (self.root / name).unlink()
+        out = self.ask("purple buoys", prs=None)
+        self.assertIn("NOT searched: 3 plans and 1 pages. Git lists them", out)
+        self.assertIn("No match among studies with a plan and no page.", out)
+        self.assertIn("NOT searched: 1 pages. Git lists them", self.ask("purple buoys", plans=False))
+
     def test_names_of_plans(self):
         for name in ("plan.md", "PLAN.md", "plan-2.md", "PLAN-2.md", "order-plan.md", "order_plan.md", "why-plan-2.md", "PLAN_50.md"):
             self.assertTrue(ps.is_plan(f"experiments/x/{name}"), name)

@@ -6,7 +6,7 @@ T-1874 · [#1874](https://github.com/DenisSergeevitch/whales2human/pull/1874) ·
 
 This repository holds over `1,500` theory and discovery pages (`discoveries/`, `theories/current/`, `theories/failed/`) and thousands of scripts in `experiments/`. [`README.md`](../README.md) and [`.agents/skills/autoresearch/SKILL.md`](../.agents/skills/autoresearch/SKILL.md) ask contributors to name the closest prior result and avoid duplicating completed or failed tests before opening a draft PR.
 
-`tools/prior_work_scan.py` is a strictly read-only, Python standard-library helper (no external programs, no disk writes) that:
+`tools/prior_work_scan.py` is a strictly read-only, Python standard-library helper (no disk writes, and no other program than `git ls-files`) that:
 1. **Finds the closest prior studies (`--query`)** across `discoveries/`, `theories/current/`, and `theories/failed/` from a draft file (`0.7 × 3-gram Jaccard + 0.3 × token Jaccard`) or a short free-text question (`0.5 × 3-gram containment + 0.5 × IDF-weighted token containment`, reporting any ties at the cutoff).
 2. **Checks a Python script for 5-line shingle overlap (`--clones`)** against a reference file or directory (`--against`, failing closed if the path does not exist). In a directory it opens no link that leads out of it.
 
@@ -23,6 +23,8 @@ python3 -I tools/prior_work_scan.py --query path/to/my-draft.md --top 8
 # 3. Check a new experiment script against experiments/:
 python3 -I tools/prior_work_scan.py --clones experiments/my_new_script.py --against experiments/
 ```
+
+**In a partial checkout the search covers only the files that are there.** It then begins with a line such as `NOT searched: 6634 plans`. The files are those that `git ls-files` lists and that the folder lacks. Without git, or outside a repository, it cannot tell and says nothing. Added 31 December 2026 in [#5332](https://github.com/DenisSergeevitch/whales2human/pull/5332).
 
 ## Plans and open pull requests
 

@@ -10,6 +10,8 @@ included zero. These reused S01 dates test the added value of history order
 given the flag. The separate question of how the flag performs once each
 history is included is addressed below as a post hoc comparison.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the second interval leaves out zero, +0.0005 to +0.0047 for a gain of 0.0024. Both gains stay below the planned margin, so the answer stays unresolved.
+
 ## Frozen comparison
 
 The plan was committed before scoring in

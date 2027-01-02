@@ -1,0 +1,37 @@
+near-follower-second count
+rule: mean of the companion past-minute ranges, in metres, strict
+tried M-grid B-side C-always full-match near-match test 3353 dev 1565 cut1200 539 days 22 cut1000 341 days 21
+tried M-grid B-side C-range full-match near-match test 3353 dev 1565 cut1200 539 days 22 cut1000 341 days 21
+tried M-grid B-all C-always full-miss near-miss test 3350 dev 1564 cut1200 534 days 22 cut1000 336 days 21
+tried M-grid B-all C-range full-miss near-miss test 3350 dev 1564 cut1200 534 days 22 cut1000 336 days 21
+tried M-row B-side C-always full-miss near-miss test 3319 dev 1546 cut1200 535 days 22 cut1000 338 days 21
+tried M-row B-side C-range full-miss near-miss test 3319 dev 1546 cut1200 535 days 22 cut1000 338 days 21
+tried M-row B-all C-always full-miss near-miss test 3316 dev 1545 cut1200 530 days 22 cut1000 333 days 21
+tried M-row B-all C-range full-miss near-miss test 3316 dev 1545 cut1200 530 days 22 cut1000 333 days 21
+tried M-side B-side C-always full-miss near-miss test 3233 dev 1520 cut1200 528 days 22 cut1000 333 days 21
+tried M-side B-side C-range full-miss near-miss test 3233 dev 1520 cut1200 528 days 22 cut1000 333 days 21
+tried M-side B-all C-always full-miss near-miss test 3230 dev 1519 cut1200 523 days 22 cut1000 328 days 21
+tried M-side B-all C-range full-miss near-miss test 3230 dev 1519 cut1200 523 days 22 cut1000 328 days 21
+used many
+used-reading M-grid B-side C-always
+file 2017-2018 forecasts 1924
+file 2019-2020 forecasts 1429
+file 2018-2019 forecasts 1565
+pool test forecasts 3353
+pool test cut 1200 forecasts 539 days 22 recordings 51 targets 131 companions 102 whales 183 target_minutes 427
+pool test cut 1000 forecasts 341 days 21 recordings 40 targets 101 companions 77 whales 140 target_minutes 301
+pool development forecasts 1565
+pool development cut 1200 forecasts 213 days 16 recordings 34 targets 76 companions 55 whales 106 target_minutes 181
+pool development cut 1000 forecasts 129 days 14 recordings 22 targets 46 companions 34 whales 69 target_minutes 116
+split test cut 1200 file 2017-2018 forecasts 396 file 2019-2020 forecasts 143
+used-reading M-grid B-side C-range
+file 2017-2018 forecasts 1924
+file 2019-2020 forecasts 1429
+file 2018-2019 forecasts 1565
+pool test forecasts 3353
+pool test cut 1200 forecasts 539 days 22 recordings 51 targets 131 companions 102 whales 183 target_minutes 427
+pool test cut 1000 forecasts 341 days 21 recordings 40 targets 101 companions 77 whales 140 target_minutes 301
+pool development forecasts 1565
+pool development cut 1200 forecasts 213 days 16 recordings 34 targets 76 companions 55 whales 106 target_minutes 181
+pool development cut 1000 forecasts 129 days 14 recordings 22 targets 46 companions 34 whales 69 target_minutes 116
+split test cut 1200 file 2017-2018 forecasts 396 file 2019-2020 forecasts 143

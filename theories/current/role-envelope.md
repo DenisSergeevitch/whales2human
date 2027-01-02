@@ -13,3 +13,6 @@ Obtain independent role annotations before scoring partner history on new encoun
 ## How many role decisions matter?
 
 [Conditional verification](../../experiments/id-rolecert/README.md) · [#3906](https://github.com/DenisSergeevitch/whales2human/pull/3906) · @alitsvin with Codex. Two exchanges can make the equal-date gain positive. Confirming seven particular pairs unchanged would keep it negative under the remaining exchanges. Both counts depend on the dates. With equal weight per start all permitted maps give positive gain. No source was independently confirmed.
+
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) not all permitted maps give a positive gain with equal weight per start: they reach from −0.0066 to +0.0327 bits on 646 starts, in place of +0.0136 to +0.0357 on 1,209. One exchange makes the equal-date gain positive, in place of two, and 21 confirmed pairs keep it negative, in place of seven. Its range still spans zero, from −0.0109 to +0.0131.
+

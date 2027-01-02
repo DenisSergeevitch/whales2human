@@ -9,6 +9,8 @@ credits, to erase an excess of changes in a table of 2,888 marks.
 Both minima are attainable. This comparison assumes fixed blocks.
 Two independent clocks can pass the same check.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) it takes 236 unlisted events or 110 wrong credits. There are 227 blocks with 1,277 changes against 1,008.09 expected, for 221 with 1,278 against 1,015.85. Without `sw061b` the minima stay 133 and 60. A wrong role still costs more than a missed start.
+
 [Plan](../../experiments/switch-margin/plan.md) ·
 [Proof, code, date counts and checks](../../experiments/switch-margin/README.md) ·
 [Second question after seeing the limits](../../experiments/switch-margin/certificate-plan.md)

@@ -11,6 +11,8 @@ When it lengthened we added half a second. This helped slightly on
 July 1 and hurt on July 5, even when keeping only the first use of
 each cue. Neither night tells us whether B heard A.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* This test counts a return as unknown if the next train is a doubtful one (at most 5 clicks, or more than 5 a second; the table's authors leave these out). If such trains are left out *before* the next one is looked for, 113 returns count on July 1 in place of 59, and the half second no longer helps (−0.005 s² in place of +0.246). On July 5 it hurts as before. In 20 copies that lack as many trains drawn by lot it helps on July 1 in ten, and in 20 more that keep the doubtful ones in nine ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## The same speedup preceded opposite errors
 
 On July 5, trains 64302 and 64313 on A gave a speedup. Two chases
