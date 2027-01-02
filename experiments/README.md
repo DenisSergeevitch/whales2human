@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5787 · Rejected marks on separate blocks](../theories/current/struck-blocks.md) · [#5787](https://github.com/DenisSergeevitch/whales2human/pull/5787) · [Plan](struck-blocks/plan.md) · [Matched scores](struck-blocks/output.txt) · [Verification](struck-blocks/check.txt). Replay from 12 pinned summaries. Five windows in both groups count 196 identical forward lines.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.

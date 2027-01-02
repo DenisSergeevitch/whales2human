@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5787 · Rejected marks on separate blocks](struck-blocks.md) · [#5787](https://github.com/DenisSergeevitch/whales2human/pull/5787) · Five paired windows share 196 echo lines. On wholly accepted blocks +.091 (45), wholly rejected +.058 (17), gap +.033 [−.058,+.134] holding controls fixed.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.

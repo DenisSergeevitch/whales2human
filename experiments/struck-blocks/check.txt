@@ -1,0 +1,5 @@
+First marks, scored and pure 103 84 62
+A and R 0.097657 0.097363
+A and R 0.090829 0.057627
+Common blocks, nonempty overlaps, shared lines 11 9 369
+Common blocks, nonempty overlaps, shared lines 7 5 196
