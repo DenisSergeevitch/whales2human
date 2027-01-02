@@ -1,0 +1,35 @@
+recordings read 443 hours 352 {'Gulf': 201, 'Pacific': 242}
+rows 14276 in the catalogue 9131 {'clear': 6028, 'likely': 3103} left out {'piece of a row': 1278, 'doubtful': 2507, 'echo copy': 1090, 'second path': 270}
+clear, Gulf: 3381, of them on our earlier lists 1593, recordings 170, recorders 18, dates 101, most in one recording 158 (20190810_015712), with 3, 4 or 10 clicks 742, clicks {3: 166, 4: 475, 5: 1387, 6: 656, 7: 304, 8: 157, 9: 135, 10: 101}
+clear, Pacific: 2647, of them on our earlier lists 859, recordings 216, recorders 6, dates 61, most in one recording 84 (20110618_114230), with 3, 4 or 10 clicks 828, clicks {3: 413, 4: 182, 5: 426, 6: 388, 7: 369, 8: 317, 9: 319, 10: 233}
+clear, both seas: 6028, of them on our earlier lists 2452, recordings 386, recorders 24, dates 161, most in one recording 158 (20190810_015712), with 3, 4 or 10 clicks 1570, clicks {3: 579, 4: 657, 5: 1813, 6: 1044, 7: 673, 8: 474, 9: 454, 10: 334}
+likely, Gulf: 1618, of them on our earlier lists 546, recordings 168, recorders 18, dates 98, most in one recording 78 (20190810_015712), with 3, 4 or 10 clicks 455, clicks {3: 151, 4: 231, 5: 524, 6: 280, 7: 186, 8: 83, 9: 90, 10: 73}
+likely, Pacific: 1485, of them on our earlier lists 459, recordings 202, recorders 6, dates 57, most in one recording 41 (20110618_114230), with 3, 4 or 10 clicks 461, clicks {3: 213, 4: 122, 5: 255, 6: 232, 7: 199, 8: 163, 9: 175, 10: 126}
+likely, both seas: 3103, of them on our earlier lists 1005, recordings 370, recorders 24, dates 154, most in one recording 78 (20190810_015712), with 3, 4 or 10 clicks 916, clicks {3: 364, 4: 353, 5: 779, 6: 512, 7: 385, 8: 246, 9: 265, 10: 199}
+Gulf of Mexico {'clear': 3381, 'likely': 1618} dates 112 20180519 to 20200603
+Kona, Hawaii {'clear': 52, 'likely': 30} dates 22 20201007 to 20240823
+Pearl and Hermes Reef A {'clear': 692, 'likely': 364} dates 8 20110417 to 20110706
+Pearl and Hermes Reef B {'clear': 1903, 'likely': 1091} dates 36 20190905 to 20240705
+what the grades say of the earlier lists: 4589 {'clear': 2452, 'likely': 1005, 'piece of a row': 454, 'doubtful': 497, 'echo copy': 94, 'second path': 87}
+
+looks without knowing the source
+look 1, made-up: 22, call 2, undecided 3, not a call 17
+look 1, clear: 62, call 60, undecided 2, not a call 0
+look 1, likely: 24, call 14, undecided 9, not a call 1
+look 1, doubtful: 18, call 3, undecided 13, not a call 2
+look 1, echo copy: 3, call 0, undecided 1, not a call 2
+look 1, second path: 1, call 1, undecided 0, not a call 0
+look 1, piece of a row: 12, call 3, undecided 3, not a call 6
+look 2, made-up: 19, call 3, undecided 3, not a call 13
+look 2, clear: 57, call 47, undecided 8, not a call 2
+look 2, likely: 18, call 9, undecided 9, not a call 0
+look 2, doubtful: 23, call 3, undecided 12, not a call 8
+look 2, echo copy: 9, call 1, undecided 0, not a call 8
+look 2, second path: 1, call 0, undecided 0, not a call 1
+look 2, piece of a row: 12, call 3, undecided 1, not a call 8
+look 3, made-up: 21, call 3, undecided 3, not a call 15
+look 3, clear: 48, call 46, undecided 2, not a call 0
+look 3, likely: 32, call 17, undecided 14, not a call 1
+look 3, doubtful: 15, call 5, undecided 5, not a call 5
+look 3, second path: 1, call 0, undecided 0, not a call 1
+cards {'1': 142, '2': 139, '3': 117} made-up taken for a call 8 of 62

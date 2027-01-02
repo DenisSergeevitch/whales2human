@@ -75,3 +75,17 @@
   slower, 210 calls: the next dive of 20 min or more began within 60 s 0 in 0 blocks on 0 dates, within 300 s 6 in 1 blocks on 1 dates, within 600 s 36 in 6 blocks on 6 dates, within 1200 s 75 in 12 blocks on 7 dates
   gone from 300 s for 20 min: 806 cases, mean gain +0.332, dates above zero 6 of 7, p 0.0625, without the best date +0.234
   gone from 600 s for 20 min: 792 cases, mean gain +0.207, dates above zero 6 of 7, p 0.0234, without the best date +0.147
+13. Codas that the companion's tag lists too, by date, and the companion not sinking
+  061: 0 of 349 cases
+  078: 10 of 126 cases
+  090: 100 of 114 cases
+  091: 61 of 96 cases
+  100: 0 of 69 cases
+  114: 0 of 27 cases
+  119: 36 of 37 cases
+  not sinking: 102 listed, 1 of them fast, 0 gone
+14. A plainer state of the companion: at 10 m or less, and its speed over 60 s from 0.9 m/s down or up
+  state 0.826 bits, saved by the opening +0.281, dates above zero 6 of 7, p 0.0703
+15. Ten slower calls of 100a, 10 April 2015, all followed by an absence
+  state: mean forecast that the caller is gone 0.484 over 10 calls
+  state and opening: mean forecast that the caller is gone 0.086 over 10 calls

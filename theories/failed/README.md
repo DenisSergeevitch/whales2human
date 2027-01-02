@@ -4,6 +4,12 @@
 
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
+[T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
+
+[T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
+
+[T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
+
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
@@ -118,6 +124,8 @@
 [T-2648 · The 90% target at 0.3 and 0.5](mean-retention.md) · [#5158](https://github.com/DenisSergeevitch/whales2human/pull/5158) · @ivanbaluta. On 4,096 new synthetic records with a stable mean, using the previous ten seconds retained 59.81% of the known-mean gain at 0.3 and 91.74% at 0.5. Both estimates improved on local centering. The 90% target failed at 0.3 and remains open at 0.5. Compare ten and forty preceding seconds on new records.
 
 [T-5525 · Four pulses at one fixed point](fixed-arrival.md) · [#5525](https://github.com/DenisSergeevitch/whales2human/pull/5525) · @ivanbaluta · All 42 selected windows still passed with one stationary point and speed per window. A common fit leaves the source unidentified.
+
+[T-5773 · Rejecting wrong-time links](train-rejection.md) · [#5773](https://github.com/DenisSergeevitch/whales2human/pull/5773) · @ivanbaluta · Pulse shape gained 0.62 points over relative level at 80% retention. It lost on six of ten dates.
 
 [T-2648 · Changing the direction of a noise shift](shift-direction.md) · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · @ivanbaluta. At a fixed shift length, random directions raised RMSE 2.07% above ten seconds. Equal shifts on all axes still helped on the same records. The absolute mean of three signed differences can be small when the differences point in opposite directions.
 
@@ -1414,6 +1422,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-227 · Follow the caller’s earlier vertical pace](vertical-pace.md) | On 53 paired openings the five-second depth error rose from 0.28119 to 0.28250 m. | Separate shared motion before the first click from a later change by the second animal. |
 | [T-288 · Adult clicks predict contact with a calf](calf-contact.md) | Raising the chance of a new rubbing mark increased error on both test dates. | Match dive phase and distance, then verify contact independently. |
 | [T-4303 · Less search after a buzz](search-layer.md) | A one-second cut raised error 0.28% on one pair and saved 0.77% on the other against a past feeding profile. | Test mapped patches with measured arrival times. |
+| [T01 · The next 20 seconds of search](prompt-search.md) | Adding a new buzz raised overall error on six of seven pairs. When both alternatives required a new regular end on A, all seven got worse. | Measure arrival and B activity independently. |
 | [T-216 · Regular activity on a second tag](regular-time.md) | Small gains against motion and feeding context lost to B history on two pairs. | Require measured range and enough low-activity minutes. |
 | [T-1259 · Buzz time after a clear minute](buzz-seconds.md) | Error fell by 0.05% on July 1 and rose by 0.04% on July 5. Even hindsight missed 1% on both. [Rotation audit](../../experiments/buzz-rotation/README.md) | Check arrivals and prey on new nearby pairs. |
 | [T-308 Rhythm choice](pace-choice.md) | Choosing the closer rhythm raised error against repeating the opening. | Localize both sources. |
