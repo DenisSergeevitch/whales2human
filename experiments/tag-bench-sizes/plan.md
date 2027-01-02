@@ -334,3 +334,5 @@ The two files do not contain a clock time, a worker count, or a path outside the
 A rule settled while the program is being written goes here, with the date, before the cell it affects is run.
 
 2 January 2027. The supervisor ran the full command at commit `289dc72ee9`, `sizes.py --jobs 12` and again `sizes.py --jobs 7`. The two runs wrote the same bytes. `table.py`, its tests, `tables.md` and the result page were written afterwards from `checks.txt` and `sizes.txt`. No cell was run again.
+
+Note of 2 January 2027, by the supervisor. `reread.py` and `reread.txt` were added after the page was written: other code that rebuilds the six ladders from the cell lines. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5655 and T-5655; the header of this plan keeps its placeholders.

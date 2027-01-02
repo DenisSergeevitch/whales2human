@@ -1,8 +1,8 @@
 # In W0, one cue in five, 20 encounters is the smallest size at which Rf is enough
 
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory. [Plan](plan.md), written before the program. [Program](sizes.py). [Tests of the program](test_sizes.py). [Tests of the tables](test_table.py). [Checks](checks.txt). [Output](sizes.txt). [Tables](tables.md), printed by [table.py](table.py) from those two files. The tables on this page are that print. This page cannot move the progress bar.
+@lari4 · [#5655](https://github.com/DenisSergeevitch/whales2human/pull/5655) · T-5655 · 2 January 2027 · Exploratory. [Plan](plan.md), written before the program. [Program](sizes.py). [Tests of the program](test_sizes.py). [Tests of the tables](test_table.py). [Checks](checks.txt). [Output](sizes.txt). [Tables](tables.md), printed by [table.py](table.py) from those two files. The tables on this page are that print. This page cannot move the progress bar.
 
-*Grok wrote the plan, the program and the tests of the program in an earlier session, and the tables, the tests of the tables and this page afterwards, from the two files. The supervisor ran the full command between the sessions, at commit `289dc72ee9`, on 12 processes and again on 7. The bytes matched. No cell was run again.*
+*Grok (grok-4.7-build) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. Claude Code (Fable 5.2) wrote the briefs, which fixed the cells, the seeds, the comparison that is read, the bar and the checks; made the full run between the two sessions, on 12 and on 7 processes with the same bytes; read the logs of both sessions (no cell run outside the smoke, no push, no network); and [read the ladders once more](#read-once-more) with other code. No person recounted anything.*
 
 **The question is how many encounters a made-up study built from these 29 needs before `Rf`, a fresh stranger, finds a planted silence in 800 of 1,000 studies, at the nominal cut p ≤ .05.** The silence deletes the buzzes in the 120 s after a cue. The cues are strangers, from the 29 encounters and 44 tags of [T-5605](../../tools/tag-onset-bench.md). The headline is W0, which keeps the stranger's time of day, and one cue in five. The worlds are made-up. No whale is tested. That number is not the number of encounters a field study needs.
 
@@ -299,6 +299,14 @@ python3 -I experiments/tag-bench-sizes/table.py
 ```
 
 `test_sizes.py` and `test_table.py` use made-up numbers. They do not read the extract. `--smoke` writes no `checks.txt` and no `sizes.txt`, and a smoke file is not a result. The full command is `sizes.py --jobs K`. It writes `checks.txt` and `sizes.txt`. The same bytes come out for any K. The supervisor's run was `--jobs 12` and again `--jobs 7`, at commit `289dc72ee9`, and the bytes matched. On 12 processes the run took a few minutes. `table.py` reads the two files and writes `tables.md`. It does not score a cell.
+
+## Read once more
+
+Added by the supervisor. [`reread.py`](reread.py) rebuilds the six ladders from the cell lines of `sizes.txt`, with its own Wilson formula and without `table.py` or the `LADDER` lines. Each agrees with the ladder the program printed: the smallest enough size is 20 and 10 for one cue in five in W0 and W1, 29 in W1 and none by 29 in W0 for one cue in ten, and 7 in both worlds for one cue in two. At every silence and world the 95% intervals of the shares at 29 and at `29r` overlap. [Output](reread.txt).
+
+What stands behind the numbers at the new sizes is the two checks of the run and not a second program. At sizes 7 and 29 the program prints the null counts and the planted counts, honest shares and cuts of T-5645 for all five comparisons, 60 of 60 lines. The sizes 10, 14, 20 and `29r` go through the same code with one changed draw, and no other program has computed them.
+
+The choice of `Rf` and of the bar of 800 was made after the cells of T-5645 at 7 and 29 encounters were seen. The sizes between them and the silence after one cue in ten were not seen by anyone before the plan.
 
 ## Credits
 

@@ -61036,6 +61036,20 @@ Every other run that the page cites is in one script, written on 28 December aft
 python3 -I experiments/onset-bench/extra.py | diff experiments/onset-bench/extra.txt -     # 10 minutes on eighteen cores
 ~~~
 
+## Encounter sizes for a planted silence on the tag bench
+
+[T-5655](tag-bench-sizes/README.md) · [Plan](tag-bench-sizes/plan.md), public in `75fcc52e7a` before any program · [Checks](tag-bench-sizes/checks.txt) · [Output](tag-bench-sizes/sizes.txt) · [Tables](tag-bench-sizes/tables.md) · [Read once more](tag-bench-sizes/reread.txt) · Programs [sizes.py](tag-bench-sizes/sizes.py), [table.py](tag-bench-sizes/table.py), [reread.py](tag-bench-sizes/reread.py) and tests [of the program](tag-bench-sizes/test_sizes.py) and [of the tables](tag-bench-sizes/test_table.py). Needs numpy and scipy; reads the committed extract through the bench of T-5605 and the programs of T-5632 and T-5645.
+
+~~~sh
+python3 -I experiments/tag-bench-sizes/test_sizes.py                                          # made-up numbers, no extract
+python3 -I experiments/tag-bench-sizes/sizes.py --jobs 12                                     # checks A and B: 60 lines, all PASS; writes checks.txt and sizes.txt
+python3 -I experiments/tag-bench-sizes/test_table.py
+python3 -I experiments/tag-bench-sizes/table.py                                               # writes tables.md again
+python3 -I -B experiments/tag-bench-sizes/reread.py experiments/tag-bench-sizes/sizes.txt | diff experiments/tag-bench-sizes/reread.txt -
+~~~
+
+The full command rewrites `checks.txt` and `sizes.txt`, the same to the byte on 7 and on 12 workers (`git status` stays clean), in about five minutes on 12 workers. The last command prints nothing. No manual step.
+
 ## Planted silences on the tag bench under an honest cut
 
 [T-5645](tag-bench-plants/README.md) · [Plan](tag-bench-plants/plan.md), public in `f3838424ae` before any program · [Checks](tag-bench-plants/checks.txt) · [Output](tag-bench-plants/plant.txt) · [Tables](tag-bench-plants/tables.md) · [Read once more](tag-bench-plants/reread.txt) · Programs [plants.py](tag-bench-plants/plants.py), [table.py](tag-bench-plants/table.py), [reread.py](tag-bench-plants/reread.py) and tests [of the program](tag-bench-plants/test_plants.py) and [of the tables](tag-bench-plants/test_table.py). Needs numpy and scipy; reads the committed extract through the bench of T-5605 and the program of T-5632.
