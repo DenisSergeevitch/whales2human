@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5946 · Two of 44 balanced assignments reverse the fourth microphone’s gain over emission count](balanced-ears.md) · [#5946](https://github.com/DenisSergeevitch/whales2human/pull/5946) · The gain averages 5.60 points across all rotations but ranges from −1.16 to +13.79 when each receiver selects once and judges once. Choose the selector and judge roles in advance on a new array and compare to selection by the three fitting receivers too.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -26,6 +24,8 @@
 [T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
 
 [T01 · Which search restarts helped?](restart-specificity.md) · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · Matching both movement signs leaves only 12 schedules on the close encounter.
+
+[T-5946 · Two of 44 balanced assignments reverse the fourth microphone’s gain over emission count](balanced-ears.md) · [#5946](https://github.com/DenisSergeevitch/whales2human/pull/5946) · The gain averages 5.60 points across all rotations but ranges from −1.16 to +13.79 when each receiver selects once and judges once. Choose the selector and judge roles in advance on a new array and compare to selection by the three fitting receivers too.
 
 [T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.
 
