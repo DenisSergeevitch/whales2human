@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5962 · At a 50% threshold the six Norwegian probability updates add one false alert](entry-thresholds.md) · [#5962](https://github.com/DenisSergeevitch/whales2human/pull/5962) · At 0.5 the update costs 0.015625 in equal-block loss. Two threshold intervals improve in all four fixed-fit omissions after checking total loss. Preselect the action threshold and alert cost on fresh tags with independent onset and label checks.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
