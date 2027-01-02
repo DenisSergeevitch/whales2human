@@ -6,6 +6,8 @@
 
 [T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
 
+[T-3274 · A second low event](before-slow.md) · [#5961](https://github.com/DenisSergeevitch/whales2human/pull/5961) · An alert without waiting for five clicks raised error on 3,008 pairs. The early and later windows share most of their detections.
+
 [T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
 
 [T-5781 · Vertical turn order on hunting tracks](depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · 21/69 reversals after fresh turns, 44/134 otherwise. Brier error fell .25457 to .24948 in 2017–18 and rose .22970841 to .22971201 in 2019–20. Pooled gain .00230 (−.00464 to +.01394).
