@@ -43,3 +43,7 @@ if __name__ == "__main__":
         X = [x for x in G[k] if 6 <= x[4] <= 8]; a = part(X, 20000); Z = np.array([part(again(X)) for _ in range(300)]); line = f"  {k}: over gaps of other codas {text(a[0] - a[1], Z[:, 0] - Z[:, 1])}"
         if (q := k.split(",")[0] + ", pieces of rows") in G: Y = [x for x in G[q] if 6 <= x[4] <= 8]; line += "; over pieces of rows " + text(a[0] - part(Y)[0], Z[:, 0] - np.array([part(again(Y), 1)[0] for _ in range(300)]))
         print(line)
+    print("\nthe mirror shape, slows and then quickens (longest gap inside, gaps rise to it and fall from there), over gaps of other codas. Asked by @cheack in review: if neighbouring gaps were only alike, both shapes would be common")
+    shape, turn = turn, lambda g: shape(1 / g)
+    for k in [k for k in G if "," not in k or "clan" in k]:
+        X = [x for x in G[k] if 6 <= x[4] <= 8]; a = part(X, 20000); Z = np.array([part(again(X)) for _ in range(300)]); print(f"  {k}: {text(a[0] - a[1], Z[:, 0] - Z[:, 1])}")

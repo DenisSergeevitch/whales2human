@@ -48,3 +48,11 @@ how much more than that, points of 100: mean of the differences at 6, 7 and 8 cl
   Dominica, clan EC2: over gaps of other codas +0.3 (-3.2 to +5.0)
   Pacific Islands, another reader: over gaps of other codas +2.4 (-1.5 to +6.0); over pieces of rows +0.3 (-8.4 to +6.4)
   Gulf of Mexico, another reader: over gaps of other codas +12.8 (+8.1 to +16.6); over pieces of rows +5.5 (-4.6 to +12.2)
+
+the mirror shape, slows and then quickens (longest gap inside, gaps rise to it and fall from there), over gaps of other codas. Asked by @cheack in review: if neighbouring gaps were only alike, both shapes would be common
+  Gulf of Mexico: +0.9 (-0.5 to +2.6)
+  Pacific Islands: -1.7 (-4.4 to +1.0)
+  Blake Escarpment: +0.2 (-2.3 to +2.2)
+  Ladd Seamount: -1.1 (-3.1 to -0.2)
+  Dominica, clan EC1: -1.4 (-3.0 to +0.2)
+  Dominica, clan EC2: +0.3 (-1.8 to +4.4)
