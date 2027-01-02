@@ -1,0 +1,314 @@
+near-follower-second trial
+studies 400
+seed 20270104
+bootstrap seed 0 reps 4000
+order layout cut wrong share study
+geometry M-grid B-side C-always
+truth-reading scaled
+cut 1200 layout 1 days 22 error 0.68 world 0.0 truth 0.4875 cover 376/400
+share 0.1 still 0/400 cannot 1/400 hidden 399/400
+share 0.2 still 77/400 cannot 47/400 hidden 276/400
+share 0.4 still 348/400 cannot 13/400 hidden 39/400
+cut 1200 layout 1 days 22 error 0.68 world 0.1 truth 2.1798 cover 369/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 1/400 hidden 399/400
+share 0.4 still 206/400 cannot 53/400 hidden 141/400
+cut 1200 layout 1 days 22 error 0.68 world 0.2 truth 3.9491 cover 366/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 32/400 cannot 52/400 hidden 316/400
+cut 1200 layout 1 days 22 error 0.68 world 0.4 truth 7.3058 cover 368/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 1 days 22 error 0.57 world 0.0 truth 0.3373 cover 363/400
+share 0.1 still 0/400 cannot 1/400 hidden 399/400
+share 0.2 still 90/400 cannot 54/400 hidden 256/400
+share 0.4 still 356/400 cannot 18/400 hidden 26/400
+cut 1200 layout 1 days 22 error 0.57 world 0.1 truth 2.1873 cover 366/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 1/400 cannot 1/400 hidden 398/400
+share 0.4 still 254/400 cannot 46/400 hidden 100/400
+cut 1200 layout 1 days 22 error 0.57 world 0.2 truth 4.1342 cover 371/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 41/400 cannot 47/400 hidden 312/400
+cut 1200 layout 1 days 22 error 0.57 world 0.4 truth 7.8222 cover 350/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 1 days 22 error 0.81 world 0.0 truth 0.6603 cover 366/400
+share 0.1 still 1/400 cannot 1/400 hidden 398/400
+share 0.2 still 75/400 cannot 40/400 hidden 285/400
+share 0.4 still 328/400 cannot 27/400 hidden 45/400
+cut 1200 layout 1 days 22 error 0.81 world 0.1 truth 2.1712 cover 374/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 1/400 hidden 399/400
+share 0.4 still 198/400 cannot 55/400 hidden 147/400
+cut 1200 layout 1 days 22 error 0.81 world 0.2 truth 3.7389 cover 377/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 62/400 cannot 38/400 hidden 300/400
+cut 1200 layout 1 days 22 error 0.81 world 0.4 truth 6.7187 cover 365/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 1 days 21 error 0.68 world 0.0 truth 0.3419 cover 363/400
+share 0.1 still 1/400 cannot 0/400 hidden 399/400
+share 0.2 still 57/400 cannot 27/400 hidden 316/400
+share 0.4 still 297/400 cannot 24/400 hidden 79/400
+cut 1000 layout 1 days 21 error 0.68 world 0.1 truth 1.9724 cover 365/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 4/400 hidden 396/400
+share 0.4 still 167/400 cannot 38/400 hidden 195/400
+cut 1000 layout 1 days 21 error 0.68 world 0.2 truth 3.6868 cover 363/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 30/400 cannot 23/400 hidden 347/400
+cut 1000 layout 1 days 21 error 0.68 world 0.4 truth 6.9692 cover 370/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 1 days 21 error 0.57 world 0.0 truth 0.1734 cover 368/400
+share 0.1 still 1/400 cannot 1/400 hidden 398/400
+share 0.2 still 71/400 cannot 30/400 hidden 299/400
+share 0.4 still 305/400 cannot 33/400 hidden 62/400
+cut 1000 layout 1 days 21 error 0.57 world 0.1 truth 1.9544 cover 361/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 1/400 hidden 399/400
+share 0.4 still 171/400 cannot 42/400 hidden 187/400
+cut 1000 layout 1 days 21 error 0.57 world 0.2 truth 3.8407 cover 365/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 37/400 cannot 28/400 hidden 335/400
+cut 1000 layout 1 days 21 error 0.57 world 0.4 truth 7.4503 cover 366/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 1 days 21 error 0.81 world 0.0 truth 0.5358 cover 373/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 45/400 cannot 25/400 hidden 330/400
+share 0.4 still 277/400 cannot 24/400 hidden 99/400
+cut 1000 layout 1 days 21 error 0.81 world 0.1 truth 1.9930 cover 362/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 3/400 cannot 0/400 hidden 397/400
+share 0.4 still 144/400 cannot 40/400 hidden 216/400
+cut 1000 layout 1 days 21 error 0.81 world 0.2 truth 3.5124 cover 368/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 39/400 cannot 24/400 hidden 337/400
+cut 1000 layout 1 days 21 error 0.81 world 0.4 truth 6.4229 cover 361/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 2 days 44 error 0.68 world 0.0 truth 0.4875 cover 369/400
+share 0.1 still 1/400 cannot 5/400 hidden 394/400
+share 0.2 still 247/400 cannot 62/400 hidden 91/400
+share 0.4 still 397/400 cannot 2/400 hidden 1/400
+cut 1200 layout 2 days 44 error 0.68 world 0.1 truth 2.1798 cover 359/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 5/400 hidden 395/400
+share 0.4 still 358/400 cannot 28/400 hidden 14/400
+cut 1200 layout 2 days 44 error 0.68 world 0.2 truth 3.9491 cover 377/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 141/400 cannot 99/400 hidden 160/400
+cut 1200 layout 2 days 44 error 0.68 world 0.4 truth 7.3058 cover 370/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 2 days 44 error 0.57 world 0.0 truth 0.3373 cover 376/400
+share 0.1 still 0/400 cannot 4/400 hidden 396/400
+share 0.2 still 245/400 cannot 65/400 hidden 90/400
+share 0.4 still 399/400 cannot 1/400 hidden 0/400
+cut 1200 layout 2 days 44 error 0.57 world 0.1 truth 2.1873 cover 366/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 9/400 hidden 391/400
+share 0.4 still 367/400 cannot 25/400 hidden 8/400
+cut 1200 layout 2 days 44 error 0.57 world 0.2 truth 4.1342 cover 365/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 127/400 cannot 120/400 hidden 153/400
+cut 1200 layout 2 days 44 error 0.57 world 0.4 truth 7.8222 cover 374/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 2 days 44 error 0.81 world 0.0 truth 0.6603 cover 378/400
+share 0.1 still 1/400 cannot 1/400 hidden 398/400
+share 0.2 still 232/400 cannot 67/400 hidden 101/400
+share 0.4 still 393/400 cannot 2/400 hidden 5/400
+cut 1200 layout 2 days 44 error 0.81 world 0.1 truth 2.1712 cover 367/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 8/400 hidden 392/400
+share 0.4 still 344/400 cannot 27/400 hidden 29/400
+cut 1200 layout 2 days 44 error 0.81 world 0.2 truth 3.7389 cover 365/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 137/400 cannot 89/400 hidden 174/400
+cut 1200 layout 2 days 44 error 0.81 world 0.4 truth 6.7187 cover 375/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 2 days 42 error 0.68 world 0.0 truth 0.3419 cover 369/400
+share 0.1 still 2/400 cannot 2/400 hidden 396/400
+share 0.2 still 171/400 cannot 55/400 hidden 174/400
+share 0.4 still 392/400 cannot 3/400 hidden 5/400
+cut 1000 layout 2 days 42 error 0.68 world 0.1 truth 1.9724 cover 364/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 1/400 cannot 2/400 hidden 397/400
+share 0.4 still 308/400 cannot 44/400 hidden 48/400
+cut 1000 layout 2 days 42 error 0.68 world 0.2 truth 3.6868 cover 364/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 83/400 cannot 53/400 hidden 264/400
+cut 1000 layout 2 days 42 error 0.68 world 0.4 truth 6.9692 cover 372/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 1/400 cannot 0/400 hidden 399/400
+cut 1000 layout 2 days 42 error 0.57 world 0.0 truth 0.1734 cover 382/400
+share 0.1 still 1/400 cannot 1/400 hidden 398/400
+share 0.2 still 181/400 cannot 64/400 hidden 155/400
+share 0.4 still 395/400 cannot 0/400 hidden 5/400
+cut 1000 layout 2 days 42 error 0.57 world 0.1 truth 1.9544 cover 372/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 1/400 cannot 1/400 hidden 398/400
+share 0.4 still 340/400 cannot 27/400 hidden 33/400
+cut 1000 layout 2 days 42 error 0.57 world 0.2 truth 3.8407 cover 369/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 85/400 cannot 77/400 hidden 238/400
+cut 1000 layout 2 days 42 error 0.57 world 0.4 truth 7.4503 cover 382/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 2 days 42 error 0.81 world 0.0 truth 0.5358 cover 373/400
+share 0.1 still 3/400 cannot 0/400 hidden 397/400
+share 0.2 still 141/400 cannot 54/400 hidden 205/400
+share 0.4 still 380/400 cannot 6/400 hidden 14/400
+cut 1000 layout 2 days 42 error 0.81 world 0.1 truth 1.9930 cover 364/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 2/400 cannot 6/400 hidden 392/400
+share 0.4 still 302/400 cannot 42/400 hidden 56/400
+cut 1000 layout 2 days 42 error 0.81 world 0.2 truth 3.5124 cover 371/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 97/400 cannot 69/400 hidden 234/400
+cut 1000 layout 2 days 42 error 0.81 world 0.4 truth 6.4229 cover 370/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 4 days 88 error 0.68 world 0.0 truth 0.4875 cover 377/400
+share 0.1 still 12/400 cannot 39/400 hidden 349/400
+share 0.2 still 384/400 cannot 14/400 hidden 2/400
+share 0.4 still 400/400 cannot 0/400 hidden 0/400
+cut 1200 layout 4 days 88 error 0.68 world 0.1 truth 2.1798 cover 376/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 10/400 cannot 59/400 hidden 331/400
+share 0.4 still 400/400 cannot 0/400 hidden 0/400
+cut 1200 layout 4 days 88 error 0.68 world 0.2 truth 3.9491 cover 379/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 327/400 cannot 55/400 hidden 18/400
+cut 1200 layout 4 days 88 error 0.68 world 0.4 truth 7.3058 cover 370/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 4 days 88 error 0.57 world 0.0 truth 0.3373 cover 372/400
+share 0.1 still 10/400 cannot 62/400 hidden 328/400
+share 0.2 still 390/400 cannot 10/400 hidden 0/400
+share 0.4 still 400/400 cannot 0/400 hidden 0/400
+cut 1200 layout 4 days 88 error 0.57 world 0.1 truth 2.1873 cover 385/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 6/400 cannot 55/400 hidden 339/400
+share 0.4 still 398/400 cannot 1/400 hidden 1/400
+cut 1200 layout 4 days 88 error 0.57 world 0.2 truth 4.1342 cover 384/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 330/400 cannot 52/400 hidden 18/400
+cut 1200 layout 4 days 88 error 0.57 world 0.4 truth 7.8222 cover 383/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1200 layout 4 days 88 error 0.81 world 0.0 truth 0.6603 cover 373/400
+share 0.1 still 9/400 cannot 29/400 hidden 362/400
+share 0.2 still 385/400 cannot 9/400 hidden 6/400
+share 0.4 still 400/400 cannot 0/400 hidden 0/400
+cut 1200 layout 4 days 88 error 0.81 world 0.1 truth 2.1712 cover 367/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 11/400 cannot 73/400 hidden 316/400
+share 0.4 still 398/400 cannot 2/400 hidden 0/400
+cut 1200 layout 4 days 88 error 0.81 world 0.2 truth 3.7389 cover 376/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 309/400 cannot 63/400 hidden 28/400
+cut 1200 layout 4 days 88 error 0.81 world 0.4 truth 6.7187 cover 379/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 4 days 84 error 0.68 world 0.0 truth 0.3419 cover 377/400
+share 0.1 still 3/400 cannot 11/400 hidden 386/400
+share 0.2 still 349/400 cannot 30/400 hidden 21/400
+share 0.4 still 398/400 cannot 0/400 hidden 2/400
+cut 1000 layout 4 days 84 error 0.68 world 0.1 truth 1.9724 cover 375/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 4/400 cannot 20/400 hidden 376/400
+share 0.4 still 393/400 cannot 6/400 hidden 1/400
+cut 1000 layout 4 days 84 error 0.68 world 0.2 truth 3.6868 cover 380/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 258/400 cannot 77/400 hidden 65/400
+cut 1000 layout 4 days 84 error 0.68 world 0.4 truth 6.9692 cover 383/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 4 days 84 error 0.57 world 0.0 truth 0.1734 cover 370/400
+share 0.1 still 4/400 cannot 17/400 hidden 379/400
+share 0.2 still 362/400 cannot 29/400 hidden 9/400
+share 0.4 still 400/400 cannot 0/400 hidden 0/400
+cut 1000 layout 4 days 84 error 0.57 world 0.1 truth 1.9544 cover 379/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 1/400 cannot 16/400 hidden 383/400
+share 0.4 still 397/400 cannot 1/400 hidden 2/400
+cut 1000 layout 4 days 84 error 0.57 world 0.2 truth 3.8407 cover 380/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 278/400 cannot 81/400 hidden 41/400
+cut 1000 layout 4 days 84 error 0.57 world 0.4 truth 7.4503 cover 367/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 0/400 cannot 0/400 hidden 400/400
+cut 1000 layout 4 days 84 error 0.81 world 0.0 truth 0.5358 cover 374/400
+share 0.1 still 0/400 cannot 10/400 hidden 390/400
+share 0.2 still 345/400 cannot 28/400 hidden 27/400
+share 0.4 still 399/400 cannot 0/400 hidden 1/400
+cut 1000 layout 4 days 84 error 0.81 world 0.1 truth 1.9930 cover 378/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 8/400 cannot 28/400 hidden 364/400
+share 0.4 still 392/400 cannot 6/400 hidden 2/400
+cut 1000 layout 4 days 84 error 0.81 world 0.2 truth 3.5124 cover 375/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 254/400 cannot 79/400 hidden 67/400
+cut 1000 layout 4 days 84 error 0.81 world 0.4 truth 6.4229 cover 375/400
+share 0.1 still 0/400 cannot 0/400 hidden 400/400
+share 0.2 still 0/400 cannot 0/400 hidden 400/400
+share 0.4 still 1/400 cannot 0/400 hidden 399/400
+GATE cut 1200 layout 1 error 0.68 null fifth still 77/400
+GATE cut 1200 layout 1 error 0.68 follower fifth still 0/400
+GATE open no
+DAYS layout 2 days 44 null fifth still 247/400 follower fifth still 0/400 meets no
+DAYS layout 4 days 88 null fifth still 384/400 follower fifth still 0/400 meets yes
+scored cut 1200 error 0.68
+22 days, world 0.0: a tenth plan 0 scored 0; a fifth plan 77 scored 77; two fifths plan 348 scored 348; of 400
+22 days, world 0.1: a tenth plan 0 scored 0; a fifth plan 0 scored 66; two fifths plan 206 scored 302; of 400
+22 days, world 0.2: a tenth plan 0 scored 0; a fifth plan 0 scored 40; two fifths plan 32 scored 247; of 400
+22 days, world 0.4: a tenth plan 0 scored 0; a fifth plan 0 scored 5; two fifths plan 0 scored 77; of 400
+44 days, world 0.0: a tenth plan 1 scored 1; a fifth plan 247 scored 247; two fifths plan 397 scored 397; of 400
+44 days, world 0.1: a tenth plan 0 scored 0; a fifth plan 0 scored 220; two fifths plan 358 scored 393; of 400
+44 days, world 0.2: a tenth plan 0 scored 1; a fifth plan 0 scored 162; two fifths plan 141 scored 373; of 400
+44 days, world 0.4: a tenth plan 0 scored 0; a fifth plan 0 scored 22; two fifths plan 0 scored 187; of 400
+88 days, world 0.0: a tenth plan 12 scored 12; a fifth plan 384 scored 384; two fifths plan 400 scored 400; of 400
+88 days, world 0.1: a tenth plan 0 scored 11; a fifth plan 10 scored 386; two fifths plan 400 scored 400; of 400
+88 days, world 0.2: a tenth plan 0 scored 13; a fifth plan 0 scored 357; two fifths plan 327 scored 397; of 400
+88 days, world 0.4: a tenth plan 0 scored 0; a fifth plan 0 scored 98; two fifths plan 0 scored 349; of 400
+same-rows M-grid B-side C-range matches a geometry already run
