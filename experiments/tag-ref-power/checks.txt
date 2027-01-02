@@ -1,0 +1,33 @@
+tag-ref-power checks
+CHECK A cue=W0 share=0.2 size=7 Rf 384/384 PASS
+CHECK A cue=W0 share=0.2 size=29 Rf 944/944 PASS
+CHECK A cue=W1 share=0.2 size=7 Rf 683/683 PASS
+CHECK A cue=W1 share=0.2 size=29 Rf 1000/1000 PASS
+CHECK A cue=W0 share=0.5 size=7 Rf 839/839 PASS
+CHECK A cue=W0 share=0.5 size=29 Rf 1000/1000 PASS
+CHECK A cue=W1 share=0.5 size=7 Rf 994/994 PASS
+CHECK A cue=W1 share=0.5 size=29 Rf 1000/1000 PASS
+CHECK B cue=W0 share=0.2 size=7 refs=W0,W1 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=W0 share=0.2 size=29 refs=W0,W1 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=W0 share=0.5 size=7 refs=W0,W1 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=W0 share=0.5 size=29 refs=W0,W1 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=L50a share=0.2 size=7 refs=L50a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50a share=0.2 size=29 refs=L50a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50a share=0.5 size=7 refs=L50a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50a share=0.5 size=29 refs=L50a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50b share=0.2 size=7 refs=L50b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50b share=0.2 size=29 refs=L50b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50b share=0.5 size=7 refs=L50b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L50b share=0.5 size=29 refs=L50b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75a share=0.2 size=7 refs=L75a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75a share=0.2 size=29 refs=L75a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75a share=0.5 size=7 refs=L75a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75a share=0.5 size=29 refs=L75a,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75b share=0.2 size=7 refs=L75b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75b share=0.2 size=29 refs=L75b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75b share=0.5 size=7 refs=L75b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=L75b share=0.5 size=29 refs=L75b,W1,W0 studies=1000 compared=56000/56000 differ=0 PASS
+CHECK B cue=W1 share=0.2 size=7 refs=W1,W0 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=W1 share=0.2 size=29 refs=W1,W0 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=W1 share=0.5 size=7 refs=W1,W0 studies=1000 compared=28000/28000 differ=0 PASS
+CHECK B cue=W1 share=0.5 size=29 refs=W1,W0 studies=1000 compared=28000/28000 differ=0 PASS

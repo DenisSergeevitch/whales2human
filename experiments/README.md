@@ -61359,6 +61359,79 @@ python3 -I -B experiments/tag-pair-worlds/clock.py | diff experiments/tag-pair-w
 
 Under a minute in all. The last two commands print nothing. No manual step.
 
+## The side of p of a mismatched stranger reference
+
+[T-5821](tag-ref-side/README.md) · [Plan](tag-ref-side/plan.md), public in `f793a09258` before any program · [Output](tag-ref-side/side.txt) · [Checks](tag-ref-side/checks.txt) · [Kept counts](tag-ref-side/sides.txt) · [Tables](tag-ref-side/tables.md) · [Second count](tag-ref-side/recount.txt) · Programs [side.py](tag-ref-side/side.py), [table.py](tag-ref-side/table.py), [recount.py](tag-ref-side/recount.py) and tests [of the program](tag-ref-side/test_side.py) and [of the tables](tag-ref-side/test_table.py) · @lari4 · [#5821](https://github.com/DenisSergeevitch/whales2human/pull/5821). Sits on T-5754 ([#5754](https://github.com/DenisSergeevitch/whales2human/pull/5754)). `side.py`, `test_side.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
+
+~~~sh
+python3 -I experiments/tag-ref-side/test_side.py                                                    # made-up numbers, no extract
+python3 -I experiments/tag-ref-side/side.py --jobs 8                                                # checks B, P and C, then both readings; about 11 minutes
+python3 -I experiments/tag-ref-side/test_table.py
+python3 -I experiments/tag-ref-side/table.py --check                                                # tables.md is the print of the outputs
+python3 -I -B experiments/tag-ref-side/recount.py experiments/tag-ref-side/sides.txt experiments/tag-ref-side/side.txt | diff experiments/tag-ref-side/recount.txt -
+~~~
+
+The last command prints nothing. No manual step.
+
+## Stranger references at an equal false-alarm rate
+
+[T-5754](tag-ref-roc/README.md) · [Plan](tag-ref-roc/plan.md), public in `406b150a9c` before any program · [Output](tag-ref-roc/roc.txt) · [Checks](tag-ref-roc/checks.txt) · [Kept p values](tag-ref-roc/pvalues.txt) · [Tables](tag-ref-roc/tables.md) · [Second reading](tag-ref-roc/recount.txt) · Programs [roc.py](tag-ref-roc/roc.py), [table.py](tag-ref-roc/table.py), [recount.py](tag-ref-roc/recount.py) and tests [of the program](tag-ref-roc/test_roc.py) and [of the tables](tag-ref-roc/test_table.py) · @lari4 · [#5754](https://github.com/DenisSergeevitch/whales2human/pull/5754). Sits on T-5741 ([#5741](https://github.com/DenisSergeevitch/whales2human/pull/5741)). `roc.py` and `test_roc.py` need numpy and scipy, `recount.py` needs numpy; `table.py` and its tests need neither.
+
+~~~sh
+python3 -I experiments/tag-ref-roc/test_roc.py                                                       # made-up records, no extract
+python3 -I experiments/tag-ref-roc/roc.py --jobs 12                                                  # checks B, N and P, then the curves; about 6 minutes
+python3 -I experiments/tag-ref-roc/test_table.py
+python3 -I experiments/tag-ref-roc/table.py --check                                                  # tables.md is the print of the outputs
+python3 -I -B experiments/tag-ref-roc/recount.py experiments/tag-ref-roc/pvalues.txt experiments/tag-ref-roc/roc.txt | diff experiments/tag-ref-roc/recount.txt -
+~~~
+
+The last command prints nothing. No manual step.
+
+## Power of the stranger reference placed another way than the cues
+
+[T-5741](tag-ref-power/README.md) · [Plan](tag-ref-power/plan.md), public in `03c9a33421` before any program · [Output](tag-ref-power/power.txt) · [Checks](tag-ref-power/checks.txt) · [Tables](tag-ref-power/tables.md) · [Second count](tag-ref-power/recount.txt) · Programs [power.py](tag-ref-power/power.py), [table.py](tag-ref-power/table.py), [recount.py](tag-ref-power/recount.py) and tests [of the program](tag-ref-power/test_power.py) and [of the tables](tag-ref-power/test_table.py) · @lari4 · [#5741](https://github.com/DenisSergeevitch/whales2human/pull/5741). Sits on T-5734 ([#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734)). `power.py`, `test_power.py` and `recount.py` need numpy and scipy; `table.py` and its tests need neither.
+
+~~~sh
+python3 -I experiments/tag-ref-power/test_power.py                                                  # made-up records, no extract
+python3 -I experiments/tag-ref-power/power.py --jobs 6                                              # checks A and B, then the 24 groups; about 35 minutes on a busy machine
+python3 -I experiments/tag-ref-power/test_table.py
+python3 -I experiments/tag-ref-power/table.py --check                                               # tables.md is the print of the outputs
+python3 -I -B experiments/tag-ref-power/recount.py experiments/tag-ref-power/power.txt | diff experiments/tag-ref-power/recount.txt -
+~~~
+
+The last command prints nothing. No manual step.
+
+## Stranger reference placed another way than the cues
+
+[T-5734](tag-ref-mismatch/README.md) · [Plan](tag-ref-mismatch/plan.md), public in `65dab93cea` before any program · [Output](tag-ref-mismatch/mismatch.txt) · [Checks](tag-ref-mismatch/checks.txt) · [Tables](tag-ref-mismatch/tables.md) · [Second count](tag-ref-mismatch/recount.txt) · [Paired reading](tag-ref-mismatch/paired.txt), added after the results · Programs [mismatch.py](tag-ref-mismatch/mismatch.py), [table.py](tag-ref-mismatch/table.py), [recount.py](tag-ref-mismatch/recount.py), [paired.py](tag-ref-mismatch/paired.py) and tests [of the program](tag-ref-mismatch/test_mismatch.py) and [of the tables](tag-ref-mismatch/test_table.py) · @lari4 · [#5734](https://github.com/DenisSergeevitch/whales2human/pull/5734). Sits on T-5690 ([#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690)). The programs need numpy.
+
+~~~sh
+python3 -I experiments/tag-ref-mismatch/test_mismatch.py                                            # made-up records, no extract
+python3 -I experiments/tag-ref-mismatch/mismatch.py --jobs 12                                       # four published cells again, then the 40 new ones; about 15 minutes
+python3 -I experiments/tag-ref-mismatch/test_table.py
+python3 -I experiments/tag-ref-mismatch/table.py --check                                            # tables.md is the print of the outputs
+python3 -I -B experiments/tag-ref-mismatch/recount.py experiments/tag-ref-mismatch/mismatch.txt | diff experiments/tag-ref-mismatch/recount.txt -
+python3 -I -B experiments/tag-ref-mismatch/paired.py | diff experiments/tag-ref-mismatch/paired.txt -
+~~~
+
+The two last commands print nothing. No manual step.
+
+## Tag bench between the clock and locked hunts
+
+[T-5690](tag-world-between/README.md) · [Plan](tag-world-between/plan.md), public in `0eaee60544` before any program · [Output](tag-world-between/between.txt) · [Checks](tag-world-between/checks.txt) · [Worlds](tag-world-between/worlds.txt) · [Tables](tag-world-between/tables.md) · [Recount](tag-world-between/recount.txt) · [The two draws](tag-world-between/draws.txt) · Programs [between.py](tag-world-between/between.py), [table.py](tag-world-between/table.py), [recount.py](tag-world-between/recount.py), [draws.py](tag-world-between/draws.py) and tests [of the program](tag-world-between/test_between.py) and [of the tables](tag-world-between/test_table.py) · @lari4 · [#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690). `between.py` and `recount.py` need numpy and read the committed extract through the bench of T-5605; the tables and `draws.py` are the standard library.
+
+~~~sh
+python3 -I experiments/tag-world-between/test_between.py                                          # made-up records, no extract
+python3 -I experiments/tag-world-between/between.py worlds                                        # the check of the endpoints; writes worlds.txt again
+python3 -I experiments/tag-world-between/between.py --jobs 12                                     # the published cells again, then the 12 new ones; about 5 minutes
+python3 -I experiments/tag-world-between/test_table.py
+python3 -I experiments/tag-world-between/table.py                                                 # writes tables.md again
+python3 -I -B experiments/tag-world-between/recount.py | diff experiments/tag-world-between/recount.txt -
+python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-world-between/draws.txt -
+~~~
+
+The two last commands print nothing. No manual step.
+
 ## Onset bench with a shared state
 
 [T-4582](../tools/onset-state.md) · [Plan](onset-shared-state/plan.md), public in `149f433331` before any run, with twelve notes in `8226a93e1f` before the first. Standard library only, tested with Python 3.13. It reads the same tables as the [Onset bench](#onset-bench), checks their SHA-256 and stops on any other file. The worlds are in `tools/onset_bench.py`. From the repository root:

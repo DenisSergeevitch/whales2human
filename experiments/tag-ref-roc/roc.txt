@@ -1,0 +1,424 @@
+tag-ref-roc
+CHECK B PASS
+CHECK N PASS
+CHECK P PASS
+GROUP cue=W0 share=0.2 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,0
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=2 p=0.019900 a=40 f=242
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=3 p=0.029851 a=67 f=290
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=4 p=0.039801 a=86 f=345
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=5 p=0.049751 a=109 f=384
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=6 p=0.059701 a=137 f=422
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=7 p=0.069652 a=158 f=448
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=8 p=0.079602 a=178 f=464
+POINT cue=W0 share=0.2 size=7 ref=W0 role=matched+clock: t=9 p=0.089552 a=191 f=496
+F cue=W0 share=0.2 size=7 ref=W0 role=matched+clock A=80 F=327.63 w=0.6842 lower: t=3 p=0.029851 a=67 f=290 upper: t=4 p=0.039801 a=86 f=345
+F cue=W0 share=0.2 size=7 ref=W0 role=matched+clock A=100 F=368.74 w=0.6087 lower: t=4 p=0.039801 a=86 f=345 upper: t=5 p=0.049751 a=109 f=384
+F cue=W0 share=0.2 size=7 ref=W0 role=matched+clock A=120 F=398.93 w=0.3929 lower: t=5 p=0.049751 a=109 f=384 upper: t=6 p=0.059701 a=137 f=422
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=2 p=0.019900 a=53 f=217
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=76 f=275
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=94 f=331
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=113 f=361
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=130 f=403
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=153 f=430
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=174 f=461
+POINT cue=W0 share=0.2 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=190 f=485
+F cue=W0 share=0.2 size=7 ref=W1 role=hunt-number A=80 F=287.44 w=0.2222 lower: t=3 p=0.029851 a=76 f=275 upper: t=4 p=0.039801 a=94 f=331
+F cue=W0 share=0.2 size=7 ref=W1 role=hunt-number A=100 F=340.47 w=0.3158 lower: t=4 p=0.039801 a=94 f=331 upper: t=5 p=0.049751 a=113 f=361
+F cue=W0 share=0.2 size=7 ref=W1 role=hunt-number A=120 F=378.29 w=0.4118 lower: t=5 p=0.049751 a=113 f=361 upper: t=6 p=0.059701 a=130 f=403
+D cue=W0 share=0.2 size=7 ref=W1 role=hunt-number F100=340.47 matched=368.74 D=-28.27 interval=-70.14..+7.08 [not told apart] D80=-40.19 D120=-20.63 | nominal found=361 matched=384 diff=-23 more=69 fewer=92 [not-told-apart]
+GROUP cue=W0 share=0.5 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,1
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=2 p=0.019900 a=40 f=721
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=3 p=0.029851 a=67 f=786
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=4 p=0.039801 a=86 f=818
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=5 p=0.049751 a=109 f=839
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=6 p=0.059701 a=137 f=862
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=7 p=0.069652 a=158 f=879
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=8 p=0.079602 a=178 f=894
+POINT cue=W0 share=0.5 size=7 ref=W0 role=matched+clock: t=9 p=0.089552 a=191 f=906
+F cue=W0 share=0.5 size=7 ref=W0 role=matched+clock A=80 F=807.89 w=0.6842 lower: t=3 p=0.029851 a=67 f=786 upper: t=4 p=0.039801 a=86 f=818
+F cue=W0 share=0.5 size=7 ref=W0 role=matched+clock A=100 F=830.78 w=0.6087 lower: t=4 p=0.039801 a=86 f=818 upper: t=5 p=0.049751 a=109 f=839
+F cue=W0 share=0.5 size=7 ref=W0 role=matched+clock A=120 F=848.04 w=0.3929 lower: t=5 p=0.049751 a=109 f=839 upper: t=6 p=0.059701 a=137 f=862
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=2 p=0.019900 a=53 f=738
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=76 f=800
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=94 f=834
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=113 f=865
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=130 f=884
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=153 f=899
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=174 f=905
+POINT cue=W0 share=0.5 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=190 f=916
+F cue=W0 share=0.5 size=7 ref=W1 role=hunt-number A=80 F=807.56 w=0.2222 lower: t=3 p=0.029851 a=76 f=800 upper: t=4 p=0.039801 a=94 f=834
+F cue=W0 share=0.5 size=7 ref=W1 role=hunt-number A=100 F=843.79 w=0.3158 lower: t=4 p=0.039801 a=94 f=834 upper: t=5 p=0.049751 a=113 f=865
+F cue=W0 share=0.5 size=7 ref=W1 role=hunt-number A=120 F=872.82 w=0.4118 lower: t=5 p=0.049751 a=113 f=865 upper: t=6 p=0.059701 a=130 f=884
+D cue=W0 share=0.5 size=7 ref=W1 role=hunt-number F100=843.79 matched=830.78 D=+13.01 interval=-17.88..+43.03 [not told apart] D80=-0.34 D120=+24.79 | nominal found=865 matched=839 diff=+26 more=59 fewer=33 [more]
+GROUP cue=L50a share=0.2 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,2
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=2 p=0.019900 a=41 f=394
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=3 p=0.029851 a=56 f=472
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=4 p=0.039801 a=76 f=525
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=5 p=0.049751 a=93 f=573
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=6 p=0.059701 a=112 f=612
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=7 p=0.069652 a=136 f=650
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=8 p=0.079602 a=154 f=671
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=9 p=0.089552 a=171 f=691
+POINT cue=L50a share=0.2 size=7 ref=L50a role=matched: t=10 p=0.099502 a=187 f=709
+F cue=L50a share=0.2 size=7 ref=L50a role=matched A=80 F=536.29 w=0.2353 lower: t=4 p=0.039801 a=76 f=525 upper: t=5 p=0.049751 a=93 f=573
+F cue=L50a share=0.2 size=7 ref=L50a role=matched A=100 F=587.37 w=0.3684 lower: t=5 p=0.049751 a=93 f=573 upper: t=6 p=0.059701 a=112 f=612
+F cue=L50a share=0.2 size=7 ref=L50a role=matched A=120 F=624.67 w=0.3333 lower: t=6 p=0.059701 a=112 f=612 upper: t=7 p=0.069652 a=136 f=650
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=55 f=397
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=73 f=467
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=87 f=508
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=101 f=543
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=117 f=580
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=133 f=606
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=155 f=633
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=170 f=668
+POINT cue=L50a share=0.2 size=7 ref=W1 role=hunt-number: t=11 p=0.109453 a=188 f=690
+F cue=L50a share=0.2 size=7 ref=W1 role=hunt-number A=80 F=487.50 w=0.5000 lower: t=4 p=0.039801 a=73 f=467 upper: t=5 p=0.049751 a=87 f=508
+F cue=L50a share=0.2 size=7 ref=W1 role=hunt-number A=100 F=540.50 w=0.9286 lower: t=5 p=0.049751 a=87 f=508 upper: t=6 p=0.059701 a=101 f=543
+F cue=L50a share=0.2 size=7 ref=W1 role=hunt-number A=120 F=584.88 w=0.1875 lower: t=7 p=0.069652 a=117 f=580 upper: t=8 p=0.079602 a=133 f=606
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=2 p=0.019900 a=51 f=372
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=3 p=0.029851 a=76 f=441
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=4 p=0.039801 a=98 f=485
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=5 p=0.049751 a=110 f=532
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=6 p=0.059701 a=133 f=564
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=7 p=0.069652 a=149 f=592
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=8 p=0.079602 a=165 f=628
+POINT cue=L50a share=0.2 size=7 ref=W0 role=clock: t=9 p=0.089552 a=192 f=651
+F cue=L50a share=0.2 size=7 ref=W0 role=clock A=80 F=449.00 w=0.1818 lower: t=3 p=0.029851 a=76 f=441 upper: t=4 p=0.039801 a=98 f=485
+F cue=L50a share=0.2 size=7 ref=W0 role=clock A=100 F=492.83 w=0.1667 lower: t=4 p=0.039801 a=98 f=485 upper: t=5 p=0.049751 a=110 f=532
+F cue=L50a share=0.2 size=7 ref=W0 role=clock A=120 F=545.91 w=0.4348 lower: t=5 p=0.049751 a=110 f=532 upper: t=6 p=0.059701 a=133 f=564
+D cue=L50a share=0.2 size=7 ref=W1 role=hunt-number F100=540.50 matched=587.37 D=-46.87 interval=-86.00..-3.01 [fewer at an equal false-alarm rate] D80=-48.79 D120=-39.79 | nominal found=508 matched=573 diff=-65 more=45 fewer=110 [fewer]
+D cue=L50a share=0.2 size=7 ref=W0 role=clock F100=492.83 matched=587.37 D=-94.54 interval=-137.41..-37.61 [fewer at an equal false-alarm rate] D80=-87.29 D120=-78.75 | nominal found=532 matched=573 diff=-41 more=61 fewer=102 [fewer]
+GROUP cue=L50a share=0.5 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,3
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=2 p=0.019900 a=41 f=876
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=3 p=0.029851 a=56 f=912
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=4 p=0.039801 a=76 f=936
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=5 p=0.049751 a=93 f=953
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=6 p=0.059701 a=112 f=960
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=7 p=0.069652 a=136 f=968
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=8 p=0.079602 a=154 f=976
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=9 p=0.089552 a=171 f=978
+POINT cue=L50a share=0.5 size=7 ref=L50a role=matched: t=10 p=0.099502 a=187 f=980
+F cue=L50a share=0.5 size=7 ref=L50a role=matched A=80 F=940.00 w=0.2353 lower: t=4 p=0.039801 a=76 f=936 upper: t=5 p=0.049751 a=93 f=953
+F cue=L50a share=0.5 size=7 ref=L50a role=matched A=100 F=955.58 w=0.3684 lower: t=5 p=0.049751 a=93 f=953 upper: t=6 p=0.059701 a=112 f=960
+F cue=L50a share=0.5 size=7 ref=L50a role=matched A=120 F=962.67 w=0.3333 lower: t=6 p=0.059701 a=112 f=960 upper: t=7 p=0.069652 a=136 f=968
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=55 f=891
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=73 f=916
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=87 f=937
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=101 f=947
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=117 f=957
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=133 f=964
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=155 f=965
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=170 f=970
+POINT cue=L50a share=0.5 size=7 ref=W1 role=hunt-number: t=11 p=0.109453 a=188 f=974
+F cue=L50a share=0.5 size=7 ref=W1 role=hunt-number A=80 F=926.50 w=0.5000 lower: t=4 p=0.039801 a=73 f=916 upper: t=5 p=0.049751 a=87 f=937
+F cue=L50a share=0.5 size=7 ref=W1 role=hunt-number A=100 F=946.29 w=0.9286 lower: t=5 p=0.049751 a=87 f=937 upper: t=6 p=0.059701 a=101 f=947
+F cue=L50a share=0.5 size=7 ref=W1 role=hunt-number A=120 F=958.31 w=0.1875 lower: t=7 p=0.069652 a=117 f=957 upper: t=8 p=0.079602 a=133 f=964
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=2 p=0.019900 a=51 f=854
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=3 p=0.029851 a=76 f=900
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=4 p=0.039801 a=98 f=917
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=5 p=0.049751 a=110 f=931
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=6 p=0.059701 a=133 f=943
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=7 p=0.069652 a=149 f=949
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=8 p=0.079602 a=165 f=956
+POINT cue=L50a share=0.5 size=7 ref=W0 role=clock: t=9 p=0.089552 a=192 f=963
+F cue=L50a share=0.5 size=7 ref=W0 role=clock A=80 F=903.09 w=0.1818 lower: t=3 p=0.029851 a=76 f=900 upper: t=4 p=0.039801 a=98 f=917
+F cue=L50a share=0.5 size=7 ref=W0 role=clock A=100 F=919.33 w=0.1667 lower: t=4 p=0.039801 a=98 f=917 upper: t=5 p=0.049751 a=110 f=931
+F cue=L50a share=0.5 size=7 ref=W0 role=clock A=120 F=936.22 w=0.4348 lower: t=5 p=0.049751 a=110 f=931 upper: t=6 p=0.059701 a=133 f=943
+D cue=L50a share=0.5 size=7 ref=W1 role=hunt-number F100=946.29 matched=955.58 D=-9.29 interval=-25.23..+5.89 [not told apart] D80=-13.50 D120=-4.35 | nominal found=937 matched=953 diff=-16 more=16 fewer=32 [fewer]
+D cue=L50a share=0.5 size=7 ref=W0 role=clock F100=919.33 matched=955.58 D=-36.25 interval=-54.72..-15.91 [fewer at an equal false-alarm rate] D80=-36.91 D120=-26.45 | nominal found=931 matched=953 diff=-22 more=13 fewer=35 [fewer]
+GROUP cue=L50b share=0.2 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,4
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=2 p=0.019900 a=45 f=369
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=3 p=0.029851 a=67 f=453
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=4 p=0.039801 a=90 f=520
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=5 p=0.049751 a=109 f=561
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=6 p=0.059701 a=133 f=596
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=7 p=0.069652 a=146 f=617
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=8 p=0.079602 a=163 f=643
+POINT cue=L50b share=0.2 size=7 ref=L50b role=matched: t=9 p=0.089552 a=183 f=658
+F cue=L50b share=0.2 size=7 ref=L50b role=matched A=80 F=490.87 w=0.5652 lower: t=3 p=0.029851 a=67 f=453 upper: t=4 p=0.039801 a=90 f=520
+F cue=L50b share=0.2 size=7 ref=L50b role=matched A=100 F=541.58 w=0.5263 lower: t=4 p=0.039801 a=90 f=520 upper: t=5 p=0.049751 a=109 f=561
+F cue=L50b share=0.2 size=7 ref=L50b role=matched A=120 F=577.04 w=0.4583 lower: t=5 p=0.049751 a=109 f=561 upper: t=6 p=0.059701 a=133 f=596
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=2 p=0.019900 a=40 f=370
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=58 f=444
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=73 f=506
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=97 f=550
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=113 f=583
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=136 f=613
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=156 f=636
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=178 f=657
+POINT cue=L50b share=0.2 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=195 f=685
+F cue=L50b share=0.2 size=7 ref=W1 role=hunt-number A=80 F=518.83 w=0.2917 lower: t=4 p=0.039801 a=73 f=506 upper: t=5 p=0.049751 a=97 f=550
+F cue=L50b share=0.2 size=7 ref=W1 role=hunt-number A=100 F=556.19 w=0.1875 lower: t=5 p=0.049751 a=97 f=550 upper: t=6 p=0.059701 a=113 f=583
+F cue=L50b share=0.2 size=7 ref=W1 role=hunt-number A=120 F=592.13 w=0.3043 lower: t=6 p=0.059701 a=113 f=583 upper: t=7 p=0.069652 a=136 f=613
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=2 p=0.019900 a=55 f=412
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=3 p=0.029851 a=78 f=480
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=4 p=0.039801 a=102 f=533
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=5 p=0.049751 a=124 f=577
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=6 p=0.059701 a=144 f=611
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=7 p=0.069652 a=165 f=648
+POINT cue=L50b share=0.2 size=7 ref=W0 role=clock: t=8 p=0.079602 a=178 f=679
+F cue=L50b share=0.2 size=7 ref=W0 role=clock A=80 F=484.42 w=0.0833 lower: t=3 p=0.029851 a=78 f=480 upper: t=4 p=0.039801 a=102 f=533
+F cue=L50b share=0.2 size=7 ref=W0 role=clock A=100 F=528.58 w=0.9167 lower: t=3 p=0.029851 a=78 f=480 upper: t=4 p=0.039801 a=102 f=533
+F cue=L50b share=0.2 size=7 ref=W0 role=clock A=120 F=569.00 w=0.8182 lower: t=4 p=0.039801 a=102 f=533 upper: t=5 p=0.049751 a=124 f=577
+D cue=L50b share=0.2 size=7 ref=W1 role=hunt-number F100=556.19 matched=541.58 D=+14.61 interval=-19.02..+52.84 [not told apart] D80=+27.96 D120=+15.09 | nominal found=550 matched=561 diff=-11 more=50 fewer=61 [not-told-apart]
+D cue=L50b share=0.2 size=7 ref=W0 role=clock F100=528.58 matched=541.58 D=-13.00 interval=-55.34..+29.59 [not told apart] D80=-6.45 D120=-8.04 | nominal found=577 matched=561 diff=+16 more=74 fewer=58 [not-told-apart]
+GROUP cue=L50b share=0.5 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,5
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=2 p=0.019900 a=45 f=868
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=3 p=0.029851 a=67 f=901
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=4 p=0.039801 a=90 f=921
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=5 p=0.049751 a=109 f=939
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=6 p=0.059701 a=133 f=952
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=7 p=0.069652 a=146 f=961
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=8 p=0.079602 a=163 f=970
+POINT cue=L50b share=0.5 size=7 ref=L50b role=matched: t=9 p=0.089552 a=183 f=976
+F cue=L50b share=0.5 size=7 ref=L50b role=matched A=80 F=912.30 w=0.5652 lower: t=3 p=0.029851 a=67 f=901 upper: t=4 p=0.039801 a=90 f=921
+F cue=L50b share=0.5 size=7 ref=L50b role=matched A=100 F=930.47 w=0.5263 lower: t=4 p=0.039801 a=90 f=921 upper: t=5 p=0.049751 a=109 f=939
+F cue=L50b share=0.5 size=7 ref=L50b role=matched A=120 F=944.96 w=0.4583 lower: t=5 p=0.049751 a=109 f=939 upper: t=6 p=0.059701 a=133 f=952
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=2 p=0.019900 a=40 f=860
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=58 f=905
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=73 f=923
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=97 f=939
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=113 f=949
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=136 f=958
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=156 f=964
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=178 f=966
+POINT cue=L50b share=0.5 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=195 f=970
+F cue=L50b share=0.5 size=7 ref=W1 role=hunt-number A=80 F=927.67 w=0.2917 lower: t=4 p=0.039801 a=73 f=923 upper: t=5 p=0.049751 a=97 f=939
+F cue=L50b share=0.5 size=7 ref=W1 role=hunt-number A=100 F=940.88 w=0.1875 lower: t=5 p=0.049751 a=97 f=939 upper: t=6 p=0.059701 a=113 f=949
+F cue=L50b share=0.5 size=7 ref=W1 role=hunt-number A=120 F=951.74 w=0.3043 lower: t=6 p=0.059701 a=113 f=949 upper: t=7 p=0.069652 a=136 f=958
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=2 p=0.019900 a=55 f=888
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=3 p=0.029851 a=78 f=915
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=4 p=0.039801 a=102 f=931
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=5 p=0.049751 a=124 f=945
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=6 p=0.059701 a=144 f=952
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=7 p=0.069652 a=165 f=963
+POINT cue=L50b share=0.5 size=7 ref=W0 role=clock: t=8 p=0.079602 a=178 f=967
+F cue=L50b share=0.5 size=7 ref=W0 role=clock A=80 F=916.33 w=0.0833 lower: t=3 p=0.029851 a=78 f=915 upper: t=4 p=0.039801 a=102 f=931
+F cue=L50b share=0.5 size=7 ref=W0 role=clock A=100 F=929.67 w=0.9167 lower: t=3 p=0.029851 a=78 f=915 upper: t=4 p=0.039801 a=102 f=931
+F cue=L50b share=0.5 size=7 ref=W0 role=clock A=120 F=942.45 w=0.8182 lower: t=4 p=0.039801 a=102 f=931 upper: t=5 p=0.049751 a=124 f=945
+D cue=L50b share=0.5 size=7 ref=W1 role=hunt-number F100=940.88 matched=930.47 D=+10.40 interval=-4.79..+27.12 [not told apart] D80=+15.36 D120=+6.78 | nominal found=939 matched=939 diff=+0 more=18 fewer=18 [not-told-apart]
+D cue=L50b share=0.5 size=7 ref=W0 role=clock F100=929.67 matched=930.47 D=-0.81 interval=-17.37..+17.36 [not told apart] D80=+4.03 D120=-2.50 | nominal found=945 matched=939 diff=+6 more=16 fewer=10 [not-told-apart]
+GROUP cue=L75a share=0.2 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,6
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=3 p=0.029851 a=54 f=529
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=4 p=0.039801 a=70 f=582
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=5 p=0.049751 a=86 f=621
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=6 p=0.059701 a=107 f=668
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=7 p=0.069652 a=127 f=698
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=8 p=0.079602 a=150 f=714
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=9 p=0.089552 a=167 f=731
+POINT cue=L75a share=0.2 size=7 ref=L75a role=matched: t=10 p=0.099502 a=188 f=750
+F cue=L75a share=0.2 size=7 ref=L75a role=matched A=80 F=606.38 w=0.6250 lower: t=4 p=0.039801 a=70 f=582 upper: t=5 p=0.049751 a=86 f=621
+F cue=L75a share=0.2 size=7 ref=L75a role=matched A=100 F=652.33 w=0.6667 lower: t=5 p=0.049751 a=86 f=621 upper: t=6 p=0.059701 a=107 f=668
+F cue=L75a share=0.2 size=7 ref=L75a role=matched A=120 F=687.50 w=0.6500 lower: t=6 p=0.059701 a=107 f=668 upper: t=7 p=0.069652 a=127 f=698
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=64 f=498
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=79 f=551
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=100 f=591
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=123 f=637
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=145 f=667
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=162 f=694
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=176 f=710
+POINT cue=L75a share=0.2 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=188 f=730
+F cue=L75a share=0.2 size=7 ref=W1 role=hunt-number A=80 F=552.90 w=0.0476 lower: t=4 p=0.039801 a=79 f=551 upper: t=5 p=0.049751 a=100 f=591
+F cue=L75a share=0.2 size=7 ref=W1 role=hunt-number A=100 F=591.00 w=0.0000 lower: t=5 p=0.049751 a=100 f=591 upper: t=6 p=0.059701 a=123 f=637
+F cue=L75a share=0.2 size=7 ref=W1 role=hunt-number A=120 F=631.00 w=0.8696 lower: t=5 p=0.049751 a=100 f=591 upper: t=6 p=0.059701 a=123 f=637
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=2 p=0.019900 a=58 f=484
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=3 p=0.029851 a=87 f=561
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=4 p=0.039801 a=107 f=600
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=5 p=0.049751 a=129 f=649
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=6 p=0.059701 a=144 f=677
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=7 p=0.069652 a=165 f=700
+POINT cue=L75a share=0.2 size=7 ref=W0 role=clock: t=8 p=0.079602 a=195 f=720
+F cue=L75a share=0.2 size=7 ref=W0 role=clock A=80 F=542.41 w=0.7586 lower: t=2 p=0.019900 a=58 f=484 upper: t=3 p=0.029851 a=87 f=561
+F cue=L75a share=0.2 size=7 ref=W0 role=clock A=100 F=586.35 w=0.6500 lower: t=3 p=0.029851 a=87 f=561 upper: t=4 p=0.039801 a=107 f=600
+F cue=L75a share=0.2 size=7 ref=W0 role=clock A=120 F=628.95 w=0.5909 lower: t=4 p=0.039801 a=107 f=600 upper: t=5 p=0.049751 a=129 f=649
+D cue=L75a share=0.2 size=7 ref=W1 role=hunt-number F100=591.00 matched=652.33 D=-61.33 interval=-95.76..-26.69 [fewer at an equal false-alarm rate] D80=-53.47 D120=-56.50 | nominal found=591 matched=621 diff=-30 more=40 fewer=70 [fewer]
+D cue=L75a share=0.2 size=7 ref=W0 role=clock F100=586.35 matched=652.33 D=-65.98 interval=-103.65..-23.46 [fewer at an equal false-alarm rate] D80=-63.96 D120=-58.55 | nominal found=649 matched=621 diff=+28 more=93 fewer=65 [more]
+GROUP cue=L75a share=0.5 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,7
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=3 p=0.029851 a=54 f=939
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=4 p=0.039801 a=70 f=959
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=5 p=0.049751 a=86 f=965
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=6 p=0.059701 a=107 f=974
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=7 p=0.069652 a=127 f=979
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=8 p=0.079602 a=150 f=984
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=9 p=0.089552 a=167 f=986
+POINT cue=L75a share=0.5 size=7 ref=L75a role=matched: t=10 p=0.099502 a=188 f=986
+F cue=L75a share=0.5 size=7 ref=L75a role=matched A=80 F=962.75 w=0.6250 lower: t=4 p=0.039801 a=70 f=959 upper: t=5 p=0.049751 a=86 f=965
+F cue=L75a share=0.5 size=7 ref=L75a role=matched A=100 F=971.00 w=0.6667 lower: t=5 p=0.049751 a=86 f=965 upper: t=6 p=0.059701 a=107 f=974
+F cue=L75a share=0.5 size=7 ref=L75a role=matched A=120 F=977.25 w=0.6500 lower: t=6 p=0.059701 a=107 f=974 upper: t=7 p=0.069652 a=127 f=979
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=64 f=923
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=79 f=943
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=100 f=959
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=123 f=966
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=145 f=972
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=162 f=974
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=176 f=976
+POINT cue=L75a share=0.5 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=188 f=978
+F cue=L75a share=0.5 size=7 ref=W1 role=hunt-number A=80 F=943.76 w=0.0476 lower: t=4 p=0.039801 a=79 f=943 upper: t=5 p=0.049751 a=100 f=959
+F cue=L75a share=0.5 size=7 ref=W1 role=hunt-number A=100 F=959.00 w=0.0000 lower: t=5 p=0.049751 a=100 f=959 upper: t=6 p=0.059701 a=123 f=966
+F cue=L75a share=0.5 size=7 ref=W1 role=hunt-number A=120 F=965.09 w=0.8696 lower: t=5 p=0.049751 a=100 f=959 upper: t=6 p=0.059701 a=123 f=966
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=2 p=0.019900 a=58 f=901
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=3 p=0.029851 a=87 f=931
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=4 p=0.039801 a=107 f=945
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=5 p=0.049751 a=129 f=960
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=6 p=0.059701 a=144 f=966
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=7 p=0.069652 a=165 f=970
+POINT cue=L75a share=0.5 size=7 ref=W0 role=clock: t=8 p=0.079602 a=195 f=973
+F cue=L75a share=0.5 size=7 ref=W0 role=clock A=80 F=923.76 w=0.7586 lower: t=2 p=0.019900 a=58 f=901 upper: t=3 p=0.029851 a=87 f=931
+F cue=L75a share=0.5 size=7 ref=W0 role=clock A=100 F=940.10 w=0.6500 lower: t=3 p=0.029851 a=87 f=931 upper: t=4 p=0.039801 a=107 f=945
+F cue=L75a share=0.5 size=7 ref=W0 role=clock A=120 F=953.86 w=0.5909 lower: t=4 p=0.039801 a=107 f=945 upper: t=5 p=0.049751 a=129 f=960
+D cue=L75a share=0.5 size=7 ref=W1 role=hunt-number F100=959.00 matched=971.00 D=-12.00 interval=-25.34..-3.20 [fewer at an equal false-alarm rate] D80=-18.99 D120=-12.16 | nominal found=959 matched=965 diff=-6 more=7 fewer=13 [not-told-apart]
+D cue=L75a share=0.5 size=7 ref=W0 role=clock F100=940.10 matched=971.00 D=-30.90 interval=-47.89..-13.34 [fewer at an equal false-alarm rate] D80=-38.99 D120=-23.39 | nominal found=960 matched=965 diff=-5 more=18 fewer=23 [not-told-apart]
+GROUP cue=L75b share=0.2 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,8
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=3 p=0.029851 a=52 f=574
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=4 p=0.039801 a=71 f=627
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=5 p=0.049751 a=85 f=671
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=6 p=0.059701 a=97 f=701
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=7 p=0.069652 a=117 f=716
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=8 p=0.079602 a=139 f=735
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=9 p=0.089552 a=147 f=755
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=10 p=0.099502 a=161 f=770
+POINT cue=L75b share=0.2 size=7 ref=L75b role=matched: t=11 p=0.109453 a=186 f=781
+F cue=L75b share=0.2 size=7 ref=L75b role=matched A=80 F=655.29 w=0.6429 lower: t=4 p=0.039801 a=71 f=627 upper: t=5 p=0.049751 a=85 f=671
+F cue=L75b share=0.2 size=7 ref=L75b role=matched A=100 F=703.25 w=0.1500 lower: t=6 p=0.059701 a=97 f=701 upper: t=7 p=0.069652 a=117 f=716
+F cue=L75b share=0.2 size=7 ref=L75b role=matched A=120 F=718.59 w=0.1364 lower: t=7 p=0.069652 a=117 f=716 upper: t=8 p=0.079602 a=139 f=735
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=51 f=502
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=71 f=555
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=83 f=603
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=94 f=645
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=112 f=673
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=130 f=705
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=143 f=727
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=160 f=746
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=11 p=0.109453 a=172 f=766
+POINT cue=L75b share=0.2 size=7 ref=W1 role=hunt-number: t=12 p=0.119403 a=191 f=781
+F cue=L75b share=0.2 size=7 ref=W1 role=hunt-number A=80 F=591.00 w=0.7500 lower: t=4 p=0.039801 a=71 f=555 upper: t=5 p=0.049751 a=83 f=603
+F cue=L75b share=0.2 size=7 ref=W1 role=hunt-number A=100 F=654.33 w=0.3333 lower: t=6 p=0.059701 a=94 f=645 upper: t=7 p=0.069652 a=112 f=673
+F cue=L75b share=0.2 size=7 ref=W1 role=hunt-number A=120 F=687.22 w=0.4444 lower: t=7 p=0.069652 a=112 f=673 upper: t=8 p=0.079602 a=130 f=705
+POINT cue=L75b share=0.2 size=7 ref=W0 role=clock: t=3 p=0.029851 a=58 f=555
+POINT cue=L75b share=0.2 size=7 ref=W0 role=clock: t=4 p=0.039801 a=75 f=611
+POINT cue=L75b share=0.2 size=7 ref=W0 role=clock: t=5 p=0.049751 a=101 f=648
+POINT cue=L75b share=0.2 size=7 ref=W0 role=clock: t=6 p=0.059701 a=124 f=674
+POINT cue=L75b share=0.2 size=7 ref=W0 role=clock: t=7 p=0.069652 a=146 f=702
+POINT cue=L75b share=0.2 size=7 ref=W0 role=clock: t=8 p=0.079602 a=172 f=727
+F cue=L75b share=0.2 size=7 ref=W0 role=clock A=80 F=618.12 w=0.1923 lower: t=4 p=0.039801 a=75 f=611 upper: t=5 p=0.049751 a=101 f=648
+F cue=L75b share=0.2 size=7 ref=W0 role=clock A=100 F=646.58 w=0.9615 lower: t=4 p=0.039801 a=75 f=611 upper: t=5 p=0.049751 a=101 f=648
+F cue=L75b share=0.2 size=7 ref=W0 role=clock A=120 F=669.48 w=0.8261 lower: t=5 p=0.049751 a=101 f=648 upper: t=6 p=0.059701 a=124 f=674
+D cue=L75b share=0.2 size=7 ref=W1 role=hunt-number F100=654.33 matched=703.25 D=-48.92 interval=-85.98..-15.11 [fewer at an equal false-alarm rate] D80=-64.29 D120=-31.37 | nominal found=603 matched=671 diff=-68 more=21 fewer=89 [fewer]
+D cue=L75b share=0.2 size=7 ref=W0 role=clock F100=646.58 matched=703.25 D=-56.67 interval=-86.48..-18.71 [fewer at an equal false-alarm rate] D80=-37.17 D120=-49.11 | nominal found=648 matched=671 diff=-23 more=52 fewer=75 [not-told-apart]
+GROUP cue=L75b share=0.5 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,9
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=3 p=0.029851 a=52 f=955
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=4 p=0.039801 a=71 f=967
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=5 p=0.049751 a=85 f=973
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=6 p=0.059701 a=97 f=978
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=7 p=0.069652 a=117 f=980
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=8 p=0.079602 a=139 f=983
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=9 p=0.089552 a=147 f=985
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=10 p=0.099502 a=161 f=989
+POINT cue=L75b share=0.5 size=7 ref=L75b role=matched: t=11 p=0.109453 a=186 f=990
+F cue=L75b share=0.5 size=7 ref=L75b role=matched A=80 F=970.86 w=0.6429 lower: t=4 p=0.039801 a=71 f=967 upper: t=5 p=0.049751 a=85 f=973
+F cue=L75b share=0.5 size=7 ref=L75b role=matched A=100 F=978.30 w=0.1500 lower: t=6 p=0.059701 a=97 f=978 upper: t=7 p=0.069652 a=117 f=980
+F cue=L75b share=0.5 size=7 ref=L75b role=matched A=120 F=980.41 w=0.1364 lower: t=7 p=0.069652 a=117 f=980 upper: t=8 p=0.079602 a=139 f=983
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=3 p=0.029851 a=51 f=942
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=4 p=0.039801 a=71 f=961
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=5 p=0.049751 a=83 f=969
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=6 p=0.059701 a=94 f=978
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=7 p=0.069652 a=112 f=980
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=8 p=0.079602 a=130 f=984
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=9 p=0.089552 a=143 f=987
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=10 p=0.099502 a=160 f=988
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=11 p=0.109453 a=172 f=989
+POINT cue=L75b share=0.5 size=7 ref=W1 role=hunt-number: t=12 p=0.119403 a=191 f=990
+F cue=L75b share=0.5 size=7 ref=W1 role=hunt-number A=80 F=967.00 w=0.7500 lower: t=4 p=0.039801 a=71 f=961 upper: t=5 p=0.049751 a=83 f=969
+F cue=L75b share=0.5 size=7 ref=W1 role=hunt-number A=100 F=978.67 w=0.3333 lower: t=6 p=0.059701 a=94 f=978 upper: t=7 p=0.069652 a=112 f=980
+F cue=L75b share=0.5 size=7 ref=W1 role=hunt-number A=120 F=981.78 w=0.4444 lower: t=7 p=0.069652 a=112 f=980 upper: t=8 p=0.079602 a=130 f=984
+POINT cue=L75b share=0.5 size=7 ref=W0 role=clock: t=3 p=0.029851 a=58 f=939
+POINT cue=L75b share=0.5 size=7 ref=W0 role=clock: t=4 p=0.039801 a=75 f=952
+POINT cue=L75b share=0.5 size=7 ref=W0 role=clock: t=5 p=0.049751 a=101 f=964
+POINT cue=L75b share=0.5 size=7 ref=W0 role=clock: t=6 p=0.059701 a=124 f=971
+POINT cue=L75b share=0.5 size=7 ref=W0 role=clock: t=7 p=0.069652 a=146 f=974
+POINT cue=L75b share=0.5 size=7 ref=W0 role=clock: t=8 p=0.079602 a=172 f=982
+F cue=L75b share=0.5 size=7 ref=W0 role=clock A=80 F=954.31 w=0.1923 lower: t=4 p=0.039801 a=75 f=952 upper: t=5 p=0.049751 a=101 f=964
+F cue=L75b share=0.5 size=7 ref=W0 role=clock A=100 F=963.54 w=0.9615 lower: t=4 p=0.039801 a=75 f=952 upper: t=5 p=0.049751 a=101 f=964
+F cue=L75b share=0.5 size=7 ref=W0 role=clock A=120 F=969.78 w=0.8261 lower: t=5 p=0.049751 a=101 f=964 upper: t=6 p=0.059701 a=124 f=971
+D cue=L75b share=0.5 size=7 ref=W1 role=hunt-number F100=978.67 matched=978.30 D=+0.37 interval=-8.79..+7.88 [not told apart] D80=-3.86 D120=+1.37 | nominal found=969 matched=973 diff=-4 more=3 fewer=7 [not-told-apart]
+D cue=L75b share=0.5 size=7 ref=W0 role=clock F100=963.54 matched=978.30 D=-14.76 interval=-26.00..-4.28 [fewer at an equal false-alarm rate] D80=-16.55 D120=-10.63 | nominal found=964 matched=973 diff=-9 more=8 fewer=17 [not-told-apart]
+GROUP cue=W1 share=0.2 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,10
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=3 p=0.029851 a=48 f=583
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=4 p=0.039801 a=66 f=642
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=5 p=0.049751 a=83 f=683
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=6 p=0.059701 a=104 f=712
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=7 p=0.069652 a=124 f=743
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=8 p=0.079602 a=140 f=767
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=9 p=0.089552 a=159 f=787
+POINT cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number: t=10 p=0.099502 a=186 f=796
+F cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number A=80 F=675.76 w=0.8235 lower: t=4 p=0.039801 a=66 f=642 upper: t=5 p=0.049751 a=83 f=683
+F cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number A=100 F=706.48 w=0.8095 lower: t=5 p=0.049751 a=83 f=683 upper: t=6 p=0.059701 a=104 f=712
+F cue=W1 share=0.2 size=7 ref=W1 role=matched+hunt-number A=120 F=736.80 w=0.8000 lower: t=6 p=0.059701 a=104 f=712 upper: t=7 p=0.069652 a=124 f=743
+POINT cue=W1 share=0.2 size=7 ref=W0 role=clock: t=2 p=0.019900 a=68 f=552
+POINT cue=W1 share=0.2 size=7 ref=W0 role=clock: t=3 p=0.029851 a=91 f=622
+POINT cue=W1 share=0.2 size=7 ref=W0 role=clock: t=4 p=0.039801 a=117 f=668
+POINT cue=W1 share=0.2 size=7 ref=W0 role=clock: t=5 p=0.049751 a=144 f=699
+POINT cue=W1 share=0.2 size=7 ref=W0 role=clock: t=6 p=0.059701 a=168 f=737
+POINT cue=W1 share=0.2 size=7 ref=W0 role=clock: t=7 p=0.069652 a=191 f=757
+F cue=W1 share=0.2 size=7 ref=W0 role=clock A=80 F=588.52 w=0.5217 lower: t=2 p=0.019900 a=68 f=552 upper: t=3 p=0.029851 a=91 f=622
+F cue=W1 share=0.2 size=7 ref=W0 role=clock A=100 F=637.92 w=0.3462 lower: t=3 p=0.029851 a=91 f=622 upper: t=4 p=0.039801 a=117 f=668
+F cue=W1 share=0.2 size=7 ref=W0 role=clock A=120 F=671.44 w=0.1111 lower: t=4 p=0.039801 a=117 f=668 upper: t=5 p=0.049751 a=144 f=699
+D cue=W1 share=0.2 size=7 ref=W0 role=clock F100=637.92 matched=706.48 D=-68.55 interval=-109.50..-29.21 [fewer at an equal false-alarm rate] D80=-87.24 D120=-65.36 | nominal found=699 matched=683 diff=+16 more=76 fewer=60 [not-told-apart]
+GROUP cue=W1 share=0.5 size=7 nulls=2000 plants=1000 resamples=2000 key=830011,11
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=3 p=0.029851 a=48 f=975
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=4 p=0.039801 a=66 f=985
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=5 p=0.049751 a=83 f=994
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=6 p=0.059701 a=104 f=995
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=7 p=0.069652 a=124 f=996
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=8 p=0.079602 a=140 f=997
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=9 p=0.089552 a=159 f=997
+POINT cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number: t=10 p=0.099502 a=186 f=998
+F cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number A=80 F=992.41 w=0.8235 lower: t=4 p=0.039801 a=66 f=985 upper: t=5 p=0.049751 a=83 f=994
+F cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number A=100 F=994.81 w=0.8095 lower: t=5 p=0.049751 a=83 f=994 upper: t=6 p=0.059701 a=104 f=995
+F cue=W1 share=0.5 size=7 ref=W1 role=matched+hunt-number A=120 F=995.80 w=0.8000 lower: t=6 p=0.059701 a=104 f=995 upper: t=7 p=0.069652 a=124 f=996
+POINT cue=W1 share=0.5 size=7 ref=W0 role=clock: t=2 p=0.019900 a=68 f=956
+POINT cue=W1 share=0.5 size=7 ref=W0 role=clock: t=3 p=0.029851 a=91 f=973
+POINT cue=W1 share=0.5 size=7 ref=W0 role=clock: t=4 p=0.039801 a=117 f=980
+POINT cue=W1 share=0.5 size=7 ref=W0 role=clock: t=5 p=0.049751 a=144 f=987
+POINT cue=W1 share=0.5 size=7 ref=W0 role=clock: t=6 p=0.059701 a=168 f=989
+POINT cue=W1 share=0.5 size=7 ref=W0 role=clock: t=7 p=0.069652 a=191 f=989
+F cue=W1 share=0.5 size=7 ref=W0 role=clock A=80 F=964.87 w=0.5217 lower: t=2 p=0.019900 a=68 f=956 upper: t=3 p=0.029851 a=91 f=973
+F cue=W1 share=0.5 size=7 ref=W0 role=clock A=100 F=975.42 w=0.3462 lower: t=3 p=0.029851 a=91 f=973 upper: t=4 p=0.039801 a=117 f=980
+F cue=W1 share=0.5 size=7 ref=W0 role=clock A=120 F=980.78 w=0.1111 lower: t=4 p=0.039801 a=117 f=980 upper: t=5 p=0.049751 a=144 f=987
+D cue=W1 share=0.5 size=7 ref=W0 role=clock F100=975.42 matched=994.81 D=-19.39 interval=-31.60..-9.14 [fewer at an equal false-alarm rate] D80=-27.54 D120=-15.02 | nominal found=987 matched=994 diff=-7 more=4 fewer=11 [not-told-apart]
+GROUP cue=W0 share=0.2 size=29 nulls=2000 plants=1000 resamples=2000 key=830011,12
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=2 p=0.019900 a=44 f=848
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=3 p=0.029851 a=72 f=905
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=4 p=0.039801 a=88 f=931
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=5 p=0.049751 a=105 f=944
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=6 p=0.059701 a=128 f=954
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=7 p=0.069652 a=145 f=959
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=8 p=0.079602 a=170 f=960
+POINT cue=W0 share=0.2 size=29 ref=W0 role=matched+clock: t=9 p=0.089552 a=200 f=964
+F cue=W0 share=0.2 size=29 ref=W0 role=matched+clock A=80 F=918.00 w=0.5000 lower: t=3 p=0.029851 a=72 f=905 upper: t=4 p=0.039801 a=88 f=931
+F cue=W0 share=0.2 size=29 ref=W0 role=matched+clock A=100 F=940.18 w=0.7059 lower: t=4 p=0.039801 a=88 f=931 upper: t=5 p=0.049751 a=105 f=944
+F cue=W0 share=0.2 size=29 ref=W0 role=matched+clock A=120 F=950.52 w=0.6522 lower: t=5 p=0.049751 a=105 f=944 upper: t=6 p=0.059701 a=128 f=954
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=3 p=0.029851 a=46 f=921
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=4 p=0.039801 a=72 f=941
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=5 p=0.049751 a=93 f=958
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=6 p=0.059701 a=105 f=966
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=7 p=0.069652 a=126 f=971
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=8 p=0.079602 a=149 f=977
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=9 p=0.089552 a=166 f=978
+POINT cue=W0 share=0.2 size=29 ref=W1 role=hunt-number: t=10 p=0.099502 a=193 f=981
+F cue=W0 share=0.2 size=29 ref=W1 role=hunt-number A=80 F=947.48 w=0.3810 lower: t=4 p=0.039801 a=72 f=941 upper: t=5 p=0.049751 a=93 f=958
+F cue=W0 share=0.2 size=29 ref=W1 role=hunt-number A=100 F=962.67 w=0.5833 lower: t=5 p=0.049751 a=93 f=958 upper: t=6 p=0.059701 a=105 f=966
+F cue=W0 share=0.2 size=29 ref=W1 role=hunt-number A=120 F=969.57 w=0.7143 lower: t=6 p=0.059701 a=105 f=966 upper: t=7 p=0.069652 a=126 f=971
+D cue=W0 share=0.2 size=29 ref=W1 role=hunt-number F100=962.67 matched=940.18 D=+22.49 interval=+9.61..+37.83 [more at an equal false-alarm rate] D80=+29.48 D120=+19.05 | nominal found=958 matched=944 diff=+14 more=18 fewer=4 [more]
+HEADLINE D cue=L50a share=0.2 size=7 ref=W1 role=hunt-number F100=540.50 matched=587.37 D=-46.87 interval=-86.00..-3.01 [fewer at an equal false-alarm rate] D80=-48.79 D120=-39.79 | nominal found=508 matched=573 diff=-65 more=45 fewer=110 [fewer]
+HEADLINE D cue=L50b share=0.2 size=7 ref=W1 role=hunt-number F100=556.19 matched=541.58 D=+14.61 interval=-19.02..+52.84 [not told apart] D80=+27.96 D120=+15.09 | nominal found=550 matched=561 diff=-11 more=50 fewer=61 [not-told-apart]
+HEADLINE D cue=L75a share=0.2 size=7 ref=W1 role=hunt-number F100=591.00 matched=652.33 D=-61.33 interval=-95.76..-26.69 [fewer at an equal false-alarm rate] D80=-53.47 D120=-56.50 | nominal found=591 matched=621 diff=-30 more=40 fewer=70 [fewer]
+HEADLINE D cue=L75b share=0.2 size=7 ref=W1 role=hunt-number F100=654.33 matched=703.25 D=-48.92 interval=-85.98..-15.11 [fewer at an equal false-alarm rate] D80=-64.29 D120=-31.37 | nominal found=603 matched=671 diff=-68 more=21 fewer=89 [fewer]
+LEVEL 50 share=0.2 size=7 ref=W1 role=hunt-number a=[fewer at an equal false-alarm rate] b=[not told apart]: the draws disagree
+LEVEL 75 share=0.2 size=7 ref=W1 role=hunt-number a=[fewer at an equal false-alarm rate] b=[fewer at an equal false-alarm rate]: fewer at an equal false-alarm rate
+LEVEL 50 share=0.2 size=7 ref=W0 role=clock a=[fewer at an equal false-alarm rate] b=[not told apart]: the draws disagree
+LEVEL 75 share=0.2 size=7 ref=W0 role=clock a=[fewer at an equal false-alarm rate] b=[fewer at an equal false-alarm rate]: fewer at an equal false-alarm rate
+LEVEL 50 share=0.5 size=7 ref=W1 role=hunt-number a=[not told apart] b=[not told apart]: not told apart
+LEVEL 75 share=0.5 size=7 ref=W1 role=hunt-number a=[fewer at an equal false-alarm rate] b=[not told apart]: the draws disagree
+LEVEL 50 share=0.5 size=7 ref=W0 role=clock a=[fewer at an equal false-alarm rate] b=[not told apart]: the draws disagree
+LEVEL 75 share=0.5 size=7 ref=W0 role=clock a=[fewer at an equal false-alarm rate] b=[fewer at an equal false-alarm rate]: fewer at an equal false-alarm rate

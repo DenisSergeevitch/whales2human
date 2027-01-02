@@ -1,0 +1,208 @@
+tag-ref-side
+CHECK B PASS
+CHECK P PASS
+CHECK C PASS
+NULL cue=W0 size=7 ref=W0 role=matched found=109/2000 falls=60 rises=49 split_p=0.338185 [no lean]
+NULL cue=W0 size=7 ref=W1 role=hunt-number found=113/2000 falls=62 rises=51 split_p=0.346893 [no lean] | D(0.2)=-28.27 D(0.5)=+13.01
+NULL cue=L50a size=7 ref=L50a role=matched found=93/2000 falls=44 rises=49 split_p=0.678532 [no lean]
+NULL cue=L50a size=7 ref=W1 role=hunt-number found=87/2000 falls=32 rises=55 split_p=0.017828 [leans to the rise side] | D(0.2)=-46.87 D(0.5)=-9.29
+NULL cue=L50a size=7 ref=W0 role=clock found=110/2000 falls=37 rises=73 split_p=0.000769 [leans to the rise side] | D(0.2)=-94.54 D(0.5)=-36.25
+NULL cue=L50b size=7 ref=L50b role=matched found=109/2000 falls=65 rises=44 split_p=0.054909 [no lean]
+NULL cue=L50b size=7 ref=W1 role=hunt-number found=97/2000 falls=53 rises=44 split_p=0.416775 [no lean] | D(0.2)=+14.61 D(0.5)=+10.40
+NULL cue=L50b size=7 ref=W0 role=clock found=124/2000 falls=67 rises=57 split_p=0.419074 [no lean] | D(0.2)=-13.00 D(0.5)=-0.81
+NULL cue=L75a size=7 ref=L75a role=matched found=86/2000 falls=41 rises=45 split_p=0.746534 [no lean]
+NULL cue=L75a size=7 ref=W1 role=hunt-number found=100/2000 falls=38 rises=62 split_p=0.020979 [leans to the rise side] | D(0.2)=-61.33 D(0.5)=-12.00
+NULL cue=L75a size=7 ref=W0 role=clock found=129/2000 falls=52 rises=77 split_p=0.034187 [leans to the rise side] | D(0.2)=-65.98 D(0.5)=-30.90
+NULL cue=L75b size=7 ref=L75b role=matched found=85/2000 falls=44 rises=41 split_p=0.828423 [no lean]
+NULL cue=L75b size=7 ref=W1 role=hunt-number found=83/2000 falls=38 rises=45 split_p=0.510410 [no lean] | D(0.2)=-48.92 D(0.5)=+0.37
+NULL cue=L75b size=7 ref=W0 role=clock found=101/2000 falls=46 rises=55 split_p=0.426160 [no lean] | D(0.2)=-56.67 D(0.5)=-14.76
+NULL cue=W1 size=7 ref=W1 role=matched found=83/2000 falls=43 rises=40 split_p=0.826405 [no lean]
+NULL cue=W1 size=7 ref=W0 role=clock found=144/2000 falls=67 rises=77 split_p=0.453372 [no lean] | D(0.2)=-68.55 D(0.5)=-19.39
+NULL cue=W0 size=29 ref=W0 role=matched found=105/2000 falls=57 rises=48 split_p=0.435114 [no lean]
+NULL cue=W0 size=29 ref=W1 role=hunt-number found=93/2000 falls=66 rises=27 split_p=0.000065 [leans to the fall side] | D(0.2)=+22.49
+REFERENCE matched cells=7 lean-rise=0 lean-fall=0 no-lean=7 more-rises=2
+REFERENCE hunt-number cells=6 lean-rise=2 lean-fall=1 no-lean=3 more-rises=3
+REFERENCE clock cells=5 lean-rise=2 lean-fall=0 no-lean=3 more-rises=4
+GROUP cue=W0 share=0.2 size=7 resamples=2000 key=840017,0
+PLANTED cue=W0 share=0.2 size=7 ref=W0 role=matched found=384/1000 falls=382 rises=2
+G cue=W0 share=0.2 size=7 ref=W0 role=matched A=40 G=295.11 w=0.1111 lower: step=3 p=0.014925 a=39 f=289 upper: step=4 p=0.019900 a=48 f=344
+G cue=W0 share=0.2 size=7 ref=W0 role=matched A=50 G=350.33 w=0.1667 lower: step=4 p=0.019900 a=48 f=344 upper: step=5 p=0.024876 a=60 f=382
+G cue=W0 share=0.2 size=7 ref=W0 role=matched A=60 G=382.00 w=0.0000 lower: step=5 p=0.024876 a=60 f=382 upper: step=6 p=0.029851 a=75 f=419
+PLANTED cue=W0 share=0.2 size=7 ref=W1 role=hunt-number found=361/1000 falls=360 rises=1
+G cue=W0 share=0.2 size=7 ref=W1 role=hunt-number A=40 G=268.20 w=0.9000 lower: step=2 p=0.009950 a=31 f=216 upper: step=3 p=0.014925 a=41 f=274
+G cue=W0 share=0.2 size=7 ref=W1 role=hunt-number A=50 G=330.00 w=0.0000 lower: step=4 p=0.019900 a=50 f=330 upper: step=5 p=0.024876 a=62 f=360
+G cue=W0 share=0.2 size=7 ref=W1 role=hunt-number A=60 G=355.00 w=0.8333 lower: step=4 p=0.019900 a=50 f=330 upper: step=5 p=0.024876 a=62 f=360
+DG cue=W0 share=0.2 size=7 ref=W1 role=hunt-number G50=330.00 matched=350.33 Dg=-20.33 interval=-81.28..+30.52 [not told apart] Dg40=-26.91 Dg60=-27.00 | published D=-28.27 interval=-70.14..+7.08 [not told apart] Dg-D=+7.94
+GROUP cue=W0 share=0.5 size=7 resamples=2000 key=840017,1
+PLANTED cue=W0 share=0.5 size=7 ref=W0 role=matched found=839/1000 falls=839 rises=0
+G cue=W0 share=0.5 size=7 ref=W0 role=matched A=40 G=789.56 w=0.1111 lower: step=3 p=0.014925 a=39 f=786 upper: step=4 p=0.019900 a=48 f=818
+G cue=W0 share=0.5 size=7 ref=W0 role=matched A=50 G=821.50 w=0.1667 lower: step=4 p=0.019900 a=48 f=818 upper: step=5 p=0.024876 a=60 f=839
+G cue=W0 share=0.5 size=7 ref=W0 role=matched A=60 G=839.00 w=0.0000 lower: step=5 p=0.024876 a=60 f=839 upper: step=6 p=0.029851 a=75 f=862
+PLANTED cue=W0 share=0.5 size=7 ref=W1 role=hunt-number found=865/1000 falls=865 rises=0
+G cue=W0 share=0.5 size=7 ref=W1 role=hunt-number A=40 G=793.80 w=0.9000 lower: step=2 p=0.009950 a=31 f=738 upper: step=3 p=0.014925 a=41 f=800
+G cue=W0 share=0.5 size=7 ref=W1 role=hunt-number A=50 G=834.00 w=0.0000 lower: step=4 p=0.019900 a=50 f=834 upper: step=5 p=0.024876 a=62 f=865
+G cue=W0 share=0.5 size=7 ref=W1 role=hunt-number A=60 G=859.83 w=0.8333 lower: step=4 p=0.019900 a=50 f=834 upper: step=5 p=0.024876 a=62 f=865
+DG cue=W0 share=0.5 size=7 ref=W1 role=hunt-number G50=834.00 matched=821.50 Dg=+12.50 interval=-25.69..+49.43 [not told apart] Dg40=+4.24 Dg60=+20.83 | published D=+13.01 interval=-17.88..+43.03 [not told apart] Dg-D=-0.51
+GROUP cue=L50a share=0.2 size=7 resamples=2000 key=840017,2
+PLANTED cue=L50a share=0.2 size=7 ref=L50a role=matched found=573/1000 falls=573 rises=0
+G cue=L50a share=0.2 size=7 ref=L50a role=matched A=40 G=549.00 w=0.5000 lower: step=4 p=0.019900 a=36 f=525 upper: step=5 p=0.024876 a=44 f=573
+G cue=L50a share=0.2 size=7 ref=L50a role=matched A=50 G=594.27 w=0.5455 lower: step=5 p=0.024876 a=44 f=573 upper: step=6 p=0.029851 a=55 f=612
+G cue=L50a share=0.2 size=7 ref=L50a role=matched A=60 G=626.62 w=0.3846 lower: step=6 p=0.029851 a=55 f=612 upper: step=7 p=0.034826 a=68 f=650
+PLANTED cue=L50a share=0.2 size=7 ref=W1 role=hunt-number found=508/1000 falls=508 rises=0
+G cue=L50a share=0.2 size=7 ref=W1 role=hunt-number A=40 G=550.40 w=0.2000 lower: step=6 p=0.029851 a=39 f=543 upper: step=7 p=0.034826 a=44 f=580
+G cue=L50a share=0.2 size=7 ref=W1 role=hunt-number A=50 G=606.00 w=0.0000 lower: step=8 p=0.039801 a=50 f=606 upper: step=9 p=0.044776 a=59 f=633
+G cue=L50a share=0.2 size=7 ref=W1 role=hunt-number A=60 G=638.83 w=0.1667 lower: step=9 p=0.044776 a=59 f=633 upper: step=10 p=0.049751 a=65 f=668
+PLANTED cue=L50a share=0.2 size=7 ref=W0 role=clock found=532/1000 falls=532 rises=0
+G cue=L50a share=0.2 size=7 ref=W0 role=clock A=40 G=545.71 w=0.4286 lower: step=5 p=0.024876 a=37 f=532 upper: step=6 p=0.029851 a=44 f=564
+G cue=L50a share=0.2 size=7 ref=W0 role=clock A=50 G=585.00 w=0.7500 lower: step=6 p=0.029851 a=44 f=564 upper: step=7 p=0.034826 a=52 f=592
+G cue=L50a share=0.2 size=7 ref=W0 role=clock A=60 G=628.00 w=0.0000 lower: step=8 p=0.039801 a=60 f=628 upper: step=9 p=0.044776 a=66 f=651
+DG cue=L50a share=0.2 size=7 ref=W1 role=hunt-number G50=606.00 matched=594.27 Dg=+11.73 interval=-37.63..+58.91 [not told apart] Dg40=+1.40 Dg60=+12.22 | published D=-46.87 interval=-86.00..-3.01 [fewer] Dg-D=+58.60
+DG cue=L50a share=0.2 size=7 ref=W0 role=clock G50=585.00 matched=594.27 Dg=-9.27 interval=-59.26..+49.17 [not told apart] Dg40=-3.29 Dg60=+1.38 | published D=-94.54 interval=-137.41..-37.61 [fewer] Dg-D=+85.27
+GROUP cue=L50a share=0.5 size=7 resamples=2000 key=840017,3
+PLANTED cue=L50a share=0.5 size=7 ref=L50a role=matched found=953/1000 falls=953 rises=0
+G cue=L50a share=0.5 size=7 ref=L50a role=matched A=40 G=944.50 w=0.5000 lower: step=4 p=0.019900 a=36 f=936 upper: step=5 p=0.024876 a=44 f=953
+G cue=L50a share=0.5 size=7 ref=L50a role=matched A=50 G=956.82 w=0.5455 lower: step=5 p=0.024876 a=44 f=953 upper: step=6 p=0.029851 a=55 f=960
+G cue=L50a share=0.5 size=7 ref=L50a role=matched A=60 G=963.08 w=0.3846 lower: step=6 p=0.029851 a=55 f=960 upper: step=7 p=0.034826 a=68 f=968
+PLANTED cue=L50a share=0.5 size=7 ref=W1 role=hunt-number found=937/1000 falls=937 rises=0
+G cue=L50a share=0.5 size=7 ref=W1 role=hunt-number A=40 G=949.00 w=0.2000 lower: step=6 p=0.029851 a=39 f=947 upper: step=7 p=0.034826 a=44 f=957
+G cue=L50a share=0.5 size=7 ref=W1 role=hunt-number A=50 G=964.00 w=0.0000 lower: step=8 p=0.039801 a=50 f=964 upper: step=9 p=0.044776 a=59 f=965
+G cue=L50a share=0.5 size=7 ref=W1 role=hunt-number A=60 G=965.83 w=0.1667 lower: step=9 p=0.044776 a=59 f=965 upper: step=10 p=0.049751 a=65 f=970
+PLANTED cue=L50a share=0.5 size=7 ref=W0 role=clock found=931/1000 falls=931 rises=0
+G cue=L50a share=0.5 size=7 ref=W0 role=clock A=40 G=936.14 w=0.4286 lower: step=5 p=0.024876 a=37 f=931 upper: step=6 p=0.029851 a=44 f=943
+G cue=L50a share=0.5 size=7 ref=W0 role=clock A=50 G=947.50 w=0.7500 lower: step=6 p=0.029851 a=44 f=943 upper: step=7 p=0.034826 a=52 f=949
+G cue=L50a share=0.5 size=7 ref=W0 role=clock A=60 G=956.00 w=0.0000 lower: step=8 p=0.039801 a=60 f=956 upper: step=9 p=0.044776 a=66 f=963
+DG cue=L50a share=0.5 size=7 ref=W1 role=hunt-number G50=964.00 matched=956.82 Dg=+7.18 interval=-9.77..+20.40 [not told apart] Dg40=+4.50 Dg60=+2.76 | published D=-9.29 interval=-25.23..+5.89 [not told apart] Dg-D=+16.47
+DG cue=L50a share=0.5 size=7 ref=W0 role=clock G50=947.50 matched=956.82 Dg=-9.32 interval=-25.55..+8.98 [not told apart] Dg40=-8.36 Dg60=-7.08 | published D=-36.25 interval=-54.72..-15.91 [fewer] Dg-D=+26.93
+GROUP cue=L50b share=0.2 size=7 resamples=2000 key=840017,4
+PLANTED cue=L50b share=0.2 size=7 ref=L50b role=matched found=561/1000 falls=561 rises=0
+G cue=L50b share=0.2 size=7 ref=L50b role=matched A=40 G=472.71 w=0.2941 lower: step=3 p=0.014925 a=35 f=453 upper: step=4 p=0.019900 a=52 f=520
+G cue=L50b share=0.2 size=7 ref=L50b role=matched A=50 G=512.12 w=0.8824 lower: step=3 p=0.014925 a=35 f=453 upper: step=4 p=0.019900 a=52 f=520
+G cue=L50b share=0.2 size=7 ref=L50b role=matched A=60 G=545.23 w=0.6154 lower: step=4 p=0.019900 a=52 f=520 upper: step=5 p=0.024876 a=65 f=561
+PLANTED cue=L50b share=0.2 size=7 ref=W1 role=hunt-number found=550/1000 falls=550 rises=0
+G cue=L50b share=0.2 size=7 ref=W1 role=hunt-number A=40 G=514.25 w=0.1875 lower: step=4 p=0.019900 a=37 f=506 upper: step=5 p=0.024876 a=53 f=550
+G cue=L50b share=0.2 size=7 ref=W1 role=hunt-number A=50 G=541.75 w=0.8125 lower: step=4 p=0.019900 a=37 f=506 upper: step=5 p=0.024876 a=53 f=550
+G cue=L50b share=0.2 size=7 ref=W1 role=hunt-number A=60 G=571.00 w=0.6364 lower: step=5 p=0.024876 a=53 f=550 upper: step=6 p=0.029851 a=64 f=583
+PLANTED cue=L50b share=0.2 size=7 ref=W0 role=clock found=577/1000 falls=577 rises=0
+G cue=L50b share=0.2 size=7 ref=W0 role=clock A=40 G=483.79 w=0.0714 lower: step=3 p=0.014925 a=39 f=480 upper: step=4 p=0.019900 a=53 f=533
+G cue=L50b share=0.2 size=7 ref=W0 role=clock A=50 G=521.64 w=0.7857 lower: step=3 p=0.014925 a=39 f=480 upper: step=4 p=0.019900 a=53 f=533
+G cue=L50b share=0.2 size=7 ref=W0 role=clock A=60 G=555.00 w=0.5000 lower: step=4 p=0.019900 a=53 f=533 upper: step=5 p=0.024876 a=67 f=577
+DG cue=L50b share=0.2 size=7 ref=W1 role=hunt-number G50=541.75 matched=512.12 Dg=+29.63 interval=-10.78..+73.78 [not told apart] Dg40=+41.54 Dg60=+25.77 | published D=+14.61 interval=-19.02..+52.84 [not told apart] Dg-D=+15.02
+DG cue=L50b share=0.2 size=7 ref=W0 role=clock G50=521.64 matched=512.12 Dg=+9.53 interval=-35.52..+50.75 [not told apart] Dg40=+11.08 Dg60=+9.77 | published D=-13.00 interval=-55.34..+29.59 [not told apart] Dg-D=+22.53
+GROUP cue=L50b share=0.5 size=7 resamples=2000 key=840017,5
+PLANTED cue=L50b share=0.5 size=7 ref=L50b role=matched found=939/1000 falls=939 rises=0
+G cue=L50b share=0.5 size=7 ref=L50b role=matched A=40 G=906.88 w=0.2941 lower: step=3 p=0.014925 a=35 f=901 upper: step=4 p=0.019900 a=52 f=921
+G cue=L50b share=0.5 size=7 ref=L50b role=matched A=50 G=918.65 w=0.8824 lower: step=3 p=0.014925 a=35 f=901 upper: step=4 p=0.019900 a=52 f=921
+G cue=L50b share=0.5 size=7 ref=L50b role=matched A=60 G=932.08 w=0.6154 lower: step=4 p=0.019900 a=52 f=921 upper: step=5 p=0.024876 a=65 f=939
+PLANTED cue=L50b share=0.5 size=7 ref=W1 role=hunt-number found=939/1000 falls=939 rises=0
+G cue=L50b share=0.5 size=7 ref=W1 role=hunt-number A=40 G=926.00 w=0.1875 lower: step=4 p=0.019900 a=37 f=923 upper: step=5 p=0.024876 a=53 f=939
+G cue=L50b share=0.5 size=7 ref=W1 role=hunt-number A=50 G=936.00 w=0.8125 lower: step=4 p=0.019900 a=37 f=923 upper: step=5 p=0.024876 a=53 f=939
+G cue=L50b share=0.5 size=7 ref=W1 role=hunt-number A=60 G=945.36 w=0.6364 lower: step=5 p=0.024876 a=53 f=939 upper: step=6 p=0.029851 a=64 f=949
+PLANTED cue=L50b share=0.5 size=7 ref=W0 role=clock found=945/1000 falls=945 rises=0
+G cue=L50b share=0.5 size=7 ref=W0 role=clock A=40 G=916.14 w=0.0714 lower: step=3 p=0.014925 a=39 f=915 upper: step=4 p=0.019900 a=53 f=931
+G cue=L50b share=0.5 size=7 ref=W0 role=clock A=50 G=927.57 w=0.7857 lower: step=3 p=0.014925 a=39 f=915 upper: step=4 p=0.019900 a=53 f=931
+G cue=L50b share=0.5 size=7 ref=W0 role=clock A=60 G=938.00 w=0.5000 lower: step=4 p=0.019900 a=53 f=931 upper: step=5 p=0.024876 a=67 f=945
+DG cue=L50b share=0.5 size=7 ref=W1 role=hunt-number G50=936.00 matched=918.65 Dg=+17.35 interval=-1.89..+35.33 [not told apart] Dg40=+19.12 Dg60=+13.29 | published D=+10.40 interval=-4.79..+27.12 [not told apart] Dg-D=+6.95
+DG cue=L50b share=0.5 size=7 ref=W0 role=clock G50=927.57 matched=918.65 Dg=+8.92 interval=-8.71..+24.92 [not told apart] Dg40=+9.26 Dg60=+5.92 | published D=-0.81 interval=-17.37..+17.36 [not told apart] Dg-D=+9.73
+GROUP cue=L75a share=0.2 size=7 resamples=2000 key=840017,6
+PLANTED cue=L75a share=0.2 size=7 ref=L75a role=matched found=621/1000 falls=621 rises=0
+G cue=L75a share=0.2 size=7 ref=L75a role=matched A=40 G=617.10 w=0.9000 lower: step=4 p=0.019900 a=31 f=582 upper: step=5 p=0.024876 a=41 f=621
+G cue=L75a share=0.2 size=7 ref=L75a role=matched A=50 G=662.40 w=0.9000 lower: step=5 p=0.024876 a=41 f=621 upper: step=6 p=0.029851 a=51 f=667
+G cue=L75a share=0.2 size=7 ref=L75a role=matched A=60 G=700.20 w=0.2000 lower: step=7 p=0.034826 a=58 f=697 upper: step=8 p=0.039801 a=68 f=713
+PLANTED cue=L75a share=0.2 size=7 ref=W1 role=hunt-number found=591/1000 falls=590 rises=1
+G cue=L75a share=0.2 size=7 ref=W1 role=hunt-number A=40 G=600.22 w=0.2222 lower: step=5 p=0.024876 a=38 f=590 upper: step=6 p=0.029851 a=47 f=636
+G cue=L75a share=0.2 size=7 ref=W1 role=hunt-number A=50 G=642.92 w=0.2308 lower: step=6 p=0.029851 a=47 f=636 upper: step=7 p=0.034826 a=60 f=666
+G cue=L75a share=0.2 size=7 ref=W1 role=hunt-number A=60 G=666.00 w=0.0000 lower: step=7 p=0.034826 a=60 f=666 upper: step=8 p=0.039801 a=64 f=693
+PLANTED cue=L75a share=0.2 size=7 ref=W0 role=clock found=649/1000 falls=648 rises=1
+G cue=L75a share=0.2 size=7 ref=W0 role=clock A=40 G=599.00 w=0.0000 lower: step=4 p=0.019900 a=40 f=599 upper: step=5 p=0.024876 a=52 f=648
+G cue=L75a share=0.2 size=7 ref=W0 role=clock A=50 G=639.83 w=0.8333 lower: step=4 p=0.019900 a=40 f=599 upper: step=5 p=0.024876 a=52 f=648
+G cue=L75a share=0.2 size=7 ref=W0 role=clock A=60 G=685.20 w=0.4000 lower: step=6 p=0.029851 a=56 f=676 upper: step=7 p=0.034826 a=66 f=699
+DG cue=L75a share=0.2 size=7 ref=W1 role=hunt-number G50=642.92 matched=662.40 Dg=-19.48 interval=-63.80..+23.20 [not told apart] Dg40=-16.88 Dg60=-34.20 | published D=-61.33 interval=-95.76..-26.69 [fewer] Dg-D=+41.85
+DG cue=L75a share=0.2 size=7 ref=W0 role=clock G50=639.83 matched=662.40 Dg=-22.57 interval=-73.05..+35.00 [not told apart] Dg40=-18.10 Dg60=-15.00 | published D=-65.98 interval=-103.65..-23.46 [fewer] Dg-D=+43.41
+GROUP cue=L75a share=0.5 size=7 resamples=2000 key=840017,7
+PLANTED cue=L75a share=0.5 size=7 ref=L75a role=matched found=965/1000 falls=965 rises=0
+G cue=L75a share=0.5 size=7 ref=L75a role=matched A=40 G=964.40 w=0.9000 lower: step=4 p=0.019900 a=31 f=959 upper: step=5 p=0.024876 a=41 f=965
+G cue=L75a share=0.5 size=7 ref=L75a role=matched A=50 G=973.10 w=0.9000 lower: step=5 p=0.024876 a=41 f=965 upper: step=6 p=0.029851 a=51 f=974
+G cue=L75a share=0.5 size=7 ref=L75a role=matched A=60 G=980.00 w=0.2000 lower: step=7 p=0.034826 a=58 f=979 upper: step=8 p=0.039801 a=68 f=984
+PLANTED cue=L75a share=0.5 size=7 ref=W1 role=hunt-number found=959/1000 falls=959 rises=0
+G cue=L75a share=0.5 size=7 ref=W1 role=hunt-number A=40 G=960.56 w=0.2222 lower: step=5 p=0.024876 a=38 f=959 upper: step=6 p=0.029851 a=47 f=966
+G cue=L75a share=0.5 size=7 ref=W1 role=hunt-number A=50 G=967.38 w=0.2308 lower: step=6 p=0.029851 a=47 f=966 upper: step=7 p=0.034826 a=60 f=972
+G cue=L75a share=0.5 size=7 ref=W1 role=hunt-number A=60 G=972.00 w=0.0000 lower: step=7 p=0.034826 a=60 f=972 upper: step=8 p=0.039801 a=64 f=974
+PLANTED cue=L75a share=0.5 size=7 ref=W0 role=clock found=960/1000 falls=960 rises=0
+G cue=L75a share=0.5 size=7 ref=W0 role=clock A=40 G=945.00 w=0.0000 lower: step=4 p=0.019900 a=40 f=945 upper: step=5 p=0.024876 a=52 f=960
+G cue=L75a share=0.5 size=7 ref=W0 role=clock A=50 G=957.50 w=0.8333 lower: step=4 p=0.019900 a=40 f=945 upper: step=5 p=0.024876 a=52 f=960
+G cue=L75a share=0.5 size=7 ref=W0 role=clock A=60 G=967.60 w=0.4000 lower: step=6 p=0.029851 a=56 f=966 upper: step=7 p=0.034826 a=66 f=970
+DG cue=L75a share=0.5 size=7 ref=W1 role=hunt-number G50=967.38 matched=973.10 Dg=-5.72 interval=-16.40..+4.93 [not told apart] Dg40=-3.84 Dg60=-8.00 | published D=-12.00 interval=-25.34..-3.20 [fewer] Dg-D=+6.28
+DG cue=L75a share=0.5 size=7 ref=W0 role=clock G50=957.50 matched=973.10 Dg=-15.60 interval=-33.41..+0.04 [not told apart] Dg40=-19.40 Dg60=-12.40 | published D=-30.90 interval=-47.89..-13.34 [fewer] Dg-D=+15.30
+GROUP cue=L75b share=0.2 size=7 resamples=2000 key=840017,8
+PLANTED cue=L75b share=0.2 size=7 ref=L75b role=matched found=671/1000 falls=671 rises=0
+G cue=L75b share=0.2 size=7 ref=L75b role=matched A=40 G=641.67 w=0.3333 lower: step=4 p=0.019900 a=38 f=627 upper: step=5 p=0.024876 a=44 f=671
+G cue=L75b share=0.2 size=7 ref=L75b role=matched A=50 G=693.50 w=0.7500 lower: step=5 p=0.024876 a=44 f=671 upper: step=6 p=0.029851 a=52 f=701
+G cue=L75b share=0.2 size=7 ref=L75b role=matched A=60 G=714.33 w=0.8889 lower: step=6 p=0.029851 a=52 f=701 upper: step=7 p=0.034826 a=61 f=716
+PLANTED cue=L75b share=0.2 size=7 ref=W1 role=hunt-number found=603/1000 falls=603 rises=0
+G cue=L75b share=0.2 size=7 ref=W1 role=hunt-number A=40 G=615.00 w=0.2857 lower: step=5 p=0.024876 a=38 f=603 upper: step=6 p=0.029851 a=45 f=645
+G cue=L75b share=0.2 size=7 ref=W1 role=hunt-number A=50 G=665.00 w=0.7143 lower: step=6 p=0.029851 a=45 f=645 upper: step=7 p=0.034826 a=52 f=673
+G cue=L75b share=0.2 size=7 ref=W1 role=hunt-number A=60 G=698.60 w=0.8000 lower: step=7 p=0.034826 a=52 f=673 upper: step=8 p=0.039801 a=62 f=705
+PLANTED cue=L75b share=0.2 size=7 ref=W0 role=clock found=648/1000 falls=648 rises=0
+G cue=L75b share=0.2 size=7 ref=W0 role=clock A=40 G=630.92 w=0.5385 lower: step=4 p=0.019900 a=33 f=611 upper: step=5 p=0.024876 a=46 f=648
+G cue=L75b share=0.2 size=7 ref=W0 role=clock A=50 G=659.56 w=0.4444 lower: step=5 p=0.024876 a=46 f=648 upper: step=6 p=0.029851 a=55 f=674
+G cue=L75b share=0.2 size=7 ref=W0 role=clock A=60 G=689.56 w=0.5556 lower: step=6 p=0.029851 a=55 f=674 upper: step=7 p=0.034826 a=64 f=702
+DG cue=L75b share=0.2 size=7 ref=W1 role=hunt-number G50=665.00 matched=693.50 Dg=-28.50 interval=-65.34..+11.80 [not told apart] Dg40=-26.67 Dg60=-15.73 | published D=-48.92 interval=-85.98..-15.11 [fewer] Dg-D=+20.42
+DG cue=L75b share=0.2 size=7 ref=W0 role=clock G50=659.56 matched=693.50 Dg=-33.94 interval=-69.01..+21.63 [not told apart] Dg40=-10.74 Dg60=-24.78 | published D=-56.67 interval=-86.48..-18.71 [fewer] Dg-D=+22.73
+GROUP cue=L75b share=0.5 size=7 resamples=2000 key=840017,9
+PLANTED cue=L75b share=0.5 size=7 ref=L75b role=matched found=973/1000 falls=973 rises=0
+G cue=L75b share=0.5 size=7 ref=L75b role=matched A=40 G=969.00 w=0.3333 lower: step=4 p=0.019900 a=38 f=967 upper: step=5 p=0.024876 a=44 f=973
+G cue=L75b share=0.5 size=7 ref=L75b role=matched A=50 G=976.75 w=0.7500 lower: step=5 p=0.024876 a=44 f=973 upper: step=6 p=0.029851 a=52 f=978
+G cue=L75b share=0.5 size=7 ref=L75b role=matched A=60 G=979.78 w=0.8889 lower: step=6 p=0.029851 a=52 f=978 upper: step=7 p=0.034826 a=61 f=980
+PLANTED cue=L75b share=0.5 size=7 ref=W1 role=hunt-number found=969/1000 falls=969 rises=0
+G cue=L75b share=0.5 size=7 ref=W1 role=hunt-number A=40 G=971.57 w=0.2857 lower: step=5 p=0.024876 a=38 f=969 upper: step=6 p=0.029851 a=45 f=978
+G cue=L75b share=0.5 size=7 ref=W1 role=hunt-number A=50 G=979.43 w=0.7143 lower: step=6 p=0.029851 a=45 f=978 upper: step=7 p=0.034826 a=52 f=980
+G cue=L75b share=0.5 size=7 ref=W1 role=hunt-number A=60 G=983.20 w=0.8000 lower: step=7 p=0.034826 a=52 f=980 upper: step=8 p=0.039801 a=62 f=984
+PLANTED cue=L75b share=0.5 size=7 ref=W0 role=clock found=964/1000 falls=964 rises=0
+G cue=L75b share=0.5 size=7 ref=W0 role=clock A=40 G=958.46 w=0.5385 lower: step=4 p=0.019900 a=33 f=952 upper: step=5 p=0.024876 a=46 f=964
+G cue=L75b share=0.5 size=7 ref=W0 role=clock A=50 G=967.11 w=0.4444 lower: step=5 p=0.024876 a=46 f=964 upper: step=6 p=0.029851 a=55 f=971
+G cue=L75b share=0.5 size=7 ref=W0 role=clock A=60 G=972.67 w=0.5556 lower: step=6 p=0.029851 a=55 f=971 upper: step=7 p=0.034826 a=64 f=974
+DG cue=L75b share=0.5 size=7 ref=W1 role=hunt-number G50=979.43 matched=976.75 Dg=+2.68 interval=-5.82..+11.43 [not told apart] Dg40=+2.57 Dg60=+3.42 | published D=+0.37 interval=-8.79..+7.88 [not told apart] Dg-D=+2.31
+DG cue=L75b share=0.5 size=7 ref=W0 role=clock G50=967.11 matched=976.75 Dg=-9.64 interval=-22.00..+1.61 [not told apart] Dg40=-10.54 Dg60=-7.11 | published D=-14.76 interval=-26.00..-4.28 [fewer] Dg-D=+5.12
+GROUP cue=W1 share=0.2 size=7 resamples=2000 key=840017,10
+PLANTED cue=W1 share=0.2 size=7 ref=W1 role=matched found=683/1000 falls=683 rises=0
+G cue=W1 share=0.2 size=7 ref=W1 role=matched A=40 G=669.33 w=0.6667 lower: step=4 p=0.019900 a=34 f=642 upper: step=5 p=0.024876 a=43 f=683
+G cue=W1 share=0.2 size=7 ref=W1 role=matched A=50 G=699.92 w=0.5833 lower: step=5 p=0.024876 a=43 f=683 upper: step=6 p=0.029851 a=55 f=712
+G cue=W1 share=0.2 size=7 ref=W1 role=matched A=60 G=724.92 w=0.4167 lower: step=6 p=0.029851 a=55 f=712 upper: step=7 p=0.034826 a=67 f=743
+PLANTED cue=W1 share=0.2 size=7 ref=W0 role=clock found=699/1000 falls=699 rises=0
+G cue=W1 share=0.2 size=7 ref=W0 role=clock A=40 G=594.00 w=0.6000 lower: step=2 p=0.009950 a=31 f=552 upper: step=3 p=0.014925 a=46 f=622
+G cue=W1 share=0.2 size=7 ref=W0 role=clock A=50 G=640.40 w=0.4000 lower: step=3 p=0.014925 a=46 f=622 upper: step=4 p=0.019900 a=56 f=668
+G cue=W1 share=0.2 size=7 ref=W0 role=clock A=60 G=679.27 w=0.3636 lower: step=4 p=0.019900 a=56 f=668 upper: step=5 p=0.024876 a=67 f=699
+DG cue=W1 share=0.2 size=7 ref=W0 role=clock G50=640.40 matched=699.92 Dg=-59.52 interval=-111.69..-6.80 [fewer] Dg40=-75.33 Dg60=-45.64 | published D=-68.55 interval=-109.50..-29.21 [fewer] Dg-D=+9.03
+GROUP cue=W1 share=0.5 size=7 resamples=2000 key=840017,11
+PLANTED cue=W1 share=0.5 size=7 ref=W1 role=matched found=994/1000 falls=994 rises=0
+G cue=W1 share=0.5 size=7 ref=W1 role=matched A=40 G=991.00 w=0.6667 lower: step=4 p=0.019900 a=34 f=985 upper: step=5 p=0.024876 a=43 f=994
+G cue=W1 share=0.5 size=7 ref=W1 role=matched A=50 G=994.58 w=0.5833 lower: step=5 p=0.024876 a=43 f=994 upper: step=6 p=0.029851 a=55 f=995
+G cue=W1 share=0.5 size=7 ref=W1 role=matched A=60 G=995.42 w=0.4167 lower: step=6 p=0.029851 a=55 f=995 upper: step=7 p=0.034826 a=67 f=996
+PLANTED cue=W1 share=0.5 size=7 ref=W0 role=clock found=987/1000 falls=987 rises=0
+G cue=W1 share=0.5 size=7 ref=W0 role=clock A=40 G=966.20 w=0.6000 lower: step=2 p=0.009950 a=31 f=956 upper: step=3 p=0.014925 a=46 f=973
+G cue=W1 share=0.5 size=7 ref=W0 role=clock A=50 G=975.80 w=0.4000 lower: step=3 p=0.014925 a=46 f=973 upper: step=4 p=0.019900 a=56 f=980
+G cue=W1 share=0.5 size=7 ref=W0 role=clock A=60 G=982.55 w=0.3636 lower: step=4 p=0.019900 a=56 f=980 upper: step=5 p=0.024876 a=67 f=987
+DG cue=W1 share=0.5 size=7 ref=W0 role=clock G50=975.80 matched=994.58 Dg=-18.78 interval=-32.22..-6.50 [fewer] Dg40=-24.80 Dg60=-12.87 | published D=-19.39 interval=-31.60..-9.14 [fewer] Dg-D=+0.61
+GROUP cue=W0 share=0.2 size=29 resamples=2000 key=840017,12
+PLANTED cue=W0 share=0.2 size=29 ref=W0 role=matched found=944/1000 falls=944 rises=0
+G cue=W0 share=0.2 size=29 ref=W0 role=matched A=40 G=898.29 w=0.8824 lower: step=2 p=0.009950 a=25 f=848 upper: step=3 p=0.014925 a=42 f=905
+G cue=W0 share=0.2 size=29 ref=W0 role=matched A=50 G=934.90 w=0.3000 lower: step=4 p=0.019900 a=47 f=931 upper: step=5 p=0.024876 a=57 f=944
+G cue=W0 share=0.2 size=29 ref=W0 role=matched A=60 G=947.00 w=0.3000 lower: step=5 p=0.024876 a=57 f=944 upper: step=6 p=0.029851 a=67 f=954
+PLANTED cue=W0 share=0.2 size=29 ref=W1 role=hunt-number found=958/1000 falls=958 rises=0
+G cue=W0 share=0.2 size=29 ref=W1 role=hunt-number A=40 G=928.06 w=0.3529 lower: step=3 p=0.014925 a=34 f=921 upper: step=4 p=0.019900 a=51 f=941
+G cue=W0 share=0.2 size=29 ref=W1 role=hunt-number A=50 G=939.82 w=0.9412 lower: step=3 p=0.014925 a=34 f=921 upper: step=4 p=0.019900 a=51 f=941
+G cue=W0 share=0.2 size=29 ref=W1 role=hunt-number A=60 G=951.20 w=0.6000 lower: step=4 p=0.019900 a=51 f=941 upper: step=5 p=0.024876 a=66 f=958
+DG cue=W0 share=0.2 size=29 ref=W1 role=hunt-number G50=939.82 matched=934.90 Dg=+4.92 interval=-10.40..+43.12 [not told apart] Dg40=+29.76 Dg60=+4.20 | published D=+22.49 interval=+9.61..+37.83 [more] Dg-D=-17.57
+PAIR 1 cue=L50a share=0.2 size=7 ref=W1 role=hunt-number Dg=[not told apart] null=[leans to the rise side] falls=32 rises=55: explains
+PAIR 2 cue=L50a share=0.2 size=7 ref=W0 role=clock Dg=[not told apart] null=[leans to the rise side] falls=37 rises=73: explains
+PAIR 3 cue=L50a share=0.5 size=7 ref=W0 role=clock Dg=[not told apart] null=[leans to the rise side] falls=37 rises=73: explains
+PAIR 4 cue=L75a share=0.2 size=7 ref=W1 role=hunt-number Dg=[not told apart] null=[leans to the rise side] falls=38 rises=62: explains
+PAIR 5 cue=L75a share=0.2 size=7 ref=W0 role=clock Dg=[not told apart] null=[leans to the rise side] falls=52 rises=77: explains
+PAIR 6 cue=L75a share=0.5 size=7 ref=W1 role=hunt-number Dg=[not told apart] null=[leans to the rise side] falls=38 rises=62: explains
+PAIR 7 cue=L75a share=0.5 size=7 ref=W0 role=clock Dg=[not told apart] null=[leans to the rise side] falls=52 rises=77: explains
+PAIR 8 cue=L75b share=0.2 size=7 ref=W1 role=hunt-number Dg=[not told apart] null=[no lean] falls=38 rises=45: cannot be told
+PAIR 9 cue=L75b share=0.2 size=7 ref=W0 role=clock Dg=[not told apart] null=[no lean] falls=46 rises=55: cannot be told
+PAIR 10 cue=L75b share=0.5 size=7 ref=W0 role=clock Dg=[not told apart] null=[no lean] falls=46 rises=55: cannot be told
+PAIR 11 cue=W1 share=0.2 size=7 ref=W0 role=clock Dg=[fewer] null=[no lean] falls=67 rises=77: fails
+PAIR 12 cue=W1 share=0.5 size=7 ref=W0 role=clock Dg=[fewer] null=[no lean] falls=67 rises=77: fails
+HEADLINE of=12 explains=7 fails=2 cannot-be-told=3: neither

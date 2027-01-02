@@ -1,0 +1,92 @@
+tag-world-between checks
+CHECK A world=W0 size=7 score=buzz Zb 288/288 PASS
+CHECK A world=W0 size=7 score=buzz Zf 79/79 PASS
+CHECK A world=W0 size=7 score=buzz Zs 48/48 PASS
+CHECK A world=W0 size=7 score=buzz Zt 81/81 PASS
+CHECK A world=W0 size=7 score=buzz Ta plan 117/117 rank 123/123 PASS
+CHECK A world=W0 size=7 score=buzz Tn plan 123/123 rank 123/123 PASS
+CHECK A world=W0 size=7 score=buzz S2 plan 114/114 rank 125/125 PASS
+CHECK A world=W0 size=7 score=buzz S20 plan 121/121 rank 119/119 PASS
+CHECK A world=W0 size=7 score=buzz Ck plan 123/123 rank 148/148 PASS
+CHECK A world=W0 size=7 score=buzz In plan 114/114 rank 120/120 PASS
+CHECK A world=W0 size=7 score=buzz Me plan 126/126 rank 268/268 PASS
+CHECK A world=W0 size=7 score=buzz Mp plan 65/65 rank 167/167 PASS
+CHECK A world=W0 size=7 score=buzz Oh plan 127/127 rank 189/189 PASS
+CHECK A world=W0 size=7 score=buzz Rf plan 105/105 rank 109/109 PASS
+CHECK A world=W0 size=7 score=buzz Mr plan 148/148 rank 256/256 PASS
+CHECK A world=W0 size=7 score=click Zb 265/265 PASS
+CHECK A world=W0 size=7 score=click Zf 85/85 PASS
+CHECK A world=W0 size=7 score=click Zs 32/32 PASS
+CHECK A world=W0 size=7 score=click Zt 82/82 PASS
+CHECK A world=W0 size=7 score=click Ta plan 103/103 rank 90/90 PASS
+CHECK A world=W0 size=7 score=click Tn plan 97/97 rank 100/100 PASS
+CHECK A world=W0 size=7 score=click S2 plan 97/97 rank 99/99 PASS
+CHECK A world=W0 size=7 score=click S20 plan 96/96 rank 94/94 PASS
+CHECK A world=W0 size=7 score=click Ck plan 105/105 rank 158/158 PASS
+CHECK A world=W0 size=7 score=click In plan 165/165 rank 162/162 PASS
+CHECK A world=W0 size=7 score=click Me plan 163/163 rank 361/361 PASS
+CHECK A world=W0 size=7 score=click Mp plan 107/107 rank 279/279 PASS
+CHECK A world=W0 size=7 score=click Oh plan 118/118 rank 191/191 PASS
+CHECK A world=W0 size=7 score=click Rf plan 110/110 rank 104/104 PASS
+CHECK A world=W0 size=7 score=click Mr plan 142/142 rank 296/296 PASS
+CHECK A world=W0 size=29 score=buzz Zb 150/150 PASS
+CHECK A world=W0 size=29 score=buzz Zf 98/98 PASS
+CHECK A world=W0 size=29 score=buzz Zs 57/57 PASS
+CHECK A world=W0 size=29 score=buzz Zt 86/86 PASS
+CHECK A world=W0 size=29 score=buzz Ta plan 124/124 rank 121/121 PASS
+CHECK A world=W0 size=29 score=buzz Tn plan 123/123 rank 117/117 PASS
+CHECK A world=W0 size=29 score=buzz S2 plan 126/126 rank 129/129 PASS
+CHECK A world=W0 size=29 score=buzz S20 plan 113/113 rank 123/123 PASS
+CHECK A world=W0 size=29 score=buzz Ck plan 118/118 rank 149/149 PASS
+CHECK A world=W0 size=29 score=buzz In plan 122/122 rank 114/114 PASS
+CHECK A world=W0 size=29 score=buzz Me plan 131/131 rank 270/270 PASS
+CHECK A world=W0 size=29 score=buzz Mp plan 60/60 rank 171/171 PASS
+CHECK A world=W0 size=29 score=buzz Oh plan 145/145 rank 213/213 PASS
+CHECK A world=W0 size=29 score=buzz Rf plan 106/106 rank 105/105 PASS
+CHECK A world=W0 size=29 score=buzz Mr plan 133/133 rank 222/222 PASS
+CHECK A world=W0 size=29 score=click Zb 167/167 PASS
+CHECK A world=W0 size=29 score=click Zf 108/108 PASS
+CHECK A world=W0 size=29 score=click Zs 60/60 PASS
+CHECK A world=W0 size=29 score=click Zt 103/103 PASS
+CHECK A world=W0 size=29 score=click Ta plan 79/79 rank 87/87 PASS
+CHECK A world=W0 size=29 score=click Tn plan 80/80 rank 80/80 PASS
+CHECK A world=W0 size=29 score=click S2 plan 85/85 rank 85/85 PASS
+CHECK A world=W0 size=29 score=click S20 plan 76/76 rank 74/74 PASS
+CHECK A world=W0 size=29 score=click Ck plan 88/88 rank 134/134 PASS
+CHECK A world=W0 size=29 score=click In plan 147/147 rank 145/145 PASS
+CHECK A world=W0 size=29 score=click Me plan 157/157 rank 365/365 PASS
+CHECK A world=W0 size=29 score=click Mp plan 112/112 rank 277/277 PASS
+CHECK A world=W0 size=29 score=click Oh plan 126/126 rank 168/168 PASS
+CHECK A world=W0 size=29 score=click Rf plan 102/102 rank 90/90 PASS
+CHECK A world=W0 size=29 score=click Mr plan 133/133 rank 269/269 PASS
+CHECK A world=W1 size=7 score=buzz Zb 274/274 PASS
+CHECK A world=W1 size=7 score=buzz Zf 83/83 PASS
+CHECK A world=W1 size=7 score=buzz Zs 36/36 PASS
+CHECK A world=W1 size=7 score=buzz Zt 75/75 PASS
+CHECK A world=W1 size=7 score=buzz Ta plan 182/182 rank 182/182 PASS
+CHECK A world=W1 size=7 score=buzz Tn plan 191/191 rank 184/184 PASS
+CHECK A world=W1 size=7 score=buzz S2 plan 189/189 rank 188/188 PASS
+CHECK A world=W1 size=7 score=buzz S20 plan 192/192 rank 194/194 PASS
+CHECK A world=W1 size=7 score=buzz Ck plan 79/79 rank 103/103 PASS
+CHECK A world=W1 size=7 score=buzz In plan 57/57 rank 170/170 PASS
+CHECK A world=W1 size=7 score=buzz Me plan 145/145 rank 284/284 PASS
+CHECK A world=W1 size=7 score=buzz Mp plan 111/111 rank 247/247 PASS
+CHECK A world=W1 size=7 score=buzz Oh plan 112/112 rank 152/152 PASS
+CHECK A world=W1 size=7 score=buzz Rf plan 83/83 rank 83/83 PASS
+CHECK A world=W1 size=7 score=buzz Mr plan 150/150 rank 293/293 PASS
+CHECK A world=W1 size=29 score=buzz Zb 123/123 PASS
+CHECK A world=W1 size=29 score=buzz Zf 82/82 PASS
+CHECK A world=W1 size=29 score=buzz Zs 47/47 PASS
+CHECK A world=W1 size=29 score=buzz Zt 77/77 PASS
+CHECK A world=W1 size=29 score=buzz Ta plan 163/163 rank 156/156 PASS
+CHECK A world=W1 size=29 score=buzz Tn plan 175/175 rank 163/163 PASS
+CHECK A world=W1 size=29 score=buzz S2 plan 160/160 rank 165/165 PASS
+CHECK A world=W1 size=29 score=buzz S20 plan 159/159 rank 158/158 PASS
+CHECK A world=W1 size=29 score=buzz Ck plan 67/67 rank 81/81 PASS
+CHECK A world=W1 size=29 score=buzz In plan 15/15 rank 335/335 PASS
+CHECK A world=W1 size=29 score=buzz Me plan 121/121 rank 261/261 PASS
+CHECK A world=W1 size=29 score=buzz Mp plan 111/111 rank 236/236 PASS
+CHECK A world=W1 size=29 score=buzz Oh plan 102/102 rank 135/135 PASS
+CHECK A world=W1 size=29 score=buzz Rf plan 89/89 rank 90/90 PASS
+CHECK A world=W1 size=29 score=buzz Mr plan 117/117 rank 247/247 PASS
+CHECK A 90/90 PASS
