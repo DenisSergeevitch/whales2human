@@ -1,0 +1,35 @@
+all
+n travel recent best-day-rule attainable kRecent kDay best line
+57 1.107917 1.048214 0.994687 0.685066 1 1 3269
+mean error at budget [(0, 1.107917), (1, 0.984901), (2, 0.965294), (3, 0.945686), (5, 0.90647), (10, 0.808431), (20, 0.714842), (57, 0.685066)]
+kRecent favourable, printed, adverse 1 1 1
+only 2014-04-16
+n travel recent best-day-rule attainable kRecent kDay best line
+1 0.684524 0.845105 0.684524 0.315476 0 1 3269
+mean error at budget [(0, 0.684524), (1, 0.315476)]
+kRecent favourable, printed, adverse 0 0 0
+omit 2014-04-16
+n travel recent best-day-rule attainable kRecent kDay best line
+56 1.319614 1.149768 1.149768 0.869861 6 6 3423
+mean error at budget [(0, 1.319614), (1, 1.290202), (2, 1.260791), (3, 1.231379), (5, 1.172555), (10, 1.029909), (20, 0.901704), (56, 0.869861)]
+kRecent favourable, printed, adverse 6 6 6
+only 2014-04-24
+n travel recent best-day-rule attainable kRecent kDay best line
+17 1.75022 1.581394 1.581394 1.14681 3 3 3423
+mean error at budget [(0, 1.75022), (1, 1.691396), (2, 1.632573), (3, 1.573749), (5, 1.456102), (10, 1.17081), (17, 1.14681)]
+kRecent favourable, printed, adverse 3 3 3
+omit 2014-04-24
+n travel recent best-day-rule attainable kRecent kDay best line
+40 0.786766 0.781624 0.701333 0.454194 1 1 3269
+mean error at budget [(0, 0.786766), (1, 0.602242), (2, 0.589422), (3, 0.576601), (5, 0.55096), (10, 0.486858), (20, 0.454194), (40, 0.454194)]
+kRecent favourable, printed, adverse 1 1 1
+only 2015-04-10
+n travel recent best-day-rule attainable kRecent kDay best line
+39 0.889008 0.718142 0.718142 0.592912 7 7 2899
+mean error at budget [(0, 0.889008), (1, 0.863367), (2, 0.837726), (3, 0.812085), (5, 0.760803), (10, 0.632598), (20, 0.592912), (39, 0.592912)]
+kRecent favourable, printed, adverse 7 7 7
+omit 2015-04-10
+n travel recent best-day-rule attainable kRecent kDay best line
+18 1.217372 1.21325 1.132959 0.731143 1 1 3269
+mean error at budget [(0, 1.217372), (1, 1.032848), (2, 1.003436), (3, 0.974024), (5, 0.915201), (10, 0.768142), (18, 0.731143)]
+kRecent favourable, printed, adverse 1 1 1

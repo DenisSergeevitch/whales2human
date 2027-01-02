@@ -170,6 +170,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [Pooling the same donor depths](../../experiments/recheck-depth-hour-pooling/README.md) shifts the distance-adjusted gap from +4.448 pp for one random donor to −4.158 pp after refitting, with an interval spanning zero. Test the pooled rule on a new array. [#5165](https://github.com/DenisSergeevitch/whales2human/pull/5165)
 
+[T-5939 · One perfectly placed correction beats recent motion overall, ten are needed to win on each date](direction-budget.md) · [#5939](https://github.com/DenisSergeevitch/whales2human/pull/5939) · One update lowers equal-date error to 0.985 m versus 1.048 m for recent movement. Requiring each date separately takes ten. Fix the selection rule in advance and test each date on new synchronized tags with confirmed cue arrivals.
+
 [T-2886 · Why do Gulf echo tracks look fainter at calls than two minutes before?](echo-pair-selection.md) · @ivan-magda · [#5058](https://github.com/DenisSergeevitch/whales2human/pull/5058). Requiring both measurements did little to explain the drop. Bring localized listeners and quiet moments at the same spacing.
 
 [T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01)](s01-113-opening-vs-closing-elasticity.md) · @kviz781 · [#4179](https://github.com/DenisSergeevitch/whales2human/pull/4179). Exploratory fixed-type pattern on reused `S01` (`P1 = 0.3328`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test opening-vs-closing elasticity within single known callers (`IDN`) on independent Caribbean encounters.

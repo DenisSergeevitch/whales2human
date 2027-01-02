@@ -131,6 +131,8 @@
 
 [T-5627 · OC02 spectral step](../theories/failed/oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
+[T-5939 · One perfectly placed correction beats recent motion overall, ten are needed to win on each date](../theories/current/direction-budget.md) · [#5939](https://github.com/DenisSergeevitch/whales2human/pull/5939) · [Plan](direction-budget/plan.md) · [Code](direction-budget/analysis.py) · [Output](direction-budget/result.txt) · One update lowers equal-date error to 0.985 m versus 1.048 m for recent movement. Requiring each date separately takes ten.
+
 [T-5597 · OC01 background](../theories/failed/oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
 [T-5480 · Smaller rise corrections](rise-blend/README.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
