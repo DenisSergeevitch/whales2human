@@ -1,0 +1,5 @@
+group,net,opportunities
+north,1,5
+south,-1,5
+west,0,10
+east,2,30

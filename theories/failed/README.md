@@ -1,5 +1,9 @@
 # Failed theories and what survived
 
+[T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
+
+[T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.
+
 [T-5630 · Florida Keys file boundaries](fk-file-phase.md) · [#5630](https://github.com/DenisSergeevitch/whales2human/pull/5630) · The difference between stations hides two joins with over six hours unexplained.
 
 [T-5626 · FK01 background](fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions.
@@ -8,6 +12,8 @@
 
 [T-5627 · OC02 spectral step](oc02-step.md) · [#5627](https://github.com/DenisSergeevitch/whales2human/pull/5627) · A rise at 2.4 kHz beat both controls on 13 dates but cleared the full test on five.
 
+[T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
+
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
 [T02 · Relative tightening and vertical movement](relative-close.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · The change in two pauses lost to history on 13 of 14 dates. Even two separately chosen multipliers could not save 1% on these forecasts.
@@ -15,6 +21,8 @@
 [T-5480 · Smaller rise corrections](rise-blend.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
 
 [T-5531 · Final click brightness](final-brightness.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · A within-file association did not improve forecasts on other days.
+
+[T-5667 · Passive echo localization](passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m.
 
 [T-5521 · PM01 and PM02 starts](pm-pairs.md) · [#5521](https://github.com/DenisSergeevitch/whales2human/pull/5521) · A fixed correction missed 5,420 of 13,440 half hours. Both double starts leave short gaps at nominal rate ([#5596](https://github.com/DenisSergeevitch/whales2human/pull/5596)).
 
@@ -25,6 +33,8 @@
 [T-4240 · Learned count weights](count-blend.md) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · Adding the other call raised loss by 0.00410 bits per return.
 
 [T-5573 · Visible counts and longer returns](visible-overrun.md) · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573)
+
+[T-5316 · HI04 joins](hi04-boundary.md) · [#5643](https://github.com/DenisSergeevitch/whales2human/pull/5643) · 18 of 61 file durations fit the next start within one second.
 
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 
@@ -720,6 +730,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-2653 · Some forms of a dolphin's name whistle hand over the turn](handover-whistle.md) | Within one name and one recording another name follows the "handover" forms no more often than the others: +0.2 points (−3.2 to +3.7). The published picture appears in 75% of sets in which forms mean nothing. | Forms do differ in how often the same name comes again. Compare types inside one caller and recording, and drop "next" calls that overlap the first. *Tursiops*, not *Physeter*. |
 | [T-2655 · A hunting sperm whale dodges when its click and a neighbour's nearly collide](near-collision.md) | No sign on eight dates: score −0.18, about +0.5 needed, p .80 to .81. A delay of 30 ms after near-collisions would show in 39 of 40 trials, 20 ms in 19, if the neighbour is heard throughout. If only single clicks are heard, half of them is on the border and 70% is enough. | Smooth tests miss a dodge made at few clicks: T-429's score finds the same 30 ms in 4 of 40. Say how often the test would find an effect, not only how rarely it scores this low. Say too how much the whale must hear: hearing in stretches and hearing click by click give different limits. Travel time plus clock error beyond about 3 s hides it. |
 | [T-5520 · Six pairs of opposite predictions from other sciences](opposites.md) | None decided. Listed returns after overlap differ by +1.8 points (−2.0 to +6.7). Underwater gaps prevent a silence bound. After repairs the pressure slope is −0.460 (−0.738 to +0.048). Removing a copied list leaves 138 tags on 100 dates with mean exponent 1.039. | Compare skipped beats only with independent coverage. Check that both candidate mechanisms produce distinguishable scores on simulated data first. |
+| [T-5614 · Air in the nose as the limit on a block of hunting clicks](air-limit.md) | Undecided. Slope of air used on pressure +0.38 (+0.09 to +0.65) with the place in the dive as a share of its depth, +1.13 (+0.98 to +1.29) with the place in metres, added after scoring. The spread cannot tell how many blocks reach an air limit. | Pressure and the place in the dive are tied at r = 0.97 in S429C. Use one whale whose dives differ much in depth, or trains with marked buzzes. |
 | [T02 · A projected overlap hides one of the marks](acoustic-frontier.md) · [#4602](https://github.com/DenisSergeevitch/whales2human/pull/4602) | +1.09 percentage points vs +5 required; −1.59 without Dec 24. | Score near ties separately. Preserve late gaps. |
 | [T-2648 · A smooth calibration update](noise-blend.md) · [#5147](https://github.com/DenisSergeevitch/whales2human/pull/5147) | The smooth update beat a hard switch by 0.172 percentage points but trailed always updating by 0.470 points. | On rises to 0.7 the fresh estimate beat the blend on 810 of 1,024 records. The fixed equal blend also lost to the smooth update on average. |
 | [T-2706 · Sperm whales click less in the hour after a ship has passed](ship-passes.md) | 757 ship passages in the Gulf of Mexico: 0.8% of clicks missing 45 to 105 minutes later (−14.4 to +14.0%). A smaller loss is not excluded. | Check a click table near ships, in hours without whales: at N, S and W taken together it probably counts some ships as clicks. Ship tracks date a passage to a few minutes. |

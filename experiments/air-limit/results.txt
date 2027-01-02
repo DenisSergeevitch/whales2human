@@ -1,0 +1,26 @@
+On the way down, place in the dive held fixed: air used +0.38 (+0.09 to +0.65), its spread 0.66 (0.62 to 0.70), clicks -0.44 (-0.66 to -0.25), their spread 0.61, seconds -0.57 (-0.79 to -0.37); 3890 blocks, 73 tags, 55 days, 7 places: undecided
+On the way down, place in the dive held fixed, blocks of 5 clicks or more: air used +0.46 (+0.12 to +0.80), its spread 0.70 (0.66 to 0.74), clicks -0.35 (-0.64 to -0.08), their spread 0.65, seconds -0.53 (-0.78 to -0.29); 3939 blocks, 74 tags, 56 days, 7 places
+On the way down, place in the dive held fixed, the way down ends at 75% of the greatest depth: air used +0.65 (+0.37 to +0.93), its spread 0.68 (0.63 to 0.72), clicks -0.15 (-0.35 to +0.06), their spread 0.61, seconds -0.30 (-0.49 to -0.10); 2661 blocks, 64 tags, 50 days, 7 places
+    Azores: air used +0.32, its spread 0.71, clicks -0.43, seconds -0.47; 1801 blocks, 22 days
+    Delaware: air used -2.38, its spread 0.67, clicks -2.99, seconds -2.51; 93 blocks, 3 days
+    Dominica: air used +0.39, its spread 0.58, clicks -0.51, seconds -0.52; 1117 blocks, 14 days
+    GoM: air used +0.18, its spread 0.60, clicks -0.70, seconds -0.61; 417 blocks, 6 days
+    Kaikoura: air used +0.52, its spread 0.56, clicks -0.36, seconds -0.45; 123 blocks, 3 days
+    Mediterranean: air used +0.58, its spread 0.73, clicks -0.35, seconds -0.05; 73 blocks, 2 days
+    Norway: air used +0.57, its spread 0.56, clicks -0.46, seconds -0.59; 266 blocks, 5 days
+    without Azores: air used +0.35, its spread 0.61, clicks -0.51, seconds -0.64; 2089 blocks, 33 days
+    without Delaware: air used +0.47, its spread 0.66, clicks -0.41, seconds -0.51; 3797 blocks, 52 days
+    without Dominica: air used +0.41, its spread 0.69, clicks -0.40, seconds -0.56; 2773 blocks, 41 days
+    without GoM: air used +0.40, its spread 0.67, clicks -0.42, seconds -0.56; 3473 blocks, 49 days
+    without Kaikoura: air used +0.38, its spread 0.66, clicks -0.45, seconds -0.58; 3767 blocks, 52 days
+    without Mediterranean: air used +0.38, its spread 0.66, clicks -0.45, seconds -0.58; 3817 blocks, 53 days
+    without Norway: air used +0.24, its spread 0.66, clicks -0.52, seconds -0.60; 3624 blocks, 50 days
+    without any one day: air used from +0.33 to +0.46
+On the way down: air used +0.97 (+0.87 to +1.08), its spread 0.67 (0.63 to 0.70), clicks +0.17 (+0.07 to +0.26), their spread 0.62, seconds -0.02 (-0.11 to +0.06); 3890 blocks, 73 tags, 55 days, 7 places
+All blocks, place in the dive held fixed: air used +0.21 (-0.05 to +0.46), its spread 0.62 (0.59 to 0.65), clicks -0.70 (-0.94 to -0.49), their spread 0.61, seconds -0.72 (-0.89 to -0.56); 13014 blocks, 76 tags, 60 days, 7 places
+All blocks: air used +0.76 (+0.67 to +0.86), its spread 0.63 (0.60 to 0.66), clicks -0.06 (-0.15 to +0.03), their spread 0.62, seconds -0.23 (-0.31 to -0.15); 13014 blocks, 76 tags, 60 days, 7 places
+On the way down, place in the dive held fixed, a pause is 3 s or more: air used +0.32 (+0.09 to +0.52), its spread 0.58 (0.55 to 0.60), clicks -0.52 (-0.68 to -0.37), their spread 0.55, seconds -0.65 (-0.83 to -0.49); 4675 blocks, 76 tags, 58 days, 7 places
+On the way down, place in the dive held fixed, a pause is 10 s or more: air used +0.54 (-0.50 to +1.62), its spread 1.38 (1.20 to 1.51), clicks -0.12 (-0.89 to +0.70), their spread 1.13, seconds -0.33 (-0.99 to +0.37); 755 blocks, 25 tags, 23 days, 5 places
+On the way down, place in the dive held fixed, blocks of 20 clicks or more: air used +0.37 (+0.08 to +0.61), its spread 0.60 (0.57 to 0.64), clicks -0.48 (-0.71 to -0.30), their spread 0.57, seconds -0.59 (-0.81 to -0.41); 3771 blocks, 71 tags, 53 days, 7 places
+On the way down, place in the dive held fixed, the way down ends at 95% of the greatest depth: air used +0.23 (-0.10 to +0.53), its spread 0.66 (0.63 to 0.69), clicks -0.63 (-0.91 to -0.37), their spread 0.63, seconds -0.72 (-0.97 to -0.49); 6231 blocks, 80 tags, 61 days, 7 places
+Added after scoring, README.md: on the way down, metres left to the greatest depth held fixed: air used +1.13 (+0.98 to +1.29), its spread 0.66 (0.62 to 0.70), clicks +0.32 (+0.19 to +0.44), their spread 0.61, seconds +0.19 (+0.07 to +0.31); 3890 blocks, 73 tags, 55 days, 7 places

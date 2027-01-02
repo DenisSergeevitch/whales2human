@@ -1,0 +1,16 @@
+cancel A15/B19 4 prior 0 new {'echo_unresolved': 4} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 0 0 0 0
+cancel A16/B21 4 prior 0 new {'echo_unresolved': 4} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 0 0 0 0
+inverted A15/B19 4 prior 4 new {'echo_switch': 4} explained flags 4 naive warnings 0
+inverted A16/B21 4 prior 0 new {'echo_switch': 1, 'echo_unresolved': 3} explained flags 0 naive warnings 0
+moving A15/B19 4 prior 4 new {'step': 3, 'ambiguous': 1} explained flags 0 naive warnings 4
+moving A16/B21 4 prior 0 new {'ambiguous': 1, 'insufficient': 3} explained flags 0 naive warnings 0
+opposite A15/B19 4 prior 4 new {'step_with_echo': 4} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 4 0 4 0
+opposite A16/B21 4 prior 0 new {'ambiguous': 4} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 0 0 0 0
+stable A15/B19 4 prior 4 new {'step': 4} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 4 4 4 4 4
+stable A16/B21 4 prior 0 new {'ambiguous': 3, 'insufficient': 1} explained flags 0 naive warnings 0
+   size before/after, point before/after, prior size retained 0 0 0 0 0
