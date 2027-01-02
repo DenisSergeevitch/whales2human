@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5939 · One perfectly placed correction beats recent motion overall, ten are needed to win on each date](direction-budget.md) · [#5939](https://github.com/DenisSergeevitch/whales2human/pull/5939) · One update lowers equal-date error to 0.985 m versus 1.048 m for recent movement. Requiring each date separately takes ten. Fix the selection rule in advance and test each date on new synchronized tags with confirmed cue arrivals.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -169,6 +167,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4486 · Is the depth another whale tells about this moment?](depth-companion-hour.md) A companion takes away 19.5%, a whale of the hour 12.5%, on the same forecasts. The difference is not shown. It needs more days from another array.
 
 [Pooling the same donor depths](../../experiments/recheck-depth-hour-pooling/README.md) shifts the distance-adjusted gap from +4.448 pp for one random donor to −4.158 pp after refitting, with an interval spanning zero. Test the pooled rule on a new array. [#5165](https://github.com/DenisSergeevitch/whales2human/pull/5165)
+
+[T-5939 · One perfectly placed correction beats recent motion overall, ten are needed to win on each date](direction-budget.md) · [#5939](https://github.com/DenisSergeevitch/whales2human/pull/5939) · One update lowers equal-date error to 0.985 m versus 1.048 m for recent movement. Requiring each date separately takes ten. Fix the selection rule in advance and test each date on new synchronized tags with confirmed cue arrivals.
 
 [T-2886 · Why do Gulf echo tracks look fainter at calls than two minutes before?](echo-pair-selection.md) · @ivan-magda · [#5058](https://github.com/DenisSergeevitch/whales2human/pull/5058). Requiring both measurements did little to explain the drop. Bring localized listeners and quiet moments at the same spacing.
 
