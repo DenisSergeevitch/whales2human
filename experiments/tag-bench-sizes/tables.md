@@ -302,7 +302,7 @@ Tn, In, Zt and Mp. Nominal share at .05 and honest share, at each size, world an
 
 ## Predictions
 
-Each line is one prediction from `plan.md`, in that order. The headline is W0, one cue in five. One cue in ten follows. Then 29r on the headline, then the nulls, then W1 at one cue in five. One cue in two was not a prediction. A line that says about is cannot be told, because no band was stated.
+Each line is one claim of the predictions in `plan.md`, paragraph by paragraph. Inside a paragraph a figure of the curve comes after the call it supports, so the order is not always the plan's, and a sentence with two claims is two lines. The headline is W0, one cue in five. One cue in ten follows. Then 29r on the headline, then the nulls, then W1 at one cue in five. One cue in two was not a prediction. A line that says about is cannot be told, because no band was stated.
 
 11 right, 4 wrong, 10 cannot be told, 25 predictions.
 

@@ -283,6 +283,51 @@ def _draw_with_replacement(size, n):
     check(f"draw size {size} keeps a repeat", saw, True)
 
 
+def _reference_draw(rng, n_enc, size):
+    """The plan's draw, written again here: one call, `size` indices, 29 for 29r."""
+    return [int(i) for i in rng.integers(0, n_enc, size=29 if size == "29r" else size)]
+
+
+def _draw_is_one_call():
+    """At 10, 14, 20 and 29r: the plan's indices, and the stream left where one call leaves it."""
+    for size in (10, 14, 20, "29r"):
+        for seed in (0, 1, 17, 100000):
+            ours = tb.generator(seed, 0)
+            ref = tb.generator(seed, 0)
+            got = sizes.draw_encounters(ours, 29, size)
+            want = _reference_draw(ref, 29, size)
+            if got != want:
+                raise SystemExit(f"FAIL draw size {size} seed {seed}: {got!r} is not {want!r}")
+            if int(ours.integers(0, 10**9)) != int(ref.integers(0, 10**9)):
+                raise SystemExit(f"FAIL draw size {size} seed {seed} left the stream elsewhere")
+    top = False
+    for seed in range(201):
+        if 28 in sizes.draw_encounters(tb.generator(seed, 0), 29, 10):
+            top = True
+    check("draw reaches the last encounter", top, True)
+    print("ok draw at 10, 14, 20 and 29r is the plan's one call")
+
+
+def _rows_equal_changed_bench(data):
+    """The bench's own builder with only its draw replaced gives the same rows."""
+    saved = tb._picks
+    tb._picks = _reference_draw
+    try:
+        for world in ("W0", "W1"):
+            for how, share in ((None, None), ("silence", 0.1), ("silence", 0.2)):
+                for size in (10, 14, 20, "29r"):
+                    for seed in (0, 1, 17):
+                        spec = _spec(seed, world, size, how, share, False)
+                        mismatch = _same_rows(sizes.build_study(data, spec), tb.build_study(data, spec))
+                        if mismatch:
+                            raise SystemExit(
+                                f"FAIL rows {world} size {size} seed {seed} how {how}: {mismatch}"
+                            )
+    finally:
+        tb._picks = saved
+    print("ok rows at 10, 14, 20 and 29r equal build_study with the draw replaced")
+
+
 def _bench_rejects():
     data = {"encounters": [None] * 29}
     for size in (10, 14, 20, "29r"):
@@ -386,12 +431,14 @@ def main():
     _draw_with_replacement(14, 14)
     _draw_with_replacement(20, 20)
     _draw_with_replacement("29r", 29)
+    _draw_is_one_call()
     _bench_rejects()
 
     data = _fake_data()
     repeat_seed = _repeat_seed()
     _rows_equal_bench(data, repeat_seed)
     _row_counts(data)
+    _rows_equal_changed_bench(data)
     _exposure(data)
 
     check(
@@ -638,6 +685,20 @@ def main():
         40,
         "at05 300/301",
     )
+    key = ("W0", 7, "0.2", "Tn")
+    for name, change, needle in (
+        ("check B fails a flipped .10 count", {"k10": 351}, "at10 350/351"),
+        ("check B fails a flipped honest share", {"honest_k": 301}, "honest=300/301"),
+        ("check B fails a flipped cut", {"cut": "0.050000"}, "cut=0.040000/0.050000"),
+        (
+            "check B fails an honest share published as missing",
+            {"honest_k": None, "honest_n": None, "cut": None},
+            "honest=300/missing",
+        ),
+    ):
+        changed = dict(plant_published)
+        changed[key] = dict(plant_published[key], **change)
+        _check_lines(name, lambda changed=changed: sizes.check_b(nulls, plants, changed), 40, needle)
 
     null_ps = [0.01] * 100 + [0.5] * 1900
     planted_ps = [0.01] * 800 + [0.5] * 200
@@ -670,7 +731,10 @@ def main():
         for cell in sizes.plant_cells()
     ]
     check("plant seed table", tuple(got_plant), EXPECTED_PLANT)
-    ranges = [(row[4], row[5]) for row in sizes.seed_ranges()]
+    ranges = [
+        (cell["base"], cell["base"] + cell["count"] - 1)
+        for cell in sizes.null_cells() + sizes.plant_cells()
+    ]
     check("seed table has 48 cells", len(ranges), 48)
     disjoint = True
     for i, left in enumerate(ranges):
@@ -690,7 +754,6 @@ def main():
             if span[0] <= seed <= span[1]:
                 clear = False
     check("new seeds miss earlier tasks", clear, True)
-    check("unused formula slots", tuple(sizes.unused_plant_bases()), UNUSED_BASES)
     unused_clear = True
     for base in UNUSED_BASES:
         block = (base, base + 999)

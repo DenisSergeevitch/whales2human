@@ -124,6 +124,20 @@ def checks_text(n_a=20, n_b=40, fail_line=None):
     return "\n".join(lines) + "\n"
 
 
+ABOUT_CLAIMS = (
+    'On the size-7 curve, size 20 is only a little above the bar, so this call can miss by one size.',
+    'The headline curve gives about 524, 677 and 832 of 1,000 at 10, 14 and 20.',
+    'The size-7 curve gives about 512, 654 and 804 of 1,000 at 10, 14 and 20.',
+    'The size-7 curve gives about 924 of 1,000 at 29 draws with replacement.',
+    'Half the one-in-five shift, on the headline curve, is about 400 of 1,000 at 29 encounters in W0.',
+    '55% of that shift is about 470 of 1,000 at 29 encounters in W0.',
+    'Half of the shift implied by the size-7 share is about 700 of 1,000 at size 29 in W1.',
+    '55% of that shift is about 780 of 1,000 at size 29 in W1.',
+    'Overlap of the 120 s windows makes one cue in ten a little more than half of one cue in five, not close to four fifths of it.',
+    'The size-7 curve gives about 829 of 1,000 at 10 encounters.',
+)
+
+
 def claim_map(sizes_text):
     parsed = table.parse_sizes(sizes_text)
     return {item["claim"]: item["verdict"] for item in table.predictions(parsed)}
@@ -295,10 +309,9 @@ def test_verdicts_invert():
     check("base not too strict", base["I do not expect too strict either."], "right")
     check("base smallest is 10", base["I expect the smallest enough size there to be 10."], "right")
 
-    about_claims = [claim for claim in base if base[claim] == "cannot be told"]
-    check("about lines are cannot be told", len(about_claims) > 0, True)
-    for claim in about_claims:
-        check(f"base keeps cannot be told: {claim[:40]}", base[claim], "cannot be told")
+    about_claims = sorted(claim for claim in base if base[claim] == "cannot be told")
+    check("the ten lines without a band are cannot be told", about_claims, sorted(ABOUT_CLAIMS))
+    check("the other fifteen are right on the base", sorted(base.values()).count("right"), 15)
 
     def dip(share, world, size):
         dipped = {"7": 300, "10": 850, "14": 700, "20": 860, "29": 900, "29r": 800}
@@ -395,6 +408,15 @@ def test_verdicts_invert():
         return "holds"
 
     generous = claim_map(build(word=too_generous))
+    said = {
+        item["claim"]: item["numbers"]
+        for item in table.predictions(table.parse_sizes(build(word=too_generous)))
+    }["Rf stays usable at every size in both worlds, including 29r."]
+    check(
+        "a too generous null is named beside the verdict",
+        ("too-generous, which is not usable" in said, "None is too-generous" in said),
+        (True, False),
+    )
     check("too generous is not usable", generous[
         "Rf stays usable at every size in both worlds, including 29r."
     ], "wrong")

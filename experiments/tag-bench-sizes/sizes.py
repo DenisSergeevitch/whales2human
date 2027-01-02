@@ -24,8 +24,6 @@ os.environ["NUMEXPR_NUM_THREADS"] = "1"
 import re
 import sys
 import time
-from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
-from multiprocessing import get_context
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -87,19 +85,6 @@ def plant_base(share, world, size):
     return 220000 + 1000 * j
 
 
-def unused_plant_bases():
-    """Formula slots whose cell already had seeds. Not the seed of any cell."""
-    out = []
-    j = 0
-    for share in SHARES:
-        for world in WORLDS:
-            for size in SIZES:
-                if (share, world, size) in runs.PLANT_BASE:
-                    out.append(220000 + 1000 * j)
-                j += 1
-    return out
-
-
 def _cell(world, size, base, count, how, share):
     return {
         "world": world,
@@ -136,23 +121,6 @@ def plant_cells():
                     _cell(world, size, plant_base(share, world, size), PLANT_N, "silence", share)
                 )
     return cells
-
-
-def seed_ranges():
-    """Inclusive seed ranges of every cell, nulls then plants, in cell order."""
-    ranges = []
-    for cell in null_cells() + plant_cells():
-        ranges.append(
-            (
-                cell["how"],
-                cell["share"],
-                cell["world"],
-                cell["size"],
-                cell["base"],
-                cell["base"] + cell["count"] - 1,
-            )
-        )
-    return ranges
 
 
 def _specs(cell, n=None):
@@ -262,37 +230,17 @@ def one_study(spec):
 
 
 def run_list(specs, jobs):
-    """Run studies. The caller sorts each cell by seed before reducing it."""
-    if not specs:
-        return []
-    tb.ensure()
-    runs._prebuild()
-    runs.install_band()
-    print(f"running {len(specs)} studies on {jobs} workers", file=sys.stderr, flush=True)
+    """Run studies through the runner of T-5632, with this program's study in its place.
 
-    def consume(mapper, n):
-        out = []
-        for i, payload in enumerate(mapper, start=1):
-            out.append(payload)
-            if i % 100 == 0 or i == n:
-                print(f"progress {i}/{n}", file=sys.stderr, flush=True)
-        return out
-
-    if jobs <= 1:
-        return consume((one_study(spec) for spec in specs), len(specs))
+    `runs.run_list` calls the module name `one_study`, so the name is swapped for
+    the call, as `plants._run_timed` does. The caller sorts each cell by seed.
+    """
+    saved = runs.one_study
+    runs.one_study = one_study
     try:
-        pool = ProcessPoolExecutor(
-            max_workers=jobs, mp_context=get_context("fork"), initializer=tb._worker_init
-        )
-    except (PermissionError, OSError) as exc:
-        print(
-            f"process pool unavailable ({exc.__class__.__name__}); using threads",
-            file=sys.stderr,
-            flush=True,
-        )
-        pool = ThreadPoolExecutor(max_workers=jobs)
-    with pool:
-        return consume(pool.map(one_study, specs, chunksize=4), len(specs))
+        return runs.run_list(specs, jobs)
+    finally:
+        runs.one_study = saved
 
 
 class CellResult:
@@ -307,11 +255,11 @@ class CellResult:
             self.p[comp].append(payload["p"][comp])
 
 
-def _reduce(cells, payloads, offset):
+def _reduce(cells, payloads):
     results = []
-    cursor = offset
+    cursor = 0
     for cell in cells:
-        count = cell["ran"]
+        count = cell["count"]
         got = payloads[cursor:cursor + count]
         cursor += count
         got.sort(key=lambda payload: payload["seed"])
@@ -322,25 +270,18 @@ def _reduce(cells, payloads, offset):
         for payload in got:
             result.add(payload)
         results.append(result)
-    return results, cursor
+    return results
 
 
-def _execute(cells, jobs, n=None):
+def _execute(cells, jobs):
+    """Every study of these cells, whole cells only."""
     specs = []
-    runnable = []
     for cell in cells:
-        chunk = _specs(cell, n)
-        cell = dict(cell)
-        cell["ran"] = len(chunk)
-        runnable.append(cell)
-        specs.extend(chunk)
+        specs.extend(_specs(cell))
     payloads = run_list(specs, jobs)
     if len(payloads) != len(specs):
         raise RuntimeError("study count does not match the cells")
-    results, cursor = _reduce(runnable, payloads, 0)
-    if cursor != len(payloads):
-        raise RuntimeError("reduce did not consume the studies")
-    return results
+    return _reduce(cells, payloads)
 
 
 def _pct(k, n):

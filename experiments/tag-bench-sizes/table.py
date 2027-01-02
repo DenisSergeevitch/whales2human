@@ -38,16 +38,6 @@ WORDS = ("holds", "too-generous", "too-strict")
 
 SHARE_LABEL = {"0.1": "one in ten", "0.2": "one in five", "0.5": "one in two"}
 
-# The plan's curve, "about" these counts. No band is stated.
-CURVE_HEADLINE = (524, 677, 832)
-CURVE_SIZE7 = (512, 654, 804)
-CURVE_SIZE7_29R = 924
-CURVE_W0_HALF = 400
-CURVE_W0_55 = 470
-CURVE_W1_HALF = 700
-CURVE_W1_55 = 780
-CURVE_W1_AT_10 = 829
-
 CELL_RE = re.compile(
     r"^CELL world=(W0|W1) size=(29r|7|10|14|20|29) gap=none how=silence "
     r"share=(0\.1|0\.2|0\.5) studies=1000 sets=200 seeds=(\d+)-(\d+) cues=([\d.]+)$"
@@ -459,7 +449,11 @@ def _wilson_pair(row):
 
 
 def predictions(parsed):
-    """One line per prediction in plan.md, in the plan's order, as written."""
+    """One line per claim of the plan's predictions, paragraph by paragraph.
+
+    Inside a paragraph a figure of the curve comes after the call it supports, so the
+    order is not always the plan's. A sentence with two claims is two lines.
+    """
     rows = []
     head = _ladder(parsed, "0.2", "W0")
     head_counts = [head["sizes"][size]["nominal_k"] for size in LADDER_SIZES]
@@ -614,13 +608,18 @@ def predictions(parsed):
         for size in ALL_SIZES
         if _rf(parsed, "0.2", world, size)["word"] == "too-strict"
     ]
+    too_generous = [
+        f"{world}, size {size}, {_count(_rf(parsed, '0.2', world, size)['null_k'], 2000)}"
+        for world in WORLDS
+        for size in ALL_SIZES
+        if _rf(parsed, "0.2", world, size)["word"] == "too-generous"
+    ]
+    odd = [f"{bit}, too-generous, which is not usable" for bit in too_generous]
+    odd += [f"{bit}, too-strict, which is usable" for bit in too_strict]
     rows.append(_verdict(
         "Rf stays usable at every size in both worlds, including 29r.",
         judge_all(words, ("holds", "too-strict")),
-        "12 nulls. " + (
-            "; ".join(f"{bit}, too-strict, which is usable" for bit in too_strict)
-            if too_strict else "None is too-generous, and none is too-strict."
-        ),
+        "12 nulls. " + ("; ".join(odd) if odd else "None is too-generous, and none is too-strict."),
     ))
     rows.append(_verdict(
         "I expect every new null to hold.",
@@ -888,7 +887,9 @@ def render(checks, parsed):
     lines.append("## Predictions")
     lines.append("")
     lines.append(
-        "Each line is one prediction from `plan.md`, in that order. "
+        "Each line is one claim of the predictions in `plan.md`, paragraph by paragraph. "
+        "Inside a paragraph a figure of the curve comes after the call it supports, "
+        "so the order is not always the plan's, and a sentence with two claims is two lines. "
         "The headline is W0, one cue in five. "
         "One cue in ten follows. Then 29r on the headline, then the nulls, "
         "then W1 at one cue in five. "
