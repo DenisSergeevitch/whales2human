@@ -109,6 +109,8 @@
 
 [T-5480 · Smaller rise corrections](rise-blend/README.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
 
+[T-5870 · Which cue gaps were available?](../theories/failed/before-switch.md) · [#5870](https://github.com/DenisSergeevitch/whales2human/pull/5870) · [Plan](before-switch/plan.md) · [Program](before-switch/analysis.py) · [Output](before-switch/result.txt). 11/14 vs 14/14 on complete calls, only 2/5 on overlaps. Three starts came before the cue’s second click.
+
 [F05 · Resolution of movement counts](f05-resolution/README.md) · [#5601](https://github.com/DenisSergeevitch/whales2human/pull/5601). Even the best alignment gives a tail of 2/13 on the observed dates.
 
 [T-5531 · Final click brightness](final-brightness/README.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · Adding brightness raised caller switch log loss on both May dates and both channels in March.
