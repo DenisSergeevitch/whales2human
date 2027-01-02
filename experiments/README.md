@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](../theories/failed/rise-lockout.md) · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · [Plan](rise-lockout/plan.md) · [Code](rise-lockout/analysis.py) · [Output](rise-lockout/result.txt) · History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -70,6 +68,8 @@
 [T-5735 · A tenth of the real change](next-minute-ruler/README.md) · [#5735](https://github.com/DenisSergeevitch/whales2human/pull/5735) · [Plan](next-minute-ruler/plan.md) · An audit of five next-minute tests with a second recorder. `python3 -I experiments/next-minute-ruler/check.py` needs the standard library alone and ends with `falls 1 stands 4 cannot tell 0`.
 
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
+
+[T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](../theories/failed/rise-lockout.md) · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · [Plan](rise-lockout/plan.md) · [Code](rise-lockout/analysis.py) · [Output](rise-lockout/result.txt) · History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22.
 
 [T-5480 · Timing of a rise forecast](rise-placement/README.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · [Plan](rise-placement/plan.md) · Two standard-library calculations agree on 194 decisions. The gain reverses without 31 March.
 

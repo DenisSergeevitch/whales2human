@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](rise-lockout.md) · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22. Evaluate a preset warning interval on fresh paired tags with independently timed calls and ascent onsets.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -42,6 +40,8 @@
 [T-5662 · Two waveform scores on the same path changes](path-scores.md) · [#5662](https://github.com/DenisSergeevitch/whales2human/pull/5662) · On the step FIR found 64/64 copies and correlation 0/64. The predicted loss ranking failed.
 
 [T-5597 · OC01 background](oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
+
+[T-5980 · With one warning per 30 seconds, recent codas add two false rise alerts and no extra hits](rise-lockout.md) · [#5980](https://github.com/DenisSergeevitch/whales2human/pull/5980) · History scored 28 hits and 26 false warnings, recent codas 28 and 28, older codas 30 and 22. Evaluate a preset warning interval on fresh paired tags with independently timed calls and ascent onsets.
 
 [T02 · Relative tightening and vertical movement](relative-close.md) · [#5603](https://github.com/DenisSergeevitch/whales2human/pull/5603) · The change in two pauses lost to history on 13 of 14 dates. Even two separately chosen multipliers could not save 1% on these forecasts.
 
