@@ -22,5 +22,5 @@ trial0: 2386 recordings, 61 rows, 22 beginnings with a listener, 46 cases in 10 
    45 AMAR700.20231026T220138Z begin 337.3 row 9 clicks gap 6.23 scatter 0.017 at -179; listener at 75, 93 clicks, beat 0.12, uneven 0.028 (random nan)
 listeners with a change from interval to interval under 0.10: 19 of 20
 
-Looked at by the agent as click plots, 2 January 2027, 14:55 UTC. Row clearly a slow-click row beside a direction with hunting trains: 12 (11, 13, 18, 19, 23, 33, 37, 38, 41, 43, 44, 45).
+Looked at by the agent as click plots, 2 January 2027, 14:47 UTC. Row clearly a slow-click row beside a direction with hunting trains: 12 (11, 13, 18, 19, 23, 33, 37, 38, 41, 43, 44, 45).
 Row uneven, could be chance: 8 (1, 7, 8, 10, 16, 24, 32, 40). The listener has hunting trains in all 20, one of them (24) uneven. Asked: 10 of 20. G3 passed.
