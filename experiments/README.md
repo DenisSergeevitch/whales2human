@@ -1097,6 +1097,8 @@ MPLCONFIGDIR="$work/mpl" python3 months.py picture "$work" "$work/months.png"
 
 [Page](front-or-calendar/README.md), [plan](front-or-calendar/plan.md), outputs [count.txt](front-or-calendar/count.txt), [beside.txt](front-or-calendar/beside.txt) and, with 2016 counted like the other years, [alike.txt](front-or-calendar/alike.txt). In `experiments/front-or-calendar`: `python3 front.py count IN` and `python3 front.py beside IN`, a minute. [inputs.sha256](front-or-calendar/inputs.sha256) names the files of IN. Expect r −0.32 off California and +0.32 in the Gulf of Alaska. numpy and pandas.
 
+[Later California months](front-or-calendar/monterey.md) · [Plan](front-or-calendar/monterey-plan.md) · [Output](front-or-calendar/monterey.txt). From the root with NumPy, run `python3 -IB experiments/front-or-calendar/monterey.py` offline. Expect 54/73 shifts on 40 months, 20/73 within instruments.
+
 ## T-4927 Lengths of sperm whales off Oregon
 
 [Page](oregon-lengths/README.md), [plan](oregon-lengths/plan.md), [output](oregon-lengths/told.txt), every whale of [spring](oregon-lengths/spring.csv), [summer](oregon-lengths/third.csv) and [autumn](oregon-lengths/autumn.csv). In `experiments/oregon-lengths`: `python3 tell.py count` prints the count from the tables there, without a download. `whales.py` measures the whales in OOI's sound, 18 GB, with the trains of `oregon-pair/pair.py`. Needs numpy, scipy, pandas, numba and obspy, the control soundfile too.
@@ -2283,6 +2285,8 @@ python3 -ISB experiments/two-parallaxes/run.py
 [T01 · Search restart and vertical movement](recheck-paired-search-restart/README.md) · [#5368](https://github.com/DenisSergeevitch/whales2human/pull/5368) · 11 close-pair windows, no opposing forecasts. The scorer and independent check use pinned S2648R extracts and S160W pressure.
 
 [T01 — Norway #5368 clock-shift vs training-instability decomposition](norway-clock-decomp/results.md) — [#5652](https://github.com/DenisSergeevitch/whales2human/pull/5652) — [Frozen plan](norway-clock-decomp/plan.md), [summary](norway-clock-decomp/summary.txt), [offline replay](norway-clock-decomp/results.md#offline-single-threaded-replay). Pure Python stdlib with external S160W `Supplementary_data.Rdata` via `WHALES_DATA_DIR`. Expect `NO_WRITE_CHECK PASS: 0 differences from summary.txt` and `RECOUNT PASS: verified 212/212 data lines (100.0%, 0 skipped, 0 mismatches)`. Target 241 clock shift accounts for 95.4921% of 81-grid variance; substantive listener status remains unresolved.
+
+[T01 · Restart specificity](../theories/failed/restart-specificity.md) · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · [Plan](restart-specificity/PLAN.md) · From [restart-specificity](restart-specificity/) run sh replay.sh with the S160W file path. Independent enumeration gives 1/12. [History check](restart-specificity/HISTORY.md) · [Output](restart-specificity/history.txt).
 [T-1254 · Relative range on ADEON](recheck-adeon-differential-range-persistence/README.md) · [Frozen plan](recheck-adeon-differential-range-persistence/plan.md). Replay score.py and check.py with the three pinned CSVs and a private cases file as described in the result. Seven groups fall below the required eight; projection correction reverses 3/229 resolved comparisons beyond rounding.
 [T-3999 · Coda dispersion across dates](../theories/current/idcall-caller-dispersion.md) · [Frozen plan](recheck-idcall-caller-dispersion/plan.md) · [Replay](recheck-idcall-caller-dispersion/README.md#replay-and-limits). The six-call rule covers 2/16 pairs; use the pinned inputs to replay the descriptive contrast and independent check.
 
@@ -2349,6 +2353,8 @@ Both commands report 605 joint dives, 205 dorsal clusters, five frozen dorsal op
 [T-2748 · Can a ship passage time a common disturbance?](passage-onsets/README.md#replay) · [Plan](passage-onsets/plan.md) · [Recount](passage-onsets/check.txt). One of 982 slow-click recordings matched a retained passage. None of the three pairs matched.
 
 [T-2748 · Was a listener direction eligible before onset?](recheck-slow-listener-prefix/README.md#replay) · [Frozen plan](recheck-slow-listener-prefix/plan.md) · The primary split is 185 certified, 96 below 30 clicks and 330 indeterminate in the pinned T-2038 tables.
+
+[T-2748 · Overlap after a slow series](../theories/failed/slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · [Plan](slow-divergence/PLAN.md) · Run sh replay.sh in [slow-divergence](slow-divergence/). The forecast increased error on 42 weeks.
 
 [T-2748 · Predecessor gaps at slow-click onset](pace-certificates/README.md) · [Plan](pace-certificates/plan.md) · [Replay](pace-certificates/audit.py)
 
@@ -65507,6 +65513,12 @@ python3 review.py read new-review.csv
 
 Fixed seeds, no manual step.
 
+[Known clicks at the Gulf ends](fast-silence/recovery/README.md) · [plan](fast-silence/recovery/plan.md) · [result](../theories/current/fast-silence.md#when-all-three-clicks-are-found-but-the-rhythm-is-lost). From the repository root, Python 3.11+:
+
+```sh
+python3 experiments/fast-silence/recovery/score.py  # 34/234 ends and 0/10 pairs pass the rhythm baseline at 0 dB
+```
+
 ## Falling silent together
 
 [T-2599](../theories/current/joint-silence.md) asks whether hunting whales of the Gulf of Mexico stop clicking together. [Plan](joint-silence/plan.md). Python 3.11+ and NumPy (2.5.5 tested), for the noise also SciPy and soundfile. The inputs are tables of [#2560](https://github.com/DenisSergeevitch/whales2human/pull/2560), kept outside the checkout in a folder `$D`.
@@ -75793,4 +75805,17 @@ python3 -I -B -O experiments/alaska-goals-intake/recount.py --self-test
 WHALES_DATA_DIR=/path/to/w2h-cache-w28-alaska python3 -I -B -O experiments/alaska-goals-intake/analyze.py --no-write
 WHALES_DATA_DIR=/path/to/w2h-cache-w28-alaska python3 -I -B -O experiments/alaska-goals-intake/recount.py
 ```
+
+## Blind 24-minute intake audit of NOAA ONMS American Samoa (as01)
+
+[Plan (frozen before download)](samoa-onms-intake/plan.md), [Results](samoa-onms-intake/results.md), [Summary](samoa-onms-intake/summary.txt), [Manifest](samoa-onms-intake/manifest.csv), [Analyzer](samoa-onms-intake/analyze.py), [Independent recount](samoa-onms-intake/recount.py) ([#5718](https://github.com/DenisSergeevitch/whales2human/pull/5718)). Standard library only (Python 3.11+) plus `flac` CLI (`analyze.py`) and `ffmpeg` CLI (`recount.py`). Fetch the 24 HTTP `Range: bytes=0-10485759` FLAC prefixes listed in `manifest.csv` (`251,658,240` bytes total) outside the repository into `$SAMOA_ONMS_CACHE_DIR`, then verify:
+
+```sh
+python3 -O -I -B experiments/samoa-onms-intake/analyze.py --self-test
+python3 -O -I -B experiments/samoa-onms-intake/recount.py --self-test
+python3 -O -I -B experiments/samoa-onms-intake/analyze.py --cache-dir "$SAMOA_ONMS_CACHE_DIR" --no-write | diff -u experiments/samoa-onms-intake/summary.txt -
+python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ONMS_CACHE_DIR"
+```
+
+Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
