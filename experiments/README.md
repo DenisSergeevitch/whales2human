@@ -97,6 +97,8 @@
 
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
+[T-5864 · Pairing the same shifts across encounters](../theories/current/pace-shifts.md) · [#5864](https://github.com/DenisSergeevitch/whales2human/pull/5864) · [Plan](pace-shifts/plan.md) · [Program](pace-shifts/analysis.py) · [Output](pace-shifts/result.txt). Original .064, median .068. 584 of 5,000 random pairings reached .05 or below. Each of 21 encounter blocks separately allowed a crossing.
+
 [T-2331 · Size of the next vertical move](../theories/failed/vertical-distance.md#replay) · [#5569](https://github.com/DenisSergeevitch/whales2human/pull/5569) · [Plan](vertical-distance/plan.md) · [Date scores](vertical-distance/scores.txt) · Run `python3 -I experiments/vertical-distance/score.py` and `python3 -I experiments/vertical-distance/check.py` with NumPy. The latest step lost to memory on 1,096 comparisons pooled.
 
 [T-5667 · Passive echo localization](../theories/failed/passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · [Plan](passive-target/plan.md) · [Replay](../theories/failed/passive-target.md#replay).

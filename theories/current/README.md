@@ -141,6 +141,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4486 · Pair membership and timing](same-pair-clock.md) · Any weight-preserving reassignment within a pair leaves 18.51–20.15% saved against 19.47% observed. The lead over the hour remains uncertain. On independently localized tracks, test new departures from both prior motions at another array.
 
+[T-5864 · Pairing the same shifts across encounters](pace-shifts.md) · [#5864](https://github.com/DenisSergeevitch/whales2human/pull/5864) · Original .064, median .068. 584 of 5,000 random pairings reached .05 or below. Each of 21 encounter blocks separately allowed a crossing.
+
 [T-5506 · Norway pressure in shared blocks](side-blocks.md) · @ivanbaluta · [#5506](https://github.com/DenisSergeevitch/whales2human/pull/5506) · No stable pressure deficit among 87 marks in timing conflicts vs 507 feasible marks. One final mark carried a fifth of the fourth-position comparison.
 
 [T-4259 · Pacific companion bearing bend](pacific-bearing-bend.md) · Five opposite-side groups, one below the floor. Test the geometric contrast on independently ranged paths. @SeiOkami · [#5254](https://github.com/DenisSergeevitch/whales2human/pull/5254)
