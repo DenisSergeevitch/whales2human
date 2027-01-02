@@ -411,6 +411,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-3725 · Fading clicks](ble-beat-loss.md) | The sole win over the last level reused an anchor. Reversing the trend also got 25/37. | Check for a weaker pulse on the clock of the other recorder. |
 | [T-3897 · Where history changes errors](history-transfer.md) | One window accounted for most error change. | Keep both recorder histories. |
 | [T-4387 · Gulf call and dive phase](gulf-phase.md) | The date interval for the gain included zero. | Keep the distinction between echo direction and a listener response. |
+| [T-4386 · Other marks near Gulf index codas](catalogue-overlap.md) | 55/69 covered, 24/27 with full same-file support. No file in the 73-encounter panel matched. | The planned majority criterion failed. Check coverage on the missing dates before studying isolation. |
 | [T-4408 · Equal Pacific delays](pacadj.md) | Adjacency saved 0.48% against a 1% target. | Compare clock-matched events on new attributed dates. |
 | [T-3860 · Matching intervening calls](common-history.md) | One unequal list reversed the ranking. With every click listed once it does not ([T-4592](../../experiments/s19a-rows/README.md)). | Keep both recorder histories. |
 | [T-3842 · Two recorder switches](view-history.md) | The full ranking reversed on omitting one score. With every click listed once it is reversed with all scores too ([T-4592](../../experiments/s19a-rows/README.md)). | Separate gap measurements from history. |
