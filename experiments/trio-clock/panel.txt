@@ -1,0 +1,40 @@
+25 to 52, ticks 28 span 2034.5 nominal ms per pixel 13.268
+last burst columns 359.5 1004.0 difference s 8.551
+wave 6 fit centers 12 next 4s 8 max empty s 0.537
+  next 10s 21 max empty with 2px each s 0.590
+  after bracket 24 to last s 11.364 tail to x2140 s 3.708 upper to x2186 with 2px each s 4.372
+  period s 0.5009
+  phase 0 predicted 8 hits 7 absolute residual s 0.076 0.136
+  phase 0.5 predicted 8 hits 4 absolute residual s 0.098 0.144
+  shifts with at least as many hits / 1000 497 slot range 7 8
+wave 12 fit centers 10 next 4s 8 max empty s 0.537
+  next 10s 21 max empty with 2px each s 0.590
+  after bracket 24 to last s 11.364 tail to x2140 s 3.708 upper to x2186 with 2px each s 4.372
+  phase ineligible
+wave 24 fit centers 7 next 4s 7 max empty s 0.896
+  next 10s 16 max empty with 2px each s 1.024
+  after bracket 18 to last s 10.906 tail to x2140 s 4.166 upper to x2186 with 2px each s 4.829
+  phase ineligible
+planned phase decision not established
+secondary readout, same picture
+spectrum 15 fit centers 13 next 4s 9 max empty s 0.531
+  next 10s 22 max empty with 2px each s 0.584
+  after bracket 27 to last s 13.799 tail to x2140 s 1.274 upper to x2186 with 2px each s 1.937
+  period s 0.5042
+  phase 0 predicted 8 hits 8 absolute residual s 0.040 0.119
+  phase 0.5 predicted 8 hits 3 absolute residual s 0.040 0.146
+  shifts with at least as many hits / 1000 415 slot range 7 8
+spectrum 25 fit centers 13 next 4s 8 max empty s 0.531
+  next 10s 20 max empty with 2px each s 0.942
+  after bracket 23 to last s 11.357 tail to x2140 s 3.715 upper to x2186 with 2px each s 4.378
+  period s 0.5042
+  phase 0 predicted 8 hits 8 absolute residual s 0.040 0.119
+  phase 0.5 predicted 8 hits 2 absolute residual s 0.133 0.146
+  shifts with at least as many hits / 1000 415 slot range 7 8
+spectrum 35 fit centers 12 next 4s 8 max empty s 0.531
+  next 10s 18 max empty with 2px each s 0.942
+  after bracket 20 to last s 10.906 tail to x2140 s 4.166 upper to x2186 with 2px each s 4.829
+  period s 0.5042
+  phase 0 predicted 8 hits 8 absolute residual s 0.040 0.119
+  phase 0.5 predicted 8 hits 2 absolute residual s 0.133 0.146
+  shifts with at least as many hits / 1000 415 slot range 7 8
