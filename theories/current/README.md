@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5971 · In the first Pacific test 18 of 27 top hunting detections fall in one piece of sound](hunting-bursts.md) · [#5971](https://github.com/DenisSergeevitch/whales2human/pull/5971) · The full finder yields 56, 162, 77 and 69 same-piece pairs among its highest scoring hunting detections, against 7.16 to 8.55 expected under uniform exposure. Retain all proposals on independent continuous recordings and report alarms per recording, affected minutes and independently verified events.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
