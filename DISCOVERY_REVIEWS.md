@@ -2904,6 +2904,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 *Reviewed 2026-12-20 in [#90](https://github.com/DenisSergeevitch/whales2human/pull/90). No discovery changed. The [paired orientation forecast](theories/failed/alignment.md) increased error on all three dates. A smaller angle alone cannot establish a listener turn.*
 
+2027-01-02 · @maximlafe with Codex · [#5795](https://github.com/DenisSergeevitch/whales2human/pull/5795). No discovery changed. [T01 · Does B repeat A’s turn?](theories/failed/turn-credit.md) lost to B’s history in all three groups. Timing features changed sign with training selection.
+
 *Reviewed 2026-12-20 in [PR #151](https://github.com/DenisSergeevitch/whales2human/pull/151). No discovery changed. [An early opening](theories/failed/duration-before-entry.md) lost to repeating the recipient’s last duration on transfer.*
 
 *Reviewed 2026-12-22 in [#1234](https://github.com/DenisSergeevitch/whales2human/pull/1234). No discovery changed. [All 4,096 choices of marked endings](experiments/duration-boundaries.md) on the same seven dates leave the original duration forecast below its 5% threshold against history. No new encounter or progress check.*
