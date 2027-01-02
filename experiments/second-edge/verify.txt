@@ -1,0 +1,2 @@
+synthetic 18x peak lost when second half raises median from 1 to 2
+settings peaks disagreements 420 6315 0

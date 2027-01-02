@@ -1,0 +1,54 @@
+all n 1302 centres C E L
+C weeks with gains losses 33 4
+E weeks with gains losses 3 7
+L weeks with gains losses 3 7
+oldG 168 223 228
+newG 224 219 222
+oldP 210 293 302
+newP 292 291 296
+Ggain 61 4 3
+GgainGate 60 3 1
+Gloss 5 8 9
+GlossGate 0 7 8
+Pgain 82 8 5
+PgainGate 82 8 5
+Ploss 0 10 11
+PlossGate 0 10 11
+gainPower 80 7 4
+gainSNR 82 8 5
+lossPower 0 10 11
+lossSNR 0 10 11
+post 8 -6 -6
+pre 58 -4 -7
+change per 100, week interval, 2022 2023 2024
+priorGrouped 4.685100 3.222128 6.324161 4.288321 6.633907 3.025937
+priorPeaks 6.605223 4.682362 8.689072 5.748175 8.108108 6.195965
+postGrid 1.075269 0.303291 1.895796 1.003650 1.351351 0.864553
+preGrid 4.877112 3.340920 6.585006 4.197080 6.756757 3.746398
+one n 690 centres C E L
+C weeks with gains losses 24 4
+E weeks with gains losses 0 3
+L weeks with gains losses 2 4
+oldG 105 131 141
+newG 137 128 137
+oldP 141 184 192
+newP 193 180 188
+Ggain 37 0 2
+GgainGate 37 0 1
+Gloss 5 3 6
+GlossGate 0 3 5
+Pgain 52 2 4
+PgainGate 52 2 4
+Ploss 0 6 8
+PlossGate 0 6 8
+gainPower 50 2 4
+gainSNR 52 2 4
+lossPower 0 6 8
+lossSNR 0 6 8
+post 4 -3 -1
+pre 33 -4 -5
+change per 100, week interval, 2022 2023 2024
+priorGrouped 5.144928 3.138374 7.553997 4.498270 7.635468 3.535354
+priorPeaks 8.115942 5.354497 11.175663 6.920415 9.113300 8.838384
+postGrid 0.869565 -0.226253 2.000000 1.211073 1.231527 0.000000
+preGrid 5.434783 3.445745 7.787541 4.152249 7.635468 5.050505
