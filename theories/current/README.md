@@ -175,6 +175,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4475 · Earlier cycles and the dive forecast](past-cycle.md) · A rule using a previous cycle saved 8.80% over 28 supported onsets. The paired advantage changed sign with control timing on nine. Test attributed nonwearer codas on new synchronized tags with earlier support at both comparison moments.
 
+[T-5880 · Can one pace link the two ends of a call?](pace-tetrad.md) · [#5880](https://github.com/DenisSergeevitch/whales2human/pull/5880) · On 4,407 calls the determinant averages +34,572 ms⁴ with a date interval of −4,434 to +77,651. Removing CSV line 3054 gives −79,868.
+
 [T-4475 · From the surface to 200 m](norway-entry.md) · @Billibonk · [#5279](https://github.com/DenisSergeevitch/whales2human/pull/5279) · Only four date groups supported past controls. Test against earlier cycle errors on fresh records.
 
 [T-4475 · Earlier errors and deep entry](entry-residual.md) · @Billibonk · [#5330](https://github.com/DenisSergeevitch/whales2human/pull/5330) · Full transfer copied earlier outcomes on six forecasts. Compare the value of the current mark across all eligible minutes on independent, attributed recordings. The gain over history [reverses with one sound label](entry-residual.md#does-this-gain-depend-on-the-labels).

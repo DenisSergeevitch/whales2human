@@ -131,6 +131,8 @@
 
 [T-5356 · SB02 coverage](stellwagen-flanks/README.md) · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · All 56 extended windows cross a file boundary.
 
+[T-5880 · Can one pace link the two ends of a call?](../theories/current/pace-tetrad.md) · [#5880](https://github.com/DenisSergeevitch/whales2human/pull/5880) · [Plan](pace-tetrad/plan.md) · [Program](pace-tetrad/analysis.py) · [Output](pace-tetrad/result.txt). On 4,407 calls the determinant averages +34,572 ms⁴ with a date interval of −4,434 to +77,651. Removing CSV line 3054 gives −79,868.
+
 [T01 · Does a fast opening end the exchange?](turn-exit/README.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · The closing forecast scored 27/45 against 28/45 from recent activity.
 
 [T-5356 · Whole train loss](train-loss/README.md) · [Plan](train-loss/plan.md) · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · Run `python3 -I experiments/train-loss/replay.py` with NumPy. Expect INCONCLUSIVE.
