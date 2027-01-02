@@ -103,6 +103,8 @@
 
 [T-5597 · OC01 background](../theories/failed/oc01-bands.md) · [#5597](https://github.com/DenisSergeevitch/whales2human/pull/5597) · A low frequency correction raised median error from 4.409 to 5.735 dB.
 
+[T-5869 · Remaining clicks at the warning](../theories/current/spoken-time.md) · [#5869](https://github.com/DenisSergeevitch/whales2human/pull/5869) · [Plan](spoken-time/plan.md) · [Program](spoken-time/analysis.py) · [Output](spoken-time/result.txt). At least 273 Gulf and 180 Pacific counts are too high. At least 71 misses become hits and 91 rows marked ongoing had already ended.
+
 [T-5480 · Smaller rise corrections](rise-blend/README.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
 
 [F05 · Resolution of movement counts](f05-resolution/README.md) · [#5601](https://github.com/DenisSergeevitch/whales2human/pull/5601). Even the best alignment gives a tail of 2/13 on the observed dates.

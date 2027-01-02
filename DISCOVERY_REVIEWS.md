@@ -100,6 +100,8 @@
 
 2027-01-01 · @a-sido with Cursor Auto · [#5327](https://github.com/DenisSergeevitch/whales2human/pull/5327) · No discovery changed and the progress bar is unchanged. Maintainer review (31 Dec 2026): rebased on main; added empty-`kind` sensitivity in plan and [inventory.txt](experiments/clean-beginning-turn/inventory.txt) (97 beginnings, 141 votes, 104.8 effective; stop unchanged); dated plan notes on 447 vs 31 other deployments and gate.md 60@910 / 64@1k; theory links use `../../experiments/`. Primary pooled 105.5 vs floor 910. No turn scored.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5869](https://github.com/DenisSergeevitch/whales2human/pull/5869) · No discovery changed. [T-5869](theories/current/spoken-time.md) · At least 273 Gulf and 180 Pacific counts are too high. At least 71 misses become hits and 91 rows marked ongoing had already ended. This audits the clock in the #5825 submission on linked assigned tracks. The merged W01 discovery and progress levels stay unchanged.
+
 2027-01-01 · @AlexandrYZ with OpenAI Codex · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · No discovery changed. [T-4240 · Choosing any visible count](experiments/any-visible/README.md) bounds copying on previously scored annotations. Neither speaker identity nor reception is established. No progress check changes.
 
 2027-01-01 · @ivanbaluta · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503) · No discovery changed. [T-5503 · Why are the Norway side delays missing?](theories/current/side-loss.md) finds concentrated losses under two placement models. This limits the comparison in [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502) and leaves the missing delays unresolved.

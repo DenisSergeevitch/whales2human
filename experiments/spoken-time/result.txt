@@ -1,0 +1,423 @@
+gulf table encounters, dates 94 88
+Post hoc disjoint times table 6 of 3280 first case ['words.csv:99']
+Post hoc disjoint times not in table 0 of 148 first case []
+Panel {'no exact start': 223, 'linked': 3034, 'lost': 194, 'ambiguous': 23, 'not in table': 148}
+gulf all linked encounters, dates 92 87
+Witness more printed words.csv:23 calls-1.csv:16 printed 27 now (23, 23, 23) warning ms 1401.0 click 30 ms 1238.6 slack upper/lower ms -160.35 -164.45
+Witness gain words.csv:99 calls-1.csv:82 printed 7 now (0, 0, 0) warning ms 764.0 click 24 ms 574.8 slack upper/lower ms -187.45 -190.95
+Witness ended words.csv:99 calls-1.csv:82 printed 7 now (0, 0, 0) warning ms 764.0 click 24 ms 574.8 slack upper/lower ms -187.45 -190.95
+Wait/extra ms 200 0.0 n=3034 over=273 under=0 gain=39 loss=0 ended=60 ongoing=0
+hit printed/nominal/min/max 2773 2812 2812 2813
+end printed/nominal/min/max 2536 2599 2596 2602
+one_two printed/nominal/min/max 237 213 210 217
+Blocks: first file date, n over under gain loss ended ongoing
+20180519 11 1 0 0 0 0 0
+20180525 3 1 0 0 0 0 0
+20180608 1 0 0 0 0 0 0
+20180610 7 3 0 1 0 1 0
+20180614 2 0 0 0 0 0 0
+20180704 3 0 0 0 0 0 0
+20180715 54 5 0 0 0 0 0
+20180806 6 1 0 0 0 0 0
+20180809 2 0 0 0 0 0 0
+20180815 1 1 0 0 0 0 0
+20180909 1 0 0 0 0 0 0
+20181107 2 0 0 0 0 0 0
+20181109 8 0 0 0 0 0 0
+20181111 7 0 0 0 0 0 0
+20181119 1 0 0 0 0 0 0
+20181128 90 3 0 1 0 1 0
+20181207 1 0 0 0 0 0 0
+20181223 49 1 0 0 0 0 0
+20181226 183 8 0 3 0 4 0
+20190106 13 3 0 2 0 1 0
+20190108 63 4 0 1 0 1 0
+20190116 1 0 0 0 0 0 0
+20190117 1 0 0 0 0 0 0
+20190118 4 1 0 0 0 0 0
+20190122 34 2 0 0 0 1 0
+20190210 13 0 0 0 0 0 0
+20190214 46 4 0 0 0 3 0
+20190323 6 0 0 0 0 0 0
+20190324 2 0 0 0 0 0 0
+20190407 47 1 0 0 0 1 0
+20190424 3 0 0 0 0 0 0
+20190427 37 4 0 1 0 2 0
+20190429 1 0 0 0 0 0 0
+20190506 2 1 0 0 0 0 0
+20190507 34 2 0 1 0 1 0
+20190515 3 0 0 0 0 0 0
+20190517 44 5 0 0 0 0 0
+20190528 3 1 0 0 0 0 0
+20190614 1 1 0 0 0 0 0
+20190617 71 8 0 2 0 0 0
+20190620 6 1 0 0 0 1 0
+20190621 2 0 0 0 0 0 0
+20190626 1 0 0 0 0 0 0
+20190628 20 1 0 0 0 0 0
+20190701 18 0 0 0 0 0 0
+20190706 41 2 0 0 0 0 0
+20190719 1 0 0 0 0 0 0
+20190722 13 0 0 0 0 0 0
+20190724 21 0 0 0 0 0 0
+20190726 18 2 0 0 0 2 0
+20190810 813 84 0 11 0 17 0
+20190815 13 1 0 1 0 0 0
+20190821 3 0 0 0 0 0 0
+20190823 21 2 0 0 0 1 0
+20190824 16 0 0 0 0 0 0
+20190825 246 29 0 6 0 6 0
+20190827 2 0 0 0 0 0 0
+20190831 32 5 0 0 0 2 0
+20190907 145 30 0 3 0 1 0
+20190921 1 0 0 0 0 0 0
+20191016 1 0 0 0 0 0 0
+20191103 26 2 0 1 0 0 0
+20191115 46 2 0 0 0 0 0
+20191209 98 7 0 1 0 2 0
+20191214 1 0 0 0 0 0 0
+20191215 4 0 0 0 0 0 0
+20191216 2 0 0 0 0 0 0
+20191224 5 1 0 0 0 1 0
+20191225 32 2 0 0 0 0 0
+20200119 3 0 0 0 0 0 0
+20200130 1 0 0 0 0 0 0
+20200311 55 9 0 0 0 1 0
+20200323 285 23 0 2 0 4 0
+20200404 1 0 0 0 0 0 0
+20200406 52 3 0 1 0 1 0
+20200410 10 1 0 0 0 1 0
+20200422 6 0 0 0 0 0 0
+20200527 101 4 0 1 0 3 0
+20200601 3 1 0 0 0 1 0
+20200602 7 0 0 0 0 0 0
+20200603 1 0 0 0 0 0 0
+omit one n 2221 3033 without largest 20190810 2221
+omit one over 189 273 without largest 20190810 189
+omit one under 0 0 without largest 20190810 0
+omit one gain 28 39 without largest 20190810 28
+omit one loss 0 0 without largest 20190810 0
+omit one ended 43 60 without largest 20190810 43
+omit one ongoing 0 0 without largest 20190810 0
+Wait/extra ms 100 0.0 n=3034 over=446 under=0 gain=39 loss=0 ended=31 ongoing=0
+hit printed/nominal/min/max 2447 2488 2486 2493
+end printed/nominal/min/max 1739 1773 1770 1787
+one_two printed/nominal/min/max 708 715 699 723
+Wait/extra ms 125 0.0 n=3034 over=378 under=0 gain=44 loss=0 ended=36 ongoing=0
+hit printed/nominal/min/max 2606 2651 2650 2656
+end printed/nominal/min/max 2062 2103 2098 2117
+one_two printed/nominal/min/max 544 548 533 558
+Wait/extra ms 150 0.0 n=3034 over=326 under=0 gain=39 loss=0 ended=50 ongoing=0
+hit printed/nominal/min/max 2693 2733 2732 2733
+end printed/nominal/min/max 2292 2344 2342 2356
+one_two printed/nominal/min/max 401 389 376 391
+Wait/extra ms 175 0.0 n=3034 over=298 under=0 gain=40 loss=0 ended=58 ongoing=0
+hit printed/nominal/min/max 2739 2779 2779 2780
+end printed/nominal/min/max 2435 2494 2493 2501
+one_two printed/nominal/min/max 304 285 278 287
+Wait/extra ms 250 0.0 n=3034 over=244 under=0 gain=34 loss=0 ended=68 ongoing=0
+hit printed/nominal/min/max 2813 2847 2847 2847
+end printed/nominal/min/max 2639 2708 2707 2711
+one_two printed/nominal/min/max 174 139 136 140
+Wait/extra ms 300 0.0 n=3034 over=219 under=0 gain=31 loss=0 ended=72 ongoing=0
+hit printed/nominal/min/max 2854 2886 2885 2886
+end printed/nominal/min/max 2711 2784 2783 2786
+one_two printed/nominal/min/max 143 102 99 103
+Wait/extra ms 200 1.6 n=3034 over=274 under=0 gain=39 loss=0 ended=62 ongoing=0
+hit printed/nominal/min/max 2773 2813 2812 2813
+end printed/nominal/min/max 2536 2602 2598 2603
+one_two printed/nominal/min/max 237 211 209 215
+gulf paired linked encounters, dates 68 64
+Witness more printed words.csv:38 calls-1.csv:28 printed 13 now (9, 9, 9) warning ms 926.0 click 19 ms 769.3 slack upper/lower ms -155.2 -158.2
+Witness gain words.csv:192 calls-1.csv:159 printed 5 now (2, 2, 2) warning ms 548.0 click 15 ms 361.8 slack upper/lower ms -184.9 -187.5
+Witness ended words.csv:1029 calls-1.csv:922 printed 1 now (0, 0, 0) warning ms 1701.0 click 23 ms 1628.3 slack upper/lower ms -71.0 -74.4
+Wait/extra ms 200 0.0 n=880 over=74 under=0 gain=9 loss=0 ended=7 ongoing=0
+hit printed/nominal/min/max 777 786 786 786
+end printed/nominal/min/max 635 643 642 645
+one_two printed/nominal/min/max 142 143 141 144
+Blocks: first file date, n over under gain loss ended ongoing
+20180519 1 0 0 0 0 0 0
+20180608 1 0 0 0 0 0 0
+20180610 1 1 0 0 0 0 0
+20180715 12 1 0 0 0 0 0
+20180806 3 0 0 0 0 0 0
+20181109 4 0 0 0 0 0 0
+20181111 2 0 0 0 0 0 0
+20181119 1 0 0 0 0 0 0
+20181128 26 0 0 0 0 0 0
+20181207 1 0 0 0 0 0 0
+20181223 26 0 0 0 0 0 0
+20181226 27 1 0 1 0 0 0
+20190106 3 1 0 1 0 0 0
+20190108 9 1 0 1 0 0 0
+20190116 1 0 0 0 0 0 0
+20190122 14 0 0 0 0 0 0
+20190210 1 0 0 0 0 0 0
+20190214 5 0 0 0 0 0 0
+20190323 2 0 0 0 0 0 0
+20190407 1 0 0 0 0 0 0
+20190427 19 2 0 0 0 0 0
+20190507 17 0 0 0 0 0 0
+20190517 28 4 0 0 0 0 0
+20190528 1 1 0 0 0 0 0
+20190617 37 5 0 0 0 0 0
+20190620 1 0 0 0 0 0 0
+20190621 1 0 0 0 0 0 0
+20190626 1 0 0 0 0 0 0
+20190628 2 0 0 0 0 0 0
+20190701 8 0 0 0 0 0 0
+20190706 20 1 0 0 0 0 0
+20190722 10 0 0 0 0 0 0
+20190724 3 0 0 0 0 0 0
+20190726 13 1 0 0 0 1 0
+20190810 200 22 0 4 0 4 0
+20190815 3 0 0 0 0 0 0
+20190821 1 0 0 0 0 0 0
+20190823 6 0 0 0 0 0 0
+20190824 13 0 0 0 0 0 0
+20190825 67 7 0 0 0 0 0
+20190827 1 0 0 0 0 0 0
+20190831 18 3 0 0 0 0 0
+20190907 33 11 0 1 0 0 0
+20191103 11 1 0 0 0 0 0
+20191115 13 1 0 0 0 0 0
+20191209 47 1 0 0 0 0 0
+20191215 1 0 0 0 0 0 0
+20191216 2 0 0 0 0 0 0
+20191224 2 0 0 0 0 0 0
+20191225 9 0 0 0 0 0 0
+20200119 2 0 0 0 0 0 0
+20200311 17 2 0 0 0 0 0
+20200323 60 5 0 1 0 1 0
+20200406 10 1 0 0 0 0 0
+20200410 6 0 0 0 0 0 0
+20200422 2 0 0 0 0 0 0
+20200527 46 0 0 0 0 0 0
+20200601 2 1 0 0 0 1 0
+20200602 5 0 0 0 0 0 0
+20200603 1 0 0 0 0 0 0
+omit one n 680 879 without largest 20190810 680
+omit one over 52 74 without largest 20190810 52
+omit one under 0 0 without largest 20190810 0
+omit one gain 5 9 without largest 20190810 5
+omit one loss 0 0 without largest 20190810 0
+omit one ended 3 7 without largest 20190810 3
+omit one ongoing 0 0 without largest 20190810 0
+Wait/extra ms 100 0.0 n=880 over=124 under=0 gain=10 loss=0 ended=1 ongoing=0
+hit printed/nominal/min/max 644 655 654 658
+end printed/nominal/min/max 116 120 117 129
+one_two printed/nominal/min/max 528 535 525 541
+Wait/extra ms 125 0.0 n=880 over=107 under=0 gain=11 loss=0 ended=2 ongoing=0
+hit printed/nominal/min/max 714 725 725 726
+end printed/nominal/min/max 325 330 327 336
+one_two printed/nominal/min/max 389 395 389 399
+Wait/extra ms 150 0.0 n=880 over=97 under=0 gain=11 loss=0 ended=4 ongoing=0
+hit printed/nominal/min/max 738 750 749 750
+end printed/nominal/min/max 459 463 463 473
+one_two printed/nominal/min/max 279 287 276 287
+Wait/extra ms 175 0.0 n=880 over=83 under=0 gain=9 loss=0 ended=5 ongoing=0
+hit printed/nominal/min/max 759 768 768 769
+end printed/nominal/min/max 559 564 564 571
+one_two printed/nominal/min/max 200 204 197 205
+Wait/extra ms 250 0.0 n=880 over=67 under=0 gain=7 loss=0 ended=11 ongoing=0
+hit printed/nominal/min/max 795 802 802 802
+end printed/nominal/min/max 704 715 715 717
+one_two printed/nominal/min/max 91 87 85 87
+Wait/extra ms 300 0.0 n=880 over=56 under=0 gain=6 loss=0 ended=13 ongoing=0
+hit printed/nominal/min/max 815 822 821 822
+end printed/nominal/min/max 747 760 760 762
+one_two printed/nominal/min/max 68 62 59 62
+Wait/extra ms 200 1.6 n=880 over=75 under=0 gain=9 loss=0 ended=8 ongoing=0
+hit printed/nominal/min/max 777 786 786 786
+end printed/nominal/min/max 635 645 643 646
+one_two printed/nominal/min/max 142 141 140 143
+pacific table encounters, dates 60 61
+Post hoc disjoint times table 9 of 1958 first case ['words.csv:3643']
+Post hoc disjoint times not in table 0 of 139 first case []
+Panel {'linked': 1773, 'not in table': 139, 'lost': 106, 'no exact start': 165, 'ambiguous': 19, 'inconsistent': 1}
+pacific all linked encounters, dates 59 60
+Witness more printed words.csv:3636 calls-2.csv:665 printed 4 now (0, 0, 0) warning ms 783.0 click 13 ms 607.1 slack upper/lower ms -174.7 -177.1
+Witness gain words.csv:3636 calls-2.csv:665 printed 4 now (0, 0, 0) warning ms 783.0 click 13 ms 607.1 slack upper/lower ms -174.7 -177.1
+Witness ended words.csv:3636 calls-2.csv:665 printed 4 now (0, 0, 0) warning ms 783.0 click 13 ms 607.1 slack upper/lower ms -174.7 -177.1
+Wait/extra ms 200 0.0 n=1773 over=180 under=0 gain=32 loss=0 ended=31 ongoing=0
+hit printed/nominal/min/max 1584 1616 1616 1616
+end printed/nominal/min/max 1278 1309 1309 1315
+one_two printed/nominal/min/max 306 307 301 307
+Blocks: first file date, n over under gain loss ended ongoing
+20060102 2 0 0 0 0 0 0
+20100116 1 0 0 0 0 0 0
+20100316 2 0 0 0 0 0 0
+20100515 13 0 0 0 0 0 0
+20120909 3 0 0 0 0 0 0
+20150618 3 1 0 0 0 0 0
+20160308 8 2 0 0 0 1 0
+20160426 5 0 0 0 0 0 0
+20170101 5 0 0 0 0 0 0
+20170117 7 0 0 0 0 0 0
+20170211 1 0 0 0 0 0 0
+20170320 314 66 0 14 0 7 0
+20170426 1 0 0 0 0 0 0
+20180806 3 0 0 0 0 0 0
+20181226 2 0 0 0 0 0 0
+20190121 2 1 0 1 0 1 0
+20190214 1 0 0 0 0 0 0
+20190222 3 0 0 0 0 0 0
+20190308 3 0 0 0 0 0 0
+20190317 1 0 0 0 0 0 0
+20190510 11 0 0 0 0 0 0
+20190905 7 0 0 0 0 0 0
+20191014 2 0 0 0 0 0 0
+20191207 3 0 0 0 0 0 0
+20200203 6 0 0 0 0 0 0
+20200425 35 7 0 0 0 0 0
+20200514 5 2 0 2 0 0 0
+20200515 21 1 0 0 0 0 0
+20200603 167 15 0 1 0 4 0
+20200607 69 6 0 2 0 0 0
+20200611 42 5 0 0 0 0 0
+20200623 401 22 0 2 0 9 0
+20201011 3 2 0 2 0 1 0
+20201018 2 1 0 1 0 0 0
+20201027 2 0 0 0 0 0 0
+20201104 1 0 0 0 0 0 0
+20201113 2 0 0 0 0 0 0
+20201201 1 1 0 0 0 0 0
+20220915 6 1 0 1 0 0 0
+20221222 6 0 0 0 0 0 0
+20230212 6 2 0 0 0 0 0
+20230224 1 0 0 0 0 0 0
+20230306 175 10 0 1 0 1 0
+20230506 6 0 0 0 0 0 0
+20230603 12 0 0 0 0 0 0
+20231225 2 0 0 0 0 0 0
+20240118 2 0 0 0 0 0 0
+20240228 23 4 0 0 0 1 0
+20240309 154 11 0 2 0 0 0
+20240315 89 6 0 1 0 2 0
+20240417 10 1 0 0 0 1 0
+20240418 9 2 0 1 0 0 0
+20240510 1 0 0 0 0 0 0
+20240526 5 0 0 0 0 0 0
+20240626 89 6 0 0 0 3 0
+20240705 12 5 0 1 0 0 0
+20240724 4 0 0 0 0 0 0
+20240818 1 0 0 0 0 0 0
+omit one n 1372 1772 without largest 20200623 1372
+omit one over 114 180 without largest 20200623 158
+omit one under 0 0 without largest 20200623 0
+omit one gain 18 32 without largest 20200623 30
+omit one loss 0 0 without largest 20200623 0
+omit one ended 22 31 without largest 20200623 22
+omit one ongoing 0 0 without largest 20200623 0
+Wait/extra ms 100 0.0 n=1773 over=243 under=0 gain=15 loss=0 ended=21 ongoing=0
+hit printed/nominal/min/max 1301 1319 1316 1324
+end printed/nominal/min/max 763 784 784 785
+one_two printed/nominal/min/max 538 535 531 540
+Wait/extra ms 125 0.0 n=1773 over=213 under=0 gain=22 loss=0 ended=28 ongoing=0
+hit printed/nominal/min/max 1426 1449 1448 1452
+end printed/nominal/min/max 917 945 945 948
+one_two printed/nominal/min/max 509 504 500 507
+Wait/extra ms 150 0.0 n=1773 over=214 under=0 gain=30 loss=0 ended=28 ongoing=0
+hit printed/nominal/min/max 1510 1540 1540 1542
+end printed/nominal/min/max 1047 1076 1075 1084
+one_two printed/nominal/min/max 463 464 456 467
+Wait/extra ms 175 0.0 n=1773 over=206 under=0 gain=33 loss=0 ended=32 ongoing=0
+hit printed/nominal/min/max 1550 1584 1583 1586
+end printed/nominal/min/max 1175 1208 1207 1213
+one_two printed/nominal/min/max 375 376 370 379
+Wait/extra ms 250 0.0 n=1773 over=151 under=0 gain=30 loss=0 ended=36 ongoing=0
+hit printed/nominal/min/max 1640 1671 1670 1671
+end printed/nominal/min/max 1423 1460 1459 1465
+one_two printed/nominal/min/max 217 211 205 212
+Wait/extra ms 300 0.0 n=1773 over=133 under=0 gain=31 loss=0 ended=43 ongoing=0
+hit printed/nominal/min/max 1664 1695 1695 1695
+end printed/nominal/min/max 1504 1547 1547 1548
+one_two printed/nominal/min/max 160 148 147 148
+Wait/extra ms 200 1.6 n=1773 over=180 under=0 gain=32 loss=0 ended=31 ongoing=0
+hit printed/nominal/min/max 1584 1616 1616 1617
+end printed/nominal/min/max 1278 1315 1309 1319
+one_two printed/nominal/min/max 306 301 297 308
+pacific paired linked encounters, dates 41 42
+Witness more printed words.csv:3728 calls-2.csv:744 printed 21 now (17, 17, 17) warning ms 966.0 click 17 ms 812.5 slack upper/lower ms -152.1 -154.9
+Witness gain words.csv:3848 calls-2.csv:838 printed 3 now (1, 1, 1) warning ms 668.0 click 10 ms 599.2 slack upper/lower ms -67.75 -69.85
+Witness ended words.csv:4772 calls-2.csv:1660 printed 1 now (0, 0, 0) warning ms 887.0 click 13 ms 720.0 slack upper/lower ms -165.8 -168.2
+Wait/extra ms 200 0.0 n=853 over=60 under=0 gain=7 loss=0 ended=5 ongoing=0
+hit printed/nominal/min/max 765 772 772 772
+end printed/nominal/min/max 527 532 532 537
+one_two printed/nominal/min/max 238 240 235 240
+Blocks: first file date, n over under gain loss ended ongoing
+20060102 2 0 0 0 0 0 0
+20100316 1 0 0 0 0 0 0
+20100515 8 0 0 0 0 0 0
+20120909 2 0 0 0 0 0 0
+20150618 1 1 0 0 0 0 0
+20160308 1 0 0 0 0 0 0
+20160426 2 0 0 0 0 0 0
+20170117 7 0 0 0 0 0 0
+20170320 178 27 0 3 0 4 0
+20180806 1 0 0 0 0 0 0
+20190510 1 0 0 0 0 0 0
+20190905 1 0 0 0 0 0 0
+20191207 2 0 0 0 0 0 0
+20200203 3 0 0 0 0 0 0
+20200425 8 2 0 0 0 0 0
+20200514 3 1 0 1 0 0 0
+20200515 9 0 0 0 0 0 0
+20200603 73 5 0 0 0 0 0
+20200607 35 2 0 0 0 0 0
+20200611 15 2 0 0 0 0 0
+20200623 111 3 0 0 0 0 0
+20201027 2 0 0 0 0 0 0
+20201104 1 0 0 0 0 0 0
+20201113 1 0 0 0 0 0 0
+20220915 3 0 0 0 0 0 0
+20221222 2 0 0 0 0 0 0
+20230212 2 0 0 0 0 0 0
+20230306 119 8 0 1 0 1 0
+20230506 1 0 0 0 0 0 0
+20230603 9 0 0 0 0 0 0
+20240228 16 0 0 0 0 0 0
+20240309 93 5 0 1 0 0 0
+20240315 69 2 0 1 0 0 0
+20240417 4 0 0 0 0 0 0
+20240418 2 0 0 0 0 0 0
+20240510 1 0 0 0 0 0 0
+20240526 4 0 0 0 0 0 0
+20240626 50 0 0 0 0 0 0
+20240705 9 2 0 0 0 0 0
+20240724 1 0 0 0 0 0 0
+omit one n 675 852 without largest 20170320 675
+omit one over 33 60 without largest 20170320 33
+omit one under 0 0 without largest 20170320 0
+omit one gain 4 7 without largest 20170320 4
+omit one loss 0 0 without largest 20170320 0
+omit one ended 1 5 without largest 20170320 1
+omit one ongoing 0 0 without largest 20170320 0
+Wait/extra ms 100 0.0 n=853 over=79 under=0 gain=3 loss=0 ended=5 ongoing=0
+hit printed/nominal/min/max 564 569 567 571
+end printed/nominal/min/max 121 126 126 127
+one_two printed/nominal/min/max 443 443 440 445
+Wait/extra ms 125 0.0 n=853 over=67 under=0 gain=3 loss=0 ended=7 ongoing=0
+hit printed/nominal/min/max 650 654 653 656
+end printed/nominal/min/max 230 237 237 239
+one_two printed/nominal/min/max 420 417 414 419
+Wait/extra ms 150 0.0 n=853 over=75 under=0 gain=9 loss=0 ended=6 ongoing=0
+hit printed/nominal/min/max 715 724 724 725
+end printed/nominal/min/max 332 339 338 347
+one_two printed/nominal/min/max 383 385 377 387
+Wait/extra ms 175 0.0 n=853 over=72 under=0 gain=10 loss=0 ended=6 ongoing=0
+hit printed/nominal/min/max 742 753 752 753
+end printed/nominal/min/max 442 448 448 452
+one_two printed/nominal/min/max 300 305 300 305
+Wait/extra ms 250 0.0 n=853 over=44 under=0 gain=8 loss=0 ended=4 ongoing=0
+hit printed/nominal/min/max 802 811 810 811
+end printed/nominal/min/max 647 652 651 655
+one_two printed/nominal/min/max 155 159 155 160
+Wait/extra ms 300 0.0 n=853 over=36 under=0 gain=7 loss=0 ended=8 ongoing=0
+hit printed/nominal/min/max 816 823 823 823
+end printed/nominal/min/max 706 714 714 715
+one_two printed/nominal/min/max 110 109 108 109
+Wait/extra ms 200 1.6 n=853 over=60 under=0 gain=7 loss=0 ended=5 ongoing=0
+hit printed/nominal/min/max 765 772 772 773
+end printed/nominal/min/max 527 538 532 540
+one_two printed/nominal/min/max 238 234 232 241
