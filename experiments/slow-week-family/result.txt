@@ -1,0 +1,20 @@
+pairs 8 weeks 7
+omit strongest Zmax Zmean max_tail mean_tail total pmax
+subtract lead 0
+none negative_clicks_per_bin 1.112965 0.683619 47 25 128 0.367188
+2734 inactive_share 0.821995 0.61365 32 15 64 0.5
+2739 longest_inactive_run 0.856349 0.603748 31 15 64 0.484375
+2741 negative_clicks_per_bin 1.078574 0.159611 26 26 64 0.40625
+2745 negative_clicks_per_bin 1.34207 0.530135 19 17 64 0.296875
+2749 negative_clicks_per_bin 1.078574 0.74515 25 12 64 0.390625
+2750 inactive_share 1.511858 1.38547 13 2 64 0.203125
+2849 negative_clicks_per_bin 0.527442 0.326816 35 20 64 0.546875
+subtract lead 1
+none negative_clicks_per_bin 1.099591 0.081049 51 60 128 0.398438
+2734 negative_clicks_per_bin 0.588825 -0.100321 41 35 64 0.640625
+2739 negative_clicks_per_bin 0.756828 -0.041597 40 34 64 0.625
+2741 negative_clicks_per_bin 1.108724 0.017593 25 32 64 0.390625
+2745 negative_clicks_per_bin 1.055243 -0.09156 31 35 64 0.484375
+2749 negative_clicks_per_bin 1.400126 0.391326 17 23 64 0.265625
+2750 negative_clicks_per_bin 1.413084 0.920872 18 7 64 0.28125
+2849 negative_clicks_per_bin 0.679928 -0.347743 41 41 64 0.640625

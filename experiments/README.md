@@ -44,6 +44,8 @@
 
 [T-5766 · Two W02 checks together](../experiments/w02-combined/README.md) · [#5766](https://github.com/DenisSergeevitch/whales2human/pull/5766) · [Plan](w02-combined/plan.md) · Run `python3 -I -B experiments/w02-combined/test.py` with NumPy and SciPy. A synthetic inventory has two warnings and all eight computed conditions pass, yet counting once with flagged trips wrong gives WEAKENED.
 
+[T-5959 · Joint weekly sign changes match the strongest slow-click contrast in 47 of 128 cases](../theories/failed/slow-week-family.md) · [#5959](https://github.com/DenisSergeevitch/whales2human/pull/5959) · [Plan](slow-week-family/plan.md) · [Code](slow-week-family/analysis.py) · [Output](slow-week-family/result.txt) · The strongest of five scores has tail 47/128 before lead adjustment and 51/128 afterward.
+
 [T-5765 · Role changes on both sides of a long call](../theories/failed/turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · [Plan](turn-boundaries/plan.md) · [Replay](turn-boundaries/README.md). Two readers agree on −17.76 points for the difference between the next and previous contrasts.
 
 [T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
