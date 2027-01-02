@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5803 · The angle effect learned on other visits](pitch-other-visits.md) · [#5803](https://github.com/DenisSergeevitch/whales2human/pull/5803) · 59/66 direct and 33/40 surface rises on descents. Corrected vs raw partial rank correlations +.493 vs +.375 and +.375 vs +.292.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.

@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5803 · The angle effect learned on other visits](../theories/current/pitch-other-visits.md) · [#5803](https://github.com/DenisSergeevitch/whales2human/pull/5803) · [Plan](pitch-other-visits/plan.md) · [Code](pitch-other-visits/check.py). Run `python3 -IB experiments/pitch-other-visits/check.py`. A correction for arrival angle learned outside each Blake visit gives 59/66 direct and 33/40 surface rises on descents of at least 100 m.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
