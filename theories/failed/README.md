@@ -1,12 +1,12 @@
 # Failed theories and what survived
 
-[T-5967 · At Blake the evenness screen gains 25.31 points in re-detection at matched levels, with only three low-score candidates at Jordan](fade-screen.md) · [#5967](https://github.com/DenisSergeevitch/whales2human/pull/5967) · At matched printed dB, high-evenness candidates were found again 25.31 percentage points more often at Blake and 4.72 points more often at Jordan. One Jordan date omission reverses the sign. Collect weakly and strongly regular rows at the same levels and lengths across new recorder dates before measuring recovery on repeated fades.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
 
 [T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
+
+[T-5967 · At Blake the evenness screen gains 25.31 points in re-detection at matched levels, with only three low-score candidates at Jordan](fade-screen.md) · [#5967](https://github.com/DenisSergeevitch/whales2human/pull/5967) · At matched printed dB, high-evenness candidates were found again 25.31 percentage points more often at Blake and 4.72 points more often at Jordan. One Jordan date omission reverses the sign. Collect weakly and strongly regular rows at the same levels and lengths across new recorder dates before measuring recovery on repeated fades.
 
 [T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
 
