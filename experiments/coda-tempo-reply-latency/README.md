@@ -26,7 +26,21 @@ python3 -I experiments/coda-tempo-reply-latency/check.py \
   --coda-pairs tools/coda-pairs.csv
 ```
 
+Planned selection, added after review on 2027-01-02:
+
+```sh
+python3 -I experiments/coda-tempo-reply-latency/score_planned.py \
+  --dialogues "$D/S01/sperm-whale-dialogues.csv" \
+  --coda-pairs tools/coda-pairs.csv
+
+python3 -I experiments/coda-tempo-reply-latency/check_planned.py \
+  --dialogues "$D/S01/sperm-whale-dialogues.csv" \
+  --coda-pairs tools/coda-pairs.csv
+```
+
 ## Expected output
 
 - `score.py`: `VERDICT: FAIL_NOT_SUPPORTED`, `qualified_triplets: 1262`, `qualified_quadruplets: 1149`, primary equal-date LODO gain `+0.001431` (95% CI `[-0.003827, +0.006681]`, pooled `-0.001492`, within-`REC` permutation `p_one=0.1764`), causal contrast `Heard (+0.002076) - Unheard (+0.002704) = -0.000628` (95% CI `[-0.002441, +0.001159]`).
 - `check.py`: `CHECK rows=3840 triplets=1262 quads=1149`, `eq_gain=+0.001430916923`, `pooled_gain=-0.001492018101`, `delta=-0.000628000730`, `CHECK_PASS`.
+- `score_planned.py`: `VERDICT: FAIL_NOT_SUPPORTED`, `qualified_triplets: 1356`, `qualified_quadruplets: 1238`, primary equal-date LODO gain `+0.001268` (95% CI `[-0.003519, +0.006073]`, pooled `-0.001412`, within-`REC` permutation `p_one=0.1269`), heard `+0.001837` versus unheard `+0.002162` (delta `-0.000325`, 95% CI `[-0.001753, +0.001121]`).
+- `check_planned.py`: `CHECK rows=3840 triplets=1356 quads=1238`, `eq_gain=+0.001267751324`, `pooled_gain=-0.001411588342`, `delta=-0.000324649273`, `CHECK_PASS`.
