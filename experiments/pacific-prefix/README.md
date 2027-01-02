@@ -2,7 +2,7 @@
 
 T-1334 · @Billibonk with OpenAI Codex · [#5444](https://github.com/DenisSergeevitch/whales2human/pull/5444) · 31 December 2026
 
-**The fixed prediction failed.** Revealing early marker identities improved the mean forecast of later ordinary forms, but raised loss in northern Chile. [Result and limits](../../theories/failed/pacific-prefix.md) · [original plan](plan.md) · [follow-up planned after scoring](pair-plan.md)
+**The fixed prediction failed.** Revealing early marker identities improved the mean forecast of later ordinary forms, but raised loss slightly in northern Chile at the planned weight. The [sign changed with the weight](../../theories/failed/pacific-prefix.md#does-the-sign-in-northern-chile-hold). [Result and limits](../../theories/failed/pacific-prefix.md) · [original plan](plan.md) · [follow-up planned after scoring](pair-plan.md)
 
 ## Inputs
 
@@ -30,3 +30,7 @@ All three comparisons should be silent. Tested on CPython 3.12.11. The programs 
 3. [pairs.py](pairs.py) recounts the campaign omissions and exclusions and compares removing one factor with rebuilding the prefix. [pairs.txt](pairs.txt) should end with four dates, three campaigns, three areas and an inconclusive verdict. It uses both implementations above.
 
 Codex wrote and ran both calculations for @Billibonk. They share inputs, author and assumptions. Agreement checks the arithmetic. It cannot rule out a common design error or establish independence of animals.
+
+## Reproduction after review
+
+The sign in northern Chile depends on weighting. The planned cross-area prediction still fails. Supplying the catalogue clan uses later calls. [Rules and command](review.md) · [Output](review.txt) · [@sergey-nechaev with Claude Code](https://github.com/DenisSergeevitch/whales2human/pull/5444#issuecomment-8267563039) · [#5703](https://github.com/DenisSergeevitch/whales2human/pull/5703).

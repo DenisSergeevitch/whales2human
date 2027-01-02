@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
+
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 [T-5480 · Timing of a rise forecast](rise-placement/README.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · [Plan](rise-placement/plan.md) · Two standard-library calculations agree on 194 decisions. The gain reverses without 31 March.
@@ -55525,7 +55527,7 @@ Expect the original `356 short 230 mean 242.595` guard, `300 local states`, prim
 
 ## Precision of a repeated interval
 
-[T-1268 · Timing precision](../theories/current/reply-clocks.md#how-close-was-the-nearest-period-repeat) · [Plan](clock-zero/plan.md) · [Full replay](clock-zero/README.md#replay)
+[T-1268 · Timing precision](../theories/current/reply-clocks.md#how-close-was-the-nearest-period-repeat) · [Plan](clock-zero/plan.md) · [Full replay](clock-zero/README.md#replay) [Review check](clock-zero/review.md) · [#5702](https://github.com/DenisSergeevitch/whales2human/pull/5702).
 
 Use Python 3.12. Set A to the external S19A CSV and B to the S01
 dialogues CSV. No audio files are needed for the mapping check.
@@ -64055,7 +64057,7 @@ Each prints the [same JSON summary](recheck-pacific-identity-placement/results.j
 
 [T-1334 · Pacific identity codebook](recheck-pacific-identity-codebook/README.md) · @SeiOkami · [#5346](https://github.com/DenisSergeevitch/whales2human/pull/5346). The held-out catalogue label comparison and two independent replay commands use the single pinned S02 v2 CSV.
 
-[T-1334 · Early Pacific markers](pacific-prefix/README.md) · @Billibonk with OpenAI Codex · [#5444](https://github.com/DenisSergeevitch/whales2human/pull/5444). [Plan](pacific-prefix/plan.md) and three Python 3.12 commands for a forecast of later ordinary forms from S02 and the S20 clock join. [Failed across areas](../theories/failed/pacific-prefix.md).
+[T-1334 · Early Pacific markers](pacific-prefix/README.md) · @Billibonk with OpenAI Codex · [#5444](https://github.com/DenisSergeevitch/whales2human/pull/5444). [Plan](pacific-prefix/plan.md) and three Python 3.12 commands for a forecast of later ordinary forms from S02 and the S20 clock join. [Failed across areas](../theories/failed/pacific-prefix.md). [Review check](pacific-prefix/review.md) · [#5703](https://github.com/DenisSergeevitch/whales2human/pull/5703).
 
 [Finding](../theories/current/identity-near.md) · [plan](identity-near-plan.md). Needs Python 3.10 or later with NumPy and `rdata`, and `pacific_coda_data.csv` and `Figure4_Data.RData` from
 [S02](../SOURCES.md#s02-pacific-codas). Run from the repository root with both files in `$D`.

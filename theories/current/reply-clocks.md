@@ -142,6 +142,9 @@ no exact repeats in the 17 complete label sequences above. The
 [smallest difference](../../experiments/clock-zero/README.md)
 was **21.9 ms**, or 53.2 ms without 2 March 2015. The comparison uses
 only B's three printed starts. It does not test a response to A.
+[Changing travel time](../../experiments/clock-zero/README.md#could-equally-spaced-emissions-arrive-unevenly)
+leaves equal emission intervals possible under a permissive speed bound
+for four of the 17 triples. Actual paths are unknown.
 
 An error of at most 0.5 ms per start can change that difference by at
 most 2 ms because the middle start enters twice. The accuracy of the
