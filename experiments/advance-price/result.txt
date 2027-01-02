@@ -1,0 +1,66 @@
+gulf linked 3034 omitted 588
+pacific linked 1773 omitted 430
+gulf wait: (useful, premature, finished)
+100 715 546 1773
+125 548 383 2103
+150 389 301 2344
+175 285 255 2494
+200 213 222 2599
+250 139 187 2708
+300 102 148 2784
+gulf
+100 0.000000 1.024540
+125 1.024540 1.430809
+none 1.430809 inf
+direct checks 66
+pacific wait: (useful, premature, finished)
+100 535 454 784
+125 504 324 945
+150 464 233 1076
+175 376 189 1208
+200 307 157 1309
+250 211 102 1460
+300 148 78 1547
+pacific
+100 0.000000 0.238462
+125 0.238462 0.439560
+150 0.439560 1.931298
+250 1.931298 2.068627
+none 2.068627 inf
+direct checks 64
+joint
+100 0.000000 0.238462
+none 2.068627 inf
+exact joint {100: (Fraction(0, 1), Fraction(31, 130)), 'none': (Fraction(211, 102), None)}
+direct checks 120
+pay 0 gulf 715 548 389 285 213 139 102 0
+pay 0 pacific 535 504 464 376 307 211 148 0
+pay 1/4 gulf 1157/2 1809/4 1255/4 885/4 315/2 369/4 65 0
+pay 1/4 pacific 843/2 423 1623/4 1315/4 1071/4 371/2 257/2 0
+pay 1/2 gulf 442 713/2 477/2 315/2 102 91/2 28 0
+pay 1/2 pacific 308 342 695/2 563/2 457/2 160 109 0
+pay 1 gulf 169 165 88 30 -9 -48 -46 0
+pay 1 pacific 81 180 231 187 150 109 70 0
+pay 2 gulf -377 -218 -213 -225 -231 -235 -194 0
+pay 2 pacific -373 -144 -2 -2 -7 7 -8 0
+equal encounters
+100 0.000000 0.652509
+none 2.230375 inf
+direct checks 120
+possible outer
+100 0.000000 0.322581
+none 1.990291 inf
+guaranteed inner
+100 0.000000 0.176471
+none 2.078431 inf
+all unlinked optimistic outer
+100 0.000000 2.160356
+125 0.000000 2.919003
+150 0.000000 3.252492
+175 0.000000 3.444882
+200 0.000000 3.642534
+250 0.000000 3.893048
+300 0.008097 4.668919
+none 0.687783 inf
+gulf drop one block 81 joint options retained {100: 81, 125: 0, 150: 0, 175: 0, 200: 0, 250: 0, 300: 0, 'none': 81}
+pacific drop one block 58 joint options retained {100: 57, 125: 1, 150: 0, 175: 0, 200: 0, 250: 0, 300: 0, 'none': 58}

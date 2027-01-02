@@ -221,6 +221,8 @@
 2027-01-01 · @loglapa with OpenAI Codex · [#5453](https://github.com/DenisSergeevitch/whales2human/pull/5453) · No discovery changed. [T02 spaced motion report](experiments/level-motion/check_details.py) adds optional diagnostics without changing the original forecasts.
 
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5928](https://github.com/DenisSergeevitch/whales2human/pull/5928) · No discovery changed. [T-5928](theories/failed/advance-price.md) · On 4,807 linked tracks 200 ms never wins in either sea. Only 100 ms can win jointly, up to a cost of 31/130 per premature alert. The joint optimum fails. Unlinked rows can admit every rule in a generous outer bound.
+
 2026-12-31 · @loglapa with OpenAI Codex · [#5439](https://github.com/DenisSergeevitch/whales2human/pull/5439) · No discovery changed. [T-4219 tempo replay](experiments/paired-bend/check.py) checks membership at nominal timing and both camera edges.
 
 
