@@ -75963,3 +75963,16 @@ python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ON
 
 Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
+## Within-coda log-ICI variance profile across click positions (`n = 4..10`)
+
+[Theory note](../theories/current/coda-gap-variance-profile.md) · [Plan](coda-gap-variance-profile/plan.md) · [Report](coda-gap-variance-profile/report.md) · [Scorer](coda-gap-variance-profile/score.py) · [Verifier](coda-gap-variance-profile/check.py) · [Renderer](coda-gap-variance-profile/render_docs.py) · [Results](coda-gap-variance-profile/results.json). Reuses pinned `S02`, `S782M` (`2,245 BAL`, `2,194 HEL` after excluding all 33 `T-3340` second copies in the primary clean cohort), `S01` (`DominicaCodas.csv`, `coda-pairs.csv`), `S03`, and `S19A` (`14` canonical ISO dates, `sw106a < 30,625 s`, `coda-pairs.csv` + `drop_both`) placed in `$D` outside the repository:
+
+```sh
+python3 -I experiments/coda-gap-variance-profile/score.py --self-test
+python3 -I experiments/coda-gap-variance-profile/score.py --data-dir "$D"
+python3 -I experiments/coda-gap-variance-profile/check.py --data-dir "$D"
+python3 -I experiments/coda-gap-variance-profile/render_docs.py --check
+```
+
+Expect `SELF-TEST PASS`, `VERDICT: CONSISTENT_GRADIENT -> theories/current/coda-gap-variance-profile.md` (`31,381` primary unique codas, `32,651` including `S19A_FOCAL`; `slope_pos` `mu_RE = -0.24453` `[-0.36951, -0.11955]`, `p_RE = 1.257e-04`, HKSJ `[-0.43560, -0.05345]`; `delta_term` `mu_RE = -0.16465` `[-0.25938, -0.06992]`, `p_RE = 6.578e-04`), `CHECK PASS` (`< 1e-9`), and `RENDER CHECK PASS`.
+
