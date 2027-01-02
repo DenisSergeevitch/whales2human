@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5991 · Missing Pacific timestamps can disrupt 263 of 4,473 singleton links when ties count](missing-stamps.md) · [#5991](https://github.com/DenisSergeevitch/whales2human/pull/5991) · At least 4,210 of 4,473 unique Pacific time links survive any placement of the missing rows within their recorded day. On incomplete dates alone the guarantee falls to 920 of 1,183. Recover original recording times on the 18 incomplete days and check which broken links would change an independently scored repetition comparison.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
