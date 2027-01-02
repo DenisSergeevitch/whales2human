@@ -10217,3 +10217,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5760](https://github.com/DenisSergeevitch/whales2human/pull/5760) · [T-5760 · Which type orders fit the duration?](theories/current/type-at-duration.md). No discovery changed. This qualifies a type-order control on reused recordings. No listener or progress check passed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5761](https://github.com/DenisSergeevitch/whales2human/pull/5761) · [T-5761 · One clock per tag](experiments/hunt-clocks/README.md). No discovery changed. The seven-encounter median stays below the midpoint with one clock per tag. This checks overlap on reused records, with no listener evidence or change to progress.
+
