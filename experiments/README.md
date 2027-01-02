@@ -135,6 +135,8 @@
 
 [T-5541 · Recover both interleaved click trains](interleaved-tracks/README.md) · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · Reconstruct groups with supplied times and with a detector, then check on single rows, collisions and echoes.
 
+[T-5885 · Three Gulf witnesses on different instruments](../theories/failed/rhythm-witnesses.md) · [#5885](https://github.com/DenisSergeevitch/whales2human/pull/5885) · [Plan](rhythm-witnesses/plan.md) · [Program](rhythm-witnesses/analysis.py) · [Output](rhythm-witnesses/result.txt). All 565 keep three date blocks, 157 keep distance and 142 also keep different instruments. With one block omitted, 15.2% to 28.7% survive.
+
 [T-5355 · Gulf burst recurrence](gulf-cycle/README.md) · [#5355](https://github.com/DenisSergeevitch/whales2human/pull/5355) · [Frozen plan](gulf-cycle/plan.md) · [Result](../theories/current/gulf-cycle.md)
 
 [T-4240 · Choosing any visible count](any-visible/README.md) · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · [Plan](any-visible/plan.md) · [Reproduce](any-visible/README.md#scope-and-reproduction) · Expect 261 possible matches on 547 cued returns and a ceiling of .000286 bits.
