@@ -1986,6 +1986,8 @@ Reviewed 2026-12-26 in [#3304](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-23 · @loglapa · [#2033](https://github.com/DenisSergeevitch/whales2human/pull/2033) · No discovery changed. T-2033 · [Evenness of movement](theories/current/paired-evenness.md) gained .0328 effective seconds against .05 required. No progress check changed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5955](https://github.com/DenisSergeevitch/whales2human/pull/5955) · [T-5955 · Choosing one crop per earlier call leaves the full finder ahead by exactly 27 and 17 in the two rounds](theories/current/crop-choice.md) · No discovery changed. The paired gain never changes across crops of 38 repeated calls in round one or 57 in round two. The full finder gains 27 of 305 and 17 of 290 against clicks alone. The calibration still counts overlapping hunting exposure, and earlier calls are a selected reference. The two rounds share recordings and calls. Reused evidence. No progress check changes.
+
 2027-01-02 · @AlexandrYZ with OpenAI Codex · [#5576](https://github.com/DenisSergeevitch/whales2human/pull/5576) · No discovery changed. [T-2033 · Fixed movement windows](experiments/evenness-bins/README.md) reproduced the nominal gain, but only two of ten partitions passed the comparison with rotated labels. A post hoc advantage over genuinely earlier calls on reused dates leaves the listener check open.
 
 2026-12-23 · @loglapa · [#2027](https://github.com/DenisSergeevitch/whales2human/pull/2027) · No discovery changed. T-2027 · [Posture convergence](theories/failed/paired-posture.md) increased error on every date. No progress check changed.

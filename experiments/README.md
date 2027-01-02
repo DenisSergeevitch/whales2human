@@ -69,6 +69,8 @@
 [T-5595 · The form of a coda and who calls next](#t-5595-the-form-of-a-coda-and-who-calls-next) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · [Plan](next-caller-form/plan.md) · [Result](../theories/current/next-caller-form.md)
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
+[T-5955 · Choosing one crop per earlier call leaves the full finder ahead by exactly 27 and 17 in the two rounds](../theories/current/crop-choice.md) · [#5955](https://github.com/DenisSergeevitch/whales2human/pull/5955) · [Plan](crop-choice/plan.md) · [Code](crop-choice/analysis.py) · [Output](crop-choice/result.txt) · The paired gain never changes across crops of 38 repeated calls in round one or 57 in round two. The full finder gains 27 of 305 and 17 of 290 against clicks alone.
+
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5735 · A tenth of the real change](next-minute-ruler/README.md) · [#5735](https://github.com/DenisSergeevitch/whales2human/pull/5735) · [Plan](next-minute-ruler/plan.md) · An audit of five next-minute tests with a second recorder. `python3 -I experiments/next-minute-ruler/check.py` needs the standard library alone and ends with `falls 1 stands 4 cannot tell 0`.
