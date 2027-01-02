@@ -1,0 +1,144 @@
+Original 100 plants 28 tapes
+Each row gives total, exactly right, always five on that subset
+all first 84 61 59
+all second 87 61 63
+all first if both 83 61 59
+all second if both 83 58 59
+all agreed 63 53 49
+all agreed errors, signed counts [(-1, 4), (1, 5), (2, 1)]
+short first 54 44 38
+short second 55 45 39
+short first if both 54 44 38
+short second if both 54 44 38
+short agreed 47 41 36
+short agreed errors, signed counts [(-1, 2), (1, 4)]
+long first 30 17 21
+long second 32 16 24
+long first if both 29 17 21
+long second if both 29 14 21
+long agreed 16 12 13
+long agreed errors, signed counts [(-1, 2), (1, 1), (2, 1)]
+Flexible cell (('long', 18), 5) n 16 probabilities from 0 197/240 41/240 1/120
+Flexible cell (('long', 24), 5) n 12 probabilities from 0 39/110 23/55 41/220 5/132 1/330
+Flexible cell (('short', 18), 4) n 5 probabilities from 0 3/5 2/5
+Flexible cell (('short', 18), 5) n 22 probabilities from 0 21/22 1/22
+Flexible cell (('short', 18), 6) n 3 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 4) n 6 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 5) n 20 probabilities from 0 9/10 1/10
+Cells, flexible 18 7
+Exact distribution from zero 0 0 161343/2420000 129599/605000 8713907/29040000 4207259/17424000 64695197/522720000 1228787/29040000 1922453/196020000 1201421/784080000 49223/313632000 7807/784080000 137/392040000 1/196020000
+Observed, attainable range, expectation and tail 10 (2, 13) 2279/528 4.316288 52457/313632000 0.00016726
+Omit one tape, excess range 3.5098684210526314 6.017045454545454
+Clear excess? True
+One per tape 28 plants 28 tapes
+Each row gives total, exactly right, always five on that subset
+all first 24 17 15
+all second 24 16 16
+all first if both 23 17 15
+all second if both 23 16 15
+all agreed 16 13 12
+all agreed errors, signed counts [(-1, 1), (1, 1), (2, 1)]
+short first 12 9 7
+short second 12 9 7
+short first if both 12 9 7
+short second if both 12 9 7
+short agreed 10 8 7
+short agreed errors, signed counts [(-1, 1), (1, 1)]
+long first 12 8 8
+long second 12 7 9
+long first if both 11 8 8
+long second if both 11 7 8
+long agreed 6 5 5
+long agreed errors, signed counts [(2, 1)]
+Flexible cell (('long', 24), 5) n 5 probabilities from 0 3/5 2/5
+Flexible cell (('short', 18), 6) n 2 probabilities from 0 1/2 1/2
+Cells, flexible 13 2
+Exact distribution from zero 0 0 3/10 1/2 1/5
+Observed, attainable range, expectation and tail 3 (2, 4) 29/10 2.9 7/10 0.7
+Changed panels 18
+Sure only 100 plants 28 tapes
+Each row gives total, exactly right, always five on that subset
+all first 72 57 50
+all second 74 55 52
+all first if both 69 55 48
+all second if both 69 52 48
+all agreed 56 49 42
+all agreed errors, signed counts [(-1, 2), (1, 4), (2, 1)]
+short first 51 42 35
+short second 49 40 34
+short first if both 49 41 34
+short second if both 49 40 34
+short agreed 43 38 32
+short agreed errors, signed counts [(-1, 2), (1, 3)]
+long first 21 15 15
+long second 25 15 18
+long first if both 20 14 14
+long second if both 20 12 14
+long agreed 13 11 10
+long agreed errors, signed counts [(1, 1), (2, 1)]
+Flexible cell (('long', 24), 5) n 12 probabilities from 0 25/44 4/11 3/44
+Flexible cell (('short', 18), 4) n 5 probabilities from 0 3/5 2/5
+Flexible cell (('short', 18), 6) n 3 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 4) n 6 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 5) n 20 probabilities from 0 9/10 1/10
+Cells, flexible 18 5
+Exact distribution from zero 0 0 3/22 272/825 6371/19800 641/3960 871/19800 119/19800 1/3300
+Observed, attainable range, expectation and tail 7 (2, 8) 11/3 3.666667 5/792 0.00631313
+Changed panels 1
+Nearest 100 plants 28 tapes
+Each row gives total, exactly right, always five on that subset
+all first 84 61 59
+all second 87 61 63
+all first if both 83 61 59
+all second if both 83 58 59
+all agreed 64 53 49
+all agreed errors, signed counts [(-5, 1), (-1, 4), (1, 5), (2, 1)]
+short first 54 44 38
+short second 55 45 39
+short first if both 54 44 38
+short second if both 54 44 38
+short agreed 47 41 36
+short agreed errors, signed counts [(-1, 2), (1, 4)]
+long first 30 17 21
+long second 32 16 24
+long first if both 29 17 21
+long second if both 29 14 21
+long agreed 17 12 13
+long agreed errors, signed counts [(-5, 1), (-1, 2), (1, 1), (2, 1)]
+Flexible cell (('long', 18), 5) n 16 probabilities from 0 197/240 41/240 1/120
+Flexible cell (('long', 24), 5) n 12 probabilities from 0 39/110 23/55 41/220 5/132 1/330
+Flexible cell (('short', 18), 4) n 5 probabilities from 0 3/5 2/5
+Flexible cell (('short', 18), 5) n 22 probabilities from 0 21/22 1/22
+Flexible cell (('short', 18), 6) n 3 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 4) n 6 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 5) n 20 probabilities from 0 9/10 1/10
+Cells, flexible 18 7
+Exact distribution from zero 0 0 0 161343/2420000 129599/605000 8713907/29040000 4207259/17424000 64695197/522720000 1228787/29040000 1922453/196020000 1201421/784080000 49223/313632000 7807/784080000 137/392040000 1/196020000
+Observed, attainable range, expectation and tail 11 (3, 14) 2807/528 5.316288 52457/313632000 0.00016726
+Exposed checks
+Keep each tape within the original strata
+Flexible cell (('long', 18), 5) n 2 probabilities from 0 1/2 1/2
+Flexible cell (('long', 24), 5) n 3 probabilities from 0 2/3 1/3
+Flexible cell (('long', 24), 5) n 3 probabilities from 0 1/2 1/3 1/6
+Flexible cell (('short', 18), 5) n 9 probabilities from 0 8/9 1/9
+Flexible cell (('short', 24), 5) n 4 probabilities from 0 1/2 1/2
+Cells, flexible 56 5
+Exact distribution from zero 0 0 0 0 0 2/27 79/324 211/648 19/81 8/81 7/324 1/648
+Observed, attainable range, expectation and tail 10 (5, 11) 64/9 7.111111 5/216 0.02314815
+Only panels both marked
+Flexible cell (('long', 18), 5) n 9 probabilities from 0 25/36 5/18 1/36
+Flexible cell (('long', 24), 5) n 12 probabilities from 0 39/110 23/55 41/220 5/132 1/330
+Flexible cell (('short', 18), 4) n 3 probabilities from 0 1/3 2/3
+Flexible cell (('short', 18), 5) n 20 probabilities from 0 19/20 1/20
+Flexible cell (('short', 18), 6) n 3 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 4) n 6 probabilities from 0 2/3 1/3
+Flexible cell (('short', 24), 5) n 18 probabilities from 0 8/9 1/9
+Cells, flexible 17 7
+Exact distribution from zero 0 0 247/8019 141001/962280 163871/601425 15981073/57736800 673367/3849120 8445163/115473600 119881/5773680 6431/1603800 29729/57736800 4799/115473600 1/534600 1/28868400
+Observed, attainable range, expectation and tail 10 (2, 13) 427/90 4.744444 64477/115473600 0.00055837
+Only panels where both were wrong 17
+Flexible cell (('long', 18), 5) n 2 probabilities from 0 1/2 1/2
+Flexible cell (('long', 24), 5) n 5 probabilities from 0 4/15 2/5 1/5 2/15
+Cells, flexible 11 2
+Exact distribution from zero 0 0 0 0 0 0 2/15 1/3 3/10 1/6 1/15
+Observed, attainable range, expectation and tail 10 (6, 10) 77/10 7.7 1/15 0.06666667
