@@ -6,8 +6,8 @@ S6,1 samples,usSEABED,"2 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,
 S9,1 samples,usSEABED,"11 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
 S3 moved,1 samples,usSEABED,"7 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
 S9 moved,1 samples,usSEABED,"4 sites, all mud, 7.0 phi",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
-S1 moved,1 samples,usSEABED; IMLGS; Deck41,"none at the listed depth of 2,148 m. All cores around its position lie at 1,010 to 1,200 m, so the archive's depth or position is wrong",within 25,1010 to 1200,,,https://pubs.usgs.gov/ds/2006/146/
-S1 moved,3 world maps,Dutkiewicz and others 2015; Diesing 2020,clay; calcareous sediment,0,,soft,yes,https://doi.org/10.1130/G36883.1
+S1 moved,1 samples,usSEABED,"3 sites, all mud, grain size 7.0 phi (set from the description)",within 25,within 30%,soft,yes,https://pubs.usgs.gov/ds/2006/146/
+S1 moved,3 world maps,Dutkiewicz and others 2015; Diesing 2020,clay; calcareous sediment,0,,soft,,https://doi.org/10.1130/G36883.1
 PHR A,1 samples,"IMLGS, dredge KK760806 station 18 RD7",weathered volcanic boulders with a crust of manganese,3.8,844,rock,yes,https://imlgs.geosamples.org/
 PHR A,2 cameras,"NOAA deep-sea coral database, dive P4-104","no notes on the ground; the dive's report has a cliff and a slope, sand over carbonate at 350 m",within 10,350 to 750,,,https://deepseacoraldata.noaa.gov/data
 PHR A,3 world maps,Dutkiewicz and others 2015; Diesing 2020,calcareous ooze; calcareous sediment,0,,soft,,https://doi.org/10.1130/G36883.1
