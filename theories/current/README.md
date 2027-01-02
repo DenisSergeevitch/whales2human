@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5802 · Double clicks before a pursuit](double-before.md) · [#5802](https://github.com/DenisSergeevitch/whales2human/pull/5802) · Same tag 22/40, Brier .2894 to .2634. Three groups with ≥3 decisions against five required. On those three alone .2415 to .2476. Other tag 3/5.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
@@ -24,6 +26,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 | What do you want to predict? | Read first |
 | --- | --- |
+| Does a double click during search predict a new pursuit? | [T-3107 follow-up](double-before.md) Only three groups had at least three same-tag opportunities, and five paired forecasts qualified. |
 | How much upward movement was already under way? | [Earlier rises](../../experiments/rise-prefix/README.md) · Seven of 18 retained half a metre, below the predicted nine. |
 | Do two whales heard hours apart share a pace, or is it one whale heard again? | [T-5600 · Candidate overlaps](two-at-once.md) · [#5600](https://github.com/DenisSergeevitch/whales2human/pull/5600) · The shared pace off eastern Canada comes back from the sound. Two whales or one: undecided. |
 | After another whale's coda, does a still tagged whale go deeper? | [T-5072 · Still listener after another whale's coda](still-listener-coda.md) · [#5072](https://github.com/DenisSergeevitch/whales2human/pull/5072) · Inconclusive: 0 scored cues, floor missed. |
