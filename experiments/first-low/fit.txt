@@ -1,0 +1,3 @@
+full training n catalogue continuation 60085 580 2246
+prevalence context_cut full_cut 0.009652992 0.031287507 0.064390777
+signature 0f1ae8c81db9c9f7da18a68bfc13f597634f809d4a8f95c29b6d826fa5672b29

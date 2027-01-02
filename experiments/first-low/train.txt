@@ -1,0 +1,3 @@
+2022 listed kept absent 3654 3654 45 ('B', 9712) ('admitted', 2073672) ('alert', 21763) ('candidate', 769341) ('files', 3609) ('label', 254) ('later', 934) ('raw', 2193708) distinct in_margin denominator 253 253 326
+2023 listed kept absent 3030 3030 27 ('B', 8895) ('admitted', 2016129) ('alert', 17542) ('candidate', 709602) ('files', 3003) ('label', 168) ('later', 704) ('raw', 2126855) distinct in_margin denominator 168 168 243
+2024 listed kept absent 2695 2695 25 ('B', 6136) ('admitted', 1479456) ('alert', 20780) ('candidate', 592685) ('files', 2670) ('label', 158) ('later', 608) ('raw', 1639373) distinct in_margin denominator 155 155 217

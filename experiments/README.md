@@ -20,6 +20,8 @@
 
 [T-5782 · Higher waves in lighter wind](../theories/failed/wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · [Plan](wind-or-waves/plan.md) · [Code](wind-or-waves/check.py). Run `python3 -IB experiments/wind-or-waves/check.py`. On 59 Gulf, 85 Pacific and 146 Atlantic disagreements the longer echo had no consistent advantage. With #5709 the Gulf pooled order flips, still dependent on one recorder.
 
+[T-3274 · One low event at six other sites](first-low/README.md) · [#5992](https://github.com/DenisSergeevitch/whales2human/pull/5992) · [Result](../theories/failed/first-low.md). Transfer of a warning from the Northeast Channel to 13 ADEON deployments.
+
 [T-5781 · Vertical turn order on hunting tracks](../theories/failed/depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · [Plan](depth-turn-order/plan.md) · Run `python3 -I experiments/depth-turn-order/turn.py` with NumPy and `python3 -I experiments/depth-turn-order/check.py` with pandas and SciPy too. Both programs agree on 203 evaluation comparisons and the near tie in 2019–20.
 
 [T-5778 · Direction on the voice scale](../theories/current/voice-weights.md) · [#5778](https://github.com/DenisSergeevitch/whales2human/pull/5778) · [Plan](voice-weights/plan.md) · [Weights, omissions and replay](voice-weights/README.md). Accounting for clarity leaves a 22.66-point long-minus-short discrepancy on 286 Hawaiian pairs.
