@@ -88,3 +88,23 @@ class TagAnnotations(unittest.TestCase):
             self.assertIn('Both tags', a['caller_warning'])
         rows[2344]['Focal'] = '0.0'
         self.assertEqual(next(serve.tag_rows(rows, pairs))['whale'], 'PINCHY')
+
+    def test_hidden_partner(self):
+        rows = {2: self.entry('sw078a', 'A', 1),
+                3: self.entry('sw078b', 'B', 2)}
+        rows[3]['ICI1'] = '0'
+        left, = serve.tag_rows(rows, {2: [3], 3: [2]})
+        self.assertIn('S19A line 3 (not displayed)', left['note'])
+        self.assertNotIn('coda-s19a-3', left['note'])
+        self.unresolved(left, 'A', 'focal')
+
+    def test_visible_and_hidden_partners(self):
+        rows = {2: self.entry('sw078a', 'A', 1),
+                3: self.entry('sw078b', 'B', 2, '0.0'),
+                4: self.entry('sw078c', 'C', 3, '0.0')}
+        rows[3]['ICI2'] = '0.1'  # Extra interval beyond the stated count.
+        first, last = serve.tag_rows(rows, {2: [3, 4], 3: [2], 4: [2]})
+        self.assertIn('S19A line 3 (not displayed)', first['note'])
+        self.assertIn(last['id'], first['note'])
+        self.assertIn(first['id'], last['note'])
+        self.assertEqual(first['whale'], 'A')
