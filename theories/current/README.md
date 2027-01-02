@@ -225,6 +225,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5048 · Can two plausible arrivals contradict one direct ray?](two-inner-arrivals.md) · @eugeneasib · [#5048](https://github.com/DenisSergeevitch/whales2human/pull/5048). Combine two interior arrival constraints on a synthetic straight line with four working channels. [Exact feasibility](../../experiments/two-inner-arrivals/exact.md) separates 19,859 possible triples from the remaining exclusions at half-sample tolerance.
 
+[T-5904 · Clock precision for ten stable restarts](restart-grid.md) · [#5904](https://github.com/DenisSergeevitch/whales2human/pull/5904) · At most seven restarts on 241a and one on 241b. Both classes can reach ten only through ±18.960 s, or ±15.835 s with the 241a exposure screen.
+
 [T-5391 · When can a clock alarm protect event order?](reset-alarm.md) · @eugeneasib with Codex · [#5391](https://github.com/DenisSergeevitch/whales2human/pull/5391). An uncertain reading can rule out some orders even when it cannot rule out a large reset. Nearby site identification still falls short. [Replay](../../experiments/reset-alarm/README.md).
 
 [T-4950 · Can a pulse screen ignore gap order?](rhythm-fold.md) · @eugeneasib · [#4950](https://github.com/DenisSergeevitch/whales2human/pull/4950) · On one synthetic pair the same backgrounds survived in both orders, with a loss of sensitivity. Another pair broke the symmetry.
