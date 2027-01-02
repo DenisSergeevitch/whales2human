@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5942 · Revised votes changed none of 373 two-reader decisions on planted picture candidates](picture-advice.md) · [#5942](https://github.com/DenisSergeevitch/whales2human/pull/5942) · Adding only unanimous votes to the program recovered one extra true click and added one false mark, both before and after revision. A single-vote rule gained one more false mark after revision. Randomize access to advice on matched unseen images and retain a complete ledger of planted targets, including those without an image.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
