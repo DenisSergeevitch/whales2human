@@ -24,6 +24,8 @@
 
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5682](https://github.com/DenisSergeevitch/whales2human/pull/5682) · No discovery changed. [T-1079 · Movement rotations](experiments/bout-rotations/README.md) finds 39 of 76 exchanges in which every nonzero rotation crosses a recorded boundary. The original movement test remains retired.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5847](https://github.com/DenisSergeevitch/whales2human/pull/5847) · No discovery changed. [T-5847](theories/current/adeon-loudest.md) · A match in 14/17, all trains in 7/17. Loudest gained 0.548 ms on 13 files in nine groups, meeting the descriptive rule. Omitting long Blake spacings gave −0.009 ms. Two unusually long quieter readings dominate the mean. Close matches were 60.2% versus 60.9%. The adjacent recordings cannot assign an individual or test a listener.
+
 2027-01-02 · @ComradeLV with OpenAI Codex · [#5683](https://github.com/DenisSergeevitch/whales2human/pull/5683) · No discovery changed. [T-5209 · Paired annotations](tools/coda-library/README.md) distinguishes two omitted source rows from available library entries.
 
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5545](https://github.com/DenisSergeevitch/whales2human/pull/5545) · Row of [T-2273](discoveries/pace-by-day.md) qualified: the condition "if their clocks are right" goes, because [earthquakes confirm](experiments/quake-clock/README.md) UTC at stations 13, 16 and 17 in a planned test. No finding added and the progress bar is unchanged.

@@ -31,6 +31,8 @@
 
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
+[T-5847 · Fourteen of 17 recordings have a matching train. Two long readings drive the loudest train’s advantage](../theories/current/adeon-loudest.md) · [#5847](https://github.com/DenisSergeevitch/whales2human/pull/5847) · [Plan](adeon-loudest/plan.md) · [Program](adeon-loudest/analysis.py) · [Output](adeon-loudest/result.txt). A match in 14/17, all trains in 7/17. Loudest gained 0.548 ms on 13 files in nine groups, meeting the descriptive rule. Omitting long Blake spacings gave −0.009 ms.
+
 [T-5480 · Timing of a rise forecast](rise-placement/README.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · [Plan](rise-placement/plan.md) · Two standard-library calculations agree on 194 decisions. The gain reverses without 31 March.
 
 [T-5660 · Four receivers and a delayed emitter](../theories/failed/path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · [Plan](path-pairs/plan.md) · [Replay](../theories/failed/path-pairs.md#replay).
