@@ -41172,7 +41172,7 @@ python3 -I experiments/pacific-fast-start/score.py experiments/pacific-fast-star
 python3 -I experiments/pacific-fast-start/surface_score.py experiments/pacific-fast-start
 python3 -I experiments/pacific-fast-start/compare.py experiments/pacific-fast-start
 python3 -I experiments/pacific-fast-start/afterwards.py experiments/pacific-fast-start
-python3 -I experiments/pacific-fast-start/floor.py          # floor.txt, added for #NNNN
+python3 -I experiments/pacific-fast-start/floor.py          # floor.txt, added for #5826
 ```
 
 Expect [score.txt](pacific-fast-start/score.txt): 1 of 18 after fast starts, 5 of 42 after slower ones, DOES NOT CARRY OVER. And [surface_score.txt](pacific-fast-start/surface_score.txt): 1 of about 63 and 2 of about 76, ratio 0.60, limits 0.03 to 9.9 (0.08 to 4.51 if the totals were known), UNDECIDED. The planned counts stay as they were made. The correction found by the review, 4 of 42, is in part 5 of [afterwards.txt](pacific-fast-start/afterwards.txt).
