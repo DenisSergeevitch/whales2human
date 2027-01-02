@@ -1,0 +1,37 @@
+slows at the end, 7 to 10 clicks
+  Blake Escarpment: 95 of 206 = 46.1 of 100 (33.3 to 55.4 with the dates drawn again), on 18 of 42 dates; middle gap of these 132 ms; with a middle gap of 90 ms or more 94 of 188
+  Blake Plateau: 9 of 31 = 29.0 of 100 (0.0 to 30.0 with the dates drawn again), on 1 of 2 dates; middle gap of these 140 ms; with a middle gap of 90 ms or more 9 of 31
+  Ladd Seamount: 17 of 103 = 16.5 of 100 (6.4 to 28.9 with the dates drawn again), on 7 of 11 dates; middle gap of these 80 ms; with a middle gap of 90 ms or more 6 of 70
+  Gulf of Mexico: 107 of 1129 = 9.5 of 100 (6.7 to 12.4 with the dates drawn again), on 33 of 96 dates; middle gap of these 80 ms; with a middle gap of 90 ms or more 45 of 627
+  Pearl and Hermes Reef A: 6 of 582 = 1.0 of 100 (0.0 to 4.1 with the dates drawn again), on 3 of 8 dates; middle gap of these 129 ms; with a middle gap of 90 ms or more 4 of 435
+  Pearl and Hermes Reef B: 175 of 1303 = 13.4 of 100 (10.6 to 15.7 with the dates drawn again), on 26 of 35 dates; middle gap of these 78 ms; with a middle gap of 90 ms or more 61 of 789
+  Kona, Hawaii: 0 of 16 = 0.0 of 100 (0.0 to 0.0 with the dates drawn again), on 0 of 10 dates; middle gap of these 0 ms; with a middle gap of 90 ms or more 0 of 7
+  Blake Escarpment, calls of T-3312: 130 of 264 = 49.2 of 100 (42.5 to 55.6 with the dates drawn again), on 24 of 34 dates; middle gap of these 141 ms; with a middle gap of 90 ms or more 130 of 252
+  Dominica, clan EC1: 98 of 849 = 11.5 of 100 (7.4 to 16.9 with the dates drawn again), on 33 of 66 dates; middle gap of these 42 ms; with a middle gap of 90 ms or more 2 of 354
+  Dominica, clan EC2: 3 of 121 = 2.5 of 100 (0.0 to 6.0 with the dates drawn again), on 2 of 6 dates; middle gap of these 68 ms; with a middle gap of 90 ms or more 1 of 111
+gets faster, 6 to 6 clicks
+  Blake Escarpment: 1 of 35 = 2.9 of 100 (0.0 to 11.1 with the dates drawn again), on 1 of 21 dates; middle gap of these 62 ms; with a middle gap of 90 ms or more 0 of 30
+  Ladd Seamount: 0 of 25 = 0.0 of 100 (0.0 to 0.0 with the dates drawn again), on 0 of 6 dates; middle gap of these 0 ms; with a middle gap of 90 ms or more 0 of 22
+  Gulf of Mexico: 320 of 936 = 34.2 of 100 (17.7 to 50.8 with the dates drawn again), on 31 of 80 dates; middle gap of these 98 ms; with a middle gap of 90 ms or more 242 of 717
+  Pearl and Hermes Reef A: 6 of 110 = 5.5 of 100 (0.0 to 8.2 with the dates drawn again), on 1 of 5 dates; middle gap of these 83 ms; with a middle gap of 90 ms or more 2 of 87
+  Pearl and Hermes Reef B: 7 of 498 = 1.4 of 100 (0.3 to 3.2 with the dates drawn again), on 4 of 31 dates; middle gap of these 97 ms; with a middle gap of 90 ms or more 6 of 397
+  Blake Escarpment, calls of T-3312: 0 of 66 = 0.0 of 100 (0.0 to 0.0 with the dates drawn again), on 0 of 22 dates; middle gap of these 0 ms; with a middle gap of 90 ms or more 0 of 65
+  Dominica, clan EC1: 40 of 350 = 11.4 of 100 (5.8 to 17.8 with the dates drawn again), on 16 of 58 dates; middle gap of these 88 ms; with a middle gap of 90 ms or more 20 of 193
+  Dominica, clan EC2: 0 of 75 = 0.0 of 100 (0.0 to 0.0 with the dates drawn again), on 0 of 6 dates; middle gap of these 0 ms; with a middle gap of 90 ms or more 0 of 70
+even, pause, one more, 5 to 7 clicks
+  Blake Escarpment: 6 of 94 = 6.4 of 100 (0.0 to 11.8 with the dates drawn again), on 3 of 34 dates; middle gap of these 160 ms; with a middle gap of 90 ms or more 6 of 83
+  Blake Plateau: 2 of 20 = 10.0 of 100 (0.0 to 10.5 with the dates drawn again), on 1 of 2 dates; middle gap of these 162 ms; with a middle gap of 90 ms or more 2 of 20
+  Ladd Seamount: 1 of 71 = 1.4 of 100 (0.0 to 3.7 with the dates drawn again), on 1 of 8 dates; middle gap of these 150 ms; with a middle gap of 90 ms or more 1 of 60
+  Gulf of Mexico: 91 of 3337 = 2.7 of 100 (1.1 to 5.1 with the dates drawn again), on 23 of 105 dates; middle gap of these 167 ms; with a middle gap of 90 ms or more 89 of 2277
+  Pearl and Hermes Reef A: 2 of 287 = 0.7 of 100 (0.0 to 4.0 with the dates drawn again), on 2 of 8 dates; middle gap of these 176 ms; with a middle gap of 90 ms or more 2 of 233
+  Pearl and Hermes Reef B: 15 of 1531 = 1.0 of 100 (0.6 to 1.4 with the dates drawn again), on 9 of 34 dates; middle gap of these 158 ms; with a middle gap of 90 ms or more 13 of 1187
+  Kona, Hawaii: 0 of 51 = 0.0 of 100 (0.0 to 0.0 with the dates drawn again), on 0 of 19 dates; middle gap of these 0 ms; with a middle gap of 90 ms or more 0 of 33
+  Blake Escarpment, calls of T-3312: 14 of 208 = 6.7 of 100 (3.1 to 10.3 with the dates drawn again), on 9 of 34 dates; middle gap of these 165 ms; with a middle gap of 90 ms or more 14 of 203
+  Dominica, clan EC1: 1 of 6402 = 0.0 of 100 (0.0 to 0.1 with the dates drawn again), on 1 of 88 dates; middle gap of these 82 ms; with a middle gap of 90 ms or more 0 of 4658
+  Dominica, clan EC2: 0 of 810 = 0.0 of 100 (0.0 to 0.0 with the dates drawn again), on 0 of 6 dates; middle gap of these 0 ms; with a middle gap of 90 ms or more 0 of 797
+slows at the end, Blake Escarpment: in 3 of 95 the third last gap, too, lies outside 1.35 times
+gets faster, Gulf: 5 of 320 have a small step up before the smallest gap
+Blake Escarpment, slows at the end, 7 clicks, 10 codas, middle gaps in ms: 149 138 139 151 166 270
+Blake Escarpment, slows at the end, 8 clicks, 29 codas, middle gaps in ms: 135 136 134 135 144 173 273
+Blake Escarpment, slows at the end, 9 clicks, 33 codas, middle gaps in ms: 124 122 126 130 132 140 172 275
+Blake Escarpment, slows at the end, 10 clicks, 23 codas, middle gaps in ms: 111 106 108 110 112 114 122 148 231

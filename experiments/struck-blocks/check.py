@@ -34,6 +34,10 @@ FROM x JOIN a USING(card) JOIN b USING(card) WHERE kind='fresh';
 first = {(k,a):t for k,a,t in db.execute("""
 SELECT block, label, MIN(t) FROM classified
 GROUP BY block,label HAVING label <> 'D'""")}
+if len(sys.argv) == 3:
+    with (Path(sys.argv[2]) / "screen.csv").open() as f:
+        eligible = {int(row["block"]) for row in csv.DictReader(f) if row["out"] == "0"}
+    first = {k: t for k, t in first.items() if k[0] in eligible}
 assert first == result["first"]
 
 # Fit via augmented rows. Compute squared distances by whitening and choose

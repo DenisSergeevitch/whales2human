@@ -16,7 +16,26 @@ for line in Path(__file__).with_name("inputs.sha256").read_text().splitlines():
     assert hashlib.sha256(body).hexdigest() == digest, name
 
 
+MENDED = Path(sys.argv[2]) if len(sys.argv) == 3 else None
+OUT = set()
+if MENDED:
+    for name, pin in {
+        "call-moments-mended.csv.gz": "d89327ce5922987b9a2d08ca85b8baa050f604c3f21f8fe9ce6caecd00358ff5",
+        "pool-moments-mended.csv.gz": "2174e5c91d0c912387911a5e651fcb081cbd65234f371de2ae80490ab470c32f",
+        "screen.csv": "5cc1bc4de52985cb88aafb053dfe278aaaaa101271d2b75116f3b0bce1a7e476",
+    }.items():
+        assert hashlib.sha256((MENDED / name).read_bytes()).hexdigest() == pin
+    with (MENDED / "screen.csv").open() as handle:
+        OUT = {int(r["block"]) for r in csv.DictReader(handle) if r["out"] == "1"}
+    assert len(OUT) == 97
+LINE, HALF = (65, 33) if MENDED else (30, 30)
+
+
 def rows(f):
+    if MENDED and f.endswith("-moments.csv.gz"):
+        with gzip.open(MENDED / f.replace(".csv.gz", "-mended.csv.gz"), "rt") as handle:
+            yield from csv.DictReader(handle)
+        return
     with (gzip.open if f.endswith(".gz") else open)(BASE/f, "rt") as handle:
         yield from csv.DictReader(handle)
 
@@ -41,9 +60,15 @@ for r in rows("cards-key.csv"):
         count = sum(v[c] == "call" for v in votes)
         marks[int(r["block"])].append((float(r["at"]), "R?A"[count]))
 assert len(marks) == 95 and sum(map(len, marks.values())) == 194
+if MENDED:
+    marks = {k: v for k, v in marks.items() if k not in OUT}
+    print("retained blocks, cards", len(marks), sum(map(len, marks.values())))
 first = {(k, a):min(t for t, b in z if a == b)
          for k, z in marks.items() for a in "AR" if any(b == a for _, b in z)}
-assert Counter(a for k, a in first) == {"A":66, "R":37}
+if MENDED:
+    print("first A and R", *(sum(a == x for k, a in first) for x in "AR"))
+else:
+    assert Counter(a for k, a in first) == {"A":66, "R":37}
 
 # Decode all forward rows for selected blocks. A step is 15 s, a bin is four
 # delay samples. Segment boundaries can occur in the middle of a unit.
@@ -77,12 +102,12 @@ def sound(k, at):
     h -= at
     def net(mask):
         return np.sign(w[mask][abs(w[mask]) >= 3]).sum()/(mask.sum()+12)
-    early = (t > -900) & (t <= -30)
+    early = (t > -900) & (t <= -LINE)
     up = early & (w <= -3)
     later = (t > 360) & (t <= 1080)
-    last3 = (h >= -180) & (h+30 <= -30)
+    last3 = (h >= -180) & (h+30 <= -HALF)
     x = [net(early), net((t > -2190) & (t <= -900)),
-         np.log1p(((t > -360) & (t <= -30)).sum()),
+         np.log1p(((t > -360) & (t <= -LINE)).sum()),
          np.log1p(((t > -720) & (t <= -360)).sum()),
          np.log1p((up & ((j+.5)*4000/(197368//4//12) <= 120)).sum()),
          np.log1p(loud[last3].sum()), np.log1p(c[(h >= -900) & (h+30 <= -180)].sum()),
@@ -131,7 +156,8 @@ def match(s):
 
 S = {(k, a):sound(k, t) for (k, a), t in sorted(first.items())}
 test = [v for v in rows("call-moments.csv.gz") if v["kind"] == "fresh"]
-assert len(test) == 66
+assert len(test) == (52 if MENDED else 66)
+assert {int(r["number"]) for r in test} == {k for k, a in first if a == "A"}
 for r in test:
     p, t, a, x, y, later = S[int(r["number"]), "A"]
     assert (p, a, len(later)) == (r["place"], int(r["ascent"]), int(r["lines"]))
@@ -139,12 +165,15 @@ for r in test:
     np.testing.assert_allclose(x[:7], vec(r)[:7], rtol=0, atol=.000006)
     # Half-minute noise is archived at four decimals, card features at five.
     assert abs(x[7]-vec(r)[7]) <= .000056
-print("66 accepted, times, outcomes, line counts and eight features verified")
+print(len(test), "accepted, times, outcomes, line counts and eight features verified")
 matched = {key:r for key, s in S.items() if (r := match(s)) is not None}
 for a, n, d in [("A", 57, .098), ("R", 27, .097)]:
     vals = [v[1] for key, v in matched.items() if key[1] == a]
     print(a, len(vals), round(np.mean(vals), 6))
-    assert len(vals) == n and abs(np.mean(vals)-d) < .003
+    if not MENDED:
+        assert len(vals) == n and abs(np.mean(vals)-d) < .003
+    elif a == "A":
+        assert len(vals) == 42 and abs(np.mean(vals)-.100) < .003
 
 
 def overlaps(panel):
