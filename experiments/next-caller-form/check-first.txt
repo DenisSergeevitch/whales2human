@@ -1,0 +1,10 @@
+planned:
+  3621 codas, changed 0.6183 · forecast 0.6033, inside one caller and recording 0.5491 (0.5284 to 0.5698), without one day 0.5456 to 0.5545
+  long codas 282 at 0.5709, 281 at 0.3843, inside 0.0302 (-0.2313 to 0.2917), without one day -0.0277 to 0.1277, 42 callers
+strict:
+  3141 codas, changed 0.6377 · forecast 0.5823, inside one caller and recording 0.5372 (0.5126 to 0.5619), without one day 0.5328 to 0.5425
+  long codas 247 at 0.6316, 247 at 0.4494, inside 0.0529 (-0.1794 to 0.2853), without one day -0.0075 to 0.1320, 33 callers
+turned, forecast: 100 tables, mean 0.5985, 0.5695 to 0.6188, as much as the real 0.6033 in 34
+turned, forecast inside: 100 tables, mean 0.5200, 0.4877 to 0.5454, as much as the real 0.5491 in 0
+turned, long codas: 100 tables, mean 0.2029, 0.1160 to 0.3037, as much as the real 0.1866 in 67
+turned, long codas inside: 100 tables, mean -0.0080, -0.1687 to 0.1566, as much as the real 0.0302 in 27
