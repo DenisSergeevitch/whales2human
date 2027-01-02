@@ -1,6 +1,6 @@
 # Reproduce the findings
 
-[T-1762 / T-635 · Conditional cyclic order](coda-cyclic-order/README.md) · [#<PR_NUMBER>](https://github.com/DenisSergeevitch/whales2human/pull/<PR_NUMBER>) · 0.6702 and 0.0697 bits C4 over arbitrary same-gap permutations in held dates of separate archived corpora; chronological model stronger in both. [Plan](coda-cyclic-order/protocol/CYCLIC-ORDER.md) · [Replay](coda-cyclic-order/replay.py). Retrospective method-only check.
+[T-1762 / T-635 · Conditional cyclic order](coda-cyclic-order/README.md) · [#5818](https://github.com/DenisSergeevitch/whales2human/pull/5818) · 0.6702 and 0.0697 bits C4 over arbitrary same-gap permutations in held dates of separate archived corpora; chronological model stronger in both. [Plan](coda-cyclic-order/protocol/CYCLIC-ORDER.md) · [Replay](coda-cyclic-order/replay.py). Retrospective method-only check.
 
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
