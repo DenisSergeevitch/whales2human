@@ -1,0 +1,19 @@
+date, linked, hits at 10 / 50 / 100 ms, hits issued by t+250 at 10 ms
+2023-12-01 24 15 0 0 0
+2023-12-07 18 3 3 3 0
+2023-12-15 129 78 64 28 2
+dates 2023-12-01 2023-12-07 2023-12-15 comparison previous 493/4644
+five points last and next (ms), gains (fractions of attempts) 90.7500 90.8125 233/4644 221/4644
+positive last and next (ms), gains (fractions of attempts) 109.7500 109.8125 5/4644 -1/108
+dates 2023-12-07 2023-12-15 comparison previous 91/774
+five points last and next (ms), gains (fractions of attempts) 109.6875 109.7500 91/1548 67/1548
+positive last and next (ms), gains (fractions of attempts) 207.0000 207.0625 19/1548 -2/129
+dates 2023-12-01 2023-12-15 comparison previous 107/1032
+five points last and next (ms), gains (fractions of attempts) 90.6875 90.7500 53/1032 49/1032
+positive last and next (ms), gains (fractions of attempts) 109.5625 109.6250 1/1032 -1/344
+dates 2023-12-01 2023-12-07 comparison last 7/72
+five points last and next (ms), gains (fractions of attempts) 41.6875 41.7500 5/72 7/144
+positive last and next (ms), gains (fractions of attempts) 43.6250 43.6875 1/144 -1/72
+reason, day, target, fourth, witness, issue, proposed, Top
+error 2023-12-07 A 1510580 B 1521470 1522388 1522535
+lead 2023-12-15 B 1601905 D 1612267 1613468 1612726

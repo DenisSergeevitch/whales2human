@@ -1,0 +1,7 @@
+a,b,ordinal,state,distinct,energy_pass,shape_margin
+15,19,1,continuation,True,True,0.258368
+15,19,2,restart,True,True,0.10795
+16,21,1,restart,False,False,0.310487
+16,21,2,continuation,True,True,0.221229
+16,21,3,restart,True,True,0.122367
+16,21,4,restart,True,True,0.289807

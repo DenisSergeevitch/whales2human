@@ -1,0 +1,11 @@
+# Does one earlier comparison per encounter tell the same story?
+
+2 January 2027 · @maximlafe with Codex · Exploratory stress test. The [finer run](finer.txt) reached 14 vs 6.626 in 49 of 73 T-4386 encounters, 9 vs 4.818 excluding shared dates, 2 vs 2.528 also excluding prior opening. The upper tail on 49 fell from .0327 to .00062 with the same 14 target starts. With k eligible shifts the draw includes the call with probability 1/(k+1), which can become small merely by adding nearly identical shifts. This needs a fixed-weight check before interpreting the lead. A full rising list can include distant echoes unrelated to surfacing.
+
+Use the [extension](EXTENSION.md) panels, exclusions and complete pieces at 5 s spacing, 180 s tolerance. Add new without opened calls alone for diagnosis. For each eligible encounter:
+
+1. Keep the mean over all eligible earlier times. Sum target count minus this mean by UTC date of the call clock. Give each date one sign, enumerate the fraction of equally likely sign choices whose sum is at least the observed sum (inclusive, exact fractions). Also report the range after omitting one date. This is a symmetry reference only, as the earlier observations can differ systematically.
+2. Select a single earlier time minimizing absolute age difference, then absolute difference of log rates from [the first plan](PLAN.md), then shortest shift. Recompute log rates with the count of all centers in (m−1830,m−30] and the share with way ≤−0.3 in (m−930,m−30] dividing by the late count plus three, rounded to four places as in the original exports. Repeat after restricting alternatives to rates within a factor 1.5 of the target. Give the same date reference for both.
+3. On T-4386 new also require ms ≤120 for rises (Gulf near-surface rule applied to the complete pieces, all centers still contribute to activity). Keep the original three exclusions used for new. Check the effect of this rule on coverage.
+
+Do not upgrade the original verdict. Treat the full-list lead as robust to activity and time density only if the positive excess and date tail ≤.05 survive both single-control checks and at least 40 encounters remain on new in each. Show the restricted subsets regardless of size. No new recordings. Independently recount the grid and the reference tails.

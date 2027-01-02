@@ -1,0 +1,72 @@
+candidate, fused, separate, limit 0.9296050071716309 0.6491556763648987 0.6491556167602539 0.6491556667774459
+native agrees with fused including the two trailing draws
+changed samples 9614 of 32768
+wave 0 d21a77e1e9e7cd12 d21a77e1e9e7cd12
+wave 1 f5167585b35a7f58 f5167585b35a7f58
+wave 2 15c7936a829d49a1 15c7936a829d49a1
+wave 3 ab51f565b0ecd878 ab51f565b0ecd878
+wave 4 026b18f40da0580d 026b18f40da0580d
+wave 5 66f673dda9dc84c8 5f2b1781cf81b1cc
+wave 6 7802e31cdaedd2c4 7802e31cdaedd2c4
+wave 7 d0ad09a60aac2a41 d0ad09a60aac2a41
+wave 8 954af3c97b18c3c1 954af3c97b18c3c1
+raw changes 23 rows [15916 15917]
+column  raw fused, separate  integer fused, separate
+0 af43e9792b18b1db 07bc18942717b910 258d63ecc743da78 258d63ecc743da78
+1 4e7d8abf8aeecaba bc477234f208e496 26d72d8f17c90a4a 26d72d8f17c90a4a
+2 65a7951ac7c05f62 3ddb8243aae12697 ab450a1ce82c921f fcfd13e4464e94b5
+3 85cfddaead28a469 d14f22e683a3bbf6 940e57a9568f255d e27b300dc625112f
+4 dffa7125217ccea9 ab109f1c7ad9ea56 ff23f823c3dedeb0 ff23f823c3dedeb0
+5 bb56ea7e25b60e03 f83f188d32ce6231 cc5e313db26a77cf cc5e313db26a77cf
+6 af96ef3c5530fb2f 9d3d536b29818897 03deefb3bee3a21a 03deefb3bee3a21a
+7 6047e17fbd1cd2f1 5d6e1a1f864e093a 09e83873f1804c67 09e83873f1804c67
+8 3dc310bec8412dc4 f50ad9ccaae7c664 b9050e8a9fff212f b9050e8a9fff212f
+9 809756eeaa1e3a69 89407f87582927f8 4cf4ca37669c87e1 4cf4ca37669c87e1
+10 ebf8a5c59bc43061 e8395a436e8dad15 d803bd6859bfc166 d803bd6859bfc166
+11 9aa6ae96a4c227fd 2a390a61116c22a7 12f6397cb8ecfd99 8f49d315b95efa8a
+different integer at 15917 2 from 2.7284326553344727 2.4582412242889404
+different integer at 15917 3 from 2.3798182010650635 3.128603935241699
+different integer at 15917 11 from 7.801145018474017 9.51899214522867
+fit, score, detector, mask, lost, gained vs native / 27000
+fused fused S 4b7005311b9fbb93 0 0
+fused fused X 4cc7e6988367e64d 0 0
+fused fused union 3ed4eafdd5bd9f75 0 0
+separate fused S a8c08ef297afff8e 16 62
+separate fused X 40540ba1bdc7718c 47 54
+separate fused union 12c85742c5963950 43 67
+fused separate S c08393896702f5e5 0 1
+fused separate X 4cc7e6988367e64d 0 0
+fused separate union 3ed4eafdd5bd9f75 0 0
+separate separate S 2eb247b49d9cf013 16 63
+separate separate X 40540ba1bdc7718c 47 54
+separate separate union 12c85742c5963950 43 67
+panel, fit, detector, mask, reference match, lost, gained, FP, misses
+score inputs N d5da26c3d62d21f9
+N fused S 13ff1a08065395db False 0 0 1925 2982
+N fused X d119147691b8c8ab False 0 0 1941 2795
+N fused union 789b517eb51613b9 - 0 0 2630 2123
+N separate S 3accc54dc4004a7e False 13 122 1979 2927
+N separate X f9b420bc59e93d7e True 92 160 1975 2761
+N separate union faab32792e81f1e6 - 53 137 2673 2082
+score inputs V 19a20f51b2f2b2f7
+V fused S da392447bfdb3077 False 0 0 2028 2877
+V fused X 1acaa55fb35c6ed2 False 0 0 3650 1286
+V fused union 1309a23ab61bd65f - 0 0 3886 1045
+V separate S 2bf286a38d64b81e False 26 131 2073 2817
+V separate X e2b569908ac930a1 True 66 270 3749 1181
+V separate union 4beb343c1a1b9a6b - 52 244 3988 955
+row, neighbor, difference before adding 4576 4577 -2.384185791015625e-07
+row, neighbor, difference before adding 26719 26718 -4.76837158203125e-07
+path, row, tag, S, X, matches, union FP, misses, flips vs same path, flips vs fused
+fused 4576 T 4b7005311b9fbb93 4cc7e6988367e64d False False - - - -
+fused 4576 N 13ff1a08065395db d119147691b8c8ab False False 2630 2123 0 0
+fused 4576 V da392447bfdb3077 1acaa55fb35c6ed2 False False 3886 1045 0 0
+fused 26719 T 8e565a8bfa7eea5a 4cc7e6988367e64d False False - - - -
+fused 26719 N 74dcb524ee8557d3 d119147691b8c8ab False False 2632 2118 41 41
+fused 26719 V 0b1f590fbc5efdae 1acaa55fb35c6ed2 False False 3881 1047 17 17
+separate 4576 T 2eb247b49d9cf013 40540ba1bdc7718c False True - - - -
+separate 4576 N 3accc54dc4004a7e f9b420bc59e93d7e False True 2673 2082 0 190
+separate 4576 V 2bf286a38d64b81e e2b569908ac930a1 False True 3988 955 0 296
+separate 26719 T 2476d63efa54a616 40540ba1bdc7718c True True - - - -
+separate 26719 N 38c3dd67d6cb024c f9b420bc59e93d7e True True 2640 2117 112 164
+separate 26719 V c60c34889248d555 e2b569908ac930a1 True True 3975 960 46 276

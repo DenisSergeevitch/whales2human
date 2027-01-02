@@ -1,0 +1,49 @@
+support 182 shift 0 retained 0 of 1
+support 186 shift 0 retained 18 of 18
+support 259 shift 0 retained 16 of 17
+support 241 shift 0 retained 10 of 11
+current restarts 7 conflicts 1 C=0.178744479 F=0.146610996 U=0.169613091 C-U=+0.009131388
+  both signs rows=10 mutable=5 masks=6 ge=1 actual=0.032133483 low=0.003096877 mean=0.015864096 high=0.032133483
+prior restarts 7 conflicts 1 C=0.207000638 F=0.178557804 U=0.191583508 C-U=+0.015417129
+  both signs rows=10 mutable=7 masks=20 ge=1 actual=0.028442833 low=-0.001743562 mean=0.011468666 high=0.028442833
+B step sign changes 3
+forecast=current match=current rows=10 mutable=5 masks=6 ge=1 actual=0.032133483 low=0.003096877 mean=0.015864096 high=0.032133483
+forecast=current match=prior rows=10 mutable=7 masks=20 ge=1 actual=0.032133483 low=-0.010047135 mean=0.008986606 high=0.032133483
+forecast=current match=joint rows=10 mutable=5 masks=6 ge=1 actual=0.032133483 low=0.003096877 mean=0.015864096 high=0.032133483
+current omit=1 rows=9 mutable=5 masks=6 ge=1 actual=0.023653536 low=-0.005383070 mean=0.007384150 high=0.023653536
+current omit=2 rows=8 mutable=4 masks=4 ge=1 actual=0.042789800 low=0.007945873 mean=0.025367836 high=0.042789800
+current omit=3 rows=7 mutable=5 masks=6 ge=1 actual=0.034907260 low=0.000063333 mean=0.015383996 high=0.034907260
+current omit=4 rows=9 mutable=3 masks=3 ge=1 actual=0.027617194 low=0.013120131 mean=0.018267362 high=0.027617194
+current omit=5 rows=8 mutable=2 masks=2 ge=1 actual=0.030237092 low=0.004803512 mean=0.017520302 high=0.030237092
+current omit=6 rows=9 mutable=3 masks=3 ge=1 actual=0.031939369 low=0.017442306 mean=0.022589537 high=0.031939369
+forecast=prior match=current rows=10 mutable=5 masks=6 ge=1 actual=0.028442833 low=0.003214054 mean=0.013683504 high=0.028442833
+forecast=prior match=prior rows=10 mutable=7 masks=20 ge=1 actual=0.028442833 low=-0.001743562 mean=0.011468666 high=0.028442833
+forecast=prior match=joint rows=10 mutable=5 masks=6 ge=1 actual=0.028442833 low=0.003214054 mean=0.013683504 high=0.028442833
+prior omit=1 rows=9 mutable=5 masks=10 ge=1 actual=0.022669168 low=-0.002559611 mean=0.008173809 high=0.022669168
+prior omit=2 rows=8 mutable=4 masks=6 ge=1 actual=0.037983208 low=0.007708673 mean=0.022845940 high=0.037983208
+prior omit=3 rows=7 mutable=7 masks=20 ge=1 actual=0.031527985 low=-0.008661783 mean=0.009175937 high=0.031527985
+prior omit=4 rows=9 mutable=6 masks=12 ge=1 actual=0.024104775 low=-0.008571708 mean=0.007766534 high=0.024104775
+prior omit=5 rows=8 mutable=5 masks=6 ge=1 actual=0.023213757 low=0.002956875 mean=0.011600300 high=0.023213757
+prior omit=6 rows=9 mutable=6 masks=8 ge=1 actual=0.027337741 low=0.003085114 mean=0.011341564 high=0.027337741
+support 241 shift -1 retained 10 of 11
+current restarts 7 conflicts 1 C=0.178664409 F=0.146527776 U=0.169580133 C-U=+0.009084276
+  both signs rows=10 mutable=5 masks=6 ge=1 actual=0.032136634 low=0.003041105 mean=0.015835188 high=0.032136634
+prior restarts 7 conflicts 1 C=0.206679678 F=0.178225946 U=0.191503173 C-U=+0.015176505
+  both signs rows=10 mutable=7 masks=20 ge=1 actual=0.028453732 low=-0.001968310 mean=0.011343859 high=0.028453732
+support 241 shift 1 retained 11 of 12
+current restarts 8 conflicts 1 C=0.163329049 F=0.130080798 U=0.149539060 C-U=+0.013789989
+  both signs rows=11 mutable=6 masks=8 ge=1 actual=0.033248251 low=0.008231430 mean=0.018369281 high=0.033248251
+prior restarts 8 conflicts 1 C=0.190887693 F=0.159935173 U=0.169748286 C-U=+0.021139407
+  both signs rows=11 mutable=8 masks=30 ge=1 actual=0.030952520 low=0.004225503 mean=0.014680363 high=0.030952520
+support 241 shift -20 retained 10 of 13
+current restarts 7 conflicts 0 C=0.228558037 F=0.210367126 U=0.193511038 C-U=+0.035046999
+  both signs rows=10 mutable=3 masks=3 ge=3 actual=0.018190912 low=0.018190912 mean=0.024866004 high=0.033695697
+prior restarts 7 conflicts 0 C=0.222563957 F=0.207883916 U=0.191491284 C-U=+0.031072674
+  both signs rows=10 mutable=0 masks=1 ge=1 actual=0.014680041 low=0.014680041 mean=0.014680041 high=0.014680041
+support 241 shift 20 retained 14 of 15
+current restarts 9 conflicts 1 C=0.249893753 F=0.259594937 U=0.240060722 C-U=+0.009833031
+  both signs rows=14 mutable=7 masks=20 ge=15 actual=-0.009701184 low=-0.020604567 mean=-0.004890563 high=0.011091672
+prior restarts 9 conflicts 1 C=0.296669425 F=0.310017902 U=0.278477266 C-U=+0.018192158
+  both signs rows=14 mutable=7 masks=20 ge=18 actual=-0.013348478 low=-0.018118527 mean=-0.003325065 high=0.012074579
+positive at 0 and +/-1 s True
+Independent feature joins, QR forecasts and allocation counts agree.

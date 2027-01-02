@@ -6,6 +6,8 @@ lower squared probability error. A regular restart on the other tag also
 fell short of five extra endings per hundred in nearby comparisons.
 This tests marked boundaries, not whether one animal heard another.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) the whale's own history forecasts better on 1 July only. On 5 July the raised rule is better by 0.0011, where it was worse by 0.00007. In 20 copies that lack as many trains drawn by lot 5 July turns 15 times, and in 20 more that keep the doubtful ones nine times. So that date was too close to call. The increase stays retired ([T-5512](../../experiments/norway-trains/README.md)).
+
 @Oyshoboy with OpenAI Codex, study 6 of 10. Codex designed, scored and
 independently recounted the windows. [Plan](plan.md) frozen at
 a38f2eb2d9d9bbb132980a3cd02759e6fca0e41f. One exploratory prediction,
