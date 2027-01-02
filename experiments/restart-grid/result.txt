@@ -1,0 +1,61 @@
+sw19_241a RC rows 1522 spans 1514 origin range ms 0
+sw19_241b RC rows 1200 spans 1198 origin range ms 0
+241a first restricted minute 2019-08-29 16:42:46.200000+00:00
+all sessions
+radius_ms 0 best_min 69 joint 69 84
+  sw19_241a possible spans 67 51 separate maxima 44 47 phase ms 36641 joint choice 44 45
+  sw19_241b possible spans 40 44 separate maxima 25 43 phase ms 36621 joint choice 25 39
+radius_ms 5000 best_min 49 joint 49 69
+  sw19_241a possible spans 67 48 separate maxima 32 39 phase ms 31292 joint choice 32 36
+  sw19_241b possible spans 38 43 separate maxima 17 38 phase ms 38301 joint choice 17 33
+radius_ms 10000 best_min 32 joint 32 57
+  sw19_241a possible spans 67 44 separate maxima 22 32 phase ms 46641 joint choice 22 29
+  sw19_241b possible spans 35 42 separate maxima 10 30 phase ms 52801 joint choice 10 28
+radius_ms 15000 best_min 17 joint 17 41
+  sw19_241a possible spans 31 43 separate maxima 12 26 phase ms 42711 joint choice 12 23
+  sw19_241b possible spans 15 41 separate maxima 5 24 phase ms 29241 joint choice 5 18
+radius_ms 20000 best_min 8 joint 8 28
+  sw19_241a possible spans 23 42 separate maxima 7 20 phase ms 23281 joint choice 7 12
+  sw19_241b possible spans 5 40 separate maxima 1 16 phase ms 3911 joint choice 1 16
+radius_ms 25000 best_min 4 joint 4 15
+  sw19_241a possible spans 10 42 separate maxima 3 11 phase ms 28281 joint choice 3 7
+  sw19_241b possible spans 1 37 separate maxima 1 11 phase ms 38871 joint choice 1 8
+radius_ms 30000 best_min 0 joint 0 3
+  sw19_241a possible spans 0 40 separate maxima 0 1 phase ms 481 joint choice 0 1
+  sw19_241b possible spans 0 34 separate maxima 0 2 phase ms 1671 joint choice 0 2
+largest working radius ms 18960
+radius_ms 18960 best_min 10 joint 10 29
+  sw19_241a possible spans 27 43 separate maxima 8 21 phase ms 31931 joint choice 8 14
+  sw19_241b possible spans 7 40 separate maxima 2 19 phase ms 7781 joint choice 2 15
+radius_ms 18961 best_min 9 joint 9 30
+  sw19_241a possible spans 27 43 separate maxima 7 21 phase ms 20022 joint choice 7 15
+  sw19_241b possible spans 7 40 separate maxima 2 19 phase ms 7782 joint choice 2 15
+with 241a restriction
+radius_ms 0 best_min 30 joint 32 30
+  sw19_241a possible spans 34 18 separate maxima 23 17 phase ms 16881 joint choice 23 16
+  sw19_241b possible spans 17 15 separate maxima 13 15 phase ms 47051 joint choice 9 14
+radius_ms 5000 best_min 24 joint 24 28
+  sw19_241a possible spans 34 17 separate maxima 17 15 phase ms 19282 joint choice 17 15
+  sw19_241b possible spans 17 15 separate maxima 10 13 phase ms 57231 joint choice 7 13
+radius_ms 10000 best_min 18 joint 18 19
+  sw19_241a possible spans 34 15 separate maxima 13 13 phase ms 24282 joint choice 13 12
+  sw19_241b possible spans 14 14 separate maxima 5 10 phase ms 49631 joint choice 5 7
+radius_ms 15000 best_min 10 joint 10 17
+  sw19_241a possible spans 15 14 separate maxima 8 10 phase ms 28861 joint choice 8 9
+  sw19_241b possible spans 7 13 separate maxima 2 8 phase ms 7231 joint choice 2 8
+radius_ms 20000 best_min 5 joint 5 13
+  sw19_241a possible spans 11 14 separate maxima 4 8 phase ms 33861 joint choice 4 8
+  sw19_241b possible spans 3 12 separate maxima 1 5 phase ms 7051 joint choice 1 5
+radius_ms 25000 best_min 2 joint 2 6
+  sw19_241a possible spans 4 14 separate maxima 2 6 phase ms 38861 joint choice 2 3
+  sw19_241b possible spans 0 9 separate maxima 0 3 phase ms 3241 joint choice 0 3
+radius_ms 30000 best_min 0 joint 0 2
+  sw19_241a possible spans 0 14 separate maxima 0 1 phase ms 1081 joint choice 0 1
+  sw19_241b possible spans 0 8 separate maxima 0 1 phase ms 5811 joint choice 0 1
+largest working radius ms 15835
+radius_ms 15835 best_min 10 joint 10 16
+  sw19_241a possible spans 15 14 separate maxima 8 9 phase ms 28806 joint choice 8 8
+  sw19_241b possible spans 5 13 separate maxima 2 8 phase ms 8066 joint choice 2 8
+radius_ms 15836 best_min 9 joint 9 17
+  sw19_241a possible spans 15 14 separate maxima 7 9 phase ms 29697 joint choice 7 9
+  sw19_241b possible spans 5 13 separate maxima 2 8 phase ms 8067 joint choice 2 8
