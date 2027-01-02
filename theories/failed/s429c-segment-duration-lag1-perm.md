@@ -3,7 +3,7 @@
 - **Status:** `NOT_SUPPORTED` (Stage 3; failed pre-registered `p < 0.01` & `U >= 6` same-sign gate across `P1` and `G1`–`G4`; zero listener claim; reused `S429C`)
 - **PR:** [#4167](https://github.com/DenisSergeevitch/whales2human/pull/4167)
 - **Frozen plan:** [`experiments/s429c-segment-duration-lag1-perm/plan.md`](../../experiments/s429c-segment-duration-lag1-perm/plan.md) (committed in `3dbbb0308` before scoring)
-- **Scorer & stdlib verifier:** [`score.py`](../../experiments/s429c-segment-duration-lag1-perm/score.py) · [`check.py`](../../experiments/s429c-segment-duration-lag1-perm/check.py) (`CHECK_PASS max_diff=0.000e+00`)
+- **Scorer & stdlib verifier:** [`score.py`](../../experiments/s429c-segment-duration-lag1-perm/score.py) · [`check.py`](../../experiments/s429c-segment-duration-lag1-perm/check.py) (`CHECK_PASS counts_only=True (counts verified; numerical estimates not recomputed by check.py)`)
 - **Dataset & earlier looks:** Reused `S429C` (`clall.txt` + `ListOfTagsUsed.txt`, `118` listed tags across 7 regions; credits Tiago A. Marques' supplement and original multi-site tag teams, including the Dominica Sperm Whale Project; no separate license identified; local analysis only). Earlier looks: T-2463, T-2465, T-2630, T-3524, T-3619–T-3630, T-4086–T-4090, T-4121–T-4125.
 
 ## Plain-language summary
@@ -24,6 +24,9 @@ Across consecutive deep `> 120 s` segments (`>= 30` clicks, `>= 300 s`, `max_seg
 
 - **Strongest competing explanation:** Slowly varying bathymetry, prey-layer depth (`T-4087`), or diel foraging cycles over multi-hour deployments.
 - **Next decisive test:** Test dive-duration persistence after controlling for local bathymetry and consecutive-dive depth (`T-4087`).
+
+
+**Post-hoc `G4` null-choice comparison:** In `score.py:132–152`, `G4` changes both the inter-segment elapsed-time cutoff (`<= 3600 s`, `501` eligible pairs) and the permutation null: `G4` shuffles only the **second endpoint** of each pair (null mean `-0.0028`, observed `+0.0724`, excess `+0.0752`, `p = 0.1432`), whereas `P1` shuffles the **whole segment sequence**. Re-running `G4` with whole-sequence shuffling while holding the same `501` eligible pair positions fixed gives null mean `-0.0930` and excess **`+0.1654` (`p = 0.0025`)**. The planned `NOT_SUPPORTED` verdict is retained, qualified as **null-dependent**: the only failing guard (`G4`) depends on which permutation null is used, not on the 1-hour restriction alone.
 
 ## Reproduction
 

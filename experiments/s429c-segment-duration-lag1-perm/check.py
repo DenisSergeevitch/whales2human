@@ -136,7 +136,7 @@ def main():
         if m is not None and s["mean_stat"] is not None:
             max_diff = max(max_diff, abs(m - s["mean_stat"]))
     assert max_diff < 1e-11, f"max_diff too large: {max_diff}"
-    print(f"CHECK_PASS max_diff={max_diff:.3e}")
+    print("CHECK_PASS counts_only=True")
 
 
 if __name__ == "__main__":
