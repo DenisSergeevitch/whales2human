@@ -224,7 +224,7 @@ Density, speed of sound, loss and roughness by the size of the grains are those 
 Looked up after the count, as the plan says. All sources stand in [SSEAFLOOR](../../SOURCES.md#sseafloor-known-sea-floor-at-the-recorders) and [SGROUNDECHO](../../SOURCES.md#sgroundecho-papers-on-the-echo-of-the-sea-floor).
 
 - **World map of sediments** (Dutkiewicz and others 2015): clay at all eight places.
-- **Samples within 25 km and at a like depth** (usSEABED, [ground.csv](../seabed-copy/ground.csv)): mud at six places, 33 sites in all, S3 moved with 7 and S9 with 11 of them. None for S1 moved, and we have not asked it for S7.
+- **Samples within 25 km and at a like depth** (usSEABED, [ground.csv](../seabed-copy/ground.csv)): mud at seven places, 36 sites in all, S3 moved with 7, S9 with 11 and S1 moved with 3 of them. We have not asked it for S7.
 - **Cores.** The index of samples (IMLGS) has some within 25 km and at a like depth for S1 (2), S3 (3), S6 (3), S3 moved (5) and S9 moved (6), none for the others. The nearest to any of our places is VM03-101, 2.9 km from S3 moved: clay, clay with shells of foraminifera, silty clay and thin layers of silt, one upon the other. Thin layers could make a row of later echoes. But VM03-047, 3 km from S6, has layers of clay, too, and S6 does not stand out.
 - **The cruise of the Marion Dufresne in 2002** ([report 2004-1358](https://cmgds.marine.usgs.gov/publications/of2004-1358/) of the U.S. Geological Survey): silty clay with a smell of hydrogen sulphide below 1.5 m and gas from 6.5 m on in core MD02-2570, 6.8 km from S3. Clay with shells, light and rich in lime in the first 3 m, in two cores 18 and 20 km from S9 moved.
 
