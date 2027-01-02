@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5718 · AS01 band controls](../theories/failed/as01-controls.md) · [#5817](https://github.com/DenisSergeevitch/whales2human/pull/5817) · The flagged dip beat five controls on 5/24 new AS01 dates.
+
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.

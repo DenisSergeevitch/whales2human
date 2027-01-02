@@ -10190,3 +10190,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5817](https://github.com/DenisSergeevitch/whales2human/pull/5817) · No discovery changed. [T-5718 · AS01 band controls](theories/failed/as01-controls.md) failed the frequency comparison on one recorder. No progress check changed.

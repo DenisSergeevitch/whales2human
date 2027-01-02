@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5718 · AS01 band controls](as01-controls.md) · [#5817](https://github.com/DenisSergeevitch/whales2human/pull/5817) · The flagged dip beat five controls on 5/24 new AS01 dates.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
