@@ -115,7 +115,8 @@ def load(work, names):
         for r in rd("rows.csv.gz"):
             if r["recording"] in R:
                 B.setdefault((int(r["start"]), r["recording"]), []).append({k: float(v) for k, v in r.items() if k not in ("recording", "start")})
-        for r in rd("listeners.csv.gz"):
+        parts = sorted(p.name for p in (work / n).glob("listeners*.csv.gz"))      # one file, or one for each grid start
+        for r in (r for p in parts for r in rd(p)):
             if r["recording"] in R:
                 L.setdefault((int(r["start"]), r["recording"]), []).append((r["who"], float(r["bearing"]), float(r["beat"]), *(np.array([int(c, 36) for c in r[x]]) for x in ("clicks_in_5s", "gaps_in_5s"))))
     return R, B, L
