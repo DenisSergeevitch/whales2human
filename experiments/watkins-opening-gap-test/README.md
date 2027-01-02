@@ -36,3 +36,7 @@ The largest date is 1990-04-02 with 364 codas.
 Commands and expected output are in the [experiments index](../README.md#two-coda-timing-claims-on-old-watkins-recordings). The programs did not change after real rows were read. [check.py](check.py) shares no code with the scorer and recomputes the kept rows, both verdicts, r, R², the slope and both sign-flip p values. It does not recompute the intervals, the permutation p or the run without the largest date.
 
 Data: Hersh, Gero, Rendell and Whitehead, IDcall table v2; recordings of the Watkins Marine Mammal Sound Database, Woods Hole Oceanographic Institution. No separate dataset licence is listed. No rows are included.
+
+## Added 2 January 2027: inside one rhythm
+
+The limit above says this test did not separate rhythm types. A [later exploratory test](../opening-gap-one-rhythm/README.md) did so for the five-click codas: the planned verdict was "holds" in two rhythm bands against a comparison with the same selection. After scoring it stands in one: in the other the forecast rests on slow codas, nearly all of one date. The numbers and verdicts here are unchanged. [#5649](https://github.com/DenisSergeevitch/whales2human/pull/5649).
