@@ -2,6 +2,8 @@
 
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
+[T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
+
 [T-5642 · HI05 control coverage](../theories/current/hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.
 
 [T-5480 · Timing of a rise forecast](rise-placement/README.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · [Plan](rise-placement/plan.md) · Two standard-library calculations agree on 194 decisions. The gain reverses without 31 March.
@@ -62390,6 +62392,10 @@ python3 -I experiments/spread_challenge.py "$D" "$D/main"
 Expect slope +0.716 ms and positive grid examples for all four
 targets at 1450 m/s. The search stops at the first positive row.
 
+## T-4908 · Advance warning at another buoy
+
+[Result](../theories/current/pulse-warning.md) · [Plan](pulse-warning/plan.md) · [Reproduction](pulse-warning/README.md). Run `python3 -I experiments/pulse-warning/score.py` with NumPy for 96 vs 20 timely hits in 171 attempts. Three dates contributed, five required. Run `python3 -I experiments/pulse-warning/delay.py` with the standard library for the [latency limits](pulse-warning/delay.txt).
+
 ## Four buoy rebound
 
 [T02 #608](../theories/current/arrival-rebound.md) · [plan](arrival-rebound-plan.md)
@@ -72211,6 +72217,19 @@ Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.
 ### T-4206 · Same-wearer 5R1 timing shape
 
 [Result](../theories/failed/wearer-5r1-shape.md) · [plan](recheck-wearer-5r1-shape/plan.md) · [scorer](recheck-wearer-5r1-shape/score.py) · [independent recount](recheck-wearer-5r1-shape/check.py). In reused S19A data, 93 adjacent wearer pairs were slightly farther apart in shape than the same pairs under a within-minute bout shuffle.
+
+### T-4857 · Opening click interval (ICI_first) vs. body acceleration (odba_rms) in focal pre-sonar S299R RC trains (SUPPORTED by frozen plan; NOT_SUPPORTED after Focal+RC corrections)
+
+- [Theory note](../theories/current/s299r-focal-rc-ici-first-vs-odba.md) · [Frozen plan](s299r-focal-rc-ici-first-vs-odba/plan.md) · [Score](s299r-focal-rc-ici-first-vs-odba/score.py) · [Independent check](s299r-focal-rc-ici-first-vs-odba/check.py) · [PR #4857](https://github.com/DenisSergeevitch/whales2human/pull/4857)
+
+```bash
+D=$(mktemp -d)
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/score.py --self-test
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/score.py --data-dir "$DATA_DIR" --json-out "$D/s299r-focal-rc-ici-first-vs-odba.json"
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/check.py --data-dir "$DATA_DIR" --json-in "$D/s299r-focal-rc-ici-first-vs-odba.json"
+```
+
+Expect: `SUPPORTED`, `P1=-0.3512` (`p=0.0005`, `12` units, `2905` items), `CHECK_PASS max_diff=5.551e-17`.
 
 ### T-4815 · Elapsed time between qualifying deep segments vs. next-segment duration (S429C) (NOT_SUPPORTED)
 
