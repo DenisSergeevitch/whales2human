@@ -110,6 +110,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 ## Open tracks
 
+[T-5599 · Does the coda finder hide whales that start calling together off Hawaii?](overlap-loss.md) · [#5599](https://github.com/DenisSergeevitch/whales2human/pull/5599) · No, not enough to matter: for callers less than 4 degrees apart it finds planted joint starts 0.93 times as often (0.87 to 0.99) as planted starts 3 to 10 s apart. Below 0.75 it could hide joining of the tags' size. A check of an instrument, no claim about whales.
+
 [T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C](s429c-bottom-click-fraction-vs-max-depth.md) · @kviz781 · [#4165](https://github.com/DenisSergeevitch/whales2human/pull/4165). Exploratory descriptive pattern on reused `S429C` (`P1 = -0.3859`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Measure bottom-phase foraging fraction using a fixed absolute vertical band (e.g., within 100 m of max depth) on continuous-pressure DTAGs.
 
 [T-5356 · Missing five clicks together](train-loss.md) · @AlexandrYZ · [#5356](https://github.com/DenisSergeevitch/whales2human/pull/5356) · A loud control failed in Hawaii. Test natural templates with independent arrival labels. [SB02 joins](../../experiments/sb02-pcm/README.md) · @ignatnikitenko · No exact repeat at 56 boundaries. [Smooth joins](../../experiments/sb02-jump/README.md) can hide gaps.
@@ -469,6 +471,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Repeating the 90% test](borrow-repeat.md) · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · @ivanbaluta. At 0.7 with a stable mean, using the previous ten seconds reduced four-second correlation RMSE from 0.08117 to 0.06157 on 4,096 new synthetic records. It retained at least 90% of the known-mean gain in this setting. Does it retain 90% of the known-mean gain at 0.3 and 0.5?
 
 [T-5527 · Mistimed links with a stationary fit](shifted-point.md) · [#5527](https://github.com/DenisSergeevitch/whales2human/pull/5527) · @ivanbaluta · Of 45 mistimed links with four separate solutions, 42 passed the common fit. Can waveform agreement help on the seven shared B trains?
+
+[T-5744 · Shape and pulse order on seven trains](wave-match.md) · [#5744](https://github.com/DenisSergeevitch/whales2human/pull/5744) · @ivanbaluta · Shape favored six original trains. Correct order improved two of seven margins at 24 ms and seven at 12 ms. Does that difference hold on independently paired clicks?
 
 [T-2648 · Ten or forty seconds of noise](longer-mean.md) · [#5210](https://github.com/DenisSergeevitch/whales2human/pull/5210) · @ivanbaluta. Forty seconds retained at least 90% of the known-mean gain at 0.3 and 0.5 in stable synthetic noise. Only at 0.3 did it clearly beat the last ten seconds. Does it still help when only the oldest thirty seconds have a different mean?
 
