@@ -49,6 +49,8 @@
 
 [T-5480 · Smaller rise corrections](rise-blend.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
 
+[T-5970 · Of 243 long trains steady at four landmarks, only 83 stay within half a beat throughout the measured portion](phase-slip.md) · [#5970](https://github.com/DenisSergeevitch/whales2human/pull/5970) · The uniform grid holds 62 of 190 selected Gulf trains and 21 of 53 Pacific trains within half a beat. The majority criterion fails in every length panel. Use independently tracked uninterrupted click trains and test a phase prediction from the early gaps, before the end is known.
+
 [T-5531 · Final click brightness](final-brightness.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · A within-file association did not improve forecasts on other days.
 
 [T-5667 · Passive echo localization](passive-target.md) · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m.
