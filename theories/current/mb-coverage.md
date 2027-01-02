@@ -37,3 +37,64 @@ python3 -I experiments/mb-coverage/audit.py --live | diff - experiments/mb-cover
 ```
 
 [Code](../../experiments/mb-coverage/audit.py). No manual labels. Each site line gives the FLAC inventory count and SHA-256 of deployment JSON and sorted full object keys with a space, generation and newline per key. File rows give basename, generation, sample count and SHA-256 of bytes 0–41.
+
+## Do the files repeat sound?
+
+[T-5748 follow-up #5815](https://github.com/DenisSergeevitch/whales2human/pull/5815) · 2 January 2027 · @ignatnikitenko with OpenAI Codex · [Plan](../../experiments/mb-coverage/joins-plan.md) at `7aa7653e71`
+
+**No exact copy from 10 ms through two seconds bridged any of the 112 joins.**
+Keep the 280 single-file controls until timing is checked. In particular,
+do not delete the apparent excess at each boundary as if it were duplicated sound.
+
+| Site | Exact joins | Next-day controls | Planted copies recovered | Matched seconds | Seconds expected from headers |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| MB01 | 0/56 | 0/56 | 56/56 | 0 | 32.083 |
+| MB02 | 0/56 | 0/56 | 56/56 | 0 | 33.1035 |
+
+On each of November 16, 17, 18, 19, 20, 21 and 22 UTC at each site,
+the three counts were 0, 0 and 8 of 8. Leave any date out and they
+become 0, 0 and 48 of 48 per site. Both planned criteria failed at
+both stations. Even 56 copies just under 10 ms would sum to less than
+0.56 s per site. This is a census of these joins in one shared week,
+with no independent estimate for other deployments.
+
+For example, at MB01 on November 16 at 01:59:50 the 63,728 nominal
+excess samples gave no match. Replacing that many initial samples
+with the preceding tail produced exactly 63,728. At MB02 at 01:59:48
+the same check gave zero and 50,752. All plants returned their exact
+lengths. No files or joins excluded.
+
+The [earlier header test](#can-rounding-alone-explain-the-joins)
+stands. A copy starting inside the file, a longer copy or changed
+sample values could escape this test. A gap could coexist with clock
+drift. To tell clock error from a discontinuity, compare elapsed
+samples between independently timed reference signals within files
+and across boundaries. These controls establish neither synchrony
+nor a whale's presence.
+
+### Replay the sound comparison
+
+Use Python 3.13 with SoundFile 0.13.1 and libsndfile 1.2.2. From the
+repository root with network access run
+
+```sh
+python3 -I experiments/mb-coverage/joins.py
+```
+
+[Code](../../experiments/mb-coverage/joins.py) reads the first and last
+512 KiB in memory at each [pinned generation](../../experiments/mb-coverage/pins.txt)
+of [S4329S](../../SOURCES.md#s4329s-sanctsound-monterey), 57 files per site
+from the last start on November 15. For each tail it constructs a short
+FLAC stream from complete frames, adjusts the sample count and clears
+the whole-file MD5. Starting one frame earlier must yield identical
+final two seconds. The first decoder setup lost the sample depth in
+the shortened header and failed before comparison. Restoring 16 bits
+fixed it without changing the plan.
+
+Output gives site, UTC start, nominal excess in samples, actual,
+day-displaced and planted match lengths. Expect 112 rows ending in
+zero, zero and the nominal excess. Each search finds all occurrences
+of the first 960 head samples in the tail and checks the entire
+overlap at sample boundaries, excluding constant runs. A second search
+anchors on the final 960 tail samples in the head and must agree on
+all three lengths. No manual labels or audio redistribution.
