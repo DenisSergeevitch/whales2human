@@ -1,6 +1,6 @@
 # Failed theories and what survived
 
-[T-NEW · Post-coda recovery pause vs. preceding coda duration and click count (`S19A` & `S01`)](post-coda-recovery-pause.md) · @lebedevilya · PR pending · `NULL_OR_CONFOUNDED` (`S19A` `n = 1,003`: `M1_DUR` `beta = -0.111811`, `p_perm_pos = 1.0000`, `p_perm_two = 0.0005`; within-`CodaType_t` `M2_DUR_TYPE` `beta = -0.050083`, `p_perm_two = 0.5402`, LODO `Delta_MSE = -0.000938`; `M1_CLK` `beta = -0.012033`, `p_perm_pos = 0.9975`; `no_intervening_partner` `n = 398` `beta_dur = -0.178107`; `S01_WHALE1` `beta_dur = -0.096049`; Stage 2 within-voice timing reanalysis on reused Dominica annotation roles).
+[T-5910 · Post-coda recovery pause vs. preceding coda duration and click count (`S19A` & `S01`)](post-coda-recovery-pause.md) · @lebedevilya · [#5910](https://github.com/DenisSergeevitch/whales2human/pull/5910) · `NULL_OR_CONFOUNDED` (`S19A` `n = 1,003`: `M1_DUR` `beta = -0.111811`, `p_perm_pos = 1.0000`, `p_perm_two = 0.0005`; within-`CodaType_t` `M2_DUR_TYPE` `beta = -0.050083`, `p_perm_two = 0.5402`, LODO `Delta_MSE = -0.000938`; `M1_CLK` `beta = -0.012033`, `p_perm_pos = 0.9975`; `no_intervening_partner` `n = 398` `beta_dur = -0.178107`; `S01_WHALE1` `beta_dur = -0.096049`; Stage 2 within-voice timing reanalysis on reused Dominica annotation roles).
 
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
