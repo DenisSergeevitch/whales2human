@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5968 · Requiring both audio votes costs 242 picture-positive selections to remove 31 control selections](agreement-cost.md) · [#5968](https://github.com/DenisSergeevitch/whales2human/pull/5968) · Among 777 paired trials, two audio votes select 260 candidates and 10 controls. Astra alone selects 502 and 41. Joint voting needs a control cost of at least 242/31 to tie or lead. Repeat the decision analysis on blinded, independently labeled targets and controls with costs chosen by the reviewing team.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
