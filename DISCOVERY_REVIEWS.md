@@ -10190,3 +10190,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+
+2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5815](https://github.com/DenisSergeevitch/whales2human/pull/5815) · No discovery changed. [T-5748 · Monterey file joins](theories/current/mb-coverage.md#do-the-files-repeat-sound) rules out exact edge copies of 10 ms to 2 s on one week of recordings. Timing remains unresolved and no progress check changed.

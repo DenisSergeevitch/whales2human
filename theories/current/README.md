@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5748 · Monterey file joins](mb-coverage.md#do-the-files-repeat-sound) · [#5815](https://github.com/DenisSergeevitch/whales2human/pull/5815) · No exact repeat of 10 ms to 2 s in 112 joins. All 112 planted copies recovered.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
