@@ -232,6 +232,8 @@ T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-
 
 [T-5122 · PM05 file boundaries](../theories/failed/pm05-joins.md#replay) · [Plan](pm05-joins/plan.md). Archive replay and independent recount, 12,126 gaps over one second.
 
+[T-5923 · How much viewing angles can explain](../theories/current/lander-speed-angle.md) · [#5923](https://github.com/DenisSergeevitch/whales2human/pull/5923) · [Plan](lander-speed-angle/plan.md) · [Program](lander-speed-angle/analysis.py) · [Output](lander-speed-angle/result.txt). 136 of 356 failed, on 89 matched track pairs and all ten dates. With unequal printed ranges, 104 of 294. At 5 m/s and factors .5 to 2, only 32 of 356.
+
 [T-5506 · Norway pressure in shared blocks](../theories/current/side-blocks.md) · [Plan](side-blocks/plan.md) · [Replay](../theories/current/side-blocks.md#replay) · [Results](side-blocks/results.txt) · [#5506](https://github.com/DenisSergeevitch/whales2human/pull/5506)
 
 [T-5035 · Pace or loudness across two minutes](../theories/failed/track-ranks.md#replay) · [Plan](track-ranks/plan.md) · Run `python3 -I experiments/track-ranks/score.py` for [150 and 12 matches attempted](track-ranks/score.txt). Add `--cases` for the decisions.
