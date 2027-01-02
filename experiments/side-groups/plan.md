@@ -23,3 +23,5 @@ Read partner Tetra-A,B,C only, in calibrated Pa, at the common Top start. Requir
 ## Replay
 
 From the repository root use Python 3.12 with NumPy, SciPy and h5py. Run `python -I experiments/side-groups/groups.py` for timing coverage. If eligible run `python -I experiments/side-groups/read.py DIR` then `python -I experiments/side-groups/score.py DIR` outside the audio directory. DIR is an external cache. Publish only methods, aggregate outputs and anonymous case diagnostics.
+
+2 January, implementation note before any side scoring. Use exact sums of the binary64 log values for the level comparison. Disjoint early and late level ranges imply equal matching costs, which ordinary floating point addition can split by rounding. If deleting the busiest episode empties a date, show it as missing for that sensitivity only. Bounds cover all timing-qualified dates.
