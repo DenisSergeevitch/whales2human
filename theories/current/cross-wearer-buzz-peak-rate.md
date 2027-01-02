@@ -4,6 +4,8 @@
 
 26 December 2026 · @SeiOkami with Codex · [PR #3240](https://github.com/DenisSergeevitch/whales2human/pull/3240) · [Frozen plan](https://github.com/SeiOkami/whales2human/blob/b07897e119aeb1f865b516ef2218c87c35647be5/experiments/recheck-cross-wearer-buzz-peak-rate/plan.md) · [Replay](../../experiments/README.md#cross-wearer-peak-click-rate)
 
+[Full-panel follow-up](../failed/peak-pairing.md) · [#5927](https://github.com/DenisSergeevitch/whales2human/pull/5927) · Updating B history helped, but rotating A peaks did slightly better in every group.
+
 ## The comparison
 
 A feeding buzz is a rapid clicking series associated with a possible prey pursuit. At the annotated onset on tag B, predict the maximum rate through that pursuit. The actual cue uses the peak of the last detected eligible pursuit on another wearer A, ending 30–600 seconds earlier. History uses B's previous rates and dive phase. Joint history adds A's context and own recent rate. This is an exploratory comparison against persistence and shared hunting phase.

@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-3240 · Peak pairing](peak-pairing.md) · [#5927](https://github.com/DenisSergeevitch/whales2human/pull/5927) · The latest peak lost to rotations on each of three deployments.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.

@@ -76001,3 +76001,14 @@ python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ON
 
 Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
+
+## Peak pairing
+
+[T-3240 follow-up](../theories/failed/peak-pairing.md) · [Plan and post hoc check](peak-pairing/plan.md).
+Run both [parent commands](#cross-wearer-peak-click-rate) first, keeping the private case file in its original order. Tested with Python 3.12.14, NumPy 2.6.0 and rdata 1.1.0. Then run from the root with the same private path.
+
+```sh
+python3 -I experiments/peak-pairing/audit.py PRIVATE_DIR/cases.jsonl
+```
+
+Expect history omit None losses 0.24774093, 0.20185659, 0.19984058, 0.19931941 and 0.22782388. Each direction lists the target with the largest paired minus baseline error. No manual selection.
