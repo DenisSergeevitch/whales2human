@@ -1,0 +1,400 @@
+tag-bench-plants checks
+CHECK A 180/180 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Zb plan05 288/288 plan10 414/414 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Zf plan05 79/79 plan10 205/205 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Zs plan05 48/48 plan10 60/60 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Zt plan05 81/81 plan10 189/189 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Ta plan05 117/117 plan10 226/226 rank05 123/123 rank10 221/221 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Tn plan05 123/123 plan10 229/229 rank05 123/123 rank10 226/226 PASS
+CHECK A world=W0 size=7 gap=none score=buzz S2 plan05 114/114 plan10 221/221 rank05 125/125 rank10 224/224 PASS
+CHECK A world=W0 size=7 gap=none score=buzz S20 plan05 121/121 plan10 232/232 rank05 119/119 rank10 228/228 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Ck plan05 123/123 plan10 233/233 rank05 148/148 rank10 253/253 PASS
+CHECK A world=W0 size=7 gap=none score=buzz In plan05 114/114 plan10 227/227 rank05 120/120 rank10 242/242 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Me plan05 126/126 plan10 235/235 rank05 268/268 rank10 417/417 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Mp plan05 65/65 plan10 132/132 rank05 167/167 rank10 292/292 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Oh plan05 127/127 plan10 224/224 rank05 189/189 rank10 312/312 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Rf plan05 105/105 plan10 193/193 rank05 109/109 rank10 214/214 PASS
+CHECK A world=W0 size=7 gap=none score=buzz Mr plan05 148/148 plan10 242/242 rank05 256/256 rank10 424/424 PASS
+CHECK A world=W0 size=7 gap=none score=click Zb plan05 265/265 plan10 406/406 PASS
+CHECK A world=W0 size=7 gap=none score=click Zf plan05 85/85 plan10 170/170 PASS
+CHECK A world=W0 size=7 gap=none score=click Zs plan05 32/32 plan10 32/32 PASS
+CHECK A world=W0 size=7 gap=none score=click Zt plan05 82/82 plan10 175/175 PASS
+CHECK A world=W0 size=7 gap=none score=click Ta plan05 103/103 plan10 196/196 rank05 90/90 rank10 194/194 PASS
+CHECK A world=W0 size=7 gap=none score=click Tn plan05 97/97 plan10 190/190 rank05 100/100 rank10 195/195 PASS
+CHECK A world=W0 size=7 gap=none score=click S2 plan05 97/97 plan10 191/191 rank05 99/99 rank10 190/190 PASS
+CHECK A world=W0 size=7 gap=none score=click S20 plan05 96/96 plan10 195/195 rank05 94/94 rank10 201/201 PASS
+CHECK A world=W0 size=7 gap=none score=click Ck plan05 105/105 plan10 195/195 rank05 158/158 rank10 278/278 PASS
+CHECK A world=W0 size=7 gap=none score=click In plan05 165/165 plan10 283/283 rank05 162/162 rank10 284/284 PASS
+CHECK A world=W0 size=7 gap=none score=click Me plan05 163/163 plan10 264/264 rank05 361/361 rank10 525/525 PASS
+CHECK A world=W0 size=7 gap=none score=click Mp plan05 107/107 plan10 192/192 rank05 279/279 rank10 416/416 PASS
+CHECK A world=W0 size=7 gap=none score=click Oh plan05 118/118 plan10 223/223 rank05 191/191 rank10 306/306 PASS
+CHECK A world=W0 size=7 gap=none score=click Rf plan05 110/110 plan10 204/204 rank05 104/104 rank10 215/215 PASS
+CHECK A world=W0 size=7 gap=none score=click Mr plan05 142/142 plan10 254/254 rank05 296/296 rank10 440/440 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Zb plan05 150/150 plan10 270/270 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Zf plan05 98/98 plan10 195/195 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Zs plan05 57/57 plan10 131/131 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Zt plan05 86/86 plan10 190/190 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Ta plan05 124/124 plan10 229/229 rank05 121/121 rank10 221/221 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Tn plan05 123/123 plan10 234/234 rank05 117/117 rank10 236/236 PASS
+CHECK A world=W0 size=29 gap=none score=buzz S2 plan05 126/126 plan10 236/236 rank05 129/129 rank10 233/233 PASS
+CHECK A world=W0 size=29 gap=none score=buzz S20 plan05 113/113 plan10 224/224 rank05 123/123 rank10 220/220 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Ck plan05 118/118 plan10 224/224 rank05 149/149 rank10 255/255 PASS
+CHECK A world=W0 size=29 gap=none score=buzz In plan05 122/122 plan10 232/232 rank05 114/114 rank10 234/234 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Me plan05 131/131 plan10 243/243 rank05 270/270 rank10 425/425 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Mp plan05 60/60 plan10 138/138 rank05 171/171 rank10 278/278 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Oh plan05 145/145 plan10 224/224 rank05 213/213 rank10 349/349 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Rf plan05 106/106 plan10 230/230 rank05 105/105 rank10 224/224 PASS
+CHECK A world=W0 size=29 gap=none score=buzz Mr plan05 133/133 plan10 237/237 rank05 222/222 rank10 363/363 PASS
+CHECK A world=W0 size=29 gap=none score=click Zb plan05 167/167 plan10 259/259 PASS
+CHECK A world=W0 size=29 gap=none score=click Zf plan05 108/108 plan10 210/210 PASS
+CHECK A world=W0 size=29 gap=none score=click Zs plan05 60/60 plan10 141/141 PASS
+CHECK A world=W0 size=29 gap=none score=click Zt plan05 103/103 plan10 208/208 PASS
+CHECK A world=W0 size=29 gap=none score=click Ta plan05 79/79 plan10 178/178 rank05 87/87 rank10 186/186 PASS
+CHECK A world=W0 size=29 gap=none score=click Tn plan05 80/80 plan10 174/174 rank05 80/80 rank10 176/176 PASS
+CHECK A world=W0 size=29 gap=none score=click S2 plan05 85/85 plan10 181/181 rank05 85/85 rank10 181/181 PASS
+CHECK A world=W0 size=29 gap=none score=click S20 plan05 76/76 plan10 176/176 rank05 74/74 rank10 174/174 PASS
+CHECK A world=W0 size=29 gap=none score=click Ck plan05 88/88 plan10 200/200 rank05 134/134 rank10 253/253 PASS
+CHECK A world=W0 size=29 gap=none score=click In plan05 147/147 plan10 279/279 rank05 145/145 rank10 281/281 PASS
+CHECK A world=W0 size=29 gap=none score=click Me plan05 157/157 plan10 274/274 rank05 365/365 rank10 528/528 PASS
+CHECK A world=W0 size=29 gap=none score=click Mp plan05 112/112 plan10 232/232 rank05 277/277 rank10 427/427 PASS
+CHECK A world=W0 size=29 gap=none score=click Oh plan05 126/126 plan10 231/231 rank05 168/168 rank10 319/319 PASS
+CHECK A world=W0 size=29 gap=none score=click Rf plan05 102/102 plan10 208/208 rank05 90/90 rank10 208/208 PASS
+CHECK A world=W0 size=29 gap=none score=click Mr plan05 133/133 plan10 237/237 rank05 269/269 rank10 437/437 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Zb plan05 274/274 plan10 393/393 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Zf plan05 83/83 plan10 198/198 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Zs plan05 36/36 plan10 38/38 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Zt plan05 75/75 plan10 195/195 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Ta plan05 182/182 plan10 329/329 rank05 182/182 rank10 324/324 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Tn plan05 191/191 plan10 334/334 rank05 184/184 rank10 331/331 PASS
+CHECK A world=W1 size=7 gap=none score=buzz S2 plan05 189/189 plan10 324/324 rank05 188/188 rank10 327/327 PASS
+CHECK A world=W1 size=7 gap=none score=buzz S20 plan05 192/192 plan10 334/334 rank05 194/194 rank10 336/336 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Ck plan05 79/79 plan10 178/178 rank05 103/103 rank10 206/206 PASS
+CHECK A world=W1 size=7 gap=none score=buzz In plan05 57/57 plan10 146/146 rank05 170/170 rank10 305/305 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Me plan05 145/145 plan10 268/268 rank05 284/284 rank10 449/449 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Mp plan05 111/111 plan10 215/215 rank05 247/247 rank10 392/392 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Oh plan05 112/112 plan10 225/225 rank05 152/152 rank10 284/284 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Rf plan05 83/83 plan10 192/192 rank05 83/83 rank10 186/186 PASS
+CHECK A world=W1 size=7 gap=none score=buzz Mr plan05 150/150 plan10 258/258 rank05 293/293 rank10 443/443 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Zb plan05 123/123 plan10 226/226 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Zf plan05 82/82 plan10 163/163 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Zs plan05 47/47 plan10 119/119 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Zt plan05 77/77 plan10 167/167 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Ta plan05 163/163 plan10 303/303 rank05 156/156 rank10 292/292 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Tn plan05 175/175 plan10 311/311 rank05 163/163 rank10 310/310 PASS
+CHECK A world=W1 size=29 gap=none score=buzz S2 plan05 160/160 plan10 313/313 rank05 165/165 rank10 299/299 PASS
+CHECK A world=W1 size=29 gap=none score=buzz S20 plan05 159/159 plan10 313/313 rank05 158/158 rank10 301/301 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Ck plan05 67/67 plan10 152/152 rank05 81/81 rank10 179/179 PASS
+CHECK A world=W1 size=29 gap=none score=buzz In plan05 15/15 plan10 33/33 rank05 335/335 rank10 525/525 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Me plan05 121/121 plan10 226/226 rank05 261/261 rank10 408/408 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Mp plan05 111/111 plan10 220/220 rank05 236/236 rank10 361/361 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Oh plan05 102/102 plan10 209/209 rank05 135/135 rank10 252/252 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Rf plan05 89/89 plan10 201/201 rank05 90/90 rank10 200/200 PASS
+CHECK A world=W1 size=29 gap=none score=buzz Mr plan05 117/117 plan10 237/237 rank05 247/247 rank10 410/410 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Zb plan05 243/243 plan10 355/355 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Zf plan05 57/57 plan10 158/158 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Zs plan05 38/38 plan10 63/63 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Zt plan05 70/70 plan10 161/161 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Ta plan05 89/89 plan10 182/182 rank05 85/85 rank10 175/175 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Tn plan05 94/94 plan10 177/177 rank05 93/93 rank10 186/186 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz S2 plan05 93/93 plan10 180/180 rank05 98/98 rank10 179/179 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz S20 plan05 94/94 plan10 183/183 rank05 91/91 rank10 184/184 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Ck plan05 83/83 plan10 169/169 rank05 97/97 rank10 192/192 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz In plan05 88/88 plan10 173/173 rank05 85/85 rank10 174/174 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Me plan05 87/87 plan10 179/179 rank05 199/199 rank10 325/325 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Mp plan05 72/72 plan10 155/155 rank05 168/168 rank10 289/289 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Oh plan05 80/80 plan10 160/160 rank05 118/118 rank10 232/232 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Rf plan05 96/96 plan10 188/188 rank05 98/98 rank10 187/187 PASS
+CHECK A world=W0 size=7 gap=240 score=buzz Mr plan05 96/96 plan10 178/178 rank05 210/210 rank10 330/330 PASS
+CHECK A world=W0 size=7 gap=240 score=click Zb plan05 230/230 plan10 356/356 PASS
+CHECK A world=W0 size=7 gap=240 score=click Zf plan05 76/76 plan10 167/167 PASS
+CHECK A world=W0 size=7 gap=240 score=click Zs plan05 30/30 plan10 30/30 PASS
+CHECK A world=W0 size=7 gap=240 score=click Zt plan05 65/65 plan10 164/164 PASS
+CHECK A world=W0 size=7 gap=240 score=click Ta plan05 86/86 plan10 167/167 rank05 86/86 rank10 166/166 PASS
+CHECK A world=W0 size=7 gap=240 score=click Tn plan05 85/85 plan10 170/170 rank05 89/89 rank10 179/179 PASS
+CHECK A world=W0 size=7 gap=240 score=click S2 plan05 76/76 plan10 174/174 rank05 87/87 rank10 179/179 PASS
+CHECK A world=W0 size=7 gap=240 score=click S20 plan05 90/90 plan10 164/164 rank05 89/89 rank10 163/163 PASS
+CHECK A world=W0 size=7 gap=240 score=click Ck plan05 91/91 plan10 177/177 rank05 125/125 rank10 215/215 PASS
+CHECK A world=W0 size=7 gap=240 score=click In plan05 82/82 plan10 158/158 rank05 81/81 rank10 155/155 PASS
+CHECK A world=W0 size=7 gap=240 score=click Me plan05 91/91 plan10 162/162 rank05 287/287 rank10 431/431 PASS
+CHECK A world=W0 size=7 gap=240 score=click Mp plan05 61/61 plan10 119/119 rank05 237/237 rank10 371/371 PASS
+CHECK A world=W0 size=7 gap=240 score=click Oh plan05 95/95 plan10 180/180 rank05 132/132 rank10 248/248 PASS
+CHECK A world=W0 size=7 gap=240 score=click Rf plan05 80/80 plan10 187/187 rank05 87/87 rank10 178/178 PASS
+CHECK A world=W0 size=7 gap=240 score=click Mr plan05 94/94 plan10 159/159 rank05 286/286 rank10 431/431 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Zb plan05 143/143 plan10 241/241 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Zf plan05 99/99 plan10 200/200 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Zs plan05 71/71 plan10 137/137 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Zt plan05 91/91 plan10 195/195 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Ta plan05 85/85 plan10 182/182 rank05 91/91 rank10 172/172 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Tn plan05 83/83 plan10 183/183 rank05 82/82 rank10 182/182 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz S2 plan05 81/81 plan10 176/176 rank05 87/87 rank10 175/175 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz S20 plan05 87/87 plan10 181/181 rank05 84/84 rank10 170/170 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Ck plan05 88/88 plan10 177/177 rank05 106/106 rank10 210/210 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz In plan05 86/86 plan10 174/174 rank05 76/76 rank10 169/169 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Me plan05 94/94 plan10 191/191 rank05 186/186 rank10 340/340 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Mp plan05 94/94 plan10 174/174 rank05 178/178 rank10 308/308 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Oh plan05 70/70 plan10 150/150 rank05 130/130 rank10 233/233 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Rf plan05 90/90 plan10 196/196 rank05 94/94 rank10 197/197 PASS
+CHECK A world=W0 size=29 gap=240 score=buzz Mr plan05 88/88 plan10 193/193 rank05 188/188 rank10 333/333 PASS
+CHECK A world=W0 size=29 gap=240 score=click Zb plan05 152/152 plan10 263/263 PASS
+CHECK A world=W0 size=29 gap=240 score=click Zf plan05 107/107 plan10 203/203 PASS
+CHECK A world=W0 size=29 gap=240 score=click Zs plan05 60/60 plan10 145/145 PASS
+CHECK A world=W0 size=29 gap=240 score=click Zt plan05 106/106 plan10 203/203 PASS
+CHECK A world=W0 size=29 gap=240 score=click Ta plan05 83/83 plan10 189/189 rank05 82/82 rank10 186/186 PASS
+CHECK A world=W0 size=29 gap=240 score=click Tn plan05 92/92 plan10 189/189 rank05 87/87 rank10 179/179 PASS
+CHECK A world=W0 size=29 gap=240 score=click S2 plan05 92/92 plan10 187/187 rank05 91/91 rank10 192/192 PASS
+CHECK A world=W0 size=29 gap=240 score=click S20 plan05 88/88 plan10 187/187 rank05 95/95 rank10 191/191 PASS
+CHECK A world=W0 size=29 gap=240 score=click Ck plan05 82/82 plan10 177/177 rank05 127/127 rank10 215/215 PASS
+CHECK A world=W0 size=29 gap=240 score=click In plan05 94/94 plan10 186/186 rank05 94/94 rank10 198/198 PASS
+CHECK A world=W0 size=29 gap=240 score=click Me plan05 97/97 plan10 180/180 rank05 290/290 rank10 429/429 PASS
+CHECK A world=W0 size=29 gap=240 score=click Mp plan05 73/73 plan10 147/147 rank05 238/238 rank10 379/379 PASS
+CHECK A world=W0 size=29 gap=240 score=click Oh plan05 117/117 plan10 226/226 rank05 153/153 rank10 265/265 PASS
+CHECK A world=W0 size=29 gap=240 score=click Rf plan05 101/101 plan10 213/213 rank05 95/95 rank10 207/207 PASS
+CHECK A world=W0 size=29 gap=240 score=click Mr plan05 102/102 plan10 187/187 rank05 287/287 rank10 426/426 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Zb plan05 344/344 plan10 478/478 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Zf plan05 101/101 plan10 240/240 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Zs plan05 68/68 plan10 88/88 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Zt plan05 126/126 plan10 254/254 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Ta plan05 252/252 plan10 398/398 rank05 250/250 rank10 390/390 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Tn plan05 254/254 plan10 398/398 rank05 249/249 rank10 397/397 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz S2 plan05 266/266 plan10 403/403 rank05 252/252 rank10 406/406 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz S20 plan05 266/266 plan10 407/407 rank05 274/274 rank10 407/407 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Ck plan05 204/204 plan10 319/319 rank05 209/209 rank10 325/325 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz In plan05 134/134 plan10 239/239 rank05 101/101 rank10 215/215 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Me plan05 144/144 plan10 253/253 rank05 203/203 rank10 348/348 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Mp plan05 145/145 plan10 243/243 rank05 203/203 rank10 347/347 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Oh plan05 112/112 plan10 199/199 rank05 129/129 rank10 229/229 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Rf plan05 102/102 plan10 199/199 rank05 109/109 rank10 207/207 PASS
+CHECK A world=W1 size=7 gap=240 score=buzz Mr plan05 147/147 plan10 266/266 rank05 209/209 rank10 343/343 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Zb plan05 488/488 plan10 677/677 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Zf plan05 396/396 plan10 587/587 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Zs plan05 174/174 plan10 299/299 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Zt plan05 394/394 plan10 590/590 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Ta plan05 539/539 plan10 758/758 rank05 527/527 rank10 748/748 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Tn plan05 535/535 plan10 762/762 rank05 537/537 rank10 764/764 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz S2 plan05 552/552 plan10 757/757 rank05 544/544 rank10 747/747 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz S20 plan05 560/560 plan10 771/771 rank05 547/547 rank10 766/766 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Ck plan05 401/401 plan10 605/605 rank05 378/378 rank10 588/588 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz In plan05 228/228 plan10 414/414 rank05 144/144 rank10 256/256 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Me plan05 170/170 plan10 287/287 rank05 188/188 rank10 312/312 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Mp plan05 152/152 plan10 284/284 rank05 158/158 rank10 273/273 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Oh plan05 97/97 plan10 201/201 rank05 99/99 rank10 196/196 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Rf plan05 92/92 plan10 184/184 rank05 88/88 rank10 192/192 PASS
+CHECK A world=W1 size=29 gap=240 score=buzz Mr plan05 171/171 plan10 278/278 rank05 185/185 rank10 313/313 PASS
+CHECK gate 8/8 PASS
+CHECK gate world=W0 size=7 gap=none Rf 109/2000 Wilson z=2.734  4.2208- 7.0109 PASS
+CHECK gate world=W0 size=29 gap=none Rf 105/2000 Wilson z=2.734  4.0455- 6.7877 PASS
+CHECK gate world=W1 size=7 gap=none Rf 83/2000 Wilson z=2.734  3.0918- 5.5496 PASS
+CHECK gate world=W1 size=29 gap=none Rf 90/2000 Wilson z=2.734  3.3931- 5.9457 PASS
+CHECK gate world=W0 size=7 gap=240 Rf 98/2000 Wilson z=2.734  3.7400- 6.3958 PASS
+CHECK gate world=W0 size=29 gap=240 Rf 94/2000 Wilson z=2.734  3.5663- 6.1711 PASS
+CHECK gate world=W1 size=7 gap=240 Rf 109/2000 Wilson z=2.734  4.2208- 7.0109 PASS
+CHECK gate world=W1 size=29 gap=240 Rf 88/2000 Wilson z=2.734  3.3068- 5.8327 PASS
+CHECK B 208/208 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Zb at05 621/621 at10 716/716 honest= 33.90%/ 33.90% cut=0.000000/0.000000 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Zf at05 352/352 at10 516/516 honest= 35.20%/ 35.20% cut=0.046875/0.046875 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Zs at05 227/227 at10 245/245 honest= 24.50%/ 24.50% cut=0.062500/0.062500 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Ta at05 492/492 at10 599/599 honest= 44.90%/ 44.90% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Tn at05 479/479 at10 613/613 honest= 41.70%/ 41.70% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz S2 at05 483/483 at10 594/594 honest= 45.10%/ 45.10% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz S20 at05 478/478 at10 599/599 honest= 44.30%/ 44.30% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Ck at05 505/505 at10 615/615 honest= 45.30%/ 45.30% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz In at05 512/512 at10 630/630 honest= 49.50%/ 49.50% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Me at05 508/508 at10 617/617 honest= 45.30%/ 45.30% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Mp at05 572/572 at10 675/675 honest= 63.00%/ 63.00% cut=0.074627/0.074627 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Oh at05 349/349 at10 456/456 honest= 28.50%/ 28.50% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=7 share=0.2 score=buzz Rf at05 399/399 at10 542/542 honest= 37.80%/ 37.80% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Zb at05 163/163 at10 227/227 honest=  6.60%/  6.60% cut=0.004000/0.004000 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Zf at05 51/51 at10 105/105 honest=  5.10%/  5.10% cut=0.046875/0.046875 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Zs at05 15/15 at10 15/15 honest=  1.50%/  1.50% cut=0.031250/0.031250 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Ta at05 55/55 at10 109/109 honest=  5.20%/  5.20% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Tn at05 49/49 at10 110/110 honest=  4.90%/  4.90% cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.2 score=click S2 at05 55/55 at10 114/114 honest=  5.50%/  5.50% cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.2 score=click S20 at05 58/58 at10 110/110 honest=  5.80%/  5.80% cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Ck at05 60/60 at10 127/127 honest=  5.20%/  5.20% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.2 score=click In at05 106/106 at10 155/155 honest=  6.60%/  6.60% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Me at05 91/91 at10 144/144 honest=  6.20%/  6.20% cut=0.024876/0.024876 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Mp at05 57/57 at10 114/114 honest=  5.10%/  5.10% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Oh at05 73/73 at10 122/122 honest=  6.20%/  6.20% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.2 score=click Rf at05 51/51 at10 110/110 honest=  4.50%/  4.50% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Zb at05 945/945 at10 970/970 honest= 93.00%/ 93.00% cut=0.030000/0.030000 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Zf at05 936/936 at10 965/965 honest= 93.80%/ 93.80% cut=0.051000/0.051000 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Zs at05 896/896 at10 950/950 honest= 93.00%/ 93.00% cut=0.063915/0.063915 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Ta at05 950/950 at10 975/975 honest= 94.10%/ 94.10% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Tn at05 953/953 at10 980/980 honest= 93.90%/ 93.90% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz S2 at05 950/950 at10 978/978 honest= 93.80%/ 93.80% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz S20 at05 957/957 at10 977/977 honest= 94.10%/ 94.10% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Ck at05 946/946 at10 975/975 honest= 93.60%/ 93.60% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz In at05 953/953 at10 970/970 honest= 93.80%/ 93.80% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Me at05 955/955 at10 975/975 honest= 93.70%/ 93.70% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Mp at05 992/992 at10 998/998 honest= 99.60%/ 99.60% cut=0.074627/0.074627 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Oh at05 722/722 at10 794/794 honest= 65.20%/ 65.20% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=29 share=0.2 score=buzz Rf at05 952/952 at10 982/982 honest= 95.10%/ 95.10% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Zb at05 67/67 at10 125/125 honest=  3.60%/  3.60% cut=0.026000/0.026000 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Zf at05 42/42 at10 97/97 honest=  4.00%/  4.00% cut=0.046000/0.046000 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Zs at05 21/21 at10 71/71 honest=  2.10%/  2.10% cut=0.052239/0.052239 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Ta at05 34/34 at10 82/82 honest=  3.90%/  3.90% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Tn at05 38/38 at10 85/85 honest=  4.00%/  4.00% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.2 score=click S2 at05 37/37 at10 80/80 honest=  4.30%/  4.30% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.2 score=click S20 at05 34/34 at10 78/78 honest=  4.30%/  4.30% cut=0.059701/0.059701 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Ck at05 42/42 at10 90/90 honest=  4.50%/  4.50% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.2 score=click In at05 65/65 at10 129/129 honest=  4.00%/  4.00% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Me at05 70/70 at10 127/127 honest=  3.80%/  3.80% cut=0.024876/0.024876 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Mp at05 62/62 at10 109/109 honest=  4.90%/  4.90% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Oh at05 77/77 at10 120/120 honest=  6.20%/  6.20% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.2 score=click Rf at05 41/41 at10 91/91 honest=  4.00%/  4.00% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Zb at05 782/782 at10 858/858 honest= 55.10%/ 55.10% cut=0.002000/0.002000 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Zf at05 537/537 at10 696/696 honest= 53.70%/ 53.70% cut=0.046875/0.046875 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Zs at05 336/336 at10 339/339 honest= 33.90%/ 33.90% cut=0.062500/0.062500 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Ta at05 787/787 at10 866/866 honest= 71.40%/ 71.40% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Tn at05 784/784 at10 872/872 honest= 71.30%/ 71.30% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz S2 at05 781/781 at10 868/868 honest= 68.80%/ 68.80% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz S20 at05 784/784 at10 867/867 honest= 67.50%/ 67.50% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Ck at05 733/733 at10 825/825 honest= 75.60%/ 75.60% cut=0.059701/0.059701 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz In at05 693/693 at10 787/787 honest= 74.60%/ 74.60% cut=0.074627/0.074627 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Me at05 730/730 at10 809/809 honest= 68.90%/ 68.90% cut=0.034826/0.034826 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Mp at05 773/773 at10 854/854 honest= 76.20%/ 76.20% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Oh at05 708/708 at10 799/799 honest= 68.20%/ 68.20% cut=0.039801/0.039801 PASS
+CHECK B world=W1 size=7 share=0.2 score=buzz Rf at05 687/687 at10 794/794 honest= 71.10%/ 71.10% cut=0.059701/0.059701 PASS
+CHECK B world=W1 size=7 share=0.2 score=click Zb at05 818/818 at10 866/866 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Zf at05 651/651 at10 772/772 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Zs at05 397/397 at10 397/397 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Ta at05 654/654 at10 757/757 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Tn at05 653/653 at10 760/760 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click S2 at05 652/652 at10 761/761 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click S20 at05 675/675 at10 776/776 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Ck at05 298/298 at10 458/458 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click In at05 713/713 at10 803/803 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Me at05 507/507 at10 603/603 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Mp at05 565/565 at10 661/661 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.2 score=click Oh at05 77/77 at10 145/145 honest=  4.30%/  4.30% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.2 score=click Rf at05 53/53 at10 104/104 honest=  5.30%/  5.30% cut=0.049751/0.049751 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Zb at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.038000/0.038000 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Zf at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.061000/0.061000 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Zs at05 988/988 at10 996/996 honest= 99.50%/ 99.50% cut=0.075519/0.075519 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Ta at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.029851/0.029851 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Tn at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz S2 at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.029851/0.029851 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz S20 at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Ck at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.069652/0.069652 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz In at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.199005/0.199005 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Me at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Mp at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Oh at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=29 share=0.2 score=buzz Rf at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.054726/0.054726 PASS
+CHECK B world=W1 size=29 share=0.2 score=click Zb at05 999/999 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Zf at05 998/998 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Zs at05 997/997 at10 999/999 honest=  2.50%/  2.50% cut=0.000000/0.000000 PASS
+CHECK B world=W1 size=29 share=0.2 score=click Ta at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Tn at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click S2 at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click S20 at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Ck at05 988/988 at10 997/997 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click In at05 1000/1000 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Me at05 898/898 at10 937/937 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Mp at05 953/953 at10 970/970 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.2 score=click Oh at05 87/87 at10 132/132 honest=  4.40%/  4.40% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=29 share=0.2 score=click Rf at05 42/42 at10 94/94 honest=  3.70%/  3.70% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Zb at05 943/943 at10 959/959 honest= 80.40%/ 80.40% cut=0.000000/0.000000 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Zf at05 797/797 at10 905/905 honest= 79.70%/ 79.70% cut=0.046875/0.046875 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Zs at05 661/661 at10 697/697 honest= 69.70%/ 69.70% cut=0.062500/0.062500 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Ta at05 895/895 at10 935/935 honest= 86.80%/ 86.80% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Tn at05 892/892 at10 931/931 honest= 87.10%/ 87.10% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz S2 at05 891/891 at10 925/925 honest= 88.00%/ 88.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz S20 at05 889/889 at10 933/933 honest= 87.90%/ 87.90% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Ck at05 890/890 at10 933/933 honest= 87.30%/ 87.30% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz In at05 905/905 at10 932/932 honest= 89.70%/ 89.70% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Me at05 913/913 at10 934/934 honest= 89.60%/ 89.60% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Mp at05 974/974 at10 986/986 honest= 98.10%/ 98.10% cut=0.074627/0.074627 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Oh at05 821/821 at10 881/881 honest= 78.10%/ 78.10% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=7 share=0.5 score=buzz Rf at05 870/870 at10 932/932 honest= 85.70%/ 85.70% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Zb at05 127/127 at10 187/187 honest=  5.10%/  5.10% cut=0.004000/0.004000 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Zf at05 44/44 at10 87/87 honest=  4.40%/  4.40% cut=0.046875/0.046875 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Zs at05 17/17 at10 17/17 honest=  1.70%/  1.70% cut=0.031250/0.031250 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Ta at05 40/40 at10 85/85 honest=  3.50%/  3.50% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Tn at05 39/39 at10 82/82 honest=  3.90%/  3.90% cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.5 score=click S2 at05 44/44 at10 81/81 honest=  4.40%/  4.40% cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.5 score=click S20 at05 42/42 at10 78/78 honest=  4.20%/  4.20% cut=0.049751/0.049751 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Ck at05 52/52 at10 91/91 honest=  4.70%/  4.70% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.5 score=click In at05 76/76 at10 117/117 honest=  4.90%/  4.90% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Me at05 71/71 at10 119/119 honest=  4.50%/  4.50% cut=0.024876/0.024876 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Mp at05 48/48 at10 98/98 honest=  4.40%/  4.40% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Oh at05 62/62 at10 107/107 honest=  5.70%/  5.70% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=7 share=0.5 score=click Rf at05 49/49 at10 90/90 honest=  4.30%/  4.30% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Zb at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.030000/0.030000 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Zf at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.051000/0.051000 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Zs at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.063915/0.063915 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Ta at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Tn at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz S2 at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz S20 at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Ck at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz In at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Me at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.034826/0.034826 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Mp at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.074627/0.074627 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Oh at05 995/995 at10 995/995 honest= 99.40%/ 99.40% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=29 share=0.5 score=buzz Rf at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.044776/0.044776 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Zb at05 78/78 at10 127/127 honest=  4.50%/  4.50% cut=0.026000/0.026000 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Zf at05 49/49 at10 95/95 honest=  4.80%/  4.80% cut=0.046000/0.046000 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Zs at05 31/31 at10 67/67 honest=  3.30%/  3.30% cut=0.052239/0.052239 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Ta at05 49/49 at10 98/98 honest=  5.20%/  5.20% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Tn at05 46/46 at10 100/100 honest=  5.50%/  5.50% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.5 score=click S2 at05 55/55 at10 95/95 honest=  5.90%/  5.90% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.5 score=click S20 at05 51/51 at10 101/101 honest=  5.80%/  5.80% cut=0.059701/0.059701 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Ck at05 51/51 at10 97/97 honest=  5.60%/  5.60% cut=0.054726/0.054726 PASS
+CHECK B world=W0 size=29 share=0.5 score=click In at05 83/83 at10 131/131 honest=  5.50%/  5.50% cut=0.029851/0.029851 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Me at05 77/77 at10 133/133 honest=  5.20%/  5.20% cut=0.024876/0.024876 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Mp at05 75/75 at10 123/123 honest=  6.30%/  6.30% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Oh at05 65/65 at10 110/110 honest=  5.10%/  5.10% cut=0.039801/0.039801 PASS
+CHECK B world=W0 size=29 share=0.5 score=click Rf at05 50/50 at10 104/104 honest=  4.40%/  4.40% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Zb at05 993/993 at10 998/998 honest= 95.20%/ 95.20% cut=0.002000/0.002000 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Zf at05 930/930 at10 984/984 honest= 93.00%/ 93.00% cut=0.046875/0.046875 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Zs at05 795/795 at10 801/801 honest= 80.10%/ 80.10% cut=0.062500/0.062500 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Ta at05 995/995 at10 999/999 honest= 98.80%/ 98.80% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Tn at05 997/997 at10 999/999 honest= 99.00%/ 99.00% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz S2 at05 996/996 at10 999/999 honest= 98.90%/ 98.90% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz S20 at05 995/995 at10 999/999 honest= 98.60%/ 98.60% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Ck at05 997/997 at10 1000/1000 honest= 99.90%/ 99.90% cut=0.059701/0.059701 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz In at05 995/995 at10 998/998 honest= 99.80%/ 99.80% cut=0.074627/0.074627 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Me at05 994/994 at10 997/997 honest= 99.00%/ 99.00% cut=0.034826/0.034826 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Mp at05 995/995 at10 998/998 honest= 99.50%/ 99.50% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Oh at05 993/993 at10 996/996 honest= 98.90%/ 98.90% cut=0.039801/0.039801 PASS
+CHECK B world=W1 size=7 share=0.5 score=buzz Rf at05 988/988 at10 996/996 honest= 98.90%/ 98.90% cut=0.059701/0.059701 PASS
+CHECK B world=W1 size=7 share=0.5 score=click Zb at05 827/827 at10 870/870 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Zf at05 661/661 at10 783/783 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Zs at05 430/430 at10 430/430 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Ta at05 654/654 at10 769/769 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Tn at05 669/669 at10 766/766 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click S2 at05 669/669 at10 760/760 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click S20 at05 679/679 at10 781/781 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Ck at05 305/305 at10 472/472 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click In at05 708/708 at10 800/800 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Me at05 521/521 at10 611/611 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Mp at05 565/565 at10 677/677 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=7 share=0.5 score=click Oh at05 82/82 at10 149/149 honest=  3.70%/  3.70% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=7 share=0.5 score=click Rf at05 52/52 at10 108/108 honest=  5.20%/  5.20% cut=0.049751/0.049751 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Zb at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.038000/0.038000 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Zf at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.061000/0.061000 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Zs at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.075519/0.075519 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Ta at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.029851/0.029851 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Tn at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz S2 at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.029851/0.029851 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz S20 at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.024876/0.024876 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Ck at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.069652/0.069652 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz In at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.199005/0.199005 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Me at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.039801/0.039801 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Mp at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Oh at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.044776/0.044776 PASS
+CHECK B world=W1 size=29 share=0.5 score=buzz Rf at05 1000/1000 at10 1000/1000 honest=100.00%/100.00% cut=0.054726/0.054726 PASS
+CHECK B world=W1 size=29 share=0.5 score=click Zb at05 996/996 at10 999/999 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Zf at05 997/997 at10 999/999 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Zs at05 996/996 at10 999/999 honest=  2.30%/  2.30% cut=0.000000/0.000000 PASS
+CHECK B world=W1 size=29 share=0.5 score=click Ta at05 998/998 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Tn at05 998/998 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click S2 at05 999/999 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click S20 at05 999/999 at10 1000/1000 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Ck at05 980/980 at10 997/997 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click In at05 997/997 at10 999/999 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Me at05 902/902 at10 936/936 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Mp at05 941/941 at10 968/968 honest=missing/missing cut=missing/missing PASS
+CHECK B world=W1 size=29 share=0.5 score=click Oh at05 91/91 at10 141/141 honest=  4.30%/  4.30% cut=0.019900/0.019900 PASS
+CHECK B world=W1 size=29 share=0.5 score=click Rf at05 37/37 at10 94/94 honest=  3.20%/  3.20% cut=0.044776/0.044776 PASS
