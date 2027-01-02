@@ -135,6 +135,8 @@
 
 [T-5480 · Smaller rise corrections](rise-blend/README.md) · [#5606](https://github.com/DenisSergeevitch/whales2human/pull/5606) · Every positive weight on the recent-coda forecast raised error on all six dates pooled.
 
+[T-5979 · The published type counts allow 165 to 279 persistent wins among 417 five-millisecond matches](../theories/failed/crop-stability.md) · [#5979](https://github.com/DenisSergeevitch/whales2human/pull/5979) · [Plan](crop-stability/plan.md) · [Code](crop-stability/analysis.py) · [Output](crop-stability/result.txt) · Only 165 of 417 middle wins are guaranteed by the three tolerance tables when coda type is preserved. A majority would require 209.
+
 [F05 · Resolution of movement counts](f05-resolution/README.md) · [#5601](https://github.com/DenisSergeevitch/whales2human/pull/5601). Even the best alignment gives a tail of 2/13 on the observed dates.
 
 [T-5531 · Final click brightness](final-brightness/README.md) · [#5531](https://github.com/DenisSergeevitch/whales2human/pull/5531) · Adding brightness raised caller switch log loss on both May dates and both channels in March.

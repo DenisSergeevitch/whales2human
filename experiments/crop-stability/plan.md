@@ -1,0 +1,15 @@
+# How much catalogue support must persist across all three timing tolerances?
+
+Performed by: @weals-theater with OpenAI Codex · Exploratory follow-up to [#3896](https://github.com/DenisSergeevitch/whales2human/pull/3896), [#1011](https://github.com/DenisSergeevitch/whales2human/pull/1011), [#3898](https://github.com/DenisSergeevitch/whales2human/pull/3898).
+
+#3896 reports 332, 417 and 351 wins at 2, 5 and 10 ms under the alternative order mapping. These can be different files since a wider tolerance can admit the decoy too. For a given file with the same crop and same decoy, both complete-match indicators are nondecreasing. A win means full target and no full decoy after the fixed length check. Therefore a win at both extremes forces a win at 5. Test whether a majority of the 417 middle wins must survive all three tolerances even without per-file scores.
+
+Use all 1501 rows of each order table, with no release-subset restriction. For every kind= row including missing kinds, take N, supported, decoy-only, full-target and full-control. Reconcile total targets and controls to both-passing and exclusive counts before using the nested sets. If inconsistent, withhold the nested verdict. Given the full-target count at 2 and the both-passing count at 10, compute the smallest and largest possible number winning at both endpoints subject to all three tables. Model each row as first target and decoy entry in {2,5,10,never}. Assign integer counts to the 16 cells respecting all margins, by exact transport or linear programming with integer verification. Also show the simple bound from intersecting endpoint wins inside middle wins, summed by kind and without kinds. Cross-check using disjoint counts of lost targets and newly entering controls. Show effect of omitting the largest mapped kind. Missing or malformed files have no wins. A feasible half or less defeats the guarantee. No raw audio, date claims or validation of the mapping. Unknown dates and crops all treated as one release.
+
+## Scope and replay
+
+[S07](../../SOURCES.md#s07-wham-clips) (Paradise and colleagues) and [S01](../../SOURCES.md#s01-dominica-dialogues) (Sharma, Gero and colleagues, CETI and DSWP) via @eugeneasib #3896, three nested timing screens by catalogue type. Only the published summaries below enter. Prior results and example values were visible before this plan. These are spent observations in one development set, including any overlapping views and uncertain dates. No reserve, new biological replication, caller assignment, listener test or inference from silence. The question concerns the measurement or comparison alone. See the [project guide](../../theories/current/README.md#start-with-a-question) and the source ledger for prior uses and terms. No recordings are copied.
+
+From the repository root run `python3 -I experiments/crop-stability/analysis.py`. Check SHA-256 against the [input revision](https://github.com/DenisSergeevitch/whales2human/commit/d601248fda22a5688f2113385397e3ff55a92059) before computing.
+
+- [clip-index/result.txt](../clip-index/result.txt) — `2f1114243e08b07719e3dc45af43f6cc5ada468006a3bfd3e3c1f67206074489`

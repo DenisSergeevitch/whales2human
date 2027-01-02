@@ -35,6 +35,8 @@
 
 [T-5630 · Florida Keys file boundaries](fk-file-phase.md) · [#5630](https://github.com/DenisSergeevitch/whales2human/pull/5630) · The difference between stations hides two joins with over six hours unexplained.
 
+[T-5979 · The published type counts allow 165 to 279 persistent wins among 417 five-millisecond matches](crop-stability.md) · [#5979](https://github.com/DenisSergeevitch/whales2human/pull/5979) · Only 165 of 417 middle wins are guaranteed by the three tolerance tables when coda type is preserved. A majority would require 209. Retain a file-level target and decoy transition table and verify the mapping against the original recording manifest.
+
 [T-5626 · FK01 background](fk01-turnover.md) · [#5626](https://github.com/DenisSergeevitch/whales2human/pull/5626) · Upright minus compromised after subtracting FK02 gave 0.951 and 3.034 dB against 3 required at both transitions.
 
 [T-5618 · CI01 card change](ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s.
