@@ -5,8 +5,9 @@ nothing from `seven.py`, `reflocks.py`, `locks.py` or `mismatch.py`. It uses the
 supervisor's second count of T-5805 (`experiments/tag-ref-locks/recount.py`) for the
 random stream, the nearer-side count, the lock worlds (own placement, own draw of `u`,
 own lock rule) and the reading of the run's file. Like that count it takes from the
-bench the per-second buzz score of each listener and the finished cue lists of W0 and
-W1: it is independent of this task's program, not of the bench.
+bench the loaded tags with their hunts, the encounters with their listeners, the
+stranger pools, the per-second buzz score of each listener and the finished cue lists
+of W0 and W1: it is independent of this task's program, not of the bench.
 
 What is new here is the study of 7 encounters: stream 0 of a seed draws 7 encounters
 with replacement, then one stranger for each in that order; stream 13 draws the 200

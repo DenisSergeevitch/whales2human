@@ -17,7 +17,9 @@ check P printed, and what checks P, W, B and S compared. test_table.py holds the
 29 against reflocks.txt and the counts of T-5632 below against its output.txt.
 
 Two tables are not in the plan: how many of 32 cells would fall outside "holds" at a true
-5%, and T-5734's counts on draws a and b beside the sixteen counts of each level.
+5%, and T-5734's counts on draws a and b beside the sixteen counts of each level. Of the
+families of readings the plan gives the chance counts of F and of the rank correlation; the
+rows of the mean of D and of the splits are not in the plan.
 
 Standard library only. The shared rules are called from experiments/tag-ref-locks/table.py
 and, through it, from experiments/tag-lock-draws/table.py.
@@ -44,7 +46,6 @@ LEVELS, LETTERS, SETS, N, CELLS = rules.LEVELS, rules.LETTERS, refs.SETS, rules.
 REFS, OTHER = refs.REFS, refs.OTHER
 NAME = dict(refs.NAME, matched="matched")
 FOURTEEN = tuple(comp for comp in rules.ORDER if comp != "Rf")
-TURNS = ("Ta", "Tn", "S2", "S20")
 SEEDS = {(50, "A"): 308000, (50, "B"): 312000, (75, "A"): 316000, (75, "B"): 320000}
 READINGS = [(ref, level) for ref in REFS for level in LEVELS]
 OTHER_READINGS = [(ref, level) for ref in OTHER for level in LEVELS]
@@ -376,7 +377,15 @@ def families(counts, splits, then, crossed):
     for ref in OTHER:
         small = sum(refs.split_p(*splits[cell][ref]) <= 0.05 for cell in CELLS)
         rows.append((f"Split of the excess, {NAME[ref]}, p ≤ .05", small, 32, 0.05))
-    return [(what, f"{k} of {n}", f"{n * rate:.1f}") for what, k, n, rate in rows]
+    out = []
+    for what, k, n, rate in rows:
+        chance = f"{n * rate:.1f}"
+        if what.startswith("Mean of D"):
+            chance += ", if the eight D were independent"  # they share their studies
+        elif what.startswith("Split"):
+            chance = "at most " + chance  # the exact p is discrete
+        out.append((what, f"{k} of {n}", chance))
+    return out
 
 
 # ---------------------------------------------------------------- tables

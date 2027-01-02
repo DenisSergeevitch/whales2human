@@ -263,11 +263,11 @@ Written by `table.py` from `seven.txt`, `checks.txt` and `recount.txt`. Counts a
 | F on the excess | 2 of 4 | 0.2 |
 | F on the fourteen others | 8 of 28 | 1.4 |
 | F on the counts of Rf, draws c to h | 1 of 6 | 0.3 |
-| Mean of D on the counts of Rf, beyond two standard errors | 4 of 6 | 0.5 |
-| Mean of D on the excess, beyond two standard errors | 0 of 4 | 0.3 |
+| Mean of D on the counts of Rf, beyond two standard errors | 4 of 6 | 0.5, if the eight D were independent |
+| Mean of D on the excess, beyond two standard errors | 0 of 4 | 0.3, if the eight D were independent |
 | Rank correlation with 29, p ≤ .05 | 2 of 6 | 0.3 |
-| Split of the excess, clock, p ≤ .05 | 20 of 32 | 1.6 |
-| Split of the excess, hunt-number, p ≤ .05 | 8 of 32 | 1.6 |
+| Split of the excess, clock, p ≤ .05 | 20 of 32 | at most 1.6 |
+| Split of the excess, hunt-number, p ≤ .05 | 8 of 32 | at most 1.6 |
 
 ## 7 encounters beside 29
 

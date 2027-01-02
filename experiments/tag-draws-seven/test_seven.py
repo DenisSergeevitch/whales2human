@@ -157,7 +157,8 @@ def made_up_counts():
 
     Clock at 50 follows the locks. Clock at 75 follows the seeds. Of the others, Ta at 50
     follows the locks, Me is always near 250, Zs always near 60, and the rest sit at 100.
-    Ck at 75 is 130 in one draw on set B.
+    Ck at 75 is 130 in one draw on set B. The hunt-number count equals the matched one in
+    one cell (L50c on A), so that "0 is not above 0" is tested.
     """
     out = {}
     for cell in locks.all_cells():
@@ -173,6 +174,8 @@ def made_up_counts():
         found["matched"] = 100 + noise
         found["W0"] = 100 + 5 * d + sign * (-1) ** d if half else 115 + 10 * sign + noise
         found["W1"] = 89 + sign + noise
+        if locks.key_of(cell) == ("L50c", "A"):
+            found["W1"] = found["matched"]  # one cell with an excess of exactly 0
         out[locks.key_of(cell)] = found
     return out
 
@@ -298,11 +301,11 @@ def test_result(body, counts):
     check("headline of matched", line("HEADLINE level=50 ref=matched").split()[3:9],
           ["both=0", "A_only=0", "B_only=0", "neither=8", "mostly-not-too-generous", "not-shown"])
     check("one headline for each reading", body.count("HEADLINE "), 6 + 28)
-    # Matched and clock differ in every cell but where the lock draw adds nothing.
+    # No cell has a clock excess of 0. One cell has a hunt-number excess of 0 (L50c on A).
     every = [found["W0"] - found["matched"] for found in counts.values()]
     check("cells above the matched reference", line("ABOVE ref=W0").split()[3:],
           [f"above_0={sum(e > 0 for e in every)}", f"at_0={sum(e == 0 for e in every)}", f"below_0={sum(e < 0 for e in every)}", "of=32"])
-    check("hunt number is below", line("ABOVE ref=W1").split()[3:6], ["above_0=0", "at_0=0", "below_0=32"])
+    check("hunt number is below, and 0 is not above 0", line("ABOVE ref=W1").split()[3:6], ["above_0=0", "at_0=1", "below_0=31"])
     clock = [found["W0"] for found in counts.values()]
     check("words of the clock cells", line("WORDS level=50+75 ref=W0"),
           f"WORDS level=50+75 ref=W0 too_generous={sum(k >= 120 for k in clock)} holds={sum(80 < k < 120 for k in clock)} "
