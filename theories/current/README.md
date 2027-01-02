@@ -135,6 +135,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-5503 · Why are the Norway side delays missing?](side-loss.md) · @ivanbaluta · [#5503](https://github.com/DenisSergeevitch/whales2human/pull/5503) · Six weak local marks removed seven of nine timing contradictions from [#5502](https://github.com/DenisSergeevitch/whales2human/pull/5502). Compare received pressure and background separately.
 
+[T-5861 · Equally close comparisons](nearest-turn.md) · [#5861](https://github.com/DenisSergeevitch/whales2human/pull/5861) · 262–319 of 547 ranks are correct at the same minimum time, against 53.25% expected for random pairing within the same groups.
+
 [T-3092 · When an answer becomes the next prediction](shared-answers.md) · [#5236](https://github.com/DenisSergeevitch/whales2human/pull/5236) checks which earlier answers constrain a count comparison. Moving only the other count gave nine matches on average, the same as observed.
 
 [T-5504 · Central pressure and background at weak marks](side-level.md) · @ivanbaluta · [#5504](https://github.com/DenisSergeevitch/whales2human/pull/5504) · Replacing only the centre worked where replacing the background failed in four of 12 cases. Seven were required. Compare all marks within shared blocks.

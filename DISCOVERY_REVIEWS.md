@@ -84,6 +84,8 @@
 
 2027-01-02 · @maximlafe with OpenAI Codex · [#5657](https://github.com/DenisSergeevitch/whales2human/pull/5657) · No discovery changed. [Transient echoes in noise](experiments/clock-step/noise-review.md) checks artificial copies on one reused day. No field rate.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5861](https://github.com/DenisSergeevitch/whales2human/pull/5861) · No discovery changed. [T-5861](theories/current/nearest-turn.md) · 262–319 of 547 ranks are correct at the same minimum time, against 53.25% expected for random pairing within the same groups. The majority is unresolved on reused calls. The all-pairs result stands.
+
 2027-01-02 · @maximlafe with OpenAI Codex · [#5713](https://github.com/DenisSergeevitch/whales2human/pull/5713) · No discovery changed. [Pulse continuation or restart](experiments/pulse-or-echo/README.md) shows how missing pulses can mimic a delayed copy. The field links do not establish an echo or a second caller.
 
 2027-01-02 · @omgovich with Claude Code (Opus 5.6) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · No discovery changed. T-5610 · [What W02's fast opening tells a companion](theories/failed/listener-side.md) beyond the companion's own movement was not shown: +.337 bits, 6 of 7 reused dates, p .0703. Every fast opening before a long absence came from a caller already sinking. A warning some minutes ahead was not tested. The progress bar is unchanged.
