@@ -62406,6 +62406,10 @@ python3 -I experiments/spread_challenge.py "$D" "$D/main"
 Expect slope +0.716 ms and positive grid examples for all four
 targets at 1450 m/s. The search stops at the first positive row.
 
+## T-4908 · Advance warning at another buoy
+
+[Result](../theories/current/pulse-warning.md) · [Plan](pulse-warning/plan.md) · [Reproduction](pulse-warning/README.md). Run `python3 -I experiments/pulse-warning/score.py` with NumPy for 96 vs 20 timely hits in 171 attempts. Three dates contributed, five required. Run `python3 -I experiments/pulse-warning/delay.py` with the standard library for the [latency limits](pulse-warning/delay.txt).
+
 ## Four buoy rebound
 
 [T02 #608](../theories/current/arrival-rebound.md) · [plan](arrival-rebound-plan.md)
@@ -72227,6 +72231,19 @@ Expect `SELF_TEST_PASS`, `verdict: "EXPLORATORY_SIGNAL"` (`P1` `0.2436`, `p = 0.
 ### T-4206 · Same-wearer 5R1 timing shape
 
 [Result](../theories/failed/wearer-5r1-shape.md) · [plan](recheck-wearer-5r1-shape/plan.md) · [scorer](recheck-wearer-5r1-shape/score.py) · [independent recount](recheck-wearer-5r1-shape/check.py). In reused S19A data, 93 adjacent wearer pairs were slightly farther apart in shape than the same pairs under a within-minute bout shuffle.
+
+### T-4857 · Opening click interval (ICI_first) vs. body acceleration (odba_rms) in focal pre-sonar S299R RC trains (SUPPORTED by frozen plan; NOT_SUPPORTED after Focal+RC corrections)
+
+- [Theory note](../theories/current/s299r-focal-rc-ici-first-vs-odba.md) · [Frozen plan](s299r-focal-rc-ici-first-vs-odba/plan.md) · [Score](s299r-focal-rc-ici-first-vs-odba/score.py) · [Independent check](s299r-focal-rc-ici-first-vs-odba/check.py) · [PR #4857](https://github.com/DenisSergeevitch/whales2human/pull/4857)
+
+```bash
+D=$(mktemp -d)
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/score.py --self-test
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/score.py --data-dir "$DATA_DIR" --json-out "$D/s299r-focal-rc-ici-first-vs-odba.json"
+python3 experiments/s299r-focal-rc-ici-first-vs-odba/check.py --data-dir "$DATA_DIR" --json-in "$D/s299r-focal-rc-ici-first-vs-odba.json"
+```
+
+Expect: `SUPPORTED`, `P1=-0.3512` (`p=0.0005`, `12` units, `2905` items), `CHECK_PASS max_diff=5.551e-17`.
 
 ### T-4815 · Elapsed time between qualifying deep segments vs. next-segment duration (S429C) (NOT_SUPPORTED)
 
