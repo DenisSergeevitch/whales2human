@@ -1,0 +1,28 @@
+synthetic: touched, first, best 3 2 2
+S19A 3933 rows 461 listed
+unit n sum_together crowded first_loss best_loss loses_gate printed_band_loss
+all 713 2701 11 0 0 0 0
+threshold 476 2465 10 0 0 0 0
+printed 461 2418 9 0 0 0 0
+sw078a/sw078b 5 19 0 0 0 0 0
+parts 6 39 0 0 0 0 0
+sw078a/sw078c 21 109 1 0 0 0 0
+flagged 12 77 9 0 0 0 0
+sw078b/sw078c 5 33 0 0 0 0 0
+sw090a/sw090b 256 1398 7 0 0 0 0
+sw091a/sw091b 70 351 1 0 0 0 0
+sw119a/sw119b 94 459 0 0 0 0 0
+sw133a/sw133b 10 49 0 0 0 0 0
+dialogues 3840 rows 462 listed
+unit n sum_together crowded first_loss best_loss loses_gate printed_band_loss
+all 727 2704 2 0 0 0 0
+threshold 477 2466 1 0 0 0 0
+printed 462 2419 1 0 0 0 0
+sw078a/sw078b 5 19 0 0 0 0 0
+sw078a/sw078c 21 109 0 0 0 0 0
+sw078b/sw078c 6 33 0 0 0 0 0
+sw090a/sw090b 256 1398 0 0 0 0 0
+flagged 3 15 1 0 0 0 0
+sw091a/sw091b 70 351 1 0 0 0 0
+sw119a/sw119b 94 460 0 0 0 0 0
+sw133a/sw133b 10 49 0 0 0 0 0
