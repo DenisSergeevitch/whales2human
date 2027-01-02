@@ -17025,6 +17025,10 @@ peaks name the sensor, tick, RMS/background ratio and competing
 peak offset. Buoy lookup uses Tetra-A at 100 kHz on each recorder
 from 852 to 874 seconds, hashing little-endian float32 bytes.
 
+## Two approaching beats on an Arctic buoy
+
+[T-1045 · Forecast and waveform replay](beat-collision/README.md) · [#5814](https://github.com/DenisSergeevitch/whales2human/pull/5814) · [Result](../theories/failed/beat-collision.md). The warning lost to both histories. Four apparent gaps had a coherent candidate arrival.
+
 ## Missed clicks on the bottom array
 
 [T-1045](../theories/current/missed-click.md) · [plan and amendments](missed-click-plan.md)

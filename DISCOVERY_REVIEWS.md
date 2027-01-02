@@ -4811,6 +4811,8 @@ Reviewed 2026-12-26 in [#3305](https://github.com/DenisSergeevitch/whales2human/
 
 2026-12-23 · @Waland2 · [#1045](https://github.com/DenisSergeevitch/whales2human/pull/1045) · No discovery changed. [Restoring a peak](theories/current/missed-click.md) shortened 101 of 381 apparent pauses. An extra receiver supported 11, all outside the paired forecasts. The [forecast failed](theories/failed/path-profile-breaks.md). These recordings establish neither an identified listener nor a behavioral response. No progress change.
 
+2027-01-02 · @maximlafe with Codex · [#5814](https://github.com/DenisSergeevitch/whales2human/pull/5814). No discovery changed. [T-1045 · Two approaching beats](theories/failed/beat-collision.md) raised error on seven reused Arctic dates. Four selected waveform checks expose possible missed arrivals without identifying a listener.
+
 *Reviewed 2026-12-21 in [#1047](https://github.com/DenisSergeevitch/whales2human/pull/1047). No discovery changed. [T-1047 · unit-order](theories/failed/unit-order.md) — Ordered and sorted gaps both scored 12/12 held-out units. Gain 0 points, exact tail 37/66. The new test classifies whole catalogues and does not change W04's fourth-click forecast.*
 
 *Reviewed 2026-12-24 in [#2503](https://github.com/DenisSergeevitch/whales2human/pull/2503). No discovery changed. [T-2503](theories/failed/id-pcmnext.md) One natural return, shared audio and partly acoustic labels preclude independent caller verification.*

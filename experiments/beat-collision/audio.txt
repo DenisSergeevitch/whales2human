@@ -1,0 +1,40 @@
+2023-12-29 1792315 center 1835681 A 1836007 anchor_max_error 0
+predicted_B -0.1384 0.1214 0.0192 A 0.0634 -0.1110 0.1476
+width 100 known_B0_B1_A 1 1 1
+shift 0 sample 1835663 rho 0.8091 tau -0.14 0.11 0.01 to_B 0.01467 to_A 0.33036 from_A 344 nearest_mark 344 unlisted_and_below_limit True
+shift -6000 no peak passed
+shift 6000 no peak passed
+width 500 known_B0_B1_A 1 1 1
+shift 0 no peak passed
+shift -6000 no peak passed
+shift 6000 no peak passed
+2023-12-29 9776523 center 9840705 A 9839067 anchor_max_error 0
+predicted_B 0.1494 -0.1176 0.0293 A 0.1824 0.1249 0.2608
+width 100 known_B0_B1_A 1 1 1
+shift 0 sample 9840775 rho 0.8977 tau 0.15 -0.12 0.03 to_B 0.00253 to_A 0.33809 from_A 1708 nearest_mark 1708 unlisted_and_below_limit False
+shift -6000 no peak passed
+shift 6000 no peak passed
+width 500 known_B0_B1_A 1 1 1
+shift 0 sample 9840743 rho 0.7468 tau 0.15 -0.12 0.03 to_B 0.00253 to_A 0.33809 from_A 1676 nearest_mark 1676 unlisted_and_below_limit False
+shift -6000 no peak passed
+shift 6000 no peak passed
+2024-01-11 13232374 center 13298641 A 13297444 anchor_max_error 0
+predicted_B -0.0858 0.1730 0.0368 A 0.1460 -0.1158 0.0656
+width 100 known_B0_B1_A 1 1 1
+shift 0 sample 13298949 rho 0.7039 tau -0.08 0.18 0.04 to_B 0.00965 to_A 0.37309 from_A 1505 nearest_mark 1505 unlisted_and_below_limit False
+shift -6000 no peak passed
+shift 6000 no peak passed
+width 500 known_B0_B1_A 1 1 1
+shift 0 no peak passed
+shift -6000 no peak passed
+shift 6000 no peak passed
+2024-01-11 19348358 center 19393160 A 19391728 anchor_max_error 0
+predicted_B -0.1025 0.1627 0.0290 A -0.0659 -0.0326 0.1745
+width 100 known_B0_B1_A 1 1 1
+shift 0 sample 19393141 rho 0.8281 tau -0.10 0.16 0.03 to_B 0.00383 to_A 0.24321 from_A 1413 nearest_mark 1413 unlisted_and_below_limit False
+shift -6000 no peak passed
+shift 6000 no peak passed
+width 500 known_B0_B1_A 1 1 1
+shift 0 sample 19393212 rho 0.6959 tau -0.10 0.16 0.03 to_B 0.00383 to_A 0.24321 from_A 1484 nearest_mark 1484 unlisted_and_below_limit False
+shift -6000 no peak passed
+shift 6000 no peak passed

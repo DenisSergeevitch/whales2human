@@ -1,0 +1,29 @@
+day B t partners: B fit count and [mid early late] at unique fits
+2023-12-01 8 14845288 A=0 D=0
+2023-12-19 5 7739479 C=0 A=1/111 D=1/110
+2023-12-29 4 1792315 C=1/110 A2_distinct=True_separation_ms=148.375_travel=True A=0 D=0
+2023-12-29 2 2230577 C=1/100 A=1/100 D=2
+2023-12-29 4 5956439 C=0 A=0 D=0
+2023-12-29 7 9776523 C=1/100 A0_distinct=False_separation_ms=18.555_travel=True A=1/110 A0_distinct=True_separation_ms=81.610_travel=True D=0
+2023-12-29 7 10652378 C=1/100 A=0 D=1/100
+2023-12-29 9 15618961 C=1/111 A=0 D=0
+2023-12-29 11 16403084 C=1/100 A=0 D=1/111
+2024-01-11 0 1460759 C=1/100 A=1/100 D=1/100
+2024-01-11 0 1691852 C=2 A=0 D=2
+2024-01-11 1 2250273 C=0 A=2 D=0
+2024-01-11 1 2910897 C=0 A=1/110 D=0
+2024-01-11 0 4445264 C=0 A=0 D=0
+2024-01-11 1 4714384 C=1/100 A=1/110 D=1/110
+2024-01-11 1 10065351 C=1/100 A=1/100 D=0
+2024-01-11 1 13232374 C=0 A=1/100 A10_distinct=True_separation_ms=235.215_travel=True D=0
+2024-01-11 15 18738038 C=1/111 A=2 D=2
+2024-01-11 17 19348358 C=0 A=1/101 A16_distinct=True_separation_ms=168.635_travel=True D=0
+2024-01-11 17 19673416 C=0 A=1/100 D=0
+reference A near midpoint day N mid early late
+2023-12-01 1 0 0 0
+2023-12-19 1 0 0 0
+2023-12-29 8 2 1 0
+2024-01-11 13 2 0 0
+gaps total usable missing 20 15 5
+other buoy means mid early late 1.0000000 0.4444444 0.2666667
+distinct, delay separation >=50 ms, travel check 4 [('2023-12-29', 2, 4, 1792315, 'C', True), ('2023-12-29', 0, 7, 9776523, 'A', True), ('2024-01-11', 10, 1, 13232374, 'A', True), ('2024-01-11', 16, 17, 19348358, 'A', True)]
