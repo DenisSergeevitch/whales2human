@@ -11783,6 +11783,10 @@ count the CSV or worksheet header as 1. Add one for the S05 workbook.
 The replay prints exclusions and both shifted and unshifted comparisons.
 No manual reassignment is needed.
 
+## T01 A credited coda and the other tag’s turn
+
+[#5795](https://github.com/DenisSergeevitch/whales2human/pull/5795) · [Result and replay](../theories/failed/turn-credit.md#replay) · [Plan](turn-credit/PLAN.md) · [Scores](turn-credit/results.txt) · [Checks](turn-credit/check.txt). Run python3 -I -B experiments/turn-credit/turn.py "$D" with retag.csv and eight S06 files. On 368 calls the recipient’s recent movement beat the full forecast.
+
 ## Paired orientation
 
 For [T-90](../theories/failed/alignment.md), start with the [S01 CSV](#start-with-one-file)
