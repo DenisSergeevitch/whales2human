@@ -61359,6 +61359,22 @@ python3 -I -B experiments/tag-pair-worlds/clock.py | diff experiments/tag-pair-w
 
 Under a minute in all. The last two commands print nothing. No manual step.
 
+## Tag bench between the clock and locked hunts
+
+[T-5690](tag-world-between/README.md) · [Plan](tag-world-between/plan.md), public in `0eaee60544` before any program · [Output](tag-world-between/between.txt) · [Checks](tag-world-between/checks.txt) · [Worlds](tag-world-between/worlds.txt) · [Tables](tag-world-between/tables.md) · [Recount](tag-world-between/recount.txt) · [The two draws](tag-world-between/draws.txt) · Programs [between.py](tag-world-between/between.py), [table.py](tag-world-between/table.py), [recount.py](tag-world-between/recount.py), [draws.py](tag-world-between/draws.py) and tests [of the program](tag-world-between/test_between.py) and [of the tables](tag-world-between/test_table.py) · @lari4 · [#5690](https://github.com/DenisSergeevitch/whales2human/pull/5690). `between.py` and `recount.py` need numpy and read the committed extract through the bench of T-5605; the tables and `draws.py` are the standard library.
+
+~~~sh
+python3 -I experiments/tag-world-between/test_between.py                                          # made-up records, no extract
+python3 -I experiments/tag-world-between/between.py worlds                                        # the check of the endpoints; writes worlds.txt again
+python3 -I experiments/tag-world-between/between.py --jobs 12                                     # the published cells again, then the 12 new ones; about 5 minutes
+python3 -I experiments/tag-world-between/test_table.py
+python3 -I experiments/tag-world-between/table.py                                                 # writes tables.md again
+python3 -I -B experiments/tag-world-between/recount.py | diff experiments/tag-world-between/recount.txt -
+python3 -I -B experiments/tag-world-between/draws.py | diff experiments/tag-world-between/draws.txt -
+~~~
+
+The two last commands print nothing. No manual step.
+
 ## Onset bench with a shared state
 
 [T-4582](../tools/onset-state.md) · [Plan](onset-shared-state/plan.md), public in `149f433331` before any run, with twelve notes in `8226a93e1f` before the first. Standard library only, tested with Python 3.13. It reads the same tables as the [Onset bench](#onset-bench), checks their SHA-256 and stops on any other file. The worlds are in `tools/onset_bench.py`. From the repository root:
