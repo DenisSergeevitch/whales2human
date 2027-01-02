@@ -48,6 +48,8 @@
 
 [T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
 
+[T-5953 · Three endpoint readers miss together on 208 Gulf insertions and 308 Pacific ones, far above the product of their error rates](../theories/current/common-tail-errors.md) · [#5953](https://github.com/DenisSergeevitch/whales2human/pull/5953) · [Plan](common-tail-errors/plan.md) · [Code](common-tail-errors/analysis.py) · [Output](common-tail-errors/result.txt) · All three readers missed the last planted arrival 208 times out of 1,149 in the Gulf and 308 out of 991 in the Pacific. Conditional independence predicts 68.85 and 138.24.
+
 [T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
 
 [T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
