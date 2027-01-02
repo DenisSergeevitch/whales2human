@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5972 · One Blake block drops newly listed slow endings to 77.4% of the earlier rate at matched lengths](../theories/failed/blake-listing.md) · [#5972](https://github.com/DenisSergeevitch/whales2human/pull/5972) · [Plan](blake-listing/plan.md) · [Code](blake-listing/analysis.py) · [Output](blake-listing/result.txt) · Slow endings occur in 40 of 84 newly listed rows versus 45.80 expected at the previous length-specific rates. The ratio is 87.34% overall but drops below the planned 80% in two block deletions.
+
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.

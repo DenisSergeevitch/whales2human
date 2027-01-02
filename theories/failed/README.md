@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5972 · One Blake block drops newly listed slow endings to 77.4% of the earlier rate at matched lengths](blake-listing.md) · [#5972](https://github.com/DenisSergeevitch/whales2human/pull/5972) · Slow endings occur in 40 of 84 newly listed rows versus 45.80 expected at the previous length-specific rates. The ratio is 87.34% overall but drops below the planned 80% in two block deletions. Apply the same length-specific screen at a separate recorder with uniform search effort and independent boundary checks.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
