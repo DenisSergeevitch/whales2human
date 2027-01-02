@@ -221,6 +221,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4573 · Does a two-channel lag identify the same click source?](pulse-lag-continuity.md) · @eugeneasib · [#4573](https://github.com/DenisSergeevitch/whales2human/pull/4573) · Synthetic test. Bound motion, clock drift and projected separation independently.
 
+[T-5902 · A stronger planted early echo](planted-echo.md) · [#5902](https://github.com/DenisSergeevitch/whales2human/pull/5902) · The increase is +7.32 points in round one and +5.79 in round two. Both file intervals stay positive. The click reader loses 5.72 points in the first round.
+
 [T-5552 · Thirty seconds after a birth bout starts](birth-alignment.md) · @eugeneasib with OpenAI Codex · [#5552](https://github.com/DenisSergeevitch/whales2human/pull/5552) · Coverage unresolved. Find independent clock landmarks and verify continuous views of both animals. [Sensitivity check](../../experiments/birth-alignment/disjoint.md). Five pairs overlap among the 13 nominal windows, leaving at most ten disjoint windows. Even separate ±60 s shifts allow only 14 on either clock in this one birth, with no inference about recipient visibility.
 
 [T-5048 · Can two plausible arrivals contradict one direct ray?](two-inner-arrivals.md) · @eugeneasib · [#5048](https://github.com/DenisSergeevitch/whales2human/pull/5048). Combine two interior arrival constraints on a synthetic straight line with four working channels. [Exact feasibility](../../experiments/two-inner-arrivals/exact.md) separates 19,859 possible triples from the remaining exclusions at half-sample tolerance.
