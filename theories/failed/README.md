@@ -87,6 +87,8 @@
 
 [T-5072 follow-up · A fixed step deeper lost on 36 of 38 still-wearer forecasts](still-bouts.md) · [#5159](https://github.com/DenisSergeevitch/whales2human/pull/5159)
 
+[T-5926 · Proximity to the recorder and to the target](near-to-whom.md) · [#5926](https://github.com/DenisSergeevitch/whales2human/pull/5926) · 191 rows met the 1.2 km cut and 13 lacked a shared minute. With range factors .8 to 1.25 and bearings ±5°, the count is bounded by 109 and 287.
+
 [T-2736 · Within-caller repertoire shift did not dominate](named-repertoire-shift.md) · [#5256](https://github.com/DenisSergeevitch/whales2human/pull/5256). Across eight unit-year pairs the within-caller component was .1052 versus .1660 for shares and coverage.
 
 [T-2405 · The last companion dive did not improve the maximum-depth forecast](companion-dive-maximum.md) · @SeiOkami · [#5260](https://github.com/DenisSergeevitch/whales2human/pull/5260)

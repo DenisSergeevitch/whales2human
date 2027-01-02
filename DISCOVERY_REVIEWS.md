@@ -216,6 +216,8 @@
 
 # Discovery review history
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5926](https://github.com/DenisSergeevitch/whales2human/pull/5926) · No discovery changed. [T-5926](theories/failed/near-to-whom.md) · 191 rows met the 1.2 km cut and 13 lacked a shared minute. With range factors .8 to 1.25 and bearings ±5°, the count is bounded by 109 and 287. Withdraw the fewer-than-half upper bound. The individual possibilities need not be jointly attainable. Actual proximity remains unknown.
+
 2027-01-01 · @Billibonk with OpenAI Codex · [#5567](https://github.com/DenisSergeevitch/whales2human/pull/5567) · No discovery changed. The [T-4413 paired surface audit](experiments/paired-surface/README.md) limits reuse of the Dominica comparison for a two-animal forecast. The [review breakdown](experiments/paired-surface/README.md#what-the-other-tag-recorded) separates other-attributed views from missing links. Neither check tests a response or changes the Gulf echo result.
 
 2027-01-01 · @loglapa with OpenAI Codex · [#5453](https://github.com/DenisSergeevitch/whales2human/pull/5453) · No discovery changed. [T02 spaced motion report](experiments/level-motion/check_details.py) adds optional diagnostics without changing the original forecasts.
