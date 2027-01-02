@@ -1,0 +1,113 @@
+pace #5687: 294 blocks of cases, 12 of the ruler, 10 in both. Wide: 292, 12, 10
+   one draw for both                                slope +0.006 (-0.011 to +0.022)  part +0.759 (+0.638 to +0.919)  part, same error +0.836 (+0.771 to +0.939)  copied +0.007 (-0.014 to +0.029)  copied, same error +0.007 (-0.013 to +0.026)  stands
+   the same, twelve days of the ruler in each draw  slope +0.006 (-0.011 to +0.021)  part +0.759 (+0.643 to +0.909)  part, same error +0.836 (+0.770 to +0.932)  copied +0.007 (-0.014 to +0.029)  copied, same error +0.007 (-0.013 to +0.026)  stands
+   one draw for both, wide blocks                   slope +0.006 (-0.012 to +0.022)  part +0.759 (+0.637 to +0.919)  part, same error +0.836 (+0.769 to +0.939)  copied +0.007 (-0.016 to +0.029)  copied, same error +0.007 (-0.014 to +0.026)  stands
+   look: Blake Escarpment only                      upper ends +0.032 +0.029  stands
+   look: all other places                           upper ends +0.048 +0.040  stands
+   look: without the largest day                    upper ends +0.023 +0.021  stands
+   look: ruler by the rule of four minutes          upper ends +0.029 +0.026  stands
+   look: ruler with BLE2018-384 as the table        upper ends +0.029 +0.027  stands
+   look: ruler with BLE2019-705 as the table        upper ends +0.031 +0.026  stands
+   look: without the largest hundredth of changes   upper ends +0.026 +0.024  stands
+   look: without AE                                 upper ends +0.029 +0.026  stands
+   look: without AEON                               upper ends +0.035 +0.031  stands
+   look: without BLE                                upper ends +0.048 +0.040  stands
+   look: without HAT                                upper ends +0.029 +0.026  stands
+   look: without JAX                                upper ends +0.029 +0.026  stands
+   look: without SAV                                upper ends +0.028 +0.025  stands
+   look: without VAC                                upper ends +0.030 +0.027  stands
+   look: without WIL                                upper ends +0.029 +0.026  stands
+   look: the neighbour's present change             upper ends +0.038 +0.034  stands
+   look: its next change, which nobody can answer   upper ends +0.029 +0.027  stands
+   last change less next change, over the real part: +0.006 (-0.020 to +0.036)
+bearing #5691: 336 blocks of cases, 12 of the ruler, 10 in both. Wide: 332, 12, 10
+   one draw for both                                slope +0.026 (+0.008 to +0.043)  part +0.576 (+0.415 to +0.700)  part, same error +0.732 (+0.537 to +0.844)  copied +0.045 (+0.013 to +0.090)  copied, same error +0.035 (+0.012 to +0.070)  stands
+   the same, twelve days of the ruler in each draw  slope +0.026 (+0.009 to +0.044)  part +0.576 (+0.422 to +0.696)  part, same error +0.732 (+0.537 to +0.843)  copied +0.045 (+0.014 to +0.090)  copied, same error +0.035 (+0.013 to +0.071)  stands
+   one draw for both, wide blocks                   slope +0.026 (+0.008 to +0.044)  part +0.576 (+0.405 to +0.699)  part, same error +0.732 (+0.533 to +0.843)  copied +0.045 (+0.013 to +0.092)  copied, same error +0.035 (+0.011 to +0.070)  stands
+   look: Blake Escarpment only                      upper ends +0.073 +0.057  stands
+   look: all other places                           upper ends +0.398 +0.890  falls
+   look: without the largest day                    upper ends +0.084 +0.067  stands
+   look: ruler by the rule of four minutes          upper ends +0.092 +0.076  stands
+   look: ruler with BLE2018-384 as the table        upper ends +0.098 +0.078  stands
+   look: ruler with BLE2019-705 as the table        upper ends +0.085 +0.064  stands
+   look: without the largest hundredth of changes   upper ends +0.126 +0.118  falls
+   look: without AE                                 upper ends +0.091 +0.068  stands
+   look: without AEON                               upper ends +0.085 +0.063  stands
+   look: without BLE                                upper ends +0.398 +0.890  falls
+   look: without HAT                                upper ends +0.083 +0.065  stands
+   look: without JAX                                upper ends +0.089 +0.069  stands
+   look: without SAV                                upper ends +0.090 +0.075  stands
+   look: without VAC                                upper ends +0.087 +0.064  stands
+   look: without WIL                                upper ends +0.088 +0.067  stands
+   look: the neighbour's present change             upper ends +0.130 +0.109  falls
+   look: its next change, which nobody can answer   upper ends +0.114 +0.093  cannot tell
+   last change less next change, over the real part: -0.010 (-0.045 to +0.023)
+height #5699: 329 blocks of cases, 12 of the ruler, 10 in both. Wide: 325, 12, 10
+   one draw for both                                slope +0.019 (-0.002 to +0.043)  part +0.399 (+0.252 to +0.531)  part, same error +0.335 (+0.207 to +0.423)  copied +0.048 (-0.006 to +0.128)  copied, same error +0.057 (-0.008 to +0.151)  falls
+   the same, twelve days of the ruler in each draw  slope +0.019 (-0.003 to +0.042)  part +0.399 (+0.268 to +0.525)  part, same error +0.335 (+0.221 to +0.419)  copied +0.048 (-0.006 to +0.123)  copied, same error +0.057 (-0.008 to +0.143)  falls
+   one draw for both, wide blocks                   slope +0.019 (-0.002 to +0.043)  part +0.399 (+0.257 to +0.535)  part, same error +0.335 (+0.214 to +0.430)  copied +0.048 (-0.005 to +0.127)  copied, same error +0.057 (-0.006 to +0.150)  falls
+   look: Blake Escarpment only                      upper ends +0.122 +0.121  falls
+   look: all other places                           upper ends +0.215 no limit  falls
+   look: without the largest day                    upper ends +0.146 +0.173  falls
+   look: ruler by the rule of four minutes          upper ends +0.116 +0.180  falls
+   look: ruler with BLE2018-384 as the table        upper ends +0.116 +0.195  falls
+   look: ruler with BLE2019-705 as the table        upper ends +0.135 +0.150  falls
+   look: without the largest hundredth of changes   upper ends +0.125 +0.156  falls
+   look: without AE                                 upper ends +0.128 +0.150  falls
+   look: without AEON                               upper ends +0.119 +0.121  falls
+   look: without BLE                                upper ends +0.215 no limit  falls
+   look: without HAT                                upper ends +0.127 +0.150  falls
+   look: without JAX                                upper ends +0.128 +0.147  falls
+   look: without SAV                                upper ends +0.123 +0.149  falls
+   look: without VAC                                upper ends +0.127 +0.149  falls
+   look: without WIL                                upper ends +0.131 +0.153  falls
+   look: the neighbour's present change             upper ends +0.139 +0.160  falls
+   look: its next change, which nobody can answer   upper ends +0.093 +0.110  cannot tell
+   last change less next change, over the real part: +0.028 (-0.013 to +0.085)
+loud #5697: 329 blocks of cases, 12 of the ruler, 10 in both. Wide: 325, 12, 10
+   one draw for both                                slope +0.015 (+0.001 to +0.036)  part +0.454 (+0.380 to +0.522)  part, same error +0.606 (+0.528 to +0.687)  copied +0.034 (+0.001 to +0.080)  copied, same error +0.025 (+0.001 to +0.058)  stands
+   the same, twelve days of the ruler in each draw  slope +0.015 (+0.001 to +0.036)  part +0.454 (+0.385 to +0.519)  part, same error +0.606 (+0.532 to +0.681)  copied +0.034 (+0.002 to +0.080)  copied, same error +0.025 (+0.001 to +0.058)  stands
+   one draw for both, wide blocks                   slope +0.015 (+0.001 to +0.035)  part +0.454 (+0.373 to +0.521)  part, same error +0.606 (+0.524 to +0.679)  copied +0.034 (+0.002 to +0.081)  copied, same error +0.025 (+0.002 to +0.058)  stands
+   look: Blake Escarpment only                      upper ends +0.057 +0.044  stands
+   look: all other places                           upper ends +0.203 +0.127  falls
+   look: without the largest day                    upper ends +0.093 +0.066  stands
+   look: ruler by the rule of four minutes          upper ends +0.075 +0.050  stands
+   look: ruler with BLE2018-384 as the table        upper ends +0.071 +0.049  stands
+   look: ruler with BLE2019-705 as the table        upper ends +0.099 +0.091  stands
+   look: without the largest hundredth of changes   upper ends +0.080 +0.063  stands
+   look: without AE                                 upper ends +0.078 +0.056  stands
+   look: without AEON                               upper ends +0.082 +0.060  stands
+   look: without BLE                                upper ends +0.203 +0.127  falls
+   look: without HAT                                upper ends +0.078 +0.057  stands
+   look: without JAX                                upper ends +0.082 +0.059  stands
+   look: without SAV                                upper ends +0.076 +0.056  stands
+   look: without VAC                                upper ends +0.076 +0.055  stands
+   look: without WIL                                upper ends +0.076 +0.055  stands
+   look: the neighbour's present change             upper ends +0.123 +0.091  cannot tell
+   look: its next change, which nobody can answer   upper ends +0.068 +0.050  stands
+   last change less next change, over the real part: +0.008 (-0.023 to +0.043)
+count #5695: 336 blocks of cases, 12 of the ruler, 10 in both. Wide: 332, 12, 10
+   one draw for both                                slope +0.009 (-0.003 to +0.021)  part +0.308 (+0.175 to +0.503)  part, same error +0.736 (+0.625 to +0.870)  copied +0.028 (-0.010 to +0.077)  copied, same error +0.012 (-0.004 to +0.027)  stands
+   the same, twelve days of the ruler in each draw  slope +0.009 (-0.003 to +0.020)  part +0.308 (+0.184 to +0.494)  part, same error +0.736 (+0.631 to +0.862)  copied +0.028 (-0.009 to +0.074)  copied, same error +0.012 (-0.004 to +0.027)  stands
+   one draw for both, wide blocks                   slope +0.009 (-0.003 to +0.020)  part +0.308 (+0.175 to +0.502)  part, same error +0.736 (+0.626 to +0.868)  copied +0.028 (-0.010 to +0.074)  copied, same error +0.012 (-0.004 to +0.027)  stands
+   look: Blake Escarpment only                      upper ends +0.052 +0.023  stands
+   look: all other places                           upper ends +0.141 +0.044  cannot tell
+   look: without the largest day                    upper ends +0.072 +0.027  stands
+   look: ruler by the rule of four minutes          upper ends no limit +0.041  cannot tell
+   look: ruler with BLE2018-384 as the table        upper ends no limit +0.039  cannot tell
+   look: ruler with BLE2019-705 as the table        upper ends +0.029 +0.022  stands
+   look: without the largest hundredth of changes   upper ends +0.089 +0.040  stands
+   look: without AE                                 upper ends +0.072 +0.027  stands
+   look: without AEON                               upper ends +0.057 +0.024  stands
+   look: without BLE                                upper ends +0.141 +0.044  cannot tell
+   look: without HAT                                upper ends +0.073 +0.027  stands
+   look: without JAX                                upper ends +0.073 +0.027  stands
+   look: without SAV                                upper ends +0.076 +0.027  stands
+   look: without VAC                                upper ends +0.070 +0.026  stands
+   look: without WIL                                upper ends +0.080 +0.029  stands
+   look: the neighbour's present change             upper ends -0.040 -0.019  stands
+   look: its next change, which nobody can answer   upper ends +0.150 +0.341  falls
+   last change less next change, over the real part: -0.032 (-0.103 to +0.033)
+one draw for both: falls 1, stands 4, cannot tell 0
+the same, twelve days of the ruler in each draw: falls 1, stands 4, cannot tell 0
+one draw for both, wide blocks: falls 1, stands 4, cannot tell 0
