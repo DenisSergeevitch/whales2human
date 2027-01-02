@@ -1,0 +1,14 @@
+2014-16: 1002 silences, 959 starts, 2313 other starts, 1368 wearer starts, 147 stretches, seen by age 82 81 106 69 61 82 117 78
+  excess 8.7371
+  blocks of 2 s: 5.4935 6.0288, kept 0.6594
+  blocks of 4 s: 2.2518 2.1796 2.3236 2.4789, kept 0.2642
+  blocks of 8 s: 1.8694 1.8774 2.0313 2.0359, kept 0.2236
+  joining alone, one start: largest miss by age 0.19; kept 0.649 (0.533 to 0.825), as high 0.4488, as low 0.5517
+  joining alone, rest of the series: largest miss by age 0.10; kept 0.652 (0.536 to 0.823), as high 0.4648, as low 0.5357
+May 2018: 258 silences, 248 starts, 241 other starts, 274 wearer starts, 28 stretches, seen by age 7 19 27 21 18 7 15 19
+  excess 9.9785
+  blocks of 2 s: 4.2130 3.0660, kept 0.3647
+  blocks of 4 s: 2.2771 1.2759 1.3618 1.7070, kept 0.1659
+  blocks of 8 s: 1.7628 1.2857 1.7559 1.1744, kept 0.1498
+  joining alone, one start: largest miss by age 0.19; kept 0.374 (0.254 to 0.571), as high 0.5542, as low 0.4463
+  joining alone, rest of the series: largest miss by age 0.17; kept 0.374 (0.251 to 0.564), as high 0.5472, as low 0.4533
