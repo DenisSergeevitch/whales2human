@@ -10179,3 +10179,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @ignatnikitenko with OpenAI Codex · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · No discovery changed. [T-5748 · Monterey coverage](theories/current/mb-coverage.md) checks nominal file coverage only. No progress check passed.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5804](https://github.com/DenisSergeevitch/whales2human/pull/5804) · [T-5804 · Troughs within one morning](theories/current/same-morning.md). No discovery changed. A within-morning shape contrast supports the S3 and S9 average on previously studied days. S6 remains uncertain. No new confirmation or progress.

@@ -1,0 +1,51 @@
+crowded replay S3 299 [0.055184 0.029264 0.063545]
+crowded replay S9 187 [0.106952 0.054813 0.125668]
+crowded replay S6 655 [0.09084  0.050763 0.070229]
+S3
+positive 284 complete 46 blocks
+before dawn after, trough peak [0.242958 0.153169 0.234155 0.071009 0.018779]
+any and all six trough counts 30 11
+net, interval, leave-block range [0.05223  0.024318 0.081925 0.04633  0.05675 ]
+six choices [0.059859 0.066901 0.052817 0.052817 0.03169  0.049296]
+crowded 284 complete 46 blocks
+before dawn after, trough peak [0.058099 0.029049 0.059859 0.027582 0.016432]
+any and all six trough counts 9 6
+net, interval, leave-block range [ 0.01115  -0.018192  0.041818  0.00119   0.020166]
+six choices [0.010563 0.007042 0.       0.017606 0.017606 0.014085]
+high 284 complete 46 blocks
+before dawn after, trough peak [0.165493 0.099472 0.059859 0.026408 0.078638]
+any and all six trough counts 8 7
+net, interval, leave-block range [-0.05223  -0.085298 -0.020605 -0.05716  -0.04633 ]
+six choices [-0.066901 -0.059859 -0.056338 -0.056338 -0.045775 -0.028169]
+S9
+positive 178 complete 27 blocks
+before dawn after, trough peak [0.356742 0.25     0.314607 0.114232 0.037453]
+any and all six trough counts 31 11
+net, interval, leave-block range [0.076779 0.034643 0.118095 0.068226 0.088694]
+six choices [0.08427  0.089888 0.050562 0.106742 0.05618  0.073034]
+crowded 178 complete 27 blocks
+before dawn after, trough peak [0.103933 0.047753 0.123596 0.048689 0.016854]
+any and all six trough counts 11 7
+net, interval, leave-block range [ 0.031835 -0.000963  0.067593  0.022417  0.038012]
+six choices [0.033708 0.033708 0.02809  0.039326 0.033708 0.022472]
+high 178 complete 27 blocks
+before dawn after, trough peak [0.176966 0.110955 0.081461 0.033708 0.088015]
+any and all six trough counts 7 5
+net, interval, leave-block range [-0.054307 -0.088454 -0.01938  -0.062378 -0.047758]
+six choices [-0.067416 -0.078652 -0.05618  -0.050562 -0.044944 -0.02809 ]
+S6
+positive 611 complete 96 blocks
+before dawn after, trough peak [0.279869 0.20581  0.209493 0.062466 0.045008]
+any and all six trough counts 60 17
+net, interval, leave-block range [ 0.017458 -0.005719  0.041596  0.013521  0.020419]
+six choices [0.027823 0.026187 0.00491  0.018003 0.011457 0.016367]
+crowded 611 complete 96 blocks
+before dawn after, trough peak [0.094926 0.052782 0.074468 0.020731 0.009547]
+any and all six trough counts 18 8
+net, interval, leave-block range [ 0.011184 -0.001401  0.025126  0.007174  0.012693]
+six choices [0.011457 0.006547 0.011457 0.011457 0.013093 0.013093]
+high 611 complete 96 blocks
+before dawn after, trough peak [0.169394 0.105155 0.052373 0.017185 0.074468]
+any and all six trough counts 15 8
+net, interval, leave-block range [-0.057283 -0.08061  -0.034455 -0.061056 -0.053256]
+six choices [-0.070376 -0.067103 -0.05892  -0.052373 -0.057283 -0.037643]

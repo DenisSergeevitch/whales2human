@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5804 · Troughs within one morning](../theories/current/same-morning.md) · [#5804](https://github.com/DenisSergeevitch/whales2human/pull/5804) · [Plan](same-morning/plan.md) · [All offset pairs](same-morning/result.txt). Run `python3 -I experiments/same-morning/count.py` with NumPy. Enumerates all six dawn pairs and checks the counting formula on 256 patterns.
+
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
