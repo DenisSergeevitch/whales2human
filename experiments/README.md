@@ -75762,6 +75762,19 @@ python3 -IB experiments/rise-attribution/score.py "$D" | diff -u experiments/ris
 python3 -IB experiments/rise-attribution/verify.py "$D" experiments/rise-attribution/results.txt | diff -u experiments/rise-attribution/audit.txt -
 ```
 
+## T-5732 Gero et al. (2016) Atlantic clans overlap and transfer audit
+
+[Plan (frozen before scoring)](gero2016-atlantic-clans/plan.md), [Manifest](gero2016-atlantic-clans/manifest.csv), [Results](gero2016-atlantic-clans/results.md), [Summary](gero2016-atlantic-clans/summary.txt), [Scorer](gero2016-atlantic-clans/analyze.py), [Independent recount](gero2016-atlantic-clans/recount.py) ([#5732](https://github.com/DenisSergeevitch/whales2human/pull/5732)). Pure Python 3.11+ standard library only. Place the four pinned external files listed in `manifest.csv` ([S5732G](../SOURCES.md#s5732g-gero-2016-atlantic-clans-ici-table), [S01](../SOURCES.md#s01-dominica-dialogues), and [S28V](../SOURCES.md#s28v-caribbean-repertoires)) outside the repository in `$WHALES_DATA_DIR`, then run:
+
+```sh
+python3 -O -I -B experiments/gero2016-atlantic-clans/analyze.py --self-test
+python3 -O -I -B experiments/gero2016-atlantic-clans/recount.py --self-test
+WHALES_DATA_DIR="$WHALES_DATA_DIR" python3 -O -I -B experiments/gero2016-atlantic-clans/analyze.py --no-write
+WHALES_DATA_DIR="$WHALES_DATA_DIR" python3 -O -I -B experiments/gero2016-atlantic-clans/recount.py
+```
+
+Expect `Replay PASS: 0 byte differences across 189 lines`, `Checked 189/189 lines (100%), 0 skipped, 0 mismatches`, and pre-committed verdicts `COMPLETE_OVERLAP_WITH_S01_2005_2012`, `NO_NOVEL_TRANSFER_SAMPLE`, and `STRUCTURALLY_INELIGIBLE_10_CLICK_CAP`.
+
 ## Blind 24-minute intake audit of NOAA AFSC GOALS 2013
 
 [T-5686 results](alaska-goals-intake/results.md), [frozen plan](alaska-goals-intake/plan.md) (commit `a82b728a80`), [manifest](alaska-goals-intake/manifest.csv), [summary](alaska-goals-intake/summary.txt), [analyze.py](alaska-goals-intake/analyze.py), and independent [recount.py](alaska-goals-intake/recount.py). Evaluates 24 blind 1-minute slices (24 distinct UTC dates, 24 unique sonobuoys, `bytes=0-10485759`, 240.0 MiB outside Git) from [S5686G](../SOURCES.md#s5686g-noaa-afsc-goals-2013-gulf-of-alaska-sonobuoy-archive) (`ga13_gl01`, 48 kHz / 16-bit, Public Domain) -> prespecified verdict `LOW_YIELD_ARCHIVE` (13/13 `53F co-of` clean broadband vs 11/11 DIFAR `77C`/`53F df-of`, 1/13 clean deep dates with 2 usual trains, 0 slow, 0 `IPI_CONFIRMED`). Requires Python 3.11+ (stdlib only), `flac`, and `ffmpeg`.
