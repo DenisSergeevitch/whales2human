@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5804 · Troughs within one morning](same-morning.md) · [#5804](https://github.com/DenisSergeevitch/whales2human/pull/5804) · Strict troughs less peaks +5.22 points at S3 and +7.68 at S9. S6 +1.75 [−.57,+4.16]. Only 11 complete mornings per first site give a trough with every dawn pair.
+
 [T-5706 · CI05 background](ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
 
 [T-5642 · HI05 control coverage](hi04-noise.md) · [#5642](https://github.com/DenisSergeevitch/whales2human/pull/5642) · Six of 21 dates qualify. No full comparison week.

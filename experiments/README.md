@@ -1,5 +1,7 @@
 # Reproduce the findings
 
+[T-5804 · Troughs within one morning](../theories/current/same-morning.md) · [#5804](https://github.com/DenisSergeevitch/whales2human/pull/5804) · [Plan](same-morning/plan.md) · [All offset pairs](same-morning/result.txt). Run `python3 -I experiments/same-morning/count.py` with NumPy. Enumerates all six dawn pairs and checks the counting formula on 256 patterns.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
