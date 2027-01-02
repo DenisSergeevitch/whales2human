@@ -6,7 +6,19 @@
 
 A tool with one example. It says nothing about whales, opens no sound and no result, and leaves nothing out by itself.
 
+## When two times are the same
+
+[T-5524](https://github.com/DenisSergeevitch/whales2human/pull/5524) · 1 January 2027 · @eugeneasib with OpenAI Codex. The original ISO path could truncate fractions that the decimal path rounded. Among 16 synthetic contacts, two became overlaps and two became gaps. All 16 now touch. An additional [test](test_audio_overlap.py) checks 1,600 pairs against exact rational rounding around the epoch in four clock representations. The comparison of intervals and the clock uncertainty model are unchanged.
+
+Both decimal seconds and ISO timestamps round once to the nearest microsecond. A tie goes to the even microsecond. For example, `0.0000009` and `1970-01-01T00:00:00.0000009Z` both give tick 1. If a read ends there and a target starts there, they share zero seconds. Earlier code could turn this contact into a one-microsecond hit and exclude the encounter. Tiny intervals whose ends round to the same tick are rejected.
+
+For fractional ISO times, write hours, minutes and seconds with a zone, for example `1970-01-01T01:00:00.0000009+01:00`. Use a whole-second zone offset. Minutes and seconds in that offset must be below 60, even if the local time has no fractional digits. An offset of +00:60 is rejected rather than silently interpreted as +01:00. Before Python 3.11 the old parser could reject seven fractional digits instead of truncating them. On Python 3.12 the old parser disagreed with numeric seconds for two of four test instants. Across 16 combinations of formats this gave two false hits and two gaps. The corrected parser gives 16 exact contacts. @eugeneasib with OpenAI Codex tested invented rows only. Rounding cannot establish the accuracy of the recording clock.
+
+The optional `clock_s` column gives a duration in seconds. Use a finite nonnegative number, or leave it empty for zero. Timestamps and negative values are rejected even when the latter would round to zero. A valid duration uses the same nearest-microsecond grid. A tolerance of 0.5 microseconds rounds to zero. If a smaller nonzero uncertainty matters, choose a conservative bound on this grid before comparing the logs.
+
 ## Use it before you score
+
+If the producer can document complete logging periods, [check the search export for missing rows](audio-coverage.md) before interpreting an empty intersection.
 
 ```sh
 python3 -I tools/audio_overlap.py used.csv windows.csv --exclude target:search --exclude any:score
@@ -25,6 +37,28 @@ python3 -I tools/audio_overlap.py used.csv windows.csv --exclude target:search -
 - **Seconds** are counted in whole microseconds. Ends that touch share nothing, and two reads of the same seconds count once. Every row of `used.csv` that adds to a window is named.
 - **A question mark** stands where the tables cannot decide: a stream without any record, a use without times, a name that may mean two recordings, or a clock that decides whether two stretches meet. "No overlap" does not mean unused there.
 - **`--exclude role:purpose`** counts what would be left. Several rules are counted apart and together. The study decides which overlap matters. Keep the frozen list and report both counts.
+
+### What if the log is missing?
+
+Use `--summary target:search` with or without `--exclude`. The usual exclusion counts still use nominal times. The summary counts each encounter once, in this order.
+
+1. **Known overlap in the logs.** At least one target piece and search row name the same recording unambiguously and share time at every allowed clock shift. This takes precedence over a question in another piece, even in the same block.
+2. **Unresolved.** There is no target, a target stream has no unambiguous record, the window name is ambiguous, a search has no times, or clocks or names could decide whether a search overlaps. A question specific to another role or purpose does not count here.
+3. **No match in the supplied logs.** The remaining encounters have a target and no matching search or relevant question. This cannot establish log completeness or independence.
+
+Suppose target A covers [0,10) and the only logged search covers [20,30) on either A or B. If it was B, there is no record for A. Keep this unresolved. With a definite record for A, an ambiguous search matters only if it can overlap or its times are unknown. This affects only the optional summary.
+
+A search ending when a target starts shares no time if both clocks are exact. A missing log leaves the same encounter in the usual exclusion count but puts it in the unresolved group. Dates can occur in several groups.
+
+The summary uses every logged evidence level, including planned intervals. For example, a planned search on A from 2 to 3 seconds overlaps a target on A from 0 to 10 seconds at exact times. The known overlap is between intervals in the table. The plan cannot confirm that someone read the sound. With the summary enabled, window durations and role counts describe nominal logged overlaps. Only the known group requires overlap at every allowed shift.
+
+Within no match, the second count is the fraction of these encounters where at least one target stream has no unambiguous timed search row anywhere in the supplied table. A score-only stream qualifies. A disjoint planned search on the stream counts as a row. A search on another day cannot rule out a missing day of logging. Establishing completeness would need explicit coverage intervals by stream and purpose. Each encounter counts once even with several blocks.
+
+The optional summary counts questions from unresolved aliases even when the candidate search is disjoint. It displays six decimal places when a positive duration would round to zero, including per-purpose details. Running without the summary keeps the previous display.
+
+The optional summary was implemented and tested by @eugeneasib with OpenAI Codex using invented rows.
+
+An unambiguous entry for another purpose establishes that a stream has a record, but gives no guarantee that the search log is complete. One pair has to overlap under every allowed shift to count as known. The tool does not combine several uncertain pairs to prove an overlap.
 
 **Shared seconds do not show that somebody saw the result.** A search for calls in a window is not a look at what the whales did in it. And a window without shared seconds can still belong to an encounter used before. For that see the [encounter register](encounter-register.md).
 
@@ -52,6 +86,7 @@ Python 3.9 or later, no other packages.
 
 ```sh
 python3 -I tools/test_audio_overlap.py        # 12 tests on invented rows
+python3 -I tools/test_target_search.py        # 15 tests on invented rows
 ```
 
 For the example, get four files of #5023 and run three commands. `O` is an empty folder outside the repository.

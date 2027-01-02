@@ -1,0 +1,24 @@
+station 13, AMAR386, first  half: 107 earthquakes, best at   -2 min, height  8.3, best elsewhere 3.5 -> UTC
+station 13, AMAR386, second half: 107 earthquakes, best at   -4 min, height 11.0, best elsewhere 3.9 -> UTC
+station 13, AMAR507, first  half:  88 earthquakes, best at   -3 min, height  6.0, best elsewhere 3.3 -> UTC
+station 13, AMAR507, second half:  88 earthquakes, best at   -1 min, height 10.3, best elsewhere 3.6 -> UTC
+station 16, AMAR384, first  half: 103 earthquakes, best at   +0 min, height 22.9, best elsewhere 4.3 -> UTC
+station 16, AMAR384, second half: 104 earthquakes, best at   +0 min, height  9.6, best elsewhere 3.8 -> UTC
+station 16, AMAR510, first  half:  86 earthquakes, best at   -2 min, height  9.9, best elsewhere 3.9 -> UTC
+station 16, AMAR510, second half:  87 earthquakes, best at   -2 min, height  9.3, best elsewhere 3.7 -> UTC
+station 17, AMAR383, first  half: 103 earthquakes, best at   -2 min, height 13.0, best elsewhere 3.3 -> UTC
+station 17, AMAR383, second half: 104 earthquakes, best at   -3 min, height 12.1, best elsewhere 3.7 -> UTC
+station 17, AMAR505, first  half:  86 earthquakes, best at   -2 min, height  9.2, best elsewhere 3.4 -> UTC
+station 17, AMAR505, second half:  86 earthquakes, best at   -1 min, height  9.4, best elsewhere 4.0 -> UTC
+station 14, AMAR376, first  half: 107 earthquakes, best at   -2 min, height 10.5, best elsewhere 3.8 -> UTC
+station 14, AMAR376, second half: 108 earthquakes, best at   -2 min, height  7.8, best elsewhere 3.2 -> UTC
+station 14, AMAR504, first  half:  87 earthquakes, best at  -87 min, height  4.4, best elsewhere 4.2 -> NOT CLEAR
+station 14, AMAR504, second half:  88 earthquakes, best at   -3 min, height  7.3, best elsewhere 3.8 -> UTC
+station 15, AMAR377, first  half: 108 earthquakes, best at   -1 min, height  8.5, best elsewhere 4.2 -> UTC
+station 15, AMAR377, second half: 108 earthquakes, best at   -1 min, height  9.9, best elsewhere 3.9 -> UTC
+station 15, AMAR506, first  half:  87 earthquakes, best at   +0 min, height  5.2, best elsewhere 4.5 -> NOT CLEAR
+station 15, AMAR506, second half:  88 earthquakes, best at   -1 min, height 10.3, best elsewhere 3.8 -> UTC
+station 19, AMAR385, first  half: 102 earthquakes, best at   -3 min, height  4.8, best elsewhere 3.8 -> UTC
+station 19, AMAR385, second half: 102 earthquakes, best at   -1 min, height 10.7, best elsewhere 4.0 -> UTC
+station 19, AMAR509, first  half:  85 earthquakes, best at +602 min, height  3.3, best elsewhere 2.9 -> NOT CLEAR
+station 19, AMAR509, second half:  86 earthquakes, best at   +1 min, height  4.5, best elsewhere 4.5 -> NOT CLEAR

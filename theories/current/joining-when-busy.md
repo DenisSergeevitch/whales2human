@@ -33,6 +33,8 @@ The range is the widest of four and a **sensitivity range, not a calibrated 95% 
 
 In its quiet moments 2 March looks like the other days. That is a reason to ask again on new days and not a result.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) its ratio in quiet moments is 1.45 (41 against 28.3) and 1.30 with three or more calls, in place of 1.77 and 1.24. So most of the contrast between quiet and busy moments of that day goes. The answers stay the same.
+
 ## Trying to break this
 
 - **Calls that may be the wearer's own.** We expected them to fake a drop. Without them the slope is steeper, −0.59, and its range still includes 0 (−1.37 to +0.14). It is the steepest of the ten slopes in this check, on 436 of 756 starts.

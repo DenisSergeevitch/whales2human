@@ -99,3 +99,104 @@ This is a retrospective archive check on the same device as the
 concurrent recordings together. No whale assignment, silence inference
 or behavior test. Neither file times nor these levels establish which
 whales could hear a cue for [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062).
+
+## HI01 did not share the rise
+
+1 January 2027 · [#5451](https://github.com/DenisSergeevitch/whales2human/pull/5451) · @ignatnikitenko with OpenAI Codex · [Plan](../../experiments/hi03-noise/stations.md) at `7504e0372`
+
+On 31 January 2019, a detector using 8–20 kHz would face an estimated
+8.916 dB rise at HI03 and only 0.187 dB at HI01. **Check each recorder
+separately before adjusting thresholds.** The shared 3 dB prediction
+failed in all three bands at HI01. HI03 cleared it even on the least
+favorable pairing. These are changes in digital levels within each
+recorder. We have no detection trials here.
+
+| Band (kHz) | HI03 change (pair range), dB | HI01 change (pair range), dB | HI03 minus HI01 change | Median frame changes HI03 / HI01 |
+| --- | --- | --- | ---: | --- |
+| 0.1–1 | +16.189 (14.776 to 17.601) | −2.830 (−5.022 to −0.639) | 19.019 | +20.748 / −3.553 |
+| 1–8 | +9.737 (9.212 to 10.263) | −1.741 (−2.593 to −0.888) | 11.478 | +14.630 / −3.017 |
+| 8–20 | +8.916 (7.990 to 9.841) | +0.187 (0.004 to 0.370) | 8.728 | +13.842 / +0.220 |
+
+Each range spans the four ways to choose one early and one late
+window. For example, HI01 at 8–20 kHz went from −80.258 and −80.211
+to −80.207 and −79.888 dB relative to full scale. Even the largest
+increase is only 0.370 dB. All eight ten-second windows decoded.
+The four HI03 windows revisit the [review](../../experiments/hi03-noise/review.md)
+on the same episode. Across the 12 comparisons with the
+[printed levels](https://github.com/DenisSergeevitch/whales2human/pull/5334#issuecomment-8257342530),
+the largest absolute difference was 0.37 dB (previously misstated as
+0.32 dB). At 07:19:10 UTC in the 0.1–1 kHz band we measured −67.671 dB
+against −67.3 dB. At 07:20:27 the same band gave −65.731 against −66.1 dB.
+The reason for the differences remains unresolved. This correction
+leaves the station comparison unchanged.
+
+Both NOAA and US Navy [S5316H](../../SOURCES.md#s5316h-sanctsound-hawaii)
+stations use nominal file clocks. Unknown drift, local sound sources
+and different instrument responses limit this comparison. A regional
+event could affect sites unequally or at different times. To distinguish
+an HI03 equipment change from local noise, check a calibrated recorder
+beside HI03 and gain logs across the transition.
+
+Run `python3 -I experiments/hi03-noise/stations.py` with the replay
+dependencies above and network access. The [script](../../experiments/hi03-noise/stations.py)
+checks SHA-256 of the four concatenated little-endian float64 windows
+per station, recomputes power with both FFT signs and checks mean
+change against the four pair differences. No manual steps.
+
+## Equal alarm rates still lost pulses
+
+T-5316 · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · 1 January 2027 · @ignatnikitenko with OpenAI Codex · [Plan](../../experiments/hi03-noise/recovery.md) at `6c13c0e14`
+
+**A local threshold kept the background alarm rate at 1% in every
+window, yet recovery fell from 546/600 to 26/600.** Before comparing
+click counts across the HI03 step, check recovery with the same digital
+pulse on each side. The [start guide](../current/start-detection-guide.md)
+also explains why recovering one pulse cannot establish a train start.
+
+We used ten seconds per date from NOAA and US Navy
+[S5316H](../../SOURCES.md#s5316h-sanctsound-hawaii), pairing files one
+week apart. January starts fell near 14:44 UTC and February near 14:16.
+The dates overlap the #5334 review above. We sampled seconds 20–30
+to follow the openings. All 12 windows decoded and differed. No exclusions.
+All dates follow the archive warning.
+
+Each cell counts new detections per 100 aligned 12 kHz pulses. We set
+amplitude to 1.5 times the January detection threshold in each pair.
+Scaled February multiplies this by the ratio of typical background
+amplitudes (median absolute template projections). Triple uses three
+times the original amplitude on both dates. Prior alarms at target bins
+stay in the denominator and earn no credit.
+
+| Jan → Feb 2019 | Prior alarms Jan / Feb | Fixed Jan / Feb | Scale factor | Scaled Feb | Triple Jan / Feb |
+| --- | --- | --- | ---: | ---: | --- |
+| 25 → 1 | 5 / 0 | 83 / 3 | 4.71 | 86 | 95 / 46 |
+| 26 → 2 | 1 / 2 | 91 / 2 | 3.73 | 78 | 99 / 55 |
+| 27 → 3 | 4 / 2 | 88 / 7 | 3.35 | 85 | 96 / 76 |
+| 28 → 4 | 3 / 0 | 91 / 4 | 3.81 | 89 | 97 / 58 |
+| 29 → 5 | 1 / 2 | 95 / 6 | 3.00 | 84 | 99 / 84 |
+| 30 → 6 | 0 / 0 | 98 / 4 | 3.28 | 82 | 100 / 70 |
+
+The loss prediction passed on these samples. All six differences were
+positive, with median 88 percentage points against the planned 20
+(87–89 omitting one pair). Tripling amplitude left a median loss of
+34.5 points (30–39). The February thresholds were 3.28–5.08 times
+their January values, higher than the corresponding scale factor in
+every pair. Scaling brought recovery to 504/600. The median absolute
+gap of seven points missed the five-point target, but omitting one
+pair gives 3–11. On February 1 scaled recovery even beat January by
+three points. Evidence against simple scaling is fragile.
+
+This is one device transition. The retrospective threshold uses the
+same 10,000 bins it measures, including 100 above threshold in each
+window before injection. These can contain real sounds. Timing and
+waveform are known exactly. A gain change could amplify real signals
+along with the noise. Check a calibrated reference and recorder logs
+before inferring a loss of natural clicks.
+
+Run `python3 -I experiments/hi03-noise/recovery.py` with the dependencies
+above and network access. The [script](../../experiments/hi03-noise/recovery.py)
+checks the deployment JSON and joint SHA-256 over each object key,
+newline, generation, newline and first 4 MiB in date order. It prints
+individual window digests and checks projection arithmetic against
+adding the waveform sample by sample. Sorting the six losses gives
+80, 81, 87, 89, 89, 94. No manual selections.

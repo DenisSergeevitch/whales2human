@@ -1,0 +1,98 @@
+S01 360 role 3 S19A candidates (line, offset magnitude) [(356, 0.0)]
+S01 702 role 2 S19A candidates (line, offset magnitude) [(695, 0.0)]
+S01 2332 role 2 S19A candidates (line, offset magnitude) [(2298, 0.0)]
+S01 3813 role 2 S19A candidates (line, offset magnitude) [(3906, 0.0)]
+S19A: total / roster / outside / wearer / other
+3933 3041 1967 1074 0
+S04: {'sheets': 27, 'rows': 758, 'outside': 171, 'wearer': 228, 'disputed': 116, 'no role': 243}
+four S19A {'fast concurrent': 15, 'fast concurrent hits': 0, 'fast edge': 33, 'fast edge hits': 1, 'fast interior': 226, 'fast interior hits': 21, 'other concurrent': 224, 'other concurrent hits': 0, 'other edge': 83, 'other edge hits': 2, 'other interior': 1312, 'other interior hits': 73, 'prefix unavailable': 74}
+four S04 {'fast edge': 2, 'fast edge hits': 0, 'fast interior': 25, 'fast interior hits': 5, 'other concurrent': 43, 'other concurrent hits': 0, 'other edge': 9, 'other edge hits': 0, 'other interior': 89, 'other interior hits': 18, 'prefix unavailable': 3}
+Independent recount agrees: 1652 keys, fast bits, first B or none
+G fast range with edges: 22..54/259
+G other range with edges: 75..156/1395
+M fast range with edges: 5..7/27
+M other range with edges: 18..27/98
+four
+  G n=1538 hits=94 unique B=93 fast=226 hits=21 E=18.422 Brier=0.0382499->0.0385795 gain=-0.0003296 pooled=-0.0000639 fast-only=-0.0004350
+  block/tag n hits fast hits Efast mean-gain fast-only
+  G1 46 3 26 3 2.762 -0.0007025 -0.0012428
+    sw106a 46 3 26 3 2.762 -0.0007025 -0.0012428
+  G2 144 6 34 4 4.231 -0.0001360 -0.0005758
+    sw100b 95 1 23 1 2.127 -0.0021359 -0.0088221
+    sw114b 20 1 0 0 0.000 +0.0000000 NA
+    sw133a 12 0 1 0 0.041 -0.0001646 -0.0019750
+    sw134a 17 4 10 3 2.062 +0.0109003 +0.0185306
+  G3 610 30 96 11 8.211 +0.0001496 +0.0009504
+    sw078a 87 7 3 1 0.618 +0.0008839 +0.0256326
+    sw085a 180 10 15 3 2.284 -0.0006801 -0.0081613
+    sw090b 226 3 23 2 1.797 +0.0004538 +0.0044587
+    sw091b 61 6 34 2 1.491 +0.0004207 +0.0007548
+    sw097a 22 3 21 3 2.021 +0.0003885 +0.0004070
+    sw119b 34 1 0 0 0.000 +0.0000000 NA
+  G4 642 54 48 3 2.360 -0.0001463 -0.0019565
+    sw061b 642 54 48 3 2.360 -0.0001463 -0.0019565
+  G5 62 1 1 0 0.102 -0.0001752 -0.0108636
+    sw103a 62 1 1 0 0.102 -0.0001752 -0.0108636
+  G6 34 0 21 0 0.756 -0.0009674 -0.0015663
+    sw115b 34 0 21 0 0.756 -0.0009674 -0.0015663
+  fixed predictions, drop one: G1:-0.0002551 G2:-0.0003684 G3:-0.0004255 G4:-0.0003663 G5:-0.0003605 G6:-0.0002021
+  sign flips upper=61/64
+  mixed strata=41 movable fast=138 hits=16 rotation mean=-0.0008975 upper=492/5000
+  M n=114 hits=23 unique B=23 fast=25 hits=5 E=4.873 Brier=0.1840799->0.1861760 gain=-0.0020962 pooled=-0.0008288 fast-only=-0.0037792
+  block/tag n hits fast hits Efast mean-gain fast-only
+  M20 86 15 20 5 4.187 +0.0003949 +0.0016981
+    sw140a 33 2 9 0 0.625 -0.0028014 -0.0102719
+    sw140b 53 13 11 5 3.562 +0.0023851 +0.0114918
+  M23 28 8 5 0 0.686 -0.0045873 -0.0256887
+    sw143a 28 8 5 0 0.686 -0.0045873 -0.0256887
+  fixed predictions, drop one: M20:-0.0045873 M23:+0.0003949
+  sign flips upper=3/4
+  mixed strata=5 movable fast=17 hits=1 rotation mean=+0.0009823 upper=4724/5000
+including edges
+  G n=1654 hits=97 unique B=96 fast=259 hits=22 E=19.230 Brier=0.0359839->0.0363023 gain=-0.0003184 pooled=-0.0000529 fast-only=-0.0003376
+  M n=125 hits=23 unique B=23 fast=27 hits=5 E=5.055 Brier=0.1774187->0.1796176 gain=-0.0021989 pooled=-0.0009543 fast-only=-0.0044178
+including concurrent
+  G n=1768 hits=94 unique B=93 fast=240 hits=21 E=17.730 Brier=0.0338319->0.0341118 gain=-0.0002799 pooled=+0.0000734 fast-only=+0.0005409
+  M n=156 hits=23 unique B=23 fast=25 hits=5 E=4.459 Brier=0.1329082->0.1339061 gain=-0.0009979 pooled=-0.0000623 fast-only=-0.0003886
+common S19A {'fast concurrent': 22, 'fast concurrent hits': 0, 'fast edge': 34, 'fast edge hits': 1, 'fast interior': 218, 'fast interior hits': 16, 'late fourth': 1388, 'other concurrent': 22, 'other concurrent hits': 0, 'other edge': 7, 'other edge hits': 0, 'other interior': 202, 'other interior hits': 7, 'prefix unavailable': 74}
+common S04 {'fast concurrent': 1, 'fast concurrent hits': 0, 'fast edge': 2, 'fast edge hits': 0, 'fast interior': 24, 'fast interior hits': 4, 'late fourth': 101, 'other concurrent': 4, 'other concurrent hits': 0, 'other edge': 2, 'other edge hits': 0, 'other interior': 34, 'other interior hits': 9, 'prefix unavailable': 3}
+at .600
+  G n=420 hits=23 unique B=23 fast=218 hits=16 E=12.552 Brier=0.0332117->0.0338114 gain=-0.0005997 pooled=+0.0003411 fast-only=+0.0006571
+  M n=58 hits=13 unique B=13 fast=24 hits=4 E=2.941 Brier=0.1615369->0.1655722 gain=-0.0040354 pooled=-0.0000348 fast-only=-0.0000841
+before S19A {'fast interior': 205, 'fast interior hits': 42, 'other interior': 1231, 'other interior hits': 219, 'prefix unavailable': 74}
+before S04 {'fast interior': 24, 'fast interior hits': 7, 'other interior': 81, 'other interior hits': 25, 'prefix unavailable': 3}
+paired after
+  G n=1436 hits=92 unique B=91 fast=205 hits=19 E=17.872 Brier=0.0398416->0.0401136 gain=-0.0002720 pooled=-0.0000809 fast-only=-0.0005668
+  M n=105 hits=21 unique B=21 fast=24 hits=5 E=4.689 Brier=0.1735415->0.1755480 gain=-0.0020064 pooled=-0.0006162 fast-only=-0.0026961
+paired before
+  G n=1436 hits=261 unique B=252 fast=205 hits=42 E=42.242 Brier=0.0919789->0.0916101 gain=+0.0003688 pooled=-0.0002223 fast-only=-0.0015568
+  M n=105 hits=32 unique B=31 fast=24 hits=7 E=6.480 Brier=0.2547355->0.2566185 gain=-0.0018830 pooled=-0.0042257 fast-only=-0.0184875
+without sw140b
+  G n=1538 hits=94 unique B=93 fast=226 hits=21 E=18.422 Brier=0.0382499->0.0385795 gain=-0.0003296 pooled=-0.0000639 fast-only=-0.0004350
+  M n=61 hits=10 unique B=10 fast=14 hits=0 E=1.311 Brier=0.1456568->0.1493512 gain=-0.0036943 pooled=-0.0036212 fast-only=-0.0157779
+without prompts
+  G n=1525 hits=90 unique B=89 fast=217 hits=20 E=16.116 Brier=0.0376643->0.0379468 gain=-0.0002826 pooled=+0.0000165 fast-only=+0.0001159
+without 10i
+  G n=1471 hits=84 unique B=83 fast=174 hits=14 E=11.519 Brier=0.0330726->0.0338020 gain=-0.0007294 pooled=-0.0000953 fast-only=-0.0008053
+S19A flagged B hits: 14
+screened A
+  G n=1336 hits=80 unique B=80 fast=187 hits=15 E=12.239 Brier=0.0322339->0.0336453 gain=-0.0014114 pooled=+0.0000783 fast-only=+0.0005595
+pressure subset
+  G n=1509 hits=92 unique B=91 fast=212 hits=19 E=16.341 Brier=0.0367627->0.0371448 gain=-0.0003821 pooled=-0.0000132 fast-only=-0.0000942
+plus depth/speed
+  G n=1509 hits=92 unique B=91 fast=212 hits=19 E=15.191 Brier=0.0350545->0.0350343 gain=+0.0000202 pooled=+0.0000648 fast-only=+0.0004615
+S07 clip IDs: 1231 1257 1295 1311 1319 1335 1359 1361 1363 1365 1380 1381 1382 1388 1395 1396 1399 1407 1415 1416
+S07 stereo: 20 distinct clips; delays and absolute differences in us
+A B fast nA4 nB medA4 medB delta B1 abs(B1-medB) B1_consistent class strong
+52 53 0 4 5 -14.583 -4.948 9.635 -4.688 0.260 1 >4 1
+97 98 0 4 5 -10.286 -1.042 9.245 0.521 1.562 1 >4 1
+129 130 0 4 5 -29.167 3.385 32.552 3.385 0.000 1 >4 1
+171 173 0 4 6 -21.224 0.911 22.135 1.042 0.130 1 >4 1
+175 176 0 3 10 -18.490 1.823 20.312 1.562 0.260 1 >4 1
+178 179 0 4 5 -7.943 -3.385 4.557 -3.385 0.000 1 >4 1
+181 182 0 4 5 2.995 7.552 4.557 8.333 0.781 1 >4 1
+195 196 0 4 5 -2.214 9.635 11.849 9.635 0.000 1 >4 1
+204 205 0 4 5 -1.693 10.677 12.370 10.417 0.260 1 >4 1
+208 209 0 4 5 7.292 7.031 0.260 8.594 1.562 1 <=2 0
+fast=0 hits=73 outside=63 joined:10 >4:9 <=2:1 unresolved:0 unmeasured:0 B1_consistent:10 strong:9
+fast=1 hits=21 outside=21 joined:0 >4:0 <=2:0 unresolved:0 unmeasured:0 B1_consistent:0 strong:0

@@ -275,6 +275,8 @@ def render_theory(d: dict[str, Any]) -> str:
         "",
         "> **Scope & independence note:** Exploratory cross-catalogue reanalysis of five familiar public sperm-whale coda catalogues ([S02](../../SOURCES.md#s02-pacific-codas), [S782M](../../SOURCES.md#s782m-mediterranean-dialects), [S01](../../SOURCES.md#s01-dominica-dialogues), [S03](../../SOURCES.md#s03-galapagos-codas), and [S19A](../../SOURCES.md#s19a-retagged-deployment), crediting Assayag et al. 2026 / DSWP). No discovery row or progress bar is changed, and no caller-intent, listener-response, or linguistic claim is made.",
         "",
+        "> **Note, 2027-01-02.** The pooled interval below is too narrow for so few unlike groups. With the seven Pacific clans counted as one group (6 groups) and a Hartung-Knapp interval, alpha_RE is 0.40 (95% -0.31 to 1.10), so compression of the pooled mean is **no longer shown**. With 12 groups it still excludes 1 (0.19 to 0.82), and with one group per collection too (0.16 to 0.75). The old numbers stay below. [Recount](../../experiments/few-group-intervals/README.md) ([#5650](https://github.com/DenisSergeevitch/whales2human/pull/5650)), exploratory.",
+        "",
         "## Claim and result",
         "",
         f"Within canonical recording dates across **`4 <= n <= 10`** click codas, total coda duration scales **sub-linearly** with click-interval count `ln(Duration) ~ alpha * ln(n - 1)` across **`{v['k_qualifying']}` non-overlapping cross-ocean cohorts** (**{fmt_int(tot_codas)}** deduplicated codas after excluding the {hyg['S782M']['drop_t3340_second']} `S782M` [T-3340](../../experiments/mediterranean-repeats/README.md) second markings — {fmt_int(prim['S782M_BAL']['n_codas'])} `BAL` and {fmt_int(prim['S782M_HEL']['n_codas'])} `HEL` — across {fmt_int(tot_eff)} effective within-date variance dates; frozen exact-match baseline including those {hyg['S782M']['drop_t3340_second']} rows: {fmt_int(tot_codas_frozen)} codas, {fmt_int(prim_frozen['S782M_BAL']['n_codas'])} `BAL` and {fmt_int(prim_frozen['S782M_HEL']['n_codas'])} `HEL`):",
@@ -310,6 +312,10 @@ def render_theory(d: dict[str, Any]) -> str:
         f"Within-date duration-vs-click-count scaling mixes **within-coda-type elasticity** with **cross-type repertoire composition** (for example, Dominica's slow 5-click `1+1+3` codas vs. faster 6–10-click codas, or Hellenic Trench's fast 4-click codas vs. slower multi-click codas, which drives `I^2 = {m12['i2_pct']:.1f}%`).",
         "",
         "**Next:** Test whether sub-linear duration compression holds **within single identified callers** and **within-coda-type or within-rhythm-family subsets** on independent caller-attributed multi-ocean recordings.",
+        "",
+        "## Dated note, 2 January 2027",
+        "",
+        "[A follow-up on reused recordings](../../experiments/allometry-within-whales/README.md) ([#5648](https://github.com/DenisSergeevitch/whales2human/pull/5648), exploratory) asked this inside single whales and rhythm families. By its planned rule the slope is below 1 inside 7 named Dominica whales (−0.23, 95% −1.23 to 0.78) and inside regular codas of 9 clans (0.54, 0.19 to 0.89). This is not shown to be compression: the negative sign inside whales comes largely from the slow 1+1+3 coda mixed with other types (without it 0.39, −0.20 to 0.97, post hoc). It is not shown in the Pacific FP clan, and the REG clan is near proportional.",
         "",
     ])
     return "\n".join(lines)

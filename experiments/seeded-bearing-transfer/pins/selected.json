@@ -1,0 +1,74 @@
+[
+  {
+    "crc32c": "GvF1Tg==",
+    "date": "20200209",
+    "date_count": 184,
+    "date_rank": 46,
+    "generation": "1675963344052075",
+    "md5Hash": "XXfLVFOWqmlRmEl8h6xHnw==",
+    "name": "adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200209T031958Z.flac",
+    "rec": "BLE2019-705",
+    "size": "12262540",
+    "unit": "AMAR705.20200209T031958Z"
+  },
+  {
+    "crc32c": "YPhBfA==",
+    "date": "20200518",
+    "date_count": 184,
+    "date_rank": 92,
+    "generation": "1675963423704837",
+    "md5Hash": "CVX2JGiP/sH/qvaGMEWGog==",
+    "name": "adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200518T091958Z.flac",
+    "rec": "BLE2019-705",
+    "size": "13663009",
+    "unit": "AMAR705.20200518T091958Z"
+  },
+  {
+    "crc32c": "f+wz6Q==",
+    "date": "20200808",
+    "date_count": 184,
+    "date_rank": 138,
+    "generation": "1675963488041445",
+    "md5Hash": "Ty48kRx62gAPyQJ7aEcQ1w==",
+    "name": "adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200808T001956Z.flac",
+    "rec": "BLE2019-705",
+    "size": "19867114",
+    "unit": "AMAR705.20200808T001956Z"
+  },
+  {
+    "crc32c": "4K6znw==",
+    "date": "20200324",
+    "date_count": 127,
+    "date_rank": 31,
+    "generation": "1675967025557353",
+    "md5Hash": "/+BW3MPx1GcVRRSUyc7V0A==",
+    "name": "adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20200324T101634Z.flac",
+    "rec": "CHB2019-706",
+    "size": "21446344",
+    "unit": "AMAR706.20200324T101634Z"
+  },
+  {
+    "crc32c": "vn1n7w==",
+    "date": "20200712",
+    "date_count": 127,
+    "date_rank": 63,
+    "generation": "1675967113998337",
+    "md5Hash": "R86gQe7hqKZZZFW04zta1w==",
+    "name": "adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20200712T131634Z.flac",
+    "rec": "CHB2019-706",
+    "size": "23717820",
+    "unit": "AMAR706.20200712T131634Z"
+  },
+  {
+    "crc32c": "hm1k1w==",
+    "date": "20200827",
+    "date_count": 127,
+    "date_rank": 95,
+    "generation": "1675967151674933",
+    "md5Hash": "gcp6uImMZ1ztg/Bg1MDiVg==",
+    "name": "adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20200827T121636Z.flac",
+    "rec": "CHB2019-706",
+    "size": "28006417",
+    "unit": "AMAR706.20200827T121636Z"
+  }
+]

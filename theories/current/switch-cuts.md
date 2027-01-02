@@ -16,6 +16,8 @@ keep its number of changes gives **.097**. Letting the first voice
 move too brings that last tail back to **.044**. The apparent
 coordination remains an open lead.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* if [each conversation of 2 March 2015 is a stream of its own](../../experiments/conversation-borders/README.md), the frozen rule says **"retained"** in place of "lost". The primary tail is .0174 (.0156 to .0193), and the five tails of the table below are .009, .017, .033, .012 and .011, all below .05. `score.py` renews the numbers of the other whales in each conversation, but follows the wearer through a whole file. With the borders set 1,590 of the 1,897 pairs are left, and 2 March weighs less. Borders at other codas of that day do the same: "retained" in 19 of 20 copies. With both faults of S19A repaired as well the primary tail is .0102. The dates are the same, so this is no new evidence that the whales change together.
+
 *Added 29 December 2026 by @sergey-nechaev
 ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
 with [two faults in the rows of

@@ -1,0 +1,25 @@
+1260 trains of 7 ms and more on 306 days in 64 clusters
+hours between two trains, pairs of days, share that fits one whale (95% limits), spread of the differences of one whale, alike within 0.15 ms
+       6 to 18 hours: 222,  52% (40 to 65), 0.15 ms, 50%. From 37 clusters. Lower limit over 50%: open
+     48 to 120 hours: 421,  38% (20 to 56), 0.14 ms, 42%. From 26 clusters. Upper limit under 40%: open
+ less than 5 minutes:  93,  78% (67 to 89), 0.07 ms, 79%
+        0 to 1 hours: 208,  66% (53 to 78), 0.09 ms, 67%
+        1 to 3 hours: 189,  63% (56 to 76), 0.10 ms, 63%
+        3 to 6 hours: 156,  58% (43 to 75), 0.14 ms, 53%
+       6 to 12 hours: 163,  56% (42 to 71), 0.15 ms, 51%
+      12 to 18 hours: 142,  48% (33 to 63), 0.14 ms, 49%
+      18 to 24 hours: 119,  49% (31 to 66), 0.14 ms, 48%
+      24 to 36 hours: 155,  44% (23 to 63), 0.15 ms, 44%
+      36 to 48 hours: 156,  38% (19 to 56), 0.15 ms, 42%
+      48 to 72 hours: 190,  33% (16 to 52), 0.14 ms, 40%
+     72 to 120 hours: 296,  42% (22 to 59), 0.14 ms, 44%
+      10 to 400 days: 18,047, alike within 0.15 ms 25%
+with other choices: share that fits one whale 6 to 18 hours and 48 to 120 hours apart, pairs of days
+   hydrophone 1 alone, also for the differences between two whales: 65% (26), 59% (45)
+   hydrophone 2 alone, also for the differences between two whales: 70% (30), 26% (39)
+   hydrophone 3 alone, also for the differences between two whales: 46% (166), 38% (337)
+   November to April: 46% (91), 46% (158)
+   May to October: 55% (130), 35% (255)
+   every second train of a day: 59% (172), 40% (415)
+   only trains that two others of the day agree with: 82% (115), 68% (148)
+   7.5 ms and more: 55% (208), 40% (408)

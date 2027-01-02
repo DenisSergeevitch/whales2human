@@ -1,0 +1,54 @@
+{
+ "left": {
+  "0.0": {
+   "holds": 0.02,
+   "p_at_most_0.05": 0.02,
+   "median_r": 0.102196,
+   "median_null_r": 0.102004,
+   "median_r2": 0.083672,
+   "median_null_r2": 0.089615
+  },
+  "0.055": {
+   "holds": 0.98,
+   "p_at_most_0.05": 0.98,
+   "median_r": 0.427868,
+   "median_null_r": 0.220201,
+   "median_r2": 0.37696,
+   "median_null_r2": 0.19791
+  },
+  "0.11": {
+   "holds": 1.0,
+   "p_at_most_0.05": 1.0,
+   "median_r": 0.714785,
+   "median_null_r": 0.452543,
+   "median_r2": 0.630834,
+   "median_null_r2": 0.369422
+  }
+ },
+ "right": {
+  "0.0": {
+   "holds": 0.03,
+   "p_at_most_0.05": 0.04,
+   "median_r": -0.000297,
+   "median_null_r": 0.004775,
+   "median_r2": 0.002303,
+   "median_null_r2": 0.003362
+  },
+  "0.055": {
+   "holds": 1.0,
+   "p_at_most_0.05": 1.0,
+   "median_r": 0.348232,
+   "median_null_r": 0.137758,
+   "median_r2": 0.317863,
+   "median_null_r2": 0.122936
+  },
+  "0.11": {
+   "holds": 1.0,
+   "p_at_most_0.05": 1.0,
+   "median_r": 0.674918,
+   "median_null_r": 0.386408,
+   "median_r2": 0.600437,
+   "median_null_r2": 0.310381
+  }
+ }
+}

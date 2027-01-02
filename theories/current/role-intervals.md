@@ -9,6 +9,8 @@ The planned half failed, even though removing the largest date gives
 Allowing a role to overlap itself in both the corrections and the
 shuffle takes 49 exchanges to reach that reference.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) the restriction on one role removes 46.0% of the excess, and without the largest date 52% as before. The residual can disappear under 27 exchanges, and under 50 with overlaps allowed. The planned half failed either way.
+
 [Plan](../../experiments/role-intervals/plan.md) ·
 [Error checks](../../experiments/role-intervals/robustness-plan.md) ·
 [Counts and proof](../../experiments/role-intervals/README.md)

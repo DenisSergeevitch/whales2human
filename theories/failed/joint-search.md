@@ -13,6 +13,8 @@ points but preceding activity separated the arms. Here both start in
 regular trains. The control keeps the same train going. The prediction
 clock also changes, so we cannot attribute the difference to a single adjustment.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* With both regular trains screened as in the table of checks below, 1 July gives +0.35 points in place of −0.26 and 5 July +2.18. By the plan's own rule the prediction is then neither retired nor a lead, but inconclusive. In 20 copies that lack as many trains drawn by lot both dates are above zero six times, and in 20 more that keep the doubtful ones six times ([T-5512](../../experiments/norway-trains/README.md)).
+
 **Could the buzz have arrived in time?** The [timing audit](../../experiments/joint-search-arrival/README.md)
 by @ivan-magda with OpenAI Codex ([#5025](https://github.com/DenisSergeevitch/whales2human/pull/5025), 29 December 2026)
 reproduced both scores. On 5 July, even a sound made at the start of

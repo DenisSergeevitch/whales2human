@@ -1,0 +1,4 @@
+share of 200 made-up worlds with p <= .05, 199 shuffles
+nobody minds a call | own, as planned 0.105 · second whale wears the tag 0.070 · second whale is another 0.075 · 5R1 and 5R2 as one type 0.060 · own last two calls 0.095 · own last call and stage 0.075 · own+talk 0.065 · joins more often than it leaves 0.065, mean difference +2.9
+5% copies | own, as planned 0.770 · second whale wears the tag 0.405 · second whale is another 0.550 · 5R1 and 5R2 as one type 0.595 · own last two calls 0.700 · own last call and stage 0.645 · own+talk 0.570 · joins more often than it leaves 0.150, mean difference +7.0
+10% copies | own, as planned 0.970 · second whale wears the tag 0.735 · second whale is another 0.915 · 5R1 and 5R2 as one type 0.945 · own last two calls 0.965 · own last call and stage 0.955 · own+talk 0.925 · joins more often than it leaves 0.290, mean difference +10.7

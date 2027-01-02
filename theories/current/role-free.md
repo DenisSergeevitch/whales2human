@@ -76,6 +76,8 @@ for fixed voices that cannot overlap themselves. March 2 alone
 exceeds the all-start expectation. Removing that day leaves 0.756,
 while the screened cross-role ratio remains 1.401.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) no date exceeds it. 2 March has 374 starts against 485.1 in place of 268.6. The all-start ratio is 0.764 in place of 1.017, and 0.752 to 0.779 with a date left out. The cross-role ratio of 1.34 stands in the note of 24 December.
+
 | Check | Cross-role ratio | All-start ratio | All-start range omitting one date |
 | --- | ---: | ---: | ---: |
 | Full | 1.774 | 1.017 | 0.756–1.078 |

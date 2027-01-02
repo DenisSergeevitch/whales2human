@@ -29,6 +29,8 @@ Within deduplicated pre-sonar `ExposureType == 'BP'` regular click trains (`RC`)
 
 **Measurement limits:** The `3,172` included trains contain `673` marked `Focal = False` and `747` at or above the `187.9 dB` clipping threshold identified in [#2980](https://github.com/DenisSergeevitch/whales2human/pull/2980), limiting interpretation as the tag wearer's own unclipped output.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* `Focal = FALSE` is no such limit, the clipping stays one. The mark stands on every row of `sw17_182a` and `sw17_186a`, the second whales of their pairs, because the ship approached their partners. It does not say whose clicks a train holds ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Reproduction
 
 ```bash

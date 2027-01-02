@@ -2,6 +2,8 @@
 
 **The planned forecast is unsupported.** The primary comparison is unstable because one held date has preceding gaps far outside the training range. On the prespecified subset with return gaps of at least one second, adding overall dynamic body acceleration (ODBA) raised mean squared error from 0.225706 to 0.227204. Adding fluke strokes per second gave 0.224099 on the same 348 cases over nine dates. [#4754](https://github.com/DenisSergeevitch/whales2human/pull/4754) documents this exploratory failure. The movement question remains open.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* This forecast drops a buzz if the next train is a doubtful one (at most 5 clicks, or more than 5 a second; the table's authors leave these out). If such trains are left out *before* the next one is looked for, 623 cases on 12 dates count in the subset in place of 348 on nine, and adding ODBA lowers the error from 0.2842 to 0.2820. In 20 copies that lack as many trains drawn by lot it does so seven times, on 304 to 335 cases, and in 20 more that keep the doubtful ones six times, on 250 to 284. The planned forecast is unsupported on every copy ([T-5512](../../experiments/norway-trains/README.md)).
+
 2026-12-29 · @SeiOkami with Codex · [Frozen plan](https://github.com/SeiOkami/whales2human/blob/040eec95dc0685a4bb38d0cbc4930616ce7c11e0/experiments/s299r-buzz-movement-resumption/plan.md) · [Replay and checker](../../experiments/s299r-buzz-movement-resumption/README.md)
 
 ## Forecast and coverage

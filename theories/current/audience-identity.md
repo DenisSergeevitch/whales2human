@@ -168,6 +168,8 @@ sw061b, with 100 of the 177 cases that have two or more voices. Without
 its date the coefficient stays positive (+0.069), but held-out forecasts
 still get worse.
 
+*Added 1 January 2027 by @sergey-nechaev ([#5313](https://github.com/DenisSergeevitch/whales2human/pull/5313)):* with [each conversation of 2 March 2015 a recording of its own](../../experiments/conversation-borders/README.md) this coefficient is −0.027 and positive in 3 of 13 folds. There a whale of the next conversation has a number of its own, so on `sw061b` 53 cases in place of 36 have three or more voices in the last minute, and 75 in place of 64 have two. Which of these whales are the same is not known, so the true counts should lie between the two versions. The verdict stays inconclusive in each reading.
+
 **Post hoc sensitivity after review: an unknown end bounded at first
 click + 10 s (812 cases).** The repository's REACH convention (from
 [#403](https://github.com/DenisSergeevitch/whales2human/pull/403)) treats

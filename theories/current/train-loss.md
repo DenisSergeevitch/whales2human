@@ -89,3 +89,16 @@ recipient's behavior. For a decisive follow-up, calibrate strong-pulse
 recovery on separate days, then test the same two-point prediction
 with natural templates on fresh dates, using a second synchronized
 hydrophone to identify competing arrivals.
+
+[SB02 coverage on the spent dates](../../experiments/stellwagen-flanks/README.md)
+puts each Stellwagen excerpt 83–84 seconds after a file boundary on the
+second station's nominal clock. Check timing across that boundary before
+using five minutes of prior context. Synchronization remains open.
+
+[Exact edge comparisons](../../experiments/sb02-pcm/README.md) found
+no repeated 100–1000 ms buffer at any of the 56 SB02 joins. Keep both
+edges and flag possible gaps until the timing check.
+
+[Sample steps](../../experiments/sb02-jump/README.md) exceeded the local
+99th percentile at none of 112 SB02 joins. Skipping half a second also
+passed unnoticed in 44 cases. Retain the timing flag even at smooth joins.
