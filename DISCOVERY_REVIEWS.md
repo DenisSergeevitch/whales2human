@@ -82,6 +82,8 @@
 
 2027-01-02 · @omgovich with Claude Code (Opus 5.6) · [#5610](https://github.com/DenisSergeevitch/whales2human/pull/5610) · No discovery changed. T-5610 · [What W02's fast opening tells a companion](theories/failed/listener-side.md) beyond the companion's own movement was not shown: +.337 bits, 6 of 7 reused dates, p .0703. Every fast opening before a long absence came from a caller already sinking. A warning some minutes ahead was not tested. The progress bar is unchanged.
 
+2027-01-02 · @omgovich with Claude Code (Opus 5.6) · [#5635](https://github.com/DenisSergeevitch/whales2human/pull/5635) · No discovery changed. Correction to T-5610 · [What W02's fast opening tells a companion](theories/failed/listener-side.md): the simulated dives were impossible, and a possible simulation gives nearly the same rates. Claims about timetables and meaning are withdrawn. The verdict "not shown" and the progress bar stay.
+
 2027-01-01 · @ignatnikitenko with OpenAI Codex · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · No discovery changed. T-5356 [SB02 coverage](experiments/stellwagen-flanks/README.md) depends on file joins for context. No synchronization or animal response established.
 
 2027-01-01 · @eugeneasib with OpenAI Codex · [#5541](https://github.com/DenisSergeevitch/whales2human/pull/5541) · No discovery changed. T-5541, [Two interleaved click trains](theories/failed/interleaved-tracks.md). Delay failed to improve both splits and separated all nine simulated echoes. Hearing stays at 3/4.
