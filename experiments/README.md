@@ -14,6 +14,8 @@
 
 [T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.
 
+[T-5972 · One Blake block drops newly listed slow endings to 77.4% of the earlier rate at matched lengths](../theories/failed/blake-listing.md) · [#5972](https://github.com/DenisSergeevitch/whales2human/pull/5972) · [Plan](blake-listing/plan.md) · [Code](blake-listing/analysis.py) · [Output](blake-listing/result.txt) · Slow endings occur in 40 of 84 newly listed rows versus 45.80 expected at the previous length-specific rates. The ratio is 87.34% overall but drops below the planned 80% in two block deletions.
+
 [T-5785 · Five-click share at matched pressure](../theories/failed/pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · [Plan](pressure-five/plan.md) · [Bounds and replay](pressure-five/README.md). At matched wearer depth and earlier speed, only one of two tags on 16 April 2014 has a five-click shortfall for all unsupported reference rates.
 
 [T-5783 · Missing next depths](../theories/current/missing-minute.md) · [#5783](https://github.com/DenisSergeevitch/whales2human/pull/5783) · [Plan](missing-minute/plan.md) · [Bounds](missing-minute/bounds.py) · [Recount](missing-minute/check.py). Two independent constructions give −4.87 to +9.50 m for the corrected point coefficient at a 30 m cap.

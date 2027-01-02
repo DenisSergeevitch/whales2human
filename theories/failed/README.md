@@ -27,6 +27,8 @@
 [T-5543 · Does a sperm whale answer a call with the same type of call? Beyond its own last call undecided](own-last-type.md) · [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543) · A preprint's count comes out again. With the next caller's own last call held fixed and each whale kept apart the exact p is .049, on 61 pairs that can decide, and .006 to .29 without one date. Copies in up to about one call in ten stay possible. The planned shuffle mixed whales (found by @DenisSergeevitch).
 [T-5480 · Timing of a rise forecast](rise-placement.md) · [#5647](https://github.com/DenisSergeevitch/whales2human/pull/5647) · Removing two overlapping stretches on 31 March reversed the advantage over rotating coda marks locally.
 
+[T-5972 · One Blake block drops newly listed slow endings to 77.4% of the earlier rate at matched lengths](blake-listing.md) · [#5972](https://github.com/DenisSergeevitch/whales2human/pull/5972) · Slow endings occur in 40 of 84 newly listed rows versus 45.80 expected at the previous length-specific rates. The ratio is 87.34% overall but drops below the planned 80% in two block deletions. Apply the same length-specific screen at a separate recorder with uniform search effort and independent boundary checks.
+
 [T01 · Which search restarts helped?](restart-specificity.md) · [#5725](https://github.com/DenisSergeevitch/whales2human/pull/5725) · Matching both movement signs leaves only 12 schedules on the close encounter.
 
 [T-5660 · Four receivers and a delayed emitter](path-pairs.md) · [#5660](https://github.com/DenisSergeevitch/whales2human/pull/5660) · 0 of 24 one-degree cases exceeded one sample. All 96 pairs passed the same timing gate.
