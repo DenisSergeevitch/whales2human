@@ -151,6 +151,8 @@
 
 [T-5072 · Tempo at fixed count](still-tempo/README.md) · [#5292](https://github.com/DenisSergeevitch/whales2human/pull/5292) · [Plan](still-tempo/plan.md) · [Pairs](still-tempo/result.txt)
 
+[T-5888 · Choosing the most misleading weeks](../theories/failed/partner-weeks.md) · [#5888](https://github.com/DenisSergeevitch/whales2human/pull/5888) · [Plan](partner-weeks/plan.md) · [Program](partner-weeks/analysis.py) · [Output](partner-weeks/result.txt). At most 114 and 40 hits vs 129 and 43 observed. Under uniform draws within the best partner weeks, leads of 40.25 and 25.35 points. Four Pacific omissions leave less than 25.
+
 [T01 · A change of echo or clock?](clock-step/echo-review.md) · [#5644](https://github.com/DenisSergeevitch/whales2human/pull/5644) · [Plan](clock-step/echo-plan.md) · [270 cases](clock-step/echo-results/final.csv). Compare a change in relative lag with the arrival that became louder.
 
 [T01 · Clock steps](clock-step/README.md) · [#5577](https://github.com/DenisSergeevitch/whales2human/pull/5577) · [Plan](clock-step/plan.md) · [Results](clock-step/results/transition.csv). Review 16/24 sample edits flagged as abrupt and eight ambiguous changes.
