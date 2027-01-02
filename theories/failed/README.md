@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5954 · Two nominally timely alerts on one insertion require different W01 truth labels in 41 of 1,141 pairs](trigger-drift.md) · [#5954](https://github.com/DenisSergeevitch/whales2human/pull/5954) · The Gulf second reader leads by eight hits against reconstructed rows but trails by 18 against the inserted clicks. The binary target itself differs in 26 Gulf and 15 Pacific pairs. Log actual issue times and evaluate both algorithms against the same external click path at a common decision instant.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -108,6 +106,8 @@
 [T-2748 · Overlap after a slow series](slow-divergence.md) · [#5721](https://github.com/DenisSergeevitch/whales2human/pull/5721) · Among 766 pairs only 133 could change overlap by rotating one train. The fixed increase worsened the forecast.
 
 [A slowing walk after the T-3250 caller reader](slow-caller-walk.md) · [#4593](https://github.com/DenisSergeevitch/whales2human/pull/4593). The frozen walk recovered 1 of 8 later eye marks on Pacific call 5 and changed no independent planted row.
+
+[T-5954 · Two nominally timely alerts on one insertion require different W01 truth labels in 41 of 1,141 pairs](trigger-drift.md) · [#5954](https://github.com/DenisSergeevitch/whales2human/pull/5954) · The Gulf second reader leads by eight hits against reconstructed rows but trails by 18 against the inserted clicks. The binary target itself differs in 26 Gulf and 15 Pacific pairs. Log actual issue times and evaluate both algorithms against the same external click path at a common decision instant.
 
 [T-5354 · Are quiet clicks marked late?](quiet-midpoint.md) · [#5354](https://github.com/DenisSergeevitch/whales2human/pull/5354) · Neither array supported a 2 ms delay.
 

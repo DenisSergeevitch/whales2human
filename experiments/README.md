@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5954 · Two nominally timely alerts on one insertion require different W01 truth labels in 41 of 1,141 pairs](../theories/failed/trigger-drift.md) · [#5954](https://github.com/DenisSergeevitch/whales2human/pull/5954) · [Plan](trigger-drift/plan.md) · [Code](trigger-drift/analysis.py) · [Output](trigger-drift/result.txt) · The Gulf second reader leads by eight hits against reconstructed rows but trails by 18 against the inserted clicks. The binary target itself differs in 26 Gulf and 15 Pacific pairs.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -116,6 +114,8 @@
 [T-5543 follow-up · One type per coda](coherent-dialogues/README.md) · [Plan](coherent-dialogues/plan.md) · [Exact and simulated counts](coherent-dialogues/result.txt). Expect 955 matches against 953.46 at fixed within-role transitions. [Direction check](coherent-dialogues/direction.md#replay): 97 ties and three own repeats in 100 comparisons. Same Dominica recordings.
 
 [T-5666 · Receiver rotation and elevation](../theories/current/ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · [Plan](ear-window/plan.md) · [Replay](../theories/current/ear-window.md#replay).
+
+[T-5954 · Two nominally timely alerts on one insertion require different W01 truth labels in 41 of 1,141 pairs](../theories/failed/trigger-drift.md) · [#5954](https://github.com/DenisSergeevitch/whales2human/pull/5954) · [Plan](trigger-drift/plan.md) · [Code](trigger-drift/analysis.py) · [Output](trigger-drift/result.txt) · The Gulf second reader leads by eight hits against reconstructed rows but trails by 18 against the inserted clicks. The binary target itself differs in 26 Gulf and 15 Pacific pairs.
 
 [T-4240 · Learned count weights](../theories/failed/count-blend.md#replay) · [#5574](https://github.com/DenisSergeevitch/whales2human/pull/5574) · [Plan](count-blend/plan.md) · [Output](count-blend/result.txt) · [Second calculation](count-blend/check.txt). Expect −0.00410 bits per return.
 
