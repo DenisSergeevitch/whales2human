@@ -248,3 +248,11 @@ In the session that writes this plan only the tests and `--smoke 10` are run.
 ## Notes
 
 A rule settled while the program is written goes here, with the date, before the full command is run.
+
+Note of 2 January 2027, written with the program, after the tests and `--smoke 10` and before the full command. No rule above changed.
+
+- The full command removes an older `power.txt` when it starts, so a crash cannot leave one either.
+- The eight matched cells of check A are run first with one reference. They are run again as part of the 24 groups, where they are read beside the other reference.
+- Each group is also printed with the mean over its studies of the observed score. It is a description and decides nothing.
+- The `HEADLINE` lines repeat the eight pair lines of size 7, share 0.2, cue worlds `L50a` to `L75b`, for both references. The `LEVEL` lines after them say whether the two draws of a level have the same word.
+- The full command and the smoke need `--jobs` or `--smoke`. A bare call prints the usage and runs nothing.
