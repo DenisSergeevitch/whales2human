@@ -197,6 +197,8 @@ T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-
 
 [T-5551 · Shared hunting conditions and apparent replies](common-prey/README.md) · [#5551](https://github.com/DenisSergeevitch/whales2human/pull/5551) · With full coverage 189/200 shared-patch null panels had positive gain versus 59/200 separate. Only 39/52 calibrated settings passed. [Field check](common-prey/field.md) · 11,082 forecasts, seven blocks, no verified joint prey measurement. [Sensitivity check](../experiments/common-prey/pairs.md). With no repeated target minutes, five of nine single-pair panels improved without depth and seven with depth. Without 2005 all three remaining panels lost under both readings, and selection still confounds partner, coverage and training sample.
 
+[T01 · Learning regular activity](../theories/failed/regular-activity.md#replay) · [#5733](https://github.com/DenisSergeevitch/whales2human/pull/5733) · [Plan](regular-activity/PLAN.md) · [Results](regular-activity/results.txt). From regular-activity run sh replay.sh with the absolute DATA folder. Most detections lacked a matching annotated restart under the original definition. [Sensitivity to short marks](regular-activity/boundaries.txt).
+
 [Repertoire concentration, Pielou evenness & Zipf slope across three oceans](../theories/failed/clan-repertoire-evenness.md) (`@lebedevilya`, [#5077](https://github.com/DenisSergeevitch/whales2human/pull/5077)) · [Report](clan-repertoire-evenness/report.md) · [Frozen plan](clan-repertoire-evenness/plan.md) (`feee7df2ec`) · [Inputs SHA-256](clan-repertoire-evenness/inputs.sha256) · [Results JSON](clan-repertoire-evenness/results.json). Expect `MIXED_OR_DATE_DEPENDENT`, `11/11` cohorts verified at `tol=1e-12`, `J_sd=0.1222`, `ratio_boot=4.122` in the corrected run (`0.1221`, `4.129` in the frozen run), `rho_KJ=0.8455` (`p_perm=0.0016`; collapses to `+0.1000` under 1/date balancing; within-`S02` `ratio_boot=1.916`).
 
 ```sh
@@ -1213,6 +1215,8 @@ Check why excluding overlaps reverses the estimate across 647 pairs and why a fi
 [T-297 · Which side adds inward speed?](../theories/failed/which-side.md#replay) · [Plan](which-side/plan.md) · [Scores](which-side/output.txt). On the two April 1 tags expect 3/9 for the listener, 1/9 for the caller, 6/9 for history and 3/9 before the cue.
 
 [T-297 · Timing of the paired speed change](which-side-onset-bound/README.md) · [Plan](which-side-onset-bound/plan.md). Run `python -I experiments/which-side-onset-bound/check.py` from the repository root. Both timings reproduce 9/9 published summaries, including 3/3 listener wins. Git with the pinned base and Python 3.9+ are sufficient.
+
+[T-297 · Paired onset](../theories/failed/paired-onset.md#replay) · [Plan](paired-onset/PLAN.md) · [Profiles](paired-onset/output.txt) · [Check](paired-onset/check.txt). Two 10 Hz pressure traces, nine published links, 0/3 robust timing passes among listener wins.
 
 [T-2859 · Final caller merge](../theories/current/near-quiet-pruning.md#replay) · [Plan](recheck-near-quiet-caller-pruning/plan.md). Recount 11 dropped rows and zero restorable direction credits on the pinned Gulf archive.
 
@@ -2283,6 +2287,8 @@ python3 -ISB experiments/two-parallaxes/run.py
 
 
 [T01 · Search restart and vertical movement](recheck-paired-search-restart/README.md) · [#5368](https://github.com/DenisSergeevitch/whales2human/pull/5368) · 11 close-pair windows, no opposing forecasts. The scorer and independent check use pinned S2648R extracts and S160W pressure.
+
+[T01 · Restarts from click lists](../theories/failed/restart-bridge.md#replay) · [#5731](https://github.com/DenisSergeevitch/whales2human/pull/5731) · [Plan](restart-bridge/PLAN.md) · [Results](restart-bridge/results.txt) · [Checks](restart-bridge/check.txt). From restart-bridge run sh replay.sh with the absolute DATA folder. Two of eleven annotated decisions recovered after screening. [Timing extension](restart-bridge/OPENINGS.md) · [Other dates](restart-bridge/openings.txt).
 
 [T01 — Norway #5368 clock-shift vs training-instability decomposition](norway-clock-decomp/results.md) — [#5652](https://github.com/DenisSergeevitch/whales2human/pull/5652) — [Frozen plan](norway-clock-decomp/plan.md), [summary](norway-clock-decomp/summary.txt), [offline replay](norway-clock-decomp/results.md#offline-single-threaded-replay). Pure Python stdlib with external S160W `Supplementary_data.Rdata` via `WHALES_DATA_DIR`. Expect `NO_WRITE_CHECK PASS: 0 differences from summary.txt` and `RECOUNT PASS: verified 212/212 data lines (100.0%, 0 skipped, 0 mismatches)`. Target 241 clock shift accounts for 95.4921% of 81-grid variance; substantive listener status remains unresolved.
 
@@ -57877,6 +57883,8 @@ and `42 38 32 26 416` in the first run.
 
 [T-1514 direct-path audit](same-whale-path-bound/README.md) uses the later #4395 aggregate timing results on 248a/b. Replay with `python -I experiments/same-whale-path-bound/check.py`.
 
+[T01 · Two tags on one wearer](../theories/failed/one-wearer.md#replay) · [#5736](https://github.com/DenisSergeevitch/whales2human/pull/5736) · [Plan](one-wearer/PLAN.md) · [Results](one-wearer/results.txt) · [Check](one-wearer/check.txt) · [Timing](one-wearer/timing.txt). From one-wearer run sh replay.sh with the absolute DATA folder. Four updates passed with a single wearer.
+
 [Result](../theories/current/two-tags-one-lag.md) · [Plan](two-tags-one-whale/plan.md) · [Before the score](two-tags-one-whale/development.txt) · [Expected output](two-tags-one-whale/output.txt).
 Python 3.13. In an empty folder D outside the tree put `Supplementary_data.Rdata` ([S160W](../SOURCES.md#s160w-norway-2019-paired-tags)), `clall.txt` ([S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)),
 the [S19A](../SOURCES.md#s19a-retagged-deployment) table as `s19a.csv` and a folder `S06` with **every** 2014 and 2015 file `sw1*prh10.mat` used here ([S06](../SOURCES.md#s06-depth-and-posture)). The scorer checks the [hashes](two-tags-one-whale/inputs.sha256) of all 20 files, and so does `power.py`, which reads all 17 in `S06`: 106a/b, 114a/b, 119a/b, 061b/c, 078a/b/c, 090a/b, 091a/b and 100a/b.
@@ -75801,6 +75809,19 @@ python3 -IB experiments/rise-attribution/test.py
 python3 -IB experiments/rise-attribution/score.py "$D" | diff -u experiments/rise-attribution/results.txt -
 python3 -IB experiments/rise-attribution/verify.py "$D" experiments/rise-attribution/results.txt | diff -u experiments/rise-attribution/audit.txt -
 ```
+
+## T-5732 Gero et al. (2016) Atlantic clans overlap and transfer audit
+
+[Plan (frozen before scoring)](gero2016-atlantic-clans/plan.md), [Manifest](gero2016-atlantic-clans/manifest.csv), [Results](gero2016-atlantic-clans/results.md), [Summary](gero2016-atlantic-clans/summary.txt), [Scorer](gero2016-atlantic-clans/analyze.py), [Independent recount](gero2016-atlantic-clans/recount.py) ([#5732](https://github.com/DenisSergeevitch/whales2human/pull/5732)). Pure Python 3.11+ standard library only. Place the four pinned external files listed in `manifest.csv` ([S5732G](../SOURCES.md#s5732g-gero-2016-atlantic-clans-ici-table), [S01](../SOURCES.md#s01-dominica-dialogues), and [S28V](../SOURCES.md#s28v-caribbean-repertoires)) outside the repository in `$WHALES_DATA_DIR`, then run:
+
+```sh
+python3 -O -I -B experiments/gero2016-atlantic-clans/analyze.py --self-test
+python3 -O -I -B experiments/gero2016-atlantic-clans/recount.py --self-test
+WHALES_DATA_DIR="$WHALES_DATA_DIR" python3 -O -I -B experiments/gero2016-atlantic-clans/analyze.py --no-write
+WHALES_DATA_DIR="$WHALES_DATA_DIR" python3 -O -I -B experiments/gero2016-atlantic-clans/recount.py
+```
+
+Expect `Replay PASS: 0 byte differences across 189 lines`, `Checked 189/189 lines (100%), 0 skipped, 0 mismatches`, and pre-committed verdicts `COMPLETE_OVERLAP_WITH_S01_2005_2012`, `NO_NOVEL_TRANSFER_SAMPLE`, and `STRUCTURALLY_INELIGIBLE_10_CLICK_CAP`.
 
 ## Blind 24-minute intake audit of NOAA AFSC GOALS 2013
 
