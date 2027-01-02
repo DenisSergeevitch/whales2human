@@ -227,3 +227,7 @@ python3 -I experiments/tag-world-between/between.py --jobs K
 `worlds` writes `experiments/tag-world-between/worlds.txt` and runs no study. `--smoke N` runs the first N studies of each of the 16 cells (the four published cells and the twelve new ones) and writes only under `DIR`. `--jobs K` runs check A and then the twelve cells. It writes `checks.txt` and `between.txt`. Those two files contain no timing and no job count, and they are the same bytes for any K. Studies are ordered by seed. One thread is set for the numeric libraries before they are loaded, as in T-5632.
 
 The full command is not part of the session that writes this plan. Check A can fail. If it fails, the twelve cells are not run.
+
+## Note, 2 January 2027
+
+The supervisor ran `python3 -I experiments/tag-world-between/between.py --jobs 12` and the same command with `--jobs 7` at commit `9143fab3e9`. Both exited 0. `checks.txt` and `between.txt` were the same bytes either way. Check A passed, 90 of 90. The supervisor also ran `worlds` and `recount.py`. The recount matched all 2,296 cue lists of each of the six worlds, all 174 positions were the printed ones, and the locks are nested. `table.py` and the result page were written afterwards from those outputs. No study was run again.
