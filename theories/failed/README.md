@@ -1,7 +1,5 @@
 # Failed theories and what survived
 
-[T-5988 · At fixed daily sample sizes, the 57 Blake matches allow bearing contrasts from −0.787 to +0.311 degrees per minute](matched-stops.md) · [#5988](https://github.com/DenisSergeevitch/whales2human/pull/5988) · Keeping 57 matches distributed as before allows −0.787 to +0.311 degrees/min. Minimizing total prior-slope mismatch fixes the score at the published −0.309. Specify the prior-balance objective in advance on fresh, independently located tracks and report assignment sensitivity alongside date uncertainty.
-
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
@@ -74,6 +72,8 @@
 [T-5316 · HI03 noise](hi03-noise.md) · [#5334](https://github.com/DenisSergeevitch/whales2human/pull/5334) · The January quality flag did not predict a 3 dB rise in all three bands.
 
 [T-4240 · Choosing another visible count](any-visible.md) · [#5570](https://github.com/DenisSergeevitch/whales2human/pull/5570) · The best visible row matched 261 times versus 454 for five on 547 cued returns.
+
+[T-5988 · At fixed daily sample sizes, the 57 Blake matches allow bearing contrasts from −0.787 to +0.311 degrees per minute](matched-stops.md) · [#5988](https://github.com/DenisSergeevitch/whales2human/pull/5988) · Keeping 57 matches distributed as before allows −0.787 to +0.311 degrees/min. Minimizing total prior-slope mismatch fixes the score at the published −0.309. Specify the prior-balance objective in advance on fresh, independently located tracks and report assignment sensitivity alongside date uncertainty.
 
 [T-5072 · Tempo at fixed count](still-tempo.md) · [#5292](https://github.com/DenisSergeevitch/whales2human/pull/5292) · Scaling prior motion by tempo lost on five dates combined.
 
