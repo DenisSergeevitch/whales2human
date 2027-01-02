@@ -12,7 +12,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 AUDIT = HERE.parent / 'dc-blackfish-audit/extract/s2648r_audit_rc_buzz.csv.gz'
 PAIRS = [('05_199a', '05_199b'), ('17_182a', '17_182b'), ('17_186a', '17_186b'),
-         ('19_241a', '19_241b'), ('19_254a', '19_255b')]
+         ('19_241a', '19_241b'), ('19_254a', '19_255b'), ('19_259a', '19_259b')]
 SEC, TOL = 1_000_000, 1_000
 SHIFTS = (-120, -30, 30, 120)
 
@@ -76,7 +76,7 @@ def load(path):
             if hashlib.file_digest(f, 'sha256').hexdigest() != pins[name]:
                 raise ValueError(name)
     rows, clicks = defaultdict(list), defaultdict(list)
-    wanted = {f'"sw{x}"'.encode(): x for pair in PAIRS for x in pair}
+    wanted = {f'"sw{x}"'.encode(): x for pair in PAIRS + [('19_244a','19_245a')] for x in pair}
     with gzip.open(AUDIT, 'rt') as f:
         for r in csv.DictReader(f):
             rows[r['ind'][2:]].append(r)
@@ -86,7 +86,11 @@ def load(path):
             _, s, k, _ = line.split()
             if k in wanted:
                 clicks[wanted[k]].append(float(s))
-    return {k: Tag(rows[k], clicks[k]) for k in wanted.values()}
+    print('input tag and raw list rows')
+    for k in sorted(wanted.values()):
+        print(k, len(clicks.get(k, [])))
+    assert set(clicks)==set(wanted.values())-{'19_244a'} and len(clicks['19_259a'])==54580
+    return {k: Tag(rows[k], clicks[k]) for pair in PAIRS for k in pair}
 
 
 def first(clicks, t, u, slow=False):
@@ -172,6 +176,7 @@ def rapid(a, b):
             c['wideHit'] += large is not None
             c['wideRev'] += match(reverse(p), wide, radius=10) is not None
             if large is not None:
+                print("also in primary window, width (us)",match(p, b.window(p)))
                 diagnose(a, b, p, wide, large)
         marks = b.window(p)
         if marks is None:
@@ -328,9 +333,9 @@ def verify(tags):
             stronger = k >= 13
             labels = [block, 'total']
             if exceptional:
-                labels.append('exceptionB')
+                labels.extend(["exceptionB", "exceptionB-" + block])
             if special:
-                labels.append('exceptionA')
+                labels.extend(["exceptionA", "exceptionA-" + source])
             for label in labels:
                 challenges[label].update(trials=1, dense=int(dense(p, marks, 12)),
                                          hit=int(hit), stronger=int(stronger))

@@ -59256,7 +59256,7 @@ Its float cross-check reports the one spent tail that sits exactly on the
 
 [Travel time on both sides of the comparison](joint-search-arrival/README.md#counts-and-replay) · [Plan](joint-search-arrival/plan.md) · [#5025](https://github.com/DenisSergeevitch/whales2human/pull/5025).
 
-[T01 · Rapid clicks on two tags](../theories/failed/rapid-copy.md#replay) · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753) · [Method](rapid-copy/PLAN.md) · [Results](rapid-copy/results.txt). Pass local clall.txt to python3 -I experiments/rapid-copy/arrival.py. Of 560 prior-search cases, 29 had enough marks and zero matched.
+[T01 · Rapid clicks on two tags](../theories/failed/rapid-copy.md#replay) · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753) · [Method](rapid-copy/PLAN.md) · [Results](rapid-copy/results.txt). Pass local clall.txt to python3 -I experiments/rapid-copy/arrival.py. Including 259, 51 of 673 cases had enough marks and the one match was ambiguous.
 The same CSV gives 2/32 vs 7.97% and 14/97 vs 11.79% after restricting
 both arms to windows where sound sent at the start would arrive too late.
 

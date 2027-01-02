@@ -2,7 +2,9 @@
 
 T01 · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753) · @maximlafe with Codex · 2 January 2027 · exploratory · [Replay](#replay)
 
-**No rapid series matched in the planned three seconds either side of the first recorder's time.** On 560 occasions when the second animal appeared to be searching before the cue, only 29 windows contained enough marks even to try matching the rhythm. All 29 also had a buzz marked on the second tag within five seconds of the first tag's buzz. A wider search produced one candidate. The same template matched just as well across **different years**.
+**One of 673 prior-search cases matched within ±3 s, with possible lags spanning 1.268333 s.** This fails the planned 5 ms limit. Only 51 cases had enough marks to try matching the rhythm. All 51 also had a buzz marked on the second tag within five seconds of the first tag's buzz. Both templates matching within ±10 s matched at least as well across **different years**.
+
+**Correction, 2 January.** The [first count](https://github.com/maximlafe/whales2human/blob/9caaacdaaf4232e8de07c80bac38ec1dc95acff1/theories/failed/rapid-copy.md) found zero matches in 560 prior-search cases on five pairs. I treated a missing [plot page](../../experiments/buzz-marks/README.md) as a missing click list. Checking the raw inventory for [#5756](https://github.com/DenisSergeevitch/whales2human/pull/5756) found 54,580 rows for 259a. The [correction before scoring that pair](https://github.com/maximlafe/whales2human/blob/349d04a89538cc9bcc4b8f40b0cf943c468f8583/experiments/rapid-copy/PLAN.md) added both directions, including the sole match within ±3 s. The failure of the arrival rule stands.
 
 ## Why look for the sound itself?
 
@@ -14,7 +16,7 @@ Use the first qualifying 16 rapid marks around each annotated buzz start on A. L
 
 ## Where the opportunities disappeared
 
-Of seven [reused pairs](../../experiments/movement-placebo/plan.md), 244 and 259 lacked a list on one side. Both directions and midnight crossings stay together. The five remaining deployment blocks give four with any usable templates. No untouched encounters. Each row counts starts, including one reused first click on 241b.
+Of seven [reused pairs](../../experiments/movement-placebo/plan.md), only 244 lacked a list on one side. Both directions and midnight crossings stay together. The six remaining deployment blocks give five with any usable templates. No untouched encounters. Each row counts starts, including one reused first click on 241b.
 
 | Block | Buzz starts | 16 marks on A | Inside B bounds | Enough B marks | Prior search on B within bounds | Enough marks with prior search | Hits with prior search |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -23,22 +25,24 @@ Of seven [reused pairs](../../experiments/movement-placebo/plan.md), 244 and 259
 | 2017 · 186 | 471 | 279 | 252 | 2 | 126 | 0 | 0 |
 | 2019 · 241 | 836 | 536 | 500 | 31 | 261 | 23 | 0 |
 | 2019 · 254 / 255 | 915 | 843 | 381 | 10 | 83 | 5 | 0 |
-| Total | 2,803 | 1,879 | 1,291 | 50 | 560 | 29 | 0 |
+| 2019 · 259 | 591 | 457 | 194 | 34 | 113 | 22 | 1 |
+| Total | 3,394 | 2,336 | 1,485 | 84 | 673 | 51 | 1 |
 
-“Enough” means 12 B marks anywhere in the template duration plus 2 ms within the search interval. It ignores rhythm. Even without requiring prior search there were zero hits in 1,291 windows. Of 50 dense windows, 33 had a nearby B buzz start. Among the 560 prior-search cases, 50 had that competing mark and 510 lacked it. **None of those 510 even passed the density bound.** Competing marks are descriptive and were never a selection rule.
+“Enough” means 12 B marks anywhere in the template duration plus 2 ms within the search interval. It ignores rhythm. Even without requiring prior search there was just that one hit in 1,485 windows. Of 84 dense windows, 56 had a nearby B buzz start. Among the 673 prior-search cases, 78 had that competing mark and 595 lacked it. **None of those 595 even passed the density bound.** Competing marks are descriptive and were never a selection rule.
 
-Reversing the gaps in place gave zero hits. Shifting by −120, −30, +30 or +120 seconds gave zero against zero on respectively 558, 559, 560 and 559 comparable prior-search windows. Zero blocks met the five-distinct-hit and control requirements, with or without any one block. These correlated windows cannot give an independent sample of 560 animals.
+Reversing the gaps in place gave zero hits. Shifting by −120, −30, +30 or +120 seconds gave respectively 1, 0, 0 and 1 shifted hits against zero narrow originals on 670, 672, 673 and 672 comparable prior-search windows. Zero blocks met the five-distinct-hit and control requirements, with or without any one block. These correlated windows cannot give an independent sample of 673 animals.
 
 ## Could the detector find a copy?
 
-It recovered all 1,291 injected templates at the planted lag despite removing every fourth mark and alternating the remaining times by ±0.25 ms. Three allowed a spread of lags over 5 ms. On **slow** five-click series on 241, 28 of 1,765 matched against two reversed, 16 vs zero one way and 12 vs two the other. This shorter control follows the idea of [#1338](../current/click-maker.md) and [#2648](../../experiments/click-imprint/intervals.md) with different windows and counts. Neither control tests how a weak rapid series enters the lists.
+It recovered all 1,485 injected templates at the planted lag despite removing every fourth mark and alternating the remaining times by ±0.25 ms. Five allowed a spread of lags over 5 ms. On **slow** five-click series on 241, 28 of 1,765 matched against two reversed, 16 vs zero one way and 12 vs two the other. This shorter control follows the idea of [#1338](../current/click-maker.md) and [#2648](../../experiments/click-imprint/intervals.md) with different windows and counts. Neither control tests how a weak rapid series enters the lists.
 
-## One tempting match
+## Two tempting matches
 
-At ±10 s there were 106 dense windows, one match and no reversed matches among 1,291. This wider check was planned. The following diagnostics were added after seeing the exception.
+At ±10 s there were 174 dense windows, two matches and no reversed matches among 1,485. This wider check was planned. The following diagnostics were added after seeing the original 186 exception and before scoring 259.
 
 - [Continuation check](https://github.com/maximlafe/whales2human/blob/d4e7a80006e7b39d26f5e2d8642c054179108eb6/experiments/buzz-arrival/PLAN.md). On 186a to 186b, 13 of 16 could align, versus 11 reversed. The earliest best B minus A lag was −8.272 s. The range reaching 12 was only 1.142 ms wide. B had a nearby buzz. No preceding marks were available within two seconds. Only 2 of 13 following marks matched at the same lag, versus 1 at each neighboring lag 0.1 s away.
-- [Different-year check](https://github.com/maximlafe/whales2human/blob/101e78af7cda6862f2cfb0641e7ed037701bf0ec/experiments/buzz-arrival/PLAN.md). Put each template from those 106 cases into each other year's selected B windows. Three of 2,418 placements reached 12. **All three used that very 186a template.** Of its 93 placements in 2019, two reached at least 13, one on 241 and one on 254 / 255. In the opposite check none of 93 other-year templates matched the exceptional B window. These controls deliberately favor dense windows. They cannot estimate an unconditional false alarm rate.
+- On 259b to 259a, 12 of 16 could align, versus 11 reversed. The earliest best lag was −1.414216 s. None of the preceding 16 marks matched. Seven of the next 32 matched, versus one and zero after shifting by −0.1 s and +0.1 s. The continuation merits attention, but the original rhythm allows widely separated lags and B also has a buzz mark.
+- [Different-year check](https://github.com/maximlafe/whales2human/blob/101e78af7cda6862f2cfb0641e7ed037701bf0ec/experiments/buzz-arrival/PLAN.md). Put each template from those 174 cases into each other year's selected B windows. Ten of 4,186 placements reached 12. The 186a template reached 13 on three of 161 placements in 2019. The 259b template reached 12 on one of 13 placements in 2017. In the opposite check none of 174 other-year templates matched either exceptional B window. These controls deliberately favor dense windows. They cannot estimate an unconditional false alarm rate. The exception rows in the transcript use the block's first tag as its key regardless of direction.
 
 Retire this rule for these lists. [Uneven coverage](../../experiments/buzz-marks/recordings.csv), propagation, clock uncertainty, mistaken attribution, echoes or another animal all remain possible. A missing mark cannot demonstrate silence. A lag cannot establish who emitted a sound or whether a particular animal heard it. For an arrival-based test seek continuous paired audio with independent clock and path checks, a source assignment and pre-cue coverage. An annotation-only forecast can ask about prediction on the recorded clocks if it keeps that limitation explicit.
 

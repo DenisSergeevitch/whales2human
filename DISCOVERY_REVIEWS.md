@@ -9673,7 +9673,7 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-29 · [#5025](https://github.com/DenisSergeevitch/whales2human/pull/5025) · @ivan-magda with OpenAI Codex · No discovery changed. The [T-360 audit](experiments/joint-search-arrival/README.md) excludes timely arrival under the model for all 14 apparent successes on 5 July. Two on 1 July remain unresolved. These are reused encounters and the prediction stays retired.
 
-2027-01-02 · @maximlafe with Codex · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753). No discovery changed. [T01 · Rapid clicks on two tags](theories/failed/rapid-copy.md) failed to locate rapid series on a companion’s clock. The slow-click evidence stands.
+2027-01-02 · @maximlafe with Codex · [#5753](https://github.com/DenisSergeevitch/whales2human/pull/5753). No discovery changed. [T01 · Rapid clicks on two tags](theories/failed/rapid-copy.md) gave one ambiguous match after restoring pair 259. The slow-click evidence stands.
 
 2026-12-29 · @ivan-magda with OpenAI Codex · [#5030](https://github.com/DenisSergeevitch/whales2human/pull/5030) · No discovery changed. The [T02 audit](theories/failed/earlier-opening.md) reproduced the circular control in [#1498](https://github.com/DenisSergeevitch/whales2human/pull/1498) but its ranking reversed when constant groups were included. Reused annotations and uncertain callers leave the listener check and progress bar unchanged.
 

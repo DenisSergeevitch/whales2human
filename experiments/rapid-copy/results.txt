@@ -1,9 +1,32 @@
+input tag and raw list rows
+05_199a 7252
+05_199b 22212
+17_182a 143245
+17_182b 71430
+17_186a 78438
+17_186b 88235
+19_241a 168025
+19_241b 91942
+19_244a 0
+19_245a 63166
+19_254a 213017
+19_255b 130500
+19_259a 54580
+19_259b 155863
+also in primary window, width (us) None
 wide exception: matched, earliest best lag (us), width (us), reversed best, nearby B buzz
 13 -8272000 1142 11 True
 flanks: lag change (us), before matches/tried, after matches/tried
 0 0 0 2 13
 -100000 0 0 1 13
 100000 0 0 1 13
+also in primary window, width (us) 1268333
+wide exception: matched, earliest best lag (us), width (us), reversed best, nearby B buzz
+12 -1414216 1268333 11 True
+flanks: lag change (us), before matches/tried, after matches/tried
+0 0 16 7 32
+-100000 1 16 1 32
+100000 1 16 0 32
 
 direction starts template reused alleligible recovered ambiguousPlant atLag wide wideDense wideHit wideRev
 05_199a>05_199b 150 0 0 0 0 0 0 0 0 0 0
@@ -16,7 +39,9 @@ direction starts template reused alleligible recovered ambiguousPlant atLag wide
 19_241b>19_241a 388 155 1 155 155 1 155 155 30 0 0
 19_254a>19_255b 557 525 0 179 179 0 179 179 13 0 0
 19_255b>19_254a 358 318 0 202 202 0 202 202 10 0 0
-total 2803 1879 1 1291 1291 3 1291 1291 106 1 0
+19_259a>19_259b 169 158 0 107 107 1 107 107 34 0 0
+19_259b>19_259a 422 299 0 87 87 1 87 87 34 1 0
+total 3394 2336 1 1485 1485 5 1485 1485 174 2 0
 
 all
 
@@ -31,7 +56,9 @@ direction eligible dense hit ambiguous unique reverse competing denseBoth hitBot
 19_241b>19_241a 155 16 0 0 0 0 14 12 0
 19_254a>19_255b 179 6 0 0 0 0 4 3 0
 19_255b>19_254a 202 4 0 0 0 0 4 3 0
-total 1291 50 0 0 0 0 64 33 0
+19_259a>19_259b 107 13 0 0 0 0 16 11 0
+19_259b>19_259a 87 21 1 1 0 0 14 12 1
+total 1485 84 1 1 0 0 94 56 1
 
 direction n-120 -120unique false-120 n-30 -30unique false-30 n30 30unique false30 n120 120unique false120
 05_199a>05_199b 0 0 0 0 0 0 0 0 0 0 0 0
@@ -44,7 +71,9 @@ direction n-120 -120unique false-120 n-30 -30unique false-30 n30 30unique false3
 19_241b>19_241a 155 0 0 155 0 0 155 0 0 155 0 0
 19_254a>19_255b 177 0 0 178 0 0 179 0 0 179 0 0
 19_255b>19_254a 202 0 0 202 0 0 202 0 0 202 0 0
-total 1289 0 0 1290 0 0 1291 0 0 1290 0 0
+19_259a>19_259b 106 0 0 107 0 0 107 0 0 107 0 0
+19_259b>19_259a 87 0 1 87 0 0 87 0 0 87 0 1
+total 1482 0 1 1484 0 0 1485 0 0 1484 0 1
 
 prior
 
@@ -59,7 +88,9 @@ direction eligible dense hit ambiguous unique reverse competing denseBoth hitBot
 19_241b>19_241a 78 11 0 0 0 0 13 11 0
 19_254a>19_255b 46 3 0 0 0 0 3 3 0
 19_255b>19_254a 37 2 0 0 0 0 3 2 0
-total 560 29 0 0 0 0 50 29 0
+19_259a>19_259b 65 11 0 0 0 0 15 11 0
+19_259b>19_259a 48 11 1 1 0 0 13 11 1
+total 673 51 1 1 0 0 78 51 1
 
 direction n-120 -120unique false-120 n-30 -30unique false-30 n30 30unique false30 n120 120unique false120
 05_199a>05_199b 0 0 0 0 0 0 0 0 0 0 0 0
@@ -72,7 +103,9 @@ direction n-120 -120unique false-120 n-30 -30unique false-30 n30 30unique false3
 19_241b>19_241a 78 0 0 78 0 0 78 0 0 78 0 0
 19_254a>19_255b 44 0 0 45 0 0 46 0 0 46 0 0
 19_255b>19_254a 37 0 0 37 0 0 37 0 0 37 0 0
-total 558 0 0 559 0 0 560 0 0 559 0 0
+19_259a>19_259b 64 0 0 65 0 0 65 0 0 65 0 0
+19_259b>19_259a 48 0 1 48 0 0 48 0 0 48 0 1
+total 670 0 1 672 0 0 673 0 0 672 0 1
 
 slow control
 
@@ -87,16 +120,22 @@ block prior hits qualifies remainingWins
 17_186a 126 0 False 0
 19_241a 261 0 False 0
 19_254a 83 0 False 0
+19_259a 113 1 False 0
 support False
 
-verified primary and wide 1291 1291
+verified primary and wide 1485 1485
 different years, by recipient block and wide exception
 
 direction trials dense hit stronger
-17_182a 837 837 0 0
-17_186a 372 316 0 0
+17_182a 1449 1448 5 3
+17_186a 644 502 0 0
 19_241a 910 858 2 1
 19_254a 299 297 1 1
-exceptionA 93 88 3 2
-exceptionB 93 93 0 0
-total 2418 2308 3 2
+19_259a 884 881 2 1
+exceptionA 174 166 6 3
+exceptionA-17_186a 161 156 5 3
+exceptionA-19_259a 13 10 1 0
+exceptionB 174 174 0 0
+exceptionB-17_186a 161 161 0 0
+exceptionB-19_259a 13 13 0 0
+total 4186 3986 10 6
