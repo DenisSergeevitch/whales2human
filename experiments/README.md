@@ -1,5 +1,9 @@
 # Reproduce the findings
 
+[T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
+
+[T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
@@ -29,6 +33,8 @@
 [T02 · Frequency balance and the next click](sparring-spectrum-gap/README.md) · [#5658](https://github.com/DenisSergeevitch/whales2human/pull/5658) · [Plan](sparring-spectrum-gap/plan.md) · [Scores](sparring-spectrum-gap/results.txt)
 
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
+
+[T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
 
@@ -572,6 +578,8 @@ Expect identical output, 834 matched transitions and an extra 5.962° shift spli
 
 **T-3886 · Post-coda surface departures across two oceans** (`@rskvazh`, [#3886](https://github.com/DenisSergeevitch/whales2human/pull/3886)) · [Result](../theories/current/postcoda-departures.md) · [Replay](postcoda-departures/README.md) · [Frozen plan](postcoda-departures/plan.md) · [Score](postcoda-departures/score.txt) · [Recount](postcoda-departures/recount.txt). Offline replay (`python3 experiments/postcoda-departures/score.py --moments experiments/postcoda-departures/moments.csv --surface-key experiments/postcoda-departures/surface_key.csv --surface-words experiments/postcoda-departures/surface_words.txt --voice-pairs experiments/postcoda-departures/voice_pairs.csv`) reproduces `N = 16`, `2` vs `0.93` (`2.14x`, `p = 0.264`), `2` vs `1.57` (`p = 0.488`), blind-eye `3` vs `0` (`p = 0.251`), `UNDECIDED`.
 
+[T01 · Earlier surface controls](../theories/current/surface-controls.md#replay) · [#5740](https://github.com/DenisSergeevitch/whales2human/pull/5740) · [Plan](surface-controls/PLAN.md) · [First count](surface-controls/results.txt) · [Finer grid](surface-controls/finer.txt) · [Date checks](surface-controls/pairs.txt). From root run `sh experiments/surface-controls/replay.sh`. Expect 14 vs 4 starts on 49 of 73 Gulf encounters. Similar activity leaves 27.
+
 [T-293 · Within-coda spectral direction](../theories/failed/tilt-transfer.md#replay) · [Plan and inputs](tilt-transfer/plan.md) · [#3759](https://github.com/DenisSergeevitch/whales2human/pull/3759). Expect 26/39 signs aligned and no advantage over swaps under the clock check.
 
 [T-1362 · Gulf dive delays](../theories/current/first-click-cue.md#which-delay-repeats-for-the-same-whale) · [Plan](gulf-latency/plan.md) · Run `python3 -I experiments/gulf-latency/score.py` offline. Expect 201.14 s versus 97.67 s and a passing range check on [published summaries](gulf-latency/output.txt).
@@ -596,6 +604,8 @@ Expect identical output, 834 matched transitions and an extra 5.962° shift spli
 [T-4219 · Graded tempo correction](graded-tempo/README.md) · [#5564](https://github.com/DenisSergeevitch/whales2human/pull/5564) · All eight changes increased error. A hindsight bound still favored recent motion on the full sample.
 
 [T-5583 · Buzz timing and a companion’s ascent](movement-placebo/README.md) · [#5583](https://github.com/DenisSergeevitch/whales2human/pull/5583) · Across seven reused blocks and 6,508 minutes the earlier buzz lost 0.000853 Brier units to baseline and 0.000421 to the future flag. Only two blocks improved. Both signs of a hypothetical source effect fit the observations.
+
+[T01 · A buzz and regular search](../theories/failed/buzz-interruption.md#replay) · [#5745](https://github.com/DenisSergeevitch/whales2human/pull/5745) · [Method](buzz-interruption/PLAN.md) · [Results](buzz-interruption/results.txt) · [Timing](buzz-interruption/latency.txt). Run sh experiments/buzz-interruption/replay.sh with the absolute input folder. On seven pairs mean error rose by 0.196 square seconds.
 
 [T-4219 · Depth forecasts before coda onset](pre-coda-closure/README.md) · [#5245](https://github.com/DenisSergeevitch/whales2human/pull/5245) · [Plan](pre-coda-closure/plan.md) · [Clock sweep](pre-coda-closure/clocks.txt) · [Independent replay](pre-coda-closure/audit.txt). At nominal timing, continuing both paths from 30 s before onset classified 41 closures and 16 negatives on the three reused dates.
 
@@ -4091,6 +4101,9 @@ The [fixed-start reply-window audit](recheck-cue-tempo-window/README.md#replay)
 checks the implied cue ends under the two class-preserving controls on
 both spent T-269 panels. The independent check agrees on 722 pairs and
 417 incompatible transfers across the two controls.
+[Keeping answers and prior tempos fixed](fixed-reply-histories/README.md#replay)
+leaves 0 and 15 movable cues on the six later dates. The replay scores
+all 34,560 within-class assignments.
 
 ## T-2795 · One wait across two stretches
 
@@ -66766,6 +66779,8 @@ Expect `published recipe, all 12: slope -0.420 (-0.448 to -0.392)`, `TEST 1: und
 [T-4566 · Finite turns through the actual waveform detector](appearance-waveform-turn/README.md) · [plan](appearance-waveform-turn/plan.md) · [replay](appearance-waveform-turn/waveform.py) · [results](appearance-waveform-turn/results/summary.txt). 28 synthetic records and 24 pairs. High controls pass; two 2°/30 s plants retain 0.225 and 0.266° at knots (0.2 and 0.3° at minute export), so the strict 0.25° gate fails. Noisier controls fail; no biological claim.
 
 [T-4566 · Source-seeded short-window transfer](seeded-bearing-transfer/README.md) · [plan](seeded-bearing-transfer/plan.md) · [replay](seeded-bearing-transfer/replay.py) · [aggregate results](seeded-bearing-transfer/results/aggregate.json). Six fixed raw ADEON backgrounds, synthetic signed 2°/30 s turns. Oracle short 10/12 vs long 2/12, seeded alone/far 9/12 vs 2/12; near competitor yields 0/12 strict both windows and 3/6 sham alarm hosts. No animal effect measured.
+
+[T-4566 · Which clock owns the turn?](causal-phase-assignment/README.md) · Four different raw host dates; click-phase assignment improved pre-cue and recent precision on synthetic close sources but failed strict warning ownership (0/8 for each reader). [Frozen plan](causal-phase-assignment/plan.md) · [aggregate results](causal-phase-assignment/aggregate.json).
 
 ## T-3642 The way of the neighbours at other places
 

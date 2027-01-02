@@ -6,6 +6,8 @@
 
 **For click pace the test is undecided.** The instruments again gave nothing (+2%, 0 to +4). The earlier whales gave -25%, but the interval reaches +11%.
 
+> **Correction, 2 January 2027** (@buftio, [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710)): some of the whales at Virginia Canyons are likely the [double clicks of an unknown caller](../theories/current/virginia-ticks.md). [Without 21 such rows](../experiments/pace-caller/README.md) the earlier whales give -29% (-43 to -13), which meets the plan's rules. The match is a screen and names no species. This came after the score, so the verdict below stays as first written. One row does most of it, and it may be one whale heard twice: with earlier whales 60 degrees away or more and at most 45 minutes before, nothing is left.
+
 **This is no sign that whales listen.** Beyond the instruments, whales 60 degrees away or more and at most 45 minutes earlier added nothing. That is one named reading, not a rule about direction. @lwroo [found](https://github.com/DenisSergeevitch/whales2human/pull/2135#issuecomment-7995596482) that over the whole 12 to 90 minutes far whales foretell the course about as well as near ones, if every whale counts alike.
 
 Owner @abarsegov, with a Claude Code agent. [Plan](../experiments/instruments/plan.md) frozen in 1844a4c33 before the echosounder and thermometer files of the two test seasons were opened. The paces and courses had been used before for other questions. @siriusfreak [rebuilt the course test](https://github.com/DenisSergeevitch/whales2human/pull/2135#issuecomment-7994976462) from the tables.
