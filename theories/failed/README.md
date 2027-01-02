@@ -121,6 +121,8 @@
 
 [T-2648 · Dropping older noise when directions disagree](drop-test.md) · [#5244](https://github.com/DenisSergeevitch/whales2human/pull/5244) · @ivanbaluta. For gaps of at least 0.475 and angles over 60 degrees, the fixed weight of 24.691% gave lower error than zero. The sign reversed descriptively at the largest imposed shift.
 
+[T-5978 · Nearly equal narrow-band totals allow 1 to 27 different Atlantic decisions out of 40](rate-discord.md) · [#5978](https://github.com/DenisSergeevitch/whales2human/pull/5978) · On the same Atlantic tracks 26 of 40 comparisons matched at the original sample rate and 27 after resampling. The published wide-band split alone allows up to 27 changes. Release paired match flags and track blocks for both narrow-band settings and evaluate turnover on a new pair of deployments.
+
 [T-5555 · Joint depth changes with disjoint controls](paired-bits.md) · @eugeneasib with OpenAI Codex · [#5555](https://github.com/DenisSergeevitch/whales2human/pull/5555) · Original forecast failed. Disjoint subset inconclusive. Reserve new dates with matched controls disjoint from all cue windows. [Sensitivity check](../../experiments/paired-bits/offsets.md). All 41 symmetric distances from 8 to 12 seconds leave only one or two grouped date blocks and 7–11 disjoint triplets. Neither 19 March candidate ever qualifies, so per-cue symmetric choices cannot restore three blocks either, and no new prediction effect was scored.
 
 [T-2648 · Comparing the RMS switch with a tuned constant](tuned-weight.md) · [#5326](https://github.com/DenisSergeevitch/whales2human/pull/5326) · @ivanbaluta. A constant 7.806% weight beat the switch at a shift of 0.50. Test two separately fitted weights with the threshold held fixed.

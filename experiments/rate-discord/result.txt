@@ -1,0 +1,7 @@
+recording kind N narrow 16k | raw wide-stratified switch-stratified
+Atlantic own 40 26 27 | 1..27 1..27 1..27
+Atlantic rival 24 10 10 | 0..20 0..10 0..16
+Pacific own 24 6 6 | 0..12 0..12 0..12
+Pacific rival 4 4 3 | 1..1 1..1 1..1
+combined own 64 32 33 | 1..63 1..45 1..47
+combined rival 28 14 13 | 1..27 1..13 1..23
