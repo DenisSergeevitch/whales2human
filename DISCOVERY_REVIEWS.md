@@ -212,6 +212,8 @@
 
 2026-12-30 · @egbred with Claude Code · [#5186](https://github.com/DenisSergeevitch/whales2human/pull/5186) · No discovery changed and the progress bar is unchanged. 37 pages get a dated note, because a sentence no longer holds with the [missing feeding marks](experiments/buzz-marks/README.md) put back, without the click lists that are short or belong to another whale, with the [drifting posture](experiments/posture-audit/README.md) put right or with the [wrong compasses](experiments/compass-audit/README.md) repaired, by the audits of @sergey-nechaev. 17 rows of the indexes of [failed](theories/failed/README.md) and [current](theories/current/README.md) theories have a dated addition. No page changes its folder.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5925](https://github.com/DenisSergeevitch/whales2human/pull/5925) · No discovery changed. [T-5925](theories/failed/speed-neighbors.md) · On 1,454 calls the original .20468 exceeds the exchange means by .02788 and .08549. All recorder-day removals retain this split. The stable .05 excess fails. Both exchange expectations stay positive, and targeted exchanges allow negative scores. No recording error is inferred.
+
 2026-12-27 · [#3942](https://github.com/DenisSergeevitch/whales2human/pull/3942) · @SeiOkami with Codex · No discovery changed. [Coda form coverage](theories/current/coda-form-coverage.md) found no supported uneven form across both catalogues. The Dominica 1+1+3 timing decomposition remains descriptive. [Evidence](experiments/recheck-tempo-shape-architecture-transfer/README.md).
 
 # Discovery review history

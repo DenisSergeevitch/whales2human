@@ -238,6 +238,8 @@ T-5122 · [PM05 schedule](../theories/failed/pm05-joins.md#missing-whole-cycles-
 
 [T-5035 · Pace or loudness across two minutes](../theories/failed/track-ranks.md#replay) · [Plan](track-ranks/plan.md) · Run `python3 -I experiments/track-ranks/score.py` for [150 and 12 matches attempted](track-ranks/score.txt). Add `--cases` for the decisions.
 
+[T-5925 · Neighboring pace after adjacent exchanges](../theories/failed/speed-neighbors.md) · [#5925](https://github.com/DenisSergeevitch/whales2human/pull/5925) · [Plan](speed-neighbors/plan.md) · [Program](speed-neighbors/analysis.py) · [Output](speed-neighbors/result.txt). On 1,454 calls the original .20468 exceeds the exchange means by .02788 and .08549. All recorder-day removals retain this split.
+
 [T-5549 · Unusual forms and the next call](form-deviation/README.md) · [#5549](https://github.com/DenisSergeevitch/whales2human/pull/5549) · [Sensitivity check](../experiments/form-deviation/influence.md). Replicating the review by @sergey-nechaev’s agent, resetting histories changed baseline minus cue loss from −0.002544 bits on 628 starts to +0.008874 on 536, but the earlier cue won without 12 April 2016. Both panels fail, and the gain changes sign even on the same 262 held cases when the 2 March training histories change.
 
 [T-5072 · Still listener after another whale's coda](still-listener-coda/README.md) · [#5072](https://github.com/DenisSergeevitch/whales2human/pull/5072) · [Plan](still-listener-coda/plan.md). Run `python3 experiments/still-listener-coda/score.py "$D"` with the pinned S19A and S06 files. Expect `scored_cues 0` and `VERDICT inconclusive`.
