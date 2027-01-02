@@ -145,12 +145,30 @@ def train(root):
     return result
 
 
+def signature(state):
+    # Check coefficients to eight decimals without shipping a fitted model.
+    numbers = [*state["reader"]["var"], *sum(state["reader"]["centers"], []),
+               *sum(state["50"], []), *sum(state["125"], [])]
+    return sha256(",".join(f"{round(float(t), 8)+0:.8f}" for t in numbers).encode()).hexdigest()
+
+
+def load(root):
+    state = json.loads((root/"fixed.json").read_text())
+    if signature(state) != EXPECTED:
+        raise ValueError("Check frozen training results")
+    return state
+
+
+EXPECTED = "3de47f4b61ca0b4ba07017f1b6e40472cee7f861affc9b0f39d33047960febc8"
+
+
 if __name__ == "__main__":
-    trained = train(Path(sys.argv[1]))
-    frozen = json.loads((HERE/"fixed.json").read_text())
-    for name in ("var", "centers"):
-        np.testing.assert_allclose(trained["reader"][name], frozen["reader"][name], atol=1e-11, rtol=0)
-    for w in ("50", "125"):
-        for new, old in zip(trained[w], frozen[w], strict=True):
-            np.testing.assert_allclose(new, old, rtol=1e-10, atol=1e-11)
-    print("S01 fits agree with fixed.json")
+    root = Path(sys.argv[1])
+    v = train(root)
+    if signature(v) != EXPECTED:
+        raise ValueError("S01 fits changed")
+    path = root/"fixed.json"
+    if not path.exists():
+        path.write_text(json.dumps(v, indent=2, allow_nan=False)+"\n")
+    load(root)
+    print("S01 fits match", EXPECTED)

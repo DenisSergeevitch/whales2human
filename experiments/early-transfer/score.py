@@ -1,6 +1,5 @@
 """Measure the value of substituting the actual gap at test time only."""
 from hashlib import sha256
-import json
 from math import exp
 from pathlib import Path
 import runpy
@@ -11,7 +10,7 @@ import xlrd
 HERE = Path(__file__).resolve().parent
 m = runpy.run_path(str(HERE/"model.py"))
 D = m["D"]
-FIXED = json.loads((HERE/"fixed.json").read_text())
+FIXED = m["load"](Path(sys.argv[1]))
 READER = FIXED["reader"]
 
 
