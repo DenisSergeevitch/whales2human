@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5950 · Matching half the smaller SanctSound reference class requires a 135-day tolerance](season-pairs.md) · [#5950](https://github.com/DenisSergeevitch/whales2human/pull/5950) · Only two station-day pairs fit within seven days and three within 30 days. Matching 41 of the 82 pinniped days requires at least 135 days. Sample both reference types in the same deployment weeks and ask blind readers to identify each clip before scoring the detector.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -173,6 +171,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2886 · Why do Gulf echo tracks look fainter at calls than two minutes before?](echo-pair-selection.md) · @ivan-magda · [#5058](https://github.com/DenisSergeevitch/whales2human/pull/5058). Requiring both measurements did little to explain the drop. Bring localized listeners and quiet moments at the same spacing.
 
 [T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01)](s01-113-opening-vs-closing-elasticity.md) · @kviz781 · [#4179](https://github.com/DenisSergeevitch/whales2human/pull/4179). Exploratory fixed-type pattern on reused `S01` (`P1 = 0.3328`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test opening-vs-closing elasticity within single known callers (`IDN`) on independent Caribbean encounters.
+
+[T-5950 · Matching half the smaller SanctSound reference class requires a 135-day tolerance](season-pairs.md) · [#5950](https://github.com/DenisSergeevitch/whales2human/pull/5950) · Only two station-day pairs fit within seven days and three within 30 days. Matching 41 of the 82 pinniped days requires at least 135 days. Sample both reference types in the same deployment weeks and ask blind readers to identify each clip before scoring the detector.
 
 [T-4161 · Permutation-referenced lag-1 opening interval (ICI1) persistence across four ocean catalogues](cross-ocean-seq-ici1-lag1-perm.md) · @kviz781 · [#4161](https://github.com/DenisSergeevitch/whales2human/pull/4161). Exploratory cross-ocean lag-1 persistence (`S02` `0.3416`, `S782M` `0.5250`, `S01` `0.5768`, `S03` `0.2181`, all `p < 0.01`). Next: Test lag-1 opening-interval persistence within fixed coda types and across distinct callers on new deployments.
 

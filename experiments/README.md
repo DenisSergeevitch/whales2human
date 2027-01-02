@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5950 · Matching half the smaller SanctSound reference class requires a 135-day tolerance](../theories/current/season-pairs.md) · [#5950](https://github.com/DenisSergeevitch/whales2human/pull/5950) · [Plan](season-pairs/plan.md) · [Code](season-pairs/analysis.py) · [Output](season-pairs/result.txt) · Only two station-day pairs fit within seven days and three within 30 days. Matching 41 of the 82 pinniped days requires at least 135 days.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -84,6 +82,8 @@
 [T-5688 - ESTOC Canary Islands 24-minute blind intake pilot](estoc-canary-intake/results.md), [#5688](https://github.com/DenisSergeevitch/whales2human/pull/5688) - Blind 24-date intake audit of EMSO-ERIC and PLOCAN ESTOC (256 kHz / 24-bit, CC-BY-4.0): `LOW_YIELD_ARCHIVE` (0/24 prespecified sperm whale trains, `RIFF ChunkSize = 8` on 24/24 WAVs). [Plan](estoc-canary-intake/plan.md), [Manifest](estoc-canary-intake/manifest.csv), [Summary](estoc-canary-intake/summary.txt). Run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --self-test` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py --self-test` (pure CPython 3.11+ stdlib, no audio needed); with the 24 cached slices in `WHALES_DATA_DIR`, run `python3 -O -B -I experiments/estoc-canary-intake/analyze.py --no-write` and `python3 -O -B -I experiments/estoc-canary-intake/recount.py` (expect `LOW_YIELD_ARCHIVE` and `129/129`).
 
 [T-5630 · Florida Keys file boundaries](../theories/failed/fk-file-phase.md) · [#5630](https://github.com/DenisSergeevitch/whales2human/pull/5630) · The difference between stations hides two joins with over six hours unexplained. [Plan](fk-file-phase/plan.md) · [Replay](fk-file-phase/check.py)
+
+[T-5950 · Matching half the smaller SanctSound reference class requires a 135-day tolerance](../theories/current/season-pairs.md) · [#5950](https://github.com/DenisSergeevitch/whales2human/pull/5950) · [Plan](season-pairs/plan.md) · [Code](season-pairs/analysis.py) · [Output](season-pairs/result.txt) · Only two station-day pairs fit within seven days and three within 30 days. Matching 41 of the 82 pinniped days requires at least 135 days.
 
 [T-4060 · Station 16 in winter](winter-pace/README.md) · [#5633](https://github.com/DenisSergeevitch/whales2human/pull/5633) · [Plan](winter-pace/plan.md) · Run `python3 winter.py score` in `experiments/winter-pace` with numpy. Expect `NOT THERE AT THE SIZE OF SUMMER`.
 
