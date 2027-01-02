@@ -1,0 +1,50 @@
+tag-lock-draws recount
+LISTS world=L50a same=2296 differ=0 hunts_locked=9245/18508
+LISTS world=L50b same=2296 differ=0 hunts_locked=9261/18508
+LISTS world=L50c same=2296 differ=0 hunts_locked=9413/18508
+LISTS world=L50d same=2296 differ=0 hunts_locked=9187/18508
+LISTS world=L50e same=2296 differ=0 hunts_locked=9234/18508
+LISTS world=L50f same=2296 differ=0 hunts_locked=9181/18508
+LISTS world=L50g same=2296 differ=0 hunts_locked=9226/18508
+LISTS world=L50h same=2296 differ=0 hunts_locked=9393/18508
+LISTS world=L75a same=2296 differ=0 hunts_locked=13876/18508
+LISTS world=L75b same=2296 differ=0 hunts_locked=13980/18508
+LISTS world=L75c same=2296 differ=0 hunts_locked=13893/18508
+LISTS world=L75d same=2296 differ=0 hunts_locked=13832/18508
+LISTS world=L75e same=2296 differ=0 hunts_locked=13978/18508
+LISTS world=L75f same=2296 differ=0 hunts_locked=13851/18508
+LISTS world=L75g same=2296 differ=0 hunts_locked=14018/18508
+LISTS world=L75h same=2296 differ=0 hunts_locked=13975/18508
+RF world=L50a set=A seeds=310000-311999 found=94/2000 run=94 same
+RF world=L50a set=B seeds=314000-315999 found=102/2000 run=102 same
+RF world=L50b set=A seeds=310000-311999 found=96/2000 run=96 same
+RF world=L50b set=B seeds=314000-315999 found=103/2000 run=103 same
+RF world=L50c set=A seeds=310000-311999 found=104/2000 run=104 same
+RF world=L50c set=B seeds=314000-315999 found=119/2000 run=119 same
+RF world=L50d set=A seeds=310000-311999 found=86/2000 run=86 same
+RF world=L50d set=B seeds=314000-315999 found=106/2000 run=106 same
+RF world=L50e set=A seeds=310000-311999 found=101/2000 run=101 same
+RF world=L50e set=B seeds=314000-315999 found=94/2000 run=94 same
+RF world=L50f set=A seeds=310000-311999 found=86/2000 run=86 same
+RF world=L50f set=B seeds=314000-315999 found=87/2000 run=87 same
+RF world=L50g set=A seeds=310000-311999 found=82/2000 run=82 same
+RF world=L50g set=B seeds=314000-315999 found=115/2000 run=115 same
+RF world=L50h set=A seeds=310000-311999 found=105/2000 run=105 same
+RF world=L50h set=B seeds=314000-315999 found=101/2000 run=101 same
+RF world=L75a set=A seeds=318000-319999 found=102/2000 run=102 same
+RF world=L75a set=B seeds=322000-323999 found=105/2000 run=105 same
+RF world=L75b set=A seeds=318000-319999 found=104/2000 run=104 same
+RF world=L75b set=B seeds=322000-323999 found=96/2000 run=96 same
+RF world=L75c set=A seeds=318000-319999 found=104/2000 run=104 same
+RF world=L75c set=B seeds=322000-323999 found=96/2000 run=96 same
+RF world=L75d set=A seeds=318000-319999 found=106/2000 run=106 same
+RF world=L75d set=B seeds=322000-323999 found=88/2000 run=88 same
+RF world=L75e set=A seeds=318000-319999 found=105/2000 run=105 same
+RF world=L75e set=B seeds=322000-323999 found=95/2000 run=95 same
+RF world=L75f set=A seeds=318000-319999 found=98/2000 run=98 same
+RF world=L75f set=B seeds=322000-323999 found=106/2000 run=106 same
+RF world=L75g set=A seeds=318000-319999 found=104/2000 run=104 same
+RF world=L75g set=B seeds=322000-323999 found=100/2000 run=100 same
+RF world=L75h set=A seeds=318000-319999 found=105/2000 run=105 same
+RF world=L75h set=B seeds=322000-323999 found=94/2000 run=94 same
+recount: 32 of 32 cells the same

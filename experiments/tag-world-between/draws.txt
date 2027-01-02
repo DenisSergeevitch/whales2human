@@ -1,0 +1,93 @@
+tag-world-between draws
+size=7 Zb level=25 a=259 b=301 difference=-42 ratio=-1.914 together=560/4000 Wilson 12.96-15.11 too-generous
+size=7 Zb level=50 a=277 b=283 difference=-6 ratio=-0.273 together=560/4000 Wilson 12.96-15.11 too-generous
+size=7 Zb level=75 a=273 b=259 difference=14 ratio=0.652 together=532/4000 Wilson 12.28-14.39 too-generous
+size=7 Zf level=25 a=80 b=94 difference=-14 ratio=-1.085 together=174/4000 Wilson 3.76-5.03 holds
+size=7 Zf level=50 a=78 b=90 difference=-12 ratio=-0.946 together=168/4000 Wilson 3.62-4.87 too-strict
+size=7 Zf level=75 a=82 b=87 difference=-5 ratio=-0.393 together=169/4000 Wilson 3.64-4.89 too-strict
+size=7 Zs level=25 a=41 b=43 difference=-2 ratio=-0.221 together=84/4000 Wilson 1.70-2.59 too-strict
+size=7 Zs level=50 a=31 b=45 difference=-14 ratio=-1.621 together=76/4000 Wilson 1.52-2.37 too-strict
+size=7 Zs level=75 a=42 b=33 difference=9 ratio=1.049 together=75/4000 Wilson 1.50-2.34 too-strict
+size=7 Zt level=25 a=79 b=93 difference=-14 ratio=-1.091 together=172/4000 Wilson 3.71-4.97 too-strict
+size=7 Zt level=50 a=72 b=80 difference=-8 ratio=-0.662 together=152/4000 Wilson 3.25-4.44 too-strict
+size=7 Zt level=75 a=76 b=75 difference=1 ratio=0.083 together=151/4000 Wilson 3.23-4.41 too-strict
+size=7 Ta level=25 a=129 b=128 difference=1 ratio=0.064 together=257/4000 Wilson 5.71-7.23 too-generous
+size=7 Ta level=50 a=152 b=145 difference=7 ratio=0.422 together=297/4000 Wilson 6.65-8.28 too-generous
+size=7 Ta level=75 a=158 b=151 difference=7 ratio=0.415 together=309/4000 Wilson 6.94-8.59 too-generous
+size=7 Tn level=25 a=139 b=130 difference=9 ratio=0.568 together=269/4000 Wilson 5.99-7.54 too-generous
+size=7 Tn level=50 a=164 b=162 difference=2 ratio=0.116 together=326/4000 Wilson 7.34-9.04 too-generous
+size=7 Tn level=75 a=161 b=153 difference=8 ratio=0.470 together=314/4000 Wilson 7.06-8.72 too-generous
+size=7 S2 level=25 a=129 b=139 difference=-10 ratio=-0.632 together=268/4000 Wilson 5.97-7.52 too-generous
+size=7 S2 level=50 a=160 b=156 difference=4 ratio=0.234 together=316/4000 Wilson 7.10-8.78 too-generous
+size=7 S2 level=75 a=162 b=160 difference=2 ratio=0.116 together=322/4000 Wilson 7.25-8.93 too-generous
+size=7 S20 level=25 a=131 b=140 difference=-9 ratio=-0.566 together=271/4000 Wilson 6.04-7.60 too-generous
+size=7 S20 level=50 a=158 b=158 difference=0 ratio=0.000 together=316/4000 Wilson 7.10-8.78 too-generous
+size=7 S20 level=75 a=179 b=163 difference=16 ratio=0.905 together=342/4000 Wilson 7.72-9.46 too-generous
+size=7 Ck level=25 a=146 b=147 difference=-1 ratio=-0.061 together=293/4000 Wilson 6.56-8.17 too-generous
+size=7 Ck level=50 a=135 b=151 difference=-16 ratio=-0.982 together=286/4000 Wilson 6.39-7.99 too-generous
+size=7 Ck level=75 a=114 b=106 difference=8 ratio=0.555 together=220/4000 Wilson 4.84-6.25 holds
+size=7 In level=25 a=101 b=123 difference=-22 ratio=-1.513 together=224/4000 Wilson 4.93-6.36 holds
+size=7 In level=50 a=120 b=143 difference=-23 ratio=-1.467 together=263/4000 Wilson 5.85-7.39 too-generous
+size=7 In level=75 a=136 b=125 difference=11 ratio=0.704 together=261/4000 Wilson 5.80-7.33 too-generous
+size=7 Me level=25 a=238 b=287 difference=-49 ratio=-2.294 over together=525/4000 Wilson 12.11-14.21 too-generous
+size=7 Me level=50 a=255 b=296 difference=-41 ratio=-1.881 together=551/4000 Wilson 12.74-14.88 too-generous
+size=7 Me level=75 a=296 b=272 difference=24 ratio=1.087 together=568/4000 Wilson 13.15-15.32 too-generous
+size=7 Mp level=25 a=185 b=198 difference=-13 ratio=-0.699 together=383/4000 Wilson 8.70-10.53 too-generous
+size=7 Mp level=50 a=184 b=223 difference=-39 ratio=-2.040 over together=407/4000 Wilson 9.28-11.15 too-generous
+size=7 Mp level=75 a=225 b=228 difference=-3 ratio=-0.150 together=453/4000 Wilson 10.38-12.34 too-generous
+size=7 Oh level=25 a=146 b=178 difference=-32 ratio=-1.854 together=324/4000 Wilson 7.29-8.99 too-generous
+size=7 Oh level=50 a=160 b=161 difference=-1 ratio=-0.058 together=321/4000 Wilson 7.22-8.91 too-generous
+size=7 Oh level=75 a=165 b=133 difference=32 ratio=1.927 together=298/4000 Wilson 6.68-8.31 too-generous
+size=7 Rf level=25 a=95 b=102 difference=-7 ratio=-0.511 together=197/4000 Wilson 4.30-5.64 holds
+size=7 Rf level=50 a=93 b=109 difference=-16 ratio=-1.155 together=202/4000 Wilson 4.41-5.77 holds
+size=7 Rf level=75 a=86 b=85 difference=1 ratio=0.078 together=171/4000 Wilson 3.69-4.95 too-strict
+size=7 Mr level=25 a=259 b=297 difference=-38 ratio=-1.737 together=556/4000 Wilson 12.86-15.01 too-generous
+size=7 Mr level=50 a=268 b=299 difference=-31 ratio=-1.405 together=567/4000 Wilson 13.13-15.29 too-generous
+size=7 Mr level=75 a=282 b=298 difference=-16 ratio=-0.718 together=580/4000 Wilson 13.44-15.63 too-generous
+SUMMARY size=7 pairs=45 at_or_over_1.96=2
+size=29 Zb level=25 a=146 b=140 difference=6 ratio=0.368 together=286/4000 Wilson 6.39-7.99 too-generous
+size=29 Zb level=50 a=171 b=138 difference=33 ratio=1.954 together=309/4000 Wilson 6.94-8.59 too-generous
+size=29 Zb level=75 a=158 b=136 difference=22 ratio=1.333 together=294/4000 Wilson 6.58-8.20 too-generous
+size=29 Zf level=25 a=100 b=95 difference=5 ratio=0.367 together=195/4000 Wilson 4.25-5.59 holds
+size=29 Zf level=50 a=112 b=91 difference=21 ratio=1.513 together=203/4000 Wilson 4.44-5.80 holds
+size=29 Zf level=75 a=100 b=87 difference=13 ratio=0.974 together=187/4000 Wilson 4.06-5.37 holds
+size=29 Zs level=25 a=58 b=47 difference=11 ratio=1.088 together=105/4000 Wilson 2.17-3.17 too-strict
+size=29 Zs level=50 a=49 b=41 difference=8 ratio=0.853 together=90/4000 Wilson 1.83-2.76 too-strict
+size=29 Zs level=75 a=54 b=61 difference=-7 ratio=-0.662 together=115/4000 Wilson 2.40-3.44 too-strict
+size=29 Zt level=25 a=95 b=89 difference=6 ratio=0.453 together=184/4000 Wilson 3.99-5.29 holds
+size=29 Zt level=50 a=101 b=81 difference=20 ratio=1.517 together=182/4000 Wilson 3.95-5.24 holds
+size=29 Zt level=75 a=94 b=84 difference=10 ratio=0.767 together=178/4000 Wilson 3.85-5.13 holds
+size=29 Ta level=25 a=124 b=137 difference=-13 ratio=-0.832 together=261/4000 Wilson 5.80-7.33 too-generous
+size=29 Ta level=50 a=157 b=147 difference=10 ratio=0.597 together=304/4000 Wilson 6.82-8.46 too-generous
+size=29 Ta level=75 a=182 b=150 difference=32 ratio=1.834 together=332/4000 Wilson 7.48-9.20 too-generous
+size=29 Tn level=25 a=127 b=147 difference=-20 ratio=-1.252 together=274/4000 Wilson 6.11-7.67 too-generous
+size=29 Tn level=50 a=155 b=135 difference=20 ratio=1.219 together=290/4000 Wilson 6.49-8.10 too-generous
+size=29 Tn level=75 a=175 b=146 difference=29 ratio=1.688 together=321/4000 Wilson 7.22-8.91 too-generous
+size=29 S2 level=25 a=130 b=136 difference=-6 ratio=-0.381 together=266/4000 Wilson 5.92-7.46 too-generous
+size=29 S2 level=50 a=160 b=147 difference=13 ratio=0.772 together=307/4000 Wilson 6.89-8.54 too-generous
+size=29 S2 level=75 a=182 b=146 difference=36 ratio=2.075 over together=328/4000 Wilson 7.39-9.09 too-generous
+size=29 S20 level=25 a=125 b=132 difference=-7 ratio=-0.451 together=257/4000 Wilson 5.71-7.23 too-generous
+size=29 S20 level=50 a=167 b=150 difference=17 ratio=0.995 together=317/4000 Wilson 7.13-8.80 too-generous
+size=29 S20 level=75 a=185 b=146 difference=39 ratio=2.238 over together=331/4000 Wilson 7.46-9.17 too-generous
+size=29 Ck level=25 a=122 b=160 difference=-38 ratio=-2.347 over together=282/4000 Wilson 6.30-7.89 too-generous
+size=29 Ck level=50 a=134 b=114 difference=20 ratio=1.311 together=248/4000 Wilson 5.49-6.99 too-generous
+size=29 Ck level=75 a=120 b=97 difference=23 ratio=1.605 together=217/4000 Wilson 4.76-6.17 holds
+size=29 In level=25 a=116 b=160 difference=-44 ratio=-2.745 over together=276/4000 Wilson 6.16-7.73 too-generous
+size=29 In level=50 a=133 b=189 difference=-56 ratio=-3.254 over together=322/4000 Wilson 7.25-8.93 too-generous
+size=29 In level=75 a=202 b=206 difference=-4 ratio=-0.209 together=408/4000 Wilson 9.30-11.18 too-generous
+size=29 Me level=25 a=249 b=317 difference=-68 ratio=-3.085 over together=566/4000 Wilson 13.10-15.26 too-generous
+size=29 Me level=50 a=258 b=272 difference=-14 ratio=-0.653 together=530/4000 Wilson 12.23-14.34 too-generous
+size=29 Me level=75 a=278 b=262 difference=16 ratio=0.740 together=540/4000 Wilson 12.48-14.59 too-generous
+size=29 Mp level=25 a=175 b=177 difference=-2 ratio=-0.112 together=352/4000 Wilson 7.96-9.72 too-generous
+size=29 Mp level=50 a=190 b=208 difference=-18 ratio=-0.951 together=398/4000 Wilson 9.06-10.92 too-generous
+size=29 Mp level=75 a=211 b=222 difference=-11 ratio=-0.560 together=433/4000 Wilson 9.90-11.83 too-generous
+size=29 Oh level=25 a=174 b=191 difference=-17 ratio=-0.933 together=365/4000 Wilson 8.27-10.06 too-generous
+size=29 Oh level=50 a=157 b=184 difference=-27 ratio=-1.529 together=341/4000 Wilson 7.70-9.43 too-generous
+size=29 Oh level=75 a=168 b=140 difference=28 ratio=1.661 together=308/4000 Wilson 6.91-8.57 too-generous
+size=29 Rf level=25 a=111 b=102 difference=9 ratio=0.634 together=213/4000 Wilson 4.67-6.06 holds
+size=29 Rf level=50 a=94 b=103 difference=-9 ratio=-0.658 together=197/4000 Wilson 4.30-5.64 holds
+size=29 Rf level=75 a=102 b=96 difference=6 ratio=0.437 together=198/4000 Wilson 4.32-5.67 holds
+size=29 Mr level=25 a=223 b=278 difference=-55 ratio=-2.627 over together=501/4000 Wilson 11.54-13.59 too-generous
+size=29 Mr level=50 a=283 b=249 difference=34 ratio=1.583 together=532/4000 Wilson 12.28-14.39 too-generous
+size=29 Mr level=75 a=306 b=251 difference=55 ratio=2.512 over together=557/4000 Wilson 12.89-15.03 too-generous
+SUMMARY size=29 pairs=45 at_or_over_1.96=8
