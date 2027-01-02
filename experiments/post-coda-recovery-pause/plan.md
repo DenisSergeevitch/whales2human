@@ -125,7 +125,7 @@ Analytical `2 x 2` FWL solution:
 
 ## 5. Pre-Registered Verdict Gates
 
-Verdict is **`RECOVERY_PAUSE_SUPPORTED`** -> destination [`theories/current/post-coda-recovery-pause.md`](../../theories/current/post-coda-recovery-pause.md) if and only if **ALL** six criteria below hold on **at least one** primary predictor (`M1_DUR`: `ln(Duration_t)` OR `M1_CLK`: `nClicks_t`) on `S19A_PRIMARY`:
+Verdict is **`RECOVERY_PAUSE_SUPPORTED`** -> destination `theories/current/post-coda-recovery-pause.md` if and only if **ALL** six criteria below hold on **at least one** primary predictor (`M1_DUR`: `ln(Duration_t)` OR `M1_CLK`: `nClicks_t`) on `S19A_PRIMARY`:
 1. **Primary effect & uncertainty:** `beta > 0`, date-cluster bootstrap (`B = 2,000`) 95% CI strictly `> 0` (`ci_low > 0`), and Freedman-Lane permutation `p_perm_pos < 0.0125` (Bonferroni `0.025 / 2` across the two primary predictors).
 2. **LODO generalization:** Pooled LODO `Delta_MSE > 0`, equal-date mean `Delta_MSE_date_mean > 0`, and `beta_{-d} > 0` in `14/14` LODO drops.
 3. **Within-`CodaType_t` persistence:** In the corresponding within-`(Date, Tag, CodaType_t)` model (`M2_DUR_TYPE` or `M2_CLK_TYPE`), `beta_type > 0`, bootstrap 95% CI strictly `> 0`, and `p_perm_pos < 0.025`.
@@ -133,4 +133,4 @@ Verdict is **`RECOVERY_PAUSE_SUPPORTED`** -> destination [`theories/current/post
 5. **Self-recovery without intervening partner:** Under `S19A_NO_INTERVENING_PARTNER`, `beta > 0` and `p_perm_pos < 0.05`.
 6. **Cross-catalogue consistency (`S01`):** On `S01_WHALE1` (and `S01_ALL_WHALES`), the corresponding predictor retains `beta > 0` and `p_perm_pos < 0.05`.
 
-Otherwise, verdict is **`NULL_OR_CONFOUNDED`** -> destination [`theories/failed/post-coda-recovery-pause.md`](../../theories/failed/post-coda-recovery-pause.md).
+Otherwise, verdict is **`NULL_OR_CONFOUNDED`** -> destination `theories/failed/post-coda-recovery-pause.md`.
