@@ -1,0 +1,36 @@
+66 accepted, times, outcomes, line counts and eight features verified
+A 57 0.097657
+R 27 0.097363
+shared, overlapping, with shared ridges, ridge count 11 9 9 369
+distance seconds 1.7 2.6 10.6 12.3 46.1 149.7 175.8 319.3 449.4 1504.1 2005.3
+A total ridges 3583
+R total ridges 1955
+shared, overlapping, with shared ridges, ridge count 7 5 5 196
+distance seconds 46.1 149.7 175.8 319.3 449.4 1504.1 2005.3
+A total ridges 3078
+R total ridges 1479
+all
+A R blocks 57 27 dates 49 22 union 62
+adjusted A R gap +0.09766 +0.09736 +0.00029 raw A R +0.09982 +0.09622
+discarded 0 lo +0.03881 +0.03203 -0.08256 hi +0.16009 +0.16766 +0.08357
+omit date min +0.08850 +0.08150 -0.01699 max +0.10857 +0.11415 +0.01125
+pure
+A R blocks 45 17 dates 39 13 union 50
+adjusted A R gap +0.09083 +0.05763 +0.03320 raw A R +0.09376 +0.05878
+discarded 0 lo +0.02623 -0.01889 -0.05847 hi +0.16046 +0.12097 +0.13402
+omit date min +0.07902 +0.04019 +0.00761 max +0.10437 +0.08243 +0.05064
+no opposite
+A R blocks 50 20 dates 44 15 union 57
+adjusted A R gap +0.09361 +0.05153 +0.04208 raw A R +0.09668 +0.05396
+discarded 0 lo +0.03187 -0.02044 -0.04965 hi +0.15957 +0.11834 +0.13722
+omit date min +0.08307 +0.03632 +0.02087 max +0.10589 +0.07209 +0.05729
+720 s
+A R blocks 52 22 dates 46 17 union 59
+adjusted A R gap +0.08646 +0.05700 +0.02946 raw A R +0.08958 +0.05750
+discarded 0 lo +0.02811 -0.00882 -0.05628 hi +0.15113 +0.11777 +0.11774
+omit date min +0.07619 +0.04381 +0.00983 max +0.09780 +0.07587 +0.04266
+24 h
+A R blocks 41 11 dates 35 9 union 44
+adjusted A R gap +0.07398 +0.08106 -0.00708 raw A R +0.07741 +0.08296
+discarded 3 lo +0.00911 +0.00853 -0.10517 hi +0.14580 +0.15673 +0.09496
+omit date min +0.06031 +0.05576 -0.02075 max +0.08761 +0.09157 +0.01822

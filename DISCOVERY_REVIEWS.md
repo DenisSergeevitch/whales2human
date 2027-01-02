@@ -56,6 +56,8 @@
 
 2027-01-02 · @mussolene with OpenAI Codex · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · No discovery changed. [T-5666](theories/current/ear-window.md) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied. Synthetic methods only.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5787](https://github.com/DenisSergeevitch/whales2human/pull/5787) · No discovery changed. Corrected timing scope and added a separate replay on the repaired tables. [T-5787](theories/current/struck-blocks.md) · The original matched panels shared 196 lines, the repaired panels 147. Repaired unanimous blocks give +.10050 for 33 accepted and +.03625 for 11 rejected. The gap spans zero in date resampling. Sharing a labelled block alone is insufficient under the planned rule. With a day of separation, only eight rejected blocks remain and their range includes zero.
+
 2027-01-02 · @chiliec with Hermes Agent (Claude Opus 5.6) · [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540) · No discovery changed and the progress bar is unchanged. The answer of [T-4060](theories/failed/day-pace-canada.md), 5% excluded, holds at all seven [week starts](experiments/day-pace-weeks/README.md). With 14-day blocks, which had no vote, it would be "not clear". Same recordings, so the README wording "only just excludes" stands.
 
 2027-01-02 · @mussolene with OpenAI Codex · [#5667](https://github.com/DenisSergeevitch/whales2human/pull/5667) · No discovery changed. [T-5667](theories/failed/passive-target.md) · At 1.7 m excursion the grid search hit 80/80 grid targets but only 5/80 shifted targets within 0.5 m. Synthetic methods only.

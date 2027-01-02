@@ -27,6 +27,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [T-5598 · Would our widest listener test have shown a whale that answers?](own-minute.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598) · About half of an answer of 10 m a minute. Of the 21 limits of T-1667, 8 hold for it, 11 fall and 2 could not be tried. Planned verdict undecided. An audit, no claim about whales.
 
+[T-5787 · Rejected Gulf marks in separate blocks](struck-blocks.md) · [#5787](https://github.com/DenisSergeevitch/whales2human/pull/5787) · The original matched panels shared 196 lines, the repaired panels 147. Repaired unanimous blocks give +.10050 for 33 accepted and +.03625 for 11 rejected. The gap spans zero in date resampling.
+
 [Does a change of type follow the other voice or the caller's own run?](coherent-dialogues.md) · [#5615](https://github.com/DenisSergeevitch/whales2human/pull/5615) follows [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). At fixed cues and histories only eight answer slots can move the score. Test switches on new encounters.
 
 [T-5666 · Receiver rotation and elevation](ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied.
