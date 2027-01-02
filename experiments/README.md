@@ -1,6 +1,5 @@
 # Reproduce the findings
 
-[T-5595 · The form of a coda and who calls next](#t-5595-the-form-of-a-coda-and-who-calls-next) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · [Plan](next-caller-form/plan.md) · [Result](../theories/current/next-caller-form.md)
 [T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
