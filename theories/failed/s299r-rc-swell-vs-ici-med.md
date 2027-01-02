@@ -10,6 +10,8 @@
 
 Within baseline (`ExposureType == 'BP'`) regular click (`RC`) trains with finite `Swell` in reused `S299R`, does `Swell` predict median click interval (`ICI_med`) within each whale? Across `13` qualifying whales (`3569` trains), `P1` is **`-0.0685`** (`4/13` positive whales, `p = 0.0868`, 95% CI `[-0.1336, 0.0017]`). Guards: `G1` `-0.0638` (`U=13`, `p=0.1023`), `G2` `-0.1333` (`U=13`, `p=0.0147`), `G3` `-0.0834` (`U=13`, `p=0.1880`), `G4` `-0.1120` (`U=13`, `p=0.0052`). Outcome: **`NOT_SUPPORTED`**.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* The doubtful trains hide part of this effect. Without them `P1` is −0.113 (−0.169 to −0.051), p .005. In 20 copies that lack as many trains drawn by lot it stays between −0.090 and −0.041, and in 20 more that keep the doubtful ones between −0.073 and −0.040. But nothing of it is left before the first sonar, as the last section found ([T-5512](../../experiments/norway-trains/README.md)).
+
 ## Observed results vs. pre-registered guards
 
 | Spec | Units (whales) | Trains | `mean_stat` | `p_val` | Pos whales | 95% boot CI |

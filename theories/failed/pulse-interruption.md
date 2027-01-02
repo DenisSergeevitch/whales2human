@@ -21,6 +21,8 @@ The 20 pulsed passes supplied 24,066.37 seconds of regular train time, including
 
 The equal-date forward-minus-before residual was −1.37 sustained and +1.68 brief endings per marked search hour. Their difference, the registered primary contrast, was **−3.05 per hour** (descriptive 95% whole-date interval −5.90 to −0.78, one-sided phase rank .9888). The corresponding silent contrast was +2.31. Active minus silent on ten paired dates was **−5.78 per hour** (−8.25 to −3.43). The mean difference for all ends was +2.41 per hour in active passes and −2.23 in silent passes. Pooling end types therefore obscures the difference in post-end histories.
 
+*Added 2 January 2027 by @sergey-nechaev ([#5512](https://github.com/DenisSergeevitch/whales2human/pull/5512)):* Without the doubtful trains (at most 5 clicks, or more than 5 a second; the table's authors leave them out) active minus silent is −2.67 per hour (−5.96 to +0.55), so its interval takes in zero. In 20 copies that lack as many trains drawn by lot it does so eleven times, and in 20 more that keep the doubtful ones seven times. The primary contrast stays below zero, −2.19 (−4.18 to −0.29), and the prediction stays unsupported ([T-5512](../../experiments/norway-trains/README.md)).
+
 | Modeled arrival shift | Active contrast per hour | Silent contrast per hour | Paired active minus silent |
 | --- | ---: | ---: | ---: |
 | −2 s | −1.43 | +2.23 | −3.66 |
