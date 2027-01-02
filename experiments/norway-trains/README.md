@@ -199,7 +199,7 @@ python3 experiments/norway-trains/denominators.py Supplement_data.csv T-2980    
 ## What this cannot show
 
 - Another word on a copy does not show that a whale did anything, and the same word does not make a study right.
-- The rule for doubtful trains is the authors' own, made for their way of finding clicks. The sound is not public, so nobody here can say what the fragments are. Some may be real regular clicks. [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals) lists intervals of sound from the same recordings. We have not looked whether it holds the same fragments.
+- The rule for doubtful trains is the authors' own, made for their way of finding clicks. The sound is not public, so nobody here can say what the fragments are. Some may be real regular clicks. [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals) lists intervals of sound from the same recordings. We have not looked whether it holds the same fragments. [Follow-up on 2 January](overlap.md) found all 1,462 distinct fragments there, including 899 of the 1,955 regular trains immediately after buzzes in the RC/BUZZ extract on the shared tags.
 - These studies share the same 15 whales and 12 days. Nine changed words are not nine independent observations.
 - We had seen all published results before, and we read the outputs ourselves. For the pages in `theories/failed` we compared every number that a page quotes, and the main check of each program, with all six copies. Secondary checks that move are not listed.
 

@@ -1,6 +1,26 @@
 # Failed theories and what survived
 
+[T-5546 · Leftover Gulf marks and the rest rival](gulf-rest-rival.md) · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · +.019 (−.050 to +.089) against moments that had come up and were as quiet. The marks were not reviewed by eye. T-4386's unmatched count on eye-checked encounters stays.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
+
+[T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
+
+[T-5775 · Naming two returning directions](both-bearings.md) · [#5775](https://github.com/DenisSergeevitch/whales2human/pull/5775) · 205/279 both right, 72 name collisions. Assign each name once and 248/279 agree with bearing, vs 175 by pace and 170 by level.
+
+[T-5776 · A new pursuit during an ongoing buzz](buzz-interrupt.md) · [#5776](https://github.com/DenisSergeevitch/whales2human/pull/5776) · 50/73 marked ends within five seconds. Across six groups with at least five forecasts Brier error rose .18529 to .19167. Three gained. On 241, 22/23 ended against mean history risk .805.
+
+[T-5781 · Vertical turn order on hunting tracks](depth-turn-order.md) · [#5781](https://github.com/DenisSergeevitch/whales2human/pull/5781) · 21/69 reversals after fresh turns, 44/134 otherwise. Brier error fell .25457 to .24948 in 2017–18 and rose .22970841 to .22971201 in 2019–20. Pooled gain .00230 (−.00464 to +.01394).
+
+[T-5782 · Higher waves in lighter wind](wind-or-waves.md) · [#5782](https://github.com/DenisSergeevitch/whales2human/pull/5782) · Echo vs direct click, Gulf 35 vs 36 of 59 and 37 vs 35 of 60 after [#5709](https://github.com/DenisSergeevitch/whales2human/pull/5709), Pacific 42 vs 50 of 85, Atlantic 40 vs 74 of 146.
+
+[T-5785 · Five-click share at matched pressure](pressure-five.md) · [#5785](https://github.com/DenisSergeevitch/whales2human/pull/5785) · 10/44 supported on sw106a, 50/62 on sw106b. Allowing any unmatched reference gives −52.27 to +25.00 and −37.87 to −18.51 points.
+
+[T-5790 · How much do the other five marks add?](weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · Among 1,944 comparisons with one survivor, 982 wins, 170 ties and 792 losses. Equal mixtures 54.9% against 50%, 53.3–59.6% after omitting one mixture.
+
+[T-5791 · Finder thresholds in other recordings](finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · Thresholds calibrated on 82 repeated files. In 61 and 53 other files earlier calls recovered rose by 12 and 11, hunting finds went from 40 to 24 and 15 to 32. Equalizing to 17 in round two leaves one extra earlier call.
+
+[T-5792 · Turn copying versus heading alignment](turn-copy.md) · [#5792](https://github.com/DenisSergeevitch/whales2human/pull/5792) · 259 marked in 518 disagreements. Error .14290 with history, .15270 copying, .15590 aligning, .13618 for zero. Only one of six deployment groups improved.
 
 [T-5705 · OC03 noise floor](oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
@@ -117,6 +137,8 @@
 
 [T-5525 · Four pulses at one fixed point](fixed-arrival.md) · [#5525](https://github.com/DenisSergeevitch/whales2human/pull/5525) · @ivanbaluta · All 42 selected windows still passed with one stationary point and speed per window. A common fit leaves the source unidentified.
 
+[T-5773 · Rejecting wrong-time links](train-rejection.md) · [#5773](https://github.com/DenisSergeevitch/whales2human/pull/5773) · @ivanbaluta · Pulse shape gained 0.62 points over relative level at 80% retention. It lost on six of ten dates.
+
 [T-2648 · Changing the direction of a noise shift](shift-direction.md) · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · @ivanbaluta. At a fixed shift length, random directions raised RMSE 2.07% above ten seconds. Equal shifts on all axes still helped on the same records. The absolute mean of three signed differences can be small when the differences point in opposite directions.
 
 [T-2648 · Fitting a residual scale cutoff with a fixed alternative](fit-scale.md) · [#5474](https://github.com/DenisSergeevitch/whales2human/pull/5474) · @ivanbaluta. The fitted rule beat the upper weight but missed the 0.01% RMSE target against the constant. The sign of that smaller difference remains unresolved. Keep the constant for this test range and stop the cutoff search.
@@ -151,6 +173,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [Repertoire concentration, Pielou evenness & Zipf slope across three oceans (`MIXED_OR_DATE_DEPENDENT`)](clan-repertoire-evenness.md) | `UNIVERSAL_CONCENTRATION` failed across `34,547` kept codas in 11 cohorts (`RAREF_500`: `J` `0.4349`–`0.8623`, `SD = 0.1222`, `ratio_boot = 4.122x`, `I^2 = 91.5%`, `p_Q = 1.62e-20`); `COHORT_DIVERGENT` also failed 1-call-per-date balancing (`ratio_vs_raref = 1.761x < 2.0`) and within-`S02` alone (`ratio_boot = 1.916x < 2.0`). | Richness–evenness correlation (`rho(K, J) = +0.8455`, `p_perm = 0.0016`) collapses to `+0.1000` (`p = 0.7765`) when dates are balanced; omitting `REG` burst day `2000-04-09` raises `J` from `0.7347` to `0.7702`. Test taxonomy-free concentration within single callers. Post-hoc correction in review (2026-12-31): these numbers leave out all 33 second copies listed by T-3340. Frozen run, kept for comparison: `34,560` codas, `ratio_boot = 4.129x`, date-balanced `1.766x`, `rho(K, J)` `+0.0636` with one call per date. Verdict unchanged. [#5077](https://github.com/DenisSergeevitch/whales2human/pull/5077) |
 | [T-4259 · Timing misfit and bearing stability](onc-array-misfit.md) · @SeiOkami · [#5397](https://github.com/DenisSergeevitch/whales2human/pull/5397) | Recent misfit tied target history and fell short of the gain required against older misfit on 835 issues. | Check absolute bearing errors with an independently surveyed source. |
 | [T-4480 · After a call in the Gulf of Mexico the others that hunt click more slowly](pace-after-a-call.md) | Planned, counted once. After 168 calls in 67 encounters the pace changed by −0.6% (−1.4 to +0.1), and minus is faster. At the same places half a minute earlier, where nobody called, −0.2% (−0.9 to +0.5). A slowing of all by 3% is ruled out. One by 1.5% is ruled out by the main calibration, but stays open if every tag of our check weighs the same. | A count that finds a slowing by 3% in every made-up study and says "slower" without one in 1 of 100. The pace lead of T-3198 (+3.1%, corrected *p* .064) did not come back in another sea. |
+| [T01 · Coda spacing and hunting pace](coda-tempo-transfer.md) | Adding spacing to context hurt in both regions. Even with slowing added, the Blake fit failed in the Gulf. | Fix duration and localize both sources independently. |
 | [T02 · An earlier repeat predicts the next caller better](earlier-opening.md) · [#5030](https://github.com/DenisSergeevitch/whales2human/pull/5030) | The earlier gain was .002278 against .003768 for the current repeat on 263 starts. | Test both rhythms on fresh, localized pairs including groups with no change. |
 | [T-4566 · After a track first appears, no demonstrated extra closing towards it](resident-turn-newcomer.md) | Full-sample equal-day excess −0.139 degrees on 3,762 pairs, shift p 0.998. Removing one Savannah day leaves +0.030 degrees and an inconclusive sensitivity. | No demonstrated extra closing. The data do not show that the resident does not turn. A listed appearance is not a clean start. |
 | [T-4599 · Closing on the depth of a tightening train](gap-order-depth.md) | Adding half a metre raised squared error 2.40% on the planned grid and lost at all 20 grid origins checked. [Larger steps for larger changes](../../experiments/gap-order-depth/shape.md) could save at most 0.0543% across 40 starts with one curve through zero. | With [the same clicks](../../experiments/gap-order-depth/transfer.md) across clock shifts, the step lost on both later dates among [205 measured forecasts, 22 unmeasured](../../experiments/gap-order-depth/missing.md). |

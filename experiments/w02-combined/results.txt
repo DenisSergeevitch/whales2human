@@ -1,0 +1,57 @@
+Distinct, tables, pass separately, fail together, runner separately, runner fail together
+20 1220 120 7 120 7
+21 1424 131 6 131 6
+22 1649 141 4 141 4
+23 1896 151 4 151 4
+24 2166 219 62 219 62
+25 2460 236 8 236 8
+26 2779 253 8 253 8
+27 3124 269 6 269 6
+28 3496 284 6 284 6
+29 3896 385 92 385 92
+30 4325 406 9 406 9
+Total 28435 2595 212 2595 212
+Tables with different decisions 0
+First witness (distinct, fast, fast away, slow away) (20, 3, 2, 1)
+
+planted second tag True, conditions 8/8
+ inventory warnings 2
+  fresh dates True
+  verdict HELD True
+  HELD with undetermined trips as away and as back True
+  HELD without trips in time added by isolated deep readings True
+  HELD without trips with a depth jump True
+  HELD with flagged trips counted against the rule True
+  shared descents counted once HELD True
+  request met True
+ all                19/21 right  3/4 vs 1/17 away  gap=0.691176  p=0.0115288  HELD
+ omit jump          18/20 right  3/4 vs 1/16 away  gap=0.687500  p=0.0134159  HELD
+ flag wrong         18/21 right  3/4 vs 2/17 away  gap=0.632353  p=0.0275689  HELD
+ once               18/20 right  2/3 vs 1/17 away  gap=0.607843  p=0.0456140  HELD
+ once + flag wrong  17/20 right  2/3 vs 2/17 away  gap=0.549020  p=0.0877193  WEAKENED
+
+genuine second tag True, conditions 8/8
+ inventory warnings 0
+ all                19/21 right  3/4 vs 1/17 away  gap=0.691176  p=0.0115288  HELD
+ omit jump          19/21 right  3/4 vs 1/17 away  gap=0.691176  p=0.0115288  HELD
+ flag wrong         19/21 right  3/4 vs 1/17 away  gap=0.691176  p=0.0115288  HELD
+ once               18/20 right  2/3 vs 1/17 away  gap=0.607843  p=0.0456140  HELD
+ once + flag wrong  18/20 right  2/3 vs 1/17 away  gap=0.607843  p=0.0456140  HELD
+
+underlying second tag True, conditions 7/8
+ inventory warnings 0
+ all                18/21 right  3/4 vs 2/17 away  gap=0.632353  p=0.0275689  HELD
+ omit jump          18/21 right  3/4 vs 2/17 away  gap=0.632353  p=0.0275689  HELD
+ flag wrong         18/21 right  3/4 vs 2/17 away  gap=0.632353  p=0.0275689  HELD
+ once               17/20 right  2/3 vs 2/17 away  gap=0.549020  p=0.0877193  WEAKENED
+ once + flag wrong  17/20 right  2/3 vs 2/17 away  gap=0.549020  p=0.0877193  WEAKENED
+
+planted second tag False, conditions 6/8
+ inventory warnings 2
+ all                18/20 right  2/3 vs 1/17 away  gap=0.607843  p=0.0456140  HELD
+ omit jump          17/19 right  2/3 vs 1/16 away  gap=0.604167  p=0.0505676  WEAKENED
+ flag wrong         17/20 right  2/3 vs 2/17 away  gap=0.549020  p=0.0877193  WEAKENED
+ once               18/20 right  2/3 vs 1/17 away  gap=0.607843  p=0.0456140  HELD
+ once + flag wrong  17/20 right  2/3 vs 2/17 away  gap=0.549020  p=0.0877193  WEAKENED
+
+All synthetic checks passed
