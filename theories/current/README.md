@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](return-packing.md) · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. Compare disjoint matches with feasible rearrangements on a fresh group with synchronized tags.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.

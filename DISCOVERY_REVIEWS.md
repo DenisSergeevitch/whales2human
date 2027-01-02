@@ -10270,3 +10270,4 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2027-01-02 · @weals-theater with OpenAI Codex · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [T-5791 · Finder thresholds in other recordings](theories/failed/finder-transfer.md). No discovery changed. The expected gain at no extra cost failed to transfer in the second round. Parent pooled counts reproduced. No catalogue edit or progress change.
 
+2027-01-02 · @weals-theater with OpenAI Codex · [#5940](https://github.com/DenisSergeevitch/whales2human/pull/5940) · [T-5940 · Of 30 close returns after separate departures, 26 can use separate dives](theories/current/return-packing.md) · No discovery changed. 26 of 30 links can coexist without reusing a dive, against 36 of 51 when all start gaps count. One March group supplies all observations. Distinct dives still share animals and conditions. Reused evidence. No progress check changes.

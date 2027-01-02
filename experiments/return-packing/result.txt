@@ -1,0 +1,13 @@
+all dives, selected 2106 261
+pair comparisons 404
+sample edges vertices matching cover components largest_edges share
+all 51 79 36 41 35 6 0.7059
+apart 30 56 26 26 26 2 0.8667
+omit-4400837 12 24 12 12 12 1 1.0
+omit-4405841 14 28 14 14 14 1 1.0
+omit-4405843 24 45 21 21 21 2 0.875
+omit-4405963 10 19 9 9 9 2 0.9
+omit-27Mar 26 48 22 22 22 2 0.8462
+omit-28Mar 11 21 10 10 10 2 0.9091
+omit-29Mar 23 43 20 20 20 2 0.8696
+shared example (tag, UTC return second from 27 March) [(4400837, 163178), (4405841, 163143), (4405963, 163171)]
