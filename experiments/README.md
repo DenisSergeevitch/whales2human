@@ -1,7 +1,5 @@
 # Reproduce the findings
 
-[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](../theories/current/clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · [Plan](clear-bonus/plan.md) · [Code](clear-bonus/analysis.py) · [Output](clear-bonus/result.txt) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands.
-
 [T-5791 · Finder thresholds in other recordings](../theories/failed/finder-transfer.md) · [#5791](https://github.com/DenisSergeevitch/whales2human/pull/5791) · [Plan](finder-transfer/plan.md) · [Report and replay](finder-transfer/README.md). On files separate from calibration the finder gained earlier calls in both rounds. Hunting finds rose from 15 to 32 in the second. Recalibrating both methods to 17 reduced the gain to one call.
 
 [T-5790 · How much do the other five marks add?](../theories/failed/weakest-mark.md) · [#5790](https://github.com/DenisSergeevitch/whales2human/pull/5790) · [Plan](weakest-mark/plan.md) · [Replay](weakest-mark/check.py). Run `python3 -IB experiments/weakest-mark/check.py`. Holding the weakest rate and threshold decision fixed in nine Hatteras mixtures, the higher six-rate product scores 54.9%, below the 60% rule.
@@ -9,6 +7,8 @@
 [T-5789 · Two pairs of gaps](../theories/current/two-pairs.md) · [#5789](https://github.com/DenisSergeevitch/whales2human/pull/5789) · [Plan](two-pairs/plan.md) · [Calculation and replay](two-pairs/README.md). Randomizing the order within each pair of Dominica 1+1+3 gaps keeps 85.74% of the link between duration and the middle gap ratio. Two exact calculations agree on 56 dates.
 
 [T-5788 · Brief hunting click counts inside the Gulf of Maine](../theories/current/interior-count.md) · [#5788](https://github.com/DenisSergeevitch/whales2human/pull/5788) · [Plan](interior-count/plan.md) · Count changes for 386 cases remained uncertain with either baseline. `python3 -I experiments/interior-count/count.py`, `check.py` and `rival.py` use NumPy.
+
+[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](../theories/current/clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · [Plan](clear-bonus/plan.md) · [Code](clear-bonus/analysis.py) · [Output](clear-bonus/result.txt) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands.
 
 [T-5786 · Shared evidence in the Blake list](../theories/current/blake-limits.md) · [#5786](https://github.com/DenisSergeevitch/whales2human/pull/5786) · [Plan](blake-limits/plan.md) · [Replay](blake-limits/check.py). Run `python3 -IB experiments/blake-limits/check.py` with SciPy. 22 of 71 controls are shared. Removing a single clear witness can withdraw support from two other rows.
 

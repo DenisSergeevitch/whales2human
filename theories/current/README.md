@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands. Have readers blinded to both lists assess a random sample of promoted calls and comparable singly detected candidates under the same level conditions.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -331,6 +329,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Thirty independent refits at a shift of 0.45](refit-runs.md) · [#5351](https://github.com/DenisSergeevitch/whales2human/pull/5351) · @ivanbaluta. At a shift of 0.45 the switch won 28 of 30 runs and lowered mean RMSE by 0.00473% relative to the fitted constant. Retest all 30 frozen triples on one shared sample.
 
 [T-2648 · Averaging the lower and upper weights separately](both-weights.md) · [#5411](https://github.com/DenisSergeevitch/whales2human/pull/5411) · @ivanbaluta. Averaging both weights reduced mean RMSE by 0.00267% against the original pair. The upper change accounted for 67.03% of the MSE drop on 6.19% of eligible histories. Compare the two averaged weights with one constant averaged over the same 29 fits.
+
+[T-5932 · The clear-grade exception adds 4.22 and 2.58 points to agreement between call lists](clear-bonus.md) · [#5932](https://github.com/DenisSergeevitch/whales2human/pull/5932) · Giving joint detections an exception for louder clicks raises their share among clear calls from 27.28% to 31.50% in the Gulf and from 13.47% to 16.06% at the Pacific Islands. Have readers blinded to both lists assess a random sample of promoted calls and comparable singly detected candidates under the same level conditions.
 
 [T-4992 · When two detectors miss the same train](joint-rescue.md) · @eugeneasib · [#4992](https://github.com/DenisSergeevitch/whales2human/pull/4992). A third detector recovered some artificial signals but kept too many background alerts. Recovery depends on signal level. Check the [two training changes](../../experiments/joint-rescue/training-inputs.md) on native Linux and seek an independent census including shared negatives. [Track and timing stress](../../experiments/joint-rescue/track.md) test weak detections at a lower alarm budget. The gains depend on interference geometry. [Sampling phase](../../experiments/joint-rescue/phase.md) also changes decisions.
 
