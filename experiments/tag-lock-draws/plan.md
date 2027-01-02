@@ -235,3 +235,5 @@ The supervisor ran `locks.py --jobs 12` at `f949989010`: exit 0, check W passed 
 A correction to the note written before the run. It says that at 50 seven of eight medians are within 0.05 of the level and names `L50h` alone. Six of eight are. `L50f` is at 0.551904, which is 0.051904 above 0.50, and `L50h` is at 0.556701. The prediction about the positions is wrong for both. `worlds.txt` was right; it was misread.
 
 Two things on the page are not in this plan and are labelled there: the split of the published gaps of T-5690 into a part with the lock draw and a part with the seed set, and two remarks about `Zs` and `In` at 50.
+
+Note of 2 January 2027, by the supervisor. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5737 and T-5737; the header of this plan keeps its placeholders.
