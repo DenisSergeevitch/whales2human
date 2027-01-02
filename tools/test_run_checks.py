@@ -54,6 +54,7 @@ def main() -> None:
         "tools/test_pair_inventory.py",
         "tools/test_post_merge.py",
         "tools/test_pr_hygiene.py",
+        "tools/test_pr_snapshot.py",
         "tools/test_prior_work_scan.py",
         "tools/test_recheck.py",
         "tools/test_relations.py",

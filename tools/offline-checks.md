@@ -45,6 +45,7 @@ Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout ru
 - `tools/test_pinned_by.py`
 - `tools/test_post_merge.py`
 - `tools/test_pr_hygiene.py`
+- `tools/test_pr_snapshot.py`
 - `tools/test_prior_studies.py`
 - `tools/test_prior_work_scan.py`
 - `tools/test_recheck.py`
@@ -62,7 +63,7 @@ Run `python3 -I tools/run_checks.py --list` to see exactly what this checkout ru
 
 Use Python 3.11 or later and Git with support for `git init -b` and `git merge-tree --write-tree --name-only` (used by the [ledger tests](test_ledger_pilot.py)). Run from a full checkout with a writable temporary directory.
 
-`test_answer_faults.py` and `test_as_published.py` make local commits in a temporary repository. Both `test_coda_rows.py` and `test_shared_clicks.py` read tables shipped with the repository. The GitHub calls in `test_post_merge.py` are mocked and need no credentials. `test_try_faults.py` starts small programs of its own in a temporary folder.
+`test_answer_faults.py` and `test_as_published.py` make local commits in a temporary repository. Both `test_coda_rows.py` and `test_shared_clicks.py` read tables shipped with the repository. The GitHub calls in `test_post_merge.py` and `test_pr_snapshot.py` are mocked or stubbed locally and need no credentials. `test_try_faults.py` starts small programs of its own in a temporary folder.
 
 ```sh
 python3 -I tools/run_checks.py

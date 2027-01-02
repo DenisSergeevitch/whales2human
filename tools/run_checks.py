@@ -49,6 +49,7 @@ CURATED_CHECKS = (
     "tools/test_pinned_by.py",
     "tools/test_post_merge.py",
     "tools/test_pr_hygiene.py",
+    "tools/test_pr_snapshot.py",
     "tools/test_prior_studies.py",
     "tools/test_prior_work_scan.py",
     "tools/test_recheck.py",
