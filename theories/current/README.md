@@ -19,6 +19,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 [T-5595 · Does the form of a coda tell who calls next?](next-caller-form.md) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · A published score of .607 comes back at .600, and at .602 with the other whales' calls moved. Inside one caller and recording .542 is left, undecided.
 [How much of a rapid series could precede the next voice?](fast-entries.md) · [#5694](https://github.com/DenisSergeevitch/whales2human/pull/5694) · Two of three remaining starts predate the ending. [Short gaps and their order lost as forecasts](../failed/fast-four.md); no near-reversal at comparable wearer timing.
 
+[T-5844 · Third-role opportunities counted once](third-once.md) · [#5844](https://github.com/DenisSergeevitch/whales2human/pull/5844) · At most 45 of 188 coexist, below 30 per class. With 15 close and 30 farther, 99.906% of selections favor close starts but the range is −10.00 to +56.67 points.
+
 [T-5598 · Would our widest listener test have shown a whale that answers?](own-minute.md) · [#5598](https://github.com/DenisSergeevitch/whales2human/pull/5598) · About half of an answer of 10 m a minute. Of the 21 limits of T-1667, 8 hold for it, 11 fall and 2 could not be tried. Planned verdict undecided. An audit, no claim about whales.
 
 [Does a change of type follow the other voice or the caller's own run?](coherent-dialogues.md) · [#5615](https://github.com/DenisSergeevitch/whales2human/pull/5615) follows [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). At fixed cues and histories only eight answer slots can move the score. Test switches on new encounters.

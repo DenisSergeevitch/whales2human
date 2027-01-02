@@ -1,0 +1,37 @@
+Screen #51 by reason and close flag: [(('already', 0), 46), (('already', 1), 20), (('ambiguous-C', 0), 1), (('contested', 0), 26), (('contested', 1), 5), (('missing', 0), 5), (('missing', 1), 5), (('no-history', 0), 315), (('no-history', 1), 144), (('occupied', 0), 1), (('occupied', 1), 1), (('same', 0), 829), (('scored', 0), 132), (('scored', 1), 56), (('tie', 0), 8), (('tie', 1), 4), (('wide', 0), 746)]
+2014-04-16 close/all 1/5 chosen 1/3 possible close [1] components 3
+2014-04-24 close/all 0/0 chosen 0/0 possible close [0] components 0
+2014-04-29 close/all 0/0 chosen 0/0 possible close [0] components 0
+2015-03-02 close/all 42/145 chosen 9/31 possible close [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] components 16
+2015-03-19 close/all 5/14 chosen 3/4 possible close [3, 4] components 2
+2015-03-26 close/all 2/10 chosen 0/2 possible close [0] components 1
+2015-03-31 close/all 6/14 chosen 2/5 possible close [1, 2, 3] components 4
+Verified all daily counts via graph enumeration. Components: 26
+Unrestricted N 45 selections 25773102858240 positive/zero/negative/undefined 25595818428480 38219340480 139065089280 0 pp -17.28111 +67.01681
+  3/14 vs 12/31 A lines 183 335 353 376 406 436 454 468 487 509 565 583 607 626 642 666 750 830 875 926 943 958 980 1004 1028 1103 1128 1174 1197 1209 1257 1371 1398 1411 1438 1808 1824 2083 2105 2130 2209 2224 3163 3183 3232
+  12/17 vs 1/28 A lines 177 332 349 372 392 425 454 468 489 507 565 583 607 626 646 668 759 840 873 926 943 958 975 1000 1028 1101 1128 1177 1197 1211 1253 1371 1398 1411 1436 1808 1824 2083 2111 2128 2209 2224 3163 3183 3232
+Fixed mix N 45 selections 1486282556160 positive/zero/negative/undefined 1484886713760 1168673760 227168640 0 pp -10.00000 +56.66667
+  3/15 vs 9/30 A lines 172 335 353 376 406 436 454 468 487 509 565 583 607 626 650 670 750 830 875 926 943 958 980 1004 1028 1103 1128 1170 1197 1209 1257 1371 1398 1411 1436 1808 1824 2083 2105 2128 2209 2224 3163 3183 3232
+  9/15 vs 1/30 A lines 177 332 349 372 392 432 454 468 489 507 565 583 607 626 646 668 759 830 873 926 943 958 975 1000 1028 1103 1128 1177 1197 1211 1253 1371 1398 1411 1436 1808 1824 2083 2105 2128 2209 2224 3163 3183 3232
+Drop 2014-04-16 N 42 selections 371570639040 positive/zero/negative/undefined 371221678440 292168440 56792160 0 pp -10.71429 +60.71429
+Drop 2015-03-02 N 14 selections 240 positive/zero/negative/undefined 240 0 0 0 pp +33.33333 +33.33333
+Drop 2015-03-19 N 41 selections 1486282556160 positive/zero/negative/undefined 1464074457120 0 22208099040 0 pp -22.70115 +54.88506
+Drop 2015-03-26 N 43 selections 297256511232 positive/zero/negative/undefined 296977342752 0 279168480 0 pp -12.14286 +56.42857
+Drop 2015-03-31 N 40 selections 123856879680 positive/zero/negative/undefined 123837948960 0 18930720 0 pp -10.25641 +65.52707
+Strict screen, first reason only: [('attachment', 4), ('click fault', 10), ('crosses Bout', 9), ('unmatched, multiple or missing Bout', 36)]
+2014-04-16 close/all 1/1 chosen 1/1 possible close [1] components 1
+2014-04-24 close/all 0/0 chosen 0/0 possible close [0] components 0
+2014-04-29 close/all 0/0 chosen 0/0 possible close [0] components 0
+2015-03-02 close/all 33/102 chosen 8/25 possible close [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] components 17
+2015-03-19 close/all 1/3 chosen 1/2 possible close [0, 1] components 2
+2015-03-26 close/all 2/10 chosen 0/2 possible close [0] components 1
+2015-03-31 close/all 6/13 chosen 2/5 possible close [1, 2, 3] components 4
+Verified all daily counts via graph enumeration. Components: 25
+Fixed mix N 35 selections 1009599360 positive/zero/negative/undefined 998636160 0 10963200 0 pp -9.42029 +45.65217
+  2/12 vs 6/23 A lines 172 332 350 374 396 430 457 468 489 509 574 605 624 642 670 759 830 943 958 980 1103 1128 1170 1197 1209 1390 1438 1808 1824 2083 2105 2128 2209 2224 3163
+  6/12 vs 1/23 A lines 172 332 349 372 392 432 457 468 489 507 568 589 624 646 670 759 830 943 958 975 1103 1128 1177 1197 1211 1390 1438 1808 1824 2083 2105 2128 2209 2224 3163
+Drop 2014-04-16 N 34 selections 1009599360 positive/zero/negative/undefined 1007825280 0 1774080 0 pp -7.90514 +50.19763
+Drop 2015-03-02 N 10 selections 40 positive/zero/negative/undefined 0 40 0 0 pp +0.00000 +0.00000
+Drop 2015-03-19 N 33 selections 1009599360 positive/zero/negative/undefined 998636160 9189120 1774080 0 pp -9.09091 +50.00000
+Drop 2015-03-26 N 33 selections 201919872 positive/zero/negative/undefined 197483136 2244096 2192640 0 pp -11.90476 +45.23810
+Drop 2015-03-31 N 30 selections 126199920 positive/zero/negative/undefined 124829520 1148640 221760 0 pp -10.00000 +55.00000
