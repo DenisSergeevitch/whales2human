@@ -1,0 +1,84 @@
+
+known limited=True, retained 87/87
+compare targets: first only, here only, shared, count changed, age changed: 1 1 86 0 0
+stage, encounters, starts, measured but lost positive IDs
+no age 53 5 -
+no earlier center 16 6 5,14,21,32,33,46
+no timing match 9 3 22,74,81
+holes 0 0 -
+eligible 9 1 -
+sec tol   N obs altMean       tail   K deletion range
+180 180   8   0   1.167  1.0000000   5 -1.167 -0.500 deployment count
+  5 180   9   1   1.542  0.9261341   6 -1.542 +0.431 deployment count
+  5  30   8   0   1.679  1.0000000   5 -1.679 -0.679 deployment count
+  5 180   9   1   1.405  0.9261341   6 -1.405 +0.431 deployment binary
+
+known limited=False, retained 87/87
+compare targets: first only, here only, shared, count changed, age changed: 1 1 86 0 58
+stage, encounters, starts, measured but lost positive IDs
+no age 13 0 -
+no earlier center 9 1 14
+no timing match 11 3 22,33,74
+holes 0 0 -
+eligible 54 11 -
+sec tol   N obs altMean       tail   K deletion range
+180 180  50   9   3.052  0.0230506  12 +4.148 +6.233 deployment count
+  5 180  54  11   3.104  0.0000060  13 +6.086 +8.155 deployment count
+  5  30  47   8   3.447  0.0049550  12 +2.553 +4.886 deployment count
+  5 180  54  10   3.031  0.0000313  13 +5.158 +7.227 deployment binary
+
+pacific limited=False, retained 35/44
+compare targets: first only, here only, shared, count changed, age changed: 0 0 35 0 0
+stage, encounters, starts, measured but lost positive IDs
+no age 12 4 -
+no earlier center 9 0 -
+no timing match 3 1 30
+holes 0 0 -
+eligible 11 1 -
+sec tol   N obs altMean       tail   K deletion range
+180 180   8   0   0.667  1.0000000   3 -0.667 -0.333 deployment count
+  5 180  11   1   1.656  1.0000000   3 -0.656 -0.300 deployment count
+  5  30   8   0   0.667  1.0000000   3 -0.667 +0.000 deployment count
+  5 180  11   1   1.656  1.0000000   3 -0.656 -0.300 deployment binary
+
+new limited=False, retained 73/73
+stage, encounters, starts, measured but lost positive IDs
+no age 9 0 -
+no earlier center 6 0 -
+no timing match 9 1 67
+holes 0 0 -
+eligible 49 14 -
+sec tol   N obs altMean       tail   K deletion range
+180 180  49  14   7.421  0.0326924  15 +4.483 +7.779 deployment count
+  5 180  49  14   6.626  0.0006165  15 +4.318 +8.754 deployment count
+  5  30  45  12   6.069  0.0071375  15 +3.232 +7.455 deployment count
+  5 180  49  12   5.958  0.0013005  15 +3.986 +7.202 deployment binary
+  5 180  49  14   6.626  0.0006165  43 +4.374 +8.270 day count
+
+new date exclusion, retained 52/73
+stage, encounters, starts, measured but lost positive IDs
+no age 6 0 -
+no earlier center 4 0 -
+no timing match 7 1 67
+holes 0 0 -
+eligible 35 9 -
+sec tol   N obs altMean       tail   K deletion range
+180 180  35   9   5.745  0.1805867  14 +1.255 +3.921 deployment count
+  5 180  35   9   4.818  0.0193916  14 +2.182 +4.855 deployment count
+  5  30  32   7   4.356  0.1081388  14 +0.644 +3.370 deployment count
+  5 180  35   9   4.370  0.0042901  14 +2.630 +5.139 deployment binary
+  5 180  35   9   4.818  0.0193916  31 +3.182 +5.045 day count
+
+new date and opened exclusions, retained 29/73
+stage, encounters, starts, measured but lost positive IDs
+no age 6 0 -
+no earlier center 2 0 -
+no timing match 5 0 -
+holes 0 0 -
+eligible 16 2 -
+sec tol   N obs altMean       tail   K deletion range
+180 180  16   2   2.650  0.6974284   9 -1.079 -0.250 deployment count
+  5 180  16   2   2.528  0.8050366   9 -1.037 -0.229 deployment count
+  5  30  15   2   2.017  0.6633633   9 -0.716 +0.270 deployment count
+  5 180  16   2   2.528  0.8050366   9 -1.037 -0.229 deployment binary
+  5 180  16   2   2.528  0.8050366  15 -1.201 +0.336 day count
