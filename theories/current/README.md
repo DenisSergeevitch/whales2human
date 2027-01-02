@@ -1,7 +1,5 @@
 # Current theories
 
-[T-5955 · Choosing one crop per earlier call leaves the full finder ahead by exactly 27 and 17 in the two rounds](crop-choice.md) · [#5955](https://github.com/DenisSergeevitch/whales2human/pull/5955) · The paired gain never changes across crops of 38 repeated calls in round one or 57 in round two. The full finder gains 27 of 305 and 17 of 290 against clicks alone. Use distinct full recordings for calibration and intentionally vary the crop around independently verified calls on new dates.
-
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
@@ -335,6 +333,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4992 · When two detectors miss the same train](joint-rescue.md) · @eugeneasib · [#4992](https://github.com/DenisSergeevitch/whales2human/pull/4992). A third detector recovered some artificial signals but kept too many background alerts. Recovery depends on signal level. Check the [two training changes](../../experiments/joint-rescue/training-inputs.md) on native Linux and seek an independent census including shared negatives. [Track and timing stress](../../experiments/joint-rescue/track.md) test weak detections at a lower alarm budget. The gains depend on interference geometry. [Sampling phase](../../experiments/joint-rescue/phase.md) also changes decisions.
 
 [T-2648 · Estimating the mean of four seconds of noise](noise-mean.md) · [#5151](https://github.com/DenisSergeevitch/whales2human/pull/5151) · @ivanbaluta. At 0.7, using the known zero mean raised the estimate from 0.65256 to 0.69051 on 1,024 synthetic records. It removed 80.0% of the shortfall. Can the previous ten seconds supply the mean when the true one is unknown?
+
+[T-5955 · Choosing one crop per earlier call leaves the full finder ahead by exactly 27 and 17 in the two rounds](crop-choice.md) · [#5955](https://github.com/DenisSergeevitch/whales2human/pull/5955) · The paired gain never changes across crops of 38 repeated calls in round one or 57 in round two. The full finder gains 27 of 305 and 17 of 290 against clicks alone. Use distinct full recordings for calibration and intentionally vary the crop around independently verified calls on new dates.
 
 [T-5578 · Repeated events across annotation files](encounter-leakage.md) · @eugeneasib with OpenAI Codex · [#5578](https://github.com/DenisSergeevitch/whales2human/pull/5578) · PASS for the planned exploratory leakage audit on reused dates. No new animal, listener or behavioral inference. Close event and date paths before filtering and test a frozen prefix rule on independently annotated new encounters with verified wearer histories.
 
