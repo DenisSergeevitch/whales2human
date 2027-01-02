@@ -1,6 +1,10 @@
 # Reproduce the findings
 
 [T-5595 · The form of a coda and who calls next](#t-5595-the-form-of-a-coda-and-who-calls-next) · [#5595](https://github.com/DenisSergeevitch/whales2human/pull/5595) · [Plan](next-caller-form/plan.md) · [Result](../theories/current/next-caller-form.md)
+[T-5747 · FK03 calendar warning](../theories/failed/fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
+
+[T-5748 · Monterey coverage](../theories/current/mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
+
 [T-5705 · OC03 noise floor](../theories/failed/oc03-floor.md) · [#5705](https://github.com/DenisSergeevitch/whales2human/pull/5705) · Only one of six dates showed the predicted narrowing of the high band against both weeks.
 
 [T-5706 · CI05 background](../theories/current/ci05-drift.md) · [#5706](https://github.com/DenisSergeevitch/whales2human/pull/5706) · The 150–450 Hz contrast fell 5.72 dB against early December but rose 1.14 against November.
@@ -601,6 +605,8 @@ Expect identical output, 834 matched transitions and an extra 5.962° shift spli
 [T-4219 · Graded tempo correction](graded-tempo/README.md) · [#5564](https://github.com/DenisSergeevitch/whales2human/pull/5564) · All eight changes increased error. A hindsight bound still favored recent motion on the full sample.
 
 [T-5583 · Buzz timing and a companion’s ascent](movement-placebo/README.md) · [#5583](https://github.com/DenisSergeevitch/whales2human/pull/5583) · Across seven reused blocks and 6,508 minutes the earlier buzz lost 0.000853 Brier units to baseline and 0.000421 to the future flag. Only two blocks improved. Both signs of a hypothetical source effect fit the observations.
+
+[T01 · A buzz and regular search](../theories/failed/buzz-interruption.md#replay) · [#5745](https://github.com/DenisSergeevitch/whales2human/pull/5745) · [Method](buzz-interruption/PLAN.md) · [Results](buzz-interruption/results.txt) · [Timing](buzz-interruption/latency.txt). Run sh experiments/buzz-interruption/replay.sh with the absolute input folder. On seven pairs mean error rose by 0.196 square seconds.
 
 [T-4219 · Depth forecasts before coda onset](pre-coda-closure/README.md) · [#5245](https://github.com/DenisSergeevitch/whales2human/pull/5245) · [Plan](pre-coda-closure/plan.md) · [Clock sweep](pre-coda-closure/clocks.txt) · [Independent replay](pre-coda-closure/audit.txt). At nominal timing, continuing both paths from 30 s before onset classified 41 closures and 16 negatives on the three reused dates.
 
@@ -4096,6 +4102,9 @@ The [fixed-start reply-window audit](recheck-cue-tempo-window/README.md#replay)
 checks the implied cue ends under the two class-preserving controls on
 both spent T-269 panels. The independent check agrees on 722 pairs and
 417 incompatible transfers across the two controls.
+[Keeping answers and prior tempos fixed](fixed-reply-histories/README.md#replay)
+leaves 0 and 15 movable cues on the six later dates. The replay scores
+all 34,560 within-class assignments.
 
 ## T-2795 · One wait across two stretches
 
@@ -36377,6 +36386,27 @@ that file with a separate optimizer. It must print the same three
 balanced accuracies and abstention rates for A, B1 and B3. It was
 written by the same agent and checks the scoring only, not the waveform
 measurements. No manual steps.
+
+## First-pulse departure and wearer return
+
+[Result](../theories/failed/first-pulse-departure.md) · [frozen plan](first-pulse-departure/plan.md).
+Use Python 3.11+ and the pinned [S19A](../SOURCES.md#s19a-retagged-deployment)
+CSV. The scorer checks the SHA-256. An optional local `--trace FILE` gives
+each prediction, loss, cue Bout, and the source lines used in its pulse
+reference.
+
+```sh
+python3 -I experiments/first-pulse-departure/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+python3 -I experiments/first-pulse-departure/score.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" --by-bout
+```
+
+The frozen REC-label comparison gives 590 issues, 465 scorable issues and
+386 distinct marked returns. Equal-date log-latency MAE rises from .588979
+to .599225. The REC-and-Bout sensitivity gives 585 issues, 462 scorable
+issues and 384 distinct returns, with MAE rising from .589370 to .599571.
+Its Tag/REC/Bout/Whale rotation blocks cover 360 returns across 13 dates
+(observed gain −.009796, upper tail .995). Both runs meet the ten-return
+floor on five dates.
 
 ## Pulse intervals of other whales
 
@@ -69363,6 +69393,12 @@ Case lines give shift, B, local second, baseline probability, current
 and stale cue flags, braking, turn underway, reversal, four prior
 depths (−60, −30, −5, 0 s) and next travel in the prior direction.
 Fixed sample suppresses the extra risk during ongoing turns.
+
+## T-3329 Earlier coda matches and reversal timing
+
+[Report, inputs and commands](../theories/failed/reversal-past-clocks.md#reproduce) · [Plan](reversal-past-clocks/PLAN.md) · [Replay](reversal-past-clocks/replay.py)
+
+Python 3.12 standard library, S19A, S429C and eight S06 pressure files. At 100 ms and 20 ppm expect 775 forecasts and upper gain −0.000261.
 
 ## T-3329 Before the eleventh click
 
