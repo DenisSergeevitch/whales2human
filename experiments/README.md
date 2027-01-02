@@ -76011,3 +76011,15 @@ python3 -O -I -B experiments/samoa-onms-intake/recount.py --cache-dir "$SAMOA_ON
 
 Expect `SELF-TEST PASS` for both scripts, zero diff from `summary.txt`, and `RECOUNT PASS: verified 66/66 lines (100.0%, 0 skipped, 0 mismatches)`, with `VERDICT=HARDWARE_OR_UNSUITABLE` (`N_INTEGRITY_FAULT_SLICES=0`, `N_REEF_MASKED_SLICES=24`, `N_WHALE_TRAIN_DATES=0`, `N_WHALE_IPI_DATES=0`).
 
+## T-5681: Monterey 2026 (parent T-5612 / #5612) H3 IPI anomaly and 1,898 slow click trains audit
+
+[Results](monterey-2026-audit/results.md), [Plan](monterey-2026-audit/plan.md), [Summary](monterey-2026-audit/summary.txt), [analyze.py](monterey-2026-audit/analyze.py), [recount.py](monterey-2026-audit/recount.py). Pure Python standard library on 12 pinned local repository files from [S470M](../SOURCES.md#s470m-monterey-recordings) and [S470O](../SOURCES.md#s470o-monterey-catalogue) derived tables (zero downloads, zero external packages; [#5681](https://github.com/DenisSergeevitch/whales2human/pull/5681)).
+
+```sh
+python3 -I -B experiments/monterey-2026-audit/analyze.py --self-test
+python3 -I -B experiments/monterey-2026-audit/analyze.py --no-write
+python3 -I -B experiments/monterey-2026-audit/recount.py --self-test
+python3 -I -B experiments/monterey-2026-audit/recount.py
+```
+
+Expect `SELF-TEST PASS: all 6 end-to-end synthetic validation suites passed.`, `NO-WRITE PASS: exact 0-byte diff against summary.txt (328 lines).`, `RECOUNT SELF-TEST PASS: all 6 independent synthetic validation suites passed.`, and `RECOUNT PASS: verified 316/316 data lines (100.0%, 0 skipped, 0 mismatches).`
