@@ -23,6 +23,8 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 [Does a change of type follow the other voice or the caller's own run?](coherent-dialogues.md) · [#5615](https://github.com/DenisSergeevitch/whales2human/pull/5615) follows [#5543](https://github.com/DenisSergeevitch/whales2human/pull/5543). At fixed cues and histories only eight answer slots can move the score. Test switches on new encounters.
 
+[T-5848 · Intervening likely calls](likely-between.md) · [#5848](https://github.com/DenisSergeevitch/whales2human/pull/5848) · The Gulf and Pacific Islands scores reproduce at +.149 and +.110. The minima reach −.023 and −.042, while uniform admissions average +.156 and +.126. Robustness fails.
+
 [T-5666 · Receiver rotation and elevation](ear-window.md) · [#5666](https://github.com/DenisSergeevitch/whales2human/pull/5666) · Roll resolved 1350/1350 mirror choices per layout. Pitch and yaw alone left all tied.
 
 [Can two unused WAV columns supply an independent path?](spare-columns.md) · Times align at shifted offsets. A delay test fails.
