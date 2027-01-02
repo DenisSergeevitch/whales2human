@@ -61906,6 +61906,8 @@ python3 -s -E $L/listener.py real "$D/s19a.csv" "$D/move" "$D/models" --plan-com
 
 It prints [result.json](listener-plan/result.json): "Not shown", main places 618 (all dates) and 723 (without 2 March 2015), control 425. The command refuses while `result.json` exists, or if the plan commit is on no remote branch of your clone. To repeat it, fetch that commit from the fork and move `result.json` away. The frozen plan still says "Nothing has been scored". That was true until this run. The programs read the S06 headings as published, [known errors](../theories/failed/heard-codas-next-move.md#limits) included.
 
+[T-1816 · Which decisions require a later end after repairing the calls?](listener-step-repair/README.md) @Shetalin with OpenAI Codex. Python 3.12 standard library, S19A and its default repair. Expect 1,374 late decisions in both versions, with 11 changes in the exact qualifying time.
+
 ## T-1747 Vowel length
 
 [Result](../theories/current/vowel-length.md) · [Plan](vowel-length-plan.md) · [Expected output](vowel-length-output.txt)

@@ -31,6 +31,7 @@ The plan reads the rows in order. A over 50 means "Not shown", and nothing furth
 
 ## Limits
 
+- **When the exchange qualifies.** [@aumkara's timing audit](https://github.com/aumkara/whales2human/blob/5df29e04474654c38308ec8e39ee5b7bde897cfc/theories/current/listener-when.md) finds that 1,374 of 1,923 moments need a later coda end. [Checking both S19A repairs](../../experiments/listener-step-repair/README.md) leaves those same moments waiting under identical sensor exclusions. Three recent other-whale flags change. The effect on the movement score remains unknown.
 - **Dates already used.** All 13 were scored for movement before. With dates up to three days apart joined, they are 10 encounters.
 - **One long date.** 2 March 2015 holds 793 of the 1,923 moments (41%).
 - **Known compass errors, not corrected here.** The headings of sw14_106b, sw14_114b and sw14_119b are wrong, and sw16_133b has an unsteady magnetometer ([S06](../../SOURCES.md#s06-depth-and-posture), [repair](../../discoveries/compass-repair.md)). We used the files as published. sw14_119b is one of the 13 scored tags, with 59 of the 1,923 moments. Two of its four outcomes, rotation and change of course, use its heading. All four tags train the forecast. The made-up tries used the same files.
