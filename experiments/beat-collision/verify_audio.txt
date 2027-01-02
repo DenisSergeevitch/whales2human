@@ -1,0 +1,13 @@
+day B_sample group offset_ms listed_ratio candidate_ratio controls local_max_bins_refining_to_pick kept_at_30 earlier_gap_centers_within_5ms
+2023-12-29 1792315 flank -0.18 2.0534 1.0201 0/4 0 0 1
+within_1ms (sample offset, survives spacing, rho) [(15, False, 0.377)] passing shifts of 40 (ms) []
+stronger neighbors (difference in bins, refined offset from A) [(7, 0), (10, 0)]
+2023-12-29 9776523 near +0.70 2.0710 1.0402 0/4 0 0 0
+within_1ms (sample offset, survives spacing, rho) [(-21, False, 0.7243)] passing shifts of 40 (ms) []
+stronger neighbors (difference in bins, refined offset from A) [(10, 2381), (13, 2381), (16, 2381)]
+2024-01-11 13232374 near +3.08 2.0242 1.0419 0/4 0 0 0
+within_1ms (sample offset, survives spacing, rho) [(-99, False, 0.5155), (5, False, 0.5166)] passing shifts of 40 (ms) []
+stronger neighbors (difference in bins, refined offset from A) [(3, 1947), (6, 1947)]
+2024-01-11 19348358 near -0.19 2.0127 1.0157 0/4 0 0 0
+within_1ms (sample offset, survives spacing, rho) [(20, False, 0.6664)] passing shifts of 40 (ms) [10]
+stronger neighbors (difference in bins, refined offset from A) [(-29, 0), (8, 2020)]
