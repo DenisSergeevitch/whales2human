@@ -30,6 +30,8 @@
 
 [T-5661 · A hidden shared event](../theories/current/shared-event.md) · [#5661](https://github.com/DenisSergeevitch/whales2human/pull/5661) · [Plan](shared-event/plan.md) · [Replay](../theories/current/shared-event.md#replay).
 
+[T-5780 · The compass of sw16_133b](steady-compass/README.md) · [#5780](https://github.com/DenisSergeevitch/whales2human/pull/5780) · [Plan](steady-compass/plan.md) · [Fit](steady-compass/fit.txt) · [Score](steady-compass/score.txt). Run `python experiments/steady-compass/score.py S06` with numpy and scipy. Expect +0.59, p 0.018 for the news.
+
 [T-2135 · Click pace without likely double clicks](pace-caller/README.md) · [#5710](https://github.com/DenisSergeevitch/whales2human/pull/5710) · [Program](pace-caller/score.py) · [Output](pace-caller/result.txt). Run `python3 experiments/pace-caller/score.py` with numpy, scipy and pandas. Expect -28.9 (-42.9 to -13.1).
 
 [T-5618 · CI01 card change](../theories/failed/ci01-card.md) · [#5618](https://github.com/DenisSergeevitch/whales2human/pull/5618) · The restart matches exactly. One shift misses recording boundaries by at least 6,378 s. [Replay](ci01-card/audit.py) · [Plan](ci01-card/plan.md)
