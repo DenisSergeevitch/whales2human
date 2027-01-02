@@ -125,6 +125,8 @@
 
 [T-5773 · Rejecting wrong-time links](train-rejection.md) · [#5773](https://github.com/DenisSergeevitch/whales2human/pull/5773) · @ivanbaluta · Pulse shape gained 0.62 points over relative level at 80% retention. It lost on six of ten dates.
 
+[T-5879 · One donor per encounter](one-donor.md) · [#5879](https://github.com/DenisSergeevitch/whales2human/pull/5879) · The minimum .5084 with all tags fell to .4590. At the recorded clocks it stayed at least .5235. The first possible crossing took 197 s.
+
 [T-2648 · Changing the direction of a noise shift](shift-direction.md) · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · @ivanbaluta. At a fixed shift length, random directions raised RMSE 2.07% above ten seconds. Equal shifts on all axes still helped on the same records. The absolute mean of three signed differences can be small when the differences point in opposite directions.
 
 [T-2648 · Fitting a residual scale cutoff with a fixed alternative](fit-scale.md) · [#5474](https://github.com/DenisSergeevitch/whales2human/pull/5474) · @ivanbaluta. The fitted rule beat the upper weight but missed the 0.01% RMSE target against the constant. The sign of that smaller difference remains unresolved. Keep the constant for this test range and stop the cutoff search.

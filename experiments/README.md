@@ -129,6 +129,8 @@
 
 [T-5573 · Visible counts and longer returns](../theories/failed/visible-overrun.md) · [Plan](visible-overrun/plan.md) · [Score](visible-overrun/score.py) · [#5573](https://github.com/DenisSergeevitch/whales2human/pull/5573)
 
+[T-5879 · One donor per encounter](../theories/failed/one-donor.md) · [#5879](https://github.com/DenisSergeevitch/whales2human/pull/5879) · [Plan](one-donor/plan.md) · [Program](one-donor/analysis.py) · [Output](one-donor/result.txt). The minimum .5084 with all tags fell to .4590. At the recorded clocks it stayed at least .5235. The first possible crossing took 197 s.
+
 [T-5356 · SB02 coverage](stellwagen-flanks/README.md) · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · All 56 extended windows cross a file boundary.
 
 [T01 · Does a fast opening end the exchange?](turn-exit/README.md) · [#5537](https://github.com/DenisSergeevitch/whales2human/pull/5537) · The closing forecast scored 27/45 against 28/45 from recent activity.
