@@ -6,6 +6,8 @@
 
 [T-5764 · Slow clicks and the comparison weeks](../experiments/slow-week-pools/README.md) · [#5764](https://github.com/DenisSergeevitch/whales2human/pull/5764) · [Plan](slow-week-pools/plan.md) · `python3 -I experiments/slow-week-pools/pools.py` with NumPy. Recalculate support and expected returns on the same weeks as the callers.
 
+[T-5843 · Assigning whole blocks adds two correct links in one block and keeps seven errors](../theories/current/ipi-allocation.md) · [#5843](https://github.com/DenisSergeevitch/whales2human/pull/5843) · [Plan](ipi-allocation/plan.md) · [Program](ipi-allocation/analysis.py) · [Output](ipi-allocation/result.txt). Global assignment gave 18 correct of 25 versus 16 of 23 with mutual uniqueness. Both accepted 16/232 substitutes. No common pulse tolerance met all three targets even in one ocean.
+
 [T-5763 · Early energy at the disputed B arrivals](../theories/current/late-leakage.md) · [#5763](https://github.com/DenisSergeevitch/whales2human/pull/5763) · [Plan](late-leakage/plan.md) · [Code](late-leakage/check.py). Run `python3 -IB experiments/late-leakage/check.py DATA --whole` on S04 A15/B19 originals. Expect 15 robust B crossings vs zero for late-only, A and shifted controls.
 
 [T-5762 · Checking both sets of endings](../experiments/both-shores/README.md) · [#5762](https://github.com/DenisSergeevitch/whales2human/pull/5762) · [Plan](both-shores/plan.md) · [Schedules](both-shores/results.txt). Run `python3 -I experiments/both-shores/check.py` for 30 independent checks of minima and failure cases.
