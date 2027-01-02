@@ -1,6 +1,8 @@
 # Twelve of twelve comparisons find a planted silence at 29 encounters, and none do at 7
 
-@OWNER · #XXXX · T-XXXX · 2 January 2027 · Exploratory. [Plan](plan.md), written before the program. [Program](plants.py). [Tests of the program](test_plants.py). [Tests of the tables](test_table.py). [Checks](checks.txt). [Output](plant.txt). [Tables](tables.md), printed by [table.py](table.py) from those two files. The tables on this page are that print. This page cannot move the progress bar.
+@lari4 · [#5645](https://github.com/DenisSergeevitch/whales2human/pull/5645) · T-5645 · 2 January 2027 · Exploratory. [Plan](plan.md), written before the program. [Program](plants.py). [Tests of the program](test_plants.py). [Tests of the tables](test_table.py). [Checks](checks.txt). [Output](plant.txt). [Tables](tables.md), printed by [table.py](table.py) from those two files. The tables on this page are that print. This page cannot move the progress bar.
+
+*Grok (grok-4.7-build) wrote the plan with its predictions, the program, the tests, the tables and this page, in two sessions from two briefs. Claude Code (Fable 5.2) wrote the briefs, which fixed the cells, the cut, the gate, the checks and what would be read; made the full run between the two sessions, on 12 and on 7 processes with the same bytes; read the logs of both sessions (no cell run outside the smoke, no push, no network); and [read the output once more](#read-once-more) with other code. No person recounted anything.*
 
 **The question is how often each comparison finds a silence that was planted on these records.** The silence deletes the buzzes in the 120 s after a cue. The cues are strangers, from the 29 encounters and 44 tags of [T-5605](../../tools/tag-onset-bench.md). The count is the nearer side. Each comparison is held to a cut that keeps the false alarms at or under 5% in the same made-up world, at 7 encounters and at 29. The other question is whether thinning the cues to one per run changes that honest share. No whale is tested.
 
@@ -276,6 +278,14 @@ python3 -I experiments/tag-bench-plants/table.py
 
 `test_plants.py` and `test_table.py` use made-up numbers. They do not read the extract. `--smoke` writes no `checks.txt` and no `plant.txt`, and a smoke file is not a result. The full command is `plants.py --jobs K`. It writes `checks.txt` and `plant.txt`. The same bytes come out for any K. The supervisor's run was `--jobs 12` and again `--jobs 7`, at commit `fbc3e3be80`, and the bytes matched. On 12 processes the run took a few minutes. `table.py` reads the two files and writes `tables.md`. It does not score a cell.
 
+## Read once more
+
+Added by the supervisor. [`reread.py`](reread.py) reads `plant.txt` with its own few lines and without `table.py`. It counts the same finds per cell (12 and 0 of 12 in the headline cell and its twin, 1 of 12 on the thinned headline cell), the same cells without an honest cut, and the same classes of the 96 thinning pairs from its own Wilson intervals: 57 thinned-lower, none thinned-higher, 25 that overlap and 14 with a missing share; 39 of 48 thinned-lower at 7 encounters and 18 of 48 at 29. [Output](reread.txt).
+
+What stands behind the planted numbers themselves is the two checks of the run and not a second program. Check A: the eight null cells print the counts of T-5632 for every comparison, 180 of 180 lines. Check B: on the cues as they are, under the plan's count, the planted cells print the found counts, honest shares and cuts that T-5605 published, 208 of 208 lines. So the plant and the chance sets are the published ones. The nearer-side p on a planted study and the honest cut on it were computed by one program only.
+
+One thing to keep beside the thinning result: a thinned study has about a sixth of the cues (814.0 against 5,066.8 a study in the headline cell). The fall of the honest share comes with that loss. This page does not separate the two.
+
 ## Credits
 
 The sound is Alec Burslem, Patrick Miller and Saana Isojunno and the Norwegian field and acoustic teams, source [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals), CC BY 4.0, read through the committed extract in `experiments/dc-blackfish-audit/extract/`. Every cue comes from a tag of a different encounter. No audio was read. No listener was scored against a whale tagged at the same time.
@@ -285,3 +295,5 @@ The parents are [T-5605](../../tools/tag-onset-bench.md), which planted the sile
 ## Next steps
 
 An early end of a hunt was tested under the plan's count in T-5605 and was not run here. The analyst still cannot pick the cut without knowing the world. Gap 120 s is outside this task.
+
+A second program for the nearer-side p and the honest cut on a planted study. The same cut taken from a world the analyst can build without knowing the truth, for instance the chance sets of `Rf` on the study's own records, and how far its false alarms then sit from 5%. A thinned list with as many cues as the full one, to tell the thinning from the loss of cues. Why `Zt` on the thinned W1 cell at 29 encounters finds one cue in five in 199 of 1,000 and one in two in 996.

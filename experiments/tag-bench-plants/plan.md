@@ -241,3 +241,5 @@ The two files do not contain a clock time, a worker count, or a path outside the
 A rule settled while the program is being written goes here, with the date, before the cell it affects is run.
 
 On 2 January 2027 the supervisor ran the committed full command at commit `fbc3e3be80`, once with `--jobs 12` and once with `--jobs 7`. The two runs wrote the same bytes of `checks.txt` and `plant.txt`. `table.py`, `tables.md` and the result page were written afterwards from those two files. No cell was run again.
+
+Note of 2 January 2027, by the supervisor. `reread.py` and `reread.txt` were added after the page was written: other code that reads `plant.txt` and counts the finds and the thinning classes again. When the pull request had its number, the placeholders in the page were replaced by @lari4, #5645 and T-5645; the header of this plan keeps its placeholders.

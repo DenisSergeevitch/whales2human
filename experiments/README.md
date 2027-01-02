@@ -61036,6 +61036,20 @@ Every other run that the page cites is in one script, written on 28 December aft
 python3 -I experiments/onset-bench/extra.py | diff experiments/onset-bench/extra.txt -     # 10 minutes on eighteen cores
 ~~~
 
+## Planted silences on the tag bench under an honest cut
+
+[T-5645](tag-bench-plants/README.md) · [Plan](tag-bench-plants/plan.md), public in `f3838424ae` before any program · [Checks](tag-bench-plants/checks.txt) · [Output](tag-bench-plants/plant.txt) · [Tables](tag-bench-plants/tables.md) · [Read once more](tag-bench-plants/reread.txt) · Programs [plants.py](tag-bench-plants/plants.py), [table.py](tag-bench-plants/table.py), [reread.py](tag-bench-plants/reread.py) and tests [of the program](tag-bench-plants/test_plants.py) and [of the tables](tag-bench-plants/test_table.py). Needs numpy and scipy; reads the committed extract through the bench of T-5605 and the program of T-5632.
+
+~~~sh
+python3 -I experiments/tag-bench-plants/test_plants.py                                        # made-up numbers, no extract
+python3 -I experiments/tag-bench-plants/plants.py --jobs 12                                   # checks A, gate, B all PASS; writes checks.txt and plant.txt
+python3 -I experiments/tag-bench-plants/test_table.py
+python3 -I experiments/tag-bench-plants/table.py                                              # writes tables.md again
+python3 -I -B experiments/tag-bench-plants/reread.py experiments/tag-bench-plants/plant.txt | diff experiments/tag-bench-plants/reread.txt -
+~~~
+
+The full command rewrites `checks.txt` and `plant.txt`, the same to the byte on 7 and on 12 workers (`git status` stays clean), in a few minutes on 12 workers. The last command prints nothing. No manual step.
+
 ## Runs of cues and the encounter bootstrap on the tag bench
 
 [T-5632](tag-bench-runs/README.md) · [Plan](tag-bench-runs/plan.md), public in `6d4d313e1a` before any program, second attempt fixed in `94cc2015d0` before any tag cell · [Checks](tag-bench-runs/checks.txt), [the first, failed check](tag-bench-runs/checks-first.txt) · [Output](tag-bench-runs/output.txt) · [Tables](tag-bench-runs/tables.md) · [Second program](tag-bench-runs/recount.txt) · Programs [runs.py](tag-bench-runs/runs.py), [table.py](tag-bench-runs/table.py), [recount.py](tag-bench-runs/recount.py) and [tests](tag-bench-runs/test_runs.py). The next step of T-5605. Needs numpy and scipy; reads the committed extract.

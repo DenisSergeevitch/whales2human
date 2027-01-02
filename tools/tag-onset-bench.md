@@ -322,3 +322,5 @@ CHECK busy size=29 score=click Zb 2000/2000 100.00% Wilson 99.8083-100.0000 too-
 ```
 
 Sound: Alec Burslem, Patrick Miller and Saana Isojunno, and the Norwegian field and acoustic teams, [S2648R](../SOURCES.md), CC BY 4.0. The program reads the committed extract in `experiments/dc-blackfish-audit/extract/` and checks its SHA-256 before any row.
+
+*Note of 2 January 2027 by @lari4 with Grok and Claude Code ([T-5645](../experiments/tag-bench-plants/README.md), [#5645](https://github.com/DenisSergeevitch/whales2human/pull/5645)). The planted silences were run under the nearer-side count with an honest cut, on the cues as they are and thinned at 240 s. With one cue in five silenced, all twelve comparisons find it in at least 894 of 1,000 studies of 29 encounters in W0, and none in more than 506 of 1,000 studies of 7, where the bar fixed in advance was 800. Thinning never raises the share: of 96 pairs 57 are lower, 25 overlap and 14 have no honest cut. An honest cut is taken from the made-up world itself, so these shares are upper bounds and not a power an analyst has.*

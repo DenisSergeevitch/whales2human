@@ -1,0 +1,20 @@
+cells 16 comparisons {12}
+W0 7 none 0.2 missing [] finds 0 of 12 | min (345, 'Rf') max (506, 'Mp')
+W0 7 240 0.2 missing [] finds 0 of 12 | min (161, 'Mr') max (291, 'Mp')
+W0 29 none 0.2 missing [] finds 12 of 12 | min (894, 'Oh') max (989, 'Mp')
+W0 29 240 0.2 missing [] finds 1 of 12 | min (589, 'Ck') max (821, 'Mp')
+W1 7 none 0.2 missing ['Mr'] finds 0 of 12 | min (530, 'Zt') max (770, 'Mp')
+W1 7 240 0.2 missing [] finds 0 of 12 | min (103, 'Tn') max (414, 'Mp')
+W1 29 none 0.2 missing ['In'] finds 11 of 12 | min (1000, 'Ck') max (1000, 'Zt')
+W1 29 240 0.2 missing ['Ta', 'Tn', 'S2', 'S20', 'Ck'] finds 5 of 12 | min (199, 'Zt') max (942, 'Mp')
+W0 7 none 0.5 missing [] finds 11 of 12 | min (740, 'Zt') max (969, 'Mp')
+W0 7 240 0.5 missing [] finds 4 of 12 | min (679, 'Zt') max (889, 'Mp')
+W0 29 none 0.5 missing [] finds 12 of 12 | min (993, 'Oh') max (1000, 'Zt')
+W0 29 240 0.5 missing [] finds 12 of 12 | min (997, 'Zt') max (1000, 'Mp')
+W1 7 none 0.5 missing ['Mr'] finds 11 of 12 | min (844, 'Zt') max (998, 'Mp')
+W1 7 240 0.5 missing [] finds 6 of 12 | min (542, 'Zt') max (965, 'Mp')
+W1 29 none 0.5 missing ['In'] finds 11 of 12 | min (1000, 'Ck') max (1000, 'Zt')
+W1 29 240 0.5 missing ['Ta', 'Tn', 'S2', 'S20', 'Ck'] finds 7 of 12 | min (996, 'Zt') max (1000, 'Rf')
+{'lower': 57, 'higher': 0, 'overlap': 25, 'missing': 14} {('7', 'lower'): 39, ('29', 'lower'): 18, ('7', 'missing'): 2, ('29', 'missing'): 12, ('7', 'overlap'): 7, ('29', 'overlap'): 18}
+('W0', '29', 'none', '0.2') {'Me': 68, 'Mp': 7, 'Mr': 55, 'Ta': 13, 'Tn': 14, 'S2': 29, 'S20': 36, 'Rf': 13}
+('W0', '7', 'none', '0.2') {'Me': 211, 'Mp': 155, 'Mr': 208, 'Ta': 30, 'Tn': 30, 'S2': 74, 'S20': 29, 'Rf': 39}
