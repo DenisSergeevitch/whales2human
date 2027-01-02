@@ -1,0 +1,699 @@
+look,card,coda,word
+1,1,N0230,call
+1,2,NU0091,undecided
+1,3,N0179,call
+1,4,NX0153,not a call
+1,5,made-up,not a call
+1,6,made-up,not a call
+1,7,N0272,call
+1,8,N0239,call
+1,9,made-up,not a call
+1,10,N0183,call
+1,11,made-up,not a call
+1,12,N0253,call
+1,13,NU0073,undecided
+1,14,NU0099,undecided
+1,15,NU0113,call
+1,16,N0169,call
+1,17,N0300,call
+1,18,made-up,not a call
+1,19,N0321,call
+1,20,N0141,call
+1,21,N0145,call
+1,22,made-up,not a call
+1,23,made-up,not a call
+1,24,N0255,call
+1,25,N0191,call
+1,26,N0153,call
+1,27,made-up,not a call
+1,28,made-up,not a call
+1,29,N0208,call
+1,30,made-up,undecided
+1,31,NU0077,undecided
+1,32,N0123,call
+1,33,made-up,call
+1,34,N0329,call
+1,35,NU0048,undecided
+1,36,NU0102,call
+1,37,NU0078,undecided
+1,38,N0252,call
+1,39,N0229,call
+1,40,made-up,undecided
+1,41,N0288,call
+1,42,N0171,call
+1,43,NX0319,not a call
+1,44,N0192,call
+1,45,NU0070,undecided
+1,46,NU0087,undecided
+1,47,made-up,not a call
+1,48,made-up,undecided
+1,49,NU0086,undecided
+1,50,made-up,not a call
+1,51,made-up,not a call
+1,52,N0223,call
+1,53,N0257,call
+1,54,made-up,not a call
+1,55,made-up,not a call
+1,56,N0242,call
+1,57,N0149,call
+1,58,NX0453,not a call
+1,59,made-up,not a call
+1,60,NX0156,undecided
+1,61,N0219,call
+1,62,N0196,call
+1,63,NU0081,undecided
+1,64,NU0072,undecided
+1,65,made-up,undecided
+1,66,made-up,not a call
+1,67,NU0052,undecided
+1,68,N0310,call
+1,69,N0285,call
+1,70,made-up,not a call
+1,71,N0309,call
+1,72,made-up,not a call
+1,73,NX0192,call
+1,74,N0293,call
+1,75,made-up,not a call
+1,76,made-up,not a call
+1,77,made-up,not a call
+1,78,N0248,call
+1,79,N0184,call
+1,80,made-up,not a call
+1,81,N0216,call
+1,82,N0304,call
+1,83,N0220,call
+1,84,N0301,call
+1,85,N0217,call
+1,86,made-up,not a call
+1,87,N0250,call
+1,88,made-up,not a call
+1,89,N0327,call
+1,90,made-up,undecided
+1,91,made-up,not a call
+1,92,N0138,call
+1,93,N0226,call
+1,94,NU0058,undecided
+1,95,NU0090,undecided
+1,96,N0176,call
+1,97,N0241,call
+1,98,made-up,undecided
+1,99,made-up,not a call
+1,100,N0148,call
+1,101,N0160,call
+1,102,NU0061,undecided
+1,103,N0127,call
+1,104,made-up,not a call
+1,105,N0166,call
+1,106,NU0046,undecided
+1,107,N0224,call
+1,108,N0274,call
+1,109,N0206,call
+1,110,made-up,not a call
+1,111,made-up,not a call
+1,112,N0319,call
+1,113,NU0083,undecided
+1,114,made-up,not a call
+1,115,N0227,call
+1,116,N0128,call
+1,117,N0262,call
+1,118,N0144,call
+1,119,N0283,call
+1,120,NX0159,undecided
+1,121,NX0513,not a call
+1,122,NU0044,undecided
+1,123,N0246,call
+1,124,N0245,call
+1,125,N0225,call
+1,126,NU0082,undecided
+1,127,NU0093,undecided
+1,128,N0189,call
+1,129,N0281,call
+1,130,N0238,call
+1,131,N0182,call
+1,132,NU0116,call
+1,133,N0131,call
+1,134,NU0109,call
+1,135,N0195,call
+1,136,NX0155,undecided
+1,137,NU0063,undecided
+1,138,made-up,not a call
+1,139,NU0088,call
+1,140,N0174,call
+1,141,N0197,call
+1,142,N0137,call
+1,143,NU0067,undecided
+1,144,N0212,call
+1,145,NU0101,call
+1,146,N0268,call
+1,147,made-up,undecided
+1,148,N0214,call
+1,149,N0222,call
+1,150,NX0510,undecided
+1,151,made-up,not a call
+1,152,made-up,undecided
+1,153,N0185,call
+1,154,made-up,undecided
+1,155,N0298,call
+1,156,NU0103,call
+1,157,NX0190,not a call
+1,158,N0291,call
+1,159,N0290,call
+1,160,NU0064,undecided
+1,161,N0303,call
+1,162,N0173,call
+1,163,made-up,not a call
+1,164,made-up,not a call
+1,165,NU0112,undecided
+1,166,N0175,call
+1,167,N0210,call
+1,168,NU0084,undecided
+1,169,N0218,call
+1,170,made-up,not a call
+1,171,N0188,call
+1,172,N0302,call
+1,173,NU0115,undecided
+1,174,N0270,call
+1,175,made-up,undecided
+1,176,made-up,not a call
+1,177,NU0054,undecided
+1,178,N0170,call
+1,179,N0155,call
+1,180,NX0223,not a call
+1,181,made-up,not a call
+1,182,N0276,call
+1,183,N0316,call
+1,184,NU0055,undecided
+1,185,NU0056,undecided
+1,186,N0158,call
+1,187,NU0106,call
+1,188,N0314,call
+1,189,N0125,call
+1,190,made-up,undecided
+1,191,made-up,call
+1,192,made-up,not a call
+1,193,NU0096,undecided
+1,194,N0243,call
+1,195,N0156,call
+1,196,made-up,not a call
+1,197,N0180,call
+1,198,N0249,call
+1,199,NU0069,undecided
+1,200,N0261,call
+1,201,N0296,call
+1,202,made-up,not a call
+1,203,N0313,call
+1,204,N0159,call
+1,205,made-up,not a call
+1,206,N0168,call
+1,207,N0292,call
+1,208,N0330,call
+1,209,N0284,call
+1,210,N0162,call
+1,211,N0331,call
+1,212,made-up,not a call
+1,213,N0318,call
+1,214,made-up,not a call
+1,215,N0202,call
+1,216,N0231,call
+1,217,NX0515,not a call
+1,218,NX0320,not a call
+1,219,made-up,undecided
+1,220,N0237,call
+1,221,made-up,not a call
+1,222,N0264,call
+1,223,N0311,call
+1,224,N0164,call
+1,225,N0167,call
+1,226,N0233,call
+1,227,made-up,not a call
+1,228,N0258,call
+1,229,made-up,not a call
+1,230,NU0097,undecided
+1,231,made-up,not a call
+1,232,N0154,call
+1,233,NU0047,undecided
+1,234,N0254,call
+1,235,N0194,call
+1,236,N0320,call
+1,237,N0165,call
+1,238,N0277,call
+1,239,NU0076,undecided
+1,240,N0209,call
+1,241,N0143,call
+1,242,NU0043,undecided
+1,243,N0205,call
+1,244,made-up,not a call
+1,245,made-up,undecided
+1,246,N0325,call
+1,247,N0133,call
+1,248,made-up,not a call
+1,249,N0134,call
+1,250,made-up,not a call
+1,251,made-up,not a call
+1,252,N0177,call
+1,253,N0146,call
+1,254,NU0042,undecided
+1,255,NX0512,undecided
+1,256,N0271,call
+1,257,N0135,call
+1,258,made-up,not a call
+1,259,NU0100,call
+1,260,N0187,call
+1,261,NX0462,not a call
+1,262,NU0094,undecided
+1,263,NU0057,undecided
+1,264,N0181,call
+1,265,made-up,not a call
+1,266,made-up,not a call
+1,267,NU0068,undecided
+1,268,NU0107,call
+1,269,N0232,call
+1,270,N0236,call
+1,271,made-up,undecided
+1,272,N0200,call
+1,273,N0132,call
+1,274,NU0075,undecided
+1,275,N0312,call
+1,276,N0323,call
+1,277,N0178,call
+1,278,N0211,call
+1,279,made-up,not a call
+1,280,made-up,not a call
+1,281,made-up,not a call
+1,282,NU0059,undecided
+1,283,N0221,call
+1,284,N0308,call
+1,285,N0193,call
+1,286,N0126,call
+1,287,N0190,call
+1,288,N0279,call
+1,289,N0215,call
+1,290,NU0051,undecided
+1,291,N0324,call
+1,292,made-up,not a call
+1,293,N0306,call
+1,294,NU0074,undecided
+1,295,N0244,call
+1,296,N0142,call
+1,297,made-up,not a call
+1,298,N0317,call
+1,299,NU0066,undecided
+1,300,N0299,call
+1,301,NU0079,undecided
+1,302,N0213,call
+1,303,made-up,not a call
+1,304,made-up,undecided
+1,305,N0235,call
+1,306,N0263,call
+1,307,made-up,undecided
+1,308,NU0045,undecided
+1,309,made-up,call
+1,310,N0240,call
+1,311,N0186,call
+1,312,made-up,not a call
+1,313,made-up,undecided
+1,314,N0289,call
+1,315,made-up,not a call
+1,316,made-up,not a call
+1,317,N0147,call
+1,318,N0247,call
+1,319,N0124,call
+1,320,NU0089,call
+1,321,made-up,not a call
+1,322,N0129,call
+1,323,NX0428,undecided
+1,324,NU0062,undecided
+1,325,N0260,call
+1,326,NU0108,call
+1,327,N0130,call
+1,328,NU0105,call
+1,329,NU0049,undecided
+1,330,N0286,call
+1,331,NU0053,undecided
+1,332,N0275,call
+1,333,N0163,call
+1,334,N0152,call
+1,335,N0269,call
+1,336,N0280,call
+1,337,NU0065,undecided
+1,338,NU0080,undecided
+1,339,N0266,call
+1,340,N0172,call
+1,341,NU0038,undecided
+1,342,made-up,not a call
+1,343,N0256,call
+1,344,N0294,call
+1,345,made-up,not a call
+1,346,N0150,call
+1,347,made-up,not a call
+1,348,N0199,call
+1,349,made-up,not a call
+1,350,N0265,call
+1,351,made-up,call
+1,352,N0157,call
+1,353,NU0104,call
+1,354,N0204,call
+1,355,made-up,not a call
+1,356,N0305,call
+1,357,N0198,call
+1,358,NU0085,undecided
+1,359,N0267,call
+1,360,NU0040,undecided
+1,361,NX0534,not a call
+1,362,N0228,call
+1,363,N0322,call
+1,364,NU0060,undecided
+1,365,N0307,call
+1,366,NX0463,not a call
+1,367,NU0071,undecided
+1,368,made-up,not a call
+1,369,N0207,call
+1,370,NU0110,call
+1,371,N0287,call
+1,372,N0295,call
+1,373,made-up,not a call
+1,374,made-up,not a call
+1,375,N0136,call
+1,376,NU0050,call
+1,377,made-up,not a call
+1,378,N0297,call
+1,379,N0140,call
+1,380,N0259,call
+1,381,NU0114,undecided
+1,382,N0151,call
+1,383,made-up,not a call
+1,384,N0315,call
+1,385,N0203,call
+1,386,NU0098,call
+1,387,made-up,not a call
+1,388,NU0095,undecided
+1,389,N0278,call
+1,390,N0161,call
+1,391,NU0092,undecided
+1,392,made-up,not a call
+1,393,N0328,call
+1,394,N0201,call
+1,395,N0251,call
+1,396,N0282,call
+1,397,made-up,not a call
+1,398,NU0039,undecided
+1,399,N0234,call
+1,400,made-up,undecided
+1,401,N0326,call
+1,402,NU0111,undecided
+1,403,N0273,call
+1,404,made-up,not a call
+1,405,made-up,undecided
+1,406,N0139,call
+1,407,NU0041,undecided
+1,408,made-up,not a call
+2,1,made-up,call
+2,2,N0046,call
+2,3,N0049,call
+2,4,NU0013,undecided
+2,5,N0084,call
+2,6,N0045,call
+2,7,NU0014,undecided
+2,8,N0108,call
+2,9,N0089,call
+2,10,N0060,call
+2,11,N0082,call
+2,12,made-up,not a call
+2,13,made-up,not a call
+2,14,made-up,not a call
+2,15,NU0011,undecided
+2,16,N0013,call
+2,17,NU0027,undecided
+2,18,NU0036,undecided
+2,19,N0012,call
+2,20,N0040,call
+2,21,N0001,call
+2,22,N0033,call
+2,23,NU0002,undecided
+2,24,N0054,call
+2,25,N0036,call
+2,26,N0005,call
+2,27,N0073,call
+2,28,N0064,call
+2,29,made-up,not a call
+2,30,made-up,not a call
+2,31,made-up,undecided
+2,32,made-up,not a call
+2,33,N0018,call
+2,34,NX0114,not a call
+2,35,N0120,call
+2,36,made-up,not a call
+2,37,N0113,call
+2,38,N0112,call
+2,39,N0042,call
+2,40,N0099,call
+2,41,made-up,not a call
+2,42,NU0023,undecided
+2,43,NU0032,undecided
+2,44,N0017,call
+2,45,N0022,call
+2,46,made-up,not a call
+2,47,N0069,call
+2,48,NU0022,undecided
+2,49,made-up,not a call
+2,50,N0014,call
+2,51,N0067,call
+2,52,N0085,call
+2,53,made-up,not a call
+2,54,NX0090,not a call
+2,55,made-up,undecided
+2,56,NU0021,undecided
+2,57,made-up,not a call
+2,58,N0020,call
+2,59,NU0025,undecided
+2,60,NU0024,undecided
+2,61,made-up,not a call
+2,62,N0072,call
+2,63,N0008,call
+2,64,N0025,call
+2,65,N0035,call
+2,66,NU0004,undecided
+2,67,NU0033,undecided
+2,68,N0068,call
+2,69,N0111,call
+2,70,N0041,call
+2,71,NU0017,undecided
+2,72,NU0026,undecided
+2,73,made-up,not a call
+2,74,N0090,call
+2,75,N0098,call
+2,76,N0106,call
+2,77,NU0035,undecided
+2,78,made-up,not a call
+2,79,N0059,call
+2,80,N0015,call
+2,81,N0007,call
+2,82,N0105,call
+2,83,made-up,not a call
+2,84,N0078,call
+2,85,made-up,undecided
+2,86,N0058,call
+2,87,made-up,not a call
+2,88,N0029,call
+2,89,N0088,call
+2,90,N0052,call
+2,91,made-up,not a call
+2,92,N0104,call
+2,93,N0102,call
+2,94,N0038,call
+2,95,N0053,call
+2,96,NU0034,undecided
+2,97,N0091,call
+2,98,N0027,call
+2,99,N0087,call
+2,100,made-up,not a call
+2,101,made-up,undecided
+2,102,NU0005,undecided
+2,103,N0121,call
+2,104,N0119,call
+2,105,N0044,call
+2,106,made-up,not a call
+2,107,N0043,call
+2,108,made-up,not a call
+2,109,N0023,call
+2,110,made-up,undecided
+2,111,made-up,not a call
+2,112,N0047,call
+2,113,N0080,call
+2,114,NU0008,undecided
+2,115,N0083,call
+2,116,N0016,call
+2,117,made-up,not a call
+2,118,made-up,not a call
+2,119,N0071,call
+2,120,made-up,undecided
+2,121,NU0006,undecided
+2,122,N0030,call
+2,123,NU0030,undecided
+2,124,NU0012,undecided
+2,125,N0103,call
+2,126,N0095,call
+2,127,made-up,undecided
+2,128,NU0018,undecided
+2,129,N0028,call
+2,130,N0062,call
+2,131,N0032,call
+2,132,N0115,call
+2,133,made-up,undecided
+2,134,N0065,call
+2,135,NU0020,undecided
+2,136,NU0016,undecided
+2,137,N0010,call
+2,138,made-up,not a call
+2,139,N0093,call
+2,140,made-up,not a call
+2,141,N0070,call
+2,142,N0024,call
+2,143,made-up,not a call
+2,144,N0009,call
+2,145,N0075,call
+2,146,NX0088,not a call
+2,147,NU0031,undecided
+2,148,NU0010,undecided
+2,149,made-up,undecided
+2,150,N0026,call
+2,151,NU0019,undecided
+2,152,N0011,call
+2,153,made-up,not a call
+2,154,N0094,call
+2,155,made-up,not a call
+2,156,N0002,call
+2,157,N0003,call
+2,158,N0006,call
+2,159,N0097,call
+2,160,NU0001,undecided
+2,161,made-up,not a call
+2,162,N0021,call
+2,163,N0101,call
+2,164,N0061,call
+2,165,N0109,call
+2,166,made-up,not a call
+2,167,N0063,call
+2,168,N0100,call
+2,169,N0096,call
+2,170,N0076,call
+2,171,N0117,call
+2,172,made-up,not a call
+2,173,N0114,call
+2,174,N0055,call
+2,175,N0079,call
+2,176,N0037,call
+2,177,made-up,undecided
+2,178,N0074,call
+2,179,NU0007,undecided
+2,180,made-up,undecided
+2,181,made-up,not a call
+2,182,made-up,not a call
+2,183,made-up,not a call
+2,184,made-up,not a call
+2,185,N0077,call
+2,186,made-up,not a call
+2,187,made-up,undecided
+2,188,N0034,call
+2,189,NU0028,undecided
+2,190,NX0126,not a call
+2,191,made-up,undecided
+2,192,NU0029,undecided
+2,193,NX0120,not a call
+2,194,NU0003,undecided
+2,195,N0048,call
+2,196,N0107,call
+2,197,NU0037,undecided
+2,198,N0056,call
+2,199,N0050,call
+2,200,N0122,call
+2,201,N0039,call
+2,202,N0066,call
+2,203,N0057,call
+2,204,NU0009,undecided
+2,205,N0116,call
+2,206,N0110,call
+2,207,made-up,undecided
+2,208,N0086,call
+2,209,made-up,not a call
+2,210,N0019,call
+2,211,N0031,call
+2,212,N0118,call
+2,213,N0092,call
+2,214,made-up,not a call
+2,215,N0081,call
+2,216,NU0015,undecided
+2,217,N0004,call
+2,218,N0051,call
+3,1,GX1369,not a call
+3,2,G4119,undecided
+3,3,G1623,undecided
+3,4,G1919,call
+3,5,G4747,call
+3,6,G1621,not a call
+3,7,G4776,call
+3,8,G2649,call
+3,9,GX0582,undecided
+3,10,G2459,undecided
+3,11,GX0662,not a call
+3,12,GX1073,undecided
+3,13,GX2409,undecided
+3,14,GX0436,call
+3,15,G3670,call
+3,16,G2858,call
+3,17,GX2562,undecided
+3,18,GX2507,call
+3,19,G0078,undecided
+3,20,G1004,not a call
+3,21,G4508,not a call
+3,22,G2201,call
+3,23,G2395,call
+3,24,G2541,call
+3,25,G2738,call
+3,26,G1582,call
+3,27,GX0651,not a call
+3,28,GX1438,not a call
+3,29,GX2612,call
+3,30,GX1367,not a call
+3,31,GX0727,call
+3,32,G4015,call
+3,33,GX0551,call
+3,34,G2981,not a call
+3,35,G1399,call
+3,36,G0898,call
+3,37,GX2473,undecided
+3,38,G2390,call
+3,39,GX0532,undecided
+3,40,G1757,call
+3,41,GX1166,undecided
+3,42,GX1224,undecided
+3,43,G3522,not a call
+3,44,GX0572,undecided
+3,45,G2790,call
+3,46,G4266,undecided
+3,47,G3837,call
+3,48,G2086,call
+3,49,GX0438,undecided
+3,50,GX0765,call
+3,51,G1195,undecided
+3,52,G4436,not a call
+3,53,GX1221,call
+3,54,GX1042,undecided
+3,55,G0825,call
+3,56,G2372,undecided
+3,57,G0606,undecided
+3,58,GX1904,undecided
+3,59,GX1544,not a call
+3,60,GX2202,call
+3,61,GX2067,call
+3,62,G4477,call
+3,63,GX0746,call
+3,64,GX0780,undecided
+3,65,GX2429,undecided
+3,66,G1187,undecided
+3,67,GX0923,undecided
+3,68,G2522,undecided
+3,69,G1259,call
+3,70,GX0586,call
+3,71,G4131,call
+3,72,GX0346,undecided

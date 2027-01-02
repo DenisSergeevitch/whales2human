@@ -1,0 +1,5 @@
+short: 601 pairs, kept 0.562 near, 0.584 local, K 0.963 (0.925 to 1.002), 11 blocks
+long: 601 pairs, kept 0.551 near, 0.581 local, K 0.948 (0.889 to 1.012), 11 blocks
+faint: 601 pairs, kept 0.341 near, 0.348 local, K 0.981 (0.862 to 1.117), 11 blocks
+loud: 601 pairs, kept 0.750 near, 0.785 local, K 0.956 (0.917 to 0.996), 11 blocks
+seed: 601 pairs, kept 0.566 near, 0.596 local, K 0.950 (0.867 to 1.040), 12 blocks
