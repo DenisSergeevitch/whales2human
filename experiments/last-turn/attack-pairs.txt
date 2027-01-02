@@ -1,0 +1,41 @@
+gain +0.0561, of it +0.0025 in the 22 pairs of 2016-04-24. The others lose +0.0372 without them (all as a share of the same spread)
+  lost by date: 2015-03-02 +0.0374, 2014-04-16 +0.0005, 2014-04-29 +0.0004, 2016-05-12 +0.0002, all others together -0.0013
+  lost by class of the other whale's coda: 5 +0.0384, 2 +0.0045, 0 +0.0011, 7 +0.0001, all others together -0.0069
+  class 5 as the other whale's coda, pairs by date: {'2015-03-02': 20, '2014-04-16': 1, '2016-04-24': 6}, in the whole table {'2015-03-02': 31, '2014-04-16': 1, '2016-04-24': 7}
+  the twelve pairs that lose most: line, file, caller, clicks, length, class, second copy · the coda just before
+    +0.0081 line 241 sw061b002_11093 1 5 0.767 s 2 False · line 240 2 3 0.343 s 5 False · start -0.19 s after its end
+    +0.0031 line 145 sw061b001_4333 1 5 0.429 s 4 False · line 144 2 3 0.293 s 5 False · start +4.86 s after its end
+    +0.0029 line 246 sw061b002_11093 1 5 0.783 s 2 False · line 245 2 3 0.315 s 5 False · start +4.19 s after its end
+    +0.0028 line 244 sw061b002_11093 1 5 0.771 s 2 False · line 243 2 3 0.316 s 5 False · start +3.71 s after its end
+    +0.0027 line 276 sw061b002_13766 1 5 1.364 s 2 False · line 275 2 3 0.555 s 5 False · start +2.52 s after its end
+    +0.0026 line 61 sw061b001_513 1 6 0.373 s 16 False · line 60 2 3 0.299 s 5 False · start -0.06 s after its end
+    +0.0025 line 249 sw061b002_11093 1 5 0.736 s 2 False · line 248 2 3 0.306 s 5 False · start +3.59 s after its end
+    +0.0020 line 143 sw061b001_4333 1 5 0.350 s 4 False · line 142 2 3 0.291 s 5 False · start -0.16 s after its end
+    +0.0020 line 88 sw061b001_629 1 6 0.379 s 16 False · line 87 2 3 0.302 s 5 False · start +5.08 s after its end
+    +0.0018 line 86 sw061b001_629 1 5 0.360 s 4 False · line 85 2 3 0.320 s 5 False · start +5.83 s after its end
+    +0.0017 line 64 sw061b001_513 1 5 0.341 s 4 False · line 63 2 3 0.298 s 5 False · start +9.26 s after its end
+    +0.0017 line 239 sw061b002_11093 1 5 0.339 s 4 False · line 238 2 3 0.361 s 5 False · start +0.02 s after its end
+  pairs of 2016-04-24:
+    -0.0000 line 3383 sw115b001_140 2 5 0.313 s 4 False · line 3382 3 5 0.323 s 2 False
+    +0.0006 line 3384 sw115b001_140 3 4 0.254 s 0 False · line 3383 2 5 0.313 s 4 False
+    +0.0001 line 3385 sw115b001_140 2 5 0.316 s 4 False · line 3384 3 4 0.254 s 0 False
+    -0.0000 line 3387 sw115b001_140 3 5 0.321 s 4 False · line 3386 2 5 0.332 s 4 False
+    +0.0002 line 3388 sw115b001_140 2 5 0.315 s 4 False · line 3387 3 5 0.321 s 4 False
+    -0.0000 line 3389 sw115b001_140 3 5 0.342 s 4 False · line 3388 2 5 0.315 s 4 False
+    +0.0001 line 3390 sw115b001_140 2 5 0.319 s 4 False · line 3389 3 5 0.342 s 4 False
+    +0.0002 line 3392 sw115b001_140 3 5 0.330 s 4 False · line 3391 2 5 0.315 s 4 False
+    +0.0001 line 3393 sw115b001_140 2 5 0.317 s 4 False · line 3392 3 5 0.330 s 4 False
+    -0.0000 line 3396 sw115b001_140 3 8 0.336 s 13 False · line 3395 2 6 0.401 s 16 False
+    +0.0001 line 3360 sw115b001_45 2 5 0.331 s 2 False · line 3359 1 3 0.299 s 5 False
+    +0.0000 line 3361 sw115b001_45 1 3 0.304 s 5 False · line 3360 2 5 0.331 s 2 False
+    +0.0001 line 3362 sw115b001_45 2 5 0.337 s 2 False · line 3361 1 3 0.304 s 5 False
+    +0.0000 line 3363 sw115b001_45 1 3 0.305 s 5 False · line 3362 2 5 0.337 s 2 False
+    +0.0002 line 3364 sw115b001_45 2 5 0.324 s 4 False · line 3363 1 3 0.305 s 5 False
+    +0.0001 line 3365 sw115b001_45 1 3 0.314 s 5 False · line 3364 2 5 0.324 s 4 False
+    +0.0001 line 3366 sw115b001_45 2 5 0.327 s 4 False · line 3365 1 3 0.314 s 5 False
+    +0.0002 line 3367 sw115b001_45 1 3 0.313 s 5 False · line 3366 2 5 0.327 s 4 False
+    +0.0000 line 3369 sw115b001_45 1 3 0.335 s 5 False · line 3368 3 5 0.338 s 2 False
+    +0.0000 line 3370 sw115b001_45 3 5 0.352 s 2 False · line 3369 1 3 0.335 s 5 False
+    +0.0001 line 3371 sw115b001_45 1 3 0.331 s 5 False · line 3370 3 5 0.352 s 2 False
+    +0.0003 line 3372 sw115b001_45 3 5 0.322 s 2 False · line 3371 1 3 0.331 s 5 False
+  each class as the other whale's coda, pairs and dates: 2: 1122 on 13, 4: 211 on 12, 0: 165 on 6, 17: 69 on 9, 16: 44 on 9, 5: 27 on 3, 7: 22 on 7, 9: 19 on 5, 10: 10 on 5, 11: 10 on 6, 13: 10 on 5, 6: 9 on 6, 15: 6 on 2, 8: 5 on 2, 1: 2 on 2, 14: 2 on 1, 12: 2 on 2, 3: 1 on 1

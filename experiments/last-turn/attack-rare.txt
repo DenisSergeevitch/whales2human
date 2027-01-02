@@ -1,0 +1,16 @@
+published: 20 columns, gain +0.0737, after the local move +0.0554, height +2.91, as high in 0.020 of worlds without an answer (1 in 20 of them reach 2.24)
+renamed: 20 columns, gain +0.0711, after the local move +0.0526, height +2.97, as high in 0.005 of worlds without an answer (1 in 20 of them reach 1.89)
+repaired: 20 columns, gain +0.0577, after the local move +0.0414, height +1.99, as high in 0.030 of worlds without an answer (1 in 20 of them reach 1.73)
+without: 17 columns, gain +0.0506, after the local move +0.0433, height +0.66, as high in 0.279 of worlds without an answer (1 in 20 of them reach 1.40)
+  repaired without 2014-04-16: gain +0.0522, after the local move +0.0455, height +0.73
+  repaired without 2014-04-24: gain +0.0577, after the local move +0.0415, height +2.04
+  repaired without 2014-04-29: gain +0.0470, after the local move +0.0304, height +2.03
+  repaired without 2015-03-19: gain +0.0498, after the local move +0.0358, height +1.41
+  repaired without 2015-03-26: gain +0.0541, after the local move +0.0393, height +1.72
+  repaired without 2015-03-31: gain +0.0519, after the local move +0.0401, height +1.41
+  repaired without 2015-04-01: gain +0.0548, after the local move +0.0367, height +2.15
+  repaired without 2015-04-07: gain +0.0595, after the local move +0.0423, height +2.07
+  repaired without 2015-04-10: gain +0.0627, after the local move +0.0446, height +1.92
+  repaired without 2016-04-24: gain +0.0654, after the local move +0.0480, height +1.89
+  repaired without 2016-05-12: gain +0.0740, after the local move +0.0494, height +3.08
+  repaired without 2016-05-13: gain +0.0651, after the local move +0.0465, height +2.23

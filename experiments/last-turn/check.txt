@@ -1,0 +1,13 @@
+3825 codas
+published: 1957 pairs, +0.0573536846, after the local move +0.0374, height +3.04, as high in 0.020 of 150 worlds without an answer
+quick published: 394 pairs, +0.1253794577, after the local move +0.0412, height +2.37, as high in 0.060 of 150 worlds without an answer
+renamed: 1890 pairs, +0.0579542357, after the local move +0.0395, height +2.65, as high in 0.020 of 150 worlds without an answer
+repaired: 1736 pairs, +0.0561253456, after the local move +0.0387, height +2.20, as high in 0.033 of 150 worlds without an answer
+without: 992 pairs, +0.0393753129, after the local move +0.0347, height +0.31, as high in 0.430 of 150 worlds without an answer
+quick repaired: 337 pairs, +0.1757571001, after the local move +0.2588, height -0.40, as high in 0.629 of 150 worlds without an answer
+nearness: 1736 pairs, +0.1174772114, after the local move +0.1187, height +1.65, as high in 0.450 of 150 worlds without an answer
+READING: undecided · no quick excess detected
+copies in 5% of codas: nearer than the real table in 87% of 100 worlds, height 2.5% 0.99, middle 3.25
+copies in 10% of codas: nearer than the real table in 99% of 100 worlds, height 2.5% 2.37, middle 4.64
+copies in 15% of codas: nearer than the real table in 100% of 100 worlds, height 2.5% 3.44, middle 6.18
+copies in 20% of codas: nearer than the real table in 100% of 100 worlds, height 2.5% 5.73, middle 7.85
