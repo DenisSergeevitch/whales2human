@@ -1,5 +1,7 @@
 # Failed theories and what survived
 
+[T-5946 · Two of 44 balanced assignments reverse the fourth microphone’s gain over emission count](balanced-ears.md) · [#5946](https://github.com/DenisSergeevitch/whales2human/pull/5946) · The gain averages 5.60 points across all rotations but ranges from −1.16 to +13.79 when each receiver selects once and judges once. Choose the selector and judge roles in advance on a new array and compare to selection by the three fitting receivers too.
+
 [T-5747 · FK03 calendar warning](fk03-joint-gap.md) · [#5747](https://github.com/DenisSergeevitch/whales2human/pull/5747) · The only six-hour discrepancy began on 20 March, eight days beyond the predicted window.
 
 [T-5765 · Role changes on both sides of a long call](turn-boundaries.md) · [#5765](https://github.com/DenisSergeevitch/whales2human/pull/5765) · At fixed role, conversation and recording, high minus low gave −4.67 points for the next change vs +13.08 for the preceding one on 105 comparable centers.
