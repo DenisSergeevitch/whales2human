@@ -8,6 +8,7 @@ from scipy.optimize import Bounds, LinearConstraint, milp, linprog
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from audit import parent, solve
+from gulf_inputs import inputs
 
 
 def unit(row):
@@ -74,6 +75,6 @@ def compare(rows):
 
 
 if __name__ == '__main__':
-    for name, panel in parent(Path(sys.argv[1])).items():
+    for name, panel in parent(inputs()).items():
         print(name)
         compare(panel)

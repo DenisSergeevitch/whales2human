@@ -1,0 +1,3 @@
+close: 997 ordered pairs 10 to 60 s apart, 186 hosts, 12 blocks of two minutes, by leg {'1': 382, '2': 163, '4': 329, '5b': 123}
+wide: 860 ordered pairs 10 to 60 s apart, 148 hosts, 11 blocks of two minutes, by leg {'1': 637, '2': 136, '4': 9, '5b': 78}
+groups: 2575 ordered pairs 10 to 60 s apart, 259 hosts, 13 blocks of two minutes, by leg {'1': 889, '2': 586, '4': 986, '5b': 114}

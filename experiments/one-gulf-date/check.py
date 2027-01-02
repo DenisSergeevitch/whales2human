@@ -2,18 +2,19 @@
 import ast
 import csv
 import gzip
+import io
 import sys
 from collections import deque
-from hashlib import sha256
 from pathlib import Path
 
 import numpy as np
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gulf_inputs import inputs
 
-def load(name, digest):
-    p = Path(sys.argv[1]) / (name+'-moments.csv.gz')
-    assert sha256(p.read_bytes()).hexdigest() == digest
-    with gzip.open(p, 'rt') as f:
+
+def load(tables, name):
+    with io.StringIO(gzip.decompress(tables.read(name)).decode()) as f:
         for line, r in enumerate(csv.DictReader(f), 2):
             if r.get('marked') == '1':
                 continue
@@ -24,9 +25,9 @@ def load(name, digest):
             yield r
 
 
-def rebuild():
-    q = list(load('call', 'e2de622fd77dd2d123978aeb384e0769a561b36bf0e8911fc2fc8612e6b9aaf4'))
-    p = list(load('pool', '97c7d6890bdeb61f5b4cbfdd25f2ba4cb5b0ca98634c8cd00d1fc4916c43933b'))
+def rebuild(tables):
+    q = list(load(tables, 'call'))
+    p = list(load(tables, 'pool'))
     # Invert full-rank centered scatter. Residualize with a QR factorization.
     x = np.stack([r['x'] for r in p])
     xc = x-x.mean(axis=0)
@@ -38,7 +39,7 @@ def rebuild():
     for r, f in zip(p+q, estimates):
         r['y'] = float(r['after'])
         r['e'] = r['y'] - f
-    for group in ('old', 'fresh'):
+    for group, size, dates, expected in tables.panels:
         graph, averages = {}, []
         for a in q:
             if a['kind'] != group or (group == 'old' and int(a['ascent']) == 0):
@@ -64,6 +65,8 @@ def rebuild():
                      for d, j, b in candidates]
             graph[a['line']] = (a['date'], edges)
             averages.append(np.mean([e[4:] for e in edges], axis=0))
+        assert len(graph) == size and len({day for day, _ in graph.values()}) == dates
+        assert abs(np.mean(averages, axis=0)[1]/1e8 - expected) <= .001
         print(group, len(graph), 'parent raw / adjusted',
               *(f'{x/1e8:.6f}' for x in np.mean(averages, axis=0)))
         yield group, graph
@@ -115,9 +118,9 @@ def flow(edges, field, metric, capacity):
         value += dist['t']
 
 
-def certificate(name, edges, reference):
+def certificate(tables, name, edges, reference):
     # Recount the reversal and verify a lower bound without the optimizer.
-    text = Path(__file__).with_name('changes.txt').read_text().splitlines()
+    text = tables.report('changes')
     k = text.index(name)
     numbers, labels = text[k+1].split(': ', 1)[1].split(' {')
     bound, fee = map(int, numbers.split())
@@ -131,7 +134,10 @@ def certificate(name, edges, reference):
         changed[i], = [e for e in edges[i] if e[2] == new]
         assert reference[i][4]-changed[i][4] == gain*1000
     assert len({e[0] for e in changed.values()}) == len(edges)
-    assert sum(e[4] for e in changed.values()) <= 0
+    assert sum(changed[i][2] != reference[i][2] for i in reference) == n
+    start, _, witness = map(int, text[k+3].split(': ')[1].split())
+    assert sum(e[4] for e in reference.values()) == start*1000 > 0
+    assert sum(e[4] for e in changed.values()) == witness*1000 <= 0
     assert all(e[4] % 1000 == 0 for pool in edges.values() for e in pool)
     low = sum(min(e[4]//1000 + prices.get(e[0], 0) + fee*(e[2] != reference[i][2])
                   for e in pool) for i, pool in edges.items())
@@ -140,8 +146,10 @@ def certificate(name, edges, reference):
 
 
 def main():
-    report = Path(__file__).with_name('result.txt').read_text().splitlines()
-    for name, graph in rebuild():
+    tables = inputs()
+    report = tables.report('result')
+    panels = []
+    for name, graph in rebuild(tables):
         banned = {day for day, _ in graph.values()}
         for field, ban in [(0, banned), (1, banned), (0, set())]:
             prefix = name + (' block' if field else ' day') + (' ban ' if ban else ' open ')
@@ -170,11 +178,14 @@ def main():
                     assert len(ids) == len(matched) == count
                     assert abs(actual-cost*(1 if m > 0 else -1)) <= 1  # independent floating point
                     if m == 3:
-                        certificate(name, edges, matched)
+                        certificate(tables, name, edges, matched)
+                        panels.append((banned, ids, {e[2] for e in matched.values()}))
                         for j in [1, 2]:
                             assert abs(sum(e[3+j] for e in matched.values())/count/1e8 -
                                        float(expected[j])) < 5.01e-7
             print(prefix, count, 'matched,', n5, 'slots. Endpoints checked.')
+    print('Shared case dates, nearest control dates, control lines:',
+          *(len(a & b) for a, b in zip(*panels)))
 
 
 if __name__ == '__main__':

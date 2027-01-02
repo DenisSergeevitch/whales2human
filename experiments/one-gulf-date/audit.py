@@ -1,7 +1,6 @@
 """A date can supply one control. All file rows include the header (line 1)."""
 import csv
 import gzip
-import hashlib
 import io
 import sys
 from collections import Counter
@@ -11,17 +10,14 @@ from pathlib import Path
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 
-DIGEST = {
-    'call': 'e2de622fd77dd2d123978aeb384e0769a561b36bf0e8911fc2fc8612e6b9aaf4',
-    'pool': '97c7d6890bdeb61f5b4cbfdd25f2ba4cb5b0ca98634c8cd00d1fc4916c43933b',
-}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gulf_inputs import inputs
+
 X = 'way15 way15to36 lines6 lines6to12 low_rising loud3 clicks3to15 noise3'.split()
 
 
-def data(folder, name):
-    raw = (folder / f'{name}-moments.csv.gz').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != DIGEST[name]:
-        raise ValueError('input version: ' + name)
+def data(tables, name):
+    raw = tables.read(name)
     rows = list(csv.DictReader(io.StringIO(gzip.decompress(raw).decode())))
     for line, row in enumerate(rows, 2):
         row['line'] = line
@@ -38,10 +34,10 @@ def nearby(t, q, unit, period, radius):
     return np.minimum(d, period-d) <= radius
 
 
-def parent(folder):
-    rows = data(folder, 'pool')
+def parent(tables):
+    rows = data(tables, 'pool')
     pool = [r for r in rows if r['marked'] == '0']
-    calls = data(folder, 'call')
+    calls = data(tables, 'call')
     print('pool, usable, calls', len(rows), len(pool), len(calls))
     sites = sorted({r['place'] for r in pool})
     both = pool + calls
@@ -55,7 +51,7 @@ def parent(folder):
     for r, e in zip(both, residual):
         r['adj'] = e
     result = {}
-    for name, size, dates, contrast in [('old', 79, 71, .100), ('fresh', 57, 49, .098)]:
+    for name, size, dates, contrast in tables.panels:
         keep, differences, used = [], [], []
         n = 0
         for i, r in enumerate(calls):
@@ -163,9 +159,9 @@ def fmt(values):
     return ' '.join(f'{v:.6f}' if isinstance(v, float) else str(v) for v in values)
 
 
-def run(folder):
+def run(tables):
     synthetic()
-    panels = parent(folder)
+    panels = parent(tables)
     print('n raw_nearest adj_nearest raw_min raw_max adj_min adj_max')
     for name, rows in panels.items():
         banned = {r['day'] for r, _ in rows}
@@ -189,4 +185,4 @@ def run(folder):
 
 
 if __name__ == '__main__':
-    run(Path(sys.argv[1]))
+    run(inputs())
