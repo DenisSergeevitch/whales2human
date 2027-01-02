@@ -1,0 +1,179 @@
+{
+  "baseline_clipped": 0,
+  "chunks": 9,
+  "coda_median": {
+    "codas": 171,
+    "counts": {
+      "neither": 1300
+    },
+    "rates": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "trials": 1300
+  },
+  "codas": 183,
+  "comparable": 1300,
+  "comparable_chunks": 9,
+  "comparable_codas": 171,
+  "excluded": {
+    "duplicate": 0,
+    "fault": 9,
+    "lost": 2,
+    "near_rail": 1,
+    "overloaded": 14,
+    "shared": 8,
+    "short_gap": 1
+  },
+  "fixed": {
+    "coda": {
+      "abstain to abstain": 96,
+      "confident to confident": 992,
+      "low to low": 350
+    },
+    "material": 0,
+    "target": {
+      "absent": 138,
+      "retained": 1300
+    }
+  },
+  "mapped": 218,
+  "omit_chunk": [
+    0.0,
+    0.0
+  ],
+  "peaks_changed": 23,
+  "posthoc_maximum": {
+    "all_fixed": {
+      "median_ms": 6.3487e-06,
+      "target_ms": 1.35615e-05
+    },
+    "all_free": {
+      "median_ms": 0.0002348323,
+      "target_ms": 0.0002348323
+    },
+    "peak_changed": {
+      "median_ms": 0.0002348323,
+      "target_ms": 0.0002348323
+    },
+    "peak_same": {
+      "median_ms": 6.3487e-06,
+      "target_ms": 1.35615e-05
+    }
+  },
+  "primary": {
+    "codas": 171,
+    "counts": {
+      "neither": 1300
+    },
+    "rates": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "trials": 1300
+  },
+  "shifted": {
+    "coda": {
+      "abstain to abstain": 96,
+      "confident to confident": 992,
+      "low to confident": 1,
+      "low to low": 349
+    },
+    "material": 0,
+    "target": {
+      "absent": 138,
+      "retained": 1300
+    }
+  },
+  "subgroups": {
+    "confident": {
+      "codas": 128,
+      "counts": {
+        "neither": 984
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 984
+    },
+    "earlier": {
+      "codas": 171,
+      "counts": {
+        "neither": 650
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 650
+    },
+    "later": {
+      "codas": 171,
+      "counts": {
+        "neither": 650
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 650
+    },
+    "low": {
+      "codas": 43,
+      "counts": {
+        "neither": 316
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 316
+    },
+    "peak_changed": {
+      "codas": 13,
+      "counts": {
+        "neither": 22
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 22
+    },
+    "peak_same": {
+      "codas": 171,
+      "counts": {
+        "neither": 1278
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 1278
+    },
+    "stronger": {
+      "codas": 171,
+      "counts": {
+        "neither": 1300
+      },
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 1300
+    },
+    "weaker": null
+  },
+  "trials": 1438,
+  "verdict": "failed"
+}
