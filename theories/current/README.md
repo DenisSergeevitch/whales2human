@@ -1,5 +1,7 @@
 # Current theories
 
+[T-5981 · Seven of eight fully supported Norwegian exclusions can keep one channel pair throughout](side-cable.md) · [#5981](https://github.com/DenisSergeevitch/whales2human/pull/5981) · One common channel pair per candidate covers seven of the eight original candidates with complete support. A globally fixed pair covers at most five. Preselect channel names on a new deployment and retain independent arrival and clock checks for each pulse.
+
 [T-5748 · Monterey coverage](mb-coverage.md) · [#5748](https://github.com/DenisSergeevitch/whales2human/pull/5748) · 280 of 336 ten-minute windows fit in one file at both stations.
 
 [T-5759 · Intervening starts on two peak lists](paired-openings.md) · [#5759](https://github.com/DenisSergeevitch/whales2human/pull/5759) · 2/3 complete interruptions vs 0/3 at every shifted clock. Both ends of 38/46 links survived, falling to 8/46 without rail hits.
